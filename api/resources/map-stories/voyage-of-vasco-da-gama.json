@@ -28,9 +28,9 @@
   ],
   "zoom": 2.6
  },
- "intro": "In July 1497 Vasco da Gama sailed from Lisbon with four ships and about 170 men to find a sea road to India. Bartolomeu Dias had rounded the southern tip of Africa nine years earlier and found the coast turning northeast; da Gama's task was to carry that finding across the Indian Ocean. He swung far out into the South Atlantic to catch the westerlies, spent more than three months out of sight of land, rounded the Cape, took a pilot at Malindi on the East African coast and crossed to Kozhikode in 23 days. The return was an ordeal: 90 days against the wind, scurvy, two ships and more than half the men lost. This map follows the fleet from Lisbon to the Malabar coast and home.",
- "outcome": "Da Gama reached Lisbon in late August or September 1499 with two of four ships, having shown that a sea route to India round Africa could be sailed.",
- "uncertainty": "All sailing lines are reconstructions drawn through named capes, islands and coasts: the sources used name the stops and some dates, not the courses steered, and the arc through the South Atlantic is schematic. The place of the 4 November 1497 landfall is not named in the sources read; St Helena Bay is the usual identification. The dates of the Tenerife and Cape Verde calls and of the Cape rounding on the way out are not in those sources, so the steps use ranges. The site where the Sao Rafael was scuttled and the position of the Natal coast are approximate. Da Gama's arrival at Lisbon is given as 29 August by Barros and as 8 or 18 September by other sources.",
+ "intro": "In July 1497 Vasco da Gama sailed from Lisbon with four ships and about 170 men to find a sea road to India. Bartolomeu Dias had rounded the southern tip of Africa in 1488 and found the coast turning northeast; da Gama's task was to carry that finding across the Indian Ocean. He swung far out into the South Atlantic to catch the westerlies, spent more than three months out of sight of land, rounded the Cape, took a pilot at Malindi on the East African coast and crossed to Kozhikode in 23 days. The return was an ordeal: more than 90 days against the wind, scurvy, two ships and more than half the men lost. The round trip, to India and back, was longer than the equator.",
+ "outcome": "Two of the four ships came home, the Berrio on 10 July 1499 and the Sao Gabriel in late July or early August; da Gama himself reached Lisbon on 29 August by Barros's account, or in early September, having opened a direct sea route to Asia round Africa.",
+ "uncertainty": "The tracks between named capes, islands and coasts are reconstructions, and the arc through the South Atlantic is schematic. Placing the 4 November 1497 landfall at St Helena Bay, where da Gama's first landing in South Africa is recorded on 7 November, is a reconstruction. The site where the Sao Rafael was scuttled, off the East African coast, and the position of the Natal coast are approximate. The outward Indian Ocean crossing is given as 23 days; the departure from Malindi is dated 24 April and the arrival near Kozhikode 20 May 1498. Dias's rounding of the Cape is dated 1488, and in one account 1487. Accounts of Dias's turning point in 1488 differ: in one he explored as far as the Great Fish River and anchored there, in another his expedition reached its furthest point at Kwaaihoek, near the mouth of the Boesmans River, on 12 March 1488. The Vasco da Gama Pillar at Malindi is placed on the return visit of January 1499 in one account and on the first visit of 1498 in another. Da Gama's arrival at Lisbon is given as 29 August by Barros and as 8 or 18 September by other sources.",
  "legend": [
   {
    "swatch": "#1d4ed8",
@@ -39,7 +39,7 @@
   },
   {
    "swatch": "#b45309",
-   "label": "Swahili coast ports",
+   "label": "East African coast ports",
    "style": "dot"
   },
   {
@@ -62,6 +62,31 @@
   {
    "title": "Portuguese India Armadas — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Portuguese_India_Armadas",
+   "kind": "web"
+  },
+  {
+   "title": "St Helena Bay — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/St_Helena_Bay",
+   "kind": "web"
+  },
+  {
+   "title": "Cape of Good Hope — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cape_of_Good_Hope",
+   "kind": "web"
+  },
+  {
+   "title": "Bartolomeu Dias — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bartolomeu_Dias",
+   "kind": "web"
+  },
+  {
+   "title": "Malindi — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Malindi",
+   "kind": "web"
+  },
+  {
+   "title": "Anjediva Island — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Anjediva_Island",
    "kind": "web"
   }
  ],
@@ -86,7 +111,7 @@
   },
   {
    "id": "swahili",
-   "name": "Swahili coast ports",
+   "name": "East African coast ports",
    "color": "#b45309"
   },
   {
@@ -171,13 +196,12 @@
   {
    "id": "st-helena-bay",
    "kind": "site",
-   "label": "St Helena Bay (landfall, conjectural)",
+   "label": "St Helena Bay (ashore 7 Nov 1497)",
    "at": [
     18.02778,
     -32.75833
    ],
    "active": false,
-   "conjectural": true,
    "entity": {
     "name": "St Helena Bay",
     "wikidata": "Q2656096"
@@ -232,7 +256,7 @@
   {
    "id": "natal",
    "kind": "site",
-   "label": "Natal coast (named 25 Dec 1497)",
+   "label": "Natal coast (named near Christmas 1497)",
    "at": [
     31.2,
     -29.9
@@ -311,7 +335,7 @@
    ],
    "active": false,
    "entity": {
-    "name": "Calicut",
+    "name": "Kozhikode",
     "wikidata": "Q28729"
    },
    "side": "calicut"
@@ -328,8 +352,7 @@
    "entity": {
     "name": "Anjidiv Island",
     "wikidata": "Q3777329"
-   },
-   "side": "calicut"
+   }
   },
   {
    "id": "angra",
@@ -381,20 +404,20 @@
      11.25
     ],
     [
-     75.5002,
-     11.875
+     75.1012,
+     11.9254
     ],
     [
-     75.4,
-     12.5
+     74.6,
+     12.6
     ],
     [
-     74.9363,
-     13.2509
+     74.4012,
+     13.3168
     ],
     [
-     74.4697,
-     14.0009
+     74.2012,
+     14.0335
     ],
     [
      74.0,
@@ -485,8 +508,8 @@
   {
    "id": "cape-verde",
    "title": "By the Canaries and Cape Verde",
-   "time": "July–autumn 1497",
-   "narrative": "The fleet followed the track earlier Portuguese captains had worn along the Atlantic coast of Africa, calling at Tenerife and the Cape Verde Islands, then reached the coast of present-day Sierra Leone. The sources used here do not give the dates of these calls. This was familiar water, and the real gamble lay ahead: from here da Gama turned away from the land and stood out into the open ocean, to find the westerly winds of the South Atlantic that Dias had found in 1487.",
+   "time": "From 8 July 1497",
+   "narrative": "The fleet followed the track earlier Portuguese captains had worn along the Atlantic coast of Africa, by way of Tenerife and the Cape Verde Islands, then reached the coast of present-day Sierra Leone. This was familiar water, and the real gamble lay ahead: from here da Gama turned away from the land and stood out into the open ocean, to find the westerly winds of the South Atlantic that Dias had found in 1487.",
    "positions": {
     "armada": {
      "at": [
@@ -517,12 +540,16 @@
        30.0
       ],
       [
-       -16.4,
-       28.5
+       -16.05,
+       28.35
       ],
       [
        -19.5,
        22.0
+      ],
+      [
+       -21.6,
+       15.2
       ],
       [
        -23.5,
@@ -550,7 +577,7 @@
     "day": 8,
     "end": {
      "year": 1497,
-     "month": 10
+     "month": 8
     }
    },
    "camera": {
@@ -565,11 +592,6 @@
      "name": "Kingdom of Portugal",
      "wikidata": "Q45670",
      "show": true
-    },
-    {
-     "name": "Santiago",
-     "wikidata": "Q108448",
-     "role": "Cape Verde island on the route"
     }
    ],
    "features": {
@@ -634,84 +656,88 @@
        30.0
       ],
       [
-       -15.1395,
-       29.503
+       -15.0222,
+       29.452
       ],
       [
-       -15.7728,
-       29.003
+       -15.5388,
+       28.902
       ],
       [
-       -16.4,
-       28.5
+       -16.05,
+       28.35
       ],
       [
-       -16.8066,
-       27.6912
+       -16.5019,
+       27.5608
       ],
       [
-       -17.2072,
-       26.8813
+       -16.9473,
+       26.7702
       ],
       [
-       -17.6021,
-       26.0702
+       -17.3866,
+       25.9783
       ],
       [
-       -17.9915,
-       25.2581
+       -17.82,
+       25.185
       ],
       [
-       -18.3758,
-       24.445
+       -18.2478,
+       24.3905
       ],
       [
-       -18.7551,
-       23.6309
+       -18.6702,
+       23.5948
       ],
       [
-       -19.1298,
-       22.8159
+       -19.0875,
+       22.7979
       ],
       [
        -19.5,
        22.0
       ],
       [
-       -19.9161,
-       21.284
+       -19.7722,
+       21.1513
       ],
       [
-       -20.3281,
-       20.567
+       -20.0414,
+       20.3023
       ],
       [
-       -20.7363,
-       19.8491
+       -20.3076,
+       19.4528
       ],
       [
-       -21.1409,
-       19.1302
+       -20.571,
+       18.6029
       ],
       [
-       -21.5419,
-       18.4105
+       -20.8318,
+       17.7527
       ],
       [
-       -21.9395,
-       17.6899
+       -21.0901,
+       16.9021
       ],
       [
-       -22.334,
-       16.9685
+       -21.3462,
+       16.0512
       ],
       [
-       -22.7255,
-       16.2464
+       -21.6,
+       15.2
       ],
       [
-       -23.1141,
-       15.5235
+       -22.2341,
+       15.0684
+      ],
+      [
+       -22.8675,
+       14.9351
       ],
       [
        -23.5,
@@ -784,8 +810,8 @@
   {
    "id": "great-arc",
    "title": "The great arc through the South Atlantic",
-   "time": "Autumn to 4 November 1497",
-   "narrative": "From the Guinea coast da Gama sailed south across the equator, then curved southwest and finally southeast so as to pick up the westerlies and ride them back to Africa. The fleet spent more than three months out of sight of land and covered over 10,000 kilometres, by far the longest passage in open ocean made up to then. On 4 November 1497 the African coast came up again; the usual reading puts the landfall at St Helena Bay, north of the Cape.",
+   "time": "To 7 November 1497",
+   "narrative": "From the coast of present-day Sierra Leone da Gama took a course south into the open ocean, crossed the equator and went in search of the South Atlantic westerlies, which would carry him east to Africa. The fleet spent more than three months out of sight of land and covered over 10,000 kilometres, by far the longest passage without landfall made up to then. On 4 November 1497 it made landfall on the African coast, and on 7 November da Gama first set foot in South Africa at St Helena Bay, north of the Cape, where a skirmish with the Khoikhoi left him wounded in the thigh.",
    "positions": {
     "armada": {
      "at": [
@@ -859,7 +885,7 @@
     "end": {
      "year": 1497,
      "month": 11,
-     "day": 4
+     "day": 7
     }
    },
    "camera": {
@@ -878,7 +904,7 @@
     {
      "name": "St Helena Bay",
      "wikidata": "Q2656096",
-     "role": "usual site of the landfall, 4 Nov 1497"
+     "role": "da Gama first ashore in South Africa, 7 Nov 1497"
     }
    ],
    "features": {
@@ -940,84 +966,88 @@
        30.0
       ],
       [
-       -15.1395,
-       29.503
+       -15.0222,
+       29.452
       ],
       [
-       -15.7728,
-       29.003
+       -15.5388,
+       28.902
       ],
       [
-       -16.4,
-       28.5
+       -16.05,
+       28.35
       ],
       [
-       -16.8066,
-       27.6912
+       -16.5019,
+       27.5608
       ],
       [
-       -17.2072,
-       26.8813
+       -16.9473,
+       26.7702
       ],
       [
-       -17.6021,
-       26.0702
+       -17.3866,
+       25.9783
       ],
       [
-       -17.9915,
-       25.2581
+       -17.82,
+       25.185
       ],
       [
-       -18.3758,
-       24.445
+       -18.2478,
+       24.3905
       ],
       [
-       -18.7551,
-       23.6309
+       -18.6702,
+       23.5948
       ],
       [
-       -19.1298,
-       22.8159
+       -19.0875,
+       22.7979
       ],
       [
        -19.5,
        22.0
       ],
       [
-       -19.9161,
-       21.284
+       -19.7722,
+       21.1513
       ],
       [
-       -20.3281,
-       20.567
+       -20.0414,
+       20.3023
       ],
       [
-       -20.7363,
-       19.8491
+       -20.3076,
+       19.4528
       ],
       [
-       -21.1409,
-       19.1302
+       -20.571,
+       18.6029
       ],
       [
-       -21.5419,
-       18.4105
+       -20.8318,
+       17.7527
       ],
       [
-       -21.9395,
-       17.6899
+       -21.0901,
+       16.9021
       ],
       [
-       -22.334,
-       16.9685
+       -21.3462,
+       16.0512
       ],
       [
-       -22.7255,
-       16.2464
+       -21.6,
+       15.2
       ],
       [
-       -23.1141,
-       15.5235
+       -22.2341,
+       15.0684
+      ],
+      [
+       -22.8675,
+       14.9351
       ],
       [
        -23.5,
@@ -1458,8 +1488,8 @@
   {
    "id": "cape",
    "title": "The Cape and Mossel Bay",
-   "time": "November 1497",
-   "narrative": "From the landfall the fleet stood round the Cape of Good Hope, which Dias had named years before, and followed the south coast east to a bay that charts called Aguada de Sao Bras, the Watering Place of St Blaise, today Mossel Bay. There the storage ship was emptied and scuttled, so the remaining three could be fully crewed, and da Gama traded for cattle with the Khoikhoi, usually counted the first commerce between Europeans and the peoples of South Africa.",
+   "time": "November–December 1497",
+   "narrative": "From St Helena Bay the fleet stood round the Cape of Good Hope, which Dias is credited with naming the Cape of Storms before John II renamed it, and followed the south coast east to a bay that charts called Aguada de Sao Bras, the Watering Place of St Blaise, today Mossel Bay. There the storage ship was scuttled, as planned, and da Gama traded for cattle with the Khoikhoi, usually counted the first commerce between Europeans and the peoples of South Africa.",
    "positions": {
     "armada": {
      "at": [
@@ -1515,6 +1545,7 @@
    "date": {
     "year": 1497,
     "month": 11,
+    "day": 7,
     "end": {
      "year": 1497,
      "month": 12,
@@ -1607,84 +1638,88 @@
        30.0
       ],
       [
-       -15.1395,
-       29.503
+       -15.0222,
+       29.452
       ],
       [
-       -15.7728,
-       29.003
+       -15.5388,
+       28.902
       ],
       [
-       -16.4,
-       28.5
+       -16.05,
+       28.35
       ],
       [
-       -16.8066,
-       27.6912
+       -16.5019,
+       27.5608
       ],
       [
-       -17.2072,
-       26.8813
+       -16.9473,
+       26.7702
       ],
       [
-       -17.6021,
-       26.0702
+       -17.3866,
+       25.9783
       ],
       [
-       -17.9915,
-       25.2581
+       -17.82,
+       25.185
       ],
       [
-       -18.3758,
-       24.445
+       -18.2478,
+       24.3905
       ],
       [
-       -18.7551,
-       23.6309
+       -18.6702,
+       23.5948
       ],
       [
-       -19.1298,
-       22.8159
+       -19.0875,
+       22.7979
       ],
       [
        -19.5,
        22.0
       ],
       [
-       -19.9161,
-       21.284
+       -19.7722,
+       21.1513
       ],
       [
-       -20.3281,
-       20.567
+       -20.0414,
+       20.3023
       ],
       [
-       -20.7363,
-       19.8491
+       -20.3076,
+       19.4528
       ],
       [
-       -21.1409,
-       19.1302
+       -20.571,
+       18.6029
       ],
       [
-       -21.5419,
-       18.4105
+       -20.8318,
+       17.7527
       ],
       [
-       -21.9395,
-       17.6899
+       -21.0901,
+       16.9021
       ],
       [
-       -22.334,
-       16.9685
+       -21.3462,
+       16.0512
       ],
       [
-       -22.7255,
-       16.2464
+       -21.6,
+       15.2
       ],
       [
-       -23.1141,
-       15.5235
+       -22.2341,
+       15.0684
+      ],
+      [
+       -22.8675,
+       14.9351
       ],
       [
        -23.5,
@@ -2157,8 +2192,8 @@
   {
    "id": "natal",
    "title": "Past the Fish River into unknown water",
-   "time": "16–25 December 1497",
-   "narrative": "By 16 December the ships had passed the Great Fish River, where Dias had turned back, and entered waters no European had sailed. As Christmas drew near the crew named the coast Natal, a Portuguese word that recalls the birth of Christ. The fleet now ran northeast with the current along the shore of present-day South Africa and Mozambique, with the monsoon calendar of the Indian Ocean still ahead of it.",
+   "time": "December 1497",
+   "narrative": "By 16 December the ships had passed the Great Fish River, where Dias had anchored, and entered waters no European had sailed. As Christmas drew near the crew named the coast Natal, a Portuguese word that recalls the birth of Christ. The fleet now ran northeast along the shore of present-day South Africa and Mozambique, with the monsoon calendar of the Indian Ocean still ahead of it.",
    "positions": {
     "armada": {
      "at": [
@@ -2226,7 +2261,7 @@
     {
      "name": "Great Fish River",
      "wikidata": "Q1130009",
-     "role": "Dias's furthest point, passed 16 Dec"
+     "role": "where Dias had anchored; passed by 16 Dec"
     }
    ],
    "features": {
@@ -2291,84 +2326,88 @@
        30.0
       ],
       [
-       -15.1395,
-       29.503
+       -15.0222,
+       29.452
       ],
       [
-       -15.7728,
-       29.003
+       -15.5388,
+       28.902
       ],
       [
-       -16.4,
-       28.5
+       -16.05,
+       28.35
       ],
       [
-       -16.8066,
-       27.6912
+       -16.5019,
+       27.5608
       ],
       [
-       -17.2072,
-       26.8813
+       -16.9473,
+       26.7702
       ],
       [
-       -17.6021,
-       26.0702
+       -17.3866,
+       25.9783
       ],
       [
-       -17.9915,
-       25.2581
+       -17.82,
+       25.185
       ],
       [
-       -18.3758,
-       24.445
+       -18.2478,
+       24.3905
       ],
       [
-       -18.7551,
-       23.6309
+       -18.6702,
+       23.5948
       ],
       [
-       -19.1298,
-       22.8159
+       -19.0875,
+       22.7979
       ],
       [
        -19.5,
        22.0
       ],
       [
-       -19.9161,
-       21.284
+       -19.7722,
+       21.1513
       ],
       [
-       -20.3281,
-       20.567
+       -20.0414,
+       20.3023
       ],
       [
-       -20.7363,
-       19.8491
+       -20.3076,
+       19.4528
       ],
       [
-       -21.1409,
-       19.1302
+       -20.571,
+       18.6029
       ],
       [
-       -21.5419,
-       18.4105
+       -20.8318,
+       17.7527
       ],
       [
-       -21.9395,
-       17.6899
+       -21.0901,
+       16.9021
       ],
       [
-       -22.334,
-       16.9685
+       -21.3462,
+       16.0512
       ],
       [
-       -22.7255,
-       16.2464
+       -21.6,
+       15.2
       ],
       [
-       -23.1141,
-       15.5235
+       -22.2341,
+       15.0684
+      ],
+      [
+       -22.8675,
+       14.9351
       ],
       [
        -23.5,
@@ -2933,6 +2972,14 @@
        -18.0
       ],
       [
+       38.8,
+       -17.7
+      ],
+      [
+       40.5,
+       -16.3
+      ],
+      [
        40.9,
        -15.0
       ]
@@ -3028,84 +3075,88 @@
        30.0
       ],
       [
-       -15.1395,
-       29.503
+       -15.0222,
+       29.452
       ],
       [
-       -15.7728,
-       29.003
+       -15.5388,
+       28.902
       ],
       [
-       -16.4,
-       28.5
+       -16.05,
+       28.35
       ],
       [
-       -16.8066,
-       27.6912
+       -16.5019,
+       27.5608
       ],
       [
-       -17.2072,
-       26.8813
+       -16.9473,
+       26.7702
       ],
       [
-       -17.6021,
-       26.0702
+       -17.3866,
+       25.9783
       ],
       [
-       -17.9915,
-       25.2581
+       -17.82,
+       25.185
       ],
       [
-       -18.3758,
-       24.445
+       -18.2478,
+       24.3905
       ],
       [
-       -18.7551,
-       23.6309
+       -18.6702,
+       23.5948
       ],
       [
-       -19.1298,
-       22.8159
+       -19.0875,
+       22.7979
       ],
       [
        -19.5,
        22.0
       ],
       [
-       -19.9161,
-       21.284
+       -19.7722,
+       21.1513
       ],
       [
-       -20.3281,
-       20.567
+       -20.0414,
+       20.3023
       ],
       [
-       -20.7363,
-       19.8491
+       -20.3076,
+       19.4528
       ],
       [
-       -21.1409,
-       19.1302
+       -20.571,
+       18.6029
       ],
       [
-       -21.5419,
-       18.4105
+       -20.8318,
+       17.7527
       ],
       [
-       -21.9395,
-       17.6899
+       -21.0901,
+       16.9021
       ],
       [
-       -22.334,
-       16.9685
+       -21.3462,
+       16.0512
       ],
       [
-       -22.7255,
-       16.2464
+       -21.6,
+       15.2
       ],
       [
-       -23.1141,
-       15.5235
+       -22.2341,
+       15.0684
+      ],
+      [
+       -22.8675,
+       14.9351
       ],
       [
        -23.5,
@@ -3696,20 +3747,24 @@
        -18.0
       ],
       [
-       38.7468,
-       -17.4028
+       38.8,
+       -17.7
       ],
       [
-       39.2901,
-       -16.8042
+       39.3695,
+       -17.2349
       ],
       [
-       39.83,
-       -16.2041
+       39.9361,
+       -16.7682
       ],
       [
-       40.3666,
-       -15.6027
+       40.5,
+       -16.3
+      ],
+      [
+       40.7006,
+       -15.6501
       ],
       [
        40.9,
@@ -3853,84 +3908,88 @@
        30.0
       ],
       [
-       -15.1395,
-       29.503
+       -15.0222,
+       29.452
       ],
       [
-       -15.7728,
-       29.003
+       -15.5388,
+       28.902
       ],
       [
-       -16.4,
-       28.5
+       -16.05,
+       28.35
       ],
       [
-       -16.8066,
-       27.6912
+       -16.5019,
+       27.5608
       ],
       [
-       -17.2072,
-       26.8813
+       -16.9473,
+       26.7702
       ],
       [
-       -17.6021,
-       26.0702
+       -17.3866,
+       25.9783
       ],
       [
-       -17.9915,
-       25.2581
+       -17.82,
+       25.185
       ],
       [
-       -18.3758,
-       24.445
+       -18.2478,
+       24.3905
       ],
       [
-       -18.7551,
-       23.6309
+       -18.6702,
+       23.5948
       ],
       [
-       -19.1298,
-       22.8159
+       -19.0875,
+       22.7979
       ],
       [
        -19.5,
        22.0
       ],
       [
-       -19.9161,
-       21.284
+       -19.7722,
+       21.1513
       ],
       [
-       -20.3281,
-       20.567
+       -20.0414,
+       20.3023
       ],
       [
-       -20.7363,
-       19.8491
+       -20.3076,
+       19.4528
       ],
       [
-       -21.1409,
-       19.1302
+       -20.571,
+       18.6029
       ],
       [
-       -21.5419,
-       18.4105
+       -20.8318,
+       17.7527
       ],
       [
-       -21.9395,
-       17.6899
+       -21.0901,
+       16.9021
       ],
       [
-       -22.334,
-       16.9685
+       -21.3462,
+       16.0512
       ],
       [
-       -22.7255,
-       16.2464
+       -21.6,
+       15.2
       ],
       [
-       -23.1141,
-       15.5235
+       -22.2341,
+       15.0684
+      ],
+      [
+       -22.8675,
+       14.9351
       ],
       [
        -23.5,
@@ -4521,20 +4580,24 @@
        -18.0
       ],
       [
-       38.7468,
-       -17.4028
+       38.8,
+       -17.7
       ],
       [
-       39.2901,
-       -16.8042
+       39.3695,
+       -17.2349
       ],
       [
-       39.83,
-       -16.2041
+       39.9361,
+       -16.7682
       ],
       [
-       40.3666,
-       -15.6027
+       40.5,
+       -16.3
+      ],
+      [
+       40.7006,
+       -15.6501
       ],
       [
        40.9,
@@ -4608,7 +4671,7 @@
    "id": "malindi",
    "title": "Malindi and the pilot",
    "time": "14–24 April 1498",
-   "narrative": "On 14 April the fleet came to Malindi, whose rulers were at odds with Mombasa and welcomed the strangers. There da Gama hired a Gujarati pilot who knew how to use the monsoon winds to reach Kozhikode on India's southwest coast. A later tale names the pilot as the famed navigator Ibn Majid, but contemporary accounts put him elsewhere, and at seventy-seven he was too old. The fleet left Malindi on 24 April 1498.",
+   "narrative": "On 14 April the fleet came to Malindi, whose rulers were at odds with Mombasa and welcomed the strangers. There da Gama hired a Gujarati pilot who knew how to use the monsoon winds to reach Kozhikode on India's southwest coast. A now discredited tale names the pilot as the famed navigator Ibn Majid, but other contemporary accounts put him elsewhere, and at seventy-seven he was too old. The fleet left Malindi on 24 April 1498.",
    "positions": {
     "armada": {
      "at": [
@@ -4726,84 +4789,88 @@
        30.0
       ],
       [
-       -15.1395,
-       29.503
+       -15.0222,
+       29.452
       ],
       [
-       -15.7728,
-       29.003
+       -15.5388,
+       28.902
       ],
       [
-       -16.4,
-       28.5
+       -16.05,
+       28.35
       ],
       [
-       -16.8066,
-       27.6912
+       -16.5019,
+       27.5608
       ],
       [
-       -17.2072,
-       26.8813
+       -16.9473,
+       26.7702
       ],
       [
-       -17.6021,
-       26.0702
+       -17.3866,
+       25.9783
       ],
       [
-       -17.9915,
-       25.2581
+       -17.82,
+       25.185
       ],
       [
-       -18.3758,
-       24.445
+       -18.2478,
+       24.3905
       ],
       [
-       -18.7551,
-       23.6309
+       -18.6702,
+       23.5948
       ],
       [
-       -19.1298,
-       22.8159
+       -19.0875,
+       22.7979
       ],
       [
        -19.5,
        22.0
       ],
       [
-       -19.9161,
-       21.284
+       -19.7722,
+       21.1513
       ],
       [
-       -20.3281,
-       20.567
+       -20.0414,
+       20.3023
       ],
       [
-       -20.7363,
-       19.8491
+       -20.3076,
+       19.4528
       ],
       [
-       -21.1409,
-       19.1302
+       -20.571,
+       18.6029
       ],
       [
-       -21.5419,
-       18.4105
+       -20.8318,
+       17.7527
       ],
       [
-       -21.9395,
-       17.6899
+       -21.0901,
+       16.9021
       ],
       [
-       -22.334,
-       16.9685
+       -21.3462,
+       16.0512
       ],
       [
-       -22.7255,
-       16.2464
+       -21.6,
+       15.2
       ],
       [
-       -23.1141,
-       15.5235
+       -22.2341,
+       15.0684
+      ],
+      [
+       -22.8675,
+       14.9351
       ],
       [
        -23.5,
@@ -5394,20 +5461,24 @@
        -18.0
       ],
       [
-       38.7468,
-       -17.4028
+       38.8,
+       -17.7
       ],
       [
-       39.2901,
-       -16.8042
+       39.3695,
+       -17.2349
       ],
       [
-       39.83,
-       -16.2041
+       39.9361,
+       -16.7682
       ],
       [
-       40.3666,
-       -15.6027
+       40.5,
+       -16.3
+      ],
+      [
+       40.7006,
+       -15.6501
       ],
       [
        40.9,
@@ -5489,7 +5560,7 @@
    "id": "crossing",
    "title": "Across the Indian Ocean on the monsoon",
    "time": "24 April–20 May 1498",
-   "narrative": "With the pilot aboard and the summer monsoon at their backs, the Portuguese struck out across the Arabian Sea from Malindi. The crossing took only 23 days. On 20 May 1498 the fleet anchored at Kappadu, near Kozhikode, on the Malabar coast of present-day Kerala, ten months and twelve days out of Lisbon. It had accomplished what Portuguese captains had been trying to do for decades.",
+   "narrative": "With the pilot aboard and the summer monsoon at their backs, the Portuguese struck out across the Indian Ocean from Malindi. The crossing took only 23 days. On 20 May 1498 the fleet anchored at Kappadu, near Kozhikode, on the Malabar coast of present-day Kerala. It had accomplished what sailors had been trying to do for decades.",
    "positions": {
     "armada": {
      "at": [
@@ -5619,84 +5690,88 @@
        30.0
       ],
       [
-       -15.1395,
-       29.503
+       -15.0222,
+       29.452
       ],
       [
-       -15.7728,
-       29.003
+       -15.5388,
+       28.902
       ],
       [
-       -16.4,
-       28.5
+       -16.05,
+       28.35
       ],
       [
-       -16.8066,
-       27.6912
+       -16.5019,
+       27.5608
       ],
       [
-       -17.2072,
-       26.8813
+       -16.9473,
+       26.7702
       ],
       [
-       -17.6021,
-       26.0702
+       -17.3866,
+       25.9783
       ],
       [
-       -17.9915,
-       25.2581
+       -17.82,
+       25.185
       ],
       [
-       -18.3758,
-       24.445
+       -18.2478,
+       24.3905
       ],
       [
-       -18.7551,
-       23.6309
+       -18.6702,
+       23.5948
       ],
       [
-       -19.1298,
-       22.8159
+       -19.0875,
+       22.7979
       ],
       [
        -19.5,
        22.0
       ],
       [
-       -19.9161,
-       21.284
+       -19.7722,
+       21.1513
       ],
       [
-       -20.3281,
-       20.567
+       -20.0414,
+       20.3023
       ],
       [
-       -20.7363,
-       19.8491
+       -20.3076,
+       19.4528
       ],
       [
-       -21.1409,
-       19.1302
+       -20.571,
+       18.6029
       ],
       [
-       -21.5419,
-       18.4105
+       -20.8318,
+       17.7527
       ],
       [
-       -21.9395,
-       17.6899
+       -21.0901,
+       16.9021
       ],
       [
-       -22.334,
-       16.9685
+       -21.3462,
+       16.0512
       ],
       [
-       -22.7255,
-       16.2464
+       -21.6,
+       15.2
       ],
       [
-       -23.1141,
-       15.5235
+       -22.2341,
+       15.0684
+      ],
+      [
+       -22.8675,
+       14.9351
       ],
       [
        -23.5,
@@ -6287,20 +6362,24 @@
        -18.0
       ],
       [
-       38.7468,
-       -17.4028
+       38.8,
+       -17.7
       ],
       [
-       39.2901,
-       -16.8042
+       39.3695,
+       -17.2349
       ],
       [
-       39.83,
-       -16.2041
+       39.9361,
+       -16.7682
       ],
       [
-       40.3666,
-       -15.6027
+       40.5,
+       -16.3
+      ],
+      [
+       40.7006,
+       -15.6501
       ],
       [
        40.9,
@@ -6562,7 +6641,7 @@
    "id": "calicut",
    "title": "Calicut: poor gifts, no treaty",
    "time": "20 May–29 August 1498",
-   "narrative": "The Zamorin of Kozhikode, then at his second capital of Ponnani, came back to receive the visitors, and a procession of some 3,000 armed Nairs met da Gama. The meeting settled nothing. The gifts from Manuel I, cloth, hats, coral and sugar among them, struck the court as trivial, Muslim merchants painted the Portuguese as mere pirates, and the Zamorin demanded customs duty in gold. Refused leave to put a factor ashore, da Gama sailed off with several Nairs and sixteen fishermen taken by force.",
+   "narrative": "The Zamorin of Kozhikode, then at his second capital of Ponnani, came back to receive the visitors, and a procession of at least 3,000 armed Nairs met da Gama. The meeting settled nothing. The gifts from Manuel I, cloth, hats, coral and sugar among them, struck the court as trivial, Muslim merchants painted the Portuguese as mere pirates, and the Zamorin demanded customs duty, preferably in gold. Refused leave to put a factor ashore, da Gama sailed off with a few Nairs and sixteen fishermen taken by force.",
    "positions": {
     "armada": {
      "at": [
@@ -6603,7 +6682,7 @@
     {
      "name": "Zamorin of Calicut",
      "wikidata": "Q2122988",
-     "role": "received da Gama, May 1498"
+     "role": "received da Gama, 1498"
     }
    ]
   },
@@ -6611,7 +6690,7 @@
    "id": "anjediva",
    "title": "Leaving Kozhikode, waiting at Anjediva",
    "time": "29 August–3 October 1498",
-   "narrative": "Da Gama sailed from Kozhikode on 29 August 1498, eager to be home, and ignored local knowledge of the winds: the monsoon was still blowing toward the shore. The fleet crept north along the Indian coast and anchored at the island of Anjediva. It started across the ocean only on 3 October, with the winter monsoon not yet in place, and that choice would cost the expedition dear.",
+   "narrative": "Da Gama sailed from Kozhikode on 29 August 1498, eager to be home, and ignored local knowledge of the winds: the monsoon was still blowing toward the shore. The fleet crept north along the Indian coast and anchored at the island of Anjediva, which da Gama claimed for the Portuguese crown on 24 September. It started across the ocean only on 3 October, with the winter monsoon not yet in place, and that choice would cost the expedition dear.",
    "positions": {
     "armada": {
      "at": [
@@ -6630,8 +6709,8 @@
        11.303959
       ],
       [
-       75.4,
-       12.5
+       74.6,
+       12.6
       ],
       [
        74.0,
@@ -6682,20 +6761,20 @@
        11.25
       ],
       [
-       75.5002,
-       11.875
+       75.1012,
+       11.9254
       ],
       [
-       75.4,
-       12.5
+       74.6,
+       12.6
       ],
       [
-       74.9363,
-       13.2509
+       74.4012,
+       13.3168
       ],
       [
-       74.4697,
-       14.0009
+       74.2012,
+       14.0335
       ],
       [
        74.0,
@@ -6707,9 +6786,9 @@
   },
   {
    "id": "scurvy-crossing",
-   "title": "Ninety days against the wind",
+   "title": "More than ninety days against the wind",
    "time": "3 October 1498–2 January 1499",
-   "narrative": "The westward crossing was a different voyage from the outward one. In the summer monsoon the fleet had made the passage in 23 days; against the unready winter wind it took more than 90. Land appeared again only on 2 January 1499, when the ships passed Mogadishu, a large city under the influence of the Ajuran Empire, whose four- and five-storey houses, palaces and cylindrical minarets the expedition's anonymous diarist noted. The fleet did not stop.",
+   "narrative": "The westward crossing was a different voyage from the outward one. With the summer monsoon the fleet had made the passage in 23 days; now, sailing against the wind before the winter monsoon had set in, it took more than 90. Land appeared again only on 2 January 1499, when the ships passed Mogadishu, a large city under the influence of the Ajuran Empire, whose four- and five-storey houses, palaces and cylindrical minarets the expedition's anonymous diarist noted. The fleet did not stop.",
    "positions": {
     "armada": {
      "at": [
@@ -6791,20 +6870,20 @@
        11.25
       ],
       [
-       75.5002,
-       11.875
+       75.1012,
+       11.9254
       ],
       [
-       75.4,
-       12.5
+       74.6,
+       12.6
       ],
       [
-       74.9363,
-       13.2509
+       74.4012,
+       13.3168
       ],
       [
-       74.4697,
-       14.0009
+       74.2012,
+       14.0335
       ],
       [
        74.0,
@@ -7011,7 +7090,7 @@
       40.204966,
       -3.59966
      ],
-     "text": "Sao Rafael scuttled (site unrecorded)",
+     "text": "Sao Rafael scuttled (site approximate)",
      "kind": "event"
     }
    ],
@@ -7047,20 +7126,20 @@
        11.25
       ],
       [
-       75.5002,
-       11.875
+       75.1012,
+       11.9254
       ],
       [
-       75.4,
-       12.5
+       74.6,
+       12.6
       ],
       [
-       74.9363,
-       13.2509
+       74.4012,
+       13.3168
       ],
       [
-       74.4697,
-       14.0009
+       74.2012,
+       14.0335
       ],
       [
        74.0,
@@ -7262,7 +7341,7 @@
    "id": "return-cape",
    "title": "Back round the Cape",
    "time": "January–April 1499",
-   "narrative": "After Malindi the passage was easier. By early March 1499 the two ships were at Mossel Bay again, and on 20 March they doubled the Cape of Good Hope in the opposite direction, reaching the west coast of Africa by 25 April. The diary of the expedition ends abruptly at about this point, so the rest of the homecoming is pieced together from other sources. The fleet sailed north with the trades toward Cape Verde, much as the outward track had gone in reverse.",
+   "narrative": "After Malindi the passage was easier. By early March 1499 the two ships were at Mossel Bay again, and on 20 March they doubled the Cape of Good Hope in the opposite direction, reaching the west coast of Africa by 25 April. The diary of the expedition ends abruptly at about this point, so the rest of the homecoming is pieced together from other sources.",
    "positions": {
     "armada": {
      "at": [
@@ -7299,6 +7378,14 @@
       [
        40.9,
        -15.0
+      ],
+      [
+       40.5,
+       -16.3
+      ],
+      [
+       38.8,
+       -17.7
       ],
       [
        38.2,
@@ -7418,20 +7505,20 @@
        11.25
       ],
       [
-       75.5002,
-       11.875
+       75.1012,
+       11.9254
       ],
       [
-       75.4,
-       12.5
+       74.6,
+       12.6
       ],
       [
-       74.9363,
-       13.2509
+       74.4012,
+       13.3168
       ],
       [
-       74.4697,
-       14.0009
+       74.2012,
+       14.0335
       ],
       [
        74.0,
@@ -7690,20 +7777,24 @@
        -15.0
       ],
       [
-       40.3666,
-       -15.6027
+       40.7006,
+       -15.6501
       ],
       [
-       39.83,
-       -16.2041
+       40.5,
+       -16.3
       ],
       [
-       39.2901,
-       -16.8042
+       39.9361,
+       -16.7682
       ],
       [
-       38.7468,
-       -17.4028
+       39.3695,
+       -17.2349
+      ],
+      [
+       38.8,
+       -17.7
       ],
       [
        38.2,
@@ -7953,7 +8044,7 @@
    "id": "split-at-cape-verde",
    "title": "The ships part at Cape Verde",
    "time": "April–August 1499",
-   "narrative": "Pieced together from later accounts, the fleet reached Cape Verde, where the Berrio under Nicolau Coelho went ahead alone and reached Lisbon on 10 July 1499, bringing Manuel I the news at Sintra. Paulo da Gama had fallen gravely ill, and Vasco stayed with him on Santiago, giving the Sao Gabriel to his clerk Joao de Sa, who reached Lisbon in late July or early August. The two brothers took a Guinea caravel; Paulo died on the way and was buried at Angra, in the Azores.",
+   "narrative": "Pieced together from other accounts, the fleet seems to have reached Cape Verde, where the Berrio under Nicolau Coelho went ahead alone and reached Lisbon on 10 July 1499, bringing Manuel I the news at Sintra. Paulo da Gama had fallen gravely ill, and Vasco stayed with him on Santiago, giving the Sao Gabriel to his clerk Joao de Sa, who reached Lisbon in late July or early August. The two brothers took a Guinea caravel; Paulo died on the way and was buried at Angra, in the Azores.",
    "positions": {
     "armada": {
      "state": "hidden"
@@ -7987,12 +8078,16 @@
        14.8
       ],
       [
+       -21.6,
+       15.2
+      ],
+      [
        -19.5,
        22.0
       ],
       [
-       -16.4,
-       28.5
+       -16.05,
+       28.35
       ],
       [
        -14.5,
@@ -8022,12 +8117,16 @@
        14.8
       ],
       [
+       -21.6,
+       15.2
+      ],
+      [
        -19.5,
        22.0
       ],
       [
-       -16.4,
-       28.5
+       -16.05,
+       28.35
       ],
       [
        -14.5,
@@ -8055,6 +8154,14 @@
       [
        -23.5,
        14.8
+      ],
+      [
+       -24.1,
+       15.0
+      ],
+      [
+       -23.6,
+       16.5
       ],
       [
        -24.5,
@@ -8116,20 +8223,20 @@
        11.25
       ],
       [
-       75.5002,
-       11.875
+       75.1012,
+       11.9254
       ],
       [
-       75.4,
-       12.5
+       74.6,
+       12.6
       ],
       [
-       74.9363,
-       13.2509
+       74.4012,
+       13.3168
       ],
       [
-       74.4697,
-       14.0009
+       74.2012,
+       14.0335
       ],
       [
        74.0,
@@ -8388,20 +8495,24 @@
        -15.0
       ],
       [
-       40.3666,
-       -15.6027
+       40.7006,
+       -15.6501
       ],
       [
-       39.83,
-       -16.2041
+       40.5,
+       -16.3
       ],
       [
-       39.2901,
-       -16.8042
+       39.9361,
+       -16.7682
       ],
       [
-       38.7468,
-       -17.4028
+       39.3695,
+       -17.2349
+      ],
+      [
+       38.8,
+       -17.7
       ],
       [
        38.2,
@@ -8860,84 +8971,88 @@
        14.8
       ],
       [
-       -23.1141,
-       15.5235
+       -22.8675,
+       14.9351
       ],
       [
-       -22.7255,
-       16.2464
+       -22.2341,
+       15.0684
       ],
       [
-       -22.334,
-       16.9685
+       -21.6,
+       15.2
       ],
       [
-       -21.9395,
-       17.6899
+       -21.3462,
+       16.0512
       ],
       [
-       -21.5419,
-       18.4105
+       -21.0901,
+       16.9021
       ],
       [
-       -21.1409,
-       19.1302
+       -20.8318,
+       17.7527
       ],
       [
-       -20.7363,
-       19.8491
+       -20.571,
+       18.6029
       ],
       [
-       -20.3281,
-       20.567
+       -20.3076,
+       19.4528
       ],
       [
-       -19.9161,
-       21.284
+       -20.0414,
+       20.3023
+      ],
+      [
+       -19.7722,
+       21.1513
       ],
       [
        -19.5,
        22.0
       ],
       [
-       -19.1298,
-       22.8159
+       -19.0875,
+       22.7979
       ],
       [
-       -18.7551,
-       23.6309
+       -18.6702,
+       23.5948
       ],
       [
-       -18.3758,
-       24.445
+       -18.2478,
+       24.3905
       ],
       [
-       -17.9915,
-       25.2581
+       -17.82,
+       25.185
       ],
       [
-       -17.6021,
-       26.0702
+       -17.3866,
+       25.9783
       ],
       [
-       -17.2072,
-       26.8813
+       -16.9473,
+       26.7702
       ],
       [
-       -16.8066,
-       27.6912
+       -16.5019,
+       27.5608
       ],
       [
-       -16.4,
-       28.5
+       -16.05,
+       28.35
       ],
       [
-       -15.7728,
-       29.003
+       -15.5388,
+       28.902
       ],
       [
-       -15.1395,
-       29.503
+       -15.0222,
+       29.452
       ],
       [
        -14.5,
@@ -8997,15 +9112,16 @@
   },
   {
    "id": "homecoming",
-   "title": "Home with two ships",
-   "time": "29 August 1499",
-   "narrative": "Da Gama reached Lisbon on 29 August 1499 by Barros's account, others give 8 or 18 September, and was welcomed as a hero with a procession and festivities. The cost was heavy: two of four ships and more than half the men were lost, and the main goal of a trade treaty with Kozhikode had failed. But the few spices brought home showed what a direct sea route could earn, and yearly Portuguese India fleets followed.",
+   "title": "Da Gama home in Lisbon",
+   "time": "Late August or September 1499",
+   "narrative": "After lingering at Angra in mourning, da Gama took passage on an Azorean caravel. He reached Lisbon on 29 August 1499 by Barros's account, others give 8 or 18 September, and was welcomed as a hero with a procession and festivities. The cost was heavy: two of four ships and more than half the men were lost, and the main goal of a trade treaty with Kozhikode had failed. But the few spices brought home showed what a direct sea route could earn, and yearly Portuguese India fleets followed.",
    "positions": {
     "gama-party": {
      "at": [
       -9.323037,
       38.625034
-     ]
+     ],
+     "label": "Vasco da Gama"
     }
    },
    "moves": [
@@ -9060,7 +9176,7 @@
     {
      "name": "Lisbon",
      "wikidata": "Q597",
-     "role": "arrival, 29 Aug 1499"
+     "role": "da Gama's arrival, 29 Aug (Barros) or Sep 1499"
     },
     {
      "name": "Portuguese India Armadas",

@@ -85,7 +85,7 @@ OXUS = (66.0, 37.3)                    # conjectural crossing
 SAMARKAND = (66.97583, 39.65472)
 CYROPOLIS = (68.64, 39.91)             # conjectural (Wikidata point is Balkh's)
 KHUJAND = (69.61912, 40.28422)
-SOGDIAN_ROCK = (69.4, 40.4)            # conjectural (article: near Samarkand)
+SOGDIAN_ROCK = (67.3, 39.45)           # conjectural: near Samarkand (Wikidata point by Khujand not used)
 KUNAR = (71.0, 34.9)                   # conjectural, Cophen campaign
 SWAT = (72.4, 34.8)                    # conjectural, Massaga and Ora
 AORNOS = (72.8, 34.6)                  # conjectural: Pir-Sar (Wikidata point is on the plain)
@@ -114,7 +114,7 @@ S_PERSIA = [GAUGAMELA, ARBELA, (44.3, 34.5), BABYLON, (46.5, 32.7), SUSA, (49.7,
 S_PURSUIT = [PERSEPOLIS, PASARGADAE, (51.4, 32.0), (50.2, 33.6), ECBATANA, (50.0, 35.3), (52.2, 35.7), HECATOMPYLOS]
 S_EAST = [HECATOMPYLOS, (56.5, 36.7), (59.0, 36.3), HERAT, PHRADA, (63.8, 31.7), KANDAHAR, (67.0, 32.7), (68.6, 33.8), KABUL,
           (69.2, 35.1), KHAWAK, (68.2, 36.5), BACTRA]
-S_SOGDIA = [BACTRA, OXUS, (66.5, 38.5), SAMARKAND, (68.2, 39.7), CYROPOLIS, KHUJAND, SOGDIAN_ROCK]
+S_SOGDIA = [BACTRA, OXUS, (66.5, 38.5), SAMARKAND, (68.2, 39.7), CYROPOLIS, KHUJAND, (68.4, 39.55), SOGDIAN_ROCK]
 S_COPHEN = [SOGDIAN_ROCK, (68.2, 38.2), (68.6, 36.8), KHAWAK, (69.3, 35.0), KUNAR, SWAT, AORNOS, HUND, TAXILA]
 S_HYDASPES = [TAXILA, HYDASPES, (74.4, 32.1), HYPHASIS]
 S_INDUS = [HYPHASIS, (74.2, 32.2), HYDASPES, (73.0, 31.6), MALLI, MULTAN, (70.5, 28.95), (69.6, 27.4), PATTALA]
@@ -122,9 +122,9 @@ S_GEDROSIA = [PATTALA, (67.5, 25.8), LAS_BELA, (64.4, 26.2), (62.4, 26.2), BAMPU
 S_RETURN = [KERMAN, PASARGADAE, (50.5, 31.4), SUSA, (46.5, 33.0), OPIS, (46.4, 34.2), ECBATANA, (46.0, 33.8), (44.8, 32.9), BABYLON]
 
 CRATERUS = [(68.9, 26.8), (67.0, 30.2), KANDAHAR, (62.2, 31.5), (60.0, 30.2), KERMAN]   # conjectural
-NEARCHUS = [(68.0, 24.2), (66.6, 24.5), (64.0, 24.9), (62.2, 24.9), (60.0, 25.0), (58.0, 25.5), (56.6, 26.4),
-            (54.5, 26.4), (52.0, 27.2), (50.4, 28.4), (49.4, 29.3), (48.8, 29.8)]         # conjectural
-FLEET_TYRE = [(26.3, 40.1), (25.2, 38.5), (26.4, 36.6), (29.5, 35.2), (33.0, 34.4), (34.9, 33.3)]   # conjectural
+NEARCHUS = [(68.0, 24.2), (66.6, 24.5), (64.0, 24.9), (62.2, 24.9), (60.0, 25.0), (58.0, 25.45), (57.1, 25.6),
+            (56.85, 26.3), (56.6, 26.6), (55.6, 26.45), (54.5, 26.4), (52.0, 27.2), (50.4, 28.4), (49.4, 29.3), (48.8, 29.8)]         # conjectural
+FLEET_TYRE = [(34.05, 35.1), (34.5, 34.2), (34.9, 33.3)]   # conjectural: the Cypriot ships, the largest contingent
 
 
 def _line(*segments: list) -> list:
@@ -190,8 +190,12 @@ MACEDON = ("Macedon", "Q83958")
 ACHAEMENID = ("Achaemenid Empire", "Q389688")
 
 
-def polities(macedon_role: str | None = None, persia_role: str | None = None) -> list[dict]:
-    return [ent(*MACEDONIAN_EMPIRE, role=macedon_role, show=True), ent(*ACHAEMENID, role=persia_role, show=True)]
+def polities(macedon_role: str | None = None, persia_role: str | None = None, persia: bool = True) -> list[dict]:
+    """The two polities; `persia=False` after the Achaemenid Empire's fall (330) and Bessus's end."""
+    out = [ent(*MACEDONIAN_EMPIRE, role=macedon_role, show=True)]
+    if persia:
+        out.append(ent(*ACHAEMENID, role=persia_role, show=True))
+    return out
 
 
 def build() -> dict:
@@ -233,8 +237,8 @@ def build() -> dict:
 
     # 2 ── spring 334
     st.step("granicus", "Across the Hellespont: the Granicus", "Spring 334 BC", """
-        In 334 BC Alexander crossed the Hellespont with some 48,000 foot and 6,000 horse, throwing a spear into
-        Asian soil to claim the continent. The Persian satraps of western Asia Minor gathered at Zelea and
+        In 334 BC Alexander took his army across the Hellespont, a crossing that needed more than a hundred
+        triremes, and threw a spear into Asian soil to claim the continent. The Persian satraps of western Asia Minor gathered at Zelea and
         offered battle on the east bank of the Granicus, against the advice of the Greek mercenary Memnon of
         Rhodes, who wanted the land burned in front of the invader. Alexander attacked at once, led his
         cavalry across, was stunned by an axe-blow and saved by Cleitus the Black, then broke the Persian centre.
@@ -281,10 +285,10 @@ def build() -> dict:
     st.step("issus", "Gordium, the Taurus and Issus", "333 BC", """
         Leaving Pamphylia, Alexander went inland to Gordium, the old Phrygian capital, where he cut the knot that
         legend said only the future master of Asia could undo. He marched through Cappadocia and passed the
-        narrow Taurus defile, left almost unguarded, then fell ill after plunging into a freezing stream near
-        Tarsus. Memnon had died, and Darius III took the field himself and cut Alexander's line of supply by a
-        northern route. Alexander countermarched and in November 333 beat him on the narrow plain at the
-        Pinarus. Darius abandoned his chariot and fled, leaving his mother, wife and children and a vast
+        narrow Taurus defile, left almost unguarded, then fell ill after plunging into an ice-cold stream that
+        flowed from the mountain. Memnon had died, and Darius III took personal command and marched behind
+        Alexander's advance to cut his line of supply. Alexander countermarched and in November 333 beat him
+        near the mouth of the Pinarus. Darius abandoned his chariot and fled, leaving his mother, wife and children and a vast
         treasure behind.""",
         date=when(-333, 1, end=(-333, 11, 5)), camera={"center": [33.4, 38.0], "zoom": 5.8},
         entities=polities("pushing through Cilicia", "Darius takes the field")
@@ -303,11 +307,12 @@ def build() -> dict:
 
     # 5 ── 332
     st.step("tyre-gaza", "Tyre and Gaza", "January–October 332 BC", """
-        Darius offered half his empire and a ransom for his family; Alexander answered that he alone now
-        divided Asia. He took the Phoenician coast, but Tyre, on its island, closed its gates. Alexander built a
-        causeway about a kilometre long, lost his towers to a fireship, and then gathered a fleet, 80 Phoenician
-        ships that changed sides, 120 from Cyprus and 23 from Ionia, and stormed the city from both landward
-        and sea in July. Thousands were sold into slavery. In October Gaza, a hilltop fortress held by the
+        Darius offered a ransom for his family and a share of his lands; Alexander answered that as king of
+        Asia he alone decided territorial divisions. He took the Phoenician coast, but Tyre, on its island,
+        closed its gates. Alexander built a causeway about a kilometre long, lost his towers to a fireship, and
+        then gathered a fleet, 80 Phoenician ships that changed sides, 120 from Cyprus and 23 from Ionia. In
+        July the wall was breached, and his troops stormed the city while his ships bombarded it from all
+        sides. Thousands were sold into slavery. In October Gaza, a hilltop fortress held by the
         eunuch Batis, fell after three failed assaults and a shoulder wound to Alexander, and its people were
         killed or enslaved.""",
         date=when(-332, 1, end=(-332, 10)), camera={"center": [35.2, 33.0], "zoom": 5.8},
@@ -324,19 +329,19 @@ def build() -> dict:
     st.hide("darius")
     st.put("alexander", state="ready")
     march("alexander", S_LEVANT, _p(GAZA, east=8_000, north=8_000), "down the Phoenician coast")
-    st.put("alexander-fleet", start=_p(ABYDOS, east=-8_000, north=-6_000), move="sail", via=FLEET_TYRE[1:-1],
-           at=_p(TYRE, east=-9_000, north=0), mlabel="fleets join him at Tyre")
+    st.put("alexander-fleet", start=FLEET_TYRE[0], move="sail", via=FLEET_TYRE[1:-1],
+           at=_p(TYRE, east=-9_000, north=0), mlabel="ships from Cyprus, Phoenicia and Ionia join him")
     conj()
-    st.note(_p(TYRE, east=40_000, north=-30_000), "Causeway built; Tyre stormed from land and sea", "capture")
+    st.note(_p(TYRE, east=40_000, north=-30_000), "Causeway built; Tyre stormed through a breach", "capture")
 
     # 6 ── winter 332-331
     st.step("egypt", "Egypt, Alexandria and Siwa", "Winter 332–331 BC", """
-        Egypt received Alexander as a liberator. At Memphis he sacrificed to the gods and was crowned in the
-        temple of Ptah; he left Macedonians in most high offices and set a Greek, Cleomenes of Naucratis, over
-        the taxes. On the coast he planned a new city, Alexandria, destined to be the capital of the Ptolemies.
-        He then made the journey into the Libyan desert to the oracle of Amun at the Siwa Oasis, where he was
-        hailed as the god's son, a claim he used often afterwards. In early 331 BC he left Egypt, with the
-        Persian navy denied the whole eastern Mediterranean coast.""",
+        Egypt received Alexander as a liberator. At Memphis he sacrificed to the gods; he left Macedonians in
+        most high offices and set Cleomenes of Naucratis over the taxes. On the coast he planned a new city,
+        Alexandria, destined to be the capital of the Ptolemies. He made the journey into the Libyan desert to
+        the oracle of Amun at the Siwa Oasis, where he was hailed as the god's son, a claim he used often
+        afterwards; after the trip to Siwa he was crowned in the temple of Ptah at Memphis. In early 331 BC he
+        left Egypt, with the Persian navy denied the whole eastern Mediterranean coast.""",
         date=when(-332, 11, end=(-331, 3)), camera={"center": [30.0, 30.6], "zoom": 5.8},
         entities=polities("welcomed as pharaoh", "Egypt lost")
         + [ent("Alexandria", "Q87", role="founded 331"), ent("Memphis", "Q5715", role="crowned at the temple of Ptah"),
@@ -354,9 +359,9 @@ def build() -> dict:
     # 7 ── spring-1 October 331
     st.step("gaugamela", "To the Tigris: Gaugamela", "Spring – 1 October 331 BC", """
         Leaving Egypt, Alexander went back up the coast and east across Syria, and crossed the Euphrates and
-        the Tigris without opposition. Darius had spent two years raising the largest army he could from the
-        far provinces, including cavalry from the eastern satraps and war elephants, and waited on open ground
-        in what is now Iraqi Kurdistan. On 1 October 331 the Macedonians advanced against his centre, the
+        the Tigris without opposition. Darius had built up a massive army drawn from the far reaches of his
+        empire, including the finest cavalry of the eastern satrapies and war elephants, and waited on ground
+        cleared for his chariots in what is now Iraqi Kurdistan. On 1 October 331 the Macedonians advanced against his centre, the
         chariots were intercepted and rendered useless, and a wedge led by Alexander struck the weakened
         Persian line. Darius fled with a small core. The Persian baggage and 4,000 talents fell into Macedonian
         hands.""",
@@ -368,14 +373,12 @@ def build() -> dict:
         st.state(fid, active=True, state="contested")
     st.state("empire", area=R7)
     st.state("alexander-march", line=_line(S_BALKAN, S_HELLESPONT, S_COAST, S_GORDIUM, S_LEVANT, S_EGYPT, S_MESO))
-    st.put("darius", start=_p(GAUGAMELA, east=-30_000, north=40_000), move="advance", via=[], at=_p(GAUGAMELA, east=12_000, north=10_000), state="engaged")
-    st.hide("darius")
     st.put("darius", at=_p(GAUGAMELA, east=12_000, north=10_000), state="routed")
     march("alexander", S_MESO, _p(GAUGAMELA, east=-8_000, north=-4_000), "through Syria, over the Euphrates and Tigris", state="engaged")
 
     # 8 ── October 331 - January 330
-    st.step("persepolis", "Babylon, Susa and the Persian Gate", "October 331 – January 330 BC", """
-        After Gaugamela Alexander followed the king to Arbela, then took Babylon, which opened to him, and
+    st.step("persepolis", "Babylon, Susa and the Persian Gate", "October 331 – winter 330 BC", """
+        After Gaugamela Alexander followed the king to Arbela, then entered Babylon and took
         Susa, where he found some 50,000 talents of treasure. At Susa he divided the army: Parmenion took half
         along the Royal Road, while Alexander took the direct route into Persis. After beating the Uxians he
         walked without scouts into an ambush at the Persian Gate, where the satrap Ariobarzanes rained boulders
@@ -383,17 +386,17 @@ def build() -> dict:
         defenders and broke through, then hurried on to Persepolis before the garrison could loot the treasury.""",
         date=when(-331, 10, end=(-330, 1)), camera={"center": [48.5, 31.8], "zoom": 5.9},
         entities=polities("Babylon, Susa and Persis taken", "heartland lost")
-        + [ent("Battle of the Persian Gates", "Q112016", role="Ariobarzanes' stand, January 330"),
-           ent("Babylon", "Q5684", role="opened its gates"), ent("Susa", "Q180773", role="treasure of about 50,000 talents"),
-           ent("Persepolis", "Q129072", role="ceremonial capital"), ent("Battle of the Uxian Defile", "Q15197556", role="Uxians beaten, winter 331"),
+        + [ent("Battle of the Persian Gates", "Q112016", role="Ariobarzanes' stand, winter 330"),
+           ent("Babylon", "Q5684", role="entered by Alexander, 331"), ent("Susa", "Q180773", role="treasure of about 50,000 talents"),
+           ent("Persepolis", "Q129072", role="ceremonial capital"), ent("Battle of the Uxian Defile", "Q15197556", role="Uxians beaten, 331"),
            ent("Ariobarzanes of Persis", "Q1401199", role="held the pass for a month"),
            ent("Parmenion", "Q296233", role="took half the army by the Royal Road")])
     st.state("gaugamela", state=None)
     for fid in ("babylon", "susa", "persepolis", "persian-gate"):
         st.state(fid, active=True)
-    st.state("babylon", state="captured", held_by="macedon", label="Babylon (opened to Alexander)")
+    st.state("babylon", state="captured", held_by="macedon", label="Babylon (entered, 331)")
     st.state("susa", state="captured", held_by="macedon", label="Susa (treasury taken)")
-    st.state("persepolis", state="captured", held_by="macedon", label="Persepolis (taken, January 330)")
+    st.state("persepolis", state="captured", held_by="macedon", label="Persepolis (taken, 330)")
     st.state("persian-gate", state="contested")
     st.state("empire", area=R8)
     st.state("alexander-march", line=_line(S_BALKAN, S_HELLESPONT, S_COAST, S_GORDIUM, S_LEVANT, S_EGYPT, S_MESO, S_PERSIA))
@@ -409,13 +412,14 @@ def build() -> dict:
     st.step("darius-death", "Persepolis burns; Darius is killed", "330 BC", """
         Alexander stayed about five months in Persepolis and let his troops plunder it; a fire then broke out in
         the palace of Xerxes and spread through the city, whether by drunken accident or as revenge for the
-        burning of the Acropolis in 480 remains unclear. Darius had meanwhile fled towards the east. Alexander
-        followed through Media and into Parthia, past Ecbatana and Hecatompylos, and found that the satrap
-        Bessus had seized the king and stabbed him. Darius died before Alexander reached him, and was buried
-        with a royal funeral beside his predecessors. With him the Achaemenid line is usually held to end.""",
+        burning of the Acropolis in 480 remains unclear. Darius had meanwhile fled to Ecbatana and on towards
+        Bactria. Alexander followed through Media and into Parthia, where he stopped at Hecatompylos in the
+        summer. Bessus, Darius's Bactrian satrap, had seized the king, and as Alexander approached Bessus and
+        his men fatally wounded him. Darius died before Alexander reached him, and was buried with a royal funeral beside his
+        predecessors. The Achaemenid Empire is usually held to have fallen with him.""",
         date=when(-330, 2, end=(-330,)), camera={"center": [51.5, 33.2], "zoom": 5.8},
         entities=polities("King of Asia", "last Great King killed, 330")
-        + [ent("Darius III", "Q102865", role="stabbed by Bessus"), ent("Bessus", "Q296434", role="seized the throne in the east"),
+        + [ent("Darius III", "Q102865", role="killed by Bessus and his men"), ent("Bessus", "Q296434", role="seized the throne in the east"),
            ent("Ecbatana", "Q696193", role="Median capital"), ent("Hecatompylos", "Q1518300", role="in Parthia")])
     st.state("persian-gate", state=None)
     st.state("persepolis", state="burning", label="Persepolis (burned, 330)")
@@ -429,7 +433,7 @@ def build() -> dict:
     st.put("darius", start=_p(ECBATANA, east=10_000, north=-8_000), move="retreat", via=[(51.2, 35.6)], at=_p(HECATOMPYLOS, east=44_000, north=-4_000), state="destroyed")
     conj()
     march("alexander", S_PURSUIT, _p(HECATOMPYLOS, east=-6_000, north=-6_000), "in pursuit of Darius")
-    st.note(_p(HECATOMPYLOS, east=60_000, north=34_000), "Darius stabbed by Bessus; site not known", "death")
+    st.note(_p(HECATOMPYLOS, east=60_000, north=34_000), "Darius killed by Bessus and his men; site not known", "death")
 
     # 10 ── 330-329
     st.step("east-bactria", "The east: Aria, Arachosia and Bactria", "Mid-330 – 329 BC", """
@@ -486,7 +490,7 @@ def build() -> dict:
         hill-fort of Aornos, which Alexander took after four days of fighting in April 326, his last siege. He
         crossed the Indus on a bridge built by Hephaestion and Perdiccas and was received at Taxila.""",
         date=when(-327, 11, end=(-326, 4)), camera={"center": [71.8, 34.4], "zoom": 6.3},
-        entities=polities("entering India", "satrapy of Gandhara gone")
+        entities=polities("entering India", persia=False)
         + [ent("Aornos", "Q938635", role="last siege, April 326"), ent("Taxila", "Q156093", role="Omphis' capital"),
            ent("Indian campaign of Alexander the Great", "Q4200795", role="327–325"),
            ent("Hephaestion", "Q310739", role="bridged the Indus")])
@@ -502,15 +506,15 @@ def build() -> dict:
     st.note(_p(SWAT, east=-30_000, north=40_000), "Massaga and Ora destroyed", "capture")
 
     # 13 ── May-October 326
-    st.step("hydaspes-hyphasis", "The Hydaspes and the Hyphasis", "May – autumn 326 BC", """
-        In May 326 Alexander fought the Paurava king Porus on the Hydaspes, the most costly battle the
-        Macedonians ever fought; so impressed was he by Porus's bearing that he left him ruling as satrap, and
+    st.step("hydaspes-hyphasis", "The Hydaspes and the Hyphasis", "From May 326 BC", """
+        In May 326 Alexander fought the Paurava king Porus on the Hydaspes, possibly the costliest battle
+        the Macedonians fought; so impressed was he by Porus's bearing that he left him ruling as satrap, and
         founded two cities on the river, Bucephala and Nicaea. East of the Hydaspes the road led on to the
         Hyphasis, the modern Beas. There the army, worn down by years of campaigning and told of huge armies
         and elephants beyond, mutinied. Coenus spoke for the men and Alexander gave way. The Hyphasis marks the
         easternmost point of his conquests.""",
         date=when(-326, 5, end=(-326, 10)), camera={"center": [73.8, 32.4], "zoom": 6.4},
-        entities=polities("easternmost advance", "")
+        entities=polities("easternmost advance", persia=False)
         + [ent("Battle of the Hydaspes", "Q213074", role="victory over Porus, May 326"), ent("Poros", "Q28935", role="beaten, then made satrap"),
            ent("Pauravas", "Q3110559", role="Porus's kingdom"), ent("Coenus", "Q561955", role="spoke for the army")])
     st.state("aornos", state=None)
@@ -531,7 +535,7 @@ def build() -> dict:
         Peithon satrap of the Indus country, left Eudemus with the army beside Porus and Taxiles in the Punjab,
         and brought the fleet to Pattala, from which the sea and Nearchus's voyage lay ahead.""",
         date=when(-326, 11, end=(-325,)), camera={"center": [71.2, 29.0], "zoom": 5.6},
-        entities=polities("fleet on the Indus", "")
+        entities=polities("fleet on the Indus", persia=False)
         + [ent("Mallian Campaign", "Q6744162", role="Alexander badly wounded"),
            ent("Nearchus", "Q320132", role="admiral of the fleet")])
     st.state("hydaspes", state=None)
@@ -549,14 +553,15 @@ def build() -> dict:
 
     # 15 ── 325-324
     st.step("gedrosia-nearchus", "The Gedrosian desert and Nearchus", "325–324 BC", """
-        From Pattala Alexander sent most of the army to Carmania with Craterus, ordered the fleet to explore
-        the shore of the Persian Gulf under his admiral Nearchus, and himself led the rest back by the southern
-        road through the Gedrosian desert and the Makran. Plutarch says three-quarters of the army was lost in
-        the sixty-day march, to hunger and thirst, though no enemy fought; Alexander refused extra water to
-        share his men's hardship. The fleet, delayed by monsoon weather, coasted past the Fish-Eaters, through
-        the Strait of Hormuz and on to meet the army in Carmania.""",
+        Alexander sent much of the army to Carmania with Craterus. From Pattala the fleet under his admiral
+        Nearchus set out to explore the shore of the Persian Gulf, while he himself led the rest back by the
+        southern road through the Gedrosian desert and the Makran. Plutarch says three-quarters of the army
+        was lost in the sixty-day march; the army suffered enormous losses to hunger and thirst, though it
+        fought no enemy, and Alexander refused as much water as he could to share his men's hardship. The
+        fleet, delayed by monsoon weather, coasted past the Fish-Eaters and through the Strait of Hormuz;
+        Nearchus met Alexander in Carmania, and the ships went on up the Gulf to the mouth of the Tigris.""",
         date=when(-325, end=(-324,)), camera={"center": [58.0, 28.0], "zoom": 4.5},
-        entities=polities("the march through Makran", "")
+        entities=polities("the march through Makran", persia=False)
         + [ent("Nearchus", "Q320132", role="took the fleet from the Indus to the Gulf"), ent("Craterus", "Q297390", role="led much of the army to Carmania"),
            ent("Gedrosia", "Q1348342", role="the desert region")])
     st.state("mallian", active=False)
@@ -580,11 +585,12 @@ def build() -> dict:
         go home with Craterus, and they were won back only after he gave Persians command posts and the army
         was reconciled at a great banquet. At Ecbatana his closest friend Hephaestion died. Back in Babylon
         he planned a campaign against Arabia. On 10 or 11 June 323 he died in the palace of Nebuchadnezzar II,
-        aged 32, of fever or poison; his generals then divided the empire in the wars of the Diadochi.""",
+        aged 32; whether illness or poison killed him is still debated. His generals then divided the empire
+        in the wars of the Diadochi.""",
         date=when(-324, end=(-323, 6, 10)), camera={"center": [48.5, 32.6], "zoom": 5.4},
-        entities=polities("death of Alexander, June 323", "")
+        entities=polities("death of Alexander, June 323", persia=False)
         + [ent("Babylon", "Q5684", role="where he died"), ent("Opis", "Q1287526", role="mutiny of the veterans"),
-           ent("Hephaestion", "Q310739", role="died at Ecbatana"), ent("Antipater", "Q204760", role="regent in Macedon"),
+           ent("Hephaestion", "Q310739", role="died at Ecbatana"), ent("Antipater", "Q204760", role="regent in Macedon, to be replaced by Craterus"),
            ent("Craterus", "Q297390", role="to lead the veterans home")])
     st.state("gedrosian-desert", active=False)
     st.state("craterus-route", active=False)
@@ -687,23 +693,24 @@ def build() -> dict:
             "in 334, beat the satraps at the Granicus and Darius himself at Issus and Gaugamela, took Tyre and Gaza, was "
             "crowned in Egypt, and occupied Babylon, Susa and Persepolis. After Darius was killed he pursued the usurper "
             "Bessus into Bactria and Sogdiana, then went on into India, where his men refused to march past the Hyphasis. "
-            "He led them home through the Gedrosian desert and died at Babylon in 323. This map follows his march in "
-            "sixteen steps, with the land he held as a growing shaded region."
+            "He led them home through the Gedrosian desert and died at Babylon in 323. His march is traced in sixteen "
+            "steps, with the land he held shown as a growing shaded region."
         ),
         outcome="Alexander's conquests ended the Achaemenid Empire and spanned the Balkans, Egypt and Central Asia, but he left no stable successor: the empire fell apart in the wars of the Diadochi.",
         uncertainty=(
-            "The march line is a reconstruction through towns and places the sources name; its path through the Balkans, "
-            "across Pamphylia and Phrygia, down the Syrian road to the Euphrates, between Persepolis, Ecbatana and "
-            "Hecatompylos, across the Hindu Kush and the Oxus, and through the Makran is schematic, as are the Hellespont "
-            "crossing, Craterus's road to Carmania, Nearchus's coastal voyage and the ships' track to Tyre. The shaded region "
-            "is a hull around named places, not a border: Thrace, Illyria, Gedrosia and the hill clans of the Indus "
-            "were never fully held. Several sites are conjectural. The Wikidata points for the Uxian Defile (it is Susa's), "
-            "Cyropolis (it is Balkh's), Aornos (on the Punjab plain) and the Sogdian Rock (by Khujand, though the article "
-            "says near Samarkand) are not used; Pelium, Cyropolis, the Rock, Aornos (Pir-Sar), Pattala (Bahmanabad), "
-            "Gaugamela (its site is disputed) and the Hyphasis crossing are approximate. Months for Darius's death, the "
-            "Hyphasis, the Gedrosian march and the Opis mutiny are not given by the sources used and the dates are "
-            "ranges. Figures of strength and losses, such as three-quarters of the army lost in Gedrosia, come from "
-            "ancient authors and are uncertain."
+            "The march line, the Hellespont crossing, Craterus's road, Nearchus's voyage and the Cypriot ships' track to Tyre "
+            "are reconstructions through named places; the shaded region is a hull around them, not a border. Sites placed "
+            "approximately: Pelium, Cyropolis, the Sogdian Rock (near Samarkand), Aornos (Pir Sar, as Aurel Stein suggested), "
+            "Pattala (Bahmanabad in Sindh), the Hyphasis turning point and Gaugamela, possibly near Dohuk in one account, while "
+            "the proposed sites lie on the Nineveh Plains east of Mosul, Karamlesh the most widely accepted. Darius's peace "
+            "offers are told differently: half his empire and a large ransom, or the lands he had lost and 10,000 talents; the "
+            "ancient accounts fall into three attempts, offering land west of the Halys, then west of the Euphrates, with a "
+            "ransom of 10,000 talents (Plutarch, Arrian) or 30,000 (Diodorus, Curtius, Justin), and Nawotka calls any "
+            "reconstruction hypothetical. Bessus stabbed Darius, or had his men do it; Curtius has Bessus, Satibarzanes and "
+            "Barsaentes wound him with javelins. Parmenion's Royal Road column is given as half the army and as its bulk. The "
+            "army that crossed the Hellespont is put at about 48,100 soldiers and 6,100 cavalry, with 120 ships, without a named "
+            "ancient authority. Plutarch has three-quarters of the army lost in Gedrosia; other figures are one third, or at "
+            "least 12,000 soldiers, the larger share possibly resting on inflated army numbers."
         ),
         legend=[
             {"swatch": "#b91c1c", "label": "Alexander's march (reconstructed)", "style": "line"},
@@ -738,7 +745,7 @@ def build() -> dict:
             {"id": "alexander", "side": "macedon", "kind": "army", "label": "Alexander's army"},
             {"id": "parmenion", "side": "macedon", "kind": "army", "label": "Parmenion's column"},
             {"id": "alexander-fleet", "side": "macedon", "kind": "fleet", "label": "Allied fleet"},
-            {"id": "craterus", "side": "macedon", "kind": "army", "label": "Craterus and the main army"},
+            {"id": "craterus", "side": "macedon", "kind": "army", "label": "Craterus's column"},
             {"id": "nearchus", "side": "macedon", "kind": "fleet", "label": "Nearchus's fleet"},
             {"id": "satraps", "side": "persia", "kind": "army", "label": "Satraps' army"},
             {"id": "darius", "side": "persia", "kind": "army", "label": "Darius's army"},

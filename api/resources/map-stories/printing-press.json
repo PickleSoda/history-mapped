@@ -24,9 +24,9 @@
   ],
   "zoom": 4.0
  },
- "intro": "In the middle of the fifteenth century Johannes Gutenberg's movable-type press began to work in Mainz, then the only\n        print shop in Europe. Within fifty years around 270 European cities had taken part in printing, and Western presses had\n        produced more than 20 million copies. This story follows the spread along its recorded dates, from the Gutenberg\n        Bible and the Fust and Schöffer Psalter through Strasbourg, Venice, Paris, Kraków, Aalst, Westminster and the Hebrew\n        press of Constantinople. Printers were mobile craftsmen with portable equipment, and that is much of why the trade could not\n        be contained.",
+ "intro": "In the middle of the fifteenth century Johannes Gutenberg's movable-type press began to work in Mainz, then the only\n        print shop in Europe. Within fifty years around 270 European cities had taken part in printing, and Western presses had\n        produced more than 20 million copies. This story follows the spread along its recorded dates, from the Gutenberg\n        Bible and the Fust and Schöffer Psalter through Strasbourg, Venice, Paris, Kraków, Aalst, Westminster and the Hebrew\n        press of Constantinople. The equipment was portable, which made the press hard to censor and is much of why it spread\n        so fast.",
  "outcome": "By 1500 printing was a pan-European trade: about 270 towns, over 20 million copies and some 30,000 known editions.",
- "uncertainty": "The routes between towns and the shaded spread regions are reconstructions drawn from town points, not documented\n        itineraries or territories. The sources give years for presses but not who travelled where. Dates around Bamberg (1458 to\n        1460) are probable, and its 36-line Bible's printer is uncertain. Evidence of earlier movable type in Mainz (about\n        1444 to 1446) and rival claims for other inventors are not mapped. The sources do not tie dispersal to the 1462 sack.",
+ "uncertainty": "Which printers travelled where is largely unrecorded, so the printers' routes between towns are reconstructions,\n        and the areas of spread are envelopes around towns with presses, not territories. Counts of printing towns by 1500 vary:\n        around 270 European cities in one count, 236 towns in another, and 282 towns and cities in the Incunabula Short-Title\n        Catalogue. The Gutenberg Bible's print run is uncertain: a 1455 letter cites both 158 and 180 copies, and study of\n        surviving copies suggests 160 to 185. Fust's suit is placed in 1456, though a\n        legal document of November 1455 already records his complaint that Gutenberg had used the partnership's funds for\n        other purposes. The Mainz Psalter's colophon is dated 14 August 1457; another account dates the Psalter to 1453 and\n        holds that Gutenberg likely designed it. Whether Gutenberg cast his type from punch-made matrices is debated: in 2001\n        Blaise Agüera y Arcas and Paul Needham argued from irregularities in his type for a different method, which others have\n        not wholly accepted. The 36-line Bible's date (probably 1458 to 1460) and printer are uncertain. Others in Europe were\n        experimenting with movable type at the time: quires found in 2015 may have been printed in 1444 to 1446, possibly by\n        Procopius Waldvogel of Avignon, and Laurens Janszoon Coster of the Netherlands was once credited with the invention, a\n        claim now regarded as legend.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -53,6 +53,51 @@
   {
    "title": "Incunable - Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Incunable",
+   "kind": "web"
+  },
+  {
+   "title": "Global spread of the printing press - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Global_spread_of_the_printing_press",
+   "kind": "web"
+  },
+  {
+   "title": "Johannes Gutenberg - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Johannes_Gutenberg",
+   "kind": "web"
+  },
+  {
+   "title": "Gutenberg Bible - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gutenberg_Bible",
+   "kind": "web"
+  },
+  {
+   "title": "Mainz Psalter - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mainz_Psalter",
+   "kind": "web"
+  },
+  {
+   "title": "Johannes Mentelin - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Johannes_Mentelin",
+   "kind": "web"
+  },
+  {
+   "title": "Nicolas Jenson - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nicolas_Jenson",
+   "kind": "web"
+  },
+  {
+   "title": "William Caxton - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/William_Caxton",
+   "kind": "web"
+  },
+  {
+   "title": "Basel - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Basel",
+   "kind": "web"
+  },
+  {
+   "title": "Lyon - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lyon",
    "kind": "web"
   }
  ],
@@ -255,19 +300,6 @@
    "entity": {
     "name": "Constantinople",
     "wikidata": "Q16869"
-   }
-  },
-  {
-   "id": "seville",
-   "kind": "city",
-   "label": "Seville",
-   "at": [
-    -5.9953,
-    37.3886
-   ],
-   "active": false,
-   "entity": {
-    "name": "Seville"
    }
   },
   {
@@ -550,39 +582,59 @@
    "id": "route6",
    "kind": "route",
    "route_kind": "migration",
-   "label": "Nuremberg to Kraków",
+   "label": "Mainz to Kraków",
    "line": [
     [
-     11.0773,
-     49.4539
+     8.2736,
+     49.9995
     ],
     [
-     11.56,
-     49.5668
+     8.7875,
+     50.0364
     ],
     [
-     12.045,
-     49.6778
+     9.3021,
+     50.071
     ],
     [
-     12.5321,
-     49.7867
+     9.8175,
+     50.1033
     ],
     [
-     13.0215,
-     49.8935
+     10.3335,
+     50.1333
     ],
     [
-     13.5129,
-     49.9983
+     10.8502,
+     50.161
     ],
     [
-     14.0065,
-     50.1009
+     11.3674,
+     50.1865
     ],
     [
-     14.5022,
-     50.2015
+     11.8852,
+     50.2096
+    ],
+    [
+     12.4034,
+     50.2305
+    ],
+    [
+     12.9221,
+     50.249
+    ],
+    [
+     13.4411,
+     50.2652
+    ],
+    [
+     13.9605,
+     50.2791
+    ],
+    [
+     14.4801,
+     50.2907
     ],
     [
      15.0,
@@ -736,19 +788,19 @@
    "label": "Central Europe, to 1473",
    "area": [
     [
-     13.0891,
-     45.5421
+     13.0882,
+     45.5451
     ],
     [
-     13.0475,
-     45.2375
+     13.0487,
+     45.2396
     ],
     [
-     12.7787,
-     44.9975
+     12.7804,
+     44.9984
     ],
     [
-     12.3698,
+     12.3709,
      44.8984
     ],
     [
@@ -761,31 +813,35 @@
     ],
     [
      1.5986,
-     48.6376
+     48.6375
     ],
     [
      1.5769,
-     49.039
+     49.0389
     ],
     [
      1.853,
-     49.2843
+     49.2842
     ],
     [
-     6.485,
-     51.3883
+     6.7871,
+     51.467
     ],
     [
-     7.0106,
-     51.477
+     7.2728,
+     51.441
     ],
     [
-     7.3635,
-     51.4149
+     11.2337,
+     50.3832
     ],
     [
-     11.7556,
-     49.7669
+     11.5854,
+     50.1914
+    ],
+    [
+     11.7055,
+     50.0086
     ]
    ],
    "active": false,
@@ -799,56 +855,60 @@
    "label": "Main printing places, 1480",
    "area": [
     [
-     13.0537,
-     44.9266
+     13.0542,
+     44.927
     ],
     [
-     12.3697,
-     44.7183
+     12.5588,
+     44.7356
     ],
     [
-     11.8228,
-     44.8155
+     11.8232,
+     44.8157
     ],
     [
-     1.7334,
-     48.2607
+     1.7236,
+     48.265
     ],
     [
-     1.3264,
-     48.6024
+     1.4072,
+     48.4912
     ],
     [
-     1.2894,
-     49.0371
+     -1.0994,
+     51.1173
     ],
     [
-     3.1598,
-     51.4005
+     -1.2821,
+     51.5078
     ],
     [
-     3.542,
-     51.5868
+     -1.0945,
+     51.8974
     ],
     [
-     4.0156,
-     51.6572
+     -0.5894,
+     52.1599
     ],
     [
-     20.1547,
-     50.7661
+     -0.1537,
+     52.2188
     ],
     [
-     20.855,
-     50.4774
+     20.2147,
+     50.7571
     ],
     [
-     21.0456,
-     49.9627
+     20.7871,
+     50.5323
+    ],
+    [
+     21.0523,
+     49.9973
     ],
     [
      20.6369,
-     49.5039
+     49.5041
     ]
    ],
    "active": false,
@@ -862,52 +922,60 @@
    "label": "Printing towns, 1500",
    "area": [
     [
-     -5.5346,
-     36.8843
+     -5.5886,
+     36.8552
     ],
     [
-     -5.9812,
+     -6.0334,
      36.7621
     ],
     [
-     -6.4325,
-     36.8646
+     -6.4652,
+     36.8827
     ],
     [
-     -6.7287,
-     37.1555
+     -6.7384,
+     37.1763
     ],
     [
-     -6.709,
-     37.6517
+     -6.7581,
+     37.5434
     ],
     [
-     1.7753,
-     49.3589
+     -1.0907,
+     51.6934
     ],
     [
-     12.2426,
-     51.9643
+     -0.752,
+     51.9967
     ],
     [
-     20.2421,
-     50.6589
+     -0.1918,
+     52.1279
     ],
     [
-     20.8124,
-     50.3487
+     12.4805,
+     51.9664
     ],
     [
-     20.8692,
-     49.8733
+     20.2422,
+     50.6587
     ],
     [
-     20.55,
-     49.5751
+     20.8006,
+     50.3631
     ],
     [
-     12.8374,
-     44.9171
+     20.9146,
+     50.021
+    ],
+    [
+     20.6029,
+     49.6047
+    ],
+    [
+     11.6863,
+     43.2233
     ]
    ],
    "active": false,
@@ -920,7 +988,7 @@
    "id": "mainz",
    "title": "A press at work in Mainz",
    "time": "About 1450",
-   "narrative": "Johannes Gutenberg had spent years in Strasbourg and Mainz perfecting type cast from a lead, tin and antimony alloy, a punch-made matrix and an oil-based ink. By 1450 his press was running in Mainz, apparently first on a German poem and Latin grammars, financed by a loan of 800 guilders from the moneylender Johann Fust. Peter Schöffer, a scribe who had worked in Paris, joined the enterprise. At this point it is the only printing shop in Europe, in a city of the Holy Roman Empire on the Rhine.",
+   "narrative": "Johannes Gutenberg had spent years in Strasbourg and Mainz perfecting type cast from a lead, tin and antimony alloy in a special matrix, and an oil-based ink. By 1450 his press was running in Mainz, and a German poem had been printed, possibly its first item. He won a loan of 800 guilders from the wealthy moneylender Johann Fust. Peter Schöffer, a scribe who had worked in Paris, joined the enterprise. At this point it is the only printing shop in Europe, in a city of the Holy Roman Empire on the Rhine.",
    "positions": {
     "printers": {
      "at": [
@@ -1000,7 +1068,7 @@
    "id": "bible",
    "title": "The 42-line Bible",
    "time": "1452 to 1455",
-   "narrative": "Work on the Bible began in 1452, backed by a second 800 guilders from Fust, while the press kept earning from indulgences and other cheaper jobs. About 180 copies were finished by 1455, three quarters on paper and the rest on vellum. In March 1455 the future Pius II described pages shown at Frankfurt to advertise the edition. At around 30 florins a copy it was dear, yet far cheaper than a scribe's year of work, and every copy was identical.",
+   "narrative": "Work on the Bible began in 1452, backed by a second 800 guilders from Fust, while the press kept earning from indulgences and other more lucrative jobs. The Bible was completed in 1455, about three quarters of the copies on paper and the rest on vellum. In March 1455 the future Pius II described pages shown at Frankfurt to advertise the edition. Some copies sold for 30 florins, about three years' wages for a clerk, yet that was much cheaper than a manuscript Bible, which could take a single scribe over a year. Unlike manuscripts, printed copies left no room for a copyist's slips, though some early pages exist in two settings and some copies were decorated by hand.",
    "date": {
     "year": 1452,
     "end": {
@@ -1026,6 +1094,11 @@
      "name": "Johannes Gutenberg",
      "wikidata": "Q8958",
      "role": "printer"
+    },
+    {
+     "name": "Gutenberg Bible",
+     "wikidata": "Q158075",
+     "role": "the 42-line Bible"
     }
    ]
   },
@@ -1033,7 +1106,7 @@
    "id": "split",
    "title": "Fust and Schöffer print the Psalter",
    "time": "1456 to 1457",
-   "narrative": "In 1456 Fust demanded his money back and sued Gutenberg at the archbishop's court. With the debt at 2,026 guilders the court found for Fust, who took the Bible workshop. In August 1457 Fust and Schöffer issued the Mainz Psalter, the first printed book to carry its date, a colophon and a printer's mark, with decorative initials in three colours, and no mention of Gutenberg. Printing was already a business with partners and customers, not one man's secret.",
+   "narrative": "In 1456 Fust demanded his money back and sued Gutenberg at the archbishop's court. With the debt at 2,026 guilders the court found for Fust, who took the Bible workshop. In August 1457 Fust and Schöffer issued the Mainz Psalter, the first European book with a printed date, the first with a printed colophon, printed decorative initials and a printer's mark, and the first printed in three colours; it made no mention of Gutenberg. With Gutenberg's monopoly broken and the technology no longer secret, printing began to spread.",
    "date": {
     "year": 1456,
     "end": {
@@ -1075,7 +1148,7 @@
    "id": "bamberg",
    "title": "Bamberg and the sack of Mainz",
    "time": "1458 to 1462",
-   "narrative": "A 36-line Bible, probably printed at Bamberg in 1458 to 1460, is thought to have been set from a copy of Gutenberg's Bible, and he may have supplied or used its type. In 1462 Archbishop Adolph von Nassau sacked Mainz in the Diocesan Feud. The sources read here describe printing as spreading by emigrating German printers and by foreign apprentices who went home; they do not tie the exodus to the sack, so the arrows here show only that printing left Mainz.",
+   "narrative": "A 36-line Bible, probably printed at Bamberg in 1458 to 1460, was largely set from a copy of Gutenberg's Bible, and Gutenberg seems at least to have supplied its type, though this is not certain. At Bamberg in 1461 Albrecht Pfister printed the first incunable with woodcut illustrations. At the end of the 1450s Johannes Mentelin founded a press at Strasbourg; the first volume of his Latin Bible is dated 1460. In 1462 Archbishop Adolph von Nassau sacked Mainz in the Diocesan Feud, driving many printers into exile. Printing spread from Germany with emigrating German printers and with foreign apprentices who went home.",
    "positions": {
     "printers": {
      "at": [
@@ -1111,6 +1184,13 @@
      "year": 1462,
      "month": 12
     }
+   },
+   "camera": {
+    "center": [
+     9.3,
+     49.4
+    ],
+    "zoom": 5.8
    },
    "entities": [
     {
@@ -1161,6 +1241,65 @@
       ]
      ]
     },
+    "route1": {
+     "active": true,
+     "line": [
+      [
+       8.2736,
+       49.9995
+      ],
+      [
+       8.1815,
+       49.7664
+      ],
+      [
+       8.0903,
+       49.5332
+      ],
+      [
+       8.0,
+       49.3
+      ],
+      [
+       7.9161,
+       49.0616
+      ],
+      [
+       7.833,
+       48.8231
+      ],
+      [
+       7.7507,
+       48.5846
+      ]
+     ]
+    },
+    "strasbourg": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "rhine",
+   "title": "Strasbourg and Cologne",
+   "time": "1466",
+   "narrative": "Johannes Mentelin, born at Schlettstadt and later buried in Strasbourg, printed the first Bible in German in 1466. Cologne had a press by 1466, and Ulrich Zell was its first printer; William Caxton, travelling on business, watched its new printing industry before he started a press of his own. The equipment was portable, so when religious or government authorities tried to curb printing in one city, printers moved to neighbouring cities, which made censorship difficult and sped the spread.",
+   "date": {
+    "year": 1466
+   },
+   "entities": [
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "show": true
+    },
+    {
+     "name": "Johannes Mentelin",
+     "wikidata": "Q735685",
+     "role": "first German Bible"
+    }
+   ],
+   "features": {
     "spread1": {
      "active": true,
      "state": "new",
@@ -1219,39 +1358,6 @@
       ]
      ]
     },
-    "route1": {
-     "active": true,
-     "line": [
-      [
-       8.2736,
-       49.9995
-      ],
-      [
-       8.1815,
-       49.7664
-      ],
-      [
-       8.0903,
-       49.5332
-      ],
-      [
-       8.0,
-       49.3
-      ],
-      [
-       7.9161,
-       49.0616
-      ],
-      [
-       7.833,
-       48.8231
-      ],
-      [
-       7.7507,
-       48.5846
-      ]
-     ]
-    },
     "route2": {
      "active": true,
      "line": [
@@ -1281,35 +1387,16 @@
       ]
      ]
     },
-    "strasbourg": {
-     "active": true
-    },
     "cologne": {
      "active": true
     }
    }
   },
   {
-   "id": "rhine",
-   "title": "Strasbourg and Cologne",
-   "time": "1466",
-   "narrative": "Johannes Mentelin, born at Schlettstadt and later buried in Strasbourg, printed the first Bible in German in 1466. Cologne was another early Rhine centre: William Caxton, travelling on business, watched its new printing industry before he started a press of his own. Presses were light enough to be moved, so when a city's authorities, or its churchmen, grew hostile, printers simply took their trade to a neighbouring town, and that made the spread hard to stop.",
-   "date": {
-    "year": 1466
-   },
-   "entities": [
-    {
-     "name": "Holy Roman Empire",
-     "wikidata": "Q12548",
-     "show": true
-    }
-   ]
-  },
-  {
    "id": "venice",
-   "title": "Printing crosses the Alps to Venice",
+   "title": "Printing reaches Venice",
    "time": "1469",
-   "narrative": "A press was built in Venice in 1469, and the city grew into Europe's great printing centre. By 1500 it held 417 printers, and about a third of all Italian printers worked there. Nicolas Jenson, a Frenchman, did most of his work here and created one of the finest early roman typefaces. Italy as a whole had print shops in 77 cities and towns by 1500. The route over the Alps from the Rhine is a reconstruction; the sources give the dates, not the roads.",
+   "narrative": "Printing had reached Rome in 1467. A press was built in Venice in 1469, and the capital of European printing shifted there; by 1500 the city had 417 printers. Nicolas Jenson, a Frenchman, opened a shop there in 1470 and is credited with one of the finest early roman typefaces; in the 1470s his skill helped make Venice Italy's publishing capital. Italy as a whole had print shops in 77 cities and towns by 1500, and over the fifteenth and sixteenth centuries about a third of Italy's printers published in Venice.",
    "positions": {
     "printers": {
      "at": [
@@ -1358,6 +1445,11 @@
      "name": "Venice",
      "wikidata": "Q641",
      "role": "print capital"
+    },
+    {
+     "name": "Nicolas Jenson",
+     "wikidata": "Q965340",
+     "role": "printer"
     }
    ],
    "features": {
@@ -1442,7 +1534,7 @@
    "id": "paris",
    "title": "Paris, 1470",
    "time": "1470",
-   "narrative": "In 1470 Johann Heynlin set up a press in Paris. Peter Schöffer himself had once worked there as a scribe, so the city already knew the book trades of the age of manuscripts. France became one of the largest producers of incunabula, after Italy and Germany. Printing houses of the time were run by master printers who chose and edited texts, raised capital and sold the books, with apprentices and journeymen who moved between cities.",
+   "narrative": "In 1470 Johann Heynlin set up a press in Paris, where Peter Schöffer had once worked as a scribe. France became the third producer of incunabula by number of editions, after Italy and Germany. Printing houses of the time were run by master printers who selected and edited texts, raised capital and sold the books; journeymen, free to change employers once their apprenticeships ended, carried the craft to places where printing was rarer.",
    "positions": {
     "printers": {
      "at": [
@@ -1457,8 +1549,8 @@
      "type": "spread",
      "path": [
       [
-       12.3346,
-       45.4372
+       7.7507,
+       48.5846
       ],
       [
        5.0,
@@ -1477,8 +1569,9 @@
    },
    "entities": [
     {
-     "name": "Holy Roman Empire",
-     "wikidata": "Q12548",
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "Paris press",
      "show": true
     }
    ],
@@ -1547,19 +1640,19 @@
      "state": "new",
      "area": [
       [
-       13.0891,
-       45.5421
+       13.0882,
+       45.5451
       ],
       [
-       13.0475,
-       45.2375
+       13.0487,
+       45.2396
       ],
       [
-       12.7787,
-       44.9975
+       12.7804,
+       44.9984
       ],
       [
-       12.3698,
+       12.3709,
        44.8984
       ],
       [
@@ -1572,31 +1665,35 @@
       ],
       [
        1.5986,
-       48.6376
+       48.6375
       ],
       [
        1.5769,
-       49.039
+       49.0389
       ],
       [
        1.853,
-       49.2843
+       49.2842
       ],
       [
-       6.485,
-       51.3883
+       6.7871,
+       51.467
       ],
       [
-       7.0106,
-       51.477
+       7.2728,
+       51.441
       ],
       [
-       7.3635,
-       51.4149
+       11.2337,
+       50.3832
       ],
       [
-       11.7556,
-       49.7669
+       11.5854,
+       50.1914
+      ],
+      [
+       11.7055,
+       50.0086
       ]
      ]
     }
@@ -1606,7 +1703,7 @@
    "id": "east",
    "title": "Kraków and Aalst, 1473",
    "time": "1473",
-   "narrative": "In 1473 Kasper Straube published an almanac for the year 1474 at Kraków, bringing the press to Poland. In the same year Dirk Martens set up a press at Aalst in Flanders, where he printed a tale of two lovers by Enea Piccolomini, by then Pope Pius II. The press had passed the Rhine and Alps and reached the Vistula and the Scheldt within two decades of the first Bible.",
+   "narrative": "In 1473 Kasper Straube published an almanac for the year 1474 at Kraków. In the same year Dirk Martens set up a press at Aalst in Flanders, where he printed a book about two lovers by Enea Piccolomini, who became Pope Pius II, and Buda too had a press. Printing now reached from Flanders to Poland.",
    "positions": {
     "printers": {
      "at": [
@@ -1621,12 +1718,8 @@
      "type": "spread",
      "path": [
       [
-       2.3484,
-       48.8535
-      ],
-      [
-       11.0,
-       49.4
+       8.2736,
+       49.9995
       ],
       [
        15.0,
@@ -1652,8 +1745,9 @@
    },
    "entities": [
     {
-     "name": "Holy Roman Empire",
-     "wikidata": "Q12548",
+     "name": "Kingdom of Poland",
+     "wikidata": "Q1649871",
+     "role": "Kraków press",
      "show": true
     }
    ],
@@ -1668,36 +1762,56 @@
      "active": true,
      "line": [
       [
-       11.0773,
-       49.4539
+       8.2736,
+       49.9995
       ],
       [
-       11.56,
-       49.5668
+       8.7875,
+       50.0364
       ],
       [
-       12.045,
-       49.6778
+       9.3021,
+       50.071
       ],
       [
-       12.5321,
-       49.7867
+       9.8175,
+       50.1033
       ],
       [
-       13.0215,
-       49.8935
+       10.3335,
+       50.1333
       ],
       [
-       13.5129,
-       49.9983
+       10.8502,
+       50.161
       ],
       [
-       14.0065,
-       50.1009
+       11.3674,
+       50.1865
       ],
       [
-       14.5022,
-       50.2015
+       11.8852,
+       50.2096
+      ],
+      [
+       12.4034,
+       50.2305
+      ],
+      [
+       12.9221,
+       50.249
+      ],
+      [
+       13.4411,
+       50.2652
+      ],
+      [
+       13.9605,
+       50.2791
+      ],
+      [
+       14.4801,
+       50.2907
       ],
       [
        15.0,
@@ -1791,7 +1905,7 @@
    "id": "caxton",
    "title": "Caxton brings the press to England",
    "time": "1476",
-   "narrative": "William Caxton, an English merchant and diplomat settled in Bruges by 1450, had seen printing at Cologne and began a press at Bruges with Colard Mansion. He finished his translation of the Troy romance in 1471. Back in England he set up a press at Westminster in 1476, and went on to print romances, classics and histories, helping to fix the London dialect as the standard. Printing now covered the North Sea coasts too.",
+   "narrative": "William Caxton, an English merchant and diplomat who had settled in Bruges, saw printing at Cologne on his travels and began a press at Bruges with Colard Mansion. He finished his translation of the Troy romance in 1471, and in 1473 it became the first book printed in English. Back in England he set up a press at Westminster in 1476, and went on to print chivalric romances, classical works and histories. He is credited with helping make the London dialect the standard throughout England.",
    "positions": {
     "printers": {
      "at": [
@@ -1806,8 +1920,8 @@
      "type": "spread",
      "path": [
       [
-       19.9369,
-       50.062
+       6.96,
+       50.9384
       ],
       [
        3.2,
@@ -1837,10 +1951,15 @@
    },
    "entities": [
     {
-     "name": "Holy Roman Empire",
-     "wikidata": "Q12548",
-     "role": "Channel trade ties",
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "Westminster press",
      "show": false
+    },
+    {
+     "name": "William Caxton",
+     "wikidata": "Q94608",
+     "role": "printer"
     }
    ],
    "features": {
@@ -1853,7 +1972,7 @@
    "id": "eighty",
    "title": "A book trade across Europe",
    "time": "1480",
-   "narrative": "By 1480 printers were active in 110 places across Germany, Italy, France, Spain, the Netherlands, Belgium, Switzerland, England, Bohemia and Poland. Lucien Febvre and Henri-Jean Martin conclude that the printed book was used all over Europe by this date. The shaded area is only a loose envelope around the main places, drawn from town points, and leaves many of the 110 unmarked.",
+   "narrative": "By 1480 printers were active in 110 places across Germany, Italy, France, Spain, the Netherlands, Belgium, Switzerland, England, Bohemia and Poland. Lucien Febvre and Henri-Jean Martin conclude that the printed book was used all over Europe by this date. In 1481 the Netherlands had printing shops in 21 towns and cities, and Italy and Germany each in about 40. Lyon became a key centre of book publishing in the late 1400s.",
    "date": {
     "year": 1480
    },
@@ -1880,72 +1999,73 @@
      "state": "new",
      "area": [
       [
-       13.0537,
-       44.9266
+       13.0542,
+       44.927
       ],
       [
-       12.3697,
-       44.7183
+       12.5588,
+       44.7356
       ],
       [
-       11.8228,
-       44.8155
+       11.8232,
+       44.8157
       ],
       [
-       1.7334,
-       48.2607
+       1.7236,
+       48.265
       ],
       [
-       1.3264,
-       48.6024
+       1.4072,
+       48.4912
       ],
       [
-       1.2894,
-       49.0371
+       -1.0994,
+       51.1173
       ],
       [
-       3.1598,
-       51.4005
+       -1.2821,
+       51.5078
       ],
       [
-       3.542,
-       51.5868
+       -1.0945,
+       51.8974
       ],
       [
-       4.0156,
-       51.6572
+       -0.5894,
+       52.1599
       ],
       [
-       20.1547,
-       50.7661
+       -0.1537,
+       52.2188
       ],
       [
-       20.855,
-       50.4774
+       20.2147,
+       50.7571
       ],
       [
-       21.0456,
-       49.9627
+       20.7871,
+       50.5323
+      ],
+      [
+       21.0523,
+       49.9973
       ],
       [
        20.6369,
-       49.5039
+       49.5041
       ]
      ]
     },
     "lyon": {
-     "active": true
-    },
-    "nuremberg": {
      "active": true
     }
    }
   },
   {
    "id": "constantinople",
-   "title": "Hebrew presses in the Ottoman capital",
+   "title": "A Hebrew press in the Ottoman capital",
    "time": "1493",
-   "narrative": "In 1493 Sephardi Jews, newly settled in the Ottoman realm, quickly established a Hebrew press at Constantinople. It was the first in the empire, though the Armenian press followed only in 1567 and the Greek in 1627. In the same year Nuremberg published Schedel's Chronicle, the most heavily illustrated incunable, with some 1,250 surviving copies. The press had now reached across the Christian-Muslim frontier.",
+   "narrative": "In 1493 Sephardi Jews in the Ottoman Empire established a Hebrew press at Constantinople. An Armenian press followed in the empire in 1567 and a Greek press in 1627. In the same year Anton Koberger printed Hartmann Schedel's Nuremberg Chronicle, the most heavily illustrated incunable, of which about 1,250 copies survive. Printing had now reached the Ottoman capital.",
    "date": {
     "year": 1493
    },
@@ -1977,6 +2097,9 @@
    "features": {
     "constantinople": {
      "active": true
+    },
+    "nuremberg": {
+     "active": true
     }
    }
   },
@@ -1984,7 +2107,7 @@
    "id": "1500",
    "title": "About 270 printing cities",
    "time": "1499 to 1500",
-   "narrative": "The earliest known picture of a printing shop, a Dance of Death by Matthias Huss, was made at Lyon in 1499. Around 270 European cities had taken part in printing by 1500, and presses in Western Europe had produced over 20 million copies. Incunabula, books printed up to 1500, number about 30,000 known editions. Latin dominated, but German, Italian and French followed, and the rapid growth of vernacular printing was only starting.",
+   "narrative": "The earliest known image of a European, Gutenberg-style print shop, a Dance of Death by Matthias Huss, was made at Lyon in 1499. Around 270 European cities had taken part in printing by the end of the century, and presses in Western Europe had produced over 20 million copies. Incunabula, books printed up to 1500, number about 30,000 known editions. Latin led, followed by German, Italian and French, and as books grew cheaper, vernacular works had begun to appear.",
    "date": {
     "year": 1499,
     "end": {
@@ -2020,57 +2143,62 @@
      "state": "new",
      "area": [
       [
-       -5.5346,
-       36.8843
+       -5.5886,
+       36.8552
       ],
       [
-       -5.9812,
+       -6.0334,
        36.7621
       ],
       [
-       -6.4325,
-       36.8646
+       -6.4652,
+       36.8827
       ],
       [
-       -6.7287,
-       37.1555
+       -6.7384,
+       37.1763
       ],
       [
-       -6.709,
-       37.6517
+       -6.7581,
+       37.5434
       ],
       [
-       1.7753,
-       49.3589
+       -1.0907,
+       51.6934
       ],
       [
-       12.2426,
-       51.9643
+       -0.752,
+       51.9967
       ],
       [
-       20.2421,
-       50.6589
+       -0.1918,
+       52.1279
       ],
       [
-       20.8124,
-       50.3487
+       12.4805,
+       51.9664
       ],
       [
-       20.8692,
-       49.8733
+       20.2422,
+       50.6587
       ],
       [
-       20.55,
-       49.5751
+       20.8006,
+       50.3631
       ],
       [
-       12.8374,
-       44.9171
+       20.9146,
+       50.021
+      ],
+      [
+       20.6029,
+       49.6047
+      ],
+      [
+       11.6863,
+       43.2233
       ]
      ]
-    },
-    "seville": {
-     "active": true
     },
     "milan": {
      "active": true

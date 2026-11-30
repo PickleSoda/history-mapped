@@ -2,7 +2,7 @@
 
 Anchors: port and site coordinates from each place's Wikidata P625 via `research`
 (Sanlúcar de Barrameda, Puerto San Julián, the Santa Cruz River, Cape Virgenes, Puka-Puka,
-Homonhon, Limasawa, Tidore, Praia, the Cape of Good Hope) and the Battle of Mactan's own
+Homonhon, Limasawa, Tidore, Cidade Velha, Dawson Island, the Cape of Good Hope) and the Battle of Mactan's own
 P625; harbour points from `places` (OSM: Santa Cruz de Tenerife, Cebu City, Puerto
 Princesa, Bandar Seri Begawan, Umatac, Cape Pilar). Facts from the Wikipedia article
 "Magellan expedition" (Crossing the Atlantic, Arrival in Brazil, Río de la Plata, Search
@@ -29,7 +29,8 @@ SAN_JULIAN_BAY = (-67.55, -49.28)      # the bay's entrance (conjectural)
 SANTA_CRUZ = (-68.35, -50.13333)       # Santa Cruz River P625
 CAPE_VIRGENES = (-68.35417, -52.33333)  # P625
 CAPE_PILAR = (-74.68636, -52.71559)    # OSM: the Pacific mouth of the strait
-STRAIT_ISLAND = (-72.4, -53.85)        # the island where the fleet split (conjectural)
+STRAIT_ISLAND = (-70.58, -53.97)       # Dawson Island P625; the island where the fleet split (likely Isabel or Dawson)
+SAN_ANTONIO_AT = (-70.75, -53.45)      # in the channel north of Dawson Island
 PUKA_PUKA = (-138.82, -14.82)          # P625; 'San Pablo', identification likely
 GUAM = (144.60, 13.25)                 # anchorage off Umatac (OSM 144.66, 13.29); conjectural
 HOMONHON = (125.85, 10.72)             # Homonhon P625 125.717, 10.733; anchorage on the east side
@@ -38,10 +39,10 @@ CEBU = (123.93, 10.30)                 # harbour in the Mactan channel (Cebu Cit
 MACTAN = (124.0151, 10.3106)           # Battle of Mactan P625
 PALAWAN = (118.74, 9.74)               # Puerto Princesa (OSM)
 BRUNEI = (114.94, 4.89)                # Bandar Seri Begawan (OSM)
-BRUNEI_BAY = (115.05, 5.0)             # anchorage (conjectural)
+BRUNEI_BAY = (115.12, 5.06)            # anchorage (conjectural)
 TIDORE = (127.4, 0.68333)              # P625
 CAPE_GOOD_HOPE = (18.47194, -34.35806)  # P625
-PRAIA = (-23.50916, 14.91772)          # Praia P625 (Santiago island, Cape Verde)
+RIBEIRA_GRANDE = (-23.60417, 14.91667)  # Cidade Velha (Ribeira Grande) P625, Santiago island, Cape Verde
 
 # ── sea lanes, in sailing order ──────────────────────────────────────────────
 A1 = [SANLUCAR, (-6.6, 36.4), (-9.5, 33.0), (-13.5, 30.0), TENERIFE_PORT]
@@ -54,20 +55,28 @@ P2 = [PLATA_HEAD, (-55.0, -36.5), (-58.5, -40.0), (-62.5, -43.0), (-64.0, -45.5)
       SAN_JULIAN_BAY]
 P3 = [SAN_JULIAN_BAY, (-67.2, -49.8), (-67.9, -50.15), SANTA_CRUZ]
 S1 = [SANTA_CRUZ, (-67.9, -50.7), (-67.6, -51.5), (-67.5, -52.2), (-68.1, -52.4), (-69.0, -52.5), (-69.7, -52.6), (-70.2, -52.9),
-      (-70.85, -53.1), (-71.2, -53.7), (-72.4, -53.85), (-73.6, -53.2), (-74.4, -52.7), (-75.3, -52.4)]
+      (-70.85, -53.1), (-70.8, -53.45), (-70.95, -53.75), (-71.3, -53.98), (-71.75, -53.88), (-72.15, -53.72), (-72.5, -53.55),
+      (-72.9, -53.38), (-73.3, -53.2), (-73.75, -52.98), (-74.2, -52.78), (-74.5, -52.62), (-75.3, -52.4)]
 PE = [(-75.3, -52.4), (-76.8, -48.0), (-76.3, -42.0), (-75.5, -36.0), (-84.0, -31.0), (-100.0, -26.0), (-118.0, -20.5), PUKA_PUKA,
       (-150.0, -10.5), (-163.0, -6.0), (-174.0, -2.0), (-179.5, 0.5)]
-PW = [(179.5, 0.8), (168.0, 4.5), (160.0, 8.0), (152.0, 10.5), (146.5, 12.0), (145.1, 12.9), GUAM]
+PW = [(179.5, 0.8), (168.0, 4.5), (160.0, 8.0), (152.0, 10.5), (147.5, 13.2), (145.35, 14.0), (144.85, 13.75), (144.55, 13.45),
+      GUAM]
 PH = [GUAM, (141.0, 12.4), (134.0, 11.6), (128.5, 11.2), HOMONHON]
 PH2 = [HOMONHON, (126.0, 10.0), LIMASAWA]
-PH3 = [LIMASAWA, (124.6, 10.2), (124.2, 10.25), CEBU]
-SE1 = [CEBU, (123.98, 10.1), (123.7, 9.0), (122.0, 8.4), (120.0, 9.0), PALAWAN, (116.5, 7.5), BRUNEI_BAY]
-SE2 = [BRUNEI_BAY, (117.0, 7.0), (120.5, 7.0), (123.0, 6.3), (125.5, 5.5), (127.0, 3.8), TIDORE]
-R1 = [TIDORE, (127.0, -2.0), (126.3, -6.0), (124.0, -8.3), (118.0, -11.5), (105.0, -13.0), (85.0, -22.0), (65.0, -30.0),
-      (45.0, -35.0), (30.0, -36.0), (20.0, -35.4), CAPE_GOOD_HOPE]
+PH3 = [LIMASAWA, (124.6, 10.2), (124.2, 10.25), (124.02, 10.2), (123.92, 10.245), CEBU]
+SE1 = [CEBU, (123.92, 10.245), (123.78, 10.05), (123.65, 9.75), (123.85, 9.05), (122.2, 8.6), (120.0, 9.0), PALAWAN, (118.9, 9.5),
+       (118.4, 8.9), (117.75, 8.35), (117.2, 7.55), (116.6, 7.35), (116.0, 6.6), (115.5, 5.95), (115.1, 5.5), (115.05, 5.2),
+       BRUNEI_BAY]
+SE2 = [BRUNEI_BAY, (115.05, 5.2), (115.1, 5.5), (115.5, 5.95), (116.0, 6.6), (116.6, 7.35), (117.2, 7.55), (118.5, 7.6), (120.5, 7.3),
+       (122.0, 6.8), (122.3, 6.75), (123.0, 6.3), (125.5, 5.5), (127.0, 3.8), (127.15, 1.2), (127.25, 0.72), TIDORE]
+R1 = [TIDORE, (127.25, 0.55), (127.2, 0.2), (126.9, -0.4), (126.9, -1.5), (127.0, -2.0), (127.4, -3.0), (127.4, -4.0), (126.6, -6.5),
+      (126.3, -7.3), (126.3, -8.15), (125.3, -8.35), (124.5, -8.6), (123.8, -9.3), (122.8, -10.0), (120.5, -10.7), (118.0, -10.6),
+      (114.0, -10.6), (110.0, -10.5), (105.6, -10.9), (97.2, -12.6), (87.0, -25.0), (78.2, -37.6), (60.0, -38.5), (40.0, -38.0),
+      (25.0, -36.0), (20.0, -35.4), CAPE_GOOD_HOPE]
 R2 = [CAPE_GOOD_HOPE, (16.5, -33.5), (15.0, -28.0), (11.0, -17.0), (8.0, -7.0), (3.0, 0.0), (-6.0, 2.0), (-14.0, 6.0), (-17.0, 8.0),
-      PRAIA]
-R3 = [PRAIA, (-24.0, 20.0), (-22.0, 22.0), (-18.0, 31.0), (-12.0, 36.0), (-8.0, 36.2), (-6.45, 36.7), SANLUCAR]
+      RIBEIRA_GRANDE]
+R3 = [RIBEIRA_GRANDE, (-27.0, 20.0), (-30.0, 30.0), (-22.0, 41.5), (-14.0, 42.5), (-10.5, 39.0), (-9.3, 36.8), (-8.0, 36.6),
+      (-6.45, 36.7), SANLUCAR]
 
 
 def _sea(*segments: list) -> list:
@@ -140,10 +149,11 @@ def build() -> dict:
     # 4 ── 31 March – 11 August 1520
     st.step("mutiny", "Easter mutiny at Port St Julian", "31 Mar – Aug 1520", """
         On 31 March 1520 the fleet found a natural harbour, Port St Julian, and decided to wait out the southern winter. In
-        the Easter night of 1 April the Castilian captains Juan de Cartagena, Gaspar de Quesada and Luis de Mendoza seized
-        the San Antonio and with it three of the five ships. Magellan, holding the Trinidad and the loyal Santiago, retook
-        the Victoria by a ruse in which his alguacil killed Mendoza. Quesada was beheaded on 7 April; Cartagena and a priest
-        were marooned on 11 August, and about forty others, Elcano among them, laboured in chains.""",
+        the Easter night of 1 April Juan de Cartagena and Gaspar de Quesada led armed men aboard the San Antonio; with
+        Quesada's Concepción and Luis de Mendoza's Victoria, the Castilian mutineers held three of the five ships. Magellan,
+        holding the Trinidad and the loyal Santiago, retook the Victoria by a ruse in which his alguacil killed Mendoza.
+        Quesada was beheaded on 7 April; Cartagena and a priest were marooned on 11 August, and more than forty others,
+        Elcano among them, laboured in chains.""",
         date=when(1520, 3, 31, end=(1520, 8, 11)), camera={"center": [-67.7, -49.3], "zoom": 7.0},
         entities=[ent("Puerto San Julián", "Q955668", role="winter harbour"), ent("Ferdinand Magellan", "Q1496", role="put down the mutiny"),
                   ent("Juan Sebastián Elcano", "Q201510", role="a mutineer, later chained")])
@@ -170,8 +180,8 @@ def build() -> dict:
     st.step("strait", "The strait is found", "21 Oct – 28 Nov 1520", """
         South of Santa Cruz the fleet sighted a headland on 21 October and named it Cape Virgenes. A storm drove the
         Concepción and San Antonio into a passage hidden from the sea; the water stayed salt and deep, and the whole fleet
-        followed it, entering on All Saints' Day and calling it the Channel of All Saints. At an island in the strait
-        Magellan split the ships to explore. The San Antonio never rejoined: her pilot Estêvão Gomes led a mutiny and took
+        followed it. Magellan called it the Channel of All Saints, as the fleet passed through it on All Saints' Day, 1
+        November. At an island in the strait Magellan split the ships to explore. The San Antonio never rejoined: her pilot Estêvão Gomes led a mutiny and took
         her home. The three other ships reached the Pacific by 28 November.""",
         date=when(1520, 10, 21, end=(1520, 11, 28)), camera={"center": [-71.5, -53.0], "zoom": 6.0},
         entities=[ent("Strait of Magellan", "Q48365", role="the passage"), ent("Cape Virgenes", "Q153731", role="eastern entrance"),
@@ -182,7 +192,7 @@ def build() -> dict:
     lane("strait", S1)
     st.put("armada", start=SANTA_CRUZ, move="explore", via=S1[1:-2], at=list(CAPE_PILAR))
     st.s["moves"][-1]["conjectural"] = True
-    st.put("san-antonio", start=STRAIT_ISLAND, at=list(STRAIT_ISLAND), state="ready")
+    st.put("san-antonio", start=SAN_ANTONIO_AT, at=list(SAN_ANTONIO_AT), state="ready")
 
     # 7 ── 28 November 1520 – 13 February 1521
     st.step("pacific-east", "Into the Pacific", "28 Nov 1520 – Feb 1521", """
@@ -201,13 +211,13 @@ def build() -> dict:
 
     # 8 ── 6 – 9 March 1521
     st.step("guam", "Landfall at Guam", "6 – 9 Mar 1521", """
-        On 6 March 1521 the fleet reached the Mariana Islands, most likely sighting Rota first, and anchored on Guam. Chamorro
-        paddlers in outrigger proas swarmed aboard and carried off rigging, knives and iron, and the flagship's boat. In the
-        scuffle at least one Chamorro died. Magellan named the island the Island of Thieves, and the next day sent a raiding
-        party that burned forty or fifty houses, killed seven men and recovered the boat. The fleet left on 9 March.
-        Of the 166 men who began the crossing, 19 had died.""",
+        On 6 March 1521 the fleet reached the Mariana Islands, most likely sighting Rota first, and thirty hours later
+        anchored on Guam. Dozens of Chamorro came out in outrigger proas, climbed aboard and carried off rigging, knives and
+        iron, and the flagship's boat. In the scuffle at least one Chamorro died. Magellan named the island the Island of
+        Thieves, and the next day sent a raiding party that burned forty or fifty houses, killed seven men and recovered the
+        boat. The fleet left on 9 March. Pigafetta reported that of the 166 men who began the crossing, 19 had died.""",
         date=when(1521, 3, 6, end=(1521, 3, 9)), camera={"center": [148.0, 11.0], "zoom": 4.6},
-        entities=[ent("Guam", "Q16635", role="landfall, 6 March")])
+        entities=[ent("Guam", "Q16635", role="anchorage, March 1521")])
     st.state("guam", active=True)
     lane("pacific-west", PW)
     st.hide("armada")
@@ -222,7 +232,7 @@ def build() -> dict:
         said, a cross was raised and the archipelago claimed for Spain. On 7 April the fleet landed at Cebu, where Rajah
         Humabon and his family were baptised on 14 April.""",
         date=when(1521, 3, 16, end=(1521, 4, 25)), camera={"center": [124.8, 10.3], "zoom": 6.4},
-        entities=[ent("Homonhon", "Q1626237", role="landing, 16 March"), ent("Limasawa", "Q173678", role="first Mass, 31 March"),
+        entities=[ent("Homonhon", "Q1626237", role="rest stop until 27 March"), ent("Limasawa", "Q173678", role="first Mass, 31 March"),
                   ent("Rajah Humabon", "Q7285632", role="ruler of Cebu, baptised 14 April")])
     for fid in ("homonhon", "limasawa", "cebu"):
         st.state(fid, active=True)
@@ -234,26 +244,26 @@ def build() -> dict:
     st.step("mactan", "Magellan dies at Mactan", "27 Apr 1521", """
         Lapulapu of Mactan refused to submit to Humabon and the Spanish crown. On 26 April Magellan told his council he
         would bring him to heel by force. Next morning he crossed to Mactan with sixty men, left eleven to guard the boats
-        and waded ashore with forty-nine. Pigafetta put the defenders at about fifteen hundred. The ships' guns could not
-        reach the beach, the armoured men were overwhelmed, and Magellan fell, with several others. The battle has its
-        own map story.""",
+        and went ashore with forty-nine. Pigafetta put the defenders at about fifteen hundred. The ships' guns could not
+        reach the beach, the armoured men were overwhelmed, and Magellan fell, with several others.""",
         date=when(1521, 4, 26, end=(1521, 4, 27)), camera={"center": [123.97, 10.3], "zoom": 10.5},
         entities=[ent("Battle of Mactan", "Q2091449", role="27 April 1521"), ent("Lapulapu", "Q216275", role="chief of Mactan"),
                   ent("Ferdinand Magellan", "Q1496", role="killed in the battle")])
     st.state("mactan-site", active=True, state="contested")
-    st.put("landing", start=CEBU, move="attack", via=[(123.98, 10.29)], at=offset(MACTAN, east=-400, north=-300))
+    st.put("landing", start=CEBU, move="attack", via=[(123.945, 10.335), (123.99, 10.345), (124.02, 10.33)],
+           at=offset(MACTAN, east=-400, north=-300))
     st.note(MACTAN, "Magellan killed, 27 April", "death")
 
     # 11 ── 1 May – 31 October 1521
     st.step("southeast-asia", "Massacre at Cebu, search for the Moluccas", "May – Oct 1521", """
         The survivors chose Duarte Barbosa and Juan Serrano as joint commanders. On 1 May Humabon invited the officers to a
-        feast; twenty-seven were killed, and the ships left Serrano behind. With 115 men too few for three ships, the
-        Concepción was burned on 2 May. The Trinidad and Victoria then wandered through the archipelago for six months,
-        calling at Palawan and Brunei and seizing a junk. On 21 September Carvalho was deposed; Elcano took command of the
-        Victoria and Gonzalo de Espinosa the Trinidad.""",
+        feast, where Barbosa and many others were killed. Too few men were left to sail three ships, and the Concepción was
+        burned on 2 May. The Trinidad and Victoria then wandered through Southeast Asia for six months, calling at Palawan
+        and Brunei and seizing a junk. In September João Lopes Carvalho was deposed as captain-general; Elcano took command
+        of the Victoria and Gonzalo de Espinosa the Trinidad.""",
         date=when(1521, 5, 1, end=(1521, 10, 31)), camera={"center": [120.0, 7.5], "zoom": 5.0},
-        entities=[ent("Juan Sebastián Elcano", "Q201510", role="captain of the Victoria from 21 September"),
-                  ent("Palawan", "Q13869", role="call on the way to Brunei")])
+        entities=[ent("Juan Sebastián Elcano", "Q201510", role="captain of the Victoria from September 1521"),
+                  ent("Palawan", "Q1061269", role="call on the way to Brunei")])
     for fid in ("palawan", "brunei"):
         st.state(fid, active=True)
     st.state("cebu", state="contested", label="Cebu (feast massacre, 1 May)")
@@ -279,31 +289,33 @@ def build() -> dict:
     # 13 ── 21 December 1521 – 6 May 1522
     st.step("indian-ocean", "The Victoria alone", "21 Dec 1521 – 6 May 1522", """
         On 21 December 1521 the Victoria sailed from Tidore under Elcano with her cargo of cloves, taking the Indian Ocean
-        route and keeping well away from Portuguese posts. She rounded the Cape of Good Hope on 6 May 1522 with only rice
-        left to eat. The line through the Banda Sea and south of Java is a reconstruction. Twenty men died of hunger on the
-        way north.""",
+        route and keeping well away from Portuguese posts. After fifteen days of repairs at Wetar she made for Timor, left
+        it on 7 February 1522 and sailed west near 10°32′S, past Christmas Island and the Cocos Islands, before turning
+        south-west to keep clear of Portuguese India. She rounded the Cape of Good Hope on 6 May 1522 with only rice left to
+        eat.""",
         date=when(1521, 12, 21, end=(1522, 5, 6)), camera={"center": [72.0, -18.0], "zoom": 2.1},
         entities=[ent("Victoria", "Q899710", role="the ship that completed the circuit"), ent("Cape of Good Hope", "Q4092", role="rounded 6 May 1522")])
     st.state("cape-good-hope", active=True)
     st.hide("armada")
-    st.put("trinidad", at=list(TIDORE), state="aground")
+    st.put("trinidad", at=offset(TIDORE, east=-7_000, north=2_000))
     lane("return", R1)
     st.put("victoria", start=TIDORE, move="sail", via=R1[1:-1], at=offset(CAPE_GOOD_HOPE, east=-8_000, north=-6_000))
     st.s["moves"][-1]["conjectural"] = True
 
     # 14 ── 9 – 10 July 1522
     st.step("cape-verde", "Cape Verde and a lost day", "9 – 10 Jul 1522", """
-        Starving, the Victoria put in at Portuguese Cape Verde on 9 July 1522. Elcano's careful log said 9 July; ashore it
-        was already 10 July. The crew bought food at first by claiming to come from the Americas, but when the Portuguese
-        found cloves aboard they seized thirteen men. The Victoria slipped away with her cargo of 26 tons of spices.
-        By then twenty men had died of hunger.""",
+        Starving, the Victoria put in at Ribeira Grande in Portuguese Cape Verde on 9 July 1522. By the crew's careful
+        records it was 9 July; ashore it was already 10 July. The crew bought food at first by claiming to come from the
+        Americas, but when the Portuguese found she was carrying spices from the East Indies they detained thirteen men.
+        The Victoria slipped away with her cargo of 26 tons of spices. By then twenty men had died of hunger.""",
         date=when(1522, 7, 9, end=(1522, 7, 10)), camera={"center": [-20.0, 14.0], "zoom": 5.4},
-        entities=[ent("Praia", "Q3751", role="port in Portuguese Cape Verde"), ent(*PORTUGAL, role="seized thirteen men", show=True),
+        entities=[ent("Cidade Velha", "Q464913", role="Ribeira Grande, the Portuguese port of call"),
+                  ent(*PORTUGAL, role="detained thirteen men", show=True),
                   ent("Juan Sebastián Elcano", "Q201510", role="captain of the Victoria")])
     st.hide("trinidad")
     st.state("praia", active=True, state="contested")
     lane("return", R1, R2)
-    st.put("victoria", start=CAPE_GOOD_HOPE, move="sail", via=R2[1:-1], at=offset(PRAIA, east=-3_000, north=-1_000))
+    st.put("victoria", start=CAPE_GOOD_HOPE, move="sail", via=R2[1:-1], at=offset(RIBEIRA_GRANDE, east=-3_000, north=-3_000))
     st.s["moves"][-1]["conjectural"] = True
 
     # 15 ── 6 September 1522
@@ -317,7 +329,7 @@ def build() -> dict:
                   ent(*SPAIN, role="the sponsor", show=True), ent("Charles I of Spain", "Q32500", role="received the survivors")])
     st.state("sanlucar", state="founded", label="Sanlúcar de Barrameda (return, 6 Sep 1522)")
     lane("return", R1, R2, R3)
-    st.put("victoria", start=PRAIA, move="sail", via=R3[1:-1], at=offset(SANLUCAR, east=-4_000, north=-3_000))
+    st.put("victoria", start=RIBEIRA_GRANDE, move="sail", via=R3[1:-1], at=offset(SANLUCAR, east=-4_000, north=-3_000))
 
     # ── features
     def port(fid: str, kind: str, at, label: str, name: str | None = None, qid: str | None = None, side: str = "spain", **extra) -> dict:  # noqa: ANN001
@@ -340,23 +352,24 @@ def build() -> dict:
         port("mutiny-site", "site", SAN_JULIAN_BAY, "Mutiny of 1 April", conjectural=True),
         port("santa-cruz", "site", SANTA_CRUZ, "Santa Cruz estuary", "Santa Cruz River", "Q1478566"),
         port("cape-virgenes", "site", CAPE_VIRGENES, "Cape Virgenes", "Cape Virgenes", "Q153731"),
-        port("strait-island", "site", STRAIT_ISLAND, "Island where the fleet split", "Strait of Magellan", "Q48365", conjectural=True),
+        port("strait-island", "site", STRAIT_ISLAND, "Island where the fleet split (Dawson or Isabel Island)", "Strait of Magellan",
+             "Q48365", conjectural=True),
         port("puka-puka", "site", PUKA_PUKA, "San Pablo (probably Puka-Puka)", "Puka-Puka", "Q1471237", conjectural=True),
         port("guam", "site", GUAM, "Guam, Island of Thieves", "Guam", "Q16635", side="local", conjectural=True),
         port("homonhon", "site", HOMONHON, "Homonhon", "Homonhon", "Q1626237", side="local"),
         port("limasawa", "site", LIMASAWA, "Limasawa, first Mass", "Limasawa", "Q173678", side="local"),
         port("cebu", "city", CEBU, "Cebu (Humabon)", side="local"),
         port("mactan-site", "site", MACTAN, "Mactan", "Battle of Mactan", "Q2091449", side="local"),
-        port("palawan", "site", PALAWAN, "Palawan", "Palawan", "Q13869", side="local"),
+        port("palawan", "site", PALAWAN, "Palawan", "Palawan", "Q1061269", side="local"),
         port("brunei", "port", BRUNEI, "Brunei", side="local"),
         port("tidore", "port", TIDORE, "Tidore, clove island", "Tidore Islands", "Q19153", side="local"),
         port("cape-good-hope", "site", CAPE_GOOD_HOPE, "Cape of Good Hope", "Cape of Good Hope", "Q4092"),
-        port("praia", "port", PRAIA, "Praia, Cape Verde", "Praia", "Q3751", side="portugal"),
+        port("praia", "port", RIBEIRA_GRANDE, "Ribeira Grande, Cape Verde", "Cidade Velha", "Q464913", side="portugal"),
         leg("atlantic", "Seville to Rio de Janeiro", A1, A2, A3),
         leg("patagonia", "Rio to Port St Julian and Santa Cruz", P1, P2, P3),
         leg("strait", "Through the strait", S1),
-        leg("pacific-east", "Pacific crossing, east of the antimeridian", PE),
-        leg("pacific-west", "Pacific crossing, west of the antimeridian", PW),
+        leg("pacific-east", "Pacific crossing, from the strait", PE),
+        leg("pacific-west", "Pacific crossing, to Guam", PW),
         leg("philippines", "Guam to Cebu", PH, PH2, PH3),
         leg("southeast-asia", "Cebu to Brunei and Tidore", SE1, SE2),
         leg("return", "Tidore round the Cape to Spain", R1, R2, R3, side="spain"),
@@ -366,7 +379,7 @@ def build() -> dict:
         schema=3,
         slug="magellan-elcano-circumnavigation",
         kind="exploration",
-        entity={"name": "Ferdinand Magellan", "wikidata": "Q1496"},
+        entity={"name": "Magellan–Elcano expedition", "wikidata": "Q1225170"},
         title="The first voyage round the world, 1519–1522",
         date_label="1519–1522",
         year=1519,
@@ -378,17 +391,21 @@ def build() -> dict:
             "America, crossed the Pacific in more than three months, and reached the Philippines, where Magellan was killed at Mactan "
             "in April 1521. The Victoria, under Juan Sebastián Elcano, reached the Moluccas, loaded cloves and sailed home round the "
             "Cape of Good Hope. She anchored at Sanlúcar on 6 September 1522 with eighteen survivors, the first ship to circle the "
-            "globe. This map follows the voyage leg by leg, from the Atlantic crossing to the return."
+            "globe."
         ),
         outcome="Of five ships and about 270 men, one ship and 18 men came home in September 1522; the route proved too long to be commercially useful.",
         uncertainty=(
-            "The expedition's own logs, Pigafetta's journal and Albo's logbook, fix landfalls and dates but not the lines between them, "
-            "so every sea lane here is a reconstruction through named capes, straits and islands: the Atlantic crossing, the Patagonian "
-            "coast, the Pacific (drawn as two features that meet either side of the antimeridian), the Visayan waters, the Borneo to "
-            "Tidore leg and the Victoria's run through the Banda Sea and south of Java. The Pacific islands are uncertain: San Pablo is "
-            "probably Puka-Puka, and the second island, Tiburones, is Caroline or Flint Island and is not drawn. The Guam anchorage, the "
-            "island where the fleet split in the strait and the bay of St Julian are conjectural. The sources give 270 or 277 men at "
-            "departure."
+            "The courses sailed between named landfalls are reconstructions through capes, straits and islands: the Atlantic crossing, "
+            "the Patagonian coast, the Pacific, the Visayan waters, the Borneo to Tidore leg and the Victoria's course from Tidore by "
+            "Wetar and Timor into the Indian Ocean. The Pacific islands are uncertain: San Pablo is likely Puka-Puka, and the second "
+            "island, Tiburones, is likely Caroline Island or Flint Island. The Guam anchorage and the bay of St Julian are conjectural. "
+            "The dates in the strait do not agree: the fleet is said to have entered it on 1 November, All Saints' Day, yet to have "
+            "reached the island inside it where it split up, likely Isabel Island or Dawson Island, on 28 October. Accounts of the Cebu feast differ: 27 men "
+            "killed, with Serrano left alive on the shore as the ships sailed, or Barbosa killed with Serrano (João Serrão) and 35 "
+            "sailors. The men left to burn the Concepción on 2 May are given as 115 and as 166, and "
+            "Carvalho's deposition as 21 September and as 17 September. The Portuguese detained 13 men at Cape Verde; King Charles "
+            "later pressed for the release of 12. The crew at departure is given as about 270, as 277 who sailed from Seville, and as "
+            "234 (or 247) sailors."
         ),
         legend=[
             {"swatch": "#b91c1c", "label": "Spanish expedition, ships and sea lanes", "style": "line"},
@@ -398,6 +415,8 @@ def build() -> dict:
         sources=[
             {"title": "Magellan expedition — Wikipedia", "url": "https://en.wikipedia.org/wiki/Magellan_expedition", "kind": "web"},
             {"title": "Battle of Mactan — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Mactan", "kind": "web"},
+            {"title": "Juan Sebastián Elcano — Wikipedia", "url": "https://en.wikipedia.org/wiki/Juan_Sebasti%C3%A1n_Elcano", "kind": "web"},
+            {"title": "Cidade Velha — Wikipedia", "url": "https://en.wikipedia.org/wiki/Cidade_Velha", "kind": "web"},
         ],
         sides=[
             {"id": "spain", "name": "Spanish expedition", "color": "#b91c1c", "polity": {"name": "Spanish Empire", "wikidata": "Q80702"},

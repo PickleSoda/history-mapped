@@ -27,9 +27,9 @@
   ],
   "zoom": 4.3
  },
- "intro": "The Seven Years' War, fought from 1756 to 1763, was the first conflict to span the globe. It grew out of a reversal of alliances: Britain joined Prussia, while France and Austria, enemies for centuries, joined forces with Russia against Frederick II, who held Silesia. In Europe Frederick fought off Austrians, Russians, French and Swedes from Saxony to the Baltic, winning at Rossbach and Leuthen and nearly losing everything at Kunersdorf. Overseas Britain, under Pitt, used its navy to take Louisbourg and Quebec and to destroy French fleets at Lagos and Quiberon Bay, while Clive and Coote broke French power in India. Spain joined France in 1762 and lost Havana and Manila. This map follows the war theatre by theatre in seventeen steps. The marches, sea passages and shaded areas are reconstructions.",
- "outcome": "The Anglo-Prussian side won. Britain gained New France and Florida, France kept its sugar islands, and Prussia kept Silesia.",
- "uncertainty": "Every march and sea passage is a reconstruction through the towns the sources name: the lines for Frederick's columns in Saxony and Bohemia, the routes to Rossbach, Leuthen, Olmütz, Zorndorf and Hochkirch, the Russian advance from Königsberg, Ferdinand's march from Emden, the French advance on Hastenbeck, the Hanoverian retreat, the voyages to Minorca, Lagos, Quiberon Bay, Louisbourg, Quebec, Havana and Manila, and the routes to Oswego, Fort William Henry, Plassey and Wandiwash. The sources give no departure port for the Manila expedition, only India; Madras is assumed. The site of Lagos has no Wikidata point and is placed east of the town; the Minorca point sits off the coast. The shaded areas (Saxony, East Prussia, Bengal, New France) are hulls around named places, not borders. The assault at Fort Duquesne is dated 13 or 14 September in different sources; the fort itself was burned by the French on 24 November 1758. Units' positions, dates given only as a year (Oswego, Plassey, Pondicherry) and the Hochkirch, Kolín, Maxen and Liegnitz points are approximate.",
+ "intro": "The Seven Years' War, fought from 1756 to 1763, was a global conflict. It grew out of a reversal of alliances: Britain joined Prussia, while France and Austria, long-time rivals, joined forces with Russia against Frederick II, who held Silesia. In Europe Frederick fought off Austrians, Russians, French and Swedes from Saxony to the Baltic, winning at Rossbach and Leuthen and nearly losing everything at Kunersdorf. Overseas Britain, under Pitt, used its navy to take Louisbourg and Quebec and to defeat French fleets at Lagos and Quiberon Bay, while Clive and Coote broke French power in India. Spain joined France in 1762 and lost Havana and Manila. The story follows the war theatre by theatre in seventeen steps. The marches, sea passages and shaded areas are reconstructions.",
+ "outcome": "The Anglo-Prussian side won. Britain gained Canada, the French lands east of the Mississippi and Florida, France chose to recover its sugar islands, and Prussia kept Silesia.",
+ "uncertainty": "Every march and sea passage is a reconstruction through named places, from Frederick's columns in Saxony to the voyages to Havana and Manila. The Manila expedition is recorded only as sailing from India; Madras as its port is assumed. Accounts place the action of 19 August east of Lagos, but also have La Clue lead his last ships to a small river west of the town; the point is placed east of Lagos. The Minorca point sits off the coast. The shaded areas (Saxony, East Prussia, Bengal, New France) are hulls around named places, not borders. Losses at Rossbach are given as about 548 Prussians and about 10,000 French and Imperial troops killed, or as 169 Prussians killed and 379 wounded against 8,000–10,000 French and Imperial troops killed, wounded and captured; the Austrian demographer Gaston Bodart counted 169–170 Prussian dead and 430 wounded. Hawke's fleet at Quiberon Bay is given as 23 ships of the line and as 24. The Manila force is given as 6,839 regulars, sailors and marines, and also as 10,300. Units' positions, dates given only as a year (Pondicherry) and the Hochkirch, Kolín, Maxen and Liegnitz points are approximate.",
  "legend": [
   {
    "swatch": "#1d4ed8",
@@ -81,6 +81,61 @@
   {
    "title": "Battle of Manila (1762) — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Manila_(1762)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Fort Duquesne — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Fort_Duquesne",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Fort Oswego — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Fort_Oswego",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Plassey — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Plassey",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Rossbach — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Rossbach",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Kunersdorf — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kunersdorf",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Torgau — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Torgau",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Quiberon Bay — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Quiberon_Bay",
+   "kind": "web"
+  },
+  {
+   "title": "James Wolfe — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/James_Wolfe",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Wandiwash — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Wandiwash",
+   "kind": "web"
+  },
+  {
+   "title": "Montreal campaign — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Montreal_campaign",
+   "kind": "web"
+  },
+  {
+   "title": "Treaty of Paris (1763) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Paris_(1763)",
    "kind": "web"
   }
  ],
@@ -258,6 +313,12 @@
    "side": "alliance",
    "kind": "fleet",
    "label": "Boscawen's fleet and Amherst's army"
+  },
+  {
+   "id": "saunders",
+   "side": "alliance",
+   "kind": "fleet",
+   "label": "Saunders' fleet with Wolfe's army"
   },
   {
    "id": "forbes",
@@ -2484,28 +2545,24 @@
      41.5
     ],
     [
-     3.32,
-     40.8372
+     3.2187,
+     40.8718
     ],
     [
-     2.6535,
-     40.1705
+     2.4522,
+     40.2384
     ],
     [
-     2.0,
-     39.5
+     1.7,
+     39.6
     ],
     [
-     1.3625,
-     39.03
+     0.9,
+     39.0
     ],
     [
-     0.7335,
-     38.5566
-    ],
-    [
-     0.1127,
-     38.0799
+     0.1932,
+     38.3021
     ],
     [
      -0.5,
@@ -2532,12 +2589,16 @@
      35.95
     ],
     [
-     -5.4984,
-     36.0792
+     -5.6,
+     35.96
     ],
     [
-     -6.5,
-     36.2
+     -6.3,
+     36.05
+    ],
+    [
+     -6.8484,
+     36.2763
     ],
     [
      -7.4,
@@ -2598,20 +2659,12 @@
    "side": "alliance",
    "line": [
     [
-     15.9,
-     52.1
+     14.58,
+     52.5
     ],
     [
-     15.6003,
-     52.1504
-    ],
-    [
-     15.3,
-     52.2
-    ],
-    [
-     14.957,
-     52.277
+     14.64,
+     52.44
     ],
     [
      14.6128,
@@ -2672,100 +2725,108 @@
      13.0978
     ],
     [
-     -60.4249,
-     13.5049
+     -60.1002,
+     13.5995
     ],
     [
-     -61.2341,
-     13.9095
+     -60.584,
+     14.1002
     ],
     [
-     -62.0462,
-     14.3113
+     -61.07,
+     14.6
     ],
     [
-     -62.8611,
-     14.7104
+     -61.7121,
+     14.8018
     ],
     [
-     -63.679,
-     15.1067
+     -62.3555,
+     15.0018
     ],
     [
-     -64.5,
-     15.5
+     -63.0,
+     15.2
     ],
     [
-     -64.9093,
-     16.1688
+     -63.7932,
+     15.6259
     ],
     [
-     -65.3213,
-     16.8368
+     -64.5898,
+     16.049
     ],
     [
-     -65.7362,
-     17.5039
+     -65.3897,
+     16.4691
     ],
     [
-     -66.1542,
-     18.1702
-    ],
-    [
-     -66.5754,
-     18.8356
+     -66.1931,
+     16.8861
     ],
     [
      -67.0,
-     19.5
+     17.3
     ],
     [
-     -67.7415,
-     19.8579
+     -67.324,
+     17.8503
     ],
     [
-     -68.4863,
-     20.2128
+     -67.65,
+     18.4
     ],
     [
-     -69.2345,
-     20.5645
+     -68.0737,
+     18.9005
     ],
     [
-     -69.9862,
-     20.913
+     -68.5,
+     19.4
     ],
     [
-     -70.7413,
-     21.2582
+     -69.1644,
+     19.6691
     ],
     [
-     -71.5,
-     21.6
+     -69.8311,
+     19.9358
     ],
     [
-     -72.3524,
-     21.7419
+     -70.5,
+     20.2
     ],
     [
-     -73.2064,
-     21.8794
+     -71.333,
+     20.2373
     ],
     [
-     -74.062,
-     22.0125
+     -72.1663,
+     20.2706
     ],
     [
-     -74.9193,
-     22.1411
+     -73.0,
+     20.3
     ],
     [
-     -75.778,
-     22.2653
+     -73.664,
+     20.6026
     ],
     [
-     -76.6383,
-     22.3849
+     -74.3307,
+     20.9026
+    ],
+    [
+     -75.0,
+     21.2
+    ],
+    [
+     -75.8283,
+     21.6375
+    ],
+    [
+     -76.6616,
+     22.0709
     ],
     [
      -77.5,
@@ -2831,56 +2892,44 @@
      10.4
     ],
     [
-     81.0179,
-     9.5834
+     81.252,
+     9.7505
     ],
     [
-     81.1353,
-     8.7668
+     81.6025,
+     9.1007
     ],
     [
-     81.2521,
-     7.9501
+     81.9519,
+     8.4505
     ],
     [
-     81.3685,
-     7.1335
+     82.3,
+     7.8
     ],
     [
-     81.4844,
-     6.3167
+     83.1176,
+     7.4899
     ],
     [
-     81.6,
-     5.5
+     83.9339,
+     7.1783
     ],
     [
-     82.3999,
-     5.5163
+     84.7492,
+     6.8653
     ],
     [
-     83.1998,
-     5.5314
+     85.5634,
+     6.5508
     ],
     [
-     83.9997,
-     5.5456
+     86.3766,
+     6.2351
     ],
     [
-     84.7997,
-     5.5586
-    ],
-    [
-     85.5998,
-     5.5706
-    ],
-    [
-     86.3998,
-     5.5815
-    ],
-    [
-     87.1999,
-     5.5913
+     87.1887,
+     5.9181
     ],
     [
      88.0,
@@ -2915,76 +2964,84 @@
      6.5
     ],
     [
-     94.7522,
-     6.1691
+     94.8338,
+     6.368
     ],
     [
-     95.5034,
-     5.8372
+     95.6671,
+     6.2347
     ],
     [
-     96.2538,
-     5.5042
+     96.5,
+     6.1
     ],
     [
-     97.0033,
-     5.1703
+     97.2009,
+     5.7342
     ],
     [
-     97.752,
-     4.8356
+     97.9009,
+     5.3675
     ],
     [
-     98.5,
-     4.5
+     98.6,
+     5.0
     ],
     [
-     99.2015,
-     4.001
+     99.134,
+     4.5337
     ],
     [
-     99.9021,
-     3.5015
+     99.6673,
+     4.067
     ],
     [
-     100.602,
-     3.0014
+     100.2,
+     3.6
     ],
     [
-     101.3013,
-     2.5009
+     100.8006,
+     3.067
+    ],
+    [
+     101.4005,
+     2.5336
     ],
     [
      102.0,
      2.0
     ],
     [
-     102.7335,
-     1.7669
+     102.6001,
+     1.6251
     ],
     [
-     103.4668,
-     1.5336
+     103.2,
+     1.25
     ],
     [
-     104.2,
+     103.85,
+     1.18
+    ],
+    [
+     104.4,
      1.3
     ],
     [
-     104.6588,
-     2.0404
+     104.8189,
+     2.0403
     ],
     [
-     105.1181,
-     2.7806
+     105.2383,
+     2.7805
     ],
     [
-     105.578,
-     3.5206
+     105.6581,
+     3.5205
     ],
     [
-     106.0385,
-     4.2605
+     106.0787,
+     4.2604
     ],
     [
      106.5,
@@ -3168,7 +3225,7 @@
    "id": "minorca",
    "title": "Minorca and the Mediterranean",
    "time": "April–June 1756",
-   "narrative": "The war opened at sea. A large French force gathered at Toulon and attacked Minorca, a British naval base since 1713. Admiral John Byng sailed from Gibraltar to relieve the garrison in Fort St Philip, and the fleets met off the island on 20 May. The action was indecisive in its blows but a French strategic victory: Byng drew off to Gibraltar, and the island fell on 28 June. Byng was court-martialled for failing to do his utmost and shot in March 1757, a verdict that stunned the navy.",
+   "narrative": "The war opened at sea. A large French force gathered at Toulon and attacked Minorca, held by Britain since 1708. Admiral John Byng sailed from Gibraltar to relieve the garrison holding out in St Philip's Castle at Port Mahon, and the fleets met off the island on 20 May. The battle was a French strategic victory: Byng drew off to Gibraltar, and the island fell on 28 June. Byng was court-martialled for failing to do his utmost and, despite pleas for clemency, shot on 14 March 1757.",
    "positions": {
     "byng": {
      "at": [
@@ -3610,7 +3667,7 @@
    "id": "north-america-1756",
    "title": "Oswego and Fort William Henry",
    "time": "August 1756 – August 1757",
-   "narrative": "In North America the French held the initiative. Under the Marquis de Montcalm they took Fort Oswego on Lake Ontario in 1756, and in August 1757 besieged Fort William Henry at the head of Lake George. Its garrison surrendered, but the French-allied warriors broke the terms of capitulation and attacked the column marching out, killing many and taking captives. French naval deployments in 1757 also saved Louisbourg, the fortress that guarded the sea road to Quebec. In these years the Six Nations stood with the British, and the Algonquin, Abenaki and Huron with the French.",
+   "narrative": "In North America the French held the initiative. Under the Marquis de Montcalm they took Fort Oswego on Lake Ontario in August 1756, and in August 1757 besieged Fort William Henry at the southern end of Lake George. Its garrison surrendered, but the French-allied warriors broke the terms of capitulation and attacked the column marching out, killing many and taking captives. French naval deployments in 1757 also saved Louisbourg, the fortress that guarded the sea road to Quebec. In these years the Six Nations stood with the British, and the Algonquin, Abenaki and Huron with the French.",
    "positions": {
     "browne": {
      "state": "hidden"
@@ -3669,8 +3726,8 @@
    "notes": [
     {
      "at": [
-      -74.08256,
-      43.105518
+      -76.50689,
+      43.24085
      ],
      "text": "Oswego taken in 1756",
      "kind": "capture"
@@ -3843,7 +3900,7 @@
    "id": "plassey",
    "title": "Plassey and Bengal",
    "time": "1757",
-   "narrative": "The war reached India through Bengal. Siraj ud-Daulah, Nawab of Bengal and a French ally, had taken Calcutta from the British; Robert Clive recaptured it and, in the same year, seized the French settlement of Chandernagar. He then marched up the Hooghly and the Bhagirathi with about 3,000 men and on 23 June faced the Nawab's far larger host at Plassey. A conspiracy of the Nawab's own commanders decided the day, and Siraj ud-Daulah was ousted. Bengal's revenue passed into the hands of the East India Company.",
+   "narrative": "The war reached India through Bengal. Siraj ud-Daulah, Nawab of Bengal and a French ally, had taken Calcutta from the British; Robert Clive recaptured it and, in the same year, seized the French settlement of Chandernagar. He then marched up the Hooghly, also called the Bhagirathi, with about 3,000 men and on 23 June faced the Nawab's far larger host at Plassey. A conspiracy of the Nawab's own commanders decided the day, and Siraj ud-Daulah was ousted. Mir Jafar, his commander-in-chief, became Nawab, and the Company gained great wealth and influence over him.",
    "positions": {
     "montcalm": {
      "state": "hidden"
@@ -4025,7 +4082,7 @@
    "id": "bohemia",
    "title": "Prague and Kolín",
    "time": "April–June 1757",
-   "narrative": "On 18 April 1757 Frederick marched into Bohemia to seek a decisive battle. He won the bloody Battle of Prague on 6 May and shut the Austrians inside the city, but Leopold von Daun gathered about 30,000 men and moved to relieve it. Frederick, too weak to besiege and screen at once, had to attack Daun's prepared position at Kolín, and met the first sharp defeat of his career. He lifted the siege and withdrew from Bohemia altogether, abandoning his hope of ending the war in a single campaign.",
+   "narrative": "On 18 April 1757 Frederick marched into Bohemia to seek a decisive battle. He won the bloody Battle of Prague on 6 May and shut the Austrians inside the city, but Leopold von Daun gathered about 30,000 men and moved to relieve it. Frederick, too weak to besiege and screen at once, had to attack Daun's prepared position at Kolín, and met the first sharp defeat of his career. His losses forced him to lift the siege and withdraw from Bohemia altogether.",
    "positions": {
     "clive": {
      "state": "hidden"
@@ -4214,7 +4271,7 @@
    "id": "rossbach-leuthen",
    "title": "Hastenbeck, Rossbach and Leuthen",
    "time": "July–December 1757",
-   "narrative": "The summer brought disaster. A French army beat the Hanoverian army under the Duke of Cumberland at Hastenbeck on 26 July and forced it to surrender at Klosterzeven; Russia took Memel and Sweden invaded Pomerania. Then Frederick turned the war around. On 5 November at Rossbach he broke a French and Imperial army under Soubise, losing about 550 men to some 10,000 of his enemies, and on 5 December at Leuthen he routed a much larger Austrian army, which he always called his greatest victory. Austria still refused to treat.",
+   "narrative": "The summer brought disaster. A French army beat the Hanoverian army under the Duke of Cumberland at Hastenbeck on 26 July and forced it to surrender at Klosterzeven; Russia took Memel and Sweden invaded Pomerania. Then Frederick turned the war around. On 5 November at Rossbach he broke a French and Imperial army under Soubise at far smaller cost to his own, and on 5 December at Leuthen he routed a much larger Austrian army, which he always called his greatest victory. Austria still refused to treat.",
    "positions": {
     "daun": {
      "state": "hidden"
@@ -4364,7 +4421,7 @@
       11.89444,
       50.999644
      ],
-     "text": "Only c. 550 Prussians killed at Rossbach",
+     "text": "Soubise's army scatters at Rossbach",
      "kind": "clash"
     }
    ],
@@ -4544,7 +4601,7 @@
    "id": "europe-1758",
    "title": "Olmütz, Krefeld, Zorndorf and Hochkirch",
    "time": "January–October 1758",
-   "narrative": "In 1758 Frederick tried Moravia and laid siege to Olmütz, but an Austrian victory at Domstadtl on 30 June destroyed his supply convoy, and he gave up his last great invasion of Austria. Russian troops had overrun East Prussia in January; on 25 August he fought Fermor's army at Zorndorf, an exhausting draw that he claimed. In the west Ferdinand of Brunswick drove the French from Hanover and beat them at Krefeld. On 14 October Daun's Austrians surprised Frederick at Hochkirch and took much of his artillery, but made little of it.",
+   "narrative": "In 1758 Frederick tried Moravia and laid siege to Olmütz, but an Austrian victory at Domstadtl on 30 June destroyed his supply convoy, and he gave up his last great invasion of Austria. Russian troops had overrun East Prussia in January; on 25 August he fought Fermor's army at Zorndorf. The Russians withdrew and Frederick claimed victory, but the American historian Daniel Marston calls the battle a draw, with both sides too exhausted to fight on. In the west Ferdinand of Brunswick drove the French from Hanover and beat them at Krefeld. On 14 October Daun's Austrians surprised Frederick at Hochkirch and took much of his artillery, but made little of it.",
    "positions": {
     "french-west": {
      "state": "hidden"
@@ -5013,7 +5070,7 @@
    "id": "louisbourg",
    "title": "Louisbourg and the Ohio",
    "time": "June–November 1758",
-   "narrative": "Pitt put the war overseas first. In late May a fleet under Boscawen left Halifax carrying an army under Amherst, and on 8 June Wolfe's division forced a landing near Louisbourg, the gate of the St Lawrence. The fortress fell on 26 July, and the French ships in its harbour were burned or taken. Fort Frontenac also fell to the British. On the Ohio a British probe was beaten off near Fort Duquesne on 14 September, but the French could not hold the fort against the main army and burned it on 24 November. The only reverse was at Carillon (Ticonderoga), where 4,000 French beat 16,000 British.",
+   "narrative": "Pitt put the war overseas first. In late May a fleet under Boscawen left Halifax carrying an army under Amherst, and on 8 June Wolfe's division forced a landing near Louisbourg, the gate of the St Lawrence. The fortress fell on 26 July, and the French ships in its harbour were burned or taken. Fort Frontenac also fell to the British. On the Ohio a British probe was beaten off near Fort Duquesne on 14 September, but the French could not hold the fort against the main army and burned it on 24 November. The successes were dampened by an embarrassing defeat at Carillon (Ticonderoga), where 4,000 French troops repulsed 16,000 British.",
    "positions": {
     "ferdinand": {
      "state": "hidden"
@@ -5029,8 +5086,8 @@
     },
     "forbes": {
      "at": [
-      -80.105473,
-      40.44163
+      -79.928224,
+      40.423644
      ]
     }
    },
@@ -5072,8 +5129,8 @@
        40.25
       ],
       [
-       -80.105473,
-       40.44163
+       -79.928224,
+       40.423644
       ]
      ],
      "label": "the main British army",
@@ -5509,10 +5566,13 @@
    "time": "June 1759 – September 1760",
    "narrative": "In 1759 every British campaign against New France succeeded. Niagara and Carillon fell in July. From June Wolfe's army camped on the Île d'Orléans below Quebec and besieged it for three months, and on 13 September he led 5,000 men up a goat path onto the Plains of Abraham. Montcalm attacked at once and was broken by the British volleys; both generals were mortally wounded. Lévis won at Sainte-Foy in 1760 but could not retake the city, and after a two-month campaign by overwhelming forces Montreal surrendered on 8 September 1760.",
    "positions": {
+    "boscawen-1758": {
+     "state": "hidden"
+    },
     "forbes": {
      "state": "hidden"
     },
-    "boscawen-1758": {
+    "saunders": {
      "at": [
       -70.918909,
       46.903734
@@ -5541,12 +5601,12 @@
    },
    "moves": [
     {
-     "unit": "boscawen-1758",
+     "unit": "saunders",
      "type": "sail",
      "path": [
       [
-       -60.021991,
-       45.840451
+       -59.9,
+       45.7
       ],
       [
        -59.4,
@@ -5601,6 +5661,22 @@
        46.93521
       ],
       [
+       -71.1,
+       46.835
+      ],
+      [
+       -71.19,
+       46.811
+      ],
+      [
+       -71.215,
+       46.797
+      ],
+      [
+       -71.24,
+       46.782
+      ],
+      [
        -71.239707,
        46.797173
       ]
@@ -5644,7 +5720,7 @@
        45.47302
       ]
      ],
-     "label": "down the St Lawrence, 1760",
+     "label": "Amherst from Lake Ontario, 1760",
      "conjectural": true
     }
    ],
@@ -5837,15 +5913,15 @@
    "id": "naval-1759",
    "title": "Lagos and Quiberon Bay",
    "time": "August–November 1759",
-   "narrative": "France meant to invade Britain in 1759, gathering troops near the Loire and joining its Brest and Toulon fleets. In August La Clue's Mediterranean fleet slipped through the Strait of Gibraltar, but Boscawen, refitting at Gibraltar, caught it on 18 and 19 August: two French ships escaped, and the rest were captured or destroyed off Lagos. On 20 November Hawke, with 23 ships of the line, caught Conflans' 21 near Quiberon Bay in a gale, and sank, captured or drove aground much of the French fleet. The invasion was never launched.",
+   "narrative": "France meant to invade Britain in 1759, gathering troops near the Loire and joining its Brest and Toulon fleets. On 17 August La Clue's Mediterranean fleet slipped through the Strait of Gibraltar, but Boscawen, refitting at Gibraltar, came out after it. In the dark half the French ships failed to follow La Clue's change of course and went on to Cádiz. Boscawen caught the rest on 18 August and took one; two escaped in the night, and on 19 August off Lagos he captured two more and destroyed the last two. On 20 November Hawke caught Conflans' 21 ships of the line near Quiberon Bay in a gale, and sank, captured or drove aground much of the French fleet. The invasion was never launched.",
    "positions": {
     "amherst-1760": {
      "state": "hidden"
     },
-    "boscawen-1758": {
+    "montcalm": {
      "state": "hidden"
     },
-    "montcalm": {
+    "saunders": {
      "state": "hidden"
     },
     "wolfe": {
@@ -5892,8 +5968,12 @@
        41.5
       ],
       [
-       2.0,
-       39.5
+       1.7,
+       39.6
+      ],
+      [
+       0.9,
+       39.0
       ],
       [
        -0.5,
@@ -5908,8 +5988,12 @@
        35.95
       ],
       [
-       -6.5,
-       36.2
+       -5.6,
+       35.96
+      ],
+      [
+       -6.3,
+       36.05
       ],
       [
        -7.4,
@@ -6035,7 +6119,7 @@
     {
      "name": "Battle of Quiberon Bay",
      "wikidata": "Q450318",
-     "role": "20 November 1759"
+     "role": "20-21 November 1759"
     },
     {
      "name": "Edward Boscawen",
@@ -6095,28 +6179,24 @@
        41.5
       ],
       [
-       3.32,
-       40.8372
+       3.2187,
+       40.8718
       ],
       [
-       2.6535,
-       40.1705
+       2.4522,
+       40.2384
       ],
       [
-       2.0,
-       39.5
+       1.7,
+       39.6
       ],
       [
-       1.3625,
-       39.03
+       0.9,
+       39.0
       ],
       [
-       0.7335,
-       38.5566
-      ],
-      [
-       0.1127,
-       38.0799
+       0.1932,
+       38.3021
       ],
       [
        -0.5,
@@ -6143,12 +6223,16 @@
        35.95
       ],
       [
-       -5.4984,
-       36.0792
+       -5.6,
+       35.96
       ],
       [
-       -6.5,
-       36.2
+       -6.3,
+       36.05
+      ],
+      [
+       -6.8484,
+       36.2763
       ],
       [
        -7.4,
@@ -6239,12 +6323,12 @@
      "type": "march",
      "path": [
       [
-       15.9,
-       52.1
+       14.58,
+       52.5
       ],
       [
-       15.3,
-       52.2
+       14.64,
+       52.44
       ],
       [
        14.61278,
@@ -6413,20 +6497,12 @@
      "active": true,
      "line": [
       [
-       15.9,
-       52.1
+       14.58,
+       52.5
       ],
       [
-       15.6003,
-       52.1504
-      ],
-      [
-       15.3,
-       52.2
-      ],
-      [
-       14.957,
-       52.277
+       14.64,
+       52.44
       ],
       [
        14.6128,
@@ -6577,7 +6653,6 @@
     {
      "name": "Kingdom of Great Britain",
      "wikidata": "Q161885",
-     "role": "Coote's army",
      "show": true
     },
     {
@@ -6589,6 +6664,7 @@
     {
      "name": "East India Company",
      "wikidata": "Q83164",
+     "role": "Coote's army",
      "show": true
     },
     {
@@ -6656,9 +6732,9 @@
   },
   {
    "id": "prussia-1761",
-   "title": "Kolberg, Schweidnitz and the miracle",
+   "title": "Kolberg, Schweidnitz and Russia's about-face",
    "time": "1761 – October 1762",
-   "narrative": "By 1761 Prussia had about 100,000 men and no allies on the field but Hanover. At year's end the Russians stormed Kolberg, Prussia's last Baltic port, and the Austrians took Schweidnitz. Britain threatened to cut its subsidies, and Frederick's army had shrunk to some 60,000. Then on 5 January 1762 Empress Elizabeth died. Peter III ended the Russian occupation of East Prussia and Pomerania and lent Frederick a corps. Frederick recovered Schweidnitz and most of Silesia, and his brother Henry won at Freiberg on 29 October 1762.",
+   "narrative": "Prussia began 1761 with just 100,000 available troops, many of them new recruits. At year's end the Russians stormed Kolberg, Prussia's last Baltic port, and the Austrians took Schweidnitz. Britain threatened to cut its subsidies, and Frederick's army had shrunk to some 60,000. Then on 5 January 1762 Empress Elizabeth died. Peter III ended the Russian occupation of East Prussia and Pomerania and lent Frederick a corps. Frederick recovered Schweidnitz and most of Silesia, and his brother Henry won at Freiberg on 29 October 1762.",
    "positions": {
     "coote": {
      "state": "hidden"
@@ -6792,6 +6868,9 @@
     "konigsberg": {
      "active": true
     },
+    "berlin": {
+     "state": null
+    },
     "frederick-1759": {
      "active": false
     },
@@ -6808,7 +6887,7 @@
    "id": "havana",
    "title": "Spain enters: Havana",
    "time": "January–August 1762",
-   "narrative": "Spain, allied with France by the Family Compact, joined the war in January 1762; Britain had declared war on it on the 4th. Spain invaded Portugal but was stopped on the heights before Abrantes and driven back. In the Caribbean, a British expeditionary force of 42 warships and 31,000 troops and sailors left in March, gathered at Barbados in April and reached Havana on 6 June. It took the hill above Morro Castle, bombarded the fortress and, after Morro fell, the city surrendered in August 1762 as fever thinned the besiegers.",
+   "narrative": "Spain, allied with France by the Family Compact, joined the war in January 1762; Britain had declared war on it on the 4th. Spain invaded Portugal but was stopped on the heights before Abrantes and driven back. A British expeditionary force sailed on 5 March, reached Barbados on 20 April and was reinforced at Martinique and off Saint-Domingue; it eventually numbered 42 warships and 31,000 troops and sailors. It arrived off Havana on 6 June, took the hill above Morro Castle and bombarded the fortress; after Morro fell, the city surrendered on 13 August as fever thinned the besiegers.",
    "positions": {
     "austrians": {
      "state": "hidden"
@@ -6830,16 +6909,36 @@
        13.09778
       ],
       [
-       -64.5,
-       15.5
+       -61.07,
+       14.6
+      ],
+      [
+       -63.0,
+       15.2
       ],
       [
        -67.0,
-       19.5
+       17.3
       ],
       [
-       -71.5,
-       21.6
+       -67.65,
+       18.4
+      ],
+      [
+       -68.5,
+       19.4
+      ],
+      [
+       -70.5,
+       20.2
+      ],
+      [
+       -73.0,
+       20.3
+      ],
+      [
+       -75.0,
+       21.2
       ],
       [
        -77.5,
@@ -6858,7 +6957,7 @@
        23.06941
       ]
      ],
-     "label": "42 ships, 31,000 men",
+     "label": "42 warships, 31,000 men",
      "conjectural": true
     }
    ],
@@ -6934,100 +7033,108 @@
        13.0978
       ],
       [
-       -60.4249,
-       13.5049
+       -60.1002,
+       13.5995
       ],
       [
-       -61.2341,
-       13.9095
+       -60.584,
+       14.1002
       ],
       [
-       -62.0462,
-       14.3113
+       -61.07,
+       14.6
       ],
       [
-       -62.8611,
-       14.7104
+       -61.7121,
+       14.8018
       ],
       [
-       -63.679,
-       15.1067
+       -62.3555,
+       15.0018
       ],
       [
-       -64.5,
-       15.5
+       -63.0,
+       15.2
       ],
       [
-       -64.9093,
-       16.1688
+       -63.7932,
+       15.6259
       ],
       [
-       -65.3213,
-       16.8368
+       -64.5898,
+       16.049
       ],
       [
-       -65.7362,
-       17.5039
+       -65.3897,
+       16.4691
       ],
       [
-       -66.1542,
-       18.1702
-      ],
-      [
-       -66.5754,
-       18.8356
+       -66.1931,
+       16.8861
       ],
       [
        -67.0,
-       19.5
+       17.3
       ],
       [
-       -67.7415,
-       19.8579
+       -67.324,
+       17.8503
       ],
       [
-       -68.4863,
-       20.2128
+       -67.65,
+       18.4
       ],
       [
-       -69.2345,
-       20.5645
+       -68.0737,
+       18.9005
       ],
       [
-       -69.9862,
-       20.913
+       -68.5,
+       19.4
       ],
       [
-       -70.7413,
-       21.2582
+       -69.1644,
+       19.6691
       ],
       [
-       -71.5,
-       21.6
+       -69.8311,
+       19.9358
       ],
       [
-       -72.3524,
-       21.7419
+       -70.5,
+       20.2
       ],
       [
-       -73.2064,
-       21.8794
+       -71.333,
+       20.2373
       ],
       [
-       -74.062,
-       22.0125
+       -72.1663,
+       20.2706
       ],
       [
-       -74.9193,
-       22.1411
+       -73.0,
+       20.3
       ],
       [
-       -75.778,
-       22.2653
+       -73.664,
+       20.6026
       ],
       [
-       -76.6383,
-       22.3849
+       -74.3307,
+       20.9026
+      ],
+      [
+       -75.0,
+       21.2
+      ],
+      [
+       -75.8283,
+       21.6375
+      ],
+      [
+       -76.6616,
+       22.0709
       ],
       [
        -77.5,
@@ -7073,7 +7180,7 @@
    "id": "manila",
    "title": "Manila",
    "time": "July–October 1762",
-   "narrative": "A second blow fell on the Spanish empire in the Pacific. A British invasion fleet sailed from India on 21 July and 1 August under Commodore Tiddeman and Vice-Admiral Cornish, carrying about 6,800 regulars, sailors and marines under Brigadier-General Draper. Twelve ships anchored in Manila Bay on 23 September, the landing came south of the city, and Fort Polverina fell on 25 September. Manila's defences proved unfinished, and the city was taken by 6 October, beginning an occupation that lasted eighteen months.",
+   "narrative": "A second blow fell on the Spanish empire in the Pacific. A British invasion fleet sailed from India on 21 July and 1 August under Commodore Tiddeman and Vice-Admiral Cornish, carrying 6,839 regulars, sailors and marines under Brigadier-General Draper. Twelve ships anchored in Manila Bay on 23 September, the landing came south of the city, and Fort Polverina fell on 25 September. Manila's defences proved unfinished, and the city was taken by 6 October, beginning an occupation that lasted eighteen months.",
    "positions": {
     "havana-fleet": {
      "state": "hidden"
@@ -7099,8 +7206,8 @@
        10.4
       ],
       [
-       81.6,
-       5.5
+       82.3,
+       7.8
       ],
       [
        88.0,
@@ -7111,15 +7218,31 @@
        6.5
       ],
       [
-       98.5,
-       4.5
+       96.5,
+       6.1
+      ],
+      [
+       98.6,
+       5.0
+      ],
+      [
+       100.2,
+       3.6
       ],
       [
        102.0,
        2.0
       ],
       [
-       104.2,
+       103.2,
+       1.25
+      ],
+      [
+       103.85,
+       1.18
+      ],
+      [
+       104.4,
        1.3
       ],
       [
@@ -7220,56 +7343,44 @@
        10.4
       ],
       [
-       81.0179,
-       9.5834
+       81.252,
+       9.7505
       ],
       [
-       81.1353,
-       8.7668
+       81.6025,
+       9.1007
       ],
       [
-       81.2521,
-       7.9501
+       81.9519,
+       8.4505
       ],
       [
-       81.3685,
-       7.1335
+       82.3,
+       7.8
       ],
       [
-       81.4844,
-       6.3167
+       83.1176,
+       7.4899
       ],
       [
-       81.6,
-       5.5
+       83.9339,
+       7.1783
       ],
       [
-       82.3999,
-       5.5163
+       84.7492,
+       6.8653
       ],
       [
-       83.1998,
-       5.5314
+       85.5634,
+       6.5508
       ],
       [
-       83.9997,
-       5.5456
+       86.3766,
+       6.2351
       ],
       [
-       84.7997,
-       5.5586
-      ],
-      [
-       85.5998,
-       5.5706
-      ],
-      [
-       86.3998,
-       5.5815
-      ],
-      [
-       87.1999,
-       5.5913
+       87.1887,
+       5.9181
       ],
       [
        88.0,
@@ -7304,76 +7415,84 @@
        6.5
       ],
       [
-       94.7522,
-       6.1691
+       94.8338,
+       6.368
       ],
       [
-       95.5034,
-       5.8372
+       95.6671,
+       6.2347
       ],
       [
-       96.2538,
-       5.5042
+       96.5,
+       6.1
       ],
       [
-       97.0033,
-       5.1703
+       97.2009,
+       5.7342
       ],
       [
-       97.752,
-       4.8356
+       97.9009,
+       5.3675
       ],
       [
-       98.5,
-       4.5
+       98.6,
+       5.0
       ],
       [
-       99.2015,
-       4.001
+       99.134,
+       4.5337
       ],
       [
-       99.9021,
-       3.5015
+       99.6673,
+       4.067
       ],
       [
-       100.602,
-       3.0014
+       100.2,
+       3.6
       ],
       [
-       101.3013,
-       2.5009
+       100.8006,
+       3.067
+      ],
+      [
+       101.4005,
+       2.5336
       ],
       [
        102.0,
        2.0
       ],
       [
-       102.7335,
-       1.7669
+       102.6001,
+       1.6251
       ],
       [
-       103.4668,
-       1.5336
+       103.2,
+       1.25
       ],
       [
-       104.2,
+       103.85,
+       1.18
+      ],
+      [
+       104.4,
        1.3
       ],
       [
-       104.6588,
-       2.0404
+       104.8189,
+       2.0403
       ],
       [
-       105.1181,
-       2.7806
+       105.2383,
+       2.7805
       ],
       [
-       105.578,
-       3.5206
+       105.6581,
+       3.5205
       ],
       [
-       106.0385,
-       4.2605
+       106.0787,
+       4.2604
       ],
       [
        106.5,
@@ -7475,7 +7594,7 @@
    "id": "peace",
    "title": "Hubertusburg and Paris",
    "time": "November 1762 – February 1763",
-   "narrative": "Weary and bankrupt, the powers made peace. France evacuated Prussia's Rhineland, and Russia had withdrawn. On 10 February 1763 the Treaty of Paris ended the war between Britain, France, Spain and Portugal: France ceded Canada and all its lands east of the Mississippi to Britain and Louisiana to Spain, Spain gave Florida to Britain, and Havana and Manila were returned. Five days later at Hubertusburg Austria gave Prussia back Glatz in return for Prussia leaving Saxony, confirming Frederick's hold on Silesia.",
+   "narrative": "With Prussia and Austria nearly out of money and Britain's subsidies to Frederick stopped, the powers made peace. France evacuated Prussia's Rhineland, and Russia had withdrawn. On 10 February 1763 the Treaty of Paris ended the war between Britain, France, Spain and Portugal: France ceded Canada and all its lands east of the Mississippi to Britain and Louisiana to Spain, Spain gave Florida to Britain, and Havana and Manila were returned. Five days later at Hubertusburg Austria gave Prussia back Glatz in return for Prussia leaving Saxony, confirming Frederick's hold on Silesia.",
    "positions": {
     "manila-fleet": {
      "state": "hidden"
@@ -7561,6 +7680,21 @@
      "active": false
     },
     "havana": {
+     "state": null
+    },
+    "mahon": {
+     "state": null
+    },
+    "pondicherry": {
+     "state": null
+    },
+    "chandernagar": {
+     "state": null
+    },
+    "kolberg": {
+     "state": null
+    },
+    "schweidnitz": {
      "state": null
     }
    },

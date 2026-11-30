@@ -146,11 +146,11 @@ def build() -> dict:
     st.step("assembly", "Deception and the sailing", "May – 5 June 1944", """
         Planning for the landings had begun in 1943, and the months before them were given to deceiving the
         Germans about the place and the date. Operation Fortitude South invented a First United States Army
-        Group under Patton in Kent and Sussex, fed by false radio traffic, to suggest that the blow would fall
-        at Calais; Patton stayed in England until 6 July. Allied bombers wrecked the radar stations and
-        the rail and road links behind the coast. Eisenhower's first choice of day was put off twenty-four hours
-        by bad weather, since the tides and the moon allowed only a few days in each month. The
-        fleet then weighed anchor from the ports of southern England.""",
+        Group under Patton in Kent and Sussex, to suggest that the blow would fall at Calais; genuine radio
+        messages from the 21st Army Group were routed to Kent and broadcast from there, and Patton stayed in
+        England until 6 July. Allied bombers wrecked the radar stations and the rail and road links behind the
+        coast. Eisenhower's first choice of day was put off twenty-four hours by bad weather, since the tides and
+        the moon allowed only a few days in each month, and he decided to go ahead on 6 June.""",
         date=when(1944, 5, end=(1944, 6, 5)), camera={"center": [-0.4, 50.4], "zoom": 6.3},
         entities=polities("Britain: the base of the assault", "American First Army", "occupied France: the Atlantic Wall")
         + [ent("Operation Overlord", "Q8641370", role="the campaign in Normandy"),
@@ -167,14 +167,15 @@ def build() -> dict:
     st.step("airborne-us", "The American paratroopers", "6 June 1944, from 00:15", """
         The invasion began in the dark with the airborne landings on both flanks. The US 82nd and 101st
         Airborne Divisions, over 13,000 men in C-47s, came in from the west across the Cotentin, with
-        pathfinders going down at 00:15; they were to take the causeways behind Utah Beach, the bridges over
-        the Merderet and the Douve, and the crossroads at Sainte-Mère-Église. Cloud and flak scattered the
+        pathfinders going down at 00:15; they were to take the causeways behind Utah Beach and the bridges over
+        the Merderet, destroy the bridges over the Douve, and seize the crossroads at Sainte-Mère-Église. Cloud
+        and flak scattered the
         planes, and only one of five drop zones was marked accurately. Many men fell in flooded fields; after
         a day only a third of the force was under its own divisions' command. The scatter confused the Germans,
         and within two hours of landing the 82nd had taken Sainte-Mère-Église, the first town liberated.""",
         date=when(1944, 6, 6), camera={"center": [-1.3, 49.43], "zoom": 8.6},
         entities=polities(ger="91st Division and static units on the Cotentin")
-        + [ent("Operation Tonga", "Q1756029", role="airborne assault, 5–7 June"),
+        + [ent("American airborne landings in Normandy", "Q29009", role="82nd and 101st Airborne Divisions"),
            ent("Sainte-Mère-Église", "Q28464386", role="first town liberated")])
     st.state("air-us", active=True, line=_line(AIR_US))
     st.state("dz-101", active=True)
@@ -202,8 +203,9 @@ def build() -> dict:
         6th Airborne Division now covered the flank of Sword Beach.""",
         date=when(1944, 6, 6), camera={"center": [-0.25, 49.27], "zoom": 10.0},
         entities=polities(ger="716th Division; 21st Panzer in reserve")
-        + [ent("Pegasus Bridge", "Q594779", role="captured intact, 00:16"),
-           ent("Battle of Merville Gun Battery", "Q4871715", role="guns disabled before 06:00")])
+        + [ent("Operation Tonga", "Q1756029", role="British 6th Airborne Division, 5–7 June"),
+           ent("Pegasus Bridge", "Q594779", role="captured intact, 00:16"),
+           ent("Battle of Merville Gun Battery", "Q4871715", role="guns disabled, 75 casualties")])
     st.state("air-uk", active=True, line=_line(AIR_UK))
     st.state("dz-6ab", active=True)
     st.state("pegasus", active=True, state="captured", by="allies")
@@ -216,8 +218,9 @@ def build() -> dict:
     st.note(offset(MERVILLE, east=3_000, north=3_000), "Merville battery: 75 mm guns, not heavy ones", "clash")
 
     # 4 ── 6 June, 05:00–06:30
-    st.step("bombardment", "Bombardment and the assault fleets", "6 June 1944, 05:00–06:30", """
-        About 2,200 bombers had hit the coast since midnight, though low cloud made them ineffective at Omaha.
+    st.step("bombardment", "Bombardment and the assault fleets", "6 June 1944, midnight–06:30", """
+        More than 2,200 bombers had hit the coast since midnight, though low cloud made them largely ineffective
+        at Omaha.
         Minesweepers swept channels through the night, and the invasion fleet of 6,939 vessels, drawn from
         eight navies, arrived off the beaches: the Western Task Force under Kirk for the American beaches and
         the Eastern Task Force under Vian for the British and Canadian ones. Naval bombardment began at 05:45.
@@ -293,8 +296,8 @@ def build() -> dict:
         winds the amphibious tanks were let go near the shore. Cruisers Ajax and Argonaut silenced three of the
         four guns at Longues-sur-Mer, and the strongpoint at Le Hamel fell at 16:00 to a demolition tank.
         No. 47 Royal Marine Commando moved on Port-en-Bessin and Hampshire men took Arromanches. At Juno,
-        delayed by choppy seas, Canadian infantry landed ahead of their armour and took many casualties
-        clearing Courseulles, Bernières and Saint-Aubin house by house. By dark the two beachheads had joined
+        delayed by choppy seas, Canadian infantry landed ahead of their armour, taking many casualties as they
+        came ashore, and cleared Courseulles, Bernières and Saint-Aubin house by house. By dark the two beachheads had joined
         into one 19 kilometres wide and 10 deep, short of Bayeux and of Carpiquet airfield.""",
         date=when(1944, 6, 6), camera={"center": [-0.55, 49.33], "zoom": 10.0},
         entities=polities("British 50th Division at Gold", canada="3rd Canadian Division at Juno")
@@ -321,8 +324,8 @@ def build() -> dict:
         quick-rising tide. Lord Lovat's commandos came ashore in the second wave, piped in by their piper; French troops
         under Kieffer took the casino strongpoint at Riva Bella. The Hillman
         strongpoint held until 20:15. An attempt on Caen failed, and at 16:00 the 21st Panzer Division
-        counter-attacked between Sword and Juno, nearly reaching the sea before it ran into the 3rd Division
-        and was pulled back. Caen was not taken.""",
+        counter-attacked between Sword and Juno and nearly reached the sea; it met stiff resistance from the
+        3rd Division and was soon recalled. Caen was not taken.""",
         date=when(1944, 6, 6), camera={"center": [-0.32, 49.27], "zoom": 10.0},
         entities=polities("British 3rd Division at Sword", ger="21st Panzer Division")
         + [ent("Sword Beach", "Q1138519", role="British beach, easternmost")])
@@ -342,14 +345,14 @@ def build() -> dict:
 
     # 9 ── night of 6 June
     st.step("nightfall", "The first night", "6 June 1944, night", """
-        By nightfall the Allies were ashore at all five beaches, with some 156,000 men across the Channel in the
-        first day. Utah had linked up with the paratroopers; Omaha was a thin foothold; Gold and Juno formed one
-        beachhead; Sword was joined to the airborne bridgehead on the Orne. But none of the first-day aims had
-        been met: Carentan, Saint-Lô, Bayeux and Caen were all in German hands, and only Gold and Juno were
+        By nightfall the Allies were ashore at all five beaches, with nearly 160,000 troops across the Channel in
+        the first day. Utah had linked up with the paratroopers; Omaha was a thin foothold; Gold and Juno formed one
+        beachhead; Sword was joined to the airborne bridgehead on the Orne. But the plan's first-day objectives
+        were not met: Carentan, Saint-Lô, Bayeux and Caen were all in German hands, and only Gold and Juno were
         linked. Allied casualties were at least 10,000, 4,414 of them confirmed dead; German losses are put at
-        4,000 to 9,000. Civilian deaths on D-Day and the day after are estimated at 3,000.""",
+        4,000 to 9,000. Civilian casualties on D-Day and the day after are estimated at 3,000.""",
         date=when(1944, 6, 6), camera={"center": [-0.7, 49.4], "zoom": 8.4},
-        entities=polities(ger="no counter-stroke: the beachheads held")
+        entities=polities(ger="still held Carentan, Saint-Lô, Bayeux and Caen")
         + [ent("Normandy landings", "Q16470", role="five beachheads in one day"), ent("Omar Bradley", "Q207955", role="US First Army")])
     for fid in ("beach-utah", "beach-omaha", "beach-gold", "beach-juno", "beach-sword", "dz-101", "dz-82", "dz-6ab",
                 "lane-utah", "lane-omaha", "lane-gold", "lane-juno", "lane-sword", "air-us", "air-uk"):
@@ -372,7 +375,8 @@ def build() -> dict:
         commandos on 7 June, Longues-sur-Mer's last gun surrendered the same day, and the surviving Rangers
         on Pointe du Hoc were relieved on 8 June. The Americans fought the Battle of Carentan from
         10 to 14 June, to join Utah to Omaha. By 12 June the five beachheads were continuous, a front of about
-        97 kilometres, 24 deep. The plan to hold the Avranches–Falaise line within three weeks had slipped.""",
+        97 kilometres, 24 deep. The plan was to hold all the ground north of the Avranches–Falaise line within
+        the first three weeks.""",
         date=when(1944, 6, 7, end=(1944, 6, 14)), camera={"center": [-0.9, 49.33], "zoom": 8.7},
         entities=polities(usa="V and VII Corps", ger="352nd Division, falling back")
         + [ent("Battle of Carentan", "Q576774", role="10–14 June, joined Utah to Omaha"),
@@ -383,12 +387,12 @@ def build() -> dict:
     st.state("carentan", state="captured", held_by="allies", label="Carentan (taken 10–14 June)")
     st.state("carentan-battle", active=True)
     st.state("port-en-bessin", active=True, state="captured", by="allies", held_by="allies")
-    st.put("us-82", at=offset(CARENTAN, east=5_000, north=8_000), move="advance", mlabel="to join Utah and Omaha")
+    st.put("us-101", at=offset(CARENTAN, east=1_000, north=2_500), move="advance", mlabel="Carentan, 10–14 June")
     st.put("us-omaha", at=offset(ISIGNY, east=-4_000, north=-3_000), move="advance", mlabel="Omaha troops towards Carentan")
     conj()
     st.hide("rangers")
     st.hide("us-4th")
-    st.hide("us-101")
+    st.hide("us-82")
     st.hide("uk-6ab")
     st.hide("uk-gold")
     st.hide("ca-juno")
@@ -404,7 +408,7 @@ def build() -> dict:
         across the Channel to Omaha (Mulberry A) and Gold (Mulberry B, at Arromanches). On 19 June a violent
         storm from the north-east struck before the pontoons of the American harbour were firmly anchored; after
         three days it was found too damaged to repair, and the Americans fell back on the open beaches. The
-        British harbour at Arromanches was used for ten months and landed two million men, four million tons
+        British harbour at Arromanches was used for ten months and landed millions of men, four million tons
         of supplies and half a million vehicles.""",
         date=when(1944, 6, 7, end=(1944, 6, 23)), camera={"center": [-0.85, 49.6], "zoom": 8.0},
         entities=polities(uk="Mulberry B at Arromanches", usa="Mulberry A at Omaha")
@@ -419,7 +423,7 @@ def build() -> dict:
     st.put("mulberry-convoy-b", at=[-0.63, 49.39], move="sail", start=[-0.9, 50.6], via=TOW_B[1:-1], mlabel="Mulberry B to Arromanches")
     conj()
     st.hide("us-omaha")
-    st.hide("us-82")
+    st.hide("us-101")
     st.note((-0.9, 49.47), "19 June: storm wrecks Mulberry A", "event")
 
     # 12 ── 9–26 June: Cherbourg
@@ -449,14 +453,14 @@ def build() -> dict:
 
     # 13 ── 7 June – 30 June: Caen
     st.step("caen-june", "Stalemate before Caen: Perch and Epsom", "June 1944", """
-        Montgomery's plan to take Caen quickly had failed on D-Day, and the fighting against the 21st Panzer, the
-        12th SS Hitlerjugend and other panzer units hardened into stalemate. In Operation Perch (7–14 June) XXX
-        Corps tried to encircle the city from the west, briefly entering Villers-Bocage, where an ambush sent it
-        back to Tilly-sur-Seulles. After storms from 17 to 23 June, Operation Epsom began on 26 June: VIII Corps
+        The British plan to take Caen on D-Day had failed, and the fighting against the 21st Panzer, the
+        12th SS Hitlerjugend and other units hardened into stalemate. In Operation Perch (7–14 June) XXX
+        Corps tried to encircle the city from the west, briefly entering Villers-Bocage, where an ambush forced
+        the British to withdraw on 14 June. After storms from 17 to 23 June, Operation Epsom began on 26 June: VIII Corps
         swung out south-west of Caen to cross the Odon. It missed its goals, but the Germans lost many tanks
         committing every panzer unit they had. Rundstedt was dismissed on 1 July, replaced by Kluge.""",
         date=when(1944, 6, 12, end=(1944, 6, 30)), camera={"center": [-0.5, 49.2], "zoom": 9.2},
-        entities=polities(uk="XXX and VIII Corps", ger="Panzer Group West", canada="3rd Canadian Division at Carpiquet")
+        entities=polities(uk="XXX and VIII Corps", ger="Panzer Group West", canada="3rd Canadian Division; Carpiquet still German")
         + [ent("Operation Perch", "Q2643015", role="7–14 June, failed to encircle Caen"),
            ent("Battle of Villers-Bocage", "Q700710", role="13 June, British ambushed"),
            ent("Operation Epsom", "Q2348027", role="26–30 June, Odon crossing"),
@@ -467,7 +471,7 @@ def build() -> dict:
     st.state("perch", active=True, line=_line(PERCH))
     st.state("epsom-line", active=True, line=_line(EPSOM))
     st.put("uk-xxx", at=offset(VILLERS_BOCAGE, east=3_000, north=3_000), move="advance", start=offset(BAYEUX, east=2_000, north=-1_000),
-           via=PERCH[1:-1], mlabel="Perch, withdrawn to Tilly")
+           via=PERCH[1:-1], mlabel="Perch, 7–14 June")
     conj()
     st.put("uk-viii", at=offset(CHEUX, east=0, north=-6_000), move="advance", start=offset(CHEUX, east=3_000, north=9_000),
            via=[CHEUX], mlabel="Epsom, 26 June")
@@ -509,7 +513,7 @@ def build() -> dict:
     st.put("uk-goodwood", at=offset(VERRIERES, east=-2_000, north=2_000), move="advance", start=offset(RANVILLE, east=0, north=1_000), via=GOODWOOD[1:-1],
            mlabel="Goodwood, 18–20 July")
     conj()
-    st.put("g-12ss", at=offset(VERRIERES, east=1_000, north=-5_000), state="engaged")
+    st.hide("g-12ss")
     st.note(offset(CAEN, east=-2_000, north=-9_000), "20 July: Hitler survives the bomb plot", "event")
 
     # 15 ── 25–31 July: Cobra
@@ -518,9 +522,9 @@ def build() -> dict:
         the air that killed some of the Americans too, among them Lieutenant General McNair. Progress was
         slow on the first day. But the German armour was fixed around Caen, there were no second lines, and
         once the crust broke resistance crumbled. By 27 July the organised defence was largely overcome and VII
-        and VIII Corps were isolating the Cotentin, and by 31 July XIX Corps had destroyed the last opposition
-        and entered Avranches. The Americans were now out of the bocage and into Brittany and the open country,
-        and Patton's Third Army was activated on 1 August.""",
+        and VIII Corps were isolating the Cotentin. VIII Corps, advancing south along the coast, seized Avranches,
+        and by 31 July XIX Corps had thrown back the last German counter-attacks. The First Army was now free of
+        the bocage, and Patton's Third Army was activated on 1 August.""",
         date=when(1944, 7, 25, end=(1944, 7, 31)), camera={"center": [-1.0, 48.95], "zoom": 8.3},
         entities=polities(usa="First Army under Bradley", ger="German forces west of Saint-Lô")
         + [ent("Operation Cobra", "Q700674", role="US breakout, from 25 July"),
@@ -530,7 +534,7 @@ def build() -> dict:
     st.state("goodwood-line", active=False)
     st.state("breakout", active=True)
     st.state("cobra-line", active=True, line=_line(COBRA))
-    st.state("avranches", active=True, state="captured", by="allies", held_by="allies", label="Avranches (31 July)")
+    st.state("avranches", active=True, state="captured", by="allies", held_by="allies", label="Avranches (by 31 July)")
     st.put("us-first", at=offset(AVRANCHES, east=0, north=6_000), move="advance", start=offset(SAINT_LO, east=-5_000, north=4_000), via=COBRA[1:-1],
            mlabel="Cobra: 25–31 July")
     conj()
@@ -631,22 +635,25 @@ def build() -> dict:
             "Montgomery and Admiral Ramsay, nearly 5,000 landing and assault craft crossed the Channel to open the "
             "liberation of France and a second front against Germany. After a night of airborne drops on both flanks "
             "and a naval and air bombardment, American, British and Canadian troops landed on five beaches, Utah, "
-            "Omaha, Gold, Juno and Sword, and took Pointe du Hoc in between. This map follows the day beach by beach, "
+            "Omaha, Gold, Juno and Sword, and took Pointe du Hoc in between. The account follows the day beach by beach, "
             "then the seven weeks of fighting that turned the footholds into a lodgement: the link-up of the beachheads, "
             "the Mulberry harbours, the capture of Cherbourg, the long struggle for Caen and the American breakout "
             "of Operation Cobra. Routes, drop zones and the shaded areas are reconstructions."
         ),
-        outcome="Allied victory: five beachheads on the first day, joined by 12 June. Cherbourg fell on 26 June and Caen on 21 July, and Cobra broke the German line at Avranches.",
+        outcome="Allied victory: five beachheads on the first day, joined by 12 June. Cherbourg fell on 26 June and Caen on 21 July, and Cobra broke through the German line and reached Avranches by 31 July.",
         uncertainty=(
-            "The sea lanes, the assembly areas off the Isle of Wight, the air corridors and the tows of the Mulberry "
-            "harbours are schematic: the sources give times and places but not tracks. The drop zones are hulls around "
-            "villages the sources name, not the zones themselves, since many paratroopers landed far from them. "
-            "The beach strips, the night-of-D-Day beachheads and the 12 June front use the widths and depths the "
-            "article gives, drawn around named places. The advances to Cherbourg, Villers-Bocage, Epsom, Charnwood, "
-            "Goodwood and Cobra are straight lines through towns the sources name. The Wikidata point for Operation "
-            "Epsom lies near Sword Beach, so the site is moved to Cheux. Sources vary slightly on the Mulberry A "
-            "storm date: the Mulberry article says 19 June, and another section dates storms from 17 to 23 June. "
-            "Casualties are minimum figures and the German estimate is a wide range."
+            "The sea lanes, the fleet's assembly areas, the air corridors and the tows of the Mulberry harbours are "
+            "schematic: times and places are recorded, but not tracks. The drop zones are hulls around named villages, "
+            "not the zones themselves, since many paratroopers landed far from them. The beach strips are schematic; "
+            "the Gold–Juno beachhead on the night of D-Day (19 by 10 km) and the 12 June front (about 97 by 24 km) "
+            "are approximated around named places. The advances to Cherbourg, Villers-Bocage, Epsom, Charnwood, "
+            "Goodwood and Cobra are straight lines through named towns. The recorded point for Operation Epsom lies "
+            "near Sword Beach, so the site is moved to Cheux. Dates for the June storm vary: it struck on 19 June and "
+            "abated three days later in two accounts, while a third gives storms from 17 to 23 June, which delayed "
+            "Operation Epsom. Operation Perch is dated 7 to 14 June in one account and 10 to 14 June in another. "
+            "After Villers-Bocage the British fell back to Tilly-sur-Seulles by one account and towards Caumont by "
+            "another. Counts of the men landed at Arromanches differ: over two million in one, almost three million "
+            "in another. Casualties are minimum figures and the German estimate is a wide range."
         ),
         legend=[
             {"swatch": "#1d4ed8", "label": "Allied route or advance (reconstructed)", "style": "line"},
@@ -673,7 +680,7 @@ def build() -> dict:
              "commanders": [{"name": "Gerd von Rundstedt", "wikidata": "Q70527", "role": "OB West; dismissed 1 July"},
                             {"name": "Erwin Rommel", "wikidata": "Q14060", "role": "Army Group B"},
                             {"name": "Günther von Kluge", "wikidata": "Q57141", "role": "OB West from 1 July"}],
-             "strength": "50,350+ on the coast on 6 June", "losses": "4,000–9,000 on D-Day"},
+             "strength": "50,350+ on 6 June; 170 coastal artillery guns", "losses": "4,000–9,000 on D-Day"},
         ],
         units=[
             {"id": "fusag", "side": "allies", "kind": "group", "label": "Phantom First US Army Group"},

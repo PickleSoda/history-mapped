@@ -1,10 +1,11 @@
 """The Sea Peoples, c. 1208-1175 BC — map story builder (schema 3, migration).
 Sources: the Wikipedia articles Sea Peoples, Battle of Perire, Battle of Djahy and Battle of the Delta,
 read through `brief` and `research`.
-Anchors: towns and sites from their own P625 (Ugarit, Hattusa, Byblos, Carchemish, Pelusium, Ascalon, Dora,
-Athribis, Medinet Habu, Battle of the Delta, Alashiya). Battle of Perire has no P625: placed in the western Delta
-(conjectural). Djahy is a regional centroid. Reconstructed: every march and voyage, every region, the Libyan
-and Anatolian starting points. The span starts at -1250, but the first dated event the sources give is c. 1208."""
+Anchors: towns and sites from their own P625 (Ugarit, Hattusa, Byblos, Carchemish, Ascalon, Dora,
+Athribis, Medinet Habu, Alashiya). Battle of Perire has no P625: placed in the western Delta
+(conjectural). Djahy is a conjectural point in southern Lebanon (the battle's P625 is in Galilee); the Delta
+battle sits offshore of the eastern Delta (its P625 is mid-Delta). Reconstructed: every march and voyage, every
+region, the Libyan and Anatolian starting points. The story opens with Perire, c. 1208 (Ramesses II's Sherden raid in the intro)."""
 from pipeline.map_stories.geo import offset
 from pipeline.map_stories.layout import Story, ent, when
 from pipeline.map_stories.wide import chain, city, conj, hull, march, region, sea_chain, site
@@ -14,14 +15,17 @@ UGARIT = (35.786, 35.602)       # P625
 HATTUSA = (34.615, 40.020)      # P625
 BYBLOS = (35.65, 34.117)        # P625
 CARCHEMISH = (38.015, 36.830)   # P625
-PELUSIUM = (32.6, 31.05)        # P625
+PELUSIUM = (32.6, 31.05)        # P625 of the later city; used only as an unnamed eastern-Delta point
 ASCALON = (34.546, 31.662)      # P625
 DORA = (34.916, 32.617)         # P625
-DJAHY = (35.333, 32.767)        # P625 of the battle (regional centroid)
-DELTA = (32.1, 31.48)          # off the Pelusiac mouths, eastern Delta shore (reconstructed)
+DJAHY = (35.35, 33.25)          # conjectural: southern Lebanon, as the battle articles put Djahy
+                                # (the battle's own P625, 35.333,32.767, lies in Lower Galilee)
+DELTA = (32.1, 31.48)          # off the eastern Delta shore (reconstructed)
+NILE_MOUTH = (31.88, 31.53)     # conjectural: at the Damietta mouth, where the Egyptian fleet lay hidden
 ATHRIBIS = (31.183, 30.467)     # P625
 MEDINET = (32.601, 25.72)       # P625
-ALASHIYA = (33.433, 35.1)       # P625 (Cyprus, east coast)
+ALASHIYA = (33.433, 35.1)       # P625 (central Cyprus)
+ALASHIYA_SEA = (34.05, 35.15)   # conjectural landfall in the bay off Enkomi, east coast of Cyprus
 AMURRU = (36.232, 34.570)       # P625
 PERIRE = (30.4, 30.9)           # conjectural: "western boundary", western Delta
 LIBYA = (22.0, 32.2)            # conjectural start, Cyrenaica coast
@@ -32,10 +36,12 @@ CILICIA = (35.0, 36.7)          # conjectural landing, Cilician coast
 LIB_LEG = [LIBYA, (26.5, 31.9), (29.0, 31.4), PERIRE]
 ANAT_LEG = [WANATOL, (31.5, 37.4), (34.0, 37.4), CILICIA]
 SEA_LEG1 = [(34.5, 36.4), (35.3, 36.0), UGARIT]
-SEA_LEG2 = [UGARIT, (34.8, 35.5), ALASHIYA]
-LAND_LEG1 = [AMURRU, BYBLOS, (35.15, 33.2), DJAHY]
+SEA_LEG2 = [UGARIT, (34.8, 35.3), ALASHIYA_SEA]
+LAND_LEG1 = [AMURRU, BYBLOS, (35.45, 33.6), DJAHY]
 LAND_LEG2 = [DJAHY, DORA, ASCALON, (33.6, 31.3), PELUSIUM]
-SEA_LEG3 = [(34.9, 35.2), (33.8, 33.9), (32.7, 32.4), (31.6, 31.9), (31.1, 31.45)]
+SEA_LEG3 = [(34.7, 33.3), (34.3, 32.5), (33.6, 31.7), (32.8, 31.5), DELTA]
+# land column into Amurru from the Cilician plain, round the head of the Gulf of Iskenderun (reconstructed)
+AMOR_LEG = [(35.3, 36.95), (36.25, 36.9), (36.25, 36.45), (36.15, 36.2), (36.0, 35.55), AMURRU]
 
 HATTI = ("Hittites", "Q5406")
 SEAP = ("Sea Peoples", "Q193850")
@@ -46,12 +52,14 @@ def build() -> dict:
     st = Story()
 
     st.step("perire", "A Libyan coalition at the Delta", "c. 1208 BC",
-            """In the fifth year of Merneptah the Libyan chief Meryey crossed Tehenu with his bowmen, his wife
-            and his children. With him came Sherden, Shekelesh, Ekwesh, Lukka and Teresh, whom the Great Karnak
-            Inscription calls northerners coming from all lands. They reached the fields of Perire on the western
-            edge of the Delta, where Egyptian bowmen broke them after about six hours. The king claimed 6,000 dead
-            and 9,000 prisoners. This is the first Egyptian record to set several later Sea Peoples names side by
-            side. The exact site of Perire is unknown, so it is placed here by the reconstruction.""",
+            """In the fifth year of Merneptah the Libyan chief Meryey fell upon the land of Tehenu with his
+            bowmen, his wife and his children. With him came Sherden, Shekelesh, Ekwesh, Lukka and Teresh, whom the
+            Great Karnak Inscription calls northerners coming from all lands. They reached the fields of Perire on
+            the western edge of the Delta, where Egyptian bowmen broke them after six hours. The inscription claims
+            6,000 Libyans, 2,201 Ekwesh, 722 Teresh and 200 Shekelesh killed and 9,000 captured, numbers the
+            Egyptologist Ian Shaw says cannot be taken at face value. With those of Ramesses II and Ramesses III,
+            this is one of three Egyptian narratives that name several of the later Sea Peoples together. Perire
+            was most likely a city in the Nile Delta.""",
             date=when(-1208, 7), camera={"center": [27.0, 31.4], "zoom": 5.0},
             entities=[ent("Merneptah", "Q158043", role="pharaoh"),
                       ent("Battle of Perire", "Q1152668", role="Egyptian victory"),
@@ -62,14 +70,15 @@ def build() -> dict:
     st.put("libyans", start=list(LIBYA), at=list(PERIRE), move="march", via=LIB_LEG[1:-1])
     conj(st)
     st.put("egypt-army", start=list(ATHRIBIS), at=offset(PERIRE, east=60_000, north=-20_000), move="march")
+    conj(st)
 
     st.step("anatolia", "Upheaval in the Hittite world", "c. 1200 BC",
-            """Around 1200 BC Hattusa, the Hittite capital, was abandoned or destroyed, and the lands once tied to
-            the Hittite king were cut off from one another. Later Egyptian texts name Hatti, Kode, Carchemish,
-            Arzawa and Alashiya among the countries that could not stand. Hittite and Egyptian records show that
-            peoples such as the Lukka were highly mobile, and recent work sees the Sea Peoples as refugees from a
-            crisis already under way rather than its cause. Carchemish survived under its viceroys. The movement
-            marked here, from the west of Anatolia toward Cilicia, is a reconstruction.""",
+            """Around 1200 BC the Hittite state disintegrated. Its capital, Hattusa, was gradually abandoned over
+            several decades, and the city's final burning probably came after the royal family had left. Later
+            Egyptian texts name Hatti, Kode, Carchemish, Arzawa and Alashiya among the countries that could not
+            stand and were cut down. Hittite and Egyptian records describe the Lukka as raiders, rebels and
+            pirates, a people who appear to have been highly mobile, and recent work tends to see the Sea Peoples
+            as refugees from a crisis already under way rather than its cause. Carchemish survived.""",
             date=when(-1200, end=(-1190,)), camera={"center": [33.0, 37.8], "zoom": 5.2},
             entities=[ent(*HATTI, role="empire in collapse", show=True),
                       ent("Hattusa", "Q181007", role="Hittite capital"),
@@ -84,13 +93,13 @@ def build() -> dict:
     st.put("anatolians", start=list(WANATOL), at=list(CILICIA), move="migrate", via=ANAT_LEG[1:-1])
     conj(st)
 
-    st.step("shikala", "People who lived on ships", "c. 1192 BC",
+    st.step("shikala", "People who lived on ships", "early 12th century BC",
             """Early in the twelfth century a Hittite great king, probably Suppiluliuma II, wrote to the prefect of
-            Ugarit about a man named Ibnadushu, who had been kidnapped by and lived among the Shikala, probably
+            Ugarit about a man named Ibnadushu, who had been kidnapped by and lived among the Shikala, perhaps
             the Shekelesh, a people the letter says lived on ships. The king wanted him sent for questioning. The
-            young Ammurapi, last king of Ugarit, was apparently too immature to reply. The letter is the earliest
-            sign that seafaring raiders from the Aegean world were working the Syrian coast, and some scholars
-            read it as a request for military intelligence.""",
+            young Ammurapi, last king of Ugarit, was apparently too immature to reply. It is the earliest of the
+            four letters from Ugarit that mention Sea Peoples, and it is generally read as a sign of the king's
+            interest in military intelligence.""",
             date=when(-1192, end=(-1188,)), camera={"center": [35.0, 36.2], "zoom": 6.0},
             entities=[ent("Ugarit", "Q191369", role="coastal city-state", show=True),
                       ent("Shekelesh", "Q391390", role="the Shikala of the letter"),
@@ -101,43 +110,47 @@ def build() -> dict:
     st.put("sea-fleet", start=[34.2, 36.5], at=[35.3, 36.0], move="sail", via=[[34.8, 36.3]])
     conj(st)
 
-    st.step("ugarit-fleet", "Twenty enemy ships", "c. 1190 BC",
-            """The last letters from Ugarit read as a countdown. Ammurapi told Eshuwara, the grand supervisor of
-            Alashiya, that an enemy fleet of twenty ships had been sighted at sea. Eshuwara answered by asking
-            where Ugarit's own troops and ships were. Another letter from the king describes the plight of the
-            city, with its army away in Hatti and its fleet in the Lukka lands, and begs for help. The viceroy of
-            Carchemish, which survived, had only advice to give. Ugarit's fall followed, about 1180 BC.""",
+    st.step("ugarit-fleet", "Twenty enemy ships", "early 12th century BC",
+            """The last letters from Ugarit seem to foreshadow its destruction. Ammurapi told Eshuwara, the grand
+            supervisor of Alashiya, that an enemy fleet of twenty ships had been sighted at sea. Eshuwara wrote
+            back asking where Ammurapi's own forces were, and where the twenty ships were now. Answering an appeal
+            for help from the king of Alashiya, Ammurapi described his own plight: enemy ships had burned his
+            towns, while his troops were in the land of Hatti and his ships in the land of Lukka. He also appealed
+            to the viceroy of Carchemish, a city that survived. Ugarit's fall followed.""",
             date=when(-1190, end=(-1185,)), camera={"center": [34.8, 35.6], "zoom": 6.4},
             entities=[ent("Ugarit", "Q191369", role="appealing for help", show=True),
                       ent("Alashiya", "Q1760729", role="asked about the fleet", show=True),
-                      ent("Carchemish", "Q283680", role="viceroy gave only counsel")])
+                      ent("Carchemish", "Q283680", role="appealed to for troops")])
     st.state("sea-route", line=sea_chain(SEA_LEG1, SEA_LEG2))
     st.state("alashiya", active=True)
     st.put("sea-fleet", at=list(UGARIT), move="sail")
-    st.note(offset(UGARIT, east=40_000, north=-70_000), "Enemy fleet of 20 ships sighted", "event", conjectural=True)
+    st.note(offset(UGARIT, east=-60_000, north=-30_000), "Enemy fleet of 20 ships sighted", "event", conjectural=True)
 
     st.step("ugarit-falls", "Ugarit and Alashiya fall", "c. 1180 BC",
-            """Neither Ugarit nor Alashiya, the copper kingdom of Cyprus, held out. Excavation shows Ugarit burnt and
-            never rebuilt as a city, and the letters left in its kilns were never sent. Alashiya is named with the
-            lands that could not stand, though how it ended is less clear. Pottery of Sardinian type found at a
-            fortified Cypriot settlement has led some scholars to link the Sherden with the Nuragic world. The
-            fleet's path from Ugarit to Cyprus below is a reconstruction.""",
+            """Neither Ugarit nor Alashiya, the copper-exporting kingdom on Cyprus, could fend off the onslaught,
+            and both were destroyed. Ugarit was sacked and abandoned; a letter written after its fall reports the
+            army humiliated, the food on the threshing floors burnt and the vineyards destroyed. Cyprus too was
+            overwhelmed and its capital sacked. Some archaeologists have proposed identifying the Sherden with the
+            Nuragic civilization of Sardinia, and 12th-century Nuragic pottery found at Pyla-Kokkinokremos, a fortified
+            settlement in Cyprus, may support the link.""",
             date=when(-1180), camera={"center": [34.6, 35.4], "zoom": 6.4},
             entities=[ent("Ugarit", "Q191369", role="destroyed", show=True),
-                      ent("Alashiya", "Q1760729", role="raided", show=True),
+                      ent("Alashiya", "Q1760729", role="destroyed", show=True),
                       ent("Sherden", "Q1894673", role="possible Sardinian link")])
     st.state("ugarit", state="destroyed")
     st.state("alashiya", state="destroyed")
-    st.put("sea-fleet", at=list(ALASHIYA), move="sail", via=SEA_LEG2[1:-1])
+    st.put("sea-fleet", at=list(ALASHIYA_SEA), move="sail", via=SEA_LEG2[1:-1])
     conj(st)
 
     st.step("amor", "A camp in Amurru", "c. 1179 BC",
-            """In the eighth year of Ramesses III, the Medinet Habu text says, a conspiracy in the isles moved the
-            lands. A camp was set up in one place in Amor, the land of Amurru on the Syrian coast, and its people
-            were laid waste. The confederation named is the Peleset, Tjeker, Shekelesh, Denyen and Weshesh. The
-            reliefs show women and children riding in ox-carts beside the warriors, so this was a movement of
-            whole peoples by land and sea, not only a raid. The dating of Year 8 varies between about 1179 and
-            1175 BC in the sources.""",
+            """In the eighth year of Ramesses III, the Medinet Habu text says, the foreign countries made a
+            conspiracy in their isles, and the lands were removed and scattered in the fray. A camp was set up in
+            one place in Amor, the kingdom of Amurru in the Akkar plain of modern Lebanon, and its people were
+            desolated. The confederation named is the Peleset, Tjeker, Shekelesh, Denyen and Weshesh. The reliefs
+            show the Peleset and Tjeker warriors of the land battle accompanied by women and children in ox-carts,
+            and the Hittitologist Trevor Bryce stresses that the invasions involved the movements of large
+            populations, by land and sea, seeking new lands to settle. Year 8 is dated to between about 1179 and
+            1175 BC.""",
             date=when(-1179, end=(-1178,)), camera={"center": [35.4, 34.6], "zoom": 6.0},
             entities=[ent(*SEAP, role="confederation", show=True),
                       ent("Amurru", "Q481766", role="where the camp stood", show=True),
@@ -147,18 +160,17 @@ def build() -> dict:
     st.state("amor-area", active=True, area=hull(AMURRU, BYBLOS, offset(AMURRU, east=40_000, north=-20_000), km=25))
     st.state("amurru", active=True)
     st.hide("sea-fleet")
-    st.put("sea-land", start=list(CARCHEMISH), at=list(AMURRU), move="march",
-           via=[[37.2, 35.7]])
+    st.put("sea-land", start=list(AMOR_LEG[0]), at=list(AMURRU), move="march",
+           via=[list(p) for p in AMOR_LEG[1:-1]])
     conj(st)
     st.put("sea-fleet2", start=list(UGARIT), at=[35.4, 34.3], move="sail", via=[[35.3, 35.0]])
 
     st.step("march-south", "Toward Egypt, by land and sea", "c. 1178 BC",
-            """The Egyptian record says the invaders came on toward Egypt with fire prepared before them. The
-            land force pressed south along the Levantine coast and the fleet kept pace offshore. The reliefs show
-            Peleset and Tjeker with their families on ox-carts, so the column was slow and encumbered. Byblos,
-            Ascalon and Hazor were among the places that fell in these years, though the archaeology of each
-            destruction does not agree on one date. Ramesses III used the delay to build a fleet and prepare
-            the frontier. The coastal route drawn here is reconstructed.""",
+            """The Egyptian record says the invaders came on toward Egypt with fire prepared before them. Their
+            land forces, Trevor Bryce writes, moved south along the Levantine coast and through Palestine, and from
+            Amor they sent a fleet toward the Nile. Ascalon and Hazor were destroyed around this time, while
+            Egyptian presence is still attested as far north as Byblos. The sack of Amurru gave Ramesses III time
+            to prepare: he equipped his frontier in Djahy against them.""",
             date=when(-1178), camera={"center": [34.8, 33.0], "zoom": 5.8},
             entities=[ent(*SEAP, role="advancing", show=True),
                       ent("Byblos", "Q173532", role="coastal city on the route"),
@@ -166,26 +178,28 @@ def build() -> dict:
     st.state("land-route", active=True, line=chain(LAND_LEG1))
     st.state("byblos", active=True)
     st.state("ascalon", active=True)
-    st.put("sea-land", at=[35.2, 33.3], move="march", via=[list(BYBLOS)])
+    st.put("sea-land", at=[35.45, 33.6], move="march", via=[list(BYBLOS)])
     st.put("sea-fleet2", at=[34.7, 33.3], move="sail", via=[[35.0, 33.9]])
     conj(st)
     st.put("egypt-army", start=list(PELUSIUM), at=list(ASCALON), move="march", via=[[33.6, 31.3]])
+    conj(st)
 
     st.step("djahy", "The land battle in Djahy", "c. 1178 BC",
-            """Ramesses III met the land army on the eastern frontier of his empire, in Djahy, the Egyptian name for
-            the coast of Canaan and southern Lebanon. The Medinet Habu reliefs show the Egyptians routing the
-            ox-cart columns and taking many bound prisoners, among them chiefs of Hatti, Amor and the Shasu, as
-            well as Tjeker, Peleset and Sherden and Teresh described as of the sea. Almost everything known comes
-            from the temple walls, which are royal propaganda. The battle is placed on a regional point, so the
-            exact field is unknown.""",
-            date=when(-1178), camera={"center": [34.9, 32.6], "zoom": 6.6},
+            """Ramesses III met the land army on the easternmost frontier of his empire, in Djahy, in what is now
+            southern Lebanon, and routed it. The Medinet Habu reliefs show Egyptian troops, chariots and auxiliaries
+            fighting an enemy that also used chariots, and many bound prisoners. The captive chiefs included those
+            of Hatti, Amor and the Shasu, and of the Tjeker, the Peleset, and the Sherden and Teresh described as
+            of the sea. Almost everything known about the battle comes from the walls of that temple, and the
+            exact battlefield is unknown.""",
+            date=when(-1178), camera={"center": [35.1, 33.0], "zoom": 6.6},
             entities=[ent("Battle of Djahy", "Q844639", role="land battle", show=False),
                       ent(*EGY_R3, role="victorious pharaoh"),
                       ent("Peleset", "Q193776", role="defeated"),
                       ent("Tjeker", "Q2142852", role="defeated")])
     st.state("djahy", active=True)
     st.state("land-route", line=chain(LAND_LEG1))
-    st.put("egypt-army", at=offset(DJAHY, east=-25_000, north=-30_000), move="march", via=[list(DORA)])
+    st.put("egypt-army", at=offset(DJAHY, east=0, north=-22_000), move="march", via=[list(DORA)])
+    conj(st)
     st.put("sea-land", at=list(DJAHY), move="attack", state="routed")
     st.hide("sea-fleet2")
 
@@ -194,28 +208,27 @@ def build() -> dict:
             and set coast watchers. When the enemy fleet entered, it was ambushed, its ships were overturned, and
             the crews were dragged ashore and killed. Papyrus Harris I suggests a punitive voyage as well: the
             king claims he killed the Denyen in their isles and burned Tjeker and Peleset. The fighting was on the
-            eastern Delta shore and on the Syrian frontier; the sources give no precise site, so the fleet's
-            approach is a reconstruction.""",
+            shores of the eastern Delta and on the empire's border in Syria, and the precise sites are unknown.""",
             date=when(-1178, end=(-1175,)), camera={"center": [32.6, 31.6], "zoom": 6.8},
             entities=[ent("Battle of the Delta", "Q1036947", role="naval battle"),
-                      ent(*EGY_R3, role="pharaoh"),
-                      ent("Pelusium", "Q1145715", role="frontier fortress")])
+                      ent(*EGY_R3, role="pharaoh")])
     st.state("delta", active=True)
-    st.state("pelusium", active=True)
     st.state("sea-route", line=sea_chain(SEA_LEG1, SEA_LEG2, SEA_LEG3))
-    st.put("sea-fleet2", start=[34.7, 33.3], at=list(DELTA), move="sail", via=SEA_LEG3[:-1], state="sunk")
+    st.put("sea-fleet2", start=list(SEA_LEG3[0]), at=list(DELTA), move="sail", via=[list(p) for p in SEA_LEG3[1:-1]],
+           state="sunk")
     conj(st)
     st.hide("sea-land")
-    st.put("egypt-fleet", start=list(PELUSIUM), at=offset(DELTA, east=30_000, north=10_000), move="sail",
-           via=[[31.95, 31.5]])
+    st.put("egypt-fleet", start=list(NILE_MOUTH), at=offset(DELTA, east=30_000, north=10_000), move="sail")
+    conj(st)
     st.hide("egypt-army")
 
     st.step("aftermath", "Prisoners, settlers and a changed coast", "c. 1175 BC",
-            """Ramesses had the victory carved at Medinet Habu in Upper Egypt, and Papyrus Harris I says he settled
-            captured Sherden and Weshesh in Egypt. The Peleset are generally linked with the Philistines of the
-            southern Levantine coast, though the sources do not say Ramesses planted them there. Hatti, Ugarit,
-            Ascalon and Hazor had all gone under, yet Egypt and Carchemish survived. The Egyptians recorded
-            further campaigns in later years, and modern scholars debate whether the Sea Peoples caused the
+            """Ramesses had the victory carved at Medinet Habu, his mortuary temple in western Thebes, and Papyrus
+            Harris I says he settled captured Sherden and Weshesh in Egypt. Historians generally identify the
+            Peleset with the later Philistines, and the excavators of Ascalon date the founding of Philistine
+            Ashkelon, on top of the Egyptian-ruled Canaanite city, to about 1170 BC. Hatti, Ugarit, Ascalon and
+            Hazor had all gone under, yet Egypt and Carchemish survived. Ramesses recorded another campaign against
+            the Sea Peoples in his twelfth year, and modern scholars debate whether the Sea Peoples caused the
             Bronze Age collapse or were swept up in it.""",
             date=when(-1175), camera={"center": [34.5, 31.5], "zoom": 5.4},
             entities=[ent(*EGY_R3, role="pharaoh", show=True),
@@ -223,7 +236,8 @@ def build() -> dict:
                       ent("Peleset", "Q193776", role="Philistines of the southern coast"),
                       ent(*SEAP, role="confederation")])
     st.state("medinet", active=True)
-    st.state("philistia", active=True, area=hull(ASCALON, DORA, offset(ASCALON, east=18_000, north=-12_000), km=18))
+    st.state("philistia", active=True, area=hull(ASCALON, offset(ASCALON, east=20_000, north=22_000),
+                                                 offset(ASCALON, east=18_000, north=-12_000), km=18))
     st.hide("sea-fleet2")
     st.hide("egypt-fleet")
 
@@ -233,7 +247,6 @@ def build() -> dict:
         city("carchemish", CARCHEMISH, "Carchemish", name="Carchemish", qid="Q283680", kind="city"),
         city("byblos", BYBLOS, "Byblos", name="Byblos", qid="Q173532", kind="port"),
         city("ascalon", ASCALON, "Ascalon", name="Ascalon", qid="Q104664899", kind="port"),
-        city("pelusium", PELUSIUM, "Pelusium", name="Pelusium", qid="Q1145715", kind="city"),
         city("alashiya", ALASHIYA, "Alashiya", name="Alashiya", qid="Q1760729", kind="port"),
         city("amurru", AMURRU, "Amurru", name="Amurru", qid="Q481766", kind="city"),
         city("athribis", ATHRIBIS, "Athribis", name="Athribis", qid="Q755734", kind="city"),
@@ -249,7 +262,8 @@ def build() -> dict:
                hull(HATTUSA, CARCHEMISH, LUKKA, WANATOL, km=30), side="hatti", conjectural=True),
         region("amor-area", "front", "Camp in Amurru", hull(AMURRU, BYBLOS, km=25), side="sea", conjectural=True),
         region("philistia", "extent", "Southern coast later held by the Philistines",
-               hull(ASCALON, DORA, km=18), side="sea", conjectural=True),
+               hull(ASCALON, offset(ASCALON, east=20_000, north=22_000), offset(ASCALON, east=18_000, north=-12_000),
+                    km=18), side="sea", conjectural=True),
     ]
     return st.doc(
         schema=3, slug="sea-peoples", kind="migration",
@@ -261,20 +275,34 @@ def build() -> dict:
         inscriptions name a string of peoples who came by land and sea: Sherden, Shekelesh, Lukka, Ekwesh, Teresh,
         Peleset, Tjeker, Denyen and Weshesh. This story follows the written trail from a Libyan coalition at the
         Delta in about 1208 BC, through the letters of doomed Ugarit, to Ramesses III's victories at Djahy and in
-        the Nile mouths. The name Sea Peoples is a modern coinage, and many of the groups moved by land. The
-        story starts in the first year the sources can date, though the span begins earlier.""",
+        the Nile mouths. The name Sea Peoples is a modern coinage, and most of the groups appear to have travelled
+        by land. Earlier still, Ramesses II claimed to have defeated Sherden raiders on Egypt's coast in his second
+        year.""",
         outcome="Ramesses III halted the invasion at Egypt's frontier, while the Hittite empire, Ugarit and other coastal states did not survive.",
-        uncertainty="""Every march and voyage is reconstructed, as are the Libyan and western Anatolian starting
-        points, the Perire battlefield, the Djahy field (a regional point), the Delta fleet approach and the regions
-        marked. The sources disagree on the date of Ramesses III's Year 8 (about 1179, 1178 or 1175 BC), on whether
-        the Year 5 and Year 8 accounts describe one campaign, and on whether the Sea Peoples caused the collapse or
-        were part of it. Egyptian claims of numbers and victories come from royal inscriptions.""",
+        uncertainty="""Every march, voyage, starting point, battlefield and area is reconstructed. Ramesses III's
+        Year 8 is dated to about 1179, 1178 or 1175 BC, and Perire to probably 1208 BC, or 1207 or 1205 BC; it is possible, though not generally believed, that the Year 5 and Year 8 inscriptions describe one campaign. Ugarit's destruction
+        is put around 1180 BC, around 1185 BC, or, from radiocarbon dates, texts and an eclipse of 1192 BC, between
+        1192 and 1190 BC. Merneptah's claim at Perire is also given as 6,000 soldiers killed and 9,000 taken, and
+        the Shekelesh dead as 200 to 222. The Shikala are called probably the Shekelesh, but the link is also
+        described as speculative. Ammurapi's letter on his plight is read both as a reply to Alashiya's appeal
+        and as his own plea for help; the viceroy of Carchemish is said to have offered only
+        advice, or to have sent troops who arrived after Ugarit was sacked. Papyrus Harris I has been read as
+        recording a punitive voyage, but no pursuit of the defeated fleet is documented. Ramesses III is said to
+        have settled the Sea Peoples in southern Canaan as subject peoples; other accounts have the Peleset settle
+        in the southern Levant after his death, or decades later. Early scholarship often saw the Sea Peoples as a
+        primary cause of the Bronze Age collapse, recent work as refugees from it. Egyptian claims of numbers and
+        victories come from royal inscriptions.""",
         legend=[{"swatch": "#b45309", "label": "Sea Peoples routes (reconstructed)", "style": "line"},
                 {"swatch": "#b45309", "label": "Areas (reconstructed)", "style": "fill"},
                 {"swatch": "#1d4ed8", "label": "Egyptian forces", "style": "dot"}],
         sources=[{"title": "Sea Peoples — Wikipedia", "url": "https://en.wikipedia.org/wiki/Sea_Peoples", "kind": "web"},
                  {"title": "Battle of Djahy — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Djahy", "kind": "web"},
-                 {"title": "Battle of Perire — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Perire", "kind": "web"}],
+                 {"title": "Battle of Perire — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Perire", "kind": "web"},
+                 {"title": "Battle of the Delta — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_the_Delta", "kind": "web"},
+                 {"title": "Ugarit — Wikipedia", "url": "https://en.wikipedia.org/wiki/Ugarit", "kind": "web"},
+                 {"title": "Ramesses III — Wikipedia", "url": "https://en.wikipedia.org/wiki/Ramesses_III", "kind": "web"},
+                 {"title": "Ascalon — Wikipedia", "url": "https://en.wikipedia.org/wiki/Ascalon", "kind": "web"},
+                 {"title": "Hattusa — Wikipedia", "url": "https://en.wikipedia.org/wiki/Hattusa", "kind": "web"}],
         sides=[{"id": "sea", "name": "Sea Peoples", "color": "#b45309", "polity": {"name": SEAP[0], "wikidata": SEAP[1]}},
                {"id": "egypt", "name": "Egypt", "color": "#1d4ed8"},
                {"id": "hatti", "name": "Hittite world", "color": "#6b7280", "polity": {"name": HATTI[0], "wikidata": HATTI[1]}}],

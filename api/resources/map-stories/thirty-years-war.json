@@ -27,9 +27,9 @@
   ],
   "zoom": 4.7
  },
- "intro": "The Thirty Years' War, fought mainly in the Holy Roman Empire between 1618 and 1648, grew out of a religious and constitutional quarrel after the Reformation. It began when Protestant nobles threw two Catholic officials from a window in Prague, and the Bohemian crown passed briefly to Frederick V of the Palatinate. Imperial and Bavarian armies crushed him at White Mountain and overran the Palatinate. Denmark, then Sweden under Gustavus Adolphus, then France intervened in turn, each backed by foreign money, while Spain fought the Dutch and supplied the Habsburgs. Armies lived off the land and carried plague, so towns and countryside were stripped; the Empire probably lost about two-fifths of its people. This map follows the war in seventeen steps, from the Bohemian revolt to the Peace of Westphalia. The routes and shaded areas are reconstructions.",
- "outcome": "The Peace of Westphalia of 24 October 1648 confirmed the autonomy of the Empire's states, gave Sweden and France lands and money, recognised Dutch independence and left Germany devastated.",
- "uncertainty": "Every march line is a reconstruction through towns the sources name: the road of Thurn's army to Vienna, the Imperial and League advance to Prague, the Spanish march into the Palatinate, Mansfeld's retreat, Arnim's march to Stralsund, the crossing of Gustavus Adolphus, his marches through Brandenburg, Saxony and the south, Wallenstein's march to Fürth and Lützen, the Cardinal-Infante's route over the Alps, and the marches of Banér, Torstensson, Wrangel and Königsmarck. The landing on Usedom is the traditional account, not a point fixed by the sources. Army positions between battles are schematic, and units are single markers for forces that were often several columns. The shaded areas are hulls around named towns, not borders. Casualty estimates vary widely: the total of civilian and military dead is given as 4.5 to 8 million, and the German population decline as about 40 per cent, with large regional variation. Whether Lützen was a Swedish victory is still disputed.",
+ "intro": "The Thirty Years' War, fought mainly in the Holy Roman Empire between 1618 and 1648, grew out of a religious and constitutional quarrel after the Reformation. It began when Protestant nobles threw two Catholic officials from a window in Prague, and the Bohemian crown passed briefly to Frederick V of the Palatinate. Imperial and Bavarian armies crushed him at White Mountain and overran the Palatinate. Denmark, then Sweden under Gustavus Adolphus, then France intervened in turn, the Danes with promised Dutch and English subsidies and the Swedes with French money, while Spain fought the Dutch and supplied the Habsburgs. Armies lived off the land and carried plague, so towns and countryside were stripped; the German lands of the Empire probably lost about two-fifths of their people. This map follows the war in seventeen steps, from the Bohemian revolt to the Peace of Westphalia. The routes and shaded areas are reconstructions.",
+ "outcome": "The Peace of Westphalia of 24 October 1648 confirmed the autonomy of the Empire's states, gave Sweden lands and an indemnity and France lands in Lorraine and Alsace, recognised Dutch independence and left Germany devastated.",
+ "uncertainty": "Every march line, from Thurn's road to Vienna to Königsmarck's to Prague, is a reconstruction through named towns; army positions between battles are schematic, units are single markers for forces often in several columns, and the shaded areas are hulls around named towns, not borders. Accounts differ on several points. The Swedish landing near Peenemünde is dated June 1630 in narratives of the war and 4 July in a detailed account of the campaign, and the force is given as nearly 18,000 troops, as 13,000 men landing in Germany, and in a life of Gustavus Adolphus as just 4,000. The Spanish occupation of the Lower Palatinate is put in October 1619 under Córdoba in one account and from August 1620 under Spinola in another. The Cardinal-Infante's army is given as 18,000 raised in Italy, or as 11,700 recruited there and brought up to 18,000 infantry and 4,000 cavalry by forces joined at Rheinfelden. The Alte Veste assault is dated 3 September 1632 in accounts of the battle and late August in a narrative of the war; the second Breitenfeld is dated 2 November 1642 in accounts of the battle and October 1642 in that narrative. Total civilian and military dead are given as 4.5 to 8 million, and the German population decline as about 40 per cent, with large regional variation. Whether Lützen was a Swedish victory is still disputed.",
  "legend": [
   {
    "swatch": "#1d4ed8",
@@ -76,6 +76,41 @@
   {
    "title": "Sack of Magdeburg - Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Sack_of_Magdeburg",
+   "kind": "web"
+  },
+  {
+   "title": "Swedish intervention in the Thirty Years' War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Swedish_intervention_in_the_Thirty_Years%27_War",
+   "kind": "web"
+  },
+  {
+   "title": "Frederick V of the Palatinate - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Frederick_V_of_the_Palatinate",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Rain - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Rain",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of the Alte Veste - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Alte_Veste",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Breitenfeld (1642) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Breitenfeld_(1642)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Jankau - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Jankau",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Zusmarshausen - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Zusmarshausen",
    "kind": "web"
   }
  ],
@@ -241,7 +276,7 @@
    "id": "cordoba",
    "side": "habsburg",
    "kind": "army",
-   "label": "Córdoba's Spanish army"
+   "label": "Spanish army in the Palatinate"
   },
   {
    "id": "tilly",
@@ -639,8 +674,8 @@
    "kind": "site",
    "label": "Breitenfeld, 1642",
    "at": [
-    12.3748,
-    51.3403
+    12.39099,
+    51.38651
    ],
    "entity": {
     "name": "Battle of Breitenfeld (1642)",
@@ -1503,7 +1538,7 @@
    "id": "cordoba-1619",
    "kind": "route",
    "route_kind": "campaign",
-   "label": "Spanish army into the Palatinate, 1620",
+   "label": "Spanish army into the Palatinate",
    "side": "habsburg",
    "line": [
     [
@@ -2623,7 +2658,7 @@
    "id": "palatinate",
    "title": "The Palatinate overrun",
    "time": "October 1619 - August 1623",
-   "narrative": "Ferdinand gave Frederick's electoral vote and the Upper Palatinate to Maximilian, while a Spanish army under Córdoba occupied the Lower Palatinate in 1620 to guard the Spanish Road. Frederick's allies, mercenaries under Mansfeld and Christian of Brunswick and the Margrave of Baden, were beaten separately at Wimpfen in May 1622 and at Höchst in June. Mansfeld and Christian withdrew towards the Netherlands. Only Frankenthal, held by an English garrison, resisted until March 1623, and in August Tilly crushed Christian at Stadtlohn. The Palatinate was lost and the war had acquired Spanish and Dutch participants.",
+   "narrative": "Ferdinand gave Frederick's electoral vote and the Upper Palatinate to Maximilian, while a Spanish army occupied the Lower Palatinate to guard the Spanish Road. Frederick's allies, mercenaries under Mansfeld and Christian of Brunswick and the Margrave of Baden, were beaten separately at Wimpfen in May 1622 and at Höchst in June. Mansfeld and Christian withdrew towards the Netherlands. Only Frankenthal, held by an English garrison, resisted until March 1623, and in August Tilly crushed Christian at Stadtlohn. The Palatinate was lost and the war had acquired Spanish and Dutch participants.",
    "positions": {
     "league-1620": {
      "state": "hidden"
@@ -2676,7 +2711,7 @@
        49.463319
       ]
      ],
-     "label": "Spanish army, 1620",
+     "label": "Spanish army",
      "conjectural": true
     },
     {
@@ -2980,7 +3015,7 @@
    "id": "danes",
    "title": "Christian IV comes in",
    "time": "1625 - August 1626",
-   "narrative": "Christian IV of Denmark, Duke of Holstein and a prince of the Lower Saxon Circle, was chosen its war leader in May 1625, with Dutch and English money promised. Ferdinand answered by hiring Albrecht von Wallenstein to raise an army on the terms of conquest and plunder. Christian's plan was a three-pronged advance: he would come down the Weser while Mansfeld struck Wallenstein at Magdeburg. Mansfeld was beaten at Dessau Bridge in April 1626, and in August Tilly crushed the Danes at Lutter. Few of the promised subsidies arrived, and Mansfeld's army broke up after his death in November.",
+   "narrative": "Christian IV of Denmark, Duke of Holstein and a prince of the Lower Saxon Circle, was chosen its war leader in May 1625, and in December the Dutch and English agreed to finance his intervention. Ferdinand had contracted Albrecht von Wallenstein, already paid in estates confiscated from the Bohemian rebels, to conquer the north on a similar basis, and in 1625 Wallenstein raised a large army. Christian's plan was a three-pronged advance: he would come down the Weser while Mansfeld struck Wallenstein at Magdeburg. Mansfeld was beaten at Dessau Bridge in April 1626, and in August Tilly crushed the Danes at Lutter. Few of the promised subsidies arrived, and Mansfeld's army broke up after his death in November.",
    "positions": {
     "cordoba": {
      "state": "hidden"
@@ -3035,7 +3070,7 @@
        51.85663
       ]
      ],
-     "label": "recruiting anew, 1626",
+     "label": "to Dessau Bridge, 1626",
      "conjectural": true
     },
     {
@@ -3436,7 +3471,7 @@
    "id": "landing",
    "title": "Gustavus Adolphus lands in Pomerania",
    "time": "June - July 1630",
-   "narrative": "Sweden's King Gustavus Adolphus, freed by the Truce of Altmark in September 1629 from his war with Poland-Lithuania and encouraged by Cardinal Richelieu, crossed the Baltic in June 1630 with nearly 18,000 men and landed in Pomerania. The traditional landing place is on Usedom, off the mouth of the Oder. He then used Stralsund as his bridgehead and marched up the Oder towards Stettin, and forced the Duke of Pomerania into an alliance. The Swedes found little German support: Saxony and Brandenburg both held back, and the only ally of 1630 was the Administrator of Magdeburg.",
+   "narrative": "Sweden's King Gustavus Adolphus, freed by the Truce of Altmark in September 1629 from his war with Poland-Lithuania and encouraged by Cardinal Richelieu, crossed the Baltic in the summer of 1630 and landed in Pomerania, near Peenemünde on the island of Usedom, at the mouths of the Oder. He then used Stralsund as his bridgehead and marched up the Oder towards Stettin, and forced the Duke of Pomerania into an alliance. The Swedes found little German support: Saxony and Brandenburg both held back, and by the end of 1630 their only new ally was the Administrator of Magdeburg.",
    "positions": {
     "wallenstein": {
      "state": "hidden"
@@ -3489,7 +3524,7 @@
        54.16257
       ]
      ],
-     "label": "c. 18,000 men",
+     "label": "landing near Peenemünde",
      "conjectural": true
     }
    ],
@@ -3499,7 +3534,7 @@
       14.172155,
       54.297468
      ],
-     "text": "June 1630: the Swedes land (Usedom, traditional)",
+     "text": "1630: the Swedes land near Peenemünde, on Usedom",
      "kind": "event"
     }
    ],
@@ -3532,7 +3567,7 @@
     {
      "name": "Gustavus Adolphus",
      "wikidata": "Q52938",
-     "role": "landed in Pomerania, June 1630"
+     "role": "landed in Pomerania, 1630"
     },
     {
      "name": "Cardinal Richelieu",
@@ -3850,15 +3885,15 @@
    "positions": {
     "tilly": {
      "at": [
-      12.39099,
-      51.417986
+      12.36216,
+      51.37302
      ],
      "state": "routed"
     },
     "gustavus": {
      "at": [
-      12.27567,
-      51.37302
+      12.318915,
+      51.435973
      ],
      "state": "engaged"
     }
@@ -3877,8 +3912,12 @@
        51.8
       ],
       [
-       12.39099,
-       51.417986
+       12.2,
+       51.38
+      ],
+      [
+       12.36216,
+       51.37302
       ]
      ],
      "label": "from Magdeburg",
@@ -3901,8 +3940,8 @@
        51.6
       ],
       [
-       12.27567,
-       51.37302
+       12.318915,
+       51.435973
       ]
      ],
      "conjectural": true
@@ -4064,7 +4103,7 @@
    "id": "lech-nuremberg",
    "title": "Rain and the Alte Veste",
    "time": "October 1631 - September 1632",
-   "narrative": "Gustavus turned south into the German heartland. On 15 April 1632 he forced the Lech at Rain against Tilly, who died of his wounds, and Bavaria lay open. But his army was now far from its Baltic bases. Wallenstein, recalled by the Emperor, joined Maximilian and set up at Fürth, across the Swedish supply lines, so that Gustavus found himself bottled up in Nuremberg. On 3 September, in the biggest assault of the war, the Swedes attacked the Imperial camp near the Alte Veste and were bloodily repulsed, perhaps the greatest blunder of Gustavus' career.",
+   "narrative": "Gustavus turned south into the German heartland. On 15 April 1632 he forced the Lech at Rain against Tilly, who died of his wounds, and Maximilian of Bavaria ordered a retreat. But the Swedish army was now far from its Baltic bases. Wallenstein, recalled by the Emperor, joined Maximilian and set up at Fürth, across the Swedish supply lines, so that Gustavus found himself bottled up in Nuremberg. In the largest battle of the war, the Swedes attacked the Imperial camp near the Alte Veste and were bloodily repulsed, arguably the greatest blunder of Gustavus' German campaign.",
    "positions": {
     "gustavus": {
      "at": [
@@ -4077,8 +4116,7 @@
      "at": [
       10.85802,
       48.65052
-     ],
-     "state": "destroyed"
+     ]
     },
     "wallenstein": {
      "at": [
@@ -4094,8 +4132,8 @@
      "type": "march",
      "path": [
       [
-       12.27567,
-       51.37302
+       12.318915,
+       51.435973
       ],
       [
        11.02874,
@@ -4134,8 +4172,8 @@
      "type": "march",
      "path": [
       [
-       12.39099,
-       51.417986
+       12.36216,
+       51.37302
       ],
       [
        11.0,
@@ -4217,7 +4255,7 @@
     {
      "name": "Battle of the Alte Veste",
      "wikidata": "Q2002331",
-     "role": "Swedish assault repulsed, September 1632"
+     "role": "Swedish assault repulsed, 1632"
     },
     {
      "name": "Albrecht von Wallenstein",
@@ -4824,7 +4862,7 @@
    "id": "nordlingen",
    "title": "Nördlingen: the Swedes driven out",
    "time": "5-6 September 1634",
-   "narrative": "With Wallenstein gone, Spain took the lead in the south. The Cardinal-Infante Ferdinand raised some 18,000 men in Italy and marched north to join 15,000 Imperial troops at Donauwörth on 2 September 1634. Four days later, with the Swedish garrison of Nördlingen under siege, Horn and Bernard of Saxe-Weimar marched to its relief, underestimating the odds. After a day of fighting their assaults failed, and their retreat became a rout. Horn was captured, and Sweden lost southern Germany. Spain also regained the road to Flanders.",
+   "narrative": "With Wallenstein gone, the Emperor relied on Spain, and the war shifted to the Rhineland and Bavaria. The Cardinal-Infante Ferdinand brought a Spanish army north from Italy over the Alps, while 15,000 Imperial troops besieged the Swedish-held town of Nördlingen; the two armies linked up on 2 September 1634. Horn and Bernard of Saxe-Weimar marched to its relief, underestimating the odds. After limited fighting on 5 September, their assaults on the 6th all failed, and their retreat became a rout. Horn was captured, and Sweden lost southern Germany, while the Cardinal-Infante went on to the Spanish Netherlands as its new governor.",
    "positions": {
     "gustavus": {
      "state": "hidden"
@@ -4881,7 +4919,7 @@
        48.769587
       ]
      ],
-     "label": "18,000 from Italy",
+     "label": "from Italy, over the Alps",
      "conjectural": true
     }
    ],
@@ -5026,7 +5064,7 @@
    "id": "french-entry",
    "title": "France enters the war",
    "time": "May 1635 - October 1636",
-   "narrative": "Nördlingen did not end the war but widened it. Richelieu paid Sweden, hired Bernard of Saxe-Weimar and in May 1635 began the Franco-Spanish War. A few days later the Peace of Prague had Ferdinand II withdraw the Edict of Restitution and brought most German states to his side, so the conflict stopped being a civil war inside the Empire. France invaded the Spanish Netherlands and failed, and in 1636 a Spanish thrust frightened Paris. In October the Swedes under Banér crushed the Imperial-Saxon army at Wittstock, restoring their hold on the north-east.",
+   "narrative": "Nördlingen did not end the war but widened it. Richelieu paid Sweden, hired Bernard of Saxe-Weimar and in May 1635 began the Franco-Spanish War. A few days later the Peace of Prague had Ferdinand II withdraw the Edict of Restitution and brought most German states to his side, so the conflict stopped being a civil war inside the Empire. France invaded the Spanish Netherlands and failed, and in 1636 a Spanish thrust frightened Paris. In October the Swedes under Banér and Leslie crushed the Imperial-Saxon army at Wittstock, restoring their hold on the north-east.",
    "positions": {
     "infante": {
      "state": "hidden"
@@ -5180,7 +5218,7 @@
    "id": "rhine-saxony",
    "title": "The Rhine, Bohemia and Saxony",
    "time": "March 1638 - December 1642",
-   "narrative": "Bernard of Saxe-Weimar, in French pay, destroyed an Imperial army at Rheinfelden in March 1638 and took Breisach in December, cutting the Spanish Road. After his death in 1639 his troops joined the Swedes under Banér, who beat the Saxons at Chemnitz in April 1639 and invaded Bohemia in May. In January 1641 the Swedes made a surprise strike on the Imperial Diet at Regensburg. Torstensson, who succeeded Banér, defeated the Imperial army of Archduke Leopold Wilhelm at the second Breitenfeld on 23 October 1642 and took Leipzig in December.",
+   "narrative": "Bernard of Saxe-Weimar, in French pay, destroyed an Imperial army at Rheinfelden in March 1638 and took Breisach in December, cutting the Spanish Road. The Swedes under Banér beat the Saxons at Chemnitz in April 1639 and invaded Bohemia in May. After Bernard's death in July 1639 his troops joined Banér, and in January 1641 they made a surprise strike on the Imperial Diet at Regensburg. Torstensson, who succeeded Banér, defeated the Imperial army of Archduke Leopold Wilhelm at the second Breitenfeld in 1642 and took Leipzig in December.",
    "positions": {
     "imperial-saxon": {
      "state": "hidden"
@@ -5200,15 +5238,15 @@
     },
     "torstensson": {
      "at": [
-      12.331611,
-      51.31332
+      12.347758,
+      51.35953
      ],
      "state": "engaged"
     },
     "leopold-1642": {
      "at": [
-      12.446781,
-      51.376273
+      12.463044,
+      51.422483
      ],
      "state": "routed"
     }
@@ -5263,10 +5301,6 @@
      "type": "march",
      "path": [
       [
-       12.950647,
-       51.520164
-      ],
-      [
        14.5,
        51.6
       ],
@@ -5275,8 +5309,8 @@
        51.6
       ],
       [
-       12.331611,
-       51.31332
+       12.347758,
+       51.35953
       ]
      ],
      "label": "Breitenfeld, 1642",
@@ -5327,7 +5361,7 @@
     {
      "name": "Battle of Breitenfeld (1642)",
      "wikidata": "Q1754785",
-     "role": "Swedish victory, October 1642"
+     "role": "Swedish victory, 1642"
     },
     {
      "name": "Bernard of Saxe-Weimar",
@@ -5622,7 +5656,7 @@
    "id": "torstensson",
    "title": "Torstensson and Jankau",
    "time": "December 1643 - March 1645",
-   "narrative": "When Denmark blockaded Hamburg and raised Baltic tolls, Sweden attacked it in December 1643 with Dutch naval help. Torstensson invaded Jutland and Gustav Horn Scania, and an Imperial army under Gallas that came to the Danes' aid failed to hold him when Torstensson marched back into Germany in May 1644. The Danes sued for peace after Fehmarn in October. In August the French and Bavarians fought a three-day, bloody battle at Freiburg. On 6 March 1645 Torstensson destroyed Hatzfeldt's army at Jankau in Bohemia, and it brought the Emperor to negotiate.",
+   "narrative": "When Denmark blockaded Hamburg and raised Baltic tolls, Sweden attacked it in December 1643 with Dutch naval help. Torstensson invaded Jutland and Gustav Horn Scania, and an Imperial army under Gallas that came to the Danes' aid failed to hold him when Torstensson marched back into Germany in May 1644. The Danes sued for peace after Fehmarn in October. In August the French and Bavarians fought a three-day, bloody battle at Freiburg. On 6 March 1645 Torstensson destroyed Hatzfeldt's army at Jankau in Bohemia; peace talks had restarted the previous November.",
    "positions": {
     "flanders-army": {
      "state": "hidden"

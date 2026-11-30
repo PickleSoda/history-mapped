@@ -28,9 +28,9 @@
   ],
   "zoom": 3.0
  },
- "intro": "Between 1492 and 1504 the Genoese navigator Christopher Columbus made four voyages from Spain across the Atlantic, sponsored by the Crown of Castile and sent to find a western sea road to the Indies. The first, with three ships, found the Bahamas, Cuba and Hispaniola, where the Santa María was wrecked and a fort left behind. The second, a fleet of seventeen ships, planted the colony of La Isabela. On the third he reached Trinidad and the South American mainland at Paria and was then arrested on Hispaniola and sent home in chains. On the fourth he coasted Central America, lost all four of his ships and spent a year stranded on Jamaica. This map follows each voyage in turn, with its landfalls, its ships and its dated stages. The routes are reconstructions.",
+ "intro": "Between 1492 and 1504 the Genoese navigator Christopher Columbus made four voyages from Spain across the Atlantic, sponsored by the Crown of Castile and sent to find a western sea road to the Indies. The first, with three ships, found the Bahamas, Cuba and Hispaniola, where the Santa María was wrecked and a fort left behind. The second, a fleet of seventeen ships, planted the colony of La Isabela. On the third he reached Trinidad and the South American mainland at Paria and was then arrested on Hispaniola and sent home in chains. On the fourth he coasted Central America, lost all four of his ships and spent a year stranded on Jamaica. The routes between the recorded landfalls are reconstructed.",
  "outcome": "Columbus never found a way to Asia, but his voyages opened the Americas to Spanish colonisation, with lasting harm to the Taíno and other Indigenous peoples; he died in 1506 still holding the title of Admiral.",
- "uncertainty": "All four sea routes are reconstructions: the sources give landfalls, dates and a few capes, so the lines between them are schematic. The ocean crossings, the 1493 and 1496 courses and the track through the doldrums in 1498 are drawn from mainstream reconstruction, not from a logbook. The identity of Guanahani is argued; San Salvador Island is the likeliest candidate, and Santa María de la Concepción has been placed at Rum Cay or at Samana Cay. The Cuban landfall of 28 October 1492 is unnamed and approximate, and so is Pinzón's track after 21 November. The course through the Lesser Antilles in 1493 is debated. The sources differ on the hour of departure on 3 August 1492, on the date of La Isabela (8 December 1493 in Wikidata, 2 January 1494 in the article), on which strait Columbus used into the Gulf of Paria, on who refused him port at Santo Domingo in 1502 (Bobadilla or Ovando), and on the fourth voyage's flagship (Santa María or Capitana). The Belén site is approximate.",
+ "uncertainty": "All four sea routes are reconstructed from recorded landfalls, dates and a few capes; the courses between them are schematic, and the 1494 return to La Isabela round the east of Hispaniola is a guess. Guanahani is most likely San Salvador Island; Santa María de la Concepción has been placed at Rum Cay (Samuel Morison) or Samana Cay (more recent studies). The Cuban landfall of 28 October 1492, Pinzón's track after parting, the 1493 course through the Lesser Antilles and the Belén site are uncertain. Accounts differ: departure from Palos on the morning or evening of 3 August 1492; Pinzón's parting on 21 or 26 November; 39 men left at La Navidad, or three officers over a fortress of 36; the second sailing on 24 or 25 September 1493; La Navidad found burned on 27 November or the day after; La Isabela founded in late December 1493 or early January 1494; Columbus arrested in September or October 1500, with Diego, Bartholomew or both; a summons to Granada on 12 December, with release from jail dated 17 December in one account; the governor who refused him port in 1502, Bobadilla in one account, \"the new governor\" in another, Ovando having reached Santo Domingo in April; the 1502 flagship the Santa María or the Capitana, its crew about 140 or 147; Almirante Bay on 5 or 16 October 1502; 116 or 230 men marooned; twenty Taíno rowers or six Native people in the canoes; the rescue on 28 or 29 June 1504; departure from Santo Domingo on 11 or 12 September 1504.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -113,7 +113,7 @@
    "id": "crew-jamaica",
    "side": "spain",
    "kind": "group",
-   "label": "116 men stranded on Jamaica"
+   "label": "Crew marooned on Jamaica"
   },
   {
    "id": "canoes-1503",
@@ -337,7 +337,7 @@
   {
    "id": "caxinas",
    "kind": "site",
-   "label": "Punta Caxinas, first mainland landing",
+   "label": "Punta Caxinas, mainland landing, 14 Aug 1502",
    "at": [
     -85.95,
     15.92
@@ -548,8 +548,16 @@
      28.3
     ],
     [
-     -15.8,
-     27.75
+     -15.3,
+     28.0
+    ],
+    [
+     -15.45,
+     27.65
+    ],
+    [
+     -16.0249,
+     27.6762
     ],
     [
      -16.6,
@@ -560,112 +568,116 @@
      28.05
     ],
     [
-     -17.9989,
-     28.0897
+     -17.25,
+     27.95
     ],
     [
-     -18.9986,
-     28.1222
+     -18.2298,
+     27.988
     ],
     [
-     -19.9987,
-     28.1475
+     -19.2102,
+     28.019
     ],
     [
-     -20.9993,
-     28.1654
+     -20.1911,
+     28.043
     ],
     [
-     -22.0001,
-     28.1761
+     -21.1724,
+     28.0601
     ],
     [
-     -23.001,
-     28.1795
+     -22.154,
+     28.0702
     ],
     [
-     -24.002,
-     28.1757
+     -23.1356,
+     28.0734
     ],
     [
-     -25.0028,
-     28.1646
+     -24.1173,
+     28.0695
     ],
     [
-     -26.0033,
-     28.1461
+     -25.0988,
+     28.0587
     ],
     [
-     -27.0034,
-     28.1205
+     -26.0801,
+     28.0409
     ],
     [
-     -28.003,
-     28.0875
+     -27.061,
+     28.0161
     ],
     [
-     -29.0019,
-     28.0474
+     -28.0413,
+     27.9843
+    ],
+    [
+     -29.021,
+     27.9456
     ],
     [
      -30.0,
-     28.0
+     27.9
     ],
     [
-     -31.0066,
-     27.984
+     -31.0057,
+     27.8906
     ],
     [
-     -32.0128,
-     27.9607
+     -32.0111,
+     27.8738
     ],
     [
-     -33.0185,
-     27.93
+     -33.0162,
+     27.8498
     ],
     [
-     -34.0235,
-     27.8921
+     -34.0208,
+     27.8185
     ],
     [
-     -35.0278,
-     27.8469
+     -35.0247,
+     27.7799
     ],
     [
-     -36.0312,
-     27.7944
+     -36.0278,
+     27.7341
     ],
     [
-     -37.0335,
-     27.7347
+     -37.03,
+     27.6811
     ],
     [
-     -38.0347,
-     27.6677
+     -38.0312,
+     27.6209
     ],
     [
-     -39.0346,
-     27.5936
+     -39.0312,
+     27.5534
     ],
     [
-     -40.0331,
-     27.5123
+     -40.03,
+     27.4789
     ],
     [
-     -41.03,
-     27.424
+     -41.0273,
+     27.3972
     ],
     [
-     -42.0253,
-     27.3285
+     -42.0231,
+     27.3084
     ],
     [
-     -43.0188,
-     27.226
+     -43.0172,
+     27.2126
     ],
     [
-     -44.0104,
-     27.1165
+     -44.0095,
+     27.1098
     ],
     [
      -45.0,
@@ -1187,52 +1199,64 @@
      34.5
     ],
     [
-     -10.4605,
-     33.9545
+     -10.1877,
+     33.8565
     ],
     [
-     -11.3101,
-     33.4031
+     -10.7666,
+     33.2103
     ],
     [
-     -12.1488,
-     32.846
+     -11.337,
+     32.5614
     ],
     [
-     -12.9771,
-     32.2833
+     -11.8991,
+     31.91
     ],
     [
-     -13.795,
-     31.7154
+     -12.4534,
+     31.2562
     ],
     [
-     -14.603,
-     31.1422
+     -13.0,
+     30.6
     ],
     [
-     -15.4012,
-     30.5641
+     -13.7629,
+     30.0314
     ],
     [
-     -16.19,
-     29.9812
+     -14.517,
+     29.4584
     ],
     [
-     -16.9694,
-     29.3936
+     -15.2626,
+     28.8812
     ],
     [
-     -17.7399,
-     28.8015
+     -16.0,
+     28.3
     ],
     [
-     -18.5017,
-     28.2051
+     -16.6,
+     27.85
     ],
     [
-     -19.255,
-     27.6046
+     -17.0,
+     28.0
+    ],
+    [
+     -17.7551,
+     27.7561
+    ],
+    [
+     -18.5068,
+     27.508
+    ],
+    [
+     -19.2551,
+     27.256
     ],
     [
      -20.0,
@@ -1423,24 +1447,28 @@
      15.45
     ],
     [
-     -61.05,
-     15.95
+     -61.2,
+     15.75
     ],
     [
-     -61.0,
-     16.4
+     -61.75,
+     15.8
     ],
     [
-     -61.2494,
-     16.8502
+     -61.85,
+     16.1
     ],
     [
-     -61.5,
-     17.3
+     -62.05,
+     16.8
     ],
     [
-     -62.3988,
-     17.552
+     -62.0,
+     17.1
+    ],
+    [
+     -62.6488,
+     17.4511
     ],
     [
      -63.3,
@@ -1619,16 +1647,20 @@
      19.4
     ],
     [
-     -79.244,
-     18.9545
+     -79.5309,
+     18.9678
     ],
     [
-     -78.4921,
-     18.5059
+     -79.0643,
+     18.5345
     ],
     [
-     -77.7441,
-     18.0544
+     -78.6,
+     18.1
+    ],
+    [
+     -77.8,
+     17.75
     ],
     [
      -77.0,
@@ -1659,16 +1691,56 @@
      17.45
     ],
     [
-     -70.9422,
-     17.977
+     -70.8756,
+     17.6258
     ],
     [
-     -70.4313,
-     18.5028
+     -70.3,
+     17.8
     ],
     [
-     -69.9173,
-     19.0271
+     -69.5997,
+     17.7262
+    ],
+    [
+     -68.9,
+     17.65
+    ],
+    [
+     -68.5009,
+     18.0254
+    ],
+    [
+     -68.1,
+     18.4
+    ],
+    [
+     -68.2,
+     19.0
+    ],
+    [
+     -68.7491,
+     19.2758
+    ],
+    [
+     -69.3,
+     19.55
+    ],
+    [
+     -69.849,
+     19.8258
+    ],
+    [
+     -70.4,
+     20.1
+    ],
+    [
+     -71.1,
+     20.05
+    ],
+    [
+     -70.2487,
+     19.802
     ],
     [
      -69.4,
@@ -3149,19 +3221,19 @@
      13.5
     ],
     [
-     -83.0,
+     -82.9248,
      12.75
     ],
     [
-     -83.0,
+     -82.85,
      12.0
     ],
     [
-     -82.9498,
+     -82.85,
      11.3833
     ],
     [
-     -82.8998,
+     -82.85,
      10.7667
     ],
     [
@@ -3677,8 +3749,12 @@
        28.3
       ],
       [
-       -15.8,
-       27.75
+       -15.3,
+       28.0
+      ],
+      [
+       -15.45,
+       27.65
       ],
       [
        -16.6,
@@ -3823,8 +3899,16 @@
        28.3
       ],
       [
-       -15.8,
-       27.75
+       -15.3,
+       28.0
+      ],
+      [
+       -15.45,
+       27.65
+      ],
+      [
+       -16.0249,
+       27.6762
       ],
       [
        -16.6,
@@ -3840,9 +3924,9 @@
   },
   {
    "id": "crossing",
-   "title": "Twenty-nine days without land",
+   "title": "Five weeks across the Atlantic",
    "time": "6 September – 12 October 1492",
-   "narrative": "For twenty-nine days the ships saw no land. On 13 September Columbus noticed that his compass no longer pointed at the Pole Star, and on 7 October flocks of birds led him to change course. On the 10th he faced down a mutiny of sailors who wanted to turn back. Near two in the morning of 12 October a lookout on the Pinta, Rodrigo de Triana, sighted land, and that morning Columbus went ashore with the royal banner on an island he named San Salvador and the people there called Guanahani. He met Lucayan and Taíno people, and wrote that he thought them easy to convert and to enslave.",
+   "narrative": "On 13 September Columbus noticed that his compass no longer pointed at the Pole Star. After twenty-nine days out of sight of land, on 7 October, flocks of birds led him to change course. On the 10th he faced down a mutiny of sailors who wanted to turn back. Near two in the morning of 12 October a lookout on the Pinta, Rodrigo de Triana, sighted land, and that morning Columbus went ashore with the royal banner on an island he named San Salvador and the people there called Guanahani. He met Lucayan and Taíno people, and wrote that they would make good servants and would very easily become Christians.",
    "positions": {
     "fleet-1492": {
      "at": [
@@ -3861,8 +3945,12 @@
        28.05
       ],
       [
+       -17.25,
+       27.95
+      ],
+      [
        -30.0,
-       28.0
+       27.9
       ],
       [
        -45.0,
@@ -3990,8 +4078,16 @@
        28.3
       ],
       [
-       -15.8,
-       27.75
+       -15.3,
+       28.0
+      ],
+      [
+       -15.45,
+       27.65
+      ],
+      [
+       -16.0249,
+       27.6762
       ],
       [
        -16.6,
@@ -4002,112 +4098,116 @@
        28.05
       ],
       [
-       -17.9989,
-       28.0897
+       -17.25,
+       27.95
       ],
       [
-       -18.9986,
-       28.1222
+       -18.2298,
+       27.988
       ],
       [
-       -19.9987,
-       28.1475
+       -19.2102,
+       28.019
       ],
       [
-       -20.9993,
-       28.1654
+       -20.1911,
+       28.043
       ],
       [
-       -22.0001,
-       28.1761
+       -21.1724,
+       28.0601
       ],
       [
-       -23.001,
-       28.1795
+       -22.154,
+       28.0702
       ],
       [
-       -24.002,
-       28.1757
+       -23.1356,
+       28.0734
       ],
       [
-       -25.0028,
-       28.1646
+       -24.1173,
+       28.0695
       ],
       [
-       -26.0033,
-       28.1461
+       -25.0988,
+       28.0587
       ],
       [
-       -27.0034,
-       28.1205
+       -26.0801,
+       28.0409
       ],
       [
-       -28.003,
-       28.0875
+       -27.061,
+       28.0161
       ],
       [
-       -29.0019,
-       28.0474
+       -28.0413,
+       27.9843
+      ],
+      [
+       -29.021,
+       27.9456
       ],
       [
        -30.0,
-       28.0
+       27.9
       ],
       [
-       -31.0066,
-       27.984
+       -31.0057,
+       27.8906
       ],
       [
-       -32.0128,
-       27.9607
+       -32.0111,
+       27.8738
       ],
       [
-       -33.0185,
-       27.93
+       -33.0162,
+       27.8498
       ],
       [
-       -34.0235,
-       27.8921
+       -34.0208,
+       27.8185
       ],
       [
-       -35.0278,
-       27.8469
+       -35.0247,
+       27.7799
       ],
       [
-       -36.0312,
-       27.7944
+       -36.0278,
+       27.7341
       ],
       [
-       -37.0335,
-       27.7347
+       -37.03,
+       27.6811
       ],
       [
-       -38.0347,
-       27.6677
+       -38.0312,
+       27.6209
       ],
       [
-       -39.0346,
-       27.5936
+       -39.0312,
+       27.5534
       ],
       [
-       -40.0331,
-       27.5123
+       -40.03,
+       27.4789
       ],
       [
-       -41.03,
-       27.424
+       -41.0273,
+       27.3972
       ],
       [
-       -42.0253,
-       27.3285
+       -42.0231,
+       27.3084
       ],
       [
-       -43.0188,
-       27.226
+       -43.0172,
+       27.2126
       ],
       [
-       -44.0104,
-       27.1165
+       -44.0095,
+       27.1098
       ],
       [
        -45.0,
@@ -4249,7 +4349,7 @@
    "id": "cuba-hispaniola",
    "title": "Cuba, Hispaniola and the wreck of the Santa María",
    "time": "28 October 1492 – 6 January 1493",
-   "narrative": "From San Salvador the ships threaded the Bahamas and reached the northeast coast of Cuba, which Columbus named Juana, on 28 October. On 21 November Martín Alonso Pinzón took the Pinta away east toward an island called Babeque, for reasons the sources dispute. Columbus coasted on to Hispaniola, sighted on 5 or 6 December. On Christmas Day the Santa María ran aground on a sandbank and was lost. With the help of the cacique Guacanagarix he built Fort Navidad from her timbers and left 39 men in it. On 6 January 1493 he found the Pinta again.",
+   "narrative": "From San Salvador the ships threaded the Bahamas and reached the northeast coast of Cuba, which Columbus named Juana, on 28 October. In late November Martín Alonso Pinzón took the Pinta away east toward an island called Babeque, for reasons still disputed. Columbus coasted on to Hispaniola, sighted on 5 or 6 December. On Christmas Day the Santa María ran aground on a sandbank and was lost. The cacique Guacanagarix helped him save her crew and cargo, and Columbus built Fort Navidad from her remains and left 39 men in it. On 6 January 1493 he found the Pinta again.",
    "positions": {
     "fleet-1492": {
      "at": [
@@ -4350,7 +4450,7 @@
     {
      "name": "La Navidad",
      "wikidata": "Q1798978",
-     "role": "fort built 26 December 1492"
+     "role": "fort begun 26 December 1492"
     },
     {
      "name": "Santa Maria",
@@ -4360,7 +4460,7 @@
     {
      "name": "Martín Alonso Pinzón",
      "wikidata": "Q505653",
-     "role": "parted with the Pinta, 21 November"
+     "role": "parted with the Pinta, November 1492"
     }
    ],
    "features": {
@@ -4434,8 +4534,16 @@
        28.3
       ],
       [
-       -15.8,
-       27.75
+       -15.3,
+       28.0
+      ],
+      [
+       -15.45,
+       27.65
+      ],
+      [
+       -16.0249,
+       27.6762
       ],
       [
        -16.6,
@@ -4446,112 +4554,116 @@
        28.05
       ],
       [
-       -17.9989,
-       28.0897
+       -17.25,
+       27.95
       ],
       [
-       -18.9986,
-       28.1222
+       -18.2298,
+       27.988
       ],
       [
-       -19.9987,
-       28.1475
+       -19.2102,
+       28.019
       ],
       [
-       -20.9993,
-       28.1654
+       -20.1911,
+       28.043
       ],
       [
-       -22.0001,
-       28.1761
+       -21.1724,
+       28.0601
       ],
       [
-       -23.001,
-       28.1795
+       -22.154,
+       28.0702
       ],
       [
-       -24.002,
-       28.1757
+       -23.1356,
+       28.0734
       ],
       [
-       -25.0028,
-       28.1646
+       -24.1173,
+       28.0695
       ],
       [
-       -26.0033,
-       28.1461
+       -25.0988,
+       28.0587
       ],
       [
-       -27.0034,
-       28.1205
+       -26.0801,
+       28.0409
       ],
       [
-       -28.003,
-       28.0875
+       -27.061,
+       28.0161
       ],
       [
-       -29.0019,
-       28.0474
+       -28.0413,
+       27.9843
+      ],
+      [
+       -29.021,
+       27.9456
       ],
       [
        -30.0,
-       28.0
+       27.9
       ],
       [
-       -31.0066,
-       27.984
+       -31.0057,
+       27.8906
       ],
       [
-       -32.0128,
-       27.9607
+       -32.0111,
+       27.8738
       ],
       [
-       -33.0185,
-       27.93
+       -33.0162,
+       27.8498
       ],
       [
-       -34.0235,
-       27.8921
+       -34.0208,
+       27.8185
       ],
       [
-       -35.0278,
-       27.8469
+       -35.0247,
+       27.7799
       ],
       [
-       -36.0312,
-       27.7944
+       -36.0278,
+       27.7341
       ],
       [
-       -37.0335,
-       27.7347
+       -37.03,
+       27.6811
       ],
       [
-       -38.0347,
-       27.6677
+       -38.0312,
+       27.6209
       ],
       [
-       -39.0346,
-       27.5936
+       -39.0312,
+       27.5534
       ],
       [
-       -40.0331,
-       27.5123
+       -40.03,
+       27.4789
       ],
       [
-       -41.03,
-       27.424
+       -41.0273,
+       27.3972
       ],
       [
-       -42.0253,
-       27.3285
+       -42.0231,
+       27.3084
       ],
       [
-       -43.0188,
-       27.226
+       -43.0172,
+       27.2126
       ],
       [
-       -44.0104,
-       27.1165
+       -44.0095,
+       27.1098
       ],
       [
        -45.0,
@@ -4740,8 +4852,8 @@
   {
    "id": "first-return",
    "title": "Home by way of the Azores and Lisbon",
-   "time": "16 January – 15 March 1493",
-   "narrative": "The ships began the voyage home on 16 January 1493, calling at the Bay of Arrows on Samaná, where the only armed clash of the voyage broke out. A great storm parted the Niña and the Pinta on the night of 13 February. The Niña made Santa Maria in the Azores, where the island's captain held part of the crew for two days. A second storm drove her into Lisbon on 4 March, and John II of Portugal received Columbus and warned that the voyage might break the treaty of Alcáçovas. Columbus came back to Palos on 15 March 1493.",
+   "time": "13 January – 15 March 1493",
+   "narrative": "On 13 January 1493, at the last stop of the voyage in the Americas, the Bay of Rincón on the Samaná Peninsula, the Spaniards clashed with the Ciguayos, the only people on this voyage to offer violent resistance, and Columbus named the inlet the Bay of Arrows. The ships began the voyage home on 16 January. A great storm parted the Niña and the Pinta on the night of 13 February. The Niña made Santa Maria in the Azores, where the island's captain held part of the crew for two days. A second storm drove her into Lisbon on 4 March, and John II of Portugal received Columbus and told him he believed the voyage violated the 1479 Treaty of Alcáçovas. Columbus came back to Palos on 15 March 1493.",
    "positions": {
     "fleet-1492": {
      "at": [
@@ -4833,7 +4945,7 @@
    "date": {
     "year": 1493,
     "month": 1,
-    "day": 16,
+    "day": 13,
     "end": {
      "year": 1493,
      "month": 3,
@@ -4953,8 +5065,16 @@
        28.3
       ],
       [
-       -15.8,
-       27.75
+       -15.3,
+       28.0
+      ],
+      [
+       -15.45,
+       27.65
+      ],
+      [
+       -16.0249,
+       27.6762
       ],
       [
        -16.6,
@@ -4965,112 +5085,116 @@
        28.05
       ],
       [
-       -17.9989,
-       28.0897
+       -17.25,
+       27.95
       ],
       [
-       -18.9986,
-       28.1222
+       -18.2298,
+       27.988
       ],
       [
-       -19.9987,
-       28.1475
+       -19.2102,
+       28.019
       ],
       [
-       -20.9993,
-       28.1654
+       -20.1911,
+       28.043
       ],
       [
-       -22.0001,
-       28.1761
+       -21.1724,
+       28.0601
       ],
       [
-       -23.001,
-       28.1795
+       -22.154,
+       28.0702
       ],
       [
-       -24.002,
-       28.1757
+       -23.1356,
+       28.0734
       ],
       [
-       -25.0028,
-       28.1646
+       -24.1173,
+       28.0695
       ],
       [
-       -26.0033,
-       28.1461
+       -25.0988,
+       28.0587
       ],
       [
-       -27.0034,
-       28.1205
+       -26.0801,
+       28.0409
       ],
       [
-       -28.003,
-       28.0875
+       -27.061,
+       28.0161
       ],
       [
-       -29.0019,
-       28.0474
+       -28.0413,
+       27.9843
+      ],
+      [
+       -29.021,
+       27.9456
       ],
       [
        -30.0,
-       28.0
+       27.9
       ],
       [
-       -31.0066,
-       27.984
+       -31.0057,
+       27.8906
       ],
       [
-       -32.0128,
-       27.9607
+       -32.0111,
+       27.8738
       ],
       [
-       -33.0185,
-       27.93
+       -33.0162,
+       27.8498
       ],
       [
-       -34.0235,
-       27.8921
+       -34.0208,
+       27.8185
       ],
       [
-       -35.0278,
-       27.8469
+       -35.0247,
+       27.7799
       ],
       [
-       -36.0312,
-       27.7944
+       -36.0278,
+       27.7341
       ],
       [
-       -37.0335,
-       27.7347
+       -37.03,
+       27.6811
       ],
       [
-       -38.0347,
-       27.6677
+       -38.0312,
+       27.6209
       ],
       [
-       -39.0346,
-       27.5936
+       -39.0312,
+       27.5534
       ],
       [
-       -40.0331,
-       27.5123
+       -40.03,
+       27.4789
       ],
       [
-       -41.03,
-       27.424
+       -41.0273,
+       27.3972
       ],
       [
-       -42.0253,
-       27.3285
+       -42.0231,
+       27.3084
       ],
       [
-       -43.0188,
-       27.226
+       -43.0172,
+       27.2126
       ],
       [
-       -44.0104,
-       27.1165
+       -44.0095,
+       27.1098
       ],
       [
        -45.0,
@@ -5568,7 +5692,7 @@
    "id": "second-antilles",
    "title": "A fleet of seventeen reaches the Antilles",
    "time": "25 September – 22 November 1493",
-   "narrative": "The second voyage was a colonising fleet of two carracks and fifteen caravels, which left Cádiz on 25 September 1493. On 3 November Columbus sighted Dominica and named it, then Marie-Galante, and explored Guadeloupe until the 10th. He turned north through the Lesser Antilles, naming Montserrat, Antigua, Santa Cruz and the Virgin Islands; the exact course is debated. He sighted Puerto Rico on 17 November, landed at the Bay of Añasco on the 19th and called the island San Juan Bautista.",
+   "narrative": "The second voyage was a colonising fleet of two carracks and fifteen caravels, which left Cádiz in late September 1493, took on supplies in the Canary Islands and sailed again on 7 October. On 3 November Columbus sighted Dominica and named it, then Marie-Galante, and explored Guadeloupe until the 10th. He turned north through the Lesser Antilles, naming Montserrat, Antigua, Santa Cruz and the Virgin Islands; the exact course is debated. He sighted Puerto Rico on 17 November, landed at the Bay of Añasco on the 19th and called the island San Juan Bautista.",
    "positions": {
     "fleet-1492": {
      "state": "hidden"
@@ -5597,6 +5721,22 @@
        34.5
       ],
       [
+       -13.0,
+       30.6
+      ],
+      [
+       -16.0,
+       28.3
+      ],
+      [
+       -16.6,
+       27.85
+      ],
+      [
+       -17.0,
+       28.0
+      ],
+      [
        -20.0,
        27.0
       ],
@@ -5613,16 +5753,24 @@
        15.45
       ],
       [
-       -61.05,
-       15.95
+       -61.2,
+       15.75
       ],
       [
-       -61.0,
-       16.4
+       -61.75,
+       15.8
       ],
       [
-       -61.5,
-       17.3
+       -61.85,
+       16.1
+      ],
+      [
+       -62.05,
+       16.8
+      ],
+      [
+       -62.0,
+       17.1
       ],
       [
        -63.3,
@@ -5720,52 +5868,64 @@
        34.5
       ],
       [
-       -10.4605,
-       33.9545
+       -10.1877,
+       33.8565
       ],
       [
-       -11.3101,
-       33.4031
+       -10.7666,
+       33.2103
       ],
       [
-       -12.1488,
-       32.846
+       -11.337,
+       32.5614
       ],
       [
-       -12.9771,
-       32.2833
+       -11.8991,
+       31.91
       ],
       [
-       -13.795,
-       31.7154
+       -12.4534,
+       31.2562
       ],
       [
-       -14.603,
-       31.1422
+       -13.0,
+       30.6
       ],
       [
-       -15.4012,
-       30.5641
+       -13.7629,
+       30.0314
       ],
       [
-       -16.19,
-       29.9812
+       -14.517,
+       29.4584
       ],
       [
-       -16.9694,
-       29.3936
+       -15.2626,
+       28.8812
       ],
       [
-       -17.7399,
-       28.8015
+       -16.0,
+       28.3
       ],
       [
-       -18.5017,
-       28.2051
+       -16.6,
+       27.85
       ],
       [
-       -19.255,
-       27.6046
+       -17.0,
+       28.0
+      ],
+      [
+       -17.7551,
+       27.7561
+      ],
+      [
+       -18.5068,
+       27.508
+      ],
+      [
+       -19.2551,
+       27.256
       ],
       [
        -20.0,
@@ -5956,24 +6116,28 @@
        15.45
       ],
       [
-       -61.05,
-       15.95
+       -61.2,
+       15.75
       ],
       [
-       -61.0,
-       16.4
+       -61.75,
+       15.8
       ],
       [
-       -61.2494,
-       16.8502
+       -61.85,
+       16.1
       ],
       [
-       -61.5,
-       17.3
+       -62.05,
+       16.8
       ],
       [
-       -62.3988,
-       17.552
+       -62.0,
+       17.1
+      ],
+      [
+       -62.6488,
+       17.4511
       ],
       [
        -63.3,
@@ -6026,7 +6190,7 @@
    "id": "isabela",
    "title": "Navidad destroyed; La Isabela founded",
    "time": "22 November 1493 – 2 January 1494",
-   "narrative": "On 22 November Columbus crossed to Hispaniola. At Monte Cristi his men found decomposing bodies, and on 27 November no one answered the signal guns at La Navidad. Next day they found the fort burned and its garrison dead; the sources tell that two Spaniards had formed a gang that raped and robbed, and that Caonabo's people then wiped the fort out. Fighting the winds, the fleet covered 32 miles in 25 days and founded La Isabela on the north coast on 2 January 1494, the first European town in the Americas. Columbus then sought gold in the interior.",
+   "narrative": "On 22 November Columbus crossed to Hispaniola. At Monte Cristi his men found decomposing bodies, and on the night of 27 November no one answered the signal guns at La Navidad. They found the fort burned and its garrison dead. A cousin of Guacanagarix said Caonabo had wiped them out, and it emerged that two of the Spaniards had formed a murderous gang in search of gold and women, prompting Caonabo's wrath. Fighting the winds, the fleet covered 32 miles in 25 days and reached a plain on the north coast on 2 January 1494, where it founded La Isabela, the first stable Spanish town in the Americas. Columbus then sought gold in the interior.",
    "positions": {
     "fleet-1493": {
      "at": [
@@ -6099,12 +6263,12 @@
     {
      "name": "La Navidad",
      "wikidata": "Q1798978",
-     "role": "found burned, 28 November"
+     "role": "found burned, November 1493"
     },
     {
      "name": "La Isabela",
      "wikidata": "Q1543031",
-     "role": "founded January 1494"
+     "role": "founded late 1493 or early 1494"
     }
    ],
    "features": {
@@ -6138,52 +6302,64 @@
        34.5
       ],
       [
-       -10.4605,
-       33.9545
+       -10.1877,
+       33.8565
       ],
       [
-       -11.3101,
-       33.4031
+       -10.7666,
+       33.2103
       ],
       [
-       -12.1488,
-       32.846
+       -11.337,
+       32.5614
       ],
       [
-       -12.9771,
-       32.2833
+       -11.8991,
+       31.91
       ],
       [
-       -13.795,
-       31.7154
+       -12.4534,
+       31.2562
       ],
       [
-       -14.603,
-       31.1422
+       -13.0,
+       30.6
       ],
       [
-       -15.4012,
-       30.5641
+       -13.7629,
+       30.0314
       ],
       [
-       -16.19,
-       29.9812
+       -14.517,
+       29.4584
       ],
       [
-       -16.9694,
-       29.3936
+       -15.2626,
+       28.8812
       ],
       [
-       -17.7399,
-       28.8015
+       -16.0,
+       28.3
       ],
       [
-       -18.5017,
-       28.2051
+       -16.6,
+       27.85
       ],
       [
-       -19.255,
-       27.6046
+       -17.0,
+       28.0
+      ],
+      [
+       -17.7551,
+       27.7561
+      ],
+      [
+       -18.5068,
+       27.508
+      ],
+      [
+       -19.2551,
+       27.256
       ],
       [
        -20.0,
@@ -6374,24 +6550,28 @@
        15.45
       ],
       [
-       -61.05,
-       15.95
+       -61.2,
+       15.75
       ],
       [
-       -61.0,
-       16.4
+       -61.75,
+       15.8
       ],
       [
-       -61.2494,
-       16.8502
+       -61.85,
+       16.1
       ],
       [
-       -61.5,
-       17.3
+       -62.05,
+       16.8
       ],
       [
-       -62.3988,
-       17.552
+       -62.0,
+       17.1
+      ],
+      [
+       -62.6488,
+       17.4511
       ],
       [
        -63.3,
@@ -6485,7 +6665,7 @@
    "id": "cuba-jamaica-1494",
    "title": "Cuba and Jamaica",
    "time": "24 April – 20 August 1494",
-   "narrative": "Leaving his brothers and officers in charge on Hispaniola, Columbus sailed on 24 April 1494 and reached Cuba on 30 April, then Discovery Bay on Jamaica on 5 May. He explored the south coast of Cuba, which he believed was a peninsula of China, with several islands including La Evangelista, today the Isla de la Juventud, and returned to Hispaniola on 20 August. Meanwhile discipline on the island broke down; by the end of 1494 disease and famine had claimed two-thirds of the settlers, and Columbus's tribute and enslavement of the Taíno began to destroy the people he had come to convert.",
+   "narrative": "Before sailing, Columbus ordered a large body of men under Pedro Margarit to enforce Spanish control across Hispaniola. He left on 24 April 1494 and reached Cuba on 30 April, then Discovery Bay on Jamaica on 5 May. He explored the south coast of Cuba, which he believed was a peninsula of China, with several islands including La Evangelista, today the Isla de la Juventud, and returned to Hispaniola on 20 August. In his absence Margarit's men raped women, took men captive and stole from the island's people; by the end of 1494 disease and famine had killed two-thirds of the Spanish settlers. After his return Columbus made war on the Taíno of Hispaniola until they surrendered and agreed to pay tribute.",
    "moves": [
     {
      "unit": "fleet-1493",
@@ -6548,6 +6728,14 @@
        19.4
       ],
       [
+       -78.6,
+       18.1
+      ],
+      [
+       -77.8,
+       17.75
+      ],
+      [
        -77.0,
        17.6
       ],
@@ -6560,11 +6748,35 @@
        17.45
       ],
       [
+       -70.3,
+       17.8
+      ],
+      [
+       -68.9,
+       17.65
+      ],
+      [
+       -68.1,
+       18.4
+      ],
+      [
+       -68.2,
+       19.0
+      ],
+      [
+       -69.3,
+       19.55
+      ],
+      [
+       -70.4,
+       20.1
+      ],
+      [
        -71.1,
        20.05
       ]
      ],
-     "label": "south coast of Cuba and Jamaica, back to La Isabela",
+     "label": "south coast of Cuba and Jamaica, back to Hispaniola",
      "conjectural": true
     }
    ],
@@ -6621,52 +6833,64 @@
        34.5
       ],
       [
-       -10.4605,
-       33.9545
+       -10.1877,
+       33.8565
       ],
       [
-       -11.3101,
-       33.4031
+       -10.7666,
+       33.2103
       ],
       [
-       -12.1488,
-       32.846
+       -11.337,
+       32.5614
       ],
       [
-       -12.9771,
-       32.2833
+       -11.8991,
+       31.91
       ],
       [
-       -13.795,
-       31.7154
+       -12.4534,
+       31.2562
       ],
       [
-       -14.603,
-       31.1422
+       -13.0,
+       30.6
       ],
       [
-       -15.4012,
-       30.5641
+       -13.7629,
+       30.0314
       ],
       [
-       -16.19,
-       29.9812
+       -14.517,
+       29.4584
       ],
       [
-       -16.9694,
-       29.3936
+       -15.2626,
+       28.8812
       ],
       [
-       -17.7399,
-       28.8015
+       -16.0,
+       28.3
       ],
       [
-       -18.5017,
-       28.2051
+       -16.6,
+       27.85
       ],
       [
-       -19.255,
-       27.6046
+       -17.0,
+       28.0
+      ],
+      [
+       -17.7551,
+       27.7561
+      ],
+      [
+       -18.5068,
+       27.508
+      ],
+      [
+       -19.2551,
+       27.256
       ],
       [
        -20.0,
@@ -6857,24 +7081,28 @@
        15.45
       ],
       [
-       -61.05,
-       15.95
+       -61.2,
+       15.75
       ],
       [
-       -61.0,
-       16.4
+       -61.75,
+       15.8
       ],
       [
-       -61.2494,
-       16.8502
+       -61.85,
+       16.1
       ],
       [
-       -61.5,
-       17.3
+       -62.05,
+       16.8
       ],
       [
-       -62.3988,
-       17.552
+       -62.0,
+       17.1
+      ],
+      [
+       -62.6488,
+       17.4511
       ],
       [
        -63.3,
@@ -7053,16 +7281,20 @@
        19.4
       ],
       [
-       -79.244,
-       18.9545
+       -79.5309,
+       18.9678
       ],
       [
-       -78.4921,
-       18.5059
+       -79.0643,
+       18.5345
       ],
       [
-       -77.7441,
-       18.0544
+       -78.6,
+       18.1
+      ],
+      [
+       -77.8,
+       17.75
       ],
       [
        -77.0,
@@ -7091,6 +7323,54 @@
       [
        -71.45,
        17.45
+      ],
+      [
+       -70.8756,
+       17.6258
+      ],
+      [
+       -70.3,
+       17.8
+      ],
+      [
+       -69.5997,
+       17.7262
+      ],
+      [
+       -68.9,
+       17.65
+      ],
+      [
+       -68.5009,
+       18.0254
+      ],
+      [
+       -68.1,
+       18.4
+      ],
+      [
+       -68.2,
+       19.0
+      ],
+      [
+       -68.7491,
+       19.2758
+      ],
+      [
+       -69.3,
+       19.55
+      ],
+      [
+       -69.849,
+       19.8258
+      ],
+      [
+       -70.4,
+       20.1
+      ],
+      [
+       -71.1,
+       20.05
       ]
      ]
     }
@@ -7100,7 +7380,7 @@
    "id": "second-return",
    "title": "The long way home from La Isabela",
    "time": "10 March – 11 June 1496",
-   "narrative": "The fleet left La Isabela on 10 March 1496 and fought the trade winds so long that supplies ran low; on 10 April Columbus asked the people of Guadeloupe for food, and when the landing party was ambushed with arrows the Spaniards burned huts and held thirteen women and children until they sold cassava. The Niña and the India, a ship built in the Americas, left Guadeloupe on 20 April. They landed in Portugal near Odemira on 8 June and came into the Bay of Cádiz on 11 June 1496.",
+   "narrative": "The fleet left La Isabela on 10 March 1496 and fought the trade winds so long that supplies ran low; on 10 April Columbus asked the people of Guadeloupe for food, and when the landing party was ambushed with arrows the Spaniards destroyed some huts and held thirteen women and children until they sold cassava. The Niña and the India, a ship built in the Americas, left Guadeloupe on 20 April. They landed in Portugal near Odemira on 8 June and came into the Bay of Cádiz on 11 June 1496.",
    "positions": {
     "fleet-1493": {
      "at": [
@@ -7240,52 +7520,64 @@
        34.5
       ],
       [
-       -10.4605,
-       33.9545
+       -10.1877,
+       33.8565
       ],
       [
-       -11.3101,
-       33.4031
+       -10.7666,
+       33.2103
       ],
       [
-       -12.1488,
-       32.846
+       -11.337,
+       32.5614
       ],
       [
-       -12.9771,
-       32.2833
+       -11.8991,
+       31.91
       ],
       [
-       -13.795,
-       31.7154
+       -12.4534,
+       31.2562
       ],
       [
-       -14.603,
-       31.1422
+       -13.0,
+       30.6
       ],
       [
-       -15.4012,
-       30.5641
+       -13.7629,
+       30.0314
       ],
       [
-       -16.19,
-       29.9812
+       -14.517,
+       29.4584
       ],
       [
-       -16.9694,
-       29.3936
+       -15.2626,
+       28.8812
       ],
       [
-       -17.7399,
-       28.8015
+       -16.0,
+       28.3
       ],
       [
-       -18.5017,
-       28.2051
+       -16.6,
+       27.85
       ],
       [
-       -19.255,
-       27.6046
+       -17.0,
+       28.0
+      ],
+      [
+       -17.7551,
+       27.7561
+      ],
+      [
+       -18.5068,
+       27.508
+      ],
+      [
+       -19.2551,
+       27.256
       ],
       [
        -20.0,
@@ -7476,24 +7768,28 @@
        15.45
       ],
       [
-       -61.05,
-       15.95
+       -61.2,
+       15.75
       ],
       [
-       -61.0,
-       16.4
+       -61.75,
+       15.8
       ],
       [
-       -61.2494,
-       16.8502
+       -61.85,
+       16.1
       ],
       [
-       -61.5,
-       17.3
+       -62.05,
+       16.8
       ],
       [
-       -62.3988,
-       17.552
+       -62.0,
+       17.1
+      ],
+      [
+       -62.6488,
+       17.4511
       ],
       [
        -63.3,
@@ -7672,16 +7968,20 @@
        19.4
       ],
       [
-       -79.244,
-       18.9545
+       -79.5309,
+       18.9678
       ],
       [
-       -78.4921,
-       18.5059
+       -79.0643,
+       18.5345
       ],
       [
-       -77.7441,
-       18.0544
+       -78.6,
+       18.1
+      ],
+      [
+       -77.8,
+       17.75
       ],
       [
        -77.0,
@@ -7712,16 +8012,56 @@
        17.45
       ],
       [
-       -70.9422,
-       17.977
+       -70.8756,
+       17.6258
       ],
       [
-       -70.4313,
-       18.5028
+       -70.3,
+       17.8
       ],
       [
-       -69.9173,
-       19.0271
+       -69.5997,
+       17.7262
+      ],
+      [
+       -68.9,
+       17.65
+      ],
+      [
+       -68.5009,
+       18.0254
+      ],
+      [
+       -68.1,
+       18.4
+      ],
+      [
+       -68.2,
+       19.0
+      ],
+      [
+       -68.7491,
+       19.2758
+      ],
+      [
+       -69.3,
+       19.55
+      ],
+      [
+       -69.849,
+       19.8258
+      ],
+      [
+       -70.4,
+       20.1
+      ],
+      [
+       -71.1,
+       20.05
+      ],
+      [
+       -70.2487,
+       19.802
       ],
       [
        -69.4,
@@ -8525,7 +8865,7 @@
    "id": "third-paria",
    "title": "The mainland at Paria",
    "time": "1–19 August 1498",
-   "narrative": "Columbus saw the mouth of the Orinoco and knew from the size of the land that it was a continent, an otro mundo, though he still took it for Asia, perhaps the Earthly Paradise. On 2 August he landed at Icacos Point on Trinidad, and on 5 August his men went ashore on the Paria Peninsula, the first recorded European landing on the South American mainland. Pearls drew him west along the coast. He passed Chacachacare, reached Margarita on 14 August, and, ill and half-blind from sleeplessness, turned north-west to Hispaniola, where he arrived on 19 August.",
+   "narrative": "On 1 August Columbus reached land near the mouth of the Orinoco and recognised from its topography that it was a continental mainland, an otro mundo, though he still took it for Asia, perhaps the Earthly Paradise. On 2 August he landed at Icacos Point on Trinidad, and on 5 August his men went ashore on the Paria Peninsula, the first recorded European landing on the South American mainland. Pearls drew him west along the coast. He passed Chacachacare, reached Margarita on 14 August, and, in poor health, turned north-west to Hispaniola, where he arrived on 19 August.",
    "positions": {
     "fleet-1498": {
      "at": [
@@ -8644,7 +8984,7 @@
     {
      "name": "Santo Domingo",
      "wikidata": "Q34820",
-     "role": "Spanish capital on Hispaniola"
+     "role": "founded by Bartholomew Columbus, 1496–1498"
     }
    ],
    "features": {
@@ -9088,7 +9428,7 @@
    "id": "third-arrest",
    "title": "Rebellion, Bobadilla and chains",
    "time": "19 August 1498 – 12 December 1500",
-   "narrative": "On Hispaniola the settlers were in revolt. Francisco Roldán held the region of Xaraguá, and Columbus had to make peace on humiliating terms. Complaints reached the court, and the crown sent Francisco de Bobadilla, who reached Santo Domingo in August 1500, found seven Spaniards hanged that week, took control and had Columbus and his brother Diego put in chains in early October. Columbus asked to keep the chains for the voyage to Cádiz. After six weeks in jail the Catholic Monarchs freed him and received him at Granada on 12 December 1500; he kept his titles but not the governorship.",
+   "narrative": "On Hispaniola the settlers were in revolt. Francisco Roldán held the region of Xaraguá, and Columbus had to make peace on humiliating terms. Complaints reached the court, and the crown sent Francisco de Bobadilla, who reached Santo Domingo in August 1500, heard complaints that seven Spaniards had been hanged that week, took control and in the autumn had Columbus put in chains. Columbus asked to keep the chains for the voyage to Cádiz. He spent six weeks in jail before the Catholic Monarchs ordered his release and received him at the Alhambra in Granada in December 1500; he kept his titles but not the governorship.",
    "positions": {
     "fleet-1498": {
      "at": [
@@ -9149,7 +9489,7 @@
       -69.4,
       17.7
      ],
-     "text": "Arrested by Bobadilla, October 1500",
+     "text": "Arrested by Bobadilla, autumn 1500",
      "kind": "capture"
     }
    ],
@@ -10487,7 +10827,7 @@
    "id": "fourth-coast",
    "title": "Down the coast, looking for a strait",
    "time": "30 July 1502 – 1 May 1503",
-   "narrative": "Columbus met a laden trading canoe off Guanaja, probably Maya, and landed at Punta Caxinas on the Honduran mainland. He fought headwinds to Cabo Gracias a Dios, rounded on 14 September, and followed Nicaragua, Costa Rica and Panama south, seeking a strait, and found gold ornaments at Almirante Bay on 5 October. After a storm had driven him as far as Portobelo, he went back to the Belén River in January 1503 and planted a settlement. The local cacique Quibían turned hostile, and the garrison lost twelve men. On 16 April Columbus abandoned the post and sailed east.",
+   "narrative": "Columbus met a laden trading canoe off Guanaja, probably Maya, and landed at Punta Caxinas on the Honduran mainland. He fought headwinds to Cabo Gracias a Dios, rounded on 14 September, and followed Nicaragua, Costa Rica and Panama south, seeking a strait, and found people wearing gold ornaments at Almirante Bay in October. After a storm had driven him east past Portobelo to Nombre de Dios, he went back to the Belén River in January 1503 and planted a settlement. Relations with the local people soured into open hostility; the Spaniards seized the cacique Quibían, who escaped and attacked them, and twelve of Columbus's men were killed. On 16 April Columbus abandoned the post and sailed east.",
    "positions": {
     "fleet-1502": {
      "at": [
@@ -10518,7 +10858,7 @@
        13.5
       ],
       [
-       -83.0,
+       -82.85,
        12.0
       ],
       [
@@ -11043,19 +11383,19 @@
        13.5
       ],
       [
-       -83.0,
+       -82.9248,
        12.75
       ],
       [
-       -83.0,
+       -82.85,
        12.0
       ],
       [
-       -82.9498,
+       -82.85,
        11.3833
       ],
       [
-       -82.8998,
+       -82.85,
        10.7667
       ],
       [
@@ -11098,7 +11438,7 @@
    "id": "fourth-jamaica",
    "title": "Beached at Saint Ann's Bay",
    "time": "1 May – 25 June 1503",
-   "narrative": "With two worm-eaten caravels left, one scuttled at Portobelo and another abandoned at Belén, Columbus sailed north from the Gulf of Darien on 1 May 1503. He sighted the Cayman Islands on 10 May and called them Las Tortugas, and on 12 May anchored off the Jardines de la Reina south of Cuba. The leaking ships reached Saint Ann's Bay on Jamaica on 25 June, and Columbus had them beached and broken up. He and the remaining 116 men were marooned.",
+   "narrative": "With two worm-eaten caravels left, one scuttled at Portobelo and another abandoned at Belén, Columbus sailed north from the Gulf of Darien on 1 May 1503. He sighted the Cayman Islands on 10 May and called them Las Tortugas, and on 12 May anchored off the Jardines de la Reina south of Cuba. The leaking ships reached Saint Ann's Bay on Jamaica on 25 June, and Columbus had them beached and broken up. He and the rest of his company, 116 men by one count, were marooned.",
    "positions": {
     "fleet-1502": {
      "at": [
@@ -11636,19 +11976,19 @@
        13.5
       ],
       [
-       -83.0,
+       -82.9248,
        12.75
       ],
       [
-       -83.0,
+       -82.85,
        12.0
       ],
       [
-       -82.9498,
+       -82.85,
        11.3833
       ],
       [
-       -82.8998,
+       -82.85,
        10.7667
       ],
       [
@@ -11795,7 +12135,7 @@
    "id": "fourth-rescue",
    "title": "A year on Jamaica and home",
    "time": "25 June 1503 – 7 November 1504",
-   "narrative": "In July 1503 Diego Méndez and Bartolomeo Fieschi set out in canoes with twenty Taíno rowers, and reached Hispaniola by way of Navassa Island, only to be held by the governor Ovando. On 2 January 1504 the Porras brothers led forty-eight men in mutiny. Columbus used the total lunar eclipse of 29 February to persuade the Taíno chiefs to keep feeding his men, and beat the mutineers when they came back. A rescue caravel arrived on 29 June 1504. Columbus left Santo Domingo on 12 September and reached Sanlúcar on 7 November.",
+   "narrative": "In July 1503 Diego Méndez and Bartolomeo Fieschi set out in canoes with Taíno rowers, and reached Hispaniola by way of Navassa Island, only to be held by the governor Ovando. On 2 January 1504 the Porras brothers led forty-eight men in mutiny. Columbus used the total lunar eclipse of 29 February to persuade the Taíno chiefs to keep feeding his men, and beat the mutineers when they came back. A rescue caravel arrived at the end of June 1504. Columbus left Santo Domingo in September and reached Sanlúcar on 7 November.",
    "positions": {
     "crew-jamaica": {
      "at": [
@@ -11885,7 +12225,7 @@
     {
      "name": "Santo Domingo",
      "wikidata": "Q34820",
-     "role": "left 12 September"
+     "role": "left September 1504"
     }
    ],
    "features": {
@@ -12327,19 +12667,19 @@
        13.5
       ],
       [
-       -83.0,
+       -82.9248,
        12.75
       ],
       [
-       -83.0,
+       -82.85,
        12.0
       ],
       [
-       -82.9498,
+       -82.85,
        11.3833
       ],
       [
-       -82.8998,
+       -82.85,
        10.7667
       ],
       [

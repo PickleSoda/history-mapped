@@ -70,8 +70,7 @@ def build() -> dict:
         Hard pressed by Qing forces closing in on them, the Taipings began marching north in September 1851. They pressed
         into Hunan along the Xiang River, besieged Changsha and occupied Yuezhou before reaching the Yangtze. Their way of
         conquest was to take major cities, hold them, and march out into the countryside around them to recruit local
-        farmers. The sources give the order of the stages, not the day-by-day line, so the track drawn here joins the
-        named cities by the river valleys.""",
+        farmers.""",
             date=when(1851, 9, end=(1852, 11)), camera={"center": [112.5, 27.5], "zoom": 5.4},
             entities=[ent(*TAIPING, show=True), ent(*QING, show=True)])
     st.state("march", active=True, line=chain(MARCH1, MARCH2[:4]))
@@ -155,8 +154,7 @@ def build() -> dict:
     st.step("north-end", "The northern army destroyed", "February 1854 – May 1855", """
         A relief army sent north from Anqing in early 1854 never reached the expedition, and the delay before Beijing had
         given the imperial army time to regroup and counterattack. By 31 March 1855 almost the whole force had been
-        destroyed, and Li Kaifang and his chief officers were captured on 31 May 1855. The Wikipedia article gives about
-        eight thousand Qing killed and twenty thousand elite Taiping troops annihilated. The concurrent Western
+        destroyed, and Li Kaifang and his chief officers were captured on 31 May 1855. The concurrent Western
         Expedition achieved only limited success.""",
             date=when(1854, 2, end=(1855, 5)), camera={"center": [116.5, 37.5], "zoom": 5.6},
             entities=[ent("Li Kaifang", "Q6146941", role="expedition commander, captured 1855"),
@@ -171,7 +169,7 @@ def build() -> dict:
         Xiuqing, who spoke as the voice of God. In the Tianjing Incident of 1856 Yang and his followers were killed by
         Wei Changhui and Qin Rigang on Hong's orders. Shi Dakai protested the bloodshed, and his family was killed
         in turn. Wei and Qin were then executed. Shi, given command of five Taiping armies merged into one, feared for
-        his life, left the capital and headed west toward Sichuan. The internal conflict left the Taipings severely
+        his life, and in 1857 he left the capital and headed west toward Sichuan. The internal conflict left the Taipings severely
         weakened.""",
             date=when(1856, 9), camera={"center": [116.0, 31.0], "zoom": 5.4},
             entities=[ent("Yang Xiuqing", "Q1050020", role="killed 1856"),
@@ -245,7 +243,7 @@ def build() -> dict:
 
     st.step("eastern", "The Eastern Expedition", "December 1861 – May 1862", """
         Near the end of 1861 the Taipings launched a last Eastern Expedition. Ningbo fell easily on 9 December, and
-        Hangzhou was besieged and captured on 31 December, as the Wikipedia article gives it. In January 1862 they
+        Hangzhou was besieged and captured on 31 December. In January 1862 they
         surrounded Shanghai but could not take it. The Ever Victorious Army repulsed another attack in 1862 and helped
         defend treaty ports such as Ningbo, reclaimed on 10 May.""",
             date=when(1861, 12, end=(1862, 5)), camera={"center": [121.0, 30.6], "zoom": 6.4},
@@ -332,14 +330,15 @@ def build() -> dict:
         million, and some analysts claim as many as a hundred million; either way it was the deadliest civil war in
         history. This replay follows the advance from Guangxi to Nanjing, the northern expedition, and the collapse.""",
         outcome="Qing victory. Nanjing fell in July 1864, ending the Taiping regime; remnant armies fought on, the last wiped out in 1871, and the victory came at great cost to the dynasty's economy and political stability.",
-        uncertainty="""Every march line is a reconstruction joining the cities named in the sources; the sources give no day-by-day
-        track, and the Northern Expedition's turns in Shanxi and Zhili and its destruction site are drawn from the order
-        of the account, not from a known route; the source says only that the army marched towards Tianjin, so its
-        farthest point is placed at the city. The Taiping territory hulls are approximate drawings, not borders. With
-        no reliable census the death toll is speculative: the most widely cited estimates are 20 to 30 million, and some
-        analysts claim up to 100 million. The main Wikipedia article places the fall of Hangzhou both in March 1860 and
-        on 31 December 1861, which this story follows as two separate events, and dates the Taiping capture of Anqing to
-        February 1853, where the Battle of Anqing article says June 1853. Fan County and the Pukou and Chuzhou points are
+        uncertainty="""Every march line is a reconstruction joining the named cities; no day-by-day track is recorded, and the
+        Northern Expedition's turns in Shanxi and Zhili and its destruction site are drawn from the order of events,
+        not from a known route; the army is recorded only as marching towards Tianjin, so its farthest point is placed
+        at the city. The Taiping territory hulls are approximate drawings, not borders. With no reliable census the
+        death toll is speculative: the most widely cited estimates are 20 to 30 million, and some analysts claim up to
+        100 million. For the Northern Expedition, figures with no named source give 8,000 Qing killed and 20,000
+        elite Taiping troops annihilated. The Taiping taking of Hangzhou is dated both to 19 March 1860 and to
+        31 December 1861, followed here as two separate events; Anqing is said to have been captured in February 1853,
+        and elsewhere to have been held by the Taipings since June 1853. Fan County and the Pukou and Chuzhou points are
         approximate.""",
         legend=[{"swatch": "#b91c1c", "label": "Taiping marches (reconstructed)", "style": "line"},
                 {"swatch": "#ef4444", "label": "Taiping-held land (approximate)", "style": "fill"},

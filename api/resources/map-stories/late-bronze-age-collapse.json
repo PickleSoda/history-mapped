@@ -24,9 +24,9 @@
   ],
   "zoom": 3.4
  },
- "intro": "Between about 1200 and 1150 BC the palace world of the eastern Mediterranean broke apart. Anatolia's Hittite capital burned, the Mycenaean palaces of Greece were destroyed, Ugarit and other Syrian cities were sacked, and Egypt survived only after costly wars against seaborne invaders and withdrew from Canaan. Assyria endured and the Phoenician cities gained freedom. This story replays the sequence region by region, from drought and burning to the new map of the Iron Age. The causes are still argued: climate, earthquakes, famine, migration and war all have advocates, and the map shows effects, not a single cause.",
- "outcome": "By 1150 BC the Hittite kingdom and Mycenaean palace system were gone and Egypt had receded, while Assyria, Phoenicia and the coastal Philistines took new roles.",
- "uncertainty": "The Sea Peoples' route and moves are reconstructions from Egyptian and Ugaritic texts, as are the shaded damage zones and the Egyptian army's moves. Hattusa may have been abandoned before burning; dates of destruction at Ugarit and Emar span a decade or more; the causes of the fires at Mycenae and Tiryns are disputed; Cyprus shows little destruction. The Elamite sack of Babylon is dated from reign years, not a fixed year.",
+ "intro": "Between about 1200 and 1150 BC the palace world of the eastern Mediterranean broke apart. Anatolia's Hittite capital burned, the Mycenaean palaces of Greece and the Syrian cities of Ugarit and Emar were destroyed, and Egypt survived costly wars, including against the Sea Peoples, before withdrawing from Canaan. Assyria endured and the Phoenician cities gained autonomy. This story follows the sequence region by region, from drought and burning to the new order of the Iron Age. The causes are still argued: climate, earthquakes, famine, migration and war have all been proposed, and none has won general agreement.",
+ "outcome": "By about 1150 BC the Hittite kingdom and the Mycenaean palace system were gone and Egypt was receding, while Assyria endured and the Phoenician cities and coastal Philistines gained new roles.",
+ "uncertainty": "The Sea Peoples' route, the Egyptian army's moves and the extent of the damaged zones are reconstructions. Most of the Sea Peoples appear to have travelled by land, and recent work tends to see them as refugees from a crisis already under way rather than its main cause. Jesse Millek finds that of 153 destruction events ascribed to about 1200 BC, 94 (61%) were misdated, assumed on little evidence or never happened. Hattusa may already have been abandoned when it burned; destruction dates at Ugarit and Emar span a decade or more; the cause of the fires at Mycenae is disputed. Ramesses III's eighth year is put at 1178 BC in one account and 1175 BC in another; the groups named for that attack differ, one list giving Shardana and another Shekelesh and Weshesh; and the land battle is placed only in Djahy, on Egypt's easternmost frontier in what is now southern Lebanon. The fire at the palace of Pylos is dated around 1180 BC in one account and around 1250 BC in another. Ashkelon appears both among sites not burned around 1200 BC and among states destroyed in this period. Assyria is described both as surviving the collapse intact and as temporarily weakened. The Elamite sack of Babylon is dated only by the years given for Shutruk-Nahhunte, about 1185 to 1155 BC.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -324,7 +324,7 @@
    "id": "stress",
    "kind": "region",
    "region_kind": "affected",
-   "label": "Drought-stressed Anatolia and Levant",
+   "label": "Drought-stressed Anatolia",
    "area": [
     [
      35.5733,
@@ -381,7 +381,7 @@
    ],
    "active": false,
    "conjectural": true,
-   "side": "sp"
+   "side": "hi"
   },
   {
    "id": "anatoliazone",
@@ -453,44 +453,44 @@
    "label": "Aegean palace zone",
    "area": [
     [
-     22.0712,
-     36.643
+     22.0563,
+     36.7437
     ],
     [
-     21.723,
-     36.5099
+     21.7992,
+     36.631
     ],
     [
-     21.3591,
-     36.6124
+     21.4196,
+     36.6876
     ],
     [
-     21.2062,
-     36.8129
+     21.1996,
+     36.9423
     ],
     [
-     21.2595,
-     37.1197
+     21.269,
+     37.247
     ],
     [
-     23.0147,
-     38.6477
+     23.0325,
+     38.6574
     ],
     [
-     23.2992,
-     38.7244
+     23.3209,
+     38.7247
     ],
     [
-     23.5901,
-     38.6641
+     23.6083,
+     38.6549
     ],
     [
-     23.8206,
-     38.4123
+     23.825,
+     38.3957
     ],
     [
-     23.7557,
-     38.1067
+     23.744,
+     38.0926
     ]
    ],
    "active": false,
@@ -501,52 +501,52 @@
    "id": "syriazone",
    "kind": "region",
    "region_kind": "affected",
-   "label": "Syrian destruction zone",
+   "label": "Ugarit and Emar destroyed",
    "area": [
     [
-     38.0047,
-     36.4285
+     38.047,
+     36.2519
     ],
     [
-     38.3273,
-     36.401
+     38.2977,
+     36.2101
     ],
     [
-     38.626,
-     36.1551
+     38.4193,
+     36.0882
     ],
     [
-     38.6208,
-     35.8111
+     38.4168,
+     35.8817
     ],
     [
-     38.3181,
-     35.5703
+     38.2351,
+     35.737
     ],
     [
-     35.7953,
-     35.1524
+     35.856,
+     35.3383
     ],
     [
-     35.488,
-     35.2236
+     35.6069,
+     35.375
     ],
     [
-     35.2799,
-     35.4219
+     35.482,
+     35.4942
     ],
     [
-     35.2705,
-     35.7659
+     35.4769,
+     35.7006
     ],
     [
-     35.5646,
-     36.0142
+     35.6534,
+     35.8494
     ]
    ],
    "active": false,
    "conjectural": true,
-   "side": "sp"
+   "side": "hi"
   },
   {
    "id": "philistia",
@@ -766,7 +766,7 @@
    "id": "world",
    "title": "A connected world",
    "time": "About 1200 BC",
-   "narrative": "Around 1200 BC the eastern Mediterranean was bound together by palaces, treaties and shipping. The Hittite kingdom held Anatolia and part of northern Syria. Mycenaean palaces ruled the Aegean and the Peloponnese. Egypt's New Kingdom still claimed Canaan, and Assyria was growing in the upper Tigris. Cyprus exported copper, Ugarit ran a busy port. Within about fifty years most of these arrangements would be gone, and this story follows the sequence of failures and what survived, region by region.",
+   "narrative": "Around 1200 BC the eastern Mediterranean was bound together by palaces, treaties and shipping. The Hittite kingdom held Anatolia and part of northern Syria. Mycenaean palaces ruled the Aegean and the Peloponnese. Egypt's New Kingdom still claimed Canaan, and the Middle Assyrian Empire had destroyed Mitanni and annexed much of the Hittite empire. Cyprus exported copper, and Ugarit ruled a mercantile coastal kingdom. Within about fifty years most of these arrangements would be gone, and this story follows the sequence of failures and what survived, region by region.",
    "date": {
     "year": -1200,
     "end": {
@@ -829,7 +829,7 @@
    "id": "anatolia",
    "title": "Hattusa burns",
    "time": "About 1200 BC",
-   "narrative": "The Hittite state was already fraying under famine, plague and civil strife when its capital Hattusa was burned at a date the evidence does not fix; it may have been abandoned first. Karaoglan, near Ankara, burned with its dead left unburied. Many Anatolian sites show destruction layers of this age. Troy was rebuilt at once, while Kaymakci was abandoned. Some sources suggest the Phrygians entered Anatolia in these years, but the route is unsettled.",
+   "narrative": "The Hittite state was already fraying under famine, plague and civil strife when its capital Hattusa was burned at a date the evidence does not fix; it may have been abandoned first. Karaoglan, near Ankara, burned with its dead left unburied. Many Anatolian sites show destruction layers of this age. Troy was rebuilt at once, while Kaymakci was abandoned. Some evidence suggests the Phrygians arrived in Anatolia in these years, possibly through the Bosporus or over the Caucasus.",
    "date": {
     "year": -1200,
     "month": 6,
@@ -935,7 +935,7 @@
    "id": "cyprus",
    "title": "Cyprus and the Lukka coast",
    "time": "About 1200 BC",
-   "narrative": "Cyprus shows a mixed picture. Hittite forces had briefly invaded the island under Tudhaliya IV, and his son Suppiluliuma II is said to have retaken it around 1200 BC. Only Maa Palaeokastro bears clear signs of attack, by raiders the excavators could not name. Pyla Kokkinokremmos and other sites were left without destruction, and Kition and Paphos prospered after 1200. In the story the Sea Peoples are first shown off the Lukka coast, a reconstruction from Egyptian and Ugaritic texts.",
+   "narrative": "Cyprus, home of the copper-rich kingdom of Alashiya, shows a mixed picture. Hittite forces had briefly invaded the island under Tudhaliya IV, and his son Suppiluliuma II reconquered it around 1200 BC. Maa Palaeokastro is the only settlement with clear evidence of destruction around 1200 BC, likely in an attack by raiders the excavators could not name. Pyla Kokkinokremmos and other sites were abandoned without destruction, and Kition and Paphos prospered after 1200. The Lukka, a south-western Anatolian people with ties to Cyprus, were among the groups now called the Sea Peoples.",
    "positions": {
     "seap": {
      "at": [
@@ -978,14 +978,14 @@
    },
    "entities": [
     {
-     "name": "Cyprus",
-     "wikidata": "Q229",
-     "role": "copper island"
+     "name": "Alashiya",
+     "wikidata": "Q1760729",
+     "role": "Bronze Age kingdom on Cyprus"
     },
     {
      "name": "Sea Peoples",
      "wikidata": "Q193850",
-     "role": "seaborne raiders and migrants"
+     "role": "raiders and migrants"
     }
    ],
    "features": {
@@ -1028,7 +1028,7 @@
    "id": "drought",
    "title": "Dry years",
    "time": "About 1198 BC",
-   "narrative": "Several kinds of evidence point to a run of dry years around the end of the thirteenth century. Juniper tree rings in Anatolia show a severe dry spell from about 1198 to 1196 BC, and the Dead Sea's groundwater level fell by more than fifty metres by the close of the millennium. Drought, famine and plague are among the causes scholars weigh, alongside earthquakes, invasion and changes in warfare. None of them is proven to have acted alone, and the shaded zone only marks where such stress is argued to have fallen.",
+   "narrative": "Juniper tree rings in Anatolia show a severe dry period from about 1198 to 1196 BC, and around the Dead Sea the groundwater level fell by more than fifty metres toward the end of the second millennium BC. Other studies see a slow shift to a drier climate over several generations rather than one crisis, and plant remains from Syria show little sign of water stress. Drought, famine and plague are among the causes scholars weigh, alongside earthquakes, invasion and changes in warfare; none has won general agreement, and a combination of factors is thought likely.",
    "date": {
     "year": -1198,
     "end": {
@@ -1060,7 +1060,7 @@
    "id": "greece",
    "title": "The palaces fall",
    "time": "About 1190 BC",
-   "narrative": "In Greece no Mycenaean palace survived. Thebes was sacked and burned. Mycenae burned in 1190 BC after an earlier earthquake, and Tiryns suffered a quake near 1200; fire is certain there, its cause is not, since archaeologists find little proof of attack. Athens shrank and up to ninety percent of small Peloponnesian sites were abandoned. Earthquakes, drought and conflict all have advocates, and the Greek Dark Ages began.",
+   "narrative": "In Greece no Mycenaean palace survived, except perhaps the fortifications of the Athenian Acropolis. Thebes, one of the earliest to fall, had its palace sacked repeatedly between 1300 and 1200 BC and finally destroyed by fire. Mycenae, destroyed by an earthquake in 1250 BC and rebuilt, was ruined by a series of major fires in 1190 BC; Robert Drews suggests an attack, while Eric Cline points to the lack of evidence for one. At Tiryns an earthquake in 1200 BC destroyed much of the city and its palace, though it was likely still inhabited for some time. The palace at Pylos was destroyed by an intense fire, and its tablets mention watchers guarding the coast, though Eric Cline notes they do not say what was being watched for. Athens declined, up to ninety percent of small Peloponnesian sites were abandoned, and the Greek Dark Ages began. Food shortage, failing trade and attack have all been proposed as causes.",
    "date": {
     "year": -1190,
     "end": {
@@ -1085,9 +1085,9 @@
      "role": "damaged"
     },
     {
-     "name": "Pylos",
-     "wikidata": "Q7263152",
-     "role": "palace centre"
+     "name": "Palace of Nestor",
+     "wikidata": "Q2047396",
+     "role": "palace at Pylos"
     }
    ],
    "features": {
@@ -1107,48 +1107,48 @@
      "state": "disrupted",
      "area": [
       [
-       21.9769,
-       36.5777
+       21.9549,
+       36.6799
       ],
       [
-       21.7023,
-       36.5094
+       21.6768,
+       36.6226
       ],
       [
-       21.3489,
-       36.6199
+       21.3308,
+       36.7461
       ],
       [
-       21.2041,
-       36.8196
+       21.1976,
+       36.9502
       ],
       [
-       21.2604,
-       37.1208
+       21.2701,
+       37.2484
       ],
       [
-       23.0177,
-       38.6494
+       23.0333,
+       38.6578
       ],
       [
-       23.3142,
+       23.325,
        38.7247
       ],
       [
-       23.6121,
-       38.6528
+       23.6143,
+       38.6516
       ],
       [
-       24.215,
-       38.1206
+       24.217,
+       38.1164
       ],
       [
-       24.2356,
-       37.8871
+       24.2477,
+       37.9565
       ],
       [
-       24.1545,
-       37.7435
+       24.1427,
+       37.7307
       ]
      ]
     }
@@ -1158,7 +1158,7 @@
    "id": "ugarit",
    "title": "Ugarit's last letters",
    "time": "About 1190 BC",
-   "narrative": "At Ugarit the last king Ammurapi wrote that enemy ships had come, cities were burned, his army was in Hatti and his fleet in Lukka. Cyprus's governor replied with warnings. Ugarit was sacked, with arrowheads strewn in the streets, and it had fallen by about 1178 BC, the eighth year of Ramesses III. Emar on the Euphrates was emptied and its monuments destroyed between 1187 and 1175. Who attacked Ugarit is unknown; the map shows the fleet there by reconstruction.",
+   "narrative": "At Ugarit the last king Ammurapi wrote that enemy ships had come, cities were burned, his army was in Hatti and his fleet in Lukka. Eshuwara, the senior governor of Cyprus, answered that the people and ships of Ugarit's own country had done this, and wrote \"Be aware!\" Ugarit was sacked, with arrowheads strewn in the streets, and it had fallen by about 1178 BC, the eighth year of Ramesses III. Emar on the Euphrates was emptied and its monuments destroyed between 1187 and 1175. Ugarit was clearly taken by assault, but the attacker is not known.",
    "positions": {
     "seap": {
      "at": [
@@ -1256,64 +1256,44 @@
      "state": "disrupted",
      "area": [
       [
-       35.9024,
-       35.1625
+       38.047,
+       36.2519
       ],
       [
-       35.5933,
-       35.1807
+       38.2977,
+       36.2101
       ],
       [
-       35.4152,
-       35.2689
+       38.4193,
+       36.0882
       ],
       [
-       35.2896,
-       35.4048
+       38.4168,
+       35.8817
       ],
       [
-       35.2366,
-       35.6544
+       38.2351,
+       35.737
       ],
       [
-       35.3582,
-       35.8877
+       35.856,
+       35.3383
       ],
       [
-       36.0537,
-       36.5528
+       35.6069,
+       35.375
       ],
       [
-       37.8746,
-       37.2655
+       35.482,
+       35.4942
       ],
       [
-       38.1959,
-       37.2558
+       35.4769,
+       35.7006
       ],
       [
-       38.4577,
-       37.1077
-      ],
-      [
-       38.5747,
-       36.8695
-      ],
-      [
-       38.6637,
-       36.0261
-      ],
-      [
-       38.6347,
-       35.84
-      ],
-      [
-       38.5148,
-       35.6796
-      ],
-      [
-       38.2141,
-       35.5454
+       35.6534,
+       35.8494
       ]
      ]
     }
@@ -1323,7 +1303,7 @@
    "id": "babylon",
    "title": "Assyria holds, Babylon falls back",
    "time": "About 1185 BC",
-   "narrative": "Assyria came through intact. Its provinces in Anatolia and the Levant were pressed by Mushki and Arameans, and Tiglath-Pileser I repelled these attacks. Babylonia fared worse: Elamites under Shutruk-Nahhunte sacked Babylon, and Arameans and Suteans spread into it. Assyria withdrew toward its heartland only after 1056, and later rose again. The Elamite attack is placed from the reign dates given as 1185 to 1155.",
+   "narrative": "Assyria was not threatened by the Sea Peoples and kept a stable monarchy and an efficient administration. In the twelfth century its provinces in Anatolia came under attack from the Mushki and those in the Levant from Arameans; Tiglath-Pileser I, who reigned from 1114 to 1076 BC, repelled them. Babylonia fared worse: Elamites under Shutruk-Nahhunte (about 1185–1155 BC) sacked Babylon, and Arameans and Suteans spread into it. Assyria withdrew toward its heartland only after 1056 BC, and asserted itself again from the late tenth century.",
    "date": {
     "year": -1185,
     "end": {
@@ -1420,12 +1400,12 @@
    "id": "egypt",
    "title": "Ramesses III and the Delta",
    "time": "About 1178 BC",
-   "narrative": "Egyptian records of Ramesses III describe attacks by Peleset, Tjeker, Shardana and Denyen in what are called the Battle of Djahy and the Battle of the Delta. The pharaoh claimed victory, and the defence kept Egypt's frontiers, yet the wars strained the treasury. The Egyptian inscriptions give the land and sea approach but not a mapped path, so the army and the fleet are drawn on conjectural lines through Djahy to the Nile mouths.",
+   "narrative": "Under Ramesses III, Peleset, Tjeker, Shardana and Denyen attacked Egypt by land and sea. His army first defeated them on land in the Battle of Djahy, on Egypt's easternmost frontier; then in the Battle of the Delta he drew their ships into the mouth of the Nile, where a fleet waited in ambush and archers lined the shores. The defeat of the Sea Peoples, Libyans and Nubians secured Egypt's frontiers, but the cost of his wars nearly bankrupted the treasury.",
    "positions": {
     "seap": {
      "at": [
-      32.3,
-      31.55
+      31.84,
+      31.56
      ]
     },
     "egypt": {
@@ -1457,8 +1437,8 @@
        31.6
       ],
       [
-       32.3,
-       31.55
+       31.84,
+       31.56
       ]
      ],
      "conjectural": true
@@ -1566,8 +1546,8 @@
        31.6
       ],
       [
-       31.3,
-       31.3
+       31.84,
+       31.56
       ]
      ]
     }
@@ -1576,8 +1556,8 @@
   {
    "id": "settle",
    "title": "Settlement on the coast",
-   "time": "About 1170 BC",
-   "narrative": "After the victories, the Egyptian account has Philistines allowed to settle the coastal strip from Gaza to Joppa, Denyen from Joppa to Acre and Tjekker at Acre. Several settlements soon acted independently, as the story of Wenamun shows. Ashkelon and many other southern Levantine towns show no great burning around 1200, and trade with other regions appears to have continued. The shaded strips are approximations of the Egyptian text.",
+   "time": "Reign of Ramesses III",
+   "narrative": "After his victories Ramesses III settled the Sea Peoples in southern Canaan as subject peoples. Philistines were allowed to resettle the coastal strip from Gaza to Joppa, Denyen settled from Joppa to Acre, and Tjekker in Acre. As the Story of Wenamun shows, these sites soon achieved independence. Ashkelon and many other southern Levantine towns were not burned to the ground around 1200, and trade with other regions continued.",
    "positions": {
     "seap": {
      "state": "hidden"
@@ -1599,8 +1579,16 @@
        31.45
       ],
       [
-       32.7,
-       31.3
+       32.6,
+       30.95
+      ],
+      [
+       33.8,
+       31.05
+      ],
+      [
+       34.25,
+       31.25
       ],
       [
        34.45,
@@ -1611,9 +1599,9 @@
     }
    ],
    "date": {
-    "year": -1170,
+    "year": -1175,
     "end": {
-     "year": -1150
+     "year": -1155
     }
    },
    "entities": [
@@ -1735,7 +1723,7 @@
    "id": "withdraw",
    "title": "Egypt leaves Canaan",
    "time": "About 1150 BC",
-   "narrative": "Over about a century Egypt withdrew from the southern Levant. Many garrisons such as Deir al-Balah, Tel Mor and Tell Jemmeh were abandoned without destruction. Others fell: the garrison at Aphek was destroyed by warfare about 1200, the Jaffa gate between 1134 and 1115, and Beit She'an was partly destroyed in the mid-twelfth century, perhaps by earthquake. Deir Alla fell about 1150, probably to a quake. Lachish and Megiddo show no general destruction.",
+   "narrative": "Over about a century Egypt withdrew from the southern Levant. Many garrisons such as Deir al-Balah, Tel Mor and Tell Jemmeh were abandoned without destruction. Others fell: the garrison at Aphek was destroyed, likely by warfare, at the end of the thirteenth century, the Egyptian gate at Jaffa between 1134 and 1115, and Beit She'an was partly destroyed in the mid-twelfth century, perhaps by earthquake. Deir Alla was destroyed about 1150, likely by an earthquake. Lachish and Megiddo show no general destruction.",
    "positions": {
     "egypt": {
      "state": "hidden"
@@ -1846,7 +1834,7 @@
    "id": "after",
    "title": "A new map",
    "time": "About 1150 BC",
-   "narrative": "By 1150 BC the old order had gone: no Hittite state, no Mycenaean palaces, Egypt shrunk, Ugarit and Emar in ruins. Phoenician cities gained autonomy as Egypt and Assyria drew back. Arameans spread across Syria and the Philistines held the coast. Assyria and Egypt endured in weakened form. Theories of the cause range widely and the sources do not settle among them.",
+   "narrative": "By about 1150 BC the old order had gone: no Hittite state, no Mycenaean palaces, Ugarit and Emar in ruins, and Egypt receding. Later, as the military presence of Egypt and Assyria waned, Phoenician cities gained autonomy. From the twelfth century Arameans spread across Syria, and the Philistines held the southern coast. Assyria and Egypt endured in weakened form. Many causes have been proposed, but none has won general agreement.",
    "date": {
     "year": -1150,
     "end": {

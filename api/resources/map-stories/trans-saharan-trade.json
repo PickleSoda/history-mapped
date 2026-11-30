@@ -24,9 +24,9 @@
   ],
   "zoom": 3.6
  },
- "intro": "For about thirteen centuries caravans bound the Mediterranean world to the Niger and Lake Chad across the Sahara. Gold,\n            ivory, slaves and kola went north; salt, cloth, beads, cowries and metal goods went south. The desert makes such a crossing\n            worth while only where the gain outweighs the cost and danger, so the route follows oases, wells and a few salt and gold\n            fields. This replay begins with the camel of the 3rd century, follows the routes through Sijilmasa, Taghaza, Timbuktu, Gao,\n            Agadez and Bilma as Ghana, Mali and Songhai rise, and ends with the Moroccan invasion of 1591. Its caravan lines are\n            drawn as plausible reconstructions.",
- "outcome": "Trade continued after 1591, but Timbuktu and Gao lost much of their weight; coastal shipping drew gold and slaves\n            away from the desert roads.",
- "uncertainty": "All caravan lines (Fezzan road, Western road, Taghaza trail, Ghadames road) are reconstructions from named termini and oases,\n            as are the Garamantes phase, Mansa Musa's road to Cairo, the Moroccan march and the Tondibi site, which the sources do not\n            place. The empire areas and the Bure and Bambuk goldfield hulls are loose. Dates are rounded as sources give them; Ibn\n            Battuta's 1352 crossing is not dated in the article. The estimated 5,000 slaves a year is one historian's average, and\n            some scholars think the Roman-era scale was larger than the medieval one.",
+ "intro": "Camel caravans bound the Mediterranean world to the Niger and Lake Chad across the Sahara, with the trade at its peak\n            from the 8th century until the early 17th. Gold, ivory, slaves and kola went north; salt, cloth, beads, cowries and metal\n            goods went south. Crossing such a desert, as Fernand Braudel points out, is worthwhile only when the expected gain\n            outweighs the cost and the danger, and the routes were fixed by a sparse network of oases. This replay begins with the camel of the 3rd century, follows the routes through Sijilmasa, Taghaza, Timbuktu, Gao,\n            Agadez and Bilma as Ghana, Mali and Songhai rise, and ends with the Moroccan invasion of 1591. Its caravan lines are\n            drawn as plausible reconstructions.",
+ "outcome": "Trade continued after 1591, much reduced: Timbuktu, Gao and the other trading centres fell sharply in importance,\n            while trade with Europeans on the coast had already become of prime importance to West Africa.",
+ "uncertainty": "All caravan lines (Fezzan road, Western road, Taghaza trail, Ghadames road) are reconstructions from named termini and oases,\n            as are the Garamantes phase, Mansa Musa's road to Cairo by Oualata, the Touat oases and Ghadames, Ibn Battuta's leg from\n            Taghaza to Oualata, and the Moroccan march, including its start at Marrakesh. The battle was fought near Tondibi, just\n            north of Gao; the exact spot is not fixed. The battle is dated 13 March 1591, though it is also given\n            as 1591-92. The empire areas and the Bure and Bambuk goldfield hulls are loose. Kanem is\n            believed to have been founded around 700, though later and earlier dates have been proposed. How Mali came to hold Gao\n            is disputed: the Tarikh al-Sudan has Gao and Timbuktu submit to Mansa Musa on his way home from Mecca, Ibn Khaldun\n            credits his general Saghmanja, and another account dates the conquest of Gao to Mansa Sakura's reign;\n            Mali's conquest of Gao is also put near the end of the 13th century, around 1300. Timbuktu became known across Europe for its wealth under Mali, yet\n            when Ibn Battuta passed through in the 1350s it was still a small and relatively unimportant city. Historian John\n            Wright's 5,000 slaves a year is an average over the whole trade, not a count, and some historians argue that the\n            Roman-era slave trade may have been larger than the medieval one.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -59,6 +59,36 @@
    "title": "Battle of Tondibi - Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Tondibi",
    "kind": "web"
+  },
+  {
+   "title": "Ghana Empire - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ghana_Empire",
+   "kind": "web"
+  },
+  {
+   "title": "Sijilmasa - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sijilmasa",
+   "kind": "web"
+  },
+  {
+   "title": "Kanem–Bornu Empire - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kanem–Bornu_Empire",
+   "kind": "web"
+  },
+  {
+   "title": "Mali Empire - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mali_Empire",
+   "kind": "web"
+  },
+  {
+   "title": "Ibn Battuta - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ibn_Battuta",
+   "kind": "web"
+  },
+  {
+   "title": "Songhai Empire - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Songhai_Empire",
+   "kind": "web"
   }
  ],
  "sides": [
@@ -71,6 +101,15 @@
    "id": "w",
    "name": "West African realms",
    "color": "#15803d"
+  },
+  {
+   "id": "a",
+   "name": "Almoravids",
+   "color": "#7c3aed",
+   "polity": {
+    "name": "Almoravid dynasty",
+    "wikidata": "Q75613"
+   }
   },
   {
    "id": "s",
@@ -100,6 +139,12 @@
    "side": "n",
    "kind": "caravan",
    "label": "Salt and gold caravan"
+  },
+  {
+   "id": "ib",
+   "side": "n",
+   "kind": "caravan",
+   "label": "Ibn Battuta's caravan"
   },
   {
    "id": "g",
@@ -1578,220 +1623,402 @@
      30.133
     ],
     [
-     9.8999,
-     30.1818
+     9.9046,
+     30.1357
     ],
     [
-     10.3002,
-     30.2294
+     10.3093,
+     30.1371
     ],
     [
-     10.7008,
-     30.2758
+     10.714,
+     30.1373
     ],
     [
-     11.1019,
-     30.321
+     11.1187,
+     30.1362
     ],
     [
-     11.5033,
-     30.3649
+     11.5233,
+     30.1339
     ],
     [
-     11.905,
-     30.4077
+     11.9279,
+     30.1304
     ],
     [
-     12.3071,
-     30.4492
+     12.3325,
+     30.1256
     ],
     [
-     12.7096,
-     30.4894
+     12.7371,
+     30.1195
     ],
     [
-     13.1123,
-     30.5284
+     13.1416,
+     30.1123
     ],
     [
-     13.5154,
-     30.5662
+     13.546,
+     30.1038
     ],
     [
-     13.9188,
-     30.6027
+     13.9504,
+     30.094
     ],
     [
-     14.3225,
-     30.638
+     14.3546,
+     30.0831
     ],
     [
-     14.7265,
-     30.6721
+     14.7588,
+     30.0708
     ],
     [
-     15.1307,
-     30.7049
+     15.1629,
+     30.0574
     ],
     [
-     15.5353,
-     30.7364
+     15.5669,
+     30.0427
     ],
     [
-     15.9401,
-     30.7667
+     15.9707,
+     30.0268
     ],
     [
-     16.3451,
-     30.7957
+     16.3744,
+     30.0096
     ],
     [
-     16.7504,
-     30.8235
+     16.7779,
+     29.9912
     ],
     [
-     17.1559,
-     30.85
+     17.1813,
+     29.9716
     ],
     [
-     17.5616,
-     30.8752
+     17.5846,
+     29.9508
     ],
     [
-     17.9676,
-     30.8992
+     17.9876,
+     29.9287
     ],
     [
-     18.3737,
-     30.9219
+     18.3905,
+     29.9054
     ],
     [
-     18.78,
-     30.9433
+     18.7932,
+     29.8809
     ],
     [
-     19.1865,
-     30.9635
+     19.1957,
+     29.8551
     ],
     [
-     19.5932,
-     30.9824
+     19.598,
+     29.8282
     ],
     [
      20.0,
-     31.0
+     29.8
     ],
     [
-     20.4045,
-     30.9826
+     20.3998,
+     29.8251
     ],
     [
-     20.8089,
-     30.964
+     20.7997,
+     29.849
     ],
     [
-     21.2131,
-     30.9441
+     21.1999,
+     29.8717
     ],
     [
-     21.6171,
-     30.923
+     21.6002,
+     29.8932
     ],
     [
-     22.021,
-     30.9006
+     22.0007,
+     29.9135
     ],
     [
-     22.4247,
-     30.8769
+     22.4013,
+     29.9326
     ],
     [
-     22.8281,
-     30.852
+     22.8021,
+     29.9504
     ],
     [
-     23.2314,
-     30.8259
+     23.2031,
+     29.9671
     ],
     [
-     23.6344,
-     30.7985
+     23.6041,
+     29.9825
     ],
     [
-     24.0371,
-     30.7698
+     24.0053,
+     29.9967
     ],
     [
-     24.4397,
-     30.7399
+     24.4066,
+     30.0097
     ],
     [
-     24.842,
-     30.7088
+     24.808,
+     30.0215
     ],
     [
-     25.244,
-     30.6764
+     25.2095,
+     30.0321
     ],
     [
-     25.6457,
-     30.6428
+     25.6111,
+     30.0414
     ],
     [
-     26.0472,
-     30.608
+     26.0127,
+     30.0495
     ],
     [
-     26.4483,
-     30.5719
+     26.4144,
+     30.0564
     ],
     [
-     26.8492,
-     30.5346
+     26.8162,
+     30.0621
     ],
     [
-     27.2497,
-     30.4961
+     27.218,
+     30.0666
     ],
     [
-     27.65,
-     30.4563
+     27.6198,
+     30.0698
     ],
     [
-     28.0499,
-     30.4154
+     28.0217,
+     30.0718
     ],
     [
-     28.4494,
-     30.3732
+     28.4235,
+     30.0726
     ],
     [
-     28.8486,
-     30.3298
+     28.8254,
+     30.0722
     ],
     [
-     29.2475,
-     30.2851
+     29.2272,
+     30.0706
     ],
     [
-     29.6459,
-     30.2393
+     29.6291,
+     30.0677
     ],
     [
-     30.044,
-     30.1923
+     30.0309,
+     30.0636
     ],
     [
-     30.4418,
-     30.1441
+     30.4326,
+     30.0583
     ],
     [
-     30.8391,
-     30.0946
+     30.8343,
+     30.0518
     ],
     [
      31.236,
      30.044
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "battuta-route",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Ibn Battuta's crossing, 1352",
+   "line": [
+    [
+     -4.28,
+     31.28
+    ],
+    [
+     -4.2819,
+     30.9364
+    ],
+    [
+     -4.2837,
+     30.5927
+    ],
+    [
+     -4.2856,
+     30.2491
+    ],
+    [
+     -4.2874,
+     29.9055
+    ],
+    [
+     -4.2893,
+     29.5618
+    ],
+    [
+     -4.2911,
+     29.2182
+    ],
+    [
+     -4.2929,
+     28.8745
+    ],
+    [
+     -4.2947,
+     28.5309
+    ],
+    [
+     -4.2965,
+     28.1873
+    ],
+    [
+     -4.2982,
+     27.8436
+    ],
+    [
+     -4.3,
+     27.5
+    ],
+    [
+     -4.292,
+     27.1538
+    ],
+    [
+     -4.2841,
+     26.8077
+    ],
+    [
+     -4.2762,
+     26.4615
+    ],
+    [
+     -4.2684,
+     26.1154
+    ],
+    [
+     -4.2607,
+     25.7692
+    ],
+    [
+     -4.2529,
+     25.4231
+    ],
+    [
+     -4.2452,
+     25.0769
+    ],
+    [
+     -4.2376,
+     24.7308
+    ],
+    [
+     -4.23,
+     24.3846
+    ],
+    [
+     -4.2224,
+     24.0385
+    ],
+    [
+     -4.2149,
+     23.6923
+    ],
+    [
+     -4.2074,
+     23.3462
+    ],
+    [
+     -4.2,
+     23.0
+    ],
+    [
+     -4.3626,
+     22.6845
+    ],
+    [
+     -4.5244,
+     22.3688
+    ],
+    [
+     -4.6855,
+     22.0529
+    ],
+    [
+     -4.8459,
+     21.7369
+    ],
+    [
+     -5.0056,
+     21.4208
+    ],
+    [
+     -5.1646,
+     21.1044
+    ],
+    [
+     -5.3229,
+     20.788
+    ],
+    [
+     -5.4805,
+     20.4714
+    ],
+    [
+     -5.6376,
+     20.1546
+    ],
+    [
+     -5.7939,
+     19.8377
+    ],
+    [
+     -5.9497,
+     19.5207
+    ],
+    [
+     -6.1048,
+     19.2036
+    ],
+    [
+     -6.2593,
+     18.8863
+    ],
+    [
+     -6.4133,
+     18.5689
+    ],
+    [
+     -6.5667,
+     18.2513
+    ],
+    [
+     -6.7195,
+     17.9337
+    ],
+    [
+     -6.8718,
+     17.6159
+    ],
+    [
+     -7.0235,
+     17.298
     ]
    ],
    "active": false,
@@ -2018,56 +2245,56 @@
    "label": "Ghana, core area",
    "area": [
     [
-     -4.0927,
-     14.2066
+     -6.4892,
+     17.123
     ],
     [
-     -3.9945,
-     13.9144
+     -7.644,
+     15.3179
     ],
     [
-     -4.1408,
-     13.5351
+     -7.8558,
+     15.228
     ],
     [
-     -4.5172,
-     13.3615
+     -8.0871,
+     15.2281
     ],
     [
-     -4.8249,
-     13.4315
-    ],
-    [
-     -8.2988,
+     -8.2987,
      15.3185
     ],
     [
      -10.8189,
-     17.052
+     17.0518
     ],
     [
-     -10.967,
-     17.3321
+     -10.9754,
+     17.4376
     ],
     [
-     -10.9269,
-     17.6435
+     -10.8721,
+     17.7357
     ],
     [
-     -10.7113,
-     17.8808
+     -10.6116,
+     17.9282
     ],
     [
-     -10.393,
-     17.9631
+     -10.3929,
+     17.9633
     ],
     [
-     -6.7976,
-     17.7928
+     -6.9964,
+     17.8369
     ],
     [
-     -6.5618,
-     17.6097
+     -6.6739,
+     17.7223
+    ],
+    [
+     -6.4812,
+     17.4507
     ]
    ],
    "active": false,
@@ -2137,7 +2364,7 @@
    "id": "mali-area",
    "kind": "region",
    "region_kind": "extent",
-   "label": "Mali, c. 1324",
+   "label": "Mali (approximate)",
    "area": [
     [
      -8.7152,
@@ -2204,7 +2431,7 @@
    "id": "songhai-area",
    "kind": "region",
    "region_kind": "extent",
-   "label": "Songhai core",
+   "label": "Songhai (approximate)",
    "area": [
     [
      -4.373,
@@ -2269,7 +2496,7 @@
    "id": "camel",
    "title": "Camels and the Garamantes road",
    "time": "3rd century onwards",
-   "narrative": "The earliest evidence for domesticated camels in the region dates from the 3rd century. Berber users could now cross the whole width of the Sahara, though regular routes only formed later. Before them the Garamantes of the Fezzan, ruling from Germa, had long sold slaves and carried goods across the Murzuk road to the salt of Bilma, and Roman Tripoli and Lepcis taxed what arrived. Gold, ivory and slaves went north; salt, cloth and metal goods went south. The unit shown follows the eastern track, a reconstruction.",
+   "narrative": "The earliest evidence for domesticated camels in the region dates from the 3rd century. Used by Berbers, they made contact across the whole width of the Sahara more regular, though regular trade routes only formed later. Before them the Garamantes of the Fezzan, ruling from Germa, controlled the eastern routes and took part in the slave trade; the road past Murzuk to the salt of Bilma bears their name. In the early Roman Empire Lepcis kept a slave market and the empire taxed the slave trade. Gold, ivory and slaves went north; salt, cloth and metal goods went south. The unit shown follows the eastern track, a reconstruction.",
    "positions": {
     "e": {
      "at": [
@@ -2426,7 +2653,7 @@
    "id": "sijilmasa",
    "title": "Islam and Sijilmasa",
    "time": "8th century",
-   "narrative": "Regular trade began with the Islamic conversion of West Africa in the 7th and 8th centuries. Sijilmasa, on the northern edge of the desert in Morocco and dated here to 757, became a main northern terminus. Berber merchants in North African towns met Islam, and by the 8th century Muslims were travelling to the Ghana Empire. A shared faith, shared law and Arabic as a trading language let strangers trust one another and added nodes to the network. The western line to Aoudaghost on the southern fringe is drawn as a reconstruction.",
+   "narrative": "Regular trade began with the Islamic conversion of West Africa in the 7th and 8th centuries. Sijilmasa, founded on the northern edge of the desert in Morocco in the wake of the Berber revolts against the Umayyads, became a main northern terminus. Berber merchants in North African towns met Islam, and by the 8th century Muslims were travelling to the Ghana Empire. A shared faith, shared law and Arabic as a trading language let strangers trust one another and added nodes to the network. The western line to Aoudaghost on the southern fringe is drawn as a reconstruction.",
    "positions": {
     "e": {
      "state": "hidden"
@@ -2679,7 +2906,7 @@
    "id": "ghana",
    "title": "Ghana and its gold",
    "time": "830 onwards",
-   "narrative": "Ghana, or Wagadu, was a Sahelian empire in what is now south-east Mauritania and western Mali. Its dynasty first appears in writing in 830, and the cordoban al-Bakri described it in the 11th century. Its rise went together with the growth of the trade: northern economies were short of gold, while Ghana's neighbours had it in plenty. Many in Ghana turned to Islam, and the empire's trade is thought to have been favoured by it. The caravan now extends to Koumbi Saleh, with Oualata nearby on the Walata road.",
+   "narrative": "Ghana, or Wagadu, was a Sahelian empire in what is now south-east Mauritania and western Mali. Its dynasty first appears in writing in 830, and the Cordoban scholar al-Bakri described it in the 11th century. Its rise went together with the growth of the trade: northern economies were short of gold, while West African states such as Wangara had plenty of gold but needed salt. Many in Ghana turned to Islam, and the empire's trade is thought to have been favoured by it. The caravan now extends to Koumbi Saleh, with Oualata nearby on the Walata road.",
    "positions": {
     "w": {
      "at": [
@@ -2958,56 +3185,56 @@
      "active": true,
      "area": [
       [
-       -4.0927,
-       14.2066
+       -6.4892,
+       17.123
       ],
       [
-       -3.9945,
-       13.9144
+       -7.644,
+       15.3179
       ],
       [
-       -4.1408,
-       13.5351
+       -7.8558,
+       15.228
       ],
       [
-       -4.5172,
-       13.3615
+       -8.0871,
+       15.2281
       ],
       [
-       -4.8249,
-       13.4315
-      ],
-      [
-       -8.2988,
+       -8.2987,
        15.3185
       ],
       [
        -10.8189,
-       17.052
+       17.0518
       ],
       [
-       -10.967,
-       17.3321
+       -10.9754,
+       17.4376
       ],
       [
-       -10.9269,
-       17.6435
+       -10.8721,
+       17.7357
       ],
       [
-       -10.7113,
-       17.8808
+       -10.6116,
+       17.9282
       ],
       [
-       -10.393,
-       17.9631
+       -10.3929,
+       17.9633
       ],
       [
-       -6.7976,
-       17.7928
+       -6.9964,
+       17.8369
       ],
       [
-       -6.5618,
-       17.6097
+       -6.6739,
+       17.7223
+      ],
+      [
+       -6.4812,
+       17.4507
       ]
      ]
     }
@@ -3181,15 +3408,15 @@
     },
     "aoudaghost": {
      "state": "captured",
-     "by": "n"
+     "by": "a"
     }
    }
   },
   {
    "id": "kanem",
    "title": "The eastern road to Lake Chad",
-   "time": "from c. 1100",
-   "narrative": "In the east the Fezzan road ran from Tripoli through Murzuk and the Kawar valley to Bilma, whose rock salt was mined in great quantity, and on to the savanna north of Lake Chad. It was the shortest of the central routes; slaves and ivory went north for salt. The Kanem-Bornu Empire, dated from about 1100, grew on it. A researcher quoted by the article held that most traffic from the Mediterranean in two thousand years passed along this road. The Ghadames road joined Gao to Tripoli further west.",
+   "time": "11th century",
+   "narrative": "In the east the Fezzan road ran from Tripoli through Murzuk and the Kawar valley to Bilma, whose rock salt was mined in great quantity, and on to the savanna north of Lake Chad. It was the shortest of the central routes; slaves and ivory went north for salt. Kanem, round Lake Chad, is believed to have been founded around 700; in the 11th century it became a true empire by expanding to the Kawar oases, and through its control of the northern routes it exported ivory, slaves and animal products. One early 20th-century researcher wrote that most traffic from the Mediterranean coast in the last 2,000 years had passed along the Tripoli-Murzuk-Lake Chad road, though the eastern route was somewhat less efficient and rose to great prominence only in times of turmoil in the west, such as the Almohad conquests. The Ghadames road joined Gao to Tripoli further west.",
    "positions": {
     "e": {
      "at": [
@@ -3775,60 +4002,56 @@
      "active": true,
      "area": [
       [
-       -8.7152,
-       10.7392
+       -8.3744,
+       10.8252
       ],
       [
-       -9.0076,
-       10.6607
+       -8.8318,
+       10.4998
       ],
       [
-       -9.3782,
-       10.8084
+       -9.2591,
+       10.5271
       ],
       [
-       -11.7769,
-       13.0047
+       -9.5032,
+       10.6771
       ],
       [
-       -11.9425,
-       13.2879
+       -11.9989,
+       12.9788
       ],
       [
-       -11.9436,
+       -12.1391,
+       13.3756
+      ],
+      [
+       -11.9389,
+       13.8933
+      ],
+      [
+       -11.5635,
+       14.1016
+      ],
+      [
+       -11.2728,
+       14.1086
+      ],
+      [
+       -7.8633,
        13.507
       ],
       [
-       -11.7805,
-       13.792
+       -7.4872,
+       13.3177
       ],
       [
-       -7.3055,
-       17.7658
+       -7.2801,
+       12.9586
       ],
       [
-       -6.9524,
-       17.8333
-      ],
-      [
-       -2.9028,
-       17.3045
-      ],
-      [
-       0.0537,
-       16.7966
-      ],
-      [
-       0.4241,
-       16.5572
-      ],
-      [
-       0.4946,
-       16.1348
-      ],
-      [
-       0.2222,
-       15.796
+       -7.3094,
+       12.5477
       ]
      ]
     }
@@ -3838,7 +4061,7 @@
    "id": "musa",
    "title": "Mansa Musa's gold in Cairo",
    "time": "1324",
-   "narrative": "Mansa Musa, ninth ruler of Mali, went on the pilgrimage to Mecca in 1324 with an enormous train and a vast supply of gold. His wealth rested on taxing the salt trade and on gold from Bambuk and Bure. In Cairo his open-handed giving is said to have moved the value of gold in Egypt and drew the attention of the Muslim world. By then Mali also held Gao and Timbuktu. Sources name Cairo, not the road, so the line over the desert is a reconstruction.",
+   "narrative": "Mansa Musa, ninth ruler of Mali, went on the pilgrimage to Mecca in 1324 with an enormous train and a vast supply of gold. His wealth rested on taxing the salt trade and on gold from Bambuk and Bure. In Cairo his open-handed giving is said to have moved the value of gold in Egypt and drew the attention of the Muslim world. He is credited with bringing Gao and Timbuktu into the empire, though accounts differ on when and how Gao was taken. The line over the desert, by Oualata, the Touat oases and Ghadames, is a reconstruction.",
    "positions": {
     "musa": {
      "at": [
@@ -3870,7 +4093,7 @@
       ],
       [
        20.0,
-       31.0
+       29.8
       ],
       [
        31.236,
@@ -4200,220 +4423,280 @@
        30.133
       ],
       [
-       9.8999,
-       30.1818
+       9.9046,
+       30.1357
       ],
       [
-       10.3002,
-       30.2294
+       10.3093,
+       30.1371
       ],
       [
-       10.7008,
-       30.2758
+       10.714,
+       30.1373
       ],
       [
-       11.1019,
-       30.321
+       11.1187,
+       30.1362
       ],
       [
-       11.5033,
-       30.3649
+       11.5233,
+       30.1339
       ],
       [
-       11.905,
-       30.4077
+       11.9279,
+       30.1304
       ],
       [
-       12.3071,
-       30.4492
+       12.3325,
+       30.1256
       ],
       [
-       12.7096,
-       30.4894
+       12.7371,
+       30.1195
       ],
       [
-       13.1123,
-       30.5284
+       13.1416,
+       30.1123
       ],
       [
-       13.5154,
-       30.5662
+       13.546,
+       30.1038
       ],
       [
-       13.9188,
-       30.6027
+       13.9504,
+       30.094
       ],
       [
-       14.3225,
-       30.638
+       14.3546,
+       30.0831
       ],
       [
-       14.7265,
-       30.6721
+       14.7588,
+       30.0708
       ],
       [
-       15.1307,
-       30.7049
+       15.1629,
+       30.0574
       ],
       [
-       15.5353,
-       30.7364
+       15.5669,
+       30.0427
       ],
       [
-       15.9401,
-       30.7667
+       15.9707,
+       30.0268
       ],
       [
-       16.3451,
-       30.7957
+       16.3744,
+       30.0096
       ],
       [
-       16.7504,
-       30.8235
+       16.7779,
+       29.9912
       ],
       [
-       17.1559,
-       30.85
+       17.1813,
+       29.9716
       ],
       [
-       17.5616,
-       30.8752
+       17.5846,
+       29.9508
       ],
       [
-       17.9676,
-       30.8992
+       17.9876,
+       29.9287
       ],
       [
-       18.3737,
-       30.9219
+       18.3905,
+       29.9054
       ],
       [
-       18.78,
-       30.9433
+       18.7932,
+       29.8809
       ],
       [
-       19.1865,
-       30.9635
+       19.1957,
+       29.8551
       ],
       [
-       19.5932,
-       30.9824
+       19.598,
+       29.8282
       ],
       [
        20.0,
-       31.0
+       29.8
       ],
       [
-       20.4045,
-       30.9826
+       20.3998,
+       29.8251
       ],
       [
-       20.8089,
-       30.964
+       20.7997,
+       29.849
       ],
       [
-       21.2131,
-       30.9441
+       21.1999,
+       29.8717
       ],
       [
-       21.6171,
-       30.923
+       21.6002,
+       29.8932
       ],
       [
-       22.021,
-       30.9006
+       22.0007,
+       29.9135
       ],
       [
-       22.4247,
-       30.8769
+       22.4013,
+       29.9326
       ],
       [
-       22.8281,
-       30.852
+       22.8021,
+       29.9504
       ],
       [
-       23.2314,
-       30.8259
+       23.2031,
+       29.9671
       ],
       [
-       23.6344,
-       30.7985
+       23.6041,
+       29.9825
       ],
       [
-       24.0371,
-       30.7698
+       24.0053,
+       29.9967
       ],
       [
-       24.4397,
-       30.7399
+       24.4066,
+       30.0097
       ],
       [
-       24.842,
-       30.7088
+       24.808,
+       30.0215
       ],
       [
-       25.244,
-       30.6764
+       25.2095,
+       30.0321
       ],
       [
-       25.6457,
-       30.6428
+       25.6111,
+       30.0414
       ],
       [
-       26.0472,
-       30.608
+       26.0127,
+       30.0495
       ],
       [
-       26.4483,
-       30.5719
+       26.4144,
+       30.0564
       ],
       [
-       26.8492,
-       30.5346
+       26.8162,
+       30.0621
       ],
       [
-       27.2497,
-       30.4961
+       27.218,
+       30.0666
       ],
       [
-       27.65,
-       30.4563
+       27.6198,
+       30.0698
       ],
       [
-       28.0499,
-       30.4154
+       28.0217,
+       30.0718
       ],
       [
-       28.4494,
-       30.3732
+       28.4235,
+       30.0726
       ],
       [
-       28.8486,
-       30.3298
+       28.8254,
+       30.0722
       ],
       [
-       29.2475,
-       30.2851
+       29.2272,
+       30.0706
       ],
       [
-       29.6459,
-       30.2393
+       29.6291,
+       30.0677
       ],
       [
-       30.044,
-       30.1923
+       30.0309,
+       30.0636
       ],
       [
-       30.4418,
-       30.1441
+       30.4326,
+       30.0583
       ],
       [
-       30.8391,
-       30.0946
+       30.8343,
+       30.0518
       ],
       [
        31.236,
        30.044
+      ]
+     ]
+    },
+    "mali-area": {
+     "area": [
+      [
+       -8.7152,
+       10.7392
+      ],
+      [
+       -9.0076,
+       10.6607
+      ],
+      [
+       -9.3782,
+       10.8084
+      ],
+      [
+       -11.7769,
+       13.0047
+      ],
+      [
+       -11.9425,
+       13.2879
+      ],
+      [
+       -11.9436,
+       13.507
+      ],
+      [
+       -11.7805,
+       13.792
+      ],
+      [
+       -7.3055,
+       17.7658
+      ],
+      [
+       -6.9524,
+       17.8333
+      ],
+      [
+       -2.9028,
+       17.3045
+      ],
+      [
+       0.0537,
+       16.7966
+      ],
+      [
+       0.4241,
+       16.5572
+      ],
+      [
+       0.4946,
+       16.1348
+      ],
+      [
+       0.2222,
+       15.796
       ]
      ]
     },
@@ -4428,43 +4711,39 @@
   {
    "id": "battuta",
    "title": "Ibn Battuta and the salt town",
-   "time": "c. 1352",
-   "narrative": "The traveller Ibn Battuta, who joined a caravan himself, recorded that the buildings of Taghaza were made of salt. He reckoned an average caravan at about 1,000 camels, though some were as large as 12,000. Berber guides, well paid, knew the wells and kept off desert raiders. The northbound unit now takes gold from Timbuktu back across Taghaza to Sijilmasa. His crossing is placed here near 1352 as the usual reconstruction; the article gives no date.",
+   "time": "February 1352",
+   "narrative": "The traveller Ibn Battuta left Sijilmasa with a caravan in February 1352 and after 25 days reached the salt mines of Taghaza, where slaves of the Masufa tribe had made the buildings from slabs of salt and the town was awash with Malian gold. From the oasis of Tasarahla a Masufa scout went ahead to Oualata, and water was carried four days' journey out to meet the caravan, which took two months to cross the 1,600 km of desert. He put an average caravan at about 1,000 camels, though some were as large as 12,000, guided by highly paid Berbers who knew the desert and could protect it from other nomads. The line south from Taghaza to Oualata is a reconstruction.",
    "positions": {
     "musa": {
      "state": "hidden"
     },
-    "salt": {
+    "ib": {
      "at": [
-      -4.28,
-      31.28
+      -7.0235,
+      17.298
      ]
     }
    },
    "moves": [
     {
-     "unit": "salt",
+     "unit": "ib",
      "type": "trade",
      "path": [
       [
-       -2.999,
-       16.773
-      ],
-      [
-       -3.6,
-       20.0
-      ],
-      [
-       -4.2,
-       23.0
+       -4.28,
+       31.28
       ],
       [
        -4.3,
        27.5
       ],
       [
-       -4.28,
-       31.28
+       -4.2,
+       23.0
+      ],
+      [
+       -7.0235,
+       17.298
       ]
      ],
      "conjectural": true
@@ -4482,7 +4761,8 @@
     }
    ],
    "date": {
-    "year": 1352
+    "year": 1352,
+    "month": 2
    },
    "camera": {
     "center": [
@@ -4498,15 +4778,203 @@
      "role": "travelled with a caravan",
      "show": false
     }
-   ]
+   ],
+   "features": {
+    "musa-route": {
+     "active": false
+    },
+    "tuat": {
+     "active": false
+    },
+    "battuta-route": {
+     "active": true,
+     "line": [
+      [
+       -4.28,
+       31.28
+      ],
+      [
+       -4.2819,
+       30.9364
+      ],
+      [
+       -4.2837,
+       30.5927
+      ],
+      [
+       -4.2856,
+       30.2491
+      ],
+      [
+       -4.2874,
+       29.9055
+      ],
+      [
+       -4.2893,
+       29.5618
+      ],
+      [
+       -4.2911,
+       29.2182
+      ],
+      [
+       -4.2929,
+       28.8745
+      ],
+      [
+       -4.2947,
+       28.5309
+      ],
+      [
+       -4.2965,
+       28.1873
+      ],
+      [
+       -4.2982,
+       27.8436
+      ],
+      [
+       -4.3,
+       27.5
+      ],
+      [
+       -4.292,
+       27.1538
+      ],
+      [
+       -4.2841,
+       26.8077
+      ],
+      [
+       -4.2762,
+       26.4615
+      ],
+      [
+       -4.2684,
+       26.1154
+      ],
+      [
+       -4.2607,
+       25.7692
+      ],
+      [
+       -4.2529,
+       25.4231
+      ],
+      [
+       -4.2452,
+       25.0769
+      ],
+      [
+       -4.2376,
+       24.7308
+      ],
+      [
+       -4.23,
+       24.3846
+      ],
+      [
+       -4.2224,
+       24.0385
+      ],
+      [
+       -4.2149,
+       23.6923
+      ],
+      [
+       -4.2074,
+       23.3462
+      ],
+      [
+       -4.2,
+       23.0
+      ],
+      [
+       -4.3626,
+       22.6845
+      ],
+      [
+       -4.5244,
+       22.3688
+      ],
+      [
+       -4.6855,
+       22.0529
+      ],
+      [
+       -4.8459,
+       21.7369
+      ],
+      [
+       -5.0056,
+       21.4208
+      ],
+      [
+       -5.1646,
+       21.1044
+      ],
+      [
+       -5.3229,
+       20.788
+      ],
+      [
+       -5.4805,
+       20.4714
+      ],
+      [
+       -5.6376,
+       20.1546
+      ],
+      [
+       -5.7939,
+       19.8377
+      ],
+      [
+       -5.9497,
+       19.5207
+      ],
+      [
+       -6.1048,
+       19.2036
+      ],
+      [
+       -6.2593,
+       18.8863
+      ],
+      [
+       -6.4133,
+       18.5689
+      ],
+      [
+       -6.5667,
+       18.2513
+      ],
+      [
+       -6.7195,
+       17.9337
+      ],
+      [
+       -6.8718,
+       17.6159
+      ],
+      [
+       -7.0235,
+       17.298
+      ]
+     ]
+    }
+   }
   },
   {
    "id": "portuguese",
-   "title": "Ships begin to bypass the desert",
+   "title": "Europeans on the West African coast",
    "time": "from 1445",
-   "narrative": "From 1445 the Portuguese set up trading bases on the West African coast, and by the early 16th century trade with Europeans was of first importance to West Africa. North Africa had declined politically and economically, and the desert crossing stayed long and risky. The sea offered a way for gold and slaves to go out without crossing the Sahara. The caravans carried on, but their share began to shrink. The coastal note is placed loosely.",
+   "narrative": "Portuguese forays along the West African coast opened up avenues for trade between Europe and West Africa. European trading bases were set up on the coast from 1445, and by the early 16th century trade with Europeans was of prime importance to West Africa. North Africa had declined politically and economically, and the desert crossing stayed long and treacherous. The coastal note is placed loosely.",
    "positions": {
     "salt": {
+     "state": "hidden"
+    },
+    "ib": {
      "state": "hidden"
     }
    },
@@ -4530,13 +4998,18 @@
      16.0
     ],
     "zoom": 4.2
+   },
+   "features": {
+    "battuta-route": {
+     "active": false
+    }
    }
   },
   {
    "id": "songhai",
    "title": "Songhai, Gao and Agadez",
    "time": "1464 onwards",
-   "narrative": "The Songhai Empire, dated from 1464, rose around Gao on the middle Niger and took over the commerce of the bend. The Ghadames road ran north from Gao through Ghat and Ghadames to Tripoli, while the Tuareg town of Agadez grew on a more easterly line and later served the road to Bilma. Salt, slaves and gold still flowed, and Timbuktu stayed rich. The caravan unit shown carries goods from Gao to the Mediterranean; the line is a reconstruction.",
+   "narrative": "Sonni Ali, who reigned from 1464, made Gao on the middle Niger the capital of the Songhai Empire; he took Timbuktu in 1468 and later Djenné, cities where urban trade flourished. Under Askia the Great trans-Saharan trade flourished and the salt mines of Taghaza came within the empire. Gold for salt remained the backbone of the trade; ivory, ostrich feathers and slaves went north for salt, horses, camels and cloth. The Ghadames road ran north from Gao through Ghat and Ghadames to Tripoli; the Tuareg town of Agadez had grown on a more easterly route, and the Songhai also made heavy use of the way through Agadez and Bilma to the Fezzan. The caravan unit shown carries goods from Gao to the Mediterranean; the line is a reconstruction.",
    "positions": {
     "g": {
      "at": [
@@ -4931,7 +5404,7 @@
    "id": "tondibi",
    "title": "Tondibi: Morocco crosses the desert",
    "time": "March 1591",
-   "narrative": "The Saadi sultan Ahmad al-Mansur sent an expedition under Judar Pasha from Morocco across the Sahara, and it defeated Askia Ishaq II of Songhai at Tondibi in 1591. Troops then attacked Timbuktu, Gao and other trading centres, destroying property and exiling prominent citizens. This was the major blow to the trade: the cities lost much of their weight and the resulting enmity cut commerce further. The battle site and the line of march are conjectural.",
+   "narrative": "The Saadi sultan Ahmad al-Mansur sent an expedition under Judar Pasha from Morocco across the Sahara. Its forces captured and razed the salt mines of Taghaza, and on 13 March 1591, near Tondibi just north of Gao, it defeated Askia Ishaq II of Songhai. Troops then attacked Timbuktu, Gao and other trading centres, destroying property and exiling prominent citizens. This was the major blow to the trade: the cities lost much of their weight and the resulting enmity cut commerce further. The battle site and the line of march are conjectural.",
    "positions": {
     "saadi": {
      "at": [
@@ -5228,7 +5701,7 @@
    "id": "aftermath",
    "title": "After Tondibi",
    "time": "c. 1600",
-   "narrative": "Trade went on after 1591, much reduced. The slave traffic, estimated at about 5,000 people a year over 1,250 years by one historian, was mostly carried after the 16th century, and the Fezzan road to Chad remained its main line. Slaves served as domestic servants, concubines and soldiers in North Africa. Gold, however, no longer streamed through Timbuktu as before. The eastern unit shown carries captives north to Tripoli; this average is an estimate, not a count.",
+   "narrative": "Trade went on after 1591, much reduced. Historian John Wright estimates an average of about 5,000 enslaved people a year over the 1,250 years of the trade, from the 7th to the 20th century, a total of between 6 and 7 million, most of them carried after the 16th century. They served mainly as domestic servants and concubines in wealthy families, and some in the armies of Egypt and Morocco. Kanem-Bornu took part in the trans-Saharan slave trade until the end of the 19th century; slaves from Bornu are first recorded in the Mediterranean in the 16th century. The eastern unit shown carries captives north to Tripoli; Wright's figure is an average, not a count.",
    "positions": {
     "saadi": {
      "state": "hidden"

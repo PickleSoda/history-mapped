@@ -26,7 +26,7 @@
  },
  "intro": "Samuel Bellamy, born in 1689, went to sea as a boy and served in the Royal Navy. Around 1715 he came to Cape Cod. In 1716 he sailed south for the wrecked Spanish treasure fleet, turned pirate in the Bahamas, and was elected captain by the crew. His known career as captain lasted little over a year, yet he and his crew took at least fifty-three ships, and he became one of the richest pirates of the Golden Age. In spring 1717 he took the slave ship Whydah Gally in the Windward Passage and sailed north. A nor'easter wrecked her off Wellfleet on 26 April 1717. The wreck was found in 1982.",
  "outcome": "Bellamy and nearly all his crew died in the wreck; the 1982 discovery gave the first authenticated pirate shipwreck in North America.",
- "uncertainty": "Every sea leg and the 1715 fleet position are reconstructed; the sources give no routes. The wreck marker is approximate. Bellamy's birthplace (Devon or London), Hallett's story and the Beer speech, perhaps Charles Bellamy's, are doubtful. Dates in 1716-1717 other than the wreck, the trial and the discovery are loose. The Bellamy bones found in 2018 were shown not to be his.",
+ "uncertainty": "Every sea leg, the 1715 fleet position and the meeting place off Maine are reconstructed; only the general course north along the Carolinas to New England, with the parting off Virginia, is described. The wreck position is approximate. Bellamy's birthplace (Devon or London) and Hallett's story are doubtful, as is the Beer speech, which Philip Gosse gives to Charles Bellamy. The vote that removed Hornigold is dated to the summer of 1716 in two accounts and to spring in a third; the Whydah's capture to the early spring of 1717 in one and to February 1717 in another. Other dates in 1716-1717, besides the wreck, the trial and the discovery, are loose. All nine survivors are said to have been tried for piracy, yet John Julian is also said to have been captured but not indicted. The wreck was found in 1982 and announced in July 1984; one account dates the discovery itself to 1984. Bones found near the wreck in February 2018 and thought to be Bellamy's were shown by tests in May 2018 not to be his.",
  "legend": [
   {
    "swatch": "#1d4ed8",
@@ -38,6 +38,11 @@
   {
    "title": "Samuel Bellamy - Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Samuel_Bellamy",
+   "kind": "web"
+  },
+  {
+   "title": "Paulsgrave Williams - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Paulsgrave_Williams",
    "kind": "web"
   }
  ],
@@ -115,16 +120,16 @@
    }
   },
   {
-   "id": "newport",
+   "id": "blockisland",
    "kind": "port",
-   "label": "Newport",
+   "label": "Block Island",
    "at": [
-    -71.314,
-    41.49
+    -71.575,
+    41.175
    ],
    "active": false,
    "entity": {
-    "name": "Newport"
+    "name": "Block Island"
    }
   },
   {
@@ -204,16 +209,32 @@
      41.93
     ],
     [
-     -69.6348,
-     41.1994
+     -70.12,
+     42.0
     ],
     [
-     -69.2483,
-     40.4675
+     -70.3,
+     42.09
     ],
     [
-     -68.8702,
-     39.7344
+     -70.2,
+     42.17
+    ],
+    [
+     -69.9,
+     42.1
+    ],
+    [
+     -69.5376,
+     41.3266
+    ],
+    [
+     -69.1838,
+     40.5521
+    ],
+    [
+     -68.838,
+     39.7766
     ],
     [
      -68.5,
@@ -301,7 +322,7 @@
    "id": "capecod",
    "title": "Cape Cod, about 1715",
    "time": "About 1715",
-   "narrative": "Bellamy's birth is uncertain: Hittisleigh in Devon by one account, London by his own claim to a captured sailor. He went to sea young and served in the Royal Navy. About 1715 he reached Cape Cod, perhaps to find relatives. Local lore ties him to Goody Hallett, the later Witch of Wellfleet, though the sources agree little about her.",
+   "narrative": "Bellamy's birthplace is uncertain: Hittisleigh in Devon by one account, London by his own claim, as a sailor he captured testified in 1716. He went to sea young and served in the Royal Navy. About 1715 he reached Cape Cod, perhaps to find relatives. Local lore ties him to Goody Hallett, the \"Witch of Wellfleet\", though her age and marital status remain much debated.",
    "positions": {
     "bellamy": {
      "at": [
@@ -347,7 +368,7 @@
    "id": "treasure",
    "title": "Hunting the Spanish treasure",
    "time": "Early 1716",
-   "narrative": "Early in 1716 Bellamy left the Cape with a few men to look for the 1715 Spanish treasure fleet, wrecked the summer before in a hurricane off Florida's east coast. A wealthy jeweler, Palgrave Williams of Rhode Island, joined and paid for the venture. Hallett, left behind, was found to be pregnant, and legend gives the story a grim end.",
+   "narrative": "Early in 1716 Bellamy left the Cape with a group of men to look for the 1715 Spanish treasure fleet, wrecked the summer before in a hurricane off Florida's east coast. A wealthy jeweler, Palgrave Williams, son of Rhode Island's attorney general, joined and paid for the venture. In local lore Hallett, left behind, was found to be pregnant, and the tale has a grim end.",
    "positions": {
     "bellamy": {
      "at": [
@@ -364,6 +385,22 @@
       [
        -70.03,
        41.93
+      ],
+      [
+       -70.12,
+       42.0
+      ],
+      [
+       -70.3,
+       42.09
+      ],
+      [
+       -70.2,
+       42.17
+      ],
+      [
+       -69.9,
+       42.1
       ],
       [
        -68.5,
@@ -416,36 +453,56 @@
        41.93
       ],
       [
-       -69.8532,
-       41.6055
+       -70.12,
+       42.0
       ],
       [
-       -69.6783,
-       41.2807
+       -70.3,
+       42.09
       ],
       [
-       -69.505,
-       40.9556
+       -70.2,
+       42.17
       ],
       [
-       -69.3335,
-       40.6303
+       -69.9,
+       42.1
       ],
       [
-       -69.1636,
-       40.3047
+       -69.754,
+       41.7908
       ],
       [
-       -68.9953,
-       39.9789
+       -69.6094,
+       41.4814
       ],
       [
-       -68.8287,
-       39.6528
+       -69.4662,
+       41.1718
       ],
       [
-       -68.6636,
-       39.3265
+       -69.3243,
+       40.862
+      ],
+      [
+       -69.1838,
+       40.5521
+      ],
+      [
+       -69.0445,
+       40.242
+      ],
+      [
+       -68.9066,
+       39.9317
+      ],
+      [
+       -68.7698,
+       39.6213
+      ],
+      [
+       -68.6343,
+       39.3107
       ],
       [
        -68.5,
@@ -691,9 +748,9 @@
      "role": "first mate"
     },
     {
-     "name": "The Bahamas",
-     "wikidata": "Q778",
-     "role": "pirate haven"
+     "name": "Republic of Pirates",
+     "wikidata": "Q18085321",
+     "role": "pirate haven at Nassau"
     }
    ],
    "features": {
@@ -704,36 +761,56 @@
        41.93
       ],
       [
-       -69.8532,
-       41.6055
+       -70.12,
+       42.0
       ],
       [
-       -69.6783,
-       41.2807
+       -70.3,
+       42.09
       ],
       [
-       -69.505,
-       40.9556
+       -70.2,
+       42.17
       ],
       [
-       -69.3335,
-       40.6303
+       -69.9,
+       42.1
       ],
       [
-       -69.1636,
-       40.3047
+       -69.754,
+       41.7908
       ],
       [
-       -68.9953,
-       39.9789
+       -69.6094,
+       41.4814
       ],
       [
-       -68.8287,
-       39.6528
+       -69.4662,
+       41.1718
       ],
       [
-       -68.6636,
-       39.3265
+       -69.3243,
+       40.862
+      ],
+      [
+       -69.1838,
+       40.5521
+      ],
+      [
+       -69.0445,
+       40.242
+      ],
+      [
+       -68.9066,
+       39.9317
+      ],
+      [
+       -68.7698,
+       39.6213
+      ],
+      [
+       -68.6343,
+       39.3107
       ],
       [
        -68.5,
@@ -966,7 +1043,7 @@
    "id": "elected",
    "title": "Bellamy elected captain",
    "time": "Summer 1716",
-   "narrative": "By crew vote in the summer of 1716 Hornigold was deposed, and he left with loyalists including Teach. The remaining crew of about ninety elected Bellamy. A second prize, the Sultana, became his galley, and Williams took command of the Marianne. Olivier Levasseur sailed with them briefly, then left early in 1717 to raid South America.",
+   "narrative": "By crew vote in the summer of 1716 Hornigold was deposed, and he left with loyalists including Teach. The remaining 90-man crew elected Bellamy. In December 1716, near the Virgin Islands, they took the Sultana; she became Bellamy's galley, and Williams took command of the Marianne. Olivier Levasseur sailed with them briefly, then left early in 1717 to raid South America.",
    "positions": {
     "williams": {
      "at": [
@@ -1007,6 +1084,12 @@
       -73.81,
       19.95
      ]
+    },
+    "williams": {
+     "at": [
+      -73.6,
+      20.15
+     ]
     }
    },
    "moves": [
@@ -1032,6 +1115,29 @@
       ]
      ],
      "conjectural": true
+    },
+    {
+     "unit": "williams",
+     "type": "sail",
+     "path": [
+      [
+       -77.338,
+       25.078
+      ],
+      [
+       -76.0,
+       23.0
+      ],
+      [
+       -74.5,
+       21.0
+      ],
+      [
+       -73.6,
+       20.15
+      ]
+     ],
+     "conjectural": true
     }
    ],
    "date": {
@@ -1051,11 +1157,6 @@
    },
    "entities": [
     {
-     "name": "Lawrence Prince",
-     "wikidata": "Q6504498",
-     "role": "captured captain"
-    },
-    {
      "name": "Atlantic slave trade",
      "wikidata": "Q10701282",
      "role": "trade the ship served"
@@ -1069,36 +1170,56 @@
        41.93
       ],
       [
-       -69.8532,
-       41.6055
+       -70.12,
+       42.0
       ],
       [
-       -69.6783,
-       41.2807
+       -70.3,
+       42.09
       ],
       [
-       -69.505,
-       40.9556
+       -70.2,
+       42.17
       ],
       [
-       -69.3335,
-       40.6303
+       -69.9,
+       42.1
       ],
       [
-       -69.1636,
-       40.3047
+       -69.754,
+       41.7908
       ],
       [
-       -68.9953,
-       39.9789
+       -69.6094,
+       41.4814
       ],
       [
-       -68.8287,
-       39.6528
+       -69.4662,
+       41.1718
       ],
       [
-       -68.6636,
-       39.3265
+       -69.3243,
+       40.862
+      ],
+      [
+       -69.1838,
+       40.5521
+      ],
+      [
+       -69.0445,
+       40.242
+      ],
+      [
+       -68.9066,
+       39.9317
+      ],
+      [
+       -68.7698,
+       39.6213
+      ],
+      [
+       -68.6343,
+       39.3107
       ],
       [
        -68.5,
@@ -1398,6 +1519,9 @@
      "active": true,
      "state": "captured",
      "by": "p"
+    },
+    "mariannesite": {
+     "active": false
     }
    }
   },
@@ -1405,12 +1529,18 @@
    "id": "north",
    "title": "North along the coast",
    "time": "March-April 1717",
-   "narrative": "With his new flagship Bellamy turned north along the Carolina coast toward New England, taking prizes on the way. The account in Johnson's General History, with its famous speech to Captain Beer, may belong to a different pirate, Charles Bellamy, so the speech is doubtful for Samuel. The two men worked the same waters at the same time, and later writers often merged their deeds.",
+   "narrative": "With his new flagship Bellamy turned north along the Carolina coast toward New England, Williams in the Marianne with him, and they took ships on the way; fog and storms parted them off Virginia, but they soon met again. Johnson's General History tells of the Whydah taking Captain Beer's sloop and gives \"Captain Bellamy\" a famous speech, without naming Samuel; Philip Gosse and other writers give the speech to Charles Bellamy, a separate pirate. The two worked the same waters at the same time, and their deeds are often conflated.",
    "positions": {
     "bellamy": {
      "at": [
       -73.0,
       38.5
+     ]
+    },
+    "williams": {
+     "at": [
+      -72.8,
+      38.2
      ]
     }
    },
@@ -1434,6 +1564,29 @@
       [
        -73.0,
        38.5
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "williams",
+     "type": "sail",
+     "path": [
+      [
+       -73.6,
+       20.15
+      ],
+      [
+       -75.5,
+       26.0
+      ],
+      [
+       -76.0,
+       33.0
+      ],
+      [
+       -72.8,
+       38.2
       ]
      ],
      "conjectural": true
@@ -1462,36 +1615,56 @@
        41.93
       ],
       [
-       -69.8532,
-       41.6055
+       -70.12,
+       42.0
       ],
       [
-       -69.6783,
-       41.2807
+       -70.3,
+       42.09
       ],
       [
-       -69.505,
-       40.9556
+       -70.2,
+       42.17
       ],
       [
-       -69.3335,
-       40.6303
+       -69.9,
+       42.1
       ],
       [
-       -69.1636,
-       40.3047
+       -69.754,
+       41.7908
       ],
       [
-       -68.9953,
-       39.9789
+       -69.6094,
+       41.4814
       ],
       [
-       -68.8287,
-       39.6528
+       -69.4662,
+       41.1718
       ],
       [
-       -68.6636,
-       39.3265
+       -69.3243,
+       40.862
+      ],
+      [
+       -69.1838,
+       40.5521
+      ],
+      [
+       -69.0445,
+       40.242
+      ],
+      [
+       -68.9066,
+       39.9317
+      ],
+      [
+       -68.7698,
+       39.6213
+      ],
+      [
+       -68.6343,
+       39.3107
       ],
       [
        -68.5,
@@ -2013,7 +2186,7 @@
    "id": "split",
    "title": "Williams goes to Rhode Island",
    "time": "April 1717",
-   "narrative": "Near Cape Cod Williams asked to visit his family in Rhode Island, and the two agreed to meet again off Maine. Bellamy took several small vessels in the area, among them the Anne Galley, under his quartermaster Richard Noland. Whether Bellamy meant to see Hallett again is untold. The plan to meet off Maine shows the two ships still sailed as a pair, with Bellamy's now much the stronger.",
+   "narrative": "Near Cape Cod Williams asked to visit his family in Rhode Island, and the two agreed to meet again off Maine; in mid-April Williams put in at Block Island. Bellamy took several small vessels in the area, among them the Anne Galley, which he gave to his quartermaster Richard Noland to command. If Bellamy meant to see Hallett again, he never did.",
    "positions": {
     "bellamy": {
      "at": [
@@ -2023,8 +2196,14 @@
     },
     "williams": {
      "at": [
-      -71.314,
-      41.49
+      -71.53,
+      41.17
+     ]
+    },
+    "noland": {
+     "at": [
+      -69.8,
+      40.7
      ]
     }
    },
@@ -2053,20 +2232,16 @@
      "type": "sail",
      "path": [
       [
-       -77.338,
-       25.078
+       -72.8,
+       38.2
       ],
       [
-       -77.0,
-       31.0
+       -70.3,
+       40.6
       ],
       [
-       -73.0,
-       38.0
-      ],
-      [
-       -71.314,
-       41.49
+       -71.53,
+       41.17
       ]
      ],
      "conjectural": true
@@ -2089,9 +2264,9 @@
    },
    "entities": [
     {
-     "name": "Rhode Island",
-     "wikidata": "Q1387",
-     "role": "Williams's home"
+     "name": "Colony of Rhode Island and Providence Plantations",
+     "wikidata": "Q2335224",
+     "role": "Williams's family home"
     }
    ],
    "features": {
@@ -2102,36 +2277,56 @@
        41.93
       ],
       [
-       -69.8532,
-       41.6055
+       -70.12,
+       42.0
       ],
       [
-       -69.6783,
-       41.2807
+       -70.3,
+       42.09
       ],
       [
-       -69.505,
-       40.9556
+       -70.2,
+       42.17
       ],
       [
-       -69.3335,
-       40.6303
+       -69.9,
+       42.1
       ],
       [
-       -69.1636,
-       40.3047
+       -69.754,
+       41.7908
       ],
       [
-       -68.9953,
-       39.9789
+       -69.6094,
+       41.4814
       ],
       [
-       -68.8287,
-       39.6528
+       -69.4662,
+       41.1718
       ],
       [
-       -68.6636,
-       39.3265
+       -69.3243,
+       40.862
+      ],
+      [
+       -69.1838,
+       40.5521
+      ],
+      [
+       -69.0445,
+       40.242
+      ],
+      [
+       -68.9066,
+       39.9317
+      ],
+      [
+       -68.7698,
+       39.6213
+      ],
+      [
+       -68.6343,
+       39.3107
       ],
       [
        -68.5,
@@ -2683,7 +2878,7 @@
       ]
      ]
     },
-    "newport": {
+    "blockisland": {
      "active": true
     }
    }
@@ -2692,16 +2887,13 @@
    "id": "wreck",
    "title": "The wreck, 26 April 1717",
    "time": "26 April 1717",
-   "narrative": "At midnight on 26 April a nor'easter drove the Whydah onto a sand bar some 500 feet off what is now Wellfleet. Her masts snapped and she capsized in about 30 feet of water. Of 146 aboard only two lived. The Marianne, with seven survivors, was wrecked separately that night several miles south.",
+   "narrative": "At midnight on 26 April a nor'easter drove the Whydah onto a sand bar some 500 feet off what is now Wellfleet. Her masts snapped and she capsized in about 30 feet of water. Of 146 aboard only two lived. A second ship, the Mary Anne, was also wrecked that night several miles south, leaving seven more survivors.",
    "positions": {
     "bellamy": {
      "at": [
       -69.96,
       41.89
      ]
-    },
-    "williams": {
-     "state": "hidden"
     }
    },
    "moves": [
@@ -2712,6 +2904,10 @@
       [
        -70.0,
        40.5
+      ],
+      [
+       -69.85,
+       41.85
       ],
       [
        -69.96,
@@ -2744,36 +2940,56 @@
        41.93
       ],
       [
-       -69.8532,
-       41.6055
+       -70.12,
+       42.0
       ],
       [
-       -69.6783,
-       41.2807
+       -70.3,
+       42.09
       ],
       [
-       -69.505,
-       40.9556
+       -70.2,
+       42.17
       ],
       [
-       -69.3335,
-       40.6303
+       -69.9,
+       42.1
       ],
       [
-       -69.1636,
-       40.3047
+       -69.754,
+       41.7908
       ],
       [
-       -68.9953,
-       39.9789
+       -69.6094,
+       41.4814
       ],
       [
-       -68.8287,
-       39.6528
+       -69.4662,
+       41.1718
       ],
       [
-       -68.6636,
-       39.3265
+       -69.3243,
+       40.862
+      ],
+      [
+       -69.1838,
+       40.5521
+      ],
+      [
+       -69.0445,
+       40.242
+      ],
+      [
+       -68.9066,
+       39.9317
+      ],
+      [
+       -68.7698,
+       39.6213
+      ],
+      [
+       -68.6343,
+       39.3107
       ],
       [
        -68.5,
@@ -3324,16 +3540,20 @@
        40.5
       ],
       [
-       -69.9902,
-       40.8475
+       -69.9631,
+       40.8375
       ],
       [
-       -69.9802,
-       41.195
+       -69.9258,
+       41.175
       ],
       [
-       -69.9702,
-       41.5425
+       -69.8881,
+       41.5125
+      ],
+      [
+       -69.85,
+       41.85
       ],
       [
        -69.96,
@@ -3351,8 +3571,17 @@
    "id": "aftermath",
    "title": "Williams and Noland",
    "time": "Summer 1717",
-   "narrative": "When Bellamy never came to the meeting, Williams guessed what had happened and took the Marianne south to Nassau. Noland searched off Maine, then sailed the Anne Galley south, raiding on the way, and accepted a pardon in the Bahamas.",
+   "narrative": "Williams waited off Maine; when Bellamy never came to the meeting, he realized what had happened and took the Marianne south to Nassau. Noland searched off Maine, then sailed the Anne Galley south, raiding on the way, and accepted a pardon in the Bahamas.",
    "positions": {
+    "bellamy": {
+     "state": "hidden"
+    },
+    "williams": {
+     "at": [
+      -77.338,
+      25.078
+     ]
+    },
     "noland": {
      "at": [
       -77.338,
@@ -3362,24 +3591,99 @@
    },
    "moves": [
     {
-     "unit": "noland",
+     "unit": "williams",
      "type": "sail",
      "path": [
       [
-       -69.96,
-       41.89
+       -71.53,
+       41.17
       ],
       [
-       -70.0,
-       40.5
+       -71.0,
+       41.05
+      ],
+      [
+       -69.8,
+       41.15
+      ],
+      [
+       -69.6,
+       42.3
+      ],
+      [
+       -69.0,
+       43.5
+      ],
+      [
+       -69.7,
+       41.0
       ],
       [
        -73.0,
        35.0
       ],
       [
-       -77.0,
-       29.0
+       -76.0,
+       30.0
+      ],
+      [
+       -76.6,
+       26.5
+      ],
+      [
+       -76.9,
+       25.7
+      ],
+      [
+       -77.36,
+       25.12
+      ],
+      [
+       -77.338,
+       25.078
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "noland",
+     "type": "sail",
+     "path": [
+      [
+       -69.8,
+       40.7
+      ],
+      [
+       -69.6,
+       42.3
+      ],
+      [
+       -69.0,
+       43.5
+      ],
+      [
+       -69.7,
+       41.0
+      ],
+      [
+       -73.0,
+       35.0
+      ],
+      [
+       -76.0,
+       30.0
+      ],
+      [
+       -76.6,
+       26.5
+      ],
+      [
+       -76.9,
+       25.7
+      ],
+      [
+       -77.36,
+       25.12
       ],
       [
        -77.338,
@@ -3414,7 +3718,7 @@
     "noland": {
      "state": "hidden"
     },
-    "bellamy": {
+    "williams": {
      "state": "hidden"
     }
    },

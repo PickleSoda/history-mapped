@@ -26,9 +26,9 @@
   ],
   "zoom": 1.6
  },
- "intro": "In April 1815 Mount Tambora, on Sumbawa in the Dutch East Indies, produced the largest eruption in recorded history. Its ash and sulfur aerosols reached the stratosphere, and in 1816 the Northern Hemisphere had cool, wet and frosty weather. Summer temperatures in Europe were the coldest recorded between 1766 and 2000, and the global average fell by roughly half a degree. The story follows the cold and its effects: frost in New England, flood and famine in Britain, Ireland and China, cholera from Bengal, typhus in Europe, emigration to the American west, the Giétro flood in Switzerland, and a few cultural by-products such as Frankenstein.",
- "outcome": "Harvests recovered after 1817, but the crisis left famine, epidemics, mass migration and a legacy in art, literature and invention.",
- "uncertainty": "The veil, every affected region, the cholera path and the New England migration line are reconstructions drawn as hulls and schematic lines around named places; the sources give no boundaries. Villa Diodati (Cologny), Palmyra, Norwich, Wuhan, Indiana and the Giétro lake are approximate positions. The article says the anomaly was predominantly volcanic, possibly worsened by Mayon in 1814; other climate factors are not weighed here. Japan's mild outcome and Austria's escape from famine are reported in general terms only.",
+ "intro": "In April 1815 Mount Tambora, on Sumbawa in the Dutch East Indies, produced the largest eruption in recorded history. Its ash and sulfur aerosols reached the stratosphere, and in 1816 the Northern Hemisphere had cool, wet and frosty weather. Summer temperatures in Europe were the coldest recorded between 1766 and 2000, and average global temperatures fell by 0.4 to 0.7 °C. The story follows the cold and its effects: frost in New England, rain and famine in Britain and Ireland, flood and famine in China, cholera from Bengal, typhus in Europe, emigration to the American west, the Giétro flood in Switzerland, and a few cultural by-products such as Frankenstein.",
+ "outcome": "Summers stayed colder than normal in 1817 and 1818, though less so each year, and 1818 brought drought to most of Europe and Asia; the crisis left famine, epidemics, mass migration and a legacy in art, literature and invention.",
+ "uncertainty": "The aerosol veil, every affected region, the cholera path and the New England migration line are reconstructions around named places; no boundaries are recorded. Villa Diodati (Cologny), Palmyra, Norwich, Wuhan and Indiana are approximate positions, and the Giétro ice dam lay somewhere below the glacier's tongue. The anomaly is held to be predominantly a volcanic winter caused by Tambora, possibly made worse by the 1814 eruption of Mayon and by other eruptions from 1808 onwards; it also came near the end of the Little Ice Age and during the Dalton Minimum of low solar activity, though whether solar changes affect the climate is not known. Tambora is called the most powerful eruption in recorded history, and also the largest in at least 1,300 years, since the eruption hypothesised behind the volcanic winter of 536. Its ejecta are put at 37 to 45 cubic kilometres of dense-rock equivalent, while another estimate gives around 100 cubic kilometres of rock. The persistent dry fog over the eastern United States is dated to the spring and summer of 1816 in one account and of 1815 in another. The new cholera strain is dated to 1816 in Bengal in one account, while another dates the first cholera pandemic from 1817, starting near Calcutta and lasting to 1824, with travellers carrying the disease to Russia in 1817. The Giétro flood killed forty people by one count and 44 by another. Japan's mild outcome and Austria's escape from famine are reported in general terms only.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -50,6 +50,16 @@
   {
    "title": "1815 eruption of Mount Tambora - Wikipedia",
    "url": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora",
+   "kind": "web"
+  },
+  {
+   "title": "Giétro Glacier - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gi%C3%A9tro_Glacier",
+   "kind": "web"
+  },
+  {
+   "title": "Cholera - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cholera",
    "kind": "web"
   }
  ],
@@ -357,7 +367,8 @@
     46.22
    ],
    "entity": {
-    "name": "Villa Diodati"
+    "name": "Villa Diodati",
+    "wikidata": "Q670519"
    },
    "active": false
   },
@@ -481,13 +492,14 @@
   {
    "id": "gietro",
    "kind": "site",
-   "label": "Giétro Glacier lake (approximate)",
+   "label": "Giétro Glacier (ice-dammed lake below it, approximate)",
    "at": [
-    7.25,
-    46.0
+    7.38833,
+    45.995
    ],
    "entity": {
-    "name": "Giétro Glacier"
+    "name": "Giétro Glacier",
+    "wikidata": "Q870017"
    },
    "active": false
   },
@@ -727,384 +739,368 @@
      32.0
     ],
     [
-     69.6803,
-     32.2312
+     69.7429,
+     32.2821
     ],
     [
-     69.3589,
-     32.4615
+     69.4842,
+     32.5636
     ],
     [
-     69.0359,
-     32.6911
+     69.2239,
+     32.8446
     ],
     [
-     68.7113,
-     32.9198
+     68.962,
+     33.125
     ],
     [
-     68.385,
-     33.1477
+     68.6983,
+     33.4049
     ],
     [
-     68.0569,
-     33.3747
+     68.433,
+     33.6843
     ],
     [
-     67.7272,
-     33.6008
+     68.1659,
+     33.9631
     ],
     [
-     67.3957,
-     33.8261
+     67.8971,
+     34.2412
     ],
     [
-     67.0625,
-     34.0505
+     67.6265,
+     34.5188
     ],
     [
-     66.7275,
-     34.2739
+     67.3541,
+     34.7958
     ],
     [
-     66.3907,
-     34.4965
+     67.0798,
+     35.0722
     ],
     [
-     66.0522,
-     34.7181
+     66.8037,
+     35.348
     ],
     [
-     65.7118,
-     34.9388
+     66.5257,
+     35.6231
     ],
     [
-     65.3696,
-     35.1585
+     66.2458,
+     35.8976
     ],
     [
-     65.0255,
-     35.3773
+     65.9639,
+     36.1715
     ],
     [
-     64.6796,
-     35.5951
+     65.6801,
+     36.4446
     ],
     [
-     64.3318,
-     35.8119
+     65.3943,
+     36.7171
     ],
     [
-     63.982,
-     36.0277
+     65.1064,
+     36.9889
     ],
     [
-     63.6304,
-     36.2424
+     64.8164,
+     37.26
     ],
     [
-     63.2768,
-     36.4562
+     64.5244,
+     37.5304
     ],
     [
-     62.9213,
-     36.6688
+     64.2303,
+     37.8001
     ],
     [
-     62.5638,
-     36.8804
+     63.934,
+     38.069
     ],
     [
-     62.2044,
-     37.091
+     63.6355,
+     38.3372
     ],
     [
-     61.8429,
-     37.3004
+     63.3348,
+     38.6046
     ],
     [
-     61.4795,
-     37.5088
+     63.0318,
+     38.8713
     ],
     [
-     61.114,
-     37.716
+     62.7266,
+     39.1372
     ],
     [
-     60.7464,
-     37.9221
+     62.4191,
+     39.4022
     ],
     [
-     60.3768,
-     38.127
+     62.1092,
+     39.6665
     ],
     [
-     60.0051,
-     38.3308
+     61.7969,
+     39.9299
     ],
     [
-     59.6313,
-     38.5334
+     61.4823,
+     40.1924
     ],
     [
-     59.2555,
-     38.7348
+     61.1652,
+     40.4541
     ],
     [
-     58.8775,
-     38.935
+     60.8456,
+     40.715
     ],
     [
-     58.4973,
-     39.1339
+     60.5235,
+     40.9749
     ],
     [
-     58.1151,
-     39.3317
+     60.1989,
+     41.234
     ],
     [
-     57.7306,
-     39.5281
+     59.8717,
+     41.4921
     ],
     [
-     57.344,
-     39.7233
+     59.5418,
+     41.7493
     ],
     [
-     56.9552,
-     39.9172
+     59.2094,
+     42.0055
     ],
     [
-     56.5642,
-     40.1098
+     58.8742,
+     42.2608
     ],
     [
-     56.171,
-     40.3011
+     58.5363,
+     42.5151
     ],
     [
-     55.7756,
-     40.491
+     58.1957,
+     42.7684
     ],
     [
-     55.3779,
-     40.6796
+     57.8523,
+     43.0206
     ],
     [
-     54.978,
-     40.8668
+     57.506,
+     43.2719
     ],
     [
-     54.5758,
-     41.0526
+     57.1569,
+     43.5221
     ],
     [
-     54.1713,
-     41.237
+     56.8049,
+     43.7712
     ],
     [
-     53.7646,
-     41.42
+     56.4499,
+     44.0192
     ],
     [
-     53.3556,
-     41.6016
+     56.092,
+     44.2661
     ],
     [
-     52.9443,
-     41.7817
+     55.7311,
+     44.5119
     ],
     [
-     52.5306,
-     41.9603
+     55.3671,
+     44.7565
     ],
     [
-     52.1147,
-     42.1374
+     55.0,
+     45.0
     ],
     [
-     51.6964,
-     42.313
+     54.6778,
+     45.2756
     ],
     [
-     51.2758,
-     42.4871
+     54.3524,
+     45.5503
     ],
     [
-     50.8529,
-     42.6596
+     54.0239,
+     45.8241
     ],
     [
-     50.4276,
-     42.8306
+     53.6921,
+     46.0969
     ],
     [
-     50.0,
-     43.0
+     53.357,
+     46.3688
     ],
     [
-     49.7711,
-     43.3167
+     53.0186,
+     46.6396
     ],
     [
-     49.5398,
-     43.6329
+     52.6767,
+     46.9095
     ],
     [
-     49.306,
-     43.9486
+     52.3315,
+     47.1783
     ],
     [
-     49.0698,
-     44.2639
+     51.9827,
+     47.4461
     ],
     [
-     48.831,
-     44.5787
+     51.6303,
+     47.7128
     ],
     [
-     48.5896,
-     44.8929
+     51.2744,
+     47.9784
     ],
     [
-     48.3456,
-     45.2067
+     50.9147,
+     48.2429
     ],
     [
-     48.0989,
-     45.5199
+     50.5513,
+     48.5063
     ],
     [
-     47.8494,
-     45.8326
+     50.1842,
+     48.7685
     ],
     [
-     47.597,
-     46.1447
+     49.8132,
+     49.0296
     ],
     [
-     47.3419,
-     46.4563
+     49.4383,
+     49.2894
     ],
     [
-     47.0837,
-     46.7673
+     49.0594,
+     49.548
     ],
     [
-     46.8226,
-     47.0777
+     48.6765,
+     49.8054
     ],
     [
-     46.5584,
-     47.3875
+     48.2895,
+     50.0615
     ],
     [
-     46.2911,
-     47.6967
+     47.8984,
+     50.3163
     ],
     [
-     46.0206,
-     48.0053
+     47.503,
+     50.5698
     ],
     [
-     45.7469,
-     48.3132
+     47.1034,
+     50.8219
     ],
     [
-     45.4698,
-     48.6205
+     46.6995,
+     51.0726
     ],
     [
-     45.1894,
-     48.9271
+     46.2912,
+     51.3219
     ],
     [
-     44.9055,
-     49.233
+     45.8785,
+     51.5698
     ],
     [
-     44.618,
-     49.5382
+     45.4612,
+     51.8162
     ],
     [
-     44.327,
-     49.8427
+     45.0393,
+     52.0612
     ],
     [
-     44.0323,
-     50.1465
+     44.6129,
+     52.3046
     ],
     [
-     43.7338,
-     50.4495
+     44.1817,
+     52.5464
     ],
     [
-     43.4314,
-     50.7517
+     43.7457,
+     52.7867
     ],
     [
-     43.1251,
-     51.0531
+     43.305,
+     53.0254
     ],
     [
-     42.8149,
-     51.3537
+     42.8593,
+     53.2624
     ],
     [
-     42.5005,
-     51.6535
+     42.4087,
+     53.4977
     ],
     [
-     42.182,
-     51.9525
+     41.9531,
+     53.7313
     ],
     [
-     41.8591,
-     52.2505
+     41.4924,
+     53.9632
     ],
     [
-     41.532,
-     52.5477
+     41.0265,
+     54.1933
     ],
     [
-     41.2003,
-     52.844
+     40.5555,
+     54.4216
     ],
     [
-     40.8641,
-     53.1393
+     40.0792,
+     54.648
     ],
     [
-     40.5233,
-     53.4337
+     39.5976,
+     54.8725
     ],
     [
-     40.1777,
-     53.727
+     39.1107,
+     55.0951
     ],
     [
-     39.8273,
-     54.0194
+     38.6183,
+     55.3158
     ],
     [
-     39.4719,
-     54.3107
-    ],
-    [
-     39.1115,
-     54.601
-    ],
-    [
-     38.7459,
-     54.8902
-    ],
-    [
-     38.375,
-     55.1783
-    ],
-    [
-     37.9988,
-     55.4652
+     38.1204,
+     55.5344
     ],
     [
      37.617,
@@ -1270,7 +1266,7 @@
    "id": "eruption",
    "title": "Tambora erupts",
    "time": "April 1815",
-   "narrative": "On Sumbawa in the Dutch East Indies, Mount Tambora reached its violent climax on 10 April 1815. It was a VEI-7 eruption, the most powerful in recorded history and the most recent confirmed one of that size, throwing 37 to 45 cubic kilometres of rock-equivalent into the air. The Philippine volcano Mayon had erupted the year before, and the sources suggest it may have added to the effect. Steaming and small blasts went on for months afterwards. Ash and sulfur gases rose into the stratosphere, where they would circle the globe.",
+   "narrative": "On Sumbawa in the Dutch East Indies, Mount Tambora reached its violent climax on 10 April 1815. It was a VEI-7 eruption, the most powerful in recorded history and the most recent confirmed one of that size, throwing 37 to 45 cubic kilometres of rock-equivalent into the air. The Philippine volcano Mayon had erupted the year before and may have added to the effect on the climate. Steaming and small phreatic eruptions went on for six months to three years afterwards. Ash and sulfur gases rose into the stratosphere, where they would circle the globe.",
    "date": {
     "year": 1815,
     "month": 4
@@ -1361,7 +1357,7 @@
    "id": "veil",
    "title": "A veil round the world",
    "time": "1815 to spring 1816",
-   "narrative": "Over the following year the sulfate aerosols spread through the stratosphere and dimmed the sun. Sunsets turned red, and in later years painters such as Turner and Friedrich were thought to show the change, though the sources hedge on the details. In Hungary snow fell brown with ash, and in northern Italy red snow fell through the year. The extent drawn here is a rough reconstruction of a veil that reached every continent, not a measured boundary.",
+   "narrative": "Over the following year the sulfate aerosols spread through the stratosphere and dimmed the sun. Brilliant orange and red sunsets were seen in London in the summer and autumn of 1815, and a haze hung in the sky for several years. Paintings of the following years, from Turner's sunsets to Caspar David Friedrich's darker Two Men by the Sea (1817), seem to record the change. In Hungary snow fell brown with ash, and in northern Italy red snow fell through the year.",
    "date": {
     "year": 1815,
     "month": 6,
@@ -1377,75 +1373,61 @@
     ],
     "zoom": 1.6
    },
-   "entities": [
-    {
-     "name": "Napoleonic Wars",
-     "wikidata": "Q78994",
-     "role": "the war that had just ended"
-    }
-   ],
+   "entities": [],
    "features": {
     "veil": {
      "area": [
       [
-       40.0955,
-       -0.8756
+       -100.0,
+       -15.0
       ],
       [
-       39.615,
-       -0.7472
+       -100.0,
+       62.0
       ],
       [
-       -10.4949,
-       19.2365
+       -50.0,
+       66.0
       ],
       [
-       -77.9565,
-       35.2991
+       0.0,
+       68.0
       ],
       [
-       -78.7164,
-       35.3632
+       50.0,
+       68.0
       ],
       [
-       -79.0257,
-       35.6701
+       100.0,
+       66.0
       ],
       [
-       -81.2362,
-       46.7071
+       150.0,
+       60.0
       ],
       [
-       -81.1447,
-       47.1744
+       150.0,
+       -20.0
       ],
       [
-       111.091,
-       45.1621
+       100.0,
+       -20.0
       ],
       [
-       111.1883,
-       44.7086
+       50.0,
+       -20.0
       ],
       [
-       110.9972,
-       44.4602
+       0.0,
+       -15.0
       ],
       [
-       100.7846,
-       -10.0628
+       -50.0,
+       -15.0
       ],
       [
-       100.7562,
-       -10.5038
-      ],
-      [
-       100.4568,
-       -10.6647
-      ],
-      [
-       100.0142,
-       -10.6203
+       -100.0,
+       -15.0
       ]
      ]
     }
@@ -1547,9 +1529,9 @@
   },
   {
    "id": "britain",
-   "title": "Rain, flood and hunger in the isles",
+   "title": "Rain, cold and hunger in the isles",
    "time": "Summer 1816 to 1817",
-   "narrative": "Cold and heavy rain ruined harvests in Great Britain and Ireland. The Central England record puts 1816 as its third coldest summer, with the coldest July on record. Wheat, oat and potato crops failed in northern and southwestern Ireland, and famine followed. Food prices rose across Europe, and hungry crowds gathered at grain markets and bakeries. The riots of 1816 and 1817 were the most violent on the continent since the French Revolution, at a time when Europe was still recovering from the Napoleonic Wars.",
+   "narrative": "Cold and heavy rain ruined harvests in Great Britain and Ireland. The Central England record puts 1816 as its third coldest summer, with the coldest July on record. Wheat, oat and potato crops failed in northern and southwestern Ireland, and famine followed. Food prices rose across Europe, and hungry crowds gathered at grain markets and bakeries. Britain and Bourbon France both saw famine and food riots, and the riots of 1816 and 1817 were the most violent on the continent since the French Revolution, at a time when Europe was still recovering from the Napoleonic Wars.",
    "date": {
     "year": 1816,
     "month": 6,
@@ -1577,6 +1559,11 @@
      "wikidata": "Q207162",
      "role": "food riots",
      "show": true
+    },
+    {
+     "name": "Napoleonic Wars",
+     "wikidata": "Q78994",
+     "role": "the war Europe was recovering from"
     }
    ],
    "features": {
@@ -1654,7 +1641,7 @@
    "id": "diodati",
    "title": "Ghost stories at Lake Geneva",
    "time": "June 1816",
-   "narrative": "Incessant rain in the wet, ungenial summer of 1816 kept Mary Shelley, Percy Shelley, Lord Byron, John Polidori and their friends indoors at the Villa Diodati on Lake Geneva. Byron proposed a contest to write the most frightening tale. Shelley conceived Frankenstein, and Polidori built The Vampyre on Byron's fragment. Byron's poem Darkness drew on a day when fowls went to roost at noon and candles were lit as at midnight.",
+   "narrative": "Incessant rain in the wet, ungenial summer of 1816 kept Mary Shelley, Percy Shelley, Lord Byron, John Polidori and their friends indoors at the Villa Diodati near Lake Geneva. Byron proposed a contest to write the most frightening tale. Mary Shelley conceived Frankenstein, and Polidori built The Vampyre on Byron's fragment. Byron's poem Darkness drew on a day when fowls went to roost at noon and candles were lit as at midnight.",
    "date": {
     "year": 1816,
     "month": 6
@@ -1673,8 +1660,8 @@
      "role": "poet at the villa"
     },
     {
-     "name": "Switzerland",
-     "wikidata": "Q39",
+     "name": "Restoration in Switzerland",
+     "wikidata": "Q568452",
      "role": "host country",
      "show": true
     }
@@ -1793,9 +1780,9 @@
   },
   {
    "id": "typhus",
-   "title": "Hunger, typhus and flight in Central Europe",
+   "title": "Hunger, typhus and flight in Europe",
    "time": "1816 to 1819",
-   "narrative": "Famine brought typhus epidemics to Ireland, Italy, Switzerland and Scotland between 1816 and 1819, and over 65,000 people died as it spread out of Ireland. Floods stopped grain moving on the Rhine. In German lands prices rose, and emigration drained more people than excess deaths did. Only Württemberg saw deaths exceed births. Eastern Switzerland, dense and industrialised, suffered famine, while Austria avoided it.",
+   "narrative": "Famine brought typhus epidemics to Ireland, Italy, Switzerland and Scotland between 1816 and 1819, and over 65,000 people died as it spread out of Ireland. The cold has also been blamed for the severity of typhus in south-east Europe and along the eastern Mediterranean in those years. Floods hampered navigation on the Rhine, grain shipments included. In German lands prices rose, and emigration drained more people than excess deaths did. Only Württemberg saw deaths exceed births. Eastern Switzerland, dense and industrialised, suffered famine, while Austria avoided it.",
    "date": {
     "year": 1816,
     "month": 9,
@@ -1813,8 +1800,8 @@
    },
    "entities": [
     {
-     "name": "Württemberg",
-     "wikidata": "Q159626",
+     "name": "Kingdom of Württemberg",
+     "wikidata": "Q159631",
      "role": "deaths exceeded births",
      "show": true
     },
@@ -1835,7 +1822,7 @@
    "id": "spared",
    "title": "Regions that kept their harvests",
    "time": "1816",
-   "narrative": "Harvests were not poor everywhere. Scandinavia and the northern Baltic were almost normal, as were eastern Europe and western Russia, and Alexander I was able to give grain to western Europe. This step has no region drawn, because the source describes the contrast only in general terms. The same pattern, a dry spared north-east beside a drowned west, is one reason the cause was not guessed at the time.",
+   "narrative": "Harvests were not poor everywhere. Scandinavia and the northern Baltic were almost normal, as were eastern Europe and western Russia, and Alexander I was able to give grain to western Europe. Russia had already had unusually warm, dry summers since 1815, and they went on for three more years.",
    "date": {
     "year": 1816,
     "month": 10
@@ -1858,7 +1845,7 @@
    "id": "westward",
    "title": "New Englanders move west",
    "time": "1816 to 1817",
-   "narrative": "The failed crops are thought to have helped push many thousands of families out of New England toward western New York and the Northwest Territory, seeking milder weather and richer soil. Vermont lost between 10,000 and 15,000 people in 1816 and 1817, wiping out seven years of growth. Indiana became a state in December 1816 and Illinois two years later. Among those leaving was the Joseph Smith family, who moved from Norwich, Vermont, to Palmyra, New York. The path drawn is a schematic of the flow.",
+   "narrative": "Many thousands of people left New England for western New York and the Northwest Territory, seeking a kinder climate and richer soil, and the crop failures may have shaped the settlement of the Midwest. Historian L. D. Stillwell put Vermont's population loss at between 10,000 and 15,000 in 1816 and 1817, erasing seven previous years of growth. Indiana became a state in December 1816 and Illinois two years later. Among those leaving was the Joseph Smith family, who moved from Norwich, Vermont, to Palmyra, New York.",
    "date": {
     "year": 1816,
     "month": 12,
@@ -1876,10 +1863,9 @@
    },
    "entities": [
     {
-     "name": "Massachusetts",
-     "wikidata": "Q771",
-     "role": "origin of many emigrants",
-     "show": true
+     "name": "Vermont",
+     "wikidata": "Q16551",
+     "role": "state that lost 10,000 to 15,000 people, by Stillwell's count"
     }
    ],
    "features": {
@@ -2030,6 +2016,15 @@
     },
     "palmyra": {
      "active": true
+    },
+    "norwich": {
+     "active": true
+    },
+    "albany": {
+     "active": false
+    },
+    "dennysville": {
+     "active": false
     }
    }
   },
@@ -2037,12 +2032,12 @@
    "id": "cholera",
    "title": "Late monsoon and cholera",
    "time": "1816 to 1817",
-   "narrative": "In India the summer monsoon came late and then brought torrential rain. The wet weather aggravated the spread of cholera from the region near the Ganges in Bengal, and the disease reached as far as Moscow. Bengal also reported abnormal cold and snow in the winter monsoon. The drawn path of the epidemic is a loose reconstruction from the article's wording, since the sources give only its start and its far end.",
+   "narrative": "In India the summer monsoon came late and then brought torrential rain. The wet weather aggravated the spread of a new strain of cholera from the region near the Ganges in Bengal as far as Moscow. Bengal also reported abnormal cold and snow in the winter monsoon.",
    "date": {
-    "year": 1817,
-    "month": 1,
+    "year": 1816,
+    "month": 12,
     "end": {
-     "year": 1818,
+     "year": 1817,
      "month": 12
     }
    },
@@ -2286,384 +2281,368 @@
        32.0
       ],
       [
-       69.6803,
-       32.2312
+       69.7429,
+       32.2821
       ],
       [
-       69.3589,
-       32.4615
+       69.4842,
+       32.5636
       ],
       [
-       69.0359,
-       32.6911
+       69.2239,
+       32.8446
       ],
       [
-       68.7113,
-       32.9198
+       68.962,
+       33.125
       ],
       [
-       68.385,
-       33.1477
+       68.6983,
+       33.4049
       ],
       [
-       68.0569,
-       33.3747
+       68.433,
+       33.6843
       ],
       [
-       67.7272,
-       33.6008
+       68.1659,
+       33.9631
       ],
       [
-       67.3957,
-       33.8261
+       67.8971,
+       34.2412
       ],
       [
-       67.0625,
-       34.0505
+       67.6265,
+       34.5188
       ],
       [
-       66.7275,
-       34.2739
+       67.3541,
+       34.7958
       ],
       [
-       66.3907,
-       34.4965
+       67.0798,
+       35.0722
       ],
       [
-       66.0522,
-       34.7181
+       66.8037,
+       35.348
       ],
       [
-       65.7118,
-       34.9388
+       66.5257,
+       35.6231
       ],
       [
-       65.3696,
-       35.1585
+       66.2458,
+       35.8976
       ],
       [
-       65.0255,
-       35.3773
+       65.9639,
+       36.1715
       ],
       [
-       64.6796,
-       35.5951
+       65.6801,
+       36.4446
       ],
       [
-       64.3318,
-       35.8119
+       65.3943,
+       36.7171
       ],
       [
-       63.982,
-       36.0277
+       65.1064,
+       36.9889
       ],
       [
-       63.6304,
-       36.2424
+       64.8164,
+       37.26
       ],
       [
-       63.2768,
-       36.4562
+       64.5244,
+       37.5304
       ],
       [
-       62.9213,
-       36.6688
+       64.2303,
+       37.8001
       ],
       [
-       62.5638,
-       36.8804
+       63.934,
+       38.069
       ],
       [
-       62.2044,
-       37.091
+       63.6355,
+       38.3372
       ],
       [
-       61.8429,
-       37.3004
+       63.3348,
+       38.6046
       ],
       [
-       61.4795,
-       37.5088
+       63.0318,
+       38.8713
       ],
       [
-       61.114,
-       37.716
+       62.7266,
+       39.1372
       ],
       [
-       60.7464,
-       37.9221
+       62.4191,
+       39.4022
       ],
       [
-       60.3768,
-       38.127
+       62.1092,
+       39.6665
       ],
       [
-       60.0051,
-       38.3308
+       61.7969,
+       39.9299
       ],
       [
-       59.6313,
-       38.5334
+       61.4823,
+       40.1924
       ],
       [
-       59.2555,
-       38.7348
+       61.1652,
+       40.4541
       ],
       [
-       58.8775,
-       38.935
+       60.8456,
+       40.715
       ],
       [
-       58.4973,
-       39.1339
+       60.5235,
+       40.9749
       ],
       [
-       58.1151,
-       39.3317
+       60.1989,
+       41.234
       ],
       [
-       57.7306,
-       39.5281
+       59.8717,
+       41.4921
       ],
       [
-       57.344,
-       39.7233
+       59.5418,
+       41.7493
       ],
       [
-       56.9552,
-       39.9172
+       59.2094,
+       42.0055
       ],
       [
-       56.5642,
-       40.1098
+       58.8742,
+       42.2608
       ],
       [
-       56.171,
-       40.3011
+       58.5363,
+       42.5151
       ],
       [
-       55.7756,
-       40.491
+       58.1957,
+       42.7684
       ],
       [
-       55.3779,
-       40.6796
+       57.8523,
+       43.0206
       ],
       [
-       54.978,
-       40.8668
+       57.506,
+       43.2719
       ],
       [
-       54.5758,
-       41.0526
+       57.1569,
+       43.5221
       ],
       [
-       54.1713,
-       41.237
+       56.8049,
+       43.7712
       ],
       [
-       53.7646,
-       41.42
+       56.4499,
+       44.0192
       ],
       [
-       53.3556,
-       41.6016
+       56.092,
+       44.2661
       ],
       [
-       52.9443,
-       41.7817
+       55.7311,
+       44.5119
       ],
       [
-       52.5306,
-       41.9603
+       55.3671,
+       44.7565
       ],
       [
-       52.1147,
-       42.1374
+       55.0,
+       45.0
       ],
       [
-       51.6964,
-       42.313
+       54.6778,
+       45.2756
       ],
       [
-       51.2758,
-       42.4871
+       54.3524,
+       45.5503
       ],
       [
-       50.8529,
-       42.6596
+       54.0239,
+       45.8241
       ],
       [
-       50.4276,
-       42.8306
+       53.6921,
+       46.0969
       ],
       [
-       50.0,
-       43.0
+       53.357,
+       46.3688
       ],
       [
-       49.7711,
-       43.3167
+       53.0186,
+       46.6396
       ],
       [
-       49.5398,
-       43.6329
+       52.6767,
+       46.9095
       ],
       [
-       49.306,
-       43.9486
+       52.3315,
+       47.1783
       ],
       [
-       49.0698,
-       44.2639
+       51.9827,
+       47.4461
       ],
       [
-       48.831,
-       44.5787
+       51.6303,
+       47.7128
       ],
       [
-       48.5896,
-       44.8929
+       51.2744,
+       47.9784
       ],
       [
-       48.3456,
-       45.2067
+       50.9147,
+       48.2429
       ],
       [
-       48.0989,
-       45.5199
+       50.5513,
+       48.5063
       ],
       [
-       47.8494,
-       45.8326
+       50.1842,
+       48.7685
       ],
       [
-       47.597,
-       46.1447
+       49.8132,
+       49.0296
       ],
       [
-       47.3419,
-       46.4563
+       49.4383,
+       49.2894
       ],
       [
-       47.0837,
-       46.7673
+       49.0594,
+       49.548
       ],
       [
-       46.8226,
-       47.0777
+       48.6765,
+       49.8054
       ],
       [
-       46.5584,
-       47.3875
+       48.2895,
+       50.0615
       ],
       [
-       46.2911,
-       47.6967
+       47.8984,
+       50.3163
       ],
       [
-       46.0206,
-       48.0053
+       47.503,
+       50.5698
       ],
       [
-       45.7469,
-       48.3132
+       47.1034,
+       50.8219
       ],
       [
-       45.4698,
-       48.6205
+       46.6995,
+       51.0726
       ],
       [
-       45.1894,
-       48.9271
+       46.2912,
+       51.3219
       ],
       [
-       44.9055,
-       49.233
+       45.8785,
+       51.5698
       ],
       [
-       44.618,
-       49.5382
+       45.4612,
+       51.8162
       ],
       [
-       44.327,
-       49.8427
+       45.0393,
+       52.0612
       ],
       [
-       44.0323,
-       50.1465
+       44.6129,
+       52.3046
       ],
       [
-       43.7338,
-       50.4495
+       44.1817,
+       52.5464
       ],
       [
-       43.4314,
-       50.7517
+       43.7457,
+       52.7867
       ],
       [
-       43.1251,
-       51.0531
+       43.305,
+       53.0254
       ],
       [
-       42.8149,
-       51.3537
+       42.8593,
+       53.2624
       ],
       [
-       42.5005,
-       51.6535
+       42.4087,
+       53.4977
       ],
       [
-       42.182,
-       51.9525
+       41.9531,
+       53.7313
       ],
       [
-       41.8591,
-       52.2505
+       41.4924,
+       53.9632
       ],
       [
-       41.532,
-       52.5477
+       41.0265,
+       54.1933
       ],
       [
-       41.2003,
-       52.844
+       40.5555,
+       54.4216
       ],
       [
-       40.8641,
-       53.1393
+       40.0792,
+       54.648
       ],
       [
-       40.5233,
-       53.4337
+       39.5976,
+       54.8725
       ],
       [
-       40.1777,
-       53.727
+       39.1107,
+       55.0951
       ],
       [
-       39.8273,
-       54.0194
+       38.6183,
+       55.3158
       ],
       [
-       39.4719,
-       54.3107
-      ],
-      [
-       39.1115,
-       54.601
-      ],
-      [
-       38.7459,
-       54.8902
-      ],
-      [
-       38.375,
-       55.1783
-      ],
-      [
-       37.9988,
-       55.4652
+       38.1204,
+       55.5344
       ],
       [
        37.617,
@@ -2686,7 +2665,7 @@
    "id": "gietro-flood",
    "title": "The Giétro ice dam bursts",
    "time": "June 1818",
-   "narrative": "In western Switzerland the cold summers of 1816 and 1817 let an ice dam grow below a tongue of the Giétro Glacier in the Val de Bagnes, trapping a lake. Engineer Ignaz Venetz worked to drain it, but the dam collapsed in June 1818 and the flood killed forty people. The glacier's exact point on the map is approximate here, and the flood is not traced. The ice dam formed after two summers of unusual cold, a slow local echo of the eruption three years earlier.",
+   "narrative": "In western Switzerland the summers of 1816 and 1817 were so cold that an ice dam formed below a tongue of the Giétro Glacier in the Val de Bagnes, trapping a growing lake. In May 1818 the engineer Ignaz Venetz had a tunnel drilled through the ice to lower the water, but on 16 June the dam collapsed and the flood swept down the valley to Martigny, killing forty people, or 44 by another count. The ice dam formed after two summers of unusual cold, a slow local echo of the eruption three years earlier.",
    "date": {
     "year": 1818,
     "month": 6
@@ -2705,8 +2684,8 @@
      "role": "engineer"
     },
     {
-     "name": "Switzerland",
-     "wikidata": "Q39",
+     "name": "Restoration in Switzerland",
+     "wikidata": "Q568452",
      "role": "location",
      "show": true
     }
@@ -2722,7 +2701,7 @@
    "id": "legacy",
    "title": "What the cold left behind",
    "time": "1816 to 1818",
-   "narrative": "The shortage of oats for horses may have set Karl Drais thinking about a horseless carriage, leading to the draisine and the precursor of the bicycle. Justus von Liebig, who knew the famine as a child in Darmstadt, later studied plant nutrition and introduced mineral fertilizers. Historians also link the migration to western New York with the later centring of the abolitionist movement there. These links are possibilities offered by the sources, not proofs.",
+   "narrative": "The shortage of oats for horses may have led Karl Drais to look for new ways of horseless transport, which produced the draisine and velocipede, a precursor of the bicycle. Justus von Liebig, who knew the famine as a child in Darmstadt, later studied plant nutrition and introduced mineral fertilizers. British historian Lawrence Goldman has suggested that migration into the burned-over district of upstate New York made that region the centre of the abolitionist movement. The links to Drais and to abolition are suggestions, not established facts.",
    "date": {
     "year": 1818,
     "month": 12

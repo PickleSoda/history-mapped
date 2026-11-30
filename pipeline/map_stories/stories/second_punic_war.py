@@ -227,7 +227,7 @@ def build() -> dict:
            at=offset(RHONE_MOUTH, east=4_000, north=-12_000), mlabel="from Pisae")
     st.put("consul-218", at=offset(RHONE_MOUTH, east=6_000, north=8_000))
     st.hide("hasdrubal")
-    st.note(offset(RHONE_X, east=-35_000, north=-30_000), "Numidian scouts beaten by Roman horse", "clash")
+    st.note(offset(RHONE_X, east=20_000, north=-40_000), "Numidian scouts beaten by Roman horse", "clash")
 
     # 4 ── October–November 218
     st.step("alps", "Over the Alps", "Autumn 218 BC", """
@@ -250,18 +250,18 @@ def build() -> dict:
     st.put("roman-fleet", move="sail", via=FLEET_IBERIA[1:-1], at=offset(EMPORIAE, east=12_000, north=-4_000), mlabel="Gnaeus Scipio to Iberia")
     st.put("rome-spain", at=offset(EMPORIAE, east=-12_000, north=-6_000))
     st.hide("consul-218")
-    st.note(offset(TRAVERSETTE, east=-15_000, north=-25_000), "Landslide on the descent: the path rebuilt", "event")
+    st.note(offset(TRAVERSETTE, east=14_000, north=-16_000), "Landslide on the descent: the path rebuilt", "event")
 
     # 5 ── November–December 218
     st.step("trebia", "The Ticinus and the Trebia", "November–December 218 BC", """
         Hannibal's first act in Italy was to take the chief town of the hostile Taurini and its stores of food.
-        Late in November his cavalry routed Scipio's horsemen and light troops by the Ticinus, and most of
-        the Gallic tribes of the Po valley declared for Carthage. The Senate called the second consul,
-        Tiberius Sempronius Longus, north from Sicily, giving up the planned landing in Africa. In December
-        Hannibal drew the combined Roman army into battle at the Trebia on ground of his own choosing and
-        closed round it; only about 10,000 of 40,000 men cut their way out. He wintered among the Gauls, whose
-        recruits lifted his army to more than 40,000. In north-east Iberia Gnaeus Scipio won over the local tribes
-        and threw back a Carthaginian attack at Cissa.""",
+        Late in November his cavalry routed Scipio's horsemen and light troops by the Ticinus; most of the
+        Gallic tribes of the Po valley declared for Carthage, and his army grew to more than 40,000. The Senate
+        called the second consul, Tiberius Sempronius Longus, north from Sicily, giving up the planned landing
+        in Africa. In December Hannibal drew the combined Roman army into battle at the Trebia on ground of his
+        own choosing and closed round it; only about 10,000 of 40,000 men cut their way out. He wintered among
+        the Gauls, who joined him in such numbers that his army reached 60,000. In north-east Iberia Gnaeus
+        Scipio won over the local tribes and defeated a Carthaginian army under Hanno at Cissa.""",
         date=when(-218, 11, end=(-218, 12)), camera={"center": [6.2, 43.4], "zoom": 5.2},
         entities=polities() + [ent("Battle of Ticinus", "Q378957", role="cavalry victory, November 218"),
                                ent("Battle of the Trebia", "Q271873", role="Carthaginian victory, December 218"),
@@ -277,12 +277,14 @@ def build() -> dict:
     st.put("hannibal", move="march", via=H_PO[1:-1], at=offset(TREBIA, east=-6_000, north=-10_000))
     st.put("consul-218", start=offset(TICINUS, east=10_000, north=-8_000), move="retreat", via=[(9.3, 45.12)],
            at=offset(TREBIA, east=8_000, north=8_000), state="routed")
-    st.put("sempronius", start=offset(LILYBAEUM, east=25_000, north=-5_000), move="march", via=[(13.6, 40.0), (12.6, 43.2), (11.2, 44.6)], at=offset(TREBIA, east=14_000, north=2_000),
-           mlabel="recalled from Sicily")
+    st.put("sempronius", start=offset(LILYBAEUM, east=25_000, north=-5_000), move="march",
+           via=[(13.4, 37.95), (14.5, 37.95), (15.5, 38.2), (15.75, 38.2), (16.1, 38.55), (16.3, 38.95), (16.1, 39.6), (15.8, 40.4), (15.2, 41.0),
+                (14.3, 41.5), (13.3, 42.2), (12.6, 43.2), (11.2, 44.6)],
+           at=offset(TREBIA, east=14_000, north=2_000), mlabel="recalled from Sicily")
     conj()
     st.put("rome-spain", move="march", via=[(2.4, 41.6)], at=offset(TARRACO, east=-8_000, north=14_000))
     st.hide("roman-fleet")
-    st.note(offset(TARRACO, east=-30_000, north=40_000), "Cissa: Carthaginian attack repelled", "clash")
+    st.note(offset(TARRACO, east=-30_000, north=40_000), "Cissa: Hanno's army defeated", "clash")
 
     # 6 ── spring – 21 June 217
     st.step("trasimene", "Lake Trasimene", "Spring – 21 June 217 BC", """
@@ -290,7 +292,7 @@ def build() -> dict:
         coast. Early in the spring Hannibal crossed the Apennines by a hard route that nobody was guarding and
         began to burn the country Gaius Flaminius had been sent to protect, and the consul hurried after him.
         On 21 June Hannibal caught the Roman column in an ambush beside Lake Trasimene and destroyed it: about
-        15,000 Romans died, Flaminius among them, and some 10,000 were taken. A force of 4,000 cavalry from the
+        15,000 Romans died, Flaminius among them, and thousands more were taken prisoner. A force of 4,000 cavalry from the
         other consular army was then caught and wiped out. Hannibal kept his Roman prisoners in hard captivity
         but sent many of the Latin and Italian allies home, hoping they would speak well of him.""",
         date=when(-217, 3, end=(-217, 6, 21)), camera={"center": [11.3, 43.9], "zoom": 6.6},
@@ -379,12 +381,12 @@ def build() -> dict:
     # 10 ── 215–211
     st.step("scipios-in-iberia", "The Scipios in Iberia", "215–211 BC", """
         In Iberia the Scipio brothers held their ground north of the Ebro and then pushed south. In 217 a
-        smaller Roman and Massaliot squadron had beaten a Carthaginian fleet off the river mouth, sinking or
+        Roman and Massaliot squadron had beaten a Carthaginian fleet off the river mouth, sinking or
         taking 29 ships. In 215 Hasdrubal, under orders to march to his brother, was beaten at Dertosa when
         the Romans broke his centre, and no help for Hannibal could now come from Iberia. Celtiberian tribes
         changed sides, and in 212 the Romans retook Saguntum. In 211 they hired 20,000 Celtiberian
-        mercenaries and divided their army to strike three Carthaginian forces at once, but Hasdrubal bribed
-        the mercenaries to leave. In two battles on the upper Baetis both brothers were defeated and killed,
+        mercenaries and, finding the Carthaginians divided into three armies, split their own forces, but
+        Hasdrubal bribed the mercenaries to leave. In two battles on the upper Baetis both brothers were defeated and killed,
         and the survivors fell back behind the Ebro.""",
         date=when(-215, end=(-211,)), camera={"center": [-1.2, 39.4], "zoom": 5.7},
         entities=polities() + [ent("Battle of the Ebro River", "Q2286942", role="naval victory, 217"), ent("Battle of Dertosa", "Q1788933", role="Roman victory, 215"),
@@ -437,7 +439,7 @@ def build() -> dict:
         Africanus. Early in 209 he struck at New Carthage,
         the centre of their power in the peninsula, with his army and 35 galleys. The city was lightly held,
         and a carefully planned assault took it. Scipio seized a vast haul of gold, silver and siege engines,
-        let the townspeople go and sent home the Iberian hostages the Carthaginians had kept there, a gesture
+        let the citizens go and freed the Iberian hostages the Carthaginians had kept there, a gesture
         meant to win their tribes to Rome.""",
         date=when(-209), camera={"center": [-0.3, 39.2], "zoom": 6.0},
         entities=polities() + [ent("Scipio Africanus", "Q2253", role="took command in Iberia, 210"), ent("Battle of New Carthage", "Q1591145", role="city stormed, 209"),
@@ -490,9 +492,9 @@ def build() -> dict:
 
     # 14 ── 206–205
     st.step("ilipa", "Ilipa: Iberia lost to Carthage", "206–205 BC", """
-        In 206 Scipio, with about 48,000 men, half of them Iberians, met the last great Carthaginian army in
-        the peninsula near Ilipa: some 54,500 men and 32 elephants under Hasdrubal Gisco and Mago. He destroyed
-        it, and Gades, the last city Carthage held in Iberia, went over to Rome. Scipio then had to put down a
+        In 206 Scipio, his army half Italian and half Iberian, met the Carthaginian army of Hasdrubal Gisco
+        and Mago near Ilipa: Polybius gives him 48,000 men against 74,000 and 32 elephants, Livy 55,000
+        against 54,500. He destroyed it, and Gades, the last city Carthage held in Iberia, went over to Rome. Scipio then had to put down a
         mutiny in his own army and a rising of Iberian chiefs who had hoped the Romans would leave with the
         Carthaginians. In 205 Mago tried and failed to retake New Carthage, then sailed with what was left of
         his forces to Genua in north-west Italy, where Gauls and Ligurians joined him.""",
@@ -547,8 +549,8 @@ def build() -> dict:
     st.hide("mago")
     st.hide("gisco")
     st.hide("scipio")
-    st.put("scipio-africa", start=offset(LILYBAEUM, east=20_000, north=-4_000), move="sail", via=SCIPIO_AFRICA[1:] + [(9.6, 36.85)],
-           at=offset(GREAT_PLAINS, east=14_000, north=6_000), state="ready", mlabel="204: to Cape Farina; 203: the Great Plains")
+    st.put("scipio-africa", start=offset(CAPE_FARINA, east=-6_000, north=-4_000), move="march", via=[(10.15, 37.1), UTICA, (9.6, 36.85)],
+           at=offset(GREAT_PLAINS, east=14_000, north=6_000), state="ready", mlabel="204: Cape Farina; 203: the Great Plains")
     st.put("masinissa", start=offset(CAPE_FARINA, east=-14_000, north=-8_000), move="pursuit", via=[(9.6, 36.85), GREAT_PLAINS, (7.8, 36.45)],
            at=offset(CIRTA, east=12_000, north=10_000), mlabel="pursues Syphax to Cirta")
     conj()
@@ -659,30 +661,31 @@ def build() -> dict:
         period={"start": {"year": -218}, "end": {"year": -201}},
         camera={"center": [7.0, 40.0], "zoom": 4.2},
         intro=(
-            "The Second Punic War was the second and greatest of Rome's three wars with Carthage, fought from 218 to 201 BC "
+            "The Second Punic War was the second of Rome's three wars with Carthage, fought from 218 to 201 BC "
             "across Iberia, Gaul, Italy, Sicily and North Africa. It began when Hannibal, who ruled Carthage's new domain in "
             "Iberia, took the Roman-allied town of Saguntum and then, instead of waiting to be attacked, marched an army "
             "overland from New Carthage across the Ebro, the Pyrenees, the Rhône and the Alps into Italy. There he destroyed "
             "three Roman armies in three years, at the Trebia, Lake Trasimene and Cannae, and drew much of the south away "
-            "from Rome, yet he could neither take the city nor force a peace. Rome raised legion after legion, wore down his "
+            "from Rome, yet he could not win a decisive victory. Rome raised legion after legion, wore down his "
             "Italian allies and carried the war into Iberia, which Scipio conquered, and at last into Africa, where Scipio "
             "beat Hannibal at Zama. This map follows the war in sixteen steps: the marches, the armies, the battles and the "
             "shifting ground each side held. The routes and shaded areas are reconstructions."
         ),
-        outcome="Rome won. Carthage gave up Iberia and every land outside Africa, its elephants and nearly all its fleet, owed 10,000 talents over fifty years, and could make war only with Rome's leave.",
+        outcome="Rome won. Carthage gave up Iberia and every land outside Africa, its elephants and nearly all its fleet, owed 10,000 talents over fifty years, and could make war in Africa only with Rome's leave and not at all outside it.",
         uncertainty=(
-            "The march routes are reconstructions: the ancient writers name few places, so the lines through the tribes north "
-            "of the Ebro, across southern Gaul, over the Apennines and down the Adriatic run through towns the sources mention "
-            "and are otherwise schematic, as are Hasdrubal's route through Gaul in 208–207, Nero's march north and every sea "
-            "passage. Hannibal's pass over the Alps is unknown. The line follows the Col de la Traversette, favoured by de Beer "
-            "and Seibert and by recent sediment studies; the Little St Bernard, the Col de Clapier, Montgenèvre and Mont Cenis "
-            "have also been argued and are shown as alternatives. The sources disagree on the timing and on numbers: the war "
-            "article has Hannibal at the Rhône in late September and in Italy in November with 20,000 foot and 6,000 horse, "
-            "while the article on the crossing has the mountains behind him by late September with fewer than 35,000 men; "
-            "this map follows the first. The shaded areas are hulls drawn around towns the sources name, not borders: "
-            "Carthaginian Iberia, the Roman lodgement, the Gallic allies and the defected south all had ragged, shifting edges, "
-            "and many towns inside them held for the other side. The sites of the Rhône crossing, the Upper Baetis and the "
-            "Great Plains are uncertain. For the years after Cannae the main surviving source is Livy, often unreliable."
+            "The march routes are reconstructions: the ancient writers name few places, so the lines north "
+            "of the Ebro, across southern Gaul, over the Apennines and down the Adriatic, Hasdrubal's route of 208–207, the "
+            "marches of Nero and Sempronius and every sea passage are schematic. Hannibal's pass over the Alps is unknown; the "
+            "line follows the Col de la Traversette, favoured by de Beer and Seibert and by recent sediment studies, and the "
+            "Little St Bernard, the Col de Clapier, Montgenèvre and Mont Cenis are shown as alternatives. The crossing took "
+            "fifteen days in one account and an estimated four to five weeks, with losses of up to 20,000 men, in another. "
+            "Publius Scipio's fleet sailed from Pisae in one account and from Ostia in another, and the Gauls on the far "
+            "bank of the Rhône are named as Volcae, perhaps joined by the Cavari, or as Cavares. Of the roughly 25,000 Romans "
+            "at Lake Trasimene, Polybius has 15,000 killed and most of the rest captured, Fabius Pictor 15,000 killed and "
+            "10,000 scattered. Returning in 203, Hannibal landed at Leptis Minor in one account, at Carthage in another. The shaded areas are hulls drawn around towns the sources name, not borders; the real holdings "
+            "had shifting edges. The sites of the Rhône crossing, the Upper Baetis and the Great Plains are uncertain; the "
+            "battlefield of Zama is generally, but not universally, placed on the Draa el Metnan, a plain south of Sicca "
+            "(El Kef). For the years after Cannae the main surviving source is Livy, often unreliable."
         ),
         alt_sites=[
             {"at": [6.88294, 45.67925], "label": "Little St Bernard Pass", "note": "argued by Dodge (19th century)"},

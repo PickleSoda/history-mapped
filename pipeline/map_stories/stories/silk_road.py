@@ -80,19 +80,29 @@ IRAN = route(MERV, NISHAPUR, RAYY, HAMADAN, CTESIPHON)
 LEVANT = route(CTESIPHON, (40.8, 34.6), PALMYRA, (36.7, 34.7), ANTIOCH)
 ANATOLIA = route(ANTIOCH, (34.0, 37.4), (32.5, 37.9), (32.85, 39.93), (29.7, 40.4), CONSTANTINOPLE)
 KARAKORAM = route(KASHGAR, (75.23, 37.77), (75.42, 36.85), (74.3, 35.9), TAXILA, KABUL, BAMYAN, BALKH, MERV)
-STEPPE = route(TURPAN, (79.0, 43.5), (76.9, 43.24), (71.4, 42.9), TASHKENT, URGENCH, (59.5, 45.3), (50.0, 47.0), (45.0, 47.4),
-               (40.0, 46.3), KAFFA)
+# north of the Sea of Azov and through the Perekop isthmus, so the caravan line stays on land
+AZOV_LAND = [(39.6, 47.3), (37.5, 47.4), (35.3, 46.9), (33.7, 46.15), (33.75, 45.7), (34.4, 45.3)]
+# west of the Aral Sea over the Ustyurt and north of the Caspian shore, past the Ural and Volga mouths
+CASPIAN_NORTH = [(58.0, 43.0), (57.0, 45.0), (55.5, 47.0), (51.9, 47.4), (48.0, 47.6), (45.0, 47.4)]
+STEPPE = route(TURPAN, (79.0, 43.5), (76.9, 43.24), (71.4, 42.9), TASHKENT, URGENCH, *CASPIAN_NORTH, *AZOV_LAND, KAFFA)
 BLACK_SEA = route(KAFFA, (33.5, 43.8), (30.8, 42.3), (29.1, 41.25), CONSTANTINOPLE, sea=True)
-MARITIME = route(GUANGZHOU, (113.6, 22.1), (110.5, 18.0), (108.6, 12.5), (105.2, 8.3), (104.2, 1.2), (101.0, 2.8), (95.2, 5.8),
+MARITIME = route(GUANGZHOU, (113.62, 22.8), (113.72, 22.4), (113.75, 22.05), (110.5, 18.0), (109.8, 12.5), (109.3, 11.2),
+                 (107.5, 9.8), (105.2, 8.3), (104.4, 1.28), (103.85, 1.2), (103.4, 1.2), (102.4, 1.85), (101.0, 2.8), (100.0, 3.9),
+                 (98.5, 5.0), (96.8, 5.75), (95.4, 6.05),
                  (90.0, 5.5), (80.6, 5.8), (77.4, 7.6), (70.0, 10.0), (60.0, 13.0), (52.0, 12.8), (45.0, 12.2), (43.4, 12.6),
                  (41.0, 15.5), (38.5, 20.0), (35.5, 25.5), MYOS_HORMOS, sea=True)
 XUANZANG = route(CHANGAN, TIANSHUI, LANZHOU, ZHANGYE, DUNHUANG, HAMI, TURPAN, KUCHA, AKSU, (78.2, 42.0), BURANA, (71.37, 42.9),
                  TASHKENT, SAMARKAND, (67.2, 38.2), BALKH, BAMYAN, KABUL, TAXILA)
-POLO_SEA = route(VENICE, (13.5, 44.5), (18.5, 41.5), (19.5, 39.8), (21.2, 36.9), (26.0, 35.2), (32.0, 34.5), ACRE, sea=True)
+POLO_SEA_WAY = [(13.5, 44.5), (18.5, 41.5), (19.5, 39.8), (21.2, 36.9), (22.5, 36.1), (23.6, 36.0), (26.6, 35.3), (32.0, 34.5)]
+POLO_SEA = route(VENICE, *POLO_SEA_WAY, ACRE, sea=True)
 POLO_LAND = route(ACRE, (38.3, 34.5), BAGHDAD, (49.5, 30.5), HORMUZ, (57.1, 30.3), BALKH, (72.0, 37.0), KASHGAR, HOTAN, DUNHUANG,
                   ZHANGYE, SHANGDU)
-PLAGUE_SEA = route(KAFFA, (33.5, 43.8), (30.8, 42.3), (29.1, 41.25), CONSTANTINOPLE, (26.4, 40.05), (25.5, 37.5), (22.6, 36.3),
-                   (18.5, 37.0), MESSINA, (15.0, 39.6), (11.6, 40.4), (9.9, 43.0), (9.5, 43.8), GENOA, sea=True)
+# through the Sea of Marmara and the Dardanelles, west of Tenedos, Lesbos and Psara, and into the Strait of Messina from the south
+MARMARA_AEGEAN = [(28.3, 40.85), (27.6, 40.8), (26.95, 40.48), (26.68, 40.38), (26.4, 40.15), (26.15, 40.02), (25.95, 39.95),
+                  (25.6, 39.3), (25.3, 38.6), (25.5, 37.5), (22.6, 36.3), (18.5, 37.0), (15.62, 37.95)]
+TYRRHENIAN = [(15.64, 38.27), (15.0, 39.6), (11.6, 40.4), (9.9, 43.0), (9.5, 43.8)]
+PLAGUE_SEA = route(KAFFA, (33.5, 43.8), (30.8, 42.3), (29.1, 41.25), CONSTANTINOPLE, *MARMARA_AEGEAN, MESSINA, *TYRRHENIAN, GENOA,
+                   sea=True)
 
 # ── conjectural regions ──────────────────────────────────────────────────────
 HEXI_AREA = hull_region([LANZHOU, ZHANGYE, DUNHUANG], 60)
@@ -112,14 +122,17 @@ def build() -> dict:
         path = [list(p) for p in path]
         st.put(uid, start=path[0], at=path[-1], via=path[1:-1], move=kind, mlabel=label)
 
-    # 1 ── c. 130 BC
-    st.step("zhang-qian", "Zhang Qian opens the West", "c. 130–105 BC", """
-        The Han emperor Wu sent the envoy Zhang Qian west to find allies against the Xiongnu. He reached the
-        kingdom of Dayuan in Ferghana, the Yuezhi in Transoxiana, Bactria with its Greek remnants, and the
-        Kangju, and he reported on Parthia, Mesopotamia and India as well. His account showed Chinese court
-        and generals what lay beyond the Hexi Corridor, and it is the usual starting point of the Silk Road
-        as a Chinese enterprise: embassies, wall-building westward, and a road of garrisons.""",
-        date=when(-130, end=(-105,)), camera={"center": [84.0, 38.5], "zoom": 3.4},
+    # 1 ── 138–115 BC
+    st.step("zhang-qian", "Zhang Qian opens the West", "138–115 BC", """
+        In 138 BC the court of the Han emperor Wu sent the envoy Zhang Qian west to make an alliance with the
+        Yuezhi against the Xiongnu. Captured on the way by the Xiongnu, he still reached the kingdom of Dayuan
+        in Ferghana, the Yuezhi in Transoxiana, Bactria with its Greek remnants, and the Kangju, and he
+        reported on Parthia, Mesopotamia and India as well. He came back in 125 BC. His report suggested the
+        economic reason for Chinese expansion and wall-building westward, and Han embassies to Central Asia
+        followed it; in 121 BC the Han general Huo Qubing drove the Xiongnu from the Hexi Corridor, where
+        garrison towns and a wall extended to the Yumen Pass came to secure the route. His last mission, to
+        the Wusun, ended in 115 BC, and his journeys are the usual starting point of the Silk Road.""",
+        date=when(-138, end=(-115,)), camera={"center": [84.0, 38.5], "zoom": 3.4},
         entities=[ent("Zhang Qian", "Q197276", role="envoy to the West"), ent("Emperor Wu of Han", "Q7225", role="sent him"),
                   ent("Han dynasty", "Q7209", role="the Chinese state", show=True), ent("Xiongnu", "Q188836", role="steppe rivals"),
                   ent("Hexi Corridor", "Q1052359", role="gateway west")])
@@ -152,7 +165,8 @@ def build() -> dict:
         Strabo reports up to 120 ships a year leaving Myos Hormos for India, and the Periplus of the
         Erythraean Sea of about AD 60 is a pilot's guide to that trade. On land, Parthia stood between the
         two empires and Rome's wars with it often blocked the road. Silk was the craze, and the Senate
-        issued edicts against it, in vain, because the gold flowing out of Rome worried it.""",
+        issued edicts against wearing it, in vain, on economic and moral grounds: silk imports drained gold,
+        and silk clothes were thought decadent.""",
         date=when(-30, end=(60,)), camera={"center": [62.0, 33.0], "zoom": 3.3},
         entities=[ent("Roman Empire", "Q2277", role="the western buyer", show=True), ent("Parthian Empire", "Q1986139", role="the go-between", show=True),
                   ent("Ctesiphon", "Q192541", role="Parthian capital"), ent("Palmyra", "Q5747", role="caravan city"),
@@ -162,7 +176,7 @@ def build() -> dict:
     st.hide("han-caravan")
     go("parthian-caravan", [MERV, NISHAPUR, RAYY, HAMADAN, CTESIPHON, (40.8, 34.6), PALMYRA, ANTIOCH], "trade", "silk to the Roman frontier")
     conj()
-    go("roman-ships", [(45.0, 12.2), (41.0, 15.5), (38.5, 20.0), (35.5, 25.5), MYOS_HORMOS], "trade", "ships from India")
+    go("roman-ships", [(45.0, 12.2), (43.4, 12.6), (41.0, 15.5), (38.5, 20.0), (35.5, 25.5), MYOS_HORMOS], "trade", "ships from India")
     conj()
 
     # 4 ── 58–166
@@ -171,7 +185,8 @@ def build() -> dict:
         against Xiongnu raiders and sent the envoy Gan Ying toward Daqin, as the Chinese called Rome. Under the
         Kushans, who held Bactria and Taxila, powerful merchants and monks moved west to east; Buddhism reached
         China in the first century and by the second came in numbers, carried by Parthian, Kushan, Sogdian
-        and Kuchean monks. In 166 a Roman embassy reached China by sea through the southern route.""",
+        and Kuchean monks. In 166 the first of the Roman embassies recorded in Chinese histories reached China
+        by sea, through Chinese-controlled Giao Chỉ.""",
         date=when(58, end=(166,)), camera={"center": [88.0, 36.0], "zoom": 3.2},
         entities=[ent("Ban Chao", "Q366132", role="Han general in the Tarim"), ent("Kushan Empire", "Q25979", role="held Bactria and Taxila", show=True),
                   ent("Han dynasty", "Q7209", show=True), ent("Taxila", "Q156093", role="Kushan merchant city"),
@@ -187,8 +202,9 @@ def build() -> dict:
     # 5 ── 395–414
     st.step("sogdians", "The Sogdian carriers and Faxian", "395–414 and after", """
         From the fourth century to the eighth, the Sogdians of Samarkand and Bukhara dominated the east-west
-        trade, running caravans between Chinese towns and the Iranian world; some historians speak of a mixed
-        Sogdian and Turkic culture as the engine of the road. Chinese monks now travelled the other way to
+        trade as the main caravan merchants of Central Asia, with a trading network that ran from Sogdiana to
+        China; A. V. Dybo notes that historians see the carriers
+        of a mixed Sogdian and Turkic culture as the road's main driving force. Chinese monks now travelled the other way to
         read Buddhist texts at the source: Faxian made his pilgrimage to India between 395 and 414. Merchants
         endowed monasteries along the road and in return found lodging in them.""",
         date=when(395, end=(414,)), camera={"center": [84.0, 38.5], "zoom": 3.3},
@@ -204,30 +220,31 @@ def build() -> dict:
 
     # 6 ── 527–568
     st.step("silkworms", "Silkworms and a Turkic alliance", "527–568", """
-        Procopius says two monks reached China for Justinian, learned how silk was made and brought the eggs
-        back to Constantinople, so that silk was woven in Thrace. In 568 a Sogdian embassy sent by Istämi of
+        Procopius says two Nestorian monks found out how silk was made, and Justinian sent monks as spies from
+        Constantinople to China and back to steal silkworm eggs, so that silk came to be produced in the
+        Mediterranean, particularly in Thrace. In 568 a Sogdian embassy sent by Istämi of
         the First Turkic Khaganate reached Justin II, forming an alliance against Khosrow of Persia that let
         Byzantium buy silk directly from the Sogdians and bypass Sasanian traders. Chinese silk was still
         better than anything made in the West.""",
         date=when(527, end=(568,)), camera={"center": [48.0, 42.0], "zoom": 3.3},
         entities=[ent("Justinian I", "Q41866", role="Byzantine emperor"), ent("Byzantine Empire", "Q12544", role="the western buyer", show=True),
-                  ent("Sasanian Empire", "Q83891", role="shut out", show=True), ent("Constantinople", "Q16869", role="silk weaving, later Thrace")])
-    for fid in ("constantinople", "steppe", "black-sea", "kaffa"):
+                  ent("Sasanian Empire", "Q83891", role="shut out", show=True), ent("Constantinople", "Q16869", role="Byzantine capital")])
+    for fid in ("constantinople", "steppe", "black-sea"):
         st.state(fid, active=True)
     st.hide("sogdian-caravan")
-    go("sogdian-embassy", [TASHKENT, URGENCH, (59.5, 45.3), (50.0, 47.0), (45.0, 47.4), (40.0, 46.3), KAFFA, (33.5, 43.8), (30.8, 42.3),
-                           CONSTANTINOPLE], "trade", "Sogdian embassy, 568")
+    go("sogdian-embassy", [TASHKENT, URGENCH, *CASPIAN_NORTH, *AZOV_LAND, KAFFA, (33.5, 43.8), (30.8, 42.3),
+                           (29.1, 41.25), CONSTANTINOPLE], "trade", "Sogdian embassy, 568")
     conj()
 
     # 7 ── 629–692
     st.step("tang", "Xuanzang and the Tang reopening", "629–692", """
-        The monk Xuanzang left China for India in 629 and came back in 644, following the oasis road through
+        The monk Xuanzang left China for India in 629 and came back in 644 or 645, following the oasis road through
         Turpan and Kucha and over the passes to Samarkand, Balkh and Bamyan before turning toward India. In
         639 the Tang general Hou Junji conquered the Western Regions and the road reopened; it closed when
         the Tibetans captured it in 678 and opened again in 692. Persian and Sogdian merchants prospered in
         this second Pax Sinica, and the Tang also built up its maritime trade.""",
         date=when(629, end=(692,)), camera={"center": [88.0, 38.5], "zoom": 3.3},
-        entities=[ent("Xuanzang", "Q42063", role="pilgrim, 629–644"), ent("Tang dynasty", "Q9683", role="reopened the road", show=True),
+        entities=[ent("Xuanzang", "Q42063", role="pilgrim to India"), ent("Tang dynasty", "Q9683", role="reopened the road", show=True),
                   ent("Dunhuang", "Q319114", role="gate of the Hexi Corridor"), ent("Mogao Caves", "Q43286", role="Buddhist cave temples")])
     st.state("xuanzang-route", active=True)
     st.state("han-reach", area=TANG_TARIM, label="Tang garrisons of the Tarim")
@@ -238,8 +255,9 @@ def build() -> dict:
     # 8 ── 751–755
     st.step("talas", "Talas and the end of Tang reach", "751–755", """
         In July 751 the Tang army of Gao Xianzhi was beaten at the Talas River by an Abbasid army under Ziyad
-        ibn Salih with Karluk mercenaries, ending Tang influence in Transoxiana. Some accounts say Chinese
-        prisoners from the battle introduced papermaking to West Asia, though this is disputed. In 755 the
+        ibn Salih, with Karluk troops fighting against the Tang, ending Tang influence in Transoxiana. The
+        eleventh-century historian al-Tha'alibi says Chinese prisoners from the battle brought papermaking to
+        Samarkand, but paper was already in use in Central Asia before 751. In 755 the
         An Lushan rebellion forced the Tang to pull its troops from the Protectorate, and Tibet took much of the
         Western Regions. Relations between the caliphate and the Tang stayed civil.""",
         date=when(751, end=(755,)), camera={"center": [72.0, 40.5], "zoom": 4.3},
@@ -274,8 +292,8 @@ def build() -> dict:
         Between 1219 and 1221 Genghis Khan's armies invaded the Khwarazmian lands. They isolated and took the
         Transoxianan cities of Bukhara, Samarkand and Gurganj, and Genghis and his youngest son Tolui laid waste
         to Khorasan, destroying Herat, Nishapur and Merv, three of the largest cities in the world. The
-        shah, fleeing Subutai and Jebe, died destitute on an island in the Caspian. The road had been broken
-        in its middle, but its new masters would soon rely on it.""",
+        shah, fleeing Subutai and Jebe, died destitute on an island in the Caspian. Yet the same Mongol
+        expansion would go on to re-establish the road.""",
         date=when(1219, end=(1221,)), camera={"center": [62.0, 38.5], "zoom": 4.2},
         entities=[ent("Genghis Khan", "Q720", role="led the invasion"), ent("Mongol Empire", "Q12557", role="conqueror", show=True),
                   ent("Bukhara", "Q5764", role="taken and burned"), ent("Samarkand", "Q5753", role="taken and burned"),
@@ -307,29 +325,31 @@ def build() -> dict:
     for fid in ("bukhara", "samarkand", "merv"):
         st.state(fid, state="recovered")
     st.hide("mongol-army")
-    go("polo", [VENICE, (13.5, 44.5), (18.5, 41.5), (21.2, 36.9), (32.0, 34.5), ACRE, BAGHDAD, HORMUZ, BALKH, KASHGAR, DUNHUANG, SHANGDU],
+    go("polo", [VENICE, *POLO_SEA_WAY, ACRE, BAGHDAD, HORMUZ, BALKH, KASHGAR, DUNHUANG, SHANGDU],
        "explore", "Polo party, 1271–1275")
     conj()
 
-    # 12 ── 1338–1347
-    st.step("plague", "Plague travels west", "1338–1347", """
+    # 12 ── 1338–1348
+    st.step("plague", "Plague travels west", "1338–1348", """
         Graves in the Chüy Valley near Lake Issyk-Kul show a spike of deaths from pestilence in 1338 and
-        1339, and recent DNA work on the teeth finds the strain that was the ancestor of the Black Death. The
-        disease is reported to have entered Europe at the siege of the Genoese port of Kaffa in Crimea in 1347,
-        and from there to have gone by ship to Constantinople, Sicily and Italy. Whether it travelled across the
+        1339, and a 2022 study of DNA from teeth there found the strain that was the direct ancestor of the
+        Black Death. The disease is reported to have entered Europe from the Genoese port of Kaffa in Crimea,
+        besieged by the Golden Horde army of Jani Beg: Genoese traders fled across the Black Sea to
+        Constantinople, where it arrived in summer 1347, twelve Genoese galleys brought it to Sicily in
+        October, and galleys from Kaffa reached Genoa in January 1348. Whether it travelled across the
         steppe by caravan or reached Crimea some other way remains open.""",
-        date=when(1338, end=(1347,)), camera={"center": [40.0, 42.5], "zoom": 3.3},
-        entities=[ent("Black Death", "Q42005", role="pandemic, 1346–1353"), ent("Caffa", "Q4135566", role="Genoese port, besieged 1347"),
+        date=when(1338, end=(1348, 1)), camera={"center": [40.0, 42.5], "zoom": 3.3},
+        entities=[ent("Black Death", "Q42005", role="pandemic, 1346–1353"), ent("Caffa", "Q4135566", role="Genoese port, besieged by the Golden Horde"),
                   ent("Genoa", "Q1449", role="home of the Kaffa colony"), ent("Constantinople", "Q16869", role="first port after Kaffa"),
                   ent("Trebizond", "Q45301", role="Black Sea entrepôt")])
     for fid in ("burana", "plague-sea"):
         st.state(fid, active=True)
     st.state("burana", state="infected")
-    st.state("kaffa", state="infected")
+    st.state("kaffa", active=True, state="infected")
     st.state("genoa", active=True)
     st.state("trebizond", active=True)
     st.hide("polo")
-    go("plague-ship", [KAFFA, (33.5, 43.8), (30.8, 42.3), CONSTANTINOPLE, (25.5, 37.5), (22.6, 36.3), (18.5, 37.0), MESSINA, GENOA],
+    go("plague-ship", [KAFFA, (33.5, 43.8), (30.8, 42.3), (29.1, 41.25), CONSTANTINOPLE, *MARMARA_AEGEAN, MESSINA, *TYRRHENIAN, GENOA],
        "sail", "Genoese galleys carry plague")
     conj()
 
@@ -351,11 +371,11 @@ def build() -> dict:
 
     # 14 ── 1453
     st.step("constantinople-falls", "The land road narrows", "1453", """
-        On 29 May 1453 the Ottoman Turks took Constantinople, the Byzantine capital and the western terminus
-        of the road. Ottoman power then began competing with other gunpowder states for control of the overland
-        routes, which pushed European states to look for alternatives and so began the Age of Discovery. The
-        silk trade went on, and Armenians and Persians still carried it, but the age of the single great
-        Eurasian trade system was over.""",
+        On 29 May 1453 the Ottoman Turks took Constantinople, the Byzantine capital. Ottoman power then began
+        competing with other gunpowder states for control of the overland routes, which pushed European states
+        to look for alternatives and so began the Age of Discovery. The silk trade went on, with Armenian
+        merchants playing a large part, and it flourished until the collapse of the Safavid Empire in the
+        1720s disrupted it.""",
         date=when(1453, 4, 6, end=(1453, 5, 29)), camera={"center": [40.0, 40.0], "zoom": 3.8},
         entities=[ent("Fall of Constantinople", "Q160077", role="29 May 1453"), ent("Byzantine Empire", "Q12544", role="ends", show=True),
                   ent("Constantinople", "Q16869", role="taken by the Ottomans")])
@@ -435,25 +455,35 @@ def build() -> dict:
         entity={"name": "Silk Road", "wikidata": "Q36288"},
         title="The Silk Road, c. 130 BC – 1453",
         date_label="2nd century BC – 15th century",
-        year=-130,
-        period={"start": {"year": -130}, "end": {"year": 1453}},
+        year=-138,
+        period={"start": {"year": -138}, "end": {"year": 1453}},
         camera={"center": [75.0, 38.0], "zoom": 2.6},
         intro=(
             "The Silk Road was a web of caravan tracks, oasis towns and sea lanes that joined China to India, Iran and "
             "the Mediterranean from the second century BC to the middle of the fifteenth century. Few people travelled its "
             "whole length: goods passed from one middleman to the next through the Tarim oases, Sogdian Samarkand, Merv and "
-            "Parthian Ctesiphon. Along the same roads went Buddhism, papermaking, silk weaving and, in the end, plague. This "
-            "map follows the road from Zhang Qian's missions through the Roman, Byzantine, Tang, Islamic and Mongol ages "
-            "to the fall of Constantinople, switching routes and cities on as each period opens them."
+            "Parthian Ctesiphon. Along the same roads went Buddhism, papermaking, silk weaving and, in the end, plague. The "
+            "story follows the road from Zhang Qian's missions through the Roman, Byzantine, Tang, Islamic and Mongol ages "
+            "to the fall of Constantinople."
         ),
-        outcome="The road never closed at a single date; the fall of Constantinople in 1453 and the rise of Ottoman and sea-borne trade ended its last great age.",
+        outcome=("The road never closed at a single date. It is counted as active until the mid-fifteenth century, when, from 1453, "
+                 "the Ottomans competed with other gunpowder empires for the overland routes and European states began to seek "
+                 "alternatives."),
         uncertainty=(
             "Every route is drawn through named oases, passes, straits and capes to show which places the network joined, "
-            "not the tracks used, and the network changed with the political map. The journeys of Zhang Qian, the monks of "
-            "Justinian, the Sogdian embassy of 568, Xuanzang, Marco Polo and the plague ships are schematic; the sources do "
-            "not give Polo's exact path or the monks' route. The hulls for Han, Tang and Abbasid reach and for the 1219–1221 "
-            "devastation are drawn around named towns, not mapped frontiers. The Chüy Valley point is approximate. Sources "
-            "disagree on whether the plague came by caravan or another way, and the Talas papermaking story is disputed."
+            "not the tracks used. The journeys of Zhang Qian, the monks of Justinian, the Sogdian embassy of 568, Xuanzang, "
+            "Marco Polo and the plague ships are schematic; only Acre, Hormuz and Shangdu are fixed points of Polo's outward "
+            "route. The hulls "
+            "for Han, Tang and Abbasid reach and for the 1219–1221 devastation are drawn around named towns, not mapped "
+            "frontiers. The Chüy Valley point is approximate. The road's beginning is put around 130 BC in one account and "
+            "around 114 BC in another, both tied to Zhang Qian's missions. Xuanzang's journey is dated 629–644 in one account "
+            "and 629–645 in another, and some versions start it in 627. At Talas, Chinese accounts say the Karluk mercenaries, "
+            "two-thirds of the Tang army, defected to the Abbasids on the fifth day, while al-Dhahabi says they were Abbasid "
+            "allies from the start. The papermaking story is doubted: paper was already in use in Central Asia, and Jonathan "
+            "Bloom says it was used in Samarkand several decades before the battle. The siege of Kaffa is dated 1347 in one "
+            "account and 1345–1346 in another. How the plague reached the Black Sea is debated: one view has Silk Road traders "
+            "carry it west from Central Asia, while Mark Achtman argues from its dating that it was not carried along the Silk "
+            "Road, and Ole Benedictow places its origin in a plague focus on the north-western shore of the Caspian."
         ),
         legend=[
             {"swatch": "#b91c1c", "label": "China and Chinese routes", "style": "dot"},

@@ -25,9 +25,9 @@
   ],
   "zoom": 2.2
  },
- "intro": "For two and a half centuries a Spanish ship crossed the Pacific every year, and sometimes two. The Manila galleons linked Acapulco in New Spain with Manila in the Philippines, and through Manila with the merchants of Fujian. The route was opened in 1565 when Andres de Urdaneta found the return passage that Spain had sought for forty years, climbing north on the Kuroshio to the westerlies. New World silver went west; Chinese silk and porcelain, Asian spices and many other goods came east and were carried across Mexico to the Atlantic. Galleons were built at Cavite, crewed largely by Filipinos, and hunted by English and Dutch raiders. This story follows the lane from its first crossing to the end of the trade in 1815.",
- "outcome": "The route ran until 1815, a lifeline for Spain's Pacific colony and an early link between all the inhabited continents.",
- "uncertainty": "No source traces the sea tracks, so all of them are reconstructed from the named landmarks: the Cebu to San Bernardino Strait leg, the track north to 38 degrees and across, the California landfall to Acapulco, the westbound low-latitude track via Guam, the Fujian to Manila lane and the China Road line. The Oregon and Japan wreck positions, the Cavendish capture off Baja California and the Monterey call are approximate. The date of departure from Cebu is inferred from the 129-day passage ending on 8 October 1565.",
+ "intro": "For two and a half centuries a Spanish ship crossed the Pacific every year, and sometimes two. The Manila galleons linked Acapulco in New Spain with Manila in the Philippines, and through Manila with the merchants of Fujian. The route was opened in 1565 when Andres de Urdaneta found the return passage that earlier Spanish expeditions had failed to find, climbing north on the Kuroshio to the westerlies. New World silver went west; Chinese silk and porcelain, Asian spices and many other goods came east and were carried across Mexico to the Atlantic. Most galleons were built at Cavite, crewed largely by Filipinos, and hunted by English and Dutch raiders. This story follows the lane from its first crossing to the end of the trade in 1815.",
+ "outcome": "The route ran until 1815, the main link between the Philippines and Mexico City, and an early instance of a trade connecting all the world's continents.",
+ "uncertainty": "The sea tracks are reconstructed from the named landmarks: the Cebu to San Bernardino Strait leg, the track north to 38 degrees and across, the California landfall to Acapulco, the westbound low-latitude track via Guam, the Fujian to Manila lane and the China Road line. The Oregon and Japan wreck positions, the Cavendish capture off Baja California and the Monterey call are approximate. Accounts of the San Pedro differ: one has Urdaneta commanding the ship; another names Legazpi's seventeen-year-old grandson, Felipe de Salcedo, as commander, with Urdaneta as chief advisor. One says most of the crew died on the voyage, for which they had not been sufficiently provisioned; the other says the ship carried food and water for up to nine months, and that on arrival most of the crew had scurvy and only 18 were strong enough to sail her. The San Diego is recorded as sunk in Manila Bay, in a battle named after Fortune Island. Records credit the 1762 capture of the Nuestra Senora de la Santisima Trinidad both to HMS Panther and HMS Argo and, separately, to Samuel Cornish; whether these describe one capture or two is unclear. The action is described as fought in the San Bernardino Strait, and also as starting there and ending off the coast of Cavite. Manila's capture is dated to October 1762, though one account has it falling just as the Trinidad left port in early September.",
  "legend": [
   {
    "swatch": "#1d4ed8",
@@ -49,6 +49,36 @@
   {
    "title": "Manila galleon — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Manila_galleon",
+   "kind": "web"
+  },
+  {
+   "title": "Andrés de Urdaneta — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Andr%C3%A9s_de_Urdaneta",
+   "kind": "web"
+  },
+  {
+   "title": "Spanish East Indies — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spanish_East_Indies",
+   "kind": "web"
+  },
+  {
+   "title": "Olivier van Noort — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Olivier_van_Noort",
+   "kind": "web"
+  },
+  {
+   "title": "Action of 30 October 1762 — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Action_of_30_October_1762",
+   "kind": "web"
+  },
+  {
+   "title": "Mexican War of Independence — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mexican_War_of_Independence",
+   "kind": "web"
+  },
+  {
+   "title": "Kuroshio Current — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kuroshio_Current",
    "kind": "web"
   }
  ],
@@ -158,13 +188,13 @@
    "kind": "port",
    "label": "Cavite shipyards",
    "at": [
-    120.867,
-    14.267
+    120.9,
+    14.483
    ],
    "active": false,
    "entity": {
-    "name": "Cavite",
-    "wikidata": "Q13785"
+    "name": "Cavite City",
+    "wikidata": "Q1482"
    }
   },
   {
@@ -266,9 +296,24 @@
     12.649
    ],
    "entity": {
-    "name": "Action of 30 October 1762"
+    "name": "Action of 30 October 1762",
+    "wikidata": "Q4677343"
    },
    "active": false
+  },
+  {
+   "id": "santa-ana",
+   "kind": "site",
+   "label": "Santa Ana taken, 1587 (approx.)",
+   "at": [
+    -110.6,
+    22.5
+   ],
+   "entity": {
+    "name": "Capture of the Santa Ana"
+   },
+   "active": false,
+   "conjectural": true
   },
   {
    "id": "san-diego",
@@ -322,16 +367,16 @@
      10.293
     ],
     [
-     123.901,
-     10.7965
+     124.15,
+     10.55
     ],
     [
-     123.9,
-     11.3
+     124.2,
+     11.2
     ],
     [
-     124.0691,
-     11.9746
+     124.25,
+     11.9
     ],
     [
      124.239,
@@ -838,116 +883,144 @@
      33.4
     ],
     [
-     -117.8175,
-     32.7074
+     -117.9973,
+     32.8006
     ],
     [
-     -117.244,
-     32.0122
+     -117.6,
+     32.2
     ],
     [
-     -116.6792,
-     31.3144
+     -117.2622,
+     31.5675
     ],
     [
-     -116.1227,
-     30.6142
+     -116.9289,
+     30.9342
     ],
     [
-     -115.5742,
-     29.9117
+     -116.6,
+     30.3
     ],
     [
-     -115.0334,
-     29.2069
+     -116.2617,
+     29.5342
     ],
     [
-     -114.5,
-     28.5
+     -115.9284,
+     28.7675
     ],
     [
-     -113.9003,
-     27.8057
+     -115.6,
+     28.0
     ],
     [
-     -113.3081,
-     27.1089
+     -115.1625,
+     27.468
     ],
     [
-     -112.7234,
-     26.4097
+     -114.7292,
+     26.9347
     ],
     [
-     -112.1457,
-     25.708
+     -114.3,
+     26.4
     ],
     [
-     -111.5747,
-     25.0042
+     -113.7607,
+     25.7353
     ],
     [
-     -111.0103,
-     24.2981
+     -113.2275,
+     25.0686
     ],
     [
-     -110.4522,
-     23.5901
+     -112.7,
+     24.4
+    ],
+    [
+     -112.1693,
+     23.9277
+    ],
+    [
+     -111.6424,
+     23.4535
+    ],
+    [
+     -111.1194,
+     22.9776
+    ],
+    [
+     -110.6,
+     22.5
     ],
     [
      -109.9,
-     22.88
+     22.7
     ],
     [
-     -108.9728,
-     22.6144
+     -109.0337,
+     22.4491
     ],
     [
-     -108.0491,
-     22.3436
+     -108.1705,
+     22.1935
     ],
     [
-     -107.1291,
-     22.0675
+     -107.3105,
+     21.9334
     ],
     [
-     -106.2128,
-     21.7862
+     -106.4537,
+     21.6689
     ],
     [
-     -105.3,
-     21.5
+     -105.6,
+     21.4
     ],
     [
-     -104.7397,
-     20.921
+     -105.8007,
+     20.9001
     ],
     [
-     -104.1837,
-     20.3401
+     -106.0,
+     20.4
     ],
     [
-     -103.6319,
-     19.7576
+     -105.4977,
+     19.6507
     ],
     [
-     -103.0841,
-     19.1733
+     -105.0,
+     18.9
     ],
     [
-     -102.5402,
-     18.5874
+     -104.3302,
+     18.5023
     ],
     [
-     -102.0,
-     18.0
+     -103.6636,
+     18.1023
     ],
     [
-     -101.2927,
-     17.6235
+     -103.0,
+     17.7
     ],
     [
-     -100.5884,
-     17.2445
+     -102.3316,
+     17.4689
+    ],
+    [
+     -101.665,
+     17.2355
+    ],
+    [
+     -101.0,
+     17.0
+    ],
+    [
+     -100.4433,
+     16.9323
     ],
     [
      -99.887,
@@ -1580,28 +1653,52 @@
      12.649
     ],
     [
-     123.7197,
-     12.725
+     124.0,
+     12.47
     ],
     [
-     123.2,
-     12.8
+     123.6,
+     12.78
     ],
     [
-     122.5513,
-     13.3008
+     123.1,
+     12.62
     ],
     [
-     121.9,
-     13.8
+     122.5,
+     12.85
     ],
     [
-     121.384,
-     14.034
+     122.0,
+     13.05
     ],
     [
-     120.867,
-     14.267
+     121.6,
+     13.3
+    ],
+    [
+     121.2,
+     13.52
+    ],
+    [
+     120.9,
+     13.58
+    ],
+    [
+     120.55,
+     13.7
+    ],
+    [
+     120.4,
+     14.1
+    ],
+    [
+     120.6,
+     14.32
+    ],
+    [
+     120.9,
+     14.483
     ]
    ],
    "active": false,
@@ -1634,36 +1731,52 @@
      21.5
     ],
     [
-     119.7428,
-     20.7002
+     119.6611,
+     20.76
     ],
     [
-     119.8842,
-     19.9003
+     119.7217,
+     20.0201
     ],
     [
-     120.0241,
-     19.1003
+     119.7816,
+     19.2801
     ],
     [
-     120.1627,
-     18.3002
+     119.8411,
+     18.54
     ],
     [
-     120.3,
-     17.5
+     119.9,
+     17.8
     ],
     [
-     120.4181,
-     16.7543
+     119.6992,
+     17.0501
     ],
     [
-     120.5352,
-     16.0086
+     119.5,
+     16.3
     ],
     [
-     120.6515,
-     15.2628
+     119.6003,
+     15.65
+    ],
+    [
+     119.7,
+     15.0
+    ],
+    [
+     120.0255,
+     14.6502
+    ],
+    [
+     120.35,
+     14.3
+    ],
+    [
+     120.6,
+     14.32
     ],
     [
      120.767,
@@ -1769,7 +1882,7 @@
    "id": "tornaviaje",
    "title": "Cebu, and a return nobody had found",
    "time": "June 1565",
-   "narrative": "In 1565 Spain held a foothold in the Philippines but no way home. Magellan's crossing in 1521 had run with the trade winds, and later ships sent east from the islands, in 1529 and 1543, had failed to find a wind to carry them back. Miguel Lopez de Legazpi's expedition, sailing from New Spain in 1564, now needed a return track. The Augustinian navigator Andres de Urdaneta reasoned that the Pacific might turn in a great gyre, as the Atlantic does. His ship, the San Pedro, left the central Philippines about the start of June, 129 days before Acapulco.",
+   "narrative": "In 1565 Spain held a foothold in the Philippines but no way home. Magellan's crossing in 1521 had run with the trade winds, and later ships sent east from the islands, in 1529 and 1543, had failed to find a wind to carry them back. Miguel Lopez de Legazpi's expedition, sailing from New Spain in 1564, had set up a fortified settlement on Cebu and now needed a return track. The Augustinian navigator Andres de Urdaneta reasoned that the Pacific trade winds might move in a gyre, as the Atlantic winds did. On his advice the San Pedro left Cebu on 1 June 1565, a good time to catch the south-west monsoon and avoid the typhoons of later in the season.",
    "positions": {
     "san-pedro": {
      "at": [
@@ -1788,8 +1901,16 @@
        10.293
       ],
       [
-       123.9,
-       11.3
+       124.15,
+       10.55
+      ],
+      [
+       124.2,
+       11.2
+      ],
+      [
+       124.25,
+       11.9
       ],
       [
        124.239,
@@ -1847,28 +1968,32 @@
        10.293
       ],
       [
-       123.9013,
-       10.6287
+       124.15,
+       10.55
       ],
       [
-       123.9007,
-       10.9643
+       124.175,
+       10.875
       ],
       [
-       123.9,
-       11.3
+       124.2,
+       11.2
       ],
       [
-       123.9844,
-       11.6373
+       124.225,
+       11.55
       ],
       [
-       124.0691,
-       11.9746
+       124.25,
+       11.9
       ],
       [
-       124.1539,
-       12.3118
+       124.2463,
+       12.1497
+      ],
+      [
+       124.2427,
+       12.3993
       ],
       [
        124.239,
@@ -1920,7 +2045,7 @@
    "id": "north-38",
    "title": "North to the 38th parallel",
    "time": "July to September 1565",
-   "narrative": "Instead of heading east along the equator, where the winds blow against a ship, Urdaneta turned north. Riding the Kuroshio, the warm current that flows up past Taiwan and Japan, the San Pedro climbed as far as the 38th parallel, level with the east coast of Japan, until it met the westerlies. These carried it across the empty north Pacific. The crew had not been provisioned for so long a voyage, and most of them died on the way. Alonso de Arellano, who had taken a more southerly route in a different ship, had already reached Mexico ahead of him.",
+   "narrative": "Instead of trying to sail east against the trade winds, Urdaneta turned north. Riding the Kuroshio, the warm current that flows north along the western side of the Pacific, the San Pedro climbed as far as the 38th parallel, level with the east coast of Japan, until it met the westerlies. These carried it across the north Pacific. The long crossing took a heavy toll on the crew. Alonso de Arellano, who had taken a more southerly route in a different ship, had already reached Mexico ahead of him, landing at Barra de Navidad in August.",
    "positions": {
     "san-pedro": {
      "at": [
@@ -2024,28 +2149,32 @@
        10.293
       ],
       [
-       123.9013,
-       10.6287
+       124.15,
+       10.55
       ],
       [
-       123.9007,
-       10.9643
+       124.175,
+       10.875
       ],
       [
-       123.9,
-       11.3
+       124.2,
+       11.2
       ],
       [
-       123.9844,
-       11.6373
+       124.225,
+       11.55
       ],
       [
-       124.0691,
-       11.9746
+       124.25,
+       11.9
       ],
       [
-       124.1539,
-       12.3118
+       124.2463,
+       12.1497
+      ],
+      [
+       124.2427,
+       12.3993
       ],
       [
        124.239,
@@ -3278,8 +3407,8 @@
   {
    "id": "landfall",
    "title": "California coast and Acapulco",
-   "time": "October 1565",
-   "narrative": "The San Pedro made landfall near Santa Catalina Island on the California coast, then followed the shore south past the tip of Baja California and on to San Blas and Acapulco, where it arrived on 8 October 1565. The crossing had taken 129 days. The voyage settled the question that had defeated the expeditions of the previous forty years: there was a loop, outward along low latitudes with the trade winds and home along high ones with the westerlies. Every galleon sailed it for the next 250 years. The exact track beyond the named landmarks is reconstructed.",
+   "time": "September to October 1565",
+   "narrative": "The San Pedro sighted Santa Catalina Island off California on 18 September, then followed the shore south past the tip of Baja California and on to San Blas and Acapulco, where it arrived on 8 October 1565. The crossing had taken 129 days. The voyage settled the question that had defeated earlier expeditions: there was a loop, outward along low latitudes with the trade winds and home along high ones with the westerlies. Galleons sailed that loop until 1815, though by the 18th century navigators knew that a less northerly track was enough as they neared the American coast.",
    "positions": {
     "san-pedro": {
      "at": [
@@ -3302,20 +3431,52 @@
        33.4
       ],
       [
-       -114.5,
-       28.5
+       -117.6,
+       32.2
+      ],
+      [
+       -116.6,
+       30.3
+      ],
+      [
+       -115.6,
+       28.0
+      ],
+      [
+       -114.3,
+       26.4
+      ],
+      [
+       -112.7,
+       24.4
+      ],
+      [
+       -110.6,
+       22.5
       ],
       [
        -109.9,
-       22.88
+       22.7
       ],
       [
-       -105.3,
-       21.5
+       -105.6,
+       21.4
       ],
       [
-       -102.0,
-       18.0
+       -106.0,
+       20.4
+      ],
+      [
+       -105.0,
+       18.9
+      ],
+      [
+       -103.0,
+       17.7
+      ],
+      [
+       -101.0,
+       17.0
       ],
       [
        -99.887,
@@ -3327,7 +3488,11 @@
    ],
    "date": {
     "year": 1565,
-    "month": 10
+    "month": 9,
+    "end": {
+     "year": 1565,
+     "month": 10
+    }
    },
    "camera": {
     "center": [
@@ -3362,28 +3527,32 @@
        10.293
       ],
       [
-       123.9013,
-       10.6287
+       124.15,
+       10.55
       ],
       [
-       123.9007,
-       10.9643
+       124.175,
+       10.875
       ],
       [
-       123.9,
-       11.3
+       124.2,
+       11.2
       ],
       [
-       123.9844,
-       11.6373
+       124.225,
+       11.55
       ],
       [
-       124.0691,
-       11.9746
+       124.25,
+       11.9
       ],
       [
-       124.1539,
-       12.3118
+       124.2463,
+       12.1497
+      ],
+      [
+       124.2427,
+       12.3993
       ],
       [
        124.239,
@@ -4610,284 +4779,304 @@
        33.4
       ],
       [
-       -118.159,
-       33.1152
+       -118.198,
+       33.1005
       ],
       [
-       -117.9197,
-       32.8298
+       -117.9973,
+       32.8006
       ],
       [
-       -117.6818,
-       32.5441
+       -117.798,
+       32.5005
       ],
       [
-       -117.4454,
-       32.2579
+       -117.6,
+       32.2
       ],
       [
-       -117.2106,
-       31.9712
+       -117.4305,
+       31.8839
       ],
       [
-       -116.9772,
-       31.6841
+       -117.2622,
+       31.5675
       ],
       [
-       -116.7452,
-       31.3967
+       -117.095,
+       31.251
       ],
       [
-       -116.5147,
-       31.1087
+       -116.9289,
+       30.9342
       ],
       [
-       -116.2855,
-       30.8204
+       -116.7639,
+       30.6172
       ],
       [
-       -116.0578,
-       30.5317
+       -116.6,
+       30.3
       ],
       [
-       -115.8314,
-       30.2426
+       -116.4544,
+       29.9719
       ],
       [
-       -115.6063,
-       29.9531
+       -116.3097,
+       29.6436
       ],
       [
-       -115.3825,
-       29.6632
+       -116.1659,
+       29.3152
       ],
       [
-       -115.16,
-       29.3729
+       -116.0231,
+       28.9866
       ],
       [
-       -114.9387,
-       29.0823
+       -115.8812,
+       28.6579
       ],
       [
-       -114.7188,
-       28.7913
+       -115.7402,
+       28.329
       ],
       [
-       -114.5,
-       28.5
+       -115.6,
+       28.0
       ],
       [
-       -114.2592,
-       28.2226
+       -115.3807,
+       27.7342
       ],
       [
-       -114.0196,
-       27.9448
+       -115.1625,
+       27.468
       ],
       [
-       -113.7812,
-       27.6666
+       -114.9453,
+       27.2015
       ],
       [
-       -113.5441,
-       27.3879
+       -114.7292,
+       26.9347
       ],
       [
-       -113.3081,
-       27.1089
+       -114.5141,
+       26.6675
       ],
       [
-       -113.0734,
-       26.8295
+       -114.3,
+       26.4
       ],
       [
-       -112.8398,
-       26.5497
+       -114.0681,
+       26.1154
       ],
       [
-       -112.6073,
-       26.2695
+       -113.8374,
+       25.8304
       ],
       [
-       -112.3759,
-       25.989
+       -113.6078,
+       25.545
       ],
       [
-       -112.1457,
-       25.708
+       -113.3792,
+       25.2593
       ],
       [
-       -111.9165,
-       25.4268
+       -113.1518,
+       24.9732
       ],
       [
-       -111.6884,
-       25.1451
+       -112.9254,
+       24.6868
       ],
       [
-       -111.4613,
-       24.8631
+       -112.7,
+       24.4
       ],
       [
-       -111.2353,
-       24.5808
+       -112.4342,
+       24.1641
       ],
       [
-       -111.0103,
-       24.2981
+       -112.1693,
+       23.9277
       ],
       [
-       -110.7863,
-       24.0152
+       -111.9054,
+       23.6908
       ],
       [
-       -110.5633,
-       23.7318
+       -111.6424,
+       23.4535
       ],
       [
-       -110.3413,
-       23.4482
+       -111.3804,
+       23.2158
       ],
       [
-       -110.1202,
-       23.1643
+       -111.1194,
+       22.9776
+      ],
+      [
+       -110.8592,
+       22.739
+      ],
+      [
+       -110.6,
+       22.5
+      ],
+      [
+       -110.2503,
+       22.6004
       ],
       [
        -109.9,
-       22.88
+       22.7
       ],
       [
-       -109.5429,
-       22.7785
+       -109.5386,
+       22.596
       ],
       [
-       -109.1864,
-       22.6762
+       -109.1778,
+       22.4912
       ],
       [
-       -108.8304,
-       22.5731
+       -108.8176,
+       22.3856
       ],
       [
-       -108.475,
-       22.4692
+       -108.4579,
+       22.2792
       ],
       [
-       -108.1201,
-       22.3646
+       -108.0987,
+       22.172
       ],
       [
-       -107.7657,
-       22.2592
+       -107.7401,
+       22.064
       ],
       [
-       -107.4118,
-       22.153
+       -107.3821,
+       21.9553
       ],
       [
-       -107.0585,
-       22.046
+       -107.0245,
+       21.8458
       ],
       [
-       -106.7058,
-       21.9383
+       -106.6676,
+       21.7355
       ],
       [
-       -106.3535,
-       21.8298
+       -106.3112,
+       21.6244
       ],
       [
-       -106.0018,
-       21.7206
+       -105.9553,
+       21.5126
       ],
       [
-       -105.6506,
-       21.6107
+       -105.6,
+       21.4
       ],
       [
-       -105.3,
-       21.5
+       -105.7339,
+       21.0668
       ],
       [
-       -105.0593,
-       21.2521
+       -105.8673,
+       20.7334
       ],
       [
-       -104.8195,
-       21.0038
+       -106.0,
+       20.4
       ],
       [
-       -104.5804,
-       20.7552
+       -105.7985,
+       20.1004
       ],
       [
-       -104.3421,
-       20.5063
+       -105.5977,
+       19.8007
       ],
       [
-       -104.1046,
-       20.257
+       -105.3978,
+       19.5007
       ],
       [
-       -103.8679,
-       20.0074
+       -105.1985,
+       19.2004
       ],
       [
-       -103.6319,
-       19.7576
+       -105.0,
+       18.9
       ],
       [
-       -103.3966,
-       19.5074
+       -104.7126,
+       18.7299
       ],
       [
-       -103.1621,
-       19.2569
+       -104.4257,
+       18.5593
       ],
       [
-       -102.9283,
-       19.0061
+       -104.1395,
+       18.3883
       ],
       [
-       -102.6952,
-       18.755
+       -103.8538,
+       18.2168
       ],
       [
-       -102.4628,
-       18.5036
+       -103.5686,
+       18.045
       ],
       [
-       -102.2311,
-       18.2519
+       -103.284,
+       17.8727
       ],
       [
-       -102.0,
-       18.0
+       -103.0,
+       17.7
       ],
       [
-       -101.6965,
-       17.8389
+       -102.6656,
+       17.5847
       ],
       [
-       -101.3936,
-       17.6774
+       -102.3316,
+       17.4689
       ],
       [
-       -101.0912,
-       17.5154
+       -101.9981,
+       17.3525
       ],
       [
-       -100.7894,
-       17.353
+       -101.665,
+       17.2355
       ],
       [
-       -100.488,
-       17.1901
+       -101.3323,
+       17.118
       ],
       [
-       -100.1873,
-       17.0268
+       -101.0,
+       17.0
+      ],
+      [
+       -100.6288,
+       16.955
+      ],
+      [
+       -100.2578,
+       16.9093
       ],
       [
        -99.887,
@@ -4904,15 +5093,15 @@
    "id": "manila-terminus",
    "title": "Manila becomes the western end",
    "time": "1571",
-   "narrative": "Manila was founded as a Spanish city in 1571 and soon replaced Cebu as the colony's centre. The Chinese goods that fed the trade arrived there, and the galleons were built in the yards at Cavite on Manila Bay from Philippine hardwood, with Manila hemp for rigging. Crews were mostly Filipino. Spaniards, many of them Basque, held the officers' posts. The westbound track left Acapulco in spring, ran along the low latitudes, called at the Mariana Islands and threaded the San Bernardino Strait to Cavite by June or July, completing the annual circuit.",
+   "narrative": "In 1571 the Spaniards captured Maynila and renamed it Manila, which then became the seat of government in place of Cebu. The Chinese goods that fed the trade arrived there, and most galleons were built in the yards at Cavite on Manila Bay from Philippine hardwood, with Manila hemp for rigging. Crews were mostly Filipino. Spaniards, many of them Basque, held the officers' posts. The westbound track from Acapulco ran along the low latitudes, called at the Mariana Islands and threaded the San Bernardino Strait to anchor off Cavite by June or July, completing the annual circuit.",
    "positions": {
     "san-pedro": {
      "state": "hidden"
     },
     "galleon-w": {
      "at": [
-      120.867,
-      14.267
+      120.9,
+      14.483
      ]
     }
    },
@@ -4970,16 +5159,52 @@
        12.649
       ],
       [
-       123.2,
-       12.8
+       124.0,
+       12.47
       ],
       [
-       121.9,
-       13.8
+       123.6,
+       12.78
       ],
       [
-       120.867,
-       14.267
+       123.1,
+       12.62
+      ],
+      [
+       122.5,
+       12.85
+      ],
+      [
+       122.0,
+       13.05
+      ],
+      [
+       121.6,
+       13.3
+      ],
+      [
+       121.2,
+       13.52
+      ],
+      [
+       120.9,
+       13.58
+      ],
+      [
+       120.55,
+       13.7
+      ],
+      [
+       120.4,
+       14.1
+      ],
+      [
+       120.6,
+       14.32
+      ],
+      [
+       120.9,
+       14.483
       ]
      ],
      "conjectural": true
@@ -5003,8 +5228,8 @@
      "show": false
     },
     {
-     "name": "Cavite",
-     "wikidata": "Q13785",
+     "name": "Cavite City",
+     "wikidata": "Q1482",
      "role": "shipyard and port"
     },
     {
@@ -6523,52 +6748,84 @@
        12.649
       ],
       [
-       123.8928,
-       12.6998
+       124.0,
+       12.47
       ],
       [
-       123.5465,
-       12.7501
+       123.8001,
+       12.6251
       ],
       [
-       123.2,
-       12.8
+       123.6,
+       12.78
       ],
       [
-       122.9409,
-       13.0005
+       123.3499,
+       12.7001
       ],
       [
-       122.6813,
-       13.2008
+       123.1,
+       12.62
       ],
       [
-       122.4213,
-       13.4008
+       122.8001,
+       12.7352
       ],
       [
-       122.1609,
-       13.6005
+       122.5,
+       12.85
       ],
       [
-       121.9,
-       13.8
+       122.2501,
+       12.9501
       ],
       [
-       121.6421,
-       13.9172
+       122.0,
+       13.05
       ],
       [
-       121.384,
-       14.034
+       121.8001,
+       13.1751
       ],
       [
-       121.1256,
-       14.1507
+       121.6,
+       13.3
       ],
       [
-       120.867,
-       14.267
+       121.4001,
+       13.4101
+      ],
+      [
+       121.2,
+       13.52
+      ],
+      [
+       120.9,
+       13.58
+      ],
+      [
+       120.725,
+       13.6401
+      ],
+      [
+       120.55,
+       13.7
+      ],
+      [
+       120.4751,
+       13.9
+      ],
+      [
+       120.4,
+       14.1
+      ],
+      [
+       120.6,
+       14.32
+      ],
+      [
+       120.9,
+       14.483
       ]
      ]
     },
@@ -6584,21 +6841,21 @@
    "id": "pirates",
    "title": "Drake and Cavendish on the coast",
    "time": "1587",
-   "narrative": "The galleons carried silver out and silk back, which made them targets. Francis Drake reached the California coast in 1579 after taking a Spanish ship bound for Manila, hoping to catch a returning galleon. He failed, but left an English claim somewhere on the northern coast, taken today to be Drakes Bay. In 1587 Thomas Cavendish was luckier and took the Santa Ana off Baja California. The Spaniards charted Morro Bay that year and Drakes Bay and Monterey Bay in 1594. The galleons otherwise kept well offshore, and for two centuries none found the Golden Gate.",
+   "narrative": "The galleons carried silver out and silk back, which made them targets. Francis Drake reached the California coast in 1579 after taking a Spanish ship bound for Manila, hoping to catch a returning galleon. He failed, but left an English claim somewhere on the northern coast, taken today to be Drakes Bay. In 1587 Thomas Cavendish was luckier and took the Santa Ana off Baja California. The Spaniards found Morro Bay that year and Drakes Bay and Monterey Bay in 1594. The galleons otherwise kept well offshore, and for two centuries none found the Golden Gate.",
    "positions": {
     "galleon-w": {
      "state": "hidden"
     },
     "galleon-e": {
      "at": [
-      -109.9,
-      22.88
+      -110.6,
+      22.5
      ]
     },
     "cavendish": {
      "at": [
-      -109.9,
-      22.88
+      -110.6,
+      22.5
      ]
     }
    },
@@ -6612,12 +6869,28 @@
        33.4
       ],
       [
-       -114.5,
-       28.5
+       -117.6,
+       32.2
       ],
       [
-       -109.9,
-       22.88
+       -116.6,
+       30.3
+      ],
+      [
+       -115.6,
+       28.0
+      ],
+      [
+       -114.3,
+       26.4
+      ],
+      [
+       -112.7,
+       24.4
+      ],
+      [
+       -110.6,
+       22.5
       ]
      ],
      "conjectural": true
@@ -6627,24 +6900,14 @@
      "type": "attack",
      "path": [
       [
-       -112.5,
-       25.0
+       -111.8,
+       21.9
       ],
       [
-       -109.9,
-       22.88
+       -110.6,
+       22.5
       ]
      ]
-    }
-   ],
-   "notes": [
-    {
-     "at": [
-      -112.340301,
-      20.631699
-     ],
-     "text": "Santa Ana taken, 1587",
-     "kind": "capture"
     }
    ],
    "date": {
@@ -6666,6 +6929,9 @@
    ],
    "features": {
     "cabo": {
+     "active": true
+    },
+    "santa-ana": {
      "active": true,
      "state": "captured",
      "by": "eng"
@@ -6711,8 +6977,24 @@
        21.5
       ],
       [
-       120.3,
-       17.5
+       119.9,
+       17.8
+      ],
+      [
+       119.5,
+       16.3
+      ],
+      [
+       119.7,
+       15.0
+      ],
+      [
+       120.35,
+       14.3
+      ],
+      [
+       120.6,
+       14.32
       ],
       [
        120.767,
@@ -6783,6 +7065,9 @@
     "cabo": {
      "active": false
     },
+    "santa-ana": {
+     "active": false
+    },
     "lane-fujian": {
      "active": true,
      "line": [
@@ -6831,84 +7116,100 @@
        21.5
       ],
       [
-       119.6597,
-       21.1668
+       119.6279,
+       21.1637
       ],
       [
-       119.7191,
-       20.8335
+       119.6556,
+       20.8273
       ],
       [
-       119.7783,
-       20.5003
+       119.6832,
+       20.491
       ],
       [
-       119.8372,
-       20.167
+       119.7107,
+       20.1546
       ],
       [
-       119.8959,
-       19.8337
+       119.7381,
+       19.8182
       ],
       [
-       119.9543,
-       19.5003
+       119.7653,
+       19.4819
       ],
       [
-       120.0125,
-       19.167
+       119.7925,
+       19.1455
       ],
       [
-       120.0705,
-       18.8336
+       119.8195,
+       18.8091
       ],
       [
-       120.1282,
-       18.5002
+       119.8465,
+       18.4728
       ],
       [
-       120.1857,
-       18.1668
+       119.8733,
+       18.1364
       ],
       [
-       120.2429,
-       17.8334
+       119.9,
+       17.8
       ],
       [
-       120.3,
-       17.5
+       119.8195,
+       17.5001
       ],
       [
-       120.3526,
-       17.1686
+       119.7392,
+       17.2001
       ],
       [
-       120.405,
-       16.8372
+       119.6592,
+       16.9001
       ],
       [
-       120.4572,
-       16.5058
+       119.5795,
+       16.6001
       ],
       [
-       120.5093,
-       16.1743
+       119.5,
+       16.3
       ],
       [
-       120.5612,
-       15.8429
+       119.5502,
+       15.975
       ],
       [
-       120.6129,
-       15.5114
+       119.6003,
+       15.65
       ],
       [
-       120.6644,
-       15.18
+       119.6502,
+       15.325
       ],
       [
-       120.7158,
-       14.8485
+       119.7,
+       15.0
+      ],
+      [
+       119.9171,
+       14.7669
+      ],
+      [
+       120.1338,
+       14.5335
+      ],
+      [
+       120.35,
+       14.3
+      ],
+      [
+       120.6,
+       14.32
       ],
       [
        120.767,
@@ -7014,9 +7315,9 @@
   },
   {
    "id": "wrecks",
-   "title": "Storm, shoal and a wreck on the Oregon coast",
+   "title": "Wrecks from the Philippines to Oregon",
    "time": "1596 to 1693",
-   "narrative": "The crossing was dangerous. Between 1576 and 1798 twenty galleons were lost inside the Philippine archipelago alone, and in 1596 the San Felipe was wrecked in Japan. Overloaded holds, with goods on deck and barges in tow, slowed ships and raised the odds of disaster. Around 1693 a galleon, probably the Santo Cristo de Burgos, is believed to have broken up on the Oregon coast, the so-called Beeswax wreck, remembered in the oral histories of the Tillamook and Clatsop. The positions shown are approximate. Hawaiian tradition of a lost ship, the Konaliloha, is not placed.",
+   "narrative": "The crossing was dangerous. Between 1576 and 1798 twenty galleons were lost inside the Philippine archipelago alone, and in 1596 the San Felipe was wrecked in Japan. Overloaded holds, with goods on deck and barges in tow, slowed ships and raised the odds of disaster. Around 1693 a galleon, probably the Santo Cristo de Burgos, is believed to have broken up on the Oregon coast, the so-called Beeswax wreck, remembered in the oral histories of the Tillamook and Clatsop. A Hawaiian oral tradition tells of a ship named the Konaliloha, believed to be a Manila galleon, wrecked off the west coast of Hawaii Island sometime in the 16th century, whose survivors married into Hawaiian families.",
    "positions": {
     "junk": {
      "state": "hidden"
@@ -7066,9 +7367,10 @@
    "id": "san-diego",
    "title": "Van Noort at Manila Bay",
    "time": "December 1600",
-   "narrative": "War reached the Philippines end of the route too. In 1600 the Dutch commander Oliver van Noort, who had come round South America, met the galleon San Diego in Manila Bay, and the Spanish ship was sunk. Of the 108 vessels that served as Manila galleons between 1565 and 1815, 26 were captured or sunk by an enemy in wartime. The protection of an armada, approved in 1593, was only partial, and Dutch and English raiders returned again and again as the Spanish monopoly grew rich.",
+   "narrative": "War reached the Philippines end of the route too. The Dutch captain Olivier van Noort, who had sailed through the Strait of Magellan, berthed his two remaining ships near Corregidor Island at Manila Bay in November and December 1600 and attacked Spanish ships on the route to and from Manila. In the naval combat of Fortune Island on 14 December 1600 the Spanish lost their flagship, the galleon San Diego, but captured the Dutch Eendracht, and Van Noort had to leave the Philippines. Of the 108 vessels that served as Manila galleons between 1565 and 1815, 26 were captured or sunk by an enemy in wartime.",
    "date": {
-    "year": 1600
+    "year": 1600,
+    "month": 12
    },
    "camera": {
     "center": [
@@ -7087,6 +7389,11 @@
      "name": "Manila Bay",
      "wikidata": "Q676154",
      "role": "site of the sinking"
+    },
+    {
+     "name": "Olivier van Noort",
+     "wikidata": "Q962732",
+     "role": "Dutch commander"
     },
     {
      "name": "Spanish East Indies",
@@ -7111,9 +7418,20 @@
    "id": "anson",
    "title": "Rogers, Anson and the registered ships",
    "time": "1709 to 1743",
-   "narrative": "British naval raiders took up the hunt in the 18th century. Woodes Rogers captured the Nuestra Senora de la Encarnacion in 1709, and in 1743 George Anson took the Nuestra Senora de la Covadonga. In 1740 the Spanish crown, as part of the Bourbon Reforms, began allowing registered ships, the navios de registro, to sail alone outside the galleon convoy; they were quicker and slipped past the Royal Navy more easily. The galleon system carried on beside them for decades. Neither capture position is given in the article, so none is drawn.",
+   "narrative": "British raiders took up the hunt in the 18th century. Woodes Rogers captured the Nuestra Senora de la Encarnacion in 1709, and in 1743 George Anson took the Nuestra Senora de la Covadonga. In 1740 the Spanish crown, as part of the Bourbon Reforms, began allowing registered ships, the navios de registro, to sail alone outside the galleon convoy; they were more efficient and better able to avoid capture by the Royal Navy, though they did not at once replace the galleon system.",
+   "positions": {
+    "galleon-e": {
+     "at": [
+      -109.9,
+      22.88
+     ]
+    }
+   },
    "date": {
-    "year": 1743
+    "year": 1709,
+    "end": {
+     "year": 1743
+    }
    },
    "camera": {
     "center": [
@@ -7140,28 +7458,32 @@
        10.293
       ],
       [
-       123.9013,
-       10.6287
+       124.15,
+       10.55
       ],
       [
-       123.9007,
-       10.9643
+       124.175,
+       10.875
       ],
       [
-       123.9,
-       11.3
+       124.2,
+       11.2
       ],
       [
-       123.9844,
-       11.6373
+       124.225,
+       11.55
       ],
       [
-       124.0691,
-       11.9746
+       124.25,
+       11.9
       ],
       [
-       124.1539,
-       12.3118
+       124.2463,
+       12.1497
+      ],
+      [
+       124.2427,
+       12.3993
       ],
       [
        124.239,
@@ -8388,284 +8710,304 @@
        33.4
       ],
       [
-       -118.159,
-       33.1152
+       -118.198,
+       33.1005
       ],
       [
-       -117.9197,
-       32.8298
+       -117.9973,
+       32.8006
       ],
       [
-       -117.6818,
-       32.5441
+       -117.798,
+       32.5005
       ],
       [
-       -117.4454,
-       32.2579
+       -117.6,
+       32.2
       ],
       [
-       -117.2106,
-       31.9712
+       -117.4305,
+       31.8839
       ],
       [
-       -116.9772,
-       31.6841
+       -117.2622,
+       31.5675
       ],
       [
-       -116.7452,
-       31.3967
+       -117.095,
+       31.251
       ],
       [
-       -116.5147,
-       31.1087
+       -116.9289,
+       30.9342
       ],
       [
-       -116.2855,
-       30.8204
+       -116.7639,
+       30.6172
       ],
       [
-       -116.0578,
-       30.5317
+       -116.6,
+       30.3
       ],
       [
-       -115.8314,
-       30.2426
+       -116.4544,
+       29.9719
       ],
       [
-       -115.6063,
-       29.9531
+       -116.3097,
+       29.6436
       ],
       [
-       -115.3825,
-       29.6632
+       -116.1659,
+       29.3152
       ],
       [
-       -115.16,
-       29.3729
+       -116.0231,
+       28.9866
       ],
       [
-       -114.9387,
-       29.0823
+       -115.8812,
+       28.6579
       ],
       [
-       -114.7188,
-       28.7913
+       -115.7402,
+       28.329
       ],
       [
-       -114.5,
-       28.5
+       -115.6,
+       28.0
       ],
       [
-       -114.2592,
-       28.2226
+       -115.3807,
+       27.7342
       ],
       [
-       -114.0196,
-       27.9448
+       -115.1625,
+       27.468
       ],
       [
-       -113.7812,
-       27.6666
+       -114.9453,
+       27.2015
       ],
       [
-       -113.5441,
-       27.3879
+       -114.7292,
+       26.9347
       ],
       [
-       -113.3081,
-       27.1089
+       -114.5141,
+       26.6675
       ],
       [
-       -113.0734,
-       26.8295
+       -114.3,
+       26.4
       ],
       [
-       -112.8398,
-       26.5497
+       -114.0681,
+       26.1154
       ],
       [
-       -112.6073,
-       26.2695
+       -113.8374,
+       25.8304
       ],
       [
-       -112.3759,
-       25.989
+       -113.6078,
+       25.545
       ],
       [
-       -112.1457,
-       25.708
+       -113.3792,
+       25.2593
       ],
       [
-       -111.9165,
-       25.4268
+       -113.1518,
+       24.9732
       ],
       [
-       -111.6884,
-       25.1451
+       -112.9254,
+       24.6868
       ],
       [
-       -111.4613,
-       24.8631
+       -112.7,
+       24.4
       ],
       [
-       -111.2353,
-       24.5808
+       -112.4342,
+       24.1641
       ],
       [
-       -111.0103,
-       24.2981
+       -112.1693,
+       23.9277
       ],
       [
-       -110.7863,
-       24.0152
+       -111.9054,
+       23.6908
       ],
       [
-       -110.5633,
-       23.7318
+       -111.6424,
+       23.4535
       ],
       [
-       -110.3413,
-       23.4482
+       -111.3804,
+       23.2158
       ],
       [
-       -110.1202,
-       23.1643
+       -111.1194,
+       22.9776
+      ],
+      [
+       -110.8592,
+       22.739
+      ],
+      [
+       -110.6,
+       22.5
+      ],
+      [
+       -110.2503,
+       22.6004
       ],
       [
        -109.9,
-       22.88
+       22.7
       ],
       [
-       -109.5429,
-       22.7785
+       -109.5386,
+       22.596
       ],
       [
-       -109.1864,
-       22.6762
+       -109.1778,
+       22.4912
       ],
       [
-       -108.8304,
-       22.5731
+       -108.8176,
+       22.3856
       ],
       [
-       -108.475,
-       22.4692
+       -108.4579,
+       22.2792
       ],
       [
-       -108.1201,
-       22.3646
+       -108.0987,
+       22.172
       ],
       [
-       -107.7657,
-       22.2592
+       -107.7401,
+       22.064
       ],
       [
-       -107.4118,
-       22.153
+       -107.3821,
+       21.9553
       ],
       [
-       -107.0585,
-       22.046
+       -107.0245,
+       21.8458
       ],
       [
-       -106.7058,
-       21.9383
+       -106.6676,
+       21.7355
       ],
       [
-       -106.3535,
-       21.8298
+       -106.3112,
+       21.6244
       ],
       [
-       -106.0018,
-       21.7206
+       -105.9553,
+       21.5126
       ],
       [
-       -105.6506,
-       21.6107
+       -105.6,
+       21.4
       ],
       [
-       -105.3,
-       21.5
+       -105.7339,
+       21.0668
       ],
       [
-       -105.0593,
-       21.2521
+       -105.8673,
+       20.7334
       ],
       [
-       -104.8195,
-       21.0038
+       -106.0,
+       20.4
       ],
       [
-       -104.5804,
-       20.7552
+       -105.7985,
+       20.1004
       ],
       [
-       -104.3421,
-       20.5063
+       -105.5977,
+       19.8007
       ],
       [
-       -104.1046,
-       20.257
+       -105.3978,
+       19.5007
       ],
       [
-       -103.8679,
-       20.0074
+       -105.1985,
+       19.2004
       ],
       [
-       -103.6319,
-       19.7576
+       -105.0,
+       18.9
       ],
       [
-       -103.3966,
-       19.5074
+       -104.7126,
+       18.7299
       ],
       [
-       -103.1621,
-       19.2569
+       -104.4257,
+       18.5593
       ],
       [
-       -102.9283,
-       19.0061
+       -104.1395,
+       18.3883
       ],
       [
-       -102.6952,
-       18.755
+       -103.8538,
+       18.2168
       ],
       [
-       -102.4628,
-       18.5036
+       -103.5686,
+       18.045
       ],
       [
-       -102.2311,
-       18.2519
+       -103.284,
+       17.8727
       ],
       [
-       -102.0,
-       18.0
+       -103.0,
+       17.7
       ],
       [
-       -101.6965,
-       17.8389
+       -102.6656,
+       17.5847
       ],
       [
-       -101.3936,
-       17.6774
+       -102.3316,
+       17.4689
       ],
       [
-       -101.0912,
-       17.5154
+       -101.9981,
+       17.3525
       ],
       [
-       -100.7894,
-       17.353
+       -101.665,
+       17.2355
       ],
       [
-       -100.488,
-       17.1901
+       -101.3323,
+       17.118
       ],
       [
-       -100.1873,
-       17.0268
+       -101.0,
+       17.0
+      ],
+      [
+       -100.6288,
+       16.955
+      ],
+      [
+       -100.2578,
+       16.9093
       ],
       [
        -99.887,
@@ -8679,7 +9021,7 @@
    "id": "strait-1762",
    "title": "The action in the San Bernardino Strait",
    "time": "30 October 1762",
-   "narrative": "During the Seven Years War, Britain seized Manila in 1762. On 30 October that year HMS Panther and HMS Argo took the Nuestra Senora de la Santisima Trinidad in the San Bernardino Strait, the narrow gate by which the westbound galleons entered the archipelago after crossing the whole Pacific. A British squadron under Samuel Cornish had also taken a ship of the same name. The sea lane the galleons had run for two centuries was never entirely safe, but this capture, at the very mouth of the colony, was the most vivid proof of it.",
+   "narrative": "During the Seven Years' War a British expeditionary force captured Manila in October 1762. The Nuestra Senora de la Santisima Trinidad, at the time the largest Manila galleon ever built, had left Cavite for Acapulco on 3 September, her crew unaware that Spain and Britain were at war. Contrary winds held her in the San Bernardino Strait until late September, and a storm on the night of 2 to 3 October brought down her fore and main masts, so she turned back for Cavite. On 30 October, as she passed through the strait, HMS Panther under Hyde Parker and the frigate HMS Argo under Richard King caught her. Dismasted and overcrowded, with nearly 800 people aboard, she resisted for two hours and then surrendered. The Spanish lost 18 killed, 10 wounded and 750 captured, the British 35 killed and 37 wounded.",
    "date": {
     "year": 1762,
     "month": 10
@@ -8692,6 +9034,11 @@
     "zoom": 6.5
    },
    "entities": [
+    {
+     "name": "Action of 30 October 1762",
+     "wikidata": "Q4677343",
+     "role": "the capture"
+    },
     {
      "name": "Spanish East Indies",
      "wikidata": "Q910648",
@@ -8718,7 +9065,7 @@
    "id": "monterey",
    "title": "Monterey, a stop on the last leg",
    "time": "1769 to 1794",
-   "narrative": "California had long been only a landmark on the galleons' homeward voyage. The first reason Spain explored it was to find way stations for ships worn out by months at sea. In 1769 the Portola expedition founded ports at San Diego and Monterey, which became the capital of Alta California. Between 1777 and 1794 the Crown ordered the galleon to call at Monterey, about two months and three weeks out from Manila, and some 40 days short of Acapulco. Before 1769 the stop had been occasional, after 1794 it was dropped.",
+   "narrative": "California had long been only a landmark on the galleons' homeward voyage. The first reason Spain explored it was to find way stations for ships worn out by months at sea. In 1769 the Portola expedition founded ports at San Diego and Monterey, which became the capital of Alta California. Between 1777 and 1794 the Crown ordered the galleon to call at Monterey, about two months and three weeks out from Manila, and some 40 days short of Acapulco. Galleons had stopped there before 1769 too, but the calls became regular only under that order.",
    "positions": {
     "galleon-e": {
      "at": [
@@ -8739,6 +9086,10 @@
       [
        -128.0,
        36.0
+      ],
+      [
+       -122.1,
+       36.7
       ],
       [
        -121.895,
@@ -8782,28 +9133,32 @@
        10.293
       ],
       [
-       123.9013,
-       10.6287
+       124.15,
+       10.55
       ],
       [
-       123.9007,
-       10.9643
+       124.175,
+       10.875
       ],
       [
-       123.9,
-       11.3
+       124.2,
+       11.2
       ],
       [
-       123.9844,
-       11.6373
+       124.225,
+       11.55
       ],
       [
-       124.0691,
-       11.9746
+       124.25,
+       11.9
       ],
       [
-       124.1539,
-       12.3118
+       124.2463,
+       12.1497
+      ],
+      [
+       124.2427,
+       12.3993
       ],
       [
        124.239,
@@ -9830,252 +10185,172 @@
        35.5
       ],
       [
-       -139.5603,
-       35.4962
+       -139.575,
+       35.5383
       ],
       [
-       -139.1207,
-       35.4908
+       -139.1495,
+       35.5751
       ],
       [
-       -138.6811,
-       35.4837
+       -138.7237,
+       35.6104
       ],
       [
-       -138.2417,
-       35.4751
+       -138.2975,
+       35.6443
       ],
       [
-       -137.8023,
-       35.4649
+       -137.871,
+       35.6766
       ],
       [
-       -137.363,
-       35.4531
+       -137.4441,
+       35.7074
       ],
       [
-       -136.9239,
-       35.4398
+       -137.017,
+       35.7367
       ],
       [
-       -136.485,
-       35.4248
+       -136.5895,
+       35.7645
       ],
       [
-       -136.0462,
-       35.4082
+       -136.1617,
+       35.7908
       ],
       [
-       -135.6076,
-       35.3901
+       -135.7336,
+       35.8155
       ],
       [
-       -135.1692,
-       35.3703
+       -135.3053,
+       35.8388
       ],
       [
-       -134.731,
-       35.349
+       -134.8767,
+       35.8605
       ],
       [
-       -134.2931,
-       35.3261
+       -134.4479,
+       35.8807
       ],
       [
-       -133.8554,
-       35.3017
+       -134.0189,
+       35.8994
       ],
       [
-       -133.418,
-       35.2756
+       -133.5897,
+       35.9165
       ],
       [
-       -132.9809,
-       35.248
+       -133.1603,
+       35.9321
       ],
       [
-       -132.5441,
-       35.2188
+       -132.7308,
+       35.9462
       ],
       [
-       -132.1076,
-       35.188
+       -132.3011,
+       35.9588
       ],
       [
-       -131.6714,
-       35.1557
+       -131.8713,
+       35.9698
       ],
       [
-       -131.2357,
-       35.1218
+       -131.4414,
+       35.9793
       ],
       [
-       -130.8002,
-       35.0864
+       -131.0114,
+       35.9873
       ],
       [
-       -130.3652,
-       35.0494
+       -130.5813,
+       35.9937
       ],
       [
-       -129.9306,
-       35.0108
+       -130.1511,
+       35.9986
       ],
       [
-       -129.4964,
-       34.9707
+       -129.7209,
+       36.0019
       ],
       [
-       -129.0626,
-       34.9291
+       -129.2907,
+       36.0038
       ],
       [
-       -128.6292,
-       34.8859
+       -128.8605,
+       36.004
       ],
       [
-       -128.1964,
-       34.8412
+       -128.4302,
+       36.0028
       ],
       [
-       -127.764,
-       34.7949
+       -128.0,
+       36.0
       ],
       [
-       -127.3321,
-       34.7472
+       -127.5823,
+       36.0596
       ],
       [
-       -126.9007,
-       34.6979
+       -127.1639,
+       36.1177
       ],
       [
-       -126.4698,
-       34.647
+       -126.745,
+       36.1743
       ],
       [
-       -126.0395,
-       34.5947
+       -126.3254,
+       36.2295
       ],
       [
-       -125.6097,
-       34.5409
+       -125.9053,
+       36.2832
       ],
       [
-       -125.1805,
-       34.4855
+       -125.4845,
+       36.3355
       ],
       [
-       -124.7519,
-       34.4287
+       -125.0633,
+       36.3863
       ],
       [
-       -124.3238,
-       34.3703
+       -124.6415,
+       36.4356
       ],
       [
-       -123.8964,
-       34.3105
+       -124.2191,
+       36.4834
       ],
       [
-       -123.4695,
-       34.2492
+       -123.7963,
+       36.5297
       ],
       [
-       -123.0433,
-       34.1864
+       -123.3729,
+       36.5745
       ],
       [
-       -122.6178,
-       34.1222
+       -122.9491,
+       36.6179
       ],
       [
-       -122.1929,
-       34.0564
+       -122.5248,
+       36.6597
       ],
       [
-       -121.7686,
-       33.9893
-      ],
-      [
-       -121.345,
-       33.9206
-      ],
-      [
-       -120.9222,
-       33.8505
-      ],
-      [
-       -120.5,
-       33.779
-      ],
-      [
-       -120.0785,
-       33.7061
-      ],
-      [
-       -119.6578,
-       33.6317
-      ],
-      [
-       -119.2378,
-       33.5559
-      ],
-      [
-       -118.8185,
-       33.4786
-      ],
-      [
-       -118.4,
-       33.4
-      ],
-      [
-       -118.6952,
-       33.6307
-      ],
-      [
-       -118.9919,
-       33.8608
-      ],
-      [
-       -119.2903,
-       34.0901
-      ],
-      [
-       -119.5902,
-       34.3187
-      ],
-      [
-       -119.8918,
-       34.5465
-      ],
-      [
-       -120.1951,
-       34.7736
-      ],
-      [
-       -120.5,
-       35.0
-      ],
-      [
-       -120.7286,
-       35.2678
-      ],
-      [
-       -120.9588,
-       35.5351
-      ],
-      [
-       -121.1905,
-       35.802
-      ],
-      [
-       -121.4237,
-       36.0685
-      ],
-      [
-       -121.6586,
-       36.3345
+       -122.1,
+       36.7
       ],
       [
        -121.895,
@@ -10090,7 +10365,7 @@
    "id": "end",
    "title": "Suppression and the last ship",
    "time": "1813 to 1815",
-   "narrative": "Mexico's war of independence broke out in 1810 and cut the Acapulco end of the line. In 1813 the Cortes of Cadiz decreed the end of the route, and in 1814 Ferdinand VII ratified the dissolution. The last ship to reach Manila, the San Fernando or Magallanes, arrived empty, its cargo having been requisitioned in Mexico. The trade formally ended in 1815, a few years before Mexico gained independence in 1821. Madrid then governed the Philippines directly. Steamships and the Suez Canal later cut the passage from Spain to Manila to about 40 days.",
+   "narrative": "Mexico's war of independence broke out in 1810, and insurgents under Jose Maria Morelos took the port of Acapulco. In 1813 the Cortes of Cadiz decreed the end of the route, and the following year, with the end of the Peninsular War, Ferdinand VII ratified the dissolution. The last ship to reach Manila, the San Fernando or Magallanes, arrived empty, its cargo having been requisitioned in Mexico. The trade formally ended in 1815, a few years before Mexico gained independence in 1821. Madrid then governed the Philippines directly. Steamships and the Suez Canal later cut the passage from Spain to the Philippines to about 40 days.",
    "moves": [
     {
      "unit": "galleon-w",
@@ -10145,16 +10420,52 @@
        12.649
       ],
       [
-       123.2,
-       12.8
+       124.0,
+       12.47
       ],
       [
-       121.9,
-       13.8
+       123.6,
+       12.78
       ],
       [
-       120.867,
-       14.267
+       123.1,
+       12.62
+      ],
+      [
+       122.5,
+       12.85
+      ],
+      [
+       122.0,
+       13.05
+      ],
+      [
+       121.6,
+       13.3
+      ],
+      [
+       121.2,
+       13.52
+      ],
+      [
+       120.9,
+       13.58
+      ],
+      [
+       120.55,
+       13.7
+      ],
+      [
+       120.4,
+       14.1
+      ],
+      [
+       120.6,
+       14.32
+      ],
+      [
+       120.9,
+       14.483
       ]
      ],
      "conjectural": true
@@ -10177,7 +10488,7 @@
     {
      "name": "Mexican War of Independence",
      "wikidata": "Q68750",
-     "role": "cut the route"
+     "role": "war in New Spain"
     },
     {
      "name": "New Spain",
@@ -10193,6 +10504,1570 @@
    "features": {
     "monterey": {
      "active": false
+    },
+    "route-e": {
+     "line": [
+      [
+       123.902,
+       10.293
+      ],
+      [
+       124.15,
+       10.55
+      ],
+      [
+       124.175,
+       10.875
+      ],
+      [
+       124.2,
+       11.2
+      ],
+      [
+       124.225,
+       11.55
+      ],
+      [
+       124.25,
+       11.9
+      ],
+      [
+       124.2463,
+       12.1497
+      ],
+      [
+       124.2427,
+       12.3993
+      ],
+      [
+       124.239,
+       12.649
+      ],
+      [
+       124.5831,
+       12.757
+      ],
+      [
+       124.9275,
+       12.8645
+      ],
+      [
+       125.2721,
+       12.9716
+      ],
+      [
+       125.6171,
+       13.0782
+      ],
+      [
+       125.9624,
+       13.1843
+      ],
+      [
+       126.308,
+       13.29
+      ],
+      [
+       126.6538,
+       13.3952
+      ],
+      [
+       127.0,
+       13.5
+      ],
+      [
+       127.1474,
+       13.8283
+      ],
+      [
+       127.2953,
+       14.1565
+      ],
+      [
+       127.4435,
+       14.4846
+      ],
+      [
+       127.5923,
+       14.8126
+      ],
+      [
+       127.7414,
+       15.1405
+      ],
+      [
+       127.8911,
+       15.4684
+      ],
+      [
+       128.0412,
+       15.7961
+      ],
+      [
+       128.1917,
+       16.1237
+      ],
+      [
+       128.3428,
+       16.4512
+      ],
+      [
+       128.4944,
+       16.7786
+      ],
+      [
+       128.6465,
+       17.1059
+      ],
+      [
+       128.7992,
+       17.4331
+      ],
+      [
+       128.9524,
+       17.7601
+      ],
+      [
+       129.1062,
+       18.0871
+      ],
+      [
+       129.2605,
+       18.4139
+      ],
+      [
+       129.4154,
+       18.7406
+      ],
+      [
+       129.571,
+       19.0672
+      ],
+      [
+       129.7271,
+       19.3936
+      ],
+      [
+       129.8839,
+       19.7199
+      ],
+      [
+       130.0413,
+       20.0461
+      ],
+      [
+       130.1993,
+       20.3721
+      ],
+      [
+       130.3581,
+       20.698
+      ],
+      [
+       130.5175,
+       21.0237
+      ],
+      [
+       130.6776,
+       21.3493
+      ],
+      [
+       130.8384,
+       21.6747
+      ],
+      [
+       131.0,
+       22.0
+      ],
+      [
+       131.2002,
+       22.3075
+      ],
+      [
+       131.4013,
+       22.6148
+      ],
+      [
+       131.6034,
+       22.9219
+      ],
+      [
+       131.8063,
+       23.2286
+      ],
+      [
+       132.0102,
+       23.5351
+      ],
+      [
+       132.215,
+       23.8414
+      ],
+      [
+       132.4208,
+       24.1474
+      ],
+      [
+       132.6275,
+       24.4531
+      ],
+      [
+       132.8353,
+       24.7585
+      ],
+      [
+       133.0441,
+       25.0636
+      ],
+      [
+       133.254,
+       25.3685
+      ],
+      [
+       133.4649,
+       25.673
+      ],
+      [
+       133.6769,
+       25.9772
+      ],
+      [
+       133.89,
+       26.2811
+      ],
+      [
+       134.1042,
+       26.5847
+      ],
+      [
+       134.3195,
+       26.888
+      ],
+      [
+       134.536,
+       27.191
+      ],
+      [
+       134.7537,
+       27.4936
+      ],
+      [
+       134.9726,
+       27.7959
+      ],
+      [
+       135.1927,
+       28.0978
+      ],
+      [
+       135.414,
+       28.3994
+      ],
+      [
+       135.6366,
+       28.7006
+      ],
+      [
+       135.8605,
+       29.0015
+      ],
+      [
+       136.0857,
+       29.3019
+      ],
+      [
+       136.3122,
+       29.602
+      ],
+      [
+       136.5401,
+       29.9018
+      ],
+      [
+       136.7694,
+       30.2011
+      ],
+      [
+       137.0,
+       30.5
+      ],
+      [
+       137.3013,
+       30.7293
+      ],
+      [
+       137.6041,
+       30.958
+      ],
+      [
+       137.9083,
+       31.1859
+      ],
+      [
+       138.214,
+       31.4132
+      ],
+      [
+       138.5212,
+       31.6396
+      ],
+      [
+       138.8299,
+       31.8654
+      ],
+      [
+       139.1401,
+       32.0904
+      ],
+      [
+       139.4518,
+       32.3146
+      ],
+      [
+       139.765,
+       32.5381
+      ],
+      [
+       140.0799,
+       32.7608
+      ],
+      [
+       140.3962,
+       32.9827
+      ],
+      [
+       140.7142,
+       33.2038
+      ],
+      [
+       141.0338,
+       33.4241
+      ],
+      [
+       141.355,
+       33.6435
+      ],
+      [
+       141.6779,
+       33.8622
+      ],
+      [
+       142.0024,
+       34.08
+      ],
+      [
+       142.3286,
+       34.2969
+      ],
+      [
+       142.6564,
+       34.5129
+      ],
+      [
+       142.986,
+       34.7281
+      ],
+      [
+       143.3173,
+       34.9424
+      ],
+      [
+       143.6503,
+       35.1558
+      ],
+      [
+       143.9851,
+       35.3682
+      ],
+      [
+       144.3216,
+       35.5798
+      ],
+      [
+       144.6599,
+       35.7904
+      ],
+      [
+       145.0,
+       36.0
+      ],
+      [
+       145.4285,
+       36.0853
+      ],
+      [
+       145.8579,
+       36.169
+      ],
+      [
+       146.2882,
+       36.2513
+      ],
+      [
+       146.7194,
+       36.3319
+      ],
+      [
+       147.1515,
+       36.4111
+      ],
+      [
+       147.5845,
+       36.4886
+      ],
+      [
+       148.0183,
+       36.5646
+      ],
+      [
+       148.453,
+       36.6391
+      ],
+      [
+       148.8885,
+       36.7119
+      ],
+      [
+       149.3249,
+       36.7832
+      ],
+      [
+       149.762,
+       36.8528
+      ],
+      [
+       150.1999,
+       36.9209
+      ],
+      [
+       150.6386,
+       36.9873
+      ],
+      [
+       151.078,
+       37.0521
+      ],
+      [
+       151.5182,
+       37.1153
+      ],
+      [
+       151.9592,
+       37.1769
+      ],
+      [
+       152.4008,
+       37.2368
+      ],
+      [
+       152.8431,
+       37.2951
+      ],
+      [
+       153.2861,
+       37.3518
+      ],
+      [
+       153.7298,
+       37.4068
+      ],
+      [
+       154.1741,
+       37.4601
+      ],
+      [
+       154.619,
+       37.5118
+      ],
+      [
+       155.0645,
+       37.5618
+      ],
+      [
+       155.5106,
+       37.6101
+      ],
+      [
+       155.9573,
+       37.6567
+      ],
+      [
+       156.4045,
+       37.7017
+      ],
+      [
+       156.8523,
+       37.7449
+      ],
+      [
+       157.3006,
+       37.7865
+      ],
+      [
+       157.7494,
+       37.8263
+      ],
+      [
+       158.1986,
+       37.8645
+      ],
+      [
+       158.6483,
+       37.9009
+      ],
+      [
+       159.0985,
+       37.9357
+      ],
+      [
+       159.549,
+       37.9687
+      ],
+      [
+       160.0,
+       38.0
+      ],
+      [
+       160.4474,
+       38.0335
+      ],
+      [
+       160.8952,
+       38.0653
+      ],
+      [
+       161.3433,
+       38.0954
+      ],
+      [
+       161.7918,
+       38.1239
+      ],
+      [
+       162.2407,
+       38.1506
+      ],
+      [
+       162.6899,
+       38.1756
+      ],
+      [
+       163.1393,
+       38.1988
+      ],
+      [
+       163.5891,
+       38.2204
+      ],
+      [
+       164.0391,
+       38.2403
+      ],
+      [
+       164.4893,
+       38.2584
+      ],
+      [
+       164.9398,
+       38.2748
+      ],
+      [
+       165.3904,
+       38.2895
+      ],
+      [
+       165.8413,
+       38.3025
+      ],
+      [
+       166.2922,
+       38.3137
+      ],
+      [
+       166.7433,
+       38.3232
+      ],
+      [
+       167.1945,
+       38.331
+      ],
+      [
+       167.6458,
+       38.3371
+      ],
+      [
+       168.0972,
+       38.3414
+      ],
+      [
+       168.5486,
+       38.344
+      ],
+      [
+       169.0,
+       38.3449
+      ],
+      [
+       169.4514,
+       38.344
+      ],
+      [
+       169.9028,
+       38.3414
+      ],
+      [
+       170.3542,
+       38.3371
+      ],
+      [
+       170.8055,
+       38.331
+      ],
+      [
+       171.2567,
+       38.3232
+      ],
+      [
+       171.7078,
+       38.3137
+      ],
+      [
+       172.1587,
+       38.3025
+      ],
+      [
+       172.6096,
+       38.2895
+      ],
+      [
+       173.0602,
+       38.2748
+      ],
+      [
+       173.5107,
+       38.2584
+      ],
+      [
+       173.9609,
+       38.2403
+      ],
+      [
+       174.4109,
+       38.2204
+      ],
+      [
+       174.8607,
+       38.1988
+      ],
+      [
+       175.3101,
+       38.1756
+      ],
+      [
+       175.7593,
+       38.1506
+      ],
+      [
+       176.2082,
+       38.1239
+      ],
+      [
+       176.6567,
+       38.0954
+      ],
+      [
+       177.1048,
+       38.0653
+      ],
+      [
+       177.5526,
+       38.0335
+      ],
+      [
+       178.0,
+       38.0
+      ],
+      [
+       178.445,
+       38.0411
+      ],
+      [
+       178.8905,
+       38.0805
+      ],
+      [
+       179.3365,
+       38.1183
+      ],
+      [
+       179.7829,
+       38.1543
+      ],
+      [
+       -179.7703,
+       38.1887
+      ],
+      [
+       -179.323,
+       38.2214
+      ],
+      [
+       -178.8754,
+       38.2523
+      ],
+      [
+       -178.4274,
+       38.2816
+      ],
+      [
+       -177.979,
+       38.3091
+      ],
+      [
+       -177.5303,
+       38.335
+      ],
+      [
+       -177.0813,
+       38.3591
+      ],
+      [
+       -176.632,
+       38.3816
+      ],
+      [
+       -176.1824,
+       38.4023
+      ],
+      [
+       -175.7326,
+       38.4213
+      ],
+      [
+       -175.2826,
+       38.4386
+      ],
+      [
+       -174.8323,
+       38.4541
+      ],
+      [
+       -174.3819,
+       38.4679
+      ],
+      [
+       -173.9313,
+       38.48
+      ],
+      [
+       -173.4806,
+       38.4904
+      ],
+      [
+       -173.0297,
+       38.4991
+      ],
+      [
+       -172.5788,
+       38.506
+      ],
+      [
+       -172.1277,
+       38.5112
+      ],
+      [
+       -171.6767,
+       38.5146
+      ],
+      [
+       -171.2256,
+       38.5164
+      ],
+      [
+       -170.7744,
+       38.5164
+      ],
+      [
+       -170.3233,
+       38.5146
+      ],
+      [
+       -169.8723,
+       38.5112
+      ],
+      [
+       -169.4212,
+       38.506
+      ],
+      [
+       -168.9703,
+       38.4991
+      ],
+      [
+       -168.5194,
+       38.4904
+      ],
+      [
+       -168.0687,
+       38.48
+      ],
+      [
+       -167.6181,
+       38.4679
+      ],
+      [
+       -167.1677,
+       38.4541
+      ],
+      [
+       -166.7174,
+       38.4386
+      ],
+      [
+       -166.2674,
+       38.4213
+      ],
+      [
+       -165.8176,
+       38.4023
+      ],
+      [
+       -165.368,
+       38.3816
+      ],
+      [
+       -164.9187,
+       38.3591
+      ],
+      [
+       -164.4697,
+       38.335
+      ],
+      [
+       -164.021,
+       38.3091
+      ],
+      [
+       -163.5726,
+       38.2816
+      ],
+      [
+       -163.1246,
+       38.2523
+      ],
+      [
+       -162.677,
+       38.2214
+      ],
+      [
+       -162.2297,
+       38.1887
+      ],
+      [
+       -161.7829,
+       38.1543
+      ],
+      [
+       -161.3365,
+       38.1183
+      ],
+      [
+       -160.8905,
+       38.0805
+      ],
+      [
+       -160.445,
+       38.0411
+      ],
+      [
+       -160.0,
+       38.0
+      ],
+      [
+       -159.5442,
+       37.9818
+      ],
+      [
+       -159.0886,
+       37.9619
+      ],
+      [
+       -158.6332,
+       37.9402
+      ],
+      [
+       -158.1782,
+       37.9168
+      ],
+      [
+       -157.7234,
+       37.8916
+      ],
+      [
+       -157.269,
+       37.8647
+      ],
+      [
+       -156.8149,
+       37.836
+      ],
+      [
+       -156.3612,
+       37.8056
+      ],
+      [
+       -155.9078,
+       37.7735
+      ],
+      [
+       -155.4549,
+       37.7396
+      ],
+      [
+       -155.0024,
+       37.704
+      ],
+      [
+       -154.5503,
+       37.6666
+      ],
+      [
+       -154.0987,
+       37.6275
+      ],
+      [
+       -153.6476,
+       37.5868
+      ],
+      [
+       -153.197,
+       37.5443
+      ],
+      [
+       -152.7469,
+       37.5
+      ],
+      [
+       -152.2974,
+       37.4541
+      ],
+      [
+       -151.8484,
+       37.4065
+      ],
+      [
+       -151.4,
+       37.3572
+      ],
+      [
+       -150.9522,
+       37.3062
+      ],
+      [
+       -150.505,
+       37.2535
+      ],
+      [
+       -150.0584,
+       37.1991
+      ],
+      [
+       -149.6125,
+       37.1431
+      ],
+      [
+       -149.1673,
+       37.0853
+      ],
+      [
+       -148.7227,
+       37.026
+      ],
+      [
+       -148.2789,
+       36.9649
+      ],
+      [
+       -147.8358,
+       36.9023
+      ],
+      [
+       -147.3934,
+       36.8379
+      ],
+      [
+       -146.9518,
+       36.772
+      ],
+      [
+       -146.5109,
+       36.7044
+      ],
+      [
+       -146.0708,
+       36.6352
+      ],
+      [
+       -145.6316,
+       36.5644
+      ],
+      [
+       -145.1931,
+       36.4919
+      ],
+      [
+       -144.7555,
+       36.4179
+      ],
+      [
+       -144.3187,
+       36.3423
+      ],
+      [
+       -143.8827,
+       36.265
+      ],
+      [
+       -143.4477,
+       36.1862
+      ],
+      [
+       -143.0135,
+       36.1059
+      ],
+      [
+       -142.5802,
+       36.024
+      ],
+      [
+       -142.1478,
+       35.9405
+      ],
+      [
+       -141.7164,
+       35.8554
+      ],
+      [
+       -141.2859,
+       35.7689
+      ],
+      [
+       -140.8563,
+       35.6808
+      ],
+      [
+       -140.4277,
+       35.5911
+      ],
+      [
+       -140.0,
+       35.5
+      ],
+      [
+       -139.5603,
+       35.4962
+      ],
+      [
+       -139.1207,
+       35.4908
+      ],
+      [
+       -138.6811,
+       35.4837
+      ],
+      [
+       -138.2417,
+       35.4751
+      ],
+      [
+       -137.8023,
+       35.4649
+      ],
+      [
+       -137.363,
+       35.4531
+      ],
+      [
+       -136.9239,
+       35.4398
+      ],
+      [
+       -136.485,
+       35.4248
+      ],
+      [
+       -136.0462,
+       35.4082
+      ],
+      [
+       -135.6076,
+       35.3901
+      ],
+      [
+       -135.1692,
+       35.3703
+      ],
+      [
+       -134.731,
+       35.349
+      ],
+      [
+       -134.2931,
+       35.3261
+      ],
+      [
+       -133.8554,
+       35.3017
+      ],
+      [
+       -133.418,
+       35.2756
+      ],
+      [
+       -132.9809,
+       35.248
+      ],
+      [
+       -132.5441,
+       35.2188
+      ],
+      [
+       -132.1076,
+       35.188
+      ],
+      [
+       -131.6714,
+       35.1557
+      ],
+      [
+       -131.2357,
+       35.1218
+      ],
+      [
+       -130.8002,
+       35.0864
+      ],
+      [
+       -130.3652,
+       35.0494
+      ],
+      [
+       -129.9306,
+       35.0108
+      ],
+      [
+       -129.4964,
+       34.9707
+      ],
+      [
+       -129.0626,
+       34.9291
+      ],
+      [
+       -128.6292,
+       34.8859
+      ],
+      [
+       -128.1964,
+       34.8412
+      ],
+      [
+       -127.764,
+       34.7949
+      ],
+      [
+       -127.3321,
+       34.7472
+      ],
+      [
+       -126.9007,
+       34.6979
+      ],
+      [
+       -126.4698,
+       34.647
+      ],
+      [
+       -126.0395,
+       34.5947
+      ],
+      [
+       -125.6097,
+       34.5409
+      ],
+      [
+       -125.1805,
+       34.4855
+      ],
+      [
+       -124.7519,
+       34.4287
+      ],
+      [
+       -124.3238,
+       34.3703
+      ],
+      [
+       -123.8964,
+       34.3105
+      ],
+      [
+       -123.4695,
+       34.2492
+      ],
+      [
+       -123.0433,
+       34.1864
+      ],
+      [
+       -122.6178,
+       34.1222
+      ],
+      [
+       -122.1929,
+       34.0564
+      ],
+      [
+       -121.7686,
+       33.9893
+      ],
+      [
+       -121.345,
+       33.9206
+      ],
+      [
+       -120.9222,
+       33.8505
+      ],
+      [
+       -120.5,
+       33.779
+      ],
+      [
+       -120.0785,
+       33.7061
+      ],
+      [
+       -119.6578,
+       33.6317
+      ],
+      [
+       -119.2378,
+       33.5559
+      ],
+      [
+       -118.8185,
+       33.4786
+      ],
+      [
+       -118.4,
+       33.4
+      ],
+      [
+       -118.198,
+       33.1005
+      ],
+      [
+       -117.9973,
+       32.8006
+      ],
+      [
+       -117.798,
+       32.5005
+      ],
+      [
+       -117.6,
+       32.2
+      ],
+      [
+       -117.4305,
+       31.8839
+      ],
+      [
+       -117.2622,
+       31.5675
+      ],
+      [
+       -117.095,
+       31.251
+      ],
+      [
+       -116.9289,
+       30.9342
+      ],
+      [
+       -116.7639,
+       30.6172
+      ],
+      [
+       -116.6,
+       30.3
+      ],
+      [
+       -116.4544,
+       29.9719
+      ],
+      [
+       -116.3097,
+       29.6436
+      ],
+      [
+       -116.1659,
+       29.3152
+      ],
+      [
+       -116.0231,
+       28.9866
+      ],
+      [
+       -115.8812,
+       28.6579
+      ],
+      [
+       -115.7402,
+       28.329
+      ],
+      [
+       -115.6,
+       28.0
+      ],
+      [
+       -115.3807,
+       27.7342
+      ],
+      [
+       -115.1625,
+       27.468
+      ],
+      [
+       -114.9453,
+       27.2015
+      ],
+      [
+       -114.7292,
+       26.9347
+      ],
+      [
+       -114.5141,
+       26.6675
+      ],
+      [
+       -114.3,
+       26.4
+      ],
+      [
+       -114.0681,
+       26.1154
+      ],
+      [
+       -113.8374,
+       25.8304
+      ],
+      [
+       -113.6078,
+       25.545
+      ],
+      [
+       -113.3792,
+       25.2593
+      ],
+      [
+       -113.1518,
+       24.9732
+      ],
+      [
+       -112.9254,
+       24.6868
+      ],
+      [
+       -112.7,
+       24.4
+      ],
+      [
+       -112.4342,
+       24.1641
+      ],
+      [
+       -112.1693,
+       23.9277
+      ],
+      [
+       -111.9054,
+       23.6908
+      ],
+      [
+       -111.6424,
+       23.4535
+      ],
+      [
+       -111.3804,
+       23.2158
+      ],
+      [
+       -111.1194,
+       22.9776
+      ],
+      [
+       -110.8592,
+       22.739
+      ],
+      [
+       -110.6,
+       22.5
+      ],
+      [
+       -110.2503,
+       22.6004
+      ],
+      [
+       -109.9,
+       22.7
+      ],
+      [
+       -109.5386,
+       22.596
+      ],
+      [
+       -109.1778,
+       22.4912
+      ],
+      [
+       -108.8176,
+       22.3856
+      ],
+      [
+       -108.4579,
+       22.2792
+      ],
+      [
+       -108.0987,
+       22.172
+      ],
+      [
+       -107.7401,
+       22.064
+      ],
+      [
+       -107.3821,
+       21.9553
+      ],
+      [
+       -107.0245,
+       21.8458
+      ],
+      [
+       -106.6676,
+       21.7355
+      ],
+      [
+       -106.3112,
+       21.6244
+      ],
+      [
+       -105.9553,
+       21.5126
+      ],
+      [
+       -105.6,
+       21.4
+      ],
+      [
+       -105.7339,
+       21.0668
+      ],
+      [
+       -105.8673,
+       20.7334
+      ],
+      [
+       -106.0,
+       20.4
+      ],
+      [
+       -105.7985,
+       20.1004
+      ],
+      [
+       -105.5977,
+       19.8007
+      ],
+      [
+       -105.3978,
+       19.5007
+      ],
+      [
+       -105.1985,
+       19.2004
+      ],
+      [
+       -105.0,
+       18.9
+      ],
+      [
+       -104.7126,
+       18.7299
+      ],
+      [
+       -104.4257,
+       18.5593
+      ],
+      [
+       -104.1395,
+       18.3883
+      ],
+      [
+       -103.8538,
+       18.2168
+      ],
+      [
+       -103.5686,
+       18.045
+      ],
+      [
+       -103.284,
+       17.8727
+      ],
+      [
+       -103.0,
+       17.7
+      ],
+      [
+       -102.6656,
+       17.5847
+      ],
+      [
+       -102.3316,
+       17.4689
+      ],
+      [
+       -101.9981,
+       17.3525
+      ],
+      [
+       -101.665,
+       17.2355
+      ],
+      [
+       -101.3323,
+       17.118
+      ],
+      [
+       -101.0,
+       17.0
+      ],
+      [
+       -100.6288,
+       16.955
+      ],
+      [
+       -100.2578,
+       16.9093
+      ],
+      [
+       -99.887,
+       16.863
+      ]
+     ]
     },
     "route-w": {
      "line": [
@@ -11697,52 +13572,84 @@
        12.649
       ],
       [
-       123.8928,
-       12.6998
+       124.0,
+       12.47
       ],
       [
-       123.5465,
-       12.7501
+       123.8001,
+       12.6251
       ],
       [
-       123.2,
-       12.8
+       123.6,
+       12.78
       ],
       [
-       122.9409,
-       13.0005
+       123.3499,
+       12.7001
       ],
       [
-       122.6813,
-       13.2008
+       123.1,
+       12.62
       ],
       [
-       122.4213,
-       13.4008
+       122.8001,
+       12.7352
       ],
       [
-       122.1609,
-       13.6005
+       122.5,
+       12.85
       ],
       [
-       121.9,
-       13.8
+       122.2501,
+       12.9501
       ],
       [
-       121.6421,
-       13.9172
+       122.0,
+       13.05
       ],
       [
-       121.384,
-       14.034
+       121.8001,
+       13.1751
       ],
       [
-       121.1256,
-       14.1507
+       121.6,
+       13.3
       ],
       [
-       120.867,
-       14.267
+       121.4001,
+       13.4101
+      ],
+      [
+       121.2,
+       13.52
+      ],
+      [
+       120.9,
+       13.58
+      ],
+      [
+       120.725,
+       13.6401
+      ],
+      [
+       120.55,
+       13.7
+      ],
+      [
+       120.4751,
+       13.9
+      ],
+      [
+       120.4,
+       14.1
+      ],
+      [
+       120.6,
+       14.32
+      ],
+      [
+       120.9,
+       14.483
       ]
      ]
     }

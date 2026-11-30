@@ -286,15 +286,14 @@ def build() -> dict:
     # 1 -- May 1803 - July 1805
     st.step("boulogne", "War, and the camp at Boulogne", "May 1803 - July 1805", """
         Britain declared war on France on 18 May 1803, after quarrels over Malta, Holland and Switzerland that
-        the Treaty of Amiens had left open. Napoleon, first consul and from 1804 emperor, massed some 180,000
+        followed the Treaty of Amiens. Napoleon, first consul and from 1804 emperor, massed some 180,000
         troops at Boulogne to invade Britain, but the army could not cross the Channel unless the Royal Navy
         was beaten or drawn away. In April 1805 Britain and Russia signed a treaty to drive the French out of
         the Netherlands and Switzerland, and Austria joined after the annexation of Genoa and Napoleon's
         proclamation as King of Italy on 17 March. France and the states around it are shaded.""",
         date=when(1803, 5, end=(1805, 7)), camera={"center": [6.0, 47.5], "zoom": 4.5},
         entities=[fr("emperor from 1804"), ent(*BRITAIN, role="declared war, 18 May 1803", show=True),
-                  ent("Napoleon", "Q517", role="first consul, then emperor"), ent("Camp of Boulogne", "Q2935241", role="invasion army, 1803-1805"),
-                  ent("Continental System", "Q258081", role="economic blockade of Britain")])
+                  ent("Napoleon", "Q517", role="first consul, then emperor"), ent("Camp of Boulogne", "Q2935241", role="invasion army, 1803-1805")])
     for fid in ("empire-core", "client-states", "boulogne-camp", "paris"):
         st.state(fid, active=True)
     st.put("army-1805", at=offset(CAMP_SITE, east=7_000, north=-2_000))
@@ -314,7 +313,7 @@ def build() -> dict:
         entities=[fr(), ent(*BRITAIN, role="mastered the sea", show=True),
                   ent("Battle of Trafalgar", "Q171416", role="British victory, 21 October 1805"),
                   ent("Horatio Nelson", "Q83235", role="killed in the battle"),
-                  ent("Pierre-Charles Villeneuve", "Q315255", role="Franco-Spanish admiral")])
+                  ent("Pierre-Charles Villeneuve", "Q315255", role="commanded the Franco-Spanish fleet")])
     st.state("villeneuve-route", active=True, line=_sea(V_ROUTE))
     for fid in ("finisterre", "trafalgar", "cadiz"):
         st.state(fid, active=True)
@@ -327,15 +326,15 @@ def build() -> dict:
     st.note(offset(TRAFALGAR, east=25_000, north=-40_000), "Nelson dies; the combined fleet overwhelmed", "death")
 
     # 3 -- August - December 1805
-    st.step("ulm-austerlitz", "Ulm and Austerlitz", "August - 26 December 1805", """
+    st.step("ulm-austerlitz", "Ulm and Austerlitz", "July - 26 December 1805", """
         The army that had waited at Boulogne marched out in late July 1805 to meet Austria, which invaded
         Bavaria on 8 September with about 72,000 men under Karl Mack. At Ulm, between 25 September and 20
         October, Napoleon surrounded Mack and forced his surrender without heavy losses. He occupied Vienna on
         13 November and faced a larger Austro-Russian army under Kutuzov, with Tsar Alexander present. On 2
-        December he crushed it in Moravia at Austerlitz, usually reckoned his greatest victory: some 25,000
-        allied casualties against fewer than 7,000 of his own. Austria left the war by the Treaty of Pressburg
-        on 26 December, giving Venetia to the Kingdom of Italy and the Tyrol to Bavaria.""",
-        date=when(1805, 8, end=(1805, 12, 26)), camera={"center": [11.5, 48.9], "zoom": 5.4},
+        December he crushed it in Moravia at Austerlitz, usually reckoned his greatest victory, against a
+        numerically superior enemy that lost far more men than he did. Austria left the war by the Treaty of
+        Pressburg on 26 December, giving Venetia to the Kingdom of Italy and the Tyrol to Bavaria.""",
+        date=when(1805, 7, end=(1805, 12, 26)), camera={"center": [11.5, 48.9], "zoom": 5.4},
         entities=[fr(), ent(*AUSTRIA, role="beaten at Ulm and Austerlitz", show=True), ent(*RUSSIA, role="beaten at Austerlitz", show=True),
                   ent("Battle of Ulm", "Q159072", role="Mack surrendered, 20 October"),
                   ent("Battle of Austerlitz", "Q134114", role="French victory, 2 December 1805"),
@@ -356,8 +355,9 @@ def build() -> dict:
     # 4 -- July - October 1806
     st.step("jena", "Jena and Auerstadt", "July - 27 October 1806", """
         In July 1806 Napoleon gathered the German states of the Rhineland and the west into the Confederation
-        of the Rhine, raising the rulers of Saxony and Bavaria to kings. Prussia, deciding in August to fight
-        without allies, saw him send all the French forces east of the Rhine against it on 8 October. On 14
+        of the Rhine, raising the rulers of Saxony and Bavaria to kings. Prussia decided in August to go to
+        war independently of any other great power; its Russian ally was too far away to help. On 8 October
+        Napoleon sent all the French forces east of the Rhine into Prussia, and on 14
         October he beat a Prussian detachment at Jena while Davout's single corps defeated the bulk of the
         Prussian army at Auerstadt. The French pursued so fast that the Prussians ceased to exist as an
         effective army, and Napoleon entered Berlin on 27 October, 19 days after the campaign began.""",
@@ -405,7 +405,7 @@ def build() -> dict:
 
     # 6 -- November 1807 - January 1809
     st.step("peninsula", "Portugal and Spain", "November 1807 - 16 January 1809", """
-        Hoping to starve Britain of trade through his Continental System, Napoleon sent troops against
+        Hoping to isolate and weaken Britain economically through his Continental System, Napoleon sent troops against
         Portugal, its last ally on the Continent, and they occupied Lisbon in November 1807. With French
         troops spread across Spain he then turned on his Spanish ally, deposed the royal family and made his
         brother Joseph king in 1808. Spain rose, and joined Britain and Portugal. France suffered defeats,
@@ -413,6 +413,7 @@ def build() -> dict:
         army to withdraw after Corunna on 16 January 1809. The guerrilla war went on without him.""",
         date=when(1807, 11, end=(1809, 1, 16)), camera={"center": [-5.0, 40.5], "zoom": 5.4},
         entities=[fr(), ent(*BRITAIN, role="entered the Peninsular War", show=True), ent("Peninsular War", "Q152499", role="1808-1814"),
+                  ent("Continental System", "Q258081", role="closing French-controlled lands to British trade"),
                   ent("Kingdom of Spain", "Q3399982", role="rose against Joseph", show=True), ent("Kingdom of Portugal", "Q45670", role="invaded, 1807", show=True),
                   ent("Joseph Bonaparte", "Q7726", role="made king of Spain, 1808"), ent("Battle of Corunna", "Q708088", role="16 January 1809"),
                   ent("Battle of Bailén", "Q1364346", role="French defeat, July 1808")])
@@ -441,8 +442,8 @@ def build() -> dict:
         line in Germany but failed in the Duchy of Warsaw at Raszyn on 19 April. Napoleon took personal
         command, drove the Austrians out of Bavaria and advanced on Vienna. His hurried crossing of the Danube
         ended at Aspern-Essling on 22 May in his first significant tactical defeat, yet Archduke Charles did
-        not follow it up. Napoleon took Vienna on 13 May, crossed the Danube again in early July and beat the Austrians at Wagram on 5 and 6
-        July; the Treaty of Schonbrunn followed on 14 October.""",
+        not follow up his indecisive victory. Napoleon crossed the Danube again on the night of 4 July and
+        beat the Austrians at Wagram on 5 and 6 July; the Treaty of Schonbrunn followed on 14 October.""",
         date=when(1809, 4, end=(1809, 10, 14)), camera={"center": [14.0, 48.9], "zoom": 5.5},
         entities=[fr(), ent(*AUSTRIA, role="Fifth Coalition", show=True), ent("Battle of Wagram", "Q467777", role="French victory, 5-6 July 1809"),
                   ent("Battle of Aspern-Essling", "Q541626", role="Napoleon's first tactical defeat, 22 May"),
@@ -466,10 +467,10 @@ def build() -> dict:
     # 8 -- 1810
     st.step("height", "The empire at its height", "1810", """
         In 1810 the French Empire reached its greatest extent. Napoleon married the Austrian archduchess
-        Marie-Louise, hoping for a steadier Austrian alliance and an heir. France, the lands annexed to it and
-        a ring of client and allied states covered most of the Continent from the Atlantic to the Vistula:
-        Holland and Italy, Naples, the Confederation of the Rhine, Westphalia, the Duchy of Warsaw and Spain
-        under Joseph. Britain held the sea and, behind the Lines of Torres Vedras, a foothold at Lisbon, while
+        Marie-Louise, hoping for a steadier Austrian alliance and an heir. Beyond France and the lands annexed
+        to it, he controlled the Swiss Confederation, the Confederation of the Rhine, the Duchy of Warsaw and
+        the Kingdom of Italy, and his allies included Spain under Joseph, Westphalia, Naples and
+        Denmark-Norway. Britain held the sea and, behind the Lines of Torres Vedras, a foothold at Lisbon, while
         the Spanish were besieged in Cadiz. Napoleon later blamed the war in the peninsula for his ruin.""",
         date=when(1810), camera={"center": [11.0, 46.5], "zoom": 3.8},
         entities=[fr("greatest extent, 1810"), ent("Confederation of the Rhine", "Q154741", role="client confederation", show=True),
@@ -551,9 +552,8 @@ def build() -> dict:
         Kaluga and the unravaged south, but at Maloyaroslavets on 24 October the rebuilt Russian army blocked
         the road, and he had to go back along the Smolensk road he had already stripped bare. Horses died,
         supply collapsed, and winter and the raids of peasants and irregulars finished what hunger had begun.
-        By the time the remnants crossed the Berezina in late November, about 27,000 fit men were left, with
-        some 380,000 dead or missing and 100,000 taken. Napoleon left the army for Paris, and the last enemy
-        troops left Russia on 14 December.""",
+        Only remnants of the army struggled across the Berezina in late November, with the Russians in
+        pursuit. Napoleon left the army for Paris, and the last enemy troops left Russia on 14 December.""",
         date=when(1812, 10, end=(1812, 12, 14)), camera={"center": [31.0, 54.8], "zoom": 5.0},
         entities=[fr("army all but destroyed"), ent(*RUSSIA, role="pursued the retreat", show=True),
                   ent("Battle of Maloyaroslavets", "Q598090", role="24 October 1812"), ent("Battle of the Berezina", "Q555839", role="26-29 November 1812"),
@@ -563,7 +563,7 @@ def build() -> dict:
     for fid in ("maloyaroslavets", "berezina"):
         st.state(fid, active=True)
     st.put("grande-armee", move="retreat", via=RETREAT_1812[1:-1], at=offset(KAUNAS, east=-6_000, north=-3_000), state="routed",
-           mlabel="27,000 fit men at the Berezina")
+           mlabel="remnants across the Berezina, late November")
     conj()
     st.put("russian-main", move="pursuit", via=[MALOYAROSLAVETS, VYAZMA], at=offset(BEREZINA, east=20_000, north=4_000))
     conj()
@@ -575,7 +575,7 @@ def build() -> dict:
         new army, from 30,000 to 130,000 men and in the end some 400,000. He beat the allies at Lutzen on 2
         May and Bautzen on 20 and 21 May, both battles of over 250,000 men. An armistice ran from 4 June to 13
         August, during which Austria came out against him. When it ended the allies had about 800,000
-        front-line soldiers in Germany to his 450,000 or so reliable men. He won again at Dresden on 26 and
+        front-line soldiers in Germany, while he could count on no more than 450,000 men. He won again at Dresden on 26 and
         27 August, but his marshals' failures and a slow follow-up wasted the gain.""",
         date=when(1813, 5, end=(1813, 8, 27)), camera={"center": [12.5, 51.0], "zoom": 5.8},
         entities=[fr(), ent(*PRUSSIA, role="changed sides, 1813", show=True), ent(*AUSTRIA, role="joined the coalition, August 1813", show=True),
@@ -601,7 +601,8 @@ def build() -> dict:
         Battle of the Nations, and the beaten French had to withdraw from Germany. The Confederation of the
         Rhine fell apart, and Denmark-Norway, Napoleon's last ally, was left isolated. In November Metternich
         offered the Frankfurt proposals: Napoleon would remain emperor, but of a France reduced to its natural
-        frontiers, with Italy, Germany and the Netherlands lost. Still expecting to win, he refused.""",
+        frontiers, losing control of most of Italy and Germany and the Netherlands. Still expecting to win, he
+        refused.""",
         date=when(1813, 10, 16, end=(1813, 11)), camera={"center": [11.0, 51.0], "zoom": 5.8},
         entities=[fr(), ent("Battle of Leipzig", "Q151005", role="allied victory, 16-19 October 1813"),
                   ent("Confederation of the Rhine", "Q154741", role="dissolved by December 1813", show=True),
@@ -625,9 +626,10 @@ def build() -> dict:
         Spanish and Portuguese from the west. With never more than 70,000 men against over half a million,
         Napoleon fought his Six Days' Campaign and won many battles against the forces advancing on Paris, but
         numbers steadily forced him back, and at Chaumont on 9 March the allies agreed to hold together until
-        his total defeat. After Arcis-sur-Aube on 20 and 21 March they entered Paris on 30 March. He had by then
-        accepted the Frankfurt terms, but too late: the allies offered harsher ones, and he abdicated in April
-        by the Treaty of Fontainebleau of 11 April.""",
+        his total defeat. After Arcis-sur-Aube on 20 and 21 March they entered Paris on 30 March. As they
+        closed in he agreed to the Frankfurt terms, but too late, and he rejected the harsher terms they now
+        offered. He abdicated on 6 April, and the Treaty of Fontainebleau of 11 April ended his rule as emperor
+        and sent him into exile on Elba.""",
         date=when(1814, 1, end=(1814, 4, 11)), camera={"center": [3.0, 47.8], "zoom": 5.3},
         entities=[fr("France invaded"), ent(*RUSSIA, role="Sixth Coalition", show=True), ent(*AUSTRIA, role="Sixth Coalition", show=True),
                   ent(*PRUSSIA, role="Sixth Coalition", show=True), ent(*BRITAIN, role="Sixth Coalition", show=True),
@@ -657,10 +659,10 @@ def build() -> dict:
     st.step("elba", "Exile on Elba", "April 1814 - February 1815", """
         The allies exiled Napoleon to the island of Elba off the Tuscan coast and restored power to the
         Bourbons in France. While he governed his small island, the great powers began to redraw the map of
-        Europe; the Congress of Vienna that followed aimed at a balance of power in which no state could
-        dominate the rest, and it enlarged Prussia and gave her the Rhineland and Westphalia. Britain
-        emerged as the leading economic power, with a navy that ruled the seas. In February 1815, a little
-        under a year after he had left France, Napoleon escaped.""",
+        Europe; the Congress of Vienna produced a balance of power by resizing the main powers so that they
+        could balance each other, and it enlarged Prussia and gave her the Rhineland and Westphalia. Britain
+        emerged as the leading economic power, with a navy that ruled the seas. On 26 February 1815, after
+        nearly ten months on the island, Napoleon escaped.""",
         date=when(1814, 4, end=(1815, 2)), camera={"center": [8.0, 44.5], "zoom": 5.2},
         entities=[ent("Elba", "Q45328", role="Napoleon's place of exile"), ent("Napoleon", "Q517", role="emperor in exile"),
                   ent(*BRITAIN, role="leading power after 1815", show=True), fr("overthrown, April 1814")])
@@ -675,7 +677,7 @@ def build() -> dict:
     st.hide("army-1814")
     st.hide("allied-1814")
     st.hide("wellington")
-    st.put("napoleon-elba", start=FREJUS, move="sail", via=ELBA_SEA[1:-1], at=offset(PORTOFERRAIO, east=-1_000, north=0), mlabel="from the Provencal coast, 1814")
+    st.put("napoleon-elba", start=FREJUS, move="sail", via=ELBA_SEA[1:-1], at=offset(PORTOFERRAIO, east=-1_000, north=0), mlabel="to Portoferraio, 4 May 1814")
     conj()
 
     # 16 -- March - May 1815
@@ -683,9 +685,9 @@ def build() -> dict:
         Napoleon slipped away from Elba in February 1815 and landed at Cannes on 1 March. He travelled north
         to Paris, gathering support as he went, and overthrew Louis XVIII, opening the Hundred Days. The
         Seventh Coalition of Britain, Russia, Prussia, Sweden, Switzerland, Austria, the Netherlands and
-        smaller German states gathered its armies at once. Napoleon raised about 280,000 men from the
-        90,000-strong standing army and the recall of veterans, against some 700,000 allied troops at the
-        start. In Italy, Murat, still king of Naples, took up his cause and was crushed by the Austrians at
+        smaller German states rapidly gathered its armies. Napoleon raised 280,000 men, recalling well over a
+        quarter of a million veterans to add to the 90,000-strong standing army; an initial coalition force
+        of about 700,000 faced him. In Italy, Murat, still king of Naples, took up his cause and was crushed by the Austrians at
         Tolentino on 2 and 3 May.""",
         date=when(1815, 3, end=(1815, 5)), camera={"center": [5.5, 45.5], "zoom": 5.0},
         entities=[fr("restored, March 1815"), ent(*AUSTRIA, role="Seventh Coalition", show=True), ent(*BRITAIN, role="Seventh Coalition", show=True),
@@ -701,18 +703,19 @@ def build() -> dict:
     st.note(offset(TOLENTINO, east=-10_000, north=-60_000), "2-3 May: Murat crushed at Tolentino", "clash")
 
     # 17 -- June - July 1815
-    st.step("waterloo", "Ligny, Waterloo and the end", "12 June - 15 July 1815", """
-        Napoleon took about 124,000 men of the Army of the North in a surprise strike into Belgium, to attack
-        the allied armies before they combined. On 16 June he beat the Prussians at Ligny while Ney was held
-        at Quatre Bras; Wellington then fell back to a ridge south of Waterloo. Grouchy was sent after the
+    st.step("waterloo", "Ligny, Waterloo and the end", "15 June - 15 July 1815", """
+        Napoleon took about 124,000 men of the Army of the North in a surprise strike into Belgium on 15 June,
+        to attack the allied armies before they combined. On 16 June he beat the Prussians at Ligny, while at
+        Quatre Bras Ney's blocking action kept Wellington's forces from coming to Blucher's aid but failed to
+        clear the crossroads; with the Prussians in retreat, Wellington fell back to a ridge south of Waterloo. Grouchy was sent after the
         Prussians, but they had regrouped at Wavre. On 18 June, after delaying the start for the ground to dry,
         Napoleon failed to dislodge Wellington, and when the Prussians struck his right flank a general allied
         advance broke his army. He abdicated again on 22 June, surrendered to the British at Rochefort on 15
         July and was sent to Saint Helena.""",
-        date=when(1815, 6, 12, end=(1815, 7, 15)), camera={"center": [3.0, 48.5], "zoom": 5.0},
+        date=when(1815, 6, 15, end=(1815, 7, 15)), camera={"center": [3.0, 48.5], "zoom": 5.0},
         entities=[fr("Hundred Days"), ent(*BRITAIN, role="Wellington's army", show=True), ent(*PRUSSIA, role="Blucher's army", show=True),
                   ent("Battle of Waterloo", "Q48314", role="allied victory, 18 June 1815"), ent("Battle of Ligny", "Q855429", role="16 June 1815"),
-                  ent("Michel Ney", "Q40756", role="held at Quatre Bras"), ent("Gebhard Leberecht von Blucher", "Q153522", role="Prussian commander"),
+                  ent("Michel Ney", "Q40756", role="blocking action at Quatre Bras"), ent("Gebhard Leberecht von Blucher", "Q153522", role="Prussian commander"),
                   ent("Arthur Wellesley, 1st Duke of Wellington", "Q131691", role="allied commander")])
     st.state("return-sea", active=False)
     st.state("return-road", active=False)
@@ -833,23 +836,26 @@ def build() -> dict:
             "changing coalitions of European powers, begun when Britain declared war on 18 May 1803. Napoleon beat "
             "Austria and Russia at Austerlitz in 1805, Prussia at Jena in 1806 and Russia again at Friedland in 1807, "
             "while Britain won the sea at Trafalgar and tied down French armies in Spain and Portugal. By 1810 the "
-            "French Empire and its client states covered most of the Continent. The invasion of Russia in 1812 destroyed "
-            "the Grande Armee, the German states and Austria turned on Napoleon, and the allies beat him at Leipzig in "
+            "French Empire and its client states covered most of the Continent. The invasion of Russia in 1812 all but "
+            "destroyed the Grande Armee, the German states and Austria turned on Napoleon, and the allies beat him at Leipzig in "
             "1813 and took Paris in 1814. He escaped from Elba and was beaten at Waterloo in 1815. This map follows the "
             "wars in seventeen steps: the marches, the fleets, the battles and the shifting reach of the empire."
         ),
         outcome="The coalition won. Napoleon was exiled to Saint Helena, the Bourbons were restored in France and the Congress of Vienna redrew Europe; the Second Treaty of Paris of 20 November 1815 ended the wars.",
         uncertainty=(
-            "Every route and shaded area is a reconstruction. The marching lines run through towns and passes the sources "
-            "name and are otherwise schematic: the 1805 march from Boulogne to the Rhine and Ulm, Napoleon's roads through "
-            "Thuringia, Poland and Bavaria, the French occupation of Portugal and the advance on Madrid, Wellington's "
-            "swings across Spain, the routes through Russia and the retreat, the 1813 and 1814 campaigns and the allied "
-            "advance on Paris, the sea passages and the road from Cannes to Paris. The British and French fleets are "
-            "placed schematically. The shaded areas are hulls drawn around named towns, not borders: the empire's "
-            "annexations in 1810, the client states and the Spanish and Portuguese ground were ragged and shifting, and "
-            "the last two clients are shown only as far as the sources place them in 1813. Positions of armies at the "
-            "end of each step are schematic. Strengths, dates and casualties follow the Wikipedia articles, which often "
-            "disagree; the Russian campaign figures are the least certain."
+            "Every route and shaded area is a reconstruction: the marches and sea passages run through named towns and "
+            "passes and are otherwise schematic, as are the fleets and the armies' positions at the end of each step. "
+            "The shaded areas are hulls drawn around named towns, not borders: the 1810 annexations, the client states "
+            "and the Iberian ground were ragged and shifting, and in late 1813 only the Kingdoms of Italy and Naples are "
+            "still shaded as clients. Counts differ between accounts. At Austerlitz one gives 25,000 allied casualties "
+            "against fewer than 7,000 French; another gives 27,000-36,000 allied losses, 12,000-20,000 of them captured, "
+            "against 8,569-9,288 French. At Leipzig one has 191,000 French against more than 300,000 allies; another has "
+            "Napoleon's 177,000 against 257,000 allies on 16-17 October and 195,000 against 359,000 on 18-19 October. "
+            "The Russian figures are the least certain: at the Berezina one account counts only 27,000 fit soldiers "
+            "left, with 380,000 dead or missing and 100,000 captured; another has Napoleon there with about 49,000 "
+            "troops and 40,000 stragglers, and puts the campaign's loss at about 380,000 dead, missing or taken "
+            "prisoner. Napoleon took Vienna at the beginning of May 1809 in one account, in early July in another; "
+            "in 1815 he raised 280,000 men in one, about 300,000 by June in another."
         ),
         legend=[
             {"swatch": "#1d4ed8", "label": "French march or voyage (reconstructed)", "style": "line"},

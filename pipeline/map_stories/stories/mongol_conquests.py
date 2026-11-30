@@ -26,6 +26,7 @@ from pipeline.map_stories.layout import Story, ent, route, when
 # ── places (lon, lat) ────────────────────────────────────────────────────────
 # Mongolia and the north
 KARAKORUM = (102.82379, 47.19753)      # P625
+ONON_SOURCE = (108.8, 48.8)            # approx: the 1206 kurultai "at the source of the Onon River"
 # Western Xia and north China
 YINCHUAN = (106.225, 38.485)           # P625
 LINGWU = (106.33209, 38.09369)         # P625
@@ -80,6 +81,7 @@ MOSCOW = (37.6175, 55.75056)           # P625
 VLADIMIR = (40.40417, 56.12639)        # Siege of Vladimir P625
 SIT = (37.85202, 58.06853)             # Battle of the Sit River P625
 KOZELSK = (35.77667, 54.03528)         # P625
+NOVGOROD = (31.27, 58.52)              # approx
 CRIMEA = (34.3, 45.3)                  # approx
 PEREYASLAV = (31.45, 50.07)            # approx
 CHERNIGOV = (31.29472, 51.49389)       # P625
@@ -113,6 +115,7 @@ FUZHOU = (119.29167, 26.07694)         # P625
 LANTAU = (113.95, 22.25)               # approx
 YAMEN = (113.08, 22.27)                # Battle of Yamen P625
 GUANGZHOU = (113.26, 23.13)            # P625
+HAIFENG = (115.32, 22.97)              # approx: where Wen Tianxiang was captured
 CHANGSHA = (112.94, 28.23)             # approx
 CHONGQING = (106.55, 29.56)            # approx
 
@@ -165,8 +168,12 @@ R_KITBUQA = [DAMASCUS, (35.7, 33.3), (35.4, 33.0), AIN_JALUT]
 R_QUTUZ = [CAIRO, (32.3, 30.9), GAZA, (34.9, 32.4), AIN_JALUT]
 R_AJU = [KAIFENG, NANYANG, XIANGYANG]
 R_BAYAN = [XIANGYANG, WUHAN, JIUJIANG, (118.4, 31.4), NANJING, (119.45, 32.2), CHANGZHOU, (120.6, 31.3), HANGZHOU]
-R_SONG_FLIGHT = [HANGZHOU, (121.8, 29.9), (121.9, 28.0), (120.9, 26.6), FUZHOU, (119.9, 25.6), (118.5, 24.3), (116.8, 22.9), (114.4, 22.2), LANTAU, YAMEN]
-R_YUAN_FLEET = [GUANGZHOU, (113.55, 22.75), YAMEN]
+# Out through Hangzhou Bay and round Zhoushan; into the Yamen channel from the Huangmao sea, south of Macau.
+R_SONG_FLIGHT = [HANGZHOU, (120.9, 30.38), (121.4, 30.45), (122.1, 30.55), (122.6, 29.8), (121.9, 28.0), (120.9, 26.6), FUZHOU,
+                 (119.9, 25.6), (118.5, 24.3), (116.8, 22.9), (114.4, 22.2), LANTAU, (113.75, 22.1), (113.5, 21.98),
+                 (113.3, 21.8), (113.12, 21.95), (113.1, 22.12), YAMEN]
+R_YUAN_FLEET = [GUANGZHOU, (113.62, 22.8), (113.75, 22.5), (113.75, 22.25), (113.5, 21.98), (113.3, 21.8), (113.12, 21.95),
+                (113.1, 22.12), YAMEN]
 
 # ── regions (schematic hulls around places the sources name) ────────────────
 STEPPE = _hull((90.0, 48.5), (100.0, 51.5), (112.0, 50.5), (117.0, 47.0), (108.0, 42.3), (96.0, 42.5), km=100)
@@ -257,12 +264,12 @@ def build() -> dict:
         who had given refuge to the fugitive Naiman prince Kuchlug.""",
             date=when(1206, end=(1208,)), camera={"center": [104.0, 45.0], "zoom": 3.9},
             entities=polities(("Western Xia", "Q7427", "Tangut state to the south"), ("Jin dynasty", "Q5066", "Jurchen rulers of northern China"))
-            + [ent("Genghis Khan", "Q720", role="proclaimed 1206"), ent("Karakorum", "Q62677", role="the Mongol heartland"),
+            + [ent("Genghis Khan", "Q720", role="proclaimed 1206"), ent("Karakorum", "Q62677", role="later the Mongol capital, 1235–1260"),
                ent("Qara Khitai", "Q862304", role="Central Asian khanate to the west")])
     st.state("mongol-land", active=True, area=STEPPE)
-    st.state("karakorum", active=True)
+    st.state("karakorum", active=True, label="Karakorum (later the capital)")
     at("genghis", offset(KARAKORUM, east=-14_000, north=-8_000))
-    st.note(offset(KARAKORUM, east=-300_000, north=140_000), "1206: the tribes proclaim Genghis Khan", "event")
+    st.note(ONON_SOURCE, "1206: the tribes proclaim Genghis Khan", "event")
 
     # 2 ── 1209–1210
     st.step("xia", "The Western Xia submit", "1209–1210", """
@@ -287,11 +294,11 @@ def build() -> dict:
         near Zhangjiakou, after a Jin envoy who had gone over to them told them where it waited. Jebe rode
         east into Manchuria and took the Eastern Capital at Liaoyang, while Genghis reached the walls of
         Zhongdu, today's Beijing, and the army pillaged Hebei and Shanxi. In 1214 the Jin bought peace with
-        tribute and a princess, then moved their court south to Kaifeng. Zhongdu fell on 1 June 1215.""",
+        tribute and a princess, then moved their court south to Kaifeng. Zhongdu fell in 1215.""",
             date=when(1211, end=(1215, 6, 1)), camera={"center": [117.0, 41.0], "zoom": 5.2},
             entities=polities(("Jin dynasty", "Q5066", "lost the north, 1211–15"))
             + [ent("Mongol conquest of the Jin dynasty", "Q1014253", role="1211–1234"), ent("Battle of Yehuling", "Q1018947", role="Jin field army beaten, 1211"),
-               ent("Siege of Zhongdu", "Q954923", role="fell 1 June 1215"), ent("Jebe", "Q1346632", role="took the Eastern Capital"),
+               ent("Siege of Zhongdu", "Q954923", role="fell 1215"), ent("Jebe", "Q1346632", role="took the Eastern Capital"),
                ent("Liaoyang", "Q75203", role="Jin Eastern Capital")])
     st.state("mongol-land", area=merge_rings(STEPPE, XIA, JIN_1215))
     st.state("yehuling", active=True, state="contested")
@@ -310,15 +317,15 @@ def build() -> dict:
     st.step("qara-khitai", "Jebe and the Qara Khitai", "1216–1218", """
         Kuchlug, the Naiman prince, had seized the Qara Khitai throne in 1211 and then attacked Almaliq, a
         Karluk city. The Karluks, who had already submitted to Genghis, appealed to him. In 1216 he sent Jebe
-        after Kuchlug, and the Mongols beat the Qara Khitai at Balasagun. Kuchlug fled across the mountains and
-        was taken in Badakhshan in 1218. The campaign left the Mongols on the border of the Khwarazmian
+        after Kuchlug, and the Mongols beat the Qara Khitai at Balasagun. Kuchlug fled and was taken in
+        Badakhshan in 1218. The campaign left the Mongols on the border of the Khwarazmian
         empire, whose shah had himself helped break the Qara Khitai in 1211.""",
             date=when(1216, end=(1218,)), camera={"center": [86.0, 44.0], "zoom": 4.4},
             entities=polities(("Qara Khitai", "Q862304", "fell 1218"), ("Khwarazmian Empire", "Q63134381", "the new neighbour"))
             + [ent("Jebe", "Q1346632", role="sent in pursuit of Kuchlug, 1216"), ent("Mongol invasion of Central Asia", "Q2330335", role="1209–1236"),
                ent("Balasagun", "Q1764282", role="Qara Khitai defeated here"), ent("Almaliq", "Q2627464", role="Karluk city")])
     st.state("mongol-land", area=merge_rings(STEPPE, XIA, JIN_1215, TURKESTAN))
-    st.state("balasagun", active=True, state="captured", held_by="mongol", label="Balasagun (1218)")
+    st.state("balasagun", active=True, state="captured", held_by="mongol", label="Balasagun (Qara Khitai beaten)")
     off("zhongdu", "liaoyang", "yehuling")
     st.state("almaliq", active=True, state="held", held_by="mongol", label="Almaliq (Karluk, with the Mongols)")
     st.state("r-jin", active=False)
@@ -334,21 +341,21 @@ def build() -> dict:
     # 5 ── 1219–1220
     st.step("otrar-bukhara", "Otrar, Bukhara, Samarkand", "1219–March 1220", """
         In 1218 the governor of Otrar seized a Mongol trade caravan and put its men to death as spies, and the
-        shah refused to punish him. Genghis answered in 1219. Chagatai and Ögedei besieged Otrar for five months
+        shah refused to punish him. Genghis answered in 1219. Chagatai and Ögedei besieged Otrar for months
         until a traitor opened a gate. Genghis and Tolui, with about 50,000 men, slipped past the Syr Darya
         fortresses across the Kyzyl Kum and appeared unnoticed before Bukhara, whose gates opened after a failed
-        sortie; the citadel held for twelve days, and a fire burned most of the city. In March 1220 Samarkand,
-        the capital, fell on the fifth day of the assault.""",
+        sortie; the citadel held for twelve days, and a fire burned most of the city. In March 1220 the
+        garrison of Samarkand, the capital, surrendered on the fifth day of the assault.""",
             date=when(1219, end=(1220, 3)), camera={"center": [71.0, 42.0], "zoom": 4.8},
             entities=polities(("Khwarazmian Empire", "Q63134381", "invaded 1219"))
-            + [ent("Mongol invasion of the Khwarazmian Empire", "Q431177", role="1219–1221"), ent("Otrar Catastrophe", "Q111943842", role="governor Inalchuq killed the caravan"),
+            + [ent("Mongol invasion of the Khwarazmian Empire", "Q431177", role="1219–1221"), ent("Otrar Catastrophe", "Q111943842", role="the siege of Otrar, 1219–20"),
                ent("Siege of Bukhara", "Q110970851", role="February 1220"), ent("Samarkand", "Q5753", role="capital, taken March 1220"),
                ent("Muhammad II of Khwarazm", "Q520090", role="the shah")])
     st.state("mongol-land", area=merge_rings(STEPPE, XIA, JIN_1215, TURKESTAN, KHW_1220))
     off("balasagun", "almaliq")
     st.state("r-jebe-west", active=False)
     st.state("r-kuchlug", active=False)
-    st.state("otrar", active=True, state="captured", held_by="mongol", label="Otrar (taken after five months)")
+    st.state("otrar", active=True, state="captured", held_by="mongol", label="Otrar (fell 1220)")
     st.state("bukhara", active=True, state="burning", held_by="mongol", label="Bukhara (Feb 1220, burned)")
     st.state("samarkand", active=True, state="captured", held_by="mongol", label="Samarkand (March 1220)")
     st.state("r-genghis-west", active=True, line=_line(R_GENGHIS_W))
@@ -362,20 +369,21 @@ def build() -> dict:
     # 6 ── 1220–1221
     st.step("khorasan", "The shah's death and the sack of Khorasan", "April 1220 – November 1221", """
         Genghis set Subutai and Jebe to hunt the shah, who fled west and died on an island in the Caspian in
-        December 1220. Gurganj, in the Amu Darya delta, resisted street by street and fell after a quarrel
-        between Jochi and his brothers. In February 1221 Tolui took Merv, which he sacked after it surrendered,
-        and on 10 April stormed Nishapur, whose people were put to death; Herat surrendered after an assault.
+        December 1220. Gurganj, in the Amu Darya delta, resisted street by street; Jochi and Chagatai
+        quarrelled over the siege, and the city fell in 1221 after Genghis gave Ögedei the command. At the end
+        of February 1221 Tolui reached Merv, which he sacked after it surrendered, and on 10 April stormed
+        Nishapur, whose people were put to death; Herat surrendered after an assault.
         The shah's son Jalal al-Din beat a Mongol force at Parwan, but Genghis caught him at the Indus in
         November 1221 and he escaped into India.""",
             date=when(1220, 4, end=(1221, 11)), camera={"center": [65.0, 38.0], "zoom": 4.4},
             entities=polities(("Khwarazmian Empire", "Q63134381", "destroyed 1220–21"))
             + [ent("Muhammad II of Khwarazm", "Q520090", role="died on a Caspian island, Dec 1220"), ent("Jalal ad-Din Mingburnu", "Q559416", role="beaten at the Indus"),
                ent("Tolui", "Q7517", role="took Merv, Nishapur, Herat"), ent("Jochi", "Q186581", role="before Gurganj"),
-               ent("Köneürgenç", "Q48472", role="last Khwarazmian capital"), ent("Battle of the Indus", "Q3269760", role="24 November 1221")])
+               ent("Köneürgenç", "Q48472", role="Gurganj, taken 1221"), ent("Battle of the Indus", "Q3269760", role="24 November 1221")])
     st.state("mongol-land", area=merge_rings(STEPPE, XIA, JIN_1215, TURKESTAN, KHWARAZM, BRIDGE))
     st.state("r-genghis-west", active=False)
     st.state("r-otrar", active=False)
-    for fid, label in (("gurganj", "Gurganj (razed 1221)"), ("merv", "Merv (Feb 1221)"), ("nishapur", "Nishapur (10 Apr 1221)"), ("herat", "Herat (1221)")):
+    for fid, label in (("gurganj", "Gurganj (razed 1221)"), ("merv", "Merv (1221)"), ("nishapur", "Nishapur (10 Apr 1221)"), ("herat", "Herat (1221)")):
         st.state(fid, active=True, state="captured", held_by="mongol", label=label)
     st.state("indus", active=True, state="contested")
     off("otrar", "bukhara")
@@ -388,7 +396,7 @@ def build() -> dict:
     at("jalal", offset(GURGANJ, east=-10_000, north=-12_000))
     go("jalal", R_JALAL, "Jalal al-Din to the Indus", kind="retreat", at=offset(INDUS, east=12_000, north=-8_000), state="routed")
     st.note(offset(ISLAND, east=-170_000, north=150_000), "The shah dies on a Caspian island, Dec 1220", "death")
-    st.note(offset(MERV, east=-120_000, north=110_000), "Gurganj: the hardest siege of the war", "clash")
+    st.note(offset(GURGANJ, east=-200_000, north=-80_000), "Gurganj: the hardest siege of the war", "clash")
 
     # 7 ── 1220–1223
     st.step("caspian", "Subutai and Jebe ride round the Caspian", "May 1220 – 31 May 1223", """
@@ -402,7 +410,7 @@ def build() -> dict:
             entities=polities()
             + [ent("Battle of the Kalka River", "Q570204", role="31 May 1223", show=False), ent("Subutai", "Q162217", role="took one tumen"),
                ent("Jebe", "Q1346632", role="took the other"), ent("Tabriz", "Q80053", role="bought off the Mongols"),
-               ent("Hamadan", "Q28587", role="submitted, then sacked"), ent("Derbent", "Q131416", role="gate of the Caucasus"),
+               ent("Hamadan", "Q28587", role="submitted, then sacked"), ent("Derbent", "Q131416", role="refused to surrender; gave guides"),
                ent("Mongol invasion of Europe", "Q852171", role="1223–1242")])
     st.state("tabriz", active=True, state="held", held_by="foes", label="Tabriz (paid tribute)")
     st.state("derbent", active=True)
@@ -422,8 +430,8 @@ def build() -> dict:
         In 1225 Genghis came back for Western Xia with about 180,000 men, and by 1226 he had taken Khara-Khoto,
         Wuwei and Lingwu, beating the Xia relief army on the frozen Yellow River. He died in August 1227 with
         Yinchuan under siege, and the death was hidden until the Xia emperor surrendered and was killed. His
-        son Ögedei, Khan from 1229, and Tolui then turned on the Jin, destroyed their last field army at
-        Sanfengshan and besieged Kaifeng. Allied with the Song, the Mongols took Caizhou in 1234, where the
+        son Ögedei, Khan from 1229, and Tolui then turned on the Jin, routed Wanyan Heda's army at Sanfengshan
+        in February 1232 and besieged Kaifeng. Allied with the Song, the Mongols took Caizhou in 1234, where the
         last Jin emperor died.""",
             date=when(1225, end=(1234,)), camera={"center": [108.0, 37.0], "zoom": 4.6},
             entities=polities(("Western Xia", "Q7427", "ended 1227"), ("Jin dynasty", "Q5066", "ended 1234"))
@@ -456,13 +464,14 @@ def build() -> dict:
         Mongols burned Kolomna and Moscow and took Vladimir in February 1238; Yuri fled and was killed with
         his army on the Sit River on 4 March. Batu's columns plundered fourteen northern towns, and tiny
         Kozelsk held out for seven weeks. Novgorod surrendered to spare itself and escaped the fire.""",
-            date=when(1236, 11, end=(1238, 5)), camera={"center": [43.0, 55.5], "zoom": 5.0},
+            date=when(1236, 11, end=(1238, 5)), camera={"center": [40.5, 56.0], "zoom": 5.0},
             entities=polities()
             + [ent("Mongol invasion of Kievan Rus'", "Q1134220", role="1237–1241"), ent("Batu Khan", "Q175138", role="commander"),
                ent("Subutai", "Q162217", role="planned the campaign"), ent("Siege of Ryazan", "Q1981024", role="fell 21 December 1237"),
                ent("Siege of Vladimir", "Q51108186", role="February 1238"), ent("Battle of the Sit River", "Q183249", role="4 March 1238"),
                ent("Kozelsk", "Q154661", role="held out seven weeks")])
     st.state("mongol-land", area=merge_rings(STEPPE, XIA, JIN_1215, TURKESTAN, KHWARAZM, BRIDGE, CHINA_1234, VOLGA))
+    st.state("karakorum", label="Karakorum")
     st.state("rus-devastated", active=True, area=RUS_DEVASTATED_1238)
     st.state("ryazan", active=True, state="captured", held_by="mongol", label="Ryazan (Dec 1237)")
     st.state("vladimir", active=True, state="burning", label="Vladimir (Feb 1238)")
@@ -476,15 +485,17 @@ def build() -> dict:
     drop("genghis", "ogedei-tolui")
     go("batu", R_RUS, "winter 1237–38", at=offset(SIT, east=-14_000, north=-10_000), state="engaged")
     at("yuri", offset(SIT, east=12_000, north=-8_000), state="destroyed")
-    st.note(offset(MOSCOW, east=-110_000, north=130_000), "Novgorod surrenders and is spared", "event")
+    st.note(NOVGOROD, "Novgorod surrenders and is spared", "event")
 
     # 10 ── 1238–1240
     st.step("kiev", "Chernigov and Kyiv", "mid-1238 – December 1240", """
         After the northern campaign Batu raided Crimea and the Mordvins in mid-1238. In the winter of 1239 his
         troops sacked Chernigov and Pereyaslavl, and Prince Michael of Kyiv fled. In November 1240 the Mongol
-        host reached Kyiv, so numerous that the chronicler could hear nothing over the screaming of its carts
-        and camels; the city was stormed in December, though St Sophia survived. Galicia-Volhynia was ravaged,
-        but its towns of Kremenets, Danilov and Kholm held. Six years later Carpini found Kyiv almost empty.""",
+        host reached Kyiv, so numerous that the chronicler could hear nothing over the squeaking of its carts
+        and the bawling of its camels; the city was stormed in December, though St Sophia survived.
+        Galicia-Volhynia was ravaged, but its towns of Kremenets, Danilov and Kholm held. The papal envoy
+        Carpini, passing six years later, wrote that scarcely two hundred houses were left, though his account
+        of Kyiv has been questioned.""",
             date=when(1238, 6, end=(1240, 12)), camera={"center": [34.0, 49.5], "zoom": 4.8},
             entities=polities()
             + [ent("Siege of Kyiv", "Q815162", role="28 Nov – 6 Dec 1240"), ent("Chernihiv", "Q157053", role="sacked 1239"),
@@ -537,13 +548,13 @@ def build() -> dict:
         Möngke Khan sent his brother Hulagu west with a very large army to bring Persia to heel. In 1256 he
         crushed the Nizari Ismaili strongholds, and the caliph's failure to send troops for the campaign, and his
         haughty replies, decided Hulagu to overthrow him. The army set out for Baghdad in November 1257; on 17
-        January the defenders' sortie was routed by flooding their camp. The siege began on 29 January, a stretch
-        of wall fell by 5 February, and Baghdad surrendered on 10 February. A week of sack followed; the caliph was
-        put to death, and the death toll is put anywhere from 90,000 to a million.""",
+        January the defenders' sortie was routed by flooding their camp. The assault began at the end of
+        January, Mongol siege engines breached the walls within days, and Baghdad surrendered on 10 February. A
+        week of sack followed and the caliph was put to death; how many died is unknown.""",
             date=when(1256, end=(1258, 2, 13)), camera={"center": [54.0, 36.0], "zoom": 3.9},
-            entities=polities(("Ilkhanate", "Q178084", "Hulagu's realm from 1256"), ("Abbasid Caliphate", "Q12536", "ended 10 Feb 1258"))
-            + [ent("Siege of Baghdad", "Q369560", role="29 Jan – 10 Feb 1258"), ent("Hulegu Khan", "Q177320", role="commander"),
-               ent("Möngke Khan", "Q7521", role="Great Khan, sent him"), ent("Alamut", "Q366079", role="Nizari Ismaili stronghold")])
+            entities=polities(("Ilkhanate", "Q178084", "the khanate Hulagu founded"), ("Abbasid Caliphate", "Q12536", "ended 10 Feb 1258"))
+            + [ent("Siege of Baghdad", "Q369560", role="29/30 Jan – 10 Feb 1258"), ent("Hulegu Khan", "Q177320", role="commander"),
+               ent("Möngke Khan", "Q7521", role="Great Khan, sent him"), ent("Alamut Castle", "Q4706020", role="Nizari Ismaili stronghold")])
     st.state("mongol-land", area=merge_rings(STEPPE, XIA, JIN_1215, TURKESTAN, KHWARAZM, BRIDGE, CHINA_1234, HORDE, PERSIA_1258))
     st.state("raid-1241", active=False)
     off("legnica", "mohi", "esztergom")
@@ -560,10 +571,11 @@ def build() -> dict:
     # 13 ── 1260
     st.step("ain-jalut", "Syria and Ain Jalut", "January – September 1260", """
         In 1260 Hulagu's army, with Armenian and Frankish allies, took Aleppo by siege and Damascus on 1 March,
-        and with them the Ayyubid dynasty fell. Hulagu sent the Mamluk sultan Qutuz an envoy demanding
-        surrender. But fodder in Syria ran short and he withdrew the main force to Azerbaijan, leaving the
-        general Kitbuqa with about one tumen. Qutuz put the envoys to death and marched out of Cairo, and on 3
-        September at Ain Jalut in Galilee his Mamluks defeated and killed Kitbuqa. Syria passed to the
+        and with them the Ayyubid dynasty fell. Hulagu sent envoys to the Mamluk sultan Qutuz in Cairo
+        demanding surrender; Qutuz put them to death. With fodder in Syria running short and the succession to
+        Möngke to settle, Hulagu withdrew the main force, leaving the general Kitbuqa with about one tumen.
+        Qutuz marched out of Cairo, and on 3 September at Ain Jalut in Galilee his Mamluks defeated and killed
+        Kitbuqa. Syria passed to the
         Mamluks and the Mongol advance in the west stopped.""",
             date=when(1260, 1, end=(1260, 9, 3)), camera={"center": [41.0, 35.0], "zoom": 4.7},
             entities=polities(("Ilkhanate", "Q178084", "Hulagu's realm"), ("Mamluk Sultanate", "Q282428", "victors at Ain Jalut"))
@@ -578,11 +590,10 @@ def build() -> dict:
     st.state("ain-jalut", active=True, state="contested")
     st.state("r-kitbuqa", active=True, line=_line(R_KITBUQA))
     st.state("r-qutuz", active=True, line=_line(R_QUTUZ))
-    drop("caliph")
-    go("hulagu", R_SYRIA, "1259–60: Aleppo and Damascus", at=offset(DAMASCUS, east=-14_000, north=10_000))
+    drop("caliph", "hulagu")  # the main army withdrew; its road to Damascus stays drawn as r-hulagu
     go("kitbuqa", R_KITBUQA, "left behind with one tumen", at=offset(AIN_JALUT, east=-8_000, north=6_000), state="destroyed")
     go("qutuz", R_QUTUZ, "Cairo to Ain Jalut", at=offset(AIN_JALUT, east=10_000, north=-8_000), state="engaged")
-    st.note(offset(DAMASCUS, east=-120_000, north=-130_000), "Hulagu withdraws to Azerbaijan, leaving Kitbuqa", "event")
+    st.note(offset(DAMASCUS, east=-120_000, north=-130_000), "Hulagu withdraws, leaving Kitbuqa", "event")
 
     # 14 ── 1260–1264
     st.step("khanates", "One empire becomes four", "1260–1264", """
@@ -632,14 +643,14 @@ def build() -> dict:
     st.state("r-aju", active=True, line=_line(R_AJU))
     go("aju", R_AJU, "from the north", at=offset(XIANGYANG, east=-14_000, north=10_000), state="engaged")
     at("xiangyang-garrison", offset(XIANGYANG, east=8_000, north=-5_000), state="destroyed")
-    st.note(offset(XIANGYANG, east=-140_000, north=120_000), "Counterweight trebuchets from Mosul, 1268", "event")
+    st.note(offset(XIANGYANG, east=-140_000, north=120_000), "Counterweight trebuchets from Mosul", "event")
 
     # 16 ── 1274–1276
     st.step("yangtze", "Bayan down the Yangtze to Lin'an", "1274 – February 1276", """
         With Xiangyang taken the Yangtze lay open. Lü Wenhuan, who had commanded many of the river garrisons,
         sailed down it with the Mongols and the forts surrendered one after another. Bayan led the advance;
-        Jiankang fell, Changzhou was massacred in 1275, and the chief minister Jia Sidao, whose offer to submit
-        Bayan refused, was killed. In January 1276 the defenders of Changsha chose mass suicide. Bayan and
+        Jiankang fell, Changzhou was massacred in 1275, and Jia Sidao, whose offer to submit Bayan refused, was
+        killed. In January 1276 the defenders of Changsha chose mass suicide. Bayan and
         Dong Wenbing reached Lin'an in February 1276, and the dowager empresses surrendered the child Emperor
         Gong of Song with the imperial seal.""",
             date=when(1274, end=(1276, 2)), camera={"center": [117.0, 31.0], "zoom": 5.4},
@@ -651,7 +662,7 @@ def build() -> dict:
     st.state("khanate-yuan", area=merge_rings(YUAN_1260, SOUTH_1276))
     st.state("xiangyang-front", active=False)
     st.state("r-aju", active=False)
-    for fid, label in (("wuhan", "Wuhan"), ("nanjing", "Nanjing (Jiankang)"), ("changzhou", "Changzhou (1275)"), ("hangzhou", "Lin'an (Feb 1276)")):
+    for fid, label in (("wuhan", "Wuchang (Wuhan)"), ("nanjing", "Nanjing (Jiankang)"), ("changzhou", "Changzhou (1275)"), ("hangzhou", "Lin'an (Feb 1276)")):
         st.state(fid, active=True, state="captured", held_by="mongol", label=label)
     st.state("r-bayan", active=True, line=_line(R_BAYAN))
     drop("aju", "xiangyang-garrison")
@@ -661,8 +672,9 @@ def build() -> dict:
     # 17 ── 1276–1279
     st.step("yamen", "The last Song fleet at Yamen", "1276 – 19 March 1279", """
         After the surrender the loyalists crowned the emperor's brothers: Zhao Shi near Fuzhou, who died on the
-        flight south into Guangdong, and then the boy Zhao Bing, enthroned on Lantau Island. In December 1278
-        the Song general Wen Tianxiang was captured and sent to the Yuan capital. On 19 March the Yuan fleets
+        flight south into Guangdong, and then the boy Zhao Bing, enthroned on Lantau Island. The loyalist Wen
+        Tianxiang, who had fought on in Guangdong and Jiangxi, was captured in Haifeng County and taken to the
+        Yuan capital. On 19 March 1279 the Yuan fleets
         of Li Heng and Zhang Hongfan, aided by fog and the tide, broke the Song fleet, which had roped
         itself into one mass off Yamen; the councilor Lu Xiufu leapt into the sea holding the child emperor.
         The Song dynasty was over and Kublai's conquest of China complete.""",
@@ -670,7 +682,7 @@ def build() -> dict:
             entities=polities(("Song dynasty", "Q7462", "ended at Yamen"), ("Yuan dynasty", "Q7313", "from 1271"))
             + [ent("Battle of Yamen", "Q1078359", role="19 March 1279"), ent("Zhao Bing", "Q7503", role="last Song emperor"),
                ent("Zhang Hongfan", "Q697567", role="Yuan admiral"), ent("Fuzhou", "Q68481", role="loyalist court, 1276"),
-               ent("Guangzhou", "Q16572", role="Guangdong")])
+               ent("Guangzhou", "Q16572", role="taken by Li Heng before Yamen")])
     st.state("khanate-yuan", area=merge_rings(YUAN_1260, SOUTH_1276, SOUTH_COAST))
     st.state("r-bayan", active=False)
     off("wuhan", "nanjing", "changzhou")
@@ -681,7 +693,7 @@ def build() -> dict:
     drop("bayan")
     go("song-fleet", R_SONG_FLIGHT, "1276–78: Fuzhou, Lantau, Yamen", kind="sail", at=offset(YAMEN, east=-8_000, north=6_000), state="destroyed")
     go("yuan-fleet", R_YUAN_FLEET, "Li Heng and Zhang Hongfan", kind="sail", at=offset(YAMEN, east=10_000, north=10_000), state="engaged")
-    st.note(offset(YAMEN, east=-230_000, north=210_000), "Wen Tianxiang captured, December 1278", "capture")
+    st.note(HAIFENG, "Wen Tianxiang captured at Haifeng", "capture")
 
     # ── features ────────────────────────────────────────────────────────────
     def city(fid: str, at, label: str, side: str, name: str | None = None, qid: str | None = None, **extra) -> dict:  # noqa: ANN001
@@ -721,13 +733,13 @@ def build() -> dict:
         city("wuwei", WUWEI, "Wuwei", "foes", "Wuwei", "Q249007"),
         city("lingwu", LINGWU, "Lingwu", "foes", "Lingwu", "Q609421"),
         city("caizhou", CAIZHOU, "Caizhou", "foes"),
-        city("ryazan", RYAZAN, "Ryazan", "foes", "Ryazan", "Q2746"),
+        city("ryazan", RYAZAN, "Ryazan", "foes"),  # Old Ryazan; the modern city (Q2746) is a different site
         city("moscow", MOSCOW, "Moscow", "foes", "Moscow", "Q649"),
         city("kozelsk", KOZELSK, "Kozelsk", "foes", "Kozelsk", "Q154661"),
         city("chernigov", CHERNIGOV, "Chernigov", "foes", "Chernihiv", "Q157053"),
         city("kiev", KIEV, "Kyiv", "foes", "Kyiv", "Q1899"),
         city("esztergom", ESZTERGOM, "Esztergom", "foes", "Esztergom", "Q171353"),
-        city("alamut", ALAMUT, "Alamut", "foes", "Alamut", "Q366079"),
+        city("alamut", ALAMUT, "Alamut", "foes", "Alamut Castle", "Q4706020"),
         city("baghdad", BAGHDAD, "Baghdad", "foes", "Baghdad", "Q1530"),
         city("aleppo", ALEPPO, "Aleppo", "foes", "Aleppo", "Q41183"),
         city("damascus", DAMASCUS, "Damascus", "foes", "Damascus", "Q3766"),
@@ -757,7 +769,7 @@ def build() -> dict:
         region("khanate-ilkhanate", "extent", "Ilkhanate", "mongol", ILKHANATE),
         march("r-xia", "Genghis against Western Xia, 1209", "mongol", _line(R_XIA)),
         march("r-jin", "Genghis against the Jin, 1211–15", "mongol", _line(R_JIN)),
-        march("r-jebe-manchuria", "Jebe to Liaoyang, 1211", "mongol", _line(R_JEBE_MANCHURIA)),
+        march("r-jebe-manchuria", "Jebe to Liaoyang, 1211–13", "mongol", _line(R_JEBE_MANCHURIA)),
         march("r-jebe-west", "Jebe after Kuchlug, 1216–18", "mongol", _line(R_JEBE_WEST)),
         march("r-kuchlug", "Kuchlug's flight, 1218", "foes", _line(R_KUCHLUG)),
         march("r-genghis-west", "Genghis to Bukhara and Samarkand, 1219–20", "mongol", _line(R_GENGHIS_W)),
@@ -797,25 +809,31 @@ def build() -> dict:
         camera={"center": [80.0, 44.0], "zoom": 2.9},
         intro=(
             "In 1206 an assembly of the steppe peoples proclaimed Temujin Genghis Khan, and within three generations his "
-            "descendants ruled more of Eurasia than any other state had held in one piece. This map follows that growth from "
+            "descendants ruled more of Eurasia than any other state had held in one piece. This story follows that growth from "
             "1206 to 1279: the wars on Western Xia and the Jin in northern China, the destruction of the Khwarazmian empire "
             "in Central Asia, the ride round the Caspian that ended at the Kalka, the invasions of the Rus' lands, Poland and "
             "Hungary, the fall of Baghdad and the check at Ain Jalut, the split of the empire into four khanates, and "
             "Kublai Khan's conquest of Song China. The shaded area is the land the Mongols held or ruled through vassals, "
             "redrawn step by step; the lines are the routes of their armies; the coloured cities are the places they took. "
-            "Wikidata dates the whole subject to 1206-1337, but this story stops at Yamen in 1279."
+            "The Mongol wars went on into the 14th century, but the story stops at Yamen in 1279."
         ),
-        outcome="The Mongols overran northern China, Central Asia, Iran and the Rus' lands and, by Yamen in 1279, all of Song China; since 1260 the empire had been four khanates under a nominal Great Khan.",
+        outcome="The Mongols overran northern China, Central Asia, Iran and the Rus' lands and, by Yamen in 1279, all of Song China; from 1260 the empire broke apart into four khanates under a nominal Great Khan.",
         uncertainty=(
-            "Every route and shaded area is a reconstruction. The sources name a few cities and battles but not the roads, so "
-            "the lines run between named places, and the shaded areas are hulls drawn around them, not borders: many towns "
-            "inside them held out or rebelled, and the Rus' principalities, Hungary and the Song were never held outright "
-            "at the dates shown. The shah's island in the Caspian is not identified, nor are the sites of Wulahai and "
-            "Parwan. Troop numbers are disputed (Khwarazm: 75,000 to 800,000; the Rus' campaign about 120,000; Baghdad "
-            "dead 90,000 to a million), and the medieval death tolls for Merv, Nishapur and Gurganj are almost certainly "
-            "inflated. The sources differ on dates: Wikidata starts the Central Asian war in 1216 and the article in 1209, and "
-            "Xiangyang in 1267 where the article gives October 1268. The cause of Genghis Khan's death is unknown. "
-            "The Mongol Empire and the states it fought are outlined from OpenHistoricalMap's own borders."
+            "Routes and shaded areas are reconstructions drawn between named places, not borders: many towns inside "
+            "them held out or rebelled, and the Rus' principalities, Hungary and the Song were never held outright at "
+            "the dates shown. The shah's Caspian island and the sites of Wulahai and Parwan are not identified. Army "
+            "sizes are disputed: Rashid al-Din and Juzjani gave over 600,000 and 800,000 Mongols for the invasion of "
+            "Khwarazm, modern historians from 75,000 (Sverdrup) to at most 200,000 (Stubbs and Rossabi); the army that "
+            "invaded the Rus' is put at about 120,000 and at about 60,000. Modern historians think the medieval tolls "
+            "for Merv, Nishapur and Gurganj inflated. For Baghdad one account gives a low estimate of about 90,000 dead "
+            "and higher ones of 200,000 to a million; later Muslim writers gave 800,000 to two million, and Hulagu's "
+            "own claim appears as two million and as 200,000. Dates differ: Zhongdu fell on 31 May or 1 June 1215; "
+            "Otrar held five months, or from December 1219 to February 1220; Genghis died in August 1227, or in "
+            "December by one account; Wen Tianxiang was taken in 1278 or February 1279; the Xiangyang siege began in "
+            "1267 or October 1268, and Rashid al-Din dates the new trebuchets there to 1268, another account to "
+            "engineers sent in 1272. Hulagu's main army withdrew in 1260 to Azerbaijan, short of fodder, or towards "
+            "Mongolia for the succession. The cause of Genghis Khan's death is unknown. The states are outlined from "
+            "OpenHistoricalMap's own borders."
         ),
         legend=[
             {"swatch": "#6d28d9", "label": "Land held by the Mongols (schematic)", "style": "fill"},
@@ -831,6 +849,12 @@ def build() -> dict:
             {"title": "Mongol invasion of Europe — Wikipedia", "url": "https://en.wikipedia.org/wiki/Mongol_invasion_of_Europe", "kind": "web"},
             {"title": "Siege of Baghdad (1258) — Wikipedia", "url": "https://en.wikipedia.org/wiki/Siege_of_Baghdad", "kind": "web"},
             {"title": "Mongol conquest of the Song dynasty — Wikipedia", "url": "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Song_dynasty", "kind": "web"},
+            {"title": "Mongol conquest of Western Xia — Wikipedia", "url": "https://en.wikipedia.org/wiki/Mongol_conquest_of_Western_Xia", "kind": "web"},
+            {"title": "Hulegu Khan — Wikipedia", "url": "https://en.wikipedia.org/wiki/Hulegu_Khan", "kind": "web"},
+            {"title": "Battle of Ain Jalut — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut", "kind": "web"},
+            {"title": "Division of the Mongol Empire — Wikipedia", "url": "https://en.wikipedia.org/wiki/Division_of_the_Mongol_Empire", "kind": "web"},
+            {"title": "Battle of Xiangyang — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Xiangyang", "kind": "web"},
+            {"title": "Battle of Yamen — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Yamen", "kind": "web"},
         ],
         sides=[
             {"id": "mongol", "name": "The Mongols", "color": "#6d28d9", "polity": {"name": "Mongol Empire", "wikidata": "Q12557"},

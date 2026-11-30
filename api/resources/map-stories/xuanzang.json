@@ -14,8 +14,7 @@
    "year": 629
   },
   "end": {
-   "year": 645,
-   "month": 1
+   "year": 645
   }
  },
  "camera": {
@@ -25,9 +24,9 @@
   ],
   "zoom": 3.3
  },
- "intro": "Xuanzang, a Chinese Buddhist monk of the Tang period, travelled from Chang'an to India and back between 629 and 645, seeking original scriptures. He crossed the Gansu corridor, followed the northern Silk Road past Turfan and Kucha, passed the Tian Shan to the Turkic khagan, and came by Samarkand, Balkh and the Hindu Kush to Gandhara and Kashmir. He then visited the Buddha's places in the Ganges plain, studied at Nalanda, toured eastern, southern and western India, took part in Harsha's assembly and came home by the Pamirs and Khotan to Chang'an. The date of departure is disputed (627 or 629), and the stages are known from the travelogue he recited after his return.",
- "outcome": "He returned with over six hundred texts, seven statues and more than a hundred relics, and spent his remaining years translating them in Chang'an.",
- "uncertainty": "The start is 627 in some East Asian sources and 629 in the three biographies and most modern accounts; the story uses 629. Every route line (the Gansu corridor, Tian Shan crossing, Iron Gates, Hindu Kush roads, the Ganges plain order, the southern tour, the Pamir return and the southern Tarim road) is reconstructed from named stops. Dates after 633 (Nalanda, the southern tour, the 643 assembly) are not given by the article. Southern tour order and the Multan visit are uncertain. Several town points are modern centroids.",
+ "intro": "Xuanzang, a Chinese Buddhist monk of the Tang period, travelled from Chang'an to India and back between 629 and 645, seeking original Sanskrit texts. He went west to the kingdoms of Agni and Kucha, crossed the Tian Shan to the Turkic khagan, and came by Samarkand, Balkh and the Hindu Kush to Gandhara and Kashmir. He then visited the Buddha's places in the Ganges plain, studied at Nalanda, toured eastern, southern and western India, attended Harsha's assembly at Kannauj and came home by the Khyber Pass, Kashgar, Khotan and Dunhuang to Chang'an. The date of departure is disputed (627 or 629), and the stages are known from the travelogue he recited after his return.",
+ "outcome": "According to his biography, he returned with over six hundred texts, seven statues of the Buddha and more than a hundred relics. He refused high office and spent the rest of his life translating Buddhist texts, until his death in 664.",
+ "uncertainty": "The start is 627 in Daoxun's Guang hongming ji and in Japanese and Korean texts, and 629 in Chinese and western versions and in all three biographies by his collaborators; most sources give 629, which is used here. Huili's biography has him meet Yabghu Qaghan, who died in 628 according to Persian and Turkish records, which would put the start in 627. His visits to Gandhara and Peshawar are put around 630, and to Varanasi around 635. The years given for the stages from Kashmir to the journey home (Kashmir from 631, the Ganges plain from 633, Nalanda from 636, the eastern and southern tour from 638, Harsha's assembly in 643 and the journey home in 644) are reconstructions. The road between the named stops is reconstructed throughout: the Gansu corridor to Hami, the Tian Shan crossing, the way from Samarkand to Balkh, the Hindu Kush roads, the order of places in the Ganges plain and on the tour of the south and west, and the return from the Khyber Pass over the Pamirs to Kashgar and along the southern Tarim basin to Dunhuang. Khotan is named both as a city he passed through on the way to India and, in the itinerary, as a stage of the return, which is followed here. The Prayag festival is called the Kumbha Mela in one account; the Indologist Kama MacLean, reading his memoir, describes it as a Buddhist festival with a Buddha statue and alms-giving. His travelogue mixes first-hand account with hearsay and the implausible. Several town points are modern centroids.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -352,7 +351,7 @@
    "id": "route",
    "kind": "route",
    "route_kind": "pilgrimage",
-   "label": "Outbound journey, 629-c.637",
+   "label": "Outbound journey",
    "line": [
     [
      108.858,
@@ -683,36 +682,36 @@
      41.4
     ],
     [
-     78.5243,
-     41.5825
+     78.4558,
+     41.5218
     ],
     [
-     78.1464,
-     41.7638
+     78.0099,
+     41.6419
     ],
     [
-     77.7664,
-     41.9438
+     77.5624,
+     41.7602
     ],
     [
-     77.3843,
-     42.1225
+     77.1132,
+     41.8768
     ],
     [
-     77.0,
-     42.3
+     76.6624,
+     41.9916
     ],
     [
-     76.5765,
-     42.4369
+     76.21,
+     42.1047
     ],
     [
-     76.1512,
-     42.5722
+     75.756,
+     42.216
     ],
     [
-     75.724,
-     42.7059
+     75.5266,
+     42.5272
     ],
     [
      75.295,
@@ -991,76 +990,128 @@
      31.33
     ],
     [
-     75.8328,
-     31.063
+     75.7618,
+     31.0118
     ],
     [
-     76.0842,
-     30.7954
+     75.9423,
+     30.6934
     ],
     [
-     76.3341,
-     30.5274
+     76.1217,
+     30.3747
     ],
     [
-     76.5828,
-     30.2589
+     76.2999,
+     30.0557
     ],
     [
-     76.83,
-     29.99
+     76.4769,
+     29.7365
     ],
     [
-     76.9393,
-     29.6786
+     76.6529,
+     29.4171
     ],
     [
-     77.0479,
-     29.367
+     76.8277,
+     29.0975
     ],
     [
-     77.1558,
-     29.0554
+     77.0014,
+     28.7776
     ],
     [
-     77.2631,
-     28.7437
+     77.1741,
+     28.4575
     ],
     [
-     77.3698,
-     28.4319
+     77.3458,
+     28.1372
     ],
     [
-     77.4758,
-     28.12
-    ],
-    [
-     77.5812,
-     27.808
+     77.5164,
+     27.8167
     ],
     [
      77.686,
      27.496
     ],
     [
-     78.06,
-     27.421
+     77.5812,
+     27.808
     ],
     [
-     78.4334,
-     27.345
+     77.4758,
+     28.12
     ],
     [
-     78.8063,
-     27.2679
+     77.3698,
+     28.4319
     ],
     [
-     79.1788,
-     27.1899
+     77.2631,
+     28.7437
     ],
     [
-     79.5506,
-     27.111
+     77.1558,
+     29.0554
+    ],
+    [
+     77.0479,
+     29.367
+    ],
+    [
+     76.9393,
+     29.6786
+    ],
+    [
+     76.83,
+     29.99
+    ],
+    [
+     77.0944,
+     29.7462
+    ],
+    [
+     77.3576,
+     29.5018
+    ],
+    [
+     77.6195,
+     29.2569
+    ],
+    [
+     77.8801,
+     29.0115
+    ],
+    [
+     78.1395,
+     28.7656
+    ],
+    [
+     78.3977,
+     28.5192
+    ],
+    [
+     78.6547,
+     28.2724
+    ],
+    [
+     78.9105,
+     28.025
+    ],
+    [
+     79.1651,
+     27.7772
+    ],
+    [
+     79.4185,
+     27.5289
+    ],
+    [
+     79.6708,
+     27.2802
     ],
     [
      79.922,
@@ -1210,7 +1261,7 @@
    "id": "route2",
    "kind": "route",
    "route_kind": "pilgrimage",
-   "label": "Southern tour, c.638-643",
+   "label": "Tour of the east, south and west",
    "line": [
     [
      85.444,
@@ -1601,180 +1652,300 @@
      20.01
     ],
     [
-     73.5538,
-     20.2459
+     74.1074,
+     20.1019
     ],
     [
-     73.317,
-     20.4815
+     74.4252,
+     20.1933
     ],
     [
-     73.0793,
-     20.7167
+     74.7433,
+     20.2841
     ],
     [
-     72.841,
-     20.9517
+     75.0618,
+     20.3743
     ],
     [
-     72.6019,
-     21.1863
+     75.3807,
+     20.4639
     ],
     [
-     72.362,
-     21.4205
+     75.7,
+     20.553
     ],
     [
-     72.1214,
-     21.6544
+     75.7089,
+     20.8825
     ],
     [
-     71.88,
-     21.888
+     75.7178,
+     21.212
     ],
     [
-     72.2308,
-     22.0101
+     75.7267,
+     21.5415
     ],
     [
-     72.5822,
-     22.1314
+     75.7357,
+     21.871
     ],
     [
-     72.9342,
-     22.252
+     75.7447,
+     22.2005
     ],
     [
-     73.2868,
-     22.3719
+     75.7537,
+     22.53
     ],
     [
-     73.64,
-     22.491
-    ],
-    [
-     73.9938,
-     22.6093
-    ],
-    [
-     74.3482,
-     22.7268
-    ],
-    [
-     74.7033,
-     22.8435
-    ],
-    [
-     75.0589,
-     22.9595
-    ],
-    [
-     75.4151,
-     23.0746
+     75.7629,
+     22.8595
     ],
     [
      75.772,
      23.189
     ],
     [
-     76.1384,
-     23.275
+     75.5955,
+     23.4963
     ],
     [
-     76.5052,
-     23.3601
+     75.4181,
+     23.8033
     ],
     [
-     76.8726,
-     23.4444
+     75.24,
+     24.1102
     ],
     [
-     77.2404,
-     23.5278
+     75.0609,
+     24.4168
     ],
     [
-     77.6086,
-     23.6103
+     74.881,
+     24.7233
     ],
     [
-     77.9773,
-     23.692
+     74.7002,
+     25.0295
     ],
     [
-     78.3465,
-     23.7727
+     74.5185,
+     25.3355
     ],
     [
-     78.7161,
-     23.8527
+     74.3359,
+     25.6413
     ],
     [
-     79.0862,
-     23.9317
+     74.1523,
+     25.9468
     ],
     [
-     79.4568,
-     24.0098
+     73.9678,
+     26.2521
     ],
     [
-     79.8277,
-     24.0871
+     73.7823,
+     26.5572
     ],
     [
-     80.1992,
-     24.1634
+     73.5958,
+     26.8621
     ],
     [
-     80.571,
-     24.2389
+     73.4084,
+     27.1666
     ],
     [
-     80.9434,
-     24.3134
+     73.2198,
+     27.471
     ],
     [
-     81.3161,
-     24.3871
+     73.0303,
+     27.7751
     ],
     [
-     81.6893,
-     24.4598
+     72.8397,
+     28.0789
     ],
     [
-     82.0629,
-     24.5316
+     72.648,
+     28.3825
     ],
     [
-     82.4369,
-     24.6025
+     72.4552,
+     28.6858
     ],
     [
-     82.8114,
-     24.6725
+     72.2613,
+     28.9888
     ],
     [
-     83.1862,
-     24.7415
+     72.0662,
+     29.2915
     ],
     [
-     83.5615,
-     24.8096
+     71.87,
+     29.594
     ],
     [
-     83.9372,
-     24.8768
+     71.6726,
+     29.8961
     ],
     [
-     84.3133,
-     24.943
+     71.474,
+     30.198
     ],
     [
-     84.6898,
-     25.0083
+     71.8583,
+     30.0837
     ],
     [
-     85.0667,
-     25.0726
+     72.2417,
+     29.9682
+    ],
+    [
+     72.6242,
+     29.8517
+    ],
+    [
+     73.0058,
+     29.7341
+    ],
+    [
+     73.3866,
+     29.6153
+    ],
+    [
+     73.7664,
+     29.4955
+    ],
+    [
+     74.1453,
+     29.3746
+    ],
+    [
+     74.5233,
+     29.2527
+    ],
+    [
+     74.9004,
+     29.1296
+    ],
+    [
+     75.2766,
+     29.0056
+    ],
+    [
+     75.6519,
+     28.8804
+    ],
+    [
+     76.0263,
+     28.7543
+    ],
+    [
+     76.3998,
+     28.6271
+    ],
+    [
+     76.7724,
+     28.4989
+    ],
+    [
+     77.1441,
+     28.3697
+    ],
+    [
+     77.5148,
+     28.2394
+    ],
+    [
+     77.8847,
+     28.1082
+    ],
+    [
+     78.2536,
+     27.976
+    ],
+    [
+     78.6217,
+     27.8428
+    ],
+    [
+     78.9888,
+     27.7086
+    ],
+    [
+     79.355,
+     27.5735
+    ],
+    [
+     79.7204,
+     27.4374
+    ],
+    [
+     80.0848,
+     27.3004
+    ],
+    [
+     80.4483,
+     27.1624
+    ],
+    [
+     80.8109,
+     27.0235
+    ],
+    [
+     81.1727,
+     26.8836
+    ],
+    [
+     81.5335,
+     26.7428
+    ],
+    [
+     81.8934,
+     26.6012
+    ],
+    [
+     82.2525,
+     26.4586
+    ],
+    [
+     82.6106,
+     26.3151
+    ],
+    [
+     82.9679,
+     26.1707
+    ],
+    [
+     83.3242,
+     26.0255
+    ],
+    [
+     83.6797,
+     25.8794
+    ],
+    [
+     84.0343,
+     25.7324
+    ],
+    [
+     84.3881,
+     25.5846
+    ],
+    [
+     84.7409,
+     25.4359
+    ],
+    [
+     85.0929,
+     25.2864
     ],
     [
      85.444,
@@ -2526,7 +2697,7 @@
    "id": "depart",
    "title": "Out of Chang'an and across Gansu",
    "time": "629",
-   "narrative": "Most sources, including all three biographies written by his collaborators, start Xuanzang's journey in 629; a minority tradition says 627, and one detail in a biography points to the earlier year. The monk set out from Chang'an, capital of the Tang, and followed the corridor through Liangzhou and Guazhou to the Yumen frontier and the oasis of Hami, where the road splits into the Silk Road routes. He recited his own travelogue only after returning, so the stages are known from later writing.",
+   "narrative": "Most sources, including all three biographies written by his collaborators, start Xuanzang's journey in 629; Daoxun's Guang hongming ji and Japanese and Korean texts say 627, and one detail in a biography points to the earlier year. The monk set out from Chang'an, capital of the Tang, defying his country's ban on travel abroad, and headed west for the kingdoms of Central Asia. He recited his own travelogue only after returning, so the stages are known from later writing.",
    "positions": {
     "monk": {
      "at": [
@@ -2814,7 +2985,7 @@
    "id": "tarim",
    "title": "Turfan, Agni and Kucha",
    "time": "630",
-   "narrative": "In 630 he reached the kingdom of Agni around Turfan and Karashahr. The Buddhist king and his uncle tried to keep him as a teacher; Xuanzang declined, and they gave him letters of introduction and money for the road. He noted more than ten monasteries and about two thousand monks there. Beyond, about two thousand mounted Turkic robbers fell to quarrelling over loot and scattered, and he came to Kucha, where he counted over a hundred monasteries and five thousand monks of the Sarvastivada school.",
+   "narrative": "In 630 he reached the kingdom of Agni (Yanqi), at Turpan. The Buddhist king and his uncle tried to keep him as a teacher; Xuanzang declined, and they gave him letters of introduction and money for the road. He noted more than ten monasteries and about two thousand monks there. Beyond, about two thousand mounted Turkic robbers fell to quarrelling over loot and scattered, and he came to Kucha, where he counted over a hundred monasteries and five thousand monks of the Sarvastivada school.",
    "positions": {
     "monk": {
      "at": [
@@ -3195,7 +3366,7 @@
    "id": "tianshan",
    "title": "Over the Tian Shan to the Turkic khagan",
    "time": "630",
-   "narrative": "From Aksu he turned north-west across the Tian Shan, reached the Tokmak area and met the great khagan of the Gokturks, who feasted him. He then went west and south-west to Tashkent. The route over the mountains is traditionally drawn through a high pass south of Issyk-Kul; the article names only Aksu, the Tian Shan, Tokmak and Tashkent, so the passes and the Issyk-Kul shore are reconstruction. Tashkent already held monasteries with remembered footprints of the Buddha.",
+   "narrative": "From Aksu he turned north-west across the Tian Shan, reached Tokmak and met the great khagan of the Gokturks. After a feast he went on west, then south-west, to Tashkent. His account of these lands describes monasteries, such as the Eastern Cakuri and the Ascarya, with footprints of the Buddha and images of him.",
    "positions": {
     "monk": {
      "at": [
@@ -3218,8 +3389,8 @@
        41.4
       ],
       [
-       77.0,
-       42.3
+       75.756,
+       42.216
       ],
       [
        75.295,
@@ -3579,36 +3750,36 @@
        41.4
       ],
       [
-       78.5243,
-       41.5825
+       78.4558,
+       41.5218
       ],
       [
-       78.1464,
-       41.7638
+       78.0099,
+       41.6419
       ],
       [
-       77.7664,
-       41.9438
+       77.5624,
+       41.7602
       ],
       [
-       77.3843,
-       42.1225
+       77.1132,
+       41.8768
       ],
       [
-       77.0,
-       42.3
+       76.6624,
+       41.9916
       ],
       [
-       76.5765,
-       42.4369
+       76.21,
+       42.1047
       ],
       [
-       76.1512,
-       42.5722
+       75.756,
+       42.216
       ],
       [
-       75.724,
-       42.7059
+       75.5266,
+       42.5272
       ],
       [
        75.295,
@@ -3685,7 +3856,7 @@
    "id": "bactria",
    "title": "Samarkand, Balkh and the Buddhas of Bamiyan",
    "time": "630",
-   "narrative": "From Tashkent the route ran south through Samarkand and the pass of the Iron Gates into Bactria. In the capital of Bactra, modern Balkh, he saw a monastery with a jewelled Buddha image and a tooth relic, a place the Turkic chieftains kept raiding. Crossing the Great Snow Mountains of the Hindu Kush, where brigands infested the valleys, he came to Bamiyan and described its standing Buddha, about 140 feet tall, and a copper Buddha cast in sections. Beyond lay Kapisa, where Mahayana was in vogue.",
+   "narrative": "From Tashkent he crossed Samarkand and other countries as far as Tukhara, lands held by warring Turkic chieftains, and came into Bactra. In the capital of Bactra, modern Balkh, he saw a monastery with a jewelled Buddha image and a tooth relic, a place the Turkic chieftains kept raiding. Crossing the Great Snow Mountains of the Hindu Kush, where brigands infested the valleys, he came to Bamiyan and described its standing Buddha, about 140 feet tall, and a copper Buddha cast in sections. Beyond lay Kapisa, where Mahayana was in vogue.",
    "positions": {
     "monk": {
      "at": [
@@ -4076,36 +4247,36 @@
        41.4
       ],
       [
-       78.5243,
-       41.5825
+       78.4558,
+       41.5218
       ],
       [
-       78.1464,
-       41.7638
+       78.0099,
+       41.6419
       ],
       [
-       77.7664,
-       41.9438
+       77.5624,
+       41.7602
       ],
       [
-       77.3843,
-       42.1225
+       77.1132,
+       41.8768
       ],
       [
-       77.0,
-       42.3
+       76.6624,
+       41.9916
       ],
       [
-       76.5765,
-       42.4369
+       76.21,
+       42.1047
       ],
       [
-       76.1512,
-       42.5722
+       75.756,
+       42.216
       ],
       [
-       75.724,
-       42.7059
+       75.5266,
+       42.5272
       ],
       [
        75.295,
@@ -4305,7 +4476,7 @@
    "id": "gandhara",
    "title": "Gandhara and the Swat valley",
    "time": "630",
-   "narrative": "Moving east through Kapisa, Nagarahara and the Khyber passes he entered Gandhara. In Pushkalavati and Peshawar's region he worshipped at great stupas and monasteries. In Udayana, along the Swat river, he recorded 1,400 monasteries of five early schools, many now desolate as Mahayana rose. He passed Taxila, with a major monastery of the Sautrantika school, and went on toward Kashmir. Along this stretch, the article tells, he was robbed on one trek near Sakala and a Brahmin ploughman raised the village alarm.",
+   "narrative": "Moving east from Kapisa through Lampaka and Nagarahara he entered Gandhara, whose capital Purusapura is modern Peshawar. He worshipped at its holy sites and praised its stupas and Buddha images, though he reported that Buddhism had declined there in favour of Shaivism and that most monasteries were deserted. Heading north, he worshipped at the great stupas and monasteries of Pushkalavati. In Udayana, along the Swat river, he recorded 1,400 monasteries of five early schools, many now desolate as Mahayana rose. He passed Taxila, with a major monastery of the Sautrantika school, and went on toward Kashmir.",
    "positions": {
     "monk": {
      "at": [
@@ -4360,8 +4531,7 @@
     {
      "name": "Gandhara",
      "wikidata": "Q213651",
-     "role": "region crossed",
-     "show": true
+     "role": "region crossed"
     },
     {
      "name": "Peshawar",
@@ -4701,36 +4871,36 @@
        41.4
       ],
       [
-       78.5243,
-       41.5825
+       78.4558,
+       41.5218
       ],
       [
-       78.1464,
-       41.7638
+       78.0099,
+       41.6419
       ],
       [
-       77.7664,
-       41.9438
+       77.5624,
+       41.7602
       ],
       [
-       77.3843,
-       42.1225
+       77.1132,
+       41.8768
       ],
       [
-       77.0,
-       42.3
+       76.6624,
+       41.9916
       ],
       [
-       76.5765,
-       42.4369
+       76.21,
+       42.1047
       ],
       [
-       76.1512,
-       42.5722
+       75.756,
+       42.216
       ],
       [
-       75.724,
-       42.7059
+       75.5266,
+       42.5272
       ],
       [
        75.295,
@@ -4970,7 +5140,7 @@
    "id": "kashmir",
    "title": "Two years in Kashmir",
    "time": "631",
-   "narrative": "He was received by the king of Kashmir and by monks of the Jayendra monastery, and stayed two years studying treatises with them. He found over a hundred monasteries and more than five thousand monks, four great stupas ascribed to Ashoka and the memory of Kanishka's monasteries and a great stupa storing treatises on copper plates. The Kashmir stay is one of the few firmly stated durations in the pilgrimage, which otherwise has few absolute dates beyond its start and end.",
+   "narrative": "He was received by the king of Kashmir and by monks of the Jayendra monastery, and stayed two years studying treatises with them. He found over a hundred monasteries and more than five thousand monks, four great stupas ascribed to Ashoka and the memory of Kanishka's monasteries and a great stupa storing treatises on copper plates.",
    "positions": {
     "monk": {
      "at": [
@@ -5353,36 +5523,36 @@
        41.4
       ],
       [
-       78.5243,
-       41.5825
+       78.4558,
+       41.5218
       ],
       [
-       78.1464,
-       41.7638
+       78.0099,
+       41.6419
       ],
       [
-       77.7664,
-       41.9438
+       77.5624,
+       41.7602
       ],
       [
-       77.3843,
-       42.1225
+       77.1132,
+       41.8768
       ],
       [
-       77.0,
-       42.3
+       76.6624,
+       41.9916
       ],
       [
-       76.5765,
-       42.4369
+       76.21,
+       42.1047
       ],
       [
-       76.1512,
-       42.5722
+       75.756,
+       42.216
       ],
       [
-       75.724,
-       42.7059
+       75.5266,
+       42.5272
       ],
       [
        75.295,
@@ -5639,7 +5809,7 @@
    "id": "plain",
    "title": "Through the Ganges plain",
    "time": "633",
-   "narrative": "Leaving Kashmir he went south-east through the Punjab and the kingdoms around Thanesar and Mathura to Kannauj, then followed the Buddha's life across the plain: Shravasti, the Lumbini and Kapilavastu country, Kushinagar and Varanasi's Deer Park, then Vaishali. The old Kannauj and Shravasti are named in the sources and map points exist for them; the exact order and the dates of each visit are reconstructions, which the brief does not give year by year.",
+   "narrative": "Leaving Kashmir he went south into Takka, between the Indus and the Vipasha rivers. After leaving the city of Sakala his party was robbed in the Great Palasha forest; he and a monk slipped away to a village, where a Brahmin tilling his land beat a drum and blew a conch, and about 80 men gathered to rescue the others. He went on by Jalamdhara to Mathura and then Sthanesvara (Thanesar), crossed the Ganges and came to Kannauj. From there he went by Ayodhya and other kingdoms to some of the holiest sites of Buddhism, Shravasti, Kapilavastu and Kushinagara, where the Buddha was cremated, and then to Varanasi and Vaishali.",
    "positions": {
     "monk": {
      "at": [
@@ -5662,20 +5832,28 @@
        31.33
       ],
       [
-       76.83,
-       29.99
-      ],
-      [
        77.686,
        27.496
+      ],
+      [
+       76.83,
+       29.99
       ],
       [
        79.922,
        27.031
       ],
       [
+       82.2,
+       26.8
+      ],
+      [
        82.051,
        27.517
+      ],
+      [
+       83.28,
+       27.47
       ],
       [
        83.916,
@@ -6060,36 +6238,36 @@
        41.4
       ],
       [
-       78.5243,
-       41.5825
+       78.4558,
+       41.5218
       ],
       [
-       78.1464,
-       41.7638
+       78.0099,
+       41.6419
       ],
       [
-       77.7664,
-       41.9438
+       77.5624,
+       41.7602
       ],
       [
-       77.3843,
-       42.1225
+       77.1132,
+       41.8768
       ],
       [
-       77.0,
-       42.3
+       76.6624,
+       41.9916
       ],
       [
-       76.5765,
-       42.4369
+       76.21,
+       42.1047
       ],
       [
-       76.1512,
-       42.5722
+       75.756,
+       42.216
       ],
       [
-       75.724,
-       42.7059
+       75.5266,
+       42.5272
       ],
       [
        75.295,
@@ -6368,76 +6546,128 @@
        31.33
       ],
       [
-       75.8328,
-       31.063
+       75.7618,
+       31.0118
       ],
       [
-       76.0842,
-       30.7954
+       75.9423,
+       30.6934
       ],
       [
-       76.3341,
-       30.5274
+       76.1217,
+       30.3747
       ],
       [
-       76.5828,
-       30.2589
+       76.2999,
+       30.0557
       ],
       [
-       76.83,
-       29.99
+       76.4769,
+       29.7365
       ],
       [
-       76.9393,
-       29.6786
+       76.6529,
+       29.4171
       ],
       [
-       77.0479,
-       29.367
+       76.8277,
+       29.0975
       ],
       [
-       77.1558,
-       29.0554
+       77.0014,
+       28.7776
       ],
       [
-       77.2631,
-       28.7437
+       77.1741,
+       28.4575
       ],
       [
-       77.3698,
-       28.4319
+       77.3458,
+       28.1372
       ],
       [
-       77.4758,
-       28.12
-      ],
-      [
-       77.5812,
-       27.808
+       77.5164,
+       27.8167
       ],
       [
        77.686,
        27.496
       ],
       [
-       78.06,
-       27.421
+       77.5812,
+       27.808
       ],
       [
-       78.4334,
-       27.345
+       77.4758,
+       28.12
       ],
       [
-       78.8063,
-       27.2679
+       77.3698,
+       28.4319
       ],
       [
-       79.1788,
-       27.1899
+       77.2631,
+       28.7437
       ],
       [
-       79.5506,
-       27.111
+       77.1558,
+       29.0554
+      ],
+      [
+       77.0479,
+       29.367
+      ],
+      [
+       76.9393,
+       29.6786
+      ],
+      [
+       76.83,
+       29.99
+      ],
+      [
+       77.0944,
+       29.7462
+      ],
+      [
+       77.3576,
+       29.5018
+      ],
+      [
+       77.6195,
+       29.2569
+      ],
+      [
+       77.8801,
+       29.0115
+      ],
+      [
+       78.1395,
+       28.7656
+      ],
+      [
+       78.3977,
+       28.5192
+      ],
+      [
+       78.6547,
+       28.2724
+      ],
+      [
+       78.9105,
+       28.025
+      ],
+      [
+       79.1651,
+       27.7772
+      ],
+      [
+       79.4185,
+       27.5289
+      ],
+      [
+       79.6708,
+       27.2802
       ],
       [
        79.922,
@@ -6571,7 +6801,7 @@
    "id": "magadha",
    "title": "Magadha, Bodh Gaya and Nalanda",
    "time": "636",
-   "narrative": "In Magadha he found sparse towns beside the Ganges, the ruins of Pataliputra with Ashoka's pillar, and monasteries about to crumble beside others in good order. He visited Gaya and the Bodhi tree with the Mahabodhi monastery and its decorated courts. Nalanda, the great monastic university, was his base for study in India; the pilgrim returned to it again after later journeys. The mainstream reconstruction puts his main stay there in the later 630s, a chronology the article does not itself fix.",
+   "narrative": "In Magadha he found sparse towns beside the Ganges, the ruins of Pataliputra with Ashoka's pillar, and monasteries about to crumble beside others in good order. He visited Gaya and the Bodhi tree with the Mahabodhi monastery and its decorated courts. At Nalanda, the great monastic university, he lived among several thousand monks and studied logic, grammar, Sanskrit and the Yogacara school with Silabhadra; he returned to it again after later journeys.",
    "positions": {
     "monk": {
      "at": [
@@ -6957,36 +7187,36 @@
        41.4
       ],
       [
-       78.5243,
-       41.5825
+       78.4558,
+       41.5218
       ],
       [
-       78.1464,
-       41.7638
+       78.0099,
+       41.6419
       ],
       [
-       77.7664,
-       41.9438
+       77.5624,
+       41.7602
       ],
       [
-       77.3843,
-       42.1225
+       77.1132,
+       41.8768
       ],
       [
-       77.0,
-       42.3
+       76.6624,
+       41.9916
       ],
       [
-       76.5765,
-       42.4369
+       76.21,
+       42.1047
       ],
       [
-       76.1512,
-       42.5722
+       75.756,
+       42.216
       ],
       [
-       75.724,
-       42.7059
+       75.5266,
+       42.5272
       ],
       [
        75.295,
@@ -7265,76 +7495,128 @@
        31.33
       ],
       [
-       75.8328,
-       31.063
+       75.7618,
+       31.0118
       ],
       [
-       76.0842,
-       30.7954
+       75.9423,
+       30.6934
       ],
       [
-       76.3341,
-       30.5274
+       76.1217,
+       30.3747
       ],
       [
-       76.5828,
-       30.2589
+       76.2999,
+       30.0557
       ],
       [
-       76.83,
-       29.99
+       76.4769,
+       29.7365
       ],
       [
-       76.9393,
-       29.6786
+       76.6529,
+       29.4171
       ],
       [
-       77.0479,
-       29.367
+       76.8277,
+       29.0975
       ],
       [
-       77.1558,
-       29.0554
+       77.0014,
+       28.7776
       ],
       [
-       77.2631,
-       28.7437
+       77.1741,
+       28.4575
       ],
       [
-       77.3698,
-       28.4319
+       77.3458,
+       28.1372
       ],
       [
-       77.4758,
-       28.12
-      ],
-      [
-       77.5812,
-       27.808
+       77.5164,
+       27.8167
       ],
       [
        77.686,
        27.496
       ],
       [
-       78.06,
-       27.421
+       77.5812,
+       27.808
       ],
       [
-       78.4334,
-       27.345
+       77.4758,
+       28.12
       ],
       [
-       78.8063,
-       27.2679
+       77.3698,
+       28.4319
       ],
       [
-       79.1788,
-       27.1899
+       77.2631,
+       28.7437
       ],
       [
-       79.5506,
-       27.111
+       77.1558,
+       29.0554
+      ],
+      [
+       77.0479,
+       29.367
+      ],
+      [
+       76.9393,
+       29.6786
+      ],
+      [
+       76.83,
+       29.99
+      ],
+      [
+       77.0944,
+       29.7462
+      ],
+      [
+       77.3576,
+       29.5018
+      ],
+      [
+       77.6195,
+       29.2569
+      ],
+      [
+       77.8801,
+       29.0115
+      ],
+      [
+       78.1395,
+       28.7656
+      ],
+      [
+       78.3977,
+       28.5192
+      ],
+      [
+       78.6547,
+       28.2724
+      ],
+      [
+       78.9105,
+       28.025
+      ],
+      [
+       79.1651,
+       27.7772
+      ],
+      [
+       79.4185,
+       27.5289
+      ],
+      [
+       79.6708,
+       27.2802
       ],
       [
        79.922,
@@ -7490,7 +7772,7 @@
    "id": "south",
    "title": "Round trip to the east and south",
    "time": "638",
-   "narrative": "From Nalanda Xuanzang toured outward. He went east to Kamarupa, where King Bhaskaravarman ruled, and down the east coast through Kalinga to Andhra, where he stayed at Amaravati and studied the Abhidharma texts there. He reached Kanchi, capital of the Pallavas, then crossed to Nashik and Maharashtra, Malwa and Valabhi, before returning to Nalanda. The article lists Kamarupa's kings but gives no dates for the tour; Multan and the Sind visit are named, but the southern loop in the map is a conjectural order.",
+   "narrative": "From Nalanda Xuanzang toured outward. He went east by Champa and Pundravardhana to Kamarupa, where King Bhaskaravarman ruled, and through Samatata, Tamralipti and Kalinga, lands he called the domain of east India. Turning south to Andhra, he stayed at Amaravati and studied the Abhidharma texts there. He reached Kanchi, capital of the Pallavas, which he called a strong centre of Buddhism.",
    "positions": {
     "monk": {
      "at": [
@@ -7523,6 +7805,10 @@
       [
        85.83,
        19.8
+      ],
+      [
+       80.36,
+       16.52
       ],
       [
        79.705,
@@ -7788,6 +8074,50 @@
       [
        80.36,
        16.52
+      ],
+      [
+       80.2995,
+       16.1852
+      ],
+      [
+       80.2392,
+       15.8503
+      ],
+      [
+       80.1791,
+       15.5155
+      ],
+      [
+       80.1192,
+       15.1806
+      ],
+      [
+       80.0595,
+       14.8457
+      ],
+      [
+       80.0,
+       14.5108
+      ],
+      [
+       79.9407,
+       14.1758
+      ],
+      [
+       79.8815,
+       13.8409
+      ],
+      [
+       79.8225,
+       13.506
+      ],
+      [
+       79.7637,
+       13.171
+      ],
+      [
+       79.705,
+       12.836
       ]
      ]
     },
@@ -7803,7 +8133,7 @@
    "id": "assembly",
    "title": "Harsha's assembly at Kannauj and Prayag",
    "time": "643",
-   "narrative": "After the southern loop he went back through Maharashtra, Valabhi and Ujjain and then to Nalanda. Harsha, ally of King Bhaskaravarman of Kamarupa, called a great assembly at Kannauj, attended by kings, Buddhist monks, Hindus and Jains. Xuanzang was invited to it and then to the festival of gifts at Prayag, where he watched the emperor's wide distribution to the poor. Back in Kannauj he was given a grand farewell. The year 643 is the usual reconstruction; the article does not date it.",
+   "narrative": "From Kanchi he went on by Nasik, Ajanta and Malwa to Mulasthana (Multan) and Pravata, before returning to Nalanda; the western kingdoms he describes also include Maharashtra, Valabhi, Gurjara and Ujjayani. At the request of Harsha, ally of King Bhaskaravarman of Kamarupa, he was welcomed to Kannauj for a great Buddhist assembly, attended by both monarchs and others from neighbouring kingdoms, by Buddhist monks, Hindus and Jains. Harsha then invited him to a festival at Prayag, where he watched the emperor's generous distribution of gifts to the poor. Back in Kannauj he was given a grand farewell.",
    "positions": {
     "monk": {
      "at": [
@@ -7822,16 +8152,28 @@
        12.836
       ],
       [
-       71.88,
-       21.888
+       73.79,
+       20.01
+      ],
+      [
+       75.7,
+       20.553
       ],
       [
        75.772,
        23.189
       ],
       [
+       71.474,
+       30.198
+      ],
+      [
        85.444,
        25.136
+      ],
+      [
+       79.922,
+       27.031
       ],
       [
        81.85,
@@ -8259,180 +8601,300 @@
        20.01
       ],
       [
-       73.5538,
-       20.2459
+       74.1074,
+       20.1019
       ],
       [
-       73.317,
-       20.4815
+       74.4252,
+       20.1933
       ],
       [
-       73.0793,
-       20.7167
+       74.7433,
+       20.2841
       ],
       [
-       72.841,
-       20.9517
+       75.0618,
+       20.3743
       ],
       [
-       72.6019,
-       21.1863
+       75.3807,
+       20.4639
       ],
       [
-       72.362,
-       21.4205
+       75.7,
+       20.553
       ],
       [
-       72.1214,
-       21.6544
+       75.7089,
+       20.8825
       ],
       [
-       71.88,
-       21.888
+       75.7178,
+       21.212
       ],
       [
-       72.2308,
-       22.0101
+       75.7267,
+       21.5415
       ],
       [
-       72.5822,
-       22.1314
+       75.7357,
+       21.871
       ],
       [
-       72.9342,
-       22.252
+       75.7447,
+       22.2005
       ],
       [
-       73.2868,
-       22.3719
+       75.7537,
+       22.53
       ],
       [
-       73.64,
-       22.491
-      ],
-      [
-       73.9938,
-       22.6093
-      ],
-      [
-       74.3482,
-       22.7268
-      ],
-      [
-       74.7033,
-       22.8435
-      ],
-      [
-       75.0589,
-       22.9595
-      ],
-      [
-       75.4151,
-       23.0746
+       75.7629,
+       22.8595
       ],
       [
        75.772,
        23.189
       ],
       [
-       76.1384,
-       23.275
+       75.5955,
+       23.4963
       ],
       [
-       76.5052,
-       23.3601
+       75.4181,
+       23.8033
       ],
       [
-       76.8726,
-       23.4444
+       75.24,
+       24.1102
       ],
       [
-       77.2404,
-       23.5278
+       75.0609,
+       24.4168
       ],
       [
-       77.6086,
-       23.6103
+       74.881,
+       24.7233
       ],
       [
-       77.9773,
-       23.692
+       74.7002,
+       25.0295
       ],
       [
-       78.3465,
-       23.7727
+       74.5185,
+       25.3355
       ],
       [
-       78.7161,
-       23.8527
+       74.3359,
+       25.6413
       ],
       [
-       79.0862,
-       23.9317
+       74.1523,
+       25.9468
       ],
       [
-       79.4568,
-       24.0098
+       73.9678,
+       26.2521
       ],
       [
-       79.8277,
-       24.0871
+       73.7823,
+       26.5572
       ],
       [
-       80.1992,
-       24.1634
+       73.5958,
+       26.8621
       ],
       [
-       80.571,
-       24.2389
+       73.4084,
+       27.1666
       ],
       [
-       80.9434,
-       24.3134
+       73.2198,
+       27.471
       ],
       [
-       81.3161,
-       24.3871
+       73.0303,
+       27.7751
       ],
       [
-       81.6893,
-       24.4598
+       72.8397,
+       28.0789
       ],
       [
-       82.0629,
-       24.5316
+       72.648,
+       28.3825
       ],
       [
-       82.4369,
-       24.6025
+       72.4552,
+       28.6858
       ],
       [
-       82.8114,
-       24.6725
+       72.2613,
+       28.9888
       ],
       [
-       83.1862,
-       24.7415
+       72.0662,
+       29.2915
       ],
       [
-       83.5615,
-       24.8096
+       71.87,
+       29.594
       ],
       [
-       83.9372,
-       24.8768
+       71.6726,
+       29.8961
       ],
       [
-       84.3133,
-       24.943
+       71.474,
+       30.198
       ],
       [
-       84.6898,
-       25.0083
+       71.8583,
+       30.0837
       ],
       [
-       85.0667,
-       25.0726
+       72.2417,
+       29.9682
+      ],
+      [
+       72.6242,
+       29.8517
+      ],
+      [
+       73.0058,
+       29.7341
+      ],
+      [
+       73.3866,
+       29.6153
+      ],
+      [
+       73.7664,
+       29.4955
+      ],
+      [
+       74.1453,
+       29.3746
+      ],
+      [
+       74.5233,
+       29.2527
+      ],
+      [
+       74.9004,
+       29.1296
+      ],
+      [
+       75.2766,
+       29.0056
+      ],
+      [
+       75.6519,
+       28.8804
+      ],
+      [
+       76.0263,
+       28.7543
+      ],
+      [
+       76.3998,
+       28.6271
+      ],
+      [
+       76.7724,
+       28.4989
+      ],
+      [
+       77.1441,
+       28.3697
+      ],
+      [
+       77.5148,
+       28.2394
+      ],
+      [
+       77.8847,
+       28.1082
+      ],
+      [
+       78.2536,
+       27.976
+      ],
+      [
+       78.6217,
+       27.8428
+      ],
+      [
+       78.9888,
+       27.7086
+      ],
+      [
+       79.355,
+       27.5735
+      ],
+      [
+       79.7204,
+       27.4374
+      ],
+      [
+       80.0848,
+       27.3004
+      ],
+      [
+       80.4483,
+       27.1624
+      ],
+      [
+       80.8109,
+       27.0235
+      ],
+      [
+       81.1727,
+       26.8836
+      ],
+      [
+       81.5335,
+       26.7428
+      ],
+      [
+       81.8934,
+       26.6012
+      ],
+      [
+       82.2525,
+       26.4586
+      ],
+      [
+       82.6106,
+       26.3151
+      ],
+      [
+       82.9679,
+       26.1707
+      ],
+      [
+       83.3242,
+       26.0255
+      ],
+      [
+       83.6797,
+       25.8794
+      ],
+      [
+       84.0343,
+       25.7324
+      ],
+      [
+       84.3881,
+       25.5846
+      ],
+      [
+       84.7409,
+       25.4359
+      ],
+      [
+       85.0929,
+       25.2864
       ],
       [
        85.444,
@@ -8574,7 +9036,7 @@
    "id": "khyber",
    "title": "Home by the Khyber and the Hindu Kush",
    "time": "644",
-   "narrative": "He set out for China with hundreds of texts and relics. The article tells only that he travelled through the Khyber Pass and then Kashgar, Khotan and Dunhuang. The mainstream route in the map turns north by Taxila and Peshawar, recrosses the Hindu Kush by the Kapisa roads, then runs through Kunduz, Badakhshan and the Wakhan corridor over the Pamirs, a wholly reconstructed line. He later wrote that the stages of the return were given in his earlier chapters.",
+   "narrative": "He left India for China with numerous Sanskrit texts on a caravan of twenty packhorses, and travelled through the Khyber Pass of the Uparisyena range. On the way out his travelogue had only listed many of the countries before Bactra, saying that fuller details came in the account of his return.",
    "positions": {
     "monk": {
      "at": [
@@ -8910,9 +9372,9 @@
   },
   {
    "id": "pamir",
-   "title": "Pamirs, Kashgar and Khotan",
+   "title": "Kashgar, Khotan and Dunhuang",
    "time": "644",
-   "narrative": "Beyond the Pamirs he came down to Kashgar and followed the southern Tarim rim by Yarkand and Khotan, famed for its oasis kingdom and jade. These are the stages the article lists on the way back: Kashgar, Khotan and Dunhuang. Xuanzang entered China again at the Dunhuang end of the corridor. The line along the southern edge of the Taklamakan, through Niya, Cherchen and Miran, is a reconstruction from the Silk Road geography rather than from the article.",
+   "narrative": "Beyond the mountains he came to Kashgar and went on to Khotan, then east to Dunhuang, on his way back to China. Along the Silk Road, as he and other travelling monks attested, government checkpoints examined travel permits into the Tang Empire.",
    "positions": {
     "monk": {
      "at": [
@@ -8931,8 +9393,20 @@
        35.0
       ],
       [
+       69.3,
+       35.6
+      ],
+      [
+       68.85,
+       36.73
+      ],
+      [
        70.57,
        37.12
+      ],
+      [
+       72.5,
+       37.0
       ],
       [
        75.23,
@@ -9562,7 +10036,7 @@
    "id": "changan",
    "title": "Return to Chang'an",
    "time": "645",
-   "narrative": "He reached Chang'an in 645, sixteen years after he had left Chinese territory, and a great procession celebrated his return. He brought over six hundred Mahayana and Hinayana texts, seven Buddha statues and more than a hundred relics. Emperor Taizong offered him high civil office; he refused and retired to a monastery to translate, which he did until he died on 5 February 664 at Yuhua Palace. His collaborators wrote the biography, and the Giant Wild Goose Pagoda stands in the city.",
+   "narrative": "He reached Chang'an on the seventh day of the first month of 645, sixteen years after he had left Chinese territory, and a great procession celebrated his return. According to his biography, he brought back over six hundred Mahayana and Hinayana texts, seven statues of the Buddha and more than a hundred relics. Emperor Taizong offered him high civil office; he refused and retired to a monastery to translate, which he did until he died on 5 February 664 at Yuhua Palace. Three of his collaborators wrote his biography, and in 652 he oversaw the building of the Giant Wild Goose Pagoda in Chang'an to keep the scriptures he had brought from India.",
    "positions": {
     "monk": {
      "at": [
@@ -9609,8 +10083,7 @@
     }
    ],
    "date": {
-    "year": 645,
-    "month": 1
+    "year": 645
    },
    "camera": {
     "center": [

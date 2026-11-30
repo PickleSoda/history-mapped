@@ -30,8 +30,8 @@
   "zoom": 3.8
  },
  "intro": "The First World War began in the summer of 1914, when Austria-Hungary's war on Serbia drew in Russia, Germany, France and Britain, and ended on 11 November 1918 with the armistice with Germany. It was fought across Europe and the Middle East. In the west a German sweep through Belgium was stopped at the Marne, and the armies dug in along a front from the Channel to Switzerland that moved little until 1918. In the east the Germans won great victories and Russia collapsed in revolution; at Gallipoli, in Mesopotamia and in Palestine the Ottoman Empire was fought; Italy joined the Allies in 1915, Romania in 1916 and the United States in 1917. This map follows the war in eighteen steps, from front to front. The routes, army positions and shaded areas are reconstructions.",
- "outcome": "The Allies won. Germany asked for an armistice on 11 November 1918, after Bulgaria, the Ottoman Empire and Austria-Hungary had already given up, and the Habsburg monarchy disintegrated.",
- "uncertainty": "Every route, army position and shaded area is a reconstruction drawn through towns the sources name: the German advance through Belgium, the retreat to the Aisne, the Race to the Sea, the Russian and German movements in East Prussia, Galicia and at Gorlice, the Tigris, Sinai and Palestine marches, the Arab army's path to Damascus, and the American crossing, whose port is not given in the sources used. The front lines are bands through named places, not surveyed trenches, and the regions of ground held or lost are schematic. The sources differ on dates: the Marne is 5–12 September in its article and 8–12 in Wikidata; Tannenberg is 26–30 August in the article and 23–30 in Wikidata; the Brusilov offensive began on 4 June by the article and 22 May by Wikidata. The Anzac landing point is conjectural.",
+ "outcome": "The Allies won. Germany signed an armistice on 11 November 1918, after Bulgaria, the Ottoman Empire and Austria-Hungary had already given up, and the Habsburg monarchy disintegrated.",
+ "uncertainty": "Every route, army position and shaded area is a reconstruction drawn through towns the sources name: the German advance through Belgium, the retreat to the Aisne, the Race to the Sea, the Russian and German movements in East Prussia, Galicia and at Gorlice, the Tigris, Sinai and Palestine marches, the Arab army's path to Damascus, and the American crossing, whose ports are not named. The front lines are bands through named places, not surveyed trenches, and the regions of ground held or lost are schematic. The Anzac landing point is conjectural. The Kut garrison is given as 8,000 strong, and as 11,000 soldiers plus cavalry when it reached Kut; around 13,000 were taken prisoner at the surrender.",
  "legend": [
   {
    "swatch": "#1d4ed8",
@@ -93,6 +93,31 @@
   {
    "title": "Battle of Vittorio Veneto — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Vittorio_Veneto",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Przemyśl — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Przemy%C5%9Bl",
+   "kind": "web"
+  },
+  {
+   "title": "Race to the Sea — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Race_to_the_Sea",
+   "kind": "web"
+  },
+  {
+   "title": "First Battle of Ypres — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Battle_of_Ypres",
+   "kind": "web"
+  },
+  {
+   "title": "Mesopotamian campaign — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign",
+   "kind": "web"
+  },
+  {
+   "title": "Armistice of Salonica — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Armistice_of_Salonica",
    "kind": "web"
   }
  ],
@@ -365,7 +390,7 @@
    "id": "aef-convoy",
    "side": "allies",
    "kind": "fleet",
-   "label": "American troop convoys"
+   "label": "American troopships"
   },
   {
    "id": "mesopotamia-force",
@@ -413,7 +438,7 @@
    "id": "aef-west",
    "side": "allies",
    "kind": "army",
-   "label": "American First Army"
+   "label": "American Expeditionary Forces"
   },
   {
    "id": "salonica-army",
@@ -3520,7 +3545,7 @@
    "id": "r-basra",
    "kind": "route",
    "route_kind": "voyage",
-   "label": "Landing at Basra",
+   "label": "Fao landing and advance to Basra",
    "side": "allies",
    "line": [
     [
@@ -3559,16 +3584,16 @@
      39.95
     ],
     [
-     26.1889,
-     40.0447
+     26.2,
+     40.02
     ],
     [
      26.29,
-     40.09
+     40.077
     ],
     [
-     26.4029,
-     40.1463
+     26.35,
+     40.115
     ]
    ],
    "active": false,
@@ -3855,48 +3880,56 @@
      40.6
     ],
     [
-     -72.8599,
-     40.7807
+     -73.8,
+     40.4
     ],
     [
-     -71.7137,
-     40.9501
+     -72.8686,
+     40.4742
     ],
     [
-     -70.5618,
-     41.1082
+     -71.9352,
+     40.5408
     ],
     [
-     -69.4046,
-     41.2547
+     -71.0,
+     40.6
     ],
     [
-     -68.2424,
-     41.3895
+     -69.9231,
+     40.7866
     ],
     [
-     -67.0755,
-     41.5126
+     -68.8403,
+     40.9631
     ],
     [
-     -65.9044,
-     41.6239
+     -67.7519,
+     41.1294
     ],
     [
-     -64.7295,
-     41.7233
+     -66.6581,
+     41.2855
     ],
     [
-     -63.5512,
-     41.8106
+     -65.5592,
+     41.4311
     ],
     [
-     -62.3699,
-     41.8859
+     -64.4556,
+     41.5663
     ],
     [
-     -61.186,
-     41.949
+     -63.3475,
+     41.6908
+    ],
+    [
+     -62.2353,
+     41.8047
+    ],
+    [
+     -61.1194,
+     41.9077
     ],
     [
      -60.0,
@@ -4270,148 +4303,164 @@
      21.4209
     ],
     [
-     39.7656,
-     21.7589
+     39.7243,
+     21.7181
     ],
     [
-     39.704,
-     22.0969
+     39.6214,
+     22.0152
     ],
     [
-     39.6421,
-     22.4349
+     39.518,
+     22.3123
     ],
     [
-     39.5799,
-     22.7728
+     39.4142,
+     22.6093
     ],
     [
-     39.5174,
-     23.1107
+     39.3099,
+     22.9063
     ],
     [
-     39.4546,
-     23.4486
+     39.2052,
+     23.2032
     ],
     [
-     39.3914,
-     23.7865
+     39.1,
+     23.5
     ],
     [
-     39.328,
-     24.1244
+     38.8926,
+     23.7789
     ],
     [
-     39.2641,
-     24.4622
+     38.6843,
+     24.0576
     ],
     [
-     39.2,
-     24.8
+     38.4751,
+     24.336
     ],
     [
-     39.0313,
-     25.1149
+     38.265,
+     24.6141
     ],
     [
-     38.8617,
-     25.4296
+     38.0539,
+     24.8919
     ],
     [
-     38.6912,
-     25.7441
+     37.8419,
+     25.1694
     ],
     [
-     38.5198,
-     26.0584
+     37.6289,
+     25.4465
     ],
     [
-     38.3475,
-     26.3724
+     37.415,
+     25.7234
     ],
     [
-     38.1742,
-     26.6863
+     37.2,
+     26.0
     ],
     [
-     38.0,
-     27.0
+     37.0226,
+     26.2952
     ],
     [
-     37.8285,
-     27.3133
+     36.8442,
+     26.5901
     ],
     [
-     37.6561,
-     27.6263
+     36.665,
+     26.8848
     ],
     [
-     37.4826,
-     27.9392
+     36.4848,
+     27.1793
     ],
     [
-     37.3082,
-     28.2518
+     36.3037,
+     27.4736
     ],
     [
-     37.1327,
-     28.5642
+     36.1215,
+     27.7676
     ],
     [
-     36.9562,
-     28.8764
+     35.9384,
+     28.0614
     ],
     [
-     36.7787,
-     29.1883
+     35.7543,
+     28.355
     ],
     [
-     36.6,
-     29.5
+     35.5692,
+     28.6483
     ],
     [
-     36.558,
-     29.8286
+     35.383,
+     28.9413
     ],
     [
-     36.5157,
-     30.1572
+     35.1958,
+     29.2341
     ],
     [
-     36.4732,
-     30.4858
+     35.0075,
+     29.5266
     ],
     [
-     36.4303,
-     30.8144
+     35.2813,
+     29.7872
     ],
     [
-     36.3872,
-     31.1429
+     35.5564,
+     30.0471
     ],
     [
-     36.3437,
-     31.4715
+     35.644,
+     30.3578
     ],
     [
-     36.3,
-     31.8
+     35.7321,
+     30.6685
     ],
     [
-     36.3019,
-     32.1426
+     35.8208,
+     30.979
     ],
     [
-     36.3038,
-     32.4852
+     35.9101,
+     31.2895
     ],
     [
-     36.3057,
-     32.8278
+     36.0,
+     31.6
     ],
     [
-     36.3076,
-     33.1705
+     36.0353,
+     31.9409
+    ],
+    [
+     36.0709,
+     32.2819
+    ],
+    [
+     36.1068,
+     32.6228
+    ],
+    [
+     36.1739,
+     32.9196
+    ],
+    [
+     36.2415,
+     33.2163
     ],
     [
      36.3096,
@@ -4525,7 +4574,7 @@
     {
      "name": "French Third Republic",
      "wikidata": "Q70802",
-     "role": "mobilised, 1 August",
+     "role": "ordered general mobilisation",
      "show": true
     },
     {
@@ -4568,7 +4617,7 @@
    "id": "frontiers",
    "title": "The Schlieffen sweep and the Battle of the Frontiers",
    "time": "4–31 August 1914",
-   "narrative": "Under the Schlieffen Plan about 80 per cent of the German army stood in the west, its right wing swinging through Belgium to wheel round Paris and pin the French against the Swiss border. Helmuth von Moltke had weakened the scheme by shifting strength to his left and by dropping the march through the Netherlands, so any delay in Belgium threatened it. French Plan XVII meanwhile threw offensives into Alsace-Lorraine, which failed disastrously, with over 260,000 French casualties. By the end of August the Allied left, the British Expeditionary Force among it, was in full retreat from the frontier battles.",
+   "narrative": "Under the Schlieffen Plan about 80 per cent of the German army stood in the west, its right wing swinging through Belgium to wheel round Paris and pin the French against the Swiss border. Helmuth von Moltke had shifted strength to his left and dropped the march through the Netherlands, so any delay in Belgium threatened the plan; the historian Richard Holmes argues that this left the right wing too weak for decisive success. French Plan XVII meanwhile threw offensives into Alsace-Lorraine, which failed disastrously, with casualties exceeding 260,000. The Germans won at Mons and in the Battle of the Frontiers, and by the end of August the Allied left, the British Expeditionary Force among it, was in full retreat.",
    "positions": {
     "de-right": {
      "at": [
@@ -4818,7 +4867,7 @@
    "id": "eastern-front",
    "title": "Tannenberg, Galicia and the Gorlice breakthrough",
    "time": "August 1914 – May 1915",
-   "narrative": "Russia kept a promise to France by sending two armies into East Prussia from 17 August, hurried forward without much of their supply. The German Eighth Army, shifted fast by rail, beat the Russian First Army at Gumbinnen, then surrounded and destroyed the Second at Tannenberg on 26–30 August; its commander, Samsonov, killed himself. Russia did better against Austria-Hungary in Galicia and besieged Przemyśl, but by spring 1915 was driven out, and the May offensive at Gorlice and Tarnów let the Central Powers invade Russian Poland.",
+   "narrative": "Russia kept a promise to France by sending two armies into East Prussia from 17 August, hurried forward without much of their supply. The Russian First Army forced the German Eighth Army to retreat after Gumbinnen, but the Germans, under their new commanders Hindenburg and Ludendorff and shifted fast by rail, then surrounded and destroyed the Second Army at Tannenberg on 26–30 August; its commander, Samsonov, killed himself. Russia did better against Austria-Hungary in Galicia, where the fortress of Przemyśl surrendered to it on 22 March 1915 after a long siege, but by spring 1915 it was driven out, and the May offensive at Gorlice and Tarnów let the Central Powers invade Russian Poland.",
    "positions": {
     "ru-1st": {
      "at": [
@@ -4882,6 +4931,7 @@
        54.59217
       ]
      ],
+     "label": "Gumbinnen: the Germans pull back",
      "conjectural": true
     },
     {
@@ -5209,8 +5259,8 @@
     },
     "bef": {
      "at": [
-      3.355905,
-      48.746874
+      3.191355,
+      48.980697
      ],
      "state": "engaged"
     },
@@ -5251,19 +5301,19 @@
      "type": "advance",
      "path": [
       [
-       2.549834,
-       49.777678
+       2.95,
+       48.72
       ],
       [
-       3.3,
-       49.5
+       3.1,
+       48.85
       ],
       [
-       3.355905,
-       48.746874
+       3.191355,
+       48.980697
       ]
      ],
-     "label": "into the gap",
+     "label": "6–8 September: into the gap",
      "conjectural": true
     },
     {
@@ -5461,8 +5511,8 @@
   {
    "id": "race-to-the-sea",
    "title": "The Race to the Sea",
-   "time": "13 September – 30 November 1914",
-   "narrative": "After the Marne each side tried to turn the other's open flank, and every move north drew a matching move, so that the armies stretched the line towards the Channel in what was later called the Race to the Sea. In October and November the First Battle of Ypres in Flanders stopped the last German bid for the ports. By the end of 1914 a continuous line of trenches ran from the Channel to the Swiss frontier. The Germans, who usually chose where to stand, held the better ground and most of France's coalfields; they had inflicted 230,000 more casualties than they suffered but had lost the quick victory they needed.",
+   "time": "17 September – 22 November 1914",
+   "narrative": "After the Marne each side tried to turn the other's open flank, and every move north drew a matching move, so that the armies stretched the line towards the Channel in what was later called the Race to the Sea. The race ended in Flanders, where in the First Battle of Ypres, from 19 October to 22 November, French, British and Belgian troops repulsed the German attacks. By the end of 1914 a continuous line of trenches ran from the Channel to the Swiss frontier. The Germans, who usually chose where to stand, held the better ground and most of France's coalfields; they had inflicted 230,000 more casualties than they suffered but had lost the quick victory they needed.",
    "positions": {
     "de-right": {
      "at": [
@@ -5537,8 +5587,8 @@
      "type": "march",
      "path": [
       [
-       3.355905,
-       48.746874
+       3.191355,
+       48.980697
       ],
       [
        3.4,
@@ -5563,18 +5613,18 @@
       2.386025,
       51.07702
      ],
-     "text": "Ypres: the last bid for the Channel ports",
+     "text": "Ypres, October–November: German attacks repulsed",
      "kind": "clash"
     }
    ],
    "date": {
     "year": 1914,
     "month": 9,
-    "day": 13,
+    "day": 17,
     "end": {
      "year": 1914,
      "month": 11,
-     "day": 30
+     "day": 22
     }
    },
    "camera": {
@@ -5603,7 +5653,7 @@
     {
      "name": "Race to the Sea",
      "wikidata": "Q250747",
-     "role": "September–November 1914"
+     "role": "17 September – 19 October 1914"
     },
     {
      "name": "First Battle of Ypres",
@@ -6145,7 +6195,7 @@
    "id": "ottoman-fronts",
    "title": "The Ottoman Empire joins in",
    "time": "November 1914 – January 1915",
-   "narrative": "The Ottoman Empire threatened Russia's Caucasus provinces and Britain's route to India through the Suez Canal. In December 1914 Enver Pasha attacked the Russians in the mountains in winter, with 100,000 men, and lost 86 per cent of them at Sarikamish. In Mesopotamia the British opened a campaign in November 1914 at the head of the Gulf. The Ottomans and Germans also invaded Persia in December, to cut Russian and British access to the oil at Baku, and the Canal was defended in 1915 and 1916.",
+   "narrative": "The Ottoman Empire threatened Russia's Caucasus provinces and Britain's route to India through the Suez Canal. In December 1914 Enver Pasha attacked the Russians in the mountains in winter, with 100,000 men, and lost 86 per cent of them at Sarikamish. In Mesopotamia the British landed at Fao in 1914 and advanced to Basra to secure the oil fields in nearby Persia. The Ottomans and Germans also invaded Persia in December, to cut Russian and British access to the oil at Baku, and the Canal was defended in 1915 and 1916.",
    "positions": {
     "tr-3rd": {
      "at": [
@@ -6327,6 +6377,9 @@
        30.4952
       ]
      ]
+    },
+    "r-race": {
+     "active": false
     }
    },
    "entry": 14
@@ -6335,12 +6388,12 @@
    "id": "gallipoli",
    "title": "Gallipoli",
    "time": "19 February 1915 – 9 January 1916",
-   "narrative": "Britain, France and Russia tried to knock the Ottoman Empire out of the war by taking the Turkish straits and exposing Constantinople to bombardment. In March 1915 the Allied fleet failed to force the Dardanelles, and on 25 April troops landed on the Gallipoli peninsula, the Australians and New Zealanders on the Aegean coast and British and French at the tip. After eight months and about 250,000 casualties on each side the land campaign was abandoned in January 1916. It made Mustafa Kemal's name and has a place in Turkish and Anzac memory.",
+   "narrative": "Britain, France and Russia tried to knock the Ottoman Empire out of the war by taking the Turkish straits and exposing Constantinople to bombardment. In March 1915 the Allied fleet failed to force the Dardanelles, and on 25 April troops landed on the Gallipoli peninsula: the Australians and New Zealanders on the Aegean coast and the British at the tip, at Helles, while the French made a diversionary landing on the Asian shore before joining the British at Helles. After eight months and about 250,000 casualties on each side the land campaign was abandoned in January 1916. It made Mustafa Kemal's name and has a place in Turkish and Anzac memory.",
    "positions": {
     "allied-fleet": {
      "at": [
-      26.40289,
-      40.14627
+      26.35,
+      40.115
      ]
     },
     "anzac": {
@@ -6385,19 +6438,19 @@
        39.95
       ],
       [
-       26.18892,
-       40.04467
+       26.2,
+       40.02
       ],
       [
        26.29,
-       40.09
+       40.077
       ],
       [
-       26.40289,
-       40.14627
+       26.35,
+       40.115
       ]
      ],
-     "label": "March 1915: the narrows",
+     "label": "18 March 1915: repulsed at the narrows",
      "conjectural": true
     },
     {
@@ -6498,21 +6551,30 @@
        39.95
       ],
       [
-       26.1889,
-       40.0447
+       26.2,
+       40.02
       ],
       [
        26.29,
-       40.09
+       40.077
       ],
       [
-       26.4029,
-       40.1463
+       26.35,
+       40.115
       ]
      ]
     },
     "canakkale": {
      "active": true
+    },
+    "r-sarikamish": {
+     "active": false
+    },
+    "r-basra": {
+     "active": false
+    },
+    "sarikamish": {
+     "state": null
     }
    }
   },
@@ -6767,7 +6829,7 @@
    "id": "kut-hejaz",
    "title": "Kut, the Hejaz and Romani",
    "time": "December 1915 – August 1916",
-   "narrative": "In Mesopotamia a British Indian force advancing up the Tigris was besieged at Kut, 160 kilometres south of Baghdad, from 7 December 1915. About 13,000 men surrendered on 29 April 1916, and the survivors were marched to camps in Anatolia, with many dying on the way; it has been called the Allies' worst defeat of the war. In June 1916 Sharif Hussein began the Arab Revolt with the Battle of Mecca and declared the Kingdom of the Hejaz. In August a German and Ottoman force that tried to approach the Suez Canal was beaten at Romani, and the British advanced across Sinai.",
+   "narrative": "In Mesopotamia a British Indian division that had advanced up the Tigris fell back from Ctesiphon to Kut, 160 kilometres south of Baghdad, and was besieged there from 7 December 1915. It surrendered on 29 April 1916; around 13,000 soldiers were taken prisoner, and many died on the march into captivity at Aleppo and in Anatolia. The historian Christopher Catherwood has called it the worst defeat of the Allies in the war. In June 1916 Sharif Hussein began the Arab Revolt with the Battle of Mecca and declared the Kingdom of the Hejaz. In August a German and Ottoman force that tried to approach the Suez Canal was beaten at Romani, and the British advanced across Sinai.",
    "positions": {
     "ind-force": {
      "at": [
@@ -7184,7 +7246,7 @@
     {
      "name": "Battle of the Somme",
      "wikidata": "Q132568",
-     "role": "1 July – 17 November 1916"
+     "role": "1 July – 18 November 1916"
     }
    ],
    "features": {
@@ -7202,6 +7264,9 @@
     "kut": {
      "state": null
     },
+    "romani": {
+     "state": null
+    },
     "r-kut": {
      "active": false
     },
@@ -7215,7 +7280,7 @@
    "id": "jutland",
    "title": "Jutland",
    "time": "31 May – 1 June 1916",
-   "narrative": "The German High Seas Fleet put to sea hoping to lure part of the British Grand Fleet into a trap, using Franz Hipper's battlecruisers as bait and submarines laid across the likely approaches. British signal intelligence gave the plan away, and Admiral Jellicoe sailed with the whole Grand Fleet to meet Beatty. Off Denmark's Jutland coast the two fleets fought three engagements amid much manoeuvring. It was the biggest naval battle of the war and the only full clash of battleships. The Germans inflicted more damage than they took, but the High Seas Fleet was afterwards confined to port.",
+   "narrative": "The German High Seas Fleet put to sea hoping to lure part of the British Grand Fleet into a trap, using Franz Hipper's battlecruisers as bait and submarines laid across the likely approaches. British signal intercepts showed that a major fleet operation was likely, and Admiral Jellicoe sailed with the Grand Fleet to meet Beatty's battlecruisers. Off Denmark's Jutland coast the two fleets fought three engagements amid much manoeuvring. It was the biggest naval battle of the war and the only full clash of battleships. The Germans inflicted more damage than they took, but the High Seas Fleet was afterwards confined to port.",
    "positions": {
     "grand-fleet": {
      "at": [
@@ -7772,6 +7837,21 @@
       ]
      ]
     },
+    "r-ru1": {
+     "active": false
+    },
+    "r-ru2": {
+     "active": false
+    },
+    "r-galicia": {
+     "active": false
+    },
+    "r-gorlice": {
+     "active": false
+    },
+    "tannenberg": {
+     "state": null
+    },
     "jutland-site": {
      "active": false
     },
@@ -7788,7 +7868,7 @@
    "id": "revolution-us",
    "title": "Revolution in Russia, America in the war",
    "time": "January 1917 – March 1918",
-   "narrative": "Germany's unrestricted submarine campaign in early 1917 cost American lives and ships, and on 6 April the United States declared war as an Associated Power. It had under 300,000 men then, but 667,000 reached France by June 1918 and 2 million by November, held back by Pershing until they could fight as their own army. In Russia the Tsar abdicated in March 1917, the Bolsheviks took power in November and arranged an armistice in December. When German troops marched on across Ukraine, they accepted the Treaty of Brest-Litovsk on 3 March 1918, which gave up vast lands in the west.",
+   "narrative": "Germany's unrestricted submarine campaign in early 1917 cost American lives and ships, and on 6 April the United States declared war as an Associated Power. It had under 300,000 men then, but 667,000 reached France by June 1918 and 2 million by the end of November, held back by Pershing until they could fight as their own army. In Russia the Tsar abdicated in March 1917, the Bolsheviks took power in November and arranged an armistice in December. When German troops marched on across Ukraine, they accepted the Treaty of Brest-Litovsk on 3 March 1918, which gave up vast lands in the west.",
    "positions": {
     "ru-sw-n": {
      "state": "hidden"
@@ -7819,6 +7899,14 @@
        40.6
       ],
       [
+       -73.8,
+       40.4
+      ],
+      [
+       -71.0,
+       40.6
+      ],
+      [
        -60.0,
        42.0
       ],
@@ -7839,7 +7927,7 @@
        47.1
       ]
      ],
-     "label": "1917–18: to France",
+     "label": "1917–18: troopships to France",
      "conjectural": true
     }
    ],
@@ -7879,7 +7967,7 @@
     {
      "name": "Russian Republic",
      "wikidata": "Q139319",
-     "role": "March–November 1917",
+     "role": "proclaimed September 1917, overthrown November",
      "show": true
     },
     {
@@ -7906,48 +7994,56 @@
        40.6
       ],
       [
-       -72.8599,
-       40.7807
+       -73.8,
+       40.4
       ],
       [
-       -71.7137,
-       40.9501
+       -72.8686,
+       40.4742
       ],
       [
-       -70.5618,
-       41.1082
+       -71.9352,
+       40.5408
       ],
       [
-       -69.4046,
-       41.2547
+       -71.0,
+       40.6
       ],
       [
-       -68.2424,
-       41.3895
+       -69.9231,
+       40.7866
       ],
       [
-       -67.0755,
-       41.5126
+       -68.8403,
+       40.9631
       ],
       [
-       -65.9044,
-       41.6239
+       -67.7519,
+       41.1294
       ],
       [
-       -64.7295,
-       41.7233
+       -66.6581,
+       41.2855
       ],
       [
-       -63.5512,
-       41.8106
+       -65.5592,
+       41.4311
       ],
       [
-       -62.3699,
-       41.8859
+       -64.4556,
+       41.5663
       ],
       [
-       -61.186,
-       41.949
+       -63.3475,
+       41.6908
+      ],
+      [
+       -62.2353,
+       41.8047
+      ],
+      [
+       -61.1194,
+       41.9077
       ],
       [
        -60.0,
@@ -8215,6 +8311,21 @@
        52.3154
       ]
      ]
+    },
+    "r-brusilov-n": {
+     "active": false
+    },
+    "r-brusilov-s": {
+     "active": false
+    },
+    "r-romania": {
+     "active": false
+    },
+    "brusilov-gains": {
+     "active": false
+    },
+    "east-1915": {
+     "active": false
     }
    }
   },
@@ -8222,7 +8333,7 @@
    "id": "palestine-baghdad",
    "title": "Baghdad and Jerusalem",
    "time": "March – December 1917",
-   "narrative": "Reorganised after Kut, British imperial forces took Baghdad on 11 March 1917. Further west the Egyptian Expeditionary Force, which had crossed Sinai after Romani, was halted at Gaza in March and April by German and Ottoman troops. At the end of October General Allenby won at Beersheba, defeated two Ottoman armies within weeks at Mughar Ridge, and took Jerusalem early in December. The Ottoman command was reshuffled, Falkenhayn giving way to Liman von Sanders.",
+   "narrative": "Reorganised after Kut, British imperial forces took Baghdad on 11 March 1917. Further west the Egyptian Expeditionary Force, which had crossed Sinai after Romani, was halted at Gaza in March and April by German and Ottoman troops. At the end of October General Allenby won at Beersheba, defeated two Ottoman armies within weeks at Mughar Ridge, and took Jerusalem early in December. In March 1918 Falkenhayn, blamed for the defeats at Gaza and Jerusalem, gave way to Liman von Sanders as the Ottoman commander in Palestine.",
    "positions": {
     "mesopotamia-force": {
      "at": [
@@ -8433,7 +8544,7 @@
    "id": "caporetto",
    "title": "Caporetto",
    "time": "24 October – 19 November 1917",
-   "narrative": "Near Kobarid, Austro-Hungarian forces reinforced by German units broke into the Italian line on the Isonzo, using stormtrooper infiltration and poison gas, and routed the Italian Second Army. The rest of the Italian army fell back 150 kilometres to the Piave. Its strength dropped from 1,800,000 men to 1,000,000, and Prime Minister Boselli's government fell. On the Piave the Italians, helped by Allied divisions, held the line for the winter.",
+   "narrative": "Near Kobarid, Austro-Hungarian forces reinforced by German units broke into the Italian line on the Isonzo, using stormtrooper infiltration and poison gas, and routed the Italian Second Army. The rest of the Italian army fell back 150 kilometres to the Piave. Its strength dropped from 1,800,000 men to 1,000,000, and Prime Minister Boselli's government fell. Six French and five British divisions were sent to Italy but held back on the Mincio, behind the Piave; the Italians repelled the last Austro-German push, from 15 November to 23 December, at Monte Grappa and held the Piave line.",
    "positions": {
     "de-ah-caporetto": {
      "at": [
@@ -8773,7 +8884,7 @@
    "id": "spring-offensive",
    "title": "The German spring offensive",
    "time": "21 March – 18 July 1918",
-   "narrative": "With Russia out of the war, Ludendorff gambled on a final blow in the west before American strength arrived. Operation Michael opened on 21 March 1918 against the British near Saint-Quentin and advanced 60 kilometres, an unprecedented distance, before running out of supplies across shell-torn ground, for Germany had no tanks or motor transport to follow up. Operation Georgette then aimed at the Channel ports, and Blücher and Yorck pressed towards Paris. On 15 July Germany attacked on the Marne to encircle Reims, and the counter-attack that answered it started the Allied victory.",
+   "narrative": "With Russia out of the war and American troops pouring in, the Central Powers knew they could not win a long war, and Ludendorff planned a final quick offensive in the west. Operation Michael opened on 21 March 1918 against the British near Saint-Quentin and advanced 60 kilometres, an unprecedented distance, before it was halted: lacking tanks or motorised artillery, and with supplies hauled ever further across shell-torn ground, the Germans could not consolidate their gains. Operation Georgette then aimed at the Channel ports, and Blücher and Yorck pressed towards Paris. On 15 July Germany attacked on the Marne to encircle Reims, and the counter-attack that answered it started the Allied victory.",
    "positions": {
     "de-west": {
      "at": [
@@ -8815,7 +8926,7 @@
        49.89417
       ]
      ],
-     "label": "Michael: 60 km in a fortnight",
+     "label": "Michael: a 60 km advance",
      "conjectural": true
     },
     {
@@ -10130,7 +10241,7 @@
    "id": "collapse-armistice",
    "title": "The collapse of the Central Powers",
    "time": "15 September – 11 November 1918",
-   "narrative": "The Macedonian front broke first: after the Vardar offensive and the victory at Dobro Pole from 15 September, French, Serbian and Greek armies reached Skopje, and Bulgaria signed at Salonica on 29-30 September. In Palestine Allenby's victory at Megiddo from 19 September opened the way to Damascus, to which the Arab forces came too, and the Ottomans signed at Mudros on 30 October. At Vittorio Veneto the Italians shattered the Austro-Hungarian army from 24 October, and an armistice followed at Villa Giusti on 3 November. In Germany the sailors' revolt at Kiel spread, a republic was proclaimed on 9 November and the armistice was signed on 11 November.",
+   "narrative": "The Macedonian front broke first: after the Vardar offensive and the victory at Dobro Pole from 15 September, French, Serbian and Greek armies reached Skopje, and Bulgaria signed an armistice at Salonica late on 29 September, in force the next day. In Palestine Allenby's victory at Megiddo from 19 September opened the way to Damascus, to which the Arab forces came too, and the Ottomans signed at Mudros on 30 October. At Vittorio Veneto the Italians shattered the Austro-Hungarian army from 24 October, and an armistice followed at Villa Giusti on 3 November. In Germany the sailors' revolt at Kiel spread, a republic was proclaimed on 9 November and the armistice was signed on 11 November.",
    "positions": {
     "salonica-army": {
      "at": [
@@ -10217,31 +10328,23 @@
      "type": "march",
      "path": [
       [
-       39.778567,
-       21.492796
+       35.556437,
+       30.047116
       ],
       [
-       39.2,
-       24.8
+       36.0,
+       31.6
       ],
       [
-       38.0,
-       27.0
-      ],
-      [
-       36.6,
-       29.5
-      ],
-      [
-       36.3,
-       31.8
+       36.10676,
+       32.62278
       ],
       [
        36.277221,
        33.405152
       ]
      ],
-     "label": "the northern Arab army",
+     "label": "the Arab Northern Army, by Daraa",
      "conjectural": true
     },
     {
@@ -10485,148 +10588,164 @@
        21.4209
       ],
       [
-       39.7656,
-       21.7589
+       39.7243,
+       21.7181
       ],
       [
-       39.704,
-       22.0969
+       39.6214,
+       22.0152
       ],
       [
-       39.6421,
-       22.4349
+       39.518,
+       22.3123
       ],
       [
-       39.5799,
-       22.7728
+       39.4142,
+       22.6093
       ],
       [
-       39.5174,
-       23.1107
+       39.3099,
+       22.9063
       ],
       [
-       39.4546,
-       23.4486
+       39.2052,
+       23.2032
       ],
       [
-       39.3914,
-       23.7865
+       39.1,
+       23.5
       ],
       [
-       39.328,
-       24.1244
+       38.8926,
+       23.7789
       ],
       [
-       39.2641,
-       24.4622
+       38.6843,
+       24.0576
       ],
       [
-       39.2,
-       24.8
+       38.4751,
+       24.336
       ],
       [
-       39.0313,
-       25.1149
+       38.265,
+       24.6141
       ],
       [
-       38.8617,
-       25.4296
+       38.0539,
+       24.8919
       ],
       [
-       38.6912,
-       25.7441
+       37.8419,
+       25.1694
       ],
       [
-       38.5198,
-       26.0584
+       37.6289,
+       25.4465
       ],
       [
-       38.3475,
-       26.3724
+       37.415,
+       25.7234
       ],
       [
-       38.1742,
-       26.6863
+       37.2,
+       26.0
       ],
       [
-       38.0,
-       27.0
+       37.0226,
+       26.2952
       ],
       [
-       37.8285,
-       27.3133
+       36.8442,
+       26.5901
       ],
       [
-       37.6561,
-       27.6263
+       36.665,
+       26.8848
       ],
       [
-       37.4826,
-       27.9392
+       36.4848,
+       27.1793
       ],
       [
-       37.3082,
-       28.2518
+       36.3037,
+       27.4736
       ],
       [
-       37.1327,
-       28.5642
+       36.1215,
+       27.7676
       ],
       [
-       36.9562,
-       28.8764
+       35.9384,
+       28.0614
       ],
       [
-       36.7787,
-       29.1883
+       35.7543,
+       28.355
       ],
       [
-       36.6,
-       29.5
+       35.5692,
+       28.6483
       ],
       [
-       36.558,
-       29.8286
+       35.383,
+       28.9413
       ],
       [
-       36.5157,
-       30.1572
+       35.1958,
+       29.2341
       ],
       [
-       36.4732,
-       30.4858
+       35.0075,
+       29.5266
       ],
       [
-       36.4303,
-       30.8144
+       35.2813,
+       29.7872
       ],
       [
-       36.3872,
-       31.1429
+       35.5564,
+       30.0471
       ],
       [
-       36.3437,
-       31.4715
+       35.644,
+       30.3578
       ],
       [
-       36.3,
-       31.8
+       35.7321,
+       30.6685
       ],
       [
-       36.3019,
-       32.1426
+       35.8208,
+       30.979
       ],
       [
-       36.3038,
-       32.4852
+       35.9101,
+       31.2895
       ],
       [
-       36.3057,
-       32.8278
+       36.0,
+       31.6
       ],
       [
-       36.3076,
-       33.1705
+       36.0353,
+       31.9409
+      ],
+      [
+       36.0709,
+       32.2819
+      ],
+      [
+       36.1068,
+       32.6228
+      ],
+      [
+       36.1739,
+       32.9196
+      ],
+      [
+       36.2415,
+       33.2163
       ],
       [
        36.3096,

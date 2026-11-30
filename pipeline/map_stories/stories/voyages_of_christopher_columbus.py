@@ -51,8 +51,8 @@ CADIZ_OFF = (-6.45, 36.45)
 SANLUCAR_OFF = (-6.5, 36.7)
 
 # ── voyage 1 (1492-1493), in segments each starting where the last ended ────
-V1_CANARIES = [P_MOUTH, (-7.1, 36.65), (-9.5, 34.0), (-13.0, 30.6), (-15.4, 28.3), (-15.8, 27.75), (-16.6, 27.7), (-17.0, 28.05)]
-V1_CROSSING = [(-17.0, 28.05), (-30.0, 28.0), (-45.0, 27.0), (-58.0, 25.5), (-70.0, 24.4), (-74.3, 24.1)]
+V1_CANARIES = [P_MOUTH, (-7.1, 36.65), (-9.5, 34.0), (-13.0, 30.6), (-15.4, 28.3), (-15.3, 28.0), (-15.45, 27.65), (-16.6, 27.7), (-17.0, 28.05)]
+V1_CROSSING = [(-17.0, 28.05), (-17.25, 27.95), (-30.0, 27.9), (-45.0, 27.0), (-58.0, 25.5), (-70.0, 24.4), (-74.3, 24.1)]
 V1_CUBA = [(-74.3, 24.1), (-74.7, 23.0), (-74.5, 22.3), (-75.4, 21.7), (-75.9, 21.4), (-75.2, 21.0), (-74.5, 20.6), (-74.0, 20.4),
            (-73.4, 20.05), (-72.1, 19.95)]
 V1_HOME_A = [(-72.1, 19.95), (-70.7, 20.1), (-69.4, 19.55), (-66.0, 23.5), (-55.0, 31.0), (-42.0, 36.0), (-30.0, 37.2), (-25.3, 36.95)]
@@ -60,17 +60,18 @@ V1_HOME_B = [(-25.3, 36.95), (-15.0, 37.8), (-9.5, 38.65)]
 V1_HOME_C = [(-9.5, 38.65), (-9.75, 37.6), (-9.3, 36.85), (-8.0, 36.85), (-6.85, 37.05), P_MOUTH]
 
 # ── voyage 2 (1493-1496) ────────────────────────────────────────────────────
-V2_OUT = [CADIZ_OFF, (-9.6, 34.5), (-20.0, 27.0), (-40.0, 20.5), (-55.0, 17.0), (-61.1, 15.45)]
-V2_ANTILLES = [(-61.1, 15.45), (-61.05, 15.95), (-61.0, 16.4), (-61.5, 17.3), (-63.3, 17.8), (-64.55, 17.85), (-64.3, 18.6),
+# the fleet called at the Canaries and sailed again on 7 October (Columbus article)
+V2_OUT = [CADIZ_OFF, (-9.6, 34.5), (-13.0, 30.6), (-16.0, 28.3), (-16.6, 27.85), (-17.0, 28.0), (-20.0, 27.0), (-40.0, 20.5), (-55.0, 17.0), (-61.1, 15.45)]
+V2_ANTILLES = [(-61.1, 15.45), (-61.2, 15.75), (-61.75, 15.8), (-61.85, 16.1), (-62.05, 16.8), (-62.0, 17.1), (-63.3, 17.8), (-64.55, 17.85), (-64.3, 18.6),
                (-65.3, 17.85), (-66.5, 17.75), (-67.4, 17.9), (-67.4, 18.3)]
 V2_HISPANIOLA = [(-67.4, 18.3), (-68.2, 19.0), (-69.3, 19.55), (-70.4, 20.1), (-71.6, 20.0), (-72.05, 19.9), (-71.1, 20.05)]
 V2_CUBA = [(-71.1, 20.05), (-72.7, 20.35), (-73.4, 20.05), (-74.0, 19.95), (-74.5, 20.0), (-75.1, 19.7), (-75.9, 19.75), (-76.8, 19.6),
-           (-77.4, 18.65), (-78.0, 19.5), (-79.2, 20.3), (-81.0, 21.2), (-82.2, 21.9), (-80.0, 19.4), (-77.0, 17.6), (-76.1, 17.75),
-           (-71.45, 17.45)]
+           (-77.4, 18.65), (-78.0, 19.5), (-79.2, 20.3), (-81.0, 21.2), (-82.2, 21.9), (-80.0, 19.4), (-78.6, 18.1), (-77.8, 17.75), (-77.0, 17.6),
+           (-76.1, 17.75), (-71.45, 17.45),
+           # back to La Isabela: unrecorded, drawn round the east end of Hispaniola
+           (-70.3, 17.8), (-68.9, 17.65), (-68.1, 18.4), (-68.2, 19.0), (-69.3, 19.55), (-70.4, 20.1), (-71.1, 20.05)]
 V2_HOME = [(-71.1, 20.05), (-69.4, 19.55), (-68.3, 19.25), (-66.2, 19.4), (-64.0, 19.3), (-62.3, 18.5), (-61.4, 17.2), (-61.1, 16.4),
            (-55.0, 21.0), (-42.0, 29.0), (-28.0, 34.0), (-16.0, 36.0), (-9.0, 37.55), (-9.3, 36.85), (-8.0, 36.85), (-6.7, 36.65), CADIZ_OFF]
-# the 1494 sortie ends off Cabo Beata; the fleet's return to La Isabela is not traced
-V2_CUBA_END = V2_CUBA[-1]
 
 # ── voyage 3 (1498-1500) ────────────────────────────────────────────────────
 V3_OUT = [SANLUCAR_OFF, (-9.2, 35.8), (-13.5, 33.5), (-16.15, 33.05), (-16.9, 32.55), (-17.1, 27.9), (-23.05, 14.8), (-27.0, 10.5),
@@ -85,7 +86,7 @@ V3_CHAINS = [(-69.9, 18.2), (-68.9, 17.7), (-67.9, 18.45), (-66.8, 19.7), (-55.0
 V4_OUT = [CADIZ_OFF, (-6.2, 35.5), (-10.5, 31.5), (-15.4, 28.3), (-30.0, 23.0), (-45.0, 18.0), (-58.0, 15.1), (-60.7, 14.7)]
 V4_TO_SD = [(-60.7, 14.7), (-64.0, 16.0), (-67.0, 17.4), (-68.9, 17.65), (-69.9, 18.2)]
 V4_TO_HONDURAS = [(-69.9, 18.2), (-71.6, 17.3), (-74.0, 17.4), (-77.0, 17.65), (-79.5, 17.0), (-82.5, 16.7), (-85.55, 16.55), (-85.8, 16.12)]
-V4_COAST = [(-85.8, 16.12), (-84.2, 16.4), (-82.8, 15.0), (-83.0, 13.5), (-83.0, 12.0), (-82.85, 10.15), (-82.5, 9.7), (-82.1, 9.45),
+V4_COAST = [(-85.8, 16.12), (-84.2, 16.4), (-82.8, 15.0), (-83.0, 13.5), (-82.85, 12.0), (-82.85, 10.15), (-82.5, 9.7), (-82.1, 9.45),
             (-81.3, 9.2), (-80.5, 9.6), (-79.65, 9.75), (-80.5, 9.6), (-81.3, 9.2)]
 V4_BACK = [(-81.3, 9.2), (-80.5, 9.65), (-79.65, 9.75), (-77.9, 9.9), (-77.6, 9.3), (-78.5, 13.0), (-80.3, 16.5), (-80.3, 19.2),
            (-79.2, 20.3), (-78.0, 19.3), (-77.5, 18.75), (-77.2, 18.58)]
@@ -140,13 +141,13 @@ def build() -> dict:
     sail("fleet-1492", V1_CANARIES, "Santa María, Pinta and Niña", start=True)
 
     # 2 ── 6 September – 12 October 1492
-    st.step("crossing", "Twenty-nine days without land", "6 September – 12 October 1492", """
-        For twenty-nine days the ships saw no land. On 13 September Columbus noticed that his compass no longer
-        pointed at the Pole Star, and on 7 October flocks of birds led him to change course. On the 10th he faced down
+    st.step("crossing", "Five weeks across the Atlantic", "6 September – 12 October 1492", """
+        On 13 September Columbus noticed that his compass no longer pointed at the Pole Star. After twenty-nine days
+        out of sight of land, on 7 October, flocks of birds led him to change course. On the 10th he faced down
         a mutiny of sailors who wanted to turn back. Near two in the morning of 12 October a lookout on the Pinta,
         Rodrigo de Triana, sighted land, and that morning Columbus went ashore with the royal banner on an island he
-        named San Salvador and the people there called Guanahani. He met Lucayan and Taíno people, and wrote that he
-        thought them easy to convert and to enslave.""",
+        named San Salvador and the people there called Guanahani. He met Lucayan and Taíno people, and wrote that they
+        would make good servants and would very easily become Christians.""",
         date=when(1492, 9, 6, end=(1492, 10, 12)), camera={"center": [-45.0, 27.0], "zoom": 3.4},
         entities=crown() + [ent("San Salvador Island", "Q845540", role="the likeliest Guanahani"), ent("Christopher Columbus", "Q7322", role="admiral")])
     for fid in ("san-salvador",):
@@ -157,14 +158,14 @@ def build() -> dict:
     # 3 ── 28 October 1492 – 6 January 1493
     st.step("cuba-hispaniola", "Cuba, Hispaniola and the wreck of the Santa María", "28 October 1492 – 6 January 1493", """
         From San Salvador the ships threaded the Bahamas and reached the northeast coast of Cuba, which Columbus
-        named Juana, on 28 October. On 21 November Martín Alonso Pinzón took the Pinta away east toward an island
-        called Babeque, for reasons the sources dispute. Columbus coasted on to Hispaniola, sighted on 5 or 6
-        December. On Christmas Day the Santa María ran aground on a sandbank and was lost. With the help of the
-        cacique Guacanagarix he built Fort Navidad from her timbers and left 39 men in it. On 6 January 1493 he found
-        the Pinta again.""",
+        named Juana, on 28 October. In late November Martín Alonso Pinzón took the Pinta away east toward an island
+        called Babeque, for reasons still disputed. Columbus coasted on to Hispaniola, sighted on 5 or 6
+        December. On Christmas Day the Santa María ran aground on a sandbank and was lost. The cacique Guacanagarix
+        helped him save her crew and cargo, and Columbus built Fort Navidad from her remains and left 39 men in it.
+        On 6 January 1493 he found the Pinta again.""",
         date=when(1492, 10, 28, end=(1493, 1, 6)), camera={"center": [-73.5, 21.5], "zoom": 5.4},
-        entities=crown() + [ent("La Navidad", "Q1798978", role="fort built 26 December 1492"), ent("Santa Maria", "Q107900", role="wrecked 25 December"),
-                            ent("Martín Alonso Pinzón", "Q505653", role="parted with the Pinta, 21 November")])
+        entities=crown() + [ent("La Navidad", "Q1798978", role="fort begun 26 December 1492"), ent("Santa Maria", "Q107900", role="wrecked 25 December"),
+                            ent("Martín Alonso Pinzón", "Q505653", role="parted with the Pinta, November 1492")])
     for fid in ("navidad",):
         st.state(fid, active=True)
     st.state("v1", line=_sea(V1_CANARIES, V1_CROSSING, V1_CUBA))
@@ -173,13 +174,15 @@ def build() -> dict:
     st.note((-72.2, 20.15), "Santa María aground, 25 December", "event")
 
     # 4 ── 16 January – 15 March 1493
-    st.step("first-return", "Home by way of the Azores and Lisbon", "16 January – 15 March 1493", """
-        The ships began the voyage home on 16 January 1493, calling at the Bay of Arrows on Samaná, where the only
-        armed clash of the voyage broke out. A great storm parted the Niña and the Pinta on the night of 13 February.
-        The Niña made Santa Maria in the Azores, where the island's captain held part of the crew for two days. A
-        second storm drove her into Lisbon on 4 March, and John II of Portugal received Columbus and warned that the
-        voyage might break the treaty of Alcáçovas. Columbus came back to Palos on 15 March 1493.""",
-        date=when(1493, 1, 16, end=(1493, 3, 15)), camera={"center": [-38.0, 33.0], "zoom": 3.1},
+    st.step("first-return", "Home by way of the Azores and Lisbon", "13 January – 15 March 1493", """
+        On 13 January 1493, at the last stop of the voyage in the Americas, the Bay of Rincón on the Samaná Peninsula,
+        the Spaniards clashed with the Ciguayos, the only people on this voyage to offer violent resistance, and Columbus named the
+        inlet the Bay of Arrows. The ships began the voyage home on 16 January. A great storm parted the Niña and the
+        Pinta on the night of 13 February. The Niña made Santa Maria in the Azores, where the island's captain held
+        part of the crew for two days. A second storm drove her into Lisbon on 4 March, and John II of Portugal received
+        Columbus and told him he believed the voyage violated the 1479 Treaty of Alcáçovas. Columbus came back to Palos
+        on 15 March 1493.""",
+        date=when(1493, 1, 13, end=(1493, 3, 15)), camera={"center": [-38.0, 33.0], "zoom": 3.1},
         entities=crown() + [ent("Santa Maria Island", "Q217262", role="first landfall in the Azores"), ent("Lisbon", "Q597", role="forced stop, 4 March"),
                             ent("Palos de la Frontera", "Q622030", role="return, 15 March"), ent("Isabella I of Castile", "Q45859", role="received Columbus"),
                             ent("Ferdinand II of Aragon", "Q12860", role="received Columbus")])
@@ -191,8 +194,9 @@ def build() -> dict:
 
     # 5 ── 25 September – 22 November 1493
     st.step("second-antilles", "A fleet of seventeen reaches the Antilles", "25 September – 22 November 1493", """
-        The second voyage was a colonising fleet of two carracks and fifteen caravels, which left Cádiz on 25
-        September 1493. On 3 November Columbus sighted Dominica and named it, then Marie-Galante, and explored
+        The second voyage was a colonising fleet of two carracks and fifteen caravels, which left Cádiz in late
+        September 1493, took on supplies in the Canary Islands and sailed again on 7 October. On 3 November Columbus
+        sighted Dominica and named it, then Marie-Galante, and explored
         Guadeloupe until the 10th. He turned north through the Lesser Antilles, naming Montserrat, Antigua, Santa Cruz
         and the Virgin Islands; the exact course is debated. He sighted Puerto Rico on 17 November, landed at the Bay of
         Añasco on the 19th and called the island San Juan Bautista.""",
@@ -209,13 +213,14 @@ def build() -> dict:
 
     # 6 ── 22 November 1493 – 2 January 1494
     st.step("isabela", "Navidad destroyed; La Isabela founded", "22 November 1493 – 2 January 1494", """
-        On 22 November Columbus crossed to Hispaniola. At Monte Cristi his men found decomposing bodies, and on
-        27 November no one answered the signal guns at La Navidad. Next day they found the fort burned and its garrison
-        dead; the sources tell that two Spaniards had formed a gang that raped and robbed, and that Caonabo's people then
-        wiped the fort out. Fighting the winds, the fleet covered 32 miles in 25 days and founded La Isabela on the north
-        coast on 2 January 1494, the first European town in the Americas. Columbus then sought gold in the interior.""",
+        On 22 November Columbus crossed to Hispaniola. At Monte Cristi his men found decomposing bodies, and on the
+        night of 27 November no one answered the signal guns at La Navidad. They found the fort burned and its garrison
+        dead. A cousin of Guacanagarix said Caonabo had wiped them out, and it emerged that two of the Spaniards had
+        formed a murderous gang in search of gold and women, prompting Caonabo's wrath. Fighting the winds, the fleet
+        covered 32 miles in 25 days and reached a plain on the north coast on 2 January 1494, where it founded La
+        Isabela, the first stable Spanish town in the Americas. Columbus then sought gold in the interior.""",
         date=when(1493, 11, 22, end=(1494, 1, 2)), camera={"center": [-71.0, 19.6], "zoom": 6.3},
-        entities=crown() + [ent("La Navidad", "Q1798978", role="found burned, 28 November"), ent("La Isabela", "Q1543031", role="founded January 1494")])
+        entities=crown() + [ent("La Navidad", "Q1798978", role="found burned, November 1493"), ent("La Isabela", "Q1543031", role="founded late 1493 or early 1494")])
     st.state("navidad", state="destroyed")
     st.state("isabela", active=True, state="founded")
     st.state("v2", line=_sea(V2_OUT, V2_ANTILLES, V2_HISPANIOLA))
@@ -223,22 +228,23 @@ def build() -> dict:
 
     # 7 ── 24 April – 20 August 1494
     st.step("cuba-jamaica-1494", "Cuba and Jamaica", "24 April – 20 August 1494", """
-        Leaving his brothers and officers in charge on Hispaniola, Columbus sailed on 24 April 1494 and reached Cuba
-        on 30 April, then Discovery Bay on Jamaica on 5 May. He explored the south coast of Cuba, which he believed was
-        a peninsula of China, with several islands including La Evangelista, today the Isla de la Juventud, and
-        returned to Hispaniola on 20 August. Meanwhile discipline on the island broke down; by the end of 1494 disease
-        and famine had claimed two-thirds of the settlers, and Columbus's tribute and enslavement of the Taíno began
-        to destroy the people he had come to convert.""",
+        Before sailing, Columbus ordered a large body of men under Pedro Margarit to enforce Spanish control across
+        Hispaniola. He left on 24 April 1494 and reached Cuba on 30 April, then Discovery Bay on Jamaica on 5 May. He
+        explored the south coast of Cuba, which he believed was a peninsula of China, with several islands including
+        La Evangelista, today the Isla de la Juventud, and returned to Hispaniola on 20 August. In his absence
+        Margarit's men raped women, took men captive and stole from the island's people; by the end of 1494 disease
+        and famine had killed two-thirds of the Spanish settlers. After his return Columbus made war on the Taíno of
+        Hispaniola until they surrendered and agreed to pay tribute.""",
         date=when(1494, 4, 24, end=(1494, 8, 20)), camera={"center": [-76.0, 19.8], "zoom": 5.0},
         entities=crown() + [ent("La Isabela", "Q1543031", role="base of the colony")])
     st.state("v2", line=_sea(V2_OUT, V2_ANTILLES, V2_HISPANIOLA, V2_CUBA))
-    sail("fleet-1493", V2_CUBA + [V2_HOME[0]], "south coast of Cuba and Jamaica, back to La Isabela")
+    sail("fleet-1493", V2_CUBA, "south coast of Cuba and Jamaica, back to Hispaniola")
 
     # 8 ── 10 March – 11 June 1496
     st.step("second-return", "The long way home from La Isabela", "10 March – 11 June 1496", """
         The fleet left La Isabela on 10 March 1496 and fought the trade winds so long that supplies ran low; on 10
         April Columbus asked the people of Guadeloupe for food, and when the landing party was ambushed with arrows
-        the Spaniards burned huts and held thirteen women and children until they sold cassava. The Niña and the India,
+        the Spaniards destroyed some huts and held thirteen women and children until they sold cassava. The Niña and the India,
         a ship built in the Americas, left Guadeloupe on 20 April. They landed in Portugal near Odemira on 8 June and
         came into the Bay of Cádiz on 11 June 1496.""",
         date=when(1496, 3, 10, end=(1496, 6, 11)), camera={"center": [-35.0, 28.0], "zoom": 3.2},
@@ -265,15 +271,15 @@ def build() -> dict:
 
     # 10 ── 1–19 August 1498
     st.step("third-paria", "The mainland at Paria", "1–19 August 1498", """
-        Columbus saw the mouth of the Orinoco and knew from the size of the land that it was a continent, an otro
-        mundo, though he still took it for Asia, perhaps the Earthly Paradise. On 2 August he landed at Icacos Point on
-        Trinidad, and on 5 August his men went ashore on the Paria Peninsula, the first recorded European landing on the
-        South American mainland. Pearls drew him west along the coast. He passed Chacachacare, reached Margarita on 14
-        August, and, ill and half-blind from sleeplessness, turned north-west to Hispaniola, where he arrived on 19
-        August.""",
+        On 1 August Columbus reached land near the mouth of the Orinoco and recognised from its topography that it
+        was a continental mainland, an otro mundo, though he still took it for Asia, perhaps the Earthly Paradise. On
+        2 August he landed at Icacos Point on Trinidad, and on 5 August his men went ashore on the Paria Peninsula, the
+        first recorded European landing on the South American mainland. Pearls drew him west along the coast. He passed
+        Chacachacare, reached Margarita on 14 August, and, in poor health, turned north-west to Hispaniola, where he
+        arrived on 19 August.""",
         date=when(1498, 8, 1, end=(1498, 8, 19)), camera={"center": [-66.5, 14.5], "zoom": 4.7},
         entities=crown() + [ent("Paria Peninsula", "Q1668558", role="mainland landing, 5 August"), ent("Margarita Island", "Q334738", role="reached 14 August"),
-                            ent("Santo Domingo", "Q34820", role="Spanish capital on Hispaniola")])
+                            ent("Santo Domingo", "Q34820", role="founded by Bartholomew Columbus, 1496–1498")])
     for fid in ("paria", "margarita"):
         st.state(fid, active=True)
     st.state("v3", line=_sea(V3_OUT, V3_TRINIDAD, V3_PARIA, V3_TO_HISPANIOLA))
@@ -283,10 +289,10 @@ def build() -> dict:
     st.step("third-arrest", "Rebellion, Bobadilla and chains", "19 August 1498 – 12 December 1500", """
         On Hispaniola the settlers were in revolt. Francisco Roldán held the region of Xaraguá, and Columbus had to
         make peace on humiliating terms. Complaints reached the court, and the crown sent Francisco de Bobadilla,
-        who reached Santo Domingo in August 1500, found seven Spaniards hanged that week, took control and had Columbus
-        and his brother Diego put in chains in early October. Columbus asked to keep the chains for the voyage to Cádiz.
-        After six weeks in jail the Catholic Monarchs freed him and received him at Granada on 12 December 1500; he kept
-        his titles but not the governorship.""",
+        who reached Santo Domingo in August 1500, heard complaints that seven Spaniards had been hanged that week, took
+        control and in the autumn had Columbus put in chains. Columbus asked to keep the chains
+        for the voyage to Cádiz. He spent six weeks in jail before the Catholic Monarchs ordered his release and
+        received him at the Alhambra in Granada in December 1500; he kept his titles but not the governorship.""",
         date=when(1498, 8, 19, end=(1500, 12, 12)), camera={"center": [-38.0, 28.0], "zoom": 3.0},
         entities=crown("recalled Columbus as governor") + [ent("Francisco de Bobadilla", "Q545606", role="sent to inquire; arrested Columbus"),
                             ent("Santo Domingo", "Q34820", role="where he was arrested"), ent("Cádiz", "Q15682", role="arrival in chains, late 1500"),
@@ -295,7 +301,7 @@ def build() -> dict:
     st.state("spanish-hispaniola", active=True)
     st.state("v3", line=_sea(V3_OUT, V3_TRINIDAD, V3_PARIA, V3_TO_HISPANIOLA, V3_CHAINS))
     sail("fleet-1498", V3_CHAINS, "Columbus in chains, autumn 1500")
-    st.note((-69.4, 17.7), "Arrested by Bobadilla, October 1500", "capture")
+    st.note((-69.4, 17.7), "Arrested by Bobadilla, autumn 1500", "capture")
 
     # 12 ── 9 May – 30 July 1502
     st.step("fourth-out", "The last voyage: Cádiz to Honduras", "9 May – 30 July 1502", """
@@ -319,10 +325,11 @@ def build() -> dict:
     st.step("fourth-coast", "Down the coast, looking for a strait", "30 July 1502 – 1 May 1503", """
         Columbus met a laden trading canoe off Guanaja, probably Maya, and landed at Punta Caxinas on the Honduran
         mainland. He fought headwinds to Cabo Gracias a Dios, rounded on 14 September, and followed Nicaragua, Costa
-        Rica and Panama south, seeking a strait, and found gold ornaments at Almirante Bay on 5 October. After a storm
-        had driven him as far as Portobelo, he went back to the Belén River in January 1503 and planted a settlement. The
-        local cacique Quibían turned hostile, and the garrison lost twelve men. On 16 April Columbus abandoned the post
-        and sailed east.""",
+        Rica and Panama south, seeking a strait, and found people wearing gold ornaments at Almirante Bay in October.
+        After a storm had driven him east past Portobelo to Nombre de Dios, he went back to the Belén River in January
+        1503 and planted a settlement. Relations with the local people soured into open hostility; the Spaniards seized
+        the cacique Quibían, who escaped and attacked them, and twelve of Columbus's men were killed. On 16 April
+        Columbus abandoned the post and sailed east.""",
         date=when(1502, 7, 30, end=(1503, 5, 1)), camera={"center": [-82.0, 12.5], "zoom": 5.0},
         entities=crown() + [ent("Cabo Gracias a Dios", "Q1024890", role="rounded 14 September"), ent("Portobelo", "Q797147", role="reached in the storm")])
     for fid in ("caxinas", "gracias", "limon", "portobelo", "belen"):
@@ -335,8 +342,8 @@ def build() -> dict:
         With two worm-eaten caravels left, one scuttled at Portobelo and another abandoned at Belén, Columbus sailed
         north from the Gulf of Darien on 1 May 1503. He sighted the Cayman Islands on 10 May and called them Las
         Tortugas, and on 12 May anchored off the Jardines de la Reina south of Cuba. The leaking ships reached Saint
-        Ann's Bay on Jamaica on 25 June, and Columbus had them beached and broken up. He and the remaining 116 men were
-        marooned.""",
+        Ann's Bay on Jamaica on 25 June, and Columbus had them beached and broken up. He and the rest of his company,
+        116 men by one count, were marooned.""",
         date=when(1503, 5, 1, end=(1503, 6, 25)), camera={"center": [-79.0, 15.5], "zoom": 5.0},
         entities=crown() + [ent("Saint Ann's Bay", "Q630692", role="where the ships were beached")])
     for fid in ("saint-anns", "cayman"):
@@ -346,14 +353,14 @@ def build() -> dict:
 
     # 15 ── 25 June 1503 – 7 November 1504
     st.step("fourth-rescue", "A year on Jamaica and home", "25 June 1503 – 7 November 1504", """
-        In July 1503 Diego Méndez and Bartolomeo Fieschi set out in canoes with twenty Taíno rowers, and reached
-        Hispaniola by way of Navassa Island, only to be held by the governor Ovando. On 2 January 1504 the Porras
-        brothers led forty-eight men in mutiny. Columbus used the total lunar eclipse of 29 February to persuade the
-        Taíno chiefs to keep feeding his men, and beat the mutineers when they came back. A rescue caravel arrived
-        on 29 June 1504. Columbus left Santo Domingo on 12 September and reached Sanlúcar on 7 November.""",
+        In July 1503 Diego Méndez and Bartolomeo Fieschi set out in canoes with Taíno rowers, and reached Hispaniola
+        by way of Navassa Island, only to be held by the governor Ovando. On 2 January 1504 the Porras brothers led
+        forty-eight men in mutiny. Columbus used the total lunar eclipse of 29 February to persuade the Taíno chiefs
+        to keep feeding his men, and beat the mutineers when they came back. A rescue caravel arrived at the end of
+        June 1504. Columbus left Santo Domingo in September and reached Sanlúcar on 7 November.""",
         date=when(1503, 6, 25, end=(1504, 11, 7)), camera={"center": [-38.0, 26.0], "zoom": 3.0},
         entities=crown() + [ent("Nicolás de Ovando", "Q720589", role="governor who delayed the rescue"),
-                            ent("Sanlúcar de Barrameda", "Q210887", role="arrival, 7 November 1504"), ent("Santo Domingo", "Q34820", role="left 12 September")])
+                            ent("Sanlúcar de Barrameda", "Q210887", role="arrival, 7 November 1504"), ent("Santo Domingo", "Q34820", role="left September 1504")])
     for fid in ("sanlucar",):
         st.state(fid, active=True)
     st.state("v4", line=_sea(V4_OUT, V4_TO_SD, V4_TO_HONDURAS, V4_COAST, V4_BACK, V4_RESCUE, V4_HOME))
@@ -388,7 +395,7 @@ def build() -> dict:
         place("margarita", "site", MARGARITA, "Margarita", "Margarita Island", "Q334738"),
         place("santo-domingo", "city", SANTO_DOMINGO, "Santo Domingo", "Santo Domingo", "Q34820"),
         place("guanaja", "site", GUANAJA, "Guanaja (Isla de Pinos)", "Guanaja", "Q1552720"),
-        place("caxinas", "site", CAXINAS, "Punta Caxinas, first mainland landing", None, None, conjectural=True),
+        place("caxinas", "site", CAXINAS, "Punta Caxinas, mainland landing, 14 Aug 1502", None, None, conjectural=True),
         place("gracias", "site", GRACIAS, "Cabo Gracias a Dios", "Cabo Gracias a Dios", "Q1024890"),
         place("limon", "site", LIMON, "Limón harbour, 25 Sept 1502"),
         place("portobelo", "port", PORTOBELO, "Portobelo", "Portobelo", "Q797147"),
@@ -419,20 +426,24 @@ def build() -> dict:
             "found the Bahamas, Cuba and Hispaniola, where the Santa María was wrecked and a fort left behind. The second, a fleet "
             "of seventeen ships, planted the colony of La Isabela. On the third he reached Trinidad and the South American mainland "
             "at Paria and was then arrested on Hispaniola and sent home in chains. On the fourth he coasted Central America, lost "
-            "all four of his ships and spent a year stranded on Jamaica. This map follows each voyage in turn, with its landfalls, "
-            "its ships and its dated stages. The routes are reconstructions."
+            "all four of his ships and spent a year stranded on Jamaica. The routes between the recorded landfalls are "
+            "reconstructed."
         ),
         outcome="Columbus never found a way to Asia, but his voyages opened the Americas to Spanish colonisation, with lasting harm to the Taíno and other Indigenous peoples; he died in 1506 still holding the title of Admiral.",
         uncertainty=(
-            "All four sea routes are reconstructions: the sources give landfalls, dates and a few capes, so the lines between them "
-            "are schematic. The ocean crossings, the 1493 and 1496 courses and the track through the doldrums in 1498 are drawn "
-            "from mainstream reconstruction, not from a logbook. The identity of Guanahani is argued; San Salvador Island is the "
-            "likeliest candidate, and Santa María de la Concepción has been placed at Rum Cay or at Samana Cay. The Cuban landfall "
-            "of 28 October 1492 is unnamed and approximate, and so is Pinzón's track after 21 November. The course through the "
-            "Lesser Antilles in 1493 is debated. The sources differ on the hour of departure on 3 August 1492, on the date of La "
-            "Isabela (8 December 1493 in Wikidata, 2 January 1494 in the article), on which strait Columbus used into the Gulf of "
-            "Paria, on who refused him port at Santo Domingo in 1502 (Bobadilla or Ovando), and on the fourth voyage's flagship "
-            "(Santa María or Capitana). The Belén site is approximate."
+            "All four sea routes are reconstructed from recorded landfalls, dates and a few capes; the courses between them are "
+            "schematic, and the 1494 return to La Isabela round the east of Hispaniola is a guess. Guanahani is most likely San "
+            "Salvador Island; Santa María de la Concepción has been placed at Rum Cay (Samuel Morison) or Samana Cay (more recent "
+            "studies). The Cuban landfall of 28 October 1492, Pinzón's track after parting, the 1493 course through the Lesser "
+            "Antilles and the Belén site are uncertain. Accounts differ: departure from Palos on the morning or evening of 3 August "
+            "1492; Pinzón's parting on 21 or 26 November; 39 men left at La Navidad, or three officers over a fortress of 36; the "
+            "second sailing on 24 or 25 September 1493; La Navidad found burned on 27 November or the day after; La Isabela founded "
+            "in late December 1493 or early January 1494; Columbus arrested in September or October 1500, with Diego, Bartholomew or "
+            "both; a summons to Granada on 12 December, with release from jail dated 17 December in one account; the governor who refused "
+            "him port in 1502, Bobadilla in one account, \"the new governor\" in another, Ovando having reached Santo Domingo in April; "
+            "the 1502 flagship the Santa María or the Capitana, its crew about 140 or 147; Almirante Bay on 5 or 16 October 1502; "
+            "116 or 230 men marooned; twenty Taíno rowers or six Native people in the canoes; the rescue on 28 or 29 June 1504; "
+            "departure from Santo Domingo on 11 or 12 September 1504."
         ),
         legend=[
             {"swatch": "#b45309", "label": "Voyage route (reconstructed)", "style": "line"},
@@ -453,7 +464,7 @@ def build() -> dict:
             {"id": "fleet-1493", "side": "spain", "kind": "fleet", "label": "Second-voyage fleet"},
             {"id": "fleet-1498", "side": "spain", "kind": "fleet", "label": "Columbus's three ships"},
             {"id": "fleet-1502", "side": "spain", "kind": "fleet", "label": "Fourth-voyage fleet"},
-            {"id": "crew-jamaica", "side": "spain", "kind": "group", "label": "116 men stranded on Jamaica"},
+            {"id": "crew-jamaica", "side": "spain", "kind": "group", "label": "Crew marooned on Jamaica"},
             {"id": "canoes-1503", "side": "spain", "kind": "expedition", "label": "Méndez and Fieschi's canoes"},
         ],
         features=features,

@@ -1,7 +1,7 @@
 """The Varangians on the eastern rivers, c. 800-1050 - map story builder (schema 3, migration).
 Sources: Wikipedia articles Varangians, Rus' Khaganate and Volga trade route, read through `brief` and `research`.
 Anchors: towns from their own P625 / OSM points (brief and places). Reconstructed: every river and sea route, the
-trade-area hulls, the Itil and Sasireti points and the placement of the Varangian Guard."""
+trade-area hulls, the Itil (Atil) point and the placement of the Varangian Guard; Sasireti is the OSM village near Kaspi."""
 from pipeline.map_stories.geo import offset
 from pipeline.map_stories.layout import Story, ent, when
 from pipeline.map_stories.wide import chain, city, conj, hull, march, region, sea_chain, site
@@ -19,7 +19,8 @@ GORGAN = (54.439, 36.838)
 BARDA = (47.125, 40.381)
 BAGHDAD = (44.387, 33.306)
 DERBENT = (48.289, 42.058)
-SASIRETI = (43.1, 42.0)      # conjectural
+SASIRETI = (44.310, 41.923)  # the village near Kaspi (OSM)
+SARKEL = (42.273, 47.705)
 INGELHEIM = (8.055, 49.975)
 AMASTRIS = (32.387, 41.749)
 CHERNIGOV = (31.294, 51.494)
@@ -28,15 +29,28 @@ CHERNIGOV = (31.294, 51.494)
 BALTIC = [BIRKA, (21.5, 59.0), (25.0, 59.8), (29.9, 60.0), (31.0, 60.2), LADOGA]
 TO_NOV = [LADOGA, (32.0, 59.2), NOVGOROD]
 VOLGA1 = [NOVGOROD, (33.5, 57.6), (35.9, 56.9), (39.9, 57.6), (44.0, 56.3), BULGAR]
-VOLGA2 = [BULGAR, (49.6, 53.4), (48.2, 51.0), (46.5, 48.0), ITIL]
+VOLGA2 = [BULGAR, (49.6, 53.4), (48.4, 53.1), (46.0, 51.5), (45.4, 50.1), (44.5, 48.7), (46.1, 48.07), (47.25, 47.25), ITIL]
 CASPIAN = [ITIL, (49.0, 44.6), DERBENT, (50.5, 40.5), (52.5, 37.8), GORGAN]
 DNIEPR1 = [NOVGOROD, (31.17, 57.14), (32.5, 55.6), GNEZDOVO]
 DNIEPR2 = [GNEZDOVO, (30.4, 54.5), (30.0, 51.8), KYIV]
 DNIEPR3 = [KYIV, (32.5, 49.0), (35.0, 47.85), (33.0, 46.6), (31.5, 46.4)]
 BLACKSEA = [(31.5, 46.4), (30.4, 45.4), (29.8, 44.2), (28.2, 43.0), (28.1, 42.0), (29.1, 41.2), CPL]
-TO_BARDA = [(50.5, 40.5), (48.5, 40.3), BARDA]
-TO_SASIRETI = [BARDA, (45.0, 41.0), SASIRETI]
-BALKANS = [KYIV, (31.5, 49.0), (32.5, 46.8), (29.8, 45.2), (27.8, 43.8)]
+# 913: Dnieper, Black Sea round Crimea, Kerch Strait, Azov, up the Don past Sarkel, portage to the Volga
+TO_AZOV = [(31.5, 46.4), (32.0, 45.0), (33.4, 44.2), (35.0, 44.5), (36.4, 44.9), (36.6, 45.3), (37.0, 45.6),
+           (37.5, 46.3), (38.4, 46.95), (39.2, 47.15)]
+DON = [(39.2, 47.15), (39.7, 47.23), (40.4, 47.3), (41.1, 47.58), SARKEL, (43.53, 48.69), (44.5, 48.7)]
+LOWER_VOLGA = [(44.5, 48.7), (46.1, 48.07), (47.25, 47.25), ITIL]
+# 943: across the Caspian to the Kura mouth, then up the Kura
+BARDA_SEA = [(50.5, 40.5), (49.8, 39.5), (49.3, 39.35)]
+KURA = [(49.3, 39.35), (48.98, 39.6), (48.475, 40.008), (47.71, 40.22), BARDA]
+# Ibn Fadlan's embassy: Baghdad, Gurgan, east of the Caspian, the Ural, Bulghar
+FADLAN = [BAGHDAD, (48.5, 34.8), (51.4, 35.6), GORGAN, (56.0, 40.0), (55.5, 44.5), (54.5, 47.5), (51.8, 49.5),
+          (52.5, 52.5), BULGAR]
+# Ingvar (Georgian chronicle): Kiev, the Black Sea, a landing at the Rioni mouth, inland to Sasireti
+TO_RIONI = [(31.5, 46.4), (32.0, 45.0), (33.4, 44.2), (37.0, 43.5), (40.5, 42.5), (41.66, 42.17)]
+TO_SASIRETI = [(41.66, 42.17), (41.95, 42.21), (42.29, 42.11), (42.66, 42.26), (43.04, 42.11), (43.6, 42.0),
+               (44.11, 41.98), SASIRETI]
+BALKANS = [KYIV, (30.2, 48.8), (29.62, 47.94), (29.61, 46.84), (28.84, 45.35), (27.8, 43.8)]
 
 RUS = ("Kievan Rus'", "Q1108445")
 BYZ = ("Byzantine Empire", "Q12544")
@@ -48,12 +62,12 @@ VAR = ("Varangians", "Q48343")
 def build() -> dict:
     st = Story()
 
-    st.step("ladoga", "Norse colonists on the Volkhov", "From about 800", """Scandinavian settlers, mostly from the Swedish
-        lands, pushed across the Baltic and up the Neva into Lake Ladoga. The sources date the first settlement at Aldeigja, now
-        Staraya Ladoga, to the 750s, so the story opens with that foothold already in place. It was the first node on a chain
-        that would link the Baltic with the Caspian and Black seas. Colonists mixed with Slavic and Finnic neighbours, and
-        the people later called Rus' took shape in these settlements. Some historians posit a Rus' Khaganate in the 800s; others
-        reject it as a historiographical phantom.""",
+    st.step("ladoga", "Norse colonists on the Volkhov", "From about 800", """Scandinavian settlers, mostly from what is now
+        Sweden, crossed the Baltic to Lake Ladoga. Norse colonists settled Aldeigja, now Staraya Ladoga, about 10 km up the
+        Volkhov from the lake, in the mid-700s or by the early 800s. By one account Eastern Slavs were the dominant part
+        of its people by the 760s or 770s. It was the first node on a chain that would link the Baltic
+        with the Caspian and Black seas. Norse colonists played an important part in the early ethnogenesis of the Rus'
+        people. Some historians posit a Rus' Khaganate in the 800s; others reject it as a historiographical phantom.""",
             date=when(800, end=(850,)), camera={"center": [27.0, 59.0], "zoom": 5.0},
             entities=[ent(*VAR, role="Norse settlers and traders", show=False), ent(*KHAG, role="hypothetical polity"),
                       ent("Staraya Ladoga", "Q216794", role="first node")])
@@ -64,10 +78,11 @@ def build() -> dict:
     conj(st)
 
     st.step("ingelheim", "Rhos before Louis the Pious", "839", """The Annals of St Bertin record a Byzantine embassy at
-        the court of Louis the Pious at Ingelheim in 839. Two of its men called themselves Rhos. Questioned about their origins,
-        they proved to be Swedes, and the emperor, fearing they were spies for their Danish kinsmen, held them. It is the
-        earliest firm sign that the Rus' were already known in Constantinople. A Greek saint's life, possibly written before
-        842, tells of a raid reaching Paphlagonia.""",
+        the court of Louis the Pious at Ingelheim in 839. Two of its men called themselves Rhos. They had come from Constantinople
+        with envoys of Emperor Theophilus. Questioned about their origins, they said they were Swedes, and the emperor,
+        fearing they were spies for their Danish kinsmen, held them. The earliest Byzantine record of the Rus', which may have
+        been written before 842, is preserved in the Greek Life of St George of Amastris and tells of a raid that reached
+        Paphlagonia.""",
             date=when(839), camera={"center": [18.0, 48.0], "zoom": 3.2},
             entities=[ent(*BYZ, role="sent the embassy", show=True), ent(*VAR, role="the Rhos")])
     st.state("ingelheim", active=True)
@@ -76,9 +91,9 @@ def build() -> dict:
 
     st.step("gotland", "Silver and furs across the Baltic", "9th century", """From the 800s the traders carried furs, honey and
         slaves east, along with amber, walrus ivory and Frankish swords. They took Arabic silver dirhams in return. Hoards of
-        Baghdad-minted coins have turned up in Sweden, above all on Gotland, and their size shows phases of heavy import
-        and decades with almost none. Gotland and Ladoga became ends of one trading system. By the late 800s Novgorod had
-        replaced Ladoga as its main hub.""",
+        Baghdad-minted coins have turned up in Sweden, above all on Gotland, and their varying size shows phases of heavy
+        import and some decades with very few coins. Gotland was one of the major centres of Varangian trade. By the end of
+        the 800s Novgorod had replaced Ladoga as the most important centre.""",
             date=when(850, end=(899,)), camera={"center": [25.0, 58.8], "zoom": 5.0},
             entities=[ent(*VAR, role="traders"), ent("Veliky Novgorod", "Q2235", role="later hub")])
     st.state("routebaltic", line=chain(BALTIC, TO_NOV))
@@ -87,9 +102,10 @@ def build() -> dict:
     st.put("traders", start=list(LADOGA), at=list(NOVGOROD), move="trade", via=[(32.0, 59.2)])
 
     st.step("tribute", "Tribute and Rurik at Novgorod", "859-862", """The Primary Chronicle says Varangians took tribute from
-        Slavic and Finnic tribes in 859, the same years England began paying Danegeld. In 862 a group called the Rus' under
-        Rurik settled at Novgorod. The chronicle was written in the 12th century and the dates are tradition. The word Varangian
-        itself is rare in sources before the 11th century, and Rus' seems to have been the broader earlier name for
+        Slavic and Finnic tribes in 859, the year England began to pay Danegeld. In 862 a group called the Rus' under
+        Rurik settled at Novgorod; the Hypatian Codex version has Rurik first make Ladoga his seat, then move to
+        Novgorod. The chronicle was written in the 12th century. It has been argued that the word Varangian
+        does not appear in primary sources until the 11th century, which suggests that Rus' was the broader earlier name for
         Scandinavians in the east.""",
             date=when(859, end=(862,)), camera={"center": [31.0, 58.5], "zoom": 5.4},
             entities=[ent("Rurik", "Q7990", role="leader of the Rus'"), ent(*VAR, role="tribute-takers"),
@@ -97,11 +113,11 @@ def build() -> dict:
     st.state("tributezone", active=True, area=hull(LADOGA, NOVGOROD, (35.5, 59.0), (29.0, 59.8), (33.5, 57.0), km=40))
     st.state("novgorod", state="founded")
 
-    st.step("volga", "Down the Volga to the Caspian", "9th century", """The Volga route was the first great artery. Rus' merchants
-        went from Ladoga and Novgorod over the portages to the upper Volga, through the Volga Bulgars' land near Bulgar, and
-        down to the Caspian, where they sold to markets of the Abbasid world. Some reached Baghdad itself. The leg through
-        Itil and along the Caspian coast is the standard reconstruction rather than a traced path. Raiding was a minor
-        business here, used mostly to win control of towns that then became trading centres.""",
+    st.step("volga", "Down the Volga to the Caspian", "9th century", """In the 9th century the Rus' operated the Volga trade
+        route. Merchants went from Ladoga up the Volkhov to Novgorod and Lake Ilmen, along the Lovat and over a portage to the
+        sources of the Volga, then down through the land of the Volga Bulgars to Atil, the Khazar capital on the
+        Caspian. From there they crossed the sea to join the caravan routes, and some reached Baghdad itself. Raiding was a
+        lesser part of the business here, used mostly to win control of the towns and regions that became trading centres.""",
             date=when(860, end=(899,)), camera={"center": [42.0, 52.0], "zoom": 3.6},
             entities=[ent(*ABB, role="silver-minting market", show=True), ent(*VAR, role="merchants"),
                       ent("Volga trade route", "Q2661187", role="the lane")])
@@ -112,10 +128,10 @@ def build() -> dict:
     st.put("traders", start=list(NOVGOROD), at=list(DERBENT), move="trade", via=VOLGA1[1:] + VOLGA2[1:] + CASPIAN[1:3])
     conj(st)
 
-    st.step("constantinople860", "The first strike at Constantinople", "860", """In 860 a Rus' force under Askold and Dir attacked
-        Constantinople from Kiev, sailing down the Dnieper in monoxyla, dugout canoes, into the Black Sea. Accounts of the
-        outcome conflict, and the sources disagree on how much damage was done. The raid showed that the Black Sea was
-        now within reach of the northern traders. After it the Rus' kept sending boats down the river, mostly to sell.""",
+    st.step("constantinople860", "The first strike at Constantinople", "860", """In 860 the Rus' under Askold and Dir launched
+        their first attack on Constantinople, from Kiev. Its result is disputed. Afterwards the Rus' regularly sailed their
+        monoxyla, dugout boats, down the Dnieper into the Black Sea, and their relations with the Byzantines were mostly
+        peaceful trade.""",
             date=when(860), camera={"center": [31.0, 45.5], "zoom": 4.0},
             entities=[ent(*BYZ, role="target", show=True), ent("Constantinople", "Q16869", role="target"),
                       ent("Kyiv", "Q1899", role="base")])
@@ -128,9 +144,10 @@ def build() -> dict:
     conj(st)
 
     st.step("oleg", "Oleg takes Kiev", "882", """The Primary Chronicle credits Oleg, a relative of Rurik, with seizing Kiev in 882
-        and founding what became Kievan Rus'. As the Volga route faded by the end of the 800s, the Dnieper and Dniester routes,
-        the way from the Varangians to the Greeks, overtook it. Gnyozdovo near Smolensk and Gotland became major
-        centres of the trade. The date comes from the chronicle, written long after.""",
+        and founding what became Kievan Rus'. As the Volga route declined, the Dnieper and Dniester routes, the way from the
+        Varangians to the Greeks, overtook it in importance. Gnyozdovo near Smolensk, which grew into a large trade outpost in
+        the first decade of the 900s, became a major centre of the trade. The date comes from the chronicle, written long
+        after.""",
             date=when(882), camera={"center": [31.0, 54.0], "zoom": 4.4},
             entities=[ent("Oleg the Wise", "Q6131983", role="conqueror of Kiev"), ent(*RUS, role="state formed", show=True),
                       ent("Kyiv", "Q1899", role="capital")])
@@ -140,87 +157,110 @@ def build() -> dict:
     st.state("ruscore", active=True, area=hull(NOVGOROD, GNEZDOVO, KYIV, CHERNIGOV, (34.0, 56.5), km=60))
     st.put("traders", start=list(NOVGOROD), at=list(KYIV), move="trade", via=DNIEPR1[1:] + DNIEPR2[1:-1])
 
-    st.step("raid907", "The fleet of 907", "907", """The rulers of Kiev launched what the sources call a relatively successful naval
-        expedition against Constantinople in 907. The Byzantines then rearranged their trading terms with the Rus'. The
-        Rus' were militarily outmatched at sea, above all by Greek fire, but the raids still won trade concessions. The
-        chronicle tradition on 907 is late and details like the size of the fleet are not given in this story.""",
+    st.step("raid907", "The fleet of 907", "907", """According to the Primary Chronicle, Oleg led a Rus' fleet against
+        Constantinople in 907, landed a large army in Thrace and began to plunder it, and the Byzantines offered peace. The
+        authentic text of the treaty that followed, preserved in the chronicle, shows the campaign was real. Raids like this
+        forced the Byzantines to rearrange their trading terms with the Rus', though at sea the Rus' were usually defeated,
+        above all by Greek fire.""",
             date=when(907), camera={"center": [30.0, 44.5], "zoom": 4.4},
-            entities=[ent(*RUS, role="attacker", show=True), ent(*BYZ, role="defender", show=True)])
+            entities=[ent(*RUS, role="attacker", show=True), ent(*BYZ, role="defender", show=True),
+                      ent("Oleg the Wise", "Q6131983", role="led the fleet, by the chronicle"),
+                      ent("Rus'–Byzantine War of 907", "Q2707090", role="the campaign")])
     st.hide("traders")
     st.state("routecpl", line=sea_chain(DNIEPR3, BLACKSEA))
     st.put("fleet", start=list(KYIV), at=list(CPL), move="sail", via=DNIEPR3[1:] + BLACKSEA[1:-1])
     conj(st)
 
-    st.step("gorgan913", "The 913 Caspian raid", "913", """In 913 the Rus' mounted their first large expedition on the Caspian, arriving on
-        500 ships by the account the sources give, and plundering Gorgan in what is now Iran and the lands beside it,
-        taking slaves and goods. On the way home the raiders were attacked and beaten by Khazar Muslims in the Volga delta, and
-        the survivors were killed by local tribes on the middle Volga. Smaller raids had come in the late 800s and early 900s.""",
-            date=when(913), camera={"center": [49.5, 43.0], "zoom": 4.0},
-            entities=[ent(*ABB, role="victim world", show=True), ent(*VAR, role="raiders")])
+    st.step("gorgan913", "The 913 Caspian raid", "913", """In 913 the Rus' mounted their first large-scale expedition on the Caspian.
+        Promising the Khazars half their spoils for safe passage, they sailed down the Dnieper into the Black Sea, through the
+        Sea of Azov and up the Don past the Khazar city of Sarkel, then crossed by portage to the Volga, which led them to the
+        Caspian. They plundered the Gorgan region in what is now Iran and lands further west, taking slaves and goods. On the
+        way home they were attacked and beaten in the Volga delta, and according to al-Masudi those who escaped were finished
+        off by the Burtas and Volga Bulgars. Smaller raids had come in the late 800s and early 900s.""",
+            date=when(913), camera={"center": [43.0, 44.5], "zoom": 3.6},
+            entities=[ent("Caspian expeditions of the Rus'", "Q2383436", role="the raids"), ent(*VAR, role="raiders")])
     st.hide("fleet")
     st.state("routevolga", line=chain(VOLGA1, VOLGA2, CASPIAN))
+    st.state("route913", active=True)
+    st.state("sarkel", active=True)
     st.state("gorgan", active=True)
     st.state("itil", active=True)
-    st.put("raiders", start=list(ITIL), at=list(GORGAN), move="sail", via=CASPIAN[1:-1])
+    st.put("raiders", start=list(KYIV), at=list(GORGAN), move="sail",
+           via=DNIEPR3[1:] + TO_AZOV[1:] + DON[1:] + LOWER_VOLGA[1:] + CASPIAN[1:-1])
     conj(st)
-    st.note(offset(GORGAN, east=-250_000, north=-200_000), "Gorgan plundered", "event")
+    st.note(offset(GORGAN, north=-90_000), "Gorgan plundered", "event")
 
-    st.step("fadlan", "Ibn Fadlan meets the Rus'", "921-922", """The envoy Ahmad ibn Fadlan travelled from Baghdad to Bulghar in
-        921-922 and saw the Rus' camped on the Itil, the Volga. He wrote of tall men armed with axe, sword and knife, and left the
-        only known first-person account of a Rus' ship-burning funeral. His text shows the two sides knew
-        one another's customs well. It is the best eyewitness evidence of the trade at its height.""",
-            date=when(921, end=(922,)), camera={"center": [46.0, 47.0], "zoom": 3.6},
+    st.step("fadlan", "Ibn Fadlan meets the Rus'", "921-922", """Ahmad ibn Fadlan, secretary to an ambassador of the Abbasid
+        caliph to the king of the Volga Bulgars, left Baghdad in 921 and reached the Bulgar capital in 922, travelling by
+        Gurgan and the lands east of the Caspian. He saw Rus' traders camped by the river Itil, the Volga, near the Bulgar
+        camp. He wrote of tall men, each armed with an axe, a sword and a knife, and left the only known first-person account
+        of a Rus' ship-burning funeral. His conversations show that the Rus' and the Muslims were fairly knowledgeable about
+        each other's cultures. Who his Rus' were is uncertain, but they are generally taken to be Volga Vikings: traders
+        likely of Scandinavian origin, with crews that also included Finns, Slavs and others.""",
+            date=when(921, end=(922,)), camera={"center": [48.0, 46.0], "zoom": 3.4},
             entities=[ent("Ahmad ibn Fadlan", "Q200947", role="observer"), ent(*ABB, role="his sender", show=True)])
     st.hide("raiders")
+    st.state("route913", active=False)
     st.state("routevolga", line=chain(VOLGA1, VOLGA2, CASPIAN))
-    st.put("traders", start=list(BAGHDAD), at=list(BULGAR), move="explore", via=[(46.0, 38.0), (48.0, 43.0), ITIL])
+    st.state("routefadlan", active=True)
+    st.put("traders", start=list(NOVGOROD), at=list(BULGAR), move="trade", via=VOLGA1[1:-1])
     conj(st)
 
-    st.step("barda943", "Barda and the failed 941 campaign", "941-943", """In 941 the Kievan rulers tried Constantinople again and the campaign
-        failed. In 943 the Rus' took Barda, capital of Arran in modern Azerbaijan, and held it for several months, killing many
-        and gathering plunder. Dysentery among them forced the withdrawal. The two expeditions show how the same river system
-        fed both the Greek and the Muslim frontiers. Barda is placed here from its modern town.""",
+    st.step("barda943", "Barda and the failed 941 campaign", "941-943", """In 941 the rulers of Kiev launched an abortive campaign against
+        Constantinople. In 943 the Rus' rowed up the Kura River and took Barda, capital of Arran in modern Azerbaijan. They
+        held it for several months, killing many inhabitants and amassing plunder, and only an outbreak of dysentery among
+        them forced them to leave with their spoils.""",
             date=when(941, end=(943,)), camera={"center": [40.0, 43.5], "zoom": 3.8},
-            entities=[ent(*RUS, role="raiders", show=True), ent(*BYZ, role="repelled 941", show=True)])
+            entities=[ent(*RUS, role="attacked Constantinople in 941", show=True), ent(*BYZ, role="repelled 941", show=True)])
     st.hide("traders")
-    st.state("routebarda", active=True, line=sea_chain(CASPIAN[:4], TO_BARDA))
+    st.state("routefadlan", active=False)
+    st.state("routebarda", active=True, line=sea_chain(CASPIAN[:4], BARDA_SEA) + chain(KURA)[1:])
     st.state("barda", active=True, state="captured", by="rus")
-    st.put("raiders", start=list(DERBENT), at=list(BARDA), move="sail", via=[(50.5, 40.5), (48.5, 40.3)])
+    st.put("raiders", start=list(DERBENT), at=list(BARDA), move="sail", via=BARDA_SEA + KURA[1:-1])
     conj(st)
 
-    st.step("sviatoslav", "Sviatoslav breaks the Khazars", "965-971", """Sviatoslav, prince of Kiev, led the next attack, which destroyed the Khazar state in 965 and
-        gave the Rus' command of the north-south trade routes. From 968 to 971 he invaded the Balkans. With Khazaria gone
-        and the Volga route fading, the Rus' of Kiev were now a power of the steppe rim and the Danube. The sources name no routes for these campaigns, so the lines here are schematic: one from Kiev down toward the Danube, with no battle sites claimed.""",
+    st.step("sviatoslav", "Sviatoslav breaks the Khazars", "965-971", """Sviatoslav, prince of Kiev, went to war against Khazaria in 965. He
+        destroyed the Khazar city of Sarkel and later the capital, Atil, ending Khazar power and giving the Rus' control of
+        the north-south trade routes. From 968 to 971 he invaded the Balkans.""",
             date=when(965, end=(971,)), camera={"center": [37.0, 46.0], "zoom": 4.0},
             entities=[ent(*RUS, role="expanding state", show=True), ent(*BYZ, role="opponent in the Balkans", show=True)])
     st.hide("raiders")
     st.state("routebalkans", active=True, line=chain(BALKANS))
-    st.state("ruscore", area=hull(NOVGOROD, GNEZDOVO, KYIV, CHERNIGOV, (34.0, 56.5), (38.0, 49.0), (29.8, 45.2), km=70))
+    st.state("sarkel", active=True, state="destroyed")
+    st.state("itil", active=True, state="destroyed")
     st.put("host", start=list(KYIV), at=list(BALKANS[-1]), move="march", via=BALKANS[1:-1])
     conj(st)
 
-    st.step("guard", "Varangians in imperial service", "About 1000", """Norse and Rus' fighters found work as Byzantine bodyguards. The Varangian
+    st.step("guard", "Varangians in imperial service", "Early 11th century", """Norse and Rus' fighters found work as Byzantine bodyguards. The Varangian
         Guard served the emperors from the 10th to the 14th centuries. At first its men came from Kievan Rus'. Later arrivals
         from Scandinavia, mostly Sweden but also Denmark and Norway, kept it almost wholly Norse until the late 11th century.
-        Harald Hardrada, later king of Norway, is among its best-known members. The start date here is rounded.""",
+        Harald Hardrada, later king of Norway, reached Constantinople around 1034 and rose to command the Guard before
+        leaving in 1042.""",
             date=when(1000, end=(1050,)), camera={"center": [28.0, 45.0], "zoom": 4.2},
             entities=[ent(*BYZ, role="employer", show=True), ent("Harald Hardrada", "Q203647", role="Varangian guardsman"),
                       ent("Constantinople", "Q16869", role="seat")])
     st.hide("host")
     st.state("guardzone", active=True, area=hull(CPL, (28.0, 42.0), (29.6, 41.6), km=30))
-    st.put("guard", start=list(KYIV), at=list(CPL), move="march", via=[(32.5, 48.0), (31.5, 46.4), (29.8, 44.2), (28.1, 42.0), (29.1, 41.2)])
+    st.put("guard", start=list(KYIV), at=list(CPL), move="sail", via=[(32.5, 48.0), (31.5, 46.4), (29.8, 44.2), (28.1, 42.0), (29.1, 41.2)])
     conj(st)
 
-    st.step("ingvar", "Ingvar's last Caspian voyage", "1041-1043", """The last Scandinavian attempt to reopen the Caspian route was led by Ingvar the
-        Far-Travelled in 1041. His men are linked to the Battle of Sasireti in Georgia in 1042, where Varangians took part on the Georgian-Byzantine
-        side. The Swedish runestones commemorate the dead of such journeys. In 1043 Yaroslav sent his son Vladimir against Constantinople
-        and the Byzantines destroyed the attacking vessels.""",
-            date=when(1041, end=(1043,)), camera={"center": [40.0, 44.0], "zoom": 3.6},
-            entities=[ent(*RUS, role="home of the expedition", show=True), ent("Georgia", "Q230", role="theatre")])
+    st.step("ingvar", "Ingvar and the Battle of Sasireti", "1041-1043", """The last Scandinavian attempt to reopen the route to
+        the Caspian was led by Ingvar the Far-Travelled, who set out from Sweden around 1041. In the spring of 1042 a Varangian
+        detachment, probably part of his expedition, fought for King Bagrat IV of Georgia at Sasireti, near Kaspi, against
+        the rebel Liparit IV and his Byzantine auxiliaries. An old Georgian chronicle says the Varangians had landed at
+        Bashi, by the mouth of the Rioni. The royal army was defeated. Ingvar and many of his men were
+        captured and later released, but many, Ingvar among them, died of disease beyond Kutaisi. At least twenty-six
+        runestones commemorate Swedish warriors who went with Ingvar, and not one mentions a survivor. In 1043 Yaroslav sent
+        his son Vladimir against Constantinople, and the Byzantines destroyed the attacking vessels.""",
+            date=when(1041, end=(1043,)), camera={"center": [37.0, 45.0], "zoom": 3.6},
+            entities=[ent("Ingvar the Far-Travelled", "Q1058153", role="led the expedition"),
+                      ent("Battle of Sasireti", "Q2637246", role="royal defeat, 1042"),
+                      ent("Kingdom of Georgia", "Q154667", role="Bagrat IV's kingdom, served by the Varangians"),
+                      ent(*RUS, role="attacked Constantinople in 1043", show=True)])
     st.hide("guard")
-    st.state("routeingvar", active=True, line=sea_chain(CASPIAN[:4], TO_BARDA[:-1], [(48.5, 40.3), BARDA], TO_SASIRETI))
+    st.state("routeingvar", active=True, line=sea_chain(DNIEPR3, TO_RIONI) + chain(TO_SASIRETI)[1:])
     st.state("sasireti", active=True)
-    st.put("ingvar", start=list(DERBENT), at=list(SASIRETI), move="sail", via=[(50.5, 40.5), (48.5, 40.3), BARDA, (45.0, 41.0)])
+    st.put("ingvar", start=list(KYIV), at=list(SASIRETI), move="sail", via=DNIEPR3[1:] + TO_RIONI[1:] + TO_SASIRETI[1:-1])
     conj(st)
 
     features = [
@@ -232,20 +272,27 @@ def build() -> dict:
         city("visby", VISBY, "Gotland (Visby)", name="Visby", kind="port"),
         city("gnezdovo", GNEZDOVO, "Gnyozdovo", name="Gnyozdovo", kind="market"),
         city("bulgar", BULGAR, "Bulgar", name="Bulgar", kind="market"),
-        city("itil", ITIL, "Itil (approximate)", name="Itil", kind="market"),
+        city("itil", ITIL, "Atil (approximate)", name="Atil", kind="market"),
         city("baghdad", BAGHDAD, "Baghdad", name="Baghdad", kind="market"),
         city("gorgan", GORGAN, "Gorgan", name="Gorgan", kind="port"),
-        city("barda", BARDA, "Barda", name="Barda", kind="town"),
+        city("barda", BARDA, "Barda", name="Barda", qid="Q842869", kind="town"),
+        city("sarkel", SARKEL, "Sarkel", name="Sarkel", qid="Q1068190", kind="town"),
         city("ingelheim", INGELHEIM, "Ingelheim", name="Ingelheim", kind="town"),
         city("amastris", AMASTRIS, "Amastris", name="Amastris", kind="port"),
-        site("sasireti", SASIRETI, "Sasireti (approximate)", "Battle of Sasireti", None),
+        site("sasireti", SASIRETI, "Sasireti", "Battle of Sasireti", None),
         march("routebaltic", "Baltic and Neva leg", sea_chain(BALTIC, TO_NOV), route_kind="trade"),
         march("routevolga", "Volga route to the Caspian", chain(VOLGA1, VOLGA2) + [], route_kind="trade"),
         march("routednieper", "Dnieper route", chain(DNIEPR1, DNIEPR2, DNIEPR3), route_kind="trade"),
         march("routecpl", "Black Sea to Constantinople", sea_chain(DNIEPR3, BLACKSEA), route_kind="campaign"),
-        march("routebarda", "Raid to Barda", sea_chain(CASPIAN[:4], TO_BARDA), route_kind="campaign"),
+        march("route913", "The 913 raid by the Don", sea_chain(DNIEPR3, TO_AZOV) + chain(DON, LOWER_VOLGA)[1:]
+              + sea_chain(CASPIAN)[1:],
+              route_kind="campaign"),
+        march("routefadlan", "Ibn Fadlan's road (approx.)", chain(FADLAN), route_kind="voyage"),
+        march("routebarda", "Raid up the Kura to Barda", sea_chain(CASPIAN[:4], BARDA_SEA) + chain(KURA)[1:],
+              route_kind="campaign"),
         march("routebalkans", "Sviatoslav to the Danube", chain(BALKANS), route_kind="campaign"),
-        march("routeingvar", "Ingvar's voyage", sea_chain(CASPIAN[:4], TO_BARDA, TO_SASIRETI), route_kind="voyage"),
+        march("routeingvar", "Ingvar's voyage by the Black Sea", sea_chain(DNIEPR3, TO_RIONI) + chain(TO_SASIRETI)[1:],
+              route_kind="voyage"),
         region("tributezone", "extent", "Lands paying tribute (approx.)", hull(LADOGA, NOVGOROD, (35.5, 59.0), (29.0, 59.8), (33.5, 57.0), km=40), side="rus"),
         region("tradezone", "influence", "Volga trade reach (approx.)", hull(NOVGOROD, BULGAR, ITIL, (51.0, 40.5), BAGHDAD, km=50), side="rus"),
         region("ruscore", "extent", "Rus' lands (approx.)", hull(NOVGOROD, GNEZDOVO, KYIV, CHERNIGOV, (34.0, 56.5), km=60), side="rus"),
@@ -257,25 +304,43 @@ def build() -> dict:
         title="The Varangians on the Eastern Rivers, c. 800-1050", date_label="c. 800-1050", year=800,
         period={"start": {"year": 800}, "end": {"year": 1050}},
         camera={"center": [32.0, 52.0], "zoom": 3.2},
-        intro="""From about the 750s Scandinavian settlers, mostly Swedes, moved east across the Baltic and up the rivers of what is now
-        Russia, Belarus and Ukraine. They traded furs, honey, slaves and amber, raided when the chance came, and served as
-        mercenaries. Two river systems carried them. The Volga led to the Caspian and the silver of the Abbasid world. The
+        intro="""From the 8th and 9th centuries Scandinavian settlers, mostly from what is now Sweden, moved east across the Baltic
+        and up the rivers of what is now Russia, Belarus and Ukraine. They traded furs, honey, slaves and amber, turned to
+        piracy, and served as mercenaries. Two river systems carried them. The Volga led to the Caspian and the silver of the Abbasid world. The
         Dnieper led to the Black Sea and Constantinople. Over these centuries they helped form the Rus' and the state of Kievan
         Rus', and some became guardsmen of the Byzantine emperors. The story follows the routes step by step, from the first
         settlement at Ladoga to the last Scandinavian attempt to reopen the Caspian road in 1041.""",
         outcome="""The Varangians merged with Slavic society and gave Kievan Rus' its ruling line, while the Volga route faded and the
         Dnieper became the main road to Byzantium.""",
-        uncertainty="""All routes are reconstructed and conjectural: the Baltic and Neva leg, the Volga and Caspian lines, the Dnieper
-        and Black Sea lines, the Barda, Danube and Sasireti legs. Itil and Sasireti are placed approximately. The trade, tribute and
-        Rus' regions are rough hulls. The Primary Chronicle was written in the 12th century, so dates such as 859, 862, 882 and 907 are
-        traditional. Whether a Rus' Khaganate existed is disputed. The Varangians and Rus' were not always separate in the
-        sources. The Guard step uses a rounded date.""",
+        uncertainty="""All routes are reconstructed; Birka stands for the settlers' Swedish homeland, and Atil
+        is placed approximately. The regions are approximate. Ladoga's founding is dated to the 750s,
+        753 by dendrochronology, and elsewhere to the early 9th century. The Primary Chronicle was written in the 12th
+        century, so dates such as 859, 862, 882 and 907 are traditional; Zuckerman links Rurik's arrival to a recovery from
+        about 900. The Volga route's decline is put by the end of the 9th century, with no coin hoards from the 880s and
+        890s, or by the 11th, as Abbasid silver output fell. Whether a Rus' Khaganate existed is disputed. The 907
+        expedition is called relatively successful in one account; Greek sources are silent on it, some date it to 904, and
+        Vladimir Shikanov holds that the Rus' were defeated. The 913 fleet is put at 500 ships, with no authority named. The
+        913 raiders' attackers are named as Khazar Muslims, Khazars, or Muslims and some Christians with the Khazar ruler's
+        apparent acquiescence. The Khazar state is said to have fallen in 965; another account has
+        Sarkel destroyed around 965 and Atil probably in 968 or 969. Ingvar's saga sends him down the Volga in
+        1041; another account has his expedition stay in Kiev and reach Georgia by the Black Sea in 1042. The Sasireti line follows that
+        version and the Georgian chronicle.""",
         legend=[{"swatch": "#b45309", "label": "Trade route (reconstructed)", "style": "line"},
                 {"swatch": "#b91c1c", "label": "Raid or campaign route (reconstructed)", "style": "line"},
                 {"swatch": "#1d4ed8", "label": "Area of influence (approx.)", "style": "fill"}],
         sources=[{"title": "Varangians - Wikipedia", "url": "https://en.wikipedia.org/wiki/Varangians", "kind": "web"},
                  {"title": "Volga trade route - Wikipedia", "url": "https://en.wikipedia.org/wiki/Volga_trade_route", "kind": "web"},
-                 {"title": "Rus' Khaganate - Wikipedia", "url": "https://en.wikipedia.org/wiki/Rus%27_Khaganate", "kind": "web"}],
+                 {"title": "Rus' Khaganate - Wikipedia", "url": "https://en.wikipedia.org/wiki/Rus%27_Khaganate", "kind": "web"},
+                 {"title": "Caspian expeditions of the Rus' - Wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Caspian_expeditions_of_the_Rus%27", "kind": "web"},
+                 {"title": "Rus'–Byzantine War (907) - Wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Rus%27%E2%80%93Byzantine_War_(907)", "kind": "web"},
+                 {"title": "Ahmad ibn Fadlan - Wikipedia", "url": "https://en.wikipedia.org/wiki/Ahmad_ibn_Fadlan", "kind": "web"},
+                 {"title": "Harald Hardrada - Wikipedia", "url": "https://en.wikipedia.org/wiki/Harald_Hardrada", "kind": "web"},
+                 {"title": "Ingvar the Far-Travelled - Wikipedia",
+                  "url": "https://en.wikipedia.org/wiki/Ingvar_the_Far-Travelled", "kind": "web"},
+                 {"title": "Battle of Sasireti - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Sasireti", "kind": "web"},
+                 {"title": "Staraya Ladoga - Wikipedia", "url": "https://en.wikipedia.org/wiki/Staraya_Ladoga", "kind": "web"}],
         sides=[{"id": "rus", "name": "Varangians and Rus'", "color": "#b45309", "polity": {"name": RUS[0], "wikidata": RUS[1]}},
                {"id": "byz", "name": "Byzantine Empire", "color": "#7c3aed", "polity": {"name": BYZ[0], "wikidata": BYZ[1]}}],
         units=[{"id": "traders", "side": "rus", "kind": "caravan", "label": "Rus' merchants"},

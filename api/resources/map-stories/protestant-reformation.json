@@ -26,9 +26,9 @@
   ],
   "zoom": 4.0
  },
- "intro": "On 31 October 1517 a Saxon theology professor sent a letter against indulgences to his archbishop, and within a generation Western Christianity had split. This story follows how the movement travelled: from Wittenberg to the Rhine and the princes of the Empire, to Zurich and then Calvin's Geneva, up to Denmark and Sweden under their kings, across the Channel to England, and by Geneva's influence to France, the Netherlands and Scotland. It also marks the Catholic answer at Trent, the peace of Augsburg, and the Peace of Westphalia of 1648, which many take as the end of the era. The shaded areas are schematic zones, not borders.",
+ "intro": "On 31 October 1517 a Saxon theology professor sent a letter against indulgences to Archbishop Albert of Brandenburg, and within a generation Western Christianity had split. This story follows how the movement travelled: from Wittenberg to the Rhine and the princes of the Empire, to Zurich and then Calvin's Geneva, up to Denmark and Sweden under their kings, across the Channel to England, and by Geneva's influence to France, the Netherlands and Scotland. It also marks the Catholic answer at Trent, the peace of Augsburg, and the Peace of Westphalia of 1648, one of the dates most often given for the end of the era.",
  "outcome": "By 1648 Western Europe was divided into Catholic, Lutheran, Reformed and Anglican territories, and princes largely decided their subjects' religion.",
- "uncertainty": "Every spread route is a schematic line from a source city to a destination, not a travelled road, except Luther's trip to Worms and Calvin's flight to Basel, whose waypoints are reconstructed. All shaded regions are conjectural hulls around named towns, not borders. The Kappel battle point is approximate. Scholars disagree on when the Reformation era ends; 1648 is one convention. Trans-Pacific or overseas spread is left out of this story.",
+ "uncertainty": "Every spread route is a schematic line from a source city to a destination, not a travelled road, except Luther's trip to Worms and Calvin's flight to Basel, whose waypoints are reconstructed. All shaded regions are conjectural hulls around named towns, not borders. The Kappel battle point is approximate. Accounts differ on when the German communion service replaced the Mass in Zurich: one gives 1525, another two years after the images were removed in 1524. Scholars disagree on when the Reformation era ends; the dates most often given are 1555, 1618 and 1648. Overseas spread, such as to English North America, is left out of this story.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -60,6 +60,46 @@
   {
    "title": "Reformation - Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Reformation",
+   "kind": "web"
+  },
+  {
+   "title": "Martin Luther - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Martin_Luther",
+   "kind": "web"
+  },
+  {
+   "title": "Huldrych Zwingli - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Huldrych_Zwingli",
+   "kind": "web"
+  },
+  {
+   "title": "John Calvin - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Calvin",
+   "kind": "web"
+  },
+  {
+   "title": "Christian III of Denmark - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Christian_III_of_Denmark",
+   "kind": "web"
+  },
+  {
+   "title": "Olav Engelbrektsson - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Olav_Engelbrektsson",
+   "kind": "web"
+  },
+  {
+   "title": "Thomas Cranmer - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Cranmer",
+   "kind": "web"
+  },
+  {
+   "title": "Thirty Years' War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thirty_Years%27_War",
+   "kind": "web"
+  },
+  {
+   "title": "Peace of Westphalia - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Peace_of_Westphalia",
    "kind": "web"
   }
  ],
@@ -246,13 +286,14 @@
   {
    "id": "kappel",
    "kind": "site",
-   "label": "Kappel, 1531",
+   "label": "Battle of Kappel, 1531",
    "at": [
-    8.46,
-    47.24
+    8.527,
+    47.232
    ],
    "entity": {
-    "name": "Kappel"
+    "name": "Battle of Kappel",
+    "wikidata": "Q683526"
    },
    "active": false
   },
@@ -425,19 +466,6 @@
    "active": false,
    "entity": {
     "name": "Paris"
-   }
-  },
-  {
-   "id": "la-rochelle",
-   "kind": "city",
-   "label": "La Rochelle",
-   "at": [
-    -1.15,
-    46.16
-   ],
-   "active": false,
-   "entity": {
-    "name": "La Rochelle"
    }
   },
   {
@@ -941,7 +969,7 @@
    "id": "route-calvin",
    "kind": "route",
    "route_kind": "road",
-   "label": "Calvin to Basel, 1534-36",
+   "label": "Calvin to Basel, 1534-35",
    "line": [
     [
      3.0,
@@ -1516,7 +1544,7 @@
    "id": "reformed",
    "kind": "region",
    "region_kind": "spread",
-   "label": "Reformed (Swiss) lands",
+   "label": "Reformed lands",
    "area": [
     [
      7.4811,
@@ -1803,7 +1831,7 @@
    "id": "france-area",
    "kind": "region",
    "region_kind": "spread",
-   "label": "Huguenot strongholds",
+   "label": "Huguenot France (schematic)",
    "area": [
     [
      5.6453,
@@ -1922,6 +1950,145 @@
    "side": "rf"
   },
   {
+   "id": "prussia",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Duchy of Prussia",
+   "area": [
+    [
+     21.444,
+     54.7064
+    ],
+    [
+     21.4236,
+     54.6013
+    ],
+    [
+     21.3685,
+     54.5005
+    ],
+    [
+     21.2809,
+     54.4078
+    ],
+    [
+     21.1643,
+     54.3267
+    ],
+    [
+     21.0232,
+     54.2603
+    ],
+    [
+     20.8631,
+     54.211
+    ],
+    [
+     20.6899,
+     54.1806
+    ],
+    [
+     20.51,
+     54.1704
+    ],
+    [
+     20.3301,
+     54.1806
+    ],
+    [
+     20.1569,
+     54.211
+    ],
+    [
+     19.9968,
+     54.2603
+    ],
+    [
+     19.8557,
+     54.3267
+    ],
+    [
+     19.7391,
+     54.4078
+    ],
+    [
+     19.6515,
+     54.5005
+    ],
+    [
+     19.5964,
+     54.6013
+    ],
+    [
+     19.576,
+     54.7064
+    ],
+    [
+     19.5916,
+     54.8118
+    ],
+    [
+     19.6427,
+     54.9134
+    ],
+    [
+     19.7276,
+     55.0073
+    ],
+    [
+     19.8433,
+     55.0897
+    ],
+    [
+     19.9853,
+     55.1575
+    ],
+    [
+     20.1481,
+     55.208
+    ],
+    [
+     20.3254,
+     55.2391
+    ],
+    [
+     20.51,
+     55.2496
+    ],
+    [
+     20.6946,
+     55.2391
+    ],
+    [
+     20.8719,
+     55.208
+    ],
+    [
+     21.0347,
+     55.1575
+    ],
+    [
+     21.1767,
+     55.0897
+    ],
+    [
+     21.2924,
+     55.0073
+    ],
+    [
+     21.3773,
+     54.9134
+    ],
+    [
+     21.4284,
+     54.8118
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "lu"
+  },
+  {
    "id": "hungary",
    "kind": "region",
    "region_kind": "spread",
@@ -2029,7 +2196,7 @@
    "id": "theses",
    "title": "Wittenberg, 1517",
    "time": "Autumn 1517",
-   "narrative": "A theology professor at Wittenberg, Martin Luther, was shocked by the sale of indulgences to pay for St. Peter's in Rome, which the Dominican Johann Tetzel pushed with unusual zeal. In September 1517 he attacked the idea that people earn justification, and on 31 October he sent his Ninety-five Theses to Archbishop Albert of Brandenburg. Rome at first treated it as a quarrel among friars. The map starts at one small Saxon university town.",
+   "narrative": "A theology professor at Wittenberg, Martin Luther, was shocked by the sale of indulgences to pay for St. Peter's in Rome, which the Dominican Johann Tetzel pushed with unusual zeal. In September 1517 he attacked the idea that people earn justification, and on 31 October he sent his Ninety-five Theses to Archbishop Albert of Brandenburg. Pope Leo X remained uninterested and called the case \"a quarrel among friars\".",
    "positions": {
     "luther": {
      "at": [
@@ -2104,55 +2271,6 @@
     },
     "rome": {
      "active": true
-    },
-    "lutheran": {
-     "active": true,
-     "area": [
-      [
-       11.2581,
-       50.6504
-      ],
-      [
-       10.813,
-       50.6474
-      ],
-      [
-       10.5521,
-       50.7839
-      ],
-      [
-       10.4588,
-       50.9899
-      ],
-      [
-       10.5683,
-       51.1928
-      ],
-      [
-       12.3559,
-       52.1793
-      ],
-      [
-       12.6944,
-       52.2243
-      ],
-      [
-       13.0146,
-       52.1436
-      ],
-      [
-       13.2033,
-       51.9659
-      ],
-      [
-       13.2212,
-       51.8237
-      ],
-      [
-       12.792,
-       51.096
-      ]
-     ]
     }
    }
   },
@@ -2160,7 +2278,7 @@
    "id": "worms",
    "title": "A message in print",
    "time": "1518-1522",
-   "narrative": "Printing carried Luther's ideas beyond Saxony faster than Rome could answer. Luther's case went to the Roman Curia, and in 1521 he was brought before the emperor and the Diet at Worms, a town on the Rhine far from his own prince's lands. The reformer's ideas had already reached preachers in the cities, and in the German-speaking south a second voice was rising: Zwingli, who said he had preached the Gospel at Zurich since 1516 and who broke the Lenten fast there in 1522.",
+   "narrative": "Print carried Luther's ideas: he wrote about one-fifth of all works printed in Germany in the first third of the century, and the presses, scattered across many towns, were beyond the control of central authorities. Luther's case went to the Roman Curia, and on 17 April 1521 he appeared before the Diet at Worms, a town on the Rhine, with Emperor Charles V presiding; his prince, Frederick III of Saxony, had obtained a safe conduct for him, and Luther refused to recant. The reformer's ideas had already reached preachers in the cities, and in the German-speaking south a second voice was rising: Zwingli, who claimed he had begun to preach the Gospel in 1516, became people's priest in Zurich in 1519 and broke the Lenten fast there in 1522.",
    "positions": {
     "luther": {
      "at": [
@@ -2373,54 +2491,51 @@
      ]
     },
     "lutheran": {
+     "active": true,
      "area": [
       [
-       8.8552,
-       50.408
+       11.2581,
+       50.6504
       ],
       [
-       8.4802,
-       50.4485
+       10.813,
+       50.6474
       ],
       [
-       8.1572,
-       50.6931
+       10.5521,
+       50.7839
       ],
       [
-       8.1608,
-       50.9354
+       10.4588,
+       50.9899
       ],
       [
-       8.3844,
-       51.1327
+       10.5683,
+       51.1928
       ],
       [
-       12.5141,
-       52.2628
+       12.3559,
+       52.1793
       ],
       [
-       12.8828,
-       52.2429
+       12.6944,
+       52.2243
       ],
       [
-       13.2374,
-       52.038
+       13.0146,
+       52.1436
       ],
       [
-       13.2646,
-       51.7395
+       13.2033,
+       51.9659
       ],
       [
-       12.9853,
-       51.215
+       13.2212,
+       51.8237
       ],
       [
-       12.7395,
-       51.0082
-      ],
-      [
-       11.1932,
-       50.5887
+       12.792,
+       51.096
       ]
      ]
     },
@@ -2608,58 +2723,53 @@
     "lutheran": {
      "area": [
       [
-       8.93,
-       50.4174
+       8.9301,
+       50.4173
       ],
       [
-       8.5547,
-       50.4282
+       8.5601,
+       50.4269
       ],
       [
-       8.1885,
-       50.6409
+       8.1941,
+       50.6333
       ],
       [
-       8.1726,
-       50.9561
+       8.1357,
+       50.8663
       ],
       [
-       8.4092,
-       51.1437
+       8.3873,
+       51.1341
       ],
       [
-       14.166,
-       53.3517
+       12.5142,
+       52.2628
       ],
       [
-       20.2309,
-       55.0809
+       12.9941,
+       52.2082
       ],
       [
-       20.7819,
-       55.083
+       13.2374,
+       52.0379
       ],
       [
-       21.164,
-       54.8568
+       13.2646,
+       51.7395
       ],
       [
-       21.1911,
-       54.6182
+       12.9853,
+       51.215
       ],
       [
-       20.8698,
-       54.3639
-      ],
-      [
-       12.7639,
-       51.0194
-      ],
-      [
-       12.5013,
-       50.9438
+       12.7479,
+       51.0119
       ]
      ]
+    },
+    "prussia": {
+     "active": true
     }
    }
   },
@@ -2667,7 +2777,7 @@
    "id": "north",
    "title": "The royal Reformation in the North",
    "time": "1526-1538",
-   "narrative": "In Scandinavia the kings led. Denmark's parliament in 1526 barred bishops from seeking confirmation from the pope, and Hans Tausen preached Evangelical sermons at Viborg under royal protection. After a war known as the Count's Feud, Christian III was crowned king in 1534 by Bugenhagen, a seven-superintendent church replaced the bishops, and in 1538 the Augsburg Confession was declared the kingdom's rule of faith. Norway and Iceland, Danish dependencies, needed firmer government pressure; the last archbishop at Nidaros, Olav Engelbrektsson, resisted until his death in 1538. Sweden's Gustav I likewise named his own bishops.",
+   "narrative": "In Scandinavia the kings led. Denmark's parliament in 1526 barred bishops from seeking confirmation from the pope, and Hans Tausen preached Evangelical sermons at Viborg under royal protection. After Frederick I's death, a war known as the Count's Feud (1534-1536) ended in victory for his openly Protestant son Christian III, king from 1534, who was crowned by Bugenhagen; Bugenhagen also ordained seven superintendents to lead the Church of Denmark, and in 1538 Christian declared the Augsburg Confession the authoritative articles of faith. Norway and Iceland, Danish dependencies, needed vigorous government intervention: the last Catholic archbishop of Nidaros, Olav Engelbrektsson, opposed the changes and fled into exile in 1537, and the Evangelical Gjeble Pederssøn succeeded him. Sweden's Gustav I likewise appointed his own candidates to vacant bishoprics.",
    "date": {
     "year": 1526,
     "month": 1,
@@ -2954,9 +3064,9 @@
   },
   {
    "id": "swiss",
-   "title": "Zurich, Cappel and the stalemate",
-   "time": "1522-1531",
-   "narrative": "Zurich's council backed Zwingli: images came out of the churches in 1524, and in 1526 a German communion service replaced the Latin Mass. In 1529 Protestant and Catholic cantons formed rival alliances, and after a bloodless confrontation each jointly ruled community could choose by majority vote. Zurich then blockaded the Catholic cantons, whose army routed Zurich's in 1531; Zwingli was killed in the field and Heinrich Bullinger succeeded him. The defeat halted Protestant expansion in Switzerland. The battlefield point at Kappel is approximate.",
+   "title": "Zurich, Kappel and the stalemate",
+   "time": "1524-1531",
+   "narrative": "Zurich's council backed Zwingli: images came out of the churches in 1524, and soon after a German communion service replaced the Latin Mass. In 1529 Protestant and Catholic cantons formed rival alliances, and after a bloodless confrontation each jointly ruled community could choose by majority vote. Zurich then blockaded the Catholic cantons, whose army routed Zurich's near Kappel on 11 October 1531; Zwingli was killed in the field and Heinrich Bullinger succeeded him. The defeat halted Protestant expansion in Switzerland.",
    "date": {
     "year": 1529,
     "month": 1,
@@ -3052,7 +3162,7 @@
    "id": "england",
    "title": "Henry VIII breaks with Rome",
    "time": "1530-1535",
-   "narrative": "In England, scholars at Cambridge and Oxford read Luther, and William Tyndale's New Testament, printed abroad, was in some 15,000 copies by about 1535. The reformation proper began from the king's wish to annul his marriage to Catherine of Aragon. Wolsey failed to get the annulment; Thomas Cranmer helped collect arguments that kings had always held authority over the clergy; in 1530 Parliament limited the church courts. Henry made himself head of the English church, a state-led break more than a theological one.",
+   "narrative": "In England, reformist clerics spread Luther's theology among Cambridge and Oxford scholars, and by around 1535 more than 15,000 copies of William Tyndale's English New Testament had been distributed in secret. The king's wish to annul his marriage to Catherine of Aragon was one of the causes of the break with Rome. Wolsey failed to get the annulment; Thomas Cranmer helped collect arguments that kings had always held authority over the clergy; in 1530 Parliament limited the church courts. Acts of Parliament severed the links with the papacy, and in 1534 the Act of Supremacy declared the king the \"only supreme head of the Church of England\". Under Henry, Cranmer made few radical changes in the church.",
    "date": {
     "year": 1530,
     "month": 1,
@@ -3251,7 +3361,7 @@
    "id": "munster",
    "title": "Anabaptist Munster",
    "time": "1534-1535",
-   "narrative": "Radicals took a different road. Melchior Hoffman's followers gathered in Strasbourg expecting Christ's return in 1533; when it passed, many followed the Dutch baker Jan Matthijszoon, who declared Munster the New Jerusalem. The radicals took the town in February 1534 and held out against the bishop and his allies, among them Philip of Hesse. Matthijszoon died in a sortie and John of Leiden proclaimed himself king. The episode, also marked by the placards posted against the Mass in France in October 1534, hardened both Catholic and mainstream Protestant opinion against Anabaptists.",
+   "narrative": "Radicals took a different road. Melchior Hoffman's followers gathered in Strasbourg expecting Christ's return in 1533; when it passed, many followed the Dutch baker Jan Matthijszoon, who declared Munster the New Jerusalem. The radicals took the town in February 1534 and held out against the bishop and his allies, among them Philip of Hesse. Matthijszoon died in a sortie and John of Leiden proclaimed himself king. Munster fell through treason on 25 June 1535; afterwards most Anabaptist groups took a pacifist approach under Menno Simons, and nearly all Anabaptist communities in Germany, Austria and Switzerland were destroyed. In France, meanwhile, placards attacking the Mass were posted in October 1534, and the persecution of French Protestants intensified.",
    "positions": {
     "calvin": {
      "at": [
@@ -3315,7 +3425,7 @@
    "id": "calvin",
    "title": "Calvin and Geneva",
    "time": "1536",
-   "narrative": "Calvin, a French lawyer and humanist from Noyon, joined the Protestants and had to flee when the persecution grew after the Placards. He settled in Basel and in 1536 published the first version of the Institutes of the Christian Religion, which he went on rewriting until 1559. Geneva, a Swiss city on the lake, became the centre from which his Reformed teaching reached France, the Netherlands and Scotland. The flight route through Lorraine and the Jura is reconstructed.",
+   "narrative": "Calvin, a French lawyer and humanist from Noyon, joined the Protestants and had to flee when the persecution grew after the Placards. He settled in Basel and in 1536 published the first version of the Institutes of the Christian Religion, which he went on rewriting until 1559. That year William Farel persuaded him to settle in Geneva; the two were later banished, but the magistrates called Calvin back in 1541, and Geneva became the centre from which his Reformed teaching reached France, the Netherlands and Scotland.",
    "positions": {
     "calvin": {
      "at": [
@@ -3479,7 +3589,7 @@
    "id": "empire",
    "title": "War, interims and Trent",
    "time": "1544-1555",
-   "narrative": "Charles V built a coalition against Hesse and Electoral Saxony and won the Schmalkaldic War; the Augsburg Interim then allowed clerical marriage and communion in both kinds but little more, and Maurice of Saxony got John Frederick's electoral title. Meanwhile Pope Paul III called the Council of Trent, which met in sessions between 1545 and 1563, reaffirmed tradition and good works, and set up seminaries. The Peace of Augsburg of 1555 gave the German princes the choice of religion. In the east the Transylvanian Saxons took the Augsburg Confession in 1544.",
+   "narrative": "Charles V built a coalition against Hesse and Electoral Saxony and won the Schmalkaldic War; the Augsburg Interim then allowed clerical marriage and communion in both kinds but little more, and Maurice of Saxony got John Frederick's electoral title. Meanwhile Pope Paul III called the Council of Trent, which met in sessions between 1545 and 1563, reaffirmed tradition and good works, and took up the training of priests in diocesan seminaries. The Peace of Augsburg of 25 September 1555 let the Imperial Estates choose between Catholicism and the Augsburg Confession. In the east the Transylvanian Saxons took the Augsburg Confession in 1544.",
    "positions": {
     "calvin": {
      "state": "hidden"
@@ -3663,56 +3773,48 @@
     "lutheran": {
      "area": [
       [
-       11.514,
-       48.0194
+       15.1227,
+       50.6308
       ],
       [
-       11.1258,
-       47.8514
+       11.2707,
+       47.8902
       ],
       [
-       10.8173,
+       10.8175,
        47.8321
       ],
       [
-       10.2782,
+       10.2783,
        48.022
       ],
       [
-       7.9659,
-       50.6301
+       7.9253,
+       50.7331
       ],
       [
-       7.9421,
-       50.9439
+       9.1131,
+       53.6932
       ],
       [
-       9.2836,
-       53.8912
+       9.4042,
+       53.9638
       ],
       [
-       9.7546,
-       54.0713
+       9.9076,
+       54.0874
       ],
       [
-       20.4053,
-       55.2455
+       10.5908,
+       53.956
       ],
       [
-       20.7655,
-       55.2289
+       15.1059,
+       51.3833
       ],
       [
-       21.2178,
-       55.0641
-      ],
-      [
-       21.4419,
-       54.6811
-      ],
-      [
-       21.1426,
-       54.3157
+       15.3574,
+       51.0089
       ]
      ]
     },
@@ -3832,7 +3934,7 @@
    "id": "france",
    "title": "The Huguenots and civil war",
    "time": "1547-1562",
-   "narrative": "In France, Protestants were called Huguenots; Henry II set up a heresy court in 1547, the chambre ardente, and the Waldensians of the Luberon were massacred in 1545. After about 1555 noble converts such as Jeanne d'Albret, Antoine de Bourbon and Admiral Coligny gave the Huguenots public confidence, and the conflict became a long series of wars between the crown's Catholic party and Protestant lords. Calvin's Geneva trained ministers and shipped them across the border.",
+   "narrative": "In France, Protestants were called Huguenots; the Waldensians of the Luberon were massacred in 1545, and in 1547 Henry II set up a special court for heresy cases, the chambre ardente. After about 1555 noble converts such as Jeanne d'Albret, Antoine de Bourbon and Admiral Coligny encouraged less distinguished Huguenots to express their faith in public, and in 1559 the first synod of the Reformed Church of France adopted a confession drafted by Calvin. Between 1555 and 1562 more than 100 ministers were sent from Calvin's Geneva to France. The first of the French Wars of Religion, a series of armed conflicts between Catholics and Huguenots, began after Guise's retainers massacred more than fifty Huguenots at Vassy on 1 March 1562.",
    "date": {
     "year": 1547,
     "month": 1,
@@ -3862,9 +3964,6 @@
    ],
    "features": {
     "paris": {
-     "active": true
-    },
-    "la-rochelle": {
      "active": true
     },
     "route-france": {
@@ -4227,7 +4326,7 @@
    "id": "netherlands",
    "title": "Iconoclasm in the Netherlands",
    "time": "1566-1567",
-   "narrative": "In the seventeen provinces of the Habsburg Netherlands more Protestants were persecuted between 1523 and 1555 than in any other country. Reformed teaching spread among the Walloons through letters with Calvin and the Genevan academy. In August 1566 a mob sacked Antwerp Cathedral, and an iconoclastic movement ran across the provinces. Philip II then sent the Duke of Alba with an army of 20,000 who put thousands to death, and the uprising that followed became the Dutch Revolt.",
+   "narrative": "In the seventeen provinces of the Habsburg Netherlands more Protestants were persecuted between 1523 and 1555 than in any other country. Reformed teaching spread among the Walloons through letters with Calvin and the Genevan academy. In August 1566 a mob sacked Antwerp Cathedral, and an iconoclastic movement ran across the provinces. In 1567 Philip II appointed the Duke of Alba to crush the riots; Alba arrived at the head of a 20,000-strong army and began a reign of terror that led to the execution of thousands, and the uprising that followed became the Dutch Revolt.",
    "date": {
     "year": 1566,
     "month": 8,
@@ -4388,7 +4487,7 @@
    "id": "thirty",
    "title": "Thirty Years' War and Westphalia",
    "time": "1618-1648",
-   "narrative": "Confessional rivalry inside the Holy Roman Empire ended in the Thirty Years' War, which began in 1618 in the Bohemian lands. The Peace of Westphalia, signed in 1648, closed the war and settled the Empire's religious map, which scholars take as one end date for the Reformation era. Others date the end differently, and the era's end is disputed among modern scholars. By then the Lutheran north, the Reformed pockets and the Catholic south each had a settled shape that the map shows only schematically.",
+   "narrative": "Confessional rivalry inside the Holy Roman Empire ended in the Thirty Years' War, which began in 1618 in the Bohemian lands. The Peace of Westphalia, signed in October 1648 at Osnabrück and Munster, closed the war: all parties recognised the Peace of Augsburg, with Calvinism now added to Catholicism and Lutheranism as the options for each prince, and Christians whose denomination was not the established church were guaranteed the right to practise it in public during allotted hours and in private at will. The end of the war in 1648 is one of the end dates most often given for the Reformation era; others are the Peace of Augsburg in 1555 and the war's outbreak in 1618, and the era's end is disputed among modern scholars.",
    "date": {
     "year": 1618,
     "month": 5,
@@ -4408,7 +4507,7 @@
     {
      "name": "Thirty Years' War",
      "wikidata": "Q2487",
-     "role": "the last great confessional war",
+     "role": "the war of 1618-1648",
      "show": false
     },
     {

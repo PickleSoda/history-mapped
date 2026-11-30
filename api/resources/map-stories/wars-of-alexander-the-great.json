@@ -27,9 +27,9 @@
   ],
   "zoom": 3.4
  },
- "intro": "In thirteen years Alexander III of Macedon, who came to the throne at twenty in 336 BC, carried an army from the Danube to the Beas and from Egypt to Sogdiana, and brought down the Persian empire that had ruled the east for two centuries. After securing his northern frontier and razing Thebes, he crossed the Hellespont in 334, beat the satraps at the Granicus and Darius himself at Issus and Gaugamela, took Tyre and Gaza, was crowned in Egypt, and occupied Babylon, Susa and Persepolis. After Darius was killed he pursued the usurper Bessus into Bactria and Sogdiana, then went on into India, where his men refused to march past the Hyphasis. He led them home through the Gedrosian desert and died at Babylon in 323. This map follows his march in sixteen steps, with the land he held as a growing shaded region.",
+ "intro": "In thirteen years Alexander III of Macedon, who came to the throne at twenty in 336 BC, carried an army from the Danube to the Beas and from Egypt to Sogdiana, and brought down the Persian empire that had ruled the east for two centuries. After securing his northern frontier and razing Thebes, he crossed the Hellespont in 334, beat the satraps at the Granicus and Darius himself at Issus and Gaugamela, took Tyre and Gaza, was crowned in Egypt, and occupied Babylon, Susa and Persepolis. After Darius was killed he pursued the usurper Bessus into Bactria and Sogdiana, then went on into India, where his men refused to march past the Hyphasis. He led them home through the Gedrosian desert and died at Babylon in 323. His march is traced in sixteen steps, with the land he held shown as a growing shaded region.",
  "outcome": "Alexander's conquests ended the Achaemenid Empire and spanned the Balkans, Egypt and Central Asia, but he left no stable successor: the empire fell apart in the wars of the Diadochi.",
- "uncertainty": "The march line is a reconstruction through towns and places the sources name; its path through the Balkans, across Pamphylia and Phrygia, down the Syrian road to the Euphrates, between Persepolis, Ecbatana and Hecatompylos, across the Hindu Kush and the Oxus, and through the Makran is schematic, as are the Hellespont crossing, Craterus's road to Carmania, Nearchus's coastal voyage and the ships' track to Tyre. The shaded region is a hull around named places, not a border: Thrace, Illyria, Gedrosia and the hill clans of the Indus were never fully held. Several sites are conjectural. The Wikidata points for the Uxian Defile (it is Susa's), Cyropolis (it is Balkh's), Aornos (on the Punjab plain) and the Sogdian Rock (by Khujand, though the article says near Samarkand) are not used; Pelium, Cyropolis, the Rock, Aornos (Pir-Sar), Pattala (Bahmanabad), Gaugamela (its site is disputed) and the Hyphasis crossing are approximate. Months for Darius's death, the Hyphasis, the Gedrosian march and the Opis mutiny are not given by the sources used and the dates are ranges. Figures of strength and losses, such as three-quarters of the army lost in Gedrosia, come from ancient authors and are uncertain.",
+ "uncertainty": "The march line, the Hellespont crossing, Craterus's road, Nearchus's voyage and the Cypriot ships' track to Tyre are reconstructions through named places; the shaded region is a hull around them, not a border. Sites placed approximately: Pelium, Cyropolis, the Sogdian Rock (near Samarkand), Aornos (Pir Sar, as Aurel Stein suggested), Pattala (Bahmanabad in Sindh), the Hyphasis turning point and Gaugamela, possibly near Dohuk in one account, while the proposed sites lie on the Nineveh Plains east of Mosul, Karamlesh the most widely accepted. Darius's peace offers are told differently: half his empire and a large ransom, or the lands he had lost and 10,000 talents; the ancient accounts fall into three attempts, offering land west of the Halys, then west of the Euphrates, with a ransom of 10,000 talents (Plutarch, Arrian) or 30,000 (Diodorus, Curtius, Justin), and Nawotka calls any reconstruction hypothetical. Bessus stabbed Darius, or had his men do it; Curtius has Bessus, Satibarzanes and Barsaentes wound him with javelins. Parmenion's Royal Road column is given as half the army and as its bulk. The army that crossed the Hellespont is put at about 48,100 soldiers and 6,100 cavalry, with 120 ships, without a named ancient authority. Plutarch has three-quarters of the army lost in Gedrosia; other figures are one third, or at least 12,000 soldiers, the larger share possibly resting on inflated army numbers.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -178,7 +178,7 @@
    "id": "craterus",
    "side": "macedon",
    "kind": "army",
-   "label": "Craterus and the main army"
+   "label": "Craterus's column"
   },
   {
    "id": "nearchus",
@@ -652,8 +652,8 @@
    "kind": "site",
    "label": "Sogdian Rock, 327 (site uncertain)",
    "at": [
-    69.4,
-    40.4
+    67.3,
+    39.45
    ],
    "entity": {
     "name": "Siege of the Sogdian Rock",
@@ -1061,32 +1061,40 @@
      25.0
     ],
     [
-     59.3352,
-     25.1697
+     59.335,
+     25.153
     ],
     [
-     58.6685,
-     25.3363
+     58.6683,
+     25.303
     ],
     [
      58.0,
-     25.5
+     25.45
     ],
     [
-     57.3027,
-     25.9517
+     57.1,
+     25.6
+    ],
+    [
+     56.85,
+     26.3
     ],
     [
      56.6,
-     26.4
+     26.6
     ],
     [
-     55.9,
-     26.4034
+     56.0997,
+     26.5259
     ],
     [
-     55.2,
-     26.4034
+     55.6,
+     26.45
+    ],
+    [
+     55.0499,
+     26.4261
     ],
     [
      54.5,
@@ -1679,7 +1687,7 @@
    "id": "granicus",
    "title": "Across the Hellespont: the Granicus",
    "time": "Spring 334 BC",
-   "narrative": "In 334 BC Alexander crossed the Hellespont with some 48,000 foot and 6,000 horse, throwing a spear into Asian soil to claim the continent. The Persian satraps of western Asia Minor gathered at Zelea and offered battle on the east bank of the Granicus, against the advice of the Greek mercenary Memnon of Rhodes, who wanted the land burned in front of the invader. Alexander attacked at once, led his cavalry across, was stunned by an axe-blow and saved by Cleitus the Black, then broke the Persian centre. The Greek mercenaries held in reserve were encircled and slaughtered. He sent about 2,000 survivors to labour in Macedon and 300 suits of armour to Athens.",
+   "narrative": "In 334 BC Alexander took his army across the Hellespont, a crossing that needed more than a hundred triremes, and threw a spear into Asian soil to claim the continent. The Persian satraps of western Asia Minor gathered at Zelea and offered battle on the east bank of the Granicus, against the advice of the Greek mercenary Memnon of Rhodes, who wanted the land burned in front of the invader. Alexander attacked at once, led his cavalry across, was stunned by an axe-blow and saved by Cleitus the Black, then broke the Persian centre. The Greek mercenaries held in reserve were encircled and slaughtered. He sent about 2,000 survivors to labour in Macedon and 300 suits of armour to Athens.",
    "positions": {
     "alexander-fleet": {
      "at": [
@@ -2861,7 +2869,7 @@
    "id": "issus",
    "title": "Gordium, the Taurus and Issus",
    "time": "333 BC",
-   "narrative": "Leaving Pamphylia, Alexander went inland to Gordium, the old Phrygian capital, where he cut the knot that legend said only the future master of Asia could undo. He marched through Cappadocia and passed the narrow Taurus defile, left almost unguarded, then fell ill after plunging into a freezing stream near Tarsus. Memnon had died, and Darius III took the field himself and cut Alexander's line of supply by a northern route. Alexander countermarched and in November 333 beat him on the narrow plain at the Pinarus. Darius abandoned his chariot and fled, leaving his mother, wife and children and a vast treasure behind.",
+   "narrative": "Leaving Pamphylia, Alexander went inland to Gordium, the old Phrygian capital, where he cut the knot that legend said only the future master of Asia could undo. He marched through Cappadocia and passed the narrow Taurus defile, left almost unguarded, then fell ill after plunging into an ice-cold stream that flowed from the mountain. Memnon had died, and Darius III took personal command and marched behind Alexander's advance to cut his line of supply. Alexander countermarched and in November 333 beat him near the mouth of the Pinarus. Darius abandoned his chariot and fled, leaving his mother, wife and children and a vast treasure behind.",
    "positions": {
     "darius": {
      "at": [
@@ -3700,7 +3708,7 @@
    "id": "tyre-gaza",
    "title": "Tyre and Gaza",
    "time": "January–October 332 BC",
-   "narrative": "Darius offered half his empire and a ransom for his family; Alexander answered that he alone now divided Asia. He took the Phoenician coast, but Tyre, on its island, closed its gates. Alexander built a causeway about a kilometre long, lost his towers to a fireship, and then gathered a fleet, 80 Phoenician ships that changed sides, 120 from Cyprus and 23 from Ionia, and stormed the city from both landward and sea in July. Thousands were sold into slavery. In October Gaza, a hilltop fortress held by the eunuch Batis, fell after three failed assaults and a shoulder wound to Alexander, and its people were killed or enslaved.",
+   "narrative": "Darius offered a ransom for his family and a share of his lands; Alexander answered that as king of Asia he alone decided territorial divisions. He took the Phoenician coast, but Tyre, on its island, closed its gates. Alexander built a causeway about a kilometre long, lost his towers to a fireship, and then gathered a fleet, 80 Phoenician ships that changed sides, 120 from Cyprus and 23 from Ionia. In July the wall was breached, and his troops stormed the city while his ships bombarded it from all sides. Thousands were sold into slavery. In October Gaza, a hilltop fortress held by the eunuch Batis, fell after three failed assaults and a shoulder wound to Alexander, and its people were killed or enslaved.",
    "positions": {
     "darius": {
      "state": "hidden"
@@ -3761,31 +3769,19 @@
      "type": "sail",
      "path": [
       [
-       26.305875,
-       40.096041
+       34.05,
+       35.1
       ],
       [
-       25.2,
-       38.5
-      ],
-      [
-       26.4,
-       36.6
-      ],
-      [
-       29.5,
-       35.2
-      ],
-      [
-       33.0,
-       34.4
+       34.5,
+       34.2
       ],
       [
        35.099303,
        33.27083
       ]
      ],
-     "label": "fleets join him at Tyre",
+     "label": "ships from Cyprus, Phoenicia and Ionia join him",
      "conjectural": true
     }
    ],
@@ -3795,7 +3791,7 @@
       35.626362,
       33.001034
      ],
-     "text": "Causeway built; Tyre stormed from land and sea",
+     "text": "Causeway built; Tyre stormed through a breach",
      "kind": "capture"
     }
    ],
@@ -4671,7 +4667,7 @@
    "id": "egypt",
    "title": "Egypt, Alexandria and Siwa",
    "time": "Winter 332–331 BC",
-   "narrative": "Egypt received Alexander as a liberator. At Memphis he sacrificed to the gods and was crowned in the temple of Ptah; he left Macedonians in most high offices and set a Greek, Cleomenes of Naucratis, over the taxes. On the coast he planned a new city, Alexandria, destined to be the capital of the Ptolemies. He then made the journey into the Libyan desert to the oracle of Amun at the Siwa Oasis, where he was hailed as the god's son, a claim he used often afterwards. In early 331 BC he left Egypt, with the Persian navy denied the whole eastern Mediterranean coast.",
+   "narrative": "Egypt received Alexander as a liberator. At Memphis he sacrificed to the gods; he left Macedonians in most high offices and set Cleomenes of Naucratis over the taxes. On the coast he planned a new city, Alexandria, destined to be the capital of the Ptolemies. He made the journey into the Libyan desert to the oracle of Amun at the Siwa Oasis, where he was hailed as the god's son, a claim he used often afterwards; after the trip to Siwa he was crowned in the temple of Ptah at Memphis. In early 331 BC he left Egypt, with the Persian navy denied the whole eastern Mediterranean coast.",
    "positions": {
     "alexander": {
      "at": [
@@ -5861,7 +5857,7 @@
    "id": "gaugamela",
    "title": "To the Tigris: Gaugamela",
    "time": "Spring – 1 October 331 BC",
-   "narrative": "Leaving Egypt, Alexander went back up the coast and east across Syria, and crossed the Euphrates and the Tigris without opposition. Darius had spent two years raising the largest army he could from the far provinces, including cavalry from the eastern satraps and war elephants, and waited on open ground in what is now Iraqi Kurdistan. On 1 October 331 the Macedonians advanced against his centre, the chariots were intercepted and rendered useless, and a wedge led by Alexander struck the weakened Persian line. Darius fled with a small core. The Persian baggage and 4,000 talents fell into Macedonian hands.",
+   "narrative": "Leaving Egypt, Alexander went back up the coast and east across Syria, and crossed the Euphrates and the Tigris without opposition. Darius had built up a massive army drawn from the far reaches of his empire, including the finest cavalry of the eastern satrapies and war elephants, and waited on ground cleared for his chariots in what is now Iraqi Kurdistan. On 1 October 331 the Macedonians advanced against his centre, the chariots were intercepted and rendered useless, and a wedge led by Alexander struck the weakened Persian line. Darius fled with a small core. The Persian baggage and 4,000 talents fell into Macedonian hands.",
    "positions": {
     "darius": {
      "at": [
@@ -5879,20 +5875,6 @@
     }
    },
    "moves": [
-    {
-     "unit": "darius",
-     "type": "advance",
-     "path": [
-      [
-       42.914978,
-       36.719728
-      ],
-      [
-       43.384009,
-       36.449932
-      ]
-     ]
-    },
     {
      "unit": "alexander",
      "type": "march",
@@ -7266,8 +7248,8 @@
   {
    "id": "persepolis",
    "title": "Babylon, Susa and the Persian Gate",
-   "time": "October 331 – January 330 BC",
-   "narrative": "After Gaugamela Alexander followed the king to Arbela, then took Babylon, which opened to him, and Susa, where he found some 50,000 talents of treasure. At Susa he divided the army: Parmenion took half along the Royal Road, while Alexander took the direct route into Persis. After beating the Uxians he walked without scouts into an ambush at the Persian Gate, where the satrap Ariobarzanes rained boulders on the column from the northern slopes. The pass held for about a month before Alexander encircled the defenders and broke through, then hurried on to Persepolis before the garrison could loot the treasury.",
+   "time": "October 331 – winter 330 BC",
+   "narrative": "After Gaugamela Alexander followed the king to Arbela, then entered Babylon and took Susa, where he found some 50,000 talents of treasure. At Susa he divided the army: Parmenion took half along the Royal Road, while Alexander took the direct route into Persis. After beating the Uxians he walked without scouts into an ambush at the Persian Gate, where the satrap Ariobarzanes rained boulders on the column from the northern slopes. The pass held for about a month before Alexander encircled the defenders and broke through, then hurried on to Persepolis before the garrison could loot the treasury.",
    "positions": {
     "darius": {
      "state": "hidden"
@@ -7398,12 +7380,12 @@
     {
      "name": "Battle of the Persian Gates",
      "wikidata": "Q112016",
-     "role": "Ariobarzanes' stand, January 330"
+     "role": "Ariobarzanes' stand, winter 330"
     },
     {
      "name": "Babylon",
      "wikidata": "Q5684",
-     "role": "opened its gates"
+     "role": "entered by Alexander, 331"
     },
     {
      "name": "Susa",
@@ -7418,7 +7400,7 @@
     {
      "name": "Battle of the Uxian Defile",
      "wikidata": "Q15197556",
-     "role": "Uxians beaten, winter 331"
+     "role": "Uxians beaten, 331"
     },
     {
      "name": "Ariobarzanes of Persis",
@@ -7439,7 +7421,7 @@
      "active": true,
      "state": "captured",
      "held_by": "macedon",
-     "label": "Babylon (opened to Alexander)"
+     "label": "Babylon (entered, 331)"
     },
     "susa": {
      "active": true,
@@ -7451,7 +7433,7 @@
      "active": true,
      "state": "captured",
      "held_by": "macedon",
-     "label": "Persepolis (taken, January 330)"
+     "label": "Persepolis (taken, 330)"
     },
     "persian-gate": {
      "active": true,
@@ -8896,7 +8878,7 @@
    "id": "darius-death",
    "title": "Persepolis burns; Darius is killed",
    "time": "330 BC",
-   "narrative": "Alexander stayed about five months in Persepolis and let his troops plunder it; a fire then broke out in the palace of Xerxes and spread through the city, whether by drunken accident or as revenge for the burning of the Acropolis in 480 remains unclear. Darius had meanwhile fled towards the east. Alexander followed through Media and into Parthia, past Ecbatana and Hecatompylos, and found that the satrap Bessus had seized the king and stabbed him. Darius died before Alexander reached him, and was buried with a royal funeral beside his predecessors. With him the Achaemenid line is usually held to end.",
+   "narrative": "Alexander stayed about five months in Persepolis and let his troops plunder it; a fire then broke out in the palace of Xerxes and spread through the city, whether by drunken accident or as revenge for the burning of the Acropolis in 480 remains unclear. Darius had meanwhile fled to Ecbatana and on towards Bactria. Alexander followed through Media and into Parthia, where he stopped at Hecatompylos in the summer. Bessus, Darius's Bactrian satrap, had seized the king, and as Alexander approached Bessus and his men fatally wounded him. Darius died before Alexander reached him, and was buried with a royal funeral beside his predecessors. The Achaemenid Empire is usually held to have fallen with him.",
    "positions": {
     "parmenion": {
      "state": "hidden"
@@ -8985,7 +8967,7 @@
       54.770246,
       36.258819
      ],
-     "text": "Darius stabbed by Bessus; site not known",
+     "text": "Darius killed by Bessus and his men; site not known",
      "kind": "death"
     }
    ],
@@ -9019,7 +9001,7 @@
     {
      "name": "Darius III",
      "wikidata": "Q102865",
-     "role": "stabbed by Bessus"
+     "role": "killed by Bessus and his men"
     },
     {
      "name": "Bessus",
@@ -12786,8 +12768,8 @@
     },
     "alexander": {
      "at": [
-      69.281907,
-      40.346041
+      67.183535,
+      39.396041
      ]
     }
    },
@@ -12825,8 +12807,12 @@
        40.28422
       ],
       [
-       69.281907,
-       40.346041
+       68.4,
+       39.55
+      ],
+      [
+       67.183535,
+       39.396041
       ]
      ],
      "label": "Oxus, Samarkand, Jaxartes, the Rock",
@@ -12836,8 +12822,8 @@
    "notes": [
     {
      "at": [
-      69.045722,
-      40.633823
+      66.950604,
+      39.683823
      ],
      "text": "300 climbers take the Rock by night",
      "kind": "event"
@@ -14928,8 +14914,32 @@
        40.2842
       ],
       [
-       69.4,
-       40.4
+       69.3119,
+       40.1019
+      ],
+      [
+       69.0063,
+       39.9187
+      ],
+      [
+       68.7023,
+       39.7347
+      ],
+      [
+       68.4,
+       39.55
+      ],
+      [
+       68.033,
+       39.5178
+      ],
+      [
+       67.6663,
+       39.4845
+      ],
+      [
+       67.3,
+       39.45
       ]
      ]
     }
@@ -14958,8 +14968,8 @@
      "type": "march",
      "path": [
       [
-       69.281907,
-       40.346041
+       67.183535,
+       39.396041
       ],
       [
        68.2,
@@ -15032,12 +15042,6 @@
      "name": "Macedonian Empire",
      "wikidata": "Q13405524",
      "role": "entering India",
-     "show": true
-    },
-    {
-     "name": "Achaemenid Empire",
-     "wikidata": "Q389688",
-     "role": "satrapy of Gandhara gone",
      "show": true
     },
     {
@@ -17131,32 +17135,44 @@
        40.2842
       ],
       [
-       69.4,
-       40.4
+       69.3119,
+       40.1019
       ],
       [
-       69.2239,
-       40.0865
+       69.0063,
+       39.9187
       ],
       [
-       69.0494,
-       39.7727
+       68.7023,
+       39.7347
       ],
       [
-       68.8764,
-       39.4587
+       68.4,
+       39.55
       ],
       [
-       68.7051,
-       39.1444
+       68.033,
+       39.5178
       ],
       [
-       68.5352,
-       38.8298
+       67.6663,
+       39.4845
       ],
       [
-       68.3669,
-       38.515
+       67.3,
+       39.45
+      ],
+      [
+       67.528,
+       39.1382
+      ],
+      [
+       67.754,
+       38.8259
+      ],
+      [
+       67.9779,
+       38.5131
       ],
       [
        68.2,
@@ -17270,8 +17286,8 @@
   {
    "id": "hydaspes-hyphasis",
    "title": "The Hydaspes and the Hyphasis",
-   "time": "May – autumn 326 BC",
-   "narrative": "In May 326 Alexander fought the Paurava king Porus on the Hydaspes, the most costly battle the Macedonians ever fought; so impressed was he by Porus's bearing that he left him ruling as satrap, and founded two cities on the river, Bucephala and Nicaea. East of the Hydaspes the road led on to the Hyphasis, the modern Beas. There the army, worn down by years of campaigning and told of huge armies and elephants beyond, mutinied. Coenus spoke for the men and Alexander gave way. The Hyphasis marks the easternmost point of his conquests.",
+   "time": "From May 326 BC",
+   "narrative": "In May 326 Alexander fought the Paurava king Porus on the Hydaspes, possibly the costliest battle the Macedonians fought; so impressed was he by Porus's bearing that he left him ruling as satrap, and founded two cities on the river, Bucephala and Nicaea. East of the Hydaspes the road led on to the Hyphasis, the modern Beas. There the army, worn down by years of campaigning and told of huge armies and elephants beyond, mutinied. Coenus spoke for the men and Alexander gave way. The Hyphasis marks the easternmost point of his conquests.",
    "positions": {
     "porus": {
      "at": [
@@ -17343,11 +17359,6 @@
      "name": "Macedonian Empire",
      "wikidata": "Q13405524",
      "role": "easternmost advance",
-     "show": true
-    },
-    {
-     "name": "Achaemenid Empire",
-     "wikidata": "Q389688",
      "show": true
     },
     {
@@ -19441,32 +19452,44 @@
        40.2842
       ],
       [
-       69.4,
-       40.4
+       69.3119,
+       40.1019
       ],
       [
-       69.2239,
-       40.0865
+       69.0063,
+       39.9187
       ],
       [
-       69.0494,
-       39.7727
+       68.7023,
+       39.7347
       ],
       [
-       68.8764,
-       39.4587
+       68.4,
+       39.55
       ],
       [
-       68.7051,
-       39.1444
+       68.033,
+       39.5178
       ],
       [
-       68.5352,
-       38.8298
+       67.6663,
+       39.4845
       ],
       [
-       68.3669,
-       38.515
+       67.3,
+       39.45
+      ],
+      [
+       67.528,
+       39.1382
+      ],
+      [
+       67.754,
+       38.8259
+      ],
+      [
+       67.9779,
+       38.5131
       ],
       [
        68.2,
@@ -19714,11 +19737,6 @@
      "name": "Macedonian Empire",
      "wikidata": "Q13405524",
      "role": "fleet on the Indus",
-     "show": true
-    },
-    {
-     "name": "Achaemenid Empire",
-     "wikidata": "Q389688",
      "show": true
     },
     {
@@ -21842,32 +21860,44 @@
        40.2842
       ],
       [
-       69.4,
-       40.4
+       69.3119,
+       40.1019
       ],
       [
-       69.2239,
-       40.0865
+       69.0063,
+       39.9187
       ],
       [
-       69.0494,
-       39.7727
+       68.7023,
+       39.7347
       ],
       [
-       68.8764,
-       39.4587
+       68.4,
+       39.55
       ],
       [
-       68.7051,
-       39.1444
+       68.033,
+       39.5178
       ],
       [
-       68.5352,
-       38.8298
+       67.6663,
+       39.4845
       ],
       [
-       68.3669,
-       38.515
+       67.3,
+       39.45
+      ],
+      [
+       67.528,
+       39.1382
+      ],
+      [
+       67.754,
+       38.8259
+      ],
+      [
+       67.9779,
+       38.5131
       ],
       [
        68.2,
@@ -22153,7 +22183,7 @@
    "id": "gedrosia-nearchus",
    "title": "The Gedrosian desert and Nearchus",
    "time": "325–324 BC",
-   "narrative": "From Pattala Alexander sent most of the army to Carmania with Craterus, ordered the fleet to explore the shore of the Persian Gulf under his admiral Nearchus, and himself led the rest back by the southern road through the Gedrosian desert and the Makran. Plutarch says three-quarters of the army was lost in the sixty-day march, to hunger and thirst, though no enemy fought; Alexander refused extra water to share his men's hardship. The fleet, delayed by monsoon weather, coasted past the Fish-Eaters, through the Strait of Hormuz and on to meet the army in Carmania.",
+   "narrative": "Alexander sent much of the army to Carmania with Craterus. From Pattala the fleet under his admiral Nearchus set out to explore the shore of the Persian Gulf, while he himself led the rest back by the southern road through the Gedrosian desert and the Makran. Plutarch says three-quarters of the army was lost in the sixty-day march; the army suffered enormous losses to hunger and thirst, though it fought no enemy, and Alexander refused as much water as he could to share his men's hardship. The fleet, delayed by monsoon weather, coasted past the Fish-Eaters and through the Strait of Hormuz; Nearchus met Alexander in Carmania, and the ships went on up the Gulf to the mouth of the Tigris.",
    "positions": {
     "craterus": {
      "at": [
@@ -22241,11 +22271,23 @@
       ],
       [
        58.0,
-       25.5
+       25.45
+      ],
+      [
+       57.1,
+       25.6
+      ],
+      [
+       56.85,
+       26.3
       ],
       [
        56.6,
-       26.4
+       26.6
+      ],
+      [
+       55.6,
+       26.45
       ],
       [
        54.5,
@@ -22340,11 +22382,6 @@
      "name": "Macedonian Empire",
      "wikidata": "Q13405524",
      "role": "the march through Makran",
-     "show": true
-    },
-    {
-     "name": "Achaemenid Empire",
-     "wikidata": "Q389688",
      "show": true
     },
     {
@@ -23050,32 +23087,40 @@
        25.0
       ],
       [
-       59.3352,
-       25.1697
+       59.335,
+       25.153
       ],
       [
-       58.6685,
-       25.3363
+       58.6683,
+       25.303
       ],
       [
        58.0,
-       25.5
+       25.45
       ],
       [
-       57.3027,
-       25.9517
+       57.1,
+       25.6
+      ],
+      [
+       56.85,
+       26.3
       ],
       [
        56.6,
-       26.4
+       26.6
       ],
       [
-       55.9,
-       26.4034
+       56.0997,
+       26.5259
       ],
       [
-       55.2,
-       26.4034
+       55.6,
+       26.45
+      ],
+      [
+       55.0499,
+       26.4261
       ],
       [
        54.5,
@@ -24791,32 +24836,44 @@
        40.2842
       ],
       [
-       69.4,
-       40.4
+       69.3119,
+       40.1019
       ],
       [
-       69.2239,
-       40.0865
+       69.0063,
+       39.9187
       ],
       [
-       69.0494,
-       39.7727
+       68.7023,
+       39.7347
       ],
       [
-       68.8764,
-       39.4587
+       68.4,
+       39.55
       ],
       [
-       68.7051,
-       39.1444
+       68.033,
+       39.5178
       ],
       [
-       68.5352,
-       38.8298
+       67.6663,
+       39.4845
       ],
       [
-       68.3669,
-       38.515
+       67.3,
+       39.45
+      ],
+      [
+       67.528,
+       39.1382
+      ],
+      [
+       67.754,
+       38.8259
+      ],
+      [
+       67.9779,
+       38.5131
       ],
       [
        68.2,
@@ -25251,7 +25308,7 @@
    "id": "babylon-death",
    "title": "Susa, Opis and the death at Babylon",
    "time": "324 – June 323 BC",
-   "narrative": "Alexander reached Susa in 324 BC, executing several satraps and governors who had misbehaved in his absence. At Opis the Macedonian veterans mutinied when he announced that the old and disabled were to go home with Craterus, and they were won back only after he gave Persians command posts and the army was reconciled at a great banquet. At Ecbatana his closest friend Hephaestion died. Back in Babylon he planned a campaign against Arabia. On 10 or 11 June 323 he died in the palace of Nebuchadnezzar II, aged 32, of fever or poison; his generals then divided the empire in the wars of the Diadochi.",
+   "narrative": "Alexander reached Susa in 324 BC, executing several satraps and governors who had misbehaved in his absence. At Opis the Macedonian veterans mutinied when he announced that the old and disabled were to go home with Craterus, and they were won back only after he gave Persians command posts and the army was reconciled at a great banquet. At Ecbatana his closest friend Hephaestion died. Back in Babylon he planned a campaign against Arabia. On 10 or 11 June 323 he died in the palace of Nebuchadnezzar II, aged 32; whether illness or poison killed him is still debated. His generals then divided the empire in the wars of the Diadochi.",
    "positions": {
     "craterus": {
      "state": "hidden"
@@ -25354,11 +25411,6 @@
      "show": true
     },
     {
-     "name": "Achaemenid Empire",
-     "wikidata": "Q389688",
-     "show": true
-    },
-    {
      "name": "Babylon",
      "wikidata": "Q5684",
      "role": "where he died"
@@ -25376,7 +25428,7 @@
     {
      "name": "Antipater",
      "wikidata": "Q204760",
-     "role": "regent in Macedon"
+     "role": "regent in Macedon, to be replaced by Craterus"
     },
     {
      "name": "Craterus",
@@ -26908,32 +26960,44 @@
        40.2842
       ],
       [
-       69.4,
-       40.4
+       69.3119,
+       40.1019
       ],
       [
-       69.2239,
-       40.0865
+       69.0063,
+       39.9187
       ],
       [
-       69.0494,
-       39.7727
+       68.7023,
+       39.7347
       ],
       [
-       68.8764,
-       39.4587
+       68.4,
+       39.55
       ],
       [
-       68.7051,
-       39.1444
+       68.033,
+       39.5178
       ],
       [
-       68.5352,
-       38.8298
+       67.6663,
+       39.4845
       ],
       [
-       68.3669,
-       38.515
+       67.3,
+       39.45
+      ],
+      [
+       67.528,
+       39.1382
+      ],
+      [
+       67.754,
+       38.8259
+      ],
+      [
+       67.9779,
+       38.5131
       ],
       [
        68.2,

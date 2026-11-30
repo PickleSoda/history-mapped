@@ -11,12 +11,10 @@
  "year": 1667,
  "period": {
   "start": {
-   "year": 1667,
-   "month": 4
+   "year": 1667
   },
   "end": {
-   "year": 1671,
-   "month": 6
+   "year": 1671
   }
  },
  "camera": {
@@ -26,9 +24,9 @@
   ],
   "zoom": 4.2
  },
- "intro": "Stenka Razin was a Don Cossack who turned from river piracy into the leader of the largest popular rising of seventeenth-century\n        Russia. From 1667 he took a Cossack band down the Volga into the Caspian, held Yaitsk for a season, and for two years plundered the\n        Persian coast from Derbent to Farahabad. After a pardon at Astrakhan he rose openly in 1670, seized Tsaritsyn and Astrakhan and took\n        his army up the Volga until the walls of Simbirsk broke it. Serfdom, heavy wartime taxes and a centralising tsar fed his following;\n        the story follows his routes and the places the sources name.",
- "outcome": "Razin was betrayed by Cossack elders at Kagalnik and executed in Moscow on 16 June 1671. The revolt was crushed with great brutality,\n        the Cossacks lost autonomy, and the tsar drew closer to the nobility.",
- "uncertainty": "The sea and river routes, the exact landings at Farahabad and Miankaleh, the east-coast base and the island of Suina, the\n        site of Kagalnik, and the rebel-zone shading are reconstructions (conjectural). The sources give approximate seasons, not days, for\n        the Persian expedition; the Wikipedia account of Razin's early life and the number of men (almost 7,000) are the only figures used.\n        Accounts differ on how far Razin's aims were political or plunder.",
+ "intro": "Stenka Razin was a Don Cossack who turned from river piracy into the leader of a major uprising against the nobility and\n        tsarist bureaucracy in southern Russia. In 1667 he took a Cossack band down the Volga into the Caspian and held Yaitsk until the spring\n        of 1668, then spent eighteen months on a raiding expedition into Daghestan and Persia. After a pardon at Astrakhan he rose openly in\n        1670, seized Tsaritsyn and Astrakhan and took his army up the Volga until Simbirsk held out and Prince Yuri Baryatinsky's army routed\n        him. Serfdom, heavy wartime taxes and a centralising tsar fed his following.",
+ "outcome": "Razin was captured by Cossack elders at Kagalnik and executed in Moscow on 16 June 1671. The tsar's troops put the revolt\n        down, the Cossacks lost some of their autonomy, and the tsar bonded more closely with the upper class, both fearing further rebellion.",
+ "uncertainty": "The starting point on the Don in 1667, the sea and river routes, the landing at Farahabad, the winter camp on the Miankaleh peninsula, the east-coast base,\n        the position of the isle of Suina, the site of Kagalnik Fortress, the positions at Simbirsk and the rebel-zone shading are\n        reconstructions (conjectural). The months of the stops at Baku, Rasht and Farahabad and of the march up the Volga are\n        approximate. The execution date, 16 June 1671, is new style (6 June old style). The figures of roughly 400 Cossacks killed at Rasht, an\n        army of almost 7,000 men in 1670 and two hundred barges leaving Astrakhan are not attributed to any named author. The historian Paul\n        Avrich calls the revolt a 'curious mixture of brigandage and revolt'. Razin originally set out to loot villages, and his movement\n        turned political as he became a symbol of peasant unrest.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -186,10 +184,10 @@
   {
    "id": "farahabad",
    "kind": "site",
-   "label": "Farahabad (approx.)",
+   "label": "Farahabad",
    "at": [
-    53.3,
-    36.8
+    53.111,
+    36.791
    ],
    "entity": {
     "name": "Farahabad"
@@ -733,8 +731,8 @@
   {
    "id": "leaves-don",
    "title": "Leaving the Don",
-   "time": "Spring 1667",
-   "narrative": "In 1667 Stenka Razin gathered a band of Don Cossacks and left the Don for the Volga. The tsar's government paid the Cossacks to guard the southern frontier, but wars with Poland and Sweden had raised taxes and conscription, and runaway peasants and the poor were drifting south to join men like him. His goal was a base on the Yaik River from which to raid the Caspian. Moscow had heard of the plan, and the voivodes of Astrakhan warned the governor of Tsaritsyn to bar the way.",
+   "time": "1667",
+   "narrative": "In 1667 Stenka Razin gathered a small band of Cossacks and left the Don for the Volga. The tsar's government paid the Cossacks to guard the southern frontier, but wars with Poland and Sweden had raised taxes and conscription, and runaway peasants and the poor were drifting south to join men like him. His goal was a base on the Yaik River from which to raid the Caspian. Moscow had heard of the plan, and the voivodes of Astrakhan warned the governor of Tsaritsyn not to let the Cossacks into the town.",
    "positions": {
     "razin": {
      "at": [
@@ -769,12 +767,7 @@
     }
    ],
    "date": {
-    "year": 1667,
-    "month": 4,
-    "end": {
-     "year": 1667,
-     "month": 5
-    }
+    "year": 1667
    },
    "camera": {
     "center": [
@@ -863,7 +856,7 @@
    "id": "yaitsk",
    "title": "Past Tsaritsyn to Yaitsk",
    "time": "Summer 1667",
-   "narrative": "At Tsaritsyn the governor, Unkovsky, argued with Razin and was threatened with fire, then let the boats go by, either from fear or because his garrison sympathised. Razin took the legend of an invincible man from the episode. He went down the Volga, beat several detachments of musketeers, and in July took the fortress of Yaitsk by a trick: his men entered dressed as pilgrims going to the cathedral, then opened the gates to the rest.",
+   "narrative": "At Tsaritsyn the governor, Andrei Unkovsky, tried to negotiate, and Razin threatened to set the town on fire if he interfered. Unkovsky did not attack as the boats sailed by, possibly from fear or because the town's guards sympathised with the Cossacks, and the episode gave Razin the reputation of an invincible warrior with supernatural powers. He went on down the Volga and into the Caspian, beating several detachments of musketeers, and in July took Yaitsk by a trick: he and some companions entered dressed as pilgrims going to pray at the cathedral, then opened the gates to the rest. The troops sent against him were reluctant to fight, since they sympathised with the Cossacks.",
    "positions": {
     "razin": {
      "at": [
@@ -1174,7 +1167,7 @@
    "id": "south",
    "title": "Yaitsk lost, the sea to Derbent",
    "time": "Spring 1668",
-   "narrative": "In spring 1668 Razin took most of his men down the Yaik while a few held Yaitsk. Government forces beat that garrison and the base was gone. He sailed south along the Caspian shore, looking for plunder in Persia. The strong fortress port of Derbent in Dagestan held out against him, so his boats went on towards the Absheron peninsula. The tsar's own men were reluctant to fight him, and in Persian eyes he was simply a pirate from the north.",
+   "narrative": "In spring 1668 Razin took most of his men down the Yaik while a few held Yaitsk. Government forces beat that garrison and the base was gone. He sailed south along the Caspian shore to go on plundering, and attacked Persia. He failed to take the well-defended fortress port of Derbent in Dagestan, so his boats went on south towards the Absheron peninsula.",
    "positions": {
     "razin": {
      "at": [
@@ -1593,8 +1586,8 @@
   {
    "id": "baku-rasht",
    "title": "Baku, Rasht and the shah",
-   "time": "Summer 1668",
-   "narrative": "Razin's flotilla went on to the small port of Baku. At Rasht, on the south-west Caspian, Persians struck by surprise and killed roughly four hundred Cossacks. Razin is said to have gone to Isfahan to ask the shah for land in return for loyalty, but he left on his boats and raided again before a bargain could be struck. The sources give no date for each stop, so the order within the season is approximate.",
+   "time": "1668",
+   "narrative": "Razin's flotilla moved south to attack the small port of Baku, on the Absheron peninsula. At Rasht, on the south-west Caspian, the Persians killed roughly four hundred Cossacks in a surprise attack. Razin went to Isfahan to ask the shah for land in Persia in return for loyalty, but he left on the Caspian to plunder again before an agreement could be reached.",
    "positions": {
     "razin": {
      "at": [
@@ -2090,8 +2083,8 @@
   {
    "id": "farahabad",
    "title": "Farahabad and a hungry winter",
-   "time": "Autumn 1668 to winter",
-   "narrative": "Arriving at Farahabad on the southern shore, Razin passed himself off as a merchant for several days, then he and his men plundered the town for two days. The band spent the winter on the Miankaleh peninsula, where starvation and disease thinned it. The exact positions of Farahabad's landing and the winter camp are not fixed by the sources, so the points on the map are the modern places.",
+   "time": "1668 and winter 1668-69",
+   "narrative": "Arriving at Farahabad on the southern shore, Razin passed himself off as a merchant for several days, then he and his men plundered the town for two days. That winter the band fended off starvation and disease on the Miankaleh peninsula.",
    "positions": {
     "razin": {
      "at": [
@@ -2118,8 +2111,16 @@
        37.0
       ],
       [
-       53.3,
-       36.8
+       53.111,
+       36.791
+      ],
+      [
+       53.15,
+       36.88
+      ],
+      [
+       53.6,
+       36.94
       ],
       [
        53.75,
@@ -2580,20 +2581,28 @@
        37.0
       ],
       [
-       52.4341,
-       36.9349
+       52.371,
+       36.9315
       ],
       [
-       52.8674,
-       36.8682
+       52.7413,
+       36.8618
       ],
       [
-       53.3,
-       36.8
+       53.111,
+       36.791
       ],
       [
-       53.5249,
-       36.8352
+       53.15,
+       36.88
+      ],
+      [
+       53.3749,
+       36.9102
+      ],
+      [
+       53.6,
+       36.94
       ],
       [
        53.75,
@@ -2615,7 +2624,7 @@
    "id": "suina",
    "title": "East-coast base and the Persian fleet",
    "time": "Spring-July 1669",
-   "narrative": "In spring 1669 Razin built a base on the eastern shore and began raiding Turkmen villages. He then settled on the island of Suina, and off it in July he destroyed a Persian fleet sent against him. Princes now treated with him as a power. The island's identity is uncertain, so the map shows only a reconstructed point in the south-east Caspian, not a located battle.",
+   "narrative": "In spring 1669 Razin built a base on the eastern shore and began raiding Turkmen villages. He then settled on the isle of Suina, and off it in July he destroyed a Persian fleet sent against him. He had become a power with whom princes did not disdain to treat.",
    "positions": {
     "razin": {
      "at": [
@@ -2634,8 +2643,16 @@
        36.87
       ],
       [
-       53.9,
-       38.4
+       53.6,
+       36.95
+      ],
+      [
+       53.5,
+       37.5
+      ],
+      [
+       53.86,
+       38.38
       ],
       [
        52.9,
@@ -3107,52 +3124,64 @@
        37.0
       ],
       [
-       52.4341,
-       36.9349
+       52.371,
+       36.9315
       ],
       [
-       52.8674,
-       36.8682
+       52.7413,
+       36.8618
       ],
       [
-       53.3,
-       36.8
+       53.111,
+       36.791
       ],
       [
-       53.5249,
-       36.8352
+       53.15,
+       36.88
+      ],
+      [
+       53.3749,
+       36.9102
+      ],
+      [
+       53.6,
+       36.94
       ],
       [
        53.75,
        36.87
       ],
       [
-       53.7795,
-       37.176
+       53.6,
+       36.95
       ],
       [
-       53.8093,
-       37.482
+       53.5502,
+       37.225
       ],
       [
-       53.8393,
-       37.788
+       53.5,
+       37.5
       ],
       [
-       53.8695,
-       38.094
+       53.619,
+       37.7935
       ],
       [
-       53.9,
-       38.4
+       53.739,
+       38.0868
       ],
       [
-       53.5654,
-       38.2676
+       53.86,
+       38.38
       ],
       [
-       53.2321,
-       38.1343
+       53.5389,
+       38.2542
+      ],
+      [
+       53.2189,
+       38.1275
       ],
       [
        52.9,
@@ -3169,7 +3198,7 @@
    "id": "pardon",
    "title": "Home to Astrakhan, pardoned",
    "time": "August 1669",
-   "narrative": "In August 1669 Razin came back to Astrakhan and took a fresh pardon from Tsar Alexei Mikhailovich. The common people were fascinated by his tales and his loot. The lawless border country of the lower Volga, half nomadic and used to plunder, was the natural soil for the uprising that followed. The pardon did not hold, and the next move came from Razin himself.",
+   "narrative": "In August 1669 Razin came back to Astrakhan and accepted a fresh offer of pardon from Tsar Alexei Mikhailovich. The common people were fascinated by his adventures. The lawless border region of Astrakhan, predatory in atmosphere and with many people still nomadic, was the natural setting for a rebellion like his. The pardon did not hold, and the next move came from Razin himself.",
    "positions": {
     "razin": {
      "at": [
@@ -3188,16 +3217,20 @@
        38.0
       ],
       [
-       52.8,
+       52.2,
        40.0
       ],
       [
-       51.8,
-       43.0
+       50.5,
+       42.0
       ],
       [
-       50.5,
-       45.5
+       49.5,
+       44.0
+      ],
+      [
+       49.0,
+       45.3
       ],
       [
        48.4,
@@ -3664,164 +3697,164 @@
        37.0
       ],
       [
-       52.4341,
-       36.9349
+       52.371,
+       36.9315
       ],
       [
-       52.8674,
-       36.8682
+       52.7413,
+       36.8618
       ],
       [
-       53.3,
-       36.8
+       53.111,
+       36.791
       ],
       [
-       53.5249,
-       36.8352
+       53.15,
+       36.88
+      ],
+      [
+       53.3749,
+       36.9102
+      ],
+      [
+       53.6,
+       36.94
       ],
       [
        53.75,
        36.87
       ],
       [
-       53.7795,
-       37.176
+       53.6,
+       36.95
       ],
       [
-       53.8093,
-       37.482
+       53.5502,
+       37.225
       ],
       [
-       53.8393,
-       37.788
+       53.5,
+       37.5
       ],
       [
-       53.8695,
-       38.094
+       53.619,
+       37.7935
       ],
       [
-       53.9,
-       38.4
+       53.739,
+       38.0868
       ],
       [
-       53.5654,
-       38.2676
+       53.86,
+       38.38
       ],
       [
-       53.2321,
-       38.1343
+       53.5389,
+       38.2542
+      ],
+      [
+       53.2189,
+       38.1275
       ],
       [
        52.9,
        38.0
       ],
       [
-       52.8837,
-       38.3333
+       52.786,
+       38.3336
       ],
       [
-       52.8673,
-       38.6667
+       52.671,
+       38.6671
       ],
       [
-       52.8507,
-       39.0
+       52.5549,
+       39.0005
       ],
       [
-       52.834,
-       39.3333
+       52.4378,
+       39.3338
       ],
       [
-       52.8171,
-       39.6667
+       52.3195,
+       39.667
       ],
       [
-       52.8,
+       52.2,
        40.0
       ],
       [
-       52.6934,
-       40.3338
+       51.9634,
+       40.2872
       ],
       [
-       52.5856,
-       40.6674
+       51.7247,
+       40.574
       ],
       [
-       52.4769,
-       41.001
+       51.484,
+       40.8602
       ],
       [
-       52.367,
-       41.3344
+       51.2412,
+       41.1459
       ],
       [
-       52.2559,
-       41.6677
+       50.9963,
+       41.4311
       ],
       [
-       52.1437,
-       42.001
-      ],
-      [
-       52.0304,
-       42.3341
-      ],
-      [
-       51.9158,
-       42.6671
-      ],
-      [
-       51.8,
-       43.0
-      ],
-      [
-       51.6434,
-       43.3133
-      ],
-      [
-       51.4852,
-       43.6264
-      ],
-      [
-       51.3254,
-       43.9392
-      ],
-      [
-       51.1638,
-       44.2518
-      ],
-      [
-       51.0005,
-       44.5642
-      ],
-      [
-       50.8355,
-       44.8764
-      ],
-      [
-       50.6687,
-       45.1883
+       50.7493,
+       41.7158
       ],
       [
        50.5,
-       45.5
+       42.0
       ],
       [
-       50.0818,
-       45.5631
+       50.3378,
+       42.3339
       ],
       [
-       49.6627,
-       45.6246
+       50.1738,
+       42.6676
       ],
       [
-       49.2427,
-       45.6846
+       50.0081,
+       43.0011
       ],
       [
-       48.8218,
-       45.7431
+       49.8406,
+       43.3343
+      ],
+      [
+       49.6713,
+       43.6673
+      ],
+      [
+       49.5,
+       44.0
+      ],
+      [
+       49.3771,
+       44.3252
+      ],
+      [
+       49.2528,
+       44.6503
+      ],
+      [
+       49.1271,
+       44.9752
+      ],
+      [
+       49.0,
+       45.3
+      ],
+      [
+       48.7013,
+       45.5504
       ],
       [
        48.4,
@@ -3842,7 +3875,7 @@
   {
    "id": "rebellion",
    "title": "Open revolt on the Don and Volga",
-   "time": "Spring 1670",
+   "time": "1670",
    "narrative": "In 1670, supposedly on his way to report at the Cossack headquarters on the Don, Razin rose openly against the government. He took Cherkassk and then Tsaritsyn. Now the rebellion was no longer a raid: he said he was against the traitor boyars and the officials, not the tsar, and the poor of the region came to him. He set off down the Volga with an army of almost seven thousand.",
    "positions": {
     "razin": {
@@ -3881,12 +3914,7 @@
     }
    ],
    "date": {
-    "year": 1670,
-    "month": 4,
-    "end": {
-     "year": 1670,
-     "month": 5
-    }
+    "year": 1670
    },
    "camera": {
     "center": [
@@ -3980,7 +4008,7 @@
    "id": "astrakhan",
    "title": "Astrakhan falls",
    "time": "June 1670",
-   "narrative": "At Chyorny Yar the garrison of musketeers rose against its officers and went over to Razin in June. On 24 June he reached Astrakhan, the rich gateway to the East, which was ringed by stone walls and heavy guns. He took it, killed those who resisted, including two Prozorovsky princes, and gave the bazaars to plunder. Razin had the city run as a Cossack republic, its people organised into thousands, hundreds and tens under an assembly that named him sovereign.",
+   "narrative": "At Chyorny Yar the garrison of musketeers rose against its officers and went over to Razin in June. On 24 June he reached Astrakhan, Russia's wealthy window on the East at the mouth of the Volga, set on a strongly fortified island, with stone walls and brass cannons round its central citadel. A rising of the city's musketeers let him in. He killed all who opposed him, including two Prozorovsky princes, and gave the rich bazaars to plunder. Razin had the city run as a Cossack republic, its people organised into thousands, hundreds and tens under an assembly that named him sovereign.",
    "positions": {
     "army": {
      "at": [
@@ -4169,8 +4197,8 @@
   {
    "id": "upvolga",
    "title": "Up the Volga: Saratov and Samara",
-   "time": "Late July-September 1670",
-   "narrative": "After about three weeks Razin left Astrakhan with two hundred barges of troops. His plan was a Cossack republic along the whole Volga and then a march on Moscow. Saratov and Samara fell to him as he went north, and his agents spread proclamations ahead of him. The size of the host and the timing of each stop are not precisely recorded, so the dates are given only for the season.",
+   "time": "July-September 1670",
+   "narrative": "After about three weeks Razin left Astrakhan with two hundred barges of troops. His plan was a Cossack republic along the whole Volga and then a march on Moscow. Saratov and Samara fell to him as he went north, and his agents spread proclamations ahead of him.",
    "positions": {
     "army": {
      "at": [
@@ -4473,30 +4501,6 @@
       [
        50.101,
        53.196
-      ],
-      [
-       49.9029,
-       53.431
-      ],
-      [
-       49.7026,
-       53.6657
-      ],
-      [
-       49.5,
-       53.9
-      ],
-      [
-       49.1368,
-       54.0394
-      ],
-      [
-       48.7711,
-       54.1778
-      ],
-      [
-       48.403,
-       54.315
       ]
      ]
     },
@@ -4583,8 +4587,8 @@
     },
     "tsarmy": {
      "at": [
-      48.55,
-      54.25
+      48.321,
+      54.341
      ]
     }
    },
@@ -4616,8 +4620,8 @@
        54.0
       ],
       [
-       48.55,
-       54.25
+       48.321,
+       54.341
       ]
      ],
      "conjectural": true
@@ -4626,10 +4630,10 @@
    "notes": [
     {
      "at": [
-      48.403,
-      54.315
+      48.321,
+      54.341
      ],
-     "text": "Razin routed, 4 Oct",
+     "text": "Razin routed",
      "kind": "clash"
     }
    ],
@@ -4654,6 +4658,11 @@
      "wikidata": "Q186096",
      "role": "the army of Baryatinsky",
      "show": true
+    },
+    {
+     "name": "Yury Baryatinsky",
+     "wikidata": "Q4078942",
+     "role": "tsarist commander"
     },
     {
      "name": "Stenka Razin",
@@ -4933,7 +4942,7 @@
    "id": "spread",
    "title": "The revolt spreads, then burns out",
    "time": "Winter 1670-71",
-   "narrative": "The rising was not over. Razin's emissaries had stirred the districts that became the governorates of Nizhny Novgorod, Tambov and Penza, and agitation reached as far as Moscow. Eight battles were fought before the movement weakened, and it went on for months after his capture. The tsar's troops answered with great brutality, and displayed mutilated bodies in public. The shaded area is only a rough picture of where unrest was reported.",
+   "narrative": "The rising was not over. Razin's emissaries, armed with proclamations, had stirred up the districts that became the governorates of Nizhny Novgorod, Tambov and Penza, and reached as far as Moscow and Novgorod. Even at the beginning of 1671 the outcome remained in doubt. Eight battles were fought before the insurrection weakened, and it went on for six months after Razin's own fall. The tsar sent troops to suppress it, and they mutilated rebels' bodies and displayed them in public as a warning.",
    "positions": {
     "army": {
      "state": "hidden"
@@ -5037,8 +5046,8 @@
   {
    "id": "end",
    "title": "Kagalnik and Red Square",
-   "time": "April-June 1671",
-   "narrative": "In 1671 Stepan and his brother Frol were seized at the fortress of Kagalnik by Cossack elders, who handed them to the tsar's officials. They were taken to Moscow, and on 16 June 1671 Razin was quartered on a scaffold on Red Square, after bowing to the church and the Kremlin and saying 'Forgive me.' His brother was executed five years later. The repression of the countryside, by contrast, was longer and bloodier than anything the rebels had done.",
+   "time": "1671",
+   "narrative": "In 1671 Stepan and his brother Frol were captured at Kagalnik Fortress by Cossack elders and handed over to the tsar's officials in Moscow. On 16 June 1671, after the sentence of death was read, Razin turned to the church, bowed in three directions and said 'Forgive me', and was quartered on the scaffold on Red Square. His brother was executed five years later, in 1676. In the words of the historian Paul Avrich, 'The brutality of the repressions by far exceeded the atrocities committed by the insurgents.'",
    "positions": {
     "razin": {
      "at": [
@@ -5076,7 +5085,8 @@
        39.95,
        47.12
       ]
-     ]
+     ],
+     "conjectural": true
     },
     {
      "unit": "razin",
@@ -5103,12 +5113,7 @@
     }
    ],
    "date": {
-    "year": 1671,
-    "month": 4,
-    "end": {
-     "year": 1671,
-     "month": 6
-    }
+    "year": 1671
    },
    "camera": {
     "center": [

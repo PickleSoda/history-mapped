@@ -26,9 +26,9 @@
   ],
   "zoom": 4.4
  },
- "intro": "Pancho Villa began the Mexican Revolution as a Chihuahua bandit who joined Francisco Madero's rising\n        against Porfirio Díaz in 1910. By 1914 he commanded the Division of the North, the most powerful army in the\n        country, and had helped to break Victoriano Huerta's regime at Zacatecas. His quarrel with Venustiano\n        Carranza then led to a war of the winners, in which Álvaro Obregón beat him at Celaya, Trinidad and, by\n        proxy, Agua Prieta. Reduced to a guerrilla, he raided Columbus, New Mexico in 1916, drew a U.S. Army\n        expedition into Chihuahua that never caught him, and in 1920 took amnesty and the Canutillo hacienda.",
- "outcome": "Villa's army was destroyed by 1915 and his guerrilla war ended with the amnesty of July 1920. Carranza\n        was dead, Obregón's group held power, and Villa retired to a hacienda near Parral.",
- "uncertainty": "All route lines follow railways and roads as a reconstruction, not recorded marches, and the\n        waypoints between towns are approximate. The Tierra Blanca site, San Andrés and the Canutillo hacienda are\n        placed by estimate. The Wikidata point for the Battle of Columbus lies about 60 km east of the town and is\n        not used. The regions are hulls around named towns, not recorded frontiers. The sources name Ascensión as\n        'Ascención, Durango' while the town of that name is in Chihuahua.  Casualty figures are the articles' own and vary by\n        historian.",
+ "intro": "Pancho Villa began the Mexican Revolution as a Chihuahua bandit who joined Francisco Madero's rising\n        against Porfirio Díaz in 1910. By 1914 he commanded the Division of the North, the most powerful army in the\n        country, and had helped to break Victoriano Huerta's regime at Zacatecas. His quarrel with Venustiano\n        Carranza then led to a war of the winners, in which Álvaro Obregón beat him at Celaya and Trinidad and\n        Plutarco Elías Calles threw him back at Agua Prieta. Reduced to a guerrilla, he raided Columbus, New Mexico in 1916, drew a U.S. Army\n        expedition into Chihuahua that never caught him, and in 1920 took amnesty and the Canutillo hacienda.",
+ "outcome": "By the end of 1915 the Division of the North was finished as a major military force, and Villa's\n        guerrilla war ended with the amnesty of July 1920. Carranza was dead, Adolfo de la Huerta was interim\n        president, and Villa retired near Parral.",
+ "uncertainty": "Route lines are reconstructions along railways and roads. San Andrés and the Canutillo\n        hacienda are placed by estimate, Tierra Blanca station from its stated distance of about 30 km south of\n        Ciudad Juárez. The regions are hulls around named towns. Villa's escape\n        from prison is dated to Christmas Day 1912 in one account and to November 1912 in another. At Zacatecas\n        the Federal dead are put at about 7,000, with 5,000 wounded, or at 6,000 to 7,000. Accounts date Huerta's departure to 14 or 15 July\n        1914. Villa's losses at Celaya are given as 4,000 killed and 6,000 captured, or as 6,000\n        killed, 6,500 captured and 5,000 wounded; estimates vary widely, as Villa tried to soften the blow of his\n        defeat. The Columbus raiders are given as nearly 100 or as 484 men; Maud Hawk Wright, a captive, said\n        Villa came with 1,500 men and attacked with about 600. One account gives eighteen Americans and about 80\n        Villistas killed there; another cites official reports of 8, 10 or 11 soldiers and 7 or 8 civilians dead,\n        and gives 90 to 170 Villista dead. The haul is given as 100 horses and mules, or, as Villa proclaimed it,\n        over 300 rifles and shotguns, 80 horses and 30 mules. The Punitive Expedition withdrew in February 1917 by one account and in\n        January by another. One account has Villa surrender to the Carrancistas by August 1920 and places\n        Canutillo in Durango, near the Chihuahua border.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -58,8 +58,33 @@
    "kind": "web"
   },
   {
+   "title": "Battle of Zacatecas (1914) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Zacatecas_(1914)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Celaya — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Celaya",
+   "kind": "web"
+  },
+  {
+   "title": "Second Battle of Agua Prieta — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Second_Battle_of_Agua_Prieta",
+   "kind": "web"
+  },
+  {
    "title": "Battle of Columbus — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Columbus_(1916)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Guerrero — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Guerrero",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Ciudad Juárez (1919) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Ciudad_Ju%C3%A1rez_(1919)",
    "kind": "web"
   }
  ],
@@ -67,11 +92,7 @@
   {
    "id": "villa",
    "name": "Villistas (Division of the North)",
-   "color": "#b91c1c",
-   "polity": {
-    "name": "Mexico",
-    "wikidata": "Q96"
-   }
+   "color": "#b91c1c"
   },
   {
    "id": "carr",
@@ -295,25 +316,12 @@
    }
   },
   {
-   "id": "ascension",
-   "kind": "town",
-   "label": "Ascensión",
-   "at": [
-    -107.997,
-    31.091
-   ],
-   "active": false,
-   "entity": {
-    "name": "Ascensión"
-   }
-  },
-  {
    "id": "tierra",
    "kind": "site",
    "label": "Tierra Blanca, Nov 1913",
    "at": [
     -106.45,
-    30.35
+    31.4
    ],
    "entity": {
     "name": "Battle of Tierra Blanca"
@@ -740,7 +748,7 @@
    "id": "juarez1911",
    "title": "Ciudad Juárez falls",
    "time": "Apr – May 1911",
-   "narrative": "Fearing American intervention, Madero ordered his officers to lift the siege of the border city of Ciudad Juárez. Villa and Pascual Orozco attacked instead and took the city after two days of fighting. Díaz resigned on 25 May 1911 and went into exile. Madero then signed the Treaty of Ciudad Juárez, which kept the old power structure and the Federal Army in place, and Villa was left to wonder what the revolution had won him.",
+   "narrative": "Fearing American intervention, Madero ordered his officers to lift the siege of the border city of Ciudad Juárez. Villa and Pascual Orozco attacked instead and took the city after two days of fighting. Díaz resigned on 25 May 1911 and went into exile. Madero signed the Treaty of Ciudad Juárez with the Díaz regime, which kept the old power structure, including the Federal Army, in place. Villa later said that at a banquet in Ciudad Juárez after the victory he told Madero, \"You, sir, have destroyed the revolution.\"",
    "positions": {
     "villa": {
      "at": [
@@ -877,7 +885,7 @@
    "id": "orozco",
    "title": "Against Orozco, then prison",
    "time": "1912",
-   "narrative": "Madero was elected in November 1911 and refused land to his veterans. When Orozco rebelled in March 1912, Villa answered González's call and rode for Madero again. With 400 cavalry he took Parral from the Orozquistas and joined General Victoriano Huerta's Federal Army at Torreón. Huerta accused him of stealing a horse and ordered him shot. Madero's brothers saved him, and he was sent to prison in Mexico City. He escaped on Christmas Day 1912 and crossed the border near Nogales on 2 January 1913.",
+   "narrative": "Madero refused to hand seized hacienda land to the revolutionary soldiers, and once elected president in November 1911 he relied on the old power structure. When Orozco rebelled in March 1912, Villa answered González's call and rode for Madero again. With 400 cavalry he took Parral from the Orozquistas and joined General Victoriano Huerta's Federal Army at Torreón. Huerta accused him of stealing a horse and ordered him shot. Madero's brothers saved him, and he was sent to prison in Mexico City. He escaped on Christmas Day 1912 and crossed into the United States near Nogales, Arizona, on 2 January 1913.",
    "positions": {
     "villa": {
      "at": [
@@ -1114,13 +1122,13 @@
   {
    "id": "exile",
    "title": "Exile in El Paso",
-   "time": "Jan – Mar 1913",
-   "narrative": "In the United States, Villa watched the Ten Tragic Days from El Paso. Madero was murdered in February 1913 and Huerta made himself president. In March he had Abraham González killed, the governor of Chihuahua and Villa's mentor. Villa had no army and no money. He later recovered González's remains and buried his friend in Chihuahua, and the murders turned the north against Huerta.",
+   "time": "Jan – Apr 1913",
+   "narrative": "From El Paso, Villa tried through Abraham González to warn Madero of the coming coup, without success. Madero was murdered in February 1913 and Huerta became president. In March Huerta had González, the governor of Chihuahua and Villa's mentor, murdered; Villa later recovered his remains and gave his friend a proper funeral in Chihuahua. In response, Sonora and Coahuila raised militias in revolt and rebel bands appeared across the country. In April Villa crossed back into Mexico with just seven men, some mules and limited supplies.",
    "positions": {
     "villa": {
      "at": [
-      -106.42,
-      31.6685
+      -106.4886,
+      31.7592
      ]
     }
    },
@@ -1138,12 +1146,12 @@
        19.354
       ],
       [
-       -106.077,
-       28.637
+       -110.939,
+       31.354
       ],
       [
-       -106.42,
-       31.6685
+       -106.4886,
+       31.7592
       ]
      ],
      "label": "Prison and escape",
@@ -1155,15 +1163,15 @@
     "month": 1,
     "end": {
      "year": 1913,
-     "month": 3
+     "month": 4
     }
    },
    "camera": {
     "center": [
-     -106.4,
+     -107.6,
      30.6
     ],
-    "zoom": 5.4
+    "zoom": 5.0
    },
    "entities": [
     {
@@ -1188,7 +1196,7 @@
    "id": "guadalupe",
    "title": "The Division of the North",
    "time": "Mar – Oct 1913",
-   "narrative": "Venustiano Carranza, governor of Coahuila, refused to recognise Huerta and proclaimed the Plan of Guadalupe, creating the Constitutionalist Army. Villa joined him, though he thought little of Carranza, and recruited a large force that became the Division of the North. He paid for it with forced loans on hacendados and train robberies, and in late September 1913 captured Torreón. His assault on Chihuahua city failed after three days of frontal attacks.",
+   "narrative": "Venustiano Carranza, governor of Coahuila, refused to recognise Huerta and proclaimed the Plan of Guadalupe, creating the Constitutionalist Army. Villa joined him, though he thought little of Carranza, and recruited a large force that became the Division of the North. He paid for it with forced loans on hacendados and train robberies, and in late September 1913 captured Torreón.",
    "positions": {
     "villa": {
      "at": [
@@ -1203,8 +1211,8 @@
      "type": "march",
      "path": [
       [
-       -106.42,
-       31.6685
+       -106.4886,
+       31.7592
       ],
       [
        -106.077,
@@ -1427,7 +1435,7 @@
    "id": "trojan",
    "title": "The coal train and Tierra Blanca",
    "time": "Nov 1913",
-   "narrative": "Pulling back from Chihuahua, Villa's men seized a coal train, telegraphed Juárez that the line was blown up and were ordered to bring the train home. Two thousand of them hid in the cars and entered Ciudad Juárez around 2 a.m. on 15 November, and the Federal garrison surrendered by morning. Villa then won what he called his finest victory at Tierra Blanca on 23 and 24 November, and Chihuahua city fell. The American writer Ambrose Bierce rode with the army and vanished after December 1913.",
+   "narrative": "Three days of frontal assaults on Chihuahua city failed, and on 12 November Villa ordered a retreat. Pulling back, his men seized a coal train at El Sauz, telegraphed Juárez that the line was blown up and were ordered to bring the train back. Two thousand of them hid in the cars and entered Ciudad Juárez around 2 a.m. on 15 November, and most of the Federal garrison surrendered by about 5 a.m. Villa then won what he considered his most spectacular victory at Tierra Blanca, a railway station about 30 km south of Juárez, on 23 and 24 November, and Chihuahua city fell. The American writer Ambrose Bierce rode with the army, saw the battle at Tierra Blanca and vanished on or after December 1913.",
    "positions": {
     "villa": {
      "at": [
@@ -1446,12 +1454,16 @@
        25.543
       ],
       [
+       -106.077,
+       28.637
+      ],
+      [
        -106.42,
        31.6685
       ],
       [
        -106.45,
-       30.35
+       31.4
       ],
       [
        -106.077,
@@ -1657,84 +1669,104 @@
        25.543
       ],
       [
-       -103.5933,
-       25.8453
+       -103.5714,
+       25.8701
       ],
       [
-       -103.7766,
-       26.1474
+       -103.7327,
+       26.197
       ],
       [
-       -103.9608,
-       26.4492
+       -103.8949,
+       26.5237
       ],
       [
-       -104.1459,
-       26.7509
+       -104.0581,
+       26.8502
       ],
       [
-       -104.3321,
-       27.0522
+       -104.2222,
+       27.1765
       ],
       [
-       -104.5193,
-       27.3533
+       -104.3872,
+       27.5027
       ],
       [
-       -104.7074,
-       27.6542
+       -104.5533,
+       27.8286
       ],
       [
-       -104.8967,
-       27.9548
+       -104.7203,
+       28.1544
       ],
       [
-       -105.0869,
-       28.2552
+       -104.8883,
+       28.4799
       ],
       [
-       -105.2783,
-       28.5553
+       -105.0574,
+       28.8053
       ],
       [
-       -105.4707,
-       28.8551
+       -105.2276,
+       29.1304
       ],
       [
-       -105.6643,
-       29.1547
+       -105.3988,
+       29.4553
       ],
       [
-       -105.859,
-       29.4539
+       -105.5711,
+       29.78
       ],
       [
-       -106.0548,
-       29.7529
+       -105.7446,
+       30.1045
       ],
       [
-       -106.2518,
-       30.0516
+       -105.9192,
+       30.4287
+      ],
+      [
+       -106.0949,
+       30.7527
+      ],
+      [
+       -106.2719,
+       31.0765
       ],
       [
        -106.45,
-       30.35
+       31.4
       ],
       [
-       -106.3744,
-       30.0075
+       -106.4022,
+       31.0547
       ],
       [
-       -106.2993,
-       29.6649
+       -106.3548,
+       30.7093
       ],
       [
-       -106.2247,
-       29.3223
+       -106.3077,
+       30.364
       ],
       [
-       -106.1506,
-       28.9797
+       -106.2609,
+       30.0186
+      ],
+      [
+       -106.2145,
+       29.6732
+      ],
+      [
+       -106.1683,
+       29.3278
+      ],
+      [
+       -106.1225,
+       28.9824
       ],
       [
        -106.077,
@@ -1748,7 +1780,7 @@
    "id": "governor",
    "title": "Governor of Chihuahua",
    "time": "Dec 1913 – Mar 1914",
-   "narrative": "Local commanders elected Villa provisional governor of Chihuahua against Carranza's wishes. He printed currency, forced loans, took gold from the banks and seized hacienda lands, whose income paid for the war and for pensions to war widows. He promised land to veterans and built roads, bridges and water systems. After four weeks he stepped aside at Carranza's suggestion. The money bought arms, horses and mobile hospital trains, and a rebuilt railroad south, and Ojinaga fell to the army.",
+   "narrative": "Local commanders elected Villa provisional governor of Chihuahua against Carranza's wishes. He printed currency, forced loans, took gold from the banks and seized hacienda lands, whose income paid for the war and for pensions to people who had lost family members in the revolution. He promised land to veterans and built roads, bridges and water systems. After four weeks he stepped aside at Carranza's suggestion. The money bought arms, horses and mobile hospital trains, and a rebuilt railroad south, and Ojinaga fell to the army.",
    "positions": {
     "villa": {
      "at": [
@@ -1976,84 +2008,104 @@
        25.543
       ],
       [
-       -103.5933,
-       25.8453
+       -103.5714,
+       25.8701
       ],
       [
-       -103.7766,
-       26.1474
+       -103.7327,
+       26.197
       ],
       [
-       -103.9608,
-       26.4492
+       -103.8949,
+       26.5237
       ],
       [
-       -104.1459,
-       26.7509
+       -104.0581,
+       26.8502
       ],
       [
-       -104.3321,
-       27.0522
+       -104.2222,
+       27.1765
       ],
       [
-       -104.5193,
-       27.3533
+       -104.3872,
+       27.5027
       ],
       [
-       -104.7074,
-       27.6542
+       -104.5533,
+       27.8286
       ],
       [
-       -104.8967,
-       27.9548
+       -104.7203,
+       28.1544
       ],
       [
-       -105.0869,
-       28.2552
+       -104.8883,
+       28.4799
       ],
       [
-       -105.2783,
-       28.5553
+       -105.0574,
+       28.8053
       ],
       [
-       -105.4707,
-       28.8551
+       -105.2276,
+       29.1304
       ],
       [
-       -105.6643,
-       29.1547
+       -105.3988,
+       29.4553
       ],
       [
-       -105.859,
-       29.4539
+       -105.5711,
+       29.78
       ],
       [
-       -106.0548,
-       29.7529
+       -105.7446,
+       30.1045
       ],
       [
-       -106.2518,
-       30.0516
+       -105.9192,
+       30.4287
+      ],
+      [
+       -106.0949,
+       30.7527
+      ],
+      [
+       -106.2719,
+       31.0765
       ],
       [
        -106.45,
-       30.35
+       31.4
       ],
       [
-       -106.3744,
-       30.0075
+       -106.4022,
+       31.0547
       ],
       [
-       -106.2993,
-       29.6649
+       -106.3548,
+       30.7093
       ],
       [
-       -106.2247,
-       29.3223
+       -106.3077,
+       30.364
       ],
       [
-       -106.1506,
-       28.9797
+       -106.2609,
+       30.0186
+      ],
+      [
+       -106.2145,
+       29.6732
+      ],
+      [
+       -106.1683,
+       29.3278
+      ],
+      [
+       -106.1225,
+       28.9824
       ],
       [
        -106.077,
@@ -2087,7 +2139,7 @@
    "id": "south",
    "title": "South to Torreón and Saltillo",
    "time": "Spring 1914",
-   "narrative": "With the railroad rebuilt, the Division of the North drove south and beat the Federal Army at Gómez Palacio and Torreón. Carranza then ordered Villa to turn aside and take Saltillo, threatening to cut off his coal. The sources read this as a ploy to let Obregón reach Mexico City first. Each day of delay cost thousands of pesos, since Villa's men were paid a peso a day. Villa complied, took Saltillo and handed the land to Carranza, who refused any compromise.",
+   "narrative": "With the railroad rebuilt, the Division of the North drove south and beat the Federal Army at Gómez Palacio and Torreón. Carranza then ordered Villa to turn aside and take Saltillo, threatening to cut off his coal. This was widely seen as a ploy to let Obregón's forces, driving in from the west, take Mexico City first. Each day of delay cost thousands of pesos, since Villa's men were paid a peso a day. Villa complied, took Saltillo and handed the land to Carranza, who refused any compromise.",
    "positions": {
     "villa": {
      "at": [
@@ -2315,84 +2367,104 @@
        25.543
       ],
       [
-       -103.5933,
-       25.8453
+       -103.5714,
+       25.8701
       ],
       [
-       -103.7766,
-       26.1474
+       -103.7327,
+       26.197
       ],
       [
-       -103.9608,
-       26.4492
+       -103.8949,
+       26.5237
       ],
       [
-       -104.1459,
-       26.7509
+       -104.0581,
+       26.8502
       ],
       [
-       -104.3321,
-       27.0522
+       -104.2222,
+       27.1765
       ],
       [
-       -104.5193,
-       27.3533
+       -104.3872,
+       27.5027
       ],
       [
-       -104.7074,
-       27.6542
+       -104.5533,
+       27.8286
       ],
       [
-       -104.8967,
-       27.9548
+       -104.7203,
+       28.1544
       ],
       [
-       -105.0869,
-       28.2552
+       -104.8883,
+       28.4799
       ],
       [
-       -105.2783,
-       28.5553
+       -105.0574,
+       28.8053
       ],
       [
-       -105.4707,
-       28.8551
+       -105.2276,
+       29.1304
       ],
       [
-       -105.6643,
-       29.1547
+       -105.3988,
+       29.4553
       ],
       [
-       -105.859,
-       29.4539
+       -105.5711,
+       29.78
       ],
       [
-       -106.0548,
-       29.7529
+       -105.7446,
+       30.1045
       ],
       [
-       -106.2518,
-       30.0516
+       -105.9192,
+       30.4287
+      ],
+      [
+       -106.0949,
+       30.7527
+      ],
+      [
+       -106.2719,
+       31.0765
       ],
       [
        -106.45,
-       30.35
+       31.4
       ],
       [
-       -106.3744,
-       30.0075
+       -106.4022,
+       31.0547
       ],
       [
-       -106.2993,
-       29.6649
+       -106.3548,
+       30.7093
       ],
       [
-       -106.2247,
-       29.3223
+       -106.3077,
+       30.364
       ],
       [
-       -106.1506,
-       28.9797
+       -106.2609,
+       30.0186
+      ],
+      [
+       -106.2145,
+       29.6732
+      ],
+      [
+       -106.1683,
+       29.3278
+      ],
+      [
+       -106.1225,
+       28.9824
       ],
       [
        -106.077,
@@ -2522,7 +2594,7 @@
    "id": "zacatecas",
    "title": "Zacatecas",
    "time": "23 June 1914",
-   "narrative": "Carranza next ordered 5,000 of Villa's men to Zacatecas, a railway hub and silver centre that Federal artillery had already held against another Constitutionalist attack. Villa resigned, his generals rallied behind him, Felipe Ángeles and his staff talked him out of it, and the Division of the North stormed the hills on its own. It beat a force of 12,000 Federals and, by the sources' figures, killed about 7,000 of them: the bloodiest battle of the revolution. Huerta left the country on 14 July.",
+   "narrative": "Carranza next ordered 5,000 of Villa's men to Zacatecas, a railway hub and silver centre where Federal artillery had already beaten off another Constitutionalist attack. Villa resigned, most of the revolutionary generals rallied behind him, Felipe Ángeles and his staff talked him into withdrawing the resignation, and the Division of the North attacked in defiance of Carranza. Fighting up steep slopes, it defeated a Federal force estimated at 7,000 to 15,000, most likely 12,000, and killed thousands of the defenders in the single bloodiest battle of the Revolution. Huerta resigned and left the country in mid-July.",
    "positions": {
     "villa": {
      "at": [
@@ -2756,84 +2828,104 @@
        25.543
       ],
       [
-       -103.5933,
-       25.8453
+       -103.5714,
+       25.8701
       ],
       [
-       -103.7766,
-       26.1474
+       -103.7327,
+       26.197
       ],
       [
-       -103.9608,
-       26.4492
+       -103.8949,
+       26.5237
       ],
       [
-       -104.1459,
-       26.7509
+       -104.0581,
+       26.8502
       ],
       [
-       -104.3321,
-       27.0522
+       -104.2222,
+       27.1765
       ],
       [
-       -104.5193,
-       27.3533
+       -104.3872,
+       27.5027
       ],
       [
-       -104.7074,
-       27.6542
+       -104.5533,
+       27.8286
       ],
       [
-       -104.8967,
-       27.9548
+       -104.7203,
+       28.1544
       ],
       [
-       -105.0869,
-       28.2552
+       -104.8883,
+       28.4799
       ],
       [
-       -105.2783,
-       28.5553
+       -105.0574,
+       28.8053
       ],
       [
-       -105.4707,
-       28.8551
+       -105.2276,
+       29.1304
       ],
       [
-       -105.6643,
-       29.1547
+       -105.3988,
+       29.4553
       ],
       [
-       -105.859,
-       29.4539
+       -105.5711,
+       29.78
       ],
       [
-       -106.0548,
-       29.7529
+       -105.7446,
+       30.1045
       ],
       [
-       -106.2518,
-       30.0516
+       -105.9192,
+       30.4287
+      ],
+      [
+       -106.0949,
+       30.7527
+      ],
+      [
+       -106.2719,
+       31.0765
       ],
       [
        -106.45,
-       30.35
+       31.4
       ],
       [
-       -106.3744,
-       30.0075
+       -106.4022,
+       31.0547
       ],
       [
-       -106.2993,
-       29.6649
+       -106.3548,
+       30.7093
       ],
       [
-       -106.2247,
-       29.3223
+       -106.3077,
+       30.364
       ],
       [
-       -106.1506,
-       28.9797
+       -106.2609,
+       30.0186
+      ],
+      [
+       -106.2145,
+       29.6732
+      ],
+      [
+       -106.1683,
+       29.3278
+      ],
+      [
+       -106.1225,
+       28.9824
       ],
       [
        -106.077,
@@ -3035,7 +3127,7 @@
    "id": "convention",
    "title": "The Convention and Mexico City",
    "time": "Aug 1914 – Jan 1915",
-   "narrative": "The American embargo and a lack of coal stopped Villa short of the capital, and Carranza entered Mexico City first in August 1914. Obregón failed to reconcile the two men. The Convention of Aguascalientes made Eulalio Gutiérrez interim president and rejected Carranza as First Chief, and Villa and Zapata joined forces as the Army of the Convention. Carranza and Obregón withdrew to Veracruz, and the allies held Mexico City. Villa left it in 1915 after incidents involving his troops.",
+   "narrative": "The American embargo and a lack of coal stopped Villa short of the capital, and Carranza entered Mexico City first in August 1914. Obregón failed to reconcile the two men. The Convention of Aguascalientes made Eulalio Gutiérrez interim president and rejected Carranza as First Chief, and Villa and Zapata joined forces as the Army of the Convention. Carranza and Obregón withdrew to Veracruz, and the allies held Mexico City, but Carranza kept the states of Veracruz and Tamaulipas, with Mexico's two largest ports, and collected more revenue than Villa. Villa left the capital in 1915 after incidents involving his troops.",
    "positions": {
     "villa": {
      "at": [
@@ -3279,84 +3371,104 @@
        25.543
       ],
       [
-       -103.5933,
-       25.8453
+       -103.5714,
+       25.8701
       ],
       [
-       -103.7766,
-       26.1474
+       -103.7327,
+       26.197
       ],
       [
-       -103.9608,
-       26.4492
+       -103.8949,
+       26.5237
       ],
       [
-       -104.1459,
-       26.7509
+       -104.0581,
+       26.8502
       ],
       [
-       -104.3321,
-       27.0522
+       -104.2222,
+       27.1765
       ],
       [
-       -104.5193,
-       27.3533
+       -104.3872,
+       27.5027
       ],
       [
-       -104.7074,
-       27.6542
+       -104.5533,
+       27.8286
       ],
       [
-       -104.8967,
-       27.9548
+       -104.7203,
+       28.1544
       ],
       [
-       -105.0869,
-       28.2552
+       -104.8883,
+       28.4799
       ],
       [
-       -105.2783,
-       28.5553
+       -105.0574,
+       28.8053
       ],
       [
-       -105.4707,
-       28.8551
+       -105.2276,
+       29.1304
       ],
       [
-       -105.6643,
-       29.1547
+       -105.3988,
+       29.4553
       ],
       [
-       -105.859,
-       29.4539
+       -105.5711,
+       29.78
       ],
       [
-       -106.0548,
-       29.7529
+       -105.7446,
+       30.1045
       ],
       [
-       -106.2518,
-       30.0516
+       -105.9192,
+       30.4287
+      ],
+      [
+       -106.0949,
+       30.7527
+      ],
+      [
+       -106.2719,
+       31.0765
       ],
       [
        -106.45,
-       30.35
+       31.4
       ],
       [
-       -106.3744,
-       30.0075
+       -106.4022,
+       31.0547
       ],
       [
-       -106.2993,
-       29.6649
+       -106.3548,
+       30.7093
       ],
       [
-       -106.2247,
-       29.3223
+       -106.3077,
+       30.364
       ],
       [
-       -106.1506,
-       28.9797
+       -106.2609,
+       30.0186
+      ],
+      [
+       -106.2145,
+       29.6732
+      ],
+      [
+       -106.1683,
+       29.3278
+      ],
+      [
+       -106.1225,
+       28.9824
       ],
       [
        -106.077,
@@ -3617,8 +3729,8 @@
   {
    "id": "celaya",
    "title": "Celaya and Trinidad",
-   "time": "Apr – Jun 1915",
-   "narrative": "Carranza sent Obregón north to meet Villa in the Bajío. At Celaya, fought from 6 to 15 April 1915, Villa's army was beaten badly, with about 4,000 killed and 6,000 captured. At Trinidad, from 29 April to 5 June, he lost again. The Division of the North was broken in the field, and Carranza held the two ports of Veracruz and Tamaulipas and their revenue. Villa fell back toward Chihuahua.",
+   "time": "Apr – Jul 1915",
+   "narrative": "Carranza sent Obregón north to meet Villa in the Bajío, where Obregón chose the ground and dug in with trenches, barbed wire and machine guns. At Celaya, fought from 6 to 15 April 1915, Villa kept to massed cavalry charges and his army was beaten badly. At Trinidad, near León, from 29 April to 5 June, he lost again, and a further meeting at Aguascalientes in July sealed the Constitutionalists' victory. Villa ceased to be a force to contend with on a national scale.",
    "positions": {
     "obregon": {
      "at": [
@@ -3659,7 +3771,7 @@
     "month": 4,
     "end": {
      "year": 1915,
-     "month": 6
+     "month": 7
     }
    },
    "camera": {
@@ -3849,84 +3961,104 @@
        25.543
       ],
       [
-       -103.5933,
-       25.8453
+       -103.5714,
+       25.8701
       ],
       [
-       -103.7766,
-       26.1474
+       -103.7327,
+       26.197
       ],
       [
-       -103.9608,
-       26.4492
+       -103.8949,
+       26.5237
       ],
       [
-       -104.1459,
-       26.7509
+       -104.0581,
+       26.8502
       ],
       [
-       -104.3321,
-       27.0522
+       -104.2222,
+       27.1765
       ],
       [
-       -104.5193,
-       27.3533
+       -104.3872,
+       27.5027
       ],
       [
-       -104.7074,
-       27.6542
+       -104.5533,
+       27.8286
       ],
       [
-       -104.8967,
-       27.9548
+       -104.7203,
+       28.1544
       ],
       [
-       -105.0869,
-       28.2552
+       -104.8883,
+       28.4799
       ],
       [
-       -105.2783,
-       28.5553
+       -105.0574,
+       28.8053
       ],
       [
-       -105.4707,
-       28.8551
+       -105.2276,
+       29.1304
       ],
       [
-       -105.6643,
-       29.1547
+       -105.3988,
+       29.4553
       ],
       [
-       -105.859,
-       29.4539
+       -105.5711,
+       29.78
       ],
       [
-       -106.0548,
-       29.7529
+       -105.7446,
+       30.1045
       ],
       [
-       -106.2518,
-       30.0516
+       -105.9192,
+       30.4287
+      ],
+      [
+       -106.0949,
+       30.7527
+      ],
+      [
+       -106.2719,
+       31.0765
       ],
       [
        -106.45,
-       30.35
+       31.4
       ],
       [
-       -106.3744,
-       30.0075
+       -106.4022,
+       31.0547
       ],
       [
-       -106.2993,
-       29.6649
+       -106.3548,
+       30.7093
       ],
       [
-       -106.2247,
-       29.3223
+       -106.3077,
+       30.364
       ],
       [
-       -106.1506,
-       28.9797
+       -106.2609,
+       30.0186
+      ],
+      [
+       -106.2145,
+       29.6732
+      ],
+      [
+       -106.1683,
+       29.3278
+      ],
+      [
+       -106.1225,
+       28.9824
       ],
       [
        -106.077,
@@ -4212,7 +4344,7 @@
    "id": "sonora",
    "title": "The gamble in Sonora",
    "time": "Oct – Nov 1915",
-   "narrative": "After Celaya and Trinidad, Villa led his remaining army north and crossed into Sonora, Obregón's stronghold, hoping to crush Carranza's regime there. His officer Rodolfo Fierro was killed during the crossing. At Agua Prieta on 1 November 1915 Plutarco Elías Calles repulsed the attack. Villa believed the Americans had helped the defenders across the border from Douglas. About 1,500 of his survivors took Carranza's amnesty, and only some 200 men stayed. The United States recognised Carranza.",
+   "narrative": "In October 1915 Villa crossed the Sierra Madre into Sonora, the main stronghold of Obregón and Carranza's armies, hoping to crush Carranza's regime there; his officer Rodolfo Fierro was killed during the crossing. That month the United States recognised Carranza, and President Wilson let about 3,500 Carrancista troops cross American territory to reinforce Agua Prieta. In Villa's night attack on the town on 1 November, searchlights lit his cavalry for the machine guns of Plutarco Elías Calles, and the attack was repulsed. Most accounts put the searchlights on the Mexican side of the border, but Villa believed they were on the American side and blamed Wilson for his defeat. About 1,500 of his survivors took Carranza's amnesty, and only some 200 men stayed with him.",
    "positions": {
     "obregon": {
      "state": "hidden"
@@ -4475,84 +4607,104 @@
        25.543
       ],
       [
-       -103.5933,
-       25.8453
+       -103.5714,
+       25.8701
       ],
       [
-       -103.7766,
-       26.1474
+       -103.7327,
+       26.197
       ],
       [
-       -103.9608,
-       26.4492
+       -103.8949,
+       26.5237
       ],
       [
-       -104.1459,
-       26.7509
+       -104.0581,
+       26.8502
       ],
       [
-       -104.3321,
-       27.0522
+       -104.2222,
+       27.1765
       ],
       [
-       -104.5193,
-       27.3533
+       -104.3872,
+       27.5027
       ],
       [
-       -104.7074,
-       27.6542
+       -104.5533,
+       27.8286
       ],
       [
-       -104.8967,
-       27.9548
+       -104.7203,
+       28.1544
       ],
       [
-       -105.0869,
-       28.2552
+       -104.8883,
+       28.4799
       ],
       [
-       -105.2783,
-       28.5553
+       -105.0574,
+       28.8053
       ],
       [
-       -105.4707,
-       28.8551
+       -105.2276,
+       29.1304
       ],
       [
-       -105.6643,
-       29.1547
+       -105.3988,
+       29.4553
       ],
       [
-       -105.859,
-       29.4539
+       -105.5711,
+       29.78
       ],
       [
-       -106.0548,
-       29.7529
+       -105.7446,
+       30.1045
       ],
       [
-       -106.2518,
-       30.0516
+       -105.9192,
+       30.4287
+      ],
+      [
+       -106.0949,
+       30.7527
+      ],
+      [
+       -106.2719,
+       31.0765
       ],
       [
        -106.45,
-       30.35
+       31.4
       ],
       [
-       -106.3744,
-       30.0075
+       -106.4022,
+       31.0547
       ],
       [
-       -106.2993,
-       29.6649
+       -106.3548,
+       30.7093
       ],
       [
-       -106.2247,
-       29.3223
+       -106.3077,
+       30.364
       ],
       [
-       -106.1506,
-       28.9797
+       -106.2609,
+       30.0186
+      ],
+      [
+       -106.2145,
+       29.6732
+      ],
+      [
+       -106.1683,
+       29.3278
+      ],
+      [
+       -106.1225,
+       28.9824
       ],
       [
        -106.077,
@@ -5002,15 +5154,15 @@
    "id": "columbus",
    "title": "The Columbus raid",
    "time": "9 March 1916",
-   "narrative": "Hunted and short of equipment, Villa sent nearly 100 men across the border to attack Columbus, New Mexico, on 9 March 1916. The sources give several motives: the need for supplies, American recognition of Carranza, bad cartridges bought in the United States and a belief in American meddling. The raiders attacked a detachment of the 13th Cavalry, burned the town and took about 100 horses and mules. Eighteen Americans and about 80 Villistas died.",
+   "narrative": "Lacking supplies, money and munitions, Villa camped his men outside Palomas, three miles south of Columbus, New Mexico, and crossed the border around midnight. The raiders attacked at 4:15 a.m. on 9 March 1916, while Villa watched most of the fight from Cootes Hill above the town. His motives were never established with certainty; those given include his need for supplies, American recognition of Carranza, defective cartridges bought in the United States, reprisal for Agua Prieta and, some historians believe, his concern over American interference in Mexico. The raiders looted and burned houses and shops and seized horses, mules and arms, but a detachment of the 13th Cavalry drove them back into Mexico with heavy losses.",
    "positions": {
     "carr": {
      "state": "hidden"
     },
     "villa": {
      "at": [
-      -107.956,
-      30.377
+      -107.641,
+      31.831
      ]
     },
     "raiders": {
@@ -5036,6 +5188,14 @@
       [
        -107.956,
        30.377
+      ],
+      [
+       -107.7,
+       31.1
+      ],
+      [
+       -107.641,
+       31.831
       ]
      ]
     },
@@ -5087,8 +5247,7 @@
    "features": {
     "columbus": {
      "active": true,
-     "state": "captured",
-     "by": "villa"
+     "state": "contested"
     },
     "route": {
      "line": [
@@ -5253,84 +5412,104 @@
        25.543
       ],
       [
-       -103.5933,
-       25.8453
+       -103.5714,
+       25.8701
       ],
       [
-       -103.7766,
-       26.1474
+       -103.7327,
+       26.197
       ],
       [
-       -103.9608,
-       26.4492
+       -103.8949,
+       26.5237
       ],
       [
-       -104.1459,
-       26.7509
+       -104.0581,
+       26.8502
       ],
       [
-       -104.3321,
-       27.0522
+       -104.2222,
+       27.1765
       ],
       [
-       -104.5193,
-       27.3533
+       -104.3872,
+       27.5027
       ],
       [
-       -104.7074,
-       27.6542
+       -104.5533,
+       27.8286
       ],
       [
-       -104.8967,
-       27.9548
+       -104.7203,
+       28.1544
       ],
       [
-       -105.0869,
-       28.2552
+       -104.8883,
+       28.4799
       ],
       [
-       -105.2783,
-       28.5553
+       -105.0574,
+       28.8053
       ],
       [
-       -105.4707,
-       28.8551
+       -105.2276,
+       29.1304
       ],
       [
-       -105.6643,
-       29.1547
+       -105.3988,
+       29.4553
       ],
       [
-       -105.859,
-       29.4539
+       -105.5711,
+       29.78
       ],
       [
-       -106.0548,
-       29.7529
+       -105.7446,
+       30.1045
       ],
       [
-       -106.2518,
-       30.0516
+       -105.9192,
+       30.4287
+      ],
+      [
+       -106.0949,
+       30.7527
+      ],
+      [
+       -106.2719,
+       31.0765
       ],
       [
        -106.45,
-       30.35
+       31.4
       ],
       [
-       -106.3744,
-       30.0075
+       -106.4022,
+       31.0547
       ],
       [
-       -106.2993,
-       29.6649
+       -106.3548,
+       30.7093
       ],
       [
-       -106.2247,
-       29.3223
+       -106.3077,
+       30.364
       ],
       [
-       -106.1506,
-       28.9797
+       -106.2609,
+       30.0186
+      ],
+      [
+       -106.2145,
+       29.6732
+      ],
+      [
+       -106.1683,
+       29.3278
+      ],
+      [
+       -106.1225,
+       28.9824
       ],
       [
        -106.077,
@@ -5827,8 +6006,8 @@
   {
    "id": "punitive",
    "title": "The Punitive Expedition",
-   "time": "Mar 1916 – Feb 1917",
-   "narrative": "President Wilson sent soldiers under General Pershing into Mexico, with 5,000 men under General Funston supervising, and the force used trucks and aircraft for the first time in U.S. Army history. In late March 1916 men of the 7th Cavalry charged Villistas at Guerrero, the first clash with Villa's rebels and a rout for the Mexicans. Carranza's government and most Mexicans opposed the invasion. Villa eluded the column until the troops withdrew in February 1917, though about 190 of his men were killed.",
+   "time": "Mar 1916 – early 1917",
+   "narrative": "President Wilson sent 5,000 U.S. Army soldiers under General Frederick Funston, who oversaw General John Pershing's pursuit of Villa through Mexico, and the force used trucks and aircraft for the first time in U.S. Army history. On 29 March 1916 men of the 7th Cavalry charged Villistas at Guerrero, the expedition's first clash with Villa's rebels, and routed them, though most of the defenders, Villa among them, got away. Carranza's government and the Mexican population opposed the incursion. Villa eluded the troops until they withdrew early in 1917, though 190 of his men were killed during the expedition.",
    "positions": {
     "raiders": {
      "state": "hidden"
@@ -5870,8 +6049,8 @@
      "type": "march",
      "path": [
       [
-       -107.956,
-       30.377
+       -107.641,
+       31.831
       ],
       [
        -107.956,
@@ -5905,7 +6084,7 @@
     {
      "name": "Battle of Guerrero",
      "wikidata": "Q4871160",
-     "role": "first clash with Villa's rebels"
+     "role": "the expedition's first clash with Villa's rebels"
     },
     {
      "name": "Woodrow Wilson",
@@ -6096,84 +6275,104 @@
        25.543
       ],
       [
-       -103.5933,
-       25.8453
+       -103.5714,
+       25.8701
       ],
       [
-       -103.7766,
-       26.1474
+       -103.7327,
+       26.197
       ],
       [
-       -103.9608,
-       26.4492
+       -103.8949,
+       26.5237
       ],
       [
-       -104.1459,
-       26.7509
+       -104.0581,
+       26.8502
       ],
       [
-       -104.3321,
-       27.0522
+       -104.2222,
+       27.1765
       ],
       [
-       -104.5193,
-       27.3533
+       -104.3872,
+       27.5027
       ],
       [
-       -104.7074,
-       27.6542
+       -104.5533,
+       27.8286
       ],
       [
-       -104.8967,
-       27.9548
+       -104.7203,
+       28.1544
       ],
       [
-       -105.0869,
-       28.2552
+       -104.8883,
+       28.4799
       ],
       [
-       -105.2783,
-       28.5553
+       -105.0574,
+       28.8053
       ],
       [
-       -105.4707,
-       28.8551
+       -105.2276,
+       29.1304
       ],
       [
-       -105.6643,
-       29.1547
+       -105.3988,
+       29.4553
       ],
       [
-       -105.859,
-       29.4539
+       -105.5711,
+       29.78
       ],
       [
-       -106.0548,
-       29.7529
+       -105.7446,
+       30.1045
       ],
       [
-       -106.2518,
-       30.0516
+       -105.9192,
+       30.4287
+      ],
+      [
+       -106.0949,
+       30.7527
+      ],
+      [
+       -106.2719,
+       31.0765
       ],
       [
        -106.45,
-       30.35
+       31.4
       ],
       [
-       -106.3744,
-       30.0075
+       -106.4022,
+       31.0547
       ],
       [
-       -106.2993,
-       29.6649
+       -106.3548,
+       30.7093
       ],
       [
-       -106.2247,
-       29.3223
+       -106.3077,
+       30.364
       ],
       [
-       -106.1506,
-       28.9797
+       -106.2609,
+       30.0186
+      ],
+      [
+       -106.2145,
+       29.6732
+      ],
+      [
+       -106.1683,
+       29.3278
+      ],
+      [
+       -106.1225,
+       28.9824
       ],
       [
        -106.077,
@@ -6714,16 +6913,16 @@
   {
    "id": "juarez1919",
    "title": "Guerrilla years and the last raid",
-   "time": "1917 – Jun 1919",
-   "narrative": "With no army left, Villa became a guerrilla leader in Chihuahua while Carranza turned to Zapata in the south. Felipe Ángeles left Villa's small force and was captured and executed on 26 November 1919. Villa's last major battle was the attack on Ciudad Juárez on 15 June 1919. American troops from El Paso joined in against the Villistas, and he retreated. A siege of Ascensión failed, and his second-in-command Martín López died in the fighting.",
+   "time": "1917 – Nov 1919",
+   "narrative": "With no army left, Villa became a guerrilla leader in Chihuahua while Carranza turned to Zapata in the south. By 1918 Villa had gathered several hundred men again; his bands took Parral and several smaller towns but left Chihuahua city, with its large garrison, alone. His last major battle was the attack on Ciudad Juárez on 15 June 1919. Villista sniping into El Paso drew American troops across the border, and they routed the Villistas. A siege of Ascención in Durango followed and failed, and Villa's second-in-command Martín López was killed in the fighting. After the Juárez raid Felipe Ángeles left Villa's small force; Carranza's forces captured him and executed him on 26 November 1919.",
    "positions": {
     "punitive": {
      "state": "hidden"
     },
     "villa": {
      "at": [
-      -107.997,
-      31.091
+      -106.42,
+      31.6685
      ]
     }
    },
@@ -6737,12 +6936,12 @@
        28.548
       ],
       [
-       -106.077,
-       28.637
+       -105.667,
+       26.928
       ],
       [
-       -107.997,
-       31.091
+       -106.42,
+       31.6685
       ]
      ],
      "conjectural": true
@@ -6779,9 +6978,6 @@
    "features": {
     "expzone": {
      "active": false
-    },
-    "ascension": {
-     "active": true
     },
     "route": {
      "line": [
@@ -6946,84 +7142,104 @@
        25.543
       ],
       [
-       -103.5933,
-       25.8453
+       -103.5714,
+       25.8701
       ],
       [
-       -103.7766,
-       26.1474
+       -103.7327,
+       26.197
       ],
       [
-       -103.9608,
-       26.4492
+       -103.8949,
+       26.5237
       ],
       [
-       -104.1459,
-       26.7509
+       -104.0581,
+       26.8502
       ],
       [
-       -104.3321,
-       27.0522
+       -104.2222,
+       27.1765
       ],
       [
-       -104.5193,
-       27.3533
+       -104.3872,
+       27.5027
       ],
       [
-       -104.7074,
-       27.6542
+       -104.5533,
+       27.8286
       ],
       [
-       -104.8967,
-       27.9548
+       -104.7203,
+       28.1544
       ],
       [
-       -105.0869,
-       28.2552
+       -104.8883,
+       28.4799
       ],
       [
-       -105.2783,
-       28.5553
+       -105.0574,
+       28.8053
       ],
       [
-       -105.4707,
-       28.8551
+       -105.2276,
+       29.1304
       ],
       [
-       -105.6643,
-       29.1547
+       -105.3988,
+       29.4553
       ],
       [
-       -105.859,
-       29.4539
+       -105.5711,
+       29.78
       ],
       [
-       -106.0548,
-       29.7529
+       -105.7446,
+       30.1045
       ],
       [
-       -106.2518,
-       30.0516
+       -105.9192,
+       30.4287
+      ],
+      [
+       -106.0949,
+       30.7527
+      ],
+      [
+       -106.2719,
+       31.0765
       ],
       [
        -106.45,
-       30.35
+       31.4
       ],
       [
-       -106.3744,
-       30.0075
+       -106.4022,
+       31.0547
       ],
       [
-       -106.2993,
-       29.6649
+       -106.3548,
+       30.7093
       ],
       [
-       -106.2247,
-       29.3223
+       -106.3077,
+       30.364
       ],
       [
-       -106.1506,
-       28.9797
+       -106.2609,
+       30.0186
+      ],
+      [
+       -106.2145,
+       29.6732
+      ],
+      [
+       -106.1683,
+       29.3278
+      ],
+      [
+       -106.1225,
+       28.9824
       ],
       [
        -106.077,
@@ -7558,56 +7774,88 @@
        28.548
       ],
       [
-       -107.134,
-       28.5716
+       -107.2228,
+       28.318
       ],
       [
-       -106.7818,
-       28.5943
+       -106.9607,
+       28.0876
       ],
       [
-       -106.4295,
-       28.6161
+       -106.6998,
+       27.8566
       ],
       [
-       -106.077,
-       28.637
+       -106.44,
+       27.6252
       ],
       [
-       -106.2858,
-       28.911
+       -106.1812,
+       27.3933
       ],
       [
-       -106.4956,
-       29.1847
+       -105.9236,
+       27.1609
       ],
       [
-       -106.7066,
-       29.4581
+       -105.667,
+       26.928
       ],
       [
-       -106.9187,
-       29.7311
+       -105.7186,
+       27.2667
       ],
       [
-       -107.132,
-       30.0038
+       -105.7704,
+       27.6055
       ],
       [
-       -107.3464,
-       30.2761
+       -105.8226,
+       27.9442
       ],
       [
-       -107.5621,
-       30.5481
+       -105.8751,
+       28.2829
       ],
       [
-       -107.7789,
-       30.8197
+       -105.928,
+       28.6215
       ],
       [
-       -107.997,
-       31.091
+       -105.9812,
+       28.9602
+      ],
+      [
+       -106.0348,
+       29.2988
+      ],
+      [
+       -106.0887,
+       29.6374
+      ],
+      [
+       -106.1429,
+       29.976
+      ],
+      [
+       -106.1976,
+       30.3145
+      ],
+      [
+       -106.2526,
+       30.653
+      ],
+      [
+       -106.308,
+       30.9916
+      ],
+      [
+       -106.3638,
+       31.33
+      ],
+      [
+       -106.42,
+       31.6685
       ]
      ]
     }
@@ -7617,7 +7865,7 @@
    "id": "canutillo",
    "title": "Peace and Canutillo",
    "time": "May – Jul 1920",
-   "narrative": "On 21 May 1920 Carranza was murdered by supporters of Álvaro Obregón. Villa telegraphed interim president Adolfo de la Huerta on 22 July, recognised his government and asked for amnesty, and six days later the two met. Villa laid down his arms in return for a 25,000-acre hacienda at Canutillo near Parral. About 200 loyal veterans settled with him on a pension, and 50 of them stayed as his bodyguard.",
+   "narrative": "On 21 May 1920 Carranza was assassinated by supporters of Álvaro Obregón. Villa telegraphed interim president Adolfo de la Huerta on 22 July, recognised his government and asked for amnesty, and six days later the two met and negotiated a peace. Villa retired from fighting in return for a 25,000-acre hacienda at Canutillo, just outside Parral. The last 200 loyal veterans settled there with him on a government pension, and the 50 men left in his small cavalry were allowed to serve as his bodyguard.",
    "positions": {
     "villa": {
      "at": [
@@ -7631,10 +7879,6 @@
      "unit": "villa",
      "type": "march",
      "path": [
-      [
-       -107.997,
-       31.091
-      ],
       [
        -106.42,
        31.6685
@@ -7852,84 +8096,104 @@
        25.543
       ],
       [
-       -103.5933,
-       25.8453
+       -103.5714,
+       25.8701
       ],
       [
-       -103.7766,
-       26.1474
+       -103.7327,
+       26.197
       ],
       [
-       -103.9608,
-       26.4492
+       -103.8949,
+       26.5237
       ],
       [
-       -104.1459,
-       26.7509
+       -104.0581,
+       26.8502
       ],
       [
-       -104.3321,
-       27.0522
+       -104.2222,
+       27.1765
       ],
       [
-       -104.5193,
-       27.3533
+       -104.3872,
+       27.5027
       ],
       [
-       -104.7074,
-       27.6542
+       -104.5533,
+       27.8286
       ],
       [
-       -104.8967,
-       27.9548
+       -104.7203,
+       28.1544
       ],
       [
-       -105.0869,
-       28.2552
+       -104.8883,
+       28.4799
       ],
       [
-       -105.2783,
-       28.5553
+       -105.0574,
+       28.8053
       ],
       [
-       -105.4707,
-       28.8551
+       -105.2276,
+       29.1304
       ],
       [
-       -105.6643,
-       29.1547
+       -105.3988,
+       29.4553
       ],
       [
-       -105.859,
-       29.4539
+       -105.5711,
+       29.78
       ],
       [
-       -106.0548,
-       29.7529
+       -105.7446,
+       30.1045
       ],
       [
-       -106.2518,
-       30.0516
+       -105.9192,
+       30.4287
+      ],
+      [
+       -106.0949,
+       30.7527
+      ],
+      [
+       -106.2719,
+       31.0765
       ],
       [
        -106.45,
-       30.35
+       31.4
       ],
       [
-       -106.3744,
-       30.0075
+       -106.4022,
+       31.0547
       ],
       [
-       -106.2993,
-       29.6649
+       -106.3548,
+       30.7093
       ],
       [
-       -106.2247,
-       29.3223
+       -106.3077,
+       30.364
       ],
       [
-       -106.1506,
-       28.9797
+       -106.2609,
+       30.0186
+      ],
+      [
+       -106.2145,
+       29.6732
+      ],
+      [
+       -106.1683,
+       29.3278
+      ],
+      [
+       -106.1225,
+       28.9824
       ],
       [
        -106.077,
@@ -8464,72 +8728,84 @@
        28.548
       ],
       [
-       -107.134,
-       28.5716
+       -107.2228,
+       28.318
       ],
       [
-       -106.7818,
-       28.5943
+       -106.9607,
+       28.0876
       ],
       [
-       -106.4295,
-       28.6161
+       -106.6998,
+       27.8566
       ],
       [
-       -106.077,
-       28.637
+       -106.44,
+       27.6252
       ],
       [
-       -106.2858,
-       28.911
+       -106.1812,
+       27.3933
       ],
       [
-       -106.4956,
-       29.1847
+       -105.9236,
+       27.1609
       ],
       [
-       -106.7066,
-       29.4581
+       -105.667,
+       26.928
       ],
       [
-       -106.9187,
-       29.7311
+       -105.7186,
+       27.2667
       ],
       [
-       -107.132,
-       30.0038
+       -105.7704,
+       27.6055
       ],
       [
-       -107.3464,
-       30.2761
+       -105.8226,
+       27.9442
       ],
       [
-       -107.5621,
-       30.5481
+       -105.8751,
+       28.2829
       ],
       [
-       -107.7789,
-       30.8197
+       -105.928,
+       28.6215
       ],
       [
-       -107.997,
-       31.091
+       -105.9812,
+       28.9602
       ],
       [
-       -107.6832,
-       31.208
+       -106.0348,
+       29.2988
       ],
       [
-       -107.3685,
-       31.3243
+       -106.0887,
+       29.6374
       ],
       [
-       -107.0531,
-       31.4398
+       -106.1429,
+       29.976
       ],
       [
-       -106.737,
-       31.5545
+       -106.1976,
+       30.3145
+      ],
+      [
+       -106.2526,
+       30.653
+      ],
+      [
+       -106.308,
+       30.9916
+      ],
+      [
+       -106.3638,
+       31.33
       ],
       [
        -106.42,

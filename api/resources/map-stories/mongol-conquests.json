@@ -27,9 +27,9 @@
   ],
   "zoom": 2.9
  },
- "intro": "In 1206 an assembly of the steppe peoples proclaimed Temujin Genghis Khan, and within three generations his descendants ruled more of Eurasia than any other state had held in one piece. This map follows that growth from 1206 to 1279: the wars on Western Xia and the Jin in northern China, the destruction of the Khwarazmian empire in Central Asia, the ride round the Caspian that ended at the Kalka, the invasions of the Rus' lands, Poland and Hungary, the fall of Baghdad and the check at Ain Jalut, the split of the empire into four khanates, and Kublai Khan's conquest of Song China. The shaded area is the land the Mongols held or ruled through vassals, redrawn step by step; the lines are the routes of their armies; the coloured cities are the places they took. Wikidata dates the whole subject to 1206-1337, but this story stops at Yamen in 1279.",
- "outcome": "The Mongols overran northern China, Central Asia, Iran and the Rus' lands and, by Yamen in 1279, all of Song China; since 1260 the empire had been four khanates under a nominal Great Khan.",
- "uncertainty": "Every route and shaded area is a reconstruction. The sources name a few cities and battles but not the roads, so the lines run between named places, and the shaded areas are hulls drawn around them, not borders: many towns inside them held out or rebelled, and the Rus' principalities, Hungary and the Song were never held outright at the dates shown. The shah's island in the Caspian is not identified, nor are the sites of Wulahai and Parwan. Troop numbers are disputed (Khwarazm: 75,000 to 800,000; the Rus' campaign about 120,000; Baghdad dead 90,000 to a million), and the medieval death tolls for Merv, Nishapur and Gurganj are almost certainly inflated. The sources differ on dates: Wikidata starts the Central Asian war in 1216 and the article in 1209, and Xiangyang in 1267 where the article gives October 1268. The cause of Genghis Khan's death is unknown. The Mongol Empire and the states it fought are outlined from OpenHistoricalMap's own borders.",
+ "intro": "In 1206 an assembly of the steppe peoples proclaimed Temujin Genghis Khan, and within three generations his descendants ruled more of Eurasia than any other state had held in one piece. This story follows that growth from 1206 to 1279: the wars on Western Xia and the Jin in northern China, the destruction of the Khwarazmian empire in Central Asia, the ride round the Caspian that ended at the Kalka, the invasions of the Rus' lands, Poland and Hungary, the fall of Baghdad and the check at Ain Jalut, the split of the empire into four khanates, and Kublai Khan's conquest of Song China. The shaded area is the land the Mongols held or ruled through vassals, redrawn step by step; the lines are the routes of their armies; the coloured cities are the places they took. The Mongol wars went on into the 14th century, but the story stops at Yamen in 1279.",
+ "outcome": "The Mongols overran northern China, Central Asia, Iran and the Rus' lands and, by Yamen in 1279, all of Song China; from 1260 the empire broke apart into four khanates under a nominal Great Khan.",
+ "uncertainty": "Routes and shaded areas are reconstructions drawn between named places, not borders: many towns inside them held out or rebelled, and the Rus' principalities, Hungary and the Song were never held outright at the dates shown. The shah's Caspian island and the sites of Wulahai and Parwan are not identified. Army sizes are disputed: Rashid al-Din and Juzjani gave over 600,000 and 800,000 Mongols for the invasion of Khwarazm, modern historians from 75,000 (Sverdrup) to at most 200,000 (Stubbs and Rossabi); the army that invaded the Rus' is put at about 120,000 and at about 60,000. Modern historians think the medieval tolls for Merv, Nishapur and Gurganj inflated. For Baghdad one account gives a low estimate of about 90,000 dead and higher ones of 200,000 to a million; later Muslim writers gave 800,000 to two million, and Hulagu's own claim appears as two million and as 200,000. Dates differ: Zhongdu fell on 31 May or 1 June 1215; Otrar held five months, or from December 1219 to February 1220; Genghis died in August 1227, or in December by one account; Wen Tianxiang was taken in 1278 or February 1279; the Xiangyang siege began in 1267 or October 1268, and Rashid al-Din dates the new trebuchets there to 1268, another account to engineers sent in 1272. Hulagu's main army withdrew in 1260 to Azerbaijan, short of fodder, or towards Mongolia for the succession. The cause of Genghis Khan's death is unknown. The states are outlined from OpenHistoricalMap's own borders.",
  "legend": [
   {
    "swatch": "#6d28d9",
@@ -86,6 +86,36 @@
   {
    "title": "Mongol conquest of the Song dynasty — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Mongol_conquest_of_the_Song_dynasty",
+   "kind": "web"
+  },
+  {
+   "title": "Mongol conquest of Western Xia — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mongol_conquest_of_Western_Xia",
+   "kind": "web"
+  },
+  {
+   "title": "Hulegu Khan — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hulegu_Khan",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Ain Jalut — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Ain_Jalut",
+   "kind": "web"
+  },
+  {
+   "title": "Division of the Mongol Empire — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Division_of_the_Mongol_Empire",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Xiangyang — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Xiangyang",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Yamen — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Yamen",
    "kind": "web"
   }
  ],
@@ -600,11 +630,7 @@
     54.39711
    ],
    "side": "foes",
-   "active": false,
-   "entity": {
-    "name": "Ryazan",
-    "wikidata": "Q2746"
-   }
+   "active": false
   },
   {
    "id": "moscow",
@@ -692,8 +718,8 @@
    "side": "foes",
    "active": false,
    "entity": {
-    "name": "Alamut",
-    "wikidata": "Q366079"
+    "name": "Alamut Castle",
+    "wikidata": "Q4706020"
    }
   },
   {
@@ -2080,7 +2106,7 @@
    "id": "r-jebe-manchuria",
    "kind": "route",
    "route_kind": "campaign",
-   "label": "Jebe to Liaoyang, 1211",
+   "label": "Jebe to Liaoyang, 1211–13",
    "side": "mongol",
    "line": [
     [
@@ -5197,20 +5223,28 @@
      30.25
     ],
     [
-     120.9852,
-     30.0775
+     120.9,
+     30.38
     ],
     [
-     121.8,
-     29.9
+     121.4,
+     30.45
     ],
     [
-     121.8337,
-     29.2667
+     122.1,
+     30.55
     ],
     [
-     121.8671,
-     28.6333
+     122.6,
+     29.8
+    ],
+    [
+     122.364,
+     29.2004
+    ],
+    [
+     122.1307,
+     28.6004
     ],
     [
      121.9,
@@ -5277,6 +5311,26 @@
      22.25
     ],
     [
+     113.75,
+     22.1
+    ],
+    [
+     113.5,
+     21.98
+    ],
+    [
+     113.3,
+     21.8
+    ],
+    [
+     113.12,
+     21.95
+    ],
+    [
+     113.1,
+     22.12
+    ],
+    [
      113.08,
      22.27
     ]
@@ -5296,8 +5350,32 @@
      23.13
     ],
     [
-     113.55,
-     22.75
+     113.62,
+     22.8
+    ],
+    [
+     113.75,
+     22.5
+    ],
+    [
+     113.75,
+     22.25
+    ],
+    [
+     113.5,
+     21.98
+    ],
+    [
+     113.3,
+     21.8
+    ],
+    [
+     113.12,
+     21.95
+    ],
+    [
+     113.1,
+     22.12
     ],
     [
      113.08,
@@ -5325,8 +5403,8 @@
    "notes": [
     {
      "at": [
-      98.853123,
-      48.456579
+      108.8,
+      48.8
      ],
      "text": "1206: the tribes proclaim Genghis Khan",
      "kind": "event"
@@ -5371,7 +5449,7 @@
     {
      "name": "Karakorum",
      "wikidata": "Q62677",
-     "role": "the Mongol heartland"
+     "role": "later the Mongol capital, 1235–1260"
     },
     {
      "name": "Qara Khitai",
@@ -5446,7 +5524,8 @@
      ]
     },
     "karakorum": {
-     "active": true
+     "active": true,
+     "label": "Karakorum (later the capital)"
     }
    },
    "entry": 11
@@ -5787,7 +5866,7 @@
    "id": "jin",
    "title": "The Jin: Yehuling and Zhongdu",
    "time": "1211–1215",
-   "narrative": "In 1211 the Mongols broke through the Jin frontier at Wushabao and beat the Jin field army at Yehuling, near Zhangjiakou, after a Jin envoy who had gone over to them told them where it waited. Jebe rode east into Manchuria and took the Eastern Capital at Liaoyang, while Genghis reached the walls of Zhongdu, today's Beijing, and the army pillaged Hebei and Shanxi. In 1214 the Jin bought peace with tribute and a princess, then moved their court south to Kaifeng. Zhongdu fell on 1 June 1215.",
+   "narrative": "In 1211 the Mongols broke through the Jin frontier at Wushabao and beat the Jin field army at Yehuling, near Zhangjiakou, after a Jin envoy who had gone over to them told them where it waited. Jebe rode east into Manchuria and took the Eastern Capital at Liaoyang, while Genghis reached the walls of Zhongdu, today's Beijing, and the army pillaged Hebei and Shanxi. In 1214 the Jin bought peace with tribute and a princess, then moved their court south to Kaifeng. Zhongdu fell in 1215.",
    "positions": {
     "genghis": {
      "state": "hidden"
@@ -5909,7 +5988,7 @@
     {
      "name": "Siege of Zhongdu",
      "wikidata": "Q954923",
-     "role": "fell 1 June 1215"
+     "role": "fell 1215"
     },
     {
      "name": "Jebe",
@@ -6409,7 +6488,7 @@
    "id": "qara-khitai",
    "title": "Jebe and the Qara Khitai",
    "time": "1216–1218",
-   "narrative": "Kuchlug, the Naiman prince, had seized the Qara Khitai throne in 1211 and then attacked Almaliq, a Karluk city. The Karluks, who had already submitted to Genghis, appealed to him. In 1216 he sent Jebe after Kuchlug, and the Mongols beat the Qara Khitai at Balasagun. Kuchlug fled across the mountains and was taken in Badakhshan in 1218. The campaign left the Mongols on the border of the Khwarazmian empire, whose shah had himself helped break the Qara Khitai in 1211.",
+   "narrative": "Kuchlug, the Naiman prince, had seized the Qara Khitai throne in 1211 and then attacked Almaliq, a Karluk city. The Karluks, who had already submitted to Genghis, appealed to him. In 1216 he sent Jebe after Kuchlug, and the Mongols beat the Qara Khitai at Balasagun. Kuchlug fled and was taken in Badakhshan in 1218. The campaign left the Mongols on the border of the Khwarazmian empire, whose shah had himself helped break the Qara Khitai in 1211.",
    "positions": {
     "genghis-jin": {
      "state": "hidden"
@@ -6815,7 +6894,7 @@
      "active": true,
      "state": "captured",
      "held_by": "mongol",
-     "label": "Balasagun (1218)"
+     "label": "Balasagun (Qara Khitai beaten)"
     },
     "zhongdu": {
      "active": false
@@ -7183,7 +7262,7 @@
    "id": "otrar-bukhara",
    "title": "Otrar, Bukhara, Samarkand",
    "time": "1219–March 1220",
-   "narrative": "In 1218 the governor of Otrar seized a Mongol trade caravan and put its men to death as spies, and the shah refused to punish him. Genghis answered in 1219. Chagatai and Ögedei besieged Otrar for five months until a traitor opened a gate. Genghis and Tolui, with about 50,000 men, slipped past the Syr Darya fortresses across the Kyzyl Kum and appeared unnoticed before Bukhara, whose gates opened after a failed sortie; the citadel held for twelve days, and a fire burned most of the city. In March 1220 Samarkand, the capital, fell on the fifth day of the assault.",
+   "narrative": "In 1218 the governor of Otrar seized a Mongol trade caravan and put its men to death as spies, and the shah refused to punish him. Genghis answered in 1219. Chagatai and Ögedei besieged Otrar for months until a traitor opened a gate. Genghis and Tolui, with about 50,000 men, slipped past the Syr Darya fortresses across the Kyzyl Kum and appeared unnoticed before Bukhara, whose gates opened after a failed sortie; the citadel held for twelve days, and a fire burned most of the city. In March 1220 the garrison of Samarkand, the capital, surrendered on the fifth day of the assault.",
    "positions": {
     "jebe-west": {
      "state": "hidden"
@@ -7329,7 +7408,7 @@
     {
      "name": "Otrar Catastrophe",
      "wikidata": "Q111943842",
-     "role": "governor Inalchuq killed the caravan"
+     "role": "the siege of Otrar, 1219–20"
     },
     {
      "name": "Siege of Bukhara",
@@ -7650,7 +7729,7 @@
      "active": true,
      "state": "captured",
      "held_by": "mongol",
-     "label": "Otrar (taken after five months)"
+     "label": "Otrar (fell 1220)"
     },
     "bukhara": {
      "active": true,
@@ -8205,7 +8284,7 @@
    "id": "khorasan",
    "title": "The shah's death and the sack of Khorasan",
    "time": "April 1220 – November 1221",
-   "narrative": "Genghis set Subutai and Jebe to hunt the shah, who fled west and died on an island in the Caspian in December 1220. Gurganj, in the Amu Darya delta, resisted street by street and fell after a quarrel between Jochi and his brothers. In February 1221 Tolui took Merv, which he sacked after it surrendered, and on 10 April stormed Nishapur, whose people were put to death; Herat surrendered after an assault. The shah's son Jalal al-Din beat a Mongol force at Parwan, but Genghis caught him at the Indus in November 1221 and he escaped into India.",
+   "narrative": "Genghis set Subutai and Jebe to hunt the shah, who fled west and died on an island in the Caspian in December 1220. Gurganj, in the Amu Darya delta, resisted street by street; Jochi and Chagatai quarrelled over the siege, and the city fell in 1221 after Genghis gave Ögedei the command. At the end of February 1221 Tolui reached Merv, which he sacked after it surrendered, and on 10 April stormed Nishapur, whose people were put to death; Herat surrendered after an assault. The shah's son Jalal al-Din beat a Mongol force at Parwan, but Genghis caught him at the Indus in November 1221 and he escaped into India.",
    "positions": {
     "chagatai-ogedei": {
      "at": [
@@ -8409,8 +8488,8 @@
     },
     {
      "at": [
-      60.82924,
-      38.652032
+      56.720252,
+      41.606674
      ],
      "text": "Gurganj: the hardest siege of the war",
      "kind": "clash"
@@ -8466,7 +8545,7 @@
     {
      "name": "Köneürgenç",
      "wikidata": "Q48472",
-     "role": "last Khwarazmian capital"
+     "role": "Gurganj, taken 1221"
     },
     {
      "name": "Battle of the Indus",
@@ -8809,7 +8888,7 @@
      "active": true,
      "state": "captured",
      "held_by": "mongol",
-     "label": "Merv (Feb 1221)"
+     "label": "Merv (1221)"
     },
     "nishapur": {
      "active": true,
@@ -9257,7 +9336,7 @@
     {
      "name": "Derbent",
      "wikidata": "Q131416",
-     "role": "gate of the Caucasus"
+     "role": "refused to surrender; gave guides"
     },
     {
      "name": "Mongol invasion of Europe",
@@ -9715,7 +9794,7 @@
    "id": "xia-jin-end",
    "title": "Genghis dies; Western Xia and the Jin fall",
    "time": "1225–1234",
-   "narrative": "In 1225 Genghis came back for Western Xia with about 180,000 men, and by 1226 he had taken Khara-Khoto, Wuwei and Lingwu, beating the Xia relief army on the frozen Yellow River. He died in August 1227 with Yinchuan under siege, and the death was hidden until the Xia emperor surrendered and was killed. His son Ögedei, Khan from 1229, and Tolui then turned on the Jin, destroyed their last field army at Sanfengshan and besieged Kaifeng. Allied with the Song, the Mongols took Caizhou in 1234, where the last Jin emperor died.",
+   "narrative": "In 1225 Genghis came back for Western Xia with about 180,000 men, and by 1226 he had taken Khara-Khoto, Wuwei and Lingwu, beating the Xia relief army on the frozen Yellow River. He died in August 1227 with Yinchuan under siege, and the death was hidden until the Xia emperor surrendered and was killed. His son Ögedei, Khan from 1229, and Tolui then turned on the Jin, routed Wanyan Heda's army at Sanfengshan in February 1232 and besieged Kaifeng. Allied with the Song, the Mongols took Caizhou in 1234, where the last Jin emperor died.",
    "positions": {
     "subutai": {
      "state": "hidden"
@@ -10599,8 +10678,8 @@
    "notes": [
     {
      "at": [
-      35.859757,
-      56.919676
+      31.27,
+      58.52
      ],
      "text": "Novgorod surrenders and is spared",
      "kind": "event"
@@ -10616,8 +10695,8 @@
    },
    "camera": {
     "center": [
-     43.0,
-     55.5
+     40.5,
+     56.0
     ],
     "zoom": 5.0
    },
@@ -11040,6 +11119,9 @@
       ]
      ]
     },
+    "karakorum": {
+     "label": "Karakorum"
+    },
     "rus-devastated": {
      "active": true,
      "area": [
@@ -11290,7 +11372,7 @@
    "id": "kiev",
    "title": "Chernigov and Kyiv",
    "time": "mid-1238 – December 1240",
-   "narrative": "After the northern campaign Batu raided Crimea and the Mordvins in mid-1238. In the winter of 1239 his troops sacked Chernigov and Pereyaslavl, and Prince Michael of Kyiv fled. In November 1240 the Mongol host reached Kyiv, so numerous that the chronicler could hear nothing over the screaming of its carts and camels; the city was stormed in December, though St Sophia survived. Galicia-Volhynia was ravaged, but its towns of Kremenets, Danilov and Kholm held. Six years later Carpini found Kyiv almost empty.",
+   "narrative": "After the northern campaign Batu raided Crimea and the Mordvins in mid-1238. In the winter of 1239 his troops sacked Chernigov and Pereyaslavl, and Prince Michael of Kyiv fled. In November 1240 the Mongol host reached Kyiv, so numerous that the chronicler could hear nothing over the squeaking of its carts and the bawling of its camels; the city was stormed in December, though St Sophia survived. Galicia-Volhynia was ravaged, but its towns of Kremenets, Danilov and Kholm held. The papal envoy Carpini, passing six years later, wrote that scarcely two hundred houses were left, though his account of Kyiv has been questioned.",
    "positions": {
     "yuri": {
      "state": "hidden"
@@ -12877,7 +12959,7 @@
    "id": "baghdad",
    "title": "Hulagu takes Baghdad",
    "time": "1256 – February 1258",
-   "narrative": "Möngke Khan sent his brother Hulagu west with a very large army to bring Persia to heel. In 1256 he crushed the Nizari Ismaili strongholds, and the caliph's failure to send troops for the campaign, and his haughty replies, decided Hulagu to overthrow him. The army set out for Baghdad in November 1257; on 17 January the defenders' sortie was routed by flooding their camp. The siege began on 29 January, a stretch of wall fell by 5 February, and Baghdad surrendered on 10 February. A week of sack followed; the caliph was put to death, and the death toll is put anywhere from 90,000 to a million.",
+   "narrative": "Möngke Khan sent his brother Hulagu west with a very large army to bring Persia to heel. In 1256 he crushed the Nizari Ismaili strongholds, and the caliph's failure to send troops for the campaign, and his haughty replies, decided Hulagu to overthrow him. The army set out for Baghdad in November 1257; on 17 January the defenders' sortie was routed by flooding their camp. The assault began at the end of January, Mongol siege engines breached the walls within days, and Baghdad surrendered on 10 February. A week of sack followed and the caliph was put to death; how many died is unknown.",
    "positions": {
     "baidar": {
      "state": "hidden"
@@ -12975,7 +13057,7 @@
     {
      "name": "Ilkhanate",
      "wikidata": "Q178084",
-     "role": "Hulagu's realm from 1256",
+     "role": "the khanate Hulagu founded",
      "show": true
     },
     {
@@ -12987,7 +13069,7 @@
     {
      "name": "Siege of Baghdad",
      "wikidata": "Q369560",
-     "role": "29 Jan – 10 Feb 1258"
+     "role": "29/30 Jan – 10 Feb 1258"
     },
     {
      "name": "Hulegu Khan",
@@ -13000,8 +13082,8 @@
      "role": "Great Khan, sent him"
     },
     {
-     "name": "Alamut",
-     "wikidata": "Q366079",
+     "name": "Alamut Castle",
+     "wikidata": "Q4706020",
      "role": "Nizari Ismaili stronghold"
     }
    ],
@@ -13695,16 +13777,13 @@
    "id": "ain-jalut",
    "title": "Syria and Ain Jalut",
    "time": "January – September 1260",
-   "narrative": "In 1260 Hulagu's army, with Armenian and Frankish allies, took Aleppo by siege and Damascus on 1 March, and with them the Ayyubid dynasty fell. Hulagu sent the Mamluk sultan Qutuz an envoy demanding surrender. But fodder in Syria ran short and he withdrew the main force to Azerbaijan, leaving the general Kitbuqa with about one tumen. Qutuz put the envoys to death and marched out of Cairo, and on 3 September at Ain Jalut in Galilee his Mamluks defeated and killed Kitbuqa. Syria passed to the Mamluks and the Mongol advance in the west stopped.",
+   "narrative": "In 1260 Hulagu's army, with Armenian and Frankish allies, took Aleppo by siege and Damascus on 1 March, and with them the Ayyubid dynasty fell. Hulagu sent envoys to the Mamluk sultan Qutuz in Cairo demanding surrender; Qutuz put them to death. With fodder in Syria running short and the succession to Möngke to settle, Hulagu withdrew the main force, leaving the general Kitbuqa with about one tumen. Qutuz marched out of Cairo, and on 3 September at Ain Jalut in Galilee his Mamluks defeated and killed Kitbuqa. Syria passed to the Mamluks and the Mongol advance in the west stopped.",
    "positions": {
     "caliph": {
      "state": "hidden"
     },
     "hulagu": {
-     "at": [
-      36.140931,
-      33.602992
-     ]
+     "state": "hidden"
     },
     "kitbuqa": {
      "at": [
@@ -13722,42 +13801,6 @@
     }
    },
    "moves": [
-    {
-     "unit": "hulagu",
-     "type": "march",
-     "path": [
-      [
-       44.141216,
-       33.437432
-      ],
-      [
-       44.2,
-       37.2
-      ],
-      [
-       43.12917,
-       36.34167
-      ],
-      [
-       41.0,
-       36.6
-      ],
-      [
-       38.7,
-       36.5
-      ],
-      [
-       37.16328,
-       36.19813
-      ],
-      [
-       36.140931,
-       33.602992
-      ]
-     ],
-     "label": "1259–60: Aleppo and Damascus",
-     "conjectural": true
-    },
     {
      "unit": "kitbuqa",
      "type": "march",
@@ -13817,7 +13860,7 @@
       34.997581,
       32.343944
      ],
-     "text": "Hulagu withdraws to Azerbaijan, leaving Kitbuqa",
+     "text": "Hulagu withdraws, leaving Kitbuqa",
      "kind": "event"
     }
    ],
@@ -14440,9 +14483,6 @@
    "time": "1260–1264",
    "narrative": "Möngke Khan died in 1259 at the siege of Diaoyu in Sichuan with no declared heir. His brothers Kublai and Ariq Böke each claimed the title, Kublai in 1260, and the Toluid Civil War followed until 1264; wars between the western khans widened the split. The empire broke into four khanates: the Golden Horde on the Volga and the Rus' lands, the Chagatai Khanate in Central Asia, the Ilkhanate in Iran and Iraq, and Kublai's Yuan dynasty in China, whose emperors still held the title of Great Khan. After 1260 the four never fought together again.",
    "positions": {
-    "hulagu": {
-     "state": "hidden"
-    },
     "kitbuqa": {
      "state": "hidden"
     },
@@ -15058,7 +15098,7 @@
       110.655142,
       33.109744
      ],
-     "text": "Counterweight trebuchets from Mosul, 1268",
+     "text": "Counterweight trebuchets from Mosul",
      "kind": "event"
     }
    ],
@@ -15232,7 +15272,7 @@
    "id": "yangtze",
    "title": "Bayan down the Yangtze to Lin'an",
    "time": "1274 – February 1276",
-   "narrative": "With Xiangyang taken the Yangtze lay open. Lü Wenhuan, who had commanded many of the river garrisons, sailed down it with the Mongols and the forts surrendered one after another. Bayan led the advance; Jiankang fell, Changzhou was massacred in 1275, and the chief minister Jia Sidao, whose offer to submit Bayan refused, was killed. In January 1276 the defenders of Changsha chose mass suicide. Bayan and Dong Wenbing reached Lin'an in February 1276, and the dowager empresses surrendered the child Emperor Gong of Song with the imperial seal.",
+   "narrative": "With Xiangyang taken the Yangtze lay open. Lü Wenhuan, who had commanded many of the river garrisons, sailed down it with the Mongols and the forts surrendered one after another. Bayan led the advance; Jiankang fell, Changzhou was massacred in 1275, and Jia Sidao, whose offer to submit Bayan refused, was killed. In January 1276 the defenders of Changsha chose mass suicide. Bayan and Dong Wenbing reached Lin'an in February 1276, and the dowager empresses surrendered the child Emperor Gong of Song with the imperial seal.",
    "positions": {
     "aju": {
      "state": "hidden"
@@ -15653,7 +15693,7 @@
      "active": true,
      "state": "captured",
      "held_by": "mongol",
-     "label": "Wuhan"
+     "label": "Wuchang (Wuhan)"
     },
     "nanjing": {
      "active": true,
@@ -15824,7 +15864,7 @@
    "id": "yamen",
    "title": "The last Song fleet at Yamen",
    "time": "1276 – 19 March 1279",
-   "narrative": "After the surrender the loyalists crowned the emperor's brothers: Zhao Shi near Fuzhou, who died on the flight south into Guangdong, and then the boy Zhao Bing, enthroned on Lantau Island. In December 1278 the Song general Wen Tianxiang was captured and sent to the Yuan capital. On 19 March the Yuan fleets of Li Heng and Zhang Hongfan, aided by fog and the tide, broke the Song fleet, which had roped itself into one mass off Yamen; the councilor Lu Xiufu leapt into the sea holding the child emperor. The Song dynasty was over and Kublai's conquest of China complete.",
+   "narrative": "After the surrender the loyalists crowned the emperor's brothers: Zhao Shi near Fuzhou, who died on the flight south into Guangdong, and then the boy Zhao Bing, enthroned on Lantau Island. The loyalist Wen Tianxiang, who had fought on in Guangdong and Jiangxi, was captured in Haifeng County and taken to the Yuan capital. On 19 March 1279 the Yuan fleets of Li Heng and Zhang Hongfan, aided by fog and the tide, broke the Song fleet, which had roped itself into one mass off Yamen; the councilor Lu Xiufu leapt into the sea holding the child emperor. The Song dynasty was over and Kublai's conquest of China complete.",
    "positions": {
     "bayan": {
      "state": "hidden"
@@ -15854,8 +15894,20 @@
        30.25
       ],
       [
-       121.8,
-       29.9
+       120.9,
+       30.38
+      ],
+      [
+       121.4,
+       30.45
+      ],
+      [
+       122.1,
+       30.55
+      ],
+      [
+       122.6,
+       29.8
       ],
       [
        121.9,
@@ -15890,6 +15942,26 @@
        22.25
       ],
       [
+       113.75,
+       22.1
+      ],
+      [
+       113.5,
+       21.98
+      ],
+      [
+       113.3,
+       21.8
+      ],
+      [
+       113.12,
+       21.95
+      ],
+      [
+       113.1,
+       22.12
+      ],
+      [
        113.002255,
        22.323959
       ]
@@ -15906,8 +15978,32 @@
        23.13
       ],
       [
-       113.55,
-       22.75
+       113.62,
+       22.8
+      ],
+      [
+       113.75,
+       22.5
+      ],
+      [
+       113.75,
+       22.25
+      ],
+      [
+       113.5,
+       21.98
+      ],
+      [
+       113.3,
+       21.8
+      ],
+      [
+       113.12,
+       21.95
+      ],
+      [
+       113.1,
+       22.12
       ],
       [
        113.177181,
@@ -15921,10 +16017,10 @@
    "notes": [
     {
      "at": [
-      110.844839,
-      24.158573
+      115.32,
+      22.97
      ],
-     "text": "Wen Tianxiang captured, December 1278",
+     "text": "Wen Tianxiang captured at Haifeng",
      "kind": "capture"
     }
    ],
@@ -15985,7 +16081,7 @@
     {
      "name": "Guangzhou",
      "wikidata": "Q16572",
-     "role": "Guangdong"
+     "role": "taken by Li Heng before Yamen"
     }
    ],
    "features": {
@@ -16326,20 +16422,28 @@
        30.25
       ],
       [
-       120.9852,
-       30.0775
+       120.9,
+       30.38
       ],
       [
-       121.8,
-       29.9
+       121.4,
+       30.45
       ],
       [
-       121.8337,
-       29.2667
+       122.1,
+       30.55
       ],
       [
-       121.8671,
-       28.6333
+       122.6,
+       29.8
+      ],
+      [
+       122.364,
+       29.2004
+      ],
+      [
+       122.1307,
+       28.6004
       ],
       [
        121.9,
@@ -16406,6 +16510,26 @@
        22.25
       ],
       [
+       113.75,
+       22.1
+      ],
+      [
+       113.5,
+       21.98
+      ],
+      [
+       113.3,
+       21.8
+      ],
+      [
+       113.12,
+       21.95
+      ],
+      [
+       113.1,
+       22.12
+      ],
+      [
        113.08,
        22.27
       ]
@@ -16419,8 +16543,32 @@
        23.13
       ],
       [
-       113.55,
-       22.75
+       113.62,
+       22.8
+      ],
+      [
+       113.75,
+       22.5
+      ],
+      [
+       113.75,
+       22.25
+      ],
+      [
+       113.5,
+       21.98
+      ],
+      [
+       113.3,
+       21.8
+      ],
+      [
+       113.12,
+       21.95
+      ],
+      [
+       113.1,
+       22.12
       ],
       [
        113.08,

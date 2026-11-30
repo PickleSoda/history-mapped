@@ -173,22 +173,23 @@ def build() -> dict:
 
     # 1 ── 375–376
     st.step("huns-and-goths", "The Huns and the Danube", "375–376", """
-        By about 370 the Huns, a nomadic people from east of the Volga, had reached that river and begun to push the
-        Alans and Goths of the Pontic steppe westward. In the summer of 376 two Gothic peoples stood on the lower
-        Danube asking Rome for refuge: the Thervings of Fritigern and Alavivus, and the Greuthungi of Alatheus and
-        Saphrax. Estimates of their number run from some 90,000 to 200,000 people. Valens, who was far away in
-        Antioch preparing a Persian campaign, let the Thervings in and settled them in Thrace; Roman boats and
-        troops barred the Greuthungi and the elder chief Athanaric. Many of the crossing Thervings drowned.""",
+        By 370 the Huns, nomads first reported east of the Volga, had arrived on that river; invading the Pontic
+        steppe, they conquered the Alans and most of the Greuthungi and set the Goths moving west. In the summer of 376 two Gothic peoples stood on the lower Danube asking Rome for refuge:
+        the Thervings of Fritigern and Alavivus, and the Greuthungi of Alatheus and Saphrax. Eunapius put their
+        number at 200,000 with their families; the Cambridge Ancient History places modern estimates at around
+        90,000. Valens, who was far away in Antioch preparing a Persian campaign, let the Thervings in, with leave
+        to settle in Thrace; the Therving leader Athanaric was refused, and Roman troops and ships barred the river
+        to the Greuthungi. Many of the crossing Thervings drowned.""",
         date=when(375, end=(376, 9)), camera={"center": [37.0, 46.0], "zoom": 4.0},
         entities=[ent("Huns", "Q45813", role="pressed the Goths and Alans from the east", show=True),
                   ent("Thervingi", "Q1290818", role="Fritigern's Goths, admitted in 376"), ent("Greuthungi", "Q1400317", role="refused entry"),
                   ent("Alans", "Q178054", role="driven west by the Huns"), ent("Valens", "Q172471", role="eastern emperor"),
-                  ent("Fritigern", "Q159712", role="Therving leader"), ent("Byzantine Empire", "Q12544", role="Roman East", show=True)])
+                  ent("Fritigern", "Q159712", role="Therving leader"), ent("Roman Empire", "Q2277", role="Valens ruled the East", show=True)])
     on("huns-route", "goths-route", "constantinople")
     st.state("huns-route", line=_line(H_STEPPE))
     st.state("goths-route", line=_line(G_DANUBE))
     st.put("huns", start=(45.0, 48.6), move="migrate", via=H_STEPPE[1:], at=offset(H_STEPPE[-1], east=-6_000, north=2_000),
-           mlabel="west of the Volga by c. 370")
+           mlabel="into the Pontic steppe, 370s")
     conj()
     st.put("goths", start=G_DANUBE[0], move="migrate", via=G_DANUBE[1:-1], at=offset(DUROSTORUM, north=-6_000), mlabel="Thervings ferried over, 376")
     conj()
@@ -196,15 +197,18 @@ def build() -> dict:
 
     # 2 ── 376–377
     st.step("revolt", "Marcianopolis and the Willows", "376–377", """
-        The refugees were left hungry on the south bank, and at Marcianopolis the Roman commander Lupicinus had
-        the escort of Fritigern killed at a banquet. The Thervings rose in revolt, and the Greuthungi, whom the
-        Romans no longer held back, crossed the Danube to join them, along with some Alans and Huns. In 377 the
-        Goths fought the Romans to a bloody draw at the Willows, near the Black Sea, and spread over Thrace
-        plundering. Valens, held in the east by an Arab revolt, blamed his commander Traianus and replaced him.""",
+        The refugees were left hungry on the south bank while the officials of the Roman commander Lupicinus sold
+        off their food. When Lupicinus moved the Thervings south to Marcianopolis he pulled out the troops guarding
+        the Danube, and the Greuthungi crossed behind them. At a banquet in Marcianopolis Lupicinus had Fritigern's
+        escort killed; the Thervings rose in revolt and the Greuthungi joined them at once. In 377 the Goths fought
+        the Romans to a bloody draw at the Willows, near Marcianopolis; penned in by forts in the Haemus passes, they
+        took Huns and Alans into their pay, and when the Romans gave up the blockade they raided as far as the
+        Rhodope and the Hellespont. Valens,
+        kept in the east by a Saracen uprising, later demoted his commander Traianus for the draw.""",
         date=when(376, 9, end=(377, 12)), camera={"center": [27.5, 43.2], "zoom": 6.2},
         entities=[ent("Gothic War (376–382)", "Q1366196", role="the revolt of the Goths"), ent("Battle of the Willows", "Q2154977", role="bloody draw, 377"),
                   ent("Thervingi", "Q1290818", role="rose in revolt"), ent("Greuthungi", "Q1400317", role="crossed the Danube"),
-                  ent("Byzantine Empire", "Q12544", role="Roman East", show=True)])
+                  ent("Roman Empire", "Q2277", role="Valens ruled the East", show=True)])
     on("marcianopolis", "willows", "durostorum")
     st.state("goths-route", line=_line(G_DANUBE, G_THRACE))
     st.hide("huns")
@@ -215,14 +219,15 @@ def build() -> dict:
     st.step("adrianople", "Adrianople and the peace of 382", "9 August 378 – 3 October 382", """
         In the summer of 378 Valens came back from the east and marched out of Constantinople to destroy the Goths.
         On 9 August the Roman army met Fritigern's Goths and their Alan allies near Adrianople and was cut to pieces;
-        perhaps two thirds of some 15,000 Romans fell, and Valens died with them. Theodosius, made emperor in
-        January 379, wore the Goths down, and on 3 October 382 a treaty let them settle as federates in Scythia and
-        Moesia under their own leaders, the first barbarian people to hold land inside the Empire unbroken.""",
+        two thirds of the Eastern Roman army lay dead on the field, and Valens died with them. Theodosius, made
+        emperor on 19 January 379, could not defeat the Goths: his new army melted away, and Western generals drove
+        them back into Thrace by 381. On 3 October 382 a treaty let them settle as federates in Scythia and Moesia
+        under their own authority and without being dispersed, a break with Roman practice.""",
         date=when(378, 8, 9, end=(382, 10, 3)), camera={"center": [26.5, 42.6], "zoom": 6.0},
         entities=[ent("Battle of Adrianople", "Q192473", role="Gothic and Alan victory, 9 August 378"), ent("Valens", "Q172471", role="killed in the battle"),
                   ent("Theodosius I", "Q46696", role="made the peace of 382"), ent("Fritigern", "Q159712", role="Gothic leader at Adrianople"),
                   ent("Gothic War (376–382)", "Q1366196", role="Gothic victory"), ent("Constantinople", "Q16869", role="Valens' base"),
-                  ent("Byzantine Empire", "Q12544", role="Roman East", show=True)])
+                  ent("Roman Empire", "Q2277", role="Valens ruled the East", show=True)])
     on("adrianople-site", "moesia-382")
     st.state("goths-route", line=_line(G_DANUBE, G_THRACE, G_ADRIANOPLE))
     st.state("willows", state=None)
@@ -236,10 +241,11 @@ def build() -> dict:
     # 4 ── 401–403
     st.step("alaric-italy", "Alaric invades Italy", "c. 401–403", """
         Alaric, king of the Goths who held Moesia since Theodosius' day, had served in the Roman army and then
-        left it, disappointed, after losing many men for little reward. Eastern and Western courts played him
-        against each other, and in the spring of 402, probably desperate for provisions, he led his people into
-        Italy. The Western general Stilicho fought him at Pollentia in the north-west that April, and the Goths
-        returned across the Alps. The Western court moved to Ravenna, safe behind marsh and sea.""",
+        left it, disappointed, after losing many men for little reward. The rivalry of the Eastern and Western
+        courts worked to his advantage, and in the spring of 402 (by Michael Kulikowski's dating; perhaps late 401)
+        he led his people into Italy, probably, Thomas Burns suggests, for want of provisions. The Western general
+        Stilicho beat him, by Claudian's account, at Pollentia on Easter Sunday and again at Verona, then let the
+        Goths withdraw into Pannonia. The Western court moved to Ravenna, safe behind its marshes.""",
         date=when(401, end=(403,)), camera={"center": [17.0, 44.2], "zoom": 4.5},
         entities=[ent("Alaric I", "Q102371", role="king of the Goths"), ent("Battle of Pollentia", "Q762717", role="fought 402"),
                   ent("Goths", "Q42193", role="Alaric's following"), ent("Western Roman Empire", "Q42834", role="Honorius' court", show=True),
@@ -254,19 +260,20 @@ def build() -> dict:
            mlabel="Italy, spring 402")
     conj()
     st.state("alaric-402", line=_line(ALARIC_402))
-    st.note(offset(POLLENTIA, east=-20_000, north=30_000), "Pollentia, April 402", "clash")
+    st.note(offset(POLLENTIA, east=-20_000, north=30_000), "Pollentia, Easter 402", "clash")
 
     # 5 ── 31 December 406 – 409
-    st.step("rhine", "Over the frozen Rhine", "31 December 406 – 409", """
+    st.step("rhine", "Across the Rhine", "31 December 406 – 409", """
         While the West fought Alaric, the Rhine frontier gave way. On the last day of 406, perhaps over the ice,
-        Vandals of the Hasdingi and Silingi, Alans and Suebi crossed into Gaul in a coalition estimated at up to
-        200,000 people. Franks fought them first and the Hasdingi king Godigisel fell; the invaders then plundered
-        Gaul from end to end, and on 13 October 409 crossed the Pyrenees. In Hispania the Hasdingi and part of the
-        Suebi took Gallaecia in the north-west, the Silingi Baetica, and the Alans the middle and east.""",
+        Vandals of the Hasdingi and Silingi, Alans and Suebi crossed into Gaul. Franks fought the Vandals and the
+        Hasdingi king Godigisel fell, until the Alans came to their rescue; the invaders then plundered Gaul, and on
+        13 October 409 crossed the Pyrenees. In Hispania the Romans gave the Hasdingi land in the north-west and the
+        Silingi Baetica in the south, and the Alans Lusitania in the west and the region of Carthago Nova; the
+        Suebi held part of Gallaecia.""",
         date=when(406, 12, 31, end=(409, 10, 13)), camera={"center": [6.0, 45.0], "zoom": 4.0},
         entities=[ent("Crossing of the Rhine", "Q684915", role="31 December 406 (or 405)"), ent("Vandals", "Q42211", role="Hasdingi and Silingi"),
                   ent("Alans", "Q178054", role="settled in Lusitania and the south-east"), ent("Suebi", "Q155085", role="took Gallaecia"),
-                  ent("Godigisel", "Q313064", role="Hasdingi king, died at the Rhine"), ent("Gunderic", "Q52995", role="Godigisel's son and successor"),
+                  ent("Godigisel", "Q313064", role="Hasdingi king, died fighting the Franks"), ent("Gunderic", "Q52995", role="Godigisel's son and successor"),
                   ent("Hasdingi", "Q499830", role="Vandal tribe"), ent("Silingi", "Q509437", role="Vandal tribe"),
                   ent("Western Roman Empire", "Q42834", role="Rhine frontier collapsed", show=True)])
     on("rhine-crossing", "vandal-route", "suebi-route", "vandals-spain-409", "suebi-gallaecia", "seville", "braga", "merida")
@@ -282,18 +289,20 @@ def build() -> dict:
            mlabel="to Gallaecia")
     conj()
     st.put("alans", at=offset(MERIDA, east=6_000, north=-6_000))
-    st.note(offset(MAINZ, east=45_000, north=-30_000), "Franks beaten; ~20,000 Vandals fall, Godigisel with them", "clash")
+    st.note(offset(MAINZ, east=45_000, north=-30_000), "Franks beaten; Frigeridus: ~20,000 Vandals fall, Godigisel with them", "clash")
 
     # 6 ── 407–410
-    st.step("sack-of-rome", "Three days in Rome", "407 – 27 August 410", """
-        In 407 Alaric stood in Noricum and bought off a new invasion with 4,000 pounds of Roman gold, a bargain
-        that ruined Stilicho at court. When the Gothic commander Sarus attacked his camp in 408 Alaric took it for
-        Ravenna's bad faith and marched on Rome for the third time. On 24 August 410 his Goths entered the city and
-        plundered it for three days; the emperor Honorius was safe in Ravenna. Alaric spared those who took shelter
-        in churches. He was probably after food and pay rather than loot, but the shock rang through the
-        Empire.""",
+    st.step("sack-of-rome", "Three days in Rome", "407 – August 410", """
+        In 407 Alaric stood in Noricum and demanded 4,000 pounds of gold to call off a new invasion; Stilicho paid
+        it, and the bargain fatally weakened his standing at court. Stilicho was killed after a coup in 408.
+        Alaric blockaded Rome that September and besieged it again in late 409, and when Sarus, a hereditary enemy,
+        attacked his men, he took it for Ravenna's bad faith and marched on Rome a third and final time. On
+        24 August 410 his Goths entered the city and plundered it for three days; the emperor Honorius was safe in
+        Ravenna. Christian writers record that Alaric ordered those who took shelter in a church to be spared.
+        Patrick Geary holds that he came for food rather than booty; Michael Kulikowski writes that the Goths
+        stripped the city of the wealth of centuries. The fall of Rome shook the Roman world.""",
         date=when(407, end=(410, 8, 27)), camera={"center": [13.5, 44.0], "zoom": 5.4},
-        entities=[ent("Sack of Rome (410)", "Q1463845", role="24–27 August 410"), ent("Alaric I", "Q102371", role="king of the Visigoths"),
+        entities=[ent("Sack of Rome (410)", "Q1463845", role="from 24 August 410, three days"), ent("Alaric I", "Q102371", role="king of the Visigoths"),
                   ent("Honorius", "Q159798", role="in Ravenna"), ent("Visigoths", "Q23693", role="Alaric's people"),
                   ent("Rome", "Q220", role="sacked"), ent("Ravenna", "Q13364", role="imperial court"),
                   ent("Western Roman Empire", "Q42834", role="Italy", show=True)])
@@ -307,12 +316,13 @@ def build() -> dict:
     st.put("alaric", start=ALARIC_408[0], move="march", via=ALARIC_408[1:-1], at=offset(ROME, east=-5_000, north=5_000), state="engaged",
            mlabel="408–410, third march on Rome")
     conj()
-    st.note(offset(ROME, east=45_000, north=18_000), "24–27 August 410: three days of plunder", "capture")
+    st.note(offset(ROME, east=45_000, north=18_000), "From 24 August 410: three days of plunder", "capture")
 
     # 7 ── August 410 – 418
     st.step("visigoths-aquitaine", "From Consentia to the Garonne", "410–418", """
-        Three days after the sack Alaric marched south to cross to Sicily, but a storm wrecked his ships. He died of
-        fever in early 411 at Consentia and, the story goes, was buried in the bed of the Busento. His brother-in-law
+        Three days after the sack Alaric marched south to cross to Sicily, but a storm wrecked his ships. He died,
+        probably of fever, in the early months of 411 at Consentia and, the story goes, was buried in the bed of the
+        Busento. His brother-in-law
         Athaulf led the Visigoths out of Italy into Gaul, took Narbonne and Toulouse in 413 and married the emperor's
         sister Galla Placidia. Rome then used the Visigoths against the Vandals, Alans and Suebi: in 418 Wallia
         was given land in the Garonne valley and the Goths settled around Toulouse, a kingdom in all but name.""",
@@ -341,7 +351,7 @@ def build() -> dict:
     # 8 ── 429–439
     st.step("vandals-africa", "The Vandals reach Africa", "429 – 19 October 439", """
         In 429, under their new king Gaiseric, the Vandals and the Alans left Hispania for the Maghreb, some 80,000
-        people by Procopius' reckoning with an army of perhaps 15,000 to 20,000. They advanced eastward along the
+        people by Procopius' reckoning, with an army Peter Heather puts at 15,000 to 20,000. They advanced eastward along the
         coast, beat the Roman general Bonifacius, and besieged Hippo Regius, where Saint Augustine died in
         August 430. A treaty of 435 gave them Mauretania and western Numidia. In 439 Gaiseric broke it, and on
         19 October the Vandals entered Carthage unopposed while its people were at the races.""",
@@ -364,15 +374,18 @@ def build() -> dict:
     st.note(offset(HIPPO, east=-30_000, north=-30_000), "Augustine dies in the siege, 28 August 430", "death")
 
     # 9 ── 443–c. 450
-    st.step("burgundians-saxons", "Burgundians and Saxons", "443 – c. 450", """
+    st.step("burgundians-saxons", "Burgundians and Saxons", "441 – c. 450", """
         In the north-west two more peoples took ground. The Burgundians, who had crossed the Rhine before 409 and
-        become Roman federates, were mauled by Romans and Huns in 436; in 443 the survivors were given Sapaudia,
-        around Geneva and Neuchâtel, to share with its people. Across the North Sea, Roman Britain lacked
-        a government and the Saxon soldiers it had long hired were joined by larger bands. Bede, writing three
-        centuries later, tells of Hengist and Horsa and of Angles, Saxons and Jutes arriving from about 450.""",
-        date=when(443, end=(450,)), camera={"center": [4.5, 51.0], "zoom": 4.9},
+        become Roman federates, were slaughtered by Romans and Huns in 436; in 443, by the account of the Gallic
+        Chronicle of 452, the survivors were given Sapaudia, around Geneva and Neuchâtel, to share with its people.
+        Across the North Sea, Roman rule in Britain had ended, and the Germanic soldiers it had recruited were
+        joined by larger numbers; the same chronicle reports for 441 that the British provinces had passed, across
+        a wide area, to the rule of the Saxons. Gildas tells of a vain British appeal to "Agitius thrice consul",
+        usually read as Aetius, which would date it between 445 and 453; Bede, writing much
+        later, tells of Hengist and Horsa and then of a bigger fleet of Angles, Saxons and Jutes.""",
+        date=when(441, end=(450,)), camera={"center": [4.5, 51.0], "zoom": 4.9},
         entities=[ent("Kingdom of the Burgundians", "Q13590051", role="Sapaudia from 443", show=True),
-                  ent("Anglo-Saxon settlement of Britain", "Q3435247", role="from the mid fifth century"),
+                  ent("Anglo-Saxon settlement of Britain", "Q3435247", role="fifth century"),
                   ent("Gundobad", "Q364245", role="later Burgundian king")])
     on("geneva", "burgundian-route", "sapaudia-443", "saxon-route", "anglo-saxon-lands")
     st.state("vandals-africa-435", area=AFRICA_439)
@@ -391,12 +404,13 @@ def build() -> dict:
 
     # 10 ── April–June 451
     st.step("catalaunian", "Attila in Gaul", "April – 20 June 451", """
-        Attila's Hunnic empire had become the strongest power north of the Danube. In 450 he claimed Honoria, the
-        emperor's sister, and half the West as her dowry, and in 451 he led Gepids, Ostrogoths, Rugians, Alans and
-        other subjects into Gaul, taking Metz on 7 April and threatening Strasbourg, Reims, Troyes and Orléans.
-        Aetius gathered Franks, Burgundians and Celts, and persuaded the Visigoth king Theodoric to join him. They
-        reached Orléans first, then caught the Huns near Catalaunum. Theodoric fell in the fighting; the
-        Romans and Visigoths held the field and Attila turned back.""",
+        Attila now ruled a vast Hunnic empire on the Danubian frontier. In 450 he claimed Honoria, the emperor's
+        sister, and half the West as her dowry, and in 451 he led Gepids, Ostrogoths, Rugians, Alans and other
+        subjects into Gaul, taking Metz on 7 April and Strasbourg; Reims was attacked and Troyes threatened, and he advanced on Orléans. Aetius gathered Franks,
+        Burgundians and Celts, and a mission by Avitus brought the Visigoth king Theodoric into the alliance. They
+        reached Orléans ahead of Attila and turned him back, then caught the Huns at a place usually assumed to be
+        near Catalaunum. Theodoric fell in the fighting; the battle is commonly counted a strategic victory for
+        the Visigoths and Romans, and Attila retreated.""",
         date=when(451, 4, end=(451, 6, 20)), camera={"center": [10.5, 47.6], "zoom": 4.3},
         entities=[ent("Battle of the Catalaunian Plains", "Q139808", role="20 June 451"), ent("Attila", "Q36724", role="king of the Huns"),
                   ent("Aëtius", "Q185476", role="Roman commander"), ent("Hunnic Empire", "Q10295972", role="Attila's realm", show=True),
@@ -428,8 +442,8 @@ def build() -> dict:
         thoroughly that its site was hard to recognise afterwards, and refugees fleeing the Huns settled the lagoon
         islands that became Venice. Aetius, too weak to fight, harried the column. Disease and hunger may have hit the
         Hunnic camp. Pope Leo I and two imperial envoys met Attila near Mantua, on the Mincio, and he withdrew;
-        he died in 453. Within a year the Huns lost their empire in a fight with their subjects, usually placed at
-        the Nedao.""",
+        he died in 453. In 454 the Huns fought their former vassals at the Nedao, in Pannonia, and lost much of
+        their empire.""",
         date=when(452, 4, end=(454,)), camera={"center": [14.5, 46.3], "zoom": 5.0},
         entities=[ent("Attila", "Q36724", role="turned back in 452, died 453"), ent("Hunnic Empire", "Q10295972", role="broke up after 454", show=True),
                   ent("Aquileia", "Q53216", role="razed"), ent("Battle of Nedao", "Q841211", role="c. 454, Huns lose their empire"),
@@ -441,14 +455,14 @@ def build() -> dict:
     st.state("aquileia", state="destroyed")
     st.hide("aetius")
     st.hide("visigoths")
-    st.put("huns", move="march", via=[PANNONIA_H] + ATTILA_ITALY[1:-1], at=offset(MINCIO, east=-8_000, north=6_000), state="ready", mlabel="Aquileia razed; halted at the Mincio")
+    st.put("huns", move="march", via=[PANNONIA_H] + ATTILA_ITALY[1:-1], at=offset(MINCIO, east=-8_000, north=6_000), state="ready", mlabel="Aquileia razed; met by Leo on the Mincio")
     conj()
     st.note(offset(NEDAO, east=-35_000, north=15_000), "Nedao c. 454: Hunnic rule collapses", "event")
 
     # 12 ── 455–476
     st.step("end-of-the-west", "The last emperor", "455 – 4 September 476", """
-        In June 455 Vandal ships from Carthage took Rome and plundered it for two weeks; they occupied Sicily from
-        468 until they ceded it to Odoacer in 476. In Gaul and Hispania Euric of Toulouse took Mérida, then
+        In June 455 Vandal ships from Carthage took Rome and plundered it for two weeks; later they held Sicily,
+        until Odoacer induced them to cede it. In Gaul and Hispania Euric of Toulouse took Mérida, then
         Tarraconensis, and by 476 held the land to the Loire and the Rhône. In 476 Odoacer, a soldier of the
         German federates, was proclaimed king after their request for land was refused by Orestes, who was killed at
         Piacenza. Odoacer took Ravenna and on 4 September deposed the boy emperor Romulus Augustulus; the Senate
@@ -478,8 +492,8 @@ def build() -> dict:
     # 13 ── 486–507
     st.step("franks", "Clovis and the Franks", "486–507", """
         The Salian Franks had held lands on the lower Rhine with Roman permission since 358, and under Chlodio about
-        430 pushed to Tournai, Cambrai and the Somme. In 486 Clovis, who had succeeded his father Childeric five years
-        earlier, beat the Roman commander Syagrius at Soissons and ended the last Roman rump state in Gaul; Paris
+        430 pushed to Tournai, Cambrai and the Somme. In 486 Clovis, who had succeeded his father Childeric in
+        481, beat the Roman commander Syagrius at Soissons and ended the last Roman rump state in Gaul; Paris
         held out for years, then became his capital. In 507 he marched against the Visigoths of Toulouse and won at
         Vouillé, where king Alaric II fell. Visigothic power in Gaul north of the Pyrenees was over, apart from the
         Mediterranean coast.""",
@@ -506,12 +520,12 @@ def build() -> dict:
     # 14 ── 489–493
     st.step("theodoric", "Theodoric takes Italy", "28 August 489 – March 493", """
         Born in Pannonia, Theodoric the Amal spent his boyhood as a hostage at Constantinople and returned to lead the
-        Ostrogoths, who now numbered perhaps 100,000 to 200,000. With the emperor Zeno promising him Italy, he
+        Ostrogoths. With the emperor Zeno promising him Italy, he
         led them across the Julian Alps in 489 and beat Odoacer on the Isonzo on 28 August and at Verona on
         30 September, then again on the Adda on 11 August 490. Odoacer held out in Ravenna, under siege until
-        5 March 493; he died ten days later, and Theodoric became master of Italy.""",
+        5 March 493; ten days later Theodoric killed him at a shared meal and became master of Italy.""",
         date=when(489, 8, 28, end=(493, 3, 15)), camera={"center": [15.0, 45.2], "zoom": 4.9},
-        entities=[ent("Theodoric the Great", "Q105105", role="king of the Ostrogoths"), ent("Odoacer", "Q103333", role="beaten, besieged, died 493"),
+        entities=[ent("Theodoric the Great", "Q105105", role="king of the Ostrogoths"), ent("Odoacer", "Q103333", role="beaten, besieged, killed by Theodoric 493"),
                   ent("Battle of Verona (489)", "Q368842", role="30 September 489"), ent("Siege of Ravenna (490–493)", "Q354560", role="ended 5 March 493"),
                   ent("Ostrogoths", "Q103122", role="Theodoric's people"), ent("Kingdom of Italy (476–493)", "Q3755547", role="Odoacer's realm", show=True),
                   ent("Ostrogothic Kingdom", "Q583038", role="from 493", show=True)])
@@ -533,9 +547,10 @@ def build() -> dict:
 
     # 15 ── 533–554
     st.step("justinian", "Justinian's reconquest", "533–554", """
-        From Constantinople Justinian set out to win back the West. In 533 Belisarius landed unopposed some sixteen
-        kilometres from Carthage; the Vandals lost at Ad Decimum on 13 September and again at Tricamarum on 15
-        December, and their kingdom fell by March 534. The Gothic War followed from 535: Belisarius took Sicily,
+        From Constantinople Justinian set out to win back the West. In 533, with much of the Vandal army and fleet
+        away in Sardinia, Belisarius landed in Africa unopposed and advanced on Carthage; the Vandals lost at
+        Ad Decimum on 13 September and again at Tricamarum on 15 December, and in 534 Gelimer surrendered, ending
+        their kingdom. The Gothic War followed from 535: Belisarius took Sicily,
         Naples, Rome and in 540 Ravenna, then Totila's Gothic revival was beaten down by Narses. When it ended in 554
         Italy was devastated and some northern cities held out until 562, a victory for Constantinople that it
         could hardly afford.""",
@@ -544,7 +559,7 @@ def build() -> dict:
                   ent("Narses", "Q294781", role="beat Totila"), ent("Vandalic War", "Q1136575", role="533–534"),
                   ent("Battle of Ad Decimum", "Q1127353", role="13 September 533"), ent("Battle of Tricamarum", "Q598261", role="15 December 533"),
                   ent("Gothic War (535–554)", "Q477973", role="Byzantine victory"), ent("Byzantine Empire", "Q12544", role="reconquered Africa and Italy", show=True),
-                  ent("Vandal Kingdom", "Q10416611", role="ended 534", show=True), ent("Ostrogothic Kingdom", "Q583038", role="ended 553–554", show=True)])
+                  ent("Vandal Kingdom", "Q10416611", role="ended 534", show=True), ent("Ostrogothic Kingdom", "Q583038", role="conquered by 554", show=True)])
     on("ad-decimum", "tricamarum", "byz-fleet-route", "belisarius-route", "constantinople")
     st.state("italy-front", active=False)
     st.state("ostrogoth-route", active=False)
@@ -556,7 +571,7 @@ def build() -> dict:
     st.hide("odoacer")
     st.hide("ostrogoths")
     st.put("vandals", at=offset(CARTHAGE, east=-8_000, north=2_000), state="destroyed")
-    st.put("byz-fleet", start=CONSTANTINOPLE, move="sail", via=BYZ_FLEET[1:-1], at=offset(AD_DECIMUM, east=-4_000, north=-6_000), mlabel="533: landing near Carthage")
+    st.put("byz-fleet", start=CONSTANTINOPLE, move="sail", via=BYZ_FLEET[1:-1], at=offset(AD_DECIMUM, east=-4_000, north=-6_000), mlabel="533: to Africa")
     conj()
     st.put("belisarius", start=SYRACUSE, move="march", via=BELISARIUS[1:-1], at=offset(RAVENNA, east=-8_000, north=-6_000), mlabel="535–540: Sicily to Ravenna")
     conj()
@@ -566,10 +581,10 @@ def build() -> dict:
     st.step("lombards", "The Lombards enter Italy", "Spring 568 – 569", """
         The Lombards had left the Elbe for the middle Danube, entered Roman Pannonia in 546–547 and with the Avars
         broke the Gepids in 567. Fearing their Avar allies, Alboin led them into Italy in spring 568 with their
-        families and peoples who joined them, among them at least 20,000 Saxon warriors; the total is estimated at
-        some 150,000. Cividale fell first, in 569, and Alboin made it a duchy for his nephew Gisulf. Vicenza,
-        Verona and Brescia followed, then Milan in summer. The exhausted Byzantine garrison held only coastal
-        cities, and Italy was split.""",
+        families and peoples who joined them, among them at least 20,000 Saxon warriors and their families.
+        Cividale fell first, in 569, and Alboin made it a duchy for his nephew Gisulf. Vicenza, Verona and Brescia
+        followed, then Milan in the summer of 569. The small Byzantine army could do almost nothing, and the exarch
+        Longinus could defend only the coastal cities the fleet could supply.""",
         date=when(568, 4, end=(569,)), camera={"center": [13.8, 45.9], "zoom": 5.3},
         entities=[ent("Lombards", "Q130900", role="Alboin's people", show=True), ent("Alboin", "Q152877", role="king of the Lombards"),
                   ent("Gepids", "Q201706", role="broken in 567"), ent("Byzantine Empire", "Q12544", role="defended the coast", show=True)])
@@ -662,7 +677,7 @@ def build() -> dict:
         region("franks-480", "extent", "Frankish lands, 480 and 507", "franks", FRANKS_480),
         region("italy-front", "front", "Italy contested, 489–493", "ostrogoths", ITALY_FRONT),
         region("lombards-569", "extent", "Lombard conquests, 569", "lombards", LOMBARD_569),
-        march("huns-route", "Huns west of the Volga", "huns", _line(H_STEPPE)),
+        march("huns-route", "Huns into the Pontic steppe", "huns", _line(H_STEPPE)),
         march("goths-route", "Goths to the Danube and Adrianople", "goths", _line(G_DANUBE)),
         march("alaric-402", "Alaric's first invasion of Italy, 402", "goths", _line(ALARIC_402), kind="campaign"),
         march("alaric-410", "Alaric to Rome, 408–410", "visigoths", _line(ALARIC_408), kind="campaign"),
@@ -676,11 +691,11 @@ def build() -> dict:
         march("saxon-route", "Angles, Saxons and Jutes", "anglosaxons", _sea(SAXON), kind="voyage"),
         march("attila-gaul", "Attila in Gaul, 451", "huns", _line(ATTILA_GAUL), kind="campaign"),
         march("attila-italy-route", "Attila in Italy, 452", "huns", _line(ATTILA_ITALY), kind="campaign"),
-        march("odoacer-route", "Odoacer to Ravenna, 476", "ostrogoths", _line(ODOACER), kind="campaign"),
+        march("odoacer-route", "Odoacer to Ravenna, 476", "odoacer", _line(ODOACER), kind="campaign"),
         march("franks-route", "Clovis, 486–507", "franks", _line(FRANKS), kind="campaign"),
         march("ostrogoth-route", "Theodoric into Italy, 489–490", "ostrogoths", _line(OSTROGOTHS)),
-        march("byz-fleet-route", "Belisarius' fleet to Africa, 533", "romans", _sea(BYZ_FLEET), kind="voyage"),
-        march("belisarius-route", "Belisarius in Italy, 535–540", "romans", _line(BELISARIUS), kind="campaign"),
+        march("byz-fleet-route", "Belisarius' fleet to Africa, 533", "byzantines", _sea(BYZ_FLEET), kind="voyage"),
+        march("belisarius-route", "Belisarius in Italy, 535–540", "byzantines", _line(BELISARIUS), kind="campaign"),
         march("lombard-route", "Lombards into Italy, 568–569", "lombards", _line(LOMBARDS)),
     ]
 
@@ -695,25 +710,30 @@ def build() -> dict:
         period={"start": {"year": 375}, "end": {"year": 569}},
         camera={"center": [14.0, 45.0], "zoom": 3.9},
         intro=(
-            "The Migration Period is the age, conventionally from about 375 to 568, when whole peoples moved across Europe "
-            "and the Western Roman Empire gave way to kingdoms ruled by their leaders. It opens with the Huns, who drove the "
+            "The Migration Period is the age, conventionally from about 375 to 568, when groups from war bands of a few "
+            "thousand to whole tribal peoples moved across Europe and the Western Roman Empire gave way to kingdoms ruled by their leaders. It opens with the Huns, who drove the "
             "Goths onto the Danube in 376, and closes with the Lombards entering Italy in 568. In between the Goths broke a "
             "Roman army at Adrianople and sacked Rome; Vandals, Alans and Suebi crossed the Rhine and reached Africa; "
             "Burgundians, Franks, Angles and Saxons took lands from Gaul to Britain; Attila was stopped in Gaul and Italy; "
             "and in 476 the last Western emperor was deposed. This map follows each people's route in sixteen steps and "
             "shades the lands they settled."
         ),
-        outcome="By 568 the Western Empire had given way to Gothic, Frankish, Burgundian, Suebic and Vandal kingdoms, and Justinian's reconquests had left Italy half Lombard.",
+        outcome=("The Western Empire gave way to Visigothic, Vandal, Suebic, Burgundian, Frankish and Ostrogothic kingdoms. "
+                 "Justinian's wars destroyed the Vandal and Ostrogothic kingdoms in 533–554, but in 568 the Lombards entered "
+                 "Italy and by 569 held Cividale, Verona and Milan."),
         uncertainty=(
-            "Every route and shaded area is a reconstruction through towns and rivers the sources name; none traces a road. The "
-            "Hunnic route west of the Volga, Alaric's marches, the Visigoths' road to Toulouse and Hispania, the Vandal "
-            "road across Gaul and Spain, the Moroccan coast and the Mediterranean sea lanes, the Burgundian road to "
-            "Sapaudia and the Saxon voyage, Attila's marches, Theodoric's approach and Belisarius' march are conjectural, as "
-            "are the hulls for Gothic Moesia, Vandal Spain, Visigothic Aquitaine, Africa, Kent and Wessex, Franks and Lombards. The "
-            "Rhine crossing is dated 31 December 406 here; the Vandals article says 405, and the Visigothic article 407–409. The "
-            "crossing's place, the Willows, the Isonzo, the Adda and Nedao are uncertain, and the Catalaunian Plains point is the battle "
-            "story's Montgueux crest, 90 km from Wikidata's. Anglo-Saxon dates and numbers are disputed. No `ambient`: the "
-            "settled lands overlap in time."
+            "Every route and shaded area is a reconstruction through towns and rivers the sources name; none traces a road. "
+            "The Rhine crossing is traditionally dated 31 December 406; Michael Kulikowski argues for 405, a dating Anthony "
+            "Birley challenged, and another account spreads it over 407–409. A frozen Rhine is Edward Gibbon's surmise. The "
+            "crossing coalition is put at up to 200,000 people in one account and at 200,000–400,000, some 50,000 of them "
+            "warriors, in another. At Adrianople Peter Heather puts Valens' army at 15,000 and its dead at 10,000–15,000, "
+            "Williams and Friel give 20,000 dead, and another estimate up to 26,000 lost of 40,000. Unattributed modern "
+            "estimates put Theodoric's Ostrogoths at 100,000–200,000, the Lombards of 568 at about 150,000 and the "
+            "Anglo-Saxon migrants at 20,000–200,000. The Vandals held Sicily from 468 to 476 in one account, from 469 to "
+            "477 (Lilybaeum until 491) in another. Belisarius' landing is placed at Caputvada, or 16 km from Carthage. The "
+            "Catalaunian Plains are counted a strategic victory for Aetius' allies, or inconclusive; Sidonius Apollinaris "
+            "reports Burgundians on the Hun side too. The crossing's place, the Willows, the Isonzo, the Adda and Nedao are uncertain; "
+            "the Catalaunian Plains are usually placed near Châlons, but the battle is also called the Battle of Troyes."
         ),
         legend=[
             {"swatch": "#475569", "label": "Roman Empire, East and West", "style": "dot"},
@@ -722,6 +742,7 @@ def build() -> dict:
             {"swatch": "#b91c1c", "label": "Huns", "style": "line"},
             {"swatch": "#16a34a", "label": "Franks and Burgundians", "style": "line"},
             {"swatch": "#7c3aed", "label": "Ostrogoths and Lombards", "style": "line"},
+            {"swatch": "#0f766e", "label": "Odoacer", "style": "line"},
         ],
         sources=[
             {"title": "Migration Period — Wikipedia", "url": "https://en.wikipedia.org/wiki/Migration_Period", "kind": "web"},
@@ -731,9 +752,21 @@ def build() -> dict:
             {"title": "Attila — Wikipedia", "url": "https://en.wikipedia.org/wiki/Attila", "kind": "web"},
             {"title": "Odoacer — Wikipedia", "url": "https://en.wikipedia.org/wiki/Odoacer", "kind": "web"},
             {"title": "Lombards — Wikipedia", "url": "https://en.wikipedia.org/wiki/Lombards", "kind": "web"},
+            {"title": "Huns — Wikipedia", "url": "https://en.wikipedia.org/wiki/Huns", "kind": "web"},
+            {"title": "Alaric I — Wikipedia", "url": "https://en.wikipedia.org/wiki/Alaric_I", "kind": "web"},
+            {"title": "Crossing of the Rhine — Wikipedia", "url": "https://en.wikipedia.org/wiki/Crossing_of_the_Rhine", "kind": "web"},
+            {"title": "Kingdom of the Burgundians — Wikipedia", "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Burgundians", "kind": "web"},
+            {"title": "Anglo-Saxon settlement of Britain — Wikipedia", "url": "https://en.wikipedia.org/wiki/Anglo-Saxon_settlement_of_Britain", "kind": "web"},
+            {"title": "Clovis I — Wikipedia", "url": "https://en.wikipedia.org/wiki/Clovis_I", "kind": "web"},
+            {"title": "Theodoric the Great — Wikipedia", "url": "https://en.wikipedia.org/wiki/Theodoric_the_Great", "kind": "web"},
+            {"title": "Battle of Verona (489) — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Verona_(489)", "kind": "web"},
+            {"title": "Battle of Ad Decimum — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Ad_Decimum", "kind": "web"},
+            {"title": "Gothic War (535–554) — Wikipedia", "url": "https://en.wikipedia.org/wiki/Gothic_War_(535%E2%80%93554)", "kind": "web"},
         ],
         sides=[
-            {"id": "romans", "name": "Roman Empire", "color": "#475569", "polity": {"name": "Western Roman Empire", "wikidata": "Q42834"}},
+            {"id": "romans", "name": "Roman Empire", "color": "#475569", "polity": {"name": "Roman Empire", "wikidata": "Q2277"}},
+            {"id": "byzantines", "name": "Eastern Roman Empire", "color": "#334155", "polity": {"name": "Byzantine Empire", "wikidata": "Q12544"},
+             "commanders": [{"name": "Belisarius", "wikidata": "Q174943", "role": "general"}]},
             {"id": "huns", "name": "Huns", "color": "#b91c1c", "polity": {"name": "Hunnic Empire", "wikidata": "Q10295972"},
              "commanders": [{"name": "Attila", "wikidata": "Q36724", "role": "king of the Huns"}]},
             {"id": "goths", "name": "Goths", "color": "#ca8a04", "polity": {"name": "Goths", "wikidata": "Q42193"},
@@ -747,8 +780,10 @@ def build() -> dict:
             {"id": "anglosaxons", "name": "Angles, Saxons and Jutes", "color": "#be185d"},
             {"id": "franks", "name": "Franks", "color": "#16a34a", "polity": {"name": "Frankish kingdom", "wikidata": "Q146246"},
              "commanders": [{"name": "Clovis I", "wikidata": "Q82339", "role": "king of the Franks"}]},
-            {"id": "ostrogoths", "name": "Ostrogoths and Odoacer", "color": "#7c3aed", "polity": {"name": "Ostrogothic Kingdom", "wikidata": "Q583038"},
-             "commanders": [{"name": "Theodoric the Great", "wikidata": "Q105105", "role": "king"}, {"name": "Odoacer", "wikidata": "Q103333", "role": "king in Italy, 476–493"}]},
+            {"id": "ostrogoths", "name": "Ostrogoths", "color": "#7c3aed", "polity": {"name": "Ostrogothic Kingdom", "wikidata": "Q583038"},
+             "commanders": [{"name": "Theodoric the Great", "wikidata": "Q105105", "role": "king"}]},
+            {"id": "odoacer", "name": "Odoacer's Italy", "color": "#0f766e", "polity": {"name": "Kingdom of Italy (476–493)", "wikidata": "Q3755547"},
+             "commanders": [{"name": "Odoacer", "wikidata": "Q103333", "role": "king in Italy, 476–493"}]},
             {"id": "lombards", "name": "Lombards", "color": "#c026d3", "polity": {"name": "Lombards", "wikidata": "Q130900"},
              "commanders": [{"name": "Alboin", "wikidata": "Q152877", "role": "king"}]},
         ],
@@ -766,11 +801,11 @@ def build() -> dict:
             {"id": "visigoths", "side": "visigoths", "kind": "army", "label": "Visigoths of Toulouse"},
             {"id": "vandal-fleet", "side": "vandals", "kind": "fleet", "label": "Vandal fleet"},
             {"id": "orestes", "side": "romans", "kind": "army", "label": "Orestes' army"},
-            {"id": "odoacer", "side": "ostrogoths", "kind": "army", "label": "Odoacer's army"},
+            {"id": "odoacer", "side": "odoacer", "kind": "army", "label": "Odoacer's army"},
             {"id": "franks", "side": "franks", "kind": "army", "label": "Clovis' Franks"},
             {"id": "ostrogoths", "side": "ostrogoths", "kind": "army", "label": "Theodoric's Ostrogoths"},
-            {"id": "byz-fleet", "side": "romans", "kind": "fleet", "label": "Byzantine fleet"},
-            {"id": "belisarius", "side": "romans", "kind": "army", "label": "Belisarius' army"},
+            {"id": "byz-fleet", "side": "byzantines", "kind": "fleet", "label": "Byzantine fleet"},
+            {"id": "belisarius", "side": "byzantines", "kind": "army", "label": "Belisarius' army"},
             {"id": "lombards", "side": "lombards", "kind": "group", "label": "Lombards"},
         ],
         features=features,

@@ -24,9 +24,9 @@
   ],
   "zoom": 4.2
  },
- "intro": "Wokou means Japanese pirates, but the raiders of the Sea of Japan and the East China Sea were never one people and in the later centuries were often Chinese. This story follows them from the island bases of Tsushima, Iki and the Gotō Islands across roughly four centuries. The early wave hit Korea after the Mongol invasions and was met by gunpowder weapons, a series of expeditions to Tsushima and, in 1443, a trade treaty. The later wave struck the Ming coast in the 1550s, fed by the trade ban, and finally reached Luzon. Routes and raided coasts are schematic reconstructions, not tracks recorded in the sources.",
- "outcome": "Korea quieted after 1443, Ming coastal defence and Japanese pressure ended the Chinese raids, and the wokou vanished by the 17th century.",
- "uncertainty": "All routes and the two raided-coast regions are schematic and conjectural; the sources give provinces and coasts, not tracks. Jinpo is placed at Gunsan by inference. The 1223 opening and the step on the northward drift are undated in the sources used and dated to the span or to 1377 only for sequence. Korean sources put Ōei losses at about 180 and Sō clan records at 2,500. The Philippine step is loosely placed.",
+ "intro": "Wokou means \"Japanese pirates\", but the raiders who struck the coasts of Korea and China from islands in the Sea of Japan and the East China Sea were of various East Asian ethnicities, and in the 16th century mostly non-Japanese. This story follows them from the 13th century to their disappearance by the 17th. The early wokou, based on islands such as Tsushima, Iki and the Gotō Islands, intensified their raids after the Mongol invasions of Japan and were met by Korean gunpowder weapons, three expeditions to Tsushima and, in 1443, a trade treaty. The later wokou, whose major groups were led by Chinese traders cut off by the Ming trade bans, peaked in the Jiajing raids of the 1550s and reached the Philippines.",
+ "outcome": "Wokou activity in Korea declined after the Treaty of Gyehae in 1443; in China it peaked in the 1550s, and Chinese reprisals and Japanese clampdowns saw the wokou disappear by the 17th century.",
+ "uncertainty": "All routes and the two raided-coast regions are schematic reconstructions: provinces, coasts and a few places are recorded, not tracks. Jinpo is placed at the Geum estuary near Gunsan by inference. The History of Goryeo's count of raids begins in 1223, but no first raid is described, and the move north into Chungcheong and Gyeonggi is not dated; it is set at 1377 for sequence. Korean losses in the Ōei Invasion are disputed: the Veritable Records of the Joseon Dynasty give more than 100 killed on 29 June, corrected to 180 in the record of 10 July; Japanese records give 2,500 (attributed both to Sō clan documents and to the later-compiled Taishuu Chronenryaku), and the diary Kanmon Nikki, citing a report by Shōni Mitsusada, more than 3,700 killed by 2 July. Limahong's fort on the Agno River delta is placed at Lingayen, approximately. Who the wokou were is debated: in 1966 Takeo Tanaka proposed that the early wokou were Koreans living on the outlying islands, while Shōsuke Murai's 1988 view that they came from several ethnic groups now prevails; for the later wokou, the History of Ming puts a 1555 raiding party at 30% Japanese, and Censor Du Zhonglu's 1553 memorial at 10% \"barbarian people\", 20% Ryukyuans and the rest from the Fujian and Ningbo areas.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -48,6 +48,26 @@
   {
    "title": "Ōei Invasion - Wikipedia",
    "url": "https://en.wikipedia.org/wiki/%C5%8Cei_Invasion",
+   "kind": "web"
+  },
+  {
+   "title": "Mongol invasions of Japan - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_Japan",
+   "kind": "web"
+  },
+  {
+   "title": "Ashikaga Yoshimitsu - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ashikaga_Yoshimitsu",
+   "kind": "web"
+  },
+  {
+   "title": "Limahong - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Limahong",
+   "kind": "web"
+  },
+  {
+   "title": "1582 Cagayan battles - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/1582_Cagayan_battles",
    "kind": "web"
   }
  ],
@@ -280,16 +300,24 @@
      34.88
     ],
     [
-     128.0596,
-     34.7413
+     128.4,
+     34.55
     ],
     [
-     127.5,
-     34.6
+     127.7,
+     34.3
     ],
     [
-     126.9457,
-     34.7063
+     126.95,
+     34.05
+    ],
+    [
+     126.3,
+     34.1
+    ],
+    [
+     125.8,
+     34.5
     ],
     [
      126.39,
@@ -310,16 +338,28 @@
      34.81
     ],
     [
-     126.2,
-     35.5
+     125.8,
+     34.9
     ],
     [
-     126.737,
-     35.968
+     126.0,
+     35.3
     ],
     [
      126.3,
-     36.7
+     35.85
+    ],
+    [
+     126.1,
+     36.5
+    ],
+    [
+     125.95,
+     36.9
+    ],
+    [
+     126.25,
+     37.2
     ],
     [
      126.5,
@@ -405,71 +445,103 @@
    "id": "route-luzon",
    "kind": "route",
    "route_kind": "campaign",
-   "label": "Raiding in the Philippines",
+   "label": "Limahong's fleet, 1574",
    "line": [
     [
-     120.3,
-     25.0
+     119.9,
+     23.8
     ],
     [
-     120.3,
-     24.125
+     120.0006,
+     23.05
     ],
     [
-     120.3,
-     23.25
+     120.1,
+     22.3
     ],
     [
-     120.3,
-     22.375
+     120.0663,
+     21.5333
     ],
     [
-     120.3,
-     21.5
+     120.033,
+     20.7667
     ],
     [
-     120.6393,
-     20.7152
+     120.0,
+     20.0
     ],
     [
-     120.9751,
-     19.9297
+     119.9328,
+     19.3334
     ],
     [
-     121.3077,
-     19.1437
+     119.8661,
+     18.6667
     ],
     [
-     121.637,
-     18.357
+     119.8,
+     18.0
     ],
     [
-     121.637,
-     18.357
+     119.6494,
+     17.3001
     ],
     [
-     120.9162,
-     17.7798
+     119.5,
+     16.6
     ],
     [
-     120.2,
-     17.2
+     119.5502,
+     15.95
     ],
     [
-     120.2155,
-     16.6105
+     119.6,
+     15.3
     ],
     [
-     120.231,
-     16.021
+     119.8004,
+     14.8751
     ],
     [
-     120.4,
-     15.2
+     120.0,
+     14.45
+    ],
+    [
+     120.6,
+     14.33
     ],
     [
      120.98,
      14.59
+    ],
+    [
+     120.6,
+     14.33
+    ],
+    [
+     120.0,
+     14.55
+    ],
+    [
+     119.7,
+     15.3
+    ],
+    [
+     119.6751,
+     15.925
+    ],
+    [
+     119.65,
+     16.55
+    ],
+    [
+     120.25,
+     16.4
+    ],
+    [
+     120.231,
+     16.021
     ]
    ],
    "active": false,
@@ -599,7 +671,7 @@
    "id": "origins",
    "title": "Raiders from the island belt",
    "time": "13th century",
-   "narrative": "The span opens with the earliest raiding that Korean and Chinese records call wokou, Japanese pirates. The bands came from small islands in the Sea of Japan and East China Sea: Tsushima, Iki and the Gotō Islands off Kyushu, poor places where farming could not carry the people. The word itself is far older, and the crews were never one nation. This opening picture is deliberately schematic: the sources used here give the raiders' home waters and the two coasts they struck, not a dated first raid.",
+   "narrative": "Korean and Chinese records call these raiders wokou, Japanese pirates, a word first recorded for raiders whom Gwanggaeto the Great of Goguryeo defeated in 404. In the 13th century wokou established themselves around Tsushima and raided the Korean mainland; the History of Goryeo records 529 wokou raids between 1223 and 1392. Tsushima had almost no land to cultivate, and its islanders lived by fishing and trading. The early wokou mostly camped on the outlying islands of the Japanese archipelago, and they raided Japanese as well as Chinese and Koreans. The prevailing view, set out by Shōsuke Murai in 1988, is that they came from several ethnic groups rather than one nation.",
    "positions": {
     "wk": {
      "at": [
@@ -645,9 +717,9 @@
      "role": "the raiders"
     },
     {
-     "name": "Joseon",
-     "wikidata": "Q28179",
-     "role": "later target",
+     "name": "Goryeo",
+     "wikidata": "Q28208",
+     "role": "raided kingdom",
      "show": false
     }
    ],
@@ -687,10 +759,6 @@
        34.417
       ],
       [
-       129.117,
-       34.6087
-      ],
-      [
        128.9,
        34.8
       ]
@@ -701,8 +769,8 @@
   {
    "id": "mongols",
    "title": "After the Mongol invasions",
-   "time": "1274 to 1280s",
-   "narrative": "The Mongol invasions of Japan in 1274 and later left the island communities poorer and the coasts of Korea and China worse defended, since both had been drawn into the war. Under those conditions the raiding from Tsushima, Iki and the Gotō Islands grew bolder. The Korean annals later ran the wave together year after year, and the Mongol-era collapse of coast defence is the explanation the sources give for it.",
+   "time": "after 1274 and 1281",
+   "narrative": "Kublai Khan of the Yuan dynasty launched the Mongol invasions of Japan in 1274 and 1281, after Goryeo had submitted as a vassal; both failed. The war significantly reduced the coastal defences of China and Korea, and the people of Tsushima, Iki and the Gotō Islands fell into extreme poverty. For these reasons the wokou gradually stepped up their looting of the Chinese and Korean coasts, and historians date the \"early wokou\" from these invasions.",
    "positions": {
     "wk": {
      "at": [
@@ -760,10 +828,6 @@
        34.417
       ],
       [
-       129.117,
-       34.6087
-      ],
-      [
        128.9,
        34.8
       ],
@@ -779,7 +843,7 @@
    "id": "korea-south",
    "title": "Annual raids on the southern provinces",
    "time": "from about 1350",
-   "narrative": "Korean records call the wokou especially rampant from roughly 1350. They struck Jeolla and Gyeongsang, the southern coast of Korea, almost every year. Then they pushed north into Chungcheong and the Gyeonggi region around the capital. Rice stores, ships and captives were the targets. The raiders moved by sea and river and the line here is a schematic of that northward drift.",
+   "narrative": "According to Korean records, the wokou were particularly rampant from roughly 1350. They invaded the southern provinces of Jeolla and Gyeongsang almost every year, carrying off people and property, and then moved north into the Chungcheong and Gyeonggi areas.",
    "positions": {
     "wk": {
      "at": [
@@ -798,12 +862,24 @@
        34.88
       ],
       [
-       128.9,
-       34.8
+       128.4,
+       34.55
       ],
       [
-       127.5,
-       34.6
+       127.7,
+       34.3
+      ],
+      [
+       126.95,
+       34.05
+      ],
+      [
+       126.3,
+       34.1
+      ],
+      [
+       125.8,
+       34.5
       ],
       [
        126.39,
@@ -846,10 +922,6 @@
        34.417
       ],
       [
-       129.117,
-       34.6087
-      ],
-      [
        128.9,
        34.8
       ],
@@ -858,24 +930,24 @@
        34.88
       ],
       [
-       128.2465,
-       34.7878
+       128.4,
+       34.55
       ],
       [
-       127.8728,
-       34.6945
+       127.7,
+       34.3
       ],
       [
-       127.5,
-       34.6
+       126.95,
+       34.05
       ],
       [
-       127.1306,
-       34.6711
+       126.3,
+       34.1
       ],
       [
-       126.7606,
-       34.7411
+       125.8,
+       34.5
       ],
       [
        126.39,
@@ -943,7 +1015,7 @@
    "id": "north",
    "title": "Raids reach Chungcheong and Gyeonggi",
    "time": "late 14th century",
-   "narrative": "The sources describe the raiding as moving northwards from the southern provinces to Chungcheong and Gyeonggi. Gyeonggi Province, the area around the capital, is named in the account. The date of each thrust is not given, so the step sits in the decades before 1380 and the route up the west coast is reconstructed from the order of provinces named, not traced from the sources.",
+   "narrative": "From the southern provinces the raiders moved north into Chungcheong and Gyeonggi, the area around the Goryeo capital, Gaegyeong. In the reign of King U (1374–1388) there were 378 raids, an average of 27 a year, which threatened not only the south coast but also Gaegyeong itself and reached deep into the interior.",
    "positions": {
     "wk": {
      "at": [
@@ -962,16 +1034,28 @@
        34.81
       ],
       [
-       126.2,
-       35.5
+       125.8,
+       34.9
       ],
       [
-       126.737,
-       35.968
+       126.0,
+       35.3
       ],
       [
        126.3,
-       36.7
+       35.85
+      ],
+      [
+       126.1,
+       36.5
+      ],
+      [
+       125.95,
+       36.9
+      ],
+      [
+       126.25,
+       37.2
       ],
       [
        126.5,
@@ -984,8 +1068,8 @@
    "notes": [
     {
      "at": [
-      126.9,
-      37.0
+      126.6,
+      37.9
      ],
      "text": "Capital region threatened",
      "kind": "event"
@@ -1003,9 +1087,9 @@
    },
    "entities": [
     {
-     "name": "Gyeonggi Province",
-     "wikidata": "Q20937",
-     "role": "the capital region"
+     "name": "Goryeo",
+     "wikidata": "Q28208",
+     "role": "raided kingdom"
     }
    ],
    "features": {
@@ -1017,36 +1101,28 @@
        34.81
       ],
       [
-       126.2954,
-       35.155
+       125.8,
+       34.9
       ],
       [
-       126.2,
-       35.5
-      ],
-      [
-       126.4677,
-       35.7343
-      ],
-      [
-       126.737,
-       35.968
-      ],
-      [
-       126.5922,
-       36.2122
-      ],
-      [
-       126.4466,
-       36.4562
+       126.0,
+       35.3
       ],
       [
        126.3,
-       36.7
+       35.85
       ],
       [
-       126.3995,
-       37.05
+       126.1,
+       36.5
+      ],
+      [
+       125.95,
+       36.9
+      ],
+      [
+       126.25,
+       37.2
       ],
       [
        126.5,
@@ -1063,7 +1139,7 @@
    "id": "jinpo",
    "title": "Guns against the raiders",
    "time": "1380",
-   "narrative": "Goryeo had founded an Office of Gunpowder Weapons in 1377, and the raiders had no such weapons. In 1380 the History of Goryeo records a sea battle at Jinpo, where a hundred warships were sent against the pirates and 334 captives were released. Sorties decreased after that. The office was closed twelve years later, but the gunpowder edge had done its work. Jinpo is placed at the mouth of the Geum river near Gunsan, which is a reconstruction.",
+   "narrative": "Goryeo had founded an Office of Gunpowder Weapons in 1377, and the raiders had no such weapons. The History of Goryeo records sea battles in 1380 in which a hundred warships were sent to Jinpo to rout the pirates there, releasing 334 captives. Wokou sorties decreased thereafter. Gunpowder weapons effectively drove the wokou out, although the office was abolished twelve years after its founding.",
    "positions": {
     "wk": {
      "at": [
@@ -1082,31 +1158,49 @@
    "moves": [
     {
      "unit": "wk",
-     "type": "retreat",
+     "type": "sail",
      "path": [
       [
        126.5,
        37.4
       ],
       [
+       126.25,
+       37.2
+      ],
+      [
+       125.95,
+       36.9
+      ],
+      [
+       126.1,
+       36.5
+      ],
+      [
+       126.3,
+       35.85
+      ],
+      [
        126.737,
        35.968
       ]
-     ]
+     ],
+     "conjectural": true
     },
     {
      "unit": "kr",
      "type": "advance",
      "path": [
       [
-       126.6,
+       126.2,
        35.7
       ],
       [
        126.737,
        35.968
       ]
-     ]
+     ],
+     "conjectural": true
     }
    ],
    "date": {
@@ -1121,9 +1215,9 @@
    },
    "entities": [
     {
-     "name": "Joseon",
-     "wikidata": "Q28179",
-     "role": "successor state",
+     "name": "Goryeo",
+     "wikidata": "Q28208",
+     "role": "sent the fleet to Jinpo",
      "show": false
     }
    ],
@@ -1141,7 +1235,7 @@
    "id": "suppress",
    "title": "Strikes at the islands",
    "time": "1389 and 1396",
-   "narrative": "Before the great expedition, Korea had twice struck at Tsushima. The Ōei Invasion article names a first suppression in February 1389 and a second in December 1396, both meant to end piracy in the strait. They did not. Korean diplomacy ran in parallel: the envoy Jeong Mong-ju went to Japan, where the Kyushu governor Imagawa Sadayo suppressed pirates and sent captured people and property back to Korea.",
+   "narrative": "Before the great expedition, Korea had twice struck at Tsushima. In February 1389 a Goryeo fleet of about 100 ships under General Pak Wi cleared the island of wokou, burned 300 ships and rescued more than 100 Korean prisoners. Raiding waned but did not end after Joseon replaced Goryeo: there were 53 incursions from 1393 to 1397, and in August 1396 a fleet of 120 warships attacked Dongnae in Gyeongsang. A second expedition from December 1396, under Kim Sa-hyeong, Namjae and Yi Mu, was sent to suppress Tsushima and Iki. Diplomacy had been tried earlier: in 1377 the envoy Jeong Mong-ju went to Kyushu, where the governor Imagawa Sadayo defeated many pirate bands and returned captured people and property to Korea.",
    "positions": {
     "kr": {
      "at": [
@@ -1160,12 +1254,40 @@
        35.968
       ],
       [
-       126.5,
-       34.6
+       126.3,
+       35.85
       ],
       [
-       128.6,
+       126.0,
+       35.3
+      ],
+      [
+       125.8,
+       34.9
+      ],
+      [
+       125.8,
        34.5
+      ],
+      [
+       126.3,
+       34.1
+      ],
+      [
+       126.95,
+       34.05
+      ],
+      [
+       127.7,
+       34.3
+      ],
+      [
+       128.4,
+       34.55
+      ],
+      [
+       128.9,
+       34.6
       ],
       [
        129.333,
@@ -1191,9 +1313,15 @@
    },
    "entities": [
     {
+     "name": "Goryeo",
+     "wikidata": "Q28208",
+     "role": "first expedition, 1389",
+     "show": false
+    },
+    {
      "name": "Joseon",
      "wikidata": "Q28179",
-     "role": "launched the raids on Tsushima",
+     "role": "second expedition, 1396",
      "show": true
     },
     {
@@ -1204,7 +1332,7 @@
     {
      "name": "Jeong Mong-ju",
      "wikidata": "Q469423",
-     "role": "Korean envoy"
+     "role": "Korean envoy, 1377"
     }
    ]
   },
@@ -1212,43 +1340,12 @@
    "id": "ningbo1405",
    "title": "Pirates sent to Ningbo",
    "time": "1405",
-   "narrative": "Japan and Ming China also dealt with the problem. In 1405 the shogun Ashikaga Yoshimitsu sent twenty captured pirates to China, where they were boiled in a cauldron at Ningbo. The gesture shows the Japanese central authority acting against the raiders and offering them to the Ming court as part of its dealings with it. It did not end raiding on the Chinese coast, which grew again in the sixteenth century.",
+   "narrative": "In 1405 Ashikaga Yoshimitsu, shogun from 1368 to 1394 and retired from all public offices since 1395, sent 20 captured pirates to China, where they were boiled in a cauldron in Ningbo. In retirement Yoshimitsu received envoys from the Ming court and forged a Sino-Japanese trade agreement that endured for over a century. Wokou raiding continued in Ming China and peaked in the mid-16th century.",
    "positions": {
     "kr": {
      "state": "hidden"
-    },
-    "wk": {
-     "at": [
-      121.549,
-      29.875
-     ]
     }
    },
-   "moves": [
-    {
-     "unit": "wk",
-     "type": "sail",
-     "path": [
-      [
-       129.333,
-       34.417
-      ],
-      [
-       127.0,
-       32.5
-      ],
-      [
-       124.0,
-       30.8
-      ],
-      [
-       121.549,
-       29.875
-      ]
-     ],
-     "conjectural": true
-    }
-   ],
    "date": {
     "year": 1405
    },
@@ -1282,7 +1379,7 @@
    "id": "oei1419",
    "title": "The Ōei Invasion of Tsushima",
    "time": "June to July 1419",
-   "narrative": "General Yi Chongmu sailed from Geoje Island on 19 June 1419 with 227 ships and 17,285 men, the largest operation against the wokou. On 20 June the Koreans seized 129 pirate ships, burned 1,939 houses, killed 114 people and freed 131 Chinese captives. On 29 June more than 100 soldiers were killed, a number later corrected to 180; Sō clan records give 2,500. Worsening weather and losses led the army to withdraw to Geoje on 3 July.",
+   "narrative": "General Yi Chongmu's fleet of 227 ships and 17,285 soldiers sailed from Geoje Island for Tsushima on 19 June 1419, the largest operation against the wokou. According to the Veritable Records of the Joseon Dynasty, on 20 June the Koreans captured 129 wokou ships, burned 1,939 houses, killed 114 people and rescued 131 Chinese captives; on 29 June more than 100 Korean soldiers were killed, a toll the record of 10 July corrected to 180. Japanese records give 2,500 Korean dead, and the diary Kanmon Nikki more than 3,700. The army withdrew to Geoje on 3 July and, after its losses and with the weather worsening, gave up a new landing.",
    "moves": [
     {
      "unit": "kr",
@@ -1300,7 +1397,8 @@
        129.333,
        34.417
       ]
-     ]
+     ],
+     "conjectural": true
     }
    ],
    "date": {
@@ -1354,10 +1452,6 @@
        34.7
       ],
       [
-       129.1668,
-       34.5586
-      ],
-      [
        129.333,
        34.417
       ]
@@ -1369,7 +1463,7 @@
    "id": "gyehae",
    "title": "The Treaty of Gyehae",
    "time": "1443",
-   "narrative": "In 1443 Joseon concluded the Treaty of Gyehae with Sō Sadamori of Tsushima, which gave the Sō clan trade privileges. Raiding along the Korean peninsula calmed down after that. The sources frame it as the end of the early wokou: a licensed trade at Korean ports took the place of the raid, and the Korean problem faded while the Chinese one was about to return.",
+   "narrative": "In 1443 Joseon concluded the Treaty of Gyehae with Sō Sadamori of Tsushima. It provided for the suppression of the wokou and legitimized trade between Tsushima and three Korean ports, allowing 50 Japanese trading ships a year, and it gave the Sō clan a monopoly of Japanese trade with Korea. Wokou activity along the Korean peninsula calmed down, but it continued on the coast of Ming China.",
    "date": {
     "year": 1443
    },
@@ -1407,6 +1501,12 @@
     },
     "route-oei": {
      "active": false
+    },
+    "route-korea": {
+     "active": false
+    },
+    "route-north": {
+     "active": false
     }
    }
   },
@@ -1414,7 +1514,7 @@
    "id": "ningbo1523",
    "title": "The Ningbo incident and the smugglers",
    "time": "1523 to 1540s",
-   "narrative": "After the 1523 Ningbo incident, order collapsed on the offshore islands of Zhejiang and Fujian such as Shuangyu. The Ming ban on private maritime trade shrank the navy and left smuggling to grow, and Chinese traders cut off from legal trade took to it. Officials with ties to the pirates profited, which made central control hard. The sources stress that sixteenth-century wokou were largely Chinese-led.",
+   "narrative": "After the 1523 Ningbo incident, order collapsed on offshore islands of Zhejiang and Fujian such as Shuangyu. The Ming trade bans had outlawed maritime trade and reduced China's navy, which could not combat the growing smuggling, and the wokou came to control the southeastern coast. Although wokou means \"Japanese pirates\", the major groups of the 16th century were led by Chinese traders whose livelihoods the bans had halted. Many Chinese officials had relations with the pirates and profited from the piracy, which made central control difficult.",
    "positions": {
     "wk": {
      "at": [
@@ -1485,80 +1585,36 @@
        32.9
       ],
       [
-       128.7065,
-       32.7481
+       128.2787,
+       32.5569
       ],
       [
-       128.3641,
-       32.5953
+       127.5133,
+       32.2092
       ],
       [
-       128.0229,
-       32.4415
-      ],
-      [
-       127.6828,
-       32.2868
-      ],
-      [
-       127.344,
-       32.1312
-      ],
-      [
-       127.0063,
-       31.9748
-      ],
-      [
-       126.6697,
-       31.8174
-      ],
-      [
-       126.3343,
-       31.6591
+       126.7537,
+       31.8568
       ],
       [
        126.0,
        31.5
       ],
       [
-       125.639,
-       31.3315
+       125.1597,
+       31.1054
       ],
       [
-       125.2793,
-       31.1621
-      ],
-      [
-       124.9209,
-       30.9916
-      ],
-      [
-       124.5638,
-       30.8202
-      ],
-      [
-       124.2079,
-       30.6477
-      ],
-      [
-       123.8533,
-       30.4743
+       124.3264,
+       30.7053
       ],
       [
        123.5,
        30.3
       ],
       [
-       123.1485,
-       30.1589
-      ],
-      [
        122.798,
        30.0169
-      ],
-      [
-       122.4485,
-       29.8739
       ],
       [
        122.1,
@@ -1572,7 +1628,7 @@
    "id": "tanegashima",
    "title": "Wang Zhi and the Portuguese",
    "time": "1543",
-   "narrative": "The Portuguese reached Japan in 1543, landing at Tanegashima in the south. The wokou merchant-mediator Wang Zhi helped them speak to the local lord. Subrahmanyam argues that the pirates also stimulated clandestine private trade on the Fujian and Zhejiang coasts with the Portuguese, which let travellers and Jesuits such as Francis Xavier record information about China in the 1540s and early 1550s.",
+   "narrative": "The Portuguese reached Japan in 1543, landing at Tanegashima in the south. The wokou merchant-mediator Wang Zhi helped them speak to the local lord. The historian Sanjay Subrahmanyam argues that the wokou also stimulated clandestine private trade along the Fujian and Zhejiang coasts between local traders and the Portuguese, which allowed travellers and Jesuit missionaries such as Francis Xavier to record much information about China in the 1540s and early 1550s.",
    "positions": {
     "wk": {
      "at": [
@@ -1591,12 +1647,12 @@
        29.73
       ],
       [
-       127.0,
-       31.0
-      ],
-      [
        124.0,
        30.2
+      ],
+      [
+       127.0,
+       31.0
       ],
       [
        130.981,
@@ -1639,168 +1695,72 @@
        32.9
       ],
       [
-       128.7065,
-       32.7481
+       128.2787,
+       32.5569
       ],
       [
-       128.3641,
-       32.5953
+       127.5133,
+       32.2092
       ],
       [
-       128.0229,
-       32.4415
-      ],
-      [
-       127.6828,
-       32.2868
-      ],
-      [
-       127.344,
-       32.1312
-      ],
-      [
-       127.0063,
-       31.9748
-      ],
-      [
-       126.6697,
-       31.8174
-      ],
-      [
-       126.3343,
-       31.6591
+       126.7537,
+       31.8568
       ],
       [
        126.0,
        31.5
       ],
       [
-       125.639,
-       31.3315
+       125.1597,
+       31.1054
       ],
       [
-       125.2793,
-       31.1621
-      ],
-      [
-       124.9209,
-       30.9916
-      ],
-      [
-       124.5638,
-       30.8202
-      ],
-      [
-       124.2079,
-       30.6477
-      ],
-      [
-       123.8533,
-       30.4743
+       124.3264,
+       30.7053
       ],
       [
        123.5,
        30.3
       ],
       [
-       123.1485,
-       30.1589
-      ],
-      [
        122.798,
        30.0169
-      ],
-      [
-       122.4485,
-       29.8739
       ],
       [
        122.1,
        29.73
       ],
       [
-       122.5001,
-       29.7812
+       123.0786,
+       29.8531
       ],
       [
-       122.9005,
-       29.8313
+       124.0596,
+       29.9691
       ],
       [
-       123.3014,
-       29.8801
+       125.0428,
+       30.0777
       ],
       [
-       123.7026,
-       29.9277
+       126.0281,
+       30.179
       ],
       [
-       124.1042,
-       29.9742
+       127.0153,
+       30.2729
       ],
       [
-       124.5062,
-       30.0193
+       128.0044,
+       30.3594
       ],
       [
-       124.9086,
-       30.0633
+       128.9951,
+       30.4384
       ],
       [
-       125.3113,
-       30.106
-      ],
-      [
-       125.7144,
-       30.1476
-      ],
-      [
-       126.1178,
-       30.1878
-      ],
-      [
-       126.5215,
-       30.2269
-      ],
-      [
-       126.9255,
-       30.2647
-      ],
-      [
-       127.3298,
-       30.3012
-      ],
-      [
-       127.7345,
-       30.3365
-      ],
-      [
-       128.1394,
-       30.3706
-      ],
-      [
-       128.5446,
-       30.4034
-      ],
-      [
-       128.95,
-       30.435
-      ],
-      [
-       129.3557,
-       30.4653
-      ],
-      [
-       129.7617,
-       30.4944
-      ],
-      [
-       130.1679,
-       30.5222
-      ],
-      [
-       130.5744,
-       30.5487
+       129.9874,
+       30.51
       ],
       [
        130.981,
@@ -1813,8 +1773,8 @@
   {
    "id": "jiajing",
    "title": "The Jiajing raids",
-   "time": "1553 to 1556",
-   "narrative": "In the 1550s the Jiajing wokou raids terrorised the Chinese coast. The Jiajing Emperor's court answered with two commanders. Yu Dayou was assigned to defend the coast, and in 1553 the 26-year-old Qi Jiguang became Assistant Regional Military Commissioner and was promoted to full commissioner in Zhejiang about a year later after his successes. Coastal forts built against the raiders survive in Zhejiang and Fujian, among them Pucheng and Chongwu.",
+   "time": "1550s",
+   "narrative": "In the 1550s the Jiajing wokou raids terrorised the coast of China. Two Ming commanders became known for fighting them. Yu Dayou was a general assigned to defend the coast against the wokou. In 1553 the young Qi Jiguang became Assistant Regional Military Commissioner, charged with taking on the wokou attacking the east coast, and on the eve of the following year he was promoted to full commissioner in Zhejiang for his successes. Some of the coastal forts built against the wokou still stand in Zhejiang and Fujian, among them the restored Pucheng and Chongwu fortresses.",
    "positions": {
     "wk": {
      "at": [
@@ -1839,34 +1799,47 @@
        30.574
       ],
       [
-       121.549,
-       29.875
+       123.0,
+       29.6
       ],
       [
-       121.416,
-       28.658
+       122.3,
+       29.1
       ],
       [
-       120.5,
+       121.85,
+       28.5
+      ],
+      [
+       121.0,
        27.2
       ],
       [
-       119.6,
-       25.9
+       120.4,
+       26.0
+      ],
+      [
+       120.05,
+       25.25
+      ],
+      [
+       119.25,
+       24.75
       ],
       [
        118.913,
        24.899
       ]
-     ]
+     ],
+     "conjectural": true
     },
     {
      "unit": "mg",
      "type": "march",
      "path": [
       [
-       121.0,
-       30.35
+       120.6,
+       29.95
       ],
       [
        120.8,
@@ -1883,7 +1856,7 @@
    "date": {
     "year": 1553,
     "end": {
-     "year": 1556
+     "year": 1555
     }
    },
    "camera": {
@@ -1981,80 +1954,36 @@
        29.73
       ],
       [
-       121.8247,
-       29.8028
+       122.3,
+       29.1
       ],
       [
-       121.549,
-       29.875
+       121.85,
+       28.5
       ],
       [
-       121.5155,
-       29.5708
+       121.4225,
+       27.8507
       ],
       [
-       121.4821,
-       29.2665
-      ],
-      [
-       121.449,
-       28.9623
-      ],
-      [
-       121.416,
-       28.658
-      ],
-      [
-       121.2308,
-       28.3669
-      ],
-      [
-       121.0466,
-       28.0755
-      ],
-      [
-       120.8634,
-       27.7839
-      ],
-      [
-       120.6812,
-       27.4921
-      ],
-      [
-       120.5,
+       121.0,
        27.2
       ],
       [
-       120.3184,
-       26.9405
+       120.6984,
+       26.6003
       ],
       [
-       120.1375,
-       26.6807
+       120.4,
+       26.0
       ],
       [
-       119.9576,
-       26.4207
+       120.05,
+       25.25
       ],
       [
-       119.7784,
-       26.1604
-      ],
-      [
-       119.6,
-       25.9
-      ],
-      [
-       119.4272,
-       25.6501
-      ],
-      [
-       119.2551,
-       25.3999
-      ],
-      [
-       119.0837,
-       25.1495
+       119.25,
+       24.75
       ],
       [
        118.913,
@@ -2068,15 +1997,15 @@
    "id": "captives",
    "title": "Captives carried to Kyushu",
    "time": "1556",
-   "narrative": "Zheng Shungong's 1556 report counted 200 to 300 Chinese slaves in Satsuma, treated like cattle for labour. The sources say the wokou took part in human trafficking and slavery in Japan around the 1550s, and that many Japanese suffered the same fate. The step marks the return voyage with the captives and shows that the raid was also a trade in people.",
+   "narrative": "The wokou were involved in human trafficking and slavery in Japan around the 1550s. Zheng Shungong's 1556 report noted 200 to 300 Chinese slaves in Satsuma, a province on the island of Kyushu, treated \"like cattle\" for labour, a fate shared by many Japanese.",
    "positions": {
     "mg": {
      "state": "hidden"
     },
     "wk": {
      "at": [
-      130.981,
-      30.574
+      130.15,
+      31.6
      ]
     }
    },
@@ -2098,11 +2027,25 @@
        28.0
       ],
       [
-       130.981,
-       30.574
+       129.5,
+       31.2
+      ],
+      [
+       130.15,
+       31.6
       ]
      ],
      "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      130.48,
+      31.76
+     ],
+     "text": "Satsuma",
+     "kind": "label"
     }
    ],
    "date": {
@@ -2117,10 +2060,9 @@
    },
    "entities": [
     {
-     "name": "Ming dynasty",
-     "wikidata": "Q9903",
-     "role": "source of the report",
-     "show": true
+     "name": "Satsuma Province",
+     "wikidata": "Q667475",
+     "role": "where the slaves were held"
     }
    ],
    "features": {
@@ -2131,9 +2073,9 @@
   },
   {
    "id": "luzon",
-   "title": "Aparri, Cagayan and Limahong",
-   "time": "1582",
-   "narrative": "The wokou also reached the Philippines. Aparri in northern Luzon became a pirate city-state under their patronage, and in 1582 Spanish soldiers fought them in the Cagayan battles. The Chinese pirate-warlord Limahong tried and failed to take Manila, then set up a temporary pirate state in Caboloan, around Pangasinan, before the Spanish drove him out. Lingayen stands for Pangasinan here, a loose reading of where that state lay.",
+   "title": "Limahong and the Cagayan battles",
+   "time": "1574 to 1582",
+   "narrative": "The wokou also reached the Philippines. In 1574 the Chinese pirate and warlord Limahong twice attempted, and failed, to take the Spanish city of Manila. He then sailed north into Lingayen Gulf and built a fort on the Agno River delta in Pangasinan, a temporary pirate state in Caboloan, until Spanish and Luzon forces besieged it for several months and he escaped. Aparri in northern Luzon was established as a pirate city-state under wokou patronage, and in 1582 the area around it saw the Cagayan battles, in which Spanish soldiers defeated the wokou and forced them to leave.",
    "positions": {
     "wk": {
      "at": [
@@ -2152,12 +2094,24 @@
        24.899
       ],
       [
-       120.3,
-       25.0
+       119.9,
+       23.8
+      ],
+      [
+       120.1,
+       22.3
       ],
       [
        120.3,
-       21.5
+       21.2
+      ],
+      [
+       120.9,
+       18.8
+      ],
+      [
+       121.2,
+       18.7
       ],
       [
        121.637,
@@ -2168,20 +2122,28 @@
     }
    ],
    "date": {
-    "year": 1582
+    "year": 1574,
+    "end": {
+     "year": 1582
+    }
    },
    "camera": {
     "center": [
-     121.5,
-     17.5
+     121.0,
+     17.8
     ],
-    "zoom": 5.4
+    "zoom": 5.2
    },
    "entities": [
     {
      "name": "Limahong",
      "wikidata": "Q706515",
      "role": "Chinese pirate-warlord"
+    },
+    {
+     "name": "1582 Cagayan battles",
+     "wikidata": "Q8348305",
+     "role": "battles near Aparri"
     }
    ],
    "features": {
@@ -2199,148 +2161,100 @@
      "active": true,
      "line": [
       [
-       120.3,
-       25.0
+       119.9,
+       23.8
       ],
       [
-       120.3,
-       24.65
+       120.0006,
+       23.05
       ],
       [
-       120.3,
-       24.3
+       120.1,
+       22.3
       ],
       [
-       120.3,
-       23.95
+       120.0663,
+       21.5333
       ],
       [
-       120.3,
-       23.6
+       120.033,
+       20.7667
       ],
       [
-       120.3,
-       23.25
+       120.0,
+       20.0
       ],
       [
-       120.3,
-       22.9
+       119.9328,
+       19.3334
       ],
       [
-       120.3,
-       22.55
+       119.8661,
+       18.6667
       ],
       [
-       120.3,
-       22.2
+       119.8,
+       18.0
       ],
       [
-       120.3,
-       21.85
+       119.6494,
+       17.3001
       ],
       [
-       120.3,
-       21.5
+       119.5,
+       16.6
       ],
       [
-       120.4362,
-       21.1862
+       119.5502,
+       15.95
       ],
       [
-       120.5717,
-       20.8722
+       119.6,
+       15.3
       ],
       [
-       120.7068,
-       20.5582
+       119.8004,
+       14.8751
       ],
       [
-       120.8412,
-       20.244
+       120.0,
+       14.45
       ],
       [
-       120.9751,
-       19.9297
-      ],
-      [
-       121.1085,
-       19.6154
-      ],
-      [
-       121.2414,
-       19.3009
-      ],
-      [
-       121.3738,
-       18.9864
-      ],
-      [
-       121.5056,
-       18.6717
-      ],
-      [
-       121.637,
-       18.357
-      ],
-      [
-       121.3481,
-       18.1264
-      ],
-      [
-       121.06,
-       17.8955
-      ],
-      [
-       120.7726,
-       17.6641
-      ],
-      [
-       120.4859,
-       17.4322
-      ],
-      [
-       120.2,
-       17.2
-      ],
-      [
-       120.2078,
-       16.9053
-      ],
-      [
-       120.2155,
-       16.6105
-      ],
-      [
-       120.2233,
-       16.3158
-      ],
-      [
-       120.231,
-       16.021
-      ],
-      [
-       120.2875,
-       15.7473
-      ],
-      [
-       120.3438,
-       15.4737
-      ],
-      [
-       120.4,
-       15.2
-      ],
-      [
-       120.5937,
-       14.9968
-      ],
-      [
-       120.787,
-       14.7935
+       120.6,
+       14.33
       ],
       [
        120.98,
        14.59
+      ],
+      [
+       120.6,
+       14.33
+      ],
+      [
+       120.0,
+       14.55
+      ],
+      [
+       119.7,
+       15.3
+      ],
+      [
+       119.6751,
+       15.925
+      ],
+      [
+       119.65,
+       16.55
+      ],
+      [
+       120.25,
+       16.4
+      ],
+      [
+       120.231,
+       16.021
       ]
      ]
     }
@@ -2350,7 +2264,7 @@
    "id": "end",
    "title": "Disappearance by the 17th century",
    "time": "to 1600",
-   "narrative": "The wokou were gone by the seventeenth century. The sources give two causes: Chinese reprisals, and strong clampdowns by the Japanese authorities. They do not give a single date for the end, so this closing step marks the span's last year only. What stayed behind were the coastal forts of Zhejiang and Fujian, the Philippine town of Aparri, and a record in Korean, Chinese and Spanish chronicles.",
+   "narrative": "Chinese reprisals and strong clampdowns on pirates by the Japanese authorities saw the wokou disappear by the 17th century. Some of the coastal forts built against them can still be found in Zhejiang and Fujian, among them the ruins of the Liu'ao Fortress in Fujian.",
    "date": {
     "year": 1600
    },

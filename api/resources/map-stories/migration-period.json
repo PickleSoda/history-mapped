@@ -24,9 +24,9 @@
   ],
   "zoom": 3.9
  },
- "intro": "The Migration Period is the age, conventionally from about 375 to 568, when whole peoples moved across Europe and the Western Roman Empire gave way to kingdoms ruled by their leaders. It opens with the Huns, who drove the Goths onto the Danube in 376, and closes with the Lombards entering Italy in 568. In between the Goths broke a Roman army at Adrianople and sacked Rome; Vandals, Alans and Suebi crossed the Rhine and reached Africa; Burgundians, Franks, Angles and Saxons took lands from Gaul to Britain; Attila was stopped in Gaul and Italy; and in 476 the last Western emperor was deposed. This map follows each people's route in sixteen steps and shades the lands they settled.",
- "outcome": "By 568 the Western Empire had given way to Gothic, Frankish, Burgundian, Suebic and Vandal kingdoms, and Justinian's reconquests had left Italy half Lombard.",
- "uncertainty": "Every route and shaded area is a reconstruction through towns and rivers the sources name; none traces a road. The Hunnic route west of the Volga, Alaric's marches, the Visigoths' road to Toulouse and Hispania, the Vandal road across Gaul and Spain, the Moroccan coast and the Mediterranean sea lanes, the Burgundian road to Sapaudia and the Saxon voyage, Attila's marches, Theodoric's approach and Belisarius' march are conjectural, as are the hulls for Gothic Moesia, Vandal Spain, Visigothic Aquitaine, Africa, Kent and Wessex, Franks and Lombards. The Rhine crossing is dated 31 December 406 here; the Vandals article says 405, and the Visigothic article 407–409. The crossing's place, the Willows, the Isonzo, the Adda and Nedao are uncertain, and the Catalaunian Plains point is the battle story's Montgueux crest, 90 km from Wikidata's. Anglo-Saxon dates and numbers are disputed. No `ambient`: the settled lands overlap in time.",
+ "intro": "The Migration Period is the age, conventionally from about 375 to 568, when groups from war bands of a few thousand to whole tribal peoples moved across Europe and the Western Roman Empire gave way to kingdoms ruled by their leaders. It opens with the Huns, who drove the Goths onto the Danube in 376, and closes with the Lombards entering Italy in 568. In between the Goths broke a Roman army at Adrianople and sacked Rome; Vandals, Alans and Suebi crossed the Rhine and reached Africa; Burgundians, Franks, Angles and Saxons took lands from Gaul to Britain; Attila was stopped in Gaul and Italy; and in 476 the last Western emperor was deposed. This map follows each people's route in sixteen steps and shades the lands they settled.",
+ "outcome": "The Western Empire gave way to Visigothic, Vandal, Suebic, Burgundian, Frankish and Ostrogothic kingdoms. Justinian's wars destroyed the Vandal and Ostrogothic kingdoms in 533–554, but in 568 the Lombards entered Italy and by 569 held Cividale, Verona and Milan.",
+ "uncertainty": "Every route and shaded area is a reconstruction through towns and rivers the sources name; none traces a road. The Rhine crossing is traditionally dated 31 December 406; Michael Kulikowski argues for 405, a dating Anthony Birley challenged, and another account spreads it over 407–409. A frozen Rhine is Edward Gibbon's surmise. The crossing coalition is put at up to 200,000 people in one account and at 200,000–400,000, some 50,000 of them warriors, in another. At Adrianople Peter Heather puts Valens' army at 15,000 and its dead at 10,000–15,000, Williams and Friel give 20,000 dead, and another estimate up to 26,000 lost of 40,000. Unattributed modern estimates put Theodoric's Ostrogoths at 100,000–200,000, the Lombards of 568 at about 150,000 and the Anglo-Saxon migrants at 20,000–200,000. The Vandals held Sicily from 468 to 476 in one account, from 469 to 477 (Lilybaeum until 491) in another. Belisarius' landing is placed at Caputvada, or 16 km from Carthage. The Catalaunian Plains are counted a strategic victory for Aetius' allies, or inconclusive; Sidonius Apollinaris reports Burgundians on the Hun side too. The crossing's place, the Willows, the Isonzo, the Adda and Nedao are uncertain; the Catalaunian Plains are usually placed near Châlons, but the battle is also called the Battle of Troyes.",
  "legend": [
   {
    "swatch": "#475569",
@@ -56,6 +56,11 @@
   {
    "swatch": "#7c3aed",
    "label": "Ostrogoths and Lombards",
+   "style": "line"
+  },
+  {
+   "swatch": "#0f766e",
+   "label": "Odoacer",
    "style": "line"
   }
  ],
@@ -94,6 +99,56 @@
    "title": "Lombards — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Lombards",
    "kind": "web"
+  },
+  {
+   "title": "Huns — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Huns",
+   "kind": "web"
+  },
+  {
+   "title": "Alaric I — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alaric_I",
+   "kind": "web"
+  },
+  {
+   "title": "Crossing of the Rhine — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Crossing_of_the_Rhine",
+   "kind": "web"
+  },
+  {
+   "title": "Kingdom of the Burgundians — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_the_Burgundians",
+   "kind": "web"
+  },
+  {
+   "title": "Anglo-Saxon settlement of Britain — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Anglo-Saxon_settlement_of_Britain",
+   "kind": "web"
+  },
+  {
+   "title": "Clovis I — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Clovis_I",
+   "kind": "web"
+  },
+  {
+   "title": "Theodoric the Great — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Theodoric_the_Great",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Verona (489) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Verona_(489)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Ad Decimum — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Ad_Decimum",
+   "kind": "web"
+  },
+  {
+   "title": "Gothic War (535–554) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gothic_War_(535%E2%80%93554)",
+   "kind": "web"
   }
  ],
  "sides": [
@@ -102,9 +157,25 @@
    "name": "Roman Empire",
    "color": "#475569",
    "polity": {
-    "name": "Western Roman Empire",
-    "wikidata": "Q42834"
+    "name": "Roman Empire",
+    "wikidata": "Q2277"
    }
+  },
+  {
+   "id": "byzantines",
+   "name": "Eastern Roman Empire",
+   "color": "#334155",
+   "polity": {
+    "name": "Byzantine Empire",
+    "wikidata": "Q12544"
+   },
+   "commanders": [
+    {
+     "name": "Belisarius",
+     "wikidata": "Q174943",
+     "role": "general"
+    }
+   ]
   },
   {
    "id": "huns",
@@ -211,7 +282,7 @@
   },
   {
    "id": "ostrogoths",
-   "name": "Ostrogoths and Odoacer",
+   "name": "Ostrogoths",
    "color": "#7c3aed",
    "polity": {
     "name": "Ostrogothic Kingdom",
@@ -222,7 +293,18 @@
      "name": "Theodoric the Great",
      "wikidata": "Q105105",
      "role": "king"
-    },
+    }
+   ]
+  },
+  {
+   "id": "odoacer",
+   "name": "Odoacer's Italy",
+   "color": "#0f766e",
+   "polity": {
+    "name": "Kingdom of Italy (476–493)",
+    "wikidata": "Q3755547"
+   },
+   "commanders": [
     {
      "name": "Odoacer",
      "wikidata": "Q103333",
@@ -328,7 +410,7 @@
   },
   {
    "id": "odoacer",
-   "side": "ostrogoths",
+   "side": "odoacer",
    "kind": "army",
    "label": "Odoacer's army"
   },
@@ -346,13 +428,13 @@
   },
   {
    "id": "byz-fleet",
-   "side": "romans",
+   "side": "byzantines",
    "kind": "fleet",
    "label": "Byzantine fleet"
   },
   {
    "id": "belisarius",
-   "side": "romans",
+   "side": "byzantines",
    "kind": "army",
    "label": "Belisarius' army"
   },
@@ -1676,7 +1758,7 @@
    "id": "huns-route",
    "kind": "route",
    "route_kind": "migration",
-   "label": "Huns west of the Volga",
+   "label": "Huns into the Pontic steppe",
    "side": "huns",
    "line": [
     [
@@ -3611,7 +3693,7 @@
    "kind": "route",
    "route_kind": "campaign",
    "label": "Odoacer to Ravenna, 476",
-   "side": "ostrogoths",
+   "side": "odoacer",
    "line": [
     [
      9.6948,
@@ -3892,7 +3974,7 @@
    "kind": "route",
    "route_kind": "voyage",
    "label": "Belisarius' fleet to Africa, 533",
-   "side": "romans",
+   "side": "byzantines",
    "line": [
     [
      28.976,
@@ -4011,7 +4093,7 @@
    "kind": "route",
    "route_kind": "campaign",
    "label": "Belisarius in Italy, 535–540",
-   "side": "romans",
+   "side": "byzantines",
    "line": [
     [
      15.2833,
@@ -4258,7 +4340,7 @@
    "id": "huns-and-goths",
    "title": "The Huns and the Danube",
    "time": "375–376",
-   "narrative": "By about 370 the Huns, a nomadic people from east of the Volga, had reached that river and begun to push the Alans and Goths of the Pontic steppe westward. In the summer of 376 two Gothic peoples stood on the lower Danube asking Rome for refuge: the Thervings of Fritigern and Alavivus, and the Greuthungi of Alatheus and Saphrax. Estimates of their number run from some 90,000 to 200,000 people. Valens, who was far away in Antioch preparing a Persian campaign, let the Thervings in and settled them in Thrace; Roman boats and troops barred the Greuthungi and the elder chief Athanaric. Many of the crossing Thervings drowned.",
+   "narrative": "By 370 the Huns, nomads first reported east of the Volga, had arrived on that river; invading the Pontic steppe, they conquered the Alans and most of the Greuthungi and set the Goths moving west. In the summer of 376 two Gothic peoples stood on the lower Danube asking Rome for refuge: the Thervings of Fritigern and Alavivus, and the Greuthungi of Alatheus and Saphrax. Eunapius put their number at 200,000 with their families; the Cambridge Ancient History places modern estimates at around 90,000. Valens, who was far away in Antioch preparing a Persian campaign, let the Thervings in, with leave to settle in Thrace; the Therving leader Athanaric was refused, and Roman troops and ships barred the river to the Greuthungi. Many of the crossing Thervings drowned.",
    "positions": {
     "huns": {
      "at": [
@@ -4299,7 +4381,7 @@
        47.017986
       ]
      ],
-     "label": "west of the Volga by c. 370",
+     "label": "into the Pontic steppe, 370s",
      "conjectural": true
     },
     {
@@ -4384,9 +4466,9 @@
      "role": "Therving leader"
     },
     {
-     "name": "Byzantine Empire",
-     "wikidata": "Q12544",
-     "role": "Roman East",
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "Valens ruled the East",
      "show": true
     }
    ],
@@ -4606,7 +4688,7 @@
    "id": "revolt",
    "title": "Marcianopolis and the Willows",
    "time": "376–377",
-   "narrative": "The refugees were left hungry on the south bank, and at Marcianopolis the Roman commander Lupicinus had the escort of Fritigern killed at a banquet. The Thervings rose in revolt, and the Greuthungi, whom the Romans no longer held back, crossed the Danube to join them, along with some Alans and Huns. In 377 the Goths fought the Romans to a bloody draw at the Willows, near the Black Sea, and spread over Thrace plundering. Valens, held in the east by an Arab revolt, blamed his commander Traianus and replaced him.",
+   "narrative": "The refugees were left hungry on the south bank while the officials of the Roman commander Lupicinus sold off their food. When Lupicinus moved the Thervings south to Marcianopolis he pulled out the troops guarding the Danube, and the Greuthungi crossed behind them. At a banquet in Marcianopolis Lupicinus had Fritigern's escort killed; the Thervings rose in revolt and the Greuthungi joined them at once. In 377 the Goths fought the Romans to a bloody draw at the Willows, near Marcianopolis; penned in by forts in the Haemus passes, they took Huns and Alans into their pay, and when the Romans gave up the blockade they raided as far as the Rhodope and the Hellespont. Valens, kept in the east by a Saracen uprising, later demoted his commander Traianus for the draw.",
    "positions": {
     "huns": {
      "state": "hidden"
@@ -4682,9 +4764,9 @@
      "role": "crossed the Danube"
     },
     {
-     "name": "Byzantine Empire",
-     "wikidata": "Q12544",
-     "role": "Roman East",
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "Valens ruled the East",
      "show": true
     }
    ],
@@ -4772,7 +4854,7 @@
    "id": "adrianople",
    "title": "Adrianople and the peace of 382",
    "time": "9 August 378 – 3 October 382",
-   "narrative": "In the summer of 378 Valens came back from the east and marched out of Constantinople to destroy the Goths. On 9 August the Roman army met Fritigern's Goths and their Alan allies near Adrianople and was cut to pieces; perhaps two thirds of some 15,000 Romans fell, and Valens died with them. Theodosius, made emperor in January 379, wore the Goths down, and on 3 October 382 a treaty let them settle as federates in Scythia and Moesia under their own leaders, the first barbarian people to hold land inside the Empire unbroken.",
+   "narrative": "In the summer of 378 Valens came back from the east and marched out of Constantinople to destroy the Goths. On 9 August the Roman army met Fritigern's Goths and their Alan allies near Adrianople and was cut to pieces; two thirds of the Eastern Roman army lay dead on the field, and Valens died with them. Theodosius, made emperor on 19 January 379, could not defeat the Goths: his new army melted away, and Western generals drove them back into Thrace by 381. On 3 October 382 a treaty let them settle as federates in Scythia and Moesia under their own authority and without being dispersed, a break with Roman practice.",
    "positions": {
     "goths": {
      "at": [
@@ -4900,9 +4982,9 @@
      "role": "Valens' base"
     },
     {
-     "name": "Byzantine Empire",
-     "wikidata": "Q12544",
-     "role": "Roman East",
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "Valens ruled the East",
      "show": true
     }
    ],
@@ -5018,7 +5100,7 @@
    "id": "alaric-italy",
    "title": "Alaric invades Italy",
    "time": "c. 401–403",
-   "narrative": "Alaric, king of the Goths who held Moesia since Theodosius' day, had served in the Roman army and then left it, disappointed, after losing many men for little reward. Eastern and Western courts played him against each other, and in the spring of 402, probably desperate for provisions, he led his people into Italy. The Western general Stilicho fought him at Pollentia in the north-west that April, and the Goths returned across the Alps. The Western court moved to Ravenna, safe behind marsh and sea.",
+   "narrative": "Alaric, king of the Goths who held Moesia since Theodosius' day, had served in the Roman army and then left it, disappointed, after losing many men for little reward. The rivalry of the Eastern and Western courts worked to his advantage, and in the spring of 402 (by Michael Kulikowski's dating; perhaps late 401) he led his people into Italy, probably, Thomas Burns suggests, for want of provisions. The Western general Stilicho beat him, by Claudian's account, at Pollentia on Easter Sunday and again at Verona, then let the Goths withdraw into Pannonia. The Western court moved to Ravenna, safe behind its marshes.",
    "positions": {
     "goths": {
      "state": "hidden"
@@ -5082,7 +5164,7 @@
       7.596955,
       44.969796
      ],
-     "text": "Pollentia, April 402",
+     "text": "Pollentia, Easter 402",
      "kind": "clash"
     }
    ],
@@ -5330,9 +5412,9 @@
   },
   {
    "id": "rhine",
-   "title": "Over the frozen Rhine",
+   "title": "Across the Rhine",
    "time": "31 December 406 – 409",
-   "narrative": "While the West fought Alaric, the Rhine frontier gave way. On the last day of 406, perhaps over the ice, Vandals of the Hasdingi and Silingi, Alans and Suebi crossed into Gaul in a coalition estimated at up to 200,000 people. Franks fought them first and the Hasdingi king Godigisel fell; the invaders then plundered Gaul from end to end, and on 13 October 409 crossed the Pyrenees. In Hispania the Hasdingi and part of the Suebi took Gallaecia in the north-west, the Silingi Baetica, and the Alans the middle and east.",
+   "narrative": "While the West fought Alaric, the Rhine frontier gave way. On the last day of 406, perhaps over the ice, Vandals of the Hasdingi and Silingi, Alans and Suebi crossed into Gaul. Franks fought the Vandals and the Hasdingi king Godigisel fell, until the Alans came to their rescue; the invaders then plundered Gaul, and on 13 October 409 crossed the Pyrenees. In Hispania the Romans gave the Hasdingi land in the north-west and the Silingi Baetica in the south, and the Alans Lusitania in the west and the region of Carthago Nova; the Suebi held part of Gallaecia.",
    "positions": {
     "alaric": {
      "state": "hidden"
@@ -5484,7 +5566,7 @@
       8.903216,
       49.729724
      ],
-     "text": "Franks beaten; ~20,000 Vandals fall, Godigisel with them",
+     "text": "Franks beaten; Frigeridus: ~20,000 Vandals fall, Godigisel with them",
      "kind": "clash"
     }
    ],
@@ -5529,7 +5611,7 @@
     {
      "name": "Godigisel",
      "wikidata": "Q313064",
-     "role": "Hasdingi king, died at the Rhine"
+     "role": "Hasdingi king, died fighting the Franks"
     },
     {
      "name": "Gunderic",
@@ -5969,8 +6051,8 @@
   {
    "id": "sack-of-rome",
    "title": "Three days in Rome",
-   "time": "407 – 27 August 410",
-   "narrative": "In 407 Alaric stood in Noricum and bought off a new invasion with 4,000 pounds of Roman gold, a bargain that ruined Stilicho at court. When the Gothic commander Sarus attacked his camp in 408 Alaric took it for Ravenna's bad faith and marched on Rome for the third time. On 24 August 410 his Goths entered the city and plundered it for three days; the emperor Honorius was safe in Ravenna. Alaric spared those who took shelter in churches. He was probably after food and pay rather than loot, but the shock rang through the Empire.",
+   "time": "407 – August 410",
+   "narrative": "In 407 Alaric stood in Noricum and demanded 4,000 pounds of gold to call off a new invasion; Stilicho paid it, and the bargain fatally weakened his standing at court. Stilicho was killed after a coup in 408. Alaric blockaded Rome that September and besieged it again in late 409, and when Sarus, a hereditary enemy, attacked his men, he took it for Ravenna's bad faith and marched on Rome a third and final time. On 24 August 410 his Goths entered the city and plundered it for three days; the emperor Honorius was safe in Ravenna. Christian writers record that Alaric ordered those who took shelter in a church to be spared. Patrick Geary holds that he came for food rather than booty; Michael Kulikowski writes that the Goths stripped the city of the wealth of centuries. The fall of Rome shook the Roman world.",
    "positions": {
     "vandals": {
      "state": "hidden"
@@ -6037,7 +6119,7 @@
       13.026589,
       42.055198
      ],
-     "text": "24–27 August 410: three days of plunder",
+     "text": "From 24 August 410: three days of plunder",
      "kind": "capture"
     }
    ],
@@ -6060,7 +6142,7 @@
     {
      "name": "Sack of Rome (410)",
      "wikidata": "Q1463845",
-     "role": "24–27 August 410"
+     "role": "from 24 August 410, three days"
     },
     {
      "name": "Alaric I",
@@ -6210,7 +6292,7 @@
    "id": "visigoths-aquitaine",
    "title": "From Consentia to the Garonne",
    "time": "410–418",
-   "narrative": "Three days after the sack Alaric marched south to cross to Sicily, but a storm wrecked his ships. He died of fever in early 411 at Consentia and, the story goes, was buried in the bed of the Busento. His brother-in-law Athaulf led the Visigoths out of Italy into Gaul, took Narbonne and Toulouse in 413 and married the emperor's sister Galla Placidia. Rome then used the Visigoths against the Vandals, Alans and Suebi: in 418 Wallia was given land in the Garonne valley and the Goths settled around Toulouse, a kingdom in all but name.",
+   "narrative": "Three days after the sack Alaric marched south to cross to Sicily, but a storm wrecked his ships. He died, probably of fever, in the early months of 411 at Consentia and, the story goes, was buried in the bed of the Busento. His brother-in-law Athaulf led the Visigoths out of Italy into Gaul, took Narbonne and Toulouse in 413 and married the emperor's sister Galla Placidia. Rome then used the Visigoths against the Vandals, Alans and Suebi: in 418 Wallia was given land in the Garonne valley and the Goths settled around Toulouse, a kingdom in all but name.",
    "positions": {
     "vandals": {
      "state": "ready"
@@ -6767,7 +6849,7 @@
    "id": "vandals-africa",
    "title": "The Vandals reach Africa",
    "time": "429 – 19 October 439",
-   "narrative": "In 429, under their new king Gaiseric, the Vandals and the Alans left Hispania for the Maghreb, some 80,000 people by Procopius' reckoning with an army of perhaps 15,000 to 20,000. They advanced eastward along the coast, beat the Roman general Bonifacius, and besieged Hippo Regius, where Saint Augustine died in August 430. A treaty of 435 gave them Mauretania and western Numidia. In 439 Gaiseric broke it, and on 19 October the Vandals entered Carthage unopposed while its people were at the races.",
+   "narrative": "In 429, under their new king Gaiseric, the Vandals and the Alans left Hispania for the Maghreb, some 80,000 people by Procopius' reckoning, with an army Peter Heather puts at 15,000 to 20,000. They advanced eastward along the coast, beat the Roman general Bonifacius, and besieged Hippo Regius, where Saint Augustine died in August 430. A treaty of 435 gave them Mauretania and western Numidia. In 439 Gaiseric broke it, and on 19 October the Vandals entered Carthage unopposed while its people were at the races.",
    "positions": {
     "alaric": {
      "state": "hidden"
@@ -7195,8 +7277,8 @@
   {
    "id": "burgundians-saxons",
    "title": "Burgundians and Saxons",
-   "time": "443 – c. 450",
-   "narrative": "In the north-west two more peoples took ground. The Burgundians, who had crossed the Rhine before 409 and become Roman federates, were mauled by Romans and Huns in 436; in 443 the survivors were given Sapaudia, around Geneva and Neuchâtel, to share with its people. Across the North Sea, Roman Britain lacked a government and the Saxon soldiers it had long hired were joined by larger bands. Bede, writing three centuries later, tells of Hengist and Horsa and of Angles, Saxons and Jutes arriving from about 450.",
+   "time": "441 – c. 450",
+   "narrative": "In the north-west two more peoples took ground. The Burgundians, who had crossed the Rhine before 409 and become Roman federates, were slaughtered by Romans and Huns in 436; in 443, by the account of the Gallic Chronicle of 452, the survivors were given Sapaudia, around Geneva and Neuchâtel, to share with its people. Across the North Sea, Roman rule in Britain had ended, and the Germanic soldiers it had recruited were joined by larger numbers; the same chronicle reports for 441 that the British provinces had passed, across a wide area, to the rule of the Saxons. Gildas tells of a vain British appeal to \"Agitius thrice consul\", usually read as Aetius, which would date it between 445 and 453; Bede, writing much later, tells of Hengist and Horsa and then of a bigger fleet of Angles, Saxons and Jutes.",
    "positions": {
     "vandals": {
      "state": "hidden"
@@ -7277,7 +7359,7 @@
     }
    ],
    "date": {
-    "year": 443,
+    "year": 441,
     "end": {
      "year": 450
     }
@@ -7299,7 +7381,7 @@
     {
      "name": "Anglo-Saxon settlement of Britain",
      "wikidata": "Q3435247",
-     "role": "from the mid fifth century"
+     "role": "fifth century"
     },
     {
      "name": "Gundobad",
@@ -7534,7 +7616,7 @@
    "id": "catalaunian",
    "title": "Attila in Gaul",
    "time": "April – 20 June 451",
-   "narrative": "Attila's Hunnic empire had become the strongest power north of the Danube. In 450 he claimed Honoria, the emperor's sister, and half the West as her dowry, and in 451 he led Gepids, Ostrogoths, Rugians, Alans and other subjects into Gaul, taking Metz on 7 April and threatening Strasbourg, Reims, Troyes and Orléans. Aetius gathered Franks, Burgundians and Celts, and persuaded the Visigoth king Theodoric to join him. They reached Orléans first, then caught the Huns near Catalaunum. Theodoric fell in the fighting; the Romans and Visigoths held the field and Attila turned back.",
+   "narrative": "Attila now ruled a vast Hunnic empire on the Danubian frontier. In 450 he claimed Honoria, the emperor's sister, and half the West as her dowry, and in 451 he led Gepids, Ostrogoths, Rugians, Alans and other subjects into Gaul, taking Metz on 7 April and Strasbourg; Reims was attacked and Troyes threatened, and he advanced on Orléans. Aetius gathered Franks, Burgundians and Celts, and a mission by Avitus brought the Visigoth king Theodoric into the alliance. They reached Orléans ahead of Attila and turned him back, then caught the Huns at a place usually assumed to be near Catalaunum. Theodoric fell in the fighting; the battle is commonly counted a strategic victory for the Visigoths and Romans, and Attila retreated.",
    "positions": {
     "anglosaxons": {
      "state": "hidden"
@@ -7976,7 +8058,7 @@
    "id": "attila-italy",
    "title": "Attila in Italy",
    "time": "452–454",
-   "narrative": "Attila came back the next year to press Honoria's claim, this time into Italy. He razed Aquileia so thoroughly that its site was hard to recognise afterwards, and refugees fleeing the Huns settled the lagoon islands that became Venice. Aetius, too weak to fight, harried the column. Disease and hunger may have hit the Hunnic camp. Pope Leo I and two imperial envoys met Attila near Mantua, on the Mincio, and he withdrew; he died in 453. Within a year the Huns lost their empire in a fight with their subjects, usually placed at the Nedao.",
+   "narrative": "Attila came back the next year to press Honoria's claim, this time into Italy. He razed Aquileia so thoroughly that its site was hard to recognise afterwards, and refugees fleeing the Huns settled the lagoon islands that became Venice. Aetius, too weak to fight, harried the column. Disease and hunger may have hit the Hunnic camp. Pope Leo I and two imperial envoys met Attila near Mantua, on the Mincio, and he withdrew; he died in 453. In 454 the Huns fought their former vassals at the Nedao, in Pannonia, and lost much of their empire.",
    "positions": {
     "aetius": {
      "state": "hidden"
@@ -8026,7 +8108,7 @@
        45.210959
       ]
      ],
-     "label": "Aquileia razed; halted at the Mincio",
+     "label": "Aquileia razed; met by Leo on the Mincio",
      "conjectural": true
     }
    ],
@@ -8208,7 +8290,7 @@
    "id": "end-of-the-west",
    "title": "The last emperor",
    "time": "455 – 4 September 476",
-   "narrative": "In June 455 Vandal ships from Carthage took Rome and plundered it for two weeks; they occupied Sicily from 468 until they ceded it to Odoacer in 476. In Gaul and Hispania Euric of Toulouse took Mérida, then Tarraconensis, and by 476 held the land to the Loire and the Rhône. In 476 Odoacer, a soldier of the German federates, was proclaimed king after their request for land was refused by Orestes, who was killed at Piacenza. Odoacer took Ravenna and on 4 September deposed the boy emperor Romulus Augustulus; the Senate sent the Western regalia to Constantinople.",
+   "narrative": "In June 455 Vandal ships from Carthage took Rome and plundered it for two weeks; later they held Sicily, until Odoacer induced them to cede it. In Gaul and Hispania Euric of Toulouse took Mérida, then Tarraconensis, and by 476 held the land to the Loire and the Rhône. In 476 Odoacer, a soldier of the German federates, was proclaimed king after their request for land was refused by Orestes, who was killed at Piacenza. Odoacer took Ravenna and on 4 September deposed the boy emperor Romulus Augustulus; the Senate sent the Western regalia to Constantinople.",
    "positions": {
     "huns": {
      "state": "hidden"
@@ -8459,7 +8541,7 @@
    "id": "franks",
    "title": "Clovis and the Franks",
    "time": "486–507",
-   "narrative": "The Salian Franks had held lands on the lower Rhine with Roman permission since 358, and under Chlodio about 430 pushed to Tournai, Cambrai and the Somme. In 486 Clovis, who had succeeded his father Childeric five years earlier, beat the Roman commander Syagrius at Soissons and ended the last Roman rump state in Gaul; Paris held out for years, then became his capital. In 507 he marched against the Visigoths of Toulouse and won at Vouillé, where king Alaric II fell. Visigothic power in Gaul north of the Pyrenees was over, apart from the Mediterranean coast.",
+   "narrative": "The Salian Franks had held lands on the lower Rhine with Roman permission since 358, and under Chlodio about 430 pushed to Tournai, Cambrai and the Somme. In 486 Clovis, who had succeeded his father Childeric in 481, beat the Roman commander Syagrius at Soissons and ended the last Roman rump state in Gaul; Paris held out for years, then became his capital. In 507 he marched against the Visigoths of Toulouse and won at Vouillé, where king Alaric II fell. Visigothic power in Gaul north of the Pyrenees was over, apart from the Mediterranean coast.",
    "positions": {
     "vandal-fleet": {
      "state": "hidden"
@@ -8875,7 +8957,7 @@
    "id": "theodoric",
    "title": "Theodoric takes Italy",
    "time": "28 August 489 – March 493",
-   "narrative": "Born in Pannonia, Theodoric the Amal spent his boyhood as a hostage at Constantinople and returned to lead the Ostrogoths, who now numbered perhaps 100,000 to 200,000. With the emperor Zeno promising him Italy, he led them across the Julian Alps in 489 and beat Odoacer on the Isonzo on 28 August and at Verona on 30 September, then again on the Adda on 11 August 490. Odoacer held out in Ravenna, under siege until 5 March 493; he died ten days later, and Theodoric became master of Italy.",
+   "narrative": "Born in Pannonia, Theodoric the Amal spent his boyhood as a hostage at Constantinople and returned to lead the Ostrogoths. With the emperor Zeno promising him Italy, he led them across the Julian Alps in 489 and beat Odoacer on the Isonzo on 28 August and at Verona on 30 September, then again on the Adda on 11 August 490. Odoacer held out in Ravenna, under siege until 5 March 493; ten days later Theodoric killed him at a shared meal and became master of Italy.",
    "positions": {
     "franks": {
      "state": "hidden"
@@ -9006,7 +9088,7 @@
     {
      "name": "Odoacer",
      "wikidata": "Q103333",
-     "role": "beaten, besieged, died 493"
+     "role": "beaten, besieged, killed by Theodoric 493"
     },
     {
      "name": "Battle of Verona (489)",
@@ -9231,7 +9313,7 @@
    "id": "justinian",
    "title": "Justinian's reconquest",
    "time": "533–554",
-   "narrative": "From Constantinople Justinian set out to win back the West. In 533 Belisarius landed unopposed some sixteen kilometres from Carthage; the Vandals lost at Ad Decimum on 13 September and again at Tricamarum on 15 December, and their kingdom fell by March 534. The Gothic War followed from 535: Belisarius took Sicily, Naples, Rome and in 540 Ravenna, then Totila's Gothic revival was beaten down by Narses. When it ended in 554 Italy was devastated and some northern cities held out until 562, a victory for Constantinople that it could hardly afford.",
+   "narrative": "From Constantinople Justinian set out to win back the West. In 533, with much of the Vandal army and fleet away in Sardinia, Belisarius landed in Africa unopposed and advanced on Carthage; the Vandals lost at Ad Decimum on 13 September and again at Tricamarum on 15 December, and in 534 Gelimer surrendered, ending their kingdom. The Gothic War followed from 535: Belisarius took Sicily, Naples, Rome and in 540 Ravenna, then Totila's Gothic revival was beaten down by Narses. When it ended in 554 Italy was devastated and some northern cities held out until 562, a victory for Constantinople that it could hardly afford.",
    "positions": {
     "odoacer": {
      "state": "hidden"
@@ -9313,7 +9395,7 @@
        36.711041
       ]
      ],
-     "label": "533: landing near Carthage",
+     "label": "533: to Africa",
      "conjectural": true
     },
     {
@@ -9451,7 +9533,7 @@
     {
      "name": "Ostrogothic Kingdom",
      "wikidata": "Q583038",
-     "role": "ended 553–554",
+     "role": "conquered by 554",
      "show": true
     }
    ],
@@ -9736,7 +9818,7 @@
    "id": "lombards",
    "title": "The Lombards enter Italy",
    "time": "Spring 568 – 569",
-   "narrative": "The Lombards had left the Elbe for the middle Danube, entered Roman Pannonia in 546–547 and with the Avars broke the Gepids in 567. Fearing their Avar allies, Alboin led them into Italy in spring 568 with their families and peoples who joined them, among them at least 20,000 Saxon warriors; the total is estimated at some 150,000. Cividale fell first, in 569, and Alboin made it a duchy for his nephew Gisulf. Vicenza, Verona and Brescia followed, then Milan in summer. The exhausted Byzantine garrison held only coastal cities, and Italy was split.",
+   "narrative": "The Lombards had left the Elbe for the middle Danube, entered Roman Pannonia in 546–547 and with the Avars broke the Gepids in 567. Fearing their Avar allies, Alboin led them into Italy in spring 568 with their families and peoples who joined them, among them at least 20,000 Saxon warriors and their families. Cividale fell first, in 569, and Alboin made it a duchy for his nephew Gisulf. Vicenza, Verona and Brescia followed, then Milan in the summer of 569. The small Byzantine army could do almost nothing, and the exarch Longinus could defend only the coastal cities the fleet could supply.",
    "positions": {
     "byz-fleet": {
      "state": "hidden"

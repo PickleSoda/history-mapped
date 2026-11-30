@@ -25,9 +25,9 @@
   ],
   "zoom": 4.6
  },
- "intro": "Around 1200 BC the eastern Mediterranean lost most of its Late Bronze Age order. Egyptian temple\n        inscriptions name a string of peoples who came by land and sea: Sherden, Shekelesh, Lukka, Ekwesh, Teresh,\n        Peleset, Tjeker, Denyen and Weshesh. This story follows the written trail from a Libyan coalition at the\n        Delta in about 1208 BC, through the letters of doomed Ugarit, to Ramesses III's victories at Djahy and in\n        the Nile mouths. The name Sea Peoples is a modern coinage, and many of the groups moved by land. The\n        story starts in the first year the sources can date, though the span begins earlier.",
+ "intro": "Around 1200 BC the eastern Mediterranean lost most of its Late Bronze Age order. Egyptian temple\n        inscriptions name a string of peoples who came by land and sea: Sherden, Shekelesh, Lukka, Ekwesh, Teresh,\n        Peleset, Tjeker, Denyen and Weshesh. This story follows the written trail from a Libyan coalition at the\n        Delta in about 1208 BC, through the letters of doomed Ugarit, to Ramesses III's victories at Djahy and in\n        the Nile mouths. The name Sea Peoples is a modern coinage, and most of the groups appear to have travelled\n        by land. Earlier still, Ramesses II claimed to have defeated Sherden raiders on Egypt's coast in his second\n        year.",
  "outcome": "Ramesses III halted the invasion at Egypt's frontier, while the Hittite empire, Ugarit and other coastal states did not survive.",
- "uncertainty": "Every march and voyage is reconstructed, as are the Libyan and western Anatolian starting\n        points, the Perire battlefield, the Djahy field (a regional point), the Delta fleet approach and the regions\n        marked. The sources disagree on the date of Ramesses III's Year 8 (about 1179, 1178 or 1175 BC), on whether\n        the Year 5 and Year 8 accounts describe one campaign, and on whether the Sea Peoples caused the collapse or\n        were part of it. Egyptian claims of numbers and victories come from royal inscriptions.",
+ "uncertainty": "Every march, voyage, starting point, battlefield and area is reconstructed. Ramesses III's\n        Year 8 is dated to about 1179, 1178 or 1175 BC, and Perire to probably 1208 BC, or 1207 or 1205 BC; it is possible, though not generally believed, that the Year 5 and Year 8 inscriptions describe one campaign. Ugarit's destruction\n        is put around 1180 BC, around 1185 BC, or, from radiocarbon dates, texts and an eclipse of 1192 BC, between\n        1192 and 1190 BC. Merneptah's claim at Perire is also given as 6,000 soldiers killed and 9,000 taken, and\n        the Shekelesh dead as 200 to 222. The Shikala are called probably the Shekelesh, but the link is also\n        described as speculative. Ammurapi's letter on his plight is read both as a reply to Alashiya's appeal\n        and as his own plea for help; the viceroy of Carchemish is said to have offered only\n        advice, or to have sent troops who arrived after Ugarit was sacked. Papyrus Harris I has been read as\n        recording a punitive voyage, but no pursuit of the defeated fleet is documented. Ramesses III is said to\n        have settled the Sea Peoples in southern Canaan as subject peoples; other accounts have the Peleset settle\n        in the southern Levant after his death, or decades later. Early scholarship often saw the Sea Peoples as a\n        primary cause of the Bronze Age collapse, recent work as refugees from it. Egyptian claims of numbers and\n        victories come from royal inscriptions.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -59,6 +59,31 @@
   {
    "title": "Battle of Perire — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Perire",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of the Delta — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Delta",
+   "kind": "web"
+  },
+  {
+   "title": "Ugarit — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ugarit",
+   "kind": "web"
+  },
+  {
+   "title": "Ramesses III — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ramesses_III",
+   "kind": "web"
+  },
+  {
+   "title": "Ascalon — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ascalon",
+   "kind": "web"
+  },
+  {
+   "title": "Hattusa — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hattusa",
    "kind": "web"
   }
  ],
@@ -203,20 +228,6 @@
    }
   },
   {
-   "id": "pelusium",
-   "kind": "city",
-   "label": "Pelusium",
-   "at": [
-    32.6,
-    31.05
-   ],
-   "active": false,
-   "entity": {
-    "name": "Pelusium",
-    "wikidata": "Q1145715"
-   }
-  },
-  {
    "id": "alashiya",
    "kind": "port",
    "label": "Alashiya",
@@ -292,8 +303,8 @@
    "kind": "site",
    "label": "Battle of Djahy, c. 1178 BC",
    "at": [
-    35.333,
-    32.767
+    35.35,
+    33.25
    ],
    "entity": {
     "name": "Battle of Djahy",
@@ -546,24 +557,20 @@
      34.117
     ],
     [
-     35.4821,
-     33.8116
+     35.5497,
+     33.8585
     ],
     [
-     35.3155,
-     33.5059
+     35.45,
+     33.6
     ],
     [
-     35.15,
-     33.2
+     35.3999,
+     33.425
     ],
     [
-     35.2417,
-     32.9835
-    ],
-    [
-     35.333,
-     32.767
+     35.35,
+     33.25
     ]
    ],
    "active": false,
@@ -690,44 +697,52 @@
    "label": "Southern coast later held by the Philistines",
    "area": [
     [
-     34.7334,
-     32.6676
+     34.9258,
+     31.5445
     ],
     [
-     34.8294,
-     32.7615
+     34.8653,
+     31.4354
     ],
     [
-     34.9395,
-     32.7777
+     34.7693,
+     31.3947
     ],
     [
-     35.0676,
-     32.7165
+     34.6973,
+     31.3956
     ],
     [
-     35.1067,
-     32.5971
+     34.4408,
+     31.5272
     ],
     [
-     34.7117,
-     31.5826
+     34.3717,
+     31.5973
     ],
     [
-     34.632,
-     31.5177
+     34.3583,
+     31.6881
     ],
     [
-     34.5235,
-     31.5013
+     34.3832,
+     31.7458
     ],
     [
-     34.3967,
-     31.5618
+     34.6736,
+     32.0053
     ],
     [
-     34.3571,
-     31.6811
+     34.8144,
+     32.0143
+    ],
+    [
+     34.9239,
+     31.9387
+    ],
+    [
+     34.9476,
+     31.8502
     ]
    ],
    "active": false,
@@ -740,7 +755,7 @@
    "id": "perire",
    "title": "A Libyan coalition at the Delta",
    "time": "c. 1208 BC",
-   "narrative": "In the fifth year of Merneptah the Libyan chief Meryey crossed Tehenu with his bowmen, his wife and his children. With him came Sherden, Shekelesh, Ekwesh, Lukka and Teresh, whom the Great Karnak Inscription calls northerners coming from all lands. They reached the fields of Perire on the western edge of the Delta, where Egyptian bowmen broke them after about six hours. The king claimed 6,000 dead and 9,000 prisoners. This is the first Egyptian record to set several later Sea Peoples names side by side. The exact site of Perire is unknown, so it is placed here by the reconstruction.",
+   "narrative": "In the fifth year of Merneptah the Libyan chief Meryey fell upon the land of Tehenu with his bowmen, his wife and his children. With him came Sherden, Shekelesh, Ekwesh, Lukka and Teresh, whom the Great Karnak Inscription calls northerners coming from all lands. They reached the fields of Perire on the western edge of the Delta, where Egyptian bowmen broke them after six hours. The inscription claims 6,000 Libyans, 2,201 Ekwesh, 722 Teresh and 200 Shekelesh killed and 9,000 captured, numbers the Egyptologist Ian Shaw says cannot be taken at face value. With those of Ramesses II and Ramesses III, this is one of three Egyptian narratives that name several of the later Sea Peoples together. Perire was most likely a city in the Nile Delta.",
    "positions": {
     "libyans": {
      "at": [
@@ -791,7 +806,8 @@
        31.028848,
        30.720136
       ]
-     ]
+     ],
+     "conjectural": true
     }
    ],
    "date": {
@@ -932,7 +948,7 @@
    "id": "anatolia",
    "title": "Upheaval in the Hittite world",
    "time": "c. 1200 BC",
-   "narrative": "Around 1200 BC Hattusa, the Hittite capital, was abandoned or destroyed, and the lands once tied to the Hittite king were cut off from one another. Later Egyptian texts name Hatti, Kode, Carchemish, Arzawa and Alashiya among the countries that could not stand. Hittite and Egyptian records show that peoples such as the Lukka were highly mobile, and recent work sees the Sea Peoples as refugees from a crisis already under way rather than its cause. Carchemish survived under its viceroys. The movement marked here, from the west of Anatolia toward Cilicia, is a reconstruction.",
+   "narrative": "Around 1200 BC the Hittite state disintegrated. Its capital, Hattusa, was gradually abandoned over several decades, and the city's final burning probably came after the royal family had left. Later Egyptian texts name Hatti, Kode, Carchemish, Arzawa and Alashiya among the countries that could not stand and were cut down. Hittite and Egyptian records describe the Lukka as raiders, rebels and pirates, a people who appear to have been highly mobile, and recent work tends to see the Sea Peoples as refugees from a crisis already under way rather than its cause. Carchemish survived.",
    "positions": {
     "libyans": {
      "state": "hidden"
@@ -1159,8 +1175,8 @@
   {
    "id": "shikala",
    "title": "People who lived on ships",
-   "time": "c. 1192 BC",
-   "narrative": "Early in the twelfth century a Hittite great king, probably Suppiluliuma II, wrote to the prefect of Ugarit about a man named Ibnadushu, who had been kidnapped by and lived among the Shikala, probably the Shekelesh, a people the letter says lived on ships. The king wanted him sent for questioning. The young Ammurapi, last king of Ugarit, was apparently too immature to reply. The letter is the earliest sign that seafaring raiders from the Aegean world were working the Syrian coast, and some scholars read it as a request for military intelligence.",
+   "time": "early 12th century BC",
+   "narrative": "Early in the twelfth century a Hittite great king, probably Suppiluliuma II, wrote to the prefect of Ugarit about a man named Ibnadushu, who had been kidnapped by and lived among the Shikala, perhaps the Shekelesh, a people the letter says lived on ships. The king wanted him sent for questioning. The young Ammurapi, last king of Ugarit, was apparently too immature to reply. It is the earliest of the four letters from Ugarit that mention Sea Peoples, and it is generally read as a sign of the king's interest in military intelligence.",
    "positions": {
     "anatolians": {
      "state": "hidden"
@@ -1251,8 +1267,8 @@
   {
    "id": "ugarit-fleet",
    "title": "Twenty enemy ships",
-   "time": "c. 1190 BC",
-   "narrative": "The last letters from Ugarit read as a countdown. Ammurapi told Eshuwara, the grand supervisor of Alashiya, that an enemy fleet of twenty ships had been sighted at sea. Eshuwara answered by asking where Ugarit's own troops and ships were. Another letter from the king describes the plight of the city, with its army away in Hatti and its fleet in the Lukka lands, and begs for help. The viceroy of Carchemish, which survived, had only advice to give. Ugarit's fall followed, about 1180 BC.",
+   "time": "early 12th century BC",
+   "narrative": "The last letters from Ugarit seem to foreshadow its destruction. Ammurapi told Eshuwara, the grand supervisor of Alashiya, that an enemy fleet of twenty ships had been sighted at sea. Eshuwara wrote back asking where Ammurapi's own forces were, and where the twenty ships were now. Answering an appeal for help from the king of Alashiya, Ammurapi described his own plight: enemy ships had burned his towns, while his troops were in the land of Hatti and his ships in the land of Lukka. He also appealed to the viceroy of Carchemish, a city that survived. Ugarit's fall followed.",
    "positions": {
     "sea-fleet": {
      "at": [
@@ -1280,8 +1296,8 @@
    "notes": [
     {
      "at": [
-      36.228426,
-      34.972476
+      35.122361,
+      35.332204
      ],
      "text": "Enemy fleet of 20 ships sighted",
      "kind": "event",
@@ -1317,7 +1333,7 @@
     {
      "name": "Carchemish",
      "wikidata": "Q283680",
-     "role": "viceroy gave only counsel"
+     "role": "appealed to for troops"
     }
    ],
    "features": {
@@ -1337,15 +1353,11 @@
       ],
       [
        34.8,
-       35.5
+       35.3
       ],
       [
-       34.1148,
-       35.3019
-      ],
-      [
-       33.433,
-       35.1
+       34.05,
+       35.15
       ]
      ]
     },
@@ -1358,12 +1370,12 @@
    "id": "ugarit-falls",
    "title": "Ugarit and Alashiya fall",
    "time": "c. 1180 BC",
-   "narrative": "Neither Ugarit nor Alashiya, the copper kingdom of Cyprus, held out. Excavation shows Ugarit burnt and never rebuilt as a city, and the letters left in its kilns were never sent. Alashiya is named with the lands that could not stand, though how it ended is less clear. Pottery of Sardinian type found at a fortified Cypriot settlement has led some scholars to link the Sherden with the Nuragic world. The fleet's path from Ugarit to Cyprus below is a reconstruction.",
+   "narrative": "Neither Ugarit nor Alashiya, the copper-exporting kingdom on Cyprus, could fend off the onslaught, and both were destroyed. Ugarit was sacked and abandoned; a letter written after its fall reports the army humiliated, the food on the threshing floors burnt and the vineyards destroyed. Cyprus too was overwhelmed and its capital sacked. Some archaeologists have proposed identifying the Sherden with the Nuragic civilization of Sardinia, and 12th-century Nuragic pottery found at Pyla-Kokkinokremos, a fortified settlement in Cyprus, may support the link.",
    "positions": {
     "sea-fleet": {
      "at": [
-      33.433,
-      35.1
+      34.05,
+      35.15
      ]
     }
    },
@@ -1378,11 +1390,11 @@
       ],
       [
        34.8,
-       35.5
+       35.3
       ],
       [
-       33.433,
-       35.1
+       34.05,
+       35.15
       ]
      ],
      "conjectural": true
@@ -1408,7 +1420,7 @@
     {
      "name": "Alashiya",
      "wikidata": "Q1760729",
-     "role": "raided",
+     "role": "destroyed",
      "show": true
     },
     {
@@ -1430,7 +1442,7 @@
    "id": "amor",
    "title": "A camp in Amurru",
    "time": "c. 1179 BC",
-   "narrative": "In the eighth year of Ramesses III, the Medinet Habu text says, a conspiracy in the isles moved the lands. A camp was set up in one place in Amor, the land of Amurru on the Syrian coast, and its people were laid waste. The confederation named is the Peleset, Tjeker, Shekelesh, Denyen and Weshesh. The reliefs show women and children riding in ox-carts beside the warriors, so this was a movement of whole peoples by land and sea, not only a raid. The dating of Year 8 varies between about 1179 and 1175 BC in the sources.",
+   "narrative": "In the eighth year of Ramesses III, the Medinet Habu text says, the foreign countries made a conspiracy in their isles, and the lands were removed and scattered in the fray. A camp was set up in one place in Amor, the kingdom of Amurru in the Akkar plain of modern Lebanon, and its people were desolated. The confederation named is the Peleset, Tjeker, Shekelesh, Denyen and Weshesh. The reliefs show the Peleset and Tjeker warriors of the land battle accompanied by women and children in ox-carts, and the Hittitologist Trevor Bryce stresses that the invasions involved the movements of large populations, by land and sea, seeking new lands to settle. Year 8 is dated to between about 1179 and 1175 BC.",
    "positions": {
     "sea-fleet": {
      "state": "hidden"
@@ -1454,12 +1466,24 @@
      "type": "march",
      "path": [
       [
-       38.015,
-       36.83
+       35.3,
+       36.95
       ],
       [
-       37.2,
-       35.7
+       36.25,
+       36.9
+      ],
+      [
+       36.25,
+       36.45
+      ],
+      [
+       36.15,
+       36.2
+      ],
+      [
+       36.0,
+       35.55
       ],
       [
        36.232,
@@ -1596,12 +1620,12 @@
    "id": "march-south",
    "title": "Toward Egypt, by land and sea",
    "time": "c. 1178 BC",
-   "narrative": "The Egyptian record says the invaders came on toward Egypt with fire prepared before them. The land force pressed south along the Levantine coast and the fleet kept pace offshore. The reliefs show Peleset and Tjeker with their families on ox-carts, so the column was slow and encumbered. Byblos, Ascalon and Hazor were among the places that fell in these years, though the archaeology of each destruction does not agree on one date. Ramesses III used the delay to build a fleet and prepare the frontier. The coastal route drawn here is reconstructed.",
+   "narrative": "The Egyptian record says the invaders came on toward Egypt with fire prepared before them. Their land forces, Trevor Bryce writes, moved south along the Levantine coast and through Palestine, and from Amor they sent a fleet toward the Nile. Ascalon and Hazor were destroyed around this time, while Egyptian presence is still attested as far north as Byblos. The sack of Amurru gave Ramesses III time to prepare: he equipped his frontier in Djahy against them.",
    "positions": {
     "sea-land": {
      "at": [
-      35.2,
-      33.3
+      35.45,
+      33.6
      ]
     },
     "sea-fleet2": {
@@ -1631,8 +1655,8 @@
        34.117
       ],
       [
-       35.2,
-       33.3
+       35.45,
+       33.6
       ]
      ]
     },
@@ -1671,7 +1695,8 @@
        34.546,
        31.662
       ]
-     ]
+     ],
+     "conjectural": true
     }
    ],
    "date": {
@@ -1719,24 +1744,20 @@
        34.117
       ],
       [
-       35.4821,
-       33.8116
+       35.5497,
+       33.8585
       ],
       [
-       35.3155,
-       33.5059
+       35.45,
+       33.6
       ],
       [
-       35.15,
-       33.2
+       35.3999,
+       33.425
       ],
       [
-       35.2417,
-       32.9835
-      ],
-      [
-       35.333,
-       32.767
+       35.35,
+       33.25
       ]
      ]
     },
@@ -1752,18 +1773,18 @@
    "id": "djahy",
    "title": "The land battle in Djahy",
    "time": "c. 1178 BC",
-   "narrative": "Ramesses III met the land army on the eastern frontier of his empire, in Djahy, the Egyptian name for the coast of Canaan and southern Lebanon. The Medinet Habu reliefs show the Egyptians routing the ox-cart columns and taking many bound prisoners, among them chiefs of Hatti, Amor and the Shasu, as well as Tjeker, Peleset and Sherden and Teresh described as of the sea. Almost everything known comes from the temple walls, which are royal propaganda. The battle is placed on a regional point, so the exact field is unknown.",
+   "narrative": "Ramesses III met the land army on the easternmost frontier of his empire, in Djahy, in what is now southern Lebanon, and routed it. The Medinet Habu reliefs show Egyptian troops, chariots and auxiliaries fighting an enemy that also used chariots, and many bound prisoners. The captive chiefs included those of Hatti, Amor and the Shasu, and of the Tjeker, the Peleset, and the Sherden and Teresh described as of the sea. Almost everything known about the battle comes from the walls of that temple, and the exact battlefield is unknown.",
    "positions": {
     "egypt-army": {
      "at": [
-      35.065625,
-      32.497204
+      35.35,
+      33.05215
      ]
     },
     "sea-land": {
      "at": [
-      35.333,
-      32.767
+      35.35,
+      33.25
      ],
      "state": "routed"
     },
@@ -1785,22 +1806,23 @@
        32.617
       ],
       [
-       35.065625,
-       32.497204
+       35.35,
+       33.05215
       ]
-     ]
+     ],
+     "conjectural": true
     },
     {
      "unit": "sea-land",
      "type": "attack",
      "path": [
       [
-       35.2,
-       33.3
+       35.45,
+       33.6
       ],
       [
-       35.333,
-       32.767
+       35.35,
+       33.25
       ]
      ]
     }
@@ -1810,8 +1832,8 @@
    },
    "camera": {
     "center": [
-     34.9,
-     32.6
+     35.1,
+     33.0
     ],
     "zoom": 6.6
    },
@@ -1857,24 +1879,20 @@
        34.117
       ],
       [
-       35.4821,
-       33.8116
+       35.5497,
+       33.8585
       ],
       [
-       35.3155,
-       33.5059
+       35.45,
+       33.6
       ],
       [
-       35.15,
-       33.2
+       35.3999,
+       33.425
       ],
       [
-       35.2417,
-       32.9835
-      ],
-      [
-       35.333,
-       32.767
+       35.35,
+       33.25
       ]
      ]
     }
@@ -1884,7 +1902,7 @@
    "id": "delta",
    "title": "The ambush in the Nile mouths",
    "time": "c. 1178-1175 BC",
-   "narrative": "The inscriptions say Ramesses built a fleet for the occasion, hid it in the mouths of the Nile and set coast watchers. When the enemy fleet entered, it was ambushed, its ships were overturned, and the crews were dragged ashore and killed. Papyrus Harris I suggests a punitive voyage as well: the king claims he killed the Denyen in their isles and burned Tjeker and Peleset. The fighting was on the eastern Delta shore and on the Syrian frontier; the sources give no precise site, so the fleet's approach is a reconstruction.",
+   "narrative": "The inscriptions say Ramesses built a fleet for the occasion, hid it in the mouths of the Nile and set coast watchers. When the enemy fleet entered, it was ambushed, its ships were overturned, and the crews were dragged ashore and killed. Papyrus Harris I suggests a punitive voyage as well: the king claims he killed the Denyen in their isles and burned Tjeker and Peleset. The fighting was on the shores of the eastern Delta and on the empire's border in Syria, and the precise sites are unknown.",
    "positions": {
     "sea-fleet2": {
      "at": [
@@ -1913,20 +1931,16 @@
        33.3
       ],
       [
-       34.9,
-       35.2
+       34.3,
+       32.5
       ],
       [
-       33.8,
-       33.9
+       33.6,
+       31.7
       ],
       [
-       32.7,
-       32.4
-      ],
-      [
-       31.6,
-       31.9
+       32.8,
+       31.5
       ],
       [
        32.1,
@@ -1940,18 +1954,15 @@
      "type": "sail",
      "path": [
       [
-       32.6,
-       31.05
-      ],
-      [
-       31.95,
-       31.5
+       31.88,
+       31.53
       ],
       [
        32.416357,
        31.569932
       ]
-     ]
+     ],
+     "conjectural": true
     }
    ],
    "date": {
@@ -1977,18 +1988,10 @@
      "name": "Ramesses III",
      "wikidata": "Q1528",
      "role": "pharaoh"
-    },
-    {
-     "name": "Pelusium",
-     "wikidata": "Q1145715",
-     "role": "frontier fortress"
     }
    ],
    "features": {
     "delta": {
-     "active": true
-    },
-    "pelusium": {
      "active": true
     },
     "sea-route": {
@@ -2007,43 +2010,39 @@
       ],
       [
        34.8,
-       35.5
+       35.3
       ],
       [
-       34.1148,
-       35.3019
+       34.05,
+       35.15
       ],
       [
-       33.433,
-       35.1
+       34.1351,
+       34.2667
       ],
       [
-       33.6178,
-       34.5001
+       34.2184,
+       33.3834
       ],
       [
-       33.8,
-       33.9
+       34.3,
+       32.5
       ],
       [
-       33.2453,
-       33.1512
+       33.9485,
+       32.1005
       ],
       [
-       32.7,
-       32.4
+       33.6,
+       31.7
       ],
       [
-       32.1485,
-       32.1512
+       32.8,
+       31.5
       ],
       [
-       31.6,
-       31.9
-      ],
-      [
-       31.1,
-       31.45
+       32.1,
+       31.48
       ]
      ]
     }
@@ -2053,7 +2052,7 @@
    "id": "aftermath",
    "title": "Prisoners, settlers and a changed coast",
    "time": "c. 1175 BC",
-   "narrative": "Ramesses had the victory carved at Medinet Habu in Upper Egypt, and Papyrus Harris I says he settled captured Sherden and Weshesh in Egypt. The Peleset are generally linked with the Philistines of the southern Levantine coast, though the sources do not say Ramesses planted them there. Hatti, Ugarit, Ascalon and Hazor had all gone under, yet Egypt and Carchemish survived. The Egyptians recorded further campaigns in later years, and modern scholars debate whether the Sea Peoples caused the Bronze Age collapse or were swept up in it.",
+   "narrative": "Ramesses had the victory carved at Medinet Habu, his mortuary temple in western Thebes, and Papyrus Harris I says he settled captured Sherden and Weshesh in Egypt. Historians generally identify the Peleset with the later Philistines, and the excavators of Ascalon date the founding of Philistine Ashkelon, on top of the Egyptian-ruled Canaanite city, to about 1170 BC. Hatti, Ugarit, Ascalon and Hazor had all gone under, yet Egypt and Carchemish survived. Ramesses recorded another campaign against the Sea Peoples in his twelfth year, and modern scholars debate whether the Sea Peoples caused the Bronze Age collapse or were swept up in it.",
    "positions": {
     "sea-fleet2": {
      "state": "hidden"
@@ -2103,44 +2102,52 @@
      "active": true,
      "area": [
       [
-       34.9242,
-       31.5311
+       34.9258,
+       31.5445
       ],
       [
-       34.8467,
-       31.4225
+       34.8653,
+       31.4354
       ],
       [
-       34.7013,
-       31.395
+       34.7693,
+       31.3947
       ],
       [
-       34.4134,
-       31.546
+       34.6973,
+       31.3956
       ],
       [
-       34.3561,
-       31.6528
+       34.4408,
+       31.5272
       ],
       [
-       34.7334,
-       32.6676
+       34.3717,
+       31.5973
       ],
       [
-       34.7982,
-       32.7449
+       34.3583,
+       31.6881
       ],
       [
-       34.9034,
-       32.7785
+       34.3832,
+       31.7458
       ],
       [
-       35.0437,
-       32.7381
+       34.6736,
+       32.0053
       ],
       [
-       35.1079,
-       32.6257
+       34.8144,
+       32.0143
+      ],
+      [
+       34.9239,
+       31.9387
+      ],
+      [
+       34.9476,
+       31.8502
       ]
      ]
     }

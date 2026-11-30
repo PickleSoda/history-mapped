@@ -24,9 +24,9 @@
   ],
   "zoom": 3.4
  },
- "intro": "In 138 BC Emperor Wu of Han sent a palace gentleman, Zhang Qian, to look for the Yuezhi, a nomad people thought ready to fight the Xiongnu who blocked China's way west. Zhang Qian was captured, spent thirteen years among the Xiongnu, escaped, crossed the Tarim Basin and reached Dayuan, the Yuezhi and Bactria. He came home in 125 BC with only one companion. He brought no alliance, but he brought the first Chinese report on Central Asia, and the court sent embassies on his lead. A failed Xiongnu campaign in 121 BC, a mission to the Wusun from 119 BC, and his death in 113 BC close the story. The routes here are reconstructions from a few named stages.",
- "outcome": "No alliance was made, but his reports opened Han diplomacy and trade across Central Asia, the start of the Silk Road.",
- "uncertainty": "Every route is conjectural: the sources name only Lop Nor, the northern and southern Tarim edges, Dayuan, the Yuezhi north of the Oxus and the Wusun, so oasis stops are the usual later road. The Xiongnu court, the captivity region, the 121 BC rendezvous and the Wusun centre are placed by inference. The dates of the escape and return are rounded; the second mission toward India via Sichuan is undated in the source and not drawn. Accounts of Zhang Qian's death vary, with 113 BC preferred over about 114.",
+ "intro": "In 138 BC Emperor Wu of Han sent a palace gentleman, Zhang Qian, to seek an alliance with the Yuezhi against the Xiongnu, who blocked China's way west. Zhang Qian was captured, spent thirteen years among the Xiongnu, escaped, crossed the Tarim Basin and reached Dayuan, the Yuezhi and Bactria. He came home in 125 BC; of the hundred-odd men who set out, only he and his guide Ganfu returned. He brought no alliance, but he brought detailed news of Central Asia, and the court sent embassies on his lead. A failed Xiongnu campaign in 121 BC, a mission to the Wusun from 119 BC, and his death in about 114 or 113 BC close the story. His routes are reconstructed from a few named stages.",
+ "outcome": "He won no alliance, but his reports opened Han diplomacy and trade across Central Asia, the start of the Silk Road.",
+ "uncertainty": "Every route is conjectural: only Lop Nor, the northern and southern edges of the Tarim Basin, Dayuan, the Yuezhi north of the Oxus and the Wusun are named, so the oasis stops follow the later road. The Xiongnu court, the captivity, the 121 BC column and rendezvous and the Wusun court are placed by inference. Accounts of Zhang Qian give 138 BC for the departure and 125 BC for the return; accounts of Emperor Wu, the Han dynasty and the war with Dayuan give 139 BC for the departure, and Emperor Wu's around 129 BC for the first escape and 126 BC for the return. The Yuezhi are said to have been visited in 126 BC. Thirteen years in Xiongnu hands, a year among the Yuezhi and two more years of captivity on the way back do not fit between 138 and 125 BC, so the dates of the escape, the Yuezhi stay and the second capture are approximate. Zhang Qian's own mission toward India via Sichuan is undated. Accounts of Li Guang put his stand with 4,000 horsemen against more than 40,000 Xiongnu in 120 BC, with over half his men killed before relief came on the third day. The mission to the Wusun is dated 119-115 BC in accounts of Zhang Qian; accounts of the Wusun have him sent to them in 125 BC and as ambassador in 115 BC. Accounts of Parthia have a Han delegation sent to Mithridates II in 121 BC; Parthian envoys came back with Han envoys around 100 BC. His death is given as about 114 BC, and as 113 BC by Hulsewé and Loewe, following Shih Chih-mien.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -112,13 +112,13 @@
    "kind": "city",
    "label": "Chang'an",
    "at": [
-    108.942,
-    34.261
+    108.858,
+    34.308
    ],
    "active": false,
    "entity": {
-    "name": "Xi'an",
-    "wikidata": "Q5826"
+    "name": "Chang'an",
+    "wikidata": "Q6501000"
    }
   },
   {
@@ -215,52 +215,48 @@
    "label": "Zhang Qian's first mission, 138-125 BC",
    "line": [
     [
-     108.942,
-     34.261
+     108.858,
+     34.308
     ],
     [
-     108.5791,
-     34.412
+     108.4693,
+     34.4682
     ],
     [
-     108.2148,
-     34.562
+     108.0791,
+     34.6271
     ],
     [
-     107.8493,
-     34.7108
+     107.6874,
+     34.7848
     ],
     [
-     107.4824,
-     34.8586
+     107.2942,
+     34.9412
     ],
     [
-     107.1142,
-     35.0052
+     106.8996,
+     35.0964
     ],
     [
-     106.7447,
-     35.1508
+     106.5034,
+     35.2503
     ],
     [
-     106.3739,
-     35.2952
+     106.1057,
+     35.4029
     ],
     [
-     106.0018,
-     35.4385
+     105.7065,
+     35.5541
     ],
     [
-     105.6283,
-     35.5806
+     105.3059,
+     35.7041
     ],
     [
-     105.2535,
-     35.7216
-    ],
-    [
-     104.8774,
-     35.8614
+     104.9037,
+     35.8527
     ],
     [
      104.5,
@@ -459,92 +455,104 @@
      42.817
     ],
     [
-     93.0346,
-     42.8398
+     93.1816,
+     42.5794
     ],
     [
-     92.5549,
-     42.8606
+     92.8517,
+     42.3409
     ],
     [
-     92.0749,
-     42.8794
+     92.5243,
+     42.1014
     ],
     [
-     91.5946,
-     42.8962
+     92.1994,
+     41.861
     ],
     [
-     91.114,
-     42.911
+     91.8769,
+     41.6197
     ],
     [
-     90.6333,
-     42.9238
+     91.5568,
+     41.3775
     ],
     [
-     90.1523,
-     42.9345
+     91.2391,
+     41.1344
     ],
     [
-     89.6712,
-     42.9433
+     90.9238,
+     40.8904
     ],
     [
-     89.19,
-     42.95
+     90.6107,
+     40.6456
     ],
     [
-     88.7371,
-     42.8735
+     90.3,
+     40.4
     ],
     [
-     88.2854,
-     42.7951
+     89.8502,
+     40.496
     ],
     [
-     87.8349,
-     42.7151
+     89.3992,
+     40.5902
     ],
     [
-     87.3855,
-     42.6332
+     88.9468,
+     40.6827
     ],
     [
-     86.9373,
-     42.5496
+     88.4933,
+     40.7734
     ],
     [
-     86.4903,
-     42.4643
+     88.0385,
+     40.8623
     ],
     [
-     86.0445,
-     42.3772
+     87.5825,
+     40.9494
     ],
     [
-     85.6,
-     42.2884
+     87.1253,
+     41.0347
     ],
     [
-     85.1567,
-     42.1979
+     86.6669,
+     41.1183
     ],
     [
-     84.7148,
-     42.1057
+     86.2074,
+     41.1999
     ],
     [
-     84.2741,
-     42.0117
+     85.7467,
+     41.2798
     ],
     [
-     83.8347,
-     41.9162
+     85.2849,
+     41.3578
     ],
     [
-     83.3967,
-     41.8189
+     84.822,
+     41.434
+    ],
+    [
+     84.3581,
+     41.5083
+    ],
+    [
+     83.8931,
+     41.5808
+    ],
+    [
+     83.427,
+     41.6513
     ],
     [
      82.96,
@@ -1207,48 +1215,44 @@
      36.0
     ],
     [
-     105.3654,
-     35.8473
+     105.3931,
+     35.8364
     ],
     [
-     105.7293,
-     35.6934
+     105.7845,
+     35.6715
     ],
     [
-     106.0918,
-     35.5385
+     106.1743,
+     35.5053
     ],
     [
-     106.453,
-     35.3825
+     106.5625,
+     35.3379
     ],
     [
-     106.8127,
-     35.2254
+     106.9491,
+     35.1693
     ],
     [
-     107.1711,
-     35.0673
+     107.334,
+     34.9994
     ],
     [
-     107.528,
-     34.9081
+     107.7174,
+     34.8284
     ],
     [
-     107.8836,
-     34.7478
+     108.0992,
+     34.6561
     ],
     [
-     108.2378,
-     34.5866
+     108.4794,
+     34.4826
     ],
     [
-     108.5906,
-     34.4243
-    ],
-    [
-     108.942,
-     34.261
+     108.858,
+     34.308
     ]
    ],
    "active": false,
@@ -1261,76 +1265,76 @@
    "label": "Third mission to the Wusun, 119-115 BC",
    "line": [
     [
-     108.942,
-     34.261
+     108.858,
+     34.308
     ],
     [
-     108.6068,
-     34.4731
+     108.527,
+     34.5173
     ],
     [
-     108.2698,
-     34.6843
+     108.1944,
+     34.7257
     ],
     [
-     107.9311,
-     34.8945
+     107.8601,
+     34.9331
     ],
     [
-     107.5907,
-     35.1039
+     107.5241,
+     35.1397
     ],
     [
-     107.2486,
-     35.3122
+     107.1864,
+     35.3453
     ],
     [
-     106.9046,
-     35.5196
+     106.847,
+     35.55
     ],
     [
-     106.559,
-     35.726
+     106.5059,
+     35.7537
     ],
     [
-     106.2115,
-     35.9314
+     106.163,
+     35.9565
     ],
     [
-     105.8622,
-     36.1358
+     105.8183,
+     36.1582
     ],
     [
-     105.5111,
-     36.3392
+     105.4719,
+     36.359
     ],
     [
-     105.1581,
-     36.5416
+     105.1237,
+     36.5588
     ],
     [
-     104.8033,
-     36.7429
+     104.7737,
+     36.7575
     ],
     [
-     104.4467,
-     36.9431
+     104.4218,
+     36.9553
     ],
     [
-     104.0881,
-     37.1423
+     104.0682,
+     37.152
     ],
     [
-     103.7277,
-     37.3404
+     103.7127,
+     37.3476
     ],
     [
-     103.3654,
-     37.5374
+     103.3553,
+     37.5421
     ],
     [
-     103.0012,
-     37.7332
+     102.9961,
+     37.7356
     ],
     [
      102.635,
@@ -1537,32 +1541,44 @@
      41.72
     ],
     [
-     82.757,
-     42.004
+     82.4993,
+     41.8064
     ],
     [
-     82.5523,
-     42.2876
+     82.0374,
+     41.891
     ],
     [
-     82.3457,
-     42.5708
+     81.5742,
+     41.9737
     ],
     [
-     82.1372,
-     42.8537
+     81.1099,
+     42.0546
     ],
     [
-     81.9267,
-     43.1362
+     80.6443,
+     42.1336
     ],
     [
-     81.7144,
-     43.4183
+     80.1777,
+     42.2107
     ],
     [
-     81.5,
-     43.7
+     79.7099,
+     42.2859
+    ],
+    [
+     79.241,
+     42.3592
+    ],
+    [
+     78.771,
+     42.4305
+    ],
+    [
+     78.3,
+     42.5
     ]
    ],
    "active": false,
@@ -1575,76 +1591,76 @@
    "label": "Later Silk Road, in outline",
    "line": [
     [
-     108.942,
-     34.261
+     108.858,
+     34.308
     ],
     [
-     108.6068,
-     34.4731
+     108.527,
+     34.5173
     ],
     [
-     108.2698,
-     34.6843
+     108.1944,
+     34.7257
     ],
     [
-     107.9311,
-     34.8945
+     107.8601,
+     34.9331
     ],
     [
-     107.5907,
-     35.1039
+     107.5241,
+     35.1397
     ],
     [
-     107.2486,
-     35.3122
+     107.1864,
+     35.3453
     ],
     [
-     106.9046,
-     35.5196
+     106.847,
+     35.55
     ],
     [
-     106.559,
-     35.726
+     106.5059,
+     35.7537
     ],
     [
-     106.2115,
-     35.9314
+     106.163,
+     35.9565
     ],
     [
-     105.8622,
-     36.1358
+     105.8183,
+     36.1582
     ],
     [
-     105.5111,
-     36.3392
+     105.4719,
+     36.359
     ],
     [
-     105.1581,
-     36.5416
+     105.1237,
+     36.5588
     ],
     [
-     104.8033,
-     36.7429
+     104.7737,
+     36.7575
     ],
     [
-     104.4467,
-     36.9431
+     104.4218,
+     36.9553
     ],
     [
-     104.0881,
-     37.1423
+     104.0682,
+     37.152
     ],
     [
-     103.7277,
-     37.3404
+     103.7127,
+     37.3476
     ],
     [
-     103.3654,
-     37.5374
+     103.3553,
+     37.5421
     ],
     [
-     103.0012,
-     37.7332
+     102.9961,
+     37.7356
     ],
     [
      102.635,
@@ -2227,51 +2243,55 @@
    "id": "wusunland",
    "kind": "region",
    "region_kind": "extent",
-   "label": "Wusun in the Ili valley",
+   "label": "Wusun, Ili valley to Issyk Kul (approx.)",
    "area": [
     [
-     79.2638,
-     41.9971
+     78.3649,
+     41.9627
     ],
     [
-     78.8476,
-     41.9724
+     77.9627,
+     42.0217
     ],
     [
-     78.3913,
-     42.2021
+     77.6659,
+     42.2323
     ],
     [
-     78.2682,
-     42.4987
+     77.569,
+     42.5284
     ],
     [
-     78.3871,
-     42.7964
+     77.7055,
+     42.8161
     ],
     [
-     81.2061,
-     44.1964
+     81.2523,
+     44.4095
     ],
     [
-     84.1136,
-     44.3333
+     84.1967,
+     44.3206
     ],
     [
-     84.3834,
-     44.2638
+     84.5618,
+     44.1574
     ],
     [
-     84.6715,
-     44.0391
+     84.7067,
+     43.9783
     ],
     [
-     84.7118,
-     43.6374
+     84.6765,
+     43.5724
     ],
     [
-     84.358,
-     43.3269
+     84.2656,
+     43.2961
+    ],
+    [
+     80.1741,
+     42.076
     ]
    ],
    "active": false,
@@ -2285,32 +2305,32 @@
    "label": "Han reach west by 100 BC",
    "area": [
     [
-     109.3396,
-     34.6811
+     109.2558,
+     34.7282
     ],
     [
-     109.5558,
-     34.4368
+     109.5024,
+     34.3857
     ],
     [
-     109.5377,
-     34.0416
+     109.3939,
+     34.0012
     ],
     [
-     109.194,
-     33.7674
+     109.1108,
+     33.8146
     ],
     [
-     108.7134,
-     33.7635
+     108.6302,
+     33.8101
     ],
     [
-     75.9806,
+     75.9811,
      38.9304
     ],
     [
      71.4873,
-     39.8972
+     39.8971
     ],
     [
      71.1904,
@@ -2351,7 +2371,7 @@
    "id": "depart",
    "title": "An envoy sets out",
    "time": "138 BC",
-   "narrative": "Emperor Wu wanted allies against the Xiongnu, who held the lands between China and the west. He sent Zhang Qian, a palace gentleman from near Hanzhong, to find the Yuezhi, a people the Xiongnu had driven from the Gansu region. With about ninety-nine companions and a Xiongnu guide, Ganfu, who had been captured in war, he left Chang'an and headed up the Hexi corridor, which lay under Xiongnu control.",
+   "narrative": "Emperor Wu wanted allies against the Xiongnu, who held the lands between China and the west. He sent Zhang Qian, a palace gentleman from near Hanzhong, to find the Yuezhi, a people the Xiongnu had driven from the Gansu region. With a party of ninety-nine and a Xiongnu guide, Ganfu, who had been captured in war, he left Chang'an and headed west into lands the Xiongnu controlled.",
    "positions": {
     "zq": {
      "at": [
@@ -2366,8 +2386,8 @@
      "type": "explore",
      "path": [
       [
-       108.942,
-       34.261
+       108.858,
+       34.308
       ],
       [
        104.5,
@@ -2384,8 +2404,8 @@
    "notes": [
     {
      "at": [
-      105.677607,
-      32.012699
+      105.591781,
+      32.059699
      ],
      "text": "About 100 men with the guide Ganfu",
      "kind": "event"
@@ -2424,52 +2444,48 @@
      "active": true,
      "line": [
       [
-       108.942,
-       34.261
+       108.858,
+       34.308
       ],
       [
-       108.5791,
-       34.412
+       108.4693,
+       34.4682
       ],
       [
-       108.2148,
-       34.562
+       108.0791,
+       34.6271
       ],
       [
-       107.8493,
-       34.7108
+       107.6874,
+       34.7848
       ],
       [
-       107.4824,
-       34.8586
+       107.2942,
+       34.9412
       ],
       [
-       107.1142,
-       35.0052
+       106.8996,
+       35.0964
       ],
       [
-       106.7447,
-       35.1508
+       106.5034,
+       35.2503
       ],
       [
-       106.3739,
-       35.2952
+       106.1057,
+       35.4029
       ],
       [
-       106.0018,
-       35.4385
+       105.7065,
+       35.5541
       ],
       [
-       105.6283,
-       35.5806
+       105.3059,
+       35.7041
       ],
       [
-       105.2535,
-       35.7216
-      ],
-      [
-       104.8774,
-       35.8614
+       104.9037,
+       35.8527
       ],
       [
        104.5,
@@ -2573,7 +2589,7 @@
    "id": "captive",
    "title": "Thirteen years among the Xiongnu",
    "time": "138-126 BC",
-   "narrative": "The Xiongnu seized the party before it reached the Yuezhi and held Zhang Qian for thirteen years. He did not live as a prisoner in the narrow sense: he took a Xiongnu wife, who bore him a son, and gained the trust of the ruler. Ganfu stayed with him. Through all those years he is said to have kept the staff that marked him as the emperor's envoy. The location of his captivity is not known; the map places it on the steppe north of the Hexi corridor.",
+   "narrative": "The Xiongnu captured the party before it reached the Yuezhi and enslaved Zhang Qian for thirteen years. Ganfu was captured with him. In that time Zhang Qian married a Xiongnu wife, who bore him a son, and gained the trust of the Xiongnu leader.",
    "positions": {
     "zq": {
      "at": [
@@ -2634,7 +2650,7 @@
    "id": "escape",
    "title": "Escape along the northern Tarim",
    "time": "about 126 BC",
-   "narrative": "Zhang Qian, Ganfu, his wife and son at last slipped away and turned west. The sources have them pass Lop Nor and follow the northern edge of the Tarim Basin, moving from one fortified oasis to the next through what is now Xinjiang. They then reached Dayuan in the Fergana valley, where the king helped them on toward the Yuezhi. The towns on the line here are the standard oases of the later northern Silk Road, not places the sources name.",
+   "narrative": "Zhang Qian, Ganfu, his wife and son at last escaped and turned west. They passed Lop Nor and followed the northern edge of the Tarim Basin, moving through small fortified oases in what is now Xinjiang. They then reached Dayuan in the Fergana region, where the king helped them on toward the Yuezhi.",
    "positions": {
     "zq": {
      "at": [
@@ -2661,8 +2677,8 @@
        42.817
       ],
       [
-       89.19,
-       42.95
+       90.3,
+       40.4
       ],
       [
        82.96,
@@ -2683,8 +2699,8 @@
    "notes": [
     {
      "at": [
-      87.383899,
-      45.514961
+      86.757222,
+      41.748981
      ],
      "text": "Past Lop Nor and the northern Tarim",
      "kind": "label"
@@ -2715,52 +2731,48 @@
     "route": {
      "line": [
       [
-       108.942,
-       34.261
+       108.858,
+       34.308
       ],
       [
-       108.5791,
-       34.412
+       108.4693,
+       34.4682
       ],
       [
-       108.2148,
-       34.562
+       108.0791,
+       34.6271
       ],
       [
-       107.8493,
-       34.7108
+       107.6874,
+       34.7848
       ],
       [
-       107.4824,
-       34.8586
+       107.2942,
+       34.9412
       ],
       [
-       107.1142,
-       35.0052
+       106.8996,
+       35.0964
       ],
       [
-       106.7447,
-       35.1508
+       106.5034,
+       35.2503
       ],
       [
-       106.3739,
-       35.2952
+       106.1057,
+       35.4029
       ],
       [
-       106.0018,
-       35.4385
+       105.7065,
+       35.5541
       ],
       [
-       105.6283,
-       35.5806
+       105.3059,
+       35.7041
       ],
       [
-       105.2535,
-       35.7216
-      ],
-      [
-       104.8774,
-       35.8614
+       104.9037,
+       35.8527
       ],
       [
        104.5,
@@ -2959,92 +2971,104 @@
        42.817
       ],
       [
-       93.0346,
-       42.8398
+       93.1816,
+       42.5794
       ],
       [
-       92.5549,
-       42.8606
+       92.8517,
+       42.3409
       ],
       [
-       92.0749,
-       42.8794
+       92.5243,
+       42.1014
       ],
       [
-       91.5946,
-       42.8962
+       92.1994,
+       41.861
       ],
       [
-       91.114,
-       42.911
+       91.8769,
+       41.6197
       ],
       [
-       90.6333,
-       42.9238
+       91.5568,
+       41.3775
       ],
       [
-       90.1523,
-       42.9345
+       91.2391,
+       41.1344
       ],
       [
-       89.6712,
-       42.9433
+       90.9238,
+       40.8904
       ],
       [
-       89.19,
-       42.95
+       90.6107,
+       40.6456
       ],
       [
-       88.7371,
-       42.8735
+       90.3,
+       40.4
       ],
       [
-       88.2854,
-       42.7951
+       89.8502,
+       40.496
       ],
       [
-       87.8349,
-       42.7151
+       89.3992,
+       40.5902
       ],
       [
-       87.3855,
-       42.6332
+       88.9468,
+       40.6827
       ],
       [
-       86.9373,
-       42.5496
+       88.4933,
+       40.7734
       ],
       [
-       86.4903,
-       42.4643
+       88.0385,
+       40.8623
       ],
       [
-       86.0445,
-       42.3772
+       87.5825,
+       40.9494
       ],
       [
-       85.6,
-       42.2884
+       87.1253,
+       41.0347
       ],
       [
-       85.1567,
-       42.1979
+       86.6669,
+       41.1183
       ],
       [
-       84.7148,
-       42.1057
+       86.2074,
+       41.1999
       ],
       [
-       84.2741,
-       42.0117
+       85.7467,
+       41.2798
       ],
       [
-       83.8347,
-       41.9162
+       85.2849,
+       41.3578
       ],
       [
-       83.3967,
-       41.8189
+       84.822,
+       41.434
+      ],
+      [
+       84.3581,
+       41.5083
+      ],
+      [
+       83.8931,
+       41.5808
+      ],
+      [
+       83.427,
+       41.6513
       ],
       [
        82.96,
@@ -3171,7 +3195,7 @@
    "id": "yuezhi",
    "title": "The Yuezhi on the Oxus",
    "time": "about 126-125 BC",
-   "narrative": "The Yuezhi had settled north of the Oxus and ruled the Bactrians to their south. Zhang Qian found them comfortable on good land and unwilling to fight the Xiongnu again. He stayed about a year among them and in Bactria, noting cities, trade and customs, and cloth from Sichuan on sale at Bactra. The alliance he was sent for did not come. What he saw instead became the first Chinese account of the region.",
+   "narrative": "The Yuezhi had settled north of the Oxus and ruled the Bactrians to their south. Zhang Qian found them living peacefully, too settled to want war with the Xiongnu. He stayed about a year among them and in Bactria, noting cities, trade and customs, and cloth from Sichuan on sale at Bactra. The alliance he was sent for did not come. What he recorded instead, preserved in the Shiji, gives a detailed picture of Central Asia at the time.",
    "positions": {
     "zq": {
      "at": [
@@ -3235,52 +3259,48 @@
     "route": {
      "line": [
       [
-       108.942,
-       34.261
+       108.858,
+       34.308
       ],
       [
-       108.5791,
-       34.412
+       108.4693,
+       34.4682
       ],
       [
-       108.2148,
-       34.562
+       108.0791,
+       34.6271
       ],
       [
-       107.8493,
-       34.7108
+       107.6874,
+       34.7848
       ],
       [
-       107.4824,
-       34.8586
+       107.2942,
+       34.9412
       ],
       [
-       107.1142,
-       35.0052
+       106.8996,
+       35.0964
       ],
       [
-       106.7447,
-       35.1508
+       106.5034,
+       35.2503
       ],
       [
-       106.3739,
-       35.2952
+       106.1057,
+       35.4029
       ],
       [
-       106.0018,
-       35.4385
+       105.7065,
+       35.5541
       ],
       [
-       105.6283,
-       35.5806
+       105.3059,
+       35.7041
       ],
       [
-       105.2535,
-       35.7216
-      ],
-      [
-       104.8774,
-       35.8614
+       104.9037,
+       35.8527
       ],
       [
        104.5,
@@ -3479,92 +3499,104 @@
        42.817
       ],
       [
-       93.0346,
-       42.8398
+       93.1816,
+       42.5794
       ],
       [
-       92.5549,
-       42.8606
+       92.8517,
+       42.3409
       ],
       [
-       92.0749,
-       42.8794
+       92.5243,
+       42.1014
       ],
       [
-       91.5946,
-       42.8962
+       92.1994,
+       41.861
       ],
       [
-       91.114,
-       42.911
+       91.8769,
+       41.6197
       ],
       [
-       90.6333,
-       42.9238
+       91.5568,
+       41.3775
       ],
       [
-       90.1523,
-       42.9345
+       91.2391,
+       41.1344
       ],
       [
-       89.6712,
-       42.9433
+       90.9238,
+       40.8904
       ],
       [
-       89.19,
-       42.95
+       90.6107,
+       40.6456
       ],
       [
-       88.7371,
-       42.8735
+       90.3,
+       40.4
       ],
       [
-       88.2854,
-       42.7951
+       89.8502,
+       40.496
       ],
       [
-       87.8349,
-       42.7151
+       89.3992,
+       40.5902
       ],
       [
-       87.3855,
-       42.6332
+       88.9468,
+       40.6827
       ],
       [
-       86.9373,
-       42.5496
+       88.4933,
+       40.7734
       ],
       [
-       86.4903,
-       42.4643
+       88.0385,
+       40.8623
       ],
       [
-       86.0445,
-       42.3772
+       87.5825,
+       40.9494
       ],
       [
-       85.6,
-       42.2884
+       87.1253,
+       41.0347
       ],
       [
-       85.1567,
-       42.1979
+       86.6669,
+       41.1183
       ],
       [
-       84.7148,
-       42.1057
+       86.2074,
+       41.1999
       ],
       [
-       84.2741,
-       42.0117
+       85.7467,
+       41.2798
       ],
       [
-       83.8347,
-       41.9162
+       85.2849,
+       41.3578
       ],
       [
-       83.3967,
-       41.8189
+       84.822,
+       41.434
+      ],
+      [
+       84.3581,
+       41.5083
+      ],
+      [
+       83.8931,
+       41.5808
+      ],
+      [
+       83.427,
+       41.6513
       ],
       [
        82.96,
@@ -3772,7 +3804,7 @@
    "id": "return",
    "title": "Home by the southern road",
    "time": "about 125 BC",
-   "narrative": "Zhang Qian chose a different way back, along the southern edge of the Tarim Basin by Khotan and the Lop Nor country, hoping to avoid the Xiongnu. It did not work. They caught him again and kept him, but spared his life. About two years later the Xiongnu ruler died and his court fell into infighting, and Zhang Qian and Ganfu escaped for good, bringing the Xiongnu wife with them.",
+   "narrative": "Zhang Qian took a different way back, along the southern edge of the Tarim Basin. The Xiongnu captured him again, and again spared his life, because they valued his sense of duty and his composure in the face of death. Two years later the Xiongnu leader died, and in the chaos and infighting that followed Zhang Qian escaped.",
    "positions": {
     "zq": {
      "at": [
@@ -3844,52 +3876,48 @@
     "route": {
      "line": [
       [
-       108.942,
-       34.261
+       108.858,
+       34.308
       ],
       [
-       108.5791,
-       34.412
+       108.4693,
+       34.4682
       ],
       [
-       108.2148,
-       34.562
+       108.0791,
+       34.6271
       ],
       [
-       107.8493,
-       34.7108
+       107.6874,
+       34.7848
       ],
       [
-       107.4824,
-       34.8586
+       107.2942,
+       34.9412
       ],
       [
-       107.1142,
-       35.0052
+       106.8996,
+       35.0964
       ],
       [
-       106.7447,
-       35.1508
+       106.5034,
+       35.2503
       ],
       [
-       106.3739,
-       35.2952
+       106.1057,
+       35.4029
       ],
       [
-       106.0018,
-       35.4385
+       105.7065,
+       35.5541
       ],
       [
-       105.6283,
-       35.5806
+       105.3059,
+       35.7041
       ],
       [
-       105.2535,
-       35.7216
-      ],
-      [
-       104.8774,
-       35.8614
+       104.9037,
+       35.8527
       ],
       [
        104.5,
@@ -4088,92 +4116,104 @@
        42.817
       ],
       [
-       93.0346,
-       42.8398
+       93.1816,
+       42.5794
       ],
       [
-       92.5549,
-       42.8606
+       92.8517,
+       42.3409
       ],
       [
-       92.0749,
-       42.8794
+       92.5243,
+       42.1014
       ],
       [
-       91.5946,
-       42.8962
+       92.1994,
+       41.861
       ],
       [
-       91.114,
-       42.911
+       91.8769,
+       41.6197
       ],
       [
-       90.6333,
-       42.9238
+       91.5568,
+       41.3775
       ],
       [
-       90.1523,
-       42.9345
+       91.2391,
+       41.1344
       ],
       [
-       89.6712,
-       42.9433
+       90.9238,
+       40.8904
       ],
       [
-       89.19,
-       42.95
+       90.6107,
+       40.6456
       ],
       [
-       88.7371,
-       42.8735
+       90.3,
+       40.4
       ],
       [
-       88.2854,
-       42.7951
+       89.8502,
+       40.496
       ],
       [
-       87.8349,
-       42.7151
+       89.3992,
+       40.5902
       ],
       [
-       87.3855,
-       42.6332
+       88.9468,
+       40.6827
       ],
       [
-       86.9373,
-       42.5496
+       88.4933,
+       40.7734
       ],
       [
-       86.4903,
-       42.4643
+       88.0385,
+       40.8623
       ],
       [
-       86.0445,
-       42.3772
+       87.5825,
+       40.9494
       ],
       [
-       85.6,
-       42.2884
+       87.1253,
+       41.0347
       ],
       [
-       85.1567,
-       42.1979
+       86.6669,
+       41.1183
       ],
       [
-       84.7148,
-       42.1057
+       86.2074,
+       41.1999
       ],
       [
-       84.2741,
-       42.0117
+       85.7467,
+       41.2798
       ],
       [
-       83.8347,
-       41.9162
+       85.2849,
+       41.3578
       ],
       [
-       83.3967,
-       41.8189
+       84.822,
+       41.434
+      ],
+      [
+       84.3581,
+       41.5083
+      ],
+      [
+       83.8931,
+       41.5808
+      ],
+      [
+       83.427,
+       41.6513
       ],
       [
        82.96,
@@ -4754,12 +4794,12 @@
    "id": "arrive",
    "title": "Back at Chang'an",
    "time": "125 BC",
-   "narrative": "Zhang Qian reached the Han capital in 125 BC. Of the party of over a hundred, only he and Ganfu came back. The Shiji records the picture he gave the emperor: rich, settled states in Dayuan, Daxia and Anxi, militarily weak and eager for Han goods. Wu rewarded him with the post of palace counsellor. The report turned the Han court from defence against the Xiongnu toward the west.",
+   "narrative": "Zhang Qian reached the Han capital in 125 BC. Of the party of over a hundred, only he and Ganfu came back. The Shiji records the picture he gave the emperor: rich, settled states in Dayuan, Daxia and Anxi, militarily weak and eager for Han goods. Wu rewarded him with the post of palace counsellor. His news showed that advanced states lay to the west, with which China could profitably develop relations.",
    "positions": {
     "zq": {
      "at": [
-      108.942,
-      34.261
+      108.858,
+      34.308
      ]
     }
    },
@@ -4785,8 +4825,8 @@
        36.0
       ],
       [
-       108.942,
-       34.261
+       108.858,
+       34.308
       ]
      ],
      "conjectural": true
@@ -4824,52 +4864,48 @@
     "route": {
      "line": [
       [
-       108.942,
-       34.261
+       108.858,
+       34.308
       ],
       [
-       108.5791,
-       34.412
+       108.4693,
+       34.4682
       ],
       [
-       108.2148,
-       34.562
+       108.0791,
+       34.6271
       ],
       [
-       107.8493,
-       34.7108
+       107.6874,
+       34.7848
       ],
       [
-       107.4824,
-       34.8586
+       107.2942,
+       34.9412
       ],
       [
-       107.1142,
-       35.0052
+       106.8996,
+       35.0964
       ],
       [
-       106.7447,
-       35.1508
+       106.5034,
+       35.2503
       ],
       [
-       106.3739,
-       35.2952
+       106.1057,
+       35.4029
       ],
       [
-       106.0018,
-       35.4385
+       105.7065,
+       35.5541
       ],
       [
-       105.6283,
-       35.5806
+       105.3059,
+       35.7041
       ],
       [
-       105.2535,
-       35.7216
-      ],
-      [
-       104.8774,
-       35.8614
+       104.9037,
+       35.8527
       ],
       [
        104.5,
@@ -5068,92 +5104,104 @@
        42.817
       ],
       [
-       93.0346,
-       42.8398
+       93.1816,
+       42.5794
       ],
       [
-       92.5549,
-       42.8606
+       92.8517,
+       42.3409
       ],
       [
-       92.0749,
-       42.8794
+       92.5243,
+       42.1014
       ],
       [
-       91.5946,
-       42.8962
+       92.1994,
+       41.861
       ],
       [
-       91.114,
-       42.911
+       91.8769,
+       41.6197
       ],
       [
-       90.6333,
-       42.9238
+       91.5568,
+       41.3775
       ],
       [
-       90.1523,
-       42.9345
+       91.2391,
+       41.1344
       ],
       [
-       89.6712,
-       42.9433
+       90.9238,
+       40.8904
       ],
       [
-       89.19,
-       42.95
+       90.6107,
+       40.6456
       ],
       [
-       88.7371,
-       42.8735
+       90.3,
+       40.4
       ],
       [
-       88.2854,
-       42.7951
+       89.8502,
+       40.496
       ],
       [
-       87.8349,
-       42.7151
+       89.3992,
+       40.5902
       ],
       [
-       87.3855,
-       42.6332
+       88.9468,
+       40.6827
       ],
       [
-       86.9373,
-       42.5496
+       88.4933,
+       40.7734
       ],
       [
-       86.4903,
-       42.4643
+       88.0385,
+       40.8623
       ],
       [
-       86.0445,
-       42.3772
+       87.5825,
+       40.9494
       ],
       [
-       85.6,
-       42.2884
+       87.1253,
+       41.0347
       ],
       [
-       85.1567,
-       42.1979
+       86.6669,
+       41.1183
       ],
       [
-       84.7148,
-       42.1057
+       86.2074,
+       41.1999
       ],
       [
-       84.2741,
-       42.0117
+       85.7467,
+       41.2798
       ],
       [
-       83.8347,
-       41.9162
+       85.2849,
+       41.3578
       ],
       [
-       83.3967,
-       41.8189
+       84.822,
+       41.434
+      ],
+      [
+       84.3581,
+       41.5083
+      ],
+      [
+       83.8931,
+       41.5808
+      ],
+      [
+       83.427,
+       41.6513
       ],
       [
        82.96,
@@ -5816,48 +5864,44 @@
        36.0
       ],
       [
-       105.3654,
-       35.8473
+       105.3931,
+       35.8364
       ],
       [
-       105.7293,
-       35.6934
+       105.7845,
+       35.6715
       ],
       [
-       106.0918,
-       35.5385
+       106.1743,
+       35.5053
       ],
       [
-       106.453,
-       35.3825
+       106.5625,
+       35.3379
       ],
       [
-       106.8127,
-       35.2254
+       106.9491,
+       35.1693
       ],
       [
-       107.1711,
-       35.0673
+       107.334,
+       34.9994
       ],
       [
-       107.528,
-       34.9081
+       107.7174,
+       34.8284
       ],
       [
-       107.8836,
-       34.7478
+       108.0992,
+       34.6561
       ],
       [
-       108.2378,
-       34.5866
+       108.4794,
+       34.4826
       ],
       [
-       108.5906,
-       34.4243
-      ],
-      [
-       108.942,
-       34.261
+       108.858,
+       34.308
       ]
      ]
     }
@@ -5867,7 +5911,7 @@
    "id": "reports",
    "title": "What he reported",
    "time": "125-122 BC",
-   "narrative": "Beyond what he saw, Zhang Qian relayed what he heard of Anxi, the Parthian realm, of Tiaozhi on the Mesopotamian side, and of Shendu, India, where he had noticed goods that must have come by some road avoiding Xiongnu land. He thought that road might run through Sichuan. A second mission looked for it but failed after many attempts; the sources do not date it, so the map shows no move for it.",
+   "narrative": "Beyond what he saw, Zhang Qian passed on what he was told of Anxi, the Parthian realm, of Tiaozhi, the Seleucid lands in Mesopotamia, and of Shendu, India, on the Indus. He had noticed Indian products on his journey, and a road to India that the Xiongnu could not block was still to be found. His report said embassies could reach Shendu and Anxi more easily through the south-western kingdoms, and in 122 BC the emperor sent ambassadors to try to bring Yelang and Dian back into submission. Zhang Qian's own mission to open a route to India through Sichuan failed after many attempts.",
    "notes": [
     {
      "at": [
@@ -5879,8 +5923,8 @@
     },
     {
      "at": [
-      77.0,
-      28.0
+      70.0,
+      28.5
      ],
      "text": "Shendu: India, reported",
      "kind": "label"
@@ -5915,6 +5959,11 @@
      "name": "Sichuan",
      "wikidata": "Q19770",
      "role": "proposed route to India"
+    },
+    {
+     "name": "Emperor Wu of Han",
+     "wikidata": "Q7225",
+     "role": "sent ambassadors to the south-west, 122 BC"
     }
    ]
   },
@@ -5922,7 +5971,7 @@
    "id": "xiongnu121",
    "title": "Lost on the Xiongnu front",
    "time": "121 BC",
-   "narrative": "In 121 BC Zhang Qian, now Marquis of Bowang, joined the campaign to clear the Hexi corridor. He led a column meant to meet Li Guang's 4,000 horse, who marched out of Youbeiping in the east. Zhang Qian lost his way and missed the rendezvous. Li Guang's vanguard was surrounded by a far larger Xiongnu force and nearly wiped out. A Han court sentenced Zhang Qian to death. He paid a heavy ransom and was reduced to commoner status. The exact sites are reconstructed.",
+   "narrative": "In 121 BC Zhang Qian, now Marquis of Bowang, took part in the campaign to drive the Xiongnu out of the Hexi corridor. With Li Guang he formed a diversion in the east, to draw the Xiongnu away from Huo Qubing's main advance in the west. Li Guang led 4,000 horse out of Youbeiping, and Zhang Qian a separate supply and reinforcing column meant to join him. Zhang Qian lost his way and missed the rendezvous. Li Guang's vanguard was surrounded by a Xiongnu force about ten times its size and nearly wiped out. The Han military court sentenced Zhang Qian to death; he escaped execution by paying a heavy ransom, which cost him his titles and reduced him to commoner status.",
    "positions": {
     "zq": {
      "state": "hidden"
@@ -5935,8 +5984,8 @@
     },
     "zqcol": {
      "at": [
-      112.0,
-      40.0
+      118.0,
+      42.9
      ]
     }
    },
@@ -5964,16 +6013,16 @@
      "type": "march",
      "path": [
       [
-       108.942,
-       34.261
+       116.8,
+       40.6
       ],
       [
-       110.5,
-       37.5
+       117.3,
+       41.8
       ],
       [
-       112.0,
-       40.0
+       118.0,
+       42.9
       ]
      ],
      "conjectural": true
@@ -5982,8 +6031,8 @@
    "notes": [
     {
      "at": [
-      118.50798,
-      46.048301
+      122.24601,
+      45.148981
      ],
      "text": "Li Guang surrounded, about 1 to 10",
      "kind": "clash"
@@ -5994,10 +6043,10 @@
    },
    "camera": {
     "center": [
-     112.0,
-     41.0
+     119.0,
+     42.4
     ],
-    "zoom": 4.6
+    "zoom": 5.2
    },
    "entities": [
     {
@@ -6005,6 +6054,11 @@
      "wikidata": "Q7209",
      "role": "waging the Hexi campaign",
      "show": true
+    },
+    {
+     "name": "Li Guang",
+     "wikidata": "Q706443",
+     "role": "led the 4,000 horse"
     }
    ],
    "features": {
@@ -6017,7 +6071,7 @@
    "id": "wusun",
    "title": "Mission to the Wusun",
    "time": "119 BC",
-   "narrative": "With the Xiongnu pushed back, the emperor sent Zhang Qian west again, from 119 BC, to win over the Wusun, a nomad people of the Ili valley. The party was far larger than the first and carried gifts. The route is traced here along the northern Tarim oases and the Tian Shan foothills. The Wusun did not agree to a full alliance, but they sent envoys back, and Zhang Qian's lieutenants went on to other states.",
+   "narrative": "With the Xiongnu pushed back, the emperor sent Zhang Qian west again, on a third mission from 119 BC, to build ties with the Wusun, a semi-nomadic people who had settled the Ili valley. Under the agreement the Wusun would attack the Xiongnu together with the Han, and were offered a Han princess in marriage and the return of their old homeland in Gansu. Fearing the Xiongnu, the Wusun had second thoughts and suggested sending a delegation to the Han.",
    "positions": {
     "liguang": {
      "state": "hidden"
@@ -6027,8 +6081,8 @@
     },
     "zq3": {
      "at": [
-      81.5,
-      43.7
+      78.3,
+      42.5
      ]
     }
    },
@@ -6038,8 +6092,8 @@
      "type": "explore",
      "path": [
       [
-       108.942,
-       34.261
+       108.858,
+       34.308
       ],
       [
        102.635,
@@ -6062,8 +6116,8 @@
        41.72
       ],
       [
-       81.5,
-       43.7
+       78.3,
+       42.5
       ]
      ],
      "conjectural": true
@@ -6101,76 +6155,76 @@
      "active": true,
      "line": [
       [
-       108.942,
-       34.261
+       108.858,
+       34.308
       ],
       [
-       108.6068,
-       34.4731
+       108.527,
+       34.5173
       ],
       [
-       108.2698,
-       34.6843
+       108.1944,
+       34.7257
       ],
       [
-       107.9311,
-       34.8945
+       107.8601,
+       34.9331
       ],
       [
-       107.5907,
-       35.1039
+       107.5241,
+       35.1397
       ],
       [
-       107.2486,
-       35.3122
+       107.1864,
+       35.3453
       ],
       [
-       106.9046,
-       35.5196
+       106.847,
+       35.55
       ],
       [
-       106.559,
-       35.726
+       106.5059,
+       35.7537
       ],
       [
-       106.2115,
-       35.9314
+       106.163,
+       35.9565
       ],
       [
-       105.8622,
-       36.1358
+       105.8183,
+       36.1582
       ],
       [
-       105.5111,
-       36.3392
+       105.4719,
+       36.359
       ],
       [
-       105.1581,
-       36.5416
+       105.1237,
+       36.5588
       ],
       [
-       104.8033,
-       36.7429
+       104.7737,
+       36.7575
       ],
       [
-       104.4467,
-       36.9431
+       104.4218,
+       36.9553
       ],
       [
-       104.0881,
-       37.1423
+       104.0682,
+       37.152
       ],
       [
-       103.7277,
-       37.3404
+       103.7127,
+       37.3476
       ],
       [
-       103.3654,
-       37.5374
+       103.3553,
+       37.5421
       ],
       [
-       103.0012,
-       37.7332
+       102.9961,
+       37.7356
       ],
       [
        102.635,
@@ -6377,32 +6431,44 @@
        41.72
       ],
       [
-       82.757,
-       42.004
+       82.4993,
+       41.8064
       ],
       [
-       82.5523,
-       42.2876
+       82.0374,
+       41.891
       ],
       [
-       82.3457,
-       42.5708
+       81.5742,
+       41.9737
       ],
       [
-       82.1372,
-       42.8537
+       81.1099,
+       42.0546
       ],
       [
-       81.9267,
-       43.1362
+       80.6443,
+       42.1336
       ],
       [
-       81.7144,
-       43.4183
+       80.1777,
+       42.2107
       ],
       [
-       81.5,
-       43.7
+       79.7099,
+       42.2859
+      ],
+      [
+       79.241,
+       42.3592
+      ],
+      [
+       78.771,
+       42.4305
+      ],
+      [
+       78.3,
+       42.5
       ]
      ]
     },
@@ -6415,12 +6481,12 @@
    "id": "return115",
    "title": "Return and death",
    "time": "115-113 BC",
-   "narrative": "Zhang Qian came back in 115 BC. The Shiji says he was made grand messenger, one of the nine highest ministers, and died a year or so later. Accounts of the year differ, and the modern literature settles on 113 BC. His tomb is near Chenggu, close to Hanzhong, where a clay mould reading Home of the Bowang was found in 1945. Embassies kept to the roads he had sketched.",
+   "narrative": "Zhang Qian came back in 115 BC. The Shiji says he was made grand messenger, one of the nine highest ministers, and died a year or so later. Accounts of the year differ: his death is given as about 114 BC, while Hulsewé and Loewe, following Shih Chih-mien, put it in 113 BC. His tomb lies near Chenggu, just east of Hanzhong; during repairs there in 1945 a clay mould inscribed Home of the Bowang (Marquis) was found.",
    "positions": {
     "zq3": {
      "at": [
-      108.942,
-      34.261
+      108.858,
+      34.308
      ]
     }
    },
@@ -6430,8 +6496,8 @@
      "type": "march",
      "path": [
       [
-       81.5,
-       43.7
+       78.3,
+       42.5
       ],
       [
        82.96,
@@ -6454,8 +6520,8 @@
        37.928
       ],
       [
-       108.942,
-       34.261
+       108.858,
+       34.308
       ]
      ],
      "conjectural": true
@@ -6497,7 +6563,7 @@
    "id": "legacy",
    "title": "The road he opened",
    "time": "after 115 BC",
-   "narrative": "After his reports the Han court sent many embassies a year, some of several hundred people, to the states he had described. Han envoys reached Parthia, and about 100 BC the Parthian ruler's own envoys came back with them to China. Zhang Qian had not found an ally against the Xiongnu, but he had opened the first official channel across Central Asia, the route later called the Silk Road. Dayuan's horses would bring a Han war in 104 BC.",
+   "narrative": "After his reports the Han court sent many embassies a year, some of several hundred people, to the states he had described. Han envoys reached Parthia, and about 100 BC the Parthian ruler's own envoys came back with them to China. Zhang Qian had not found an ally against the Xiongnu, but his missions had opened trade routes across Central Asia, the routes later known as the Silk Road. Dayuan's refusal to give up its horses would bring two Han campaigns against it, in 104 and 102 BC.",
    "positions": {
     "zq3": {
      "state": "hidden"
@@ -6536,52 +6602,48 @@
     "route": {
      "line": [
       [
-       108.942,
-       34.261
+       108.858,
+       34.308
       ],
       [
-       108.5791,
-       34.412
+       108.4693,
+       34.4682
       ],
       [
-       108.2148,
-       34.562
+       108.0791,
+       34.6271
       ],
       [
-       107.8493,
-       34.7108
+       107.6874,
+       34.7848
       ],
       [
-       107.4824,
-       34.8586
+       107.2942,
+       34.9412
       ],
       [
-       107.1142,
-       35.0052
+       106.8996,
+       35.0964
       ],
       [
-       106.7447,
-       35.1508
+       106.5034,
+       35.2503
       ],
       [
-       106.3739,
-       35.2952
+       106.1057,
+       35.4029
       ],
       [
-       106.0018,
-       35.4385
+       105.7065,
+       35.5541
       ],
       [
-       105.6283,
-       35.5806
+       105.3059,
+       35.7041
       ],
       [
-       105.2535,
-       35.7216
-      ],
-      [
-       104.8774,
-       35.8614
+       104.9037,
+       35.8527
       ],
       [
        104.5,
@@ -6780,92 +6842,104 @@
        42.817
       ],
       [
-       93.0346,
-       42.8398
+       93.1816,
+       42.5794
       ],
       [
-       92.5549,
-       42.8606
+       92.8517,
+       42.3409
       ],
       [
-       92.0749,
-       42.8794
+       92.5243,
+       42.1014
       ],
       [
-       91.5946,
-       42.8962
+       92.1994,
+       41.861
       ],
       [
-       91.114,
-       42.911
+       91.8769,
+       41.6197
       ],
       [
-       90.6333,
-       42.9238
+       91.5568,
+       41.3775
       ],
       [
-       90.1523,
-       42.9345
+       91.2391,
+       41.1344
       ],
       [
-       89.6712,
-       42.9433
+       90.9238,
+       40.8904
       ],
       [
-       89.19,
-       42.95
+       90.6107,
+       40.6456
       ],
       [
-       88.7371,
-       42.8735
+       90.3,
+       40.4
       ],
       [
-       88.2854,
-       42.7951
+       89.8502,
+       40.496
       ],
       [
-       87.8349,
-       42.7151
+       89.3992,
+       40.5902
       ],
       [
-       87.3855,
-       42.6332
+       88.9468,
+       40.6827
       ],
       [
-       86.9373,
-       42.5496
+       88.4933,
+       40.7734
       ],
       [
-       86.4903,
-       42.4643
+       88.0385,
+       40.8623
       ],
       [
-       86.0445,
-       42.3772
+       87.5825,
+       40.9494
       ],
       [
-       85.6,
-       42.2884
+       87.1253,
+       41.0347
       ],
       [
-       85.1567,
-       42.1979
+       86.6669,
+       41.1183
       ],
       [
-       84.7148,
-       42.1057
+       86.2074,
+       41.1999
       ],
       [
-       84.2741,
-       42.0117
+       85.7467,
+       41.2798
       ],
       [
-       83.8347,
-       41.9162
+       85.2849,
+       41.3578
       ],
       [
-       83.3967,
-       41.8189
+       84.822,
+       41.434
+      ],
+      [
+       84.3581,
+       41.5083
+      ],
+      [
+       83.8931,
+       41.5808
+      ],
+      [
+       83.427,
+       41.6513
       ],
       [
        82.96,

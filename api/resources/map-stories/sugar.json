@@ -24,9 +24,9 @@
   ],
   "zoom": 1.8
  },
- "intro": "Sugar began as a grass that people chewed. Sugarcane was bred in New Guinea from about 4000 BC and in Taiwan and\n        southern China, and Austronesian voyagers carried it through the islands to India, where by the first centuries AD makers\n        learned to turn its juice into storable crystals. From there the craft moved to Persia, China, the Abbasid world, Egypt and\n        Iberia, to Venetian estates at Tyre, to Cyprus and Sicily, to Madeira and the Canaries, and then across the Atlantic. This\n        story follows that diffusion from 500 BC to 1700, ending where cane sugar had become a cheap bulk commodity of the Atlantic\n        economy, grown by enslaved labour. Austronesian cane in Polynesia, and the beet and indenture eras that follow, are left out.",
- "outcome": "By 1700 cane sugar had moved from a Papuan food plant to a bulk commodity grown across the Caribbean and Brazil and\n        sold in Europe, resting on the labour of enslaved people.",
- "uncertainty": "Every route and spread area here is reconstructed, since the sources name countries and dates but not paths: the\n        island and India start, Nearchus's coast line, the Persia, China and Abbasid-to-Iberia trade lines, the Venice to Tyre run, the\n        Atlantic voyages and the triangle leg to West Africa. Dates are given as the sources round them: domestication is given as\n        about 4000 BC in one article and 6,000 years ago in another, and the 1540 Brazil mill counts come from one article and are\n        uncertain. The Pacific carriage of cane into Polynesia is omitted.",
+ "intro": "Sugar began as a grass that Papuans and Austronesians grew mainly as food for their pigs. Sugarcane was bred in New\n        Guinea from about 4000 BC and grown in Taiwan and southern China, and Austronesian voyagers and traders carried it through the\n        islands to India, where makers learned to turn its juice into storable crystals. From there the craft moved to Persia, China,\n        the Abbasid world, Egypt and Iberia, to Venetian estates at Tyre, to Cyprus and Sicily, to Madeira and the Canaries, and then\n        across the Atlantic. This story follows that diffusion from 500 BC to 1700, as cane sugar, from about 1500, began to become a\n        much cheaper bulk commodity of the Atlantic economy, grown by enslaved labour. Austronesian cane in Polynesia, and the beet and\n        indenture eras that follow, are left out.",
+ "outcome": "By 1700 sugarcane, first grown in New Guinea mainly as food for pigs, had become a bulk commodity grown across the\n        Caribbean and Brazil for European markets, with enslaved Africans the main labour force on the plantations.",
+ "uncertainty": "No path is recorded, only countries and dates, so every route and spread area is reconstructed, from the\n        island start to the triangle leg from West Africa; where in Persia cane first grew is not recorded. Accounts differ on dates.\n        The Persian and Greek discovery of the cane that Strabo reports is placed between the sixth and fourth centuries BC and\n        their adoption of it is undated, while cultivation and processing reached Persia by the sixth century AD. Cane reached China and India by about\n        1000 BC in one account, India and then southern China by 500 BC in another. Granulated crystals are dated to about AD 350 in\n        India, refined sugar also to about 2,500 years ago, and Dioscorides and Pliny the Elder described Indian sugar in the first\n        century AD. Arab traders brought sugar to Egypt, North Africa and Andalusia from about the eighth century, while the refining\n        technique is said to have reached the Mediterranean in the thirteenth. Cane plantations in the Caribbean and South America\n        are also said to begin in the eighteenth century, against the Hispaniola harvest of 1501 and the mills of 1520–1540. The\n        1540 Brazil mill counts are unattributed figures. Cane's Pacific carriage into Polynesia is omitted.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -48,6 +48,26 @@
   {
    "title": "Sugarcane — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Sugarcane",
+   "kind": "web"
+  },
+  {
+   "title": "Nearchus — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nearchus",
+   "kind": "web"
+  },
+  {
+   "title": "Gundeshapur — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gundeshapur",
+   "kind": "web"
+  },
+  {
+   "title": "Christopher Columbus — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Christopher_Columbus",
+   "kind": "web"
+  },
+  {
+   "title": "Santo Domingo — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Santo_Domingo",
    "kind": "web"
   }
  ],
@@ -267,6 +287,20 @@
    }
   },
   {
+   "id": "la-isabela",
+   "kind": "port",
+   "label": "La Isabela",
+   "at": [
+    -71.079,
+    19.89
+   ],
+   "active": false,
+   "entity": {
+    "name": "La Isabela",
+    "wikidata": "Q1543031"
+   }
+  },
+  {
    "id": "havana",
    "kind": "port",
    "label": "Havana",
@@ -309,7 +343,7 @@
    "id": "east-area",
    "kind": "region",
    "region_kind": "spread",
-   "label": "Cane on the Malay coast",
+   "label": "Cane in Island Southeast Asia (western edge)",
    "area": [
     [
      99.8908,
@@ -431,7 +465,7 @@
    "id": "persia-area",
    "kind": "region",
    "region_kind": "spread",
-   "label": "Khuzestan cane lands",
+   "label": "Persian cane (placement reconstructed)",
    "area": [
     [
      49.5395,
@@ -485,52 +519,48 @@
    "label": "First Chinese plantations",
    "area": [
     [
-     104.2846,
-     29.4676
+     116.8445,
+     30.5778
     ],
     [
-     103.4307,
-     29.5426
+     103.6605,
+     29.477
     ],
     [
-     102.7713,
-     30.0211
+     102.9287,
+     29.8464
     ],
     [
-     102.5365,
-     30.7385
+     102.5547,
+     30.5064
     ],
     [
-     102.668,
-     31.2272
+     102.6717,
+     31.2346
     ],
     [
-     107.9651,
-     35.2314
+     108.5175,
+     35.4704
     ],
     [
-     108.5388,
-     35.4752
+     109.4472,
+     35.4481
     ],
     [
-     119.7876,
-     33.613
+     117.0919,
+     32.9535
     ],
     [
-     120.545,
-     33.2093
+     117.7414,
+     32.4915
     ],
     [
-     120.8856,
-     32.5175
+     117.9545,
+     32.0464
     ],
     [
-     120.5247,
-     31.5802
-    ],
-    [
-     119.4849,
-     31.1464
+     117.7427,
+     31.1214
     ]
    ],
    "active": false,
@@ -717,48 +747,52 @@
    "label": "Venetian estates near Tyre",
    "area": [
     [
-     36.8106,
-     33.3566
+     35.4567,
+     33.0516
     ],
     [
-     35.6278,
-     31.647
+     35.3519,
+     32.9417
     ],
     [
-     35.3407,
-     31.5517
+     35.2269,
+     32.9212
     ],
     [
-     35.0399,
-     31.6084
+     35.1454,
+     32.943
     ],
     [
-     34.8267,
-     31.7982
+     35.0576,
+     33.0204
     ],
     [
-     34.6861,
-     33.4161
+     34.9881,
+     33.2261
     ],
     [
-     34.8711,
-     33.6308
+     34.9836,
+     33.3006
     ],
     [
-     35.0635,
-     33.7079
+     35.0157,
+     33.3702
     ],
     [
-     36.1727,
-     33.937
+     35.1979,
+     33.5275
     ],
     [
-     36.4826,
-     33.9232
+     35.3121,
+     33.5771
     ],
     [
-     36.7861,
-     33.6956
+     35.4774,
+     33.5451
+    ],
+    [
+     35.5636,
+     33.4234
     ]
    ],
    "active": false,
@@ -1218,6 +1252,112 @@
    "side": "c"
   },
   {
+   "id": "catarina-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Santa Catarina Island mills",
+   "area": [
+    [
+     -48.2485,
+     -27.7267
+    ],
+    [
+     -48.2677,
+     -27.8297
+    ],
+    [
+     -48.3485,
+     -27.9059
+    ],
+    [
+     -48.4637,
+     -27.9295
+    ],
+    [
+     -48.5742,
+     -27.8924
+    ],
+    [
+     -48.6427,
+     -27.8074
+    ],
+    [
+     -48.6802,
+     -27.575
+    ],
+    [
+     -48.6395,
+     -27.4421
+    ],
+    [
+     -48.505,
+     -27.3736
+    ],
+    [
+     -48.3553,
+     -27.4095
+    ],
+    [
+     -48.2869,
+     -27.4944
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "guiana-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Demerara and Surinam mills",
+   "area": [
+    [
+     -55.0292,
+     6.2952
+    ],
+    [
+     -54.7651,
+     6.0728
+    ],
+    [
+     -54.7365,
+     5.7299
+    ],
+    [
+     -54.96,
+     5.4673
+    ],
+    [
+     -55.2179,
+     5.4203
+    ],
+    [
+     -58.2863,
+     6.377
+    ],
+    [
+     -58.5521,
+     6.5976
+    ],
+    [
+     -58.6013,
+     6.854
+    ],
+    [
+     -58.4353,
+     7.1561
+    ],
+    [
+     -58.1025,
+     7.253
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
    "id": "barbados-area",
    "kind": "region",
    "region_kind": "spread",
@@ -1438,88 +1578,100 @@
      24.0
     ],
     [
-     66.4804,
-     24.1196
+     66.5037,
+     24.1132
     ],
     [
-     65.5591,
-     24.2336
+     65.6058,
+     24.2212
     ],
     [
-     64.6362,
-     24.3421
+     64.7064,
+     24.3239
     ],
     [
-     63.7117,
-     24.445
+     63.8056,
+     24.4213
     ],
     [
-     62.7858,
-     24.5423
+     62.9034,
+     24.5133
     ],
     [
-     61.8585,
-     24.6339
+     62.0,
+     24.6
     ],
     [
-     60.9299,
-     24.7198
+     61.1633,
+     24.7294
     ],
     [
-     60.0,
-     24.8
+     60.3249,
+     24.8541
     ],
     [
-     59.2882,
-     25.147
+     59.4849,
+     24.9741
     ],
     [
-     58.5723,
-     25.4906
+     58.6432,
+     25.0894
     ],
     [
-     57.8523,
-     25.8306
+     57.8,
+     25.2
     ],
     [
-     57.1283,
-     26.1671
+     57.3015,
+     25.5508
     ],
     [
-     56.4,
-     26.5
+     56.8,
+     25.9
     ],
     [
-     55.5257,
-     26.6909
+     56.55,
+     26.45
     ],
     [
-     54.6485,
-     26.8764
+     56.0,
+     26.45
     ],
     [
-     53.7684,
-     27.0564
+     55.4997,
+     26.3759
     ],
     [
-     52.8856,
-     27.231
+     55.0,
+     26.3
     ],
     [
-     52.0,
-     27.4
+     54.4,
+     26.3012
     ],
     [
-     51.4577,
-     27.9033
+     53.8,
+     26.3
     ],
     [
-     50.9104,
-     28.4044
+     53.053,
+     26.752
     ],
     [
-     50.3579,
-     28.9033
+     52.3,
+     27.2
+    ],
+    [
+     51.6039,
+     27.8018
+    ],
+    [
+     50.9,
+     28.4
+    ],
+    [
+     50.3526,
+     28.9011
     ],
     [
      49.8,
@@ -2267,223 +2419,275 @@
      31.199
     ],
     [
-     29.4883,
-     31.2642
+     29.4948,
+     31.1871
     ],
     [
-     29.081,
-     31.3281
+     29.0946,
+     31.1739
     ],
     [
-     28.6732,
-     31.3907
+     28.6946,
+     31.1595
     ],
     [
-     28.2648,
-     31.452
+     28.2948,
+     31.1439
     ],
     [
-     27.8559,
-     31.512
+     27.895,
+     31.127
     ],
     [
-     27.4465,
-     31.5707
+     27.4954,
+     31.1089
     ],
     [
-     27.0366,
-     31.6281
+     27.096,
+     31.0896
     ],
     [
-     26.6262,
-     31.6842
+     26.6967,
+     31.0691
     ],
     [
-     26.2153,
-     31.739
+     26.2976,
+     31.0473
     ],
     [
-     25.8039,
-     31.7924
+     25.8987,
+     31.0242
     ],
     [
-     25.392,
-     31.8446
+     25.5,
+     31.0
     ],
     [
-     24.9797,
-     31.8954
+     25.1547,
+     31.1443
     ],
     [
-     24.567,
-     31.9448
+     24.8084,
+     31.2876
     ],
     [
-     24.1538,
-     31.993
+     24.4611,
+     31.43
     ],
     [
-     23.7401,
-     32.0398
+     24.1127,
+     31.5714
     ],
     [
-     23.3261,
-     32.0852
+     23.7632,
+     31.712
     ],
     [
-     22.9116,
-     32.1293
+     23.4127,
+     31.8515
     ],
     [
-     22.4968,
-     32.1721
+     23.0611,
+     31.9901
     ],
     [
-     22.0815,
-     32.2135
+     22.7085,
+     32.1277
     ],
     [
-     21.6659,
-     32.2535
+     22.3548,
+     32.2644
     ],
     [
-     21.2499,
-     32.2922
-    ],
-    [
-     20.8336,
-     32.3295
-    ],
-    [
-     20.417,
-     32.3654
-    ],
-    [
-     20.0,
+     22.0,
      32.4
     ],
     [
-     19.6001,
-     32.4901
+     21.6375,
+     32.242
     ],
     [
-     19.1995,
-     32.579
+     21.2762,
+     32.0831
     ],
     [
-     18.798,
-     32.6665
+     20.9162,
+     31.923
     ],
     [
-     18.3958,
-     32.7528
+     20.5575,
+     31.762
     ],
     [
-     17.9928,
-     32.8379
+     20.2,
+     31.6
     ],
     [
-     17.589,
-     32.9216
+     20.2,
+     31.3
     ],
     [
-     17.1845,
-     33.004
+     20.2,
+     31.0
     ],
     [
-     16.7792,
-     33.0851
+     20.2,
+     30.7
     ],
     [
-     16.3731,
-     33.1649
+     19.8586,
+     30.6018
     ],
     [
-     15.9664,
-     33.2434
+     19.5179,
+     30.5026
     ],
     [
-     15.5589,
-     33.3205
+     19.1779,
+     30.4026
     ],
     [
-     15.1507,
-     33.3963
+     18.8386,
+     30.3018
     ],
     [
-     14.7418,
-     33.4708
+     18.5,
+     30.2
     ],
     [
-     14.3322,
-     33.5439
+     18.1687,
+     30.3188
     ],
     [
-     13.9219,
-     33.6157
+     17.8365,
+     30.4367
     ],
     [
-     13.5109,
-     33.6861
+     17.5036,
+     30.5538
     ],
     [
-     13.0993,
-     33.7552
+     17.1699,
+     30.6701
     ],
     [
-     12.687,
-     33.8229
+     16.8353,
+     30.7855
     ],
     [
-     12.274,
-     33.8892
+     16.5,
+     30.9
     ],
     [
-     11.8605,
-     33.9541
+     16.1702,
+     31.1021
     ],
     [
-     11.4462,
-     34.0177
+     15.839,
+     31.3034
     ],
     [
-     11.0314,
-     34.0799
+     15.5064,
+     31.5039
     ],
     [
-     10.616,
-     34.1406
+     15.1724,
+     31.7035
     ],
     [
-     10.2,
-     34.2
+     14.8369,
+     31.9022
     ],
     [
-     10.2,
-     34.525
+     14.5,
+     32.1
     ],
     [
-     10.2,
-     34.85
+     14.1266,
+     32.2267
     ],
     [
-     10.2,
-     35.175
+     13.7521,
+     32.3522
     ],
     [
-     10.2,
+     13.3766,
+     32.4767
+    ],
+    [
+     13.0,
+     32.6
+    ],
+    [
+     12.6011,
+     32.6625
+    ],
+    [
+     12.2016,
+     32.7238
+    ],
+    [
+     11.8016,
+     32.7838
+    ],
+    [
+     11.4011,
+     32.8425
+    ],
+    [
+     11.0,
+     32.9
+    ],
+    [
+     10.7515,
+     33.0757
+    ],
+    [
+     10.502,
+     33.251
+    ],
+    [
+     10.2515,
+     33.4258
+    ],
+    [
+     10.0,
+     33.6
+    ],
+    [
+     10.0654,
+     33.9168
+    ],
+    [
+     10.1313,
+     34.2335
+    ],
+    [
+     10.1977,
+     34.5502
+    ],
+    [
+     10.2646,
+     34.8668
+    ],
+    [
+     10.332,
+     35.1834
+    ],
+    [
+     10.4,
      35.5
     ],
     [
-     10.2,
+     10.3506,
      35.825
     ],
     [
-     10.2,
+     10.3008,
      36.15
     ],
     [
-     10.2,
+     10.2506,
      36.475
     ],
     [
@@ -2491,160 +2695,192 @@
      36.8
     ],
     [
-     9.7699,
-     36.7717
+     9.798,
+     36.7554
     ],
     [
-     9.3401,
-     36.7418
+     9.3964,
+     36.7094
     ],
     [
-     8.9107,
-     36.7103
+     8.9954,
+     36.662
     ],
     [
-     8.4816,
-     36.6773
+     8.5948,
+     36.6134
     ],
     [
-     8.053,
-     36.6428
+     8.1948,
+     36.5634
     ],
     [
-     7.6247,
-     36.6068
+     7.7953,
+     36.512
     ],
     [
-     7.1968,
-     36.5692
+     7.3963,
+     36.4593
     ],
     [
-     6.7693,
-     36.5301
+     6.9979,
+     36.4053
     ],
     [
-     6.3423,
-     36.4894
+     6.6,
+     36.35
     ],
     [
-     5.9157,
-     36.4473
+     6.201,
+     36.3776
     ],
     [
-     5.4896,
-     36.4036
+     5.8017,
+     36.4038
     ],
     [
-     5.064,
-     36.3584
+     5.4021,
+     36.4287
     ],
     [
-     4.6389,
-     36.3118
+     5.0023,
+     36.4522
     ],
     [
-     4.2143,
-     36.2636
+     4.6023,
+     36.4745
     ],
     [
-     3.7903,
-     36.2139
+     4.202,
+     36.4954
     ],
     [
-     3.3667,
-     36.1627
+     3.8015,
+     36.5149
     ],
     [
-     2.9438,
-     36.11
+     3.4009,
+     36.5331
     ],
     [
-     2.5214,
-     36.0558
+     3.0,
+     36.55
     ],
     [
-     2.0996,
-     36.0002
+     2.5955,
+     36.4442
     ],
     [
-     1.6784,
-     35.9431
+     2.1921,
+     36.3371
     ],
     [
-     1.2579,
-     35.8845
+     1.7899,
+     36.2287
     ],
     [
-     0.8379,
-     35.8245
+     1.3887,
+     36.1189
     ],
     [
-     0.4186,
-     35.763
+     0.9887,
+     36.0077
     ],
     [
-     0.0,
+     0.5898,
+     35.8953
+    ],
+    [
+     0.1921,
+     35.7815
+    ],
+    [
+     -0.2045,
+     35.6664
+    ],
+    [
+     -0.6,
+     35.55
+    ],
+    [
+     -0.9527,
+     35.339
+    ],
+    [
+     -1.3037,
+     35.127
+    ],
+    [
+     -1.6527,
+     34.914
+    ],
+    [
+     -2.0,
+     34.7
+    ],
+    [
+     -2.3777,
+     34.6165
+    ],
+    [
+     -2.7547,
+     34.5319
+    ],
+    [
+     -3.1309,
+     34.4461
+    ],
+    [
+     -3.5063,
+     34.3591
+    ],
+    [
+     -3.8809,
+     34.2711
+    ],
+    [
+     -4.2547,
+     34.1818
+    ],
+    [
+     -4.6278,
+     34.0915
+    ],
+    [
+     -5.0,
+     34.0
+    ],
+    [
+     -5.1311,
+     34.2837
+    ],
+    [
+     -5.263,
+     34.5672
+    ],
+    [
+     -5.3959,
+     34.8507
+    ],
+    [
+     -5.5296,
+     35.1339
+    ],
+    [
+     -5.6643,
+     35.417
+    ],
+    [
+     -5.8,
      35.7
     ],
     [
-     -0.4296,
-     35.7246
+     -5.9632,
+     35.9769
     ],
     [
-     -0.8594,
-     35.7477
-    ],
-    [
-     -1.2895,
-     35.7692
-    ],
-    [
-     -1.7198,
-     35.7892
-    ],
-    [
-     -2.1503,
-     35.8077
-    ],
-    [
-     -2.5811,
-     35.8246
-    ],
-    [
-     -3.0119,
-     35.84
-    ],
-    [
-     -3.443,
-     35.8538
-    ],
-    [
-     -3.8742,
-     35.8662
-    ],
-    [
-     -4.3055,
-     35.8769
-    ],
-    [
-     -4.7369,
-     35.8862
-    ],
-    [
-     -5.1684,
-     35.8939
-    ],
-    [
-     -5.6,
-     35.9
-    ],
-    [
-     -5.8298,
-     36.1104
-    ],
-    [
-     -6.0608,
-     36.3204
+     -6.1275,
+     36.2536
     ],
     [
      -6.293,
@@ -2666,108 +2902,132 @@
      45.437
     ],
     [
-     13.0997,
-     44.7733
+     12.821,
+     45.0195
     ],
     [
-     13.847,
-     44.1047
+     13.3,
+     44.6
     ],
     [
-     14.5774,
-     43.4313
+     13.992,
+     44.106
     ],
     [
-     15.2918,
-     42.7533
+     14.6724,
+     43.6079
     ],
     [
-     15.9906,
-     42.0711
+     15.3417,
+     43.1059
     ],
     [
-     16.6746,
-     41.3846
+     16.0,
+     42.6
     ],
     [
-     17.3442,
-     40.6942
+     16.7445,
+     42.0319
     ],
     [
-     18.0,
-     40.0
+     17.4757,
+     41.4591
     ],
     [
-     18.9228,
-     39.461
+     18.1941,
+     40.8817
     ],
     [
-     19.8312,
-     38.9147
+     18.9,
+     40.3
     ],
     [
-     20.7257,
-     38.3616
+     19.1015,
+     39.8002
     ],
     [
-     21.6066,
-     37.8017
+     19.3,
+     39.3
     ],
     [
-     22.4741,
-     37.2354
+     19.7369,
+     38.6273
     ],
     [
-     23.3287,
-     36.6629
+     20.1656,
+     37.9531
     ],
     [
-     24.1705,
-     36.0844
+     20.5866,
+     37.2773
     ],
     [
-     25.0,
-     35.5
+     21.0,
+     36.6
     ],
     [
-     26.0101,
-     35.4039
+     21.7526,
+     36.3273
     ],
     [
-     27.0176,
-     35.2995
+     22.5,
+     36.05
     ],
     [
-     28.0225,
-     35.1867
+     23.006,
+     35.5687
     ],
     [
-     29.0245,
-     35.0657
+     23.506,
+     35.0854
     ],
     [
-     30.0234,
-     34.9364
+     24.0,
+     34.6
     ],
     [
-     31.0191,
-     34.799
+     25.0055,
+     34.566
     ],
     [
-     32.0113,
-     34.6535
+     26.01,
+     34.5238
+    ],
+    [
+     27.0135,
+     34.4734
+    ],
+    [
+     28.0156,
+     34.4148
+    ],
+    [
+     29.0162,
+     34.348
+    ],
+    [
+     30.0152,
+     34.2731
+    ],
+    [
+     31.0122,
+     34.1901
+    ],
+    [
+     32.0072,
+     34.099
     ],
     [
      33.0,
-     34.5
+     34.0
     ],
     [
-     33.739,
-     34.095
+     33.7361,
+     33.7617
     ],
     [
-     34.471,
-     33.6856
+     34.4681,
+     33.519
     ],
     [
      35.196,
@@ -2868,236 +3128,296 @@
      28.129
     ],
     [
-     -16.4297,
-     27.9679
+     -16.2608,
+     27.6326
     ],
     [
-     -17.4214,
-     27.7997
+     -17.0792,
+     27.1314
     ],
     [
-     -18.41,
-     27.6245
+     -17.8902,
+     26.6255
     ],
     [
-     -19.3954,
-     27.4422
+     -18.694,
+     26.115
     ],
     [
-     -20.3774,
-     27.2531
+     -19.4908,
+     25.6001
     ],
     [
-     -21.3561,
-     27.0571
+     -20.2807,
+     25.0809
     ],
     [
-     -22.3312,
-     26.8544
+     -21.0639,
+     24.5576
     ],
     [
-     -23.3029,
-     26.645
+     -21.8406,
+     24.0303
     ],
     [
-     -24.2709,
-     26.4291
+     -22.611,
+     23.499
     ],
     [
-     -25.2352,
-     26.2066
+     -23.3751,
+     22.964
     ],
     [
-     -26.1958,
-     25.9777
+     -24.1332,
+     22.4254
     ],
     [
-     -27.1527,
-     25.7425
+     -24.8854,
+     21.8833
     ],
     [
-     -28.1057,
-     25.5011
+     -25.6319,
+     21.3378
     ],
     [
-     -29.0548,
-     25.2536
+     -26.3728,
+     20.789
+    ],
+    [
+     -27.1084,
+     20.2371
+    ],
+    [
+     -27.8387,
+     19.6821
+    ],
+    [
+     -28.564,
+     19.1242
+    ],
+    [
+     -29.2843,
+     18.5635
     ],
     [
      -30.0,
-     25.0
+     18.0
     ],
     [
-     -30.9777,
-     24.8691
+     -30.9195,
+     17.9297
     ],
     [
-     -31.9533,
-     24.7319
+     -31.8382,
+     17.8551
     ],
     [
-     -32.9267,
-     24.5884
+     -32.7561,
+     17.7762
     ],
     [
-     -33.8978,
-     24.4386
+     -33.6732,
+     17.6931
     ],
     [
-     -34.8666,
-     24.2826
+     -34.5894,
+     17.6057
     ],
     [
-     -35.8329,
-     24.1206
+     -35.5047,
+     17.514
     ],
     [
-     -36.7968,
-     23.9524
+     -36.419,
+     17.4182
     ],
     [
-     -37.7581,
-     23.7783
+     -37.3324,
+     17.3182
     ],
     [
-     -38.7168,
-     23.5982
+     -38.2448,
+     17.2141
     ],
     [
-     -39.6728,
-     23.4122
+     -39.1561,
+     17.1059
     ],
     [
-     -40.6261,
-     23.2205
+     -40.0663,
+     16.9936
     ],
     [
-     -41.5766,
-     23.023
+     -40.9755,
+     16.8773
     ],
     [
-     -42.5243,
-     22.8199
+     -41.8835,
+     16.7569
     ],
     [
-     -43.4691,
-     22.6112
+     -42.7903,
+     16.6326
     ],
     [
-     -44.411,
-     22.3969
+     -43.6959,
+     16.5044
     ],
     [
-     -45.35,
-     22.1772
+     -44.6003,
+     16.3723
     ],
     [
-     -46.286,
-     21.9522
+     -45.5035,
+     16.2363
     ],
     [
-     -47.2191,
-     21.7219
+     -46.4054,
+     16.0965
     ],
     [
-     -48.1491,
-     21.4864
+     -47.306,
+     15.953
     ],
     [
-     -49.0761,
-     21.2457
+     -48.2054,
+     15.8057
+    ],
+    [
+     -49.1034,
+     15.6547
     ],
     [
      -50.0,
-     21.0
+     15.5
     ],
     [
-     -50.9451,
-     20.9443
+     -50.9076,
+     15.5288
     ],
     [
-     -51.8894,
-     20.8835
+     -51.8155,
+     15.5539
     ],
     [
-     -52.8329,
-     20.8174
+     -52.7236,
+     15.5753
     ],
     [
-     -53.7756,
-     20.7462
+     -53.6318,
+     15.593
     ],
     [
-     -54.7173,
-     20.6699
+     -54.5402,
+     15.607
     ],
     [
-     -55.6581,
-     20.5885
+     -55.4487,
+     15.6172
     ],
     [
-     -56.5978,
-     20.5019
+     -56.3572,
+     15.6237
     ],
     [
-     -57.5364,
-     20.4104
+     -57.2658,
+     15.6264
     ],
     [
-     -58.4739,
-     20.3138
+     -58.1745,
+     15.6254
     ],
     [
-     -59.4102,
-     20.2122
+     -59.083,
+     15.6207
     ],
     [
-     -60.3453,
-     20.1057
+     -59.9916,
+     15.6122
     ],
     [
-     -61.279,
-     19.9942
+     -60.9,
+     15.6
     ],
     [
-     -62.2114,
-     19.8779
+     -60.8502,
+     16.25
     ],
     [
-     -63.1424,
-     19.7567
+     -60.8,
+     16.9
     ],
     [
-     -64.0719,
-     19.6307
+     -61.0992,
+     17.4002
     ],
     [
-     -65.0,
-     19.5
+     -61.4,
+     17.9
     ],
     [
-     -65.8195,
-     19.3375
+     -62.2643,
+     18.1372
     ],
     [
-     -66.6374,
-     19.1713
+     -63.131,
+     18.3706
     ],
     [
-     -67.4536,
-     19.0016
+     -64.0,
+     18.6
     ],
     [
-     -68.2681,
-     18.8282
+     -64.6,
+     18.0
     ],
     [
-     -69.0809,
-     18.6514
+     -65.2338,
+     17.9354
     ],
     [
-     -69.892,
-     18.471
+     -65.8671,
+     17.8687
+    ],
+    [
+     -66.5,
+     17.8
+    ],
+    [
+     -67.0497,
+     17.9008
+    ],
+    [
+     -67.6,
+     18.0
+    ],
+    [
+     -67.8991,
+     18.5002
+    ],
+    [
+     -68.2,
+     19.0
+    ],
+    [
+     -68.8481,
+     19.4762
+    ],
+    [
+     -69.5,
+     19.95
+    ],
+    [
+     -70.0998,
+     20.001
+    ],
+    [
+     -70.7,
+     20.05
+    ],
+    [
+     -71.079,
+     19.89
     ]
    ],
    "active": false,
@@ -3111,64 +3431,64 @@
    "label": "Hispaniola to Cuba",
    "line": [
     [
-     -69.892,
-     18.471
+     -71.079,
+     19.89
     ],
     [
-     -70.7054,
-     18.8841
+     -71.8071,
+     20.047
     ],
     [
-     -71.5229,
-     19.2937
+     -72.5366,
+     20.201
     ],
     [
-     -72.3444,
-     19.6996
-    ],
-    [
-     -73.1701,
-     20.1017
+     -73.2676,
+     20.352
     ],
     [
      -74.0,
      20.5
     ],
     [
-     -74.8221,
-     20.782
+     -74.7477,
+     20.9516
     ],
     [
-     -75.6472,
-     21.0601
+     -75.5,
+     21.4
     ],
     [
-     -76.4754,
-     21.3343
+     -76.2484,
+     21.7017
     ],
     [
-     -77.3066,
-     21.6043
+     -77.0,
+     22.0
     ],
     [
-     -78.141,
-     21.8702
+     -77.7477,
+     22.4267
     ],
     [
-     -78.9784,
-     22.1319
+     -78.5,
+     22.85
     ],
     [
-     -79.8189,
-     22.3893
+     -79.1645,
+     23.0695
     ],
     [
-     -80.6625,
-     22.6423
+     -79.8312,
+     23.2861
     ],
     [
-     -81.5092,
-     22.8909
+     -80.5,
+     23.5
+    ],
+    [
+     -81.4308,
+     23.3202
     ],
     [
      -82.359,
@@ -3601,279 +3921,283 @@
    "id": "route-triangle",
    "kind": "route",
    "route_kind": "voyage",
-   "label": "Caribbean to West Africa, the triangle leg",
+   "label": "West Africa to the Caribbean, the triangle leg",
    "line": [
     [
-     -59.618,
-     13.098
+     -1.5,
+     4.8
     ],
     [
-     -58.73,
-     13.0253
+     -2.1,
+     4.4
     ],
     [
-     -57.8425,
-     12.9496
+     -2.9146,
+     4.3454
     ],
     [
-     -56.9555,
-     12.8708
+     -3.7292,
+     4.29
     ],
     [
-     -56.0691,
-     12.7891
+     -4.5436,
+     4.2337
     ],
     [
-     -55.1833,
-     12.7044
+     -5.3579,
+     4.1765
     ],
     [
-     -54.2982,
-     12.6168
+     -6.172,
+     4.1185
     ],
     [
-     -53.4136,
-     12.5263
+     -6.9861,
+     4.0597
     ],
     [
-     -52.5296,
-     12.4329
+     -7.8,
+     4.0
     ],
     [
-     -51.6463,
-     12.3366
+     -8.5979,
+     4.2259
     ],
     [
-     -50.7637,
-     12.2375
+     -9.3963,
+     4.451
     ],
     [
-     -49.8817,
-     12.1356
+     -10.1952,
+     4.6752
     ],
     [
-     -49.0004,
-     12.0309
+     -10.9946,
+     4.8985
     ],
     [
-     -48.1198,
-     11.9234
+     -11.7945,
+     5.1209
     ],
     [
-     -47.2399,
-     11.8132
+     -12.595,
+     5.3423
     ],
     [
-     -46.3607,
-     11.7003
+     -13.3961,
+     5.5626
     ],
     [
-     -45.4823,
-     11.5847
-    ],
-    [
-     -44.6046,
-     11.4664
-    ],
-    [
-     -43.7276,
-     11.3456
-    ],
-    [
-     -42.8514,
-     11.2221
-    ],
-    [
-     -41.9759,
-     11.0961
-    ],
-    [
-     -41.1012,
-     10.9676
-    ],
-    [
-     -40.2273,
-     10.8366
-    ],
-    [
-     -39.3541,
-     10.7031
-    ],
-    [
-     -38.4817,
-     10.5672
-    ],
-    [
-     -37.6101,
-     10.4289
-    ],
-    [
-     -36.7393,
-     10.2882
-    ],
-    [
-     -35.8693,
-     10.1453
-    ],
-    [
-     -35.0,
-     10.0
-    ],
-    [
-     -34.1219,
-     9.8479
-    ],
-    [
-     -33.2446,
-     9.6936
-    ],
-    [
-     -32.3682,
-     9.537
-    ],
-    [
-     -31.4925,
-     9.3782
-    ],
-    [
-     -30.6177,
-     9.2173
-    ],
-    [
-     -29.7436,
-     9.0543
-    ],
-    [
-     -28.8704,
-     8.8892
-    ],
-    [
-     -27.9979,
-     8.7221
-    ],
-    [
-     -27.1262,
-     8.553
-    ],
-    [
-     -26.2553,
-     8.3819
-    ],
-    [
-     -25.3852,
-     8.209
-    ],
-    [
-     -24.5158,
-     8.0341
-    ],
-    [
-     -23.6472,
-     7.8575
-    ],
-    [
-     -22.7793,
-     7.679
-    ],
-    [
-     -21.9122,
-     7.4989
-    ],
-    [
-     -21.0458,
-     7.317
-    ],
-    [
-     -20.1801,
-     7.1335
-    ],
-    [
-     -19.3151,
-     6.9483
-    ],
-    [
-     -18.4507,
-     6.7616
-    ],
-    [
-     -17.5871,
-     6.5734
-    ],
-    [
-     -16.7241,
-     6.3837
-    ],
-    [
-     -15.8617,
-     6.1925
+     -14.1977,
+     5.7819
     ],
     [
      -15.0,
      6.0
     ],
     [
-     -14.1547,
-     5.9341
+     -15.8617,
+     6.1925
     ],
     [
-     -13.3096,
-     5.8668
+     -16.7241,
+     6.3837
     ],
     [
-     -12.4647,
-     5.7984
+     -17.5871,
+     6.5734
     ],
     [
-     -11.62,
-     5.7286
+     -18.4507,
+     6.7616
     ],
     [
-     -10.7755,
-     5.6576
+     -19.3151,
+     6.9483
     ],
     [
-     -9.9312,
-     5.5855
+     -20.1801,
+     7.1335
     ],
     [
-     -9.0871,
-     5.5121
+     -21.0458,
+     7.317
     ],
     [
-     -8.2433,
-     5.4375
+     -21.9122,
+     7.4989
     ],
     [
-     -7.3996,
-     5.3617
+     -22.7793,
+     7.679
     ],
     [
-     -6.5562,
-     5.2848
+     -23.6472,
+     7.8575
     ],
     [
-     -5.713,
-     5.2067
+     -24.5158,
+     8.0341
     ],
     [
-     -4.87,
-     5.1276
+     -25.3852,
+     8.209
     ],
     [
-     -4.0272,
-     5.0473
+     -26.2553,
+     8.3819
     ],
     [
-     -3.1846,
-     4.9659
+     -27.1262,
+     8.553
     ],
     [
-     -2.3422,
-     4.8835
+     -27.9979,
+     8.7221
     ],
     [
-     -1.5,
-     4.8
+     -28.8704,
+     8.8892
+    ],
+    [
+     -29.7436,
+     9.0543
+    ],
+    [
+     -30.6177,
+     9.2173
+    ],
+    [
+     -31.4925,
+     9.3782
+    ],
+    [
+     -32.3682,
+     9.537
+    ],
+    [
+     -33.2446,
+     9.6936
+    ],
+    [
+     -34.1219,
+     9.8479
+    ],
+    [
+     -35.0,
+     10.0
+    ],
+    [
+     -35.8693,
+     10.1453
+    ],
+    [
+     -36.7393,
+     10.2882
+    ],
+    [
+     -37.6101,
+     10.4289
+    ],
+    [
+     -38.4817,
+     10.5672
+    ],
+    [
+     -39.3541,
+     10.7031
+    ],
+    [
+     -40.2273,
+     10.8366
+    ],
+    [
+     -41.1012,
+     10.9676
+    ],
+    [
+     -41.9759,
+     11.0961
+    ],
+    [
+     -42.8514,
+     11.2221
+    ],
+    [
+     -43.7276,
+     11.3456
+    ],
+    [
+     -44.6046,
+     11.4664
+    ],
+    [
+     -45.4823,
+     11.5847
+    ],
+    [
+     -46.3607,
+     11.7003
+    ],
+    [
+     -47.2399,
+     11.8132
+    ],
+    [
+     -48.1198,
+     11.9234
+    ],
+    [
+     -49.0004,
+     12.0309
+    ],
+    [
+     -49.8817,
+     12.1356
+    ],
+    [
+     -50.7637,
+     12.2375
+    ],
+    [
+     -51.6463,
+     12.3366
+    ],
+    [
+     -52.5296,
+     12.4329
+    ],
+    [
+     -53.4136,
+     12.5263
+    ],
+    [
+     -54.2982,
+     12.6168
+    ],
+    [
+     -55.1833,
+     12.7044
+    ],
+    [
+     -56.0691,
+     12.7891
+    ],
+    [
+     -56.9555,
+     12.8708
+    ],
+    [
+     -57.8425,
+     12.9496
+    ],
+    [
+     -58.73,
+     13.0253
+    ],
+    [
+     -59.618,
+     13.098
     ]
    ],
    "active": false,
@@ -3886,7 +4210,7 @@
    "id": "east",
    "title": "Cane in the islands and India",
    "time": "About 500 BC",
-   "narrative": "Sugarcane is a cultivated grass, and its first domestication lay far to the east. Papuans bred Saccharum officinarum from a wild cane in New Guinea from about 4000 BC, and a second cane, Saccharum sinense, belonged to Austronesian farmers in Taiwan and southern China. Austronesian voyagers carried the New Guinea cane west through the islands, and by about 1000 BC traders had brought it to India, where it crossed with local canes. By this date cane was chewed and its juice boiled, not yet refined to crystals. The map shows that reach.",
+   "narrative": "Sugarcane is a cultivated grass with two centres of domestication. Papuans bred Saccharum officinarum from a wild cane in New Guinea from about 4000 BC, and Saccharum sinense was a primary crop of Austronesian farmers in Taiwan and southern China; both peoples first grew cane mainly as food for their pigs. From New Guinea the cane spread west into Island Southeast Asia after contact with Austronesians, and by about 1000 BC Austronesian traders had brought it to India, where it crossed with local canes. Sanskrit literature, conventionally dated to roughly 1500 to 500 BC, holds the first references to growing cane and making sugar in India.",
    "positions": {
     "carriers": {
      "at": [
@@ -4194,9 +4518,9 @@
   },
   {
    "id": "nearchus",
-   "title": "Nearchus carries the news west",
+   "title": "Nearchus learns of sugar",
    "time": "325 BC",
-   "narrative": "When Alexander the Great marched into India, his admiral Nearchus sailed from the mouth of the Indus along the coast to the head of the Persian Gulf, and in the campaign he learned of the cane that gave honey without bees. Later writers credited this contact with bringing knowledge of sugar west. The record shows only that the Greeks heard of it; it does not show cane planted in Persia, and the line here is the commonly drawn coastal voyage.",
+   "narrative": "Nearchus, admiral of Alexander the Great, learned of sugar in 325 BC through his part in Alexander's campaign in India, and led the fleet from the Indus through the Persian Gulf to the mouth of the Tigris. The spread of cane to the Middle East is often attributed to his influence. Persians and Greeks, in Strabo's words, found \"that reeds in India yield honey without bees\", and they adopted and then spread cane growing; in time this knowledge led to major production in Persia, Syria, Cyprus, Sicily and above all Egypt.",
    "positions": {
     "fleet-n": {
      "at": [
@@ -4218,16 +4542,40 @@
        24.0
       ],
       [
-       60.0,
-       24.8
+       62.0,
+       24.6
       ],
       [
-       56.4,
-       26.5
+       57.8,
+       25.2
       ],
       [
-       52.0,
-       27.4
+       56.8,
+       25.9
+      ],
+      [
+       56.55,
+       26.45
+      ],
+      [
+       56.0,
+       26.45
+      ],
+      [
+       55.0,
+       26.3
+      ],
+      [
+       53.8,
+       26.3
+      ],
+      [
+       52.3,
+       27.2
+      ],
+      [
+       50.9,
+       28.4
       ],
       [
        49.8,
@@ -4275,88 +4623,100 @@
        24.0
       ],
       [
-       66.4804,
-       24.1196
+       66.5037,
+       24.1132
       ],
       [
-       65.5591,
-       24.2336
+       65.6058,
+       24.2212
       ],
       [
-       64.6362,
-       24.3421
+       64.7064,
+       24.3239
       ],
       [
-       63.7117,
-       24.445
+       63.8056,
+       24.4213
       ],
       [
-       62.7858,
-       24.5423
+       62.9034,
+       24.5133
       ],
       [
-       61.8585,
-       24.6339
+       62.0,
+       24.6
       ],
       [
-       60.9299,
-       24.7198
+       61.1633,
+       24.7294
       ],
       [
-       60.0,
-       24.8
+       60.3249,
+       24.8541
       ],
       [
-       59.2882,
-       25.147
+       59.4849,
+       24.9741
       ],
       [
-       58.5723,
-       25.4906
+       58.6432,
+       25.0894
       ],
       [
-       57.8523,
-       25.8306
+       57.8,
+       25.2
       ],
       [
-       57.1283,
-       26.1671
+       57.3015,
+       25.5508
       ],
       [
-       56.4,
-       26.5
+       56.8,
+       25.9
       ],
       [
-       55.5257,
-       26.6909
+       56.55,
+       26.45
       ],
       [
-       54.6485,
-       26.8764
+       56.0,
+       26.45
       ],
       [
-       53.7684,
-       27.0564
+       55.4997,
+       26.3759
       ],
       [
-       52.8856,
-       27.231
+       55.0,
+       26.3
       ],
       [
-       52.0,
-       27.4
+       54.4,
+       26.3012
       ],
       [
-       51.4577,
-       27.9033
+       53.8,
+       26.3
       ],
       [
-       50.9104,
-       28.4044
+       53.053,
+       26.752
       ],
       [
-       50.3579,
-       28.9033
+       52.3,
+       27.2
+      ],
+      [
+       51.6039,
+       27.8018
+      ],
+      [
+       50.9,
+       28.4
+      ],
+      [
+       50.3526,
+       28.9011
       ],
       [
        49.8,
@@ -4378,7 +4738,7 @@
    "id": "khanda",
    "title": "Sugar becomes a stored good",
    "time": "About 350 AD",
-   "narrative": "Sugar stayed minor until about AD 350, when Indian makers found how to turn cane juice into hard crystals that kept and travelled well. The crystals were called khanda, the root of the word candy, and they were sold as a sweet spice. Indian sailors carried sugar with clarified butter as ship's stores and so spread the knowledge along their trade routes, and early written accounts of crystalline sugar come from northern India. The northern Indian plains become the centre of refining.",
+   "narrative": "Sugar remained relatively unimportant until about AD 350, when Indians found how to turn cane juice into granulated crystals that were easier to store and transport. The crystals were called khanda, the root of the word candy, and sugar was then treated as a sweet spice that Indian traders sold outside India. Indian sailors carried sugar with clarified butter as supplies and so spread the knowledge along their trade routes. The earliest known production of crystalline sugar was in northern India.",
    "positions": {
     "fleet-n": {
      "state": "hidden"
@@ -4445,7 +4805,7 @@
    "id": "persia",
    "title": "Cane and crystals reach Persia",
    "time": "6th century",
-   "narrative": "By the sixth century AD cultivation and processing had reached Persia. The river plains of Khuzestan at the head of the Gulf, with the city of Gundeshapur, are the usual setting, a region that also took in Indian learning. The sources give the date and the country rather than a route, so the path from the Indus mouth is a reconstruction, as is the shaded Persian plain.",
+   "narrative": "By the sixth century AD sugar cultivation and processing had reached Persia. In the same century Khosrow I sent the physician Borzuya to invite Indian and Chinese scholars to Gundeshapur, in Khuzestan, where they translated Indic texts on astronomy, mathematics and medicine.",
    "positions": {
     "traders-w": {
      "at": [
@@ -4769,7 +5129,7 @@
    "id": "china",
    "title": "Envoys carry the craft to China",
    "time": "647",
-   "narrative": "China began its first sugarcane plantations in the seventh century. Under Harsha in northern India, envoys at the Tang court taught how to grow cane after Emperor Taizong showed an interest in sugar, and Chinese records confirm at least two missions to India from 647 to learn refining. Travelling Buddhist monks are also credited with taking the crystallising method north. The overland path drawn from Pataliputra is only the shape of the exchange.",
+   "narrative": "China began its first sugarcane plantations in the seventh century. During the reign of Harsha in northern India, Indian envoys in Tang China taught how to grow cane after Emperor Taizong made known his interest in sugar, and Chinese records confirm at least two missions to India, begun in 647, to obtain the technique of sugar refining. Travelling Buddhist monks also took sugar crystallisation methods to China.",
    "positions": {
     "traders-w": {
      "state": "hidden"
@@ -5106,52 +5466,48 @@
      "state": "new",
      "area": [
       [
-       104.2846,
-       29.4676
+       116.8445,
+       30.5778
       ],
       [
-       103.4307,
-       29.5426
+       103.6605,
+       29.477
       ],
       [
-       102.7713,
-       30.0211
+       102.9287,
+       29.8464
       ],
       [
-       102.5365,
-       30.7385
+       102.5547,
+       30.5064
       ],
       [
-       102.668,
-       31.2272
+       102.6717,
+       31.2346
       ],
       [
-       107.9651,
-       35.2314
+       108.5175,
+       35.4704
       ],
       [
-       108.5388,
-       35.4752
+       109.4472,
+       35.4481
       ],
       [
-       119.7876,
-       33.613
+       117.0919,
+       32.9535
       ],
       [
-       120.545,
-       33.2093
+       117.7414,
+       32.4915
       ],
       [
-       120.8856,
-       32.5175
+       117.9545,
+       32.0464
       ],
       [
-       120.5247,
-       31.5802
-      ],
-      [
-       119.4849,
-       31.1464
+       117.7427,
+       31.1214
       ]
      ]
     },
@@ -5164,7 +5520,7 @@
    "id": "abbasid",
    "title": "Through the Caliphate to Egypt and Iberia",
    "time": "8th–12th century",
-   "narrative": "From about the eighth century Muslim and Arab traders brought sugar from India to the lands of the Abbasid Caliphate, Mesopotamia, Egypt, North Africa and Andalusia. By the tenth century sources say that every Mesopotamian village grew cane, and Egypt grew into a major producer. A twelfth-century agricultural handbook by Ibn al-Awwam already treats cane growing in Spain. The route is the commonly described path of the technique, not a dated itinerary.",
+   "narrative": "From about the eighth century Muslim and Arab traders brought sugar from India to the other parts of the Abbasid Caliphate, in Mesopotamia, Egypt, North Africa and Andalusia. By the tenth century every village in Mesopotamia was said to grow cane, and Egypt grew into a major producer. A twelfth-century agricultural handbook by Ibn al-Awwam includes an article on cane growing in Spain.",
    "positions": {
     "envoys": {
      "state": "hidden"
@@ -5206,24 +5562,76 @@
        31.199
       ],
       [
-       20.0,
+       25.5,
+       31.0
+      ],
+      [
+       22.0,
        32.4
       ],
       [
-       10.2,
-       34.2
+       20.2,
+       31.6
+      ],
+      [
+       20.2,
+       30.7
+      ],
+      [
+       18.5,
+       30.2
+      ],
+      [
+       16.5,
+       30.9
+      ],
+      [
+       14.5,
+       32.1
+      ],
+      [
+       13.0,
+       32.6
+      ],
+      [
+       11.0,
+       32.9
+      ],
+      [
+       10.0,
+       33.6
+      ],
+      [
+       10.4,
+       35.5
       ],
       [
        10.2,
        36.8
       ],
       [
-       0.0,
-       35.7
+       6.6,
+       36.35
       ],
       [
-       -5.6,
-       35.9
+       3.0,
+       36.55
+      ],
+      [
+       -0.6,
+       35.55
+      ],
+      [
+       -2.0,
+       34.7
+      ],
+      [
+       -5.0,
+       34.0
+      ],
+      [
+       -5.8,
+       35.7
       ],
       [
        -6.293,
@@ -5627,223 +6035,275 @@
        31.199
       ],
       [
-       29.4883,
-       31.2642
+       29.4948,
+       31.1871
       ],
       [
-       29.081,
-       31.3281
+       29.0946,
+       31.1739
       ],
       [
-       28.6732,
-       31.3907
+       28.6946,
+       31.1595
       ],
       [
-       28.2648,
-       31.452
+       28.2948,
+       31.1439
       ],
       [
-       27.8559,
-       31.512
+       27.895,
+       31.127
       ],
       [
-       27.4465,
-       31.5707
+       27.4954,
+       31.1089
       ],
       [
-       27.0366,
-       31.6281
+       27.096,
+       31.0896
       ],
       [
-       26.6262,
-       31.6842
+       26.6967,
+       31.0691
       ],
       [
-       26.2153,
-       31.739
+       26.2976,
+       31.0473
       ],
       [
-       25.8039,
-       31.7924
+       25.8987,
+       31.0242
       ],
       [
-       25.392,
-       31.8446
+       25.5,
+       31.0
       ],
       [
-       24.9797,
-       31.8954
+       25.1547,
+       31.1443
       ],
       [
-       24.567,
-       31.9448
+       24.8084,
+       31.2876
       ],
       [
-       24.1538,
-       31.993
+       24.4611,
+       31.43
       ],
       [
-       23.7401,
-       32.0398
+       24.1127,
+       31.5714
       ],
       [
-       23.3261,
-       32.0852
+       23.7632,
+       31.712
       ],
       [
-       22.9116,
-       32.1293
+       23.4127,
+       31.8515
       ],
       [
-       22.4968,
-       32.1721
+       23.0611,
+       31.9901
       ],
       [
-       22.0815,
-       32.2135
+       22.7085,
+       32.1277
       ],
       [
-       21.6659,
-       32.2535
+       22.3548,
+       32.2644
       ],
       [
-       21.2499,
-       32.2922
-      ],
-      [
-       20.8336,
-       32.3295
-      ],
-      [
-       20.417,
-       32.3654
-      ],
-      [
-       20.0,
+       22.0,
        32.4
       ],
       [
-       19.6001,
-       32.4901
+       21.6375,
+       32.242
       ],
       [
-       19.1995,
-       32.579
+       21.2762,
+       32.0831
       ],
       [
-       18.798,
-       32.6665
+       20.9162,
+       31.923
       ],
       [
-       18.3958,
-       32.7528
+       20.5575,
+       31.762
       ],
       [
-       17.9928,
-       32.8379
+       20.2,
+       31.6
       ],
       [
-       17.589,
-       32.9216
+       20.2,
+       31.3
       ],
       [
-       17.1845,
-       33.004
+       20.2,
+       31.0
       ],
       [
-       16.7792,
-       33.0851
+       20.2,
+       30.7
       ],
       [
-       16.3731,
-       33.1649
+       19.8586,
+       30.6018
       ],
       [
-       15.9664,
-       33.2434
+       19.5179,
+       30.5026
       ],
       [
-       15.5589,
-       33.3205
+       19.1779,
+       30.4026
       ],
       [
-       15.1507,
-       33.3963
+       18.8386,
+       30.3018
       ],
       [
-       14.7418,
-       33.4708
+       18.5,
+       30.2
       ],
       [
-       14.3322,
-       33.5439
+       18.1687,
+       30.3188
       ],
       [
-       13.9219,
-       33.6157
+       17.8365,
+       30.4367
       ],
       [
-       13.5109,
-       33.6861
+       17.5036,
+       30.5538
       ],
       [
-       13.0993,
-       33.7552
+       17.1699,
+       30.6701
       ],
       [
-       12.687,
-       33.8229
+       16.8353,
+       30.7855
       ],
       [
-       12.274,
-       33.8892
+       16.5,
+       30.9
       ],
       [
-       11.8605,
-       33.9541
+       16.1702,
+       31.1021
       ],
       [
-       11.4462,
-       34.0177
+       15.839,
+       31.3034
       ],
       [
-       11.0314,
-       34.0799
+       15.5064,
+       31.5039
       ],
       [
-       10.616,
-       34.1406
+       15.1724,
+       31.7035
       ],
       [
-       10.2,
-       34.2
+       14.8369,
+       31.9022
       ],
       [
-       10.2,
-       34.525
+       14.5,
+       32.1
       ],
       [
-       10.2,
-       34.85
+       14.1266,
+       32.2267
       ],
       [
-       10.2,
-       35.175
+       13.7521,
+       32.3522
       ],
       [
-       10.2,
+       13.3766,
+       32.4767
+      ],
+      [
+       13.0,
+       32.6
+      ],
+      [
+       12.6011,
+       32.6625
+      ],
+      [
+       12.2016,
+       32.7238
+      ],
+      [
+       11.8016,
+       32.7838
+      ],
+      [
+       11.4011,
+       32.8425
+      ],
+      [
+       11.0,
+       32.9
+      ],
+      [
+       10.7515,
+       33.0757
+      ],
+      [
+       10.502,
+       33.251
+      ],
+      [
+       10.2515,
+       33.4258
+      ],
+      [
+       10.0,
+       33.6
+      ],
+      [
+       10.0654,
+       33.9168
+      ],
+      [
+       10.1313,
+       34.2335
+      ],
+      [
+       10.1977,
+       34.5502
+      ],
+      [
+       10.2646,
+       34.8668
+      ],
+      [
+       10.332,
+       35.1834
+      ],
+      [
+       10.4,
        35.5
       ],
       [
-       10.2,
+       10.3506,
        35.825
       ],
       [
-       10.2,
+       10.3008,
        36.15
       ],
       [
-       10.2,
+       10.2506,
        36.475
       ],
       [
@@ -5851,160 +6311,192 @@
        36.8
       ],
       [
-       9.7699,
-       36.7717
+       9.798,
+       36.7554
       ],
       [
-       9.3401,
-       36.7418
+       9.3964,
+       36.7094
       ],
       [
-       8.9107,
-       36.7103
+       8.9954,
+       36.662
       ],
       [
-       8.4816,
-       36.6773
+       8.5948,
+       36.6134
       ],
       [
-       8.053,
-       36.6428
+       8.1948,
+       36.5634
       ],
       [
-       7.6247,
-       36.6068
+       7.7953,
+       36.512
       ],
       [
-       7.1968,
-       36.5692
+       7.3963,
+       36.4593
       ],
       [
-       6.7693,
-       36.5301
+       6.9979,
+       36.4053
       ],
       [
-       6.3423,
-       36.4894
+       6.6,
+       36.35
       ],
       [
-       5.9157,
-       36.4473
+       6.201,
+       36.3776
       ],
       [
-       5.4896,
-       36.4036
+       5.8017,
+       36.4038
       ],
       [
-       5.064,
-       36.3584
+       5.4021,
+       36.4287
       ],
       [
-       4.6389,
-       36.3118
+       5.0023,
+       36.4522
       ],
       [
-       4.2143,
-       36.2636
+       4.6023,
+       36.4745
       ],
       [
-       3.7903,
-       36.2139
+       4.202,
+       36.4954
       ],
       [
-       3.3667,
-       36.1627
+       3.8015,
+       36.5149
       ],
       [
-       2.9438,
-       36.11
+       3.4009,
+       36.5331
       ],
       [
-       2.5214,
-       36.0558
+       3.0,
+       36.55
       ],
       [
-       2.0996,
-       36.0002
+       2.5955,
+       36.4442
       ],
       [
-       1.6784,
-       35.9431
+       2.1921,
+       36.3371
       ],
       [
-       1.2579,
-       35.8845
+       1.7899,
+       36.2287
       ],
       [
-       0.8379,
-       35.8245
+       1.3887,
+       36.1189
       ],
       [
-       0.4186,
-       35.763
+       0.9887,
+       36.0077
       ],
       [
-       0.0,
+       0.5898,
+       35.8953
+      ],
+      [
+       0.1921,
+       35.7815
+      ],
+      [
+       -0.2045,
+       35.6664
+      ],
+      [
+       -0.6,
+       35.55
+      ],
+      [
+       -0.9527,
+       35.339
+      ],
+      [
+       -1.3037,
+       35.127
+      ],
+      [
+       -1.6527,
+       34.914
+      ],
+      [
+       -2.0,
+       34.7
+      ],
+      [
+       -2.3777,
+       34.6165
+      ],
+      [
+       -2.7547,
+       34.5319
+      ],
+      [
+       -3.1309,
+       34.4461
+      ],
+      [
+       -3.5063,
+       34.3591
+      ],
+      [
+       -3.8809,
+       34.2711
+      ],
+      [
+       -4.2547,
+       34.1818
+      ],
+      [
+       -4.6278,
+       34.0915
+      ],
+      [
+       -5.0,
+       34.0
+      ],
+      [
+       -5.1311,
+       34.2837
+      ],
+      [
+       -5.263,
+       34.5672
+      ],
+      [
+       -5.3959,
+       34.8507
+      ],
+      [
+       -5.5296,
+       35.1339
+      ],
+      [
+       -5.6643,
+       35.417
+      ],
+      [
+       -5.8,
        35.7
       ],
       [
-       -0.4296,
-       35.7246
+       -5.9632,
+       35.9769
       ],
       [
-       -0.8594,
-       35.7477
-      ],
-      [
-       -1.2895,
-       35.7692
-      ],
-      [
-       -1.7198,
-       35.7892
-      ],
-      [
-       -2.1503,
-       35.8077
-      ],
-      [
-       -2.5811,
-       35.8246
-      ],
-      [
-       -3.0119,
-       35.84
-      ],
-      [
-       -3.443,
-       35.8538
-      ],
-      [
-       -3.8742,
-       35.8662
-      ],
-      [
-       -4.3055,
-       35.8769
-      ],
-      [
-       -4.7369,
-       35.8862
-      ],
-      [
-       -5.1684,
-       35.8939
-      ],
-      [
-       -5.6,
-       35.9
-      ],
-      [
-       -5.8298,
-       36.1104
-      ],
-      [
-       -6.0608,
-       36.3204
+       -6.1275,
+       36.2536
       ],
       [
        -6.293,
@@ -6018,7 +6510,7 @@
    "id": "tyre",
    "title": "Crusaders meet the sweet salt",
    "time": "12th century",
-   "narrative": "Crusaders met caravans carrying what they called sweet salt in the Holy Land and brought a taste for sugar home. Early in the twelfth century the Republic of Venice took villages near Tyre and set up estates producing sugar for export. William of Tyre called sugar very necessary for the use and health of mankind. Until then honey had been Europe's only sweetener, and sugar was priced as a fine spice. The Adriatic voyage is the usual run, drawn schematically.",
+   "narrative": "Crusaders brought sugar back to Europe from the Holy Land, where they had met caravans carrying \"sweet salt\". Early in the twelfth century the Republic of Venice acquired villages near Tyre and set up estates producing sugar for export to Europe. Sugar supplemented honey, until then the only sweetener available, and William of Tyre, writing late in the century, called it \"very necessary for the use and health of mankind\".",
    "positions": {
     "venetians": {
      "at": [
@@ -6037,16 +6529,36 @@
        45.437
       ],
       [
-       18.0,
-       40.0
+       13.3,
+       44.6
       ],
       [
-       25.0,
-       35.5
+       16.0,
+       42.6
+      ],
+      [
+       18.9,
+       40.3
+      ],
+      [
+       19.3,
+       39.3
+      ],
+      [
+       21.0,
+       36.6
+      ],
+      [
+       22.5,
+       36.05
+      ],
+      [
+       24.0,
+       34.6
       ],
       [
        33.0,
-       34.5
+       34.0
       ],
       [
        35.196,
@@ -6078,108 +6590,132 @@
        45.437
       ],
       [
-       13.0997,
-       44.7733
+       12.821,
+       45.0195
       ],
       [
-       13.847,
-       44.1047
+       13.3,
+       44.6
       ],
       [
-       14.5774,
-       43.4313
+       13.992,
+       44.106
       ],
       [
-       15.2918,
-       42.7533
+       14.6724,
+       43.6079
       ],
       [
-       15.9906,
-       42.0711
+       15.3417,
+       43.1059
       ],
       [
-       16.6746,
-       41.3846
+       16.0,
+       42.6
       ],
       [
-       17.3442,
-       40.6942
+       16.7445,
+       42.0319
       ],
       [
-       18.0,
-       40.0
+       17.4757,
+       41.4591
       ],
       [
-       18.9228,
-       39.461
+       18.1941,
+       40.8817
       ],
       [
-       19.8312,
-       38.9147
+       18.9,
+       40.3
       ],
       [
-       20.7257,
-       38.3616
+       19.1015,
+       39.8002
       ],
       [
-       21.6066,
-       37.8017
+       19.3,
+       39.3
       ],
       [
-       22.4741,
-       37.2354
+       19.7369,
+       38.6273
       ],
       [
-       23.3287,
-       36.6629
+       20.1656,
+       37.9531
       ],
       [
-       24.1705,
-       36.0844
+       20.5866,
+       37.2773
       ],
       [
-       25.0,
-       35.5
+       21.0,
+       36.6
       ],
       [
-       26.0101,
-       35.4039
+       21.7526,
+       36.3273
       ],
       [
-       27.0176,
-       35.2995
+       22.5,
+       36.05
       ],
       [
-       28.0225,
-       35.1867
+       23.006,
+       35.5687
       ],
       [
-       29.0245,
-       35.0657
+       23.506,
+       35.0854
       ],
       [
-       30.0234,
-       34.9364
+       24.0,
+       34.6
       ],
       [
-       31.0191,
-       34.799
+       25.0055,
+       34.566
       ],
       [
-       32.0113,
-       34.6535
+       26.01,
+       34.5238
+      ],
+      [
+       27.0135,
+       34.4734
+      ],
+      [
+       28.0156,
+       34.4148
+      ],
+      [
+       29.0162,
+       34.348
+      ],
+      [
+       30.0152,
+       34.2731
+      ],
+      [
+       31.0122,
+       34.1901
+      ],
+      [
+       32.0072,
+       34.099
       ],
       [
        33.0,
-       34.5
+       34.0
       ],
       [
-       33.739,
-       34.095
+       33.7361,
+       33.7617
       ],
       [
-       34.471,
-       33.6856
+       34.4681,
+       33.519
       ],
       [
        35.196,
@@ -6198,48 +6734,52 @@
      "state": "new",
      "area": [
       [
-       36.8106,
-       33.3566
+       35.4567,
+       33.0516
       ],
       [
-       35.6278,
-       31.647
+       35.3519,
+       32.9417
       ],
       [
-       35.3407,
-       31.5517
+       35.2269,
+       32.9212
       ],
       [
-       35.0399,
-       31.6084
+       35.1454,
+       32.943
       ],
       [
-       34.8267,
-       31.7982
+       35.0576,
+       33.0204
       ],
       [
-       34.6861,
-       33.4161
+       34.9881,
+       33.2261
       ],
       [
-       34.8711,
-       33.6308
+       34.9836,
+       33.3006
       ],
       [
-       35.0635,
-       33.7079
+       35.0157,
+       33.3702
       ],
       [
-       36.1727,
-       33.937
+       35.1979,
+       33.5275
       ],
       [
-       36.4826,
-       33.9232
+       35.3121,
+       33.5771
       ],
       [
-       36.7861,
-       33.6956
+       35.4774,
+       33.5451
+      ],
+      [
+       35.5636,
+       33.4234
       ]
      ]
     }
@@ -6249,7 +6789,7 @@
    "id": "islands",
    "title": "Cyprus and Sicily",
    "time": "13th century",
-   "narrative": "Refined sugar reached the Mediterranean proper in the thirteenth century, and Cyprus and Sicily became important producing centres, each island run by landowners who sold to Italian merchants. By the fifteenth century Venice was the chief sugar refining and distribution centre of Europe. The areas shaded here are conjectural outlines of the cane lands, built around Famagusta and Palermo; the sources name the islands, not their fields.",
+   "narrative": "The refining technique reached the Mediterranean in the thirteenth century, and Cyprus and Sicily became important centres of sugar production. In the fifteenth century Venice was the chief sugar refining and distribution centre of Europe.",
    "positions": {
     "venetians": {
      "at": [
@@ -6401,7 +6941,7 @@
    "id": "madeira",
    "title": "Cane leaves the Mediterranean",
    "time": "1425–1492",
-   "narrative": "Portugal and Spain carried the cane southwest into the Atlantic. Henry the Navigator introduced it to Madeira in 1425, and the Spanish, once they had subdued the Canary Islands, planted it there too. By 1492 Madeira was making more than 1,400,000 kilograms of sugar a year. Known worldwide by the end of the medieval period, sugar was still dear, and the Atlantic islands set the model of plantation, mill and export that crossed the ocean next.",
+   "narrative": "Spanish and Portuguese exploration and conquest in the fifteenth century carried sugar southwest of Iberia. Henry the Navigator introduced cane to Madeira in 1425, and the Spanish, once they had subdued the Canary Islands, introduced it there too. By 1492 Madeira was producing more than 1,400,000 kilograms of sugar a year. Known worldwide by the end of the medieval period, sugar was still very expensive, a \"fine spice\", and cane from the fields of the Canaries and Madeira was among the early crops the Spanish and Portuguese took to the Americas.",
    "positions": {
     "venetians": {
      "state": "hidden"
@@ -6451,20 +6991,6 @@
     ],
     "zoom": 4.6
    },
-   "entities": [
-    {
-     "name": "Madeira",
-     "wikidata": "Q26253",
-     "role": "first Atlantic sugar island",
-     "show": true
-    },
-    {
-     "name": "Canary Islands",
-     "wikidata": "Q5813",
-     "role": "second Atlantic sugar island",
-     "show": false
-    }
-   ],
    "features": {
     "madeira-area": {
      "active": true,
@@ -6648,12 +7174,12 @@
    "id": "hispaniola",
    "title": "Seedlings cross the Atlantic",
    "time": "1493–1501",
-   "narrative": "On his second voyage in 1493 Christopher Columbus took sugarcane seedlings to Hispaniola, the first cane in the New World. The first sugar harvest came there in 1501, and a colonial industry began to form on an island that already had the Spanish town of Santo Domingo. The sailing line is the usual track of the second voyage by the Canaries, drawn schematically; the ships carried many other plants and animals, and the cane was one cargo among them.",
+   "narrative": "On his second voyage in 1493 Christopher Columbus carried sugarcane seedlings to Hispaniola, the first cane in the New World. His fleet took on supplies in the Canary Islands, sailed a more southerly course than on his first voyage, reached Dominica, passed Puerto Rico and came to Hispaniola, where he established the settlement of La Isabela. The first sugar harvest on the island came in 1501; by then it also had the Spanish town of Santo Domingo, founded in 1496.",
    "positions": {
     "fleet-atl": {
      "at": [
-      -69.892,
-      18.471
+      -71.079,
+      19.89
      ]
     }
    },
@@ -6668,19 +7194,55 @@
       ],
       [
        -30.0,
-       25.0
+       18.0
       ],
       [
        -50.0,
-       21.0
+       15.5
       ],
       [
-       -65.0,
-       19.5
+       -60.9,
+       15.6
       ],
       [
-       -69.892,
-       18.471
+       -60.8,
+       16.9
+      ],
+      [
+       -61.4,
+       17.9
+      ],
+      [
+       -64.0,
+       18.6
+      ],
+      [
+       -64.6,
+       18.0
+      ],
+      [
+       -66.5,
+       17.8
+      ],
+      [
+       -67.6,
+       18.0
+      ],
+      [
+       -68.2,
+       19.0
+      ],
+      [
+       -69.5,
+       19.95
+      ],
+      [
+       -70.7,
+       20.05
+      ],
+      [
+       -71.079,
+       19.89
       ]
      ],
      "conjectural": true
@@ -6695,7 +7257,7 @@
    "camera": {
     "center": [
      -45.0,
-     24.0
+     22.0
     ],
     "zoom": 3.0
    },
@@ -6769,6 +7331,9 @@
     "santo-domingo": {
      "active": true
     },
+    "la-isabela": {
+     "active": true
+    },
     "route-columbus": {
      "active": true,
      "line": [
@@ -6777,236 +7342,296 @@
        28.129
       ],
       [
-       -16.4297,
-       27.9679
+       -16.2608,
+       27.6326
       ],
       [
-       -17.4214,
-       27.7997
+       -17.0792,
+       27.1314
       ],
       [
-       -18.41,
-       27.6245
+       -17.8902,
+       26.6255
       ],
       [
-       -19.3954,
-       27.4422
+       -18.694,
+       26.115
       ],
       [
-       -20.3774,
-       27.2531
+       -19.4908,
+       25.6001
       ],
       [
-       -21.3561,
-       27.0571
+       -20.2807,
+       25.0809
       ],
       [
-       -22.3312,
-       26.8544
+       -21.0639,
+       24.5576
       ],
       [
-       -23.3029,
-       26.645
+       -21.8406,
+       24.0303
       ],
       [
-       -24.2709,
-       26.4291
+       -22.611,
+       23.499
       ],
       [
-       -25.2352,
-       26.2066
+       -23.3751,
+       22.964
       ],
       [
-       -26.1958,
-       25.9777
+       -24.1332,
+       22.4254
       ],
       [
-       -27.1527,
-       25.7425
+       -24.8854,
+       21.8833
       ],
       [
-       -28.1057,
-       25.5011
+       -25.6319,
+       21.3378
       ],
       [
-       -29.0548,
-       25.2536
+       -26.3728,
+       20.789
+      ],
+      [
+       -27.1084,
+       20.2371
+      ],
+      [
+       -27.8387,
+       19.6821
+      ],
+      [
+       -28.564,
+       19.1242
+      ],
+      [
+       -29.2843,
+       18.5635
       ],
       [
        -30.0,
-       25.0
+       18.0
       ],
       [
-       -30.9777,
-       24.8691
+       -30.9195,
+       17.9297
       ],
       [
-       -31.9533,
-       24.7319
+       -31.8382,
+       17.8551
       ],
       [
-       -32.9267,
-       24.5884
+       -32.7561,
+       17.7762
       ],
       [
-       -33.8978,
-       24.4386
+       -33.6732,
+       17.6931
       ],
       [
-       -34.8666,
-       24.2826
+       -34.5894,
+       17.6057
       ],
       [
-       -35.8329,
-       24.1206
+       -35.5047,
+       17.514
       ],
       [
-       -36.7968,
-       23.9524
+       -36.419,
+       17.4182
       ],
       [
-       -37.7581,
-       23.7783
+       -37.3324,
+       17.3182
       ],
       [
-       -38.7168,
-       23.5982
+       -38.2448,
+       17.2141
       ],
       [
-       -39.6728,
-       23.4122
+       -39.1561,
+       17.1059
       ],
       [
-       -40.6261,
-       23.2205
+       -40.0663,
+       16.9936
       ],
       [
-       -41.5766,
-       23.023
+       -40.9755,
+       16.8773
       ],
       [
-       -42.5243,
-       22.8199
+       -41.8835,
+       16.7569
       ],
       [
-       -43.4691,
-       22.6112
+       -42.7903,
+       16.6326
       ],
       [
-       -44.411,
-       22.3969
+       -43.6959,
+       16.5044
       ],
       [
-       -45.35,
-       22.1772
+       -44.6003,
+       16.3723
       ],
       [
-       -46.286,
-       21.9522
+       -45.5035,
+       16.2363
       ],
       [
-       -47.2191,
-       21.7219
+       -46.4054,
+       16.0965
       ],
       [
-       -48.1491,
-       21.4864
+       -47.306,
+       15.953
       ],
       [
-       -49.0761,
-       21.2457
+       -48.2054,
+       15.8057
+      ],
+      [
+       -49.1034,
+       15.6547
       ],
       [
        -50.0,
-       21.0
+       15.5
       ],
       [
-       -50.9451,
-       20.9443
+       -50.9076,
+       15.5288
       ],
       [
-       -51.8894,
-       20.8835
+       -51.8155,
+       15.5539
       ],
       [
-       -52.8329,
-       20.8174
+       -52.7236,
+       15.5753
       ],
       [
-       -53.7756,
-       20.7462
+       -53.6318,
+       15.593
       ],
       [
-       -54.7173,
-       20.6699
+       -54.5402,
+       15.607
       ],
       [
-       -55.6581,
-       20.5885
+       -55.4487,
+       15.6172
       ],
       [
-       -56.5978,
-       20.5019
+       -56.3572,
+       15.6237
       ],
       [
-       -57.5364,
-       20.4104
+       -57.2658,
+       15.6264
       ],
       [
-       -58.4739,
-       20.3138
+       -58.1745,
+       15.6254
       ],
       [
-       -59.4102,
-       20.2122
+       -59.083,
+       15.6207
       ],
       [
-       -60.3453,
-       20.1057
+       -59.9916,
+       15.6122
       ],
       [
-       -61.279,
-       19.9942
+       -60.9,
+       15.6
       ],
       [
-       -62.2114,
-       19.8779
+       -60.8502,
+       16.25
       ],
       [
-       -63.1424,
-       19.7567
+       -60.8,
+       16.9
       ],
       [
-       -64.0719,
-       19.6307
+       -61.0992,
+       17.4002
       ],
       [
-       -65.0,
-       19.5
+       -61.4,
+       17.9
       ],
       [
-       -65.8195,
-       19.3375
+       -62.2643,
+       18.1372
       ],
       [
-       -66.6374,
-       19.1713
+       -63.131,
+       18.3706
       ],
       [
-       -67.4536,
-       19.0016
+       -64.0,
+       18.6
       ],
       [
-       -68.2681,
-       18.8282
+       -64.6,
+       18.0
       ],
       [
-       -69.0809,
-       18.6514
+       -65.2338,
+       17.9354
       ],
       [
-       -69.892,
-       18.471
+       -65.8671,
+       17.8687
+      ],
+      [
+       -66.5,
+       17.8
+      ],
+      [
+       -67.0497,
+       17.9008
+      ],
+      [
+       -67.6,
+       18.0
+      ],
+      [
+       -67.8991,
+       18.5002
+      ],
+      [
+       -68.2,
+       19.0
+      ],
+      [
+       -68.8481,
+       19.4762
+      ],
+      [
+       -69.5,
+       19.95
+      ],
+      [
+       -70.0998,
+       20.001
+      ],
+      [
+       -70.7,
+       20.05
+      ],
+      [
+       -71.079,
+       19.89
       ]
      ]
     }
@@ -7016,7 +7641,7 @@
    "id": "greater-antilles",
    "title": "Mills in Cuba and Jamaica",
    "time": "1520s–1550",
-   "narrative": "By the 1520s many sugar mills stood in Cuba and Jamaica, and about 3,000 small mills were built in the New World before 1550. They created an unprecedented demand for cast iron gears, levers and axles, so mould making and iron casting developed in Europe, trades some historians link to the technical skills of the later Industrial Revolution. Cuba, with its wide rolling plains, would in the nineteenth century become the richest land in the Caribbean.",
+   "narrative": "By the 1520s many sugar mills had been built in Cuba and Jamaica, and about 3,000 small mills were built in the New World before 1550. They created an unprecedented demand for cast iron gears, levers and axles, specialist trades in mould making and iron casting developed in Europe, and building the mills developed technical skills needed for a nascent Industrial Revolution in the early seventeenth century. Cuba, nearly three quarters of it rolling plain, would in the nineteenth century become the richest land in the Caribbean, with sugar its dominant crop.",
    "positions": {
     "fleet-atl": {
      "at": [
@@ -7031,12 +7656,28 @@
      "type": "sail",
      "path": [
       [
-       -69.892,
-       18.471
+       -71.079,
+       19.89
       ],
       [
        -74.0,
        20.5
+      ],
+      [
+       -75.5,
+       21.4
+      ],
+      [
+       -77.0,
+       22.0
+      ],
+      [
+       -78.5,
+       22.85
+      ],
+      [
+       -80.5,
+       23.5
       ],
       [
        -82.359,
@@ -7059,14 +7700,6 @@
     ],
     "zoom": 4.6
    },
-   "entities": [
-    {
-     "name": "Captaincy General of Cuba",
-     "wikidata": "Q2039931",
-     "role": "later sugar colony",
-     "show": false
-    }
-   ],
    "features": {
     "cuba-area": {
      "active": true,
@@ -7179,64 +7812,64 @@
      "active": true,
      "line": [
       [
-       -69.892,
-       18.471
+       -71.079,
+       19.89
       ],
       [
-       -70.7054,
-       18.8841
+       -71.8071,
+       20.047
       ],
       [
-       -71.5229,
-       19.2937
+       -72.5366,
+       20.201
       ],
       [
-       -72.3444,
-       19.6996
-      ],
-      [
-       -73.1701,
-       20.1017
+       -73.2676,
+       20.352
       ],
       [
        -74.0,
        20.5
       ],
       [
-       -74.8221,
-       20.782
+       -74.7477,
+       20.9516
       ],
       [
-       -75.6472,
-       21.0601
+       -75.5,
+       21.4
       ],
       [
-       -76.4754,
-       21.3343
+       -76.2484,
+       21.7017
       ],
       [
-       -77.3066,
-       21.6043
+       -77.0,
+       22.0
       ],
       [
-       -78.141,
-       21.8702
+       -77.7477,
+       22.4267
       ],
       [
-       -78.9784,
-       22.1319
+       -78.5,
+       22.85
       ],
       [
-       -79.8189,
-       22.3893
+       -79.1645,
+       23.0695
       ],
       [
-       -80.6625,
-       22.6423
+       -79.8312,
+       23.2861
       ],
       [
-       -81.5092,
-       22.8909
+       -80.5,
+       23.5
+      ],
+      [
+       -81.4308,
+       23.3202
       ],
       [
        -82.359,
@@ -7250,7 +7883,7 @@
    "id": "brazil",
    "title": "Brazil takes the lead",
    "time": "About 1540",
-   "narrative": "The Portuguese introduced cane to Brazil, and colonial Brazil soon became the epicentre of the trade. By 1540 the sources count about 800 cane mills on Santa Catarina Island and another 2,000 on the north coast of Brazil, Demerara and Surinam; those figures come from a single article and sit awkwardly with the rest, so treat them as an order of magnitude. The sailing line from Madeira is a schematic reconstruction.",
+   "narrative": "The Portuguese introduced cane to Brazil, and colonial Brazil soon became the epicentre of sugar production. By 1540 there were 800 cane sugar mills on Santa Catarina Island and another 2,000 on the north coast of Brazil, Demerara and Surinam.",
    "positions": {
     "fleet-atl": {
      "state": "hidden"
@@ -7303,10 +7936,10 @@
    },
    "camera": {
     "center": [
-     -40.0,
-     3.0
+     -45.0,
+     -8.0
     ],
-    "zoom": 3.2
+    "zoom": 2.6
    },
    "features": {
     "brazil-area": {
@@ -7360,6 +7993,102 @@
       [
        -35.3444,
        -10.2882
+      ]
+     ]
+    },
+    "catarina-area": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       -48.2485,
+       -27.7267
+      ],
+      [
+       -48.2677,
+       -27.8297
+      ],
+      [
+       -48.3485,
+       -27.9059
+      ],
+      [
+       -48.4637,
+       -27.9295
+      ],
+      [
+       -48.5742,
+       -27.8924
+      ],
+      [
+       -48.6427,
+       -27.8074
+      ],
+      [
+       -48.6802,
+       -27.575
+      ],
+      [
+       -48.6395,
+       -27.4421
+      ],
+      [
+       -48.505,
+       -27.3736
+      ],
+      [
+       -48.3553,
+       -27.4095
+      ],
+      [
+       -48.2869,
+       -27.4944
+      ]
+     ]
+    },
+    "guiana-area": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       -55.0292,
+       6.2952
+      ],
+      [
+       -54.7651,
+       6.0728
+      ],
+      [
+       -54.7365,
+       5.7299
+      ],
+      [
+       -54.96,
+       5.4673
+      ],
+      [
+       -55.2179,
+       5.4203
+      ],
+      [
+       -58.2863,
+       6.377
+      ],
+      [
+       -58.5521,
+       6.5976
+      ],
+      [
+       -58.6013,
+       6.854
+      ],
+      [
+       -58.4353,
+       7.1561
+      ],
+      [
+       -58.1025,
+       7.253
       ]
      ]
     },
@@ -7617,7 +8346,7 @@
    "id": "barbados",
    "title": "Barbados and the Atlantic triangle",
    "time": "1625–1700",
-   "narrative": "After 1625 the Dutch carried sugarcane from South America to the Caribbean islands, and cultivation spread across Barbados, the Virgin Islands and beyond. Sugar, rum and molasses were shipped to Europe or New England, goods bought there went to West Africa to be bartered for enslaved people, and the enslaved were brought to the sugar planters. Toil on the plantations became a main basis of the Atlantic slave trade. In Barbados and the Leeward Islands sugar made up 93 and 97 percent of exports.",
+   "narrative": "After 1625 the Dutch carried sugarcane from South America to the Caribbean islands, and cultivation spread across the region, to Barbados, the Virgin Islands and beyond. Sugar, often as molasses, was shipped from the Caribbean to Europe or New England, where it was made into rum; the profits bought manufactured goods that went to West Africa to be bartered for enslaved people, who were brought to the Caribbean and sold to the sugar planters. Toil on the plantations became a main basis of the Atlantic slave trade. As European demand grew in the eighteenth century, sugar came to provide 93 percent of the exports of Barbados and 97 percent of those of the British Leeward Islands.",
    "positions": {
     "fleet-pt": {
      "at": [
@@ -7627,8 +8356,8 @@
     },
     "ship-tri": {
      "at": [
-      -1.5,
-      4.8
+      -59.618,
+      13.098
      ]
     }
    },
@@ -7665,20 +8394,28 @@
      "type": "sail",
      "path": [
       [
-       -59.618,
-       13.098
+       -1.5,
+       4.8
       ],
       [
-       -35.0,
-       10.0
+       -2.1,
+       4.4
+      ],
+      [
+       -7.8,
+       4.0
       ],
       [
        -15.0,
        6.0
       ],
       [
-       -1.5,
-       4.8
+       -35.0,
+       10.0
+      ],
+      [
+       -59.618,
+       13.098
       ]
      ],
      "conjectural": true
@@ -7924,276 +8661,280 @@
      "active": true,
      "line": [
       [
-       -59.618,
-       13.098
+       -1.5,
+       4.8
       ],
       [
-       -58.73,
-       13.0253
+       -2.1,
+       4.4
       ],
       [
-       -57.8425,
-       12.9496
+       -2.9146,
+       4.3454
       ],
       [
-       -56.9555,
-       12.8708
+       -3.7292,
+       4.29
       ],
       [
-       -56.0691,
-       12.7891
+       -4.5436,
+       4.2337
       ],
       [
-       -55.1833,
-       12.7044
+       -5.3579,
+       4.1765
       ],
       [
-       -54.2982,
-       12.6168
+       -6.172,
+       4.1185
       ],
       [
-       -53.4136,
-       12.5263
+       -6.9861,
+       4.0597
       ],
       [
-       -52.5296,
-       12.4329
+       -7.8,
+       4.0
       ],
       [
-       -51.6463,
-       12.3366
+       -8.5979,
+       4.2259
       ],
       [
-       -50.7637,
-       12.2375
+       -9.3963,
+       4.451
       ],
       [
-       -49.8817,
-       12.1356
+       -10.1952,
+       4.6752
       ],
       [
-       -49.0004,
-       12.0309
+       -10.9946,
+       4.8985
       ],
       [
-       -48.1198,
-       11.9234
+       -11.7945,
+       5.1209
       ],
       [
-       -47.2399,
-       11.8132
+       -12.595,
+       5.3423
       ],
       [
-       -46.3607,
-       11.7003
+       -13.3961,
+       5.5626
       ],
       [
-       -45.4823,
-       11.5847
-      ],
-      [
-       -44.6046,
-       11.4664
-      ],
-      [
-       -43.7276,
-       11.3456
-      ],
-      [
-       -42.8514,
-       11.2221
-      ],
-      [
-       -41.9759,
-       11.0961
-      ],
-      [
-       -41.1012,
-       10.9676
-      ],
-      [
-       -40.2273,
-       10.8366
-      ],
-      [
-       -39.3541,
-       10.7031
-      ],
-      [
-       -38.4817,
-       10.5672
-      ],
-      [
-       -37.6101,
-       10.4289
-      ],
-      [
-       -36.7393,
-       10.2882
-      ],
-      [
-       -35.8693,
-       10.1453
-      ],
-      [
-       -35.0,
-       10.0
-      ],
-      [
-       -34.1219,
-       9.8479
-      ],
-      [
-       -33.2446,
-       9.6936
-      ],
-      [
-       -32.3682,
-       9.537
-      ],
-      [
-       -31.4925,
-       9.3782
-      ],
-      [
-       -30.6177,
-       9.2173
-      ],
-      [
-       -29.7436,
-       9.0543
-      ],
-      [
-       -28.8704,
-       8.8892
-      ],
-      [
-       -27.9979,
-       8.7221
-      ],
-      [
-       -27.1262,
-       8.553
-      ],
-      [
-       -26.2553,
-       8.3819
-      ],
-      [
-       -25.3852,
-       8.209
-      ],
-      [
-       -24.5158,
-       8.0341
-      ],
-      [
-       -23.6472,
-       7.8575
-      ],
-      [
-       -22.7793,
-       7.679
-      ],
-      [
-       -21.9122,
-       7.4989
-      ],
-      [
-       -21.0458,
-       7.317
-      ],
-      [
-       -20.1801,
-       7.1335
-      ],
-      [
-       -19.3151,
-       6.9483
-      ],
-      [
-       -18.4507,
-       6.7616
-      ],
-      [
-       -17.5871,
-       6.5734
-      ],
-      [
-       -16.7241,
-       6.3837
-      ],
-      [
-       -15.8617,
-       6.1925
+       -14.1977,
+       5.7819
       ],
       [
        -15.0,
        6.0
       ],
       [
-       -14.1547,
-       5.9341
+       -15.8617,
+       6.1925
       ],
       [
-       -13.3096,
-       5.8668
+       -16.7241,
+       6.3837
       ],
       [
-       -12.4647,
-       5.7984
+       -17.5871,
+       6.5734
       ],
       [
-       -11.62,
-       5.7286
+       -18.4507,
+       6.7616
       ],
       [
-       -10.7755,
-       5.6576
+       -19.3151,
+       6.9483
       ],
       [
-       -9.9312,
-       5.5855
+       -20.1801,
+       7.1335
       ],
       [
-       -9.0871,
-       5.5121
+       -21.0458,
+       7.317
       ],
       [
-       -8.2433,
-       5.4375
+       -21.9122,
+       7.4989
       ],
       [
-       -7.3996,
-       5.3617
+       -22.7793,
+       7.679
       ],
       [
-       -6.5562,
-       5.2848
+       -23.6472,
+       7.8575
       ],
       [
-       -5.713,
-       5.2067
+       -24.5158,
+       8.0341
       ],
       [
-       -4.87,
-       5.1276
+       -25.3852,
+       8.209
       ],
       [
-       -4.0272,
-       5.0473
+       -26.2553,
+       8.3819
       ],
       [
-       -3.1846,
-       4.9659
+       -27.1262,
+       8.553
       ],
       [
-       -2.3422,
-       4.8835
+       -27.9979,
+       8.7221
       ],
       [
-       -1.5,
-       4.8
+       -28.8704,
+       8.8892
+      ],
+      [
+       -29.7436,
+       9.0543
+      ],
+      [
+       -30.6177,
+       9.2173
+      ],
+      [
+       -31.4925,
+       9.3782
+      ],
+      [
+       -32.3682,
+       9.537
+      ],
+      [
+       -33.2446,
+       9.6936
+      ],
+      [
+       -34.1219,
+       9.8479
+      ],
+      [
+       -35.0,
+       10.0
+      ],
+      [
+       -35.8693,
+       10.1453
+      ],
+      [
+       -36.7393,
+       10.2882
+      ],
+      [
+       -37.6101,
+       10.4289
+      ],
+      [
+       -38.4817,
+       10.5672
+      ],
+      [
+       -39.3541,
+       10.7031
+      ],
+      [
+       -40.2273,
+       10.8366
+      ],
+      [
+       -41.1012,
+       10.9676
+      ],
+      [
+       -41.9759,
+       11.0961
+      ],
+      [
+       -42.8514,
+       11.2221
+      ],
+      [
+       -43.7276,
+       11.3456
+      ],
+      [
+       -44.6046,
+       11.4664
+      ],
+      [
+       -45.4823,
+       11.5847
+      ],
+      [
+       -46.3607,
+       11.7003
+      ],
+      [
+       -47.2399,
+       11.8132
+      ],
+      [
+       -48.1198,
+       11.9234
+      ],
+      [
+       -49.0004,
+       12.0309
+      ],
+      [
+       -49.8817,
+       12.1356
+      ],
+      [
+       -50.7637,
+       12.2375
+      ],
+      [
+       -51.6463,
+       12.3366
+      ],
+      [
+       -52.5296,
+       12.4329
+      ],
+      [
+       -53.4136,
+       12.5263
+      ],
+      [
+       -54.2982,
+       12.6168
+      ],
+      [
+       -55.1833,
+       12.7044
+      ],
+      [
+       -56.0691,
+       12.7891
+      ],
+      [
+       -56.9555,
+       12.8708
+      ],
+      [
+       -57.8425,
+       12.9496
+      ],
+      [
+       -58.73,
+       13.0253
+      ],
+      [
+       -59.618,
+       13.098
       ]
      ]
     }

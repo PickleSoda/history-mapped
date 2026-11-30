@@ -26,9 +26,9 @@
   ],
   "zoom": 3.9
  },
- "intro": "The Oregon Trail was a wagon road of about 2,170 miles that joined the Missouri River to the valleys of Oregon Territory. Fur traders and trappers marked it from about 1811 to 1840, when it could be used only on foot or horseback. From Independence, Missouri it climbed the Platte and Sweetwater valleys, crossed the Continental Divide at South Pass, followed the Bear and Snake rivers by Fort Hall and Fort Boise, and went over the Blue Mountains to the Columbia and Oregon City. Wagons reached the Willamette Valley in 1843, the Barlow Road finished the road in 1846, and the transcontinental railroad closed the story in 1869. About 400,000 people used the trail and its offshoots.",
- "outcome": "The trail carried about 400,000 settlers west until the 1869 railroad made it obsolete. Its ruts and landmarks are now preserved.",
- "uncertainty": "Every route line is a reconstruction: waypoints are those the sources name, joined loosely, and variants, cutoffs and ferry sites are simplified to one main road. The Mormon branch and the Barlow and Columbia river lines are likewise approximate. The cholera and Willamette Valley areas are hulls around named places, not surveyed limits. Party starting points (Independence, Elm Grove) and unit positions are conjectural, and no source gives exact departure months for 1843. Death tolls are only estimates, as the sources note, since army records from Fort Laramie are lost.",
+ "intro": "The Oregon Trail was a wagon road of about 2,170 miles that joined the Missouri River to the valleys of Oregon Territory. Fur traders and trappers laid it out from about 1811 to 1840, and at first it could be used only on foot or horseback. From Independence, Missouri it climbed the Platte and Sweetwater valleys, crossed the Continental Divide at South Pass, followed the Bear and Snake rivers by Fort Hall and Fort Boise, and went over the Blue Mountains to the Columbia and Oregon City. The Great Migration of 1843 opened a wagon road as far as The Dalles, the Barlow Road completed it to the Willamette Valley in 1846, and the transcontinental railroad closed the story in 1869. About 400,000 people used the trail and its offshoots.",
+ "outcome": "About 400,000 settlers, farmers, miners, ranchers and business people used the trail and its offshoots. Its use declined after the transcontinental railroad was completed in 1869, though some emigrants used it into the 1890s. Its wagon ruts and landmarks are now preserved.",
+ "uncertainty": "Every route line is a reconstruction: named waypoints joined loosely, with variants, cutoffs and ferry sites simplified to one main road. The Mormon branch and the Barlow and Columbia river lines are likewise approximate. The cholera and Willamette Valley areas are hulls around named places, not surveyed limits. Unit starting points and positions are conjectural. The number of deaths is known only from widely varying estimates, because graves were often disguised or run over by livestock: cholera killed up to 3 percent of all travellers in the epidemic years 1849–1855; several estimates put deaths at 3 to 10 percent of emigrants; John Unruh estimated a 4 percent death rate, or 16,000 of 400,000 pioneers on all trails. Emigrant counts for the early years are uncertain too, because the army's Fort Laramie records of about 1849 to 1855 were lost or destroyed. The army's purchase of Fort Laramie is dated 1848 in one account and 1849 in another. Traffic is said both to have declined after 1855, when the Panama Railroad across the isthmus was completed, and to have diminished after 1860 with the disruptions of the Civil War. Newell and Meek's wagons of 1840 are said to have opened the final leg to wagons, yet the settlers of 1843 are also said to have cut the first wagon road over the Blue Mountains.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -520,7 +520,8 @@
     ]
    ],
    "active": false,
-   "conjectural": true
+   "conjectural": true,
+   "side": "e"
   },
   {
    "id": "barlow",
@@ -550,7 +551,8 @@
     ]
    ],
    "active": false,
-   "conjectural": true
+   "conjectural": true,
+   "side": "e"
   },
   {
    "id": "mormon",
@@ -720,7 +722,8 @@
     ]
    ],
    "active": false,
-   "conjectural": true
+   "conjectural": true,
+   "side": "m"
   },
   {
    "id": "cholera",
@@ -845,7 +848,7 @@
    "id": "first-wagons",
    "title": "Wagons to the Columbia",
    "time": "1840",
-   "narrative": "The trail was first worn by fur traders and trappers who travelled on foot or horseback from about 1811. In September 1840 Robert Newell and Joseph Meek brought their families and three wagons from Fort Hall to Fort Walla Walla, the first wagons to reach the Columbia River overland. The last leg of what became the Oregon Trail was now open to wheels, though only for the stretch west of Fort Hall. Everything east of it was still a pack and saddle road.",
+   "narrative": "The trail was first worn by fur traders and trappers who travelled on foot or horseback from about 1811. In September 1840 Robert Newell and Joseph Meek brought their families and three wagons from Fort Hall to Fort Walla Walla, the first wagons to reach the Columbia River overland. They opened the final leg of the Oregon Trail to wagons. East of Fort Hall wheels were not new: by 1836, when the first migrant wagon train was organized in Independence, Missouri, a wagon trail had been cleared as far as Fort Hall.",
    "positions": {
     "early": {
      "at": [
@@ -1029,7 +1032,7 @@
    "id": "first-parties",
    "title": "The first emigrant parties",
    "time": "1841–1842",
-   "narrative": "In 1841 the Bartleson-Bidwell Party became the first emigrant group credited with using the trail. It was bound for California, but about half the party left it at Soda Springs, Idaho, and went on to the Willamette Valley, leaving their wagons at Fort Hall. On 16 May 1842 a second organized train of more than 100 pioneers, led by Elijah White, set out from Elm Grove, Missouri. It broke up after Fort Hall, the single men hurrying ahead and the families following. Independence, Missouri was the classic starting point.",
+   "narrative": "In 1841 the Bartleson-Bidwell Party became the first emigrant group credited with using the trail. It was bound for California, but about half the party left it at Soda Springs, Idaho, and went on to the Willamette Valley, leaving their wagons at Fort Hall. On 16 May 1842 a second organized train of more than 100 pioneers, led by Elijah White, set out from Elm Grove, Missouri. It broke up after Fort Hall, the single men hurrying ahead and the families following. At first the main jumping-off points were Independence and Kansas City, Missouri.",
    "positions": {
     "early": {
      "state": "hidden"
@@ -1104,10 +1107,9 @@
    ],
    "date": {
     "year": 1841,
-    "month": 5,
     "end": {
      "year": 1842,
-     "month": 10
+     "month": 12
     }
    },
    "camera": {
@@ -1450,7 +1452,7 @@
    "id": "train-1843",
    "title": "The Great Migration departs",
    "time": "1843",
-   "narrative": "In 1843 an estimated 700 to 1,000 emigrants left for Oregon, the first large train, in what was later called the Great Migration. John Gantt, a former army captain and fur trader, was contracted to guide them to Fort Hall for one dollar a person. The wagons followed the Kansas country towards the Platte valley and the army post later named Fort Kearny, about 200 miles from the Missouri River, where the many feeder trails converged.",
+   "narrative": "In 1843 an estimated 700 to 1,000 emigrants left for Oregon, the first large train, in what was dubbed the Great Migration of 1843. John Gantt, a former army captain and fur trader, was contracted to guide them to Fort Hall for one dollar a person. The trail crossed Kansas, following the Little Blue River to the south side of the Platte, near the site of Fort Kearny, the army post founded in 1848 about 200 miles from the Missouri River, where the trail and its many offshoots nearly all converged.",
    "positions": {
     "parties": {
      "state": "hidden"
@@ -1518,7 +1520,7 @@
    "id": "platte-pass",
    "title": "Up the Platte to South Pass",
    "time": "1843",
-   "narrative": "From Kearny the wagons went up the braided Platte and the North Platte, past landmarks such as Chimney Rock, to Fort Laramie. Marcus Whitman, who had ridden east in midwinter to defend the Oregon missions, joined the train on the Platte. Beyond Fort Laramie the trail followed the Sweetwater past Independence Rock, crossing it as many as nine times, and went over the Continental Divide at South Pass, the one easy gap for wheels through the Rockies.",
+   "narrative": "From the lower Platte the wagons went up the braided Platte and the North Platte, past landmarks such as Chimney Rock, to Fort Laramie. Marcus Whitman, who had made a hard midwinter trip from Oregon to St. Louis to appeal his backers' decision to abandon several of the Oregon missions, joined the train on the Platte for the return. Beyond Fort Laramie the trail followed the Sweetwater past Independence Rock, crossing it as many as nine times, and went over the Continental Divide at South Pass, a wide and easy pass.",
    "positions": {
     "train": {
      "at": [
@@ -1572,9 +1574,9 @@
    },
    "entities": [
     {
-     "name": "Fort Kearny",
-     "wikidata": "Q5471425",
-     "role": "last supply point before the Platte"
+     "name": "Marcus Whitman",
+     "wikidata": "Q979972",
+     "role": "joined the train on the Platte"
     }
    ],
    "features": {
@@ -1661,8 +1663,28 @@
        45.602
       ],
       [
+       -121.52,
+       45.715
+      ],
+      [
        -121.9,
        45.68
+      ],
+      [
+       -122.22,
+       45.56
+      ],
+      [
+       -122.35,
+       45.575
+      ],
+      [
+       -122.76,
+       45.645
+      ],
+      [
+       -122.67,
+       45.52
       ],
       [
        -122.607,
@@ -1674,7 +1696,6 @@
    ],
    "date": {
     "year": 1843,
-    "month": 9,
     "end": {
      "year": 1843,
      "month": 10
@@ -2015,16 +2036,28 @@
        45.602
       ],
       [
-       -121.5418,
-       45.6416
+       -121.52,
+       45.715
       ],
       [
        -121.9,
        45.68
       ],
       [
-       -122.2545,
-       45.519
+       -122.22,
+       45.56
+      ],
+      [
+       -122.35,
+       45.575
+      ],
+      [
+       -122.76,
+       45.645
+      ],
+      [
+       -122.67,
+       45.52
       ],
       [
        -122.607,
@@ -2051,7 +2084,7 @@
    "id": "barlow",
    "title": "The Barlow Road",
    "time": "1846",
-   "narrative": "In 1846 the Barlow Road was finished around Mount Hood. It was a toll road, five dollars a wagon and ten cents a head of stock, rough and steep with poor grass, but cheaper and safer than rafting the Columbia gorge and its rapids. With it a passable wagon road ran the whole way from the Missouri to the Willamette Valley, about 2,000 miles. Settlers from then on drove their wagons in and the trail's busiest years began.",
+   "narrative": "In 1846 the Barlow Road was finished around Mount Hood. It was a toll road, five dollars a wagon and ten cents a head of stock, rough and steep with poor grass, but cheaper and safer than rafting the Columbia gorge and its rapids. With it a passable wagon road ran the whole way from the Missouri to the Willamette Valley, about 2,000 miles. It became the most popular of the routes into the valley, and the trail's busiest years, from 1846 to 1869, began.",
    "positions": {
     "train": {
      "state": "hidden"
@@ -2096,8 +2129,8 @@
    },
    "entities": [
     {
-     "name": "Oregon",
-     "wikidata": "Q824",
+     "name": "Oregon Country",
+     "wikidata": "Q388164",
      "role": "destination"
     }
    ],
@@ -2133,7 +2166,7 @@
    "id": "mormons",
    "title": "The Mormon branch",
    "time": "1847",
-   "narrative": "After persecution in Missouri and Illinois and the killing of Joseph Smith in 1844, the Latter Day Saints looked west. In 1847 Brigham Young led a small, fast-moving group from the Winter Quarters camps near Omaha and the Iowa settlements around Council Bluffs. They shared the Platte valley and the road to Fort Bridger with Oregon emigrants, then left it by the Wasatch Mountains for the Salt Lake Valley in present Utah. Later Mormon emigration used the same trail for two decades.",
+   "narrative": "After persecution in Missouri and Illinois and the killing of Joseph Smith in 1844, the Latter Day Saints looked west. In 1847 Brigham Young led a small, fast-moving group from the Winter Quarters camps near Omaha and the Iowa settlements around Council Bluffs. They followed the northern bank of the Platte to Fort Laramie and the main trail with Oregon emigrants to Fort Bridger, where they left it and followed the rough Hastings Cutoff through the Wasatch Mountains to the Salt Lake Valley in present-day Utah. Between 1847 and 1860 over 43,000 Mormon settlers followed Young to Utah, and Mormon emigrants arrived in Salt Lake City every year through 1868.",
    "positions": {
     "late": {
      "state": "hidden"
@@ -2187,11 +2220,7 @@
     }
    ],
    "date": {
-    "year": 1847,
-    "end": {
-     "year": 1847,
-     "month": 7
-    }
+    "year": 1847
    },
    "camera": {
     "center": [
@@ -2207,8 +2236,8 @@
      "role": "led the vanguard"
     },
     {
-     "name": "Utah",
-     "wikidata": "Q829",
+     "name": "Salt Lake Valley",
+     "wikidata": "Q377106",
      "role": "destination"
     }
    ],
@@ -2384,7 +2413,7 @@
    "id": "whitman",
    "title": "Whitman Mission and the forts",
    "time": "1847–1848",
-   "narrative": "In 1847 the Whitmans were killed by Native Americans and the mission near Fort Nez Perces closed. The trail then bypassed it and ran almost due west by present Pendleton, across the Umatilla, John Day and Deschutes rivers to The Dalles. In 1848 the army bought Fort Laramie, formerly Fort John, and founded Fort Kearny to protect travellers. Fort Laramie was the last army outpost until the coast, and Kearny the first place on the trail to buy emergency supplies or send mail.",
+   "narrative": "In November 1847 a group of Cayuse killed the Whitmans and eleven other settlers, and the mission near Fort Nez Perces closed. The trail then bypassed it and ran almost due west by present Pendleton, across the Umatilla, John Day and Deschutes rivers to The Dalles. In 1848 Fort Kearny was established on the Platte, and about then the army bought Fort Laramie, formerly the trading post Fort John, to protect travellers. Fort Laramie was the last army outpost until the coast, and Kearny the first place on the trail to buy emergency supplies or send mail.",
    "positions": {
     "mormon": {
      "state": "hidden"
@@ -2402,8 +2431,8 @@
      "type": "migrate",
      "path": [
       [
-       -118.91,
-       46.08
+       -118.79,
+       45.67
       ],
       [
        -120.4,
@@ -2437,12 +2466,353 @@
      "name": "Fort Kearny",
      "wikidata": "Q5471425",
      "role": "army post founded 1848"
+    },
+    {
+     "name": "Marcus Whitman",
+     "wikidata": "Q979972",
+     "role": "killed at his mission in 1847"
     }
    ],
    "features": {
     "whitman": {
      "active": true,
      "state": "destroyed"
+    },
+    "route": {
+     "line": [
+      [
+       -94.414,
+       39.0925
+      ],
+      [
+       -94.8428,
+       39.0799
+      ],
+      [
+       -95.2715,
+       39.0657
+      ],
+      [
+       -95.7,
+       39.05
+      ],
+      [
+       -96.0313,
+       39.2676
+      ],
+      [
+       -96.3646,
+       39.4843
+      ],
+      [
+       -96.7,
+       39.7
+      ],
+      [
+       -97.0789,
+       39.8615
+      ],
+      [
+       -97.4595,
+       40.0217
+      ],
+      [
+       -97.8419,
+       40.1807
+      ],
+      [
+       -98.2262,
+       40.3384
+      ],
+      [
+       -98.6122,
+       40.4948
+      ],
+      [
+       -99.0,
+       40.65
+      ],
+      [
+       -99.4463,
+       40.7627
+      ],
+      [
+       -99.8941,
+       40.8736
+      ],
+      [
+       -100.3433,
+       40.9829
+      ],
+      [
+       -100.7941,
+       41.0903
+      ],
+      [
+       -101.2463,
+       41.1961
+      ],
+      [
+       -101.7,
+       41.3
+      ],
+      [
+       -102.1101,
+       41.4032
+      ],
+      [
+       -102.5214,
+       41.5049
+      ],
+      [
+       -102.9341,
+       41.6052
+      ],
+      [
+       -103.348,
+       41.704
+      ],
+      [
+       -103.7359,
+       41.875
+      ],
+      [
+       -104.1259,
+       42.0447
+      ],
+      [
+       -104.518,
+       42.213
+      ],
+      [
+       -104.9522,
+       42.264
+      ],
+      [
+       -105.387,
+       42.3133
+      ],
+      [
+       -105.8226,
+       42.3609
+      ],
+      [
+       -106.2588,
+       42.4069
+      ],
+      [
+       -106.6956,
+       42.4513
+      ],
+      [
+       -107.133,
+       42.494
+      ],
+      [
+       -107.5789,
+       42.4656
+      ],
+      [
+       -108.0244,
+       42.4354
+      ],
+      [
+       -108.4694,
+       42.4036
+      ],
+      [
+       -108.914,
+       42.37
+      ],
+      [
+       -109.2135,
+       42.1609
+      ],
+      [
+       -109.511,
+       41.9511
+      ],
+      [
+       -109.8066,
+       41.7405
+      ],
+      [
+       -110.1003,
+       41.5291
+      ],
+      [
+       -110.392,
+       41.317
+      ],
+      [
+       -110.6163,
+       41.5684
+      ],
+      [
+       -110.8424,
+       41.8194
+      ],
+      [
+       -111.0703,
+       42.0699
+      ],
+      [
+       -111.3,
+       42.32
+      ],
+      [
+       -111.4516,
+       42.4876
+      ],
+      [
+       -111.604,
+       42.655
+      ],
+      [
+       -111.9463,
+       42.7777
+      ],
+      [
+       -112.29,
+       42.8994
+      ],
+      [
+       -112.635,
+       43.02
+      ],
+      [
+       -112.85,
+       42.77
+      ],
+      [
+       -113.2573,
+       42.8036
+      ],
+      [
+       -113.6651,
+       42.8358
+      ],
+      [
+       -114.0732,
+       42.8665
+      ],
+      [
+       -114.4818,
+       42.8958
+      ],
+      [
+       -114.8907,
+       42.9236
+      ],
+      [
+       -115.3,
+       42.95
+      ],
+      [
+       -115.64,
+       43.1268
+      ],
+      [
+       -115.9821,
+       43.3027
+      ],
+      [
+       -116.326,
+       43.4775
+      ],
+      [
+       -116.672,
+       43.6513
+      ],
+      [
+       -117.02,
+       43.824
+      ],
+      [
+       -117.1246,
+       44.052
+      ],
+      [
+       -117.23,
+       44.28
+      ],
+      [
+       -117.4446,
+       44.5406
+      ],
+      [
+       -117.6611,
+       44.8008
+      ],
+      [
+       -117.8795,
+       45.0606
+      ],
+      [
+       -118.1,
+       45.32
+      ],
+      [
+       -118.4439,
+       45.4955
+      ],
+      [
+       -118.79,
+       45.67
+      ],
+      [
+       -119.1923,
+       45.6796
+      ],
+      [
+       -119.5948,
+       45.6878
+      ],
+      [
+       -119.9973,
+       45.6946
+      ],
+      [
+       -120.4,
+       45.7
+      ],
+      [
+       -120.7923,
+       45.6517
+      ],
+      [
+       -121.184,
+       45.602
+      ],
+      [
+       -121.52,
+       45.715
+      ],
+      [
+       -121.9,
+       45.68
+      ],
+      [
+       -122.22,
+       45.56
+      ],
+      [
+       -122.35,
+       45.575
+      ],
+      [
+       -122.76,
+       45.645
+      ],
+      [
+       -122.67,
+       45.52
+      ],
+      [
+       -122.607,
+       45.357
+      ]
+     ]
     }
    }
   },
@@ -2450,7 +2820,7 @@
    "id": "cholera",
    "title": "Gold rush and cholera on the Platte",
    "time": "1849–1855",
-   "narrative": "The 1849 gold rush swung most emigrants to California; almost 200,000 went there between 1849 and 1860. The California Trail left the main road near the Raft River and Snake River junction. Those who stayed on the Oregon road shared the crowded Platte camps, and cholera spread from the freshwater streams that thousands of travellers used with no sewage treatment. Between 1849 and 1855 it killed up to 3 percent of all travellers. The true toll of all causes is unknown, because graves were hidden or trampled.",
+   "narrative": "The 1849 gold rush swung most emigrants to California; almost 200,000 went there between 1849 and 1860. The California Trail left the main road near the Raft River and Snake River junction. Far to the east, travellers on the combined California, Oregon and Mormon trails shared the camping spots by the freshwater streams along the Platte, and with essentially no sewage facilities these became sources of cholera. Between 1849 and 1855 it killed up to 3 percent of all travellers. The true toll of all causes is unknown, because graves were hidden or trampled.",
    "positions": {
     "late": {
      "at": [
@@ -2574,7 +2944,7 @@
    "id": "cutoffs",
    "title": "Cutoffs, ferries and bridges",
    "time": "1844–1862",
-   "narrative": "Travellers improved the road to spread the traffic and save days. The Sublette-Greenwood Cutoff of 1844 left the main trail west of South Pass and cut about 70 miles, at the price of 45 waterless miles. Hudspeth's Cutoff of 1849 skirted Fort Hall, and the McAuley Cutoff of 1852 bypassed the climb over Big Hill. The Lander Road of 1858 and the Goodall Cutoff of 1862 opened new lines west of South Pass and through Idaho. Ferries on the Green River carried wagons in peak season.",
+   "narrative": "Travellers improved the road to spread the traffic and save days. The Sublette-Greenwood Cutoff of 1844 left the main trail west of South Pass and cut about 70 miles, at the price of 45 waterless miles. Hudspeth's Cutoff of 1849 skirted Fort Hall, and the McAuley Cutoff of 1852 bypassed the climb over Big Hill. The Lander Road of 1858 and Goodale's Cutoff of 1862 opened new lines west of South Pass and through present-day Idaho. Ferries on the Green River carried wagons in peak season.",
    "positions": {
     "late": {
      "at": [
@@ -2636,9 +3006,9 @@
    },
    "entities": [
     {
-     "name": "Idaho",
-     "wikidata": "Q1221",
-     "role": "where the western cutoffs lay"
+     "name": "Fort Hall",
+     "wikidata": "Q5471267",
+     "role": "bypassed by Hudspeth's Cutoff"
     }
    ],
    "features": {
@@ -2651,7 +3021,7 @@
    "id": "civil-war",
    "title": "The Civil War years",
    "time": "1861–1865",
-   "narrative": "Travel fell after 1860. The Civil War disrupted the trail, though many travellers in 1861 to 1863 were fleeing the war and its drafts, in both North and South. Native attacks rose after most army troops were withdrawn, as miners and ranchers pushed into native lands. The Goodall Cutoff, developed in Idaho in 1862, kept Oregon-bound travellers away from much of the trouble near the Snake River. Meanwhile the trail now ran across Nebraska Territory and Idaho, and Oregon had been a state since 1859.",
+   "narrative": "Travel fell after 1860. The Civil War disrupted the trail, though many travellers in 1861 to 1863 were fleeing the war and its drafts, in both North and South. Native attacks rose after most army troops were withdrawn, as miners and ranchers pushed into native lands. Goodale's Cutoff, developed in Idaho in 1862, kept Oregon-bound travellers away from much of the trouble near the Snake River. The trail now crossed Nebraska Territory and, from 1863, Idaho Territory, and Oregon had been a state since 1859.",
    "positions": {
     "late": {
      "at": [
@@ -2750,20 +3120,20 @@
        45.32
       ],
       [
-       -118.464,
-       46.041
-      ],
-      [
-       -118.91,
-       46.08
+       -118.79,
+       45.67
       ],
       [
        -120.4,
        45.7
       ],
       [
-       -121.9,
-       45.68
+       -121.184,
+       45.602
+      ],
+      [
+       -121.75,
+       45.3
       ],
       [
        -122.607,

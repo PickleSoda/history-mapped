@@ -24,9 +24,9 @@
   ],
   "zoom": 3.9
  },
- "intro": "In less than three years the communist governments of Central and Eastern Europe fell, and with them the Soviet Union itself. The wave began in Poland, where strikes in 1988 forced the rulers into Round Table talks and a partly free election in June 1989. It passed through Hungary, where the border fence came down, and East Germany, where Leipzig's Monday crowds and the opening of the Berlin Wall followed, then Bulgaria, Czechoslovakia and Romania, and finally the Baltic republics and the USSR in 1991. This map follows each outbreak in date order, with China's Tiananmen crackdown as the case where the regime held. The shaded areas are schematic outlines around the places where outbreaks are dated.",
+ "intro": "In less than three years the communist governments of Central and Eastern Europe fell, and with them the Soviet Union itself. The wave began in Poland, where strikes in 1988 forced the rulers into Round Table talks and a partly free election in June 1989. It passed through Hungary, where the border fence came down, and East Germany, where Leipzig's Monday crowds and the opening of the Berlin Wall followed, then Bulgaria, Czechoslovakia and Romania, and finally the Baltic republics and the USSR in 1991. The outbreaks follow in date order, with China's Tiananmen crackdown as the case where the regime held.",
  "outcome": "Communist rule ended across the Warsaw Pact states, Germany reunited in 1990 and the Soviet Union dissolved on 26 December 1991.",
- "uncertainty": "The shaded regions are hulls around the cities where the sources date a protest or a change of power, not mapped extents, and the whole story is simplified to a sequence of capitals; Yugoslavia, Albania and Mongolia are not drawn. The East German exodus line and the Baltic Way line join named cities with straight legs: the real routes and the chain's road differ. Counts of crowds are those the sources give and are estimates; whether anyone died in Prague on 17 November remains disputed, and the death toll in Romania is given only as over 1,000. The picnic point is Wikidata's, and the Belovezha point is its Wikidata coordinate.",
+ "uncertainty": "The shaded regions are hulls drawn around the cities where a protest or a change of power is dated, one per country (one for the three Baltic republics and one for the Soviet Union), not mapped extents, and the whole story is simplified to a sequence of capitals; Yugoslavia, Albania and Mongolia are not drawn. The East German exodus line is schematic, joining Berlin, Leipzig, Prague, Budapest and the Sopron border with straight legs, not a recorded route; the Baltic Way line joins the three capitals, while the chain itself ran by road through towns such as Panevėžys, Bauska, Cēsis, Valmiera and Viljandi. Crowd counts are estimates. The Baltic Way is given as about two million people, while the most reliable Western estimates range from one to two million and the official Soviet figures (TASS) were 300,000 in Estonia and nearly 500,000 in Lithuania. Honecker's fall is dated 18 October, when the SED deposed him, and also 17 October, when he was relieved as head of state. Estonia's step towards independence is dated 30 March 1990, when it announced a transitional period, but Latvia's and Estonia's declarations are also both placed in May 1990. The last Russian troops' departure from the former GDR is dated both 31 August and 1 September 1994. Whether anyone died in Prague on 17 November remains disputed, and the Romanian death toll is estimated only as over 1,000. The picnic and Belovezha points are the recorded coordinates of those two events.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -441,7 +441,7 @@
    "id": "poland-round-table",
    "title": "Poland: the Round Table",
    "time": "February–April 1989",
-   "narrative": "Strikes in 1988 had forced Poland's rulers to the table. Round Table talks opened in Warsaw's Hall of Columns on 6 February 1989 after General Jaruzelski threatened his own party leadership with resignation to win its backing. The agreement of 4 April legalised Solidarity again and set partly free parliamentary elections for 4 June. It was the first deal of its kind in the Eastern Bloc and the pattern other countries would copy.",
+   "narrative": "Strikes in 1988 had forced Poland's rulers to the table. On 18 January 1989 General Jaruzelski won his party's backing for negotiations with Solidarity, but only by threatening the resignation of the entire party leadership, and Round Table talks opened in Warsaw's Hall of Columns on 6 February. The agreement of 4 April legalised Solidarity again and set partly free parliamentary elections for 4 June. Hungary, influenced by Poland, and later Bulgaria held round-table talks of their own.",
    "date": {
     "year": 1989,
     "month": 2,
@@ -469,8 +469,8 @@
      "role": "outbreak"
     },
     {
-     "name": "Poland",
-     "wikidata": "Q36",
+     "name": "Polish People's Republic",
+     "wikidata": "Q211274",
      "role": "first round table",
      "show": true
     },
@@ -591,7 +591,7 @@
    "id": "tiananmen",
    "title": "Tiananmen: the counter-example",
    "time": "April–June 1989",
-   "narrative": "In the same weeks a student movement filled Beijing's Tiananmen Square after the death of Hu Yaobang on 15 April. It lasted seven weeks, and Gorbachev's visit on 15 May drew foreign cameras that sympathetic Eastern Europeans watched. Tanks and troops cleared the square on the night of 3 to 4 June, the eve of the Polish vote. Communist rule held in China, which shows that the wave was not automatic: what mattered in Europe was a Soviet leadership that would not send troops.",
+   "narrative": "In the same weeks a student movement filled Beijing's Tiananmen Square after the death of Hu Yaobang on 15 April. It lasted seven weeks. Gorbachev's visit on 15 May brought foreign news agencies to Beijing, and their sympathetic portrayals of the protesters helped galvanise the Central and Eastern Europeans who were watching. Tanks and troops moved into Beijing to suppress the protests in the late night and early morning of 3 to 4 June, and Communist rule held in China; Poland voted the following day. In Europe, Gorbachev's abandonment of the Brezhnev Doctrine was perhaps the key factor: once it was clear that the Soviet Army would not intervene, the regimes there were exposed.",
    "date": {
     "year": 1989,
     "month": 4,
@@ -694,7 +694,7 @@
    "id": "hungary-opens",
    "title": "Hungary opens its fence",
    "time": "May–June 1989",
-   "narrative": "Hungary followed Poland. Its own Round Table opened on 22 April and ran until 18 September, and on 2 May the government began taking down its 240 km border fence with Austria, the first visible crack in the Iron Curtain. On 16 June more than 100,000 people attended the reburial of Imre Nagy, hanged after 1956. The fence came down while East Germans were holidaying in Hungary in growing numbers.",
+   "narrative": "Hungary followed Poland. Its own Round Table opened on 22 April and ran until 18 September, and on 2 May the government began taking down its 240 km border fence with Austria, the first visible crack in the Iron Curtain. On 16 June crowds of at least 100,000 attended the solemn funeral in Budapest of Imre Nagy, hanged for his role in the 1956 uprising. East Germans holidaying in Hungary stayed on through the summer, and over the summer and autumn thousands of East Germans and Czechoslovaks crossed illegally to the West through the Hungarian-Austrian border.",
    "date": {
     "year": 1989,
     "month": 5,
@@ -717,14 +717,14 @@
      "role": "outbreak"
     },
     {
-     "name": "Hungary",
-     "wikidata": "Q28",
+     "name": "Hungarian People's Republic",
+     "wikidata": "Q16410",
      "role": "dismantled its Austrian fence",
      "show": true
     },
     {
-     "name": "Poland",
-     "wikidata": "Q36",
+     "name": "Polish People's Republic",
+     "wikidata": "Q211274",
      "show": true
     }
    ],
@@ -741,48 +741,78 @@
      "area": [
       [
        [
-        20.4512,
-        47.245
+        19.8597,
+        46.9354
        ],
        [
-        19.8038,
-        46.6567
+        19.0402,
+        46.7065
        ],
        [
-        19.0219,
-        46.5087
+        18.2207,
+        46.9354
        ],
        [
-        18.0302,
-        46.7865
+        17.8689,
+        47.4919
        ],
        [
-        17.6198,
-        47.269
+        18.203,
+        48.0545
        ],
        [
-        16.9532,
-        54.3018
+        19.0402,
+        48.2893
        ],
        [
-        17.1868,
-        54.8652
+        19.8774,
+        48.0545
        ],
        [
-        18.2629,
-        55.3163
+        20.2115,
+        47.4919
+       ]
+      ],
+      [
+       [
+        16.9701,
+        54.5186
        ],
        [
-        19.2771,
-        55.272
+        17.4075,
+        55.0345
        ],
        [
-        19.846,
-        55.0576
+        18.6198,
+        55.3411
        ],
        [
-        22.6146,
-        52.3647
+        19.5866,
+        55.1793
+       ],
+       [
+        22.5272,
+        52.5822
+       ],
+       [
+        22.5826,
+        52.0089
+       ],
+       [
+        22.3221,
+        51.6582
+       ],
+       [
+        21.2931,
+        51.2559
+       ],
+       [
+        20.108,
+        51.4135
+       ],
+       [
+        17.2688,
+        53.7821
        ]
       ]
      ],
@@ -834,7 +864,7 @@
    "id": "polish-election",
    "title": "Solidarity wins in Poland",
    "time": "June–September 1989",
-   "narrative": "On 4 June Solidarity took every Sejm seat it was allowed to contest and 99 of the 100 Senate seats, while many leading communists failed to reach even the minimum vote for their reserved places. The old party's allies deserted it in August, and on 24 August Tadeusz Mazowiecki became the first non-communist prime minister in the Eastern Bloc, with 378 votes in parliament. The Soviet Union voiced no protest, and a new government was approved on 13 September.",
+   "narrative": "On 4 June Solidarity took every Sejm seat it was allowed to contest and 99 of the 100 Senate seats, while many leading communists failed to reach even the minimum vote for their reserved places. The old party's allies deserted it on 15 August. The Soviet Union voiced no protest when Tadeusz Mazowiecki was nominated on 19 August, and on 24 August he became Poland's first non-communist prime minister since the early postwar years, with 378 votes in parliament. On 13 September parliament approved a non-communist government, the first of its kind in the Eastern Bloc.",
    "date": {
     "year": 1989,
     "month": 6,
@@ -864,8 +894,8 @@
      "role": "Mazowiecki's government"
     },
     {
-     "name": "Poland",
-     "wikidata": "Q36",
+     "name": "Polish People's Republic",
+     "wikidata": "Q211274",
      "show": true
     }
    ],
@@ -882,48 +912,78 @@
      "area": [
       [
        [
-        20.4512,
-        47.245
+        19.8597,
+        46.9354
        ],
        [
-        19.8038,
-        46.6567
+        19.0402,
+        46.7065
        ],
        [
-        19.0219,
-        46.5087
+        18.2207,
+        46.9354
        ],
        [
-        18.0302,
-        46.7865
+        17.8689,
+        47.4919
        ],
        [
-        17.6198,
-        47.269
+        18.203,
+        48.0545
        ],
        [
-        16.9532,
-        54.3018
+        19.0402,
+        48.2893
        ],
        [
-        17.1868,
-        54.8652
+        19.8774,
+        48.0545
        ],
        [
-        18.2629,
-        55.3163
+        20.2115,
+        47.4919
+       ]
+      ],
+      [
+       [
+        16.9701,
+        54.5186
        ],
        [
-        19.2771,
-        55.272
+        17.4075,
+        55.0345
        ],
        [
-        19.846,
-        55.0576
+        18.6198,
+        55.3411
        ],
        [
-        22.6146,
-        52.3647
+        19.5866,
+        55.1793
+       ],
+       [
+        22.5272,
+        52.5822
+       ],
+       [
+        22.5826,
+        52.0089
+       ],
+       [
+        22.3221,
+        51.6582
+       ],
+       [
+        21.2931,
+        51.2559
+       ],
+       [
+        20.108,
+        51.4135
+       ],
+       [
+        17.2688,
+        53.7821
        ]
       ]
      ],
@@ -938,7 +998,7 @@
    "id": "picnic",
    "title": "The Pan-European Picnic",
    "time": "19 August–September 1989",
-   "narrative": "On 19 August a border gate near Sopron was to open for three hours at a picnic meant to test how Moscow would react. Several hundred East Germans who had come as holidaymakers rushed the old wooden gate and crossed into Austria unhindered, the largest exodus since the Wall went up in 1961. Hungary opened its borders fully on 11 September, and by the end of that month over 30,000 East Germans had left through Hungary. The route drawn is a schematic line through the cities they used.",
+   "narrative": "On 19 August a border gate near Sopron was to open for three hours at a picnic meant to test how Moscow would react. Several hundred East Germans who had come as holidaymakers rushed the old wooden gate and crossed into Austria unhindered, the largest exodus since the Wall went up in 1961. Hungary opened its border on 11 September, and by the end of that month more than 30,000 East Germans had escaped to the West.",
    "positions": {
     "holidaymakers": {
      "at": [
@@ -993,8 +1053,8 @@
      "role": "19 August 1989"
     },
     {
-     "name": "Hungary",
-     "wikidata": "Q28",
+     "name": "Hungarian People's Republic",
+     "wikidata": "Q16410",
      "show": true
     },
     {
@@ -1038,52 +1098,94 @@
      "area": [
       [
        [
-        20.4518,
-        47.2451
+        15.6534,
+        47.0167
        ],
        [
-        19.8224,
-        46.6644
+        15.1547,
+        47.6942
        ],
        [
-        18.792,
-        46.5233
+        15.344,
+        48.2542
        ],
        [
-        16.1365,
-        46.8243
+        15.9751,
+        48.6473
        ],
        [
-        15.6396,
-        47.025
+        16.8347,
+        48.7362
        ],
        [
-        15.1944,
-        47.5279
+        19.2976,
+        48.472
        ],
        [
-        16.978,
-        54.5414
+        20.0655,
+        48.2087
        ],
        [
-        17.4292,
-        55.0471
+        20.3899,
+        47.8895
        ],
        [
-        18.3014,
-        55.3211
+        20.3962,
+        47.1325
        ],
        [
-        18.9725,
-        55.3233
+        19.6217,
+        46.5915
        ],
        [
-        19.8503,
-        55.055
+        18.7924,
+        46.5232
        ],
        [
-        22.6144,
-        52.3649
+        16.4176,
+        46.7777
+       ]
+      ],
+      [
+       [
+        16.9701,
+        54.5186
+       ],
+       [
+        17.4075,
+        55.0345
+       ],
+       [
+        18.6198,
+        55.3411
+       ],
+       [
+        19.5866,
+        55.1793
+       ],
+       [
+        22.5272,
+        52.5822
+       ],
+       [
+        22.5826,
+        52.0089
+       ],
+       [
+        22.3221,
+        51.6582
+       ],
+       [
+        21.2931,
+        51.2559
+       ],
+       [
+        20.108,
+        51.4135
+       ],
+       [
+        17.2688,
+        53.7821
        ]
       ]
      ],
@@ -1135,7 +1237,7 @@
    "id": "baltic-way",
    "title": "The Baltic Way",
    "time": "23 August 1989",
-   "narrative": "On the fiftieth anniversary of the Molotov-Ribbentrop Pact, about two million people joined hands in a chain 675 km long linking Vilnius, Riga and Tallinn. The Estonian, Latvian and Lithuanian popular fronts organised it to show the world a shared wish for independence. Moscow answered with angry words but no constructive step, and seven months later Lithuania became the first Soviet republic to declare independence. The chain is drawn between the three capitals, not along its exact road.",
+   "narrative": "On the fiftieth anniversary of the Molotov-Ribbentrop Pact, between one and two million people, by the most reliable Western estimates, joined hands in a chain 675 km long linking Vilnius, Riga and Tallinn. The pro-independence movements of Estonia, Latvia and Lithuania organised it to draw world attention to an overwhelming popular desire for independence. Moscow answered with angry words but no constructive step, and seven months later Lithuania became the first Soviet republic to declare independence.",
    "positions": {
     "holidaymakers": {
      "state": "hidden"
@@ -1213,7 +1315,7 @@
      "active": true,
      "state": "peak",
      "value_n": 2000000,
-     "value_label": "about 2 million in a 675 km chain"
+     "value_label": "1 to 2 million in a 675 km chain"
     },
     "o-sopron": {
      "state": "held"
@@ -1223,59 +1325,97 @@
      "area": [
       [
        [
-        19.8224,
-        46.6644
+        15.6534,
+        47.0167
        ],
        [
-        18.792,
-        46.5233
+        15.1547,
+        47.6942
        ],
        [
-        16.1365,
-        46.8243
+        15.344,
+        48.2542
        ],
        [
-        15.6396,
-        47.025
+        15.9751,
+        48.6473
        ],
        [
-        15.1944,
-        47.5279
+        16.8347,
+        48.7362
        ],
        [
-        16.978,
-        54.5414
+        19.2976,
+        48.472
        ],
        [
-        17.4292,
-        55.0471
+        20.0655,
+        48.2087
        ],
        [
-        18.3014,
-        55.3211
+        20.3899,
+        47.8895
        ],
        [
-        18.9725,
-        55.3233
+        20.3962,
+        47.1325
        ],
        [
-        19.8503,
-        55.055
+        19.6217,
+        46.5915
        ],
        [
-        22.6144,
-        52.3649
+        18.7924,
+        46.5232
        ],
        [
-        20.4518,
-        47.2451
+        16.4176,
+        46.7777
        ]
       ],
       [
        [
-        26.7392,
-        54.1796
+        17.4075,
+        55.0345
        ],
+       [
+        18.6198,
+        55.3411
+       ],
+       [
+        19.5866,
+        55.1793
+       ],
+       [
+        22.5272,
+        52.5822
+       ],
+       [
+        22.5826,
+        52.0089
+       ],
+       [
+        22.3221,
+        51.6582
+       ],
+       [
+        21.2931,
+        51.2559
+       ],
+       [
+        20.108,
+        51.4135
+       ],
+       [
+        17.2688,
+        53.7821
+       ],
+       [
+        16.9701,
+        54.5186
+       ]
+      ],
+      [
        [
         26.0201,
         53.7976
@@ -1319,6 +1459,10 @@
        [
         26.9899,
         54.7306
+       ],
+       [
+        26.7392,
+        54.1796
        ]
       ]
      ],
@@ -1386,7 +1530,7 @@
    "id": "leipzig",
    "title": "Monday nights in Leipzig",
    "time": "September–October 1989",
-   "narrative": "With the Hungarian route open and the Czechoslovak border shut on 3 October, East Germans who stayed turned to the streets. Leipzig's Monday demonstrations drew 1,200 to 1,500 people in early September, 10,000 on 2 October and 70,000 on 9 October, when a feared massacre did not come and the security forces held fire. By 23 October there were 300,000. The party removed Honecker on 18 October, but the crowds kept growing.",
+   "narrative": "With travel to Hungary barred and the Czechoslovak border shut on 3 October, East Germans who stayed turned to the streets. Leipzig's Monday demonstrations drew 1,200 to 1,500 people on each of 4, 11 and 18 September, 10,000 on 2 October and 70,000 on 9 October, when a feared massacre did not come and the security forces held fire. By 23 October there were 300,000. The party removed Honecker on 18 October, but the crowds kept growing.",
    "date": {
     "year": 1989,
     "month": 9,
@@ -1445,55 +1589,131 @@
      "area": [
       [
        [
-        19.8229,
-        46.6645
+        15.1547,
+        47.6942
        ],
        [
-        19.0598,
-        46.5088
+        15.344,
+        48.2542
        ],
        [
-        15.8749,
-        46.9074
+        15.9751,
+        48.6473
        ],
        [
-        10.8698,
-        51.0385
+        16.8347,
+        48.7362
        ],
        [
-        10.8417,
-        51.6018
+        19.2976,
+        48.472
        ],
        [
-        11.3188,
-        52.0823
+        20.0655,
+        48.2087
        ],
        [
-        18.2517,
-        55.3146
+        20.3899,
+        47.8895
        ],
        [
-        19.2719,
-        55.2733
+        20.3962,
+        47.1325
        ],
        [
-        19.8448,
-        55.0584
+        19.6217,
+        46.5915
        ],
        [
-        22.6145,
-        52.3648
+        18.7924,
+        46.5232
        ],
        [
-        20.4519,
-        47.2452
+        16.4176,
+        46.7777
+       ],
+       [
+        15.6534,
+        47.0167
        ]
       ],
       [
        [
-        26.7392,
-        54.1796
+        12.3731,
+        50.5483
        ],
+       [
+        11.4881,
+        50.7767
+       ],
+       [
+        11.1064,
+        51.3329
+       ],
+       [
+        11.4662,
+        51.8958
+       ],
+       [
+        12.3731,
+        52.1311
+       ],
+       [
+        13.28,
+        51.8958
+       ],
+       [
+        13.6398,
+        51.3329
+       ],
+       [
+        13.2581,
+        50.7767
+       ]
+      ],
+      [
+       [
+        17.4075,
+        55.0345
+       ],
+       [
+        18.6198,
+        55.3411
+       ],
+       [
+        19.5866,
+        55.1793
+       ],
+       [
+        22.5272,
+        52.5822
+       ],
+       [
+        22.5826,
+        52.0089
+       ],
+       [
+        22.3221,
+        51.6582
+       ],
+       [
+        21.2931,
+        51.2559
+       ],
+       [
+        20.108,
+        51.4135
+       ],
+       [
+        17.2688,
+        53.7821
+       ],
+       [
+        16.9701,
+        54.5186
+       ]
+      ],
+      [
        [
         26.0201,
         53.7976
@@ -1537,6 +1757,10 @@
        [
         26.9899,
         54.7306
+       ],
+       [
+        26.7392,
+        54.1796
        ]
       ]
      ],
@@ -1588,7 +1812,7 @@
    "id": "berlin-wall",
    "title": "The Berlin Wall falls",
    "time": "November 1989",
-   "narrative": "On 4 November half a million people filled Alexanderplatz in East Berlin, the biggest protest the republic ever saw. On 9 November a spokesman, Günter Schabowski, said new travel rules took effect 'immediately', without having briefed the border guards. Crowds gathered at the crossings, the guards gave way and people began chipping at the Wall. The Soviet troops in the country stayed in their barracks.",
+   "narrative": "On 4 November half a million people filled Alexanderplatz in East Berlin, the biggest protest the republic ever saw. On 9 November the regime's spokesman, Günter Schabowski, told a TV press conference that new travel rules took effect 'immediately, without delay'; the border guards had not been properly briefed. Crowds gathered at the crossings, the guards gave way and people began chipping at the Wall. The Soviet troops in the country stayed in their barracks.",
    "date": {
     "year": 1989,
     "month": 11,
@@ -1643,55 +1867,143 @@
      "area": [
       [
        [
-        19.823,
-        46.6646
+        15.1547,
+        47.6942
        ],
        [
-        19.06,
-        46.5088
+        15.344,
+        48.2542
        ],
        [
-        15.8753,
-        46.9074
+        15.9751,
+        48.6473
        ],
        [
-        10.8672,
-        51.0434
+        16.8347,
+        48.7362
        ],
        [
-        10.8473,
-        51.6146
+        19.2976,
+        48.472
        ],
        [
-        12.2973,
-        53.2493
+        20.0655,
+        48.2087
        ],
        [
-        18.514,
-        55.3382
+        20.3899,
+        47.8895
        ],
        [
-        19.227,
-        55.283
+        20.3962,
+        47.1325
        ],
        [
-        19.8338,
-        55.0648
+        19.6217,
+        46.5915
        ],
        [
-        22.6146,
-        52.3646
+        18.7924,
+        46.5232
        ],
        [
-        20.4518,
-        47.2453
+        16.4176,
+        46.7777
+       ],
+       [
+        15.6534,
+        47.0167
        ]
       ],
       [
        [
-        26.7392,
-        54.1796
+        13.9043,
+        53.4625
        ],
+       [
+        14.6907,
+        53.1325
+       ],
+       [
+        15.0274,
+        52.5954
+       ],
+       [
+        14.8151,
+        52.036
+       ],
+       [
+        13.5841,
+        50.7085
+       ],
+       [
+        12.5304,
+        50.3555
+       ],
+       [
+        11.3893,
+        50.5686
+       ],
+       [
+        10.8014,
+        51.2287
+       ],
+       [
+        10.9598,
+        51.7945
+       ],
+       [
+        11.9641,
+        52.987
+       ],
+       [
+        12.6387,
+        53.395
+       ]
+      ],
+      [
+       [
+        17.4075,
+        55.0345
+       ],
+       [
+        18.6198,
+        55.3411
+       ],
+       [
+        19.5866,
+        55.1793
+       ],
+       [
+        22.5272,
+        52.5822
+       ],
+       [
+        22.5826,
+        52.0089
+       ],
+       [
+        22.3221,
+        51.6582
+       ],
+       [
+        21.2931,
+        51.2559
+       ],
+       [
+        20.108,
+        51.4135
+       ],
+       [
+        17.2688,
+        53.7821
+       ],
+       [
+        16.9701,
+        54.5186
+       ]
+      ],
+      [
        [
         26.0201,
         53.7976
@@ -1735,6 +2047,10 @@
        [
         26.9899,
         54.7306
+       ],
+       [
+        26.7392,
+        54.1796
        ]
       ]
      ],
@@ -1786,7 +2102,7 @@
    "id": "bulgaria",
    "title": "Bulgaria: Zhivkov removed",
    "time": "November–December 1989",
-   "narrative": "Ecological demonstrations had been put down in Sofia that autumn, but the day after the Wall opened, on 10 November, the Politburo ousted the long-serving Todor Zhivkov and chose Petar Mladenov, who was seen as approved by Moscow. The first mass demonstration followed on 17 November, and nine opposition groups united as the Union of Democratic Forces on 7 December. On 11 December the party gave up its monopoly of power.",
+   "narrative": "Ecological demonstrations had been put down in Sofia that autumn, but the day after the Wall opened, on 10 November, the Politburo ousted the long-serving Todor Zhivkov, who had opposed Gorbachev's policies, and Petar Mladenov succeeded him; Moscow apparently approved the change. The first mass demonstration followed on 17 November, and nine opposition groups united as the Union of Democratic Forces on 7 December. On 11 December Mladenov announced that the party would give up its monopoly of power.",
    "date": {
     "year": 1989,
     "month": 11,
@@ -1811,8 +2127,8 @@
      "role": "outbreak"
     },
     {
-     "name": "Bulgaria",
-     "wikidata": "Q219",
+     "name": "People's Republic of Bulgaria",
+     "wikidata": "Q121932",
      "show": true
     }
    ],
@@ -1828,10 +2144,6 @@
      "active": true,
      "area": [
       [
-       [
-        24.0765,
-        42.1356
-       ],
        [
         23.3219,
         41.9063
@@ -1859,59 +2171,151 @@
        [
         24.3987,
         42.6927
+       ],
+       [
+        24.0765,
+        42.1356
        ]
       ],
       [
        [
-        19.06,
-        46.5088
+        15.1547,
+        47.6942
        ],
        [
-        15.8753,
-        46.9074
+        15.344,
+        48.2542
        ],
        [
-        10.8672,
-        51.0434
+        15.9751,
+        48.6473
        ],
        [
-        10.8473,
-        51.6146
+        16.8347,
+        48.7362
        ],
        [
-        12.2973,
-        53.2493
+        19.2976,
+        48.472
        ],
        [
-        18.514,
-        55.3382
+        20.0655,
+        48.2087
        ],
        [
-        19.227,
-        55.283
+        20.3899,
+        47.8895
        ],
        [
-        19.8338,
-        55.0648
+        20.3962,
+        47.1325
        ],
        [
-        22.6146,
-        52.3646
+        19.6217,
+        46.5915
        ],
        [
-        20.4518,
-        47.2453
+        18.7924,
+        46.5232
        ],
        [
-        19.823,
-        46.6646
+        16.4176,
+        46.7777
+       ],
+       [
+        15.6534,
+        47.0167
        ]
       ],
       [
        [
-        26.0201,
-        53.7976
+        13.9043,
+        53.4625
        ],
+       [
+        14.6907,
+        53.1325
+       ],
+       [
+        15.0274,
+        52.5954
+       ],
+       [
+        14.8151,
+        52.036
+       ],
+       [
+        13.5841,
+        50.7085
+       ],
+       [
+        12.5304,
+        50.3555
+       ],
+       [
+        11.3893,
+        50.5686
+       ],
+       [
+        10.8014,
+        51.2287
+       ],
+       [
+        10.9598,
+        51.7945
+       ],
+       [
+        11.9641,
+        52.987
+       ],
+       [
+        12.6387,
+        53.395
+       ]
+      ],
+      [
+       [
+        18.6198,
+        55.3411
+       ],
+       [
+        19.5866,
+        55.1793
+       ],
+       [
+        22.5272,
+        52.5822
+       ],
+       [
+        22.5826,
+        52.0089
+       ],
+       [
+        22.3221,
+        51.6582
+       ],
+       [
+        21.2931,
+        51.2559
+       ],
+       [
+        20.108,
+        51.4135
+       ],
+       [
+        17.2688,
+        53.7821
+       ],
+       [
+        16.9701,
+        54.5186
+       ],
+       [
+        17.4075,
+        55.0345
+       ]
+      ],
+      [
        [
         25.0692,
         53.7057
@@ -1955,6 +2359,10 @@
        [
         26.7392,
         54.1796
+       ],
+       [
+        26.0201,
+        53.7976
        ]
       ]
      ],
@@ -2006,7 +2414,7 @@
    "id": "velvet",
    "title": "Czechoslovakia: the Velvet Revolution",
    "time": "17 November–29 December 1989",
-   "narrative": "Riot police broke up a student demonstration in Prague on 17 November. Crowds of 200,000, then half a million, then 800,000 at Letná followed, and the whole party leadership resigned on 24 November. A two-hour general strike on 27 November led to the party giving up its monopoly the next day. On 10 December President Husák appointed the first largely non-communist government since 1948, and on 29 December Václav Havel became president.",
+   "narrative": "Riot police broke up a student demonstration in Prague on 17 November. By 20 November the crowds in Prague had swelled from 200,000 the day before to an estimated half-million, and on 24 November the whole party leadership resigned. Five days after the half-million crowd, the Letná Square protest held 800,000. A two-hour general strike was held on 27 November, and the next day the party announced that it would give up power and dismantle the single-party state. On 10 December President Husák appointed the first largely non-communist government since 1948, and on 29 December Václav Havel became president.",
    "date": {
     "year": 1989,
     "month": 11,
@@ -2056,10 +2464,6 @@
      "area": [
       [
        [
-        24.0765,
-        42.1356
-       ],
-       [
         23.3219,
         41.9063
        ],
@@ -2086,59 +2490,185 @@
        [
         24.3987,
         42.6927
+       ],
+       [
+        24.0765,
+        42.1356
        ]
       ],
       [
        [
-        19.0602,
-        46.5089
+        15.344,
+        48.2542
        ],
        [
-        15.8754,
-        46.9073
+        15.9751,
+        48.6473
        ],
        [
-        10.8672,
-        51.0434
+        16.8347,
+        48.7362
        ],
        [
-        10.8473,
-        51.6147
+        19.2976,
+        48.472
        ],
        [
-        12.2974,
-        53.2494
+        20.0655,
+        48.2087
        ],
        [
-        18.5142,
-        55.3382
+        20.3899,
+        47.8895
        ],
        [
-        19.2272,
-        55.283
+        20.3962,
+        47.1325
        ],
        [
-        19.8338,
-        55.0647
+        19.6217,
+        46.5915
        ],
        [
-        22.6146,
-        52.3647
+        18.7924,
+        46.5232
        ],
        [
-        20.4519,
-        47.2454
+        16.4176,
+        46.7777
        ],
        [
-        19.8232,
-        46.6646
+        15.6534,
+        47.0167
+       ],
+       [
+        15.1547,
+        47.6942
        ]
       ],
       [
        [
-        26.0201,
-        53.7976
+        13.5759,
+        49.5127
        ],
+       [
+        13.2048,
+        50.069
+       ],
+       [
+        13.5556,
+        50.6318
+       ],
+       [
+        14.4378,
+        50.8669
+       ],
+       [
+        15.32,
+        50.6318
+       ],
+       [
+        15.6708,
+        50.069
+       ],
+       [
+        15.2997,
+        49.5127
+       ],
+       [
+        14.4378,
+        49.2841
+       ]
+      ],
+      [
+       [
+        13.9043,
+        53.4625
+       ],
+       [
+        14.6907,
+        53.1325
+       ],
+       [
+        15.0274,
+        52.5954
+       ],
+       [
+        14.8151,
+        52.036
+       ],
+       [
+        13.5841,
+        50.7085
+       ],
+       [
+        12.5304,
+        50.3555
+       ],
+       [
+        11.3893,
+        50.5686
+       ],
+       [
+        10.8014,
+        51.2287
+       ],
+       [
+        10.9598,
+        51.7945
+       ],
+       [
+        11.9641,
+        52.987
+       ],
+       [
+        12.6387,
+        53.395
+       ]
+      ],
+      [
+       [
+        18.6198,
+        55.3411
+       ],
+       [
+        19.5866,
+        55.1793
+       ],
+       [
+        22.5272,
+        52.5822
+       ],
+       [
+        22.5826,
+        52.0089
+       ],
+       [
+        22.3221,
+        51.6582
+       ],
+       [
+        21.2931,
+        51.2559
+       ],
+       [
+        20.108,
+        51.4135
+       ],
+       [
+        17.2688,
+        53.7821
+       ],
+       [
+        16.9701,
+        54.5186
+       ],
+       [
+        17.4075,
+        55.0345
+       ]
+      ],
+      [
        [
         25.0692,
         53.7057
@@ -2182,6 +2712,10 @@
        [
         26.7392,
         54.1796
+       ],
+       [
+        26.0201,
+        53.7976
        ]
       ]
      ],
@@ -2255,7 +2789,7 @@
     {
      "name": "Romanian Revolution (1989)",
      "wikidata": "Q204213",
-     "role": "15 to 27 December"
+     "role": "16 to 25 December"
     },
     {
      "name": "Timișoara",
@@ -2268,8 +2802,8 @@
      "role": "outbreak"
     },
     {
-     "name": "Romania",
-     "wikidata": "Q218",
+     "name": "Socialist Republic of Romania",
+     "wikidata": "Q842794",
      "show": true
     }
    ],
@@ -2292,105 +2826,253 @@
      "area": [
       [
        [
-        23.7312,
-        41.7561
+        23.3219,
+        41.9063
        ],
        [
-        23.192,
-        41.7131
+        22.5673,
+        42.1356
        ],
        [
-        22.4488,
-        41.9482
+        22.2451,
+        42.6927
        ],
        [
-        22.114,
-        42.2677
+        22.5535,
+        43.2548
        ],
        [
-        19.8701,
-        45.4879
+        23.3219,
+        43.4891
        ],
        [
-        19.9906,
-        46.247
+        24.0903,
+        43.2548
        ],
        [
-        20.5987,
-        46.6471
+        24.3987,
+        42.6927
        ],
        [
-        21.7098,
-        46.6913
-       ],
-       [
-        26.6499,
-        45.3367
-       ],
-       [
-        27.2894,
-        44.943
-       ],
-       [
-        27.4838,
-        44.3606
-       ],
-       [
-        27.1739,
-        43.8048
+        24.0765,
+        42.1356
        ]
       ],
       [
        [
-        19.0602,
-        46.5089
+        26.8538,
+        43.5982
        ],
        [
-        15.8754,
-        46.9073
+        25.8278,
+        43.4577
        ],
        [
-        10.8672,
-        51.0434
+        20.5169,
+        44.9069
        ],
        [
-        10.8473,
-        51.6147
+        19.9606,
+        45.326
        ],
        [
-        12.2974,
-        53.2494
+        19.8231,
+        45.892
        ],
        [
-        18.5142,
-        55.3382
+        20.3681,
+        46.5483
        ],
        [
-        19.2272,
-        55.283
+        21.4353,
+        46.7384
        ],
        [
-        19.8338,
-        55.0647
+        26.6501,
+        45.3366
        ],
        [
-        22.6146,
-        52.3647
+        27.394,
+        44.7916
        ],
        [
-        20.4519,
-        47.2454
-       ],
-       [
-        19.8232,
-        46.6646
+        27.4545,
+        44.2191
        ]
       ],
       [
        [
-        26.0201,
-        53.7976
+        15.344,
+        48.2542
        ],
+       [
+        15.9751,
+        48.6473
+       ],
+       [
+        16.8347,
+        48.7362
+       ],
+       [
+        19.2976,
+        48.472
+       ],
+       [
+        20.0655,
+        48.2087
+       ],
+       [
+        20.3899,
+        47.8895
+       ],
+       [
+        20.3962,
+        47.1325
+       ],
+       [
+        19.6217,
+        46.5915
+       ],
+       [
+        18.7924,
+        46.5232
+       ],
+       [
+        16.4176,
+        46.7777
+       ],
+       [
+        15.6534,
+        47.0167
+       ],
+       [
+        15.1547,
+        47.6942
+       ]
+      ],
+      [
+       [
+        13.5759,
+        49.5127
+       ],
+       [
+        13.2048,
+        50.069
+       ],
+       [
+        13.5556,
+        50.6318
+       ],
+       [
+        14.4378,
+        50.8669
+       ],
+       [
+        15.32,
+        50.6318
+       ],
+       [
+        15.6708,
+        50.069
+       ],
+       [
+        15.2997,
+        49.5127
+       ],
+       [
+        14.4378,
+        49.2841
+       ]
+      ],
+      [
+       [
+        14.6907,
+        53.1325
+       ],
+       [
+        15.0274,
+        52.5954
+       ],
+       [
+        14.8151,
+        52.036
+       ],
+       [
+        13.5841,
+        50.7085
+       ],
+       [
+        12.5304,
+        50.3555
+       ],
+       [
+        11.3893,
+        50.5686
+       ],
+       [
+        10.8014,
+        51.2287
+       ],
+       [
+        10.9598,
+        51.7945
+       ],
+       [
+        11.9641,
+        52.987
+       ],
+       [
+        12.6387,
+        53.395
+       ],
+       [
+        13.9043,
+        53.4625
+       ]
+      ],
+      [
+       [
+        18.6198,
+        55.3411
+       ],
+       [
+        19.5866,
+        55.1793
+       ],
+       [
+        22.5272,
+        52.5822
+       ],
+       [
+        22.5826,
+        52.0089
+       ],
+       [
+        22.3221,
+        51.6582
+       ],
+       [
+        21.2931,
+        51.2559
+       ],
+       [
+        20.108,
+        51.4135
+       ],
+       [
+        17.2688,
+        53.7821
+       ],
+       [
+        16.9701,
+        54.5186
+       ],
+       [
+        17.4075,
+        55.0345
+       ]
+      ],
+      [
        [
         25.0692,
         53.7057
@@ -2434,6 +3116,10 @@
        [
         26.7392,
         54.1796
+       ],
+       [
+        26.0201,
+        53.7976
        ]
       ]
      ],
@@ -2493,7 +3179,7 @@
    "id": "reunification",
    "title": "One Germany",
    "time": "January–October 1990",
-   "narrative": "On 15 January 1990 protesters stormed the Stasi headquarters. East Germany held its first free election on 18 March, and the renamed communists were heavily beaten. Lothar de Maizière, who promised swift unity, became prime minister in April. A treaty among the two Germanys and the four wartime Allies signed on 12 September gave Germany full sovereignty, and the two states united on 3 October 1990. The last Russian troops left the former GDR on 1 September 1994.",
+   "narrative": "On 15 January 1990 protesters stormed the Stasi headquarters. East Germany held its first free election on 18 March, and the renamed communists were heavily beaten. Lothar de Maizière, who promised swift unity, became prime minister in April. On 12 September the two Germanys and the four wartime Allies signed a treaty to return full sovereignty to Germany, and the two states united on 3 October 1990; full sovereignty was granted on 15 March 1991. The last Russian troops left the former GDR in 1994.",
    "date": {
     "year": 1990,
     "month": 1,
@@ -2540,105 +3226,253 @@
      "area": [
       [
        [
-        23.7312,
-        41.7561
+        23.3219,
+        41.9063
        ],
        [
-        23.192,
-        41.7131
+        22.5673,
+        42.1356
        ],
        [
-        22.4488,
-        41.9482
+        22.2451,
+        42.6927
        ],
        [
-        22.114,
-        42.2677
+        22.5535,
+        43.2548
        ],
        [
-        19.8701,
-        45.4879
+        23.3219,
+        43.4891
        ],
        [
-        19.9906,
-        46.247
+        24.0903,
+        43.2548
        ],
        [
-        20.5987,
-        46.6471
+        24.3987,
+        42.6927
        ],
        [
-        21.7098,
-        46.6913
-       ],
-       [
-        26.6499,
-        45.3367
-       ],
-       [
-        27.2894,
-        44.943
-       ],
-       [
-        27.4838,
-        44.3606
-       ],
-       [
-        27.1739,
-        43.8048
+        24.0765,
+        42.1356
        ]
       ],
       [
        [
-        19.0602,
-        46.5089
+        26.8538,
+        43.5982
        ],
        [
-        15.8754,
-        46.9073
+        25.8278,
+        43.4577
        ],
        [
-        10.8672,
-        51.0434
+        20.5169,
+        44.9069
        ],
        [
-        10.8473,
-        51.6147
+        19.9606,
+        45.326
        ],
        [
-        12.2974,
-        53.2494
+        19.8231,
+        45.892
        ],
        [
-        18.5142,
-        55.3382
+        20.3681,
+        46.5483
        ],
        [
-        19.2272,
-        55.283
+        21.4353,
+        46.7384
        ],
        [
-        19.8338,
-        55.0647
+        26.6501,
+        45.3366
        ],
        [
-        22.6146,
-        52.3647
+        27.394,
+        44.7916
        ],
        [
-        20.4519,
-        47.2454
-       ],
-       [
-        19.8232,
-        46.6646
+        27.4545,
+        44.2191
        ]
       ],
       [
        [
-        26.0201,
-        53.7976
+        15.344,
+        48.2542
        ],
+       [
+        15.9751,
+        48.6473
+       ],
+       [
+        16.8347,
+        48.7362
+       ],
+       [
+        19.2976,
+        48.472
+       ],
+       [
+        20.0655,
+        48.2087
+       ],
+       [
+        20.3899,
+        47.8895
+       ],
+       [
+        20.3962,
+        47.1325
+       ],
+       [
+        19.6217,
+        46.5915
+       ],
+       [
+        18.7924,
+        46.5232
+       ],
+       [
+        16.4176,
+        46.7777
+       ],
+       [
+        15.6534,
+        47.0167
+       ],
+       [
+        15.1547,
+        47.6942
+       ]
+      ],
+      [
+       [
+        13.5759,
+        49.5127
+       ],
+       [
+        13.2048,
+        50.069
+       ],
+       [
+        13.5556,
+        50.6318
+       ],
+       [
+        14.4378,
+        50.8669
+       ],
+       [
+        15.32,
+        50.6318
+       ],
+       [
+        15.6708,
+        50.069
+       ],
+       [
+        15.2997,
+        49.5127
+       ],
+       [
+        14.4378,
+        49.2841
+       ]
+      ],
+      [
+       [
+        14.6907,
+        53.1325
+       ],
+       [
+        15.0274,
+        52.5954
+       ],
+       [
+        14.8151,
+        52.036
+       ],
+       [
+        13.5841,
+        50.7085
+       ],
+       [
+        12.5304,
+        50.3555
+       ],
+       [
+        11.3893,
+        50.5686
+       ],
+       [
+        10.8014,
+        51.2287
+       ],
+       [
+        10.9598,
+        51.7945
+       ],
+       [
+        11.9641,
+        52.987
+       ],
+       [
+        12.6387,
+        53.395
+       ],
+       [
+        13.9043,
+        53.4625
+       ]
+      ],
+      [
+       [
+        18.6198,
+        55.3411
+       ],
+       [
+        19.5866,
+        55.1793
+       ],
+       [
+        22.5272,
+        52.5822
+       ],
+       [
+        22.5826,
+        52.0089
+       ],
+       [
+        22.3221,
+        51.6582
+       ],
+       [
+        21.2931,
+        51.2559
+       ],
+       [
+        20.108,
+        51.4135
+       ],
+       [
+        17.2688,
+        53.7821
+       ],
+       [
+        16.9701,
+        54.5186
+       ],
+       [
+        17.4075,
+        55.0345
+       ]
+      ],
+      [
        [
         25.0692,
         53.7057
@@ -2682,6 +3516,10 @@
        [
         26.7392,
         54.1796
+       ],
+       [
+        26.0201,
+        53.7976
        ]
       ]
      ],
@@ -2696,7 +3534,7 @@
    "id": "baltic-independence",
    "title": "The Baltic states break away",
    "time": "March 1990–September 1991",
-   "narrative": "Lithuania declared full independence on 11 March 1990, Estonia and Latvia began transitions in March and May. Moscow answered with force in January 1991, sending troops into Vilnius, where 14 people died, and in the Barricades in Latvia. After the August coup failed, Estonia and Latvia declared full independence, and the Soviet Union recognised all three Baltic states on 6 September 1991.",
+   "narrative": "Lithuania declared full independence on 11 March 1990, and Estonia and Latvia announced transitions to independence on 30 March and 4 May. Moscow answered with force in January 1991: troops sent into Vilnius caused the deaths of 14 people, and Latvia saw the confrontations known as the Barricades. Soon after the August 1991 coup was launched, Estonia and Latvia declared full independence; by the time it failed the USSR could no longer mount a forceful resistance, and it recognised all three Baltic states on 6 September 1991.",
    "date": {
     "year": 1990,
     "month": 3,
@@ -2723,17 +3561,17 @@
     {
      "name": "Vilnius",
      "wikidata": "Q216",
-     "role": "declared independence"
+     "role": "Baltic capital"
     },
     {
      "name": "Riga",
      "wikidata": "Q1773",
-     "role": "declared independence"
+     "role": "Baltic capital"
     },
     {
      "name": "Tallinn",
      "wikidata": "Q1770",
-     "role": "declared independence"
+     "role": "Baltic capital"
     },
     {
      "name": "Soviet Union",
@@ -2769,105 +3607,253 @@
      "area": [
       [
        [
-        23.7312,
-        41.7561
+        23.3219,
+        41.9063
        ],
        [
-        23.192,
-        41.7131
+        22.5673,
+        42.1356
        ],
        [
-        22.4488,
-        41.9482
+        22.2451,
+        42.6927
        ],
        [
-        22.114,
-        42.2677
+        22.5535,
+        43.2548
        ],
        [
-        19.8701,
-        45.4879
+        23.3219,
+        43.4891
        ],
        [
-        19.9906,
-        46.247
+        24.0903,
+        43.2548
        ],
        [
-        20.5987,
-        46.6471
+        24.3987,
+        42.6927
        ],
        [
-        21.7098,
-        46.6913
-       ],
-       [
-        26.6499,
-        45.3367
-       ],
-       [
-        27.2894,
-        44.943
-       ],
-       [
-        27.4838,
-        44.3606
-       ],
-       [
-        27.1739,
-        43.8048
+        24.0765,
+        42.1356
        ]
       ],
       [
        [
-        19.0602,
-        46.5089
+        26.8538,
+        43.5982
        ],
        [
-        15.8754,
-        46.9073
+        25.8278,
+        43.4577
        ],
        [
-        10.8672,
-        51.0434
+        20.5169,
+        44.9069
        ],
        [
-        10.8473,
-        51.6147
+        19.9606,
+        45.326
        ],
        [
-        12.2974,
-        53.2494
+        19.8231,
+        45.892
        ],
        [
-        18.5142,
-        55.3382
+        20.3681,
+        46.5483
        ],
        [
-        19.2272,
-        55.283
+        21.4353,
+        46.7384
        ],
        [
-        19.8338,
-        55.0647
+        26.6501,
+        45.3366
        ],
        [
-        22.6146,
-        52.3647
+        27.394,
+        44.7916
        ],
        [
-        20.4519,
-        47.2454
-       ],
-       [
-        19.8232,
-        46.6646
+        27.4545,
+        44.2191
        ]
       ],
       [
        [
-        26.0201,
-        53.7976
+        15.344,
+        48.2542
        ],
+       [
+        15.9751,
+        48.6473
+       ],
+       [
+        16.8347,
+        48.7362
+       ],
+       [
+        19.2976,
+        48.472
+       ],
+       [
+        20.0655,
+        48.2087
+       ],
+       [
+        20.3899,
+        47.8895
+       ],
+       [
+        20.3962,
+        47.1325
+       ],
+       [
+        19.6217,
+        46.5915
+       ],
+       [
+        18.7924,
+        46.5232
+       ],
+       [
+        16.4176,
+        46.7777
+       ],
+       [
+        15.6534,
+        47.0167
+       ],
+       [
+        15.1547,
+        47.6942
+       ]
+      ],
+      [
+       [
+        13.5759,
+        49.5127
+       ],
+       [
+        13.2048,
+        50.069
+       ],
+       [
+        13.5556,
+        50.6318
+       ],
+       [
+        14.4378,
+        50.8669
+       ],
+       [
+        15.32,
+        50.6318
+       ],
+       [
+        15.6708,
+        50.069
+       ],
+       [
+        15.2997,
+        49.5127
+       ],
+       [
+        14.4378,
+        49.2841
+       ]
+      ],
+      [
+       [
+        14.6907,
+        53.1325
+       ],
+       [
+        15.0274,
+        52.5954
+       ],
+       [
+        14.8151,
+        52.036
+       ],
+       [
+        13.5841,
+        50.7085
+       ],
+       [
+        12.5304,
+        50.3555
+       ],
+       [
+        11.3893,
+        50.5686
+       ],
+       [
+        10.8014,
+        51.2287
+       ],
+       [
+        10.9598,
+        51.7945
+       ],
+       [
+        11.9641,
+        52.987
+       ],
+       [
+        12.6387,
+        53.395
+       ],
+       [
+        13.9043,
+        53.4625
+       ]
+      ],
+      [
+       [
+        18.6198,
+        55.3411
+       ],
+       [
+        19.5866,
+        55.1793
+       ],
+       [
+        22.5272,
+        52.5822
+       ],
+       [
+        22.5826,
+        52.0089
+       ],
+       [
+        22.3221,
+        51.6582
+       ],
+       [
+        21.2931,
+        51.2559
+       ],
+       [
+        20.108,
+        51.4135
+       ],
+       [
+        17.2688,
+        53.7821
+       ],
+       [
+        16.9701,
+        54.5186
+       ],
+       [
+        17.4075,
+        55.0345
+       ]
+      ],
+      [
        [
         25.0692,
         53.7057
@@ -2911,6 +3897,10 @@
        [
         26.7392,
         54.1796
+       ],
+       [
+        26.0201,
+        53.7976
        ]
       ]
      ],
@@ -2956,7 +3946,7 @@
     {
      "name": "Moscow",
      "wikidata": "Q649",
-     "role": "where Gorbachev resigned"
+     "role": "Gorbachev's last seat of power"
     },
     {
      "name": "Soviet Union",
@@ -2981,94 +3971,222 @@
      "area": [
       [
        [
-        23.192,
-        41.7131
+        22.5673,
+        42.1356
        ],
        [
-        22.4488,
-        41.9482
+        22.2451,
+        42.6927
        ],
        [
-        22.114,
-        42.2677
+        22.5535,
+        43.2548
        ],
        [
-        19.8701,
-        45.4879
+        23.3219,
+        43.4891
        ],
        [
-        19.9906,
-        46.247
+        24.0903,
+        43.2548
        ],
        [
-        20.5987,
-        46.6471
+        24.3987,
+        42.6927
        ],
        [
-        21.7098,
-        46.6913
+        24.0765,
+        42.1356
        ],
        [
-        26.6499,
-        45.3367
-       ],
-       [
-        27.2894,
-        44.943
-       ],
-       [
-        27.4838,
-        44.3606
-       ],
-       [
-        27.1739,
-        43.8048
-       ],
-       [
-        23.7312,
-        41.7561
+        23.3219,
+        41.9063
        ]
       ],
       [
        [
-        19.0602,
-        46.5089
+        26.8538,
+        43.5982
        ],
        [
-        15.8754,
-        46.9073
+        25.8278,
+        43.4577
        ],
        [
-        10.8672,
-        51.0434
+        20.5169,
+        44.9069
        ],
        [
-        10.8473,
-        51.6147
+        19.9606,
+        45.326
        ],
        [
-        12.2974,
-        53.2494
+        19.8231,
+        45.892
        ],
        [
-        18.5142,
-        55.3382
+        20.3681,
+        46.5483
        ],
        [
-        19.2272,
-        55.283
+        21.4353,
+        46.7384
        ],
        [
-        19.8338,
-        55.0647
+        26.6501,
+        45.3366
        ],
        [
-        22.4215,
-        52.5522
+        27.394,
+        44.7916
        ],
        [
-        22.3338,
-        52.7303
+        27.4545,
+        44.2191
+       ]
+      ],
+      [
+       [
+        15.344,
+        48.2542
+       ],
+       [
+        15.9751,
+        48.6473
+       ],
+       [
+        16.8347,
+        48.7362
+       ],
+       [
+        19.2976,
+        48.472
+       ],
+       [
+        20.0655,
+        48.2087
+       ],
+       [
+        20.3899,
+        47.8895
+       ],
+       [
+        20.3962,
+        47.1325
+       ],
+       [
+        19.6217,
+        46.5915
+       ],
+       [
+        18.7924,
+        46.5232
+       ],
+       [
+        16.4176,
+        46.7777
+       ],
+       [
+        15.6534,
+        47.0167
+       ],
+       [
+        15.1547,
+        47.6942
+       ]
+      ],
+      [
+       [
+        13.5759,
+        49.5127
+       ],
+       [
+        13.2048,
+        50.069
+       ],
+       [
+        13.5556,
+        50.6318
+       ],
+       [
+        14.4378,
+        50.8669
+       ],
+       [
+        15.32,
+        50.6318
+       ],
+       [
+        15.6708,
+        50.069
+       ],
+       [
+        15.2997,
+        49.5127
+       ],
+       [
+        14.4378,
+        49.2841
+       ]
+      ],
+      [
+       [
+        14.6907,
+        53.1325
+       ],
+       [
+        15.0274,
+        52.5954
+       ],
+       [
+        14.8151,
+        52.036
+       ],
+       [
+        13.5841,
+        50.7085
+       ],
+       [
+        12.5304,
+        50.3555
+       ],
+       [
+        11.3893,
+        50.5686
+       ],
+       [
+        10.8014,
+        51.2287
+       ],
+       [
+        10.9598,
+        51.7945
+       ],
+       [
+        11.9641,
+        52.987
+       ],
+       [
+        12.6387,
+        53.395
+       ],
+       [
+        13.9043,
+        53.4625
+       ]
+      ],
+      [
+       [
+        18.6198,
+        55.3411
+       ],
+       [
+        19.5866,
+        55.1793
+       ],
+       [
+        22.3452,
+        52.743
        ],
        [
         22.9318,
@@ -3151,16 +4269,36 @@
         52.0062
        ],
        [
-        22.5681,
-        52.2546
+        22.5566,
+        52.2779
        ],
        [
-        20.4519,
-        47.2454
+        22.5826,
+        52.0089
        ],
        [
-        19.8232,
-        46.6646
+        22.3221,
+        51.6582
+       ],
+       [
+        21.2931,
+        51.2559
+       ],
+       [
+        20.108,
+        51.4135
+       ],
+       [
+        17.2688,
+        53.7821
+       ],
+       [
+        16.9701,
+        54.5186
+       ],
+       [
+        17.4075,
+        55.0345
        ]
       ]
      ],

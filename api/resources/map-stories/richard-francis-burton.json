@@ -26,9 +26,9 @@
   ],
   "zoom": 3.2
  },
- "intro": "Between 1853 and 1859 the Bombay Army officer Richard Francis Burton made three journeys that made him famous. In 1853 he\n        reached Medina and Mecca disguised as a Muslim pilgrim. In 1854 and 1855 he was the first European known to enter the forbidden Somali\n        city of Harar. In 1857 and 1858 he and John Hanning Speke led an RGS expedition from Zanzibar inland to Lake Tanganyika, which Burton was\n        the first European known to see. Speke, travelling north without him, found Lake Victoria. The story follows these three journeys and the\n        quarrel over the Nile that came out of the last one.",
- "outcome": "Burton became famous for the Hajj, Harar and Tanganyika, but Speke's claim for Lake Victoria opened a bitter feud over the source of the Nile.",
- "uncertainty": "Every route line is a reconstruction: the sources give dates and stops, not tracks. That covers the Alexandria–Cairo,\n        Suez–Yanbu–Medina–Mecca legs, the Zeila–Harar road past Sagharrah, the Harar–Berbera return, the inland caravan track from Zanzibar through\n        Kazeh to Ujiji, Speke's line to Lake Victoria and the sea lane back to Aden. The coastal landing opposite Zanzibar and Speke's lake-shore\n        point are conjectural. The Crimean War episode and the Indian stays are left off the map. The dates follow Wikipedia; other accounts may differ in detail.",
+ "intro": "Between 1853 and 1859 the Bombay Army officer Richard Francis Burton made three journeys. In 1853 he reached Medina and\n        Mecca disguised as a Muslim pilgrim. In 1855 he spent ten days in the walled city of Harar, in name the Emir's guest but in reality\n        his prisoner. In 1857 and 1858 he and John Hanning Speke led an RGS expedition from Zanzibar inland to Lake Tanganyika, which Burton was\n        the first European known to see. Speke, travelling north without him, found Lake Victoria. The story follows these three journeys and the\n        quarrel over the Nile that came out of the last one.",
+ "outcome": "The Hajj in disguise became one of Burton's best-known achievements and he was the first European known to have seen\n        Lake Tanganyika, but Speke's claim that Lake Victoria was the source of the Nile was followed by a prolonged public quarrel that\n        damaged the reputations of both men.",
+ "uncertainty": "Every route is a reconstruction between dated stops, not a traced track, from the Red Sea crossings and the\n        Zeila–Harar road to the caravan track through Kazeh, Speke's line to Lake Victoria and the sea lane round the Horn of Africa to\n        Aden. The coastal landing opposite Zanzibar and Speke's lake-shore point are conjectural. The Crimean War episode and the\n        stays in India are not shown. The day Speke first saw Lake Victoria is given both as 30 July 1858 and as 3 August 1858. Burton's stance on\n        the lake shifted: from the coast he wrote to the Royal Geographical Society that there were grave reasons for believing it the\n        source of the principal feeder of the White Nile, then turned against that theory once back in England. The origins\n        of the quarrel between the two men are disputed: one account traces their later disputes to a misunderstanding during the attack at\n        Berbera, when Burton thought Speke was retreating; some biographers blame Speke's friends, particularly Laurence Oliphant; Burton's\n        sympathisers say Speke resented Burton's leadership; and Tim Jeal, who has seen Speke's papers, suggests it was more likely Burton\n        who was jealous and resentful of Speke's success. Burton said Speke broke an agreement to give their first public speech together;\n        most modern researchers doubt that such an agreement existed.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -45,6 +45,16 @@
   {
    "title": "Richard Francis Burton — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Richard_Francis_Burton",
+   "kind": "web"
+  },
+  {
+   "title": "John Hanning Speke — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Hanning_Speke",
+   "kind": "web"
+  },
+  {
+   "title": "Lake Victoria — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lake_Victoria",
    "kind": "web"
   }
  ],
@@ -260,7 +270,7 @@
    "active": false,
    "entity": {
     "name": "Zanzibar",
-    "wikidata": "Q1774"
+    "wikidata": "Q2222874"
    }
   },
   {
@@ -684,6 +694,22 @@
     [
      32.537,
      29.975
+    ],
+    [
+     32.2685,
+     29.9878
+    ],
+    [
+     32.0,
+     30.0
+    ],
+    [
+     31.6181,
+     30.0226
+    ],
+    [
+     31.236,
+     30.044
     ]
    ],
    "active": false,
@@ -1126,112 +1152,120 @@
      -6.166
     ],
     [
-     39.6673,
-     -5.5334
+     39.15,
+     -5.9
     ],
     [
-     40.1267,
-     -4.9005
+     39.3,
+     -5.6
     ],
     [
-     40.5852,
-     -4.2673
+     40.0,
+     -5.2
     ],
     [
-     41.0429,
-     -3.6337
+     40.5009,
+     -4.467
+    ],
+    [
+     41.0009,
+     -3.7336
     ],
     [
      41.5,
      -3.0
     ],
     [
-     41.9504,
-     -2.3001
+     42.0006,
+     -2.3752
     ],
     [
-     42.4003,
-     -1.6001
+     42.5007,
+     -1.7503
     ],
     [
-     42.8499,
-     -0.9
+     43.0004,
+     -1.1252
     ],
     [
-     43.2994,
-     -0.1998
+     43.5,
+     -0.5
     ],
     [
-     43.7488,
-     0.5004
+     44.0997,
+     0.1002
     ],
     [
-     44.1983,
-     1.2005
+     44.6994,
+     0.7003
     ],
     [
-     44.648,
-     1.9006
+     45.2993,
+     1.3004
     ],
     [
-     45.0982,
-     2.6006
+     45.8994,
+     1.9003
     ],
     [
-     45.5488,
-     3.3004
+     46.5,
+     2.5
     ],
     [
-     46.0,
-     4.0
+     47.0987,
+     3.0008
     ],
     [
-     46.4257,
-     4.6438
+     47.698,
+     3.5012
     ],
     [
-     46.8522,
-     5.2874
+     48.2979,
+     4.0013
     ],
     [
-     47.2795,
-     5.9306
+     48.8985,
+     4.5009
     ],
     [
-     47.7079,
-     6.5735
+     49.5,
+     5.0
     ],
     [
-     48.1373,
-     7.2161
+     49.8734,
+     5.7504
     ],
     [
-     48.568,
-     7.8583
+     50.2478,
+     6.5006
     ],
     [
-     49.0,
-     8.5
+     50.6233,
+     7.2504
     ],
     [
-     49.4951,
-     9.1352
+     51.0,
+     8.0
     ],
     [
-     49.9921,
-     9.7697
+     51.3318,
+     8.8336
     ],
     [
-     50.4909,
-     10.4035
+     51.6651,
+     9.667
     ],
     [
-     50.9917,
-     11.0365
+     52.0,
+     10.5
     ],
     [
-     51.4947,
-     11.6687
+     52.0,
+     11.1
+    ],
+    [
+     52.0,
+     11.7
     ],
     [
      52.0,
@@ -1283,7 +1317,7 @@
    "id": "cairo",
    "title": "Disguised for the Hajj",
    "time": "April–June 1853",
-   "narrative": "Captain Burton took leave from the Bombay Army with the approval of the Royal Geographical Society and the East India Company directors. After years among Muslims in India and Sindh he had prepared for the pilgrimage to Mecca and Medina, down to circumcision. In April 1853 he landed at Alexandria as a Persian mirza, later a Sunni sheikh, doctor and dervish, with an Indian boy, Nur, as his companion. By May he was in Cairo, where he spent Ramadan in June and fitted out a Quran case that hid a watch, compass and notebook papers.",
+   "narrative": "Captain Burton took leave from the Bombay Army with the approval of the Royal Geographical Society and the East India Company directors. After years among Muslims in India and Sindh he had prepared for the pilgrimage to Mecca and Medina, down to circumcision. He took the guise of a Persian mirza, then of a Sunni sheikh, doctor, magician and dervish, accompanied by an enslaved Indian boy named Nur. In April 1853 he travelled through Alexandria, and by May he was in Cairo, where he stayed through Ramadan in June and equipped himself with a Quran case whose compartments held a watch, compass, money and numbered slips of paper for notes.",
    "positions": {
     "hajj": {
      "at": [
@@ -1392,7 +1426,7 @@
    "id": "yanbu",
    "title": "By sea to Yanbu",
    "time": "June–July 1853",
-   "narrative": "From Cairo Burton went on with a group of nomads to Suez, then sailed down the Red Sea to Yanbu, the port of the Hijaz coast. There he joined a caravan heading inland. The caravan reached Medina on 27 July. The sources give only these stages, so the lines on the map are straight reconstructions: the desert road to Suez, the Red Sea crossing and the track east over the coastal plain.",
+   "narrative": "From Cairo Burton went on with a group of nomads to Suez, then sailed down the Red Sea to Yanbu. There he joined a caravan to Medina, where he arrived on 27 July.",
    "positions": {
     "hajj": {
      "at": [
@@ -1649,7 +1683,7 @@
    "id": "mecca",
    "title": "Medina to Mecca",
    "time": "August–September 1853",
-   "narrative": "Burton left Medina with a caravan on 31 August and entered Mecca on 11 September. There he took part in the Tawaf, then travelled to Mount Arafat and joined the stoning of the Devil, taking notes on the Kaaba, the Black Stone and the Zamzam Well. The danger was real: he later wrote that nothing could save a European detected by the crowd. Bandits attacked his caravan, which was a common experience at the time. He was not the first European there, but his is the best documented.",
+   "narrative": "Burton left Medina with a caravan on 31 August and entered Mecca on 11 September. There he took part in the Tawaf, then travelled to Mount Arafat and joined the stoning of the Devil, taking notes on the Kaaba, the Black Stone and the Zamzam Well. The danger was real: he later wrote that nothing could save a European detected by the crowd. Bandits attacked his caravan, which was a common experience at the time. He was not the first non-Muslim European to make the Hajj, but his entry into Mecca is the most famous and the best documented of the period.",
    "positions": {
     "hajj": {
      "at": [
@@ -1956,13 +1990,13 @@
   {
    "id": "jeddah",
    "title": "Home through Jeddah",
-   "time": "Autumn 1853",
-   "narrative": "Leaving Mecca, Burton went to Jeddah and then back to Cairo. He returned to duty in Bombay, where he wrote his Personal Narrative of a Pilgrimage to Al-Medinah and Meccah. The pilgrimage entitled him to be called Hajji and wear the green turban. In India the examiner Robert Lambert Playfair recommended failing him in the East India Company's Arabic examination, although the scholar George Percy Badger rated his Arabic highly. The Indian leg lies off this map.",
+   "time": "1853–1854",
+   "narrative": "Leaving Mecca, Burton went to Jeddah and then back to Cairo. He returned to army duty in Bombay, and in India he wrote his Personal Narrative of a Pilgrimage to Al-Medinah and Meccah. The pilgrimage entitled him to be called Hajji and wear the green turban. In India the examiner Robert Lambert Playfair recommended failing him in the East India Company's Arabic examination, although the scholar George Percy Badger rated his Arabic highly.",
    "positions": {
     "hajj": {
      "at": [
-      32.537,
-      29.975
+      31.236,
+      30.044
      ]
     }
    },
@@ -1998,6 +2032,14 @@
       [
        32.537,
        29.975
+      ],
+      [
+       32.0,
+       30.0
+      ],
+      [
+       31.236,
+       30.044
       ]
      ],
      "conjectural": true
@@ -2005,10 +2047,10 @@
    ],
    "date": {
     "year": 1853,
-    "month": 10,
+    "month": 9,
     "end": {
-     "year": 1853,
-     "month": 12
+     "year": 1854,
+     "month": 4
     }
    },
    "camera": {
@@ -2393,6 +2435,22 @@
       [
        32.537,
        29.975
+      ],
+      [
+       32.2685,
+       29.9878
+      ],
+      [
+       32.0,
+       30.0
+      ],
+      [
+       31.6181,
+       30.0226
+      ],
+      [
+       31.236,
+       30.044
       ]
      ]
     },
@@ -2447,7 +2505,7 @@
     "month": 5,
     "end": {
      "year": 1854,
-     "month": 12
+     "month": 11
     }
    },
    "camera": {
@@ -2535,9 +2593,9 @@
   },
   {
    "id": "harar",
-   "title": "The forbidden city of Harar",
+   "title": "Ten days in Harar",
    "time": "December 1854–January 1855",
-   "narrative": "Having waited for a safe road, Burton met Gerard Adan at the village of Sagharrah on 29 December and openly declared himself a British officer carrying a letter for the Emir of Harar. On 3 January 1855 he entered Harar, where the Emir received him kindly, though he was in effect a prisoner. He stayed ten days. A local tradition held that Harar would fall when the first Christian entered, and Burton's visit broke it. The track here is reconstructed; the sources do not trace it.",
+   "narrative": "Having waited for a safe road, Burton met Gerard Adan at the village of Sagharrah on 29 December and openly declared himself a British officer carrying a letter for the Emir of Harar. On 3 January 1855 he entered Harar, where the Emir received him graciously, though he was in effect a prisoner. He stayed ten days. Burton wrote of a tradition that Harar would fall when the first white Christian entered; with his entry the tradition was broken.",
    "positions": {
     "somali": {
      "at": [
@@ -2590,7 +2648,7 @@
     {
      "name": "Richard Francis Burton",
      "wikidata": "Q125057",
-     "role": "first European known to enter"
+     "role": "the Emir's guest, in reality his prisoner"
     },
     {
      "name": "Harar",
@@ -2680,7 +2738,7 @@
    "id": "berbera",
    "title": "Attack at Berbera",
    "time": "January–April 1855",
-   "narrative": "The return from Harar was short of supplies, and Burton said he would have died of thirst if desert birds had not led him to water. He reached Berbera on 31 January 1855. Then the Indian Navy schooner Mahi carried the party back to Berbera on 7 April for the Nile expedition. The camp was attacked by Somali warriors of the Isaaq clan, put at 200 by the British. Speke was wounded eleven times, and Burton took a javelin through both cheeks. The failure led to a two-year inquiry that damaged his prospects.",
+   "narrative": "The return from Harar was short of supplies, and Burton wrote that he would have died of thirst had he not seen desert birds and realised that water was near. He reached Berbera on 31 January 1855. Then the Indian Navy schooner Mahi carried the party back to Berbera on 7 April for the Nile expedition. The camp was attacked by Somali warriors of the Isaaq clan, put at 200 by the British. Speke was wounded in eleven places, and Burton took a javelin through both cheeks. The British authorities viewed the failure harshly, and a two-year investigation largely cleared Burton of blame, though his career prospects were damaged.",
    "positions": {
     "somali": {
      "at": [
@@ -2717,8 +2775,8 @@
    "notes": [
     {
      "at": [
-      45.6,
-      10.9
+      45.05,
+      10.33
      ],
      "text": "Attack on the camp, 1855",
      "kind": "clash"
@@ -2748,7 +2806,7 @@
     {
      "name": "John Hanning Speke",
      "wikidata": "Q125084",
-     "role": "wounded eleven times"
+     "role": "wounded in eleven places"
     },
     {
      "name": "Berbera",
@@ -2879,7 +2937,7 @@
    "id": "zanzibar",
    "title": "The Great Journey begins",
    "time": "June 1857",
-   "narrative": "After the inquiry, a stint at Constantinople in the Crimean War and a spell in England, Burton and Speke were funded by the RGS in 1856 for the unknown lake regions of Central Africa. They would follow a caravan route from Zanzibar to Ujiji set up in 1825 by an Arab ivory and slave merchant. They left Zanzibar on 5 June 1857, after staying with the British consul Atkins Hamerton. The caravan had Baluchi mercenaries under Ramji, 36 porters and eventually 132 people, led by Said bin Salim.",
+   "narrative": "After recovering from his wounds in London, Burton went to Constantinople during the Crimean War and then returned to England. In 1856 the RGS funded Burton and Speke to explore the unknown lake regions of Central Africa. They would follow a caravan route from Zanzibar to Ujiji set up in 1825 by an Arab ivory and slave merchant. They left Zanzibar on 5 June 1857, after staying with the British consul Atkins Hamerton. The caravan had Baluchi mercenaries under Ramji, 36 porters and eventually 132 people, led by Said bin Salim.",
    "positions": {
     "somali": {
      "state": "hidden"
@@ -2936,7 +2994,7 @@
     },
     {
      "name": "Zanzibar",
-     "wikidata": "Q1774",
+     "wikidata": "Q2222874",
      "role": "starting point"
     },
     {
@@ -2976,7 +3034,7 @@
    "id": "kazeh",
    "title": "Fever on the caravan road",
    "time": "June–November 1857",
-   "narrative": "From the start malaria and other fevers struck both men, who were at times carried in hammocks. Pack animals died and porters deserted, taking supplies with them. The caravan struggled westward over the plateau and reached Kazeh, the Arab trading settlement at Tabora, on 7 November 1857. There the party rested. The track on the map is reconstructed from the caravan route; the sources name only the start and Kazeh.",
+   "narrative": "From the start malaria and other fevers struck both men, who were at times carried in hammocks. Pack animals died and porters deserted, taking supplies with them. By 7 November 1857 they had travelled over 600 miles on foot and by donkey and reached Kazeh, near present-day Tabora, where they rested and recuperated among Arab slave traders who had a settlement there.",
    "positions": {
     "lakes": {
      "at": [
@@ -3043,7 +3101,7 @@
     {
      "name": "Tabora",
      "wikidata": "Q643112",
-     "role": "Kazeh, halfway point"
+     "role": "Kazeh, near present-day Tabora"
     }
    ],
    "features": {
@@ -3148,7 +3206,7 @@
    "id": "tanganyika",
    "title": "Lake Tanganyika",
    "time": "December 1857–February 1858",
-   "narrative": "They left Kazeh for Ujiji on 14 December. Speke wanted to turn north, sure that the Nile rose in a great lake, but Burton insisted on going west. The expedition reached Lake Tanganyika on 13 February 1858. Burton was awestruck, becoming the first European known to have seen it, though Speke, temporarily blinded, could not see the water. Much surveying equipment had been lost, ruined or stolen, so the lake could not be properly surveyed.",
+   "narrative": "They left Kazeh for Ujiji on 14 December. Speke wanted to turn north, sure that the Nile rose in a great lake, but Burton insisted on going west. The expedition reached Lake Tanganyika on 13 February 1858. Burton was awestruck, becoming the first European known to have seen it, though Speke, temporarily blinded, could not see the water. Much surveying equipment had been lost, ruined or stolen, so they could not survey the area as well as they wished.",
    "positions": {
     "lakes": {
      "at": [
@@ -3363,11 +3421,10 @@
   {
    "id": "victoria",
    "title": "Speke goes north",
-   "time": "March–August 1858",
-   "narrative": "Burton fell ill again on the way back, and Speke went on without him on a journey to the north. On 3 August 1858 he reached the great Lake Victoria, or Victoria Nyanza. Short of supplies and instruments, he could not survey it, but was privately convinced that it was the long-sought source of the Nile. Burton disagreed. This is the root of the quarrel that later marked both men; the map shows Speke's side trip as a reconstructed line from Kazeh to the lake.",
+   "time": "May–August 1858",
+   "narrative": "In May 1858 the two men decided to explore a second lake they had heard of to the north-east on the way back to the coast. Burton, ill again, was too weak to make the trip and stayed at Kazeh, and Speke went on a 47-day side trip without him. In late July or early August 1858 he reached the southern shore of the great Lake Victoria, or Victoria Nyanza. Short of supplies and instruments, he could not survey it properly, but was privately convinced that it was the long-sought source of the Nile. Burton regarded the question as still unsettled.",
    "positions": {
     "lakes": {
-     "state": "hidden",
      "at": [
       32.81,
       -5.02
@@ -3425,7 +3482,7 @@
    ],
    "date": {
     "year": 1858,
-    "month": 3,
+    "month": 5,
     "end": {
      "year": 1858,
      "month": 8
@@ -3452,7 +3509,7 @@
     {
      "name": "Tabora",
      "wikidata": "Q643112",
-     "role": "Kazeh"
+     "role": "Kazeh, near present-day Tabora"
     }
    ],
    "features": {
@@ -3506,7 +3563,7 @@
    "id": "return",
    "title": "Back to Zanzibar",
    "time": "September 1858–March 1859",
-   "narrative": "After Speke's return from the north, the two men went back along the caravan road towards the coast. Burton was ill again, and the party had already lost much of its equipment on the way up. They made it back to Zanzibar on 4 March 1859. The track shown simply retraces the outward caravan route; the sources do not describe the return path in detail, so the line is a reconstruction.",
+   "narrative": "After Speke's return from the north, the two men left Kazeh for the coast on 26 September 1858 with 152 porters. Again both suffered severe illnesses and had to be carried in a litter by the porters some of the way. From the coast they went by ship to Zanzibar, which they reached on 4 March 1859.",
    "positions": {
     "speke": {
      "state": "hidden"
@@ -3849,7 +3906,7 @@
    "id": "aden2",
    "title": "Sailing for Aden",
    "time": "March 1859",
-   "narrative": "They left Zanzibar for Aden on 22 March 1859. Speke at once boarded HMS Furious for London, where he gave lectures and claimed Lake Victoria as the Nile's source. Burton described the journey in Lake Regions of Equatorial Africa (1860), and Speke gave his own account in 1863. The sea track shown is only the usual lane round Cape Guardafui, not a recorded route.",
+   "narrative": "They left Zanzibar for Aden on 22 March 1859. Speke at once boarded HMS Furious for London, where he gave lectures and claimed Lake Victoria as the Nile's source; Burton, refused a medical certificate to travel at Aden, reached London on 21 May. Burton now turned against the theory that the lake was the source of the Nile, and a prolonged public quarrel followed that damaged the reputations of both men. Burton described the journey in Lake Regions of Equatorial Africa (1860), and Speke gave his own account in 1863.",
    "positions": {
     "lakes": {
      "at": [
@@ -3868,16 +3925,40 @@
        -6.166
       ],
       [
+       39.15,
+       -5.9
+      ],
+      [
+       39.3,
+       -5.6
+      ],
+      [
+       40.0,
+       -5.2
+      ],
+      [
        41.5,
        -3.0
       ],
       [
-       46.0,
-       4.0
+       43.5,
+       -0.5
       ],
       [
-       49.0,
-       8.5
+       46.5,
+       2.5
+      ],
+      [
+       49.5,
+       5.0
+      ],
+      [
+       51.0,
+       8.0
+      ],
+      [
+       52.0,
+       10.5
       ],
       [
        52.0,
@@ -3936,112 +4017,120 @@
        -6.166
       ],
       [
-       39.6673,
-       -5.5334
+       39.15,
+       -5.9
       ],
       [
-       40.1267,
-       -4.9005
+       39.3,
+       -5.6
       ],
       [
-       40.5852,
-       -4.2673
+       40.0,
+       -5.2
       ],
       [
-       41.0429,
-       -3.6337
+       40.5009,
+       -4.467
+      ],
+      [
+       41.0009,
+       -3.7336
       ],
       [
        41.5,
        -3.0
       ],
       [
-       41.9504,
-       -2.3001
+       42.0006,
+       -2.3752
       ],
       [
-       42.4003,
-       -1.6001
+       42.5007,
+       -1.7503
       ],
       [
-       42.8499,
-       -0.9
+       43.0004,
+       -1.1252
       ],
       [
-       43.2994,
-       -0.1998
+       43.5,
+       -0.5
       ],
       [
-       43.7488,
-       0.5004
+       44.0997,
+       0.1002
       ],
       [
-       44.1983,
-       1.2005
+       44.6994,
+       0.7003
       ],
       [
-       44.648,
-       1.9006
+       45.2993,
+       1.3004
       ],
       [
-       45.0982,
-       2.6006
+       45.8994,
+       1.9003
       ],
       [
-       45.5488,
-       3.3004
+       46.5,
+       2.5
       ],
       [
-       46.0,
-       4.0
+       47.0987,
+       3.0008
       ],
       [
-       46.4257,
-       4.6438
+       47.698,
+       3.5012
       ],
       [
-       46.8522,
-       5.2874
+       48.2979,
+       4.0013
       ],
       [
-       47.2795,
-       5.9306
+       48.8985,
+       4.5009
       ],
       [
-       47.7079,
-       6.5735
+       49.5,
+       5.0
       ],
       [
-       48.1373,
-       7.2161
+       49.8734,
+       5.7504
       ],
       [
-       48.568,
-       7.8583
+       50.2478,
+       6.5006
       ],
       [
-       49.0,
-       8.5
+       50.6233,
+       7.2504
       ],
       [
-       49.4951,
-       9.1352
+       51.0,
+       8.0
       ],
       [
-       49.9921,
-       9.7697
+       51.3318,
+       8.8336
       ],
       [
-       50.4909,
-       10.4035
+       51.6651,
+       9.667
       ],
       [
-       50.9917,
-       11.0365
+       52.0,
+       10.5
       ],
       [
-       51.4947,
-       11.6687
+       52.0,
+       11.1
+      ],
+      [
+       52.0,
+       11.7
       ],
       [
        52.0,

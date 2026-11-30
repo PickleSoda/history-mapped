@@ -24,9 +24,9 @@
   ],
   "zoom": 2.3
  },
- "intro": "Polynesia was the last large part of the habitable world to be settled, and it was reached by sailing. Austronesian speakers whose language traces back to Taiwan spread through the western Pacific, and the Lapita pottery people appear in the Bismarck Archipelago about 1400 BC. They reach Fiji, Tonga and Samoa within a few centuries. Then comes a pause of about a thousand years before voyagers, from around 1000 AD, fill central Polynesia, the Marquesas, Rapa Nui, Hawaii and finally Aotearoa New Zealand between about 1200 and 1300. No ship or route is recorded; the story follows the archaeological, linguistic and genetic reconstruction, and every line on the map is an inference.",
+ "intro": "Polynesia was settled by sea, by voyagers whose canoes reached the most remote corners of the Pacific, and its south-western corner, New Zealand, was the last large habitable land to be settled by humans. Austronesian speakers whose languages trace back to Taiwan spread into Island Southeast Asia, and the Lapita pottery people appear in the Bismarck Archipelago about 1400 BC. They reach Fiji, Tonga and Samoa within a few centuries. Then comes a pause of about a thousand years before voyagers settle central Polynesia, including the Marquesas, between about 1000 and 1150, and the far corners, Rapa Nui, Hawaii and finally Aotearoa New Zealand, between about 1200 and 1300. No ship or route is recorded; the story follows the archaeological, linguistic and genetic reconstruction, and every route is an inference.",
  "outcome": "By about 1300 Polynesians had settled the whole triangle between Hawaii, Rapa Nui and New Zealand, crossing thousands of kilometres of open ocean.",
- "uncertainty": "All sailing routes and spread areas are reconstructed; no source traces them. The dates of the later settlements, especially of the eastern islands, are debated, and the 2021 genomic model differs somewhat from archaeological and linguistic ones. Three models (Express Train, Entangled Bank, Slow Boat) disagree about how directly the first settlers came from Taiwan and how much they mixed in Melanesia. The reasons for the long pause, the sweet-potato link to South America and island points other than those from Wikidata are all uncertain.",
+ "uncertainty": "All routes and spread areas are reconstructed. Three models (Express Train, Entangled Bank, Slow Boat) disagree about how directly the first settlers came from Taiwan and how much they mixed in Melanesia. The Lapita are dated from roughly 1400 BC in one account and around 1500 BC in another. Polynesia's oldest site is given as Mulifanua on Upolu (about 1000 BC, or around 1050 BC) or as a site in Tonga. One chronology has a pause of roughly 1,000 years and the far corners settled between 1200 and 1300; another has a pause of about 1,500 years, voyaging resuming around AD 700, and Hawaii reached by 900, Rapa Nui by 1000 and New Zealand by 1200. Archaeology puts the Marquesas in the 10th century, and the Cook Islands are thought to have been settled around 1000 from Tahiti, against the 2021 model's direction. Hawaii: Kirch's textbooks gave about 300, his later estimates as late as 600; recent surveys of carbon dates give 940–1130. Rapa Nui: estimates range from 400 to 1300; many researchers cited about 800, a 2007 study about 1200. New Zealand: mitochondrial DNA suggests 1250–1300, but no human remains, artefacts or structures can be reliably dated before the Kaharoa eruption of about 1314; settlers are believed to have arrived in waves between about 1280 and 1350. The Moriori came from mainland New Zealand by 1500, possibly around the mid-15th century, likely with earlier arrivals from East Polynesia; the Moriori Claims Settlement Act puts their arrival between 1000 and 1400.",
  "legend": [
   {
    "swatch": "#0e7490",
@@ -43,6 +43,41 @@
   {
    "title": "Polynesia — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Polynesia",
+   "kind": "web"
+  },
+  {
+   "title": "Polynesians — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Polynesians",
+   "kind": "web"
+  },
+  {
+   "title": "Lapita culture — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lapita_culture",
+   "kind": "web"
+  },
+  {
+   "title": "Teouma — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Teouma",
+   "kind": "web"
+  },
+  {
+   "title": "Easter Island — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Easter_Island",
+   "kind": "web"
+  },
+  {
+   "title": "Hawaiian Islands — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hawaiian_Islands",
+   "kind": "web"
+  },
+  {
+   "title": "New Zealand — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/New_Zealand",
+   "kind": "web"
+  },
+  {
+   "title": "Moriori — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Moriori",
    "kind": "web"
   }
  ],
@@ -93,6 +128,12 @@
    "side": "p",
    "kind": "group",
    "label": "Aotearoa settlers"
+  },
+  {
+   "id": "chathamgrp",
+   "side": "p",
+   "kind": "group",
+   "label": "Chatham settlers"
   }
  ],
  "features": [
@@ -1217,54 +1258,6 @@
     [
      174.8,
      -36.8
-    ],
-    [
-     174.9104,
-     -37.5836
-    ],
-    [
-     175.0231,
-     -38.3671
-    ],
-    [
-     175.1383,
-     -39.1505
-    ],
-    [
-     175.2561,
-     -39.9338
-    ],
-    [
-     175.3766,
-     -40.717
-    ],
-    [
-     175.5,
-     -41.5
-    ],
-    [
-     174.7058,
-     -42.0981
-    ],
-    [
-     173.8966,
-     -42.6905
-    ],
-    [
-     173.0719,
-     -43.2772
-    ],
-    [
-     172.2312,
-     -43.8578
-    ],
-    [
-     171.3741,
-     -44.4322
-    ],
-    [
-     170.5,
-     -45.0
     ]
    ],
    "active": false,
@@ -1657,6 +1650,73 @@
    "active": false,
    "conjectural": true,
    "side": "p"
+  },
+  {
+   "id": "nzsouth",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Settled New Zealand",
+   "area": [
+    [
+     170.6719,
+     -46.2394
+    ],
+    [
+     168.295,
+     -46.7577
+    ],
+    [
+     168.0895,
+     -46.7119
+    ],
+    [
+     167.8744,
+     -46.5487
+    ],
+    [
+     167.201,
+     -45.4824
+    ],
+    [
+     167.2555,
+     -45.2223
+    ],
+    [
+     172.3206,
+     -40.5843
+    ],
+    [
+     172.6335,
+     -40.4439
+    ],
+    [
+     172.9056,
+     -40.4759
+    ],
+    [
+     174.3034,
+     -41.2569
+    ],
+    [
+     174.4249,
+     -41.4477
+    ],
+    [
+     174.3826,
+     -41.6568
+    ],
+    [
+     173.0257,
+     -43.6853
+    ],
+    [
+     170.8651,
+     -46.1552
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
   }
  ],
  "steps": [
@@ -1713,14 +1773,19 @@
    },
    "entities": [
     {
+     "name": "Lapita culture",
+     "wikidata": "Q1021436",
+     "role": "direct ancestors of the Polynesians"
+    },
+    {
      "name": "Polynesians",
      "wikidata": "Q1042001",
-     "role": "ancestors of the settlers"
+     "role": "descendants of the Lapita people"
     },
     {
      "name": "Austronesian peoples",
      "wikidata": "Q861225",
-     "role": "parent language family"
+     "role": "wider Austronesian group"
     }
    ],
    "features": {
@@ -2213,8 +2278,8 @@
   {
    "id": "vanuatu",
    "title": "Down the chain to Vanuatu",
-   "time": "about 1300 BC",
-   "narrative": "Lapita voyagers push south-east along the Solomon chain to Vanuatu. The Teouma cemetery on Efate holds some of the earliest settlers known, and their skulls and 2016 genetic work suggest an origin in mainland-Asian populations rather than in New Guinea. Papuan ancestry seems to have entered the mix later. Within three or four centuries the pottery culture covers some 6,000 km from its Bismarck homeland.",
+   "time": "about 1200 BC",
+   "narrative": "Lapita voyagers push south-east into the Solomon Islands and on to Vanuatu; pottery in Lapita style from after 1200 BC is found in the Solomons, Vanuatu and New Caledonia. Teouma on Efate holds the oldest known cemetery in the Pacific Islands. DNA taken in 2016 from three women buried there is closest to peoples of Taiwan and the northern Philippines and shares little with modern Papuans, and the skulls have affinities to mainland Asian populations rather than Papuan ones. Papuan ancestry seems to have entered the mix later. Within three or four centuries, between 1300 and 900 BC, the pottery culture spreads some 6,000 km east of the Bismarck Archipelago, as far as Fiji, Tonga and Samoa.",
    "positions": {
     "lapita": {
      "at": [
@@ -2245,9 +2310,9 @@
     }
    ],
    "date": {
-    "year": -1300,
+    "year": -1200,
     "end": {
-     "year": -1100
+     "year": -1000
     }
    },
    "camera": {
@@ -2259,14 +2324,14 @@
    },
    "entities": [
     {
-     "name": "Vanuatu",
-     "wikidata": "Q686",
-     "role": "Teouma Lapita site"
+     "name": "Teouma",
+     "wikidata": "Q7701210",
+     "role": "Lapita cemetery on Efate"
     },
     {
      "name": "Island Melanesia",
      "wikidata": "Q6083292",
-     "role": "staging region"
+     "role": "region the Lapita settled"
     }
    ],
    "features": {
@@ -3010,8 +3075,8 @@
   {
    "id": "fiji",
    "title": "Fiji and the western edge",
-   "time": "about 1100 BC",
-   "narrative": "Fiji is reached and becomes the western doorstep of what will turn into Polynesia. A cultural divide opens between Fiji and the islands to its east, though the Tovata confederacy of Fiji kept contact with the east alive, and many shared words are now read as later borrowing. From Fiji the open-water crossing east to Tonga and Samoa still lies ahead.",
+   "time": "about 1000 BC",
+   "narrative": "Lapita pottery reaches Fiji about 1000 BC, and Fiji becomes the western doorstep of what will turn into Polynesia. A cultural divide opens between Fiji and the islands to its east; contacts ran especially through the Tovata confederacy of Fiji, and many shared Fijian and Polynesian words are now read as later borrowing. From Fiji the open-water crossing east to Tonga and Samoa still lies ahead.",
    "positions": {
     "lapita": {
      "at": [
@@ -3042,10 +3107,7 @@
     }
    ],
    "date": {
-    "year": -1100,
-    "end": {
-     "year": -1000
-    }
+    "year": -1000
    },
    "camera": {
     "center": [
@@ -3056,9 +3118,9 @@
    },
    "entities": [
     {
-     "name": "Fiji",
-     "wikidata": "Q712",
-     "role": "first landfall in the Fijian group"
+     "name": "Viti Levu",
+     "wikidata": "Q208198",
+     "role": "largest island of Fiji"
     }
    ],
    "features": {
@@ -3911,7 +3973,7 @@
    "id": "west",
    "title": "Tonga and Samoa",
    "time": "about 1000-900 BC",
-   "narrative": "Lapita sailors push east from Fiji to Tonga and Samoa. Mulifanua on Upolu, with over 4,000 pottery sherds, is radiocarbon-dated to about 1000 BC and is the oldest site yet found in Polynesia; Tonga's own sequence begins around 900 BC, as at Talasiu near Nuku'alofa. In these two island groups the distinct Polynesian language and culture take shape, and the 2016 finds there back the fast 'Express Train' model.",
+   "narrative": "Lapita sailors push east from Fiji to Tonga and Samoa. Mulifanua on Upolu, the easternmost Lapita site yet found, with over 4,000 pottery sherds, is radiocarbon-dated to about 1000 BC; a 2010 study puts the start of Tonga's archaeological sequence at 900 BC. In these two island groups the distinct Polynesian language and culture take shape. Research published in 2016 on the Talasiu site near Nuku'alofa and on Teouma backs the 'Express Train' model, with the qualification that the migration bypassed New Guinea and Island Melanesia.",
    "positions": {
     "lapita": {
      "at": [
@@ -3968,14 +4030,14 @@
    },
    "entities": [
     {
-     "name": "Tonga",
-     "wikidata": "Q678",
-     "role": "oldest dated settlement"
+     "name": "Tongatapu",
+     "wikidata": "Q620452",
+     "role": "Talasiu Lapita site"
     },
     {
-     "name": "Samoa",
-     "wikidata": "Q683",
-     "role": "Mulifanua site"
+     "name": "Samoan Islands",
+     "wikidata": "Q162126",
+     "role": "Mulifanua site on Upolu"
     }
    ],
    "features": {
@@ -5061,7 +5123,7 @@
    "id": "pause",
    "title": "The long pause",
    "time": "about 900 BC to AD 1000",
-   "narrative": "For roughly a thousand years the frontier stands still. Western Polynesia fills and its culture grows apart from its Melanesian roots, but no one settles the vast ocean to the east. Archaeologists argue over why: climate shifts, the need for new voyaging techniques and changes in society have all been proposed. The gap is a feature of the evidence, and the dates for its end are themselves debated.",
+   "narrative": "For roughly a thousand years the frontier stands still at Fiji, Tonga and Samoa, and no one settles the vast ocean to the east. In these islands the Lapita people lose the craft of pottery, for reasons unknown. Archaeologists argue over why the voyaging stopped: climate shifts, the need for new voyaging techniques and cultural shifts have all been proposed. The length of the gap and the dates for its end are themselves debated.",
    "positions": {
     "lapita": {
      "state": "hidden"
@@ -5102,7 +5164,7 @@
    "id": "central",
    "title": "Cook and Society Islands",
    "time": "about 1000-1150",
-   "narrative": "After the pause, settlers sail from Samoa to the Cook Islands and on to the Society Islands. A 2021 genomic model puts the route Samoa to Rarotonga to the Societies in the eleventh century. The wider consensus dates the first settlement of central Polynesia between 1000 and 1150. These sailings run eastward against the usual trade winds, which makes the choice of season a matter of skill as well as luck.",
+   "narrative": "After the pause, settlers sail east into central Polynesia. A 2021 genomic model traces the route from Samoa to Rarotonga in the Cook Islands and on to the Society Islands in the eleventh century; the wider consensus dates the first settlement of central Polynesia between 1000 and 1150. Navigators found their way by the stars, swells, winds, clouds and the flight of birds, knowledge passed down orally from navigator to apprentice.",
    "positions": {
     "central": {
      "at": [
@@ -5155,9 +5217,9 @@
    },
    "entities": [
     {
-     "name": "Cook Islands",
-     "wikidata": "Q26988",
-     "role": "Rarotonga landfall"
+     "name": "Rarotonga",
+     "wikidata": "Q471793",
+     "role": "Cook Islands landfall in the 2021 model"
     },
     {
      "name": "Society Islands",
@@ -5616,7 +5678,7 @@
    "id": "tuamotus",
    "title": "Tuamotus and the Marquesas",
    "time": "about 1100-1200",
-   "narrative": "From the Societies the migration branches. In the twelfth century settlers reach the Tuamotu atolls and the western Austral Islands, and a northern branch finds the Marquesas, a high-island group on the edge of the equatorial current. Raivavae to the south is settled on another branch. The Marquesas later serve as a springboard for the longest voyages yet made.",
+   "narrative": "In the 2021 genomic model the migration reaches the western Austral Islands and the Tuamotu atolls in the twelfth century and then branches: north to the Marquesas, a group of volcanic islands, south to Raivavae, and east towards Rapa Nui. The Marquesas are one of the suggested starting points for the voyages to both Hawaii and Rapa Nui.",
    "positions": {
     "central": {
      "at": [
@@ -5690,9 +5752,14 @@
      "role": "atolls reached"
     },
     {
-     "name": "French Polynesia",
-     "wikidata": "Q30971",
-     "role": "present-day territory"
+     "name": "Austral Islands",
+     "wikidata": "Q930426",
+     "role": "western Austral Islands reached"
+    },
+    {
+     "name": "Marquesas Islands",
+     "wikidata": "Q172697",
+     "role": "northern branch"
     }
    ],
    "features": {
@@ -6352,7 +6419,7 @@
    "id": "rapanui",
    "title": "Mangareva and Rapa Nui",
    "time": "about 1200",
-   "narrative": "The south-eastern outlier of the triangle, Rapa Nui or Easter Island, is settled around 1200 via Mangareva, according to the 2021 genomic model. It lies about 2,000 km beyond the nearest inhabited island. The crossing shows deliberate, repeatable long-distance sailing. The reconstruction depends on dates and genetics that are still being refined, so the year is approximate.",
+   "narrative": "The south-eastern corner of the triangle, Rapa Nui or Easter Island, is settled around 1200 via Mangareva, according to the 2021 genomic model; radiocarbon dates from the earliest layers at Anakena also point to about 1200. The nearest inhabited land today, Pitcairn Island, lies 2,075 km away. In 1999 reconstructed Polynesian boats reached the island from Mangareva in seventeen and a half days. The reconstruction depends on dates and genetics that are still being refined, so the year is approximate.",
    "positions": {
     "central": {
      "at": [
@@ -7448,7 +7515,7 @@
    "id": "hawaii",
    "title": "North to Hawaii",
    "time": "about 1200-1300",
-   "narrative": "Another voyage runs north across the equator to the Hawaiian Islands, the northern vertex of the Polynesian Triangle. The start in the Marquesas or the Society Islands is the usual reconstruction, and the date lies in the 1200–1300 window the sources give for the far corners. Hawaii is the most isolated large island group in the world, yet a distinct and numerous culture grew up there.",
+   "narrative": "Another voyage runs north across the equator to the Hawaiian Islands, the northern vertex of the Polynesian Triangle. The first settlers are thought to have come from Tahiti in the Society Islands or from the Marquesas. Hawaii is widely grouped with the far corners settled between 1200 and 1300, though the date of its first settlement is much debated. The islands lie about 3,000 km from the nearest continent.",
    "positions": {
     "hawaiigrp": {
      "at": [
@@ -8952,7 +9019,7 @@
    "id": "aotearoa",
    "title": "Aotearoa New Zealand",
    "time": "about 1250-1300",
-   "narrative": "The last great land is reached from central Polynesia in the late thirteenth and early fourteenth centuries, in waves of canoes that settle both main islands. Studies of the Otago team suggest a founding population in the hundreds rather than a single boat. In this southwest corner of the triangle Polynesians meet a temperate land with large flightless birds, and over the centuries they become the Māori.",
+   "narrative": "Aotearoa New Zealand, the last large habitable land to be settled by humans, is reached by East Polynesians. Mitochondrial DNA among Māori points to a first settlement between 1250 and 1300, and canoes arrive in waves from the late thirteenth and early fourteenth centuries, settling both main islands; Māori tradition has the migration canoes pass through Rarotonga on the way. Professor Matisoo-Smith of the Otago study puts the founding Māori population in the hundreds, much larger than previously thought. The settlers meet a temperate land whose forests were dominated by birds, some of them flightless, and over the centuries they become the Māori.",
    "positions": {
     "nzgrp": {
      "at": [
@@ -8998,9 +9065,14 @@
    },
    "entities": [
     {
-     "name": "New Zealand",
-     "wikidata": "Q664",
-     "role": "south-western vertex of the triangle"
+     "name": "North Island",
+     "wikidata": "Q118863",
+     "role": "main island settled"
+    },
+    {
+     "name": "South Island",
+     "wikidata": "Q120755",
+     "role": "main island settled"
     }
    ],
    "features": {
@@ -9338,122 +9410,6 @@
       [
        174.8,
        -36.8
-      ],
-      [
-       174.847,
-       -37.1358
-      ],
-      [
-       174.8945,
-       -37.4717
-      ],
-      [
-       174.9423,
-       -37.8075
-      ],
-      [
-       174.9907,
-       -38.1433
-      ],
-      [
-       175.0394,
-       -38.479
-      ],
-      [
-       175.0886,
-       -38.8148
-      ],
-      [
-       175.1383,
-       -39.1505
-      ],
-      [
-       175.1885,
-       -39.4862
-      ],
-      [
-       175.2391,
-       -39.8219
-      ],
-      [
-       175.2902,
-       -40.1576
-      ],
-      [
-       175.3419,
-       -40.4932
-      ],
-      [
-       175.3941,
-       -40.8288
-      ],
-      [
-       175.4468,
-       -41.1644
-      ],
-      [
-       175.5,
-       -41.5
-      ],
-      [
-       175.1841,
-       -41.7399
-      ],
-      [
-       174.8659,
-       -41.9789
-      ],
-      [
-       174.5452,
-       -42.217
-      ],
-      [
-       174.2221,
-       -42.4542
-      ],
-      [
-       173.8966,
-       -42.6905
-      ],
-      [
-       173.5686,
-       -42.9259
-      ],
-      [
-       173.2381,
-       -43.1603
-      ],
-      [
-       172.9051,
-       -43.3938
-      ],
-      [
-       172.5694,
-       -43.6263
-      ],
-      [
-       172.2312,
-       -43.8578
-      ],
-      [
-       171.8903,
-       -44.0883
-      ],
-      [
-       171.5468,
-       -44.3178
-      ],
-      [
-       171.2006,
-       -44.5463
-      ],
-      [
-       170.8517,
-       -44.7737
-      ],
-      [
-       170.5,
-       -45.0
       ]
      ]
     },
@@ -9513,6 +9469,68 @@
        -39.7362
       ]
      ]
+    },
+    "nzsouth": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       170.6719,
+       -46.2394
+      ],
+      [
+       168.295,
+       -46.7577
+      ],
+      [
+       168.0895,
+       -46.7119
+      ],
+      [
+       167.8744,
+       -46.5487
+      ],
+      [
+       167.201,
+       -45.4824
+      ],
+      [
+       167.2555,
+       -45.2223
+      ],
+      [
+       172.3206,
+       -40.5843
+      ],
+      [
+       172.6335,
+       -40.4439
+      ],
+      [
+       172.9056,
+       -40.4759
+      ],
+      [
+       174.3034,
+       -41.2569
+      ],
+      [
+       174.4249,
+       -41.4477
+      ],
+      [
+       174.3826,
+       -41.6568
+      ],
+      [
+       173.0257,
+       -43.6853
+      ],
+      [
+       170.8651,
+       -46.1552
+      ]
+     ]
     }
    }
   },
@@ -9520,31 +9538,31 @@
    "id": "chatham",
    "title": "Outliers and a link to America",
    "time": "about 1300",
-   "narrative": "By about 1300 the triangle is complete. Settlers on the Chatham Islands, far east of New Zealand, develop into the Moriori. Sweet potato, native to the Americas, was in the Cook Islands before 1400, which the present scholarly consensus reads as evidence that Polynesians reached South America and returned around 1300. Other possible contacts are far more contested, and Thor Heyerdahl's idea of an American origin is rejected.",
+   "narrative": "By about 1300 the triangle is complete. Settlers on the Chatham Islands, far east of New Zealand, develop into the Moriori. Sweet potato, native to the Americas, was in the Cook Islands before 1400, which the present scholarly consensus reads as evidence that Polynesians reached South America and returned around 1300. Other suggested evidence of contact, such as chickens, coconuts and bottle gourds, varies in plausibility, and whether Polynesians reached the Americas, and how much such contact left behind, remains highly contentious among anthropologists. Thor Heyerdahl's idea of an American origin has not been accepted by scientists.",
    "positions": {
-    "nzgrp": {
+    "chathamgrp": {
      "at": [
-      170.5,
-      -45.0
+      -176.5,
+      -44.0
      ]
     }
    },
    "moves": [
     {
-     "unit": "nzgrp",
+     "unit": "chathamgrp",
      "type": "migrate",
      "path": [
       [
-       174.8,
-       -36.8
+       172.75,
+       -43.35
       ],
       [
-       175.5,
-       -41.5
+       178.5,
+       -43.7
       ],
       [
-       170.5,
-       -45.0
+       -176.5,
+       -44.0
       ]
      ],
      "conjectural": true
@@ -9565,6 +9583,11 @@
      "name": "Polynesia",
      "wikidata": "Q35942",
      "role": "the completed triangle"
+    },
+    {
+     "name": "Chatham Islands",
+     "wikidata": "Q115459",
+     "role": "settled from New Zealand"
     }
    ],
    "features": {
@@ -9904,122 +9927,6 @@
       [
        174.8,
        -36.8
-      ],
-      [
-       174.847,
-       -37.1358
-      ],
-      [
-       174.8945,
-       -37.4717
-      ],
-      [
-       174.9423,
-       -37.8075
-      ],
-      [
-       174.9907,
-       -38.1433
-      ],
-      [
-       175.0394,
-       -38.479
-      ],
-      [
-       175.0886,
-       -38.8148
-      ],
-      [
-       175.1383,
-       -39.1505
-      ],
-      [
-       175.1885,
-       -39.4862
-      ],
-      [
-       175.2391,
-       -39.8219
-      ],
-      [
-       175.2902,
-       -40.1576
-      ],
-      [
-       175.3419,
-       -40.4932
-      ],
-      [
-       175.3941,
-       -40.8288
-      ],
-      [
-       175.4468,
-       -41.1644
-      ],
-      [
-       175.5,
-       -41.5
-      ],
-      [
-       175.1841,
-       -41.7399
-      ],
-      [
-       174.8659,
-       -41.9789
-      ],
-      [
-       174.5452,
-       -42.217
-      ],
-      [
-       174.2221,
-       -42.4542
-      ],
-      [
-       173.8966,
-       -42.6905
-      ],
-      [
-       173.5686,
-       -42.9259
-      ],
-      [
-       173.2381,
-       -43.1603
-      ],
-      [
-       172.9051,
-       -43.3938
-      ],
-      [
-       172.5694,
-       -43.6263
-      ],
-      [
-       172.2312,
-       -43.8578
-      ],
-      [
-       171.8903,
-       -44.0883
-      ],
-      [
-       171.5468,
-       -44.3178
-      ],
-      [
-       171.2006,
-       -44.5463
-      ],
-      [
-       170.8517,
-       -44.7737
-      ],
-      [
-       170.5,
-       -45.0
       ]
      ]
     }

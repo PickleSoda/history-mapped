@@ -27,9 +27,9 @@
   ],
   "zoom": 2.9
  },
- "intro": "Between 1405 and 1433 the Ming court sent a great fleet seven times from Nanjing into what it called the Western Ocean, under the eunuch admiral Zheng He. The first three voyages reached Calicut on India's Malabar coast, the fourth went on to Hormuz at the mouth of the Persian Gulf, and the last three reached Arabia and the coast of East Africa. The ships carried silks, porcelain, soldiers and interpreters, and brought home envoys, rare animals and tribute. The fleet fought three times: a pirate chief at Palembang, a Sinhalese king in Ceylon and a usurper in Sumatra. This map draws each voyage's route as it sails, port by port, and closes with the court's turn away from the sea and the loss of the records.",
- "outcome": "The seventh voyage was the last. The ships were broken up or put to river work, and no later Ming fleet sailed the Indian Ocean.",
- "uncertainty": "The routes are reconstructions: the sources give the order of ports, so the lanes are drawn through the straits and capes between them, and the legs between ports are not dated except on the seventh voyage. Lambri and the place of Liujiagang are approximate. Whether Zheng He sailed on the second voyage, which ports he reached himself, the number and size of the ships (the nine-masted giants of the 1597 novel are doubted, and one scholar puts the largest at about 70 m) and the fifth voyage's fleet are all disputed. Several detached squadrons are placed only schematically. The tale of the burned records is unproven.",
+ "intro": "Between 1405 and 1433 the Ming court sent a great fleet seven times from Nanjing into what it called the Western Ocean, under the eunuch admiral Zheng He. The first three voyages reached Calicut on India's Malabar coast, the fourth went on to Hormuz at the mouth of the Persian Gulf, and the last three reached Arabia and the coast of East Africa. The ships carried silks, porcelain, soldiers and interpreters, and brought home envoys, rare animals and tribute. The fleet fought a pirate chief at Palembang, a Sinhalese king in Ceylon and a usurper in Sumatra, and other pirates in the Strait of Malacca. Each voyage is followed port by port, closing with the court's turn away from the sea and the fate of the records.",
+ "outcome": "The seventh voyage was the last. After 1435 officials had the seagoing ships broken up or altered so they could no longer go to sea, and the treasure fleet never sailed again.",
+ "uncertainty": "The lanes between ports are reconstructions, and the routes taken are still debated; only the seventh voyage has a dated itinerary. One account has the first fleet leave on 11 July 1405 from Suzhou; another dates only the edict to that day and has the fleet gather at Nanjing in the autumn. The treasure ships were built at the Longjiang shipyard by one account, at a separate Treasure Shipyard by another. Whether Zheng He sailed on the second voyage is disputed: Duyvendak and Mills think not, Dreyer thinks he did. Dreyer places the clash in Ceylon on the outward journey in 1410; most authorities put it on the way home in 1411. Which ports Zheng reached himself is uncertain. The size of the largest ships is disputed: Dreyer gives the nine-masted giants of Luo Maodeng's 1597 novel no weight as evidence, many scholars propose much shorter lengths, some as low as 60–75 m, and Zhao Zhigang puts the largest at about 70 m. No figures survive for the fifth voyage's fleet, and none specific for the sixth. Later Ming writers tell that the official Liu Daxia hid and burned the voyage records; Dreyer doubts it, and Schottenhammer thinks it unclear and suggests the records may have been lost when Li Zicheng took Beijing in the 17th century.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -56,6 +56,11 @@
   {
    "title": "Zheng He — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Zheng_He",
+   "kind": "web"
+  },
+  {
+   "title": "Ming–Kotte War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ming%E2%80%93Kotte_War",
    "kind": "web"
   }
  ],
@@ -477,7 +482,8 @@
     "wikidata": "Q374365"
    },
    "side": "ming",
-   "active": false
+   "active": false,
+   "conjectural": true
   },
   {
    "id": "mecca",
@@ -520,16 +526,36 @@
      32.0608
     ],
     [
-     119.4,
+     119.2,
+     32.25
+    ],
+    [
+     119.45,
+     32.25
+    ],
+    [
+     119.85,
      32.2
+    ],
+    [
+     120.1,
+     32.05
     ],
     [
      120.3,
      31.95
     ],
     [
-     121.0,
-     31.75
+     120.6,
+     31.98
+    ],
+    [
+     120.9,
+     31.9
+    ],
+    [
+     121.15,
+     31.65
     ],
     [
      121.1043,
@@ -595,16 +621,36 @@
      32.0608
     ],
     [
-     119.4,
+     119.2,
+     32.25
+    ],
+    [
+     119.45,
+     32.25
+    ],
+    [
+     119.85,
      32.2
+    ],
+    [
+     120.1,
+     32.05
     ],
     [
      120.3,
      31.95
     ],
     [
-     121.0,
-     31.75
+     120.6,
+     31.98
+    ],
+    [
+     120.9,
+     31.9
+    ],
+    [
+     121.15,
+     31.65
     ],
     [
      121.1043,
@@ -670,16 +716,36 @@
      32.0608
     ],
     [
-     119.4,
+     119.2,
+     32.25
+    ],
+    [
+     119.45,
+     32.25
+    ],
+    [
+     119.85,
      32.2
+    ],
+    [
+     120.1,
+     32.05
     ],
     [
      120.3,
      31.95
     ],
     [
-     121.0,
-     31.75
+     120.6,
+     31.98
+    ],
+    [
+     120.9,
+     31.9
+    ],
+    [
+     121.15,
+     31.65
     ],
     [
      121.1043,
@@ -745,16 +811,36 @@
      32.0608
     ],
     [
-     119.4,
+     119.2,
+     32.25
+    ],
+    [
+     119.45,
+     32.25
+    ],
+    [
+     119.85,
      32.2
+    ],
+    [
+     120.1,
+     32.05
     ],
     [
      120.3,
      31.95
     ],
     [
-     121.0,
-     31.75
+     120.6,
+     31.98
+    ],
+    [
+     120.9,
+     31.9
+    ],
+    [
+     121.15,
+     31.65
     ],
     [
      121.1043,
@@ -820,16 +906,36 @@
      32.0608
     ],
     [
-     119.4,
+     119.2,
+     32.25
+    ],
+    [
+     119.45,
+     32.25
+    ],
+    [
+     119.85,
      32.2
+    ],
+    [
+     120.1,
+     32.05
     ],
     [
      120.3,
      31.95
     ],
     [
-     121.0,
-     31.75
+     120.6,
+     31.98
+    ],
+    [
+     120.9,
+     31.9
+    ],
+    [
+     121.15,
+     31.65
     ],
     [
      121.1043,
@@ -895,16 +1001,36 @@
      32.0608
     ],
     [
-     119.4,
+     119.2,
+     32.25
+    ],
+    [
+     119.45,
+     32.25
+    ],
+    [
+     119.85,
      32.2
+    ],
+    [
+     120.1,
+     32.05
     ],
     [
      120.3,
      31.95
     ],
     [
-     121.0,
-     31.75
+     120.6,
+     31.98
+    ],
+    [
+     120.9,
+     31.9
+    ],
+    [
+     121.15,
+     31.65
     ],
     [
      121.1043,
@@ -970,16 +1096,36 @@
      32.0608
     ],
     [
-     119.4,
+     119.2,
+     32.25
+    ],
+    [
+     119.45,
+     32.25
+    ],
+    [
+     119.85,
      32.2
+    ],
+    [
+     120.1,
+     32.05
     ],
     [
      120.3,
      31.95
     ],
     [
-     121.0,
-     31.75
+     120.6,
+     31.98
+    ],
+    [
+     120.9,
+     31.9
+    ],
+    [
+     121.15,
+     31.65
     ],
     [
      121.1043,
@@ -1085,92 +1231,96 @@
      12.5
     ],
     [
-     67.1097,
-     12.456
+     67.1112,
+     12.5117
     ],
     [
-     66.2197,
-     12.409
+     66.2223,
+     12.5204
     ],
     [
-     65.33,
-     12.3592
+     65.3334,
+     12.5263
     ],
     [
-     64.4407,
-     12.3065
+     64.4445,
+     12.5292
     ],
     [
-     63.5518,
-     12.2508
+     63.5555,
+     12.5292
     ],
     [
-     62.6632,
-     12.1924
+     62.6666,
+     12.5263
     ],
     [
-     61.7751,
-     12.1311
+     61.7777,
+     12.5204
     ],
     [
-     60.8873,
-     12.0669
+     60.8888,
+     12.5117
     ],
     [
      60.0,
-     12.0
-    ],
-    [
-     59.1127,
-     12.0669
-    ],
-    [
-     58.2249,
-     12.1311
-    ],
-    [
-     57.3368,
-     12.1924
-    ],
-    [
-     56.4482,
-     12.2508
-    ],
-    [
-     55.5593,
-     12.3065
-    ],
-    [
-     54.67,
-     12.3592
-    ],
-    [
-     53.7803,
-     12.409
-    ],
-    [
-     52.8903,
-     12.456
-    ],
-    [
-     52.0,
      12.5
     ],
     [
-     51.0997,
-     12.486
+     59.1452,
+     12.6226
     ],
     [
-     50.1996,
-     12.4689
+     58.2897,
+     12.7425
     ],
     [
-     49.2996,
-     12.4489
+     57.4333,
+     12.8596
     ],
     [
-     48.3997,
-     12.426
+     56.5761,
+     12.9739
+    ],
+    [
+     55.7182,
+     13.0855
+    ],
+    [
+     54.8595,
+     13.1942
+    ],
+    [
+     54.0,
+     13.3
+    ],
+    [
+     53.2493,
+     13.2283
+    ],
+    [
+     52.4991,
+     13.1544
+    ],
+    [
+     51.7493,
+     13.0783
+    ],
+    [
+     51.0,
+     13.0
+    ],
+    [
+     50.1235,
+     12.8543
+    ],
+    [
+     49.2479,
+     12.7057
+    ],
+    [
+     48.3734,
+     12.5543
     ],
     [
      47.5,
@@ -1189,24 +1339,32 @@
      12.8
     ],
     [
-     44.2413,
-     12.6762
+     44.6,
+     12.5
     ],
     [
-     43.45,
-     12.55
+     44.0999,
+     12.4255
     ],
     [
-     42.9408,
-     13.064
+     43.6,
+     12.35
     ],
     [
-     42.4294,
-     13.5771
+     43.3,
+     12.6
     ],
     [
-     41.9159,
-     14.0891
+     43.0,
+     13.3
+    ],
+    [
+     42.4687,
+     13.7345
+    ],
+    [
+     41.9353,
+     14.1678
     ],
     [
      41.4,
@@ -1263,7 +1421,7 @@
    "id": "fleet-built",
    "title": "A fleet for the Western Ocean",
    "time": "1403–1405",
-   "narrative": "In 1403 the Yongle Emperor, on the throne since the year before, ordered the provinces of Fujian, Jiangxi, Zhejiang and Huguang and the garrisons of Nanjing and Suzhou to build ships. The Longjiang shipyard on the Qinhuai River, where it meets the Yangtze at Nanjing, made the treasure ships, and some older hulls were converted. The emperor gave the command to the eunuch Zheng He, a Grand Director of the Directorate of Palace Servants, and handed him blank scrolls stamped with the imperial seal for orders at sea. Wang Jinghong, Hou Xian and other court eunuchs were his deputies, and the crews were mostly soldiers recruited in Fujian.",
+   "narrative": "In 1403 the Yongle Emperor, on the throne since the year before, ordered the provinces of Fujian, Jiangxi, Zhejiang and Huguang and the garrisons of Nanjing and Suzhou to build ships. The treasure ships were built at Nanjing, by one account at the Longjiang shipyard on the Qinhuai River, where it meets the Yangtze, and some older hulls were converted. The emperor gave the command to the eunuch Zheng He, a Grand Director of the Directorate of Palace Servants, and handed him blank scrolls stamped with the imperial seal for orders at sea. Wang Jinghong, Hou Xian and other court eunuchs were his deputies, and the crews were mostly soldiers recruited in Fujian.",
    "positions": {
     "fleet-1": {
      "at": [
@@ -1306,7 +1464,7 @@
     {
      "name": "Nanjing",
      "wikidata": "Q16666",
-     "role": "capital; Longjiang shipyard"
+     "role": "capital, where the treasure ships were built"
     }
    ],
    "features": {
@@ -1319,7 +1477,7 @@
    "id": "first-leaves",
    "title": "The first fleet puts to sea",
    "time": "July–December 1405",
-   "narrative": "An imperial edict of 11 July 1405 sent Zheng He, Wang Jinghong and others to the countries of the Western Ocean, with letters and gifts of gold brocade and silks for their kings. The emperor feasted the crews, and prayers and sacrifices were made to Tianfei, the sailors' goddess. By autumn the fleet had gathered at Nanjing; it called at Liujiagang on the lower Yangtze, where it was formed into squadrons, and then went down the coast to Changle in Fujian to wait for the northeast monsoon. The sources give 317 ships, among them 62 treasure ships, and about 27,800 men.",
+   "narrative": "An imperial edict of 11 July 1405 sent Zheng He, Wang Jinghong and others to the countries of the Western Ocean, with letters and gifts of gold brocade and silks for their kings. The emperor feasted the crews, and prayers and sacrifices were made to Tianfei, the sailors' goddess. By autumn the fleet had gathered at Nanjing; it called at Liujiagang on the lower Yangtze, where it was formed into squadrons, and then went down the coast to Changle in Fujian to wait for the northeast monsoon. The usual scholarly figure is 317 ships, 62 of them treasure ships; the Mingshi gives 27,800 men, and Tan Qian's Guoque 63 treasure ships and 27,870 men.",
    "positions": {
     "fleet-1": {
      "at": [
@@ -1338,16 +1496,36 @@
        32.04
       ],
       [
-       119.4,
+       119.2,
+       32.25
+      ],
+      [
+       119.45,
+       32.25
+      ],
+      [
+       119.85,
        32.2
+      ],
+      [
+       120.1,
+       32.05
       ],
       [
        120.3,
        31.95
       ],
       [
-       121.0,
-       31.75
+       120.6,
+       31.98
+      ],
+      [
+       120.9,
+       31.9
+      ],
+      [
+       121.15,
+       31.65
       ],
       [
        121.10435,
@@ -1418,16 +1596,36 @@
        32.0608
       ],
       [
-       119.4,
+       119.2,
+       32.25
+      ],
+      [
+       119.45,
+       32.25
+      ],
+      [
+       119.85,
        32.2
+      ],
+      [
+       120.1,
+       32.05
       ],
       [
        120.3,
        31.95
       ],
       [
-       121.0,
-       31.75
+       120.6,
+       31.98
+      ],
+      [
+       120.9,
+       31.9
+      ],
+      [
+       121.15,
+       31.65
       ],
       [
        121.1043,
@@ -1492,7 +1690,7 @@
    "id": "first-voyage",
    "title": "Champa, Java, Sumatra and Calicut",
    "time": "1406–1407",
-   "narrative": "From Fujian the fleet crossed the South China Sea to Champa and went on to Java, Malacca, Aru and Semudera, and to Lambri at the tip of Sumatra. From Lambri it struck straight across the Indian Ocean, sighted the mountains of Ceylon some nine days later and anchored off the island's west coast, where King Alakeshvara met it with hostility. It sailed on to Calicut on the Malabar coast, where one account has it staying about four months from December, and rounded Cape Comorin to turn for home. The ports are the sources' order; the lanes are drawn by us.",
+   "narrative": "From Fujian the fleet crossed the South China Sea to Champa and went on to Java, Malacca, Aru and Semudera, and to Lambri in northern Sumatra. From Lambri it struck straight across the Indian Ocean. Three days out a ship split off for the Andaman and Nicobar Islands; six days later the fleet sighted the mountains of Ceylon, and two days after that it reached the island's west coast, where King Alakeshvara met it with hostility. It sailed on to Calicut on the Malabar coast, where, Mills thinks, it may have stayed four months, from December to April 1407, and round Cape Comorin it turned for home.",
    "positions": {
     "fleet-1": {
      "at": [
@@ -1587,24 +1785,40 @@
        -4.3
       ],
       [
-       106.4,
+       106.6,
        -3.6
       ],
       [
-       105.5,
-       -2.5
+       106.25,
+       -3.1
       ],
       [
-       105.0,
-       -2.3
+       106.05,
+       -2.88
+      ],
+      [
+       105.85,
+       -2.66
+      ],
+      [
+       105.71,
+       -2.41
+      ],
+      [
+       105.4,
+       -2.27
+      ],
+      [
+       105.05,
+       -2.15
       ],
       [
        104.76444,
        -2.98333
       ],
       [
-       105.0,
-       -2.3
+       105.05,
+       -2.15
       ],
       [
        105.2,
@@ -1616,11 +1830,15 @@
       ],
       [
        104.9,
-       1.15
+       1.3
+      ],
+      [
+       104.4,
+       1.32
       ],
       [
        104.2,
-       1.15
+       1.2
       ],
       [
        103.5,
@@ -1771,16 +1989,36 @@
        32.0608
       ],
       [
-       119.4,
+       119.2,
+       32.25
+      ],
+      [
+       119.45,
+       32.25
+      ],
+      [
+       119.85,
        32.2
+      ],
+      [
+       120.1,
+       32.05
       ],
       [
        120.3,
        31.95
       ],
       [
-       121.0,
-       31.75
+       120.6,
+       31.98
+      ],
+      [
+       120.9,
+       31.9
+      ],
+      [
+       121.15,
+       31.65
       ],
       [
        121.1043,
@@ -2063,36 +2301,48 @@
        -4.3
       ],
       [
-       107.1497,
+       107.2497,
        -3.9503
       ],
       [
-       106.4,
+       106.6,
        -3.6
       ],
       [
-       105.9498,
-       -3.0501
+       106.25,
+       -3.1
       ],
       [
-       105.5,
-       -2.5
+       106.05,
+       -2.88
       ],
       [
-       105.0,
-       -2.3
+       105.85,
+       -2.66
+      ],
+      [
+       105.71,
+       -2.41
+      ],
+      [
+       105.4,
+       -2.27
+      ],
+      [
+       105.05,
+       -2.15
       ],
       [
        104.7644,
        -2.9833
       ],
       [
-       105.0,
-       -2.3
+       105.05,
+       -2.15
       ],
       [
-       105.1,
-       -1.65
+       105.125,
+       -1.575
       ],
       [
        105.2,
@@ -2108,15 +2358,19 @@
       ],
       [
        105.2,
-       0.775
+       0.85
       ],
       [
        104.9,
-       1.15
+       1.3
+      ],
+      [
+       104.4,
+       1.32
       ],
       [
        104.2,
-       1.15
+       1.2
       ],
       [
        103.5,
@@ -2347,12 +2601,6 @@
     "lambri": {
      "active": true
     },
-    "galle": {
-     "active": true
-    },
-    "cochin": {
-     "active": true
-    },
     "calicut": {
      "active": true
     }
@@ -2486,11 +2734,15 @@
       ],
       [
        104.2,
-       1.15
+       1.2
+      ],
+      [
+       104.4,
+       1.32
       ],
       [
        104.9,
-       1.15
+       1.3
       ],
       [
        105.5,
@@ -2501,8 +2753,8 @@
        -1.0
       ],
       [
-       105.0,
-       -2.3
+       105.05,
+       -2.15
       ],
       [
        105.2,
@@ -2544,9 +2796,14 @@
      "role": "pirate chief, executed 1407"
     },
     {
+     "name": "Battle of Palembang (1407)",
+     "wikidata": "Q60781746",
+     "role": "the fight with Chen Zuyi's fleet"
+    },
+    {
      "name": "Palembang",
      "wikidata": "Q8131",
-     "role": "battle site, 1407"
+     "role": "the port Chen Zuyi had seized"
     }
    ],
    "features": {
@@ -2563,7 +2820,7 @@
    "id": "second-voyage",
    "title": "The second voyage, to Calicut",
    "time": "October 1407–1409",
-   "narrative": "An order of October 1407, within days of the first fleet's return, sent Zheng He, Wang Jinghong and Hou Xian out again; the record shows 249 ships converted for it. A squadron went ahead to Champa, and the main fleet followed by Liujiagang and Changle to Champa, Java, Malacca, Semudera, Cochin and Calicut, skipping Ceylon. In Java the Chinese settled the quarrel over the 170 Ming men whom the king of West Java had killed, for which he owed 60,000 liang of gold. At Calicut the fleet invested Mana Vikraan as king and raised a tablet. It was home in summer 1409.",
+   "narrative": "An order of October 1407, the month the first fleet came home, sent Zheng He, Wang Jinghong and Hou Xian out again. On 5 October Wang Hao was ordered to convert 249 ships for embassies to the Western Ocean, and the fleet was probably made up of these. A squadron went ahead to Champa, and the main fleet followed by Liujiagang and Changle to Champa, Java, Malacca, Semudera, Cochin and Calicut, skipping Ceylon. On this voyage the Chinese settled the quarrel with Java over the 170 Ming men whom the king of West Java had killed, for which the court demanded 60,000 liang of gold. At Calicut the fleet invested Mana Vikraan as king and raised a tablet. It was home in summer 1409.",
    "positions": {
     "chen-zuyi": {
      "state": "hidden"
@@ -2589,16 +2846,36 @@
        32.06083
       ],
       [
-       119.4,
+       119.2,
+       32.25
+      ],
+      [
+       119.45,
+       32.25
+      ],
+      [
+       119.85,
        32.2
+      ],
+      [
+       120.1,
+       32.05
       ],
       [
        120.3,
        31.95
       ],
       [
-       121.0,
-       31.75
+       120.6,
+       31.98
+      ],
+      [
+       120.9,
+       31.9
+      ],
+      [
+       121.15,
+       31.65
       ],
       [
        121.10435,
@@ -2705,24 +2982,40 @@
        -4.3
       ],
       [
-       106.4,
+       106.6,
        -3.6
       ],
       [
-       105.5,
-       -2.5
+       106.25,
+       -3.1
       ],
       [
-       105.0,
-       -2.3
+       106.05,
+       -2.88
+      ],
+      [
+       105.85,
+       -2.66
+      ],
+      [
+       105.71,
+       -2.41
+      ],
+      [
+       105.4,
+       -2.27
+      ],
+      [
+       105.05,
+       -2.15
       ],
       [
        104.76444,
        -2.98333
       ],
       [
-       105.0,
-       -2.3
+       105.05,
+       -2.15
       ],
       [
        105.2,
@@ -2734,11 +3027,15 @@
       ],
       [
        104.9,
-       1.15
+       1.3
+      ],
+      [
+       104.4,
+       1.32
       ],
       [
        104.2,
-       1.15
+       1.2
       ],
       [
        103.5,
@@ -2829,7 +3126,7 @@
        11.15
       ]
      ],
-     "label": "second voyage: 249 ships",
+     "label": "second voyage: probably 249 ships",
      "conjectural": true
     }
    ],
@@ -2855,14 +3152,17 @@
      "role": "commander, though some doubt he sailed"
     },
     {
-     "name": "Surabaya",
-     "wikidata": "Q11462",
-     "role": "Java, where the dispute was settled"
+     "name": "Majapahit",
+     "wikidata": "Q49326",
+     "role": "the Javanese kingdom, split between a western and an eastern court"
     }
    ],
    "features": {
     "palembang": {
      "state": null
+    },
+    "cochin": {
+     "active": true
     },
     "voyage-2": {
      "active": true,
@@ -2872,16 +3172,36 @@
        32.0608
       ],
       [
-       119.4,
+       119.2,
+       32.25
+      ],
+      [
+       119.45,
+       32.25
+      ],
+      [
+       119.85,
        32.2
+      ],
+      [
+       120.1,
+       32.05
       ],
       [
        120.3,
        31.95
       ],
       [
-       121.0,
-       31.75
+       120.6,
+       31.98
+      ],
+      [
+       120.9,
+       31.9
+      ],
+      [
+       121.15,
+       31.65
       ],
       [
        121.1043,
@@ -3164,36 +3484,48 @@
        -4.3
       ],
       [
-       107.1497,
+       107.2497,
        -3.9503
       ],
       [
-       106.4,
+       106.6,
        -3.6
       ],
       [
-       105.9498,
-       -3.0501
+       106.25,
+       -3.1
       ],
       [
-       105.5,
-       -2.5
+       106.05,
+       -2.88
       ],
       [
-       105.0,
-       -2.3
+       105.85,
+       -2.66
+      ],
+      [
+       105.71,
+       -2.41
+      ],
+      [
+       105.4,
+       -2.27
+      ],
+      [
+       105.05,
+       -2.15
       ],
       [
        104.7644,
        -2.9833
       ],
       [
-       105.0,
-       -2.3
+       105.05,
+       -2.15
       ],
       [
-       105.1,
-       -1.65
+       105.125,
+       -1.575
       ],
       [
        105.2,
@@ -3209,15 +3541,19 @@
       ],
       [
        105.2,
-       0.775
+       0.85
       ],
       [
        104.9,
-       1.15
+       1.3
+      ],
+      [
+       104.4,
+       1.32
       ],
       [
        104.2,
-       1.15
+       1.2
       ],
       [
        103.5,
@@ -3427,7 +3763,7 @@
    "id": "third-voyage",
    "title": "The third voyage reaches Ceylon",
    "time": "October 1409–1410",
-   "narrative": "The third voyage left Liujiagang in October 1409 and, after the winter wait at Changle, passed the Wuhumen at the mouth of the Min in early 1410. It called at Champa, Java, Malacca, Semudera, then Ceylon, Quilon, Cochin and Calicut; Wang Jinghong and Hou Xian made short detours to Siam and other ports. A record counts 48 treasure ships and over 27,000 men, with an unnamed array of support ships. The fleet landed at Galle in 1410. The Ming chronicle runs the second and third voyages into one; the Liujiagang and Changle inscriptions keep them apart.",
+   "narrative": "The third voyage left Liujiagang in the autumn of 1409 and, after the winter wait at Changle, passed the Wuhumen at the mouth of the Min in early 1410. It called at Champa, Java, Malacca, Semudera, then Ceylon, Quilon, Cochin and Calicut; Wang Jinghong and Hou Xian made short detours to Siam and other ports. Fei Xin, who sailed on it, counts 48 ships, which Dreyer takes to be treasure ships, and over 27,000 men; Dreyer thinks support ships went with them. The fleet landed at Galle in 1410. The Ming chronicle runs the second and third voyages into one; the Liujiagang and Changle inscriptions keep them apart.",
    "positions": {
     "fleet-2": {
      "state": "hidden"
@@ -3450,16 +3786,36 @@
        32.06083
       ],
       [
-       119.4,
+       119.2,
+       32.25
+      ],
+      [
+       119.45,
+       32.25
+      ],
+      [
+       119.85,
        32.2
+      ],
+      [
+       120.1,
+       32.05
       ],
       [
        120.3,
        31.95
       ],
       [
-       121.0,
-       31.75
+       120.6,
+       31.98
+      ],
+      [
+       120.9,
+       31.9
+      ],
+      [
+       121.15,
+       31.65
       ],
       [
        121.10435,
@@ -3566,24 +3922,40 @@
        -4.3
       ],
       [
-       106.4,
+       106.6,
        -3.6
       ],
       [
-       105.5,
-       -2.5
+       106.25,
+       -3.1
       ],
       [
-       105.0,
-       -2.3
+       106.05,
+       -2.88
+      ],
+      [
+       105.85,
+       -2.66
+      ],
+      [
+       105.71,
+       -2.41
+      ],
+      [
+       105.4,
+       -2.27
+      ],
+      [
+       105.05,
+       -2.15
       ],
       [
        104.76444,
        -2.98333
       ],
       [
-       105.0,
-       -2.3
+       105.05,
+       -2.15
       ],
       [
        105.2,
@@ -3595,11 +3967,15 @@
       ],
       [
        104.9,
-       1.15
+       1.3
+      ],
+      [
+       104.4,
+       1.32
       ],
       [
        104.2,
-       1.15
+       1.2
       ],
       [
        103.5,
@@ -3717,16 +4093,36 @@
        32.0608
       ],
       [
-       119.4,
+       119.2,
+       32.25
+      ],
+      [
+       119.45,
+       32.25
+      ],
+      [
+       119.85,
        32.2
+      ],
+      [
+       120.1,
+       32.05
       ],
       [
        120.3,
        31.95
       ],
       [
-       121.0,
-       31.75
+       120.6,
+       31.98
+      ],
+      [
+       120.9,
+       31.9
+      ],
+      [
+       121.15,
+       31.65
       ],
       [
        121.1043,
@@ -4009,36 +4405,48 @@
        -4.3
       ],
       [
-       107.1497,
+       107.2497,
        -3.9503
       ],
       [
-       106.4,
+       106.6,
        -3.6
       ],
       [
-       105.9498,
-       -3.0501
+       106.25,
+       -3.1
       ],
       [
-       105.5,
-       -2.5
+       106.05,
+       -2.88
       ],
       [
-       105.0,
-       -2.3
+       105.85,
+       -2.66
+      ],
+      [
+       105.71,
+       -2.41
+      ],
+      [
+       105.4,
+       -2.27
+      ],
+      [
+       105.05,
+       -2.15
       ],
       [
        104.7644,
        -2.9833
       ],
       [
-       105.0,
-       -2.3
+       105.05,
+       -2.15
       ],
       [
-       105.1,
-       -1.65
+       105.125,
+       -1.575
       ],
       [
        105.2,
@@ -4054,15 +4462,19 @@
       ],
       [
        105.2,
-       0.775
+       0.85
       ],
       [
        104.9,
-       1.15
+       1.3
+      ],
+      [
+       104.4,
+       1.32
       ],
       [
        104.2,
-       1.15
+       1.2
       ],
       [
        103.5,
@@ -4286,6 +4698,9 @@
       ]
      ]
     },
+    "galle": {
+     "active": true
+    },
     "colombo": {
      "active": true
     }
@@ -4295,7 +4710,7 @@
    "id": "kotte",
    "title": "Kotte falls, Alakeshvara is taken",
    "time": "1411",
-   "narrative": "On the way home in 1411 the fleet met King Alakeshvara of Ceylon, whom the Ming blamed for threatening the island's waters and the shipping of southern India. The Chinese thought the Sinhalese rude and hostile. Zheng He with 2,000 troops went overland to Kotte; the king cut him off from the fleet at Colombo and planned an attack on it. Zheng instead took the capital. A Sinhalese army recorded as over 50,000 came back, was beaten several times and the king, his family and his officials were captured. Zheng reached Nanjing on 6 July 1411; the emperor freed the captives and set Parakramabahu VI on the throne.",
+   "narrative": "On the way home in 1411, by most accounts, the fleet met King Alakeshvara of Ceylon, whom the Ming saw as a threat to the countries and waters of Ceylon and southern India. The Chinese thought the Sinhalese rude and hostile. Zheng He with 2,000 troops went overland to Kotte; the king cut him off from the fleet at Colombo and planned an attack on it. Zheng instead took the capital. A Sinhalese army recorded as over 50,000 came back, was beaten several times and the king, his family and his officials were captured. Zheng reached Nanjing on 6 July 1411; the emperor freed the captives and set Parakramabahu VI on the throne.",
    "positions": {
     "fleet-3": {
      "at": [
@@ -4390,6 +4805,11 @@
    },
    "entities": [
     {
+     "name": "Ming–Kotte War",
+     "wikidata": "Q6864869",
+     "role": "the war in Ceylon"
+    },
+    {
      "name": "Parakramabahu VI",
      "wikidata": "Q7134858",
      "role": "put on the throne by the Ming"
@@ -4418,7 +4838,7 @@
    "id": "fourth-voyage",
    "title": "The fourth voyage reaches Hormuz",
    "time": "December 1413–1415",
-   "narrative": "The fourth voyage was ordered on 18 December 1412. The interpreter Ma Huan joined it, and Hasan, an Arabic speaker Zheng found at Xi'an, went for the Muslim lands ahead. The fleet left Fujian around late December 1413. It called at Champa, Kelantan, Pahang, Malacca, Palembang, Java, Lambri and Semudera, then at Ceylon, Cochin and Calicut, and for the first time sailed beyond Calicut, by the Maldives to Hormuz at the mouth of the Persian Gulf. The record counts 63 treasure ships and about 28,000 men; the stop dates are not recorded.",
+   "narrative": "The fourth voyage was ordered on 18 December 1412. The interpreter Ma Huan joined it, and Hasan, an Arabic speaker Zheng found at Xi'an, went for the Muslim lands ahead. The fleet left Nanjing in 1413, probably in the autumn, and sailed from Fujian between late December 1413 and January 1414. It called at Champa, Kelantan, Pahang, Malacca, Palembang, Java, Lambri and Semudera, then at Ceylon, Cochin and Calicut, and for the first time sailed beyond Calicut, by the Maldives to Hormuz at the mouth of the Persian Gulf. Ma Huan counts 63 treasure ships; Fei Xin gives 27,670 men, and another record 28,560.",
    "positions": {
     "fleet-3": {
      "state": "hidden"
@@ -4447,16 +4867,36 @@
        32.06083
       ],
       [
-       119.4,
+       119.2,
+       32.25
+      ],
+      [
+       119.45,
+       32.25
+      ],
+      [
+       119.85,
        32.2
+      ],
+      [
+       120.1,
+       32.05
       ],
       [
        120.3,
        31.95
       ],
       [
-       121.0,
-       31.75
+       120.6,
+       31.98
+      ],
+      [
+       120.9,
+       31.9
+      ],
+      [
+       121.15,
+       31.65
       ],
       [
        121.10435,
@@ -4515,6 +4955,10 @@
        13.76986
       ],
       [
+       109.7,
+       11.5
+      ],
+      [
        108.6,
        8.9
       ],
@@ -4527,8 +4971,140 @@
        3.6
       ],
       [
+       104.6,
+       1.6
+      ],
+      [
+       104.9,
+       1.3
+      ],
+      [
+       105.5,
+       0.4
+      ],
+      [
+       105.2,
+       -1.0
+      ],
+      [
+       105.05,
+       -2.15
+      ],
+      [
+       104.76444,
+       -2.98333
+      ],
+      [
+       105.05,
+       -2.15
+      ],
+      [
+       105.4,
+       -2.27
+      ],
+      [
+       105.71,
+       -2.41
+      ],
+      [
+       105.85,
+       -2.66
+      ],
+      [
+       106.05,
+       -2.88
+      ],
+      [
+       106.25,
+       -3.1
+      ],
+      [
+       106.6,
+       -3.6
+      ],
+      [
+       107.9,
+       -4.3
+      ],
+      [
+       110.3,
+       -5.5
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       112.73777,
+       -7.24628
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       110.3,
+       -5.5
+      ],
+      [
+       107.9,
+       -4.3
+      ],
+      [
+       106.6,
+       -3.6
+      ],
+      [
+       106.25,
+       -3.1
+      ],
+      [
+       106.05,
+       -2.88
+      ],
+      [
+       105.85,
+       -2.66
+      ],
+      [
+       105.71,
+       -2.41
+      ],
+      [
+       105.4,
+       -2.27
+      ],
+      [
+       105.05,
+       -2.15
+      ],
+      [
+       104.76444,
+       -2.98333
+      ],
+      [
+       105.05,
+       -2.15
+      ],
+      [
+       105.2,
+       -1.0
+      ],
+      [
+       105.5,
+       0.4
+      ],
+      [
+       104.9,
+       1.3
+      ],
+      [
+       104.4,
+       1.32
+      ],
+      [
        104.2,
-       1.15
+       1.2
       ],
       [
        103.5,
@@ -4715,7 +5291,7 @@
     {
      "name": "Kingdom of Hormuz",
      "wikidata": "Q2478280",
-     "role": "farthest port, 1414"
+     "role": "farthest port of the fourth voyage"
     },
     {
      "name": "Kozhikode",
@@ -4735,16 +5311,36 @@
        32.0608
       ],
       [
-       119.4,
+       119.2,
+       32.25
+      ],
+      [
+       119.45,
+       32.25
+      ],
+      [
+       119.85,
        32.2
+      ],
+      [
+       120.1,
+       32.05
       ],
       [
        120.3,
        31.95
       ],
       [
-       121.0,
-       31.75
+       120.6,
+       31.98
+      ],
+      [
+       120.9,
+       31.9
+      ],
+      [
+       121.15,
+       31.65
       ],
       [
        121.1043,
@@ -4883,24 +5479,28 @@
        13.7699
       ],
       [
-       109.1248,
-       12.9583
+       109.3887,
+       13.0133
       ],
       [
-       109.0187,
-       12.1467
+       109.5448,
+       12.2567
       ],
       [
-       108.9131,
-       11.3351
+       109.7,
+       11.5
       ],
       [
-       108.8082,
-       10.5234
+       109.4233,
+       10.8504
       ],
       [
-       108.7039,
-       9.7117
+       109.1478,
+       10.2005
+      ],
+      [
+       108.8734,
+       9.5503
       ],
       [
        108.6,
@@ -4939,16 +5539,212 @@
        3.6
       ],
       [
-       104.5997,
-       2.7834
+       104.7333,
+       2.9333
       ],
       [
-       104.3998,
-       1.9667
+       104.6666,
+       2.2667
+      ],
+      [
+       104.6,
+       1.6
+      ],
+      [
+       104.9,
+       1.3
+      ],
+      [
+       105.2,
+       0.85
+      ],
+      [
+       105.5,
+       0.4
+      ],
+      [
+       105.35,
+       -0.3
+      ],
+      [
+       105.2,
+       -1.0
+      ],
+      [
+       105.125,
+       -1.575
+      ],
+      [
+       105.05,
+       -2.15
+      ],
+      [
+       104.7644,
+       -2.9833
+      ],
+      [
+       105.05,
+       -2.15
+      ],
+      [
+       105.4,
+       -2.27
+      ],
+      [
+       105.71,
+       -2.41
+      ],
+      [
+       105.85,
+       -2.66
+      ],
+      [
+       106.05,
+       -2.88
+      ],
+      [
+       106.25,
+       -3.1
+      ],
+      [
+       106.6,
+       -3.6
+      ],
+      [
+       107.2497,
+       -3.9503
+      ],
+      [
+       107.9,
+       -4.3
+      ],
+      [
+       108.6991,
+       -4.7009
+      ],
+      [
+       109.499,
+       -5.101
+      ],
+      [
+       110.3,
+       -5.5
+      ],
+      [
+       111.0655,
+       -5.9011
+      ],
+      [
+       111.8322,
+       -6.3011
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       112.7378,
+       -7.2463
+      ],
+      [
+       112.6,
+       -6.7
+      ],
+      [
+       111.8322,
+       -6.3011
+      ],
+      [
+       111.0655,
+       -5.9011
+      ],
+      [
+       110.3,
+       -5.5
+      ],
+      [
+       109.499,
+       -5.101
+      ],
+      [
+       108.6991,
+       -4.7009
+      ],
+      [
+       107.9,
+       -4.3
+      ],
+      [
+       107.2497,
+       -3.9503
+      ],
+      [
+       106.6,
+       -3.6
+      ],
+      [
+       106.25,
+       -3.1
+      ],
+      [
+       106.05,
+       -2.88
+      ],
+      [
+       105.85,
+       -2.66
+      ],
+      [
+       105.71,
+       -2.41
+      ],
+      [
+       105.4,
+       -2.27
+      ],
+      [
+       105.05,
+       -2.15
+      ],
+      [
+       104.7644,
+       -2.9833
+      ],
+      [
+       105.05,
+       -2.15
+      ],
+      [
+       105.125,
+       -1.575
+      ],
+      [
+       105.2,
+       -1.0
+      ],
+      [
+       105.35,
+       -0.3
+      ],
+      [
+       105.5,
+       0.4
+      ],
+      [
+       105.2,
+       0.85
+      ],
+      [
+       104.9,
+       1.3
+      ],
+      [
+       104.4,
+       1.32
       ],
       [
        104.2,
-       1.15
+       1.2
       ],
       [
        103.5,
@@ -5507,9 +6303,9 @@
   },
   {
    "id": "fifth-voyage",
-   "title": "The fifth voyage rounds Arabia to Africa",
+   "title": "The fifth voyage reaches Arabia and Africa",
    "time": "1417–1419",
-   "narrative": "The emperor, back in Nanjing in November 1416, ordered on 28 December the fifth voyage, to take the envoys of 18 countries home. Zheng may have left in autumn 1417 after loading porcelain at Quanzhou, where a tablet records his prayers on 31 May 1417. The fleet went past Champa, Java, Palembang, Malacca, Semudera, Ceylon, Cochin and Calicut to Hormuz, then Lasa and Aden, and down the Somali coast to Mogadishu, Brava and Malindi. At Cochin the king got a seal and a patent. A Yemeni chronicle puts Chinese ships at Aden in January 1419. The fleet was home on 8 August 1419 with lions, leopards, zebras, ostriches and giraffes from the envoys.",
+   "narrative": "The emperor, back in Nanjing in November 1416, ordered on 28 December the fifth voyage, to take the envoys of 18 countries home. Zheng may have left in autumn 1417 after loading porcelain at Quanzhou, where a tablet records his prayers on 31 May 1417. The fleet called at Champa, Java, Palembang, Malacca, Semudera, Ceylon, Cochin and Calicut and went on to Hormuz; its likeliest route then ran by Lasa and Aden and down the East African coast to Mogadishu, Brava and Malindi. At Cochin the king got a seal and a patent. A Yemeni chronicle puts Chinese ships at Aden in January 1419. The fleet was home on 8 August 1419 with lions, leopards, zebras, ostriches and giraffes from the envoys.",
    "positions": {
     "fleet-4": {
      "state": "hidden"
@@ -5535,16 +6331,36 @@
        32.06083
       ],
       [
-       119.4,
+       119.2,
+       32.25
+      ],
+      [
+       119.45,
+       32.25
+      ],
+      [
+       119.85,
        32.2
+      ],
+      [
+       120.1,
+       32.05
       ],
       [
        120.3,
        31.95
       ],
       [
-       121.0,
-       31.75
+       120.6,
+       31.98
+      ],
+      [
+       120.9,
+       31.9
+      ],
+      [
+       121.15,
+       31.65
       ],
       [
        121.10435,
@@ -5651,24 +6467,40 @@
        -4.3
       ],
       [
-       106.4,
+       106.6,
        -3.6
       ],
       [
-       105.5,
-       -2.5
+       106.25,
+       -3.1
       ],
       [
-       105.0,
-       -2.3
+       106.05,
+       -2.88
+      ],
+      [
+       105.85,
+       -2.66
+      ],
+      [
+       105.71,
+       -2.41
+      ],
+      [
+       105.4,
+       -2.27
+      ],
+      [
+       105.05,
+       -2.15
       ],
       [
        104.76444,
        -2.98333
       ],
       [
-       105.0,
-       -2.3
+       105.05,
+       -2.15
       ],
       [
        105.2,
@@ -5680,11 +6512,15 @@
       ],
       [
        104.9,
-       1.15
+       1.3
+      ],
+      [
+       104.4,
+       1.32
       ],
       [
        104.2,
-       1.15
+       1.2
       ],
       [
        103.5,
@@ -5895,6 +6731,14 @@
        12.2
       ],
       [
+       51.0,
+       12.3
+      ],
+      [
+       52.4,
+       11.9
+      ],
+      [
        52.6,
        11.3
       ],
@@ -5967,7 +6811,7 @@
     {
      "name": "Malindi",
      "wikidata": "Q271411",
-     "role": "easternmost African port, farthest south"
+     "role": "last port on the likeliest African route"
     },
     {
      "name": "Kochi",
@@ -5984,16 +6828,36 @@
        32.0608
       ],
       [
-       119.4,
+       119.2,
+       32.25
+      ],
+      [
+       119.45,
+       32.25
+      ],
+      [
+       119.85,
        32.2
+      ],
+      [
+       120.1,
+       32.05
       ],
       [
        120.3,
        31.95
       ],
       [
-       121.0,
-       31.75
+       120.6,
+       31.98
+      ],
+      [
+       120.9,
+       31.9
+      ],
+      [
+       121.15,
+       31.65
       ],
       [
        121.1043,
@@ -6276,36 +7140,48 @@
        -4.3
       ],
       [
-       107.1497,
+       107.2497,
        -3.9503
       ],
       [
-       106.4,
+       106.6,
        -3.6
       ],
       [
-       105.9498,
-       -3.0501
+       106.25,
+       -3.1
       ],
       [
-       105.5,
-       -2.5
+       106.05,
+       -2.88
       ],
       [
-       105.0,
-       -2.3
+       105.85,
+       -2.66
+      ],
+      [
+       105.71,
+       -2.41
+      ],
+      [
+       105.4,
+       -2.27
+      ],
+      [
+       105.05,
+       -2.15
       ],
       [
        104.7644,
        -2.9833
       ],
       [
-       105.0,
-       -2.3
+       105.05,
+       -2.15
       ],
       [
-       105.1,
-       -1.65
+       105.125,
+       -1.575
       ],
       [
        105.2,
@@ -6321,15 +7197,19 @@
       ],
       [
        105.2,
-       0.775
+       0.85
       ],
       [
        104.9,
-       1.15
+       1.3
+      ],
+      [
+       104.4,
+       1.32
       ],
       [
        104.2,
-       1.15
+       1.2
       ],
       [
        103.5,
@@ -6832,24 +7712,28 @@
        12.2
       ],
       [
-       48.3523,
-       12.0563
+       48.3747,
+       12.2292
       ],
       [
-       49.2037,
-       11.9101
+       49.2497,
+       12.2555
       ],
       [
-       50.0542,
-       11.7613
+       50.1248,
+       12.2792
       ],
       [
-       50.9037,
-       11.61
+       51.0,
+       12.3
       ],
       [
-       51.7523,
-       11.4562
+       51.7005,
+       12.1009
+      ],
+      [
+       52.4,
+       11.9
       ],
       [
        52.6,
@@ -6987,8 +7871,8 @@
     },
     "fleet-6": {
      "at": [
-      75.8,
-      9.8
+      75.5,
+      11.15
      ],
      "state": "ready"
     },
@@ -7021,16 +7905,36 @@
        32.06083
       ],
       [
-       119.4,
+       119.2,
+       32.25
+      ],
+      [
+       119.45,
+       32.25
+      ],
+      [
+       119.85,
        32.2
+      ],
+      [
+       120.1,
+       32.05
       ],
       [
        120.3,
        31.95
       ],
       [
-       121.0,
-       31.75
+       120.6,
+       31.98
+      ],
+      [
+       120.9,
+       31.9
+      ],
+      [
+       121.15,
+       31.65
       ],
       [
        121.10435,
@@ -7089,6 +7993,10 @@
        13.76986
       ],
       [
+       109.7,
+       11.5
+      ],
+      [
        108.6,
        8.9
       ],
@@ -7101,8 +8009,16 @@
        3.6
       ],
       [
+       104.6,
+       1.6
+      ],
+      [
+       104.4,
+       1.32
+      ],
+      [
        104.2,
-       1.15
+       1.2
       ],
       [
        103.5,
@@ -7205,8 +8121,20 @@
        9.8
       ],
       [
-       75.8,
-       9.8
+       76.28333,
+       9.96667
+      ],
+      [
+       75.7,
+       10.7
+      ],
+      [
+       75.5,
+       11.2
+      ],
+      [
+       75.5,
+       11.15
       ]
      ],
      "label": "main body to Calicut",
@@ -7306,11 +8234,15 @@
       ],
       [
        60.0,
-       12.0
+       12.5
       ],
       [
-       52.0,
-       12.5
+       54.0,
+       13.3
+      ],
+      [
+       51.0,
+       13.0
       ],
       [
        47.5,
@@ -7329,40 +8261,20 @@
      "type": "sail",
      "path": [
       [
-       76.28333,
-       9.96667
+       76.2,
+       8.6
       ],
       [
-       75.7,
-       10.7
-      ],
-      [
-       75.5,
-       11.2
-      ],
-      [
-       75.78028,
-       11.24778
-      ],
-      [
-       73.5,
-       12.0
-      ],
-      [
-       68.0,
-       12.5
+       74.0,
+       7.6
       ],
       [
        60.0,
-       12.0
-      ],
-      [
-       55.0,
-       8.0
+       5.0
       ],
       [
        50.0,
-       5.0
+       3.5
       ],
       [
        47.5,
@@ -7416,16 +8328,36 @@
        32.0608
       ],
       [
-       119.4,
+       119.2,
+       32.25
+      ],
+      [
+       119.45,
+       32.25
+      ],
+      [
+       119.85,
        32.2
+      ],
+      [
+       120.1,
+       32.05
       ],
       [
        120.3,
        31.95
       ],
       [
-       121.0,
-       31.75
+       120.6,
+       31.98
+      ],
+      [
+       120.9,
+       31.9
+      ],
+      [
+       121.15,
+       31.65
       ],
       [
        121.1043,
@@ -7564,24 +8496,28 @@
        13.7699
       ],
       [
-       109.1248,
-       12.9583
+       109.3887,
+       13.0133
       ],
       [
-       109.0187,
-       12.1467
+       109.5448,
+       12.2567
       ],
       [
-       108.9131,
-       11.3351
+       109.7,
+       11.5
       ],
       [
-       108.8082,
-       10.5234
+       109.4233,
+       10.8504
       ],
       [
-       108.7039,
-       9.7117
+       109.1478,
+       10.2005
+      ],
+      [
+       108.8734,
+       9.5503
       ],
       [
        108.6,
@@ -7620,16 +8556,24 @@
        3.6
       ],
       [
-       104.5997,
-       2.7834
+       104.7333,
+       2.9333
       ],
       [
-       104.3998,
-       1.9667
+       104.6666,
+       2.2667
+      ],
+      [
+       104.6,
+       1.6
+      ],
+      [
+       104.4,
+       1.32
       ],
       [
        104.2,
-       1.15
+       1.2
       ],
       [
        103.5,
@@ -8054,15 +8998,15 @@
    "id": "seventh-out",
    "title": "The seventh voyage sets out",
    "time": "January 1431–November 1432",
-   "narrative": "On 29 June 1430 the Xuande Emperor ordered a seventh voyage, to revive the tributary ties of the Yongle years. A dated itinerary, the Xia Xiyang, has the fleet leave Nanjing on 19 January 1431, reach Liujiagang on 3 February and Changle on 8 April; it passed the Wuhumen on 12 January 1432. It was at Vijaya on 27 January, Surabaya from 7 March to 13 July, Palembang from 24 to 27 July, Malacca from 3 August to 2 September and Semudera from 12 September to 2 November, and anchored three days at the Nicobars on 14 November. The inscriptions speak of over a hundred large ships and 27,550 men.",
+   "narrative": "On 29 June 1430 the Xuande Emperor ordered a seventh voyage, to revive the tributary ties of the Yongle years. A dated itinerary, the Xia Xiyang, has the fleet leave Nanjing on 19 January 1431, reach Liujiagang on 3 February and Changle on 8 April; it passed the Wuhumen on 12 January 1432. It was at Vijaya on 27 January, Surabaya from 7 March to 13 July, Palembang from 24 to 27 July, Malacca from 3 August to 2 September and Semudera from 12 September to 2 November. Fei Xin has it anchor for three days, from 14 November, at Cuilanxu, probably Great Nicobar, held by unfavourable winds and waves. The Liujiagang and Changle inscriptions speak of over a hundred large ships, and the fleet had 27,550 men.",
    "positions": {
     "fleet-garrison": {
      "state": "hidden"
     },
     "fleet-7": {
      "at": [
-      96.4,
-      5.6
+      94.0,
+      6.6
      ],
      "state": "ready"
     }
@@ -8077,16 +9021,36 @@
        32.06083
       ],
       [
-       119.4,
+       119.2,
+       32.25
+      ],
+      [
+       119.45,
+       32.25
+      ],
+      [
+       119.85,
        32.2
+      ],
+      [
+       120.1,
+       32.05
       ],
       [
        120.3,
        31.95
       ],
       [
-       121.0,
-       31.75
+       120.6,
+       31.98
+      ],
+      [
+       120.9,
+       31.9
+      ],
+      [
+       121.15,
+       31.65
       ],
       [
        121.10435,
@@ -8193,24 +9157,40 @@
        -4.3
       ],
       [
-       106.4,
+       106.6,
        -3.6
       ],
       [
-       105.5,
-       -2.5
+       106.25,
+       -3.1
       ],
       [
-       105.0,
-       -2.3
+       106.05,
+       -2.88
+      ],
+      [
+       105.85,
+       -2.66
+      ],
+      [
+       105.71,
+       -2.41
+      ],
+      [
+       105.4,
+       -2.27
+      ],
+      [
+       105.05,
+       -2.15
       ],
       [
        104.76444,
        -2.98333
       ],
       [
-       105.0,
-       -2.3
+       105.05,
+       -2.15
       ],
       [
        105.2,
@@ -8222,11 +9202,15 @@
       ],
       [
        104.9,
-       1.15
+       1.3
+      ],
+      [
+       104.4,
+       1.32
       ],
       [
        104.2,
-       1.15
+       1.2
       ],
       [
        103.5,
@@ -8267,6 +9251,10 @@
       [
        96.4,
        5.6
+      ],
+      [
+       94.0,
+       6.6
       ]
      ],
      "label": "seventh voyage: 100+ large ships",
@@ -8303,7 +9291,7 @@
     {
      "name": "Surabaya",
      "wikidata": "Q11462",
-     "role": "four months in port, 1432"
+     "role": "in port from 7 March to 13 July 1432"
     }
    ],
    "features": {
@@ -8315,16 +9303,36 @@
        32.0608
       ],
       [
-       119.4,
+       119.2,
+       32.25
+      ],
+      [
+       119.45,
+       32.25
+      ],
+      [
+       119.85,
        32.2
+      ],
+      [
+       120.1,
+       32.05
       ],
       [
        120.3,
        31.95
       ],
       [
-       121.0,
-       31.75
+       120.6,
+       31.98
+      ],
+      [
+       120.9,
+       31.9
+      ],
+      [
+       121.15,
+       31.65
       ],
       [
        121.1043,
@@ -8607,36 +9615,48 @@
        -4.3
       ],
       [
-       107.1497,
+       107.2497,
        -3.9503
       ],
       [
-       106.4,
+       106.6,
        -3.6
       ],
       [
-       105.9498,
-       -3.0501
+       106.25,
+       -3.1
       ],
       [
-       105.5,
-       -2.5
+       106.05,
+       -2.88
       ],
       [
-       105.0,
-       -2.3
+       105.85,
+       -2.66
+      ],
+      [
+       105.71,
+       -2.41
+      ],
+      [
+       105.4,
+       -2.27
+      ],
+      [
+       105.05,
+       -2.15
       ],
       [
        104.7644,
        -2.9833
       ],
       [
-       105.0,
-       -2.3
+       105.05,
+       -2.15
       ],
       [
-       105.1,
-       -1.65
+       105.125,
+       -1.575
       ],
       [
        105.2,
@@ -8652,15 +9672,19 @@
       ],
       [
        105.2,
-       0.775
+       0.85
       ],
       [
        104.9,
-       1.15
+       1.3
+      ],
+      [
+       104.4,
+       1.32
       ],
       [
        104.2,
-       1.15
+       1.2
       ],
       [
        103.5,
@@ -8717,6 +9741,26 @@
       [
        97.2006,
        5.1341
+      ],
+      [
+       96.8004,
+       5.3672
+      ],
+      [
+       96.4,
+       5.6
+      ],
+      [
+       95.601,
+       5.9345
+      ],
+      [
+       94.801,
+       6.2679
+      ],
+      [
+       94.0,
+       6.6
       ]
      ]
     },
@@ -8751,20 +9795,8 @@
      "type": "sail",
      "path": [
       [
-       96.4,
-       5.6
-      ],
-      [
-       95.6,
-       5.85
-      ],
-      [
-       95.3,
-       5.58
-      ],
-      [
-       94.6,
-       6.2
+       94.0,
+       6.6
       ],
       [
        88.0,
@@ -8785,6 +9817,18 @@
       [
        79.75,
        6.2
+      ],
+      [
+       79.9,
+       6.42
+      ],
+      [
+       79.98333,
+       6.46667
+      ],
+      [
+       79.8,
+       6.5
       ],
       [
        77.6,
@@ -8884,11 +9928,15 @@
       ],
       [
        60.0,
-       12.0
+       12.5
       ],
       [
-       52.0,
-       12.5
+       54.0,
+       13.3
+      ],
+      [
+       51.0,
+       13.0
       ],
       [
        47.5,
@@ -8899,8 +9947,20 @@
        12.8
       ],
       [
-       43.45,
-       12.55
+       44.6,
+       12.5
+      ],
+      [
+       43.6,
+       12.35
+      ],
+      [
+       43.3,
+       12.6
+      ],
+      [
+       43.0,
+       13.3
       ],
       [
        41.4,
@@ -8943,7 +10003,7 @@
     {
      "name": "Hong Bao",
      "wikidata": "Q2087245",
-     "role": "led the squadron to Bengal and Mecca"
+     "role": "led the squadron to Bengal; sent seven men on to Mecca"
     },
     {
      "name": "Mecca",
@@ -8969,16 +10029,36 @@
        32.0608
       ],
       [
-       119.4,
+       119.2,
+       32.25
+      ],
+      [
+       119.45,
+       32.25
+      ],
+      [
+       119.85,
        32.2
+      ],
+      [
+       120.1,
+       32.05
       ],
       [
        120.3,
        31.95
       ],
       [
-       121.0,
-       31.75
+       120.6,
+       31.98
+      ],
+      [
+       120.9,
+       31.9
+      ],
+      [
+       121.15,
+       31.65
       ],
       [
        121.1043,
@@ -9261,36 +10341,48 @@
        -4.3
       ],
       [
-       107.1497,
+       107.2497,
        -3.9503
       ],
       [
-       106.4,
+       106.6,
        -3.6
       ],
       [
-       105.9498,
-       -3.0501
+       106.25,
+       -3.1
       ],
       [
-       105.5,
-       -2.5
+       106.05,
+       -2.88
       ],
       [
-       105.0,
-       -2.3
+       105.85,
+       -2.66
+      ],
+      [
+       105.71,
+       -2.41
+      ],
+      [
+       105.4,
+       -2.27
+      ],
+      [
+       105.05,
+       -2.15
       ],
       [
        104.7644,
        -2.9833
       ],
       [
-       105.0,
-       -2.3
+       105.05,
+       -2.15
       ],
       [
-       105.1,
-       -1.65
+       105.125,
+       -1.575
       ],
       [
        105.2,
@@ -9306,15 +10398,19 @@
       ],
       [
        105.2,
-       0.775
+       0.85
       ],
       [
        104.9,
-       1.15
+       1.3
+      ],
+      [
+       104.4,
+       1.32
       ],
       [
        104.2,
-       1.15
+       1.2
       ],
       [
        103.5,
@@ -9381,48 +10477,40 @@
        5.6
       ],
       [
-       95.6,
-       5.85
+       95.601,
+       5.9345
       ],
       [
-       95.3,
-       5.58
+       94.801,
+       6.2679
       ],
       [
-       94.9502,
-       5.8901
+       94.0,
+       6.6
       ],
       [
-       94.6,
-       6.2
+       93.1419,
+       6.5042
       ],
       [
-       93.7746,
-       6.1669
+       92.2841,
+       6.407
       ],
       [
-       92.9493,
-       6.1325
+       91.4266,
+       6.3084
       ],
       [
-       92.1241,
-       6.0969
+       90.5695,
+       6.2083
       ],
       [
-       91.2991,
-       6.06
+       89.7126,
+       6.1069
       ],
       [
-       90.4741,
-       6.0218
-      ],
-      [
-       89.6493,
-       5.9824
-      ],
-      [
-       88.8246,
-       5.9418
+       88.8562,
+       6.0041
       ],
       [
        88.0,
@@ -9469,20 +10557,28 @@
        5.7
       ],
       [
-       80.2156,
-       6.0328
-      ],
-      [
        79.75,
        6.2
       ],
       [
-       79.0343,
-       6.5344
+       79.9,
+       6.42
       ],
       [
-       78.3177,
-       6.8677
+       79.9833,
+       6.4667
+      ],
+      [
+       79.8,
+       6.5
+      ],
+      [
+       79.0674,
+       6.7344
+      ],
+      [
+       78.3341,
+       6.9678
       ],
       [
        77.6,
@@ -9706,92 +10802,96 @@
        12.5
       ],
       [
-       67.1097,
-       12.456
+       67.1112,
+       12.5117
       ],
       [
-       66.2197,
-       12.409
+       66.2223,
+       12.5204
       ],
       [
-       65.33,
-       12.3592
+       65.3334,
+       12.5263
       ],
       [
-       64.4407,
-       12.3065
+       64.4445,
+       12.5292
       ],
       [
-       63.5518,
-       12.2508
+       63.5555,
+       12.5292
       ],
       [
-       62.6632,
-       12.1924
+       62.6666,
+       12.5263
       ],
       [
-       61.7751,
-       12.1311
+       61.7777,
+       12.5204
       ],
       [
-       60.8873,
-       12.0669
+       60.8888,
+       12.5117
       ],
       [
        60.0,
-       12.0
-      ],
-      [
-       59.1127,
-       12.0669
-      ],
-      [
-       58.2249,
-       12.1311
-      ],
-      [
-       57.3368,
-       12.1924
-      ],
-      [
-       56.4482,
-       12.2508
-      ],
-      [
-       55.5593,
-       12.3065
-      ],
-      [
-       54.67,
-       12.3592
-      ],
-      [
-       53.7803,
-       12.409
-      ],
-      [
-       52.8903,
-       12.456
-      ],
-      [
-       52.0,
        12.5
       ],
       [
-       51.0997,
-       12.486
+       59.1452,
+       12.6226
       ],
       [
-       50.1996,
-       12.4689
+       58.2897,
+       12.7425
       ],
       [
-       49.2996,
-       12.4489
+       57.4333,
+       12.8596
       ],
       [
-       48.3997,
-       12.426
+       56.5761,
+       12.9739
+      ],
+      [
+       55.7182,
+       13.0855
+      ],
+      [
+       54.8595,
+       13.1942
+      ],
+      [
+       54.0,
+       13.3
+      ],
+      [
+       53.2493,
+       13.2283
+      ],
+      [
+       52.4991,
+       13.1544
+      ],
+      [
+       51.7493,
+       13.0783
+      ],
+      [
+       51.0,
+       13.0
+      ],
+      [
+       50.1235,
+       12.8543
+      ],
+      [
+       49.2479,
+       12.7057
+      ],
+      [
+       48.3734,
+       12.5543
       ],
       [
        47.5,
@@ -9810,24 +10910,32 @@
        12.8
       ],
       [
-       44.2413,
-       12.6762
+       44.6,
+       12.5
       ],
       [
-       43.45,
-       12.55
+       44.0999,
+       12.4255
       ],
       [
-       42.9408,
-       13.064
+       43.6,
+       12.35
       ],
       [
-       42.4294,
-       13.5771
+       43.3,
+       12.6
       ],
       [
-       41.9159,
-       14.0891
+       43.0,
+       13.3
+      ],
+      [
+       42.4687,
+       13.7345
+      ],
+      [
+       41.9353,
+       14.1678
       ],
       [
        41.4,
@@ -9896,8 +11004,8 @@
   {
    "id": "end",
    "title": "The voyages end, the records go",
-   "time": "1433–c. 1477",
-   "narrative": "No fleet sailed again. The reason is argued: cost, the rivalry of the civil officials with the eunuchs, and merchants who wanted to break the state's grip on foreign trade have each been blamed, and several modern writers deny that expense alone was the cause. After the Xuande Emperor died in 1435, officials closed the offices for seagoing ships, had the ships broken up or changed for river work, stopped the court's export manufacture and tightened the rules for foreign missions. Zheng He died in 1433 or 1435. Under the Chenghua Emperor an order to fetch the voyage records came to nothing; the story says an official hid and burned them, which is doubted.",
+   "time": "1433–1477",
+   "narrative": "The treasure fleet never sailed again. The reason is argued: cost, the rivalry of the civil officials with the eunuchs, and merchants who wanted to break the state's grip on foreign trade have each been blamed. Duyvendak thought the cost partly to blame, but Ray, Finlay and Dreyer note that it had not overburdened the treasury. After the Xuande Emperor died in 1435, officials closed the offices for seagoing ships, had the ships broken up or altered so they could no longer go to sea, moved the mariners to river transport, stopped the court's export manufacture and tightened the rules for foreign missions. Zheng He died in 1433 or 1435. Under the Chenghua Emperor an order to fetch the voyage records came to nothing; later Ming writers say the official Liu Daxia hid and burned them, which Dreyer doubts.",
    "positions": {
     "fleet-7": {
      "state": "hidden"

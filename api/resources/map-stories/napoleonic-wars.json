@@ -28,9 +28,9 @@
   ],
   "zoom": 3.7
  },
- "intro": "The Napoleonic Wars were a series of conflicts fought from 1803 to 1815 between France under Napoleon and changing coalitions of European powers, begun when Britain declared war on 18 May 1803. Napoleon beat Austria and Russia at Austerlitz in 1805, Prussia at Jena in 1806 and Russia again at Friedland in 1807, while Britain won the sea at Trafalgar and tied down French armies in Spain and Portugal. By 1810 the French Empire and its client states covered most of the Continent. The invasion of Russia in 1812 destroyed the Grande Armee, the German states and Austria turned on Napoleon, and the allies beat him at Leipzig in 1813 and took Paris in 1814. He escaped from Elba and was beaten at Waterloo in 1815. This map follows the wars in seventeen steps: the marches, the fleets, the battles and the shifting reach of the empire.",
+ "intro": "The Napoleonic Wars were a series of conflicts fought from 1803 to 1815 between France under Napoleon and changing coalitions of European powers, begun when Britain declared war on 18 May 1803. Napoleon beat Austria and Russia at Austerlitz in 1805, Prussia at Jena in 1806 and Russia again at Friedland in 1807, while Britain won the sea at Trafalgar and tied down French armies in Spain and Portugal. By 1810 the French Empire and its client states covered most of the Continent. The invasion of Russia in 1812 all but destroyed the Grande Armee, the German states and Austria turned on Napoleon, and the allies beat him at Leipzig in 1813 and took Paris in 1814. He escaped from Elba and was beaten at Waterloo in 1815. This map follows the wars in seventeen steps: the marches, the fleets, the battles and the shifting reach of the empire.",
  "outcome": "The coalition won. Napoleon was exiled to Saint Helena, the Bourbons were restored in France and the Congress of Vienna redrew Europe; the Second Treaty of Paris of 20 November 1815 ended the wars.",
- "uncertainty": "Every route and shaded area is a reconstruction. The marching lines run through towns and passes the sources name and are otherwise schematic: the 1805 march from Boulogne to the Rhine and Ulm, Napoleon's roads through Thuringia, Poland and Bavaria, the French occupation of Portugal and the advance on Madrid, Wellington's swings across Spain, the routes through Russia and the retreat, the 1813 and 1814 campaigns and the allied advance on Paris, the sea passages and the road from Cannes to Paris. The British and French fleets are placed schematically. The shaded areas are hulls drawn around named towns, not borders: the empire's annexations in 1810, the client states and the Spanish and Portuguese ground were ragged and shifting, and the last two clients are shown only as far as the sources place them in 1813. Positions of armies at the end of each step are schematic. Strengths, dates and casualties follow the Wikipedia articles, which often disagree; the Russian campaign figures are the least certain.",
+ "uncertainty": "Every route and shaded area is a reconstruction: the marches and sea passages run through named towns and passes and are otherwise schematic, as are the fleets and the armies' positions at the end of each step. The shaded areas are hulls drawn around named towns, not borders: the 1810 annexations, the client states and the Iberian ground were ragged and shifting, and in late 1813 only the Kingdoms of Italy and Naples are still shaded as clients. Counts differ between accounts. At Austerlitz one gives 25,000 allied casualties against fewer than 7,000 French; another gives 27,000-36,000 allied losses, 12,000-20,000 of them captured, against 8,569-9,288 French. At Leipzig one has 191,000 French against more than 300,000 allies; another has Napoleon's 177,000 against 257,000 allies on 16-17 October and 195,000 against 359,000 on 18-19 October. The Russian figures are the least certain: at the Berezina one account counts only 27,000 fit soldiers left, with 380,000 dead or missing and 100,000 captured; another has Napoleon there with about 49,000 troops and 40,000 stragglers, and puts the campaign's loss at about 380,000 dead, missing or taken prisoner. Napoleon took Vienna at the beginning of May 1809 in one account, in early July in another; in 1815 he raised 280,000 men in one, about 300,000 by June in another.",
  "legend": [
   {
    "swatch": "#1d4ed8",
@@ -2948,7 +2948,7 @@
    "id": "boulogne",
    "title": "War, and the camp at Boulogne",
    "time": "May 1803 - July 1805",
-   "narrative": "Britain declared war on France on 18 May 1803, after quarrels over Malta, Holland and Switzerland that the Treaty of Amiens had left open. Napoleon, first consul and from 1804 emperor, massed some 180,000 troops at Boulogne to invade Britain, but the army could not cross the Channel unless the Royal Navy was beaten or drawn away. In April 1805 Britain and Russia signed a treaty to drive the French out of the Netherlands and Switzerland, and Austria joined after the annexation of Genoa and Napoleon's proclamation as King of Italy on 17 March. France and the states around it are shaded.",
+   "narrative": "Britain declared war on France on 18 May 1803, after quarrels over Malta, Holland and Switzerland that followed the Treaty of Amiens. Napoleon, first consul and from 1804 emperor, massed some 180,000 troops at Boulogne to invade Britain, but the army could not cross the Channel unless the Royal Navy was beaten or drawn away. In April 1805 Britain and Russia signed a treaty to drive the French out of the Netherlands and Switzerland, and Austria joined after the annexation of Genoa and Napoleon's proclamation as King of Italy on 17 March. France and the states around it are shaded.",
    "positions": {
     "army-1805": {
      "at": [
@@ -3010,11 +3010,6 @@
      "name": "Camp of Boulogne",
      "wikidata": "Q2935241",
      "role": "invasion army, 1803-1805"
-    },
-    {
-     "name": "Continental System",
-     "wikidata": "Q258081",
-     "role": "economic blockade of Britain"
     }
    ],
    "features": {
@@ -3198,7 +3193,7 @@
     {
      "name": "Pierre-Charles Villeneuve",
      "wikidata": "Q315255",
-     "role": "Franco-Spanish admiral"
+     "role": "commanded the Franco-Spanish fleet"
     }
    ],
    "features": {
@@ -3273,8 +3268,8 @@
   {
    "id": "ulm-austerlitz",
    "title": "Ulm and Austerlitz",
-   "time": "August - 26 December 1805",
-   "narrative": "The army that had waited at Boulogne marched out in late July 1805 to meet Austria, which invaded Bavaria on 8 September with about 72,000 men under Karl Mack. At Ulm, between 25 September and 20 October, Napoleon surrounded Mack and forced his surrender without heavy losses. He occupied Vienna on 13 November and faced a larger Austro-Russian army under Kutuzov, with Tsar Alexander present. On 2 December he crushed it in Moravia at Austerlitz, usually reckoned his greatest victory: some 25,000 allied casualties against fewer than 7,000 of his own. Austria left the war by the Treaty of Pressburg on 26 December, giving Venetia to the Kingdom of Italy and the Tyrol to Bavaria.",
+   "time": "July - 26 December 1805",
+   "narrative": "The army that had waited at Boulogne marched out in late July 1805 to meet Austria, which invaded Bavaria on 8 September with about 72,000 men under Karl Mack. At Ulm, between 25 September and 20 October, Napoleon surrounded Mack and forced his surrender without heavy losses. He occupied Vienna on 13 November and faced a larger Austro-Russian army under Kutuzov, with Tsar Alexander present. On 2 December he crushed it in Moravia at Austerlitz, usually reckoned his greatest victory, against a numerically superior enemy that lost far more men than he did. Austria left the war by the Treaty of Pressburg on 26 December, giving Venetia to the Kingdom of Italy and the Tyrol to Bavaria.",
    "positions": {
     "french-fleet": {
      "state": "hidden"
@@ -3374,7 +3369,7 @@
    ],
    "date": {
     "year": 1805,
-    "month": 8,
+    "month": 7,
     "end": {
      "year": 1805,
      "month": 12,
@@ -3880,7 +3875,7 @@
    "id": "jena",
    "title": "Jena and Auerstadt",
    "time": "July - 27 October 1806",
-   "narrative": "In July 1806 Napoleon gathered the German states of the Rhineland and the west into the Confederation of the Rhine, raising the rulers of Saxony and Bavaria to kings. Prussia, deciding in August to fight without allies, saw him send all the French forces east of the Rhine against it on 8 October. On 14 October he beat a Prussian detachment at Jena while Davout's single corps defeated the bulk of the Prussian army at Auerstadt. The French pursued so fast that the Prussians ceased to exist as an effective army, and Napoleon entered Berlin on 27 October, 19 days after the campaign began.",
+   "narrative": "In July 1806 Napoleon gathered the German states of the Rhineland and the west into the Confederation of the Rhine, raising the rulers of Saxony and Bavaria to kings. Prussia decided in August to go to war independently of any other great power; its Russian ally was too far away to help. On 8 October Napoleon sent all the French forces east of the Rhine into Prussia, and on 14 October he beat a Prussian detachment at Jena while Davout's single corps defeated the bulk of the Prussian army at Auerstadt. The French pursued so fast that the Prussians ceased to exist as an effective army, and Napoleon entered Berlin on 27 October, 19 days after the campaign began.",
    "positions": {
     "army-1805": {
      "state": "hidden"
@@ -5505,7 +5500,7 @@
    "id": "peninsula",
    "title": "Portugal and Spain",
    "time": "November 1807 - 16 January 1809",
-   "narrative": "Hoping to starve Britain of trade through his Continental System, Napoleon sent troops against Portugal, its last ally on the Continent, and they occupied Lisbon in November 1807. With French troops spread across Spain he then turned on his Spanish ally, deposed the royal family and made his brother Joseph king in 1808. Spain rose, and joined Britain and Portugal. France suffered defeats, notably at Bailen in July 1808; Napoleon took charge, retook Madrid and forced the outnumbered British army to withdraw after Corunna on 16 January 1809. The guerrilla war went on without him.",
+   "narrative": "Hoping to isolate and weaken Britain economically through his Continental System, Napoleon sent troops against Portugal, its last ally on the Continent, and they occupied Lisbon in November 1807. With French troops spread across Spain he then turned on his Spanish ally, deposed the royal family and made his brother Joseph king in 1808. Spain rose, and joined Britain and Portugal. France suffered defeats, notably at Bailen in July 1808; Napoleon took charge, retook Madrid and forced the outnumbered British army to withdraw after Corunna on 16 January 1809. The guerrilla war went on without him.",
    "positions": {
     "army-1806": {
      "state": "hidden"
@@ -5676,6 +5671,11 @@
      "name": "Peninsular War",
      "wikidata": "Q152499",
      "role": "1808-1814"
+    },
+    {
+     "name": "Continental System",
+     "wikidata": "Q258081",
+     "role": "closing French-controlled lands to British trade"
     },
     {
      "name": "Kingdom of Spain",
@@ -6568,7 +6568,7 @@
    "id": "wagram",
    "title": "Aspern-Essling and Wagram",
    "time": "April - 14 October 1809",
-   "narrative": "Austria, hoping to win back what it had lost at Austerlitz, formed the Fifth Coalition with Britain in April 1809 while French armies were tied down in Spain. It made early gains against the thin French line in Germany but failed in the Duchy of Warsaw at Raszyn on 19 April. Napoleon took personal command, drove the Austrians out of Bavaria and advanced on Vienna. His hurried crossing of the Danube ended at Aspern-Essling on 22 May in his first significant tactical defeat, yet Archduke Charles did not follow it up. Napoleon took Vienna on 13 May, crossed the Danube again in early July and beat the Austrians at Wagram on 5 and 6 July; the Treaty of Schonbrunn followed on 14 October.",
+   "narrative": "Austria, hoping to win back what it had lost at Austerlitz, formed the Fifth Coalition with Britain in April 1809 while French armies were tied down in Spain. It made early gains against the thin French line in Germany but failed in the Duchy of Warsaw at Raszyn on 19 April. Napoleon took personal command, drove the Austrians out of Bavaria and advanced on Vienna. His hurried crossing of the Danube ended at Aspern-Essling on 22 May in his first significant tactical defeat, yet Archduke Charles did not follow up his indecisive victory. Napoleon crossed the Danube again on the night of 4 July and beat the Austrians at Wagram on 5 and 6 July; the Treaty of Schonbrunn followed on 14 October.",
    "positions": {
     "french-portugal": {
      "state": "hidden"
@@ -7501,7 +7501,7 @@
    "id": "height",
    "title": "The empire at its height",
    "time": "1810",
-   "narrative": "In 1810 the French Empire reached its greatest extent. Napoleon married the Austrian archduchess Marie-Louise, hoping for a steadier Austrian alliance and an heir. France, the lands annexed to it and a ring of client and allied states covered most of the Continent from the Atlantic to the Vistula: Holland and Italy, Naples, the Confederation of the Rhine, Westphalia, the Duchy of Warsaw and Spain under Joseph. Britain held the sea and, behind the Lines of Torres Vedras, a foothold at Lisbon, while the Spanish were besieged in Cadiz. Napoleon later blamed the war in the peninsula for his ruin.",
+   "narrative": "In 1810 the French Empire reached its greatest extent. Napoleon married the Austrian archduchess Marie-Louise, hoping for a steadier Austrian alliance and an heir. Beyond France and the lands annexed to it, he controlled the Swiss Confederation, the Confederation of the Rhine, the Duchy of Warsaw and the Kingdom of Italy, and his allies included Spain under Joseph, Westphalia, Naples and Denmark-Norway. Britain held the sea and, behind the Lines of Torres Vedras, a foothold at Lisbon, while the Spanish were besieged in Cadiz. Napoleon later blamed the war in the peninsula for his ruin.",
    "positions": {
     "army-1809": {
      "state": "hidden"
@@ -10335,7 +10335,7 @@
    "id": "retreat-1812",
    "title": "The retreat from Moscow",
    "time": "October - 14 December 1812",
-   "narrative": "Alexander would not treat for peace, and in October Napoleon began the retreat. He tried to reach Kaluga and the unravaged south, but at Maloyaroslavets on 24 October the rebuilt Russian army blocked the road, and he had to go back along the Smolensk road he had already stripped bare. Horses died, supply collapsed, and winter and the raids of peasants and irregulars finished what hunger had begun. By the time the remnants crossed the Berezina in late November, about 27,000 fit men were left, with some 380,000 dead or missing and 100,000 taken. Napoleon left the army for Paris, and the last enemy troops left Russia on 14 December.",
+   "narrative": "Alexander would not treat for peace, and in October Napoleon began the retreat. He tried to reach Kaluga and the unravaged south, but at Maloyaroslavets on 24 October the rebuilt Russian army blocked the road, and he had to go back along the Smolensk road he had already stripped bare. Horses died, supply collapsed, and winter and the raids of peasants and irregulars finished what hunger had begun. Only remnants of the army struggled across the Berezina in late November, with the Russians in pursuit. Napoleon left the army for Paris, and the last enemy troops left Russia on 14 December.",
    "positions": {
     "grande-armee": {
      "at": [
@@ -10389,7 +10389,7 @@
        54.87123
       ]
      ],
-     "label": "27,000 fit men at the Berezina",
+     "label": "remnants across the Berezina, late November",
      "conjectural": true
     },
     {
@@ -10605,7 +10605,7 @@
    "id": "germany-1813",
    "title": "Lutzen, Bautzen and Dresden",
    "time": "May - 27 August 1813",
-   "narrative": "After the Russian disaster Prussia, Sweden and several German states changed sides. Napoleon built a new army, from 30,000 to 130,000 men and in the end some 400,000. He beat the allies at Lutzen on 2 May and Bautzen on 20 and 21 May, both battles of over 250,000 men. An armistice ran from 4 June to 13 August, during which Austria came out against him. When it ended the allies had about 800,000 front-line soldiers in Germany to his 450,000 or so reliable men. He won again at Dresden on 26 and 27 August, but his marshals' failures and a slow follow-up wasted the gain.",
+   "narrative": "After the Russian disaster Prussia, Sweden and several German states changed sides. Napoleon built a new army, from 30,000 to 130,000 men and in the end some 400,000. He beat the allies at Lutzen on 2 May and Bautzen on 20 and 21 May, both battles of over 250,000 men. An armistice ran from 4 June to 13 August, during which Austria came out against him. When it ended the allies had about 800,000 front-line soldiers in Germany, while he could count on no more than 450,000 men. He won again at Dresden on 26 and 27 August, but his marshals' failures and a slow follow-up wasted the gain.",
    "positions": {
     "grande-armee": {
      "state": "hidden"
@@ -11426,7 +11426,7 @@
    "id": "leipzig",
    "title": "Leipzig, the Battle of the Nations",
    "time": "16 October - November 1813",
-   "narrative": "At Leipzig, from 16 to 19 October, some 191,000 French faced more than 300,000 allies in the Battle of the Nations, and the beaten French had to withdraw from Germany. The Confederation of the Rhine fell apart, and Denmark-Norway, Napoleon's last ally, was left isolated. In November Metternich offered the Frankfurt proposals: Napoleon would remain emperor, but of a France reduced to its natural frontiers, with Italy, Germany and the Netherlands lost. Still expecting to win, he refused.",
+   "narrative": "At Leipzig, from 16 to 19 October, some 191,000 French faced more than 300,000 allies in the Battle of the Nations, and the beaten French had to withdraw from Germany. The Confederation of the Rhine fell apart, and Denmark-Norway, Napoleon's last ally, was left isolated. In November Metternich offered the Frankfurt proposals: Napoleon would remain emperor, but of a France reduced to its natural frontiers, losing control of most of Italy and Germany and the Netherlands. Still expecting to win, he refused.",
    "positions": {
     "army-1813": {
      "at": [
@@ -12009,7 +12009,7 @@
    "id": "france-1814",
    "title": "The campaign of France",
    "time": "January - 11 April 1814",
-   "narrative": "The allies invaded France on two fronts: Russians, Austrians and Prussians from the east, British, Spanish and Portuguese from the west. With never more than 70,000 men against over half a million, Napoleon fought his Six Days' Campaign and won many battles against the forces advancing on Paris, but numbers steadily forced him back, and at Chaumont on 9 March the allies agreed to hold together until his total defeat. After Arcis-sur-Aube on 20 and 21 March they entered Paris on 30 March. He had by then accepted the Frankfurt terms, but too late: the allies offered harsher ones, and he abdicated in April by the Treaty of Fontainebleau of 11 April.",
+   "narrative": "The allies invaded France on two fronts: Russians, Austrians and Prussians from the east, British, Spanish and Portuguese from the west. With never more than 70,000 men against over half a million, Napoleon fought his Six Days' Campaign and won many battles against the forces advancing on Paris, but numbers steadily forced him back, and at Chaumont on 9 March the allies agreed to hold together until his total defeat. After Arcis-sur-Aube on 20 and 21 March they entered Paris on 30 March. As they closed in he agreed to the Frankfurt terms, but too late, and he rejected the harsher terms they now offered. He abdicated on 6 April, and the Treaty of Fontainebleau of 11 April ended his rule as emperor and sent him into exile on Elba.",
    "positions": {
     "army-1813": {
      "state": "hidden"
@@ -12688,7 +12688,7 @@
    "id": "elba",
    "title": "Exile on Elba",
    "time": "April 1814 - February 1815",
-   "narrative": "The allies exiled Napoleon to the island of Elba off the Tuscan coast and restored power to the Bourbons in France. While he governed his small island, the great powers began to redraw the map of Europe; the Congress of Vienna that followed aimed at a balance of power in which no state could dominate the rest, and it enlarged Prussia and gave her the Rhineland and Westphalia. Britain emerged as the leading economic power, with a navy that ruled the seas. In February 1815, a little under a year after he had left France, Napoleon escaped.",
+   "narrative": "The allies exiled Napoleon to the island of Elba off the Tuscan coast and restored power to the Bourbons in France. While he governed his small island, the great powers began to redraw the map of Europe; the Congress of Vienna produced a balance of power by resizing the main powers so that they could balance each other, and it enlarged Prussia and gave her the Rhineland and Westphalia. Britain emerged as the leading economic power, with a navy that ruled the seas. On 26 February 1815, after nearly ten months on the island, Napoleon escaped.",
    "positions": {
     "army-1814": {
      "state": "hidden"
@@ -12733,7 +12733,7 @@
        42.81
       ]
      ],
-     "label": "from the Provencal coast, 1814",
+     "label": "to Portoferraio, 4 May 1814",
      "conjectural": true
     }
    ],
@@ -12834,7 +12834,7 @@
    "id": "return",
    "title": "The Hundred Days begin",
    "time": "1 March - May 1815",
-   "narrative": "Napoleon slipped away from Elba in February 1815 and landed at Cannes on 1 March. He travelled north to Paris, gathering support as he went, and overthrew Louis XVIII, opening the Hundred Days. The Seventh Coalition of Britain, Russia, Prussia, Sweden, Switzerland, Austria, the Netherlands and smaller German states gathered its armies at once. Napoleon raised about 280,000 men from the 90,000-strong standing army and the recall of veterans, against some 700,000 allied troops at the start. In Italy, Murat, still king of Naples, took up his cause and was crushed by the Austrians at Tolentino on 2 and 3 May.",
+   "narrative": "Napoleon slipped away from Elba in February 1815 and landed at Cannes on 1 March. He travelled north to Paris, gathering support as he went, and overthrew Louis XVIII, opening the Hundred Days. The Seventh Coalition of Britain, Russia, Prussia, Sweden, Switzerland, Austria, the Netherlands and smaller German states rapidly gathered its armies. Napoleon raised 280,000 men, recalling well over a quarter of a million veterans to add to the 90,000-strong standing army; an initial coalition force of about 700,000 faced him. In Italy, Murat, still king of Naples, took up his cause and was crushed by the Austrians at Tolentino on 2 and 3 May.",
    "positions": {
     "napoleon-elba": {
      "state": "hidden"
@@ -13094,8 +13094,8 @@
   {
    "id": "waterloo",
    "title": "Ligny, Waterloo and the end",
-   "time": "12 June - 15 July 1815",
-   "narrative": "Napoleon took about 124,000 men of the Army of the North in a surprise strike into Belgium, to attack the allied armies before they combined. On 16 June he beat the Prussians at Ligny while Ney was held at Quatre Bras; Wellington then fell back to a ridge south of Waterloo. Grouchy was sent after the Prussians, but they had regrouped at Wavre. On 18 June, after delaying the start for the ground to dry, Napoleon failed to dislodge Wellington, and when the Prussians struck his right flank a general allied advance broke his army. He abdicated again on 22 June, surrendered to the British at Rochefort on 15 July and was sent to Saint Helena.",
+   "time": "15 June - 15 July 1815",
+   "narrative": "Napoleon took about 124,000 men of the Army of the North in a surprise strike into Belgium on 15 June, to attack the allied armies before they combined. On 16 June he beat the Prussians at Ligny, while at Quatre Bras Ney's blocking action kept Wellington's forces from coming to Blucher's aid but failed to clear the crossroads; with the Prussians in retreat, Wellington fell back to a ridge south of Waterloo. Grouchy was sent after the Prussians, but they had regrouped at Wavre. On 18 June, after delaying the start for the ground to dry, Napoleon failed to dislodge Wellington, and when the Prussians struck his right flank a general allied advance broke his army. He abdicated again on 22 June, surrendered to the British at Rochefort on 15 July and was sent to Saint Helena.",
    "positions": {
     "napoleon-1815": {
      "state": "hidden"
@@ -13200,7 +13200,7 @@
    "date": {
     "year": 1815,
     "month": 6,
-    "day": 12,
+    "day": 15,
     "end": {
      "year": 1815,
      "month": 7,
@@ -13246,7 +13246,7 @@
     {
      "name": "Michel Ney",
      "wikidata": "Q40756",
-     "role": "held at Quatre Bras"
+     "role": "blocking action at Quatre Bras"
     },
     {
      "name": "Gebhard Leberecht von Blucher",

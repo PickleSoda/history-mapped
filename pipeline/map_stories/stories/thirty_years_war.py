@@ -77,7 +77,7 @@ BREISACH = (7.58949, 48.02687)
 COLMAR = (7.35796, 48.07775)
 REGENSBURG = (12.09749, 49.01953)
 CHEMNITZ = (12.92, 50.83)                  # approximate, waypoint only
-BREITENFELD_1642 = (12.3748, 51.3403)      # P625
+BREITENFELD_1642 = offset(BREITENFELD, east=4_000, north=-1_500)  # P625 (12.3748, 51.3403) is Leipzig's centre; fought at Breitenfeld
 ROCROI = (4.52778, 49.91944)               # P625
 TUTTLINGEN = (8.81866, 47.98443)
 FREIBURG = (7.85, 47.99)                   # approximate
@@ -223,7 +223,7 @@ def build() -> dict:
     # 3 -- October 1619 - August 1623
     st.step("palatinate", "The Palatinate overrun", "October 1619 - August 1623", """
         Ferdinand gave Frederick's electoral vote and the Upper Palatinate to Maximilian, while a
-        Spanish army under Córdoba occupied the Lower Palatinate in 1620 to guard the Spanish Road.
+        Spanish army occupied the Lower Palatinate to guard the Spanish Road.
         Frederick's allies, mercenaries under Mansfeld and Christian of Brunswick and the Margrave of
         Baden, were beaten separately at Wimpfen in May 1622 and at Höchst in June. Mansfeld and
         Christian withdrew towards the Netherlands. Only Frankenthal, held by an English garrison,
@@ -250,7 +250,7 @@ def build() -> dict:
     st.hide("league-1620")
     st.hide("bohemian-army")
     st.put("cordoba", start=offset(BRUSSELS, east=-4_000, north=-3_000), move="march", via=CORDOBA_1619[1:-1],
-           at=offset(HEIDELBERG, east=-6_000, north=6_000), mlabel="Spanish army, 1620")
+           at=offset(HEIDELBERG, east=-6_000, north=6_000), mlabel="Spanish army")
     conj()
     st.put("mansfeld", start=offset(HOCHST, east=2_000, north=2_000), move="retreat", via=MANSFELD_1622[1:-1],
            at=offset(BERGEN_OP_ZOOM, east=0, north=-6_000), mlabel="to the Netherlands, 1622")
@@ -262,8 +262,10 @@ def build() -> dict:
     # 4 -- 1625 - August 1626
     st.step("danes", "Christian IV comes in", "1625 - August 1626", """
         Christian IV of Denmark, Duke of Holstein and a prince of the Lower Saxon Circle, was chosen
-        its war leader in May 1625, with Dutch and English money promised. Ferdinand answered by hiring
-        Albrecht von Wallenstein to raise an army on the terms of conquest and plunder. Christian's
+        its war leader in May 1625, and in December the Dutch and English agreed to finance his
+        intervention. Ferdinand had contracted Albrecht von Wallenstein, already paid in estates
+        confiscated from the Bohemian rebels, to conquer the north on a similar basis, and in 1625
+        Wallenstein raised a large army. Christian's
         plan was a three-pronged advance: he would come down the Weser while Mansfeld struck
         Wallenstein at Magdeburg. Mansfeld was beaten at Dessau Bridge in April 1626, and in August
         Tilly crushed the Danes at Lutter. Few of the promised subsidies arrived, and Mansfeld's army
@@ -284,7 +286,7 @@ def build() -> dict:
     st.state("christian-1626", active=True, line=_line(CHRISTIAN_1626))
     st.hide("cordoba")
     st.put("mansfeld", start=offset(BERGEN_OP_ZOOM, east=0, north=-6_000), move="march", via=[(6.5, 51.8), (9.0, 52.3)],
-           at=offset(DESSAU_BRIDGE, east=-9_000, north=-3_000), state="routed", mlabel="recruiting anew, 1626")
+           at=offset(DESSAU_BRIDGE, east=-9_000, north=-3_000), state="routed", mlabel="to Dessau Bridge, 1626")
     conj()
     st.put("wallenstein", at=offset(DESSAU_BRIDGE, east=7_000, north=3_000), mlabel="Wallenstein at Dessau")
     st.put("christian-iv", start=offset(HAMBURG, east=-10_000, north=-8_000), move="march", via=CHRISTIAN_1626[1:-1],
@@ -331,15 +333,15 @@ def build() -> dict:
     # 6 -- June - July 1630
     st.step("landing", "Gustavus Adolphus lands in Pomerania", "June - July 1630", """
         Sweden's King Gustavus Adolphus, freed by the Truce of Altmark in September 1629 from his war
-        with Poland-Lithuania and encouraged by Cardinal Richelieu, crossed the Baltic in June 1630
-        with nearly 18,000 men and landed in Pomerania. The traditional landing place is on Usedom,
-        off the mouth of the Oder. He then used Stralsund as his bridgehead and marched up the Oder
-        towards Stettin, and forced the Duke of Pomerania into an alliance. The Swedes found little
-        German support: Saxony and Brandenburg both held back, and the only ally of 1630 was the
+        with Poland-Lithuania and encouraged by Cardinal Richelieu, crossed the Baltic in the summer
+        of 1630 and landed in Pomerania, near Peenemünde on the island of Usedom, at the mouths of the
+        Oder. He then used Stralsund as his bridgehead and marched up the Oder towards Stettin, and
+        forced the Duke of Pomerania into an alliance. The Swedes found little German support: Saxony
+        and Brandenburg both held back, and by the end of 1630 their only new ally was the
         Administrator of Magdeburg.""",
         date=when(1630, 6, end=(1630, 7)), camera={"center": [14.5, 55.6], "zoom": 4.9},
         entities=polities(("Swedish Empire", "Q215443")) + [
-            ent("Gustavus Adolphus", "Q52938", role="landed in Pomerania, June 1630"),
+            ent("Gustavus Adolphus", "Q52938", role="landed in Pomerania, 1630"),
             ent("Cardinal Richelieu", "Q26702", role="helped end the Polish war"),
             ent("Axel Oxenstierna", "Q155127", role="Swedish chancellor")])
     for fid in ("north-1628", "lubeck", "wallenstein-baltic"):
@@ -351,9 +353,9 @@ def build() -> dict:
     st.hide("wallenstein")
     st.hide("arnim")
     st.put("gustavus", start=offset(STOCKHOLM, east=-6_000, north=-6_000), move="sail", via=GUSTAVUS_SEA[1:-1],
-           at=offset(PEENEMUNDE, east=-3_000, north=3_000), mlabel="c. 18,000 men")
+           at=offset(PEENEMUNDE, east=-3_000, north=3_000), mlabel="landing near Peenemünde")
     conj()
-    st.note(offset(PEENEMUNDE, east=26_000, north=18_000), "June 1630: the Swedes land (Usedom, traditional)", "event")
+    st.note(offset(PEENEMUNDE, east=26_000, north=18_000), "1630: the Swedes land near Peenemünde, on Usedom", "event")
 
     # 7 -- July 1630 - May 1631
     st.step("magdeburg", "Brandenburg, Bärwalde and Magdeburg", "July 1630 - May 1631", """
@@ -405,23 +407,24 @@ def build() -> dict:
     st.state("breitenfeld", active=True, state="contested")
     st.state("leipzig", active=True)
     st.state("gustavus-march", line=_line(GUSTAVUS_POM, GUSTAVUS_BRANDENBURG, GUSTAVUS_SAXONY))
-    st.put("tilly", move="march", via=[(11.9, 51.8)], at=offset(BREITENFELD, east=4_000, north=2_000), state="routed", mlabel="from Magdeburg")
+    st.put("tilly", move="march", via=[(11.9, 51.8), (12.2, 51.38)], at=offset(BREITENFELD, east=2_000, north=-3_000), state="routed", mlabel="from Magdeburg")
     conj()
-    st.put("gustavus", move="march", via=GUSTAVUS_SAXONY[1:-1], at=offset(BREITENFELD, east=-4_000, north=-3_000), state="engaged")
+    st.put("gustavus", move="march", via=GUSTAVUS_SAXONY[1:-1], at=offset(BREITENFELD, east=-1_000, north=4_000), state="engaged")
     conj()
 
     # 9 -- October 1631 - September 1632
     st.step("lech-nuremberg", "Rain and the Alte Veste", "October 1631 - September 1632", """
         Gustavus turned south into the German heartland. On 15 April 1632 he forced the Lech at Rain
-        against Tilly, who died of his wounds, and Bavaria lay open. But his army was now far from its
-        Baltic bases. Wallenstein, recalled by the Emperor, joined Maximilian and set up at Fürth,
-        across the Swedish supply lines, so that Gustavus found himself bottled up in Nuremberg. On 3
-        September, in the biggest assault of the war, the Swedes attacked the Imperial camp near the
-        Alte Veste and were bloodily repulsed, perhaps the greatest blunder of Gustavus' career.""",
+        against Tilly, who died of his wounds, and Maximilian of Bavaria ordered a retreat. But the
+        Swedish army was now far from its Baltic bases. Wallenstein, recalled by the Emperor, joined
+        Maximilian and set up at Fürth, across the Swedish supply lines, so that Gustavus found himself
+        bottled up in Nuremberg. In the largest battle of the war, the Swedes attacked the Imperial
+        camp near the Alte Veste and were bloodily repulsed, arguably the greatest blunder of Gustavus'
+        German campaign.""",
         date=when(1631, 10, end=(1632, 9)), camera={"center": [11.4, 49.9], "zoom": 6.1},
         entities=polities(("Swedish Empire", "Q215443"), ("Electorate of Bavaria", "Q256961")) + [
             ent("Battle of Rain", "Q703436", role="Lech crossed, April 1632"),
-            ent("Battle of the Alte Veste", "Q2002331", role="Swedish assault repulsed, September 1632"),
+            ent("Battle of the Alte Veste", "Q2002331", role="Swedish assault repulsed, 1632"),
             ent("Albrecht von Wallenstein", "Q153545", role="Imperial generalissimo"),
             ent("Maximilian I, Elector of Bavaria", "Q57206", role="retreated from the Lech"),
             ent("Nuremberg", "Q2090", role="Swedish base")])
@@ -434,8 +437,8 @@ def build() -> dict:
     st.put("gustavus", move="march", via=GUSTAVUS_SOUTH[1:-1], at=offset(NUREMBERG, east=-5_000, north=2_000), state="ready",
            mlabel="Rain, then Nuremberg")
     conj()
-    st.put("tilly", start=offset(BREITENFELD, east=4_000, north=2_000), move="march", via=[(11.0, 50.8), (11.2, 49.6)],
-           at=offset(RAIN, east=-4_000, north=-3_000), state="destroyed", mlabel="Tilly mortally wounded at Rain")
+    st.put("tilly", start=offset(BREITENFELD, east=2_000, north=-3_000), move="march", via=[(11.0, 50.8), (11.2, 49.6)],
+           at=offset(RAIN, east=-4_000, north=-3_000), state="routed", mlabel="Tilly mortally wounded at Rain")
     conj()
     st.put("wallenstein", start=offset(PILSEN, east=3_000, north=3_000), move="march", via=WALLENSTEIN_1632[1:-1],
            at=offset(ALTE_VESTE, east=5_000, north=-3_000), mlabel="Wallenstein at Fürth", state="ready")
@@ -473,12 +476,13 @@ def build() -> dict:
 
     # 11 -- September 1634
     st.step("nordlingen", "Nördlingen: the Swedes driven out", "5-6 September 1634", """
-        With Wallenstein gone, Spain took the lead in the south. The Cardinal-Infante Ferdinand raised
-        some 18,000 men in Italy and marched north to join 15,000 Imperial troops at Donauwörth on 2
-        September 1634. Four days later, with the Swedish garrison of Nördlingen under siege, Horn and
-        Bernard of Saxe-Weimar marched to its relief, underestimating the odds. After a day of fighting
-        their assaults failed, and their retreat became a rout. Horn was captured, and Sweden lost
-        southern Germany. Spain also regained the road to Flanders.""",
+        With Wallenstein gone, the Emperor relied on Spain, and the war shifted to the Rhineland and
+        Bavaria. The Cardinal-Infante Ferdinand brought a Spanish army north from Italy over the Alps,
+        while 15,000 Imperial troops besieged the Swedish-held town of Nördlingen; the two armies
+        linked up on 2 September 1634. Horn and Bernard of Saxe-Weimar marched to its relief,
+        underestimating the odds. After limited fighting on 5 September, their assaults on the 6th all
+        failed, and their retreat became a rout. Horn was captured, and Sweden lost southern Germany,
+        while the Cardinal-Infante went on to the Spanish Netherlands as its new governor.""",
         date=when(1634, 9, 2, end=(1634, 9, 6)), camera={"center": [10.6, 47.9], "zoom": 5.8},
         entities=polities(("Swedish Empire", "Q215443"), ("Electorate of Bavaria", "Q256961")) + [
             ent("Battle of Nördlingen", "Q312212", role="Imperial-Spanish victory"),
@@ -496,7 +500,7 @@ def build() -> dict:
     st.hide("gustavus")
     st.hide("wallenstein")
     st.put("infante", start=offset(MILAN, east=3_000, north=4_000), move="march", via=INFANTE_1634[1:],
-           at=offset(NORDLINGEN, east=6_000, north=-4_000), state="engaged", mlabel="18,000 from Italy")
+           at=offset(NORDLINGEN, east=6_000, north=-4_000), state="engaged", mlabel="from Italy, over the Alps")
     conj()
     st.put("horn-bernard", at=offset(NORDLINGEN, east=-8_000, north=5_000), state="routed", mlabel="Horn and Bernard routed")
 
@@ -507,7 +511,8 @@ def build() -> dict:
         had Ferdinand II withdraw the Edict of Restitution and brought most German states to his side,
         so the conflict stopped being a civil war inside the Empire. France invaded the Spanish
         Netherlands and failed, and in 1636 a Spanish thrust frightened Paris. In October the Swedes
-        under Banér crushed the Imperial-Saxon army at Wittstock, restoring their hold on the north-east.""",
+        under Banér and Leslie crushed the Imperial-Saxon army at Wittstock, restoring their hold on
+        the north-east.""",
         date=when(1635, 5, end=(1636, 10)), camera={"center": [9.0, 51.5], "zoom": 4.9},
         entities=polities(("Kingdom of France", "Q70972"), ("Swedish Empire", "Q215443")) + [
             ent("Peace of Prague", "Q1455240", role="30 May 1635"),
@@ -529,14 +534,14 @@ def build() -> dict:
     # 13 -- March 1638 - December 1642
     st.step("rhine-saxony", "The Rhine, Bohemia and Saxony", "March 1638 - December 1642", """
         Bernard of Saxe-Weimar, in French pay, destroyed an Imperial army at Rheinfelden in March 1638
-        and took Breisach in December, cutting the Spanish Road. After his death in 1639 his troops
-        joined the Swedes under Banér, who beat the Saxons at Chemnitz in April 1639 and invaded
-        Bohemia in May. In January 1641 the Swedes made a surprise strike on the Imperial Diet at
+        and took Breisach in December, cutting the Spanish Road. The Swedes under Banér beat the Saxons
+        at Chemnitz in April 1639 and invaded Bohemia in May. After Bernard's death in July 1639 his
+        troops joined Banér, and in January 1641 they made a surprise strike on the Imperial Diet at
         Regensburg. Torstensson, who succeeded Banér, defeated the Imperial army of Archduke Leopold
-        Wilhelm at the second Breitenfeld on 23 October 1642 and took Leipzig in December.""",
+        Wilhelm at the second Breitenfeld in 1642 and took Leipzig in December.""",
         date=when(1638, 3, end=(1642, 12)), camera={"center": [10.5, 50.0], "zoom": 5.2},
         entities=polities(("Kingdom of France", "Q70972"), ("Swedish Empire", "Q215443")) + [
-            ent("Battle of Breitenfeld (1642)", "Q1754785", role="Swedish victory, October 1642"),
+            ent("Battle of Breitenfeld (1642)", "Q1754785", role="Swedish victory, 1642"),
             ent("Bernard of Saxe-Weimar", "Q61118", role="took Breisach, December 1638"),
             ent("Lennart Torstensson", "Q316816", role="Swedish commander from 1641"),
             ent("Archduke Leopold Wilhelm of Austria", "Q437295", role="Imperial commander, beaten at Breitenfeld"),
@@ -554,7 +559,7 @@ def build() -> dict:
     conj()
     st.put("baner", move="march", via=BANER_1639[1:-1], at=offset(PRAGUE, east=-20_000, north=-35_000), mlabel="1639: into Bohemia", state="ready")
     conj()
-    st.put("torstensson", start=offset(BREITENFELD_1642, east=40_000, north=20_000), move="march", via=TORSTENSSON_1642[:-1],
+    st.put("torstensson", start=TORSTENSSON_1642[0], move="march", via=TORSTENSSON_1642[1:-1],
            at=offset(BREITENFELD_1642, east=-3_000, north=-3_000), state="engaged", mlabel="Breitenfeld, 1642")
     conj()
     st.put("leopold-1642", at=offset(BREITENFELD_1642, east=5_000, north=4_000), state="routed")
@@ -594,7 +599,8 @@ def build() -> dict:
         Gallas that came to the Danes' aid failed to hold him when Torstensson marched back into
         Germany in May 1644. The Danes sued for peace after Fehmarn in October. In August the French
         and Bavarians fought a three-day, bloody battle at Freiburg. On 6 March 1645 Torstensson
-        destroyed Hatzfeldt's army at Jankau in Bohemia, and it brought the Emperor to negotiate.""",
+        destroyed Hatzfeldt's army at Jankau in Bohemia; peace talks had restarted the previous
+        November.""",
         date=when(1643, 12, end=(1645, 3, 6)), camera={"center": [11.5, 52.8], "zoom": 5.0},
         entities=polities(("Swedish Empire", "Q215443"), ("Denmark-Norway", "Q62651")) + [
             ent("Battle of Jankau", "Q1415925", role="Swedish victory, 6 March 1645"),
@@ -732,7 +738,7 @@ def build() -> dict:
         region("devast-wurttemberg", "affected", "Württemberg: heaviest losses (schematic)", None, DEVAST_WURTTEMBERG),
         march("thurn-march", "Thurn to Vienna, 1619", "anti", _line(THURN_VIENNA)),
         march("league-1620", "Imperial-League advance, 1620", "habsburg", _line(LEAGUE_1620)),
-        march("cordoba-1619", "Spanish army into the Palatinate, 1620", "habsburg", _line(CORDOBA_1619)),
+        march("cordoba-1619", "Spanish army into the Palatinate", "habsburg", _line(CORDOBA_1619)),
         march("mansfeld-1622", "Mansfeld to the Netherlands, 1622", "anti", _line(MANSFELD_1622)),
         march("christian-1626", "Christian IV down the Weser, 1626", "anti", _line(CHRISTIAN_1626)),
         march("wallenstein-baltic", "Imperial advance to Stralsund, 1627-28", "habsburg", _line(ARNIM_BALTIC)),
@@ -768,24 +774,28 @@ def build() -> dict:
             "religious and constitutional quarrel after the Reformation. It began when Protestant nobles threw two "
             "Catholic officials from a window in Prague, and the Bohemian crown passed briefly to Frederick V of the "
             "Palatinate. Imperial and Bavarian armies crushed him at White Mountain and overran the Palatinate. "
-            "Denmark, then Sweden under Gustavus Adolphus, then France intervened in turn, each backed by foreign "
-            "money, while Spain fought the Dutch and supplied the Habsburgs. Armies lived off the land and carried "
-            "plague, so towns and countryside were stripped; the Empire probably lost about two-fifths of its people. "
+            "Denmark, then Sweden under Gustavus Adolphus, then France intervened in turn, the Danes with promised "
+            "Dutch and English subsidies and the Swedes with French money, while Spain fought the Dutch and supplied "
+            "the Habsburgs. Armies lived off the land and carried plague, so towns and countryside were stripped; the "
+            "German lands of the Empire probably lost about two-fifths of their people. "
             "This map follows the war in seventeen steps, from the Bohemian revolt to the Peace of Westphalia. The "
             "routes and shaded areas are reconstructions."
         ),
-        outcome="The Peace of Westphalia of 24 October 1648 confirmed the autonomy of the Empire's states, gave Sweden and France lands and money, recognised Dutch independence and left Germany devastated.",
+        outcome="The Peace of Westphalia of 24 October 1648 confirmed the autonomy of the Empire's states, gave Sweden lands and an indemnity and France lands in Lorraine and Alsace, recognised Dutch independence and left Germany devastated.",
         uncertainty=(
-            "Every march line is a reconstruction through towns the sources name: the road of Thurn's army to Vienna, "
-            "the Imperial and League advance to Prague, the Spanish march into the Palatinate, Mansfeld's retreat, "
-            "Arnim's march to Stralsund, the crossing of Gustavus Adolphus, his marches through Brandenburg, Saxony "
-            "and the south, Wallenstein's march to Fürth and Lützen, the Cardinal-Infante's route over the Alps, and "
-            "the marches of Banér, Torstensson, Wrangel and Königsmarck. The landing on Usedom is the traditional "
-            "account, not a point fixed by the sources. Army positions between battles are schematic, and units "
-            "are single markers for forces that were often several columns. The shaded areas are hulls around named "
-            "towns, not borders. Casualty estimates vary widely: the total of civilian and military dead is given as "
-            "4.5 to 8 million, and the German population decline as about 40 per cent, with large regional variation. "
-            "Whether Lützen was a Swedish victory is still disputed."
+            "Every march line, from Thurn's road to Vienna to Königsmarck's to Prague, is a reconstruction through "
+            "named towns; army positions between battles are schematic, units are single markers for forces often "
+            "in several columns, and the shaded areas are hulls around named towns, not borders. Accounts differ on "
+            "several points. The Swedish landing near Peenemünde is dated June 1630 in narratives of the war and 4 "
+            "July in a detailed account of the campaign, and the force is given as nearly 18,000 troops, as 13,000 "
+            "men landing in Germany, and in a life of Gustavus Adolphus as just 4,000. The Spanish occupation of the "
+            "Lower Palatinate is put in October 1619 under Córdoba in one account and from August 1620 under Spinola "
+            "in another. The Cardinal-Infante's army is given as 18,000 raised in Italy, or as 11,700 recruited there "
+            "and brought up to 18,000 infantry and 4,000 cavalry by forces joined at Rheinfelden. The Alte Veste "
+            "assault is dated 3 September 1632 in accounts of the battle and late August in a narrative of the war; "
+            "the second Breitenfeld is dated 2 November 1642 in accounts of the battle and October 1642 in that narrative. "
+            "Total civilian and military dead are given as 4.5 to 8 million, and the German population decline as "
+            "about 40 per cent, with large regional variation. Whether Lützen was a Swedish victory is still disputed."
         ),
         legend=[
             {"swatch": "#1d4ed8", "label": "Anti-Habsburg march (reconstructed)", "style": "line"},
@@ -799,6 +809,13 @@ def build() -> dict:
             {"title": "Battle of Lützen (1632) - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1632)", "kind": "web"},
             {"title": "Battle of Nördlingen (1634) - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_N%C3%B6rdlingen_(1634)", "kind": "web"},
             {"title": "Sack of Magdeburg - Wikipedia", "url": "https://en.wikipedia.org/wiki/Sack_of_Magdeburg", "kind": "web"},
+            {"title": "Swedish intervention in the Thirty Years' War - Wikipedia", "url": "https://en.wikipedia.org/wiki/Swedish_intervention_in_the_Thirty_Years%27_War", "kind": "web"},
+            {"title": "Frederick V of the Palatinate - Wikipedia", "url": "https://en.wikipedia.org/wiki/Frederick_V_of_the_Palatinate", "kind": "web"},
+            {"title": "Battle of Rain - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Rain", "kind": "web"},
+            {"title": "Battle of the Alte Veste - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_the_Alte_Veste", "kind": "web"},
+            {"title": "Battle of Breitenfeld (1642) - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Breitenfeld_(1642)", "kind": "web"},
+            {"title": "Battle of Jankau - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Jankau", "kind": "web"},
+            {"title": "Battle of Zusmarshausen - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Zusmarshausen", "kind": "web"},
         ],
         sides=[
             {"id": "habsburg", "name": "Habsburgs, Spain and the Catholic League", "color": "#b91c1c",
@@ -831,7 +848,7 @@ def build() -> dict:
             {"id": "wrangel-turenne", "side": "anti", "kind": "army", "label": "Wrangel and Turenne"},
             {"id": "konigsmarck", "side": "anti", "kind": "army", "label": "Königsmarck's Swedes"},
             {"id": "league-1620", "side": "habsburg", "kind": "army", "label": "Imperial and League army"},
-            {"id": "cordoba", "side": "habsburg", "kind": "army", "label": "Córdoba's Spanish army"},
+            {"id": "cordoba", "side": "habsburg", "kind": "army", "label": "Spanish army in the Palatinate"},
             {"id": "tilly", "side": "habsburg", "kind": "army", "label": "Tilly's League army"},
             {"id": "wallenstein", "side": "habsburg", "kind": "army", "label": "Wallenstein's army"},
             {"id": "arnim", "side": "habsburg", "kind": "army", "label": "Arnim's besiegers of Stralsund"},

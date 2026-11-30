@@ -115,6 +115,9 @@ MEGIDDO = (34.883, 32.4)
 DAMASCUS = (36.30958, 33.51307)
 MECCA = (39.82687, 21.42085)
 MEDINA = (39.61112, 24.47115)
+AQABA = (35.00754, 29.52665)
+MAAN = (35.73333, 30.2)
+DARAA = (36.10676, 32.62278)
 CONSTANTINOPLE = (28.97587, 41.00638)
 MUDROS = (25.27, 39.87)
 HELLES = (26.18892, 40.04467)          # Seddülbahir
@@ -148,16 +151,16 @@ R_GORLICE = [GORLICE, (21.6, 50.3), (22.1, 50.8), LUBLIN]
 R_RACE = [(3.45, 49.45), NOYON, (2.9, 50.0), ARRAS, (2.95, 50.55), YPRES, NIEUWPOORT]
 R_SARIKAMISH = [ERZURUM, (42.0, 40.2), SARIKAMISH]
 R_BASRA = [(49.3, 29.6), (48.7, 29.95), BASRA]
-R_FLEET_DARD = [MUDROS, (25.9, 39.95), HELLES, (26.29, 40.09), CANAKKALE]
+R_FLEET_DARD = [MUDROS, (25.9, 39.95), (26.2, 40.02), (26.29, 40.077), (26.35, 40.115)]  # stops below the narrows
 R_KUT = [BASRA, (47.4, 31.0), (47.15, 31.84), (46.7, 32.4), KUT]
 R_KUT_BAGHDAD = [KUT, (45.0, 32.9), BAGHDAD]
 R_SINAI = [SUEZ, ROMANI, RAFAH]
 R_PALESTINE = [RAFAH, GAZA, BEERSHEBA, (34.95, 31.55), JERUSALEM]
 R_MEGIDDO = [JERUSALEM, (35.0, 32.4), MEGIDDO, (35.3, 32.7), DAMASCUS]
-R_ARAB = [MECCA, (39.2, 24.8), (38.0, 27.0), (36.6, 29.5), (36.3, 31.8), DAMASCUS]
+R_ARAB = [MECCA, (39.1, 23.5), (37.2, 26.0), AQABA, offset(MAAN, east=-17_000, north=-17_000), (36.0, 31.6), DARAA, DAMASCUS]
 R_GF = [SCAPA, (-1.0, 58.0), (2.5, 57.3), JUTLAND]
 R_HSF = [WILHELMSHAVEN, (7.6, 54.0), (7.0, 55.0), (6.4, 56.0), JUTLAND]
-R_AEF = [NEW_YORK, (-60.0, 42.0), (-40.0, 45.0), (-20.0, 47.5), (-8.0, 47.3), (-2.4, 47.1)]
+R_AEF = [NEW_YORK, (-73.8, 40.4), (-71.0, 40.6), (-60.0, 42.0), (-40.0, 45.0), (-20.0, 47.5), (-8.0, 47.3), (-2.4, 47.1)]
 R_BRUSILOV_N = [(26.4, 50.6), LUTSK, BRODY]
 R_BRUSILOV_S = [(26.5, 48.2), CHERNIVTSI, KOLOMYIA]
 R_ROMANIA = [(25.4, 45.3), BRASOV]
@@ -263,7 +266,7 @@ def build() -> dict:
         August, invaded Belgium on the 4th, and Britain was at war with Germany by midnight.""",
         date=when(1914, 6, end=(1914, 8, 4)), camera={"center": [12.0, 49.0], "zoom": 4.0},
         entities=[P(G, "mobilised 31 July"), P(AH, "declared war on Serbia, 28 July"), P(SRB, "ultimatum, 23 July"),
-                  P(RUS, "mobilised 30 July"), P(FRA, "mobilised, 1 August"), P(GBR, "war on Germany, 4 August"),
+                  P(RUS, "mobilised 30 July"), P(FRA, "ordered general mobilisation"), P(GBR, "war on Germany, 4 August"),
                   ent("Assassination of Archduke Franz Ferdinand", "Q192050", role="Sarajevo, end of June 1914")])
     on("sarajevo", "belgrade", "vienna", "berlin", "paris", "london", "petrograd")
     st.note(offset(SARAJEVO, east=45_000, north=-15_000), "Franz Ferdinand killed at Sarajevo", "death")
@@ -273,10 +276,12 @@ def build() -> dict:
     st.step("frontiers", "The Schlieffen sweep and the Battle of the Frontiers", "4–31 August 1914", """
         Under the Schlieffen Plan about 80 per cent of the German army stood in the west, its right wing swinging
         through Belgium to wheel round Paris and pin the French against the Swiss border. Helmuth von Moltke had
-        weakened the scheme by shifting strength to his left and by dropping the march through the Netherlands,
-        so any delay in Belgium threatened it. French Plan XVII meanwhile threw offensives into Alsace-Lorraine,
-        which failed disastrously, with over 260,000 French casualties. By the end of August the Allied left,
-        the British Expeditionary Force among it, was in full retreat from the frontier battles.""",
+        shifted strength to his left and dropped the march through the Netherlands, so any delay in Belgium
+        threatened the plan; the historian Richard Holmes argues that this left the right wing too weak for
+        decisive success. French Plan XVII meanwhile threw offensives into Alsace-Lorraine, which failed
+        disastrously, with casualties exceeding 260,000. The Germans won at Mons and in the Battle of the
+        Frontiers, and by the end of August the Allied left, the British Expeditionary Force among it, was in
+        full retreat.""",
         date=when(1914, 8, 4, end=(1914, 8, 31)), camera={"center": [4.8, 49.6], "zoom": 6.3},
         entities=[P(G, "right wing through Belgium"), P(FRA, "Plan XVII offensive"), P(GBR, "expeditionary force in retreat"),
                   ent("Battle of the Frontiers", "Q687572", role="August 1914")])
@@ -292,10 +297,11 @@ def build() -> dict:
     # 3 ── August 1914 – spring 1915
     st.step("eastern-front", "Tannenberg, Galicia and the Gorlice breakthrough", "August 1914 – May 1915", """
         Russia kept a promise to France by sending two armies into East Prussia from 17 August, hurried forward
-        without much of their supply. The German Eighth Army, shifted fast by rail, beat the Russian First Army
-        at Gumbinnen, then surrounded and destroyed the Second at Tannenberg on 26–30 August;
-        its commander, Samsonov, killed himself. Russia did better against Austria-Hungary in Galicia and
-        besieged Przemyśl, but by spring 1915 was driven out, and the May offensive at Gorlice and Tarnów let
+        without much of their supply. The Russian First Army forced the German Eighth Army to retreat after
+        Gumbinnen, but the Germans, under their new commanders Hindenburg and Ludendorff and shifted fast by
+        rail, then surrounded and destroyed the Second Army at Tannenberg on 26–30 August; its commander,
+        Samsonov, killed himself. Russia did better against Austria-Hungary in Galicia, where the fortress of
+        Przemyśl surrendered to it on 22 March 1915 after a long siege, but by spring 1915 it was driven out, and the May offensive at Gorlice and Tarnów let
         the Central Powers invade Russian Poland.""",
         date=when(1914, 8, 17, end=(1915, 5)), camera={"center": [22.0, 52.2], "zoom": 5.3},
         entities=[P(G, "Eighth Army: Hindenburg and Ludendorff"), P(RUS), P(AH),
@@ -308,7 +314,7 @@ def build() -> dict:
     st.state("r-galicia", line=_line(R_GALICIA))
     st.state("r-gorlice", line=_line(R_GORLICE))
     st.state("tannenberg", state="contested")
-    go("ru-1st", GUMBINNEN, start=(22.72, 54.62))
+    go("ru-1st", GUMBINNEN, start=(22.72, 54.62), label="Gumbinnen: the Germans pull back")
     go("ru-2nd", *R_RU2[1:], start=offset(OSTROLEKA, east=0, north=-10_000), state="destroyed", label="encircled at Tannenberg")
     go("de-8th", (21.4, 54.0), offset(TANNENBERG, east=10_000, north=-12_000), start=(22.3, 54.4), label="by rail", state="engaged")
     go("ru-galicia", *R_GALICIA[1:], start=offset(LUTSK, east=20_000, north=0), label="Galicia, 1914")
@@ -336,22 +342,23 @@ def build() -> dict:
     for u in ("ru-1st", "ru-2nd", "de-8th", "ru-galicia", "ah-galicia", "cp-gorlice"):
         st.hide(u)
     go("de-right", *R_TO_MARNE[1:], start=offset(SAINT_QUENTIN, east=0, north=6_000), state="engaged", label="the high-water mark")
-    go("bef", (3.3, 49.5), offset(MARNE, east=-2_000, north=-30_000), start=offset(COMPIEGNE, east=-20_000, north=40_000), state="engaged",
-       label="into the gap", kind="advance")
+    go("bef", (3.1, 48.85), offset(MARNE, east=-14_000, north=-4_000), start=(2.95, 48.72), state="engaged",
+       label="6–8 September: into the gap", kind="advance")
     go("fr-west", (2.5, 48.7), offset(MARNE, east=18_000, north=-26_000), start=offset(PARIS, east=-30_000, north=-5_000), kind="attack",
        label="the counter-offensive")
     st.hide("fr-lorraine")
 
     # 5 ── 13 September – November 1914
-    st.step("race-to-the-sea", "The Race to the Sea", "13 September – 30 November 1914", """
+    st.step("race-to-the-sea", "The Race to the Sea", "17 September – 22 November 1914", """
         After the Marne each side tried to turn the other's open flank, and every move north drew a matching move,
         so that the armies stretched the line towards the Channel in what was later called the Race to the Sea.
-        In October and November the First Battle of Ypres in Flanders stopped the last German bid for the ports.
+        The race ended in Flanders, where in the First Battle of Ypres, from 19 October to 22 November, French,
+        British and Belgian troops repulsed the German attacks.
         By the end of 1914 a continuous line of trenches ran from the Channel to the Swiss frontier. The Germans,
         who usually chose where to stand, held the better ground and most of France's coalfields; they had
         inflicted 230,000 more casualties than they suffered but had lost the quick victory they needed.""",
-        date=when(1914, 9, 13, end=(1914, 11, 30)), camera={"center": [3.6, 49.8], "zoom": 6.4},
-        entities=[P(G), P(FRA), P(GBR), ent("Race to the Sea", "Q250747", role="September–November 1914"),
+        date=when(1914, 9, 17, end=(1914, 11, 22)), camera={"center": [3.6, 49.8], "zoom": 6.4},
+        entities=[P(G), P(FRA), P(GBR), ent("Race to the Sea", "Q250747", role="17 September – 19 October 1914"),
                   ent("First Battle of Ypres", "Q853976", role="October–November 1914")])
     on("ypres", "r-race", "front-1914", "german-held")
     st.state("marne", state=None)
@@ -364,14 +371,14 @@ def build() -> dict:
     go("de-north", NOYON, (2.95, 50.3), offset(YPRES, east=18_000, north=-10_000), start=(3.55, 49.4), label="outflanking north")
     go("bef", (3.4, 49.5), (2.95, 50.1), offset(YPRES, east=-4_000, north=-6_000), label="to Flanders")
     st.hide("fr-west")
-    st.note(offset(YPRES, east=-35_000, north=25_000), "Ypres: the last bid for the Channel ports", "clash")
+    st.note(offset(YPRES, east=-35_000, north=25_000), "Ypres, October–November: German attacks repulsed", "clash")
 
     # 6 ── November 1914 – January 1915
     st.step("ottoman-fronts", "The Ottoman Empire joins in", "November 1914 – January 1915", """
         The Ottoman Empire threatened Russia's Caucasus provinces and Britain's route to India through the Suez
         Canal. In December 1914 Enver Pasha attacked the Russians in the mountains in winter, with 100,000 men, and
-        lost 86 per cent of them at Sarikamish. In Mesopotamia the British opened a campaign in November 1914 at
-        the head of the Gulf. The Ottomans and Germans also invaded Persia in December, to cut Russian and
+        lost 86 per cent of them at Sarikamish. In Mesopotamia the British landed at Fao in 1914 and
+        advanced to Basra to secure the oil fields in nearby Persia. The Ottomans and Germans also invaded Persia in December, to cut Russian and
         British access to the oil at Baku, and the Canal was defended in 1915 and 1916.""",
         date=when(1914, 11, end=(1915, 1)), camera={"center": [43.0, 35.5], "zoom": 5.0},
         entities=[P(OTT, "Enver Pasha, supreme commander"), P(RUS, "Caucasus front"), P(GBR, "Mesopotamia and Suez"),
@@ -379,6 +386,7 @@ def build() -> dict:
     on("erzurum", "sarikamish", "basra", "suez", "constantinople", "r-sarikamish", "r-basra")
     st.state("r-sarikamish", line=_line(R_SARIKAMISH))
     st.state("r-basra", line=_sea(R_BASRA))
+    off("r-race")
     st.state("sarikamish", state="contested")
     go("tr-3rd", *R_SARIKAMISH[1:], start=offset(ERZURUM, east=-6_000, north=-4_000), state="destroyed", label="Enver's winter attack")
     st.put("ru-caucasus", at=offset(SARIKAMISH, east=10_000, north=6_000))
@@ -391,15 +399,18 @@ def build() -> dict:
     st.step("gallipoli", "Gallipoli", "19 February 1915 – 9 January 1916", """
         Britain, France and Russia tried to knock the Ottoman Empire out of the war by taking the Turkish straits
         and exposing Constantinople to bombardment. In March 1915 the Allied fleet failed to force the Dardanelles,
-        and on 25 April troops landed on the Gallipoli peninsula, the Australians and New Zealanders on the Aegean
-        coast and British and French at the tip. After eight months and about 250,000 casualties on each side the
+        and on 25 April troops landed on the Gallipoli peninsula: the Australians and New Zealanders on the Aegean
+        coast and the British at the tip, at Helles, while the French made a diversionary landing on the Asian
+        shore before joining the British at Helles. After eight months and about 250,000 casualties on each side the
         land campaign was abandoned in January 1916. It made Mustafa Kemal's name and has a place in Turkish and
         Anzac memory.""",
         date=when(1915, 2, 19, end=(1916, 1, 9)), camera={"center": [26.4, 40.2], "zoom": 8.2},
         entities=[P(OTT, "defenders of the straits"), P(GBR, "naval and land attack"), P(FRA), ent("Gallipoli campaign", "Q164983", role="Ottoman victory")])
     on("gallipoli-site", "r-dardanelles", "canakkale")
     st.state("r-dardanelles", line=_sea(R_FLEET_DARD))
-    go("allied-fleet", *R_FLEET_DARD[1:], start=offset(MUDROS, east=-8_000, north=3_000), kind="sail", label="March 1915: the narrows")
+    off("r-sarikamish", "r-basra")
+    st.state("sarikamish", state=None)
+    go("allied-fleet", *R_FLEET_DARD[1:], start=offset(MUDROS, east=-8_000, north=3_000), kind="sail", label="18 March 1915: repulsed at the narrows")
     go("anzac", offset(ANZAC, east=-15_000, north=-8_000), ANZAC, start=offset(MUDROS, east=2_000, north=-4_000), kind="landing",
        label="25 April: landing")
     go("helles", offset(HELLES, east=-12_000, north=-6_000), offset(HELLES, east=-1_500, north=500), start=offset(MUDROS, east=2_000, north=4_000), kind="landing",
@@ -436,9 +447,11 @@ def build() -> dict:
 
     # 9 ── December 1915 – August 1916
     st.step("kut-hejaz", "Kut, the Hejaz and Romani", "December 1915 – August 1916", """
-        In Mesopotamia a British Indian force advancing up the Tigris was besieged at Kut, 160 kilometres south
-        of Baghdad, from 7 December 1915. About 13,000 men surrendered on 29 April 1916, and the survivors were
-        marched to camps in Anatolia, with many dying on the way; it has been called the Allies' worst defeat of the war.
+        In Mesopotamia a British Indian division that had advanced up the Tigris fell back from Ctesiphon to
+        Kut, 160 kilometres south of Baghdad, and was besieged there from 7 December 1915. It surrendered on 29
+        April 1916; around 13,000 soldiers were taken prisoner, and many died on the march into captivity at
+        Aleppo and in Anatolia. The historian Christopher Catherwood has called it the worst defeat of the Allies
+        in the war.
         In June 1916 Sharif Hussein began the Arab Revolt with the Battle of Mecca and declared the Kingdom of the
         Hejaz. In August a German and Ottoman force that tried to approach the Suez Canal was beaten at Romani, and
         the British advanced across Sinai.""",
@@ -474,11 +487,12 @@ def build() -> dict:
         date=when(1916, 2, 21, end=(1916, 12, 18)), camera={"center": [3.9, 49.7], "zoom": 7.0},
         entities=[P(G, "attacked at Verdun"), P(FRA, "defended Verdun"), P(GBR, "the Somme offensive"),
                   ent("Battle of Verdun", "Q130847", role="21 February – 18 December 1916"),
-                  ent("Battle of the Somme", "Q132568", role="1 July – 17 November 1916")])
+                  ent("Battle of the Somme", "Q132568", role="1 July – 18 November 1916")])
     on("verdun", "somme", "front-1914")
     st.state("verdun", state="contested")
     st.state("somme", state="contested")
     st.state("kut", state=None)
+    st.state("romani", state=None)
     st.state("r-kut", active=False)
     st.state("r-sinai", active=False)
     st.put("de-verdun", start=offset(VERDUN, east=22_000, north=10_000), move="attack", at=offset(VERDUN, east=6_000, north=2_000),
@@ -496,7 +510,8 @@ def build() -> dict:
     st.step("jutland", "Jutland", "31 May – 1 June 1916", """
         The German High Seas Fleet put to sea hoping to lure part of the British Grand Fleet into a trap, using
         Franz Hipper's battlecruisers as bait and submarines laid across the likely approaches. British signal
-        intelligence gave the plan away, and Admiral Jellicoe sailed with the whole Grand Fleet to meet Beatty.
+        intercepts showed that a major fleet operation was likely, and Admiral Jellicoe sailed with the Grand
+        Fleet to meet Beatty's battlecruisers.
         Off Denmark's Jutland coast the two fleets fought three engagements amid much manoeuvring. It was the
         biggest naval battle of the war and the only full clash of battleships. The Germans inflicted more damage
         than they took, but the High Seas Fleet was afterwards confined to port.""",
@@ -530,6 +545,8 @@ def build() -> dict:
     st.state("r-romania", line=_line(R_ROMANIA))
     st.state("brusilov-gains", area=BRUSILOV_GAINS)
     st.state("romania-1916", area=ROMANIA_1916)
+    off("r-ru1", "r-ru2", "r-galicia", "r-gorlice")
+    st.state("tannenberg", state=None)
     st.state("jutland-site", active=False)
     st.state("r-gf", active=False)
     st.state("r-hsf", active=False)
@@ -544,20 +561,21 @@ def build() -> dict:
     st.step("revolution-us", "Revolution in Russia, America in the war", "January 1917 – March 1918", """
         Germany's unrestricted submarine campaign in early 1917 cost American lives and ships, and on 6 April the
         United States declared war as an Associated Power. It had under 300,000 men then, but 667,000 reached France
-        by June 1918 and 2 million by November, held back by Pershing until they could fight as their own army. In
+        by June 1918 and 2 million by the end of November, held back by Pershing until they could fight as their own army. In
         Russia the Tsar abdicated in March 1917, the Bolsheviks took power in November and arranged an armistice in
         December. When German troops marched on across Ukraine, they accepted the Treaty of Brest-Litovsk on 3
         March 1918, which gave up vast lands in the west.""",
         date=when(1917, 1, end=(1918, 3, 3)), camera={"center": [10.0, 50.0], "zoom": 3.0},
-        entities=[P(USA, "declared war 6 April 1917"), P(("Russian Republic", "Q139319"), "March–November 1917"),
+        entities=[P(USA, "declared war 6 April 1917"), P(("Russian Republic", "Q139319"), "proclaimed September 1917, overthrown November"),
                   P(("Russian Soviet Federative Socialist Republic", "Q2184"), "Bolshevik government"),
                   ent("Treaty of Brest-Litovsk", "Q122371", role="3 March 1918")])
     on("brest-litovsk", "r-aef", "ceded-1918")
     st.state("r-aef", line=_sea(R_AEF))
     st.state("ceded-1918", area=CEDED_1918)
+    off("r-brusilov-n", "r-brusilov-s", "r-romania", "brusilov-gains", "east-1915")
     for u in ("ru-sw-n", "ru-sw-s", "ro-army", "de-9th", "ru-galicia", "ru-1st", "de-8th", "cp-gorlice", "ah-galicia"):
         st.hide(u)
-    go("aef-convoy", *R_AEF[1:], start=offset(NEW_YORK, east=10_000, north=0), kind="sail", label="1917–18: to France")
+    go("aef-convoy", *R_AEF[1:], start=offset(NEW_YORK, east=10_000, north=0), kind="sail", label="1917–18: troopships to France")
     st.note(offset(PETROGRAD, east=-150_000, north=-60_000), "March 1917: troops refuse to fire; the Tsar abdicates", "event")
 
     # 14 ── March – December 1917
@@ -565,8 +583,8 @@ def build() -> dict:
         Reorganised after Kut, British imperial forces took Baghdad on 11 March 1917. Further west the Egyptian
         Expeditionary Force, which had crossed Sinai after Romani, was halted at Gaza in March and April by German
         and Ottoman troops. At the end of October General Allenby won at Beersheba, defeated two Ottoman armies
-        within weeks at Mughar Ridge, and took Jerusalem early in December. The Ottoman command was reshuffled,
-        Falkenhayn giving way to Liman von Sanders.""",
+        within weeks at Mughar Ridge, and took Jerusalem early in December. In March 1918 Falkenhayn, blamed
+        for the defeats at Gaza and Jerusalem, gave way to Liman von Sanders as the Ottoman commander in Palestine.""",
         date=when(1917, 3, end=(1917, 12)), camera={"center": [40.5, 32.0], "zoom": 4.9},
         entities=[P(GBR, "Allenby; Mesopotamia"), P(OTT, "Yildirim Army Group"),
                   ent("Capture of Baghdad (1917)", "Q2665637", role="8–11 March 1917"),
@@ -590,8 +608,9 @@ def build() -> dict:
         Near Kobarid, Austro-Hungarian forces reinforced by German units broke into the Italian line on the Isonzo,
         using stormtrooper infiltration and poison gas, and routed the Italian Second Army. The rest of the Italian
         army fell back 150 kilometres to the Piave. Its strength dropped from 1,800,000 men to 1,000,000, and
-        Prime Minister Boselli's government fell. On the Piave the Italians, helped by Allied divisions, held the
-        line for the winter.""",
+        Prime Minister Boselli's government fell. Six French and five British divisions were sent to Italy but
+        held back on the Mincio, behind the Piave; the Italians repelled the last Austro-German push, from 15
+        November to 23 December, at Monte Grappa and held the Piave line.""",
         date=when(1917, 10, 24, end=(1917, 11, 19)), camera={"center": [12.9, 46.0], "zoom": 7.4},
         entities=[P(ITA, "the Second Army routed"), P(AH, "with German units"), P(G, "stormtroopers and gas"),
                   ent("Battle of Caporetto", "Q242644", role="the Twelfth Battle of the Isonzo")])
@@ -610,10 +629,10 @@ def build() -> dict:
 
     # 16 ── 21 March – July 1918
     st.step("spring-offensive", "The German spring offensive", "21 March – 18 July 1918", """
-        With Russia out of the war, Ludendorff gambled on a final blow in the west before American strength
-        arrived. Operation Michael opened on 21 March 1918 against the British near Saint-Quentin and advanced 60
-        kilometres, an unprecedented distance, before running out of supplies across shell-torn ground, for
-        Germany had no tanks or motor transport to follow up. Operation Georgette then aimed at the Channel ports,
+        With Russia out of the war and American troops pouring in, the Central Powers knew they could not win a long war,
+        and Ludendorff planned a final quick offensive in the west. Operation Michael opened on 21 March 1918 against the British near Saint-Quentin and advanced 60
+        kilometres, an unprecedented distance, before it was halted: lacking tanks or motorised artillery, and
+        with supplies hauled ever further across shell-torn ground, the Germans could not consolidate their gains. Operation Georgette then aimed at the Channel ports,
         and Blücher and Yorck pressed towards Paris. On 15 July Germany attacked on the Marne to encircle Reims,
         and the counter-attack that answered it started the Allied victory.""",
         date=when(1918, 3, 21, end=(1918, 7, 18)), camera={"center": [3.4, 49.9], "zoom": 7.0},
@@ -629,7 +648,7 @@ def build() -> dict:
     st.state("italy-lost", active=False)
     st.state("ceded-1918", active=False)
     go("de-west", (3.2, 49.85), offset(AMIENS, east=30_000, north=0), start=offset(SAINT_QUENTIN, east=18_000, north=2_000), kind="attack",
-       label="Michael: 60 km in a fortnight")
+       label="Michael: a 60 km advance")
     go("de-marne", (3.55, 49.2), offset(MARNE_1918, east=-5_000, north=-3_000), start=offset(SOISSONS, east=15_000, north=4_000), kind="attack",
        label="15 July: Reims")
     go("de-georgette", (2.8, 50.55), offset(CALAIS, east=45_000, north=-35_000), start=offset(LILLE, east=-6_000, north=0), kind="attack",
@@ -665,8 +684,8 @@ def build() -> dict:
     # 18 ── 15 September – 11 November 1918
     st.step("collapse-armistice", "The collapse of the Central Powers", "15 September – 11 November 1918", """
         The Macedonian front broke first: after the Vardar offensive and the victory at Dobro Pole from 15
-        September, French, Serbian and Greek armies reached Skopje, and Bulgaria signed at Salonica on 29-30
-        September. In Palestine Allenby's victory at Megiddo from 19 September opened the way to Damascus, to
+        September, French, Serbian and Greek armies reached Skopje, and Bulgaria signed an armistice at
+        Salonica late on 29 September, in force the next day. In Palestine Allenby's victory at Megiddo from 19 September opened the way to Damascus, to
         which the Arab forces came too, and the Ottomans signed at Mudros on 30 October. At Vittorio Veneto the
         Italians shattered the Austro-Hungarian army from 24 October, and an armistice followed at Villa Giusti
         on 3 November. In Germany the sailors' revolt at Kiel spread, a republic was proclaimed on 9 November and
@@ -689,7 +708,8 @@ def build() -> dict:
     go("salonica-army", DOBRO_POLE, SKOPJE, start=offset(SALONICA, east=-3_000, north=6_000), kind="attack", label="Vardar offensive")
     go("egy-force", (35.0, 32.4), MEGIDDO, (35.3, 32.7), offset(DAMASCUS, east=-6_000, north=-8_000), start=offset(JERUSALEM, east=-6_000, north=-4_000),
        label="Megiddo and the road to Damascus")
-    go("arab-army", *R_ARAB[1:-1], offset(DAMASCUS, east=-3_000, north=-12_000), start=offset(MECCA, east=-5_000, north=8_000), label="the northern Arab army")
+    go("arab-army", (36.0, 31.6), DARAA, offset(DAMASCUS, east=-3_000, north=-12_000), start=offset(MAAN, east=-17_000, north=-17_000),
+       label="the Arab Northern Army, by Daraa")
     go("it-final", VITTORIO_VENETO, UDINE, offset(TRIESTE, east=-8_000, north=6_000), start=(12.3, 45.78), kind="advance", label="Vittorio Veneto")
     st.hide("allies-west")
     st.hide("aef-west")
@@ -793,7 +813,7 @@ def build() -> dict:
         march("r-gorlice", "Gorlice–Tarnów, May 1915", "central", _line(R_GORLICE)),
         march("r-race", "Race to the Sea", "central", _line(R_RACE)),
         march("r-sarikamish", "Enver's winter attack", "central", _line(R_SARIKAMISH)),
-        march("r-basra", "Landing at Basra", "allies", _sea(R_BASRA), kind="voyage"),
+        march("r-basra", "Fao landing and advance to Basra", "allies", _sea(R_BASRA), kind="voyage"),
         march("r-dardanelles", "Allied fleet, March 1915", "allies", _sea(R_FLEET_DARD), kind="voyage"),
         march("r-kut", "Advance on Kut", "allies", _line(R_KUT)),
         march("r-sinai", "Across Sinai", "allies", _line(R_SINAI)),
@@ -836,16 +856,15 @@ def build() -> dict:
             "United States in 1917. This map follows the war in eighteen steps, from front to front. The routes, army "
             "positions and shaded areas are reconstructions."
         ),
-        outcome="The Allies won. Germany asked for an armistice on 11 November 1918, after Bulgaria, the Ottoman Empire and Austria-Hungary had already given up, and the Habsburg monarchy disintegrated.",
+        outcome="The Allies won. Germany signed an armistice on 11 November 1918, after Bulgaria, the Ottoman Empire and Austria-Hungary had already given up, and the Habsburg monarchy disintegrated.",
         uncertainty=(
             "Every route, army position and shaded area is a reconstruction drawn through towns the sources name: the "
             "German advance through Belgium, the retreat to the Aisne, the Race to the Sea, the Russian and German "
             "movements in East Prussia, Galicia and at Gorlice, the Tigris, Sinai and Palestine marches, the Arab army's "
-            "path to Damascus, and the American crossing, whose port is not given in the sources used. The front lines "
+            "path to Damascus, and the American crossing, whose ports are not named. The front lines "
             "are bands through named places, not surveyed trenches, and the regions of ground held or lost are schematic. "
-            "The sources differ on dates: the Marne is 5–12 September in its article and 8–12 in Wikidata; Tannenberg is "
-            "26–30 August in the article and 23–30 in Wikidata; the Brusilov offensive began on 4 June by the article and "
-            "22 May by Wikidata. The Anzac landing point is conjectural."
+            "The Anzac landing point is conjectural. The Kut garrison is given as 8,000 strong, and as 11,000 soldiers "
+            "plus cavalry when it reached Kut; around 13,000 were taken prisoner at the surrender."
         ),
         legend=[
             {"swatch": "#1d4ed8", "label": "Allied route, army or ground (reconstructed)", "style": "line"},
@@ -862,6 +881,11 @@ def build() -> dict:
             {"title": "Siege of Kut — Wikipedia", "url": "https://en.wikipedia.org/wiki/Siege_of_Kut", "kind": "web"},
             {"title": "Battle of Megiddo (1918) — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Megiddo_(1918)", "kind": "web"},
             {"title": "Battle of Vittorio Veneto — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Vittorio_Veneto", "kind": "web"},
+            {"title": "Siege of Przemyśl — Wikipedia", "url": "https://en.wikipedia.org/wiki/Siege_of_Przemy%C5%9Bl", "kind": "web"},
+            {"title": "Race to the Sea — Wikipedia", "url": "https://en.wikipedia.org/wiki/Race_to_the_Sea", "kind": "web"},
+            {"title": "First Battle of Ypres — Wikipedia", "url": "https://en.wikipedia.org/wiki/First_Battle_of_Ypres", "kind": "web"},
+            {"title": "Mesopotamian campaign — Wikipedia", "url": "https://en.wikipedia.org/wiki/Mesopotamian_campaign", "kind": "web"},
+            {"title": "Armistice of Salonica — Wikipedia", "url": "https://en.wikipedia.org/wiki/Armistice_of_Salonica", "kind": "web"},
         ],
         sides=[
             {"id": "allies", "name": "The Allies", "color": "#1d4ed8",
@@ -913,7 +937,7 @@ def build() -> dict:
             {"id": "ru-sw-s", "side": "allies", "kind": "army", "label": "Brusilov, Bukovina"},
             {"id": "ro-army", "side": "allies", "kind": "army", "label": "Romanian army"},
             {"id": "de-9th", "side": "central", "kind": "army", "label": "German Ninth Army"},
-            {"id": "aef-convoy", "side": "allies", "kind": "fleet", "label": "American troop convoys"},
+            {"id": "aef-convoy", "side": "allies", "kind": "fleet", "label": "American troopships"},
             {"id": "mesopotamia-force", "side": "allies", "kind": "army", "label": "Mesopotamian force"},
             {"id": "tr-palestine", "side": "central", "kind": "army", "label": "Ottoman armies in Palestine"},
             {"id": "de-ah-caporetto", "side": "central", "kind": "army", "label": "Austro-German army"},
@@ -921,7 +945,7 @@ def build() -> dict:
             {"id": "de-marne", "side": "central", "kind": "army", "label": "German attack on the Marne"},
             {"id": "de-georgette", "side": "central", "kind": "army", "label": "German attack, Flanders"},
             {"id": "allies-west", "side": "allies", "kind": "army", "label": "British, French and Dominion armies"},
-            {"id": "aef-west", "side": "allies", "kind": "army", "label": "American First Army"},
+            {"id": "aef-west", "side": "allies", "kind": "army", "label": "American Expeditionary Forces"},
             {"id": "salonica-army", "side": "allies", "kind": "army", "label": "Allied army from Salonica"},
             {"id": "it-final", "side": "allies", "kind": "army", "label": "Italian offensive"},
         ],

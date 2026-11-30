@@ -68,8 +68,8 @@ REACHED = [
 ]
 INTENSITY = [0.3, 0.45, 0.55, 0.85, 0.95, 0.8, 0.75, 0.6, 0.6, 0.7, 0.55, 0.5, 0.35, 0.35, 0.3]
 MORTALITY = {
-    3: {"constantinople": (None, "Procopius: 10,000 a day at the peak; some moderns say 5,000")},
-    4: {"constantinople": (None, "about a fifth of the city (up to 40% on one view)")},
+    3: {"constantinople": (None, "Procopius: 10,000 a day at the peak; some moderns say up to 5,000")},
+    4: {"constantinople": (None, "about a fifth of the city (perhaps 40% on one view)")},
 }
 
 
@@ -89,12 +89,27 @@ def _hulls(places, buffer_km):
     return merge_rings(*[hull_region(pts, buffer_km if len(pts) > 1 else buffer_km * 0.8, max_points=20) for pts in clusters.values()])
 
 
-RED_SEA = route((38.72, 14.13), (39.5, 15.4), (38.2, 19.0), (35.6, 24.0), (33.6, 27.7), (32.55, 29.95), (32.6, 31.05), sea=True)
-NILE_SEA = route((29.8925, 31.1975), (28.2, 35.6), (26.6, 36.4), (25.8, 38.2), (26.2, 40.0), (27.5, 40.6), (28.976, 41.012), sea=True)
+# Red Sea: offshore of the Eritrean and Sudanese coasts, through the Strait of Gubal and the Gulf of Suez;
+# the last leg, Suez to Pelusium, is overland (the Canal of the Pharaohs, if open, ran further west).
+RS_PTS = [(38.72, 14.13), (39.6, 15.7), (40.0, 17.0), (38.8, 19.0), (38.1, 21.5), (36.4, 24.0), (34.9, 26.3),
+          (34.05, 27.7), (33.35, 28.3), (32.85, 29.05), (32.53, 29.6), (32.55, 29.95), (32.6, 31.05)]
+RED_SEA = route(*RS_PTS, sea=True)
+RED_SEA_A = route(*RS_PTS[:4], sea=True)
+# Aegean to the Sea of Marmara through the Dardanelles, north of Marmara Island.
+DARD = [(26.0, 39.97), (26.19, 40.02), (26.39, 40.13), (26.4, 40.2), (26.68, 40.375), (26.85, 40.45), (27.25, 40.56),
+        (27.42, 40.72), (27.9, 40.85)]
+NILE_PTS = [(29.8925, 31.1975), (28.2, 35.6), (26.6, 36.4), (26.15, 37.25), (25.7, 37.6), (25.75, 38.3), (25.6, 39.4),
+            *DARD, (28.976, 41.012)]
+NILE_SEA = route(*NILE_PTS, sea=True)
 LEVANT = route((32.6, 31.05), (34.4581, 31.5129), (35.9, 32.27), (36.1817, 36.2047))
 PERSIA = route((36.1817, 36.2047), (38.0, 36.0), (40.0, 35.3), (42.5, 34.3), (44.5808, 33.0936))
-WEST = route((28.976, 41.012), (27.5, 40.6), (26.4, 40.2), (25.6, 39.4), (24.0, 37.2), (23.0, 35.5), (18.0, 36.8), (12.0, 37.4), (11.0, 37.1), (10.3235, 36.8526),
-             (9.0, 38.3), (7.8, 40.5), (7.8, 42.5), (5.5, 43.0), (4.63, 43.55), sea=True)
+# West: out through the Dardanelles, round the Peloponnese west of Crete, south of Sicily, into the Gulf of
+# Tunis past Zembra, then out again south-west of Sardinia and up to the Rhone mouth.
+WEST_A_PTS = [(28.976, 41.012), *reversed(DARD), (25.6, 39.4), (24.0, 37.2), (23.0, 35.5), (18.0, 36.8), (15.0, 36.45),
+              (12.5, 37.25), (11.1, 37.3), (10.7, 37.2), (10.5, 36.95), (10.3235, 36.8526)]
+WEST_B_PTS = [(10.55, 37.2), (9.0, 38.3), (8.1, 38.8), (7.8, 40.5), (7.8, 42.5), (5.5, 43.0), (4.63, 43.55)]
+WEST_A = route(*WEST_A_PTS, sea=True)
+WEST = route(*WEST_A_PTS, *WEST_B_PTS, sea=True)
 
 
 
@@ -127,44 +142,46 @@ def build() -> dict:
 
     # 1
     st.step("origins", "Where the plague came from", "541", """
-        Several sixth-century writers put the origin of the great plague in Africa. Jacob of Edessa says it began
-        in Kush, south of Egypt, in 541-542, and Evagrius and John of Ephesus place it on Egypt's southern border
-        and in Himyar in Yemen. Procopius, by contrast, saw it first at Pelusium. Ancient DNA instead points to the
-        Tian Shan far to the east. The map follows the African tradition, with a Red Sea sea-lane to Egypt, where
-        an alliance between Aksum and the Romans linked the two shores.""",
+        Several early sources put the origin of the great plague in Africa. Jacob of Edessa, who died in 708, says
+        it began in Kush (Nubia), south of Egypt, in 541-542; Evagrius places it in Nubia on Egypt's border, and
+        John of Ephesus, as Michael the Syrian relays him, in Kush and in Himyar in Yemen. Procopius says it began
+        at Pelusium. Ancient DNA instead points to the Tian Shan far to the east. For the African tradition, Peter
+        Sarris argues that the geopolitical context, with an Aksumite-Roman alliance against Himyar and Persia,
+        was arguably the crucial prerequisite for the plague's passage from Africa to Byzantium.""",
         date=when(541), camera={"center": [38.0, 24.0], "zoom": 4.0},
         entities=[ent("Plague of Justinian", "Q821711", role="the first outbreak of the pandemic"),
                   ent("Kingdom of Aksum", "Q139377", role="allied with Rome; hit by the plague", show=True),
                   ent("Evagrius Scholasticus", "Q365678", role="places it in Nubia")])
-    st.put("ship-red-sea", at=[38.2, 19.0])
-    st.state("r-origin", active=True, line=_line(RED_SEA[:4]))
+    st.put("ship-red-sea", at=[38.8, 19.0])
+    st.state("r-origin", active=True, line=_line(RED_SEA_A))
     spread(0)
 
     # 2
     st.step("pelusium", "Pelusium, 541", "541", """
         Procopius, the Byzantine historian who lived through the plague, says it first showed itself at Pelusium,
-        a frontier city on the eastern edge of the Nile delta, and from there ran west to Alexandria and east into
-        Palestine. His account, cast in the manner of Thucydides on the plague of Athens, describes fevers,
-        swellings in the groin, armpits and behind the ears, delirium and coma. The Egyptian dating fits the
-        epitaphs of Palestine, which also point to 541.""",
+        a frontier city on the eastern edge of the Nile delta, and from there spread to Alexandria. An arrival from
+        the Red Sea fits his account, perhaps by ship-borne rats if the Canal of the Pharaohs was still open. He
+        describes sufferers with delusions, nightmares, fevers, swellings in the groin, armpits and behind the
+        ears, and coma or death. The Egyptian dating fits the epitaphs of Palestine, which also point to 541.""",
         date=when(541), camera={"center": [33.5, 30.5], "zoom": 5.4},
         entities=towns(1) + [ent("Procopius of Caesarea", "Q186153", role="eyewitness historian"), ent("Byzantine Empire", "Q12544", show=True)])
-    st.put("ship-red-sea", move="spread", via=[(35.6, 24.0), (33.6, 27.7)], at=[32.55, 29.95], mlabel="conjectural Red Sea route")
+    st.put("ship-red-sea", move="spread", via=RS_PTS[4:11], at=[32.55, 29.95], mlabel="conjectural Red Sea route")
     conj()
     st.state("r-origin", line=_line(RED_SEA))
     spread(1)
 
     # 3
     st.step("alexandria", "Alexandria and the grain ships", "541", """
-        From Pelusium the plague passed to Alexandria, the great port from which Egypt's grain went to the capital.
-        Contemporaries believed that infected rats on the grain ships carried it to Constantinople, and the sea
-        lane drawn here follows that account, though the route itself is inferred. Egypt was the empire's granary,
-        so a plague in its ports was also a plague in the supply line of the city that Justinian ruled from.""",
+        From Pelusium the plague passed to Alexandria. According to contemporary sources, infected rats on grain
+        ships arriving from Egypt were thought to have carried it to Constantinople; the course those ships took
+        is inferred. The capital imported a great deal of its grain from Egypt, where rats and fleas were a
+        significant pest, so a plague in Egypt was also a plague in the supply line of the city that Justinian
+        ruled from.""",
         date=when(541), camera={"center": [30.0, 35.0], "zoom": 4.6},
         entities=towns(2) + [ent("Justinian I", "Q41866", role="emperor, 527-565")])
     st.hide("ship-red-sea")
     st.put("grain-ship", at=[29.9, 31.5])
-    st.put("grain-ship", move="spread", via=[(28.2, 35.6), (26.6, 36.4), (25.8, 38.2), (26.2, 40.0)], at=[27.5, 40.6], mlabel="grain ships (conjectural track)")
+    st.put("grain-ship", move="spread", via=NILE_PTS[1:-2], at=[27.9, 40.85], mlabel="grain ships (conjectural track)")
     conj()
     st.state("r-sea", active=True, line=_line(NILE_SEA))
     spread(2)
@@ -172,10 +189,11 @@ def build() -> dict:
     # 4
     st.step("constantinople", "Constantinople, 542", "542", """
         By 542 the plague had reached Constantinople, the capital, which received so much grain from Egypt.
-        Procopius wrote that at its worst 10,000 people died in a day, a figure he borrowed in form from
-        Thucydides and which is doubted; some modern writers use 5,000. Bodies were piled unburied, funerals were
-        neglected, and the whole city smelled of the dead. Later estimates put the loss at about a fifth of the
-        city's people, or up to two-fifths on another view.""",
+        In a passage closely modelled on Thucydides, Procopius wrote that at its peak 10,000 people died there in
+        a day, a figure whose accuracy is in question; some modern scholars believe up to 5,000 a day. He noted
+        that with no room to bury them, bodies were left stacked in the open, funeral rites went unattended, and
+        the whole city smelled of the dead. The epidemic is estimated to have killed about a fifth of the city's
+        people, or perhaps two-fifths on one view.""",
         date=when(542), camera={"center": [29.0, 41.0], "zoom": 6.2},
         entities=towns(3, {"constantinople": "capital; about a fifth died"}) + [ent("Byzantine Empire", "Q12544", show=True)])
     st.hide("grain-ship")
@@ -195,10 +213,10 @@ def build() -> dict:
 
     # 6
     st.step("syria", "Syria and Antioch", "542", """
-        The plague soon filled Syria. Evagrius Scholasticus, a child in Antioch at the time, caught it and had the
-        buboes, but lived; over the following outbreaks of his life he lost his wife, a daughter and her child,
-        other children, most of his servants and people of his country estate. John of Ephesus, writing in Syriac,
-        is the other eyewitness of its ravages. The track from Egypt up the Levantine coast is reconstructed.""",
+        The plague reached Syria. Evagrius Scholasticus, a child in Antioch at the time, caught it and had the
+        buboes, but lived; over the disease's four returns in his lifetime he lost his wife, a daughter and her
+        child, other children, most of his servants and people of his country estate. John of Ephesus, writing in
+        Syriac, left the other first-hand report of its ravages.""",
         date=when(542), camera={"center": [35.5, 34.0], "zoom": 5.4},
         entities=towns(5, {"antioch": "Evagrius' city"}) + [ent("Evagrius Scholasticus", "Q365678", role="caught it as a child"), ent("John of Ephesus", "Q718607", role="eyewitness")])
     st.state("r-east", active=True, line=_line(LEVANT[:2]))
@@ -211,10 +229,9 @@ def build() -> dict:
     # 7
     st.step("palestine", "Palestine, Jerash and Gaza", "542", """
         Greek epitaphs from Byzantine Palestine and Arabia support the traditional dating of the first outbreak
-        to 541, and one scholar notes a rise in Christian epitaphs in the 540s, especially around Gaza and the
-        Negev. At Jerash, in what is now Jordan, archaeologists have found a mass grave of plague victims. The
-        evidence of graves and inscriptions is firmer than any chronicle account of how the disease crossed this
-        country.""",
+        to 541. Nancy Benovitz notes a spike in Christian epitaphs in the 540s, especially around Gaza and the
+        Negev, which she reads as a possible memorial response to the plague. At Jerash, in what is now Jordan,
+        a mass grave of the pandemic's victims has been found.""",
         date=when(542), camera={"center": [35.2, 31.8], "zoom": 6.4},
         entities=towns(6, {"jerash": "mass grave of victims"}))
     st.hide("caravan-levant")
@@ -224,69 +241,69 @@ def build() -> dict:
     st.step("himyar", "Southern Arabia", "543", """
         The plague also touched the Arabian peninsula. A Sabaic inscription of 543 tells how Abraha, the Ethiopian
         ruler of Himyar, repaired the Ma'rib dam after sickness and death had struck the local community, and the
-        plague may be documented there. The dam text does not name the disease, so Ma'rib is a probable rather
-        than certain outbreak. Aksum is also recorded as hit, in the Chronicle of Seert.""",
+        plague may be documented there. The inscription speaks only of sickness and death, so Ma'rib is a
+        possible rather than a certain outbreak. The Chronicle of Seert records that Aksum was also hit.""",
         date=when(543), camera={"center": [43.0, 17.0], "zoom": 4.9},
         entities=[ent("Himyarite Kingdom", "Q289577", role="Abraha repaired the Ma'rib dam"), ent("Kingdom of Aksum", "Q139377", role="also struck")])
     spread(7)
 
     # 9
     st.step("persia", "The Sasanian Empire", "543", """
-        The Sasanian Empire, Rome's rival, was also devastated, though its outbreak seems to have come later than
-        the Roman one, in spite of Persia's closer trade with Central Asia and India. That sequence is one of the
-        arguments for an African, not Asian, entry into the Mediterranean. The sources used here give no dates
-        for individual Persian cities, so Ctesiphon is placed schematically; Khosrow I was shah.""",
+        The Sasanian Empire, Rome's rival, was among the lands worst afflicted, though its outbreak came later
+        than the Roman one, in spite of Persia's closer trade links with Central Asia and India. That sequence is
+        one of the arguments for an African, not Asian, entry into the Mediterranean. Khosrow I was shah.""",
         date=when(543), camera={"center": [42.0, 34.0], "zoom": 4.9},
-        entities=[ent("Sasanian Empire", "Q83891", role="struck later than Rome", show=True), ent("Khosrow I", "Q207381", role="shah")] + towns(8))
+        entities=[ent("Sasanian Empire", "Q83891", role="struck later than Rome", show=True), ent("Khosrow I", "Q207381", role="shah")] + towns(8, {"ctesiphon": "outbreak conjectural"}))
     st.state("r-persia", active=True, line=_line(PERSIA))
     spread(8)
 
     # 10
     st.step("west", "Africa and Italy", "543", """
-        By 543 the plague had spread to every corner of Justinian's empire and, with the Mediterranean sea-lanes,
-        reached the western provinces. The war of reconquest was at its height, and the Ostrogoths, who held Italy
-        and had been struggling, were given a new lease of life. The Byzantines, who had nearly retaken Italy
-        and the western coast, were weakened at a critical moment. Carthage and Rome are marked conjecturally.""",
+        By 543 the plague had spread to every corner of Justinian's empire, and to port cities around the
+        Mediterranean. As it spread, the struggling Goths in Italy were reinvigorated and their conflict with
+        Constantinople entered a new phase. The Byzantines, whose armies had nearly retaken all of Italy and the
+        western Mediterranean coast, were weakened at a critical point.""",
         date=when(543), camera={"center": [14.0, 38.5], "zoom": 4.2},
-        entities=towns(9) + [ent("Ostrogothic Kingdom", "Q583038", role="revived by the plague", show=True), ent("Byzantine Empire", "Q12544", show=True)])
-    st.put("west-ship", at=[26.4, 40.2])
-    st.put("west-ship", move="spread", via=[(24.0, 37.2), (18.0, 36.8), (11.0, 37.1)], at=[10.5, 37.2], mlabel="conjectural sea route")
+        entities=towns(9, {"carthage": "outbreak conjectural", "rome": "outbreak conjectural (recorded in 590)"}) + [ent("Ostrogothic Kingdom", "Q583038", role="Goths reinvigorated as the plague spread", show=True), ent("Byzantine Empire", "Q12544", show=True)])
+    st.put("west-ship", at=[26.39, 40.13])
+    st.put("west-ship", move="spread", via=[(26.19, 40.02), (26.0, 39.97), (25.6, 39.4), (24.0, 37.2), (23.0, 35.5), (18.0, 36.8), (15.0, 36.45), (12.5, 37.25), (11.1, 37.3), (10.7, 37.2)], at=[10.5, 36.95], mlabel="conjectural sea route")
     conj()
-    st.state("r-west", active=True, line=_line(WEST[:10]))
+    st.state("r-west", active=True, line=_line(WEST_A))
     spread(9)
 
     # 11
-    st.step("gaul", "Gaul and southern Germany", "547-549", """
+    st.step("gaul", "Gaul and southern Germany", "late 540s", """
         Gregory of Tours records that Arles and the country around it were struck in the late 540s, and the
-        Franks suffered a number of further epidemics after that. Plague victims have also been found in German
-        graves, and from their genomes scientists traced the Justinianic strain to the Tian Shan. The Provence
-        outbreak probably came by sea from the east; the place for Germany is only the broad region of the
-        sampled skeletons.""",
-        date=when(547, end=(549,)), camera={"center": [6.0, 46.0], "zoom": 4.5},
+        Franks suffered numerous further epidemics after that. Southern Germany also suffered: from the DNA of
+        plague victims' skeletons found in Germany, scientists found that modern strains in the Tian Shan
+        mountains are the most basal known relatives of the Justinianic strain.""",
+        date=when(545, end=(549,)), camera={"center": [6.0, 46.0], "zoom": 4.5},
         entities=towns(10) + [ent("Gregory of Tours", "Q67841", role="chronicler of the Frankish epidemics"), ent("Francia", "Q146246", show=True)])
     st.hide("west-ship")
-    st.put("west-ship", start=[10.5, 37.2], move="spread", via=[(9.0, 38.3), (7.8, 40.5), (7.8, 42.5), (5.5, 43.0)], at=[4.9, 43.4], mlabel="conjectural")
+    st.put("west-ship", start=[10.5, 36.95], move="spread", via=WEST_B_PTS[:-1], at=[4.9, 43.4], mlabel="conjectural")
     conj()
     st.state("r-west", line=_line(WEST))
     spread(10)
 
     # 12
     st.step("britain", "Britain, 547", "547", """
-        The plague reached Britain. Victims buried at the early Anglo-Saxon cemetery of Edix Hill, near Cambridge,
-        show it, and Welsh tradition remembers the Yellow Plague of Rhos, which killed King Maelgwn of Gwynedd,
-        who is said to have died in 547. The Welsh accounts are late and the cemetery is undated within the
-        period, so both places are a reconstruction of where the disease touched down.""",
+        The plague reached Britain: victims buried at the early Anglo-Saxon cemetery of Edix Hill, near
+        Cambridge, show it. In Wales the Annales Cambriae record the death of King Maelgwn of Gwynedd in a "great
+        mortality" of 547, a few years after the outbreak in Constantinople. Tradition, resting on a much later
+        Welsh Triad, calls it the Yellow Plague of Rhos; historians debate whether that was a delayed arrival of
+        this plague or a severe form of relapsing fever.""",
         date=when(547), camera={"center": [-2.5, 52.8], "zoom": 5.6},
-        entities=[ent("Maelgwn Gwynedd", "Q886399", role="king, died of the Yellow Plague")])
+        entities=[ent("Maelgwn Gwynedd", "Q886399", role="king, died in the 'great mortality' of 547")])
     st.hide("west-ship")
     spread(11)
 
     # 13
     st.step("wane", "549 and after", "549", """
-        The sources end the first great outbreak in 549, with the plague lingering in northern Europe and
-        Arabia. The pandemic was not over: it returned several times in Evagrius' lifetime, and the first plague
-        pandemic is counted at fifteen to eighteen waves, running to about 750. Estimates of the total dead
-        range from 15 to 100 million over two centuries, and revisionists argue that the destruction was exaggerated.""",
+        The first great outbreak ended in 549, after the plague had lingered in northern Europe and Arabia. The
+        pandemic was not over: the disease returned four times in Evagrius' lifetime, and at least fifteen to
+        eighteen major waves followed the Justinianic plague, until 750 or 767. Some historians estimate 15 to
+        100 million dead over two centuries; research published in 2019 argued that the toll and social effects
+        were exaggerated.""",
         date=when(549), camera={"center": [15.0, 42.0], "zoom": 3.2},
         entities=[ent("First plague pandemic", "Q96377989", role="the long series of waves")])
     spread(12)
@@ -296,8 +313,7 @@ def build() -> dict:
         Gregory of Tours tells of epidemics in the Frankish kingdom: in 571 the Auvergne, Dijon, Bourges,
         Chalon-sur-Saone and Lyon, Narbonne in 582, Albi in 584, Marseille in 588, and in 590 Viviers and Avignon.
         He blames a ship from Spain for Marseille, and describes the swellings as snakebite-like wounds. In 590 the
-        plague also broke out in Rome under Pope Pelagius II. The 571-590 Frankish places are all marked on the map
-        at once.""",
+        plague also broke out in Rome under Pope Pelagius II.""",
         date=when(571, end=(590,)), camera={"center": [4.5, 45.5], "zoom": 5.2},
         entities=[ent("Gregory of Tours", "Q67841", role="source for each outbreak"), ent("Marseille", "Q23482", role="ship from Spain, 588"), ent("Francia", "Q146246", show=True)])
     spread(13)
@@ -305,10 +321,8 @@ def build() -> dict:
     # 15
     st.step("664", "Britain and Ireland, 664", "664", """
         A plague in 664, recorded by Bede and coinciding with a solar eclipse, afflicted both Great Britain and
-        Ireland and continued intermittently for several decades. It belongs to the same long pandemic, though
-        the sources used here do not tie it to the Justinianic strain by name. The 664 plague falls long after the
-        Justinianic waves that Evagrius lived through. The Irish and British points are schematic, and the shaded areas only mark
-        where the sources place it.""",
+        Ireland and continued intermittently for several decades. It is counted among the waves of the first
+        plague pandemic, which went on into the eighth century.""",
         date=when(664), camera={"center": [-3.5, 53.0], "zoom": 5.2},
         entities=[ent("First plague pandemic", "Q96377989", role="a late wave")])
     spread(14)
@@ -346,19 +360,24 @@ def build() -> dict:
             "the first plague pandemic. It reached Egypt in 541, spread round the Mediterranean until 544, and "
             "lingered in northern Europe and Arabia until 549. It is named for the emperor Justinian I, who "
             "according to his historian Procopius caught the disease in 542 and recovered, while in his capital it "
-            "killed perhaps a fifth of the population. This map follows the outbreak from its African origins "
-            "through Egypt, Constantinople, Syria, Palestine, Arabia, Persia, Italy, Gaul and Britain, and on to "
-            "the later waves recorded by Gregory of Tours and Bede."
+            "killed about a fifth of the population. The story follows the outbreak from the African origin that "
+            "several early writers gave it, through Egypt, Constantinople, Syria, Palestine, Arabia, Persia, Italy, "
+            "Gaul and Britain, and on to the later waves recorded by Gregory of Tours and Bede."
         ),
-        outcome="Mortality remains hotly debated: from about a fifth of Constantinople to a quarter of the eastern Mediterranean, against revisionist claims of limited demographic effect.",
+        outcome="Mortality remains heavily debated: about a fifth of Constantinople's people died, and on one view up to a quarter of the eastern Mediterranean's, while revisionists such as Mordechai and Eisenberg argue that it caused no widespread demographic decline.",
         uncertainty=(
-            "Origins are disputed: Jacob of Edessa, Evagrius and John of Ephesus point to Nubia and Himyar, Procopius to "
-            "Pelusium, and ancient DNA to the Tian Shan. Death tolls are uncertain. Procopius' 10,000 a day is "
-            "modelled on Thucydides and doubted; the 15 to 100 million for the whole pandemic is disputed, and "
-            "Mordechai and Eisenberg argue the effects were overstated. All routes are reconstructed, as are "
-            "the order of arrival in Syria, Persia, Italy and North Africa, the points for Aksum, Ctesiphon, "
+            "Origins are disputed: Jacob of Edessa and Evagrius point to Nubia, John of Ephesus (through Michael the "
+            "Syrian) to Nubia and Himyar, Procopius to Pelusium, and ancient DNA to the Tian Shan. Peter Sarris "
+            "discusses the suggestion that the plague entered western Eurasia by more than one route, and perhaps "
+            "struck England before Constantinople. Death tolls are uncertain. Procopius' 10,000 a day comes from a passage modelled "
+            "on Thucydides and is doubted; the 15 to 100 million that some historians give for the whole pandemic is "
+            "disputed, and Mordechai and Eisenberg argue the effects were overstated. All routes are reconstructed, "
+            "as are the order of arrival in Syria, Persia, Italy and North Africa, the points for Aksum, Ctesiphon, "
             "Carthage, Rome, Germany, Rhos, Viviers and Ireland, and every shaded region (hulls around outbreak "
-            "places, not true extents). Welsh sources on Maelgwn are late."
+            "places, not true extents). The Red Sea route ends with an overland leg from Suez to Pelusium. "
+            "Maelgwn's death in a 'great mortality' of 547 is in the Annales Cambriae; the Yellow Plague of Rhos "
+            "comes from a much later Triad, and historians debate whether it was this plague or a severe relapsing "
+            "fever."
         ),
         alt_sites=[{"at": [80.0, 42.0], "label": "Tian Shan", "note": "DNA points to the ancestral strain here"}],
         legend=[

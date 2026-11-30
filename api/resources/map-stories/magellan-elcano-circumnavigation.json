@@ -3,8 +3,8 @@
  "slug": "magellan-elcano-circumnavigation",
  "kind": "exploration",
  "entity": {
-  "name": "Ferdinand Magellan",
-  "wikidata": "Q1496"
+  "name": "Magellan–Elcano expedition",
+  "wikidata": "Q1225170"
  },
  "title": "The first voyage round the world, 1519–1522",
  "date_label": "1519–1522",
@@ -26,9 +26,9 @@
   ],
   "zoom": 2.2
  },
- "intro": "In August 1519 five ships sailed from Seville under the Portuguese captain-general Ferdinand Magellan, in the pay of Charles I of Spain, to reach the Spice Islands by sailing west. The fleet found the strait at the southern tip of South America, crossed the Pacific in more than three months, and reached the Philippines, where Magellan was killed at Mactan in April 1521. The Victoria, under Juan Sebastián Elcano, reached the Moluccas, loaded cloves and sailed home round the Cape of Good Hope. She anchored at Sanlúcar on 6 September 1522 with eighteen survivors, the first ship to circle the globe. This map follows the voyage leg by leg, from the Atlantic crossing to the return.",
+ "intro": "In August 1519 five ships sailed from Seville under the Portuguese captain-general Ferdinand Magellan, in the pay of Charles I of Spain, to reach the Spice Islands by sailing west. The fleet found the strait at the southern tip of South America, crossed the Pacific in more than three months, and reached the Philippines, where Magellan was killed at Mactan in April 1521. The Victoria, under Juan Sebastián Elcano, reached the Moluccas, loaded cloves and sailed home round the Cape of Good Hope. She anchored at Sanlúcar on 6 September 1522 with eighteen survivors, the first ship to circle the globe.",
  "outcome": "Of five ships and about 270 men, one ship and 18 men came home in September 1522; the route proved too long to be commercially useful.",
- "uncertainty": "The expedition's own logs, Pigafetta's journal and Albo's logbook, fix landfalls and dates but not the lines between them, so every sea lane here is a reconstruction through named capes, straits and islands: the Atlantic crossing, the Patagonian coast, the Pacific (drawn as two features that meet either side of the antimeridian), the Visayan waters, the Borneo to Tidore leg and the Victoria's run through the Banda Sea and south of Java. The Pacific islands are uncertain: San Pablo is probably Puka-Puka, and the second island, Tiburones, is Caroline or Flint Island and is not drawn. The Guam anchorage, the island where the fleet split in the strait and the bay of St Julian are conjectural. The sources give 270 or 277 men at departure.",
+ "uncertainty": "The courses sailed between named landfalls are reconstructions through capes, straits and islands: the Atlantic crossing, the Patagonian coast, the Pacific, the Visayan waters, the Borneo to Tidore leg and the Victoria's course from Tidore by Wetar and Timor into the Indian Ocean. The Pacific islands are uncertain: San Pablo is likely Puka-Puka, and the second island, Tiburones, is likely Caroline Island or Flint Island. The Guam anchorage and the bay of St Julian are conjectural. The dates in the strait do not agree: the fleet is said to have entered it on 1 November, All Saints' Day, yet to have reached the island inside it where it split up, likely Isabel Island or Dawson Island, on 28 October. Accounts of the Cebu feast differ: 27 men killed, with Serrano left alive on the shore as the ships sailed, or Barbosa killed with Serrano (João Serrão) and 35 sailors. The men left to burn the Concepción on 2 May are given as 115 and as 166, and Carvalho's deposition as 21 September and as 17 September. The Portuguese detained 13 men at Cape Verde; King Charles later pressed for the release of 12. The crew at departure is given as about 270, as 277 who sailed from Seville, and as 234 (or 247) sailors.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -55,6 +55,16 @@
   {
    "title": "Battle of Mactan — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Mactan",
+   "kind": "web"
+  },
+  {
+   "title": "Juan Sebastián Elcano — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Juan_Sebasti%C3%A1n_Elcano",
+   "kind": "web"
+  },
+  {
+   "title": "Cidade Velha — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cidade_Velha",
    "kind": "web"
   }
  ],
@@ -269,10 +279,10 @@
   {
    "id": "strait-island",
    "kind": "site",
-   "label": "Island where the fleet split",
+   "label": "Island where the fleet split (Dawson or Isabel Island)",
    "at": [
-    -72.4,
-    -53.85
+    -70.58,
+    -53.97
    ],
    "side": "spain",
    "active": false,
@@ -382,7 +392,7 @@
    "active": false,
    "entity": {
     "name": "Palawan",
-    "wikidata": "Q13869"
+    "wikidata": "Q1061269"
    }
   },
   {
@@ -429,16 +439,16 @@
   {
    "id": "praia",
    "kind": "port",
-   "label": "Praia, Cape Verde",
+   "label": "Ribeira Grande, Cape Verde",
    "at": [
-    -23.50916,
-    14.91772
+    -23.60417,
+    14.91667
    ],
    "side": "portugal",
    "active": false,
    "entity": {
-    "name": "Praia",
-    "wikidata": "Q3751"
+    "name": "Cidade Velha",
+    "wikidata": "Q464913"
    }
   },
   {
@@ -1135,24 +1145,48 @@
      -53.1
     ],
     [
-     -71.2,
-     -53.7
+     -70.8,
+     -53.45
     ],
     [
-     -72.4,
-     -53.85
+     -70.95,
+     -53.75
     ],
     [
-     -73.0046,
-     -53.5265
+     -71.3,
+     -53.98
     ],
     [
-     -73.6,
+     -71.75,
+     -53.88
+    ],
+    [
+     -72.15,
+     -53.72
+    ],
+    [
+     -72.5,
+     -53.55
+    ],
+    [
+     -72.9,
+     -53.38
+    ],
+    [
+     -73.3,
      -53.2
     ],
     [
-     -74.4,
-     -52.7
+     -73.75,
+     -52.98
+    ],
+    [
+     -74.2,
+     -52.78
+    ],
+    [
+     -74.5,
+     -52.62
     ],
     [
      -75.3,
@@ -1166,7 +1200,7 @@
    "id": "pacific-east",
    "kind": "route",
    "route_kind": "voyage",
-   "label": "Pacific crossing, east of the antimeridian",
+   "label": "Pacific crossing, from the strait",
    "side": "spain",
    "line": [
     [
@@ -1741,7 +1775,7 @@
    "id": "pacific-west",
    "kind": "route",
    "route_kind": "voyage",
-   "label": "Pacific crossing, west of the antimeridian",
+   "label": "Pacific crossing, to Guam",
    "side": "spain",
    "line": [
     [
@@ -1885,40 +1919,48 @@
      10.5
     ],
     [
-     151.2178,
-     10.7204
+     151.256,
+     10.9548
     ],
     [
-     150.4344,
-     10.9388
+     150.5098,
+     11.4078
     ],
     [
-     149.6499,
-     11.1552
+     149.7611,
+     11.8589
     ],
     [
-     148.8642,
-     11.3696
+     149.01,
+     12.308
     ],
     [
-     148.0773,
-     11.5819
+     148.2563,
+     12.7551
     ],
     [
-     147.2893,
-     11.792
+     147.5,
+     13.2
     ],
     [
-     146.5,
-     12.0
+     146.7849,
+     13.4687
     ],
     [
-     145.8012,
-     12.4509
+     146.0683,
+     13.7354
     ],
     [
-     145.1,
-     12.9
+     145.35,
+     14.0
+    ],
+    [
+     144.85,
+     13.75
+    ],
+    [
+     144.55,
+     13.45
     ],
     [
      144.6,
@@ -2052,6 +2094,14 @@
      10.25
     ],
     [
+     124.02,
+     10.2
+    ],
+    [
+     123.92,
+     10.245
+    ],
+    [
      123.93,
      10.3
     ]
@@ -2071,32 +2121,36 @@
      10.3
     ],
     [
-     123.98,
-     10.1
+     123.92,
+     10.245
     ],
     [
-     123.8398,
-     9.55
+     123.78,
+     10.05
     ],
     [
-     123.7,
-     9.0
+     123.65,
+     9.75
     ],
     [
-     122.8493,
-     8.7009
+     123.85,
+     9.05
     ],
     [
-     122.0,
-     8.4
+     123.0245,
+     8.8259
     ],
     [
-     121.334,
-     8.6012
+     122.2,
+     8.6
     ],
     [
-     120.6674,
-     8.8012
+     121.4672,
+     8.7347
+    ],
+    [
+     120.7339,
+     8.8681
     ],
     [
      120.0,
@@ -2111,76 +2165,112 @@
      9.74
     ],
     [
-     118.1775,
-     9.1812
+     118.9,
+     9.5
     ],
     [
-     117.6167,
-     8.6216
+     118.4,
+     8.9
     ],
     [
-     117.0576,
-     8.0612
+     117.75,
+     8.35
     ],
     [
-     116.5,
-     7.5
+     117.4747,
+     7.9501
     ],
     [
-     116.1362,
-     6.8754
+     117.2,
+     7.55
     ],
     [
-     115.7733,
-     6.2505
+     116.6,
+     7.35
     ],
     [
-     115.4112,
-     5.6254
+     116.2998,
+     6.9751
+    ],
+    [
+     116.0,
+     6.6
+    ],
+    [
+     115.5,
+     5.95
+    ],
+    [
+     115.1,
+     5.5
     ],
     [
      115.05,
-     5.0
+     5.2
     ],
     [
-     115.5362,
-     5.5006
+     115.12,
+     5.06
     ],
     [
-     116.0232,
-     6.0009
+     115.05,
+     5.2
     ],
     [
-     116.5111,
-     6.5007
+     115.1,
+     5.5
     ],
     [
-     117.0,
-     7.0
+     115.5,
+     5.95
     ],
     [
-     117.875,
-     7.0024
+     116.0,
+     6.6
     ],
     [
-     118.75,
-     7.0032
+     116.2998,
+     6.9751
     ],
     [
-     119.625,
-     7.0024
+     116.6,
+     7.35
+    ],
+    [
+     117.2,
+     7.55
+    ],
+    [
+     117.85,
+     7.5755
+    ],
+    [
+     118.5,
+     7.6
+    ],
+    [
+     119.167,
+     7.501
+    ],
+    [
+     119.8336,
+     7.401
     ],
     [
      120.5,
-     7.0
+     7.3
     ],
     [
-     121.3341,
-     6.7681
+     121.2504,
+     7.0506
     ],
     [
-     122.1675,
-     6.5347
+     122.0,
+     6.8
+    ],
+    [
+     122.3,
+     6.75
     ],
     [
      123.0,
@@ -2211,16 +2301,20 @@
      3.8
     ],
     [
-     127.1002,
-     3.0208
+     127.0501,
+     2.9333
     ],
     [
-     127.2002,
-     2.2417
+     127.1001,
+     2.0667
     ],
     [
-     127.3001,
-     1.4625
+     127.15,
+     1.2
+    ],
+    [
+     127.25,
+     0.72
     ],
     [
      127.4,
@@ -2242,504 +2336,564 @@
      0.6833
     ],
     [
-     127.3,
-     0.0125
+     127.25,
+     0.55
     ],
     [
-     127.2001,
-     -0.6583
+     127.2,
+     0.2
     ],
     [
-     127.1001,
-     -1.3292
+     126.9,
+     -0.4
+    ],
+    [
+     126.9,
+     -0.95
+    ],
+    [
+     126.9,
+     -1.5
     ],
     [
      127.0,
      -2.0
     ],
     [
-     126.8605,
-     -2.8
+     127.1999,
+     -2.5
     ],
     [
-     126.7208,
-     -3.6001
+     127.4,
+     -3.0
     ],
     [
-     126.5808,
-     -4.4001
+     127.4,
+     -3.5
     ],
     [
-     126.4406,
-     -5.2001
+     127.4,
+     -4.0
+    ],
+    [
+     127.134,
+     -4.8334
+    ],
+    [
+     126.8674,
+     -5.6668
+    ],
+    [
+     126.6,
+     -6.5
     ],
     [
      126.3,
-     -6.0
+     -7.3
     ],
     [
-     125.7271,
-     -6.576
+     126.3,
+     -8.15
     ],
     [
-     125.1529,
-     -7.1514
+     125.8001,
+     -8.2503
     ],
     [
-     124.5772,
-     -7.7261
+     125.3,
+     -8.35
     ],
     [
-     124.0,
-     -8.3
+     124.5,
+     -8.6
     ],
     [
-     123.2562,
-     -8.7056
+     124.1503,
+     -8.9502
     ],
     [
-     122.5107,
-     -9.1097
+     123.8,
+     -9.3
     ],
     [
-     121.7635,
-     -9.5123
+     123.3005,
+     -9.6504
     ],
     [
-     121.0146,
-     -9.9133
+     122.8,
+     -10.0
     ],
     [
-     120.2639,
-     -10.3127
+     122.0345,
+     -10.2351
     ],
     [
-     119.5113,
-     -10.7103
+     121.2678,
+     -10.4685
     ],
     [
-     118.7567,
-     -11.1061
+     120.5,
+     -10.7
+    ],
+    [
+     119.6665,
+     -10.6689
+    ],
+    [
+     118.8331,
+     -10.6355
     ],
     [
      118.0,
-     -11.5
+     -10.6
     ],
     [
-     117.1381,
-     -11.6187
+     117.2,
+     -10.604
     ],
     [
-     116.2755,
-     -11.7349
+     116.4,
+     -10.6061
     ],
     [
-     115.4122,
-     -11.8485
+     115.6,
+     -10.6061
     ],
     [
-     114.5481,
-     -11.9594
+     114.8,
+     -10.604
     ],
     [
-     113.6834,
-     -12.0678
+     114.0,
+     -10.6
     ],
     [
-     112.818,
-     -12.1734
+     113.1998,
+     -10.584
     ],
     [
-     111.9519,
-     -12.2764
+     112.3997,
+     -10.566
     ],
     [
-     111.0851,
-     -12.3766
+     111.5997,
+     -10.546
     ],
     [
-     110.2176,
-     -12.4741
+     110.7998,
+     -10.524
     ],
     [
-     109.3496,
-     -12.5688
+     110.0,
+     -10.5
     ],
     [
-     108.4809,
-     -12.6607
+     109.1209,
+     -10.5849
     ],
     [
-     107.6115,
-     -12.7498
+     108.2414,
+     -10.6674
     ],
     [
-     106.7416,
-     -12.8361
+     107.3614,
+     -10.7474
     ],
     [
-     105.8711,
-     -12.9195
+     106.4809,
+     -10.825
     ],
     [
-     105.0,
-     -13.0
+     105.6,
+     -10.9
     ],
     [
-     104.2039,
-     -13.4115
+     104.7647,
+     -11.0808
     ],
     [
-     103.4051,
-     -13.8205
+     103.9283,
+     -11.2594
     ],
     [
-     102.6035,
-     -14.2269
+     103.0909,
+     -11.4356
     ],
     [
-     101.799,
-     -14.6306
+     102.2525,
+     -11.6094
     ],
     [
-     100.9916,
-     -15.0316
+     101.413,
+     -11.7808
     ],
     [
-     100.1811,
-     -15.4296
+     100.5725,
+     -11.9497
     ],
     [
-     99.3675,
-     -15.8248
+     99.7309,
+     -12.1161
     ],
     [
-     98.5508,
-     -16.2169
+     98.8883,
+     -12.28
     ],
     [
-     97.7308,
-     -16.6058
+     98.0447,
+     -12.4413
     ],
     [
-     96.9075,
-     -16.9916
+     97.2,
+     -12.6
     ],
     [
-     96.0808,
-     -17.374
+     96.6684,
+     -13.3017
     ],
     [
-     95.2507,
-     -17.753
+     96.1338,
+     -14.0023
     ],
     [
-     94.4171,
-     -18.1285
+     95.5959,
+     -14.7017
     ],
     [
-     93.5799,
-     -18.5004
+     95.0545,
+     -15.3998
     ],
     [
-     92.739,
-     -18.8685
+     94.5095,
+     -16.0967
     ],
     [
-     91.8945,
-     -19.2329
+     93.9606,
+     -16.7921
     ],
     [
-     91.0463,
-     -19.5935
+     93.4078,
+     -17.4861
     ],
     [
-     90.1942,
-     -19.95
+     92.8507,
+     -18.1785
     ],
     [
-     89.3384,
-     -20.3024
+     92.2891,
+     -18.8694
     ],
     [
-     88.4786,
-     -20.6507
+     91.7229,
+     -19.5585
     ],
     [
-     87.6149,
-     -20.9947
+     91.1519,
+     -20.2458
     ],
     [
-     86.7473,
-     -21.3343
+     90.5758,
+     -20.9313
     ],
     [
-     85.8757,
-     -21.6694
+     89.9944,
+     -21.6148
     ],
     [
-     85.0,
-     -22.0
+     89.4075,
+     -22.2963
     ],
     [
-     84.149,
-     -22.4194
+     88.8148,
+     -22.9757
     ],
     [
-     83.2928,
-     -22.8343
+     88.2162,
+     -23.6528
     ],
     [
-     82.4314,
-     -23.2447
+     87.6113,
+     -24.3276
     ],
     [
-     81.5648,
-     -23.6503
+     87.0,
+     -25.0
     ],
     [
-     80.6928,
-     -24.051
+     86.5415,
+     -25.756
     ],
     [
-     79.8153,
-     -24.4468
+     86.077,
+     -26.5106
     ],
     [
-     78.9324,
-     -24.8375
+     85.6065,
+     -27.2636
     ],
     [
-     78.0439,
-     -25.223
+     85.1295,
+     -28.0151
     ],
     [
-     77.1498,
-     -25.6031
+     84.6458,
+     -28.7649
     ],
     [
-     76.25,
-     -25.9778
+     84.1552,
+     -29.5129
     ],
     [
-     75.3446,
-     -26.3468
+     83.6572,
+     -30.2591
     ],
     [
-     74.4333,
-     -26.7101
+     83.1517,
+     -31.0034
     ],
     [
-     73.5163,
-     -27.0676
+     82.6382,
+     -31.7457
     ],
     [
-     72.5935,
-     -27.4191
+     82.1164,
+     -32.4859
     ],
     [
-     71.6648,
-     -27.7645
+     81.5859,
+     -33.2239
     ],
     [
-     70.7303,
-     -28.1036
+     81.0465,
+     -33.9596
     ],
     [
-     69.7899,
-     -28.4364
+     80.4976,
+     -34.6929
     ],
     [
-     68.8437,
-     -28.7626
+     79.939,
+     -35.4237
     ],
     [
-     67.8915,
-     -29.0822
+     79.3701,
+     -36.1519
     ],
     [
-     66.9335,
-     -29.3951
+     78.7906,
+     -36.8774
     ],
     [
-     65.9697,
-     -29.7011
+     78.2,
+     -37.6
     ],
     [
-     65.0,
-     -30.0
+     77.0815,
+     -37.738
     ],
     [
-     64.0555,
-     -30.3221
+     75.9589,
+     -37.8654
     ],
     [
-     63.1048,
-     -30.6375
+     74.8327,
+     -37.9821
     ],
     [
-     62.1479,
-     -30.9458
+     73.703,
+     -38.0881
     ],
     [
-     61.1849,
-     -31.2471
+     72.5702,
+     -38.1832
     ],
     [
-     60.2159,
-     -31.5411
+     71.4346,
+     -38.2673
     ],
     [
-     59.2408,
-     -31.8278
+     70.2966,
+     -38.3405
     ],
     [
-     58.2597,
-     -32.107
+     69.1564,
+     -38.4027
     ],
     [
-     57.2726,
-     -32.3786
+     68.0145,
+     -38.4539
     ],
     [
-     56.2797,
-     -32.6424
+     66.871,
+     -38.4939
     ],
     [
-     55.281,
-     -32.8984
+     65.7265,
+     -38.5228
     ],
     [
-     54.2766,
-     -33.1464
+     64.5813,
+     -38.5406
     ],
     [
-     53.2666,
-     -33.3864
+     63.4357,
+     -38.5472
     ],
     [
-     52.2511,
-     -33.618
+     62.29,
+     -38.5426
     ],
     [
-     51.2303,
-     -33.8414
+     61.1447,
+     -38.5269
     ],
     [
-     50.2041,
-     -34.0563
+     60.0,
+     -38.5
     ],
     [
-     49.1729,
-     -34.2626
+     58.889,
+     -38.562
     ],
     [
-     48.1367,
-     -34.4602
+     57.7763,
+     -38.6134
     ],
     [
-     47.0957,
-     -34.6491
+     56.6621,
+     -38.6544
     ],
     [
-     46.0501,
-     -34.829
+     55.5468,
+     -38.6847
     ],
     [
-     45.0,
-     -35.0
+     54.4307,
+     -38.7044
     ],
     [
-     43.9441,
-     -35.1326
+     53.3142,
+     -38.7135
     ],
     [
-     42.885,
-     -35.256
+     52.1976,
+     -38.712
     ],
     [
-     41.8227,
-     -35.3702
+     51.0811,
+     -38.6999
     ],
     [
-     40.7575,
-     -35.475
+     49.9652,
+     -38.6772
     ],
     [
-     39.6896,
-     -35.5705
+     48.8502,
+     -38.6439
     ],
     [
-     38.6194,
-     -35.6565
+     47.7364,
+     -38.6
     ],
     [
-     37.547,
-     -35.733
+     46.6241,
+     -38.5455
     ],
     [
-     36.4726,
-     -35.8
+     45.5137,
+     -38.4806
     ],
     [
-     35.3965,
-     -35.8575
+     44.4054,
+     -38.4052
     ],
     [
-     34.319,
-     -35.9053
+     43.2996,
+     -38.3193
     ],
     [
-     33.2404,
-     -35.9435
+     42.1966,
+     -38.2232
     ],
     [
-     32.1608,
-     -35.972
+     41.0966,
+     -38.1167
     ],
     [
-     31.0806,
-     -35.9908
+     40.0,
+     -38.0
     ],
     [
-     30.0,
+     38.9055,
+     -37.921
+    ],
+    [
+     37.8135,
+     -37.8319
+    ],
+    [
+     36.7243,
+     -37.7327
+    ],
+    [
+     35.6382,
+     -37.6236
+    ],
+    [
+     34.5554,
+     -37.5045
+    ],
+    [
+     33.4762,
+     -37.3755
+    ],
+    [
+     32.4008,
+     -37.2368
+    ],
+    [
+     31.3295,
+     -37.0884
+    ],
+    [
+     30.2625,
+     -36.9305
+    ],
+    [
+     29.2001,
+     -36.763
+    ],
+    [
+     28.1424,
+     -36.5861
+    ],
+    [
+     27.0897,
+     -36.3999
+    ],
+    [
+     26.0422,
+     -36.2045
+    ],
+    [
+     25.0,
      -36.0
     ],
     [
-     28.9944,
-     -35.9774
+     23.9942,
+     -35.8966
     ],
     [
-     27.9896,
-     -35.9465
+     22.9911,
+     -35.7849
     ],
     [
-     26.9856,
-     -35.9072
+     21.9909,
+     -35.6648
     ],
     [
-     25.9827,
-     -35.8596
-    ],
-    [
-     24.9811,
-     -35.8036
-    ],
-    [
-     23.9811,
-     -35.7393
-    ],
-    [
-     22.9827,
-     -35.6668
-    ],
-    [
-     21.9863,
-     -35.586
-    ],
-    [
-     20.992,
-     -35.4971
+     20.9938,
+     -35.5365
     ],
     [
      20.0,
@@ -3034,184 +3188,256 @@
      8.0
     ],
     [
-     -17.5797,
-     8.6343
+     -17.5882,
+     8.6344
     ],
     [
-     -18.1613,
-     9.2677
+     -18.1783,
+     9.2678
     ],
     [
-     -18.7451,
-     9.9002
+     -18.7706,
+     9.9003
     ],
     [
-     -19.3311,
-     10.5317
+     -19.3651,
+     10.5318
     ],
     [
-     -19.9195,
+     -19.9621,
      11.1621
     ],
     [
-     -20.5105,
-     11.7914
+     -20.5617,
+     11.7913
     ],
     [
-     -21.1042,
-     12.4194
+     -21.1641,
+     12.4192
     ],
     [
-     -21.7007,
-     13.0461
+     -21.7693,
+     13.0458
     ],
     [
-     -22.3003,
-     13.6714
+     -22.3776,
+     13.6709
     ],
     [
-     -22.903,
-     14.2953
+     -22.9892,
+     14.2946
     ],
     [
-     -23.5092,
-     14.9177
+     -23.6042,
+     14.9167
     ],
     [
-     -23.5891,
-     15.7648
+     -24.0782,
+     15.6462
     ],
     [
-     -23.6698,
-     16.6119
+     -24.5555,
+     16.3748
     ],
     [
-     -23.7512,
-     17.459
+     -25.0365,
+     17.1022
     ],
     [
-     -23.8333,
-     18.306
+     -25.5212,
+     17.8285
     ],
     [
-     -23.9162,
-     19.153
+     -26.0099,
+     18.5537
     ],
     [
-     -24.0,
+     -26.5028,
+     19.2775
+    ],
+    [
+     -27.0,
      20.0
     ],
     [
-     -23.505,
-     20.5022
+     -27.2328,
+     20.8354
     ],
     [
-     -23.0067,
-     21.0029
+     -27.4682,
+     21.6706
     ],
     [
-     -22.5051,
-     21.5022
+     -27.7064,
+     22.5054
+    ],
+    [
+     -27.9474,
+     23.3398
+    ],
+    [
+     -28.1915,
+     24.1738
+    ],
+    [
+     -28.4388,
+     25.0075
+    ],
+    [
+     -28.6895,
+     25.8408
+    ],
+    [
+     -28.9437,
+     26.6736
+    ],
+    [
+     -29.2017,
+     27.5059
+    ],
+    [
+     -29.4636,
+     28.3378
+    ],
+    [
+     -29.7296,
+     29.1692
+    ],
+    [
+     -30.0,
+     30.0
+    ],
+    [
+     -29.5325,
+     30.7815
+    ],
+    [
+     -29.0573,
+     31.5613
+    ],
+    [
+     -28.5741,
+     32.3394
+    ],
+    [
+     -28.0825,
+     33.1155
+    ],
+    [
+     -27.5822,
+     33.8897
+    ],
+    [
+     -27.0727,
+     34.6618
+    ],
+    [
+     -26.5537,
+     35.4318
+    ],
+    [
+     -26.0246,
+     36.1995
+    ],
+    [
+     -25.4851,
+     36.9648
+    ],
+    [
+     -24.9347,
+     37.7277
+    ],
+    [
+     -24.3728,
+     38.4879
+    ],
+    [
+     -23.7989,
+     39.2454
+    ],
+    [
+     -23.2126,
+     40.0
+    ],
+    [
+     -22.6131,
+     40.7516
     ],
     [
      -22.0,
-     22.0
+     41.5
     ],
     [
-     -21.6605,
-     22.8225
+     -20.8734,
+     41.6766
     ],
     [
-     -21.3169,
-     23.6442
+     -19.7409,
+     41.8422
     ],
     [
-     -20.9689,
-     24.4651
+     -18.6026,
+     41.9965
     ],
     [
-     -20.6164,
-     25.2853
+     -17.459,
+     42.1396
     ],
     [
-     -20.259,
-     26.1046
+     -16.3105,
+     42.2713
     ],
     [
-     -19.8967,
-     26.923
+     -15.1574,
+     42.3914
     ],
     [
-     -19.529,
-     27.7405
+     -14.0,
+     42.5
     ],
     [
-     -19.1558,
-     28.557
+     -13.2699,
+     41.8087
     ],
     [
-     -18.7768,
-     29.3724
+     -12.5555,
+     41.1128
     ],
     [
-     -18.3916,
-     30.1868
+     -11.8561,
+     40.4126
     ],
     [
-     -18.0,
-     31.0
+     -11.1711,
+     39.7083
     ],
     [
-     -17.2868,
-     31.6402
+     -10.5,
+     39.0
     ],
     [
-     -16.5637,
-     32.2764
+     -10.092,
+     38.268
     ],
     [
-     -15.8305,
-     32.9085
+     -9.6921,
+     37.5347
     ],
     [
-     -15.0868,
-     33.5361
+     -9.3,
+     36.8
     ],
     [
-     -14.3322,
-     34.1593
-    ],
-    [
-     -13.5664,
-     34.7778
-    ],
-    [
-     -12.7892,
-     35.3914
-    ],
-    [
-     -12.0,
-     36.0
-    ],
-    [
-     -11.002,
-     36.0625
-    ],
-    [
-     -10.0025,
-     36.1166
-    ],
-    [
-     -9.0018,
-     36.1625
+     -8.6492,
+     36.7018
     ],
     [
      -8.0,
-     36.2
+     36.6
     ],
     [
-     -7.2275,
-     36.4525
+     -7.2255,
+     36.6525
     ],
     [
      -6.45,
@@ -4292,7 +4518,7 @@
    "id": "mutiny",
    "title": "Easter mutiny at Port St Julian",
    "time": "31 Mar – Aug 1520",
-   "narrative": "On 31 March 1520 the fleet found a natural harbour, Port St Julian, and decided to wait out the southern winter. In the Easter night of 1 April the Castilian captains Juan de Cartagena, Gaspar de Quesada and Luis de Mendoza seized the San Antonio and with it three of the five ships. Magellan, holding the Trinidad and the loyal Santiago, retook the Victoria by a ruse in which his alguacil killed Mendoza. Quesada was beheaded on 7 April; Cartagena and a priest were marooned on 11 August, and about forty others, Elcano among them, laboured in chains.",
+   "narrative": "On 31 March 1520 the fleet found a natural harbour, Port St Julian, and decided to wait out the southern winter. In the Easter night of 1 April Juan de Cartagena and Gaspar de Quesada led armed men aboard the San Antonio; with Quesada's Concepción and Luis de Mendoza's Victoria, the Castilian mutineers held three of the five ships. Magellan, holding the Trinidad and the loyal Santiago, retook the Victoria by a ruse in which his alguacil killed Mendoza. Quesada was beheaded on 7 April; Cartagena and a priest were marooned on 11 August, and more than forty others, Elcano among them, laboured in chains.",
    "notes": [
     {
      "at": [
@@ -4664,7 +4890,7 @@
    "id": "strait",
    "title": "The strait is found",
    "time": "21 Oct – 28 Nov 1520",
-   "narrative": "South of Santa Cruz the fleet sighted a headland on 21 October and named it Cape Virgenes. A storm drove the Concepción and San Antonio into a passage hidden from the sea; the water stayed salt and deep, and the whole fleet followed it, entering on All Saints' Day and calling it the Channel of All Saints. At an island in the strait Magellan split the ships to explore. The San Antonio never rejoined: her pilot Estêvão Gomes led a mutiny and took her home. The three other ships reached the Pacific by 28 November.",
+   "narrative": "South of Santa Cruz the fleet sighted a headland on 21 October and named it Cape Virgenes. A storm drove the Concepción and San Antonio into a passage hidden from the sea; the water stayed salt and deep, and the whole fleet followed it. Magellan called it the Channel of All Saints, as the fleet passed through it on All Saints' Day, 1 November. At an island in the strait Magellan split the ships to explore. The San Antonio never rejoined: her pilot Estêvão Gomes led a mutiny and took her home. The three other ships reached the Pacific by 28 November.",
    "positions": {
     "santiago": {
      "state": "hidden"
@@ -4677,8 +4903,8 @@
     },
     "san-antonio": {
      "at": [
-      -72.4,
-      -53.85
+      -70.75,
+      -53.45
      ],
      "state": "ready"
     }
@@ -4725,16 +4951,44 @@
        -53.1
       ],
       [
-       -71.2,
-       -53.7
+       -70.8,
+       -53.45
       ],
       [
-       -72.4,
-       -53.85
+       -70.95,
+       -53.75
       ],
       [
-       -73.6,
+       -71.3,
+       -53.98
+      ],
+      [
+       -71.75,
+       -53.88
+      ],
+      [
+       -72.15,
+       -53.72
+      ],
+      [
+       -72.5,
+       -53.55
+      ],
+      [
+       -72.9,
+       -53.38
+      ],
+      [
+       -73.3,
        -53.2
+      ],
+      [
+       -73.75,
+       -52.98
+      ],
+      [
+       -74.2,
+       -52.78
       ],
       [
        -74.68636,
@@ -4825,24 +5079,48 @@
        -53.1
       ],
       [
-       -71.2,
-       -53.7
+       -70.8,
+       -53.45
       ],
       [
-       -72.4,
-       -53.85
+       -70.95,
+       -53.75
       ],
       [
-       -73.0046,
-       -53.5265
+       -71.3,
+       -53.98
       ],
       [
-       -73.6,
+       -71.75,
+       -53.88
+      ],
+      [
+       -72.15,
+       -53.72
+      ],
+      [
+       -72.5,
+       -53.55
+      ],
+      [
+       -72.9,
+       -53.38
+      ],
+      [
+       -73.3,
        -53.2
       ],
       [
-       -74.4,
-       -52.7
+       -73.75,
+       -52.98
+      ],
+      [
+       -74.2,
+       -52.78
+      ],
+      [
+       -74.5,
+       -52.62
       ],
       [
        -75.3,
@@ -5533,7 +5811,7 @@
    "id": "guam",
    "title": "Landfall at Guam",
    "time": "6 – 9 Mar 1521",
-   "narrative": "On 6 March 1521 the fleet reached the Mariana Islands, most likely sighting Rota first, and anchored on Guam. Chamorro paddlers in outrigger proas swarmed aboard and carried off rigging, knives and iron, and the flagship's boat. In the scuffle at least one Chamorro died. Magellan named the island the Island of Thieves, and the next day sent a raiding party that burned forty or fifty houses, killed seven men and recovered the boat. The fleet left on 9 March. Of the 166 men who began the crossing, 19 had died.",
+   "narrative": "On 6 March 1521 the fleet reached the Mariana Islands, most likely sighting Rota first, and thirty hours later anchored on Guam. Dozens of Chamorro came out in outrigger proas, climbed aboard and carried off rigging, knives and iron, and the flagship's boat. In the scuffle at least one Chamorro died. Magellan named the island the Island of Thieves, and the next day sent a raiding party that burned forty or fifty houses, killed seven men and recovered the boat. The fleet left on 9 March. Pigafetta reported that of the 166 men who began the crossing, 19 had died.",
    "positions": {
     "armada": {
      "state": "ready",
@@ -5565,12 +5843,20 @@
        10.5
       ],
       [
-       146.5,
-       12.0
+       147.5,
+       13.2
       ],
       [
-       145.1,
-       12.9
+       145.35,
+       14.0
+      ],
+      [
+       144.85,
+       13.75
+      ],
+      [
+       144.55,
+       13.45
       ],
       [
        144.6,
@@ -5601,7 +5887,7 @@
     {
      "name": "Guam",
      "wikidata": "Q16635",
-     "role": "landfall, 6 March"
+     "role": "anchorage, March 1521"
     }
    ],
    "features": {
@@ -5752,40 +6038,48 @@
        10.5
       ],
       [
-       151.2178,
-       10.7204
+       151.256,
+       10.9548
       ],
       [
-       150.4344,
-       10.9388
+       150.5098,
+       11.4078
       ],
       [
-       149.6499,
-       11.1552
+       149.7611,
+       11.8589
       ],
       [
-       148.8642,
-       11.3696
+       149.01,
+       12.308
       ],
       [
-       148.0773,
-       11.5819
+       148.2563,
+       12.7551
       ],
       [
-       147.2893,
-       11.792
+       147.5,
+       13.2
       ],
       [
-       146.5,
-       12.0
+       146.7849,
+       13.4687
       ],
       [
-       145.8012,
-       12.4509
+       146.0683,
+       13.7354
       ],
       [
-       145.1,
-       12.9
+       145.35,
+       14.0
+      ],
+      [
+       144.85,
+       13.75
+      ],
+      [
+       144.55,
+       13.45
       ],
       [
        144.6,
@@ -5850,6 +6144,14 @@
        10.25
       ],
       [
+       124.02,
+       10.2
+      ],
+      [
+       123.92,
+       10.245
+      ],
+      [
        123.911719,
        10.3
       ]
@@ -5878,7 +6180,7 @@
     {
      "name": "Homonhon",
      "wikidata": "Q1626237",
-     "role": "landing, 16 March"
+     "role": "rest stop until 27 March"
     },
     {
      "name": "Limasawa",
@@ -6021,6 +6323,14 @@
        10.25
       ],
       [
+       124.02,
+       10.2
+      ],
+      [
+       123.92,
+       10.245
+      ],
+      [
        123.93,
        10.3
       ]
@@ -6032,7 +6342,7 @@
    "id": "mactan",
    "title": "Magellan dies at Mactan",
    "time": "27 Apr 1521",
-   "narrative": "Lapulapu of Mactan refused to submit to Humabon and the Spanish crown. On 26 April Magellan told his council he would bring him to heel by force. Next morning he crossed to Mactan with sixty men, left eleven to guard the boats and waded ashore with forty-nine. Pigafetta put the defenders at about fifteen hundred. The ships' guns could not reach the beach, the armoured men were overwhelmed, and Magellan fell, with several others. The battle has its own map story.",
+   "narrative": "Lapulapu of Mactan refused to submit to Humabon and the Spanish crown. On 26 April Magellan told his council he would bring him to heel by force. Next morning he crossed to Mactan with sixty men, left eleven to guard the boats and went ashore with forty-nine. Pigafetta put the defenders at about fifteen hundred. The ships' guns could not reach the beach, the armoured men were overwhelmed, and Magellan fell, with several others.",
    "positions": {
     "landing": {
      "at": [
@@ -6051,8 +6361,16 @@
        10.3
       ],
       [
-       123.98,
-       10.29
+       123.945,
+       10.335
+      ],
+      [
+       123.99,
+       10.345
+      ],
+      [
+       124.02,
+       10.33
       ],
       [
        124.011444,
@@ -6116,15 +6434,15 @@
    "id": "southeast-asia",
    "title": "Massacre at Cebu, search for the Moluccas",
    "time": "May – Oct 1521",
-   "narrative": "The survivors chose Duarte Barbosa and Juan Serrano as joint commanders. On 1 May Humabon invited the officers to a feast; twenty-seven were killed, and the ships left Serrano behind. With 115 men too few for three ships, the Concepción was burned on 2 May. The Trinidad and Victoria then wandered through the archipelago for six months, calling at Palawan and Brunei and seizing a junk. On 21 September Carvalho was deposed; Elcano took command of the Victoria and Gonzalo de Espinosa the Trinidad.",
+   "narrative": "The survivors chose Duarte Barbosa and Juan Serrano as joint commanders. On 1 May Humabon invited the officers to a feast, where Barbosa and many others were killed. Too few men were left to sail three ships, and the Concepción was burned on 2 May. The Trinidad and Victoria then wandered through Southeast Asia for six months, calling at Palawan and Brunei and seizing a junk. In September João Lopes Carvalho was deposed as captain-general; Elcano took command of the Victoria and Gonzalo de Espinosa the Trinidad.",
    "positions": {
     "landing": {
      "state": "hidden"
     },
     "armada": {
      "at": [
-      115.05,
-      5.0
+      115.12,
+      5.06
      ]
     }
    },
@@ -6138,16 +6456,24 @@
        10.3
       ],
       [
-       123.98,
-       10.1
+       123.92,
+       10.245
       ],
       [
-       123.7,
-       9.0
+       123.78,
+       10.05
       ],
       [
-       122.0,
-       8.4
+       123.65,
+       9.75
+      ],
+      [
+       123.85,
+       9.05
+      ],
+      [
+       122.2,
+       8.6
       ],
       [
        120.0,
@@ -6158,12 +6484,44 @@
        9.74
       ],
       [
-       116.5,
-       7.5
+       118.9,
+       9.5
+      ],
+      [
+       118.4,
+       8.9
+      ],
+      [
+       117.75,
+       8.35
+      ],
+      [
+       117.2,
+       7.55
+      ],
+      [
+       116.6,
+       7.35
+      ],
+      [
+       116.0,
+       6.6
+      ],
+      [
+       115.5,
+       5.95
+      ],
+      [
+       115.1,
+       5.5
       ],
       [
        115.05,
-       5.0
+       5.2
+      ],
+      [
+       115.12,
+       5.06
       ]
      ],
      "conjectural": true
@@ -6190,11 +6548,11 @@
     {
      "name": "Juan Sebastián Elcano",
      "wikidata": "Q201510",
-     "role": "captain of the Victoria from 21 September"
+     "role": "captain of the Victoria from September 1521"
     },
     {
      "name": "Palawan",
-     "wikidata": "Q13869",
+     "wikidata": "Q1061269",
      "role": "call on the way to Brunei"
     }
    ],
@@ -6217,32 +6575,36 @@
        10.3
       ],
       [
-       123.98,
-       10.1
+       123.92,
+       10.245
       ],
       [
-       123.8398,
-       9.55
+       123.78,
+       10.05
       ],
       [
-       123.7,
-       9.0
+       123.65,
+       9.75
       ],
       [
-       122.8493,
-       8.7009
+       123.85,
+       9.05
       ],
       [
-       122.0,
-       8.4
+       123.0245,
+       8.8259
       ],
       [
-       121.334,
-       8.6012
+       122.2,
+       8.6
       ],
       [
-       120.6674,
-       8.8012
+       121.4672,
+       8.7347
+      ],
+      [
+       120.7339,
+       8.8681
       ],
       [
        120.0,
@@ -6257,36 +6619,52 @@
        9.74
       ],
       [
-       118.1775,
-       9.1812
+       118.9,
+       9.5
       ],
       [
-       117.6167,
-       8.6216
+       118.4,
+       8.9
       ],
       [
-       117.0576,
-       8.0612
+       117.75,
+       8.35
       ],
       [
-       116.5,
-       7.5
+       117.4747,
+       7.9501
       ],
       [
-       116.1362,
-       6.8754
+       117.2,
+       7.55
       ],
       [
-       115.7733,
-       6.2505
+       116.6,
+       7.35
       ],
       [
-       115.4112,
-       5.6254
+       116.2998,
+       6.9751
+      ],
+      [
+       116.0,
+       6.6
+      ],
+      [
+       115.5,
+       5.95
+      ],
+      [
+       115.1,
+       5.5
       ],
       [
        115.05,
-       5.0
+       5.2
+      ],
+      [
+       115.12,
+       5.06
       ]
      ]
     }
@@ -6311,16 +6689,48 @@
      "type": "sail",
      "path": [
       [
-       115.05,
-       5.0
+       115.12,
+       5.06
       ],
       [
-       117.0,
-       7.0
+       115.05,
+       5.2
+      ],
+      [
+       115.1,
+       5.5
+      ],
+      [
+       115.5,
+       5.95
+      ],
+      [
+       116.0,
+       6.6
+      ],
+      [
+       116.6,
+       7.35
+      ],
+      [
+       117.2,
+       7.55
+      ],
+      [
+       118.5,
+       7.6
       ],
       [
        120.5,
-       7.0
+       7.3
+      ],
+      [
+       122.0,
+       6.8
+      ],
+      [
+       122.3,
+       6.75
       ],
       [
        123.0,
@@ -6333,6 +6743,14 @@
       [
        127.0,
        3.8
+      ],
+      [
+       127.15,
+       1.2
+      ],
+      [
+       127.25,
+       0.72
       ],
       [
        127.364025,
@@ -6388,32 +6806,36 @@
        10.3
       ],
       [
-       123.98,
-       10.1
+       123.92,
+       10.245
       ],
       [
-       123.8398,
-       9.55
+       123.78,
+       10.05
       ],
       [
-       123.7,
-       9.0
+       123.65,
+       9.75
       ],
       [
-       122.8493,
-       8.7009
+       123.85,
+       9.05
       ],
       [
-       122.0,
-       8.4
+       123.0245,
+       8.8259
       ],
       [
-       121.334,
-       8.6012
+       122.2,
+       8.6
       ],
       [
-       120.6674,
-       8.8012
+       121.4672,
+       8.7347
+      ],
+      [
+       120.7339,
+       8.8681
       ],
       [
        120.0,
@@ -6428,76 +6850,112 @@
        9.74
       ],
       [
-       118.1775,
-       9.1812
+       118.9,
+       9.5
       ],
       [
-       117.6167,
-       8.6216
+       118.4,
+       8.9
       ],
       [
-       117.0576,
-       8.0612
+       117.75,
+       8.35
       ],
       [
-       116.5,
-       7.5
+       117.4747,
+       7.9501
       ],
       [
-       116.1362,
-       6.8754
+       117.2,
+       7.55
       ],
       [
-       115.7733,
-       6.2505
+       116.6,
+       7.35
       ],
       [
-       115.4112,
-       5.6254
+       116.2998,
+       6.9751
+      ],
+      [
+       116.0,
+       6.6
+      ],
+      [
+       115.5,
+       5.95
+      ],
+      [
+       115.1,
+       5.5
       ],
       [
        115.05,
-       5.0
+       5.2
       ],
       [
-       115.5362,
-       5.5006
+       115.12,
+       5.06
       ],
       [
-       116.0232,
-       6.0009
+       115.05,
+       5.2
       ],
       [
-       116.5111,
-       6.5007
+       115.1,
+       5.5
       ],
       [
-       117.0,
-       7.0
+       115.5,
+       5.95
       ],
       [
-       117.875,
-       7.0024
+       116.0,
+       6.6
       ],
       [
-       118.75,
-       7.0032
+       116.2998,
+       6.9751
       ],
       [
-       119.625,
-       7.0024
+       116.6,
+       7.35
+      ],
+      [
+       117.2,
+       7.55
+      ],
+      [
+       117.85,
+       7.5755
+      ],
+      [
+       118.5,
+       7.6
+      ],
+      [
+       119.167,
+       7.501
+      ],
+      [
+       119.8336,
+       7.401
       ],
       [
        120.5,
-       7.0
+       7.3
       ],
       [
-       121.3341,
-       6.7681
+       121.2504,
+       7.0506
       ],
       [
-       122.1675,
-       6.5347
+       122.0,
+       6.8
+      ],
+      [
+       122.3,
+       6.75
       ],
       [
        123.0,
@@ -6528,16 +6986,20 @@
        3.8
       ],
       [
-       127.1002,
-       3.0208
+       127.0501,
+       2.9333
       ],
       [
-       127.2002,
-       2.2417
+       127.1001,
+       2.0667
       ],
       [
-       127.3001,
-       1.4625
+       127.15,
+       1.2
+      ],
+      [
+       127.25,
+       0.72
       ],
       [
        127.4,
@@ -6551,17 +7013,16 @@
    "id": "indian-ocean",
    "title": "The Victoria alone",
    "time": "21 Dec 1521 – 6 May 1522",
-   "narrative": "On 21 December 1521 the Victoria sailed from Tidore under Elcano with her cargo of cloves, taking the Indian Ocean route and keeping well away from Portuguese posts. She rounded the Cape of Good Hope on 6 May 1522 with only rice left to eat. The line through the Banda Sea and south of Java is a reconstruction. Twenty men died of hunger on the way north.",
+   "narrative": "On 21 December 1521 the Victoria sailed from Tidore under Elcano with her cargo of cloves, taking the Indian Ocean route and keeping well away from Portuguese posts. After fifteen days of repairs at Wetar she made for Timor, left it on 7 February 1522 and sailed west near 10°32′S, past Christmas Island and the Cocos Islands, before turning south-west to keep clear of Portuguese India. She rounded the Cape of Good Hope on 6 May 1522 with only rice left to eat.",
    "positions": {
     "armada": {
      "state": "hidden"
     },
     "trinidad": {
      "at": [
-      127.4,
-      0.68333
-     ],
-     "state": "aground"
+      127.337043,
+      0.701316
+     ]
     },
     "victoria": {
      "at": [
@@ -6580,39 +7041,103 @@
        0.68333
       ],
       [
+       127.25,
+       0.55
+      ],
+      [
+       127.2,
+       0.2
+      ],
+      [
+       126.9,
+       -0.4
+      ],
+      [
+       126.9,
+       -1.5
+      ],
+      [
        127.0,
        -2.0
       ],
       [
-       126.3,
-       -6.0
+       127.4,
+       -3.0
       ],
       [
-       124.0,
-       -8.3
+       127.4,
+       -4.0
+      ],
+      [
+       126.6,
+       -6.5
+      ],
+      [
+       126.3,
+       -7.3
+      ],
+      [
+       126.3,
+       -8.15
+      ],
+      [
+       125.3,
+       -8.35
+      ],
+      [
+       124.5,
+       -8.6
+      ],
+      [
+       123.8,
+       -9.3
+      ],
+      [
+       122.8,
+       -10.0
+      ],
+      [
+       120.5,
+       -10.7
       ],
       [
        118.0,
-       -11.5
+       -10.6
       ],
       [
-       105.0,
-       -13.0
+       114.0,
+       -10.6
       ],
       [
-       85.0,
-       -22.0
+       110.0,
+       -10.5
       ],
       [
-       65.0,
-       -30.0
+       105.6,
+       -10.9
       ],
       [
-       45.0,
-       -35.0
+       97.2,
+       -12.6
       ],
       [
-       30.0,
+       87.0,
+       -25.0
+      ],
+      [
+       78.2,
+       -37.6
+      ],
+      [
+       60.0,
+       -38.5
+      ],
+      [
+       40.0,
+       -38.0
+      ],
+      [
+       25.0,
        -36.0
       ],
       [
@@ -6668,504 +7193,564 @@
        0.6833
       ],
       [
-       127.3,
-       0.0125
+       127.25,
+       0.55
       ],
       [
-       127.2001,
-       -0.6583
+       127.2,
+       0.2
       ],
       [
-       127.1001,
-       -1.3292
+       126.9,
+       -0.4
+      ],
+      [
+       126.9,
+       -0.95
+      ],
+      [
+       126.9,
+       -1.5
       ],
       [
        127.0,
        -2.0
       ],
       [
-       126.8605,
-       -2.8
+       127.1999,
+       -2.5
       ],
       [
-       126.7208,
-       -3.6001
+       127.4,
+       -3.0
       ],
       [
-       126.5808,
-       -4.4001
+       127.4,
+       -3.5
       ],
       [
-       126.4406,
-       -5.2001
+       127.4,
+       -4.0
+      ],
+      [
+       127.134,
+       -4.8334
+      ],
+      [
+       126.8674,
+       -5.6668
+      ],
+      [
+       126.6,
+       -6.5
       ],
       [
        126.3,
-       -6.0
+       -7.3
       ],
       [
-       125.7271,
-       -6.576
+       126.3,
+       -8.15
       ],
       [
-       125.1529,
-       -7.1514
+       125.8001,
+       -8.2503
       ],
       [
-       124.5772,
-       -7.7261
+       125.3,
+       -8.35
       ],
       [
-       124.0,
-       -8.3
+       124.5,
+       -8.6
       ],
       [
-       123.2562,
-       -8.7056
+       124.1503,
+       -8.9502
       ],
       [
-       122.5107,
-       -9.1097
+       123.8,
+       -9.3
       ],
       [
-       121.7635,
-       -9.5123
+       123.3005,
+       -9.6504
       ],
       [
-       121.0146,
-       -9.9133
+       122.8,
+       -10.0
       ],
       [
-       120.2639,
-       -10.3127
+       122.0345,
+       -10.2351
       ],
       [
-       119.5113,
-       -10.7103
+       121.2678,
+       -10.4685
       ],
       [
-       118.7567,
-       -11.1061
+       120.5,
+       -10.7
+      ],
+      [
+       119.6665,
+       -10.6689
+      ],
+      [
+       118.8331,
+       -10.6355
       ],
       [
        118.0,
-       -11.5
+       -10.6
       ],
       [
-       117.1381,
-       -11.6187
+       117.2,
+       -10.604
       ],
       [
-       116.2755,
-       -11.7349
+       116.4,
+       -10.6061
       ],
       [
-       115.4122,
-       -11.8485
+       115.6,
+       -10.6061
       ],
       [
-       114.5481,
-       -11.9594
+       114.8,
+       -10.604
       ],
       [
-       113.6834,
-       -12.0678
+       114.0,
+       -10.6
       ],
       [
-       112.818,
-       -12.1734
+       113.1998,
+       -10.584
       ],
       [
-       111.9519,
-       -12.2764
+       112.3997,
+       -10.566
       ],
       [
-       111.0851,
-       -12.3766
+       111.5997,
+       -10.546
       ],
       [
-       110.2176,
-       -12.4741
+       110.7998,
+       -10.524
       ],
       [
-       109.3496,
-       -12.5688
+       110.0,
+       -10.5
       ],
       [
-       108.4809,
-       -12.6607
+       109.1209,
+       -10.5849
       ],
       [
-       107.6115,
-       -12.7498
+       108.2414,
+       -10.6674
       ],
       [
-       106.7416,
-       -12.8361
+       107.3614,
+       -10.7474
       ],
       [
-       105.8711,
-       -12.9195
+       106.4809,
+       -10.825
       ],
       [
-       105.0,
-       -13.0
+       105.6,
+       -10.9
       ],
       [
-       104.2039,
-       -13.4115
+       104.7647,
+       -11.0808
       ],
       [
-       103.4051,
-       -13.8205
+       103.9283,
+       -11.2594
       ],
       [
-       102.6035,
-       -14.2269
+       103.0909,
+       -11.4356
       ],
       [
-       101.799,
-       -14.6306
+       102.2525,
+       -11.6094
       ],
       [
-       100.9916,
-       -15.0316
+       101.413,
+       -11.7808
       ],
       [
-       100.1811,
-       -15.4296
+       100.5725,
+       -11.9497
       ],
       [
-       99.3675,
-       -15.8248
+       99.7309,
+       -12.1161
       ],
       [
-       98.5508,
-       -16.2169
+       98.8883,
+       -12.28
       ],
       [
-       97.7308,
-       -16.6058
+       98.0447,
+       -12.4413
       ],
       [
-       96.9075,
-       -16.9916
+       97.2,
+       -12.6
       ],
       [
-       96.0808,
-       -17.374
+       96.6684,
+       -13.3017
       ],
       [
-       95.2507,
-       -17.753
+       96.1338,
+       -14.0023
       ],
       [
-       94.4171,
-       -18.1285
+       95.5959,
+       -14.7017
       ],
       [
-       93.5799,
-       -18.5004
+       95.0545,
+       -15.3998
       ],
       [
-       92.739,
-       -18.8685
+       94.5095,
+       -16.0967
       ],
       [
-       91.8945,
-       -19.2329
+       93.9606,
+       -16.7921
       ],
       [
-       91.0463,
-       -19.5935
+       93.4078,
+       -17.4861
       ],
       [
-       90.1942,
-       -19.95
+       92.8507,
+       -18.1785
       ],
       [
-       89.3384,
-       -20.3024
+       92.2891,
+       -18.8694
       ],
       [
-       88.4786,
-       -20.6507
+       91.7229,
+       -19.5585
       ],
       [
-       87.6149,
-       -20.9947
+       91.1519,
+       -20.2458
       ],
       [
-       86.7473,
-       -21.3343
+       90.5758,
+       -20.9313
       ],
       [
-       85.8757,
-       -21.6694
+       89.9944,
+       -21.6148
       ],
       [
-       85.0,
-       -22.0
+       89.4075,
+       -22.2963
       ],
       [
-       84.149,
-       -22.4194
+       88.8148,
+       -22.9757
       ],
       [
-       83.2928,
-       -22.8343
+       88.2162,
+       -23.6528
       ],
       [
-       82.4314,
-       -23.2447
+       87.6113,
+       -24.3276
       ],
       [
-       81.5648,
-       -23.6503
+       87.0,
+       -25.0
       ],
       [
-       80.6928,
-       -24.051
+       86.5415,
+       -25.756
       ],
       [
-       79.8153,
-       -24.4468
+       86.077,
+       -26.5106
       ],
       [
-       78.9324,
-       -24.8375
+       85.6065,
+       -27.2636
       ],
       [
-       78.0439,
-       -25.223
+       85.1295,
+       -28.0151
       ],
       [
-       77.1498,
-       -25.6031
+       84.6458,
+       -28.7649
       ],
       [
-       76.25,
-       -25.9778
+       84.1552,
+       -29.5129
       ],
       [
-       75.3446,
-       -26.3468
+       83.6572,
+       -30.2591
       ],
       [
-       74.4333,
-       -26.7101
+       83.1517,
+       -31.0034
       ],
       [
-       73.5163,
-       -27.0676
+       82.6382,
+       -31.7457
       ],
       [
-       72.5935,
-       -27.4191
+       82.1164,
+       -32.4859
       ],
       [
-       71.6648,
-       -27.7645
+       81.5859,
+       -33.2239
       ],
       [
-       70.7303,
-       -28.1036
+       81.0465,
+       -33.9596
       ],
       [
-       69.7899,
-       -28.4364
+       80.4976,
+       -34.6929
       ],
       [
-       68.8437,
-       -28.7626
+       79.939,
+       -35.4237
       ],
       [
-       67.8915,
-       -29.0822
+       79.3701,
+       -36.1519
       ],
       [
-       66.9335,
-       -29.3951
+       78.7906,
+       -36.8774
       ],
       [
-       65.9697,
-       -29.7011
+       78.2,
+       -37.6
       ],
       [
-       65.0,
-       -30.0
+       77.0815,
+       -37.738
       ],
       [
-       64.0555,
-       -30.3221
+       75.9589,
+       -37.8654
       ],
       [
-       63.1048,
-       -30.6375
+       74.8327,
+       -37.9821
       ],
       [
-       62.1479,
-       -30.9458
+       73.703,
+       -38.0881
       ],
       [
-       61.1849,
-       -31.2471
+       72.5702,
+       -38.1832
       ],
       [
-       60.2159,
-       -31.5411
+       71.4346,
+       -38.2673
       ],
       [
-       59.2408,
-       -31.8278
+       70.2966,
+       -38.3405
       ],
       [
-       58.2597,
-       -32.107
+       69.1564,
+       -38.4027
       ],
       [
-       57.2726,
-       -32.3786
+       68.0145,
+       -38.4539
       ],
       [
-       56.2797,
-       -32.6424
+       66.871,
+       -38.4939
       ],
       [
-       55.281,
-       -32.8984
+       65.7265,
+       -38.5228
       ],
       [
-       54.2766,
-       -33.1464
+       64.5813,
+       -38.5406
       ],
       [
-       53.2666,
-       -33.3864
+       63.4357,
+       -38.5472
       ],
       [
-       52.2511,
-       -33.618
+       62.29,
+       -38.5426
       ],
       [
-       51.2303,
-       -33.8414
+       61.1447,
+       -38.5269
       ],
       [
-       50.2041,
-       -34.0563
+       60.0,
+       -38.5
       ],
       [
-       49.1729,
-       -34.2626
+       58.889,
+       -38.562
       ],
       [
-       48.1367,
-       -34.4602
+       57.7763,
+       -38.6134
       ],
       [
-       47.0957,
-       -34.6491
+       56.6621,
+       -38.6544
       ],
       [
-       46.0501,
-       -34.829
+       55.5468,
+       -38.6847
       ],
       [
-       45.0,
-       -35.0
+       54.4307,
+       -38.7044
       ],
       [
-       43.9441,
-       -35.1326
+       53.3142,
+       -38.7135
       ],
       [
-       42.885,
-       -35.256
+       52.1976,
+       -38.712
       ],
       [
-       41.8227,
-       -35.3702
+       51.0811,
+       -38.6999
       ],
       [
-       40.7575,
-       -35.475
+       49.9652,
+       -38.6772
       ],
       [
-       39.6896,
-       -35.5705
+       48.8502,
+       -38.6439
       ],
       [
-       38.6194,
-       -35.6565
+       47.7364,
+       -38.6
       ],
       [
-       37.547,
-       -35.733
+       46.6241,
+       -38.5455
       ],
       [
-       36.4726,
-       -35.8
+       45.5137,
+       -38.4806
       ],
       [
-       35.3965,
-       -35.8575
+       44.4054,
+       -38.4052
       ],
       [
-       34.319,
-       -35.9053
+       43.2996,
+       -38.3193
       ],
       [
-       33.2404,
-       -35.9435
+       42.1966,
+       -38.2232
       ],
       [
-       32.1608,
-       -35.972
+       41.0966,
+       -38.1167
       ],
       [
-       31.0806,
-       -35.9908
+       40.0,
+       -38.0
       ],
       [
-       30.0,
+       38.9055,
+       -37.921
+      ],
+      [
+       37.8135,
+       -37.8319
+      ],
+      [
+       36.7243,
+       -37.7327
+      ],
+      [
+       35.6382,
+       -37.6236
+      ],
+      [
+       34.5554,
+       -37.5045
+      ],
+      [
+       33.4762,
+       -37.3755
+      ],
+      [
+       32.4008,
+       -37.2368
+      ],
+      [
+       31.3295,
+       -37.0884
+      ],
+      [
+       30.2625,
+       -36.9305
+      ],
+      [
+       29.2001,
+       -36.763
+      ],
+      [
+       28.1424,
+       -36.5861
+      ],
+      [
+       27.0897,
+       -36.3999
+      ],
+      [
+       26.0422,
+       -36.2045
+      ],
+      [
+       25.0,
        -36.0
       ],
       [
-       28.9944,
-       -35.9774
+       23.9942,
+       -35.8966
       ],
       [
-       27.9896,
-       -35.9465
+       22.9911,
+       -35.7849
       ],
       [
-       26.9856,
-       -35.9072
+       21.9909,
+       -35.6648
       ],
       [
-       25.9827,
-       -35.8596
-      ],
-      [
-       24.9811,
-       -35.8036
-      ],
-      [
-       23.9811,
-       -35.7393
-      ],
-      [
-       22.9827,
-       -35.6668
-      ],
-      [
-       21.9863,
-       -35.586
-      ],
-      [
-       20.992,
-       -35.4971
+       20.9938,
+       -35.5365
       ],
       [
        20.0,
@@ -7187,15 +7772,15 @@
    "id": "cape-verde",
    "title": "Cape Verde and a lost day",
    "time": "9 – 10 Jul 1522",
-   "narrative": "Starving, the Victoria put in at Portuguese Cape Verde on 9 July 1522. Elcano's careful log said 9 July; ashore it was already 10 July. The crew bought food at first by claiming to come from the Americas, but when the Portuguese found cloves aboard they seized thirteen men. The Victoria slipped away with her cargo of 26 tons of spices. By then twenty men had died of hunger.",
+   "narrative": "Starving, the Victoria put in at Ribeira Grande in Portuguese Cape Verde on 9 July 1522. By the crew's careful records it was 9 July; ashore it was already 10 July. The crew bought food at first by claiming to come from the Americas, but when the Portuguese found she was carrying spices from the East Indies they detained thirteen men. The Victoria slipped away with her cargo of 26 tons of spices. By then twenty men had died of hunger.",
    "positions": {
     "trinidad": {
      "state": "hidden"
     },
     "victoria": {
      "at": [
-      -23.537081,
-      14.908727
+      -23.63209,
+      14.88969
      ]
     }
    },
@@ -7241,8 +7826,8 @@
        8.0
       ],
       [
-       -23.537081,
-       14.908727
+       -23.63209,
+       14.88969
       ]
      ],
      "conjectural": true
@@ -7267,14 +7852,14 @@
    },
    "entities": [
     {
-     "name": "Praia",
-     "wikidata": "Q3751",
-     "role": "port in Portuguese Cape Verde"
+     "name": "Cidade Velha",
+     "wikidata": "Q464913",
+     "role": "Ribeira Grande, the Portuguese port of call"
     },
     {
      "name": "Kingdom of Portugal",
      "wikidata": "Q45670",
-     "role": "seized thirteen men",
+     "role": "detained thirteen men",
      "show": true
     },
     {
@@ -7296,504 +7881,564 @@
        0.6833
       ],
       [
-       127.3,
-       0.0125
+       127.25,
+       0.55
       ],
       [
-       127.2001,
-       -0.6583
+       127.2,
+       0.2
       ],
       [
-       127.1001,
-       -1.3292
+       126.9,
+       -0.4
+      ],
+      [
+       126.9,
+       -0.95
+      ],
+      [
+       126.9,
+       -1.5
       ],
       [
        127.0,
        -2.0
       ],
       [
-       126.8605,
-       -2.8
+       127.1999,
+       -2.5
       ],
       [
-       126.7208,
-       -3.6001
+       127.4,
+       -3.0
       ],
       [
-       126.5808,
-       -4.4001
+       127.4,
+       -3.5
       ],
       [
-       126.4406,
-       -5.2001
+       127.4,
+       -4.0
+      ],
+      [
+       127.134,
+       -4.8334
+      ],
+      [
+       126.8674,
+       -5.6668
+      ],
+      [
+       126.6,
+       -6.5
       ],
       [
        126.3,
-       -6.0
+       -7.3
       ],
       [
-       125.7271,
-       -6.576
+       126.3,
+       -8.15
       ],
       [
-       125.1529,
-       -7.1514
+       125.8001,
+       -8.2503
       ],
       [
-       124.5772,
-       -7.7261
+       125.3,
+       -8.35
       ],
       [
-       124.0,
-       -8.3
+       124.5,
+       -8.6
       ],
       [
-       123.2562,
-       -8.7056
+       124.1503,
+       -8.9502
       ],
       [
-       122.5107,
-       -9.1097
+       123.8,
+       -9.3
       ],
       [
-       121.7635,
-       -9.5123
+       123.3005,
+       -9.6504
       ],
       [
-       121.0146,
-       -9.9133
+       122.8,
+       -10.0
       ],
       [
-       120.2639,
-       -10.3127
+       122.0345,
+       -10.2351
       ],
       [
-       119.5113,
-       -10.7103
+       121.2678,
+       -10.4685
       ],
       [
-       118.7567,
-       -11.1061
+       120.5,
+       -10.7
+      ],
+      [
+       119.6665,
+       -10.6689
+      ],
+      [
+       118.8331,
+       -10.6355
       ],
       [
        118.0,
-       -11.5
+       -10.6
       ],
       [
-       117.1381,
-       -11.6187
+       117.2,
+       -10.604
       ],
       [
-       116.2755,
-       -11.7349
+       116.4,
+       -10.6061
       ],
       [
-       115.4122,
-       -11.8485
+       115.6,
+       -10.6061
       ],
       [
-       114.5481,
-       -11.9594
+       114.8,
+       -10.604
       ],
       [
-       113.6834,
-       -12.0678
+       114.0,
+       -10.6
       ],
       [
-       112.818,
-       -12.1734
+       113.1998,
+       -10.584
       ],
       [
-       111.9519,
-       -12.2764
+       112.3997,
+       -10.566
       ],
       [
-       111.0851,
-       -12.3766
+       111.5997,
+       -10.546
       ],
       [
-       110.2176,
-       -12.4741
+       110.7998,
+       -10.524
       ],
       [
-       109.3496,
-       -12.5688
+       110.0,
+       -10.5
       ],
       [
-       108.4809,
-       -12.6607
+       109.1209,
+       -10.5849
       ],
       [
-       107.6115,
-       -12.7498
+       108.2414,
+       -10.6674
       ],
       [
-       106.7416,
-       -12.8361
+       107.3614,
+       -10.7474
       ],
       [
-       105.8711,
-       -12.9195
+       106.4809,
+       -10.825
       ],
       [
-       105.0,
-       -13.0
+       105.6,
+       -10.9
       ],
       [
-       104.2039,
-       -13.4115
+       104.7647,
+       -11.0808
       ],
       [
-       103.4051,
-       -13.8205
+       103.9283,
+       -11.2594
       ],
       [
-       102.6035,
-       -14.2269
+       103.0909,
+       -11.4356
       ],
       [
-       101.799,
-       -14.6306
+       102.2525,
+       -11.6094
       ],
       [
-       100.9916,
-       -15.0316
+       101.413,
+       -11.7808
       ],
       [
-       100.1811,
-       -15.4296
+       100.5725,
+       -11.9497
       ],
       [
-       99.3675,
-       -15.8248
+       99.7309,
+       -12.1161
       ],
       [
-       98.5508,
-       -16.2169
+       98.8883,
+       -12.28
       ],
       [
-       97.7308,
-       -16.6058
+       98.0447,
+       -12.4413
       ],
       [
-       96.9075,
-       -16.9916
+       97.2,
+       -12.6
       ],
       [
-       96.0808,
-       -17.374
+       96.6684,
+       -13.3017
       ],
       [
-       95.2507,
-       -17.753
+       96.1338,
+       -14.0023
       ],
       [
-       94.4171,
-       -18.1285
+       95.5959,
+       -14.7017
       ],
       [
-       93.5799,
-       -18.5004
+       95.0545,
+       -15.3998
       ],
       [
-       92.739,
-       -18.8685
+       94.5095,
+       -16.0967
       ],
       [
-       91.8945,
-       -19.2329
+       93.9606,
+       -16.7921
       ],
       [
-       91.0463,
-       -19.5935
+       93.4078,
+       -17.4861
       ],
       [
-       90.1942,
-       -19.95
+       92.8507,
+       -18.1785
       ],
       [
-       89.3384,
-       -20.3024
+       92.2891,
+       -18.8694
       ],
       [
-       88.4786,
-       -20.6507
+       91.7229,
+       -19.5585
       ],
       [
-       87.6149,
-       -20.9947
+       91.1519,
+       -20.2458
       ],
       [
-       86.7473,
-       -21.3343
+       90.5758,
+       -20.9313
       ],
       [
-       85.8757,
-       -21.6694
+       89.9944,
+       -21.6148
       ],
       [
-       85.0,
-       -22.0
+       89.4075,
+       -22.2963
       ],
       [
-       84.149,
-       -22.4194
+       88.8148,
+       -22.9757
       ],
       [
-       83.2928,
-       -22.8343
+       88.2162,
+       -23.6528
       ],
       [
-       82.4314,
-       -23.2447
+       87.6113,
+       -24.3276
       ],
       [
-       81.5648,
-       -23.6503
+       87.0,
+       -25.0
       ],
       [
-       80.6928,
-       -24.051
+       86.5415,
+       -25.756
       ],
       [
-       79.8153,
-       -24.4468
+       86.077,
+       -26.5106
       ],
       [
-       78.9324,
-       -24.8375
+       85.6065,
+       -27.2636
       ],
       [
-       78.0439,
-       -25.223
+       85.1295,
+       -28.0151
       ],
       [
-       77.1498,
-       -25.6031
+       84.6458,
+       -28.7649
       ],
       [
-       76.25,
-       -25.9778
+       84.1552,
+       -29.5129
       ],
       [
-       75.3446,
-       -26.3468
+       83.6572,
+       -30.2591
       ],
       [
-       74.4333,
-       -26.7101
+       83.1517,
+       -31.0034
       ],
       [
-       73.5163,
-       -27.0676
+       82.6382,
+       -31.7457
       ],
       [
-       72.5935,
-       -27.4191
+       82.1164,
+       -32.4859
       ],
       [
-       71.6648,
-       -27.7645
+       81.5859,
+       -33.2239
       ],
       [
-       70.7303,
-       -28.1036
+       81.0465,
+       -33.9596
       ],
       [
-       69.7899,
-       -28.4364
+       80.4976,
+       -34.6929
       ],
       [
-       68.8437,
-       -28.7626
+       79.939,
+       -35.4237
       ],
       [
-       67.8915,
-       -29.0822
+       79.3701,
+       -36.1519
       ],
       [
-       66.9335,
-       -29.3951
+       78.7906,
+       -36.8774
       ],
       [
-       65.9697,
-       -29.7011
+       78.2,
+       -37.6
       ],
       [
-       65.0,
-       -30.0
+       77.0815,
+       -37.738
       ],
       [
-       64.0555,
-       -30.3221
+       75.9589,
+       -37.8654
       ],
       [
-       63.1048,
-       -30.6375
+       74.8327,
+       -37.9821
       ],
       [
-       62.1479,
-       -30.9458
+       73.703,
+       -38.0881
       ],
       [
-       61.1849,
-       -31.2471
+       72.5702,
+       -38.1832
       ],
       [
-       60.2159,
-       -31.5411
+       71.4346,
+       -38.2673
       ],
       [
-       59.2408,
-       -31.8278
+       70.2966,
+       -38.3405
       ],
       [
-       58.2597,
-       -32.107
+       69.1564,
+       -38.4027
       ],
       [
-       57.2726,
-       -32.3786
+       68.0145,
+       -38.4539
       ],
       [
-       56.2797,
-       -32.6424
+       66.871,
+       -38.4939
       ],
       [
-       55.281,
-       -32.8984
+       65.7265,
+       -38.5228
       ],
       [
-       54.2766,
-       -33.1464
+       64.5813,
+       -38.5406
       ],
       [
-       53.2666,
-       -33.3864
+       63.4357,
+       -38.5472
       ],
       [
-       52.2511,
-       -33.618
+       62.29,
+       -38.5426
       ],
       [
-       51.2303,
-       -33.8414
+       61.1447,
+       -38.5269
       ],
       [
-       50.2041,
-       -34.0563
+       60.0,
+       -38.5
       ],
       [
-       49.1729,
-       -34.2626
+       58.889,
+       -38.562
       ],
       [
-       48.1367,
-       -34.4602
+       57.7763,
+       -38.6134
       ],
       [
-       47.0957,
-       -34.6491
+       56.6621,
+       -38.6544
       ],
       [
-       46.0501,
-       -34.829
+       55.5468,
+       -38.6847
       ],
       [
-       45.0,
-       -35.0
+       54.4307,
+       -38.7044
       ],
       [
-       43.9441,
-       -35.1326
+       53.3142,
+       -38.7135
       ],
       [
-       42.885,
-       -35.256
+       52.1976,
+       -38.712
       ],
       [
-       41.8227,
-       -35.3702
+       51.0811,
+       -38.6999
       ],
       [
-       40.7575,
-       -35.475
+       49.9652,
+       -38.6772
       ],
       [
-       39.6896,
-       -35.5705
+       48.8502,
+       -38.6439
       ],
       [
-       38.6194,
-       -35.6565
+       47.7364,
+       -38.6
       ],
       [
-       37.547,
-       -35.733
+       46.6241,
+       -38.5455
       ],
       [
-       36.4726,
-       -35.8
+       45.5137,
+       -38.4806
       ],
       [
-       35.3965,
-       -35.8575
+       44.4054,
+       -38.4052
       ],
       [
-       34.319,
-       -35.9053
+       43.2996,
+       -38.3193
       ],
       [
-       33.2404,
-       -35.9435
+       42.1966,
+       -38.2232
       ],
       [
-       32.1608,
-       -35.972
+       41.0966,
+       -38.1167
       ],
       [
-       31.0806,
-       -35.9908
+       40.0,
+       -38.0
       ],
       [
-       30.0,
+       38.9055,
+       -37.921
+      ],
+      [
+       37.8135,
+       -37.8319
+      ],
+      [
+       36.7243,
+       -37.7327
+      ],
+      [
+       35.6382,
+       -37.6236
+      ],
+      [
+       34.5554,
+       -37.5045
+      ],
+      [
+       33.4762,
+       -37.3755
+      ],
+      [
+       32.4008,
+       -37.2368
+      ],
+      [
+       31.3295,
+       -37.0884
+      ],
+      [
+       30.2625,
+       -36.9305
+      ],
+      [
+       29.2001,
+       -36.763
+      ],
+      [
+       28.1424,
+       -36.5861
+      ],
+      [
+       27.0897,
+       -36.3999
+      ],
+      [
+       26.0422,
+       -36.2045
+      ],
+      [
+       25.0,
        -36.0
       ],
       [
-       28.9944,
-       -35.9774
+       23.9942,
+       -35.8966
       ],
       [
-       27.9896,
-       -35.9465
+       22.9911,
+       -35.7849
       ],
       [
-       26.9856,
-       -35.9072
+       21.9909,
+       -35.6648
       ],
       [
-       25.9827,
-       -35.8596
-      ],
-      [
-       24.9811,
-       -35.8036
-      ],
-      [
-       23.9811,
-       -35.7393
-      ],
-      [
-       22.9827,
-       -35.6668
-      ],
-      [
-       21.9863,
-       -35.586
-      ],
-      [
-       20.992,
-       -35.4971
+       20.9938,
+       -35.5365
       ],
       [
        20.0,
@@ -8088,48 +8733,48 @@
        8.0
       ],
       [
-       -17.5797,
-       8.6343
+       -17.5882,
+       8.6344
       ],
       [
-       -18.1613,
-       9.2677
+       -18.1783,
+       9.2678
       ],
       [
-       -18.7451,
-       9.9002
+       -18.7706,
+       9.9003
       ],
       [
-       -19.3311,
-       10.5317
+       -19.3651,
+       10.5318
       ],
       [
-       -19.9195,
+       -19.9621,
        11.1621
       ],
       [
-       -20.5105,
-       11.7914
+       -20.5617,
+       11.7913
       ],
       [
-       -21.1042,
-       12.4194
+       -21.1641,
+       12.4192
       ],
       [
-       -21.7007,
-       13.0461
+       -21.7693,
+       13.0458
       ],
       [
-       -22.3003,
-       13.6714
+       -22.3776,
+       13.6709
       ],
       [
-       -22.903,
-       14.2953
+       -22.9892,
+       14.2946
       ],
       [
-       -23.5092,
-       14.9177
+       -23.6042,
+       14.9167
       ]
      ]
     }
@@ -8154,28 +8799,36 @@
      "type": "sail",
      "path": [
       [
-       -23.50916,
-       14.91772
+       -23.60417,
+       14.91667
       ],
       [
-       -24.0,
+       -27.0,
        20.0
       ],
       [
+       -30.0,
+       30.0
+      ],
+      [
        -22.0,
-       22.0
+       41.5
       ],
       [
-       -18.0,
-       31.0
+       -14.0,
+       42.5
       ],
       [
-       -12.0,
-       36.0
+       -10.5,
+       39.0
+      ],
+      [
+       -9.3,
+       36.8
       ],
       [
        -8.0,
-       36.2
+       36.6
       ],
       [
        -6.45,
@@ -8236,504 +8889,564 @@
        0.6833
       ],
       [
-       127.3,
-       0.0125
+       127.25,
+       0.55
       ],
       [
-       127.2001,
-       -0.6583
+       127.2,
+       0.2
       ],
       [
-       127.1001,
-       -1.3292
+       126.9,
+       -0.4
+      ],
+      [
+       126.9,
+       -0.95
+      ],
+      [
+       126.9,
+       -1.5
       ],
       [
        127.0,
        -2.0
       ],
       [
-       126.8605,
-       -2.8
+       127.1999,
+       -2.5
       ],
       [
-       126.7208,
-       -3.6001
+       127.4,
+       -3.0
       ],
       [
-       126.5808,
-       -4.4001
+       127.4,
+       -3.5
       ],
       [
-       126.4406,
-       -5.2001
+       127.4,
+       -4.0
+      ],
+      [
+       127.134,
+       -4.8334
+      ],
+      [
+       126.8674,
+       -5.6668
+      ],
+      [
+       126.6,
+       -6.5
       ],
       [
        126.3,
-       -6.0
+       -7.3
       ],
       [
-       125.7271,
-       -6.576
+       126.3,
+       -8.15
       ],
       [
-       125.1529,
-       -7.1514
+       125.8001,
+       -8.2503
       ],
       [
-       124.5772,
-       -7.7261
+       125.3,
+       -8.35
       ],
       [
-       124.0,
-       -8.3
+       124.5,
+       -8.6
       ],
       [
-       123.2562,
-       -8.7056
+       124.1503,
+       -8.9502
       ],
       [
-       122.5107,
-       -9.1097
+       123.8,
+       -9.3
       ],
       [
-       121.7635,
-       -9.5123
+       123.3005,
+       -9.6504
       ],
       [
-       121.0146,
-       -9.9133
+       122.8,
+       -10.0
       ],
       [
-       120.2639,
-       -10.3127
+       122.0345,
+       -10.2351
       ],
       [
-       119.5113,
-       -10.7103
+       121.2678,
+       -10.4685
       ],
       [
-       118.7567,
-       -11.1061
+       120.5,
+       -10.7
+      ],
+      [
+       119.6665,
+       -10.6689
+      ],
+      [
+       118.8331,
+       -10.6355
       ],
       [
        118.0,
-       -11.5
+       -10.6
       ],
       [
-       117.1381,
-       -11.6187
+       117.2,
+       -10.604
       ],
       [
-       116.2755,
-       -11.7349
+       116.4,
+       -10.6061
       ],
       [
-       115.4122,
-       -11.8485
+       115.6,
+       -10.6061
       ],
       [
-       114.5481,
-       -11.9594
+       114.8,
+       -10.604
       ],
       [
-       113.6834,
-       -12.0678
+       114.0,
+       -10.6
       ],
       [
-       112.818,
-       -12.1734
+       113.1998,
+       -10.584
       ],
       [
-       111.9519,
-       -12.2764
+       112.3997,
+       -10.566
       ],
       [
-       111.0851,
-       -12.3766
+       111.5997,
+       -10.546
       ],
       [
-       110.2176,
-       -12.4741
+       110.7998,
+       -10.524
       ],
       [
-       109.3496,
-       -12.5688
+       110.0,
+       -10.5
       ],
       [
-       108.4809,
-       -12.6607
+       109.1209,
+       -10.5849
       ],
       [
-       107.6115,
-       -12.7498
+       108.2414,
+       -10.6674
       ],
       [
-       106.7416,
-       -12.8361
+       107.3614,
+       -10.7474
       ],
       [
-       105.8711,
-       -12.9195
+       106.4809,
+       -10.825
       ],
       [
-       105.0,
-       -13.0
+       105.6,
+       -10.9
       ],
       [
-       104.2039,
-       -13.4115
+       104.7647,
+       -11.0808
       ],
       [
-       103.4051,
-       -13.8205
+       103.9283,
+       -11.2594
       ],
       [
-       102.6035,
-       -14.2269
+       103.0909,
+       -11.4356
       ],
       [
-       101.799,
-       -14.6306
+       102.2525,
+       -11.6094
       ],
       [
-       100.9916,
-       -15.0316
+       101.413,
+       -11.7808
       ],
       [
-       100.1811,
-       -15.4296
+       100.5725,
+       -11.9497
       ],
       [
-       99.3675,
-       -15.8248
+       99.7309,
+       -12.1161
       ],
       [
-       98.5508,
-       -16.2169
+       98.8883,
+       -12.28
       ],
       [
-       97.7308,
-       -16.6058
+       98.0447,
+       -12.4413
       ],
       [
-       96.9075,
-       -16.9916
+       97.2,
+       -12.6
       ],
       [
-       96.0808,
-       -17.374
+       96.6684,
+       -13.3017
       ],
       [
-       95.2507,
-       -17.753
+       96.1338,
+       -14.0023
       ],
       [
-       94.4171,
-       -18.1285
+       95.5959,
+       -14.7017
       ],
       [
-       93.5799,
-       -18.5004
+       95.0545,
+       -15.3998
       ],
       [
-       92.739,
-       -18.8685
+       94.5095,
+       -16.0967
       ],
       [
-       91.8945,
-       -19.2329
+       93.9606,
+       -16.7921
       ],
       [
-       91.0463,
-       -19.5935
+       93.4078,
+       -17.4861
       ],
       [
-       90.1942,
-       -19.95
+       92.8507,
+       -18.1785
       ],
       [
-       89.3384,
-       -20.3024
+       92.2891,
+       -18.8694
       ],
       [
-       88.4786,
-       -20.6507
+       91.7229,
+       -19.5585
       ],
       [
-       87.6149,
-       -20.9947
+       91.1519,
+       -20.2458
       ],
       [
-       86.7473,
-       -21.3343
+       90.5758,
+       -20.9313
       ],
       [
-       85.8757,
-       -21.6694
+       89.9944,
+       -21.6148
       ],
       [
-       85.0,
-       -22.0
+       89.4075,
+       -22.2963
       ],
       [
-       84.149,
-       -22.4194
+       88.8148,
+       -22.9757
       ],
       [
-       83.2928,
-       -22.8343
+       88.2162,
+       -23.6528
       ],
       [
-       82.4314,
-       -23.2447
+       87.6113,
+       -24.3276
       ],
       [
-       81.5648,
-       -23.6503
+       87.0,
+       -25.0
       ],
       [
-       80.6928,
-       -24.051
+       86.5415,
+       -25.756
       ],
       [
-       79.8153,
-       -24.4468
+       86.077,
+       -26.5106
       ],
       [
-       78.9324,
-       -24.8375
+       85.6065,
+       -27.2636
       ],
       [
-       78.0439,
-       -25.223
+       85.1295,
+       -28.0151
       ],
       [
-       77.1498,
-       -25.6031
+       84.6458,
+       -28.7649
       ],
       [
-       76.25,
-       -25.9778
+       84.1552,
+       -29.5129
       ],
       [
-       75.3446,
-       -26.3468
+       83.6572,
+       -30.2591
       ],
       [
-       74.4333,
-       -26.7101
+       83.1517,
+       -31.0034
       ],
       [
-       73.5163,
-       -27.0676
+       82.6382,
+       -31.7457
       ],
       [
-       72.5935,
-       -27.4191
+       82.1164,
+       -32.4859
       ],
       [
-       71.6648,
-       -27.7645
+       81.5859,
+       -33.2239
       ],
       [
-       70.7303,
-       -28.1036
+       81.0465,
+       -33.9596
       ],
       [
-       69.7899,
-       -28.4364
+       80.4976,
+       -34.6929
       ],
       [
-       68.8437,
-       -28.7626
+       79.939,
+       -35.4237
       ],
       [
-       67.8915,
-       -29.0822
+       79.3701,
+       -36.1519
       ],
       [
-       66.9335,
-       -29.3951
+       78.7906,
+       -36.8774
       ],
       [
-       65.9697,
-       -29.7011
+       78.2,
+       -37.6
       ],
       [
-       65.0,
-       -30.0
+       77.0815,
+       -37.738
       ],
       [
-       64.0555,
-       -30.3221
+       75.9589,
+       -37.8654
       ],
       [
-       63.1048,
-       -30.6375
+       74.8327,
+       -37.9821
       ],
       [
-       62.1479,
-       -30.9458
+       73.703,
+       -38.0881
       ],
       [
-       61.1849,
-       -31.2471
+       72.5702,
+       -38.1832
       ],
       [
-       60.2159,
-       -31.5411
+       71.4346,
+       -38.2673
       ],
       [
-       59.2408,
-       -31.8278
+       70.2966,
+       -38.3405
       ],
       [
-       58.2597,
-       -32.107
+       69.1564,
+       -38.4027
       ],
       [
-       57.2726,
-       -32.3786
+       68.0145,
+       -38.4539
       ],
       [
-       56.2797,
-       -32.6424
+       66.871,
+       -38.4939
       ],
       [
-       55.281,
-       -32.8984
+       65.7265,
+       -38.5228
       ],
       [
-       54.2766,
-       -33.1464
+       64.5813,
+       -38.5406
       ],
       [
-       53.2666,
-       -33.3864
+       63.4357,
+       -38.5472
       ],
       [
-       52.2511,
-       -33.618
+       62.29,
+       -38.5426
       ],
       [
-       51.2303,
-       -33.8414
+       61.1447,
+       -38.5269
       ],
       [
-       50.2041,
-       -34.0563
+       60.0,
+       -38.5
       ],
       [
-       49.1729,
-       -34.2626
+       58.889,
+       -38.562
       ],
       [
-       48.1367,
-       -34.4602
+       57.7763,
+       -38.6134
       ],
       [
-       47.0957,
-       -34.6491
+       56.6621,
+       -38.6544
       ],
       [
-       46.0501,
-       -34.829
+       55.5468,
+       -38.6847
       ],
       [
-       45.0,
-       -35.0
+       54.4307,
+       -38.7044
       ],
       [
-       43.9441,
-       -35.1326
+       53.3142,
+       -38.7135
       ],
       [
-       42.885,
-       -35.256
+       52.1976,
+       -38.712
       ],
       [
-       41.8227,
-       -35.3702
+       51.0811,
+       -38.6999
       ],
       [
-       40.7575,
-       -35.475
+       49.9652,
+       -38.6772
       ],
       [
-       39.6896,
-       -35.5705
+       48.8502,
+       -38.6439
       ],
       [
-       38.6194,
-       -35.6565
+       47.7364,
+       -38.6
       ],
       [
-       37.547,
-       -35.733
+       46.6241,
+       -38.5455
       ],
       [
-       36.4726,
-       -35.8
+       45.5137,
+       -38.4806
       ],
       [
-       35.3965,
-       -35.8575
+       44.4054,
+       -38.4052
       ],
       [
-       34.319,
-       -35.9053
+       43.2996,
+       -38.3193
       ],
       [
-       33.2404,
-       -35.9435
+       42.1966,
+       -38.2232
       ],
       [
-       32.1608,
-       -35.972
+       41.0966,
+       -38.1167
       ],
       [
-       31.0806,
-       -35.9908
+       40.0,
+       -38.0
       ],
       [
-       30.0,
+       38.9055,
+       -37.921
+      ],
+      [
+       37.8135,
+       -37.8319
+      ],
+      [
+       36.7243,
+       -37.7327
+      ],
+      [
+       35.6382,
+       -37.6236
+      ],
+      [
+       34.5554,
+       -37.5045
+      ],
+      [
+       33.4762,
+       -37.3755
+      ],
+      [
+       32.4008,
+       -37.2368
+      ],
+      [
+       31.3295,
+       -37.0884
+      ],
+      [
+       30.2625,
+       -36.9305
+      ],
+      [
+       29.2001,
+       -36.763
+      ],
+      [
+       28.1424,
+       -36.5861
+      ],
+      [
+       27.0897,
+       -36.3999
+      ],
+      [
+       26.0422,
+       -36.2045
+      ],
+      [
+       25.0,
        -36.0
       ],
       [
-       28.9944,
-       -35.9774
+       23.9942,
+       -35.8966
       ],
       [
-       27.9896,
-       -35.9465
+       22.9911,
+       -35.7849
       ],
       [
-       26.9856,
-       -35.9072
+       21.9909,
+       -35.6648
       ],
       [
-       25.9827,
-       -35.8596
-      ],
-      [
-       24.9811,
-       -35.8036
-      ],
-      [
-       23.9811,
-       -35.7393
-      ],
-      [
-       22.9827,
-       -35.6668
-      ],
-      [
-       21.9863,
-       -35.586
-      ],
-      [
-       20.992,
-       -35.4971
+       20.9938,
+       -35.5365
       ],
       [
        20.0,
@@ -9028,184 +9741,256 @@
        8.0
       ],
       [
-       -17.5797,
-       8.6343
+       -17.5882,
+       8.6344
       ],
       [
-       -18.1613,
-       9.2677
+       -18.1783,
+       9.2678
       ],
       [
-       -18.7451,
-       9.9002
+       -18.7706,
+       9.9003
       ],
       [
-       -19.3311,
-       10.5317
+       -19.3651,
+       10.5318
       ],
       [
-       -19.9195,
+       -19.9621,
        11.1621
       ],
       [
-       -20.5105,
-       11.7914
+       -20.5617,
+       11.7913
       ],
       [
-       -21.1042,
-       12.4194
+       -21.1641,
+       12.4192
       ],
       [
-       -21.7007,
-       13.0461
+       -21.7693,
+       13.0458
       ],
       [
-       -22.3003,
-       13.6714
+       -22.3776,
+       13.6709
       ],
       [
-       -22.903,
-       14.2953
+       -22.9892,
+       14.2946
       ],
       [
-       -23.5092,
-       14.9177
+       -23.6042,
+       14.9167
       ],
       [
-       -23.5891,
-       15.7648
+       -24.0782,
+       15.6462
       ],
       [
-       -23.6698,
-       16.6119
+       -24.5555,
+       16.3748
       ],
       [
-       -23.7512,
-       17.459
+       -25.0365,
+       17.1022
       ],
       [
-       -23.8333,
-       18.306
+       -25.5212,
+       17.8285
       ],
       [
-       -23.9162,
-       19.153
+       -26.0099,
+       18.5537
       ],
       [
-       -24.0,
+       -26.5028,
+       19.2775
+      ],
+      [
+       -27.0,
        20.0
       ],
       [
-       -23.505,
-       20.5022
+       -27.2328,
+       20.8354
       ],
       [
-       -23.0067,
-       21.0029
+       -27.4682,
+       21.6706
       ],
       [
-       -22.5051,
-       21.5022
+       -27.7064,
+       22.5054
+      ],
+      [
+       -27.9474,
+       23.3398
+      ],
+      [
+       -28.1915,
+       24.1738
+      ],
+      [
+       -28.4388,
+       25.0075
+      ],
+      [
+       -28.6895,
+       25.8408
+      ],
+      [
+       -28.9437,
+       26.6736
+      ],
+      [
+       -29.2017,
+       27.5059
+      ],
+      [
+       -29.4636,
+       28.3378
+      ],
+      [
+       -29.7296,
+       29.1692
+      ],
+      [
+       -30.0,
+       30.0
+      ],
+      [
+       -29.5325,
+       30.7815
+      ],
+      [
+       -29.0573,
+       31.5613
+      ],
+      [
+       -28.5741,
+       32.3394
+      ],
+      [
+       -28.0825,
+       33.1155
+      ],
+      [
+       -27.5822,
+       33.8897
+      ],
+      [
+       -27.0727,
+       34.6618
+      ],
+      [
+       -26.5537,
+       35.4318
+      ],
+      [
+       -26.0246,
+       36.1995
+      ],
+      [
+       -25.4851,
+       36.9648
+      ],
+      [
+       -24.9347,
+       37.7277
+      ],
+      [
+       -24.3728,
+       38.4879
+      ],
+      [
+       -23.7989,
+       39.2454
+      ],
+      [
+       -23.2126,
+       40.0
+      ],
+      [
+       -22.6131,
+       40.7516
       ],
       [
        -22.0,
-       22.0
+       41.5
       ],
       [
-       -21.6605,
-       22.8225
+       -20.8734,
+       41.6766
       ],
       [
-       -21.3169,
-       23.6442
+       -19.7409,
+       41.8422
       ],
       [
-       -20.9689,
-       24.4651
+       -18.6026,
+       41.9965
       ],
       [
-       -20.6164,
-       25.2853
+       -17.459,
+       42.1396
       ],
       [
-       -20.259,
-       26.1046
+       -16.3105,
+       42.2713
       ],
       [
-       -19.8967,
-       26.923
+       -15.1574,
+       42.3914
       ],
       [
-       -19.529,
-       27.7405
+       -14.0,
+       42.5
       ],
       [
-       -19.1558,
-       28.557
+       -13.2699,
+       41.8087
       ],
       [
-       -18.7768,
-       29.3724
+       -12.5555,
+       41.1128
       ],
       [
-       -18.3916,
-       30.1868
+       -11.8561,
+       40.4126
       ],
       [
-       -18.0,
-       31.0
+       -11.1711,
+       39.7083
       ],
       [
-       -17.2868,
-       31.6402
+       -10.5,
+       39.0
       ],
       [
-       -16.5637,
-       32.2764
+       -10.092,
+       38.268
       ],
       [
-       -15.8305,
-       32.9085
+       -9.6921,
+       37.5347
       ],
       [
-       -15.0868,
-       33.5361
+       -9.3,
+       36.8
       ],
       [
-       -14.3322,
-       34.1593
-      ],
-      [
-       -13.5664,
-       34.7778
-      ],
-      [
-       -12.7892,
-       35.3914
-      ],
-      [
-       -12.0,
-       36.0
-      ],
-      [
-       -11.002,
-       36.0625
-      ],
-      [
-       -10.0025,
-       36.1166
-      ],
-      [
-       -9.0018,
-       36.1625
+       -8.6492,
+       36.7018
       ],
       [
        -8.0,
-       36.2
+       36.6
       ],
       [
-       -7.2275,
-       36.4525
+       -7.2255,
+       36.6525
       ],
       [
        -6.45,
