@@ -9,13 +9,33 @@
  "title": "Battle of Manzikert",
  "date_label": "26 August 1071",
  "year": 1071,
- "intro": "In August 1071 the Byzantine emperor Romanos IV Diogenes led a large, mixed army to the eastern frontier near Lake Van to settle the question of Turkic raiding and settlement. He met the Seljuk sultan Alp Arslan at Manzikert, in the highlands north of the lake. The Byzantine force had been halved by a detachment sent towards Khliat, and its Turkic mercenaries were wavering. Over several days the Seljuk horse archers refused a pitched fight, drew the Byzantines forward, and on 26 August caught them in a disordered retreat. The emperor was captured and the professional core of the army destroyed.",
+ "intro": "In 1071 the Byzantine emperor Romanos IV Diogenes led a large, mixed army into Armenia to recover fortresses lost to the Seljuks. He met the Seljuk sultan Alp Arslan near Manzikert, the modern town of Malazgirt in eastern Turkey. The Byzantine force had been split in half by a detachment sent towards Khliat, and some of its Turkic mercenaries deserted to the Seljuks. Over several days the Seljuk horse archers harried the Byzantines and avoided a pitched fight, and on 26 August they caught them in a confused withdrawal. The emperor was captured and the professional core of the army destroyed.",
  "outcome": "Seljuk victory: Romanos IV was captured and the Byzantine field army broken, opening Anatolia to Turkic settlement.",
- "uncertainty": "Sources disagree on army sizes (Byzantine figures range from about 40,000 to over 200,000) and give no compass bearings or exact positions. The directions, the line of advance, the Seljuk crescent and the Seljuk camp are reconstructed and marked conjectural. The fate of Tarchaniotes' detachment is unclear, and accounts differ on who fled first.",
+ "uncertainty": "The Byzantine army numbered around 40,000 before it split, but Matthew of Edessa and Muslim sources give over 200,000; later writers greatly exaggerated troops and casualties. The fate of Tarchaniotes' detachment is unknown: Islamic sources say Alp Arslan smashed it, Attaleiates that Tarchaniotes fled, and another account that it met a second Turkish army and fell back towards Mesopotamia. The right wing is said to have broken almost at once, but also to have first withstood the Seljuk assault under Alyates. Some authors say the Armenians fled first while the Turkish auxiliaries stayed loyal; others that the Armenian infantry stood firm. The fleeing Byzantines are said to have been pursued through the night, and also that the Seljuks did not pursue them. The professional core is said to have been destroyed, yet modern scholars estimate Byzantine losses as relatively low, with many units surviving intact. Doukas is said to have led some 30,000 men off the field, more than the whole army at Manzikert is credited with. No author is named for the estimates of 35,000-50,000 Seljuks or of 2,000-8,000 Byzantines killed and 4,000 captured. Alp Arslan is described as already near Manzikert, but also as setting out towards Ahlat from Silvan only on hearing that it had fallen. He is said to have treated the captive emperor kindly, but some Muslim sources say harshly. The direction of the advance and the positions of the lines, the Seljuk crescent and both camps are reconstructed.",
  "sources": [
   {
    "title": "Battle of Manzikert - Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Manzikert",
+   "kind": "web"
+  },
+  {
+   "title": "Romanos IV Diogenes - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Romanos_IV_Diogenes",
+   "kind": "web"
+  },
+  {
+   "title": "Andronikos Doukas (cousin of Michael VII) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Andronikos_Doukas_(cousin_of_Michael_VII)",
+   "kind": "web"
+  },
+  {
+   "title": "Theodore Alyates - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Theodore_Alyates",
+   "kind": "web"
+  },
+  {
+   "title": "Alp Arslan - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alp_Arslan",
    "kind": "web"
   }
  ],
@@ -50,8 +70,8 @@
      "role": "reserve"
     }
    ],
-   "strength": "c. 40,000 (sources vary widely)",
-   "losses": "2,000-8,000 killed; 4,000 captured; many deserted"
+   "strength": "c. 40,000 before the army split; fewer than half at Manzikert",
+   "losses": "est. 2,000-8,000 killed; 4,000 captured; many deserted"
   },
   {
    "id": "sel",
@@ -68,7 +88,7 @@
      "role": "sultan"
     }
    ],
-   "strength": "35,000-50,000",
+   "strength": "est. 35,000-50,000",
    "losses": "Unknown"
   }
  ],
@@ -95,29 +115,25 @@
    "id": "byz-left",
    "side": "byz",
    "kind": "heavy_cavalry",
-   "label": "Left wing (Bryennios)",
-   "strength": "c. 5,000"
+   "label": "Left wing (Bryennios)"
   },
   {
    "id": "byz-centre",
    "side": "byz",
    "kind": "heavy_infantry",
-   "label": "Centre (Romanos)",
-   "strength": "c. 6,000"
+   "label": "Centre (Romanos)"
   },
   {
    "id": "byz-right",
    "side": "byz",
    "kind": "heavy_infantry",
-   "label": "Right wing (Alyates)",
-   "strength": "c. 5,000"
+   "label": "Right wing (Alyates)"
   },
   {
    "id": "byz-reserve",
    "side": "byz",
    "kind": "infantry",
-   "label": "Reserve (Doukas)",
-   "strength": "c. 4,000"
+   "label": "Reserve (Doukas)"
   },
   {
    "id": "varangians",
@@ -269,15 +285,6 @@
    "at": [
     42.54095,
     39.14614
-   ]
-  },
-  {
-   "id": "khliat",
-   "kind": "town",
-   "label": "Khliat (Ahlat)",
-   "at": [
-    42.543385,
-    39.083682
    ]
   },
   {
@@ -493,7 +500,7 @@
   {
    "id": "march",
    "title": "The army splits on the march",
-   "time": "June to 22 August 1071",
+   "time": "June to August 1071",
    "narrative": "Romanos marched his composite army across Anatolia, resting at Sebasteia and reaching Theodosiopolis in June. Believing Alp Arslan was far off, he turned towards Lake Van to retake Manzikert and the fortress of Khliat. Near the end he divided his force: Joseph Tarchaniotes took part of the regulars, the Varangians and the Pecheneg and Frankish mercenaries towards Khliat, while the emperor went on to Manzikert. What became of Tarchaniotes is unclear, but he never rejoined the field army, which was left far smaller than planned.",
    "positions": {
     "byz-army": {
@@ -509,14 +516,13 @@
     },
     "tarchaniotes": {
      "at": [
-      42.500364,
-      39.092181
+      42.4935,
+      39.05
      ],
-     "facing": 135,
+     "facing": 180,
      "width": 500,
      "depth": 250,
-     "label": "Tarchaniotes' detachment",
-     "frame": false,
+     "label": "Tarchaniotes' detachment (to Khliat)",
      "conjectural": true
     },
     "seljuk-host": {
@@ -530,13 +536,29 @@
      "label": "Seljuk host (hidden)",
      "conjectural": true
     }
-   }
+   },
+   "moves": [
+    {
+     "unit": "tarchaniotes",
+     "type": "march",
+     "path": [
+      [
+       42.494566,
+       39.123657
+      ],
+      [
+       42.4935,
+       39.05
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "manzikert",
    "title": "Manzikert taken, 23 August",
    "time": "23 August",
-   "narrative": "Romanos reached Manzikert and took it with little trouble. Alp Arslan, who had been in the area all along with allied horse and Kurdish contingents from the Marwanid emir, knew exactly where the Byzantines were, while the emperor had no idea where the Sultan was. Seljuk horse archers began harassing the camp at once, a first sign of how the fighting would go.",
+   "narrative": "Romanos reached Manzikert and took it easily. Alp Arslan was already in the area with his allies, cavalry from Aleppo and Mosul, and Kurdish fighters sent by the Marwanid emir. His scouts knew exactly where the Byzantines were, while the emperor had no idea where the Sultan was. The Seljuks answered the capture with attacks by horse archers.",
    "positions": {
     "byz-army": {
      "at": [
@@ -547,10 +569,7 @@
      "depth": 600
     },
     "tarchaniotes": {
-     "at": [
-      42.543385,
-      39.083682
-     ]
+     "state": "hidden"
     },
     "seljuk-host": {
      "at": [
@@ -571,20 +590,6 @@
       [
        42.536312,
        39.14614
-      ]
-     ]
-    },
-    {
-     "unit": "tarchaniotes",
-     "type": "march",
-     "path": [
-      [
-       42.500364,
-       39.092181
-      ],
-      [
-       42.543385,
-       39.083682
       ]
      ]
     },
@@ -681,7 +686,7 @@
    "id": "deploy",
    "title": "The two lines form up",
    "time": "26 August, morning",
-   "narrative": "On 26 August the Byzantines formed a full line of battle. Bryennios held the left wing, Theodore Alyates the right and the emperor the centre. Andronikos Doukas commanded the reserve in the rear, a placing that later looked reckless given the Doukas family's rivalry with Romanos. About four kilometres off, the Seljuks waited in a crescent. All placements here are reconstructed, since the sources give no compass bearings.",
+   "narrative": "On 26 August the Byzantines formed a proper line of battle. Bryennios held the left wing, Theodore Alyates the right and the emperor the centre. Andronikos Doukas, son of Romanos' rival John Doukas, commanded the reserve in the rear; the historian Andrew Holt calls giving him so large a command a fateful decision. About four kilometres off, the Seljuks waited in a crescent.",
    "positions": {
     "byz-army": {
      "state": "hidden"
@@ -697,8 +702,7 @@
      "facing": 90,
      "width": 1100,
      "depth": 120,
-     "label": "Left wing (Bryennios)",
-     "strength_n": 5000
+     "label": "Left wing (Bryennios)"
     },
     "byz-centre": {
      "at": [
@@ -708,8 +712,7 @@
      "facing": 90,
      "width": 1100,
      "depth": 140,
-     "label": "Centre (Romanos)",
-     "strength_n": 6000
+     "label": "Centre (Romanos)"
     },
     "byz-right": {
      "at": [
@@ -719,8 +722,7 @@
      "facing": 90,
      "width": 1100,
      "depth": 120,
-     "label": "Right wing (Alyates)",
-     "strength_n": 5000
+     "label": "Right wing (Alyates)"
     },
     "byz-reserve": {
      "at": [
@@ -730,8 +732,7 @@
      "facing": 90,
      "width": 1600,
      "depth": 120,
-     "label": "Reserve (Doukas)",
-     "strength_n": 4000
+     "label": "Reserve (Doukas)"
     },
     "varangians": {
      "at": [
@@ -780,10 +781,11 @@
     },
     "seljuk-camp": {
      "at": [
-      42.633719,
-      39.148838
+      42.618644,
+      39.147489
      ],
-     "label": "Alp Arslan's camp"
+     "label": "Alp Arslan's camp",
+     "conjectural": true
     },
     "romanos": {
      "with": "byz-centre"
@@ -796,8 +798,8 @@
   {
    "id": "advance",
    "title": "Into the arrows",
-   "time": "26 August, midday",
-   "narrative": "The Byzantines marched towards the Seljuk crescent and horse archers shot at them as they closed. The crescent's middle kept drawing back while its wings curled round the flanks. Alp Arslan's men would not stand and fight, so each advance only carried the Byzantines further from their camp and deeper into the arc of fire. The wings, where the arrows fell thickest, were the first to suffer.",
+   "time": "26 August, through the day",
+   "narrative": "The Byzantines marched towards the Seljuk crescent and horse archers shot at them as they closed. The crescent's middle kept drawing back while its wings moved round the Byzantine flanks. The Byzantines pressed on despite the arrows, and the fighting went on all day without either side gaining a decisive advantage. The wings took the worst of the arrows.",
    "positions": {
     "byz-left": {
      "at": [
@@ -969,7 +971,7 @@
    "id": "camp",
    "title": "Alp Arslan's camp is taken",
    "time": "26 August, afternoon",
-   "narrative": "By late afternoon the Byzantine centre had pushed through to Alp Arslan's camp and captured it. It was an empty prize. Along the wings, units that tried to force the Seljuks into a close fight found the enemy simply riding off, the old steppe habit of giving way and then shooting from a distance. The line was stretched and ragged, and the army had no victory to show for a day of marching.",
+   "narrative": "By the end of the afternoon the Byzantines had pushed through to Alp Arslan's camp and captured it. On the wings, where individual units tried to force the Seljuks into a pitched battle, the line almost broke up: the Seljuk cavalry simply disengaged when challenged, the characteristic tactic of steppe warriors. With the Seljuks avoiding battle, the army had no victory to show for a day of marching.",
    "positions": {
     "byz-centre": {
      "at": [
@@ -1092,7 +1094,7 @@
    "id": "withdraw",
    "title": "A withdrawal order goes wrong",
    "time": "26 August, dusk",
-   "narrative": "With nothing gained, Romanos ordered a retreat as evening came. The right wing misread the signal, and Andronikos Doukas, who was meant to cover the withdrawal, ignored it and marched back to the camp by Manzikert, leaving the emperor's force uncovered. Whether this was treachery or confusion is argued, but the army was now in disorder and the Seljuks saw their chance.",
+   "narrative": "With nothing gained, Romanos ordered a withdrawal as night fell. The right wing misunderstood the order. Andronikos Doukas, who was meant to cover the withdrawal, deliberately ignored it, announced that the emperor had been cut down and marched straight back to the Byzantine camp outside Manzikert, leaving the emperor's force uncovered. The army was now thoroughly confused, and the Seljuks saw their chance.",
    "positions": {
     "byz-reserve": {
      "at": [
@@ -1209,12 +1211,12 @@
    "id": "rout",
    "title": "The wings collapse",
    "time": "26 August, evening",
-   "narrative": "The Seljuks turned and attacked. The right wing, believing it had been betrayed by the Armenians or the Turkish auxiliaries, broke almost at once. Accounts disagree about who fled first: some say the Armenians ran, others that Armenian foot stood firm and the Turkish auxiliaries stayed loyal. The left wing under Bryennios resisted a little longer, then gave way as well.",
+   "narrative": "The Seljuks turned and attacked. The right wing, believing it had been betrayed by the Armenians or the Turkish auxiliaries, broke almost at once. Accounts disagree about who fled first: some authors say the Armenians ran first while the Turkish auxiliaries stayed loyal to the end; others that the Armenian foot stood firm and did not abandon the emperor. The left wing under Bryennios held out a little longer, then gave way as well.",
    "positions": {
     "seljuk-centre": {
      "at": [
-      42.590813,
-      39.14614
+      42.612846,
+      39.147039
      ],
      "state": "engaged"
     },
@@ -1257,8 +1259,8 @@
        39.156932
       ],
       [
-       42.590813,
-       39.14614
+       42.612846,
+       39.147039
       ]
      ]
     },
@@ -1363,12 +1365,23 @@
       39.160529
      ],
      "state": "routed"
-    },
-    "byz-right": {
-     "state": "destroyed"
     }
    },
    "moves": [
+    {
+     "unit": "seljuk-centre",
+     "type": "attack",
+     "path": [
+      [
+       42.612846,
+       39.147039
+      ],
+      [
+       42.597771,
+       39.14614
+      ]
+     ]
+    },
     {
      "unit": "seljuk-left",
      "type": "flank",
@@ -1426,8 +1439,8 @@
   {
    "id": "captivity",
    "title": "The emperor before the Sultan",
-   "time": "27 August and the week after",
-   "narrative": "Romanos was brought before Alp Arslan, who at first could not believe the filthy, bloodied prisoner was the Roman emperor. After a symbolic humiliation he was treated kindly. During a week of captivity the two agreed terms: Antioch, Edessa, Hierapolis and Manzikert were to be given up, with a ransom of 1.5 million gold pieces and 360,000 a year after, plus a marriage alliance. Romanos left with an escort. At home the Doukas faction defeated him, deposed and blinded him, and he died soon afterwards.",
+   "time": "The week after the battle",
+   "narrative": "Romanos was brought before Alp Arslan, who at first could not believe the filthy, bloodied prisoner was the Roman emperor. After a symbolic humiliation he was treated kindly. During a week of captivity the two agreed terms: Antioch, Edessa, Hierapolis and Manzikert were to be given up, with a ransom of 1.5 million gold pieces and 360,000 a year after, plus a marriage alliance. Romanos left with an escort. At home the Doukas faction deposed him and defeated him in battle; he was blinded and died soon afterwards.",
    "positions": {
     "seljuk-centre": {
      "at": [

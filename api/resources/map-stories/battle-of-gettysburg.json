@@ -9,9 +9,9 @@
  "title": "Battle of Gettysburg",
  "date_label": "1-3 July 1863",
  "year": 1863,
- "intro": "For three days in the summer of 1863 the Army of the Potomac under George Meade and Robert E. Lee's Army of\n        Northern Virginia fought around a small Pennsylvania road junction, in the largest battle of the American Civil\n        War. Lee had carried the war north to take pressure off Virginia and to hurt Northern morale. His cavalry, under\n        Stuart, was away on a raid, and Lee stumbled into a fight he had not chosen. On 1 July Union cavalry and I Corps\n        fought a delaying action west and north of the town until they were driven back to Cemetery Hill. On 2 July Lee\n        attacked both ends of the Union fishhook. On 3 July he sent about 12,000 men across open fields at the centre. They\n        were beaten back with enormous loss, and Lee retreated to Virginia.",
- "outcome": "Union victory: Pickett's Charge failed and Lee's army retreated to Virginia on 4 July.",
- "uncertainty": "Coordinates for the ridges, hills and farms come from OpenStreetMap. Brigade-level positions,\n        unit widths, the northern course of Rock Creek and the Chambersburg Pike are reconstructions (marked conjectural\n        where drawn). Strength and loss figures are ranges from the sources. The timing of Ewell's attacks on 2 July and\n        the claim that Lee ordered only a diversion there are disputed, as is how decisive a victory this was.",
+ "intro": "For three days in the summer of 1863 the Army of the Potomac under George Meade and Robert E. Lee's Army of\n        Northern Virginia fought around a small Pennsylvania road junction, in the largest battle of the American Civil\n        War. Lee had carried the war north to take pressure off Virginia and to hurt Northern morale. His cavalry, under\n        Stuart, was away on a raid, and Lee stumbled into a fight he had not chosen. On 1 July Union cavalry and two infantry corps\n        fought a delaying action west and north of the town until they were driven back to Cemetery Hill. On 2 July Lee\n        attacked both ends of the Union fishhook. On 3 July he sent about 12,000 men across open fields at the centre. They\n        were beaten back with enormous loss, and Lee retreated to Virginia.",
+ "outcome": "Union victory: Pickett's Charge failed and Lee's army began its retreat to Virginia on 4 July.",
+ "uncertainty": "Coordinates for the ridges, hills and farms come from OpenStreetMap. Brigade-level positions,\n        unit widths, a short stretch of Rock Creek and the middle of the Chambersburg Pike are reconstructions (marked conjectural\n        where drawn). Strength and loss figures are estimates given as ranges: Confederate losses run from the 23,231\n        documented by Busey and Martin to the 28,000 that many authors give. Pickett's division of about 5,500 men is said\n        to have lost about two thirds of them, but itemised counts give 2,655 or about 2,860 casualties. Accounts put the start\n        of the infantry advance on 3 July at about 2 pm or about 3 pm. The timing of Ewell's attacks on 2 July and the claim\n        that Lee ordered only a diversion there are disputed, as is how decisive a victory this was.",
  "sources": [
   {
    "title": "Battle of Gettysburg - Wikipedia",
@@ -337,100 +337,100 @@
    "label": "Culp's Hill",
    "area": [
     [
-     -77.220387,
-     39.8259
+     -77.216787,
+     39.8201
     ],
     [
-     -77.220507,
-     39.826598
+     -77.216907,
+     39.820798
     ],
     [
-     -77.220858,
-     39.827249
+     -77.217258,
+     39.821449
     ],
     [
-     -77.221416,
-     39.827808
+     -77.217816,
+     39.822008
     ],
     [
-     -77.222144,
-     39.828237
+     -77.218544,
+     39.822437
     ],
     [
-     -77.222991,
-     39.828506
+     -77.219391,
+     39.822706
     ],
     [
-     -77.2239,
-     39.828598
+     -77.2203,
+     39.822798
     ],
     [
-     -77.224809,
-     39.828506
+     -77.221209,
+     39.822706
     ],
     [
-     -77.225656,
-     39.828237
+     -77.222056,
+     39.822437
     ],
     [
-     -77.226384,
-     39.827808
+     -77.222784,
+     39.822008
     ],
     [
-     -77.226942,
-     39.827249
+     -77.223342,
+     39.821449
     ],
     [
-     -77.227293,
-     39.826598
+     -77.223693,
+     39.820798
     ],
     [
-     -77.227413,
-     39.8259
+     -77.223813,
+     39.8201
     ],
     [
-     -77.227293,
-     39.825202
+     -77.223693,
+     39.819402
     ],
     [
-     -77.226942,
-     39.824551
+     -77.223342,
+     39.818751
     ],
     [
-     -77.226384,
-     39.823992
+     -77.222784,
+     39.818192
     ],
     [
-     -77.225656,
-     39.823563
+     -77.222056,
+     39.817763
     ],
     [
-     -77.224809,
-     39.823294
+     -77.221209,
+     39.817494
     ],
     [
-     -77.2239,
-     39.823202
+     -77.2203,
+     39.817402
     ],
     [
-     -77.222991,
-     39.823294
+     -77.219391,
+     39.817494
     ],
     [
-     -77.222144,
-     39.823563
+     -77.218544,
+     39.817763
     ],
     [
-     -77.221416,
-     39.823992
+     -77.217816,
+     39.818192
     ],
     [
-     -77.220858,
-     39.824551
+     -77.217258,
+     39.818751
     ],
     [
-     -77.220507,
-     39.825202
+     -77.216907,
+     39.819402
     ]
    ]
   },
@@ -480,16 +480,16 @@
    "label": "McPherson Ridge",
    "line": [
     [
-     -77.2497,
-     39.834997
+     -77.25134,
+     39.841447
     ],
     [
-     -77.2497,
-     39.8305
+     -77.25134,
+     39.83695
     ],
     [
-     -77.248997,
-     39.826003
+     -77.250637,
+     39.832453
     ]
    ],
    "conjectural": true
@@ -836,19 +836,51 @@
    "label": "Rock Creek",
    "line": [
     [
-     -77.214,
-     39.84
+     -77.22122,
+     39.83846
     ],
     [
-     -77.215,
-     39.832
+     -77.22138,
+     39.83667
     ],
     [
-     -77.216,
-     39.825
+     -77.21778,
+     39.82931
     ],
     [
-     -77.2144,
+     -77.21801,
+     39.82724
+    ],
+    [
+     -77.21745,
+     39.82591
+    ],
+    [
+     -77.2186,
+     39.82507
+    ],
+    [
+     -77.21821,
+     39.82351
+    ],
+    [
+     -77.21731,
+     39.82188
+    ],
+    [
+     -77.21593,
+     39.82137
+    ],
+    [
+     -77.21405,
+     39.81986
+    ],
+    [
+     -77.21448,
+     39.81874
+    ],
+    [
+     -77.21443,
      39.81748
     ],
     [
@@ -894,20 +926,24 @@
    "label": "Chambersburg Pike",
    "line": [
     [
-     -77.275,
-     39.8385
+     -77.29,
+     39.8553
     ],
     [
-     -77.2632,
-     39.835
+     -77.2637,
+     39.8422
     ],
     [
-     -77.2497,
-     39.8315
+     -77.2513,
+     39.8373
     ],
     [
-     -77.24,
-     39.832
+     -77.24474,
+     39.8346
+    ],
+    [
+     -77.23667,
+     39.8309
     ],
     [
      -77.231,
@@ -922,22 +958,22 @@
    "id": "first-shots",
    "title": "Buford holds the western ridges",
    "time": "Wed 1 July, c. 7:30",
-   "narrative": "Lee's army was scattered across Pennsylvania, and neither commander meant to fight at Gettysburg. On the morning of 1 July two brigades of Heth's division came east along the Chambersburg Pike. Just west of the town they met the vedettes of John Buford's cavalry. Buford had chosen to delay on Herr, McPherson and Seminary Ridges. His dismounted troopers fired breech-loading carbines from fences and trees. They bought the hours the Union infantry needed to reach the stronger hills south of town.",
+   "narrative": "Lee's army was scattered across Pennsylvania, and Lee had ordered that no general engagement be fought until it was concentrated. On the morning of 1 July two brigades of Heth's division came east along the Chambersburg Pike. About three miles (5 km) west of the town they met the vedettes of John Buford's cavalry. Buford had chosen to delay on Herr, McPherson and Seminary Ridges. His dismounted troopers fired breech-loading carbines from fences and trees. They bought the hours the Union infantry needed to reach the stronger hills south of town.",
    "positions": {
     "cs-heth": {
      "at": [
-      -77.27374,
-      39.83516
+      -77.288271,
+      39.853568
      ],
-     "facing": 90,
+     "facing": 120,
      "width": 700,
      "depth": 40,
      "state": "ready"
     },
     "us-buford": {
      "at": [
-      -77.261443,
-      39.83534
+      -77.261943,
+      39.84181
      ],
      "facing": 270,
      "width": 900,
@@ -946,8 +982,8 @@
     },
     "us-cav-horses": {
      "at": [
-      -77.243845,
-      39.828252
+      -77.245484,
+      39.834702
      ],
      "facing": 270,
      "width": 200,
@@ -958,8 +994,8 @@
    "notes": [
     {
      "at": [
-      -77.266713,
-      39.836779
+      -77.283,
+      39.8515
      ],
      "text": "First shots, c. 7:30 am",
      "kind": "clash"
@@ -976,12 +1012,12 @@
    "id": "mcpherson",
    "title": "Reynolds and the Iron Brigade",
    "time": "Wed 1 July, 10:20 am - 12:30",
-   "narrative": "By 10:20 Heth's men had driven the troopers back to McPherson Ridge, just as the head of Reynolds's I Corps arrived. North of the pike Davis's brigade broke into Cutler's line but was thrown back near the unfinished railroad cut. South of it the Iron Brigade captured Archer and hundreds of his men in Herbst Woods. Reynolds was shot dead near the woods, and Doubleday took over. The fight in this sector then paused until about 2:30.",
+   "narrative": "By 10:20 Heth's men had driven the troopers back to McPherson Ridge, just as the head of Reynolds's I Corps arrived. North of the pike Davis's brigade gained a brief success against Cutler's brigade but was thrown back at the unfinished railroad cut. South of it the Iron Brigade captured Archer and hundreds of his men in Herbst Woods. Reynolds was shot dead near the woods, and Doubleday took over. The fight in this sector then paused until about 2:30.",
    "positions": {
     "us-i-corps": {
      "at": [
-      -77.247943,
-      39.829421
+      -77.249583,
+      39.835871
      ],
      "facing": 270,
      "width": 1500,
@@ -991,16 +1027,16 @@
     },
     "cs-heth": {
      "at": [
-      -77.253799,
-      39.82996
+      -77.255439,
+      39.83641
      ],
      "state": "engaged",
      "width": 1100
     },
     "us-buford": {
      "at": [
-      -77.241502,
-      39.826453
+      -77.243142,
+      39.832903
      ],
      "facing": 250,
      "width": 500
@@ -1012,12 +1048,12 @@
      "type": "attack",
      "path": [
       [
-       -77.27374,
-       39.83516
+       -77.288271,
+       39.853568
       ],
       [
-       -77.253799,
-       39.82996
+       -77.255439,
+       39.83641
       ]
      ]
     },
@@ -1026,12 +1062,12 @@
      "type": "retreat",
      "path": [
       [
-       -77.261443,
-       39.83534
+       -77.261943,
+       39.84181
       ],
       [
-       -77.241502,
-       39.826453
+       -77.243142,
+       39.832903
       ]
      ]
     }
@@ -1039,16 +1075,16 @@
    "notes": [
     {
      "at": [
-      -77.248763,
-      39.828252
+      -77.250403,
+      39.834702
      ],
      "text": "Reynolds killed",
      "kind": "death"
     },
     {
      "at": [
-      -77.248295,
-      39.83068
+      -77.2483,
+      39.83798
      ],
      "text": "Railroad cut: Davis repelled",
      "kind": "clash"
@@ -1064,18 +1100,18 @@
    "id": "north-collapse",
    "title": "Ewell hits from the north",
    "time": "Wed 1 July, 2:00 - 4:00 pm",
-   "narrative": "Heth, now with Pettigrew and Brockenbrough, renewed the attack at 2:30. The 26th North Carolina, the army's largest regiment at 839 men, left the day with about 212. Pender's division then drove the I Corps through the seminary grounds. Meanwhile two of Ewell's divisions, Rodes and Early, arrived from the north. Barlow had advanced the XI Corps to a knoll that stuck out of the line. Early overran him and the Union right folded up.",
+   "narrative": "Heth, now with Pettigrew and Brockenbrough, renewed the attack at 2:30. The 26th North Carolina, the army's largest regiment at 839 men, left the day with about 212. Pender's division then drove the I Corps through the seminary grounds. Meanwhile two of Ewell's divisions, Rodes and Early, arrived from the north. Barlow had advanced his XI Corps division to Blocher's (now Barlow's) Knoll, a salient in the corps line. Early overran it and the Union right folded up.",
    "positions": {
     "cs-heth": {
      "at": [
-      -77.251457,
-      39.829781
+      -77.253097,
+      39.836231
      ]
     },
     "cs-pender": {
      "at": [
-      -77.249466,
-      39.829151
+      -77.251106,
+      39.835601
      ],
      "facing": 90,
      "width": 900,
@@ -1085,8 +1121,8 @@
     },
     "us-i-corps": {
      "at": [
-      -77.24361,
-      39.827802
+      -77.24525,
+      39.834252
      ],
      "facing": 250,
      "width": 1100,
@@ -1132,12 +1168,12 @@
      "type": "attack",
      "path": [
       [
-       -77.253799,
-       39.82996
+       -77.255439,
+       39.83641
       ],
       [
-       -77.251457,
-       39.829781
+       -77.253097,
+       39.836231
       ]
      ]
     },
@@ -1146,12 +1182,12 @@
      "type": "attack",
      "path": [
       [
-       -77.262029,
-       39.834981
+       -77.262529,
+       39.841451
       ],
       [
-       -77.249466,
-       39.829151
+       -77.251106,
+       39.835601
       ]
      ]
     },
@@ -1160,12 +1196,12 @@
      "type": "retreat",
      "path": [
       [
-       -77.247943,
-       39.829421
+       -77.249583,
+       39.835871
       ],
       [
-       -77.24361,
-       39.827802
+       -77.24525,
+       39.834252
       ]
      ]
     }
@@ -1232,6 +1268,7 @@
       -77.2553,
       39.82049
      ],
+     "facing": 90,
      "width": 500,
      "state": "ready"
     },
@@ -1248,6 +1285,12 @@
       -77.230203,
       39.82216
      ]
+    },
+    "us-buford": {
+     "state": "hidden"
+    },
+    "us-cav-horses": {
+     "state": "hidden"
     }
    },
    "moves": [
@@ -1256,8 +1299,8 @@
      "type": "retreat",
      "path": [
       [
-       -77.24361,
-       39.827802
+       -77.24525,
+       39.834252
       ],
       [
        -77.233013,
@@ -1312,8 +1355,8 @@
      "type": "advance",
      "path": [
       [
-       -77.251457,
-       39.829781
+       -77.253097,
+       39.836231
       ],
       [
        -77.2553,
@@ -1326,8 +1369,8 @@
      "type": "advance",
      "path": [
       [
-       -77.249466,
-       39.829151
+       -77.251106,
+       39.835601
       ],
       [
        -77.2553,
@@ -1358,12 +1401,6 @@
    "time": "Thu 2 July, morning",
    "narrative": "Through the night and morning most of the remaining infantry arrived. The Union line took the shape of a fishhook. It ran from Culp's Hill to Cemetery Hill and then south along Cemetery Ridge toward Little Round Top. The XII Corps held Culp's Hill and the II Corps the northern ridge. Because the Union army held interior lines, Meade could shift troops. Lee's line was nearly five miles long, running along Seminary Ridge and curving through the town. Lee ordered Longstreet to attack the Union left, up the Emmitsburg Road.",
    "positions": {
-    "us-buford": {
-     "state": "hidden"
-    },
-    "us-cav-horses": {
-     "state": "hidden"
-    },
     "cs-rodes": {
      "state": "hidden"
     },
@@ -1378,8 +1415,8 @@
     },
     "us-xii-corps": {
      "at": [
-      -77.224837,
-      39.82608
+      -77.221237,
+      39.82028
      ],
      "facing": 60,
      "width": 600,
@@ -1412,8 +1449,8 @@
     },
     "cs-johnson": {
      "at": [
-      -77.213361,
-      39.829048
+      -77.209762,
+      39.823248
      ],
      "facing": 270,
      "width": 700,
@@ -1478,16 +1515,18 @@
    "id": "sickles-salient",
    "title": "Sickles advances to the Peach Orchard",
    "time": "Thu 2 July, c. 3:00 - 4:00 pm",
-   "narrative": "Dissatisfied with his low ground at the south end of Cemetery Ridge, Sickles moved the III Corps half a mile west, to the slightly higher Emmitsburg Road. His new line ran from Devil's Den to the Peach Orchard and then along the road. It formed a salient that could be hit from two sides and was too long for his small corps. The Confederate guns opened about 3:00. Meade rode out and saw the problem, but it was too late to withdraw.",
+   "narrative": "Dissatisfied with his low ground at the south end of Cemetery Ridge, Sickles moved the III Corps half a mile west, to the slightly higher Emmitsburg Road. His new line ran from Devil's Den to the Peach Orchard and then along the road. It formed a salient that could be hit from two sides and was too long for his small corps. The Confederate guns were ordered to open fire at 3:00. Meade rode out to demand an explanation, but with an attack imminent he refused Sickles's offer to withdraw.",
    "positions": {
     "us-iii-corps": {
      "at": [
-      -77.248429,
-      39.804417
+      -77.246322,
+      39.800101
      ],
-     "facing": 250,
-     "width": 2100,
+     "facing": 270,
+     "width": 1950,
      "depth": 40,
+     "shape": "crescent",
+     "curve": 560,
      "state": "ready",
      "conjectural": true
     },
@@ -1553,8 +1592,8 @@
   {
    "id": "round-tops",
    "title": "Hood strikes Devil's Den and Little Round Top",
-   "time": "Thu 2 July, c. 4:00 - 6:00 pm",
-   "narrative": "Hood's division, after a long march, attacked just after 4:00. It drifted east and lost touch with the Emmitsburg Road, so the blow fell on Devil's Den and Little Round Top. Warren saw how vital the hill was. He sent Vincent's brigade, a battery and the 140th New York to it a few minutes before Law's brigade arrived. Vincent's four small regiments beat off repeated assaults. At the far left the 20th Maine under Chamberlain made a bayonet charge downhill that became one of the war's best-known episodes.",
+   "time": "Thu 2 July, from c. 4:00 pm",
+   "narrative": "Hood's division, after a long march, attacked just after 4:00. It drifted east and lost touch with the Emmitsburg Road, so the blow fell on Devil's Den and Little Round Top. Warren saw how vital the hill was. He sent Vincent's brigade, a battery and the 140th New York to it minutes before Hood's troops arrived. Vincent's four small regiments beat off repeated assaults. At the far left the 20th Maine under Chamberlain made a bayonet charge downhill that became one of the war's best-known episodes.",
    "positions": {
     "cs-hood": {
      "at": [
@@ -1625,8 +1664,8 @@
   {
    "id": "wheatfield-peach",
    "title": "The Wheatfield and the Peach Orchard",
-   "time": "Thu 2 July, c. 5:00 - 7:00 pm",
-   "narrative": "McLaws attacked about 5:00 and overwhelmed the III Corps in the Wheatfield and the Peach Orchard. His men pushed down into Plum Run valley before the Pennsylvania Reserves of the V Corps stopped them. Meade fed in some 20,000 reinforcements: the V Corps, Caldwell's II Corps division, most of the XII Corps and part of the VI Corps. The III Corps was nearly destroyed, and Sickles lost a leg. At about 6:00 Anderson's division reached Cemetery Ridge, where Hancock threw in the 1st Minnesota to buy time.",
+   "time": "Thu 2 July, from c. 5:00 pm",
+   "narrative": "McLaws attacked about 5:00, struck the III Corps in the Wheatfield and overwhelmed it in the Peach Orchard. His men pushed down into Plum Run valley before the Pennsylvania Reserves of the V Corps stopped them. Meade fed in some 20,000 reinforcements: the V Corps, Caldwell's II Corps division, most of the XII Corps and part of the VI Corps. The III Corps was nearly destroyed, and Sickles lost a leg. Anderson's division, starting forward about 6:00, reached the crest of Cemetery Ridge but could not hold it; Hancock threw in the 1st Minnesota to buy time.",
    "positions": {
     "cs-mclaws": {
      "at": [
@@ -1641,7 +1680,9 @@
       -77.239233,
       39.803447
      ],
+     "facing": 250,
      "width": 1200,
+     "shape": "block",
      "state": "routed"
     },
     "us-v-corps": {
@@ -1685,8 +1726,8 @@
      "type": "retreat",
      "path": [
       [
-       -77.248429,
-       39.804417
+       -77.246322,
+       39.800101
       ],
       [
        -77.239233,
@@ -1750,13 +1791,13 @@
   {
    "id": "culp-east-cem",
    "title": "Evening attacks on the Union right",
-   "time": "Thu 2 July, c. 6:00 - 10:00 pm",
+   "time": "Thu 2 July, from c. 6:00 pm",
    "narrative": "Ewell had understood his orders to mean a cannonade, and only around 6:00 did he order his divisions forward. Johnson had to cross Rock Creek, and only three of his four brigades attacked Culp's Hill. The XII Corps had gone south, so Greene's New Yorkers held the new works alone until I and XI Corps reinforcements came. Johnson's men took a few lower earthworks. On East Cemetery Hill, Hays and Avery's brigades reached the guns and the crest. Without support on their right they withdrew.",
    "positions": {
     "cs-johnson": {
      "at": [
-      -77.219802,
-      39.826979
+      -77.217373,
+      39.82064
      ],
      "facing": 250,
      "width": 500,
@@ -1765,8 +1806,8 @@
     },
     "us-greene": {
      "at": [
-      -77.224251,
-      39.82599
+      -77.220651,
+      39.82019
      ],
      "facing": 70,
      "width": 350,
@@ -1776,11 +1817,19 @@
     },
     "us-xii-corps": {
      "at": [
-      -77.237571,
+      -77.234644,
       39.808004
      ],
      "facing": 270,
      "width": 500
+    },
+    "cs-anderson": {
+     "at": [
+      -77.257056,
+      39.811047
+     ],
+     "facing": 90,
+     "state": "wavering"
     },
     "cs-early": {
      "at": [
@@ -1801,26 +1850,40 @@
      "type": "attack",
      "path": [
       [
-       -77.213361,
-       39.829048
+       -77.209762,
+       39.823248
       ],
       [
-       -77.219802,
-       39.826979
+       -77.217373,
+       39.82064
       ]
      ]
     },
     {
      "unit": "us-xii-corps",
+     "type": "march",
+     "path": [
+      [
+       -77.221237,
+       39.82028
+      ],
+      [
+       -77.234644,
+       39.808004
+      ]
+     ]
+    },
+    {
+     "unit": "cs-anderson",
      "type": "retreat",
      "path": [
       [
-       -77.224837,
-       39.82608
+       -77.240498,
+       39.812051
       ],
       [
-       -77.237571,
-       39.808004
+       -77.257056,
+       39.811047
       ]
      ]
     },
@@ -1860,12 +1923,12 @@
    "id": "culp-dawn",
    "title": "The second fight for Culp's Hill",
    "time": "Fri 3 July, dawn - 11:00 am",
-   "narrative": "Lee meant to repeat the plan of the previous day, with Longstreet on the left and Ewell on Culp's Hill. The Union XII Corps struck first, opening an artillery bombardment at dawn to win back its lost works. Johnson's men attacked again, and the fight lasted about seven hours. Harry Pfanz judged that the Union line ended the morning intact and held more strongly than before. Lee had to change his plan and look to the centre.",
+   "narrative": "Lee meant to repeat the plan of the previous day, with Longstreet attacking the Union left and Ewell Culp's Hill. The Union XII Corps struck first, opening an artillery bombardment at dawn to win back its lost works. Johnson's men attacked again, and the fight lasted about seven hours. Harry Pfanz judged that the Union line ended the morning intact and held more strongly than before. Lee had to change his plan and look to the centre.",
    "positions": {
     "us-xii-corps": {
      "at": [
-      -77.224603,
-      39.824551
+      -77.221003,
+      39.818751
      ],
      "facing": 70,
      "width": 700,
@@ -1873,11 +1936,23 @@
     },
     "cs-johnson": {
      "at": [
-      -77.220621,
-      39.82536
+      -77.217021,
+      39.81956
      ],
      "width": 550,
      "state": "wavering"
+    },
+    "cs-early": {
+     "at": [
+      -77.227487,
+      39.830001
+     ],
+     "facing": 180,
+     "width": 600,
+     "state": "ready"
+    },
+    "cs-anderson": {
+     "state": "ready"
     },
     "us-hancock": {
      "at": [
@@ -1892,12 +1967,12 @@
      "type": "attack",
      "path": [
       [
-       -77.237571,
+       -77.234644,
        39.808004
       ],
       [
-       -77.224603,
-       39.824551
+       -77.221003,
+       39.818751
       ]
      ]
     },
@@ -1906,12 +1981,26 @@
      "type": "retreat",
      "path": [
       [
-       -77.219802,
-       39.826979
+       -77.217373,
+       39.82064
       ],
       [
-       -77.220621,
-       39.82536
+       -77.217021,
+       39.81956
+      ]
+     ]
+    },
+    {
+     "unit": "cs-early",
+     "type": "retreat",
+     "path": [
+      [
+       -77.226573,
+       39.82243
+      ],
+      [
+       -77.227487,
+       39.830001
       ]
      ]
     }
@@ -1919,8 +2008,8 @@
    "notes": [
     {
      "at": [
-      -77.2239,
-      39.8259
+      -77.2203,
+      39.8201
      ],
      "text": "Culp's Hill held",
      "kind": "event"
@@ -1937,7 +2026,7 @@
    "id": "bombardment",
    "title": "The great cannonade",
    "time": "Fri 3 July, c. 1:00 - 3:00 pm",
-   "narrative": "Lee now planned an attack on the Union II Corps on Cemetery Ridge. Pickett's division and six brigades from Hill's corps would make it under Longstreet. Longstreet argued that it would fail, but obeyed. Around 1:00 pm between 150 and 170 Confederate guns opened what was probably the largest bombardment of the war. Hunt saved the Union ammunition, then about 15 minutes later about 80 Union guns replied. The Confederates were short of shells, and the Union line was little hurt.",
+   "narrative": "Lee now planned an attack on the Union II Corps on Cemetery Ridge. Pickett's division and six brigades from Hill's corps would make it under Longstreet. In his memoir Longstreet wrote that he had told Lee the attack would fail; he went ahead with it. Around 1:00 pm between 150 and 170 Confederate guns opened what was probably the largest bombardment of the war. Hunt saved the Union ammunition, then about 15 minutes later about 80 Union guns replied. The Confederates were short of shells, and the Union line was little hurt.",
    "positions": {
     "cs-hood": {
      "state": "hidden"
@@ -1985,7 +2074,7 @@
      "depth": 60,
      "state": "ready",
      "frame": true,
-     "strength_n": 5800
+     "strength_n": 5500
     },
     "cs-pettigrew": {
      "at": [
@@ -2055,7 +2144,7 @@
    "id": "pickett-charge",
    "title": "Pickett's Charge",
    "time": "Fri 3 July, c. 3:00 - 4:00 pm",
-   "narrative": "When the guns went quiet, between 10,500 and 12,500 Confederates stepped out of the trees and crossed three-quarters of a mile of open ground toward Cemetery Ridge. Union guns on Cemetery Hill and Little Round Top raked their flank, and musket and canister fire came from Hancock's line. At a bend in a low stone wall known as the Angle the Union line broke, and Armistead's brigade got in to the guns. Reinforcements sealed the breach. Nearly half of the attackers did not come back, and Pickett's division lost about two thirds of its men.",
+   "narrative": "When the guns went quiet, between 10,500 and 12,500 Confederates stepped out of the trees and crossed three-quarters of a mile of open ground toward Cemetery Ridge. Union guns on Cemetery Hill and Little Round Top raked their flank, and musket and canister fire came from Hancock's line. At a bend in a low stone wall known as the Angle the Union line broke, and Armistead's brigade got in to the guns. Reinforcements sealed the breach. Nearly half of the attackers did not come back, and Pickett's division lost between about half and two thirds of its men.",
    "positions": {
     "cs-pickett": {
      "at": [
@@ -2070,10 +2159,10 @@
     "cs-pettigrew": {
      "at": [
       -77.239327,
-      39.821944
+      39.818976
      ],
      "facing": 80,
-     "width": 700,
+     "width": 550,
      "depth": 50,
      "state": "wavering"
     },
@@ -2106,7 +2195,7 @@
       ],
       [
        -77.239327,
-       39.821944
+       39.818976
       ]
      ]
     }
@@ -2115,15 +2204,15 @@
     {
      "at": [
       -77.2364,
-      39.8134
+      39.81394
      ],
      "text": "Angle: high-water mark",
      "kind": "clash"
     },
     {
      "at": [
-      -77.231131,
-      39.810432
+      -77.235346,
+      39.812501
      ],
      "text": "Armistead mortally wounded",
      "kind": "death"
@@ -2140,7 +2229,7 @@
    "id": "cavalry-and-retreat",
    "title": "Cavalry fights and the end of the battle",
    "time": "Fri 3 July, afternoon - evening",
-   "narrative": "Two cavalry fights ran alongside the infantry assault. About three miles northeast of the town Stuart tried to get behind the Union line, but Gregg and Custer stopped him in a sabre melee. South of Big Round Top, after Pickett failed, Kilpatrick sent Farnsworth's brigade against entrenched infantry over rough ground. Farnsworth was killed in the fourth of five failed charges. Lee withdrew to Seminary Ridge, and on 4 July he began his retreat toward the Potomac.",
+   "narrative": "Two cavalry fights were fought that afternoon. About three miles northeast of the town Stuart tried to get behind the Union line, but Gregg and Custer stopped him in a sabre melee. Southwest of Big Round Top, after Pickett failed, Kilpatrick sent Farnsworth's brigade against entrenched infantry over rough ground. Farnsworth was killed in the fourth of five failed charges. Lee withdrew to Seminary Ridge, and on 4 July he began his retreat toward the Potomac.",
    "positions": {
     "cs-pickett": {
      "at": [
@@ -2154,7 +2243,7 @@
     "cs-pettigrew": {
      "at": [
       -77.246937,
-      39.821944
+      39.819695
      ],
      "facing": 270,
      "width": 600,
@@ -2162,8 +2251,8 @@
     },
     "cs-stuart": {
      "at": [
-      -77.179472,
-      39.835397
+      -77.163182,
+      39.83339
      ],
      "facing": 270,
      "width": 400,
@@ -2172,8 +2261,8 @@
     },
     "us-gregg": {
      "at": [
-      -77.185328,
-      39.834497
+      -77.169038,
+      39.83249
      ],
      "facing": 90,
      "width": 400,
@@ -2182,10 +2271,10 @@
     },
     "us-kilpatrick": {
      "at": [
-      -77.237456,
-      39.779409
+      -77.24612,
+      39.77975
      ],
-     "facing": 280,
+     "facing": 265,
      "width": 400,
      "state": "engaged",
      "frame": true
@@ -2212,11 +2301,11 @@
      "path": [
       [
        -77.239327,
-       39.821944
+       39.818976
       ],
       [
        -77.246937,
-       39.821944
+       39.819695
       ]
      ]
     },
@@ -2229,8 +2318,8 @@
        39.781207
       ],
       [
-       -77.237456,
-       39.779409
+       -77.24612,
+       39.77975
       ]
      ]
     }
@@ -2238,8 +2327,8 @@
    "notes": [
     {
      "at": [
-      -77.1824,
-      39.834947
+      -77.16611,
+      39.83294
      ],
      "text": "East Cavalry Field",
      "kind": "clash"

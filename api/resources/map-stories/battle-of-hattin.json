@@ -9,13 +9,33 @@
  "title": "Battle of Hattin",
  "date_label": "3-4 July 1187",
  "year": 1187,
- "intro": "In July 1187 Saladin, ruler of Egypt and Syria, led the largest army he had ever commanded across the\n            Jordan into the Kingdom of Jerusalem. The Frankish host, gathered at the springs of La Saphorie, was\n            drawn out by his assault on Tiberias and marched east across a waterless plateau in midsummer heat. On the\n            night of 3 July Saladin's cavalry closed round it near the village of Meskenah, and the next morning,\n            thirsty and surrounded, the Franks were broken at the double hill known as the Horns of Hattin, west of\n            Tiberias. King Guy was taken with most of his barons, and the way lay open to Jerusalem.",
+ "intro": "On 30 June 1187 Saladin, sultan of Egypt and Syria, led the largest army he had ever commanded across\n            the Jordan into the Kingdom of Jerusalem. The Frankish host, gathered at the springs of La Saphorie, was\n            drawn out by his assault on Tiberias and marched east across a dry, barren plateau. On the night of 3 July\n            Saladin's army closed round it near the village of Meskenah, and the next day, thirsty and surrounded, the\n            Franks were broken at the double hill known as the Horns of Hattin, west of Tiberias. King Guy was taken\n            with most of his barons, and the way lay open to Jerusalem.",
  "outcome": "Ayyubid victory: the Frankish field army was destroyed; Guy of Lusignan was captured and Raynald of Chatillon executed.",
- "uncertainty": "The sources do not fix the camp, the road line or the exact positions of each division. Placements\n            of the night camp near Meskenah/Lubya, the Muslim wings, the Frankish divisions, Raymond's escape route and\n            Saladin's tent are reconstructed and marked conjectural. Strengths are rough: figures for Saladin's army\n            run from 20,000 to 40,000, and the Frankish infantry numbers are uncertain. Arrangements of the divisions\n            in the march differ between the Latin and Arabic chroniclers.",
+ "uncertainty": "The site of the night camp near Meskenah, the line of the road and the positions of the Frankish\n            divisions, Saladin's centre and wings, Raymond's escape route and Saladin's tent are reconstructions. Figures for\n            Saladin's army run from 20,000 to 40,000, and the Frankish infantry numbers are uncertain. Accounts of the\n            war council are coloured by the feuds among the Franks. Ernoul blamed Raymond for the halt at Maskana\n            (Meskenah), while the anonymous Libellus de expugnatione Terrae Sanctae, written by a participant, says Guy\n            stopped there against Raymond's advice. Raymond's breakout is told three ways: he reached Lake Tiberias and\n            went on to Tyre; he charged Saladin's right wing toward the springs near Hattin, the Muslims opened a pass,\n            and he rode by Safed to Tyre; or his breach was quickly sealed and he had to withdraw. One account gives the first of the two charges to the\n            Templars and Hospitallers rather than to Raymond. Balian and Joscelin\n            are named both as the rearguard on 4 July and among those who got away with Raymond. Of the cup, one\n            account has Saladin strike it from Raynald's hands, saying he had not asked that evil man to drink; Imad\n            ad-Din, who was present, says Raynald drank and Saladin pointed out that it was Guy, not he, who had given\n            it; Ernoul says Raynald refused to drink.",
  "sources": [
   {
    "title": "Battle of Hattin - Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Hattin",
+   "kind": "web"
+  },
+  {
+   "title": "Raymond III of Tripoli - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Raymond_III_of_Tripoli",
+   "kind": "web"
+  },
+  {
+   "title": "Guy of Lusignan - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Guy_of_Lusignan",
+   "kind": "web"
+  },
+  {
+   "title": "Raynald of Chatillon - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Raynald_of_Ch%C3%A2tillon",
+   "kind": "web"
+  },
+  {
+   "title": "Balian of Ibelin - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Balian_of_Ibelin",
    "kind": "web"
   }
  ],
@@ -68,7 +88,7 @@
      "role": "Sultan"
     },
     {
-     "name": "Gokbori",
+     "name": "Gökböri",
      "wikidata": "Q18639250",
      "role": "left wing"
     },
@@ -106,13 +126,13 @@
    "id": "f-centre",
    "side": "a",
    "kind": "heavy_cavalry",
-   "label": "Centre: Guy, True Cross"
+   "label": "Main body: Guy"
   },
   {
    "id": "f-rear",
    "side": "a",
    "kind": "heavy_cavalry",
-   "label": "Rear: Balian, Joscelin"
+   "label": "Rearguard"
   },
   {
    "id": "f-foot",
@@ -210,10 +230,6 @@
      32.79824
     ],
     [
-     35.50134,
-     32.80056
-    ],
-    [
      35.53286,
      32.79385
     ]
@@ -280,8 +296,8 @@
    "kind": "village",
    "label": "Hittin",
    "at": [
-    35.50134,
-    32.80056
+    35.45382,
+    32.80758
    ]
   },
   {
@@ -335,7 +351,7 @@
    "id": "muster",
    "title": "The Franks gather at La Saphorie",
    "time": "Late June - 2 July 1187",
-   "narrative": "Saladin crossed the Jordan on 30 June with the largest army he had ever led, about 40,000 men of whom some 12,000 were regular cavalry, and camped at Kafr Sabt. The Frankish host, 18,000 to 20,000 strong with some 1,200 knights, waited at the well-watered castle of La Saphorie, a strong position with water close at hand. On 2 July Saladin stormed Tiberias, the town of Count Raymond, in the hope that its fall would draw the Franks out of their camp. Raymond's wife held on in the citadel.",
+   "narrative": "Saladin crossed the Jordan on 30 June with the largest army he had ever led, including some 12,000 regular cavalry, and camped at Kafr Sabt. The Frankish host, 18,000 to 20,000 strong with some 1,200 knights, waited at the well-watered castle of La Saphorie, a strong position with water close at hand. On 2 July Saladin stormed Tiberias, the town of Count Raymond, in the hope that its fall would draw the Franks out of their camp. Raymond's wife held on in the citadel.",
    "positions": {
     "f-host": {
      "at": [
@@ -345,8 +361,7 @@
      "facing": 90,
      "width": 900,
      "depth": 500,
-     "state": "ready",
-     "frame": false
+     "state": "ready"
     },
     "m-main": {
      "at": [
@@ -392,6 +407,13 @@
     "year": 1187,
     "month": 7,
     "day": 2
+   },
+   "camera": {
+    "center": [
+     35.405,
+     32.772
+    ],
+    "zoom": 10.5
    }
   },
   {
@@ -402,25 +424,31 @@
    "notes": [
     {
      "at": [
-      35.506114,
-      32.801944
+      35.27812,
+      32.749706
      ],
-     "text": "Council at La Saphorie, far west",
-     "kind": "label",
-     "conjectural": true
+     "text": "Council at La Saphorie",
+     "kind": "label"
     }
    ],
    "date": {
     "year": 1187,
     "month": 7,
     "day": 2
+   },
+   "camera": {
+    "center": [
+     35.405,
+     32.772
+    ],
+    "zoom": 10.5
    }
   },
   {
    "id": "march",
    "title": "The march into the heat",
    "time": "Morning, 3 July",
-   "narrative": "The Frankish army left La Saphorie and struggled east in the July heat, with Raymond's division in front and Balian's and Joscelin's men in the rear. Muslim mounted archers harassed it from the first mile. The Springs of Turan gave far too little water for such a host. Saladin, learning the Franks had left their water, broke off from Tiberias and brought his army out to meet them.",
+   "narrative": "The Frankish army left La Saphorie and set out east toward Tiberias, with Raymond, as lord of the region, guiding it and the Templars holding the rear. Muslim archers harassed it constantly. The Springs of Turan gave far too little water for such a host. At Tiberias, where his men were starting a second mine against the citadel, Saladin received news that the Franks were on the move: they had taken the bait.",
    "positions": {
     "f-host": {
      "state": "hidden"
@@ -453,7 +481,8 @@
      "facing": 90,
      "width": 500,
      "depth": 450,
-     "state": "ready"
+     "state": "ready",
+     "label": "Rear: Templars"
     },
     "f-foot": {
      "at": [
@@ -473,13 +502,13 @@
     },
     "m-archers": {
      "at": [
-      35.438152,
-      32.808133
+      35.364403,
+      32.784984
      ],
-     "facing": 225,
+     "facing": 200,
      "width": 900,
      "depth": 180,
-     "state": "ready"
+     "state": "engaged"
     },
     "m-siege": {
      "state": "hidden"
@@ -521,28 +550,28 @@
    "id": "turn",
    "title": "Veering for Hattin",
    "time": "Midday, 3 July",
-   "narrative": "At midday Raymond judged that the army could not reach Tiberias by nightfall, and he and Guy turned it left toward the springs at Kafr Hattin, about nine kilometres off, to drink there and go down to the lake next day. Saladin's men slid between the Franks and the water, and the column, hemmed in and tormented by thirst, had to halt on the dry plateau near Meskenah. Reaching the wells that day had become impossible.",
+   "narrative": "At midday Raymond judged that the army could not reach Tiberias by nightfall, and he and Guy turned it left toward the springs at Kafr Hattin, about ten kilometres (six miles) off, to drink there and march down to Tiberias next day. Saladin's troops were attacking the Templars in the rear, and the Muslims placed themselves between the Franks and the water, so the column, tormented by thirst, had to halt on the arid plateau near Meskenah, where the well could not water so large an army.",
    "positions": {
     "f-van": {
      "at": [
       35.424244,
       32.790146
      ],
-     "facing": 75
+     "facing": 55
     },
     "f-centre": {
      "at": [
       35.417825,
       32.789247
      ],
-     "facing": 75
+     "facing": 55
     },
     "f-rear": {
      "at": [
       35.409266,
       32.787448
      ],
-     "facing": 75,
+     "facing": 55,
      "state": "engaged"
     },
     "f-foot": {
@@ -550,16 +579,14 @@
       35.415685,
       32.78475
      ],
-     "facing": 75
+     "facing": 55
     },
     "m-archers": {
      "at": [
       35.415685,
       32.804535
      ],
-     "facing": 200,
-     "width": 1200,
-     "state": "engaged"
+     "width": 1200
     },
     "m-right": {
      "at": [
@@ -654,8 +681,8 @@
      "type": "flank",
      "path": [
       [
-       35.438152,
-       32.808133
+       35.364403,
+       32.784984
       ],
       [
        35.415685,
@@ -686,6 +713,14 @@
      ],
      "text": "Muslims close the road to the water",
      "kind": "event"
+    },
+    {
+     "at": [
+      35.45382,
+      32.80758
+     ],
+     "text": "Springs of Kafr Hattin, the Franks' goal",
+     "kind": "label"
     }
    ],
    "date": {
@@ -698,7 +733,7 @@
    "id": "night",
    "title": "A night without water",
    "time": "Night of 3-4 July",
-   "narrative": "The Franks pitched camp on the arid plateau, so closely ringed that, in one chronicler's phrase, a cat could not have slipped out. The Muslims prayed, sang and beat drums through the dark, and set fire to the dry grass so that smoke and heat added to the thirst. Their own camels brought skins of water up from the lake. Fresh arrows, 400 camel loads of them, reached Gokbori's archers.",
+   "narrative": "The Franks pitched camp on the arid plateau, so closely ringed that, it was said, a cat could not have escaped. The Muslims prayed, sang and beat drums through the dark, and set fire to the dry grass so that smoke and heat added to the thirst. Their own camels brought skins of water up from the lake, and 400 loads of fresh arrows were brought up for Gokbori's archers.",
    "positions": {
     "f-van": {
      "at": [
@@ -869,7 +904,7 @@
    "id": "dawn",
    "title": "Smoke and arrows",
    "time": "Dawn, 4 July",
-   "narrative": "Morning showed the Franks blinded by smoke from the grass fires and under steady fire from Gokbori's horse archers on the left of Saladin's line. Gerard and Raynald urged Guy to form for battle and fight through. Raymond took the first division with Raymond of Antioch, Guy the centre with the True Cross, while Balian and Joscelin of Edessa brought up the rear.",
+   "narrative": "Morning showed the Franks blinded by smoke from the grass fires and under fire from the horse archers of Gokbori's division, on the left of Saladin's line. Gerard and Raynald urged Guy to form battle lines and attack, and his brother Amalric did so. Raymond led the first division with Raymond of Antioch, the main body held the centre, and Balian and Joscelin of Edessa formed the rearguard.",
    "positions": {
     "f-van": {
      "at": [
@@ -894,7 +929,8 @@
      ],
      "width": 600,
      "depth": 300,
-     "state": "engaged"
+     "state": "engaged",
+     "label": "Rear: Balian, Joscelin"
     },
     "f-foot": {
      "at": [
@@ -973,7 +1009,7 @@
    "id": "advance",
    "title": "Raymond's charge",
    "time": "Morning, 4 July",
-   "narrative": "Thirsty and sapped, the Franks broke camp and headed again for the springs of Hattin, but Saladin's army blocked the road ahead and fell on the ragged column from behind as well. Count Raymond led two charges to break through to the lake and its water. The Muslim ranks parted before the second charge and let him through, and he reached the shore and rode on to Tyre.",
+   "narrative": "Thirsty and demoralised, the Franks broke camp and headed again for the springs of Hattin, but Saladin's army blocked the road ahead and any retreat behind. Count Raymond led two charges to break through to water. The Muslim ranks opened before the second, and Raymond and the men with him, among them Balian of Ibelin, Joscelin of Edessa and Reginald of Sidon, got clear and rode for Tyre.",
    "positions": {
     "f-van": {
      "at": [
@@ -995,7 +1031,8 @@
      "at": [
       35.427454,
       32.792844
-     ]
+     ],
+     "label": "Rearguard"
     },
     "f-foot": {
      "at": [
@@ -1006,18 +1043,18 @@
     },
     "m-main": {
      "at": [
-      35.452061,
-      32.795992
+      35.447781,
+      32.794193
      ],
      "width": 1200,
      "state": "engaged"
     },
     "m-right": {
      "at": [
-      35.436013,
-      32.804535
+      35.448851,
+      32.803636
      ],
-     "facing": 250,
+     "facing": 215,
      "width": 900
     },
     "m-left": {
@@ -1102,30 +1139,16 @@
      ]
     },
     {
-     "unit": "m-main",
-     "type": "advance",
-     "path": [
-      [
-       35.439222,
-       32.793743
-      ],
-      [
-       35.452061,
-       32.795992
-      ]
-     ]
-    },
-    {
      "unit": "m-right",
-     "type": "attack",
+     "type": "flank",
      "path": [
       [
        35.427454,
        32.804086
       ],
       [
-       35.436013,
-       32.804535
+       35.448851,
+       32.803636
       ]
      ]
     },
@@ -1161,8 +1184,8 @@
    "notes": [
     {
      "at": [
-      35.449921,
-      32.796441
+      35.445642,
+      32.796891
      ],
      "text": "First clash on the road",
      "kind": "clash"
@@ -1177,18 +1200,18 @@
   {
    "id": "breakout",
    "title": "Raymond escapes; the foot flee to the Horns",
-   "time": "Midday, 4 July",
+   "time": "4 July",
    "narrative": "After Raymond rode clear, Guy's position was hopeless. Most of the infantry had already broken and run up onto the Horns of Hattin, where they took no further part. Many men too weak with thirst to fight were killed on the spot or taken. Guy tried to pitch tents to block the Muslim horsemen, and the knights and mounted sergeants, though disordered, kept fighting around him.",
    "positions": {
     "f-van": {
      "at": [
-      35.508764,
-      32.78565
+      35.5135,
+      32.8295
      ],
+     "facing": 60,
      "width": 300,
      "depth": 200,
      "state": "ready",
-     "frame": false,
      "conjectural": true
     },
     "f-foot": {
@@ -1217,9 +1240,10 @@
     },
     "m-main": {
      "at": [
-      35.45848,
-      32.796891
+      35.454201,
+      32.788797
      ],
+     "facing": 0,
      "width": 1000,
      "depth": 300
     },
@@ -1228,14 +1252,16 @@
       35.449921,
       32.802737
      ],
+     "facing": 250,
      "width": 800,
      "depth": 250
     },
     "m-left": {
      "at": [
-      35.449921,
-      32.790146
+      35.443502,
+      32.789247
      ],
+     "facing": 45,
      "width": 800,
      "depth": 250
     },
@@ -1257,8 +1283,16 @@
        32.795542
       ],
       [
-       35.508764,
-       32.78565
+       35.449386,
+       32.803636
+      ],
+      [
+       35.45382,
+       32.80758
+      ],
+      [
+       35.5135,
+       32.8295
       ]
      ]
     },
@@ -1305,26 +1339,12 @@
      ]
     },
     {
-     "unit": "m-main",
-     "type": "advance",
-     "path": [
-      [
-       35.452061,
-       32.795992
-      ],
-      [
-       35.45848,
-       32.796891
-      ]
-     ]
-    },
-    {
      "unit": "m-right",
      "type": "advance",
      "path": [
       [
-       35.436013,
-       32.804535
+       35.448851,
+       32.803636
       ],
       [
        35.449921,
@@ -1341,8 +1361,8 @@
        32.783851
       ],
       [
-       35.449921,
-       32.790146
+       35.443502,
+       32.789247
       ]
      ]
     },
@@ -1364,10 +1384,10 @@
    "notes": [
     {
      "at": [
-      35.503415,
-      32.790146
+      35.510289,
+      32.832648
      ],
-     "text": "Raymond reaches the lake, flees to Tyre",
+     "text": "Raymond breaks out, rides for Tyre",
      "kind": "event",
      "conjectural": true
     }
@@ -1384,11 +1404,15 @@
    "time": "Afternoon, 4 July",
    "narrative": "Encircled on the slope of the Horns, Guy's knights charged three times at the Muslims about Saladin. Saladin's young son al-Afdal later recalled how each charge drove the Muslims back on his father, whose face went pale and who cried out to rally them, and how each time the Muslims turned and pushed the Franks up the hill again. Saladin said the Franks were not beaten until Guy's tent fell. Then it fell.",
    "positions": {
+    "f-van": {
+     "state": "hidden"
+    },
     "f-centre": {
      "at": [
       35.458694,
       32.7977
      ],
+     "facing": 180,
      "width": 350,
      "depth": 250
     },
@@ -1397,6 +1421,7 @@
       35.456875,
       32.799589
      ],
+     "facing": 270,
      "width": 350,
      "depth": 250
     },
@@ -1411,8 +1436,8 @@
     },
     "m-main": {
      "at": [
-      35.453131,
-      32.797521
+      35.457945,
+      32.792394
      ],
      "width": 700,
      "depth": 250
@@ -1428,19 +1453,17 @@
     },
     "m-left": {
      "at": [
-      35.456875,
-      32.792664
+      35.450456,
+      32.794193
      ],
-     "facing": 315,
-     "width": 600,
+     "width": 500,
      "depth": 200
     },
     "m-archers": {
      "at": [
-      35.464364,
-      32.799049
+      35.448851,
+      32.799589
      ],
-     "facing": 270,
      "width": 400,
      "depth": 150
     }
@@ -1479,12 +1502,12 @@
      "type": "attack",
      "path": [
       [
-       35.45848,
-       32.796891
+       35.454201,
+       32.788797
       ],
       [
-       35.453131,
-       32.797521
+       35.457945,
+       32.792394
       ]
      ]
     },
@@ -1507,12 +1530,12 @@
      "type": "advance",
      "path": [
       [
-       35.449921,
-       32.790146
+       35.443502,
+       32.789247
       ],
       [
-       35.456875,
-       32.792664
+       35.450456,
+       32.794193
       ]
      ]
     },
@@ -1525,8 +1548,8 @@
        32.794643
       ],
       [
-       35.464364,
-       32.799049
+       35.448851,
+       32.799589
       ]
      ]
     }
@@ -1550,8 +1573,8 @@
   {
    "id": "surrender",
    "title": "Guy and Raynald before Saladin",
-   "time": "Evening, 4 July",
-   "narrative": "Guy, his brother Amalric, Raynald of Chatillon, Gerard de Ridefort and many other barons were taken. Guy and Raynald were brought to Saladin's tent. Saladin offered Guy a cup of water, which among Muslims meant mercy, and Guy passed it on to Raynald; Saladin knocked it away, saying he had not offered it to that evil man, and accused Raynald of breaking the truce. Raynald was killed, by Saladin's own sword in some reports. Guy was told that kings do not kill kings.",
+   "time": "After the battle, 4 July",
+   "narrative": "Guy, his brother Amalric, Raynald of Chatillon, Gerard de Ridefort and many other barons were taken. Guy and Raynald were brought to Saladin's tent. Saladin offered Guy a cup of iced rose water, a sign in Muslim custom that a prisoner would be spared, and Guy passed it to Raynald. Saladin accused Raynald of breaking the truce, and Raynald was killed, by Saladin's own sword in some reports, by his bodyguards at his signal in others. Guy feared the same fate, but Saladin assured him that kings do not kill kings.",
    "positions": {
     "f-centre": {
      "state": "captured",
@@ -1570,8 +1593,7 @@
       35.45741,
       32.797431
      ],
-     "state": "ready",
-     "facing": 90
+     "state": "ready"
     },
     "m-right": {
      "state": "ready"
@@ -1600,7 +1622,7 @@
       35.469179,
       32.801208
      ],
-     "text": "Raynald executed by Saladin's order",
+     "text": "Raynald of Chatillon killed",
      "kind": "death"
     }
    ],
@@ -1615,7 +1637,7 @@
    "id": "aftermath",
    "title": "After the field",
    "time": "5 July and later",
-   "narrative": "Saladin spared the captured barons but had all about 200 captured Templar and Hospitaller knights beheaded, sparing only the Templar Grand Master, and the captured turcopoles were executed as apostates. The other prisoners were sold as slaves. The True Cross was sent to Damascus and Guy was held there until 1188. With the field army destroyed, the cities of the Kingdom of Jerusalem lay open to Saladin.",
+   "narrative": "Saladin spared the captured barons but had all 200 Templar and Hospitaller knights taken prisoner beheaded, sparing only the Grand Master of the Temple. Captured turcopoles were also put to death, Saladin holding them to be converts from Islam. The other prisoners were sold as slaves. The True Cross was reportedly sent to Damascus, and Guy was held there until 1188. With the field army destroyed, the cities of the Kingdom of Jerusalem lay open to Saladin.",
    "positions": {
     "f-centre": {
      "state": "destroyed"
@@ -1642,8 +1664,8 @@
      "type": "march",
      "path": [
       [
-       35.464364,
-       32.799049
+       35.448851,
+       32.799589
       ],
       [
        35.467039,
@@ -1658,13 +1680,13 @@
       35.46169,
       32.800938
      ],
-     "text": "About 200 knights beheaded",
+     "text": "200 captured knights beheaded",
      "kind": "death"
     },
     {
      "at": [
-      35.50134,
-      32.80056
+      35.45382,
+      32.80758
      ],
      "text": "Springs of Hattin, now in Muslim hands",
      "kind": "label"

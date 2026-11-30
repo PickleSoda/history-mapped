@@ -32,10 +32,11 @@ AIR_H = [TATOI, (24.8, 36.8), (25.1, 35.8), HERAKLION]
 ROAD = [CHANIA, SOUDA, STYLOS, AGIOI_PANTES, VRYSES, ASKYFOU, IMBROS, SFAKIA]
 SEA_SF = [(24.14, 34.9), (25.5, 33.8), (27.8, 32.4), ALEXANDRIA]
 SEA_HER = [(25.4, 35.7), (26.9, 35.3), (28.3, 33.8), ALEXANDRIA]
+OCCUPIED_PTS = [(23.52, 35.28), (23.57, 35.63), (23.74, 35.7), (24.17, 35.6), (26.32, 35.32), (26.27, 35.0), (26.15, 34.96), (24.72, 34.9)]
 
 DE = ("Nazi Germany", "Q7318")
 UK = ("United Kingdom", "Q145")
-NZ = ("New Zealand", "Q664")
+NZ = ("Dominion of New Zealand", "Q2594990")
 AU = ("Australia", "Q408")
 IT = ("Kingdom of Italy", "Q172579")
 CRETE = ("Crete", "Q34374")
@@ -136,9 +137,9 @@ def build() -> dict:
             entities=[ent(*UK, role="Royal Navy evacuation", show=True), ent(*AU, role="2/4th Battalion, Heraklion sector")])
     st.state("sea-her", active=True, line=sea_chain([HERAKLION] + SEA_HER))
     st.hide("all-her")
-    st.put("rn-evac", start=list(HERAKLION), at=[26.0, 35.9], move="sail", via=[(25.4, 35.7)]); conj(st)
+    st.put("rn-evac", start=list(HERAKLION), at=[26.0, 35.54], move="sail", via=[(25.4, 35.7)]); conj(st)
 
-    st.step("sfakia-evac", "Embarking from Sfakia", "29 May – 31 May 1941", """The main embarkation was from the small harbour of Sfakia on the south coast. About 6,000 men were taken off by cruisers and destroyers on the night of 29 May, and two destroyers carried another 1,400 on the night of 30/31 May. On the night of 31 May Cunningham sent the cruiser Phoebe with four smaller vessels to bring more than 3,500 troops to Alexandria. At Rethymno, Colonel Campbell was forced to surrender his contingent, and on the night of 30 May German motorcycle troops linked up with the Italians who had landed at Sitia. Thousands of men were still waiting at Sfakia.""",
+    st.step("sfakia-evac", "Embarking from Sfakia", "29 May – 31 May 1941", """Most of the troops were embarked at Sfakia on the south coast. About 6,000 men were taken off by cruisers and destroyers on the night of 29 May, and two destroyers carried another 1,400 on the night of 30/31 May. On the night of 31 May Cunningham sent the cruiser Phoebe with four smaller vessels to bring more than 3,500 troops to Alexandria. At Rethymno, Colonel Campbell was forced to surrender his contingent, and on the night of 30 May German motorcycle troops linked up with the Italians who had landed at Sitia. Thousands of men were still waiting at Sfakia.""",
             date=when(1941, 5), camera={"center": [24.6, 35.0], "zoom": 7.4},
             entities=[ent(*UK, role="Royal Navy", show=True), ent(*NZ, role="New Zealand troops on the retreat to Sfakia")])
     st.state("rethymno", state="captured", by="ger")
@@ -149,11 +150,11 @@ def build() -> dict:
     st.put("rn-evac", start=list(SFAKIA), at=[24.14, 34.85], move="sail"); conj(st)
     st.hide("all-reth")
 
-    st.step("surrender", "Surrender and occupation", "1 June 1941", """On 1 June the remaining 5,000 defenders at Sfakia surrendered. About 18,600 of the 32,000 British and Commonwealth troops had been evacuated, but some 12,000 of them and over 5,000 Greeks were captured. German killed, wounded and missing are put at about 5,900 in one tally and at 6,000 to 7,000 in the estimates most military historians accept; 284 aircraft were lost. Hitler concluded that the days of the airborne corps were over and afterwards used paratroopers as ground troops. Crete became Fortress Crete, and a long occupation followed, with Cretan resistance and reprisals against civilians.""",
+    st.step("surrender", "Surrender and occupation", "1 June 1941", """On 1 June the remaining 5,000 defenders at Sfakia surrendered. About 18,600 of the 32,000 British and Commonwealth troops had been evacuated, but some 12,000 of them and over 5,000 Greeks were captured. The British official historians put German killed, wounded and missing at 6,116, and the US Army Center of Military History concluded that military historians accept 6,000 to 7,000; the official historians counted 284 German aircraft lost. Hitler concluded that the days of the airborne corps were over and afterwards used paratroopers as ground troops. Crete became Fortress Crete, and a long occupation followed, with Cretan resistance and reprisals against civilians.""",
             date=when(1941, 6), camera={"center": [24.9, 35.3], "zoom": 7.4},
             entities=[ent(*DE, role="occupied Crete", show=True), ent(*CRETE, role="the island"), ent(*IT, role="held the east with Germany", show=True)])
     st.state("sfakia", active=True, state="captured", by="ger")
-    st.state("occupied", active=True, area=hull((23.6, 35.55), (24.7, 35.5), (26.2, 35.25), (24.5, 35.1), (23.6, 35.3), km=8))
+    st.state("occupied", active=True, area=hull(*OCCUPIED_PTS, km=5))
     st.put("ger-mtn", at=[24.15, 35.22], move="advance"); conj(st)
     st.put("ger-west", at=[24.5, 35.36], move="march", via=[(24.26, 35.36)]); conj(st)
     st.hide("nz-west")
@@ -178,7 +179,7 @@ def build() -> dict:
         region("hold-west", "front", "Fighting at Maleme and Chania (approximate)", hull(MALEME, GALATAS, km=4), side="ger"),
         region("reth-front", "front", "Rethymno airstrip fighting", hull((24.45, 35.37), (24.5, 35.37), km=3), side="ger"),
         region("her-front", "front", "Heraklion fighting", hull((25.1, 35.34), (25.17, 35.34), km=3), side="ger"),
-        region("occupied", "extent", "Axis-held Crete after 1 June (approximate)", hull((23.6, 35.55), (24.7, 35.5), (26.2, 35.25), (24.5, 35.1), (23.6, 35.3), km=8), side="ger"),
+        region("occupied", "extent", "Axis-held Crete after 1 June (approximate)", hull(*OCCUPIED_PTS, km=5), side="ger"),
     ]
     return st.doc(
         schema=3, slug="battle-of-crete", kind="campaign",
@@ -186,9 +187,9 @@ def build() -> dict:
         title="The Battle of Crete, May 1941", date_label="20 May – 1 June 1941", year=1941,
         period={"start": {"year": 1941, "month": 5}, "end": {"year": 1941, "month": 6}},
         camera={"center": [24.8, 36.0], "zoom": 6.4},
-        intro="""In May 1941, soon after taking mainland Greece, Germany tried to capture an island from the air. Operation Mercury sent parachutists and glider troops from airfields near Athens against Crete, defended by about 42,000 British, Commonwealth and Greek troops, with Cretan civilians. The first day went badly for the attackers, who lost heavily at Maleme, Chania, Rethymno and Heraklion. Then a misread situation on Hill 107 let them seize Maleme airfield and bring in mountain troops. The Royal Navy stopped a sea landing but lost many ships to air attack. Within a week the defenders were retreating to Sfakia, and by 1 June the island was lost.""",
+        intro="""In May 1941, soon after taking mainland Greece, Germany tried to capture an island from the air. Operation Mercury sent parachutists and glider troops from airfields around Athens and in southern Greece against Crete, defended by about 42,000 British, Commonwealth and Greek troops, with Cretan civilians. The first day went badly for the attackers, who suffered heavy casualties and secured none of their objectives at Maleme, Chania, Rethymno and Heraklion. Then a misread situation on Hill 107 let them seize Maleme airfield and bring in mountain troops. The Royal Navy stopped a sea landing but lost many ships to air attack. Within a week the defenders were retreating to Sfakia, and by 1 June the island was lost.""",
         outcome="Germany took Crete at heavy cost; the Royal Navy evacuated about 18,600 of the 32,000 British and Commonwealth troops from Heraklion and Sfakia, and the rest surrendered or joined the Cretan resistance.",
-        uncertainty="The air approach lines, the retreat road to Sfakia, the evacuation sea lanes and the German-held areas are reconstructions, not traced by sources; unit positions are approximate. Casualty and strength figures differ between sources: German losses are estimated at anything from about 5,900 to 7,000, and the Wikipedia article gives ranges for the Greek forces. Who was to blame for the loss of Maleme is disputed; Brigadiers Hargest and Vasey and Lieutenant-Colonel Cremor criticised Freyberg. Sitia is drawn as Italian-held from the landing on 28 May.",
+        uncertainty="The air approach lines, the retreat road to Sfakia, the evacuation sea lanes and the German-held areas are reconstructions; unit positions are approximate. German killed, wounded and missing are put at 6,116 by the British official historians (Playfair, 1956) and at 6,698 by Davin; the US Army Center of Military History concluded that military historians accept 6,000 to 7,000. A total of 5,894 is also given, without a named source, and higher figures published after the battle, up to Buckley's 16,800, are regarded as exaggerated. Greek strength is put at about 9,000 by May and 10,200 on 17 May. Who was to blame for the loss of Maleme is disputed; Brigadiers Hargest and Vasey and Lieutenant-Colonel Cremor criticised Freyberg. Layforce is described as landing at Souda Bay on the night of 26/27 May, but also as having been sent to Crete by way of Sfakia.",
         legend=[{"swatch": "#dc2626", "label": "German advance or airlift", "style": "line"},
                 {"swatch": "#2563eb", "label": "Allied retreat and evacuation (reconstructed)", "style": "line"},
                 {"swatch": "#dc2626", "label": "Fighting or German-held area", "style": "fill"}],

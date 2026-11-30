@@ -47,10 +47,10 @@ def build() -> dict:
 
     # ---- 1 camps
     st.step("camps", "Unwatched camps", "Before dawn, 6 April", """
-        Grant's army lies in loose camps around Shiloh Church, a log meeting house three miles inland from Pittsburg Landing.
+        Grant's army lies in loose camps around Shiloh, a log church three miles inland from Pittsburg Landing.
         Sherman and Prentiss, with the greenest troops, are the farthest forward; McClernand, Hurlbut and W.H.L. Wallace
         sit behind them, and Stuart's brigade is out on the left near Lick Creek. There are no entrenchments and few pickets.
-        Beyond Fraley and Seay Fields the Confederate army from Corinth has crept up in battle order. Around midnight
+        South of the camps the Confederate army from Corinth has been in position since the afternoon of 5 April. Around midnight
         Colonel Peabody of Prentiss's division sends a patrol out to Seay Field after reports of enemy sightings.""",
         entities=[ent("Ulysses S. Grant", "Q34836", role="Union commander, at Savannah", show=False),
                   ent("Albert Sidney Johnston", "Q361140", role="Confederate commander")])
@@ -64,7 +64,7 @@ def build() -> dict:
     u("bragg", P(-3200, -2700), 15, 2000, 60, conjectural=True)
     u("polk", P(-3600, -3300), 15, 1400, 60, frame=False, conjectural=True)
     u("breckinridge", P(-2500, -3500), 15, 1200, 60, frame=False, conjectural=True)
-    u("hardcastle", P(-2600, -1250), 15, 220, 20, conjectural=True)
+    u("hardcastle", P(-2400, -1250), 15, 220, 20, conjectural=True)
     u("powell", P(-1500, -700), 215, 130, 20, conjectural=True)
     st.state("camp-prentiss", state="held")
     st.state("camp-sherman", state="held")
@@ -121,9 +121,9 @@ def build() -> dict:
     st.step("left", "Grant lands; the left is pressed", "9:00 - 10:30 am", """
         Grant, on crutches after a fall from his horse, hears the guns at Savannah, orders Nelson up the east bank, tells Lew
         Wallace to be ready at Crump's Landing, and reaches the landing about 9:00 to find stragglers piling up. W.H.L. Wallace's
-        brigades take positions near Duncan Field and the Sunken Road, where the early fight is mostly artillery. Johnston
-        takes a reported flank force for a threat and sends Breckinridge to his right. What had been found was Stuart's camp
-        near Lick Creek, now attacked by Chalmers and Jackson.""",
+        brigades take positions near Duncan Field and the Sunken Road, where the early fight is mostly artillery. At 9:30
+        Johnston hears of Union troops on his right flank, sends two of Bragg's brigades there and calls up Breckinridge's
+        reserve. What his scouts had found was Stuart's camp near Lick Creek, now attacked by Chalmers and Jackson.""",
         entities=[ent("Ulysses S. Grant", "Q34836", role="Union commander", show=True)])
     u("grant", LANDING, 195, 10, 10)
     u("w-wallace", P(-450, 350), 205, 700, 40, move="advance", state="ready", conjectural=True)
@@ -138,8 +138,8 @@ def build() -> dict:
         By shortly after 10:00 the broken Sherman has re-formed north of the church near the crossroads of the Hamburg-Purdy
         and Pittsburg-Corinth roads, and for the first time the Union has an unbroken line, from Sherman and McClernand across
         Wallace and Prentiss at the Sunken Road to Hurlbut at the Peach Orchard, McArthur and Stuart. At 11:00 the Confederates
-        attack Sherman and McClernand again with parts of seven brigades, take the Hamburg-Purdy Road by 11:20 and push both
-        divisions back about 200 yards. On the far left most of the 71st Ohio flees from Stuart's brigade, and Stuart is
+        attack Sherman and McClernand again with parts of seven brigades and hold the Hamburg-Purdy Road by 11:20; Sherman
+        and McClernand fall back about 200 yards north of the crossroads. On the far left most of the 71st Ohio flees from Stuart's brigade, and Stuart is
         wounded.""")
     st.put("sherman", at=P(-2000, 950), state="engaged", width=900)
     st.put("mcclernand", at=P(-1250, 900), width=900, state="engaged")
@@ -194,6 +194,7 @@ def build() -> dict:
     st.hide("stuart")
     st.hide("mcarthur")
     st.hide("chalmers-jackson")
+    st.hide("johnston")
     st.note(P(-100, 900), "Hell's Hollow", "capture", conjectural=True)
 
     # ---- 9 last line
@@ -223,8 +224,8 @@ def build() -> dict:
         At 7:15 pm Lew Wallace's fresh 5,800 arrive and form beside Sherman; Crittenden's division of Buell's army lands at
         the landing from 9:00, and in all Buell will bring nearly 18,000 men to the battle. Most Confederates fall back into
         the captured Union camps, and Beauregard spends the evening in Sherman's tent near the church. Rain begins at 10:00
-        and becomes a storm at midnight, while gunboat shells fall all night. Beauregard, told by telegram that Buell is in
-        Alabama, issues no orders for the next day.""",
+        and becomes a storm at midnight, while gunboat shells fall all night. Told by telegram that Buell is in Alabama,
+        Beauregard expects to finish Grant the next day; with the army exhausted, no plans or orders are made for it.""",
         entities=[ent("Don Carlos Buell", "Q724339", role="Union commander, Army of the Ohio", show=False),
                   ent("P. G. T. Beauregard", "Q313976", role="Confederate commander after Johnston")])
     u("lew-wallace", P(-800, 3650), 265, 900, 40, strength_n=5800, conjectural=True)
@@ -240,18 +241,19 @@ def build() -> dict:
 
     # ---- 11 April 7 counterattack
     st.step("counter", "The Union counterattack", "7 April, morning", """
-        The army that attacked yesterday is now outnumbered. Nelson opens Buell's attack at 5:00, Crittenden and then McCook
-        come up on his right, and Lew Wallace drives Pond's exhausted brigade from Jones Field. At 10:30 Grant's four divisions
-        advance together, and Cleburne's 800 men take heavy losses in a failed assault. Hazen's brigade suffers more than half
+        Reinforced overnight, the Union attacks an army that had about 8,000 casualties the day before. Nelson opens Buell's
+        attack at 5:00, and Crittenden and then McCook come up on his right. Lew Wallace drives Pond's exhausted brigade from
+        Jones Field, Sherman and then McClernand and Hurlbut join him, and at 10:30 Grant's four divisions advance together;
+        Cleburne's 800 men take heavy losses in a failed assault on them. Hazen's brigade suffers more than half
         of Nelson's losses at the Davis Wheat Field, and Hardee, slightly wounded, counterattacks. After three hours the fight
         near Sara Bell Field stalls and Nelson falls back to Wicker Field, but by noon Buell's men hold the Hornet's Nest.""")
-    u("mccook", P(-1000, 650), 195, 700, 40, state="engaged", conjectural=True)
+    u("mccook", P(-600, 650), 195, 350, 40, state="engaged", conjectural=True)
     st.put("nelson", at=P(150, 380), move="advance", state="engaged", facing=195)
-    st.put("crittenden", at=P(-300, 550), move="advance", state="engaged", facing=195, width=700)
+    st.put("crittenden", at=P(-250, 550), move="advance", state="engaged", facing=195, width=400)
     st.put("lew-wallace", at=P(-2450, 1250), facing=195, move="advance", via=(P(-1420, 1820),), state="engaged")
-    st.put("sherman", at=P(-1650, 1000), facing=195, move="advance", state="engaged", width=600)
-    st.put("mcclernand", at=P(-950, 950), facing=195, move="advance", state="engaged", width=600)
-    st.put("hurlbut", at=P(250, 1500), state="ready")
+    st.put("sherman", at=P(-1750, 900), facing=195, move="advance", state="engaged", width=450)
+    st.put("mcclernand", at=P(-1300, 900), facing=195, move="advance", state="engaged", width=400)
+    st.put("hurlbut", at=P(-900, 850), facing=195, move="advance", state="engaged", width=350)
     st.put("w-wallace", at=P(-200, 1850), width=400, state="ready")
     st.put("hardee", at=P(150, -150), move="attack", state="engaged", facing=15, width=1100)
     st.put("bragg", at=P(-1800, 450), move="attack", state="engaged", facing=15)
@@ -274,6 +276,7 @@ def build() -> dict:
     st.put("lew-wallace", at=P(-2900, 650), move="advance", state="ready")
     st.put("sherman", at=P(-2250, 750), move="advance", state="ready", width=600)
     st.put("mcclernand", at=P(-1850, 350), move="advance", state="ready")
+    st.put("hurlbut", at=P(-1050, 150), move="advance", state="ready")
     st.put("hardee", at=P(-1500, -700), facing=15, move="retreat", state="ready")
     st.put("bragg", at=P(-2300, -1300), move="retreat", state="ready")
     st.put("polk", at=P(-3000, -1500), move="retreat", state="ready")
@@ -286,13 +289,13 @@ def build() -> dict:
         slug="battle-of-shiloh", kind="battle", entity={"name": "Battle of Shiloh", "wikidata": "Q943277"},
         title="Battle of Shiloh", date_label="6-7 April 1862", year=1862,
         intro="""In April 1862 General Albert Sidney Johnston's Army of Mississippi, which had 44,699 men present for duty at the
-        battle, marched north from Corinth, Mississippi, to crush Ulysses S. Grant's Army of the Tennessee at Pittsburg Landing before Don Carlos Buell's Army of the Ohio could join it.
+        battle, marched north from Corinth, Mississippi, to defeat Ulysses S. Grant's Army of the Tennessee at Pittsburg Landing before Don Carlos Buell's Army of the Ohio could join it.
         Grant's camps near Shiloh Church had no entrenchments and few pickets, and a dawn attack on 6 April drove his divisions back
         toward the river. Johnston was killed at about 2:30, and the stand of Prentiss and W.H.L. Wallace in the Hornet's Nest
         and a last line of artillery and gunboats at the landing kept Grant's army alive. That evening and night Lew Wallace's
         division marched in from Crump's Landing and Buell's troops were ferried across the river, and on 7 April the Union
         counterattacked and forced the Confederates back to Corinth.""",
-        outcome="Union victory: the Confederates withdrew to Corinth after about 24,000 total casualties, and Johnston was dead.",
+        outcome="Union victory: the Confederates withdrew to Corinth, Johnston was dead, and the two sides together had nearly 24,000 casualties.",
         uncertainty="""Regiment-level positions are reconstructions from the narrative timings and the park's named fields; every
         block's exact centre and frontage is conjectural, as is the course of the roads drawn and the woods. Strengths are given
         only where sources state them. Some historians doubt that the Sunken Road was actually sunken, and counts of Confederate
@@ -305,7 +308,7 @@ def build() -> dict:
              "commanders": [{"name": "Ulysses S. Grant", "wikidata": "Q34836", "role": "Army of the Tennessee"},
                             {"name": "Don Carlos Buell", "wikidata": "Q724339", "role": "Army of the Ohio"}],
              "strength": "66,812 (Army of the Tennessee 48,894)", "losses": "13,047 (1,754 killed)"},
-            {"id": "confed", "name": "Confederate", "color": "#b91c1c", "polity": {"name": "Confederate States"},
+            {"id": "confed", "name": "Confederate", "color": "#b91c1c", "polity": {"name": "Confederate States", "wikidata": "Q81931"},
              "commanders": [{"name": "Albert Sidney Johnston", "wikidata": "Q361140", "role": "killed 6 April"},
                             {"name": "P. G. T. Beauregard", "wikidata": "Q313976", "role": "took command"}],
              "strength": "44,699", "losses": "10,699 (1,728 killed)"},

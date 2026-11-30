@@ -6,6 +6,8 @@ Srebrenica, Tuzla and Doboj. Reconstructed: the Serb-held area of 1992-95 and th
 hulls around named towns), the unit positions and every march line."""
 from pipeline.map_stories.layout import Story, ent, when
 from pipeline.map_stories.wide import chain, city, conj, hull, march, region, site
+from shapely.geometry import Polygon
+from shapely.ops import unary_union
 
 SARAJEVO = (18.4131, 43.8564)
 PALE = (18.5696, 43.8141)
@@ -43,6 +45,34 @@ AHMICI = (17.8401, 44.1438)    # east of Vitez (OSM)
 MARKALE = (18.4234, 43.8590)   # Markale market (OSM)
 SREBRENICA_SOUTH = (19.3000, 44.0200)  # southern edge of the enclave, where the July 1995 attack began (reconstructed)
 WINTER_END = (16.8000, 43.9600)        # about 20 km up the Livno field from Livno (reconstructed)
+LOZNICA = (19.2238, 44.5309)           # Serbia, across the Drina from Zvornik (OSM)
+MOKRA_GORA = (19.5031, 43.7898)        # Serbia, east of Višegrad (OSM)
+PRIBOJ = (19.5258, 43.5829)            # Serbia, the nearest Serbian town to Foča (OSM)
+GORAZDE_E = (19.0600, 43.6800)         # besiegers' lines about 7 km east of Goražde (reconstructed)
+GORAZDE_NEAR = (19.0100, 43.6720)      # about 3 km from the town, the April 1994 push (reconstructed)
+DERVENTA = (17.9070, 44.9767)          # (OSM)
+MODRICA = (18.3011, 44.9565)           # (OSM)
+# Cutters that keep the Serb-held areas inside Bosnia: Serbia beyond the Drina (OSM river points, Bijeljina to Skelani),
+# then a line west of Perućac, Zaovine, Mokra Gora and Priboj; Croatia beyond the Sava (OSM river points, Gradiška to Brčko).
+SERBIA_SIDE = [(19.30, 44.90), (19.338, 44.749), (19.242, 44.616), (19.186, 44.577), (19.133, 44.527), (19.12, 44.504),
+               (19.151, 44.451), (19.147, 44.415), (19.11, 44.397), (19.103, 44.373), (19.114, 44.345), (19.132, 44.315),
+               (19.169, 44.282), (19.222, 44.27), (19.295, 44.27), (19.341, 44.245), (19.357, 44.184), (19.419, 44.145),
+               (19.494, 44.116), (19.509, 44.083), (19.524, 43.99), (19.44, 43.957), (19.33, 43.90), (19.32, 43.80),
+               (19.38, 43.77), (19.38, 43.40), (20.5, 43.40), (20.5, 45.6), (19.30, 45.6)]
+CROATIA_SIDE = [(17.0, 45.22), (17.25, 45.147), (17.6, 45.106), (17.864, 45.045), (18.114, 45.082), (18.32, 45.102),
+                (18.475, 45.063), (18.692, 45.041), (18.731, 44.993), (18.758, 44.928), (18.797, 44.886), (18.85, 44.855),
+                (18.984, 44.85), (19.064, 44.861), (19.103, 44.884), (19.30, 44.90), (19.30, 45.6), (17.0, 45.6)]
+
+
+def _poly(*rings):
+    return unary_union([Polygon(r).buffer(0) for r in rings])
+
+
+def _area(geom):
+    """A shapely (multi)polygon as a region `area`: one open ring, or a list of them."""
+    polys = [geom] if geom.geom_type == "Polygon" else list(geom.geoms)
+    rings = [[[round(x, 4), round(y, 4)] for x, y in p.exterior.coords[:-1]] for p in polys]
+    return rings[0] if len(rings) == 1 else rings
 
 def build() -> dict:
     st = Story()
@@ -55,7 +85,7 @@ def build() -> dict:
     NATO = ("NATO", "Q7184")
 
     # 1
-    st.step("referendum", "Referendum and first clashes", "February – April 1992", """The republic of Bosnia and Herzegovina, home to Bosniaks (44 percent), Serbs (32.5) and Croats (17), held an independence referendum on 29 February 1992. Bosnian Serb representatives boycotted it and rejected the result, having already proclaimed their own Serb republic on 9 January. Independence was declared on 1 March. On 3 April the Battle of Kupres began between the JNA and a combined force of the Croatian army and the HVO, and ended in a JNA victory. The war is most commonly dated from 6 April, the day the United States and the European Community recognised Bosnia and Herzegovina.""",
+    st.step("referendum", "Referendum and first clashes", "February – April 1992", """The republic of Bosnia and Herzegovina, home to Bosniaks (44 percent), Serbs (32.5) and Croats (17), held an independence referendum on 29 February and 1 March 1992. Bosnian Serb representatives boycotted it and rejected the result, having already proclaimed their own Serb republic on 9 January. On 3 March Izetbegović declared Bosnia and Herzegovina independent in the Bosnian parliament. On 3 April the Battle of Kupres began between the JNA and a combined force of the Croatian army and the HVO, and ended in a JNA victory. The war is most commonly dated from 6 April, the day the United States and the European Community recognised Bosnia and Herzegovina.""",
             date=when(1992, 2, end=(1992, 4)), camera={"center": [17.9, 44.2], "zoom": 7.0},
             entities=[ent(*BIH, role="declared independence", show=True), ent(*RS, role="proclaimed by Bosnian Serb leaders", show=True),
                       ent("Yugoslav People's Army", "Q272110", role="army in Bosnia"), ent("Alija Izetbegović", "Q183848", role="president of Bosnia"),
@@ -69,15 +99,16 @@ def build() -> dict:
     # 2
     st.step("drina", "Sarajevo besieged, the Drina towns fall", "April 1992", """Serb forces began shelling Sarajevo on 6 April, and the city stayed under siege until 29 February 1996. In the next two days Serb forces crossed the Drina from Serbia and besieged the Bosniak-majority towns of Zvornik, Višegrad and Foča. After the capture of Zvornik, Bosnian Serb troops killed several hundred Bosniaks and forced tens of thousands to flee. Prijedor was taken over by Serbs on 30 April. Within months Serb forces had seized the Bosniak-majority towns along the Drina and Sava rivers and expelled their Muslim population, in the ethnic cleansing that marked the Bosnian Serb campaign.""",
             date=when(1992, 4, end=(1992, 4)),
-            entities=[ent(*RS, role="seized the Drina towns", show=True), ent(*FRY, role="supplied the Bosnian Serb side", show=True),
+            entities=[ent(*RS, role="seized the Drina towns", show=True), ent(*FRY, role="backed the Bosnian Serb side", show=True),
                       ent("Siege of Sarajevo", "Q175653", role="began"), ent(*BIH, role="defended", show=True)])
-    st.put("serb-east", start=list(BIJELJINA), at=list(FOCA), move="advance", via=[ZVORNIK, VISEGRAD])
+    st.put("serb-east", start=list(MOKRA_GORA), at=list(VISEGRAD), move="advance")
     conj(st)
-    st.put("serb-west", at=list(PRIJEDOR), move="advance", via=[BANJA_LUKA])
-    conj(st)
+    st.put("serb-west", at=list(PRIJEDOR))
     st.put("serb-sarajevo", at=list(PALE))
     st.hide("hvo")
-    st.state("route-drina", active=True, line=chain([BIJELJINA, ZVORNIK, VISEGRAD, FOCA]))
+    st.state("route-zvornik", active=True, line=chain([LOZNICA, ZVORNIK]))
+    st.state("route-visegrad", active=True, line=chain([MOKRA_GORA, VISEGRAD]))
+    st.state("route-foca", active=True, line=chain([PRIBOJ, FOCA]))
     for f in ("zvornik", "visegrad", "foca", "prijedor"):
         st.state(f, active=True, state="captured", by="serb")
     st.state("siege-sarajevo", active=True)
@@ -85,14 +116,15 @@ def build() -> dict:
     st.state("serb-drina", active=True)
 
     # 3
-    st.step("jna-exit", "The JNA leaves, the VRS is formed", "May – August 1992", """On 20 May the Bosnian presidency declared the JNA an occupation force, two days after an agreement on its evacuation. Its Bosnian Serb personnel and weapons passed to the new Army of Republika Srpska under General Ratko Mladić. UN Secretary-General Boutros-Ghali attributed the shelling of Sarajevo in late May to Mladić, and Resolution 757 imposed sanctions on 30 May. A ceasefire of 20 June, meant to let the UN take over Sarajevo airport for humanitarian flights, was broken as both sides fought for the ground between the city and the airport. Elsewhere Bosnian forces retook Srebrenica under Naser Orić, and the VRS besieged Goražde from May to August.""",
+    st.step("jna-exit", "The JNA leaves, the VRS is formed", "May – August 1992", """On 20 May the Bosnian presidency declared the JNA an occupation force, two days after an agreement on its evacuation. Much of its Bosnian Serb personnel and weaponry passed to the new Army of Republika Srpska under General Ratko Mladić. UN Secretary-General Boutros-Ghali attributed the shelling of Sarajevo in late May to Mladić, and Resolution 757 imposed sanctions on 30 May. A ceasefire of 20 June, meant to let the UN take over Sarajevo airport for humanitarian flights, was broken as both sides fought for the ground between the city and the airport. In June the Bosnian Serbs started Operation Corridor in northern Bosnia against HV–HVO forces, to secure a road between Belgrade, Banja Luka and Knin, and the VRS took Modriča, Derventa and Odžak between 28 June and 12 July. Elsewhere Bosnian forces retook Srebrenica under Naser Orić, and the VRS besieged Goražde from May to August.""",
             date=when(1992, 5, end=(1992, 8)),
             entities=[ent(*RS, role="VRS formed", show=True), ent("Ratko Mladić", "Q93167", role="VRS commander"),
                       ent("Yugoslav People's Army", "Q272110", role="withdrew"), ent(*BIH, role="admitted to the UN on 22 May", show=True)])
-    st.put("serb-east", at=list(GORAZDE), move="advance")
+    st.put("serb-east", at=list(GORAZDE_E), move="advance")
     st.put("intl", at=[SARAJEVO[0] - 0.08, SARAJEVO[1] - 0.04])
     st.state("gorazde", active=True, state="contested")
     st.state("srebrenica", active=True, state="held")
+    st.state("serb-corridor", active=True)
     st.state("tuzla", active=True)
 
     # 4
@@ -107,7 +139,7 @@ def build() -> dict:
     st.state("gorazde", state="held")
 
     # 5
-    st.step("early1993", "Peace plans and the Safe Areas", "January – June 1993", """On 7 January the ARBiH's Srebrenica unit attacked Kravica near Bratunac, and the Vance-Owen plan, presented that month, proposed ten autonomous provinces; it was rejected in a referendum on 15–16 May. The UN tribunal was set up by Resolution 827 on 25 May, and NATO began Operation Deny Flight in April. On 6 May Resolution 824 declared Sarajevo, Goražde, Srebrenica, Tuzla, Žepa and Bihać safe areas, and Resolution 836 in June authorised force to protect them. Fighting between HVO and ARBiH began at Gornji Vakuf in early January.""",
+    st.step("early1993", "Peace plans and the Safe Areas", "January – June 1993", """On 7 January the ARBiH's Srebrenica unit attacked Kravica near Bratunac, and the Vance-Owen plan, presented that month, proposed ten autonomous provinces; it was rejected in a referendum on 15–16 May. The UN tribunal was set up by Resolution 827 on 25 May, and NATO began Operation Deny Flight in April. On 6 May Resolution 824 declared Sarajevo, Goražde, Srebrenica, Tuzla, Žepa and Bihać safe areas, and Resolution 836 in June authorised force to protect them. In early January the HVO and the ARBiH clashed at Gornji Vakuf, and the fighting spread to Busovača later that month.""",
             date=when(1993, 1, end=(1993, 6)),
             entities=[ent(*BIH, role="safe areas declared", show=True), ent(*NATO, role="Deny Flight")])
     st.put("hvo", at=[GORNJI_VAKUF[0] - 0.05, GORNJI_VAKUF[1]], move="march")
@@ -131,10 +163,8 @@ def build() -> dict:
     st.step("markale1", "Markale, the Washington Agreement", "February – March 1994", """On 5 February a shell struck the Markale market in Sarajevo, killing 68 and wounding 144, the siege's deadliest single attack. NATO authorised air strikes and set an ultimatum for removing heavy weapons around the city; the first casualty-free day followed on 12 February. A ceasefire signed on 23 February ended the Croat–Bosniak War, and on 28 February NATO jets shot down four Serb aircraft over central Bosnia. The Washington Agreement, signed on 18 March, created the Federation of Bosnia and Herzegovina and renewed the Croat–Bosniak alliance.""",
             date=when(1994, 2, end=(1994, 3)),
             entities=[ent("Washington Agreement", "Q1378244", role="signed 18 March", show=False), ent(*NATO, role="air strikes authorised"),
-                      ent("Rasim Delić", "Q463856", role="ARBiH chief of staff"), ent(*BIH, role="joined the Federation", show=True)])
+                      ent("Rasim Delić", "Q463856", role="ARBiH chief of staff"), ent(*BIH, role="party to the Washington Agreement", show=True)])
     st.put("intl", at=list(SARAJEVO), move="march")
-    st.hide("hvo")
-    st.put("hvo", start=list(VITEZ), at=[VITEZ[0] + 0.15, VITEZ[1] + 0.1])
     st.state("vitez", state="held")
     st.state("mostar", state="held")
     st.state("markale", active=True)
@@ -144,11 +174,13 @@ def build() -> dict:
             date=when(1994, 4, end=(1994, 12)),
             entities=[ent(*NATO, role="first air strikes", show=False), ent(*HR, role="Operation Winter '94", show=True),
                       ent(*RSK, role="Serb-held Croatia", show=True)])
-    st.put("serb-east", at=list(GORAZDE), move="attack")
+    st.put("serb-east", at=list(GORAZDE_NEAR), move="attack")
+    conj(st)
     st.put("intl", at=list(GORAZDE), move="march")
     st.put("hv", start=list(LIVNO), at=list(WINTER_END), move="advance")
     conj(st)
     st.put("hvo", at=list(KUPRES), move="advance")
+    conj(st)
     st.put("arbih-w", at=list(BIHAC))
     st.state("kupres", state="held")
     st.state("bihac", state="contested")
@@ -185,7 +217,7 @@ def build() -> dict:
     conj(st)
     st.put("arbih-w", at=list(KLJUC), move="attack", via=[KRUPA])
     conj(st)
-    st.put("intl", at=list(PALE), move="attack", via=[SARAJEVO])
+    st.put("intl", at=[SARAJEVO[0] - 0.08, SARAJEVO[1] - 0.04])
     st.put("serb-west", at=list(BANJA_LUKA), move="retreat")
     st.state("jajce", state="captured", by="hvo")
     st.state("retaken", active=True)
@@ -198,15 +230,20 @@ def build() -> dict:
             date=when(1995, 11, end=(1995, 12)),
             entities=[ent("Dayton Agreement", "Q190315", role="initialled at Dayton, Ohio"), ent("Slobodan Milošević", "Q47139", role="Serbian president"),
                       ent(*BIH, role="party", show=True), ent(*RS, role="party", show=True), ent(*NATO, role="implementation force")])
-    st.note(list(SARAJEVO), "Dayton Agreement: initialled 21 Nov, signed 14 Dec", "event")
+    st.note(list(SARAJEVO), "Dayton: initialled in Ohio 21 Nov, signed in Paris 14 Dec", "event")
 
     # 13
-    st.step("after", "End of the siege and the war's toll", "1996", """The siege of Sarajevo ended on 29 February 1996, after 1,425 days. Herzeg-Bosnia was abolished in 1996, and the Office of the High Representative oversaw the civilian side of the peace agreement. The ICTY, set up by the UN in 1993, had by early 2008 convicted 45 Serbs, 12 Croats and 4 Bosniaks of war crimes connected with the war. The Research and Documentation Center's final count, in 2012, was 101,040 dead or missing, and the UNHCR stated that more than 2.2 million people had fled their homes, at the time the largest displacement in Europe since the Second World War. Whether the war was a civil war or a war of aggression by Serbia and Croatia remains debated.""",
+    st.step("after", "End of the siege and the war's toll", "1996", """The siege of Sarajevo ended on 29 February 1996, after 1,425 days. Herzeg-Bosnia was abolished in 1996, and the Office of the High Representative oversaw the civilian side of the peace agreement. The ICTY was set up by the UN in 1993; according to legal experts, by early 2008 it had convicted 45 Serbs, 12 Croats and 4 Bosniaks of war crimes connected with the Balkan wars of the 1990s. The Research and Documentation Center's final count, in 2012, was 101,040 dead or missing, and the UNHCR stated that more than 2.2 million people had fled their homes, at the time the largest displacement in Europe since the Second World War. Whether the war was a civil war or a war of aggression by Serbia and Croatia remains debated.""",
             date=when(1996, 2, end=(1996, 12)),
-            entities=[ent("Siege of Sarajevo", "Q175653", role="ended 29 February 1996"), ent(*BIH, role="state continued"), ent(*RS, role="entity of the state")])
+            entities=[ent("Siege of Sarajevo", "Q175653", role="ended 29 February 1996"), ent("Bosnia and Herzegovina", "Q225", role="state continued"), ent("Republika Srpska", "Q11196", role="entity of the state")])
     st.state("siege-sarajevo", state="recovered")
     st.state("sarajevo", state="recovered")
 
+    outside = _poly(SERBIA_SIDE, CROATIA_SIDE)
+    # the north-west, with the Sana towns the ARBiH took from the VRS in 1995 (narrow round Bosanska Krupa, the Bihać pocket)
+    # and the ground north of Livno that Operation Winter '94 took from the VRS
+    north_west = _poly(hull(BANJA_LUKA, PRIJEDOR, KRUPA, PETROVAC, DRVAR, GRAHOVO, KUPRES, km=8),
+                       hull(BANJA_LUKA, PRIJEDOR, KLJUC, KUPRES, km=20), hull(GLAMOC, KUPRES, km=12))
     features = [
         city("sarajevo", SARAJEVO, "Sarajevo", name="Sarajevo", qid="Q11194", kind="city"),
         city("srebrenica", SREBRENICA, "Srebrenica", name="Srebrenica", qid="Q156053", kind="town"),
@@ -227,20 +264,23 @@ def build() -> dict:
         site("markale", MARKALE, "Markale market, Sarajevo", "Markale", None),
         site("siege-sarajevo", (18.3564, 43.8475), "Siege of Sarajevo, 1992–96", "Siege of Sarajevo", "Q175653"),
         site("srebrenica-massacre", (19.3, 44.1), "Srebrenica massacre, July 1995", "Srebrenica massacre", "Q170334"),
-        march("route-drina", "Serb advance along the Drina, April 1992 (reconstructed)", chain([BIJELJINA, ZVORNIK, VISEGRAD, FOCA]), route_kind="campaign"),
+        march("route-zvornik", "Serb forces cross the Drina from Serbia to Zvornik, April 1992 (reconstructed)", chain([LOZNICA, ZVORNIK]), route_kind="campaign"),
+        march("route-visegrad", "Serb forces cross from Serbia to Višegrad, April 1992 (reconstructed)", chain([MOKRA_GORA, VISEGRAD]), route_kind="campaign"),
+        march("route-foca", "Serb forces from Serbia to Foča, April 1992 (reconstructed)", chain([PRIBOJ, FOCA]), route_kind="campaign"),
         march("route-winter", "Operation Winter '94 up the Livno field (reconstructed)", chain([LIVNO, (16.9000, 43.8800), WINTER_END]), route_kind="campaign"),
         march("route-srebrenica", "VRS attack on Srebrenica from the south, then Žepa (reconstructed)", chain([SREBRENICA_SOUTH, SREBRENICA, ZEPA]), route_kind="campaign"),
         march("route-summer", "Operation Summer '95 and Storm axis (reconstructed)", chain([LIVNO, GRAHOVO, KNIN]), route_kind="campaign"),
         march("route-sana", "Operation Sana (reconstructed)", chain([BIHAC, KRUPA, KLJUC]), route_kind="campaign"),
         march("route-mistral", "Operation Mistral 2 (reconstructed)", chain([GRAHOVO, DRVAR, JAJCE]), route_kind="campaign"),
-        region("serb-held", "extent", "Serb-held north-west, 1992–95 (schematic)",
-               hull(BANJA_LUKA, PRIJEDOR, DRVAR, GRAHOVO, KUPRES, km=20), side="serb"),
-        region("serb-drina", "extent", "Serb-held Drina valley, 1992–95 (schematic)",
-               hull(BIJELJINA, ZVORNIK, VISEGRAD, FOCA, km=18), side="serb"),
+        region("serb-held", "extent", "Serb-held north-west, 1992–95 (schematic)", _area(north_west), side="serb"),
+        region("serb-drina", "extent", "Serb-held Drina valley and Pale, 1992–95 (schematic)",
+               _area(_poly(hull(BIJELJINA, ZVORNIK, VISEGRAD, FOCA, km=18), hull(PALE, VISEGRAD, FOCA, km=6)).difference(outside)), side="serb"),
+        region("serb-corridor", "extent", "Serb-held northern Bosnia after Operation Corridor, from June 1992 (schematic)",
+               _area(_poly(hull(BANJA_LUKA, DERVENTA, MODRICA, DOBOJ, km=8), hull(MODRICA, BIJELJINA, km=5)).difference(outside)), side="serb"),
         region("retaken", "front", "Taken by the HV and HVO, July–October 1995 (schematic)",
-               hull(GRAHOVO, GLAMOC, SIPOVO, JAJCE, DRVAR, km=12), side="hvo"),
+               _area(_poly(hull(GRAHOVO, GLAMOC, SIPOVO, JAJCE, DRVAR, km=12)).intersection(north_west)), side="hvo"),
         region("taken-sana", "front", "Taken by the ARBiH in Operation Sana, 1995 (schematic)",
-               hull(KRUPA, SANSKI_MOST, KLJUC, PETROVAC, km=12), side="bih"),
+               _area(_poly(hull(KRUPA, SANSKI_MOST, KLJUC, PETROVAC, km=12)).intersection(north_west)), side="bih"),
     ]
     return st.doc(
         schema=3, slug="bosnian-war", kind="war",
@@ -248,9 +288,9 @@ def build() -> dict:
         title="The Bosnian War, 1992–1995", date_label="1992–1996", year=1992,
         period={"start": {"year": 1992, "month": 2}, "end": {"year": 1996, "month": 12}},
         camera={"center": [17.9, 44.2], "zoom": 6.2},
-        intro="""The Bosnian War was fought in Bosnia and Herzegovina from 1992 to 1995 as part of the breakup of Yugoslavia. After the republic's independence referendum of 29 February 1992, which Bosnian Serb representatives boycotted, Bosnian Serb forces led by Radovan Karadžić, supported by Slobodan Milošević's Serbia and supplied by the Yugoslav People's Army, seized about 70 percent of the territory in a campaign marked by ethnic cleansing. The republic's army, mostly Bosniak, and the Croatian Defence Council fought them, then each other in 1993, until a ceasefire in February 1994 and the Washington Agreement that March. The siege of Sarajevo and the Srebrenica genocide of July 1995 became the war's best known events. It ended with the Dayton Accords.""",
+        intro="""The Bosnian War was fought in Bosnia and Herzegovina from 1992 to 1995 as part of the breakup of Yugoslavia. After the republic's independence referendum of 29 February and 1 March 1992, which Bosnian Serb representatives boycotted, Bosnian Serb forces led by Radovan Karadžić, supported by Slobodan Milošević's Serbia and supplied by the Yugoslav People's Army, seized about 70 percent of the territory in a campaign marked by ethnic cleansing. The republic's army, mostly Bosniak, and the Croatian Defence Council fought them, then each other in 1993, until a ceasefire in February 1994 and the Washington Agreement that March. The siege of Sarajevo and the Srebrenica genocide of July 1995 became the war's best known events. It ended with the Dayton Accords.""",
         outcome="Military stalemate and the Dayton Agreement: one state of two entities, over 101,000 dead or missing by the RDC count, and a NATO-led force.",
-        uncertainty="""The two Serb-held areas and the areas taken in 1995 are schematic hulls around named towns; the Drina hull does not cut out the government-held enclaves of Srebrenica, Žepa and Goražde, and the north-western hull also covers Jajce before its fall in October 1992 and Kupres after November 1994. Every march line and unit position is a reconstruction. Death counts differ: the RDC gives 101,040 dead or missing (2012), a 2010 study for the ICTY prosecutors a minimum of 89,186 and a probable 104,732, and estimates of total casualties have ranged from 25,000 to 329,000. The war's nature is disputed: civil war, or a war of aggression by Serbia and Croatia. The ICJ (2007) found genocide only at Srebrenica, cleared Serbia of direct responsibility, and found that it failed to prevent and punish the genocide. The war's start is dated 22 March (Glenny), 2 April (Gallagher) or, most commonly, 6 April 1992; the Siege of Sarajevo article dates the siege from 5 April.""",
+        uncertainty="""The Serb-held areas (north-west; Drina valley and Pale; a northern strip joining them, from the towns taken in Operation Corridor in 1992) and the areas taken in 1995 are schematic outlines around named towns, covering only part of the roughly 70 percent Bosnian Serb forces seized; the Drina area does not cut out the government-held enclaves of Srebrenica, Žepa and Goražde, and the north-western one also covers Jajce before its fall in October 1992 and Kupres after November 1994. Every march line and unit position is a reconstruction. Death counts differ: the RDC gives 101,040 dead or missing (2012), a 2010 study for the ICTY prosecutors a minimum of 89,186 and a probable 104,732, and estimates of total casualties have ranged from 25,000 to 329,000. The war's nature is disputed: civil war, or a war of aggression by Serbia and Croatia. The ICJ (2007) found genocide only at Srebrenica, cleared Serbia of direct responsibility, and found that it failed to prevent and punish the genocide. The war's start is dated 22 March (Glenny), 2 April (Gallagher) or, most commonly, 6 April 1992, and the siege of Sarajevo is dated from 5 April. Bosnia's declaration of independence is dated 3 March 1992, when Izetbegović made it in parliament, and also 1 March, the referendum's second day. The ICTY's early-2008 tally of 45 Serbs, 12 Croats and 4 Bosniaks convicted is given both for the war in Bosnia alone and, by legal experts, for all the Balkan wars of the 1990s.""",
         legend=[{"swatch": "#b91c1c", "label": "Bosnian Serb forces and area", "style": "fill"},
                 {"swatch": "#15803d", "label": "Army of the Republic of Bosnia and Herzegovina", "style": "fill"},
                 {"swatch": "#1d4ed8", "label": "HVO and Croatian forces", "style": "fill"},

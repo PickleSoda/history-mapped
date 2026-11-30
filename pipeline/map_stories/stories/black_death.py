@@ -41,6 +41,7 @@ PLACES = {
     "strasbourg": ((7.7507, 48.5846), "germany", "Strasbourg"),
     "cologne": ((6.9600, 50.9384), "germany", "Cologne"),
     "vienna": ((16.3725, 48.2084), "germany", "Vienna"),
+    "oslo": ((10.7390, 59.9133), "norway", "Oslo"),
     "bergen": ((5.3259, 60.3943), "norway", "Bergen"),
     "hamburg": ((10.0013, 53.5502), "north", "Hamburg"),
     "lubeck": ((10.6847, 53.8664), "north", "Lübeck"),
@@ -51,6 +52,10 @@ PLACES = {
     "moscow": ((37.6173, 55.7558), "russia", "Moscow"),
 }
 P = {k: v[0] for k, v in PLACES.items()}
+#: Sea lanes through the straits (lon, lat): down the Bosphorus, and from the Marmara out through the Dardanelles.
+BOSPHORUS = [(29.125, 41.21), (29.075, 41.15), (29.065, 41.12), (29.055, 41.085), (29.03, 41.05), (29.005, 41.015)]
+DARDANELLES = [(28.4, 40.85), (27.5, 40.82), (27.1, 40.5), (26.69, 40.375), (26.6, 40.32), (26.47, 40.22), (26.39, 40.15),
+               (26.30, 40.09), (26.2, 40.02), (26.0, 39.9)]
 #: Where each place's town is linked in the atlas (Wikidata, confirmed with `research --qids`).
 TOWN_QID = {
     "caffa": ("Caffa", "Q4135566"), "constantinople": ("Constantinople", "Q16869"), "messina": ("Messina", "Q13666"),
@@ -60,6 +65,7 @@ TOWN_QID = {
     "damascus": ("Damascus", "Q3766"), "aleppo": ("Aleppo", "Q41183"), "mecca": ("Mecca", "Q5806"), "london": ("London", "Q84"),
     "strasbourg": ("Strasbourg", "Q6602"), "bergen": ("Bergen", "Q26793"), "hamburg": ("Hamburg", "Q1055"), "lubeck": ("Lübeck", "Q2843"),
     "pskov": ("Pskov", "Q2214"), "novgorod": ("Novgorod", "Q2235"), "moscow": ("Moscow", "Q649"),
+    "oslo": ("Oslo", "Q585"), "cologne": ("Cologne", "Q365"),
 }
 
 #: Places with documented outbreaks, by step (the step where each first appears).
@@ -68,10 +74,10 @@ REACHED = [
     ["constantinople"],
     ["messina", "alexandria"],
     ["genoa", "venice", "pisa", "marseille", "avignon"],
-    ["florence", "siena", "tunis", "gaza", "barcelona", "valencia", "paris", "melcombe"],
-    ["damascus", "aleppo", "cairo", "mecca", "bordeaux", "london", "dublin"],
-    ["strasbourg", "vienna", "cologne"],
-    ["bergen"],
+    ["florence", "siena", "tunis", "gaza", "barcelona", "valencia", "paris", "bordeaux", "melcombe"],
+    ["damascus", "aleppo", "cairo", "mecca", "london", "dublin"],
+    ["vienna", "oslo"],
+    ["bergen", "strasbourg", "cologne"],
     ["hamburg", "lubeck", "copenhagen", "stockholm"],
     [],
     ["pskov", "novgorod"],
@@ -126,8 +132,9 @@ def build() -> dict:
 
     # 1 ── 1346
     st.step("horde-and-caffa", "Plague in the Horde and at Caffa", "1346", """
-        Russian chronicles record a great pestilence in 1346 among the Tatars and the other peoples of the
-        Golden Horde, in its towns on the lower Volga. That year Khan Jani Beg's army was besieging Caffa,
+        In the spring and summer of 1346 plague was reported in most towns of the Golden Horde, among them
+        its capital Sarai on the lower Volga, and a Russian source says it killed Tatars and other peoples
+        all across the Horde. That year Khan Jani Beg's army was besieging Caffa,
         the walled Genoese trading colony on the Crimean coast, and the disease broke out among the
         besiegers. The Piacenza notary Gabriele de' Mussi, writing soon afterwards, claimed the Tatars
         catapulted their dead over the walls; whether or not they did, rats and fleas could cross siege
@@ -142,7 +149,7 @@ def build() -> dict:
     # 2 ── summer 1347
     st.step("constantinople", "Ships carry it to Constantinople", "Summer 1347", """
         Genoese merchants escaping the Black Sea took the infection with them, and by the summer of 1347 it
-        had reached Constantinople. The co-emperor John VI Kantakouzenos lost his thirteen-year-old son
+        had reached Constantinople. The emperor John VI Kantakouzenos lost his thirteen-year-old son
         Andronikos to it and later wrote an account modelled on Thucydides' plague of Athens, remarking that
         it travelled by ship from one sea city to the next. The first outbreak in the capital went on for
         about a year.""",
@@ -150,7 +157,8 @@ def build() -> dict:
         entities=[ent("Constantinople", "Q16869", role="outbreak"), ent("John VI Kantakouzenos", "Q37084", role="emperor; lost his son"),
                   ent("Byzantine Empire", "Q12544", show=True)])
     st.hide("horde-army")
-    st.put("galleys", move="spread", via=[(31.5, 42.4)], at=offset(P["constantinople"], east=4_000, north=-6_000), mlabel="Genoese ships")
+    st.put("galleys", move="spread", via=[(31.5, 42.4), (29.13, 41.23), *BOSPHORUS], at=offset(P["constantinople"], east=4_000, north=-6_000),
+           mlabel="Genoese ships")
     spread(1)
 
     # 3 ── autumn 1347
@@ -163,51 +171,59 @@ def build() -> dict:
         date=when(1347, 9, end=(1347, 12)), camera={"center": [24.0, 39.0], "zoom": 4.2},
         entities=[ent("Messina", "Q13666", role="first Sicilian outbreak"), ent("Alexandria", "Q87", role="first Egyptian outbreak"),
                   ent("Mamluk Sultanate", "Q282428", show=True)])
-    st.put("galleys", move="spread", via=[(23.0, 36.2), (17.0, 37.6)], at=offset(P["messina"], east=6_000, north=-4_000), mlabel="twelve galleys")
+    st.put("galleys", move="spread", via=[*DARDANELLES, (25.55, 39.45), (24.85, 38.35), (24.66, 38.05), (24.2, 37.65), (23.6, 37.0),
+                                          (23.25, 36.3), (23.0, 35.95), (15.75, 37.75), (15.55, 38.0)],
+           at=offset(P["messina"], east=6_000, north=-4_000), mlabel="twelve galleys")
     conjectural()
-    st.put("slave-ship", start=offset(P["constantinople"], east=4_000, north=-6_000), move="spread", via=[(26.3, 39.6), (27.5, 34.0)],
+    st.put("slave-ship", start=offset(P["constantinople"], east=4_000, north=-6_000), move="spread",
+           via=[*DARDANELLES, (25.6, 39.3), (25.72, 38.55), (26.0, 37.9), (25.75, 37.35), (26.15, 36.7), (26.0, 36.2)],
            at=offset(P["alexandria"], east=0, north=12_000), mlabel="slave ship")
+    conjectural()
     spread(2)
 
     # 4 ── January–March 1348
     st.step("italy-and-provence", "Into Italy and up the Rhône", "January–March 1348", """
         Galleys from the east reached Genoa and Venice in January 1348, but it was Pisa, struck a few weeks
-        later, that opened the way into inland Tuscany. Towards the end of January a galley turned away
-        from Italy brought the plague to Marseille, and it moved up the Rhône to Avignon, then the seat of
-        the papacy. Pope Clement VI stayed in the city, and his physician Guy de Chauliac described two
-        forms of the disease: a fever with coughing of blood, and the swellings in the armpit and groin.""",
+        later, that opened the way into inland Tuscany. A Genoese plague ship, forced to leave its home port,
+        had already brought the disease to Marseille at the end of 1347, and from there it spread along the
+        coast and up the Rhône to Avignon, then the seat of the papacy, where the great dying began in
+        January. Pope Clement VI stayed in the city, and his physician Guy de Chauliac described two forms
+        of the disease: a fever with coughing of blood, and the swellings in the armpit and groin.""",
         date=when(1348, 1, end=(1348, 3)), camera={"center": [10.0, 42.5], "zoom": 4.9},
         entities=towns(3) + [ent("Pope Clement VI", "Q170863", role="stayed in Avignon"), ent("Guy de Chauliac", "Q469362", role="papal physician")])
     st.hide("slave-ship")
     st.put("galleys", move="spread", via=[(12.0, 39.6)], at=offset(P["genoa"], east=0, north=-15_000), mlabel="galleys from the east")
     conjectural()
-    st.put("marseille-galley", start=offset(P["genoa"], east=0, north=-15_000), move="spread", via=[(7.3, 43.4)],
-           at=offset(P["marseille"], east=0, north=-12_000), mlabel="galley turned away")
+    st.put("marseille-galley", start=offset(P["genoa"], east=0, north=-15_000), move="spread",
+           via=[(7.3, 43.4), (6.5, 42.95), (6.2, 42.9), (5.85, 42.97), (5.4, 43.1)],
+           at=offset(P["marseille"], east=-8_000, north=-6_000), mlabel="ship turned away from Genoa")
     conjectural()
     spread(3)
 
     # 5 ── April–June 1348
     st.step("spring-1348", "Tuscany, Tunis and the road to Paris", "April–June 1348", """
         Through the spring of 1348 the plague swept Tuscany. Florence, home to perhaps 110,000 to 120,000
-        people a decade earlier, had about 50,000 by 1351, and Boccaccio set the storytellers of the
-        Decameron in this year. In Siena the chronicler Agnolo di Tura wrote that he buried his five children
+        people a decade earlier, had about 50,000 by 1351, and the storytellers of Boccaccio's Decameron
+        shelter in a villa outside the city to escape this plague. In Siena the chronicler Agnolo di Tura wrote that he buried his five children
         himself. A ship from Sicily infected Tunis in April. By June the disease had crossed France to Paris
         and reached the ports of Aragon, and a ship had landed it at Melcombe in Dorset, its first foothold
         in England.""",
         date=when(1348, 4, end=(1348, 6)), camera={"center": [10.0, 42.0], "zoom": 3.9},
         entities=towns(4) + [ent("Giovanni Boccaccio", "Q1402", role="set the Decameron in this plague"), ent("Agnolo di Tura", "Q3606673", role="Sienese chronicler")])
     st.hide("marseille-galley")
-    st.put("sicily-ship", start=offset(P["messina"], east=-8_000, north=-10_000), move="spread", via=[(12.6, 37.6)],
-           at=offset(P["tunis"], east=10_000, north=12_000), mlabel="ship from Sicily")
+    st.put("sicily-ship", start=offset(P["messina"], east=6_000, north=-4_000), move="spread",
+           via=[(15.55, 38.0), (15.45, 37.3), (15.2, 36.55), (12.4, 37.3), (11.2, 37.25), (10.6, 37.0)],
+           at=offset(P["tunis"], east=20_000, north=8_000), mlabel="ship from Sicily")
+    conjectural()
     spread(4)
 
     # 6 ── July–December 1348
     st.step("autumn-1348", "Cairo, Syria, Paris and London", "July–December 1348", """
         In the second half of 1348 the plague reached Cairo, the largest city of the Mediterranean world.
         The boy sultan an-Nasir Hasan left the city, and between a third and two-fifths of its people died
-        within eight months. Damascus was struck in July and Aleppo in October, and pilgrims carried it to
-        Mecca. In the west Paris lost about half of its inhabitants, London was reached by the end of the
-        year and Dublin earlier in the autumn. From Avignon, Clement VI condemned those who blamed the Jews,
+        within eight months. Damascus was struck in the summer and Aleppo after it, and pilgrims on the Hajj
+        carried it to Mecca. In the west Paris lost about half of its inhabitants, London was reached in the
+        autumn, and the plague took hold in Dublin. From Avignon, Clement VI condemned those who blamed the Jews,
         pointing out that Jews were dying too.""",
         date=when(1348, 7, end=(1348, 12)), camera={"center": [16.0, 40.0], "zoom": 3.2},
         entities=towns(5, {"cairo": "a third or more died", "mecca": "carried by pilgrims"}) + [ent("Mamluk Sultanate", "Q282428", show=True), ent("Pope Clement VI", "Q170863", role="protected the Jews")])
@@ -220,23 +236,27 @@ def build() -> dict:
         In 1349 the epidemic spread across the German lands. Fear turned on the Jews, who were accused of
         poisoning wells: in Strasbourg about 2,000 were murdered in February, before the plague had even
         reached the town. Bands of flagellants went from town to town, whipping themselves in public
-        penance. Vienna and the Rhineland were struck, and in England the disease worked north from the
-        southern ports.""",
-        date=when(1349, 1, end=(1349, 6)), camera={"center": [6.0, 50.0], "zoom": 4.0},
-        entities=towns(6) + [ent("Strasbourg massacre", "Q476345", role="pogrom, 14 February 1349"), ent("Holy Roman Empire", "Q12548", show=True)])
+        penance. Vienna was struck in May, Oslo was probably reached by sea in May or June, and in England
+        the disease worked north from the southern ports.""",
+        date=when(1349, 1, end=(1349, 6)), camera={"center": [8.5, 52.5], "zoom": 3.7},
+        entities=towns(6, {"oslo": "reached by May or June 1349"}) + [ent("Strasbourg", "Q6602", role="its Jews murdered, February 1349"),
+                                                                      ent("Strasbourg massacre", "Q476345", role="pogrom, 14 February 1349"),
+                                                                      ent("Holy Roman Empire", "Q12548", show=True)])
     st.note(offset(P["strasbourg"], east=0, north=25_000), "c. 2,000 Jews murdered, Feb 1349", "death")
     spread(6)
 
     # 8 ── July–December 1349
     st.step("norway", "A ship to Norway", "July–December 1349", """
-        In 1349 a ship arriving at Askøy, outside Bergen, brought the plague to Norway, and it spread from
-        there into the country. In August the Jewish communities of Mainz and Cologne were destroyed. By
-        the end of the year the disease was in Scotland, carried north from England, and it was moving on
+        In late summer 1349, probably in August, a ship from England brought the plague to Bergen, and it
+        spread north from there to Nidaros. The plague reached Strasbourg in July and spread from there
+        towards Mainz and, by December, Cologne; in August the Jewish communities of Mainz and Cologne
+        were destroyed. By the end of the year the disease was in Scotland, and it was moving on
         through the German and Low Countries towns.""",
         date=when(1349, 7, end=(1349, 12)), camera={"center": [5.0, 54.5], "zoom": 4.0},
-        entities=towns(7, {"bergen": "first Norwegian outbreak"}) + [ent("Kingdom of Norway", "Q2196956", show=True)])
-    st.put("bergen-ship", start=offset(P["london"], east=60_000, north=-20_000), move="spread", via=[(2.5, 53.4), (3.5, 58.5)],
-           at=offset(P["bergen"], east=-14_000, north=8_000), mlabel="a ship, perhaps from England")
+        entities=towns(7, {"bergen": "plague ship from England", "cologne": "reached in December 1349"})
+        + [ent("Kingdom of Norway", "Q2196956", show=True)])
+    st.put("bergen-ship", start=(1.1, 51.5), move="spread", via=[(2.0, 52.1), (2.5, 53.4), (3.5, 58.5)],
+           at=offset(P["bergen"], east=-14_000, north=8_000), mlabel="ship from England")
     conjectural()
     spread(7)
 
@@ -254,9 +274,10 @@ def build() -> dict:
 
     # 10 ── 1351
     st.step("counting", "Counting the dead", "1351", """
-        By 1351 the first wave had passed through most of western Europe. Agents of Clement VI were said to
-        have counted 23,840,000 dead in Christian Europe, about a third of its people, though modern
-        estimates run from a quarter to well over half. Sixty large and 150 smaller Jewish communities had
+        By 1351 the first wave had passed through most of western Europe. The historian Robert Gottfried
+        writes that agents of Clement VI counted 23,840,000 dead in Christian Europe, which he reckons at
+        31 per cent of a population of about 75 million; other estimates run from a quarter to well over
+        half. Sixty large and 150 smaller Jewish communities had
         been destroyed, and many survivors moved east to Poland, where King Casimir the Great received them.""",
         date=when(1351), camera={"center": [16.0, 46.0], "zoom": 3.4},
         entities=[ent("Pope Clement VI", "Q170863", role="his agents counted the dead")])
@@ -265,7 +286,7 @@ def build() -> dict:
     # 11 ── 1352
     st.step("pskov-novgorod", "Pskov and Novgorod", "1352", """
         In 1352 the plague reached the Russian lands from the west, striking Pskov and then Novgorod, the
-        great trading republic whose market linked the Baltic to the Russian interior. Contemporary
+        trading republic that was the easternmost post of the Hanseatic League's trade. Contemporary
         accounts describe a toll in the Russian towns much like that in western Europe.""",
         date=when(1352), camera={"center": [31.0, 57.0], "zoom": 4.9},
         entities=towns(10) + [ent("Novgorod Republic", "Q151536", show=True)])
@@ -306,7 +327,7 @@ def build() -> dict:
         camera={"center": [16.0, 45.0], "zoom": 3.0},
         intro=(
             "The Black Death was the plague pandemic that crossed western Eurasia and North Africa between 1346 and "
-            "1353, the deadliest in recorded history. It was caused by the bacterium Yersinia pestis, spread by the "
+            "1353, one of the deadliest in human history. It was caused by the bacterium Yersinia pestis, spread by the "
             "fleas of rats and other animals and, in its pneumonic form, from person to person. First reported among "
             "the Golden Horde and at the besieged Genoese port of Caffa in the Crimea, it moved along the sea lanes of "
             "Italian merchants to Constantinople, Sicily and Egypt, then inland along roads and rivers until it had "
@@ -316,12 +337,19 @@ def build() -> dict:
         outcome="Between a quarter and well over half of Europe's people died, and about a third of the Middle East's; the plague returned every few years for centuries.",
         uncertainty=(
             "Where the pandemic began is disputed. Tombstones near Lake Issyk-Kul record a 'pestilence' in 1338–1339 "
-            "and ancient DNA from them carries the ancestral strain, but others place the source on the steppe north-west "
-            "of the Caspian or further west. The story of corpses catapulted into Caffa rests on one writer who was not "
-            "there. The ships' tracks drawn here are inferred from the ports they linked, and the shaded regions are hulls "
-            "around documented outbreaks, not the true extent: some areas inside them were spared or lightly hit, and "
-            "regional mortality varied widely. Dates for the Levant differ between accounts (some give 1347), and death "
-            "tolls for single cities are estimates."
+            "and ancient DNA from them carries the ancestral strain, but Ole Benedictow places the source in the plague "
+            "focus on the north-western shore of the Caspian, and others look to China, Kurdistan, the Middle East or Europe. "
+            "The story of corpses catapulted into Caffa rests on one writer, Gabriele de' Mussi, who probably never left Piacenza. "
+            "Some dates differ between accounts. Marseille was reached in November or December 1347 by French accounts, "
+            "but at the end of January 1348 by another. One account dates Gaza, Damascus and Aleppo to April, July and "
+            "October 1347; another puts Gaza in April–May 1348 and Damascus in the summer of 1348. Mecca was infected by "
+            "Hajj pilgrims in 1348 by one account, in 1349 by another. The plague was long thought to have "
+            "entered Norway at Askøy and Bergen and spread from there, but deaths in Oslo suggest it arrived there first, "
+            "in May or June 1349. One account has Clement VI stay in Avignon through the plague; another has him advised "
+            "by Guy de Chauliac to shelter at Étoile-sur-Rhône. The ships' tracks drawn here are inferred from the ports "
+            "they linked, and the shaded regions are hulls around documented outbreaks, not the true extent: some areas "
+            "inside them were spared or lightly hit, and regional mortality varied widely. Death tolls for single cities "
+            "are estimates."
         ),
         alt_sites=[
             {"at": [75.2, 42.6], "label": "Issyk-Kul (Chüy valley)", "note": "1338–1339 'pestilence' graves with Y. pestis DNA"},

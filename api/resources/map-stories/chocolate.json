@@ -6,7 +6,7 @@
   "name": "Chocolate",
   "wikidata": "Q195"
  },
- "title": "Chocolate: cacao from the Andes to the world, 3300 BC to 1977",
+ "title": "Chocolate: cacao from Ecuador to the world, 3300 BC to 1977",
  "date_label": "3300 BC to 1977",
  "year": -3300,
  "period": {
@@ -24,9 +24,9 @@
   ],
   "zoom": 2.3
  },
- "intro": "Chocolate began as a tree of the Amazon. The Mayo-Chinchipe of south-east Ecuador were growing cacao some 5,300 years ago, and the crop moved north into Mesoamerica, where the Olmec, Maya and Aztecs drank it and its beans served in ceremonies, as tribute and as money. Spain met it in the early 16th century, shifted production to Ecuador and Venezuela, and from 1544 carried the habit to its court, then to Portugal, Italy, France and England. The 19th century added presses, milk and machinery. Portuguese planters took the crop to Sao Tome, the Ghanaian Tetteh Quarshie is credited with bringing it to the Gold Coast, and West Africa took the lead: the Gold Coast led world production from 1911 and the Ivory Coast from 1977.",
- "outcome": "A forest tree of the Americas became a global food, now grown mostly in West Africa for factory makers in Europe and North America.",
- "uncertainty": "Every route here is reconstructed: the Andes to Soconusco path, the Soconusco tribute road, the Guayaquil run to New Spain (Acapulco is only an assumed end), the Atlantic voyages and the road through Spain and France. The sources give finds and dates, not tracks. The sources disagree on Puerto Escondido: the Cocoa bean article puts it in Honduras with cacao at 1500 to 1400 BC, while History of chocolate calls it a Mexican city with finds from 1851 to 1045 BC. The Honduran site is placed in the Ulua valley as a guess, and the San Lorenzo point is the Olmec site, not proof of the first drink. All spread regions are rough hulls round named places. The first-use date is rounded from 5,300 years before the present. Sources are silent on how the 1544 delegation travelled. Quarshie dates (1870, 1876, 1879) follow his own article, which also records rival claims (Basel missionaries, Governor Griffith) to have brought cocoa to the Gold Coast first, and calls Ghana the largest exporter from 1910 to 1980, where History of chocolate makes it the largest producer from 1911 to 1977. Seville, Amsterdam and Caracas are markers for the named countries, not places the sources name.",
+ "intro": "Chocolate began as a tree of the Amazon. The Mayo-Chinchipe of south-east Ecuador were growing cacao some 5,300 years ago, and the crop moved north into Mesoamerica, where the Olmec, Maya and Aztecs drank it and its beans served in ceremonies, as tribute and as money. Spain met it in the early 16th century, shifted production to Ecuador and Venezuela, and from 1544 the habit reached its court and spread on to Portugal, Italy, France and England. The 19th century added presses, milk and machinery. Portuguese planters took the crop to Sao Tome, the Ghanaian Tetteh Quarshie is credited with bringing it to the Gold Coast, and West Africa took the lead: the Gold Coast led world production from 1911 and the Ivory Coast from 1977.",
+ "outcome": "A forest tree of the Americas became a global food, now grown mostly in West Africa and eaten most in the West.",
+ "uncertainty": "Every route here is reconstructed: the Ecuador to Soconusco path, the Soconusco tribute road, the Guayaquil run to New Spain (Acapulco is only an assumed end), the Atlantic voyages and the road through Spain and France. Only finds and dates are known, not tracks. Accounts disagree on Puerto Escondido: one puts it in Honduras with cacao at 1500 to 1400 BC, another calls it a Mexican city with finds from 1851 to 1045 BC. The Honduran site is placed in the Ulua valley as a guess, and the San Lorenzo point is the Olmec site, not proof of the first drink. All spread regions are rough hulls round named places. The first-use date is rounded from 5,300 years before the present. How the 1544 delegation travelled is not recorded. Quarshie's credit was questioned under Governor Guggisberg (1919 to 1927): the judge William Brandford Griffith claimed it for his father, Governor Griffith, Basel missionaries recorded their own trials, and the historian Akosua Larbi says Rev. Haas first brought cocoa from Brazil and that missionaries grew it between 1851 and the 1880s. Ghana is also described as the largest exporter from 1910 to 1980, against the largest producer from 1911 to 1977 given here. Fry's is credited with introducing eating chocolate to Britain in 1847, but John Cadbury began selling chocolate for eating in 1842, perhaps the first in Britain. Seville, Amsterdam, Caracas, Bahia, Accra and Abidjan are markers for the named countries and regions, not recorded sites.",
  "legend": [
   {
    "swatch": "#7c4a1e",
@@ -468,7 +468,7 @@
    "id": "randes",
    "kind": "route",
    "route_kind": "migration",
-   "label": "Cacao north from the Andes (reconstructed)",
+   "label": "Cacao north from Ecuador (reconstructed)",
    "line": [
     [
      -79.13,
@@ -1079,8 +1079,12 @@
      15.9
     ],
     [
-     -99.1883,
-     16.3711
+     -99.2237,
+     16.2512
+    ],
+    [
+     -99.95,
+     16.6
     ],
     [
      -99.88,
@@ -1435,24 +1439,28 @@
      21.9
     ],
     [
-     -85.1763,
-     22.2274
+     -85.5365,
+     22.368
     ],
     [
-     -84.3488,
-     22.5506
+     -85.0698,
+     22.8347
     ],
     [
-     -83.5175,
-     22.8695
+     -84.6,
+     23.3
     ],
     [
-     -82.6822,
-     23.1841
+     -83.7026,
+     23.4327
     ],
     [
-     -81.8431,
-     23.4943
+     -82.8034,
+     23.5604
+    ],
+    [
+     -81.9025,
+     23.6828
     ],
     [
      -81.0,
@@ -2115,16 +2123,24 @@
      5.55
     ],
     [
-     -0.9011,
-     5.2136
+     -0.3,
+     5.2
     ],
     [
-     -1.6014,
-     4.8764
+     -0.9004,
+     4.9672
     ],
     [
-     -2.301,
-     4.5386
+     -1.5004,
+     4.7339
+    ],
+    [
+     -2.1,
+     4.5
+    ],
+    [
+     -2.5501,
+     4.3501
     ],
     [
      -3.0,
@@ -3217,9 +3233,9 @@
  "steps": [
   {
    "id": "domestication",
-   "title": "A tree tamed in the Ecuadorian uplands",
+   "title": "A tree tamed in south-east Ecuador",
    "time": "about 3300 BC",
-   "narrative": "The oldest sign of cacao farming sits at Santa Ana-La Florida, in the south-east of what is now Ecuador. The Mayo-Chinchipe people there kept the tree about 5,300 years before the present, long before anyone in Mesoamerica did. The wild tree grows in the Amazon basin and the Andean foothills, and its natural range may once have been wider. Chocolate as a drink is still far in the future: the sources suggest the sweet pulp, not the bean, first drew people to the plant, and no one knows when a drink that was truly chocolate began.",
+   "narrative": "The oldest sign of cacao farming sits at Santa Ana-La Florida, in the south-east of what is now Ecuador. The Mayo-Chinchipe people there kept the tree about 5,300 years before the present, long before anyone in Mesoamerica did. The wild tree grows in the Amazon basin and the Andean foothills, and its natural range may once have been wider. Chocolate as a drink is still far in the future: evidence suggests the sweet pulp, not the bean, first drew people to the plant, and no one knows when a drink that was truly chocolate began.",
    "positions": {
     "beans": {
      "at": [
@@ -3260,7 +3276,7 @@
    "id": "north",
    "title": "Cacao reaches Mesoamerica",
    "time": "1900 to 1400 BC",
-   "narrative": "Tree and habit moved north, probably with people and trade, about 1,500 years after the Ecuadorian start. On the Pacific coast of Chiapas the Mokayan were drinking bitter, frothy cacao by 1900 BC. Pre-Olmec peoples on the Gulf coast of Veracruz prepared it by 1750 BC, and pottery residue from a site called Puerto Escondido in Honduras shows cacao products there between 1500 and 1400 BC. The drawn route is a guess, since the sources give finds, not paths.",
+   "narrative": "Carried by people, the domesticated tree spread along the Pacific coast of South America, and cacao was domesticated in Central America roughly 1,500 years after the Ecuadorian start. On the Pacific coast of Chiapas the Mokayan were drinking bitter, frothy cacao by 1900 BC. Pre-Olmec peoples on the Gulf coast of Veracruz prepared it by 1750 BC, and pottery residue from a site called Puerto Escondido in Honduras shows cacao products there between 1500 and 1400 BC.",
    "positions": {
     "beans": {
      "at": [
@@ -3685,7 +3701,7 @@
    "id": "olmecmaya",
    "title": "Olmec drinkers, Maya currency",
    "time": "1400 to 400 BC",
-   "narrative": "Where the earliest big Mesoamerican society lived, along the Gulf coast, there is evidence that the Olmec fermented the sweet pulp round the beans into an alcoholic drink, and large vessels suggest cacao at mass gatherings. By 600 BC the Maya were taking chocolate at ceremonies, feasts and weddings, and by 400 BC at the latest beans served as money. Much of the cacao the Maya drank came from Chontalpa in Tabasco, since Yucatan is a hard place to grow it.",
+   "narrative": "In Veracruz and Tabasco, home of the earliest major Mesoamerican civilization, there is evidence that the Olmec fermented the sweet pulp round the beans into an alcoholic drink, and large vessels suggest cacao at mass gatherings. By 600 BC the Maya were taking chocolate at ceremonies, feasts and weddings, and by 400 BC at the latest beans served as money. Much of the cacao the Maya drank came from Chontalpa in Tabasco, since Yucatan is a hard place to grow it.",
    "date": {
     "year": -1400,
     "end": {
@@ -3787,7 +3803,7 @@
    "id": "aztec",
    "title": "Tribute and a gift of the gods",
    "time": "15th century to 1519",
-   "narrative": "The Aztecs prized chocolate as a luxury for rulers, lords, nobles and long-distance traders, and offered it to the gods. Frost stops cacao growing on the central plateau, so the beans came from far off, mostly from Soconusco, a region they conquered for its cacao. Conquered towns owed tribute in beans, which also served as money. The drink was bitter, flavoured with vanilla, earflower or chili, and capped with foam made by pouring it from a height. Soldiers on campaign carried it as pellets or wafers.",
+   "narrative": "The Aztecs prized chocolate as a luxury for rulers, lords, nobles and long-distance traders, and offered it to the gods. Frost stops cacao growing on the central plateau, so the beans came from far off, mostly from Soconusco, a region they conquered for its cacao. Its conquered people had to pay tribute in cacao, and the beans also served as money. The drink was bitter, flavoured with vanilla, earflower or chili, and capped with foam made by pouring it from a height. Soldiers on campaign carried it as pellets or wafers.",
    "positions": {
     "beans": {
      "state": "hidden"
@@ -3971,7 +3987,7 @@
    "id": "canoe",
    "title": "Spaniards meet the beans",
    "time": "1502 to 1524",
-   "narrative": "On 15 August 1502, near an island in the Gulf of Honduras, men of Columbus's fourth voyage came upon a Maya trading canoe and noted how the crew reacted when some beans were dropped. They saw value but did not know what the beans were. Hernan Cortes may have been the first European to see chocolate in use, at Moctezuma's court in 1520. The Aztec capital fell in 1521, and by 1524 the Spanish held central Mexico and pressed cacao production under forced labour.",
+   "narrative": "On 15 August 1502, near an island in the Gulf of Honduras, men of Columbus's fourth voyage came upon a Maya trading canoe and noted how the crew reacted when some beans were dropped. They saw value but did not know what the beans were. Hernan Cortes may have been the first European to see chocolate in use, at Moctezuma's court in 1520. Cortes and his native allies defeated the Aztec Empire in 1521, and by 1524 the Spanish held central Mexico and pressed cacao production under forced labour.",
    "notes": [
     {
      "at": [
@@ -4077,6 +4093,10 @@
       [
        -98.5,
        15.9
+      ],
+      [
+       -99.95,
+       16.6
       ],
       [
        -99.88,
@@ -4445,20 +4465,24 @@
        15.9
       ],
       [
-       -98.7749,
-       16.0887
+       -98.7892,
+       16.0408
       ],
       [
-       -99.0504,
-       16.2771
+       -99.0788,
+       16.1812
       ],
       [
-       -99.3264,
-       16.4651
+       -99.3688,
+       16.3212
       ],
       [
-       -99.6029,
-       16.6527
+       -99.6592,
+       16.4608
+      ],
+      [
+       -99.95,
+       16.6
       ],
       [
        -99.88,
@@ -4688,6 +4712,10 @@
        21.9
       ],
       [
+       -84.6,
+       23.3
+      ],
+      [
        -81.0,
        23.8
       ],
@@ -4822,56 +4850,64 @@
        21.9
       ],
       [
-       -85.6475,
-       22.0408
+       -85.7686,
+       22.1342
       ],
       [
-       -85.2942,
-       22.1809
+       -85.5365,
+       22.368
       ],
       [
-       -84.9403,
-       22.3201
+       -85.3036,
+       22.6015
       ],
       [
-       -84.5857,
-       22.4587
+       -85.0698,
+       22.8347
       ],
       [
-       -84.2303,
-       22.5964
+       -84.8353,
+       23.0675
       ],
       [
-       -83.8743,
-       22.7334
+       -84.6,
+       23.3
       ],
       [
-       -83.5175,
-       22.8695
+       -84.2413,
+       23.3537
       ],
       [
-       -83.16,
-       23.0049
+       -83.8822,
+       23.4066
       ],
       [
-       -82.8018,
-       23.1395
+       -83.5229,
+       23.4587
       ],
       [
-       -82.4429,
-       23.2732
+       -83.1633,
+       23.5099
       ],
       [
-       -82.0832,
-       23.4062
+       -82.8034,
+       23.5604
       ],
       [
-       -81.7229,
-       23.5383
+       -82.4433,
+       23.61
       ],
       [
-       -81.3618,
-       23.6696
+       -82.0829,
+       23.6587
+      ],
+      [
+       -81.7222,
+       23.7067
+      ],
+      [
+       -81.3612,
+       23.7537
       ],
       [
        -81.0,
@@ -5815,8 +5851,8 @@
      "show": true
     },
     {
-     "name": "Portugal",
-     "wikidata": "Q45",
+     "name": "Kingdom of Portugal",
+     "wikidata": "Q45670",
      "role": "early receiver",
      "show": true
     },
@@ -7203,8 +7239,8 @@
    },
    "entities": [
     {
-     "name": "Spain",
-     "wikidata": "Q29",
+     "name": "Kingdom of Spain",
+     "wikidata": "Q3399982",
      "role": "Jesuits expelled 1767",
      "show": true
     }
@@ -7330,7 +7366,7 @@
    "id": "africasaotome",
    "title": "Cacao crosses the South Atlantic",
    "time": "1824 to 1905",
-   "narrative": "After Portugal's colonies in South America gained independence, the Portuguese began commercial cacao growing in West Africa. They brought the crop from Brazil to Sao Tome in 1824 and recreated the slave plantation system there. When Portugal outlawed slavery in 1869 the workforce was kept captive by what the sources call legal trickery. Sao Tome and Principe became the largest producer in 1905, and cacao spread across Africa from there.",
+   "narrative": "After Portugal's colonies in South America gained independence, the Portuguese began commercial cacao growing in West Africa. They brought the crop from Brazil to Sao Tome in 1824 and recreated the slave plantation system there. When Portugal outlawed slavery in 1869, under heavy international pressure, production was kept up with a captive workforce created through \"legal trickery\". Cultivation soon spread across Africa, and Sao Tome and Principe became the largest producer in 1905.",
    "positions": {
     "shipafr": {
      "at": [
@@ -7383,8 +7419,8 @@
    },
    "entities": [
     {
-     "name": "Portugal",
-     "wikidata": "Q45",
+     "name": "Kingdom of Portugal",
+     "wikidata": "Q45670",
      "role": "planted the crop",
      "show": true
     }
@@ -8252,6 +8288,14 @@
        5.55
       ],
       [
+       -0.3,
+       5.2
+      ],
+      [
+       -2.1,
+       4.5
+      ],
+      [
        -3.0,
        4.2
       ],
@@ -8356,36 +8400,44 @@
        5.55
       ],
       [
-       -0.5117,
-       5.4006
+       -0.25,
+       5.375
       ],
       [
-       -0.8232,
-       5.251
+       -0.3,
+       5.2
       ],
       [
-       -1.1346,
-       5.1013
+       -0.6003,
+       5.0837
       ],
       [
-       -1.4458,
-       4.9514
+       -0.9004,
+       4.9672
       ],
       [
-       -1.7569,
-       4.8014
+       -1.2005,
+       4.8506
       ],
       [
-       -2.0679,
-       4.6513
+       -1.5004,
+       4.7339
       ],
       [
-       -2.3787,
-       4.501
+       -1.8003,
+       4.617
       ],
       [
-       -2.6894,
-       4.3506
+       -2.1,
+       4.5
+      ],
+      [
+       -2.4001,
+       4.4001
+      ],
+      [
+       -2.7001,
+       4.3001
       ],
       [
        -3.0,
@@ -9131,7 +9183,7 @@
    "id": "ivorycoast",
    "title": "West Africa takes the crown",
    "time": "1911 to 1977",
-   "narrative": "The growth of the West African crop was driven by colonial pressure and a European market. The Gold Coast, today Ghana, led from 1911 until the Ivory Coast overtook it in 1977. Plantation conditions drew public attention again in the early 21st century, a later story than this map. For this story the Atlantic trade is complete: beans from a tree that grows only within about 20 degrees of the equator, now mostly from West Africa, feed factories in Europe and North America, while the biggest market for chocolate stays in the West.",
+   "narrative": "The growth of the West African crop was driven by colonial pressure and a European market. The Gold Coast, today Ghana, led from 1911 until the Ivory Coast overtook it in 1977. Slave labour among African cacao growers drew public attention again in the early 21st century. Beans from a tree that grows naturally only within about 20 degrees of the equator now come mostly from West Africa, while the biggest market for chocolate stays in the West.",
    "positions": {
     "cocoaship": {
      "state": "hidden"

@@ -35,16 +35,31 @@ CAPE = (18.474, -34.357)
 GIB = (-5.6, 36.0)
 BAGHDAD = (44.4, 33.3)
 
-OW1 = [MOHENJO, (65.7, 31.6), (64.0, 34.5), MERV, (57.0, 36.8), RAY]
+INDUS_PT = (68.85, 27.75)  # an unnamed point on the Indus (Mohenjo-daro was abandoned by c. 1700 BC)
+
+OW1 = [INDUS_PT, (65.7, 31.6), (64.0, 34.5), MERV, (57.0, 36.8), RAY]
 OW2 = [RAY, BAGHDAD, (36.3, 33.5), CAIRO]
-MED1 = [CAIRO, ALEX, (22.0, 34.0), (15.5, 36.5), PALERMO]
-MED2 = [PALERMO, (15.6, 38.2), (18.6, 39.9), (16.0, 42.5), (13.2, 44.5), VENICE]
+# west of Sicily and round Capo San Vito into Palermo (not across the island)
+MED1 = [CAIRO, ALEX, (22.0, 34.0), (15.0, 36.3), (11.8, 37.5), (12.0, 38.4), (12.9, 38.35), (13.45, 38.2), PALERMO]
+# Strait of Messina, round the toe of Calabria and Santa Maria di Leuca, then up the Adriatic
+MED2 = [PALERMO, (13.45, 38.2), (14.5, 38.3), (15.4, 38.33), (15.66, 38.26), (15.61, 38.18), (15.6, 38.05),
+        (15.6, 37.93), (16.15, 37.82), (17.3, 38.85), (18.45, 39.72), (18.75, 40.15), (17.2, 41.7), (16.0, 42.5),
+        (13.2, 44.5), VENICE]
 EUR = [VENICE, (11.5, 46.5), (8.0, 49.0), ANTWERP]
 BRIT = [ANTWERP, (2.0, 51.2), LONDON, (-1.0, 52.0), MANCH]
-INDIA_SEA = [DHAKA, (86.0, 17.0), (80.8, 7.5), (60.0, 5.0), (40.0, -15.0), CAPE]
-INDIA_SEA2 = [CAPE, (5.0, -20.0), (-15.0, 5.0), (-18.0, 25.0), (-10.0, 40.0), (-6.0, 48.5), (-1.5, 50.2), LONDON]
-ATL = [CHARLESTON, (-72.0, 34.0), (-45.0, 44.0), (-22.0, 50.0), (-8.0, 51.8), (-5.5, 52.8), LIVERPOOL]
-EGY = [ALEX, (15.0, 36.2), GIB, (-9.5, 38.0), (-10.0, 46.0), (-6.0, 50.0), (-5.0, 52.6), LIVERPOOL]
+# south of Sri Lanka, down the Mozambique Channel and along the Natal coast round the Cape
+INDIA_SEA = [DHAKA, (90.62, 23.25), (90.9, 22.6), (90.95, 22.0), (90.5, 21.3), (86.0, 17.0), (82.3, 7.0), (80.6, 5.4), (75.0, -2.0), (53.5, -8.5),
+             (48.5, -11.0), (42.0, -16.5), (39.0, -22.0), (36.0, -26.0), (32.0, -30.5), (27.5, -34.2), (24.5, -34.6),
+             (20.0, -35.1), CAPE]
+# off West Africa, west of the Canaries and Madeira, up the Channel, through the Dover strait and up the Thames
+INDIA_SEA2 = [CAPE, (5.0, -20.0), (-15.0, 5.0), (-19.0, 12.0), (-19.5, 20.0), (-18.0, 25.0), (-20.0, 31.0), (-12.0, 41.0),
+              (-6.0, 48.5), (-2.5, 50.0), (0.4, 50.6), (1.45, 51.0), (1.65, 51.42), (0.9, 51.5), (0.45, 51.47), LONDON]
+# up St George's Channel, round Anglesey and into the Mersey
+IRISH = [(-5.6, 52.5), (-5.0, 53.2), (-4.8, 53.5), (-3.25, 53.5), (-3.04, 53.45), LIVERPOOL]
+ATL = [CHARLESTON, (-72.0, 34.0), (-45.0, 44.0), (-22.0, 50.0), (-10.0, 51.0), (-6.0, 51.8)] + IRISH
+# at sea off the North African coast, through Gibraltar, round Cape St Vincent and up St George's Channel
+EGY = [ALEX, (22.0, 34.0), (15.0, 36.3), (11.5, 37.45), (9.8, 37.8), (7.5, 37.4), (3.0, 37.1), (-1.5, 36.1), (-4.5, 36.1),
+       (-5.5, 35.96), (-6.4, 35.95), (-9.3, 36.7), (-9.9, 38.0), (-10.0, 46.0), (-6.0, 50.0), (-5.9, 51.5)] + IRISH
 
 INDUS = ("Indus Valley Civilisation", "Q42534")
 KUSH = ("Kingdom of Kush", "Q241790")
@@ -60,7 +75,7 @@ CSA = ("Confederate States of America", "Q81931")
 def build() -> dict:
     st = Story()
 
-    st.step("americas", "Cotton in Mexico and Peru", "c. 3400-2300 BC", """Cotton was domesticated independently in the Old World and the New, and in the Americas two native species were brought into use. In Mexico Gossypium hirsutum was domesticated between about 3400 and 2300 BC, and bolls from a cave near Tehuacan are dated as early as 5500 BC. In Peru Gossypium barbadense was cultivated at Ancon by about 4200 BC, and indigo-dyed cloth fragments from Huaca Prieta belong to the fourth or third millennium BC. Grown upriver and made into nets, it was traded to fishing villages on the coast for fish, and it became the backbone of coastal cultures such as the Norte Chico, Moche and Nazca. The view frames Mexico and Peru; the sites, far from the rest of the story, are not marked.""",
+    st.step("americas", "Cotton in Mexico and Peru", "c. 3400-2300 BC", """Cotton was domesticated independently in the Old World and the New, and in the Americas two native species were brought into use. In Mexico Gossypium hirsutum was domesticated between about 3400 and 2300 BC, and bolls from a cave near Tehuacan are dated as early as 5500 BC. In Peru Gossypium barbadense was cultivated at Ancon by about 4200 BC, and indigo-dyed cloth fragments from Huaca Prieta belong to the fourth or third millennium BC. Grown upriver and made into nets, it was traded to fishing villages on the coast for fish, and it became the backbone of coastal cultures such as the Norte Chico, Moche and Nazca.""",
             date=when(-3400, end=(-2300,)), camera={"center": [-88.0, 5.5], "zoom": 3.2},
             entities=[ent("Caral-Supe civilization", "Q153836", role="Norte Chico, a coastal culture built on cotton"),
                       ent("Moche culture", "Q208188", role="later coastal culture built on cotton")])
@@ -72,37 +87,37 @@ def build() -> dict:
     st.state("mohenjo", active=True)
     st.state("mehrgarh", active=True)
     st.state("teltsaf", active=True)
-    st.put("cv", at=list(MOHENJO))
+    st.put("cv", at=list(INDUS_PT))
     st.note(offset_note(MEHRGARH), "Cotton thread in a string of copper beads", "event")
 
-    st.step("iran", "Persian fields and Greek wonder", "5th-4th century BC", """In Iran the history of cotton goes back to the Achaemenid era of the fifth century BC, though few sources describe its planting before Islam; cotton was commonly grown at Merv, Ray and Pars, at dates the record leaves open. The Greeks and the Arabs were not familiar with cotton until the wars of Alexander the Great, when his contemporary Megasthenes told Seleucus I Nicator of trees in Indica on which wool grew, perhaps the tree cotton native to India. Herodotus wrote that in India trees grew wild producing wool, which is why northern Europeans later took cotton for a tree.""",
+    st.step("iran", "Persian fields and Greek wonder", "5th-4th century BC", """In Iran the history of cotton goes back to the Achaemenid era of the fifth century BC, though few sources describe its planting before Islam; cotton was commonly grown at Merv, Ray and Pars. The Greeks and the Arabs were not familiar with cotton until the wars of Alexander the Great, when his contemporary Megasthenes told Seleucus I Nicator of trees in Indica on which wool grew, perhaps the tree cotton native to India. Herodotus wrote that in India trees grew wild producing wool, which is why northern Europeans later took cotton for a tree.""",
             date=when(-500, end=(-301,)), camera={"center": [58.0, 33.0], "zoom": 4.0},
             entities=[ent(*ACH, role="ruled Iran when its cotton history begins", show=True)])
     st.state("iran-area", active=True, state="new", area=hull(MERV, RAY, (52.5, 29.5), km=100))
     st.state("merv", active=True)
     st.state("ray", active=True)
+    st.state("mohenjo", active=False)
     st.state("route-ow", active=True, line=chain(OW1))
-    st.put("cv", start=list(MOHENJO), at=list(RAY), move="trade", via=OW1[1:-1])
+    st.put("cv", start=list(INDUS_PT), at=list(RAY), move="trade", via=OW1[1:-1])
     conj(st)
 
-    st.step("kush", "Cloth wealth of Meroe", "4th century BC - 4th century AD", """Around the fourth century BC the growing of cotton and the skill of spinning and weaving it reached a high level at Meroe in the Kingdom of Kush, and the export of textiles was one of Meroe's sources of wealth. Many cotton textiles survive from the Meroitic period, which began in the third century BC; most come from Lower Nubia, and cotton makes up 85 percent of the textiles from Classic and Late Meroitic sites. In the Sudanese climate cotton needed extra irrigation and labour, which likely restricted it to the elite. The Aksumite king Ezana boasted of destroying large cotton plantations at Meroe. A different species, Gossypium herbaceum, may have been domesticated in eastern Sudan as early as 5000 BC.""",
+    st.step("kush", "Cloth wealth of Meroe", "4th century BC - 4th century AD", """Around the fourth century BC the growing of cotton and the skill of spinning and weaving it reached a high level at Meroe in the Kingdom of Kush, and the export of textiles was one of Meroe's sources of wealth. Many cotton textiles survive from the Meroitic period, which began in the third century BC; most come from Lower Nubia, and cotton makes up 85 percent of the textiles from Classic and Late Meroitic sites. In the Sudanese climate cotton needed extra irrigation and labour, which likely restricted it to the elite. By one account the Aksumite king Ezana boasted in his inscription of destroying large cotton plantations in Meroe, though whether he attacked the town itself is doubted. A different species, Gossypium herbaceum, may have been domesticated in eastern Sudan as early as 5000 BC.""",
             date=when(-400, end=(350,)), camera={"center": [34.5, 20.0], "zoom": 4.6},
             entities=[ent(*KUSH, role="cotton-weaving kingdom of the Middle Nile", show=True)])
     st.state("kush-area", active=True, state="new", area=hull(MEROE, (31.95, 22.7), (31.5, 21.0), (33.5, 20.0), (35.5, 15.0), km=80))
     st.state("meroe", active=True)
     st.hide("cv")
 
-    st.step("han", "Cotton in southern China", "Han dynasty, 207 BC - AD 220", """During the Han dynasty, which the article dates from 207 BC to AD 220, cotton was grown by Chinese peoples in the southern province of Yunnan. That one sentence is all the article says of Han cotton: it gives no route by which seed or knowledge arrived, whether over the mountains from South Asia or round the coast, so no line is drawn. The Columbia Encyclopedia, quoted in the same article, says cotton clothed the people of ancient India, Egypt and China. The shaded area in Yunnan is placed only approximately.""",
-            date=when(-207, end=(220,)), camera={"center": [98.0, 25.0], "zoom": 4.2},
+    st.step("han", "Cotton in southern China", "Han dynasty, 202 BC - AD 220", """During the Han dynasty (202 BC - AD 220), cotton was grown by Chinese peoples in the southern province of Yunnan. According to the Columbia Encyclopedia, cotton clothed the people of ancient India, Egypt and China.""",
+            date=when(-202, end=(220,)), camera={"center": [98.0, 25.0], "zoom": 4.2},
             entities=[ent("Han dynasty", "Q7209", role="dynasty under which cotton was grown in Yunnan", show=False)])
     st.state("yunnan-area", active=True, state="new", area=hull(YUNNAN, (100.0, 23.0), (104.5, 26.0), km=100))
 
-    st.step("egypt", "Egypt grows and spins", "1st-7th century AD", """Egyptians grew and spun cotton in the first seven centuries of the Christian era, most of which Egypt spent as a province of the Roman Empire. Cotton cloth itself had reached the Mediterranean much earlier: the Columbia Encyclopedia, quoted in the article, says that hundreds of years before the Christian era cotton textiles were woven in India with matchless skill and their use spread to the Mediterranean countries. The line from the Indus by way of Iran to the Nile stands for that earlier spread and is only a reconstruction, and the Delta and Valley are shaded approximately, since the article does not say where in Egypt cotton grew.""",
+    st.step("egypt", "Egypt grows and spins", "1st-7th century AD", """Egyptians grew and spun cotton in the first seven centuries of the Christian era, most of which Egypt spent as a province of the Roman Empire. According to the Columbia Encyclopedia, hundreds of years before the Christian era cotton textiles were woven in India with matchless skill, and their use spread to the Mediterranean countries.""",
             date=when(1, end=(700,)), camera={"center": [34.0, 29.0], "zoom": 4.3},
             entities=[ent("Roman Egypt", "Q202311", role="the Roman province where cotton was grown and spun", show=False),
                       ent(*ROMAN, role="ruled Egypt for most of these centuries", show=True)])
     st.state("egypt-area", active=True, state="new", area=hull(CAIRO, ALEX, ASYUT, LUXOR, km=80))
-    st.state("cairo", active=True)
     st.state("route-ow", line=chain(OW1, OW2))
     st.put("cv", start=list(RAY), at=list(CAIRO), move="trade", via=OW2[1:-1], state="ready")
     conj(st)
@@ -112,17 +127,19 @@ def build() -> dict:
             entities=[ent(*DELHI, role="received the spinning wheel", show=True)])
     st.state("gin-area", active=True, state="new", area=hull(MOHENJO, DHAKA, (77.0, 12.0), (73.0, 20.0), km=150))
     st.note((72.0, 36.0), "Spinning wheel: Iran to India", "event")
+    st.state("meroe", active=False)
 
-    st.step("sicily", "Cotton weaving enters Latin Europe", "12th century", """Cotton manufacture came to Europe with the Muslim conquests of the Iberian Peninsula and Sicily. After the Normans conquered Sicily, the knowledge of cotton weaving spread to northern Italy in the twelfth century, and from there to the rest of the continent. The line drawn here runs from Egypt across the sea to Palermo. The article names Iberia, Sicily and Italy but no roads or home ports, so that line is a reconstruction, and neither the Iberian door nor the way on to northern Italy is drawn in this step.""",
+    st.step("sicily", "Cotton weaving enters Latin Europe", "12th century", """Cotton manufacture came to Europe with the Muslim conquests of the Iberian Peninsula and Sicily. After the Normans conquered Sicily, the knowledge of cotton weaving spread to northern Italy in the twelfth century, and from there to the rest of the continent.""",
             date=when(1100, end=(1200,)), camera={"center": [22.0, 36.0], "zoom": 4.0},
             entities=[])
     st.state("route-med", active=True, line=sea_chain(MED1))
+    st.state("cairo", active=True)
     st.state("palermo", active=True)
     st.state("sicily-area", active=True, state="new", area=hull(PALERMO, (15.1, 37.0), (12.6, 37.7), km=60))
     st.put("cv", start=list(CAIRO), at=list(PALERMO), move="trade", via=MED1[1:-1])
     conj(st)
 
-    st.step("venice", "A ware for Venice and Antwerp", "c. 1350-1500", """The spinning wheel reached Europe about 1350 and sped up cotton spinning. Still, northern Europeans knew cotton only as an imported fibre, and John Mandeville wrote in 1350 of a tree in India whose branches bore small lambs. The German name Baumwolle, tree wool, keeps the old error. By the fifteenth century Venice, Antwerp and Haarlem were important ports for the cotton trade, and the sale and carriage of cotton fabrics had become very profitable. Haarlem is left off the map; the points of Venice and Antwerp are drawn.""",
+    st.step("venice", "A ware for Venice and Antwerp", "c. 1350-1500", """The spinning wheel reached Europe about 1350 and sped up cotton spinning. Still, northern Europeans knew cotton only as an imported fibre, and John Mandeville wrote in 1350 of a tree in India whose branches bore small lambs. The German name Baumwolle, tree wool, keeps the old error. By the fifteenth century Venice, Antwerp and Haarlem were important ports for the cotton trade, and the sale and carriage of cotton fabrics had become very profitable.""",
             date=when(1350, end=(1500,)), camera={"center": [10.0, 46.0], "zoom": 4.2},
             entities=[])
     st.state("route-med", line=sea_chain(MED1, MED2))
@@ -132,7 +149,7 @@ def build() -> dict:
     st.put("cv", start=list(PALERMO), at=list(ANTWERP), move="trade", via=MED2[1:] + EUR[1:-1])
     conj(st)
 
-    st.step("mughal", "Mughal cloth for the world", "16th-18th century", """Under the Mughal Empire, from the early sixteenth century, India's output of both raw cotton and cotton cloth rose. A new revenue system favoured cash crops such as cotton and indigo; the worm-gear roller gin came into use around the sixteenth century, and a crank handle was added to the gin. Cotton textiles were the empire's largest manufacturing industry and a large part of its foreign trade: piece goods, calicos and muslins, with the Bengal Subah round its capital Dhaka as the chief centre. The article credits India with a quarter of global textile trade in the early eighteenth century, its cloth sold from the Americas to Japan.""",
+    st.step("mughal", "Mughal cloth for the world", "16th-18th century", """Under the Mughal Empire, from the early sixteenth century, India's output of both raw cotton and cotton cloth rose. A new revenue system favoured cash crops such as cotton and indigo; the worm-gear roller gin came into use around the sixteenth century, and a crank handle was added to the gin. Cotton textiles were the empire's largest manufacturing industry and a large part of its foreign trade: piece goods, calicos and muslins, with the Bengal Subah round its capital Dhaka as the chief centre. In the eighteenth century Indian cotton textiles were the most important manufactured goods in world trade, sold from the Americas to Japan.""",
             date=when(1526, end=(1750,)), camera={"center": [80.0, 22.0], "zoom": 4.2},
             entities=[ent(*MUGHAL, role="state that promoted cotton cash crops", show=True)])
     st.hide("cv")
@@ -159,7 +176,7 @@ def build() -> dict:
     st.state("liverpool", active=True)
     st.hide("eic")
 
-    st.step("gin1793", "The gin and the Atlantic bale", "1793-1840s", """Eli Whitney patented his own cotton gin design, but the gin he manufactured from 1793 was a prior design by Henry Holmes, and it cut the labour of one bale from over 600 hours to about a dozen. The British trade chain became raw fibre from colonial plantations, cloth from Lancashire mills, and exports on British ships to West Africa, India and China. By the 1840s India could not supply the quantities that mechanised mills needed, and long-staple American cotton, from the species Gossypium hirsutum and G. barbadense, proved better. Traders turned to plantations in the United States and the Caribbean.""",
+    st.step("gin1793", "The gin and the Atlantic bale", "1793-1840s", """The modern cotton gin is credited to Eli Whitney in 1793. Whitney patented his own design, but the gin he manufactured was a prior design by Henry Holmes, and it cut the labour of one bale from over 600 hours to about a dozen. The British trade chain became raw fibre from colonial plantations, cloth from Lancashire mills, and exports on British ships to West Africa, India and China. By the 1840s India could not supply the quantities that mechanised mills needed, and long-staple American cotton, from the species Gossypium hirsutum and G. barbadense, proved better. Traders turned to plantations in the United States and the Caribbean.""",
             date=when(1793, end=(1849,)), camera={"center": [-44.0, 41.0], "zoom": 2.5},
             entities=[ent(*USA, role="grew the American cotton", show=True)])
     st.state("south-area", active=True, state="new", area=hull(CHARLESTON, SAVANNAH, BIRMAL, km=100))
@@ -168,7 +185,7 @@ def build() -> dict:
     st.put("atl", start=list(CHARLESTON), at=list(LIVERPOOL), move="trade", via=ATL[1:-1])
     conj(st)
 
-    st.step("king", "King Cotton", "1850s-1860", """By the mid-nineteenth century King Cotton was the backbone of the southern American economy, and growing and picking it was the leading work of enslaved people. It brought wealth and capital to the antebellum South and raw material to the textile industries of the Northeast and northwestern Europe. In 1860 the slogan Cotton is King summed up the belief of Southern leaders that Europe would back an independent Confederacy to protect its cotton supply. The shaded Cotton South round Charleston, Savannah and Alabama is only a sketch: the article does not map how far planting reached.""",
+    st.step("king", "King Cotton", "1850s-1860", """By the mid-nineteenth century King Cotton was the backbone of the southern American economy, and growing and picking it was the leading work of enslaved people. It brought wealth and capital to the antebellum South and raw material to the textile industries of the Northeast and northwestern Europe. In 1860 the slogan Cotton is King summed up the belief of Southern leaders that Europe would back an independent Confederacy to protect its cotton supply.""",
             date=when(1850, end=(1860,)), camera={"center": [-87.0, 33.0], "zoom": 4.6},
             entities=[ent(*USA, show=True), ent(*CSA, role="the state Southern leaders expected Europe to back", show=False)])
     st.state("south-area", area=hull(CHARLESTON, SAVANNAH, BIRMAL, (-85.0, 31.0), (-86.5, 35.0), km=130))
@@ -235,9 +252,9 @@ def build() -> dict:
         title="Cotton: from the Indus to the American South", date_label="c. 3400 BC - 1997", year=-3400,
         period={"start": {"year": -3400}, "end": {"year": 1997}},
         camera={"center": [20.0, 30.0], "zoom": 1.9},
-        intro="Cotton was domesticated independently in the Old World and the New. In the Americas the early finds come from Mexico and Peru; in the Old World the earliest evidence is from Mehrgarh and Mohenjo-daro in the Indus lands, where the tree cotton of India was likely first cultivated. Cotton then appears in Achaemenid Iran, at Meroe in the Kingdom of Kush, in Han Yunnan and in Roman Egypt, while Indian cloth found its way to the Mediterranean. Cotton weaving entered Europe through Muslim Iberia and Sicily and reached northern Italy in the twelfth century. Mughal India, above all Bengal, then sold its cloth from the Americas to Japan, until English demand for calico and the mills of Lancashire pulled the supply across the oceans to plantations worked by enslaved people in the American South. The story follows that spread to 1997.",
-        outcome="Britain overtook India as the world's leading maker of cotton cloth in the nineteenth century, and European mills came to prefer American and Egyptian cotton to Indian. By the 2020s China, India and the United States led world production.",
-        uncertainty="Every trade line and every shaded area is reconstructed: the line from the Indus through Iran to the Nile, the Mediterranean and Italian lines, the voyages from Dhaka, Charleston and Alexandria, and all cotton areas, drawn as hulls around named places; the article names no routes. Yunnan, Antwerp, Charleston as a port and the Cotton South are placed only approximately. The article says a different species, Gossypium herbaceum, may have been domesticated in eastern Sudan around 5000 BC, and does not say whether Nubian cotton came from India; the Tel Tsaf fibres are only suggested to be South Asian. On Egypt after 1865 the article disagrees with itself: one section says British and French traders abandoned Egyptian cotton, another that Egyptian exports kept growing, to 1.2 million bales a year by 1903.",
+        intro="Cotton was domesticated independently in the Old World and the New. In the Americas the early finds come from Mexico and Peru; in the Old World the earliest evidence is from Mehrgarh, with later finds at Mohenjo-daro in the Indus lands, where the tree cotton of India was likely first cultivated. Cotton then appears in Achaemenid Iran, at Meroe in the Kingdom of Kush, in Han Yunnan and in Roman Egypt, while Indian cloth found its way to the Mediterranean. Cotton weaving entered Europe through Muslim Iberia and Sicily and reached northern Italy in the twelfth century. Mughal India, above all Bengal, then sold its cloth from the Americas to Japan, and the English East India Company brought its calico home; the mills of Lancashire later drew their raw cotton from plantations worked by enslaved people in the American South. The story follows that spread to 1997.",
+        outcome="Britain overtook India as the world's leading maker of cotton cloth in the nineteenth century, and European mills came to prefer American and Egyptian cotton to Indian. In 2022 China, India and the United States were the largest producers.",
+        uncertainty="The trade routes and cotton areas are reconstructions: the line from the Indus through Iran to the Nile stands for the spread of Indian cloth to the Mediterranean, and the Mediterranean and Italian lines and the voyages from Dhaka, Charleston and Alexandria are likewise reconstructed. The cotton areas are hulls around named places; Yunnan, the Egyptian Delta and Valley, Antwerp and the Cotton South are placed only approximately, and cotton growing at Merv, Ray and Pars is placed here without a date. The Han dynasty is dated 202 BC - AD 220, broken by the Xin dynasty of AD 9-23; the account of Han cotton in Yunnan gives 207 BC as its start. Gossypium herbaceum may have been domesticated in eastern Sudan around 5000 BC; the Tel Tsaf fibres are only suggested to be South Asian. Ezana's campaign is told two ways: in one, his inscription boasts that he destroyed large cotton plantations in Meroe; in the other, his trilingual stele describes a war against Kush at the confluence of the Atbara and the Nile and does not mention Meroe, suggesting he did not attack the town. India's 25 percent share of the global textile trade in the early eighteenth century is given without a named source. Accounts of Egypt after 1865 differ: in one, British and French traders abandoned Egyptian cotton for American, sending Egypt into the deficit that led to bankruptcy in 1876; in the other, Egyptian exports kept growing after American cotton returned, to 1.2 million bales a year by 1903.",
         legend=[{"swatch": "#b45309", "label": "Cotton lands (reconstructed)", "style": "fill"},
                 {"swatch": "#1d4ed8", "label": "Trade or voyage (reconstructed)", "style": "line"}],
         sources=[{"title": "Cotton - Wikipedia", "url": "https://en.wikipedia.org/wiki/Cotton", "kind": "web"},

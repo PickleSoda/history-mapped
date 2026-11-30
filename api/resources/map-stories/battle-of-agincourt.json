@@ -9,9 +9,9 @@
  "title": "Battle of Agincourt",
  "date_label": "25 October 1415",
  "year": 1415,
- "intro": "On 25 October 1415, Saint Crispin's Day, Henry V's small and exhausted English army met a far larger\n        French host in a muddy defile between woods near Azincourt in Artois. Henry had invaded France in August,\n        taken Harfleur after a long siege that cost him many men to disease, and was marching towards Calais when the\n        French finally blocked his path. Outnumbered perhaps three to one, the English stood on the defensive behind\n        stakes, with archers on both flanks. The French, packed into a narrow field, waded through ploughed mud in\n        heavy armour and were slaughtered in great numbers. It became one of the most celebrated English victories of\n        the Hundred Years' War.",
+ "intro": "On 25 October 1415, Saint Crispin's Day, Henry V's small and exhausted English army met a far larger\n        French host in a muddy defile between woods near Azincourt in northern France. Henry had invaded France in\n        August, taken Harfleur after a long siege that cost him many men to disease, and was marching towards Calais\n        when the French finally blocked his path. Vastly outnumbered, the English fought behind stakes, with archers\n        on both flanks. The French, packed into a narrow field, waded through ploughed mud in heavy armour and were\n        slaughtered in great numbers. It became one of England's most significant victories of the Hundred Years'\n        War.",
  "outcome": "English victory: thousands of French nobles killed or captured; Henry reached Calais.",
- "uncertainty": "The exact site is disputed: the traditional ground lies between the woods of Azincourt and\n        Tramecourt, but Michael Livingston argues for a field west of Azincourt. The wood outlines, the line positions\n        and the spacing of the units are therefore conjectural, built from the stated width of about 690 m and the\n        unit sizes. Numbers are debated (the English roughly 6,000 to 8,500, the French 12,000 to 25,000), as is the\n        timing of the baggage raid and the scale of the prisoner killing.",
+ "uncertainty": "The exact site is disputed: the traditional ground lies between the woods of Azincourt and\n        Tramecourt, but Michael Livingston argues for a field west of Azincourt. The wood outlines, the line positions\n        and the spacing of the units are therefore conjectural, built from the stated width of about 690 m and the\n        unit sizes; the even split of the English men-at-arms between the three battles and of the archers between\n        the two flanks is assumed. Numbers are debated. Barker, Sumption and Rogers put the English at about 6,000\n        (5,000 archers and 900 to 1,000 men-at-arms), Anne Curry at 9,000 and Ian Mortimer at 8,000 to 9,000; another\n        count gives 1,500 men-at-arms and 7,000 archers. The French are put at 12,000 (Curry), 14,000 to 15,000\n        (Sumption, Mortimer) or about 24,000 if armed servants are counted (Rogers). English dead range from 112\n        identified in the records to 600 (Monstrelet) and 1,600 (Jean de Wavrin). The timing of the baggage raid and\n        the scale of the prisoner killing are also debated.",
  "sources": [
   {
    "title": "Battle of Agincourt - Wikipedia",
@@ -50,8 +50,8 @@
      "role": "Archers"
     }
    ],
-   "strength": "c. 6,000-8,500",
-   "losses": "up to 600"
+   "strength": "c. 6,000-9,000",
+   "losses": "112 identified; 600 (Monstrelet) to 1,600 (Wavrin)"
   },
   {
    "id": "fr",
@@ -183,14 +183,14 @@
    "id": "fr-wing-w",
    "side": "fr",
    "kind": "heavy_infantry",
-   "label": "Wing, Vendome",
+   "label": "Wing, Richemont",
    "strength": "c. 600"
   },
   {
    "id": "fr-wing-e",
    "side": "fr",
    "kind": "heavy_infantry",
-   "label": "Wing, Richemont",
+   "label": "Wing, Vendome",
    "strength": "c. 600"
   },
   {
@@ -531,7 +531,7 @@
    "id": "approach",
    "title": "Two armies on the road to Calais",
    "time": "24 October",
-   "narrative": "After taking Harfleur, Henry marched his sick and hungry army towards Calais. At the Somme crossings and on the road north the French host, under the Constable d'Albret, finally got ahead of him and blocked the way near Azincourt. The English settled for the night in and around Maisoncelle on rain-soaked ground, while the French camped in the villages to the north. Henry ordered silence in the English camp on pain of losing an ear.",
+   "narrative": "After taking Harfleur, Henry marched his sick and hungry army towards Calais. At the Somme crossings and on the road north the French host, under the Constable d'Albret, finally got ahead of him and blocked the way near Azincourt. On 24 October the two armies faced each other, but the French, hoping for more troops, declined battle, and both spent the night on open ground under heavy rain. Henry ordered silence in the English camp on pain of losing an ear.",
    "positions": {
     "eng-army": {
      "at": [
@@ -567,7 +567,7 @@
    "id": "french-deploy",
    "title": "The French draw up their battle",
    "time": "Morning, 25 October",
-   "narrative": "At daybreak the French formed in a crowded order. A dense vanguard of about 4,800 men-at-arms dismounted stood in front, with the main battle of about 3,000 a bowshot behind. Some 600 dismounted men stood on each wing. Picked cavalry, 800 to 1,200 strong, waited on both flanks of the vanguard like horns, and a leaderless rear body of mounted valets filled the surplus. Archers and crossbowmen, unwanted in the front, were crammed behind.",
+   "narrative": "On the morning of the battle the French formed in a crowded order. A dense vanguard of about 4,800 men-at-arms dismounted stood in front, with the main battle of about 3,000 a bowshot behind. Some 600 dismounted men stood on each wing. Picked cavalry, 800 to 1,200 strong, waited on both flanks of the vanguard like horns, and a leaderless rear body of mounted valets filled the surplus. Archers and crossbowmen, unwanted in the front, were placed behind.",
    "positions": {
     "fr-army": {
      "state": "hidden"
@@ -615,7 +615,7 @@
     "fr-cav-w": {
      "at": [
       2.13514,
-      50.468516
+      50.467707
      ],
      "facing": 180,
      "width": 100,
@@ -624,7 +624,7 @@
     "fr-cav-e": {
      "at": [
       2.1439,
-      50.468516
+      50.467707
      ],
      "facing": 180,
      "width": 100,
@@ -671,7 +671,7 @@
    "id": "english-deploy",
    "title": "The English line between the woods",
    "time": "Morning, 25 October",
-   "narrative": "Henry placed his army across a front of about 690 metres, with the woods pressing in on either side. About 1,500 men-at-arms stood four deep in three battles, under Camoys on the left, the king in the centre and York on the right. Some 7,000 archers under Erpingham filled the flanks, and each drove a sharpened stake into the soft ground. The exact line is reconstructed; the sources give only the width and the order.",
+   "narrative": "Henry placed his army across a front of about 690 metres, with the woods pressing in on either side. By one count about 1,500 men-at-arms (Barker, Sumption and Rogers give 900 to 1,000) stood four deep in three battles, under Camoys on the left, the king in the centre and York on the right. Some 7,000 archers by the same count (5,000 by theirs) under Erpingham filled the flanks, and each drove a sharpened stake into the soft ground. The exact line is reconstructed; only its width and the order of the battles are recorded.",
    "positions": {
     "eng-army": {
      "state": "hidden"
@@ -772,8 +772,11 @@
    "id": "advance",
    "title": "The English pull up stakes and advance",
    "time": "Mid-morning",
-   "narrative": "Henry ordered the whole line forward. The archers tore up their stakes, carried them across the mud and drove them in again about 270 metres from the French, at the limit of a longbow's reach. The French could have struck while the stakes were out of the ground, but did not move. Erpingham is said to have given the signal, and the archers opened a high-angle volley.",
+   "narrative": "Henry ordered the whole line forward, and Erpingham threw his baton into the air as the signal to advance, then dismounted and joined the king. The archers tore up their stakes, carried them across the mud and drove them in again about 270 metres from the French, at the limit of a longbow's reach. The French cavalry could have struck while the stakes were out of the ground, but did not charge until the archers opened a long-range, high-angle volley.",
    "positions": {
+    "eng-erpingham": {
+     "with": "eng-centre"
+    },
     "eng-left": {
      "at": [
       2.137754,
@@ -906,7 +909,7 @@
       ],
       [
        2.1439,
-       50.467976
+       50.467707
       ]
      ],
      "label": "arrow volley"
@@ -921,7 +924,7 @@
       ],
       [
        2.13514,
-       50.467976
+       50.467707
       ]
      ],
      "label": "arrow volley"
@@ -932,7 +935,7 @@
    "id": "cavalry",
    "title": "The mounted charge breaks",
    "time": "Late morning",
-   "narrative": "The French cavalry rode at the archers, short of men and ragged in order. Woods hemmed in the flanks and the stakes barred the front, and arrows struck unarmoured horses, which bolted. The wounded horses ran back through the French vanguard, trampling the foot soldiers and churning up the already ploughed, rain-sodden field.",
+   "narrative": "The French cavalry rode at the archers, short of men and ragged in order. Woods hemmed in the flanks and the stakes barred the front. John Keegan argues that arrows struck horses armoured only on the head and drove many out of control. The wounded horses ran back through the French vanguard, trampling the foot soldiers and churning up the already ploughed, rain-sodden field.",
    "positions": {
     "fr-cav-w": {
      "at": [
@@ -962,7 +965,7 @@
      "path": [
       [
        2.13514,
-       50.468516
+       50.467707
       ],
       [
        2.13514,
@@ -976,7 +979,7 @@
      "path": [
       [
        2.1439,
-       50.468516
+       50.467707
       ],
       [
        2.1439,
@@ -1004,14 +1007,14 @@
    "positions": {
     "fr-cav-w": {
      "at": [
-      2.135282,
+      2.13726,
       50.469595
      ],
      "state": "routed"
     },
     "fr-cav-e": {
      "at": [
-      2.143758,
+      2.14178,
       50.469595
      ],
      "state": "routed"
@@ -1052,7 +1055,11 @@
        50.465638
       ],
       [
-       2.135282,
+       2.136694,
+       50.466717
+      ],
+      [
+       2.13726,
        50.469595
       ]
      ]
@@ -1066,7 +1073,11 @@
        50.465638
       ],
       [
-       2.143758,
+       2.142346,
+       50.466717
+      ],
+      [
+       2.14178,
        50.469595
       ]
      ]
@@ -1118,14 +1129,15 @@
   {
    "id": "assault",
    "title": "The men-at-arms trudge into the arrows",
-   "time": "Around noon",
-   "narrative": "On foot, the French vanguard crossed several hundred metres of mud in full plate while arrows fell on them. Most reached the English line and drove it back a short distance. The densely packed French ranks, pressed from behind, could scarcely use their weapons. The English men-at-arms and the archers on the flanks, now at close range, began to engage them.",
+   "time": "After the charge",
+   "narrative": "On foot, the French vanguard crossed several hundred metres of mud in full plate while arrows fell on them. The survivors reached the English line and pushed it back. The densely packed French ranks, pressed from behind, could scarcely use their weapons. The English men-at-arms and the archers on the flanks, now at close range, began to engage them.",
    "positions": {
     "fr-van": {
      "at": [
       2.13952,
       50.465513
      ],
+     "width": 250,
      "state": "engaged"
     },
     "eng-centre": {
@@ -1133,17 +1145,31 @@
     },
     "fr-wing-w": {
      "at": [
-      2.135776,
-      50.46554
+      2.13709,
+      50.465476
      ],
+     "width": 80,
      "state": "engaged"
     },
     "fr-wing-e": {
      "at": [
-      2.143264,
-      50.46554
+      2.14195,
+      50.465476
      ],
+     "width": 80,
      "state": "engaged"
+    },
+    "eng-left": {
+     "state": "engaged"
+    },
+    "eng-right": {
+     "state": "engaged"
+    },
+    "fr-cav-w": {
+     "state": "hidden"
+    },
+    "fr-cav-e": {
+     "state": "hidden"
     },
     "eng-ar-w": {
      "state": "engaged"
@@ -1176,8 +1202,8 @@
        50.466717
       ],
       [
-       2.135776,
-       50.46554
+       2.13709,
+       50.465476
       ]
      ]
     },
@@ -1190,8 +1216,8 @@
        50.466717
       ],
       [
-       2.143264,
-       50.46554
+       2.14195,
+       50.465476
       ]
      ]
     }
@@ -1200,7 +1226,7 @@
   {
    "id": "melee",
    "title": "The press and the archers' mallets",
-   "time": "Midday to afternoon",
+   "time": "About three hours of fighting",
    "narrative": "The English line bent and then held. When the arrows ran out, archers dropped their bows and went in with swords, hatchets and mallets against exhausted, crowded Frenchmen who could not get up once felled. The French main battle, led by the dukes of Alencon and Bar, joined the press, but the narrow ground gave it no room. The fighting lasted about three hours, and the Gesta Henrici describes three heaps of dead around the three English standards.",
    "positions": {
     "fr-main": {
@@ -1208,12 +1234,6 @@
       2.13952,
       50.466448
      ],
-     "state": "engaged"
-    },
-    "eng-left": {
-     "state": "engaged"
-    },
-    "eng-right": {
      "state": "engaged"
     }
    },
@@ -1244,8 +1264,8 @@
     },
     {
      "at": [
-      2.135282,
-      50.464379
+      2.138955,
+      50.464829
      ],
      "text": "Henry shields Gloucester",
      "kind": "event",
@@ -1294,22 +1314,15 @@
   {
    "id": "prisoners",
    "title": "The prisoners and the rearguard",
-   "time": "Late afternoon",
-   "narrative": "With the French vanguard and main battle destroyed, Henry feared that the large rearguard was regrouping and that the prisoners, who outnumbered their guards, might seize weapons. He ordered most of them killed, sparing the great lords. English knights refused to do it, and archers were detailed instead. Keegan suggests the aim was mostly to terrorise, and that few died before the French rear left the field.",
+   "time": "After the main fighting",
+   "narrative": "With the French vanguard and main battle destroyed, Henry feared that the large rearguard was regrouping and that the prisoners, who outnumbered their guards, might seize weapons. He ordered most of them killed, sparing the great lords. English knights refused to do it as unchivalrous; John Keegan estimates that only about 200 archers took part. Keegan suggests the aim was mostly to terrorise, and that few died before the French reserves fled the field and Henry rescinded the order.",
    "positions": {
     "fr-rear": {
      "at": [
       2.13952,
-      50.47679
+      50.473642
      ],
-     "state": "wavering"
-    },
-    "fr-shot": {
-     "at": [
-      2.13952,
-      50.475441
-     ],
-     "state": "wavering"
+     "state": "ready"
     },
     "fr-van": {
      "state": "destroyed"
@@ -1324,13 +1337,13 @@
      "state": "destroyed"
     },
     "fr-raid": {
-     "state": "routed"
+     "state": "hidden"
     }
    },
    "moves": [
     {
      "unit": "fr-rear",
-     "type": "retreat",
+     "type": "advance",
      "path": [
       [
        2.13952,
@@ -1338,21 +1351,7 @@
       ],
       [
        2.13952,
-       50.47679
-      ]
-     ]
-    },
-    {
-     "unit": "fr-shot",
-     "type": "retreat",
-     "path": [
-      [
-       2.13952,
-       50.472293
-      ],
-      [
-       2.13952,
-       50.475441
+       50.473642
       ]
      ]
     }
@@ -1371,13 +1370,21 @@
   {
    "id": "aftermath",
    "title": "A field of dead nobility",
-   "time": "Evening",
-   "narrative": "The French fled and the field was Henry's. Several thousand French were killed, including d'Albret, Alencon and Bar, with 700 to 2,200 captured. English losses are put at up to 600, among them the Duke of York. Henry went on to Calais and then home, a hero, and the victory fed into the treaty of Troyes five years later.",
+   "time": "End of the day",
+   "narrative": "The French fled and the field was Henry's. Around 6,000 French fighting men were killed, including d'Albret, Alencon and Bar, with 700 to 2,200 captured. Records identify at least 112 English dead; Monstrelet put them at 600 and Jean de Wavrin at 1,600. Among them was the Duke of York. Henry marched to Calais and returned to England in November, a conquering hero, and the victory began a period of English dominance in the war.",
    "positions": {
     "fr-rear": {
+     "at": [
+      2.13952,
+      50.47679
+     ],
      "state": "routed"
     },
     "fr-shot": {
+     "at": [
+      2.13952,
+      50.475441
+     ],
      "state": "routed"
     },
     "eng-york": {
@@ -1389,7 +1396,37 @@
     "fr-alencon": {
      "state": "killed"
     }
-   }
+   },
+   "moves": [
+    {
+     "unit": "fr-rear",
+     "type": "rout",
+     "path": [
+      [
+       2.13952,
+       50.473642
+      ],
+      [
+       2.13952,
+       50.47679
+      ]
+     ]
+    },
+    {
+     "unit": "fr-shot",
+     "type": "rout",
+     "path": [
+      [
+       2.13952,
+       50.472293
+      ],
+      [
+       2.13952,
+       50.475441
+      ]
+     ]
+    }
+   ]
   }
  ]
 }

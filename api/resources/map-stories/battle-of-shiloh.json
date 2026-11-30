@@ -9,8 +9,8 @@
  "title": "Battle of Shiloh",
  "date_label": "6-7 April 1862",
  "year": 1862,
- "intro": "In April 1862 General Albert Sidney Johnston's Army of Mississippi, which had 44,699 men present for duty at the\n        battle, marched north from Corinth, Mississippi, to crush Ulysses S. Grant's Army of the Tennessee at Pittsburg Landing before Don Carlos Buell's Army of the Ohio could join it.\n        Grant's camps near Shiloh Church had no entrenchments and few pickets, and a dawn attack on 6 April drove his divisions back\n        toward the river. Johnston was killed at about 2:30, and the stand of Prentiss and W.H.L. Wallace in the Hornet's Nest\n        and a last line of artillery and gunboats at the landing kept Grant's army alive. That evening and night Lew Wallace's\n        division marched in from Crump's Landing and Buell's troops were ferried across the river, and on 7 April the Union\n        counterattacked and forced the Confederates back to Corinth.",
- "outcome": "Union victory: the Confederates withdrew to Corinth after about 24,000 total casualties, and Johnston was dead.",
+ "intro": "In April 1862 General Albert Sidney Johnston's Army of Mississippi, which had 44,699 men present for duty at the\n        battle, marched north from Corinth, Mississippi, to defeat Ulysses S. Grant's Army of the Tennessee at Pittsburg Landing before Don Carlos Buell's Army of the Ohio could join it.\n        Grant's camps near Shiloh Church had no entrenchments and few pickets, and a dawn attack on 6 April drove his divisions back\n        toward the river. Johnston was killed at about 2:30, and the stand of Prentiss and W.H.L. Wallace in the Hornet's Nest\n        and a last line of artillery and gunboats at the landing kept Grant's army alive. That evening and night Lew Wallace's\n        division marched in from Crump's Landing and Buell's troops were ferried across the river, and on 7 April the Union\n        counterattacked and forced the Confederates back to Corinth.",
+ "outcome": "Union victory: the Confederates withdrew to Corinth, Johnston was dead, and the two sides together had nearly 24,000 casualties.",
  "uncertainty": "Regiment-level positions are reconstructions from the narrative timings and the park's named fields; every\n        block's exact centre and frontage is conjectural, as is the course of the roads drawn and the woods. Strengths are given\n        only where sources state them. Some historians doubt that the Sunken Road was actually sunken, and counts of Confederate\n        charges at the Hornet's Nest range from eight to fourteen. At least one historian thinks the effect of Ruggles's\n        batteries has been exaggerated. The casualty totals may be understated: one historian puts the Union's nearer\n        14,500, and one the Confederates' nearer 12,000.",
  "sources": [
   {
@@ -48,7 +48,8 @@
    "name": "Confederate",
    "color": "#b91c1c",
    "polity": {
-    "name": "Confederate States"
+    "name": "Confederate States",
+    "wikidata": "Q81931"
    },
    "commanders": [
     {
@@ -1623,7 +1624,7 @@
    "id": "camps",
    "title": "Unwatched camps",
    "time": "Before dawn, 6 April",
-   "narrative": "Grant's army lies in loose camps around Shiloh Church, a log meeting house three miles inland from Pittsburg Landing. Sherman and Prentiss, with the greenest troops, are the farthest forward; McClernand, Hurlbut and W.H.L. Wallace sit behind them, and Stuart's brigade is out on the left near Lick Creek. There are no entrenchments and few pickets. Beyond Fraley and Seay Fields the Confederate army from Corinth has crept up in battle order. Around midnight Colonel Peabody of Prentiss's division sends a patrol out to Seay Field after reports of enemy sightings.",
+   "narrative": "Grant's army lies in loose camps around Shiloh, a log church three miles inland from Pittsburg Landing. Sherman and Prentiss, with the greenest troops, are the farthest forward; McClernand, Hurlbut and W.H.L. Wallace sit behind them, and Stuart's brigade is out on the left near Lick Creek. There are no entrenchments and few pickets. South of the camps the Confederate army from Corinth has been in position since the afternoon of 5 April. Around midnight Colonel Peabody of Prentiss's division sends a patrol out to Seay Field after reports of enemy sightings.",
    "positions": {
     "sherman": {
      "at": [
@@ -1729,7 +1730,7 @@
     },
     "hardcastle": {
      "at": [
-      -88.360601,
+      -88.358401,
       35.120678
      ],
      "facing": 15,
@@ -1987,7 +1988,7 @@
      "type": "advance",
      "path": [
       [
-       -88.360601,
+       -88.358401,
        35.120678
       ],
       [
@@ -2188,7 +2189,7 @@
    "id": "left",
    "title": "Grant lands; the left is pressed",
    "time": "9:00 - 10:30 am",
-   "narrative": "Grant, on crutches after a fall from his horse, hears the guns at Savannah, orders Nelson up the east bank, tells Lew Wallace to be ready at Crump's Landing, and reaches the landing about 9:00 to find stragglers piling up. W.H.L. Wallace's brigades take positions near Duncan Field and the Sunken Road, where the early fight is mostly artillery. Johnston takes a reported flank force for a threat and sends Breckinridge to his right. What had been found was Stuart's camp near Lick Creek, now attacked by Chalmers and Jackson.",
+   "narrative": "Grant, on crutches after a fall from his horse, hears the guns at Savannah, orders Nelson up the east bank, tells Lew Wallace to be ready at Crump's Landing, and reaches the landing about 9:00 to find stragglers piling up. W.H.L. Wallace's brigades take positions near Duncan Field and the Sunken Road, where the early fight is mostly artillery. At 9:30 Johnston hears of Union troops on his right flank, sends two of Bragg's brigades there and calls up Breckinridge's reserve. What his scouts had found was Stuart's camp near Lick Creek, now attacked by Chalmers and Jackson.",
    "positions": {
     "grant": {
      "at": [
@@ -2300,7 +2301,7 @@
    "id": "crossroads",
    "title": "A continuous Union front",
    "time": "10:00 - 11:30 am",
-   "narrative": "By shortly after 10:00 the broken Sherman has re-formed north of the church near the crossroads of the Hamburg-Purdy and Pittsburg-Corinth roads, and for the first time the Union has an unbroken line, from Sherman and McClernand across Wallace and Prentiss at the Sunken Road to Hurlbut at the Peach Orchard, McArthur and Stuart. At 11:00 the Confederates attack Sherman and McClernand again with parts of seven brigades, take the Hamburg-Purdy Road by 11:20 and push both divisions back about 200 yards. On the far left most of the 71st Ohio flees from Stuart's brigade, and Stuart is wounded.",
+   "narrative": "By shortly after 10:00 the broken Sherman has re-formed north of the church near the crossroads of the Hamburg-Purdy and Pittsburg-Corinth roads, and for the first time the Union has an unbroken line, from Sherman and McClernand across Wallace and Prentiss at the Sunken Road to Hurlbut at the Peach Orchard, McArthur and Stuart. At 11:00 the Confederates attack Sherman and McClernand again with parts of seven brigades and hold the Hamburg-Purdy Road by 11:20; Sherman and McClernand fall back about 200 yards north of the crossroads. On the far left most of the 71st Ohio flees from Stuart's brigade, and Stuart is wounded.",
    "positions": {
     "sherman": {
      "at": [
@@ -2685,6 +2686,9 @@
     },
     "chalmers-jackson": {
      "state": "hidden"
+    },
+    "johnston": {
+     "state": "hidden"
     }
    },
    "moves": [
@@ -3015,7 +3019,7 @@
    "id": "night",
    "title": "Reinforcements in the rain",
    "time": "Evening, 6 April",
-   "narrative": "At 7:15 pm Lew Wallace's fresh 5,800 arrive and form beside Sherman; Crittenden's division of Buell's army lands at the landing from 9:00, and in all Buell will bring nearly 18,000 men to the battle. Most Confederates fall back into the captured Union camps, and Beauregard spends the evening in Sherman's tent near the church. Rain begins at 10:00 and becomes a storm at midnight, while gunboat shells fall all night. Beauregard, told by telegram that Buell is in Alabama, issues no orders for the next day.",
+   "narrative": "At 7:15 pm Lew Wallace's fresh 5,800 arrive and form beside Sherman; Crittenden's division of Buell's army lands at the landing from 9:00, and in all Buell will bring nearly 18,000 men to the battle. Most Confederates fall back into the captured Union camps, and Beauregard spends the evening in Sherman's tent near the church. Rain begins at 10:00 and becomes a storm at midnight, while gunboat shells fall all night. Told by telegram that Buell is in Alabama, Beauregard expects to finish Grant the next day; with the army exhausted, no plans or orders are made for it.",
    "positions": {
     "lew-wallace": {
      "at": [
@@ -3170,15 +3174,15 @@
    "id": "counter",
    "title": "The Union counterattack",
    "time": "7 April, morning",
-   "narrative": "The army that attacked yesterday is now outnumbered. Nelson opens Buell's attack at 5:00, Crittenden and then McCook come up on his right, and Lew Wallace drives Pond's exhausted brigade from Jones Field. At 10:30 Grant's four divisions advance together, and Cleburne's 800 men take heavy losses in a failed assault. Hazen's brigade suffers more than half of Nelson's losses at the Davis Wheat Field, and Hardee, slightly wounded, counterattacks. After three hours the fight near Sara Bell Field stalls and Nelson falls back to Wicker Field, but by noon Buell's men hold the Hornet's Nest.",
+   "narrative": "Reinforced overnight, the Union attacks an army that had about 8,000 casualties the day before. Nelson opens Buell's attack at 5:00, and Crittenden and then McCook come up on his right. Lew Wallace drives Pond's exhausted brigade from Jones Field, Sherman and then McClernand and Hurlbut join him, and at 10:30 Grant's four divisions advance together; Cleburne's 800 men take heavy losses in a failed assault on them. Hazen's brigade suffers more than half of Nelson's losses at the Davis Wheat Field, and Hardee, slightly wounded, counterattacks. After three hours the fight near Sara Bell Field stalls and Nelson falls back to Wicker Field, but by noon Buell's men hold the Hornet's Nest.",
    "positions": {
     "mccook": {
      "at": [
-      -88.343006,
+      -88.338608,
       35.137766
      ],
      "facing": 195,
-     "width": 700,
+     "width": 350,
      "depth": 40,
      "state": "engaged",
      "conjectural": true
@@ -3192,11 +3196,11 @@
     },
     "crittenden": {
      "at": [
-      -88.335309,
+      -88.334759,
       35.136866
      ],
      "state": "engaged",
-     "width": 700
+     "width": 400
     },
     "lew-wallace": {
      "at": [
@@ -3208,27 +3212,29 @@
     },
     "sherman": {
      "at": [
-      -88.350154,
-      35.140913
+      -88.351254,
+      35.140014
      ],
      "facing": 195,
      "state": "engaged",
-     "width": 600
+     "width": 450
     },
     "mcclernand": {
      "at": [
-      -88.342457,
-      35.140464
+      -88.346305,
+      35.140014
      ],
      "facing": 195,
      "state": "engaged",
-     "width": 600
+     "width": 400
     },
     "hurlbut": {
      "at": [
-      -88.329261,
-      35.14541
-     ]
+      -88.341907,
+      35.139564
+     ],
+     "state": "engaged",
+     "width": 350
     },
     "w-wallace": {
      "at": [
@@ -3303,7 +3309,7 @@
        35.151255
       ],
       [
-       -88.335309,
+       -88.334759,
        35.136866
       ]
      ]
@@ -3335,8 +3341,8 @@
        35.157101
       ],
       [
-       -88.350154,
-       35.140913
+       -88.351254,
+       35.140014
       ]
      ]
     },
@@ -3349,8 +3355,22 @@
        35.151705
       ],
       [
-       -88.342457,
-       35.140464
+       -88.346305,
+       35.140014
+      ]
+     ]
+    },
+    {
+     "unit": "hurlbut",
+     "type": "advance",
+     "path": [
+      [
+       -88.328161,
+       35.149007
+      ],
+      [
+       -88.341907,
+       35.139564
       ]
      ]
     },
@@ -3448,12 +3468,20 @@
       -88.356752,
       35.138665
      ],
-     "state": "ready"
+     "state": "ready",
+     "width": 600
     },
     "mcclernand": {
      "at": [
       -88.352353,
       35.135068
+     ],
+     "state": "ready"
+    },
+    "hurlbut": {
+     "at": [
+      -88.343556,
+      35.133269
      ],
      "state": "ready"
     },
@@ -3520,7 +3548,7 @@
      "type": "advance",
      "path": [
       [
-       -88.335309,
+       -88.334759,
        35.136866
       ],
       [
@@ -3534,7 +3562,7 @@
      "type": "advance",
      "path": [
       [
-       -88.343006,
+       -88.338608,
        35.137766
       ],
       [
@@ -3562,8 +3590,8 @@
      "type": "advance",
      "path": [
       [
-       -88.350154,
-       35.140913
+       -88.351254,
+       35.140014
       ],
       [
        -88.356752,
@@ -3576,12 +3604,26 @@
      "type": "advance",
      "path": [
       [
-       -88.342457,
-       35.140464
+       -88.346305,
+       35.140014
       ],
       [
        -88.352353,
        35.135068
+      ]
+     ]
+    },
+    {
+     "unit": "hurlbut",
+     "type": "advance",
+     "path": [
+      [
+       -88.341907,
+       35.139564
+      ],
+      [
+       -88.343556,
+       35.133269
       ]
      ]
     },

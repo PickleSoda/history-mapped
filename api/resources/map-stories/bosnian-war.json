@@ -26,9 +26,9 @@
   ],
   "zoom": 6.2
  },
- "intro": "The Bosnian War was fought in Bosnia and Herzegovina from 1992 to 1995 as part of the breakup of Yugoslavia. After the republic's independence referendum of 29 February 1992, which Bosnian Serb representatives boycotted, Bosnian Serb forces led by Radovan Karadžić, supported by Slobodan Milošević's Serbia and supplied by the Yugoslav People's Army, seized about 70 percent of the territory in a campaign marked by ethnic cleansing. The republic's army, mostly Bosniak, and the Croatian Defence Council fought them, then each other in 1993, until a ceasefire in February 1994 and the Washington Agreement that March. The siege of Sarajevo and the Srebrenica genocide of July 1995 became the war's best known events. It ended with the Dayton Accords.",
+ "intro": "The Bosnian War was fought in Bosnia and Herzegovina from 1992 to 1995 as part of the breakup of Yugoslavia. After the republic's independence referendum of 29 February and 1 March 1992, which Bosnian Serb representatives boycotted, Bosnian Serb forces led by Radovan Karadžić, supported by Slobodan Milošević's Serbia and supplied by the Yugoslav People's Army, seized about 70 percent of the territory in a campaign marked by ethnic cleansing. The republic's army, mostly Bosniak, and the Croatian Defence Council fought them, then each other in 1993, until a ceasefire in February 1994 and the Washington Agreement that March. The siege of Sarajevo and the Srebrenica genocide of July 1995 became the war's best known events. It ended with the Dayton Accords.",
  "outcome": "Military stalemate and the Dayton Agreement: one state of two entities, over 101,000 dead or missing by the RDC count, and a NATO-led force.",
- "uncertainty": "The two Serb-held areas and the areas taken in 1995 are schematic hulls around named towns; the Drina hull does not cut out the government-held enclaves of Srebrenica, Žepa and Goražde, and the north-western hull also covers Jajce before its fall in October 1992 and Kupres after November 1994. Every march line and unit position is a reconstruction. Death counts differ: the RDC gives 101,040 dead or missing (2012), a 2010 study for the ICTY prosecutors a minimum of 89,186 and a probable 104,732, and estimates of total casualties have ranged from 25,000 to 329,000. The war's nature is disputed: civil war, or a war of aggression by Serbia and Croatia. The ICJ (2007) found genocide only at Srebrenica, cleared Serbia of direct responsibility, and found that it failed to prevent and punish the genocide. The war's start is dated 22 March (Glenny), 2 April (Gallagher) or, most commonly, 6 April 1992; the Siege of Sarajevo article dates the siege from 5 April.",
+ "uncertainty": "The Serb-held areas (north-west; Drina valley and Pale; a northern strip joining them, from the towns taken in Operation Corridor in 1992) and the areas taken in 1995 are schematic outlines around named towns, covering only part of the roughly 70 percent Bosnian Serb forces seized; the Drina area does not cut out the government-held enclaves of Srebrenica, Žepa and Goražde, and the north-western one also covers Jajce before its fall in October 1992 and Kupres after November 1994. Every march line and unit position is a reconstruction. Death counts differ: the RDC gives 101,040 dead or missing (2012), a 2010 study for the ICTY prosecutors a minimum of 89,186 and a probable 104,732, and estimates of total casualties have ranged from 25,000 to 329,000. The war's nature is disputed: civil war, or a war of aggression by Serbia and Croatia. The ICJ (2007) found genocide only at Srebrenica, cleared Serbia of direct responsibility, and found that it failed to prevent and punish the genocide. The war's start is dated 22 March (Glenny), 2 April (Gallagher) or, most commonly, 6 April 1992, and the siege of Sarajevo is dated from 5 April. Bosnia's declaration of independence is dated 3 March 1992, when Izetbegović made it in parliament, and also 1 March, the referendum's second day. The ICTY's early-2008 tally of 45 Serbs, 12 Croats and 4 Bosniaks convicted is given both for the war in Bosnia alone and, by legal experts, for all the Balkan wars of the 1990s.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -426,34 +426,54 @@
    "active": false
   },
   {
-   "id": "route-drina",
+   "id": "route-zvornik",
    "kind": "route",
    "route_kind": "campaign",
-   "label": "Serb advance along the Drina, April 1992 (reconstructed)",
+   "label": "Serb forces cross the Drina from Serbia to Zvornik, April 1992 (reconstructed)",
    "line": [
     [
-     19.2175,
-     44.7574
-    ],
-    [
-     19.16,
-     44.5714
+     19.2238,
+     44.5309
     ],
     [
      19.1028,
      44.3854
-    ],
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-visegrad",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Serb forces cross from Serbia to Višegrad, April 1992 (reconstructed)",
+   "line": [
     [
-     19.1989,
-     44.0859
+     19.5031,
+     43.7898
     ],
     [
      19.2941,
      43.7864
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-foca",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Serb forces from Serbia to Foča, April 1992 (reconstructed)",
+   "line": [
+    [
+     19.5258,
+     43.5829
     ],
     [
-     19.0336,
-     43.6464
+     19.1499,
+     43.545
     ],
     [
      18.7744,
@@ -592,52 +612,68 @@
    "label": "Serb-held north-west, 1992–95 (schematic)",
    "area": [
     [
-     17.5268,
-     44.0065
+     16.7968,
+     43.9441
     ],
     [
-     17.4964,
-     43.9061
+     16.7278,
+     43.9822
     ],
     [
-     17.4349,
-     43.8532
+     16.7037,
+     44.0206
     ],
     [
-     17.2552,
-     43.8137
+     16.707,
+     44.0351
     ],
     [
-     16.2969,
-     44.0062
+     16.3371,
+     44.1102
     ],
     [
-     16.1459,
-     44.0909
+     16.2908,
+     44.1303
     ],
     [
-     16.1139,
-     44.1928
+     16.2658,
+     44.1648
     ],
     [
-     16.1493,
-     44.4381
+     16.0584,
+     44.8675
     ],
     [
-     16.475,
-     45.0448
+     16.0629,
+     44.9082
     ],
     [
-     16.5645,
-     45.1265
+     16.0833,
+     44.9314
     ],
     [
-     16.7032,
-     45.1598
+     16.1328,
+     44.9522
     ],
     [
-     16.8004,
-     45.1489
+     16.4651,
+     45.0075
+    ],
+    [
+     16.5184,
+     45.0965
+    ],
+    [
+     16.5987,
+     45.141
+    ],
+    [
+     16.7488,
+     45.1581
+    ],
+    [
+     16.8449,
+     45.1337
     ],
     [
      17.3251,
@@ -646,6 +682,26 @@
     [
      17.4197,
      44.8509
+    ],
+    [
+     17.514,
+     43.9347
+    ],
+    [
+     17.4254,
+     43.8479
+    ],
+    [
+     17.2841,
+     43.813
+    ],
+    [
+     17.1404,
+     43.8425
+    ],
+    [
+     17.0711,
+     43.9139
     ]
    ],
    "active": false,
@@ -656,8 +712,140 @@
    "id": "serb-drina",
    "kind": "region",
    "region_kind": "extent",
-   "label": "Serb-held Drina valley, 1992–95 (schematic)",
+   "label": "Serb-held Drina valley and Pale, 1992–95 (schematic)",
    "area": [
+    [
+     18.4982,
+     43.8302
+    ],
+    [
+     18.5212,
+     43.8552
+    ],
+    [
+     18.5732,
+     43.868
+    ],
+    [
+     18.6727,
+     43.8642
+    ],
+    [
+     18.9966,
+     44.7975
+    ],
+    [
+     19.0502,
+     44.8591
+    ],
+    [
+     19.064,
+     44.861
+    ],
+    [
+     19.103,
+     44.884
+    ],
+    [
+     19.3,
+     44.9
+    ],
+    [
+     19.338,
+     44.749
+    ],
+    [
+     19.242,
+     44.616
+    ],
+    [
+     19.186,
+     44.577
+    ],
+    [
+     19.133,
+     44.527
+    ],
+    [
+     19.12,
+     44.504
+    ],
+    [
+     19.151,
+     44.451
+    ],
+    [
+     19.147,
+     44.415
+    ],
+    [
+     19.11,
+     44.397
+    ],
+    [
+     19.103,
+     44.373
+    ],
+    [
+     19.114,
+     44.345
+    ],
+    [
+     19.132,
+     44.315
+    ],
+    [
+     19.169,
+     44.282
+    ],
+    [
+     19.222,
+     44.27
+    ],
+    [
+     19.295,
+     44.27
+    ],
+    [
+     19.341,
+     44.245
+    ],
+    [
+     19.357,
+     44.184
+    ],
+    [
+     19.419,
+     44.145
+    ],
+    [
+     19.4893,
+     44.1178
+    ],
+    [
+     19.4996,
+     43.9804
+    ],
+    [
+     19.44,
+     43.957
+    ],
+    [
+     19.33,
+     43.9
+    ],
+    [
+     19.32,
+     43.8
+    ],
+    [
+     19.38,
+     43.77
+    ],
+    [
+     19.38,
+     43.6308
+    ],
     [
      18.9081,
      43.3764
@@ -679,32 +867,115 @@
      43.5149
     ],
     [
-     18.9966,
-     44.7975
+     18.5978,
+     43.6483
     ],
     [
-     19.0682,
-     44.8798
+     18.4974,
+     43.8001
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "serb"
+  },
+  {
+   "id": "serb-corridor",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Serb-held northern Bosnia after Operation Corridor, from June 1992 (schematic)",
+   "area": [
+    [
+     18.0781,
+     44.6607
     ],
     [
-     19.2397,
-     44.9185
+     17.186,
+     44.7003
     ],
     [
-     19.3654,
-     44.8807
+     17.1173,
+     44.7234
     ],
     [
-     19.438,
-     44.7987
+     17.0905,
+     44.774
     ],
     [
-     19.516,
-     43.7633
+     17.1084,
+     44.813
     ],
     [
-     19.4273,
-     43.6563
+     17.1534,
+     44.8387
+    ],
+    [
+     17.8693,
+     45.0435
+    ],
+    [
+     17.9141,
+     45.0485
+    ],
+    [
+     18.3278,
+     45.0259
+    ],
+    [
+     18.3882,
+     44.9936
+    ],
+    [
+     18.3918,
+     44.9839
+    ],
+    [
+     18.7856,
+     44.8983
+    ],
+    [
+     18.797,
+     44.886
+    ],
+    [
+     18.85,
+     44.855
+    ],
+    [
+     18.984,
+     44.85
+    ],
+    [
+     18.9985,
+     44.852
+    ],
+    [
+     19.2364,
+     44.8003
+    ],
+    [
+     19.2736,
+     44.7782
+    ],
+    [
+     19.2779,
+     44.744
+    ],
+    [
+     19.2469,
+     44.7176
+    ],
+    [
+     19.1986,
+     44.7145
+    ],
+    [
+     18.3627,
+     44.896
+    ],
+    [
+     18.1384,
+     44.6714
     ]
    ],
    "active": false,
@@ -718,28 +989,48 @@
    "label": "Taken by the HV and HVO, July–October 1995 (schematic)",
    "area": [
     [
-     17.3949,
-     44.278
-    ],
-    [
      16.9074,
      43.9453
     ],
     [
-     16.8231,
-     43.9388
+     16.8359,
+     43.9398
     ],
     [
-     16.2637,
-     44.0991
+     16.8095,
+     43.9427
     ],
     [
-     16.2302,
-     44.1302
+     16.7884,
+     43.9487
     ],
     [
-     16.2139,
-     44.1875
+     16.7278,
+     43.9822
+    ],
+    [
+     16.7037,
+     44.0206
+    ],
+    [
+     16.707,
+     44.0351
+    ],
+    [
+     16.3371,
+     44.1102
+    ],
+    [
+     16.2908,
+     44.1303
+    ],
+    [
+     16.2658,
+     44.1648
+    ],
+    [
+     16.2267,
+     44.2973
     ],
     [
      16.239,
@@ -764,6 +1055,10 @@
     [
      17.422,
      44.3364
+    ],
+    [
+     17.3949,
+     44.278
     ]
    ],
    "active": false,
@@ -776,10 +1071,6 @@
    "region_kind": "front",
    "label": "Taken by the ARBiH in Operation Sana, 1995 (schematic)",
    "area": [
-    [
-     16.9197,
-     44.5678
-    ],
     [
      16.9116,
      44.4851
@@ -801,24 +1092,28 @@
      44.5096
     ],
     [
-     16.0194,
-     44.8373
+     16.1077,
+     44.7006
     ],
     [
-     16.0056,
-     44.8775
+     16.0584,
+     44.8675
     ],
     [
-     16.0264,
-     44.9372
+     16.0629,
+     44.9082
     ],
     [
-     16.0901,
-     44.9791
+     16.0833,
+     44.9314
     ],
     [
-     16.1758,
-     44.9896
+     16.1328,
+     44.9522
+    ],
+    [
+     16.252,
+     44.972
     ],
     [
      16.7391,
@@ -827,6 +1122,10 @@
     [
      16.8097,
      44.7998
+    ],
+    [
+     16.9197,
+     44.5678
     ]
    ],
    "active": false,
@@ -839,7 +1138,7 @@
    "id": "referendum",
    "title": "Referendum and first clashes",
    "time": "February – April 1992",
-   "narrative": "The republic of Bosnia and Herzegovina, home to Bosniaks (44 percent), Serbs (32.5) and Croats (17), held an independence referendum on 29 February 1992. Bosnian Serb representatives boycotted it and rejected the result, having already proclaimed their own Serb republic on 9 January. Independence was declared on 1 March. On 3 April the Battle of Kupres began between the JNA and a combined force of the Croatian army and the HVO, and ended in a JNA victory. The war is most commonly dated from 6 April, the day the United States and the European Community recognised Bosnia and Herzegovina.",
+   "narrative": "The republic of Bosnia and Herzegovina, home to Bosniaks (44 percent), Serbs (32.5) and Croats (17), held an independence referendum on 29 February and 1 March 1992. Bosnian Serb representatives boycotted it and rejected the result, having already proclaimed their own Serb republic on 9 January. On 3 March Izetbegović declared Bosnia and Herzegovina independent in the Bosnian parliament. On 3 April the Battle of Kupres began between the JNA and a combined force of the Croatian army and the HVO, and ended in a JNA victory. The war is most commonly dated from 6 April, the day the United States and the European Community recognised Bosnia and Herzegovina.",
    "positions": {
     "serb-west": {
      "at": [
@@ -922,8 +1221,8 @@
    "positions": {
     "serb-east": {
      "at": [
-      18.7744,
-      43.5059
+      19.2941,
+      43.7864
      ]
     },
     "serb-west": {
@@ -948,39 +1247,12 @@
      "type": "advance",
      "path": [
       [
-       19.2175,
-       44.7574
-      ],
-      [
-       19.1028,
-       44.3854
+       19.5031,
+       43.7898
       ],
       [
        19.2941,
        43.7864
-      ],
-      [
-       18.7744,
-       43.5059
-      ]
-     ],
-     "conjectural": true
-    },
-    {
-     "unit": "serb-west",
-     "type": "advance",
-     "path": [
-      [
-       17.2775,
-       43.9928
-      ],
-      [
-       17.1918,
-       44.7721
-      ],
-      [
-       16.7124,
-       44.9801
       ]
      ],
      "conjectural": true
@@ -1004,7 +1276,7 @@
     {
      "name": "Federal Republic of Yugoslavia",
      "wikidata": "Q838261",
-     "role": "supplied the Bosnian Serb side",
+     "role": "backed the Bosnian Serb side",
      "show": true
     },
     {
@@ -1020,32 +1292,42 @@
     }
    ],
    "features": {
-    "route-drina": {
+    "route-zvornik": {
      "active": true,
      "line": [
       [
-       19.2175,
-       44.7574
-      ],
-      [
-       19.16,
-       44.5714
+       19.2238,
+       44.5309
       ],
       [
        19.1028,
        44.3854
-      ],
+      ]
+     ]
+    },
+    "route-visegrad": {
+     "active": true,
+     "line": [
       [
-       19.1989,
-       44.0859
+       19.5031,
+       43.7898
       ],
       [
        19.2941,
        43.7864
+      ]
+     ]
+    },
+    "route-foca": {
+     "active": true,
+     "line": [
+      [
+       19.5258,
+       43.5829
       ],
       [
-       19.0336,
-       43.6464
+       19.1499,
+       43.545
       ],
       [
        18.7744,
@@ -1088,12 +1370,12 @@
    "id": "jna-exit",
    "title": "The JNA leaves, the VRS is formed",
    "time": "May – August 1992",
-   "narrative": "On 20 May the Bosnian presidency declared the JNA an occupation force, two days after an agreement on its evacuation. Its Bosnian Serb personnel and weapons passed to the new Army of Republika Srpska under General Ratko Mladić. UN Secretary-General Boutros-Ghali attributed the shelling of Sarajevo in late May to Mladić, and Resolution 757 imposed sanctions on 30 May. A ceasefire of 20 June, meant to let the UN take over Sarajevo airport for humanitarian flights, was broken as both sides fought for the ground between the city and the airport. Elsewhere Bosnian forces retook Srebrenica under Naser Orić, and the VRS besieged Goražde from May to August.",
+   "narrative": "On 20 May the Bosnian presidency declared the JNA an occupation force, two days after an agreement on its evacuation. Much of its Bosnian Serb personnel and weaponry passed to the new Army of Republika Srpska under General Ratko Mladić. UN Secretary-General Boutros-Ghali attributed the shelling of Sarajevo in late May to Mladić, and Resolution 757 imposed sanctions on 30 May. A ceasefire of 20 June, meant to let the UN take over Sarajevo airport for humanitarian flights, was broken as both sides fought for the ground between the city and the airport. In June the Bosnian Serbs started Operation Corridor in northern Bosnia against HV–HVO forces, to secure a road between Belgrade, Banja Luka and Knin, and the VRS took Modriča, Derventa and Odžak between 28 June and 12 July. Elsewhere Bosnian forces retook Srebrenica under Naser Orić, and the VRS besieged Goražde from May to August.",
    "positions": {
     "serb-east": {
      "at": [
-      18.9759,
-      43.6684
+      19.06,
+      43.68
      ]
     },
     "intl": {
@@ -1109,12 +1391,12 @@
      "type": "advance",
      "path": [
       [
-       18.7744,
-       43.5059
+       19.2941,
+       43.7864
       ],
       [
-       18.9759,
-       43.6684
+       19.06,
+       43.68
       ]
      ]
     }
@@ -1159,6 +1441,9 @@
     "srebrenica": {
      "active": true,
      "state": "held"
+    },
+    "serb-corridor": {
+     "active": true
     },
     "tuzla": {
      "active": true
@@ -1253,7 +1538,7 @@
    "id": "early1993",
    "title": "Peace plans and the Safe Areas",
    "time": "January – June 1993",
-   "narrative": "On 7 January the ARBiH's Srebrenica unit attacked Kravica near Bratunac, and the Vance-Owen plan, presented that month, proposed ten autonomous provinces; it was rejected in a referendum on 15–16 May. The UN tribunal was set up by Resolution 827 on 25 May, and NATO began Operation Deny Flight in April. On 6 May Resolution 824 declared Sarajevo, Goražde, Srebrenica, Tuzla, Žepa and Bihać safe areas, and Resolution 836 in June authorised force to protect them. Fighting between HVO and ARBiH began at Gornji Vakuf in early January.",
+   "narrative": "On 7 January the ARBiH's Srebrenica unit attacked Kravica near Bratunac, and the Vance-Owen plan, presented that month, proposed ten autonomous provinces; it was rejected in a referendum on 15–16 May. The UN tribunal was set up by Resolution 827 on 25 May, and NATO began Operation Deny Flight in April. On 6 May Resolution 824 declared Sarajevo, Goražde, Srebrenica, Tuzla, Žepa and Bihać safe areas, and Resolution 836 in June authorised force to protect them. In early January the HVO and the ARBiH clashed at Gornji Vakuf, and the fighting spread to Busovača later that month.",
    "positions": {
     "hvo": {
      "at": [
@@ -1451,12 +1736,6 @@
       18.4131,
       43.8564
      ]
-    },
-    "hvo": {
-     "at": [
-      17.941499999999998,
-      44.2508
-     ]
     }
    },
    "moves": [
@@ -1503,7 +1782,7 @@
     {
      "name": "Republic of Bosnia and Herzegovina",
      "wikidata": "Q1274468",
-     "role": "joined the Federation",
+     "role": "party to the Washington Agreement",
      "show": true
     }
    ],
@@ -1525,6 +1804,12 @@
    "time": "April – December 1994",
    "narrative": "On 10–11 April NATO aircraft struck a Serb command post near Goražde, the alliance's first air strikes. Serbs took 150 UN personnel hostage, and Bosnian lines at Goražde broke on 15 April. On 3 November the HVO and ARBiH retook Kupres, and on 29 November the Croatian army and the HVO opened Operation Winter '94 in the south-west, taking around 200 square kilometres and threatening the main supply route between Republika Srpska and Knin. The aim of relieving the Bihać pocket was not achieved. On 12–13 November the US unilaterally lifted the arms embargo against the Bosnian government.",
    "positions": {
+    "serb-east": {
+     "at": [
+      19.01,
+      43.672
+     ]
+    },
     "intl": {
      "at": [
       18.9759,
@@ -1556,14 +1841,15 @@
      "type": "attack",
      "path": [
       [
-       18.9759,
-       43.6684
+       19.06,
+       43.68
       ],
       [
-       18.9759,
-       43.6684
+       19.01,
+       43.672
       ]
-     ]
+     ],
+     "conjectural": true
     },
     {
      "unit": "intl",
@@ -1599,14 +1885,15 @@
      "type": "advance",
      "path": [
       [
-       17.9415,
-       44.2508
+       17.7915,
+       44.1508
       ],
       [
        17.2775,
        43.9928
       ]
-     ]
+     ],
+     "conjectural": true
     }
    ],
    "date": {
@@ -1856,8 +2143,8 @@
     },
     "intl": {
      "at": [
-      18.5696,
-      43.8141
+      18.3331,
+      43.8164
      ]
     },
     "serb-west": {
@@ -1927,24 +2214,6 @@
       ]
      ],
      "conjectural": true
-    },
-    {
-     "unit": "intl",
-     "type": "attack",
-     "path": [
-      [
-       19.2453,
-       44.1463
-      ],
-      [
-       18.4131,
-       43.8564
-      ],
-      [
-       18.5696,
-       43.8141
-      ]
-     ]
     },
     {
      "unit": "serb-west",
@@ -2055,7 +2324,7 @@
       18.4131,
       43.8564
      ],
-     "text": "Dayton Agreement: initialled 21 Nov, signed 14 Dec",
+     "text": "Dayton: initialled in Ohio 21 Nov, signed in Paris 14 Dec",
      "kind": "event"
     }
    ],
@@ -2101,7 +2370,7 @@
    "id": "after",
    "title": "End of the siege and the war's toll",
    "time": "1996",
-   "narrative": "The siege of Sarajevo ended on 29 February 1996, after 1,425 days. Herzeg-Bosnia was abolished in 1996, and the Office of the High Representative oversaw the civilian side of the peace agreement. The ICTY, set up by the UN in 1993, had by early 2008 convicted 45 Serbs, 12 Croats and 4 Bosniaks of war crimes connected with the war. The Research and Documentation Center's final count, in 2012, was 101,040 dead or missing, and the UNHCR stated that more than 2.2 million people had fled their homes, at the time the largest displacement in Europe since the Second World War. Whether the war was a civil war or a war of aggression by Serbia and Croatia remains debated.",
+   "narrative": "The siege of Sarajevo ended on 29 February 1996, after 1,425 days. Herzeg-Bosnia was abolished in 1996, and the Office of the High Representative oversaw the civilian side of the peace agreement. The ICTY was set up by the UN in 1993; according to legal experts, by early 2008 it had convicted 45 Serbs, 12 Croats and 4 Bosniaks of war crimes connected with the Balkan wars of the 1990s. The Research and Documentation Center's final count, in 2012, was 101,040 dead or missing, and the UNHCR stated that more than 2.2 million people had fled their homes, at the time the largest displacement in Europe since the Second World War. Whether the war was a civil war or a war of aggression by Serbia and Croatia remains debated.",
    "date": {
     "year": 1996,
     "month": 2,
@@ -2117,13 +2386,13 @@
      "role": "ended 29 February 1996"
     },
     {
-     "name": "Republic of Bosnia and Herzegovina",
-     "wikidata": "Q1274468",
+     "name": "Bosnia and Herzegovina",
+     "wikidata": "Q225",
      "role": "state continued"
     },
     {
      "name": "Republika Srpska",
-     "wikidata": "Q16761250",
+     "wikidata": "Q11196",
      "role": "entity of the state"
     }
    ],

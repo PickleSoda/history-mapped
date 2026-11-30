@@ -55,17 +55,17 @@ TRINIDAD = (-61.2, 10.5)
 
 ANDES_LEG = [SALF, (-80.2, -1.5), PANAMA, (-83.5, 11.0), HONDURAS, (-90.0, 14.6), TAPACHULA]
 TRIB_LEG = [TAPACHULA, (-94.2, 16.3), (-96.5, 17.6), (-98.0, 18.8), TENOCH]
-ATL_OUT = [GULFHOND, (-86.0, 21.9), (-81.0, 23.8), (-65.0, 31.0), (-40.0, 36.0), (-15.0, 36.8), SANLUCAR]
+ATL_OUT = [GULFHOND, (-86.0, 21.9), (-84.6, 23.3), (-81.0, 23.8), (-65.0, 31.0), (-40.0, 36.0), (-15.0, 36.8), SANLUCAR]
 VEN_LEG = [LAGUAIRA, (-66.5, 12.8), (-61.0, 19.5), (-50.0, 28.0), (-40.0, 36.0)]
 EURO_LEG1 = [SEVILLE, MADRID]
 EURO_LEG2 = [MADRID, BAYONNE, PARIS]
 EURO_LEG3 = [PARIS, CALAIS, LONDON]
 AFR_LEG1 = [BAHIA, (-20.0, -8.0), (-5.0, -3.0), (3.0, 0.0), SAOTOME]
 AFR_LEG2 = [FERNANDO, (4.0, 3.8), (0.5, 4.8), ACCRA]
-AFR_LEG3 = [ACCRA, (-3.0, 4.2), (-7.6, 4.0), (-12.0, 6.0), (-14.5, 9.0), (-17.8, 11.5), (-18.2, 15.0), (-20.0, 25.0), (-19.0, 30.0),
+AFR_LEG3 = [ACCRA, (-0.3, 5.2), (-2.1, 4.5), (-3.0, 4.2), (-7.6, 4.0), (-12.0, 6.0), (-14.5, 9.0), (-17.8, 11.5), (-18.2, 15.0), (-20.0, 25.0), (-19.0, 30.0),
             (-13.0, 36.0), (-9.4, 43.2), (-5.1, 48.6), (-1.0, 50.3), (1.0, 50.75), (1.6, 51.1), (1.65, 51.4), (1.2, 51.5)]
 ACAPULCO = (-99.88, 16.84)    # New Spain's Pacific port (waypoint, not named in the sources)
-GUAY_LEG = [GUAYAQUIL, (-80.2, -2.8), (-81.5, -2.0), (-84.0, 4.0), (-90.0, 11.0), (-95.0, 14.5), (-98.5, 15.9), ACAPULCO]
+GUAY_LEG = [GUAYAQUIL, (-80.2, -2.8), (-81.5, -2.0), (-84.0, 4.0), (-90.0, 11.0), (-95.0, 14.5), (-98.5, 15.9), (-99.95, 16.6), ACAPULCO]
 VEN_EURO = VEN_LEG + [(-15.0, 36.8), SANLUCAR]
 CARIB = merge_rings(hull((-61.4, 10.6), (-61.1, 10.2), km=40), hull((-78.0, 18.3), (-76.6, 18.0), km=50))
 
@@ -75,10 +75,10 @@ OLMEC = ("Olmec", "Q135364")
 MAYA = ("Maya civilization", "Q28567")
 AZTEC = ("Aztec Empire", "Q2608489")
 SPAINEMP = ("Spanish Empire", "Q80702")
-SPAIN = ("Spain", "Q29")
+SPAIN = ("Kingdom of Spain", "Q3399982")
 HABSPAIN = ("Habsburg Spain", "Q600093")
 FRANCE = ("Kingdom of France", "Q70972")
-PORTUGAL = ("Portugal", "Q45")
+PORTUGAL = ("Kingdom of Portugal", "Q45670")
 DUTCH = ("Netherlands", None)
 GHANA = ("Gold Coast Colony", "Q503623")
 
@@ -86,15 +86,15 @@ GHANA = ("Gold Coast Colony", "Q503623")
 def build() -> dict:
     st = Story()
 
-    st.step("domestication", "A tree tamed in the Ecuadorian uplands", "about 3300 BC",
-        """The oldest sign of cacao farming sits at Santa Ana-La Florida, in the south-east of what is now Ecuador. The Mayo-Chinchipe people there kept the tree about 5,300 years before the present, long before anyone in Mesoamerica did. The wild tree grows in the Amazon basin and the Andean foothills, and its natural range may once have been wider. Chocolate as a drink is still far in the future: the sources suggest the sweet pulp, not the bean, first drew people to the plant, and no one knows when a drink that was truly chocolate began.""",
+    st.step("domestication", "A tree tamed in south-east Ecuador", "about 3300 BC",
+        """The oldest sign of cacao farming sits at Santa Ana-La Florida, in the south-east of what is now Ecuador. The Mayo-Chinchipe people there kept the tree about 5,300 years before the present, long before anyone in Mesoamerica did. The wild tree grows in the Amazon basin and the Andean foothills, and its natural range may once have been wider. Chocolate as a drink is still far in the future: evidence suggests the sweet pulp, not the bean, first drew people to the plant, and no one knows when a drink that was truly chocolate began.""",
         date=when(-3300), camera={"center": [-80.0, 0.0], "zoom": 5.0},
         entities=[ent(*CHOC, role="the subject"), ent(*MAYO, role="first cacao growers")])
     st.state("salf", active=True)
     st.put("beans", at=list(SALF))
 
     st.step("north", "Cacao reaches Mesoamerica", "1900 to 1400 BC",
-        """Tree and habit moved north, probably with people and trade, about 1,500 years after the Ecuadorian start. On the Pacific coast of Chiapas the Mokayan were drinking bitter, frothy cacao by 1900 BC. Pre-Olmec peoples on the Gulf coast of Veracruz prepared it by 1750 BC, and pottery residue from a site called Puerto Escondido in Honduras shows cacao products there between 1500 and 1400 BC. The drawn route is a guess, since the sources give finds, not paths.""",
+        """Carried by people, the domesticated tree spread along the Pacific coast of South America, and cacao was domesticated in Central America roughly 1,500 years after the Ecuadorian start. On the Pacific coast of Chiapas the Mokayan were drinking bitter, frothy cacao by 1900 BC. Pre-Olmec peoples on the Gulf coast of Veracruz prepared it by 1750 BC, and pottery residue from a site called Puerto Escondido in Honduras shows cacao products there between 1500 and 1400 BC.""",
         date=when(-1900, end=(-1400,)), camera={"center": [-86.0, 8.0], "zoom": 3.6},
         entities=[ent(*CHOC, role="the subject")])
     st.state("randes", active=True, line=chain(ANDES_LEG))
@@ -103,7 +103,7 @@ def build() -> dict:
     conj(st)
 
     st.step("olmecmaya", "Olmec drinkers, Maya currency", "1400 to 400 BC",
-        """Where the earliest big Mesoamerican society lived, along the Gulf coast, there is evidence that the Olmec fermented the sweet pulp round the beans into an alcoholic drink, and large vessels suggest cacao at mass gatherings. By 600 BC the Maya were taking chocolate at ceremonies, feasts and weddings, and by 400 BC at the latest beans served as money. Much of the cacao the Maya drank came from Chontalpa in Tabasco, since Yucatan is a hard place to grow it.""",
+        """In Veracruz and Tabasco, home of the earliest major Mesoamerican civilization, there is evidence that the Olmec fermented the sweet pulp round the beans into an alcoholic drink, and large vessels suggest cacao at mass gatherings. By 600 BC the Maya were taking chocolate at ceremonies, feasts and weddings, and by 400 BC at the latest beans served as money. Much of the cacao the Maya drank came from Chontalpa in Tabasco, since Yucatan is a hard place to grow it.""",
         date=when(-1400, end=(-400,)), camera={"center": [-92.0, 17.5], "zoom": 5.0},
         entities=[ent(*OLMEC, role="early users"), ent(*MAYA, role="ceremony and currency"), ent("Mesoamerica", "Q13703", role="the culture area")])
     st.state("meso", active=True, state="infected", area=hull(TAPACHULA, SANLORENZO, MERIDA, km=90))
@@ -111,7 +111,7 @@ def build() -> dict:
     st.state("merida", active=True)
 
     st.step("aztec", "Tribute and a gift of the gods", "15th century to 1519",
-        """The Aztecs prized chocolate as a luxury for rulers, lords, nobles and long-distance traders, and offered it to the gods. Frost stops cacao growing on the central plateau, so the beans came from far off, mostly from Soconusco, a region they conquered for its cacao. Conquered towns owed tribute in beans, which also served as money. The drink was bitter, flavoured with vanilla, earflower or chili, and capped with foam made by pouring it from a height. Soldiers on campaign carried it as pellets or wafers.""",
+        """The Aztecs prized chocolate as a luxury for rulers, lords, nobles and long-distance traders, and offered it to the gods. Frost stops cacao growing on the central plateau, so the beans came from far off, mostly from Soconusco, a region they conquered for its cacao. Its conquered people had to pay tribute in cacao, and the beans also served as money. The drink was bitter, flavoured with vanilla, earflower or chili, and capped with foam made by pouring it from a height. Soldiers on campaign carried it as pellets or wafers.""",
         date=when(1428, end=(1519,)), camera={"center": [-94.5, 17.0], "zoom": 5.2},
         entities=[ent(*AZTEC, role="took cacao as tribute", show=True)])
     st.state("rtrib", active=True, line=chain(TRIB_LEG))
@@ -122,7 +122,7 @@ def build() -> dict:
     conj(st)
 
     st.step("canoe", "Spaniards meet the beans", "1502 to 1524",
-        """On 15 August 1502, near an island in the Gulf of Honduras, men of Columbus's fourth voyage came upon a Maya trading canoe and noted how the crew reacted when some beans were dropped. They saw value but did not know what the beans were. Hernan Cortes may have been the first European to see chocolate in use, at Moctezuma's court in 1520. The Aztec capital fell in 1521, and by 1524 the Spanish held central Mexico and pressed cacao production under forced labour.""",
+        """On 15 August 1502, near an island in the Gulf of Honduras, men of Columbus's fourth voyage came upon a Maya trading canoe and noted how the crew reacted when some beans were dropped. They saw value but did not know what the beans were. Hernan Cortes may have been the first European to see chocolate in use, at Moctezuma's court in 1520. Cortes and his native allies defeated the Aztec Empire in 1521, and by 1524 the Spanish held central Mexico and pressed cacao production under forced labour.""",
         date=when(1502, 8, end=(1524,)), camera={"center": [-92.0, 18.0], "zoom": 4.4},
         entities=[ent(*SPAINEMP, role="the conquerors", show=True), ent("Hernan Cortes", "Q7326", role="conqueror"), ent("Moctezuma II", "Q141791", role="ruler whose court served chocolate"), ent(*AZTEC, role="conquered 1521")])
     st.state("gulfhond", active=True)
@@ -202,7 +202,7 @@ def build() -> dict:
     st.state("indext", active=True, state="peak", area=hull(BIRMINGHAM, BRISTOL, AMSTERDAM, NOISIEL, VEVEY, km=60))
 
     st.step("africasaotome", "Cacao crosses the South Atlantic", "1824 to 1905",
-        """After Portugal's colonies in South America gained independence, the Portuguese began commercial cacao growing in West Africa. They brought the crop from Brazil to Sao Tome in 1824 and recreated the slave plantation system there. When Portugal outlawed slavery in 1869 the workforce was kept captive by what the sources call legal trickery. Sao Tome and Principe became the largest producer in 1905, and cacao spread across Africa from there.""",
+        """After Portugal's colonies in South America gained independence, the Portuguese began commercial cacao growing in West Africa. They brought the crop from Brazil to Sao Tome in 1824 and recreated the slave plantation system there. When Portugal outlawed slavery in 1869, under heavy international pressure, production was kept up with a captive workforce created through "legal trickery". Cultivation soon spread across Africa, and Sao Tome and Principe became the largest producer in 1905.""",
         date=when(1824, end=(1905,)), camera={"center": [-15.5, -4.0], "zoom": 2.9},
         entities=[ent(*PORTUGAL, role="planted the crop", show=True)])
     st.state("saotome", active=True)
@@ -234,7 +234,7 @@ def build() -> dict:
     conj(st)
 
     st.step("ivorycoast", "West Africa takes the crown", "1911 to 1977",
-        """The growth of the West African crop was driven by colonial pressure and a European market. The Gold Coast, today Ghana, led from 1911 until the Ivory Coast overtook it in 1977. Plantation conditions drew public attention again in the early 21st century, a later story than this map. For this story the Atlantic trade is complete: beans from a tree that grows only within about 20 degrees of the equator, now mostly from West Africa, feed factories in Europe and North America, while the biggest market for chocolate stays in the West.""",
+        """The growth of the West African crop was driven by colonial pressure and a European market. The Gold Coast, today Ghana, led from 1911 until the Ivory Coast overtook it in 1977. Slave labour among African cacao growers drew public attention again in the early 21st century. Beans from a tree that grows naturally only within about 20 degrees of the equator now come mostly from West Africa, while the biggest market for chocolate stays in the West.""",
         date=when(1911, end=(1977,)), camera={"center": [-5.0, 8.0], "zoom": 4.6},
         entities=[ent("Ivory Coast", "Q1008", role="top producer from 1977", show=True), ent(*GHANA, role="top producer from 1911"), ent("Ghana", "Q117", role="top producer until 1977")])
     st.hide("cocoaship")
@@ -265,7 +265,7 @@ def build() -> dict:
         city("accra", ACCRA, "Accra", name="Accra", kind="port"),
         city("hershey", HERSHEY, "Hershey", name="Hershey, Pennsylvania", qid="Q868666", kind="town"),
         city("abidjan", ABIDJAN, "Abidjan", name="Abidjan", kind="port"),
-        march("randes", "Cacao north from the Andes (reconstructed)", chain(ANDES_LEG), route_kind="migration"),
+        march("randes", "Cacao north from Ecuador (reconstructed)", chain(ANDES_LEG), route_kind="migration"),
         march("rtrib", "Soconusco tribute road (reconstructed)", chain(TRIB_LEG), route_kind="trade"),
         march("rguay", "Guayaquil beans to New Spain (reconstructed)", sea_chain(GUAY_LEG), route_kind="trade"),
         march("rven", "Venezuelan beans to Spain (reconstructed)", sea_chain(VEN_EURO), route_kind="trade"),
@@ -291,13 +291,13 @@ def build() -> dict:
     return st.doc(
         schema=3, slug="chocolate", kind="diffusion",
         entity={"name": "Chocolate", "wikidata": "Q195"},
-        title="Chocolate: cacao from the Andes to the world, 3300 BC to 1977",
+        title="Chocolate: cacao from Ecuador to the world, 3300 BC to 1977",
         date_label="3300 BC to 1977", year=-3300,
         period={"start": {"year": -3300}, "end": {"year": 1977}},
         camera={"center": [-30.0, 25.0], "zoom": 2.3},
-        intro="""Chocolate began as a tree of the Amazon. The Mayo-Chinchipe of south-east Ecuador were growing cacao some 5,300 years ago, and the crop moved north into Mesoamerica, where the Olmec, Maya and Aztecs drank it and its beans served in ceremonies, as tribute and as money. Spain met it in the early 16th century, shifted production to Ecuador and Venezuela, and from 1544 carried the habit to its court, then to Portugal, Italy, France and England. The 19th century added presses, milk and machinery. Portuguese planters took the crop to Sao Tome, the Ghanaian Tetteh Quarshie is credited with bringing it to the Gold Coast, and West Africa took the lead: the Gold Coast led world production from 1911 and the Ivory Coast from 1977.""",
-        outcome="""A forest tree of the Americas became a global food, now grown mostly in West Africa for factory makers in Europe and North America.""",
-        uncertainty="""Every route here is reconstructed: the Andes to Soconusco path, the Soconusco tribute road, the Guayaquil run to New Spain (Acapulco is only an assumed end), the Atlantic voyages and the road through Spain and France. The sources give finds and dates, not tracks. The sources disagree on Puerto Escondido: the Cocoa bean article puts it in Honduras with cacao at 1500 to 1400 BC, while History of chocolate calls it a Mexican city with finds from 1851 to 1045 BC. The Honduran site is placed in the Ulua valley as a guess, and the San Lorenzo point is the Olmec site, not proof of the first drink. All spread regions are rough hulls round named places. The first-use date is rounded from 5,300 years before the present. Sources are silent on how the 1544 delegation travelled. Quarshie dates (1870, 1876, 1879) follow his own article, which also records rival claims (Basel missionaries, Governor Griffith) to have brought cocoa to the Gold Coast first, and calls Ghana the largest exporter from 1910 to 1980, where History of chocolate makes it the largest producer from 1911 to 1977. Seville, Amsterdam and Caracas are markers for the named countries, not places the sources name.""",
+        intro="""Chocolate began as a tree of the Amazon. The Mayo-Chinchipe of south-east Ecuador were growing cacao some 5,300 years ago, and the crop moved north into Mesoamerica, where the Olmec, Maya and Aztecs drank it and its beans served in ceremonies, as tribute and as money. Spain met it in the early 16th century, shifted production to Ecuador and Venezuela, and from 1544 the habit reached its court and spread on to Portugal, Italy, France and England. The 19th century added presses, milk and machinery. Portuguese planters took the crop to Sao Tome, the Ghanaian Tetteh Quarshie is credited with bringing it to the Gold Coast, and West Africa took the lead: the Gold Coast led world production from 1911 and the Ivory Coast from 1977.""",
+        outcome="""A forest tree of the Americas became a global food, now grown mostly in West Africa and eaten most in the West.""",
+        uncertainty="""Every route here is reconstructed: the Ecuador to Soconusco path, the Soconusco tribute road, the Guayaquil run to New Spain (Acapulco is only an assumed end), the Atlantic voyages and the road through Spain and France. Only finds and dates are known, not tracks. Accounts disagree on Puerto Escondido: one puts it in Honduras with cacao at 1500 to 1400 BC, another calls it a Mexican city with finds from 1851 to 1045 BC. The Honduran site is placed in the Ulua valley as a guess, and the San Lorenzo point is the Olmec site, not proof of the first drink. All spread regions are rough hulls round named places. The first-use date is rounded from 5,300 years before the present. How the 1544 delegation travelled is not recorded. Quarshie's credit was questioned under Governor Guggisberg (1919 to 1927): the judge William Brandford Griffith claimed it for his father, Governor Griffith, Basel missionaries recorded their own trials, and the historian Akosua Larbi says Rev. Haas first brought cocoa from Brazil and that missionaries grew it between 1851 and the 1880s. Ghana is also described as the largest exporter from 1910 to 1980, against the largest producer from 1911 to 1977 given here. Fry's is credited with introducing eating chocolate to Britain in 1847, but John Cadbury began selling chocolate for eating in 1842, perhaps the first in Britain. Seville, Amsterdam, Caracas, Bahia, Accra and Abidjan are markers for the named countries and regions, not recorded sites.""",
         legend=[{"swatch": "#7c4a1e", "label": "Cacao route (reconstructed)", "style": "line"},
                 {"swatch": "#c28a3a", "label": "Area where cacao spread", "style": "fill"},
                 {"swatch": "#2f6f4f", "label": "West African growing belt", "style": "fill"}],

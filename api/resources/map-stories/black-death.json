@@ -25,9 +25,9 @@
   ],
   "zoom": 3.0
  },
- "intro": "The Black Death was the plague pandemic that crossed western Eurasia and North Africa between 1346 and 1353, the deadliest in recorded history. It was caused by the bacterium Yersinia pestis, spread by the fleas of rats and other animals and, in its pneumonic form, from person to person. First reported among the Golden Horde and at the besieged Genoese port of Caffa in the Crimea, it moved along the sea lanes of Italian merchants to Constantinople, Sicily and Egypt, then inland along roads and rivers until it had reached Scandinavia and Russia. This map follows it half a year at a time, marking the towns where the sources date an outbreak; the shaded areas are schematic outlines drawn around those towns.",
+ "intro": "The Black Death was the plague pandemic that crossed western Eurasia and North Africa between 1346 and 1353, one of the deadliest in human history. It was caused by the bacterium Yersinia pestis, spread by the fleas of rats and other animals and, in its pneumonic form, from person to person. First reported among the Golden Horde and at the besieged Genoese port of Caffa in the Crimea, it moved along the sea lanes of Italian merchants to Constantinople, Sicily and Egypt, then inland along roads and rivers until it had reached Scandinavia and Russia. This map follows it half a year at a time, marking the towns where the sources date an outbreak; the shaded areas are schematic outlines drawn around those towns.",
  "outcome": "Between a quarter and well over half of Europe's people died, and about a third of the Middle East's; the plague returned every few years for centuries.",
- "uncertainty": "Where the pandemic began is disputed. Tombstones near Lake Issyk-Kul record a 'pestilence' in 1338–1339 and ancient DNA from them carries the ancestral strain, but others place the source on the steppe north-west of the Caspian or further west. The story of corpses catapulted into Caffa rests on one writer who was not there. The ships' tracks drawn here are inferred from the ports they linked, and the shaded regions are hulls around documented outbreaks, not the true extent: some areas inside them were spared or lightly hit, and regional mortality varied widely. Dates for the Levant differ between accounts (some give 1347), and death tolls for single cities are estimates.",
+ "uncertainty": "Where the pandemic began is disputed. Tombstones near Lake Issyk-Kul record a 'pestilence' in 1338–1339 and ancient DNA from them carries the ancestral strain, but Ole Benedictow places the source in the plague focus on the north-western shore of the Caspian, and others look to China, Kurdistan, the Middle East or Europe. The story of corpses catapulted into Caffa rests on one writer, Gabriele de' Mussi, who probably never left Piacenza. Some dates differ between accounts. Marseille was reached in November or December 1347 by French accounts, but at the end of January 1348 by another. One account dates Gaza, Damascus and Aleppo to April, July and October 1347; another puts Gaza in April–May 1348 and Damascus in the summer of 1348. Mecca was infected by Hajj pilgrims in 1348 by one account, in 1349 by another. The plague was long thought to have entered Norway at Askøy and Bergen and spread from there, but deaths in Oslo suggest it arrived there first, in May or June 1349. One account has Clement VI stay in Avignon through the plague; another has him advised by Guy de Chauliac to shelter at Étoile-sur-Rhône. The ships' tracks drawn here are inferred from the ports they linked, and the shaded regions are hulls around documented outbreaks, not the true extent: some areas inside them were spared or lightly hit, and regional mortality varied widely. Death tolls for single cities are estimates.",
  "alt_sites": [
   {
    "at": [
@@ -561,7 +561,11 @@
     6.96,
     50.9384
    ],
-   "active": false
+   "active": false,
+   "entity": {
+    "name": "Cologne",
+    "wikidata": "Q365"
+   }
   },
   {
    "id": "o-vienna",
@@ -572,6 +576,20 @@
     48.2084
    ],
    "active": false
+  },
+  {
+   "id": "o-oslo",
+   "kind": "outbreak",
+   "label": "Oslo",
+   "at": [
+    10.739,
+    59.9133
+   ],
+   "active": false,
+   "entity": {
+    "name": "Oslo",
+    "wikidata": "Q585"
+   }
   },
   {
    "id": "o-bergen",
@@ -683,7 +701,7 @@
    "id": "horde-and-caffa",
    "title": "Plague in the Horde and at Caffa",
    "time": "1346",
-   "narrative": "Russian chronicles record a great pestilence in 1346 among the Tatars and the other peoples of the Golden Horde, in its towns on the lower Volga. That year Khan Jani Beg's army was besieging Caffa, the walled Genoese trading colony on the Crimean coast, and the disease broke out among the besiegers. The Piacenza notary Gabriele de' Mussi, writing soon afterwards, claimed the Tatars catapulted their dead over the walls; whether or not they did, rats and fleas could cross siege lines on their own, and the town was infected.",
+   "narrative": "In the spring and summer of 1346 plague was reported in most towns of the Golden Horde, among them its capital Sarai on the lower Volga, and a Russian source says it killed Tatars and other peoples all across the Horde. That year Khan Jani Beg's army was besieging Caffa, the walled Genoese trading colony on the Crimean coast, and the disease broke out among the besiegers. The Piacenza notary Gabriele de' Mussi, writing soon afterwards, claimed the Tatars catapulted their dead over the walls; whether or not they did, rats and fleas could cross siege lines on their own, and the town was infected.",
    "positions": {
     "horde-army": {
      "at": [
@@ -842,7 +860,7 @@
    "id": "constantinople",
    "title": "Ships carry it to Constantinople",
    "time": "Summer 1347",
-   "narrative": "Genoese merchants escaping the Black Sea took the infection with them, and by the summer of 1347 it had reached Constantinople. The co-emperor John VI Kantakouzenos lost his thirteen-year-old son Andronikos to it and later wrote an account modelled on Thucydides' plague of Athens, remarking that it travelled by ship from one sea city to the next. The first outbreak in the capital went on for about a year.",
+   "narrative": "Genoese merchants escaping the Black Sea took the infection with them, and by the summer of 1347 it had reached Constantinople. The emperor John VI Kantakouzenos lost his thirteen-year-old son Andronikos to it and later wrote an account modelled on Thucydides' plague of Athens, remarking that it travelled by ship from one sea city to the next. The first outbreak in the capital went on for about a year.",
    "positions": {
     "horde-army": {
      "state": "hidden"
@@ -866,6 +884,34 @@
       [
        31.5,
        42.4
+      ],
+      [
+       29.13,
+       41.23
+      ],
+      [
+       29.125,
+       41.21
+      ],
+      [
+       29.075,
+       41.15
+      ],
+      [
+       29.065,
+       41.12
+      ],
+      [
+       29.055,
+       41.085
+      ],
+      [
+       29.03,
+       41.05
+      ],
+      [
+       29.005,
+       41.015
       ],
       [
        29.023569,
@@ -1065,12 +1111,80 @@
        40.952441
       ],
       [
-       23.0,
-       36.2
+       28.4,
+       40.85
       ],
       [
-       17.0,
-       37.6
+       27.5,
+       40.82
+      ],
+      [
+       27.1,
+       40.5
+      ],
+      [
+       26.69,
+       40.375
+      ],
+      [
+       26.6,
+       40.32
+      ],
+      [
+       26.47,
+       40.22
+      ],
+      [
+       26.39,
+       40.15
+      ],
+      [
+       26.3,
+       40.09
+      ],
+      [
+       26.2,
+       40.02
+      ],
+      [
+       26.0,
+       39.9
+      ],
+      [
+       25.55,
+       39.45
+      ],
+      [
+       24.85,
+       38.35
+      ],
+      [
+       24.66,
+       38.05
+      ],
+      [
+       24.2,
+       37.65
+      ],
+      [
+       23.6,
+       37.0
+      ],
+      [
+       23.25,
+       36.3
+      ],
+      [
+       23.0,
+       35.95
+      ],
+      [
+       15.75,
+       37.75
+      ],
+      [
+       15.55,
+       38.0
       ],
       [
        15.622857,
@@ -1089,19 +1203,76 @@
        40.952441
       ],
       [
-       26.3,
-       39.6
+       28.4,
+       40.85
       ],
       [
        27.5,
-       34.0
+       40.82
+      ],
+      [
+       27.1,
+       40.5
+      ],
+      [
+       26.69,
+       40.375
+      ],
+      [
+       26.6,
+       40.32
+      ],
+      [
+       26.47,
+       40.22
+      ],
+      [
+       26.39,
+       40.15
+      ],
+      [
+       26.3,
+       40.09
+      ],
+      [
+       26.2,
+       40.02
+      ],
+      [
+       26.0,
+       39.9
+      ],
+      [
+       25.6,
+       39.3
+      ],
+      [
+       25.72,
+       38.55
+      ],
+      [
+       26.0,
+       37.9
+      ],
+      [
+       25.75,
+       37.35
+      ],
+      [
+       26.15,
+       36.7
+      ],
+      [
+       26.0,
+       36.2
       ],
       [
        29.8952,
        31.307118
       ]
      ],
-     "label": "slave ship"
+     "label": "slave ship",
+     "conjectural": true
     }
    ],
    "date": {
@@ -1381,7 +1552,7 @@
    "id": "italy-and-provence",
    "title": "Into Italy and up the Rhône",
    "time": "January–March 1348",
-   "narrative": "Galleys from the east reached Genoa and Venice in January 1348, but it was Pisa, struck a few weeks later, that opened the way into inland Tuscany. Towards the end of January a galley turned away from Italy brought the plague to Marseille, and it moved up the Rhône to Avignon, then the seat of the papacy. Pope Clement VI stayed in the city, and his physician Guy de Chauliac described two forms of the disease: a fever with coughing of blood, and the swellings in the armpit and groin.",
+   "narrative": "Galleys from the east reached Genoa and Venice in January 1348, but it was Pisa, struck a few weeks later, that opened the way into inland Tuscany. A Genoese plague ship, forced to leave its home port, had already brought the disease to Marseille at the end of 1347, and from there it spread along the coast and up the Rhône to Avignon, then the seat of the papacy, where the great dying began in January. Pope Clement VI stayed in the city, and his physician Guy de Chauliac described two forms of the disease: a fever with coughing of blood, and the swellings in the armpit and groin.",
    "positions": {
     "slave-ship": {
      "state": "hidden"
@@ -1394,8 +1565,8 @@
     },
     "marseille-galley": {
      "at": [
-      5.3778,
-      43.188482
+      5.278949,
+      43.242441
      ]
     }
    },
@@ -1433,11 +1604,27 @@
        43.4
       ],
       [
-       5.3778,
-       43.188482
+       6.5,
+       42.95
+      ],
+      [
+       6.2,
+       42.9
+      ],
+      [
+       5.85,
+       42.97
+      ],
+      [
+       5.4,
+       43.1
+      ],
+      [
+       5.278949,
+       43.242441
       ]
      ],
-     "label": "galley turned away",
+     "label": "ship turned away from Genoa",
      "conjectural": true
     }
    ],
@@ -1873,15 +2060,15 @@
    "id": "spring-1348",
    "title": "Tuscany, Tunis and the road to Paris",
    "time": "April–June 1348",
-   "narrative": "Through the spring of 1348 the plague swept Tuscany. Florence, home to perhaps 110,000 to 120,000 people a decade earlier, had about 50,000 by 1351, and Boccaccio set the storytellers of the Decameron in this year. In Siena the chronicler Agnolo di Tura wrote that he buried his five children himself. A ship from Sicily infected Tunis in April. By June the disease had crossed France to Paris and reached the ports of Aragon, and a ship had landed it at Melcombe in Dorset, its first foothold in England.",
+   "narrative": "Through the spring of 1348 the plague swept Tuscany. Florence, home to perhaps 110,000 to 120,000 people a decade earlier, had about 50,000 by 1351, and the storytellers of Boccaccio's Decameron shelter in a villa outside the city to escape this plague. In Siena the chronicler Agnolo di Tura wrote that he buried his five children himself. A ship from Sicily infected Tunis in April. By June the disease had crossed France to Paris and reached the ports of Aragon, and a ship had landed it at Melcombe in Dorset, its first foothold in England.",
    "positions": {
     "marseille-galley": {
      "state": "hidden"
     },
     "sicily-ship": {
      "at": [
-      10.293822,
-      36.914418
+      10.406144,
+      36.878446
      ]
     }
    },
@@ -1891,19 +2078,40 @@
      "type": "spread",
      "path": [
       [
-       15.462657,
-       38.103868
+       15.622857,
+       38.157827
       ],
       [
-       12.6,
-       37.6
+       15.55,
+       38.0
       ],
       [
-       10.293822,
-       36.914418
+       15.45,
+       37.3
+      ],
+      [
+       15.2,
+       36.55
+      ],
+      [
+       12.4,
+       37.3
+      ],
+      [
+       11.2,
+       37.25
+      ],
+      [
+       10.6,
+       37.0
+      ],
+      [
+       10.406144,
+       36.878446
       ]
      ],
-     "label": "ship from Sicily"
+     "label": "ship from Sicily",
+     "conjectural": true
     }
    ],
    "date": {
@@ -1986,6 +2194,10 @@
      "state": "infected"
     },
     "o-paris": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-bordeaux": {
      "active": true,
      "state": "infected"
     },
@@ -2148,12 +2360,60 @@
         42.5921
        ],
        [
-        2.2217,
-        42.8211
+        1.8085,
+        42.7345
        ],
        [
-        2.9671,
-        42.6965
+        -1.1844,
+        43.4696
+       ],
+       [
+        -2.1177,
+        43.9126
+       ],
+       [
+        -2.4956,
+        44.3819
+       ],
+       [
+        -2.5555,
+        45.1878
+       ],
+       [
+        0.8937,
+        49.9364
+       ],
+       [
+        2.0357,
+        50.2779
+       ],
+       [
+        2.8836,
+        50.2497
+       ],
+       [
+        4.2163,
+        49.6159
+       ],
+       [
+        7.3506,
+        43.2218
+       ],
+       [
+        6.9719,
+        42.4563
+       ],
+       [
+        6.4311,
+        42.0835
+       ],
+       [
+        5.3788,
+        41.8577
+       ],
+       [
+        3.4136,
+        42.3403
        ],
        [
         3.9791,
@@ -2224,52 +2484,8 @@
         43.5679
        ],
        [
-        7.245,
-        43.6671
-       ],
-       [
-        7.1509,
-        42.6737
-       ],
-       [
-        6.0498,
-        41.9451
-       ],
-       [
-        4.9382,
-        41.8945
-       ],
-       [
-        3.7263,
-        42.5178
-       ],
-       [
-        2.9219,
-        43.4846
-       ],
-       [
-        0.1991,
-        48.6137
-       ],
-       [
-        0.3378,
-        49.4353
-       ],
-       [
-        1.1607,
-        50.0675
-       ],
-       [
-        2.835,
-        50.257
-       ],
-       [
-        4.2107,
-        49.6215
-       ],
-       [
-        6.993,
-        44.2667
+        6.9802,
+        44.0736
        ],
        [
         7.0354,
@@ -2540,36 +2756,44 @@
       ],
       [
        [
-        1.5077,
-        48.2907
+        -1.7679,
+        44.3286
        ],
        [
-        1.1461,
-        48.8471
+        -1.9378,
+        45.0759
        ],
        [
-        1.4887,
-        49.4098
+        1.164,
+        49.4681
        ],
        [
-        2.3488,
-        49.6448
+        1.8912,
+        49.7965
        ],
        [
-        3.2089,
-        49.4098
+        2.7806,
+        49.8018
        ],
        [
-        3.5515,
-        48.8471
+        3.6805,
+        49.3201
        ],
        [
-        3.1899,
-        48.2907
+        3.783,
+        48.5662
        ],
        [
-        2.3488,
-        48.062
+        0.6698,
+        44.4088
+       ],
+       [
+        -0.1215,
+        43.9079
+       ],
+       [
+        -0.9173,
+        43.8818
        ]
       ],
       [
@@ -2615,7 +2839,7 @@
    "id": "autumn-1348",
    "title": "Cairo, Syria, Paris and London",
    "time": "July–December 1348",
-   "narrative": "In the second half of 1348 the plague reached Cairo, the largest city of the Mediterranean world. The boy sultan an-Nasir Hasan left the city, and between a third and two-fifths of its people died within eight months. Damascus was struck in July and Aleppo in October, and pilgrims carried it to Mecca. In the west Paris lost about half of its inhabitants, London was reached by the end of the year and Dublin earlier in the autumn. From Avignon, Clement VI condemned those who blamed the Jews, pointing out that Jews were dying too.",
+   "narrative": "In the second half of 1348 the plague reached Cairo, the largest city of the Mediterranean world. The boy sultan an-Nasir Hasan left the city, and between a third and two-fifths of its people died within eight months. Damascus was struck in the summer and Aleppo after it, and pilgrims on the Hajj carried it to Mecca. In the west Paris lost about half of its inhabitants, London was reached in the autumn, and the plague took hold in Dublin. From Avignon, Clement VI condemned those who blamed the Jews, pointing out that Jews were dying too.",
    "positions": {
     "sicily-ship": {
      "state": "hidden"
@@ -2692,10 +2916,6 @@
      "value_n": 200000
     },
     "o-mecca": {
-     "active": true,
-     "state": "infected"
-    },
-    "o-bordeaux": {
      "active": true,
      "state": "infected"
     },
@@ -3263,6 +3483,10 @@
       ],
       [
        [
+        31.2357,
+        29.253
+       ],
+       [
         30.5929,
         29.4832
        ],
@@ -3289,13 +3513,13 @@
        [
         31.8785,
         29.4832
-       ],
-       [
-        31.2357,
-        29.253
        ]
       ],
       [
+       [
+        37.2541,
+        37.1858
+       ],
        [
         38.0989,
         36.8424
@@ -3331,44 +3555,6 @@
        [
         36.3547,
         36.9451
-       ],
-       [
-        37.2541,
-        37.1858
-       ]
-      ],
-      [
-       [
-        -0.58,
-        44.0498
-       ],
-       [
-        -1.3616,
-        44.2789
-       ],
-       [
-        -1.6961,
-        44.8358
-       ],
-       [
-        -1.377,
-        45.3981
-       ],
-       [
-        -0.58,
-        45.6326
-       ],
-       [
-        0.217,
-        45.3981
-       ],
-       [
-        0.5361,
-        44.8358
-       ],
-       [
-        0.2016,
-        44.2789
        ]
       ],
       [
@@ -3448,7 +3634,7 @@
    "id": "german-lands",
    "title": "The German lands and the pogroms",
    "time": "January–June 1349",
-   "narrative": "In 1349 the epidemic spread across the German lands. Fear turned on the Jews, who were accused of poisoning wells: in Strasbourg about 2,000 were murdered in February, before the plague had even reached the town. Bands of flagellants went from town to town, whipping themselves in public penance. Vienna and the Rhineland were struck, and in England the disease worked north from the southern ports.",
+   "narrative": "In 1349 the epidemic spread across the German lands. Fear turned on the Jews, who were accused of poisoning wells: in Strasbourg about 2,000 were murdered in February, before the plague had even reached the town. Bands of flagellants went from town to town, whipping themselves in public penance. Vienna was struck in May, Oslo was probably reached by sea in May or June, and in England the disease worked north from the southern ports.",
    "notes": [
     {
      "at": [
@@ -3469,16 +3655,21 @@
    },
    "camera": {
     "center": [
-     6.0,
-     50.0
+     8.5,
+     52.5
     ],
-    "zoom": 4.0
+    "zoom": 3.7
    },
    "entities": [
     {
+     "name": "Oslo",
+     "wikidata": "Q585",
+     "role": "reached by May or June 1349"
+    },
+    {
      "name": "Strasbourg",
      "wikidata": "Q6602",
-     "role": "outbreak"
+     "role": "its Jews murdered, February 1349"
     },
     {
      "name": "Strasbourg massacre",
@@ -3492,15 +3683,11 @@
     }
    ],
    "features": {
-    "o-strasbourg": {
-     "active": true,
-     "state": "infected"
-    },
     "o-vienna": {
      "active": true,
      "state": "infected"
     },
-    "o-cologne": {
+    "o-oslo": {
      "active": true,
      "state": "infected"
     },
@@ -3523,6 +3710,9 @@
      "state": "recovered"
     },
     "o-paris": {
+     "state": "recovered"
+    },
+    "o-bordeaux": {
      "state": "recovered"
     },
     "o-melcombe": {
@@ -3707,52 +3897,6 @@
       ],
       [
        [
-        16.9456,
-        46.8234
-       ],
-       [
-        7.3249,
-        47.1745
-       ],
-       [
-        6.2472,
-        47.5545
-       ],
-       [
-        5.7708,
-        48.0052
-       ],
-       [
-        4.699,
-        51.1623
-       ],
-       [
-        5.6011,
-        52.1027
-       ],
-       [
-        7.3393,
-        52.3575
-       ],
-       [
-        17.3995,
-        49.4774
-       ],
-       [
-        18.3001,
-        48.8718
-       ],
-       [
-        18.5132,
-        48.0397
-       ],
-       [
-        17.9959,
-        47.2712
-       ]
-      ],
-      [
-       [
         2.0938,
         51.1296
        ],
@@ -3799,10 +3943,6 @@
       ],
       [
        [
-        -7.5986,
-        52.5278
-       ],
-       [
         -8.1885,
         53.3339
        ],
@@ -3829,9 +3969,51 @@
        [
         -6.2606,
         52.1983
+       ],
+       [
+        -7.5986,
+        52.5278
        ]
       ],
       [
+       [
+        8.4437,
+        59.8933
+       ],
+       [
+        9.0747,
+        60.717
+       ],
+       [
+        10.739,
+        61.0644
+       ],
+       [
+        12.4033,
+        60.717
+       ],
+       [
+        13.0343,
+        59.8933
+       ],
+       [
+        12.3236,
+        59.0896
+       ],
+       [
+        10.739,
+        58.7622
+       ],
+       [
+        9.1544,
+        59.0896
+       ]
+      ],
+      [
+       [
+        38.9566,
+        20.6063
+       ],
        [
         38.5897,
         21.418
@@ -3859,10 +4041,6 @@
        [
         39.8262,
         20.2714
-       ],
-       [
-        38.9566,
-        20.6063
        ]
       ],
       [
@@ -4066,6 +4244,40 @@
         49.8174,
         45.621
        ]
+      ],
+      [
+       [
+        14.6455,
+        48.1955
+       ],
+       [
+        15.1314,
+        49.0158
+       ],
+       [
+        16.3725,
+        49.3595
+       ],
+       [
+        17.6136,
+        49.0158
+       ],
+       [
+        18.0995,
+        48.1955
+       ],
+       [
+        17.5748,
+        47.3881
+       ],
+       [
+        16.3725,
+        47.0573
+       ],
+       [
+        15.1702,
+        47.3881
+       ]
       ]
      ],
      "intensity": 0.8
@@ -4075,48 +4287,70 @@
      "area": [
       [
        [
-        17.0727,
-        49.0819
+        17.2031,
+        47.6458
        ],
        [
-        17.6922,
-        48.6681
+        16.3725,
+        47.417
        ],
        [
-        17.8458,
-        48.0967
+        15.5419,
+        47.6458
        ],
        [
-        17.4947,
-        47.5665
+        15.1851,
+        48.2023
        ],
        [
-        16.4849,
-        47.2228
+        15.5235,
+        48.7649
        ],
        [
-        7.4556,
-        47.6153
+        16.3725,
+        48.9998
        ],
        [
-        6.9329,
-        47.7593
+        17.2215,
+        48.7649
        ],
        [
-        6.3847,
-        48.1899
+        17.5599,
+        48.2023
+       ]
+      ],
+      [
+       [
+        11.8367,
+        59.3491
        ],
        [
-        5.4079,
-        51.097
+        10.739,
+        59.1219
        ],
        [
-        6.0333,
-        51.7406
+        9.6413,
+        59.3491
        ],
        [
-        7.2184,
-        51.9141
+        9.1606,
+        59.9039
+       ],
+       [
+        9.6036,
+        60.4681
+       ],
+       [
+        10.739,
+        60.7047
+       ],
+       [
+        11.8744,
+        60.4681
+       ],
+       [
+        12.3174,
+        59.9039
        ]
       ]
      ],
@@ -4128,7 +4362,7 @@
    "id": "norway",
    "title": "A ship to Norway",
    "time": "July–December 1349",
-   "narrative": "In 1349 a ship arriving at Askøy, outside Bergen, brought the plague to Norway, and it spread from there into the country. In August the Jewish communities of Mainz and Cologne were destroyed. By the end of the year the disease was in Scotland, carried north from England, and it was moving on through the German and Low Countries towns.",
+   "narrative": "In late summer 1349, probably in August, a ship from England brought the plague to Bergen, and it spread north from there to Nidaros. The plague reached Strasbourg in July and spread from there towards Mainz and, by December, Cologne; in August the Jewish communities of Mainz and Cologne were destroyed. By the end of the year the disease was in Scotland, and it was moving on through the German and Low Countries towns.",
    "positions": {
     "bergen-ship": {
      "at": [
@@ -4143,8 +4377,12 @@
      "type": "spread",
      "path": [
       [
-       0.739135,
-       51.327536
+       1.1,
+       51.5
+      ],
+      [
+       2.0,
+       52.1
       ],
       [
        2.5,
@@ -4159,7 +4397,7 @@
        60.466246
       ]
      ],
-     "label": "a ship, perhaps from England",
+     "label": "ship from England",
      "conjectural": true
     }
    ],
@@ -4182,7 +4420,17 @@
     {
      "name": "Bergen",
      "wikidata": "Q26793",
-     "role": "first Norwegian outbreak"
+     "role": "plague ship from England"
+    },
+    {
+     "name": "Strasbourg",
+     "wikidata": "Q6602",
+     "role": "outbreak"
+    },
+    {
+     "name": "Cologne",
+     "wikidata": "Q365",
+     "role": "reached in December 1349"
     },
     {
      "name": "Kingdom of Norway",
@@ -4192,6 +4440,14 @@
    ],
    "features": {
     "o-bergen": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-strasbourg": {
+     "active": true,
+     "state": "infected"
+    },
+    "o-cologne": {
      "active": true,
      "state": "infected"
     },
@@ -4205,9 +4461,6 @@
      "state": "recovered"
     },
     "o-mecca": {
-     "state": "recovered"
-    },
-    "o-bordeaux": {
      "state": "recovered"
     },
     "o-london": {
@@ -4475,36 +4728,44 @@
       ],
       [
        [
-        2.9968,
-        60.374
+        4.5515,
+        61.7836
        ],
        [
-        3.6363,
-        61.1978
+        11.9416,
+        61.2252
        ],
        [
-        5.3259,
-        61.5454
+        12.875,
+        60.8919
        ],
        [
-        7.0155,
-        61.1978
+        13.5852,
+        60.1334
        ],
        [
-        7.655,
-        60.374
+        13.0337,
+        59.0685
        ],
        [
-        6.9331,
-        59.5704
+        11.2194,
+        58.4957
        ],
        [
-        5.3259,
-        59.2432
+        4.9481,
+        58.9682
        ],
        [
-        3.7187,
-        59.5704
+        3.457,
+        59.3037
+       ],
+       [
+        2.4283,
+        60.2754
+       ],
+       [
+        2.7541,
+        61.0951
        ]
       ],
       [
@@ -4797,9 +5058,47 @@
      "area": [
       [
        [
-        6.9275,
-        60.3847
+        5.4854,
+        51.2871
        ],
+       [
+        6.314,
+        51.8418
+       ],
+       [
+        7.2371,
+        51.9124
+       ],
+       [
+        8.2608,
+        51.4994
+       ],
+       [
+        9.2461,
+        48.5867
+       ],
+       [
+        8.9906,
+        48.0382
+       ],
+       [
+        8.583,
+        47.7657
+       ],
+       [
+        7.482,
+        47.6118
+       ],
+       [
+        6.5312,
+        48.0185
+       ],
+       [
+        5.435,
+        50.7137
+       ]
+      ],
+      [
        [
         6.4394,
         59.83
@@ -4827,6 +5126,10 @@
        [
         6.4784,
         60.949
+       ],
+       [
+        6.9275,
+        60.3847
        ]
       ]
      ],
@@ -4889,13 +5192,10 @@
      "active": true,
      "state": "infected"
     },
-    "o-strasbourg": {
-     "state": "recovered"
-    },
     "o-vienna": {
      "state": "recovered"
     },
-    "o-cologne": {
+    "o-oslo": {
      "state": "recovered"
     },
     "reached": {
@@ -5203,36 +5503,44 @@
       ],
       [
        [
-        2.9968,
-        60.374
+        4.5515,
+        61.7836
        ],
        [
-        3.6363,
-        61.1978
+        11.9416,
+        61.2252
        ],
        [
-        5.3259,
-        61.5454
+        12.875,
+        60.8919
        ],
        [
-        7.0155,
-        61.1978
+        13.5852,
+        60.1334
        ],
        [
-        7.655,
-        60.374
+        13.0337,
+        59.0685
        ],
        [
-        6.9331,
-        59.5704
+        11.2194,
+        58.4957
        ],
        [
-        5.3259,
-        59.2432
+        4.9481,
+        58.9682
        ],
        [
-        3.7187,
-        59.5704
+        3.457,
+        59.3037
+       ],
+       [
+        2.4283,
+        60.2754
+       ],
+       [
+        2.7541,
+        61.0951
        ]
       ],
       [
@@ -5578,7 +5886,7 @@
    "id": "counting",
    "title": "Counting the dead",
    "time": "1351",
-   "narrative": "By 1351 the first wave had passed through most of western Europe. Agents of Clement VI were said to have counted 23,840,000 dead in Christian Europe, about a third of its people, though modern estimates run from a quarter to well over half. Sixty large and 150 smaller Jewish communities had been destroyed, and many survivors moved east to Poland, where King Casimir the Great received them.",
+   "narrative": "By 1351 the first wave had passed through most of western Europe. The historian Robert Gottfried writes that agents of Clement VI counted 23,840,000 dead in Christian Europe, which he reckons at 31 per cent of a population of about 75 million; other estimates run from a quarter to well over half. Sixty large and 150 smaller Jewish communities had been destroyed, and many survivors moved east to Poland, where King Casimir the Great received them.",
    "date": {
     "year": 1351
    },
@@ -5598,6 +5906,12 @@
    ],
    "features": {
     "o-bergen": {
+     "state": "recovered"
+    },
+    "o-strasbourg": {
+     "state": "recovered"
+    },
+    "o-cologne": {
      "state": "recovered"
     },
     "reached": {
@@ -5905,36 +6219,44 @@
       ],
       [
        [
-        2.9968,
-        60.374
+        4.5515,
+        61.7836
        ],
        [
-        3.6363,
-        61.1978
+        11.9416,
+        61.2252
        ],
        [
-        5.3259,
-        61.5454
+        12.875,
+        60.8919
        ],
        [
-        7.0155,
-        61.1978
+        13.5852,
+        60.1334
        ],
        [
-        7.655,
-        60.374
+        13.0337,
+        59.0685
        ],
        [
-        6.9331,
-        59.5704
+        11.2194,
+        58.4957
        ],
        [
-        5.3259,
-        59.2432
+        4.9481,
+        58.9682
        ],
        [
-        3.7187,
-        59.5704
+        3.457,
+        59.3037
+       ],
+       [
+        2.4283,
+        60.2754
+       ],
+       [
+        2.7541,
+        61.0951
        ]
       ],
       [
@@ -6231,7 +6553,7 @@
    "id": "pskov-novgorod",
    "title": "Pskov and Novgorod",
    "time": "1352",
-   "narrative": "In 1352 the plague reached the Russian lands from the west, striking Pskov and then Novgorod, the great trading republic whose market linked the Baltic to the Russian interior. Contemporary accounts describe a toll in the Russian towns much like that in western Europe.",
+   "narrative": "In 1352 the plague reached the Russian lands from the west, striking Pskov and then Novgorod, the trading republic that was the easternmost post of the Hanseatic League's trade. Contemporary accounts describe a toll in the Russian towns much like that in western Europe.",
    "date": {
     "year": 1352
    },
@@ -6585,36 +6907,44 @@
       ],
       [
        [
-        2.9968,
-        60.374
+        4.5515,
+        61.7836
        ],
        [
-        3.6363,
-        61.1978
+        11.9416,
+        61.2252
        ],
        [
-        5.3259,
-        61.5454
+        12.875,
+        60.8919
        ],
        [
-        7.0155,
-        61.1978
+        13.5852,
+        60.1334
        ],
        [
-        7.655,
-        60.374
+        13.0337,
+        59.0685
        ],
        [
-        6.9331,
-        59.5704
+        11.2194,
+        58.4957
        ],
        [
-        5.3259,
-        59.2432
+        4.9481,
+        58.9682
        ],
        [
-        3.7187,
-        59.5704
+        3.457,
+        59.3037
+       ],
+       [
+        2.4283,
+        60.2754
+       ],
+       [
+        2.7541,
+        61.0951
        ]
       ],
       [
@@ -7343,36 +7673,44 @@
       ],
       [
        [
-        2.9968,
-        60.374
+        4.5515,
+        61.7836
        ],
        [
-        3.6363,
-        61.1978
+        11.9416,
+        61.2252
        ],
        [
-        5.3259,
-        61.5454
+        12.875,
+        60.8919
        ],
        [
-        7.0155,
-        61.1978
+        13.5852,
+        60.1334
        ],
        [
-        7.655,
-        60.374
+        13.0337,
+        59.0685
        ],
        [
-        6.9331,
-        59.5704
+        11.2194,
+        58.4957
        ],
        [
-        5.3259,
-        59.2432
+        4.9481,
+        58.9682
        ],
        [
-        3.7187,
-        59.5704
+        3.457,
+        59.3037
+       ],
+       [
+        2.4283,
+        60.2754
+       ],
+       [
+        2.7541,
+        61.0951
        ]
       ],
       [

@@ -9,9 +9,9 @@
  "title": "Battle of Blenheim",
  "date_label": "13 August 1704",
  "year": 1704,
- "intro": "On 13 August 1704 the Duke of Marlborough and Prince Eugene of Savoy attacked a Franco-Bavarian army\n        on the north bank of the Danube, near the village of Blindheim in Bavaria. Tallard, Marsin and the Elector\n        Maximilian II Emanuel held a strong six-kilometre front behind the marshy Nebel stream, from the Danube to the\n        wooded hills beyond Lutzingen, with the Allies slightly fewer in men and facing more guns. The Allies marched\n        in from the east that morning; Cutts pinned Tallard's garrison in Blindheim, Eugene held the Elector and Marsin\n        at Lutzingen, and Marlborough crossed the stream and broke the weakened centre with a late cavalry charge.\n        The victory saved Vienna and knocked Bavaria out of the War of the Spanish Succession.",
+ "intro": "On 13 August 1704 the Duke of Marlborough and Prince Eugene of Savoy attacked a Franco-Bavarian army\n        on the north bank of the Danube, near the village of Blindheim in Bavaria. Tallard, Marsin and the Elector\n        Maximilian II Emanuel held a strong front of nearly six kilometres behind the marshy Nebel stream, from the Danube to the\n        wooded hills beyond Lutzingen, with the Allies slightly fewer in men and facing more guns. The Allies marched\n        in from the east that morning; Cutts pinned Tallard's garrison in Blindheim, Eugene held the Elector and Marsin\n        at Lutzingen, and Marlborough crossed the stream and broke the weakened centre with a late cavalry charge.\n        The victory saved Vienna and knocked Bavaria out of the War of the Spanish Succession.",
  "outcome": "Decisive Grand Alliance victory: Tallard captured, Blindheim garrison surrendered, Bavaria knocked out of the war.",
- "uncertainty": "The Nebel east of Unterglauheim follows an OpenStreetMap stream; its west course is schematic. The\n        exact frontages of brigades and squadrons are reconstructed from the Wikipedia order\n        of battle rather than surveyed, so the unit placements and sizes are conjectural. Timings of the attacks at\n        Lutzingen and Oberglauheim are given only loosely in the sources, so those steps use approximate times, and\n        the order of the second and third attacks at Lutzingen is simplified.",
+ "uncertainty": "The course of the Nebel west of Unterglauheim is approximate, and the Danube follows its modern\n        bed. The frontages of brigades and squadrons are reconstructed from the recorded deployment rather than\n        surveyed, so unit placements and sizes are conjectural. The times of Eugene's attacks at Lutzingen and of the\n        fight for Oberglauheim are known only loosely and are approximate. The battle's wider weight is disputed: the\n        British historian Sir Edward Creasy counted it among history's pivotal battles, without which Europe might\n        have suffered lasting French conquest, while the military historian John A. Lynn finds that claim unjustified,\n        since Louis XIV sought only a favourable peace, not the domination of Europe.",
  "sources": [
   {
    "title": "Battle of Blenheim — Wikipedia",
@@ -566,6 +566,65 @@
    ]
   },
   {
+   "id": "danube",
+   "kind": "river",
+   "label": "Danube",
+   "line": [
+    [
+     10.54771,
+     48.59116
+    ],
+    [
+     10.55228,
+     48.59392
+    ],
+    [
+     10.5604,
+     48.59688
+    ],
+    [
+     10.57703,
+     48.60125
+    ],
+    [
+     10.58281,
+     48.60326
+    ],
+    [
+     10.58508,
+     48.60349
+    ],
+    [
+     10.62076,
+     48.61328
+    ],
+    [
+     10.62522,
+     48.615
+    ],
+    [
+     10.63071,
+     48.61756
+    ],
+    [
+     10.63859,
+     48.62183
+    ],
+    [
+     10.6433,
+     48.62483
+    ],
+    [
+     10.64904,
+     48.62866
+    ],
+    [
+     10.65561,
+     48.63491
+    ]
+   ]
+  },
+  {
    "id": "woods",
    "kind": "woods",
    "label": "Wooded hills",
@@ -675,7 +734,7 @@
    "id": "approach",
    "title": "The Allies march in from the east",
    "time": "02:00 to 06:00",
-   "narrative": "Forty squadrons of Allied cavalry leave camp at 02:00, and at 03:00 the main army follows in eight columns across the Kessel. By about 06:00 the head of the march reaches Schwenningen, three kilometres from Blindheim, where troops who held the village overnight form a ninth column. Marlborough and Eugene agree the plan: Marlborough, with 36,000 men, will take on Tallard, while Eugene's 16,000 will hold Marsin and the Elector. Tallard, fooled by prisoners' tales, believes the Allies are about to withdraw.",
+   "narrative": "Forty squadrons of Allied cavalry leave camp at 02:00, and at 03:00 the main army follows in eight columns across the Kessel. By about 06:00 the head of the march reaches Schwenningen, three kilometres from Blindheim, where troops who held the village overnight form a ninth column. Marlborough and Eugene agree the plan: Marlborough, with 36,000 men, will take on Tallard, while Eugene's 16,000 attack Marsin and the Elector hard enough that they cannot help him. Tallard, fooled by prisoners' tales, believes the Allies are about to withdraw.",
    "positions": {
     "al-cutts": {
      "at": [
@@ -902,7 +961,7 @@
    "id": "deploy",
    "title": "Both armies take position",
    "time": "08:00 to 11:00",
-   "narrative": "Signal guns recall the French foragers and the army forms behind the Nebel. Maffei holds Lutzingen with five Bavarian battalions and sixteen guns, Rozel's seven French battalions stand in the woods beside it, and cavalry fill the gap to Oberglauheim, packed with fourteen battalions under Blainville. Tallard draws his horse up between that village and Blindheim, where Clérambault holds nine battalions. The Allies form beyond the stream, taking cannon fire for hours; many of their generals doubt the attack can succeed.",
+   "narrative": "Signal guns recall the French foragers and the army forms behind the Nebel. Maffei holds Lutzingen with five Bavarian battalions and sixteen guns, Rozel's seven French battalions stand in the woods beside it, and cavalry fill the gap to Oberglauheim, packed with fourteen battalions under Blainville. Tallard draws his horse up between that village and Blindheim, where Clérambault holds nine battalions. The Allies form beyond the stream, taking cannon fire for hours; many of their generals are hesitant to attack so strong a position.",
    "positions": {
     "fb-lutz-rozel": {
      "at": [
@@ -1207,7 +1266,7 @@
    "id": "cutts1",
    "title": "Cutts's first assault on Blindheim",
    "time": "13:00",
-   "narrative": "By 10:00 Cutts has cleared two mills on the stream and sits in front of Blindheim under a six-gun battery. At 13:00 Rowe's brigade advances silently across about 150 metres. The French hold their fire until thirty metres and then deliver a deadly volley; Rowe falls mortally wounded. Small parties break in but are thrown out, and the Gens d'Armes ride down on the exposed flank until Wilkes's Hessians stand firm and drive them off.",
+   "narrative": "By 10:00 Cutts has cleared two mills on the stream and sits in front of Blindheim under a six-gun battery. At 13:00 Rowe's brigade advances silently across about 150 metres; Rowe has ordered his men not to fire until he strikes the palisades with his sword. At thirty metres the French deliver a deadly volley, and as Rowe steps forward to give the signal he falls mortally wounded. Small parties break in but are thrown out, and the Gens d'Armes ride down on the exposed flank until Wilkes's Hessians stand firm and drive them off.",
    "positions": {
     "al-cutts": {
      "at": [
@@ -1240,8 +1299,8 @@
    "notes": [
     {
      "at": [
-      10.624891,
-      48.63468
+      10.620127,
+      48.6336
      ],
      "text": "Rowe falls at the palisades",
      "kind": "death"
@@ -1252,7 +1311,7 @@
    "id": "cutts2",
    "title": "The village is crammed with men",
    "time": "Early afternoon",
-   "narrative": "The Allies rally and storm again, and again fail. The repeated blows panic Clérambault, who without asking Tallard orders his reserve battalions into Blindheim. The village fills so tightly that, in one French officer's words, the men could not even fire, and the garrison loses the power to move. Marlborough sees the mistake and cancels a third assault: Cutts is merely to contain the village, and no more than 5,000 Allies hold twice that number of French in place.",
+   "narrative": "The Allies rally and storm again, and again fail. The repeated blows panic Clérambault, who without asking Tallard orders his reserve battalions into Blindheim. The village fills so tightly that, in the words of Mérode-Westerloo, who commanded Tallard's Flemish troops, the men could not even fire, let alone receive or carry out orders. Marlborough sees the mistake and cancels a third assault: Cutts is merely to contain the village, and no more than 5,000 Allies hold twice that number of French in place.",
    "positions": {
     "fb-blen-res": {
      "at": [
@@ -1417,21 +1476,21 @@
   },
   {
    "id": "lutz2",
-   "title": "Eugene is repulsed again and again",
+   "title": "Eugene is repulsed again",
    "time": "c. 14:00 to 16:00",
-   "narrative": "Eugene rallies his men near Schwennenbach, well behind their start line, and tries a second time, led by the Duke of Württemberg-Teck's second-line squadrons and Anhalt-Dessau's foot. Caught again in the crossfire from the guns at Lutzingen and Oberglauheim, they fall back across the stream. A third effort fares no better, and by mid-afternoon his wing has been driven back to the woods and mauled, though it still pins the Elector's and Marsin's troops.",
+   "narrative": "Eugene rallies his men near Schwennenbach, well behind their start line, and tries a second time, led by the Duke of Württemberg-Teck's second-line squadrons and Anhalt-Dessau's foot. Caught again in the crossfire from the guns at Lutzingen and Oberglauheim, they fall back across the stream. By 16:00 his battered wing needs time to reorganise, though it still keeps the Elector and Marsin too hard pressed to help Tallard.",
    "positions": {
     "al-eugene-inf": {
      "at": [
-      10.541179,
-      48.656713
+      10.547304,
+      48.662109
      ],
      "state": "wavering"
     },
     "al-eugene-cav": {
      "at": [
-      10.554791,
-      48.656263
+      10.570444,
+      48.663008
      ],
      "state": "wavering"
     },
@@ -1452,8 +1511,8 @@
        48.64772
       ],
       [
-       10.541179,
-       48.656713
+       10.547304,
+       48.662109
       ]
      ]
     },
@@ -1466,8 +1525,8 @@
        48.649203
       ],
       [
-       10.554791,
-       48.656263
+       10.570444,
+       48.663008
       ]
      ]
     }
@@ -1478,14 +1537,14 @@
       10.545943,
       48.654015
      ],
-     "text": "Third attack thrown back",
+     "text": "Second attack thrown back",
      "kind": "clash"
     }
    ],
    "camera": {
     "center": [
-     10.55411,
-     48.652666
+     10.555471,
+     48.654465
     ],
     "zoom": 14
    }
@@ -1505,23 +1564,23 @@
     },
     "al-churchill": {
      "at": [
-      10.605835,
-      48.645022
+      10.605195,
+      48.641595
      ],
      "width": 800,
      "frame": true
     },
     "al-cavalry": {
      "at": [
-      10.60039,
-      48.649968
+      10.602622,
+      48.643925
      ],
      "frame": true
     },
     "al-lumley": {
      "at": [
-      10.615363,
-      48.643223
+      10.611933,
+      48.638403
      ],
      "frame": true
     },
@@ -1569,8 +1628,8 @@
        48.654465
       ],
       [
-       10.605835,
-       48.645022
+       10.605195,
+       48.641595
       ]
      ]
     },
@@ -1583,8 +1642,8 @@
        48.658961
       ],
       [
-       10.60039,
-       48.649968
+       10.602622,
+       48.643925
       ]
      ]
     },
@@ -1597,8 +1656,8 @@
        48.649518
       ],
       [
-       10.615363,
-       48.643223
+       10.611933,
+       48.638403
       ]
      ]
     }
@@ -1618,7 +1677,7 @@
    "id": "oberglau",
    "title": "Disaster at Oberglauheim",
    "time": "Mid-afternoon",
-   "narrative": "Before the centre can strike, Oberglauheim must be secured. Count Horn sends Holstein-Beck to take it, but his two Dutch brigades are cut down by French and Irish troops and he is captured, badly wounded. The Danes are driven back over the stream. Seeing the Allied army about to be split, Marsin turns his cavalry from Eugene toward the open flank of Churchill's infantry drawn up before Unterglauheim. The battle hangs in the balance.",
+   "narrative": "The Danish cavalry, harassed by Marsin's infantry, is driven back over the stream, and before the centre can strike, Oberglauheim must be secured. Count Horn sends Holstein-Beck to take it, but his two Dutch brigades are cut down by French and Irish troops and he is captured, badly wounded. Seeing the Allied army about to be split, Marsin turns his cavalry from Eugene toward the open flank of Churchill's infantry drawn up before Unterglauheim. The battle hangs in the balance.",
    "positions": {
     "al-horn": {
      "at": [
@@ -1761,7 +1820,7 @@
    "id": "reply",
    "title": "Marlborough answers the threat",
    "time": "c. 16:00",
-   "narrative": "Marlborough crosses on a makeshift bridge to take charge. He orders Hulsen's Hanoverians up to support the Dutch, brings forward a nine-gun battery and asks Eugene for Fugger's Imperial cuirassiers. Eugene sends them despite his own troubles. Marsin must change front, and Fugger charges at a favourable angle and throws his squadrons back in disorder. The Allied foot then push the French and Irish into Oberglauheim, penned there for the rest of the day, while Marlborough completes his line.",
+   "narrative": "Marlborough crosses on a makeshift bridge to take charge. He orders Hulsen's Hanoverians up to support the Dutch, brings forward a nine-gun battery and asks Eugene for Fugger's Imperial cuirassiers. Eugene sends them despite his own troubles. Marsin must change front, and Fugger charges at a favourable angle and throws his squadrons back in disorder. The Allied foot then push the French and Irish back into Oberglauheim, so that they cannot again threaten Churchill's flank as he moves against Tallard.",
    "positions": {
     "fb-marsin": {
      "at": [
@@ -1784,10 +1843,6 @@
      "state": "engaged"
     },
     "al-cavalry": {
-     "at": [
-      10.60039,
-      48.649069
-     ],
      "state": "ready"
     }
    },
@@ -1857,7 +1912,7 @@
    "id": "charge",
    "title": "The charge in the centre",
    "time": "Just after 17:00",
-   "narrative": "By now much of the Franco-Bavarian army is bottled up in Blindheim and Oberglauheim. In the centre Marlborough has about 81 squadrons and 18 battalions against Tallard's 64 squadrons and nine raw battalions. He puts his horse in front of the foot and sends them forward. Tallard's tired, unsupported cavalry first push the first line back, but the second line, brought up by Bülow and Bothmer, drives through the middle.",
+   "narrative": "By now much of the Franco-Bavarian army is bottled up in Blindheim and Oberglauheim. In the centre Marlborough has about 81 squadrons and 18 battalions against Tallard's 64 squadrons and nine raw battalions. His two lines of horse now stand in front of the foot. Tallard's tired, unsupported cavalry push the Allied first line back onto its infantry, but Marlborough orders the second line, under Bülow and Bothmer, forward, and it drives through the centre.",
    "positions": {
     "al-cavalry": {
      "at": [
@@ -1917,8 +1972,8 @@
      "type": "charge",
      "path": [
       [
-       10.60039,
-       48.649069
+       10.602622,
+       48.643925
       ],
       [
        10.600907,
@@ -1942,14 +1997,15 @@
    "id": "rout",
    "title": "Tallard's army breaks",
    "time": "Evening",
-   "narrative": "Tallard's cavalry flees toward Höchstädt and the Danube, where more than 3,000 horse are said to drown. The nine French battalions left on the open plain are overwhelmed by close-range gunfire and platoon volleys, and Tallard himself is taken prisoner. At Lutzingen Eugene's Prussians at last storm the Bavarian battery. With the centre gone, Marsin and the Elector give up their wings and fall back.",
+   "narrative": "Tallard's cavalry flees toward Höchstädt, but most never reach the town and plunge into the Danube, where over 3,000 French horsemen drown. The nine French battalions left on the open plain are overwhelmed by close-range gunfire and platoon volleys, and Tallard himself is taken prisoner. At Lutzingen, after his Imperial cavalry fails a third time, Eugene leads the Prussian and Danish foot forward himself, and the Prussians at last storm the Bavarian battery. With the centre gone, Marsin and the Elector give up their wings and fall back.",
    "positions": {
     "fb-tallard-cav": {
      "at": [
-      10.594945,
-      48.618941
+      10.590862,
+      48.608599
      ],
      "facing": 180,
+     "width": 800,
      "state": "routed"
     },
     "fb-tallard-inf": {
@@ -1998,8 +2054,8 @@
        48.641424
       ],
       [
-       10.594945,
-       48.618941
+       10.590862,
+       48.608599
       ]
      ]
     },
@@ -2050,8 +2106,8 @@
      "type": "attack",
      "path": [
       [
-       10.541179,
-       48.656713
+       10.547304,
+       48.662109
       ],
       [
        10.541179,
@@ -2063,10 +2119,10 @@
    "notes": [
     {
      "at": [
-      10.594945,
-      48.616693
+      10.590862,
+      48.605542
      ],
-     "text": "Over 3,000 French horse drown",
+     "text": "Over 3,000 French horsemen drown",
      "kind": "death"
     }
    ]
@@ -2075,7 +2131,7 @@
    "id": "surrender",
    "title": "Blindheim surrenders",
    "time": "Evening to night, 13 August",
-   "narrative": "The troops crowded into Blindheim are cut off and surrounded. After failing to break out, they lay down their arms in the night. The day leaves the Franco-Bavarian army shattered, with its commander captured and Bavaria soon to be lost to the Elector.",
+   "narrative": "On Marlborough's order Churchill sends more infantry to storm Blindheim, and hand-to-hand fighting drives the French back toward the walled churchyard as cottages burn. Cut off and assailed from every side by Cutts, Churchill and Orkney, the garrison begins to yield when Orkney, attacking from the rear, beats a parley. By 21:00 the Marquis de Blanzac accepts defeat, and some 10,000 French infantry lay down their arms. The day leaves the Franco-Bavarian army shattered, with its commander captured and Bavaria soon to be lost to the Elector.",
    "positions": {
     "fb-blenheim": {
      "state": "captured",
@@ -2087,10 +2143,21 @@
     },
     "al-churchill": {
      "at": [
-      10.611279,
-      48.639176
+      10.613403,
+      48.633789
      ],
-     "state": "ready"
+     "facing": 120,
+     "width": 500,
+     "state": "engaged"
+    },
+    "al-orkney": {
+     "at": [
+      10.615676,
+      48.629185
+     ],
+     "facing": 30,
+     "width": 500,
+     "state": "engaged"
     },
     "fb-oberglau": {
      "state": "wavering"
@@ -2099,15 +2166,29 @@
    "moves": [
     {
      "unit": "al-churchill",
-     "type": "advance",
+     "type": "attack",
      "path": [
       [
-       10.605835,
-       48.645022
+       10.605195,
+       48.641595
       ],
       [
-       10.611279,
-       48.639176
+       10.613403,
+       48.633789
+      ]
+     ]
+    },
+    {
+     "unit": "al-orkney",
+     "type": "attack",
+     "path": [
+      [
+       10.594945,
+       48.645921
+      ],
+      [
+       10.615676,
+       48.629185
       ]
      ]
     }

@@ -9,9 +9,9 @@
  "title": "Battle of Kadesh",
  "date_label": "May 1274 BC",
  "year": -1274,
- "intro": "In the fifth year of his reign Ramesses II led an Egyptian army north to challenge Hittite power in Syria, aiming at the strongly held town of Kadesh on the Orontes. It was one of the largest chariot battles of the ancient world, and it is unusually well documented because both sides left records. Misled by two planted informants, the pharaoh pushed ahead of most of his army and was struck by the Hittite chariots of Muwatalli II while his divisions were spread out along the road. The Egyptians rallied, and the battle ended undecided.",
- "outcome": "Inconclusive: Ramesses rallied and held the field, but Kadesh stayed Hittite; both kings claimed victory.",
- "uncertainty": "Unit sizes and every field position are reconstructed from the Egyptian Poem and Bulletin, whose account is partisan. The ford, camp, hidden Hittite lines and the timing of arrivals are placed conjecturally. Army strengths are infobox figures with wide ranges.",
+ "intro": "In the fifth year of his reign Ramesses II led an Egyptian army north to challenge Hittite power in Syria, aiming at the strongly held town of Kadesh on the Orontes. It is believed to be the largest battle ever fought with chariots, and it is unusually well documented: both sides left records, though almost all the evidence is Egyptian. Misled by two planted informants, the pharaoh pushed ahead of most of his army and was struck by the Hittite chariots of Muwatalli II while his divisions were spread out along the road. The Egyptians rallied, and the battle ended undecided.",
+ "outcome": "Inconclusive: Ramesses rallied and drove off the Hittite chariots, but Kadesh stayed Hittite; both kings claimed victory.",
+ "uncertainty": "The date of May 1274 BC follows the standard (low) Egyptian chronology; the high chronology puts the battle about 20 years earlier. Almost all the evidence is Egyptian, chiefly the Poem and the Bulletin, and Ramesses' version is recognised as bombastic; Hittite records say he left Kadesh in defeat. Every field position is a reconstruction: the Hittite crossing, the camp, the hidden Hittite lines, the Ne'arin's line of approach and the timing of the arrivals are placed conjecturally. The size of the armies is uncertain. Healy reckons the Egyptian chariots at no fewer than 2,000, assuming about 500 to each division. Figures given without a named authority put the Egyptians at 16,000 infantry and 2,000 chariots and the Hittites at 2,500 chariots and 15,000 to 40,000 infantry, while another estimate puts all the chariots in the battle at 5,000 to 6,000, more than those figures add up to. A loss of about 2,000 Hittite chariots is likewise given without a named authority.",
  "sources": [
   {
    "title": "Battle of Kadesh - Wikipedia",
@@ -35,7 +35,7 @@
      "role": "pharaoh"
     }
    ],
-   "strength": "16,000 infantry, 2,000 chariots",
+   "strength": "At least 2,000 chariots by Healy's estimate; infantry numbers uncertain",
    "losses": "Unknown, presumed heavy"
   },
   {
@@ -53,8 +53,8 @@
      "role": "king of Hatti"
     }
    ],
-   "strength": "2,500 chariots, 15,000-40,000 infantry (not engaged)",
-   "losses": "Unknown; about 2,000 chariots destroyed"
+   "strength": "Uncertain; chariots plus a large infantry force that was not engaged",
+   "losses": "Unknown; many drowned in the Orontes, and at least two of Muwatalli's brothers were killed"
   }
  ],
  "units": [
@@ -62,8 +62,7 @@
    "id": "amun",
    "side": "egypt",
    "kind": "infantry",
-   "label": "Division of Amun",
-   "strength": "c. 5,000"
+   "label": "Division of Amun"
   },
   {
    "id": "pharaoh",
@@ -105,8 +104,7 @@
    "id": "hitt-chariots",
    "side": "hatti",
    "kind": "chariots",
-   "label": "Hittite chariot corps",
-   "strength": "c. 2,500"
+   "label": "Hittite chariot corps"
   },
   {
    "id": "hitt-reserve",
@@ -251,10 +249,10 @@
   {
    "id": "ford",
    "kind": "site",
-   "label": "Ford",
+   "label": "Hittite crossing (approx.)",
    "at": [
-    36.527214,
-    34.536786
+    36.524484,
+    34.548477
    ],
    "conjectural": true
   },
@@ -402,19 +400,18 @@
    "id": "march",
    "title": "Four divisions march on Kadesh",
    "time": "Spring, year 5 of Ramesses II",
-   "narrative": "Ramesses II leaves Egypt in the spring of his fifth year and moves up the Canaanite coast and inland toward the Orontes valley. His army marches in four divisions named for Amun, Re, Ptah and Seth, with the Amun division and the king at the head and the others strung out behind. A further contingent, the Ne'arin, has been left in Amurru to guard the port of Sumur. The king's goal is the Hittite-aligned town of Kadesh, which blocks the road into Syria.",
+   "narrative": "Ramesses II leaves Egypt in the spring of his fifth year and moves up the Canaanite coast and inland toward the Orontes valley. His army marches in four divisions named for Amun, Re, Ptah and Seth, with the Amun division and the king at the head and the others strung out behind. A further contingent, the Ne'arin, has been left in Amurru to guard the port of Sumur. The king's goal is the Hittite-aligned town of Kadesh, which with Amurru is the prize in dispute.",
    "positions": {
     "amun": {
      "at": [
       36.499914,
-      34.472035
+      34.458545
      ],
      "facing": 0,
      "width": 260,
      "depth": 90,
      "shape": "column",
      "state": "ready",
-     "strength_n": 5000,
      "frame": true
     },
     "pharaoh": {
@@ -423,47 +420,45 @@
     "re": {
      "at": [
       36.499914,
-      34.454048
+      34.440558
      ],
      "facing": 0,
      "width": 260,
      "depth": 90,
-     "shape": "column",
-     "strength_n": 5000
+     "shape": "column"
     },
     "ptah": {
      "at": [
-      36.493362,
-      34.404586
+      36.494454,
+      34.422572
      ],
      "facing": 0,
      "width": 260,
      "depth": 90,
      "shape": "column",
-     "strength_n": 5000,
      "frame": false
     },
     "set": {
      "at": [
-      36.491178,
-      34.395592
+      36.49227,
+      34.409082
      ],
      "facing": 0,
      "width": 260,
      "depth": 90,
      "shape": "column",
-     "strength_n": 5000,
      "frame": false
     },
     "nearin": {
      "at": [
-      36.43221,
-      34.476531
+      36.421291,
+      34.588946
      ],
      "facing": 90,
      "width": 120,
      "depth": 60,
-     "frame": false
+     "frame": false,
+     "conjectural": true
     }
    }
   },
@@ -471,7 +466,7 @@
    "id": "spies",
    "title": "The false report",
    "time": "Day 9, third month of Shemu",
-   "narrative": "About eleven kilometres short of Kadesh, south of Shabtuna, Ramesses meets two Shasu nomads who say the Hittite king is far away near Aleppo, too afraid to come south. The report is a plant. Reassured, the king hurries on with the Amun division and pitches camp north-west of Kadesh. Soon after, Egyptian scouts bring in two Hittite prisoners who confess that Muwatalli II and his whole army are waiting behind the old city.",
+   "narrative": "About eleven kilometres short of Kadesh, south of Shabtuna, Ramesses meets two Shasu nomads who say the Hittite king is far away near Aleppo, too afraid to come south. The report is a plant. Reassured, the king hurries on with the Amun division and pitches camp near Kadesh. Soon after, an Egyptian scout brings in two Hittite prisoners who confess that Muwatalli II and his whole army are waiting behind the old city.",
    "positions": {
     "amun": {
      "at": [
@@ -498,7 +493,6 @@
      "depth": 120,
      "shape": "block",
      "state": "hidden",
-     "strength_n": 2500,
      "frame": false
     },
     "hitt-infantry": {
@@ -531,7 +525,7 @@
      "path": [
       [
        36.499914,
-       34.472035
+       34.458545
       ],
       [
        36.498822,
@@ -545,7 +539,7 @@
      "path": [
       [
        36.499914,
-       34.454048
+       34.440558
       ],
       [
        36.506466,
@@ -569,23 +563,23 @@
   {
    "id": "ambush",
    "title": "Hittite chariots strike the Re division",
-   "time": "Midday",
-   "narrative": "Ramesses calls his officers and rages at the scouts who failed to find the enemy, and sends the vizier to hurry the Ptah and Seth divisions. The Re division is still marching in column toward the camp when Muwatalli sends his chariots across the Orontes at the ford south of Kadesh. They hit its flank while the men are strung out on the road. The division collapses before it can form a line.",
+   "time": "Same day",
+   "narrative": "Ramesses calls his princes together and blames his governors and officials for failing to report where the Hittite army was, and sends the vizier to hurry the Ptah and Seth divisions. The Re division has almost reached the camp when Muwatalli sends his chariots across the Orontes. They charge into the middle of the division as it makes its way toward the king. Caught in the open, the division scatters in all directions.",
    "positions": {
     "hitt-chariots": {
      "at": [
-      36.516294,
-      34.528692
+      36.50865,
+      34.559269
      ],
-     "facing": 250,
+     "facing": 290,
      "state": "engaged",
      "conjectural": true,
      "frame": true
     },
     "re": {
      "at": [
-      36.509742,
-      34.527792
+      36.505374,
+      34.558369
      ],
      "state": "engaged"
     },
@@ -608,8 +602,8 @@
        34.508007
       ],
       [
-       36.509742,
-       34.527792
+       36.505374,
+       34.558369
       ]
      ]
     },
@@ -618,12 +612,12 @@
      "type": "charge",
      "path": [
       [
-       36.527214,
-       34.536786
+       36.524484,
+       34.548477
       ],
       [
-       36.516294,
-       34.528692
+       36.50865,
+       34.559269
       ]
      ]
     }
@@ -631,10 +625,10 @@
    "notes": [
     {
      "at": [
-      36.52503,
-      34.534088
+      36.526668,
+      34.547577
      ],
-     "text": "Ford south of Kadesh",
+     "text": "Hittite crossing",
      "kind": "clash",
      "conjectural": true
     }
@@ -643,28 +637,28 @@
   {
    "id": "camp",
    "title": "The camp is overrun",
-   "time": "Afternoon",
-   "narrative": "The broken Re division flees north toward the Amun camp with the chariots on its heels. The Hittites swing round north of the camp and drive through the shield wall that the Amun troops have set up. Panic runs through the camp. The Hittite attack loses momentum as the chariots tangle with tents, baggage and the barrier itself. In the king's own account he is left alone, without officer, charioteer or shield-bearer, while the enemy surrounds him.",
+   "time": "Same day",
+   "narrative": "Some of the broken Re division flee north toward the Amun camp with the chariots on their heels. The Hittite chariots wheel north and attack the camp through the shield wall of the Amun division. Panic runs through the camp. The Hittite attack loses momentum as the chariots are slowed by, and some crash into, obstacles in the large camp. In the king's own account he is left alone, without officer, charioteer or shield-bearer, while the enemy surrounds him.",
    "positions": {
     "re": {
      "at": [
-      36.50319,
-      34.555671
+      36.495546,
+      34.565564
      ],
      "state": "routed"
     },
     "hitt-chariots": {
      "at": [
-      36.50319,
-      34.564665
+      36.501552,
+      34.567812
      ],
-     "facing": 300
+     "facing": 320
     },
     "amun": {
      "state": "wavering"
     },
     "pharaoh": {
-     "state": "wounded"
+     "state": "engaged"
     }
    },
    "moves": [
@@ -673,12 +667,12 @@
      "type": "rout",
      "path": [
       [
-       36.509742,
-       34.527792
+       36.505374,
+       34.558369
       ],
       [
-       36.50319,
-       34.555671
+       36.495546,
+       34.565564
       ]
      ]
     },
@@ -687,12 +681,12 @@
      "type": "charge",
      "path": [
       [
-       36.516294,
-       34.528692
+       36.50865,
+       34.559269
       ],
       [
-       36.50319,
-       34.564665
+       36.501552,
+       34.567812
       ]
      ]
     }
@@ -701,8 +695,8 @@
   {
    "id": "counter",
    "title": "Ramesses rallies and counterattacks",
-   "time": "Afternoon",
-   "narrative": "Ramesses drives back the first attackers and leads several charges with his bodyguard, some Amun chariots and the survivors of Re. The Hittites, thinking the Egyptians beaten, have stopped to plunder the camp, which costs them their momentum. The Egyptian counterattack drives them back toward the river, and the lighter Egyptian chariots catch the Hittite vehicles and cut them down.",
+   "time": "Same day",
+   "narrative": "Ramesses drives back the first attackers and leads several charges with his bodyguard, some Amun chariots and the survivors of Re. The Hittites, thinking the Egyptians beaten, have stopped to plunder the camp. The Egyptian counterattack drives them back toward the river, and the lighter Egyptian chariots catch the Hittite vehicles and cut them down.",
    "positions": {
     "hitt-chariots": {
      "at": [
@@ -716,9 +710,6 @@
      "state": "engaged",
      "facing": 90
     },
-    "pharaoh": {
-     "state": "engaged"
-    },
     "egypt-chariots": {
      "at": [
       36.50865,
@@ -729,7 +720,6 @@
      "depth": 60,
      "shape": "block",
      "state": "engaged",
-     "strength_n": 500,
      "conjectural": true
     }
    },
@@ -739,8 +729,8 @@
      "type": "retreat",
      "path": [
       [
-       36.50319,
-       34.564665
+       36.501552,
+       34.567812
       ],
       [
        36.517386,
@@ -777,8 +767,8 @@
   {
    "id": "second-wave",
    "title": "A second Hittite wave",
-   "time": "Late afternoon",
-   "narrative": "Muwatalli still has chariots and infantry in reserve and the walls of Kadesh behind him. As his beaten chariots reach the river, he sends in about a thousand more, led by nobles close to the throne, to hit the same camp again. His infantry stands unengaged across the river. This is the Hittite king's chance to turn the day, and the Egyptian camp is again in danger.",
+   "time": "Same day, later",
+   "narrative": "Muwatalli still has chariots and infantry in reserve and the walls of Kadesh behind him. As his beaten chariots reach the river, he sends in about a thousand more, led by nobles close to the throne, to hit the same camp again. His infantry stands unengaged across the river.",
    "positions": {
     "hitt-reserve": {
      "at": [
@@ -826,7 +816,7 @@
   {
    "id": "relief",
    "title": "Ne'arin and Ptah arrive",
-   "time": "Evening",
+   "time": "Same day, later",
    "narrative": "Two bodies reach the field at the critical moment. The Ne'arin troops from Amurru arrive and surprise the Hittites, and the Ptah division comes up from the south and threatens their rear. After six Hittite charges in all, the survivors are almost surrounded and pinned against the Orontes.",
    "positions": {
     "nearin": {
@@ -834,8 +824,7 @@
       36.48135,
       34.579054
      ],
-     "frame": true,
-     "conjectural": true
+     "frame": true
     },
     "ptah": {
      "at": [
@@ -856,8 +845,8 @@
      "type": "march",
      "path": [
       [
-       36.43221,
-       34.476531
+       36.421291,
+       34.588946
       ],
       [
        36.48135,
@@ -870,8 +859,8 @@
      "type": "march",
      "path": [
       [
-       36.493362,
-       34.404586
+       36.494454,
+       34.422572
       ],
       [
        36.516294,
@@ -884,8 +873,8 @@
   {
    "id": "river",
    "title": "The river rout",
-   "time": "Dusk",
-   "narrative": "Hemmed in on the bank, the remaining Hittites abandon their chariots and swim for the far side. Egyptian accounts say they went in as fast as crocodiles, and many drowned. The Hittites are routed in the field, yet Muwatalli's infantry remain intact across the river and Kadesh itself is untouched. The king of Aleppo is among those named as pulled out of the water.",
+   "time": "End of the battle",
+   "narrative": "Hemmed in on the bank, the remaining Hittites abandon their chariots and swim for the far side. Egyptian accounts say they went in as fast as crocodiles, and many drowned. The Hittites are routed in the field, yet Muwatalli's infantry remain intact across the river and Kadesh itself is untouched.",
    "positions": {
     "hitt-chariots": {
      "at": [
@@ -970,8 +959,8 @@
   {
    "id": "next-day",
    "title": "Stalemate the next day",
-   "time": "Following morning",
-   "narrative": "The following day the armies face each other again in a clash that ends without a result. Ramesses has no means to besiege the walled city of Kadesh. Muwatalli's infantry never fought in the main action, and he still holds the town. Both kings choose to withdraw.",
+   "time": "The following day",
+   "narrative": "The following day the armies face each other again in a clash that ends in stalemate. Ramesses cannot sustain a long siege of the walled city of Kadesh. Muwatalli's infantry never fought in the main action, and he still holds the town. Ramesses gathers his troops to leave.",
    "positions": {
     "hitt-infantry": {
      "at": [
@@ -985,12 +974,6 @@
       34.567363
      ],
      "state": "ready"
-    },
-    "hitt-chariots": {
-     "state": "destroyed"
-    },
-    "hitt-reserve": {
-     "state": "destroyed"
     }
    },
    "moves": [
@@ -1028,7 +1011,7 @@
    "id": "aftermath",
    "title": "Both sides claim victory",
    "time": "After the battle",
-   "narrative": "Ramesses marches south toward Damascus and Egypt, proclaiming a triumph that he carved on temple walls. Hittite records read the outcome differently, and modern historians treat it as a draw. Muwatalli kept Kadesh and pushed on south into the Egyptian province of Upi. A treaty between Ramesses and Hattusili III followed about fifteen years later, in 1258 BC, a copy of which survives from the Hittite capital.",
+   "narrative": "Ramesses marches south toward Damascus and Egypt, proclaiming a triumph that he carved on temple walls. Hittite records say instead that he was forced to leave Kadesh in defeat, and modern historians treat it as a draw. Muwatalli kept Kadesh and pushed on south into the Egyptian province of Upi. A treaty between Ramesses and Hattusili III followed about fifteen years later, in 1258 BC, a copy of which survives from the Hittite capital.",
    "positions": {
     "amun": {
      "at": [
@@ -1052,12 +1035,6 @@
      ],
      "facing": 180,
      "state": "ready"
-    },
-    "hitt-infantry": {
-     "at": [
-      36.52503,
-      34.562866
-     ]
     }
    },
    "moves": [
@@ -1080,8 +1057,8 @@
      "type": "retreat",
      "path": [
       [
-       36.50319,
-       34.555671
+       36.495546,
+       34.565564
       ],
       [
        36.501006,

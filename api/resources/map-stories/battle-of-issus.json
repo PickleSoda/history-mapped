@@ -10,8 +10,8 @@
  "date_label": "5 November 333 BC",
  "year": -333,
  "intro": "\n        In November 333 BC Alexander of Macedon and the Persian Great King Darius III met on a coastal strip beside\n        the Gulf of Issus, in what is now southern Turkey. Darius had marched round the Amanus mountains by a\n        northern route and cut Alexander's lines of supply, and Alexander turned his army back to fight. The\n        plain between the sea and the hills was barely 2.6 km wide, so the larger Persian army could not use its\n        weight of numbers. Alexander led the right wing in a strike at the Persian centre while Parmenion held the\n        left. Darius fled, his army collapsed, and his family fell into Macedonian hands. It was the first\n        Persian defeat in a battle where the king himself was present.",
- "outcome": "Macedonian victory: Darius fled, the Persian camp and royal family were taken, and southern Asia Minor and the road to Phoenicia lay open.",
- "uncertainty": "The site of the Pinarus is disputed: older scholars chose the Deli Cay, but Hammond and Devine argue for the Payas. We follow the Payas. Persian numbers are very uncertain, from about 25,000 (Delbruck) to 600,000 (Arrian). The line-up inside each wing, the hill detachment, the exact timing and direction of Alexander's turn on the mercenaries, and all later positions are reconstructed from Arrian and Curtius and are marked conjectural.",
+ "outcome": "Macedonian victory: Darius fled, his family and treasure were captured, and Alexander went on to take Syria and the Levantine coast.",
+ "uncertainty": "The site of the Pinarus is disputed: older historians identified it with the Deli Cay, but N. G. L. Hammond and A. M. Devine argue for the Payas, and the Payas identification is followed here. Persian numbers are very uncertain. Arrian and Plutarch give 600,000, Diodorus and Justin 400,000 and Curtius Rufus 250,000; Hans Delbrück went as low as 25,000, and most modern historians, including Engels and Green, put Darius's army at no more than 100,000, though another, unattributed modern estimate is 108,000-158,000. Devine puts the Greek mercenaries at 12,000 rather than 10,000. Alexander's army is given as about 37,000, or at most 40,000. The casualty figures (about 150 Macedonians killed and 4,500 wounded; 20,000-40,000 Persian casualties) are unattributed. Accounts of the centre differ: in one the Macedonian phalanx was thrown back across the river by the mercenaries, in another the central phalanx pushed through. Pro-Macedonian writers such as Arrian portray Darius's flight as cowardice, while modern historians see it as a calculated step to avoid capture or death. The line-up inside each wing, the hill detachment, the direction of Alexander's turn on the mercenaries and all positions after the break are reconstructions.",
  "sources": [
   {
    "title": "Battle of Issus - Wikipedia",
@@ -63,7 +63,7 @@
      "role": "Great King"
     }
    ],
-   "strength": "modern estimates 108,000-158,000",
+   "strength": "no more than c. 100,000 (Engels, Green)",
    "losses": "c. 20,000-40,000"
   }
  ],
@@ -79,7 +79,7 @@
    "id": "a-phalanx",
    "side": "a",
    "kind": "pikemen",
-   "label": "Phalanx (Craterus)",
+   "label": "Phalanx",
    "strength": "c. 9,000"
   },
   {
@@ -144,7 +144,7 @@
    "id": "p-cardaces",
    "side": "p",
    "kind": "infantry",
-   "label": "Cardaces and levies"
+   "label": "Cardaces"
   },
   {
    "id": "p-hill",
@@ -230,24 +230,32 @@
   {
    "id": "bank",
    "kind": "wall",
-   "label": "Fortified north bank",
+   "label": "Fortified bank",
    "conjectural": true,
    "line": [
     [
-     36.190153,
-     36.753309
+     36.197449,
+     36.75223
     ],
     [
      36.199133,
-     36.753309
+     36.751781
     ],
     [
-     36.208112,
-     36.753309
+     36.200143,
+     36.751556
     ],
     [
-     36.214847,
-     36.753669
+     36.202118,
+     36.751736
+    ],
+    [
+     36.203589,
+     36.752878
+    ],
+    [
+     36.205306,
+     36.753714
     ]
    ]
   },
@@ -394,12 +402,24 @@
      36.748003
     ],
     [
-     36.195765,
+     36.196214,
      36.756997
     ],
     [
-     36.196888,
-     36.76599
+     36.198235,
+     36.760144
+    ],
+    [
+     36.203622,
+     36.761133
+    ],
+    [
+     36.206428,
+     36.764191
+    ],
+    [
+     36.207551,
+     36.770486
     ]
    ]
   }
@@ -409,21 +429,21 @@
    "id": "approach",
    "title": "Darius cuts the road, Alexander turns back",
    "time": "Early November, 333 BC",
-   "narrative": "Darius brought his army north around the Amanus range and took Issus, which put it astride Alexander's supply line while the Macedonians were still south of the Pass of Jonah. On learning this, Alexander marched back up the coast in column. Darius, advancing south, got no further than the Pinarus before his scouts saw the Macedonians coming, and he drew up on the north bank of the narrow coastal plain, where his numbers counted for little.",
+   "narrative": "Darius brought his army north around the Amanus range and took Issus without a fight, which put it behind Alexander and across his supply line while the Macedonians were already south of the Pass of Jonah. On learning this, Alexander marched back up the coast in column. Darius, advancing south, got no further than the Pinarus before his scouts saw the Macedonians coming, and he drew up on the north bank of the narrow coastal plain, where his numbers counted for little.",
    "positions": {
     "p-cav": {
      "at": [
-      36.195316,
-      36.755468
+      36.195878,
+      36.755198
      ],
      "facing": 180,
-     "width": 700,
+     "width": 480,
      "depth": 90,
      "shape": "block"
     },
     "p-greeks": {
      "at": [
-      36.201827,
+      36.202163,
       36.755468
      ],
      "facing": 180,
@@ -480,29 +500,29 @@
   {
    "id": "deploy",
    "title": "Alexander forms line",
-   "time": "Midday",
-   "narrative": "As the plain narrowed, Alexander fed his column into line one body after another. The Macedonian phalanx and the hypaspists took the centre and right, the Companion cavalry stood with him on the right wing near the foothills, and Parmenion took the left by the sea with the Thessalian and allied horse and orders to hold the shore. Craterus commanded the infantry of the left wing. Seeing Persian infantry reaching into the hills, Alexander angled his Agrianians and archers to guard his right.",
+   "time": "5 November, before the fighting",
+   "narrative": "Coming back through the Pass of Jonah, Alexander formed his line facing the river. The Macedonian phalanx held the centre and the hypaspists the right of the infantry, with the Companion cavalry and Alexander himself on the right wing near the foothills. Parmenion commanded the left by the sea, with the Thessalian and allied horse on the left of the phalanx, and Craterus led the infantry of the left wing. Facing Persian infantry that reached into the hills, the Agrianians and archers guarded the far right.",
    "positions": {
     "a-column": {
      "state": "hidden"
     },
     "a-thess": {
      "at": [
-      36.192847,
-      36.751781
+      36.193633,
+      36.751511
      ],
      "facing": 0,
-     "width": 360,
+     "width": 340,
      "depth": 50,
      "strength_n": 2400
     },
     "a-phalanx": {
      "at": [
-      36.198684,
-      36.75187
+      36.199133,
+      36.750611
      ],
      "facing": 0,
-     "width": 760,
+     "width": 600,
      "depth": 36,
      "strength_n": 9000
     },
@@ -558,19 +578,20 @@
   {
    "id": "persian-cav",
    "title": "Persian horse crosses against the left",
-   "time": "Early afternoon",
-   "narrative": "Darius's heavy cavalry on the sea flank splashed over the stream and charged Parmenion's wing. The Thessalians were heavily outnumbered, and they met the weight of Persian horse by charging and falling back, again and again, to buy time rather than to win. Parmenion's task was only to survive until the right wing had done its work, the same plan Alexander would use two years later at Gaugamela.",
+   "time": "Opening of the battle",
+   "narrative": "Darius's heavy cavalry, massed by the sea on his right, crossed the river and charged Parmenion and the allied horse, opening the battle. The Thessalians were outnumbered by the mass of Persian heavy horse, and they held it by charging and falling back, again and again, to buy time. As at Gaugamela two years later, Parmenion's task was to hold the left long enough for Alexander to strike on the right.",
    "positions": {
     "p-cav": {
      "at": [
-      36.194194,
+      36.195092,
       36.75232
      ],
+     "width": 560,
      "state": "engaged"
     },
     "a-thess": {
      "at": [
-      36.193521,
+      36.193745,
       36.751151
      ],
      "state": "engaged"
@@ -582,11 +603,11 @@
      "type": "charge",
      "path": [
       [
-       36.195316,
-       36.755468
+       36.195878,
+       36.755198
       ],
       [
-       36.194194,
+       36.195092,
        36.75232
       ]
      ]
@@ -596,11 +617,11 @@
      "type": "retreat",
      "path": [
       [
-       36.192847,
-       36.751781
+       36.193633,
+       36.751511
       ],
       [
-       36.193521,
+       36.193745,
        36.751151
       ]
      ]
@@ -620,8 +641,8 @@
   {
    "id": "advance",
    "title": "The Macedonian right goes forward",
-   "time": "Afternoon",
-   "narrative": "On the right Alexander advanced at a walk until the Persian missiles reached his ranks, then ordered his men to run the last stretch to the water. Hypaspists and Companions went into the stream together, with the Agrianians pressing the skirmishers in the foothills. The centre phalanx, held back by uneven ground and a steep bank, was meanwhile advancing more slowly and opening gaps in the line.",
+   "time": "Opening of the battle",
+   "narrative": "On the right Alexander went forward on foot at the head of the hypaspists, with the Companion cavalry beside them, while the Agrianians and archers on the far right moved against the Persian skirmishers in the foothills. In the centre the phalanx had to cross the river and climb a fortified bank to reach the Greek mercenaries waiting on the other side.",
    "positions": {
     "a-companions": {
      "at": [
@@ -647,9 +668,12 @@
     },
     "a-phalanx": {
      "at": [
-      36.198235,
-      36.75205
+      36.199133,
+      36.750971
      ]
+    },
+    "a-alexander": {
+     "with": "a-hypaspists"
     }
    },
    "moves": [
@@ -700,22 +724,84 @@
      "type": "advance",
      "path": [
       [
-       36.198684,
-       36.75187
+       36.199133,
+       36.750611
       ],
       [
-       36.198235,
-       36.75205
+       36.199133,
+       36.750971
       ]
      ]
     }
    ]
   },
   {
+   "id": "centre",
+   "title": "The phalanx is thrown back",
+   "time": "Early in the battle",
+   "narrative": "Things went badly for the Macedonians at first. The phalanx in the centre, coming up out of the river onto the fortified bank, suffered severely against the Greek mercenaries in Darius's pay. Arrian says that 120 Macedonians of note, probably meaning officers, were killed here. The phalanx was forced back across the river, while on the left the Thessalians were still struggling to hold off the larger mass of Persian heavy cavalry.",
+   "positions": {
+    "a-phalanx": {
+     "at": [
+      36.199133,
+      36.750252
+     ],
+     "state": "wavering"
+    },
+    "p-greeks": {
+     "at": [
+      36.200255,
+      36.75286
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-phalanx",
+     "type": "retreat",
+     "path": [
+      [
+       36.199133,
+       36.750971
+      ],
+      [
+       36.199133,
+       36.750252
+      ]
+     ]
+    },
+    {
+     "unit": "p-greeks",
+     "type": "attack",
+     "path": [
+      [
+       36.202163,
+       36.755468
+      ],
+      [
+       36.200255,
+       36.75286
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      36.199133,
+      36.751331
+     ],
+     "text": "120 Macedonians of note fall",
+     "kind": "death"
+    }
+   ]
+  },
+  {
    "id": "cardaces",
    "title": "The hypaspists break the Persian left",
-   "time": "Late afternoon",
-   "narrative": "Hypaspists and Companions struck the Persian infantry of the left, which stood on a fortified bank and was partly bent back toward the hills. The attack drove a hole through the Cardaces, and the Agrianians beat the skirmishers off the right flank so the cavalry could not be taken from the side. At about this moment Alexander was able to leave the infantry fight and turn his own men toward the Persian centre.",
+   "time": "Middle of the battle",
+   "narrative": "Then the hypaspists, led by Alexander on foot, struck the Cardaces, the Persian infantry that ran along the river into the foothills and wrapped round onto the far bank to threaten Alexander's right. The assault punched a hole through the Persian line. The Agrianians drove back the mass of Persian skirmishers menacing the far right, securing the flank of the Companion cavalry.",
    "positions": {
     "a-hypaspists": {
      "at": [
@@ -727,16 +813,15 @@
     "p-cardaces": {
      "at": [
       36.211255,
-      36.754658
+      36.756277
      ],
      "state": "wavering"
     },
     "a-companions": {
      "at": [
       36.210357,
-      36.753669
-     ],
-     "state": "engaged"
+      36.75304
+     ]
     }
    },
    "moves": [
@@ -756,7 +841,7 @@
     },
     {
      "unit": "p-cardaces",
-     "type": "back_water",
+     "type": "retreat",
      "path": [
       [
        36.210806,
@@ -764,13 +849,13 @@
       ],
       [
        36.211255,
-       36.754658
+       36.756277
       ]
      ]
     },
     {
      "unit": "a-companions",
-     "type": "attack",
+     "type": "advance",
      "path": [
       [
        36.210357,
@@ -778,7 +863,7 @@
       ],
       [
        36.210357,
-       36.753669
+       36.75304
       ]
      ]
     }
@@ -795,78 +880,20 @@
    ]
   },
   {
-   "id": "centre",
-   "title": "The phalanx is thrown back",
-   "time": "Afternoon",
-   "narrative": "While Alexander was winning on the right, the centre ran into trouble. The phalanx, with its right side pulled ahead, had to climb out of the stream against the Greek mercenaries in Darius's pay, who counter-charged into its gaps. Arrian says that 120 Macedonians of rank fell here. The phalanx was driven back across the river, and for a while the whole centre of the Macedonian army was in danger of coming apart, with the Persian cavalry still pressing on its left.",
-   "positions": {
-    "a-phalanx": {
-     "at": [
-      36.198235,
-      36.75214
-     ],
-     "state": "wavering"
-    },
-    "p-greeks": {
-     "at": [
-      36.200255,
-      36.75286
-     ],
-     "state": "engaged"
-    }
-   },
-   "moves": [
-    {
-     "unit": "a-phalanx",
-     "type": "retreat",
-     "path": [
-      [
-       36.198235,
-       36.75205
-      ],
-      [
-       36.198235,
-       36.75214
-      ]
-     ]
-    },
-    {
-     "unit": "p-greeks",
-     "type": "attack",
-     "path": [
-      [
-       36.201827,
-       36.755468
-      ],
-      [
-       36.200255,
-       36.75286
-      ]
-     ]
-    }
-   ],
-   "notes": [
-    {
-     "at": [
-      36.199133,
-      36.7525
-     ],
-     "text": "120 Macedonian officers fall",
-     "kind": "death"
-    }
-   ]
-  },
-  {
    "id": "charge",
    "title": "Alexander charges at Darius",
-   "time": "Late afternoon",
-   "narrative": "Seeing Darius's royal cavalry guard and chariot only a short way beyond, Alexander mounted and led the Companions at the Persian centre. The Great King's guard stood and fought briefly, and in the melee the royal party began to give way. The accounts disagree on how hard Alexander himself was pressed, but all make the strike at the centre of the Persian line the turning point of the day.",
+   "time": "Middle of the battle",
+   "narrative": "Alexander then mounted a horse at the head of his Companions and led a direct assault on Darius and his bodyguards. The Great King had placed himself in the centre of the Persian line, with the Greek mercenaries, his royal cavalry guard and his best infantry. This charge at the Persian centre, led by Alexander in person, broke the Persian army.",
    "positions": {
+    "a-alexander": {
+     "with": "a-companions"
+    },
     "a-companions": {
      "at": [
       36.207439,
       36.756277
      ],
+     "state": "engaged",
      "conjectural": true
     },
     "p-guard": {
@@ -875,7 +902,7 @@
     "p-cardaces": {
      "at": [
       36.213724,
-      36.755198
+      36.758256
      ],
      "state": "routed"
     }
@@ -887,7 +914,7 @@
      "path": [
       [
        36.210357,
-       36.753669
+       36.75304
       ],
       [
        36.207439,
@@ -901,11 +928,11 @@
      "path": [
       [
        36.211255,
-       36.754658
+       36.756277
       ],
       [
        36.213724,
-       36.755198
+       36.758256
       ]
      ]
     }
@@ -925,34 +952,24 @@
   {
    "id": "flight",
    "title": "Darius flees",
-   "time": "Late afternoon",
-   "narrative": "Darius, the royal chariot and his household troops turned and fled when the Macedonian horse reached them. Alexander now saw that his own centre was struggling, so he did not follow the king at once. He turned some of his force left and struck the Greek mercenaries on their exposed flank and rear, while the phalanx, steadied by this relief, came forward again.",
+   "time": "Middle of the battle",
+   "narrative": "The charge drove Darius and his bodyguards from the field; one account has the king turning his chariot round to flee. Alexander now saw that his left flank and his centre were in trouble, so he let Darius go and turned on the Greek mercenaries in the centre, crashing into their rear.",
    "positions": {
     "p-guard": {
      "state": "routed",
      "at": [
-      36.201827,
+      36.207214,
       36.762842
-     ]
-    },
-    "p-darius": {
-     "at": [
-      36.201827,
-      36.764191
      ]
     },
     "a-companions": {
      "at": [
-      36.203622,
-      36.755558
+      36.201939,
+      36.754479
      ],
-     "facing": 270
+     "facing": 210
     },
     "a-phalanx": {
-     "at": [
-      36.198235,
-      36.7525
-     ],
      "state": "engaged"
     }
    },
@@ -966,7 +983,7 @@
        36.757176
       ],
       [
-       36.201827,
+       36.207214,
        36.762842
       ]
      ]
@@ -980,22 +997,8 @@
        36.756277
       ],
       [
-       36.203622,
-       36.755558
-      ]
-     ]
-    },
-    {
-     "unit": "a-phalanx",
-     "type": "advance",
-     "path": [
-      [
-       36.198235,
-       36.75214
-      ],
-      [
-       36.198235,
-       36.7525
+       36.201939,
+       36.754479
       ]
      ]
     }
@@ -1003,9 +1006,9 @@
   },
   {
    "id": "mercenaries",
-   "title": "The Greek mercenaries are cut off",
-   "time": "Dusk",
-   "narrative": "Hit from front and flank at once, the mercenary phalanx broke and gave ground. Without their paymaster and with their allies gone, they began to leave the field. Many fell back through the foothills in good order, and survivors later escaped to the south or east to serve elsewhere. The Persian cavalry on the coast, seeing the centre gone, turned for the north, though some had pressed Parmenion hard until the end.",
+   "title": "The Greek mercenaries break",
+   "time": "Late in the battle",
+   "narrative": "Struck in the rear, the Greek mercenaries broke up and began to retreat from the field as well. The survivors, some 8,000 men, were later recruited by the Spartan king Agis III for his war against the Macedonians. Elsewhere the Persians saw that their Great King had gone and that the battle was being lost, and they abandoned their positions, the heavy cavalry by the sea among them.",
    "positions": {
     "p-greeks": {
      "state": "routed",
@@ -1017,9 +1020,10 @@
     "p-cav": {
      "state": "routed",
      "at": [
-      36.192398,
-      36.758795
-     ]
+      36.200255,
+      36.759335
+     ],
+     "width": 400
     },
     "a-thess": {
      "state": "ready"
@@ -1048,12 +1052,12 @@
      "type": "rout",
      "path": [
       [
-       36.194194,
+       36.195092,
        36.75232
       ],
       [
-       36.192398,
-       36.758795
+       36.200255,
+       36.759335
       ]
      ]
     }
@@ -1062,21 +1066,21 @@
   {
    "id": "pursuit",
    "title": "Rout and pursuit",
-   "time": "Nightfall",
-   "narrative": "The whole Persian army broke. Fleeing men crowded the narrow roads, and the Greek horse rode them down until the light failed. Ptolemy was reported to say that Alexander and his companions, chasing Darius, crossed a ravine on the heaped bodies of the dead. The pursuit did not catch the king, who got away on a horse after abandoning his chariot, mantle and bow.",
+   "time": "Until nightfall",
+   "narrative": "The Persians fled in full rout, and the Hellenic cavalry pursued them for as long as there was light, slaughtering their crowded, disorganised foe. Arrian notes Ptolemy's report that Alexander and his bodyguards, chasing Darius, came on a ravine and crossed it easily on the piled-up bodies of dead Persians. The king himself escaped.",
    "positions": {
     "a-companions": {
      "at": [
-      36.201378,
-      36.764191
+      36.20699,
+      36.763562
      ],
      "facing": 0,
      "state": "ready"
     },
     "a-thess": {
      "at": [
-      36.194643,
-      36.758795
+      36.199694,
+      36.758346
      ]
     },
     "p-cardaces": {
@@ -1087,14 +1091,26 @@
     },
     "p-greeks": {
      "at": [
-      36.199133,
+      36.201378,
       36.760594
      ]
     },
     "p-cav": {
      "at": [
-      36.192398,
-      36.763292
+      36.209235,
+      36.76599
+     ]
+    },
+    "p-darius": {
+     "at": [
+      36.209796,
+      36.770037
+     ]
+    },
+    "p-guard": {
+     "at": [
+      36.209796,
+      36.768238
      ]
     }
    },
@@ -1104,12 +1120,12 @@
      "type": "pursuit",
      "path": [
       [
-       36.203622,
-       36.755558
+       36.201939,
+       36.754479
       ],
       [
-       36.201378,
-       36.764191
+       36.20699,
+       36.763562
       ]
      ]
     },
@@ -1118,12 +1134,12 @@
      "type": "pursuit",
      "path": [
       [
-       36.193521,
+       36.193745,
        36.751151
       ],
       [
-       36.194643,
-       36.758795
+       36.199694,
+       36.758346
       ]
      ]
     },
@@ -1133,11 +1149,67 @@
      "path": [
       [
        36.213724,
-       36.755198
+       36.758256
       ],
       [
        36.214847,
        36.762393
+      ]
+     ]
+    },
+    {
+     "unit": "p-greeks",
+     "type": "rout",
+     "path": [
+      [
+       36.199133,
+       36.756817
+      ],
+      [
+       36.201378,
+       36.760594
+      ]
+     ]
+    },
+    {
+     "unit": "p-cav",
+     "type": "rout",
+     "path": [
+      [
+       36.200255,
+       36.759335
+      ],
+      [
+       36.209235,
+       36.76599
+      ]
+     ]
+    },
+    {
+     "unit": "p-darius",
+     "type": "rout",
+     "path": [
+      [
+       36.207214,
+       36.762842
+      ],
+      [
+       36.209796,
+       36.770037
+      ]
+     ]
+    },
+    {
+     "unit": "p-guard",
+     "type": "rout",
+     "path": [
+      [
+       36.207214,
+       36.762842
+      ],
+      [
+       36.209796,
+       36.768238
       ]
      ]
     }
@@ -1145,14 +1217,14 @@
   },
   {
    "id": "aftermath",
-   "title": "Persian camp captured",
-   "time": "Night",
-   "narrative": "Alexander took the royal camp that night. Darius's mother Sisygambis, his wife Stateira and his daughters were captured and treated with respect, though the Persian treasure and tent went to the victors. It was the first time a Persian army had been defeated with the king present. Alexander turned south toward Phoenicia and Egypt to deny the Persian fleet its bases, and Darius took the long road home to raise a new army.",
+   "title": "Darius's family captured",
+   "time": "After the battle",
+   "narrative": "Darius's family and treasure fell to Alexander: his mother Sisygambis, his wife Stateira and his daughters Stateira and Drypetis, who had all travelled with him on campaign, were captured with the royal baggage train, and Alexander treated them with great respect. It was the first time a Persian army had been defeated with the king present. Alexander went on to take Syria and the Levantine coast, where the Persian fleet was based, while Darius raised another army, which Alexander met at Gaugamela in 331 BC.",
    "positions": {
     "p-darius": {
      "at": [
-      36.201827,
-      36.769587
+      36.210918,
+      36.773184
      ]
     },
     "a-companions": {
@@ -1169,12 +1241,12 @@
      "type": "rout",
      "path": [
       [
-       36.201827,
-       36.764191
+       36.209796,
+       36.770037
       ],
       [
-       36.201827,
-       36.769587
+       36.210918,
+       36.773184
       ]
      ]
     }
@@ -1185,8 +1257,9 @@
       36.2025,
       36.760594
      ],
-     "text": "Royal camp and family captured",
-     "kind": "capture"
+     "text": "Royal family and baggage captured",
+     "kind": "capture",
+     "conjectural": true
     }
    ]
   }

@@ -24,13 +24,13 @@ def build() -> dict:
     st = Story()
 
     st.step("approach", "Darius cuts the road, Alexander turns back", "Early November, 333 BC", """
-        Darius brought his army north around the Amanus range and took Issus, which put it astride Alexander's
-        supply line while the Macedonians were still south of the Pass of Jonah. On learning this, Alexander
-        marched back up the coast in column. Darius, advancing south, got no further than the Pinarus before his
-        scouts saw the Macedonians coming, and he drew up on the north bank of the narrow coastal plain, where his
-        numbers counted for little.""")
-    st.put("p-cav", at=P(-640, 330), facing=180, width=700, depth=90, shape="block")
-    st.put("p-greeks", at=P(-60, 330), facing=180, width=620, depth=45, strength_n=10000)
+        Darius brought his army north around the Amanus range and took Issus without a fight, which put it
+        behind Alexander and across his supply line while the Macedonians were already south of the Pass of
+        Jonah. On learning this, Alexander marched back up the coast in column. Darius, advancing south, got no
+        further than the Pinarus before his scouts saw the Macedonians coming, and he drew up on the north bank
+        of the narrow coastal plain, where his numbers counted for little.""")
+    st.put("p-cav", at=P(-590, 300), facing=180, width=480, depth=90, shape="block")
+    st.put("p-greeks", at=P(-30, 330), facing=180, width=620, depth=45, strength_n=10000)
     st.put("p-guard", at=P(-60, 520), facing=180, width=520, depth=45, conjectural=True)
     st.put("p-cardaces", at=P(740, 330), facing=180, width=800, depth=50, conjectural=True)
     st.put("p-darius", at=P(-60, 700), facing=180)
@@ -38,115 +38,117 @@ def build() -> dict:
     st.put("a-column", at=P(-250, -1650), facing=0, width=150, depth=1100, shape="column", conjectural=True)
     st.note(P(-300, 250), "Persians hold the north bank", "label")
 
-    st.step("deploy", "Alexander forms line", "Midday", """
-        As the plain narrowed, Alexander fed his column into line one body after another. The Macedonian phalanx
-        and the hypaspists took the centre and right, the Companion cavalry stood with him on the right wing near
-        the foothills, and Parmenion took the left by the sea with the Thessalian and allied horse and orders to
-        hold the shore. Craterus commanded the infantry of the left wing. Seeing Persian infantry reaching into
-        the hills, Alexander angled his Agrianians and archers to guard his right.""")
+    st.step("deploy", "Alexander forms line", "5 November, before the fighting", """
+        Coming back through the Pass of Jonah, Alexander formed his line facing the river. The Macedonian
+        phalanx held the centre and the hypaspists the right of the infantry, with the Companion cavalry and
+        Alexander himself on the right wing near the foothills. Parmenion commanded the left by the sea, with the
+        Thessalian and allied horse on the left of the phalanx, and Craterus led the infantry of the left wing.
+        Facing Persian infantry that reached into the hills, the Agrianians and archers guarded the far right.""")
     st.hide("a-column")
-    st.put("a-thess", at=P(-860, -80), facing=0, width=360, depth=50, strength_n=2400)
-    st.put("a-phalanx", at=P(-340, -70), facing=0, width=760, depth=36, strength_n=9000)
+    st.put("a-thess", at=P(-790, -110), facing=0, width=340, depth=50, strength_n=2400)
+    st.put("a-phalanx", at=P(-300, -210), facing=0, width=600, depth=36, strength_n=9000)
     st.put("a-hypaspists", at=P(300, -70), facing=0, width=420, depth=30, strength_n=3000)
     st.put("a-companions", at=P(700, -90), facing=0, width=320, depth=60, strength_n=1800)
     st.put("a-agrianians", at=P(1130, 20), facing=30, width=300, depth=30, strength_n=1000, conjectural=True)
     st.put("a-alexander", at=P(700, -180), facing=0)
     st.pin("a-alexander", "a-companions")
-    st.put("a-parmenion", at=P(-860, -170), facing=0)
+    st.put("a-parmenion", at=P(-790, -200), facing=0)
     st.pin("a-parmenion", "a-thess")
     st.put("p-hill", at=P(1330, 380), facing=225, width=200, depth=40, conjectural=True)
 
-    st.step("persian-cav", "Persian horse crosses against the left", "Early afternoon", """
-        Darius's heavy cavalry on the sea flank splashed over the stream and charged Parmenion's wing. The
-        Thessalians were heavily outnumbered, and they met the weight of Persian horse by charging and falling
-        back, again and again, to buy time rather than to win. Parmenion's task was only to survive until the
-        right wing had done its work, the same plan Alexander would use two years later at Gaugamela.""")
-    st.put("p-cav", at=P(-740, -20), facing=180, width=700, depth=90, move="charge", state="engaged")
-    st.put("a-thess", at=P(-800, -150), facing=0, state="engaged", move="retreat")
+    st.step("persian-cav", "Persian horse crosses against the left", "Opening of the battle", """
+        Darius's heavy cavalry, massed by the sea on his right, crossed the river and charged Parmenion and the
+        allied horse, opening the battle. The Thessalians were outnumbered by the mass of Persian heavy horse,
+        and they held it by charging and falling back, again and again, to buy time. As at Gaugamela two years
+        later, Parmenion's task was to hold the left long enough for Alexander to strike on the right.""")
+    st.put("p-cav", at=P(-660, -20), facing=180, width=560, depth=90, move="charge", state="engaged")
+    st.put("a-thess", at=P(-780, -150), facing=0, state="engaged", move="retreat")
     st.note(P(-800, -60), "Thessalians fight a delaying action", "clash")
 
-    st.step("advance", "The Macedonian right goes forward", "Afternoon", """
-        On the right Alexander advanced at a walk until the Persian missiles reached his ranks, then ordered his
-        men to run the last stretch to the water. Hypaspists and Companions went into the stream together, with
-        the Agrianians pressing the skirmishers in the foothills. The centre phalanx, held back by uneven ground
-        and a steep bank, was meanwhile advancing more slowly and opening gaps in the line.""")
+    st.step("advance", "The Macedonian right goes forward", "Opening of the battle", """
+        On the right Alexander went forward on foot at the head of the hypaspists, with the Companion cavalry
+        beside them, while the Agrianians and archers on the far right moved against the Persian skirmishers in
+        the foothills. In the centre the phalanx had to cross the river and climb a fortified bank to reach the
+        Greek mercenaries waiting on the other side.""")
     st.put("a-companions", at=P(700, -10), move="advance")
     st.put("a-hypaspists", at=P(300, -10), move="advance")
     st.put("a-agrianians", at=P(1130, 150), move="advance", state="engaged")
     st.put("p-hill", state="engaged")
-    st.put("a-phalanx", at=P(-380, -50), move="advance")
+    st.put("a-phalanx", at=P(-300, -170), move="advance")
+    st.pin("a-alexander", "a-hypaspists")
 
-    st.step("cardaces", "The hypaspists break the Persian left", "Late afternoon", """
-        Hypaspists and Companions struck the Persian infantry of the left, which stood on a fortified bank and
-        was partly bent back toward the hills. The attack drove a hole through the Cardaces, and the Agrianians
-        beat the skirmishers off the right flank so the cavalry could not be taken from the side. At about this
-        moment Alexander was able to leave the infantry fight and turn his own men toward the Persian centre.""")
+    st.step("centre", "The phalanx is thrown back", "Early in the battle", """
+        Things went badly for the Macedonians at first. The phalanx in the centre, coming up out of the river
+        onto the fortified bank, suffered severely against the Greek mercenaries in Darius's pay. Arrian says
+        that 120 Macedonians of note, probably meaning officers, were killed here. The phalanx was forced back
+        across the river, while on the left the Thessalians were still struggling to hold off the larger mass of
+        Persian heavy cavalry.""")
+    st.put("a-phalanx", at=P(-300, -250), state="wavering", move="retreat")
+    st.put("p-greeks", at=P(-200, 40), facing=180, state="engaged", move="attack")
+    st.note(P(-300, -130), "120 Macedonians of note fall", "death")
+
+    st.step("cardaces", "The hypaspists break the Persian left", "Middle of the battle", """
+        Then the hypaspists, led by Alexander on foot, struck the Cardaces, the Persian infantry that ran along
+        the river into the foothills and wrapped round onto the far bank to threaten Alexander's right. The
+        assault punched a hole through the Persian line. The Agrianians drove back the mass of Persian skirmishers
+        menacing the far right, securing the flank of the Companion cavalry.""")
     st.put("a-hypaspists", at=P(300, 140), state="engaged", move="attack")
-    st.put("p-cardaces", at=P(780, 240), state="wavering", move="back_water")
-    st.put("a-companions", at=P(700, 130), state="engaged", move="attack")
+    st.put("p-cardaces", at=P(780, 420), state="wavering", move="retreat")
+    st.put("a-companions", at=P(700, 60), move="advance")
     st.note(P(500, 200), "A gap opens in the Persian left", "clash")
 
-    st.step("centre", "The phalanx is thrown back", "Afternoon", """
-        While Alexander was winning on the right, the centre ran into trouble. The phalanx, with its right side
-        pulled ahead, had to climb out of the stream against the Greek mercenaries in Darius's pay, who
-        counter-charged into its gaps. Arrian says that 120 Macedonians of rank fell here. The phalanx was driven
-        back across the river, and for a while the whole centre of the Macedonian army was in danger of coming
-        apart, with the Persian cavalry still pressing on its left.""")
-    st.put("a-phalanx", at=P(-380, -40), state="wavering", move="retreat")
-    st.put("p-greeks", at=P(-200, 40), facing=180, state="engaged", move="attack")
-    st.note(P(-300, 0), "120 Macedonian officers fall", "death")
-
-    st.step("charge", "Alexander charges at Darius", "Late afternoon", """
-        Seeing Darius's royal cavalry guard and chariot only a short way beyond, Alexander mounted and led the
-        Companions at the Persian centre. The Great King's guard stood and fought briefly, and in the melee the
-        royal party began to give way. The accounts disagree on how hard Alexander himself was pressed, but all
-        make the strike at the centre of the Persian line the turning point of the day.""")
+    st.step("charge", "Alexander charges at Darius", "Middle of the battle", """
+        Alexander then mounted a horse at the head of his Companions and led a direct assault on Darius and his
+        bodyguards. The Great King had placed himself in the centre of the Persian line, with the Greek
+        mercenaries, his royal cavalry guard and his best infantry. This charge at the Persian centre, led by
+        Alexander in person, broke the Persian army.""")
+    st.pin("a-alexander", "a-companions")
     st.put("a-companions", at=P(440, 420), facing=0, move="charge", state="engaged", conjectural=True)
     st.put("p-guard", at=P(-60, 520), state="engaged")
-    st.put("p-cardaces", at=P(1000, 300), state="routed", move="rout")
+    st.put("p-cardaces", at=P(1000, 640), state="routed", move="rout")
     st.note(P(150, 480), "Alexander drives at the royal guard", "clash", conjectural=True)
 
-    st.step("flight", "Darius flees", "Late afternoon", """
-        Darius, the royal chariot and his household troops turned and fled when the Macedonian horse reached them.
-        Alexander now saw that his own centre was struggling, so he did not follow the king at once. He turned
-        some of his force left and struck the Greek mercenaries on their exposed flank and rear, while the
-        phalanx, steadied by this relief, came forward again.""")
-    st.put("p-guard", state="routed", move="rout", at=P(-60, 1150))
-    st.put("p-darius", at=P(-60, 1300))
-    st.put("a-companions", at=P(100, 340), facing=270, move="flank", state="engaged")
-    st.put("a-phalanx", at=P(-380, 0), state="engaged", move="advance")
+    st.step("flight", "Darius flees", "Middle of the battle", """
+        The charge drove Darius and his bodyguards from the field; one account has the king turning his
+        chariot round to flee. Alexander now saw that his left flank and his centre were in
+        trouble, so he let Darius go and turned on the Greek mercenaries in the centre, crashing into their
+        rear.""")
+    st.put("p-guard", state="routed", move="rout", at=P(420, 1150))
+    st.put("a-companions", at=P(-50, 220), facing=210, move="flank", state="engaged")
+    st.put("a-phalanx", state="engaged")
 
-    st.step("mercenaries", "The Greek mercenaries are cut off", "Dusk", """
-        Hit from front and flank at once, the mercenary phalanx broke and gave ground. Without their paymaster
-        and with their allies gone, they began to leave the field. Many fell back through the foothills in good
-        order, and survivors later escaped to the south or east to serve elsewhere. The Persian cavalry on the
-        coast, seeing the centre gone, turned for the north, though some had pressed Parmenion hard until the
-        end.""")
+    st.step("mercenaries", "The Greek mercenaries break", "Late in the battle", """
+        Struck in the rear, the Greek mercenaries broke up and began to retreat from the field as well. The
+        survivors, some 8,000 men, were later recruited by the Spartan king Agis III for his war against the
+        Macedonians. Elsewhere the Persians saw that their Great King had gone and that the battle was being lost,
+        and they abandoned their positions, the heavy cavalry by the sea among them.""")
     st.put("p-greeks", state="routed", move="rout", at=P(-300, 480))
-    st.put("p-cav", state="routed", move="rout", at=P(-900, 700))
+    st.put("p-cav", state="routed", move="rout", at=P(-200, 760), width=400)
     st.put("a-thess", state="ready")
     st.put("p-hill", state="routed")
 
-    st.step("pursuit", "Rout and pursuit", "Nightfall", """
-        The whole Persian army broke. Fleeing men crowded the narrow roads, and the Greek horse rode them down
-        until the light failed. Ptolemy was reported to say that Alexander and his companions, chasing Darius,
-        crossed a ravine on the heaped bodies of the dead. The pursuit did not catch the king, who got away on a
-        horse after abandoning his chariot, mantle and bow.""")
-    st.put("a-companions", at=P(-100, 1300), facing=0, move="pursuit", state="ready")
-    st.put("a-thess", at=P(-700, 700), facing=0, move="pursuit")
+    st.step("pursuit", "Rout and pursuit", "Until nightfall", """
+        The Persians fled in full rout, and the Hellenic cavalry pursued them for as long as there was light,
+        slaughtering their crowded, disorganised foe. Arrian notes Ptolemy's report that Alexander and his
+        bodyguards, chasing Darius, came on a ravine and crossed it easily on the piled-up bodies of dead Persians.
+        The king himself escaped.""")
+    st.put("a-companions", at=P(400, 1230), facing=0, move="pursuit", state="ready")
+    st.put("a-thess", at=P(-250, 650), facing=0, move="pursuit")
     st.put("p-cardaces", at=P(1100, 1100), move="rout")
-    st.put("p-greeks", at=P(-300, 900))
-    st.put("p-cav", at=P(-900, 1200))
+    st.put("p-greeks", at=P(-100, 900), move="rout")
+    st.put("p-cav", at=P(600, 1500), move="rout")
+    st.put("p-darius", at=P(650, 1950), move="rout", start=st.at("p-darius"))
+    st.put("p-guard", at=P(650, 1750), move="rout")
 
-    st.step("aftermath", "Persian camp captured", "Night", """
-        Alexander took the royal camp that night. Darius's mother Sisygambis, his wife Stateira and his
-        daughters were captured and treated with respect, though the Persian treasure and tent went to the
-        victors. It was the first time a Persian army had been defeated with the king present. Alexander turned
-        south toward Phoenicia and Egypt to deny the Persian fleet its bases, and Darius took the long road home
-        to raise a new army.""")
-    st.put("p-darius", at=P(-60, 1900), move="rout")
+    st.step("aftermath", "Darius's family captured", "After the battle", """
+        Darius's family and treasure fell to Alexander: his mother Sisygambis, his wife Stateira and his
+        daughters Stateira and Drypetis, who had all travelled with him on campaign, were captured with the royal
+        baggage train, and Alexander treated them with great respect. It was the first time a Persian army had
+        been defeated with the king present. Alexander went on to take Syria and the Levantine coast, where the
+        Persian fleet was based, while Darius raised another army, which Alexander met at Gaugamela in 331 BC.""")
+    st.put("p-darius", at=P(750, 2300), move="rout")
     st.put("a-companions", at=P(-100, 800), facing=180)
-    st.note(P(0, 900), "Royal camp and family captured", "capture")
+    st.note(P(0, 900), "Royal family and baggage captured", "capture", conjectural=True)
 
     return st.doc(slug="battle-of-issus", kind="battle", entity={"name": "Battle of Issus", "wikidata": "Q201526"},
         title="Battle of Issus", date_label="5 November 333 BC", year=-333,
@@ -158,8 +160,8 @@ def build() -> dict:
         weight of numbers. Alexander led the right wing in a strike at the Persian centre while Parmenion held the
         left. Darius fled, his army collapsed, and his family fell into Macedonian hands. It was the first
         Persian defeat in a battle where the king himself was present.""",
-        outcome="Macedonian victory: Darius fled, the Persian camp and royal family were taken, and southern Asia Minor and the road to Phoenicia lay open.",
-        uncertainty="""The site of the Pinarus is disputed: older scholars chose the Deli Cay, but Hammond and Devine argue for the Payas. We follow the Payas. Persian numbers are very uncertain, from about 25,000 (Delbruck) to 600,000 (Arrian). The line-up inside each wing, the hill detachment, the exact timing and direction of Alexander's turn on the mercenaries, and all later positions are reconstructed from Arrian and Curtius and are marked conjectural.""",
+        outcome="Macedonian victory: Darius fled, his family and treasure were captured, and Alexander went on to take Syria and the Levantine coast.",
+        uncertainty="""The site of the Pinarus is disputed: older historians identified it with the Deli Cay, but N. G. L. Hammond and A. M. Devine argue for the Payas, and the Payas identification is followed here. Persian numbers are very uncertain. Arrian and Plutarch give 600,000, Diodorus and Justin 400,000 and Curtius Rufus 250,000; Hans Delbrück went as low as 25,000, and most modern historians, including Engels and Green, put Darius's army at no more than 100,000, though another, unattributed modern estimate is 108,000-158,000. Devine puts the Greek mercenaries at 12,000 rather than 10,000. Alexander's army is given as about 37,000, or at most 40,000. The casualty figures (about 150 Macedonians killed and 4,500 wounded; 20,000-40,000 Persian casualties) are unattributed. Accounts of the centre differ: in one the Macedonian phalanx was thrown back across the river by the mercenaries, in another the central phalanx pushed through. Pro-Macedonian writers such as Arrian portray Darius's flight as cowardice, while modern historians see it as a calculated step to avoid capture or death. The line-up inside each wing, the hill detachment, the direction of Alexander's turn on the mercenaries and all positions after the break are reconstructions.""",
         sources=[{"title": "Battle of Issus - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Issus", "kind": "web"}],
         sides=[
             {"id": "a", "name": "Macedon and the League of Corinth", "color": "#1d4ed8",
@@ -171,11 +173,11 @@ def build() -> dict:
             {"id": "p", "name": "Achaemenid Empire", "color": "#b91c1c",
              "polity": {"name": "Achaemenid Empire", "wikidata": "Q389688"},
              "commanders": [{"name": "Darius III", "wikidata": "Q102865", "role": "Great King"}],
-             "strength": "modern estimates 108,000-158,000", "losses": "c. 20,000-40,000"},
+             "strength": "no more than c. 100,000 (Engels, Green)", "losses": "c. 20,000-40,000"},
         ],
         units=[
             {"id": "a-thess", "side": "a", "kind": "cavalry", "label": "Thessalian and Greek horse", "strength": "c. 2,400"},
-            {"id": "a-phalanx", "side": "a", "kind": "pikemen", "label": "Phalanx (Craterus)", "strength": "c. 9,000"},
+            {"id": "a-phalanx", "side": "a", "kind": "pikemen", "label": "Phalanx", "strength": "c. 9,000"},
             {"id": "a-hypaspists", "side": "a", "kind": "heavy_infantry", "label": "Hypaspists", "strength": "c. 3,000"},
             {"id": "a-companions", "side": "a", "kind": "heavy_cavalry", "label": "Companion cavalry", "strength": "c. 1,800"},
             {"id": "a-agrianians", "side": "a", "kind": "light_infantry", "label": "Agrianians and archers", "strength": "c. 1,000"},
@@ -185,18 +187,19 @@ def build() -> dict:
             {"id": "p-cav", "side": "p", "kind": "heavy_cavalry", "label": "Persian heavy cavalry"},
             {"id": "p-greeks", "side": "p", "kind": "heavy_infantry", "label": "Greek mercenaries", "strength": "c. 10,000"},
             {"id": "p-guard", "side": "p", "kind": "heavy_infantry", "label": "Royal guard"},
-            {"id": "p-cardaces", "side": "p", "kind": "infantry", "label": "Cardaces and levies"},
+            {"id": "p-cardaces", "side": "p", "kind": "infantry", "label": "Cardaces"},
             {"id": "p-hill", "side": "p", "kind": "light_infantry", "label": "Hill detachment"},
             {"id": "p-darius", "side": "p", "kind": "commander", "label": "Darius III"},
         ],
         terrain=[
             {"id": "payas", "kind": "river", "label": "Pinarus (Payas)", "line": PAYAS},
-            {"id": "bank", "kind": "wall", "label": "Fortified north bank", "conjectural": True,
-             "line": [P(-1100, 90), P(-300, 90), P(500, 90), P(1100, 130)]},
+            {"id": "bank", "kind": "wall", "label": "Fortified bank", "conjectural": True,
+             "line": [P(-450, -30), P(-300, -80), P(-210, -105), P(-34, -85), P(97, 42), P(250, 135)]},
             {"id": "foothills", "kind": "hill", "label": "Amanus foothills", "conjectural": True,
              "area": ellipse(P(1550, 200), 450, 700, rotate=0)},
             {"id": "ridge", "kind": "ridge", "label": "Mountain edge", "conjectural": True,
              "line": [P(1250, -900), P(1450, -300), P(1500, 400), P(1400, 1000)]},
             {"id": "road", "kind": "road", "label": "Coast road north to Issus", "conjectural": True,
-             "line": [P(-650, -1500), P(-650, -500), P(-600, 500), P(-500, 1500)]},
+             "line": [P(-650, -1500), P(-650, -500), P(-560, 500), P(-380, 850), P(100, 960), P(350, 1300),
+                      P(450, 2000)]},
         ])

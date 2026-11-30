@@ -9,9 +9,9 @@
  "title": "Battle of Carrhae",
  "date_label": "9 June 53 BC",
  "year": -53,
- "intro": "In June 53 BC Marcus Licinius Crassus, the richest man in Rome, led seven legions into Mesopotamia against Parthia without the Senate's consent. He rejected the Armenian king's offer of a safer route through the hills and followed a caravan track north along the Balikh. Near the town of Carrhae, now Harran in Turkey, he met a force of about 10,000 under the Parthian spahbod Surena: 1,000 armoured cataphracts and 9,000 horse archers, backed by a train of camels carrying arrows. Crassus drew his infantry into a hollow square on open ground. Surena's horse archers circled it and shot into it while the cataphracts waited to charge whenever the Romans moved. Crassus's son Publius was lured away and destroyed with his detachment, and the army's night retreat ended at the parley where Crassus himself died. It is one of the heaviest defeats in Roman history.",
- "outcome": "Decisive Parthian victory: Crassus was killed at the parley and Rome lost some 20,000 dead and 10,000 captured.",
- "uncertainty": "The exact battlefield is not known. Everything south of Harran in this replay is a reconstruction and is marked conjectural: the field, the stream where the Romans halted, the hill where Publius died, the retreat road and the lost cohorts' hill. The Roman light troops and cavalry are drawn behind the square though Plutarch has them inside it. The Parthian approach from the north-east is implied rather than stated. Troop numbers are ancient estimates, chiefly Plutarch's, and modern historians dispute his account of the guide Ariamnes leading the army into a waterless desert.",
+ "intro": "In the spring of 53 BC Marcus Licinius Crassus, the richest man in Rome, led seven legions into Mesopotamia against Parthia without the Senate's consent. He rejected the Armenian king's offer of a safer route through Armenia and took the direct road; the military historian Gregory Hospodor has found that the army kept to a well-travelled caravan route along the Balikh. On 9 June, near the town of Carrhae, now Harran in Turkey, he met a force of about 10,000 under the Parthian spahbod Surena: 1,000 armoured cataphracts and 9,000 horse archers, backed by a train of camels carrying arrows. Crassus drew his army into a hollow square on open ground. Surena's horse archers circled it and shot into it, and when the legionaries locked shields against the arrows the cataphracts charged. Crassus's son Publius was lured away and destroyed with his detachment. The army retreated by night to Carrhae, and at a parley the next day Crassus himself was killed. It is one of the heaviest defeats in Roman history.",
+ "outcome": "Decisive Parthian victory: Crassus was killed at the parley and, by Plutarch's count, Rome lost some 20,000 dead and 10,000 captured.",
+ "uncertainty": "The battle is located only as near Carrhae. The field south of Harran, the stream where the army halted, the hill where Publius died, the retreat road and the lost cohorts' hill are reconstructions, and so are the line of the Roman march, the direction of the Parthian approach, the direction of Publius's pursuit and where the light troops and cavalry stood in the square. One account names the stream of the council as the Balissus (Balikh). The 9 June date comes from the poet Ovid; the hours of the fighting between the morning contact and dusk are not recorded. Troop numbers are ancient estimates, chiefly Plutarch's. Surena's 10,000 included slaves and vassals, and his camel train is given both as one thousand and as thousands of camels. Plutarch's Roman losses are 20,000 dead and 10,000 captured; the number who escaped is put at 5,000 to 10,000, or about 10,000 led by or reunited with Cassius. Accounts differ on who seized Crassus's horse at the parley: a Parthian pulling at the reins, or his own junior officer Octavius, who suspected a trap and grabbed the bridle. Gregory Hospodor doubts Plutarch's claim that the guide Ariamnes deliberately led the army into a waterless desert.",
  "sources": [
   {
    "title": "Battle of Carrhae, Wikipedia",
@@ -37,7 +37,7 @@
     {
      "name": "Publius Licinius Crassus",
      "wikidata": "Q382280",
-     "role": "cavalry commander, killed"
+     "role": "led the detached force; died"
     },
     {
      "name": "Gaius Cassius Longinus",
@@ -46,7 +46,7 @@
     }
    ],
    "strength": "c. 42,000",
-   "losses": "c. 20,000 killed, 10,000 captured"
+   "losses": "c. 20,000 killed, 10,000 captured (Plutarch)"
   },
   {
    "id": "parthia",
@@ -255,27 +255,27 @@
   {
    "id": "stream",
    "kind": "stream",
-   "label": "Stream (site conjectural)",
+   "label": "Stream, Balissus? (site conjectural)",
    "line": [
     [
-     38.952069,
-     36.773883
+     38.95769,
+     36.754548
     ],
     [
      38.980173,
-     36.77838
+     36.757696
     ],
     [
      39.008277,
-     36.780179
+     36.759494
     ],
     [
      39.042003,
-     36.781078
+     36.760394
     ],
     [
      39.070107,
-     36.784675
+     36.763991
     ]
    ],
    "conjectural": true
@@ -620,9 +620,9 @@
  "steps": [
   {
    "id": "march",
-   "title": "Up the Balikh, refusing the Armenian road",
+   "title": "Along the Balikh, refusing the Armenian road",
    "time": "Spring 53 BC",
-   "narrative": "Crassus marches north from Syria with seven legions, about 4,000 light infantry and 4,000 cavalry. King Artavasdes of Armenia has twice offered troops and a route through the hills, away from the open plain; Crassus declines and takes the direct road through Mesopotamia. The guide Ariamnes urges haste and says the Parthians are weak. Modern study suggests the army kept to a busy caravan track beside the Balikh, where water was plentiful, not a waterless desert.",
+   "narrative": "Crassus crosses the Euphrates from Syria with seven legions, about 4,000 light infantry and 4,000 cavalry. King Artavasdes of Armenia has twice offered troops and a safer route through Armenia, avoiding the desert; Crassus declines and takes the direct road through Mesopotamia. The guide Ariamnes, who is in Parthian pay, urges him to attack at once and falsely says the Parthians are weak. Plutarch has Ariamnes lead the army into waterless desert, but the military historian Gregory Hospodor has found that it kept to a well-travelled caravan route past towns along the Balikh, where spring runoff gave ample water.",
    "positions": {
     "rome-cav": {
      "at": [
@@ -755,7 +755,7 @@
    "id": "contact",
    "title": "Scouts slain: the army forms a square",
    "time": "Morning, 9 June",
-   "narrative": "Near Carrhae the Roman reconnaissance screen finds its scouts dead and a large body of cavalry approaching. The army panics. Cassius advises the old order, legions in the centre and horse on both wings. Crassus agrees, then thinks again and closes the army into a hollow square, twelve cohorts to a side. A square cannot be turned, but it can barely manoeuvre. Light troops and cavalry are shown behind it here; Plutarch places them within.",
+   "narrative": "Near Carrhae the Roman reconnaissance screen finds its scouts dead and a large body of cavalry approaching. The army panics. Cassius advises the old order, legions in the centre and horse on both wings. Crassus agrees, then thinks again and closes the army into a hollow square, twelve cohorts to a side. A square cannot be outflanked, but it can barely manoeuvre.",
    "positions": {
     "rome-sq": {
      "at": [
@@ -927,17 +927,17 @@
    ],
    "camera": {
     "center": [
-     39.02514,
-     36.776581
+     39.027388,
+     36.780179
     ],
-    "zoom": 12.0
+    "zoom": 11.8
    }
   },
   {
    "id": "stream",
    "title": "The stream: rest, or fight at once?",
-   "time": "Midday",
-   "narrative": "The square plods on to a stream. The senior officers want to camp and fight the next morning, so the men can rest and the Parthians can be scouted. Publius, eager for battle, wins his father over. Historians have noted that no one proposed moving to ground less friendly to cavalry. Crassus gives the order to fight immediately, and the Romans halt on the stream bank with the Parthians in sight to the north.",
+   "time": "9 June",
+   "narrative": "The square comes to a stream, named in one account as the Balissus, that is the Balikh. Most of the officers want to camp, rest after the long march and reconnoitre, then fight the next morning. Publius, eager for battle, wins his father over. The military historian Gregory Hospodor notes that no one at this council proposed moving to ground less favourable to cavalry. After a brief halt in ranks for refreshment, the army marches on to confront the Parthians at once.",
    "positions": {
     "rome-sq": {
      "at": [
@@ -1086,7 +1086,7 @@
     {
      "at": [
       39.005467,
-      36.774783
+      36.760843
      ],
      "text": "Council at the stream: Publius urges battle",
      "kind": "label",
@@ -1104,8 +1104,8 @@
   {
    "id": "drums",
    "title": "Drums and unveiled armour",
-   "time": "Afternoon",
-   "narrative": "Surena tries to frighten the Romans before a blow is struck. His men beat a great number of hollow drums, whose din unsettles the legionaries. Then the cataphracts, who had advanced with their armour hidden under cloths, throw the cloths away together and appear in blazing steel. Surena had meant to break the square with a cataphract charge, but judges it will not yet suffice and sends the horse archers to circle round it instead.",
+   "time": "9 June",
+   "narrative": "Surena tries to frighten the Romans before a blow is struck. His men beat a great number of hollow drums, whose din unsettles the legionaries. Then the cataphracts, who had advanced with their armour hidden under cloths, drop the cloths together and reveal their shining armour. Surena had meant to break the square with a cataphract charge, but judges it will not yet suffice and sends the horse archers to circle round it instead.",
    "positions": {
     "par-cat": {
      "at": [
@@ -1258,8 +1258,8 @@
   {
    "id": "encircle",
    "title": "The horse archers ring the square",
-   "time": "Afternoon",
-   "narrative": "The horse archers ride round the square and loose from every side, always beyond javelin range. Crassus sends his skirmishers out to drive them off, but arrows force these back among the legions. Shields and mail protect much of the body, yet not the whole of it, and arrows find the exposed limbs. Each time the legionaries lunge at their tormentors, the archers draw away, shooting as they go, and the square can neither catch nor outrun them.",
+   "time": "9 June",
+   "narrative": "The horse archers ride round the square and loose from every side, always beyond javelin range. Crassus sends his skirmishers out to drive them off, but arrows force these back among the legions. Shields and armour cannot cover the whole body. Plutarch writes that the arrows passed through every kind of cover; other historians think most wounds were non-fatal hits to exposed limbs. Each time the legionaries advance to close with the archers, these draw away safely, shooting as they go.",
    "positions": {
     "par-ha-n": {
      "at": [
@@ -1500,8 +1500,8 @@
   {
    "id": "testudo",
    "title": "Shields locked, cataphracts charge",
-   "time": "Late afternoon",
-   "narrative": "The legionaries lock their shields into a testudo to blunt the arrows, but in that dense order they cannot fight hand to hand. The cataphracts exploit it, charging the line again and again and spreading panic and loss. When the Romans loosen ranks to face them, the cataphracts draw off and the archers, whose shooting has barely paused, strike the opened ranks. Crassus hopes the Parthians will run short of arrows.",
+   "time": "9 June",
+   "narrative": "The legionaries lock their shields into a testudo to blunt the arrows, but in that dense order they can hardly fight hand to hand. The cataphracts exploit it, charging the line again and again and spreading panic and loss. When the Romans loosen ranks to face them, the cataphracts draw off and the horse archers resume shooting into the opened ranks. Crassus hopes the Parthians will run short of arrows.",
    "positions": {
     "rome-light": {
      "at": [
@@ -1599,8 +1599,8 @@
   {
    "id": "camels",
    "title": "Camels bring fresh arrows",
-   "time": "Late afternoon",
-   "narrative": "Crassus's hope fails. Surena has a baggage train of some thousand camels, and they carry arrows up to the horse archers, who shoot without a break. Once he sees this, Crassus knows he cannot wait for the Parthians to run dry. The square has stood under fire for hours with its wounded growing in number; he must act, and he turns to the one body of mobile troops he has.",
+   "time": "9 June",
+   "narrative": "Crassus's hope fails. Surena has a baggage train of camels, and they carry arrows up to the horse archers, who keep up a relentless barrage. Once he sees this, Crassus knows he cannot wait for the Parthians to run dry.",
    "positions": {
     "par-cat": {
      "at": [
@@ -1700,8 +1700,8 @@
   {
    "id": "sortie",
    "title": "Publius sallies out; the Parthians feign flight",
-   "time": "Evening",
-   "narrative": "Crassus detaches his son Publius with 1,300 Gallic horse, 500 archers and eight cohorts of legionaries to drive off the horse archers. The archers appear to give way and Publius follows, drawn steadily westward. His men suffer heavy loss to arrow fire on the way and lose touch with the main army. The pursuit is exactly what Surena wanted.",
+   "time": "9 June",
+   "narrative": "Crassus detaches his son Publius with 1,300 Gallic horse, 500 archers and eight cohorts of legionaries to drive off the horse archers. The archers feign retreat and Publius follows, drawn steadily away. His men suffer heavy loss to arrow fire on the way and lose touch with the main army.",
    "positions": {
     "publius-cav": {
      "at": [
@@ -1784,7 +1784,7 @@
       38.974552,
       36.770736
      ],
-     "text": "Archers feign retreat westward",
+     "text": "Archers feign retreat",
      "kind": "event",
      "conjectural": true
     }
@@ -1800,8 +1800,8 @@
   {
    "id": "hill",
    "title": "Publius is cut off on a hill",
-   "time": "Evening",
-   "narrative": "With Publius well away from the army, the cataphracts turn on his column while the horse archers close the way back. The Gauls fight bravely but are outclassed in arms and armour. The survivors fall back to a hill, where Publius and his officers fall on their swords. Only 500 of the Gauls are taken alive. The main army, a few kilometres away, still does not know what has happened.",
+   "time": "9 June",
+   "narrative": "With Publius well away from the army, the cataphracts turn on his column while the horse archers close the way back. The Gauls fight bravely but are outclassed in arms and armour. The survivors fall back to a hill, where Publius and his officers fall on their swords. Only 500 of the Gauls are taken alive. The main army still does not know what has happened.",
    "positions": {
     "publius-cav": {
      "at": [
@@ -1915,7 +1915,7 @@
    "id": "head",
    "title": "Publius's head; the barrage goes on",
    "time": "Dusk",
-   "narrative": "Fearing for Publius, Crassus orders a general advance and is met by the sight of his son's head carried on a spear. The Parthians close round the whole square again. Horse archers shoot from every side, and cataphract charges tear the order of the legions. The pressure does not slacken until nightfall. Crassus, hearing that his son is dead and the day lost, is said to have collapsed into near despair.",
+   "narrative": "Fearing for Publius, Crassus orders a general advance and is met by the sight of his son's head carried on a spear. The Parthians close round the whole square again. Horse archers shoot from every side, and cataphract charges tear the order of the legions. The pressure does not slacken until nightfall. Crassus, knowing now that his son is dead and defeat is coming, becomes nearly catatonic.",
    "positions": {
     "rome-sq": {
      "at": [
@@ -2138,8 +2138,8 @@
   {
    "id": "night",
    "title": "Night: retreat to Carrhae",
-   "time": "Night, 9-10 June",
-   "narrative": "After dark the Parthians break off. Crassus orders a ragged retreat to Carrhae and leaves about 4,000 wounded, who are killed next morning. Four cohorts lose their way in the dark and are surrounded on a hill, and only 20 men survive. Plutarch makes the disorder of this withdrawal one of Crassus's worst failures, and the modern view agrees that the poorly organised retreat did most to destroy the army's chance of regrouping.",
+   "time": "Night of 9 June",
+   "narrative": "After dark the Parthians break off. Crassus orders a ragged retreat to Carrhae and leaves about 4,000 wounded, who are killed next morning. Four cohorts lose their way in the dark and are surrounded on a hill, and only 20 men survive. Plutarch blames Crassus for every aspect of the defeat; the military historian Gregory Hospodor holds him tactically to blame only for this poorly organised retreat, which made it impossible for the Romans to regroup.",
    "positions": {
     "rome-wounded": {
      "at": [
@@ -2189,11 +2189,6 @@
      "width": 240
     },
     "par-cat": {
-     "at": [
-      39.008277,
-      36.776581
-     ],
-     "facing": 0,
      "state": "ready"
     },
     "par-ha-s": {
@@ -2249,20 +2244,6 @@
      ]
     },
     {
-     "unit": "par-cat",
-     "type": "pursuit",
-     "path": [
-      [
-       38.994787,
-       36.771006
-      ],
-      [
-       39.008277,
-       36.776581
-      ]
-     ]
-    },
-    {
      "unit": "par-ha-s",
      "type": "advance",
      "path": [
@@ -2308,8 +2289,8 @@
   {
    "id": "parley",
    "title": "The parley and Crassus's death",
-   "time": "10 June",
-   "narrative": "Next day Surena offers the Romans a truce and safe return to Syria if Rome gives up all land east of the Euphrates. Crassus is reluctant, but his troops threaten to mutiny unless he agrees. At the meeting a Parthian tugs at Crassus's reins, a struggle breaks out, and Crassus and his officers are killed. The remaining Romans try to run and most are killed or taken. Cassius leads about 10,000 survivors out of the trap and back to Syria.",
+   "time": "The next day",
+   "narrative": "Next day Surena offers the Romans a truce and safe return to Syria if Rome gives up all land east of the Euphrates. Crassus is reluctant to meet him, but his troops threaten to mutiny unless he does. At the meeting someone pulls at the reins of Crassus's horse, a struggle breaks out, and Crassus and his officers are killed. The remaining Romans try to run and most are killed or taken. Cassius leads about 10,000 survivors out of the trap and back to Syria.",
    "positions": {
     "rome-sq": {
      "at": [
@@ -2421,8 +2402,8 @@
      "type": "advance",
      "path": [
       [
-       39.008277,
-       36.776581
+       38.994787,
+       36.771006
       ],
       [
        39.042003,

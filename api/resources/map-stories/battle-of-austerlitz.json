@@ -9,9 +9,9 @@
  "title": "Battle of Austerlitz",
  "date_label": "2 December 1805",
  "year": 1805,
- "intro": "On 2 December 1805 Napoleon's army met the combined Russian and Austrian forces on a low plateau and its streams about ten kilometres south-east of Brno, in present-day Czechia. The French emperor had deliberately given up the commanding Pratzen Heights and weakened his right wing to tempt the Allies into a flank march. When the Allies sent most of their strength south toward the Goldbach villages, Soult's corps rose out of the fog, took the abandoned heights, and split the Allied army in two. Davout's marching corps held the south long enough, and Murat and Lannes held the north. By dusk the Allies had lost around a third of their men, and Austria soon left the Third Coalition.",
+ "intro": "On 2 December 1805 Napoleon's army met the combined Russian and Austrian forces on a low plateau and its streams about ten kilometres south-east of Brno, in present-day Czechia. The French emperor had deliberately given up the commanding Pratzen Heights and weakened his right wing to tempt the Allies into a flank march. When the Allies sent most of their strength south toward the Goldbach villages, Soult's corps rose out of the fog, stormed the weakened Allied centre on the heights and broke it. Davout's marching corps held the south long enough, and Murat and Lannes held the north. By dusk the Allies had lost around a third of their men, and Austria soon left the Third Coalition.",
  "outcome": "French victory; Austria leaves the war at the Treaty of Pressburg and the Holy Roman Empire is dissolved in 1806.",
- "uncertainty": "Unit positions, march routes and timings are reconstructed from the general narrative of the battle, not from surveyed orders of battle, so they are marked conjectural. The OSM point for Santon is doubtful. Strengths and losses vary between sources. The mass drowning in the Satschan ponds is disputed, since drained ponds showed far fewer bodies than Napoleon claimed. The charge that Buxhoeveden was drunk comes from hostile accounts and is not verified.",
+ "uncertainty": "Unit positions, march routes and timings are reconstructed from the general narrative of the battle, not from surveyed orders of battle. Strengths and losses vary: the French are put at 65,000 to 75,000 men and the Allies at 73,000 to 89,000; Allied losses at 27,000 to 36,000 and French losses at 8,569 to 9,288. The scale of the drowning in the Satschan ponds is disputed: figures for the dead range from 200 to 2,000 and for guns captured from 38 to more than 100, while only two or three bodies and some 150 horses were found when the ponds were drained. Accounts also differ on whether Emperor Francis of Austria was on the field: the old name, the Battle of the Three Emperors, counts him among the monarchs present, but Napoleon is also said to have been mistaken in believing Francis was there.",
  "sources": [
   {
    "title": "Battle of Austerlitz - Wikipedia",
@@ -25,7 +25,8 @@
    "name": "French Empire",
    "color": "#1d4ed8",
    "polity": {
-    "name": "First French Empire"
+    "name": "First French Empire",
+    "wikidata": "Q71084"
    },
    "commanders": [
     {
@@ -51,7 +52,7 @@
     {
      "name": "Joachim Murat",
      "wikidata": "Q151173",
-     "role": "Cavalry Reserve"
+     "role": "Cavalry, northern sector"
     }
    ],
    "strength": "65,000-75,000",
@@ -328,100 +329,100 @@
    "label": "Pratzen Heights",
    "area": [
     [
-     16.781744,
-     49.136154
+     16.783804,
+     49.130758
     ],
     [
-     16.780994,
-     49.140111
+     16.783008,
+     49.13681
     ],
     [
-     16.778797,
-     49.143798
+     16.780674,
+     49.142449
     ],
     [
-     16.775302,
-     49.146965
+     16.77696,
+     49.147292
     ],
     [
-     16.770747,
-     49.149394
+     16.772121,
+     49.151008
     ],
     [
-     16.765443,
-     49.150922
+     16.766486,
+     49.153344
     ],
     [
-     16.759751,
-     49.151442
+     16.760439,
+     49.15414
     ],
     [
-     16.754059,
-     49.150922
+     16.754392,
+     49.153344
     ],
     [
-     16.748755,
-     49.149394
+     16.748757,
+     49.151008
     ],
     [
-     16.7442,
-     49.146965
+     16.743918,
+     49.147292
     ],
     [
-     16.740705,
-     49.143798
+     16.740204,
+     49.142449
     ],
     [
-     16.738508,
-     49.140111
+     16.73787,
+     49.13681
     ],
     [
-     16.737758,
-     49.136154
+     16.737074,
+     49.130758
     ],
     [
-     16.738508,
-     49.132197
+     16.73787,
+     49.124706
     ],
     [
-     16.740705,
-     49.12851
+     16.740204,
+     49.119067
     ],
     [
-     16.7442,
-     49.125343
+     16.743918,
+     49.114224
     ],
     [
-     16.748755,
-     49.122914
+     16.748757,
+     49.110508
     ],
     [
-     16.754059,
-     49.121386
+     16.754392,
+     49.108172
     ],
     [
-     16.759751,
-     49.120866
+     16.760439,
+     49.107376
     ],
     [
-     16.765443,
-     49.121386
+     16.766486,
+     49.108172
     ],
     [
-     16.770747,
-     49.122914
+     16.772121,
+     49.110508
     ],
     [
-     16.775302,
-     49.125343
+     16.77696,
+     49.114224
     ],
     [
-     16.778797,
-     49.12851
+     16.780674,
+     49.119067
     ],
     [
-     16.780994,
-     49.132197
+     16.783008,
+     49.124706
     ]
    ]
   },
@@ -724,8 +725,8 @@
   {
    "id": "trap",
    "title": "The bait on the Pratzen",
-   "time": "1 December, evening",
-   "narrative": "Napoleon has pulled his troops off the Pratzen Heights and let the Allies see a thin, nervous right wing near the Goldbach villages. Most of his army hides in the dead ground west of the Bosenitz, between Puntowitz and Girzikowitz, while Davout's corps hurries up from Vienna. The Allies, pressed by the Tsar's circle and following Weyrother's plan, camp on and east of the Pratzen, ready to swing south and roll up the French right.",
+   "time": "1 December",
+   "narrative": "Napoleon has pulled his troops off the Pratzen Heights and let the Allies see a thin right wing near the Goldbach villages. Most of his army hides in the dead ground on the left bank of the Bosenitz, between Puntowitz and Girzikowitz, while Davout's corps hurries up from Vienna. The Allies, pressed by the Tsar's circle and following Weyrother's plan, camp on and east of the Pratzen, ready to swing south and roll up the French right.",
    "positions": {
     "fr-legrand": {
      "at": [
@@ -740,20 +741,20 @@
     },
     "fr-st-hilaire": {
      "at": [
-      16.742,
-      49.1585
+      16.751,
+      49.155
      ],
-     "facing": 90,
+     "facing": 150,
      "width": 700,
      "depth": 60,
      "conjectural": true
     },
     "fr-vandamme": {
      "at": [
-      16.753,
-      49.17
+      16.76,
+      49.162
      ],
-     "facing": 90,
+     "facing": 120,
      "width": 700,
      "depth": 60,
      "conjectural": true
@@ -919,7 +920,7 @@
    "id": "telnitz",
    "title": "Allied columns strike Telnitz",
    "time": "c. 08:00",
-   "narrative": "The Allied left wing marches down the Pratzen's southern slopes and hits Telnitz, held by the 3rd Line. Austrian and Russian assaults throw the French out, but the first of Davout's men arrive from the south, retake the village, and are in turn driven off by hussar charges. French guns across the Goldbach hold the Allies in check. The attack comes slower and more tangled than Weyrother intended, since Liechtenstein's cavalry crossing the line delays a column.",
+   "narrative": "The Allied left wing hits Telnitz, held by the 3rd Line. Austrian and Russian assaults throw the French out, but the first of Davout's men arrive, retake the village, and are in turn driven off by hussar charges. French guns across the Goldbach hold the Allies in check. The attack comes slower and more tangled than Weyrother intended, since Liechtenstein's cavalry crossing the line delays a column.",
    "positions": {
     "al-col1": {
      "at": [
@@ -1055,9 +1056,9 @@
   },
   {
    "id": "sokolnitz",
-   "title": "Sokolnitz, the most contested village",
-   "time": "c. 08:30-10:00",
-   "narrative": "Langeron's column attacks Sokolnitz, defended by the 26th Light and Tirailleurs. Repeated assaults fail until Russian guns bombard the village and drive the garrison out. Przybyszewski's column goes for the castle, the French counterattack and take the place back, and it is lost again before Friant's division of Davout's corps retakes the village. Sokolnitz changes hands several times and soaks up the Allied left wing.",
+   "title": "Sokolnitz, perhaps the most contested village",
+   "time": "Morning",
+   "narrative": "Langeron's column attacks Sokolnitz, defended by the 26th Light and Tirailleurs. Repeated assaults fail until Langeron has the village bombarded and the barrage drives the garrison out. Przybyszewski's column goes for the castle, the French counterattack and take the place back, and it is lost again before Friant's division of Davout's corps retakes the village. Sokolnitz will change hands several times as the day goes on.",
    "positions": {
     "al-col2": {
      "at": [
@@ -1153,7 +1154,7 @@
    "id": "heights-emptied",
    "title": "The Tsar empties the heights",
    "time": "c. 08:45",
-   "narrative": "Kutuzov's fourth column stands still on the Pratzen, since he sees that whoever holds the ridge holds the field. Alexander I orders it to leave and follow the other columns south. As the mist thins, Napoleon sees the gap, asks Soult how long his men need to climb, hears 'less than twenty minutes', and about a quarter of an hour later gives the order. He says that one sharp blow will end the war.",
+   "narrative": "Kutuzov's fourth column stands still on the Pratzen, since he, like Napoleon, sees how much the heights matter. Alexander I orders it off the heights. As the mist thins, Napoleon sees the gap, asks Soult how long his men need to climb, hears 'less than twenty minutes', and about a quarter of an hour later gives the order. He says that one sharp blow will end the war.",
    "positions": {
     "al-col4": {
      "at": [
@@ -1188,7 +1189,7 @@
       16.7625,
       49.12806
      ],
-     "text": "Pratzen Heights half abandoned",
+     "text": "Fourth column ordered off the Pratzen",
      "kind": "event"
     }
    ]
@@ -1197,7 +1198,7 @@
    "id": "soult-attack",
    "title": "Soult goes up the Pratzen",
    "time": "c. 09:00",
-   "narrative": "St Hilaire's division rises out of the fog on the western slope while the winter sun tears the mist apart. Russian and Austrian troops on top, who had thought the heights safe, are stunned at the sight of French columns. Fighting breaks out as the delayed head of Kutuzov's column is turned back into the line. To the north Vandamme's division strikes the Old Vineyards and breaks several battalions with skirmish fire and volleys.",
+   "narrative": "Fog hides St Hilaire's division as it climbs the slope, until the 'Sun of Austerlitz' tears the mist apart. Russian soldiers and commanders on top are stunned to see so many French troops. Allied commanders throw delayed detachments of the fourth column into the fight. To the north Vandamme's division strikes the Old Vineyards and breaks several battalions with skirmish fire and volleys.",
    "positions": {
     "fr-st-hilaire": {
      "at": [
@@ -1209,8 +1210,8 @@
     },
     "fr-vandamme": {
      "at": [
-      16.761,
-      49.148
+      16.78,
+      49.149
      ],
      "facing": 100,
      "state": "engaged"
@@ -1237,8 +1238,8 @@
      "type": "attack",
      "path": [
       [
-       16.742,
-       49.1585
+       16.751,
+       49.155
       ],
       [
        16.752,
@@ -1251,12 +1252,12 @@
      "type": "attack",
      "path": [
       [
-       16.753,
-       49.17
+       16.76,
+       49.162
       ],
       [
-       16.761,
-       49.148
+       16.78,
+       49.149
       ]
      ]
     },
@@ -1292,8 +1293,8 @@
    "notes": [
     {
      "at": [
-      16.762,
-      49.148
+      16.7861,
+      49.1482
      ],
      "text": "Staré Vinohrady (Old Vineyards)",
      "kind": "clash"
@@ -1303,7 +1304,7 @@
   {
    "id": "heights-fight",
    "title": "The struggle for the summit",
-   "time": "c. 09:30-11:00",
+   "time": "Mid-morning",
    "narrative": "Over an hour of fighting wrecks much of the Allied fourth column under Kutuzov's eye. Inexperienced Austrians from the second column join in and force St Hilaire's veterans down the slope. Desperate, they come on again and clear the heights with the bayonet. Napoleon moves his command post from Žuráň to St Anthony's Chapel on the Pratzen. Bernadotte's corps goes in on Vandamme's left.",
    "positions": {
     "fr-st-hilaire": {
@@ -1323,17 +1324,16 @@
     },
     "fr-vandamme": {
      "at": [
-      16.764,
-      49.144
+      16.785,
+      49.147
      ],
      "facing": 90
     },
     "fr-napoleon": {
      "at": [
-      16.7625,
-      49.1285
-     ],
-     "conjectural": true
+      16.75685,
+      49.10897
+     ]
     }
    },
    "moves": [
@@ -1370,12 +1370,12 @@
      "type": "advance",
      "path": [
       [
-       16.761,
-       49.148
+       16.78,
+       49.149
       ],
       [
-       16.764,
-       49.144
+       16.785,
+       49.147
       ]
      ]
     },
@@ -1388,8 +1388,8 @@
        49.1797
       ],
       [
-       16.7625,
-       49.1285
+       16.75685,
+       49.10897
       ]
      ]
     }
@@ -1397,8 +1397,8 @@
    "notes": [
     {
      "at": [
-      16.7625,
-      49.1281
+      16.75685,
+      49.10897
      ],
      "text": "Napoleon's post: St Anthony's Chapel",
      "kind": "event"
@@ -1408,33 +1408,33 @@
   {
    "id": "guard-clash",
    "title": "The Russian Guard counterattacks",
-   "time": "c. 11:00-13:00",
+   "time": "After the summit falls",
    "narrative": "With the centre in danger the Russian Imperial Guard under Grand Duke Constantine counterattacks near Vandamme's sector and defeats a battalion of the 4th Line, which loses the French army's only standard of the day. Napoleon sends in his own Guard cavalry, which crushes its Russian counterpart. Both sides feed in more horsemen until Drouet's division of Bernadotte's corps deploys on the flank and the Guard horse artillery tears into the Russians, who break and are chased.",
    "positions": {
     "al-guard": {
      "at": [
-      16.776,
-      49.144
+      16.796,
+      49.146
      ],
      "state": "engaged"
     },
     "fr-vandamme": {
      "at": [
-      16.769,
-      49.145
+      16.787,
+      49.147
      ]
     },
     "fr-guard": {
      "at": [
-      16.768,
-      49.138
+      16.784,
+      49.141
      ],
      "state": "engaged"
     },
     "fr-bernadotte": {
      "at": [
-      16.77,
-      49.153
+      16.786,
+      49.156
      ],
      "state": "engaged"
     },
@@ -1452,8 +1452,8 @@
        49.14
       ],
       [
-       16.776,
-       49.144
+       16.796,
+       49.146
       ]
      ]
     },
@@ -1466,8 +1466,8 @@
        49.174
       ],
       [
-       16.768,
-       49.138
+       16.784,
+       49.141
       ]
      ]
     },
@@ -1480,8 +1480,8 @@
        49.156
       ],
       [
-       16.77,
-       49.153
+       16.786,
+       49.156
       ]
      ]
     }
@@ -1489,8 +1489,8 @@
    "notes": [
     {
      "at": [
-      16.772,
-      49.145
+      16.791,
+      49.147
      ],
      "text": "4th Line loses a standard",
      "kind": "clash"
@@ -1500,8 +1500,8 @@
   {
    "id": "north",
    "title": "Cavalry and Lannes in the north",
-   "time": "c. 11:00-14:00",
-   "narrative": "North of the Pratzen, Liechtenstein's Austrian cavalry finally arrives and presses Kellermann's light horse, which shelters behind Caffarelli's infantry. Murat then sends in the cuirassier divisions of d'Hautpoul and Nansouty, and a long melee ends in French favour. Lannes's corps goes against Bagration and drives him off the field. Murat, in charge of the sector, rejects a deep pursuit and Napoleon calls it off.",
+   "time": "Meanwhile, in the north",
+   "narrative": "North of the Pratzen, Liechtenstein's heavy cavalry finally arrives and presses Kellermann's light horse, which shelters behind Caffarelli's infantry. Murat then sends in the cuirassier divisions of d'Hautpoul and Nansouty, and a long melee ends in French favour. Lannes's corps goes against Bagration and drives him off the field. Lannes wants to pursue, but Murat, in charge of the sector, is against it, and Napoleon calls off the attack.",
    "positions": {
     "al-liechtenstein": {
      "at": [
@@ -1594,8 +1594,8 @@
   {
    "id": "south-collapse",
    "title": "The Allied left is taken from behind",
-   "time": "c. 14:00-16:00",
-   "narrative": "Napoleon turns south. St Hilaire's division, joined by part of Davout's corps, strikes Sokolnitz from two directions, and the cut-off commanders Kienmayer and Langeron pull out. The sources say Buxhoeveden fled drunk, though this charge comes from hostile accounts. Kienmayer covers the withdrawal with O'Reilly's light cavalry, which beats five of six French regiments before falling back. General panic spreads and the Allied army leaves the field in every direction.",
+   "time": "Afternoon, to c. 16:00",
+   "narrative": "Napoleon turns south. St Hilaire's division, joined by part of Davout's corps, strikes Sokolnitz from two directions, and Kienmayer and Langeron flee as fast as they can. Buxhoeveden, commander of the Allied left, is completely drunk and flees as well. Kienmayer covers the withdrawal with O'Reilly's light cavalry, which beats five of six French regiments before falling back. General panic spreads and the Allied army leaves the field in every direction.",
    "positions": {
     "fr-st-hilaire": {
      "at": [
@@ -1636,7 +1636,7 @@
       16.742,
       49.096
      ],
-     "facing": 90
+     "facing": 320
     },
     "al-col4": {
      "state": "routed",
@@ -1737,7 +1737,7 @@
    "id": "satschan",
    "title": "Retreat to the Satschan ponds",
    "time": "late afternoon",
-   "narrative": "Part of the beaten Allied left retreats south over the frozen Satschan ponds. Napoleon's account says artillery on the Augezd heights smashed the ice and drowned thousands of men and dozens of guns. Local evidence later suggested that when the ponds were drained days afterwards, only a few corpses and about 150 horses were found, so the scale is disputed. Dokhturov keeps his men together and they rally near Neudorf by nightfall, after heavy losses.",
+   "narrative": "Part of the beaten Allied left retreats south over the frozen Satschan ponds. French guns on the Augezd heights pound the troops, now under Dokhturov, and break the ice; men drown and dozens of guns go down with them. Local evidence later suggested that Napoleon's account was exaggerated: when the ponds were drained a few days afterwards, only two or three bodies and some 150 horses were found. Dokhturov keeps his men together and they rally near Neudorf by nightfall, after heavy losses.",
    "positions": {
     "al-col1": {
      "at": [
@@ -1800,7 +1800,7 @@
   },
   {
    "id": "aftermath",
-   "title": "Three emperors, one winner",
+   "title": "Truce, Pressburg and after",
    "time": "2-26 December",
    "narrative": "The Allies lose around 36,000 of 89,000 men and 186 guns, the French around 9,000 of 66,000. France and Austria agree a truce on 4 December and sign the Treaty of Pressburg 22 days later. Austria pays 40 million francs and gives up land. Russian forces withdraw home. The Holy Roman Empire is wound up the following year, Napoleon builds the Confederation of the Rhine, and Prussia, feeling slighted, goes to war with him in 1806."
   }

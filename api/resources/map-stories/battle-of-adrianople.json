@@ -9,9 +9,9 @@
  "title": "Battle of Adrianople",
  "date_label": "9 August 378",
  "year": 378,
- "intro": "In August 378 the eastern emperor Valens led his field army out of Adrianople to destroy a Gothic host that had been in revolt in Thrace for two years. The Goths had crossed the Danube in 376 as refugees from the Huns and had been mistreated by Roman officials. Valens ignored warnings to wait for his western colleague Gratian and rejected Fritigern's last offer of peace. After a hot eight-mile march his tired army reached the Gothic wagon circle on a hill, was drawn into the fight by a premature attack and was enveloped when the Gothic cavalry returned from foraging. Valens died, and about two thirds of his army went with him.",
- "outcome": "Decisive Gothic and Alan victory; Valens killed and the eastern field army destroyed.",
- "uncertainty": "The battlefield is unplaced: three modern theses exist, so all positions are conjectural and use the Muratcali site only as an anchor. Strengths are estimates (12,000-15,000 each) and the Roman line and cavalry placements, the route of the Gothic cavalry and Valens's death are reconstructed or disputed.",
+ "intro": "In August 378 the eastern emperor Valens led his field army out of Adrianople against a Gothic host that had been in revolt in Thrace for two years. The Goths had crossed the Danube in 376 as refugees from the Huns and had been mistreated by Roman officials. Valens ignored advice to wait for his western colleague Gratian and rejected Fritigern's offer of peace. After an eight-mile march his tired and thirsty army reached the Gothic wagon circle on a hill, was drawn into the fight by a premature attack and was enveloped when the Gothic cavalry returned from foraging. Valens died, and about two thirds of his army went with him.",
+ "outcome": "Decisive Gothic and Alan victory; Valens killed and the core of the eastern army destroyed.",
+ "uncertainty": "The exact site is uncertain. Modern historians have proposed three: north of the city and east of the Tonzos near Muratcali, north of the city but west of the Tonzos, and east of the city near Demirhanli. This account follows the Muratcali thesis, so every position is conjectural. Strengths are modern estimates: about 15,000 Romans according to Heather, 12,000-15,000 Goths according to Delbrück and others. Heather puts the Roman losses at 10,000-15,000, Williams and Friel at 20,000. The Roman order of battle, the placing of its cavalry, the route of the Gothic cavalry and the manner of Valens's death are reconstructed or disputed.",
  "sources": [
   {
    "title": "Battle of Adrianople - Wikipedia",
@@ -36,7 +36,7 @@
     }
    ],
    "strength": "c. 15,000 (Heather)",
-   "losses": "10,000-20,000"
+   "losses": "10,000-15,000 (Heather) or 20,000 (Williams & Friel)"
   },
   {
    "id": "g",
@@ -53,7 +53,7 @@
      "role": "Thervingi leader"
     }
    ],
-   "strength": "12,000-15,000",
+   "strength": "12,000-15,000 (Delbrück)",
    "losses": "Unknown"
   }
  ],
@@ -104,7 +104,7 @@
   {
    "id": "r-scholae",
    "side": "r",
-   "kind": "light_infantry",
+   "kind": "cavalry",
    "label": "Scholae (Bacurius)"
   },
   {
@@ -454,9 +454,9 @@
  "steps": [
   {
    "id": "camps",
-   "title": "Two camps north of Adrianople",
+   "title": "Valens at Adrianople, the Goths to the north",
    "time": "6-8 August 378",
-   "narrative": "Valens has gathered his field army at Adrianople and fortified a camp with ditch and rampart, leaving the treasury and officials inside. Scouts report a Gothic force of about ten thousand twenty-five kilometres to the north. Richomeres arrives with a letter from Gratian asking him to wait for the western reinforcements, and the officers agree, but Valens wants a victory of his own. On 8 August Fritigern offers peace in exchange for land, and Valens refuses.",
+   "narrative": "Valens has gathered his field army at Adrianople and fortified a camp with ditches and ramparts. On 6 August scouts report about ten thousand Goths advancing on the city from a position twenty-five kilometres to the north. Richomeres arrives with a letter from Gratian asking him to wait for the western reinforcements, and his officers advise the same, but Valens wants a victory of his own. On 8 August Fritigern offers peace in exchange for land, and Valens refuses.",
    "positions": {
     "r-camp": {
      "at": [
@@ -491,6 +491,36 @@
      "conjectural": true
     }
    },
+   "moves": [
+    {
+     "unit": "g-wagons",
+     "type": "march",
+     "path": [
+      [
+       26.598223,
+       41.890025
+      ],
+      [
+       26.61632,
+       41.80459
+      ]
+     ]
+    },
+    {
+     "unit": "g-foot",
+     "type": "march",
+     "path": [
+      [
+       26.598223,
+       41.887327
+      ],
+      [
+       26.61632,
+       41.802252
+      ]
+     ]
+    }
+   ],
    "entities": [
     {
      "name": "Valens",
@@ -508,7 +538,7 @@
    "id": "march",
    "title": "The march in the heat",
    "time": "Morning to noon, 9 August",
-   "narrative": "Valens leaves Adrianople at dawn and marches about eight Roman miles over rough ground, arriving around noon. His men are tired and thirsty after the August heat. The Gothic camp sits on rising ground, with the wagon circle protecting families and goods. Fritigern's aim is to stall, because Alatheus, Saphrax and the Gothic horse are away foraging.",
+   "narrative": "On the morning of 9 August Valens leaves Adrianople, with the imperial treasury and administration left under guard in the city, and marches about eight miles over difficult ground, arriving around noon. His men arrive tired and thirsty. The Gothic camp sits on top of a hill, with the wagon circle protecting families and goods. Fritigern's aim is to stall, because Alatheus, Saphrax and the Gothic horse are away foraging.",
    "positions": {
     "r-camp": {
      "frame": false
@@ -550,7 +580,7 @@
    "id": "stall",
    "title": "Smoke and negotiation",
    "time": "Early afternoon",
-   "narrative": "The Goths set fire to the fields so that smoke and heat harass the approaching Romans. Envoys cross between the lines to arrange an exchange of hostages. Each hour of talk costs the Romans water and patience, while it buys Fritigern time for his cavalry. Valens forms his army into line facing the hill, with infantry in the centre and horse on the flanks. The exact order is not given in the sources.",
+   "narrative": "The Goths set fire to the fields to delay the Romans and harass them with smoke. Envoys cross between the lines to arrange an exchange of hostages. The talks exasperate the Roman soldiers, while they buy Fritigern time for his cavalry. Valens draws up his heavy infantry, archers and cavalry facing the hill; beyond a left wing, which units stood where cannot be established.",
    "positions": {
     "r-column": {
      "state": "hidden"
@@ -623,7 +653,7 @@
    "id": "scholae",
    "title": "The scholae charge without orders",
    "time": "Mid-afternoon",
-   "narrative": "Before talks conclude, some Roman units open the fight on their own. The imperial scholae, shield bearers and archers under the Iberian prince Bacurius, rush ahead, hoping for an easy win and revenge for two years of raiding. With no support behind them, they are pushed back by the Gothic defenders. The assault shows the discipline breaking and drags the whole line into battle before it is ready.",
+   "narrative": "Before the talks conclude, some Roman units open the fight without orders, believing they will win easily and perhaps eager for revenge after two years of devastation in the Balkans. The imperial scholae, shield-bearing horsemen and archers under the Iberian prince Bacurius, attack. Lacking support, they are easily pushed back by the Gothic defenders. The battle has begun without an order from Valens.",
    "positions": {
     "r-scholae": {
      "at": [
@@ -662,8 +692,15 @@
    "id": "left",
    "title": "The Roman left reaches the wagons",
    "time": "Mid-afternoon",
-   "narrative": "The Roman left wing presses forward until it reaches the circle of wagons. It arrives too late and in poor order, with the rest of the army strung out behind it. The attack stalls in the confined space around the carts, and the Romans are fought to a halt by men fighting for their families.",
+   "narrative": "The Roman left wing presses forward until it reaches the circle of wagons, which the Goths defend with their families and possessions inside. It gets there too late: the Gothic cavalry is about to return.",
    "positions": {
+    "r-scholae": {
+     "at": [
+      26.615114,
+      41.794248
+     ],
+     "state": "wavering"
+    },
     "r-left": {
      "at": [
       26.61632,
@@ -689,6 +726,20 @@
     }
    },
    "moves": [
+    {
+     "unit": "r-scholae",
+     "type": "retreat",
+     "path": [
+      [
+       26.61632,
+       41.801811
+      ],
+      [
+       26.615114,
+       41.794248
+      ]
+     ]
+    },
     {
      "unit": "r-left",
      "type": "attack",
@@ -737,7 +788,7 @@
    "id": "cavalry",
    "title": "The Gothic horse returns",
    "time": "Late afternoon",
-   "narrative": "Alatheus and Saphrax come back with their cavalry, joined by Alans, and fall on the Romans like a thunderbolt, in Ammianus's image. The Roman left, already disordered after the failed assault, is surrounded. Modern writers differ on how many horsemen there were: older accounts made them the decisive force, while recent work gives the Gothic infantry the larger part.",
+   "narrative": "Alatheus and Saphrax come back from foraging with their cavalry, Alans among them, and fall on the Romans, \"descending like a thunderbolt\". The horsemen surround the Roman troops, already in disarray after the failed first assault. Modern writers differ on how many horsemen there were: Charles Oman believed the cavalry made up most of the Gothic force, while T. S. Burns and other recent historians argue that the infantry was the vast majority.",
    "positions": {
     "g-cav": {
      "at": [
@@ -777,8 +828,17 @@
    "id": "crush",
    "title": "Pressed against the hill",
    "time": "Late afternoon",
-   "narrative": "The Romans fall back toward the foot of the hill, where they cannot manoeuvre. Their heavy armour and long shields hamper them, units are packed too close to fight, and the pressure on all sides turns retreat into rout. The cavalry on the Roman right flees rather than hold, leaving the foot isolated.",
+   "narrative": "The Romans fall back to the foot of the hill, where they cannot manoeuvre, encumbered by their heavy armour and long shields. Casualties, exhaustion and psychological pressure turn the retreat into a rout, and most of the Roman cavalry flees.",
    "positions": {
+    "r-left": {
+     "at": [
+      26.609081,
+      41.796046
+     ]
+    },
+    "g-wagons": {
+     "state": "ready"
+    },
     "r-cav-right": {
      "at": [
       26.642862,
@@ -812,6 +872,20 @@
     }
    },
    "moves": [
+    {
+     "unit": "r-left",
+     "type": "retreat",
+     "path": [
+      [
+       26.61632,
+       41.803061
+      ],
+      [
+       26.609081,
+       41.796046
+      ]
+     ]
+    },
     {
      "unit": "r-cav-right",
      "type": "retreat",
@@ -874,7 +948,7 @@
    "id": "rout",
    "title": "Slaughter until nightfall",
    "time": "Evening",
-   "narrative": "The Roman army dissolves. Ammianus says the killing went on until dark, and modern estimates put Roman dead at between ten and twenty thousand, roughly two thirds of the force. Sebastianus and many senior officers fall. A third of the army escapes, some of it toward the walls of Adrianople.",
+   "narrative": "The Roman army dissolves. The Gothic cavalry keeps up its attack and the killing goes on until nightfall. Heather estimates the Roman losses at 10,000 to 15,000, Williams and Friel at 20,000, roughly two thirds of the force. Sebastianus and many other officers fall. A third of the army escapes, some of it toward the walls of Adrianople.",
    "positions": {
     "g-cav": {
      "at": [
@@ -912,8 +986,8 @@
   {
    "id": "valens",
    "title": "The emperor disappears",
-   "time": "Night",
-   "narrative": "Abandoned by his guards, Valens is never seen again and his body is not found. One tale says he reached a peasant's cottage with a few companions; the Goths, unaware who was inside, set it alight and he burned to death. Others think he died unnoticed in the fighting. Either way, it is the end of the senior emperor of the East.",
+   "time": "During the rout",
+   "narrative": "Abandoned by his guards, Valens is never seen again and his body is not found. One story told after the battle says he escaped with a bodyguard and some eunuchs to a peasant's cottage; the Goths, unaware who was inside, set it alight and he burned to death. He may instead have died unrecognised on the field. Either way, the emperor of the East is dead.",
    "positions": {
     "r-valens": {
      "at": [
@@ -955,31 +1029,23 @@
   {
    "id": "after",
    "title": "The Goths before Adrianople",
-   "time": "10 August and after",
-   "narrative": "The victorious Goths march on Adrianople and try to storm it, but the garrison, helped by soldiers shut out the night before, repels them. The defeat destroys the core of the eastern field army and many arsenals in the Danubian provinces. Theodosius, Valens's successor, eventually settles the Goths as allied peoples inside the empire. Their lasting presence changes the frontier for good.",
+   "time": "Immediately after the battle, and later",
+   "narrative": "The victorious Goths march straight on Adrianople and try to take it, but fail; many Roman soldiers who had not been let into the city fight them below the walls. The defeat destroys the core of the eastern army and nearly all the armouries in the Danubian provinces. Theodosius I, Valens's successor, later accepts the Goths once more as allies, but they are never expelled or assimilated and remain a distinct people within the empire's frontiers.",
    "positions": {
     "g-foot": {
      "at": [
-      26.574094,
-      41.714658
+      26.562029,
+      41.680484
      ],
-     "state": "ready",
-     "facing": 200
+     "facing": 210
     },
     "g-cav": {
      "state": "ready",
      "at": [
-      26.580126,
-      41.719155
+      26.569268,
+      41.683182
      ],
-     "facing": 200
-    },
-    "g-wagons": {
-     "state": "ready",
-     "at": [
-      26.576507,
-      41.710161
-     ]
+     "facing": 210
     }
    },
    "moves": [
@@ -992,8 +1058,8 @@
        41.802252
       ],
       [
-       26.574094,
-       41.714658
+       26.562029,
+       41.680484
       ]
      ]
     },
@@ -1006,22 +1072,8 @@
        41.787503
       ],
       [
-       26.580126,
-       41.719155
-      ]
-     ]
-    },
-    {
-     "unit": "g-wagons",
-     "type": "march",
-     "path": [
-      [
-       26.61632,
-       41.80459
-      ],
-      [
-       26.576507,
-       41.710161
+       26.569268,
+       41.683182
       ]
      ]
     }
