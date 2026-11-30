@@ -1,7 +1,8 @@
 """Battle of Zama, 19 October 202 BC (date per Wikidata) — map story builder.
 
-Anchors: field centre = Wikidata P625 (9.44917, 36.29889), near the Draa el Metnan plain south of Sicca (El Kef).
-Places finds no local anchors, so all terrain and the north-south axis are conjectural (mainstream reconstruction).
+Anchors: the article places the field on the Draa el Metnan, a flat area south of Sicca (El Kef, P625 8.7, 36.16667).
+Its distance is not given, so the field centre is a nominal 8 km due south of El Kef (the Wikidata/DB point,
+9.449, 36.299, lies ~67 km east-north-east of El Kef and is not used). Terrain and the north-south axis are conjectural.
 Orientation: Romans in the north facing south; Carthaginians in the south facing north. Roman right (Masinissa,
 Numidians) = west; Roman left (Laelius) = east; Hannibal's Numidian cavalry on his left = west, facing Masinissa;
 African cavalry on his right = east, facing Laelius. Carthaginian third line stood about 200 m behind the second.
@@ -10,11 +11,10 @@ Sources: Wikipedia, Battle of Zama (Polybius and Livy via the article).
 from pipeline.map_stories.geo import arc, ellipse, offset
 from pipeline.map_stories.layout import Story, local_frame, screen, facing_off
 
-ANCHOR = (9.44917, 36.29889)
+SICCA = (8.7, 36.16667)
+ANCHOR = tuple(offset(SICCA, east=0, north=-8000))
 P = local_frame(ANCHOR)
 
-WADI = [P(-2600, 200), P(-1500, 120), P(-300, 260), P(900, 150), P(2600, 300)]
-ROAD = [P(-2600, 1700), P(-1000, 1500), P(1000, 1450), P(2600, 1650)]
 PLAIN = ellipse(P(0, 0), 2900, 1400)
 CAMP_R = ellipse(P(-200, 1700), 500, 250)
 CAMP_C = ellipse(P(200, -1550), 500, 250)
@@ -24,12 +24,12 @@ def build() -> dict:
     st = Story()
 
     # Step 1
-    st.step("roman-lines", "Scipio draws up his legions", "Morning",
+    st.step("roman-lines", "Scipio draws up his legions", None,
         """Scipio brings his army out of its camp onto the open plain. The legionary heavy infantry stands in the
         centre in three ranks: hastati in front, principes behind them and triarii last. Unlike the usual
         chessboard pattern, each maniple of principes sits directly behind a maniple of hastati, which leaves
-        straight lanes through the line. The velites skirmish in those lanes. Masinissa's Numidian horse takes the
-        right, Laelius's Roman and allied horse the left.""")
+        broad lanes through the line. The velites, the light infantry, fill those lanes. Masinissa's Numidian horse
+        takes the right, Laelius's Roman and allied horse the left.""")
     st.put("r-hastati", at=P(0, 520), facing=180, width=1800, depth=50, state="ready")
     st.put("r-principes", at=P(0, 630), facing=180, width=1800, depth=50)
     st.put("r-triarii", at=P(0, 740), facing=180, width=1800, depth=50)
@@ -41,52 +41,54 @@ def build() -> dict:
     st.pin("r-scipio", "r-triarii")
 
     # Step 2
-    st.step("carthage-lines", "Hannibal's three lines", "Morning",
-        """Hannibal, who has had no time to weld his three armies together, keeps them apart. Eighty elephants
-        screened by slingers, archers and javelin-men stand in front. Behind them come the veterans of Mago's
-        army, then Carthaginian and African levies, and about 200 metres further back the men brought home from
-        Italy. His Numidian cavalry faces Masinissa on the left and African horse faces Laelius on the right.""")
-    st.put("c-skirm", at=P(0, -330), facing=0, width=1800, depth=12, state="ready")
-    st.put("c-elephants", at=P(0, -390), facing=0, width=1800, depth=20)
+    st.step("carthage-lines", "Hannibal's three lines", None,
+        """Hannibal, who has had no time to weld his three armies together, keeps them apart. In front stand eighty
+        elephants, spaced about 30 metres apart, with a screen of slingers, archers and javelin-men behind them.
+        Next come the veterans of Mago's army, then Carthaginians and other Africans, either dispirited survivors
+        of earlier campaigns or raw recruits, and about 200 metres further back the men brought home from Italy.
+        His Numidian cavalry faces Masinissa on the left and African horse faces Laelius on the right.""")
+    st.put("c-elephants", at=P(0, -330), facing=0, width=1800, depth=20, state="ready")
+    st.put("c-skirm", at=P(0, -390), facing=0, width=1800, depth=12)
     st.put("c-line1", at=P(0, -480), facing=0, width=1800, depth=50)
     st.put("c-line2", at=P(0, -590), facing=0, width=1800, depth=50)
-    st.put("c-line3", at=P(0, -820), facing=0, width=1700, depth=60)
+    st.put("c-line3", at=P(0, -820), facing=0, width=2100, depth=60)
     st.put("c-cav-num", at=P(-1400, -480), facing=0, width=800, depth=70)
     st.put("c-cav-afr", at=P(1300, -480), facing=0, width=700, depth=60)
     st.put("c-hannibal", at=P(0, -900), facing=0)
     st.pin("c-hannibal", "c-line3")
 
     # Step 3
-    st.step("skirmish", "Javelins on the Numidian flank", "Late morning",
-        """The armies advance. On the western wing the two bodies of Numidian horse trade javelins, charging in
-        small groups and then wheeling away; the fighting is half-hearted. Hannibal then gives the order that
-        sets the battle moving. The elephants lurch forward, and his first two lines follow them.""")
+    st.step("skirmish", "Javelins on the Numidian flank", None,
+        """The armies advance. On the Roman right the two bodies of Numidian horse send out detachments that hurl
+        javelins and then pull back; Lazenby calls the skirmishing desultory. Hannibal then gives the order that
+        sets the battle moving. The elephants charge the Roman infantry, and his first two lines move forward
+        in support.""")
     st.put("c-cav-num", facing=0, at=P(-1400, -380), move="advance", state="engaged")
     st.put("r-masinissa", facing_off(st.pl("c-cav-num"), depth=70, gap=10, facing=180), state="engaged")
-    st.put("c-elephants", at=P(0, -210), move="advance")
-    st.put("c-skirm", at=P(0, -150), move="advance")
+    st.put("c-elephants", at=P(0, -150), move="advance")
+    st.put("c-skirm", at=P(0, -210), move="advance")
     st.put("c-line1", at=P(0, -300), move="advance")
     st.put("c-line2", at=P(0, -410), move="advance")
 
     # Step 4
-    st.step("elephants", "The elephants are met", "Midday",
+    st.step("elephants", "The elephants are met", None,
         """The velites run forward into the gap, throw javelins at the animals and fall back into the lanes. The
-        Roman horns blare, and perhaps weapons beat on shields. Many elephants shy at the noise. Most of them
-        plunge into the empty lanes, where javelins strike their flanks and those that emerge behind the army are
-        hunted down. A few slam into the hastati and do real harm before they are driven off.""")
+        Roman horns blare, and perhaps weapons beat on shields. Some elephants shy at the noise. Most of the rest
+        stampede into the lanes, where javelins strike their flanks and those that emerge behind the army are
+        hunted down. Some charge into the hastati and cause heavy casualties before they are driven off.""")
     st.put("r-velites", at=P(0, 330), move="advance", state="engaged")
     st.put("c-elephants", at=P(0, 330), move="charge", state="engaged", width=1700)
     st.put("r-hastati", state="engaged")
     st.note(P(0, 690), "Elephants lost in the lanes", "event")
 
     # Step 5
-    st.step("cavalry-flight", "Both wings of cavalry drive off the enemy", "Midday",
+    st.step("cavalry-flight", "Both wings of cavalry drive off the enemy", None,
         """Terrified elephants on the Carthaginian left stampede through their own Numidian horse. Masinissa
         seizes the moment and charges, and the broken squadrons flee with his men on their heels. On the other
         wing elephants that balked at the infantry turn on Laelius's horse and are wounded by javelins, then
         they crash into the Carthaginian cavalry. Laelius charges as well. Both Roman horse wings gallop away in
-        pursuit, leaving the infantry to settle the day.""")
-    st.put("c-elephants", state="destroyed")
+        pursuit, leaving the infantry to fight on alone.""")
+    st.put("c-elephants", state="routed")
     st.put("c-cav-num", at=P(-2300, -900), move="rout", state="routed", frame=False)
     st.put("r-masinissa", at=P(-2250, -780), move="pursuit", facing=225, state="engaged", frame=False)
     st.put("c-cav-afr", at=P(2200, -1000), move="rout", state="routed", frame=False)
@@ -94,14 +96,15 @@ def build() -> dict:
     st.put("r-numid-inf", at=P(-1400, 650), state="ready")
 
     # Step 6
-    st.step("first-clash", "Hastati against the first line", "Afternoon",
-        """With the wings empty, the Roman heavy infantry and the first two Carthaginian lines advance and crash
-        together. It is a hard push of shield against shield. The Roman training and swords tell, and the
-        Carthaginian first line breaks. The second line will not let the fugitives through, and they have to
-        slip round its flanks. Many rally there and lengthen the second line's ends.""")
+    st.step("first-clash", "Hastati against the first line", None,
+        """With the wings empty, all three Roman lines and the first two Carthaginian lines advance, while
+        Hannibal's veterans stay where they are. The two front lines crash together in hard hand-to-hand fighting.
+        Roman weapons and organisation tell, and despite further losses among the hastati the Carthaginian first
+        line breaks. The second line will not let the fugitives through, and they have to slip round its flanks.
+        Many rally there and lengthen the second line's ends.""")
     st.hide("c-elephants")
     st.hide("r-velites")
-    st.put("c-skirm", at=P(0, 250), state="routed", frame=True)
+    st.hide("c-skirm")
     st.put("c-line1", at=P(0, 100), move="advance", state="engaged", facing=0)
     st.put("r-hastati", facing_off(st.pl("c-line1"), depth=50, gap=4, facing=180), state="engaged", move="attack")
     st.put("c-line2", at=P(0, -80), move="advance", state="ready")
@@ -110,36 +113,39 @@ def build() -> dict:
     st.put("c-line3", at=P(0, -820))
 
     # Step 7
-    st.step("second-line", "The second line pushes the Romans back", "Afternoon",
+    st.step("second-line", "The second line pushes the Romans back", None,
         """The hastati, already bloodied, now meet the Carthaginian and African spearmen of the second line, who
-        fight fiercely and drive them back in disorder. Scipio has to feed the principes into the fight. They
-        steady the line and at last break the second line, whose men retreat while the hastati chase them. Hannibal
-        does not send his third line forward, and the ground between is slippery with corpses.""")
-    st.put("c-line1", state="destroyed")
-    st.hide("c-skirm")
+        fight fiercely and drive them back in disorder. The Romans have to commit the principes. They steady the
+        line and at last break the second line, whose men flee, pursued impetuously by the hastati. Hannibal does
+        not send his third line forward, and the ground between is slippery with corpses.""")
+    st.hide("c-line1")
     st.put("c-line2", at=P(0, -20), state="engaged", move="advance")
     st.put("r-hastati", at=P(0, 130), state="wavering")
     st.put("r-principes", facing_off(st.pl("c-line2"), depth=50, gap=4, facing=180), state="engaged", move="attack")
     st.note(P(0, 40), "Ground choked with the dead", "label")
 
     # Step 8
-    st.step("recall", "Scipio recalls his men", "Afternoon",
-        """The second line gives way, and the hastati pursue it. Scipio sees the risk and sounds the recall.
-        The Romans pull back and re-form. The hastati stay in the centre while the principes and triarii move out to
-        both sides to build one long line against Hannibal's rested veterans, who overlap it at each end. There is a
-        long pause. Carthaginian survivors gather on the flanks and extend their line.""")
+    st.step("recall", "Scipio recalls his men", None,
+        """Scipio sees a potential trap. Bugles recall the pursuing hastati, who are disciplined enough to break
+        off the chase, and the Romans re-form. Hannibal's rested veterans form a longer
+        line that overlaps the Roman formation at both ends, so the hastati form up in the centre while the
+        principes and triarii move out to each side to make a single line of the same length. There is a long
+        pause, in which the Carthaginians rally survivors of their first two lines to lengthen their own line.""")
     st.put("c-line2", state="routed", at=P(0, -250), move="retreat")
     st.put("r-hastati", at=P(0, 280), facing=180, width=700, state="ready", move="back_water")
     st.put("r-principes", at=P(-750, 280), facing=180, width=800, state="ready", move="flank")
     st.put("r-triarii", at=P(750, 280), facing=180, width=800, state="ready", move="flank")
-    st.put("c-line3", at=P(0, -80), width=1900, state="ready", move="advance")
+    st.pin("r-scipio", "r-hastati")
+    st.put("c-line3", at=P(0, -80), width=2300, state="ready", move="advance")
 
     # Step 9
-    st.step("last-clash", "The last fresh Carthaginian line", "Late afternoon",
-        """The two heavy lines, now nearly equal in men, charge with great fury. Hannibal's soldiers are fresh and
-        veterans of long campaigns. The Romans are tired but flushed with two victories that day. Their line is
-        thinner, so they can no longer swap tired men for fresh ones. The fighting is a grim, even struggle and for
-        some time neither side gives way.""")
+    st.step("last-clash", "The last fresh Carthaginian line", None,
+        """The two heavy lines, now roughly equal in men, charge each other, in Polybius's words "with the greatest
+        fire and fury". Hannibal's soldiers are fresh and veterans of many years. Many of the Romans are tired, but
+        their two victories that day would have lifted their spirits. Their line is thinner, so they can no longer feed
+        fresh men into the fight. Lazenby calls it "a grim business"; for some time neither side gains the
+        advantage.""")
+    st.hide("c-line2")
     st.put("c-line3", at=P(0, 20), facing=0, state="engaged", move="attack")
     st.put("r-hastati", facing_off(st.pl("c-line3"), depth=40, gap=4, facing=180, width=700), state="engaged")
     st.put("r-principes", at=P(-750, 70), facing=180, state="engaged")
@@ -147,24 +153,23 @@ def build() -> dict:
     st.note(P(0, 120), "Even, grinding fight", "clash")
 
     # Step 10
-    st.step("cavalry-return", "The cavalry come back", "Late afternoon",
-        """Masinissa and Laelius ride back from their long pursuit, at about the same moment. With the Carthaginian
-        infantry pinned in the front, nothing can prevent the horse from falling on their rear. Both
-        wings crash into the rear of the line. Polybius says the cavalry came back at just the right time.""")
-    st.put("r-masinissa", at=P(-900, -520), facing=0, state="engaged", move="charge", frame=True)
-    st.put("r-laelius", at=P(900, -520), facing=0, state="engaged", move="charge", frame=True)
-    st.put("c-cav-num", state="destroyed")
-    st.put("c-cav-afr", state="destroyed")
+    st.step("cavalry-return", "The cavalry come back", None,
+        """Masinissa and Laelius ride back from their pursuit, apparently at about the same moment. With the
+        Carthaginian infantry fiercely engaged to their front, nothing can prevent the horse from falling on their
+        rear. Both wings crash into the rear of the line. Philip Sabin writes that they arrived "in the nick of
+        time".""")
+    st.put("r-masinissa", at=P(-650, -50), facing=0, state="engaged", move="charge", frame=True)
+    st.put("r-laelius", at=P(700, -45), facing=0, state="engaged", move="charge", frame=True)
+    st.hide("c-cav-num")
+    st.hide("c-cav-afr")
 
     # Step 11
-    st.step("rout", "The Carthaginian line collapses", "Dusk",
-        """Attacked from front and rear, the line gives way. Most of Hannibal's last line is cut down where it
-        stands, and the survivors are caught by the cavalry. Hannibal gets away with a few others, but the army he
-        led to Zama is destroyed.""")
+    st.step("rout", "The Carthaginian line collapses", None,
+        """Attacked from front and rear, the line collapses and there is a great massacre. Polybius counts 20,000
+        Carthaginians killed and as many taken prisoner, which accounts for the whole army. Hannibal is one of the few who escape, and
+        he makes for the main Carthaginian base at Hadrumetum.""")
     st.put("c-line3", state="destroyed", at=P(0, 20))
-    st.put("c-hannibal", at=P(-900, -1500), move="retreat", facing=180, state="ready")
-    st.put("r-masinissa", at=P(-800, -450), facing=0, state="engaged")
-    st.put("r-laelius", at=P(800, -450), facing=0, state="engaged")
+    st.put("c-hannibal", at=P(1500, -1300), move="retreat", facing=105, state="ready")
     st.put("r-hastati", state="ready")
     st.put("r-principes", state="ready")
     st.put("r-triarii", state="ready")
@@ -174,31 +179,40 @@ def build() -> dict:
         slug="battle-of-zama", kind="battle",
         entity={"name": "Battle of Zama", "wikidata": "Q200056"},
         title="Battle of Zama", date_label="19 October 202 BC", year=-202,
-        intro="""In 202 BC, on open ground inland from Carthage, the Second Punic War came to its end. Scipio had
-        carried the war to Africa and defeated two armies. Carthage recalled Hannibal from Italy to meet him. Hannibal
-        lacked both time and cavalry that could match the Numidians who had come over to Scipio under Masinissa. His
-        army was a patchwork of the survivors of three different forces. He marched inland for five days and camped
-        about three kilometres from the Roman camp, and battle was now certain. The battle took place on a plain generally placed south of
-        Sicca, modern El Kef. The two sides were close to equal in infantry but the Romans had the stronger cavalry. The
-        outcome turned on the elephants, the cavalry flanks and Scipio's discipline.""",
-        outcome="Decisive Roman victory; Carthage soon accepted a harsh peace, ending the Second Punic War.",
-        uncertainty="""The exact site is disputed; the story centres on Wikidata's coordinates, and every terrain item
-        is conjectural. The north-south axis, camp positions and distances are reconstructions. Armies' sizes
-        vary: the Carthaginian third line is estimated at 12,000 to 20,000, and the second line's strength is
-        unknown. Where the 6,000 Numidian infantry stood is unknown (placed conjecturally behind Masinissa).
-        Depths, gaps and the length of the cavalry pursuit are schematic. Scholars debate whether Hannibal meant
-        the retreat of his second line to bait the Romans.""",
-        sources=[{"title": "Battle of Zama — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Zama", "kind": "web"}],
+        intro="""In 202 BC, on open ground in what is now Tunisia, Scipio and Hannibal fought the battle that made
+        Carthage capitulate in the Second Punic War. Scipio had carried the war to Africa and repeatedly beaten the
+        Carthaginians and their Numidian allies. Carthage recalled Hannibal from Italy. Hannibal lacked both time
+        and cavalry that could match the Numidians who had come over to Scipio under Masinissa. His army was a
+        patchwork of the survivors of three different forces. He marched inland from his base at Hadrumetum for five
+        days and camped about three kilometres from the Roman army, which all but guaranteed a battle. The field is
+        generally, but not universally, placed on a flat area south of Sicca, modern El Kef. The Carthaginians had
+        more men and 80 war elephants, but the Romans were stronger in cavalry. The day was decided when the Roman
+        cavalry, back from chasing off Hannibal's horsemen, fell on the rear of his last infantry line.""",
+        outcome="Decisive Roman victory; Carthage capitulated and in spring 201 BC accepted a peace dictated by Rome, ending the Second Punic War.",
+        uncertainty="""The exact site is disputed. It is generally placed on the Draa el Metnan, a flat area south of
+        Sicca (El Kef); Livy puts Scipio's camp, near which the battle was fought, at Naraggara (Sakiet Sidi Youssef)
+        on the Tunisia-Algeria border. The position of the field, the north-south line of the armies, the camps, the
+        depths of the formations and the distances between the lines, apart from the 200 metres in front of
+        Hannibal's third line, are reconstructions. Roman strength is given as about 40,000 (Nigel Bagnall) or as
+        29,000 or 30,000 (most modern historians). Most give the Carthaginians 40,000, following Polybius; Appian's
+        50,000 is discounted by many. Hannibal's third line is variously estimated at 12,000, 15,000-20,000 or
+        20,000; the second line's strength is not known. The ancient sources do not say what the 6,000 Numidian
+        infantry did. Most modern accounts put the elephants in front of the Carthaginian light infantry; José Lago
+        has the light infantry in front of and between them until they charged. Bagnall suggests the second line's
+        withdrawal was more deliberate than the ancient sources portray, and Taylor believes Hannibal hoped the
+        Romans would rush forward into a prepared envelopment.""",
+        sources=[{"title": "Battle of Zama — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Zama", "kind": "web"},
+                 {"title": "Zama (Tunisia) — Wikipedia", "url": "https://en.wikipedia.org/wiki/Zama_(Tunisia)", "kind": "web"}],
         sides=[
             {"id": "r", "name": "Rome", "color": "#b91c1c",
              "polity": {"name": "Roman Republic", "wikidata": "Q17167"},
              "commanders": [{"name": "Scipio Africanus", "wikidata": "Q2253", "role": "Roman commander"}],
-             "strength": "c. 29,000-30,000 (6,100 cavalry)", "losses": "At least 1,500 killed"},
+             "strength": "c. 29,000-30,000 (most modern historians) or 40,000 (Nigel Bagnall); 6,100 cavalry", "losses": "1,500 killed (Polybius); many wounded"},
             {"id": "c", "name": "Carthage", "color": "#1d4ed8",
              "polity": {"name": "Ancient Carthage", "wikidata": "Q2429397"},
              "commanders": [{"name": "Hannibal", "wikidata": "Q36456", "role": "Carthaginian commander"}],
-             "strength": "c. 40,000-50,000 (4,000 cavalry, 80 elephants)",
-             "losses": "c. 20,000 killed, 20,000 captured"},
+             "strength": "c. 40,000 (most modern historians, after Polybius) or 50,000 (Appian); 4,000 cavalry, 80 elephants",
+             "losses": "20,000 killed, 20,000 captured (Polybius)"},
         ],
         units=[
             {"id": "r-hastati", "side": "r", "kind": "heavy_infantry", "label": "Hastati"},
@@ -212,7 +226,7 @@ def build() -> dict:
             {"id": "c-skirm", "side": "c", "kind": "light_infantry", "label": "Slingers, archers, javelins"},
             {"id": "c-elephants", "side": "c", "kind": "elephants", "label": "War elephants", "strength": "80"},
             {"id": "c-line1", "side": "c", "kind": "heavy_infantry", "label": "First line (Mago's army)"},
-            {"id": "c-line2", "side": "c", "kind": "heavy_infantry", "label": "Second line (levies)"},
+            {"id": "c-line2", "side": "c", "kind": "heavy_infantry", "label": "Second line (Carthaginians and Africans)"},
             {"id": "c-line3", "side": "c", "kind": "heavy_infantry", "label": "Third line (Italy veterans)"},
             {"id": "c-cav-num", "side": "c", "kind": "light_cavalry", "label": "Numidian cavalry"},
             {"id": "c-cav-afr", "side": "c", "kind": "cavalry", "label": "African cavalry"},
@@ -220,10 +234,8 @@ def build() -> dict:
         ],
         terrain=[
             {"id": "plain", "kind": "field", "label": "Plain (Draa el Metnan?)", "area": PLAIN, "conjectural": True},
-            {"id": "wadi", "kind": "stream", "label": "Dry watercourse", "line": WADI, "conjectural": True},
-            {"id": "road", "kind": "road", "label": "Track to Sicca", "line": ROAD, "conjectural": True},
             {"id": "camp-r", "kind": "camp", "label": "Roman camp", "area": CAMP_R, "conjectural": True},
             {"id": "camp-c", "kind": "camp", "label": "Carthaginian camp", "area": CAMP_C, "conjectural": True},
-            {"id": "sicca", "kind": "town", "label": "Sicca (El Kef)", "at": P(-2500, 1900), "conjectural": True},
+            {"id": "sicca", "kind": "town", "label": "Sicca (El Kef)", "at": list(SICCA)},
         ],
     )
