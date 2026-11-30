@@ -29,6 +29,7 @@ MOSTAR = (17.8077, 43.3436)
 KNIN = (16.1994, 44.0409)
 GORNJI_VAKUF = (17.5794, 43.9401)
 KUPRES = (17.2775, 43.9928)
+DONJI_VAKUF = (17.3950, 44.1445)       # (OSM)
 DRVAR = (16.3846, 44.3741)
 KLJUC = (16.7762, 44.5333)
 LIVNO = (17.0042, 43.8259)
@@ -241,9 +242,13 @@ def build() -> dict:
 
     outside = _poly(SERBIA_SIDE, CROATIA_SIDE)
     # the north-west, with the Sana towns the ARBiH took from the VRS in 1995 (narrow round Bosanska Krupa, the Bihać pocket)
-    # and the ground north of Livno that Operation Winter '94 took from the VRS
-    north_west = _poly(hull(BANJA_LUKA, PRIJEDOR, KRUPA, PETROVAC, DRVAR, GRAHOVO, KUPRES, km=8),
-                       hull(BANJA_LUKA, PRIJEDOR, KLJUC, KUPRES, km=20), hull(GLAMOC, KUPRES, km=12))
+    # and the ground north of Livno that Operation Winter '94 took from the VRS; cut back between Jajce and Kupres so that
+    # Bugojno (seized by the ARBiH in late July 1993) stays outside and Donji Vakuf (VRS-held in June 1993) inside
+    wide_nw = _poly(hull(BANJA_LUKA, PRIJEDOR, KRUPA, PETROVAC, DRVAR, GRAHOVO, KUPRES, km=8),
+                    hull(BANJA_LUKA, PRIJEDOR, KLJUC, KUPRES, km=20), hull(GLAMOC, KUPRES, km=12))
+    north_west = wide_nw.intersection(_poly(hull(BANJA_LUKA, PRIJEDOR, KRUPA, PETROVAC, DRVAR, GRAHOVO, KUPRES, km=8),
+                                            hull(BANJA_LUKA, PRIJEDOR, KLJUC, JAJCE, km=20), hull(GLAMOC, KUPRES, km=12),
+                                            hull(JAJCE, DONJI_VAKUF, KUPRES, km=5)))
     features = [
         city("sarajevo", SARAJEVO, "Sarajevo", name="Sarajevo", qid="Q11194", kind="city"),
         city("srebrenica", SREBRENICA, "Srebrenica", name="Srebrenica", qid="Q156053", kind="town"),

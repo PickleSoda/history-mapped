@@ -33,7 +33,7 @@ def build() -> dict:
     # 2
     st.step("ibn-saad", "Umar ibn Sa'd arrives", "3 October 680",
             """The next day another Kufan army of about 4,000 men arrived under Umar ibn Sa'd, governor of Ray, who had been sent
-            to put down a local rebellion and was then recalled to deal with Husayn. By the article's account he was unwilling to
+            to put down a local rebellion and was then recalled to deal with Husayn. At first he was unwilling to
             fight, but gave way when Ibn Ziyad threatened to take his governorship away. Talks with Husayn followed, and Ibn Sa'd
             reported that Husayn was ready to go back. Shi'a sources say the Kufan army later grew to 30,000.""")
     st.put("u-centre", at=P(420, 0), facing=270, width=220, depth=30, conjectural=True)
@@ -51,7 +51,7 @@ def build() -> dict:
             from the camp, and the course of the Euphrates in 680, are not fixed by the sources.""")
     st.put("u-river", at=P(900, 40), facing=270, width=100, depth=20, strength_n=500, conjectural=True)
     st.put("h-water", at=P(40, 0), facing=90, width=40, depth=10, conjectural=True)
-    st.put("h-water", at=P(850, -30), move="advance", conjectural=True)
+    st.put("h-water", at=P(850, -30), move="advance", via=(P(150, 400), P(650, 400)), conjectural=True)
     st.note(P(1000, 120), "Road to the river held by 500 horsemen", "label", conjectural=True)
 
     # 4
@@ -113,7 +113,7 @@ def build() -> dict:
             """Ibn Sa'd's army shot several volleys of arrows, which were followed by duels in which several of Husayn's companions
             were killed. Al-Hurr is reported to have killed two men in single combat and to have been one of the first on Husayn's
             side to fall. The line of the Kufan advance and the length of the exchange are not stated in the sources; the
-            positions on the map are a reconstruction.""")
+            positions shown are a reconstruction.""")
     st.put("u-centre", at=P(180, 0), move="advance")
     st.fire("u-centre", P(25, 0), "volleys")
     st.put("hurr", state="killed", conjectural=True)
@@ -150,7 +150,7 @@ def build() -> dict:
     # 10
     st.step("tents", "The tents are burned and Husayn's companions are surrounded", "Around noon, 10 October",
             """The Kufans could come at Husayn's force only from the front, so Ibn Sa'd had every tent burned except the one Husayn and
-            his family used. By the article's account the plan backfired, because the flames held up the Umayyad advance for a time.
+            his family used. The plan backfired, because the flames held up the Umayyad advance for a time.
             After the noon prayer Husayn's companions were surrounded and almost all were killed. His relatives, who had not yet
             fought, then went in: his son Ali al-Akbar, his half-brothers including Abbas, and sons of Aqil, Ja'far and Hasan
             were killed.""")
@@ -168,7 +168,8 @@ def build() -> dict:
     st.step("husayn", "The death of Husayn", "Afternoon, 10 October",
             """The Umayyad soldiers hesitated to attack Husayn directly, but as he went toward the river to drink an arrow struck him
             in the mouth. Shimr advanced with foot soldiers and urged the hesitant men on; Husayn was wounded on the hand and
-            shoulder, fell, and was stabbed and decapitated by Sinan ibn Anas. Al-Tabari and al-Baladhuri give no account of
+            shoulder, fell, and was stabbed and decapitated; some accounts name Sinan ibn Anas as the one who did it, others
+            Shimr. Al-Tabari and al-Baladhuri give no account of
             Abbas's death; al-Mufid says he went to the river with Husayn, became separated, and was surrounded and killed.
             Seventy or seventy-two died on Husayn's side and eighty-eight in Ibn Sa'd's army.""")
     st.put("h-centre", at=P(-20, 0), state="destroyed")
@@ -211,16 +212,17 @@ def build() -> dict:
         outcome="Umayyad victory: Husayn and most of his family members and close companions were killed; the surviving members of his family were taken captive.",
         uncertainty="""The numbers are disputed. Most accounts give Husayn thirty-two horsemen and forty foot soldiers; some
         give forty-five horsemen and a hundred foot, or a few hundred men. Ibn Sa'd's army is given as 4,000, and as 30,000 in
-        Shi'a sources. Deaths are given as seventy or seventy-two on Husayn's side and eighty-eight on the Kufan side (the
-        infobox says 100 or more). From a brief official report to Yazid, Lammens concluded the fight was a massacre over in an
+        Shi'a sources. Deaths are given as seventy or seventy-two on Husayn's side and eighty-eight (or 100 or more) on the
+        Kufan side. From a brief official report to Yazid, Lammens concluded the fight was a massacre over in an
         hour and the detailed accounts Iraqi fabrications; Vaglieri, Madelung and Wellhausen hold that it lasted from sunrise
         to sunset and that the overall account is reliable. Most eyewitnesses were from Ibn Sa'd's army, and Wellhausen held
-        that most of them embellished their accounts in Husayn's favour. Madelung doubts the reported offers Husayn made in the night
-        talks; Abbas's death is told by al-Mufid, not al-Tabari or al-Baladhuri; Lammens suggests the story of Yazid poking
+        that most embellished their accounts in Husayn's favour. Madelung doubts the reported offers Husayn made in the night
+        talks; Abbas's death is told by al-Mufid, not al-Tabari or al-Baladhuri. Accounts differ on who killed and
+        decapitated Husayn: some name Sinan ibn Anas, others Shimr. Lammens suggests the story of Yazid poking
         Husayn's mouth duplicates one about Ibn Ziyad. Wellhausen and Madelung hold Yazid rather than Ibn Ziyad responsible.
         Historians differ on Husayn's motives: a premature political bid (Wellhausen, Lammens), religious conviction
         (Vaglieri, Madelung) or a search for martyrdom (Jafri, Momen). The camp site, the Euphrates' course in 680, the water
-        road and every formation on the map are reconstructions.""",
+        road and all formations shown are reconstructions.""",
         sources=[{"title": "Battle of Karbala - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Karbala", "kind": "web"},
                  {"title": "Al-Hurr ibn Yazid al-Tamimi - Wikipedia",
                   "url": "https://en.wikipedia.org/wiki/Al-Hurr_ibn_Yazid_al-Tamimi", "kind": "web"}],
@@ -230,7 +232,7 @@ def build() -> dict:
              "commanders": [{"name": "Ubayd Allah ibn Ziyad", "wikidata": "Q2617539", "role": "governor of Kufa"},
                             {"name": "Umar ibn Sa'd", "wikidata": "Q618360", "role": "field commander"},
                             {"name": "Shimr ibn Dhi al-Jawshan", "wikidata": "Q4165720", "role": "commander of the left wing"}],
-             "strength": "4,000 (Shi'a sources: 30,000)", "losses": "88 dead per the article (infobox: 100+)"},
+             "strength": "4,000 (Shi'a sources: 30,000)", "losses": "88 dead (also given as 100+)"},
             {"id": "alid", "name": "Husayn's party", "color": "#15803d",
              "polity": {"name": "Alids", "wikidata": "Q1263379"},
              "commanders": [{"name": "Husayn ibn Ali", "wikidata": "Q112128", "role": "leader"},
@@ -252,7 +254,7 @@ def build() -> dict:
             {"id": "u-hurr", "side": "umayyad", "kind": "cavalry", "label": "Al-Hurr's vanguard", "strength": "c. 1,000"},
             {"id": "u-centre", "side": "umayyad", "kind": "infantry", "label": "Kufan centre (Ibn Sa'd)"},
             {"id": "u-right", "side": "umayyad", "kind": "infantry", "label": "Right wing (Amr)"},
-            {"id": "u-left", "side": "umayyad", "kind": "infantry", "label": "Left wing (Shimr)"},
+            {"id": "u-left", "side": "umayyad", "kind": "infantry", "label": "Left wing"},
             {"id": "u-ibnsaad", "side": "umayyad", "kind": "commander", "label": "Umar ibn Sa'd"},
             {"id": "u-shimr", "side": "umayyad", "kind": "commander", "label": "Shimr"},
             {"id": "u-amr", "side": "umayyad", "kind": "commander", "label": "Amr ibn al-Hajjaj"},

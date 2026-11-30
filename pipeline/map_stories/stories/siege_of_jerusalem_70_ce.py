@@ -31,8 +31,8 @@ def build() -> dict:
     st.step("converge", "Four legions converge on Jerusalem", "Early Nisan 70 (March/April)", """
         Titus leaves his base at Caesarea Maritima with Legio XII Fulminata and Legio XV Apollinaris, and rests at Gophna about 21 km north of the city.
         Legio V Macedonica comes up from the west by way of Emmaus, and Legio X Fretensis from the east through Jericho. Titus camps in the
-        Valley of Thorns near Gibeah, about 4.8 km from Jerusalem. Inside, the three rebel leaders still hold separate districts: Simon bar Giora the Upper and Lower
-        City, John of Gischala most of the Temple Mount, Eleazar ben Simon its inner court.""")
+        Valley of Thorns near Gibeah, about 4.8 km from Jerusalem. Inside, the three rebel leaders still hold separate districts: Eleazar ben Simon the Temple's
+        inner court, John of Gischala most of the Temple Mount, and Simon bar Giora, with the largest force, the Upper City.""")
     st.put("r-xii", at=P(300, 4300), facing=180, width=240, depth=40, conjectural=C, frame=False)
     st.put("r-xv", at=P(-50, 4550), facing=180, width=240, depth=40, conjectural=C, frame=False)
     st.put("r-aux", at=P(500, 4500), facing=180, width=300, depth=40, conjectural=C, frame=False)
@@ -101,8 +101,8 @@ def build() -> dict:
         cutting off supplies and escape. Inside, famine worsens, rebels attack people trying to flee, and Simon executes suspected advocates of surrender.""")
     st.put("r-ram", at=P(-190, 360), facing=180, move="advance", conjectural=C)
     st.put("j-john", at=P(-165, 280), facing=0, width=160, depth=30, label="John of Gischala's men", move="march", conjectural=C)
-    st.put("r-ram2", at=P(-610, 70), facing=250, width=160, depth=30, conjectural=C, state="engaged")
-    st.put("j-simon", at=P(-560, -60), facing=60, width=260, depth=40, move="march", conjectural=C, state="engaged")
+    st.put("r-ram2", at=P(-640, -100), facing=210, width=160, depth=30, conjectural=C, state="engaged")
+    st.put("j-simon", at=P(-665, -150), facing=30, width=260, depth=40, move="march", conjectural=C, state="engaged")
     st.note(P(-290, 330), "John's mine collapses the ramps", "event")
     st.note(P(-1100, -100), "Circumvallation, 39 stadia (Josephus)", "label")
     # ---- 7
@@ -115,7 +115,7 @@ def build() -> dict:
     st.put("r-ram", at=P(-175, 345), facing=180, move="advance", conjectural=C)
     st.put("j-john", at=P(-40, 190), facing=0, width=240, depth=40, move="march", conjectural=C, state="engaged")
     st.put("r-ram2", state="ready")
-    st.put("j-simon", at=P(-560, -140), state="ready", conjectural=C)
+    st.put("j-simon", at=P(-600, -200), state="ready", conjectural=C)
     st.note(P(-280, 260), "Outworks stormed 1 Tammuz; Antonia falls", "capture")
     # ---- 8
     st.step("temple-ramps", "Ramps against the Temple; porticoes burn", "24 Tammuz - 8 Av (July/August)", """
@@ -147,7 +147,7 @@ def build() -> dict:
     st.put("r-xv", at=P(-100, -380), facing=180, move="advance", conjectural=C, state="ready")
     st.put("r-xii", at=P(60, -230), facing=180, move="advance", conjectural=C)
     st.put("j-john", at=P(-420, -250), facing=270, width=200, depth=40, move="retreat", state="ready", label="Rebels fall back", conjectural=C)
-    st.put("j-simon", at=P(-690, -190), facing=90, width=300, depth=50, move="retreat", state="ready", conjectural=C)
+    st.put("j-simon", at=P(-680, -250), facing=90, width=300, depth=50, move="retreat", state="ready", conjectural=C)
     st.put("r-ram", state="ready")
     st.note(P(-130, -80), "Parley, perhaps at Wilson's Arch", "label")
     st.note(P(-60, -560), "Lower City burns", "event")
@@ -156,18 +156,18 @@ def build() -> dict:
         The Upper City is the last district to fall. On 20 Av the Romans begin ramps to the northwest and northeast. Five Idumaean leaders secretly offer to
         surrender and are executed by Simon bar Giora, who also imprisons the remaining leaders, though many Idumaeans still defect. Within eighteen days the
         siegeworks are complete, and on 7 Elul the Romans launch their final assault. Once the wall is breached, resistance collapses quickly. The defenders abandon the towers of Herod's citadel.""")
-    st.put("r-v", at=P(-600, 120), facing=230, move="advance", conjectural=C, state="engaged")
-    st.put("r-x", at=P(-330, -25), facing=270, move="advance", conjectural=C, state="engaged")
-    st.put("r-ram2", at=P(-640, 40), facing=240, conjectural=C, state="engaged")
-    st.put("j-simon", at=P(-570, -140), facing=45, width=300, depth=50, move="march", conjectural=C, state="engaged")
+    st.put("r-v", at=P(-560, -50), facing=200, move="advance", conjectural=C, state="engaged")
+    st.put("r-x", at=P(-330, -55), facing=190, move="advance", conjectural=C, state="engaged")
+    st.put("r-ram2", at=P(-640, -105), facing=210, conjectural=C, state="engaged")
+    st.put("j-simon", at=P(-600, -205), facing=20, width=300, depth=50, move="march", conjectural=C, state="engaged")
     st.put("j-john", at=P(-420, -250), state="ready")
-    st.note(P(-600, 60), "Upper City wall breached, 7 Elul", "clash")
+    st.note(P(-610, -150), "Upper City wall breached, 7 Elul", "clash")
     # ---- 12
     st.step("aftermath", "Standards over the towers; the city burns", "7-8 Elul (c. 8 September)", """
         The last counterattack is repelled and the rebel leaders flee into the underground tunnels. Roman soldiers raise their standards over the captured
         towers and cut down civilians in the streets and houses, with the killing ending only at nightfall. Some families are found already dead of starvation. By
         morning Jerusalem is in flames. The Romans systematically demolish most of the city. Modern scholars regard Josephus's toll of 1.1 million dead as greatly exaggerated.""")
-    st.put("r-v", at=P(-680, -170), facing=90, move="advance", conjectural=C)
+    st.put("r-v", at=P(-660, -240), facing=90, move="advance", conjectural=C)
     st.put("j-simon", at=P(-450, -300), facing=90, width=120, depth=30, move="retreat", state="hidden", conjectural=C)
     st.put("j-john", at=P(-300, -320), width=120, depth=30, state="hidden", conjectural=C)
     st.put("r-x", state="ready")
@@ -188,7 +188,10 @@ def build() -> dict:
                "They united once the Romans attacked the walls. Attacking from the north and northeast, the only sides without ravines, the Romans took the Third and "
                "Second Walls, then Antonia, destroyed the Second Temple in the month of Av, and stormed the Upper City in early September. Most of Jerusalem was then demolished."),
         outcome="Roman victory: the Temple destroyed, most of the city razed and much of its population killed, enslaved or displaced; the revolt's effective end.",
-        uncertainty=("Positions of legions and engines are reconstructed, and the wall and valley lines are schematic. Modern scholars regard Josephus's "
+        uncertainty=("Positions of legions and engines are reconstructed, and the wall and valley lines are schematic. Accounts of the factions' districts "
+                     "differ over the Lower City: one has Simon bar Giora holding the Upper and Lower cities; another gives John of Gischala the southeastern hill, "
+                     "where the Lower City lay, as well as most of the Temple Mount, and Simon the remainder; a third has Simon holding the whole Upper City and "
+                     "some of the Lower City, and John parts of the Lower City and the Temple's outer court. Modern scholars regard Josephus's "
                      "1.1 million dead as greatly exaggerated; Tacitus gives 600,000 besieged, Seth Schwartz puts Roman Palestine's whole population near one million, "
                      "and Guy Rogers estimates 20,000-30,000 deaths. Menahem Stern accepts Josephus's 23,400 armed men as realistic. Scholars dispute responsibility "
                      "for the Temple's destruction: Josephus says Titus tried to save it, which Grabbe calls unbelievable (Goodman finds the fire itself plausible); Sulpicius Severus and the Babylonian Talmud "
@@ -199,9 +202,9 @@ def build() -> dict:
             {"id": "a", "name": "Roman Empire", "color": "#b91c1c", "polity": {"name": "Roman Empire", "wikidata": "Q2277"},
              "commanders": [{"name": "Titus", "wikidata": "Q1421", "role": "commander"},
                             {"name": "Tiberius Julius Alexander", "wikidata": "Q361357", "role": "second-in-command"}],
-             "strength": "at least 48,200", "losses": "not given in the article"},
+             "strength": "at least 48,200", "losses": "unknown"},
             {"id": "b", "name": "Jewish rebels", "color": "#1d4ed8", "polity": {"name": "Jewish rebels"},
-             "commanders": [{"name": "Simon bar Giora", "wikidata": "Q459257", "role": "Upper and Lower City"},
+             "commanders": [{"name": "Simon bar Giora", "wikidata": "Q459257", "role": "Upper City"},
                             {"name": "John of Gischala", "wikidata": "Q943070", "role": "Temple Mount"},
                             {"name": "Eleazar ben Simon", "wikidata": "Q2723579", "role": "Temple, inner court"}],
              "strength": "c. 23,400 armed men (Josephus; Stern accepts)", "losses": "disputed: tens of thousands (Rogers) to 1.1 million (Josephus)"},

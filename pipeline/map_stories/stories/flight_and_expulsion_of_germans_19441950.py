@@ -29,7 +29,7 @@ KOCEVJE = (14.86, 45.64)
 MARIBOR = (15.65, 46.56)
 VIENNA = (16.37, 48.21)
 COPEN = (12.57, 55.68)
-BORNHOLM = (14.80, 55.10)
+GUSTLOFF = (17.4213, 55.0729)   # wreck of the Wilhelm Gustloff, Q155014 P625
 POTSDAM = (13.07, 52.42)   # Potsdam Conference P625
 
 EAST_PR = ("East Prussia", "Q103801")
@@ -41,7 +41,8 @@ POTSDAM_C = ("Potsdam Conference", "Q151187")
 POTSDAM_A = ("Potsdam Agreement", "Q277476")
 
 TREK = [KON, DANZIG, KOLBERG]
-SEA = [PILLAU, (17.5, 55.2), BORNHOLM, COPEN]
+# At sea: south of Bornholm, along the Scanian coast, round Falsterbo and up the Øresund.
+SEA = [PILLAU, (17.5, 55.2), (15.0, 54.85), (12.72, 55.30), (12.72, 55.55), (12.68, 55.69), COPEN]
 SIL = [WROCLAW, (15.5, 51.1), DRESDEN]
 SUD = [USTI, DRESDEN]
 PL_TR = [WROCLAW, GORLITZ, BERLIN]
@@ -104,10 +105,10 @@ def build() -> dict:
     st.put("usil", start=list(WROCLAW), at=list(DRESDEN), move="migrate", via=[(15.5, 51.1)])
     conj(st)
     st.put("uship", at=list(PILLAU))
-    st.note(offset(PILLAU, east=-150_000, north=130_000), "Wilhelm Gustloff sunk, ~9,000 dead", "death")
+    st.note(list(GUSTLOFF), "Wilhelm Gustloff sunk, ~9,000 dead", "death")
 
     st.step("denmark", "Refuge by sea in Denmark", "February to May 1945", """
-        From February to May 1945 up to 250,000 Germans, mainly from East Prussia, Pomerania and the Baltic states, travelled by sea to Denmark. They were refugees from the east of Germany, not expellees, and Danes of German ethnicity were not expelled. Refugees from Denmark were taken into the French zone in December 1946; France had otherwise kept later-arriving expellees out of its zone, and the article calls the step humanitarian, citing the high death toll among German refugees in Denmark (13,492 deaths in 1945, 7,000 of them children under five).""",
+        From February to May 1945 up to 250,000 Germans, mainly from East Prussia, Pomerania and the Baltic states, travelled by sea to Denmark. They were refugees from the east of Germany, not expellees, and Danes of German ethnicity were not expelled. France had kept later-arriving expellees out of its zone, but in December 1946 it took German refugees from Denmark into it, a humanitarian act that saved many lives, given the high death toll German refugees faced in Denmark. In 1945, 13,492 German refugees died there, among them 7,000 children under five.""",
             date=when(1945, 2, end=(1945, 5)), camera={"center": [14.5, 54.8], "zoom": 5.0},
             entities=[ent(*GERMANY, role="refugees' home country; they sailed to Denmark")])
     st.state("sea", active=True, line=sea_chain(SEA))
@@ -187,9 +188,9 @@ def build() -> dict:
     st.put("ucz2", start=list(PRAGUE), at=list(MUNICH), move="migrate", via=[CHEB])
     conj(st)
 
-    st.step("last-wave", "Camps close and last departures", "1947 to 1948", """
-        From 1947 more than 100,000 survivors of the Soviet occupation of northern East Prussia, now Kaliningrad Oblast, were evacuated to Germany, according to the Federal Statistical Office. In March 1948 the Yugoslav camp system closed, and survivors were allowed to leave for Germany; by 1950, 150,000 Germans from Yugoslavia were classified as expelled in Germany, 150,000 in Austria, 10,000 in the United States and 3,000 in France. Expellees from Soviet-ruled areas were deported westward until the end of 1947.""",
-            date=when(1947, 1, end=(1948, 12)), camera={"center": [16.0, 48.5], "zoom": 4.6},
+    st.step("last-wave", "Camps close and last departures", "1947 to January 1950", """
+        From 1947 more than 100,000 survivors of the Soviet occupation of northern East Prussia, now Kaliningrad Oblast, were evacuated to Germany, according to the Federal Statistical Office. Between 24 August and 26 October 1948, 21 transports carried 42,094 Germans from Kaliningrad Oblast to the Soviet occupation zone, and the last remaining Germans there were expelled between November 1949 (1,401 people) and January 1950 (7 people). In March 1948 the Yugoslav camp system closed, and survivors were allowed to leave for Germany; by 1950, 150,000 Germans from Yugoslavia were classified as expelled in Germany, 150,000 in Austria, 10,000 in the United States and 3,000 in France.""",
+            date=when(1947, 1, end=(1950, 1)), camera={"center": [16.0, 48.5], "zoom": 4.6},
             entities=[ent(*USSR, role="ruled northern East Prussia", show=True)])
     st.state("yu-out", active=True, line=chain(YU_OUT))
     st.hide("uyu")
@@ -243,9 +244,9 @@ def build() -> dict:
         title="Flight and expulsion of Germans, 1944-1950", date_label="1944–1950", year=1944,
         period={"start": {"year": 1944, "month": 7}, "end": {"year": 1995, "month": 12}},
         camera={"center": [17.0, 51.0], "zoom": 4.2},
-        intro="""From mid-1944 to 1950 about 12 million German citizens and ethnic Germans moved from Eastern and Central Europe into Allied-occupied Germany and Austria; the West German government estimated 14.6 million. About seven million came from the former eastern territories handed to Poland and the Soviet Union and about three million from Czechoslovakia, with others from pre-war Poland, Hungary, Romania, Yugoslavia and the Baltic states. The article describes three overlapping phases: organised evacuation by the Nazi state before the Red Army, disorganised flight after the surrender, and a more organised expulsion, or ethnic cleansing, after the Potsdam Agreement. This story follows them with approximate routes and areas.""",
+        intro="""From mid-1944 to 1950 about 12 million German citizens and ethnic Germans moved from Eastern and Central Europe into Allied-occupied Germany and Austria; the West German government estimated 14.6 million. About seven million came from the former eastern territories handed to Poland and the Soviet Union and about three million from Czechoslovakia, with others from pre-war Poland, Hungary, Romania, Yugoslavia and the Baltic states. The removals came in three overlapping phases: organised evacuation by the Nazi state before the Red Army, disorganised flight after the surrender, and a more organised expulsion, or ethnic cleansing, after the Potsdam Agreement. This story follows them with approximate routes and areas.""",
         outcome="By 1950 about 12 million people had fled or been expelled; the death toll is still disputed, with estimates from 500,000 to the 2 to 2.5 million the German government maintains.",
-        uncertainty="""All routes, arrows, unit positions and the two hand-drawn areas (former German territory east of the Oder-Neisse line, and Bohemia and Moravia) are approximate reconstructions. Totals differ: about 12 million (lead) against the West German government's 14.6 million, which counts children of expellees and later migrants. The death toll is the main dispute. The German government maintains 2 to 2.5 million; Overmans finds the government studies unreliable, Ingo Haar puts all reasonable estimates at 500,000 to 600,000 and rejects the view that this figure leaves out deaths from hunger and disease, and Hans Henning and Eva Hahn call the 2 million figure a myth. The article notes that former Nazi party members were among the authors of the West German studies. For Czechoslovakia the 1995 commission gave 15,000 to 30,000 against 273,000 earlier. Flight deaths range from 100,000 to 120,000 (Federal Archive) to 600,000 to 1.2 million (Sienkiewicz and Hryciuk), and Polish Academy and Schieder figures for Poland differ. The article dates the sea evacuation to Denmark both 23 January to 5 May and February to May 1945. The events are classified as population transfer or ethnic cleansing, and their legality is debated. Romania, which did not expel its remaining Germans, is not covered.""",
+        uncertainty="""All routes, arrows, unit positions and both drawn areas (former German territory east of the Oder-Neisse line; Bohemia and Moravia) are approximate. Totals differ: about 12 million against the West German government's 14.6 million, which counts children of expellees and later migrants. On the death toll, the German government maintains 2 to 2.5 million; Overmans finds the government studies unreliable, Ingo Haar puts all reasonable estimates at 500,000 to 600,000 and rejects the view that this figure leaves out deaths from hunger and disease, and Hans Henning and Eva Hahn call the 2 million figure a myth. Former Nazi party members were among the 1958 West German study's authors, and Theodor Schieder, head of the Schieder commission, had been one. For Czechoslovakia the 1995 commission gave 15,000 to 30,000 against 273,000 earlier. Flight deaths range from 100,000 to 120,000 (Federal Archive) to 600,000 to 1.2 million (Sienkiewicz and Hryciuk), and Polish Academy and Schieder figures for Poland differ. The sea evacuation to Denmark is dated both 23 January to 5 May and February to May 1945. Deportations west from Soviet-ruled areas are given as lasting to the end of 1947, while transports left Kaliningrad Oblast for the Soviet zone in August to October 1948 and its last Germans were expelled by January 1950. The events are classified as population transfer or ethnic cleansing, and their legality is debated. Romania, which did not expel its remaining Germans, is not covered.""",
         legend=[{"swatch": "#b45309", "label": "Flight and expulsion routes (approximate)", "style": "line"},
                 {"swatch": "#1d4ed8", "label": "Sea evacuation", "style": "line"},
                 {"swatch": "#7c3aed", "label": "Area (approximate)", "style": "fill"}],

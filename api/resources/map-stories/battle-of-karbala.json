@@ -11,7 +11,7 @@
  "year": 680,
  "intro": "On 10 October 680, at Karbala in what is now southern Iraq, the forces of the Umayyad caliph Yazid I fought a small\n        army led by Husayn ibn Ali, a grandson of Muhammad. Husayn had refused to pledge allegiance to Yazid and had set out\n        from Mecca toward Kufa after its pro-Alid residents wrote inviting him to lead a revolt. Ubayd Allah ibn Ziyad, the new\n        governor of Kufa, had crushed the rising there before he arrived. A vanguard of about 1,000 stopped Husayn near\n        Qadisiyyah and forced him north to Karbala, where a further force of about 4,000 under Umar ibn Sa'd arrived.\n        Negotiations failed, water was denied to his camp, and the fighting on 10 October ended with the death of Husayn and\n        most of his family members and close companions. The battle gave the early pro-Alid party a distinct religious identity\n        and helped turn it into a separate sect.",
  "outcome": "Umayyad victory: Husayn and most of his family members and close companions were killed; the surviving members of his family were taken captive.",
- "uncertainty": "The numbers are disputed. Most accounts give Husayn thirty-two horsemen and forty foot soldiers; some\n        give forty-five horsemen and a hundred foot, or a few hundred men. Ibn Sa'd's army is given as 4,000, and as 30,000 in\n        Shi'a sources. Deaths are given as seventy or seventy-two on Husayn's side and eighty-eight on the Kufan side (the\n        infobox says 100 or more). From a brief official report to Yazid, Lammens concluded the fight was a massacre over in an\n        hour and the detailed accounts Iraqi fabrications; Vaglieri, Madelung and Wellhausen hold that it lasted from sunrise\n        to sunset and that the overall account is reliable. Most eyewitnesses were from Ibn Sa'd's army, and Wellhausen held\n        that most of them embellished their accounts in Husayn's favour. Madelung doubts the reported offers Husayn made in the night\n        talks; Abbas's death is told by al-Mufid, not al-Tabari or al-Baladhuri; Lammens suggests the story of Yazid poking\n        Husayn's mouth duplicates one about Ibn Ziyad. Wellhausen and Madelung hold Yazid rather than Ibn Ziyad responsible.\n        Historians differ on Husayn's motives: a premature political bid (Wellhausen, Lammens), religious conviction\n        (Vaglieri, Madelung) or a search for martyrdom (Jafri, Momen). The camp site, the Euphrates' course in 680, the water\n        road and every formation on the map are reconstructions.",
+ "uncertainty": "The numbers are disputed. Most accounts give Husayn thirty-two horsemen and forty foot soldiers; some\n        give forty-five horsemen and a hundred foot, or a few hundred men. Ibn Sa'd's army is given as 4,000, and as 30,000 in\n        Shi'a sources. Deaths are given as seventy or seventy-two on Husayn's side and eighty-eight (or 100 or more) on the\n        Kufan side. From a brief official report to Yazid, Lammens concluded the fight was a massacre over in an\n        hour and the detailed accounts Iraqi fabrications; Vaglieri, Madelung and Wellhausen hold that it lasted from sunrise\n        to sunset and that the overall account is reliable. Most eyewitnesses were from Ibn Sa'd's army, and Wellhausen held\n        that most embellished their accounts in Husayn's favour. Madelung doubts the reported offers Husayn made in the night\n        talks; Abbas's death is told by al-Mufid, not al-Tabari or al-Baladhuri. Accounts differ on who killed and\n        decapitated Husayn: some name Sinan ibn Anas, others Shimr. Lammens suggests the story of Yazid poking\n        Husayn's mouth duplicates one about Ibn Ziyad. Wellhausen and Madelung hold Yazid rather than Ibn Ziyad responsible.\n        Historians differ on Husayn's motives: a premature political bid (Wellhausen, Lammens), religious conviction\n        (Vaglieri, Madelung) or a search for martyrdom (Jafri, Momen). The camp site, the Euphrates' course in 680, the water\n        road and all formations shown are reconstructions.",
  "sources": [
   {
    "title": "Battle of Karbala - Wikipedia",
@@ -51,7 +51,7 @@
     }
    ],
    "strength": "4,000 (Shi'a sources: 30,000)",
-   "losses": "88 dead per the article (infobox: 100+)"
+   "losses": "88 dead (also given as 100+)"
   },
   {
    "id": "alid",
@@ -166,7 +166,7 @@
    "id": "u-left",
    "side": "umayyad",
    "kind": "infantry",
-   "label": "Left wing (Shimr)"
+   "label": "Left wing"
   },
   {
    "id": "u-ibnsaad",
@@ -342,7 +342,7 @@
    "id": "ibn-saad",
    "title": "Umar ibn Sa'd arrives",
    "time": "3 October 680",
-   "narrative": "The next day another Kufan army of about 4,000 men arrived under Umar ibn Sa'd, governor of Ray, who had been sent to put down a local rebellion and was then recalled to deal with Husayn. By the article's account he was unwilling to fight, but gave way when Ibn Ziyad threatened to take his governorship away. Talks with Husayn followed, and Ibn Sa'd reported that Husayn was ready to go back. Shi'a sources say the Kufan army later grew to 30,000.",
+   "narrative": "The next day another Kufan army of about 4,000 men arrived under Umar ibn Sa'd, governor of Ray, who had been sent to put down a local rebellion and was then recalled to deal with Husayn. At first he was unwilling to fight, but gave way when Ibn Ziyad threatened to take his governorship away. Talks with Husayn followed, and Ibn Sa'd reported that Husayn was ready to go back. Shi'a sources say the Kufan army later grew to 30,000.",
    "positions": {
     "u-centre": {
      "at": [
@@ -415,6 +415,14 @@
       [
        44.033647,
        32.61629
+      ],
+      [
+       44.034822,
+       32.619887
+      ],
+      [
+       44.04016,
+       32.619887
       ],
       [
        44.042295,
@@ -675,7 +683,7 @@
    "id": "arrows",
    "title": "Arrow volleys and duels",
    "time": "Morning, 10 October",
-   "narrative": "Ibn Sa'd's army shot several volleys of arrows, which were followed by duels in which several of Husayn's companions were killed. Al-Hurr is reported to have killed two men in single combat and to have been one of the first on Husayn's side to fall. The line of the Kufan advance and the length of the exchange are not stated in the sources; the positions on the map are a reconstruction.",
+   "narrative": "Ibn Sa'd's army shot several volleys of arrows, which were followed by duels in which several of Husayn's companions were killed. Al-Hurr is reported to have killed two men in single combat and to have been one of the first on Husayn's side to fall. The line of the Kufan advance and the length of the exchange are not stated in the sources; the positions shown are a reconstruction.",
    "positions": {
     "u-centre": {
      "at": [
@@ -1002,7 +1010,7 @@
    "id": "tents",
    "title": "The tents are burned and Husayn's companions are surrounded",
    "time": "Around noon, 10 October",
-   "narrative": "The Kufans could come at Husayn's force only from the front, so Ibn Sa'd had every tent burned except the one Husayn and his family used. By the article's account the plan backfired, because the flames held up the Umayyad advance for a time. After the noon prayer Husayn's companions were surrounded and almost all were killed. His relatives, who had not yet fought, then went in: his son Ali al-Akbar, his half-brothers including Abbas, and sons of Aqil, Ja'far and Hasan were killed.",
+   "narrative": "The Kufans could come at Husayn's force only from the front, so Ibn Sa'd had every tent burned except the one Husayn and his family used. The plan backfired, because the flames held up the Umayyad advance for a time. After the noon prayer Husayn's companions were surrounded and almost all were killed. His relatives, who had not yet fought, then went in: his son Ali al-Akbar, his half-brothers including Abbas, and sons of Aqil, Ja'far and Hasan were killed.",
    "positions": {
     "h-camp": {
      "state": "burning"
@@ -1119,7 +1127,7 @@
    "id": "husayn",
    "title": "The death of Husayn",
    "time": "Afternoon, 10 October",
-   "narrative": "The Umayyad soldiers hesitated to attack Husayn directly, but as he went toward the river to drink an arrow struck him in the mouth. Shimr advanced with foot soldiers and urged the hesitant men on; Husayn was wounded on the hand and shoulder, fell, and was stabbed and decapitated by Sinan ibn Anas. Al-Tabari and al-Baladhuri give no account of Abbas's death; al-Mufid says he went to the river with Husayn, became separated, and was surrounded and killed. Seventy or seventy-two died on Husayn's side and eighty-eight in Ibn Sa'd's army.",
+   "narrative": "The Umayyad soldiers hesitated to attack Husayn directly, but as he went toward the river to drink an arrow struck him in the mouth. Shimr advanced with foot soldiers and urged the hesitant men on; Husayn was wounded on the hand and shoulder, fell, and was stabbed and decapitated; some accounts name Sinan ibn Anas as the one who did it, others Shimr. Al-Tabari and al-Baladhuri give no account of Abbas's death; al-Mufid says he went to the river with Husayn, became separated, and was surrounded and killed. Seventy or seventy-two died on Husayn's side and eighty-eight in Ibn Sa'd's army.",
    "positions": {
     "h-centre": {
      "at": [

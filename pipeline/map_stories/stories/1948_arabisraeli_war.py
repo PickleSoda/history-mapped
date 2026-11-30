@@ -152,7 +152,7 @@ def build() -> dict:
 
     # 1 ──
     st.step("declaration", "Two strips and a declaration", "April – 14 May 1948",
-            """The civil war in Mandatory Palestine had run since the UN partition vote of 29 November 1947. From 1 April to 14 May the Zionist forces carried out eight of thirteen full-scale operations under Plan Dalet outside the area the partition plan gave a Jewish state, according to the article. On 14 May Zionist leaders declared the State of Israel a few hours before the British Mandate ended at midnight. Israel then held two connected strips: the coastal plain with arms toward Jerusalem and the Negev settlements, and the Galilee Panhandle and Jordan Valley, linked through the Jezreel Valley. Arab forces held the rest, including a small enclave south of Haifa.""",
+            """The civil war in Mandatory Palestine had run since the UN partition vote of 29 November 1947. Through Plan Dalet, from 1 April to 14 May, Zionist forces conducted eight of their thirteen full-scale military operations outside the area the partition plan allotted to a Jewish state. On 14 May Zionist leaders declared the State of Israel a few hours before the British Mandate ended at midnight. Israel then held two connected strips: the coastal plain with arms toward Jerusalem and the Negev settlements, and the Galilee Panhandle and Jordan Valley, linked through the Jezreel Valley. Arab forces held the rest, including a small enclave south of Haifa.""",
             date=when(1948, 4, end=(1948, 5, 14)),
             entities=[ent("Mandatory Palestine", "Q193714", role="mandate ending at midnight, 14 May", show=True),
                       ent("1947–1948 Civil War in Mandatory Palestine", "Q2379101", role="preceding civil war"),
@@ -172,7 +172,7 @@ def build() -> dict:
 
     # 2 ──
     st.step("invasion", "The armies cross the frontier", "15 May 1948",
-            """On the morning of 15 May the regular armies of Egypt, Transjordan and Syria entered the former Mandate, and an Iraqi brigade group crossed the Jordan and attacked kibbutz Gesher. Lebanon called off its planned invasion at the last minute but backed the Arab Liberation Army. At Damascus on 11-13 May King Abdullah had rejected the plan to meet at Nazareth and push on to Haifa; he proposed that the Arab Legion enter Ramallah and Nablus and link with the Egyptians at Hebron. The Arab armies had the initiative and far greater firepower. Manpower is disputed: the infobox gives Israel 29,677 at first and the Arab armies about 13,000, while Martin van Creveld judges the sides fairly evenly matched.""",
+            """On the morning of 15 May the regular armies of Egypt, Transjordan and Syria entered the former Mandate, and an Iraqi brigade group crossed the Jordan and attacked kibbutz Gesher. Lebanon called off its planned invasion at the last minute but backed the Arab Liberation Army. At Damascus on 11-13 May King Abdullah had rejected the plan to meet at Nazareth and push on to Haifa; he proposed that the Arab Legion enter Ramallah and Nablus and link with the Egyptians at Hebron. The Arab armies had the initiative and far greater firepower. Manpower is disputed; Israeli military historian Martin van Creveld judges the sides fairly evenly matched at the start, with the ratio shifting in Israel's favour as the war went on.""",
             date=when(1948, 5, 15),
             entities=[ent(*EGYPT, role="invaded from the south", show=True),
                       ent(*JORDAN, role="Arab Legion entered the east", show=True),
@@ -190,7 +190,7 @@ def build() -> dict:
 
     # 3 ──
     st.step("negev-kibbutzim", "Egypt in the Negev and on the coast", "15 – 24 May 1948",
-            """The Egyptian force, with Muslim Brotherhood volunteers, split. The main body went north along the coast, a mixed force took Beersheba on 19 May and advanced to the Hebron Hills, later fighting beside the Arab Legion at kibbutz Ramat Rachel, south of Jerusalem. The Egyptians besieged kibbutzim on their flanks: Nirim and Kfar Darom held on 15 May, and at Yad Mordechai, from 19 May, about 100 defenders with light weapons delayed a column of some 2,500 Egyptians with armor, artillery and aircraft for five days, per the article. On 24 May the Egyptians reached Majdal and made it their headquarters. The delay bought the Israelis time to deploy the heavy weapons now arriving.""",
+            """The Egyptian force, with Muslim Brotherhood volunteers, split. The main body went north along the coast, a mixed force took Beersheba on 19 May and advanced to the Hebron Hills, later fighting beside the Arab Legion at kibbutz Ramat Rachel, south of Jerusalem. The Egyptians besieged kibbutzim on their flanks: Nirim and Kfar Darom held on 15 May, and at Yad Mordechai, from 19 May, about 100 defenders with light weapons delayed a column of some 2,500 Egyptians with armor, artillery and aircraft for five days. After a final attack on 23 May the defenders withdrew in the night, and on 24 May the Egyptians shelled the empty kibbutz and occupied it. That day the Egyptians also reached Majdal and made it their headquarters. The delay bought the Israelis time to deploy the heavy weapons now arriving.""",
             date=when(1948, 5, 15, end=(1948, 5, 24)),
             entities=[ent(*EGYPT, show=True),
                       ent("Negev", "Q162843", role="desert theatre")],
@@ -198,7 +198,7 @@ def build() -> dict:
     st.state("route-egy", active=True, line=chain(EGY_A))
     st.state("route-hebron", active=True, line=chain(EGY_HEBRON))
     st.state("beersheba", active=True, state="captured", by="egy")
-    st.state("yad-mordechai", active=True, state="held")
+    st.state("yad-mordechai", active=True, state="captured", by="egy")
     st.state("gaza", active=True)
     st.state("r-egy", active=True, area=_egy_may())
     st.put("egy-main", start=[34.24, 31.29], at=list(ASHKELON), move="advance", via=[GAZA])
@@ -232,7 +232,7 @@ def build() -> dict:
 
     # 6 ──
     st.step("isdud", "The Egyptian drive halted at Isdud", "28 May – 3 June 1948",
-            """The Egyptians renewed their northward advance on 28 May and stopped at a destroyed bridge north of Isdud. Only two and a half companies of the Givati Brigade stood between them and Tel Aviv, the article notes, and no fighters were sent at first. From 29 May to 3 June Operation Pleshet checked the drive. The new Israeli air force bombed and strafed Isdud and the counterattack by Givati, supported by Napoleonchik guns and mortars, was repulsed. The Egyptian command nonetheless feared being cut off, and an Egyptian supply column was ambushed. On 2 June 140 defenders drove back a battalion at Negba. The Egyptian line then settled in place.""",
+            """The Egyptians renewed their northward advance on 28 May and stopped at a destroyed bridge north of Isdud. Had they pushed on toward Tel Aviv, only two and a half companies of the Givati Brigade were in place to block them; the Givati Brigade reported the advance, but no fighters were sent to confront the Egyptians. From 29 May to 3 June Operation Pleshet checked the drive. The new Israeli air force bombed and strafed Isdud and the counterattack by Givati, supported by Napoleonchik guns and mortars, was repulsed. The Egyptian command nonetheless feared being cut off, and an Egyptian supply column was ambushed. On 2 June 140 defenders drove back a battalion at Negba. The Egyptian line then settled in place.""",
             date=when(1948, 5, 28, end=(1948, 6, 3)),
             entities=[ent(*EGYPT, show=True)],
             camera={"center": [34.65, 31.7], "zoom": 9.4})
@@ -279,7 +279,7 @@ def build() -> dict:
 
     # 10 ──
     st.step("dani", "Operation Dani: Lydda and Ramle", "10 – 18 July 1948",
-            """Operation Dani was meant to take the remaining Arab-held stretches of the Tel Aviv-Jerusalem road and the hills from Latrun to Ramallah. The IDF committed three brigades, extra battalions and about 30 guns. Lydda fell on 11 July, and Ramla the next day after its notables surrendered. After an Arab Legion armored-car unit entered Lydda on 12 July and a firefight with locals joining in, Ben-Gurion authorized the expulsion of the civilians, some 50,000-70,000 people of Lydda and Ramle, who were violently expelled; the article says hundreds were killed in Lydda and that many of those on the long walk died. Attacks on Latrun on 15-16 and 18 July failed.""",
+            """Operation Dani was meant to take the remaining Arab-held stretches of the Tel Aviv-Jerusalem road and the hills from Latrun to Ramallah. The IDF committed three brigades, extra battalions and about 30 guns. Lydda fell on 11 July, and Ramla the next day after its notables surrendered. After an Arab Legion armored-car unit entered Lydda on 12 July and a firefight with locals joining in, Ben-Gurion authorized the expulsion of the civilians, some 50,000-70,000 people of Lydda and Ramle, who were violently expelled. Hundreds of Palestinians were killed in multiple mass killing events in Lydda, and many of the evictees died on the long walk under the hot July sun. Attacks on Latrun on 15-16 and 18 July failed.""",
             date=when(1948, 7, 10, end=(1948, 7, 18)),
             entities=[ent("Battles of Latrun (1948)", "Q2096397", role="fort not taken", show=False),
                       ent("1948 Palestinian exodus", "Q13220089", role="expulsion and flight"),
@@ -305,7 +305,7 @@ def build() -> dict:
 
     # 12 ──
     st.step("yoav", "Operation Yoav: the Egyptians driven from the northern Negev", "15 – 22 October 1948",
-            """On 15 October Israel launched Operation Yoav, led by Yigal Allon with three infantry brigades and one armored brigade, to split the Egyptian forces along the coast from the Beersheba-Hebron-Jerusalem road and take the whole Negev. The article notes that Ben-Gurion was anxious about a British diplomatic push to give the Negev to Egypt and Jordan. The Egyptian line, lacking depth, broke. Beersheba fell on 21 October, with 120 Egyptian prisoners, and Israeli naval craft shelled Majdal and Gaza. On 22 October naval commandos sank the Egyptian flagship Emir Farouk. At Faluja an encircled Egyptian force held out until the 1949 armistice. Operation Ha-Har opened in the Jerusalem corridor on 19 October.""",
+            """On 15 October Israel launched Operation Yoav, led by Yigal Allon with three infantry brigades and one armored brigade, to split the Egyptian forces along the coast from the Beersheba-Hebron-Jerusalem road and take the whole Negev. A British diplomatic campaign to have the whole Negev handed to Egypt and Jordan made Ben-Gurion anxious to control it as soon as possible. The Egyptian line, lacking depth, broke. Beersheba fell on 21 October, with 120 Egyptian prisoners, and Israeli naval craft shelled Majdal and Gaza. On 22 October naval commandos sank the Egyptian flagship Emir Farouk. At Faluja an encircled Egyptian force held out until the 1949 armistice. Operation Ha-Har opened in the Jerusalem corridor on 19 October.""",
             date=when(1948, 10, 15, end=(1948, 10, 22)),
             entities=[ent("Operation Yoav", "Q2890420", role="Israeli offensive in the northern Negev"),
                       ent("Negev", "Q162843", role="theatre"),
@@ -323,14 +323,14 @@ def build() -> dict:
 
     # 13 ──
     st.step("hiram", "Operation Hiram: the Upper Galilee", "24 – 31 October 1948",
-            """After the third truce began on 22 October, the Arab Liberation Army attacked Manara and took Sheikh Abed, cutting off Manara and Misgav Am. The war article has the IDF launch Operation Hiram on 24 October under Moshe Carmel, with four infantry brigades; the Operation Hiram article dates the 60-hour operation to 29-31 October. It took the Upper Galilee, drove the ALA back to Lebanon, destroyed a Syrian battalion and advanced about 8 km into Lebanon to the Litani. Arab losses were estimated at 400 dead and 550 prisoners; some prisoners were reportedly executed by Israeli forces. An estimated 50,000 Palestinians fled or were expelled into Lebanon. In the Lebanese village of Hula two Israeli officers killed 35-58 prisoners; both were later tried.""",
+            """After the third truce began on 22 October, the Arab Liberation Army attacked Manara and took Sheikh Abed, cutting off Manara and Misgav Am. The IDF then launched Operation Hiram under Moshe Carmel, with four infantry brigades; it lasted 60 hours, dated from 24 October in one account and to 29-31 October in another. It took the Upper Galilee, drove the ALA back to Lebanon, destroyed a Syrian battalion and advanced about 8 km into Lebanon to the Litani. Arab losses were estimated at 400 dead and 550 prisoners; some prisoners were reportedly executed by Israeli forces. An estimated 50,000 Palestinians fled or were expelled into Lebanon. In the Lebanese village of Hula two Israeli officers killed 35-58 prisoners; both were later tried.""",
             date=when(1948, 10, 24, end=(1948, 10, 31)),
             entities=[ent("Operation Hiram", "Q2915580", role="Israeli offensive in the Galilee"),
                       ent("Galilee", "Q83241", role="theatre"),
                       ent("1948 Palestinian exodus", "Q13220089", role="refugees into Lebanon")],
             camera={"center": [35.4, 33.0], "zoom": 8.4})
     st.state("route-north", active=True, line=chain(ISR_HIRAM))
-    st.state("safed", active=True, state="captured", by="isr")
+    st.state("safed", active=True)
     st.state("r-isr", area=_isr_oct())
     st.put("isr-north", start=list(NAZARETH), at=list(LITANI), move="attack", via=ISR_HIRAM[1:-1])
     conj(st)
@@ -339,7 +339,7 @@ def build() -> dict:
 
     # 14 ──
     st.step("horev", "Operation Horev and the Sinai raid", "22 December 1948 – 7 January 1949",
-            """On 22 December the IDF launched Operation Horev to drive the remaining Egyptian forces from the Negev. In five days it secured the Western Negev. Israeli forces raided toward Nitzana and entered the Sinai on 28 December, taking Umm Katef and Abu Ageila and advancing toward Al Arish. They pulled out on 2 January 1949 under joint British-American pressure and a British threat of military action. Fighting at Rafah then surrounded the Egyptian troops in Gaza, and on 7 January the Egyptians agreed to talk about a ceasefire. Earlier, Operation Shmone took the Tegart fort at Iraq Suwaydan on 9 November, and Operation Assaf, 5-7 December, fought for the Western Negev and repulsed an Egyptian counterattack.""",
+            """On 22 December the IDF launched Operation Horev to drive the remaining Egyptian forces from the Negev. In five days it secured the Western Negev. Israeli forces raided toward Nitzana and entered the Sinai on 28 December, taking Umm Katef and Abu Ageila and advancing toward Al Arish. They pulled out on 2 January 1949 under joint British-American pressure and a British threat of military action. Fighting at Rafah then surrounded the Egyptian troops in Gaza, and on 7 January the Egyptians agreed to talk about a ceasefire. Earlier, Israeli forces retook the ruins of Yad Mordechai on 5 November, Operation Shmone took the Tegart fort at Iraq Suwaydan on 9 November, and Operation Assaf, 5-7 December, fought for the Western Negev and repulsed an Egyptian counterattack.""",
             date=when(1948, 12, 22, end=(1949, 1, 7)),
             entities=[ent("Operation Horev", "Q2777473", role="Israeli offensive against Egypt"),
                       ent(*EGYPT, show=True)],
@@ -347,6 +347,7 @@ def build() -> dict:
     st.state("route-isr-south", line=chain(ISR_YOAV, ISR_HOREV))
     st.state("r-isr", area=_isr_jan())
     st.state("rafah", active=True)
+    st.state("yad-mordechai", active=True, state="captured", by="isr")
     st.put("isr-south", start=list(BEERSHEBA), at=list(RAFAH), move="attack", via=ISR_HOREV[1:-1])
     conj(st)
 
@@ -363,7 +364,7 @@ def build() -> dict:
 
     # 16 ──
     st.step("uvda", "Operation Uvda reaches the Red Sea", "5 – 10 March 1949",
-            """On 5 March Operation Uvda began, after nearly a month of reconnaissance, to secure the Southern Negev. The Golani, Negev and Alexandroni brigades took part with naval support. The IDF met no significant resistance, because the area was already assigned to the Jewish state in the UN partition plan; the aim was to establish Israeli sovereignty rather than to conquer. On 10 March Israeli forces reached the southern tip of Palestine at Umm Rashrash on the Red Sea, where Eilat was later built, and took it without a battle. At 16:00 soldiers raised a hand-made flag, the Ink Flag, which the article treats as the end of the war.""",
+            """On 5 March Operation Uvda began, after nearly a month of reconnaissance, to secure the Southern Negev. The Golani, Negev and Alexandroni brigades took part with naval support. The IDF met no significant resistance, because the area was already assigned to the Jewish state in the UN partition plan; the aim was to establish Israeli sovereignty rather than to conquer. On 10 March Israeli forces reached the southern tip of Palestine at Umm Rashrash on the Red Sea, where Eilat was later built, and took it without a battle. At 16:00 soldiers raised a hand-made flag, the Ink Flag, claiming Umm Rashrash for Israel; its raising is considered the end of the war.""",
             date=when(1949, 3, 5, end=(1949, 3, 10)),
             entities=[ent("Negev", "Q162843", role="southern Negev secured"),
                       ent(*ISRAEL, show=True)],
@@ -411,7 +412,7 @@ def build() -> dict:
         camera={"center": [35.0, 31.6], "zoom": 6.3},
         intro="""The 1948 Arab-Israeli War, from 15 May 1948 to 10 March 1949, was the second and final stage of the 1948 Palestine war. The civil war in Mandatory Palestine, which began after the UN partition vote of 29 November 1947, became a war between states when Israel declared independence on 14 May 1948, the British Mandate ended at midnight, and Egyptian, Transjordanian and Syrian armies, with Iraqi forces, entered the territory the next morning. Fighting came in three phases, separated by UN truces on 11 June and 18 July. Israel expanded its forces, took the Lower and Upper Galilee and the Negev, and signed armistices with Egypt, Lebanon, Transjordan and Syria in 1949. Hundreds of thousands of Palestinian Arabs fled or were expelled. This replay follows the main fronts.""",
         outcome="Israel signed 1949 armistices with Egypt, Lebanon, Transjordan and Syria and held about 78 percent of Mandatory Palestine; around 750,000 Palestinian Arabs fled or were expelled during the civil war and this war.",
-        uncertainty="""All army positions, routes and shaded areas are reconstructed from the article's prose, not traced sources: the Egyptian, Arab Legion, Syrian, Iraqi and ALA positions and moves, the Sinai waypoints, the southern Negev route and the Israeli- and Egyptian-held areas, which are rough hulls. Figures are contested: Israel lost 6,373 dead, about 4,000 of them soldiers; Palestinian historian Aref al-Aref counted 3,700 dead in the Arab armies, one estimate puts all Arab dead at 7,000 including 3,000 Palestinians, and Henry Laurens gives 13,000 Palestinian dead. About 750,000 Palestinian Arabs fled or were expelled over the civil war and this war; the UN Conciliation Commission estimated 711,000 refugees in 1951. Opening strengths come from the infobox; Martin van Creveld judges manpower fairly even. The war article dates Operation Hiram from 24 October, the Operation Hiram article to 29-31 October. Historians dispute Plan Dalet's intent (Walid Khalidi and Ilan Pappé see a plan of conquest and expulsion, Benny Morris sees no such intent), the causes of the exodus, the military balance and the Arab states' aims; the New Historians challenged the older Zionist narrative on the military balance, the origins of the refugee problem and Arab war aims, and Walid Khalidi has worked to disprove the official Israeli account that the exodus was voluntary.""",
+        uncertainty="""All army positions, routes and shaded areas are approximate reconstructions: the Egyptian, Arab Legion, Syrian, Iraqi and ALA positions and moves, the Sinai waypoints, the southern Negev route and the Israeli- and Egyptian-held areas, which are rough hulls. Figures are contested: Israel lost 6,373 dead, about 4,000 of them soldiers; Palestinian historian Aref al-Aref counted 3,700 dead in the Arab armies, one estimate puts all Arab dead at 7,000 including 3,000 Palestinians, and Henry Laurens gives 13,000 Palestinian dead. About 750,000 Palestinian Arabs fled or were expelled over the civil war and this war; the UN Conciliation Commission estimated 711,000 refugees in 1951. Opening strengths are an unattributed tally, 29,677 for Israel at first and about 13,000 for the Arab armies; Israeli military historian Martin van Creveld judges the sides fairly evenly matched in manpower at the start. Operation Hiram is dated from 24 October in one account and to 29-31 October in another. Historians dispute Plan Dalet's intent (Walid Khalidi and Ilan Pappé see a plan of conquest and expulsion, Benny Morris sees no such intent), the causes of the exodus, the military balance and the Arab states' aims; the New Historians challenged the older Zionist narrative on the military balance, the origins of the refugee problem and Arab war aims, and Walid Khalidi has worked to disprove the official Israeli account that the exodus was voluntary.""",
         legend=[{"swatch": "#1d4ed8", "label": "Israeli-held area (reconstructed)", "style": "fill"},
                 {"swatch": "#b45309", "label": "Egyptian-held area (reconstructed)", "style": "fill"},
                 {"swatch": "#1d4ed8", "label": "Israeli advance", "style": "line"},

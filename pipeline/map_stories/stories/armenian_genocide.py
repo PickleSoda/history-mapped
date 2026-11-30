@@ -30,10 +30,11 @@ MOSUL = (43.100, 36.344)
 YEREVAN = (44.513, 40.178)
 TRABZON = (39.730, 41.005)
 MUDROS = (25.202, 39.873)
+FIRINCILAR = (38.1, 38.15)   # approximate, plain south of Malatya (conjectural)
 
 CIL1 = [ADANA, (34.0, 37.3), KONYA]
 EAST1 = [ERZURUM, ERZINCAN, (39.1, 39.3), HARPUT]
-EAST2 = [HARPUT, MALATYA, (37.9, 37.3), ALEPPO]
+EAST2 = [HARPUT, MALATYA, FIRINCILAR]
 VAN1 = [VAN, BITLIS, (41.2, 38.2), DIYARBAKIR]
 WEST1 = [ANKARA, (32.7, 38.9), KONYA, (33.8, 37.4), ADANA, (36.4, 36.7), ALEPPO]
 DES1 = [ALEPPO, MESKENE, RAQQA, DEIR]
@@ -78,11 +79,11 @@ def build() -> dict:
     conj(st)
     st.note((29.6, 41.5), "24 April: leaders arrested in the capital", "event")
 
-    st.step("orders", "Orders for the eastern provinces", "23 - 24 May 1915", """On 23 May 1915 Talaat ordered the deportation of all Armenians in Van, Bitlis and Erzerum. To give the measure a legal cover the Council of Ministers approved the Temporary Law of Deportation, which allowed authorities to deport anyone deemed suspect. The next day, 24 May, Russia, Britain and France jointly condemned the Ottoman Empire for what they called crimes against humanity and civilization and warned that perpetrators would be held accountable. The Ottoman government tried to keep journalists and photographers away, yet substantiated reports reached Western newspapers.""",
+    st.step("orders", "Orders for the eastern provinces", "May 1915", """On 23 May 1915 Talaat ordered the deportation of all Armenians in Van, Bitlis and Erzerum. On 24 May Russia, Britain and France jointly condemned the Ottoman Empire for what they called crimes against humanity and civilization and warned that perpetrators would be held accountable. To give a cover of legality to the deportation, already well underway in the eastern provinces and Cilicia, the Council of Ministers approved the Temporary Law of Deportation, which allowed authorities to deport anyone deemed suspect. The Ottoman government tried to keep journalists and photographers away, yet substantiated reports reached Western newspapers.""",
             date=when(1915, 5, end=(1915, 5)), camera={"center": [41.5, 39.0], "zoom": 5.0},
             entities=[ent(*OTT, show=True), ent(*TALAAT, role="issued the orders"),
                       ent("Erzurum vilayet", "Q1366246", show=True), ent("Bitlis vilayet", "Q1587075", show=True)])
-    st.state("regioneast", active=True, state="contested", area=hull(VAN, BITLIS, ERZURUM, ERZINCAN, DIYARBAKIR, km=60))
+    st.state("regioneast", active=True, state="contested", area=hull(VAN, BITLIS, ERZURUM, ERZINCAN, km=60))
     st.state("erzurum", state="contested")
     st.state("bitlis", state="contested")
 
@@ -104,6 +105,7 @@ def build() -> dict:
     st.state("adrianople", active=True)
     st.state("ankara", active=True)
     st.put("west", start=list(ANKARA), at=list(ALEPPO), move="migrate", via=WEST1[1:-1])
+    st.hide("east")
     conj(st)
 
     st.step("aleppo", "Aleppo and the transit camps", "Summer - October 1915", """The first arrivals in mid-1915 were housed in Aleppo. From mid-November convoys were denied entry and sent along the Baghdad Railway or the Euphrates towards Mosul. Sibil, east of Aleppo, was the first transit camp, with one convoy arriving daily and another leaving for Meskene or Deir ez-Zor. By October 1915 about 870,000 deportees had reached Syria and Upper Mesopotamia, where dozens of camps were set up. Most were moved repeatedly between camps, held a few weeks in each. Food and water were withheld, and many died of starvation, exhaustion, dysentery, typhus and pneumonia.""",
@@ -113,8 +115,7 @@ def build() -> dict:
     st.state("meskene", active=True)
     st.state("camps", active=True, state="peak", area=hull(ALEPPO, MESKENE, RAQQA, DEIR, RASAYN, km=45))
     st.state("routedesert", active=True, line=chain(DES1))
-    st.put("east", at=list(MESKENE), move="march", via=[(37.9, 37.3), ALEPPO])
-    st.put("west", at=list(RAQQA), move="march", via=[MESKENE])
+    st.put("west", at=list(MESKENE), move="march")
     conj(st)
 
     st.step("deir", "Ras al-Ayn and Deir ez-Zor", "Late 1915 - 1916", """In late 1915 the camps around Aleppo were liquidated and survivors sent on to Ras al-Ayn; those camps closed in early 1916 and survivors were sent to Deir ez-Zor, which became the end of the line. Some camps were shut because disease threatened to spread to the Ottoman army. Some officials gave food, others took bribes for it, and aid groups were officially barred from feeding the deportees. Fearing that survivors would return home after the war, Talaat ordered a second wave of massacres in February 1916; more than 200,000 Armenians were killed between March and October, often near Deir ez-Zor and in the Khabur valley. By late 1916, contemporaries estimated, only about 200,000 deportees were alive.""",
@@ -123,24 +124,26 @@ def build() -> dict:
     st.state("routedesert", line=chain(DES1, DES2))
     st.state("deir", active=True, state="peak")
     st.state("rasayn", active=True)
-    st.put("east", at=list(DEIR), move="march", via=[RAQQA])
-    st.put("west", at=list(RASAYN), move="march", via=[(38.6, 36.5)])
+    st.put("cilicia", at=[40.05, 35.43], move="march", via=DES2[1:-1])
+    st.put("west", at=list(DEIR), move="march", via=[RAQQA])
     conj(st)
 
     st.step("end-killing", "State-ordered killing ebbs", "January 1917", """Intentional, state-sponsored killing mostly ceased by the end of January 1917, though sporadic massacres and starvation continued. Contemporaries and later historians put the dead at around one million, with figures from 600,000 to 1.5 million; between 800,000 and 1.2 million Armenians were deported. An estimated 100,000 to 200,000, mostly women and children, were forcibly converted to Islam and absorbed into Muslim households. Armenian property was confiscated, and killers were entitled to a third of the victims' movable goods.""",
             date=when(1917, 1), camera={"center": [39.0, 38.0], "zoom": 4.4},
             entities=[ent(*OTT, show=True), ent(*ARM, role="victim group")])
     st.state("camps", state="recovered")
+    st.hide("cilicia")
+    st.hide("west")
     st.state("regioneast", state="destroyed")
 
-    st.step("liberation", "British advance and the Republic of Armenia", "1917 - 1918", """As the British Army moved north through the Levant in 1917 and 1918, it freed between 100,000 and 150,000 Armenians working for the Ottoman military in harsh conditions, not counting those held by Arab tribes. After the Russian withdrawal, Ottoman forces advanced into eastern Anatolia. The First Republic of Armenia was proclaimed in May 1918, half its population refugees and 60 percent of its territory under Ottoman occupation. At least 200,000 people in the republic, mostly refugees, died of hunger or disease in 1918, in part because of a Turkish blockade of food supplies. From 1918 to 1920 Armenian militants killed thousands of Muslims in revenge. Armenian groups later reclaimed thousands of orphans and women, an effort called the gathering of orphans.""",
+    st.step("liberation", "British advance and the Republic of Armenia", "1917 - 1918", """As the British Army moved north through the Levant in 1917 and 1918, it freed between 100,000 and 150,000 Armenians working for the Ottoman military in harsh conditions, not counting those held by Arab tribes. After the Russian withdrawal, Ottoman forces advanced into eastern Anatolia. The First Republic of Armenia was proclaimed in May 1918, half its population refugees and 60 percent of its territory under Ottoman occupation. At least 200,000 people in the republic, mostly refugees, died of hunger or disease in 1918, in part because of a Turkish blockade of food supplies. From 1918 to 1920 Armenian militants killed thousands of Muslims in revenge. Armenians later reclaimed thousands of kidnapped and Islamized women and children, an effort called the gathering of orphans.""",
             date=when(1918, 5, end=(1918, 10)), camera={"center": [40.5, 38.5], "zoom": 4.6},
             entities=[ent(*OTT, show=True), ent("German Empire", "Q43287", role="Ottoman ally")])
     st.state("yerevan", active=True)
     st.state("armenia", active=True, state="new", area=hull(YEREVAN, (43.6, 41.0), (45.5, 40.0), (44.0, 39.6), km=40))
 
     st.step("aftermath", "Armistice, trials and Lausanne", "1918 - 1923", """After the Armistice of Mudros in October 1918, Ottoman troops withdrew from parts of Armenia. A postwar Ottoman military tribunal ruled that the mass murder of Armenians had been organised by the CUP's top leaders and sentenced eighteen perpetrators, Talaat, Enver and Djemal among them, to death; only three were executed, as the rest had fled. The nationalist movement that fought the Turkish War of Independence blocked the return of survivors, and thousands who tried were murdered. The Republic of Turkey was declared in 1923, perpetrators were granted immunity, and the Treaty of Lausanne that year set Turkey's borders; prosecution ended.""",
-            date=when(1919, 5, end=(1923, 7)), camera={"center": [34.0, 39.0], "zoom": 4.4},
+            date=when(1918, 11, end=(1923, 7)), camera={"center": [34.0, 39.0], "zoom": 4.4},
             entities=[ent("Turkish War of Independence", "Q234738", role="war of 1919-1923"), ent("Treaty of Lausanne", "Q193258", role="1923 settlement"),
                       ent("Turkey", "Q43", role="successor republic", show=True)])
     st.state("mudros", active=True)
@@ -164,12 +167,12 @@ def build() -> dict:
         city("yerevan", YEREVAN, "Yerevan", name="Yerevan", kind="city"),
         city("mudros", MUDROS, "Mudros", name="Moudros", kind="port"),
         site("kemah", KEMAH, "Kemah gorge", "Kemah gorge", None),
-        site("firincilar", (38.1, 38.15), "Firincilar plain", "Firincilar plain", None),
+        site("firincilar", FIRINCILAR, "Firincilar plain", "Firincilar plain", None),
         march("cilroute", "Cilicia to Konya, and onward (reconstructed)", chain(CIL1), route_kind="road"),
         march("routeeast", "Eastern convoys toward Malatya (reconstructed)", chain(EAST1, EAST2), route_kind="road"),
         march("routewest", "Western convoys by road and rail (reconstructed)", chain(WEST1), route_kind="road"),
         march("routedesert", "Aleppo to the desert camps (reconstructed)", chain(DES1), route_kind="road"),
-        region("regioneast", "front", "Eastern provinces, deportation ordered May 1915", hull(VAN, BITLIS, ERZURUM, ERZINCAN, DIYARBAKIR, km=60), side="ott"),
+        region("regioneast", "front", "Van, Bitlis and Erzurum vilayets, deportation ordered 23 May 1915", hull(VAN, BITLIS, ERZURUM, ERZINCAN, km=60), side="ott"),
         region("front", "front", "Caucasus front, winter 1914-15", hull(ERZURUM, VAN, (42.6, 40.3), (43.4, 40.0), km=45), side="ott"),
         region("camps", "affected", "Camp zone, Syria and Upper Mesopotamia", hull(ALEPPO, MESKENE, RAQQA, DEIR, RASAYN, km=45), side="arm"),
         region("armenia", "extent", "First Republic of Armenia, 1918", hull(YEREVAN, (43.6, 41.0), (45.5, 40.0), (44.0, 39.6), km=40), side="arm"),
@@ -180,9 +183,9 @@ def build() -> dict:
         title="The Armenian genocide: deportations to the Syrian desert, 1915-1917", date_label="1914-1923", year=1914,
         period={"start": {"year": 1914, "month": 12}, "end": {"year": 1923, "month": 7}},
         camera={"center": [38.0, 38.5], "zoom": 4.4},
-        intro="""The Armenian genocide was the systematic destruction of the Armenian people and identity in the Ottoman Empire during the First World War. Led by the ruling Committee of Union and Progress, it was carried out mainly through the mass murder of around one million Armenians on death marches from Anatolia to the Syrian desert, and through the forced Islamization of others, mostly women and children. Men were usually separated from the convoys and killed; women and children were driven on without food or water. The survivors were held in camps in Syria and Upper Mesopotamia and moved repeatedly, ending at Deir ez-Zor. This story follows the sequence from the winter of 1914-15 to the postwar settlement, tracing the main convoy routes and camp zones as the sources describe them.""",
+        intro="""The Armenian genocide was the systematic destruction of the Armenian people and identity in the Ottoman Empire during the First World War. Led by the ruling Committee of Union and Progress, it was carried out mainly through the mass murder of around one million Armenians on death marches from Anatolia to the Syrian desert, and through the forced Islamization of others, mostly women and children. Men were usually separated from the convoys and killed; women and children were driven on without food or water. The survivors were held in camps in Syria and Upper Mesopotamia and moved repeatedly, ending at Deir ez-Zor. This story follows the sequence from the winter of 1914-15 to the postwar settlement, tracing the main convoy routes and camp zones.""",
         outcome="Around one million Armenians were killed or died (estimates range from 600,000 to 1.5 million), and more than two thousand years of Armenian civilization in eastern Anatolia was destroyed.",
-        uncertainty="Convoy routes, the camp zone, the eastern-provinces region and the Kemah gorge position are reconstructed from towns named in the article; no line is traced in the sources. The death toll is given by contemporaries and historians as 600,000 to 1.5 million, around one million; deportee counts as 800,000 to 1.2 million; Islamized Armenians as 100,000 to 200,000. Almost all historians outside Turkey, and a growing number of Turkish scholars, recognise the events as genocide; the Turkish government holds that the deportation was a legitimate wartime measure without intent to exterminate, and opposes recognition. Unit positions on a given date are schematic.",
+        uncertainty="Convoy routes, the camp zone, the region of the order of 23 May 1915 and the positions of the Kemah gorge and the Firincilar plain are approximate reconstructions linking the towns and camps named. The death toll is given by contemporaries and historians as 600,000 to 1.5 million, around one million; deportee counts as 800,000 to 1.2 million; Islamized Armenians as 100,000 to 200,000. Almost all historians outside Turkey, and a growing number of Turkish scholars, recognise the events as genocide; the Turkish government maintains that the deportation was a legitimate action against an existential threat to the empire, with no intention to exterminate the Armenian people, and lobbies against recognition. The Temporary Law of Deportation was promulgated by Talaat on 30 May 1915; it is also referred to as the Tehcir Law of 1 June 1915 to 8 February 1916. Unit positions on a given date are schematic.",
         legend=[{"swatch": "#b91c1c", "label": "Deportation routes (reconstructed)", "style": "line"},
                 {"swatch": "#7c2d12", "label": "Camp zone and ordered regions", "style": "fill"},
                 {"swatch": "#1d4ed8", "label": "Armenian deportees", "style": "dot"}],

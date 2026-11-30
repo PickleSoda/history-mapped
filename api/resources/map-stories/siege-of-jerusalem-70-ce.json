@@ -11,7 +11,7 @@
  "year": 70,
  "intro": "In spring 70 CE Titus, son of the emperor Vespasian, led four legions and auxiliary forces, at least 48,200 soldiers in all, against Jerusalem, the Jewish capital and main stronghold of the First Jewish Revolt. The city was crowded with refugees and Passover pilgrims, and inside it three rival leaders, John of Gischala, Simon bar Giora and Eleazar ben Simon, had weakened the defences and destroyed food stores by fighting each other. They united once the Romans attacked the walls. Attacking from the north and northeast, the only sides without ravines, the Romans took the Third and Second Walls, then Antonia, destroyed the Second Temple in the month of Av, and stormed the Upper City in early September. Most of Jerusalem was then demolished.",
  "outcome": "Roman victory: the Temple destroyed, most of the city razed and much of its population killed, enslaved or displaced; the revolt's effective end.",
- "uncertainty": "Positions of legions and engines are reconstructed, and the wall and valley lines are schematic. Modern scholars regard Josephus's 1.1 million dead as greatly exaggerated; Tacitus gives 600,000 besieged, Seth Schwartz puts Roman Palestine's whole population near one million, and Guy Rogers estimates 20,000-30,000 deaths. Menahem Stern accepts Josephus's 23,400 armed men as realistic. Scholars dispute responsibility for the Temple's destruction: Josephus says Titus tried to save it, which Grabbe calls unbelievable (Goodman finds the fire itself plausible); Sulpicius Severus and the Babylonian Talmud blame Titus; Mendels, Rives and Mason see a deliberate act; Lopez a common consequence of capturing a city. Shawn Kelley calls the event a genocide, while Gil Gambash suggests urbicide.",
+ "uncertainty": "Positions of legions and engines are reconstructed, and the wall and valley lines are schematic. Accounts of the factions' districts differ over the Lower City: one has Simon bar Giora holding the Upper and Lower cities; another gives John of Gischala the southeastern hill, where the Lower City lay, as well as most of the Temple Mount, and Simon the remainder; a third has Simon holding the whole Upper City and some of the Lower City, and John parts of the Lower City and the Temple's outer court. Modern scholars regard Josephus's 1.1 million dead as greatly exaggerated; Tacitus gives 600,000 besieged, Seth Schwartz puts Roman Palestine's whole population near one million, and Guy Rogers estimates 20,000-30,000 deaths. Menahem Stern accepts Josephus's 23,400 armed men as realistic. Scholars dispute responsibility for the Temple's destruction: Josephus says Titus tried to save it, which Grabbe calls unbelievable (Goodman finds the fire itself plausible); Sulpicius Severus and the Babylonian Talmud blame Titus; Mendels, Rives and Mason see a deliberate act; Lopez a common consequence of capturing a city. Shawn Kelley calls the event a genocide, while Gil Gambash suggests urbicide.",
  "sources": [
   {
    "title": "Siege of Jerusalem (70 CE) - Wikipedia",
@@ -41,7 +41,7 @@
     }
    ],
    "strength": "at least 48,200",
-   "losses": "not given in the article"
+   "losses": "unknown"
   },
   {
    "id": "b",
@@ -54,7 +54,7 @@
     {
      "name": "Simon bar Giora",
      "wikidata": "Q459257",
-     "role": "Upper and Lower City"
+     "role": "Upper City"
     },
     {
      "name": "John of Gischala",
@@ -563,7 +563,7 @@
    "id": "converge",
    "title": "Four legions converge on Jerusalem",
    "time": "Early Nisan 70 (March/April)",
-   "narrative": "Titus leaves his base at Caesarea Maritima with Legio XII Fulminata and Legio XV Apollinaris, and rests at Gophna about 21 km north of the city. Legio V Macedonica comes up from the west by way of Emmaus, and Legio X Fretensis from the east through Jericho. Titus camps in the Valley of Thorns near Gibeah, about 4.8 km from Jerusalem. Inside, the three rebel leaders still hold separate districts: Simon bar Giora the Upper and Lower City, John of Gischala most of the Temple Mount, Eleazar ben Simon its inner court.",
+   "narrative": "Titus leaves his base at Caesarea Maritima with Legio XII Fulminata and Legio XV Apollinaris, and rests at Gophna about 21 km north of the city. Legio V Macedonica comes up from the west by way of Emmaus, and Legio X Fretensis from the east through Jericho. Titus camps in the Valley of Thorns near Gibeah, about 4.8 km from Jerusalem. Inside, the three rebel leaders still hold separate districts: Eleazar ben Simon the Temple's inner court, John of Gischala most of the Temple Mount, and Simon bar Giora, with the largest force, the Upper City.",
    "positions": {
     "r-xii": {
      "at": [
@@ -1147,10 +1147,10 @@
     },
     "r-ram2": {
      "at": [
-      35.229247,
-      31.77853
+      35.228929,
+      31.777001
      ],
-     "facing": 250,
+     "facing": 210,
      "width": 160,
      "depth": 30,
      "conjectural": true,
@@ -1158,10 +1158,10 @@
     },
     "j-simon": {
      "at": [
-      35.229776,
-      31.77736
+      35.228665,
+      31.776551
      ],
-     "facing": 60,
+     "facing": 30,
      "width": 260,
      "depth": 40
     }
@@ -1204,8 +1204,8 @@
        31.779339
       ],
       [
-       35.229776,
-       31.77736
+       35.228665,
+       31.776551
       ]
      ]
     }
@@ -1261,8 +1261,8 @@
     },
     "j-simon": {
      "at": [
-      35.229776,
-      31.776641
+      35.229353,
+      31.776101
      ],
      "state": "ready"
     }
@@ -1498,8 +1498,8 @@
     },
     "j-simon": {
      "at": [
-      35.2284,
-      31.776191
+      35.228506,
+      31.775652
      ],
      "facing": 90,
      "width": 300,
@@ -1557,12 +1557,12 @@
      "type": "retreat",
      "path": [
       [
-       35.229776,
-       31.776641
+       35.229353,
+       31.776101
       ],
       [
-       35.2284,
-       31.776191
+       35.228506,
+       31.775652
       ]
      ]
     }
@@ -1594,33 +1594,33 @@
    "positions": {
     "r-v": {
      "at": [
-      35.229353,
-      31.778979
+      35.229776,
+      31.77745
      ],
-     "facing": 230,
+     "facing": 200,
      "state": "engaged"
     },
     "r-x": {
      "at": [
       35.232209,
-      31.777675
+      31.777405
      ],
+     "facing": 190,
      "state": "engaged"
     },
     "r-ram2": {
      "at": [
       35.228929,
-      31.77826
+      31.776956
      ],
-     "facing": 240,
      "state": "engaged"
     },
     "j-simon": {
      "at": [
-      35.22967,
-      31.776641
+      35.229353,
+      31.776056
      ],
-     "facing": 45,
+     "facing": 20,
      "state": "engaged"
     }
    },
@@ -1634,8 +1634,8 @@
        31.785095
       ],
       [
-       35.229353,
-       31.778979
+       35.229776,
+       31.77745
       ]
      ]
     },
@@ -1649,7 +1649,7 @@
       ],
       [
        35.232209,
-       31.777675
+       31.777405
       ]
      ]
     },
@@ -1658,12 +1658,12 @@
      "type": "march",
      "path": [
       [
-       35.2284,
-       31.776191
+       35.228506,
+       31.775652
       ],
       [
-       35.22967,
-       31.776641
+       35.229353,
+       31.776056
       ]
      ]
     }
@@ -1671,8 +1671,8 @@
    "notes": [
     {
      "at": [
-      35.229353,
-      31.77844
+      35.229247,
+      31.776551
      ],
      "text": "Upper City wall breached, 7 Elul",
      "kind": "clash"
@@ -1687,8 +1687,8 @@
    "positions": {
     "r-v": {
      "at": [
-      35.228506,
-      31.776371
+      35.228718,
+      31.775742
      ],
      "facing": 90
     },
@@ -1724,12 +1724,12 @@
      "type": "advance",
      "path": [
       [
-       35.229353,
-       31.778979
+       35.229776,
+       31.77745
       ],
       [
-       35.228506,
-       31.776371
+       35.228718,
+       31.775742
       ]
      ]
     },
@@ -1738,8 +1738,8 @@
      "type": "retreat",
      "path": [
       [
-       35.22967,
-       31.776641
+       35.229353,
+       31.776056
       ],
       [
        35.230939,
