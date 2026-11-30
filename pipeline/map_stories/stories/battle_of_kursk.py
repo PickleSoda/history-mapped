@@ -2,9 +2,9 @@
 
 Anchors: Kursk, Oryol, Belgorod, Kharkiv, Oboyan, Prokhorovka and the battle
 of Prokhorovka from Wikidata P625 (via `research`); Ponyri, Maloarkhangelsk,
-Zmiyovka, Bolkhov, Karachev, Bryansk, Tomarovka, Yakovlevo and Bogodukhov from
-OSM through `places`. Olkhovatka, Akhtyrka and the Hagen line were not found
-by `places` and are conjectural points. Facts come from the Wikipedia articles
+Zmiyovka, Bolkhov, Karachev, Bryansk, Tomarovka, Yakovlevo, Olkhovatka
+(Ольховатка, 14 km SW of Ponyri, near Teploye) and Akhtyrka from OSM through
+`places`; Bogodukhov from Wikidata. The Hagen line is a conjectural point. Facts come from the Wikipedia articles
 "Battle of Kursk", "Battle of Prokhorovka", "Operation Kutuzov" and
 "Belgorod-Kharkov offensive operation" read through `research`. Every route
 and shaded area is a reconstruction: hulls around named places, not front
@@ -23,7 +23,7 @@ OBOYAN = (36.26371, 51.20885)        # Oboyan P625
 PROKHOROVKA = (36.73333, 51.03333)   # Prokhorovka P625
 PROKHOROVKA_FIELD = (36.675, 51.017)  # Battle of Prokhorovka P625
 PONYRI = (36.30209, 52.31922)        # Ponyri (OSM)
-OLKHOVATKA = (36.55, 52.27)          # conjectural: not found by places
+OLKHOVATKA = (36.12519, 52.25659)    # OSM (Ольховатка), 13.8 km SW of Ponyri
 MALOARKHANGELSK = (36.50947, 52.40077)  # OSM
 ZMIYOVKA = (36.37307, 52.66717)      # OSM
 BOLKHOV = (36.00223, 53.44899)       # OSM
@@ -33,11 +33,11 @@ HAGEN = (34.6, 53.25)                # conjectural: the Hagen line east of Bryan
 TOMAROVKA = (36.23224, 50.68302)     # OSM
 YAKOVLEVO = (36.45261, 50.85338)     # OSM
 BOGODUKHOV = (35.51639, 50.16083)    # Wikidata Q889930 point
-AKHTYRKA = (34.99, 50.31)            # conjectural: not found by places
+AKHTYRKA = (34.88689, 50.31154)      # OSM (Okhtyrka)
 DMITROVSK = (35.14572, 52.50942)     # OSM
 
 # ── campaign lines ───────────────────────────────────────────────────────────
-G_NORTH = [(36.3, 52.52), (36.33, 52.42), PONYRI, (36.45, 52.3), OLKHOVATKA]
+G_NORTH = [(36.3, 52.52), (36.33, 52.42), PONYRI, (36.2, 52.29), OLKHOVATKA]
 G_SS = [(36.4, 50.62), YAKOVLEVO, (36.5, 50.95), (36.62, 51.0)]
 G_XLVIII = [(36.2, 50.65), (36.2, 50.85), (36.22, 51.0)]
 KUT_N = [(35.6, 53.85), (35.8, 53.65), BOLKHOV]
@@ -65,10 +65,10 @@ def _hull(*pts, km: float = 10) -> list:
 # ── regions (schematic hulls around named places) ───────────────────────────
 SALIENT = _hull((34.8, 51.6), (35.2, 52.35), PONYRI, (36.8, 52.0), (36.95, 51.3), BELGOROD, TOMAROVKA, (35.4, 50.85), km=12)
 OREL_SALIENT = _hull(ORYOL, BOLKHOV, KARACHEV, HAGEN, DMITROVSK, ZMIYOVKA, (36.9, 53.3), km=15)
-DE_NORTH_5 = _hull((36.1, 52.45), (36.65, 52.45), OLKHOVATKA, PONYRI, km=4)
-DE_NORTH_10 = _hull((36.0, 52.45), (36.7, 52.45), OLKHOVATKA, PONYRI, (36.3, 52.2), km=5)
-DE_SOUTH_5 = _hull((36.2, 50.62), (36.7, 50.62), YAKOVLEVO, (36.3, 50.85), km=8)
-DE_SOUTH_11 = _hull((36.1, 50.6), (36.85, 50.6), (36.7, 51.03), (36.3, 51.0), (36.15, 50.9), km=8)
+DE_NORTH_5 = _hull((36.1, 52.45), (36.65, 52.45), (36.15, 52.37), (36.3, 52.35), km=3)
+DE_NORTH_10 = _hull((36.0, 52.45), (36.7, 52.45), (36.12, 52.32), PONYRI, km=3)
+DE_SOUTH_5 = _hull((36.2, 50.62), (36.7, 50.62), YAKOVLEVO, (36.3, 50.85), km=5)
+DE_SOUTH_11 = _hull((36.1, 50.6), (36.85, 50.6), (36.62, 50.99), (36.3, 51.0), (36.15, 50.9), km=5)
 RU_OREL = _hull(ORYOL, BOLKHOV, KARACHEV, ZMIYOVKA, (36.9, 53.2), (35.2, 52.55), km=12)
 RU_SOUTH_8 = _hull(BELGOROD, TOMAROVKA, (36.2, 50.2), (35.8, 50.3), (36.5, 50.35), km=10)
 RU_SOUTH_9 = _hull(BELGOROD, TOMAROVKA, BOGODUKHOV, AKHTYRKA, (36.2, 50.2), km=12)
@@ -91,7 +91,7 @@ def build() -> dict:
 
     # 1 ── March–June 1943
     st.step("salient", "A salient and two plans", "March – June 1943", """
-        When the thaw ended the Soviet winter offensive, it left a great bulge in the front around Kursk, with
+        When exhaustion and the spring thaw ended the winter fighting in mid-March, a great bulge was left in the front around Kursk, with
         the German Orel salient to its north and the ground around Kharkov to its south. Manstein proposed in
         March to pinch it off, and on 15 April Hitler ordered the operation, called Citadel: Model's 9th Army
         would drive south from the north face, Hoth's 4th Panzer Army and Army Detachment Kempf north from the
@@ -118,11 +118,12 @@ def build() -> dict:
     # 2 ── 5–6 July, north
     st.step("north", "5 July: the northern pincer", "5–6 July 1943", """
         At 05:30 on 5 July Model's 9th Army attacked the Central Front under Rokossovsky with nine infantry
-        divisions and one panzer division, keeping most of its armour back to exploit a breach. Minefields,
-        entrenched riflemen and artillery that had been trained on the German start lines slowed the infantry
-        and Tigers. A three-hour tank battle cost the Soviets 42 tanks and the Germans seven, yet the reserves
-        of the 13th Army sealed the opening. By 6 July the attack frontage had shrunk from 45 to 40 kilometres,
-        and the day's gain was counted in single kilometres.""",
+        divisions and one panzer division, keeping most of its armour back to exploit a breach. Heavily mined
+        ground covered by artillery fire and the fortified positions of the 15th Rifle Division slowed the
+        advance. A three-hour tank battle cost the Soviets 42 tanks, while the Germans lost two Tigers and had
+        five more immobilised, yet the rest of the 13th Army's 29th Rifle Corps moved up and sealed the breach.
+        On the first day the Germans advanced 8 to 9.7 kilometres and reached Ponyri, in the second belt; by
+        6 July the attack frontage had shrunk from 45 to 40 kilometres.""",
         date=when(1943, 7, 5, end=(1943, 7, 6)), camera={"center": [36.3, 52.3], "zoom": 8.0},
         entities=polities() + [ent("Walter Model", "Q70536", role="9th Army, northern pincer"),
                                ent("Konstantin Rokossovsky", "Q40482", role="Central Front"), ent("Central Front", "Q190500", role="held the north face"),
@@ -138,7 +139,7 @@ def build() -> dict:
 
     # 3 ── 5–6 July, south
     st.step("south", "5 July: the southern pincer", "5–6 July 1943", """
-        On the south face the main blow fell on Hoth's 4th Panzer Army. The II SS Panzer Corps opened its
+        On the south face Manstein's main attack was delivered by Hoth's 4th Panzer Army. The II SS Panzer Corps opened its
         attack at dawn with 494 tanks and assault guns, 42 of them Tigers, on a twelve-kilometre front and
         broke the first Soviet belt by 09:00. The XLVIII Panzer Corps, with Grossdeutschland, was held up by
         minefields and marshy ground. By evening both had driven a wedge into the 6th Guards Army, but the
@@ -190,12 +191,13 @@ def build() -> dict:
 
     # 5 ── 12 July, Prokhorovka
     st.step("prokhorovka", "Prokhorovka", "12 July 1943", """
-        At dawn on 12 July the Germans meant to storm the village of Prokhorovka, while Rotmistrov's tank
-        army, hidden in an assembly area behind it, was ordered forward at 08:30. Massed Soviet armour came down
-        the slopes toward the II SS Panzer Corps, and 3rd SS Panzer Division, on the German right, met the
-        33rd Guards Rifle Corps in a hard fight and lost about half its armour. Elsewhere the Soviet attacks
-        were thrown back by Leibstandarte and Das Reich. Both sides lost heavily. The SS corps did not take
-        the village, and the German drive north stopped there.""",
+        On 12 July the II SS Panzer Corps was to resume its advance on Prokhorovka, while Rotmistrov's tank
+        army, moved overnight to an assembly area just behind the village, was ordered forward at 08:30. Massed
+        Soviet armour came down the slopes toward the II SS Panzer Corps. To the north, along the Psel, the
+        3rd SS Panzer Division was engaged by the 33rd Guards Rifle Corps and lost half its armour reaching
+        the Kartashyovka-Prokhorovka road. Elsewhere the Soviet attacks were thrown back by Leibstandarte and
+        Das Reich. The Soviet counter-attack failed with heavy losses, but the SS corps did not take the
+        village, and the German drive north stopped there.""",
         date=when(1943, 7, 12), camera={"center": [36.7, 51.0], "zoom": 8.6},
         entities=polities() + [ent("Battle of Prokhorovka", "Q541506", role="12 July"), ent("Prokhorovka", "Q258359", role="the village"),
                                ent("Paul Hausser", "Q57181", role="II SS Panzer Corps"), ent("Pavel Rotmistrov", "Q776856", role="5th Guards Tank Army")])
@@ -212,8 +214,8 @@ def build() -> dict:
     st.step("halt-kutuzov", "Citadel halted, Kutuzov launched", "12–17 July 1943", """
         On 12 July, with the northern thrust halted, the Soviets attacked the Orel salient behind Model's
         army. Operation Kutuzov hit it from the north and east, with Bagramyan's 11th Guards Army leading the
-        Western Front. On 13 July Hitler summoned Kluge and Manstein: the Western Allies had landed in Sicily
-        two days earlier, and he ordered the offensive stopped. Manstein pressed on in the south on 14 July
+        Western Front. Hitler then summoned Kluge and Manstein to his headquarters in East Prussia: the Western
+        Allies had landed in Sicily on the night of 9-10 July, and he ordered the offensive stopped. Manstein pressed on in the south on 14 July
         with Operation Roland, but on 17 July the II SS Panzer Corps was ordered to withdraw, and on 18 July
         the 9th Army was back where it had started.""",
         date=when(1943, 7, 12, end=(1943, 7, 17)), camera={"center": [36.1, 52.5], "zoom": 6.0},
@@ -237,7 +239,7 @@ def build() -> dict:
 
     # 7 ── 18 July – 18 August
     st.step("orel", "Orel and the Hagen line", "18 July – 18 August 1943", """
-        Within three days the Soviets committed their reserve tank armies, and 3rd Guards Tank Army drove for
+        In the second phase of Kutuzov the Soviets committed their reserve tank armies, and 3rd Guards Tank Army drove for
         Orel while the 4th Tank Army pushed through the northern breach. Model sent most of his panzers to
         shore up the 2nd Panzer Army, and Hitler forbade retreat. By 26 July the Germans began to fall back
         to the Hagen position east of Bryansk. Bolkhov was liberated on 29 July, the battle for Orel began on
@@ -268,13 +270,13 @@ def build() -> dict:
     # 8 ── 3–7 August
     st.step("rumyantsev", "Rumyantsev: Belgorod", "3–7 August 1943", """
         On 3 August the Voronezh and Steppe Fronts opened Operation Polkovodets Rumyantsev against the
-        southern wing of Army Group South, a blow Moscow regarded as its main offensive of 1943. After the
+        northern wing of Army Group South, a blow Moscow regarded as its main offensive of 1943. After the
         losses of Citadel the start had been delayed for refitting. Two tank armies broke through between the
-        4th Panzer Army and Army Detachment Kempf near Tomarovka and Belgorod, and Belgorod was liberated on
-        5 August. By 7 August the Soviets had advanced about 60 kilometres to the Akhtyrka-Bogodukhov line on the
-        Merla and formed a deep bulge in the German front.""",
+        4th Panzer Army and Army Detachment Kempf near Tomarovka and Belgorod; by 5 August the Soviets had
+        advanced some 60 kilometres into the German rear and liberated Belgorod. By 7 August they had reached
+        the Akhtyrka-Bogodukhov line on the Merla and formed a deep bulge in the German front.""",
         date=when(1943, 8, 3, end=(1943, 8, 7)), camera={"center": [36.1, 50.5], "zoom": 7.4},
-        entities=polities("rebuilt its southern defence", "second phase of the counter-offensive")
+        entities=polities("lost Belgorod", "second phase of the counter-offensive")
         + [ent("Belgorod-Kharkov offensive operation", "Q709484", role="Operation Polkovodets Rumyantsev"), ent("Belgorod", "Q3323", role="liberated 5 August"),
            ent("Ivan Konev", "Q185024", role="Steppe Front"), ent("Nikolai Vatutin", "Q299364", role="Voronezh Front")])
     st.state("kutuzov-karachev", active=True)
@@ -320,9 +322,10 @@ def build() -> dict:
     st.step("kharkov", "Kharkov and the turn of the war", "23 August 1943", """
         After the setback west of Kharkov the Red Army turned on the city. The Soviets call the operation
         the Belgorod-Kharkov offensive; to the Germans it was the Fourth Battle of Kharkov. After heavy fighting
-        Kharkov was liberated on 23 August. In seven weeks the maximum German advance had been 8-12 kilometres
-        in the north and 35 in the south, the Wehrmacht had lost much of its armour and its reserves, and the
-        Red Army, which had won the whole summer, held the strategic initiative until the end of the war.""",
+        Kharkov was liberated on 23 August. The deepest German advance had been 8-12 kilometres in the north
+        and 35 in the south, the Wehrmacht had lost heavily in men and tanks and lacked strategic reserves, and
+        the Red Army, whose counter-offensives were its first successful summer offensives of the war, held
+        the strategic initiative until the end of the war.""",
         date=when(1943, 8, 23), camera={"center": [36.0, 51.0], "zoom": 6.2},
         entities=polities("never again launched a major eastern offensive", "kept the strategic initiative")
         + [ent("Kharkiv", "Q42308", role="liberated 23 August"), ent("Battle of Kursk", "Q130861", role="the largest battle of the war")])
@@ -361,7 +364,7 @@ def build() -> dict:
         city("oboyan", OBOYAN, "Oboyan", "ussr", "Oboyan", "Q72656"),
         city("prokhorovka", PROKHOROVKA, "Prokhorovka", "ussr", "Prokhorovka, Belgorod Oblast", "Q258359"),
         city("ponyri", PONYRI, "Ponyri", "ussr"),
-        city("olkhovatka", OLKHOVATKA, "Olkhovatka (site approximate)", "ussr", conjectural=True),
+        city("olkhovatka", OLKHOVATKA, "Olkhovatka", "ussr"),
         city("yakovlevo", YAKOVLEVO, "Yakovlevo", "ussr"),
         city("bolkhov", BOLKHOV, "Bolkhov", "germany"),
         city("karachev", KARACHEV, "Karachev", "germany"),
@@ -402,19 +405,25 @@ def build() -> dict:
             "anti-tank guns and held back strong reserves. The northern thrust was halted within a week, in the south the "
             "tank battle at Prokhorovka stopped the II SS Panzer Corps on 12 July, and Hitler called off the offensive "
             "soon after as the Allies landed in Sicily. The Red Army then went over to the attack in Operation Kutuzov "
-            "against Orel and in Operation Rumyantsev against Belgorod and Kharkov. This map follows the build-up, the "
+            "against Orel and in Operation Rumyantsev against Belgorod and Kharkov. The story follows the build-up, the "
             "two pincers, the counter-offensives and the passing of the strategic initiative. Routes and shaded areas "
             "are reconstructions."
         ),
         outcome="Soviet victory. Citadel failed after gains of 8-12 km in the north and 35 km in the south; Orel, Belgorod and Kharkov were retaken, and the Red Army kept the initiative.",
         uncertainty=(
-            "The routes are reconstructions drawn through the towns the sources name: the German jump-off lines, the "
+            "The routes are reconstructions drawn through named towns: the German jump-off lines, the "
             "approach lines of the 5th Guards Tank Army, and the Soviet axes towards Orel, Karachev, Belgorod and "
             "Kharkov are schematic. The shaded areas are hulls around named places, not front lines, and the fronts "
-            "moved daily. Olkhovatka, Akhtyrka and the Hagen line are approximate points because no coordinates were "
-            "found; the positions of the unit markers are conjectural. Casualty and tank figures differ widely "
-            "between Soviet, German and modern Western sources, as do accounts of how much armour was lost at Prokhorovka, "
-            "and this story gives no totals for the clash."
+            "moved daily. The Hagen line is an approximate point east of Bryansk; the positions of the unit markers "
+            "are conjectural. Accounts differ on when Hitler summoned Kluge and Manstein to call off Citadel: on the "
+            "evening of 12 July in one, on 13 July in another. Casualty and tank figures differ widely between Soviet "
+            "archival figures, German records and later estimates. David Glantz takes Grigoriy Krivosheyev's "
+            "archive-based Soviet figures as the most reliable, while Roman Töppel holds official Soviet losses 40 per "
+            "cent too low; for German losses, German medical data give 165,314 to 203,000 men, an estimate from German "
+            "unit strengths 380,000 to 430,000, and Chris Bellamy and Max Hastings over half a million killed, "
+            "wounded, missing or captured. At Prokhorovka, Rotmistrov later put German losses "
+            "at 350-400 tanks on 12 July and a Soviet General Staff study at 300 tanks and 20 assault guns for 12-16 "
+            "July, while German unit records show much smaller losses."
         ),
         legend=[
             {"swatch": "#475569", "label": "Offensive axis (reconstructed)", "style": "line"},

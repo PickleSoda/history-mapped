@@ -9,9 +9,9 @@
  "title": "Battle of Verdun",
  "date_label": "21 February - 18 December 1916",
  "year": 1916,
- "intro": "The Battle of Verdun lasted 302 days in 1916 on the hills around the fortress city on the Meuse. Erich von Falkenhayn, the German chief of staff, planned to seize the Meuse Heights and let French counter-attacks wear down the French army against German guns. The German 5th Army began on 21 February and took Fort Douaumont four days later, but it could not break through, and the fighting spread to the west bank and then back to the east. In the end the French recovered nearly all the ground in October and December. Both sides lost more than 700,000 men, and Verdun came to stand for French endurance and for the cost of modern war.",
+ "intro": "The Battle of Verdun lasted 302 days in 1916 on the hills north of the fortress city on the Meuse. Under Erich von Falkenhayn, the German chief of staff, the Germans planned to seize the Meuse Heights and hoped that French efforts to retake them would cost the French army catastrophic losses. The German 5th Army began on 21 February and took Fort Douaumont four days later, but it could not break through, and the fighting spread to the west bank and then back to the east. Between October and December French counter-offensives recovered much of the ground on the east bank, with Forts Douaumont and Vaux. Heer and Naumann (2000) and Philpott (2014) put the casualties of both sides together at about 714,000, and in France the battle came to symbolise the determination of the French army and the destructiveness of the war.",
  "outcome": "French victory: the German offensive failed and the French recovered Douaumont and Vaux by December 1916.",
- "uncertainty": "Casualty counts vary: Heer and Naumann give 377,231 French and 337,000 German, while the infobox ranges are wider. The positions of corps on a front of about 10 km are schematic. The Cote 304, Cote du Poivre, Chapelle Sainte-Fine and Bois des Caures placements are approximate, and the unit blocks show tactical bodies, not exact frontages. Falkenhayn's intent (bleeding the French versus a quick break-through) is still argued.",
+ "uncertainty": "Casualty estimates differ: Heer and Naumann (2000) give 377,231 French and 337,000 German casualties, Grant (2005) 400,000 French and 355,000 German, and Clayton (2003) 351,000 French and 330,000 German; ranges of 379,000-400,000 French and 336,000-355,000 German casualties are also given without attribution. French strength is put at 75 divisions, and at 85 divisions by Afflerbach. One account has the Germans taking parts of Mort-Homme, Cote 304, Cumieres and Chattancourt on 14 March; another has them still short of Cote 304 on 30 March, taking its north slope on 4 May and Cumieres on 24 May. Nivelle's takeover of the Second Army is dated both to the beginning of May and to 1 June. In June the Germans came within 4 km, or by another account 5 km, of the Verdun citadel. Foley (2007) holds that Falkenhayn intended a battle of attrition from the start, against Foerster (1937), Krumeich (1996) and others; Krumeich argues that attrition replaced the capture of Verdun as the aim only after the attack failed, and Afflerbach (1994) concluded that Falkenhayn's 'Christmas Memorandum' was written after the war, though it reflected his thinking at the end of 1915. The corps positions are schematic; the Cote 304, Chapelle Sainte-Fine and Bois des Caures placements are approximate, and the unit blocks show tactical bodies, not exact frontages.",
  "sources": [
   {
    "title": "Battle of Verdun - Wikipedia",
@@ -46,7 +46,7 @@
     }
    ],
    "strength": "c. 50 divisions",
-   "losses": "336,000-355,000 casualties"
+   "losses": "337,000 casualties (Heer and Naumann)"
   },
   {
    "id": "b",
@@ -65,12 +65,12 @@
     {
      "name": "Philippe Pétain",
      "wikidata": "Q5721",
-     "role": "Second Army, to May"
+     "role": "Second Army, then Army Group Centre"
     },
     {
      "name": "Robert Nivelle",
      "wikidata": "Q49448",
-     "role": "Second Army from May"
+     "role": "Second Army after Pétain"
     },
     {
      "name": "Charles Mangin",
@@ -78,8 +78,8 @@
      "role": "Counter-offensives"
     }
    ],
-   "strength": "75 divisions",
-   "losses": "379,000-400,000 casualties"
+   "strength": "75 divisions (85 by Afflerbach)",
+   "losses": "377,231 casualties (Heer and Naumann)"
   }
  ],
  "units": [
@@ -115,13 +115,20 @@
    "side": "a",
    "kind": "artillery",
    "label": "5th Army artillery",
-   "strength": "808 guns"
+   "strength": "1,201 guns"
   },
   {
    "id": "g-brandenburg",
    "side": "a",
    "kind": "infantry",
    "label": "Brandenburg Regt 24"
+  },
+  {
+   "id": "g-de5",
+   "side": "a",
+   "kind": "infantry",
+   "label": "German 5th Division",
+   "strength": "IR 52, GR 12, LGR 8"
   },
   {
    "id": "g-west",
@@ -330,20 +337,20 @@
    "conjectural": true,
    "area": [
     [
-     5.268,
-     49.232
+     5.238,
+     49.227
     ],
     [
-     5.285,
-     49.238
+     5.252,
+     49.235
     ],
     [
-     5.295,
-     49.228
+     5.266,
+     49.229
     ],
     [
-     5.278,
-     49.222
+     5.252,
+     49.221
     ]
    ]
   },
@@ -377,7 +384,7 @@
    "id": "prelude",
    "title": "The Meuse Heights and the thin French line",
    "time": "Early 1916",
-   "narrative": "Falkenhayn wanted to bleed the French army at a place they could not abandon. The Germans massed the 5th Army north of Verdun: VII Reserve, XVIII and III Corps in areas A to C on the east bank, XV Corps on the Woevre plain, backed by about 800 guns. Against them stood Herr's thinly held Fortified Region: XXX Corps in the northern salient, II Corps on the eastern face of the Heights, and VII Corps on the west bank. The forts had been stripped of most guns and garrisons, and Joffre still doubted that the blow was real.",
+   "narrative": "By his own later account, Falkenhayn meant to make the French army bleed at a point it could not give up. The Germans massed the 5th Army north of Verdun: VII Reserve, XVIII and III Corps in areas A to C on the east bank, XV Corps on the Woevre plain, and 1,201 guns on the Verdun front, two thirds of them heavy or super-heavy. Against them stood Herr's Fortified Region: XXX Corps on the north and north-east of the salient east of the Meuse, II Corps on the eastern face of the Heights, and VII Corps on the west bank. The forts had been stripped of most guns and garrisons, and Joffre thought an attack there would be a diversion.",
    "positions": {
     "g-iii": {
      "at": [
@@ -411,7 +418,7 @@
       5.525,
       49.255
      ],
-     "facing": 180,
+     "facing": 225,
      "width": 2500,
      "depth": 300,
      "state": "ready"
@@ -428,26 +435,27 @@
     },
     "f-xxx": {
      "at": [
-      5.377501,
+      5.407502,
       49.260651
      ],
      "facing": 0,
-     "width": 5442,
+     "width": 9071,
      "depth": 300
     },
     "f-ii": {
      "at": [
-      5.452501,
-      49.260651
+      5.495,
+      49.222
      ],
-     "facing": 0,
-     "width": 5442,
-     "depth": 300
+     "facing": 90,
+     "width": 3000,
+     "depth": 300,
+     "state": "ready"
     },
     "f-vii": {
      "at": [
-      5.325,
-      49.235
+      5.265,
+      49.232
      ],
      "facing": 0,
      "width": 2500,
@@ -481,7 +489,7 @@
       5.4,
       49.3
      ],
-     "text": "808 German guns",
+     "text": "1,201 German guns",
      "kind": "label"
     },
     {
@@ -498,7 +506,7 @@
    "id": "bombardment",
    "title": "Operation Gericht opens",
    "time": "21 February, 07:15",
-   "narrative": "Bad weather had delayed the attack by nine days. At 7:15 a.m. 808 guns opened a ten-hour bombardment, about a million shells on a front of 30 km, mostly on the east bank. Twenty-six super-heavy pieces up to 420 mm hit the forts and Verdun itself. At midday the guns paused so that French survivors would show themselves, and German aircraft ranged over the field unchallenged. The plan was to let artillery do the killing and send the infantry in only afterwards.",
+   "narrative": "Fog, heavy rain and high winds had delayed the attack, first due on 12 February. At 7:15 a.m. 808 guns opened a ten-hour bombardment, about a million shells on a front of 30 km, mostly on the east bank. Twenty-six super-heavy pieces up to 420 mm hit the forts and Verdun itself. At midday the guns paused so that French survivors would show themselves, and German aircraft ranged over the field unchallenged. The plan was to let artillery do the killing and send the infantry in only afterwards.",
    "moves": [
     {
      "unit": "g-guns",
@@ -546,7 +554,7 @@
    "id": "caures",
    "title": "Bois des Caures and the first advance",
    "time": "21-24 February",
-   "narrative": "At 4 p.m. the three corps went forward, stormtroopers of Rohr's battalion in front with flamethrowers and grenades, and took the first positions at a cost of about 600 men. Colonel Driant's chasseurs held Bois des Caures for two days; Driant was killed and only 118 men got out. Haumont fell, Herbebois held for a time, and on 24 February XXX Corps was forced out of its second position. Pétain's Second Army was ordered to the sector.",
+   "narrative": "At 4 p.m. the three corps went forward, stormtroopers of Rohr's battalion in front with flamethrowers and grenades; French survivors fought back, but the Germans suffered only about 600 casualties. Colonel Driant's chasseurs held Bois des Caures for two days; Driant was killed and only 118 men got out. Haumont fell, Herbebois held for a time, and on 24 February XXX Corps was forced out of its second position. That evening Castelnau advised Joffre to send Pétain's Second Army to the sector.",
    "positions": {
     "g-xviii": {
      "at": [
@@ -575,17 +583,11 @@
     },
     "f-xxx": {
      "at": [
-      5.39,
-      49.235
-     ],
-     "state": "wavering"
-    },
-    "f-ii": {
-     "at": [
-      5.47,
+      5.4,
       49.24
      ],
-     "state": "wavering"
+     "state": "wavering",
+     "width": 6000
     }
    },
    "moves": [
@@ -636,25 +638,11 @@
      "type": "retreat",
      "path": [
       [
-       5.377501,
+       5.407502,
        49.260651
       ],
       [
-       5.39,
-       49.235
-      ]
-     ]
-    },
-    {
-     "unit": "f-ii",
-     "type": "retreat",
-     "path": [
-      [
-       5.452501,
-       49.260651
-      ],
-      [
-       5.47,
+       5.4,
        49.24
       ]
      ]
@@ -675,7 +663,7 @@
    "id": "douaumont",
    "title": "Fort Douaumont taken",
    "time": "25 February",
-   "narrative": "On 25 February Brandenburg Regiment 24 attacked at 3 p.m., took Cote 347 and the woods in under twenty minutes, and was outpacing its own artillery. A party of about 100 men found the fort's ditch bunkers unmanned, climbed in unopposed and captured Warrant Officer Chenot and some 25 men. The strongest fort of the ring fell without a fight. By the 26th the Germans had advanced 3 km on a 10 km front, with about 25,000 casualties on each side. Pétain forbade further counter-attacks on the fort.",
+   "narrative": "On 25 February Brandenburg Regiment 24 attacked at 3 p.m., took Cote 347 and the woods in under twenty minutes, then came under fire from its own artillery, whose gunners would not believe the infantry were so close to the fort. A party of about 100 men found the fort's ditch bunkers unmanned, climbed in unopposed and captured Warrant Officer Chenot and some 25 men. The largest fort of the Fortified Region fell without a fight. By the 26th the Germans had advanced 3 km on a 10 km front; French losses were 24,000 men and German losses about 25,000. Pétain forbade further counter-attacks on the fort.",
    "positions": {
     "f-chasseurs": {
      "state": "hidden"
@@ -703,15 +691,13 @@
     },
     "f-xxx": {
      "at": [
-      5.385,
-      49.215
-     ]
+      5.41,
+      49.214
+     ],
+     "width": 5000
     },
     "f-ii": {
-     "at": [
-      5.495,
-      49.215
-     ]
+     "state": "hidden"
     }
    },
    "moves": [
@@ -748,26 +734,12 @@
      "type": "retreat",
      "path": [
       [
-       5.39,
-       49.235
-      ],
-      [
-       5.385,
-       49.215
-      ]
-     ]
-    },
-    {
-     "unit": "f-ii",
-     "type": "retreat",
-     "path": [
-      [
-       5.47,
+       5.4,
        49.24
       ],
       [
-       5.495,
-       49.215
+       5.41,
+       49.214
       ]
      ]
     }
@@ -785,9 +757,9 @@
   },
   {
    "id": "stall",
-   "title": "The advance stalls, Pétain takes command",
-   "time": "27 February - 5 March",
-   "narrative": "A thaw turned the ground to swamp and German batteries were left behind in the mud. On 29 February snow and the French 33rd Infantry Regiment stopped the advance at Douaumont. The French brought up 90,000 men and 23,000 tons of ammunition from Bar-le-Duc in a few days. French guns on the west bank fired into the flank of the German infantry, causing more losses than before. By 6 March 20 and a half French divisions were in the sector, and Pétain ordered that every lost position be counter-attacked.",
+   "title": "The advance stalls",
+   "time": "27 February - 6 March",
+   "narrative": "A thaw turned the ground to swamp and German batteries were left behind in the mud. On 29 February snow and the French 33rd Infantry Regiment stopped the advance at Douaumont. The delays gave the French time to bring up 90,000 men and 23,000 short tons of ammunition from the railhead at Bar-le-Duc. French guns on the west bank fired into the flank of the German infantry, causing more losses than before. By 6 March 20 and a half French divisions were in the sector, and Pétain, in command of the defence since late on 25 February, ordered that there be no retreat and that German attacks be counter-attacked.",
    "positions": {
     "f-xx": {
      "at": [
@@ -845,29 +817,22 @@
    "id": "west-bank",
    "title": "The fight spreads to Mort-Homme",
    "time": "6 March - April",
-   "narrative": "Falkenhayn had expected French guns on the west bank to be silenced and they were not. Knobelsdorf pried two divisions from the reserve and the 5th Army opened an attack on the left bank, aiming at Mort-Homme, Cote 265, Cote 304, Cumieres and the line to Avocourt. The Bois des Corbeaux changed hands twice before a costly German assault on 9 March. Parts of Mort-Homme, Cote 304, Cumieres and Chattancourt were taken by 14 March, but the guns were not destroyed and the fighting dragged through April.",
+   "narrative": "Falkenhayn had expected French guns on the west bank to be silenced and they were not. Knobelsdorf pried two divisions from the reserve and the 5th Army opened an attack on the left bank, aiming at Mort-Homme, Cote 265, Cote 304, Cumieres and the line to Avocourt. The Germans stormed the Bois des Corbeaux and lost it to a French counter-attack, then attacked Mort-Homme again on 9 March and retook the wood at great cost. On 14 March they took Cote 265 at the west end of Mort-Homme, but the French held Cote 295 at its east end. By 30 March the Germans had taken the Bois de Malancourt at a cost of 20,000 casualties and were still short of Cote 304; the French guns were not destroyed and the fighting dragged through April.",
    "positions": {
     "g-west": {
      "at": [
-      5.285,
-      49.248
+      5.252,
+      49.24
      ],
-     "facing": 150,
+     "facing": 160,
      "width": 3500,
      "depth": 300,
      "state": "engaged"
     },
     "f-vii": {
-     "at": [
-      5.285,
-      49.228
-     ],
      "state": "engaged"
     },
     "g-iii": {
-     "frame": false
-    },
-    "f-ii": {
      "frame": false
     },
     "g-xv": {
@@ -883,26 +848,12 @@
      "type": "attack",
      "path": [
       [
-       5.275,
-       49.275
+       5.245,
+       49.268
       ],
       [
-       5.285,
-       49.248
-      ]
-     ]
-    },
-    {
-     "unit": "f-vii",
-     "type": "back_water",
-     "path": [
-      [
-       5.325,
-       49.235
-      ],
-      [
-       5.285,
-       49.228
+       5.252,
+       49.24
       ]
      ]
     }
@@ -910,16 +861,16 @@
    "notes": [
     {
      "at": [
-      5.28069,
-      49.23137
+      5.25116,
+      49.22809
      ],
      "text": "Mort-Homme",
      "kind": "label"
     },
     {
      "at": [
-      5.262,
-      49.245
+      5.207,
+      49.225
      ],
      "text": "Cote 304 (approx.)",
      "kind": "label",
@@ -931,23 +882,13 @@
    "id": "douaumont-counter",
    "title": "Mangin's attack on Douaumont",
    "time": "22-24 May",
-   "narrative": "Nivelle, now commanding the Second Army, ordered Mangin to retake the fort. After a heavy bombardment from 17 May, two battalions of the 129th Infantry Regiment attacked from the south and west and two battalions of the 74th along the east side. The plan had been betrayed by prisoners on 13 May. The French reached and partly occupied the fort, but German counter-attacks threw them out and took many prisoners.",
+   "narrative": "Nivelle, who had taken over the Second Army, ordered Mangin, commander of the 5th Division, to plan a counter-attack on the fort. French troops captured on 13 May disclosed the plan. After a heavy bombardment from 17 May, two battalions of the 129th Infantry Regiment attacked on 22 May from the south and along the west side; of the two battalions of the 74th on the east side, one could not leave its trenches. By nightfall about half the fort was back in French hands, but German reserves cut off the troops inside and forced them to surrender, taking 1,000 prisoners.",
    "positions": {
     "g-iii": {
      "frame": true
     },
-    "f-ii": {
-     "frame": true
-    },
     "g-xv": {
      "frame": true
-    },
-    "g-brandenburg": {
-     "frame": true,
-     "at": [
-      5.44,
-      49.225
-     ]
     },
     "g-west": {
      "frame": false
@@ -966,6 +907,22 @@
      "facing": 0,
      "width": 1150,
      "depth": 250,
+     "state": "engaged"
+    },
+    "g-brandenburg": {
+     "state": "hidden"
+    },
+    "f-xxx": {
+     "state": "hidden"
+    },
+    "g-de5": {
+     "at": [
+      5.439,
+      49.219
+     ],
+     "facing": 180,
+     "width": 800,
+     "depth": 200,
      "state": "engaged"
     },
     "f-douaumont": {
@@ -1003,7 +960,7 @@
    "id": "vaux",
    "title": "Fort Vaux falls",
    "time": "1-7 June",
-   "narrative": "The German effort moved back to the right bank, with Fleury Ridge, Thiaumont, Fleury, Fort Souville and Vaux as targets. About 10,000 men made a final assault on 1 June and the top of Fort Vaux was in German hands the next day. Fighting went on underground until the garrison ran out of water, and the 574 survivors gave up on 7 June. In Verdun the Line of Panic was manned and trenches were dug at the edge of the city. Two French counter-attacks on 8 and 9 June failed at heavy cost.",
+   "narrative": "The German effort moved back to the right bank, with Fleury Ridge, Thiaumont, Fleury, Fort Souville and Vaux as targets. About 10,000 men made a final assault on 1 June and the top of Fort Vaux was in German hands the next day. Fighting went on underground until the garrison ran out of water, and the 574 survivors gave up on 7 June. In Verdun the Line of Panic was manned and trenches were dug at the edge of the city. French counter-attacks on 8 and 9 June were costly failures.",
    "positions": {
     "g-vaux": {
      "at": [
@@ -1027,11 +984,13 @@
      "by": "a"
     },
     "f-5div": {
-     "at": [
-      5.437,
-      49.205
-     ],
-     "state": "wavering"
+     "state": "hidden"
+    },
+    "g-de5": {
+     "state": "hidden"
+    },
+    "f-douaumont": {
+     "state": "hidden"
     }
    },
    "moves": [
@@ -1046,20 +1005,6 @@
       [
        5.468,
        49.208
-      ]
-     ]
-    },
-    {
-     "unit": "f-5div",
-     "type": "retreat",
-     "path": [
-      [
-       5.437,
-       49.213
-      ],
-      [
-       5.437,
-       49.205
       ]
      ]
     }
@@ -1081,16 +1026,13 @@
    "time": "22-25 June",
    "narrative": "On 22 June the German guns fired more than 116,000 diphosgene shells at the French batteries, causing over 1,600 casualties. At 5 a.m. next day the Germans attacked on 5 km and drove a salient 3 km by 2 km into the French lines, taking Thiaumont, Froidterre, Fleury and Chapelle Sainte-Fine. Nivelle's order, Vous ne les laisserez pas passer, was issued that day. Chapelle Sainte-Fine was retaken quickly; water ran short for the German infantry, the salient was exposed on three sides and Knobelsdorf halted the attack on 25 June.",
    "positions": {
-    "f-5div": {
-     "state": "hidden"
-    },
     "g-xv": {
      "state": "hidden"
     },
     "g-salient": {
      "at": [
-      5.425,
-      49.192
+      5.43,
+      49.194
      ],
      "facing": 180,
      "width": 2200,
@@ -1098,11 +1040,7 @@
      "state": "engaged"
     },
     "f-xx": {
-     "at": [
-      5.41,
-      49.172
-     ],
-     "state": "wavering"
+     "state": "hidden"
     }
    },
    "moves": [
@@ -1130,22 +1068,8 @@
        49.215
       ],
       [
-       5.425,
-       49.192
-      ]
-     ]
-    },
-    {
-     "unit": "f-xx",
-     "type": "back_water",
-     "path": [
-      [
-       5.395,
-       49.185
-      ],
-      [
-       5.41,
-       49.172
+       5.43,
+       49.194
       ]
      ]
     }
@@ -1153,8 +1077,8 @@
    "notes": [
     {
      "at": [
-      5.425,
-      49.182
+      5.43808,
+      49.19218
      ],
      "text": "Chapelle Sainte-Fine, furthest point",
      "kind": "event",
@@ -1172,9 +1096,9 @@
   },
   {
    "id": "somme",
-   "title": "Verdun becomes a sideshow",
+   "title": "The Somme draws men away",
    "time": "July - September",
-   "narrative": "The Somme offensive began on 1 July and drew guns, ammunition and divisions away from Verdun, on both sides. The French Tenth Army went north, and a German attack on Fort Souville in July failed. The German offensive was cut back, though ruses were used to make the French believe it was continuing, so that they would not send more to the Somme. Fleury kept changing hands until 17 August.",
+   "narrative": "The Battle of the Somme opened on 1 July and forced the Germans to send troops, artillery and ammunition there from Verdun. The French Tenth Army was also moved to the Somme front, while four French divisions were diverted from the Somme to Verdun. A German attack on Fort Souville in July failed. The German offensive was cut back further, though ruses were used to disguise the change and keep French troops away from the Somme. Fleury kept changing hands until 17 August.",
    "positions": {
     "g-vaux": {
      "state": "hidden"
@@ -1182,13 +1106,7 @@
     "f-vaux": {
      "state": "hidden"
     },
-    "g-brandenburg": {
-     "state": "hidden"
-    },
     "g-salient": {
-     "state": "ready"
-    },
-    "f-xx": {
      "state": "ready"
     }
    },
@@ -1202,34 +1120,15 @@
        49.3
       ],
       [
-       5.35,
-       49.32
+       5.37,
+       49.31
       ],
       [
-       5.32,
-       49.34
+       5.35,
+       49.32
       ]
      ],
      "label": "Guns and troops to the Somme"
-    },
-    {
-     "side": "b",
-     "type": "march",
-     "path": [
-      [
-       5.38,
-       49.15
-      ],
-      [
-       5.33,
-       49.13
-      ],
-      [
-       5.3,
-       49.12
-      ]
-     ],
-     "label": "Tenth Army to the Somme"
     }
    ],
    "notes": [
@@ -1247,7 +1146,7 @@
    "id": "autumn",
    "title": "Douaumont and Vaux retaken",
    "time": "20 October - 5 November",
-   "narrative": "On 20 October the French began the First Offensive Battle of Verdun after a six-day bombardment of 855,264 shells from over 700 guns; super-heavy shells hit Douaumont and one started a fire beside 7,000 grenades. At 11:40 a.m. the 38th, 133rd and 74th Divisions advanced behind a creeping barrage. Douaumont was retaken on 24 October by marines and colonial infantry, with over 6,000 prisoners by the 25th. Fort Vaux was evacuated on 2 November, and by 5 November the French were back on the line of 24 February.",
+   "narrative": "On 20 October the French began the First Offensive Battle of Verdun to retake Fort Douaumont. In a six-day preliminary bombardment their artillery fired 855,264 shells from more than 700 guns; super-heavy shells hit Douaumont and one started a fire beside 7,000 grenades. At 11:40 a.m. the 38th, 133rd and 74th Divisions advanced behind a creeping barrage. Douaumont was retaken on 24 October by marines and colonial infantry, with over 6,000 prisoners by the 25th. Fort Vaux was evacuated on 2 November, and by 5 November the French were back on the line of 24 February.",
    "positions": {
     "f-autumn": {
      "at": [
@@ -1293,8 +1192,8 @@
      "type": "retreat",
      "path": [
       [
-       5.425,
-       49.192
+       5.43,
+       49.194
       ],
       [
        5.425,
@@ -1326,7 +1225,7 @@
    "id": "december",
    "title": "The second offensive, 15-17 December",
    "time": "15-17 December",
-   "narrative": "Planned by Pétain and Nivelle and led by Mangin, the second offensive used four divisions with four more in reserve and 740 heavy guns after a six-day, 1,169,000-shell bombardment. It began at 10 a.m. on 15 December. Two German divisions had only about 3,000 men each. The French advanced up to 3 km to Louvemont, Hardaumont and Bezonvaux, took 11,387 prisoners and 115 guns, and the closest German point to Verdun was pushed back 7.5 km. Lochow was dismissed on 16 December.",
+   "narrative": "Planned by Pétain and Nivelle and led by Mangin, the second offensive used four divisions with four more in reserve and 740 heavy guns after a six-day, 1,169,000-shell bombardment. It began at 10 a.m. on 15 December. Two of the five German divisions holding the line had only about 3,000 infantry each. The French reached Vacherauville, Louvemont and Hardaumont, and by the night of 16/17 December held a new line from Bezonvaux to Cote du Poivre, 2-3 km beyond Douaumont. They took 11,387 prisoners and 115 guns, and the closest German point to Verdun was pushed back 7.5 km. Lochow, the 5th Army commander, was dismissed on 16 December.",
    "positions": {
     "f-dec": {
      "at": [
@@ -1341,7 +1240,7 @@
     "g-defence": {
      "at": [
       5.43,
-      49.262
+      49.258
      ],
      "facing": 180,
      "width": 3500,
@@ -1349,25 +1248,16 @@
      "state": "routed"
     },
     "g-xviii": {
-     "at": [
-      5.4,
-      49.285
-     ],
-     "state": "routed"
+     "state": "hidden"
     },
     "g-iii": {
-     "at": [
-      5.46,
-      49.28
-     ],
-     "state": "routed"
+     "state": "hidden"
     },
     "g-vii": {
-     "at": [
-      5.35,
-      49.29
-     ],
-     "state": "routed"
+     "state": "hidden"
+    },
+    "g-salient": {
+     "state": "hidden"
     }
    },
    "moves": [
@@ -1391,53 +1281,11 @@
      "path": [
       [
        5.43,
-       49.265
+       49.243
       ],
       [
        5.43,
-       49.262
-      ]
-     ]
-    },
-    {
-     "unit": "g-xviii",
-     "type": "retreat",
-     "path": [
-      [
-       5.4,
-       49.245
-      ],
-      [
-       5.4,
-       49.285
-      ]
-     ]
-    },
-    {
-     "unit": "g-iii",
-     "type": "retreat",
-     "path": [
-      [
-       5.455,
-       49.262
-      ],
-      [
-       5.46,
-       49.28
-      ]
-     ]
-    },
-    {
-     "unit": "g-vii",
-     "type": "retreat",
-     "path": [
-      [
-       5.36,
-       49.272
-      ],
-      [
-       5.35,
-       49.29
+       49.258
       ]
      ]
     }

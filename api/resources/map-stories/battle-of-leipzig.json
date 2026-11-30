@@ -9,9 +9,9 @@
  "title": "Battle of Leipzig (Battle of the Nations)",
  "date_label": "16-19 October 1813",
  "year": 1813,
- "intro": "In October 1813 Napoleon, weakened by the loss of the Grande Armée in Russia and by a summer of defeats at the hands of his enemies' marshals, concentrated about 200,000 men around Leipzig in Saxony. Converging on him came the Russian, Austrian, Prussian and Swedish armies of the Sixth Coalition, some 360,000 in all, more than he could beat. Over four days the two sides fought the largest battle of the Napoleonic wars: a drawn first day south and north of the city, a day of reinforcement and a refused armistice, a third day in which the Allies closed a ring on every side, and a final fight in the streets and at the Elster bridge. The French lost their grip on Germany.",
+ "intro": "In October 1813 Napoleon, weakened by the loss of the Grande Armée in Russia and by a summer of defeats suffered by his marshals, concentrated about 200,000 men around Leipzig in Saxony. Converging on him came the Russian, Austrian, Prussian and Swedish armies of the Sixth Coalition, some 360,000 in all. Over four days the two sides fought the largest battle of the Napoleonic wars: a drawn first day south and north of the city, a day of reinforcement and a refused armistice, a third day of Allied attacks from every side while the French kept the road west open at Lindenau, and a final fight in the streets and at the Elster bridge. The French lost their grip on Germany.",
  "outcome": "Coalition victory: Napoleon's army retreated west over the Rhine, the Confederation of the Rhine dissolved, and French control east of the Rhine ended.",
- "uncertainty": "Casualty and strength figures vary widely between sources. The map places formations from the named villages as anchors; the exact lines, the position of the Galgenberg battery, the course of the Pleiße and Elster, and the retreat paths are reconstructed and marked conjectural where the sources do not fix them. Unit blocks are not to scale for the troop numbers in the sources.",
+ "uncertainty": "Strength and loss figures differ. The French and their allies are given as about 177,000 men and 700 guns on 16-17 October and 195,000 and 900 guns on 18-19 October; another count gives 198,000 French, Poles, Italians and Confederation Germans, and other estimates up to 225,000, with 900 guns over the four days. The Coalition is given as 257,000 men and 1,145 guns, then 359,000 and 1,500 guns; other counts give around 380,000 with 1,500 guns, or 360,000. Casualties for both sides together are put at 133,000 in one figure and at 80,000 to 110,000 killed, wounded or missing in another. Coalition losses are given as 54,000-80,000, or about 54,000 (official Allied tally 53,804). French losses include about 38,000 killed and wounded; prisoners are given as 30,000-36,000 (15,000 of them wounded), as 15,000 able-bodied men and 21,000 wounded or sick, or as 15,000. The Saxons who changed sides are given as 5,400 and as 5,000-6,000. Poniatowski's promotion to marshal is placed on the night of 18 October in one account and on 16 October in another. The Leipzig rearguard is described both as Oudinot's 30,000 men and as the corps of Reynier, Poniatowski and MacDonald. The retreat is called disastrous and disorganized, yet the remnants that crossed the Elster are said to have begun a well-ordered retreat. The lines, the Galgenberg battery, the course of the Pleiße and Elster, the site of the bridge and the retreat paths are reconstructed; unit blocks are not to scale.",
  "sources": [
   {
    "title": "Battle of Leipzig - Wikipedia",
@@ -103,7 +103,7 @@
    "id": "fr-centre",
    "side": "a",
    "kind": "infantry",
-   "label": "French centre (Wachau)"
+   "label": "French centre"
   },
   {
    "id": "fr-right",
@@ -173,7 +173,7 @@
    "id": "al-kleist",
    "side": "b",
    "kind": "infantry",
-   "label": "Kleist's Prussians"
+   "label": "Kleist's column"
   },
   {
    "id": "al-russian2",
@@ -299,8 +299,28 @@
      51.329702
     ],
     [
-     12.34818,
-     51.346789
+     12.359041,
+     51.337949
+    ],
+    [
+     12.360379,
+     51.340314
+    ],
+    [
+     12.365413,
+     51.343156
+    ],
+    [
+     12.364881,
+     51.346214
+    ],
+    [
+     12.360005,
+     51.346861
+    ],
+    [
+     12.352121,
+     51.35063
     ]
    ],
    "conjectural": true
@@ -555,8 +575,8 @@
    "kind": "bridge",
    "label": "Elster bridge",
    "at": [
-    12.358249,
-    51.336897
+    12.363284,
+    51.341951
    ],
    "conjectural": true
   }
@@ -565,8 +585,8 @@
   {
    "id": "dispositions",
    "title": "A ring round Leipzig",
-   "time": "Dawn, 16 October",
-   "narrative": "Napoleon has gathered his army around Leipzig, with his command post at Stötteritz and his line running from Taucha round to the Pleiße. Marshals Ney and Marmont hold the north, Poniatowski and Augereau the Pleiße side, and MacDonald and Lauriston the heights at Liebertwolkwitz. The rivers that join at the city let him shift troops quickly. The Austrian-led Army of Bohemia comes up from the south in four columns; Blücher approaches from the north-west; the Allies are far stronger in number but have not yet all arrived.",
+   "time": "Before the attacks, 16 October",
+   "narrative": "Napoleon has gathered his army around Leipzig, concentrated from Taucha through Stötteritz, where he has his command post. Marshals Ney and Marmont hold the north, Poniatowski and Augereau the Pleiße side, and MacDonald and Lauriston the commanding village of Liebertwolkwitz. The rivers that join at the city let him shift troops from one sector to another faster than the Allies can. The Austrian-led Army of Bohemia comes up from the south and Blücher's Army of Silesia from the north; the Allies are stronger in number but have not yet all arrived.",
    "positions": {
     "fr-poniatowski": {
      "at": [
@@ -600,8 +620,8 @@
     },
     "fr-guard": {
      "at": [
-      12.425861,
-      51.298226
+      12.418669,
+      51.316213
      ],
      "facing": 180,
      "width": 700,
@@ -737,8 +757,8 @@
   {
    "id": "south-morning",
    "title": "Attacks along the Pleiße and on the heights",
-   "time": "Morning, 16 October",
-   "narrative": "Around mid-morning the Allied columns advance into the French line. Merveldt's Austrian II Corps goes for Connewitz and Dölitz but finds the approaches covered by guns and skirmishers; Merveldt himself is wounded and captured. Kleist's Prussians fight over Markkleeberg. At Wachau the Russian II Corps and a Prussian brigade attack without realising that French troops wait on their flank, and are mauled. Klenau's Austrians take Liebertwolkwitz and are thrown out again by a counterattack.",
+   "time": "First attacks, 16 October",
+   "narrative": "The Allied columns advance into the French line. Merveldt's Austrian II Corps goes for Connewitz but finds the approaches covered by guns and skirmishers; Merveldt himself is wounded and captured, and his Austrians turn on Dölitz, where the fight seesaws. Kleist attacks Markkleeberg, where Austrian, Russian and Prussian troops fight Poniatowski's Poles and the French for the village. At Wachau the Russian II Corps, supported by a Prussian brigade, attacks unaware that French troops are waiting, and is caught in the flank and mauled; the Prussians who fight their way into the village are blasted out by French artillery. Klenau's Austrians take Liebertwolkwitz and are thrown out again by a counterattack.",
    "positions": {
     "fr-marmont": {
      "frame": false
@@ -873,8 +893,8 @@
   {
    "id": "grand-battery",
    "title": "Drouot's grand battery and Murat's charge",
-   "time": "Midday, 16 October",
-   "narrative": "Napoleon sees his opening. Drouot masses about 150 guns on the Galgenberg, the Gallows Hill, and they batter the exposed Russian II Corps and drive the supporting Prussians to cover. Murat is then loosed with roughly 10,000 French, Italian and Saxon cavalry, but in heavy columns. Smaller, handier Russian, Prussian and Austrian cavalry units harass them back to their own guns, where the Guard Dragoons save the day.",
+   "time": "16 October",
+   "narrative": "Napoleon orders Drouot to mass about 150 guns on the Galgenberg, the Gallows Hill, and they batter the exposed Russian II Corps and drive the supporting Prussians to cover, opening the hole Napoleon wants. Murat is then loosed with roughly 10,000 French, Italian and Saxon cavalry, but in massive columns. Smaller, more mobile Russian, Prussian and Austrian cavalry formations harass them back to their own guns, where the French Guard Dragoons save them.",
    "positions": {
     "fr-battery": {
      "at": [
@@ -966,8 +986,8 @@
   {
    "id": "allied-counter",
    "title": "The Allied reserves restore the line",
-   "time": "Afternoon, 16 October",
-   "narrative": "The Young Guard goes in and retakes both Liebertwolkwitz and Wachau, but the Allies answer with the Russian Guard and Austrian grenadiers backed by Russian cuirassiers. The elite infantry form squares that shoot French cavalry from their saddles, and the counterattack overruns French batteries. On the southern front Napoleon gains ground yet cannot break the Allied line, and the Pleiße fights end in repulse for the Austrians.",
+   "time": "Later, 16 October",
+   "narrative": "The Young Guard goes in and retakes both Liebertwolkwitz and Wachau, but the Allies answer with the Russian Guard and Austrian grenadiers backed by Russian cuirassiers. The elite infantry form squares that shoot French cavalry from their saddles, and the counterattack overruns French batteries. On the southern front Napoleon gains ground yet cannot break the Allied line, and the Austrian attacks along the Pleiße, part of Schwarzenberg's first plan, end in failure.",
    "positions": {
     "al-reserve": {
      "at": [
@@ -1023,8 +1043,8 @@
      "type": "attack",
      "path": [
       [
-       12.425861,
-       51.298226
+       12.418669,
+       51.316213
       ],
       [
        12.430896,
@@ -1065,8 +1085,8 @@
   {
    "id": "north",
    "title": "Möckern and Lindenau",
-   "time": "Afternoon to night, 16 October",
-   "narrative": "In the north Blücher's Army of Silesia, with Langeron's Russians and Yorck's Prussians, storms Möckern against Marmont's VI Corps. Walls, a manor and a high dike turn the village into a fortress and the ground to the west is too wooded and swampy for guns. The fighting lasts into the night; Prussian hussars cause the decisive loss and the French lose about 2,000 prisoners. At Lindenau, Gyulay's Austrian III Corps makes a first success until Ney sends Bertrand's IV Corps to hold the suburb. The day ends as a draw.",
+   "time": "16 October, into the night",
+   "narrative": "In the north Blücher's Army of Silesia, with Langeron's Russians and Yorck's Prussians, attacks Marmont's VI Corps at Möckern. Walls, a manor and a high dike turn the village into a fortress and the ground to the west is too wooded and swampy for guns. The fighting lasts well into the night; an attack by Prussian hussars inflicts serious losses, and the French, sharply repulsed, lose a further 2,000 prisoners. At Lindenau, Gyulay's Austrian III Corps makes a first success until Ney sends Bertrand's IV Corps to hold the suburb. The day ends as a draw.",
    "positions": {
     "fr-poniatowski": {
      "frame": false
@@ -1185,7 +1205,7 @@
    "id": "pause",
    "title": "A pause, and an offer refused",
    "time": "17 October",
-   "narrative": "The 17th is quiet but for small clashes at Gohlis and between cavalry. The French get only about 14,000 reinforcements; the Allies are joined by some 145,000 men, Bennigsen's Army of Poland and Charles John's Army of the North. Napoleon sees that he is being enclosed and sends the captured Merveldt back on parole with an offer: he will give up the Oder and Vistula fortresses if allowed to fall back behind the Saale. The three monarchs decline. He stays one more day.",
+   "narrative": "The 17th brings only two actions: Sacken's Russians drive Dąbrowski's Poles out of Gohlis, and Allied cavalry drive off Arrighi's French cavalry corps with great losses. The French get only about 14,000 reinforcements; the Allies are joined by some 145,000 men, Bennigsen's Army of Poland and Charles John's Army of the North. Napoleon sees that he is being enclosed and sends the captured Merveldt back on parole with an offer: he will give up the Oder and Vistula fortresses if allowed to fall back behind the Saale. The three monarchs decline. Still hoping for one more great victory, he does not yet withdraw.",
    "positions": {
     "fr-poniatowski": {
      "frame": true,
@@ -1406,7 +1426,7 @@
    "id": "encirclement",
    "title": "18 October: the ring closes",
    "time": "Morning, 18 October",
-   "narrative": "Napoleon shortens his front to a tighter arc: Poniatowski on the Pleiße at Connewitz and Lößnig, the centre at Probstheida, MacDonald's wing east of it toward Stötteritz and Holzhausen, and Ney with Marmont and Reynier's Saxons on the north-east side. The Allies come from every side at once. Barclay's two columns head for Probstheida by Wachau and Liebertwolkwitz, Bennigsen from the east, and the Army of the North and Blücher's corps over the Parthe. The French have only about 20,000 rounds for their guns.",
+   "narrative": "The French now hold the villages nearer the city: Connewitz, Dölitz, Lößnig, Probstheida and Stötteritz to the south and south-east, and Paunsdorf and Schönefeld on the north-east side, where Ney commands and Reynier's VII Corps includes the Saxons; Wachau is left empty. The Allies attack from every side: Blücher and Charles John from the north, Barclay, Bennigsen and Hesse-Homburg from the south, Gyulay from the west. Barclay's two columns head for Probstheida by Wachau and Liebertwolkwitz. That morning Charles John and Blücher agree that the Army of the North will cross the Parthe at Taucha, reinforced by Langeron's corps from Blücher's army.",
    "positions": {
     "fr-poniatowski": {
      "at": [
@@ -1760,7 +1780,7 @@
    "id": "probstheida",
    "title": "Probstheida: the bloodiest village",
    "time": "Day, 18 October",
-   "narrative": "About 60,000 men under Barclay push in two columns at Probstheida, a village behind high garden walls that the French have strengthened with guns and reserves. The Prussians go first, because the Russians suffered most on the 16th; their jägers are driven back, and French Guard artillery wins the duel. Murat's cuirassiers hit the weakened Prussians, and Russian horsemen drive them off. Raevsky's Russians reach the gardens in a third assault but fall to the arriving Guard. Alexander refuses to commit the Russian Guard.",
+   "narrative": "About 60,000 men under Barclay push in two columns at Probstheida, a village behind high garden walls that the French have strengthened with guns and reserves. The Prussians go first, because the Russians have taken most of the losses so far; their jägers are driven back, and French Guard artillery wins the duel. Murat's cuirassiers hit the weakened Prussians, and Russian horsemen drive them off. Raevsky's Russians take the gardens in a third assault but are driven back by the newly arrived French Imperial Guard. Schwarzenberg asks Alexander to send in the Russian Guard; the emperor orders more assaults instead.",
    "positions": {
     "al-blucher": {
      "frame": false
@@ -1925,7 +1945,7 @@
       12.382705,
       51.298226
      ],
-     "text": "Connewitz, Lößnig, Dölitz hold",
+     "text": "Austrians take Lößnig; Dölitz contested",
      "kind": "label"
     }
    ]
@@ -1933,8 +1953,8 @@
   {
    "id": "north-east",
    "title": "Paunsdorf and Schönefeld; the Saxons defect",
-   "time": "Afternoon, 18 October",
-   "narrative": "On the north-east side the Army of the North and Langeron's corps cross the Parthe by pontoon and flying bridges. Allied attacks on Paunsdorf are twice driven back until Captain Bogue's British Rocket Brigade rocks the Franco-Saxon defenders; Bogue is shot dead soon after. Schönefeld is stormed repeatedly and taken by Langeron's Russians, and both villages burn. About 5,400 Saxons of Reynier's VII Corps go over to the Coalition, joined by Württemberg cavalry, and the French line at Paunsdorf has to fall back.",
+   "time": "18 October",
+   "narrative": "On the north-east side Langeron's corps crosses the Parthe by pontoon bridges and a flying bridge. A Russian and Austrian attack on Paunsdorf is driven back by French counterattacks and canister, until Captain Bogue's British Rocket Brigade fires Congreve rockets into the village and the Franco-Saxon defenders fall back in disorder. Bogue is shot dead soon after; the French Guard retakes the village, but Ney finally judges it untenable and orders a withdrawal. Schönefeld is stormed repeatedly and taken by Langeron's Russians, and both villages burn. About 5,400 Saxons of Reynier's VII Corps go over to the Coalition, joined by Württemberg cavalry, and the French line at Paunsdorf has to fall back.",
    "positions": {
     "al-merveldt": {
      "frame": false
@@ -2095,7 +2115,7 @@
    "id": "night-retreat",
    "title": "The night withdrawal",
    "time": "Night, 18-19 October",
-   "narrative": "Napoleon treats the battle as lost. He makes Poniatowski a marshal of the Empire, the only foreigner so honoured, and orders a silent withdrawal from Connewitz, Probstheida, Stötteritz and Reudnitz through Leipzig and across the Elster, the single route west, with the troops at Lindenau marching for Weißenfels. Weak rearguards hold the villages; Reynier's, Poniatowski's and MacDonald's corps are to hold Leipzig for a day or more. The Allied outposts, probing in the dark, do not realise the French are leaving.",
+   "narrative": "By the end of the day the French artillery has only 20,000 rounds left, but in the west Bertrand's IV Corps has driven Gyulay's Austrians away from Lindenau, clearing the road for a retreat. Napoleon treats the battle as lost. He makes Poniatowski a marshal of the Empire, the only foreigner so honoured, and orders a silent withdrawal from Connewitz, Probstheida, Stötteritz and Reudnitz through Leipzig and over the single bridge across the Elster, with the troops at Lindenau marching for Weißenfels. Weak rearguards hold the villages; Reynier's, Poniatowski's and MacDonald's corps are to hold Leipzig for a day or more. The Allied outposts, probing in the dark, do not realise the French are leaving.",
    "positions": {
     "fr-poniatowski": {
      "frame": true,
@@ -2139,8 +2159,8 @@
     "fr-guard": {
      "frame": true,
      "at": [
-      12.362565,
-      51.336897
+      12.365442,
+      51.341393
      ],
      "facing": 270,
      "state": "ready"
@@ -2287,8 +2307,8 @@
        51.318011
       ],
       [
-       12.362565,
-       51.336897
+       12.365442,
+       51.341393
       ]
      ]
     },
@@ -2399,9 +2419,11 @@
     },
     "fr-right": {
      "at": [
-      12.351057,
-      51.322508
-     ]
+      12.376951,
+      51.330602
+     ],
+     "facing": 150,
+     "state": "engaged"
     },
     "fr-poniatowski": {
      "at": [
@@ -2417,14 +2439,14 @@
     },
     "fr-murat": {
      "at": [
-      12.345303,
-      51.329702
+      12.351057,
+      51.344991
      ]
     },
     "fr-guard": {
      "at": [
-      12.333794,
-      51.335998
+      12.336671,
+      51.341393
      ]
     },
     "al-merveldt": {
@@ -2553,8 +2575,8 @@
        51.324306
       ],
       [
-       12.351057,
-       51.322508
+       12.376951,
+       51.330602
       ]
      ]
     },
@@ -2595,8 +2617,8 @@
        51.3324
       ],
       [
-       12.345303,
-       51.329702
+       12.351057,
+       51.344991
       ]
      ]
     },
@@ -2605,12 +2627,12 @@
      "type": "march",
      "path": [
       [
-       12.362565,
-       51.336897
+       12.365442,
+       51.341393
       ],
       [
-       12.333794,
-       51.335998
+       12.336671,
+       51.341393
       ]
      ]
     }
@@ -2630,7 +2652,7 @@
    "id": "bridge",
    "title": "The bridge is blown",
    "time": "About 1 pm, 19 October",
-   "narrative": "Napoleon's army has only one bridge over the Elster, and the officer charged with destroying it hands the job down through a colonel to a corporal who knows nothing of the timetable. He lights the fuses at about one o'clock while the bridge is still crowded and Oudinot's rearguard is still in the city. The blast and panic send thousands into the river. Oudinot and MacDonald swim across; the wounded Poniatowski drowns. About 30,000 French are taken, and the Grande Armée's retreat becomes a flight to the Rhine.",
+   "narrative": "Napoleon's army has only one bridge over the Elster, and the officer charged with destroying it hands the job down through a colonel to a corporal who knows nothing of the timetable. He lights the fuses at about one o'clock while the bridge is still crowded and Oudinot's rearguard is still in the city. The blast and the panic that follows turn the retreat into a rout in which thousands of French troops die and about 30,000 are captured. Oudinot and MacDonald swim across; the wounded Poniatowski drowns. The remnants that have crossed the Elster fall back towards the Rhine at a fast pace; the exhausted Allies cannot pursue them at once.",
    "positions": {
     "fr-rearguard": {
      "at": [
@@ -2643,11 +2665,14 @@
     },
     "fr-poniatowski": {
      "at": [
-      12.358249,
-      51.338696
+      12.361414,
+      51.339595
      ],
      "state": "routed",
      "width": 500
+    },
+    "fr-right": {
+     "state": "routed"
     },
     "al-blucher": {
      "at": [
@@ -2795,16 +2820,16 @@
    "notes": [
     {
      "at": [
-      12.358249,
-      51.336897
+      12.363284,
+      51.341951
      ],
      "text": "Bridge fired early",
      "kind": "death"
     },
     {
      "at": [
-      12.349618,
-      51.327004
+      12.359976,
+      51.339505
      ],
      "text": "Poniatowski drowns",
      "kind": "death",

@@ -46,6 +46,8 @@ KHARKOV_BATTLE = (37.12812, 49.22999)  # Second Battle of Kharkov P625
 SEVASTOPOL = (33.54111, 44.60472)      # Siege of Sevastopol P625
 MAYKOP = (40.08333, 44.6)              # P625
 SARPA_LAKES = (44.35, 48.0)            # conjectural start of the southern pincer
+CHERTKOVO = (40.14915, 49.37998)       # OSM; where the Italian survivors joined the panzers
+LYUDNIKOV = (44.58646, 48.77329)       # OSM memorial, "Lyudnikov's Island"
 
 # ── march lines in marching order ───────────────────────────────────────────
 SIX_1 = [(37.3, 49.6), (38.5, 49.3), (39.5, 49.0), MILLEROVO]
@@ -57,7 +59,7 @@ FOUR_3 = [KOTELNIKOVO, (43.8, 48.1), SARPA_S]
 URANUS_N = [KLETSKAYA, (43.25, 49.0), (43.4, 48.85), KALACH]
 URANUS_S = [SARPA_LAKES, (43.95, 48.25), (43.7, 48.5), KALACH]
 AIRLIFT = [TATSINSKAYA, (42.9, 48.65), PITOMNIK]
-STORM = [KOTELNIKOVO, (43.3, 47.9), VERKHNEKUMSKY, (43.75, 48.25)]
+STORM = [KOTELNIKOVO, (43.3, 47.9), VERKHNEKUMSKY, (43.80, 48.18)]  # ends just over the Myshkova (OSM ~48.13-48.16)
 SATURN = [VERKHNY_MAMON, (41.0, 49.7), BOKOVSKAYA, (41.5, 48.7), TATSINSKAYA]
 
 
@@ -78,10 +80,13 @@ AXIS_JULY = _hull(VORONEZH, VERKHNY_MAMON, MILLEROVO, ROSTOV, (37.5, 49.7), (38.
 AXIS_AUG = _hull(VORONEZH, VERKHNY_MAMON, KLETSKAYA, SUROVIKINO, KOTELNIKOVO, TSIMLYANSK, ROSTOV, (38.3, 48.2), km=20)
 CITY_SEP = _hull((44.38, 48.55), (44.50, 48.62), (44.46, 48.70), (44.40, 48.75), km=3)
 CITY_NOV = _hull((44.38, 48.55), (44.51, 48.62), (44.52, 48.72), (44.60, 48.80), (44.52, 48.84), (44.40, 48.82), km=2)
-BANK_NOV = merge_rings(_hull((44.52, 48.62), (44.535, 48.73), km=1.8), _hull((44.57, 48.77), (44.63, 48.83), km=1.8))
-CAULDRON = _hull(KALACH, (43.65, 49.05), (44.2, 49.15), RYNOK, SARPA_S, (43.95, 48.4), km=8)
-CAULDRON_JAN = _hull((44.0, 48.72), RYNOK, (44.5, 48.55), (44.1, 48.55), km=5)
-POCKETS = merge_rings(_hull((44.35, 48.55), (44.50, 48.62), (44.46, 48.70), km=3), _hull((44.52, 48.76), (44.60, 48.80), RYNOK, km=3))
+BANK_NOV = merge_rings(_hull((44.519, 48.712), (44.540, 48.740), (44.562, 48.760), (44.578, 48.774), km=0.6),
+                       _hull((44.625, 48.822), (44.643, 48.840), km=0.6))
+CAULDRON = _hull((43.85, 48.68), (44.2, 48.9), RYNOK, (44.49, 48.63), (44.2, 48.55), km=3)  # east of the Don and of Kalach
+CAULDRON_JAN = _hull((44.12, 48.74), (44.3, 48.84), (44.6, 48.81), (44.47, 48.66), (44.25, 48.62), km=2)  # inside CAULDRON
+POCKETS = merge_rings(_hull((44.47, 48.66), (44.505, 48.70), (44.515, 48.712), (44.49, 48.72), km=1.2),  # south of Mamayev (Paulus)
+                      _hull((44.535, 48.755), (44.56, 48.775), km=1.2),                                 # central (Heitz)
+                      _hull((44.58, 48.795), (44.60, 48.81), km=1.2))                                   # northern (Strecker)
 ROM3_FRONT = _hull(KLETSKAYA, (42.0, 49.2), BOKOVSKAYA, km=25)
 ROM4_FRONT = _hull(VERKHNEKUMSKY, (44.2, 47.5), KOTELNIKOVO, km=25)
 ITALY_FRONT = _hull(BOKOVSKAYA, VERKHNY_MAMON, (41.0, 50.0), km=25)
@@ -106,10 +111,11 @@ def build() -> dict:
     st.step("kharkov", "Kharkov and the plan for the summer", "May–June 1942", """
         After the winter battles before Moscow, Hitler turned the 1942 summer campaign on the south. Army Group
         South was to drive into the Caucasus for the oil of Maykop and Grozny, while a second group swung east to
-        the Volga, cutting the river traffic that carried oil north and the Lend-Lease route through Persia.
-        Stalin, who expected the blow at Moscow, let Timoshenko try an offensive out of the Izyum salient on 12
-        May. The Germans pinched it off at the Second Battle of Kharkov and wrecked a large Soviet force, and
-        the delay and the losses left the southern front weak when Case Blue finally opened.""",
+        the Volga, to block the river traffic that linked the Caucasus and the Caspian to central Russia and to
+        disrupt the Lend-Lease supplies coming through Persia. Stalin, who expected the blow at Moscow, let
+        Timoshenko try an offensive out of the Izyum salient on 12 May. The Germans pinched it off at the Second
+        Battle of Kharkov and wrecked a large Soviet force, and the defeat left the Soviets vulnerable in the
+        south when Case Blue, itself delayed by the battle, finally opened.""",
         date=when(1942, 5, end=(1942, 6)), camera={"center": [39.0, 49.0], "zoom": 4.9},
         entities=polities("Case Blue planned", "Southwestern Front beaten at Kharkov")
         + [ent("Case Blue", "Q158287", role="the summer offensive of 1942"),
@@ -125,10 +131,11 @@ def build() -> dict:
     st.step("case-blue", "Case Blue: the sprint to the Don", "28 June – mid-July 1942", """
         Case Blue opened on 28 June and met little resistance on the open steppe. Two pockets were closed and
         destroyed, one north-east of Kharkov on 2 July and a second round Millerovo a week later, and Voronezh
-        fell on 6 July to the Hungarian Second Army and the Fourth Panzer Army. Sevastopol, whose siege had
-        held back units needed for the offensive, surrendered in early July. Hitler then switched the Fourth
-        Panzer Army south and back again, and the traffic jam this caused cost the advance about a week. Paulus's
-        Sixth Army and Hoth's panzers reached the lower Don by the end of the month.""",
+        fell on 6 July to the Hungarian Second Army and the Fourth Panzer Army. Sevastopol, whose siege had held
+        back units needed for the offensive, surrendered in early July. Hitler then switched Hoth's Fourth Panzer
+        Army south, where it jammed the roads with the First Panzer Army, a tangle thought to have delayed the
+        advance by at least a week; he then sent it back to the attack on Stalingrad alongside Paulus's Sixth
+        Army.""",
         date=when(1942, 6, 28, end=(1942, 7, 16)), camera={"center": [39.5, 49.4], "zoom": 5.2},
         entities=polities("Army Group South advances", "retreats across the steppe")
         + [ent("Siege of Sevastopol", "Q154860", role="ended early July"),
@@ -145,19 +152,20 @@ def build() -> dict:
     st.put("hungarian-2nd", at=offset(VORONEZH, east=0, north=-20_000), mlabel="Hungarian Second Army")
     st.state("millerovo", active=True)
     st.state("sevastopol", active=True, state="captured", held_by="axis", label="Sevastopol (fell 4 July)")
-    st.note(offset(MILLEROVO, east=-30_000, north=40_000), "Pocket round Millerovo, c. 9 July", "clash")
+    st.note(offset(MILLEROVO, east=-30_000, north=40_000), "Pocket round Millerovo, July", "clash")
 
     # 3 ── 17 July – 22 August
     st.step("don-bend", "The Don bend and Kalach", "17 July – 22 August 1942", """
         German units first met the Stalingrad Front on 17 July in the great bend of the Don. On 23 July Hitler
-        widened the goal to take the city that bore Stalin's name, and a week later Stalin's Order No. 227
-        forbade any unauthorised retreat. The fight for Kalach on the Don cost the Germans many tanks, but the
-        Soviet line was pushed back across the river. The Don and Volga lie only 65 km apart here, and the
-        Germans left their supply depots behind the Don. Italian, Romanian and Hungarian armies were stretched
-        along the long northern flank. On 1 August Yeryomenko took command of the Southeastern Front.""",
+        widened the goal to take the city that bore Stalin's name, and on 27 July Stalin's Order No. 227 made any
+        commander who ordered an unauthorised retreat answerable to a military tribunal. The fight for Kalach on
+        the Don cost the Germans many tanks, but the Soviet line was pushed back across the river. The Don and
+        Volga lie only 65 km apart here, and the Germans left their supply depots behind the Don. Italian,
+        Romanian and Hungarian armies were stretched along the long northern flank. On 1 August Yeryomenko took
+        command of the Southeastern Front.""",
         date=when(1942, 7, 17, end=(1942, 8, 22)), camera={"center": [42.5, 48.9], "zoom": 6.4},
         entities=polities("Sixth Army reaches the Don", "Stalingrad Front defends the bend")
-        + [ent("Battle of Kalach", "Q1645870", role="Don crossing, 23 July – 11 August"),
+        + [ent("Battle of Kalach", "Q1645870", role="Soviet bridgehead west of Kalach, 25 July – 11 August"),
            ent("Stalingrad Front", "Q1469267", role="Soviet front in the Don bend"),
            ent("Andrey Yeryomenko", "Q48084", role="took command 1 August"),
            ent("Kingdom of Italy", "Q172579", role="Eighth Army guards the Don", show=True),
@@ -179,13 +187,14 @@ def build() -> dict:
 
     # 4 ── 23 August – 12 September
     st.step("volga", "The bombing and the breakthrough to the Volga", "23 August – 12 September 1942", """
-        On 23 August the Luftwaffe raised most of Stalingrad in a storm of bombs, and the same day the 16th
-        Panzer Division broke out of its Don bridgehead and drove across the steppe to the Volga, reaching the
-        northern suburbs and the tractor factory by afternoon. Soviet reports counted 955 dead in the first
-        four days, though later estimates run to tens of thousands. By the end of August the Sixth Army held the
-        river north of the city, and on 2 September its wing met the Fourth Panzer Army near the Tsaritsa. The
-        Soviet counter-attacks at Kotluban were beaten back, and by 12 September the defenders had fallen back
-        into the city.""",
+        On 23 August the Luftwaffe dropped some 1,000 tons of bombs and reduced much of Stalingrad to rubble, and
+        the same day the 16th Panzer Division broke out of its Don bridgehead and drove across the steppe to the
+        Volga, reaching the northern suburbs and the tractor factory by afternoon. Soviet reports counted 955
+        killed and 1,181 wounded by the bombing between 23 and 26 August; other estimates put the civilian dead at
+        40,000 or as many as 70,000, though these may be exaggerated. By the end of August the Sixth Army held the
+        river north of the city, and on 2 September its wing met the Fourth Panzer Army near the Tsaritsa. Soviet
+        attacks on the German northern flank round Kotluban, begun in late August, were thrown back at heavy cost
+        but slowed the German assault, and by 12 September the defenders had fallen back into the city.""",
         date=when(1942, 8, 23, end=(1942, 9, 12)), camera={"center": [44.1, 48.8], "zoom": 7.9},
         entities=polities("Sixth Army reaches the Volga", "62nd Army falls back into the city")
         + [ent("Battle of Stalingrad", "Q38789", role="the city bombed from 23 August"),
@@ -199,20 +208,21 @@ def build() -> dict:
     st.state("city-german", active=True, area=CITY_SEP, label="German ground by early September")
     st.put("sixth-army", move="march", via=SIX_3[1:-1], at=offset(RYNOK, east=-18_000, north=4_000), mlabel="23 August: to the Volga")
     conj()
-    st.put("fourth-panzer", move="march", via=FOUR_3[1:-1], at=offset(SARPA_S, east=-12_000, north=4_000), mlabel="met the Sixth Army, 2 Sept")
+    st.put("fourth-panzer", move="march", via=FOUR_3[1:-1], at=offset(SARPA_S, east=-12_000, north=4_000), mlabel="from the south, to meet the Sixth Army")
     conj()
     st.put("stalingrad-front", move="retreat", via=[(44.0, 48.7)], at=offset(STALINGRAD, east=-18_000, north=-2_000), state="wavering")
     st.note(offset(TRACTOR, east=-15_000, north=15_000), "23 Aug: 16th Panzer on the Volga at Rynok", "event")
 
     # 5 ── 13–27 September
     st.step("city", "House by house: the centre and Mamayev Kurgan", "13–27 September 1942", """
-        Chuikov's 62nd Army, down to about 20,000 men and 90 tanks, was ordered to hold the city at all costs.
-        On 13 September the Germans attacked in earnest: one division went for Mamayev Kurgan, the hill
-        that overlooks the centre, another for the railway station and the central landing stage. Rodimtsev's
-        13th Guards Rifle Division was ferried over the Volga under fire and fought at the hill and the
-        station, taking terrible losses. The hill changed hands again and again, a handful of men held the grain
-        elevator for days, and a platoon fortified Pavlov's House. By 27 September the Germans held the south
-        of the city, but the Soviets kept the centre, the north and the ferries.""",
+        Chuikov's 62nd Army, down to about 20,000 men and 90 tanks, was ordered to hold the city at all costs. The
+        battle for the city itself began on 13 September, and in the attack of 14 September one division went for
+        Mamayev Kurgan, the hill that overlooks the city, another for the central railway station and the landing
+        stage on the Volga. Rodimtsev's 13th Guards Rifle Division was hurried across the river and sent to
+        counter-attack at the hill and the station, taking particularly heavy losses. The hill changed hands again
+        and again, about fifty men held the grain elevator for five days, and a platoon fortified Pavlov's House.
+        By 27 September the Germans held the south of the city, but the Soviets kept the centre, the north and the
+        ferries.""",
         date=when(1942, 9, 13, end=(1942, 9, 27)), camera={"center": [44.52, 48.72], "zoom": 10.4},
         entities=polities("assault on the city", "62nd Army holds the bank")
         + [ent("Vasily Chuikov", "Q157594", role="commands the 62nd Army"),
@@ -231,10 +241,10 @@ def build() -> dict:
         From the end of September the fight moved north to the great industrial district, where the Red October,
         Barrikady and tractor works had become fortresses. Chuikov called 14 October, when a Stuka and artillery
         storm preceded a German attack on the tractor works, the worst day of the battle; the assault reached the
-        Volga and split the 62nd Army in two. Fighting for the factories lasted to the end of October, and the
-        remnants of Lyudnikov's division held out on a patch behind the Barrikady works. By November the Germans
-        held about 90 percent of the ruins, but the Soviets still clung to narrow strips of the west bank, fed by
-        night over the ice-choked river.""",
+        Volga and split the 62nd Army in two. Fighting raged inside the Barrikady works until the end of October,
+        and in November the remnants of Lyudnikov's division held out on a patch behind it. By November the
+        Germans held 90 percent of the ruined city and had split the remaining Soviet forces into two narrow
+        pockets on the west bank, and ice floes on the Volga now kept boats and tugs from supplying them.""",
         date=when(1942, 9, 28, end=(1942, 11, 17)), camera={"center": [44.55, 48.74], "zoom": 10.2},
         entities=polities("holds 90 percent of the city", "clings to the west bank")
         + [ent("Volgograd Tractor Factory", "Q2562433", role="stormed 14 October"),
@@ -245,16 +255,17 @@ def build() -> dict:
     st.put("sixth-army", at=offset(STALINGRAD, east=-6_000, north=6_000), state="engaged")
     st.put("chuikov", at=offset(STALINGRAD, east=1_300, north=1_000), state="engaged", mlabel="strips of the bank")
     st.note(offset(TRACTOR, east=1_500, north=1_500), "14 October: assault reaches the Volga", "clash")
-    st.note(offset(TRACTOR, east=-4_500, north=-2_000), "Lyudnikov's island held to the end", "event")
+    st.note(LYUDNIKOV, "Lyudnikov's Island holds out", "event")
 
     # 7 ── 1–18 November
     st.step("flanks", "The thin flanks", "1–18 November 1942", """
         All German attention was on the city, and the long flanks stood on weak allied armies. Romania's Third
-        Army lay on the Don north-west of Stalingrad, the Fourth Army south-west of the city, and beyond it a single
-        German division covered some 400 km. The Don bridgeheads the Soviets kept on the right bank gave them
-        a ready springboard. On 10 November Paulus asked to pull the Sixth Army back behind the Don and was
-        refused. Zhukov and Vasilevsky had meanwhile massed armies in the steppe north and south of the city.
-        Operation Mars was prepared against Army Group Centre, some 1,000 km to the north-west.""",
+        Army lay on the Don north-west of Stalingrad; on the southern flank the front south-west of Kotelnikovo
+        was held only by the Romanian Fourth Army, and beyond it a single German division, the 16th Motorised
+        Infantry, covered 400 km. The Don bridgeheads the Soviets kept on the right bank gave them a ready
+        springboard. On 10 November Paulus asked to pull the Sixth Army back behind the Don and was refused.
+        Zhukov and Vasilevsky had meanwhile massed armies in the steppe north and south of the city. Operation
+        Mars was prepared against Army Group Centre, some 1,000 km to the north-west.""",
         date=when(1942, 11, 1, end=(1942, 11, 18)), camera={"center": [42.8, 48.9], "zoom": 6.6},
         entities=polities("overstretched on the flanks", "builds the counter-offensive")
         + [ent("Kingdom of Romania", "Q203493", role="Third and Fourth Armies on the flanks", show=True),
@@ -275,13 +286,15 @@ def build() -> dict:
 
     # 8 ── 19–23 November
     st.step("uranus", "Operation Uranus", "19–23 November 1942", """
-        At dawn on 19 November Vatutin's Southwestern Front attacked out of the Don bridgeheads with three
-        armies, and the Romanian Third Army, thinly held and short of anti-tank weapons, was overrun. The next day a
-        second offensive struck south of Stalingrad against the Romanian IV Corps, whose infantry were swept
+        On the morning of 19 November Vatutin's Southwestern Front attacked out of the Don bridgeheads with three
+        armies, and the Romanian Third Army, thinly held and short of anti-tank weapons, was overrun. The next day
+        a second offensive struck south of Stalingrad against the Romanian Fourth Army, whose infantry were swept
         aside by tanks. The two pincers raced across the steppe and met on 23 November at Kalach, on the Don,
-        closing the ring. In the pocket were about 330,000 Axis troops: Germans, Romanians, Italians and
-        Croats, with tens of thousands of Soviet auxiliaries. The Sixth Army was cut off, and Paulus and
-        Hitler began the long argument over whether it should break out.""",
+        closing the ring. About 330,000 Axis personnel are counted in the pocket, Germans, Romanians, Italians and
+        Croats, among them 40,000 to 65,000 Hilfswillige, auxiliaries recruited from Soviet prisoners and
+        civilians; another count gives between 250,000 and 300,000. German commanders thought the trapped forces
+        should break out, but Hitler designated the forces between the Don and the Volga "Fortress Stalingrad" and
+        ordered an all-round defence.""",
         date=when(1942, 11, 19, end=(1942, 11, 23)), camera={"center": [43.6, 48.7], "zoom": 7.3},
         entities=polities("Sixth Army encircled", "counter-offensive: the pincers")
         + [ent("Operation Uranus", "Q155008", role="19-23 November"),
@@ -309,18 +322,19 @@ def build() -> dict:
 
     # 9 ── 24 November – 11 December
     st.step("kessel", "The cauldron and the airlift", "24 November – 11 December 1942", """
-        Hitler would not allow a break-out. Instead he gave the new Army Group Don to Manstein, who was to
-        relieve the Sixth Army, and promised the army supplies from the air. It needed about 750 tonnes a day;
-        the Luftwaffe flew in on average 105. Conditions inside the pocket slid towards those of a trench war
-        of 1914-18: men lay in the open steppe, short of food, fuel and sanitation, and dysentery spread. Every
-        flight had to cross the Soviet lines from the airfields at Tatsinskaya and elsewhere to Pitomnik, the
-        pocket's airfield, and many of the transport planes were shot down or lost to the weather.""",
+        Hitler would not allow a break-out. Instead he gave the new Army Group Don to Manstein, who was to relieve
+        the Sixth Army, and promised the army supplies from the air. It needed 750 tons a day; the airlift
+        delivered only 105. Conditions inside the pocket came to recall the trench warfare of the First World War:
+        men lay in the open steppe, short of fuel, ammunition, rations and sanitation, and dysentery spread. The
+        transports flew from Tatsinskaya and other airfields to Pitomnik, one of the pocket's airfields, in the
+        face of a revived Red Air Force; by the time the airlift ended the Luftwaffe had lost nearly 500 aircraft,
+        266 of them Ju 52s.""",
         date=when(1942, 11, 24, end=(1942, 12, 11)), camera={"center": [43.7, 48.75], "zoom": 7.6},
         entities=polities("Sixth Army surrounded", "tightens the ring")
         + [ent("Erich von Manstein", "Q57135", role="commands Army Group Don"),
            ent("Army Group Don", "Q318342", role="formed to relieve the pocket"),
            ent("Friedrich Paulus", "Q57160", role="commands the trapped Sixth Army"),
-           ent("Konstantin Rokossovsky", "Q40482", role="Don Front squeezes the pocket")])
+           ent("Konstantin Rokossovsky", "Q40482", role="commands the Don Front")])
     st.state("kessel", active=True, area=CAULDRON, label="The Stalingrad pocket")
     st.state("pitomnik", active=True)
     st.state("tatsinskaya", active=True)
@@ -331,24 +345,24 @@ def build() -> dict:
     st.hide("romanian-4th")
     st.put("sixth-army", at=offset(GUMRAK, east=-10_000, north=-4_000), mlabel="Sixth Army (pocket)")
     st.hide("fourth-panzer")
-    st.put("airlift-unit", start=offset(TATSINSKAYA, east=4_000, north=0), move="advance", via=[AIRLIFT[1]], at=offset(PITOMNIK, east=3_000, north=0), mlabel="Luftwaffe airlift: 105 t a day")
+    st.put("airlift-unit", start=offset(TATSINSKAYA, east=4_000, north=0), move="advance", via=[AIRLIFT[1]], at=offset(PITOMNIK, east=3_000, north=0), mlabel="Luftwaffe airlift: 105 tons a day")
     st.put("don-front", move="advance", via=[offset(KLETSKAYA, east=22_000, north=-10_000)], at=offset(KALACH, east=-5_000, north=22_000), state="engaged", mlabel="Don Front closes in")
     conj()
     st.put("southwest-front", at=offset(KALACH, east=-15_000, north=6_000), state="ready")
     st.put("stalingrad-front", at=offset(KALACH, east=10_000, north=-10_000), state="ready")
-    st.note(offset(PITOMNIK, east=-5_000, north=-18_000), "Needed 750 tonnes a day; about 105 arrived", "event")
+    st.note(offset(PITOMNIK, east=-5_000, north=-18_000), "Needed 750 tons a day; about 105 arrived", "event")
 
     # 10 ── 12–23 December
     st.step("winter-storm", "Winter Storm: Manstein's relief attempt", "12–23 December 1942", """
-        On 12 December Hoth's weak Fourth Panzer Army attacked from Kotelnikovo, 160 km south-west of the
-        pocket; a thrust from the Chir front, which was only 60 km away, was ruled out by Soviet attacks. LVII
-        Panzer Corps started with two Romanian cavalry divisions and a 23rd Panzer Division of about thirty
-        tanks, joined by the 6th Panzer Division from France. By 18 December the spearhead was within 48 km of
-        the Sixth Army. Paulus did not break out: his tanks had fuel for about 30 km, the order was to hold
-        the Volga, and only an explicit order would unleash Operation Thunderclap. On 23 December the attempt
-        was abandoned.""",
+        On 12 December the LVII Panzer Corps of Hoth's depleted Fourth Panzer Army attacked north-east from
+        Kotelnikovo, about 160 km from the Sixth Army; a thrust from the Chir front, little more than 60 km away,
+        was ruled out by Soviet attacks. The corps started weak, with two Romanian cavalry divisions and a 23rd
+        Panzer Division of no more than thirty serviceable tanks, and was joined by the 6th Panzer Division from
+        France. By 18 December the spearhead was within 48 km of the Sixth Army. Paulus did not break out: his
+        tanks had fuel for about 30 km, the order was to hold the Volga, and only an explicit order would unleash
+        Operation Thunderclap. On 23 December the attempt was abandoned.""",
         date=when(1942, 12, 12, end=(1942, 12, 23)), camera={"center": [43.6, 48.3], "zoom": 7.8},
-        entities=polities("relief attempt fails", "holds the ring and the Myshkova")
+        entities=polities("relief attempt fails", "holds the ring")
         + [ent("Operation Winter Storm", "Q698170", role="12-23 December"),
            ent("Hermann Hoth", "Q57150", role="Fourth Panzer Army"),
            ent("Erich von Manstein", "Q57135", role="planned the relief"),
@@ -368,7 +382,7 @@ def build() -> dict:
         Cosseria and Ravenna divisions fought well at first, but their lines broke and on 19 December the
         Italian command ordered a withdrawal. The Soviet armour took Tatsinskaya, the airfield for the airlift,
         on 24 December, and the Germans had to fly from farther away. On 23 December Manstein turned to
-        defence, and on 31 December Hitler allowed Army Group A to pull out of the Caucasus.""",
+        defence, and on 31 December Army Group A was ordered to withdraw from the Caucasus.""",
         date=when(1942, 12, 16, end=(1942, 12, 31)), camera={"center": [41.6, 49.2], "zoom": 6.9},
         entities=polities("Don front broken", "advances to Tatsinskaya")
         + [ent("Operation Little Saturn", "Q52315", role="from 16 December"),
@@ -383,12 +397,12 @@ def build() -> dict:
     st.state("kotelnikovo", state=None)
     st.state("airlift", active=False)
     st.hide("relief-army")
-    st.put("italian-8th", start=offset(VERKHNY_MAMON, east=15_000, north=-25_000), move="retreat", via=[offset(BOKOVSKAYA, east=-50_000, north=30_000)], at=offset(BOKOVSKAYA, east=-30_000, north=15_000), state="routed")
+    st.put("italian-8th", start=offset(VERKHNY_MAMON, east=-15_000, north=-15_000), move="retreat", via=[(40.3, 49.75)], at=offset(CHERTKOVO, east=8_000, north=6_000), state="routed", mlabel="towards Chertkovo")
     conj()
     st.put("southwest-front", start=offset(VERKHNY_MAMON, east=10_000, north=-5_000), move="advance", via=SATURN[1:-1], at=offset(TATSINSKAYA, east=2_000, north=6_000), state="ready", mlabel="Little Saturn")
     conj()
     st.hide("airlift-unit")
-    st.note(offset(BOKOVSKAYA, east=-50_000, north=18_000), "Italian divisions fall back, 19 December", "clash")
+    st.note(offset(VERKHNY_MAMON, east=-20_000, north=-20_000), "Italian divisions fall back, 19 December", "clash")
 
     # 12 ── 7–26 January 1943
     st.step("koltso", "The ultimatum and the final assault", "7–26 January 1943", """
@@ -396,8 +410,8 @@ def build() -> dict:
         guaranteed, and he asked Hitler's leave to accept; Hitler refused. On 10 January the assault began under
         the heaviest bombardment of the war to that point, nearly 7,000 guns and mortars. The Germans fell back
         towards the city. Pitomnik airfield fell on 16 January and Gumrak on the night of 21-22 January, and the
-        flight school at Stalingradskaya had its last landing on 23 January. On 26 January the Soviet columns
-        met in the city, splitting the pocket in two on either side of Mamayev Kurgan.""",
+        flight school at Stalingradskaya had its last landing on 23 January. On 26 January the German forces in
+        the city were split into two pockets, north and south of Mamayev Kurgan.""",
         date=when(1943, 1, 7, end=(1943, 1, 26)), camera={"center": [44.2, 48.75], "zoom": 9.0},
         entities=polities("pocket squeezed", "Don Front's Operation Koltso")
         + [ent("Konstantin Rokossovsky", "Q40482", role="Don Front: offered the terms"),
@@ -421,12 +435,12 @@ def build() -> dict:
 
     # 13 ── 28 January – 2 February
     st.step("surrender", "The surrender", "28 January – 2 February 1943", """
-        On 28 January the pocket was cut into three. Hitler made Paulus a field marshal on 30 January, in
-        the hope that a Prussian marshal would never surrender. On 31 January the southern pocket collapsed
-        and Soviet troops reached the cellar of the ruined department store where Paulus had his headquarters.
-        Paulus was captured but refused to order the northern pocket to give up, and Heitz's central
-        pocket surrendered the same day. General Strecker's northern group held out till 2 February. About
-        91,000 starved and frozen prisoners were marched off, among them 22 generals.""",
+        On 28 January the pocket was cut into three. Hitler made Paulus a field marshal on 30 January, in the hope
+        that a Prussian marshal would never surrender. On 31 January the southern pocket collapsed and Soviet
+        troops reached the cellar of the ruined department store where Paulus had his headquarters. Paulus was
+        captured but refused to order the northern pocket to give up, and Heitz's central pocket surrendered the
+        same day. General Strecker's northern group held out till 2 February. About 91,000 exhausted, ill, wounded
+        and starving prisoners were taken, among them 22 generals, and sent on forced marches to the camps.""",
         date=when(1943, 1, 28, end=(1943, 2, 2)), camera={"center": [44.5, 48.74], "zoom": 10.0},
         entities=polities("Sixth Army destroyed", "victory at Stalingrad")
         + [ent("Battle of Stalingrad", "Q38789", role="ended 2 February 1943"),
@@ -435,8 +449,8 @@ def build() -> dict:
            ent("Konstantin Rokossovsky", "Q40482", role="Don Front")])
     st.state("kessel", area=POCKETS, label="The last pockets")
     st.state("stalingrad", state="captured", held_by="soviet", label="Stalingrad (Soviet again, 2 Feb)")
-    st.put("sixth-army", state="captured", by="soviet", at=offset(STALINGRAD, east=-4_000, north=2_000), mlabel="surrendered 31 Jan – 2 Feb")
-    st.put("chuikov", at=offset(STALINGRAD, east=-1_000, north=1_500), state="ready")
+    st.put("sixth-army", state="captured", by="soviet", at=offset(STALINGRAD, east=-1_500, north=0), mlabel="surrendered 31 Jan – 2 Feb")
+    st.put("chuikov", at=offset(STALINGRAD, east=1_000, north=3_000), state="ready")
     st.hide("don-front")
     st.note(offset(MAMAYEV, east=-4_000, north=-2_800), "31 Jan: Paulus taken in the department store", "capture")
 
@@ -513,20 +527,23 @@ def build() -> dict:
             "fought through the ruined city, house by house and factory by factory. On 19 November the Red Army "
             "launched Operation Uranus against the weak Romanian armies on the flanks and closed a ring at Kalach. "
             "Manstein's relief attempt failed, the airlift fell far short, and the Sixth Army surrendered in the "
-            "first days of February. The defeat is generally seen as the turning point of the war in Europe. "
-            "The routes and shaded fronts on this map are reconstructions."
+            "first days of February. The defeat is generally seen as the turning point of the war in Europe."
         ),
         outcome="Soviet victory: the Sixth Army was destroyed, the German summer offensive ended, and the strategic initiative on the Eastern Front passed to the Red Army.",
         uncertainty=(
-            "Every march line, the two Uranus pincers, Winter Storm's start-line, the airlift corridor and the Little Saturn "
-            "thrust are reconstructions through towns the sources name, not traced tracks, and unit positions are "
-            "schematic. The shaded fronts (Case Blue's gains, the German and Soviet ground in the city, the flank armies, the "
-            "pocket in its three stages, the Little Saturn gains) are hulls drawn around named places, not frontlines. "
-            "The positions of the southern pincer's start and of Pitomnik and Gumrak are approximate, and the Luftwaffe's "
-            "later bases are not located. The sources differ on casualties and on the pocket's size: about 330,000 Axis "
-            "personnel including auxiliaries, with the German force given as about 210,000; of those trapped some 105,000 "
-            "surrendered, while a separate count gives about 91,000 prisoners. The civilian toll of the bombing is "
-            "disputed, from Soviet counts of under 2,200 casualties in four days to estimates of 40,000 dead or more."
+            "Every march line, the Uranus pincers, Winter Storm's start-line, the airlift corridor and the Little Saturn "
+            "thrust are reconstructions through named towns, and unit positions are schematic; the shaded fronts are "
+            "schematic hulls, not frontlines, and Pitomnik and Gumrak are placed approximately. Counts of "
+            "those trapped differ: about 330,000 Axis personnel, including 40,000 to 65,000 Hiwi auxiliaries, with about "
+            "210,000 Germans; some 290,000; between 250,000 and 300,000; or 250,000 of the Sixth Army and parts of the "
+            "Fourth Panzer Army. The pocket is given as 50 km east to west by 40 km north to south, and also as nearly 80 "
+            "km from Stalingrad to Kalach. Of the Germans trapped, some 105,000 are counted as surrendering; the "
+            "prisoners taken at the end are put at about 91,000, and 235,000 German and allied troops were captured over "
+            "the whole battle. The Uranus pincers met at Kalach on 23 November in one account; another has Kalach taken "
+            "on 22 November and the link-up near Sovetsky on 23 November. The airlift's daily need is given as 750 tons, "
+            "and also as at least 680 tonnes (750 short tons). Winter Storm's closest approach, 48 km, is dated 18 and "
+            "also 19 December. Soviet reports give 955 killed and 1,181 wounded in the bombing of 23–26 August; estimates "
+            "of 40,000 or as many as 70,000 civilian dead may be exaggerated."
         ),
         legend=[
             {"swatch": "#374151", "label": "Axis advance or front (reconstructed)", "style": "line"},

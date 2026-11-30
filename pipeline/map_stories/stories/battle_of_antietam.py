@@ -28,10 +28,10 @@ def build() -> dict:
 
     # ---- 1 evening 16 Sep
     st.step("eve", "The armies face each other", "16 September, evening", """
-        Lee has drawn his army up behind Antietam Creek on the low ridge east of Sharpsburg, with the Potomac at
-        his back and only Boteler's Ford for retreat. Jackson holds the left around the West Woods and the
-        turnpike, Longstreet's wing the ridge to the south, and D. H. Hill's men lie in a worn farm lane. McClellan,
-        who has delayed a day, masses more than twice as many men east of the creek. That evening Hooker's I Corps
+        Lee has drawn his army up behind Antietam Creek along a low ridge near Sharpsburg, with the Potomac at
+        his back and only Boteler's Ford nearby for a retreat. Jackson holds the left around the West Woods and the
+        turnpike, and Longstreet the right to the south. McClellan, who has delayed his attack a day, has about
+        twice as many men east of the creek. That evening Hooker's I Corps
         crosses at the upper end and skirmishes with Hood near the East Woods, telling Lee where the blow will fall.""")
     st.put("c-jackson", at=P(-100, 800), facing=0, width=700, depth=45, state="ready", strength_n=7700)
     st.put("c-hood", at=P(-300, 250), facing=0, width=350, depth=40, state="ready", strength_n=2300)
@@ -47,7 +47,6 @@ def build() -> dict:
     st.put("u-sedgwick", at=P(2600, 1700), facing=270, width=400, depth=60, state="ready", strength_n=5400, frame=False)
     st.put("u-french", at=P(2500, 600), facing=270, width=400, depth=60, state="ready", strength_n=5700, frame=False)
     st.put("u-richardson", at=P(2700, -300), facing=270, width=350, depth=60, state="ready", strength_n=4000, frame=False)
-    st.put("u-reserve", at=P(2700, -900), facing=270, width=600, depth=70, state="ready", frame=False, conjectural=True)
     st.put("u-crook", at=P(1850, -2400), facing=270, width=250, depth=40, state="ready", frame=False)
     st.put("u-sturgis", at=P(1900, -2850), facing=270, width=300, depth=40, state="ready", frame=False)
     st.put("u-rodman", at=P(2400, -3300), facing=270, width=300, depth=40, state="ready", frame=False)
@@ -68,7 +67,7 @@ def build() -> dict:
     st.fire("c-stuart", P(130, 1300))
 
     # ---- 3 cornfield
-    st.step("cornfield", "The Cornfield changes hands", "c. 6:00-7:30", """
+    st.step("cornfield", "The Cornfield changes hands", "c. 5:30-7:30", """
         Hooker's divisions enter the corn and meet volleys at close range. Union batteries fire canister over the
         heads of their own men; the Louisiana Tigers charge and lose 323 of 500 men. Gibbon's Iron Brigade fights
         along the turnpike and breaks Starke's brigade, and Jackson's line nearly gives way. About 7:00 Hood's
@@ -76,7 +75,7 @@ def build() -> dict:
         I Corps back through the field, which changes hands many times.""")
     st.put("c-hood", at=P(0, 1050), facing=0, move="attack", state="engaged")
     st.put("u-i-corps", at=P(120, 1620), facing=180, move="retreat", state="wavering")
-    st.note(P(100, 1180), "The Cornfield: 15 changes of hands", "clash")
+    st.note(P(100, 1180), "The Cornfield changes hands again and again", "clash")
 
     # ---- 4 XII corps
     st.step("xii", "Mansfield's XII Corps and Greene", "c. 7:30-9:00", """
@@ -84,8 +83,8 @@ def build() -> dict:
         shelled; Mansfield is mortally wounded. Hooker is shot through the foot and Meade takes the I Corps. Yet
         George Greene's division breaks through McRae's brigade, throws Hood back into the West Woods and reaches
         the Dunker Church, driving Stephen Lee's guns off. Roughly 2,500 men of I Corps are casualties by now.""")
-    st.put("u-xii", at=P(220, 1480), facing=180, move="advance", state="engaged", frame=True)
-    st.put("u-greene", at=P(180, 250), start=P(450, 900), facing=225, move="charge", state="engaged", width=350, depth=45)
+    st.put("u-xii", at=P(420, 1020), facing=200, move="advance", state="engaged", frame=True)
+    st.put("u-greene", at=P(180, 250), start=P(520, 760), facing=225, move="charge", state="engaged", width=350, depth=45)
     st.put("c-hood", at=P(-350, 350), facing=90, move="retreat", state="wavering")
     st.put("c-lee-arty", at=P(-300, -600), facing=0, move="retreat", state="wavering")
     st.put("u-i-corps", at=P(150, 1750), state="wavering")
@@ -94,7 +93,7 @@ def build() -> dict:
     st.step("west-woods", "Sedgwick's division is flanked", "c. 9:00-9:30", """
         Sumner leads Sedgwick's 5,400 men across the creek and into the West Woods in three close lines, only
         50 to 70 yards apart. French's division has lost touch and gone elsewhere. Confederate guns open, then
-        Early's brigade, Walker's division and McLaws's division strike from three sides. In less than half an hour
+        Early's, Walker's and McLaws's troops strike from three sides. In less than half an hour
         the Union lines are rolled up and driven out with over 2,200 casualties, Sedgwick among them wounded.""")
     st.put("u-sedgwick", at=P(-250, 480), facing=270, move="advance", state="engaged", width=350, depth=130, frame=True)
     st.put("c-walker", at=P(-50, -150), facing=315, move="attack", state="engaged", width=350)
@@ -103,40 +102,45 @@ def build() -> dict:
     st.put("u-greene", state="engaged")
 
     # ---- 6 sunken road
-    st.step("sunken", "French and Richardson meet the Sunken Road", "c. 9:30-12:00", """
+    st.step("sunken", "French and Richardson meet the Sunken Road", "c. 9:30-noon", """
         Sumner's other divisions reach the centre. D. H. Hill's 2,500 men, less than half of French's number, lie
-        in a farm lane worn into a natural trench. French's brigades go in one after another and are cut down; the
-        Irish Brigade loses 540. Lee sends in his last reserve, Anderson's 3,400 men, while Richardson's 4,000
-        arrive on French's left. Sedgwick's survivors fall back and Union batteries edge forward.""")
+        in a farm lane worn into a natural trench. From about 9:30 French's brigades go in one after another and
+        are cut down. By 10:30 Lee sends in his last reserve, Anderson's 3,400 men, to extend Hill's line to the
+        right, while Richardson's 4,000 arrive on French's left. The Irish Brigade leads the fourth attack and
+        loses 540 men before it is withdrawn. Sedgwick's survivors fall back.""")
     st.put("u-sedgwick", at=P(900, 1000), facing=90, move="retreat", state="routed")
     st.put("c-mclaws", state="ready", at=P(-500, 50), facing=0)
     st.put("c-walker", at=P(-250, 100), facing=0, state="ready")
     st.put("u-french", at=P(1250, 150), facing=225, move="attack", state="engaged", width=500, frame=True)
     st.put("c-dh-hill", state="engaged")
-    st.put("c-anderson", at=P(100, -900), start=P(-1200, -1100), facing=20, width=400, depth=35, move="march", state="engaged", strength_n=3400)
+    st.put("c-anderson", at=P(1050, -820), start=P(-600, -1300), facing=20, width=400, depth=35, move="march", state="engaged", strength_n=3400)
     st.put("u-richardson", at=P(1500, -250), facing=215, move="attack", state="engaged", width=420, frame=True)
     st.note(P(650, -520), "Bloody Lane: c. 5,600 casualties by 1:00", "clash")
 
     # ---- 7 collapse
-    st.step("collapse", "The lane is turned", "c. 12:00-13:00", """
+    st.step("collapse", "The lane is turned", "c. noon-13:00", """
         Caldwell's brigade pushes round the Confederate right and Barlow's two New York regiments enfilade the lane.
         In the confusion an order meant for one regiment is taken by the whole Alabama brigade as a retreat, and
-        the centre dissolves toward Sharpsburg. Longstreet masses artillery and Hill's small counterattack halts
-        Richardson, who is mortally wounded. A gap now lies open, but McClellan and Sumner hold back the
-        fresh VI Corps and the V Corps, and the chance to cut Lee in two is lost.""")
+        the centre dissolves toward Sharpsburg. Artillery hastily massed by Longstreet drives Richardson's pursuit
+        back, and a counterattack by 200 men under D. H. Hill, though repulsed, stems the collapse. Richardson
+        falls back and is mortally wounded. A gap now lies open, but Sumner orders Franklin's newly arrived VI
+        Corps not to advance and McClellan backs him; Porter's V Corps also waits near the middle bridge, and the
+        chance to cut Lee's army in half is lost.""")
     st.put("c-dh-hill", at=P(150, -1300), facing=200, move="retreat", state="routed")
     st.put("c-anderson", at=P(-100, -1500), facing=200, move="retreat", state="wavering")
     st.put("u-richardson", at=P(600, -400), facing=215, move="pursuit", state="engaged")
     st.put("u-french", at=P(900, 100), state="engaged")
-    st.put("u-reserve", at=P(1900, -1000), facing=270, move="march", state="ready", frame=True)
+    st.put("u-reserve", at=P(1900, -1000), start=P(2700, -900), facing=270, width=600, depth=70, move="march",
+           state="ready", frame=True, conjectural=True)
 
     # ---- 8 bridge
     st.step("bridge", "Burnside's Bridge", "10:00-13:00", """
         In the south Burnside's IX Corps, 12,500 men and 50 guns, has orders only at 10:00. Toombs holds the
         stone bridge on a steep west-bank bluff with about 400 men and two batteries. Crook's brigade strikes
         the creek too far upstream, and the 11th Connecticut loses a third of its men at the bridge. The second
-        attempt fails at noon. Ferrero's brigade finally storms across at 12:30, while Rodman's division works
-        down toward Snavely's Ford to turn the flank.""")
+        attempt fails by noon. At 12:30 Ferrero's brigade makes the third attempt, charging down to the east bank
+        and firing double canister down the bridge, while Rodman's division works down toward Snavely's Ford,
+        2 miles downstream, to turn the flank.""")
     for u in ("u-i-corps", "u-xii", "u-greene", "u-sedgwick", "u-french", "u-richardson", "u-reserve", "c-hood",
               "c-jackson", "c-lee-arty", "c-stuart", "c-mclaws", "c-walker", "c-dh-hill", "c-anderson"):
         st.put(u, frame=False)
@@ -159,12 +163,13 @@ def build() -> dict:
     st.put("c-aphill", at=P(-2600, -5000), facing=45, state="ready", width=300, depth=40, strength_n=3000, frame=True)
 
     # ---- 10 hill
-    st.step("hill", "A. P. Hill's counterattack", "c. 15:00-17:00", """
+    st.step("hill", "A. P. Hill's counterattack", "c. 15:00-17:30", """
         At 3:00 Burnside advances with over 8,000 men toward Sharpsburg. Jones's thin division is thrown back
         past Cemetery Hill to within 200 yards of the town, and the streets fill with fugitives. At 3:30 Hill's
         division arrives, and Gregg's brigade hits Rodman's exposed left in the cornfield of the Otto farm. The
         16th Connecticut, three weeks in service, breaks. The IX Corps retires to the west bank of the creek
-        and stays there.""")
+        and stays there. Burnside asks for more men and guns, but McClellan, concerned that he is greatly
+        outnumbered, sends one battery and keeps his two fresh corps in reserve.""")
     st.put("c-jones", at=P(0, -1750), facing=90, move="retreat", state="wavering", width=400, frame=True)
     st.put("u-crook", at=P(500, -2150), facing=290, move="advance", state="engaged")
     st.put("u-rodman", at=P(300, -2750), facing=315, move="advance", state="engaged")
@@ -172,33 +177,42 @@ def build() -> dict:
     st.note(P(-100, -3300), "Hill arrives c. 3:30 pm", "event")
 
     # ---- 11 night
-    st.step("after", "The bloodiest day", "17-19 September", """
-        The day ends with about 12,400 Union and 10,300 Confederate casualties; it remains the bloodiest single
-        day of American arms. Burnside's men spend the evening guarding the bridge they paid for. McClellan,
-        believing Lee stronger than he was, does not renew the attack on the 18th, and that night Lee withdraws
-        across Boteler's Ford into Virginia. The Union claims the field, and Lincoln uses the result as a
-        platform for the Emancipation Proclamation.""")
+    st.step("after", "The bloodiest day", "17-18 September", """
+        The battle is over by 5:30 p.m., with 12,410 Union and 10,316 Confederate casualties; it remains the
+        bloodiest day in American history. Burnside's men spend the evening guarding the bridge they paid for.
+        On the 18th Lee's army waits for an assault that never comes; after an improvised truce to recover the
+        wounded, it begins withdrawing that evening across the Potomac by Boteler's Ford into Virginia. Lee has
+        left the field first, and the result lets Lincoln issue the preliminary Emancipation Proclamation on
+        22 September.""")
     st.put("u-rodman", at=P(1350, -3450), facing=270, move="retreat", state="wavering")
     st.put("u-crook", at=P(1050, -2650), facing=270, state="ready")
     st.put("c-aphill", state="ready")
-    st.side_move("c", "retreat", [P(-300, -1600), P(-1700, -3600), P(-2650, -5000)], "Lee withdraws, night of 18th")
+    st.side_move("c", "retreat", [P(-300, -1600), P(-1700, -3600), P(-2650, -5000)], "Lee withdraws, evening of the 18th")
 
     return st.doc(
         slug="battle-of-antietam", kind="battle", schema=2,
         entity={"name": "Battle of Antietam", "wikidata": "Q719252"},
         title="Battle of Antietam", date_label="17 September 1862", year=1862,
-        intro="""On 17 September 1862 George McClellan's Army of the Potomac, about 53,600 engaged, attacked Robert E.
-            Lee's Army of Northern Virginia, about 30,600 engaged, along Antietam Creek beside Sharpsburg, Maryland.
+        intro="""On 17 September 1862 George McClellan's Army of the Potomac, 53,632 engaged, attacked Robert E.
+            Lee's Army of Northern Virginia, 30,646 engaged, along Antietam Creek beside Sharpsburg, Maryland.
             Lee had invaded the North and then divided his army; McClellan, who had read his orders, still delayed a day
             and then fought three separate battles: Hooker and the Cornfield in the morning, the Sunken Road at midday,
-            and Burnside's Bridge in the afternoon. Lee used interior lines to shift troops to each threat, and the
+            and Burnside's Bridge in the afternoon. Lee shifted his troops to meet each attack, and the
             arrival of A. P. Hill from Harpers Ferry saved his right. It was the costliest single day of the war.""",
-        outcome="Tactical stalemate; strategic Union victory as Lee retreated into Virginia.",
-        uncertainty="""Unit positions are reconstructed from the narrative and the known landmarks. The Cornfield, North
-            Woods, the turnpike line, the Sunken Road line, the middle bridge and Snavely's Ford are approximate, as are the
-            placements of Walker, McLaws, Jones, Anderson and the reserve corps, and brigade-level detail is merged
-            into divisions. Strengths are the engaged figures in the sources and a few divisional figures. Timings are
-            approximate and the order of the afternoon moves is debated.""",
+        outcome="Tactically inconclusive; strategic Union victory as Lee retreated into Virginia.",
+        uncertainty="""Positions follow battle accounts and known landmarks: the Cornfield, North
+            Woods, the pike and lane lines, the middle bridge, Snavely's Ford and the placements of Walker, McLaws,
+            Jones, Anderson and the reserve are approximate; brigades are merged into divisions and the V and VI Corps
+            into one reserve. Timings are approximate. Beside the engaged figures (53,632 Union, 30,646 Confederate;
+            275 and 194 guns), D. Scott Hartwig estimates 72,199 Union men available for combat, with roughly 14,000
+            more arriving, and about 37,600 Confederates, saying a precise figure cannot be found; other counts give
+            293 Union guns available for duty and about 246 Confederate. Joseph T. Glatthaar estimates a third to
+            a half of Lee's army was absent through straggling. Hartwig's corps strengths also differ: I Corps 9,582
+            (about 8,600 in Hooker's attack), XII 8,020 (7,200 infantrymen), IX 12,241 (12,500 troops). Confederate dead are given as 1,546 and as 1,547. The Cornfield was estimated to
+            have changed hands no fewer than 15 times. Most historians condemn Sumner's West Woods attack as reckless;
+            M. V. Armstrong finds his reconnaissance appropriate and his choice of ground justified by what he knew.
+            Porter's "last reserve" remark, said to have stopped a push in the centre, is likely a fiction,
+            though Hartwig holds Porter partly to blame for the missed chance.""",
         sources=[{"title": "Battle of Antietam - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Antietam", "kind": "web"}],
         sides=[
             {"id": "u", "name": "Union", "color": "#1d4ed8", "polity": {"name": "Union (American Civil War)", "wikidata": "Q214102"},
@@ -227,7 +241,7 @@ def build() -> dict:
             {"id": "u-sedgwick", "side": "u", "kind": "infantry", "label": "Sedgwick's division", "strength": "5,400"},
             {"id": "u-french", "side": "u", "kind": "infantry", "label": "French's division", "strength": "5,700"},
             {"id": "u-richardson", "side": "u", "kind": "infantry", "label": "Richardson's division", "strength": "4,000"},
-            {"id": "u-reserve", "side": "u", "kind": "infantry", "label": "V and VI Corps (reserve)", "strength": "c. 22,000"},
+            {"id": "u-reserve", "side": "u", "kind": "infantry", "label": "V and VI Corps (reserve)", "strength": "V: 10,300 infantry; VI: 12,000"},
             {"id": "u-crook", "side": "u", "kind": "infantry", "label": "Crook, Kanawha Division"},
             {"id": "u-sturgis", "side": "u", "kind": "infantry", "label": "Sturgis's division"},
             {"id": "u-rodman", "side": "u", "kind": "infantry", "label": "Rodman's division"},

@@ -9,9 +9,9 @@
  "title": "Battle of the Kalka River",
  "date_label": "31 May 1223",
  "year": 1223,
- "intro": "In the spring of 1223 a Mongol reconnaissance army under Jebe and Subutai, which had crossed the\n        Caucasus and broken the Cumans, met the combined host of several Rus' princes and their Cuman allies on a\n        river in the steppe north of the Sea of Azov. The princes had agreed to fight, but no one commanded them. The\n        Mongols retreated for days, drew them out and split them, then turned and destroyed them in a single\n        afternoon, taking Mstislav of Kiev prisoner and killing Mstislav of Chernigov. It was the first clash\n        between Rus' and Mongol armies and a warning that went largely unheeded for fourteen years.",
+ "intro": "In the spring of 1223 a Mongol reconnaissance army under Jebe and Subutai, which had crossed the\n        Caucasus and broken the Cumans, met the combined host of several Rus' princes and their Cuman allies on a\n        river in the steppe north of the Sea of Azov. The princes had agreed to fight, but none had been appointed\n        commander-in-chief. The Mongols retreated for nine days, drew them out and spread them apart, then turned and\n        routed them, taking Mstislav of Kiev prisoner and killing Mstislav of Chernigov. The battle heralded the\n        Mongol conquest of Rus': Subutai returned with Batu in 1237, and in the meantime the princes went on\n        quarrelling and fighting as before.",
  "outcome": "Decisive Mongol victory; most of the Rus' coalition army was lost and the Mongols rode away east.",
- "uncertainty": "The river's identity is unknown; the Kalchik near Mariupol is only the usual guess. No primary\n        source gives the size of the armies and modern estimates run from about 8,000 to 80,000 Rus' and Cumans against\n        roughly 20,000 Mongols. The chronicles give little tactical detail, so all unit positions, the wings and the\n        location of the Kiev camp's hill are reconstructed and marked conjectural.",
+ "uncertainty": "The river's identity is unknown; it is thought to be the Kalchik, near Mariupol. No primary\n        source gives the size of the armies. Estimates of the Rus' army run from 8,000 (Carl Sverdrup) and 30,000\n        (Leo de Hartog) to 80,000 (Richard Gabriel and Hector Hugh Munro), and Soviet-era Russian historians gave\n        about 80,000-100,000; John Fennell regards the chronicle figures as formulaic or exaggerated. De Hartog puts\n        the Mongols at 20,000 and Gabriel at about 23,000. Mstislav of Kiev's contingent is given as 10,000 men, with\n        no source named. Accounts differ: the coalition is described both as under the\n        joint command of the two Mstislavs and as having no appointed commander-in-chief, and the battle as opened\n        both by Mstislav the Bold and the Cumans attacking without waiting for the rest of the army and by the\n        Mongols attacking once most of the coalition had crossed. The rearguard of 1,000 is said to have been led by\n        an officer, Hamabek, but also, in all likelihood, by Jebe, killed by Kipchaks; Stephen Pow suggests Jebe may\n        have been killed by Kipchak allies of the Rus', which D. M. Timokhin and V. V. Tishin dispute. Mstislav of\n        Kiev's camp is placed both on a hill by the Dnieper and on a hill near the battlefield. Unit positions, the\n        wings and the camp's hill are reconstructions, and the rearguard fight at the Dnieper, nine days' march\n        west, is placed only schematically.",
  "sources": [
   {
    "title": "Battle of the Kalka River - Wikipedia",
@@ -40,7 +40,7 @@
      "role": "general"
     }
    ],
-   "strength": "c. 20,000 (modern estimates)",
+   "strength": "20,000 (de Hartog) to c. 23,000 (Gabriel)",
    "losses": "minor"
   },
   {
@@ -60,7 +60,7 @@
     {
      "name": "Mstislav III of Kyiv",
      "wikidata": "Q497107",
-     "role": "senior prince"
+     "role": "Grand Prince of Kiev"
     },
     {
      "name": "Köten",
@@ -68,8 +68,8 @@
      "role": "Cuman khan"
     }
    ],
-   "strength": "estimates 8,000 to 80,000",
-   "losses": "most of the army; chronicles: one in ten returned"
+   "strength": "Rus' army 8,000 (Sverdrup) to 80,000 (Gabriel, Munro)",
+   "losses": "most of the army; Novgorod First Chronicle: one in ten returned"
   }
  ],
  "units": [
@@ -77,8 +77,7 @@
    "id": "mongol-main",
    "side": "mongol",
    "kind": "horse_archers",
-   "label": "Mongol main army",
-   "strength": "c. 15,000"
+   "label": "Mongol main army"
   },
   {
    "id": "mongol-rear",
@@ -91,7 +90,7 @@
    "id": "mongol-archers",
    "side": "mongol",
    "kind": "horse_archers",
-   "label": "Horse-archer screen"
+   "label": "Mongol horse archers"
   },
   {
    "id": "mongol-heavy",
@@ -139,8 +138,7 @@
    "id": "kiev",
    "side": "rus",
    "kind": "infantry",
-   "label": "Kiev host",
-   "strength": "c. 10,000 (chronicle)"
+   "label": "Kiev host"
   },
   {
    "id": "kiev-camp",
@@ -543,28 +541,29 @@
   {
    "id": "bait",
    "title": "The Mongols draw the princes east",
-   "time": "Late May 1223",
-   "narrative": "Jebe and Subutai learn that the Rus' princes are marching on them and pull back east, the only way open, leaving a rearguard of 1,000 under Hamabek to watch the enemy and act as bait. Behind it the coalition comes up from the Dnieper: the Galicians and Volhynians, the Kievans, the Chernigovians, men from Kursk, and the Cumans of Khan Koten. No prince holds supreme command, so each acts on his own.",
+   "time": "May 1223",
+   "narrative": "Jebe and Subutai, on the east side of the Dnieper, learn that the Rus' princes are marching on them and pull back east, the only way open, leaving a rearguard of 1,000 under Hamabek to report the enemy's moves and act as bait. The coalition closes in along the Dnieper: the Galicians and Volhynians, the Kievans, the Chernigovians, men from Kursk, and the Cumans of Khan Koten. No prince has been appointed commander-in-chief, so each can act as he pleases.",
    "positions": {
     "mongol-main": {
      "at": [
-      37.549999,
+      37.46785,
       47.256249
      ],
-     "facing": 270,
+     "facing": 90,
      "width": 2400,
      "depth": 250,
      "state": "ready"
     },
     "mongol-rear": {
      "at": [
-      37.487725,
+      37.441351,
       47.25445
      ],
      "facing": 270,
      "width": 300,
      "depth": 40,
-     "state": "ready"
+     "state": "ready",
+     "conjectural": true
     },
     "cumans": {
      "at": [
@@ -573,8 +572,7 @@
      ],
      "facing": 90,
      "width": 900,
-     "depth": 100,
-     "frame": false
+     "depth": 100
     },
     "galicia": {
      "at": [
@@ -583,8 +581,7 @@
      ],
      "facing": 90,
      "width": 800,
-     "depth": 90,
-     "frame": false
+     "depth": 90
     },
     "kiev": {
      "at": [
@@ -621,23 +618,21 @@
   {
    "id": "rearguard",
    "title": "Mstislav the Bold crosses and cuts down the rearguard",
-   "time": "Late May 1223",
-   "narrative": "Mstislav Mstislavich reaches the river opposite the rearguard and crosses under heavy arrow fire. Once the Rus' land on the far bank their weight of numbers is too great, and Hamabek's thousand are killed to the last man. The easy win encourages the princes, who press on after the retreating Mongol army.",
+   "time": "May 1223",
+   "narrative": "Mstislav Mstislavich reaches the Dnieper opposite the rearguard and crosses under heavy arrow fire. Once the Rus' land on the far bank their numbers are too great, and Hamabek's thousand are killed to the last man. The sacrifice works: the coalition sets off after the retreating Mongol army and its contingents begin to draw apart.",
    "positions": {
     "galicia": {
      "at": [
-      37.497,
-      47.251752
+      37.437376,
+      47.252651
      ],
-     "state": "engaged",
-     "frame": true
+     "state": "engaged"
     },
     "cumans": {
      "at": [
-      37.493025,
+      37.434726,
       47.258047
-     ],
-     "frame": true
+     ]
     },
     "mongol-rear": {
      "state": "engaged"
@@ -653,8 +648,8 @@
        47.250853
       ],
       [
-       37.497,
-       47.251752
+       37.437376,
+       47.252651
       ]
      ]
     },
@@ -667,7 +662,7 @@
        47.258947
       ],
       [
-       37.493025,
+       37.434726,
        47.258047
       ]
      ]
@@ -676,10 +671,10 @@
    "notes": [
     {
      "at": [
-      37.487062,
+      37.441351,
       47.25445
      ],
-     "text": "Rearguard of 1,000 annihilated",
+     "text": "Rearguard of 1,000 annihilated (Dnieper, far to the west)",
      "kind": "death"
     }
    ]
@@ -687,8 +682,8 @@
   {
    "id": "pursuit",
    "title": "Nine days of feigned retreat",
-   "time": "Late May 1223",
-   "narrative": "For nine days the Mongol army falls back, drawing the strung-out Rus' columns after it across the steppe, far from their supplies and their cities. The Cumans and the Galician-Volhynian host lead, while the Kievans and Chernigovians trail behind. Then the Mongols turn about on the east bank of the Kalka and wait for the enemy to cross.",
+   "time": "May 1223",
+   "narrative": "For nine days the Mongol army falls back in a feigned retreat from the Dnieper, drawing the Rus' columns after it across the steppe and spreading them out. The Cumans and the Galician-Volhynian host lead, while the Kievans and Chernigovians trail behind. Then the Mongols turn about on the east bank of the Kalka and take up battle formation.",
    "positions": {
     "mongol-rear": {
      "state": "hidden"
@@ -698,6 +693,7 @@
       37.512899,
       47.256249
      ],
+     "facing": 270,
      "width": 2800
     },
     "cumans": {
@@ -738,10 +734,10 @@
    "moves": [
     {
      "unit": "mongol-main",
-     "type": "advance",
+     "type": "retreat",
      "path": [
       [
-       37.549999,
+       37.46785,
        47.256249
       ],
       [
@@ -755,7 +751,7 @@
      "type": "advance",
      "path": [
       [
-       37.493025,
+       37.434726,
        47.258047
       ],
       [
@@ -769,8 +765,8 @@
      "type": "advance",
      "path": [
       [
-       37.497,
-       47.251752
+       37.437376,
+       47.252651
       ],
       [
        37.4758,
@@ -826,7 +822,7 @@
    "id": "deploy",
    "title": "The coalition crosses piecemeal",
    "time": "31 May 1223",
-   "narrative": "The Rus' army is strung out and partly over the river. Mstislav of Kiev halts with his large contingent at a camp on a hill on the west bank, which he fortifies with a stockade. The Cumans, Galicians and Volhynians and the men of Kursk cross in front; the Chernigov prince is still coming up and does not know the fight has begun. The Mongols form lines of horse archers behind a screen.",
+   "narrative": "The Rus' army is strung out and partly over the river. The Cumans, Galicians and Volhynians and the men of Kursk cross in front; the Chernigov host is still coming up behind them. Mstislav of Kiev and his large contingent bring up the rear, near his stockaded camp on a hill. The Mongols wait in battle formation on the far bank.",
    "positions": {
     "kiev": {
      "at": [
@@ -956,7 +952,7 @@
    "id": "volleys",
    "title": "Arrow storm and sudden charge",
    "time": "31 May 1223",
-   "narrative": "Once most of the coalition is over the river the Mongol horse archers loose volley after volley and then switch with unusual speed into charges by massed heavy cavalry. The speed catches the princes off guard: their front is dissolving before the rear has even reached the field. The Cumans, the first in the line, take the shock and give way.",
+   "narrative": "Once most of the coalition is over the river the Mongols attack. They appear to have caught it by surprise with a fast switch from horse-archer fire to massed cavalry charges: the front ranks are dissolving before the Rus' forces in the rear have even reached the field. The Cumans, at the front, give way.",
    "positions": {
     "mongol-archers": {
      "at": [
@@ -1276,8 +1272,8 @@
   {
    "id": "siege",
    "title": "The camp of Mstislav of Kiev besieged",
-   "time": "31 May - c. 3 June 1223",
-   "narrative": "Mstislav of Kiev, who had reached the field to find only fugitives, falls back with his men into the stockaded camp. The Mongols ride after him and surround it, wearing down the garrison. They later promise to spare the princes for ransom, but then seize Mstislav and his nobles, and the men of the camp meet their end.",
+   "time": "From 31 May 1223",
+   "narrative": "Mstislav of Kiev, who had reached the field to find only fugitives, falls back with his men into the stockaded camp. The pursuing Mongols catch up and besiege it. After holding out for three days, Mstislav surrenders in return for a promise of safe conduct for himself and his men; once they have surrendered, the Mongols slaughter his men and seize Mstislav and the Kievan nobles.",
    "positions": {
     "mongol-wing-n": {
      "at": [
@@ -1389,8 +1385,8 @@
   {
    "id": "aftermath",
    "title": "A raid that ends in the east",
-   "time": "June 1223",
-   "narrative": "The coalition is wrecked: the Novgorod chronicle says only one man in ten came home, while later sources give far higher death tolls. Mstislav of Kiev and his nobles are put to death without the shedding of blood. Mstislav the Bold reaches the far side of the Dnieper and destroys the boats to stop pursuit. The Mongols raid a few southern towns, then ride away east to rejoin Genghis Khan.",
+   "time": "1223",
+   "narrative": "The coalition is wrecked. The Novgorod First Chronicle gives no figures but says only one man in ten came home; the Primary Chronicle gives 10,000 killed and the much later, less reliable Nikonian Chronicle 60,000. Mstislav of Kiev and his nobles are put to death without the shedding of blood. Mstislav the Bold reaches the far side of the Dnieper and destroys the boats to stop pursuit. The Mongols raid a few southern towns, then ride away east to rejoin Genghis Khan.",
    "positions": {
     "kiev": {
      "state": "destroyed"

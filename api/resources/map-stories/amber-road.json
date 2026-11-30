@@ -6,8 +6,8 @@
   "name": "Amber Road",
   "wikidata": "Q239574"
  },
- "title": "The Amber Road, c. 1600 BC to AD 200",
- "date_label": "c. 1600 BC to AD 200",
+ "title": "The Amber Road, 16th century BC to 2nd century AD",
+ "date_label": "16th century BC to 2nd century AD",
  "year": -1600,
  "period": {
   "start": {
@@ -24,9 +24,9 @@
   ],
   "zoom": 3.6
  },
- "intro": "For thousands of years amber, the gold of the north, was carried from the Baltic and North Sea coasts to the Mediterranean. The article sets the first Baltic shipments at least as early as the sixteenth century BC, when beads reached Mycenae. Later, amber was set in a pharaoh's ornament and stored in a Syrian royal tomb, and in Roman times a road ran from the Baltic through Poland and the Boii lands to Aquileia on the Adriatic. Amber was only a small share of the goods, and no single merchant is thought to have made the whole trip. This story follows the line in ten steps, from the Bronze Age to about AD 200, as a chain of hands.",
+ "intro": "For thousands of years amber, sometimes dubbed the gold of the north, was carried from the North Sea and Baltic coasts to the Mediterranean. From at least the sixteenth century BC amber moved from Northern Europe to the Mediterranean: Baltic amber beads were found at Mycenae and in the breast ornament of Tutankhamun, and a royal tomb at Qatna in Syria held more amber than any other known second-millennium BC site in the Levant. In Roman times a main route ran from the Baltic coast through Poland and the land of the Boii to Aquileia on the Adriatic. Amber was the smallest share of the goods it carried. This story follows the road in ten steps, from the Bronze Age to the second century AD.",
  "outcome": "The road became a Roman trading and military axis to the Adriatic, and its line still guides modern roads and a cycle route.",
- "uncertainty": "No Bronze Age route is traced in the sources. The land line, the sea lane to Greece and Syria, the Sava-Kupa branch, the regions of the Boii and the Roman lands, and the Sicilian and Baltic hulls are reconstructions on later town names. Step dates are round: Biskupin is dated only to the Iron Age, and the Delphi offering, the Boii and the forts are undated in the article. Other branches from Hamburg over the Brenner Pass to Brindisi, and the Iberian and Pyrenean finds, are in the text but not drawn. The Wikipedia article is short; it is the single source.",
+ "uncertainty": "Amber went overland by way of the Vistula and Dnieper; the line through Silesia and Moravia, the sea lane by the Adriatic to Greece and Syria, and the areas of Sicily, the Baltic coast, the Boii and the Roman lands are reconstructions on later town names. How the Sava and Kupa joined the road from Nauportus to Tarsatica is not stated. The Mycenae beads carry no date of their own. Tutankhamun's reign is given as c. 1333-1324 BC and as c. 1332-1323 BC. Biskupin is called an Iron Age settlement, and also a late Bronze Age settlement of the Lusatian culture from the 8th century BC. Kaup and Truso are called Old Prussian towns, but Truso is also described as a Viking Age port set up by Scandinavians and Kaup as an early medieval emporium. Whether the Boii lived in Bohemia is disputed, some scholars placing them toward south-western Slovakia; they gave way to the Marcomanni near the end of the 1st century BC. Carnuntum is placed in the province of Noricum, and is also described as capital of Pannonia Superior after the 1st century. Aquileia's founding is given as 181 BC and as 180/181 BC; its population, with no estimator named, is put at close to 100,000 in the 2nd century AD and at 100,000 soon after 168. The Delphi offering and the forts are undated. Branches from Hamburg over the Brenner Pass to Brindisi and Ambracia, and routes from the Pyrenean amber finds, lie off this line.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -59,6 +59,36 @@
    "title": "Aquileia — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Aquileia",
    "kind": "web"
+  },
+  {
+   "title": "Royal Hypogeum of Qatna — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Royal_Hypogeum_of_Qatna",
+   "kind": "web"
+  },
+  {
+   "title": "Biskupin — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Biskupin",
+   "kind": "web"
+  },
+  {
+   "title": "Truso — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Truso",
+   "kind": "web"
+  },
+  {
+   "title": "Boii — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Boii",
+   "kind": "web"
+  },
+  {
+   "title": "Carnuntum — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Carnuntum",
+   "kind": "web"
+  },
+  {
+   "title": "Nordic Bronze Age — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nordic_Bronze_Age",
+   "kind": "web"
   }
  ],
  "sides": [
@@ -70,11 +100,7 @@
   {
    "id": "s",
    "name": "Mediterranean buyers",
-   "color": "#1d4ed8",
-   "polity": {
-    "name": "Roman Empire",
-    "wikidata": "Q2277"
-   }
+   "color": "#1d4ed8"
   }
  ],
  "units": [
@@ -118,20 +144,6 @@
    "entity": {
     "name": "Kaup",
     "wikidata": "Q4217616"
-   }
-  },
-  {
-   "id": "gdansk",
-   "kind": "port",
-   "label": "Gdansk",
-   "at": [
-    18.654,
-    54.348
-   ],
-   "active": false,
-   "entity": {
-    "name": "Gdańsk",
-    "wikidata": "Q1792"
    }
   },
   {
@@ -241,7 +253,7 @@
    "active": false,
    "entity": {
     "name": "Qatna",
-    "wikidata": "Q113540761"
+    "wikidata": "Q630734"
    }
   },
   {
@@ -437,56 +449,72 @@
      43.2
     ],
     [
-     15.705,
-     42.6282
+     15.8077,
+     42.6507
     ],
     [
-     16.3971,
-     42.0521
+     16.6011,
+     42.0959
     ],
     [
-     17.0767,
-     41.4719
+     17.3807,
+     41.5357
     ],
     [
-     17.7442,
-     40.8879
+     18.1469,
+     40.9704
     ],
     [
-     18.4,
-     40.3
+     18.9,
+     40.4
     ],
     [
-     18.9426,
-     39.7025
+     19.2734,
+     39.7678
     ],
     [
-     19.4758,
-     39.1024
+     19.64,
+     39.1345
     ],
     [
      20.0,
      38.5
     ],
     [
-     20.6122,
-     38.0046
+     20.2014,
+     38.0002
     ],
     [
-     21.2161,
-     37.5061
+     20.4,
+     37.5
     ],
     [
-     21.812,
-     37.0045
+     20.903,
+     37.051
     ],
     [
-     22.4,
-     36.5
+     21.4,
+     36.6
     ],
     [
-     23.2,
-     36.43
+     21.9514,
+     36.4013
+    ],
+    [
+     22.5,
+     36.2
+    ],
+    [
+     22.95,
+     35.98
+    ],
+    [
+     23.45,
+     36.25
+    ],
+    [
+     23.25,
+     36.7
     ],
     [
      23.0,
@@ -497,16 +525,36 @@
      37.55
     ],
     [
-     23.4936,
-     36.8433
+     23.0263,
+     37.1252
     ],
     [
-     24.1745,
-     36.1326
+     23.25,
+     36.7
     ],
     [
-     24.8432,
-     35.4181
+     23.45,
+     36.25
+    ],
+    [
+     23.5,
+     35.75
+    ],
+    [
+     23.35,
+     35.35
+    ],
+    [
+     23.6765,
+     34.9754
+    ],
+    [
+     24.0,
+     34.6
+    ],
+    [
+     24.7495,
+     34.6523
     ],
     [
      25.5,
@@ -568,35 +616,15 @@
    "id": "branch",
    "kind": "route",
    "route_kind": "trade",
-   "label": "Sava-Kupa branch to Tarsatica",
+   "label": "Road from Nauportus to Tarsatica",
    "line": [
     [
-     15.872,
-     46.42
+     14.288,
+     45.948
     ],
     [
-     15.9364,
-     46.11
-    ],
-    [
-     16.0,
-     45.8
-    ],
-    [
-     15.7744,
-     45.6452
-    ],
-    [
-     15.55,
-     45.49
-    ],
-    [
-     15.18,
-     45.4369
-    ],
-    [
-     14.8106,
-     45.3825
+     14.38,
+     45.62
     ],
     [
      14.442,
@@ -843,8 +871,8 @@
   {
    "id": "sicily-baltic",
    "title": "Sicilian amber, then Baltic",
-   "time": "from about 1600 BC",
-   "narrative": "The article places the oldest amber trade in Sicily, whose amber went to Greece, North Africa and Spain, and was found at Mycenae and in southern Iberia. A decline around 2000 BC opened the way for the north. From at least the sixteenth century BC, Baltic amber was moved south to the Mediterranean. On the amber coast near the later Old Prussian places of Truso and Kaup, caravans gathered the gem and took it up the Vistula toward the Oder lands. Every line here is a reconstruction.",
+   "time": "by the 16th century BC",
+   "narrative": "The oldest trade in amber started from Sicily. Sicilian amber went to Greece, North Africa and Spain; Heinrich Schliemann found it at Mycenae, and it appears at sites in southern Spain and Portugal. The consumption and trade of amber declined at the beginning of the Bronze Age, around 2000 BC. From at least the sixteenth century BC, amber was moved from Northern Europe to the Mediterranean, carried from the North Sea and Baltic coasts overland by way of the Vistula and Dnieper rivers.",
    "positions": {
     "caravan": {
      "at": [
@@ -921,12 +949,6 @@
      "active": true
     },
     "baltic": {
-     "active": true
-    },
-    "truso": {
-     "active": true
-    },
-    "kaup": {
      "active": true
     },
     "land": {
@@ -1006,9 +1028,9 @@
   },
   {
    "id": "mycenae",
-   "title": "Baltic beads at Mycenae",
-   "time": "16th century BC",
-   "narrative": "Spectroscopic work on beads from Mycenae, found by Heinrich Schliemann, showed that they were Baltic amber. The gem had crossed the continent and then the Adriatic. Here the road runs on from Silesia over Moravia to the Danube at the later Carnuntum, down to the head of the Adriatic, and by sea toward the Peloponnese. Which towns served the Bronze Age trade is unknown, so the stations are later names set on a plausible line.",
+   "title": "Northern amber reaches Greece",
+   "time": "from the 16th century BC",
+   "narrative": "Heinrich Schliemann found Baltic amber beads at Mycenae, as spectroscopic investigation showed. Amber from Northern Europe had reached Greece. In Scandinavia, the people of the Nordic Bronze Age exported amber and imported metals in return, and kept close trade links with Mycenaean Greece.",
    "positions": {
     "caravan": {
      "at": [
@@ -1076,20 +1098,36 @@
        43.2
       ],
       [
-       18.4,
-       40.3
+       18.9,
+       40.4
       ],
       [
        20.0,
        38.5
       ],
       [
-       22.4,
-       36.5
+       20.4,
+       37.5
       ],
       [
-       23.2,
-       36.43
+       21.4,
+       36.6
+      ],
+      [
+       22.5,
+       36.2
+      ],
+      [
+       22.95,
+       35.98
+      ],
+      [
+       23.45,
+       36.25
+      ],
+      [
+       23.25,
+       36.7
       ],
       [
        23.0,
@@ -1313,56 +1351,72 @@
        43.2
       ],
       [
-       15.705,
-       42.6282
+       15.8077,
+       42.6507
       ],
       [
-       16.3971,
-       42.0521
+       16.6011,
+       42.0959
       ],
       [
-       17.0767,
-       41.4719
+       17.3807,
+       41.5357
       ],
       [
-       17.7442,
-       40.8879
+       18.1469,
+       40.9704
       ],
       [
-       18.4,
-       40.3
+       18.9,
+       40.4
       ],
       [
-       18.9426,
-       39.7025
+       19.2734,
+       39.7678
       ],
       [
-       19.4758,
-       39.1024
+       19.64,
+       39.1345
       ],
       [
        20.0,
        38.5
       ],
       [
-       20.6122,
-       38.0046
+       20.2014,
+       38.0002
       ],
       [
-       21.2161,
-       37.5061
+       20.4,
+       37.5
       ],
       [
-       21.812,
-       37.0045
+       20.903,
+       37.051
       ],
       [
-       22.4,
-       36.5
+       21.4,
+       36.6
       ],
       [
-       23.2,
-       36.43
+       21.9514,
+       36.4013
+      ],
+      [
+       22.5,
+       36.2
+      ],
+      [
+       22.95,
+       35.98
+      ],
+      [
+       23.45,
+       36.25
+      ],
+      [
+       23.25,
+       36.7
       ],
       [
        23.0,
@@ -1387,9 +1441,9 @@
   },
   {
    "id": "pharaoh-qatna",
-   "title": "Amber for a pharaoh and a king",
+   "title": "Amber for a pharaoh and a royal tomb",
    "time": "about 1333 BC",
-   "narrative": "The breast ornament of Tutankhamun, who reigned about 1333 to 1324 BC, holds large beads of Baltic amber. In Syria the royal hypogeum of Qatna holds more amber than any other second-millennium site in the Levant and Near East. The beads reached these courts over a chain of hands, so no merchant is known to have made the whole journey. The Levant leg is drawn along the coast of the Aegean, Crete and Cyprus. Egypt itself lies off this frame, and no route to it is traced.",
+   "narrative": "The breast ornament of the Egyptian pharaoh Tutankhamun contains large Baltic amber beads. In Syria, the quantity of amber in the Royal Hypogeum of Qatna, a tomb beneath the royal palace, is unparalleled among known second-millennium BC sites in the Levant and the Ancient Near East; its grave goods include a lion head of amber. The tomb was in use for around 350 years, until the destruction of the palace around 1350 BC.",
    "positions": {
     "ship": {
      "at": [
@@ -1408,8 +1462,28 @@
        37.55
       ],
       [
-       23.2,
-       36.43
+       23.0,
+       37.2
+      ],
+      [
+       23.25,
+       36.7
+      ],
+      [
+       23.45,
+       36.25
+      ],
+      [
+       23.5,
+       35.75
+      ],
+      [
+       23.35,
+       35.35
+      ],
+      [
+       24.0,
+       34.6
       ],
       [
        25.5,
@@ -1480,56 +1554,72 @@
        43.2
       ],
       [
-       15.705,
-       42.6282
+       15.8077,
+       42.6507
       ],
       [
-       16.3971,
-       42.0521
+       16.6011,
+       42.0959
       ],
       [
-       17.0767,
-       41.4719
+       17.3807,
+       41.5357
       ],
       [
-       17.7442,
-       40.8879
+       18.1469,
+       40.9704
       ],
       [
-       18.4,
-       40.3
+       18.9,
+       40.4
       ],
       [
-       18.9426,
-       39.7025
+       19.2734,
+       39.7678
       ],
       [
-       19.4758,
-       39.1024
+       19.64,
+       39.1345
       ],
       [
        20.0,
        38.5
       ],
       [
-       20.6122,
-       38.0046
+       20.2014,
+       38.0002
       ],
       [
-       21.2161,
-       37.5061
+       20.4,
+       37.5
       ],
       [
-       21.812,
-       37.0045
+       20.903,
+       37.051
       ],
       [
-       22.4,
-       36.5
+       21.4,
+       36.6
       ],
       [
-       23.2,
-       36.43
+       21.9514,
+       36.4013
+      ],
+      [
+       22.5,
+       36.2
+      ],
+      [
+       22.95,
+       35.98
+      ],
+      [
+       23.45,
+       36.25
+      ],
+      [
+       23.25,
+       36.7
       ],
       [
        23.0,
@@ -1540,16 +1630,36 @@
        37.55
       ],
       [
-       23.4936,
-       36.8433
+       23.0263,
+       37.1252
       ],
       [
-       24.1745,
-       36.1326
+       23.25,
+       36.7
       ],
       [
-       24.8432,
-       35.4181
+       23.45,
+       36.25
+      ],
+      [
+       23.5,
+       35.75
+      ],
+      [
+       23.35,
+       35.35
+      ],
+      [
+       23.6765,
+       34.9754
+      ],
+      [
+       24.0,
+       34.6
+      ],
+      [
+       24.7495,
+       34.6523
       ],
       [
        25.5,
@@ -1614,9 +1724,12 @@
    "id": "iberia",
    "title": "Baltic amber reaches Iberia",
    "time": "from about 1000 BC",
-   "narrative": "From about 1000 BC, Baltic amber gradually took the place of Sicilian amber across the Iberian Peninsula, according to finds there. In Scandinavia the amber road probably fed the Nordic Bronze Age culture and brought it influences from the Mediterranean. The northern end thus drew goods and ideas in as well as sending amber out. No overland path to Iberia is traced in the article, so none is drawn: the arrow shows only that the stream spread west.",
+   "narrative": "From around 1000 BC, Baltic amber gradually took the place of Sicilian amber throughout the Iberian Peninsula, on evidence from archaeological and geological sites there. In Scandinavia the amber road probably gave rise to the thriving Nordic Bronze Age culture, dated c. 2000/1750 to 500 BC, bringing influences from the Mediterranean to the northernmost countries of Europe.",
    "positions": {
     "ship": {
+     "state": "hidden"
+    },
+    "caravan": {
      "state": "hidden"
     }
    },
@@ -1632,8 +1745,8 @@
     },
     {
      "at": [
-      18.654,
-      56.596301
+      14.5,
+      57.3
      ],
      "text": "Nordic Bronze Age gains Mediterranean ideas",
      "kind": "label",
@@ -1663,15 +1776,16 @@
   },
   {
    "id": "iron-age-biskupin",
-   "title": "Iron Age: through Biskupin",
-   "time": "Iron Age, about 800 BC",
-   "narrative": "In the Iron Age the northern road is tied to the settlement of Biskupin, which the article names as a likely stop on the main north-south line through Poland. Truso and Kaup, towns of the Old Prussians on the Baltic coast, were the starting points of the route south. The article gives no date for the stop, so the year used here is a round placeholder.",
+   "title": "Biskupin on the line",
+   "time": "8th century BC",
+   "narrative": "Biskupin, in north-central Poland, was a fortified settlement of the Biskupin group of the Lusatian culture from the 8th century BC. It lies on the later main route through Poland: in Roman times the road likely ran through Biskupin, and the shortest, possibly oldest road led through Biskupin, Milicz and Wrocław. On the Baltic coast, Kaup and Truso were the starting points of the route south, though both are later sites: Truso was a Viking Age port and Kaup an early medieval emporium.",
    "positions": {
     "caravan": {
      "at": [
       17.745,
       52.788
-     ]
+     ],
+     "state": "ready"
     }
    },
    "moves": [
@@ -1716,21 +1830,22 @@
     {
      "name": "Biskupin",
      "wikidata": "Q866393",
-     "role": "Iron Age settlement on the road"
-    },
-    {
-     "name": "Old Prussians",
-     "wikidata": "Q109073",
-     "role": "people of Kaup and Truso"
+     "role": "fortified settlement on the line"
     },
     {
      "name": "Iron Age",
      "wikidata": "Q11764",
-     "role": "the period"
+     "role": "Biskupin's period in one dating"
     }
    ],
    "features": {
     "biskupin": {
+     "active": true
+    },
+    "truso": {
+     "active": true
+    },
+    "kaup": {
      "active": true
     },
     "land": {
@@ -1811,7 +1926,7 @@
    "id": "aquileia",
    "title": "Aquileia founded",
    "time": "181 BC",
-   "narrative": "Rome founded Aquileia in 181 BC as a military colony at the head of the Adriatic. It stood on the Natiso, about ten kilometres from the sea, and became the Adriatic end of the amber road, where the amber was found and worked into goods. From here Mediterranean trade lines led west to Italy and east across the sea. For the story the town marks the date at which the southern terminus gets a fixed, Roman name.",
+   "narrative": "Rome founded Aquileia as a military colony in 181 BC, on the river Natiso at the head of the Adriatic. The site had been of commercial importance as the end of the Baltic amber trade since the thirteenth century BC, and in Roman times amber was found and shaped there. Roads soon linked the colony with Bologna, and in 148 BC the Via Postumia linked it with Genua.",
    "positions": {
     "caravan": {
      "at": [
@@ -2049,7 +2164,7 @@
    "id": "boii",
    "title": "Through the land of the Boii",
    "time": "from 27 BC",
-   "narrative": "In Roman times the main road ran south from the Baltic coast, along the length of modern Poland, through the land of the Boii in what are now Czechia and Slovakia, to the head of the Adriatic. The Roman Empire counted its own beginning in 27 BC, and the trade now fed a rich market. The shortest, possibly oldest line crossed Silesia by Wroclaw and the Klodzko valley, less often by the Moravian Gate.",
+   "narrative": "In Roman times a main route ran south from the Baltic coast, the entire north-south length of modern Poland, through the land of the Boii, in what are now Czechia and Slovakia, to the head of the Adriatic. In 27 BC the Roman Senate gave Octavian the title of Augustus, marking his accession as the first Roman emperor. The shortest, possibly oldest road led through Wrocław and the Kłodzko Valley, less often through the Moravian Gate. At Partynice near Wrocław, an amber deposit dating from the 1st century BC is the world's largest archaeological find of amber.",
    "positions": {
     "caravan": {
      "at": [
@@ -2120,17 +2235,14 @@
     },
     "wroclaw": {
      "active": true
-    },
-    "gdansk": {
-     "active": true
     }
    }
   },
   {
    "id": "danube-noricum",
-   "title": "Danube, Noricum and the Sava",
+   "title": "Danube, Carnuntum and the Sava",
    "time": "Roman imperial era",
-   "narrative": "South of the Boii the road crossed the Danube near Carnuntum, a major trading site that also stood on the Limes road. It then went past Poetovio, Celeia and Emona to Nauportus, with Patavium and Aquileia beyond. An older direction of the final stage, linked to the Argonaut myth, followed the Sava and Kupa and ended with a short road from Nauportus to Tarsatica, now Rijeka. The branch is drawn from this single text description.",
+   "narrative": "Further south the road crossed the Danube near Carnuntum, a Roman legionary fortress and a major trading site of both the Amber Road and the Limes Road. It then headed southwest past Poetovio, Celeia and Emona to Nauportus, and reached Patavium and Aquileia at the Adriatic coast. One of the oldest directions of the last stage south of the Danube, noted in the myth of the Argonauts, used the rivers Sava and Kupa and ended with a short overland road from Nauportus to Tarsatica, now Rijeka.",
    "positions": {
     "caravan": {
      "at": [
@@ -2186,16 +2298,19 @@
     {
      "name": "Emona",
      "wikidata": "Q148327",
-     "role": "station near Ljubljana"
+     "role": "station, now in Ljubljana"
     },
     {
      "name": "Roman Empire",
      "wikidata": "Q2277",
-     "role": "ruler of Noricum",
+     "role": "ruler of the southern stretch",
      "show": true
     }
    ],
    "features": {
+    "boii": {
+     "active": false
+    },
     "roman-provinces": {
      "active": true
     },
@@ -2209,32 +2324,12 @@
      "active": true,
      "line": [
       [
-       15.872,
-       46.42
+       14.288,
+       45.948
       ],
       [
-       15.9364,
-       46.11
-      ],
-      [
-       16.0,
-       45.8
-      ],
-      [
-       15.7744,
-       45.6452
-      ],
-      [
-       15.55,
-       45.49
-      ],
-      [
-       15.18,
-       45.4369
-      ],
-      [
-       14.8106,
-       45.3825
+       14.38,
+       45.62
       ],
       [
        14.442,
@@ -2251,7 +2346,7 @@
    "id": "goods-aquileia",
    "title": "More than amber",
    "time": "2nd century AD",
-   "narrative": "The gem was the smallest share of what moved. From the north came furs and hides, honey and wax. Rome sent back glass, brass, gold and non-ferrous metals such as tin and copper to the early Baltic region. In the second century AD, Aquileia is estimated at close to 100,000 people and was the capital of Augustus's tenth region. The caravan completes the journey at the Adriatic, where the amber was shaped, and ships take it on.",
+   "narrative": "Amber was the smallest share of the goods transported. Animal fur and skin, honey and wax were exported to the Romans along with it, in exchange for Roman glass, brass, gold and non-ferrous metals such as tin and copper, imported into the early Baltic region. Aquileia, capital of the Augustan tenth region, was a major Roman city; there Jewish artisans established a flourishing trade in glass-work, and the ancient Venetic trade in amber from the Baltic continued.",
    "positions": {
     "caravan": {
      "at": [
@@ -2325,11 +2420,6 @@
      "wikidata": "Q2277",
      "role": "trading partner and ruler",
      "show": true
-    },
-    {
-     "name": "Italy",
-     "wikidata": "Q38",
-     "role": "modern country of Aquileia"
     }
    ],
    "features": {
@@ -2341,8 +2431,8 @@
   {
    "id": "fortified-road",
    "title": "A road guarded from raids",
-   "time": "AD 150 to 200",
-   "narrative": "As the road became a lucrative link between the Baltic and the Mediterranean, the Romans built military fortifications along it to shield merchants and traders from Germanic raids. The article does not say when or where each work stood, so the stations shown, Carnuntum, Poetovio and Emona, are only the places it names on the road. By the end of the second century the road was a trading and military axis, and later cycling routes follow it again.",
+   "time": "2nd century AD",
+   "narrative": "As the road was a lucrative trade route connecting the Baltic Sea to the Mediterranean, Roman military fortifications were built along it to protect merchants and traders from Germanic raids. Aquileia was hard pressed in the war against the Marcomanni in 167, its fortifications fallen into disrepair during the long peace; in 168 Marcus Aurelius made it the principal fortress of the empire against the barbarians of the North and East. The route developed into an important trading and military route for the Roman Empire.",
    "positions": {
     "caravan": {
      "at": [

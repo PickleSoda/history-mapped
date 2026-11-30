@@ -29,9 +29,9 @@
   ],
   "zoom": 4.4
  },
- "intro": "The American Civil War began in April 1861, when Confederate guns opened on Fort Sumter, and ended in the spring of 1865, after Lee's surrender at Appomattox. Eleven Southern states had left the Union to defend a society built on slavery and had formed the Confederate States of America; the Union fought to bring them back, and from 1863 also to end slavery. Strategy was a mix of blockade, river war and set-piece battles. The Union closed the ports, took the Mississippi, split the Confederacy at Chattanooga and Atlanta, and under Grant wore down Lee in Virginia. This map follows the war in seventeen steps: the armies' marches, the great battles, the blockade, and the Union-held ground spreading across the South. Roughly 620,000 men died on both sides, the bloodiest war in American history. The routes and shaded areas are reconstructions.",
- "outcome": "The Union won. The Confederacy dissolved, slavery was ended and the seceded states returned to the United States; about 620,000 soldiers died.",
- "uncertainty": "Army routes are reconstructions: waypoints between named places (Chesapeake, Potomac, the Valley, Georgia and Carolina roads, Hood's march to Tennessee) are schematic, as are the blockade cordon and the water routes of Farragut and McClellan. The shaded Union-held ground is a hull drawn round named towns, not a border; in practice the line was ragged, guerrilla war continued in Missouri and Kentucky, and raiders ranged beyond it. Sherman's and Sheridan's swaths are likewise hulls. The Seven Days, Wilderness and the Valley battles have no single point and are shown by routes only. Casualty and strength figures vary by source: the article gives 698,000 Union troops at peak and 2,200,000 in all, against 360,000 at peak and 750,000-1,000,000 in all for the Confederacy. Unit positions are placed by the narrative, not by order of battle. Wikidata's date for Appomattox as the end differs from the 26 May surrender that many historians cite.",
+ "intro": "The American Civil War began in April 1861, when Confederate guns opened on Fort Sumter, and ended in the spring of 1865, after Lee's surrender at Appomattox. Eleven Southern states had left the Union to defend a society built on slavery and had formed the Confederate States of America; the Union fought to bring them back, and from 1863 also to end slavery. Strategy was a mix of blockade, river war and set-piece battles. The Union closed the ports, took the Mississippi and so split the Confederacy in two, broke through at Chattanooga into Georgia, and under Grant wore down Lee in Virginia. This map follows the war in seventeen steps: the armies' marches, the great battles, the blockade, and the Union-held ground spreading across the South. An estimated 698,000 soldiers died, by a 2024 recalculation from census records, making it the deadliest war in American history. The routes and shaded areas are reconstructions.",
+ "outcome": "The Union won. The Confederacy dissolved, slavery was ended and the seceded states returned to the United States; an estimated 698,000 soldiers died.",
+ "uncertainty": "Army routes, the blockade cordon and the water routes of Farragut and McClellan are schematic between named places. The shaded Union-held ground and Sherman's and Sheridan's swaths are hulls drawn round named towns, not borders; in practice the line was ragged, and guerrilla war went on behind it in Missouri. The Seven Days, Wilderness and the Valley battles have no single point and are shown by routes only. Soldier deaths were estimated at 620,000 in the 19th century, at about 750,000 and possibly as high as 850,000 from a 1% census sample in 2011, and at 698,000 in 2024 from the full census records. Neither side counted civilian deaths; Jim Downs states that tens of thousands to hundreds of thousands of slaves died during the war from disease, starvation or exposure, and that counting them would take the toll above 1 million. Strength figures are given as 698,000 Union troops at peak and 2,200,000 in all, against 360,000 at peak and 750,000-1,000,000 in all for the Confederacy. The Confederacy is dated both to 4 February 1861, when the seceded states agreed to form it, and to 8 February. Unit positions are placed by the narrative, not by order of battle. Lee's surrender on 9 April 1865 set the end in motion, but 26 May, when the Trans-Mississippi forces surrendered, is often cited by contemporaries and historians as the effective end; legally the war ended on 20 August 1866.",
  "legend": [
   {
    "swatch": "#1d4ed8",
@@ -1326,20 +1326,56 @@
      28.6
     ],
     [
-     -89.4,
-     28.95
+     -89.42,
+     28.93
+    ],
+    [
+     -89.32,
+     29.04
     ],
     [
      -89.25,
      29.15
     ],
     [
-     -89.45,
-     29.36
+     -89.36,
+     29.28
     ],
     [
-     -89.7,
-     29.7
+     -89.455,
+     29.357
+    ],
+    [
+     -89.76,
+     29.535
+    ],
+    [
+     -89.85,
+     29.61
+    ],
+    [
+     -89.94,
+     29.646
+    ],
+    [
+     -89.98,
+     29.69
+    ],
+    [
+     -90.025,
+     29.748
+    ],
+    [
+     -90.0,
+     29.807
+    ],
+    [
+     -89.964,
+     29.878
+    ],
+    [
+     -89.97,
+     29.935
     ],
     [
      -90.0631,
@@ -1491,16 +1527,52 @@
      33.41
     ],
     [
-     -91.0073,
-     33.1434
+     -91.0801,
+     33.09
     ],
     [
-     -90.9549,
-     32.8768
+     -91.1001,
+     32.77
     ],
     [
-     -90.9029,
-     32.6102
+     -91.12,
+     32.45
+    ],
+    [
+     -91.1601,
+     32.25
+    ],
+    [
+     -91.2,
+     32.05
+    ],
+    [
+     -91.157,
+     31.942
+    ],
+    [
+     -90.984,
+     31.961
+    ],
+    [
+     -90.704,
+     32.1103
+    ],
+    [
+     -90.423,
+     32.259
+    ],
+    [
+     -90.183,
+     32.3
+    ],
+    [
+     -90.56,
+     32.32
+    ],
+    [
+     -90.71,
+     32.35
     ],
     [
      -90.8511,
@@ -1913,7 +1985,7 @@
    "id": "sumter",
    "title": "Secession and Fort Sumter",
    "time": "February – April 1861",
-   "narrative": "South Carolina left the Union on 20 December 1860, and six cotton states followed in January and February. On 4 February 1861 they formed the Confederate States of America and began seizing federal forts. Fort Sumter in Charleston harbour, held by Major Robert Anderson's garrison, was the test. Lincoln chose to send food and no ammunition, and Jefferson Davis ordered Beauregard to take the fort first. The first of some 4,000 shells fell at 4:30 on 12 April, and the fort surrendered the next day. Lincoln called for 75,000 militia on 15 April; four slave-holding border states stayed in the Union.",
+   "narrative": "South Carolina left the Union on 20 December 1860, and six cotton states followed in January and February. In February 1861 they formed the Confederate States of America and began seizing federal forts. Fort Sumter in Charleston harbour, held by Major Robert Anderson's garrison, was the test. Lincoln chose to send food and no ammunition, and Jefferson Davis ordered Beauregard to take the fort first. The first of some 4,000 shells fell at 4:30 on 12 April, and the fort surrendered the next day. Lincoln called for 75,000 militia on 15 April; four slave-holding border states stayed in the Union.",
    "notes": [
     {
      "at": [
@@ -1949,7 +2021,7 @@
     {
      "name": "Confederate States of America",
      "wikidata": "Q81931",
-     "role": "formed 4 February 1861 at Montgomery",
+     "role": "formed February 1861; first capital Montgomery",
      "show": true
     },
     {
@@ -2423,7 +2495,7 @@
    "id": "tennessee",
    "title": "Forts Henry and Donelson, and Shiloh",
    "time": "February – April 1862",
-   "narrative": "Ulysses Grant and the river gunboats opened the war in the West. Fort Henry on the Tennessee fell on 6 February 1862 and Fort Donelson on the Cumberland between 11 and 16 February, earning Grant the name Unconditional Surrender. Nashville and central Tennessee fell to the Union and the Confederates gave up Columbus, Kentucky, the Gibraltar of the West. On 6 April Albert Sidney Johnston surprised Grant's camp near Shiloh and drove him back to the river; reinforced overnight, Grant counterattacked and won. Johnston was killed, and the bloodshed shocked both sides.",
+   "narrative": "Ulysses Grant and the river gunboats won the Union's first important victories in the West. Fort Henry on the Tennessee fell on 6 February 1862 and Fort Donelson on the Cumberland, after a battle from 11 February, surrendered on 16 February, earning Grant the name Unconditional Surrender. Nashville and central Tennessee fell to the Union and the Confederates gave up Columbus, Kentucky, the Gibraltar of the West. On 6 April Albert Sidney Johnston surprised Grant's camp near Shiloh and drove him back to the river; reinforced overnight, Grant counterattacked and won. Johnston was killed, and the battle's nearly 24,000 casualties made it the costliest of the war to that point.",
    "positions": {
     "army-potomac": {
      "state": "hidden"
@@ -2984,7 +3056,7 @@
    "id": "new-orleans",
    "title": "New Orleans and the Mississippi",
    "time": "April – June 1862",
-   "narrative": "The Anaconda Plan needed the Mississippi. Between 25 April and 1 May 1862 David Farragut's squadron fought past Forts Jackson and St Philip below New Orleans, and the Confederates abandoned the South's largest city, which had expected an attack from the north. Upriver the Union took Island No. 10 and New Madrid, and Memphis fell on 6 June. By summer the river was open from Cairo to the Tennessee line and from the Gulf to Baton Rouge. Only the fortress city of Vicksburg, Mississippi, stood between the two Union holds.",
+   "narrative": "The Anaconda Plan needed the Mississippi. From 18 April 1862 David Farragut's squadron bombarded and then fought its way past Forts Jackson and St Philip below New Orleans, getting thirteen ships upriver on 24 April. The Confederates abandoned the South's largest city, and between 25 April and 1 May the Union took it unopposed; many Confederate generals had expected an attack from the north. Upriver the Union took Island No. 10 and New Madrid, and Memphis fell on 6 June, opening the river to Union traffic down to the southern border of Tennessee. Confederate-held Vicksburg, Mississippi, was still enough to keep the Union from controlling the whole river.",
    "positions": {
     "farragut": {
      "at": [
@@ -3003,27 +3075,63 @@
        28.528054
       ],
       [
-       -89.4,
-       28.95
+       -89.42,
+       28.93
+      ],
+      [
+       -89.32,
+       29.04
       ],
       [
        -89.25,
        29.15
       ],
       [
-       -89.45,
-       29.36
+       -89.36,
+       29.28
       ],
       [
-       -89.7,
-       29.7
+       -89.455,
+       29.357
+      ],
+      [
+       -89.76,
+       29.535
+      ],
+      [
+       -89.85,
+       29.61
+      ],
+      [
+       -89.94,
+       29.646
+      ],
+      [
+       -89.98,
+       29.69
+      ],
+      [
+       -90.025,
+       29.748
+      ],
+      [
+       -90.0,
+       29.807
+      ],
+      [
+       -89.964,
+       29.878
+      ],
+      [
+       -89.97,
+       29.935
       ],
       [
        -90.12534,
        29.912534
       ]
      ],
-     "label": "past the forts, 25 April",
+     "label": "past the forts, 24 April",
      "conjectural": true
     }
    ],
@@ -3093,20 +3201,56 @@
        28.6
       ],
       [
-       -89.4,
-       28.95
+       -89.42,
+       28.93
+      ],
+      [
+       -89.32,
+       29.04
       ],
       [
        -89.25,
        29.15
       ],
       [
-       -89.45,
-       29.36
+       -89.36,
+       29.28
       ],
       [
-       -89.7,
-       29.7
+       -89.455,
+       29.357
+      ],
+      [
+       -89.76,
+       29.535
+      ],
+      [
+       -89.85,
+       29.61
+      ],
+      [
+       -89.94,
+       29.646
+      ],
+      [
+       -89.98,
+       29.69
+      ],
+      [
+       -90.025,
+       29.748
+      ],
+      [
+       -90.0,
+       29.807
+      ],
+      [
+       -89.964,
+       29.878
+      ],
+      [
+       -89.97,
+       29.935
       ],
       [
        -90.0631,
@@ -3603,7 +3747,7 @@
    "id": "emancipation",
    "title": "Emancipation, Perryville and Fredericksburg",
    "time": "September 1862 – January 1863",
-   "narrative": "Five days after Antietam Lincoln issued the preliminary Emancipation Proclamation, and it took effect on 1 January 1863, making the war a war against slavery. In the West, Braxton Bragg's second invasion of Kentucky took Frankfort and ended at Perryville on 8 October, and he was narrowly beaten at Stones River over the new year. In Virginia Ambrose Burnside, who replaced McClellan, lost over 12,000 men in hopeless frontal assaults on Marye's Heights at Fredericksburg on 13 December. Joseph Hooker took over the Army of the Potomac.",
+   "narrative": "Five days after Antietam Lincoln issued the preliminary Emancipation Proclamation, and it took effect on 1 January 1863, making the war a war against slavery. In the West, Braxton Bragg's second invasion of Kentucky took Frankfort and ended at Perryville on 8 October, and he was narrowly beaten at Stones River over the new year. In Virginia Ambrose Burnside, who replaced McClellan, had over 12,000 men killed or wounded in futile frontal assaults on Marye's Heights at Fredericksburg on 13 December. Joseph Hooker took over the Army of the Potomac.",
    "positions": {
     "army-potomac": {
      "at": [
@@ -3625,8 +3769,8 @@
     },
     "army-cumberland": {
      "at": [
-      -86.663048,
-      36.108261
+      -86.497146,
+      35.913436
      ]
     }
    },
@@ -3724,8 +3868,12 @@
        37.6752
       ],
       [
-       -86.663048,
-       36.108261
+       -86.77444,
+       36.16222
+      ],
+      [
+       -86.497146,
+       35.913436
       ]
      ],
      "label": "Buell, then Rosecrans",
@@ -3826,7 +3974,7 @@
    "id": "chancellorsville",
    "title": "Chancellorsville",
    "time": "30 April – 6 May 1863",
-   "narrative": "Joseph Hooker, with more than twice Lee's strength, crossed the Rappahannock in the spring of 1863 but was outfought at Chancellorsville. Lee took the risk of dividing his army, and Stonewall Jackson's flank march fell on the Union right. On 3 May the fiercest fighting, the second bloodiest day of the war, forced the Union back. Jackson was shot by his own men and died of pneumonia; Lee said that he had lost his right arm. John Sedgwick took Marye's Heights in the Second Battle of Fredericksburg but was delayed at Salem Church. Lee's reputation, and his army's confidence, stood at their height.",
+   "narrative": "Joseph Hooker, with more than twice Lee's strength, crossed the Rappahannock in the spring of 1863 but was outfought at Chancellorsville. Lee took the risk of dividing his army, and Stonewall Jackson's flank march routed the Union XI Corps. On 3 May the fiercest fighting, the second bloodiest day of the war, forced the Union back. Jackson was shot by his own men and died of pneumonia; Lee said that he had lost his right arm. John Sedgwick took Marye's Heights in the Second Battle of Fredericksburg but was delayed at Salem Church. Flush with victory, Lee reorganized his army and a month later began the Gettysburg campaign.",
    "positions": {
     "army-potomac": {
      "at": [
@@ -4004,6 +4152,38 @@
       [
        -91.06,
        33.41
+      ],
+      [
+       -91.12,
+       32.45
+      ],
+      [
+       -91.2,
+       32.05
+      ],
+      [
+       -91.157,
+       31.942
+      ],
+      [
+       -90.984,
+       31.961
+      ],
+      [
+       -90.423,
+       32.259
+      ],
+      [
+       -90.183,
+       32.3
+      ],
+      [
+       -90.56,
+       32.32
+      ],
+      [
+       -90.71,
+       32.35
       ],
       [
        -90.787242,
@@ -4275,16 +4455,52 @@
        33.41
       ],
       [
-       -91.0073,
-       33.1434
+       -91.0801,
+       33.09
       ],
       [
-       -90.9549,
-       32.8768
+       -91.1001,
+       32.77
       ],
       [
-       -90.9029,
-       32.6102
+       -91.12,
+       32.45
+      ],
+      [
+       -91.1601,
+       32.25
+      ],
+      [
+       -91.2,
+       32.05
+      ],
+      [
+       -91.157,
+       31.942
+      ],
+      [
+       -90.984,
+       31.961
+      ],
+      [
+       -90.704,
+       32.1103
+      ],
+      [
+       -90.423,
+       32.259
+      ],
+      [
+       -90.183,
+       32.3
+      ],
+      [
+       -90.56,
+       32.32
+      ],
+      [
+       -90.71,
+       32.35
       ],
       [
        -90.8511,
@@ -4528,7 +4744,7 @@
    "id": "chattanooga",
    "title": "Chickamauga and Chattanooga",
    "time": "September – November 1863",
-   "narrative": "William Rosecrans manoeuvred Bragg out of Chattanooga in early September, but at Chickamauga on 19-20 September the Confederates won the biggest Union defeat in the West and besieged the army in the town. Grant was given the whole western command, replaced Rosecrans with George Thomas and opened a supply line, and reinforcements came east from Mississippi and west from Virginia. On 23 November the Army of the Cumberland seized Orchard Knob while Sherman's troops moved against Missionary Ridge. By 25 November Bragg's army had been driven from the heights above Chattanooga.",
+   "narrative": "William Rosecrans manoeuvred Bragg out of Chattanooga in early September, but at Chickamauga on 19-20 September the Confederates inflicted the most significant Union defeat in the West and besieged the army in the town. Grant was given the whole western command, replaced Rosecrans with George Thomas and opened a supply line, and reinforcements came east from Mississippi and west from Virginia. On 23 November the Army of the Cumberland seized Orchard Knob while Sherman's troops moved against Missionary Ridge. By 25 November Bragg's army had been driven from the heights above Chattanooga.",
    "positions": {
     "army-potomac": {
      "state": "hidden"
@@ -5086,7 +5302,7 @@
    "id": "atlanta",
    "title": "Sherman takes Atlanta",
    "time": "May – September 1864",
-   "narrative": "Sherman set out from Chattanooga in May with Grant's blessing to destroy the Confederate army in Georgia. Joseph Johnston fell back toward Atlanta before successive flanking moves, and in July Jefferson Davis, impatient, replaced him with the more aggressive John Bell Hood. Hood attacked Sherman's army several times in costly frontal assaults, and was eventually besieged in Atlanta, which fell on 2 September 1864. The victory, coming when the Union cause looked grim, helped assure Lincoln's re-election in November.",
+   "narrative": "Sherman set out from Chattanooga in May under Grant's plan, with the mission of defeating Joseph Johnston's army and capturing Atlanta. Johnston fell back toward Atlanta before successive flanking moves, and in July Jefferson Davis, impatient, replaced him with the more aggressive John Bell Hood. Hood attacked Sherman's army several times in costly frontal assaults, and was eventually besieged in Atlanta, which fell on 2 September 1864. The capture lifted Union morale and helped assure Lincoln's re-election over McClellan later that year.",
    "positions": {
     "union-west": {
      "at": [
@@ -5485,7 +5701,7 @@
    "id": "petersburg",
    "title": "Petersburg and the Valley",
    "time": "June 1864 – March 1865",
-   "narrative": "Grant crossed the James and besieged Petersburg from 9 June, and for nine months the armies faced one another across trenches that grew to over thirty miles, from the east of Richmond round to the south of Petersburg. It foreshadowed the First World War. Meanwhile in the Shenandoah Valley, Franz Sigel was beaten at New Market in May, then Philip Sheridan beat Jubal Early at Winchester on 19 September and again at Cedar Creek, and destroyed the Valley's farms that winter. Lee's supply lines and his army shrank, while Grant's grew.",
+   "narrative": "The campaign for Petersburg opened on 9 June. Once across the James, Grant assaulted the city without success and then dug in, and for nine months the armies faced one another across trenches that grew to over thirty miles, from the east of Richmond round to the south of Petersburg. It foreshadowed the First World War. Meanwhile in the Shenandoah Valley, Franz Sigel was beaten at New Market in May, then Philip Sheridan beat Jubal Early at Winchester on 19 September and again, decisively, at Cedar Creek, and destroyed the Valley's farms that winter. Lee's army, thinned by desertion and casualties, became much smaller than Grant's.",
    "positions": {
     "army-potomac": {
      "state": "engaged"
@@ -5535,7 +5751,7 @@
       -77.610309,
       39.42043
      ],
-     "text": "Cedar Creek ends the Valley campaign",
+     "text": "Cedar Creek: Early decisively beaten",
      "kind": "clash"
     }
    ],
@@ -5719,7 +5935,7 @@
    "id": "march-to-sea",
    "title": "The March to the Sea and the Carolinas",
    "time": "November 1864 – April 1865",
-   "narrative": "Sherman left Atlanta and his own supply line on 15 November and marched toward the Atlantic, laying waste about a fifth of Georgia's farms and meeting no major battle; thousands of freed slaves followed him. He reached Savannah in December, then turned north through the Carolinas. Meanwhile Hood marched into Tennessee, was beaten by John Schofield at Franklin and wrecked by George Thomas at Nashville on 15-16 December. The Union now held all of the Confederacy's heartland: Lee in Virginia was cut off from the rest of the South.",
+   "narrative": "Sherman left Atlanta and his own supply line on 15 November and marched toward the Atlantic, laying waste about a fifth of Georgia's farms and meeting no major battle; thousands of freed slaves followed him. He reached Savannah in December, then turned north through the Carolinas. Meanwhile Hood marched into Tennessee, was beaten by John Schofield at Franklin and wrecked by George Thomas at Nashville on 15-16 December, ending large-scale fighting west of the coastal states. Sherman's turn north through the Carolinas brought him toward Lee's Virginia lines from the south.",
    "positions": {
     "sheridan": {
      "state": "hidden"
@@ -6466,7 +6682,7 @@
    "id": "appomattox",
    "title": "Appomattox and the end of the war",
    "time": "April – June 1865",
-   "narrative": "The Union broke the last Confederate lines at Five Forks on 1 April, and Lee left Petersburg and Richmond and tried to reach supplies at Appomattox Station. Grant got in front of him, and on 9 April Lee surrendered the Army of Northern Virginia at the McLean House. Lincoln was shot on 14 April and died next morning. On 26 April Johnston surrendered nearly 90,000 men near Durham, the war's largest surrender, and the Trans-Mississippi command gave up on 26 May, which is often cited as the effective end. Davis was captured on 10 May; the last land battle was fought in Texas on 13 May.",
+   "narrative": "The Confederates were beaten at Five Forks on 1 April and the Union broke through at Petersburg the next day; that night Lee pulled out of Petersburg and Richmond and tried to reach supplies at Appomattox Station. Grant got in front of him, and on 9 April Lee surrendered the Army of Northern Virginia at the McLean House. Lincoln was shot on 14 April and died next morning. On 26 April Johnston surrendered nearly 90,000 men near Durham, the war's largest surrender, and the Trans-Mississippi command gave up on 26 May, which is often cited as the effective end. Davis was captured on 10 May; the last land battle was fought in Texas on 13 May.",
    "positions": {
     "army-cumberland": {
      "state": "hidden"

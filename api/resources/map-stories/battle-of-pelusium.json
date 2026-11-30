@@ -9,9 +9,9 @@
  "title": "Battle of Pelusium",
  "date_label": "525 BC",
  "year": -525,
- "intro": "In 525 BC Cambyses II of Persia invaded Egypt, the last great kingdom outside his father's empire. The decisive meeting\n        with Pharaoh Psamtik III took place at Pelusium, the fortress on the eastern edge of the Nile Delta. Greek writers\n        explain the war with tales of an insulting marriage and the defection of the adviser Phanes. The surviving accounts say\n        very little about the fighting itself, so this map shows the road, the Egyptian stand, the clash and the rout, with\n        positions marked as reconstruction.",
+ "intro": "In 525 BC Cambyses II of Persia invaded Egypt, the last prominent power in the Near East. The decisive meeting\n        with Pharaoh Psamtik III took place at Pelusium, the fortress on the eastern edge of the Nile Delta. Greek writers\n        explain the war with tales of an insulting marriage and the defection of the adviser Phanes. The surviving accounts say\n        very little about the fighting itself, and the positions of the armies are reconstructions.",
  "outcome": "Persian victory; the Egyptian army fled to Memphis and Egypt passed to Cambyses II.",
- "uncertainty": "No source places the lines, gives unit sizes or describes the fighting. Positions, the Pelusiac branch, the marsh and the road are\n        reconstructions. Ctesias' figures (50,000 and 7,000 dead) are probably inflated. The cat story is from Polyaenus, centuries later.\n        The fleet's role and the exact date (May is the Wikidata value) are uncertain.",
+ "uncertainty": "No source places the lines, gives the size of either army or describes the fighting in detail. Positions, the course\n        of the Pelusiac branch, the marsh and the road are reconstructions. Ctesias gives 50,000 Egyptians fallen and a Persian loss of\n        7,000; the worth of his history has been disputed in ancient and modern times. Herodotus has Polycrates of Samos send forty\n        triremes to Cambyses; Herman Wallinga argues they were sent to fight against the Persians, Hans van Wees that they were to help\n        them, and the ships turned back to attack Polycrates. Polyaenus, some 700 years later, has Pelusium stormed with sacred animals\n        carried before the attackers; otherwise Pelusium probably surrendered after the battle. What part the Persian navy played is not known, and\n        the battle is dated only to the spring of 525 BC.",
  "sources": [
   {
    "title": "Battle of Pelusium: Wikipedia",
@@ -123,19 +123,10 @@
   {
    "id": "pelusium",
    "kind": "town",
-   "label": "Pelusium",
+   "label": "Pelusium (Tell el-Farama)",
    "at": [
     32.54029,
     31.0428
-   ]
-  },
-  {
-   "id": "farama",
-   "kind": "village",
-   "label": "Tell el-Farama",
-   "at": [
-    32.6,
-    31.05
    ]
   },
   {
@@ -169,7 +160,7 @@
   {
    "id": "road",
    "kind": "road",
-   "label": "Coastal road from Gaza",
+   "label": "Desert road from Gaza",
    "line": [
     [
      32.729227,
@@ -200,100 +191,100 @@
    "label": "Delta marsh",
    "area": [
     [
-     32.540295,
-     31.067981
+     32.54868,
+     31.004129
     ],
     [
-     32.539651,
-     31.070774
+     32.548036,
+     31.006457
     ],
     [
-     32.537763,
-     31.073377
+     32.54615,
+     31.008626
     ],
     [
-     32.534759,
-     31.075612
+     32.543148,
+     31.010488
     ],
     [
-     32.530845,
-     31.077327
+     32.539237,
+     31.011917
     ],
     [
-     32.526287,
-     31.078405
+     32.534682,
+     31.012816
     ],
     [
-     32.521396,
-     31.078773
+     32.529794,
+     31.013122
     ],
     [
-     32.516505,
-     31.078405
+     32.524906,
+     31.012816
     ],
     [
-     32.511947,
-     31.077327
+     32.520351,
+     31.011917
     ],
     [
-     32.508033,
-     31.075612
+     32.51644,
+     31.010488
     ],
     [
-     32.505029,
-     31.073377
+     32.513438,
+     31.008626
     ],
     [
-     32.503141,
-     31.070774
+     32.511552,
+     31.006457
     ],
     [
-     32.502497,
-     31.067981
+     32.510908,
+     31.004129
     ],
     [
-     32.503141,
-     31.065188
+     32.511552,
+     31.001801
     ],
     [
-     32.505029,
-     31.062585
+     32.513438,
+     30.999632
     ],
     [
-     32.508033,
-     31.06035
+     32.51644,
+     30.99777
     ],
     [
-     32.511947,
-     31.058635
+     32.520351,
+     30.996341
     ],
     [
-     32.516505,
-     31.057557
+     32.524906,
+     30.995442
     ],
     [
-     32.521396,
-     31.057189
+     32.529794,
+     30.995136
     ],
     [
-     32.526287,
-     31.057557
+     32.534682,
+     30.995442
     ],
     [
-     32.530845,
-     31.058635
+     32.539237,
+     30.996341
     ],
     [
-     32.534759,
-     31.06035
+     32.543148,
+     30.99777
     ],
     [
-     32.537763,
-     31.062585
+     32.54615,
+     30.999632
     ],
     [
-     32.539651,
-     31.065188
+     32.548036,
+     31.001801
     ]
    ],
    "conjectural": true
@@ -303,8 +294,8 @@
   {
    "id": "gaza",
    "title": "Gaza falls, the road opens",
-   "time": "Spring 525 BC",
-   "narrative": "Cambyses' army has come down the Levantine coast and taken Gaza after a long siege. Beyond it lies the waterless road across northern Sinai, which an Arab king has agreed to open to the Persians. Herodotus adds that the king also gave them troops. Everything that follows is a march of some 200 kilometres toward the eastern edge of the Delta.",
+   "time": "525 BC",
+   "narrative": "Cambyses' army has taken Gaza after a long siege, and the Gaza region serves as the headquarters of the expedition. Beyond it lies the desert road across northern Sinai, which an Arab king has agreed to open to the Persians. Herodotus adds that the king also gave them troops. At the end of the road lies Pelusium, on the eastern edge of the Delta.",
    "positions": {
     "p-army": {
      "at": [
@@ -323,7 +314,7 @@
       32.71873,
       31.066182
      ],
-     "text": "From Gaza, some 200 km",
+     "text": "Road from Gaza",
      "kind": "label",
      "conjectural": true
     }
@@ -340,7 +331,7 @@
    "id": "desert",
    "title": "Across the Sinai road",
    "time": "Spring 525 BC",
-   "narrative": "The Persians cross the desert with Arab help, keeping to the coastal strip where water could be found. Only a tight column could live off the few wells, so the army arrives in separate bodies. The Egyptians know the invasion is coming and Pharaoh Amasis has died about six months earlier, leaving his son Psamtik III to meet it.",
+   "narrative": "The Persians cross the desert under a treaty with the Arabs who held the land between Gaza and the Egyptian frontier, which gave the army enough water to reach the Nile. The Egyptians know the invasion is coming, and Pharaoh Amasis has died about six months earlier, leaving his son Psamtik III to meet it.",
    "positions": {
     "p-army": {
      "at": [
@@ -392,12 +383,12 @@
   {
    "id": "egypt",
    "title": "Psamtik gathers the Egyptians",
-   "time": "May 525 BC",
-   "narrative": "Psamtik III collects the army at the fork of the Nile and the sea road, and holds Pelusium, the fortress that guards the Delta's eastern door. Karian and Ionian mercenaries stand with the native troops. His Greek hopes failed: Polycrates of Samos sent forty triremes to the Persians, and the adviser Phanes of Halicarnassus had gone over to Cambyses.",
+   "time": "Spring 525 BC",
+   "narrative": "Psamtik III gathers the army and holds Pelusium, the fortress that guards the Delta's eastern door. Karian and Ionian mercenaries stand with the native troops. His hopes of Greek help failed: the Cypriot towns and Polycrates of Samos went over to the Persians, Herodotus says Polycrates sent them forty triremes, and the adviser Phanes of Halicarnassus had already joined Cambyses.",
    "positions": {
     "e-karian": {
      "at": [
-      32.532732,
+      32.547428,
       31.049995
      ],
      "facing": 90,
@@ -407,7 +398,7 @@
     },
     "e-egypt": {
      "at": [
-      32.532732,
+      32.547428,
       31.0428
      ],
      "facing": 90,
@@ -417,7 +408,7 @@
     },
     "e-guard": {
      "at": [
-      32.532732,
+      32.547428,
       31.035605
      ],
      "facing": 90,
@@ -445,8 +436,8 @@
   {
    "id": "arrival",
    "title": "The Persians deploy",
-   "time": "May 525 BC",
-   "narrative": "Cambyses brings his army out of the desert onto the plain east of the town. The Persian infantry and bowmen form the centre, with Arab and other allies to one side and cavalry on the flank. Ships from Samos and Cyprus serve with the fleet. Sources give no numbers for either army, so these blocks show relative weight only.",
+   "time": "Spring 525 BC",
+   "narrative": "Cambyses brings his army out of the desert onto the plain east of the town. No account records how large either army was or how it was drawn up; infantry in the centre with Arab allies and cavalry on the wings is a reconstruction. For the campaign Cambyses had built a navy with men and equipment from Phoenicia and Asia Minor.",
    "positions": {
     "p-army": {
      "state": "hidden"
@@ -505,12 +496,12 @@
   {
    "id": "contact",
    "title": "Contact on the plain",
-   "time": "May 525 BC",
-   "narrative": "The armies close. Herodotus gives hardly any detail, and the Wikipedia summary of Ctesias describes only a short struggle. The Persian line advances against the Egyptian centre while the allied fleet works the coast. The mercenaries on the Egyptian left are the first to feel the pressure.",
+   "time": "Spring 525 BC",
+   "narrative": "The armies close. Herodotus gives hardly any information about the fighting, and the struggle was short. Apart from a late tale about sacred animals, nothing is recorded of how the lines met.",
    "positions": {
     "p-arab": {
      "at": [
-      32.534232,
+      32.548925,
       31.033223
      ],
      "state": "engaged"
@@ -520,7 +511,7 @@
     },
     "p-inf": {
      "at": [
-      32.534229,
+      32.548924,
       31.0428
      ],
      "state": "engaged"
@@ -530,7 +521,7 @@
     },
     "p-cav": {
      "at": [
-      32.534225,
+      32.548922,
       31.052377
      ],
      "state": "engaged"
@@ -549,7 +540,7 @@
        31.033223
       ],
       [
-       32.534232,
+       32.548925,
        31.033223
       ]
      ]
@@ -563,7 +554,7 @@
        31.0428
       ],
       [
-       32.534229,
+       32.548924,
        31.0428
       ]
      ]
@@ -577,7 +568,7 @@
        31.052377
       ],
       [
-       32.534225,
+       32.548922,
        31.052377
       ]
      ]
@@ -586,8 +577,8 @@
    "notes": [
     {
      "at": [
-      32.537141,
-      31.0428
+      32.548162,
+      31.045048
      ],
      "text": "Fighting before Pelusium",
      "kind": "clash",
@@ -598,12 +589,12 @@
   {
    "id": "cats",
    "title": "The tale of the sacred animals",
-   "time": "May 525 BC",
-   "narrative": "Polyaenus, writing some seven centuries later, says Cambyses had cats and other sacred animals carried before his men, so that the Egyptians would not shoot. Herodotus does not mention this, and historians treat the story as a late legend. The map shows the fighting without it. The note marks where the tale would belong.",
+   "time": "Spring 525 BC",
+   "narrative": "Polyaenus, writing some seven centuries later, says Cambyses had cats and other sacred animals carried before his men, so that the Egyptians would not shoot, and Pelusium was stormed. He tells it as a legend and is the first to mention it; Herodotus says nothing of it.",
    "notes": [
     {
      "at": [
-      32.545538,
+      32.553935,
       31.048196
      ],
      "text": "Polyaenus' cats: late legend, not Herodotus",
@@ -615,34 +606,34 @@
   {
    "id": "rout",
    "title": "The Egyptian line breaks",
-   "time": "May 525 BC",
-   "narrative": "Ctesias reports 50,000 Egyptian dead against 7,000 Persians; both figures are likely exaggerated. Psamtik's troops gave way, and the retreat turned into a rout. The fugitives did not make a stand at the Pelusiac branch of the Nile but streamed southwest toward Memphis, the old capital.",
+   "time": "Spring 525 BC",
+   "narrative": "According to Ctesias, 50,000 Egyptians fell, while the whole Persian loss was 7,000; the worth of his history has been disputed in ancient and modern times. Psamtik's troops fled, and the retreat turned into a rout. The fugitives streamed southwest to Memphis, the old capital, and took shelter there.",
    "positions": {
     "e-karian": {
      "at": [
-      32.516986,
-      31.045498
+      32.521185,
+      31.038304
      ],
      "state": "routed",
-     "facing": 270,
+     "facing": 250,
      "conjectural": true
     },
     "e-egypt": {
      "at": [
-      32.516987,
-      31.038303
+      32.521187,
+      31.031109
      ],
      "state": "routed",
-     "facing": 270,
+     "facing": 250,
      "conjectural": true
     },
     "e-guard": {
      "at": [
-      32.516988,
-      31.031108
+      32.521189,
+      31.023914
      ],
      "state": "routed",
-     "facing": 270,
+     "facing": 250,
      "conjectural": true
     },
     "e-pelusium": {
@@ -653,22 +644,22 @@
     },
     "p-arab": {
      "at": [
-      32.521637,
-      31.029626
+      32.533182,
+      31.026028
      ],
      "state": "ready"
     },
     "p-inf": {
      "at": [
-      32.521633,
-      31.039203
+      32.533179,
+      31.035605
      ],
      "state": "ready"
     },
     "p-cav": {
      "at": [
-      32.521628,
-      31.04878
+      32.533176,
+      31.045182
      ],
      "state": "ready"
     }
@@ -679,12 +670,12 @@
      "type": "rout",
      "path": [
       [
-       32.532732,
+       32.547428,
        31.049995
       ],
       [
-       32.516986,
-       31.045498
+       32.521185,
+       31.038304
       ]
      ]
     },
@@ -693,12 +684,12 @@
      "type": "rout",
      "path": [
       [
-       32.532732,
+       32.547428,
        31.0428
       ],
       [
-       32.516987,
-       31.038303
+       32.521187,
+       31.031109
       ]
      ]
     },
@@ -707,12 +698,12 @@
      "type": "rout",
      "path": [
       [
-       32.532732,
+       32.547428,
        31.035605
       ],
       [
-       32.516988,
-       31.031108
+       32.521189,
+       31.023914
       ]
      ]
     },
@@ -721,12 +712,12 @@
      "type": "pursuit",
      "path": [
       [
-       32.534232,
+       32.548925,
        31.033223
       ],
       [
-       32.521637,
-       31.029626
+       32.533182,
+       31.026028
       ]
      ]
     },
@@ -735,12 +726,12 @@
      "type": "pursuit",
      "path": [
       [
-       32.534229,
+       32.548924,
        31.0428
       ],
       [
-       32.521633,
-       31.039203
+       32.533179,
+       31.035605
       ]
      ]
     },
@@ -749,12 +740,12 @@
      "type": "pursuit",
      "path": [
       [
-       32.534225,
+       32.548922,
        31.052377
       ],
       [
-       32.521628,
-       31.04878
+       32.533176,
+       31.045182
       ]
      ]
     }
@@ -762,8 +753,8 @@
    "notes": [
     {
      "at": [
-      32.517198,
-      31.032008
+      32.516148,
+      31.025713
      ],
      "text": "Rout toward Memphis",
      "kind": "label",
@@ -774,8 +765,8 @@
   {
    "id": "pelusium",
    "title": "Pelusium yields",
-   "time": "May 525 BC",
-   "narrative": "The garrison, cut off from the field army, probably surrendered at once. Herodotus later saw the plain still covered with bones and observed that Egyptian skulls were harder than Persian ones. The battle had cost Egypt its only army in the field, and the Delta lay open.",
+   "time": "Spring 525 BC",
+   "narrative": "Pelusium itself probably surrendered immediately after the battle, as Cambyses moved straight on to Memphis. Herodotus later saw the fields still strewn with bones and observed that Egyptian skulls were harder than Persian ones.",
    "positions": {
     "e-pelusium": {
      "state": "captured",
@@ -798,7 +789,7 @@
    "id": "memphis",
    "title": "On to Memphis",
    "time": "Summer 525 BC",
-   "narrative": "Cambyses follows the beaten army toward Memphis. Herodotus says a Persian herald sent by ship was killed by the defenders, and that Mytilenian crew died in the siege. Psamtik III was taken after the city fell and spared for a time. Egypt then became a satrapy, and Cambyses counted as pharaoh of the Twenty-seventh Dynasty.",
+   "narrative": "Cambyses follows the beaten army toward Memphis. Herodotus says the defenders killed a Persian herald sent by ship, with every man aboard. Two hundred Mytileneans are said to have been killed during the siege, and ten Egyptians died for each of them. Psamtik III was taken after the city fell and spared for a time. Egypt then became a satrapy, and Cambyses counted as pharaoh of the Twenty-seventh Dynasty.",
    "positions": {
     "p-inf": {
      "at": [
@@ -821,8 +812,8 @@
      "type": "march",
      "path": [
       [
-       32.521633,
-       31.039203
+       32.533179,
+       31.035605
       ],
       [
        32.445822,
@@ -835,8 +826,8 @@
      "type": "march",
      "path": [
       [
-       32.521628,
-       31.04878
+       32.533176,
+       31.045182
       ],
       [
        32.45107,

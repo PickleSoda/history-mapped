@@ -5,8 +5,8 @@ Orientation (reconstruction, conjectural): the Ottoman entrenched bridgehead cam
 west (Senta) bank, its back to the Tisza and facing west; the sultan, guns and baggage were on the
 east (Temesvar) bank. The Imperial army came round from the west/north-west through marsh, facing
 east, in a crescent: Starhemberg on the left (north) toward the bridge, Heister on the right
-(south), Vaudemont's infantry in the centre. The river line and bridge position are hand-drawn
-(places found no OSM Tisza line); the bridge sits near the modern Senta bridge only roughly.
+(south), Vaudemont's infantry in the centre. No OSM Tisza line was found; the river line is digitised
+from the basemap render through the OSM Senta bridge (20.0933, 45.9347). The 1697 bridge position is conjectural.
 Sources: Wikipedia, Battle of Zenta (Prelude, Battle: Opening manoeuvres, Ambush, Aftermath).
 """
 from pipeline.map_stories.geo import offset
@@ -15,9 +15,10 @@ from pipeline.map_stories.layout import Story, local_frame, facing_off
 ANCHOR = (20.098, 45.926)
 P = local_frame(ANCHOR)
 
-RIVER = [P(560, -3000), P(520, -1800), P(470, -700), P(450, 200), P(470, 900), P(520, 1900), P(600, 3000)]
-BRIDGE = P(460, 500)
-TRENCH = [P(-480, -900), P(-430, -300), P(-420, 400), P(-350, 900), P(150, 1050), P(420, 1000)]
+RIVER = [P(-420, 2600), P(-394, 2165), P(-394, 1580), P(-342, 962), P(-186, 475), P(-10, -46), P(185, -566), P(380, -1086),
+         P(594, -1671), P(740, -2100)]
+BRIDGE = P(-155, 380)
+TRENCH = [P(250, -800), P(-300, -850), P(-750, -450), P(-800, 250), P(-650, 750), P(-330, 900)]
 MARSH = [P(-2600, 600), P(-2000, 1400), P(-1200, 1700), P(-800, 1400), P(-1200, 800), P(-1900, 200), P(-2400, 0)]
 FORD_ROAD = [P(-3000, -2800), P(-2000, -1900), P(-900, -1200), P(-450, -600)]
 
@@ -27,8 +28,8 @@ def build() -> dict:
 
     st.step("march-north", "The sultan marches up the Tisza", "Early September 1697",
         """After crossing the Danube and razing the empty castle of Titel, Mustafa II led his host north along the right bank of the Tisza,
-        the last big river barrier before Transylvania. He ignored the advice to strike at Habsburg Petrovaradin instead. By the morning of
-        11 September the vanguard stood at the village of Zenta, where a bridge was to carry the army over to the far bank.""",
+        the last big river barrier before Transylvania. He ignored the advice to strike at Habsburg Petrovaradin instead. On the morning of
+        11 September the army reached the village of Zenta, where it was to cross the river by a bridge.""",
         light="day")
     st.put("o-army", at=P(100, -3200), facing=0, label="Ottoman army")
     st.put("i-army", at=P(-4200, -4500), facing=45, label="Imperial army", frame=False)
@@ -36,39 +37,39 @@ def build() -> dict:
     st.put("o-army", at=P(-300, -1500), facing=0, move="march")
     st.note(P(-600, -1900), "Ottoman column reaches Zenta", "label")
 
-    st.step("eugene-follows", "Eugene shadows the Ottomans", "Morning to afternoon, 11 September",
-        """Prince Eugene, named commander-in-chief in July, had gathered about fifty thousand men at Petrovaradin and then marched them south,
-        crossed the Tisza and moved upriver on the opposite side to the sultan. The Ottomans had no idea where he was. Serbian militia under Jovan
-        Popovic Tekelija watched them and reported that the crossing had begun; a captured pasha confirmed it.""",
+    st.step("eugene-follows", "Eugene shadows the Ottomans", "To 11 September",
+        """Prince Eugene, named commander-in-chief in July, had gathered about fifty thousand men at Petrovaradin and then followed the
+        Ottomans, who had no idea where he was. On 11 September, as they began to cross the Tisza, Jovan Popovic Tekelija, whose Serbian
+        militia was watching them, reported it to Eugene; a captured pasha was made to confirm it.""",
         light="day")
     st.put("i-serbs", at=P(-2800, -1800), facing=60, width=500, depth=60, shape="block", state="ready")
     st.put("i-army", at=P(-3000, -3300), facing=45, move="march")
     st.note(P(-2800, -1500), "Serb horse scout the crossing", "label", conjectural=True)
 
-    st.step("decision", "A courier, and Eugene's choice", "Afternoon",
-        """A courier from Vienna brought the emperor's order to act with extreme caution and avoid a general battle. Eugene knew that if he
-        waited, the Ottomans would be across the river by nightfall and out of reach. He chose to attack. Tekelija led the army over swamp and
-        bog to the rear of the Ottoman camp, after a forced march of about ten hours.""",
+    st.step("decision", "A courier, and Eugene's choice", "11 September",
+        """A courier from Vienna brought the emperor's order to act with extreme caution and not risk a general engagement. Not wanting to
+        let the Ottomans slip across the river under cover of night, Eugene carried on with his plan to attack. Tekelija led the army over
+        swamp and bog to the rear of the Ottoman camp, after a forced march of about ten hours.""",
         light="day")
     st.put("i-eugene", at=P(-3000, -1600), facing=70, conjectural=True)
     st.put("i-army", at=P(-2400, -300), facing=80, move="march", conjectural=True, label="Imperial army")
     st.put("i-serbs", at=P(-2200, 300), facing=80, move="march", conjectural=True)
 
     st.step("camp-on-the-bank", "The Ottomans split by the river", "About two hours before sunset",
-        """The sultan, his baggage and the heavy guns had already gone over to the eastern bank. Most of the infantry, with the grand vizier
-        Elmas Mehmed Pasha, was still on the western side, sheltering behind a ditch and trench line around the camp, with the crowded bridge at
-        their backs. Imre Thokoly's Kuruc cavalry and other horse stayed near the sultan. The arrival of the Imperial army on their rear,
+        """The sultan, his baggage and the artillery were already on the eastern bank, the Temesvar side. Most of the infantry, with the grand
+        vizier Elmas Mehmed Pasha, was still on the western side, sheltering behind a ditch and trench line around the camp, with the crowded
+        bridge at their backs. The Ottoman cavalry, commanded by Imre Thokoly, had already crossed. The arrival of the Imperial army on their rear,
         far sooner than anyone expected, stunned the camp.""",
         light="day")
     st.hide("i-army")
-    st.put("o-trench", at=P(-250, 0), facing=270, width=1500, depth=90, shape="block", state="ready", conjectural=True)
-    st.put("o-vizier", at=P(-100, 150), facing=270)
+    st.put("o-trench", at=P(-600, -50), facing=270, width=1000, depth=90, shape="block", state="ready", conjectural=True)
+    st.put("o-vizier", at=P(-600, 0), facing=270)
     st.pin("o-vizier", "o-trench")
     st.put("o-guns", at=P(900, -300), facing=270, width=400, depth=40, shape="line", state="ready", conjectural=True)
     st.put("o-cav", at=P(1100, 600), facing=270, width=700, depth=100, shape="block", state="ready", conjectural=True)
     st.put("o-sultan", at=P(1500, 100), facing=270, conjectural=True)
     st.put("o-bridge", at=BRIDGE, facing=90, width=140, depth=30, shape="block", state="ready", conjectural=True)
-    st.put("o-army", at=P(-250, 0), frame=False)
+    st.put("o-army", at=P(-600, 0), frame=False)
     st.hide("o-army")
     st.put("i-left", at=P(-2300, 1100), facing=90, width=900, depth=90, shape="block", state="ready", conjectural=True)
     st.put("i-centre", at=P(-2400, 0), facing=90, width=1300, depth=120, shape="block", state="ready", conjectural=True)
@@ -79,11 +80,10 @@ def build() -> dict:
     st.pin("i-eugene", "i-centre")
     st.note(P(-2400, 1550), "Marsh crossed in the final approach", "label", conjectural=True)
 
-    st.step("crescent", "The crescent forms", "Late afternoon",
+    st.step("crescent", "The crescent forms", "As the light began to fall",
         """With cavalry on both flanks and the infantry between them, the Imperial army shook out into a crescent and came on against
         the Ottoman defences from behind. Charles Thomas of Vaudemont led the attack on the front of the camp, Guido Starhemberg commanded
-        the left wing, and Sigbert Heister the right. The Ottoman infantry, caught half over a river with their back to it, had no time to
-        form any other front.""",
+        the left wing, and Sigbert Heister the right. The vigour of the assault threw the Ottomans into terror and confusion.""",
         light="day")
     st.put("i-left", at=P(-1500, 1100), facing=100, width=900, move="advance", conjectural=True)
     st.put("i-centre", at=P(-1500, 0), facing=90, move="advance")
@@ -91,71 +91,73 @@ def build() -> dict:
     st.put("i-guns", at=P(-1400, 200), facing=90, move="advance")
     st.put("i-serbs", at=P(-1700, 1700), facing=100, move="advance")
     st.put("o-trench", facing=270, state="engaged")
-    st.note(P(-900, 100), "Ottoman camp wakes to the attack", "event")
+    st.note(P(-1050, 100), "Assault on the camp from the rear", "event")
 
     st.step("assault", "Vaudemont storms the trenches", "Early evening",
-        """The Imperial centre closed with the camp and fought through the ditch in hand-to-hand combat. Eugene's guns, which were
-        better served than those of the Ottomans, tore into the defenders at close range. The trench line was broken in front of the centre.
-        The Ottomans had never expected to fight in the open with the river at their back.""",
+        """The Imperial centre closed with the camp and fought through the ditch at close quarters. The trench line surrounding the camp
+        was broken in front of the centre.""",
         light="dusk")
     st.put("i-centre", facing_off(st.pl("o-trench"), depth=120, gap=3), move="attack", state="engaged")
     st.put("o-trench", state="engaged")
-    st.put("i-guns", at=P(-800, 200), move="fire", state="engaged")
-    st.fire("i-guns", st.at("o-trench"), "close-range fire")
-    st.note(P(-420, 50), "Ditch and trench broken", "clash")
+    st.put("i-guns", at=P(-1100, 150), move="advance")
+    st.note(P(-780, 50), "Ditch and trench broken", "clash")
 
     st.step("starhemberg", "Starhemberg reaches the bridge", "Dusk",
-        """On the left wing Starhemberg's dragoons dismounted at the moat and, with the cavalry pushing on around the camp's flank,
-        got between the Ottoman left and the bridge. The garrison was pressed back onto the river with the only way across blocked, and the
-        wing on the right pushed along the southern side of the camp.""",
+        """On the left wing Starhemberg's troops penetrated between the Ottoman left and the bridge, trapping the Ottomans there against
+        the river. His dragoons dismounted, went forward to the moat round the camp and soon broke through the Ottoman line of defence.""",
         light="dusk")
-    st.put("i-left", at=P(-250, 1050), facing=110, move="flank", state="engaged", conjectural=True)
-    st.put("i-right", at=P(-300, -900), facing=70, move="flank", state="engaged", conjectural=True)
+    st.put("i-left", at=P(-540, 700), facing=165, width=350, move="flank", state="engaged", conjectural=True)
+    st.put("i-right", at=P(-650, -750), facing=45, move="attack", state="engaged", conjectural=True)
     st.put("o-cav", state="ready")
-    st.put("o-trench", at=P(-120, 0), facing=270, width=1300, state="wavering")
-    st.note(P(150, 800), "Dragoons dismount and cut off the bridge", "clash", conjectural=True)
+    st.put("o-trench", at=P(-480, -100), facing=270, width=900, state="wavering")
+    st.note(P(-700, 900), "Dragoons dismount at the moat", "clash", conjectural=True)
 
     st.step("bridge", "Panic on the bridge", "Dusk",
-        """Behind the broken trenches the Ottoman troops fled in confusion toward the single bridge. It was overcrowded and under fire from
-        the Imperial guns, and it collapsed. Thousands of men fell into the Tisza and drowned, and the artillery kept firing into those trying
-        to escape along the bank. Mutinous janissaries killed the grand vizier on the field.""",
+        """The Ottoman troops behind the entrenchments fell back in confusion to the bridge, which was overcrowded and heavily bombarded,
+        and it soon collapsed. Thousands fell into the Tisza, and the Austrian artillery devastated the survivors as they tried to escape.
+        Mutinous janissaries killed the grand vizier on the field.""",
         light="dusk")
-    st.put("o-trench", at=P(300, 450), facing=90, width=500, depth=200, move="rout", state="routed")
+    st.put("o-trench", at=P(-360, 300), facing=90, width=360, depth=150, move="rout", state="routed")
     st.put("o-bridge", state="destroyed")
     st.put("o-vizier", state="killed")
-    st.put("i-centre", at=P(-150, 100), state="engaged", move="pursuit")
-    st.put("i-left", at=P(250, 800), facing=100, state="engaged", move="attack")
-    st.put("i-right", at=P(150, -700), facing=80, state="engaged", move="attack")
-    st.note(P(470, 520), "Bridge collapses under the press", "death")
+    st.put("i-centre", at=P(-600, -80), state="engaged", move="pursuit")
+    st.put("i-left", at=P(-520, 740), facing=165, state="engaged", move="attack")
+    st.put("i-right", at=P(-250, -550), facing=45, state="engaged", move="attack")
+    st.put("i-guns", state="engaged")
+    st.fire("i-guns", BRIDGE, "bombarding the bridge")
+    st.note(P(-100, 440), "Bridge collapses under the press", "death")
 
     st.step("sultan-flees", "The sultan rides away", "Night",
-        """From the eastern bank, Mustafa II watched his army die. After ordering the rest of the troops to hold the bridge he gave up the
-        field and rode for Temesvar with a small cavalry escort and the Sheikh-ul-Islam Feyzullah Efendi, taking only what the horses could
-        carry. The Ottoman army broke up. Some modern estimates put the dead, wounded and drowned as high as 30,000, while some Ottoman
-        chronicles speak of 7,000 to 8,000.""",
+        """From the eastern bank Mustafa II watched helplessly. After ordering the rest of the troops to hold the bridge he gave up the
+        field and rode for Temesvar with a cavalry escort and the Sheikh-ul-Islam Feyzullah Efendi, taking only what the horses could
+        carry. The Ottoman army was scattered. Some modern historians put the Ottoman killed, wounded and drowned as high as 30,000, while
+        some Ottoman chronicles give losses of 7,000 to 8,000.""",
         light="night")
-    st.put("o-sultan", at=P(2600, 2400), facing=45, move="retreat", conjectural=True)
-    st.put("o-cav", at=P(2300, 2000), facing=45, move="retreat", state="wavering", conjectural=True)
-    st.put("o-guns", state="captured", by="i")
-    st.put("i-left", at=P(450, 900), state="ready")
+    st.put("o-sultan", at=P(3600, -350), facing=105, move="retreat", conjectural=True)
+    st.put("o-cav", at=P(3200, -100), facing=105, move="retreat", state="wavering", conjectural=True)
+    st.put("i-left", at=P(-560, 760), state="ready")
     st.put("i-centre", state="ready")
-    st.put("i-right", at=P(300, -500), state="ready")
+    st.put("i-right", at=P(-200, -620), state="ready")
+    st.put("i-guns", state="ready")
     st.put("o-trench", state="destroyed")
-    st.note(P(1800, 1400), "Escape toward Temesvar", "event")
+    st.note(P(2500, 250), "Escape toward Temesvar", "event")
 
-    st.step("spoils", "The camp and the seal", "12 September and after",
+    st.step("spoils", "The camp and the seal", "After the battle",
         """Crossing to the far bank, the Imperial troops found that the sultan had abandoned 87 cannon, some 9,000 baggage carts, 6,000
         camels and 15,000 oxen. They also took the treasury chest, said to hold three million piastres, and the state seal of the sultan,
-        the first time an enemy had ever seized it. The Holy League reported only 429 killed and 1,598 wounded. Eugene brought the trophies to
-        the emperor in person.""",
+        the first time an enemy had ever seized it. The Holy League reported only 429 killed and 1,598 wounded; the great difference in
+        losses was partly due to the Imperial army's tactical superiority and to its cannon, which the Austrians, unlike the Ottomans, had
+        greatly improved. Eugene
+        brought the trophies to the emperor in person.""",
         light="day")
+    st.put("o-guns", state="captured", by="i")
     st.put("o-baggage", at=P(1300, 100), facing=270, width=500, depth=80, shape="block", state="captured", by="i", conjectural=True)
     st.put("i-centre", at=P(1000, 150), facing=90, move="advance")
     st.note(P(1300, 350), "Treasury and state seal captured", "capture")
 
     st.step("aftermath", "Karlowitz and the road to peace", "October 1697 - January 1699",
-        """Eugene used his freedom of action to raid Ottoman Bosnia: on 22 October Sarajevo was taken after its people killed the messengers
-        sent to ask for surrender, then looted and burned. The defeat was one of the worst the Ottomans suffered and it pushed both sides to
+        """Eugene used his freedom of action to raid Ottoman Bosnia with six thousand cavalry: Sarajevo was captured on 22 October and,
+        after the Ottomans killed the messengers sent to ask them to surrender, plundered and burned to the ground. The defeat was one of the worst the Ottomans suffered and it pushed both sides to
         negotiate at Sremski Karlovci. By the Treaty of Karlowitz, signed on 26 January 1699, the Habsburgs gained Hungary except the Banat of
         Temesvar, with Transylvania, Croatia and most of Slavonia. The Sava became the Ottoman northern limit.""",
         light="day")
@@ -165,16 +167,20 @@ def build() -> dict:
         title="Battle of Zenta", date_label="11 September 1697", year=1697,
         intro="""On 11 September 1697 an Imperial army under Prince Eugene of Savoy caught the Ottoman army of Sultan Mustafa II as it was
         crossing the Tisza near Zenta, in Hungary and now Senta in Serbia. The sultan had marched north from Belgrade to retake Hungary and was
-        shifting across the river by a single bridge. Eugene, outnumbered by the Ottomans on most counts but well supplied with guns, made a ten-hour
-        forced march round through the marshes to strike the entrenched camp from behind two hours before sunset. The fight lasted into
-        the night: the bridge collapsed, the grand vizier died, and the sultan fled.""",
-        outcome="""A crushing Holy League victory. The Ottoman army was scattered and its treasury, guns and state seal captured; the Imperials
-        lost 429 killed and 1,598 wounded. The defeat led to the Treaty of Karlowitz in 1699.""",
-        uncertainty="""The sources give the date, the sequence and the losses, but the exact placing of units on the field is reconstructed.
-        The Tisza line, the bridge and the camp trench are hand-drawn from the narrative and the battle's coordinates, because no river
-        geometry was found for that stretch. The side from which Eugene approached, the width of each formation and the positions of the Ottoman
-        guns and cavalry on the east bank are conjectural. Casualty figures vary widely: modern estimates of Ottoman losses reach
-        30,000, while some Ottoman chronicles give 7,000 to 8,000.""",
+        moving his army over the river by a bridge. Eugene, with a numerically inferior force, made a ten-hour forced march round through
+        the marshes to strike the entrenched camp from behind two hours before sunset. By nightfall the battle was won: the bridge collapsed,
+        the grand vizier was killed, and the sultan fled.""",
+        outcome="""A decisive Holy League victory. The Ottoman army was scattered and its treasury, guns and state seal captured; Holy League
+        reports gave its own losses as 429 killed and 1,598 wounded. The defeat led to the Treaty of Karlowitz in 1699.""",
+        uncertainty="""The date and the sequence of the attack are well recorded, but the exact positions of the bridge, the camp trench and
+        each formation are reconstructed, as are the places of the Ottoman guns and cavalry on the east bank. Accounts of Eugene's approach
+        differ: one has him march south from Petrovaradin, cross the Tisza and head upriver along the east bank, yet his attack fell on the rear of the Ottoman camp on the
+        bank opposite the Temesvar side; another places his forces at Szenttamas and Becej when Tekelija brought word that the Ottomans were
+        preparing to cross the Tisza and leave Backa. The figures differ too. Holy League losses are given as 429 killed and 1,598 wounded,
+        and as only 429 casualties, both from Holy League reports; another account gives some 2,000 dead and wounded. Ottoman losses run
+        from 7,000 to 8,000 in some Ottoman chronicles to as high as 30,000 killed, wounded or drowned according to some modern historians;
+        other accounts give approximately 25,000 Turks killed, or 30,000 Ottoman soldiers dead. The sultan is said to have left 87 cannon on
+        the far bank; another account lists 100 pieces of heavy artillery among the Ottoman losses.""",
         sources=[{"title": "Battle of Zenta - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Zenta", "kind": "web"}],
         sides=[
             {"id": "i", "name": "Holy League (Habsburg army)", "color": "#1d4ed8",
@@ -185,14 +191,14 @@ def build() -> dict:
                  {"name": "Sigbert Heister", "wikidata": "Q113226", "role": "Right wing"},
                  {"name": "Charles Thomas of Vaudemont", "wikidata": "Q473543", "role": "Centre"},
                  {"name": "Jovan Popovic Tekelija", "wikidata": "Q16082543", "role": "Serbian Militia"}],
-             "strength": "c. 50,000 (34,000 foot, 16,000 horse, 60 guns)", "losses": "429 killed, 1,598 wounded"},
+             "strength": "c. 50,000 (34,000 foot, 16,000 horse, 60 guns)", "losses": "429 killed, 1,598 wounded (Holy League reports)"},
             {"id": "o", "name": "Ottoman Empire", "color": "#b91c1c",
              "polity": {"name": "Ottoman Empire", "wikidata": "Q12560"},
              "commanders": [
                  {"name": "Mustafa II", "wikidata": "Q199659", "role": "Sultan"},
                  {"name": "Elmas Mehmed Pasha", "wikidata": "Q3820141", "role": "Grand vizier, killed"},
                  {"name": "Imre Thokoly", "wikidata": "Q357151", "role": "Kuruc cavalry"}],
-             "strength": "50,000-100,000, about 200 guns", "losses": "7,000-30,000 by differing estimates"}],
+             "strength": "50,000-100,000, about 200 guns", "losses": "7,000-8,000 (some Ottoman chronicles) to as high as 30,000 killed, wounded or drowned (some modern historians)"}],
         units=[
             {"id": "i-army", "side": "i", "kind": "army", "label": "Imperial army", "strength": "c. 50,000"},
             {"id": "i-eugene", "side": "i", "kind": "commander", "label": "Prince Eugene"},

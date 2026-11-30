@@ -71,14 +71,17 @@ BLOCK_ATL = [(-75.9, 36.85), (-75.3, 36.1), (-75.2, 35.2), (-76.3, 34.4), (-77.6
              (-80.9, 30.4), (-80.1, 28.4), (-79.8, 26.7), (-79.9, 25.3), (-80.4, 24.5), (-81.8, 24.3)]
 BLOCK_GULF = [(-82.9, 24.4), (-83.3, 26.5), (-83.4, 28.0), (-83.7, 29.2), (-85.5, 29.3), (-87.2, 30.0), (-88.1, 30.0),
               (-89.2, 28.6), (-91.0, 28.7), (-94.5, 29.0)]
-FARRAGUT = [(-89.1, 28.6), (-89.4, 28.95), (-89.25, 29.15), (-89.45, 29.36), (-89.7, 29.7), NEW_ORLEANS]
+FARRAGUT = [(-89.1, 28.6), (-89.42, 28.93), (-89.32, 29.04), (-89.25, 29.15), (-89.36, 29.28), (-89.455, 29.357), (-89.76, 29.535),
+            (-89.85, 29.61), (-89.94, 29.646), (-89.98, 29.69), (-90.025, 29.748), (-90.0, 29.807), (-89.964, 29.878), (-89.97, 29.935),
+            NEW_ORLEANS]   # up the river past Forts Jackson and St Philip
 GRANT_1862 = [CAIRO, FORT_HENRY, FORT_DONELSON, (-88.1, 36.0), SHILOH]
 POTOMAC_SAIL = [(-77.04, 38.8), (-77.09, 38.7), (-77.28, 38.5), (-76.98, 38.25), (-76.5, 38.0), (-76.2, 37.6), (-76.25, 37.2), FORT_MONROE]
 PENINSULA = [FORT_MONROE, YORKTOWN, (-77.0, 37.45), (-77.25, 37.52)]
 LEE_1862 = [BULL_RUN_2, (-77.55, 39.1), (-77.41, 39.41), (-77.62, 39.45), ANTIETAM]
 LEE_1863 = [FREDERICKSBURG, (-77.99, 38.47), (-78.19, 38.92), WINCHESTER, (-77.82, 39.6), (-77.66, 39.94), GETTYSBURG]
 MEADE_1863 = [(-77.41, 39.41), (-77.2, 39.6), GETTYSBURG]
-GRANT_VICKSBURG = [MEMPHIS, (-90.59, 34.53), (-91.06, 33.41), VICKSBURG]
+GRANT_VICKSBURG = [MEMPHIS, (-90.59, 34.53), (-91.06, 33.41), (-91.12, 32.45), (-91.2, 32.05), (-91.157, 31.942), (-90.984, 31.961),
+                   (-90.423, 32.259), (-90.183, 32.3), (-90.56, 32.32), (-90.71, 32.35), VICKSBURG]  # Bruinsburg, Port Gibson, Raymond, Jackson
 SHERMAN_ATLANTA = [CHATTANOOGA, (-84.97, 34.77), (-84.95, 34.57), (-84.8, 34.17), (-84.55, 33.95), ATLANTA]
 HOOD_TN = [ATLANTA, (-85.3, 34.3), (-86.5, 34.6), (-87.68, 34.8), (-87.4, 35.5), FRANKLIN, NASHVILLE_BATTLE]
 MARCH_SEA = [ATLANTA, (-83.23, 33.08), (-81.95, 32.8), SAVANNAH]
@@ -150,13 +153,13 @@ def build() -> dict:
     # 1 ── Feb–Apr 1861
     st.step("sumter", "Secession and Fort Sumter", "February – April 1861", """
         South Carolina left the Union on 20 December 1860, and six cotton states followed in January and
-        February. On 4 February 1861 they formed the Confederate States of America and began seizing federal
+        February. In February 1861 they formed the Confederate States of America and began seizing federal
         forts. Fort Sumter in Charleston harbour, held by Major Robert Anderson's garrison, was the test.
         Lincoln chose to send food and no ammunition, and Jefferson Davis ordered Beauregard to take the fort
         first. The first of some 4,000 shells fell at 4:30 on 12 April, and the fort surrendered the next day.
         Lincoln called for 75,000 militia on 15 April; four slave-holding border states stayed in the Union.""",
         date=when(1861, 2, end=(1861, 4)), camera={"center": [-84.0, 34.5], "zoom": 4.4},
-        entities=polities("blockade and mobilisation to follow", "formed 4 February 1861 at Montgomery")
+        entities=polities("blockade and mobilisation to follow", "formed February 1861; first capital Montgomery")
         + [ent("Battle of Fort Sumter", "Q543165", role="12-13 April 1861"), ent("Abraham Lincoln", "Q91", role="president, from March 1861"),
            ent("Jefferson Davis", "Q162269", role="president of the Confederacy"), ent("P. G. T. Beauregard", "Q313976", role="ordered to take the fort"),
            ent("Montgomery", "Q29364", role="first Confederate capital")])
@@ -208,12 +211,14 @@ def build() -> dict:
 
     # 4 ── Feb–Apr 1862
     st.step("tennessee", "Forts Henry and Donelson, and Shiloh", "February – April 1862", """
-        Ulysses Grant and the river gunboats opened the war in the West. Fort Henry on the Tennessee fell on
-        6 February 1862 and Fort Donelson on the Cumberland between 11 and 16 February, earning Grant the
+        Ulysses Grant and the river gunboats won the Union's first important victories in the West. Fort Henry on
+        the Tennessee fell on 6 February 1862 and Fort Donelson on the Cumberland, after a battle from 11 February,
+        surrendered on 16 February, earning Grant the
         name Unconditional Surrender. Nashville and central Tennessee fell to the Union and the Confederates
         gave up Columbus, Kentucky, the Gibraltar of the West. On 6 April Albert Sidney Johnston surprised
         Grant's camp near Shiloh and drove him back to the river; reinforced overnight, Grant counterattacked
-        and won. Johnston was killed, and the bloodshed shocked both sides.""",
+        and won. Johnston was killed, and the battle's nearly 24,000 casualties made it the costliest of the
+        war to that point.""",
         date=when(1862, 2, end=(1862, 4)), camera={"center": [-88.0, 36.0], "zoom": 6.0},
         entities=polities() + [ent("Ulysses S. Grant", "Q34836", role="Union commander in the West"), ent("Battle of Fort Henry", "Q1366089", role="6 February 1862"),
                                ent("Battle of Fort Donelson", "Q601359", role="11-16 February 1862"), ent("Battle of Shiloh", "Q943277", role="6-7 April 1862"),
@@ -264,12 +269,13 @@ def build() -> dict:
 
     # 6 ── Apr–Jun 1862
     st.step("new-orleans", "New Orleans and the Mississippi", "April – June 1862", """
-        The Anaconda Plan needed the Mississippi. Between 25 April and 1 May 1862 David Farragut's squadron
-        fought past Forts Jackson and St Philip below New Orleans, and the Confederates abandoned the South's
-        largest city, which had expected an attack from the north. Upriver the Union took Island No. 10 and New
-        Madrid, and Memphis fell on 6 June. By summer the river was open from Cairo to the Tennessee line and
-        from the Gulf to Baton Rouge. Only the fortress city of Vicksburg, Mississippi, stood between the
-        two Union holds.""",
+        The Anaconda Plan needed the Mississippi. From 18 April 1862 David Farragut's squadron bombarded and
+        then fought its way past Forts Jackson and St Philip below New Orleans, getting thirteen ships upriver on
+        24 April. The Confederates abandoned the South's largest city, and between 25 April and 1 May the Union
+        took it unopposed; many Confederate generals had expected an attack from the north. Upriver the Union took
+        Island No. 10 and New Madrid, and Memphis fell on 6 June, opening the river to Union traffic down to the
+        southern border of Tennessee. Confederate-held Vicksburg, Mississippi, was still enough to keep the
+        Union from controlling the whole river.""",
         date=when(1862, 4, end=(1862, 6)), camera={"center": [-90.0, 32.5], "zoom": 5.6},
         entities=polities() + [ent("Capture of New Orleans", "Q2700708", role="25 April - 1 May 1862"), ent("David Farragut", "Q315607", role="Union admiral"),
                                ent("New Orleans", "Q34404", role="largest Confederate city"), ent("Memphis", "Q16563", role="fell 6 June 1862")])
@@ -284,7 +290,7 @@ def build() -> dict:
     st.state("union-held", area=U_RIVER_62)
     st.state("grant-1862", active=False)
     st.put("farragut", start=offset((-89.1, 28.6), east=0, north=-8_000), move="sail", via=FARRAGUT[1:-1], at=offset(NEW_ORLEANS, east=-6_000, north=-5_000),
-           mlabel="past the forts, 25 April")
+           mlabel="past the forts, 24 April")
     conj()
     st.hide("army-potomac")
     st.hide("confed-va")
@@ -320,8 +326,8 @@ def build() -> dict:
         Five days after Antietam Lincoln issued the preliminary Emancipation Proclamation, and it took effect
         on 1 January 1863, making the war a war against slavery. In the West, Braxton Bragg's second invasion
         of Kentucky took Frankfort and ended at Perryville on 8 October, and he was narrowly beaten at Stones
-        River over the new year. In Virginia Ambrose Burnside, who replaced McClellan, lost over 12,000 men in
-        hopeless frontal assaults on Marye's Heights at Fredericksburg on 13 December. Joseph Hooker took
+        River over the new year. In Virginia Ambrose Burnside, who replaced McClellan, had over 12,000 men killed
+        or wounded in futile frontal assaults on Marye's Heights at Fredericksburg on 13 December. Joseph Hooker took
         over the Army of the Potomac.""",
         date=when(1862, 9, end=(1863, 1)), camera={"center": [-82.0, 37.5], "zoom": 5.4},
         entities=polities() + [ent("Emancipation Proclamation", "Q391358", role="22 September 1862; in force 1 January 1863"), ent("Battle of Perryville", "Q1631029", role="8 October 1862"),
@@ -340,7 +346,7 @@ def build() -> dict:
     st.put("confed-west", start=offset(CHATTANOOGA, east=-3_000, north=3_000), move="march", via=[(-85.2, 36.0), FRANKFORT, PERRYVILLE, (-85.0, 36.6)], at=offset(STONES_RIVER, east=3_000, north=-4_000),
            mlabel="Bragg: Kentucky, then Stones River")
     conj()
-    st.put("army-cumberland", start=offset(LOUISVILLE, east=0, north=-5_000), move="march", via=[(-85.6, 37.4), PERRYVILLE], at=offset(NASHVILLE, east=10_000, north=-6_000),
+    st.put("army-cumberland", start=offset(LOUISVILLE, east=0, north=-5_000), move="march", via=[(-85.6, 37.4), PERRYVILLE, NASHVILLE], at=offset(STONES_RIVER, east=-6_000, north=5_000),
            mlabel="Buell, then Rosecrans")
     conj()
     st.hide("union-west")
@@ -350,10 +356,11 @@ def build() -> dict:
     st.step("chancellorsville", "Chancellorsville", "30 April – 6 May 1863", """
         Joseph Hooker, with more than twice Lee's strength, crossed the Rappahannock in the spring of 1863 but
         was outfought at Chancellorsville. Lee took the risk of dividing his army, and Stonewall Jackson's flank
-        march fell on the Union right. On 3 May the fiercest fighting, the second bloodiest day of the war,
+        march routed the Union XI Corps. On 3 May the fiercest fighting, the second bloodiest day of the war,
         forced the Union back. Jackson was shot by his own men and died of pneumonia; Lee said that he had
         lost his right arm. John Sedgwick took Marye's Heights in the Second Battle of Fredericksburg but was
-        delayed at Salem Church. Lee's reputation, and his army's confidence, stood at their height.""",
+        delayed at Salem Church. Flush with victory, Lee reorganized his army and a month later began the
+        Gettysburg campaign.""",
         date=when(1863, 4, 30, end=(1863, 5, 6)), camera={"center": [-77.5, 38.3], "zoom": 7.6},
         entities=polities() + [ent("Battle of Chancellorsville", "Q745979", role="30 April - 6 May 1863"), ent("Joseph Hooker", "Q315597", role="Union commander"),
                                ent("Stonewall Jackson", "Q216124", role="mortally wounded by friendly fire"), ent("Robert E. Lee", "Q165557", role="divided his army and won")])
@@ -418,7 +425,7 @@ def build() -> dict:
     # 12 ── Sep–Nov 1863
     st.step("chattanooga", "Chickamauga and Chattanooga", "September – November 1863", """
         William Rosecrans manoeuvred Bragg out of Chattanooga in early September, but at Chickamauga on
-        19-20 September the Confederates won the biggest Union defeat in the West and besieged the army in the
+        19-20 September the Confederates inflicted the most significant Union defeat in the West and besieged the army in the
         town. Grant was given the whole western command, replaced Rosecrans with George Thomas and opened
         a supply line, and reinforcements came east from Mississippi and west from Virginia. On 23 November
         the Army of the Cumberland seized Orchard Knob while Sherman's troops moved against Missionary Ridge.
@@ -473,12 +480,12 @@ def build() -> dict:
 
     # 14 ── May–Sep 1864
     st.step("atlanta", "Sherman takes Atlanta", "May – September 1864", """
-        Sherman set out from Chattanooga in May with Grant's blessing to destroy the Confederate army in
-        Georgia. Joseph Johnston fell back toward Atlanta before successive flanking moves, and in July
+        Sherman set out from Chattanooga in May under Grant's plan, with the mission of defeating Joseph
+        Johnston's army and capturing Atlanta. Johnston fell back toward Atlanta before successive flanking moves, and in July
         Jefferson Davis, impatient, replaced him with the more aggressive John Bell Hood. Hood attacked
         Sherman's army several times in costly frontal assaults, and was eventually besieged in Atlanta,
-        which fell on 2 September 1864. The victory, coming when the Union cause looked grim, helped assure
-        Lincoln's re-election in November.""",
+        which fell on 2 September 1864. The capture lifted Union morale and helped assure Lincoln's
+        re-election over McClellan later that year.""",
         date=when(1864, 5, 7, end=(1864, 9, 2)), camera={"center": [-84.8, 34.3], "zoom": 6.8},
         entities=polities() + [ent("Atlanta campaign", "Q756118", role="7 May - 2 September 1864"), ent("William Tecumseh Sherman", "Q188936", role="Union commander"),
                                ent("Joseph E. Johnston", "Q439669", role="replaced in July"), ent("John Bell Hood", "Q553533", role="Confederate commander at Atlanta"),
@@ -497,12 +504,12 @@ def build() -> dict:
 
     # 15 ── Jun 1864 – Mar 1865
     st.step("petersburg", "Petersburg and the Valley", "June 1864 – March 1865", """
-        Grant crossed the James and besieged Petersburg from 9 June, and for nine months the armies faced one
-        another across trenches that grew to over thirty miles, from the east of Richmond round to the south of
-        Petersburg. It foreshadowed the First World War. Meanwhile in the Shenandoah Valley, Franz Sigel was
+        The campaign for Petersburg opened on 9 June. Once across the James, Grant assaulted the city without
+        success and then dug in, and for nine months the armies faced one another across trenches that grew to
+        over thirty miles, from the east of Richmond round to the south of Petersburg. It foreshadowed the First World War. Meanwhile in the Shenandoah Valley, Franz Sigel was
         beaten at New Market in May, then Philip Sheridan beat Jubal Early at Winchester on 19 September
-        and again at Cedar Creek, and destroyed the Valley's farms that winter. Lee's supply lines and his army
-        shrank, while Grant's grew.""",
+        and again, decisively, at Cedar Creek, and destroyed the Valley's farms that winter. Lee's army, thinned
+        by desertion and casualties, became much smaller than Grant's.""",
         date=when(1864, 6, 9, end=(1865, 3, 25)), camera={"center": [-77.8, 38.3], "zoom": 6.8},
         entities=polities() + [ent("Siege of Petersburg", "Q815195", role="9 June 1864 - 25 March 1865"), ent("Petersburg", "Q511964", role="rail hub supplying Richmond"),
                                ent("Philip Sheridan", "Q355452", role="Valley campaign"), ent("Battle of Opequon", "Q1626179", role="Third Winchester, 19 September 1864")])
@@ -518,7 +525,7 @@ def build() -> dict:
     st.put("sheridan", start=offset(WASHINGTON, east=-30_000, north=0), move="advance", via=[(-77.7, 39.0)], at=offset(WINCHESTER, east=0, north=8_000), mlabel="Sheridan in the Valley")
     conj()
     st.put("early", at=offset(WINCHESTER, east=-2_000, north=-8_000), state="routed", mlabel="Early")
-    st.note(offset(OPEQUON, east=45_000, north=25_000), "Cedar Creek ends the Valley campaign", "clash")
+    st.note(offset(OPEQUON, east=45_000, north=25_000), "Cedar Creek: Early decisively beaten", "clash")
 
     # 16 ── Nov 1864 – Apr 1865
     st.step("march-to-sea", "The March to the Sea and the Carolinas", "November 1864 – April 1865", """
@@ -526,8 +533,8 @@ def build() -> dict:
         about a fifth of Georgia's farms and meeting no major battle; thousands of freed slaves followed him. He
         reached Savannah in December, then turned north through the Carolinas. Meanwhile Hood marched into
         Tennessee, was beaten by John Schofield at Franklin and wrecked by George Thomas at Nashville on
-        15-16 December. The Union now held all of the Confederacy's heartland: Lee in Virginia was cut off from
-        the rest of the South.""",
+        15-16 December, ending large-scale fighting west of the coastal states. Sherman's turn north through
+        the Carolinas brought him toward Lee's Virginia lines from the south.""",
         date=when(1864, 11, 15, end=(1865, 4, 26)), camera={"center": [-83.0, 34.5], "zoom": 5.6},
         entities=polities() + [ent("Sherman's March to the Sea", "Q1052780", role="15 November - 21 December 1864"), ent("Carolinas Campaign", "Q886842", role="January - April 1865"),
                                ent("Battle of Nashville", "Q1752689", role="15-16 December 1864"), ent("Savannah", "Q83813", role="reached December 1864"),
@@ -553,8 +560,8 @@ def build() -> dict:
 
     # 17 ── Apr–Jun 1865
     st.step("appomattox", "Appomattox and the end of the war", "April – June 1865", """
-        The Union broke the last Confederate lines at Five Forks on 1 April, and Lee left Petersburg and Richmond
-        and tried to reach supplies at Appomattox Station. Grant got in front of him, and on 9 April Lee
+        The Confederates were beaten at Five Forks on 1 April and the Union broke through at Petersburg the next
+        day; that night Lee pulled out of Petersburg and Richmond and tried to reach supplies at Appomattox Station. Grant got in front of him, and on 9 April Lee
         surrendered the Army of Northern Virginia at the McLean House. Lincoln was shot on 14 April and died
         next morning. On 26 April Johnston surrendered nearly 90,000 men near Durham, the war's largest
         surrender, and the Trans-Mississippi command gave up on 26 May, which is often cited as the effective
@@ -678,22 +685,27 @@ def build() -> dict:
             "of 1865, after Lee's surrender at Appomattox. Eleven Southern states had left the Union to defend a society built on "
             "slavery and had formed the Confederate States of America; the Union fought to bring them back, and from 1863 also to "
             "end slavery. Strategy was a mix of blockade, river war and set-piece battles. The Union closed the ports, took the "
-            "Mississippi, split the Confederacy at Chattanooga and Atlanta, and under Grant wore down Lee in Virginia. This map "
+            "Mississippi and so split the Confederacy in two, broke through at Chattanooga into Georgia, and under Grant wore down "
+            "Lee in Virginia. This map "
             "follows the war in seventeen steps: the armies' marches, the great battles, the blockade, and the Union-held ground "
-            "spreading across the South. Roughly 620,000 men died on both sides, the bloodiest war in American history. The routes "
-            "and shaded areas are reconstructions."
+            "spreading across the South. An estimated 698,000 soldiers died, by a 2024 recalculation from census records, making it "
+            "the deadliest war in American history. The routes and shaded areas are reconstructions."
         ),
-        outcome="The Union won. The Confederacy dissolved, slavery was ended and the seceded states returned to the United States; about 620,000 soldiers died.",
+        outcome="The Union won. The Confederacy dissolved, slavery was ended and the seceded states returned to the United States; an estimated 698,000 soldiers died.",
         uncertainty=(
-            "Army routes are reconstructions: waypoints between named places (Chesapeake, Potomac, the Valley, Georgia and "
-            "Carolina roads, Hood's march to Tennessee) are schematic, as are the blockade cordon and the water routes of Farragut "
-            "and McClellan. The shaded Union-held ground is a hull drawn round named towns, not a border; in practice the "
-            "line was ragged, guerrilla war continued in Missouri and Kentucky, and raiders ranged beyond it. Sherman's and "
-            "Sheridan's swaths are likewise hulls. The Seven Days, Wilderness and the Valley battles have no single point and are "
-            "shown by routes only. Casualty and strength figures vary by source: the article gives 698,000 Union troops at peak "
-            "and 2,200,000 in all, against 360,000 at peak and 750,000-1,000,000 in all for the Confederacy. Unit positions are placed "
-            "by the narrative, not by order of battle. Wikidata's date for Appomattox as the end differs from the 26 May surrender "
-            "that many historians cite."
+            "Army routes, the blockade cordon and the water routes of Farragut and McClellan are schematic between named "
+            "places. The shaded Union-held ground and Sherman's and Sheridan's swaths are hulls drawn round named towns, not "
+            "borders; in practice the line was ragged, and guerrilla war went on behind it in Missouri. The Seven Days, "
+            "Wilderness and the Valley battles have no single point and are shown by routes only. Soldier deaths were "
+            "estimated at 620,000 in the 19th century, at about 750,000 and possibly as high as 850,000 from a 1% census "
+            "sample in 2011, and at 698,000 in 2024 from the full census records. Neither side counted civilian deaths; "
+            "Jim Downs states that tens of thousands to hundreds of thousands of slaves died during the war from "
+            "disease, starvation or exposure, and that counting them would take the toll above 1 million. Strength figures "
+            "are given as 698,000 Union troops at peak and 2,200,000 in all, against 360,000 at peak and 750,000-1,000,000 in "
+            "all for the Confederacy. The Confederacy is dated both to 4 February 1861, when the seceded states agreed to form "
+            "it, and to 8 February. Unit positions are placed by the narrative, not by order of battle. Lee's surrender on "
+            "9 April 1865 set the end in motion, but 26 May, when the Trans-Mississippi forces surrendered, is often cited by "
+            "contemporaries and historians as the effective end; legally the war ended on 20 August 1866."
         ),
         legend=[
             {"swatch": "#1d4ed8", "label": "Union route or force", "style": "line"},

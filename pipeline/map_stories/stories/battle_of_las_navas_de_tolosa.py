@@ -25,12 +25,12 @@ CJ = dict(conjectural=True)
 def build() -> dict:
     st = Story()
 
-    st.step("march-south", "The crusade marches on the Almohads", "May to early July 1212",
+    st.step("march-south", "The crusade marches on the Almohads", "May to July 1212",
             """After gathering at Toledo in May 1212, the Castilian host, with the Aragonese and Navarrese kings,
             the military orders, Portuguese militia and foreign crusaders, moved south in mid-June. On the way they
             took Malagon, Calatrava, Alarcos, Caracuel, Benavente and Piedrabuena. Foreign knights quarrelled with
-            Alfonso VIII over his mild terms for the defeated. Beyond the Sierra Morena the Almohad caliph
-            Muhammad al-Nasir waited with a far larger army. The marker shows the host north of the pass.""")
+            Alfonso VIII over his mild treatment of the Muslims and Jews defeated at Malagon and Calatrava. Beyond
+            the mountain range of the Sierra Morena lay the camp of the Almohad caliph Muhammad al-Nasir.""")
     st.put("c-army", at=P(8500, 9500), facing=215, width=300, depth=120, state="ready", frame=True, **CJ)
     st.put("a-camp", at=P(0, -1900), facing=0, width=500, depth=250, state="ready", **CJ)
     st.put("a-main", at=P(0, -1000), facing=0, width=1500, depth=50, state="ready", **CJ)
@@ -39,20 +39,22 @@ def build() -> dict:
     st.put("a-caliph", at=P(0, -1900), facing=0, state="ready", **CJ)
     st.pin("a-caliph", "a-camp")
 
-    st.step("pass", "Over the Sierra Morena", "Early July 1212",
-            """The Almohads held the mountain line, so a direct approach would have been costly. Alfonso VIII's army
-            instead crossed the range through the Despenaperros pass, led by a local shepherd, Martin Alhaja, who
-            knew the paths. He was later rewarded with the hereditary title Cabeza de Vaca. The Christians came
-            down onto the plateau close to the Almohad camp and found it unprepared for them.""")
+    st.step("pass", "Over the Sierra Morena", "July 1212, before the battle",
+            """The mountain range shielded the Almohad camp. Alfonso VIII slipped across it through the
+            Despenaperros pass, led by a local shepherd, Martin Alhaja, who knew the area. Alhaja was granted the
+            hereditary title Cabeza de Vaca for his help. Coming down from the mountains, the coalition caught the
+            encamped Almohad army by surprise.""")
     st.put("c-army", at=P(2800, 4000), move="march", facing=225, **CJ)
     st.note(PASS, "Despenaperros pass: a shepherd guides the host", "event", conjectural=True)
 
-    st.step("deploy", "The armies form up on the plateau", "Morning, 16 July 1212",
-            """On the plateau the Christians drew up in several bodies. Diego Lopez de Haro led the vanguard, with the
-            Castilian crusaders, the military orders and the Portuguese town levies. Aragon stood on the left and
-            Navarre on the right, with Alfonso VIII and the main Castilian body behind. Facing them the Almohads
-            had a forward screen and a main line before the caliph's tent, where his black bodyguard stood in
-            close order. The order of the lines is a reconstruction; the sources give no positions.""")
+    st.step("deploy", "The armies form up", "16 July 1212",
+            """The Christians drew up in several divisions. Alfonso VIII's own host fought in three armies, one of
+            them entrusted to Diego Lopez de Haro. Peter II led the Aragonese and Catalans and Sancho VII the
+            Navarrese, and the military orders and the Portuguese contingent under the Templar master Gomes Ramires
+            fought with them. Facing them stood the Almohad lines, and behind them the caliph's tent, ringed by his
+            bodyguard of black slave-warriors. How the divisions were ordered is not recorded: Haro's army leading
+            with the orders and the Portuguese, Aragon on the left, Navarre on the right and Alfonso behind is a
+            reconstruction.""")
     st.hide("c-army")
     st.place(deploy_line(P(-750, 1300), P(750, 1300), [("c-portuguese", 3), ("c-orders", 4), ("c-vanguard", 5)], depth=40),
              state="ready", conjectural=True)
@@ -61,56 +63,55 @@ def build() -> dict:
     st.put("c-castile", at=P(0, 2300), facing=180, width=1000, depth=40, state="ready", **CJ)
     st.note(P(-2300, 1900), "Christian camp area (conjectural)", "label", conjectural=True)
 
-    st.step("vanguard-attack", "The vanguard goes in", "Midday, 16 July 1212",
-            """Haro's vanguard came down on the Almohad forward screen. The fighting was at such close range that
-            neither side could use its archers. The Latin chronicle says the men fought hand to hand with lances,
-            swords and axes, with no room for bowmen, and that the Christians pressed on. In that kind of fight the
-            armoured knights were the stronger. Portuguese town militia, a crowd of agile footmen, were praised for
-            attacking as though going to a feast.""")
+    st.step("vanguard-attack", "The armies close", "16 July 1212",
+            """The battle was fought at such close range that neither the Almohads nor the Christians could use
+            archers. The Latin Chronicle of the Kings of Castile says the men fought hand to hand with lances,
+            swords and battle-axes, with no room for archers, and that the Christians pressed on. In that
+            close-quarter fighting the Spanish knights were superior to the Almohads. The Portuguese, above all the
+            town militia, distinguished themselves: Rodrigo de Toledo praised their foot-soldiers of wonderful
+            agility, and Lucas of Tuy wrote that they rushed into combat as if to a feast.""")
     for uid in VAN:
         pl = st.pl(uid)
-        st.put(uid, at=offset(pl["at"], 0, -1506), move="advance", state="engaged")
+        st.put(uid, at=offset(pl["at"], 0, -1506), move="advance", state="engaged", **CJ)
     st.put("a-front", state="engaged")
     st.note(P(0, -120), "Close combat: no room for archers", "clash")
 
-    st.step("wings", "Aragon and Navarre join the line", "Afternoon, 16 July 1212",
-            """The kings of Aragon and Navarre brought their divisions down on either side of the vanguard and
-            widened the fight, so the Almohad forward line was held along its whole front. Peter II commanded the
-            Aragonese and Sancho VII the Navarrese. The Almohad main line and the caliph's tent stood behind, still
-            intact. The two wings are placed beside the vanguard as a reconstruction.""")
+    st.step("wings", "Aragon and Navarre join the line", "16 July 1212",
+            """The allied kings fought in person: Peter II at the head of the Aragonese and Catalans, Sancho VII at
+            the head of the Navarrese. Where their divisions stood in the line, and when they joined the fight, is
+            not recorded; bringing them in on either side of Haro's army is a reconstruction.""")
     st.put("c-aragon", at=P(1004, -250), move="advance", state="engaged", **CJ)
     st.put("c-navarre", at=P(-1004, -250), move="advance", state="engaged", **CJ)
 
-    st.step("castile-up", "Alfonso's main body comes forward", "Afternoon, 16 July 1212",
-            """Alfonso VIII brought up the Castilian main body behind the vanguard and fed it into the struggle.
-            The Almohad forward troops, pushed hard, began to waver. The Christian losses fell above all on the
-            military orders: the bannerman of Calatrava, a commander of Santiago and the Templar master
-            Gomes Ramires were among the dead.""")
+    st.step("castile-up", "Castile in the struggle", "16 July 1212",
+            """Alfonso VIII's Castilian armies fought alongside their allies; when and where his own division came
+            into the line is not recorded. Christian losses were particularly heavy among the military orders:
+            Pedro Gomez de Acevedo, bannerman of Calatrava, Alvaro Fernandez de Valladares, a commander of Santiago,
+            and Gomes Ramires, master of the Templars, were among the dead, and Pedro Arias, master of Santiago,
+            died of his wounds on 3 August.""")
     st.put("c-castile", at=P(0, -162), move="advance", state="engaged", **CJ)
     st.put("a-front", state="wavering")
 
-    st.step("break", "The orders break the line", "Late afternoon, 16 July 1212",
-            """The knights of Santiago and the other orders drove through the Almohad front and opened gaps in the
-            line behind it. The Almohad forward troops fell back broken, with heavy loss. The breakthrough made a
-            spearhead that the Christian cavalry could follow, and the way lay open toward the caliph's tent.""")
+    st.step("break", "Santiago breaks the line", "16 July 1212",
+            """In the end knights of the Order of Santiago broke the Almohad line of defence decisively, inflicting
+            heavy casualties, and gaps opened in the enemy lines. The breakthrough gave the Christians a possible
+            spearhead toward the caliph's tent.""")
     st.put("a-front", at=P(0, -800), move="rout", state="routed", facing=0)
     st.put("c-orders", at=P(0, -951), move="attack", state="engaged", width=500)
     st.put("a-main", state="engaged")
 
-    st.step("tent", "Sancho charges the caliph's guard", "Late afternoon, 16 July 1212",
-            """Through the gaps King Sancho VII of Navarre led his mounted knights straight at the caliph's tent.
-            Muhammad al-Nasir had ringed it with a bodyguard of black warriors. The old story that they were
-            chained together is now thought to come from a mistranslation of a word meaning closely packed. The
-            Navarrese broke the bodyguard.""")
+    st.step("tent", "Sancho charges the caliph's guard", "16 July 1212",
+            """Through the gaps King Sancho VII of Navarre led his mounted knights and charged at the caliph's tent.
+            Muhammad al-Nasir had surrounded it with a bodyguard of black slave-warriors. It was once claimed that
+            they were chained together to prevent flight, but this more likely comes from a mistranslation of the
+            word "serried", meaning a densely packed formation. The Navarrese broke through the bodyguard.""")
     st.put("c-navarre", at=P(-170, -1750), move="charge", facing=90, width=400, state="engaged", **CJ)
     st.put("a-guard", state="engaged")
     st.note(P(-300, -1950), "Sancho VII breaks the guard", "clash", conjectural=True)
 
-    st.step("rout", "The Almohad army collapses", "Evening, 16 July 1212",
-            """The caliph escaped from the field, and with him gone the Almohad army broke and fled, leaving
-            heavy casualties behind. Christian losses were about 2,000, which is more than legend claimed but far
-            below the Almohad dead, put at around 20,000 in the infobox figure. The pursuit and the exact toll are
-            not given in detail.""")
+    st.step("rout", "The Almohad army collapses", "16 July 1212",
+            """The caliph escaped, but the Almohad army was routed, leaving heavy casualties on the battlefield.
+            Christian losses were far fewer, only about 2,000 men, though not so few as legend had it.""")
     st.put("a-caliph", at=P(1800, -5200), move="retreat", frame=False, **CJ)
     st.put("a-main", at=P(0, -2600), move="rout", state="routed", facing=0)
     st.put("a-guard", at=P(400, -2900), move="rout", state="routed", facing=0)
@@ -120,11 +121,11 @@ def build() -> dict:
     for uid in ("c-orders", "c-portuguese", "c-vanguard"):
         st.put(uid, state="ready")
 
-    st.step("aftermath", "The field and the spoils", "17 July 1212 and after",
+    st.step("aftermath", "The field and the spoils", "After the battle, 1212-1213",
             """The Christians seized several prizes of war. The caliph's tent and standard were sent to Pope Innocent
             III. Muhammad al-Nasir went back to Marrakesh and shut himself in his palace, and he died a year later.
-            The victory opened Almohad Andalusia to Castile: Ubeda and Baeza fell soon after, and the Almohad
-            hold on Iberia, already weakened, did not recover.""")
+            The victory opened Almohad Andalusia to Castile: shortly after the battle the Castilians took Baeza and
+            then Ubeda, and the Almohad hold on Iberia, already weakened, did not recover.""")
     st.put("a-camp", state="captured", by="c")
     st.note(P(0, -1900), "Tent and standard taken; sent to the Pope", "capture")
 
@@ -133,18 +134,20 @@ def build() -> dict:
         entity={"name": "Battle of Las Navas de Tolosa", "wikidata": "Q219697"},
         title="Battle of Las Navas de Tolosa", date_label="16 July 1212", year=1212,
         intro="""On 16 July 1212 a coalition of Christian kingdoms met the army of the Almohad caliph Muhammad al-Nasir
-        on the plateau of Las Navas de Tolosa, just south of the Sierra Morena. Alfonso VIII of Castile, Peter II of
-        Aragon and Sancho VII of Navarre had gathered at Toledo with the military orders, Portuguese militia and
-        foreign crusaders, answering a call by Pope Innocent III after the Almohad capture of Salvatierra. The host
-        crossed the mountains by the Despenaperros pass, came upon the Almohad camp, and fought a close melee in
-        which the heavy Christian knights won. The caliph escaped but his army broke, and Almohad power in Iberia
-        never recovered.""",
+        at Las Navas de Tolosa, in the eastern Sierra Morena. Alfonso VIII of Castile, Peter II of Aragon and
+        Sancho VII of Navarre had gathered at Toledo with the military orders, Portuguese militia and foreign
+        crusaders, answering a call by Pope Innocent III after the Almohad capture of Salvatierra. The host
+        crossed the mountains by the Despenaperros pass, caught the Almohad camp by surprise, and fought a close
+        melee in which the Spanish knights were superior. The caliph escaped but his army was routed, and Almohad
+        power in Iberia never recovered.""",
         outcome="Decisive Christian victory; the Almohad army broke and Ubeda and Baeza fell soon after.",
-        uncertainty="""The sources used here give no coordinates for the lines, so every formation, the Christian camp
-        area, the Sierra Morena ridge and the route of the approach are placed where the usual reconstruction
-        implies, and are marked conjectural. The order of the Christian divisions, the shape of the Almohad lines
-        and the timing of each phase are reconstructed. Troop numbers are estimates: 12,000 to 14,000 Christians
-        against 22,000 to 30,000 Almohads, with much larger figures in the chronicles.""",
+        uncertainty="""Where the divisions stood is not recorded. The formations, the Christian camp area, the line of
+        the Sierra Morena ridge and the route of the approach are reconstructions, as are the order of the
+        Christian divisions, the shape of the Almohad lines and the sequence of the phases. The troop numbers are
+        estimates whose author is not named: 12,000 to 14,000 Christians against 22,000 to 30,000 Almohads, beside
+        a claim of "many hundreds of thousands" for the Almohad army. Almohad losses are given as very high, about
+        20,000, also without a named source. Accounts of the caliph's fate differ: one has him slain when Sancho VII
+        broke through the guard at his tent, while others have him escape and die in Marrakesh a year later.""",
         sources=[{"title": "Battle of Las Navas de Tolosa - Wikipedia",
                   "url": "https://en.wikipedia.org/wiki/Battle_of_Las_Navas_de_Tolosa", "kind": "web"}],
         sides=[
@@ -163,7 +166,7 @@ def build() -> dict:
             {"id": "c-army", "side": "c", "kind": "army", "label": "Christian host"},
             {"id": "c-portuguese", "side": "c", "kind": "infantry", "label": "Portuguese town levies"},
             {"id": "c-orders", "side": "c", "kind": "heavy_cavalry", "label": "Santiago, Calatrava, Templars"},
-            {"id": "c-vanguard", "side": "c", "kind": "heavy_cavalry", "label": "Haro's vanguard"},
+            {"id": "c-vanguard", "side": "c", "kind": "heavy_cavalry", "label": "Haro's army"},
             {"id": "c-navarre", "side": "c", "kind": "heavy_cavalry", "label": "Navarre (Sancho VII)"},
             {"id": "c-aragon", "side": "c", "kind": "heavy_cavalry", "label": "Aragon (Peter II)"},
             {"id": "c-castile", "side": "c", "kind": "heavy_cavalry", "label": "Castile (Alfonso VIII)"},

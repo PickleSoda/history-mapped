@@ -52,52 +52,51 @@ def build() -> dict:
     st = Story()
 
     # ---------------------------------------------------------------- 1
-    st.step("bombardment", "The great bombardment", "24-30 June 1916",
-            """For a week British and French guns pound the German lines on the Somme. The Allied plan is a French-led
+    st.step("bombardment", "The great bombardment", "from 24 June 1916",
+            """From 24 June British and French guns pound the German lines on the Somme. The Allied plan is a French-led
             attack with the British Fourth Army on its northern flank, but Verdun has drained French strength, so
             the British now carry the main weight. The British will strike from Serre to Maricourt, with a diversion
             at Gommecourt; the French hold the ground from Maricourt to the river and beyond. The Germans wait in deep
-            dugouts on a chalk slope, their front trenches plainly visible. Three cavalry divisions stand far behind,
-            ready to exploit a breakthrough.""",
+            dugouts on a chalk slope, their front trenches plainly visible. The Reserve Army, with three cavalry
+            divisions, waits to exploit a breakthrough.""",
             date=when(1916, 6, 24, end=(1916, 6, 30)))
-    st.put("a-4n", at=[2.658, 50.062], facing=90, width=8000, depth=300, shape="line", conjectural=True)
+    st.put("a-4n", at=[2.648, 50.062], facing=78, width=8000, depth=300, shape="line", conjectural=True)
     st.put("a-3rd", at=[2.627, 50.137], facing=90, width=2400, depth=300, shape="line", conjectural=True)
-    st.put("a-4s", at=[2.712, 49.997], facing=50, width=5200, depth=300, shape="line", conjectural=True)
-    st.put("a-fr", at=[2.777, 49.962], facing=60, width=3600, depth=300, shape="line", conjectural=True)
-    st.put("a-arty", at=[2.640, 50.062], facing=90, width=6000, depth=200, shape="line", conjectural=True)
+    st.put("a-4s", at=[2.7425, 49.9895], facing=15, width=6300, depth=300, shape="line", conjectural=True)
+    st.put("a-fr", at=[2.792, 49.962], facing=75, width=3600, depth=300, shape="line", conjectural=True)
+    st.put("a-arty", at=[2.630, 50.062], facing=78, width=6000, depth=200, shape="line", conjectural=True)
     st.put("a-cav", at=[2.585, 50.01], facing=90, width=1800, depth=300, frame=False, conjectural=True)
     st.put("g-n", facing_off(st.pl("a-4n"), depth=400, gap=900, width=8000), conjectural=True)
     st.put("g-gom", facing_off(st.pl("a-3rd"), depth=400, gap=900, width=2400), conjectural=True)
-    st.put("g-s", facing_off(st.pl("a-4s"), depth=400, gap=900, width=5200), conjectural=True)
+    st.put("g-s", facing_off(st.pl("a-4s"), depth=400, gap=900, width=6300), conjectural=True)
     st.put("g-fr", facing_off(st.pl("a-fr"), depth=400, gap=900, width=3600), conjectural=True)
     st.fire("a-arty", st.at("g-n"), "bombardment")
     st.note(MARICOURT, "Army boundary: British and French meet", "label")
-    st.note(ALBERT, "Albert: British jumping-off base", "label")
 
     # ---------------------------------------------------------------- 2
-    st.step("first-day-north", "1 July: disaster north of the road", "7:30 a.m., 1 July",
+    st.step("first-day-north", "1 July: disaster north of the road", "zero hour, 1 July 1916",
             """The mines go up and the waves climb out of their trenches. North of the Albert-Bapaume road, from La
             Boisselle to Serre, the Germans on the commanding ground have survived the bombardment and cut the
             advancing lines down. Here the German defence made its principal effort, and the British gain almost
-            nothing. At Gommecourt the Third Army's two-division diversion is also stopped. The Fourth Army alone
-            suffers 57,470 casualties on the day, 19,240 of them killed, the worst day in the history of the British
-            Army.""",
+            nothing. At Gommecourt the Third Army's two-division diversion is also stopped. The British suffer
+            57,470 casualties on the day, 19,240 of them killed, the worst in the history of the British Army.""",
             date=when(1916, 7, 1))
     st.put("a-4n", facing_off(st.pl("g-n"), depth=300, gap=30), move="attack", state="engaged")
     st.put("g-n", state="engaged")
     st.put("a-3rd", facing_off(st.pl("g-gom"), depth=300, gap=30), move="attack", state="engaged")
     st.put("g-gom", state="engaged")
     st.note(SERRE, "Serre: attack fails", "death")
-    st.note(THIEPVAL, "Thiepval: strongest German ground", "clash")
+    st.note(THIEPVAL, "Thiepval: attack fails", "clash")
     st.note(GOMMECOURT, "Gommecourt diversion", "clash")
 
     # ---------------------------------------------------------------- 3
     st.step("first-day-south", "1 July: success in the south", "1 July 1916",
             """South of the road the day goes the other way. From Maricourt the French Sixth Army and the British
-            right wing break into the German first system with comparatively light loss: the French suffer about
-            1,590 casualties on the day. The German defence here largely collapses, and the garrison of Fricourt is
-            ordered to abandon the village. The Second Army, under von Below, loses perhaps 10,000 to 12,000 men in
-            all. A great opportunity opens in the south, while the main British force lies shattered in the north.""",
+            right wing break into the German first system, and XIII Corps takes Montauban; the French Sixth Army
+            has 1,590 casualties on the day. The German defence here largely collapses, and the garrison of Fricourt is
+            ordered to abandon the village. The German Second Army, under von Below, has 10,000 to 12,000
+            casualties in all. The success lies in the south, while the main British attack has been shattered in
+            the north.""",
             date=when(1916, 7, 1))
     st.put("a-4s", facing_off(st.pl("g-s"), depth=300, gap=30), move="attack", state="engaged")
     st.put("a-fr", facing_off(st.pl("g-fr"), depth=300, gap=30), move="attack", state="engaged")
@@ -109,10 +108,11 @@ def build() -> dict:
     # ---------------------------------------------------------------- 4
     st.step("battle-of-albert", "2-13 July: the offensive shifts south", "2-13 July 1916",
             """Against Joffre's wishes Haig gives up the attack north of the road and reinforces the success in the
-            south. The Germans fall back from the shattered first position, and the Anglo-French armies press forward
-            towards the second line, which runs from Pozieres through Bazentin to Longueval and Guillemont. These
-            two weeks of fighting are later called the Battle of Albert. The German defence has been given a
-            breathing space, but it is under real strain.""",
+            south. The Anglo-French armies press forward through several intermediate lines towards the German
+            second position, which runs from Pozieres through Bazentin to Longueval and Guillemont. La Boisselle
+            falls on 4 July, and Trones Wood, Mametz Wood and Contalmaison are fought over until 14 July. These two
+            weeks of fighting are later called the Battle of Albert. The strain of the British attacks and the
+            French advance south of the river leads von Below to forbid voluntary withdrawals on 3 July.""",
             date=when(1916, 7, 2, end=(1916, 7, 13)))
     st.put("a-4n", state="ready")
     st.put("g-n", state="ready")
@@ -121,36 +121,37 @@ def build() -> dict:
     st.hide("g-gom")
     st.put("g-s", at=[2.783, 50.032], facing=225, width=5500, depth=400, state="ready", move="retreat", conjectural=True)
     st.put("g-fr", at=[2.838, 49.985], facing=240, width=3200, depth=400, state="ready", move="retreat", conjectural=True)
-    st.put("a-4s", facing_off(st.pl("g-s"), depth=300, gap=500), move="pursuit", state="ready")
-    st.put("a-fr", facing_off(st.pl("g-fr"), depth=300, gap=500), move="pursuit", state="ready")
+    st.put("a-4s", facing_off(st.pl("g-s"), depth=300, gap=500), move="advance", state="ready")
+    st.put("a-fr", facing_off(st.pl("g-fr"), depth=300, gap=500), move="advance", state="ready")
     st.put("a-arty", at=[2.705, 50.012], facing=50, width=4000, depth=200, move="advance")
-    st.note(CONTALMAISON, "Contalmaison: bitter fighting", "clash")
-    st.note(LABOISSELLE, "North of the road: attack halted", "event")
+    st.note(CONTALMAISON, "Contalmaison: fighting to 14 July", "clash")
+    st.note(THIEPVAL, "North of the road: attack halted", "event")
 
     # ---------------------------------------------------------------- 5
     st.step("bazentin-ridge", "14 July: the dawn attack on Bazentin Ridge", "3:25 a.m., 14 July",
             """Four British divisions attack the German second position on a front of about 5.5 km, after a five-minute
-            hurricane bombardment instead of the usual week of shelling. Field guns lay down a creeping barrage and
-            the waves have crept up close behind it in the dark, so they have little ground to cross when it lifts.
-            Bazentin le Petit, Bazentin le Grand and Longueval fall, with High Wood on the ridge just beyond. The
-            gain is not followed up, because of failed communications, casualties and disorganisation.""",
+            hurricane bombardment. Field guns lay down a creeping barrage and the waves have pushed up close behind
+            it in no man's land, so they have little ground to cross when it lifts. Most of the objective is taken,
+            including the two Bazentin villages, but the Germans hold on to the north end of Longueval and parts of
+            Delville Wood, and the attempts on High Wood, on the ridge beyond, fail. The gain is not followed up,
+            because of failed communications, casualties and disorganisation.""",
             date=when(1916, 7, 14, end=(1916, 7, 17)))
     st.put("a-4s", facing_off(st.pl("g-s"), depth=300, gap=30), move="attack", state="engaged")
     st.put("g-s", state="engaged")
     st.put("a-fr", state="engaged")
     st.note(BAZENTIN, "Bazentin villages captured", "capture")
-    st.note(LONGUEVAL, "Longueval taken", "capture")
+    st.note(LONGUEVAL, "Longueval: north end held by Germans", "clash")
     st.note(HIGHWOOD, "High Wood: not secured", "clash")
 
     # ---------------------------------------------------------------- 6
     st.step("delville-wood", "15-20 July: the South Africans in Delville Wood", "15-20 July 1916",
             """The offensive becomes a struggle for fortified villages, woods and the high ground that gives artillery
-            observation. Delville Wood, beside Longueval, must be held to secure the British right flank while the
+            observation. Delville Wood, beside Longueval, is fought for to secure the British right flank while the
             centre goes for High Wood and Pozieres. The South African 1st Infantry Brigade, which includes a
             Southern Rhodesian contingent, makes its Western Front debut here and holds the wood from 15 to 20 July.
-            It leaves with 2,536 men lost, as many as some brigades lost on 1 July.""",
-            date=when(1916, 7, 15, end=(1916, 9, 15)))
-    st.put("a-sa", at=[2.797, 50.027], facing=60, width=500, depth=350, state="engaged", conjectural=True)
+            When relieved it has lost 2,536 men, similar to the casualties of many brigades on 1 July.""",
+            date=when(1916, 7, 15, end=(1916, 7, 20)))
+    st.put("a-sa", at=[2.809, 50.027], facing=60, width=500, depth=350, state="engaged", conjectural=True)
     st.put("g-wood", facing_off(st.pl("a-sa"), depth=300, gap=20, width=800), state="engaged", conjectural=True)
     st.put("a-4s", state="ready")
     st.put("g-s", state="ready")
@@ -180,10 +181,11 @@ def build() -> dict:
             3 September, at the boundary with the French Sixth Army. The village lay in a chain of mutually
             supporting German strongpoints from Combles to Delville Wood. Ginchy, a junction of six roads on a rise
             overlooking Combles, is taken by the 7th Division the same day, lost to a counter-attack, and finally
-            captured by the 16th Division on 9 September. The British now have the observation they need over the
-            German third position.""",
+            captured by the 16th Division on 9 September. The loss of Ginchy deprives the Germans of observation
+            posts over the battlefield, and with a French success on 12 September both armies can make much bigger
+            attacks.""",
             date=when(1916, 9, 3, end=(1916, 9, 9)))
-    st.put("g-s", at=[2.852, 50.019], facing=225, width=4200, depth=400, state="engaged", move="advance", conjectural=True)
+    st.put("g-s", at=[2.852, 50.019], facing=225, width=4200, depth=400, state="engaged", move="retreat", conjectural=True)
     st.put("a-4s", facing_off(st.pl("g-s"), depth=300, gap=30), move="attack", state="engaged")
     st.put("a-16", at=[2.8205, 50.0235], facing=60, width=700, depth=300, state="engaged", conjectural=True)
     st.put("g-fr", at=[2.895, 49.99], facing=240, width=3200, depth=400, state="ready", move="retreat", conjectural=True)
@@ -199,36 +201,37 @@ def build() -> dict:
 
     # ---------------------------------------------------------------- 9
     st.step("flers-courcelette", "15 September: tanks and the third position", "15-22 September 1916",
-            """The third and last general British offensive aims to break through the German third position at Flers
-            and Courcelette, while the French encircle Combles. Tanks of the Heavy Branch go into action for the
-            first time anywhere, and the Canadian Corps and the New Zealand Division make their Somme debut. The
-            front moves forward by 2,300 to 3,200 metres and many Germans are killed, but the breakthrough does
-            not come.""",
+            """The third and last general British offensive attacks an intermediate line and the German third position,
+            while the French attack to encircle Combles. Tanks of the Heavy Branch go into action for the
+            first time anywhere, and the Canadian Corps and the New Zealand Division make their Somme debut. Courcelette,
+            Martinpuich and Flers are taken and the front moves forward by 2,300 to 3,200 metres, with many
+            casualties inflicted on the Germans, but the breakthrough does not come.""",
             date=when(1916, 9, 15, end=(1916, 9, 22)))
     st.put("g-3", at=[2.790, 50.060], facing=200, width=6000, depth=400, conjectural=True)
     st.put("a-can", at=[2.744, 50.040], facing=15, width=1300, depth=300, conjectural=True)
     st.put("a-nz", at=[2.8205, 50.0345], facing=15, width=1300, depth=300, conjectural=True)
     st.put("a-tank", at=[2.775, 50.040], facing=15, width=800, depth=100, conjectural=True)
-    st.put("a-can", facing_off(dict(st.pl("g-3"), width=1400), depth=300, gap=30, slide=-2200), move="attack", state="engaged")
-    st.put("a-nz", facing_off(dict(st.pl("g-3"), width=1400), depth=300, gap=30, slide=1900), move="attack", state="engaged")
+    st.put("a-can", facing_off(dict(st.pl("g-3"), width=1400), depth=300, gap=30, slide=2200), move="attack", state="engaged")
+    st.put("a-nz", facing_off(dict(st.pl("g-3"), width=1400), depth=300, gap=30, slide=-1900), move="attack", state="engaged")
     st.put("a-tank", at=[2.795, 50.055], move="advance", state="engaged")
     st.put("g-3", state="engaged")
     st.hide("a-nz") if False else None
     st.note(COURCELETTE, "Courcelette: Canadians", "capture")
-    st.note(FLERS, "Flers: New Zealanders, tanks", "capture")
+    st.note(FLERS, "Flers: 41st Division, tanks", "capture")
 
     # ---------------------------------------------------------------- 10
     st.step("morval-thiepval", "25-28 September: Morval, Combles and Thiepval Ridge", "25-28 September 1916",
             """The Fourth Army attacks Morval, Lesboeufs and Gueudecourt, held by the German 1st Army, together with a
             French attack on Combles. All four are taken and a few tanks join in late in the day. It is the army's
             deepest advance since 14 July. Next day Gough's Reserve Army opens its first big offensive, the Battle
-            of Thiepval Ridge, against the well fortified ridge, where the Germans fight hard and the British
-            infantry and artillery lose touch among the trenches and shell-holes. The last objectives are not
+            of Thiepval Ridge, against the well fortified ridge, where the Germans fight hard and British
+            co-ordination of infantry and artillery declines in the maze of trenches and shell-craters. The last objectives are not
             reached for weeks.""",
             date=when(1916, 9, 25, end=(1916, 9, 28)))
     st.put("g-1a", at=[2.885, 50.045], facing=235, width=4500, depth=400, conjectural=True)
     st.put("a-4s", facing_off(st.pl("g-1a"), depth=300, gap=30), move="attack", state="engaged")
     st.put("a-nz", state="ready")
+    st.hide("g-s")
     st.put("g-1a", state="engaged")
     st.put("g-n", at=[2.686, 50.057], facing=225, width=2600, depth=350, move="retreat", state="ready", conjectural=True)
     st.put("a-res", facing_off(st.pl("g-n"), depth=300, gap=30, width=2200), move="attack", state="engaged")
@@ -241,18 +244,20 @@ def build() -> dict:
 
     # ---------------------------------------------------------------- 11
     st.step("le-transloy-ancre-heights", "October-November: mud and the Ancre Heights", "1 Oct - 11 Nov 1916",
-            """The weather breaks and the offensive loses its edge. At Le Transloy Le Sars falls on 7 October, but
-            rain halts the attacks on 8-11 October and again for a methodical bombardment on 13-18 October. By then
-            the German defence has recovered, helped by fresh divisions and the Marine Brigade from Flanders. On
-            17 October Haig scales the plans back. In the north the Reserve Army grinds on towards Regina and Stuff
-            Trenches, and the British objectives on the Ancre Heights are not secured until 11 November.""",
+            """The Battle of Le Transloy opens in good weather and Le Sars falls on 7 October, but the attacks
+            pause for rain on 8-11 October and again on 13-18 October for a methodical bombardment, once it is
+            clear that the German defence has recovered from earlier defeats. On 17 October Haig scales the plans
+            back. In the north the Reserve Army grinds on towards Regina and Stuff Trenches in bad weather, against
+            frequent counter-attacks by fresh German divisions and the Marine Brigade from Flanders, and the
+            British objectives on the Ancre Heights are not secured until 11 November.""",
             date=when(1916, 10, 1, end=(1916, 11, 11)))
-    st.put("g-reinf", at=[2.925, 50.062], facing=250, width=3500, depth=300, frame=False, conjectural=True)
-    st.put("g-1a", at=[2.900, 50.060], facing=250, width=4500, state="engaged", move="advance")
-    st.put("a-4s", facing_off(st.pl("g-1a"), depth=300, gap=30), move="attack", state="engaged")
+    st.put("g-reinf", at=[2.732, 50.090], facing=225, width=2500, depth=300, frame=False, conjectural=True)
+    st.put("g-1a", state="engaged")
+    st.put("a-4s", state="engaged")
+    st.hide("g-3")
     st.put("g-n", at=[2.718, 50.074], facing=225, width=2800, state="engaged", move="retreat")
     st.put("a-res", facing_off(st.pl("g-n"), depth=300, gap=30), move="attack", state="engaged")
-    st.put("g-reinf", at=[2.915, 50.062], move="march")
+    st.put("g-reinf", at=[2.727, 50.084], move="march")
     st.note(LETRANSLOY, "Le Transloy: advance stalls", "clash")
     st.note((2.73, 50.07), "Regina Trench / Stuff Redoubt", "clash")
 
@@ -261,15 +266,16 @@ def build() -> dict:
             """The last big British operation of the year is made by the Fifth Army, as the Reserve Army is now called, in
             the Ancre valley. A mine is fired under Hawthorn Ridge Redoubt, and Beaumont-Hamel and Beaucourt are
             captured. At Serre, the village the 31st Division failed to take on the first day, the attack fails
-            again. South of the river the Canadian 4th Division takes Regina Trench and then Desire Support Trench.
+            again, although a brigade of the 31st Division takes its objectives before being withdrawn. South of the
+            river the Canadian 4th Division takes Regina Trench and then Desire Support Trench.
             The Allies are 10 km forward at most places but have not reached Peronne or Bapaume. Winter closes in.""",
             date=when(1916, 11, 13, end=(1916, 11, 18)))
-    st.put("g-anc", at=[2.683, 50.090], facing=270, width=3200, depth=350, conjectural=True)
+    st.put("g-anc", at=[2.6895, 50.092], facing=219, width=4900, depth=350, conjectural=True)
     st.put("g-n", state="wavering")
     st.put("a-res", facing_off(st.pl("g-anc"), depth=300, gap=30, width=2800), move="attack", state="engaged")
     st.put("g-anc", state="wavering")
     st.put("a-can", at=[2.738, 50.066], facing=20, width=1200, depth=300, move="attack", state="engaged", conjectural=True)
-    st.put("a-4n", at=[2.658, 50.100], facing=90, width=1800, depth=300, move="advance", state="engaged")
+    st.hide("a-4n")
     st.put("g-n", state="engaged")
     st.note(BEAUMONT, "Beaumont-Hamel captured", "capture")
     st.note(BEAUCOURT, "Beaucourt captured", "capture")
@@ -292,9 +298,15 @@ def build() -> dict:
         outcome="Inconclusive: Allies advanced about 10 km but never took Peronne or Bapaume, and the Germans held through the winter.",
         uncertainty="""The front lines and unit blocks are schematic reconstructions: each block stands for many
         divisions and the straight lines only approximate trench systems. All positions of units except the villages
-        and woods named by the sources are conjectural, as are the ridge lines, the course of the Ancre, and the
-        position of Peronne, which the place lookup did not find. Casualty totals vary widely between British and
-        German counts, and historians still dispute whether the battle was necessary or worthwhile.""",
+        and woods named in the narrative are conjectural, as are the ridge lines and the course of the Ancre. The
+        57,470 British casualties of 1 July, 19,240 of them killed, are given in one account as the Fourth Army's
+        and in another as the combined count of the Fourth Army and the Third Army, whose diversion at Gommecourt
+        cost 6,758. The French attack on 1 July is given as five divisions of the Sixth Army in one account and six
+        divisions in another, and German losses that day as 10,000-12,000 in some accounts and 6,226-12,000 in
+        another. German strength is given as about 50 divisions from July to November, while the
+        Reichsarchiv casualty tabulation covers sixty-nine divisions involved on the Somme. Casualty totals for the
+        whole battle vary widely between British and German counts, and debate continues over the necessity,
+        significance and effect of the battle.""",
         sources=[{"title": "Battle of the Somme - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_the_Somme", "kind": "web"}],
         sides=[
             {"id": "a", "name": "British Empire and France", "color": "#1d4ed8",
@@ -312,11 +324,11 @@ def build() -> dict:
                  {"name": "Erich von Falkenhayn", "wikidata": "Q57153", "role": "Chief of the General Staff"},
                  {"name": "Fritz von Below", "wikidata": "Q77414", "role": "Second Army"},
                  {"name": "Rupprecht of Bavaria", "wikidata": "Q44893", "role": "army group commander"},
-                 {"name": "Max von Gallwitz", "wikidata": "Q62428", "role": "army commander"}],
+                 {"name": "Max von Gallwitz", "wikidata": "Q62428", "role": "German commander"}],
              "strength": "German Second Army; about 50 divisions engaged July-November",
              "losses": "237,159-429,209 by German counts; 440,000-600,000 by British counts"}],
         units=[
-            {"id": "a-4n", "side": "a", "kind": "infantry", "label": "Fourth Army, Serre-La Boisselle"},
+            {"id": "a-4n", "side": "a", "kind": "infantry", "label": "British line north of the road"},
             {"id": "a-4s", "side": "a", "kind": "infantry", "label": "Fourth Army, right wing"},
             {"id": "a-3rd", "side": "a", "kind": "infantry", "label": "Third Army, Gommecourt", "strength": "2 divisions"},
             {"id": "a-fr", "side": "a", "kind": "infantry", "label": "French Sixth Army", "strength": "5 divisions on 1 July"},
@@ -330,9 +342,9 @@ def build() -> dict:
             {"id": "a-nz", "side": "a", "kind": "infantry", "label": "New Zealand Division"},
             {"id": "a-tank", "side": "a", "kind": "group", "label": "Tanks, Heavy Branch"},
             {"id": "a-gough", "side": "a", "kind": "commander", "label": "Gough"},
-            {"id": "g-n", "side": "g", "kind": "infantry", "label": "German Second Army, north"},
+            {"id": "g-n", "side": "g", "kind": "infantry", "label": "German defenders north of the road"},
             {"id": "g-gom", "side": "g", "kind": "infantry", "label": "Gommecourt garrison"},
-            {"id": "g-s", "side": "g", "kind": "infantry", "label": "German Second Army, south"},
+            {"id": "g-s", "side": "g", "kind": "infantry", "label": "German defenders south of the road"},
             {"id": "g-fr", "side": "g", "kind": "infantry", "label": "Germans facing the French"},
             {"id": "g-wood", "side": "g", "kind": "infantry", "label": "Defenders of the woods"},
             {"id": "g-poz", "side": "g", "kind": "infantry", "label": "Pozieres defenders"},

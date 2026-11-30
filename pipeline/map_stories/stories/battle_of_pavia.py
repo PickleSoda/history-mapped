@@ -32,17 +32,18 @@ def build() -> dict:
 
     # Step 1
     st.step("siege", "The siege and the two camps", "Winter 1525",
-            """Francis I has held Pavia under siege since late October 1524, with Antonio de Leyva and about nine thousand
-            men inside. The king's main force sits in the walled Visconti Park of Mirabello north of the city, between
-            the garrison and the relief army under Lannoy, Pescara and Bourbon. The Swiss under Montmorency hold the siege
-            lines on the far side of the town. Lannoy's Imperial army, short of supplies, waits outside the park's east wall.""",
+            """Francis I has held Pavia under siege since late October 1524; when the siege began, Antonio de Leyva had
+            about nine thousand men inside. The king's main force sits in the walled Visconti Park of Mirabello north of
+            the city, between the garrison and the relief army under Lannoy, Pescara and Bourbon. Montmorency, who crossed
+            the Ticino and closed the ring from the south by 2 November, has 3,000 Swiss on the siege lines. Lannoy's Imperial army, short
+            of supplies, waits outside the park's east wall.""",
             light="day")
     st.put("fr-gendarmes", at=P(350, 3300), facing=60, width=450, depth=45, shape="block", state="ready")
     st.put("fr-swiss", at=P(750, 2800), facing=60, width=260, depth=45, state="ready", conjectural=True)
     st.put("fr-blackband", at=P(150, 2700), facing=60, width=250, depth=40, state="ready", conjectural=True)
     st.put("fr-guns", at=P(-150, 3700), facing=60, width=90, depth=25, state="ready", conjectural=True)
-    st.put("fr-rear", at=P(-1300, 2100), facing=60, width=200, depth=40, state="ready", conjectural=True, frame=False)
-    st.put("fr-siege-swiss", at=P(-250, -700), facing=180, width=170, depth=35, state="ready", conjectural=True, frame=False)
+    st.put("fr-rear", at=P(-2100, 900), facing=60, width=200, depth=40, state="ready", conjectural=True, frame=False)
+    st.put("fr-siege-swiss", at=P(1300, -300), facing=270, width=170, depth=35, state="ready", conjectural=True, frame=False)
     st.put("imp-garrison", at=P(0, 250), facing=0, width=180, depth=40, state="ready", frame=False)
     st.put("imp-vasto", at=P(3500, 2500), facing=270, width=200, depth=30, state="ready", conjectural=True)
     st.put("imp-frundsberg", at=P(3400, 3000), facing=270, width=260, depth=55, state="ready", conjectural=True)
@@ -56,9 +57,9 @@ def build() -> dict:
 
     # Step 2
     st.step("march", "Night march along the park wall", "Evening 23 February",
-            """Lannoy decides on a blow at Mirabello, where he believes the French headquarters lie. After dark the army
-            marches north outside the east wall of the park. Konstam has the Imperial guns firing on the siege lines to
-            cover the noise; the soldier Oznaya says the Imperials burned their tents to look as if they were retreating.
+            """Lannoy and his commanders have resolved on a blow at Mirabello, where they believe the French headquarters
+            lie. After dark the army marches north outside the east wall of the park. Konstam has the Imperial guns firing
+            on the siege lines to conceal the movement; the soldier Oznaya says the Imperials burned their tents to look as if they were retreating.
             Engineers meanwhile cut breaches in the wall near San Genesio.""",
             light="night")
     st.put("imp-vasto", at=P(2500, 5000), facing=0, move="march", conjectural=True)
@@ -72,10 +73,9 @@ def build() -> dict:
             """By five o'clock Alfonso d'Avalos, marquis of Vasto, has about three thousand arquebusiers through the breach
             by the village of San Genesio and moving on Mirabello castle. Imperial light cavalry fans out through the park
             to catch any French movement. Frundsberg's landsknechts and the horse and Spanish foot of Lannoy and Pescara
-            follow through the gaps in the wall. The French camp, a few kilometres south, does not yet understand what is
-            coming.""",
+            follow through the gaps in the wall. For some time the French do not realize how large the attack is.""",
             light="night")
-    st.put("imp-vasto", at=P(1550, 5000), facing=225, move="advance", state="ready")
+    st.put("imp-vasto", at=P(1550, 5000), facing=225, move="advance", state="ready", via=[BREACH])
     st.put("imp-frundsberg", at=P(1950, 5300), facing=270, move="advance", conjectural=True)
     st.put("imp-pescara", at=P(2000, 4900), facing=270, move="advance", conjectural=True)
     st.put("imp-lannoy", at=P(2100, 4500), facing=270, move="advance", conjectural=True)
@@ -84,15 +84,15 @@ def build() -> dict:
     # Step 4
     st.step("mirabello", "Mirabello falls; the Swiss meet the landsknechts", "5:00 to 7:00",
             """Charles Tiercelin's French horse skirmish with the Imperial light cavalry, and the Swiss under Robert de la
-            Marck advance to help, overrunning a Spanish battery. They miss Vasto's arquebusiers, who come out of the woods
-            near the castle at about 6:30 and storm it. The Swiss instead run into six thousand of Frundsberg's landsknechts
+            Marck advance to help, overrunning a Spanish battery. They miss Vasto's arquebusiers, who by 6:30 have come out of
+            the woods near the castle and swiftly overrun it. The Swiss instead run into six thousand of Frundsberg's landsknechts
             near the breach, and by seven a full infantry battle is under way.""",
             light="dawn")
     st.put("imp-vasto", at=P(980, 3950), facing=210, move="attack", conjectural=True)
     st.put("fr-swiss", at=P(1350, 4850), facing=45, move="advance", state="engaged", conjectural=True)
-    st.put("imp-frundsberg", at=P(1650, 5050), facing=225, move="advance", state="engaged", conjectural=True)
-    st.put("imp-pescara", at=P(900, 5000), facing=250, move="march", conjectural=True)
-    st.put("imp-lannoy", at=P(700, 5300), facing=250, move="march", conjectural=True)
+    st.put("imp-frundsberg", at=P(1650, 5050), facing=225, move="advance", state="engaged", conjectural=True, via=[BREACH])
+    st.put("imp-pescara", at=P(900, 5000), facing=250, move="march", conjectural=True, via=[BREACH])
+    st.put("imp-lannoy", at=P(700, 5300), facing=250, move="march", conjectural=True, via=[BREACH])
     st.note(P(1550, 4950), "Swiss meet landsknechts", "clash", conjectural=True)
 
     # Step 5
@@ -109,7 +109,7 @@ def build() -> dict:
 
     # Step 6
     st.step("charge", "Francis charges the Imperial horse", "c. 7:40",
-            """Francis leads the whole of the French gendarmes, some two thousand lances, at Lannoy's outnumbered cavalry
+            """Francis leads the whole of the French gendarmes, some two thousand men, at Lannoy's outnumbered cavalry
             and scatters it by 7:40. Lannoy follows his retreating horsemen. Pescara forms his Spaniards at the edge of
             the woods and sends to Bourbon, Frundsberg and Vasto for help. The charge has carried the king away from his
             own infantry under Richard de la Pole and François de Lorraine, and it masks the fire of his own artillery.""",
@@ -121,8 +121,8 @@ def build() -> dict:
 
     # Step 7
     st.step("infantry-lost", "The French foot is left unsupported", "c. 7:40 to 8:00",
-            """Away to the east Frundsberg's landsknechts maul the outnumbered Swiss. Tiercelin and the Seigneur de la
-            Flourance cannot keep the pikemen together, and the French foot begins to run. Richard de la Pole and
+            """Away to the east Frundsberg's landsknechts maul the outnumbered Swiss. Tiercelin and la Marck, Seigneur de la
+            Flourance, cannot hold their troops together, and the French foot begins to run. Richard de la Pole and
             François de Lorraine, with the Black Band of renegade landsknechts of perhaps four or five thousand, push
             forward to follow the king, but the victorious landsknechts under Frundsberg are arriving across their path.""",
             light="day")
@@ -133,68 +133,77 @@ def build() -> dict:
     # Step 8
     st.step("encirclement", "The gendarmes are surrounded", "c. 8:00",
             """By eight o'clock Imperial pikemen and arquebusiers close in on the French cavalry from all sides. Hemmed in
-            by the surrounding woods, the gendarmes have no room to manoeuvre and are cut down. Vasto's gunners, Pescara's
-            Spaniards and Bourbon's men press from three directions. The French artillery, behind the horse, cannot fire
+            by the surrounding woods, the gendarmes have no room to manoeuvre and are cut down. Pescara strikes their flank
+            with arquebusiers and light horse, his marksmen advancing from shelter to shelter and keeping up a continuous
+            fire until the pikemen arrive. The French artillery, behind the horse, cannot fire
             without hitting its own side.""",
             light="day")
-    st.put("imp-pescara", at=P(-200, 4150), facing=180, state="engaged", move="attack")
-    st.put("imp-vasto", at=P(450, 4400), facing=300, state="engaged", move="attack", conjectural=True)
+    st.put("imp-pescara", at=P(-150, 4330), facing=80, state="engaged", move="attack")
+    st.put("imp-vasto", at=P(450, 4400), facing=265, state="engaged", move="attack", conjectural=True)
     st.put("fr-gendarmes", state="wavering")
     st.note(P(80, 4350), "Gendarmes cut down in the woods", "death", conjectural=True)
 
     # Step 9
-    st.step("black-band", "The Black Band is destroyed", "c. 8:00 to 8:30",
-            """The French infantry is broken. Richard de la Pole and François de Lorraine are killed. In the bitterest
-            fighting of the day, the Black Band of German freelance landsknechts in French pay is surrounded by
-            Frundsberg's pikemen and wiped out where it stands. Imperial soldiers fight landsknecht against landsknecht
-            with little quarter.""",
+    st.step("black-band", "The Black Band is destroyed", "After 8:00",
+            """The French infantry is broken and routed, and Richard de la Pole and François de Lorraine are killed. In a
+            particularly bitter contest between Imperial and freelance landsknechts, the Black Band of renegade
+            landsknechts in French pay is surrounded by Frundsberg's pikemen and wiped out where it stands.""",
             light="day")
-    st.put("imp-frundsberg", at=P(450, 3750), facing=240, state="engaged", move="attack", conjectural=True)
+    st.put("imp-frundsberg", at=P(450, 3750), facing=215, state="engaged", move="attack", conjectural=True)
     st.put("fr-blackband", at=P(330, 3550), facing=60, state="destroyed", conjectural=True)
     st.put("fr-swiss", state="routed")
     st.note(P(380, 3600), "Black Band exterminated", "death", conjectural=True)
 
     # Step 10
-    st.step("capture", "The king is taken", "c. 8:30",
+    st.step("capture", "The king is taken", "Before 9:00",
             """Francis fights on after his horse is killed under him, reportedly by the condottiero Cesare Hercolani.
             Surrounded by Spanish arquebusiers and German landsknechts, he is taken prisoner and led from the field. Who
             exactly took his surrender is disputed: Lannoy, three Spanish soldiers, unnamed Germans, the count of Salm
-            and Hercolani all have claimants. Tradition places his capture near the Repentita farm, which stands on the
-            Cantone Tre Miglia road.""",
+            and Hercolani all have claimants. He was taken at the Repentita farm on the Cantone Tre Miglia road, where by
+            tradition he was then housed.""",
             light="day")
     st.put("fr-gendarmes", at=P(-120, 4650), state="destroyed", conjectural=True)
     st.put("fr-francis", state="captured", by="imp", at=P(-290, 4900), conjectural=True)
-    st.note(P(-290, 4920), "Francis captured (tradition)", "capture")
+    st.note(P(-290, 4920), "Francis captured", "capture")
 
     # Step 11
-    st.step("sortie", "Leyva's sortie and the rout", "c. 8:30 to 9:00",
-            """Antonio de Leyva leads the garrison out of Pavia and overruns the 3,000 Swiss under Montmorency who hold the
-            siege lines, driving the survivors toward the river, where many are killed. The Swiss of Montmorency and
-            Flourance suffer heavy casualties as they flee. Alençon, commanding the French rearguard, has taken no part;
+    st.step("sortie", "Leyva's sortie and the rout", "8:00 to 9:00",
+            """Meanwhile Antonio de Leyva sorties with the garrison of Pavia and overruns the 3,000 Swiss under Montmorency
+            who man the siege lines. The remnants of the Swiss, Montmorency's and la Marck's alike, try to flee across the
+            river and suffer heavy casualties as they go. Alençon, commanding the French rearguard, has taken no part;
             seeing what has happened in the park, he begins to retreat toward Milan. By nine the battle is over.""",
             light="day")
-    st.put("imp-garrison", at=P(-150, -450), facing=180, move="attack", state="engaged", frame=True)
-    st.put("fr-siege-swiss", at=P(-250, -700), state="engaged", frame=True)
-    st.put("fr-siege-swiss", at=P(-350, -1500), facing=180, move="rout", state="routed", conjectural=True, frame=True)
-    st.put("fr-rear", at=P(-3000, 3300), facing=315, move="retreat", frame=False, conjectural=True)
-    st.note(P(-300, -1100), "Swiss driven toward the river", "clash", conjectural=True)
+    st.put("imp-garrison", at=P(850, -250), facing=90, move="attack", state="engaged", frame=True)
+    st.put("fr-siege-swiss", at=P(1300, -300), state="engaged", frame=True)
+    st.put("fr-siege-swiss", at=P(1550, -1350), facing=165, move="rout", state="routed", conjectural=True, frame=True)
+    st.put("fr-rear", at=P(-1950, 3300), facing=0, move="retreat", frame=False, conjectural=True)
+    st.note(P(1450, -900), "Swiss driven toward the river", "clash", conjectural=True)
 
     return st.doc(
         slug="battle-of-pavia", kind="battle", schema=2,
         entity={"name": "Battle of Pavia", "wikidata": "Q63468"},
         title="Battle of Pavia", date_label="24 February 1525", year=1525,
-        intro="""On the morning of 24 February 1525 an Imperial and Spanish army caught the French camp in the walled Visconti Park
-        outside Pavia by surprise. Francis I had besieged the city since October 1524. Lannoy, Pescara and Bourbon,
-        short of supplies and fearing they faced a larger army, broke into the park by night and attacked Mirabello castle.
-        In about four hours the French king's cavalry charge pulled him away from his infantry and artillery, the
-        landsknechts and arquebusiers of the Empire destroyed the French foot, and Francis himself was taken. The
-        victory made Charles V master of Italy and sent the king of France to a Madrid prison.""",
-        outcome="Decisive Imperial victory: the French army destroyed, Francis I captured, French power in Italy broken.",
-        uncertainty="""Unit positions are reconstructed: the sources give the park, Mirabello, the San Genesio breach and the
-        Repentita farm, but not where each formation stood. The park wall and woods are hand-drawn and conjectural, as
-        are the Imperial camp and the siege-line Swiss. Times follow Konstam as reported by Wikipedia. Strengths and
-        casualties vary by source; contingents are sized from the infobox. The identity of the man who took Francis's
-        surrender is disputed, and the flight of Montmorency's Swiss across the Ticino is a mainstream reading.""",
+        intro="""On the morning of 24 February 1525 an Imperial and Spanish army broke into the walled Visconti Park outside
+        Pavia, where most of the French army lay encamped. Francis I had besieged the city since October 1524. Lannoy,
+        Pescara and Bourbon, short of supplies and wrongly believing the French outnumbered them, breached the park wall by
+        night and attacked Mirabello castle. In about four hours the French king's cavalry charge pulled him away from his
+        infantry and masked his own artillery, the landsknechts and arquebusiers of the Empire destroyed the French foot,
+        and Francis himself was taken. Many of France's leading nobles were killed or captured, and the king was held in
+        Madrid until the Treaty of Madrid was signed.""",
+        outcome="Decisive Habsburg victory: Francis I captured, the French army broken and its remnants withdrawn across the Alps.",
+        uncertainty="""Mirabello, the San Genesio breach and the Repentita farm are known; formations, park wall and woods are
+        reconstructed. The Imperial camp lay outside the park's east wall, or by other accounts north of it. Le Fur has
+        Alençon's rearguard in the park and Montmorency with much of the infantry at San Antonio; Le Roux and Le Gall
+        put Alençon at San Lanfranco, west of the city, and Le Gall the Swiss east of it. The rearguard follows Le Gall;
+        the siege-line Swiss are placed by conjecture. Times follow Konstam. In one account the French were slow to
+        grasp the scale of the attack; in another Francis expected it that night, and the alarm sounded around 6:00. By
+        different accounts the battle lasted four hours, little more than two, or under an hour. Losses of 8,000 to
+        15,000 French and 1,000 to 1,500 Imperial have no named authority; Guicciardini gave 8,000 French and 700
+        Imperial, and Knecht, after Russell, around 1,200 killed, many more drowned in the Ticino, 10,000 prisoners and
+        over 1,500 Imperial casualties. The garrison was about 9,000 when the siege began, or 5,000 landsknechts, 500
+        arquebusiers, 300 men-at-arms and 200 light horse, and 5,000 Germans and 1,000 Spaniards when the relief was
+        sent. Alençon withdrew toward Milan, or in another account fled with 400 lances across a Ticino bridge he then
+        destroyed. The river the Swiss tried to cross is taken to be the Ticino.""",
         sources=[{"title": "Battle of Pavia - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Pavia", "kind": "web"}],
         sides=[
             {"id": "fr", "name": "Kingdom of France", "color": "#1d4ed8",

@@ -24,9 +24,9 @@
   ],
   "zoom": 3.2
  },
- "intro": "The Antonine Plague, also called the Plague of Galen, was the first known pandemic of the Roman Empire. It appeared in 165 at Smyrna and, by the ancient account, among the army besieging Seleucia in the winter of 165-166, then travelled west with the troops returning from the Parthian war of Lucius Verus. It reached Rome in 166, struck the army on the Danube and at Aquileia, killed Verus in 169, and by 172 had touched almost every part of the empire before fading about 180. The cause is uncertain, with smallpox the usual guess; the death toll of five to ten million, about a tenth of the empire, is an estimate.",
+ "intro": "The Antonine Plague, also called the Plague of Galen, was the first known pandemic of the Roman Empire. It appeared in 165 at Smyrna and, by the ancient account, among the army besieging Seleucia in the winter of 165-166, then travelled west with the troops returning from the Parthian war of Lucius Verus. It reached Rome in 166, struck the army on the Danube and at Aquileia, may have killed Verus in 169, and by 172 had touched almost every part of the empire before fading about 180. The cause is uncertain, with smallpox the usual guess; the death toll of five to ten million, about a tenth of the empire, is an estimate.",
  "outcome": "The epidemic faded around 180 after killing millions and weakening the army; its place in Rome's decline is still debated.",
- "uncertainty": "The army's route home and every infected region are reconstructions from general statements in the sources, which give no town-by-town dates; the Rhine, Danube, Egypt and Spain areas are assumptions around named towns. Sources differ on the origin (Seleucia tradition versus the earlier case at Smyrna), on the disease (smallpox, measles or another) and on the death toll, from 2 to 33 per cent of the population. No genetic evidence exists. Dio's 189 outbreak at Rome may or may not be a return of the same disease.",
+ "uncertainty": "The army's route home and every infected region are reconstructions from general statements in the sources, which give no town-by-town dates; the Rhine, Danube, Egypt and Spain areas are assumptions around named towns. Sources differ on the origin (Seleucia tradition versus the earlier case at Smyrna), and on Seleucia itself: one account has a Roman siege, another has the citizens opening their gates before the city was sacked. They differ on the disease: scholars have generally preferred smallpox, and one view holds Galen's description sufficient to identify a disease related to smallpox, while another finds it not completely consistent with smallpox and measles has been suggested; there is as yet no genetic evidence. Lucius Verus's death in 169 is put down to the plague, as certain, probable or possible, or to a fatal stroke on the road in January 169. The delay before the Roman offensive is given as two years, ending with an attack in 169, while another account has a postponed expedition setting out in the spring of 168. The death toll is estimated at 5-10 million, about 10 per cent, with estimates ranging from 2 to 33 per cent (1.5 to 25 million); other figures, given without a named source, put deaths in the 165-168 outbreak at about 3.5 to 5 million and the total at 7 to 8 million, and Otto Seeck believed over half the population perished. Dio's 189 outbreak at Rome is described both as the disease returning and as another, possibly related, epidemic.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -62,7 +62,7 @@
    "id": "army",
    "side": "rome",
    "kind": "army",
-   "label": "Verus's returning army"
+   "label": "Army returning from Parthia"
   },
   {
    "id": "danubearmy",
@@ -124,7 +124,8 @@
    ],
    "active": false,
    "entity": {
-    "name": "Aquileia"
+    "name": "Aquileia",
+    "wikidata": "Q2859274"
    }
   },
   {
@@ -314,152 +315,216 @@
      38.419
     ],
     [
-     26.7204,
-     38.3224
+     26.95,
+     38.47
     ],
     [
-     26.314,
-     38.2245
+     26.82,
+     38.55
     ],
     [
-     25.9086,
-     38.1251
+     26.62,
+     38.78
     ],
     [
-     25.5044,
-     38.0243
+     26.285,
+     38.7905
     ],
     [
-     25.1012,
-     37.9222
+     25.95,
+     38.8
     ],
     [
-     24.6992,
-     37.8187
+     25.6248,
+     38.7504
     ],
     [
-     24.2983,
-     37.7138
+     25.3,
+     38.7
     ],
     [
-     23.8986,
-     37.6076
+     25.0494,
+     38.5253
     ],
     [
-     23.5,
-     37.5
+     24.8,
+     38.35
     ],
     [
-     23.1173,
-     37.6512
+     24.65,
+     38.07
     ],
     [
-     22.733,
-     37.8012
+     24.62,
+     37.9
     ],
     [
-     22.3472,
-     37.95
+     24.4,
+     37.8
     ],
     [
-     21.9598,
-     38.0974
+     24.2,
+     37.68
     ],
     [
-     21.5708,
-     38.2436
+     24.18,
+     37.45
     ],
     [
-     21.1803,
-     38.3886
+     23.889,
+     37.2004
     ],
     [
-     20.7882,
-     38.5322
+     23.6,
+     36.95
     ],
     [
-     20.3946,
-     38.6745
+     23.5328,
+     36.6667
     ],
     [
-     19.9994,
-     38.8154
+     23.4662,
+     36.3834
     ],
     [
-     19.6026,
-     38.9551
+     23.4,
+     36.1
     ],
     [
-     19.2043,
-     39.0934
+     23.0662,
+     36.0509
     ],
     [
-     18.8044,
-     39.2303
+     22.7329,
+     36.0009
     ],
     [
-     18.403,
-     39.3658
+     22.4,
+     35.95
     ],
     [
-     18.0,
-     39.5
+     22.123,
+     36.1613
     ],
     [
-     17.6473,
-     39.6461
+     21.8445,
+     36.372
     ],
     [
-     17.2932,
-     39.7912
+     21.5646,
+     36.582
     ],
     [
-     16.9375,
-     39.9351
+     21.2831,
+     36.7913
     ],
     [
-     16.5804,
-     40.078
+     21.0,
+     37.0
     ],
     [
-     16.2218,
-     40.2198
+     20.755,
+     37.3013
     ],
     [
-     15.8616,
-     40.3605
+     20.5081,
+     37.6021
     ],
     [
-     15.5,
+     20.2592,
+     37.9024
+    ],
+    [
+     20.0082,
+     38.2021
+    ],
+    [
+     19.7552,
+     38.5013
+    ],
+    [
+     19.5,
+     38.8
+    ],
+    [
+     19.4338,
+     39.0667
+    ],
+    [
+     19.3672,
+     39.3334
+    ],
+    [
+     19.3,
+     39.6
+    ],
+    [
+     19.0261,
+     39.8753
+    ],
+    [
+     18.75,
+     40.15
+    ],
+    [
+     18.5256,
+     40.3252
+    ],
+    [
+     18.3,
      40.5
     ],
     [
-     15.1299,
-     40.6784
+     17.94,
+     40.64
     ],
     [
-     14.7578,
-     40.8556
+     17.5068,
+     40.7324
     ],
     [
-     14.3837,
-     41.0316
+     17.0724,
+     40.8233
     ],
     [
-     14.0076,
-     41.2063
+     16.6368,
+     40.9125
     ],
     [
-     13.6294,
-     41.3799
+     16.2,
+     41.0
     ],
     [
-     13.2493,
-     41.5522
+     15.7273,
+     41.0453
     ],
     [
-     12.8672,
-     41.7232
+     15.254,
+     41.0886
+    ],
+    [
+     14.78,
+     41.13
+    ],
+    [
+     14.3882,
+     41.2547
+    ],
+    [
+     13.9948,
+     41.378
+    ],
+    [
+     13.6,
+     41.5
+    ],
+    [
+     13.2292,
+     41.6322
+    ],
+    [
+     12.8569,
+     41.7632
     ],
     [
      12.483,
@@ -840,7 +905,7 @@
    "id": "smyrna",
    "title": "A near-fatal fever at Smyrna",
    "time": "165",
-   "narrative": "The first documented case of the plague is placed at Smyrna, a great Anatolian city of the Roman province of Asia, in 165. The orator Aelius Aristides fell so ill that he nearly died, and his writings preserve the episode. Roman tradition looked elsewhere for the origin and told of an outrage in the east, but the surviving evidence points to the Aegean coast already being touched before the army returned from Mesopotamia. Nothing more can be said of the first victims, and the cause of the sickness is still disputed.",
+   "narrative": "The first documented case of the plague is placed at Smyrna, one of the principal cities of Roman Asia on the Aegean coast of Anatolia, in 165. The orator Aelius Aristides caught the disease and almost died; he survived, but became less active and renewed his devotion to the healing god Asclepius. Roman tradition looked elsewhere for the origin and blamed the army in Mesopotamia, but this case is recorded before the soldiers came back in early 166. The cause of the sickness is still disputed.",
    "date": {
     "year": 165
    },
@@ -884,7 +949,7 @@
    "id": "seleucia",
    "title": "Winter outbreak at Seleucia",
    "time": "Winter 165-166",
-   "narrative": "Ancient writers agree that the epidemic broke out among the Roman army besieging Seleucia on the Tigris in the winter of 165-166, during the Parthian war of Lucius Verus. The Romans later explained it as divine punishment for soldiers who violated a temple in the city. Seleucia fell and Ctesiphon, the Parthian capital close by, was sacked, and the war ended in 166. Whether the disease started here or reached the army from the Aegean coast, the soldiers were about to carry it west.",
+   "narrative": "Ancient writers agree that the epidemic probably appeared during the Roman siege of Seleucia on the Tigris in the winter of 165-166, during the Parthian war of Lucius Verus. Roman tradition blamed it on the army's violation of a temple in the city. Ctesiphon, the Parthian capital across the river, was taken and sacked; Seleucia, which opened its gates, was sacked as well, and the war ended in 166. Whether the disease started here is uncertain, given the earlier case at Smyrna, but the army, weakened by plague and short of supplies, made it back to Roman territory.",
    "positions": {
     "army": {
      "at": [
@@ -967,7 +1032,7 @@
    "id": "return",
    "title": "The army carries it west",
    "time": "Early 166",
-   "narrative": "The returning troops are the usual explanation for how the disease crossed the empire. From Mesopotamia the army went by way of Syria and Anatolia to Italy, and the sickness travelled with it. The line drawn here is a reconstruction from the general direction the sources give, with a sea leg from the Aegean to Italy; no ancient writer traces the march town by town. In the eastern cities the first wave of illness had already begun to kill.",
+   "narrative": "The returning troops are the usual explanation for how the disease crossed the empire: the soldiers carried it back from Parthian territory in early 166, and from the east it spread westward. The army's road home through Syria and Anatolia, with a sea crossing to Italy, is a reconstruction. Lucius Verus returned to Rome and was awarded a triumph, in which both emperors paraded.",
    "positions": {
     "army": {
      "at": [
@@ -998,16 +1063,104 @@
        37.5
       ],
       [
+       28.5,
+       38.0
+      ],
+      [
        27.128,
        38.419
       ],
       [
-       23.5,
-       37.5
+       26.95,
+       38.47
       ],
       [
-       18.0,
-       39.5
+       26.82,
+       38.55
+      ],
+      [
+       26.62,
+       38.78
+      ],
+      [
+       25.95,
+       38.8
+      ],
+      [
+       25.3,
+       38.7
+      ],
+      [
+       24.8,
+       38.35
+      ],
+      [
+       24.65,
+       38.07
+      ],
+      [
+       24.62,
+       37.9
+      ],
+      [
+       24.4,
+       37.8
+      ],
+      [
+       24.2,
+       37.68
+      ],
+      [
+       24.18,
+       37.45
+      ],
+      [
+       23.6,
+       36.95
+      ],
+      [
+       23.4,
+       36.1
+      ],
+      [
+       22.4,
+       35.95
+      ],
+      [
+       21.0,
+       37.0
+      ],
+      [
+       19.5,
+       38.8
+      ],
+      [
+       19.3,
+       39.6
+      ],
+      [
+       18.75,
+       40.15
+      ],
+      [
+       18.3,
+       40.5
+      ],
+      [
+       17.94,
+       40.64
+      ],
+      [
+       16.2,
+       41.0
+      ],
+      [
+       14.78,
+       41.13
+      ],
+      [
+       13.6,
+       41.5
       ],
       [
        12.483,
@@ -1229,152 +1382,216 @@
        38.419
       ],
       [
-       26.7204,
-       38.3224
+       26.95,
+       38.47
       ],
       [
-       26.314,
-       38.2245
+       26.82,
+       38.55
       ],
       [
-       25.9086,
-       38.1251
+       26.62,
+       38.78
       ],
       [
-       25.5044,
-       38.0243
+       26.285,
+       38.7905
       ],
       [
-       25.1012,
-       37.9222
+       25.95,
+       38.8
       ],
       [
-       24.6992,
-       37.8187
+       25.6248,
+       38.7504
       ],
       [
-       24.2983,
-       37.7138
+       25.3,
+       38.7
       ],
       [
-       23.8986,
-       37.6076
+       25.0494,
+       38.5253
       ],
       [
-       23.5,
-       37.5
+       24.8,
+       38.35
       ],
       [
-       23.1173,
-       37.6512
+       24.65,
+       38.07
       ],
       [
-       22.733,
-       37.8012
+       24.62,
+       37.9
       ],
       [
-       22.3472,
-       37.95
+       24.4,
+       37.8
       ],
       [
-       21.9598,
-       38.0974
+       24.2,
+       37.68
       ],
       [
-       21.5708,
-       38.2436
+       24.18,
+       37.45
       ],
       [
-       21.1803,
-       38.3886
+       23.889,
+       37.2004
       ],
       [
-       20.7882,
-       38.5322
+       23.6,
+       36.95
       ],
       [
-       20.3946,
-       38.6745
+       23.5328,
+       36.6667
       ],
       [
-       19.9994,
-       38.8154
+       23.4662,
+       36.3834
       ],
       [
-       19.6026,
-       38.9551
+       23.4,
+       36.1
       ],
       [
-       19.2043,
-       39.0934
+       23.0662,
+       36.0509
       ],
       [
-       18.8044,
-       39.2303
+       22.7329,
+       36.0009
       ],
       [
-       18.403,
-       39.3658
+       22.4,
+       35.95
       ],
       [
-       18.0,
-       39.5
+       22.123,
+       36.1613
       ],
       [
-       17.6473,
-       39.6461
+       21.8445,
+       36.372
       ],
       [
-       17.2932,
-       39.7912
+       21.5646,
+       36.582
       ],
       [
-       16.9375,
-       39.9351
+       21.2831,
+       36.7913
       ],
       [
-       16.5804,
-       40.078
+       21.0,
+       37.0
       ],
       [
-       16.2218,
-       40.2198
+       20.755,
+       37.3013
       ],
       [
-       15.8616,
-       40.3605
+       20.5081,
+       37.6021
       ],
       [
-       15.5,
+       20.2592,
+       37.9024
+      ],
+      [
+       20.0082,
+       38.2021
+      ],
+      [
+       19.7552,
+       38.5013
+      ],
+      [
+       19.5,
+       38.8
+      ],
+      [
+       19.4338,
+       39.0667
+      ],
+      [
+       19.3672,
+       39.3334
+      ],
+      [
+       19.3,
+       39.6
+      ],
+      [
+       19.0261,
+       39.8753
+      ],
+      [
+       18.75,
+       40.15
+      ],
+      [
+       18.5256,
+       40.3252
+      ],
+      [
+       18.3,
        40.5
       ],
       [
-       15.1299,
-       40.6784
+       17.94,
+       40.64
       ],
       [
-       14.7578,
-       40.8556
+       17.5068,
+       40.7324
       ],
       [
-       14.3837,
-       41.0316
+       17.0724,
+       40.8233
       ],
       [
-       14.0076,
-       41.2063
+       16.6368,
+       40.9125
       ],
       [
-       13.6294,
-       41.3799
+       16.2,
+       41.0
       ],
       [
-       13.2493,
-       41.5522
+       15.7273,
+       41.0453
       ],
       [
-       12.8672,
-       41.7232
+       15.254,
+       41.0886
+      ],
+      [
+       14.78,
+       41.13
+      ],
+      [
+       14.3882,
+       41.2547
+      ],
+      [
+       13.9948,
+       41.378
+      ],
+      [
+       13.6,
+       41.5
+      ],
+      [
+       13.2292,
+       41.6322
+      ],
+      [
+       12.8569,
+       41.7632
       ],
       [
        12.483,
@@ -1396,7 +1613,7 @@
    "id": "rome",
    "title": "Rome and the physician Galen",
    "time": "166-168",
-   "narrative": "The plague reached Rome in 166. The Greek physician Galen left the city for his home in Asia Minor in that year and was recalled in 168 by the two emperors. His brief account is the best medical record, naming fever, diarrhea, a sore throat and a skin eruption, dry or pustular, on about the ninth day. It does not settle what the illness was: most scholars lean to smallpox, but his description does not fit it completely, and measles has also been suggested.",
+   "narrative": "The plague reached Rome in 166. The Greek physician Galen, in the city when it struck, left that year for his home in Asia Minor and returned in 168, summoned by the two emperors. His brief, scattered references name fever, diarrhea, a sore throat and a skin eruption, sometimes dry and sometimes pustular, on the ninth day of the illness. They do not settle what the illness was: scholars have generally preferred smallpox, but his description does not fit it completely, and measles has also been suggested.",
    "date": {
     "year": 166,
     "end": {
@@ -1453,7 +1670,7 @@
    "id": "danube",
    "title": "Plague and war on the Danube",
    "time": "166-168",
-   "narrative": "Just as the disease spread, Germanic peoples began invading Roman land south of the middle Danube, and the Marcomannic Wars opened in about 166. Ancient writers describe the army as nearly wiped out; the empire's manpower shortage left Marcus Aurelius unable to attack for two years. The Danube area drawn here marks the frontier belt where army and war met the epidemic, and its exact reach is an assumption. The sickness may also have hurt the tribes across the river.",
+   "narrative": "Just as the disease spread, Germanic peoples began invading Roman land south of the middle Danube, and the Marcomannic Wars opened in about 166. Ancient writers describe the army as reduced almost to extinction. With the army struggling for manpower, the plague severely limited Rome's response, and the punitive expedition Marcus Aurelius planned was put off. The sickness may also have hurt the tribes across the river.",
    "positions": {
     "army": {
      "state": "hidden"
@@ -1519,7 +1736,7 @@
    "id": "aquileia",
    "title": "Winter camp at Aquileia",
    "time": "Winter 168-169",
-   "narrative": "In the winter of 168-169 Galen was with troops at Aquileia, the gateway to north-eastern Italy, when the plague broke out among them, and he watched it at first hand. The two emperors were there as well. Moving the Danube force back toward Italy is a reconstruction; the sources place Galen and the emperors at Aquileia but say little of the army's wider moves. The outbreak at the army's winter base shows how the camps themselves served as crowded places where infection could spread.",
+   "narrative": "In the spring of 168 Marcus Aurelius and Lucius Verus left Rome and made their headquarters at Aquileia, a major Roman city and frontier military base near the head of the Adriatic. They crossed the Alps into Pannonia, where the Marcomanni and Victuali reportedly withdrew as the imperial army approached, and came back to Aquileia for winter quarters. In the winter of 168-169 the plague broke out among the troops stationed there, and Galen was present to see it at first hand.",
    "positions": {
     "danubearmy": {
      "at": [
@@ -1571,6 +1788,21 @@
      "role": "eyewitness at the camp"
     },
     {
+     "name": "Aquileia",
+     "wikidata": "Q2859274",
+     "role": "imperial headquarters and winter quarters"
+    },
+    {
+     "name": "Marcus Aurelius",
+     "wikidata": "Q1430",
+     "role": "co-emperor"
+    },
+    {
+     "name": "Lucius Verus",
+     "wikidata": "Q1433",
+     "role": "co-emperor"
+    },
+    {
      "name": "Roman Empire",
      "wikidata": "Q2277",
      "show": true
@@ -1591,7 +1823,7 @@
    "id": "verus",
    "title": "Death of Lucius Verus",
    "time": "169",
-   "narrative": "Lucius Verus, who had led the eastern war whose army was the traditional carrier, died in 169, and the sources name the plague as a cause. Marcus Aurelius, now sole emperor, had to rebuild an army reduced by sickness and, according to the ancient writers, recruited gladiators, slaves and bandits. His own later death at the end of the plague years is also put down by some to the same disease. Rome, the empire's greatest city, was hard hit at the heart of the crisis.",
+   "narrative": "Lucius Verus, who had directed the Parthian war whose returning army was the traditional carrier, fell ill on the way back to Rome from the front and died in January or February 169. Accounts differ on the cause: the plague, given as certain, probable or possible, or a fatal stroke; a story of poisoning is thought unlikely. Marcus Aurelius, now sole emperor, had to rebuild an army reduced by sickness and recruited soldiers from among \"gladiators, slaves, and bandits\". The disease was particularly deadly in the cities and within the army, and Marcus himself would die in 180, possibly of it.",
    "date": {
     "year": 169
    },
@@ -1606,7 +1838,7 @@
     {
      "name": "Lucius Verus",
      "wikidata": "Q1433",
-     "role": "died of the plague"
+     "role": "co-emperor, died in 169"
     },
     {
      "name": "Marcus Aurelius",
@@ -1630,7 +1862,7 @@
    "id": "offensive",
    "title": "The army rebuilt, the offensive",
    "time": "169-171",
-   "narrative": "After the two-year pause the emperor attacked the Germanic tribes in 169, and by 171 the Roman army had driven the invaders from imperial territory. The war went on in fits until 180. Instability along the frontier, together with the disease, left the middle Danube a region of constant loss and recovery. The movement back to the Danube is reconstructed, since the sources describe the offensive but give no marching line.",
+   "narrative": "After a delay of two years the emperor launched an attack against the Germanic tribes in 169. While the army was occupied, the Marcomanni crossed the Danube, defeated a Roman force near Carnuntum and besieged Aquileia, but by 171 the Roman army had driven the invaders out of Roman territory. The war went on sporadically until 180, and the ongoing conflict fed a cycle of instability in the region. The army's march back to the Danube is reconstructed.",
    "positions": {
     "danubearmy": {
      "at": [
@@ -1697,7 +1929,7 @@
    "id": "everywhere",
    "title": "Nearly every corner of the empire",
    "time": "172",
-   "narrative": "By 172 the plague had reached almost every corner of the empire, according to the traditional account, and Ammianus Marcellinus wrote that it spread to Gaul and to the legions on the Rhine. These areas, along with Egypt and Spain, are drawn as infected in a general way: the sources give the reach, not a dated town-by-town spread. Estimates of the dead vary widely, from 2 to 33 per cent of the empire's population, with about ten per cent the common figure, and higher losses in cities and the army.",
+   "narrative": "By 172 the plague had reached nearly every corner of the empire, and Ammianus Marcellinus reported that it spread to Gaul and to the legions along the Rhine. Archaeological records suggest that Roman trade in the Indian Ocean from the ports of Roman Egypt suffered a major setback after the plague. Estimates of the dead vary widely, from 2 to 33 per cent of the empire's population, with most around ten per cent and death rates of up to 15 per cent in the cities and the army.",
    "date": {
     "year": 172
    },
@@ -1722,7 +1954,7 @@
     {
      "name": "Roman Egypt",
      "wikidata": "Q202311",
-     "role": "province drawn infected"
+     "role": "its Indian Ocean trade suffered"
     }
    ],
    "features": {
@@ -1737,14 +1969,6 @@
     "riberia": {
      "active": true,
      "state": "infected"
-    },
-    "reast": {
-     "active": true,
-     "state": "recovered"
-    },
-    "ranat": {
-     "active": true,
-     "state": "recovered"
     }
    }
   },
@@ -1752,7 +1976,7 @@
    "id": "tail",
    "title": "A long tail",
    "time": "173-179",
-   "narrative": "The sickness did not end quickly. It lasted, in waves, until about 180, with the Marcomannic fighting dragging on along the Danube. Historians disagree on how much it mattered: some, following Niebuhr, saw the start of decline, while a team of six historians has questioned that extreme view and pointed to a less catastrophic result. Recent work links the epidemic with a cooler, drier phase, and some have suggested a rise in the cult of Asclepius, which the inscriptions do not support.",
+   "narrative": "The sickness did not end quickly. Galen called it very long lasting, and it endured until about 180, with the Marcomannic fighting dragging on along the Danube. Historians disagree on how much it mattered: some, following Niebuhr, saw the start of decline, while a team of six historians has questioned that \"extreme\" position as ignoring scholarship that suggests a less than catastrophic outcome. Research published in 2024 links the epidemic with a cooler, drier climate phase, and some have suggested a rise in the cult of Asclepius, which the inscriptions do not support.",
    "date": {
     "year": 173,
     "end": {
@@ -1801,7 +2025,7 @@
    "id": "end",
    "title": "The end of the plague, 180",
    "time": "180",
-   "narrative": "The epidemic is reckoned to have ended around 180, the year Marcus Aurelius died, perhaps of the disease. Cassius Dio reports that another outbreak followed in Rome in 189, killing up to 2,000 people a day, though whether that was the same illness returning, and whether it reached beyond the capital, is unknown. The total death toll is put at five to ten million, roughly a tenth of the empire.",
+   "narrative": "The epidemic is reckoned to have ended around 180, the year Marcus Aurelius died, perhaps of the disease. Cassius Dio reports that another outbreak followed in Rome in 189, killing up to 2,000 people a day; it was possibly a return of the same disease, and whether it reached beyond the capital is unknown. The total death toll is put at five to ten million, roughly a tenth of the empire.",
    "date": {
     "year": 180
    },
@@ -1825,6 +2049,14 @@
     }
    ],
    "features": {
+    "reast": {
+     "active": true,
+     "state": "recovered"
+    },
+    "ranat": {
+     "active": true,
+     "state": "recovered"
+    },
     "ritaly": {
      "active": true,
      "state": "recovered"

@@ -27,9 +27,9 @@
   ],
   "zoom": 5.8
  },
- "intro": "In the summer of 1943 the Germans tried to cut off the Kursk salient, a bulge in the Eastern Front left by the winter fighting. Operation Citadel opened on 5 July, with Model's 9th Army attacking from the north and Hoth's 4th Panzer Army from the south. The Soviets, forewarned, had built deep belts of trenches, mines and anti-tank guns and held back strong reserves. The northern thrust was halted within a week, in the south the tank battle at Prokhorovka stopped the II SS Panzer Corps on 12 July, and Hitler called off the offensive soon after as the Allies landed in Sicily. The Red Army then went over to the attack in Operation Kutuzov against Orel and in Operation Rumyantsev against Belgorod and Kharkov. This map follows the build-up, the two pincers, the counter-offensives and the passing of the strategic initiative. Routes and shaded areas are reconstructions.",
+ "intro": "In the summer of 1943 the Germans tried to cut off the Kursk salient, a bulge in the Eastern Front left by the winter fighting. Operation Citadel opened on 5 July, with Model's 9th Army attacking from the north and Hoth's 4th Panzer Army from the south. The Soviets, forewarned, had built deep belts of trenches, mines and anti-tank guns and held back strong reserves. The northern thrust was halted within a week, in the south the tank battle at Prokhorovka stopped the II SS Panzer Corps on 12 July, and Hitler called off the offensive soon after as the Allies landed in Sicily. The Red Army then went over to the attack in Operation Kutuzov against Orel and in Operation Rumyantsev against Belgorod and Kharkov. The story follows the build-up, the two pincers, the counter-offensives and the passing of the strategic initiative. Routes and shaded areas are reconstructions.",
  "outcome": "Soviet victory. Citadel failed after gains of 8-12 km in the north and 35 km in the south; Orel, Belgorod and Kharkov were retaken, and the Red Army kept the initiative.",
- "uncertainty": "The routes are reconstructions drawn through the towns the sources name: the German jump-off lines, the approach lines of the 5th Guards Tank Army, and the Soviet axes towards Orel, Karachev, Belgorod and Kharkov are schematic. The shaded areas are hulls around named places, not front lines, and the fronts moved daily. Olkhovatka, Akhtyrka and the Hagen line are approximate points because no coordinates were found; the positions of the unit markers are conjectural. Casualty and tank figures differ widely between Soviet, German and modern Western sources, as do accounts of how much armour was lost at Prokhorovka, and this story gives no totals for the clash.",
+ "uncertainty": "The routes are reconstructions drawn through named towns: the German jump-off lines, the approach lines of the 5th Guards Tank Army, and the Soviet axes towards Orel, Karachev, Belgorod and Kharkov are schematic. The shaded areas are hulls around named places, not front lines, and the fronts moved daily. The Hagen line is an approximate point east of Bryansk; the positions of the unit markers are conjectural. Accounts differ on when Hitler summoned Kluge and Manstein to call off Citadel: on the evening of 12 July in one, on 13 July in another. Casualty and tank figures differ widely between Soviet archival figures, German records and later estimates. David Glantz takes Grigoriy Krivosheyev's archive-based Soviet figures as the most reliable, while Roman Töppel holds official Soviet losses 40 per cent too low; for German losses, German medical data give 165,314 to 203,000 men, an estimate from German unit strengths 380,000 to 430,000, and Chris Bellamy and Max Hastings over half a million killed, wounded, missing or captured. At Prokhorovka, Rotmistrov later put German losses at 350-400 tanks on 12 July and a Soviet General Staff study at 300 tanks and 20 assault guns for 12-16 July, while German unit records show much smaller losses.",
  "legend": [
   {
    "swatch": "#475569",
@@ -300,14 +300,13 @@
   {
    "id": "olkhovatka",
    "kind": "city",
-   "label": "Olkhovatka (site approximate)",
+   "label": "Olkhovatka",
    "at": [
-    36.55,
-    52.27
+    36.12519,
+    52.25659
    ],
    "side": "ussr",
-   "active": false,
-   "conjectural": true
+   "active": false
   },
   {
    "id": "yakovlevo",
@@ -523,56 +522,56 @@
    "side": "germany",
    "area": [
     [
-     36.6057,
-     52.2585
+     36.3188,
+     52.3256
     ],
     [
-     36.586,
-     52.2416
+     36.2905,
+     52.3236
     ],
     [
-     36.5429,
-     52.2343
+     36.1406,
+     52.3436
     ],
     [
-     36.2749,
-     52.2873
+     36.118,
+     52.3514
     ],
     [
-     36.0501,
-     52.4308
+     36.0564,
+     52.4454
     ],
     [
-     36.041,
-     52.4506
+     36.0567,
+     52.4557
     ],
     [
-     36.0512,
-     52.4703
-    ],
-    [
-     36.0674,
-     52.48
+     36.069,
+     52.4692
     ],
     [
      36.0998,
-     52.486
+     52.477
     ],
     [
      36.6502,
-     52.486
+     52.477
     ],
     [
-     36.682,
-     52.4802
+     36.6744,
+     52.4725
     ],
     [
-     36.7037,
-     52.465
+     36.6865,
+     52.4653
     ],
     [
-     36.7085,
-     52.445
+     36.6936,
+     52.4454
+    ],
+    [
+     36.676,
+     52.4282
     ]
    ],
    "active": false,
@@ -586,56 +585,56 @@
    "side": "germany",
    "area": [
     [
-     36.2004,
-     50.5481
+     36.2002,
+     50.575
     ],
     [
-     36.1175,
-     50.5706
+     36.1484,
+     50.5892
     ],
     [
-     36.0868,
-     50.6245
+     36.1293,
+     50.6228
     ],
     [
-     36.1989,
-     50.8832
+     36.2368,
+     50.8708
     ],
     [
-     36.2293,
-     50.9064
+     36.2685,
+     50.8903
     ],
     [
-     36.2721,
-     50.9198
+     36.2974,
+     50.8949
     ],
     [
-     36.4487,
-     50.9253
+     36.4502,
+     50.8983
     ],
     [
-     36.5145,
-     50.9138
+     36.4913,
+     50.8912
     ],
     [
-     36.8048,
-     50.6475
+     36.759,
+     50.645
     ],
     [
-     36.8112,
-     50.6058
+     36.7709,
+     50.6199
     ],
     [
-     36.7941,
-     50.5799
+     36.7588,
+     50.5949
     ],
     [
-     36.743,
-     50.5534
+     36.7392,
+     50.5825
     ],
     [
-     36.6996,
-     50.5481
+     36.6998,
+     50.575
     ]
    ],
    "active": false,
@@ -977,7 +976,7 @@
    "id": "salient",
    "title": "A salient and two plans",
    "time": "March – June 1943",
-   "narrative": "When the thaw ended the Soviet winter offensive, it left a great bulge in the front around Kursk, with the German Orel salient to its north and the ground around Kharkov to its south. Manstein proposed in March to pinch it off, and on 15 April Hitler ordered the operation, called Citadel: Model's 9th Army would drive south from the north face, Hoth's 4th Panzer Army and Army Detachment Kempf north from the south. Moscow knew the plan through its spy networks. Zhukov urged letting the Germans attack first, and the Stavka agreed in April. Belts of trenches, mines and anti-tank guns went up in depth, with a strong reserve held behind.",
+   "narrative": "When exhaustion and the spring thaw ended the winter fighting in mid-March, a great bulge was left in the front around Kursk, with the German Orel salient to its north and the ground around Kharkov to its south. Manstein proposed in March to pinch it off, and on 15 April Hitler ordered the operation, called Citadel: Model's 9th Army would drive south from the north face, Hoth's 4th Panzer Army and Army Detachment Kempf north from the south. Moscow knew the plan through its spy networks. Zhukov urged letting the Germans attack first, and the Stavka agreed in April. Belts of trenches, mines and anti-tank guns went up in depth, with a strong reserve held behind.",
    "positions": {
     "g-9army": {
      "at": [
@@ -1109,7 +1108,7 @@
    "id": "north",
    "title": "5 July: the northern pincer",
    "time": "5–6 July 1943",
-   "narrative": "At 05:30 on 5 July Model's 9th Army attacked the Central Front under Rokossovsky with nine infantry divisions and one panzer division, keeping most of its armour back to exploit a breach. Minefields, entrenched riflemen and artillery that had been trained on the German start lines slowed the infantry and Tigers. A three-hour tank battle cost the Soviets 42 tanks and the Germans seven, yet the reserves of the 13th Army sealed the opening. By 6 July the attack frontage had shrunk from 45 to 40 kilometres, and the day's gain was counted in single kilometres.",
+   "narrative": "At 05:30 on 5 July Model's 9th Army attacked the Central Front under Rokossovsky with nine infantry divisions and one panzer division, keeping most of its armour back to exploit a breach. Heavily mined ground covered by artillery fire and the fortified positions of the 15th Rifle Division slowed the advance. A three-hour tank battle cost the Soviets 42 tanks, while the Germans lost two Tigers and had five more immobilised, yet the rest of the 13th Army's 29th Rifle Corps moved up and sealed the breach. On the first day the Germans advanced 8 to 9.7 kilometres and reached Ponyri, in the second belt; by 6 July the attack frontage had shrunk from 45 to 40 kilometres.",
    "positions": {
     "g-9army": {
      "at": [
@@ -1227,56 +1226,56 @@
      "active": true,
      "area": [
       [
-       36.6057,
-       52.2585
+       36.3188,
+       52.3256
       ],
       [
-       36.586,
-       52.2416
+       36.2905,
+       52.3236
       ],
       [
-       36.5429,
-       52.2343
+       36.1406,
+       52.3436
       ],
       [
-       36.2749,
-       52.2873
+       36.118,
+       52.3514
       ],
       [
-       36.0501,
-       52.4308
+       36.0564,
+       52.4454
       ],
       [
-       36.041,
-       52.4506
+       36.0567,
+       52.4557
       ],
       [
-       36.0512,
-       52.4703
-      ],
-      [
-       36.0674,
-       52.48
+       36.069,
+       52.4692
       ],
       [
        36.0998,
-       52.486
+       52.477
       ],
       [
        36.6502,
-       52.486
+       52.477
       ],
       [
-       36.682,
-       52.4802
+       36.6744,
+       52.4725
       ],
       [
-       36.7037,
-       52.465
+       36.6865,
+       52.4653
       ],
       [
-       36.7085,
-       52.445
+       36.6936,
+       52.4454
+      ],
+      [
+       36.676,
+       52.4282
       ]
      ]
     },
@@ -1290,7 +1289,7 @@
    "id": "south",
    "title": "5 July: the southern pincer",
    "time": "5–6 July 1943",
-   "narrative": "On the south face the main blow fell on Hoth's 4th Panzer Army. The II SS Panzer Corps opened its attack at dawn with 494 tanks and assault guns, 42 of them Tigers, on a twelve-kilometre front and broke the first Soviet belt by 09:00. The XLVIII Panzer Corps, with Grossdeutschland, was held up by minefields and marshy ground. By evening both had driven a wedge into the 6th Guards Army, but the 1st SS Division had lost about 30 tanks and Totenkopf made little ground. Vatutin's Voronezh Front, drawing in tank reserves, held the second belt into 6 July.",
+   "narrative": "On the south face Manstein's main attack was delivered by Hoth's 4th Panzer Army. The II SS Panzer Corps opened its attack at dawn with 494 tanks and assault guns, 42 of them Tigers, on a twelve-kilometre front and broke the first Soviet belt by 09:00. The XLVIII Panzer Corps, with Grossdeutschland, was held up by minefields and marshy ground. By evening both had driven a wedge into the 6th Guards Army, but the 1st SS Division had lost about 30 tanks and Totenkopf made little ground. Vatutin's Voronezh Front, drawing in tank reserves, held the second belt into 6 July.",
    "positions": {
     "g-9army": {
      "state": "hidden"
@@ -1449,56 +1448,56 @@
      "active": true,
      "area": [
       [
-       36.2004,
-       50.5481
+       36.2002,
+       50.575
       ],
       [
-       36.1175,
-       50.5706
+       36.1484,
+       50.5892
       ],
       [
-       36.0868,
-       50.6245
+       36.1293,
+       50.6228
       ],
       [
-       36.1989,
-       50.8832
+       36.2368,
+       50.8708
       ],
       [
-       36.2293,
-       50.9064
+       36.2685,
+       50.8903
       ],
       [
-       36.2721,
-       50.9198
+       36.2974,
+       50.8949
       ],
       [
-       36.4487,
-       50.9253
+       36.4502,
+       50.8983
       ],
       [
-       36.5145,
-       50.9138
+       36.4913,
+       50.8912
       ],
       [
-       36.8048,
-       50.6475
+       36.759,
+       50.645
       ],
       [
-       36.8112,
-       50.6058
+       36.7709,
+       50.6199
       ],
       [
-       36.7941,
-       50.5799
+       36.7588,
+       50.5949
       ],
       [
-       36.743,
-       50.5534
+       36.7392,
+       50.5825
       ],
       [
-       36.6996,
-       50.5481
+       36.6998,
+       50.575
       ]
      ]
     },
@@ -1516,8 +1515,8 @@
    "positions": {
     "g-9army": {
      "at": [
-      36.505911,
-      52.332952
+      36.081115,
+      52.319542
      ]
     },
     "g-ss": {
@@ -1553,8 +1552,8 @@
        52.31922
       ],
       [
-       36.505911,
-       52.332952
+       36.081115,
+       52.319542
       ]
      ],
      "label": "Ponyri and Olkhovatka"
@@ -1673,12 +1672,12 @@
        52.3192
       ],
       [
-       36.45,
-       52.3
+       36.2,
+       52.29
       ],
       [
-       36.55,
-       52.27
+       36.1252,
+       52.2566
       ]
      ]
     },
@@ -1721,124 +1720,124 @@
     "german-north": {
      "area": [
       [
-       36.3306,
-       52.1591
+       36.3231,
+       52.2955
       ],
       [
-       36.2886,
-       52.1556
+       36.3017,
+       52.2922
       ],
       [
-       36.2408,
-       52.1735
+       36.1197,
+       52.293
       ],
       [
-       35.9406,
-       52.4233
+       36.0937,
+       52.2983
       ],
       [
-       35.9263,
-       52.4484
+       35.9615,
+       52.4367
       ],
       [
-       35.9377,
-       52.4741
+       35.9558,
+       52.4514
       ],
       [
-       35.9709,
-       52.4913
+       35.964,
+       52.4657
       ],
       [
-       35.9996,
-       52.495
+       35.9834,
+       52.475
       ],
       [
-       36.7004,
-       52.495
+       35.9998,
+       52.477
+      ],
+      [
+       36.7002,
+       52.477
+      ],
+      [
+       36.7256,
+       52.472
+      ],
+      [
+       36.7378,
+       52.4641
       ],
       [
        36.7427,
-       52.4867
+       52.4429
       ],
       [
-       36.7695,
-       52.4651
-      ],
-      [
-       36.7711,
-       52.4381
-      ],
-      [
-       36.6064,
-       52.2412
-      ],
-      [
-       36.5804,
-       52.2291
+       36.7209,
+       52.4262
       ]
      ]
     },
     "german-south": {
      "area": [
       [
-       36.1006,
-       50.5281
+       36.1004,
+       50.555
       ],
       [
-       36.0235,
-       50.5469
+       36.0522,
+       50.5668
       ],
       [
-       35.987,
-       50.5941
+       36.0294,
+       50.5963
       ],
       [
-       36.0365,
-       50.9075
+       36.0791,
+       50.9047
       ],
       [
-       36.0669,
-       50.9493
+       36.0888,
+       50.9231
       ],
       [
-       36.2169,
-       51.0494
+       36.2481,
+       51.0309
       ],
       [
-       36.2668,
-       51.0688
+       36.2733,
+       51.0417
       ],
       [
-       36.6867,
-       51.1015
+       36.6237,
+       51.0349
       ],
       [
-       36.7343,
-       51.0986
+       36.6622,
+       51.0263
       ],
       [
-       36.7758,
-       51.0839
+       36.6869,
+       51.0058
       ],
       [
-       36.8117,
-       51.0455
+       36.9164,
+       50.6156
       ],
       [
-       36.9608,
-       50.6154
+       36.9208,
+       50.5986
       ],
       [
-       36.9447,
-       50.5605
+       36.908,
+       50.5742
       ],
       [
-       36.9132,
-       50.5403
+       36.8885,
+       50.5622
       ],
       [
-       36.8494,
-       50.5281
+       36.8496,
+       50.555
       ]
      ]
     },
@@ -1862,7 +1861,7 @@
    "id": "prokhorovka",
    "title": "Prokhorovka",
    "time": "12 July 1943",
-   "narrative": "At dawn on 12 July the Germans meant to storm the village of Prokhorovka, while Rotmistrov's tank army, hidden in an assembly area behind it, was ordered forward at 08:30. Massed Soviet armour came down the slopes toward the II SS Panzer Corps, and 3rd SS Panzer Division, on the German right, met the 33rd Guards Rifle Corps in a hard fight and lost about half its armour. Elsewhere the Soviet attacks were thrown back by Leibstandarte and Das Reich. Both sides lost heavily. The SS corps did not take the village, and the German drive north stopped there.",
+   "narrative": "On 12 July the II SS Panzer Corps was to resume its advance on Prokhorovka, while Rotmistrov's tank army, moved overnight to an assembly area just behind the village, was ordered forward at 08:30. Massed Soviet armour came down the slopes toward the II SS Panzer Corps. To the north, along the Psel, the 3rd SS Panzer Division was engaged by the 33rd Guards Rifle Corps and lost half its armour reaching the Kartashyovka-Prokhorovka road. Elsewhere the Soviet attacks were thrown back by Leibstandarte and Das Reich. The Soviet counter-attack failed with heavy losses, but the SS corps did not take the village, and the German drive north stopped there.",
    "positions": {
     "g-ss": {
      "at": [
@@ -1978,7 +1977,7 @@
    "id": "halt-kutuzov",
    "title": "Citadel halted, Kutuzov launched",
    "time": "12–17 July 1943",
-   "narrative": "On 12 July, with the northern thrust halted, the Soviets attacked the Orel salient behind Model's army. Operation Kutuzov hit it from the north and east, with Bagramyan's 11th Guards Army leading the Western Front. On 13 July Hitler summoned Kluge and Manstein: the Western Allies had landed in Sicily two days earlier, and he ordered the offensive stopped. Manstein pressed on in the south on 14 July with Operation Roland, but on 17 July the II SS Panzer Corps was ordered to withdraw, and on 18 July the 9th Army was back where it had started.",
+   "narrative": "On 12 July, with the northern thrust halted, the Soviets attacked the Orel salient behind Model's army. Operation Kutuzov hit it from the north and east, with Bagramyan's 11th Guards Army leading the Western Front. Hitler then summoned Kluge and Manstein to his headquarters in East Prussia: the Western Allies had landed in Sicily on the night of 9-10 July, and he ordered the offensive stopped. Manstein pressed on in the south on 14 July with Operation Roland, but on 17 July the II SS Panzer Corps was ordered to withdraw, and on 18 July the 9th Army was back where it had started.",
    "positions": {
     "s-west": {
      "at": [
@@ -2186,7 +2185,7 @@
    "id": "orel",
    "title": "Orel and the Hagen line",
    "time": "18 July – 18 August 1943",
-   "narrative": "Within three days the Soviets committed their reserve tank armies, and 3rd Guards Tank Army drove for Orel while the 4th Tank Army pushed through the northern breach. Model sent most of his panzers to shore up the 2nd Panzer Army, and Hitler forbade retreat. By 26 July the Germans began to fall back to the Hagen position east of Bryansk. Bolkhov was liberated on 29 July, the battle for Orel began on 4 August and the city fell after one day of fighting. By 18 August the Soviets reached the Hagen line, and the counter-offensive was growing into a general advance.",
+   "narrative": "In the second phase of Kutuzov the Soviets committed their reserve tank armies, and 3rd Guards Tank Army drove for Orel while the 4th Tank Army pushed through the northern breach. Model sent most of his panzers to shore up the 2nd Panzer Army, and Hitler forbade retreat. By 26 July the Germans began to fall back to the Hagen position east of Bryansk. Bolkhov was liberated on 29 July, the battle for Orel began on 4 August and the city fell after one day of fighting. By 18 August the Soviets reached the Hagen line, and the counter-offensive was growing into a general advance.",
    "positions": {
     "g-4pz": {
      "state": "hidden"
@@ -2511,7 +2510,7 @@
    "id": "rumyantsev",
    "title": "Rumyantsev: Belgorod",
    "time": "3–7 August 1943",
-   "narrative": "On 3 August the Voronezh and Steppe Fronts opened Operation Polkovodets Rumyantsev against the southern wing of Army Group South, a blow Moscow regarded as its main offensive of 1943. After the losses of Citadel the start had been delayed for refitting. Two tank armies broke through between the 4th Panzer Army and Army Detachment Kempf near Tomarovka and Belgorod, and Belgorod was liberated on 5 August. By 7 August the Soviets had advanced about 60 kilometres to the Akhtyrka-Bogodukhov line on the Merla and formed a deep bulge in the German front.",
+   "narrative": "On 3 August the Voronezh and Steppe Fronts opened Operation Polkovodets Rumyantsev against the northern wing of Army Group South, a blow Moscow regarded as its main offensive of 1943. After the losses of Citadel the start had been delayed for refitting. Two tank armies broke through between the 4th Panzer Army and Army Detachment Kempf near Tomarovka and Belgorod; by 5 August the Soviets had advanced some 60 kilometres into the German rear and liberated Belgorod. By 7 August they had reached the Akhtyrka-Bogodukhov line on the Merla and formed a deep bulge in the German front.",
    "positions": {
     "s-voronezh": {
      "at": [
@@ -2609,7 +2608,7 @@
     {
      "name": "Nazi Germany",
      "wikidata": "Q7318",
-     "role": "rebuilt its southern defence",
+     "role": "lost Belgorod",
      "show": true
     },
     {
@@ -2925,28 +2924,28 @@
        50.0534
       ],
       [
-       35.4477,
-       50.0623
+       35.4568,
+       50.0599
       ],
       [
-       34.8943,
-       50.2211
+       34.7985,
+       50.2196
       ],
       [
-       34.8247,
-       50.2876
+       34.7224,
+       50.2868
       ],
       [
-       34.8459,
-       50.3665
+       34.7435,
+       50.3688
       ],
       [
-       34.9164,
-       50.4072
+       34.8181,
+       50.4101
       ],
       [
-       36.1929,
-       50.788
+       36.1969,
+       50.7886
       ],
       [
        36.2937,
@@ -2988,7 +2987,7 @@
    "id": "kharkov",
    "title": "Kharkov and the turn of the war",
    "time": "23 August 1943",
-   "narrative": "After the setback west of Kharkov the Red Army turned on the city. The Soviets call the operation the Belgorod-Kharkov offensive; to the Germans it was the Fourth Battle of Kharkov. After heavy fighting Kharkov was liberated on 23 August. In seven weeks the maximum German advance had been 8-12 kilometres in the north and 35 in the south, the Wehrmacht had lost much of its armour and its reserves, and the Red Army, which had won the whole summer, held the strategic initiative until the end of the war.",
+   "narrative": "After the setback west of Kharkov the Red Army turned on the city. The Soviets call the operation the Belgorod-Kharkov offensive; to the Germans it was the Fourth Battle of Kharkov. After heavy fighting Kharkov was liberated on 23 August. The deepest German advance had been 8-12 kilometres in the north and 35 in the south, the Wehrmacht had lost heavily in men and tanks and lacked strategic reserves, and the Red Army, whose counter-offensives were its first successful summer offensives of the war, held the strategic initiative until the end of the war.",
    "positions": {
     "g-ss": {
      "state": "hidden"
@@ -3106,52 +3105,52 @@
        49.9544
       ],
       [
-       36.3289,
-       49.9047
+       36.3005,
+       49.8941
       ],
       [
        36.2042,
        49.8858
       ],
       [
-       35.4592,
-       50.0593
+       35.4568,
+       50.0599
       ],
       [
-       34.8943,
-       50.2211
+       34.7985,
+       50.2196
       ],
       [
-       34.8247,
-       50.2876
+       34.7224,
+       50.2868
       ],
       [
-       34.8318,
-       50.3481
+       34.7288,
+       50.3497
       ],
       [
-       34.9164,
-       50.4072
+       34.8181,
+       50.4101
       ],
       [
-       36.1929,
-       50.788
+       36.1657,
+       50.7824
       ],
       [
        36.2937,
        50.7837
       ],
       [
-       36.6494,
-       50.696
+       36.679,
+       50.6865
       ],
       [
-       36.7266,
-       50.6575
+       36.7429,
+       50.6392
       ],
       [
-       36.7549,
-       50.5774
+       36.7573,
+       50.5984
       ]
      ]
     },

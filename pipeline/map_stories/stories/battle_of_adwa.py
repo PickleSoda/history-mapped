@@ -33,12 +33,13 @@ def build() -> dict:
     st = Story()
 
     # --- 1 camps
-    st.step("camps", "Two armies, one valley", "Evening, 28 February 1896", """
-        The Italian army under Baratieri lay in camp near Sauria, short of food and under pressure from Rome to
-        act. Some ten kilometres to the north around Adwa the Ethiopian host of Menelik II had gathered, tens of
-        thousands strong, fed by an army of camp followers that was itself running out of local supplies.
-        Baratieri decided on a night march to seize the heights facing the Ethiopian camps and fight from high
-        ground. The Ethiopians, for their part, were about to break camp to forage.""")
+    st.step("camps", "Two armies, one valley", "Late February 1896", """
+        The Italian army under Baratieri lay dug in at Sauria, short of food and under pressure from Rome to
+        act. Some 26 kilometres away, around Adwa, the Ethiopian host of Menelik II had gathered, tens of
+        thousands strong, followed by as many camp followers and living off the land. Italian intelligence
+        wrongly reported the Ethiopians scattered across the hills, foraging. Baratieri decided on a night
+        march to seize high ground from which to meet the Ethiopians. Unknown to him, Menelik's army had
+        exhausted what the local peasants could supply, and the emperor planned to break camp.""")
     st.put("it-albertone", at=P(1700, -9600), facing=0, width=450, depth=80, state="ready")
     st.put("it-arimondi", at=P(2800, -9500), facing=0, width=400, depth=80, state="ready")
     st.put("it-dabormida", at=P(3800, -9300), facing=0, width=500, depth=90, state="ready")
@@ -52,9 +53,10 @@ def build() -> dict:
     st.put("et-tekle", at=P(-6800, 4700), facing=180, width=300, depth=150, state="ready")
 
     # --- 2 night march
-    st.step("night-march", "The night march", "9 p.m. to 3 a.m.", """
-        At about nine in the evening Dabormida, Arimondi and Albertone set off in three columns meant to climb
-        parallel to three summits, with Ellena's reserve following an hour later. Moonlight helped the march, but
+    st.step("night-march", "The night march", "Night of 29 February to 1 March", """
+        By night Dabormida, Arimondi and Albertone set off in three columns, with Ellena's reserve
+        following behind; according to David Levering Lewis, the plan called for the columns to march in
+        parallel to the crests of three mountains. Moonlight helped the march, but
         the maps were based on local accounts and the guides' names for passes did not match the paper. The
         brigades were meant to support each other by crossfire; instead they strung out over broken ground, and
         contact between columns was soon lost.""")
@@ -65,12 +67,13 @@ def build() -> dict:
     st.put("it-baratieri", at=P(1500, -5400), move="march")
 
     # --- 3 Albertone strays
-    st.step("albertone-strays", "Albertone strays ahead", "2:30 to 5 a.m.", """
+    st.step("albertone-strays", "Albertone strays ahead", "2:30 a.m. to dawn", """
         Albertone's brigade took a wrong turn toward the Rebbi Arayeni pass, stopped for half an hour at the
         Kidane Mehret pass around 3:30, then pressed on at a brisk pace, misled by the confusion between the
         pass on the map and the Enda Kidane Mehret of the guides. By dawn he stood far in advance of the
-        others, cut off from the army. Ethiopian scouts, tipped off by an informant at the Italian
-        headquarters, warned Ras Alula, and the Ethiopian camps stirred.""", conjectural=True)
+        others, cut off from the army. At the start of the day Awalom of Enticho, an Ethiopian informant
+        working as Baratieri's interpreter, reported the Italian movements to Ras Alula, who alerted the
+        commanders facing Albertone.""", conjectural=True)
     st.put("it-albertone", at=P(-1500, 2900), move="advance", conjectural=True)
     st.put("it-arimondi", at=P(1000, -1000), move="advance", conjectural=True)
     st.put("it-dabormida", at=P(3300, -1700), move="advance", conjectural=True)
@@ -112,10 +115,10 @@ def build() -> dict:
 
     # --- 6 Albertone routs
     st.step("albertone-routed", "Menelik releases the reserve", "8 to 8:30 a.m.", """
-        Gebeyehu's frontal charge was cut down by machine gun, which steadied Albertone's men, and Menelik, shaken
-        by the losses, thought of retreat. Empress Taytu and Ras Mengesha urged him to throw in his reserve
-        of 25,000 men. His guard struck the Italians head-on, Taytu's troops hit their right and Mikael's their
-        left. At 8:30 Albertone's brigade was outflanked and its fighting retreat became a rout. The covering
+        Fitawrari Gebeyehu led a frontal charge and was killed by a machine gun; his men fell back, which
+        steadied Albertone's men, and Menelik, shaken by the losses, thought of retreat. Empress Taytu and Ras
+        Mengesha urged him to throw in his reserve of 25,000 men. His guard struck the Italians head-on, while
+        Taytu's troops attacked on the right and Mikael's on the left. At 8:30 Albertone's brigade was outflanked and its fighting retreat became a rout. The covering
         batteries were taken, Major De Rosa fell, and Albertone, his mule hit, was captured.""", conjectural=True)
     st.put("it-albertone", at=P(-300, 300), move="rout", state="routed", conjectural=True)
     st.put("it-albertone-guns", state="destroyed")
@@ -130,7 +133,8 @@ def build() -> dict:
         held by Stevani's Bersaglieri, while the other struck the junction of Mount Rajo and Kidane Meret held
         by Galliano's 3rd Native Battalion. A force of some 25,000 men, Shewans and part of the guard,
         unexpectedly occupied the rocky spur of Zeban Daaro north-west of Belah and outflanked the Italian
-        right. Two Bersaglieri companies sent to retake it were swept away.""", conjectural=True)
+        right. Stevani sent two Bersaglieri companies to retake it, but only 40 men managed to scale the rock
+        face, and they were swept away.""", conjectural=True)
     st.put("it-stevani", at=P(1900, -800), facing=330, width=300, depth=60, state="engaged", conjectural=True)
     st.put("it-galliano", at=P(-700, -250), facing=330, width=250, depth=60, state="engaged", conjectural=True)
     st.put("it-arimondi", at=P(900, -600), state="engaged")
@@ -143,7 +147,7 @@ def build() -> dict:
     # --- 8 centre collapses
     st.step("centre-collapses", "The centre collapses", "c. 11 a.m. to noon", """
         On the far left Galliano's battalion collapsed, ten of its twenty-three officers killed and only about
-        three hundred men surviving; Galliano was captured and executed. Baratieri called on Ellena's reserve,
+        three hundred men surviving; according to eyewitnesses, Galliano was captured and executed. Baratieri called on Ellena's reserve,
         but only five of its companies were free, and Colonel Nava's 5th Regiment with Menini's Alpini was
         overwhelmed. Pressed in front and outflanked on both sides, Arimondi's brigade gave way about noon, and
         Baratieri ordered a general retreat toward Adi Ugri and Adi Keyh.""", conjectural=True)
@@ -172,22 +176,26 @@ def build() -> dict:
     # --- 10 Dabormida
     st.step("dabormida-falls", "Dabormida's last attack", "10 a.m. to evening", """
         In the valley, De Vito's native battalion ran short of ammunition and broke around ten, and the
-        Ethiopian pressure grew from eleven. Dabormida, wounded but hopeful, sent a message at one o'clock that
-        never reached Baratieri. As the victors from the centre moved into the valley, he led a final charge
-        with the cry of Forward Savoy; it was thrown back and Airaghi was mortally wounded. Trying to withdraw,
-        the brigade found the plain filled with Ethiopians. Rayneri's company held the pass to the Erara
-        heights so that many could escape. Dabormida vanished and his column ended with him.""", conjectural=True)
+        Ethiopian pressure grew from eleven. Dabormida, wounded but reportedly still hopeful, sent a message at
+        one o'clock that never reached Baratieri. As the victors from the centre moved into the valley, he led a
+        final charge with the cry of Forward Savoy; it was thrown back and Airaghi was mortally wounded. Trying
+        to withdraw, the brigade found the plain filled with Ethiopians. Rayneri's company held the pass to the
+        Erara heights so that many could escape. Dabormida disappeared in the last stages of the fighting, and
+        the battle ended with the fall of his column; in the evening its survivors, now under Colonel Ragni,
+        began their final retreat.""", conjectural=True)
     st.put("et-makonnen", at=P(4300, 3000), facing=200, width=1000, depth=300, move="attack", state="engaged")
     st.put("et-menelik2", at=P(3100, 600), start=P(1000, 1500), facing=60, width=700, depth=250, move="flank", state="engaged", conjectural=True)
-    st.put("it-dabormida", at=P(4300, 1700), facing=190, move="attack", state="destroyed", conjectural=True)
+    st.put("it-dabormida", at=P(4300, 1700), facing=190, move="attack", state="routed", conjectural=True)
     st.note(P(4900, 700), "Rayneri holds the way to Erara", "event", conjectural=True)
 
     # --- 11 aftermath
     st.step("aftermath", "A victory that held", "Evening, 1 March 1896", """
-        By nightfall the Italian army had ceased to exist as a fighting force: roughly six thousand dead and
-        some 3,800 prisoners, against Ethiopian losses estimated at four to seven thousand killed. Menelik did
-        not pursue into Eritrea, short of rations and with the army restive and the rains approaching. He
-        limited his demand to the end of the Treaty of Wuchale. Italy signed the Treaty of Addis Ababa,
+        In Paul B. Henze's words, Baratieri's army had been completely annihilated, while Menelik's remained
+        intact as a fighting force. Some six thousand Italian and colonial troops were killed and around 3,800
+        captured, against Ethiopian losses estimated at four to seven thousand killed. Menelik did not pursue
+        into Eritrea; Harold Marcus notes that his army was restive after its long service in the field, short
+        of rations, and facing the coming rains. He limited his demands to little more than the abrogation of
+        the Treaty of Wuchale. Italy signed the Treaty of Addis Ababa,
         recognised Ethiopian independence, and Crispi's government fell.""")
     st.put("it-ellena", at=P(500, -7000), move="retreat", state="routed", conjectural=True)
     st.put("it-arimondi", at=P(1300, -7400), move="retreat", conjectural=True)
@@ -202,20 +210,34 @@ def build() -> dict:
         entity={"name": "Battle of Adwa", "wikidata": "Q302519"},
         title="Battle of Adwa", date_label="1 March 1896", year=1896,
         intro="""On 1 March 1896 an Italian colonial army of roughly fifteen to eighteen thousand men marched
-        by night toward the Ethiopian camps near Adwa, hoping to seize the heights and fight a defensive battle
-        against a host that outnumbered it several times over. Bad maps, poor reconnaissance and a plan that
-        split the army into three widely separated columns turned the march into disaster. Albertone's
+        by night toward the Ethiopian camps near Adwa, hoping to seize high ground from which to meet a host
+        that outnumbered it several times over. Bad maps, poor reconnaissance and columns that soon lost touch
+        with one another turned the march into disaster. Albertone's
         brigade strayed ahead and was crushed, Dabormida's drifted into a side valley, and the centre under
         Arimondi was outflanked and broken by the combined Ethiopian regional armies under Emperor Menelik II,
-        Empress Taytu and the great rases. It is among the few decisive defeats of a European army by an
-        African state in the age of imperial expansion. Positions of hills and valleys are reconstructed.""",
+        Empress Taytu and the great rases. Historians often place it among the most notable military reverses
+        suffered by European powers during the Scramble for Africa. Positions of hills and valleys are
+        reconstructed.""",
         outcome="Decisive Ethiopian victory; Italy recognised Ethiopian independence in the Treaty of Addis Ababa.",
-        uncertainty="""Sources agree on the sequence but not on exact ground. Only Adwa, Abba Garima and the Sauria
-        camp are placed from map data; the hills Rajo, Belah, Semaiata and Kidane Mehret, the Mariam Shewito
-        valley and all unit positions are reconstructed from the narrative and are marked conjectural. Ethiopian
-        strength (73,000 to over 100,000) and Italian strength (14,519 to 17,770) vary by author, as do the
-        casualty counts. Dabormida's death is unrecorded. Ethiopian bodies are shown as aggregated blocks.""",
-        sources=[{"title": "Battle of Adwa — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Adwa", "kind": "web"}],
+        uncertainty="""Only Adwa and Abba Garima are fixed points; the Sauria camp, the hills, the Mariam Shewito valley
+        and all unit positions are reconstructions. Baratieri's council of war and decision to attack are dated to 28 February in some accounts and to the evening of
+        29 February in another. The columns left at about 9 p.m. with Ellena an hour behind, or at
+        9:30 p.m. on 29 February with Ellena three hours behind; one account has the troops set out shortly
+        after midnight. Albertone's brigade broke at 8:30 a.m. or about 10:30, and the general retreat is put at about noon or at 12:30. One account has
+        Dabormida veer right, away from the army; another has him march west into the valley about three miles
+        north of Albertone. Galliano's battalion is placed on the Italian left in one account and on
+        Arimondi's right flank in another. Harold Marcus puts the Italian combat force at 14,519, David
+        Levering Lewis at 17,770; Ethiopian estimates run from 73,000 to over 100,000, the higher figure from
+        Pétridè and Pankhurst. George Berkeley records 6,133 killed on the Italian side, about 2,000 ascari
+        and 954 permanently missing among them, and 7,000 Ethiopians killed; Richard Caulk gives 5,900 dead,
+        1,000 of them askari, and, citing contemporary figures, 3,886 Ethiopians killed. The circumstances of Dabormida's death
+        remain unclear; the journalist Augustus Wylde recorded a warrior's account of shooting him.""",
+        sources=[{"title": "Battle of Adwa — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Adwa", "kind": "web"},
+                 {"title": "First Italo-Ethiopian War — Wikipedia", "url": "https://en.wikipedia.org/wiki/First_Italo-Ethiopian_War", "kind": "web"},
+                 {"title": "Vittorio Dabormida — Wikipedia", "url": "https://en.wikipedia.org/wiki/Vittorio_Dabormida", "kind": "web"},
+                 {"title": "Matteo Albertone — Wikipedia", "url": "https://en.wikipedia.org/wiki/Matteo_Albertone", "kind": "web"},
+                 {"title": "Giuseppe Arimondi — Wikipedia", "url": "https://en.wikipedia.org/wiki/Giuseppe_Arimondi", "kind": "web"},
+                 {"title": "Oreste Baratieri — Wikipedia", "url": "https://en.wikipedia.org/wiki/Oreste_Baratieri", "kind": "web"}],
         sides=[
             {"id": "a", "name": "Ethiopian Empire", "color": "#15803d",
              "polity": {"name": "Ethiopian Empire", "wikidata": "Q207521"},

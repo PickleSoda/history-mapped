@@ -9,9 +9,9 @@
  "title": "Battle of Antietam",
  "date_label": "17 September 1862",
  "year": 1862,
- "intro": "On 17 September 1862 George McClellan's Army of the Potomac, about 53,600 engaged, attacked Robert E.\n            Lee's Army of Northern Virginia, about 30,600 engaged, along Antietam Creek beside Sharpsburg, Maryland.\n            Lee had invaded the North and then divided his army; McClellan, who had read his orders, still delayed a day\n            and then fought three separate battles: Hooker and the Cornfield in the morning, the Sunken Road at midday,\n            and Burnside's Bridge in the afternoon. Lee used interior lines to shift troops to each threat, and the\n            arrival of A. P. Hill from Harpers Ferry saved his right. It was the costliest single day of the war.",
- "outcome": "Tactical stalemate; strategic Union victory as Lee retreated into Virginia.",
- "uncertainty": "Unit positions are reconstructed from the narrative and the known landmarks. The Cornfield, North\n            Woods, the turnpike line, the Sunken Road line, the middle bridge and Snavely's Ford are approximate, as are the\n            placements of Walker, McLaws, Jones, Anderson and the reserve corps, and brigade-level detail is merged\n            into divisions. Strengths are the engaged figures in the sources and a few divisional figures. Timings are\n            approximate and the order of the afternoon moves is debated.",
+ "intro": "On 17 September 1862 George McClellan's Army of the Potomac, 53,632 engaged, attacked Robert E.\n            Lee's Army of Northern Virginia, 30,646 engaged, along Antietam Creek beside Sharpsburg, Maryland.\n            Lee had invaded the North and then divided his army; McClellan, who had read his orders, still delayed a day\n            and then fought three separate battles: Hooker and the Cornfield in the morning, the Sunken Road at midday,\n            and Burnside's Bridge in the afternoon. Lee shifted his troops to meet each attack, and the\n            arrival of A. P. Hill from Harpers Ferry saved his right. It was the costliest single day of the war.",
+ "outcome": "Tactically inconclusive; strategic Union victory as Lee retreated into Virginia.",
+ "uncertainty": "Positions follow battle accounts and known landmarks: the Cornfield, North\n            Woods, the pike and lane lines, the middle bridge, Snavely's Ford and the placements of Walker, McLaws,\n            Jones, Anderson and the reserve are approximate; brigades are merged into divisions and the V and VI Corps\n            into one reserve. Timings are approximate. Beside the engaged figures (53,632 Union, 30,646 Confederate;\n            275 and 194 guns), D. Scott Hartwig estimates 72,199 Union men available for combat, with roughly 14,000\n            more arriving, and about 37,600 Confederates, saying a precise figure cannot be found; other counts give\n            293 Union guns available for duty and about 246 Confederate. Joseph T. Glatthaar estimates a third to\n            a half of Lee's army was absent through straggling. Hartwig's corps strengths also differ: I Corps 9,582\n            (about 8,600 in Hooker's attack), XII 8,020 (7,200 infantrymen), IX 12,241 (12,500 troops). Confederate dead are given as 1,546 and as 1,547. The Cornfield was estimated to\n            have changed hands no fewer than 15 times. Most historians condemn Sumner's West Woods attack as reckless;\n            M. V. Armstrong finds his reconnaissance appropriate and his choice of ground justified by what he knew.\n            Porter's \"last reserve\" remark, said to have stopped a push in the centre, is likely a fiction,\n            though Hartwig holds Porter partly to blame for the missed chance.",
  "sources": [
   {
    "title": "Battle of Antietam - Wikipedia",
@@ -183,7 +183,7 @@
    "side": "u",
    "kind": "infantry",
    "label": "V and VI Corps (reserve)",
-   "strength": "c. 22,000"
+   "strength": "V: 10,300 infantry; VI: 12,000"
   },
   {
    "id": "u-crook",
@@ -787,7 +787,7 @@
    "id": "eve",
    "title": "The armies face each other",
    "time": "16 September, evening",
-   "narrative": "Lee has drawn his army up behind Antietam Creek on the low ridge east of Sharpsburg, with the Potomac at his back and only Boteler's Ford for retreat. Jackson holds the left around the West Woods and the turnpike, Longstreet's wing the ridge to the south, and D. H. Hill's men lie in a worn farm lane. McClellan, who has delayed a day, masses more than twice as many men east of the creek. That evening Hooker's I Corps crosses at the upper end and skirmishes with Hood near the East Woods, telling Lee where the blow will fall.",
+   "narrative": "Lee has drawn his army up behind Antietam Creek along a low ridge near Sharpsburg, with the Potomac at his back and only Boteler's Ford nearby for a retreat. Jackson holds the left around the West Woods and the turnpike, and Longstreet the right to the south. McClellan, who has delayed his attack a day, has about twice as many men east of the creek. That evening Hooker's I Corps crosses at the upper end and skirmishes with Hood near the East Woods, telling Lee where the blow will fall.",
    "positions": {
     "c-jackson": {
      "at": [
@@ -946,18 +946,6 @@
      "strength_n": 4000,
      "frame": false
     },
-    "u-reserve": {
-     "at": [
-      -77.715343,
-      39.467276
-     ],
-     "facing": 270,
-     "width": 600,
-     "depth": 70,
-     "state": "ready",
-     "frame": false,
-     "conjectural": true
-    },
     "u-crook": {
      "at": [
       -77.725246,
@@ -1080,7 +1068,7 @@
   {
    "id": "cornfield",
    "title": "The Cornfield changes hands",
-   "time": "c. 6:00-7:30",
+   "time": "c. 5:30-7:30",
    "narrative": "Hooker's divisions enter the corn and meet volleys at close range. Union batteries fire canister over the heads of their own men; the Louisiana Tigers charge and lose 323 of 500 men. Gibbon's Iron Brigade fights along the turnpike and breaks Starke's brigade, and Jackson's line nearly gives way. About 7:00 Hood's 2,300 men counterattack from the West Woods with help from D. H. Hill's brigades and Early, and drive the I Corps back through the field, which changes hands many times.",
    "positions": {
     "c-hood": {
@@ -1134,7 +1122,7 @@
       -77.745635,
       39.485982
      ],
-     "text": "The Cornfield: 15 changes of hands",
+     "text": "The Cornfield changes hands again and again",
      "kind": "clash"
     }
    ]
@@ -1147,9 +1135,10 @@
    "positions": {
     "u-xii": {
      "at": [
-      -77.744237,
-      39.48868
+      -77.741907,
+      39.484543
      ],
+     "facing": 200,
      "state": "engaged",
      "frame": true
     },
@@ -1195,8 +1184,8 @@
        39.499652
       ],
       [
-       -77.744237,
-       39.48868
+       -77.741907,
+       39.484543
       ]
      ]
     },
@@ -1205,8 +1194,8 @@
      "type": "charge",
      "path": [
       [
-       -77.741557,
-       39.483464
+       -77.740742,
+       39.482205
       ],
       [
        -77.744703,
@@ -1248,7 +1237,7 @@
    "id": "west-woods",
    "title": "Sedgwick's division is flanked",
    "time": "c. 9:00-9:30",
-   "narrative": "Sumner leads Sedgwick's 5,400 men across the creek and into the West Woods in three close lines, only 50 to 70 yards apart. French's division has lost touch and gone elsewhere. Confederate guns open, then Early's brigade, Walker's division and McLaws's division strike from three sides. In less than half an hour the Union lines are rolled up and driven out with over 2,200 casualties, Sedgwick among them wounded.",
+   "narrative": "Sumner leads Sedgwick's 5,400 men across the creek and into the West Woods in three close lines, only 50 to 70 yards apart. French's division has lost touch and gone elsewhere. Confederate guns open, then Early's, Walker's and McLaws's troops strike from three sides. In less than half an hour the Union lines are rolled up and driven out with over 2,200 casualties, Sedgwick among them wounded.",
    "positions": {
     "u-sedgwick": {
      "at": [
@@ -1351,8 +1340,8 @@
   {
    "id": "sunken",
    "title": "French and Richardson meet the Sunken Road",
-   "time": "c. 9:30-12:00",
-   "narrative": "Sumner's other divisions reach the centre. D. H. Hill's 2,500 men, less than half of French's number, lie in a farm lane worn into a natural trench. French's brigades go in one after another and are cut down; the Irish Brigade loses 540. Lee sends in his last reserve, Anderson's 3,400 men, while Richardson's 4,000 arrive on French's left. Sedgwick's survivors fall back and Union batteries edge forward.",
+   "time": "c. 9:30-noon",
+   "narrative": "Sumner's other divisions reach the centre. D. H. Hill's 2,500 men, less than half of French's number, lie in a farm lane worn into a natural trench. From about 9:30 French's brigades go in one after another and are cut down. By 10:30 Lee sends in his last reserve, Anderson's 3,400 men, to extend Hill's line to the right, while Richardson's 4,000 arrive on French's left. The Irish Brigade leads the fourth attack and loses 540 men before it is withdrawn. Sedgwick's survivors fall back.",
    "positions": {
     "u-sedgwick": {
      "at": [
@@ -1393,8 +1382,8 @@
     },
     "c-anderson": {
      "at": [
-      -77.745635,
-      39.467276
+      -77.734567,
+      39.467996
      ],
      "facing": 20,
      "width": 400,
@@ -1447,12 +1436,12 @@
      "type": "march",
      "path": [
       [
-       -77.760781,
-       39.465477
+       -77.75379,
+       39.463679
       ],
       [
-       -77.745635,
-       39.467276
+       -77.734567,
+       39.467996
       ]
      ]
     },
@@ -1485,8 +1474,8 @@
   {
    "id": "collapse",
    "title": "The lane is turned",
-   "time": "c. 12:00-13:00",
-   "narrative": "Caldwell's brigade pushes round the Confederate right and Barlow's two New York regiments enfilade the lane. In the confusion an order meant for one regiment is taken by the whole Alabama brigade as a retreat, and the centre dissolves toward Sharpsburg. Longstreet masses artillery and Hill's small counterattack halts Richardson, who is mortally wounded. A gap now lies open, but McClellan and Sumner hold back the fresh VI Corps and the V Corps, and the chance to cut Lee in two is lost.",
+   "time": "c. noon-13:00",
+   "narrative": "Caldwell's brigade pushes round the Confederate right and Barlow's two New York regiments enfilade the lane. In the confusion an order meant for one regiment is taken by the whole Alabama brigade as a retreat, and the centre dissolves toward Sharpsburg. Artillery hastily massed by Longstreet drives Richardson's pursuit back, and a counterattack by 200 men under D. H. Hill, though repulsed, stems the collapse. Richardson falls back and is mortally wounded. A gap now lies open, but Sumner orders Franklin's newly arrived VI Corps not to advance and McClellan backs him; Porter's V Corps also waits near the middle bridge, and the chance to cut Lee's army in half is lost.",
    "positions": {
     "c-dh-hill": {
      "at": [
@@ -1521,7 +1510,12 @@
       -77.724664,
       39.466377
      ],
-     "frame": true
+     "facing": 270,
+     "width": 600,
+     "depth": 70,
+     "state": "ready",
+     "frame": true,
+     "conjectural": true
     }
    },
    "moves": [
@@ -1544,8 +1538,8 @@
      "type": "retreat",
      "path": [
       [
-       -77.745635,
-       39.467276
+       -77.734567,
+       39.467996
       ],
       [
        -77.747965,
@@ -1587,7 +1581,7 @@
    "id": "bridge",
    "title": "Burnside's Bridge",
    "time": "10:00-13:00",
-   "narrative": "In the south Burnside's IX Corps, 12,500 men and 50 guns, has orders only at 10:00. Toombs holds the stone bridge on a steep west-bank bluff with about 400 men and two batteries. Crook's brigade strikes the creek too far upstream, and the 11th Connecticut loses a third of its men at the bridge. The second attempt fails at noon. Ferrero's brigade finally storms across at 12:30, while Rodman's division works down toward Snavely's Ford to turn the flank.",
+   "narrative": "In the south Burnside's IX Corps, 12,500 men and 50 guns, has orders only at 10:00. Toombs holds the stone bridge on a steep west-bank bluff with about 400 men and two batteries. Crook's brigade strikes the creek too far upstream, and the 11th Connecticut loses a third of its men at the bridge. The second attempt fails by noon. At 12:30 Ferrero's brigade makes the third attempt, charging down to the east bank and firing double canister down the bridge, while Rodman's division works down toward Snavely's Ford, 2 miles downstream, to turn the flank.",
    "positions": {
     "u-i-corps": {
      "frame": false
@@ -1817,8 +1811,8 @@
   {
    "id": "hill",
    "title": "A. P. Hill's counterattack",
-   "time": "c. 15:00-17:00",
-   "narrative": "At 3:00 Burnside advances with over 8,000 men toward Sharpsburg. Jones's thin division is thrown back past Cemetery Hill to within 200 yards of the town, and the streets fill with fugitives. At 3:30 Hill's division arrives, and Gregg's brigade hits Rodman's exposed left in the cornfield of the Otto farm. The 16th Connecticut, three weeks in service, breaks. The IX Corps retires to the west bank of the creek and stays there.",
+   "time": "c. 15:00-17:30",
+   "narrative": "At 3:00 Burnside advances with over 8,000 men toward Sharpsburg. Jones's thin division is thrown back past Cemetery Hill to within 200 yards of the town, and the streets fill with fugitives. At 3:30 Hill's division arrives, and Gregg's brigade hits Rodman's exposed left in the cornfield of the Otto farm. The 16th Connecticut, three weeks in service, breaks. The IX Corps retires to the west bank of the creek and stays there. Burnside asks for more men and guns, but McClellan, concerned that he is greatly outnumbered, sends one battery and keeps his two fresh corps in reserve.",
    "positions": {
     "c-jones": {
      "at": [
@@ -1927,8 +1921,8 @@
   {
    "id": "after",
    "title": "The bloodiest day",
-   "time": "17-19 September",
-   "narrative": "The day ends with about 12,400 Union and 10,300 Confederate casualties; it remains the bloodiest single day of American arms. Burnside's men spend the evening guarding the bridge they paid for. McClellan, believing Lee stronger than he was, does not renew the attack on the 18th, and that night Lee withdraws across Boteler's Ford into Virginia. The Union claims the field, and Lincoln uses the result as a platform for the Emancipation Proclamation.",
+   "time": "17-18 September",
+   "narrative": "The battle is over by 5:30 p.m., with 12,410 Union and 10,316 Confederate casualties; it remains the bloodiest day in American history. Burnside's men spend the evening guarding the bridge they paid for. On the 18th Lee's army waits for an assault that never comes; after an improvised truce to recover the wounded, it begins withdrawing that evening across the Potomac by Boteler's Ford into Virginia. Lee has left the field first, and the result lets Lincoln issue the preliminary Emancipation Proclamation on 22 September.",
    "positions": {
     "u-rodman": {
      "at": [
@@ -1982,7 +1976,7 @@
        39.430404
       ]
      ],
-     "label": "Lee withdraws, night of 18th"
+     "label": "Lee withdraws, evening of the 18th"
     }
    ]
   }

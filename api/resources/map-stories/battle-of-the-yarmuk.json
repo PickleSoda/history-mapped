@@ -11,7 +11,7 @@
  "year": 636,
  "intro": "For six days in August 636 the Rashidun Caliphate and the Byzantine Empire fought on the plain of the Hauran, east of\n        Wadi Raqqad and north of the Yarmuk river, in what is now the border country of Jordan and Syria. Heraclius had sent a large\n        army under the Armenian general Vahan to retake Syria, with Ghassanid and other Arab allies. Khalid ibn al-Walid, who had\n        taken command of the Muslim force, answered with a defensive stand and a mobile reserve, then a sweeping cavalry attack on\n        the sixth day that drove the Byzantines into the ravines. Armies of this size cannot be firmly counted, and the sources\n        disagree widely.",
  "outcome": "Decisive Rashidun victory; Byzantine Syria was lost and the conquest of the Levant and Egypt followed.",
- "uncertainty": "Our knowledge comes mostly from Arab accounts written long after, and the one early Byzantine source,\n        Theophanes, wrote a century later. Army sizes vary from about 15,000 to over 100,000 depending on the author, and whether\n        the fighting lasted one day or six is itself disputed. The placing of units, the positions of the camps, Tel al-Jumm'a, the Jabiya\n        road and the Ayn Dhakar bridge are reconstructions on the plain; the frontages of 12-13 km come from the article. Unit strengths shown\n        are even shares of modern estimates, not recorded figures.",
+ "uncertainty": "The original accounts are mostly Arab, and the one early Byzantine source, Theophanes, wrote a century\n        later; some accounts have the battle last a day, others six days. Army sizes are uncertain. Most early accounts give\n        36,000-40,000 Muslims against 60,000-70,000 Byzantines, but early Arab figures of 100,000-200,000 Byzantines and a Roman\n        figure of 140,000 are also given. Modern estimates for the Muslims are given as 15,000-27,000, and also as 15,000-40,000,\n        most likely around 36,000. For the Byzantine army some modern estimates are around 40,000 at most, others 15,000-20,000,\n        while Warren Treadgold suggests it may have numbered 80,000-100,000 or more. The placing of units, the camps, Tel al-Jumm'a, the Jabiya road and the Ayn\n        Dhakar bridge are reconstructions; the fronts follow the stated lengths of about 12 km (Muslim) and 13 km (Byzantine).\n        Divisions are drawn at illustrative sizes, not recorded strengths.",
  "sources": [
   {
    "title": "Battle of the Yarmuk - Wikipedia",
@@ -55,8 +55,8 @@
      "role": "right centre"
     }
    ],
-   "strength": "c. 15,000-40,000",
-   "losses": "2,500-17,000 (modern estimates range)"
+   "strength": "15,000-27,000 (modern estimates); 24,000-40,000 (early Arab sources)",
+   "losses": "9,000 killed; 2,500-17,000 total casualties"
   },
   {
    "id": "b",
@@ -70,12 +70,12 @@
     {
      "name": "Vahan",
      "wikidata": "Q13054920",
-     "role": "commander in chief"
+     "role": "overall field commander"
     },
     {
      "name": "Theodore Trithyrius",
      "wikidata": "Q862177",
-     "role": "general, killed"
+     "role": "joint leader of the five armies, killed"
     },
     {
      "name": "Jabalah ibn al-Aiham",
@@ -83,17 +83,16 @@
      "role": "Ghassanid ruler"
     }
    ],
-   "strength": "c. 20,000-40,000 (modern); far higher in sources",
-   "losses": "30,000+ killed (modern estimates)"
+   "strength": "20,000-40,000 (modern estimates); 100,000-200,000 (early Arab sources); 140,000 (Roman sources)",
+   "losses": "30,000+ killed (modern estimates); 70,000-120,000 killed (early Arab sources)"
   }
  ],
  "units": [
   {
    "id": "m-left",
    "side": "m",
-   "kind": "heavy_infantry",
-   "label": "Yazid: left wing",
-   "strength": "c. 7,000"
+   "kind": "infantry",
+   "label": "Yazid: left wing"
   },
   {
    "id": "m-lcentre",
@@ -501,8 +500,8 @@
    "kind": "bridge",
    "label": "Ayn Dhakar bridge",
    "at": [
-    35.8404,
-    32.81311
+    35.88967,
+    32.86428
    ],
    "conjectural": true
   },
@@ -843,8 +842,8 @@
   {
    "id": "camps",
    "title": "Two armies on the Hauran plain",
-   "time": "Late July to 14 August 636",
-   "narrative": "After a Ghassanid probe in late July was thrown back by Khalid's mounted guard, the armies sat a month on the plain east of Wadi Raqqad. The Muslims camped around the only rise, Tel al-Jumm'a. Vahan then led the imperial army forward, screened by Jabalah's light Arab troops, into fortified camps north of the wadi. Behind the Byzantines lay the deep ravines; the Yarmuk gorge closed the south, and the Jabiya road ran along the north.",
+   "time": "Summer 636, before 15 August",
+   "narrative": "The Muslims had fallen back to a line of camps in the eastern part of the plain, east of Wadi Raqqad, where the only rise, Tel al-Jumm'a, gave them a view of the field. A few days later the Byzantine army moved forward, preceded by Jabalah's lightly armed Ghassanids, into strongly fortified camps north of the wadi. In late July Jabalah's Christian Arabs probed in force and were thrown back by Khalid's mobile guard; after that there was no fighting for about a month. Behind the Byzantines lay the deep ravines; the Yarmuk gorge closed the south, and the Jabiya road ran along the north.",
    "positions": {
     "m-camp": {
      "at": [
@@ -885,7 +884,7 @@
    "id": "deploy",
    "title": "The lines form",
    "time": "Dawn, 15 August",
-   "narrative": "Khalid had taken command from Abu Ubayda and drawn the army into 36 infantry regiments and four cavalry regiments in a tight defensive order. Thin divisions stretched about 12 km, with gaps, to match the longer Byzantine line. Yazid held the left, Abu Ubayda and Shurahbil the centre, Amr the right on the road side; the mobile guard waited behind the middle. Vahan faced them with Gregory on his right, the Armenians and Dairjan in the centre, and Qanatir's Slavs on the left.",
+   "narrative": "Abu Ubayda, the commander in chief, had handed command to Khalid, who organised the army into 36 infantry regiments and four cavalry regiments in a tight defensive formation. The line stretched about 12 km, with wide gaps between divisions, to match the 13 km Byzantine front. Yazid held the left, Abu Ubayda and Shurahbil the centre, Amr the right on the road side; the mobile guard waited behind the middle. Vahan faced them with Gregory on his right, the Armenians and Dairjan in the centre, and Qanatir's Slavs on the left.",
    "positions": {
     "m-left": {
      "at": [
@@ -998,13 +997,6 @@
     },
     "vahan": {
      "with": "b-rcentre"
-    },
-    "b-pavilion": {
-     "at": [
-      35.887907,
-      32.751329
-     ],
-     "conjectural": true
     }
    }
   },
@@ -1098,6 +1090,13 @@
     },
     "m-rcentre": {
      "state": "engaged"
+    },
+    "b-pavilion": {
+     "at": [
+      35.887907,
+      32.751329
+     ],
+     "conjectural": true
     }
    },
    "moves": [
@@ -1167,8 +1166,8 @@
    "positions": {
     "m-cavr": {
      "at": [
-      35.884697,
-      32.84306
+      35.908232,
+      32.849355
      ],
      "state": "engaged"
     },
@@ -1218,8 +1217,8 @@
        32.827771
       ],
       [
-       35.884697,
-       32.84306
+       35.908232,
+       32.849355
       ]
      ]
     },
@@ -1305,8 +1304,8 @@
    "notes": [
     {
      "at": [
-      35.909302,
-      32.77651
+      35.912512,
+      32.805288
      ],
      "text": "Dairjan killed",
      "kind": "death"
@@ -1348,14 +1347,14 @@
     },
     "m-mobile": {
      "at": [
-      35.903953,
-      32.815181
+      35.913581,
+      32.788201
      ]
     },
     "m-cavr": {
      "at": [
-      35.891116,
-      32.838563
+      35.916791,
+      32.847557
      ]
     }
    },
@@ -1429,8 +1428,12 @@
        32.79
       ],
       [
-       35.903953,
-       32.815181
+       35.92214,
+       32.781906
+      ],
+      [
+       35.913581,
+       32.788201
       ]
      ]
     },
@@ -1439,12 +1442,12 @@
      "type": "flank",
      "path": [
       [
-       35.884697,
-       32.84306
+       35.908232,
+       32.849355
       ],
       [
-       35.891116,
-       32.838563
+       35.916791,
+       32.847557
       ]
      ]
     }
@@ -1455,7 +1458,7 @@
       35.909302,
       32.819678
      ],
-     "text": "A bloody afternoon on the north",
+     "text": "A bloodbath on the north",
      "kind": "clash"
     }
    ]
@@ -1599,8 +1602,8 @@
      "type": "flank",
      "path": [
       [
-       35.903953,
-       32.815181
+       35.913581,
+       32.788201
       ],
       [
        35.936047,
@@ -1618,7 +1621,7 @@
    "id": "day4b",
    "title": "Day 4: arrows and Ikrima's stand",
    "time": "18 August, afternoon",
-   "narrative": "While Khalid worked on the north, Byzantine horse archers wore down Abu Ubayda's and Yazid's troops with such volleys that many Muslims lost an eye; the day is remembered as the Day of Lost Eyes. The left fell back, and only Ikrima's 400 horsemen, on Abu Ubayda's left, charged the Byzantine front and covered the retreat. Nearly all were killed or wounded, and Ikrima died of his wounds that evening. Elsewhere the Byzantine left gave ground.",
+   "narrative": "While Khalid worked on the north, Byzantine horse archers wore down Abu Ubayda's and Yazid's troops with such volleys that many Muslims lost an eye; the day is remembered as the Day of Lost Eyes. The left fell back, and only Ikrima's 400 horsemen, on Abu Ubayda's left, charged the Byzantine front and covered the retreat. All of them were killed or seriously wounded, and Ikrima died of his wounds that evening. Elsewhere the Byzantine left gave ground.",
    "positions": {
     "b-left": {
      "at": [
@@ -1729,7 +1732,7 @@
    "id": "day5",
    "title": "Day 5: the cavalry gathers",
    "time": "19 August",
-   "narrative": "Vahan asked for a truce to talk, but Khalid saw victory near and refused. His army had fought defensively; now he turned it. All cavalry was grouped into one force of about 8,000 with the mobile guard as its core. He studied the ground. Three ravines, Wadi Raqqad west, the Yarmuk south and Wadi al-Allan east, could be a trap if the north were shut by horse. At night Dirar rode round the Byzantine north flank with 500 horsemen and seized the Ayn Dhakar bridge, the main crossing of the wadi.",
+   "narrative": "Vahan asked for a truce to talk, but Khalid saw victory near and refused. His army had fought defensively; now he turned it. All cavalry was grouped into one force of about 8,000 with the mobile guard as its core. He planned to cut off every escape. Three ravines, Wadi Raqqad west, the Yarmuk south and Wadi al-Allan east, could be a trap if the north were shut by horse. At night Dirar rode round the Byzantine north flank with 500 horsemen and seized the Ayn Dhakar bridge, the main crossing of the wadi.",
    "positions": {
     "m-mobile": {
      "state": "hidden"
@@ -1753,8 +1756,8 @@
     },
     "m-dirar": {
      "at": [
-      35.841906,
-      32.814282
+      35.88967,
+      32.86428
      ],
      "width": 300,
      "depth": 60,
@@ -1824,22 +1827,18 @@
        32.845758
       ],
       [
-       35.909302,
-       32.861946
+       35.92,
+       32.861046
       ],
       [
-       35.855813,
-       32.848456
-      ],
-      [
-       35.841906,
-       32.814282
+       35.88967,
+       32.86428
       ]
      ]
     },
     {
      "unit": "m-left",
-     "type": "retreat",
+     "type": "advance",
      "path": [
       [
        35.943535,
@@ -1853,7 +1852,7 @@
     },
     {
      "unit": "m-lcentre",
-     "type": "retreat",
+     "type": "advance",
      "path": [
       [
        35.943535,
@@ -1867,7 +1866,7 @@
     },
     {
      "unit": "m-rcentre",
-     "type": "retreat",
+     "type": "advance",
      "path": [
       [
        35.951024,
@@ -1881,7 +1880,7 @@
     },
     {
      "unit": "m-right",
-     "type": "retreat",
+     "type": "advance",
      "path": [
       [
        35.951024,
@@ -1913,7 +1912,7 @@
    "id": "day6a",
    "title": "Day 6: the left wing collapses",
    "time": "20 August, morning",
-   "narrative": "Khalid ordered a general advance. He took the massed cavalry round the Byzantine left, part hitting the left-wing horse and part riding at the rear of its infantry, while Amr's infantry pressed the front. Caught from both sides, the left wing broke and fell back onto the left centre, throwing it into confusion. A dust wind off the desert blew into Byzantine faces.",
+   "narrative": "Khalid ordered a general advance. He took the massed cavalry round the Byzantine left, part hitting the left-wing horse and part riding at the rear of its infantry, while Amr's infantry pressed the front. Caught from both sides, the left wing broke and fell back onto the left centre, throwing it into confusion. Byzantine attacks in the battle were also hampered by dusty wind from the desert and by the sun.",
    "positions": {
     "m-cav": {
      "at": [
@@ -1938,8 +1937,8 @@
     },
     "b-left": {
      "at": [
-      35.912512,
-      32.830469
+      35.903953,
+      32.822376
      ],
      "state": "wavering"
     },
@@ -2023,8 +2022,8 @@
        32.830469
       ],
       [
-       35.912512,
-       32.830469
+       35.903953,
+       32.822376
       ]
      ]
     },
@@ -2072,15 +2071,15 @@
     },
     "b-cav": {
      "at": [
-      35.890046,
-      32.878133
+      35.911442,
+      32.879932
      ],
      "state": "routed"
     },
     "b-left": {
      "at": [
       35.898604,
-      32.830469
+      32.820577
      ],
      "state": "routed"
     },
@@ -2122,8 +2121,8 @@
        32.830469
       ],
       [
-       35.890046,
-       32.878133
+       35.911442,
+       32.879932
       ]
      ]
     },
@@ -2132,12 +2131,12 @@
      "type": "rout",
      "path": [
       [
-       35.912512,
-       32.830469
+       35.903953,
+       32.822376
       ],
       [
        35.898604,
-       32.830469
+       32.820577
       ]
      ]
     },
@@ -2161,12 +2160,12 @@
    "id": "day6c",
    "title": "Day 6: the centre is broken",
    "time": "20 August, afternoon",
-   "narrative": "With the horse gone, Khalid turned on the Byzantine left centre, which was already engaged by infantry on two sides. His cavalry struck its rear and it broke. A general retreat began. The Byzantines fell back west toward the Wadi Raqqad and the bridge at Ayn Dhakar. Khalid swung his horse north to shut the northern road, and Dirar's 500 already held the bridge. The right wing and right centre, pressed by Abu Ubayda and Yazid, were driven the same way.",
+   "narrative": "With the horse gone, Khalid turned on the Byzantine left centre, which was already engaged by infantry on two sides. His cavalry struck its rear and it broke. A general retreat began. The Byzantines fell back west toward the Wadi Raqqad and the bridge at Ayn Dhakar. Khalid swung his horse north to shut the northern road, and Dirar's 500 already held the bridge. The rest of the line, under the general Muslim attack, fell back the same way.",
    "positions": {
     "m-cav": {
      "at": [
-      35.883628,
-      32.81698
+      35.87186,
+      32.843959
      ]
     },
     "b-lcentre": {
@@ -2230,6 +2229,10 @@
       [
        35.883628,
        32.81698
+      ],
+      [
+       35.87186,
+       32.843959
       ]
      ]
     },
@@ -2337,7 +2340,7 @@
    "id": "day6d",
    "title": "Day 6: the ravine",
    "time": "20 August, evening",
-   "narrative": "Hemmed in on three sides, the Byzantines poured toward the wadi. Many went over the steep slopes or were smashed on the rocks below; others were cut down in flight. Theodore Trithyrius fell on the field. Niketas reached Emesa, and Jabalah escaped. The Muslims reportedly took no prisoners in the battle itself. Numbers of the dead are very uncertain: Arab sources give tens of thousands, modern writers at least 30,000 Byzantine dead.",
+   "narrative": "Surrounded on all sides, the Byzantines poured toward the wadi. Some fell from the steep slopes into the ravines, others tried to escape through the water and were smashed on the rocks below, and others were cut down in flight; many still escaped. Theodore Trithyrius fell on the field. Niketas reached Emesa, and Jabalah escaped. The Muslims reportedly took no prisoners in the battle itself. Numbers of the dead are very uncertain: early Arab sources give 70,000-120,000 Byzantine dead, modern estimates more than 30,000.",
    "positions": {
     "b-lcentre": {
      "at": [
@@ -2370,7 +2373,7 @@
     "m-cav": {
      "at": [
       35.868651,
-      32.819678
+      32.838563
      ]
     },
     "m-left": {
@@ -2447,7 +2450,7 @@
      "path": [
       [
        35.898604,
-       32.830469
+       32.820577
       ],
       [
        35.861162,
@@ -2460,12 +2463,12 @@
      "type": "pursuit",
      "path": [
       [
-       35.883628,
-       32.81698
+       35.87186,
+       32.843959
       ],
       [
        35.868651,
-       32.819678
+       32.838563
       ]
      ]
     },
@@ -2559,7 +2562,7 @@
      "path": [
       [
        35.868651,
-       32.819678
+       32.838563
       ],
       [
        35.903953,

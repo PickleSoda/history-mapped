@@ -9,9 +9,9 @@
  "title": "Battle of Wagram",
  "date_label": "5-6 July 1809",
  "year": 1809,
- "intro": "In the summer of 1809 Napoleon, who had failed to cross the Danube at Aspern and Essling in May, tried again\n        at a different spot. On the night of 4 July he moved some 170,000 men from Lobau island across the river below\n        the Austrian defences and into the Marchfeld, the broad plain north-east of Vienna. Archduke Charles, with about\n        136,000, held the Wagram plateau above the Russbach stream and meant to let the French come to him while his\n        flank corps closed in. The first day ended with a failed French night assault. On the second, an Austrian dawn\n        attack on Davout, a fight for Aderklaa and a late Austrian flank march all came to nothing decisive, and Napoleon\n        won by turning the Austrian left with Davout while MacDonald's heavy column held the centre.",
- "outcome": "French victory; Charles retreated north in order and signed the Armistice of Znaim days later.",
- "uncertainty": "Start positions of corps are placed from the prose and the named villages; most frontages and depths\n        are estimates from the strengths given. The places marked conjectural are Baumersdorf's exact spot, the plateau\n        edge, Bernadotte's night position, the Grand Battery, Masséna's change of front, the Austrian refused flank and\n        Archduke John's arrival point. Times are those of the main secondary narrative and vary between accounts, and the\n        figures for strengths and losses are ranges.",
+ "intro": "In the summer of 1809 Napoleon, who had failed to cross the Danube at Aspern and Essling in May, tried again\n        at a different spot. On the night of 4 July he took the bulk of an army of over 150,000 men from Lobau island\n        across the river, bypassing the Austrian defences at Aspern, Essling and Enzersdorf, and into the Marchfeld, the\n        broad plain east of Vienna. Archduke Charles, with over 130,000 men, held the Wagram plateau above the\n        Russbach stream and the Bisamberg heights to the west, and meant to let the French come to him, then fall on\n        their flank from whichever height they did not attack. The first day\n        ended with failed French evening attacks. On the second, an Austrian dawn attack on Davout failed, while the fight\n        for Aderklaa and a late Austrian flank march nearly broke Napoleon's left. Napoleon won by turning the Austrian\n        left with Davout, while MacDonald's stalled column pinned the Austrians in the centre.",
+ "outcome": "French victory; Charles retreated north in good order and, while the armies fought again at Znaim, asked for an armistice days later.",
+ "uncertainty": "Start positions of corps are placed from the narrative and the named villages; most frontages and\n        depths are estimates from the strengths given. The places marked conjectural are Baumersdorf's exact spot, the\n        plateau edge, Bernadotte's night position, the Grand Battery, Masséna's route south, the Austrian refused flank\n        and Archduke John's position. Losses are uncertain. One tally gives 35,060 French and allied casualties and 21\n        guns, and 38,870 Austrian casualties and 20 guns. Napoleon's official figure was 6,901 dead and 26,757 wounded;\n        others put the French losses at 17,000 killed and 25,000 wounded, and another estimate gives 34,000 French\n        casualties. An official Austrian tabulation counted 51,626 officers and men missing on 11 July, a figure that\n        also covers the skirmishes after the battle and the Battle of Znaim. The hour of Charles's retreat order is also\n        uncertain: one account has him ordering it by mid-morning, another has him admitting defeat towards\n        mid-afternoon.",
  "sources": [
   {
    "title": "Battle of Wagram - Wikipedia",
@@ -54,13 +54,13 @@
      "role": "V Corps"
     },
     {
-     "name": "Charles XIV John",
+     "name": "Jean Bernadotte",
      "wikidata": "Q52927",
-     "role": "Saxon IX Corps (Bernadotte)"
+     "role": "Saxon IX Corps"
     }
    ],
    "strength": "171,939; 584-617 guns",
-   "losses": "about 35,060; 21 guns"
+   "losses": "35,060; 21 guns"
   },
   {
    "id": "au",
@@ -107,7 +107,7 @@
     }
    ],
    "strength": "136,000; 388-414 guns",
-   "losses": "about 38,870; 20 guns"
+   "losses": "38,870; 20 guns"
   }
  ],
  "units": [
@@ -152,14 +152,14 @@
    "side": "fr",
    "kind": "infantry",
    "label": "V Corps (MacDonald)",
-   "strength": "c. 8,000"
+   "strength": "c. 8,000 on 6 July"
   },
   {
    "id": "fr-bernadotte",
    "side": "fr",
    "kind": "infantry",
    "label": "Saxon IX Corps",
-   "strength": "c. 6,000"
+   "strength": "c. 6,000 infantry on 6 July"
   },
   {
    "id": "fr-marmont",
@@ -505,7 +505,7 @@
    "id": "crossing",
    "title": "Across the Danube under the storm",
    "time": "Night 4-5 July, to about 10:00",
-   "narrative": "Under cover of a violent thunderstorm, Napoleon's army left Lobau island and crossed the Danube east of it, not at Aspern and Essling as in May. Oudinot's II Corps went first, then Masséna, then Davout from about 02:00, while the heavy guns on Lobau suppressed the northern bank. Nordmann's Austrian advance guard could only leave small garrisons behind and fall back; Gross-Enzersdorf burned under about a thousand shells and was stormed. By 10:00 the bridgehead was secure, and Archduke Charles's main army stood well to the north, out of reach.",
+   "narrative": "Under cover of a violent thunderstorm, Napoleon's army left Lobau island and crossed the Danube east of it, not at Aspern and Essling as in May. Oudinot's II Corps went first, then Masséna, then Davout from about 02:00, while the heavy guns on Lobau suppressed the northern bank. Nordmann's Austrian advance guard could only turn north, leaving detachments behind; Gross-Enzersdorf burned under about a thousand shells and was stormed. By 10:00 the bridgehead was secure, and Archduke Charles's main army stood to the north, on the Wagram plateau.",
    "positions": {
     "fr-guns-lobau": {
      "at": [
@@ -647,7 +647,7 @@
    "id": "marchfeld",
    "title": "Onto the Marchfeld",
    "time": "5 July, 10:00 to evening",
-   "narrative": "With the bridgehead secure, the French advanced in battalion columns: Masséna on the left, Oudinot in the centre, Davout on the right, each corps with its cavalry on the flanks. Charles had no wish to fight on the flat Marchfeld, where French cavalry counted for most, and told Nordmann and Klenau to withdraw. Nordmann's compact infantry masses suffered badly from French guns on the way back, and a cavalry sortie by Liechtenstein came to nothing. By evening Napoleon had the ground to deploy and could see the Austrians on the plateau across the Russbach.",
+   "narrative": "With the bridgehead secure, the French advanced in battalion columns: Masséna on the left, Oudinot in the centre, Davout on the right, each corps with its cavalry on the flanks. Charles had no wish to fight on the flat Marchfeld, where French cavalry counted for most, and told Nordmann and Klenau to withdraw. Nordmann's compact infantry masses suffered badly from French guns on the way back, and a cavalry sortie by Liechtenstein came to nothing. By evening Napoleon had deployed his army and faced the Austrians on the plateau across the Russbach.",
    "positions": {
     "fr-oudinot": {
      "at": [
@@ -822,8 +822,8 @@
   {
    "id": "evening",
    "title": "The evening assaults",
-   "time": "5 July, about 19:00 to 21:30",
-   "narrative": "Napoleon wanted the Austrian centre broken before Charles could slip away or reinforce it, and ordered an immediate attack. Oudinot crossed the Russbach and ran into Hohenzollern's II Korps at Baumersdorf, where the burning village and 68 guns stopped him; the 10th Light broke under cavalry and artillery fire. MacDonald and Dupas pushed into the gap between I and II Korps, but smoke hid friend from foe and Saxon troops, in white coats, were fired on by the French. Bernadotte's Saxons entered Deutsch-Wagram around 21:00 and were stopped at the church. Charles personally rallied his men and the French fell back.",
+   "time": "5 July, about 19:00 to 23:00",
+   "narrative": "Napoleon wanted the Austrian centre broken before Charles could slip away or reinforce it, and ordered an immediate attack. Oudinot crossed the Russbach and ran into Hohenzollern's II Korps at Baumersdorf, where Hardegg's brigade held the burning village, backed by the Korps' 68 guns; the 10th Light broke under artillery and musket fire and a cavalry charge Hohenzollern led in person. MacDonald and Dupas pushed into the gap between I and II Korps, but smoke hid friend from foe and Saxon troops, in white coats, were fired on by the French; Charles came in person to restore order, and a counterattack drove the French back across the Russbach. Bernadotte's Saxons entered Deutsch-Wagram around 21:00 and were stopped at the church; in the smoke Saxons fired on Saxons, and they broke and fell back. Davout's late attack on Markgrafneusiedl was called off at 22:00, and the fighting faded out towards 23:00.",
    "positions": {
     "fr-oudinot": {
      "at": [
@@ -844,7 +844,6 @@
      "facing": 0,
      "width": 900,
      "depth": 250,
-     "strength_n": 8000,
      "frame": true,
      "state": "engaged"
     },
@@ -859,7 +858,6 @@
      "facing": 0,
      "width": 800,
      "depth": 250,
-     "strength_n": 6000,
      "frame": true,
      "state": "engaged"
     },
@@ -964,7 +962,7 @@
    "id": "night",
    "title": "The night: Aderklaa given up",
    "time": "Night 5-6 July",
-   "narrative": "The French attacks failed with heavy losses, and both armies spent a restless night close together. Bernadotte judged his battered Saxons, now about 6,000 infantry, too exposed and without permission pulled back almost a kilometre from Aderklaa, leaving the French left uncovered. Bellegarde's I Korps found the village empty after 03:00 and occupied it. Charles ordered a double envelopment: Rosenberg on his left to pin Davout, while Klenau and Kollowrat marched across the night to fall on the French left.",
+   "narrative": "The French attacks failed with heavy losses, and both armies spent an extremely cold night close together. Bernadotte judged his battered Saxons, now about 6,000 infantry, too exposed and without permission pulled back almost a kilometre from Aderklaa, leaving the French left uncovered. Bellegarde's I Korps found the village empty after 03:00 and occupied it. Charles ordered a double envelopment: Rosenberg on his left was to attack Davout, with Archduke John expected from Pressburg in support, while Klenau and Kollowrat, whose orders reached them two hours late, marched to fall on the French left.",
    "positions": {
     "fr-oudinot": {
      "at": [
@@ -992,10 +990,11 @@
     },
     "fr-bernadotte": {
      "at": [
-      16.550091,
-      48.272608
+      16.544684,
+      48.278004
      ],
      "state": "wavering",
+     "strength_n": 6000,
      "conjectural": true
     },
     "au-res": {
@@ -1063,8 +1062,8 @@
        48.286997
       ],
       [
-       16.550091,
-       48.272608
+       16.544684,
+       48.278004
       ]
      ]
     },
@@ -1113,7 +1112,7 @@
    "id": "rosenberg",
    "title": "Rosenberg strikes at Davout",
    "time": "6 July, 04:00 to 06:00",
-   "narrative": "In the grey of dawn Rosenberg's IV Korps came down from Markgrafneusiedl in three columns toward Grosshofen and Glinzendorf, preceded by Radetzky's advance guard, and the noisy advance cost him surprise. Davout's III Corps held, with Puthod, Gudin and Friant in the villages and the cavalry on the right. Hearing the guns, Napoleon thought Archduke John had arrived and sent Nansouty and the Guard that way. Charles, seeing no support on either side, called Rosenberg back; by 06:00 he was home again at a cost of about 1,100 men.",
+   "narrative": "Towards 04:00 Rosenberg's IV Korps set out from Markgrafneusiedl in three columns, toward Grosshofen, toward Glinzendorf and, with the cavalry, round the French flank, with Radetzky's advance guard leading. His men moved in some disorder and with much noise, but Davout did not know they were coming, and the attack about 05:00 took the French by surprise. Davout's III Corps held, with Puthod, Gudin and Friant in the villages and the cavalry on the right. Hearing the guns, Napoleon thought Archduke John had arrived and sent Nansouty and the Guard that way. Charles, seeing no support on either side, called Rosenberg back; by 06:00 he was home again at a cost of no fewer than 1,100 casualties.",
    "positions": {
     "au-iv": {
      "at": [
@@ -1245,7 +1244,7 @@
    "id": "aderklaa",
    "title": "The fight for Aderklaa",
    "time": "6 July, 04:00 to about 09:00",
-   "narrative": "On the western side Bernadotte's Saxon guns opened on Aderklaa and lost 15 pieces to the Austrian batteries at Deutsch-Wagram. Masséna, wounded and driving in a white phaeton, brought two divisions to the spot about 07:30, and Napoleon ordered the village retaken. Carra Saint-Cyr's men, with the Hessian Guard, did take it, but could not go on beyond it. Bellegarde, bound by orders to wait for III Korps, did not exploit the moment; Charles then led a counterattack of grenadiers and Erbach's regiment that threw the French and Saxons back out of the village.",
+   "narrative": "On the western side Bernadotte's Saxon guns opened on Aderklaa and lost 15 pieces to the Austrian batteries at Deutsch-Wagram. Masséna, injured in a fall from his horse days before and leading from a white phaeton, brought two divisions to the spot about 07:30, and Napoleon ordered the village retaken. Carra Saint-Cyr's men, with the Hessian Guard, did take it, but could not go on beyond it. Bellegarde, bound by orders to wait for III Korps, did not exploit the moment; Charles then led a counterattack of grenadiers and Erbach's regiment that drove Carra Saint-Cyr's men out of the village and into the retreat of the routed Saxons.",
    "positions": {
     "au-i": {
      "at": [
@@ -1400,24 +1399,24 @@
   },
   {
    "id": "flank",
-   "title": "Klenau and Kollowrat reach the French rear",
+   "title": "Klenau's flank march",
    "time": "6 July, 07:30 to 10:00",
-   "narrative": "The night march had cost the Austrian right three hours. Klenau's VI Korps, about 14,000 men, drove at last on Aspern, where Boudet's lone division of 4,600 held the French rear. Austrian hussars took ten French guns, Aspern fell, and Boudet gave up Essling about 10:00 and fell back toward the bridges. Klenau then stopped, short of the Lobau crossing and on guard against the fire of the heavy batteries. Kollowrat, slow and cautious, deployed only between Süßenbrunn and Breitenlee, and Napoleon's left held.",
+   "narrative": "The night march had cost the Austrian right three hours. Klenau's VI Korps, about 14,000 men, drove at last on Aspern, where Boudet's lone division of 4,600 held the French rear. Austrian hussars took ten French guns, Aspern fell, and Boudet gave up Essling about 10:00 and fell back toward the bridges. A probe at the bridgehead was repulsed, and Klenau, part of his force under the fire of the heavy batteries on Lobau, chose caution. Kollowrat, slow and cautious, deployed only between Süßenbrunn and Breitenlee and, for lack of orders, did not attack the weak French left.",
    "positions": {
     "au-vi": {
      "at": [
-      16.489261,
-      48.225843
+      16.500075,
+      48.218648
      ],
-     "facing": 190,
+     "facing": 150,
      "width": 1100,
      "state": "engaged",
      "strength_n": 14000
     },
     "fr-boudet": {
      "at": [
-      16.520352,
-      48.211454
+      16.528462,
+      48.205159
      ],
      "facing": 0,
      "width": 700,
@@ -1434,15 +1433,6 @@
      "facing": 135,
      "width": 1300,
      "depth": 250
-    },
-    "fr-massena": {
-     "at": [
-      16.524407,
-      48.265413
-     ],
-     "facing": 270,
-     "width": 900,
-     "conjectural": true
     },
     "au-i": {
      "state": "ready"
@@ -1464,8 +1454,8 @@
        48.261816
       ],
       [
-       16.489261,
-       48.225843
+       16.500075,
+       48.218648
       ]
      ]
     },
@@ -1478,8 +1468,8 @@
        48.21595
       ],
       [
-       16.520352,
-       48.211454
+       16.528462,
+       48.205159
       ]
      ]
     },
@@ -1494,20 +1484,6 @@
       [
        16.493316,
        48.261816
-      ]
-     ]
-    },
-    {
-     "unit": "fr-massena",
-     "type": "flank",
-     "path": [
-      [
-       16.535221,
-       48.276205
-      ],
-      [
-       16.524407,
-       48.265413
       ]
      ]
     }
@@ -1528,7 +1504,7 @@
    "id": "davout",
    "title": "Davout turns the Austrian left",
    "time": "6 July, 09:30 to about 13:00",
-   "narrative": "Napoleon, having studied Markgrafneusiedl himself, replaced a frontal assault with a flank blow. Gudin and Puthod would pin Rosenberg from Grosshofen while Friant and Morand, with Grouchy and Montbrun, bridged the Russbach to the east and climbed the gentle slope on the Austrian left. After two hours the French guns, firing in a crossfire with II Corps, had beaten the Austrian batteries and fired the village. Rosenberg wheeled his reserves, drawn from the wrecked advance guard, into a new flank facing east, but by 13:00 Napoleon saw through his glass that Davout's smoke had moved beyond the village tower.",
+   "narrative": "Napoleon, having studied Markgrafneusiedl himself, replaced a frontal assault with a flank blow. Gudin and Puthod would pin Rosenberg from Grosshofen while Friant and Morand, with Grouchy and Montbrun, bridged the Russbach to the east and climbed the gentle slope on the Austrian left. After two hours the French guns, firing in a crossfire with II Corps, had beaten the Austrian batteries and fired the village. Rosenberg redeployed his reserves, drawn from Nordmann's battered Advance Guard, into a new flank facing east, but by 13:00 Napoleon saw through his glass that Davout's smoke had moved beyond the village tower.",
    "positions": {
     "au-iv": {
      "at": [
@@ -1578,9 +1554,6 @@
       16.621736,
       48.243829
      ]
-    },
-    "fr-massena": {
-     "state": "ready"
     }
    },
    "moves": [
@@ -1671,7 +1644,7 @@
    "id": "macdonald",
    "title": "MacDonald's column",
    "time": "6 July, about 13:00 to 14:00",
-   "narrative": "With his left steadied, Napoleon ordered a general attack. In the centre MacDonald, with about 8,000 men left, formed an unusual mass about 800 metres wide and 550 deep, eight battalions in line in front and fifteen in column behind, to drive at Süßenbrunn and split Charles's Grenadiers from III Korps. Austrian guns disabled 15 of his supporting cannon, and flanking fire raked the column. Nansouty's cuirassiers came too late and the Guard cavalry stood still for lack of orders. The attack stalled, but it kept Charles from helping his left.",
+   "narrative": "With his left steadied by Masséna, who had broken off at Aderklaa and marched south against Klenau, Napoleon ordered a general attack. In the centre MacDonald, with about 8,000 men left, formed an unusual mass some 800 metres long and 550 wide, eight battalions in line in front and the other fifteen in column, to drive at Süßenbrunn and split Charles's Grenadiers from III Korps. Austrian guns disabled 15 of his supporting cannon, and flanking fire raked the column. Nansouty's cuirassiers came too late and the Guard cavalry stood still for lack of orders. The attack stalled, but it kept Charles from helping his left.",
    "positions": {
     "fr-macdonald": {
      "at": [
@@ -1682,7 +1655,8 @@
      "width": 800,
      "depth": 550,
      "state": "engaged",
-     "shape": "block"
+     "shape": "block",
+     "strength_n": 8000
     },
     "fr-grandbattery": {
      "at": [
@@ -1737,6 +1711,14 @@
       16.550091,
       48.290594
      ]
+    },
+    "fr-massena": {
+     "at": [
+      16.527111,
+      48.221346
+     ],
+     "facing": 210,
+     "conjectural": true
     },
     "fr-napoleon": {
      "at": [
@@ -1803,6 +1785,20 @@
      ]
     },
     {
+     "unit": "fr-massena",
+     "type": "march",
+     "path": [
+      [
+       16.535221,
+       48.276205
+      ],
+      [
+       16.527111,
+       48.221346
+      ]
+     ]
+    },
+    {
      "unit": "fr-napoleon",
      "type": "march",
      "path": [
@@ -1841,7 +1837,7 @@
    "id": "breakthrough",
    "title": "The plateau falls and Charles orders retreat",
    "time": "6 July, about 13:00 to 17:00",
-   "narrative": "Charles had already decided on an orderly retreat after about ten hours of combat on the plateau. Marmont's fresh XI Corps filled the gap against I Korps. Oudinot, tired of waiting for orders, advanced against Hohenzollern about 13:00; with Davout looming on his flank, Hohenzollern fell back to a new line to the north. Markgrafneusiedl and the Austrian left were lost. Archduke John, with some 13,000 men, only neared the field about 17:00, too late to matter.",
+   "narrative": "Charles had already decided on an orderly retreat after about ten hours of combat on the plateau. Marmont's fresh XI Corps filled the gap against I Korps. Oudinot, tired of waiting for orders, advanced against Hohenzollern about 13:00; with Davout looming on his flank, Hohenzollern fell back to a new line to the north. Markgrafneusiedl and the Austrian left were lost. Archduke John, with some 13,000 men, could arrive only towards 17:00, much too late; after a scouting party of his appeared near Glinzendorf, John learned the battle was over and turned back.",
    "positions": {
     "fr-oudinot": {
      "at": [
@@ -1913,7 +1909,23 @@
      "width": 700,
      "depth": 200,
      "strength_n": 13000,
-     "frame": false
+     "frame": false,
+     "conjectural": true
+    },
+    "fr-massena": {
+     "at": [
+      16.497371,
+      48.22944
+     ],
+     "facing": 315
+    },
+    "au-vi": {
+     "at": [
+      16.478446,
+      48.243829
+     ],
+     "facing": 135,
+     "state": "wavering"
     },
     "fr-macdonald": {
      "state": "ready"
@@ -2026,6 +2038,34 @@
        48.278004
       ]
      ]
+    },
+    {
+     "unit": "fr-massena",
+     "type": "attack",
+     "path": [
+      [
+       16.527111,
+       48.221346
+      ],
+      [
+       16.497371,
+       48.22944
+      ]
+     ]
+    },
+    {
+     "unit": "au-vi",
+     "type": "retreat",
+     "path": [
+      [
+       16.500075,
+       48.218648
+      ],
+      [
+       16.478446,
+       48.243829
+      ]
+     ]
     }
    ],
    "notes": [
@@ -2044,7 +2084,7 @@
    "id": "retreat",
    "title": "The Austrian army marches north",
    "time": "6 July, afternoon, and after",
-   "narrative": "Charles's corps left the field in good order, each on its own road, and the French pursuit was too tired and too disorganised to cut them off. Napoleon's army had taken the field but not destroyed its enemy: the French lost about 35,000 men to the Austrians' roughly 38,900, and 21 guns to 20. Pursuit continued toward Znaim, where an armistice ended the Austrian campaign days later. Nordmann was killed during the fighting, as was the French cavalry general Lasalle, and Charles was wounded.",
+   "narrative": "Charles's corps left the field in good order, each on its own road, and the exhausted French followed only slowly; by nightfall contact was broken. On the French left Masséna retook Essling and Aspern and pressed Klenau back until the loss of his cavalry commanders, Lasalle killed and Marulaz wounded, and fire from the Austrian V Korps on the Bisamberg heights made him halt. Napoleon's army had taken the field but not destroyed its enemy, and both armies had suffered heavy losses. The French took up the pursuit toward Znaim, where the armies fought again and Charles asked for the armistice that effectively ended the war days later. On the Austrian side Nordmann was killed, and Charles was wounded.",
    "positions": {
     "au-i": {
      "at": [
@@ -2088,17 +2128,24 @@
     },
     "au-vi": {
      "at": [
-      16.500075,
-      48.252823
+      16.4433,
+      48.274406
      ],
-     "state": "wavering",
-     "facing": 0
+     "facing": 315
+    },
+    "fr-massena": {
+     "at": [
+      16.462225,
+      48.261816
+     ],
+     "state": "ready"
     },
     "au-john": {
      "at": [
-      16.705547,
-      48.286997
-     ]
+      16.766377,
+      48.264514
+     ],
+     "facing": 90
     },
     "fr-oudinot": {
      "at": [
@@ -2229,12 +2276,26 @@
      "type": "retreat",
      "path": [
       [
-       16.489261,
-       48.225843
+       16.478446,
+       48.243829
       ],
       [
-       16.500075,
-       48.252823
+       16.4433,
+       48.274406
+      ]
+     ]
+    },
+    {
+     "unit": "fr-massena",
+     "type": "pursuit",
+     "path": [
+      [
+       16.497371,
+       48.22944
+      ],
+      [
+       16.462225,
+       48.261816
       ]
      ]
     },
@@ -2247,8 +2308,8 @@
        48.26901
       ],
       [
-       16.705547,
-       48.286997
+       16.766377,
+       48.264514
       ]
      ]
     },

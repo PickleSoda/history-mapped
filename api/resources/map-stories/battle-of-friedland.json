@@ -9,9 +9,9 @@
  "title": "Battle of Friedland",
  "date_label": "14 June 1807",
  "year": 1807,
- "intro": "On 14 June 1807, near the East Prussian town of Friedland on the Alle (now Pravdinsk in the Kaliningrad\n        Oblast), Napoleon's army broke Bennigsen's Russians. Bennigsen thought Lannes's corps stood alone and sent\n        his army over the river to destroy it. Lannes held on all morning until Napoleon came up with the main\n        army. By the evening some 80,000 French faced about 50,000 Russians whose only way out was the bottleneck\n        of the town and its bridges. At five o'clock Ney attacked the Russian left in the river bends, Sénarmont's\n        massed guns shattered the Russian defence at case-shot range, and the army fled across the Alle in ruins.\n        The defeat drove Tsar Alexander to the talks at Tilsit.",
- "outcome": "Decisive French victory. The Russian army was routed over the Alle, and the Tilsit settlements ended the War of the Fourth Coalition.",
- "uncertainty": "Heinrichsdorf, Posthenen and the Posthenen mill-stream could not be located by the place\n        tools, so their positions and the line of the stream are reconstructed from the narrative and marked\n        conjectural. Unit frontages, the depths of the lines and the exact courses of the French reserve are\n        schematic: sources give corps names, not coordinates. Casualty figures vary widely, particularly for\n        the Russians (20,000 to 40,000), and the sources do not fix the timing of every phase.",
+ "intro": "On 14 June 1807, near the Prussian town of Friedland on the Alle (now Pravdinsk in the Kaliningrad\n        Oblast), Napoleon's army broke Bennigsen's Russians. Bennigsen thought Lannes's corps stood alone and sent\n        his army over the river to destroy it. Lannes held on all morning until Napoleon came up with the main\n        army. By late afternoon some 80,000 French had massed near the field against a Russian army of about\n        50,000 to 60,000 men on the west bank, all of whose bridges stood at or near the bottleneck of the town. At five\n        o'clock Ney attacked the Russian left in the river bends, Sénarmont's massed guns shattered the Russian\n        defence at case-shot range, and much of the Russian army fled across the Alle in disorder. The defeat\n        drove Tsar Alexander to the talks at Tilsit.",
+ "outcome": "Decisive French victory. Much of the Russian army was routed over the Alle, and the Tilsit settlements ended the War of the Fourth Coalition.",
+ "uncertainty": "The positions of Heinrichsdorf and Posthenen and the course of the Posthenen mill-stream are\n        not precisely known; they are reconstructed from the course of the battle and marked conjectural. Unit\n        frontages, the depths of the lines and the routes of the French reserve and of the retreating Russian\n        right are schematic. Russian strength is given as 46,000 to 60,000: nearly 50,000 had crossed the Alle\n        by 6 am, and about 50,000 to 60,000 stood on the west bank before Napoleon's main army arrived. French\n        losses are given as about 10,000, or as 8,000 to 10,000. Russian losses are put at no fewer than 20,000,\n        or at 20,000 to 40,000 killed, wounded and captured, and the army is said to have lost over 40 percent\n        of its soldiers on the field; how many drowned in the Alle is unknown. Clock times are given only for\n        the Russian deployment (by 6 am), Napoleon's arrival (noon) and Ney's attack (five o'clock); the other\n        phases are placed in order, not by the hour.",
  "sources": [
   {
    "title": "Battle of Friedland — Wikipedia",
@@ -59,7 +59,7 @@
     {
      "name": "Claude Victor-Perrin",
      "wikidata": "Q372750",
-     "role": "Marshal"
+     "role": "general, I Corps"
     },
     {
      "name": "Emmanuel de Grouchy",
@@ -106,15 +106,15 @@
     }
    ],
    "strength": "46,000 to 60,000; 120 guns",
-   "losses": "20,000 to 40,000; about 80 guns"
+   "losses": "20,000 to 40,000 killed, wounded and captured; 80 guns"
   }
  ],
  "units": [
   {
    "id": "ru-advance",
    "side": "b",
-   "kind": "infantry",
-   "label": "Golitsyn's advance guard"
+   "kind": "cavalry",
+   "label": "Golitsyn's troops"
   },
   {
    "id": "ru-main",
@@ -169,6 +169,12 @@
    "side": "b",
    "kind": "heavy_cavalry",
    "label": "Russian reserve cavalry"
+  },
+  {
+   "id": "ru-cav-charge",
+   "side": "b",
+   "kind": "cavalry",
+   "label": "Russian cavalry"
   },
   {
    "id": "ru-batteries",
@@ -246,13 +252,13 @@
    "id": "fr-cav-reserve",
    "side": "a",
    "kind": "heavy_cavalry",
-   "label": "Cavalry reserve"
+   "label": "Reserve cavalry divisions"
   },
   {
    "id": "fr-guns",
    "side": "a",
    "kind": "artillery",
-   "label": "French grand battery"
+   "label": "French artillery"
   },
   {
    "id": "fr-dragoons",
@@ -526,11 +532,15 @@
     ],
     [
      20.981221,
-     54.438656
+     54.435958
     ],
     [
-     20.99978,
-     54.442253
+     20.996687,
+     54.436857
+    ],
+    [
+     21.002874,
+     54.440724
     ],
     [
      21.0137,
@@ -569,7 +579,7 @@
    "id": "eve",
    "title": "Lannes meets the Russians",
    "time": "13 June, evening",
-   "narrative": "Bennigsen's army had marched north along the Alle toward Wehlau, but on the 13th he saw what looked like a small, isolated French force at Friedland and meant to crush it. General Golitsyn drove off the French cavalry outposts and the Russians began to occupy the town that night. Lannes's advance corps held the ground west of the town in front of the Sortlack wood, and his aides galloped off to find Napoleon, who was marching with the rest of the army on separate roads.",
+   "narrative": "Bennigsen's army was marching north toward Wehlau when, on the 13th, Lannes's advance guard reported large numbers of Russian troops at Friedland; the two sides fought for the rest of the day without result. Bennigsen saw what seemed an isolated French corps and believed he had time to cross the Alle, destroy it and withdraw over the river before the main French army came up. General Golitsyn drove off the French cavalry outposts, and that night the Russian main body began to occupy the town. Lannes sent aides galloping off for help to Napoleon, whose army was still spread over its various march routes.",
    "positions": {
     "ru-advance": {
      "at": [
@@ -706,8 +716,8 @@
   {
    "id": "russians-form",
    "title": "The Russian army forms west of the river",
-   "time": "c. 6:00",
-   "narrative": "By six in the morning Bennigsen had close to 50,000 men over the Alle and drawn up west of Friedland. His infantry stood in two lines between the Heinrichsdorf road and the upper bends of the river, with the guns among them. Cavalry and Cossacks prolonged the right toward the wood north-east of Heinrichsdorf, and batteries on the far bank covered the left. Every pontoon bridge was at the bottleneck of Friedland itself, so the whole army had its back to a single crossing.",
+   "time": "By 6 am",
+   "narrative": "By six in the morning Bennigsen had close to 50,000 men over the Alle and drawn up west of Friedland. His infantry stood in two lines between the Heinrichsdorf road and the upper bends of the river, with the guns among them. Cavalry and Cossacks prolonged the right toward the wood north-east of Heinrichsdorf, small bodies of Cossacks pushed on as far as Schwonau, and batteries on the far bank covered the left. Bennigsen had thrown all his pontoon bridges at or near the bottleneck of Friedland, and so had trapped his own army on the west bank.",
    "positions": {
     "ru-left": {
      "at": [
@@ -720,17 +730,17 @@
     },
     "ru-centre": {
      "at": [
-      20.991374,
-      54.440594
+      20.990401,
+      54.441293
      ],
-     "width": 1300,
+     "width": 1200,
      "depth": 90,
      "facing": 231
     },
     "ru-right": {
      "at": [
-      20.980187,
-      54.44863
+      20.9797,
+      54.448979
      ],
      "width": 1000,
      "depth": 90,
@@ -747,10 +757,10 @@
     },
     "ru-cossacks": {
      "at": [
-      20.95372,
-      54.463354
+      20.946421,
+      54.480924
      ],
-     "width": 700,
+     "width": 500,
      "depth": 40,
      "facing": 231
     },
@@ -813,10 +823,9 @@
     },
     "ru-cossacks": {
      "at": [
-      20.951834,
-      54.482273
+      20.962661,
+      54.468783
      ],
-     "width": 500,
      "state": "wavering"
     }
    },
@@ -826,12 +835,12 @@
      "type": "retreat",
      "path": [
       [
-       20.95372,
-       54.463354
+       20.946421,
+       54.480924
       ],
       [
-       20.951834,
-       54.482273
+       20.962661,
+       54.468783
       ]
      ]
     }
@@ -851,7 +860,7 @@
    "id": "noon",
    "title": "Napoleon arrives and gives his orders",
    "time": "Noon",
-   "narrative": "About midday Napoleon came up with some 40,000 men. He put Ney between Posthenen and the Sortlack wood, Lannes closing up on his left to make the centre, and Mortier at Heinrichsdorf as the left wing. Victor's corps and the Imperial Guard waited in reserve behind Posthenen, with cavalry massed at Heinrichsdorf. He saw at once that the Russian left was cramped in the narrow tongue between the river and the Posthenen mill-stream, and chose it as the point of attack.",
+   "narrative": "About midday Napoleon came up with some 40,000 men. He put Ney between Posthenen and the Sortlack wood, Lannes closing up on his left to make the centre, and Mortier at Heinrichsdorf as the left wing. Victor's corps and the Imperial Guard waited in reserve behind Posthenen, three cavalry divisions were added to the general reserve, and more cavalry was massed at Heinrichsdorf. He saw at once that the Russian left was cramped in the narrow tongue between the river and the Posthenen mill-stream, and chose it as the point of attack.",
    "positions": {
     "fr-ney": {
      "at": [
@@ -892,8 +901,8 @@
     },
     "fr-cav-reserve": {
      "at": [
-      20.931728,
-      54.463387
+      20.950288,
+      54.430112
      ],
      "width": 900,
      "depth": 60,
@@ -948,7 +957,7 @@
    "id": "afternoon",
    "title": "A long afternoon of preparation",
    "time": "Afternoon",
-   "narrative": "Napoleon spent the afternoon forming up the newly arrived columns, with an artillery bombardment covering the deployment. By now about 80,000 French were on the west bank against roughly 50,000 Russians, and Bennigsen, in poor health, took no step to pull his army back over the river. His guns and those of Lannes and Mortier traded fire while the Russians stayed pressed together in front of the town. Many French and Russian detachments were still away toward Königsberg.",
+   "narrative": "Napoleon spent the afternoon forming up the newly arrived columns, with an artillery bombardment covering the deployment. By late afternoon about 80,000 French had massed near the field. Bennigsen could still have pulled his army back over the river before Napoleon's whole army arrived, but, in poor health, he stayed at Friedland and took no measures to protect it. Both armies still had large detachments away toward Königsberg.",
    "positions": {
     "fr-guns": {
      "at": [
@@ -970,26 +979,11 @@
        54.435353
       ],
       [
-       20.991374,
-       54.440594
+       20.990401,
+       54.441293
       ]
      ],
      "label": "bombardment"
-    },
-    {
-     "unit": "ru-batteries",
-     "type": "fire",
-     "path": [
-      [
-       21.03226,
-       54.424716
-      ],
-      [
-       20.982705,
-       54.426103
-      ]
-     ],
-     "label": "fire"
     }
    ]
   },
@@ -997,7 +991,7 @@
    "id": "ney-attack",
    "title": "Ney storms the Sortlack wood",
    "time": "c. 17:00",
-   "narrative": "At five o'clock all was ready. Ney, preceded by heavy artillery fire, quickly carried the Sortlack wood and pushed on toward the Alle. Marchand's division on the right drove part of the Russian left into the river at Sortlack, while Bisson's division advanced on the left. The Russian left, jammed into the bends of the Alle, began to lose its shape.",
+   "narrative": "At five o'clock all was ready. Ney, preceded by heavy artillery fire, quickly carried the Sortlack wood and pushed on toward the Alle. Marchand's division on the right drove part of the Russian left into the river at Sortlack, while Bisson's division advanced on the left.",
    "positions": {
     "fr-marchand": {
      "at": [
@@ -1091,12 +1085,14 @@
    "time": "Evening",
    "narrative": "A furious Russian cavalry charge struck into the gap between Marchand and Bisson. The dragoon division of Latour-Maubourg met and repulsed it. The Russians were by now huddled in the bends of the river, presenting a dense target for the guns of Ney and of the general reserve.",
    "positions": {
-    "ru-reserve-cav": {
+    "ru-cav-charge": {
      "at": [
-      20.996153,
-      54.433589
+      20.998699,
+      54.432475
      ],
-     "width": 800,
+     "width": 600,
+     "depth": 50,
+     "facing": 231,
      "state": "engaged"
     },
     "fr-dragoons": {
@@ -1112,16 +1108,16 @@
    },
    "moves": [
     {
-     "unit": "ru-reserve-cav",
+     "unit": "ru-cav-charge",
      "type": "charge",
      "path": [
       [
-       20.999329,
-       54.442025
+       21.006396,
+       54.435519
       ],
       [
-       20.996153,
-       54.433589
+       20.998699,
+       54.432475
       ]
      ]
     },
@@ -1157,11 +1153,16 @@
    "time": "Evening",
    "narrative": "Ney's attack came to a halt, and Bennigsen's reserve cavalry then charged with great effect and drove his tired infantry back in disorder. As at Eylau, the coming of night seemed to rule out a clean decision, but on dry ground in June the old mobility of the French army counted for more.",
    "positions": {
+    "ru-cav-charge": {
+     "state": "hidden"
+    },
     "ru-reserve-cav": {
      "at": [
       20.989028,
       54.433706
-     ]
+     ],
+     "width": 800,
+     "state": "engaged"
     },
     "fr-marchand": {
      "at": [
@@ -1187,11 +1188,11 @@
    "moves": [
     {
      "unit": "ru-reserve-cav",
-     "type": "advance",
+     "type": "charge",
      "path": [
       [
-       20.996153,
-       54.433589
+       20.999329,
+       54.442025
       ],
       [
        20.989028,
@@ -1256,13 +1257,13 @@
   {
    "id": "senarmont",
    "title": "Sénarmont's guns at case-shot range",
-   "time": "c. 18:00–19:00",
+   "time": "Evening",
    "narrative": "Dupont's division advanced rapidly from Posthenen and the French cavalry divisions drove the Russian squadrons back into the congested infantry along the bank. Then the artillery general Sénarmont ran a mass of guns forward to case-shot range. The canister tore the Russian ranks apart and within minutes the defence of the left collapsed.",
    "positions": {
     "fr-dupont": {
      "at": [
-      20.978098,
-      54.440128
+      20.982504,
+      54.434105
      ],
      "width": 800,
      "depth": 60,
@@ -1271,8 +1272,8 @@
     },
     "fr-senarmont": {
      "at": [
-      20.985966,
-      54.438048
+      20.994236,
+      54.432109
      ],
      "width": 500,
      "depth": 30,
@@ -1281,8 +1282,8 @@
     },
     "fr-cav-reserve": {
      "at": [
-      20.987082,
-      54.435103
+      20.989257,
+      54.43497
      ],
      "state": "engaged"
     },
@@ -1321,12 +1322,12 @@
      "type": "advance",
      "path": [
       [
-       20.964593,
-       54.438398
+       20.965754,
+       54.43326
       ],
       [
-       20.978098,
-       54.440128
+       20.982504,
+       54.434105
       ]
      ]
     },
@@ -1339,8 +1340,8 @@
        54.429047
       ],
       [
-       20.985966,
-       54.438048
+       20.994236,
+       54.432109
       ]
      ]
     },
@@ -1349,8 +1350,8 @@
      "type": "fire",
      "path": [
       [
-       20.985966,
-       54.438048
+       20.994236,
+       54.432109
       ],
       [
        21.003878,
@@ -1364,12 +1365,12 @@
      "type": "charge",
      "path": [
       [
-       20.931728,
-       54.463387
+       20.950288,
+       54.430112
       ],
       [
-       20.987082,
-       54.435103
+       20.989257,
+       54.43497
       ]
      ]
     },
@@ -1445,14 +1446,14 @@
     },
     "fr-bisson": {
      "at": [
-      21.005967,
-      54.448548
+      21.016793,
+      54.444951
      ]
     },
     "fr-dupont": {
      "at": [
-      20.98568,
-      54.44254
+      20.990916,
+      54.438065
      ]
     },
     "fr-lannes": {
@@ -1472,8 +1473,8 @@
     "ru-centre": {
      "state": "engaged",
      "at": [
-      20.992576,
-      54.441159
+      20.991603,
+      54.441858
      ]
     },
     "ru-right": {
@@ -1497,6 +1498,10 @@
        54.430162
       ],
       [
+       21.000863,
+       54.439195
+      ],
+      [
        21.014473,
        54.443152
       ]
@@ -1511,8 +1516,12 @@
        54.434421
       ],
       [
-       21.005967,
-       54.448548
+       21.000863,
+       54.439195
+      ],
+      [
+       21.016793,
+       54.444951
       ]
      ]
     },
@@ -1521,12 +1530,12 @@
      "type": "flank",
      "path": [
       [
-       20.978098,
-       54.440128
+       20.982504,
+       54.434105
       ],
       [
-       20.98568,
-       54.44254
+       20.990916,
+       54.438065
       ]
      ]
     },
@@ -1563,12 +1572,12 @@
      "type": "retreat",
      "path": [
       [
-       20.991374,
-       54.440594
+       20.990401,
+       54.441293
       ],
       [
-       20.992576,
-       54.441159
+       20.991603,
+       54.441858
       ]
      ]
     },
@@ -1577,8 +1586,8 @@
      "type": "retreat",
      "path": [
       [
-       20.980187,
-       54.44863
+       20.9797,
+       54.448979
       ],
       [
        20.980902,
@@ -1602,7 +1611,7 @@
    "id": "rout",
    "title": "The rout over the Alle",
    "time": "Night",
-   "narrative": "The Russians were forced against the Alle and fled across it in confusion; many drowned. Farther north the unbroken right wing drew off along the Allenburg road, and the French cavalry of the left wing, though ordered to pursue, did nothing. The French lost about 10,000 and the Russians at least 20,000, by some estimates far more, together with about 80 guns.",
+   "narrative": "The Russians were forced against the Alle and fled across it in confusion; many drowned. Farther north the unbroken right wing drew off along the Allenburg road, and the French cavalry of the left wing, though ordered to pursue, did nothing. The French lost about 10,000 men and the Russians at least 20,000, with 80 guns; estimates of the Russian losses run as high as 40,000.",
    "positions": {
     "ru-left": {
      "state": "destroyed",
@@ -1614,8 +1623,8 @@
     "ru-centre": {
      "state": "routed",
      "at": [
-      21.026073,
-      54.449897
+      21.035353,
+      54.450797
      ]
     },
     "ru-reserve-cav": {
@@ -1626,16 +1635,16 @@
     },
     "ru-right": {
      "at": [
-      21.04154,
-      54.477776
+      20.992047,
+      54.466984
      ],
      "state": "wavering",
      "conjectural": true
     },
     "ru-cav-right": {
      "at": [
-      21.057006,
-      54.486769
+      20.973487,
+      54.47238
      ],
      "conjectural": true
     },
@@ -1683,12 +1692,12 @@
      "type": "rout",
      "path": [
       [
-       20.992576,
-       54.441159
+       20.991603,
+       54.441858
       ],
       [
-       21.026073,
-       54.449897
+       21.035353,
+       54.450797
       ]
      ]
     },
@@ -1715,8 +1724,8 @@
        54.449545
       ],
       [
-       21.04154,
-       54.477776
+       20.992047,
+       54.466984
       ]
      ]
     },
@@ -1729,8 +1738,8 @@
        54.456865
       ],
       [
-       21.057006,
-       54.486769
+       20.973487,
+       54.47238
       ]
      ]
     },

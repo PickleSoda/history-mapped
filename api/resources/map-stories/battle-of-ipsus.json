@@ -9,9 +9,9 @@
  "title": "Battle of Ipsus",
  "date_label": "301 BC",
  "year": -301,
- "intro": "In 301 BC the successors of Alexander the Great fought for the last time over the whole of his empire. Antigonus the One-Eyed, who held most of Asia, and his son Demetrius faced a coalition of Lysimachus of Thrace and Seleucus, the lord of Babylonia and the eastern provinces, with help sent by Cassander of Macedon. They met on a wide plain in Phrygia, near the village of Ipsus. Antigonus counted on his cavalry, while the allies relied on a great herd of Indian elephants that Seleucus had brought west. The replay follows the reconstruction of the battle from Plutarch and Diodorus. Every position is approximate, since neither the site nor the deployment is firmly known.",
+ "intro": "In 301 BC the successors of Alexander the Great fought the battle that finalized the breakup of his empire. Antigonus the One-Eyed, who held most of Asia, and his son Demetrius faced a coalition of Lysimachus of Thrace and Seleucus, the lord of Babylonia and the eastern provinces, with help sent by Cassander of Macedon. They met on a wide plain in Phrygia, near the village of Ipsus. Antigonus counted on his cavalry, while the allies relied on a great herd of Indian elephants that Seleucus had brought west. The replay follows the reconstruction of the battle from Plutarch and Diodorus. Every position is approximate, since neither the site nor the deployment is firmly known.",
  "outcome": "The coalition won; Antigonus was killed and his empire broken up, ending hopes of reuniting Alexander's realm.",
- "uncertainty": "The exact battlefield, the deployments, the size of each force and the timing of the phases are not recorded. All positions are reconstructions, and the army numbers come from Plutarch. Which wing held which cavalry, how many elephants were kept in reserve and how the elephant wall was formed are all debated. The two armies' sides of the field are chosen by convention.",
+ "uncertainty": "The exact battlefield, the deployments and the timing of the phases are not recorded, and all positions are reconstructions. The army sizes are Plutarch's. Diodorus says Seleucus brought 20,000 foot, 12,000 horse including mounted archers, 480 Indian elephants and more than a hundred scythed chariots from the eastern satrapies, and Strabo says Seleucus received 500 elephants from Chandragupta Maurya; modern estimates put the whole allied horse at about 15,000. Who commanded the allied right and where Lysimachus and Seleucus stood are not known. Whether the allied cavalry was evenly split between the wings, how many elephants stood in the allied front line (a figure of 100 is often suggested), how many were kept in reserve and how the elephant wall was formed are all debated. Plutarch gives no number for the elephants thrown across Demetrius' path; a figure of about 300 is unsourced. The two armies' sides of the field are chosen by convention.",
  "sources": [
   {
    "title": "Battle of Ipsus — Wikipedia",
@@ -73,7 +73,7 @@
      "role": "cavalry on the left"
     }
    ],
-   "strength": "64,000 foot, c. 10,500-15,000 horse, 400-500 elephants, 120 chariots",
+   "strength": "64,000 foot, 10,500 horse, 400 elephants, 120 scythed chariots (Plutarch); c. 15,000 horse by modern estimates",
    "losses": "unknown"
   }
  ],
@@ -116,8 +116,7 @@
    "id": "ant-dem-horse",
    "side": "ant",
    "kind": "heavy_cavalry",
-   "label": "Demetrius' cavalry",
-   "strength": "several thousand"
+   "label": "Demetrius' cavalry"
   },
   {
    "id": "ant-left-horse",
@@ -174,8 +173,7 @@
    "id": "elephant-reserve",
    "side": "all",
    "kind": "elephants",
-   "label": "Reserve elephants",
-   "strength": "c. 300"
+   "label": "Reserve elephants"
   },
   {
    "id": "horse-archers",
@@ -300,214 +298,6 @@
    "conjectural": true
   },
   {
-   "id": "hills-n",
-   "kind": "hill",
-   "label": "Northern hills",
-   "area": [
-    [
-     31.01314,
-     38.979678
-    ],
-    [
-     31.012154,
-     38.980842
-    ],
-    [
-     31.009265,
-     38.981926
-    ],
-    [
-     31.004669,
-     38.982858
-    ],
-    [
-     30.998679,
-     38.983572
-    ],
-    [
-     30.991704,
-     38.984021
-    ],
-    [
-     30.984218,
-     38.984175
-    ],
-    [
-     30.976732,
-     38.984021
-    ],
-    [
-     30.969757,
-     38.983572
-    ],
-    [
-     30.963767,
-     38.982858
-    ],
-    [
-     30.959171,
-     38.981926
-    ],
-    [
-     30.956282,
-     38.980842
-    ],
-    [
-     30.955296,
-     38.979678
-    ],
-    [
-     30.956282,
-     38.978514
-    ],
-    [
-     30.959171,
-     38.97743
-    ],
-    [
-     30.963767,
-     38.976498
-    ],
-    [
-     30.969757,
-     38.975784
-    ],
-    [
-     30.976732,
-     38.975335
-    ],
-    [
-     30.984218,
-     38.975181
-    ],
-    [
-     30.991704,
-     38.975335
-    ],
-    [
-     30.998679,
-     38.975784
-    ],
-    [
-     31.004669,
-     38.976498
-    ],
-    [
-     31.009265,
-     38.97743
-    ],
-    [
-     31.012154,
-     38.978514
-    ]
-   ],
-   "conjectural": true
-  },
-  {
-   "id": "hills-s",
-   "kind": "hill",
-   "label": "Southern hills",
-   "area": [
-    [
-     31.02468,
-     38.920322
-    ],
-    [
-     31.023695,
-     38.921486
-    ],
-    [
-     31.020808,
-     38.92257
-    ],
-    [
-     31.016216,
-     38.923502
-    ],
-    [
-     31.010231,
-     38.924216
-    ],
-    [
-     31.003261,
-     38.924665
-    ],
-    [
-     30.995782,
-     38.924819
-    ],
-    [
-     30.988303,
-     38.924665
-    ],
-    [
-     30.981333,
-     38.924216
-    ],
-    [
-     30.975348,
-     38.923502
-    ],
-    [
-     30.970756,
-     38.92257
-    ],
-    [
-     30.967869,
-     38.921486
-    ],
-    [
-     30.966884,
-     38.920322
-    ],
-    [
-     30.967869,
-     38.919158
-    ],
-    [
-     30.970756,
-     38.918074
-    ],
-    [
-     30.975348,
-     38.917142
-    ],
-    [
-     30.981333,
-     38.916428
-    ],
-    [
-     30.988303,
-     38.915979
-    ],
-    [
-     30.995782,
-     38.915825
-    ],
-    [
-     31.003261,
-     38.915979
-    ],
-    [
-     31.010231,
-     38.916428
-    ],
-    [
-     31.016216,
-     38.917142
-    ],
-    [
-     31.020808,
-     38.918074
-    ],
-    [
-     31.023695,
-     38.919158
-    ]
-   ],
-   "conjectural": true
-  },
-  {
    "id": "road",
    "kind": "road",
    "label": "Road from Synnada",
@@ -540,8 +330,8 @@
   {
    "id": "armies-gather",
    "title": "Two armies converge on Phrygia",
-   "time": "Summer 301 BC",
-   "narrative": "After a winter of failed pursuit, the coalition finally had its forces together. Lysimachus had wintered near Heraclea, Seleucus had brought his eastern army, with its great elephant herd, into Cappadocia, and Demetrius had crossed from Greece to join his father. Antigonus, anxious not to be cut off from Syria, moved to meet them. The sources do not give the manoeuvres of 301, so the approach shown here is only a schematic one toward an open plain near the village of Ipsus.",
+   "time": "301 BC",
+   "narrative": "After a failed pursuit and a winter in quarters, the coalition finally had its forces together. Lysimachus had wintered near Heraclea, Seleucus had brought his eastern army, with its great elephant herd, into Cappadocia, and Demetrius had crossed from Greece to join his father. Antigonus, probably loath to be cut off from Syria, moved to intercept them. Plutarch does not describe the manoeuvres of 301, so how the armies came to meet on an open plain near the village of Ipsus is unclear.",
    "positions": {
     "ant-army": {
      "at": [
@@ -584,8 +374,8 @@
   {
    "id": "deployment",
    "title": "The lines are drawn up",
-   "time": "Morning",
-   "narrative": "Both sides used the usual Macedonian order: phalanx in the middle, light troops in front and on the flanks, cavalry on both wings. Antigonus stood behind his phalanx with his guard, while Demetrius led the best Antigonid horse on the right. His 75 elephants stood forward of the line with their guards. The allied order is less clear: Antiochus held the left wing opposite Demetrius, and a large share of the allied elephants may have been kept back.",
+   "time": "Before the battle",
+   "narrative": "Both sides probably used the usual Macedonian order: phalanx in the middle, light troops in front and on the flanks, cavalry on both wings. Antigonus stood behind his phalanx with his guard, while Demetrius led the best Antigonid horse on the right. The 75 Antigonid elephants stood forward of the line with their infantry guards. The allied order is less clear: Antiochus held the left wing opposite Demetrius, and a large share of the allied elephants may have been kept back.",
    "positions": {
     "ant-army": {
      "state": "hidden"
@@ -708,8 +498,8 @@
     },
     "horse-archers": {
      "at": [
-      31.003877,
-      38.961242
+      30.968029,
+      38.960342
      ],
      "facing": 180,
      "width": 700,
@@ -722,7 +512,7 @@
    "id": "elephants",
    "title": "The elephants meet",
    "time": "Opening clash",
-   "narrative": "The fight opened with the two elephant lines driving into each other. Diodorus says the beasts of the two kings seemed matched in courage and strength, which hints that the allies fronted a number similar to the Antigonid 75 while holding the rest in reserve. The screens of light infantry skirmished in the gaps, and the phalanxes were still marching up behind them.",
+   "narrative": "The battle seems to have opened in earnest with the two elephant lines driving into each other. Diodorus says the beasts of the two kings seemed matched in courage and strength, which hints that the allies fronted a number similar to the Antigonid 75 while holding the rest in reserve.",
    "positions": {
     "ant-elephants": {
      "at": [
@@ -916,7 +706,7 @@
    "id": "elephant-wall",
    "title": "The elephant wall",
    "time": "Mid-battle",
-   "narrative": "When Demetrius turned back, the allied elephants had been thrown across his path. Plutarch gives no more than that, but later accounts count around 300 beasts, and horses will not face the smell and noise of elephants. Seleucus is the likely author of the move, since he alone had real experience of handling them. Cut off, Demetrius could not rejoin the battle.",
+   "narrative": "When Demetrius turned back, the allied elephants had been thrown across his path. Plutarch gives no more than that, and the ancient sources stress that horses are alarmed by the smell and noise of elephants and loath to approach them. Seleucus is the likely author of the move, since he alone among the allied commanders had real experience of handling them. Cut off, Demetrius could not rejoin the battle.",
    "positions": {
     "elephant-reserve": {
      "at": [
@@ -967,8 +757,8 @@
   {
    "id": "seleucus-flank",
    "title": "Seleucus rides round the exposed flank",
-   "time": "Midday",
-   "narrative": "With the Antigonid right unguarded, Seleucus sent cavalry, probably including his horse-archers, to circle the phalanx without closing. Plutarch says he kept the men in fear of a charge and gave them time to come over to him. Missiles from the saddle could be shot into packed ranks that had no horse to answer them.",
+   "time": "Later in the battle",
+   "narrative": "With the Antigonid right unguarded, Seleucus sent cavalry, probably detached from the allied right wing and including his horse-archers, to circle the phalanx without closing. Plutarch says he kept the men in fear of a charge and gave them time to come over to him. Missiles from the saddle could be shot into packed ranks that had no horse to answer them.",
    "positions": {
     "horse-archers": {
      "at": [
@@ -988,8 +778,16 @@
      "type": "flank",
      "path": [
       [
-       31.003877,
-       38.961242
+       30.968029,
+       38.960342
+      ],
+      [
+       30.978436,
+       38.961691
+      ],
+      [
+       31.008502,
+       38.961691
       ],
       [
        31.011971,
@@ -1006,7 +804,7 @@
   {
    "id": "phalanx-breaks",
    "title": "The Antigonid phalanx gives way",
-   "time": "Afternoon",
+   "time": "Late in the battle",
    "narrative": "The two phalanxes fought a hard, confused fight in the centre. Under the arrows and the threat of the cavalry, the morale of the Antigonid heavy infantry collapsed. Some are said to have gone over to the allies, others simply fled. Antigonus, behind the centre, kept trying to rally his men, still hoping to see Demetrius return.",
    "positions": {
     "ant-phalanx": {
@@ -1063,7 +861,7 @@
   {
    "id": "antigonus-dies",
    "title": "Antigonus falls",
-   "time": "Late afternoon",
+   "time": "End of the battle",
    "narrative": "Allied infantry closed round Antigonus, who was about eighty years old, and a volley of javelins from skirmishers killed him. With their king dead, the Antigonid line dissolved, and the battle was effectively over.",
    "positions": {
     "antigonus": {
@@ -1129,6 +927,18 @@
       [
        31.023535,
        38.96304
+      ],
+      [
+       31.03163,
+       38.953597
+      ],
+      [
+       31.029317,
+       38.933812
+      ],
+      [
+       30.99,
+       38.92302
       ],
       [
        30.949526,

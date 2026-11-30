@@ -18,10 +18,12 @@ PARTHE = [[12.4126, 51.36251], [12.39295, 51.35127], [12.37447, 51.34779], [12.3
 PARTHE_E = [[12.49507, 51.38219], [12.48403, 51.39578], [12.47944, 51.39254], [12.45516, 51.39095],
             [12.43658, 51.38156], [12.42538, 51.38327], [12.4126, 51.36251]]
 PLEISSE = [P(-3000, -5500), P(-3300, -3300), P(-3900, -1500), P(-4100, -300), P(-3900, 1700), P(-3900, 3300)]
-ELSTER = [P(-5600, -4800), P(-5700, -1500), P(-5200, 1000), P(-5100, 2600), P(-5500, 4500)]
+# North of P(-5100, 2600) the line follows the OSM Elstermühlgraben, where the bridge was blown.
+ELSTER = [P(-5600, -4800), P(-5700, -1500), P(-5200, 1000), P(-5100, 2600), P(-4745, 3517), P(-4652, 3780),
+          P(-4302, 4096), P(-4339, 4436), P(-4678, 4508), P(-5226, 4927)]
 
 LEIPZIG = P(-3654, 3815)
-BRIDGE = P(-4800, 3400)
+BRIDGE = P(-4450, 3962)  # by Gottschedstraße, site of the bridge-blasting monument
 
 
 def far(st, *uids):
@@ -38,16 +40,17 @@ def build() -> dict:
     st = Story()
 
     # ---- 1 dispositions, 16 October dawn ----
-    st.step("dispositions", "A ring round Leipzig", "Dawn, 16 October", """
-        Napoleon has gathered his army around Leipzig, with his command post at Stötteritz and his line running from
-        Taucha round to the Pleiße. Marshals Ney and Marmont hold the north, Poniatowski and Augereau the Pleiße
-        side, and MacDonald and Lauriston the heights at Liebertwolkwitz. The rivers that join at the city let him
-        shift troops quickly. The Austrian-led Army of Bohemia comes up from the south in four columns; Blücher
-        approaches from the north-west; the Allies are far stronger in number but have not yet all arrived.""")
+    st.step("dispositions", "A ring round Leipzig", "Before the attacks, 16 October", """
+        Napoleon has gathered his army around Leipzig, concentrated from Taucha through Stötteritz, where he has
+        his command post. Marshals Ney and Marmont hold the north, Poniatowski and Augereau the Pleiße side, and
+        MacDonald and Lauriston the commanding village of Liebertwolkwitz. The rivers that join at the city let him
+        shift troops from one sector to another faster than the Allies can. The Austrian-led Army of Bohemia comes
+        up from the south and Blücher's Army of Silesia from the north; the Allies are stronger in number but have
+        not yet all arrived.""")
     st.put("fr-poniatowski", at=P(-2900, -2600), facing=200, width=1200, depth=60, state="ready")
     st.put("fr-centre", at=P(150, -3300), facing=180, width=1200, depth=60, state="ready")
     st.put("fr-right", at=P(2400, -2500), facing=135, width=1400, depth=60, state="ready")
-    st.put("fr-guard", at=P(-100, -900), facing=180, width=700, depth=80, state="ready")
+    st.put("fr-guard", at=P(-600, 1100), facing=180, width=700, depth=80, state="ready")
     st.put("fr-murat", at=P(800, -1700), facing=180, width=600, depth=80, state="ready")
     st.put("fr-marmont", at=P(-5000, 6800), facing=10, width=1400, depth=60, state="ready")
     st.put("fr-bertrand", at=P(-6100, 2800), facing=270, width=900, depth=60, state="ready")
@@ -63,12 +66,14 @@ def build() -> dict:
     st.note(P(-640, 1500), "Stötteritz: Napoleon's command post", "label")
 
     # ---- 2 south morning ----
-    st.step("south-morning", "Attacks along the Pleiße and on the heights", "Morning, 16 October", """
-        Around mid-morning the Allied columns advance into the French line. Merveldt's Austrian II Corps goes
-        for Connewitz and Dölitz but finds the approaches covered by guns and skirmishers; Merveldt himself is
-        wounded and captured. Kleist's Prussians fight over Markkleeberg. At Wachau the Russian II Corps and a
-        Prussian brigade attack without realising that French troops wait on their flank, and are mauled. Klenau's
-        Austrians take Liebertwolkwitz and are thrown out again by a counterattack.""")
+    st.step("south-morning", "Attacks along the Pleiße and on the heights", "First attacks, 16 October", """
+        The Allied columns advance into the French line. Merveldt's Austrian II Corps goes for Connewitz but finds
+        the approaches covered by guns and skirmishers; Merveldt himself is wounded and captured, and his
+        Austrians turn on Dölitz, where the fight seesaws. Kleist attacks Markkleeberg, where Austrian, Russian and
+        Prussian troops fight Poniatowski's Poles and the French for the village. At Wachau the Russian II Corps,
+        supported by a Prussian brigade, attacks unaware that French troops are waiting, and is caught in the flank
+        and mauled; the Prussians who fight their way into the village are blasted out by French artillery.
+        Klenau's Austrians take Liebertwolkwitz and are thrown out again by a counterattack.""")
     far(st, "fr-marmont", "fr-bertrand", "al-blucher", "al-gyulay")
     st.put("al-merveldt", facing_off(st.pl("fr-poniatowski"), depth=60, gap=8), move="attack", state="engaged")
     st.put("fr-poniatowski", state="engaged")
@@ -81,11 +86,12 @@ def build() -> dict:
     st.note(P(170, -3000), "Wachau changes hands", "clash")
 
     # ---- 3 grand battery ----
-    st.step("grand-battery", "Drouot's grand battery and Murat's charge", "Midday, 16 October", """
-        Napoleon sees his opening. Drouot masses about 150 guns on the Galgenberg, the Gallows Hill, and they batter
-        the exposed Russian II Corps and drive the supporting Prussians to cover. Murat is then loosed with roughly
-        10,000 French, Italian and Saxon cavalry, but in heavy columns. Smaller, handier Russian, Prussian and
-        Austrian cavalry units harass them back to their own guns, where the Guard Dragoons save the day.""")
+    st.step("grand-battery", "Drouot's grand battery and Murat's charge", "16 October", """
+        Napoleon orders Drouot to mass about 150 guns on the Galgenberg, the Gallows Hill, and they batter the
+        exposed Russian II Corps and drive the supporting Prussians to cover, opening the hole Napoleon wants. Murat
+        is then loosed with roughly 10,000 French, Italian and Saxon cavalry, but in massive columns. Smaller, more
+        mobile Russian, Prussian and Austrian cavalry formations harass them back to their own guns, where the
+        French Guard Dragoons save them.""")
     st.put("fr-battery", at=P(1450, -2700), facing=160, width=700, depth=40, state="engaged")
     st.fire("fr-battery", st.at("al-russian2"), "grand battery")
     st.put("fr-murat", at=P(500, -3700), facing=185, move="charge", state="engaged")
@@ -94,12 +100,12 @@ def build() -> dict:
     st.note(P(1450, -2300), "Galgenberg: c. 150 guns", "label", conjectural=True)
 
     # ---- 4 allied counter ----
-    st.step("allied-counter", "The Allied reserves restore the line", "Afternoon, 16 October", """
+    st.step("allied-counter", "The Allied reserves restore the line", "Later, 16 October", """
         The Young Guard goes in and retakes both Liebertwolkwitz and Wachau, but the Allies answer with the
         Russian Guard and Austrian grenadiers backed by Russian cuirassiers. The elite infantry form squares that
         shoot French cavalry from their saddles, and the counterattack overruns French batteries. On the southern
-        front Napoleon gains ground yet cannot break the Allied line, and the Pleiße fights end in repulse
-        for the Austrians.""")
+        front Napoleon gains ground yet cannot break the Allied line, and the Austrian attacks along the Pleiße,
+        part of Schwarzenberg's first plan, end in failure.""")
     st.put("al-reserve", at=P(500, -4600), facing=0, frame=True, move="advance", state="engaged")
     st.put("fr-guard", at=P(250, -2700), facing=180, move="attack", state="engaged")
     st.put("fr-murat", at=P(800, -2200), facing=0, move="retreat", state="ready")
@@ -107,11 +113,11 @@ def build() -> dict:
     st.put("fr-battery", state="ready")
 
     # ---- 5 north ----
-    st.step("north", "Möckern and Lindenau", "Afternoon to night, 16 October", """
-        In the north Blücher's Army of Silesia, with Langeron's Russians and Yorck's Prussians, storms Möckern
-        against Marmont's VI Corps. Walls, a manor and a high dike turn the village into a fortress and the ground
-        to the west is too wooded and swampy for guns. The fighting lasts into the night; Prussian hussars cause the
-        decisive loss and the French lose about 2,000 prisoners. At Lindenau, Gyulay's Austrian III Corps makes a
+    st.step("north", "Möckern and Lindenau", "16 October, into the night", """
+        In the north Blücher's Army of Silesia, with Langeron's Russians and Yorck's Prussians, attacks Marmont's
+        VI Corps at Möckern. Walls, a manor and a high dike turn the village into a fortress and the ground to the
+        west is too wooded and swampy for guns. The fighting lasts well into the night; an attack by Prussian
+        hussars inflicts serious losses, and the French, sharply repulsed, lose a further 2,000 prisoners. At Lindenau, Gyulay's Austrian III Corps makes a
         first success until Ney sends Bertrand's IV Corps to hold the suburb. The day ends as a draw.""")
     far(st, "fr-poniatowski", "fr-centre", "fr-right", "fr-guard", "fr-murat", "fr-battery",
         "al-merveldt", "al-kleist", "al-russian2", "al-klenau", "al-cavalry", "al-reserve", "napoleon")
@@ -125,11 +131,12 @@ def build() -> dict:
 
     # ---- 6 17 October ----
     st.step("pause", "A pause, and an offer refused", "17 October", """
-        The 17th is quiet but for small clashes at Gohlis and between cavalry. The French get only about 14,000
+        The 17th brings only two actions: Sacken's Russians drive Dąbrowski's Poles out of Gohlis, and Allied
+        cavalry drive off Arrighi's French cavalry corps with great losses. The French get only about 14,000
         reinforcements; the Allies are joined by some 145,000 men, Bennigsen's Army of Poland and Charles John's
         Army of the North. Napoleon sees that he is being enclosed and sends the captured Merveldt back on parole
         with an offer: he will give up the Oder and Vistula fortresses if allowed to fall back behind the Saale.
-        The three monarchs decline. He stays one more day.""")
+        The three monarchs decline. Still hoping for one more great victory, he does not yet withdraw.""")
     near(st, "fr-poniatowski", "fr-centre", "fr-right", "fr-guard", "fr-murat", "al-merveldt", "al-kleist",
          "al-russian2", "al-klenau", "napoleon", "fr-marmont", "fr-bertrand", "al-blucher", "al-gyulay")
     st.hide("fr-battery")
@@ -153,11 +160,13 @@ def build() -> dict:
 
     # ---- 7 18 October encirclement ----
     st.step("encirclement", "18 October: the ring closes", "Morning, 18 October", """
-        Napoleon shortens his front to a tighter arc: Poniatowski on the Pleiße at Connewitz and Lößnig, the
-        centre at Probstheida, MacDonald's wing east of it toward Stötteritz and Holzhausen, and Ney with Marmont
-        and Reynier's Saxons on the north-east side. The Allies come from every side at once. Barclay's two
-        columns head for Probstheida by Wachau and Liebertwolkwitz, Bennigsen from the east, and the Army of the
-        North and Blücher's corps over the Parthe. The French have only about 20,000 rounds for their guns.""")
+        The French now hold the villages nearer the city: Connewitz, Dölitz, Lößnig, Probstheida and Stötteritz
+        to the south and south-east, and Paunsdorf and Schönefeld on the north-east side, where Ney commands and
+        Reynier's VII Corps includes the Saxons; Wachau is left empty. The Allies attack from every side: Blücher
+        and Charles John from the north, Barclay, Bennigsen and Hesse-Homburg from the south, Gyulay from the west.
+        Barclay's two columns head for Probstheida by Wachau and Liebertwolkwitz. That morning Charles John and
+        Blücher agree that the Army of the North will cross the Parthe at Taucha, reinforced by Langeron's corps
+        from Blücher's army.""")
     st.put("fr-poniatowski", at=P(-3000, -1100), facing=200, move="retreat")
     st.put("fr-centre", at=P(0, -300), facing=190, move="retreat")
     st.put("fr-right", at=P(1900, 300), facing=110, move="retreat", width=1600)
@@ -180,10 +189,11 @@ def build() -> dict:
     # ---- 8 Probstheida ----
     st.step("probstheida", "Probstheida: the bloodiest village", "Day, 18 October", """
         About 60,000 men under Barclay push in two columns at Probstheida, a village behind high garden walls that
-        the French have strengthened with guns and reserves. The Prussians go first, because the Russians suffered
-        most on the 16th; their jägers are driven back, and French Guard artillery wins the duel. Murat's
-        cuirassiers hit the weakened Prussians, and Russian horsemen drive them off. Raevsky's Russians reach the
-        gardens in a third assault but fall to the arriving Guard. Alexander refuses to commit the Russian Guard.""")
+        the French have strengthened with guns and reserves. The Prussians go first, because the Russians have
+        taken most of the losses so far; their jägers are driven back, and French Guard artillery wins the duel.
+        Murat's cuirassiers hit the weakened Prussians, and Russian horsemen drive them off. Raevsky's Russians take
+        the gardens in a third assault but are driven back by the newly arrived French Imperial Guard. Schwarzenberg
+        asks Alexander to send in the Russian Guard; the emperor orders more assaults instead.""")
     far(st, "al-blucher", "al-north", "al-langeron", "fr-reynier", "fr-marmont")
     st.put("al-kleist", facing_off(st.pl("fr-centre"), depth=60, gap=8), move="attack", state="engaged")
     st.put("fr-centre", state="engaged")
@@ -196,13 +206,15 @@ def build() -> dict:
     st.put("al-bennigsen", at=P(3200, 700), facing=290, move="advance", state="engaged")
     st.put("al-klenau", at=P(4000, -600), facing=300, state="ready")
     st.note(P(172, 0), "Probstheida: walls, guns, Guard reserve", "clash")
-    st.note(P(-3100, -900), "Connewitz, Lößnig, Dölitz hold", "label")
+    st.note(P(-3100, -900), "Austrians take Lößnig; Dölitz contested", "label")
 
     # ---- 9 north-east ----
-    st.step("north-east", "Paunsdorf and Schönefeld; the Saxons defect", "Afternoon, 18 October", """
-        On the north-east side the Army of the North and Langeron's corps cross the Parthe by pontoon and flying
-        bridges. Allied attacks on Paunsdorf are twice driven back until Captain Bogue's British Rocket Brigade
-        rocks the Franco-Saxon defenders; Bogue is shot dead soon after. Schönefeld is stormed repeatedly and
+    st.step("north-east", "Paunsdorf and Schönefeld; the Saxons defect", "18 October", """
+        On the north-east side Langeron's corps crosses the Parthe by pontoon bridges and a flying bridge. A Russian
+        and Austrian attack on Paunsdorf is driven back by French counterattacks and canister, until Captain
+        Bogue's British Rocket Brigade fires Congreve rockets into the village and the Franco-Saxon defenders fall
+        back in disorder. Bogue is shot dead soon after; the French Guard retakes the village, but Ney finally
+        judges it untenable and orders a withdrawal. Schönefeld is stormed repeatedly and
         taken by Langeron's Russians, and both villages burn. About 5,400 Saxons of Reynier's VII Corps go over to
         the Coalition, joined by Württemberg cavalry, and the French line at Paunsdorf has to fall back.""")
     far(st, "al-merveldt", "al-kleist", "al-russian2", "al-wittgenstein", "al-klenau", "al-bennigsen",
@@ -220,9 +232,11 @@ def build() -> dict:
 
     # ---- 10 night retreat ----
     st.step("night-retreat", "The night withdrawal", "Night, 18-19 October", """
-        Napoleon treats the battle as lost. He makes Poniatowski a marshal of the Empire, the only foreigner so
-        honoured, and orders a silent withdrawal from Connewitz, Probstheida, Stötteritz and Reudnitz through
-        Leipzig and across the Elster, the single route west, with the troops at Lindenau marching for Weißenfels.
+        By the end of the day the French artillery has only 20,000 rounds left, but in the west Bertrand's IV Corps has
+        driven Gyulay's Austrians away from Lindenau, clearing the road for a retreat. Napoleon treats the battle as
+        lost. He makes Poniatowski a marshal of the Empire, the only foreigner so honoured, and orders a silent
+        withdrawal from Connewitz, Probstheida, Stötteritz and Reudnitz through Leipzig and over the single bridge
+        across the Elster, with the troops at Lindenau marching for Weißenfels.
         Weak rearguards hold the villages; Reynier's, Poniatowski's and MacDonald's corps are to hold Leipzig for a
         day or more. The Allied outposts, probing in the dark, do not realise the French are leaving.""")
     near(st, "fr-poniatowski", "fr-centre", "fr-right", "fr-murat", "fr-guard", "napoleon", "fr-marmont",
@@ -231,7 +245,7 @@ def build() -> dict:
     st.put("fr-centre", at=P(-3300, 1500), facing=270, move="retreat", state="ready", width=800)
     st.put("fr-right", at=P(-1900, 2000), facing=270, move="retreat", state="ready", width=900)
     st.put("fr-murat", at=P(-2700, 2900), facing=270, move="retreat", state="ready")
-    st.put("fr-guard", at=P(-4500, 3400), facing=270, move="march", state="ready")
+    st.put("fr-guard", at=P(-4300, 3900), facing=270, move="march", state="ready")
     st.put("fr-marmont", at=P(-3000, 4200), facing=270, move="retreat", state="ready", width=900)
     st.put("fr-rearguard", at=LEIPZIG, facing=90, width=700, depth=70, state="ready")
     st.put("sx-defectors", state="ready")
@@ -262,11 +276,11 @@ def build() -> dict:
     st.put("al-bennigsen", at=P(-1000, 3600), facing=290, move="attack", state="engaged", width=900)
     st.put("fr-reynier", at=P(-2900, 4700), facing=40, state="engaged", width=700, move="retreat")
     st.put("fr-centre", at=P(-4400, 2400), facing=270, state="ready", move="retreat")
-    st.put("fr-right", at=P(-5300, 1800), facing=270, state="ready", move="retreat")
+    st.put("fr-right", at=P(-3500, 2700), facing=150, state="engaged", move="retreat")
     st.put("fr-poniatowski", at=P(-4300, 3200), facing=270, state="ready", move="retreat")
     st.put("fr-marmont", at=P(-5600, 3700), facing=270, state="ready", move="retreat")
-    st.put("fr-murat", at=P(-5700, 2600), facing=270, state="ready", move="march")
-    st.put("fr-guard", at=P(-6500, 3300), facing=270, state="ready", move="march")
+    st.put("fr-murat", at=P(-5300, 4300), facing=270, state="ready", move="march")
+    st.put("fr-guard", at=P(-6300, 3900), facing=270, state="ready", move="march")
     far(st, "al-merveldt")
     st.note(P(-3000, 4100), "Halle and Grimma gates stormed", "clash")
 
@@ -274,12 +288,15 @@ def build() -> dict:
     st.step("bridge", "The bridge is blown", "About 1 pm, 19 October", """
         Napoleon's army has only one bridge over the Elster, and the officer charged with destroying it hands the job
         down through a colonel to a corporal who knows nothing of the timetable. He lights the fuses at about one
-        o'clock while the bridge is still crowded and Oudinot's rearguard is still in the city. The blast and panic
-        send thousands into the river. Oudinot and MacDonald swim across; the wounded Poniatowski drowns. About
-        30,000 French are taken, and the Grande Armée's retreat becomes a flight to the Rhine.""")
+        o'clock while the bridge is still crowded and Oudinot's rearguard is still in the city. The blast and the
+        panic that follows turn the retreat into a rout in which thousands of French troops die and about 30,000
+        are captured. Oudinot and MacDonald swim across; the wounded Poniatowski drowns. The remnants that have
+        crossed the Elster fall back towards the Rhine at a fast pace; the exhausted Allies cannot pursue them at
+        once.""")
     st.state("elster-bridge", state="destroyed")
     st.put("fr-rearguard", at=P(-4300, 3500), facing=270, state="routed", move="rout", width=500)
-    st.put("fr-poniatowski", at=P(-4800, 3600), facing=270, state="routed", width=500)
+    st.put("fr-poniatowski", at=P(-4580, 3700), facing=270, state="routed", width=500)
+    st.put("fr-right", state="routed")
     st.put("al-blucher", at=P(-3500, 4300), facing=240, move="pursuit", state="engaged")
     st.put("al-langeron", at=P(-3000, 4000), facing=250, move="pursuit")
     st.put("al-wittgenstein", at=P(-3300, 3200), facing=270, move="pursuit")
@@ -287,26 +304,39 @@ def build() -> dict:
     st.put("al-kleist", at=P(-3300, 2600), facing=300, move="pursuit")
     st.put("al-bennigsen", at=P(-2100, 3400), facing=270, move="pursuit")
     st.note(BRIDGE, "Bridge fired early", "death")
-    st.note(P(-5400, 2300), "Poniatowski drowns", "death", conjectural=True)
+    st.note(P(-4680, 3690), "Poniatowski drowns", "death", conjectural=True)
 
     return st.doc(
         slug="battle-of-leipzig", kind="battle", schema=3,
         entity={"name": "Battle of Leipzig", "wikidata": "Q151005"},
         title="Battle of Leipzig (Battle of the Nations)", date_label="16-19 October 1813", year=1813,
         intro=("In October 1813 Napoleon, weakened by the loss of the Grande Armée in Russia and by a summer of "
-               "defeats at the hands of his enemies' marshals, concentrated about 200,000 men around Leipzig in "
+               "defeats suffered by his marshals, concentrated about 200,000 men around Leipzig in "
                "Saxony. Converging on him came the Russian, Austrian, Prussian and Swedish armies of the Sixth "
-               "Coalition, some 360,000 in all, more than he could beat. Over four days the two sides fought the "
+               "Coalition, some 360,000 in all. Over four days the two sides fought the "
                "largest battle of the Napoleonic wars: a drawn first day south and north of the city, a day of "
-               "reinforcement and a refused armistice, a third day in which the Allies closed a ring on every side, "
-               "and a final fight in the streets and at the Elster bridge. The French lost their grip on Germany."),
+               "reinforcement and a refused armistice, a third day of Allied attacks from every side while the "
+               "French kept the road west open at Lindenau, and a final fight in the streets and at the Elster "
+               "bridge. The French lost their grip on Germany."),
         outcome=("Coalition victory: Napoleon's army retreated west over the Rhine, the Confederation of the Rhine "
                  "dissolved, and French control east of the Rhine ended."),
-        uncertainty=("Casualty and strength figures vary widely between sources. The map places formations from "
-                     "the named villages as anchors; the exact lines, the position of the Galgenberg battery, the "
-                     "course of the Pleiße and Elster, and the retreat paths are reconstructed and marked "
-                     "conjectural where the sources do not fix them. Unit blocks are not to scale for the "
-                     "troop numbers in the sources."),
+        uncertainty=("Strength and loss figures differ. The French and their allies are given as about 177,000 men "
+                     "and 700 guns on 16-17 October and 195,000 and 900 guns on 18-19 October; another count gives "
+                     "198,000 French, Poles, Italians and Confederation Germans, and other estimates up to 225,000, "
+                     "with 900 guns over the four days. The Coalition is given as 257,000 men and 1,145 guns, then 359,000 and "
+                     "1,500 guns; other counts give around 380,000 with 1,500 guns, or "
+                     "360,000. Casualties for both sides together are put at 133,000 in one figure and at "
+                     "80,000 to 110,000 killed, wounded or missing in another. Coalition losses are given as "
+                     "54,000-80,000, or about 54,000 (official Allied tally 53,804). French losses include about "
+                     "38,000 killed and wounded; prisoners are given as 30,000-36,000 (15,000 of them wounded), as "
+                     "15,000 able-bodied men and 21,000 wounded or sick, or as 15,000. The Saxons who changed sides "
+                     "are given as 5,400 and as 5,000-6,000. Poniatowski's promotion to marshal is placed on the "
+                     "night of 18 October in one account and on 16 October in another. The Leipzig rearguard is "
+                     "described both as Oudinot's 30,000 men and as the corps of Reynier, Poniatowski and MacDonald. "
+                     "The retreat is called disastrous and disorganized, yet the remnants that crossed the "
+                     "Elster are said to have begun a well-ordered retreat. The lines, the Galgenberg "
+                     "battery, the course of the Pleiße and Elster, the site of the bridge and the retreat paths are "
+                     "reconstructed; unit blocks are not to scale."),
         sources=[{"title": "Battle of Leipzig - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Leipzig",
                   "kind": "web"}],
         sides=[
@@ -330,7 +360,7 @@ def build() -> dict:
         ],
         units=[
             {"id": "fr-poniatowski", "side": "a", "kind": "infantry", "label": "Poniatowski, Augereau"},
-            {"id": "fr-centre", "side": "a", "kind": "infantry", "label": "French centre (Wachau)"},
+            {"id": "fr-centre", "side": "a", "kind": "infantry", "label": "French centre"},
             {"id": "fr-right", "side": "a", "kind": "infantry", "label": "MacDonald, Lauriston", "strength": "c. 18,000"},
             {"id": "fr-guard", "side": "a", "kind": "heavy_infantry", "label": "Young Guard, reserves"},
             {"id": "fr-murat", "side": "a", "kind": "heavy_cavalry", "label": "Murat's cavalry", "strength": "c. 10,000"},
@@ -341,7 +371,7 @@ def build() -> dict:
             {"id": "fr-rearguard", "side": "a", "kind": "infantry", "label": "Leipzig rearguard", "strength": "c. 30,000"},
             {"id": "napoleon", "side": "a", "kind": "commander", "label": "Napoleon"},
             {"id": "al-merveldt", "side": "b", "kind": "infantry", "label": "Merveldt, Austrian II Corps"},
-            {"id": "al-kleist", "side": "b", "kind": "infantry", "label": "Kleist's Prussians"},
+            {"id": "al-kleist", "side": "b", "kind": "infantry", "label": "Kleist's column"},
             {"id": "al-russian2", "side": "b", "kind": "infantry", "label": "Russian II Corps"},
             {"id": "al-klenau", "side": "b", "kind": "infantry", "label": "Klenau, Austrian IV Corps", "strength": "c. 24,500"},
             {"id": "al-cavalry", "side": "b", "kind": "cavalry", "label": "Allied cavalry"},

@@ -26,9 +26,9 @@
   ],
   "zoom": 2.6
  },
- "intro": "Bartholomew Roberts, born John Roberts in Pembrokeshire in 1682, was a mate in the slave trade until pirates took his ship off the Gold Coast in June 1719. Within weeks he commanded them. Over the next thirty months he worked three theatres: the Brazilian coast and the Caribbean, the Newfoundland fishery, and then the shores of West Africa, where slave ships lay at anchor and the Royal Navy was far away. He took more than 400 prizes, mostly small, and is counted the most successful pirate of the Golden Age. His career ended at Cape Lopez in February 1722, when HMS Swallow caught and killed him.",
- "outcome": "Roberts was killed at Cape Lopez on 10 February 1722 and his ship taken; 52 of his men were hanged at Cape Coast Castle, and his defeat is often seen as the end of the Golden Age of Piracy.",
- "uncertainty": "Every sailing line is a reconstruction joining ports the sources name; the sources give no tracks. Anomabu, Point Cestos, Swallow's position before 5 February 1722 and the offshore anchorages are approximate. The four hunting-ground regions are conjectural hulls around the named places. Captain Johnson's General History tells some episodes, such as the hanging of the Martinique governor and the flag with two skulls, that other sources do not support; this story leaves them out or marks them as unproven. Dates are those of the Wikipedia article; Old and New Style are not distinguished.",
+ "intro": "Bartholomew Roberts, born John Roberts in Pembrokeshire in 1682, was second mate on a slave ship when pirates took her off the Gold Coast in early June 1719. Within six weeks he was their elected captain. Until 1722 he raided in three theatres: the Brazilian coast and the Caribbean, the Newfoundland fishery, and then the shores of West Africa, where slave ships lay at anchor. He took more than 400 prizes, most of them fishing boats, and measured by vessels captured he was the most successful pirate of the Golden Age of Piracy. His career ended at Cape Lopez in February 1722, when HMS Swallow caught and killed him.",
+ "outcome": "Roberts was killed at Cape Lopez on 10 February 1722 and his ship taken; 52 of his men were hanged at Cape Coast Castle, and many consider his death to mark the end of the Golden Age of Piracy.",
+ "uncertainty": "The courses sailed between the named ports are reconstructed; Anomabu, the Surinam mouth, Point Cestos, the place where Anstis left, Swallow's position before 5 February 1722 and the anchorages are approximate, and the hunting grounds are conjectural outlines. The episodes between July 1719 and the fight off Barbados on 26 February 1720 are undated. The nine weeks of 1719 are spent on Fernando de Noronha in one account and off the Brazilian coast in another. Most of what is known of Roberts comes from A General History of the Pyrates, credited to Captain Charles Johnson. Sanders, and Konstam and Rickman, call its story that Roberts hanged the governor of Martinique an embellishment; French sources say he released the officials he captured, and the governor was not among them. A flag showing Roberts on two skulls is not corroborated by period sources. Accounts of Cape Lopez differ. One has Roberts capture Neptune the day before Swallow returned; another has her at the cape on 5 February, trading illegally with the pirates. One has Roberts killed by grapeshot as Swallow closed for her second broadside, and his crew throwing his body overboard before Ogle could take it; another has Royal Fortune lie becalmed in a storm until Swallow caught up, a musket ball hitting Roberts in the throat, and Ogle later letting the pirates bury him at sea. One gives 54 condemned at Cape Coast Castle, 52 of them hanged; another says 54 were hanged. Old and New Style dates are not distinguished.",
  "legend": [
   {
    "swatch": "#111827",
@@ -151,8 +151,7 @@
    ],
    "active": false,
    "entity": {
-    "name": "Barbados",
-    "wikidata": "Q244"
+    "name": "Barbados"
    }
   },
   {
@@ -233,8 +232,7 @@
    ],
    "active": false,
    "entity": {
-    "name": "Sierra Leone",
-    "wikidata": "Q1044"
+    "name": "Sierra Leone"
    }
   },
   {
@@ -242,8 +240,8 @@
    "kind": "port",
    "label": "Point Cestos",
    "at": [
-    -9.6,
-    5.4
+    -9.68,
+    5.3
    ],
    "active": false,
    "entity": {
@@ -274,7 +272,8 @@
    ],
    "active": false,
    "entity": {
-    "name": "Ouidah"
+    "name": "Ouidah",
+    "wikidata": "Q850031"
    }
   },
   {
@@ -766,24 +765,32 @@
      5.29
     ],
     [
-     -53.1464,
-     5.91
+     -53.0396,
+     5.7452
     ],
     [
-     -53.714,
-     6.5294
+     -53.5,
+     6.2
     ],
     [
-     -54.2831,
-     7.1482
+     -54.3001,
+     6.1256
     ],
     [
-     -54.8536,
-     7.7662
+     -55.1,
+     6.05
     ],
     [
-     -55.4259,
-     8.3835
+     -55.3239,
+     6.7877
+    ],
+    [
+     -55.5485,
+     7.5252
+    ],
+    [
+     -55.7738,
+     8.2627
     ],
     [
      -56.0,
@@ -1018,32 +1025,56 @@
      46.3
     ],
     [
-     -53.363,
-     46.737
+     -52.9,
+     46.55
+    ],
+    [
+     -52.75,
+     46.85
     ],
     [
      -52.886,
      47.024
     ],
     [
-     -52.7273,
-     46.1872
+     -52.75,
+     46.85
     ],
     [
-     -52.5733,
-     45.3501
+     -52.9,
+     46.55
     ],
     [
-     -52.4239,
-     44.5129
+     -53.25,
+     46.55
     ],
     [
-     -52.2787,
-     43.6754
+     -53.363,
+     46.737
     ],
     [
-     -52.1374,
-     42.8378
+     -53.4,
+     46.4
+    ],
+    [
+     -53.1516,
+     45.6679
+    ],
+    [
+     -52.9097,
+     44.9353
+    ],
+    [
+     -52.6738,
+     44.2021
+    ],
+    [
+     -52.4438,
+     43.4685
+    ],
+    [
+     -52.2193,
+     42.7345
     ],
     [
      -52.0,
@@ -1562,32 +1593,36 @@
      5.7
     ],
     [
-     -10.0499,
-     5.5502
+     -10.0899,
+     5.5001
     ],
     [
-     -9.6,
-     5.4
+     -9.68,
+     5.3
     ],
     [
-     -8.832,
-     5.1688
+     -9.1397,
+     4.9002
     ],
     [
-     -8.0646,
-     4.9367
+     -8.6,
+     4.5
     ],
     [
-     -7.2977,
-     4.7038
+     -8.1499,
+     4.2501
     ],
     [
-     -6.5313,
-     4.47
+     -7.7,
+     4.0
     ],
     [
-     -5.7654,
-     4.2354
+     -6.8,
+     4.001
+    ],
+    [
+     -5.9,
+     4.001
     ],
     [
      -5.0,
@@ -1800,52 +1835,56 @@
    "label": "Brazilian waters, 1719",
    "area": [
     [
-     -32.6271,
-     -8.3935
+     -37.6289,
+     -13.8671
     ],
     [
-     -38.313,
-     -13.5075
+     -37.9282,
+     -14.0438
     ],
     [
-     -38.6344,
-     -13.5235
+     -38.2687,
+     -13.9662
     ],
     [
-     -38.9102,
-     -13.3625
+     -38.431,
+     -13.7626
     ],
     [
-     -39.047,
-     -13.0791
+     -38.4239,
+     -13.4227
     ],
     [
-     -40.534,
-     -3.079
+     -34.8165,
+     -5.0269
     ],
     [
-     -40.4434,
-     -2.6918
+     -34.6538,
+     -4.8283
     ],
     [
-     -40.1119,
-     -2.4723
+     -32.6744,
+     -3.4793
     ],
     [
-     -33.7174,
-     -3.5399
+     -32.5142,
+     -3.4105
     ],
     [
-     -33.4751,
-     -3.8703
+     -32.2556,
+     -3.4314
     ],
     [
-     -32.4717,
-     -7.8687
+     -32.0084,
+     -3.6674
     ],
     [
-     -32.4638,
-     -8.0963
+     -31.9989,
+     -4.0089
+    ],
+    [
+     -33.7751,
+     -8.6603
     ]
    ],
    "active": false,
@@ -1856,7 +1895,7 @@
    "id": "groundcarib",
    "kind": "region",
    "region_kind": "affected",
-   "label": "Windward Islands, 1720",
+   "label": "West Indies, 1720",
    "area": [
     [
      -61.2185,
@@ -1985,56 +2024,158 @@
    "label": "West African coast, 1721-22",
    "area": [
     [
-     9.0351,
-     -0.3131
+     [
+      5.5887,
+      -1.7405
+     ],
+     [
+      5.421,
+      -1.6562
+     ],
+     [
+      5.3497,
+      -1.552
+     ],
+     [
+      5.3319,
+      -1.3652
+     ],
+     [
+      5.7112,
+      -0.4748
+     ],
+     [
+      5.8891,
+      -0.3054
+     ],
+     [
+      8.4628,
+      -0.3855
+     ],
+     [
+      8.6383,
+      -0.4478
+     ],
+     [
+      8.7479,
+      -0.5982
+     ],
+     [
+      8.7305,
+      -0.8429
+     ],
+     [
+      8.5426,
+      -1.0008
+     ],
+     [
+      7.8751,
+      -1.2057
+     ]
     ],
     [
-     9.1531,
-     -0.5363
+     [
+      1.2693,
+      4.5851
+     ],
+     [
+      0.7316,
+      5.4335
+     ],
+     [
+      0.694,
+      5.6795
+     ],
+     [
+      0.8476,
+      5.8758
+     ],
+     [
+      1.948,
+      6.4761
+     ],
+     [
+      2.1948,
+      6.5003
+     ],
+     [
+      2.3835,
+      6.3403
+     ],
+     [
+      2.8831,
+      5.34
+     ],
+     [
+      2.9031,
+      5.1109
+     ],
+     [
+      2.8091,
+      4.964
+     ],
+     [
+      2.7081,
+      4.9042
+     ],
+     [
+      1.6085,
+      4.5044
+     ],
+     [
+      1.4267,
+      4.4938
+     ]
     ],
     [
-     9.0935,
-     -0.8625
-    ],
-    [
-     8.9044,
-     -1.0285
-    ],
-    [
-     8.5714,
-     -1.0466
-    ],
-    [
-     -9.7362,
-     4.9727
-    ],
-    [
-     -13.685,
-     8.1337
-    ],
-    [
-     -13.8346,
-     8.3525
-    ],
-    [
-     -13.8336,
-     8.6155
-    ],
-    [
-     -13.6058,
-     8.8792
-    ],
-    [
-     -13.3417,
-     8.9227
-    ],
-    [
-     2.2657,
-     6.6182
-    ],
-    [
-     2.4255,
-     6.5123
+     [
+      -9.4049,
+      5.145
+     ],
+     [
+      -9.5373,
+      5.0192
+     ],
+     [
+      -9.7777,
+      5.0008
+     ],
+     [
+      -11.4538,
+      5.9249
+     ],
+     [
+      -12.8111,
+      6.7652
+     ],
+     [
+      -13.6802,
+      8.3311
+     ],
+     [
+      -13.7166,
+      8.5116
+     ],
+     [
+      -13.6446,
+      8.6814
+     ],
+     [
+      -13.427,
+      8.7936
+     ],
+     [
+      -13.1933,
+      8.7193
+     ],
+     [
+      -9.4728,
+      5.5377
+     ],
+     [
+      -9.3752,
+      5.3834
+     ]
     ]
    ],
    "active": false,
@@ -2047,7 +2188,7 @@
    "id": "anomabu",
    "title": "Taken at Anomabu",
    "time": "June 1719",
-   "narrative": "Bartholomew Roberts was a Welsh mate, then second mate on the slave ship Princess, which lay at anchor off Anomabu on the Gold Coast when two pirate vessels under the Welshman Howell Davis seized her. Roberts and some of the crew were forced to join. Davis soon found that the new man could navigate, and began to ask his advice. Roberts is said to have hesitated at first, then to have judged pirate life better than poor pay and hard work, and chosen it for good.",
+   "narrative": "In 1719 the Welshman Bartholomew Roberts was second mate on the slave ship Princess, which lay at anchor off Anomabu on the Gold Coast in early June when two pirate vessels, Royal Rover and Royal James, under the Welshman Howell Davis seized her. Roberts and several of the crew were forced to join. Davis soon found that the new man could navigate, and began to ask his advice. Roberts is said to have been reluctant at first, but he soon came to see the life as a great opportunity; Captain Charles Johnson has him setting it against the low wages and hard labour of honest service.",
    "positions": {
     "pirates": {
      "at": [
@@ -2151,7 +2292,7 @@
    "id": "principe",
    "title": "Davis dies at Principe",
    "time": "June 1719",
-   "narrative": "Davis led his men on to the island of Principe in the Gulf of Guinea, where he was killed on 19 June 1719 in an attack that the sources describe as a battle and sack. The crew then chose a successor, and Roberts, a recent recruit, took command. He decided against staying in African waters and took the ship across the Atlantic towards Brazil. The Principe attack has its own map story; the sailing line here only joins the two named places.",
+   "narrative": "A few weeks later Royal James was abandoned for worm damage, and Davis took Royal Rover to the Portuguese island of Principe, entering the harbour under the flags of a British man-of-war. He meant to hold the governor for ransom, but the Portuguese found out who their visitors were and ambushed his party on its way to the fort, shooting Davis dead on 19 June 1719. The crew elected Roberts captain, though he was a recent recruit. His first act was to lead them back to Principe by night to avenge Davis: they killed a large part of the male population and carried off everything of value they could.",
    "positions": {
     "pirates": {
      "at": [
@@ -2333,8 +2474,8 @@
   {
    "id": "brazil",
    "title": "Across to Brazil",
-   "time": "July - September 1719",
-   "narrative": "Roberts and his men crossed the Atlantic and refitted at the uninhabited island of Ferdinando, now Fernando de Noronha. They then spent about nine weeks off the Brazilian coast without sighting a ship. They were about to give up and sail for the West Indies when they came on a fleet of 42 Portuguese ships in the Bay of All Saints, waiting for two seventy-gun men-of-war to escort them to Lisbon.",
+   "time": "from July 1719",
+   "narrative": "Soon afterwards Roberts took a Dutch Guineaman and the British ship Experiment, and watered at Anamboe, where the crew voted to sail for Brazil rather than the East Indies. They crossed the Atlantic and refitted at the uninhabited island of Ferdinando, now Fernando de Noronha. They then spent about nine weeks off the Brazilian coast without sighting a ship. They were about to give up and sail for the West Indies when they came on a fleet of 42 Portuguese ships in the Bay of All Saints, waiting for two seventy-gun men-of-war to escort them to Lisbon.",
    "positions": {
     "pirates": {
      "at": [
@@ -3142,8 +3283,8 @@
   {
    "id": "sagrada",
    "title": "The richest ship in the fleet",
-   "time": "autumn 1719",
-   "narrative": "In the Bay of All Saints Roberts took one vessel and made her master point out the richest ship in the fleet. This was the Sagrada Familia, forty guns and a crew of 170, which the pirates boarded and captured. She held 40,000 gold moidores and jewellery meant for the King of Portugal, including a cross set with diamonds. The pirates then sailed north for Devil's Island off Guiana to spend their plunder.",
+   "time": "1719-1720",
+   "narrative": "In the Bay of All Saints Roberts took one vessel and made her master point out the richest ship in the fleet. This was the Sagrada Familia, forty guns and a crew of 170, which the pirates boarded and captured. She held 40,000 gold moidores and jewellery meant for the King of Portugal, including a cross set with diamonds. Rover next headed for Devil's Island off the coast of Guiana, where the pirates spent the booty.",
    "positions": {
     "pirates": {
      "at": [
@@ -4342,13 +4483,42 @@
   {
    "id": "kennedy",
    "title": "Betrayed on the Surinam",
-   "time": "late 1719",
-   "narrative": "After a few weeks of spending, the pirates went on to the River Surinam and took a sloop. Roberts set off with forty men in the sloop after a brigantine, leaving Walter Kennedy in charge of the Rover. Wind kept the sloop pinned for eight days, and on his return Roberts found that Kennedy had sailed away with the ship and most of the loot. The men renamed the sloop Fortune and swore to a written set of articles, now known as the pirate code.",
+   "time": "1719-1720",
+   "narrative": "A few weeks later the pirates went on to the River Surinam and took a sloop. Roberts set off with forty men in the sloop after a brigantine, leaving Walter Kennedy in charge of the Rover. Wind kept the sloop pinned for eight days, and on his return Roberts found that Kennedy had sailed away with the ship and what remained of the loot. The men renamed the sloop Fortune and agreed on new articles, now known as a pirate code, which they swore on a Bible to uphold.",
+   "positions": {
+    "pirates": {
+     "at": [
+      -55.1,
+      6.05
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pirates",
+     "type": "sail",
+     "path": [
+      [
+       -52.58,
+       5.29
+      ],
+      [
+       -53.5,
+       6.2
+      ],
+      [
+       -55.1,
+       6.05
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
    "notes": [
     {
      "at": [
-      -52.58,
-      5.29
+      -55.1,
+      6.05
      ],
      "text": "Kennedy deserts with the Rover",
      "kind": "event"
@@ -5490,6 +5660,42 @@
       [
        -52.58,
        5.29
+      ],
+      [
+       -52.8097,
+       5.5176
+      ],
+      [
+       -53.0396,
+       5.7452
+      ],
+      [
+       -53.2697,
+       5.9726
+      ],
+      [
+       -53.5,
+       6.2
+      ],
+      [
+       -53.8201,
+       6.1704
+      ],
+      [
+       -54.1401,
+       6.1406
+      ],
+      [
+       -54.4601,
+       6.1106
+      ],
+      [
+       -54.7801,
+       6.0804
+      ],
+      [
+       -55.1,
+       6.05
       ]
      ]
     }
@@ -5499,7 +5705,7 @@
    "id": "barbados",
    "title": "Fight with the Barbados ships",
    "time": "February 1720",
-   "narrative": "In late February 1720 the French pirate Montigny la Palisse joined Roberts in the sloop Sea King. Barbados had fitted out two armed ships, Summerset and Philipa, to end the menace, and they met the pirates on 26 February. Sea King fled and Fortune, badly damaged, broke off the fight and escaped. Twenty of her crew died of wounds on the way to Dominica, where she was repaired. Roberts is said to have sworn vengeance on Barbados and Martinique.",
+   "narrative": "In late February 1720 the French pirate Montigny la Palisse joined Roberts in the sloop Sea King. Barbados had fitted out two armed ships, Summerset and Philipa, to end the menace, and they met the pirates on 26 February. Sea King fled and Fortune, badly damaged, broke off the fight and escaped. Twenty of her crew died of wounds on the way to Dominica, where she was repaired. Two sloops from Martinique were also out searching for the pirates, and Roberts swore vengeance on the inhabitants of Barbados and Martinique.",
    "positions": {
     "pirates": {
      "at": [
@@ -5514,8 +5720,8 @@
      "type": "sail",
      "path": [
       [
-       -52.58,
-       5.29
+       -55.1,
+       6.05
       ],
       [
        -56.0,
@@ -5552,18 +5758,6 @@
     ],
     "zoom": 5.0
    },
-   "entities": [
-    {
-     "name": "Barbados",
-     "wikidata": "Q244",
-     "role": "sent ships against the pirates"
-    },
-    {
-     "name": "Martinique",
-     "wikidata": "Q17054",
-     "role": "also sent sloops"
-    }
-   ],
    "features": {
     "route": {
      "line": [
@@ -6684,56 +6878,72 @@
        5.29
       ],
       [
-       -52.8226,
-       5.5558
+       -52.8097,
+       5.5176
       ],
       [
-       -53.0654,
-       5.8214
+       -53.0396,
+       5.7452
       ],
       [
-       -53.3084,
-       6.087
+       -53.2697,
+       5.9726
       ],
       [
-       -53.5517,
-       6.3525
+       -53.5,
+       6.2
       ],
       [
-       -53.7952,
-       6.6178
+       -53.8201,
+       6.1704
       ],
       [
-       -54.039,
-       6.883
+       -54.1401,
+       6.1406
       ],
       [
-       -54.2831,
-       7.1482
+       -54.4601,
+       6.1106
       ],
       [
-       -54.5274,
-       7.4131
+       -54.7801,
+       6.0804
       ],
       [
-       -54.772,
-       7.678
+       -55.1,
+       6.05
       ],
       [
-       -55.017,
-       7.9427
+       -55.1994,
+       6.3779
       ],
       [
-       -55.2622,
-       8.2072
+       -55.299,
+       6.7057
       ],
       [
-       -55.5078,
-       8.4716
+       -55.3987,
+       7.0335
       ],
       [
-       -55.7537,
-       8.7359
+       -55.4985,
+       7.3613
+      ],
+      [
+       -55.5985,
+       7.6891
+      ],
+      [
+       -55.6986,
+       8.0169
+      ],
+      [
+       -55.7989,
+       8.3446
+      ],
+      [
+       -55.8994,
+       8.6723
       ],
       [
        -56.0,
@@ -6865,8 +7075,8 @@
    "positions": {
     "pirates": {
      "at": [
-      -52.886,
-      47.024
+      -53.363,
+      46.737
      ]
     }
    },
@@ -6908,12 +7118,32 @@
        46.3
       ],
       [
-       -53.363,
-       46.737
+       -52.9,
+       46.55
+      ],
+      [
+       -52.75,
+       46.85
       ],
       [
        -52.886,
        47.024
+      ],
+      [
+       -52.75,
+       46.85
+      ],
+      [
+       -52.9,
+       46.55
+      ],
+      [
+       -53.25,
+       46.55
+      ],
+      [
+       -53.363,
+       46.737
       ]
      ],
      "conjectural": true
@@ -8062,56 +8292,72 @@
        5.29
       ],
       [
-       -52.8226,
-       5.5558
+       -52.8097,
+       5.5176
       ],
       [
-       -53.0654,
-       5.8214
+       -53.0396,
+       5.7452
       ],
       [
-       -53.3084,
-       6.087
+       -53.2697,
+       5.9726
       ],
       [
-       -53.5517,
-       6.3525
+       -53.5,
+       6.2
       ],
       [
-       -53.7952,
-       6.6178
+       -53.8201,
+       6.1704
       ],
       [
-       -54.039,
-       6.883
+       -54.1401,
+       6.1406
       ],
       [
-       -54.2831,
-       7.1482
+       -54.4601,
+       6.1106
       ],
       [
-       -54.5274,
-       7.4131
+       -54.7801,
+       6.0804
       ],
       [
-       -54.772,
-       7.678
+       -55.1,
+       6.05
       ],
       [
-       -55.017,
-       7.9427
+       -55.1994,
+       6.3779
       ],
       [
-       -55.2622,
-       8.2072
+       -55.299,
+       6.7057
       ],
       [
-       -55.5078,
-       8.4716
+       -55.3987,
+       7.0335
       ],
       [
-       -55.7537,
-       8.7359
+       -55.4985,
+       7.3613
+      ],
+      [
+       -55.5985,
+       7.6891
+      ],
+      [
+       -55.6986,
+       8.0169
+      ],
+      [
+       -55.7989,
+       8.3446
+      ],
+      [
+       -55.8994,
+       8.6723
       ],
       [
        -56.0,
@@ -8638,20 +8884,32 @@
        46.3
       ],
       [
-       -53.2812,
-       46.5185
+       -52.9,
+       46.55
       ],
       [
-       -53.363,
-       46.737
-      ],
-      [
-       -53.1251,
-       46.8807
+       -52.75,
+       46.85
       ],
       [
        -52.886,
        47.024
+      ],
+      [
+       -52.75,
+       46.85
+      ],
+      [
+       -52.9,
+       46.55
+      ],
+      [
+       -53.25,
+       46.55
+      ],
+      [
+       -53.363,
+       46.737
       ]
      ]
     },
@@ -8670,7 +8928,7 @@
   },
   {
    "id": "carib",
-   "title": "Royal Fortune in the Leewards",
+   "title": "Royal Fortune in the West Indies",
    "time": "September - October 1720",
    "narrative": "In July Roberts took nine or ten French ships and made one of them his flagship, Good Fortune, with 26 guns. He sailed south to the West Indies and careened at Carriacou in September, renaming her Royal Fortune. He then entered the road at Basse Terre on St Kitts under black flags, and every ship there struck her colours. Weeks of carousing at St Bartholomew followed, and in late October he took up to fifteen French and English ships off St Lucia. James Skyrme joined from the Greyhound.",
    "positions": {
@@ -8687,8 +8945,12 @@
      "type": "sail",
      "path": [
       [
-       -52.886,
-       47.024
+       -53.363,
+       46.737
+      ],
+      [
+       -53.4,
+       46.4
       ],
       [
        -52.0,
@@ -9901,56 +10163,72 @@
        5.29
       ],
       [
-       -52.8226,
-       5.5558
+       -52.8097,
+       5.5176
       ],
       [
-       -53.0654,
-       5.8214
+       -53.0396,
+       5.7452
       ],
       [
-       -53.3084,
-       6.087
+       -53.2697,
+       5.9726
       ],
       [
-       -53.5517,
-       6.3525
+       -53.5,
+       6.2
       ],
       [
-       -53.7952,
-       6.6178
+       -53.8201,
+       6.1704
       ],
       [
-       -54.039,
-       6.883
+       -54.1401,
+       6.1406
       ],
       [
-       -54.2831,
-       7.1482
+       -54.4601,
+       6.1106
       ],
       [
-       -54.5274,
-       7.4131
+       -54.7801,
+       6.0804
       ],
       [
-       -54.772,
-       7.678
+       -55.1,
+       6.05
       ],
       [
-       -55.017,
-       7.9427
+       -55.1994,
+       6.3779
       ],
       [
-       -55.2622,
-       8.2072
+       -55.299,
+       6.7057
       ],
       [
-       -55.5078,
-       8.4716
+       -55.3987,
+       7.0335
       ],
       [
-       -55.7537,
-       8.7359
+       -55.4985,
+       7.3613
+      ],
+      [
+       -55.5985,
+       7.6891
+      ],
+      [
+       -55.6986,
+       8.0169
+      ],
+      [
+       -55.7989,
+       8.3446
+      ],
+      [
+       -55.8994,
+       8.6723
       ],
       [
        -56.0,
@@ -10477,76 +10755,84 @@
        46.3
       ],
       [
-       -53.2812,
-       46.5185
+       -52.9,
+       46.55
       ],
       [
-       -53.363,
-       46.737
-      ],
-      [
-       -53.1251,
-       46.8807
+       -52.75,
+       46.85
       ],
       [
        -52.886,
        47.024
       ],
       [
-       -52.8219,
-       46.6893
+       -52.75,
+       46.85
       ],
       [
-       -52.7586,
-       46.3545
+       -52.9,
+       46.55
       ],
       [
-       -52.6961,
-       46.0198
+       -53.25,
+       46.55
       ],
       [
-       -52.6344,
-       45.685
+       -53.363,
+       46.737
       ],
       [
-       -52.5733,
-       45.3501
+       -53.4,
+       46.4
       ],
       [
-       -52.513,
-       45.0152
+       -53.2846,
+       46.0622
       ],
       [
-       -52.4534,
-       44.6803
+       -53.1705,
+       45.7242
       ],
       [
-       -52.3945,
-       44.3454
+       -53.0578,
+       45.3862
       ],
       [
-       -52.3363,
-       44.0104
+       -52.9465,
+       45.048
       ],
       [
-       -52.2787,
-       43.6754
+       -52.8365,
+       44.7097
       ],
       [
-       -52.2217,
-       43.3404
+       -52.7277,
+       44.3714
       ],
       [
-       -52.1654,
-       43.0053
+       -52.6203,
+       44.0329
       ],
       [
-       -52.1097,
-       42.6702
+       -52.514,
+       43.6943
       ],
       [
-       -52.0545,
-       42.3351
+       -52.4089,
+       43.3556
+      ],
+      [
+       -52.305,
+       43.0169
+      ],
+      [
+       -52.2022,
+       42.678
+      ],
+      [
+       -52.1006,
+       42.339
       ],
       [
        -52.0,
@@ -12293,56 +12579,72 @@
        5.29
       ],
       [
-       -52.8226,
-       5.5558
+       -52.8097,
+       5.5176
       ],
       [
-       -53.0654,
-       5.8214
+       -53.0396,
+       5.7452
       ],
       [
-       -53.3084,
-       6.087
+       -53.2697,
+       5.9726
       ],
       [
-       -53.5517,
-       6.3525
+       -53.5,
+       6.2
       ],
       [
-       -53.7952,
-       6.6178
+       -53.8201,
+       6.1704
       ],
       [
-       -54.039,
-       6.883
+       -54.1401,
+       6.1406
       ],
       [
-       -54.2831,
-       7.1482
+       -54.4601,
+       6.1106
       ],
       [
-       -54.5274,
-       7.4131
+       -54.7801,
+       6.0804
       ],
       [
-       -54.772,
-       7.678
+       -55.1,
+       6.05
       ],
       [
-       -55.017,
-       7.9427
+       -55.1994,
+       6.3779
       ],
       [
-       -55.2622,
-       8.2072
+       -55.299,
+       6.7057
       ],
       [
-       -55.5078,
-       8.4716
+       -55.3987,
+       7.0335
       ],
       [
-       -55.7537,
-       8.7359
+       -55.4985,
+       7.3613
+      ],
+      [
+       -55.5985,
+       7.6891
+      ],
+      [
+       -55.6986,
+       8.0169
+      ],
+      [
+       -55.7989,
+       8.3446
+      ],
+      [
+       -55.8994,
+       8.6723
       ],
       [
        -56.0,
@@ -12869,76 +13171,84 @@
        46.3
       ],
       [
-       -53.2812,
-       46.5185
+       -52.9,
+       46.55
       ],
       [
-       -53.363,
-       46.737
-      ],
-      [
-       -53.1251,
-       46.8807
+       -52.75,
+       46.85
       ],
       [
        -52.886,
        47.024
       ],
       [
-       -52.8219,
-       46.6893
+       -52.75,
+       46.85
       ],
       [
-       -52.7586,
-       46.3545
+       -52.9,
+       46.55
       ],
       [
-       -52.6961,
-       46.0198
+       -53.25,
+       46.55
       ],
       [
-       -52.6344,
-       45.685
+       -53.363,
+       46.737
       ],
       [
-       -52.5733,
-       45.3501
+       -53.4,
+       46.4
       ],
       [
-       -52.513,
-       45.0152
+       -53.2846,
+       46.0622
       ],
       [
-       -52.4534,
-       44.6803
+       -53.1705,
+       45.7242
       ],
       [
-       -52.3945,
-       44.3454
+       -53.0578,
+       45.3862
       ],
       [
-       -52.3363,
-       44.0104
+       -52.9465,
+       45.048
       ],
       [
-       -52.2787,
-       43.6754
+       -52.8365,
+       44.7097
       ],
       [
-       -52.2217,
-       43.3404
+       -52.7277,
+       44.3714
       ],
       [
-       -52.1654,
-       43.0053
+       -52.6203,
+       44.0329
       ],
       [
-       -52.1097,
-       42.6702
+       -52.514,
+       43.6943
       ],
       [
-       -52.0545,
-       42.3351
+       -52.4089,
+       43.3556
+      ],
+      [
+       -52.305,
+       43.0169
+      ],
+      [
+       -52.2022,
+       42.678
+      ],
+      [
+       -52.1006,
+       42.339
       ],
       [
        -52.0,
@@ -13965,11 +14275,6 @@
     "zoom": 4.6
    },
    "entities": [
-    {
-     "name": "Sierra Leone",
-     "wikidata": "Q1044",
-     "role": "river where he heard of the warships"
-    },
     {
      "name": "Royal Navy",
      "wikidata": "Q172771",
@@ -15097,56 +15402,72 @@
        5.29
       ],
       [
-       -52.8226,
-       5.5558
+       -52.8097,
+       5.5176
       ],
       [
-       -53.0654,
-       5.8214
+       -53.0396,
+       5.7452
       ],
       [
-       -53.3084,
-       6.087
+       -53.2697,
+       5.9726
       ],
       [
-       -53.5517,
-       6.3525
+       -53.5,
+       6.2
       ],
       [
-       -53.7952,
-       6.6178
+       -53.8201,
+       6.1704
       ],
       [
-       -54.039,
-       6.883
+       -54.1401,
+       6.1406
       ],
       [
-       -54.2831,
-       7.1482
+       -54.4601,
+       6.1106
       ],
       [
-       -54.5274,
-       7.4131
+       -54.7801,
+       6.0804
       ],
       [
-       -54.772,
-       7.678
+       -55.1,
+       6.05
       ],
       [
-       -55.017,
-       7.9427
+       -55.1994,
+       6.3779
       ],
       [
-       -55.2622,
-       8.2072
+       -55.299,
+       6.7057
       ],
       [
-       -55.5078,
-       8.4716
+       -55.3987,
+       7.0335
       ],
       [
-       -55.7537,
-       8.7359
+       -55.4985,
+       7.3613
+      ],
+      [
+       -55.5985,
+       7.6891
+      ],
+      [
+       -55.6986,
+       8.0169
+      ],
+      [
+       -55.7989,
+       8.3446
+      ],
+      [
+       -55.8994,
+       8.6723
       ],
       [
        -56.0,
@@ -15673,76 +15994,84 @@
        46.3
       ],
       [
-       -53.2812,
-       46.5185
+       -52.9,
+       46.55
       ],
       [
-       -53.363,
-       46.737
-      ],
-      [
-       -53.1251,
-       46.8807
+       -52.75,
+       46.85
       ],
       [
        -52.886,
        47.024
       ],
       [
-       -52.8219,
-       46.6893
+       -52.75,
+       46.85
       ],
       [
-       -52.7586,
-       46.3545
+       -52.9,
+       46.55
       ],
       [
-       -52.6961,
-       46.0198
+       -53.25,
+       46.55
       ],
       [
-       -52.6344,
-       45.685
+       -53.363,
+       46.737
       ],
       [
-       -52.5733,
-       45.3501
+       -53.4,
+       46.4
       ],
       [
-       -52.513,
-       45.0152
+       -53.2846,
+       46.0622
       ],
       [
-       -52.4534,
-       44.6803
+       -53.1705,
+       45.7242
       ],
       [
-       -52.3945,
-       44.3454
+       -53.0578,
+       45.3862
       ],
       [
-       -52.3363,
-       44.0104
+       -52.9465,
+       45.048
       ],
       [
-       -52.2787,
-       43.6754
+       -52.8365,
+       44.7097
       ],
       [
-       -52.2217,
-       43.3404
+       -52.7277,
+       44.3714
       ],
       [
-       -52.1654,
-       43.0053
+       -52.6203,
+       44.0329
       ],
       [
-       -52.1097,
-       42.6702
+       -52.514,
+       43.6943
       ],
       [
-       -52.0545,
-       42.3351
+       -52.4089,
+       43.3556
+      ],
+      [
+       -52.305,
+       43.0169
+      ],
+      [
+       -52.2022,
+       42.678
+      ],
+      [
+       -52.1006,
+       42.339
       ],
       [
        -52.0,
@@ -16906,7 +17235,7 @@
    "id": "cestos",
    "title": "Onslow taken",
    "time": "August - December 1721",
-   "narrative": "On 8 August Roberts took two large ships at Point Cestos, now River Cess in Liberia. One was the frigate Onslow, carrying soldiers for Cape Coast Castle; some of them asked to join and were taken on at a quarter share, and the ship became the fourth Royal Fortune. In November and December the pirates careened their ships and rested at Cape Lopez and on the island of Annobon, on the equator side of the Gulf of Guinea.",
+   "narrative": "On 8 August Roberts took two large ships at Point Cestos, now River Cess in Liberia. One was the frigate Onslow, carrying soldiers for Cape Coast Castle; some of them asked to join and were taken on at a quarter share, and the ship became the fourth Royal Fortune. In November and December the pirates careened their ships and rested at Cape Lopez and on the island of Annobon.",
    "positions": {
     "pirates": {
      "at": [
@@ -16933,8 +17262,16 @@
        5.7
       ],
       [
-       -9.6,
-       5.4
+       -9.68,
+       5.3
+      ],
+      [
+       -8.6,
+       4.5
+      ],
+      [
+       -7.7,
+       4.0
       ],
       [
        -5.0,
@@ -18110,56 +18447,72 @@
        5.29
       ],
       [
-       -52.8226,
-       5.5558
+       -52.8097,
+       5.5176
       ],
       [
-       -53.0654,
-       5.8214
+       -53.0396,
+       5.7452
       ],
       [
-       -53.3084,
-       6.087
+       -53.2697,
+       5.9726
       ],
       [
-       -53.5517,
-       6.3525
+       -53.5,
+       6.2
       ],
       [
-       -53.7952,
-       6.6178
+       -53.8201,
+       6.1704
       ],
       [
-       -54.039,
-       6.883
+       -54.1401,
+       6.1406
       ],
       [
-       -54.2831,
-       7.1482
+       -54.4601,
+       6.1106
       ],
       [
-       -54.5274,
-       7.4131
+       -54.7801,
+       6.0804
       ],
       [
-       -54.772,
-       7.678
+       -55.1,
+       6.05
       ],
       [
-       -55.017,
-       7.9427
+       -55.1994,
+       6.3779
       ],
       [
-       -55.2622,
-       8.2072
+       -55.299,
+       6.7057
       ],
       [
-       -55.5078,
-       8.4716
+       -55.3987,
+       7.0335
       ],
       [
-       -55.7537,
-       8.7359
+       -55.4985,
+       7.3613
+      ],
+      [
+       -55.5985,
+       7.6891
+      ],
+      [
+       -55.6986,
+       8.0169
+      ],
+      [
+       -55.7989,
+       8.3446
+      ],
+      [
+       -55.8994,
+       8.6723
       ],
       [
        -56.0,
@@ -18686,76 +19039,84 @@
        46.3
       ],
       [
-       -53.2812,
-       46.5185
+       -52.9,
+       46.55
       ],
       [
-       -53.363,
-       46.737
-      ],
-      [
-       -53.1251,
-       46.8807
+       -52.75,
+       46.85
       ],
       [
        -52.886,
        47.024
       ],
       [
-       -52.8219,
-       46.6893
+       -52.75,
+       46.85
       ],
       [
-       -52.7586,
-       46.3545
+       -52.9,
+       46.55
       ],
       [
-       -52.6961,
-       46.0198
+       -53.25,
+       46.55
       ],
       [
-       -52.6344,
-       45.685
+       -53.363,
+       46.737
       ],
       [
-       -52.5733,
-       45.3501
+       -53.4,
+       46.4
       ],
       [
-       -52.513,
-       45.0152
+       -53.2846,
+       46.0622
       ],
       [
-       -52.4534,
-       44.6803
+       -53.1705,
+       45.7242
       ],
       [
-       -52.3945,
-       44.3454
+       -53.0578,
+       45.3862
       ],
       [
-       -52.3363,
-       44.0104
+       -52.9465,
+       45.048
       ],
       [
-       -52.2787,
-       43.6754
+       -52.8365,
+       44.7097
       ],
       [
-       -52.2217,
-       43.3404
+       -52.7277,
+       44.3714
       ],
       [
-       -52.1654,
-       43.0053
+       -52.6203,
+       44.0329
       ],
       [
-       -52.1097,
-       42.6702
+       -52.514,
+       43.6943
       ],
       [
-       -52.0545,
-       42.3351
+       -52.4089,
+       43.3556
+      ],
+      [
+       -52.305,
+       43.0169
+      ],
+      [
+       -52.2022,
+       42.678
+      ],
+      [
+       -52.1006,
+       42.339
       ],
       [
        -52.0,
@@ -19954,68 +20315,72 @@
        5.7
       ],
       [
-       -10.1999,
-       5.6002
+       -10.2265,
+       5.5668
       ],
       [
-       -9.8999,
-       5.5002
+       -9.9532,
+       5.4335
       ],
       [
-       -9.6,
-       5.4
+       -9.68,
+       5.3
       ],
       [
-       -9.2708,
-       5.301
+       -9.4098,
+       5.1002
       ],
       [
-       -8.9417,
-       5.2019
+       -9.1397,
+       4.9002
       ],
       [
-       -8.6127,
-       5.1026
+       -8.8698,
+       4.7002
       ],
       [
-       -8.2838,
-       5.0031
+       -8.6,
+       4.5
       ],
       [
-       -7.955,
-       4.9035
+       -8.2999,
+       4.3335
       ],
       [
-       -7.6263,
-       4.8037
+       -7.9999,
+       4.1668
       ],
       [
-       -7.2977,
-       4.7038
+       -7.7,
+       4.0
       ],
       [
-       -6.9692,
-       4.6037
+       -7.3625,
+       4.0005
       ],
       [
-       -6.6408,
-       4.5034
+       -7.025,
+       4.0008
       ],
       [
-       -6.3124,
-       4.403
+       -6.6875,
+       4.001
       ],
       [
-       -5.9842,
-       4.3025
+       -6.35,
+       4.0011
       ],
       [
-       -5.656,
-       4.2018
+       -6.0125,
+       4.001
       ],
       [
-       -5.328,
-       4.101
+       -5.675,
+       4.0008
+      ],
+      [
+       -5.3375,
+       4.0005
       ],
       [
        -5.0,
@@ -20287,7 +20652,7 @@
       2.09,
       6.37
      ],
-     "text": "Eleven ships ransomed; one burned",
+     "text": "Eleven ships held to ransom; one burned",
      "kind": "capture"
     }
    ],
@@ -20304,9 +20669,9 @@
    },
    "entities": [
     {
-     "name": "Benin",
-     "wikidata": "Q962",
-     "role": "modern country of Ouidah"
+     "name": "Kingdom of Whydah",
+     "wikidata": "Q1716449",
+     "role": "kingdom whose chief port was Ouidah"
     }
    ],
    "features": {
@@ -21429,56 +21794,72 @@
        5.29
       ],
       [
-       -52.8226,
-       5.5558
+       -52.8097,
+       5.5176
       ],
       [
-       -53.0654,
-       5.8214
+       -53.0396,
+       5.7452
       ],
       [
-       -53.3084,
-       6.087
+       -53.2697,
+       5.9726
       ],
       [
-       -53.5517,
-       6.3525
+       -53.5,
+       6.2
       ],
       [
-       -53.7952,
-       6.6178
+       -53.8201,
+       6.1704
       ],
       [
-       -54.039,
-       6.883
+       -54.1401,
+       6.1406
       ],
       [
-       -54.2831,
-       7.1482
+       -54.4601,
+       6.1106
       ],
       [
-       -54.5274,
-       7.4131
+       -54.7801,
+       6.0804
       ],
       [
-       -54.772,
-       7.678
+       -55.1,
+       6.05
       ],
       [
-       -55.017,
-       7.9427
+       -55.1994,
+       6.3779
       ],
       [
-       -55.2622,
-       8.2072
+       -55.299,
+       6.7057
       ],
       [
-       -55.5078,
-       8.4716
+       -55.3987,
+       7.0335
       ],
       [
-       -55.7537,
-       8.7359
+       -55.4985,
+       7.3613
+      ],
+      [
+       -55.5985,
+       7.6891
+      ],
+      [
+       -55.6986,
+       8.0169
+      ],
+      [
+       -55.7989,
+       8.3446
+      ],
+      [
+       -55.8994,
+       8.6723
       ],
       [
        -56.0,
@@ -22005,76 +22386,84 @@
        46.3
       ],
       [
-       -53.2812,
-       46.5185
+       -52.9,
+       46.55
       ],
       [
-       -53.363,
-       46.737
-      ],
-      [
-       -53.1251,
-       46.8807
+       -52.75,
+       46.85
       ],
       [
        -52.886,
        47.024
       ],
       [
-       -52.8219,
-       46.6893
+       -52.75,
+       46.85
       ],
       [
-       -52.7586,
-       46.3545
+       -52.9,
+       46.55
       ],
       [
-       -52.6961,
-       46.0198
+       -53.25,
+       46.55
       ],
       [
-       -52.6344,
-       45.685
+       -53.363,
+       46.737
       ],
       [
-       -52.5733,
-       45.3501
+       -53.4,
+       46.4
       ],
       [
-       -52.513,
-       45.0152
+       -53.2846,
+       46.0622
       ],
       [
-       -52.4534,
-       44.6803
+       -53.1705,
+       45.7242
       ],
       [
-       -52.3945,
-       44.3454
+       -53.0578,
+       45.3862
       ],
       [
-       -52.3363,
-       44.0104
+       -52.9465,
+       45.048
       ],
       [
-       -52.2787,
-       43.6754
+       -52.8365,
+       44.7097
       ],
       [
-       -52.2217,
-       43.3404
+       -52.7277,
+       44.3714
       ],
       [
-       -52.1654,
-       43.0053
+       -52.6203,
+       44.0329
       ],
       [
-       -52.1097,
-       42.6702
+       -52.514,
+       43.6943
       ],
       [
-       -52.0545,
-       42.3351
+       -52.4089,
+       43.3556
+      ],
+      [
+       -52.305,
+       43.0169
+      ],
+      [
+       -52.2022,
+       42.678
+      ],
+      [
+       -52.1006,
+       42.339
       ],
       [
        -52.0,
@@ -23273,68 +23662,72 @@
        5.7
       ],
       [
-       -10.1999,
-       5.6002
+       -10.2265,
+       5.5668
       ],
       [
-       -9.8999,
-       5.5002
+       -9.9532,
+       5.4335
       ],
       [
-       -9.6,
-       5.4
+       -9.68,
+       5.3
       ],
       [
-       -9.2708,
-       5.301
+       -9.4098,
+       5.1002
       ],
       [
-       -8.9417,
-       5.2019
+       -9.1397,
+       4.9002
       ],
       [
-       -8.6127,
-       5.1026
+       -8.8698,
+       4.7002
       ],
       [
-       -8.2838,
-       5.0031
+       -8.6,
+       4.5
       ],
       [
-       -7.955,
-       4.9035
+       -8.2999,
+       4.3335
       ],
       [
-       -7.6263,
-       4.8037
+       -7.9999,
+       4.1668
       ],
       [
-       -7.2977,
-       4.7038
+       -7.7,
+       4.0
       ],
       [
-       -6.9692,
-       4.6037
+       -7.3625,
+       4.0005
       ],
       [
-       -6.6408,
-       4.5034
+       -7.025,
+       4.0008
       ],
       [
-       -6.3124,
-       4.403
+       -6.6875,
+       4.001
       ],
       [
-       -5.9842,
-       4.3025
+       -6.35,
+       4.0011
       ],
       [
-       -5.656,
-       4.2018
+       -6.0125,
+       4.001
       ],
       [
-       -5.328,
-       4.101
+       -5.675,
+       4.0008
+      ],
+      [
+       -5.3375,
+       4.0005
       ],
       [
        -5.0,
@@ -23699,7 +24092,7 @@
    "id": "lopez",
    "title": "Death at Cape Lopez",
    "time": "5 - 10 February 1722",
-   "narrative": "On 5 February HMS Swallow under Captain Chaloner Ogle found the pirates at Cape Lopez. She feigned flight and drew Ranger after her out of earshot, then fired and forced Ranger to strike. On 10 February Swallow came back to find Royal Fortune, whose crew were drunk after taking the Neptune. The helmsman failed to hold course past her broadside, and a second broadside killed Roberts with grapeshot in the throat. His men put his body overboard as he had wished.",
+   "narrative": "On 5 February HMS Swallow under Captain Chaloner Ogle came on Royal Fortune, Ranger and Little Ranger at Cape Lopez. Swallow veered away to avoid a shoal, and the pirates took her for a fleeing merchantman; some accounts say Ogle turned her as a ruse. Ranger under James Skyrme gave chase, and once out of earshot of the other pirates Swallow opened fire, killing ten pirates and forcing Ranger to strike. On 10 February Swallow returned and found Royal Fortune still there, many of her crew drunk, while Roberts breakfasted with the master of the merchantman Neptune. The pirates planned to sail past Swallow at the cost of one broadside, but the helmsman failed to hold course, Swallow closed for a second broadside, and Roberts was killed by grapeshot in the throat. His crew weighted his body and threw it overboard, as he had wished.",
    "positions": {
     "pirates": {
      "at": [
@@ -23761,8 +24154,8 @@
    "notes": [
     {
      "at": [
-      7.0,
-      0.3
+      8.35,
+      -0.45
      ],
      "text": "Roberts killed 10 February",
      "kind": "death"
@@ -24920,56 +25313,72 @@
        5.29
       ],
       [
-       -52.8226,
-       5.5558
+       -52.8097,
+       5.5176
       ],
       [
-       -53.0654,
-       5.8214
+       -53.0396,
+       5.7452
       ],
       [
-       -53.3084,
-       6.087
+       -53.2697,
+       5.9726
       ],
       [
-       -53.5517,
-       6.3525
+       -53.5,
+       6.2
       ],
       [
-       -53.7952,
-       6.6178
+       -53.8201,
+       6.1704
       ],
       [
-       -54.039,
-       6.883
+       -54.1401,
+       6.1406
       ],
       [
-       -54.2831,
-       7.1482
+       -54.4601,
+       6.1106
       ],
       [
-       -54.5274,
-       7.4131
+       -54.7801,
+       6.0804
       ],
       [
-       -54.772,
-       7.678
+       -55.1,
+       6.05
       ],
       [
-       -55.017,
-       7.9427
+       -55.1994,
+       6.3779
       ],
       [
-       -55.2622,
-       8.2072
+       -55.299,
+       6.7057
       ],
       [
-       -55.5078,
-       8.4716
+       -55.3987,
+       7.0335
       ],
       [
-       -55.7537,
-       8.7359
+       -55.4985,
+       7.3613
+      ],
+      [
+       -55.5985,
+       7.6891
+      ],
+      [
+       -55.6986,
+       8.0169
+      ],
+      [
+       -55.7989,
+       8.3446
+      ],
+      [
+       -55.8994,
+       8.6723
       ],
       [
        -56.0,
@@ -25496,76 +25905,84 @@
        46.3
       ],
       [
-       -53.2812,
-       46.5185
+       -52.9,
+       46.55
       ],
       [
-       -53.363,
-       46.737
-      ],
-      [
-       -53.1251,
-       46.8807
+       -52.75,
+       46.85
       ],
       [
        -52.886,
        47.024
       ],
       [
-       -52.8219,
-       46.6893
+       -52.75,
+       46.85
       ],
       [
-       -52.7586,
-       46.3545
+       -52.9,
+       46.55
       ],
       [
-       -52.6961,
-       46.0198
+       -53.25,
+       46.55
       ],
       [
-       -52.6344,
-       45.685
+       -53.363,
+       46.737
       ],
       [
-       -52.5733,
-       45.3501
+       -53.4,
+       46.4
       ],
       [
-       -52.513,
-       45.0152
+       -53.2846,
+       46.0622
       ],
       [
-       -52.4534,
-       44.6803
+       -53.1705,
+       45.7242
       ],
       [
-       -52.3945,
-       44.3454
+       -53.0578,
+       45.3862
       ],
       [
-       -52.3363,
-       44.0104
+       -52.9465,
+       45.048
       ],
       [
-       -52.2787,
-       43.6754
+       -52.8365,
+       44.7097
       ],
       [
-       -52.2217,
-       43.3404
+       -52.7277,
+       44.3714
       ],
       [
-       -52.1654,
-       43.0053
+       -52.6203,
+       44.0329
       ],
       [
-       -52.1097,
-       42.6702
+       -52.514,
+       43.6943
       ],
       [
-       -52.0545,
-       42.3351
+       -52.4089,
+       43.3556
+      ],
+      [
+       -52.305,
+       43.0169
+      ],
+      [
+       -52.2022,
+       42.678
+      ],
+      [
+       -52.1006,
+       42.339
       ],
       [
        -52.0,
@@ -26764,68 +27181,72 @@
        5.7
       ],
       [
-       -10.1999,
-       5.6002
+       -10.2265,
+       5.5668
       ],
       [
-       -9.8999,
-       5.5002
+       -9.9532,
+       5.4335
       ],
       [
-       -9.6,
-       5.4
+       -9.68,
+       5.3
       ],
       [
-       -9.2708,
-       5.301
+       -9.4098,
+       5.1002
       ],
       [
-       -8.9417,
-       5.2019
+       -9.1397,
+       4.9002
       ],
       [
-       -8.6127,
-       5.1026
+       -8.8698,
+       4.7002
       ],
       [
-       -8.2838,
-       5.0031
+       -8.6,
+       4.5
       ],
       [
-       -7.955,
-       4.9035
+       -8.2999,
+       4.3335
       ],
       [
-       -7.6263,
-       4.8037
+       -7.9999,
+       4.1668
       ],
       [
-       -7.2977,
-       4.7038
+       -7.7,
+       4.0
       ],
       [
-       -6.9692,
-       4.6037
+       -7.3625,
+       4.0005
       ],
       [
-       -6.6408,
-       4.5034
+       -7.025,
+       4.0008
       ],
       [
-       -6.3124,
-       4.403
+       -6.6875,
+       4.001
       ],
       [
-       -5.9842,
-       4.3025
+       -6.35,
+       4.0011
       ],
       [
-       -5.656,
-       4.2018
+       -6.0125,
+       4.001
       ],
       [
-       -5.328,
-       4.101
+       -5.675,
+       4.0008
+      ],
+      [
+       -5.3375,
+       4.0005
       ],
       [
        -5.0,
@@ -27302,7 +27723,7 @@
    "id": "after",
    "title": "Trials at Cape Coast",
    "time": "1722",
-   "narrative": "The fight lasted two more hours, until the mainmast of Royal Fortune fell and the pirates asked for quarter. Only three pirates died, Roberts among them. In all 272 were taken, of whom 65 were Africans Roberts had freed, and these were sold back into slavery. The rest went to Cape Coast Castle, where 52 were hanged and twenty indentured to the Royal African Company. Ogle was knighted, and many historians treat the defeat as the end of the Golden Age of Piracy.",
+   "narrative": "The fight lasted two more hours, until the mainmast of Royal Fortune fell and the pirates asked for quarter. Only three pirates were killed in this fight, Roberts among them. In all 272 were taken, of whom 65 were Africans Roberts had freed, and these were sold back into slavery. The rest were taken to Cape Coast Castle, where 54 were condemned to death and 52 of them hanged, and twenty were allowed to sign indentures with the Royal African Company. Ogle was knighted, and many consider Roberts' death to mark the end of the Golden Age of Piracy.",
    "positions": {
     "pirates": {
      "state": "hidden"

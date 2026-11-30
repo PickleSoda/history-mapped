@@ -5,6 +5,8 @@ usual (unproven) identification of the Kalka. Orientation per the sources: the R
 Dnieper in the west and crossed the river eastward; the Mongols stood on the east bank facing west, and the
 Kiev camp stayed on the west bank (the article says on a hill; exact hill unknown, conjectural).
 Sources: Wikipedia lead, Prelude, Battle, Aftermath sections; all unit positions are reconstructions.
+The rearguard fight took place at the Dnieper, nine days' march west (Kalka 'Initial moves'; Mstislav Mstislavich
+article); steps 1-2 place it schematically on the west side of the frame, never on the drawn Kalka.
 """
 from pipeline.map_stories.geo import ellipse
 from pipeline.map_stories.layout import Story, local_frame
@@ -20,35 +22,37 @@ RIVER = KALCHIK_N + KALCHIK[1:]
 
 def build() -> dict:
     st = Story()
-    st.step("bait", "The Mongols draw the princes east", "Late May 1223",
-            """Jebe and Subutai learn that the Rus' princes are marching on them and pull back east, the only way open,
-            leaving a rearguard of 1,000 under Hamabek to watch the enemy and act as bait. Behind it the coalition
-            comes up from the Dnieper: the Galicians and Volhynians, the Kievans, the Chernigovians, men from Kursk,
-            and the Cumans of Khan Koten. No prince holds supreme command, so each acts on his own.""")
-    st.put("mongol-main", at=P(5200, 200), facing=270, width=2400, depth=250, state="ready")
-    st.put("mongol-rear", at=P(500, 0), facing=270, width=300, depth=40, state="ready")
-    st.put("cumans", at=P(-4200, 500), facing=90, width=900, depth=100, frame=False)
-    st.put("galicia", at=P(-5200, -400), facing=90, width=800, depth=90, frame=False)
+    st.step("bait", "The Mongols draw the princes east", "May 1223",
+            """Jebe and Subutai, on the east side of the Dnieper, learn that the Rus' princes are marching on them and
+            pull back east, the only way open, leaving a rearguard of 1,000 under Hamabek to report the enemy's moves
+            and act as bait. The coalition closes in along the Dnieper: the Galicians and Volhynians, the Kievans, the
+            Chernigovians, men from Kursk, and the Cumans of Khan Koten. No prince has been appointed
+            commander-in-chief, so each can act as he pleases.""")
+    st.put("mongol-main", at=P(-1000, 200), facing=90, width=2400, depth=250, state="ready")
+    st.put("mongol-rear", at=P(-3000, 0), facing=270, width=300, depth=40, state="ready", conjectural=True)
+    st.put("cumans", at=P(-4200, 500), facing=90, width=900, depth=100)
+    st.put("galicia", at=P(-5200, -400), facing=90, width=800, depth=90)
     st.put("kiev", at=P(-6200, 900), facing=90, width=900, depth=100, frame=False)
     st.put("chernigov", at=P(-6400, -900), facing=90, width=800, depth=90, frame=False)
     st.put("kursk", at=P(-5600, 200), facing=90, width=500, depth=70, frame=False)
 
-    st.step("rearguard", "Mstislav the Bold crosses and cuts down the rearguard", "Late May 1223",
-            """Mstislav Mstislavich reaches the river opposite the rearguard and crosses under heavy arrow fire. Once
-            the Rus' land on the far bank their weight of numbers is too great, and Hamabek's thousand are killed to
-            the last man. The easy win encourages the princes, who press on after the retreating Mongol army.""")
-    st.put("galicia", at=P(1200, -300), move="attack", state="engaged", frame=True)
-    st.put("cumans", at=P(900, 400), move="advance", frame=True)
+    st.step("rearguard", "Mstislav the Bold crosses and cuts down the rearguard", "May 1223",
+            """Mstislav Mstislavich reaches the Dnieper opposite the rearguard and crosses under heavy arrow fire. Once
+            the Rus' land on the far bank their numbers are too great, and Hamabek's thousand are killed to the last
+            man. The sacrifice works: the coalition sets off after the retreating Mongol army and its contingents
+            begin to draw apart.""")
+    st.put("galicia", at=P(-3300, -200), move="attack", state="engaged")
+    st.put("cumans", at=P(-3500, 400), move="advance")
     st.put("mongol-rear", state="engaged")
-    st.note(P(450, 0), "Rearguard of 1,000 annihilated", "death")
+    st.note(P(-3000, 0), "Rearguard of 1,000 annihilated (Dnieper, far to the west)", "death")
 
-    st.step("pursuit", "Nine days of feigned retreat", "Late May 1223",
-            """For nine days the Mongol army falls back, drawing the strung-out Rus' columns after it across the steppe,
-            far from their supplies and their cities. The Cumans and the Galician-Volhynian host lead, while the
-            Kievans and Chernigovians trail behind. Then the Mongols turn about on the east bank of the Kalka and
-            wait for the enemy to cross.""")
+    st.step("pursuit", "Nine days of feigned retreat", "May 1223",
+            """For nine days the Mongol army falls back in a feigned retreat from the Dnieper, drawing the Rus'
+            columns after it across the steppe and spreading them out. The Cumans and the Galician-Volhynian host
+            lead, while the Kievans and Chernigovians trail behind. Then the Mongols turn about on the east bank of
+            the Kalka and take up battle formation.""")
     st.hide("mongol-rear")
-    st.put("mongol-main", at=P(2400, 200), facing=270, width=2800, depth=250, move="advance")
+    st.put("mongol-main", at=P(2400, 200), facing=270, width=2800, depth=250, move="retreat")
     st.put("cumans", at=P(-800, 400), move="advance")
     st.put("galicia", at=P(-400, -400), move="advance", state="ready")
     st.put("kursk", at=P(-2200, 100), facing=90, width=500, depth=70, move="advance", frame=True)
@@ -56,10 +60,10 @@ def build() -> dict:
     st.put("kiev", at=P(-3400, 1700), move="advance", frame=True)
 
     st.step("deploy", "The coalition crosses piecemeal", "31 May 1223",
-            """The Rus' army is strung out and partly over the river. Mstislav of Kiev halts with his large contingent
-            at a camp on a hill on the west bank, which he fortifies with a stockade. The Cumans, Galicians and
-            Volhynians and the men of Kursk cross in front; the Chernigov prince is still coming up and does not
-            know the fight has begun. The Mongols form lines of horse archers behind a screen.""")
+            """The Rus' army is strung out and partly over the river. The Cumans, Galicians and Volhynians and the men
+            of Kursk cross in front; the Chernigov host is still coming up behind them. Mstislav of Kiev and his large
+            contingent bring up the rear, near his stockaded camp on a hill. The Mongols wait in battle formation on
+            the far bank.""")
     st.put("kiev", at=P(-2600, 1500), facing=90, width=900, depth=100)
     st.put("kiev-camp", at=P(-2900, 1900), shape="circle", width=500, depth=500, conjectural=True)
     st.put("cumans", at=P(900, 700), facing=90, move="advance")
@@ -72,10 +76,10 @@ def build() -> dict:
     st.pin("koten", "cumans")
 
     st.step("volleys", "Arrow storm and sudden charge", "31 May 1223",
-            """Once most of the coalition is over the river the Mongol horse archers loose volley after volley and then
-            switch with unusual speed into charges by massed heavy cavalry. The speed catches the princes off guard:
-            their front is dissolving before the rear has even reached the field. The Cumans, the first in the
-            line, take the shock and give way.""")
+            """Once most of the coalition is over the river the Mongols attack. They appear to have caught it by
+            surprise with a fast switch from horse-archer fire to massed cavalry charges: the front ranks are
+            dissolving before the Rus' forces in the rear have even reached the field. The Cumans, at the front,
+            give way.""")
     st.put("mongol-archers", at=P(1100, 600), move="attack", state="engaged")
     st.put("mongol-heavy", at=P(1700, 300), facing=270, width=1400, depth=120, state="ready")
     st.put("mongol-main", at=P(2400, 300))
@@ -109,11 +113,11 @@ def build() -> dict:
     st.put("galicia", at=P(-1900, -600), facing=270, move="retreat", state="wavering")
     st.note(P(-1900, -300), "Mstislav the Bold breaks out", "event")
 
-    st.step("siege", "The camp of Mstislav of Kiev besieged", "31 May - c. 3 June 1223",
+    st.step("siege", "The camp of Mstislav of Kiev besieged", "From 31 May 1223",
             """Mstislav of Kiev, who had reached the field to find only fugitives, falls back with his men into the
-            stockaded camp. The Mongols ride after him and surround it, wearing down the garrison. They later
-            promise to spare the princes for ransom, but then seize Mstislav and his nobles, and the men of the
-            camp meet their end.""")
+            stockaded camp. The pursuing Mongols catch up and besiege it. After holding out for three days, Mstislav
+            surrenders in return for a promise of safe conduct for himself and his men; once they have surrendered,
+            the Mongols slaughter his men and seize Mstislav and the Kievan nobles.""")
     st.put("mongol-wing-n", at=P(-2500, 2500), facing=200, move="pursuit")
     st.put("mongol-wing-s", at=P(-3400, 1000), facing=45, move="pursuit")
     st.put("mongol-heavy", at=P(-3500, 2600), facing=300, move="pursuit", state="engaged")
@@ -122,9 +126,10 @@ def build() -> dict:
     st.put("galicia", at=P(-5000, -600), move="retreat", frame=False)
     st.note(P(-2900, 2400), "Camp under siege", "clash")
 
-    st.step("aftermath", "A raid that ends in the east", "June 1223",
-            """The coalition is wrecked: the Novgorod chronicle says only one man in ten came home, while later
-            sources give far higher death tolls. Mstislav of Kiev and his nobles are put to death without the shedding
+    st.step("aftermath", "A raid that ends in the east", "1223",
+            """The coalition is wrecked. The Novgorod First Chronicle gives no figures but says only one man in ten
+            came home; the Primary Chronicle gives 10,000 killed and the much later, less reliable Nikonian Chronicle
+            60,000. Mstislav of Kiev and his nobles are put to death without the shedding
             of blood. Mstislav the Bold reaches the far side of the Dnieper and destroys the boats to stop pursuit.
             The Mongols raid a few southern towns, then ride away east to rejoin Genghis Khan.""")
     st.put("kiev", state="destroyed")
@@ -141,18 +146,19 @@ def build() -> dict:
     side_r = {"id": "rus", "name": "Rus' princes and Cumans", "color": "#b91c1c",
               "polity": {"name": "Principality of Kyiv", "wikidata": "Q1483430"},
               "commanders": [{"name": "Mstislav Mstislavich", "wikidata": "Q2534903", "role": "Galician prince"},
-                             {"name": "Mstislav III of Kyiv", "wikidata": "Q497107", "role": "senior prince"},
+                             {"name": "Mstislav III of Kyiv", "wikidata": "Q497107", "role": "Grand Prince of Kiev"},
                              {"name": "Köten", "wikidata": "Q2995122", "role": "Cuman khan"}],
-              "strength": "estimates 8,000 to 80,000", "losses": "most of the army; chronicles: one in ten returned"}
+              "strength": "Rus' army 8,000 (Sverdrup) to 80,000 (Gabriel, Munro)",
+              "losses": "most of the army; Novgorod First Chronicle: one in ten returned"}
     side_m = {"id": "mongol", "name": "Mongol Empire", "color": "#1d4ed8",
               "polity": {"name": "Mongol Empire", "wikidata": "Q12557"},
               "commanders": [{"name": "Jebe", "wikidata": "Q1346632", "role": "general"},
                              {"name": "Subutai", "wikidata": "Q162217", "role": "general"}],
-              "strength": "c. 20,000 (modern estimates)", "losses": "minor"}
+              "strength": "20,000 (de Hartog) to c. 23,000 (Gabriel)", "losses": "minor"}
     units = [
-        {"id": "mongol-main", "side": "mongol", "kind": "horse_archers", "label": "Mongol main army", "strength": "c. 15,000"},
+        {"id": "mongol-main", "side": "mongol", "kind": "horse_archers", "label": "Mongol main army"},
         {"id": "mongol-rear", "side": "mongol", "kind": "light_cavalry", "label": "Hamabek's rearguard", "strength": "1,000"},
-        {"id": "mongol-archers", "side": "mongol", "kind": "horse_archers", "label": "Horse-archer screen"},
+        {"id": "mongol-archers", "side": "mongol", "kind": "horse_archers", "label": "Mongol horse archers"},
         {"id": "mongol-heavy", "side": "mongol", "kind": "heavy_cavalry", "label": "Mongol heavy cavalry"},
         {"id": "mongol-wing-n", "side": "mongol", "kind": "cavalry", "label": "Northern wing"},
         {"id": "mongol-wing-s", "side": "mongol", "kind": "cavalry", "label": "Southern wing"},
@@ -160,7 +166,7 @@ def build() -> dict:
         {"id": "galicia", "side": "rus", "kind": "cavalry", "label": "Galicia-Volhynia"},
         {"id": "kursk", "side": "rus", "kind": "infantry", "label": "Kursk contingent"},
         {"id": "chernigov", "side": "rus", "kind": "infantry", "label": "Chernigov host"},
-        {"id": "kiev", "side": "rus", "kind": "infantry", "label": "Kiev host", "strength": "c. 10,000 (chronicle)"},
+        {"id": "kiev", "side": "rus", "kind": "infantry", "label": "Kiev host"},
         {"id": "kiev-camp", "side": "rus", "kind": "camp", "label": "Stockaded camp of Kiev"},
         {"id": "mstislav-bold", "side": "rus", "kind": "commander", "label": "Mstislav the Bold"},
         {"id": "koten", "side": "rus", "kind": "commander", "label": "Khan Koten"},
@@ -182,15 +188,26 @@ def build() -> dict:
         title="Battle of the Kalka River", date_label="31 May 1223", year=1223,
         intro="""In the spring of 1223 a Mongol reconnaissance army under Jebe and Subutai, which had crossed the
         Caucasus and broken the Cumans, met the combined host of several Rus' princes and their Cuman allies on a
-        river in the steppe north of the Sea of Azov. The princes had agreed to fight, but no one commanded them. The
-        Mongols retreated for days, drew them out and split them, then turned and destroyed them in a single
-        afternoon, taking Mstislav of Kiev prisoner and killing Mstislav of Chernigov. It was the first clash
-        between Rus' and Mongol armies and a warning that went largely unheeded for fourteen years.""",
+        river in the steppe north of the Sea of Azov. The princes had agreed to fight, but none had been appointed
+        commander-in-chief. The Mongols retreated for nine days, drew them out and spread them apart, then turned and
+        routed them, taking Mstislav of Kiev prisoner and killing Mstislav of Chernigov. The battle heralded the
+        Mongol conquest of Rus': Subutai returned with Batu in 1237, and in the meantime the princes went on
+        quarrelling and fighting as before.""",
         outcome="Decisive Mongol victory; most of the Rus' coalition army was lost and the Mongols rode away east.",
-        uncertainty="""The river's identity is unknown; the Kalchik near Mariupol is only the usual guess. No primary
-        source gives the size of the armies and modern estimates run from about 8,000 to 80,000 Rus' and Cumans against
-        roughly 20,000 Mongols. The chronicles give little tactical detail, so all unit positions, the wings and the
-        location of the Kiev camp's hill are reconstructed and marked conjectural.""",
+        uncertainty="""The river's identity is unknown; it is thought to be the Kalchik, near Mariupol. No primary
+        source gives the size of the armies. Estimates of the Rus' army run from 8,000 (Carl Sverdrup) and 30,000
+        (Leo de Hartog) to 80,000 (Richard Gabriel and Hector Hugh Munro), and Soviet-era Russian historians gave
+        about 80,000-100,000; John Fennell regards the chronicle figures as formulaic or exaggerated. De Hartog puts
+        the Mongols at 20,000 and Gabriel at about 23,000. Mstislav of Kiev's contingent is given as 10,000 men, with
+        no source named. Accounts differ: the coalition is described both as under the
+        joint command of the two Mstislavs and as having no appointed commander-in-chief, and the battle as opened
+        both by Mstislav the Bold and the Cumans attacking without waiting for the rest of the army and by the
+        Mongols attacking once most of the coalition had crossed. The rearguard of 1,000 is said to have been led by
+        an officer, Hamabek, but also, in all likelihood, by Jebe, killed by Kipchaks; Stephen Pow suggests Jebe may
+        have been killed by Kipchak allies of the Rus', which D. M. Timokhin and V. V. Tishin dispute. Mstislav of
+        Kiev's camp is placed both on a hill by the Dnieper and on a hill near the battlefield. Unit positions, the
+        wings and the camp's hill are reconstructions, and the rearguard fight at the Dnieper, nine days' march
+        west, is placed only schematically.""",
         sources=[{"title": "Battle of the Kalka River - Wikipedia",
                   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Kalka_River", "kind": "web"}],
         sides=[side_m, side_r], units=units, terrain=terrain)

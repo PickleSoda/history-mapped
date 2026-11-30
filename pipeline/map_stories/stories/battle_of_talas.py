@@ -2,19 +2,22 @@
 
 Anchors: Taraz city (71.352, 42.878, OSM) and the Talas river course (OSM, near Taraz). The
 field is believed to lie near Taraz (Wikipedia, Location); the exact ground is unconfirmed, so
-all positions are conjectural reconstructions. Orientation: Abbasids hold the west side,
-facing east, with Taraz behind them; Tang and Karluks face west from the east, camp behind
-(east), and retreat east toward the Tian Shan. The Chinese account (Tongdian, Old Book of
+all positions are conjectural reconstructions. Orientation: the Chinese account has the Tang
+fall back to Taraz after the first clash and later retreat east across the Tian Shan, so the
+field (FIELD) is set about 7 km west of the river anchor: Abbasids hold the west side facing
+east; Tang and Karluks face west with Taraz and their camp behind them (east). The flight,
+ambush and pursuit run onto the hills east of the river. The Chinese account (Tongdian, Old Book of
 Tang as summarised on Wikipedia) gives the sequence; Arab sources differ on Karluk loyalty.
 """
 from pipeline.map_stories.geo import offset
 from pipeline.map_stories.layout import Story, local_frame
 
 ANCHOR = (71.41126, 42.88584)
-P = local_frame(ANCHOR)
+FIELD = tuple(offset(ANCHOR, -7000, 0))
+P = local_frame(FIELD)
 TARAZ = (71.35199, 42.87784)
 
-RIVER = [[71.56892, 42.77864], [71.54223, 42.80852], [71.53367, 42.82447], [71.41126, 42.88584],
+RIVER = [[71.54223, 42.80852], [71.53367, 42.82447], [71.41126, 42.88584],
          [71.4793, 42.97462], [71.51933, 42.99298]]
 
 
@@ -27,7 +30,7 @@ def build() -> dict:
     C = True
 
     st.step("approach", "Two armies converge", "Spring-summer 751", """
-        A quarrel over Tashkent drew the Tang protectorate and the Abbasid governor of Samarkand into the
+        A quarrel over Tashkent drew the Tang protectorate and the Abbasid commander at Samarkand into the
         same valley. Gao Xianzhi, returning over the Pamirs, learned that an Arab army meant to threaten the
         Four Garrisons of Anxi, and turned back with Tang troops and a large Karluk contingent. Reinforcements
         from Abu Muslim reached Ziyad ibn Salih in May. The Chinese account places the meeting on the south
@@ -35,7 +38,7 @@ def build() -> dict:
     st.put("b-tang-inf", at=pt(5200, -600), facing=270, width=700, depth=40, conjectural=C)
     st.put("b-karluk", at=pt(5200, 900), facing=270, width=900, depth=40, conjectural=C)
     st.put("a-main", at=pt(-5200, 200), facing=90, width=900, depth=60, conjectural=C)
-    st.side_move("b", "march", [pt(9000, -300), pt(5200, -100)], "Gao Xianzhi turns back")
+    st.side_move("b", "march", [pt(10500, -300), pt(5200, -100)], "Gao Xianzhi turns back")
     st.side_move("a", "march", [pt(-9000, 100), pt(-5200, 200)], "Ziyad's army from Samarkand")
 
     st.step("vanguard", "The Arab vanguard digs in", "July 751", """
@@ -50,8 +53,8 @@ def build() -> dict:
 
     st.step("taraz", "Ziyad arrives; the Tang fall back", "July 751", """
         When Ziyad's main army reached the field, the Tang forces could no longer press the vanguard and
-        withdrew toward Taraz. Both sides then settled into positions on either side of the open ground
-        between the city and the river, the Arabs to the west and the Tang to the east.""")
+        withdrew toward Taraz. By the Chinese account the main fighting lasted five
+        days.""")
     st.put("a-main", at=pt(-1500, 350), facing=90, width=900, depth=60, move="advance", conjectural=C)
     st.put("a-vanguard", at=pt(-1500, -300), facing=90, width=400, depth=60, conjectural=C)
     st.put("a-archers", at=pt(-1200, 100), facing=90, width=500, depth=15, conjectural=C)
@@ -60,9 +63,9 @@ def build() -> dict:
     st.put("b-karluk", at=pt(1800, 900), move="retreat", conjectural=C)
 
     st.step("ranged", "Three days of arrows", "Days 1-3", """
-        For the first three days the pattern repeated. The Tang attacked from the front, and their
-        crossbowmen and archers outshot the Arab bowmen with better accuracy and range. The Arab infantry
-        stood behind their shield wall and took the punishment without breaking.""")
+        For the first three days the pattern repeated. The Tang attacked first from the front, and their
+        archers and crossbowmen did heavy damage to the Arab archers, with better accuracy and the greater
+        range of their crossbows.""")
     st.put("b-tang-inf", at=pt(700, -300), move="advance", state="engaged", conjectural=C)
     st.put("b-crossbow", at=pt(450, -300), move="advance", state="engaged", conjectural=C)
     st.put("a-main", state="engaged")
@@ -83,30 +86,28 @@ def build() -> dict:
 
     st.step("defection", "The Karluks change sides", "Day 5", """
         On the fifth day the Karluks, about two thirds of Gao's army by the Chinese count, turned on their
-        employers. Some Arab sources instead make them Abbasid allies from the start, and one modern view
-        sees them waiting for a chance to shake off Chinese overlordship. Either way the Tang right
-        was now an enemy force standing behind the army.""")
-    st.put("b-karluk", at=pt(2100, 0), facing=90, width=800, depth=40, move="flank", state="engaged",
+        employers. The 13th-century historian al-Dhahabi instead makes them Abbasid allies from the start,
+        and the historian Filippo Donvito suggests they were biding their time to be rid of their Chinese
+        overlords. In the Chinese account the Karluks now attacked the Tang army from the rear.""")
+    st.put("b-karluk", at=pt(2100, 0), facing=270, width=800, depth=40, move="flank", state="engaged",
            via=[pt(1500, 1200)], conjectural=C)
     st.note(pt(1500, 1300), "Karluks swing around the Tang rear", "event", conjectural=C)
 
-    st.step("encirclement", "Struck front and rear", "Day 5, afternoon", """
-        With the Karluks hitting the rear while the Abbasids advanced from the front, the Tang army was
-        caught between two forces. Its infantry and crossbowmen fought on in a shrinking pocket. Gao's
-        troops held out until nightfall rather than dissolving, which allowed part of the Tang regulars
-        to escape.""")
+    st.step("encirclement", "Struck front and rear", "Day 5", """
+        With the Karluks hitting the rear while the main Abbasid forces attacked from the front, the Tang
+        army was caught between two forces. Gao's troops held out until nightfall.""")
     st.put("a-main", at=pt(-300, 350), move="attack", conjectural=C)
     st.put("a-vanguard", at=pt(-300, -300), move="attack", state="engaged", conjectural=C)
     st.put("b-tang-inf", at=pt(1100, -200), state="engaged", conjectural=C)
     st.put("b-crossbow", at=pt(900, -200), state="wavering", conjectural=C)
     st.put("b-cav", at=pt(500, -700), state="wavering", conjectural=C)
     st.put("b-karluk", at=pt(1900, -100), move="attack", conjectural=C)
-    st.note(pt(1500, -200), "Tang pocket holds until dusk", "clash", conjectural=C)
+    st.note(pt(1500, -200), "Tang hold until nightfall", "clash", conjectural=C)
 
     st.step("camp", "Night: retreat to camp", "Night, day 5", """
-        Gao wanted to fight again the next day, but his lieutenant Li Siye persuaded him that another
-        day would mean complete destruction. The survivors broke contact in the dark and fell back on their
-        camp with what they could save of the Tang regulars. The camp location is a reconstruction.""")
+        At nightfall Gao got back to his camp with some of his Tang regulars. He wanted to fight again the
+        next day, but his lieutenant Li Siye persuaded him that this would lead to their complete
+        destruction. The camp location is a reconstruction.""")
     st.put("b-camp", at=pt(3600, -200), facing=270, conjectural=C)
     st.put("b-tang-inf", at=pt(3300, -300), move="retreat", state="wavering", conjectural=C)
     st.put("b-crossbow", at=pt(3100, -300), move="retreat", state="wavering", conjectural=C)
@@ -116,34 +117,34 @@ def build() -> dict:
     st.put("b-karluk", at=pt(1700, 500), state="ready", conjectural=C)
 
     st.step("flight", "Retreat toward the mountains", "Next morning", """
-        At dawn the Tang remnant set out eastward toward the Tian Shan, abandoning the field. Gao and
-        his officers rode with the armoured cavalry in the van. The Arab army followed, and the road
-        into the hills would be harder than the battle had been.""")
-    st.put("b-tang-inf", at=pt(7800, 200), move="march", conjectural=C)
-    st.put("b-crossbow", at=pt(7400, 200), move="march", conjectural=C)
-    st.put("b-cav", at=pt(8300, 100), move="march", conjectural=C)
-    st.put("a-main", at=pt(4500, 300), move="pursuit", conjectural=C)
-    st.put("a-vanguard", at=pt(4500, -300), move="pursuit", conjectural=C)
+        The next morning the Tang forces began to retreat eastward across the Tian Shan, and the Arab
+        army pursued them. One account has Li Siye serving as the rearguard.""")
+    st.put("b-tang-inf", at=pt(14800, 200), move="march", conjectural=C)
+    st.put("b-crossbow", at=pt(14400, 200), move="march", conjectural=C)
+    st.put("b-cav", at=pt(13900, 100), move="march", conjectural=C)
+    st.put("a-main", at=pt(11500, 300), move="pursuit", conjectural=C)
+    st.put("a-vanguard", at=pt(11500, -300), move="pursuit", conjectural=C)
 
     st.step("ambush", "Ferghana strikes the column", "During the retreat", """
-        As the column wound toward the mountain passes, its former Ferghanese allies attacked it
+        While the column was crossing the mountains, its former Ferghanese allies attacked it
         suddenly. Li Siye led the remaining armoured cavalry to cut a way through the encirclement. Gao
-        and many officers escaped this way, but most of the rank and file were captured. Chinese
-        sources say fewer than 2,000 of 10,000 to 20,000 Tang troops came home.""")
-    st.put("b-ferghana", at=pt(11000, 600), facing=270, width=500, depth=40, conjectural=C)
-    st.put("b-tang-inf", at=pt(10200, 100), move="march", state="engaged", conjectural=C)
-    st.put("b-crossbow", at=pt(9900, 100), move="march", state="captured", by="a", conjectural=C)
-    st.put("b-cav", at=pt(11800, -200), move="charge", state="engaged", facing=90, conjectural=C)
-    st.note(pt(10800, 300), "Li Siye cuts a path out", "clash", conjectural=C)
+        and many officers escaped this way, but most of the rank and file were captured. In the Chinese
+        account, fewer than 2,000 of an estimated 10,000 or 20,000 Tang troops made it back to Tang
+        territory in Central Asia.""")
+    st.put("b-ferghana", at=pt(17200, 600), facing=270, width=500, depth=40, conjectural=C)
+    st.put("b-tang-inf", at=pt(16400, 100), move="march", state="engaged", conjectural=C)
+    st.put("b-crossbow", at=pt(16100, 100), move="march", state="captured", by="a", conjectural=C)
+    st.put("b-cav", at=pt(18000, -200), move="charge", state="engaged", facing=90, conjectural=C)
+    st.note(pt(17000, 300), "Li Siye cuts a path out", "clash", conjectural=C)
 
     st.step("pursuit", "Pursuit and its cost", "After the ambush", """
         The Arab army pressed the pursuit. Li Siye, reproached by Duan Xiushi, turned and inflicted
-        heavy losses on the pursuers, but the Tang position in Transoxiana was gone. Chinese sources put
-        Tang dead at 20,000 to 30,000, Arab sources at 45,000 to 50,000 killed and 20,000 to 25,000
-        captured. Those figures are not reconciled.""")
-    st.put("a-main", at=pt(8000, 300), move="pursuit", state="engaged", conjectural=C)
-    st.put("a-vanguard", at=pt(8000, -300), move="pursuit", state="engaged", conjectural=C)
-    st.put("b-cav", at=pt(9700, -200), move="attack", facing=270,
+        heavy losses on the pursuers, but the Tang position in Transoxiana was gone. The Tongdian puts
+        Tang dead at 30,000 and the Old Book of Tang at 20,000; al-Maqdisi and Ibn al-Athir give 45,000
+        to 50,000 killed and 20,000 to 25,000 captured.""")
+    st.put("a-main", at=pt(14200, 300), move="pursuit", state="engaged", conjectural=C)
+    st.put("a-vanguard", at=pt(14200, -300), move="pursuit", state="engaged", conjectural=C)
+    st.put("b-cav", at=pt(15900, -200), move="attack", facing=270,
            state="engaged", conjectural=C)
     st.put("b-ferghana", state="ready", conjectural=C)
 
@@ -160,11 +161,19 @@ def build() -> dict:
                "by their former Ferghanese allies on the way."),
         outcome=("Abbasid victory: Tang influence in Transoxiana ended, and the westward Tang expansion "
                  "stopped."),
-        uncertainty=("The exact field is unconfirmed and all placements are conjectural reconstructions near "
-                     "Taraz. Numbers vary widely: Chinese sources give 200,000 Abbasids, Arab sources 100,000 "
-                     "Chinese, modern estimates about 30,000 each. Sources disagree on whether the Karluks "
-                     "defected or were Abbasid allies, and Arab sources claim Gao was killed, though he lived "
-                     "until 756. Block sizes are schematic."),
+        uncertainty=("The exact field is unconfirmed; it is believed to lie near Taraz, and all deployments are "
+                     "reconstructions. Another account has Gao reach the town of Atlakh, in the modern "
+                     "Talas region of Kyrgyzstan, near the city of Talas. Numbers vary widely: Chinese sources "
+                     "give the Abbasids 200,000 and Gao 10,000 Tang infantry with 20,000 Karluk mercenaries "
+                     "(other Chinese figures run 10,000-20,000 Tang soldiers and 20,000-30,000 Karluks); Arab "
+                     "sources give the Chinese 100,000; modern estimates are about 30,000 a side. Sources "
+                     "disagree on whether the Karluks defected or were Abbasid allies, and Arab sources claim "
+                     "Gao was killed, though he lived until 756. Another account tells the escape differently: "
+                     "Li Siye, as rearguard, kept the path open while allied Ferghanese troops crowded it, "
+                     "battering their soldiers and livestock with a staff and killing many. The battle's weight is also "
+                     "debated: one view sees it as deciding that Islamic rather than Chinese civilization would "
+                     "prevail in Transoxiana, another as a border skirmish after which borders barely changed "
+                     "and relations soon returned to normal."),
         sources=[{"title": "Battle of Talas - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Talas",
                   "kind": "web"}],
         sides=[
@@ -172,18 +181,18 @@ def build() -> dict:
              "polity": {"name": "Abbasid Caliphate", "wikidata": "Q12536"},
              "commanders": [{"name": "Ziyad ibn Salih", "role": "field commander"},
                             {"name": "Abu Muslim", "wikidata": "Q335210", "role": "sent reinforcements"}],
-             "strength": "c. 30,000 (modern estimate)", "losses": "Unknown"},
+             "strength": "c. 30,000 (modern estimate); 200,000 in Chinese sources", "losses": "Unknown"},
             {"id": "b", "name": "Tang dynasty and allies", "color": "#b91c1c",
              "polity": {"name": "Tang dynasty", "wikidata": "Q9683"},
              "commanders": [{"name": "Gao Xianzhi", "wikidata": "Q708541", "role": "commander"},
                             {"name": "Li Siye", "wikidata": "Q6129800", "role": "lieutenant"},
                             {"name": "Duan Xiushi", "wikidata": "Q5310279", "role": "officer"}],
-             "strength": "c. 30,000 (10,000 Tang, 20,000 Karluks)",
-             "losses": "20,000-30,000 killed (Chinese); 45,000-50,000 killed (Arab)"},
+             "strength": "c. 30,000: 10,000 Tang infantry and 20,000 Karluks (Chinese sources); 100,000 in Arab sources",
+             "losses": "20,000-30,000 killed (Chinese sources); 45,000-50,000 killed and 20,000-25,000 captured (Arab sources)"},
         ],
         units=[
             {"id": "a-vanguard", "side": "a", "kind": "heavy_infantry", "label": "Sa'd's entrenched vanguard"},
-            {"id": "a-main", "side": "a", "kind": "infantry", "label": "Ziyad's main army", "strength": "c. 20,000"},
+            {"id": "a-main", "side": "a", "kind": "infantry", "label": "Ziyad's main army"},
             {"id": "a-archers", "side": "a", "kind": "archers", "label": "Arab archers"},
             {"id": "a-cav", "side": "a", "kind": "cavalry", "label": "Arab cavalry"},
             {"id": "b-tang-inf", "side": "b", "kind": "infantry", "label": "Tang infantry", "strength": "c. 10,000"},
@@ -200,7 +209,8 @@ def build() -> dict:
              "line": [list(offset(ANCHOR, 12500, -6000)), list(offset(ANCHOR, 12800, 0)),
                       list(offset(ANCHOR, 12500, 6000))]},
             {"id": "road", "kind": "road", "label": "Road east", "conjectural": True,
-             "line": [list(offset(ANCHOR, 2000, -300)), list(offset(ANCHOR, 8000, 100)),
+             "line": [list(offset(ANCHOR, -5000, -300)), list(offset(ANCHOR, 2000, -300)),
+                      list(offset(ANCHOR, 8000, 100)),
                       list(offset(ANCHOR, 12500, 200))]},
         ],
     )

@@ -9,9 +9,9 @@
  "title": "Battle of Tsushima",
  "date_label": "27-28 May 1905",
  "year": 1905,
- "intro": "In May 1905 Russia's Baltic fleet, renamed the Second and Third Pacific Squadrons, reached the end of a voyage of some 18,000 nautical miles. Its aim was to reach Vladivostok and challenge Japan's grip on the sea around Manchuria. Admiral Rozhestvensky chose the shortest route, through the Tsushima Strait between Korea and Kyushu. Admiral Tōgō Heihachirō's Combined Fleet waited with faster ships, better gunnery and wireless reports from scouting cruisers. In an afternoon action on 27 May, a night torpedo assault and a surrender at sea next morning, almost the whole Russian force was sunk, captured or disarmed. This replay follows each phase, with the Japanese turn, the crossing of the T and the surrender south of Takeshima.",
- "outcome": "Decisive Japanese victory: the Russian fleet was destroyed or captured, and Russia sued for peace at Portsmouth in September 1905.",
- "uncertainty": "The sources give clock times and relative positions rather than coordinates. Ship tracks, the turn point, the side of the Russian column on which the Japanese fought, and every day-two position are reconstructed from the mainstream account and marked conjectural. The article places the surrender south of Takeshima; the map uses Liancourt Rocks as an anchor, though the name has been applied to Ulleungdo in some period accounts. Individual ships are grouped into divisions, and the grouping, order and spacing of the lines are schematic. Positions of the destroyers during the capture of Byedoviy are reconstructed.",
+ "intro": "In May 1905 Russia's Second and Third Pacific Squadrons, sent from the Baltic, neared the end of a voyage of some 18,000 nautical miles. They hoped to reach Vladivostok and establish naval control of the Far East to relieve the Russian army in Manchuria. Admiral Rozhestvensky chose the shortest route, through the Tsushima Strait between Korea and Kyushu. Admiral Tōgō Heihachirō's Combined Fleet waited with faster ships, better gunnery and wireless reports from scouting cruisers. In an afternoon action on 27 May, a night torpedo assault and a surrender at sea next morning, almost the whole Russian force was sunk, captured, interned or disarmed. The phases run from the Japanese turn and the crossing of the T to the surrender south of Takeshima.",
+ "outcome": "Decisive Japanese victory: the loss of almost every heavy Russian warship forced Russia to sue for peace, and the Treaty of Portsmouth was signed in September 1905.",
+ "uncertainty": "Most positions survive only as times and bearings. Ship tracks, the turn point, the night positions and every day-two position are reconstructed and marked conjectural; the early-morning Russian positions follow a 07:00 report placing the fleet 20 nautical miles north-west of Ukushima, and the Japanese approach passes Mikasa's noon position, 34°27′N 130°1′E. The surrender is set south of Takeshima, the Japanese name of the Liancourt Rocks. Ships are grouped into divisions; order and spacing are schematic. Shinano Maru's report went out at 04:55 in one account, and at 04:45, relayed through the cruiser Itsukushima, in a minute-by-minute chronology. One account has Tōgō telegraphing Tokyo at 06:34 before departing; the chronology has the fleet leaving Jinhae Bay at 06:05 and the \"fine weather but high waves\" message sent at 10:00. Mikasa is hit at 14:08 at about 7,000 metres in one account, while the chronology has Oslyabya opening fire at 14:03, the Russian main batteries at 14:07 and Mikasa's first hit at 14:12. On 28 May the Japanese open fire at 12,000 metres in one account, while the chronology has Nisshin firing at 9,000 metres and Mikasa at 6,900. The voyage is given as 18,000 nautical miles (33,000 km) and as 29,000 km (18,000 miles). Russian losses also vary: 5,045 dead and 6,016 captured in one tally; 216 officers and 4,614 men killed and 278 officers and 5,629 men taken prisoner in another; and 4,380 killed and 5,917 captured, with 1,862 interned, in a third.",
  "sources": [
   {
    "title": "Battle of Tsushima - Wikipedia",
@@ -25,8 +25,8 @@
    "name": "Japan",
    "color": "#b91c1c",
    "polity": {
-    "name": "Imperial Japanese Navy",
-    "wikidata": "Q219712"
+    "name": "Empire of Japan",
+    "wikidata": "Q188712"
    },
    "commanders": [
     {
@@ -37,7 +37,7 @@
     {
      "name": "Kamimura Hikonojō",
      "wikidata": "Q725369",
-     "role": "Second Division"
+     "role": "Second Fleet"
     }
    ],
    "strength": "4 battleships, 29 cruisers, 4 gunboats, 21 destroyers, 45 torpedo boats, 22 auxiliaries",
@@ -48,8 +48,8 @@
    "name": "Russia",
    "color": "#1d4ed8",
    "polity": {
-    "name": "Imperial Russian Navy",
-    "wikidata": "Q583941"
+    "name": "Russian Empire",
+    "wikidata": "Q34266"
    },
    "commanders": [
     {
@@ -64,7 +64,7 @@
     }
    ],
    "strength": "8 battleships, 3 coastal battleships, 9 cruisers, 9 destroyers, 9 auxiliaries",
-   "losses": "5,045 dead, 803 wounded, 6,016 captured; 6 battleships sunk, 2 captured"
+   "losses": "5,045 dead, 803 wounded, 6,016 captured; 6 battleships, 1 coastal battleship and 14 other ships sunk; 2 battleships and 2 coastal battleships captured"
   }
  ],
  "units": [
@@ -79,7 +79,7 @@
    "id": "j-div2",
    "side": "j",
    "kind": "warship",
-   "label": "Kamimura's cruiser division"
+   "label": "Japanese 2nd Division"
   },
   {
    "id": "j-cruisers",
@@ -123,13 +123,13 @@
    "id": "j-bb",
    "side": "j",
    "kind": "warship",
-   "label": "Battleships (north-west)"
+   "label": "Battleships (north)"
   },
   {
    "id": "j-bb2",
    "side": "j",
    "kind": "warship",
-   "label": "Battleships (east)"
+   "label": "Other divisions (east)"
   },
   {
    "id": "j-light",
@@ -316,8 +316,8 @@
    "positions": {
     "r-div1": {
      "at": [
-      130.111829,
-      34.364565
+      128.812267,
+      33.384565
      ],
      "facing": 23,
      "width": 90,
@@ -330,8 +330,8 @@
      "width": 90,
      "depth": 1800,
      "at": [
-      130.101189,
-      34.343869
+      128.801749,
+      33.363869
      ]
     },
     "r-div3": {
@@ -339,14 +339,14 @@
      "width": 90,
      "depth": 1800,
      "at": [
-      130.090552,
-      34.323173
+      128.791233,
+      33.343173
      ]
     },
     "r-cruisers": {
      "at": [
-      130.068206,
-      34.351075
+      128.769143,
+      33.371075
      ],
      "facing": 23,
      "width": 120,
@@ -355,8 +355,8 @@
     },
     "r-aux": {
      "at": [
-      130.060572,
-      34.328592
+      128.761596,
+      33.348592
      ],
      "facing": 23,
      "width": 130,
@@ -365,8 +365,8 @@
     },
     "r-orel": {
      "at": [
-      130.024582,
-      34.351075
+      128.726019,
+      33.371075
      ],
      "facing": 23,
      "width": 30,
@@ -375,8 +375,8 @@
     },
     "j-scout": {
      "at": [
-      129.980959,
-      34.364565
+      128.682895,
+      33.384565
      ],
      "facing": 60,
      "width": 40,
@@ -388,7 +388,7 @@
       128.5674,
       35.197
      ],
-     "facing": 90,
+     "facing": 160,
      "width": 900,
      "depth": 300,
      "shape": "block",
@@ -397,10 +397,10 @@
     },
     "j-div2": {
      "at": [
-      128.5674,
-      35.21049
+      128.571802,
+      35.186208
      ],
-     "facing": 90,
+     "facing": 160,
      "width": 900,
      "depth": 300,
      "shape": "block",
@@ -409,10 +409,10 @@
     },
     "j-cruisers": {
      "at": [
-      128.5674,
-      35.22398
+      128.576204,
+      35.175416
      ],
-     "facing": 90,
+     "facing": 160,
      "width": 900,
      "depth": 300,
      "shape": "block",
@@ -421,10 +421,10 @@
     },
     "j-dd": {
      "at": [
-      128.5674,
-      35.237469
+      128.580606,
+      35.164624
      ],
-     "facing": 90,
+     "facing": 160,
      "width": 900,
      "depth": 300,
      "shape": "block",
@@ -433,10 +433,10 @@
     },
     "j-tb": {
      "at": [
-      128.5674,
-      35.250959
+      128.585008,
+      35.153833
      ],
-     "facing": 90,
+     "facing": 160,
      "width": 900,
      "depth": 300,
      "shape": "block",
@@ -457,12 +457,12 @@
      "type": "fire",
      "path": [
       [
-       129.980959,
-       34.364565
+       128.682895,
+       33.384565
       ],
       [
-       129.90163,
-       34.412162
+       128.677849,
+       33.465394
       ]
      ],
      "label": "wireless to Masampo"
@@ -471,8 +471,8 @@
    "notes": [
     {
      "at": [
-      129.997318,
-      34.360068
+      128.699067,
+      33.380068
      ],
      "text": "Orel's lights seen, 02:45",
      "kind": "event"
@@ -487,88 +487,88 @@
    "positions": {
     "r-div1": {
      "at": [
-      130.133641,
-      34.400537
+      128.833829,
+      33.474497
      ]
     },
     "r-div2": {
      "at": [
-      130.122997,
-      34.379841
+      128.8233,
+      33.453801
      ]
     },
     "r-div3": {
      "at": [
-      130.112355,
-      34.359145
+      128.812773,
+      33.433105
      ]
     },
     "r-cruisers": {
      "at": [
-      130.090018,
-      34.387048
+      128.790705,
+      33.461007
      ]
     },
     "r-aux": {
      "at": [
-      130.082384,
-      34.364565
+      128.783158,
+      33.438524
      ]
     },
     "r-orel": {
      "at": [
-      130.046394,
-      34.387048
+      128.747581,
+      33.461007
      ]
     },
     "j-scout": {
      "at": [
-      130.002771,
-      34.400537
+      128.704457,
+      33.474497
      ]
     },
     "j-div1": {
      "at": [
-      130.259059,
-      34.575905
+      128.8,
+      34.955
      ],
-     "facing": 235,
+     "facing": 135,
      "width": 90,
      "depth": 2000
     },
     "j-div2": {
      "at": [
-      130.286323,
-      34.593891
+      128.825,
+      34.94
      ],
-     "facing": 235,
+     "facing": 135,
      "width": 90,
      "depth": 1800
     },
     "j-cruisers": {
      "at": [
-      130.297229,
-      34.544429
+      128.85,
+      34.925
      ],
-     "facing": 235,
+     "facing": 135,
      "width": 400,
      "depth": 1500
     },
     "j-dd": {
      "at": [
-      130.215435,
-      34.602884
+      128.78,
+      34.935
      ],
-     "facing": 225,
+     "facing": 135,
      "width": 500,
      "depth": 700
     },
     "j-tb": {
      "at": [
-      130.302682,
-      34.616374
+      128.81,
+      34.91
      ],
-     "facing": 225,
+     "facing": 135,
      "width": 600,
      "depth": 700
     }
@@ -579,12 +579,12 @@
      "type": "advance",
      "path": [
       [
-       130.111829,
-       34.364565
+       128.812267,
+       33.384565
       ],
       [
-       130.133641,
-       34.400537
+       128.833829,
+       33.474497
       ]
      ]
     },
@@ -593,12 +593,12 @@
      "type": "advance",
      "path": [
       [
-       130.101189,
-       34.343869
+       128.801749,
+       33.363869
       ],
       [
-       130.122997,
-       34.379841
+       128.8233,
+       33.453801
       ]
      ]
     },
@@ -607,12 +607,12 @@
      "type": "advance",
      "path": [
       [
-       130.090552,
-       34.323173
+       128.791233,
+       33.343173
       ],
       [
-       130.112355,
-       34.359145
+       128.812773,
+       33.433105
       ]
      ]
     },
@@ -621,12 +621,12 @@
      "type": "advance",
      "path": [
       [
-       130.068206,
-       34.351075
+       128.769143,
+       33.371075
       ],
       [
-       130.090018,
-       34.387048
+       128.790705,
+       33.461007
       ]
      ]
     },
@@ -635,12 +635,12 @@
      "type": "advance",
      "path": [
       [
-       130.060572,
-       34.328592
+       128.761596,
+       33.348592
       ],
       [
-       130.082384,
-       34.364565
+       128.783158,
+       33.438524
       ]
      ]
     },
@@ -649,12 +649,12 @@
      "type": "advance",
      "path": [
       [
-       130.024582,
-       34.351075
+       128.726019,
+       33.371075
       ],
       [
-       130.046394,
-       34.387048
+       128.747581,
+       33.461007
       ]
      ]
     },
@@ -663,12 +663,12 @@
      "type": "advance",
      "path": [
       [
-       129.980959,
-       34.364565
+       128.682895,
+       33.384565
       ],
       [
-       130.002771,
-       34.400537
+       128.704457,
+       33.474497
       ]
      ]
     },
@@ -681,8 +681,24 @@
        35.197
       ],
       [
-       130.259059,
-       34.575905
+       128.585,
+       35.155
+      ],
+      [
+       128.62,
+       35.08
+      ],
+      [
+       128.68,
+       35.03
+      ],
+      [
+       128.755,
+       34.995
+      ],
+      [
+       128.8,
+       34.955
       ]
      ]
     },
@@ -691,12 +707,28 @@
      "type": "advance",
      "path": [
       [
-       128.5674,
-       35.21049
+       128.571802,
+       35.186208
       ],
       [
-       130.286323,
-       34.593891
+       128.585,
+       35.155
+      ],
+      [
+       128.62,
+       35.08
+      ],
+      [
+       128.68,
+       35.03
+      ],
+      [
+       128.755,
+       34.995
+      ],
+      [
+       128.825,
+       34.94
       ]
      ]
     },
@@ -705,12 +737,28 @@
      "type": "advance",
      "path": [
       [
-       128.5674,
-       35.22398
+       128.576204,
+       35.175416
       ],
       [
-       130.297229,
-       34.544429
+       128.585,
+       35.155
+      ],
+      [
+       128.62,
+       35.08
+      ],
+      [
+       128.68,
+       35.03
+      ],
+      [
+       128.755,
+       34.995
+      ],
+      [
+       128.85,
+       34.925
       ]
      ]
     },
@@ -719,12 +767,28 @@
      "type": "advance",
      "path": [
       [
-       128.5674,
-       35.237469
+       128.580606,
+       35.164624
       ],
       [
-       130.215435,
-       34.602884
+       128.585,
+       35.155
+      ],
+      [
+       128.62,
+       35.08
+      ],
+      [
+       128.68,
+       35.03
+      ],
+      [
+       128.755,
+       34.995
+      ],
+      [
+       128.78,
+       34.935
       ]
      ]
     },
@@ -733,12 +797,28 @@
      "type": "advance",
      "path": [
       [
-       128.5674,
-       35.250959
+       128.585008,
+       35.153833
       ],
       [
-       130.302682,
-       34.616374
+       128.585,
+       35.155
+      ],
+      [
+       128.62,
+       35.08
+      ],
+      [
+       128.68,
+       35.03
+      ],
+      [
+       128.755,
+       34.995
+      ],
+      [
+       128.81,
+       34.91
       ]
      ]
     }
@@ -748,25 +828,26 @@
    "id": "sighting",
    "title": "The fleets sight each other",
    "time": "13:40-13:55",
-   "narrative": "At 13:40 the two fleets come into view. The Russians stand north-north-east in one long line led by the four newest Borodino-class battleships, with the older ships of the other two divisions behind and the cruisers and auxiliaries off the flank. The Japanese battle line approaches from the north-east on the opposite heading. At about 13:55 Tōgō hoists the Z flag, the message that the empire's fate rests on this battle and every man must do his full duty.",
+   "narrative": "At 13:40 the two fleets come into view. The Russians are steaming north-north-east in two columns, Knyaz Suvorov and the three other Borodino-class battleships on the right and Oslyabya leading the older ships on the left; at 13:35 the Borodinos turned north to cover the left column. The Japanese battle line approaches from the north-east on the opposite heading, making for the western side of the Russian left column. At about 13:55 Tōgō hoists the Z flag, the message that the empire's fate rests on this battle and every man must do his full duty.",
    "positions": {
-    "r-div1": {
-     "at": [
-      130.128188,
-      34.42302
-     ]
-    },
     "r-div2": {
      "at": [
-      130.117541,
-      34.402324
+      130.108558,
+      34.414027
      ]
     },
     "r-div3": {
      "at": [
-      130.106897,
-      34.381628
+      130.097912,
+      34.393331
      ]
+    },
+    "r-div1": {
+     "at": [
+      130.133641,
+      34.415826
+     ],
+     "facing": 0
     },
     "r-cruisers": {
      "at": [
@@ -787,16 +868,14 @@
      ]
     },
     "j-scout": {
-     "at": [
-      130.079112,
-      34.46349
-     ]
+     "state": "hidden"
     },
     "j-div1": {
      "at": [
       130.209982,
       34.499463
      ],
+     "facing": 235,
      "frame": true
     },
     "j-div2": {
@@ -804,13 +883,15 @@
       130.229613,
       34.512952
      ],
+     "facing": 235,
      "frame": true
     },
     "j-cruisers": {
      "at": [
-      130.2427,
-      34.47698
+      130.0573,
+      34.396041
      ],
+     "facing": 23,
      "frame": true
     },
     "j-dd": {
@@ -818,6 +899,7 @@
       130.177265,
       34.535435
      ],
+     "facing": 225,
      "frame": true
     },
     "j-tb": {
@@ -825,35 +907,22 @@
       130.253606,
       34.535435
      ],
+     "facing": 225,
      "frame": true
     }
    },
    "moves": [
     {
-     "unit": "r-div1",
-     "type": "advance",
-     "path": [
-      [
-       130.133641,
-       34.400537
-      ],
-      [
-       130.128188,
-       34.42302
-      ]
-     ]
-    },
-    {
      "unit": "r-div2",
      "type": "advance",
      "path": [
       [
-       130.122997,
-       34.379841
+       128.8233,
+       33.453801
       ],
       [
-       130.117541,
-       34.402324
+       130.108558,
+       34.414027
       ]
      ]
     },
@@ -862,12 +931,26 @@
      "type": "advance",
      "path": [
       [
-       130.112355,
-       34.359145
+       128.812773,
+       33.433105
       ],
       [
-       130.106897,
-       34.381628
+       130.097912,
+       34.393331
+      ]
+     ]
+    },
+    {
+     "unit": "r-div1",
+     "type": "advance",
+     "path": [
+      [
+       128.833829,
+       33.474497
+      ],
+      [
+       130.133641,
+       34.415826
       ]
      ]
     },
@@ -876,8 +959,8 @@
      "type": "advance",
      "path": [
       [
-       130.090018,
-       34.387048
+       128.790705,
+       33.461007
       ],
       [
        130.093289,
@@ -890,8 +973,8 @@
      "type": "advance",
      "path": [
       [
-       130.082384,
-       34.364565
+       128.783158,
+       33.438524
       ],
       [
        130.084565,
@@ -904,8 +987,8 @@
      "type": "advance",
      "path": [
       [
-       130.046394,
-       34.387048
+       128.747581,
+       33.461007
       ],
       [
        130.0573,
@@ -914,26 +997,20 @@
      ]
     },
     {
-     "unit": "j-scout",
-     "type": "advance",
-     "path": [
-      [
-       130.002771,
-       34.400537
-      ],
-      [
-       130.079112,
-       34.46349
-      ]
-     ]
-    },
-    {
      "unit": "j-div1",
      "type": "advance",
      "path": [
       [
-       130.259059,
-       34.575905
+       128.8,
+       34.955
+      ],
+      [
+       129.55,
+       34.82
+      ],
+      [
+       130.0167,
+       34.45
       ],
       [
        130.209982,
@@ -946,8 +1023,16 @@
      "type": "advance",
      "path": [
       [
-       130.286323,
-       34.593891
+       128.825,
+       34.94
+      ],
+      [
+       129.55,
+       34.82
+      ],
+      [
+       130.0167,
+       34.45
       ],
       [
        130.229613,
@@ -960,12 +1045,20 @@
      "type": "advance",
      "path": [
       [
-       130.297229,
-       34.544429
+       128.85,
+       34.925
       ],
       [
-       130.2427,
-       34.47698
+       129.55,
+       34.82
+      ],
+      [
+       130.0167,
+       34.45
+      ],
+      [
+       130.0573,
+       34.396041
       ]
      ]
     },
@@ -974,8 +1067,16 @@
      "type": "advance",
      "path": [
       [
-       130.215435,
-       34.602884
+       128.78,
+       34.935
+      ],
+      [
+       129.55,
+       34.82
+      ],
+      [
+       130.0167,
+       34.45
       ],
       [
        130.177265,
@@ -988,8 +1089,16 @@
      "type": "advance",
      "path": [
       [
-       130.302682,
-       34.616374
+       128.81,
+       34.91
+      ],
+      [
+       129.55,
+       34.82
+      ],
+      [
+       130.0167,
+       34.45
       ],
       [
        130.253606,
@@ -1013,27 +1122,27 @@
    "id": "turn",
    "title": "The turn in succession",
    "time": "c. 14:00-14:08",
-   "narrative": "Tōgō leads across the Russian front and then orders his ships to reverse course, each turning at the same spot in succession. The manoeuvre is risky, for the pivot point is within range of the whole Russian line. Rozhestvensky can charge in line abreast or fight a formal pitched battle, and he chooses the second. At 14:08 Mikasa is hit at roughly 7,000 metres and the Japanese reply from 6,400.",
+   "narrative": "Tōgō leads across the Russian front to its western side and at 14:00 orders his ships to reverse course in succession, each following Mikasa round so that the line takes the same north-north-easterly course as the Russians. As Shikishima, second in line, begins her turn, Oslyabya opens fire. Rozhestvensky can charge in line abreast or fight a formal pitched battle, and he chooses the second. At 14:08 Mikasa is hit at roughly 7,000 metres and the Japanese reply from 6,400.",
    "positions": {
     "j-div1": {
      "at": [
-      130.177265,
-      34.444604
+      130.081293,
+      34.466188
      ],
-     "facing": 330
+     "facing": 23
     },
     "j-div2": {
      "at": [
-      130.206711,
-      34.482376
-     ]
+      130.117282,
+      34.484174
+     ],
+     "facing": 255
     },
     "j-cruisers": {
      "at": [
-      130.237247,
-      34.441007
-     ],
-     "facing": 205
+      130.0573,
+      34.414027
+     ]
     },
     "j-dd": {
      "at": [
@@ -1052,6 +1161,7 @@
       130.13146,
       34.429316
      ],
+     "facing": 23,
      "state": "engaged"
     },
     "r-div2": {
@@ -1095,16 +1205,16 @@
        34.499463
       ],
       [
-       130.195805,
+       130.068206,
+       34.46349
+      ],
+      [
+       130.073659,
+       34.456295
+      ],
+      [
+       130.081293,
        34.466188
-      ],
-      [
-       130.182718,
-       34.45
-      ],
-      [
-       130.177265,
-       34.444604
       ]
      ]
     },
@@ -1117,8 +1227,8 @@
        34.512952
       ],
       [
-       130.206711,
-       34.482376
+       130.117282,
+       34.484174
       ]
      ]
     },
@@ -1127,12 +1237,12 @@
      "type": "advance",
      "path": [
       [
-       130.2427,
-       34.47698
+       130.0573,
+       34.396041
       ],
       [
-       130.237247,
-       34.441007
+       130.0573,
+       34.414027
       ]
      ]
     },
@@ -1169,8 +1279,8 @@
      "type": "advance",
      "path": [
       [
-       130.128188,
-       34.42302
+       130.133641,
+       34.415826
       ],
       [
        130.13146,
@@ -1183,8 +1293,8 @@
      "type": "advance",
      "path": [
       [
-       130.117541,
-       34.402324
+       130.108558,
+       34.414027
       ],
       [
        130.120812,
@@ -1197,8 +1307,8 @@
      "type": "advance",
      "path": [
       [
-       130.106897,
-       34.381628
+       130.097912,
+       34.393331
       ],
       [
        130.110167,
@@ -1252,8 +1362,8 @@
    "notes": [
     {
      "at": [
-      130.191442,
-      34.458094
+      130.068206,
+      34.46349
      ],
      "text": "Turn point (conjectural)",
      "kind": "label",
@@ -1265,41 +1375,49 @@
    "id": "opening",
    "title": "Gunnery on parallel courses",
    "time": "14:08-14:45",
-   "narrative": "Both lines now steam north-north-east side by side, the Japanese at 15 knots and the Russians at 11. Russian shooting proves better than expected, and Mikasa takes fifteen hits in five minutes. Japanese fire is faster and more accurate, and within thirty minutes most Russian battleships are crippled. A Russian staff officer in Knyaz Suvorov compared the storm of shells to something that could not be counted, with plates torn open and steel set alight.",
+   "narrative": "Both lines now steam north-north-east side by side, the Japanese at 15 knots and the Russians at 11. Russian shooting proves better than expected, and Mikasa takes fifteen hits in five minutes. Japanese fire is faster and more accurate, and within thirty minutes most Russian battleships are crippled. A Russian staff officer in Knyaz Suvorov said that the hits seemed impossible to count, with plates torn open and steel set alight. At 14:25 the faster Japanese line turns north-east and then east, across the Russian line of advance.",
    "positions": {
     "j-div1": {
      "at": [
-      130.193623,
-      34.42302
+      130.093289,
+      34.46349
      ],
-     "facing": 23,
      "state": "engaged"
     },
     "j-div2": {
      "facing": 23,
      "at": [
-      130.183402,
-      34.403152
+      130.083063,
+      34.443622
      ],
      "state": "engaged"
     },
     "j-cruisers": {
      "at": [
-      130.237247,
-      34.400537
+      130.062753,
+      34.42302
      ],
-     "facing": 23,
      "width": 300,
      "depth": 1600
     },
     "r-div1": {
      "at": [
-      130.129279,
-      34.427517
+      130.134732,
+      34.43651
      ]
     },
     "r-div2": {
+     "at": [
+      130.124083,
+      34.415814
+     ],
      "state": "engaged"
+    },
+    "r-div3": {
+     "at": [
+      130.113437,
+      34.395118
+     ]
     }
    },
    "moves": [
@@ -1308,12 +1426,12 @@
      "type": "advance",
      "path": [
       [
-       130.177265,
-       34.444604
+       130.081293,
+       34.466188
       ],
       [
-       130.193623,
-       34.42302
+       130.093289,
+       34.46349
       ]
      ]
     },
@@ -1322,12 +1440,12 @@
      "type": "advance",
      "path": [
       [
-       130.206711,
-       34.482376
+       130.117282,
+       34.484174
       ],
       [
-       130.183402,
-       34.403152
+       130.083063,
+       34.443622
       ]
      ]
     },
@@ -1336,12 +1454,54 @@
      "type": "advance",
      "path": [
       [
-       130.237247,
-       34.441007
+       130.0573,
+       34.414027
       ],
       [
-       130.237247,
-       34.400537
+       130.062753,
+       34.42302
+      ]
+     ]
+    },
+    {
+     "unit": "r-div1",
+     "type": "advance",
+     "path": [
+      [
+       130.13146,
+       34.429316
+      ],
+      [
+       130.134732,
+       34.43651
+      ]
+     ]
+    },
+    {
+     "unit": "r-div2",
+     "type": "advance",
+     "path": [
+      [
+       130.120812,
+       34.40862
+      ],
+      [
+       130.124083,
+       34.415814
+      ]
+     ]
+    },
+    {
+     "unit": "r-div3",
+     "type": "advance",
+     "path": [
+      [
+       130.110167,
+       34.387924
+      ],
+      [
+       130.113437,
+       34.395118
       ]
      ]
     },
@@ -1350,12 +1510,12 @@
      "type": "fire",
      "path": [
       [
-       130.193623,
-       34.42302
+       130.093289,
+       34.46349
       ],
       [
-       130.129279,
-       34.427517
+       130.134732,
+       34.43651
       ]
      ],
      "label": "fire at 6,400 m"
@@ -1365,12 +1525,12 @@
      "type": "fire",
      "path": [
       [
-       130.129279,
-       34.427517
+       130.134732,
+       34.43651
       ],
       [
-       130.193623,
-       34.42302
+       130.093289,
+       34.46349
       ]
      ],
      "label": "fire from 7,000 m"
@@ -1379,8 +1539,8 @@
    "notes": [
     {
      "at": [
-      130.160906,
-      34.425718
+      130.104195,
+      34.469785
      ],
      "text": "Mikasa hit 15 times in 5 min",
      "kind": "clash"
@@ -1390,48 +1550,51 @@
   {
    "id": "tcross",
    "title": "Crossing the T",
-   "time": "14:45-c. 15:40",
-   "narrative": "By 14:45 the Japanese line has worked ahead of the Russian column and crossed its head, so that Tōgō's ships fire full broadsides while the Russians answer only with forward guns. About ninety minutes into the fight Oslyabya, of Rozhestvensky's second division, goes down, the first modern armoured warship sunk by gunfire alone. A hit from the battleship Fuji detonates the magazines of Borodino. Rozhestvensky is knocked out by a splinter in the skull.",
+   "time": "14:45-15:10",
+   "narrative": "By 14:45 the Japanese line has worked ahead of the Russian column and crossed its head, so that Tōgō's ships fire full broadsides while the Russians answer only with forward guns. At 15:10, ninety minutes into the battle, Oslyabya, of Rozhestvensky's second division, goes down, the first warship sunk in the battle and the first modern armoured warship sunk by gunfire alone. Rozhestvensky is knocked out of action by a shell fragment that strikes his skull.",
    "positions": {
     "j-div1": {
      "at": [
-      130.158725,
-      34.456295
+      130.163087,
+      34.473382
      ],
-     "facing": 290
+     "facing": 100
     },
     "j-div2": {
-     "facing": 290,
+     "facing": 100,
      "at": [
-      130.18332,
-      34.44891
+      130.137302,
+      34.477127
      ]
     },
     "j-cruisers": {
      "at": [
-      130.199076,
-      34.430215
+      130.084565,
+      34.427517
      ],
-     "facing": 300
+     "facing": 40
     },
     "r-div1": {
      "at": [
-      130.141275,
-      34.42302
+      130.140185,
+      34.442805
      ],
+     "facing": 40,
      "state": "burning"
     },
     "r-div2": {
+     "facing": 40,
      "at": [
-      130.130628,
-      34.402324
+      130.122665,
+      34.425581
      ],
      "state": "wavering"
     },
     "r-div3": {
+     "facing": 40,
      "at": [
-      130.119984,
-      34.381628
+      130.105148,
+      34.408357
      ]
     },
     "r-cruisers": {
@@ -1448,12 +1611,12 @@
      "type": "advance",
      "path": [
       [
-       130.193623,
-       34.42302
+       130.093289,
+       34.46349
       ],
       [
-       130.158725,
-       34.456295
+       130.163087,
+       34.473382
       ]
      ]
     },
@@ -1462,12 +1625,12 @@
      "type": "advance",
      "path": [
       [
-       130.183402,
-       34.403152
+       130.083063,
+       34.443622
       ],
       [
-       130.18332,
-       34.44891
+       130.137302,
+       34.477127
       ]
      ]
     },
@@ -1476,12 +1639,12 @@
      "type": "advance",
      "path": [
       [
-       130.237247,
-       34.400537
+       130.062753,
+       34.42302
       ],
       [
-       130.199076,
-       34.430215
+       130.084565,
+       34.427517
       ]
      ]
     },
@@ -1490,12 +1653,12 @@
      "type": "advance",
      "path": [
       [
-       130.129279,
-       34.427517
+       130.134732,
+       34.43651
       ],
       [
-       130.141275,
-       34.42302
+       130.140185,
+       34.442805
       ]
      ]
     },
@@ -1504,12 +1667,12 @@
      "type": "advance",
      "path": [
       [
-       130.120812,
-       34.40862
+       130.124083,
+       34.415814
       ],
       [
-       130.130628,
-       34.402324
+       130.122665,
+       34.425581
       ]
      ]
     },
@@ -1518,12 +1681,12 @@
      "type": "advance",
      "path": [
       [
-       130.110167,
-       34.387924
+       130.113437,
+       34.395118
       ],
       [
-       130.119984,
-       34.381628
+       130.105148,
+       34.408357
       ]
      ]
     },
@@ -1532,12 +1695,12 @@
      "type": "fire",
      "path": [
       [
-       130.158725,
-       34.456295
+       130.163087,
+       34.473382
       ],
       [
-       130.141275,
-       34.42302
+       130.140185,
+       34.442805
       ]
      ],
      "label": "broadsides"
@@ -1547,18 +1710,9 @@
     {
      "at": [
       130.119464,
-      34.412229
+      34.42302
      ],
-     "text": "Oslyabya sinks",
-     "kind": "death",
-     "conjectural": true
-    },
-    {
-     "at": [
-      130.143456,
-      34.417624
-     ],
-     "text": "Borodino blows up",
+     "text": "Oslyabya sinks, 15:10",
      "kind": "death",
      "conjectural": true
     }
@@ -1568,12 +1722,9 @@
    "id": "dusk",
    "title": "Command passes to Nebogatov",
    "time": "c. 17:30-19:30",
-   "narrative": "Four Russian battleships are lost by sunset: Knyaz Suvorov, Oslyabya, Imperator Aleksandr III and Borodino. The Japanese suffer only light damage. At 17:30 the destroyer Buyniy takes off the wounded Rozhestvensky and his staff from the burning Suvorov. Rear Admiral Nebogatov takes over and leads the survivors north towards Vladivostok, with Oryol and the older ships of his Third Squadron, harried by Japanese cruisers and the fleet astern.",
+   "narrative": "Four Russian battleships are lost by sunset: Knyaz Suvorov, Oslyabya, Imperator Aleksandr III and Borodino. The Japanese suffer only light damage. At 17:30 the destroyer Buyniy takes off the wounded Rozhestvensky and his staff from the burning Suvorov. At 18:03 Tōgō's battleships catch the Russian main body again as it heads north. Imperator Aleksandr III sinks at 19:03. A direct hit by the battleship Fuji on Borodino's magazines makes her explode, trapping all but one of her crew; a huge explosion is seen in her stern at 19:04, and she sinks at 19:30. In the evening Rear Admiral Nebogatov, whose Third Squadron ships have survived because the Japanese concentrated on the Second, takes over command.",
    "positions": {
     "r-div1": {
-     "state": "sunk"
-    },
-    "r-div2": {
      "state": "sunk"
     },
     "r-oryol": {
@@ -1631,10 +1782,10 @@
     },
     "j-cruisers": {
      "at": [
-      130.188171,
-      34.472483
+      130.084565,
+      34.43651
      ],
-     "facing": 23,
+     "facing": 60,
      "state": "engaged"
     },
     "j-dd": {
@@ -1658,8 +1809,8 @@
      "type": "advance",
      "path": [
       [
-       130.119984,
-       34.381628
+       130.105148,
+       34.408357
       ],
       [
        130.163087,
@@ -1714,8 +1865,8 @@
      "type": "advance",
      "path": [
       [
-       130.158725,
-       34.456295
+       130.163087,
+       34.473382
       ],
       [
        130.226341,
@@ -1728,8 +1879,8 @@
      "type": "advance",
      "path": [
       [
-       130.18332,
-       34.44891
+       130.137302,
+       34.477127
       ],
       [
        130.216115,
@@ -1742,12 +1893,12 @@
      "type": "advance",
      "path": [
       [
-       130.199076,
-       34.430215
+       130.084565,
+       34.427517
       ],
       [
-       130.188171,
-       34.472483
+       130.084565,
+       34.43651
       ]
      ]
     },
@@ -1788,6 +1939,15 @@
      ],
      "text": "Suvorov burning; Rozhestvensky taken off 17:30",
      "kind": "event"
+    },
+    {
+     "at": [
+      130.146728,
+      34.441906
+     ],
+     "text": "Borodino blows up, 19:04",
+     "kind": "death",
+     "conjectural": true
     }
    ]
   },
@@ -1795,20 +1955,28 @@
    "id": "night",
    "title": "Destroyers and torpedo boats",
    "time": "20:00-23:00",
-   "narrative": "After dark, 21 destroyers and 45 torpedo boats strike from the north, east and west and push the Russians west. Attacks continue for three hours, and collisions occur. The Russians scatter into small groups, then give away their positions when their searchlights light up the attackers. The old battleship Navarin runs onto floating mines and is torpedoed four times; only three of her 622 men survive. Sissoi Veliky is crippled, and the armoured cruisers Nakhimov and Vladimir Monomakh are badly hit.",
+   "narrative": "After dark, 21 destroyers and 45 torpedo boats strike from the north, east and west and push the Russians west. Attacks continue for three hours, and collisions occur. The Russians scatter into small groups, then give away their positions by switching on searchlights to spot the attackers. The old battleship Navarin runs onto floating mines and is torpedoed four times; only three of her 622 men survive. Sissoi Veliky is crippled by a torpedo, and the old armoured cruisers Admiral Nakhimov and Vladimir Monomakh are badly damaged.",
    "positions": {
+    "r-div2": {
+     "state": "hidden"
+    },
+    "r-rozh": {
+     "state": "hidden"
+    },
     "r-oryol": {
      "at": [
-      130.166359,
-      34.475181
+      130.117282,
+      34.45
      ],
+     "facing": 290,
      "state": "ready"
     },
     "r-div3": {
      "at": [
-      130.175084,
-      34.487771
+      130.133641,
+      34.478778
      ],
+     "facing": 280,
      "state": "ready"
     },
     "r-navarin": {
@@ -1835,43 +2003,44 @@
     },
     "r-cruisers": {
      "at": [
-      130.136913,
-      34.503959
+      130.07584,
+      34.472483
      ],
+     "facing": 280,
      "state": "ready"
     },
     "r-aux": {
      "at": [
-      130.097652,
-      34.46349
+      130.079112,
+      34.430215
      ],
+     "facing": 270,
      "state": "ready"
     },
     "r-orel": {
      "at": [
-      130.068206,
-      34.481476
+      130.062753,
+      34.43651
      ],
+     "facing": 270,
      "state": "ready"
     },
     "j-div1": {
      "at": [
-      130.259059,
-      34.503959
-     ]
+      130.215435,
+      34.557918
+     ],
+     "facing": 0
     },
     "j-div2": {
      "at": [
-      130.269965,
-      34.484174
-     ]
+      130.226341,
+      34.539932
+     ],
+     "facing": 0
     },
     "j-cruisers": {
-     "at": [
-      130.204529,
-      34.499463
-     ],
-     "state": "ready"
+     "state": "hidden"
     },
     "j-dd": {
      "at": [
@@ -1910,8 +2079,8 @@
        34.43651
       ],
       [
-       130.166359,
-       34.475181
+       130.117282,
+       34.45
       ]
      ]
     },
@@ -1924,8 +2093,8 @@
        34.475181
       ],
       [
-       130.175084,
-       34.487771
+       130.133641,
+       34.478778
       ]
      ]
     },
@@ -1938,8 +2107,8 @@
        34.455396
       ],
       [
-       130.136913,
-       34.503959
+       130.07584,
+       34.472483
       ]
      ]
     },
@@ -1952,8 +2121,8 @@
        34.424819
       ],
       [
-       130.097652,
-       34.46349
+       130.079112,
+       34.430215
       ]
      ]
     },
@@ -1966,8 +2135,8 @@
        34.427517
       ],
       [
-       130.068206,
-       34.481476
+       130.062753,
+       34.43651
       ]
      ]
     },
@@ -1980,8 +2149,8 @@
        34.458993
       ],
       [
-       130.259059,
-       34.503959
+       130.215435,
+       34.557918
       ]
      ]
     },
@@ -1994,22 +2163,8 @@
        34.439125
       ],
       [
-       130.269965,
-       34.484174
-      ]
-     ]
-    },
-    {
-     "unit": "j-cruisers",
-     "type": "advance",
-     "path": [
-      [
-       130.188171,
-       34.472483
-      ],
-      [
-       130.204529,
-       34.499463
+       130.226341,
+       34.539932
       ]
      ]
     },
@@ -2071,16 +2226,10 @@
   {
    "id": "surrender",
    "title": "Nebogatov's squadron surrenders",
-   "time": "05:23-c. 10:30, 28 May",
-   "narrative": "At 05:23 the remnant of the Russian fleet is sighted heading north-east. Tōgō's battleships surround Nebogatov's squadron south of the island called Takeshima and open fire at 12,000 metres. Outranged and slower, Nebogatov orders his four remaining battleships to surrender, and hoists the XGE signal, which the Japanese cannot at first read. Only when engines stop does Tōgō cease fire. Izumrud slips away to the south-east.",
+   "time": "05:23-10:53, 28 May",
+   "narrative": "At 05:23 the remnant of the Russian fleet is sighted heading north-east. Tōgō's battleships surround Nebogatov's squadron south of the island called Takeshima and open fire at 12,000 metres, and the cruiser Izumrud turns south-east and flees. Outranged and slower, Nebogatov orders his four remaining battleships to surrender and hoists XGE, the international surrender signal, which the Japanese have to hunt for in their code books. Only when the Russian engines stop does Tōgō cease fire.",
    "positions": {
     "r-div1": {
-     "state": "hidden"
-    },
-    "r-div2": {
-     "state": "hidden"
-    },
-    "r-rozh": {
      "state": "hidden"
     },
     "r-div3": {
@@ -2110,9 +2259,6 @@
     "j-div2": {
      "state": "hidden"
     },
-    "j-cruisers": {
-     "state": "hidden"
-    },
     "j-dd": {
      "state": "hidden"
     },
@@ -2120,9 +2266,6 @@
      "state": "hidden"
     },
     "j-tbw": {
-     "state": "hidden"
-    },
-    "j-scout": {
      "state": "hidden"
     },
     "r-neb": {
@@ -2151,10 +2294,10 @@
     },
     "j-bb": {
      "at": [
-      131.75738,
-      37.210924
+      131.825161,
+      37.233407
      ],
-     "facing": 132,
+     "facing": 162,
      "width": 90,
      "depth": 2000,
      "shape": "block",
@@ -2229,7 +2372,7 @@
    "id": "capture",
    "title": "Rozhestvensky's capture and the stragglers",
    "time": "afternoon, 28 May",
-   "narrative": "Rozhestvensky's staff has moved to the destroyer Byedoviy, which with Grozniy is heading for Vladivostok. Japanese destroyers Sazanami and Kagerō, repaired at Ulsan, meet them at 15:25. Byedoviy stops and raises a white flag, with the wounded admiral aboard. Grozniy escapes in the dusk and becomes one of only three Russian warships to reach Vladivostok. The captured admiral reaches Sasebo on 30 May under tow by the cruiser Akashi.",
+   "narrative": "Rozhestvensky's staff has moved to the destroyer Byedoviy, which with Grozniy is heading for Vladivostok. Japanese destroyers Sazanami and Kagerō, repaired at Ulsan, meet them at 15:25. Byedoviy stops and raises a white flag, with the wounded admiral aboard. Grozniy escapes in the dusk and becomes one of only three Russian warships to reach Vladivostok. On the morning of 30 May the cruiser Akashi, with Sazanami and Kagerō, brings Byedoviy into Sasebo in tow, the wounded admiral aboard.",
    "positions": {
     "r-neb": {
      "state": "hidden"
@@ -2244,6 +2387,12 @@
      "state": "hidden"
     },
     "r-izumrud": {
+     "state": "hidden"
+    },
+    "j-togo": {
+     "state": "hidden"
+    },
+    "r-nebo": {
      "state": "hidden"
     },
     "r-byed": {
@@ -2295,6 +2444,11 @@
      "shape": "block",
      "conjectural": true,
      "state": "engaged"
+    },
+    "r-rozh": {
+     "with": "r-byed",
+     "state": "captured",
+     "by": "j"
     }
    },
    "moves": [

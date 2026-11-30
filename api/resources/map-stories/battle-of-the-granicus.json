@@ -9,9 +9,9 @@
  "title": "Battle of the Granicus",
  "date_label": "May 334 BC",
  "year": -334,
- "intro": "In May 334 BC, a few weeks after crossing the Hellespont, Alexander the Great met the satraps of western Asia Minor at the Granicus, today the Biga River, in north-western Anatolia. The Persians had chosen to hold the east bank with their cavalry in front and Greek mercenary infantry in the rear. Against Parmenion's advice, Alexander attacked the same afternoon. After a failed first crossing by Amyntas, he led the Companion cavalry against the Persian left, broke the cavalry and then destroyed the mercenaries. The victory opened Asia Minor to him at the cost of very few men.",
- "outcome": "Decisive Macedonian victory; Persian cavalry broke and the Greek mercenaries were cut down, opening western Asia Minor.",
- "uncertainty": "The exact ford is disputed; Hammond's site between Gumuscay and Cesmealti is used. The river may have run differently then. Every frontage, the depth of the lines and the position of the mercenary ridge are reconstructed. Persian numbers vary widely between sources: Arrian says about 20,000 cavalry and as many infantry, Diodorus 10,000 horse, and modern estimates go as low as 14,000 to 15,000 men. Alexander's approach to the bank, and whether the first crossing was a feint, a failure or a later-hidden defeat, is argued by modern historians.",
+ "intro": "In May 334 BC, after crossing the Hellespont in the spring, Alexander the Great met the army of the Persian satraps of Asia Minor at the Granicus, today the Biga River, in north-western Anatolia. The Persians had chosen to hold the east bank with their cavalry in front and Greek mercenary infantry in the rear. Rejecting, in Arrian's account, Parmenion's advice to wait for dawn, Alexander attacked the same afternoon. After a failed first crossing by Amyntas, he led the Companion cavalry against the Persian left, broke the cavalry and then destroyed the mercenaries. The victory opened Asia Minor to him at the cost of very few men.",
+ "outcome": "Macedonian victory; Persian cavalry broke and the Greek mercenaries were cut down, opening western Asia Minor.",
+ "uncertainty": "The exact ford is disputed. It was traditionally placed above the confluence of the river that runs through Gümüşçay with the Biga, or further downstream. N. G. L. Hammond places it between Gümüşçay and Çeşmealtı, because the only candidate for the long ridge where the mercenaries stood lies there, and thinks the river may then have run further east in its valley. The stretch of river where the armies stand is itself a reconstruction near Çeşmealtı, not Hammond's exact site. Every frontage, the depth of the lines and the position of the mercenary ridge are reconstructed. Persian numbers vary widely: Arrian gives 20,000 cavalry and almost 20,000 infantry, Diodorus 10,000 cavalry and 100,000 infantry, Justin 600,000 in all; Hammond accepts Arrian's figures, while A. M. Devine suggests 14,000 to 15,000 men. Alexander's approach to the bank, and whether the first crossing was a ruse or a failure, is argued by modern historians. Diodorus has Alexander cross unopposed at dawn the next day; other historians dismiss his account in favour of Arrian's and Plutarch's.",
  "sources": [
   {
    "title": "Battle of the Granicus - Wikipedia",
@@ -41,7 +41,7 @@
     }
    ],
    "strength": "c. 18,100 (12,000 heavy foot, 1,000 light foot, 5,100 horse)",
-   "losses": "c. 115"
+   "losses": "115 killed (Arrian)"
   },
   {
    "id": "p",
@@ -68,8 +68,8 @@
      "role": "Hyrcanian cavalry, killed"
     }
    ],
-   "strength": "14,000 to 40,000 (disputed)",
-   "losses": "5,000 to 6,000"
+   "strength": "14,000 to 15,000 (Devine); 20,000 horse and almost 20,000 foot (Arrian)",
+   "losses": "5,000 to 6,000 killed or captured (Devine)"
   }
  ],
  "units": [
@@ -78,7 +78,7 @@
    "side": "m",
    "kind": "heavy_cavalry",
    "label": "Companions",
-   "strength": "c. 1,600"
+   "strength": "7 of 8 squadrons (1,800 in all)"
   },
   {
    "id": "m-agrianians",
@@ -218,91 +218,87 @@
   {
    "id": "granicus",
    "kind": "river",
-   "label": "Granicus (Biga Cayi)",
+   "label": "Granicus (Biga River, modern course)",
    "line": [
     [
-     27.32751,
-     40.21397
+     27.27046,
+     40.30699
     ],
     [
-     27.32936,
-     40.21491
+     27.27232,
+     40.30808
     ],
     [
-     27.3302,
-     40.21607
+     27.2767,
+     40.30988
     ],
     [
-     27.32901,
-     40.21845
+     27.27798,
+     40.31085
     ],
     [
-     27.32796,
-     40.22407
+     27.27892,
+     40.31341
     ],
     [
-     27.32592,
-     40.2278
+     27.28005,
+     40.31495
     ],
     [
-     27.32365,
-     40.22944
+     27.28028,
+     40.31887
     ],
     [
-     27.32464,
-     40.23228
+     27.28054,
+     40.31967
     ],
     [
-     27.32647,
-     40.23669
+     27.28122,
+     40.32046
     ],
     [
-     27.32612,
-     40.24167
+     27.28374,
+     40.32138
     ],
     [
-     27.32272,
-     40.24393
+     27.28508,
+     40.32217
     ],
     [
-     27.31957,
-     40.24723
+     27.28628,
+     40.32685
     ],
     [
-     27.31397,
-     40.2473
+     27.28854,
+     40.32914
     ],
     [
-     27.31253,
-     40.25053
+     27.28926,
+     40.33156
     ],
     [
-     27.30944,
-     40.2521
+     27.28921,
+     40.33228
     ],
     [
-     27.3037,
-     40.25272
+     27.29,
+     40.33327
     ],
     [
-     27.30025,
-     40.25588
+     27.29037,
+     40.33432
     ],
     [
-     27.29236,
-     40.26226
+     27.28972,
+     40.33817
     ],
     [
-     27.28852,
-     40.26733
+     27.2922,
+     40.3412
     ],
     [
-     27.28788,
-     40.27085
-    ],
-    [
-     27.28893,
-     40.2731
+     27.29337,
+     40.34489
     ]
    ]
   },
@@ -313,24 +309,24 @@
    "conjectural": true,
    "line": [
     [
-     27.27468,
-     40.243223
+     27.272522,
+     40.307857
     ],
     [
-     27.28576,
-     40.254865
+     27.280923,
+     40.319624
     ],
     [
-     27.292686,
-     40.262141
+     27.286603,
+     40.326739
     ],
     [
-     27.299614,
-     40.269416
+     27.290603,
+     40.335018
     ],
     [
-     27.306543,
-     40.276691
+     27.293251,
+     40.343365
     ]
    ]
   },
@@ -341,26 +337,26 @@
    "conjectural": true,
    "line": [
     [
-     27.291123,
-     40.253003
+     27.285999,
+     40.317484
     ],
     [
-     27.297739,
-     40.25934
+     27.292314,
+     40.324801
     ],
     [
-     27.303593,
-     40.266099
+     27.296408,
+     40.333651
     ]
    ]
   },
   {
    "id": "ford",
    "kind": "site",
-   "label": "Likely ford (Hammond)",
+   "label": "Ford (conjectural)",
    "at": [
-    27.285474,
-    40.255024
+    27.28062,
+    40.319763
    ],
    "conjectural": true
   },
@@ -372,85 +368,94 @@
     27.2805,
     40.28306
    ]
+  },
+  {
+   "id": "cesmealti",
+   "kind": "village",
+   "label": "Cesmealti",
+   "at": [
+    27.30966,
+    40.31522
+   ]
   }
  ],
  "steps": [
   {
    "id": "persians-on-the-bank",
    "title": "The Persians hold the east bank",
-   "time": "Late May 334 BC",
-   "narrative": "After their council at Zeleia the satraps led their army down to the Granicus and drew it up on the far, eastern bank. Their cavalry stood in a long line along the top of the bank, with Memnon and Arsames on the left, Arsites and Spithridates beside them, then the centre, and Median, Rheomithres' and Bactrian horse on the right. The Greek mercenaries under Omares waited well behind on rising ground. Arrian's figures for the Persians are probably inflated; modern estimates are far lower.",
+   "time": "May 334 BC",
+   "narrative": "After their council at Zeleia the satraps led their army down to the Granicus and drew it up on the far, eastern bank. Their cavalry stood in a long line along the top of the bank, with Memnon and Arsames on the left, Arsites and Spithridates beside them, then the centre, and Median, Rheomithres' and Bactrian horse on the right. The Greek mercenaries under Omares waited well behind on rising ground. Arrian gives them 20,000 cavalry and almost 20,000 infantry, all Greek mercenaries. Hammond accepts his figures; Devine and Nawotka think Diodorus' 10,000 cavalry more plausible.",
    "positions": {
     "p-left": {
      "at": [
-      27.280601,
-      40.248833
+      27.279465,
+      40.312579
      ],
-     "facing": 306,
+     "facing": 289,
      "width": 600,
      "depth": 40,
      "state": "ready"
     },
     "p-paphlagon": {
      "at": [
-      27.284063,
-      40.252471
+      27.280993,
+      40.317007
      ],
-     "facing": 306,
+     "facing": 289,
      "width": 400,
      "depth": 40
     },
     "p-hyrcanian": {
      "at": [
-      27.286833,
-      40.255382
+      27.281934,
+      40.320085
      ],
-     "facing": 306,
+     "facing": 289,
      "width": 400,
      "depth": 40
     },
     "p-centre": {
      "at": [
-      27.291682,
-      40.260475
+      27.286622,
+      40.324911
      ],
-     "facing": 306,
+     "facing": 289,
      "width": 1000,
      "depth": 40
     },
     "p-median": {
      "at": [
-      27.296184,
-      40.265204
+      27.289663,
+      40.33009
      ],
-     "facing": 306,
+     "facing": 289,
      "width": 300,
      "depth": 40
     },
     "p-rheomithres": {
      "at": [
-      27.298609,
-      40.26775
+      27.290813,
+      40.333169
      ],
-     "facing": 306,
+     "facing": 289,
      "width": 400,
      "depth": 40
     },
     "p-bactrian": {
      "at": [
-      27.301381,
-      40.27066
+      27.290772,
+      40.336792
      ],
-     "facing": 306,
+     "facing": 289,
      "width": 400,
      "depth": 40
     },
     "p-mercenaries": {
      "at": [
-      27.297167,
-      40.259657
+      27.291668,
+      40.32502
      ],
-     "facing": 306,
+     "facing": 289,
      "width": 800,
      "depth": 40,
      "conjectural": true
@@ -467,14 +472,14 @@
    "id": "alexander-arrives",
    "title": "Alexander reaches the river",
    "time": "Afternoon",
-   "narrative": "Marching from Lampsacus with about 18,000 men, Alexander learned from his scouts that the Persians were waiting at the river and formed his army for battle as he came on. Parmenion, according to Arrian, urged him to camp on the west bank and cross unopposed at dawn, since a crossing in the face of the enemy would break up the line. Alexander refused and ordered the attack at once. Scholars suspect that this dialogue between cautious Parmenion and bold Alexander is a literary device.",
+   "narrative": "Coming on past Lampsacus, Colonae and Hermotus with an army that fielded 18,100 men in the battle, Alexander learned from his scouts that the Persians were waiting at the river and formed his army for battle as he came on. Parmenion, according to Arrian, urged him to camp on the west bank and cross unopposed at dawn, since a crossing in the face of the enemy would break up the line. Alexander refused and ordered the attack at once. Scholars suspect that this dialogue between cautious Parmenion and bold Alexander is a literary device.",
    "positions": {
     "m-column": {
      "at": [
-      27.252129,
-      40.249058
+      27.24997,
+      40.322727
      ],
-     "facing": 126,
+     "facing": 109,
      "width": 300,
      "depth": 300,
      "state": "ready",
@@ -490,12 +495,12 @@
      "type": "march",
      "path": [
       [
-       27.208568,
-       40.247642
+       27.190991,
+       40.322712
       ],
       [
-       27.252129,
-       40.249058
+       27.24997,
+       40.322727
       ]
      ],
      "label": "From Lampsacus"
@@ -506,109 +511,109 @@
    "id": "macedonian-deployment",
    "title": "The Macedonian line forms",
    "time": "Afternoon",
-   "narrative": "Alexander took the right wing himself, with seven squadrons of Companion cavalry, archers and Agrianian javelin-men under Philotas. Next came Amyntas son of Arrhabaeus with the scouts, the Paeonians and Socrates' squadron, then the hypaspists and the six battalions of the Foot Companions. Parmenion commanded the left: Thracian, allied Greek and Thessalian horse. The Persians, seeing Alexander opposite their left, moved more cavalry across to strengthen it.",
+   "narrative": "Alexander took the right wing himself, with seven squadrons of Companion cavalry, archers and Agrianian javelin-men under Philotas. Next came Amyntas son of Arrhabaeus with the scouts, the Paeonians and Socrates' squadron, then the hypaspists and the six battalions of the Foot Companions. Parmenion commanded the left: the Foot Companion battalions of Philip and Meleager, and the Thracian, allied Greek and Thessalian horse. The Persians, seeing Alexander opposite their left, moved more cavalry across to strengthen it.",
    "positions": {
     "m-column": {
      "state": "hidden"
     },
     "m-companions": {
      "at": [
-      27.279101,
-      40.250777
+      27.277305,
+      40.314089
      ],
-     "facing": 126,
+     "facing": 109,
      "width": 700,
      "depth": 45
     },
     "m-agrianians": {
      "at": [
-      27.279482,
-      40.250565
+      27.277756,
+      40.313984
      ],
-     "facing": 126,
+     "facing": 109,
      "width": 700,
      "depth": 10,
      "shape": "line"
     },
     "m-vanguard": {
      "at": [
-      27.283949,
-      40.25587
+      27.279002,
+      40.320504
      ],
-     "facing": 126,
+     "facing": 109,
      "width": 400,
      "depth": 40
     },
     "m-hypaspists": {
      "at": [
-      27.286719,
-      40.258781
+      27.282385,
+      40.323154
      ],
-     "facing": 126,
+     "facing": 109,
      "width": 300,
      "depth": 14
     },
     "m-phalanx-r": {
      "at": [
-      27.289143,
-      40.261327
+      27.283888,
+      40.325003
      ],
-     "facing": 126,
+     "facing": 109,
      "width": 400,
      "depth": 14
     },
     "m-phalanx-l": {
      "at": [
-      27.291982,
-      40.26431
+      27.285707,
+      40.328611
      ],
-     "facing": 126,
+     "facing": 109,
      "width": 400,
      "depth": 14
     },
     "m-thracians": {
      "at": [
-      27.294476,
-      40.266929
+      27.287286,
+      40.331391
      ],
-     "facing": 126,
+     "facing": 109,
      "width": 300,
      "depth": 40
     },
     "m-allied-horse": {
      "at": [
-      27.296763,
-      40.26933
+      27.288279,
+      40.333879
      ],
-     "facing": 126,
+     "facing": 109,
      "width": 300,
      "depth": 40
     },
     "m-thessalians": {
      "at": [
-      27.299534,
-      40.27224
+      27.287994,
+      40.337424
      ],
-     "facing": 126,
+     "facing": 109,
      "width": 450,
      "depth": 40
     },
     "m-alexander": {
      "at": [
-      27.277299,
-      40.250108
+      27.276001,
+      40.313336
      ]
     },
     "m-parmenion": {
      "at": [
-      27.293194,
-      40.267418
+      27.285914,
+      40.331608
      ]
     },
     "p-centre": {
      "at": [
-      27.290989,
-      40.259747
+      27.286391,
+      40.324014
      ],
      "width": 800,
      "conjectural": true
@@ -623,12 +628,12 @@
      "type": "advance",
      "path": [
       [
-       27.252129,
-       40.249058
+       27.24997,
+       40.322727
       ],
       [
-       27.277299,
-       40.250108
+       27.276001,
+       40.313336
       ]
      ]
     },
@@ -637,12 +642,12 @@
      "type": "march",
      "path": [
       [
-       27.291682,
-       40.260475
+       27.286622,
+       40.324911
       ],
       [
-       27.290989,
-       40.259747
+       27.286391,
+       40.324014
       ]
      ]
     }
@@ -651,13 +656,13 @@
   {
    "id": "amyntas-attacks",
    "title": "Amyntas goes in first",
-   "time": "Early afternoon",
-   "narrative": "The first blow came from Amyntas with Socrates' squadron, now led by Ptolemy son of Philip, the Paeonians, the scouts and a body of foot. They entered the stream toward the Persian left and met volleys of javelins from the high bank. Outnumbered and fighting uphill against horsemen who stood above them, they could not get ashore.",
+   "time": "Afternoon",
+   "narrative": "The first blow came from Amyntas with Socrates' squadron, now led by Ptolemy son of Philip, the Paeonians, the scouts and a body of foot. They entered the stream toward the Persian left and met volleys of javelins from the high bank. Severely outnumbered, and attacking an enemy who held the higher ground at the top of the bank, they were at a disadvantage.",
    "positions": {
     "m-vanguard": {
      "at": [
-      27.279873,
-      40.24868
+      27.278864,
+      40.312272
      ],
      "state": "engaged"
     },
@@ -674,12 +679,12 @@
      "type": "attack",
      "path": [
       [
-       27.283949,
-       40.25587
+       27.279002,
+       40.320504
       ],
       [
-       27.279873,
-       40.24868
+       27.278864,
+       40.312272
       ]
      ]
     }
@@ -687,8 +692,8 @@
    "notes": [
     {
      "at": [
-      27.281007,
-      40.24972
+      27.279561,
+      40.313564
      ],
      "text": "Javelins from the bank",
      "kind": "clash"
@@ -698,26 +703,26 @@
   {
    "id": "amyntas-repulsed",
    "title": "The vanguard falls back",
-   "time": "Early afternoon",
-   "narrative": "Amyntas' men took losses and pulled back toward Alexander. Some modern writers, among them Devine, think the failure was a deliberate lure: Persian horse that followed the retreat into the river would break their own formation and expose themselves to the second blow. Peter Green offers a different reading in which the first crossing was a real defeat later covered up, but Arrian's account is the one followed here.",
+   "time": "Afternoon",
+   "narrative": "Amyntas' men took losses and pulled back toward Alexander. A. M. Devine thinks the failure was a deliberate lure: Persian horse that followed the retreat into the river would break their own formation and expose themselves to the second blow. Peter Green argued in 1974 that the first crossing was a real defeat, after which Alexander crossed elsewhere by night and fought at dawn, and that the setback was later covered up; in the preface to a 2013 reprint he wrote that he no longer found his theory convincing.",
    "positions": {
     "m-vanguard": {
      "at": [
-      27.278805,
-      40.252608
+      27.276544,
+      40.315503
      ],
      "state": "wavering"
     },
     "p-left": {
      "at": [
-      27.279778,
-      40.248733
+      27.278758,
+      40.312311
      ]
     },
     "p-paphlagon": {
      "at": [
-      27.283777,
-      40.25263
+      27.280643,
+      40.317045
      ]
     }
    },
@@ -727,12 +732,12 @@
      "type": "retreat",
      "path": [
       [
-       27.279873,
-       40.24868
+       27.278864,
+       40.312272
       ],
       [
-       27.278805,
-       40.252608
+       27.276544,
+       40.315503
       ]
      ]
     },
@@ -741,12 +746,12 @@
      "type": "advance",
      "path": [
       [
-       27.280601,
-       40.248833
+       27.279465,
+       40.312579
       ],
       [
-       27.279778,
-       40.248733
+       27.278758,
+       40.312311
       ]
      ]
     },
@@ -755,12 +760,12 @@
      "type": "advance",
      "path": [
       [
-       27.284063,
-       40.252471
+       27.280993,
+       40.317007
       ],
       [
-       27.283777,
-       40.25263
+       27.280643,
+       40.317045
       ]
      ]
     }
@@ -769,48 +774,48 @@
   {
    "id": "alexander-charges",
    "title": "Alexander leads the Companions",
-   "time": "Early afternoon",
-   "narrative": "Alexander now led the Companions into the river, calling on them to follow, and struck the Persian left. Scholars disagree about his approach: Fuller and Bosworth have him moving obliquely downstream toward the centre, Badian straight at the massed left, Hammond slanting upstream to keep his line even. All agree that he crossed with the cavalry on a front matching the Persian one, with light infantry interspersed among the horse.",
+   "time": "Afternoon",
+   "narrative": "As Amyntas' men fell back, Alexander attacked with the remaining Companion cavalry of the right wing. Historians read Arrian's description differently: Fuller and Bosworth have him move diagonally downstream toward the Persian centre; Badian has him go more or less straight at the cavalry massed on the Persian left, widening his front in the riverbed to match theirs; Hammond has him edge upstream so that his men crossed in line. In Arrian's account light infantry fought interspersed with the horse.",
    "positions": {
     "m-companions": {
      "at": [
-      27.279934,
-      40.249203
+      27.278705,
+      40.312825
      ],
      "state": "engaged",
      "width": 800
     },
     "m-agrianians": {
      "at": [
-      27.28022,
-      40.249044
+      27.279031,
+      40.31272
      ],
      "state": "engaged",
      "width": 800
     },
     "m-alexander": {
      "at": [
-      27.279778,
-      40.248733
+      27.278758,
+      40.312311
      ]
     },
     "m-vanguard": {
      "at": [
-      27.282443,
-      40.25337
+      27.279008,
+      40.31722
      ],
      "state": "ready"
     },
     "p-memnon": {
      "at": [
-      27.279968,
-      40.248628
+      27.27897,
+      40.312232
      ]
     },
     "p-hyrcanian": {
      "at": [
-      27.282678,
-      40.251016
+      27.280874,
+      40.315146
      ],
      "state": "engaged"
     }
@@ -821,12 +826,12 @@
      "type": "charge",
      "path": [
       [
-       27.279101,
-       40.250777
+       27.277305,
+       40.314089
       ],
       [
-       27.279934,
-       40.249203
+       27.278705,
+       40.312825
       ]
      ]
     },
@@ -835,12 +840,12 @@
      "type": "charge",
      "path": [
       [
-       27.279482,
-       40.250565
+       27.277756,
+       40.313984
       ],
       [
-       27.28022,
-       40.249044
+       27.279031,
+       40.31272
       ]
      ]
     },
@@ -849,12 +854,12 @@
      "type": "advance",
      "path": [
       [
-       27.278805,
-       40.252608
+       27.276544,
+       40.315503
       ],
       [
-       27.282443,
-       40.25337
+       27.279008,
+       40.31722
       ]
      ]
     },
@@ -863,12 +868,12 @@
      "type": "advance",
      "path": [
       [
-       27.286833,
-       40.255382
+       27.281934,
+       40.320085
       ],
       [
-       27.282678,
-       40.251016
+       27.280874,
+       40.315146
       ]
      ]
     }
@@ -877,39 +882,39 @@
   {
    "id": "fight-on-the-bank",
    "title": "The fight on the bank",
-   "time": "Mid afternoon",
-   "narrative": "On the far bank a hard cavalry melee began around Alexander. The Macedonian cornel lance outreached the Persian javelin and sword. Alexander broke his spear and took another from Demaratus of Corinth, then killed Mithridates, Darius' son-in-law, with a thrust to the face. Rhosaces cut at his helmet and Spithridates raised a sword behind him, until Cleitus the Black cut off the arm. Meanwhile more Macedonian horse reached the bank.",
+   "time": "Afternoon",
+   "narrative": "On the far bank a hard cavalry melee began around Alexander. The Macedonian lance, the xyston, proved more effective in the melee than the Persian javelin. Alexander broke his lance and was given another by Demaratus of Corinth, then killed Mithridates, Darius' son-in-law, with a thrust to the face. Rhosaces struck his helmet with a sword, but the helmet held and Alexander killed him with a thrust to the chest. As Spithridates was about to strike him from behind, Cleitus the Black cut off his sword arm. By then the other Macedonian cavalry had won a foothold on the bank and joined him.",
    "positions": {
     "m-companions": {
      "at": [
-      27.281078,
-      40.248569
+      27.280008,
+      40.312404
      ]
     },
     "m-agrianians": {
      "at": [
-      27.281364,
-      40.24841
+      27.280334,
+      40.312298
      ]
     },
     "m-vanguard": {
      "at": [
-      27.2846,
-      40.252729
+      27.281254,
+      40.317434
      ],
      "state": "engaged"
     },
     "p-left": {
      "at": [
-      27.280861,
-      40.247577
+      27.280156,
+      40.311237
      ],
      "state": "wavering"
     },
     "p-hyrcanian": {
      "at": [
-      27.282964,
-      40.250857
+      27.281219,
+      40.315085
      ]
     }
    },
@@ -919,12 +924,12 @@
      "type": "attack",
      "path": [
       [
-       27.282443,
-       40.25337
+       27.279008,
+       40.31722
       ],
       [
-       27.2846,
-       40.252729
+       27.281254,
+       40.317434
       ]
      ]
     }
@@ -932,16 +937,16 @@
    "notes": [
     {
      "at": [
-      27.280315,
-      40.248992
+      27.27914,
+      40.312685
      ],
      "text": "Alexander kills Mithridates",
      "kind": "death"
     },
     {
      "at": [
-      27.279848,
-      40.247583
+      27.279247,
+      40.31107
      ],
      "text": "Cleitus saves the king",
      "kind": "event"
@@ -951,55 +956,55 @@
   {
    "id": "centre-breaks",
    "title": "The centre gives way",
-   "time": "Mid afternoon",
-   "narrative": "With the Persian left pushed back, the rest of the Macedonian line crossed. Hypaspists, the Foot Companions and Parmenion's horse waded the stream and came up the bank against the Persian centre, where Plutarch has the infantry engaging. The Persian cavalry, already unsettled, was pressed from the flank by Alexander's men and broke in the centre.",
+   "time": "Afternoon",
+   "narrative": "The Macedonian cavalry, with the light infantry among them, forced the Persian horse back, beginning on the Persian left where Alexander was fighting; then the Persian centre broke. In Plutarch's version the Foot Companions crossed while the cavalry fight went on and engaged the Persian infantry, which he places in the front line beside the cavalry.",
    "positions": {
     "m-hypaspists": {
      "at": [
-      27.289102,
-      40.257459
+      27.28519,
+      40.321228
      ],
      "state": "engaged"
     },
     "m-phalanx-r": {
      "at": [
-      27.291526,
-      40.260005
+      27.286736,
+      40.324421
      ],
      "state": "engaged"
     },
     "m-phalanx-l": {
      "at": [
-      27.294366,
-      40.262988
+      27.28838,
+      40.327661
      ],
      "state": "engaged"
     },
     "m-thracians": {
      "at": [
-      27.29686,
-      40.265607
+      27.290074,
+      40.330659
      ],
      "state": "engaged"
     },
     "m-allied-horse": {
      "at": [
-      27.299147,
-      40.268008
+      27.291207,
+      40.333605
      ],
      "state": "engaged"
     },
     "m-thessalians": {
      "at": [
-      27.301918,
-      40.270918
+      27.290927,
+      40.337189
      ],
      "state": "engaged"
     },
     "p-centre": {
      "at": [
-      27.291657,
-      40.259377
+      27.287185,
+      40.32384
      ],
      "state": "wavering"
     },
@@ -1019,12 +1024,12 @@
      "type": "advance",
      "path": [
       [
-       27.286719,
-       40.258781
+       27.282385,
+       40.323154
       ],
       [
-       27.289102,
-       40.257459
+       27.28519,
+       40.321228
       ]
      ]
     },
@@ -1033,12 +1038,12 @@
      "type": "advance",
      "path": [
       [
-       27.289143,
-       40.261327
+       27.283888,
+       40.325003
       ],
       [
-       27.291526,
-       40.260005
+       27.286736,
+       40.324421
       ]
      ]
     },
@@ -1047,12 +1052,12 @@
      "type": "advance",
      "path": [
       [
-       27.291982,
-       40.26431
+       27.285707,
+       40.328611
       ],
       [
-       27.294366,
-       40.262988
+       27.28838,
+       40.327661
       ]
      ]
     },
@@ -1061,12 +1066,12 @@
      "type": "advance",
      "path": [
       [
-       27.294476,
-       40.266929
+       27.287286,
+       40.331391
       ],
       [
-       27.29686,
-       40.265607
+       27.290074,
+       40.330659
       ]
      ]
     },
@@ -1075,12 +1080,12 @@
      "type": "advance",
      "path": [
       [
-       27.296763,
-       40.26933
+       27.288279,
+       40.333879
       ],
       [
-       27.299147,
-       40.268008
+       27.291207,
+       40.333605
       ]
      ]
     },
@@ -1089,12 +1094,12 @@
      "type": "advance",
      "path": [
       [
-       27.299534,
-       40.27224
+       27.287994,
+       40.337424
       ],
       [
-       27.301918,
-       40.270918
+       27.290927,
+       40.337189
       ]
      ]
     }
@@ -1103,118 +1108,118 @@
   {
    "id": "persian-flight",
    "title": "The Persian horse flees",
-   "time": "Late afternoon",
-   "narrative": "Once the centre broke, the horsemen on both wings turned and fled eastward. Alexander did not pursue far. Among the Persian leaders, Spithridates, Niphates, Petenes, Mithrobuzanes, Arbupales and Pharnaces are listed as killed. The cavalry on both wings fled. The way was open to the mercenary infantry, which had not moved.",
+   "time": "Afternoon",
+   "narrative": "Once the centre broke, the Persian cavalry on both wings fled. Alexander did not pursue far. Many Persian leaders fell: besides Mithridates, Rhosaces and Spithridates, Arrian names Niphates, Petenes, Mithrobuzanes, Arbupales, Pharnaces and Omares. Arsites escaped into Phrygia. The Greek mercenary infantry had mostly not moved.",
    "positions": {
     "p-left": {
      "at": [
-      27.286263,
-      40.239022
+      27.281285,
+      40.30055
      ],
      "state": "routed"
     },
     "p-paphlagon": {
      "at": [
-      27.290679,
-      40.242132
+      27.290881,
+      40.306888
      ],
      "state": "routed"
     },
     "p-hyrcanian": {
      "at": [
-      27.292496,
-      40.245571
+      27.292711,
+      40.313062
      ],
      "state": "routed"
     },
     "p-centre": {
      "at": [
-      27.300853,
-      40.252054
+      27.297645,
+      40.316455
      ],
      "state": "routed"
     },
     "p-median": {
      "at": [
-      27.307781,
-      40.25933
+      27.302874,
+      40.326901
      ],
      "state": "routed"
     },
     "p-rheomithres": {
      "at": [
-      27.310553,
-      40.26224
+      27.304973,
+      40.332964
      ],
      "state": "routed"
     },
     "p-bactrian": {
      "at": [
-      27.314711,
-      40.266605
+      27.304428,
+      40.33529
      ],
      "state": "routed"
     },
     "m-companions": {
      "at": [
-      27.282863,
-      40.246467
+      27.282343,
+      40.31035
      ],
      "state": "ready"
     },
     "m-agrianians": {
      "at": [
-      27.282387,
-      40.246732
+      27.281822,
+      40.310562
      ],
      "state": "ready"
     },
     "m-vanguard": {
      "at": [
-      27.287079,
-      40.251355
+      27.28429,
+      40.317108
      ],
      "state": "ready"
     },
     "m-hypaspists": {
      "at": [
-      27.290723,
-      40.256561
+      27.28668,
+      40.320205
      ],
      "state": "ready"
     },
     "m-phalanx-r": {
      "at": [
-      27.293147,
-      40.259107
+      27.288673,
+      40.324026
      ],
      "state": "ready"
     },
     "m-phalanx-l": {
      "at": [
-      27.295987,
-      40.26209
+      27.290197,
+      40.327014
      ],
      "state": "ready"
     },
     "m-thracians": {
      "at": [
-      27.298481,
-      40.264709
+      27.291971,
+      40.330162
      ],
      "state": "ready"
     },
     "m-allied-horse": {
      "at": [
-      27.300768,
-      40.26711
+      27.293197,
+      40.333418
      ],
      "state": "ready"
     },
     "m-thessalians": {
      "at": [
-      27.303539,
-      40.27002
+      27.292922,
+      40.337029
      ],
      "state": "ready"
     }
@@ -1225,12 +1230,12 @@
      "type": "rout",
      "path": [
       [
-       27.280861,
-       40.247577
+       27.280156,
+       40.311237
       ],
       [
-       27.286263,
-       40.239022
+       27.281285,
+       40.30055
       ]
      ]
     },
@@ -1239,12 +1244,12 @@
      "type": "rout",
      "path": [
       [
-       27.283777,
-       40.25263
+       27.280643,
+       40.317045
       ],
       [
-       27.290679,
-       40.242132
+       27.290881,
+       40.306888
       ]
      ]
     },
@@ -1253,12 +1258,12 @@
      "type": "rout",
      "path": [
       [
-       27.282964,
-       40.250857
+       27.281219,
+       40.315085
       ],
       [
-       27.292496,
-       40.245571
+       27.292711,
+       40.313062
       ]
      ]
     },
@@ -1267,12 +1272,12 @@
      "type": "rout",
      "path": [
       [
-       27.291657,
-       40.259377
+       27.287185,
+       40.32384
       ],
       [
-       27.300853,
-       40.252054
+       27.297645,
+       40.316455
       ]
      ]
     },
@@ -1281,12 +1286,12 @@
      "type": "rout",
      "path": [
       [
-       27.296184,
-       40.265204
+       27.289663,
+       40.33009
       ],
       [
-       27.307781,
-       40.25933
+       27.302874,
+       40.326901
       ]
      ]
     },
@@ -1295,12 +1300,12 @@
      "type": "rout",
      "path": [
       [
-       27.298609,
-       40.26775
+       27.290813,
+       40.333169
       ],
       [
-       27.310553,
-       40.26224
+       27.304973,
+       40.332964
       ]
      ]
     },
@@ -1309,12 +1314,12 @@
      "type": "rout",
      "path": [
       [
-       27.301381,
-       40.27066
+       27.290772,
+       40.336792
       ],
       [
-       27.314711,
-       40.266605
+       27.304428,
+       40.33529
       ]
      ]
     },
@@ -1323,12 +1328,12 @@
      "type": "pursuit",
      "path": [
       [
-       27.281078,
-       40.248569
+       27.280008,
+       40.312404
       ],
       [
-       27.282863,
-       40.246467
+       27.282343,
+       40.31035
       ]
      ]
     },
@@ -1337,12 +1342,12 @@
      "type": "pursuit",
      "path": [
       [
-       27.281364,
-       40.24841
+       27.280334,
+       40.312298
       ],
       [
-       27.282387,
-       40.246732
+       27.281822,
+       40.310562
       ]
      ]
     },
@@ -1351,12 +1356,12 @@
      "type": "pursuit",
      "path": [
       [
-       27.2846,
-       40.252729
+       27.281254,
+       40.317434
       ],
       [
-       27.287079,
-       40.251355
+       27.28429,
+       40.317108
       ]
      ]
     }
@@ -1365,53 +1370,53 @@
   {
    "id": "mercenaries-destroyed",
    "title": "The mercenaries are surrounded",
-   "time": "Late afternoon",
-   "narrative": "Alexander turned on the Greek mercenaries, who had stayed where they were, stunned by the sudden collapse. The Foot Companions attacked them from the front while the cavalry rode round and hit them from every side. Arrian says nearly all died, only a few escaping; about two thousand were taken prisoner.",
+   "time": "Afternoon",
+   "narrative": "Alexander turned on the Greek mercenaries, who had mostly stayed at their first position and were surprised by the turn of events. The Foot Companions attacked them from the front and the cavalry from every other side. They were soon beaten and only a few escaped; Arrian gives 2,000 taken prisoner. In Plutarch's version they fell back to higher ground and asked for terms, which Alexander refused, and they fought hard enough to cause most of the Macedonian losses.",
    "positions": {
     "m-phalanx-r": {
      "at": [
-      27.294672,
-      40.258261
+      27.290496,
+      40.323653
      ],
      "state": "engaged"
     },
     "m-phalanx-l": {
      "at": [
-      27.297512,
-      40.261244
+      27.291908,
+      40.326406
      ],
      "state": "engaged"
     },
     "m-hypaspists": {
      "at": [
-      27.292248,
-      40.255715
+      27.288082,
+      40.319242
      ],
      "state": "engaged"
     },
     "m-companions": {
      "at": [
-      27.294701,
-      40.253242
+      27.289574,
+      40.316414
      ],
-     "facing": 270,
+     "facing": 11,
      "state": "engaged",
      "width": 500
     },
     "m-thessalians": {
      "at": [
-      27.304616,
-      40.26442
+      27.298154,
+      40.332282
      ],
-     "facing": 270,
+     "facing": 214,
      "state": "engaged"
     },
     "m-thracians": {
      "at": [
-      27.303491,
-      40.261709
+      27.297886,
+      40.328285
      ],
-     "facing": 270,
+     "facing": 236,
      "state": "engaged"
     },
     "p-mercenaries": {
@@ -1424,12 +1429,12 @@
      "type": "attack",
      "path": [
       [
-       27.293147,
-       40.259107
+       27.288673,
+       40.324026
       ],
       [
-       27.294672,
-       40.258261
+       27.290496,
+       40.323653
       ]
      ]
     },
@@ -1438,12 +1443,12 @@
      "type": "attack",
      "path": [
       [
-       27.295987,
-       40.26209
+       27.290197,
+       40.327014
       ],
       [
-       27.297512,
-       40.261244
+       27.291908,
+       40.326406
       ]
      ]
     },
@@ -1452,12 +1457,12 @@
      "type": "attack",
      "path": [
       [
-       27.290723,
-       40.256561
+       27.28668,
+       40.320205
       ],
       [
-       27.292248,
-       40.255715
+       27.288082,
+       40.319242
       ]
      ]
     },
@@ -1466,12 +1471,12 @@
      "type": "flank",
      "path": [
       [
-       27.282863,
-       40.246467
+       27.282343,
+       40.31035
       ],
       [
-       27.294701,
-       40.253242
+       27.289574,
+       40.316414
       ]
      ]
     },
@@ -1480,12 +1485,12 @@
      "type": "flank",
      "path": [
       [
-       27.303539,
-       40.27002
+       27.292922,
+       40.337029
       ],
       [
-       27.304616,
-       40.26442
+       27.298154,
+       40.332282
       ]
      ]
     },
@@ -1494,12 +1499,12 @@
      "type": "flank",
      "path": [
       [
-       27.298481,
-       40.264709
+       27.291971,
+       40.330162
       ],
       [
-       27.303491,
-       40.261709
+       27.297886,
+       40.328285
       ]
      ]
     }
@@ -1507,8 +1512,8 @@
    "notes": [
     {
      "at": [
-      27.297358,
-      40.259551
+      27.291883,
+      40.324947
      ],
      "text": "Mercenaries cut down",
      "kind": "clash"
@@ -1518,8 +1523,8 @@
   {
    "id": "aftermath",
    "title": "The road into Asia Minor",
-   "time": "Evening",
-   "narrative": "Macedonian losses are given as only 115 dead, 85 of them cavalry. Persian dead are put at five to six thousand, among them about a thousand horsemen and two to three thousand mercenaries. Alexander gained about half of Asia Minor, and the road toward the coast lay open.",
+   "time": "After the battle",
+   "narrative": "Arrian gives the Macedonian dead as 25 Companions in the first attack, 60 other cavalry and 30 infantry, 115 in all; Plutarch gives 34, and Justin 9 infantry and 120 cavalry. Arrian has 1,000 Persian cavalry killed and 2,000 Greek mercenaries captured. A. M. Devine accepts those figures and thinks 2,000 to 3,000 mercenaries may have been killed, which gives a total Persian loss of 5,000 to 6,000; he judges the far larger figures of Plutarch and Diodorus impossible. Dascylium was abandoned to Parmenion and Sardis surrendered to Alexander, who gained about half of Asia Minor.",
    "positions": {
     "p-mercenaries": {
      "state": "destroyed"

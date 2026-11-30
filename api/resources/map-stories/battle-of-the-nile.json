@@ -9,9 +9,9 @@
  "title": "Battle of the Nile",
  "date_label": "1-3 August 1798",
  "year": 1798,
- "intro": "In the summer of 1798 Napoleon Bonaparte landed an army in Egypt, and Rear-Admiral Horatio Nelson was\n        sent to hunt down the French fleet that had carried it. After weeks of searching he found Vice-Admiral\n        Brueys with thirteen ships of the line moored in a long line inside Aboukir Bay, east of Alexandria. Nelson\n        attacked at once, in the evening. His captains used a gap between the head of the line and the shoals, so that\n        the French van was caught between two fire lines on a side where its guns were not ready. By dawn Brueys was\n        dead, his flagship had blown up, and only two French ships of the line escaped.",
+ "intro": "In 1798 a French fleet under Vice-Admiral Brueys escorted Napoleon Bonaparte's army\n        from Toulon to Egypt, pursued for more than two months by a British fleet under Rear-Admiral Horatio Nelson.\n        On 1 August Nelson found Brueys's thirteen ships of the line moored in a long line inside Aboukir Bay,\n        north-east of Alexandria, and attacked at once, in the evening. His captains used a gap between the head of\n        the line and the shoals, so that the French van was caught between two fire lines on a side where its guns\n        were not ready. By dawn Brueys was dead and his flagship had blown up; later that morning only two French\n        ships of the line escaped.",
  "outcome": "British victory: nine French ships of the line captured, two destroyed, two escaped; Britain gained command of the Mediterranean and Bonaparte's army was cut off in Egypt.",
- "uncertainty": "The sources fix the line's head, its length and order, but not each ship's exact anchorage or\n        drift, so the positions of ships after the first broadsides are reconstructed from the narrative and marked as\n        approximate. The shoals are an approximate outline, as is the position of Culloden's grounding. Exact times\n        of surrenders vary between accounts, and casualty totals for France are ranges, not counts.",
+ "uncertainty": "The head of the French line, its length and order are recorded, but not each ship's exact\n        anchorage or drift, so positions after the first broadsides are reconstructed from the narrative, as are the\n        outline of the shoals and the spot where Culloden grounded. How the fire on Orient began has never been\n        firmly established: one common account blames jars of oil and paint left on the poop deck, while Fleet\n        Captain Honore Ganteaume reported an explosion on the quarterdeck after minor fires among the ship's boats.\n        French losses in men are hard to calculate. Estimates range from 2,000 to 5,000, with a suggested median of\n        3,500 that includes nearly 2,000 killed, half of them on Orient; another tally gives 2,000 to 5,000 killed or\n        wounded and 3,000 to 3,900 captured. British strength is given both as 13 ships of the line, the same as the\n        French, and as 14 ships of the line and a sloop. Historians have long debated the two fleets' comparative\n        strength, and most conclude that the French were marginally more powerful. Some timings differ: Goliath's\n        crossing of the head of the line is put both at about 18:30, ten minutes after the French opened fire, and at\n        18:40, and Nelson's wound both at about 20:30 and at about eight o'clock. Orient is described both as a\n        120-gun and as a 118-gun ship.",
  "sources": [
   {
    "title": "Battle of the Nile - Wikipedia",
@@ -35,8 +35,8 @@
      "role": "rear-admiral"
     }
    ],
-   "strength": "14 ships, 13 of the line",
-   "losses": "218 killed, 677 wounded"
+   "strength": "13 ships of the line, the 50-gun Leander and the brig Mutine",
+   "losses": "218 killed, about 677 wounded"
   },
   {
    "id": "fr",
@@ -54,7 +54,7 @@
     }
    ],
    "strength": "13 ships of the line, 4 frigates",
-   "losses": "11 ships of the line lost; thousands killed or captured"
+   "losses": "11 ships of the line and 2 frigates lost; thousands killed, wounded or captured"
   }
  ],
  "units": [
@@ -99,7 +99,7 @@
    "side": "fr",
    "kind": "ship",
    "label": "L'Orient (Brueys)",
-   "strength": "120 guns"
+   "strength": "118 or 120 guns"
   },
   {
    "id": "tonnant",
@@ -437,100 +437,100 @@
    "conjectural": true,
    "area": [
     [
-     30.106604,
-     31.332302
+     30.10609,
+     31.362107
     ],
     [
-     30.108644,
-     31.335094
+     30.11104,
+     31.359589
     ],
     [
-     30.109721,
-     31.338286
+     30.114305,
+     31.354013
     ],
     [
-     30.109761,
-     31.341662
+     30.112937,
+     31.344031
     ],
     [
-     30.108761,
-     31.34499
+     30.117831,
+     31.339455
     ],
     [
-     30.106789,
-     31.348045
+     30.118978,
+     31.337757
     ],
     [
-     30.103981,
-     31.350618
+     30.120126,
+     31.336059
     ],
     [
-     30.100526,
-     31.352533
+     30.121274,
+     31.334361
     ],
     [
-     30.096662,
-     31.353661
+     30.122421,
+     31.332664
     ],
     [
-     30.09265,
-     31.353924
+     30.12357,
+     31.330966
     ],
     [
-     30.088765,
-     31.353305
+     30.124717,
+     31.329268
     ],
     [
-     30.085271,
-     31.351845
+     30.125865,
+     31.32757
     ],
     [
-     30.082406,
-     31.349644
+     30.127012,
+     31.325872
     ],
     [
-     30.080366,
-     31.346852
+     30.12816,
+     31.324174
     ],
     [
-     30.079289,
-     31.34366
+     30.129307,
+     31.322476
     ],
     [
-     30.079249,
-     31.340284
+     30.130454,
+     31.320778
     ],
     [
-     30.080249,
-     31.336956
+     30.131601,
+     31.31908
     ],
     [
-     30.082221,
-     31.333901
+     30.121027,
+     31.313863
     ],
     [
-     30.085029,
-     31.331328
+     30.114141,
+     31.324051
     ],
     [
-     30.088484,
-     31.329413
+     30.107254,
+     31.334238
     ],
     [
-     30.092348,
-     31.328285
+     30.078708,
+     31.334678
     ],
     [
-     30.09636,
-     31.328022
+     30.078708,
+     31.349067
     ],
     [
-     30.100245,
-     31.328641
+     30.093452,
+     31.356261
     ],
     [
-     30.103739,
-     31.330101
+     30.101877,
+     31.360758
     ]
    ]
   },
@@ -558,7 +558,7 @@
    "id": "anchorage",
    "title": "The French line at anchor",
    "time": "14:00, 1 August",
-   "narrative": "Brueys has anchored thirteen ships of the line in a shallow bay, in a gently bowed line that runs south-east from Aboukir island. He trusts the shoals to cover his landward side, so only the guns facing the sea are cleared, and about a third of his sailors are ashore hunting water and food. At two in the afternoon lookouts on both sides sight each other. Nelson's fleet is still some nine nautical miles out, Swiftsure and Alexander trailing to the west and Culloden towing a prize.",
+   "narrative": "Brueys has anchored thirteen ships of the line in a shallow bay, in a gently bowed line that runs south-east from Aboukir island. He trusts the shoals to cover his landward side, so only the guns facing the sea are cleared, and up to a third of his sailors are ashore hunting water and food. At two in the afternoon lookouts on both sides sight each other. Nelson's fleet is still some nine nautical miles out, Swiftsure and Alexander trailing to the west and Culloden towing a prize.",
    "positions": {
     "guerrier": {
      "at": [
@@ -770,7 +770,7 @@
    "id": "approach",
    "title": "Nelson presses in",
    "time": "16:00-18:00",
-   "narrative": "Brueys briefly orders his line to sail, then sees the British slow down and cancels it, expecting a fight only next day. Nelson is in fact shortening sail only to rig springs on his anchor cables. Sailing on again, Hood's Zealous takes soundings from the front, with only poor charts for the bay. Goliath, Zealous and Theseus form the van. The French brig Alerte tries to lure the leaders over the shoals and gets no takers.",
+   "narrative": "Brueys briefly orders his line to sail, then sees the British slow down and cancels it, expecting a fight only next day. Nelson has in fact slowed to bring his fleet into order and to rig springs on its anchor cables. Sailing on again, Hood's Zealous takes soundings from the front, with only poor charts for the bay. Goliath, Zealous and Theseus form the van. The French brig Alerte tries to lure the leaders over the shoals and gets no takers.",
    "positions": {
     "goliath": {
      "at": [
@@ -1385,8 +1385,8 @@
    "notes": [
     {
      "at": [
-      30.126511,
-      31.345321
+      30.117728,
+      31.344031
      ],
      "text": "Gap between Guerrier and shoal",
      "kind": "label",
@@ -1397,8 +1397,8 @@
   },
   {
    "id": "inside",
-   "title": "Four ships take the inside",
-   "time": "18:30-18:50",
+   "title": "Three more ships take the inside",
+   "time": "18:30-18:40",
    "narrative": "Orion circles the head and passes between the French line and the inshore frigates, wrecking Serieuse with a single broadside after the frigate fires first. Audacious anchors between Guerrier and Conquerant, raking both. Theseus, disguised as a larger ship, follows Foley's track to anchor alongside Spartiate on the landward side. The French captains, still conferring aboard Orient when firing began, are rushing back in their boats.",
    "positions": {
     "audacious": {
@@ -1496,8 +1496,8 @@
        31.385753
       ],
       [
-       30.119439,
-       31.343191
+       30.125829,
+       31.344531
       ],
       [
        30.12209,
@@ -1673,7 +1673,7 @@
   {
    "id": "outer",
    "title": "Vanguard and the centre",
-   "time": "18:40-19:30",
+   "time": "18:40",
    "narrative": "Vanguard, Minotaur and Defence keep line of battle and anchor on the seaward side at 18:40, taking on Spartiate, Aquilon and Peuple Souverain. Bellerophon and Majestic sail on to the untouched French centre and each miss their stations. Bellerophon ends under Orient's main battery, Majestic fouls Tonnant. Culloden, last in line, runs hard onto the shoal off the island and cannot be freed.",
    "positions": {
     "vanguard": {
@@ -1718,16 +1718,16 @@
     },
     "culloden": {
      "at": [
-      30.108723,
-      31.350416
+      30.112935,
+      31.354912
      ],
      "state": "aground",
      "frame": true
     },
     "leander": {
      "at": [
-      30.102931,
-      31.351765
+      30.116622,
+      31.349966
      ],
      "frame": true
     },
@@ -1830,8 +1830,12 @@
        31.386765
       ],
       [
-       30.108723,
-       31.350416
+       30.116622,
+       31.360758
+      ],
+      [
+       30.112935,
+       31.354912
       ]
      ]
     },
@@ -1844,8 +1848,8 @@
        31.390659
       ],
       [
-       30.102931,
-       31.351765
+       30.116622,
+       31.349966
       ]
      ]
     }
@@ -1855,8 +1859,8 @@
   {
    "id": "night",
    "title": "The French van is beaten",
-   "time": "19:00-21:30",
-   "narrative": "By nightfall the French van is breaking. Guerrier, dismasted, holds out until a boarding party reaches her at 21:00. Conquerant falls earlier, and Spartiate strikes at 21:00. Nelson is wounded in the forehead at about 20:30 and goes below, later returning. Aquilon surrenders after Minotaur's fire. Peuple Souverain cuts her cable and drifts south. Bellerophon, shattered by Orient, cuts her own cable at 20:20 and drifts out of the fight.",
+   "time": "19:00-21:25",
+   "narrative": "By nightfall the French van is breaking. Guerrier, dismasted, holds out until a boarding party reaches her at 21:00. Conquerant falls earlier, and Spartiate strikes at 21:00. Nelson is struck above his blind right eye at about 20:30 and carried below, later returning. Aquilon, battered by Minotaur, surrenders by 21:25. Peuple Souverain cuts her cable and drifts south. Bellerophon, shattered by Orient, cuts her own cable at 20:20 and drifts out of the fight.",
    "positions": {
     "guerrier": {
      "state": "captured",
@@ -1899,9 +1903,6 @@
     },
     "theseus": {
      "state": "ready"
-    },
-    "frigates": {
-     "state": "sunk"
     }
    },
    "moves": [
@@ -1950,7 +1951,7 @@
    "id": "centre",
    "title": "The fight shifts to the centre",
    "time": "20:00-21:00",
-   "narrative": "Swiftsure and Alexander, the last ships to arrive, steer by the gun flashes. Swiftsure nearly fires on the drifting Bellerophon before hearing her hail, and anchors between Orient and Franklin. Alexander comes up beside Tonnant. Leander, giving up on Culloden, enters the gap left by Peuple Souverain and rakes Franklin and Orient. Blanquet is badly wounded in Franklin, and Brueys has been killed on Orient.",
+   "narrative": "Swiftsure and Alexander, the last ships to arrive, steer by the gun flashes. Swiftsure nearly fires on a dismasted hulk drifting ahead of her, then hails it and learns it is Bellerophon, going out of action disabled. She pulls up between Orient and Franklin. Alexander comes up beside Tonnant. Leander, giving up on Culloden, enters the gap left by Peuple Souverain and rakes Franklin and Orient. Blanquet is badly wounded in Franklin, and Brueys has been killed on Orient.",
    "positions": {
     "swiftsure": {
      "at": [
@@ -1970,16 +1971,10 @@
     },
     "leander": {
      "at": [
-      30.129146,
-      31.336206
+      30.127613,
+      31.337035
      ],
      "state": "engaged"
-    },
-    "minotaur": {
-     "at": [
-      30.130037,
-      31.335966
-     ]
     }
    },
    "moves": [
@@ -2016,26 +2011,20 @@
      "type": "attack",
      "path": [
       [
-       30.102931,
-       31.351765
+       30.116622,
+       31.349966
       ],
       [
-       30.129146,
-       31.336206
-      ]
-     ]
-    },
-    {
-     "unit": "minotaur",
-     "type": "attack",
-     "path": [
-      [
-       30.127512,
-       31.339701
+       30.126049,
+       31.346903
       ],
       [
-       30.130037,
-       31.335966
+       30.130295,
+       31.340621
+      ],
+      [
+       30.127613,
+       31.337035
       ]
      ]
     }
@@ -2046,7 +2035,7 @@
    "id": "orient",
    "title": "L'Orient explodes",
    "time": "21:00-22:00",
-   "narrative": "At nine a fire is seen on the flagship's lower decks. Hallowell orders Swiftsure's guns turned into the blaze, and the flames climb the rigging. Nearby British ships stop firing, close their ports and edge away, wetting their sails. Tonnant, Heureux and Mercure cut their cables and drift south. At about ten the fire reaches the magazines and the 120-gun ship blows up, the concussion ripping the seams of the ships beside her.",
+   "narrative": "At nine a fire is seen on the flagship's lower decks. Hallowell orders Swiftsure's guns turned into the blaze, and the flames climb the rigging. Nearby British ships stop firing, close their ports and edge away, wetting their sails. Minotaur, with Aquilon taken, moves south against Franklin. Tonnant, Heureux and Mercure cut their cables and drift south. At about ten the fire reaches the magazines and the flagship blows up, the concussion ripping the seams of the ships beside her.",
    "positions": {
     "orient": {
      "state": "burning"
@@ -2081,6 +2070,12 @@
      "at": [
       30.125752,
       31.333853
+     ]
+    },
+    "minotaur": {
+     "at": [
+      30.130993,
+      31.336891
      ]
     }
    },
@@ -2154,6 +2149,20 @@
        31.333853
       ]
      ]
+    },
+    {
+     "unit": "minotaur",
+     "type": "attack",
+     "path": [
+      [
+       30.127512,
+       31.339701
+      ],
+      [
+       30.130993,
+       31.336891
+      ]
+     ]
     }
    ],
    "notes": [
@@ -2172,10 +2181,24 @@
    "id": "morning",
    "title": "Dawn: the southern French fight on",
    "time": "04:00-06:00, 2 August",
-   "narrative": "After a lull, firing resumes at about four as the sun rises. The French southern division of Guillaume Tell, Tonnant, Genereux and Timoleon engages the battered Alexander and Majestic, soon helped by Goliath and Theseus. The frigate Artemise, firing on Theseus, is abandoned and blown up by her captain. At six the surviving French ships of the line pull away eastward from the shore.",
+   "narrative": "During the night Franklin, which reopened the fight after the explosion, has surrendered to Swiftsure and Defence, and Peuple Souverain has struck. At 02:00 Troubridge at last drags Culloden off the shoal, without her rudder. After a lull, firing resumes at about four as the sun rises. The French southern division of Guillaume Tell, Tonnant, Genereux and Timoleon engages the battered Alexander and Majestic, soon helped by Goliath and Theseus. The frigate Artemise, firing on Theseus, is abandoned and blown up by her captain. At six the surviving French ships of the line pull away eastward from the shore.",
    "positions": {
     "orient": {
      "state": "destroyed"
+    },
+    "culloden": {
+     "state": "ready"
+    },
+    "franklin": {
+     "state": "captured",
+     "by": "gb"
+    },
+    "peuple-souverain": {
+     "state": "captured",
+     "by": "gb"
+    },
+    "frigates": {
+     "state": "sunk"
     },
     "tonnant": {
      "at": [
@@ -2267,12 +2290,12 @@
    "id": "escape",
    "title": "Villeneuve breaks out",
    "time": "06:00-11:00, 2 August",
-   "narrative": "Heureux and Mercure have drifted onto the shoal in confusion, and Alexander, Goliath, Theseus and Leander force both to surrender within minutes. Their sacrifice and that of the frigate Justice buys time. By 11:00 Villeneuve brings Guillaume Tell and Genereux out to the mouth of the bay with the frigates Justice and Diane, pursued but not caught by Zealous. Tonnant is dismasted and driven ashore. Timoleon, too far south, grounds.",
+   "narrative": "Heureux and Mercure have drifted onto the shoal in confusion, and Alexander, Goliath, Theseus and Leander force both to surrender within minutes. The distraction they and the frigate Justice provide buys time. By 11:00 Villeneuve brings Guillaume Tell and Genereux out to the mouth of the bay with the frigates Justice and Diane, pursued but not caught by Zealous. Tonnant is dismasted and driven ashore. Timoleon, too far south, grounds.",
    "positions": {
     "heureux-mercure": {
      "at": [
-      30.126924,
-      31.324923
+      30.126012,
+      31.324474
      ],
      "state": "captured",
      "by": "gb"
@@ -2286,8 +2309,8 @@
     },
     "timoleon": {
      "at": [
-      30.132416,
-      31.321292
+      30.129681,
+      31.319943
      ],
      "state": "aground"
     },
@@ -2330,8 +2353,8 @@
        31.326272
       ],
       [
-       30.126924,
-       31.324923
+       30.126012,
+       31.324474
       ]
      ]
     },
@@ -2358,8 +2381,8 @@
        31.323656
       ],
       [
-       30.132416,
-       31.321292
+       30.129681,
+       31.319943
       ]
      ]
     },
@@ -2412,7 +2435,7 @@
    "id": "aftermath",
    "title": "Prizes taken, Timoleon burned",
    "time": "3 August",
-   "narrative": "The rest of 2 August goes to repairs and consolidating prizes. Culloden is finally towed free at 02:00 but has lost her rudder and is leaking. On the morning of the third Nelson sends Theseus and Leander against the grounded French ships. Tonnant, crowded with 1,600 survivors from other vessels, surrenders. Timoleon is set afire by her crew, who take to boats, and explodes after noon. Eleven French ships of the line are lost; only Guillaume Tell and Genereux get away.",
+   "narrative": "The rest of 2 August goes to repairs and consolidating prizes. Culloden, rudderless and taking on water, needs the most help. On the morning of the third Nelson sends Theseus and Leander against the grounded French ships. Tonnant, crowded with 1,600 survivors from other vessels, surrenders. Timoleon is set afire by her crew, who take to boats, and explodes after noon. Eleven French ships of the line are lost; only Guillaume Tell and Genereux get away.",
    "positions": {
     "tonnant": {
      "state": "captured",
@@ -2432,9 +2455,6 @@
       30.131833,
       31.324854
      ]
-    },
-    "culloden": {
-     "state": "ready"
     },
     "guillaume-tell": {
      "frame": false
@@ -2469,8 +2489,8 @@
      "type": "attack",
      "path": [
       [
-       30.129146,
-       31.336206
+       30.127613,
+       31.337035
       ],
       [
        30.131833,
@@ -2496,8 +2516,8 @@
    "notes": [
     {
      "at": [
-      30.132186,
-      31.321632
+      30.12854,
+      31.319834
      ],
      "text": "Timoleon blows up after noon",
      "kind": "death"

@@ -9,20 +9,25 @@
  "title": "Battle of Valmy",
  "date_label": "20 September 1792",
  "year": 1792,
- "intro": "The Battle of Valmy, fought in the rain of Champagne on 20 September 1792, was the first great success of\n            revolutionary France in the War of the First Coalition. The Duke of Brunswick, leading a Prussian and\n            allied army toward Paris, found Kellermann's army on a ridge by the village of Valmy and Dumouriez's army\n            close behind. What followed was an artillery duel more than a battle: casualties were only a few hundred a side, yet the\n            invaders broke off and, ten days later, left France. The French line faced west with the old royal artillery in front,\n            the Prussians faced east with Paris at their backs. The result gave the new Convention the confidence to proclaim the Republic.",
- "outcome": "French victory: Brunswick broke off the attack, withdrew on 30 September, and the Republic was proclaimed the next day.",
- "uncertainty": "The sources give the main features: Kellermann's arc from the Chalons road through the windmill to Mont Yron, the battery near\n            La Lune, and the council at La Lune. Exact line positions, unit frontages, the siting of Mont Yron and every Prussian formation\n            are reconstructed and marked conjectural. Why Brunswick withdrew is still debated: caution, sickness, Poland, and unproven stories of\n            bribery or a plea from Louis XVI are all suggested.",
+ "intro": "The Battle of Valmy, fought in the rain of Champagne on 20 September 1792, was the first great success of\n            revolutionary France in the War of the First Coalition. The Duke of Brunswick, leading a Prussian and\n            allied army toward Paris, found Kellermann's army on a ridge by the village of Valmy, with Dumouriez's army\n            nearby. What followed was an artillery duel more than a battle: casualties were only a few hundred a side, yet the\n            invaders broke off and on 30 September withdrew toward Germany. The French stood east of the Prussians, behind\n            their lines, and the Prussians fought with Paris at their backs. The result emboldened the new Convention to proclaim the Republic.",
+ "outcome": "French victory: Brunswick broke off the action and on 30 September withdrew toward Germany; the Republic was proclaimed within two days of the battle.",
+ "uncertainty": "Kellermann's arc from the Chalons road through the windmill to Mont Yron, the battery near La Lune and the council at\n            La Lune are recorded, but exact line positions, unit frontages and the Prussian formations are not, nor is the side on\n            which the Prussians rounded the French positions. Why Brunswick withdrew has never been definitively answered. Most\n            historians point to a mix of the strong French position, the growing numbers and unexpected elan of the French,\n            Brunswick's caution, and Prussian concern over the Russian invasion of Poland. Others have suggested a secret plea from\n            Louis XVI or bribery paid with the Bourbon crown jewels; the historian Munro Price found no convincing proof of bribery.\n            Dumouriez's force is usually named the Army of the North and Kellermann's the Army of the Centre, though Dumouriez is\n            also described as taking command of the Army of the Centre after the rising of 10 August 1792.",
  "sources": [
   {
    "title": "Battle of Valmy - Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Valmy",
+   "kind": "web"
+  },
+  {
+   "title": "Charles William Ferdinand, Duke of Brunswick - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charles_William_Ferdinand,_Duke_of_Brunswick",
    "kind": "web"
   }
  ],
  "sides": [
   {
    "id": "a",
-   "name": "French Republic armies",
+   "name": "French armies",
    "color": "#1d4ed8",
    "polity": {
     "name": "Kingdom of France (1791-92)",
@@ -286,8 +291,8 @@
   {
    "id": "march",
    "title": "Two armies, back to back",
-   "time": "Morning, 19-20 September",
-   "narrative": "Brunswick's coalition army had taken Longwy and Verdun and pushed through the Argonne defiles toward Paris. Dumouriez turned back from the Netherlands to strike its rear, and Kellermann marched from Metz to join him at Sainte-Menehould on 19 September. The result was odd: the French stood east of the invaders, between them and Germany, while the Prussians had Paris at their backs. Brunswick, worried about his supply line, turned back to fight. Heavy rain soaked the roads as his columns emerged from the woods to the north-west.",
+   "time": "19-20 September",
+   "narrative": "Brunswick's coalition army had taken Longwy and Verdun and pushed through the Argonne defiles toward Paris. Dumouriez broke off his advance on the Austrian Netherlands and turned to approach its rear, and Kellermann marched from Metz to join him at Sainte-Menehould on 19 September. The result was odd: the French stood east of the invaders, between them and Germany, while the Prussians had Paris at their backs. Brunswick, worried about his supply line, turned back to fight. His troops trudged through a heavy downpour as he headed through the northern woods, hoping to cut off Dumouriez.",
    "positions": {
     "pr-inf-n": {
      "at": [
@@ -366,11 +371,11 @@
     },
     "fr-right": {
      "at": [
-      4.769459,
-      49.087784
+      4.782503,
+      49.102173
      ],
      "facing": 270,
-     "width": 650,
+     "width": 900,
      "depth": 50,
      "state": "ready",
      "conjectural": true
@@ -413,8 +418,8 @@
     },
     "fr-dumouriez": {
      "at": [
-      4.842914,
-      49.057207
+      4.912937,
+      49.077891
      ],
      "facing": 270,
      "width": 800,
@@ -424,8 +429,8 @@
     },
     "fr-dillon": {
      "at": [
-      4.959619,
-      49.10667
+      5.00273,
+      49.110267
      ],
      "facing": 270,
      "width": 500,
@@ -455,7 +460,7 @@
   {
    "id": "deploy",
    "title": "Kellermann takes the ridge",
-   "time": "Early morning, 20 September",
+   "time": "20 September",
    "narrative": "As Brunswick's march was nearly complete, Kellermann pushed his left wing forward to the slopes between Sainte-Menehould and Valmy. He built his line in a broad arc, with the left on the Chalons road, the centre on the hill by Valmy's windmill and the right anchored on Mont Yron. The windmill was razed so that enemy gunners could not use it as an aiming mark. His veteran artillery took the ridge. The Prussians now faced Kellermann, not Dumouriez's volunteers.",
    "positions": {
     "fr-guns": {
@@ -510,12 +515,6 @@
      "facing": 90,
      "width": 350,
      "conjectural": true
-    },
-    "fr-dumouriez": {
-     "at": [
-      4.838795,
-      49.059006
-     ]
     }
    },
    "moves": [
@@ -608,8 +607,8 @@
   {
    "id": "cannonade",
    "title": "The cannonade opens",
-   "time": "Morning, c. 7:00-10:00",
-   "narrative": "Fog and rain covered the opening shots, but the French batteries soon proved the better. Kellermann had about 36,000 men and 40 guns; Brunswick brought roughly 34,000 men and 54 guns. A French battery near the inn of La Lune stopped the Prussian horse from advancing. More guns joined the ridge. For hours the two sides fired across open ground, with the French gunners, the best trained in Europe, getting the upper hand.",
+   "time": "Early in the day",
+   "narrative": "Fog and rain covered the opening shots, but the French batteries soon proved the better. Kellermann had about 36,000 men and 40 guns; Brunswick brought roughly 34,000 men and 54 guns. A French battery near the inn of La Lune stopped the Prussian horse from advancing. More guns joined the ridge. For hours the two sides fired across open ground, with the French gunners, widely regarded as the best in Europe, getting the upper hand.",
    "positions": {
     "fr-guns": {
      "state": "engaged"
@@ -685,35 +684,13 @@
   {
    "id": "wagons",
    "title": "Ammunition wagons blow up",
-   "time": "Late morning",
-   "narrative": "Prussian shot struck three French ammunition wagons behind the centre and they exploded, throwing the infantry there into confusion. Kellermann brought up fresh artillery to steady them and kept the line from breaking. His whole force fought largely alone: Dumouriez's army sat south-east of Sainte-Menehould, Beurononville's troops stayed behind Kellermann, and Dillon at Les Islettes held back Hohenlohe, so no coalition reinforcements arrived.",
+   "time": "During the cannonade",
+   "narrative": "During the prolonged cannonade, Prussian fire blew up three French ammunition wagons. Despite this setback, Kellermann steadied his infantry by bringing up artillery. Although other French armies were nearby, Kellermann fought largely on his own: Dumouriez's army stayed south-east of Sainte-Menehould, Beurononville's troops remained behind Kellermann, and Dillon's forces at Les Islettes stopped Hohenlohe's troops from reinforcing the Prussians.",
    "positions": {
     "fr-centre": {
      "state": "ready"
-    },
-    "fr-reserve": {
-     "at": [
-      4.770832,
-      49.081039
-     ]
     }
    },
-   "moves": [
-    {
-     "unit": "fr-reserve",
-     "type": "advance",
-     "path": [
-      [
-       4.778384,
-       49.082388
-      ],
-      [
-       4.770832,
-       49.081039
-      ]
-     ]
-    }
-   ],
    "notes": [
     {
      "at": [
@@ -729,35 +706,47 @@
   {
    "id": "advance",
    "title": "Prussian infantry advance",
-   "time": "Around noon",
-   "narrative": "The Prussian infantry formed columns and began to move up the slope, but crossed only about two hundred yards of open ground before they halted again and again under the French guns. The French infantry stepped forward only a few hundred feet. Neither side pressed home an assault, and the French line, helped by the reserves behind it, held its arc.",
+   "time": "During the cannonade",
+   "narrative": "The Prussian infantry made a cautious effort to advance under fire across the open ground, but covered only about two hundred yards, halted again and again by the French artillery. The French infantry advanced only a few hundred feet. Neither side pressed home an assault, and the Prussian effort came to nothing.",
    "positions": {
     "pr-inf-n": {
      "at": [
-      4.749551,
+      4.745844,
       49.084187
      ],
      "state": "engaged"
     },
     "pr-inf-s": {
      "at": [
-      4.749551,
+      4.745158,
       49.076093
      ],
      "state": "engaged"
     },
     "fr-centre": {
+     "at": [
+      4.766302,
+      49.07969
+     ],
      "state": "engaged"
     },
     "fr-right": {
+     "at": [
+      4.781404,
+      49.102173
+     ],
      "state": "engaged"
     },
     "fr-left": {
+     "at": [
+      4.764929,
+      49.071596
+     ],
      "state": "engaged"
     },
     "fr-guns": {
      "at": [
-      4.766576,
+      4.765478,
       49.078341
      ]
     }
@@ -772,7 +761,7 @@
        49.084187
       ],
       [
-       4.749551,
+       4.745844,
        49.084187
       ]
      ]
@@ -786,8 +775,50 @@
        49.076093
       ],
       [
-       4.749551,
+       4.745158,
        49.076093
+      ]
+     ]
+    },
+    {
+     "unit": "fr-centre",
+     "type": "advance",
+     "path": [
+      [
+       4.7674,
+       49.07969
+      ],
+      [
+       4.766302,
+       49.07969
+      ]
+     ]
+    },
+    {
+     "unit": "fr-right",
+     "type": "advance",
+     "path": [
+      [
+       4.782503,
+       49.102173
+      ],
+      [
+       4.781404,
+       49.102173
+      ]
+     ]
+    },
+    {
+     "unit": "fr-left",
+     "type": "advance",
+     "path": [
+      [
+       4.766027,
+       49.071596
+      ],
+      [
+       4.764929,
+       49.071596
       ]
      ]
     },
@@ -800,7 +831,7 @@
        49.078341
       ],
       [
-       4.766576,
+       4.765478,
        49.078341
       ]
      ]
@@ -810,54 +841,16 @@
   {
    "id": "cry",
    "title": "Vive la Nation",
-   "time": "Early afternoon",
-   "narrative": "As the Prussians faltered under fire, Kellermann raised his hat on his sword and called out 'Vive la Nation'. The cry ran along the line and the soldiers took up La Marseillaise and Ca ira. Contemporaries and later writers made this the heart of the day, though the cannonade, and not a charge, did the real work. The sight of an unbroken, singing army shook Prussian confidence.",
+   "time": "As the Prussians wavered",
+   "narrative": "As the Prussians wavered under fire, Kellermann raised his hat and called out 'Vive la Nation'. The cry was repeated again and again by the whole French army, and the troops sang La Marseillaise and Ca ira. The cry had a crushing effect on Prussian morale, and in popular memory the cry and the singing under fire became the emblem of the battle.",
    "positions": {
     "pr-inf-n": {
-     "at": [
-      4.744746,
-      49.084187
-     ],
      "state": "wavering"
     },
     "pr-inf-s": {
-     "at": [
-      4.744059,
-      49.076093
-     ],
      "state": "wavering"
     }
    },
-   "moves": [
-    {
-     "unit": "pr-inf-n",
-     "type": "retreat",
-     "path": [
-      [
-       4.749551,
-       49.084187
-      ],
-      [
-       4.744746,
-       49.084187
-      ]
-     ]
-    },
-    {
-     "unit": "pr-inf-s",
-     "type": "retreat",
-     "path": [
-      [
-       4.749551,
-       49.076093
-      ],
-      [
-       4.744059,
-       49.076093
-      ]
-     ]
-    }
-   ],
    "notes": [
     {
      "at": [
@@ -872,8 +865,8 @@
   {
    "id": "council",
    "title": "Brunswick breaks off",
-   "time": "Late afternoon",
-   "narrative": "Brunswick, King Frederick William II and their officers met near the inn of La Lune. Brunswick reportedly told them, 'Here we will not strike', judging that the battle could not be carried on. The Prussians drew back and made no further attack. Losses were light, about 300 French and 200 Prussians killed or wounded, and the French line stood where it had been at dawn.",
+   "time": "As night approached",
+   "narrative": "To the surprise of nearly everyone, Brunswick broke off the action. As night approached, he, King Frederick William II and the Prussian officers met near the inn of La Lune, where Brunswick reportedly said, 'Here we will not strike', judging that the battle could not be carried on. The Prussians drew back and made no further attack. Casualties had risen no higher than 300 French and 200 Prussians.",
    "positions": {
     "pr-brunswick": {
      "at": [
@@ -898,9 +891,17 @@
      "state": "ready"
     },
     "pr-inf-n": {
+     "at": [
+      4.743373,
+      49.084187
+     ],
      "state": "ready"
     },
     "pr-inf-s": {
+     "at": [
+      4.742686,
+      49.076093
+     ],
      "state": "ready"
     },
     "pr-cav": {
@@ -913,12 +914,40 @@
      "type": "march",
      "path": [
       [
-       4.744746,
+       4.745844,
        49.084187
       ],
       [
        4.75504,
        49.06295
+      ]
+     ]
+    },
+    {
+     "unit": "pr-inf-n",
+     "type": "retreat",
+     "path": [
+      [
+       4.745844,
+       49.084187
+      ],
+      [
+       4.743373,
+       49.084187
+      ]
+     ]
+    },
+    {
+     "unit": "pr-inf-s",
+     "type": "retreat",
+     "path": [
+      [
+       4.745158,
+       49.076093
+      ],
+      [
+       4.742686,
+       49.076093
       ]
      ]
     }
@@ -938,63 +967,99 @@
   {
    "id": "withdraw",
    "title": "The Prussians pull back",
-   "time": "Evening, 20 September",
-   "narrative": "As night fell the Prussians rounded the French positions at a wide distance and began to fall back east toward the Argonne and the frontier, in rain and sickness. The French did not pursue. Kellermann later shifted his troops south of the Chalons road, leaving the retreat route clear, and Dumouriez, who took command of both armies, opened talks with Brunswick.",
+   "time": "After the battle",
+   "narrative": "The Prussians rounded the French positions at a great distance and began a retreat eastward. The French pursuit was not seriously pressed. After the battle Kellermann moved his troops south of the Chalons road, leaving the Prussians a clear path to retreat, and Dumouriez, who took command of both French armies, negotiated with the Prussians while strengthening his forces.",
    "positions": {
-    "pr-inf-n": {
+    "pr-emigres": {
      "at": [
       4.735821,
-      49.086885
+      49.108468
      ],
-     "facing": 135
+     "facing": 45
     },
     "pr-inf-s": {
      "at": [
-      4.734448,
-      49.078791
+      4.742686,
+      49.112066
      ],
-     "facing": 135
+     "facing": 45
     },
     "pr-guns": {
      "at": [
-      4.737194,
-      49.082388
+      4.749551,
+      49.114763
      ],
-     "facing": 135
-    },
-    "pr-cav": {
-     "at": [
-      4.733075,
-      49.071596
-     ],
-     "facing": 135
-    },
-    "pr-emigres": {
-     "at": [
-      4.731702,
-      49.091381
-     ],
-     "facing": 135
+     "facing": 45
     },
     "pr-brunswick": {
      "at": [
-      4.733075,
-      49.080589
+      4.75367,
+      49.116112
+     ],
+     "facing": 45
+    },
+    "pr-inf-n": {
+     "at": [
+      4.757789,
+      49.117461
+     ],
+     "facing": 45
+    },
+    "pr-cav": {
+     "at": [
+      4.766027,
+      49.120159
+     ],
+     "facing": 45
+    },
+    "fr-left": {
+     "at": [
+      4.757789,
+      49.058556
+     ]
+    },
+    "fr-centre": {
+     "at": [
+      4.768773,
+      49.059455
+     ]
+    },
+    "fr-right": {
+     "at": [
+      4.78113,
+      49.060804
+     ],
+     "width": 650
+    },
+    "fr-guns": {
+     "at": [
+      4.774265,
+      49.059455
+     ]
+    },
+    "fr-cav": {
+     "at": [
+      4.789368,
+      49.056308
      ]
     }
    },
    "moves": [
     {
-     "unit": "pr-inf-n",
+     "unit": "pr-emigres",
      "type": "retreat",
      "path": [
       [
-       4.744746,
-       49.084187
+       4.740627,
+       49.090932
+      ],
+      [
+       4.733075,
+       49.095878
       ],
       [
        4.735821,
-       49.086885
+       49.108468
       ]
      ]
     },
@@ -1003,12 +1068,16 @@
      "type": "retreat",
      "path": [
       [
-       4.744059,
+       4.742686,
        49.076093
       ],
       [
-       4.734448,
-       49.078791
+       4.733075,
+       49.095878
+      ],
+      [
+       4.742686,
+       49.112066
       ]
      ]
     },
@@ -1021,36 +1090,12 @@
        49.08014
       ],
       [
-       4.737194,
-       49.082388
-      ]
-     ]
-    },
-    {
-     "unit": "pr-cav",
-     "type": "retreat",
-     "path": [
-      [
-       4.746805,
-       49.068898
-      ],
-      [
        4.733075,
-       49.071596
-      ]
-     ]
-    },
-    {
-     "unit": "pr-emigres",
-     "type": "retreat",
-     "path": [
-      [
-       4.740627,
-       49.090932
+       49.095878
       ],
       [
-       4.731702,
-       49.091381
+       4.749551,
+       49.114763
       ]
      ]
     },
@@ -1064,95 +1109,29 @@
       ],
       [
        4.733075,
-       49.080589
+       49.095878
+      ],
+      [
+       4.75367,
+       49.116112
       ]
      ]
-    }
-   ]
-  },
-  {
-   "id": "after",
-   "title": "A Republic, and a retreat",
-   "time": "21-30 September 1792",
-   "narrative": "The new National Convention, which took over from the Legislative Assembly on the day of the battle, abolished the monarchy and proclaimed the Republic within two days. Brunswick, with the army sick and short of food, left France on 30 September without being attacked. French troops took Mainz in October and won at Jemappes in November. Goethe, present with the Prussians, said a new epoch in world history had begun.",
-   "positions": {
-    "pr-inf-n": {
-     "at": [
-      4.722091,
-      49.085086
-     ]
     },
-    "pr-inf-s": {
-     "at": [
-      4.720718,
-      49.077891
-     ]
-    },
-    "pr-guns": {
-     "at": [
-      4.723464,
-      49.081489
-     ]
-    },
-    "pr-cav": {
-     "at": [
-      4.719345,
-      49.072495
-     ]
-    },
-    "pr-emigres": {
-     "at": [
-      4.720718,
-      49.089583
-     ]
-    },
-    "pr-brunswick": {
-     "at": [
-      4.720718,
-      49.080589
-     ]
-    }
-   },
-   "moves": [
     {
      "unit": "pr-inf-n",
      "type": "retreat",
      "path": [
       [
-       4.735821,
-       49.086885
+       4.743373,
+       49.084187
       ],
       [
-       4.722091,
-       49.085086
-      ]
-     ]
-    },
-    {
-     "unit": "pr-inf-s",
-     "type": "retreat",
-     "path": [
-      [
-       4.734448,
-       49.078791
+       4.733075,
+       49.095878
       ],
       [
-       4.720718,
-       49.077891
-      ]
-     ]
-    },
-    {
-     "unit": "pr-guns",
-     "type": "retreat",
-     "path": [
-      [
-       4.737194,
-       49.082388
-      ],
-      [
-       4.723464,
-       49.081489
+       4.757789,
+       49.117461
       ]
      ]
     },
@@ -1161,26 +1140,180 @@
      "type": "retreat",
      "path": [
       [
-       4.733075,
-       49.071596
+       4.746805,
+       49.068898
       ],
       [
-       4.719345,
-       49.072495
+       4.733075,
+       49.095878
+      ],
+      [
+       4.766027,
+       49.120159
       ]
      ]
     },
+    {
+     "unit": "fr-left",
+     "type": "march",
+     "path": [
+      [
+       4.764929,
+       49.071596
+      ],
+      [
+       4.757789,
+       49.058556
+      ]
+     ]
+    },
+    {
+     "unit": "fr-centre",
+     "type": "march",
+     "path": [
+      [
+       4.766302,
+       49.07969
+      ],
+      [
+       4.768773,
+       49.059455
+      ]
+     ]
+    },
+    {
+     "unit": "fr-right",
+     "type": "march",
+     "path": [
+      [
+       4.781404,
+       49.102173
+      ],
+      [
+       4.78113,
+       49.060804
+      ]
+     ]
+    },
+    {
+     "unit": "fr-guns",
+     "type": "march",
+     "path": [
+      [
+       4.765478,
+       49.078341
+      ],
+      [
+       4.774265,
+       49.059455
+      ]
+     ]
+    },
+    {
+     "unit": "fr-cav",
+     "type": "march",
+     "path": [
+      [
+       4.773578,
+       49.074294
+      ],
+      [
+       4.789368,
+       49.056308
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "after",
+   "title": "A Republic, and a retreat",
+   "time": "September-November 1792",
+   "narrative": "The new National Convention, which took over from the Legislative Assembly on the day of the battle, abolished the monarchy and proclaimed the Republic within two days. Brunswick, with the army sick and short of food, withdrew toward Germany on 30 September without being attacked; he abandoned Verdun on 8 October and Longwy on 22 October. French troops took Mainz in October and won at Jemappes in November. Goethe, present with the Prussians, later wrote that a new epoch in the history of the world had begun.",
+   "positions": {
+    "pr-emigres": {
+     "at": [
+      4.787995,
+      49.118361
+     ],
+     "facing": 90
+    },
+    "pr-inf-s": {
+     "at": [
+      4.796233,
+      49.120159
+     ],
+     "facing": 90
+    },
+    "pr-guns": {
+     "at": [
+      4.804471,
+      49.121059
+     ],
+     "facing": 90
+    },
+    "pr-brunswick": {
+     "at": [
+      4.809963,
+      49.121958
+     ],
+     "facing": 90
+    },
+    "pr-inf-n": {
+     "at": [
+      4.815455,
+      49.122857
+     ],
+     "facing": 90
+    },
+    "pr-cav": {
+     "at": [
+      4.825066,
+      49.123757
+     ],
+     "facing": 90
+    }
+   },
+   "moves": [
     {
      "unit": "pr-emigres",
      "type": "retreat",
      "path": [
       [
-       4.731702,
-       49.091381
+       4.735821,
+       49.108468
       ],
       [
-       4.720718,
-       49.089583
+       4.787995,
+       49.118361
+      ]
+     ]
+    },
+    {
+     "unit": "pr-inf-s",
+     "type": "retreat",
+     "path": [
+      [
+       4.742686,
+       49.112066
+      ],
+      [
+       4.796233,
+       49.120159
+      ]
+     ]
+    },
+    {
+     "unit": "pr-guns",
+     "type": "retreat",
+     "path": [
+      [
+       4.749551,
+       49.114763
+      ],
+      [
+       4.804471,
+       49.121059
       ]
      ]
     },
@@ -1189,12 +1322,40 @@
      "type": "retreat",
      "path": [
       [
-       4.733075,
-       49.080589
+       4.75367,
+       49.116112
       ],
       [
-       4.720718,
-       49.080589
+       4.809963,
+       49.121958
+      ]
+     ]
+    },
+    {
+     "unit": "pr-inf-n",
+     "type": "retreat",
+     "path": [
+      [
+       4.757789,
+       49.117461
+      ],
+      [
+       4.815455,
+       49.122857
+      ]
+     ]
+    },
+    {
+     "unit": "pr-cav",
+     "type": "retreat",
+     "path": [
+      [
+       4.766027,
+       49.120159
+      ],
+      [
+       4.825066,
+       49.123757
       ]
      ]
     }

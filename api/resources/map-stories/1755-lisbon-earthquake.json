@@ -26,9 +26,9 @@
   ],
   "zoom": 4.0
  },
- "intro": "On the morning of 1 November 1755, All Saints' Day, a great earthquake of magnitude 7.7 or more\n            shook Iberia and north-west Africa from an epicentre in the Atlantic about 200 km west-south-west of\n            Cape St Vincent. Some forty minutes later a tsunami entered the Tagus, and fires then burned much of\n            Lisbon. Waves ran along the coasts of Portugal, Spain and Morocco and out across the Atlantic, from\n            Cornwall and Ireland to Barbados. Perhaps 30,000 to 40,000 people died in Lisbon and another 10,000 in\n            Morocco. This story replays the shock, the waves, the fires and the rebuilding.",
- "outcome": "Lisbon lost most of its buildings and archives and was rebuilt on a new plan, while the event\n            shaped Enlightenment debate and early seismology.",
- "uncertainty": "The epicentre, the tsunami lines and the shaking and wave regions are reconstructions placed\n            where the reported damage implies; the epicentre uses the Wikidata point and its true position is\n            debated (Gorringe Ridge versus a fault near Cape St Vincent). Death tolls are estimates, and the\n            Moroccan figures are vague and mixed with other tremors. Reports of shaking in Greenland and the\n            Caribbean are doubtful, and the Brazilian waves rest on a 2015 finding. The fire area is a sketch.",
+ "intro": "On the morning of 1 November 1755, All Saints' Day, a great earthquake of magnitude 7.7 or more\n            shook Iberia and north-west Africa from an epicentre in the Atlantic about 200 km west-south-west of\n            Cape St Vincent. Some forty minutes later a tsunami entered the Tagus, and fires then burned much of\n            Lisbon. Waves ran along the coasts of Portugal, Spain and Morocco and out across the Atlantic, from\n            Cornwall and Ireland to Barbados. The economic historian Álvaro Pereira estimated that 30,000 to 40,000\n            people died in Lisbon, and a further 10,000 may have died in Morocco. This story replays the shock, the\n            waves, the fires and the rebuilding.",
+ "outcome": "Lisbon lost 85 percent of its buildings and its royal archives and was rebuilt on a new plan,\n            while the event shaped Enlightenment debate and early seismology.",
+ "uncertainty": "The epicentre, the tsunami lines and the shaking and wave regions are reconstructions placed\n            where the reported damage implies. The epicentre's exact position is debated: early hypotheses put it on\n            the Gorringe Ridge, but tsunami simulations require a location nearer the Portuguese shore, and a\n            thrust fault found south-west of Cape St Vincent in 1992 may have caused the quake. Death tolls are estimates, and a 2009 study\n            found contemporary reports of the 1 November event vague and hard to separate from reports of a local\n            series of earthquakes on 18 and 19 November. The Meknes earthquake of 27 November was once taken for an\n            aftershock of 1 November and misdated to 18 November. Shaking in Greenland and the Caribbean is reported\n            only by some sources, and the waves on the Brazilian coast rest on a 2015 finding. The fire area is a\n            sketch.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -211,12 +211,13 @@
    "kind": "city",
    "label": "Meknes",
    "at": [
-    -5.0,
-    34.08
+    -5.55,
+    33.883
    ],
    "active": false,
    "entity": {
-    "name": "Meknes"
+    "name": "Meknes",
+    "wikidata": "Q178663"
    }
   },
   {
@@ -724,60 +725,72 @@
    "label": "Tsunami on the Iberian coast",
    "area": [
     [
-     -7.7835,
-     37.0758
+     -9.6,
+     38.82
     ],
     [
-     -7.7676,
-     36.9978
+     -9.45,
+     38.4
     ],
     [
-     -7.7895,
-     36.9476
+     -9.05,
+     37.95
     ],
     [
-     -7.8339,
-     36.908
+     -8.98,
+     37.5
     ],
     [
-     -7.9269,
-     36.8813
+     -9.12,
+     36.95
     ],
     [
-     -8.697,
-     36.9695
+     -8.6,
+     36.97
     ],
     [
-     -8.8019,
-     37.0157
+     -8.0,
+     36.9
     ],
     [
-     -9.5623,
-     38.6538
+     -7.4,
+     37.1
     ],
     [
-     -9.5682,
-     38.7313
+     -7.4,
+     37.25
     ],
     [
-     -9.5183,
-     38.7984
+     -7.95,
+     37.1
     ],
     [
-     -9.429,
-     38.833
+     -8.6,
+     37.18
     ],
     [
-     -9.3621,
-     38.8316
+     -8.78,
+     37.22
     ],
     [
-     -8.8224,
-     38.6471
+     -8.68,
+     37.45
     ],
     [
-     -8.7606,
-     38.6105
+     -8.72,
+     37.95
+    ],
+    [
+     -8.78,
+     38.55
+    ],
+    [
+     -9.08,
+     38.78
+    ],
+    [
+     -9.4,
+     38.85
     ]
    ],
    "active": false,
@@ -791,56 +804,88 @@
    "label": "Atlantic waves",
    "area": [
     [
-     -16.5364,
-     32.2148
+     -18.0,
+     32.2
     ],
     [
-     -16.9927,
-     32.1154
+     -16.2,
+     32.3
     ],
     [
-     -17.3191,
-     32.2363
+     -10.4,
+     35.5
     ],
     [
-     -17.5173,
-     32.4876
+     -9.9,
+     37.2
     ],
     [
-     -17.524,
-     32.7908
+     -10.0,
+     42.9
     ],
     [
-     -9.3364,
-     51.8952
+     -9.0,
+     44.3
     ],
     [
-     -8.8659,
-     52.2018
+     -5.8,
+     48.2
     ],
     [
-     -8.18,
-     52.2023
+     -4.8,
+     49.9
     ],
     [
-     -4.4889,
-     50.5297
+     -4.9,
+     50.2
     ],
     [
-     -4.1937,
-     50.2534
+     -5.8,
+     50.3
     ],
     [
-     -4.1694,
-     50.0286
+     -8.4,
+     51.8
     ],
     [
-     -10.359,
-     35.8569
+     -9.8,
+     51.42
     ],
     [
-     -10.6444,
-     35.5445
+     -10.7,
+     51.8
+    ],
+    [
+     -10.7,
+     52.15
+    ],
+    [
+     -9.95,
+     52.6
+    ],
+    [
+     -9.0,
+     53.3
+    ],
+    [
+     -11.0,
+     53.6
+    ],
+    [
+     -12.5,
+     51.0
+    ],
+    [
+     -13.2,
+     45.0
+    ],
+    [
+     -13.8,
+     38.5
+    ],
+    [
+     -18.5,
+     33.0
     ]
    ],
    "active": false,
@@ -853,7 +898,7 @@
    "id": "epicentre",
    "title": "Morning of All Saints",
    "time": "1 November 1755, about 09:40",
-   "narrative": "On the feast of All Saints the sea floor off south-western Portugal ruptured. The epicentre is placed in the Atlantic roughly 200 km west-south-west of Cape St Vincent, though its exact position has long been argued: early studies favoured the Gorringe Ridge, while tsunami simulations and a 1992 survey point to a thrust fault nearer the coast. Seismologists put the magnitude at 7.7 or more. Shaking lasted several minutes by contemporary accounts, and churches were full of worshippers and lit candles.",
+   "narrative": "On the feast of All Saints a great earthquake struck from beneath the Atlantic off south-western Portugal. The epicentre is placed roughly 200 km west-south-west of Cape St Vincent, though its exact position has long been argued: early hypotheses favoured the Gorringe Ridge, until tsunami simulations required a location nearer the Portuguese shore, and a 1992 survey found a thrust fault south-west of Cape St Vincent that may have caused it. Seismologists put the magnitude at 7.7 or more. Contemporary reports say the shaking lasted three and a half to six minutes, and candles had been lit for the holiday in homes and churches across Lisbon.",
    "date": {
     "year": 1755,
     "month": 11,
@@ -892,7 +937,7 @@
    "id": "lisbon-shock",
    "title": "Lisbon shaken",
    "time": "1 November 1755, morning",
-   "narrative": "Lisbon, with about 200,000 people, took the full force. Contemporary reports speak of fissures five metres wide in the centre. Survivors ran to the open docks along the Tagus. Most of the city's buildings fell or were crippled, among them the Manueline churches and palaces, the new Tagus opera house opened seven months earlier, and the Royal Ribeira Palace beside the river with its royal library of some 70,000 volumes.",
+   "narrative": "Lisbon was a city of about 200,000 people. Contemporary reports speak of fissures five metres wide in the centre, and survivors ran to the open space of the docks along the Tagus. In all, 85 percent of the city's buildings were destroyed, among them famous palaces and libraries and most examples of Portugal's Manueline architecture. The Royal Ribeira Palace beside the river fell to the earthquake and tsunami, and with it the royal library of 70,000 volumes; the royal archives, with the records of Vasco da Gama and other early navigators, disappeared too.",
    "date": {
     "year": 1755,
     "month": 11,
@@ -933,8 +978,8 @@
   {
    "id": "tsunami-tagus",
    "title": "The sea withdraws",
-   "time": "1 November 1755, about 10:20",
-   "narrative": "About forty minutes after the shock, the harbour drained and showed a plain of mud and wrecked cargo. Then a wave rushed up the Tagus so fast that riders on horseback had to gallop to higher ground, followed by two more waves. The tsunami wiped out the quays and the lower town where survivors had gathered for safety. The wave routes drawn here from the source are reconstructions.",
+   "time": "1 November 1755, some forty minutes after the shock",
+   "narrative": "From the docks the survivors watched the sea recede, laying bare a plain of mud littered with lost cargo and shipwrecks. About forty minutes after the shock a tsunami engulfed the harbour and the downtown area, rushing up the Tagus so fast that riders on horseback had to gallop to higher ground for fear of being carried away. Two more waves followed.",
    "date": {
     "year": 1755,
     "month": 11,
@@ -1017,8 +1062,8 @@
   {
    "id": "fire",
    "title": "Firestorm",
-   "time": "1 November 1755 and following days",
-   "narrative": "The candles lit for All Saints in homes and churches were knocked over and the fires merged into a firestorm that burned for hours and, by report, asphyxiated people up to 30 metres from the blaze. Buildings that the shock had spared were consumed. The Royal Hospital of All Saints in the Rossio burned with hundreds of patients, and the royal archives with the records of Vasco da Gama and other early navigators were lost.",
+   "time": "1 November 1755",
+   "narrative": "The candles lit for All Saints in homes and churches were knocked over, starting a fire that grew into a firestorm; it burned for hours in the city, asphyxiating people up to 30 metres from the blaze. Several buildings that had suffered little in the shock were destroyed by the fire. The new Tagus opera house, opened seven months earlier, burned to the ground, and the Royal Hospital of All Saints in the Rossio was consumed with hundreds of its patients.",
    "date": {
     "year": 1755,
     "month": 11,
@@ -1107,7 +1152,7 @@
    "id": "algarve",
    "title": "Algarve and the Portuguese coast",
    "time": "1 November 1755",
-   "narrative": "South of Lisbon the tsunami destroyed coastal fortresses and heavily damaged almost every town and village of the Algarve. At Lagos the water reached the top of the city walls. Faro alone was largely spared, shielded by the sandy banks of the Ria Formosa. Peniche, Cascais and Setúbal were hit too, and shocks cracked the walls of Covilhã's castle and damaged buildings as far inland as Salamanca in Spain.",
+   "narrative": "South of Lisbon the tsunami destroyed some coastal fortresses of the Algarve, and almost all its coastal towns and villages were heavily damaged. At Lagos the waves reached the top of the city walls. Faro was the exception, protected by the sandy banks of the Ria Formosa. Peniche, Cascais and Setúbal were affected too, and inland the shock destroyed part of the castle walls and towers of Covilhã and damaged buildings as far away as Salamanca in Spain.",
    "date": {
     "year": 1755,
     "month": 11,
@@ -1160,7 +1205,7 @@
    "id": "andalusia-morocco",
    "title": "Cádiz, Ceuta and Morocco",
    "time": "1 November 1755",
-   "narrative": "The waves swept the Atlantic coast of Andalusia and damaged Cádiz. Ceuta, ceded by Portugal to Spain in 1668, and Mazagan, then still Portuguese, saw the tsunami break over their coastal fortifications and flood the harbour area. Accounts speak of waves as tall as 20 metres along the North African coast. Perhaps 10,000 people died in Morocco, though a 2009 study found the reports vague and hard to separate from other local tremors.",
+   "narrative": "The waves swept the Atlantic coast of Andalusia and damaged Cádiz. Ceuta, ceded by Portugal to Spain in 1668, and Mazagan, then still Portuguese, saw the tsunami hit their coastal fortifications hard, in places going over them and flooding the harbour area. Accounts speak of waves as tall as 20 metres along the North African coast. Perhaps 10,000 people died in Morocco, though a 2009 study found the reports vague and hard to separate from other local tremors.",
    "date": {
     "year": 1755,
     "month": 11,
@@ -1309,7 +1354,7 @@
    "id": "islands",
    "title": "Madeira and the Azores",
    "time": "1 November 1755",
-   "narrative": "Funchal and many smaller settlements on Madeira suffered significant damage. In the Azores almost every port was largely destroyed by the tsunami, with the sea running about 150 metres inland. These islands, part of the Portuguese realm, thus carried the catastrophe far into the Atlantic, adding to the losses of a kingdom whose capital had just fallen.",
+   "narrative": "Funchal and many smaller settlements on Madeira suffered significant damage. In the Azores almost all the ports took most of their damage from the tsunami, with the sea running about 150 metres inland.",
    "date": {
     "year": 1755,
     "month": 11,
@@ -1493,7 +1538,7 @@
    "id": "north-atlantic",
    "title": "Cornwall, Ireland and the Americas",
    "time": "1 November 1755",
-   "narrative": "Far to the north a wave of about three metres struck Cornwall. At Galway part of the Spanish Arch in the city wall was destroyed, Aughinish Island in County Clare was cut off, and at Kinsale vessels spun in the harbour while water poured into the marketplace. Across the ocean the tsunami reached Martinique and Barbados (too far west to draw here), and a 2015 finding places damaging waves on the coast of Brazil too. The shaking was felt as far as Finland.",
+   "narrative": "Far to the north a wave of about three metres struck Cornwall. At Galway part of the Spanish Arch in the city wall was destroyed, Aughinish Island in County Clare was cut off, and at Kinsale vessels spun in the harbour while water poured into the marketplace. Across the ocean the tsunami reached Martinique and Barbados, and a 2015 finding places damaging waves on the coast of Brazil too. The shaking was felt as far as Finland.",
    "date": {
     "year": 1755,
     "month": 11,
@@ -1818,7 +1863,7 @@
    "id": "relief",
    "title": "Bury the dead",
    "time": "November 1755",
-   "narrative": "The royal family had left the city after dawn Mass and survived; King Joseph I afterwards feared walls and the court lived in tents on the hills of Ajuda. The minister later known as the Marquis of Pombal is reported to have answered, \"Bury the dead and heal the living\". Firefighters and work gangs cleared corpses, many buried at sea against Church custom. The army was deployed against looting, more than thirty people were publicly executed, and able-bodied residents were held back from fleeing.",
+   "narrative": "The royal family had left the city after dawn Mass and survived; King Joseph I afterwards feared walls and the court lived in tents on the hills of Ajuda. The minister later known as the Marquis of Pombal is reported to have answered, \"Bury the dead and heal the living\". Firefighters were sent against the flames, and teams of workers and citizens were ordered to remove the corpses before disease could spread; against custom and the wishes of the Church, many were buried at sea beyond the mouth of the Tagus. The army was deployed to keep order, gallows went up to deter looters and more than thirty people were publicly executed, and able-bodied residents were kept from fleeing and pressed into the relief work.",
    "date": {
     "year": 1755,
     "month": 11,
@@ -1862,9 +1907,9 @@
   },
   {
    "id": "aftershocks",
-   "title": "Aftershocks and Meknes",
+   "title": "Later quakes and Meknes",
    "time": "18 to 27 November 1755",
-   "narrative": "Further tremors followed. Reports for 18 and 19 November describe a separate local series of earthquakes that are hard to tell apart from the events of 1 November. In Morocco a quake on 27 November is catalogued separately as the Meknes earthquake. Together with the main shock, the fires and the waves, Álvaro Pereira put the total dead in Portugal, Spain and Morocco at 40,000 to 50,000.",
+   "narrative": "Further tremors followed. A 2009 study found contemporary reports of the 1 November event vague and hard to separate from reports of another local series of earthquakes on 18 and 19 November. On 27 November an earthquake of magnitude 6.5 to 7.0 devastated Fez and Meknes in Morocco, killing at least 15,000 people in the two cities; once regarded as an aftershock, it probably ruptured a separate fault. For the 1 November earthquake and the fires and tsunami that followed, the economic historian Álvaro Pereira put the dead in Portugal, Spain and Morocco at 40,000 to 50,000.",
    "date": {
     "year": 1755,
     "month": 11,
@@ -1944,7 +1989,7 @@
    "id": "legacy",
    "title": "A shock to Europe",
    "time": "1755 onward",
-   "narrative": "The disaster was debated by Enlightenment thinkers, Voltaire among them, and fed arguments about theodicy. It exposed political tensions in Portugal and disrupted its empire. Because it was the first earthquake studied scientifically for its effects over a wide area, it is counted as the birth of modern seismology and earthquake engineering.",
+   "narrative": "The disaster was debated by Enlightenment thinkers, Voltaire among them, and fed arguments about theodicy. It sharpened political tensions in Portugal and profoundly disrupted its empire. Because it was the first earthquake studied scientifically for its effects over a wide area, it is counted as the birth of modern seismology and earthquake engineering.",
    "date": {
     "year": 1755,
     "month": 12,

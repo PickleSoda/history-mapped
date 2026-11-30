@@ -25,9 +25,9 @@
   ],
   "zoom": 3.2
  },
- "intro": "In 1527 about 600 men sailed from Spain under Pánfilo de Narváez to conquer La Florida. Hurricanes, desertions, a failed march to a gold-rich Apalachee that did not exist, and homemade boats wrecked on the Texas coast reduced them to a handful. Four survivors, among them the royal treasurer Álvar Núñez Cabeza de Vaca and the enslaved African Estevanico, lived for years among the peoples of the Gulf coast, then walked across Texas and northern Mexico until they met Spaniards near Culiacán in 1536. This story replays the voyage, the march, the rafts and the long walk, marking every reconstructed leg.",
+ "intro": "In 1527 about 600 men sailed from Spain under Pánfilo de Narváez to conquer La Florida. Hurricanes, desertions, a failed march to Apalachee, which had maize but none of the hoped-for gold, and homemade boats wrecked on the Texas coast reduced them to a handful. Four survivors, among them the royal treasurer Álvar Núñez Cabeza de Vaca and the enslaved African Estevanico, spent years enslaved by peoples of the Gulf coast, then walked across Texas and northern Mexico until they met Spaniards near Culiacán in 1536. This story replays the voyage, the march, the rafts and the long walk, marking every reconstructed leg.",
  "outcome": "Four of some 600 men reached New Spain in 1536; Cabeza de Vaca's later account became a key early record of the peoples of the Gulf and the Southwest.",
- "uncertainty": "The Atlantic and Caribbean tracks, the Tampa Bay landing, the march to Apalachee, the coastal raft route and the entire walk from Galveston to Culiacán are reconstructions: Cabeza de Vaca wrote from memory, without instruments, and scholars disagree on the landing place and the inland route, some placing parts of it in New Mexico and Arizona. Dates between 1528 and 1536 are spread from the sources' 'four years' of captivity and 'roughly eight years' in all. The Aute point and the captivity area are approximate. His return to Spain in 1537 is not drawn.",
+ "uncertainty": "The sea tracks, the landing, the march to Apalachee, the raft route and the whole walk from Galveston to Culiacán are reconstructions: Cabeza de Vaca wrote from memory, without instruments, and scholars disagree on the landing place and the inland route, some placing parts of it in New Mexico and Arizona; the walk is described as generally southward, and elsewhere as heading west and gradually south. The landing is also placed at Boca Ciega Bay (the Jungle Prada Site, St. Petersburg), north of the entrance to Tampa Bay. After the storm, one account has the commanders pushing on toward Florida rather than returning to Cuba; others have the fleet bound for the Río de las Palmas, near present-day Tampico, until storms and winds forced it north to Florida. The boats are given as five carrying 242 men, and elsewhere as four rafts with 240 men. The wreck on Malhado is dated November 1528, and elsewhere by September 1528; some historians place it at Galveston, while many others think Follet's Island, immediately southwest of Galveston Island, more likely. The captivity is given as four years, and elsewhere as six years on or near Galveston Island, with the escape dated to 1534. Several accounts say only four of the expedition's original members survived; one also names a fifth known survivor, Juan Ortiz, and says the ships left for Mexico after searching for the land party for nearly a year. Dates between 1528 and 1536 are approximate, as are the Aute point and the captivity area.",
  "legend": [
   {
    "swatch": "#1d4ed8",
@@ -173,10 +173,10 @@
   {
    "id": "tampa",
    "kind": "site",
-   "label": "Landing (probably Tampa Bay)",
+   "label": "Landing near Tampa Bay (Boca Ciega Bay)",
    "at": [
-    -82.572,
-    27.689
+    -82.752,
+    27.789
    ],
    "entity": {
     "name": "Tampa Bay landing"
@@ -201,8 +201,8 @@
    "kind": "site",
    "label": "Aute",
    "at": [
-    -84.1,
-    30.0
+    -84.22,
+    30.2
    ],
    "entity": {
     "name": "Aute"
@@ -617,36 +617,72 @@
      22.146
     ],
     [
-     -80.9768,
-     22.0738
+     -80.5,
+     21.95
     ],
     [
-     -81.5,
-     22.0
+     -81.0507,
+     21.7759
     ],
     [
-     -82.2497,
-     22.0517
+     -81.6,
+     21.6
     ],
     [
-     -83.0,
-     22.1
+     -82.2008,
+     21.4011
     ],
     [
-     -82.6807,
-     22.6178
+     -82.8,
+     21.2
     ],
     [
-     -82.359,
-     23.135
+     -83.499,
+     21.4015
     ],
     [
-     -82.7691,
-     23.6911
+     -84.2,
+     21.6
     ],
     [
-     -83.1828,
-     24.2461
+     -84.6746,
+     21.7257
+    ],
+    [
+     -85.15,
+     21.85
+    ],
+    [
+     -85.0,
+     22.35
+    ],
+    [
+     -84.6011,
+     22.7255
+    ],
+    [
+     -84.2,
+     23.1
+    ],
+    [
+     -83.7004,
+     23.2008
+    ],
+    [
+     -83.2,
+     23.3
+    ],
+    [
+     -82.5,
+     23.3
+    ],
+    [
+     -82.8638,
+     23.8009
+    ],
+    [
+     -83.2305,
+     24.3009
     ],
     [
      -83.6,
@@ -661,12 +697,16 @@
      26.5
     ],
     [
-     -83.0385,
-     27.0953
+     -83.152,
+     27.1404
     ],
     [
-     -82.572,
-     27.689
+     -82.8,
+     27.78
+    ],
+    [
+     -82.752,
+     27.789
     ]
    ],
    "active": false,
@@ -679,20 +719,20 @@
    "label": "Narváez's march to Apalachee, 1528",
    "line": [
     [
-     -82.572,
-     27.689
+     -82.752,
+     27.789
     ],
     [
-     -82.4,
-     28.0
+     -82.7,
+     28.1
     ],
     [
-     -82.4994,
-     28.3334
+     -82.7,
+     28.4
     ],
     [
-     -82.5994,
-     28.6667
+     -82.7,
+     28.7
     ],
     [
      -82.7,
@@ -737,44 +777,56 @@
    "label": "The five boats, 1528",
    "line": [
     [
-     -84.1,
-     30.0
+     -84.18,
+     30.02
     ],
     [
-     -84.8007,
-     29.9018
-    ],
-    [
-     -85.5,
+     -84.35,
      29.8
     ],
     [
-     -86.498,
-     30.0038
+     -84.8,
+     29.55
+    ],
+    [
+     -85.45,
+     29.55
+    ],
+    [
+     -85.55,
+     29.85
+    ],
+    [
+     -86.5233,
+     30.0286
     ],
     [
      -87.5,
      30.2
     ],
     [
-     -88.0708,
-     29.8358
+     -88.0045,
+     29.7519
     ],
     [
-     -88.6375,
-     29.4691
+     -88.5044,
+     29.3019
     ],
     [
-     -89.2,
-     29.1
+     -89.0,
+     28.85
     ],
     [
-     -89.9662,
-     29.1377
+     -89.6,
+     28.75
     ],
     [
-     -90.7328,
-     29.171
+     -90.1997,
+     28.8013
+    ],
+    [
+     -90.8,
+     28.85
     ],
     [
      -91.5,
@@ -943,52 +995,88 @@
      28.2
     ],
     [
-     -104.7859,
-     28.0014
+     -104.6352,
+     27.9003
     ],
     [
-     -105.0708,
-     27.8023
+     -104.7696,
+     27.6005
     ],
     [
-     -105.3547,
-     27.6026
+     -104.9032,
+     27.3006
     ],
     [
-     -105.6375,
-     27.4023
+     -105.0362,
+     27.0005
     ],
     [
-     -105.9192,
-     27.2014
+     -105.1684,
+     26.7003
     ],
     [
-     -106.2,
-     27.0
+     -105.3,
+     26.4
     ],
     [
-     -106.4016,
-     26.7004
+     -105.6669,
+     26.3926
     ],
     [
-     -106.6021,
-     26.4006
+     -106.0338,
+     26.3843
     ],
     [
-     -106.8016,
-     26.1004
+     -106.4006,
+     26.3751
     ],
     [
-     -107.0,
-     25.8
+     -106.7674,
+     26.3649
     ],
     [
-     -107.1317,
-     25.4661
+     -107.134,
+     26.3538
     ],
     [
-     -107.2627,
-     25.1321
+     -107.5007,
+     26.3417
+    ],
+    [
+     -107.8672,
+     26.3288
+    ],
+    [
+     -108.2336,
+     26.3148
+    ],
+    [
+     -108.6,
+     26.3
+    ],
+    [
+     -108.4995,
+     26.0334
+    ],
+    [
+     -108.3995,
+     25.7667
+    ],
+    [
+     -108.3,
+     25.5
+    ],
+    [
+     -108.0723,
+     25.325
+    ],
+    [
+     -107.8452,
+     25.1497
+    ],
+    [
+     -107.6188,
+     24.974
     ],
     [
      -107.393,
@@ -1175,7 +1263,7 @@
    "id": "departure",
    "title": "Five ships leave Sanlúcar",
    "time": "June 1527",
-   "narrative": "In December 1526 Charles V commissioned Pánfilo de Narváez to explore and settle La Florida, and named Álvar Núñez Cabeza de Vaca royal treasurer, second in rank. A veteran of the Italian wars and the Comunero revolt, Cabeza de Vaca sailed with Narváez on 17 June 1527 with five vessels carrying about 600 soldiers and colonists, a few married women and enslaved Africans. The Atlantic track on the map is a reconstruction between the departure port and the first stop at Hispaniola.",
+   "narrative": "In December 1526 Charles V commissioned Pánfilo de Narváez to explore, conquer and settle La Florida. In 1527 Álvar Núñez Cabeza de Vaca was appointed royal treasurer of the expedition, a post that made him second in command. A veteran of the Italian Wars and of the Revolt of the Comuneros, he sailed with Narváez from Sanlúcar de Barrameda on 17 June 1527: five vessels carrying 600 soldiers and colonists, among them a few married women and enslaved Africans.",
    "positions": {
     "fleet": {
      "at": [
@@ -1961,7 +2049,7 @@
    "id": "hispaniola",
    "title": "Hispaniola and Santiago de Cuba",
    "time": "Summer-autumn 1527",
-   "narrative": "At Hispaniola the expedition spent forty-five days reprovisioning and bought a sixth ship, but more than 140 men chose to stay behind. Horses were scarce, so the fleet went on to Cuba and anchored at Santiago. There Narváez sent Cabeza de Vaca with two ships to Trinidad on the south coast to gather supplies, while he himself stayed to recruit men and find horses.",
+   "narrative": "At Hispaniola the expedition spent forty-five days reprovisioning and bought a sixth ship, but more than 140 men chose to stay behind. Horses were scarce, so the fleet went on to Cuba and anchored at Santiago. There Narváez sent Cabeza de Vaca with two ships further along the coast to Trinidad to collect supplies, while he took the other four ships to the Gulf of Guacanayabo.",
    "positions": {
     "fleet": {
      "at": [
@@ -2015,7 +2103,7 @@
     {
      "name": "Pánfilo de Narváez",
      "wikidata": "Q40524",
-     "role": "stayed at Santiago"
+     "role": "took four ships to the Gulf of Guacanayabo"
     }
    ],
    "features": {
@@ -2824,6 +2912,14 @@
       [
        -75.829,
        20.022
+      ],
+      [
+       -77.5,
+       19.8
+      ],
+      [
+       -79.2,
+       21.3
       ],
       [
        -79.967,
@@ -3714,12 +3810,12 @@
    "id": "storm",
    "title": "Blown into the Gulf",
    "time": "February-April 1528",
-   "narrative": "The fleet set out to pick up the last ship at Havana, but another storm drove it off course into the Gulf of Mexico. Short of food and fresh water, the commanders chose to push on to Florida rather than fight their way back to Cuba. In April they sighted land and went ashore. The landing place has long been disputed, though more recent opinion favours the vicinity of Tampa Bay, where they met villages of the Safety Harbor culture.",
+   "narrative": "The fleet set out to pick up the last ship at Havana and rounded the western tip of Cuba, but before reaching the port another storm drove it off course into the Gulf of Mexico. Short of supplies and fresh water, they pressed on rather than try to get back to Cuba. In April they sighted land and went ashore. The landing place has long been debated, though more recent opinion leans toward the vicinity of Tampa Bay, where they met villages of the Safety Harbor culture.",
    "positions": {
     "fleet": {
      "at": [
-      -82.572,
-      27.689
+      -82.752,
+      27.789
      ]
     }
    },
@@ -3733,20 +3829,40 @@
        22.146
       ],
       [
-       -80.453,
-       22.146
+       -80.5,
+       21.95
       ],
       [
-       -81.5,
-       22.0
+       -81.6,
+       21.6
       ],
       [
-       -83.0,
-       22.1
+       -82.8,
+       21.2
       ],
       [
-       -82.359,
-       23.135
+       -84.2,
+       21.6
+      ],
+      [
+       -85.15,
+       21.85
+      ],
+      [
+       -85.0,
+       22.35
+      ],
+      [
+       -84.2,
+       23.1
+      ],
+      [
+       -83.2,
+       23.3
+      ],
+      [
+       -82.5,
+       23.3
       ],
       [
        -83.6,
@@ -3757,8 +3873,12 @@
        26.5
       ],
       [
-       -82.572,
-       27.689
+       -82.8,
+       27.78
+      ],
+      [
+       -82.752,
+       27.789
       ]
      ],
      "conjectural": true
@@ -3800,68 +3920,128 @@
        22.146
       ],
       [
-       -80.8022,
-       22.0981
+       -80.5,
+       21.95
       ],
       [
-       -81.1512,
-       22.0494
+       -80.7755,
+       21.8632
       ],
       [
-       -81.5,
-       22.0
+       -81.0507,
+       21.7759
       ],
       [
-       -81.8748,
-       22.0263
+       -81.3255,
+       21.6882
       ],
       [
-       -82.2497,
-       22.0517
+       -81.6,
+       21.6
       ],
       [
-       -82.6248,
-       22.0763
+       -81.9006,
+       21.5008
       ],
       [
-       -83.0,
+       -82.2008,
+       21.4011
+      ],
+      [
+       -82.5006,
+       21.3008
+      ],
+      [
+       -82.8,
+       21.2
+      ],
+      [
+       -83.1493,
+       21.3011
+      ],
+      [
+       -83.499,
+       21.4015
+      ],
+      [
+       -83.8493,
+       21.5011
+      ],
+      [
+       -84.2,
+       21.6
+      ],
+      [
+       -84.5163,
+       21.6839
+      ],
+      [
+       -84.833,
+       21.7673
+      ],
+      [
+       -85.15,
+       21.85
+      ],
+      [
+       -85.0751,
        22.1
       ],
       [
-       -82.8406,
-       22.359
+       -85.0,
+       22.35
       ],
       [
-       -82.6807,
-       22.6178
+       -84.7343,
+       22.6004
       ],
       [
-       -82.5202,
-       22.8765
+       -84.4676,
+       22.8504
       ],
       [
-       -82.359,
-       23.135
+       -84.2,
+       23.1
       ],
       [
-       -82.5636,
-       23.4132
+       -83.867,
+       23.1674
       ],
       [
-       -82.7691,
-       23.6911
+       -83.5337,
+       23.234
       ],
       [
-       -82.9755,
-       23.9687
+       -83.2,
+       23.3
       ],
       [
-       -83.1828,
-       24.2461
+       -82.85,
+       23.3004
       ],
       [
-       -83.3909,
-       24.5232
+       -82.5,
+       23.3
+      ],
+      [
+       -82.6816,
+       23.5505
+      ],
+      [
+       -82.8638,
+       23.8009
+      ],
+      [
+       -83.0468,
+       24.051
+      ],
+      [
+       -83.2305,
+       24.3009
+      ],
+      [
+       -83.4149,
+       24.5506
       ],
       [
        -83.6,
@@ -3888,24 +4068,24 @@
        26.5
       ],
       [
-       -83.316,
-       26.7383
+       -83.3265,
+       26.8203
       ],
       [
-       -83.1312,
-       26.9763
+       -83.152,
+       27.1404
       ],
       [
-       -82.9456,
-       27.2141
+       -82.9765,
+       27.4603
       ],
       [
-       -82.7592,
-       27.4517
+       -82.8,
+       27.78
       ],
       [
-       -82.572,
-       27.689
+       -82.752,
+       27.789
       ]
      ]
     },
@@ -3936,12 +4116,12 @@
      "type": "march",
      "path": [
       [
-       -82.572,
-       27.689
+       -82.752,
+       27.789
       ],
       [
-       -82.4,
-       28.0
+       -82.7,
+       28.1
       ],
       [
        -82.7,
@@ -3973,18 +4153,13 @@
      "wikidata": "Q250763",
      "role": "marched north"
     }
-   ],
-   "features": {
-    "tampa": {
-     "state": "contested"
-    }
-   }
+   ]
   },
   {
    "id": "apalachee",
    "title": "Through swamp to Apalachee",
    "time": "June-July 1528",
-   "narrative": "After fifteen days without meeting anyone, the column fought off about 200 people at a swift river, probably the Withlacoochee. Cabeza de Vaca led a scouting party downriver and found neither ships nor harbour. Seven weeks after leaving the coast the Spanish reached a village of forty houses, which their guides called Apalachee. He took it with about fifty men and found food and hostages but no gold. Raids on the column killed and wounded some of the Spanish.",
+   "narrative": "After fifteen days without meeting anyone, the column fought off about 200 people at a swift river, probably the Withlacoochee. Cabeza de Vaca led a scouting party downriver and found neither ships nor harbour. Seven weeks after leaving the coast the Spanish reached a village of forty houses, which their guides called Apalachee. Cabeza de Vaca seized it with about fifty men and met no resistance; he rounded up the women and children he found there as hostages, and the houses held plenty of food but no gold. Apalachee warriors soon attacked the occupied village and harassed the Spanish for the next three weeks.",
    "positions": {
     "army": {
      "at": [
@@ -4050,20 +4225,20 @@
      "active": true,
      "line": [
       [
-       -82.572,
-       27.689
+       -82.752,
+       27.789
       ],
       [
-       -82.4,
-       28.0
+       -82.7,
+       28.1
       ],
       [
-       -82.4994,
-       28.3334
+       -82.7,
+       28.4
       ],
       [
-       -82.5994,
-       28.6667
+       -82.7,
+       28.7
       ],
       [
        -82.7,
@@ -4110,22 +4285,22 @@
    "id": "rafts",
    "title": "Horses eaten, five boats built",
    "time": "August-September 1528",
-   "narrative": "Told that a village called Aute was rich, the Spanish pushed on through the swamps, only to find it burned and abandoned, though unharvested fields gave them food. They gave up the interior and tried for Pánuco. They ate their horses, melted stirrups and spurs into nails and tools with a deerskin bellows, and built five boats. On 22 September 1528 the 242 survivors set out westward along the coast, about fifty men to a boat, Cabeza de Vaca commanding one.",
+   "narrative": "Told that a village called Aute was rich, the Spanish pushed on through the swamps under attack, a few of them killed and more wounded, only to find Aute burned and abandoned, though its unharvested fields gave them food. They gave up the interior and tried for Pánuco. By Apalachee Bay, which they named the Bay of Horses, they ate their horses, forged stirrups, spurs and other metal into tools and nails with a deerskin bellows, and built five boats. On 22 September 1528 the 242 survivors set out westward along the coast, about fifty men to a boat, Cabeza de Vaca commanding one.",
    "positions": {
     "fleet": {
      "state": "hidden"
     },
     "army": {
      "at": [
-      -84.1,
-      30.0
+      -84.22,
+      30.2
      ],
      "state": "hidden"
     },
     "rafts": {
      "at": [
-      -85.5,
-      29.8
+      -85.55,
+      29.85
      ]
     }
    },
@@ -4139,8 +4314,8 @@
        30.438
       ],
       [
-       -84.1,
-       30.0
+       -84.22,
+       30.2
       ]
      ],
      "conjectural": true
@@ -4150,12 +4325,24 @@
      "type": "sail",
      "path": [
       [
-       -84.1,
-       30.0
+       -84.18,
+       30.02
       ],
       [
-       -85.5,
+       -84.35,
        29.8
+      ],
+      [
+       -84.8,
+       29.55
+      ],
+      [
+       -85.45,
+       29.55
+      ],
+      [
+       -85.55,
+       29.85
       ]
      ],
      "conjectural": true
@@ -4209,16 +4396,24 @@
      "type": "sail",
      "path": [
       [
-       -85.5,
-       29.8
+       -85.55,
+       29.85
       ],
       [
        -87.5,
        30.2
       ],
       [
-       -89.2,
-       29.1
+       -89.0,
+       28.85
+      ],
+      [
+       -89.6,
+       28.75
+      ],
+      [
+       -90.8,
+       28.85
       ],
       [
        -91.5,
@@ -4268,88 +4463,100 @@
      "active": true,
      "line": [
       [
-       -84.1,
-       30.0
+       -84.18,
+       30.02
       ],
       [
-       -84.4505,
-       29.9514
-      ],
-      [
-       -84.8007,
-       29.9018
-      ],
-      [
-       -85.1505,
-       29.8514
-      ],
-      [
-       -85.5,
+       -84.35,
        29.8
       ],
       [
-       -85.8987,
-       29.8824
+       -84.5753,
+       29.6752
       ],
       [
-       -86.2981,
-       29.9636
+       -84.8,
+       29.55
       ],
       [
-       -86.6981,
-       30.0436
+       -85.125,
+       29.5504
       ],
       [
-       -87.0987,
-       30.1224
+       -85.45,
+       29.55
+      ],
+      [
+       -85.55,
+       29.85
+      ],
+      [
+       -85.9389,
+       29.9223
+      ],
+      [
+       -86.3283,
+       29.9934
+      ],
+      [
+       -86.7184,
+       30.0635
+      ],
+      [
+       -87.1089,
+       30.1323
       ],
       [
        -87.5,
        30.2
       ],
       [
-       -87.7859,
-       30.0182
+       -87.7528,
+       29.9762
       ],
       [
-       -88.0708,
-       29.8358
+       -88.0045,
+       29.7519
       ],
       [
-       -88.3546,
-       29.6527
+       -88.255,
+       29.5271
       ],
       [
-       -88.6375,
-       29.4691
+       -88.5044,
+       29.3019
       ],
       [
-       -88.9192,
-       29.2848
+       -88.7528,
+       29.0762
       ],
       [
-       -89.2,
-       29.1
+       -89.0,
+       28.85
       ],
       [
-       -89.583,
-       29.1194
+       -89.3001,
+       28.8003
       ],
       [
-       -89.9662,
-       29.1377
+       -89.6,
+       28.75
       ],
       [
-       -90.3494,
-       29.1549
+       -89.9997,
+       28.7845
       ],
       [
-       -90.7328,
-       29.171
+       -90.3997,
+       28.8178
       ],
       [
-       -91.1164,
-       29.1861
+       -90.8,
+       28.85
+      ],
+      [
+       -91.1494,
+       29.0255
       ],
       [
        -91.5,
@@ -4394,8 +4601,7 @@
      ]
     },
     "malhado": {
-     "active": true,
-     "state": "founded"
+     "active": true
     }
    }
   },
@@ -4403,7 +4609,7 @@
    "id": "captivity",
    "title": "Years among the coastal peoples",
    "time": "November 1528 - about 1532",
-   "narrative": "The survivors dwindled quickly and were held for about four years by nomadic groups of the upper Texas coast, including the Han and the Capoque. Only four men finally escaped: Cabeza de Vaca, Andrés Dorantes, Alonso del Castillo and Dorantes's enslaved African, Estevanico. Cabeza de Vaca became a trader and healer, which gave him the freedom to move between groups and to study how they lived.",
+   "narrative": "As their numbers dwindled, the survivors were enslaved for four years by nomadic peoples of the upper Gulf Coast, among them the Han and the Capoque. Only four men finally escaped: Cabeza de Vaca, Andrés Dorantes, Alonso del Castillo and Dorantes's enslaved African, Estevanico. Cabeza de Vaca became a trader and healer, which gave him some freedom to travel among the tribes; he later wrote detailed notes on the customs of the peoples he met.",
    "positions": {
     "rafts": {
      "state": "hidden"
@@ -4411,7 +4617,7 @@
     "four": {
      "at": [
       -95.6,
-      28.7
+      29.05
      ]
     }
    },
@@ -4426,7 +4632,7 @@
       ],
       [
        -95.6,
-       28.7
+       29.05
       ]
      ],
      "conjectural": true
@@ -4515,12 +4721,12 @@
    "id": "texas",
    "title": "South across Texas",
    "time": "about 1532-1535",
-   "narrative": "The four walked generally south and then west through what is now Texas, keeping near the coast and then turning inland to avoid hostile peoples. Accounts say native followers joined them as they went, since many regarded the strangers as healers with the power of the sun. The exact line is argued by researchers: Cabeza de Vaca wrote only from memory in Spain, without instruments, and by his own admission erred in chronology and geography.",
+   "narrative": "The four walked generally south through what is now Texas and the north-eastern Mexican states of Tamaulipas, Nuevo León and Coahuila, keeping near the Gulf Coast and then turning inland because of the threat of hostile peoples. Numerous native followers joined them, regarding them as 'children of the sun', endowed with the power to heal and destroy. Many researchers have tried to trace the route: Cabeza de Vaca wrote only from memory once back in Spain, without instruments, and historians recognise numerous errors in his chronology and geography.",
    "positions": {
     "four": {
      "at": [
-      -104.5,
-      28.2
+      -102.5,
+      27.8
      ]
     }
    },
@@ -4531,7 +4737,7 @@
      "path": [
       [
        -95.6,
-       28.7
+       29.05
       ],
       [
        -96.5,
@@ -4552,10 +4758,6 @@
       [
        -102.5,
        27.8
-      ],
-      [
-       -104.5,
-       28.2
       ]
      ],
      "conjectural": true
@@ -4703,30 +4905,6 @@
       [
        -102.5,
        27.8
-      ],
-      [
-       -102.8323,
-       27.8687
-      ],
-      [
-       -103.165,
-       27.9365
-      ],
-      [
-       -103.4981,
-       28.0036
-      ],
-      [
-       -103.8317,
-       28.0699
-      ],
-      [
-       -104.1656,
-       28.1353
-      ],
-      [
-       -104.5,
-       28.2
       ]
      ]
     }
@@ -4734,9 +4912,9 @@
   },
   {
    "id": "sinaloa",
-   "title": "Over the Sierra to Culiacán",
-   "time": "1535-1536",
-   "narrative": "From Coahuila the walkers continued through Nueva Vizcaya, the present Chihuahua and Durango, and then down toward the Gulf of California coast in Sinaloa. The route is traced differently by different scholars, and some place parts of it in New Mexico and Arizona. Near Culiacán they first met fellow Spaniards, the first Europeans Cabeza de Vaca had seen since the disaster in Florida.",
+   "title": "Through Nueva Vizcaya to Culiacán",
+   "time": "1535 - July 1536",
+   "narrative": "From Coahuila the walkers continued through Nueva Vizcaya, the present Chihuahua and Durango, and then down the Gulf of California coast to what is now Sinaloa. The route is traced differently by different researchers, and some place parts of it in New Mexico and Arizona. In July 1536, near Culiacán, they first encountered fellow Spaniards, men on a slave-taking expedition for New Spain; until then they had met no other Europeans.",
    "positions": {
     "four": {
      "at": [
@@ -4751,16 +4929,24 @@
      "type": "explore",
      "path": [
       [
+       -102.5,
+       27.8
+      ],
+      [
        -104.5,
        28.2
       ],
       [
-       -106.2,
-       27.0
+       -105.3,
+       26.4
       ],
       [
-       -107.0,
-       25.8
+       -108.6,
+       26.3
+      ],
+      [
+       -108.3,
+       25.5
       ],
       [
        -107.393,
@@ -4775,7 +4961,7 @@
     "month": 6,
     "end": {
      "year": 1536,
-     "month": 3
+     "month": 7
     }
    },
    "camera": {
@@ -4795,7 +4981,7 @@
     {
      "name": "Álvar Núñez Cabeza de Vaca",
      "wikidata": "Q250763",
-     "role": "reached Spanish settlers"
+     "role": "met a Spanish slave-taking party"
     }
    ],
    "features": {
@@ -4938,52 +5124,88 @@
        28.2
       ],
       [
-       -104.7859,
-       28.0014
+       -104.6352,
+       27.9003
       ],
       [
-       -105.0708,
-       27.8023
+       -104.7696,
+       27.6005
       ],
       [
-       -105.3547,
-       27.6026
+       -104.9032,
+       27.3006
       ],
       [
-       -105.6375,
-       27.4023
+       -105.0362,
+       27.0005
       ],
       [
-       -105.9192,
-       27.2014
+       -105.1684,
+       26.7003
       ],
       [
-       -106.2,
-       27.0
+       -105.3,
+       26.4
       ],
       [
-       -106.4016,
-       26.7004
+       -105.6669,
+       26.3926
       ],
       [
-       -106.6021,
-       26.4006
+       -106.0338,
+       26.3843
       ],
       [
-       -106.8016,
-       26.1004
+       -106.4006,
+       26.3751
       ],
       [
-       -107.0,
-       25.8
+       -106.7674,
+       26.3649
       ],
       [
-       -107.1317,
-       25.4661
+       -107.134,
+       26.3538
       ],
       [
-       -107.2627,
-       25.1321
+       -107.5007,
+       26.3417
+      ],
+      [
+       -107.8672,
+       26.3288
+      ],
+      [
+       -108.2336,
+       26.3148
+      ],
+      [
+       -108.6,
+       26.3
+      ],
+      [
+       -108.4995,
+       26.0334
+      ],
+      [
+       -108.3995,
+       25.7667
+      ],
+      [
+       -108.3,
+       25.5
+      ],
+      [
+       -108.0723,
+       25.325
+      ],
+      [
+       -107.8452,
+       25.1497
+      ],
+      [
+       -107.6188,
+       24.974
       ],
       [
        -107.393,
@@ -4999,8 +5221,8 @@
   {
    "id": "mexico",
    "title": "Mexico City",
-   "time": "1536",
-   "narrative": "From Culiacán the survivors went on to Mexico City, the capital of New Spain, having walked and wandered for some eight years. Of the roughly 600 who sailed with Narváez, only these four are known to have come home. From Mexico Cabeza de Vaca sailed back to Europe in 1537, an event that lies beyond this story's span.",
+   "time": "Later in 1536",
+   "narrative": "The Spaniards accompanied the survivors to Mexico City, the capital of New Spain, after some eight years of wandering. Of the castaways enslaved on the Gulf coast, only these four escaped. The ships had searched for the land party for nearly a year before leaving for Mexico, and Juan Ortiz, a member of the naval force, was captured by the Uzita and lived among Native Americans until Hernando de Soto's expedition rescued him. From Mexico Cabeza de Vaca sailed back to Europe in 1537.",
    "positions": {
     "four": {
      "at": [
@@ -5035,8 +5257,7 @@
     }
    ],
    "date": {
-    "year": 1536,
-    "month": 4
+    "year": 1536
    },
    "camera": {
     "center": [
@@ -5198,52 +5419,88 @@
        28.2
       ],
       [
-       -104.7859,
-       28.0014
+       -104.6352,
+       27.9003
       ],
       [
-       -105.0708,
-       27.8023
+       -104.7696,
+       27.6005
       ],
       [
-       -105.3547,
-       27.6026
+       -104.9032,
+       27.3006
       ],
       [
-       -105.6375,
-       27.4023
+       -105.0362,
+       27.0005
       ],
       [
-       -105.9192,
-       27.2014
+       -105.1684,
+       26.7003
       ],
       [
-       -106.2,
-       27.0
+       -105.3,
+       26.4
       ],
       [
-       -106.4016,
-       26.7004
+       -105.6669,
+       26.3926
       ],
       [
-       -106.6021,
-       26.4006
+       -106.0338,
+       26.3843
       ],
       [
-       -106.8016,
-       26.1004
+       -106.4006,
+       26.3751
       ],
       [
-       -107.0,
-       25.8
+       -106.7674,
+       26.3649
       ],
       [
-       -107.1317,
-       25.4661
+       -107.134,
+       26.3538
       ],
       [
-       -107.2627,
-       25.1321
+       -107.5007,
+       26.3417
+      ],
+      [
+       -107.8672,
+       26.3288
+      ],
+      [
+       -108.2336,
+       26.3148
+      ],
+      [
+       -108.6,
+       26.3
+      ],
+      [
+       -108.4995,
+       26.0334
+      ],
+      [
+       -108.3995,
+       25.7667
+      ],
+      [
+       -108.3,
+       25.5
+      ],
+      [
+       -108.0723,
+       25.325
+      ],
+      [
+       -107.8452,
+       25.1497
+      ],
+      [
+       -107.6188,
+       24.974
       ],
       [
        -107.393,

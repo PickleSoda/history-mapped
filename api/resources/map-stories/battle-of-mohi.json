@@ -9,9 +9,9 @@
  "title": "Battle of Mohi",
  "date_label": "10-11 April 1241",
  "year": 1241,
- "intro": "In April 1241 the Mongol army that had ridden through Rus and Poland stood on the Sajo in north-eastern Hungary, facing the royal host of Bela IV, camped behind a laager of wagons at the village of Muhi. The Mongols intended to ambush the Hungarians as they crossed the flooded river, but a night skirmish at the bridge turned into an assault across the river. Batu's stone throwers cleared the bridge, Subutai crossed downstream, and the Hungarians were driven into their camp, bombarded, and slaughtered as they fled through a gap that the Mongols had left on purpose.",
+ "intro": "In April 1241 the main Mongol army under Batu and Subutai, which had entered Hungary through the Verecke Pass, stood on the Sajo, facing the royal host of Bela IV, camped behind a laager of wagons at Muhi. The Mongols probably meant to ambush the Hungarians as they crossed the flooded river, but a night skirmish at the bridge turned into an assault across the river. Batu's stone throwers cleared the bridge, Subutai crossed downstream, and the Hungarians were driven into their camp, bombarded, and slaughtered as they fled through a gap that the Mongols had left on purpose.",
  "outcome": "Mongol victory: the royal Hungarian army was destroyed and the kingdom was overrun.",
- "uncertainty": "Strengths are uncertain; contemporary sources give 15,000 to 30,000 Mongols and Hungarian dead near 10,000. The Sajo course, the bridge, the northern ford and Subutai's crossing are reconstructed, as are the sizes and positions of all blocks and the exact timings. The Mongol plan is debated: a river ambush as at the Kalka seems more likely than an assault on the camp.",
+ "uncertainty": "Strengths are uncertain. Contemporary sources give about 15,000 to 30,000 Mongols; Rashid al-Din put the Mongol force for the whole Central European invasion at 40,000 horsemen, only part of it at Muhi. The Epternacher Notiz gives 10,000 Hungarian dead, suggesting an army of about that size; other estimates are 25,000, 50,000 and 80,000, and by another account Bela could muster fewer than 60,000. Juvaini's 400,000 Hungarians is clearly exaggerated, and one Hungarian chronicler's 500,000 invading Mongols is unlikely. The Mongol plan is debated: a river ambush as at the Kalka seems more likely than an assault on the camp, but this is not certain. Accounts differ on who kept the Mongols to the attack: the Yuan Shi credits Subutai, while John of Plano Carpini, seemingly relaying a version meant to glorify Batu, credits Batu. The Sajo's course in 1241, the site of the bridge, the northern ford and Subutai's crossing, the positions and sizes of the forces and the exact timings are reconstructed.",
  "sources": [
   {
    "title": "Battle of Mohi - Wikipedia",
@@ -46,7 +46,7 @@
     }
    ],
    "strength": "c. 15,000-30,000 (contemporary sources)",
-   "losses": "a few hundred to several thousand"
+   "losses": "several hundred to several thousand (modern estimates)"
   },
   {
    "id": "hungary",
@@ -73,7 +73,7 @@
      "role": "archbishop of Kalocsa"
     }
    ],
-   "strength": "unknown; perhaps c. 10,000-25,000",
+   "strength": "unknown; c. 10,000 if the Epternacher Notiz's dead were the whole army; other estimates 25,000, 50,000 or 80,000",
    "losses": "c. 10,000 (contemporary source)"
   }
  ],
@@ -152,40 +152,140 @@
    "label": "Sajo",
    "line": [
     [
-     20.807987,
-     48.053334
+     20.89352,
+     48.03459
     ],
     [
-     20.848291,
-     48.049737
+     20.90266,
+     48.02695
     ],
     [
-     20.868443,
-     48.047039
+     20.91035,
+     48.02653
     ],
     [
-     20.90203,
-     48.042542
+     20.91686,
+     48.02234
     ],
     [
-     20.9289,
-     48.041643
+     20.91387,
+     48.01803
     ],
     [
-     20.95577,
-     48.039844
+     20.92177,
+     48.01491
     ],
     [
-     20.975922,
-     48.040744
+     20.92605,
+     48.00851
     ],
     [
-     21.009509,
-     48.044341
+     20.9236,
+     48.00562
     ],
     [
-     21.049813,
-     48.042542
+     20.928,
+     48.00103
+    ],
+    [
+     20.92689,
+     47.99813
+    ],
+    [
+     20.92368,
+     47.99639
+    ],
+    [
+     20.92607,
+     47.99446
+    ],
+    [
+     20.92972,
+     47.99524
+    ],
+    [
+     20.93701,
+     47.99567
+    ],
+    [
+     20.93624,
+     47.99285
+    ],
+    [
+     20.93302,
+     47.99104
+    ],
+    [
+     20.92939,
+     47.99144
+    ],
+    [
+     20.92975,
+     47.9879
+    ],
+    [
+     20.93538,
+     47.98598
+    ],
+    [
+     20.94089,
+     47.98546
+    ],
+    [
+     20.94582,
+     47.98505
+    ],
+    [
+     20.94412,
+     47.98179
+    ],
+    [
+     20.94336,
+     47.97673
+    ],
+    [
+     20.94982,
+     47.97555
+    ],
+    [
+     20.9438,
+     47.97012
+    ],
+    [
+     20.94908,
+     47.96768
+    ],
+    [
+     20.94992,
+     47.96294
+    ],
+    [
+     20.95998,
+     47.96497
+    ],
+    [
+     20.97103,
+     47.95989
+    ],
+    [
+     20.97136,
+     47.95447
+    ],
+    [
+     20.97852,
+     47.9595
+    ],
+    [
+     20.98079,
+     47.9631
+    ],
+    [
+     20.99625,
+     47.96831
+    ],
+    [
+     21.00929,
+     47.96959
     ]
    ],
    "conjectural": true
@@ -195,8 +295,8 @@
    "kind": "bridge",
    "label": "Sajo bridge",
    "at": [
-    20.9289,
-    48.041643
+    20.94379,
+    47.97959
    ],
    "conjectural": true
   },
@@ -205,8 +305,8 @@
    "kind": "label",
    "label": "Northern ford",
    "at": [
-    20.868443,
-    48.047039
+    20.93883,
+    47.98565
    ],
    "conjectural": true
   },
@@ -225,100 +325,100 @@
    "label": "Woods on the far bank",
    "area": [
     [
-     20.975994,
-     48.05873
+     20.983983,
+     47.983187
     ],
     [
-     20.974389,
-     48.060359
+     20.98348,
+     47.985515
     ],
     [
-     20.969685,
-     48.061878
+     20.982003,
+     47.987684
     ],
     [
-     20.962201,
-     48.063181
+     20.979655,
+     47.989546
     ],
     [
-     20.952447,
-     48.064182
+     20.976594,
+     47.990975
     ],
     [
-     20.941089,
-     48.064811
+     20.973029,
+     47.991874
     ],
     [
-     20.9289,
-     48.065025
+     20.969204,
+     47.99218
     ],
     [
-     20.916711,
-     48.064811
+     20.965379,
+     47.991874
     ],
     [
-     20.905353,
-     48.064182
+     20.961814,
+     47.990975
     ],
     [
-     20.895599,
-     48.063181
+     20.958753,
+     47.989546
     ],
     [
-     20.888115,
-     48.061878
+     20.956405,
+     47.987684
     ],
     [
-     20.883411,
-     48.060359
+     20.954928,
+     47.985515
     ],
     [
-     20.881806,
-     48.05873
+     20.954425,
+     47.983187
     ],
     [
-     20.883411,
-     48.057101
+     20.954928,
+     47.980859
     ],
     [
-     20.888115,
-     48.055582
+     20.956405,
+     47.97869
     ],
     [
-     20.895599,
-     48.054279
+     20.958753,
+     47.976828
     ],
     [
-     20.905353,
-     48.053278
+     20.961814,
+     47.975399
     ],
     [
-     20.916711,
-     48.052649
+     20.965379,
+     47.9745
     ],
     [
-     20.9289,
-     48.052435
+     20.969204,
+     47.974194
     ],
     [
-     20.941089,
-     48.052649
+     20.973029,
+     47.9745
     ],
     [
-     20.952447,
-     48.053278
+     20.976594,
+     47.975399
     ],
     [
-     20.962201,
-     48.054279
+     20.979655,
+     47.976828
     ],
     [
-     20.969685,
-     48.055582
+     20.982003,
+     47.97869
     ],
     [
-     20.974389,
-     48.057101
+     20.98348,
+     47.980859
     ]
    ],
    "conjectural": true
@@ -432,8 +532,8 @@
   {
    "id": "camp",
    "title": "The wagon camp at Muhi",
-   "time": "Evening, 10 April 1241",
-   "narrative": "After a week of forced marches with Mongol riders harassing its column, the Hungarian host reached the flooded Sajo and halted at Muhi. The woods on the far bank hid the main Mongol army, so the king and his lords did not know it was there. Bela IV ordered the wagons drawn into a fortified camp, a tried answer to steppe horse archers. A Ruthenian runaway from the Mongols warned that they meant to take the bridge in a night attack, but few in the camp believed that a full assault was coming.",
+   "time": "10 April 1241",
+   "narrative": "After a week of forced marches with Mongol riders harassing its column, the Hungarian host reached the flooded Sajo and halted at Muhi. The woods on the far bank hid the main Mongol army, so the king and his lords did not know it was there. Bela IV ordered the wagons drawn into a fortified camp, a tried answer to steppe horse archers. A Ruthenian slave who had escaped from the Mongols warned that they intended a night attack over the bridge, but the Hungarians still did not believe that a full-scale attack was coming.",
    "positions": {
     "hu-camp": {
      "at": [
@@ -448,11 +548,11 @@
     "hu-host": {
      "at": [
       20.9289,
-      47.977342
+      47.978241
      ],
-     "facing": 0,
-     "width": 500,
-     "depth": 250,
+     "facing": 60,
+     "width": 400,
+     "depth": 180,
      "conjectural": true
     },
     "hu-king": {
@@ -460,36 +560,36 @@
       20.929706,
       47.97959
      ],
-     "facing": 0,
+     "facing": 60,
      "width": 40,
      "depth": 30
     },
     "hu-coloman": {
      "at": [
-      20.922854,
-      47.982738
+      20.92581,
+      47.981299
      ],
-     "facing": 0,
+     "facing": 60,
      "width": 250,
      "depth": 60,
      "conjectural": true
     },
     "hu-templars": {
      "at": [
-      20.934946,
-      47.982738
+      20.931587,
+      47.980669
      ],
-     "facing": 0,
+     "facing": 60,
      "width": 150,
      "depth": 50,
      "conjectural": true
     },
     "hu-bridgeguard": {
      "at": [
-      20.9289,
-      48.039844
+      20.942335,
+      47.97959
      ],
-     "facing": 0,
+     "facing": 90,
      "width": 60,
      "depth": 30,
      "state": "hidden",
@@ -497,10 +597,10 @@
     },
     "mo-vanguard": {
      "at": [
-      20.9289,
-      48.065025
+      20.966517,
+      47.982288
      ],
-     "facing": 180,
+     "facing": 270,
      "width": 300,
      "depth": 80,
      "frame": false,
@@ -508,10 +608,10 @@
     },
     "mo-batu": {
      "at": [
-      20.942335,
-      48.069522
+      20.975922,
+      47.985885
      ],
-     "facing": 180,
+     "facing": 270,
      "width": 900,
      "depth": 100,
      "frame": false,
@@ -519,10 +619,10 @@
     },
     "mo-sejban": {
      "at": [
-      20.859039,
-      48.065025
+      20.971891,
+      47.99308
      ],
-     "facing": 180,
+     "facing": 270,
      "width": 300,
      "depth": 80,
      "frame": false,
@@ -530,10 +630,10 @@
     },
     "mo-subutai": {
      "at": [
-      20.975922,
-      48.074019
+      20.974578,
+      47.974194
      ],
-     "facing": 180,
+     "facing": 270,
      "width": 700,
      "depth": 100,
      "frame": false,
@@ -541,10 +641,10 @@
     },
     "mo-stones": {
      "at": [
-      20.935617,
-      48.067723
+      20.973235,
+      47.982288
      ],
-     "facing": 180,
+     "facing": 270,
      "width": 80,
      "depth": 40,
      "frame": false,
@@ -557,12 +657,12 @@
    "id": "vanguard",
    "title": "The Mongol vanguard reaches the bridge",
    "time": "Midnight",
-   "narrative": "Batu sent a vanguard to seize the long bridge over the Sajo while the night hid the move. The riders covered the last seven kilometres in darkness and began to cross around midnight. The Hungarians had left the bridge unguarded, and their camp lay some kilometres to the south. The Mongols hoped to bring their three contingents together before the real fight.",
+   "narrative": "Batu sent a vanguard to seize the long bridge over the Sajo while the night hid the move. The riders covered the last seven kilometres in darkness and began to cross around midnight. The Hungarians had left the bridge unguarded. The Mongols hoped to bring their three contingents together before the real fight.",
    "positions": {
     "mo-vanguard": {
      "at": [
-      20.9289,
-      48.043891
+      20.945425,
+      47.97959
      ],
      "width": 250,
      "depth": 120
@@ -574,12 +674,12 @@
      "type": "advance",
      "path": [
       [
-       20.9289,
-       48.065025
+       20.966517,
+       47.982288
       ],
       [
-       20.9289,
-       48.043891
+       20.945425,
+       47.97959
       ]
      ]
     }
@@ -590,20 +690,22 @@
    "id": "sally",
    "title": "Coloman and Ugrin strike at the bridge",
    "time": "c. midnight to 02:00",
-   "narrative": "Warned by the runaway, the king's brother Coloman, Archbishop Ugrin Csak and the Templar master Rembald de Voczon rode out to defend the bridge. They caught the Mongols in the act of crossing. Crossbowmen did heavy damage on the narrow causeway, and the charging knights pushed the survivors back into the river. The vanguard was killed almost to a man. The Hungarians left a guard at the bridge and went back to camp at about 02:00, convinced that they had beaten a raiding party.",
+   "narrative": "Warned by the runaway, the king's brother Coloman, Archbishop Ugrin Csak and the Templar master Rembald de Voczon rode out to defend the bridge. They caught the Mongols in the act of crossing. Crossbowmen did heavy damage on the bridge, which was at least 200 metres long, and the Hungarians charged, cut down many and pushed the rest back over the bridge to drown in the river. The vanguard was killed almost to a man. The Hungarians left a guard at the bridge and went back to camp at about 02:00, unaware that the main Mongol army was nearby.",
    "positions": {
     "hu-coloman": {
      "at": [
-      20.928497,
-      48.038495
+      20.940723,
+      47.980399
      ],
+     "facing": 90,
      "state": "engaged"
     },
     "hu-templars": {
      "at": [
-      20.929437,
-      48.037596
+      20.940991,
+      47.978421
      ],
+     "facing": 90,
      "state": "engaged"
     },
     "mo-vanguard": {
@@ -616,12 +718,12 @@
      "type": "charge",
      "path": [
       [
-       20.922854,
-       47.982738
+       20.92581,
+       47.981299
       ],
       [
-       20.928497,
-       48.038495
+       20.940723,
+       47.980399
       ]
      ]
     },
@@ -630,12 +732,12 @@
      "type": "charge",
      "path": [
       [
-       20.934946,
-       47.982738
+       20.931587,
+       47.980669
       ],
       [
-       20.929437,
-       48.037596
+       20.940991,
+       47.978421
       ]
      ]
     }
@@ -643,8 +745,8 @@
    "notes": [
     {
      "at": [
-      20.9289,
-      48.041643
+      20.94379,
+      47.97959
      ],
      "text": "Crossbows hit the Mongols on the bridge",
      "kind": "clash"
@@ -656,20 +758,22 @@
    "id": "night-end",
    "title": "The Mongol army splits",
    "time": "Before dawn",
-   "narrative": "Batu now knew the bridge was held by crossbowmen and that the Hungarians were close. He sent Sejban north with a smaller force to find a ford and take the guards from behind. Subutai went south to throw up an emergency bridge while the Hungarians were busy at the main crossing. Before leaving, Subutai gave Batu a plan: use seven stone throwers to clear the crossbowmen from the bridgehead. The Hungarian sallying force was back in camp, celebrating.",
+   "narrative": "After the skirmish Sejban was sent north with a smaller force to cross the river at a ford and attack the bridge guard from the rear. Subutai went south to throw up an emergency bridge while the Hungarians were busy at the main crossing, and left Batu a plan: use giant stone throwers to clear the crossbowmen from the bridge. The Hungarian sallying force was back in camp, celebrating.",
    "positions": {
     "hu-coloman": {
      "at": [
-      20.923526,
-      47.982738
+      20.92581,
+      47.981299
      ],
+     "facing": 60,
      "state": "ready"
     },
     "hu-templars": {
      "at": [
-      20.934543,
-      47.982738
+      20.931587,
+      47.980669
      ],
+     "facing": 60,
      "state": "ready"
     },
     "hu-bridgeguard": {
@@ -682,29 +786,34 @@
     },
     "mo-sejban": {
      "at": [
-      20.861726,
-      48.055133
+      20.939379,
+      47.989033
      ],
+     "facing": 200,
+     "width": 250,
      "frame": true
     },
     "mo-subutai": {
      "at": [
-      20.975922,
-      48.05873
+      20.955098,
+      47.967899
      ],
+     "facing": 180,
+     "width": 500,
      "frame": true
     },
     "mo-batu": {
      "at": [
-      20.936961,
-      48.056932
+      20.954426,
+      47.980489
      ],
+     "width": 600,
      "frame": true
     },
     "mo-stones": {
      "at": [
-      20.931587,
-      48.052435
+      20.949052,
+      47.97959
      ],
      "frame": true
     }
@@ -715,12 +824,12 @@
      "type": "retreat",
      "path": [
       [
-       20.928497,
-       48.038495
+       20.940723,
+       47.980399
       ],
       [
-       20.923526,
-       47.982738
+       20.92581,
+       47.981299
       ]
      ]
     },
@@ -729,12 +838,12 @@
      "type": "retreat",
      "path": [
       [
-       20.929437,
-       48.037596
+       20.940991,
+       47.978421
       ],
       [
-       20.934543,
-       47.982738
+       20.931587,
+       47.980669
       ]
      ]
     },
@@ -743,12 +852,12 @@
      "type": "march",
      "path": [
       [
-       20.859039,
-       48.065025
+       20.971891,
+       47.99308
       ],
       [
-       20.861726,
-       48.055133
+       20.939379,
+       47.989033
       ]
      ]
     },
@@ -757,12 +866,12 @@
      "type": "march",
      "path": [
       [
-       20.975922,
-       48.074019
+       20.974578,
+       47.974194
       ],
       [
-       20.975922,
-       48.05873
+       20.955098,
+       47.967899
       ]
      ]
     },
@@ -771,12 +880,12 @@
      "type": "advance",
      "path": [
       [
-       20.942335,
-       48.069522
+       20.975922,
+       47.985885
       ],
       [
-       20.936961,
-       48.056932
+       20.954426,
+       47.980489
       ]
      ]
     },
@@ -785,12 +894,12 @@
      "type": "advance",
      "path": [
       [
-       20.935617,
-       48.067723
+       20.973235,
+       47.982288
       ],
       [
-       20.931587,
-       48.052435
+       20.949052,
+       47.97959
       ]
      ]
     }
@@ -801,34 +910,34 @@
    "id": "dawn-bridge",
    "title": "Stone throwers clear the bridge",
    "time": "Dawn",
-   "narrative": "At first light Batu's stone throwers pounded the Hungarian guard on the south end of the bridge. As the crossbowmen reeled, Sejban's detachment splashed over the northern ford and came at them from the flank. The guard gave way and fled for the camp, waking the men who had stayed asleep. The Mongols began to pour across in numbers while the main Hungarian army was still in its tents.",
+   "narrative": "At dawn Batu attacked the Hungarian guard on the bridge with the help of seven stone throwers. Sejban's detachment, which had begun crossing at the northern ford as day broke, came up behind them. The guard fell back to the camp, and the fleeing men woke the others there. Behind them the Mongols began to cross in numbers.",
    "positions": {
     "mo-stones": {
      "at": [
-      20.9289,
-      48.04524
+      20.947709,
+      47.980309
      ],
      "state": "engaged"
     },
     "hu-bridgeguard": {
      "state": "wavering",
      "at": [
-      20.9289,
-      48.031751
+      20.934946,
+      47.97932
      ]
     },
     "mo-sejban": {
      "at": [
-      20.87113,
-      48.042542
+      20.939917,
+      47.981658
      ],
      "facing": 135,
      "state": "engaged"
     },
     "mo-batu": {
      "at": [
-      20.9289,
-      48.047039
+      20.951067,
+      47.97959
      ],
      "state": "engaged"
     }
@@ -839,12 +948,12 @@
      "type": "fire",
      "path": [
       [
-       20.931587,
-       48.052435
+       20.949052,
+       47.97959
       ],
       [
-       20.9289,
-       48.04524
+       20.947709,
+       47.980309
       ]
      ]
     },
@@ -853,12 +962,16 @@
      "type": "flank",
      "path": [
       [
-       20.861726,
-       48.055133
+       20.939379,
+       47.989033
       ],
       [
-       20.87113,
-       48.042542
+       20.93883,
+       47.98565
+      ],
+      [
+       20.939917,
+       47.981658
       ]
      ]
     },
@@ -867,12 +980,12 @@
      "type": "advance",
      "path": [
       [
-       20.936961,
-       48.056932
+       20.954426,
+       47.980489
       ],
       [
-       20.9289,
-       48.047039
+       20.951067,
+       47.97959
       ]
      ]
     },
@@ -881,12 +994,12 @@
      "type": "retreat",
      "path": [
       [
-       20.9289,
-       48.039844
+       20.942335,
+       47.97959
       ],
       [
-       20.9289,
-       48.031751
+       20.934946,
+       47.97932
       ]
      ]
     }
@@ -894,8 +1007,8 @@
    "notes": [
     {
      "at": [
-      20.868443,
-      48.047039
+      20.93883,
+      47.98565
      ],
      "text": "Sejban crosses at the ford",
      "kind": "event",
@@ -908,44 +1021,53 @@
    "id": "second-sally",
    "title": "Batu fights his way across",
    "time": "Early morning",
-   "narrative": "Coloman, Ugrin and the Templar master rode out again and found the Mongol host swelling beyond any raid. After hard fighting they went back to camp to rouse the king, only to find that no order to arm had been given. Ugrin rebuked Bela openly. The delay let Batu complete his crossing. When the whole Hungarian army did come out, it outnumbered his bridgehead force with the river at its back, and Batu lost thirty of his bodyguards and the lieutenant Bakatu in a hard-fought assault on a strong point.",
+   "narrative": "Coloman, Ugrin and the Templar master rode out again and found the Mongol host swelling beyond any raid. After hard fighting they went back to camp to rouse the king, only to find that no order to arm had been given. Ugrin rebuked Bela openly. The delay let Batu complete his crossing. When the Hungarian army finally came out, it outnumbered Batu's detachment, which could not move quickly with the Sajo at its back, and Batu lost thirty of his bodyguards and the lieutenant Bakatu when he personally led an assault on a strong point.",
    "positions": {
     "hu-coloman": {
      "at": [
-      20.927557,
-      48.025455
+      20.937498,
+      47.980939
      ],
+     "facing": 90,
      "state": "engaged"
     },
     "hu-templars": {
      "at": [
-      20.932259,
-      48.025455
+      20.937498,
+      47.978241
      ],
+     "facing": 90,
      "state": "engaged"
     },
     "hu-host": {
      "at": [
-      20.9289,
-      48.017361
+      20.934005,
+      47.97959
      ],
-     "width": 700,
+     "facing": 90,
+     "width": 650,
+     "depth": 200,
      "state": "engaged"
     },
     "mo-batu": {
      "at": [
-      20.9289,
-      48.031751
-     ]
+      20.94032,
+      47.97959
+     ],
+     "width": 500
     },
     "mo-sejban": {
      "at": [
-      20.912778,
-      48.030851
+      20.93911,
+      47.983007
      ],
-     "facing": 180
+     "facing": 225
     },
     "hu-bridgeguard": {
+     "at": [
+      20.925541,
+      47.977971
+     ],
      "state": "routed"
     }
    },
@@ -955,12 +1077,12 @@
      "type": "charge",
      "path": [
       [
-       20.923526,
-       47.982738
+       20.92581,
+       47.981299
       ],
       [
-       20.927557,
-       48.025455
+       20.937498,
+       47.980939
       ]
      ]
     },
@@ -969,12 +1091,12 @@
      "type": "charge",
      "path": [
       [
-       20.934543,
-       47.982738
+       20.931587,
+       47.980669
       ],
       [
-       20.932259,
-       48.025455
+       20.937498,
+       47.978241
       ]
      ]
     },
@@ -984,11 +1106,11 @@
      "path": [
       [
        20.9289,
-       47.977342
+       47.978241
       ],
       [
-       20.9289,
-       48.017361
+       20.934005,
+       47.97959
       ]
      ]
     },
@@ -997,12 +1119,12 @@
      "type": "attack",
      "path": [
       [
-       20.9289,
-       48.047039
+       20.951067,
+       47.97959
       ],
       [
-       20.9289,
-       48.031751
+       20.94032,
+       47.97959
       ]
      ]
     },
@@ -1011,12 +1133,12 @@
      "type": "attack",
      "path": [
       [
-       20.87113,
-       48.042542
+       20.939917,
+       47.981658
       ],
       [
-       20.912778,
-       48.030851
+       20.93911,
+       47.983007
       ]
      ]
     }
@@ -1024,8 +1146,8 @@
    "notes": [
     {
      "at": [
-      20.9289,
-      48.028603
+      20.93911,
+      47.97905
      ],
      "text": "Batu loses Bakatu and thirty baatars",
      "kind": "death",
@@ -1038,47 +1160,50 @@
    "id": "subutai-rear",
    "title": "Subutai strikes the Hungarian rear",
    "time": "Mid-morning",
-   "narrative": "Subutai, delayed by his bridge-building, crossed downstream and fell on the Hungarians from the east. The Hungarians broke off and fell back to the wagon camp before he could close the ring. The cost had been high for the Mongols, and Batu, shaken by his losses, proposed to withdraw and blamed Subutai for the casualties. Subutai answered that he would go on to Pest whatever Batu decided. Batu was talked round and the assault resumed.",
+   "narrative": "Subutai, delayed by his bridge-building, crossed downstream and fell on the Hungarians' rear. The Hungarians broke off and fell back to the wagon camp before he could close the ring. Because of his losses and the size of the surviving Hungarian force, Batu proposed to withdraw and blamed Subutai for the heavy casualties his wing had taken. Subutai answered that he would not retreat until he reached Pest, whatever Batu decided. Batu was talked round and the assault resumed.",
    "positions": {
     "mo-subutai": {
      "at": [
-      20.949052,
-      48.024556
+      20.934946,
+      47.972845
      ],
-     "facing": 270,
+     "facing": 20,
      "state": "engaged"
     },
     "hu-host": {
      "at": [
-      20.9289,
-      47.988583
+      20.929706,
+      47.97923
      ],
-     "width": 600
+     "facing": 60,
+     "width": 500
     },
     "hu-coloman": {
      "at": [
-      20.924198,
-      47.985436
+      20.932393,
+      47.980849
      ],
+     "facing": 60,
      "state": "wavering"
     },
     "hu-templars": {
      "at": [
-      20.933602,
-      47.985436
+      20.932662,
+      47.978061
      ],
+     "facing": 60,
      "state": "wavering"
     },
     "mo-batu": {
      "at": [
-      20.9289,
-      48.011966
+      20.937633,
+      47.97959
      ]
     },
     "mo-sejban": {
      "at": [
-      20.908748,
-      48.009268
+      20.936289,
+      47.983367
      ]
     }
    },
@@ -1088,12 +1213,20 @@
      "type": "flank",
      "path": [
       [
-       20.975922,
-       48.05873
+       20.955098,
+       47.967899
+      ],
+      [
+       20.95495,
+       47.96396
       ],
       [
        20.949052,
-       48.024556
+       47.961154
+      ],
+      [
+       20.934946,
+       47.972845
       ]
      ]
     },
@@ -1102,12 +1235,12 @@
      "type": "retreat",
      "path": [
       [
-       20.9289,
-       48.017361
+       20.934005,
+       47.97959
       ],
       [
-       20.9289,
-       47.988583
+       20.929706,
+       47.97923
       ]
      ]
     },
@@ -1116,12 +1249,12 @@
      "type": "retreat",
      "path": [
       [
-       20.927557,
-       48.025455
+       20.937498,
+       47.980939
       ],
       [
-       20.924198,
-       47.985436
+       20.932393,
+       47.980849
       ]
      ]
     },
@@ -1130,12 +1263,12 @@
      "type": "retreat",
      "path": [
       [
-       20.932259,
-       48.025455
+       20.937498,
+       47.978241
       ],
       [
-       20.933602,
-       47.985436
+       20.932662,
+       47.978061
       ]
      ]
     },
@@ -1144,12 +1277,12 @@
      "type": "advance",
      "path": [
       [
-       20.9289,
-       48.031751
+       20.94032,
+       47.97959
       ],
       [
-       20.9289,
-       48.011966
+       20.937633,
+       47.97959
       ]
      ]
     },
@@ -1158,12 +1291,12 @@
      "type": "advance",
      "path": [
       [
-       20.912778,
-       48.030851
+       20.93911,
+       47.983007
       ],
       [
-       20.908748,
-       48.009268
+       20.936289,
+       47.983367
       ]
      ]
     }
@@ -1173,45 +1306,47 @@
   {
    "id": "encircle",
    "title": "The camp is surrounded",
-   "time": "Midday",
-   "narrative": "The Mongols ringed the wagons. The stone throwers battered the barricade, and fire arrows set the tents alight. Penned in a space too small for the numbers inside, the Hungarians panicked and many were crushed by their own side. The nobles had little loyalty to the king and, had they not been surrounded, might have slipped away. Coloman rallied a force and charged out, but the sortie was thrown back.",
+   "time": "Afternoon",
+   "narrative": "The Mongols ringed the wagons, bombarded the camp, pounded its fortifications with their siege engines and set fire to the tents. Confined in the camp after their sallies had failed, and terrified by the flaming arrows, the Hungarians panicked, and many were trampled to death in the crush. The nobles had little loyalty to the king and, had they not been surrounded, might have slipped away. Coloman rallied a force and charged out, but the sortie was thrown back.",
    "positions": {
     "mo-batu": {
      "at": [
-      20.9289,
-      47.985436
-     ],
-     "width": 700
+      20.936423,
+      47.97959
+     ]
     },
     "mo-sejban": {
      "at": [
-      20.918152,
+      20.928228,
       47.984087
      ],
-     "facing": 135
+     "facing": 180,
+     "width": 400
     },
     "mo-subutai": {
      "at": [
-      20.942335,
-      47.984087
+      20.930243,
+      47.975273
      ],
-     "facing": 225,
-     "width": 400
+     "facing": 0,
+     "width": 450
     },
     "mo-stones": {
      "at": [
-      20.9289,
-      47.987684
-     ]
+      20.94032,
+      47.980939
+     ],
+     "facing": 250
     },
     "hu-camp": {
      "state": "burning"
     },
     "hu-coloman": {
      "at": [
-      20.9289,
-      47.983367
+      20.934677,
+      47.98013
      ],
+     "facing": 90,
      "state": "engaged"
     }
    },
@@ -1221,12 +1356,12 @@
      "type": "advance",
      "path": [
       [
-       20.9289,
-       48.011966
+       20.937633,
+       47.97959
       ],
       [
-       20.9289,
-       47.985436
+       20.936423,
+       47.97959
       ]
      ]
     },
@@ -1235,11 +1370,11 @@
      "type": "advance",
      "path": [
       [
-       20.908748,
-       48.009268
+       20.936289,
+       47.983367
       ],
       [
-       20.918152,
+       20.928228,
        47.984087
       ]
      ]
@@ -1249,12 +1384,12 @@
      "type": "advance",
      "path": [
       [
-       20.949052,
-       48.024556
+       20.934946,
+       47.972845
       ],
       [
-       20.942335,
-       47.984087
+       20.930243,
+       47.975273
       ]
      ]
     },
@@ -1263,12 +1398,16 @@
      "type": "advance",
      "path": [
       [
-       20.9289,
-       48.04524
+       20.947709,
+       47.980309
       ],
       [
-       20.9289,
-       47.987684
+       20.94379,
+       47.97959
+      ],
+      [
+       20.94032,
+       47.980939
       ]
      ]
     },
@@ -1277,12 +1416,12 @@
      "type": "charge",
      "path": [
       [
-       20.924198,
-       47.985436
+       20.932393,
+       47.980849
       ],
       [
-       20.9289,
-       47.983367
+       20.934677,
+       47.98013
       ]
      ]
     },
@@ -1291,8 +1430,8 @@
      "type": "fire",
      "path": [
       [
-       20.9289,
-       47.987684
+       20.94032,
+       47.980939
       ],
       [
        20.9289,
@@ -1319,7 +1458,7 @@
       47.9661
      ],
      "facing": 225,
-     "width": 500,
+     "depth": 250,
      "state": "routed"
     },
     "hu-coloman": {
@@ -1331,7 +1470,7 @@
      "state": "routed"
     },
     "hu-templars": {
-     "state": "destroyed"
+     "state": "routed"
     },
     "hu-king": {
      "at": [
@@ -1345,7 +1484,8 @@
      "at": [
       20.92487,
       47.972395
-     ]
+     ],
+     "facing": 225
     },
     "mo-sejban": {
      "at": [
@@ -1359,6 +1499,7 @@
       20.9289,
       47.980489
      ],
+     "facing": 180,
      "state": "ready"
     }
    },
@@ -1368,8 +1509,8 @@
      "type": "rout",
      "path": [
       [
-       20.9289,
-       47.988583
+       20.929706,
+       47.97923
       ],
       [
        20.908748,
@@ -1382,8 +1523,8 @@
      "type": "rout",
      "path": [
       [
-       20.9289,
-       47.983367
+       20.934677,
+       47.98013
       ],
       [
        20.920839,
@@ -1410,8 +1551,8 @@
      "type": "pursuit",
      "path": [
       [
-       20.942335,
-       47.984087
+       20.930243,
+       47.975273
       ],
       [
        20.92487,
@@ -1424,7 +1565,7 @@
      "type": "pursuit",
      "path": [
       [
-       20.918152,
+       20.928228,
        47.984087
       ],
       [
@@ -1451,7 +1592,7 @@
    "id": "after",
    "title": "Hungary lies open",
    "time": "After the battle",
-   "narrative": "The royal army was gone: contemporary reports put Hungarian dead near 10,000, and the Mongols had also paid more than they usually did, perhaps several hundred to several thousand men. Pest was taken and burnt, and the Mongols spread over the plains in a hunt for the king, who fled through Austria, where Duke Frederick held him for ransom, and on to Trogir on the Adriatic. Between 15 and 25 percent of the kingdom's people were lost. In the Mongol camp Batu's anger at Subutai faded into a banquet at which he had to credit Subutai with the victory.",
+   "narrative": "The royal army was gone: a contemporary German account, the Epternacher Notiz, put the Hungarian loss at 10,000 men. Mongol losses were unusually high for them; modern historians estimate them at several hundred to several thousand. Pest was taken and burnt, the Mongols occupied the Great Hungarian Plain, and a force under Kadan hunted the king, who fled to Austria, where Duke Frederick arrested him and extorted a ransom, and then on to Trogir on the Adriatic. Around 15 to 25 percent of Hungary's population was lost in the invasion, though some historians have put the toll at a quarter to a half. Among the Mongols, Batu blamed Subutai for the losses, which led to a heated banquet at which Batu was forced to back down and credit the victories to Subutai.",
    "positions": {
     "mo-subutai": {
      "at": [
@@ -1472,9 +1613,6 @@
      ]
     },
     "hu-host": {
-     "state": "destroyed"
-    },
-    "hu-coloman": {
      "state": "destroyed"
     }
    },

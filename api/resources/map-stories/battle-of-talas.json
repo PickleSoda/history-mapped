@@ -11,7 +11,7 @@
  "year": 751,
  "intro": "In July 751 an Abbasid army under Ziyad ibn Salih met the Tang army of Gao Xianzhi near the Talas river, in the region of present-day Taraz on the Kazakh-Kyrgyz border. The clash grew out of a dispute over Tashkent and the contest for the Silk Road in Transoxiana. Gao had Tang troops and a large Karluk contingent; Ziyad had been reinforced by Abu Muslim in May. After several days of inconclusive archery and shield-wall fighting, the Karluks turned on the Tang rear, and the Tang army broke. Its survivors fled east through the mountains and were harried by their former Ferghanese allies on the way.",
  "outcome": "Abbasid victory: Tang influence in Transoxiana ended, and the westward Tang expansion stopped.",
- "uncertainty": "The exact field is unconfirmed and all placements are conjectural reconstructions near Taraz. Numbers vary widely: Chinese sources give 200,000 Abbasids, Arab sources 100,000 Chinese, modern estimates about 30,000 each. Sources disagree on whether the Karluks defected or were Abbasid allies, and Arab sources claim Gao was killed, though he lived until 756. Block sizes are schematic.",
+ "uncertainty": "The exact field is unconfirmed; it is believed to lie near Taraz, and all deployments are reconstructions. Another account has Gao reach the town of Atlakh, in the modern Talas region of Kyrgyzstan, near the city of Talas. Numbers vary widely: Chinese sources give the Abbasids 200,000 and Gao 10,000 Tang infantry with 20,000 Karluk mercenaries (other Chinese figures run 10,000-20,000 Tang soldiers and 20,000-30,000 Karluks); Arab sources give the Chinese 100,000; modern estimates are about 30,000 a side. Sources disagree on whether the Karluks defected or were Abbasid allies, and Arab sources claim Gao was killed, though he lived until 756. Another account tells the escape differently: Li Siye, as rearguard, kept the path open while allied Ferghanese troops crowded it, battering their soldiers and livestock with a staff and killing many. The battle's weight is also debated: one view sees it as deciding that Islamic rather than Chinese civilization would prevail in Transoxiana, another as a border skirmish after which borders barely changed and relations soon returned to normal.",
  "sources": [
   {
    "title": "Battle of Talas - Wikipedia",
@@ -39,7 +39,7 @@
      "role": "sent reinforcements"
     }
    ],
-   "strength": "c. 30,000 (modern estimate)",
+   "strength": "c. 30,000 (modern estimate); 200,000 in Chinese sources",
    "losses": "Unknown"
   },
   {
@@ -67,8 +67,8 @@
      "role": "officer"
     }
    ],
-   "strength": "c. 30,000 (10,000 Tang, 20,000 Karluks)",
-   "losses": "20,000-30,000 killed (Chinese); 45,000-50,000 killed (Arab)"
+   "strength": "c. 30,000: 10,000 Tang infantry and 20,000 Karluks (Chinese sources); 100,000 in Arab sources",
+   "losses": "20,000-30,000 killed (Chinese sources); 45,000-50,000 killed and 20,000-25,000 captured (Arab sources)"
   }
  ],
  "units": [
@@ -82,8 +82,7 @@
    "id": "a-main",
    "side": "a",
    "kind": "infantry",
-   "label": "Ziyad's main army",
-   "strength": "c. 20,000"
+   "label": "Ziyad's main army"
   },
   {
    "id": "a-archers",
@@ -143,10 +142,6 @@
    "label": "Talas river",
    "line": [
     [
-     71.56892,
-     42.77864
-    ],
-    [
      71.54223,
      42.80852
     ],
@@ -204,6 +199,10 @@
    "conjectural": true,
    "line": [
     [
+     71.349891,
+     42.883142
+    ],
+    [
      71.435808,
      42.883142
     ],
@@ -223,11 +222,11 @@
    "id": "approach",
    "title": "Two armies converge",
    "time": "Spring-summer 751",
-   "narrative": "A quarrel over Tashkent drew the Tang protectorate and the Abbasid governor of Samarkand into the same valley. Gao Xianzhi, returning over the Pamirs, learned that an Arab army meant to threaten the Four Garrisons of Anxi, and turned back with Tang troops and a large Karluk contingent. Reinforcements from Abu Muslim reached Ziyad ibn Salih in May. The Chinese account places the meeting on the south bank of the Talas near Taraz; the exact ground is unknown.",
+   "narrative": "A quarrel over Tashkent drew the Tang protectorate and the Abbasid commander at Samarkand into the same valley. Gao Xianzhi, returning over the Pamirs, learned that an Arab army meant to threaten the Four Garrisons of Anxi, and turned back with Tang troops and a large Karluk contingent. Reinforcements from Abu Muslim reached Ziyad ibn Salih in May. The Chinese account places the meeting on the south bank of the Talas near Taraz; the exact ground is unknown.",
    "positions": {
     "b-tang-inf": {
      "at": [
-      71.475084,
+      71.389167,
       42.880444
      ],
      "facing": 270,
@@ -237,7 +236,7 @@
     },
     "b-karluk": {
      "at": [
-      71.475084,
+      71.389167,
       42.893934
      ],
      "facing": 270,
@@ -247,7 +246,7 @@
     },
     "a-main": {
      "at": [
-      71.347436,
+      71.261519,
       42.887639
      ],
      "facing": 90,
@@ -262,11 +261,11 @@
      "type": "march",
      "path": [
       [
-       71.521725,
+       71.454219,
        42.883142
       ],
       [
-       71.475084,
+       71.389167,
        42.884941
       ]
      ],
@@ -277,11 +276,11 @@
      "type": "march",
      "path": [
       [
-       71.300795,
+       71.214878,
        42.886739
       ],
       [
-       71.347436,
+       71.261519,
        42.887639
       ]
      ],
@@ -297,7 +296,7 @@
    "positions": {
     "a-vanguard": {
      "at": [
-      71.392849,
+      71.306932,
       42.886739
      ],
      "facing": 90,
@@ -308,21 +307,21 @@
     },
     "b-tang-inf": {
      "at": [
-      71.424761,
+      71.338844,
       42.883142
      ],
      "width": 600
     },
     "b-karluk": {
      "at": [
-      71.427216,
+      71.341299,
       42.893934
      ],
      "width": 800
     },
     "b-crossbow": {
      "at": [
-      71.422306,
+      71.336389,
       42.883142
      ],
      "facing": 270,
@@ -332,7 +331,7 @@
     },
     "a-main": {
      "at": [
-      71.368301,
+      71.282384,
       42.887639
      ]
     }
@@ -343,11 +342,11 @@
      "type": "advance",
      "path": [
       [
-       71.475084,
+       71.389167,
        42.880444
       ],
       [
-       71.424761,
+       71.338844,
        42.883142
       ]
      ]
@@ -357,11 +356,11 @@
      "type": "advance",
      "path": [
       [
-       71.475084,
+       71.389167,
        42.893934
       ],
       [
-       71.427216,
+       71.341299,
        42.893934
       ]
      ]
@@ -371,11 +370,11 @@
      "type": "advance",
      "path": [
       [
-       71.347436,
+       71.261519,
        42.887639
       ],
       [
-       71.368301,
+       71.282384,
        42.887639
       ]
      ]
@@ -386,24 +385,24 @@
    "id": "taraz",
    "title": "Ziyad arrives; the Tang fall back",
    "time": "July 751",
-   "narrative": "When Ziyad's main army reached the field, the Tang forces could no longer press the vanguard and withdrew toward Taraz. Both sides then settled into positions on either side of the open ground between the city and the river, the Arabs to the west and the Tang to the east.",
+   "narrative": "When Ziyad's main army reached the field, the Tang forces could no longer press the vanguard and withdrew toward Taraz. By the Chinese account the main fighting lasted five days.",
    "positions": {
     "a-main": {
      "at": [
-      71.392849,
+      71.306932,
       42.888988
      ]
     },
     "a-vanguard": {
      "at": [
-      71.392849,
+      71.306932,
       42.883142
      ],
      "width": 400
     },
     "a-archers": {
      "at": [
-      71.396531,
+      71.310614,
       42.886739
      ],
      "facing": 90,
@@ -413,20 +412,20 @@
     },
     "b-tang-inf": {
      "at": [
-      71.432126,
+      71.346209,
       42.883142
      ],
      "state": "ready"
     },
     "b-crossbow": {
      "at": [
-      71.429057,
+      71.34314,
       42.883142
      ]
     },
     "b-karluk": {
      "at": [
-      71.433353,
+      71.347436,
       42.893934
      ]
     }
@@ -437,11 +436,11 @@
      "type": "advance",
      "path": [
       [
-       71.368301,
+       71.282384,
        42.887639
       ],
       [
-       71.392849,
+       71.306932,
        42.888988
       ]
      ]
@@ -451,11 +450,11 @@
      "type": "retreat",
      "path": [
       [
-       71.424761,
+       71.338844,
        42.883142
       ],
       [
-       71.432126,
+       71.346209,
        42.883142
       ]
      ]
@@ -465,11 +464,11 @@
      "type": "retreat",
      "path": [
       [
-       71.422306,
+       71.336389,
        42.883142
       ],
       [
-       71.429057,
+       71.34314,
        42.883142
       ]
      ]
@@ -479,11 +478,11 @@
      "type": "retreat",
      "path": [
       [
-       71.427216,
+       71.341299,
        42.893934
       ],
       [
-       71.433353,
+       71.347436,
        42.893934
       ]
      ]
@@ -494,18 +493,18 @@
    "id": "ranged",
    "title": "Three days of arrows",
    "time": "Days 1-3",
-   "narrative": "For the first three days the pattern repeated. The Tang attacked from the front, and their crossbowmen and archers outshot the Arab bowmen with better accuracy and range. The Arab infantry stood behind their shield wall and took the punishment without breaking.",
+   "narrative": "For the first three days the pattern repeated. The Tang attacked first from the front, and their archers and crossbowmen did heavy damage to the Arab archers, with better accuracy and the greater range of their crossbows.",
    "positions": {
     "b-tang-inf": {
      "at": [
-      71.419852,
+      71.333935,
       42.883142
      ],
      "state": "engaged"
     },
     "b-crossbow": {
      "at": [
-      71.416783,
+      71.330866,
       42.883142
      ],
      "state": "engaged"
@@ -523,11 +522,11 @@
      "type": "advance",
      "path": [
       [
-       71.432126,
+       71.346209,
        42.883142
       ],
       [
-       71.419852,
+       71.333935,
        42.883142
       ]
      ]
@@ -537,11 +536,11 @@
      "type": "advance",
      "path": [
       [
-       71.429057,
+       71.34314,
        42.883142
       ],
       [
-       71.416783,
+       71.330866,
        42.883142
       ]
      ]
@@ -551,11 +550,11 @@
      "type": "fire",
      "path": [
       [
-       71.416783,
+       71.330866,
        42.883142
       ],
       [
-       71.398986,
+       71.313069,
        42.884941
       ]
      ],
@@ -565,7 +564,7 @@
    "notes": [
     {
      "at": [
-      71.408805,
+      71.322888,
       42.881343
      ],
      "text": "Tang crossbows outrange Arab archers",
@@ -582,7 +581,7 @@
    "positions": {
     "b-cav": {
      "at": [
-      71.410033,
+      71.324116,
       42.877746
      ],
      "facing": 270,
@@ -593,7 +592,7 @@
     },
     "a-cav": {
      "at": [
-      71.405123,
+      71.319206,
       42.878196
      ],
      "facing": 90,
@@ -609,11 +608,11 @@
      "type": "charge",
      "path": [
       [
-       71.429671,
+       71.343754,
        42.875947
       ],
       [
-       71.410033,
+       71.324116,
        42.877746
       ]
      ]
@@ -623,11 +622,11 @@
      "type": "charge",
      "path": [
       [
-       71.390394,
+       71.304477,
        42.876847
       ],
       [
-       71.405123,
+       71.319206,
        42.878196
       ]
      ]
@@ -636,7 +635,7 @@
    "notes": [
     {
      "at": [
-      71.407578,
+      71.321661,
       42.877746
      ],
      "text": "Cavalry charges fail to break through",
@@ -649,14 +648,13 @@
    "id": "defection",
    "title": "The Karluks change sides",
    "time": "Day 5",
-   "narrative": "On the fifth day the Karluks, about two thirds of Gao's army by the Chinese count, turned on their employers. Some Arab sources instead make them Abbasid allies from the start, and one modern view sees them waiting for a chance to shake off Chinese overlordship. Either way the Tang right was now an enemy force standing behind the army.",
+   "narrative": "On the fifth day the Karluks, about two thirds of Gao's army by the Chinese count, turned on their employers. The 13th-century historian al-Dhahabi instead makes them Abbasid allies from the start, and the historian Filippo Donvito suggests they were biding their time to be rid of their Chinese overlords. In the Chinese account the Karluks now attacked the Tang army from the rear.",
    "positions": {
     "b-karluk": {
      "at": [
-      71.437035,
+      71.351118,
       42.88584
      ],
-     "facing": 90,
      "state": "engaged"
     }
    },
@@ -666,15 +664,15 @@
      "type": "flank",
      "path": [
       [
-       71.433353,
+       71.347436,
        42.893934
       ],
       [
-       71.429671,
+       71.343754,
        42.896632
       ],
       [
-       71.437035,
+       71.351118,
        42.88584
       ]
      ]
@@ -683,7 +681,7 @@
    "notes": [
     {
      "at": [
-      71.429671,
+      71.343754,
       42.897531
      ],
      "text": "Karluks swing around the Tang rear",
@@ -695,44 +693,44 @@
   {
    "id": "encirclement",
    "title": "Struck front and rear",
-   "time": "Day 5, afternoon",
-   "narrative": "With the Karluks hitting the rear while the Abbasids advanced from the front, the Tang army was caught between two forces. Its infantry and crossbowmen fought on in a shrinking pocket. Gao's troops held out until nightfall rather than dissolving, which allowed part of the Tang regulars to escape.",
+   "time": "Day 5",
+   "narrative": "With the Karluks hitting the rear while the main Abbasid forces attacked from the front, the Tang army was caught between two forces. Gao's troops held out until nightfall.",
    "positions": {
     "a-main": {
      "at": [
-      71.407578,
+      71.321661,
       42.888988
      ]
     },
     "a-vanguard": {
      "at": [
-      71.407578,
+      71.321661,
       42.883142
      ]
     },
     "b-tang-inf": {
      "at": [
-      71.424761,
+      71.338844,
       42.884041
      ]
     },
     "b-crossbow": {
      "at": [
-      71.422306,
+      71.336389,
       42.884041
      ],
      "state": "wavering"
     },
     "b-cav": {
      "at": [
-      71.417397,
+      71.33148,
       42.879545
      ],
      "state": "wavering"
     },
     "b-karluk": {
      "at": [
-      71.43458,
+      71.348663,
       42.884941
      ]
     }
@@ -743,11 +741,11 @@
      "type": "attack",
      "path": [
       [
-       71.392849,
+       71.306932,
        42.888988
       ],
       [
-       71.407578,
+       71.321661,
        42.888988
       ]
      ]
@@ -757,11 +755,11 @@
      "type": "attack",
      "path": [
       [
-       71.392849,
+       71.306932,
        42.883142
       ],
       [
-       71.407578,
+       71.321661,
        42.883142
       ]
      ]
@@ -771,11 +769,11 @@
      "type": "attack",
      "path": [
       [
-       71.437035,
+       71.351118,
        42.88584
       ],
       [
-       71.43458,
+       71.348663,
        42.884941
       ]
      ]
@@ -784,10 +782,10 @@
    "notes": [
     {
      "at": [
-      71.429671,
+      71.343754,
       42.884041
      ],
-     "text": "Tang pocket holds until dusk",
+     "text": "Tang hold until nightfall",
      "kind": "clash",
      "conjectural": true
     }
@@ -797,11 +795,11 @@
    "id": "camp",
    "title": "Night: retreat to camp",
    "time": "Night, day 5",
-   "narrative": "Gao wanted to fight again the next day, but his lieutenant Li Siye persuaded him that another day would mean complete destruction. The survivors broke contact in the dark and fell back on their camp with what they could save of the Tang regulars. The camp location is a reconstruction.",
+   "narrative": "At nightfall Gao got back to his camp with some of his Tang regulars. He wanted to fight again the next day, but his lieutenant Li Siye persuaded him that this would lead to their complete destruction. The camp location is a reconstruction.",
    "positions": {
     "b-camp": {
      "at": [
-      71.455446,
+      71.369529,
       42.884041
      ],
      "facing": 270,
@@ -809,40 +807,40 @@
     },
     "b-tang-inf": {
      "at": [
-      71.451764,
+      71.365847,
       42.883142
      ],
      "state": "wavering"
     },
     "b-crossbow": {
      "at": [
-      71.449309,
+      71.363392,
       42.883142
      ]
     },
     "b-cav": {
      "at": [
-      71.454219,
+      71.368302,
       42.878645
      ]
     },
     "a-main": {
      "at": [
-      71.425989,
+      71.340072,
       42.888538
      ],
      "state": "ready"
     },
     "a-vanguard": {
      "at": [
-      71.425989,
+      71.340072,
       42.883142
      ],
      "state": "ready"
     },
     "b-karluk": {
      "at": [
-      71.432126,
+      71.346209,
       42.890337
      ],
      "state": "ready"
@@ -854,11 +852,11 @@
      "type": "retreat",
      "path": [
       [
-       71.424761,
+       71.338844,
        42.884041
       ],
       [
-       71.451764,
+       71.365847,
        42.883142
       ]
      ]
@@ -868,11 +866,11 @@
      "type": "retreat",
      "path": [
       [
-       71.422306,
+       71.336389,
        42.884041
       ],
       [
-       71.449309,
+       71.363392,
        42.883142
       ]
      ]
@@ -882,11 +880,11 @@
      "type": "retreat",
      "path": [
       [
-       71.417397,
+       71.33148,
        42.879545
       ],
       [
-       71.454219,
+       71.368302,
        42.878645
       ]
      ]
@@ -896,11 +894,11 @@
      "type": "pursuit",
      "path": [
       [
-       71.407578,
+       71.321661,
        42.888988
       ],
       [
-       71.425989,
+       71.340072,
        42.888538
       ]
      ]
@@ -910,11 +908,11 @@
      "type": "pursuit",
      "path": [
       [
-       71.407578,
+       71.321661,
        42.883142
       ],
       [
-       71.425989,
+       71.340072,
        42.883142
       ]
      ]
@@ -925,7 +923,7 @@
    "id": "flight",
    "title": "Retreat toward the mountains",
    "time": "Next morning",
-   "narrative": "At dawn the Tang remnant set out eastward toward the Tian Shan, abandoning the field. Gao and his officers rode with the armoured cavalry in the van. The Arab army followed, and the road into the hills would be harder than the battle had been.",
+   "narrative": "The next morning the Tang forces began to retreat eastward across the Tian Shan, and the Arab army pursued them. One account has Li Siye serving as the rearguard.",
    "positions": {
     "b-tang-inf": {
      "at": [
@@ -941,19 +939,19 @@
     },
     "b-cav": {
      "at": [
-      71.513133,
+      71.49595,
       42.886739
      ]
     },
     "a-main": {
      "at": [
-      71.466492,
+      71.466493,
       42.888538
      ]
     },
     "a-vanguard": {
      "at": [
-      71.466492,
+      71.466493,
       42.883142
      ]
     }
@@ -964,7 +962,7 @@
      "type": "march",
      "path": [
       [
-       71.451764,
+       71.365847,
        42.883142
       ],
       [
@@ -978,7 +976,7 @@
      "type": "march",
      "path": [
       [
-       71.449309,
+       71.363392,
        42.883142
       ],
       [
@@ -992,11 +990,11 @@
      "type": "march",
      "path": [
       [
-       71.454219,
+       71.368302,
        42.878645
       ],
       [
-       71.513133,
+       71.49595,
        42.886739
       ]
      ]
@@ -1006,11 +1004,11 @@
      "type": "pursuit",
      "path": [
       [
-       71.425989,
+       71.340072,
        42.888538
       ],
       [
-       71.466492,
+       71.466493,
        42.888538
       ]
      ]
@@ -1020,11 +1018,11 @@
      "type": "pursuit",
      "path": [
       [
-       71.425989,
+       71.340072,
        42.883142
       ],
       [
-       71.466492,
+       71.466493,
        42.883142
       ]
      ]
@@ -1035,11 +1033,11 @@
    "id": "ambush",
    "title": "Ferghana strikes the column",
    "time": "During the retreat",
-   "narrative": "As the column wound toward the mountain passes, its former Ferghanese allies attacked it suddenly. Li Siye led the remaining armoured cavalry to cut a way through the encirclement. Gao and many officers escaped this way, but most of the rank and file were captured. Chinese sources say fewer than 2,000 of 10,000 to 20,000 Tang troops came home.",
+   "narrative": "While the column was crossing the mountains, its former Ferghanese allies attacked it suddenly. Li Siye led the remaining armoured cavalry to cut a way through the encirclement. Gao and many officers escaped this way, but most of the rank and file were captured. In the Chinese account, fewer than 2,000 of an estimated 10,000 or 20,000 Tang troops made it back to Tang territory in Central Asia.",
    "positions": {
     "b-ferghana": {
      "at": [
-      71.546273,
+      71.536454,
       42.891236
      ],
      "facing": 270,
@@ -1049,14 +1047,14 @@
     },
     "b-tang-inf": {
      "at": [
-      71.536454,
+      71.526635,
       42.886739
      ],
      "state": "engaged"
     },
     "b-crossbow": {
      "at": [
-      71.532771,
+      71.522952,
       42.886739
      ],
      "state": "captured",
@@ -1064,7 +1062,7 @@
     },
     "b-cav": {
      "at": [
-      71.556092,
+      71.546273,
       42.884041
      ],
      "state": "engaged",
@@ -1081,7 +1079,7 @@
        42.887639
       ],
       [
-       71.536454,
+       71.526635,
        42.886739
       ]
      ]
@@ -1095,7 +1093,7 @@
        42.887639
       ],
       [
-       71.532771,
+       71.522952,
        42.886739
       ]
      ]
@@ -1105,11 +1103,11 @@
      "type": "charge",
      "path": [
       [
-       71.513133,
+       71.49595,
        42.886739
       ],
       [
-       71.556092,
+       71.546273,
        42.884041
       ]
      ]
@@ -1118,7 +1116,7 @@
    "notes": [
     {
      "at": [
-      71.543818,
+      71.533999,
       42.888538
      ],
      "text": "Li Siye cuts a path out",
@@ -1131,25 +1129,25 @@
    "id": "pursuit",
    "title": "Pursuit and its cost",
    "time": "After the ambush",
-   "narrative": "The Arab army pressed the pursuit. Li Siye, reproached by Duan Xiushi, turned and inflicted heavy losses on the pursuers, but the Tang position in Transoxiana was gone. Chinese sources put Tang dead at 20,000 to 30,000, Arab sources at 45,000 to 50,000 killed and 20,000 to 25,000 captured. Those figures are not reconciled.",
+   "narrative": "The Arab army pressed the pursuit. Li Siye, reproached by Duan Xiushi, turned and inflicted heavy losses on the pursuers, but the Tang position in Transoxiana was gone. The Tongdian puts Tang dead at 30,000 and the Old Book of Tang at 20,000; al-Maqdisi and Ibn al-Athir give 45,000 to 50,000 killed and 20,000 to 25,000 captured.",
    "positions": {
     "a-main": {
      "at": [
-      71.509451,
+      71.499632,
       42.888538
      ],
      "state": "engaged"
     },
     "a-vanguard": {
      "at": [
-      71.509451,
+      71.499632,
       42.883142
      ],
      "state": "engaged"
     },
     "b-cav": {
      "at": [
-      71.530317,
+      71.520498,
       42.884041
      ],
      "facing": 270
@@ -1164,11 +1162,11 @@
      "type": "pursuit",
      "path": [
       [
-       71.466492,
+       71.466493,
        42.888538
       ],
       [
-       71.509451,
+       71.499632,
        42.888538
       ]
      ]
@@ -1178,11 +1176,11 @@
      "type": "pursuit",
      "path": [
       [
-       71.466492,
+       71.466493,
        42.883142
       ],
       [
-       71.509451,
+       71.499632,
        42.883142
       ]
      ]
@@ -1192,11 +1190,11 @@
      "type": "attack",
      "path": [
       [
-       71.556092,
+       71.546273,
        42.884041
       ],
       [
-       71.530317,
+       71.520498,
        42.884041
       ]
      ]

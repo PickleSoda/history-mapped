@@ -23,7 +23,12 @@ ZARAGOZA = (-0.88, 41.65)
 
 RET1 = [SELEUCIA, (40.0, 35.5), ANTIOCH]
 RET2 = [ANTIOCH, (32.0, 37.5), (28.5, 38.0), SMYRNA]
-RET3 = [SMYRNA, (23.5, 37.5), (18.0, 39.5), (15.5, 40.5), ROME]
+# Sea leg: out of the Gulf of Smyrna, between Euboea and Andros, round Capes Malea and Matapan, up the
+# Ionian Sea to the heel of Italy, then overland to Rome (reconstructed; keeps off the Greek mainland).
+RET3 = [SMYRNA, (26.95, 38.47), (26.82, 38.55), (26.62, 38.78), (25.95, 38.8), (25.3, 38.7), (24.8, 38.35),
+        (24.65, 38.07), (24.62, 37.9), (24.4, 37.8), (24.2, 37.68), (24.18, 37.45), (23.6, 36.95), (23.4, 36.1),
+        (22.4, 35.95), (21.0, 37.0), (19.5, 38.8), (19.3, 39.6), (18.75, 40.15), (18.3, 40.5), (17.94, 40.64),
+        (16.2, 41.0), (14.78, 41.13), (13.6, 41.5), ROME]
 LINES = {
     "east": hull(SELEUCIA, CTESIPHON, ANTIOCH, km=70),
     "anat": hull(SMYRNA, EPHESUS, PERGAMON, km=45),
@@ -45,84 +50,83 @@ def reg(st, key, state):
 
 def build() -> dict:
     st = Story()
-    st.step("smyrna", "A near-fatal fever at Smyrna", "165", """The first documented case of the plague is placed at Smyrna, a great Anatolian city of the Roman province of Asia, in 165. The orator Aelius Aristides fell so ill that he nearly died, and his writings preserve the episode. Roman tradition looked elsewhere for the origin and told of an outrage in the east, but the surviving evidence points to the Aegean coast already being touched before the army returned from Mesopotamia. Nothing more can be said of the first victims, and the cause of the sickness is still disputed.""",
+    st.step("smyrna", "A near-fatal fever at Smyrna", "165", """The first documented case of the plague is placed at Smyrna, one of the principal cities of Roman Asia on the Aegean coast of Anatolia, in 165. The orator Aelius Aristides caught the disease and almost died; he survived, but became less active and renewed his devotion to the healing god Asclepius. Roman tradition looked elsewhere for the origin and blamed the army in Mesopotamia, but this case is recorded before the soldiers came back in early 166. The cause of the sickness is still disputed.""",
             date=when(165), camera={"center": [27.5, 38.4], "zoom": 5.5},
             entities=[ent(*ROME_P, role="the empire struck", show=True), ent("Aelius Aristides", "Q354431", role="orator who fell ill"),
                       ent("Smyrna", "Q1379299", role="first documented case")])
     reg(st, "anat", "infected"); st.state("smyrna", active=True, state="infected")
 
-    st.step("seleucia", "Winter outbreak at Seleucia", "Winter 165-166", """Ancient writers agree that the epidemic broke out among the Roman army besieging Seleucia on the Tigris in the winter of 165-166, during the Parthian war of Lucius Verus. The Romans later explained it as divine punishment for soldiers who violated a temple in the city. Seleucia fell and Ctesiphon, the Parthian capital close by, was sacked, and the war ended in 166. Whether the disease started here or reached the army from the Aegean coast, the soldiers were about to carry it west.""",
+    st.step("seleucia", "Winter outbreak at Seleucia", "Winter 165-166", """Ancient writers agree that the epidemic probably appeared during the Roman siege of Seleucia on the Tigris in the winter of 165-166, during the Parthian war of Lucius Verus. Roman tradition blamed it on the army's violation of a temple in the city. Ctesiphon, the Parthian capital across the river, was taken and sacked; Seleucia, which opened its gates, was sacked as well, and the war ended in 166. Whether the disease started here is uncertain, given the earlier case at Smyrna, but the army, weakened by plague and short of supplies, made it back to Roman territory.""",
             date=when(165, 12, end=(166, 2)), camera={"center": [40.0, 35.5], "zoom": 4.8},
             entities=[ent(*PARTH, role="the enemy", show=True), ent(*ROME_P, show=True), ent("Lucius Verus", "Q1433", role="co-emperor on campaign"),
                       ent("Seleucia", "Q1136681", role="the traditional starting point"), ent("Roman-Parthian War of 161-166", "Q1790268", role="the war")])
     reg(st, "east", "infected"); st.state("seleucia", active=True, state="infected")
     st.put("army", start=list(SELEUCIA), at=list(SELEUCIA), move="march")
 
-    st.step("return", "The army carries it west", "Early 166", """The returning troops are the usual explanation for how the disease crossed the empire. From Mesopotamia the army went by way of Syria and Anatolia to Italy, and the sickness travelled with it. The line drawn here is a reconstruction from the general direction the sources give, with a sea leg from the Aegean to Italy; no ancient writer traces the march town by town. In the eastern cities the first wave of illness had already begun to kill.""",
+    st.step("return", "The army carries it west", "Early 166", """The returning troops are the usual explanation for how the disease crossed the empire: the soldiers carried it back from Parthian territory in early 166, and from the east it spread westward. The army's road home through Syria and Anatolia, with a sea crossing to Italy, is a reconstruction. Lucius Verus returned to Rome and was awarded a triumph, in which both emperors paraded.""",
             date=when(166, 1, end=(166, 8)), camera={"center": [28.0, 38.0], "zoom": 3.9},
             entities=[ent(*ROME_P, show=True), ent("Anatolia", "Q51614", role="crossed by the returning army")])
     st.state("route", active=True, line=chain(RET1, RET2, RET3))
-    st.put("army", at=list(ROME), move="march", via=[(40.0, 35.5), list(ANTIOCH), (32.0, 37.5), list(SMYRNA), (23.5, 37.5), (18.0, 39.5)])
+    st.put("army", at=list(ROME), move="march", via=[list(p) for p in RET1[1:] + RET2[1:] + RET3[1:-1]])
     conj(st)
     reg(st, "east", "peak"); reg(st, "anat", "peak")
 
-    st.step("rome", "Rome and the physician Galen", "166-168", """The plague reached Rome in 166. The Greek physician Galen left the city for his home in Asia Minor in that year and was recalled in 168 by the two emperors. His brief account is the best medical record, naming fever, diarrhea, a sore throat and a skin eruption, dry or pustular, on about the ninth day. It does not settle what the illness was: most scholars lean to smallpox, but his description does not fit it completely, and measles has also been suggested.""",
+    st.step("rome", "Rome and the physician Galen", "166-168", """The plague reached Rome in 166. The Greek physician Galen, in the city when it struck, left that year for his home in Asia Minor and returned in 168, summoned by the two emperors. His brief, scattered references name fever, diarrhea, a sore throat and a skin eruption, sometimes dry and sometimes pustular, on the ninth day of the illness. They do not settle what the illness was: scholars have generally preferred smallpox, but his description does not fit it completely, and measles has also been suggested.""",
             date=when(166, end=(168, 12)), camera={"center": [20.0, 40.5], "zoom": 4.2},
             entities=[ent("Galen", "Q8778", role="physician who described it"), ent("Rome", "Q220", role="the capital, struck in 166"),
                       ent(*ROME_P, show=True), ent("Marcus Aurelius", "Q1430", role="co-emperor"), ent("Lucius Verus", "Q1433", role="co-emperor")])
     reg(st, "italy", "infected"); st.state("rome", active=True, state="infected")
 
-    st.step("danube", "Plague and war on the Danube", "166-168", """Just as the disease spread, Germanic peoples began invading Roman land south of the middle Danube, and the Marcomannic Wars opened in about 166. Ancient writers describe the army as nearly wiped out; the empire's manpower shortage left Marcus Aurelius unable to attack for two years. The Danube area drawn here marks the frontier belt where army and war met the epidemic, and its exact reach is an assumption. The sickness may also have hurt the tribes across the river.""",
+    st.step("danube", "Plague and war on the Danube", "166-168", """Just as the disease spread, Germanic peoples began invading Roman land south of the middle Danube, and the Marcomannic Wars opened in about 166. Ancient writers describe the army as reduced almost to extinction. With the army struggling for manpower, the plague severely limited Rome's response, and the punitive expedition Marcus Aurelius planned was put off. The sickness may also have hurt the tribes across the river.""",
             date=when(166, 9, end=(168, 6)), camera={"center": [15.5, 46.5], "zoom": 5.0},
             entities=[ent("Marcomannic Wars", "Q933963", role="the war on the Danube"), ent(*ROME_P, show=True)])
     reg(st, "danube", "infected"); st.hide("army")
     st.put("danubearmy", start=list(CARNUNTUM), at=list(CARNUNTUM), move="march")
 
-    st.step("aquileia", "Winter camp at Aquileia", "Winter 168-169", """In the winter of 168-169 Galen was with troops at Aquileia, the gateway to north-eastern Italy, when the plague broke out among them, and he watched it at first hand. The two emperors were there as well. Moving the Danube force back toward Italy is a reconstruction; the sources place Galen and the emperors at Aquileia but say little of the army's wider moves. The outbreak at the army's winter base shows how the camps themselves served as crowded places where infection could spread.""",
+    st.step("aquileia", "Winter camp at Aquileia", "Winter 168-169", """In the spring of 168 Marcus Aurelius and Lucius Verus left Rome and made their headquarters at Aquileia, a major Roman city and frontier military base near the head of the Adriatic. They crossed the Alps into Pannonia, where the Marcomanni and Victuali reportedly withdrew as the imperial army approached, and came back to Aquileia for winter quarters. In the winter of 168-169 the plague broke out among the troops stationed there, and Galen was present to see it at first hand.""",
             date=when(168, 12, end=(169, 2)), camera={"center": [14.0, 45.5], "zoom": 6.0},
-            entities=[ent("Galen", "Q8778", role="eyewitness at the camp"), ent(*ROME_P, show=True)])
+            entities=[ent("Galen", "Q8778", role="eyewitness at the camp"), ent("Aquileia", "Q2859274", role="imperial headquarters and winter quarters"),
+                      ent(*MARC, role="co-emperor"), ent(*VERUS, role="co-emperor"), ent(*ROME_P, show=True)])
     st.state("aquileia", active=True, state="infected"); reg(st, "italy", "peak")
     st.put("danubearmy", at=list(AQUILEIA), move="march", via=[(15.5, 46.8)])
     conj(st)
 
-    st.step("verus", "Death of Lucius Verus", "169", """Lucius Verus, who had led the eastern war whose army was the traditional carrier, died in 169, and the sources name the plague as a cause. Marcus Aurelius, now sole emperor, had to rebuild an army reduced by sickness and, according to the ancient writers, recruited gladiators, slaves and bandits. His own later death at the end of the plague years is also put down by some to the same disease. Rome, the empire's greatest city, was hard hit at the heart of the crisis.""",
+    st.step("verus", "Death of Lucius Verus", "169", """Lucius Verus, who had directed the Parthian war whose returning army was the traditional carrier, fell ill on the way back to Rome from the front and died in January or February 169. Accounts differ on the cause: the plague, given as certain, probable or possible, or a fatal stroke; a story of poisoning is thought unlikely. Marcus Aurelius, now sole emperor, had to rebuild an army reduced by sickness and recruited soldiers from among "gladiators, slaves, and bandits". The disease was particularly deadly in the cities and within the army, and Marcus himself would die in 180, possibly of it.""",
             date=when(169), camera={"center": [14.0, 44.5], "zoom": 5.0},
-            entities=[ent("Lucius Verus", "Q1433", role="died of the plague"), ent("Marcus Aurelius", "Q1430", role="sole emperor"), ent(*ROME_P, show=True)])
+            entities=[ent("Lucius Verus", "Q1433", role="co-emperor, died in 169"), ent("Marcus Aurelius", "Q1430", role="sole emperor"), ent(*ROME_P, show=True)])
     reg(st, "italy", "peak")
 
-    st.step("offensive", "The army rebuilt, the offensive", "169-171", """After the two-year pause the emperor attacked the Germanic tribes in 169, and by 171 the Roman army had driven the invaders from imperial territory. The war went on in fits until 180. Instability along the frontier, together with the disease, left the middle Danube a region of constant loss and recovery. The movement back to the Danube is reconstructed, since the sources describe the offensive but give no marching line.""",
+    st.step("offensive", "The army rebuilt, the offensive", "169-171", """After a delay of two years the emperor launched an attack against the Germanic tribes in 169. While the army was occupied, the Marcomanni crossed the Danube, defeated a Roman force near Carnuntum and besieged Aquileia, but by 171 the Roman army had driven the invaders out of Roman territory. The war went on sporadically until 180, and the ongoing conflict fed a cycle of instability in the region. The army's march back to the Danube is reconstructed.""",
             date=when(169, 6, end=(171, 12)), camera={"center": [15.5, 47.0], "zoom": 5.3},
             entities=[ent("Marcomannic Wars", "Q933963", role="the war"), ent("Marcus Aurelius", "Q1430", role="leads the offensive"), ent(*ROME_P, show=True)])
     st.put("danubearmy", at=list(CARNUNTUM), move="march", via=[(15.5, 46.8)])
     conj(st)
     pass
 
-    st.step("everywhere", "Nearly every corner of the empire", "172", """By 172 the plague had reached almost every corner of the empire, according to the traditional account, and Ammianus Marcellinus wrote that it spread to Gaul and to the legions on the Rhine. These areas, along with Egypt and Spain, are drawn as infected in a general way: the sources give the reach, not a dated town-by-town spread. Estimates of the dead vary widely, from 2 to 33 per cent of the empire's population, with about ten per cent the common figure, and higher losses in cities and the army.""",
+    st.step("everywhere", "Nearly every corner of the empire", "172", """By 172 the plague had reached nearly every corner of the empire, and Ammianus Marcellinus reported that it spread to Gaul and to the legions along the Rhine. Archaeological records suggest that Roman trade in the Indian Ocean from the ports of Roman Egypt suffered a major setback after the plague. Estimates of the dead vary widely, from 2 to 33 per cent of the empire's population, with most around ten per cent and death rates of up to 15 per cent in the cities and the army.""",
             date=when(172), camera={"center": [14.0, 41.0], "zoom": 3.3},
-            entities=[ent(*ROME_P, show=True), ent("Gaul", "Q38060", role="reached by the plague"), ent("Roman Egypt", "Q202311", role="province drawn infected")])
+            entities=[ent(*ROME_P, show=True), ent("Gaul", "Q38060", role="reached by the plague"), ent("Roman Egypt", "Q202311", role="its Indian Ocean trade suffered")])
     for k in ("rhine", "egypt", "iberia"):
         reg(st, k, "infected")
-    for k in ("east", "anat"):
-        reg(st, k, "recovered")
 
-    st.step("tail", "A long tail", "173-179", """The sickness did not end quickly. It lasted, in waves, until about 180, with the Marcomannic fighting dragging on along the Danube. Historians disagree on how much it mattered: some, following Niebuhr, saw the start of decline, while a team of six historians has questioned that extreme view and pointed to a less catastrophic result. Recent work links the epidemic with a cooler, drier phase, and some have suggested a rise in the cult of Asclepius, which the inscriptions do not support.""",
+    st.step("tail", "A long tail", "173-179", """The sickness did not end quickly. Galen called it very long lasting, and it endured until about 180, with the Marcomannic fighting dragging on along the Danube. Historians disagree on how much it mattered: some, following Niebuhr, saw the start of decline, while a team of six historians has questioned that "extreme" position as ignoring scholarship that suggests a less than catastrophic outcome. Research published in 2024 links the epidemic with a cooler, drier climate phase, and some have suggested a rise in the cult of Asclepius, which the inscriptions do not support.""",
             date=when(173, end=(179, 12)), camera={"center": [14.0, 43.5], "zoom": 3.6},
             entities=[ent(*ROME_P, show=True)])
     for k in ("italy", "danube", "rhine", "egypt", "iberia"):
         reg(st, k, "peak")
     pass
 
-    st.step("end", "The end of the plague, 180", "180", """The epidemic is reckoned to have ended around 180, the year Marcus Aurelius died, perhaps of the disease. Cassius Dio reports that another outbreak followed in Rome in 189, killing up to 2,000 people a day, though whether that was the same illness returning, and whether it reached beyond the capital, is unknown. The total death toll is put at five to ten million, roughly a tenth of the empire.""",
+    st.step("end", "The end of the plague, 180", "180", """The epidemic is reckoned to have ended around 180, the year Marcus Aurelius died, perhaps of the disease. Cassius Dio reports that another outbreak followed in Rome in 189, killing up to 2,000 people a day; it was possibly a return of the same disease, and whether it reached beyond the capital is unknown. The total death toll is put at five to ten million, roughly a tenth of the empire.""",
             date=when(180), camera={"center": [14.0, 43.5], "zoom": 3.6},
             entities=[ent("Marcus Aurelius", "Q1430", role="died in 180"), ent(*ROME_P, show=True)])
-    for k in ("italy", "danube", "rhine", "egypt", "iberia"):
+    for k in ("east", "anat", "italy", "danube", "rhine", "egypt", "iberia"):
         reg(st, k, "recovered")
 
     feats = [
         city("seleucia", SELEUCIA, "Seleucia", name="Seleucia on the Tigris", qid="Q1136681"),
         city("smyrna", SMYRNA, "Smyrna", name="Smyrna", qid="Q1379299", kind="port"),
         city("rome", ROME, "Rome", name="Rome", qid="Q220"),
-        city("aquileia", AQUILEIA, "Aquileia", name="Aquileia"),
+        city("aquileia", AQUILEIA, "Aquileia", name="Aquileia", qid="Q2859274"),
         march("route", "Return of the army, 166 (reconstructed)", chain(RET1, RET2, RET3), route_kind="campaign"),
     ]
     labels = {"east": "Mesopotamia and Syria", "anat": "Aegean Anatolia", "italy": "Italy", "danube": "Danube frontier",
@@ -135,13 +139,13 @@ def build() -> dict:
         title="The Antonine Plague, 165-180", date_label="165-180", year=165,
         period={"start": {"year": 165}, "end": {"year": 180}},
         camera={"center": [22.0, 41.0], "zoom": 3.2},
-        intro="""The Antonine Plague, also called the Plague of Galen, was the first known pandemic of the Roman Empire. It appeared in 165 at Smyrna and, by the ancient account, among the army besieging Seleucia in the winter of 165-166, then travelled west with the troops returning from the Parthian war of Lucius Verus. It reached Rome in 166, struck the army on the Danube and at Aquileia, killed Verus in 169, and by 172 had touched almost every part of the empire before fading about 180. The cause is uncertain, with smallpox the usual guess; the death toll of five to ten million, about a tenth of the empire, is an estimate.""",
+        intro="""The Antonine Plague, also called the Plague of Galen, was the first known pandemic of the Roman Empire. It appeared in 165 at Smyrna and, by the ancient account, among the army besieging Seleucia in the winter of 165-166, then travelled west with the troops returning from the Parthian war of Lucius Verus. It reached Rome in 166, struck the army on the Danube and at Aquileia, may have killed Verus in 169, and by 172 had touched almost every part of the empire before fading about 180. The cause is uncertain, with smallpox the usual guess; the death toll of five to ten million, about a tenth of the empire, is an estimate.""",
         outcome="The epidemic faded around 180 after killing millions and weakening the army; its place in Rome's decline is still debated.",
-        uncertainty="The army's route home and every infected region are reconstructions from general statements in the sources, which give no town-by-town dates; the Rhine, Danube, Egypt and Spain areas are assumptions around named towns. Sources differ on the origin (Seleucia tradition versus the earlier case at Smyrna), on the disease (smallpox, measles or another) and on the death toll, from 2 to 33 per cent of the population. No genetic evidence exists. Dio's 189 outbreak at Rome may or may not be a return of the same disease.",
+        uncertainty="The army's route home and every infected region are reconstructions from general statements in the sources, which give no town-by-town dates; the Rhine, Danube, Egypt and Spain areas are assumptions around named towns. Sources differ on the origin (Seleucia tradition versus the earlier case at Smyrna), and on Seleucia itself: one account has a Roman siege, another has the citizens opening their gates before the city was sacked. They differ on the disease: scholars have generally preferred smallpox, and one view holds Galen's description sufficient to identify a disease related to smallpox, while another finds it not completely consistent with smallpox and measles has been suggested; there is as yet no genetic evidence. Lucius Verus's death in 169 is put down to the plague, as certain, probable or possible, or to a fatal stroke on the road in January 169. The delay before the Roman offensive is given as two years, ending with an attack in 169, while another account has a postponed expedition setting out in the spring of 168. The death toll is estimated at 5-10 million, about 10 per cent, with estimates ranging from 2 to 33 per cent (1.5 to 25 million); other figures, given without a named source, put deaths in the 165-168 outbreak at about 3.5 to 5 million and the total at 7 to 8 million, and Otto Seeck believed over half the population perished. Dio's 189 outbreak at Rome is described both as the disease returning and as another, possibly related, epidemic.",
         legend=[{"swatch": "#b91c1c", "label": "Infected area (reconstructed)", "style": "fill"},
                 {"swatch": "#1d4ed8", "label": "Army's return (reconstructed)", "style": "line"}],
         sources=[{"title": "Antonine Plague - Wikipedia", "url": "https://en.wikipedia.org/wiki/Antonine_Plague", "kind": "web"}],
         sides=[{"id": "rome", "name": "Roman Empire", "color": "#b91c1c", "polity": {"name": "Roman Empire", "wikidata": "Q2277"}}],
-        units=[{"id": "army", "side": "rome", "kind": "army", "label": "Verus's returning army"},
+        units=[{"id": "army", "side": "rome", "kind": "army", "label": "Army returning from Parthia"},
                {"id": "danubearmy", "side": "rome", "kind": "army", "label": "Army of the Danube"}],
         features=feats)

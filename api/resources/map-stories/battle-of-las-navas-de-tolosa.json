@@ -9,9 +9,9 @@
  "title": "Battle of Las Navas de Tolosa",
  "date_label": "16 July 1212",
  "year": 1212,
- "intro": "On 16 July 1212 a coalition of Christian kingdoms met the army of the Almohad caliph Muhammad al-Nasir\n        on the plateau of Las Navas de Tolosa, just south of the Sierra Morena. Alfonso VIII of Castile, Peter II of\n        Aragon and Sancho VII of Navarre had gathered at Toledo with the military orders, Portuguese militia and\n        foreign crusaders, answering a call by Pope Innocent III after the Almohad capture of Salvatierra. The host\n        crossed the mountains by the Despenaperros pass, came upon the Almohad camp, and fought a close melee in\n        which the heavy Christian knights won. The caliph escaped but his army broke, and Almohad power in Iberia\n        never recovered.",
+ "intro": "On 16 July 1212 a coalition of Christian kingdoms met the army of the Almohad caliph Muhammad al-Nasir\n        at Las Navas de Tolosa, in the eastern Sierra Morena. Alfonso VIII of Castile, Peter II of Aragon and\n        Sancho VII of Navarre had gathered at Toledo with the military orders, Portuguese militia and foreign\n        crusaders, answering a call by Pope Innocent III after the Almohad capture of Salvatierra. The host\n        crossed the mountains by the Despenaperros pass, caught the Almohad camp by surprise, and fought a close\n        melee in which the Spanish knights were superior. The caliph escaped but his army was routed, and Almohad\n        power in Iberia never recovered.",
  "outcome": "Decisive Christian victory; the Almohad army broke and Ubeda and Baeza fell soon after.",
- "uncertainty": "The sources used here give no coordinates for the lines, so every formation, the Christian camp\n        area, the Sierra Morena ridge and the route of the approach are placed where the usual reconstruction\n        implies, and are marked conjectural. The order of the Christian divisions, the shape of the Almohad lines\n        and the timing of each phase are reconstructed. Troop numbers are estimates: 12,000 to 14,000 Christians\n        against 22,000 to 30,000 Almohads, with much larger figures in the chronicles.",
+ "uncertainty": "Where the divisions stood is not recorded. The formations, the Christian camp area, the line of\n        the Sierra Morena ridge and the route of the approach are reconstructions, as are the order of the\n        Christian divisions, the shape of the Almohad lines and the sequence of the phases. The troop numbers are\n        estimates whose author is not named: 12,000 to 14,000 Christians against 22,000 to 30,000 Almohads, beside\n        a claim of \"many hundreds of thousands\" for the Almohad army. Almohad losses are given as very high, about\n        20,000, also without a named source. Accounts of the caliph's fate differ: one has him slain when Sancho VII\n        broke through the guard at his tent, while others have him escape and die in Marrakesh a year later.",
  "sources": [
   {
    "title": "Battle of Las Navas de Tolosa - Wikipedia",
@@ -90,7 +90,7 @@
    "id": "c-vanguard",
    "side": "c",
    "kind": "heavy_cavalry",
-   "label": "Haro's vanguard"
+   "label": "Haro's army"
   },
   {
    "id": "c-navarre",
@@ -319,8 +319,8 @@
   {
    "id": "march-south",
    "title": "The crusade marches on the Almohads",
-   "time": "May to early July 1212",
-   "narrative": "After gathering at Toledo in May 1212, the Castilian host, with the Aragonese and Navarrese kings, the military orders, Portuguese militia and foreign crusaders, moved south in mid-June. On the way they took Malagon, Calatrava, Alarcos, Caracuel, Benavente and Piedrabuena. Foreign knights quarrelled with Alfonso VIII over his mild terms for the defeated. Beyond the Sierra Morena the Almohad caliph Muhammad al-Nasir waited with a far larger army. The marker shows the host north of the pass.",
+   "time": "May to July 1212",
+   "narrative": "After gathering at Toledo in May 1212, the Castilian host, with the Aragonese and Navarrese kings, the military orders, Portuguese militia and foreign crusaders, moved south in mid-June. On the way they took Malagon, Calatrava, Alarcos, Caracuel, Benavente and Piedrabuena. Foreign knights quarrelled with Alfonso VIII over his mild treatment of the Muslims and Jews defeated at Malagon and Calatrava. Beyond the mountain range of the Sierra Morena lay the camp of the Almohad caliph Muhammad al-Nasir.",
    "positions": {
     "c-army": {
      "at": [
@@ -387,8 +387,8 @@
   {
    "id": "pass",
    "title": "Over the Sierra Morena",
-   "time": "Early July 1212",
-   "narrative": "The Almohads held the mountain line, so a direct approach would have been costly. Alfonso VIII's army instead crossed the range through the Despenaperros pass, led by a local shepherd, Martin Alhaja, who knew the paths. He was later rewarded with the hereditary title Cabeza de Vaca. The Christians came down onto the plateau close to the Almohad camp and found it unprepared for them.",
+   "time": "July 1212, before the battle",
+   "narrative": "The mountain range shielded the Almohad camp. Alfonso VIII slipped across it through the Despenaperros pass, led by a local shepherd, Martin Alhaja, who knew the area. Alhaja was granted the hereditary title Cabeza de Vaca for his help. Coming down from the mountains, the coalition caught the encamped Almohad army by surprise.",
    "positions": {
     "c-army": {
      "at": [
@@ -428,9 +428,9 @@
   },
   {
    "id": "deploy",
-   "title": "The armies form up on the plateau",
-   "time": "Morning, 16 July 1212",
-   "narrative": "On the plateau the Christians drew up in several bodies. Diego Lopez de Haro led the vanguard, with the Castilian crusaders, the military orders and the Portuguese town levies. Aragon stood on the left and Navarre on the right, with Alfonso VIII and the main Castilian body behind. Facing them the Almohads had a forward screen and a main line before the caliph's tent, where his black bodyguard stood in close order. The order of the lines is a reconstruction; the sources give no positions.",
+   "title": "The armies form up",
+   "time": "16 July 1212",
+   "narrative": "The Christians drew up in several divisions. Alfonso VIII's own host fought in three armies, one of them entrusted to Diego Lopez de Haro. Peter II led the Aragonese and Catalans and Sancho VII the Navarrese, and the military orders and the Portuguese contingent under the Templar master Gomes Ramires fought with them. Facing them stood the Almohad lines, and behind them the caliph's tent, ringed by his bodyguard of black slave-warriors. How the divisions were ordered is not recorded: Haro's army leading with the orders and the Portuguese, Aragon on the left, Navarre on the right and Alfonso behind is a reconstruction.",
    "positions": {
     "c-army": {
      "state": "hidden"
@@ -516,9 +516,9 @@
   },
   {
    "id": "vanguard-attack",
-   "title": "The vanguard goes in",
-   "time": "Midday, 16 July 1212",
-   "narrative": "Haro's vanguard came down on the Almohad forward screen. The fighting was at such close range that neither side could use its archers. The Latin chronicle says the men fought hand to hand with lances, swords and axes, with no room for bowmen, and that the Christians pressed on. In that kind of fight the armoured knights were the stronger. Portuguese town militia, a crowd of agile footmen, were praised for attacking as though going to a feast.",
+   "title": "The armies close",
+   "time": "16 July 1212",
+   "narrative": "The battle was fought at such close range that neither the Almohads nor the Christians could use archers. The Latin Chronicle of the Kings of Castile says the men fought hand to hand with lances, swords and battle-axes, with no room for archers, and that the Christians pressed on. In that close-quarter fighting the Spanish knights were superior to the Almohads. The Portuguese, above all the town militia, distinguished themselves: Rodrigo de Toledo praised their foot-soldiers of wonderful agility, and Lucas of Tuy wrote that they rushed into combat as if to a feast.",
    "positions": {
     "c-portuguese": {
      "at": [
@@ -603,8 +603,8 @@
   {
    "id": "wings",
    "title": "Aragon and Navarre join the line",
-   "time": "Afternoon, 16 July 1212",
-   "narrative": "The kings of Aragon and Navarre brought their divisions down on either side of the vanguard and widened the fight, so the Almohad forward line was held along its whole front. Peter II commanded the Aragonese and Sancho VII the Navarrese. The Almohad main line and the caliph's tent stood behind, still intact. The two wings are placed beside the vanguard as a reconstruction.",
+   "time": "16 July 1212",
+   "narrative": "The allied kings fought in person: Peter II at the head of the Aragonese and Catalans, Sancho VII at the head of the Navarrese. Where their divisions stood in the line, and when they joined the fight, is not recorded; bringing them in on either side of Haro's army is a reconstruction.",
    "positions": {
     "c-aragon": {
      "at": [
@@ -654,9 +654,9 @@
   },
   {
    "id": "castile-up",
-   "title": "Alfonso's main body comes forward",
-   "time": "Afternoon, 16 July 1212",
-   "narrative": "Alfonso VIII brought up the Castilian main body behind the vanguard and fed it into the struggle. The Almohad forward troops, pushed hard, began to waver. The Christian losses fell above all on the military orders: the bannerman of Calatrava, a commander of Santiago and the Templar master Gomes Ramires were among the dead.",
+   "title": "Castile in the struggle",
+   "time": "16 July 1212",
+   "narrative": "Alfonso VIII's Castilian armies fought alongside their allies; when and where his own division came into the line is not recorded. Christian losses were particularly heavy among the military orders: Pedro Gomez de Acevedo, bannerman of Calatrava, Alvaro Fernandez de Valladares, a commander of Santiago, and Gomes Ramires, master of the Templars, were among the dead, and Pedro Arias, master of Santiago, died of his wounds on 3 August.",
    "positions": {
     "c-castile": {
      "at": [
@@ -688,9 +688,9 @@
   },
   {
    "id": "break",
-   "title": "The orders break the line",
-   "time": "Late afternoon, 16 July 1212",
-   "narrative": "The knights of Santiago and the other orders drove through the Almohad front and opened gaps in the line behind it. The Almohad forward troops fell back broken, with heavy loss. The breakthrough made a spearhead that the Christian cavalry could follow, and the way lay open toward the caliph's tent.",
+   "title": "Santiago breaks the line",
+   "time": "16 July 1212",
+   "narrative": "In the end knights of the Order of Santiago broke the Almohad line of defence decisively, inflicting heavy casualties, and gaps opened in the enemy lines. The breakthrough gave the Christians a possible spearhead toward the caliph's tent.",
    "positions": {
     "a-front": {
      "at": [
@@ -743,8 +743,8 @@
   {
    "id": "tent",
    "title": "Sancho charges the caliph's guard",
-   "time": "Late afternoon, 16 July 1212",
-   "narrative": "Through the gaps King Sancho VII of Navarre led his mounted knights straight at the caliph's tent. Muhammad al-Nasir had ringed it with a bodyguard of black warriors. The old story that they were chained together is now thought to come from a mistranslation of a word meaning closely packed. The Navarrese broke the bodyguard.",
+   "time": "16 July 1212",
+   "narrative": "Through the gaps King Sancho VII of Navarre led his mounted knights and charged at the caliph's tent. Muhammad al-Nasir had surrounded it with a bodyguard of black slave-warriors. It was once claimed that they were chained together to prevent flight, but this more likely comes from a mistranslation of the word \"serried\", meaning a densely packed formation. The Navarrese broke through the bodyguard.",
    "positions": {
     "c-navarre": {
      "at": [
@@ -789,8 +789,8 @@
   {
    "id": "rout",
    "title": "The Almohad army collapses",
-   "time": "Evening, 16 July 1212",
-   "narrative": "The caliph escaped from the field, and with him gone the Almohad army broke and fled, leaving heavy casualties behind. Christian losses were about 2,000, which is more than legend claimed but far below the Almohad dead, put at around 20,000 in the infobox figure. The pursuit and the exact toll are not given in detail.",
+   "time": "16 July 1212",
+   "narrative": "The caliph escaped, but the Almohad army was routed, leaving heavy casualties on the battlefield. Christian losses were far fewer, only about 2,000 men, though not so few as legend had it.",
    "positions": {
     "a-caliph": {
      "at": [
@@ -917,8 +917,8 @@
   {
    "id": "aftermath",
    "title": "The field and the spoils",
-   "time": "17 July 1212 and after",
-   "narrative": "The Christians seized several prizes of war. The caliph's tent and standard were sent to Pope Innocent III. Muhammad al-Nasir went back to Marrakesh and shut himself in his palace, and he died a year later. The victory opened Almohad Andalusia to Castile: Ubeda and Baeza fell soon after, and the Almohad hold on Iberia, already weakened, did not recover.",
+   "time": "After the battle, 1212-1213",
+   "narrative": "The Christians seized several prizes of war. The caliph's tent and standard were sent to Pope Innocent III. Muhammad al-Nasir went back to Marrakesh and shut himself in his palace, and he died a year later. The victory opened Almohad Andalusia to Castile: shortly after the battle the Castilians took Baeza and then Ubeda, and the Almohad hold on Iberia, already weakened, did not recover.",
    "positions": {
     "a-camp": {
      "state": "captured",

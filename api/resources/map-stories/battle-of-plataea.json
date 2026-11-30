@@ -9,9 +9,9 @@
  "title": "Battle of Plataea",
  "date_label": "27 or 28 August 479 BC",
  "year": -479,
- "intro": "The last land battle of the Persian invasion of Greece was fought in Boeotia in late summer\n        479 BC. A Greek allied army under the Spartan regent Pausanias, with Athenians under Aristides,\n        faced the Persian army of Mardonius on the plain south of the Asopos river, near the city of\n        Plataea. For almost two weeks the armies watched each other across the river while Persian cavalry\n        harassed the Greeks, lost their cavalry commander Masistius in a skirmish, and cut off\n        their water and supplies. A night retreat by the Greeks fell into confusion, and Mardonius,\n        believing they were fleeing, ordered a general pursuit. The Spartans and Tegeans held against the\n        Persian infantry, broke their shield wall, and killed Mardonius; the Persian army collapsed and\n        its camp was stormed.",
+ "intro": "The last land battle of the second Persian invasion of Greece was fought in Boeotia in late summer\n        479 BC. A Greek allied army under the Spartan regent Pausanias, with Athenians under Aristides,\n        faced the Persian army of Mardonius on the plain south of the Asopos river, near the city of\n        Plataea. For more than a week the armies watched each other across the river while Persian cavalry\n        harassed the Greeks, lost their cavalry commander Masistius in a skirmish, and cut off\n        their water and supplies. A night retreat by the Greeks fell into confusion, and Mardonius,\n        believing they were fleeing, ordered a general pursuit. The Spartans and Tegeans held against the\n        Persian infantry, broke their shield wall, and killed Mardonius; the Persian army collapsed and\n        its camp was stormed.",
  "outcome": "Decisive Greek victory: Mardonius killed, the Persian camp stormed, and the Persians lose Attica and Boeotia and leave Greece.",
- "uncertainty": "The sources do not fix where the Greek lines stood. The second Greek position, the\n        island, the Gargaphian spring, the temples of Hera and Demeter and the final lines are\n        reconstructions from Herodotus' account as read by Burn, Konecny and others, and are marked\n        conjectural. Army sizes are disputed: Herodotus gives huge totals, modern estimates for the Greeks\n        run c. 75,000-85,000 including light troops and for the Persians 70,000-120,000. Block widths\n        follow the modern frontage estimates (11,500 Lacedaemonians and Tegeans on 1.3-1.45 km), but the\n        positions of the Persian contingents other than the Persians themselves, the Boeotians and the\n        cavalry are schematic. The date is 27 or 28 August.",
+ "uncertainty": "The sources do not fix where the Greek lines stood. The second Greek position, the\n        island, the Gargaphian spring, the temples of Hera and Demeter and the final lines are\n        reconstructions from Herodotus' account as read by Burn, Konecny and others. Army sizes are\n        disputed: Herodotus gives 300,000 Persians plus 50,000 Greek allies, and 110,000 for the Greek\n        army; modern estimates run c. 75,000-85,000 for the Greeks and 70,000-120,000 for the Persians.\n        Pausanias' wing is put at 11,500 Lacedaemonian and Tegean hoplites, on a front of 1.3-1.45 km by\n        Konecny's estimate, and also at 50,000 Lacedaemonians and 3,000 Tegeans. Gaebel puts the Greek\n        centre at 3,500-4,000; Herodotus lists 6,200, 3,400 and 3,300 there in three groups. The\n        distance between the fronts is 50-70 metres by Konecny's estimate and 100-150 metres by another.\n        Another account has the cavalry polluting the Asopos rather than blocking the Gargaphian spring.\n        The stand-off is given as eleven days, and also as twelve days at the Greeks' second position,\n        with the retreat on the thirteenth day after their arrival. Greek losses are reported from\n        Herodotus as both 159 and 652; Plutarch gives 1,360 and Diodorus 10,000, and Michael Flower and\n        John Marincola argue that Herodotus counted only the final day. The date of 27 or 28 August is\n        Paul Rahe's estimate; Theodore Cuyler Young Jr. gives 27 August.",
  "sources": [
   {
    "title": "Battle of Plataea - Wikipedia",
@@ -25,8 +25,8 @@
    "name": "Greek allies",
    "color": "#1d4ed8",
    "polity": {
-    "name": "Hellenic League under Sparta",
-    "wikidata": "Q5690"
+    "name": "Hellenic League",
+    "wikidata": "Q386893"
    },
    "commanders": [
     {
@@ -41,7 +41,7 @@
     }
    ],
    "strength": "c. 75,000-85,000 (modern consensus)",
-   "losses": "159 (Herodotus), 1,360 (Plutarch)"
+   "losses": "159 or 652 (Herodotus); 1,360 (Plutarch); 10,000 (Diodorus)"
   },
   {
    "id": "p",
@@ -100,7 +100,7 @@
    "side": "g",
    "kind": "heavy_infantry",
    "label": "Corinth, Sicyon and others",
-   "strength": "c. 3,500-4,000 in the centre"
+   "strength": "c. 3,500-4,000 (Gaebel); Herodotus lists 6,200, 3,400 and 3,300 in three groups"
   },
   {
    "id": "g-megara",
@@ -139,42 +139,42 @@
    "side": "p",
    "kind": "infantry",
    "label": "Persians, Mardonius' wing",
-   "strength": "c. 20,000-30,000"
+   "strength": "c. 20,000-30,000 (Konecny)"
   },
   {
    "id": "p-medes",
    "side": "p",
    "kind": "infantry",
    "label": "Medes",
-   "strength": "c. 12,000-18,000"
+   "strength": "c. 12,000-18,000 (Konecny)"
   },
   {
    "id": "p-eastern",
    "side": "p",
    "kind": "infantry",
    "label": "Bactrians, Indians, Sacae",
-   "strength": "c. 12,000-18,000"
+   "strength": "Bactrians c. 6,000-9,000; Indians and Sacae c. 6,000-9,000 (Konecny)"
   },
   {
    "id": "p-boeotians",
    "side": "p",
    "kind": "heavy_infantry",
    "label": "Thebans and Greek allies",
-   "strength": "c. 11,000-13,000"
+   "strength": "c. 11,000-13,000 (Konecny)"
   },
   {
    "id": "p-cavalry",
    "side": "p",
    "kind": "cavalry",
    "label": "Persian cavalry",
-   "strength": "c. 5,000-7,000"
+   "strength": "c. 5,000-7,000 (Konecny)"
   },
   {
    "id": "p-theban-cav",
    "side": "p",
    "kind": "cavalry",
    "label": "Theban cavalry",
-   "strength": "up to 1,000"
+   "strength": "up to 1,000 (Gaebel)"
   },
   {
    "id": "p-artabazos",
@@ -507,100 +507,100 @@
    "label": "The 'island'",
    "area": [
     [
-     23.28878,
-     38.246295
+     23.280765,
+     38.243597
     ],
     [
-     23.288429,
-     38.2469
+     23.280413,
+     38.244202
     ],
     [
-     23.287399,
-     38.247464
+     23.279384,
+     38.244766
     ],
     [
-     23.285761,
-     38.247948
+     23.277746,
+     38.24525
     ],
     [
-     23.283627,
-     38.24832
+     23.275612,
+     38.245622
     ],
     [
-     23.281141,
-     38.248554
+     23.273126,
+     38.245856
     ],
     [
-     23.278474,
-     38.248633
+     23.270459,
+     38.245935
     ],
     [
-     23.275807,
-     38.248554
+     23.267792,
+     38.245856
     ],
     [
-     23.273321,
-     38.24832
+     23.265306,
+     38.245622
     ],
     [
-     23.271187,
-     38.247948
+     23.263172,
+     38.24525
     ],
     [
-     23.269549,
-     38.247464
+     23.261534,
+     38.244766
     ],
     [
-     23.268519,
-     38.2469
+     23.260505,
+     38.244202
     ],
     [
-     23.268168,
-     38.246295
+     23.260153,
+     38.243597
     ],
     [
-     23.268519,
-     38.24569
+     23.260505,
+     38.242992
     ],
     [
-     23.269549,
-     38.245126
+     23.261534,
+     38.242428
     ],
     [
-     23.271187,
-     38.244642
+     23.263172,
+     38.241944
     ],
     [
-     23.273321,
-     38.24427
+     23.265306,
+     38.241572
     ],
     [
-     23.275807,
-     38.244036
+     23.267792,
+     38.241338
     ],
     [
-     23.278474,
-     38.243957
+     23.270459,
+     38.241259
     ],
     [
-     23.281141,
-     38.244036
+     23.273126,
+     38.241338
     ],
     [
-     23.283627,
-     38.24427
+     23.275612,
+     38.241572
     ],
     [
-     23.285761,
-     38.244642
+     23.277746,
+     38.241944
     ],
     [
-     23.287399,
-     38.245126
+     23.279384,
+     38.242428
     ],
     [
-     23.288429,
-     38.24569
+     23.280413,
+     38.242992
     ]
    ],
    "conjectural": true
@@ -610,8 +610,8 @@
    "kind": "site",
    "label": "Gargaphian spring",
    "at": [
-    23.264734,
-    38.231906
+    23.257864,
+    38.231007
    ],
    "conjectural": true
   },
@@ -620,8 +620,8 @@
    "kind": "site",
    "label": "Temple of Hera",
    "at": [
-    23.263589,
-    38.222913
+    23.271604,
+    38.22741
    ],
    "conjectural": true
   },
@@ -640,7 +640,7 @@
   {
    "id": "arrival",
    "title": "Two armies face the Asopos",
-   "time": "Mid-August 479 BC (approx.)",
+   "time": "Late July to mid-August 479 BC",
    "narrative": "Mardonius pulled out of ravaged Attica and fortified a camp on the north bank of the Asopos in Boeotia, on ground that suited his horsemen. The allied Greeks crossed Cithaeron by the passes and took up a line on the high foothills from Erythrae toward Hysiae, camped in the order in which they would stand in the phalanx: Athenians on the left, Spartans and Tegeans on the right. Four kilometres of plain and the river lay between them, and the Greeks refused to come down.",
    "positions": {
     "g-athens": {
@@ -784,7 +784,7 @@
    "id": "harassment",
    "title": "Cavalry probe the Greek line",
    "time": "Early in the stand-off",
-   "narrative": "Mardonius sent his cavalry across the river in hit-and-run waves. The Greeks held their high ground and stayed in formation, but a scouting party had found the weak spot: the Megarians, posted on open ground at the foot of a rise about a kilometre inside the western end, with only some 250 metres of their 400-metre front exposed. Masistius led horsemen in continuous waves against them, and the Megarians sent word that they would give way unless relieved.",
+   "narrative": "Mardonius sent his cavalry across the river in hit-and-run attacks. The Greeks held their high ground, but the Persians, perhaps on a reconnaissance patrol, had noticed a gap on the western flank: the Megarians, posted at the foot of a cliff on ground the horsemen could reach, about a kilometre from the western end of the line, with some 250 metres of their 400-metre front exposed. Masistius led horsemen in continuous waves against them, and the Megarians sent word that they would give way unless relieved.",
    "positions": {
     "p-cavalry": {
      "at": [
@@ -830,7 +830,7 @@
    "id": "masistius",
    "title": "Masistius falls",
    "time": "Early in the stand-off",
-   "narrative": "Three hundred Athenian hoplites under Olympiodoros, with archers behind them, took the Megarians' place. An arrow struck Masistius' horse and threw him among the Athenians. His scale armour shrugged off the first blows, until a spear went through his eye. The Persians tried to carry the body away and were beaten off as more Greek infantry came up, and the horsemen withdrew in mourning. The corpse was driven past the Greek lines on a cart, and the heartened army moved westward to better-watered ground nearer the river.",
+   "narrative": "Three hundred Athenian hoplites under Olympiodoros, with archers behind them, took the Megarians' place. An Athenian arrow struck Masistius' horse and threw him down by the Athenian line. His scale armour turned the first blows, until a soldier stabbed him in the eye. The Persians tried to carry the body away and were beaten off as more Greek infantry came up, and the horsemen withdrew in mourning. The corpse was driven past the Greek lines on a cart, and the heartened army moved westward to better-watered ground nearer the river.",
    "positions": {
     "g-olympiodoros": {
      "at": [
@@ -855,6 +855,9 @@
       38.216168
      ],
      "state": "ready"
+    },
+    "p-masistius": {
+     "state": "killed"
     }
    },
    "moves": [
@@ -901,16 +904,19 @@
   {
    "id": "second-position",
    "title": "The Greeks shift west; eight days of waiting",
-   "time": "After the skirmish, before day 9",
-   "narrative": "The Greeks marched about five kilometres west and set up on a firmer rise nearer the Asopos and the Gargaphian spring. Mardonius answered by drawing his army up along the north bank in a line some five kilometres long, Persians on his left against the Spartans and Tegeans, Boeotians and other Greek allies on the right. Both sides' seers promised victory only to whoever stayed on his own side of the river, so for eight days neither army crossed.",
+   "time": "After the skirmish: eight days",
+   "narrative": "The Greeks moved, still on higher ground, to a more defensible and better-watered position nearer the Asopos, about five kilometres west by Andrew Robert Burn's estimate. Mardonius answered by bringing his army west up to the river and drawing it up in a line some five kilometres long, Persians on his left against the Spartans and Tegeans, Boeotians and other Greek allies on the right. For eight days neither army attacked. Herodotus blames bad omens; the seers on both sides foretold victory to the defender and defeat to whoever crossed the Asopos, and Konecny argues that each side was waiting for the other to attack first.",
    "positions": {
     "g-olympiodoros": {
+     "state": "hidden"
+    },
+    "p-masistius": {
      "state": "hidden"
     },
     "g-athens": {
      "at": [
       23.24484,
-      38.239865
+      38.248858
      ],
      "width": 1125,
      "state": "ready"
@@ -918,14 +924,14 @@
     "g-megara": {
      "at": [
       23.252569,
-      38.239865
+      38.248858
      ],
      "width": 225
     },
     "g-centre": {
      "at": [
       23.261156,
-      38.239865
+      38.248858
      ],
      "width": 1275,
      "state": "ready"
@@ -933,7 +939,7 @@
     "g-tegeans": {
      "at": [
       23.271032,
-      38.239865
+      38.248858
      ],
      "width": 450,
      "state": "ready"
@@ -941,7 +947,7 @@
     "g-spartans": {
      "at": [
       23.280049,
-      38.239865
+      38.248858
      ],
      "width": 1125,
      "state": "ready"
@@ -949,7 +955,7 @@
     "g-amompharetus": {
      "at": [
       23.28649,
-      38.241079
+      38.250072
      ],
      "facing": 0,
      "width": 100,
@@ -1020,7 +1026,7 @@
       ],
       [
        23.24484,
-       38.239865
+       38.248858
       ]
      ]
     },
@@ -1034,7 +1040,7 @@
       ],
       [
        23.252569,
-       38.239865
+       38.248858
       ]
      ]
     },
@@ -1048,7 +1054,7 @@
       ],
       [
        23.261156,
-       38.239865
+       38.248858
       ]
      ]
     },
@@ -1062,7 +1068,7 @@
       ],
       [
        23.271032,
-       38.239865
+       38.248858
       ]
      ]
     },
@@ -1076,7 +1082,7 @@
       ],
       [
        23.280049,
-       38.239865
+       38.248858
       ]
      ]
     },
@@ -1197,13 +1203,13 @@
   {
    "id": "raids",
    "title": "The cavalry cut supplies and water",
-   "time": "Days 9-12",
-   "narrative": "Mardonius posted watchers on the Cithaeron passes and sent his horse out at night. They fell on a Greek supply convoy and shut the passes, and for two days they harried the army from the flanks. Then a larger raid swung round behind the Greek line and fouled the Gargaphian spring, the one source of water the army could use, since the river was within reach of Persian arrows. By the twelfth day the Greeks had little food and no clean water, and decided to pull back by night to a stretch of ground called the island.",
+   "time": "From the eighth day",
+   "narrative": "Mardonius posted a lookout on the Cithaeron passes and sent his horse out at night. They fell on a Greek supply convoy and halted the supply lines, and for the next two days they kept attacking the army. Another raid blocked the Gargaphian spring, the one source of water the army could use, since the river was within reach of Persian arrows; the spring probably lay behind the Greek line. After twelve days at this position, short of food and with their water cut off, the Greeks decided to pull back by night to a stretch of ground in front of Plataea called the island.",
    "positions": {
     "p-cavalry": {
      "at": [
-      23.264734,
-      38.231906
+      23.257864,
+      38.231007
      ],
      "facing": 270,
      "width": 700,
@@ -1232,8 +1238,8 @@
        38.231906
       ],
       [
-       23.264734,
-       38.231906
+       23.257864,
+       38.231007
       ]
      ]
     }
@@ -1241,10 +1247,10 @@
    "notes": [
     {
      "at": [
-      23.264734,
-      38.231906
+      23.257864,
+      38.231007
      ],
-     "text": "Gargaphian spring fouled",
+     "text": "Gargaphian spring blocked",
      "kind": "event",
      "conjectural": true
     }
@@ -1254,12 +1260,12 @@
    "id": "night-retreat",
    "title": "The night retreat goes wrong",
    "time": "Night, day 13",
-   "narrative": "The plan was for the centre to shift to the island and for the Spartans, Tegeans and Athenians to come back toward the passes to meet the stranded convoys. The centre contingents moved off late and, not knowing the ground, overshot the island by nearly two kilometres and halted near the temple of Hera. Amompharetus, a Spartan commander, refused to leave his post, calling the order shameful, and the Spartan right stayed put. The Athenians were blocked behind the scattered centre and waited for fresh word from Pausanias.",
+   "narrative": "The plan was for the centre to shift to the island and for the Spartans and Tegeans on the right to go back to the Cithaeron passes and bring the stranded convoys to the new position. The centre contingents moved off late at night and, perhaps because they did not know the ground, overshot the island by nearly two kilometres and halted at the temple of Hera. Amompharetus, a Spartan commander, refused to retreat, thinking it cowardly, and the Spartans and Tegeans had not begun to move by daybreak. The Athenians and Plataeans, their path blocked by the scattered centre, sent to Pausanias for new orders.",
    "positions": {
     "g-centre": {
      "at": [
-      23.263589,
-      38.222913
+      23.271604,
+      38.22741
      ],
      "width": 1500,
      "depth": 40,
@@ -1268,11 +1274,20 @@
     },
     "g-megara": {
      "at": [
-      23.253284,
-      38.222014
+      23.262444,
+      38.225161
      ],
      "state": "wavering",
      "conjectural": true
+    },
+    "p-cavalry": {
+     "at": [
+      23.261299,
+      38.263382
+     ],
+     "facing": 180,
+     "width": 900,
+     "state": "ready"
     }
    },
    "moves": [
@@ -1282,11 +1297,11 @@
      "path": [
       [
        23.261156,
-       38.239865
+       38.248858
       ],
       [
-       23.263589,
-       38.222913
+       23.271604,
+       38.22741
       ]
      ]
     },
@@ -1296,11 +1311,33 @@
      "path": [
       [
        23.252569,
-       38.239865
+       38.248858
       ],
       [
-       23.253284,
-       38.222014
+       23.262444,
+       38.225161
+      ]
+     ]
+    },
+    {
+     "unit": "p-cavalry",
+     "type": "retreat",
+     "path": [
+      [
+       23.257864,
+       38.231007
+      ],
+      [
+       23.229239,
+       38.231906
+      ],
+      [
+       23.224659,
+       38.251691
+      ],
+      [
+       23.261299,
+       38.263382
       ]
      ]
     }
@@ -1308,8 +1345,8 @@
    "notes": [
     {
      "at": [
-      23.263589,
-      38.222913
+      23.271604,
+      38.22741
      ],
      "text": "Centre overshoots to Hera temple",
      "kind": "event",
@@ -1318,7 +1355,7 @@
     {
      "at": [
       23.28649,
-      38.243597
+      38.25259
      ],
      "text": "Amompharetus will not go",
      "kind": "event"
@@ -1329,8 +1366,8 @@
   {
    "id": "dawn",
    "title": "Dawn: Pausanias marches",
-   "time": "Dawn, day 14 (27/28 August)",
-   "narrative": "At first light the Persian horse found the Greek camp half empty, but with Amompharetus' men still on the ridge they did not charge at once. Pausanias finally marched the Spartans and Tegeans east toward the Demeter temple, Amompharetus' lochos following, and halted about three kilometres north of Erythrae. The Athenians, ordered to the passes, began moving only after sunrise. Mardonius hurried the Persians south from the river, and the scattered centre started to converge.",
+   "time": "Dawn, 27 or 28 August",
+   "narrative": "At first light the Persian horse began to move up, but with Amompharetus' men still in sight on the ridge they did not rush, and when they reached the Greek position they found it abandoned. Pausanias had marched the Spartans and Tegeans east, three kilometres to the north of modern Erythres, as far as the temple of Demeter, and Amompharetus' lochos withdrew from the ridge to join them. The Athenians, ordered to the passes, began moving only after dawn. Mardonius hurried the Persians south from the river, and the scattered centre started to converge.",
    "positions": {
     "g-tegeans": {
      "at": [
@@ -1365,14 +1402,14 @@
     },
     "g-centre": {
      "at": [
-      23.261299,
-      38.230107
+      23.276184,
+      38.229208
      ]
     },
     "g-megara": {
      "at": [
-      23.250994,
-      38.229208
+      23.264734,
+      38.228758
      ]
     },
     "p-persians": {
@@ -1389,8 +1426,8 @@
       23.29565,
       38.243597
      ],
-     "facing": 180,
-     "width": 1400
+     "width": 1400,
+     "state": "engaged"
     },
     "p-medes": {
      "at": [
@@ -1437,7 +1474,7 @@
      "path": [
       [
        23.271032,
-       38.239865
+       38.248858
       ],
       [
        23.303665,
@@ -1451,7 +1488,7 @@
      "path": [
       [
        23.280049,
-       38.239865
+       38.248858
       ],
       [
        23.311107,
@@ -1465,7 +1502,7 @@
      "path": [
       [
        23.28649,
-       38.241079
+       38.250072
       ],
       [
        23.31855,
@@ -1479,7 +1516,7 @@
      "path": [
       [
        23.24484,
-       38.239865
+       38.248858
       ],
       [
        23.277329,
@@ -1492,12 +1529,12 @@
      "type": "march",
      "path": [
       [
-       23.263589,
-       38.222913
+       23.271604,
+       38.22741
       ],
       [
-       23.261299,
-       38.230107
+       23.276184,
+       38.229208
       ]
      ]
     },
@@ -1506,12 +1543,12 @@
      "type": "march",
      "path": [
       [
-       23.253284,
-       38.222014
+       23.262444,
+       38.225161
       ],
       [
-       23.250994,
-       38.229208
+       23.264734,
+       38.228758
       ]
      ]
     },
@@ -1534,8 +1571,8 @@
      "type": "attack",
      "path": [
       [
-       23.264734,
-       38.231906
+       23.261299,
+       38.263382
       ],
       [
        23.29565,
@@ -1619,8 +1656,8 @@
   {
    "id": "shield-wall",
    "title": "Arrows against the Spartan line",
-   "time": "Morning, day 14",
-   "narrative": "The Greeks planted their shields and took the cavalry attacks on them. When the Persian foot came up, the horsemen drew off to rest their mounts and refill their quivers. Persian shield-bearers set a wall of wicker and hide a hundred metres or so from the Greeks and shot over it, the men behind them ten files deep. Pausanias would not advance without good sacrifices, and arrows fell into the Spartan ranks until the Tegeans, unable to endure it, ran at the wall on their own.",
+   "time": "Battle day",
+   "narrative": "The Greeks set up their shields along their front and fought the Persian cavalry. When the Persian foot came up, not in formation but forming a line opposite the phalanx, the horsemen drew off to rest their mounts and rearm. The Persians raised a shield wall a short distance from the Greeks, and their archers shot from behind it; the lines of the Immortals were probably ten deep. According to Herodotus, Pausanias would not advance until the omens were good, and as Greek soldiers fell under the arrows the Tegeans began to run at the Persian lines.",
    "positions": {
     "p-persians": {
      "at": [
@@ -1731,8 +1768,8 @@
   {
    "id": "charge",
    "title": "Tegeans and Spartans charge",
-   "time": "Midday, day 14",
-   "narrative": "The omens turned favourable and Pausanias ordered the Spartans forward behind the Tegeans. The Greeks thrust at the wall, some seizing and breaking shields, while the Persians tried to snatch the spears away and fought hand to hand with axes and short blades they were not equipped for. Packed shield to shield, the hoplites shoved the Persians back. To the west the Athenians were pinned by the Thebans and Mardonius' Greek allies and could not help. Rushing Greek centre contingents were caught in the open by the Theban cavalry.",
+   "time": "Battle day",
+   "narrative": "The omens turned favourable and Pausanias ordered the Spartans to charge as well. The Greeks thrust their spears at the shield wall, some trying to break the Persians' shields, while the Persians put aside their bows and tried to break the Greek spears by grabbing them, but failed. The hoplites, perhaps closing up tightly, pushed against the Persians, who were not used to such fighting. To the west the Athenians were engaged by the Thebans and Mardonius' Greek allies and could not help. Herodotus tells of Theban cavalry attacking the Greek centre and inflicting 600 casualties; Robert Gaebel thinks the centre was caught running in the open, probably before Mardonius fell.",
    "positions": {
     "g-tegeans": {
      "at": [
@@ -1758,15 +1795,16 @@
     },
     "g-centre": {
      "at": [
-      23.268169,
-      38.235503
+      23.273894,
+      38.235054
      ],
+     "width": 1000,
      "state": "engaged"
     },
     "p-theban-cav": {
      "at": [
-      23.264734,
-      38.239101
+      23.270459,
+      38.238651
      ],
      "facing": 200,
      "state": "engaged"
@@ -1812,12 +1850,12 @@
      "type": "march",
      "path": [
       [
-       23.261299,
-       38.230107
+       23.276184,
+       38.229208
       ],
       [
-       23.268169,
-       38.235503
+       23.273894,
+       38.235054
       ]
      ]
     },
@@ -1830,8 +1868,8 @@
        38.245396
       ],
       [
-       23.264734,
-       38.239101
+       23.270459,
+       38.238651
       ]
      ]
     }
@@ -1839,8 +1877,8 @@
    "notes": [
     {
      "at": [
-      23.267024,
-      38.237752
+      23.272177,
+      38.236852
      ],
      "text": "Theban horse hit the centre",
      "kind": "clash",
@@ -1851,8 +1889,8 @@
   {
    "id": "mardonius",
    "title": "Mardonius is killed",
-   "time": "Afternoon, day 14",
-   "narrative": "Mardonius fought among his guard, but the Spartans outnumbered the men around him. A stone thrown by a Spartan named Arimnestos killed him, and the guard broke. The rest of the Persian line followed. Artabazos, who had disliked the plan to attack, led his 40,000 men away in good order toward Phocis and the Hellespont, without ever engaging. The Athenians were still fighting the Thebans, who finally gave way. The Boeotian cavalry covered the retreat and stopped the Greeks from outflanking the fugitives.",
+   "time": "Battle day",
+   "narrative": "The Spartans outnumbered the Persians guarding Mardonius. A stone thrown by a Spartan named Aeimnestus (Plutarch's Arimnestus) killed him, and his guard broke; the rest of the Persian army followed. Artabazos, who had opposed attacking, had kept his 40,000 men in a tight formation and advanced slowly; as the rout began he led them away toward Phocis without engaging, avoiding the camp, and on to the Hellespont. The Athenians were still fighting the Thebans, who finally gave way. The Persian cavalry kept the Greeks from pursuing and outflanking the fugitives; Robert Gaebel argues that these horsemen were in fact Boeotian, chiefly Theban, cavalry.",
    "positions": {
     "p-persians": {
      "at": [
@@ -2059,8 +2097,8 @@
      "type": "retreat",
      "path": [
       [
-       23.264734,
-       38.239101
+       23.270459,
+       38.238651
       ],
       [
        23.275039,
@@ -2084,28 +2122,31 @@
   {
    "id": "camp",
    "title": "The Greeks storm the Persian camp",
-   "time": "Late afternoon, day 14",
-   "narrative": "The Greeks chased the fugitives back across the Asopos to the stockade. The Spartans arrived first and could not take the walls, so they waited for the Athenians, who knew how to assault fortified positions. The Tegeans were first over the wall, and the Persians, unable to form up inside the crowded camp, were cut down. Herodotus left only 3,000 of them alive; one modern view is that this was the number of prisoners, while many others escaped unseen. The invasion of Greece was over.",
+   "time": "Battle day, after the rout",
+   "narrative": "The Greeks chased the fugitives back across the Asopos to their camp. The Spartans arrived first and waited for the Athenians, who knew how to scale walls. The Tegeans were the first to breach the wall, and the Persians, unable to form up, took heavy losses. Herodotus says only 3,000 of them survived; Andreas Konecny argues that 3,000 may have been the number of prisoners, while others in the camp fled and Herodotus did not learn how many. The invasion of Greece was over.",
    "positions": {
     "g-spartans": {
      "at": [
       23.31626,
-      38.269678
+      38.273725
      ],
      "width": 900
     },
     "g-tegeans": {
      "at": [
       23.303665,
-      38.269678
+      38.273725
      ]
     },
     "g-athens": {
      "at": [
       23.28878,
-      38.269678
+      38.273275
      ],
      "width": 1200
+    },
+    "p-mardonius": {
+     "state": "hidden"
     },
     "p-camp": {
      "state": "burning"
@@ -2167,7 +2208,7 @@
       ],
       [
        23.31626,
-       38.269678
+       38.273725
       ]
      ]
     },
@@ -2181,7 +2222,7 @@
       ],
       [
        23.303665,
-       38.269678
+       38.273725
       ]
      ]
     },
@@ -2195,7 +2236,7 @@
       ],
       [
        23.28878,
-       38.269678
+       38.273275
       ]
      ]
     },

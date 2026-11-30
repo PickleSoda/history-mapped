@@ -29,7 +29,7 @@ def build() -> dict:
         The Russians fell back on the Shevardino redoubt, where Compans's division, Murat's cavalry and
         Poniatowski's Poles stormed it from the west and south. Kutuzov himself had to order the garrison out.
         The redoubt fell at a cost of thousands, but the Russian left was left unanchored and had to be
-        redrawn further east, around Utitsa and the flèches.""", date=d(5))
+        redrawn further east, around the village of Utitsa.""", date=d(5))
     st.put("r-rear", at=P(-1550, -2590), facing=270, width=260, depth=40, state="engaged")
     st.put("f-murat", at=P(-2050, -2450), facing=90, width=500, depth=40, state="engaged")
     st.put("f-davout", at=P(-2100, -2850), facing=60, width=350, depth=40, state="engaged")
@@ -37,11 +37,11 @@ def build() -> dict:
     st.note(P(-1550, -2590), "Shevardino redoubt stormed", "clash")
 
     st.step("dispositions", "The armies take position", "Night 6-7 Sept", """
-        Kutuzov drew the army into an arc about eight kilometres long behind the Kolocha, with the stronger
-        1st Army under Barclay on the right by Borodino, Gorki and the Kurgan heights, and Bagration's 2nd Army
-        on the left at the flèches and Semyonovskoye. Further south Tuchkov's corps held the Utitsa mound
-        guarding the Old Smolensk road. Napoleon, with a cold, set his corps in front of the Shevardino ridge:
-        Eugene on the north, Davout, Ney and Junot opposite the flèches, Poniatowski on the south, the Guard behind.""",
+        Kutuzov drew the army into an arc about eight kilometres long from the Moskva River along the Kolocha,
+        with the stronger 1st Army under Barclay on the right by Borodino, and Bagration's 2nd Army on the left
+        at the flèches and Semyonovskoye. Further south Tuchkov's corps held the Utitsa mound guarding the
+        Old Smolensk road. Napoleon, sick with a cold, set his corps with Eugene on the north, Davout, Ney and
+        Junot opposite the flèches, Poniatowski on the south, the Guard behind.""",
         date=d(7), light="night")
     st.hide("r-rear")
     st.put("f-murat", at=P(-800, -2650), facing=90, width=500, depth=40, state="ready", move="march")
@@ -63,9 +63,9 @@ def build() -> dict:
     st.put("r-guard", at=P(1500, -1300), facing=270, width=500, depth=60, conjectural=True)
     st.put("r-cav", at=P(750, -1750), facing=270, width=350, depth=30, conjectural=True)
     st.put("r-cossacks", at=P(1500, 1400), facing=270, width=500, depth=40, frame=False, conjectural=True)
-    st.put("r-kutuzov", at=P(1700, 100), facing=270, width=60, depth=40)
+    st.put("r-kutuzov", at=P(1700, 100), facing=270, width=60, depth=40, conjectural=True)
 
-    st.step("opening", "Cannonade and the fight for Borodino", "06:00-07:00", """
+    st.step("opening", "Cannonade and the fight for Borodino", "From 06:00", """
         The battle opened at six with the fire of the French grand battery of 102 guns against the Russian
         centre. On the northern flank Eugene's corps rushed Borodino village and took it from the Guard Jagers,
         but its columns lost cohesion beyond the village and were thrown back, so Delzons was left to hold
@@ -77,7 +77,7 @@ def build() -> dict:
     st.fire("f-battery", st.pl("r-redoubt")["at"], "102-gun battery")
     st.note(P(0, 0), "Borodino village taken", "clash")
 
-    st.step("fleches", "The flèches change hands", "06:30-09:00", """
+    st.step("fleches", "The flèches change hands", "c. 06:00-09:00", """
         Davout sent Compans's division at the southernmost flèche with Dessaix echeloned to its left, against
         Vorontsov's and Neverovsky's divisions. Compans and Dessaix were wounded, Davout had his horse shot under
         him, and Rapp was hit for the twenty-second time of his career. By about half past seven the three
@@ -91,18 +91,19 @@ def build() -> dict:
     st.put("r-guard", at=P(850, -2050), facing=270, move="march")
     st.note(P(-120, -1950), "Flèches taken and retaken", "clash")
 
-    st.step("utitsa", "Fighting at Utitsa", "c. 07:00-08:00", """
-        On the far left, Poniatowski's 10,000 Poles could not drive through the dense, marshy woods that
-        Russian jagers held, so they swung back toward Yelnya and came round by the Old Smolensk road. They
+    st.step("utitsa", "Fighting at Utitsa", "From the morning", """
+        In the south, Poniatowski's 10,000 Poles could not drive through the dense, marshy woods that
+        Russian jagers held, so they turned back toward Yelnya and then moved east. They
         took Utitsa village and its mound at the first try. Nikolay Tuchkov, who had some 23,000 men, half of
         them untrained militia, threw them out by eight and was mortally wounded in the counterattack. Junot's
-        Westphalians came to help and the village was retaken and burned. Afterwards the fight sank into skirmish and cannonade,
+        Westphalians joined the attack and retook the village, which the Russians set on fire. Afterwards the fight sank into skirmish and cannonade,
         and Baggovut took over the Russian wing.""", light="day")
     st.put("f-pon", at=P(-400, -4000), facing=70, state="engaged", move="attack")
     st.put("r-tuchkov", at=P(150, -4050), state="engaged")
+    st.put("f-junot", at=P(-450, -3650), facing=120, state="engaged", move="attack")
     st.note(P(-150, -4250), "Utitsa mound: Tuchkov mortally wounded", "death")
 
-    st.step("fleches-fall", "Bagration falls; the flèches are lost", "09:00-11:30", """
+    st.step("fleches-fall", "Bagration is wounded; the flèches are lost", "09:00-11:30", """
         The French made seven assaults on the flèches and each was beaten back in close fighting through
         thick smoke. Murat's cavalry swung round the flèches and met Duka's cuirassiers backed by Neverovsky,
         and was driven to shelter among the Wurttemberg infantry. About eleven Bagration was hit in the leg
@@ -115,10 +116,24 @@ def build() -> dict:
     st.put("r-left", at=P(750, -2300), state="wavering", move="retreat")
     st.note(P(100, -2050), "Bagration wounded c. 11:00", "death")
 
+    st.step("redoubt-first", "Attacks on the Raevsky redoubt", "Before midday", """
+        The redoubt, a big open-backed earthwork with nineteen 12-pounders, stood in the centre. Broussier
+        and Morand attacked behind heavy fire and Bonnamy's brigade broke in, but Yermolov brought up three horse
+        batteries to blast the open-ended work, while the 3rd Battalion of the Ufa Regiment and two jager regiments
+        brought up by Barclay went in with the bayonet and returned the redoubt to Russian control.
+        Sorbier massed 36 guard guns and 49 horse guns in a huge barrage while Ney and Davout crossed
+        fire from the Semyonovskaya heights. Barclay, bringing up troops against an attacking French brigade,
+        called it a walk into hell.""", light="day")
+    st.put("f-eugene", at=P(-380, -700), facing=90, state="engaged", move="attack")
+    st.put("r-redoubt", state="engaged")
+    st.put("r-centre", state="engaged")
+    st.put("f-battery", at=P(-750, -1250), facing=90, state="engaged", move="advance")
+    st.note(P(280, -1050), "Redoubt changes hands", "clash")
+
     st.step("cossacks", "The Cossack raid on the French left", "07:30-noon", """
         Early on Platov's Cossacks found a ford over the Kolocha on the far Russian right, and on Toll's
-        suggestion Uvarov's 1st Cavalry Corps joined the venture. Kutuzov agreed casually: both men took it for a
-        feint, and about 8,000 horse and 12 guns went round without infantry. Near midday they came out behind
+        suggestion Uvarov's 1st Cavalry Corps joined the venture. Kutuzov agreed casually: he and Uvarov both
+        took it for a feint, and about 8,000 horse and 12 guns went round without infantry. Near midday they came out behind
         Eugene's IV Corps, just as it was ordered to attack the redoubt again. The panic near the baggage and
         the imperial headquarters made Eugene pull his corps back west. The raid achieved little in combat, but
         it bought the Russians about two hours.""", light="day")
@@ -126,39 +141,29 @@ def build() -> dict:
     st.put("f-eugene", at=P(-900, -150), facing=300, move="retreat", state="engaged")
     st.note(P(-1200, -250), "Eugene recalls his corps", "event")
 
-    st.step("redoubt-first", "Attacks on the Raevsky redoubt", "10:00-13:00", """
-        The redoubt, a big open-backed earthwork with nineteen 12-pounders, stood in the centre. Broussier
-        and Morand attacked behind heavy fire and Bonnamy's brigade broke in, but Yermolov brought three horse
-        batteries and the Ufa battalion with two jager regiments, and the bayonet restored the redoubt to Russia.
-        Sorbier massed 36 guard guns and 49 horse guns in a huge barrage while Ney and Davout crossed
-        fire from the Semyonovskaya heights. Barclay called the fight around the redoubt a walk into hell.""", light="day")
-    st.put("f-eugene", at=P(-380, -700), facing=90, state="engaged", move="attack")
-    st.put("r-redoubt", state="engaged")
-    st.put("r-centre", state="engaged")
-    st.put("r-cossacks", at=P(1100, -100), facing=270, state="ready", move="retreat", frame=True)
-    st.put("f-battery", at=P(-750, -1250), facing=90, state="engaged", move="advance")
-    st.note(P(280, -1050), "Redoubt changes hands", "clash")
-
     st.step("redoubt-fall", "The final attack, 14:00-15:30", "14:00-15:30", """
         At two Napoleon renewed the assault with Broussier, Morand and Gerard, with Chastel's light horse on
-        the left and the II Reserve Cavalry Corps on the right. Likhachyov's 24th Division held on, shouting
-        that Moscow lay behind them. Caulaincourt led Watier's cuirassiers at the open rear of the work
-        and was killed, then Thielmann's Saxons and Poles forced their horses through the embrasures. At 15:30
+        the left and the II Reserve Cavalry Corps on the right. Likhachyov's 24th Division fought under his
+        motto, "Brothers, behind us is Moscow!" Caulaincourt led Watier's cuirassiers at the open rear of the work
+        and was killed as the charge was beaten off; then Thielmann's Saxons and Poles struck the rear and officers
+        and sergeants of his command forced their horses through the embrasures. At 15:30
         the redoubt fell and Likhachyov was captured, but the Russian Guard cavalry beat off the breakthrough.""", light="day")
     st.put("f-eugene", at=P(100, -900), facing=90, state="engaged", move="attack")
     st.put("f-cav", at=P(-250, -750), facing=100, width=500, depth=40, state="engaged", conjectural=True)
+    st.put("r-cossacks", at=P(1100, -100), facing=270, state="ready", move="retreat", frame=True)
     st.put("r-redoubt", state="destroyed", at=P(280, -1050))
     st.put("r-centre", at=P(640, -1050), state="wavering", move="retreat")
     st.put("r-guardcav", at=P(900, -900), facing=270, width=400, depth=30, state="engaged", conjectural=True)
     st.note(P(280, -1050), "Raevsky redoubt falls, 15:30", "capture")
-    st.note(P(-150, -650), "Caulaincourt killed", "death")
+    st.note(P(560, -1500), "Caulaincourt killed", "death")
 
     st.step("guard", "Napoleon keeps the Guard back", "c. 15:00-18:00", """
         By three the French were spent and the Russian line was in grave trouble. Murat's staff chief Belliard
         rode to the Emperor and, as Segur tells it, urged that one push would settle the war, and Berthier and Daru
-        agreed. Bessieres alone advised against it. Napoleon refused Rapp and then Ney: he would not risk the last
+        agreed. Bessieres was one of the very few who strongly advised against it. Napoleon refused Rapp and then Ney: he would not risk the last
         reserve so far from France. He ordered Mortier to hold his ground and had about 400 guns keep up the
-        cannonade. The Russians fell back to a second line and fighting died out at nightfall.""", light="dusk")
+        cannonade. The Russians had fallen back to the next ridge-line, where Kutuzov ordered the Russian
+        Guard to hold, and it stood under artillery fire from four to six.""", light="dusk")
     st.put("f-guard", at=P(-1800, -2000), state="ready")
     st.put("f-napoleon", at=P(-1650, -2300))
     st.put("r-guard", at=P(950, -1500), state="ready")
@@ -167,11 +172,13 @@ def build() -> dict:
     st.note(P(-1800, -2000), "Imperial Guard stays in reserve", "label")
 
     st.step("aftermath", "The Russians withdraw", "8 September", """
-        Both armies stood exhausted. Kutuzov decided on the night to give up the field rather than lose the
-        army, and the Russians marched off toward Mozhaysk the next day. Casualties were enormous on both
-        sides, with figures of 30,000 to 42,000 French and 40,000 to 53,000 Russian killed, wounded or missing,
-        and dozens of generals. Moscow fell a week later. The French were left in possession of a battlefield
-        and an empty capital, while the Russian army survived to fight on.""", date=d(8), light="day")
+        Both armies stood exhausted. Kutuzov knew his army was too badly mauled to fight on the next day and
+        chose to retreat with it intact, and on 8 September the Russians marched off toward Mozhaysk. Both
+        sides lost over a third of their armies, and dozens of generals were killed or wounded. French General
+        Staff Inspector Denniee counted about 28,000 French losses for the day; some 52,000 Russians were
+        reported dead, wounded or missing for 5 and 7 September together, though about 8,000 of them later
+        returned to their units. Moscow fell a week later. The French were left in possession of a battlefield and
+        an empty Moscow, while the Russian army survived to fight on.""", date=d(8), light="day")
     st.put("r-right", at=P(1900, -300), move="retreat")
     st.put("r-centre", at=P(1900, -1050), move="retreat")
     st.put("r-left", at=P(2000, -2300), move="retreat")
@@ -184,19 +191,28 @@ def build() -> dict:
     return st.doc(
         slug="battle-of-borodino", kind="battle", entity={"name": "Battle of Borodino", "wikidata": "Q184320"},
         title="Battle of Borodino", date_label="7 September 1812", year=1812,
-        intro="""Borodino was the bloodiest single day of the Napoleonic Wars. On 7 September 1812, about 110 km
-            west of Moscow, Napoleon's Grande Armee met Kutuzov's Russians who had at last turned to defend the
-            road to the capital. The Russians held an arc behind the Kolocha stream, with earthworks at the
+        intro="""Borodino was the bloodiest single day of the Napoleonic Wars. On 7 September 1812, near the village
+            of Borodino west of Mozhaysk, Napoleon's Grande Armee met Kutuzov's Russians who had at last turned to
+            fight on the road to Moscow. The Russians held an arc behind the Kolocha stream, with earthworks at the
             Raevsky redoubt and the three flèches. Napoleon broke the left and took the centre by afternoon
             but could not destroy the army, and he would not risk his Guard. Both sides lost tens of thousands.""",
         outcome="Tactical French gain of the field at huge cost; Russians retreated intact and Moscow fell a week later.",
-        uncertainty="""Strengths and losses are disputed; the infobox gives ranges. Positions of the Raevsky redoubt,
-            the flèches, Utitsa and the unit lines are reconstructed from the article's description and are marked
-            conjectural where the sources do not fix them. Times vary between accounts and the Cossack raid's timing
-            is approximate. Whether Shevardino's redoubt had a real function is debated.""",
+        uncertainty="""Strengths and losses are disputed. Overall ranges of 103,000-135,000 French and 125,000-160,000
+            Russian troops, and of 30,000-42,000 French and 40,000-53,000 Russian killed, wounded or missing, are
+            unattributed. French General Staff Inspector Denniee put French losses at about 28,000 for the day; the
+            Russian figures cover 5 and 7 September, and counted the same way French losses come to 34,000-35,000. Some 52,000 Russians were reported dead, wounded or
+            missing, 44,000 once some 8,000 men separated from their units returned. Accounts differ between three flèches and seven French
+            assaults, and four flèches and an eighth assault at noon. Where Kutuzov stood is disputed: Wolzogen, and
+            Riehn and Mikaberidze for the afternoon, put him half an hour behind the front; Chandler keeps him with
+            the army. The 8 September retreat is described both as eastward to Mozhaysk and as a move to the south.
+            The Shevardino redoubt's purpose is disputed (Kutuzov: a delay; Buturlin: an observation point; Witner
+            and Ratch: a threat to the French right; Yermolov: cover for redeploying the Russian left). Most scholars
+            call the battle a draw or a French Pyrrhic victory, Kagan a costly Russian victory. Only some times are
+            recorded; the rest are approximate. Positions of the earthworks, Utitsa, Kutuzov and the units are
+            reconstructed.""",
         sources=[{"title": "Battle of Borodino - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Borodino", "kind": "web"}],
         sides=[
-            {"id": "f", "name": "French Empire and allies", "color": "#1d4ed8", "polity": {"name": "Duchy of Warsaw", "wikidata": "Q152115"},
+            {"id": "f", "name": "French Empire and allies", "color": "#1d4ed8", "polity": {"name": "First French Empire", "wikidata": "Q71084"},
              "commanders": [{"name": "Napoleon", "wikidata": "Q517", "role": "Emperor"}, {"name": "Louis-Nicolas Davout", "wikidata": "Q158778", "role": "I Corps"},
                             {"name": "Michel Ney", "wikidata": "Q40756", "role": "III Corps"}, {"name": "Joachim Murat", "wikidata": "Q151173", "role": "cavalry"},
                             {"name": "Eugene de Beauharnais", "wikidata": "Q155545", "role": "IV Corps"}, {"name": "Jozef Poniatowski", "wikidata": "Q154382", "role": "V Corps"}],
@@ -210,7 +226,7 @@ def build() -> dict:
         units=[
             {"id": "r-rear", "side": "r", "kind": "infantry", "label": "Konovnitsyn's rearguard", "strength": "unknown"},
             {"id": "r-jagers", "side": "r", "kind": "light_infantry", "label": "Guard Jagers, Borodino"},
-            {"id": "r-right", "side": "r", "kind": "infantry", "label": "1st Army right (Barclay)", "strength": "c. 80,000 with centre"},
+            {"id": "r-right", "side": "r", "kind": "infantry", "label": "1st Army right (Barclay)", "strength": "c. 80,000 (1st Army)"},
             {"id": "r-redoubt", "side": "r", "kind": "artillery", "label": "Raevsky redoubt, 19 guns"},
             {"id": "r-centre", "side": "r", "kind": "infantry", "label": "Raevsky's centre, 24th Div."},
             {"id": "r-fleches", "side": "r", "kind": "infantry", "label": "Flèches: Vorontsov, Neverovsky"},
@@ -220,7 +236,7 @@ def build() -> dict:
             {"id": "r-guard", "side": "r", "kind": "infantry", "label": "Guard and grenadier reserve"},
             {"id": "r-guardcav", "side": "r", "kind": "heavy_cavalry", "label": "Russian Guard cavalry"},
             {"id": "r-cossacks", "side": "r", "kind": "cavalry", "label": "Platov and Uvarov", "strength": "c. 8,000"},
-            {"id": "r-kutuzov", "side": "r", "kind": "commander", "label": "Kutuzov at Gorki"},
+            {"id": "r-kutuzov", "side": "r", "kind": "commander", "label": "Kutuzov"},
             {"id": "f-eugene", "side": "f", "kind": "infantry", "label": "IV Corps (Eugene)"},
             {"id": "f-battery", "side": "f", "kind": "artillery", "label": "Grand battery, 102 guns"},
             {"id": "f-davout", "side": "f", "kind": "infantry", "label": "I Corps (Davout)"},

@@ -6,8 +6,8 @@
   "name": "Battle of Midway",
   "wikidata": "Q173034"
  },
- "title": "The Battle of Midway, 3–7 June 1942",
- "date_label": "3-7 June 1942",
+ "title": "The Battle of Midway, 4–7 June 1942",
+ "date_label": "4-7 June 1942",
  "year": 1942,
  "period": {
   "start": {
@@ -27,9 +27,9 @@
   ],
   "zoom": 5.5
  },
- "intro": "In June 1942, six months after Pearl Harbor, the Japanese Combined Fleet under Admiral Yamamoto set out to capture Midway Atoll and destroy the American carriers that would come to its defence. His plan scattered his ships into groups too far apart to support one another, and sent a diversion to the Aleutians. Unknown to him, American codebreakers had read the plan, and Nimitz had his three carriers waiting northeast of the island. On 4 June Nagumo's carriers raided Midway, and while they were rearming and refuelling, American bombers from three carriers, arriving piecemeal, sank Akagi, Kaga and Soryu in minutes. Hiryu struck back and crippled Yorktown, then was destroyed in her turn. This map follows the battle in twelve steps, with the strikes as lines and the carrier forces as fleets.",
+ "intro": "In June 1942, six months after Pearl Harbor, the Japanese Combined Fleet under Admiral Yamamoto set out to capture Midway Atoll and destroy the American carriers that would come to its defence. His plan scattered his ships into groups too far apart to support one another, and sent a related attack to the Aleutians. Unknown to him, American codebreakers had read the plan, and Nimitz had his three carriers waiting northeast of the island. On 4 June Nagumo's carriers raided Midway, and while they were rearming and refuelling, aircraft from Midway and from all three American carriers attacked piecemeal and hit none of them, until dive bombers from Enterprise and Yorktown arrived almost together and set Akagi, Kaga and Soryu ablaze; all three were later scuttled. Hiryu struck back and crippled Yorktown, then was destroyed in her turn.",
  "outcome": "A decisive American victory. Japan lost four fleet carriers, a heavy cruiser and 3,057 men; the United States lost Yorktown, a destroyer and 307 men. The strategic initiative in the Pacific passed to the Allies.",
- "uncertainty": "Every fleet position is conjectural: the ships manoeuvred constantly, so the carriers' fixed points are the places they were hit or sank (the Wikidata coordinates of each ship), not where they stood at each hour, and the American carriers are placed from the stated distances of about 155 nautical miles from the Japanese at launch and 100 nautical miles northeast of Midway on the night of the 5th. All strike lines, the Hornet group's lost course, Hiryu's two waves and the approach and return voyages are schematic, and the shaded battle area is a hull around those points, not a border. The Occupation Force, the Kakuta carriers, Kiska, Attu, Hashirajima and the Mikuma wreck are points only, since much lies west of the antimeridian. Sources differ on whether the Aleutian operation was a decoy or a parallel attack, and on whether Dutch Harbor was struck on 3 June (the article) or 4 June (the Wikidata date); Yamaguchi's Wikidata death date, 4 June, is a day before Hiryu sank. Times are local.",
+ "uncertainty": "Positions at sea are approximate. The fleets manoeuvred constantly: the Japanese carriers are marked where they sank, and the American carriers from the stated range of about 155 nautical miles at the 07:00 launch, with the enemy on the 240-degree heading of the contact report, and from Spruance's position 100 nautical miles northeast of Midway early on 5 June. The strike routes, Hornet's lost course and the voyages to and from Pearl Harbor are schematic. Historians differ over the Aleutian operation: many have read it as a diversion meant to draw the Pacific Fleet away from Midway, others hold that it was meant to protect Japan's northern flank, and the original Japanese plan had it launched together with the Midway attack. Counts of Midway's air strength differ: 122 aircraft on the atoll by 4 June in one tally, 127 land-based aircraft in another.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -315,7 +315,7 @@
   {
    "id": "mikuma",
    "kind": "site",
-   "label": "Mikuma (west of 180)",
+   "label": "Mikuma",
    "at": [
     173.5,
     29.33333
@@ -368,39 +368,35 @@
     ],
     [
      -179.5436,
-     30.2695
+     30.2694
     ],
     [
      -179.6788,
      31.4306
     ],
     [
-     -179.646,
-     31.5689
+     -179.647,
+     31.5671
     ],
     [
-     -179.5308,
-     31.6703
+     -179.5348,
+     31.6683
     ],
     [
-     -179.3695,
-     31.7028
+     -176.5809,
+     32.0513
     ],
     [
-     -175.1737,
-     31.4507
+     -175.0658,
+     31.4241
     ],
     [
-     -175.0091,
-     31.3918
+     -174.9377,
+     31.3146
     ],
     [
-     -174.9355,
-     31.3109
-    ],
-    [
-     -174.9094,
-     31.1601
+     -174.9091,
+     31.1618
     ],
     [
      -174.9522,
@@ -474,28 +470,40 @@
      21.3619
     ],
     [
-     -158.7305,
-     21.8218
+     -157.98,
+     21.22
     ],
     [
-     -159.5123,
-     22.2779
+     -158.25,
+     21.24
     ],
     [
-     -160.2992,
-     22.7303
+     -158.42,
+     21.5
     ],
     [
-     -161.0914,
-     23.1788
+     -158.8,
+     22.2
     ],
     [
-     -161.8888,
-     23.6234
+     -159.5721,
+     22.5929
     ],
     [
-     -162.6917,
-     24.0638
+     -160.3486,
+     22.9821
+    ],
+    [
+     -161.1296,
+     23.3675
+    ],
+    [
+     -161.9151,
+     23.7491
+    ],
+    [
+     -162.7052,
+     24.1266
     ],
     [
      -163.5,
@@ -534,32 +542,36 @@
      27.3
     ],
     [
-     -170.8041,
-     27.8292
+     -170.6506,
+     27.849
     ],
     [
-     -171.6161,
-     28.3536
+     -171.3078,
+     28.395
     ],
     [
-     -172.4362,
-     28.8733
+     -171.9718,
+     28.9378
     ],
     [
-     -173.2644,
-     29.3879
+     -172.6427,
+     29.4772
     ],
     [
-     -174.101,
-     29.8973
+     -173.3208,
+     30.0133
     ],
     [
-     -174.9461,
-     30.4014
+     -174.0063,
+     30.5459
     ],
     [
-     -175.8,
-     30.9
+     -174.6993,
+     31.0748
+    ],
+    [
+     -175.4,
+     31.6
     ]
    ],
    "active": false,
@@ -735,35 +747,35 @@
    "line": [
     [
      -176.6,
-     29.7
+     31.8
     ],
     [
-     -176.9185,
-     29.8215
+     -176.9264,
+     31.6637
     ],
     [
-     -177.2377,
-     29.9423
+     -177.2519,
+     31.5266
     ],
     [
-     -177.5577,
-     30.0623
+     -177.5764,
+     31.3887
     ],
     [
-     -177.8785,
-     30.1816
+     -177.9,
+     31.25
     ],
     [
-     -178.2,
-     30.3
+     -178.2264,
+     31.1137
     ],
     [
-     -178.5324,
-     30.4342
+     -178.5519,
+     30.9766
     ],
     [
-     -178.8658,
-     30.5675
+     -178.8764,
+     30.8387
     ],
     [
      -179.2,
@@ -782,39 +794,39 @@
    "line": [
     [
      -176.6,
-     29.7
+     31.8
     ],
     [
-     -177.0006,
-     29.6518
+     -176.9903,
+     31.7743
     ],
     [
-     -177.4008,
-     29.6024
+     -177.3805,
+     31.7474
     ],
     [
-     -177.8006,
-     29.5518
+     -177.7704,
+     31.7193
     ],
     [
-     -178.2,
-     29.5
+     -178.16,
+     31.69
     ],
     [
-     -178.6009,
-     29.4268
+     -178.5504,
+     31.6618
     ],
     [
-     -179.0012,
-     29.3524
+     -178.9405,
+     31.6324
     ],
     [
-     -179.4009,
-     29.2768
+     -179.3304,
+     31.6018
     ],
     [
-     -179.8,
-     29.2
+     -179.72,
+     31.57
     ]
    ],
    "active": false,
@@ -829,47 +841,55 @@
    "line": [
     [
      -176.6,
-     29.7
+     31.8
     ],
     [
-     -176.9352,
-     29.5854
+     -176.8609,
+     31.573
     ],
     [
-     -177.2697,
-     29.47
+     -177.1205,
+     31.3454
     ],
     [
-     -177.6034,
-     29.3537
+     -177.3788,
+     31.1173
     ],
     [
-     -177.9364,
-     29.2366
+     -177.636,
+     30.8888
     ],
     [
-     -178.2686,
-     29.1187
+     -177.8918,
+     30.6597
     ],
     [
-     -178.6,
-     29.0
+     -178.1465,
+     30.4301
     ],
     [
-     -178.7385,
-     29.2803
+     -178.4,
+     30.2
     ],
     [
-     -178.8777,
-     29.5604
+     -178.7381,
+     30.1388
     ],
     [
-     -179.0177,
-     29.8404
+     -179.0759,
+     30.0767
     ],
     [
-     -179.1584,
-     30.1203
+     -179.4131,
+     30.0138
+    ],
+    [
+     -179.75,
+     29.95
+    ],
+    [
+     -179.5255,
+     30.1752
     ],
     [
      -179.3,
@@ -998,39 +1018,35 @@
    "line": [
     [
      -176.6,
-     29.7
+     31.8
     ],
     [
-     -176.8971,
-     29.9414
+     -176.9506,
+     31.7514
     ],
     [
-     -177.1956,
-     30.182
+     -177.3008,
+     31.7019
     ],
     [
-     -177.4956,
-     30.4221
+     -177.6506,
+     31.6514
     ],
     [
-     -177.797,
-     30.6614
+     -178.0,
+     31.6
     ],
     [
-     -178.1,
-     30.9
+     -178.3466,
+     31.5642
     ],
     [
-     -178.4198,
-     31.039
+     -178.6929,
+     31.5276
     ],
     [
-     -178.7405,
-     31.1773
-    ],
-    [
-     -179.0621,
-     31.3147
+     -179.039,
+     31.4899
     ],
     [
      -179.3847,
@@ -1104,32 +1120,48 @@
      24.0
     ],
     [
-     -164.1043,
-     23.6875
+     -164.1266,
+     23.8037
     ],
     [
-     -163.2128,
-     23.3698
+     -163.2558,
+     23.6025
     ],
     [
-     -162.3257,
-     23.0472
+     -162.3877,
+     23.3965
     ],
     [
-     -161.4429,
-     22.7196
+     -161.5224,
+     23.1857
     ],
     [
-     -160.5643,
-     22.3871
+     -160.6598,
+     22.9702
     ],
     [
-     -159.6899,
-     22.05
+     -159.8,
+     22.75
     ],
     [
-     -158.8197,
-     21.7082
+     -159.299,
+     22.4758
+    ],
+    [
+     -158.8,
+     22.2
+    ],
+    [
+     -158.42,
+     21.5
+    ],
+    [
+     -158.25,
+     21.24
+    ],
+    [
+     -157.98,
+     21.22
     ],
     [
      -157.9536,
@@ -1145,7 +1177,7 @@
    "id": "plan",
    "title": "Operation MI",
    "time": "Late May 1942",
-   "narrative": "Six months after Pearl Harbor and a month after the Coral Sea, Admiral Yamamoto meant to seize Midway and so force the American carriers into a fight he expected to win. His plan was intricate: Nagumo's carriers would strike first, battleships and cruisers would follow hundreds of miles behind, and a northern force would attack the Aleutians. He thought only two American carriers were left, believing Yorktown lost. In fact she had been patched up at Pearl Harbor in 72 hours. Japan itself came short: Shokaku was in dock and Zuikaku had lost half her air group, so Nagumo sailed with four of the six carriers he might have had.",
+   "narrative": "Six months after Pearl Harbor and a month after the Coral Sea, Admiral Yamamoto meant to seize Midway and so force the American carriers into a fight he expected to win. His plan was intricate: Nagumo's carriers would strike first, battleships and cruisers would follow hundreds of miles behind, and a northern force would attack the Aleutians. He thought only two American carriers were left, believing Yorktown lost. In fact she had been patched up at Pearl Harbor in 72 hours. Japan itself came short: Shokaku was in dock and Zuikaku had lost almost half her air group, so Nagumo sailed with four of the six carriers he might have had.",
    "positions": {
     "tf16": {
      "at": [
@@ -1192,7 +1224,7 @@
     {
      "name": "Empire of Japan",
      "wikidata": "Q188712",
-     "role": "Combined Fleet at Hashirajima",
+     "role": "the Combined Fleet",
      "show": true
     },
     {
@@ -1233,8 +1265,8 @@
    "positions": {
     "tf16": {
      "at": [
-      -175.8,
-      30.9
+      -175.4,
+      31.6
      ]
     },
     "tf17": {
@@ -1254,28 +1286,40 @@
        21.33496
       ],
       [
-       -158.7305,
-       21.8218
+       -157.98,
+       21.22
       ],
       [
-       -159.5123,
-       22.2779
+       -158.25,
+       21.24
       ],
       [
-       -160.2992,
-       22.7303
+       -158.42,
+       21.5
       ],
       [
-       -161.0914,
-       23.1788
+       -158.8,
+       22.2
       ],
       [
-       -161.8888,
-       23.6234
+       -159.5721,
+       22.5929
       ],
       [
-       -162.6917,
-       24.0638
+       -160.3486,
+       22.9821
+      ],
+      [
+       -161.1296,
+       23.3675
+      ],
+      [
+       -161.9151,
+       23.7491
+      ],
+      [
+       -162.7052,
+       24.1266
       ],
       [
        -163.5,
@@ -1314,32 +1358,36 @@
        27.3
       ],
       [
-       -170.8041,
-       27.8292
+       -170.6506,
+       27.849
       ],
       [
-       -171.6161,
-       28.3536
+       -171.3078,
+       28.395
       ],
       [
-       -172.4362,
-       28.8733
+       -171.9718,
+       28.9378
       ],
       [
-       -173.2644,
-       29.3879
+       -172.6427,
+       29.4772
       ],
       [
-       -174.101,
-       29.8973
+       -173.3208,
+       30.0133
       ],
       [
-       -174.9461,
-       30.4014
+       -174.0063,
+       30.5459
       ],
       [
-       -175.8,
-       30.9
+       -174.6993,
+       31.0748
+      ],
+      [
+       -175.4,
+       31.6
       ]
      ],
      "label": "to the waiting station",
@@ -1354,12 +1402,104 @@
        21.316974
       ],
       [
-       -164.0,
-       24.8
+       -157.98,
+       21.22
       ],
       [
-       -170.5,
-       27.6
+       -158.25,
+       21.24
+      ],
+      [
+       -158.42,
+       21.5
+      ],
+      [
+       -158.8,
+       22.2
+      ],
+      [
+       -159.5721,
+       22.5929
+      ],
+      [
+       -160.3486,
+       22.9821
+      ],
+      [
+       -161.1296,
+       23.3675
+      ],
+      [
+       -161.9151,
+       23.7491
+      ],
+      [
+       -162.7052,
+       24.1266
+      ],
+      [
+       -163.5,
+       24.5
+      ],
+      [
+       -164.2958,
+       24.8655
+      ],
+      [
+       -165.0962,
+       25.2268
+      ],
+      [
+       -165.9014,
+       25.5837
+      ],
+      [
+       -166.7114,
+       25.9363
+      ],
+      [
+       -167.5262,
+       26.2842
+      ],
+      [
+       -168.3459,
+       26.6276
+      ],
+      [
+       -169.1705,
+       26.9662
+      ],
+      [
+       -170.0,
+       27.3
+      ],
+      [
+       -170.6506,
+       27.849
+      ],
+      [
+       -171.3078,
+       28.395
+      ],
+      [
+       -171.9718,
+       28.9378
+      ],
+      [
+       -172.6427,
+       29.4772
+      ],
+      [
+       -173.3208,
+       30.0133
+      ],
+      [
+       -174.0063,
+       30.5459
+      ],
+      [
+       -174.6993,
+       31.0748
       ],
       [
        -175.2,
@@ -1372,8 +1512,8 @@
    "notes": [
     {
      "at": [
-      -158.146743,
-      25.408882
+      -176.737691,
+      27.398112
      ],
      "text": "Midway told to broadcast: water plant broken",
      "kind": "event"
@@ -1446,28 +1586,40 @@
        21.3619
       ],
       [
-       -158.7305,
-       21.8218
+       -157.98,
+       21.22
       ],
       [
-       -159.5123,
-       22.2779
+       -158.25,
+       21.24
       ],
       [
-       -160.2992,
-       22.7303
+       -158.42,
+       21.5
       ],
       [
-       -161.0914,
-       23.1788
+       -158.8,
+       22.2
       ],
       [
-       -161.8888,
-       23.6234
+       -159.5721,
+       22.5929
       ],
       [
-       -162.6917,
-       24.0638
+       -160.3486,
+       22.9821
+      ],
+      [
+       -161.1296,
+       23.3675
+      ],
+      [
+       -161.9151,
+       23.7491
+      ],
+      [
+       -162.7052,
+       24.1266
       ],
       [
        -163.5,
@@ -1506,32 +1658,36 @@
        27.3
       ],
       [
-       -170.8041,
-       27.8292
+       -170.6506,
+       27.849
       ],
       [
-       -171.6161,
-       28.3536
+       -171.3078,
+       28.395
       ],
       [
-       -172.4362,
-       28.8733
+       -171.9718,
+       28.9378
       ],
       [
-       -173.2644,
-       29.3879
+       -172.6427,
+       29.4772
       ],
       [
-       -174.101,
-       29.8973
+       -173.3208,
+       30.0133
       ],
       [
-       -174.9461,
-       30.4014
+       -174.0063,
+       30.5459
       ],
       [
-       -175.8,
-       30.9
+       -174.6993,
+       31.0748
+      ],
+      [
+       -175.4,
+       31.6
       ]
      ]
     }
@@ -1671,7 +1827,7 @@
    "id": "midway-strike",
    "title": "4 June: the strike on Midway",
    "time": "4 June 1942, 04:30-07:00",
-   "narrative": "At 04:30 Nagumo sent 108 aircraft against Midway and seven scouts to search for the American fleet. A flying boat reported two carriers at 05:34 and radar picked up the incoming raid at 05:53. Marine fighters rose to meet it and were cut down, and from 06:34 the Japanese bombed the base, but the airfield stayed usable and most of its defences survived. The raid's leader told Nagumo a second one was needed. The carrier fleet was on the move and the 140 aircraft still on its decks had not yet taken off.",
+   "narrative": "At 04:30 Nagumo sent 108 aircraft against Midway and seven scouts to search for the American fleet. An American flying boat reported two Japanese carriers at 05:34 and radar picked up the incoming raid at 05:53. Marine fighters rose to meet it and were cut down, and from 06:34 the Japanese bombed the base, but the airfield stayed usable and most of its defences survived. The raid's leader told Nagumo a second one was needed. Another 140 aircraft aboard the carriers were never launched.",
    "positions": {
     "kakuta": {
      "state": "hidden"
@@ -1936,12 +2092,12 @@
    "id": "us-launch",
    "title": "The American carriers launch",
    "time": "4 June 1942, 07:00-10:10",
-   "narrative": "Spruance judged the range extreme but launched at 07:00, sending his squadrons off piecemeal rather than wait to gather them; Fletcher followed from Yorktown an hour later. Hornet's dive bombers took a wrong heading and never found the enemy, the flight later known as the Flight to Nowhere. Hornet's Torpedo Squadron 8 found the carriers on its own and was shot down, one man surviving, and Enterprise's and Yorktown's torpedo squadrons suffered the same. No torpedo hit, but the Zeros were drawn down onto the water.",
+   "narrative": "Spruance judged the range extreme but launched at 07:00, sending his squadrons off piecemeal rather than wait to gather them; Fletcher followed from Yorktown an hour later. Hornet's dive bombers took a wrong heading and never found the enemy, the flight later known as the Flight to Nowhere. Hornet's Torpedo Squadron 8 found the carriers on its own and was shot down, one man surviving; Enterprise's torpedo squadron lost 9 of its 14 Devastators and Yorktown's 10 of 12. No torpedo hit, but the attacks kept the carriers off balance and drew the Japanese fighters out of position.",
    "positions": {
     "tf16": {
      "at": [
       -176.6,
-      29.7
+      31.8
      ]
     },
     "tf17": {
@@ -1960,15 +2116,15 @@
      "type": "advance",
      "path": [
       [
-       -175.8,
-       30.9
+       -175.4,
+       31.6
       ],
       [
        -176.6,
-       29.7
+       31.8
       ]
      ],
-     "label": "launching into the wind",
+     "label": "closing to launch range",
      "conjectural": true
     },
     {
@@ -1990,8 +2146,8 @@
    "notes": [
     {
      "at": [
-      -179.490928,
-      28.75034
+      -179.297784,
+      31.974694
      ],
      "text": "Hornet's dive bombers miss the enemy",
      "kind": "event"
@@ -2045,35 +2201,35 @@
      "line": [
       [
        -176.6,
-       29.7
+       31.8
       ],
       [
-       -176.9185,
-       29.8215
+       -176.9264,
+       31.6637
       ],
       [
-       -177.2377,
-       29.9423
+       -177.2519,
+       31.5266
       ],
       [
-       -177.5577,
-       30.0623
+       -177.5764,
+       31.3887
       ],
       [
-       -177.8785,
-       30.1816
+       -177.9,
+       31.25
       ],
       [
-       -178.2,
-       30.3
+       -178.2264,
+       31.1137
       ],
       [
-       -178.5324,
-       30.4342
+       -178.5519,
+       30.9766
       ],
       [
-       -178.8658,
-       30.5675
+       -178.8764,
+       30.8387
       ],
       [
        -179.2,
@@ -2086,39 +2242,39 @@
      "line": [
       [
        -176.6,
-       29.7
+       31.8
       ],
       [
-       -177.0006,
-       29.6518
+       -176.9903,
+       31.7743
       ],
       [
-       -177.4008,
-       29.6024
+       -177.3805,
+       31.7474
       ],
       [
-       -177.8006,
-       29.5518
+       -177.7704,
+       31.7193
       ],
       [
-       -178.2,
-       29.5
+       -178.16,
+       31.69
       ],
       [
-       -178.6009,
-       29.4268
+       -178.5504,
+       31.6618
       ],
       [
-       -179.0012,
-       29.3524
+       -178.9405,
+       31.6324
       ],
       [
-       -179.4009,
-       29.2768
+       -179.3304,
+       31.6018
       ],
       [
-       -179.8,
-       29.2
+       -179.72,
+       31.57
       ]
      ]
     }
@@ -2128,7 +2284,7 @@
    "id": "three-carriers",
    "title": "Akagi, Kaga and Soryu",
    "time": "4 June 1942, from 10:22",
-   "narrative": "While the Zeros were still low, dive bombers from Enterprise and Yorktown arrived almost together, having found the enemy by luck when McClusky followed a destroyer's wake. Kaga took several hits, one on her bridge. A single bomb on Akagi burst among armed and fuelled aircraft in the hangar, and Yorktown's squadron hit Soryu three times. Within minutes all three were burning from end to end, though none was holed below the waterline; Nagumo moved to a cruiser at 10:46. All three were later abandoned and scuttled.",
+   "narrative": "While most of the Japanese fighters were drawn off by Yorktown's torpedo planes, dive bombers from Enterprise and Yorktown arrived almost together, Enterprise's having found the enemy by luck when McClusky followed a destroyer's wake. Kaga took several hits, one on her bridge. A single bomb on Akagi burst among armed and fuelled aircraft in the hangar, and Yorktown's squadron hit Soryu at least three times. Within six minutes Kaga and Soryu were ablaze from stem to stern; Akagi burned more slowly but could not be saved. None was holed below the waterline; Nagumo moved to a cruiser at 10:46. All three were later abandoned and scuttled.",
    "positions": {
     "kido-butai": {
      "at": [
@@ -2199,47 +2355,55 @@
      "line": [
       [
        -176.6,
-       29.7
+       31.8
       ],
       [
-       -176.9352,
-       29.5854
+       -176.8609,
+       31.573
       ],
       [
-       -177.2697,
-       29.47
+       -177.1205,
+       31.3454
       ],
       [
-       -177.6034,
-       29.3537
+       -177.3788,
+       31.1173
       ],
       [
-       -177.9364,
-       29.2366
+       -177.636,
+       30.8888
       ],
       [
-       -178.2686,
-       29.1187
+       -177.8918,
+       30.6597
       ],
       [
-       -178.6,
-       29.0
+       -178.1465,
+       30.4301
       ],
       [
-       -178.7385,
-       29.2803
+       -178.4,
+       30.2
       ],
       [
-       -178.8777,
-       29.5604
+       -178.7381,
+       30.1388
       ],
       [
-       -179.0177,
-       29.8404
+       -179.0759,
+       30.0767
       ],
       [
-       -179.1584,
-       30.1203
+       -179.4131,
+       30.0138
+      ],
+      [
+       -179.75,
+       29.95
+      ],
+      [
+       -179.5255,
+       30.1752
       ],
       [
        -179.3,
@@ -2439,7 +2603,7 @@
    "id": "hiryu-found",
    "title": "Hiryu is found",
    "time": "4 June 1942, late afternoon",
-   "narrative": "Late in the afternoon a scout from Yorktown located Hiryu. Enterprise launched 24 dive bombers, including Yorktown's own aircraft, and despite a dozen Zeros overhead four bombs, perhaps five, struck her, one on the bow, and she was left blazing and unable to fly. Hornet's strike, sent late because of a communications mistake, struck at the escorts and hit nothing. Most of Hiryu's crew were taken off, and her admiral Yamaguchi and her captain chose to stay with the ship.",
+   "narrative": "Late in the afternoon a scout from Yorktown located Hiryu. Enterprise launched 24 dive bombers, including Yorktown's own aircraft, and despite more than a dozen Zeros overhead four bombs, perhaps five, struck her, one on the bow, and she was left blazing and unable to fly. Hornet's strike, sent late because of a communications mistake, struck at the escorts and hit nothing. Most of Hiryu's crew were taken off, and her admiral Yamaguchi and her captain chose to stay with the ship.",
    "positions": {
     "hiryu": {
      "state": "burning"
@@ -2455,11 +2619,11 @@
      "path": [
       [
        -176.6,
-       29.7
+       31.8
       ],
       [
        -176.6,
-       29.7
+       31.8
       ]
      ]
     }
@@ -2500,7 +2664,7 @@
     {
      "name": "Hiryū",
      "wikidata": "Q570007",
-     "role": "crippled by four bombs"
+     "role": "crippled by four bombs, possibly five"
     },
     {
      "name": "Tamon Yamaguchi",
@@ -2517,39 +2681,35 @@
      "line": [
       [
        -176.6,
-       29.7
+       31.8
       ],
       [
-       -176.8971,
-       29.9414
+       -176.9506,
+       31.7514
       ],
       [
-       -177.1956,
-       30.182
+       -177.3008,
+       31.7019
       ],
       [
-       -177.4956,
-       30.4221
+       -177.6506,
+       31.6514
       ],
       [
-       -177.797,
-       30.6614
+       -178.0,
+       31.6
       ],
       [
-       -178.1,
-       30.9
+       -178.3466,
+       31.5642
       ],
       [
-       -178.4198,
-       31.039
+       -178.6929,
+       31.5276
       ],
       [
-       -178.7405,
-       31.1773
-      ],
-      [
-       -179.0621,
-       31.3147
+       -179.039,
+       31.4899
       ],
       [
        -179.3847,
@@ -2566,7 +2726,7 @@
    "id": "night-retreat",
    "title": "Night: the Japanese turn back",
    "time": "Night of 4-5 June 1942",
-   "narrative": "Fletcher, forced off his carrier, passed command to Spruance, who chose not to chase through the dark for an enemy whose battleships he could not locate. A submarine's vague report of four large ships made him hold about 100 nautical miles northeast of Midway. Those ships were Yamamoto's bombardment cruisers, ordered back at 02:55 on the 5th; two of them, Mogami and Mikuma, collided while avoiding the submarine. Early on the 5th Hiryu was seen again and then sank, with Yamaguchi on board. The other three carriers were scuttled.",
+   "narrative": "Fletcher, forced off his carrier, passed command to Spruance, who chose not to chase through the dark for an enemy whose battleships he could not locate. A submarine's vague report of four large ships made him hold about 100 nautical miles northeast of Midway. Those ships were Yamamoto's bombardment cruisers, ordered back at 02:55 on the 5th; two of them, Mogami and Mikuma, collided while avoiding the submarine. Hiryu, torpedoed by a Japanese destroyer to scuttle her, stayed afloat; she was seen again early on the 5th and then sank, with Yamaguchi on board. The other three carriers were also scuttled.",
    "positions": {
     "hiryu": {
      "state": "sunk"
@@ -2605,7 +2765,7 @@
      "path": [
       [
        -176.6,
-       29.7
+       31.8
       ],
       [
        -176.0,
@@ -2682,7 +2842,7 @@
     {
      "name": "Kaga",
      "wikidata": "Q726146",
-     "role": "sunk by a destroyer"
+     "role": "sunk by a Japanese destroyer"
     },
     {
      "name": "Japanese aircraft carrier Sōryū",
@@ -2726,7 +2886,7 @@
    "id": "mikuma-yorktown",
    "title": "Mikuma and Yorktown",
    "time": "5-7 June 1942",
-   "narrative": "The damaged Mogami and Mikuma limped west at 12 knots and were bombed over the next two days: Mikuma sank, Mogami survived, and Captain Fleming of the Marines died on his bomb run. Aboard the derelict Yorktown, salvage went well and a tug took her under tow, but late on 6 June the submarine I-168 slipped through the screen and put two torpedoes into her and a third into the destroyer Hammann, which broke in two. Yorktown rolled over and sank at 07:01 on 7 June. Japan occupied Attu and Kiska that month.",
+   "narrative": "The damaged Mogami and Mikuma limped west at 12 knots and were bombed over the next two days: Mikuma sank, Mogami survived, and Captain Fleming of the Marines died on his bomb run. Aboard the derelict Yorktown, salvage went well and a tug took her under tow, but in the late afternoon of 6 June the submarine I-168 slipped through the screen and put two torpedoes into her and a third into the destroyer Hammann, which broke in two. Yorktown rolled over and sank at 07:01 on 7 June. Japan occupied Attu and Kiska that month.",
    "positions": {
     "jp-cruisers": {
      "state": "hidden"
@@ -2769,7 +2929,7 @@
       173.5,
       27.984349
      ],
-     "text": "Mikuma sunk (point west of 180)",
+     "text": "Mikuma sunk by dive bombers",
      "kind": "death"
     }
    ],
@@ -2832,7 +2992,7 @@
    "id": "aftermath",
    "title": "The balance changes",
    "time": "8-14 June 1942",
-   "narrative": "Spruance did not pursue the retreating fleet near Wake Island; his destroyers were short of fuel and his torpedo squadrons gone. Fletcher took command again from Saratoga and the carriers returned to Pearl Harbor after 10 June. The Japanese fleet reached Hashirajima on 14 June and the wounded were quarantined to hide the defeat. Japan lost four carriers, a cruiser and 3,057 men; the United States lost Yorktown, a destroyer and 307 men. Within months the Americans were landing on Guadalcanal.",
+   "narrative": "Spruance did not pursue the retreating fleet near Wake Island; his destroyers were critically low on fuel and his air groups had lost most of their torpedo bombers. Fletcher took command again from Saratoga and the carriers returned to Pearl Harbor after 10 June. The Japanese fleet reached Hashirajima on 14 June and the wounded were quarantined to hide the defeat. Japan lost four carriers, a cruiser and 3,057 men; the United States lost Yorktown, a destroyer and 307 men. Within months the Americans were landing on Guadalcanal.",
    "positions": {
     "i-168": {
      "state": "hidden"
@@ -2845,14 +3005,14 @@
     },
     "tf16": {
      "at": [
-      -157.760477,
-      21.38892
+      -157.992237,
+      21.218049
      ]
     },
     "tf17": {
      "at": [
-      -157.80876,
-      21.254022
+      -157.857044,
+      21.182076
      ]
     }
    },
@@ -2918,36 +3078,52 @@
        24.0
       ],
       [
-       -164.1043,
-       23.6875
+       -164.1266,
+       23.8037
       ],
       [
-       -163.2128,
-       23.3698
+       -163.2558,
+       23.6025
       ],
       [
-       -162.3257,
-       23.0472
+       -162.3877,
+       23.3965
       ],
       [
-       -161.4429,
-       22.7196
+       -161.5224,
+       23.1857
       ],
       [
-       -160.5643,
-       22.3871
+       -160.6598,
+       22.9702
       ],
       [
-       -159.6899,
-       22.05
+       -159.8,
+       22.75
       ],
       [
-       -158.8197,
-       21.7082
+       -159.299,
+       22.4758
       ],
       [
-       -157.760477,
-       21.38892
+       -158.8,
+       22.2
+      ],
+      [
+       -158.42,
+       21.5
+      ],
+      [
+       -158.25,
+       21.24
+      ],
+      [
+       -157.98,
+       21.22
+      ],
+      [
+       -157.992237,
+       21.218049
       ]
      ],
      "label": "back to Pearl Harbor"
@@ -2961,16 +3137,100 @@
        30.3
       ],
       [
-       -170.0,
-       27.0
+       -174.3033,
+       28.4536
       ],
       [
-       -164.0,
+       -173.4664,
+       27.9726
+      ],
+      [
+       -172.637,
+       27.4866
+      ],
+      [
+       -171.8149,
+       26.9956
+      ],
+      [
+       -171.0,
+       26.5
+      ],
+      [
+       -170.1276,
+       26.158
+      ],
+      [
+       -169.2604,
+       25.8107
+      ],
+      [
+       -168.3983,
+       25.4584
+      ],
+      [
+       -167.5412,
+       25.101
+      ],
+      [
+       -166.6892,
+       24.7388
+      ],
+      [
+       -165.8421,
+       24.3717
+      ],
+      [
+       -165.0,
        24.0
       ],
       [
-       -157.80876,
-       21.254022
+       -164.1266,
+       23.8037
+      ],
+      [
+       -163.2558,
+       23.6025
+      ],
+      [
+       -162.3877,
+       23.3965
+      ],
+      [
+       -161.5224,
+       23.1857
+      ],
+      [
+       -160.6598,
+       22.9702
+      ],
+      [
+       -159.8,
+       22.75
+      ],
+      [
+       -159.299,
+       22.4758
+      ],
+      [
+       -158.8,
+       22.2
+      ],
+      [
+       -158.42,
+       21.5
+      ],
+      [
+       -158.25,
+       21.24
+      ],
+      [
+       -157.98,
+       21.22
+      ],
+      [
+       -157.857044,
+       21.182076
       ]
      ]
     }
@@ -2978,10 +3238,10 @@
    "notes": [
     {
      "at": [
-      -177.35,
-      28.837024
+      -176.0,
+      29.939592
      ],
-     "text": "Japanese fleet home at Hashirajima, 14 June",
+     "text": "American carriers leave the area, late 10 June",
      "kind": "event"
     }
    ],
@@ -3099,32 +3359,48 @@
        24.0
       ],
       [
-       -164.1043,
-       23.6875
+       -164.1266,
+       23.8037
       ],
       [
-       -163.2128,
-       23.3698
+       -163.2558,
+       23.6025
       ],
       [
-       -162.3257,
-       23.0472
+       -162.3877,
+       23.3965
       ],
       [
-       -161.4429,
-       22.7196
+       -161.5224,
+       23.1857
       ],
       [
-       -160.5643,
-       22.3871
+       -160.6598,
+       22.9702
       ],
       [
-       -159.6899,
-       22.05
+       -159.8,
+       22.75
       ],
       [
-       -158.8197,
-       21.7082
+       -159.299,
+       22.4758
+      ],
+      [
+       -158.8,
+       22.2
+      ],
+      [
+       -158.42,
+       21.5
+      ],
+      [
+       -158.25,
+       21.24
+      ],
+      [
+       -157.98,
+       21.22
       ],
       [
        -157.9536,
