@@ -188,6 +188,11 @@ by a fresh report-only check and an Opus adjudicator. The ledger counts 265 of 3
 The 59 left are T3 stories (explorers, pirates, trades, migrations, late battles): about $165 at
 $2.80 a story.
 
+**2026-11-30, the user raised the cap and asked to carry on.** New cap $1,050: the independent audit
+(report check, adjudicator, targeted fix) of the 14 older sensitive stories that only the wave-3/4
+checker saw plus Bosnian War, then the 59, then c4's unused description leads on four wave-4 stories,
+then P4.
+
 ## P3 — Wording cleanup on stories already checked
 
 The 61 checked stories with meta-phrases (51 from wave 4 with 181 hits, 10 audited earlier with 39);
@@ -204,7 +209,7 @@ P2's checker handles the backlog.
 
 ## P4 — Upstream: fewer errors to check
 
-- [ ] Add to `wide-story-author.md`, `battle-author.md` and both reviewer docs the patterns the
+- [x] Add to `wide-story-author.md`, `battle-author.md` and both reviewer docs the patterns the
   fact-check kept fixing, each with a wave-4 example:
   - inverted actions (who signalled, attacked or silenced whom);
   - date labels more precise than the source;
@@ -212,10 +217,13 @@ P2's checker handles the backlog.
   - a modern state linked for a historical polity;
   - a state centroid used for a city;
   - sea legs across land.
-- [ ] Reviewers must resolve every `hints` lead, or say why it stands; wave 4's reviewers ignored
+- [x] Reviewers must resolve every `hints` lead, or say why it stands; wave 4's reviewers ignored
   anachronism leads.
-- [ ] The author returns a support map: for each step, the article section each claim comes from. The
+- [x] The author returns a support map: for each step, the article section each claim comes from. The
   reviewer checks it against the source; the checker reads it.
+- [x] Done 2026-11-30: the authors keep the support map as a `SUPPORT:` block in the builder's docstring
+  (not in the return lines), and `story-wave.js` now runs the audit route (report check, adjudicator,
+  targeted fix) on every sensitive item after its fix pass.
 
 ## P5 — Wave 5 (size from D6)
 

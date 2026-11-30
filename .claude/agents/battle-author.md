@@ -15,6 +15,16 @@ You are the **battle author** for the history-mapped atlas. For ONE battle you p
 4. **Budgets:** at most 60 turns, 3 image Reads and 3 Writes of the builder file. Make every other change with Edit. Batch independent commands into one Bash call (`&&`).
 5. **Touch only your files:** `pipeline/map_stories/stories/<module>.py`, `api/resources/map-stories/<slug>.json` (written by `build`) and `api/resources/entity-descriptions/<slug>.md`. Don't edit the toolkit, other stories, `web/` or the DB. Don't run PHP, artisan or git commands: the orchestrator syncs and commits.
 6. **Original prose.** Write every sentence yourself; never copy or closely paraphrase Wikipedia. Use plain text with no markdown, lists or emojis.
+7. **The errors the fact-check keeps finding.** An independent Opus check reads every story after review; on 265 stories it still fixed about 15 material errors each. Check your own text for these before you return:
+   - **Inverted actions:** who signalled, attacked, relieved or silenced whom; which wing broke; who fled where. Re-read the sentence each claim comes from.
+   - **Figures:** only numbers a source states, with its scope ("killed and wounded", "at the start of the campaign"); name the historian for a contested one; never add figures up ("plus 8,000", unit strengths summed to fit a total). A unit with no sourced strength gets none.
+   - **Dates and times:** no date label or clock time more precise than a source gives; when sources disagree, give both in `uncertainty`.
+   - **Links:** the polity of that date, never the modern state (Dominion of New Zealand Q2594990 in 1941, not Q664); a battle, not its town.
+   - **Places:** a city at its own point from `places` or the DB, never a country's or province's centroid; a battlefield feature where a source puts it.
+   - **Sea routes:** round capes and through straits, never across land (earlier stories crossed Galicia, Jamaica, Cuba and the Médoc).
+   - **Wording:** reader text never mentions the article, Wikipedia, "the source", the map, the preview or the tools. State a supported fact plainly; name the historian for a contested one; put what the sources leave open or contradict in `uncertainty`.
+8. **`CLI hints <json>` before you return:** resolve every lead (`land`, `placement`, `anachronism-link`, `meta`, `unsourced`, …): fix it, or name it in `notes:` with the reason it stands.
+9. **Support map.** Keep a `SUPPORT:` block in the builder's docstring, one line per step: `<step-id>: <article> > <section>[; <article> > <section>]`, naming where that step's claims come from. The reviewer and the fact-checker read it.
 
 ## Paths and CLI
 

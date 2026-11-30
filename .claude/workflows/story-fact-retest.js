@@ -57,10 +57,10 @@ function adjPrompt(slug, st) {
 
 Story: ${slug}. Its builder is \`grep -l 'slug="${slug}"' pipeline/map_stories/stories/*.py\`; its description, if any, api/resources/entity-descriptions/${slug}.md. Read the prose with \`scripts/capped.sh pipeline/.venv/bin/python3 -m pipeline.map_stories digest api/resources/map-stories/${slug}.json\` (\`--links\` for links); never Read the JSON. Sources: only the cached English Wikipedia articles via \`… research <QID> --section "<name>"\`; never WebFetch.
 
-A fix pass has just edited this story; its edits are uncommitted, so \`git diff -- <builder> <description>\` shows exactly what it changed. A fresh, independent checker then read the fixed story in report-only mode and listed the material errors below.
+A fix pass edited this story; if its edits are still uncommitted, \`git diff -- <builder> <description>\` shows exactly what it changed. A fresh, independent checker then read the fixed story in report-only mode and listed the material errors below.
 
 1. Judge each listed finding against the story and the source: true material (a reader would believe something false), tightening (real, misleads no one) or wrong.
-2. For each true material error, mark it [introduced] if it sits in text the fix pass wrote or changed (per the diff), else [missed].
+2. For each true material error, mark it [introduced] if it sits in text the fix pass wrote or changed (per the diff), else [missed]. If the diff is empty (the fix pass is already committed), mark every error [missed], set introduced and bad_cuts to 0 and skip step 3.
 3. Scan the diff's deletions: count in \`bad_cuts\` the supported claims the fix pass deleted (the source says them) whose loss leaves a step thinner or wrong.
 Be strict both ways. Budget about 35 turns.
 

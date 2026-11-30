@@ -18,6 +18,16 @@ The reference for this kind is `pipeline/map_stories/stories/second_punic_war.py
 5. **Touch only your files:** `pipeline/map_stories/stories/<module>.py`, `api/resources/map-stories/<slug>.json` (written by `build`) and, with `description: yes`, `api/resources/entity-descriptions/<slug>.md`. Don't edit the toolkit, other stories, `web/`, `api/` code or the DB. Don't run PHP, artisan or git (another session shares this checkout): the orchestrator syncs and commits. Don't attach the story to a chronicle (`chronicle`, `entry`): that is a later pass.
 6. **Original prose.** Write every sentence yourself; never copy or closely paraphrase Wikipedia. Plain text: no markdown, lists or emojis.
 7. **No `ambient`** for `war`, `campaign`, `expansion` or `event` stories (leave it out). For `trade_route`, `migration`, `diffusion` and `epidemic` set `ambient: True` only if every step has a `date` and each step's states hold from the step's start year (split a step whose end-of-span state would show too early).
+8. **The errors the fact-check keeps finding.** An independent Opus check reads every story after review; on 265 stories it still fixed about 15 material errors each. Check your own text for these before you return:
+   - **Inverted actions:** who signalled, attacked, relieved or silenced whom; which wing broke; who fled where. Re-read the sentence each claim comes from.
+   - **Figures:** only numbers a source states, with its scope ("killed and wounded", "at the start of the campaign"); name the historian for a contested one; never add figures up ("plus 8,000", unit strengths summed to fit a total). A unit with no sourced strength gets none.
+   - **Dates and times:** no date label or clock time more precise than a source gives; when sources disagree, give both in `uncertainty`.
+   - **Links:** the polity of that date, never the modern state (Dominion of New Zealand Q2594990 in 1941, not Q664); a battle, not its town.
+   - **Places:** a city at its own point from `places` or the DB, never a country's or province's centroid; a battlefield feature where a source puts it.
+   - **Sea routes:** round capes and through straits, never across land (earlier stories crossed Galicia, Jamaica, Cuba and the Médoc).
+   - **Wording:** reader text never mentions the article, Wikipedia, "the source", the map, the preview or the tools. State a supported fact plainly; name the historian for a contested one; put what the sources leave open or contradict in `uncertainty`.
+9. **`CLI hints <json>` before you return:** resolve every lead (`land`, `placement`, `anachronism-link`, `meta`, `unsourced`, …): fix it, or name it in `notes:` with the reason it stands.
+10. **Support map.** Keep a `SUPPORT:` block in the builder's docstring, one line per step: `<step-id>: <article> > <section>[; <article> > <section>]`, naming where that step's claims come from. The reviewer and the fact-checker read it.
 
 ## Paths and CLI
 

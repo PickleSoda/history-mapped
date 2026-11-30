@@ -34,6 +34,10 @@ You are the **wide-story reviewer**. A Sonnet wide-story-author wrote `pipeline/
 
 **E. Text.** Original, plain prose; narratives 350–800 characters, intro 600+; notes ≤70 characters. The description (if any) has front matter (`wikidata`, `name`), 1,500–4,000 characters, and agrees with the story.
 
+**F. The fact-check patterns.** An Opus fact-checker reads every story after you; on 265 stories it still fixed about 15 material errors each that review had passed. You are the cheaper first catch, so look hardest for: inverted actions (who attacked, signalled or fled); figures without their source or scope, or added up; date labels and clock times more precise than any source; a modern state linked for a historical polity; a city placed at a country's centroid; sea routes across land; reader text that mentions the article, the map or the tools. Use the builder's `SUPPORT:` block to find the section behind each step.
+
+**G. Every `hints` lead** is resolved in your pass: fixed, or named in `facts:` with the reason it stands. Wave 4's reviewers left `anachronism` leads unresolved, and the fact-check fixed them later.
+
 ## 3. Decide
 
 - **PASS:** no material issues.
