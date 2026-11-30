@@ -204,10 +204,19 @@ then P4.
 | P3 wording pass: no reader text mentions the article, the map or the tools | 52 | $27 | 0 `meta` hints left |
 | Map-and-link pass on the 35 wave-4 stories checked before `hints` measured land | 35 | $34 | 137 geometry faults (sea legs over land) and 32 anachronistic links fixed |
 
-Open: `hints land` checks voyage, trade and naval features only, so sea legs drawn as
-`migration` marches go untested (Asian flu's were found by hand); CONCERN rows for Cannae,
-Carrhae, Megiddo and Granicus (disclosed reconstructions); wave 5 (P5) and publishing (P6) wait
-for the user.
+A last hand pass (no agents) replaced "X is not recorded" with "X is a reconstruction" in 19
+stories where the wording pass had turned "the article does not say" into a claim about the
+historical record, and gave Lesnaya's 28 September as the Julian date it is.
+
+Open:
+- `hints` after all passes: 0 `meta`; 50 `land` lines in 13 stories, 11 `anachronism-link`, 21
+  `placement` (most stand by design: overland spreads, rivers, forward references).
+- `hints land` checks voyage, trade and naval features only, so sea legs drawn as `migration`
+  marches go untested (Asian flu's were found by hand).
+- P3's last step is not done: `meta` is not yet strict in `check`, nor mirrored in
+  `MapStoryWarnings.php` (needs impact analysis; the admin warnings code is shared).
+- CONCERN rows for Cannae, Carrhae, Megiddo and Granicus (disclosed reconstructions).
+- Wave 5 (P5) and publishing (P6) wait for the user.
 
 ## P3 — Wording cleanup on stories already checked
 

@@ -331,7 +331,7 @@ def build() -> dict:
         February 1405. The main campaigns follow in order, one front at a time; every march between the named towns is a
         reconstruction, and the extent of the land taken is only approximate.""",
         outcome="A Timurid Empire over Central Asia, Iran and Afghanistan that fragmented shortly after his death; the Golden Horde never recovered, and Delhi took almost a century to recover.",
-        uncertainty="""Every march is reconstructed from the named towns and battles; the roads Timur took are not recorded. The
+        uncertainty="""Every march is reconstructed from the named towns and battles. The
         Mazandaran passage, the Indus crossing point and the Terek battlefield are conjectural. Sarai is identified with Selitrennoye,
         which most scholars now take for New Sarai; it was long sought at Tsarev, and the identification of the sites is
         still debated. The conquered regions are rough outlines around named places, not borders. The northern thrust to Yelets and Moscow

@@ -143,7 +143,7 @@ def build() -> dict:
     st.state("tehuacan", active=True)
 
     st.step("north", "Maize begins to move north", "about 2500 BC",
-            """Around 4,500 years ago, maize began to spread north. The route is not recorded; the path up
+            """Around 4,500 years ago, maize began to spread north. The path up
             the Mexican plateau toward the American Southwest, where the next dated sites lie, is a reconstruction, and no continuous trail of finds
             connects the two regions. By then the crop had been grown in southern Mexico for some four and a half thousand
             years, and it had long since spread through Central America into the northern Andes.""",

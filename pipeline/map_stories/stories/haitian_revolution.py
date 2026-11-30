@@ -91,7 +91,7 @@ def build() -> dict:
             """By 1792 the rebels controlled about a third of Saint-Domingue. The National Assembly granted civil and
             political rights to free men of colour in March and sent some 6,000 soldiers. A new commissioner from
             Paris, Léger-Félicité Sonthonax, fell out with the planters, whom he took for royalists. Many rebel leaders
-            still professed loyalty to the French king. Which third of the colony the rebels held is uncertain; the
+            still professed loyalty to the French king. The rebels'
             area on the northern plain, stopping short of Le Cap, is a reconstruction.""",
             date=when(1792, 3, end=(1792, 12)), camera={"center": [-72.3, 19.4], "zoom": 6.8},
             entities=[ent(*SD, show=True), ent(*KING, role="granted rights, sent troops", show=True),
@@ -113,7 +113,7 @@ def build() -> dict:
             offered freedom to slaves who would fight for them. On 29 August 1793 Sonthonax proclaimed the abolition of slavery in the Northern Province and on 31
             October Étienne Polverel did the same in the west and south. Sonthonax later refused two ultimatums from a
             British commodore to surrender Port-au-Prince. The route of the republican troops between the north and the
-            capital is not documented; a route along the coast is a plausible reconstruction.""",
+            capital is a reconstruction along the coast.""",
             date=when(1793, 8, end=(1793, 10)), camera={"center": [-72.4, 19.1], "zoom": 6.6},
             entities=[ent(*SD, show=True), ent(*PUB, role="the commissioners' state", show=True),
                       ent("Étienne Polverel", "Q3296729", role="commissioner"),

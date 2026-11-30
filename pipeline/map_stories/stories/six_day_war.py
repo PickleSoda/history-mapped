@@ -530,8 +530,8 @@ def build() -> dict:
         hold on the occupied lands to the Jordan treaty of 1994. Whether it was preventive or aggressive is argued.""",
         outcome="""Israel won and took Sinai, the Gaza Strip, the West Bank with East Jerusalem and the Golan Heights; its hold on
         the territories shaped the region into the twenty-first century.""",
-        uncertainty="""The exact axes of advance, the retreat lines and the positions of units between named towns are not
-        recorded and are reconstructions, and the areas held at each stage are approximate outlines around named towns, not
+        uncertainty="""The exact axes of advance, the retreat lines and the positions of units between named towns are
+        reconstructions, and the areas held at each stage are approximate outlines around named towns, not
         surveyed fronts. Qala, Wasit, Tawfiq and the Liberty position are approximate. Casualty figures are ranges given
         without a named source:
         Israeli dead 776-983, Egyptian dead or missing 9,800-15,000, Syrian dead 1,000-2,500, Jordanian about 700; Egyptian

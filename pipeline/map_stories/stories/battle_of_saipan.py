@@ -232,7 +232,7 @@ def build() -> dict:
         Which regiment of the 27th Division was left at Nafutan, the exact path of each Marine division from 25 June to 6 July and where
         Japanese naval troops stood are not given, nor which Japanese units held the beaches. Counts of the assault force differ:
         over 60,000 troops assigned to the assault in one, about 71,000 in the assault force in another. Japanese dead are given both as
-        over 25,000 buried by mid-August and as about 30,000 killed. Unit sizes follow the recorded strengths; their frontages are not known.""",
+        over 25,000 buried by mid-August and as about 30,000 killed. Unit sizes follow the recorded strengths; their frontages are schematic.""",
         sources=[{"title": "Battle of Saipan - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Saipan", "kind": "web"}],
         sides=[
             {"id": "us", "name": "United States", "color": "#1d4ed8", "polity": {"name": "United States", "wikidata": "Q30"},

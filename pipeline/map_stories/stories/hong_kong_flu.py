@@ -119,7 +119,7 @@ def build() -> dict:
     st.state("sea-area", state="recovered")
 
     st.step("us-arrival", "Home from Vietnam", "September 1968",
-            """The first US case was reported in Atlanta on 2 September: a Marine Corps major who fell ill four days after returning from Vietnam, followed two days later by his wife. The first outbreak struck a Marine Corps school in San Diego that same week, and more followed among service people linked to Southeast Asia. Isolated returnees seeded the country through September. The sea or air route by which they carried it across the Pacific is not recorded.""",
+            """The first US case was reported in Atlanta on 2 September: a Marine Corps major who fell ill four days after returning from Vietnam, followed two days later by his wife. The first outbreak struck a Marine Corps school in San Diego that same week, and more followed among service people linked to Southeast Asia. Isolated returnees seeded the country through September.""",
             date=when(1968, 9), camera={"center": [-98.0, 36.0], "zoom": 3.6},
             entities=[ent("United States", "Q30", role="seeded by returning troops", show=True)])
     st.hide("troops")
@@ -211,7 +211,7 @@ def build() -> dict:
         city("san-diego", SAN_DIEGO, "San Diego", name="San Diego", kind="outbreak"),
         city("new-york", NEW_YORK, "New York", name="New York City", kind="city"),
         city("chicago", CHICAGO, "Chicago", name="Chicago", kind="city"),
-        march("route-asia", "Hong Kong to Singapore (path and means not recorded)", sea_chain(SEA1), route_kind="voyage"),
+        march("route-asia", "Hong Kong to Singapore (path reconstructed)", sea_chain(SEA1), route_kind="voyage"),
         march("route-india", "S.S. Rajula, Singapore to Madras (lane reconstructed)", sea_chain(SEA2), route_kind="voyage"),
         region("china", "spread", "Suspected earlier outbreaks in China", CHINA_AREA, side="v", conjectural=True),
         region("hk-area", "spread", "Hong Kong outbreak", hull(HK, offset(HK, east=15_000, north=15_000), km=25), side="v", conjectural=True),
@@ -234,12 +234,12 @@ def build() -> dict:
         camera={"center": [100.0, 25.0], "zoom": 2.2},
         intro="The Hong Kong flu was an H3N2 influenza pandemic of 1968 to 1970 that killed, by World Health Organization estimates, between one and four million people. It descended from the H2N2 virus of the 1957 Asian flu through antigenic shift, picking up a new hemagglutinin gene and a PB1 gene from an avian virus. The first recorded cases came in British Hong Kong on 13 July 1968, though mainland epidemics may have preceded them. By September it had reached Southeast Asia, India, northern Australia, Europe and the United States; a ship from Singapore landed suspected cases at Madras, and servicemen brought it home from Vietnam. Unlike 1957, many countries saw only mild first epidemics; in Britain, France and Japan the second winter, 1969 to 1970, was the worse one, as was Australia's second season in 1970. This replay follows the spread by season, and ends with the drifted variant of 1971 and 1972.",
         outcome="Its death rate was lower than in most 20th-century pandemics, but the H3N2 virus displaced H2N2 and still circulates as a seasonal flu.",
-        uncertainty="The China origin and both sea lanes (Hong Kong to Singapore, Singapore to Madras) are reconstructions; how the virus reached Singapore is not recorded, nor the sea or air route by which returnees carried it across the Pacific to the United States. Death toll estimates differ: one to four million (WHO, Encyclopaedia Britannica) or one million (US CDC). City locations are modern. Locating the outbreaks in the Philippines, South Vietnam and the Northern Territory at Manila, Saigon and Darwin is a reconstruction, and each affected area is a rough outline around the places named. Strains isolated at Coonoor and Ooty at the end of August suggest the virus had probably reached India before the Rajula docked; seasonal influenza B in Japan blurs that wave.",
+        uncertainty="The China origin and both sea lanes (Hong Kong to Singapore, Singapore to Madras) are reconstructions; so are the virus's path to Singapore and the sea or air route by which returnees carried it across the Pacific to the United States. Death toll estimates differ: one to four million (WHO, Encyclopaedia Britannica) or one million (US CDC). City locations are modern. Locating the outbreaks in the Philippines, South Vietnam and the Northern Territory at Manila, Saigon and Darwin is a reconstruction, and each affected area is a rough outline around the places named. Strains isolated at Coonoor and Ooty at the end of August suggest the virus had probably reached India before the Rajula docked; seasonal influenza B in Japan blurs that wave.",
         legend=[{"swatch": "#dc2626", "label": "Area affected (reconstructed)", "style": "fill"},
                 {"swatch": "#1d4ed8", "label": "Sea lane (reconstructed)", "style": "line"}],
         sources=[{"title": "Hong Kong flu - Wikipedia", "url": "https://en.wikipedia.org/wiki/Hong_Kong_flu", "kind": "web"}],
         sides=[{"id": "v", "name": "H3N2 virus", "color": "#dc2626"}],
-        units=[{"id": "carriers", "side": "v", "kind": "group", "label": "Spread from Hong Kong (means not recorded)"},
+        units=[{"id": "carriers", "side": "v", "kind": "group", "label": "Spread from Hong Kong (reconstructed)"},
                {"id": "ship", "side": "v", "kind": "merchant_ship", "label": "S.S. Rajula"},
                {"id": "troops", "side": "v", "kind": "group", "label": "Servicemen in Vietnam"},
                {"id": "troops-us", "side": "v", "kind": "group", "label": "Servicemen home in the US"}],

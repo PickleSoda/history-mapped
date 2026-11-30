@@ -338,7 +338,7 @@ def build() -> dict:
             siege of Port Arthur, the Japanese armies' advance from Korea through the Yalu, Liaoyang and Mukden, and the Russian
             Baltic Fleet's seven-month voyage to its destruction at Tsushima. Peace came through American mediation at Portsmouth.""",
         outcome="Japan won: it took Port Arthur, southern Sakhalin and the South Manchuria Railway, and Korea fell into its sphere.",
-        uncertainty="""The exact routes of the armies and fleets are not recorded: the advance from Seoul to the Yalu, the Liaodong
+        uncertainty="""Of the routes of the armies and fleets, the advance from Seoul to the Yalu, the Liaodong
             landing and the Nanshan position, the Liaoyang and Mukden movements, the retreat paths and the Baltic Fleet's legs are
             reconstructions from the named places, and the route of the detachment that went through Suez is not reconstructed. The
             front and the Korea, Sakhalin and Kwantung areas are approximate outlines around named places, not surveyed boundaries.

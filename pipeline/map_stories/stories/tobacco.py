@@ -86,7 +86,7 @@ def build() -> dict:
     st.state("homeland", active=True, area=hull(TABASCO, HAVANA, HISPANIOLA, (-85.0, 32.0), (-78.0, 40.0), km=250))
     st.note(CUBA_NE, "Rolls of leaf smoked inland, northeast Cuba", "event")
 
-    st.step("spain", "A tobacco merchant in Lisbon", "1528-1533", """The Spanish introduced tobacco to Europeans in about 1528, and the traffic sprang up quickly: by 1533 Diego Columbus had mentioned a tobacco merchant of Lisbon in his will. The French, Spanish and Portuguese at first called the plant the sacred herb, for its perceived medicinal value. The Caribbean ports of departure and the many crossings to Seville and on to Lisbon are not recorded; Havana and Santo Domingo are representative ports, and the route is a reconstruction.""",
+    st.step("spain", "A tobacco merchant in Lisbon", "1528-1533", """The Spanish introduced tobacco to Europeans in about 1528, and the traffic sprang up quickly: by 1533 Diego Columbus had mentioned a tobacco merchant of Lisbon in his will. The French, Spanish and Portuguese at first called the plant the sacred herb, for its perceived medicinal value. Havana and Santo Domingo are representative ports of departure, and the crossings to Seville and on to Lisbon are a reconstruction.""",
             date=when(1528, end=(1533, 12)), camera={"center": [-40.0, 33.0], "zoom": 2.9},
             entities=[ent(*SPAIN, role="first carriers to Europe", show=True), ent(*PORT, role="early port of call", show=True)])
     st.state("havana", active=True)

@@ -104,7 +104,7 @@ def build() -> dict:
             details are known: the two may have settled without a real battle, while one
             chronology speaks of Chandragupta defeating the Seleucids and another account has Seleucus beaten and
             retreating into the mountains of Afghanistan. The Seleucid route from Susa through Arachosia to the Indus
-            is not recorded and is a guess, and the crossing point is only approximate.""",
+            is a guess, and the crossing point is only approximate.""",
             date=when(-305, end=(-303,)), camera={"center": [62.0, 32.5], "zoom": 4.0},
             entities=[ent(*SELEUCID, role="invaded from the west", show=True),
                       ent("Seleucus I Nicator", "Q184176", role="king"),

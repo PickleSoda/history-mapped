@@ -68,7 +68,7 @@ def build() -> dict:
     st.state("route-india", active=True, line=chain(ROUTE1))
 
     st.step("bombay", "Bombay and the west coast", "1818",
-        """In 1818 cholera broke out in Bombay on the west coast, so within about a year of Calcutta it had crossed the peninsula. The path it took between the two coasts is not recorded and is reconstructed. The Bombay Army would matter later: one theory puts returning soldiers from it behind the arrival of cholera in England in 1832, well after this pandemic ended.""",
+        """In 1818 cholera broke out in Bombay on the west coast, so within about a year of Calcutta it had crossed the peninsula. The path it took between the two coasts is reconstructed. The Bombay Army would matter later: one theory puts returning soldiers from it behind the arrival of cholera in England in 1832, well after this pandemic ended.""",
         date=when(1818, 1, end=(1819, 12)), camera={"center": [79.0, 18.0], "zoom": 4.2},
         entities=[ent("Bombay", "Q1156", role="west-coast port")])
     st.state("bombay", active=True, state="infected")
@@ -77,7 +77,7 @@ def build() -> dict:
     st.state("route-india", line=chain(ROUTE1, ROUTE2))
 
     st.step("siam", "Siam, Bangkok and Manila", "March to May 1820",
-        """Ships carried the disease out of India. It was identified in Siam in March 1820 and by May had reached Bangkok and Manila. Navy and merchant vessels are blamed for this leg; the exact routes across the Indian Ocean and South China Sea are not recorded and are a reconstruction. By some estimates Bangkok lost about 30,000 people. The economic historian Donato Gomez-Diaz ties the dispersion of cholera to advances in commercial exchange and navigation.""",
+        """Ships carried the disease out of India. It was identified in Siam in March 1820 and by May had reached Bangkok and Manila. Navy and merchant vessels are blamed for this leg; the exact routes across the Indian Ocean and South China Sea are a reconstruction. By some estimates Bangkok lost about 30,000 people. The economic historian Donato Gomez-Diaz ties the dispersion of cholera to advances in commercial exchange and navigation.""",
         date=when(1820, 3, end=(1820, 5)), camera={"center": [108.0, 12.0], "zoom": 4.0},
         entities=[ent("Bangkok", "Q1861", role="hit in May 1820"), ent("Manila", "Q1461", role="hit in May 1820"), ent("Rattanakosin Kingdom", "Q1155700", role="Siam", show=True)])
     st.state("bangkok", active=True, state="infected")
@@ -97,7 +97,7 @@ def build() -> dict:
     st.state("route-viet", active=True, line=chain(ROUTE3V))
 
     st.step("java", "Java, Oman and the China coast", "Spring 1821",
-        """In spring 1821 cholera reached Java, Oman and Anhai in China. Semarang in central Java lost 1,225 people in eleven days in April, and Java as a whole over 100,000 in the pandemic. Oman was infected by a British military force that had caught the disease in India, a case of army movement and not trade. Korea suffered too, with an estimate of up to 100,000 deaths in 1821, but how the disease reached Korea is not recorded.""",
+        """In spring 1821 cholera reached Java, Oman and Anhai in China. Semarang in central Java lost 1,225 people in eleven days in April, and Java as a whole over 100,000 in the pandemic. Oman was infected by a British military force that had caught the disease in India, a case of army movement and not trade. Korea suffered too, with an estimate of up to 100,000 deaths in 1821.""",
         date=when(1821, 3, end=(1821, 6)), camera={"center": [100.0, 12.0], "zoom": 2.9},
         entities=[ent("Java", "Q3757", role="Semarang hit in April", show=True), ent("Omani Empire", "Q22684779", role="infected by a British force"), ent("Qing dynasty", "Q8733", role="Anhai in Fujian", show=True)])
     st.state("semarang", active=True, state="peak")
@@ -118,7 +118,7 @@ def build() -> dict:
     st.state("route-gulf1", line=chain(ROUTE6[:8]))
 
     st.step("baghdad", "Baghdad, Syria and the Caucasus", "1822",
-        """In 1822 the pandemic was recorded in the Persian Gulf, in Baghdad, in Syria and in the Transcaucasus, and also in Japan. The chain between these places is not recorded: the routes from Basra up to Baghdad and north into the Caucasus are reconstructions. For Japan only the country is recorded, not a port, so its arrival at Nagasaki is a guess.""",
+        """In 1822 the pandemic was recorded in the Persian Gulf, in Baghdad, in Syria and in the Transcaucasus, and also in Japan. The routes from Basra up to Baghdad and north into the Caucasus are reconstructions. Its arrival in Japan at Nagasaki is a guess.""",
         date=when(1822, 1, end=(1822, 12)), camera={"center": [60.0, 33.0], "zoom": 3.2},
         entities=[ent("Baghdad", "Q1530", role="infected 1822"), ent("Syria", None, role="infected 1822"), ent("Transcaucasia", "Q200173", role="infected 1822"), ent("Tokugawa shogunate", "Q205662", role="ruled Japan, reached in 1822", show=True)])
     st.state("baghdad", active=True, state="infected")

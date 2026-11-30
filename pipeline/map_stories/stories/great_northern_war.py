@@ -474,7 +474,7 @@ def build() -> dict:
         uncertainty="""All of Charles XII's routes, the 1700 Baltic crossing, the flight to Bender, the ride home and the Russian galley tracks are reconstructed from
         recorded place names and are conjectural. Perevolochna's exact spot, Baturyn, Staket and the extents of Ingria, Scania, Livonia and Estonia, Finland and the raided coast are approximate.
         Dates are new style, except Charles XII's death, given as 30 November 1718 old style, and Nystad, given in both styles.
-        Lesnaya is dated 9 October; a date of 28 September, eleven days earlier, is also given without a named source. Gangut is 27 July old style,
+        Lesnaya is 9 October new style, 28 September in the Julian calendar and 29 September in the Swedish. Gangut is 27 July old style,
         7 August new.""",
         legend=[{"swatch": "#1d4ed8", "label": "Sweden and allies, Charles's marches (reconstructed)", "style": "line"},
                 {"swatch": "#b91c1c", "label": "Russia and the coalition", "style": "line"},

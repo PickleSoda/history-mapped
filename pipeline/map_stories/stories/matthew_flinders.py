@@ -178,7 +178,7 @@ def build() -> dict:
     st.put("investigator", at=list(SYDNEY), move="sail", via=L_HOME[4:-1])
     conj(st)
 
-    st.step("wreck", "Wreck of Porpoise, and Cumberland", "August–December 1803", """Flinders took passage for England in HMS Porpoise, which left Sydney on 10 August and on 17 August was wrecked on Wreck Reefs, about 1,100 kilometres north of Sydney. He navigated the ship's cutter across open sea back to Sydney and arranged the rescue of the stranded crew. He then took the 29-ton schooner Cumberland, which joined the rescue and went on by the Torres Strait, but her poor condition forced him to put in at French Isle de France for repairs. The exact route across the Indian Ocean is not recorded; the track is a reconstruction.""",
+    st.step("wreck", "Wreck of Porpoise, and Cumberland", "August–December 1803", """Flinders took passage for England in HMS Porpoise, which left Sydney on 10 August and on 17 August was wrecked on Wreck Reefs, about 1,100 kilometres north of Sydney. He navigated the ship's cutter across open sea back to Sydney and arranged the rescue of the stranded crew. He then took the 29-ton schooner Cumberland, which joined the rescue and went on by the Torres Strait, but her poor condition forced him to put in at French Isle de France for repairs. The track across the Indian Ocean is a reconstruction.""",
             date=when(1803, 8, end=(1803, 12)), camera={"center": [105.0, -22.0], "zoom": 2.2},
             entities=gb(BRIT2))
     st.state("route", line=sea_chain(L_OUT, L_SOUTH1, L_SOUTH2, L_SOUTH3, L_SOUTH4, L_SOUTH5, L_NORTH1, L_NORTH2, L_GULF, L_WEST, L_HOME))
