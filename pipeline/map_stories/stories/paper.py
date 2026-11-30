@@ -38,13 +38,22 @@ VIENNA = (16.37, 48.21)
 
 E1 = [LUOYANG, (116.5, 36.0), (121.0, 37.2)]
 E2 = [(121.0, 37.2), (124.5, 37.4), SEOUL, (129.0, 35.2)]
-E3 = [(129.0, 35.2), (133.5, 34.0), NARA]
+# Korea Strait, Kanmon Strait and the Seto Inland Sea to Naniwa (Osaka), then overland to Nara;
+# waypoints: Kanmon, Suo-nada, Iyo-nada, Kurushima, Hiuchi-nada, Bisan Seto, Harima-nada, Akashi (OSM/Wikidata).
+E3 = [(129.0, 35.2), (129.7, 34.85), (130.35, 34.15), (130.947, 33.947), (131.515, 33.82), (132.333, 33.667),
+      (132.999, 34.121), (133.333, 34.083), (133.825, 34.364), (134.1, 34.38), (134.4, 34.42), (134.48, 34.52),
+      (135.022, 34.618), (135.501, 34.694), NARA]
 S1 = [LUOYANG, (108.9, 34.3), (104.0, 35.6), (100.0, 38.0), DUNHUANG]
 S2 = [DUNHUANG, (88.1, 39.0), (83.0, 38.0), (79.9, 37.1), (75.99, 39.47), GILGIT]
 S3 = [DUNHUANG, (93.5, 42.8), TURPAN, KUQA, (78.9, 41.4), (76.0, 41.4), (73.5, 42.4), TALAS, (69.0, 40.5), SAMARKAND]
 I1 = [SAMARKAND, MERV, (58.8, 36.2), (51.4, 35.7), (48.5, 34.8), BAGHDAD]
 I2 = [BAGHDAD, (38.3, 34.5), DAMASCUS, (34.4, 31.5), (32.5, 30.6), CAIRO]
-I3 = [CAIRO, (20.0, 32.1), (13.2, 32.9), (10.2, 36.8), (2.0, 35.5), (-3.0, 34.8), FEZ]
+# Overland along the coast (round the Gulfs of Sidra and Gabes, not across them): Benghazi, Ajdabiya, Ras Lanuf,
+# Sirte, Buerat, Misrata, Zliten, Tripoli, Zuwara, Ben Gardane, Medenine, Gabes, Mezzouna, Kairouan, Tunis (OSM;
+# coastal towns nudged just inland so the road stays on land).
+I3 = [CAIRO, (20.15, 32.05), (20.223, 30.755), (19.6, 30.25), (18.4, 30.3), (16.6, 31.12), (15.75, 31.3),
+      (15.0, 32.3), (14.55, 32.4), (13.2, 32.83), (12.6, 32.72), (12.1, 32.87), (11.2, 33.08),
+      (10.491, 33.343), (10.05, 33.85), (9.86, 34.551), (10.101, 35.671), (10.15, 36.78), (2.0, 35.5), (-3.0, 34.8), FEZ]
 I4 = [FEZ, CEUTA, (-5.45, 36.13), (-3.6, 37.18), XATIVA, TOLEDO]
 I4B = [FEZ, CEUTA, (-5.45, 36.13), (-3.6, 37.18), XATIVA]
 SEA = [XATIVA, (-0.2, 39.2), (4.0, 38.9), (9.5, 38.0), (12.5, 38.6), (14.3, 40.2), AMALFI]
@@ -65,7 +74,7 @@ ARAGON = ("Crown of Aragon", "Q204920")
 def build() -> dict:
     st = Story()
 
-    st.step("cai-lun", "Cai Lun presents his paper", "105 CE", """The tradition names Cai Lun, a eunuch official at the Han court in Luoyang, as the man who in 105 presented a recipe for paper made from tree bark, hemp waste, rags and old fishing nets. Paper was cheaper than silk and lighter than bamboo strips. Finds at Fangmatan, in Gansu, and at Dunhuang show that paper-like sheets existed far earlier, so Cai Lun looks more like the man who fixed a method and made it routine than a lone inventor. This is where the map story starts: one court workshop and a cheap writing surface.""",
+    st.step("cai-lun", "Cai Lun presents his paper", "105 CE", """The tradition names Cai Lun, a eunuch official at the Han court in Luoyang, as the man who in 105 presented a recipe for paper made from tree bark, hemp waste, rags and old fishing nets. Paper was cheaper than silk and lighter than bamboo strips. Finds at Fangmatan, in Gansu, and at Dunhuang show that paper-like sheets existed far earlier, so Cai Lun looks more like the man who fixed a method and made it routine than a lone inventor. This is where the story starts: one court workshop and a cheap writing surface.""",
             date=when(105), camera={"center": [108.0, 35.0], "zoom": 4.2},
             entities=[ent(*HAN, role="the dynasty of Cai Lun", show=True), ent("Cai Lun", "Q229235", role="court official credited with the recipe"),
                       ent("Dunhuang", "Q319114", role="early paper find")])
@@ -74,17 +83,17 @@ def build() -> dict:
     st.state("r-china", active=True, state="new", area=hull(LUOYANG, DUNHUANG, (121.0, 37.2), (104.0, 30.5), km=80))
     st.put("paper", at=list(LUOYANG))
 
-    st.step("east-asia", "Vietnam, Korea and Japan", "3rd to early 7th century", """Within a few centuries paper spread from China to its neighbours. The sources say it reached Vietnam in the 3rd century, Korea in the 4th and Japan in the 5th. Korean paper became famous for its glossy white surface and was sent to China as tribute. The Koreans may have taken paper to Japan as early as the 5th century, but the monk Damjing's journey to Japan in 610 is often given as the official start of papermaking there. The path drawn through Shandong and the Korean peninsula is a reconstruction, as is the arrow, since the sources name countries and not roads.""",
+    st.step("east-asia", "Vietnam, Korea and Japan", "3rd to early 7th century", """Within a few centuries paper spread from China to its neighbours. It reached Vietnam in the 3rd century, Korea in the 4th and Japan in the 5th. Korean paper became famous for its glossy white surface and was sent to China as tribute. The Koreans may have taken paper to Japan as early as the 5th century, but the monk Damjing's journey to Japan in 610 is often given as the official start of papermaking there. The route through Shandong and the Korean peninsula is a reconstruction: only the countries are recorded, not the roads.""",
             date=when(201, end=(610, 12)), camera={"center": [118.0, 33.0], "zoom": 4.2},
             entities=[])
     st.state("r-east", active=True, line=chain(E1, E2, E3))
     st.state("hanoi", active=True)
     st.state("seoul", active=True)
     st.state("nara", active=True)
-    st.put("east", start=list(LUOYANG), at=list(NARA), move="spread", via=[(121.0, 37.2), SEOUL, (129.0, 35.2), (133.5, 34.0)])
+    st.put("east", start=list(LUOYANG), at=list(NARA), move="spread", via=E1[1:] + E2[1:] + E3[1:-1])
     conj(st)
 
-    st.step("silk-road", "Along the Silk Road to Gilgit", "6th to 7th century", """Westward, paper followed the oases. It was in use at Dunhuang by 150, at Loulan by 200 and at Turpan by 399, and papermaking is recorded at Gilgit in the Karakoram by the 6th century. In India paper use appears in the second half of the 7th, mentioned by Chinese Buddhist pilgrims and some Indian Buddhists. A second road from China through Tibet and Nepal is thought likely around the mid-7th century, when Buddhist monks could travel freely across the Tibetan Empire. Which way paper really went is not settled. The map shows the caravan reaching Dunhuang and a branch to Gilgit by the southern Taklamakan roads, both as reconstructions.""",
+    st.step("silk-road", "Along the Silk Road to Gilgit", "6th to 7th century", """Westward, paper followed the oases. It was in use at Dunhuang by 150, at Loulan by 200 and at Turpan by 399, and papermaking is recorded at Gilgit in the Karakoram by the 6th century. In India paper use appears in the second half of the 7th, mentioned by Chinese Buddhist pilgrims and some Indian Buddhists. A second road from China through Tibet and Nepal is thought likely around the mid-7th century, when Buddhist monks could travel freely across the Tibetan Empire. Which way paper really went is not settled. The caravan road to Dunhuang and the branch to Gilgit by the southern Taklamakan roads are both reconstructions.""",
             date=when(501, end=(700, 12)), camera={"center": [88.0, 38.0], "zoom": 3.8},
             entities=[ent("Tibetan Empire", "Q2431480", role="empire of the proposed road to India"), ent("Dunhuang", "Q319114", role="oasis on the road west")])
     st.hide("east")
@@ -120,7 +129,7 @@ def build() -> dict:
     st.put("paper", at=list(BAGHDAD), move="spread", via=I1[1:-1])
     conj(st)
 
-    st.step("egypt", "Damascus, Cairo and the markets", "about 900 to 1035", """By about 900 paper was being made in Egypt, and it was also made in Syria, at Damascus and Aleppo. Cairo was founded in 969 and became the Fatimid capital in 973; in 1035 the Persian traveller Nasir Khusraw saw its shopkeepers wrap vegetables, spices and hardware in paper for customers. Samarkand kept its name for quality, and some Egyptian ministers still ordered their paper from there. By 981 paper had reached Armenian and Georgian monasteries in the Caucasus. From the First Crusade of 1096 wars interrupted papermaking at Damascus, while Egypt went on with thicker paper and Iran became the centre of thinner paper. Cairo is placed by the modern city, not by the earlier Fustat.""",
+    st.step("egypt", "Damascus, Cairo and the markets", "about 900 to 1035", """By about 900 paper was being made in Egypt, and it was also made in Syria, at Damascus and Aleppo. Cairo was founded in 969 and became the Fatimid capital in 973; in 1035 the Persian traveller Nasir Khusraw saw its shopkeepers wrap vegetables, spices and hardware in paper for customers. Samarkand kept its name for quality, and some Egyptian ministers still ordered their paper from there. By 981 paper had reached Armenian and Georgian monasteries in the Caucasus. From the First Crusade of 1096 wars interrupted papermaking at Damascus, while Egypt went on with thicker paper and Iran became the centre of thinner paper. Cairo's location is approximated by the modern city, not the earlier Fustat.""",
             date=when(900, end=(1035, 12)), camera={"center": [38.0, 33.0], "zoom": 4.6},
             entities=[ent("Fatimid Caliphate", "Q160307", role="caliphate with its capital at Cairo from 973"), ent("Cairo", "Q85", role="city whose markets wrapped goods in paper")])
     st.state("r-isl2", active=True, line=chain(I2))
@@ -142,7 +151,7 @@ def build() -> dict:
     st.put("paper", at=list(TOLEDO), move="spread", via=I3[1:] + I4[:-1])
     conj(st)
 
-    st.step("india", "Kashmir, Sind and Hindustan", "1089 to 1289", """In the east the road of paper turned south. The oldest Sanskrit paper manuscript, a Shatapatha Brahmana, was found in Kashmir and dated 1089, and Jain scribes in Gujarat used paper from around the 12th century, though palm leaf and birch bark stayed the preferred writing surfaces. Arabic fragments from the ruins of Mansura, destroyed about 1030, confirm paper in Sind. Amir Khusrau of the Delhi Sultanate mentions papermaking in 1289. Bark paper in Bengal, praised by Ma Huan in the 15th century, suggests a second route from China through Tibet and Nepal. The arrow from Gilgit is a reconstruction of one possible path.""",
+    st.step("india", "Kashmir, Sind and Hindustan", "1089 to 1289", """In the east the road of paper turned south. The oldest Sanskrit paper manuscript, a Shatapatha Brahmana, was found in Kashmir and dated 1089, and Jain scribes in Gujarat used paper from around the 12th century, though palm leaf and birch bark stayed the preferred writing surfaces. Arabic fragments from the ruins of Mansura, destroyed about 1030, confirm paper in Sind. Amir Khusrau of the Delhi Sultanate mentions papermaking in 1289. Bark paper in Bengal, praised by Ma Huan in the 15th century, suggests a second route from China through Tibet and Nepal. The route from Gilgit is a reconstruction of one possible path.""",
             date=when(1089, end=(1289, 12)), camera={"center": [74.0, 31.0], "zoom": 4.6},
             entities=[ent("Amir Khusrau", "Q207817", role="mentions papermaking, 1289"), ent("Delhi Sultanate", "Q229411", role="the sultanate of Amir Khusrau")])
     st.state("r-south", line=chain(S2, SOUTH2))
@@ -153,7 +162,7 @@ def build() -> dict:
     st.put("south", start=list(GILGIT), at=list(DELHI), move="spread", via=SOUTH2[1:-1])
     conj(st)
 
-    st.step("italy", "The Italian towns", "13th century", """In the 1200s papermaking reached Italy: mills were set up at Amalfi, Fabriano and Treviso, and in other Italian towns by 1340. The craftsmen of Fabriano added stamping hammers driven by waterwheels adapted from fulling mills, sizing with glue boiled from scraps of animal skin, and watermarks made with metal wires on the mould. Their paper could compete with parchment, and as papermaking centres multiplied in late 13th-century Italy the price of paper fell to a sixth of that of parchment. One account says Arab prisoners settled at Borgo Saraceno, in the province of Ferrara, taught the Fabriano artisans. The sea route from Xàtiva is a guess; the sources do not give the road.""",
+    st.step("italy", "The Italian towns", "13th century", """In the 1200s papermaking reached Italy: mills were set up at Amalfi, Fabriano and Treviso, and in other Italian towns by 1340. The craftsmen of Fabriano added stamping hammers driven by waterwheels adapted from fulling mills, sizing with glue boiled from scraps of animal skin, and watermarks made with metal wires on the mould. Their paper could compete with parchment, and as papermaking centres multiplied in late 13th-century Italy the price of paper fell to a sixth of that of parchment. One account says Arab prisoners settled at Borgo Saraceno, in the province of Ferrara, taught the Fabriano artisans. The sea route from Xàtiva is a guess; no route is recorded.""",
             date=when(1201, end=(1340, 12)), camera={"center": [10.0, 41.5], "zoom": 4.8},
             entities=[])
     st.state("r-sea", active=True, line=sea_chain(SEA))
@@ -172,7 +181,7 @@ def build() -> dict:
     st.state("xativa", active=True, state="new")
     st.note(XATIVA, "Royal paper mill decreed, 1282", "event")
 
-    st.step("north", "Troyes, Holland and Nuremberg", "1340 to 1390", """From the middle of the 1300s papermaking spread north of the Alps. Paper was being made at Troyes by 1348 and in Holland sometime around 1340 to 1350. In 1390 the merchant Ulman Stromer set up a mill at Nuremberg, which the source calls the first paper mill north of the Alps despite the earlier French and Dutch evidence; it was later drawn in the Nuremberg Chronicle. The timing met the woodcut prints, which moved from cloth to paper. The overland route through Lombardy, Lyon and the Rhine is reconstructed from the dated towns; the sources give no road.""",
+    st.step("north", "Troyes, Holland and Nuremberg", "1340 to 1390", """From the middle of the 1300s papermaking spread north of the Alps. Paper was being made at Troyes by 1348 and in Holland sometime around 1340 to 1350. In 1390 the merchant Ulman Stromer set up a mill at Nuremberg; it was later depicted in the Nuremberg Chronicle. The timing met the woodcut prints, which moved from cloth to paper. The overland route through Lombardy, Lyon and the Rhine is reconstructed from the dated towns; no road is recorded.""",
             date=when(1340, end=(1390, 12)), camera={"center": [8.0, 47.0], "zoom": 4.8},
             entities=[ent("Nuremberg", "Q2090", role="mill of Ulman Stromer, 1390")])
     st.state("r-north", active=True, line=chain(N1, N2))
@@ -182,7 +191,7 @@ def build() -> dict:
     st.put("paper", start=list(FABRIANO), at=list(NUREMBERG), move="spread", via=N1[1:] + N2[1:-1])
     conj(st)
 
-    st.step("europe-1500", "Paper across Europe", "1432 to 1500", """By the end of the story paper had become a general European material. There was a paper mill in Switzerland by 1432, and papermaking reached Austria by 1469 and Poland by 1491. John Tate set up the first English mill near Hertford about 1490, though the first commercially successful mill in Britain came only in 1588. Russia, Denmark and Sweden followed after 1500, outside this map. Rag paper stayed the norm until wood pulp came in 1843. The routes to Krakow and Hertford and the points for Austria and Poland are drawn only as plausible paths and places; the Swiss mill is not placed.""",
+    st.step("europe-1500", "Paper across Europe", "1432 to 1500", """By the end of the story paper had become a general European material. There was a paper mill in Switzerland by 1432, and papermaking reached Austria by 1469 and Poland by 1491. John Tate set up the first English mill near Hertford about 1490, though the first commercially successful mill in Britain came only in 1588. Russia, Denmark and Sweden followed after 1500, beyond this story. Rag paper stayed the norm until wood pulp came in 1843. The routes to Krakow and Hertford are only plausible paths, the sites used for Austria and Poland are only plausible places, and the town of the Swiss mill is not named.""",
             date=when(1432, end=(1500, 12)), camera={"center": [10.0, 49.0], "zoom": 4.2},
             entities=[ent("Nuremberg", "Q2090", role="mill of Ulman Stromer, 1390")])
     st.state("r-north", line=chain(N1, N2, NORTH))
@@ -247,9 +256,9 @@ def build() -> dict:
         title="Paper: from Luoyang to Europe, 105-1500", date_label="105-1500", year=105,
         period={"start": {"year": 105}, "end": {"year": 1500}},
         camera={"center": [60.0, 38.0], "zoom": 2.6},
-        intro="""Paper began in China. Archaeology shows paper-like sheets in the 2nd century BCE, but tradition gives the decisive recipe to Cai Lun, a Han court official, in 105 CE. It was cheap, light and easy to carry, and over the next 1,400 years it crossed Asia and the Mediterranean to Europe. It reached Vietnam, Korea and Japan, passed west through the oases to Samarkand, became a tool of the Abbasid state at Baghdad, and went on to Egypt, Syria, the Muslim towns of Spain and Morocco. In the 1200s Italian mills such as Fabriano added water-driven hammers and watermarks, and in the 1300s the craft reached France and Germany. The story follows the dated stages the sources give, and is honest where the roads between them are only guessed.""",
+        intro="""Paper began in China. Archaeology shows paper-like sheets in the 2nd century BCE, but tradition gives the decisive recipe to Cai Lun, a Han court official, in 105 CE. It was cheap, light and easy to carry, and over the next 1,400 years it crossed Asia and the Mediterranean to Europe. It reached Vietnam, Korea and Japan, passed west through the oases to Samarkand, became a tool of the Abbasid state at Baghdad, and went on to Egypt, Syria, the Muslim towns of Spain and Morocco. In the 1200s Italian mills such as Fabriano added water-driven hammers and watermarks, and in the 1300s the craft reached France and Germany. The story follows the dated stages of that spread; the roads between them are only guessed.""",
         outcome="By 1500 paper was made from China to England. In Europe it first coexisted with parchment and eventually replaced it, as it had replaced papyrus in the Islamic world.",
-        uncertainty="All routes, the shaded areas and the moving carrier units are reconstructions joining dated places. The Talas tale of Chinese prisoners founding Samarkand paper is disputed: Jonathan Bloom calls it unlikely and holds that paper was used at Samarkand decades before 751; the Panjakent texts and Du Huan's list of captive craftsmen also weigh against it. Dates for Vietnam, Korea, Japan, Gilgit and Fez are rough, and Fez is dated after Xàtiva. The Spain-to-Italy link and the Tibet route to India are unproven. One passage of the source dates water-powered pulp mills at Samarkand to the 8th century, but clear evidence of a water-powered paper mill begins only in 1282. The source dates Holland to about 1340-1350 but the Netherlands to 1586, and calls Nuremberg the first mill north of the Alps despite Troyes.",
+        uncertainty="All routes, and the areas and movements given for the spread of the craft, are reconstructions joining dated places. The Talas tale of Chinese prisoners founding Samarkand paper is disputed: Jonathan Bloom calls it unlikely and holds that paper was used at Samarkand decades before 751; the Panjakent texts and Du Huan's list of captive craftsmen also weigh against it. Dates for Vietnam, Korea, Japan, Gilgit and Fez are rough, and Fez is dated after Xàtiva. The Spain-to-Italy link and the Tibet route to India are unproven. One account dates water-powered pulp mills at Samarkand to the 8th century, but clear evidence of a water-powered paper mill begins only in 1282. Papermaking is dated in Holland to about 1340-1350 but in the Netherlands to 1586. One account also calls Ulman Stromer's Nuremberg mill of 1390 the first paper mill north of the Alps, though paper was being made at Troyes by 1348.",
         legend=[{"swatch": "#b45309", "label": "Route of the technique (reconstructed)", "style": "line"},
                 {"swatch": "#d97706", "label": "Area where paper was made (reconstructed)", "style": "fill"},
                 {"swatch": "#1d4ed8", "label": "Place with dated paper evidence", "style": "dot"}],

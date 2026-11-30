@@ -50,11 +50,16 @@ AJMER = (74.64, 26.45)
 CHIOE = (-73.9, -42.6)
 ANCON = (-77.166, -11.768)
 
-VOY1 = [CALLAO, (-82.0, 5.0), (-80.0, 9.0)]
-VOY2 = [(-80.0, 9.0), (-75.0, 15.0), (-65.0, 22.0), (-45.0, 33.0), (-20.0, 37.5), (-9.0, 36.5), SEVILLE]
+# Pacific leg offshore of Peru and Ecuador, east of the Azuero Peninsula into the Gulf of Panama;
+# overland across the isthmus (the text's "across Panama"); out of the Caribbean by the Mona Passage;
+# into Seville up the Guadalquivir.
+VOY1 = [CALLAO, (-80.0, -9.0), (-81.9, -5.0), (-81.4, -1.0), (-80.5, 5.0), (-79.6, 7.6), (-79.52, 8.98), (-79.5, 9.7)]
+VOY2 = [(-79.5, 9.7), (-68.4, 17.2), (-68.1, 18.9), (-45.0, 33.0), (-20.0, 37.5), (-9.0, 36.5), (-6.46, 36.8),
+        (-6.37, 36.81), (-6.1, 37.15), SEVILLE]
 LAND1 = [SEVILLE, MADRID, (-1.0, 43.0), PARIS]
 EU_LINE = chain(LAND1, [PARIS, ANTWERP, COLOGNE])
-IRISH_1719 = [DERRY, (-30.0, 52.0), (-55.0, 46.0), NEW_HAMPSHIRE]
+IRISH_1719 = [DERRY, (-7.05, 55.13), (-6.97, 55.2), (-6.88, 55.28), (-7.5, 55.6), (-30.0, 52.0), (-55.0, 46.0),
+              (-64.5, 42.6), (-70.6, 43.0), NEW_HAMPSHIRE]
 # 1588-1715: Iberia, France to the Rhineland and northern Italy, Ireland and England, joined on land
 EUROPE_1700 = merge_rings(hull(SEVILLE, MADRID, (-8.7, 42.2), (-1.0, 43.2), km=90),
                           hull((-1.0, 43.2), PARIS, ANTWERP, COLOGNE, STRASBOURG, MILAN, km=90),

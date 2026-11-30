@@ -13,7 +13,8 @@ from pipeline.map_stories.wide import chain, sea_chain, city, conj, hull, march,
 SANTIAGO = (-75.829, 20.022)
 TRINIDAD = (-79.967, 21.80)
 CAPE_SANANTONIO = (-84.95, 21.87)
-COZUMEL = (-86.92, 20.43)
+COZUMEL_N = (-86.95, 20.63)        # channel off the north end of Cozumel
+COZUMEL = (-86.99, 20.50)          # call at Cozumel: off the island's west shore (anchorage reconstructed)
 VERACRUZ_COAST = (-96.15, 19.20)
 VILLA_RICA = (-96.14, 19.19)       # Villa Rica at the landing beach, founded in Holy Week 1519 (approximate)
 COAST_N = (-96.34, 19.34)          # coast road waypoint between the landing and Cempoala
@@ -36,7 +37,7 @@ IZTAPALAPA = (-99.093, 19.359)
 COYOACAN = (-99.162, 19.350)
 XOCHIMILCO = (-99.105, 19.263)
 
-SEA1 = [SANTIAGO, (-77.8, 19.6), TRINIDAD, (-83.0, 21.2), CAPE_SANANTONIO, COZUMEL, (-86.6, 21.2), (-87.0, 21.8),
+SEA1 = [SANTIAGO, (-77.8, 19.6), TRINIDAD, (-83.0, 21.2), CAPE_SANANTONIO, COZUMEL_N, COZUMEL, (-86.6, 21.2), (-87.0, 21.8),
         (-90.0, 21.5), (-93.0, 19.3), (-95.0, 19.0), VERACRUZ_COAST]   # round Cabo Cruz, south of the Isla de la Juventud
 L_COAST = [VERACRUZ_COAST, COAST_N, CEMPOALA]
 L_TLAX = [CEMPOALA, JALAPA, PASS, ZAUTLA, TLAXCALA]
@@ -197,7 +198,7 @@ def build() -> dict:
     st.state("allied-ring", active=True, area=hull(TEXCOCO, XOCHIMILCO, TLACOPAN, (-99.15, 19.75), km=18))
     conj(st)
 
-    st.step("siege", "Siege of Tenochtitlan", "May–July 1521", """The siege began in May 1521 and ended in August; the article says eight months, but its own timeline gives about three. By 22 May Alvarado held Tacuba (Tlacopan), Olid Coyoacán and Sandoval Iztapalapa, each with 150 to 175 Spanish foot and some 8,000 Indigenous allies, while Cortés led the thirteen brigantines that won command of the lake, then camped with Olid's force. The besiegers cut the causeways and destroyed the aqueduct from Chapultepec. The Mexica under Cuauhtémoc rejected every offer of terms, and seventy Spanish prisoners were sacrificed at the altar of Huitzilopochtli.""",
+    st.step("siege", "Siege of Tenochtitlan", "May–July 1521", """The siege began in May 1521 and ended in August. By 22 May Alvarado held Tacuba (Tlacopan), Olid Coyoacán and Sandoval Iztapalapa, each with 150 to 175 Spanish foot and some 8,000 Indigenous allies, while Cortés led the thirteen brigantines that won command of the lake, then camped with Olid's force. The besiegers cut the causeways and destroyed the aqueduct from Chapultepec. The Mexica under Cuauhtémoc rejected every offer of terms, and seventy Spanish prisoners were sacrificed at the altar of Huitzilopochtli.""",
             date=when(1521, 5, end=(1521, 7)), camera={"center": [-99.1, 19.4], "zoom": 10.8},
             entities=[ent("Tenochtitlan", "Q13695", role="besieged capital"),
                       ent("Cuauhtémoc", "Q297050", role="defender of the city"),
@@ -250,7 +251,7 @@ def build() -> dict:
         camera={"center": [-97.5, 19.5], "zoom": 6.0},
         intro="""Between February 1519 and August 1521 Hernán Cortés led a small Spanish force, backed by tens of thousands of Indigenous allies, to the downfall of the Aztec Triple Alliance. He sailed from Cuba against orders, founded Villa Rica on the Gulf coast, gained the Totonacs, fought and then joined Tlaxcala, struck Cholula, and entered Tenochtitlan as Moctezuma's guest. A revolt drove the Spaniards out in the Noche Triste, but with Tlaxcalan help, ships built for the lake and a smallpox epidemic that hit the Mexica, Cortés besieged the island capital until it fell on 13 August 1521. The story follows the road from the Gulf coast to the lake capital, the retreat that nearly ended it, and the siege that did.""",
         outcome="Tenochtitlan fell on 13 August 1521; the Aztec state ended, and Mexico City and New Spain arose on its ruins.",
-        uncertainty="""The voyage from Cuba, every march line, the Tlacopan causeway point and all regions are reconstructed. Villa Rica is drawn at the landing beach where the Veracruz article puts its founding; the June move to a beach near Quiahuiztlan is not drawn. The conquest article's text dates the Noche Triste to 10 July and Otumba to 14 July; its timeline and the articles on both battles give 30 June–1 July and 7 July, used here. The article puts Cortés's return to the city both in late May and on 24 June, has the city rise after Alvarado's May attack while its timeline puts the uprising in late June, and calls the siege eight months long though its timeline gives about three. Its text dates the Tlaxcalan battles 2–5 September, its timeline from 31 August over 18 days. It starts the smallpox in September 1520, while its timeline gives mid-October to mid-December and says Cuitláhuac died on 4 December, perhaps of it. Losses at Cholula (3,000 or 30,000) and in the retreat (Cortés 154 Spaniards, Thoan Cano 1,170) differ by account, as do the accounts of Cholula and of Moctezuma's death. Unit positions during the siege are schematic.""",
+        uncertainty="""The voyage from Cuba, every march line, the Tlacopan causeway point and all regions are reconstructed. Villa Rica is placed, approximately, at its first site on the landing beach; the company's move in early June to a beach near Quiahuiztlan is not reconstructed. The Noche Triste is dated both to 10 July and to 30 June–1 July 1520, and Otumba both to 14 July and to 7 July; the earlier dates are followed. Cortés's return to the city is dated both to late May and to 24 June 1520. One account has the city rise after Alvarado's May attack, another puts the uprising in late June. The siege is said to have lasted eight months, but it is also dated from 10 May to 13 August 1521. The Tlaxcalan battles are dated both 2–5 September 1519 and from 31 August over 18 days. The smallpox is said both to have started in September 1520 and to have run from mid-October to mid-December, with Cuitláhuac dying on 4 December, perhaps of it. Losses at Cholula (3,000 or 30,000) and in the retreat (Cortés 154 Spaniards, Thoan Cano 1,170) differ by account, as do the accounts of Cholula and of Moctezuma's death. Unit positions during the siege are schematic.""",
         legend=[{"swatch": "#b91c1c", "label": "Cortés's march (reconstructed)", "style": "line"},
                 {"swatch": "#15803d", "label": "Tlaxcala and allies", "style": "fill"},
                 {"swatch": "#d97706", "label": "Aztec core", "style": "fill"}],

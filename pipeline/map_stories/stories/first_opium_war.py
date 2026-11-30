@@ -31,15 +31,21 @@ AMOY_ANCH = (118.15, 24.42)
 TIANJIN = (117.196, 39.084)
 TAKU = (117.85, 38.95)
 
-A = [SINGAPORE, (107.0, 6.0), (111.0, 12.0), (114.0, 20.5), HK_ANCH, (116.5, 22.1), (118.5, 22.6), (120.5, 25.0), (122.4, 29.2), DH_HARB]
+A = [SINGAPORE, (104.0, 1.22), (104.5, 1.3), (107.0, 6.0), (111.0, 12.0), (114.0, 20.5), HK_ANCH, (116.5, 22.1), (118.5, 22.6), (120.5, 25.0), (122.4, 29.2), DH_HARB]
 B = [DH_HARB, (122.4, 28.5), (121.2, 26.3), (119.5, 24.0), (116.5, 22.1), (115.0, 21.8), HK_ANCH]
-N = [DH_HARB, (123.0, 31.5), (123.0, 35.0), (123.3, 37.6), (121.2, 38.2), (120.0, 38.9), (118.2, 38.7), TAKU]
-C = [HK_ANCH, (114.0, 22.4), (113.72, 22.65), CHUENPI, (113.62, 22.86), (113.5, 22.98), WHAMPOA, (113.32, 23.09), FACTORIES]
+N = [DH_HARB, (122.2, 29.9), (122.3, 29.83), (122.5, 29.85), (122.6, 30.3), (123.0, 31.5), (123.0, 35.0), (123.3, 37.6), (121.2, 38.2), (120.0, 38.9), (118.2, 38.7), TAKU]
+# Round Lantau to the Bogue, then up the Pearl River channel past Humen to Whampoa and the factories.
+C1 = [HK_ANCH, (114.1, 22.13), (113.9, 22.14), (113.82, 22.17), (113.78, 22.3), (113.76, 22.5), (113.72, 22.65)]
+RIV = [(113.65, 22.74), (113.64, 22.79), (113.6, 22.86), (113.57, 22.93), (113.54, 22.98), (113.51, 23.03), (113.48, 23.062)]
+C = C1 + RIV + [WHAMPOA, (113.32, 23.09), FACTORIES]
 D = [HK_ANCH, (116.5, 22.1), (118.0, 23.5), AMOY_ANCH]
-E = [AMOY_ANCH, (119.8, 24.5), (121.2, 26.3), (122.4, 28.5), DH_HARB, ZHENHAI]
+E = [AMOY_ANCH, (118.2, 24.35), (118.6, 24.33), (119.8, 24.5), (121.2, 26.3), (122.4, 28.5), DH_HARB, ZHENHAI]
 G = [ZHENHAI, (121.7, 30.35), (121.3, 30.45), ZHAPU]
-H = [ZHAPU, (121.4, 30.45), (122.0, 30.75), (122.2, 31.2), (121.85, 31.45), (121.6, 31.43)]
-I = [(121.6, 31.43), (121.0, 31.85), (120.4, 32.0), (119.9, 32.15), (119.5, 32.24)]
+H = [ZHAPU, (121.4, 30.45), (122.0, 30.75), (122.2, 31.2), (121.95, 31.3), (121.75, 31.31), (121.66, 31.36), (121.6, 31.40)]
+# Up the Yangtze channel: past Nantong, under Jiangyin, east and north of Yangzhong island, to Jiaoshan below Zhenjiang.
+I = [(121.6, 31.40), (121.0, 31.785), (120.9, 31.85), (120.8, 31.95), (120.7, 32.02), (120.6, 32.012), (120.55, 32.035), (120.5, 32.045), (120.45, 32.025),
+     (120.35, 31.99), (120.25, 31.93), (120.15, 31.925), (120.05, 31.955), (119.95, 32.04), (119.9, 32.14), (119.85, 32.25),
+     (119.78, 32.305), (119.7, 32.28), (119.65, 32.21), (119.5, 32.24)]
 J = [(119.5, 32.24), (119.0, 32.2), (118.74, 32.10)]
 # The British-held reach of the Yangtze: a 10 km band along the river line, not the land between.
 RIVER_I = [WUSONG] + I
@@ -80,7 +86,7 @@ def build() -> dict:
                   ent("Charles Elliot", "Q184780", role="tried the sailors and sent boats to Kowloon"),
                   ent("Lin Zexu", "Q184999", role="issued the embargo"),
                   ent(*QING, show=True), ent(*UK, show=True)])
-    st.put("traders", move="sail", via=[HUMEN, (113.72, 22.5), MACAU[:1] + (22.1,)], at=list(HK_ANCH))
+    st.put("traders", move="sail", via=[(113.32, 23.09), WHAMPOA] + RIV[::-1] + [(113.66, 22.72), (113.72, 22.5), (113.62, 22.1)], at=list(HK_ANCH))
     st.put("brit", start=list(HK_ANCH), at=[114.175, 22.29])
     conj(st)
     st.state("kowloonsite", active=True, state="contested")
@@ -96,8 +102,8 @@ def build() -> dict:
                   ent("Guan Tianpei", "Q1935221", role="Qing admiral"), ent("Charles Elliot", "Q184780", role="British Superintendent"),
                   ent(*QING, show=True), ent(*UK, show=True)])
     st.put("qingnavy", at=[113.72, 22.72])
-    st.put("brit", at=[113.74, 22.68], move="sail", via=[(114.0, 22.35)])
-    st.put("traders", at=[113.80, 22.64], move="sail", via=[(114.0, 22.3)])
+    st.put("brit", at=[113.74, 22.68], move="sail", via=[(114.12, 22.285), (114.07, 22.21)] + C1[2:-1])
+    st.put("traders", at=[113.76, 22.62], move="sail", via=C1[1:-1])
     conj(st)
 
     st.step("zhoushan", "The expedition takes Zhoushan", "June–July 1840", """The British had spent months pulling an expedition together:
@@ -148,7 +154,7 @@ def build() -> dict:
     st.hide("britn")
     st.hide("troops")
     st.put("qingnavy", at=[113.69, 22.73], state="destroyed")
-    st.put("brit", at=[113.72, 22.70], move="sail", via=C[1:3])
+    st.put("brit", at=[113.72, 22.70], move="sail", via=C1[1:])
     conj(st)
     st.state("chuenpisite", active=True, state="captured", held_by="gb")
     st.state("hongkong", active=True, state="captured", held_by="gb")
@@ -165,7 +171,7 @@ def build() -> dict:
                   ent("Yang Fang", "Q11102074", role="Qing general"), ent("Guangzhou", "Q16572", role="city threatened"),
                   ent(*QING, show=True), ent(*UK, show=True)])
     st.hide("qingnavy")
-    st.put("brit", at=list(WHAMPOA), move="sail", via=C[3:-2])
+    st.put("brit", at=list(WHAMPOA), move="sail", via=RIV)
     st.put("troops", start=list(DINGHAI), at=list(FACTORIES), move="sail", via=B[1:] + C[1:-1])
     st.put("qings", at=[113.27, 23.22])
     conj(st)
@@ -199,7 +205,7 @@ def build() -> dict:
                   ent(*QING, show=True), ent(*UK, show=True)])
     st.hide("qings")
     st.put("brit", start=list(HK_ANCH), at=list(AMOY_ANCH), move="sail", via=D[1:-1])
-    st.put("troops", start=list(HK_ANCH), at=list(XIAMEN), move="sail", via=D[1:-1])
+    st.put("troops", start=list(HK_ANCH), at=list(XIAMEN), move="sail", via=D[1:])
     conj(st)
     st.state("route2", active=True, line=chain(D))
     st.state("xiamen", active=True, state="captured", held_by="gb")
@@ -261,7 +267,7 @@ def build() -> dict:
         date=when(1842, 6), camera={"center": [121.5, 31.2], "zoom": 8.8},
         entities=[ent("Battle of Woosung", "Q4087474", role="16 June 1842"), ent("Chen Huacheng", "Q30532845", role="Qing admiral, killed"),
                   ent("Shanghai", "Q8686", role="city occupied"), ent(*QING, show=True), ent(*UK, show=True)])
-    st.put("brit", at=[121.6, 31.43], move="sail", via=H[1:-1])
+    st.put("brit", at=[121.6, 31.40], move="sail", via=H[1:-1])
     st.put("troops", at=list(WUSONG), move="sail", via=H[1:])
     conj(st)
     st.put("troops", at=list(SHANGHAI), move="advance")
@@ -313,7 +319,7 @@ def build() -> dict:
         city("shanghai", SHANGHAI, "Shanghai", name="Shanghai", qid="Q8686", kind="port"),
         city("nanjing", NANJING, "Nanjing", name="Nanjing", qid="Q16666", kind="city"),
         city("tianjin", TIANJIN, "Tianjin", name="Tianjin", qid="Q11736", kind="city"),
-        city("singapore", SINGAPORE, "Singapore", name="Singapore", qid="Q334", kind="port"),
+        city("singapore", SINGAPORE, "Singapore", name="Singapore", kind="port"),
         site("kowloonsite", KOWLOON, "Battle of Kowloon, 1839", "Battle of Kowloon", "Q4871489"),
         site("chuenpisite", CHUENPI, "Second Battle of Chuenpi, 1841", "Second Battle of Chuenpee", "Q7443080"),
         site("chapusite", (121.096, 30.606), "Battle of Chapu, 1842", "Battle of Chapoo", "Q4870711"),

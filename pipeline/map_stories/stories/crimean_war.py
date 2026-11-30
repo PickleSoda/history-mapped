@@ -185,7 +185,8 @@ def build() -> dict:
         To open another front and cut Russian supplies to Sevastopol, 60 ships carrying 7,000 French, 5,000 Ottoman and 3,000 British troops set off for Kerch on 24 May 1855, and the landings succeeded. Anglo-French warships passed the Kerch Strait and struck at Russian posts along the Sea of Azov. At Taganrog, the main hub near Rostov, the governor refused to surrender; the town was shelled and a landing was thrown back by Don Cossacks. A gunboat grounded there in July was captured and blown up, and the squadron left the gulf on 2 September.""",
             date=when(1855, 5, end=(1855, 9)), camera={"center": [36.5, 45.8], "zoom": 6.0},
             entities=[ent(*UK, show=True), ent(*FR, show=True)])
-    st.put("az-squadron", start=list(KAMIESCH), at=[36.6, 45.3], move="sail", via=[(34.0, 44.3), (35.4, 44.7)])
+    st.put("az-squadron", start=list(KAMIESCH), at=[36.6, 45.3], move="sail",
+           via=[(34.0, 44.3), (35.4, 44.7), (36.45, 44.95), (36.54, 45.15)])  # round Cape Takil into the Kerch Strait
     conj(st)
     st.state("kerch", active=True)
     st.state("taganrog", active=True)
@@ -206,7 +207,8 @@ def build() -> dict:
         In August 1855 the Allied Baltic fleet bombarded Sveaborg for two days with more than 1,000 guns, firing over 20,000 shells, but did not defeat the Russian batteries. A great flotilla of more than 350 gunboats and mortar vessels, the Great Armament, was built for 1856 but never struck. In the Black Sea, the Allies attacked Kinburn in the Dnieper estuary on 17 October, in the first use of ironclad ships in naval warfare.""",
             date=when(1855, 8, end=(1855, 10)), camera={"center": [27.0, 53.0], "zoom": 3.6},
             entities=[ent(*UK, show=True), ent(*FR, show=True)])
-    st.put("bal-fleet", at=list(SVEABORG), move="sail", via=[(21.5, 59.8)])
+    st.put("bal-fleet", at=list(SVEABORG), move="sail",
+           via=[(21.5, 59.8), (23.0, 59.68), (24.4, 59.87), (24.95, 60.08)])  # south of Hanko and Porkkala
     conj(st)
     st.put("al-fleet", start=[33.45, 45.05], at=[31.7, 46.45], move="sail", via=[(32.6, 45.4), (32.0, 45.6)])
     conj(st)

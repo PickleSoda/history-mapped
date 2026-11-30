@@ -49,18 +49,24 @@ POLISH_PROV = (18.80, 53.70)         # Polish provinces annexed by Prussia (Roya
 SAN_SALVADOR = (-89.22, 13.70)
 
 # ── route segments ──
-INDIA = [(-9.5, 38.5), (-14.5, 32.0), (-22.0, 12.0), (-17.0, -10.0), (-4.0, -30.0), (18.5, -35.5), (33.0, -30.0),
-         (43.0, -15.0), (50.0, -4.0), (62.0, 9.0), (73.5, 15.4)]
-JAPAN = [(73.5, 15.4), (76.0, 8.0), (80.5, 5.5), (90.0, 6.0), (98.0, 5.5), (101.2, 2.8), (102.0, 2.0), (104.5, 1.2),
+INDIA = [(-9.5, 38.5), (-14.5, 32.0), (-22.0, 12.0), (-17.0, -10.0), (-4.0, -30.0), (18.5, -35.5), (21.0, -35.3),
+         (26.0, -34.6), (30.0, -32.6), (33.0, -30.0), (43.0, -15.0), (50.0, -4.0), (62.0, 9.0), (73.5, 15.4)]
+JAPAN = [(73.5, 15.4), (76.0, 8.0), (80.5, 5.5), (90.0, 6.0), (98.0, 5.5), (101.2, 2.8), (102.0, 2.0), (102.9, 1.6), (103.45, 1.2),
+         (103.8, 1.2), (104.1, 1.27), (104.5, 1.33),
          (108.0, 6.0), (113.0, 15.0), (120.0, 21.0), (125.0, 27.0), (129.0, 30.5), (130.6, 31.3)]
-SHANG = [(73.5, 15.4), (76.0, 8.0), (80.5, 5.5), (90.0, 6.0), (98.0, 5.5), (101.2, 2.8), (102.0, 2.0), (104.5, 1.2),
+SHANG = [(73.5, 15.4), (76.0, 8.0), (80.5, 5.5), (90.0, 6.0), (98.0, 5.5), (101.2, 2.8), (102.0, 2.0), (102.9, 1.6), (103.45, 1.2),
+         (103.8, 1.2), (104.1, 1.27), (104.5, 1.33),
          (108.0, 6.0), (110.5, 12.0), (112.5, 18.0), (112.9, 21.4)]
 BRAZIL = [(-9.5, 38.5), (-14.5, 32.0), (-20.0, 15.0), (-27.0, 0.0), (-33.0, -8.0), (-38.4, -13.05)]
-NEWSPAIN = [(-6.4, 36.4), (-15.0, 30.0), (-40.0, 22.0), (-60.0, 15.5), (-75.7, 10.5)]
-CANADA = [(0.0, 49.6), (-5.0, 48.8), (-30.0, 46.5), (-50.0, 44.0), (-57.0, 45.5), (-59.8, 47.4), (-64.5, 49.0),
-          (-67.5, 49.3)]
+NEWSPAIN = [(-6.4, 36.4), (-15.0, 30.0), (-40.0, 22.0), (-60.0, 15.5), (-61.5, 15.0), (-70.5, 13.3), (-73.0, 12.1),
+            (-74.6, 11.4), (-75.2, 11.1), (-75.7, 10.5)]
+CANADA = [(0.0, 49.6), (-1.2, 49.85), (-2.2, 49.9), (-5.0, 48.8), (-30.0, 46.5), (-50.0, 44.0), (-57.0, 45.5),
+          (-59.8, 47.4), (-63.9, 49.05), (-65.0, 49.45), (-66.5, 49.45), (-67.5, 49.05)]
+# up the St Lawrence estuary to Quebec, then the inland route to Huronia
+STLAW = [(-67.5, 49.05), (-68.5, 48.65), (-69.35, 48.15), (-69.9, 47.7), (-70.4, 47.25), (-70.75, 46.95), (-70.95, 46.865),
+         (-71.12, 46.825), QUEBEC, (-75.5, 45.5), STE_MARIE]
 AMAZON = [QUITO, (-77.8, -0.9), (-75.5, -1.1), (-73.4, -3.4), (-70.0, -4.2), (-64.0, -3.4), (-60.0, -3.1),
-          (-54.7, -2.4), (-52.0, -1.9), BELEM]
+          (-54.7, -2.4), (-52.0, -1.9), (-50.5, -1.75), (-49.8, -1.9), (-49.1, -1.68), BELEM]
 TIBET1 = [AGRA, DELHI, (78.2, 29.9), (79.49, 30.74), MANA_PASS, TSAPARANG]
 TIBET2 = [BEIJING, (108.0, 36.0), (101.8, 36.6), (96.0, 33.0), LHASA]
 CHINA = [MACAU, (112.5, 23.1), (115.9, 28.7), (118.8, 32.0), BEIJING]
@@ -183,7 +189,8 @@ def build() -> dict:
     solo(st, "andes")
     st.state("newspain-route", active=True, line=sea_chain(NEWSPAIN))
     st.put("andes", start=list(CADIZ), at=list(LIMA), move="sail",
-           via=NEWSPAIN[1:] + [(-79.8, 9.3), (-79.9, 4.0), (-81.0, -3.0), (-78.5, -9.0)])
+           via=NEWSPAIN[1:] + [(-79.8, 9.3), (-79.9, 4.0), (-81.2, -1.0), (-81.6, -3.0), (-81.7, -4.7), (-81.4, -6.0),
+                                (-79.3, -8.3), (-78.8, -9.2), (-78.4, -10.2), (-77.8, -11.2)])
     conj(st)
 
     st.step("china", "Macau, Manila and the scholars of Beijing", "1580-1601",
@@ -267,10 +274,10 @@ def build() -> dict:
     solo(st, "canada")
     st.state("quebec", active=True)
     st.state("ste-marie", active=True)
-    st.state("canada-route", active=True, line=sea_chain(CANADA) + chain([(-67.5, 49.3), (-69.5, 48.0), QUEBEC, (-75.5, 45.5), STE_MARIE]))
+    st.state("canada-route", active=True, line=sea_chain(CANADA) + chain(STLAW))
     st.state("huronia", active=True)
     st.put("canada", start=list(LE_HAVRE), at=list(STE_MARIE), move="sail",
-           via=CANADA[1:] + [(-69.5, 48.0), QUEBEC, (-75.5, 45.5)])
+           via=CANADA[1:] + STLAW[1:-1])
     conj(st)
 
     st.step("guayra-exodus", "The Guayra exodus and the peak of the reductions", "1631-1732",
@@ -372,10 +379,10 @@ def build() -> dict:
         city("venice", VENICE, "Venice", name="Venice", qid="Q641"),
         city("rome", ROME, "Rome", name="Rome", qid="Q220"),
         city("lisbon", LISBON, "Lisbon", name="Lisbon", qid="Q597", kind="port"),
-        city("goa", GOA, "Goa", name="Goa", qid="Q1171", kind="port"),
+        city("goa", GOA, "Goa", name="Goa", qid="Q553907", kind="port"),
         city("kagoshima", KAGOSHIMA, "Kagoshima", name="Kagoshima", kind="port"),
         site("shangchuan", SHANGCHUAN, "Shangchuan Island (Xavier's death, 1552)", "Shangchuan Island", None),
-        city("macau", MACAU, "Macau", name="Macau", qid="Q14773", kind="port"),
+        city("macau", MACAU, "Macau", name="Macau", qid="Q3916279", kind="port"),
         city("beijing", BEIJING, "Beijing", name="Beijing", qid="Q956"),
         city("nagasaki", NAGASAKI, "Nagasaki", name="Nagasaki", kind="port"),
         city("manila", MANILA, "Manila", name="Manila", qid="Q1461", kind="port"),
@@ -410,7 +417,7 @@ def build() -> dict:
         march("amazon-route", "Quito to Para, 1639", chain(AMAZON), route_kind="voyage"),
         march("tibet-route-a", "Agra to Tsaparang, 1624", chain(TIBET1), route_kind="road"),
         march("tibet-route-b", "Beijing to Lhasa, 1661", chain(TIBET2), route_kind="road"),
-        march("canada-route", "To New France", sea_chain(CANADA) + chain([(-67.5, 49.3), (-69.5, 48.0), QUEBEC, (-75.5, 45.5), STE_MARIE]), route_kind="voyage"),
+        march("canada-route", "To New France", sea_chain(CANADA) + chain(STLAW), route_kind="voyage"),
         march("guayra-trek", "Guayra exodus, 1631", chain(GUAYRA_TREK), route_kind="migration"),
         region("brazil-reach", "spread", "Early Jesuit Brazil", hull(SAO_PAULO, RIO, (-46.0, -23.0), km=45),
                side="society", conjectural=True),

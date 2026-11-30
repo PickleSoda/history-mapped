@@ -85,7 +85,9 @@ def build() -> dict:
     st = Story()
 
     # 1 ── Pearl Harbor
-    L_PEARL = [(141.0, 42.0), (170.0, 41.0), (-175.0, 36.0), (-165.0, 27.0), (-158.0, 22.5)]
+    # Kido Butai departed Hitokappu Bay on Etorofu in the Kuril Islands (Pearl Harbor article); the start is placed
+    # off Etorofu's Pacific coast from the coastline data, not from a stored point.
+    L_PEARL = [(147.72, 44.96), (170.0, 41.0), (-175.0, 36.0), (-165.0, 27.0), (-158.0, 22.5)]
     st.step("pearl-harbor", "Strike on Pearl Harbor", "7 December 1941",
             """In the early hours of 7 December 1941, Hawaiian time, Japanese carrier aircraft hit the US Pacific Fleet's anchorage at Pearl Harbor. Eight American battleships were put out of action, 188 aircraft were destroyed and 2,403 Americans died. Tokyo hoped the shock would push Washington towards a negotiated settlement. It did the opposite: opposition to war in the United States vanished, and on 8 December the United States, Britain, Canada and the Netherlands declared war on Japan, with Australia following the next day. The three American carriers were at sea, and vital naval infrastructure, the submarine base and the signals intelligence units were unscathed.""",
             date=when(1941, 12), camera={"center": [175.0, 28.0], "zoom": 2.6},
@@ -220,7 +222,10 @@ def build() -> dict:
     st.put("us-gc", start=list(L_GC[0]), at=list(HENDERSON), move="landing", via=L_GC[1:-1])
     conj(st)
     st.put("jp-gc", start=list(RABAUL), at=[159.7, -9.05], move="sail",
-           via=[(153.3, -4.8), (155.6, -5.4), (156.2, -6.66), (157.4, -7.7), (158.6, -8.35)])
+           # Savo Island article: rendezvous near Cape St George, north of Buka, down Bougainville's east coast
+           # (pause east of Kieta), south through Bougainville Strait, then down the Slot.
+           via=[(152.45, -4.45), (152.75, -5.05), (153.8, -5.0), (154.7, -4.85), (155.35, -5.4), (155.95, -6.2),
+                (156.2, -6.75), (156.9, -7.45), (157.4, -7.7), (158.6, -8.35)])
     conj(st)
 
     # 9 ── Cartwheel / New Guinea

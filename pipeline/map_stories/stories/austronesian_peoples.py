@@ -37,7 +37,8 @@ MARQUESAS = (-139.5, -9.0)
 HAWAII = (-155.5, 19.6)
 MANGAREVA = (-134.9, -23.1)
 NZ = (173.9, -35.2)
-SRILANKA = (80.5, 6.0)
+SRILANKA = (80.5, 5.75)         # off the south coast of Sri Lanka
+SUMATRA_W = (98.6, 1.7)         # west coast of Sumatra near Sibolga
 KENYA = (40.15, -3.2)           # coast near Malindi
 MAD_N = (49.3, -13.5)
 
@@ -54,8 +55,8 @@ L_PALAU = [MINDANAO, (130.0, 7.5), PALAU, (138.1, 9.5)]
 L_LAPITA1 = [MINDANAO, (126.5, 4.0), HALMAHERA, (131.5, 0.4), (135.8, -0.4), (138.5, -1.3), (140.5, -2.0),
              (142.5, -2.8), (145.5, -3.6), BISMARCK, (155.0, -6.5), SOLOMON]
 L_LAPITA2 = [SOLOMON, (164.0, -13.0), VANUATU, (173.0, -17.5), FIJI, (-177.0, -19.0), TONGA, (-173.0, -17.0), SAMOA]
-# past Cape Guardafui and down the Somali coast, offshore
-L_AFRICA = [SUMATRA, (90.0, 4.0), SRILANKA, (65.0, 8.0), (52.5, 11.0), (50.0, 6.0), (47.0, 1.5), (42.5, -1.8), KENYA]
+# from Sumatra's west coast, north of Nias, past Cape Guardafui and down the Somali coast, offshore
+L_AFRICA = [SUMATRA_W, (97.6, 1.75), (95.5, 2.0), (90.0, 4.0), SRILANKA, (65.0, 8.0), (52.5, 11.0), (50.0, 6.0), (47.0, 1.5), (42.5, -1.8), KENYA]
 L_MAD = [KENYA, (45.0, -8.0), MAD_N]
 L_CENTRAL = [SAMOA, (-166.0, -18.0), COOK, (-154.0, -20.0), TAHITI, (-144.0, -13.0), MARQUESAS]
 L_HAWAII = [MARQUESAS, (-148.0, 2.0), (-152.0, 11.0), HAWAII]
@@ -71,7 +72,7 @@ def build() -> dict:
 
     st.step("taiwan", "A homeland on Taiwan", "about 3000 BC", """The Austronesian languages fan out from a single starting point, the island of Taiwan, where farming communities growing rice and millet, making pottery and building boats lived by about 3000 BC. Their ancestors are traced to Neolithic coastal China. Beyond them lay islands settled tens of thousands of years earlier by Paleolithic peoples, some of whom had crossed open water into Sahul; stone tools on Salibabu, reached across at least 100 km of sea some 32,000 to 35,000 years ago, may record the longest such voyage known. A minority of scholars instead place the homeland in drowned Sundaland; this story follows the mainstream out-of-Taiwan reading.""",
             date=when(-3000, end=(-2300,)), camera={"center": [121.0, 18.0], "zoom": 4.2},
-            entities=ents(ent("Taiwan", "Q865", role="the homeland island")))
+            entities=ents())
     st.state("taiwan", active=True)
     st.put("amain", at=list(TAIWAN))
 
@@ -107,8 +108,7 @@ def build() -> dict:
     st.step("lapita", "Lapita sailors enter Melanesia", "about 1200 BC", """The other great branch is the Lapita culture, known for its dentate-stamped pottery. Its people are believed to come from the Philippines, and by about 1200 BC they have spread into the Bismarck Archipelago off northern New Guinea and down the Solomon chain, settling beaches and small offshore islets while the New Guinea interior stays in other hands. They keep pigs, dogs and chickens and grow taro, yams and breadfruit. Their route is debated: by eastern Indonesia and the New Guinea coast, or straight out from the Philippines, perhaps by way of the Marianas. Early Lapita skeletons from Vanuatu and Tonga show no Papuan ancestry; that came with later intermarriage.""",
             date=when(-1200, end=(-1000,)), camera={"center": [145.0, -3.0], "zoom": 4.0},
             entities=ents(ent("Lapita culture", "Q1021436", role="pottery culture of the voyagers"),
-                          ent("Island Melanesia", "Q6083292", role="region entered"),
-                          ent("Solomon Islands", "Q685", role="islands reached")))
+                          ent("Island Melanesia", "Q6083292", role="region entered")))
     st.state("routelapita", active=True, line=chain(L_LAPITA1))
     st.state("lapitaarea", active=True, area=hull(BISMARCK, (155.0, -6.5), SOLOMON, km=130))
     st.state("solomons", active=True)
@@ -117,7 +117,7 @@ def build() -> dict:
 
     st.step("west", "West to Sumatra, Vietnam and Palau", "about 1000 BC", """From southwestern Borneo a single migration carries Austronesian speakers west to Sumatra and to the coast of southern Vietnam, the ancestors of the Malayic and Chamic branches of the language family. Sumatra and its neighbours, probably already home to Austroasiatic speakers, are reached roughly 3,000 years ago; the Cham settlement of southern Vietnam, likely from Borneo, is dated much later, about 2,100 to 1,900 years ago. Out in the western Pacific, Palau and Yap are settled by separate voyages by 1000 BC. In time the Chamic peoples will build the kingdom of Champa on the Vietnamese coast.""",
             date=when(-1000, end=(-500,)), camera={"center": [115.0, 3.0], "zoom": 3.8},
-            entities=ents(ent("Sumatra", "Q3492", role="reached from Borneo"), ent("Palau", "Q695", role="settled by a separate voyage"),
+            entities=ents(ent("Sumatra", "Q3492", role="reached from Borneo"),
                           ent("Champa", "Q216786", role="later Chamic kingdom")))
     st.state("routeborneo", line=chain(L_BORNEO))
     st.state("routewest", active=True, line=chain(L_WEST))
@@ -133,8 +133,7 @@ def build() -> dict:
 
     st.step("fiji", "Fiji, Tonga and Samoa", "about 900 to 800 BC", """Lapita voyagers push beyond Island Melanesia, through Vanuatu to Fiji, then east over open water to Tonga and Samoa by about 900 to 800 BC. A cultural divide opens between Fiji to the west and Tonga and Samoa to the east, where a distinct Polynesian language and culture takes shape. Here the frontier halts for what is called the long pause, usually reckoned at about 1,000 years, though on the earliest dates for the next push it lasts until about 700 AD. Its cause is contested, with climate shifts, the need for new voyaging techniques and cultural change all proposed.""",
             date=when(-900, end=(-800,)), camera={"center": [175.0, -16.0], "zoom": 4.4},
-            entities=ents(ent("Vanuatu", "Q686", role="stepping stone"), ent("Tonga", "Q678", role="western Polynesian islands reached"),
-                          ent("Polynesia", "Q35942", role="region taking shape")))
+            entities=ents(ent("Polynesia", "Q35942", role="region taking shape")))
     st.state("routelapita", line=chain(L_LAPITA1, L_LAPITA2))
     st.state("westarea", active=True, area=hull(TONGA, SAMOA, km=150))
     st.state("vanuatu", active=True)
@@ -148,12 +147,12 @@ def build() -> dict:
             entities=ents(ent("Maritime Southeast Asia", "Q2919361", role="source of the sailors")))
     st.state("routeafrica", active=True, line=chain(L_AFRICA))
     st.state("kenya", active=True)
-    st.put("aind", start=list(SUMATRA), at=list(KENYA), move="trade", via=L_AFRICA[1:-1])
+    st.put("aind", start=list(SUMATRA_W), at=list(KENYA), move="trade", via=L_AFRICA[1:-1])
     conj(st)
 
     st.step("madagascar", "Madagascar", "about 400 to 700 AD", """The last great Austronesian settlement in the west is Madagascar. A group from the Makassar Strait region between Borneo and Sulawesi arrives there, either directly from Southeast Asia or from already mixed Austronesian and Bantu communities on the East African coast. Estimates of the date run from the fifth to the seventh century AD. A coastal route through South Asia and East Africa is thought likelier than a straight crossing of the ocean. Bantu groups from East Africa join them later, crossing the Mozambique Channel, yet Malagasy, the island's language, remains Austronesian.""",
             date=when(400, end=(700,)), camera={"center": [48.0, -14.0], "zoom": 3.8},
-            entities=ents(ent("Madagascar", "Q1019", role="island settled")))
+            entities=ents())
     st.state("routemad", active=True, line=chain(L_MAD))
     st.state("madagascar", active=True)
     st.state("madarea", active=True, area=hull((49.3, -13.5), (44.0, -17.0), (44.5, -23.5), (47.0, -25.0), (50.0, -15.5), km=60))
@@ -196,20 +195,20 @@ def build() -> dict:
     conj(st)
 
     features = [
-        site("taiwan", TAIWAN, "Taiwan", "Taiwan", "Q865"),
+        site("taiwan", TAIWAN, "Taiwan", "Taiwan", None),
         site("batanes", BATANES, "Batanes Islands", "Batanes Islands", None),
         site("luzon", LUZON, "Luzon", "Luzon", "Q125384"),
         site("marianas", MARIANAS, "Mariana Islands", "Mariana Islands", None),
-        site("mindanao", MINDANAO, "Mindanao", "Mindanao", "Q124873"),
+        site("mindanao", (125.0, 7.5), "Mindanao", "Mindanao", "Q124873"),
         site("borneo", BORNEO, "Borneo", "Borneo", "Q36117"),
         site("sumatra", SUMATRA, "Sumatra", "Sumatra", "Q3492"),
-        site("palau", PALAU, "Palau", "Palau", "Q695"),
-        site("solomons", SOLOMON, "Solomon Islands", "Solomon Islands", "Q685"),
-        site("vanuatu", VANUATU, "Vanuatu", "Vanuatu", "Q686"),
+        site("palau", PALAU, "Palau", "Palau", None),
+        site("solomons", SOLOMON, "Solomon Islands", "Solomon Islands", None),
+        site("vanuatu", VANUATU, "Vanuatu", "Vanuatu", None),
         site("fiji", FIJI, "Fiji", "Fiji", None),
-        site("tonga", TONGA, "Tonga", "Tonga", "Q678"),
+        site("tonga", TONGA, "Tonga", "Tonga", None),
         site("kenya", KENYA, "East African coast", "East African coast", None),
-        site("madagascar", MAD_N, "Madagascar", "Madagascar", "Q1019"),
+        site("madagascar", MAD_N, "Madagascar", "Madagascar", None),
         site("cook", COOK, "Cook Islands", "Cook Islands", None),
         site("tahiti", TAHITI, "Tahiti", "Tahiti", None),
         site("marquesas", MARQUESAS, "Marquesas Islands", "Marquesas Islands", None),

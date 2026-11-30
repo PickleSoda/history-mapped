@@ -31,7 +31,8 @@ MORAVIA = (17.0, 49.2)
 GOLFE = (3.6, 43.2)
 
 IB1 = [TAGUS, (-8.0, 38.0), (-5.5, 37.4), MILLARES]
-ATL = [TAGUS, (-9.4, 42.8), (-6.0, 44.5), (-3.0, 47.0), (-2.9, 47.6)]
+ATL = [TAGUS, (-9.3, 38.66), (-9.65, 38.7), (-9.75, 39.5), (-9.5, 41.5), (-9.7, 42.8), (-9.65, 43.35),
+       (-8.6, 43.9), (-7.6, 44.1), (-6.0, 44.5), (-3.0, 47.0), (-2.9, 47.6)]  # offshore round Roca, Finisterre, Ortegal
 LOIRE = [(-2.9, 47.6), (-1.5, 47.2), (1.9, 48.0), (2.35, 48.85), (4.0, 50.0), (4.9, 51.5), VELUWE]
 MED = [MILLARES, (-0.6, 38.4), (2.2, 41.0), GOLFE, (4.8, 44.0), (7.0, 45.1), (9.7, 45.3), GARDA]
 ISLES = [GOLFE, (5.5, 41.0), SARD]
@@ -59,7 +60,7 @@ def build() -> dict:
     st.state("origin", active=True, state="new", area=hull(TAGUS, VNSP, (-8.9, 38.2), km=35))
     st.put("w", at=list(TAGUS))
 
-    st.step("brittany", "By sea to Brittany and up the Loire", "About 2600 BCE", """The first moves out of the Tagus were by sea. A northern move reached the southern coast of Armorica, where an enclave formed in what is now Brittany. From there the Beaker network followed an old axe-exchange corridor: the Loire, then across the Gatinais to the Seine, then to the lower Rhine. Maritime Beakers are thought to have reached the lower Rhine around 2600 BCE. The line shown is a reconstruction of that corridor, not an attested track.""",
+    st.step("brittany", "By sea to Brittany and up the Loire", "About 2600 BCE", """The first moves out of the Tagus were by sea. A northern move reached the southern coast of Armorica, where an enclave formed in what is now Brittany. From there the Beaker network followed an old axe-exchange corridor: the Loire, then across the Gatinais to the Seine, then to the lower Rhine. Maritime Beakers are thought to have reached the lower Rhine around 2600 BCE. The exact track of that corridor is not recorded and is a reconstruction.""",
             date=when(-2600, end=(-2500,)), camera={"center": [-1.0, 46.5], "zoom": 4.6},
             entities=[ent(*POLY, role="the phenomenon", show=True)])
     st.state("route-atl", active=True, line=chain(ATL))
@@ -101,7 +102,7 @@ def build() -> dict:
     st.put("e", start=list(VELUWE), at=list(CSEPEL), move="spread", via=EAST[1:-1])
     conj(st)
 
-    st.step("britain", "Across the Channel", "About 2500 BCE", """Beakers reached Britain in about 2500 BCE. The earliest British types resemble those of the Rhine, and later ones those of Ireland. Genetic work reports arrivals of Corded Ware related people that ended in a near total turnover of the British population, though the pots themselves mostly come from graves. In Ireland the beakers also arrive in about 2500 BCE, and there they appear more in houses than in graves. The routes drawn are inferred from pottery styles.""",
+    st.step("britain", "Across the Channel", "About 2500 BCE", """Beakers reached Britain in about 2500 BCE. The earliest British types resemble those of the Rhine, and later ones those of Ireland. Genetic work reports arrivals of Corded Ware related people that ended in a near total turnover of the British population, though the pots themselves mostly come from graves. In Ireland the beakers also arrive in about 2500 BCE, and there they appear more in houses than in graves. The crossing routes are not recorded; they are inferred from pottery styles.""",
             date=when(-2500, end=(-2400,)), camera={"center": [-3.0, 52.5], "zoom": 5.0},
             entities=[ent(*POLY, role="the phenomenon", show=True)])
     st.state("route-chan", active=True, line=chain(CHAN))
@@ -120,7 +121,7 @@ def build() -> dict:
     st.put("e", at=list(VISTULA), move="spread", via=VIS[1:-1])
     conj(st)
 
-    st.step("ross", "Copper in Ireland", "2400 to 2200 BCE", """The earliest copper production in Ireland, found at Ross Island in the south-west and dated to 2400 to 2200 BCE, goes with early Beaker pottery. Local sulpharsenide ores were smelted to make the first copper axes of Britain and Ireland. The same techniques were in use around the Tagus and in western and southern France, so the technology can be set against the same western network. The path shown from the Irish Sea coast to Ross Island is a simple reconstruction.""",
+    st.step("ross", "Copper in Ireland", "2400 to 2200 BCE", """The earliest copper production in Ireland, found at Ross Island in the south-west and dated to 2400 to 2200 BCE, goes with early Beaker pottery. Local sulpharsenide ores were smelted to make the first copper axes of Britain and Ireland. The same techniques were in use around the Tagus and in western and southern France, so the technology can be set against the same western network. The route from the Irish Sea coast to Ross Island is not recorded and is a simple reconstruction.""",
             date=when(-2400, end=(-2200,)), camera={"center": [-7.0, 52.8], "zoom": 5.8},
             entities=[ent(*POLY, role="the phenomenon", show=True)])
     st.state("route-cork", active=True, line=chain(CORK))
@@ -221,7 +222,7 @@ def build() -> dict:
         camera={"center": [3.0, 47.0], "zoom": 3.6},
         intro="The Bell Beaker phenomenon takes its name from an inverted-bell drinking vessel and appears in Europe from about 2800 BCE. Its pots are found not in one connected territory but in clusters scattered from Iberia to Britain, Ireland, Central Europe and the islands of the western Mediterranean. Some of the earliest dated examples come from the Tagus estuary in Portugal. From there, and along the Rhine, the network carried a package of pots, daggers, bows, buttons and early copper working. Archaeologists have argued for generations whether it was an idea, a trading elite or a migration, and genetic work now suggests that migration played a limited part in the early spread but a strong one later, above all in Britain, where most of the population was replaced.",
         outcome="By about 1800 BCE the typical Beaker features had faded in most regions, lasting to about 1650 BCE in a few, and local Bronze Age cultures such as Unetice and the Northern Bronze Age had taken their place.",
-        uncertainty="Every route and area is reconstructed from the distribution of pottery and burials, not recorded. The Atlantic sea leg, the Loire to Rhine corridor, the Channel and Irish Sea crossings, the Danube and Vistula lines, the Jutland leg and the tin route are conjectural. Whether the spread was migration, trade or imitation is debated, with the genetic evidence differing by region. Dates are the article's rounded radiocarbon ranges. Regional centres such as the Veluwe, Lake Garda and Csepel stand for wider areas.",
+        uncertainty="Every route and area is reconstructed from the distribution of pottery and burials, not recorded. The Atlantic sea leg, the Loire to Rhine corridor, the Channel and Irish Sea crossings, the Danube and Vistula lines, the Jutland leg and the tin route are conjectural. Whether the spread was migration, trade or imitation is debated, with the genetic evidence differing by region. Dates are rounded and vary by region; many rest on radiocarbon dating. The Veluwe, Lake Garda and Csepel are centres of wider regional Beaker groups.",
         legend=[{"swatch": "#b45309", "label": "Beaker spread (reconstructed)", "style": "line"},
                 {"swatch": "#b45309", "label": "Beaker zone", "style": "fill"}],
         sources=[{"title": "Bell Beaker culture: Wikipedia", "url": "https://en.wikipedia.org/wiki/Bell_Beaker_culture", "kind": "web"}],

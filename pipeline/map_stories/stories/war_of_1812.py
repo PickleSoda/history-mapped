@@ -62,7 +62,14 @@ HARRISON_LEG = [FORT_MEIGS, (-83.1, 42.1), (-82.4, 42.5), THAMES]
 JACKSON_LEG = [NASHVILLE, (-86.3, 34.8), (-86.1, 33.8), HORSESHOE]
 JACKSON_LEG2 = [HORSESHOE, PENSACOLA, MOBILE, (-89.25, 30.32), NEW_ORLEANS]
 MICHIGAN = [DETROIT, (-83.42, 41.95), (-83.75, 42.45), (-83.3, 42.6)]   # US side of the Detroit River only
-CHES_LEG = [BERMUDA, (-72.0, 34.5), CAPE_HENRY, (-76.3, 37.9), BENEDICT]
+# up the bay past Smith Point, round Cedar Point into the Patuxent and up the river to Benedict
+PATUXENT = [(-76.32, 38.29), (-76.42, 38.315), (-76.475, 38.325), (-76.485, 38.35), (-76.50, 38.38),
+            (-76.55, 38.40), (-76.585, 38.42), (-76.62, 38.44), (-76.645, 38.47), (-76.665, 38.50)]
+BENEDICT_ANCHOR = (-76.665, 38.515)    # the fleet in the Patuxent off Benedict, approximate
+CHES_LEG = [BERMUDA, (-72.0, 34.5), CAPE_HENRY, (-76.18, 37.90), (-76.28, 38.15), *PATUXENT, BENEDICT]
+# back down the Patuxent, up the bay east of Annapolis to the mouth of the Patapsco
+BAY_UP = [*PATUXENT[::-1], (-76.40, 38.50), (-76.43, 38.85), (-76.37, 39.00), (-76.42, 39.15)]
+PATAPSCO_FLEET = (-76.52, 39.215)      # the fleet in the Patapsco below Fort McHenry, approximate
 ROSS_LEG = [BENEDICT, BLADENSBURG, WASHINGTON]
 
 
@@ -204,7 +211,7 @@ def build() -> dict:
     st.state("bermuda", active=True); st.state("bladensburg", active=True)
     st.state("washington", active=True, state="burning")
     st.state("chesapeake-route", active=True, line=chain(CHES_LEG, ROSS_LEG))
-    st.put("uk-fleet", start=list(BERMUDA), at=list(BENEDICT), move="sail", via=CHES_LEG[1:-1]); conj(st)
+    st.put("uk-fleet", start=list(BERMUDA), at=list(BENEDICT_ANCHOR), move="sail", via=CHES_LEG[1:-1]); conj(st)
     st.put("ross", start=list(BENEDICT), at=list(WASHINGTON), move="march", via=[BLADENSBURG]); conj(st)
     st.put("us-chesapeake", start=list(BALTIMORE), at=list(offset(BLADENSBURG, east=-3000, north=2000)), move="advance")
 
@@ -227,8 +234,8 @@ def build() -> dict:
     st.hide("prevost"); st.hide("macomb")
     st.state("baltimore", active=True); st.state("fort-mchenry", active=True, state="held")
     st.state("washington", state="recovered")
-    st.put("uk-fleet", start=list(BENEDICT), at=list(offset(FORT_MCHENRY, east=3000, north=-7000)), move="sail", via=[(-76.3, 38.3), (-76.35, 38.85)]); conj(st)
-    st.put("ross", start=list(BENEDICT), at=list(NORTH_POINT), move="sail", via=[(-76.3, 38.3), (-76.35, 38.85)], state="killed"); conj(st)
+    st.put("uk-fleet", start=list(BENEDICT_ANCHOR), at=list(PATAPSCO_FLEET), move="sail", via=[*BAY_UP, (-76.49, 39.19)]); conj(st)
+    st.put("ross", start=list(BENEDICT), at=list(NORTH_POINT), move="sail", via=[*BAY_UP, (-76.44, 39.20)], state="killed"); conj(st)
     st.put("us-chesapeake", start=list(BLADENSBURG), at=list(offset(BALTIMORE, east=6000, north=-2000)), move="march")
 
     # 14 ──

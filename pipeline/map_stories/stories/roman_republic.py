@@ -73,7 +73,9 @@ NUMID = ("Kingdom of Numidia", "Q102679")
 HANN = [CNOVA, SAGUNTUM, (0.87, 40.72), (2.87, 42.47), (4.8, 43.9), (6.9, 45.2), (8.9, 45.2), (9.6, 45.0),
         (11.88, 43.46), TRASIMENE, (13.6, 42.4), CANNAE]
 PYR = [EPIRUS, (19.4, 39.7), (18.4, 39.75), (17.6, 39.95), TARANTO]
-FPW = [OSTIA, (11.3, 40.4), (13.6, 39.2), LIPARI, MYLAE, ECNOMUS, (12.5, 37.0), CAP_BON]
+# Ecnomus article: the fleet crossed to Sicily at Messana, then sailed south and west to Phintias (Licata).
+FPW = [OSTIA, (11.3, 40.4), (13.6, 39.2), LIPARI, MYLAE, (15.45, 38.38), (15.70, 38.30), (15.62, 38.21), (15.56, 38.02),
+       (15.45, 37.6), (15.42, 37.05), (15.22, 36.55), (14.45, 36.65), ECNOMUS, (12.5, 37.0), CAP_BON]
 SCIP = [ROME, OSTIA, (11.6, 40.2), (12.8, 38.6), (11.4, 37.7), (10.3, 37.3), UTICA, ZAMA]
 EAST = [BRUNDISIUM, (18.8, 40.95), DYRR, (21.0, 40.6), CYNO, THERMO, (22.9, 39.6), (23.0, 40.7), (24.4, 40.95),
         (26.4, 40.3), (27.2, 39.3), MAGNESIA]
@@ -173,7 +175,7 @@ def build() -> dict:
     st.state("syracuse", active=True)
     st.state("lilybaeum", active=True)
     st.state("carthage", active=True)
-    st.put("rom", at=list(MESSINA), move="march", via=[(14.2, 40.5), (16.25, 39.3), (15.65, 38.11)])
+    st.put("rom", at=list(MESSINA), move="march", via=[(16.25, 39.3), (15.65, 38.11)])
     conj(st)
     st.put("rfleet", start=list(OSTIA), at=list(CAP_BON), move="sail", via=FPW[1:-1])
     conj(st)
@@ -181,10 +183,10 @@ def build() -> dict:
 
     # 6
     st.step("hannibal", "Hannibal crosses the Alps", "219–216 BCE", """Carthage rebuilt its power in southern Hispania, and in 219
-        Hannibal took Saguntum, south of the Ebro, which began the Second Punic War. In 218 he crossed the Ebro with, the article
-        gives, about 100,000 men and 37 elephants, passed through Gaul and over the Alps, perhaps by the Col de Clapier, losing
+        Hannibal took Saguntum, south of the Ebro, which began the Second Punic War. In 218 he crossed the Ebro with about
+        100,000 men and 37 elephants, passed through Gaul and over the Alps, perhaps by the Col de Clapier, losing
         nearly half his force. He then beat the Romans at the Ticino, the Trebia and Lake Trasimene. At Cannae in 216 he enveloped
-        a Roman army the article puts at some 80,000: by its count only 14,500 escaped, and 80 senators died.""",
+        a Roman army of some 80,000, of whom only 14,500 escaped, and 80 senators died.""",
             date=when(-219, end=(-216,)), camera={"center": [8.0, 41.5], "zoom": 4.4},
             entities=base + [ent("Second Punic War", "Q6271", role="the war"),
                              ent("Hannibal", "Q36456", role="Carthaginian general"),
@@ -314,8 +316,8 @@ def build() -> dict:
         army. Local feeling was against him at first, but a run of victories wore down resistance, and at the Battle of the
         Colline Gate, just outside Rome, his troops beat the Marian defenders and took the city. His soldiers ran riot, and Sulla
         drew up lists of the proscribed, who could be killed for their property without punishment; in November 82 he had himself
-        made dictator. The route home is
-        drawn as a simple line through Brundisium and Capua, because the article does not trace it.""",
+        made dictator. The route home through
+        Brundisium and Capua is a reconstruction.""",
             date=when(-83, end=(-82,)), camera={"center": [19.0, 39.7], "zoom": 4.4},
             entities=base)
     st.state("sullaroute", line=sea_chain([EPHESUS, (26.0, 37.7), (23.5, 36.8), (19.7, 38.5), BRUNDISIUM, (16.0, 41.0), CAPUA, ROME]))
@@ -326,8 +328,8 @@ def build() -> dict:
 
     # 13
     st.step("gaul", "Caesar in Gaul", "58–50 BCE", """Julius Caesar, after the consulship of 59 and an alliance with Pompey and
-        Crassus, took Transalpine and Cisalpine Gaul and Illyria for five years and then more. His Gallic Wars ran from 58 to 49
-        by the article's count. He defeated large armies in 58 and 57, crossed to Britain in 55 and 54, the first Roman to do so,
+        Crassus, took Transalpine and Cisalpine Gaul and Illyria for five years and then more. His Gallic Wars began
+        in 58. He defeated large armies in 58 and 57, crossed to Britain in 55 and 54, the first Roman to do so,
         and broke a union of Gauls at Alesia. By 50 all of Gaul lay in Roman hands. Meanwhile Crassus had been killed in the east
         at Carrhae in 53, and the old alliance with Pompey was coming apart.""",
             date=when(-58, end=(-50,)), camera={"center": [5.0, 46.0], "zoom": 4.6},
@@ -477,13 +479,19 @@ def build() -> dict:
         Carthage and the Hellenistic kingdoms, conquered Gaul and became hegemon of the Mediterranean world. This story follows
         the territorial growth: the early wars with Latins and Etruscans, the Gallic sack, the Samnite and Pyrrhic wars, the
         three Punic wars, the Macedonian and Seleucid wars, the rise of Marius and Sulla, Caesar's conquest of Gaul and the civil
-        wars that ended the Republic. The article stresses that the Republic was in near-perpetual war.""",
+        wars that ended the Republic. Republican Rome was in a state of near-perpetual war.""",
         outcome="Rome's rule grew from a Latian city to the whole Mediterranean, but the civil wars of 49-30 BCE destroyed the Republic; Octavian's title of Augustus in 27 is often taken as the start of the Empire.",
         uncertainty="""All army and fleet routes are reconstructed waypoints, not sourced itineraries: Pyrrhus's, Hannibal's, the Roman
         fleets, Scipio's, the eastern army's, Marius's, Sulla's, Caesar's and Octavian's. The shaded domain areas are hulls around named places, not borders. Sites
         without checked points (Mylae, Ecnomus, Akragas, Cap Bon, Narbo, Populonia, the Rubicon, Sulla's position in Asia, Antioch, Zela,
-        Caralis) are approximate. The Allia and the Gallic sack are dated 390 by tradition and about 387 by most modern historians. The 509 foundation story, Cannae and other counts follow the traditional account and the article, and the
-        Republic's start is debated: modern scholars doubt the narrative of a popular revolution.""",
+        Caralis) are approximate. The Allia and the Gallic sack are dated 390 by tradition and about 387 by most modern historians. The 509 date and the expulsion of the last king follow the traditional histories, and the
+        Republic's start is debated: modern scholars doubt the narrative of a popular revolution. Hannibal's army at the Ebro
+        is put at about 100,000 soldiers and 37 elephants, but the mobilisation for the invasion is also given as between
+        60,000 and 100,000 troops, and historians such as Serge Lancel have questioned the figures for the army that left
+        Hispania. Counts for Cannae differ: some 80,000 soldiers in eight legions, of whom only 14,500 escaped, or approximately
+        86,000 Roman and allied troops, of whom only about 15,000 survived, most of them from the camp garrisons that had not
+        fought. The Gallic Wars are dated 58 to 49 in one account and 58 to 50 in another, which notes that the war has no
+        precise end date; Caesar's troops were withdrawn in 50 as civil war approached.""",
         legend=[{"swatch": "#b91c1c", "label": "Roman domain (reconstructed)", "style": "fill"},
                 {"swatch": "#7c3aed", "label": "Carthaginian Hispania", "style": "fill"},
                 {"swatch": "#b91c1c", "label": "Army or fleet route (reconstructed)", "style": "line"}],

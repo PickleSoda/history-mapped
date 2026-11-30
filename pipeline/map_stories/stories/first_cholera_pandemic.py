@@ -8,7 +8,7 @@ from pipeline.map_stories.wide import chain, city, hull, march, region
 
 JESSORE = (89.209, 23.167)
 CALCUTTA = (88.37, 22.5675)
-BOMBAY = (72.8775, 19.0758)
+BOMBAY = (72.832, 18.939)
 MADRAS = (80.281, 13.080)
 BANGKOK = (100.517, 13.75)
 MANILA = (120.977, 14.596)
@@ -36,10 +36,12 @@ ROUTE3 = [(80.28, 13.08), (85.0, 8.0), (94.5, 6.3), (97.5, 5.8), (99.0, 4.6), (1
 ROUTE3M = [(104.6, 1.6), (110.0, 8.0), (116.5, 11.0), (119.5, 13.4), (120.45, 14.3), MANILA]
 ROUTE3V = [BANGKOK, SAIGON]
 ROUTE4 = [BANGKOK, (105.0, 5.0), (108.0, -5.0), SEMARANG]
-ROUTE5 = [SAIGON, (107.3, 10.1), (109.3, 10.8), (112.0, 14.0), (118.0, 20.0), ANHAI, SEOUL]
+ROUTE5 = [SAIGON, (107.3, 10.1), (109.3, 10.8), (112.0, 14.0), (118.0, 20.0), ANHAI, (118.9, 24.5), (120.2, 25.3),
+          (121.0, 26.6), (122.3, 28.5), (123.2, 30.8), (125.0, 35.5), (126.0, 37.3), SEOUL]
 ROUTE6 = [BOMBAY, (66.0, 18.0), MUSCAT, (57.4, 25.0), (56.5, 26.6), (55.0, 26.1), (52.0, 26.5), BASRA, BAGHDAD]
 ROUTE7 = [BAGHDAD, (43.0, 37.0), TBILISI, (47.0, 44.0), ASTRAKHAN]
-ROUTE8 = [MUSCAT, (60.2, 22.6), (55.0, 5.0), ZANZIBAR, (45.0, -9.5), (50.5, -11.0), (52.5, -14.5), PORTLOUIS]
+ROUTE8 = [MUSCAT, (60.2, 22.6), (55.0, 5.0), (40.0, -4.3), (39.35, -5.1), (39.2, -5.65), (39.1, -5.95), ZANZIBAR,
+          (39.15, -6.35), (39.45, -6.7), (45.0, -9.5), (50.5, -11.0), (52.5, -14.5), PORTLOUIS]
 
 IND = ("Company rule in India", "Q2001966")
 CAL = ("Calcutta", "Q1348")
@@ -66,7 +68,7 @@ def build() -> dict:
     st.state("route-india", active=True, line=chain(ROUTE1))
 
     st.step("bombay", "Bombay and the west coast", "1818",
-        """In 1818 cholera broke out in Bombay on the west coast, so within about a year of Calcutta it had crossed the peninsula. The path it took between the two coasts is not recorded, and the line drawn is a reconstruction. The Bombay Army would matter later: one theory puts returning soldiers from it behind the arrival of cholera in England in 1832, well after this pandemic ended.""",
+        """In 1818 cholera broke out in Bombay on the west coast, so within about a year of Calcutta it had crossed the peninsula. The path it took between the two coasts is not recorded and is reconstructed. The Bombay Army would matter later: one theory puts returning soldiers from it behind the arrival of cholera in England in 1832, well after this pandemic ended.""",
         date=when(1818, 1, end=(1819, 12)), camera={"center": [79.0, 18.0], "zoom": 4.2},
         entities=[ent("Bombay", "Q1156", role="west-coast port")])
     st.state("bombay", active=True, state="infected")
@@ -75,7 +77,7 @@ def build() -> dict:
     st.state("route-india", line=chain(ROUTE1, ROUTE2))
 
     st.step("siam", "Siam, Bangkok and Manila", "March to May 1820",
-        """Ships carried the disease out of India. It was identified in Siam in March 1820 and by May had reached Bangkok and Manila. Navy and merchant vessels are blamed for this leg, and the Indian Ocean and South China Sea routes drawn here are conjectural. By some estimates Bangkok lost about 30,000 people. The economic historian Donato Gomez-Diaz ties the dispersion of cholera to advances in commercial exchange and navigation.""",
+        """Ships carried the disease out of India. It was identified in Siam in March 1820 and by May had reached Bangkok and Manila. Navy and merchant vessels are blamed for this leg; the exact routes across the Indian Ocean and South China Sea are not recorded and are a reconstruction. By some estimates Bangkok lost about 30,000 people. The economic historian Donato Gomez-Diaz ties the dispersion of cholera to advances in commercial exchange and navigation.""",
         date=when(1820, 3, end=(1820, 5)), camera={"center": [108.0, 12.0], "zoom": 4.0},
         entities=[ent("Bangkok", "Q1861", role="hit in May 1820"), ent("Manila", "Q1461", role="hit in May 1820"), ent("Rattanakosin Kingdom", "Q1155700", role="Siam", show=True)])
     st.state("bangkok", active=True, state="infected")
@@ -95,9 +97,9 @@ def build() -> dict:
     st.state("route-viet", active=True, line=chain(ROUTE3V))
 
     st.step("java", "Java, Oman and the China coast", "Spring 1821",
-        """In spring 1821 cholera reached Java, Oman and Anhai in China. Semarang in central Java lost 1,225 people in eleven days in April, and Java as a whole over 100,000 in the pandemic. Oman was infected by a British military force that had caught the disease in India, a case of army movement and not trade. Korea suffered too, with an estimate of up to 100,000 deaths in 1821, but the article gives no route there.""",
+        """In spring 1821 cholera reached Java, Oman and Anhai in China. Semarang in central Java lost 1,225 people in eleven days in April, and Java as a whole over 100,000 in the pandemic. Oman was infected by a British military force that had caught the disease in India, a case of army movement and not trade. Korea suffered too, with an estimate of up to 100,000 deaths in 1821, but how the disease reached Korea is not recorded.""",
         date=when(1821, 3, end=(1821, 6)), camera={"center": [100.0, 12.0], "zoom": 2.9},
-        entities=[ent("Java", "Q3757", role="Semarang hit in April", show=True), ent("Muscat and Oman", "Q157734", role="infected by a British force"), ent("Qing dynasty", "Q8733", role="Anhai in Fujian", show=True)])
+        entities=[ent("Java", "Q3757", role="Semarang hit in April", show=True), ent("Omani Empire", "Q22684779", role="infected by a British force"), ent("Qing dynasty", "Q8733", role="Anhai in Fujian", show=True)])
     st.state("semarang", active=True, state="peak")
     st.state("java", active=True, state="peak", area=hull((106.5, -6.3), (112.5, -7.2), (111.0, -7.8), km=60))
     st.state("anhai", active=True, state="infected")
@@ -116,9 +118,9 @@ def build() -> dict:
     st.state("route-gulf1", line=chain(ROUTE6[:8]))
 
     st.step("baghdad", "Baghdad, Syria and the Caucasus", "1822",
-        """In 1822 the pandemic was recorded in the Persian Gulf, in Baghdad, in Syria and in the Transcaucasus, and also in Japan. The sources do not trace the chain between these places: the lines drawn from Basra up to Baghdad and north into the Caucasus are reconstructions. Japan's arrival is placed at Nagasaki only as a guess, since the article names the country but no port.""",
+        """In 1822 the pandemic was recorded in the Persian Gulf, in Baghdad, in Syria and in the Transcaucasus, and also in Japan. The chain between these places is not recorded: the routes from Basra up to Baghdad and north into the Caucasus are reconstructions. For Japan only the country is recorded, not a port, so its arrival at Nagasaki is a guess.""",
         date=when(1822, 1, end=(1822, 12)), camera={"center": [60.0, 33.0], "zoom": 3.2},
-        entities=[ent("Baghdad", "Q1530", role="infected 1822"), ent("Syria", None, role="infected 1822"), ent("Transcaucasia", "Q200173", role="infected 1822"), ent("Japan", "Q17", role="reached in 1822", show=True)])
+        entities=[ent("Baghdad", "Q1530", role="infected 1822"), ent("Syria", None, role="infected 1822"), ent("Transcaucasia", "Q200173", role="infected 1822"), ent("Tokugawa shogunate", "Q205662", role="ruled Japan, reached in 1822", show=True)])
     st.state("baghdad", active=True, state="infected")
     st.state("syria", active=True, state="infected", area=hull(ALEPPO, (36.0, 33.5), (40.5, 35.0), km=60))
     st.state("caucasus", active=True, state="infected", area=hull(TBILISI, (49.9, 40.4), (44.5, 40.0), km=70))
@@ -126,14 +128,14 @@ def build() -> dict:
     st.state("route-gulf1", line=chain(ROUTE6))
 
     st.step("astrakhan", "Astrakhan", "1823",
-        """In 1823 cholera reached Astrakhan in southern Russia. The Russian response was an anti-cholera programme headed by the German physician Dr. Rehmann, and Tsar Alexander I founded a medical administration board that inspired similar administration across Europe. The route drawn from the Caucasus is a reconstruction. Historians later theorized that cholera's return to Europe in the second pandemic was largely due to traffic on Russia's rivers.""",
+        """In 1823 cholera reached Astrakhan in southern Russia. The Russian response was an anti-cholera programme headed by the German physician Dr. Rehmann, and Tsar Alexander I founded a medical administration board that inspired similar administration across Europe. The route from the Caucasus is a reconstruction. Historians later theorized that cholera's return to Europe in the second pandemic was largely due to traffic on Russia's rivers.""",
         date=when(1823, 1, end=(1823, 12)), camera={"center": [48.0, 42.0], "zoom": 4.3},
         entities=[ent("Alexander I of Russia", "Q15193", role="founded the medical board"), ent("Astrakhan", "Q3927", role="reached 1823")])
     st.state("astrakhan", active=True, state="infected")
     st.state("route-north", active=True, line=chain(ROUTE7))
 
     st.step("africa", "Zanzibar and Mauritius", "1823",
-        """The same year cholera reached Zanzibar on the East African coast and Mauritius in the Indian Ocean. The article names only the arrival years, not the routes, so the sea lanes drawn are conjectural; it says only that navy and merchant ships carried the sick to the shores of the Indian Ocean, from Africa to Indonesia. The African coast was among the hardest hit areas in the pandemic. No death counts are given for either island.""",
+        """The same year cholera reached Zanzibar on the East African coast and Mauritius in the Indian Ocean. Only the arrival years are recorded, not the routes, so the sea lanes are a reconstruction; what is known is that navy and merchant ships carried the sick to the shores of the Indian Ocean, from Africa to Indonesia. The African coast was among the hardest hit areas in the pandemic. No death counts are given for either island.""",
         date=when(1823, 1, end=(1823, 12)), camera={"center": [50.0, -5.0], "zoom": 3.4},
         entities=[ent("Zanzibar", "Q2222874", role="infected 1823"), ent("British Mauritius", "Q12053604", role="infected 1823")])
     st.state("zanzibar", active=True, state="infected")
@@ -190,9 +192,9 @@ def build() -> dict:
         title="First cholera pandemic, 1817-1824", date_label="1817-1824", year=1817,
         period={"start": {"year": 1817, "month": 1}, "end": {"year": 1824, "month": 12}},
         camera={"center": [85.0, 20.0], "zoom": 2.6},
-        intro="""Cholera was an old disease of the lower Ganges, where pilgrims often caught it and carried it home before it died away. In 1817 it did not die away. It left Bengal, spread through India and, on ships and with armies, went on to Southeast Asia, China, Korea and Japan, to the Persian Gulf and Mesopotamia, to the Caucasus and Astrakhan, and to Zanzibar and Mauritius. It is called the first Asiatic cholera pandemic, and it was the first of seven. Millions died, and the toll is still uncertain. The story follows the dated arrivals the sources give, from Jessore in 1817 to Astrakhan in 1823, until transmission ended in 1824.""",
+        intro="""Cholera was an old disease of the lower Ganges, where pilgrims often caught it and carried it home before it died away. In 1817 it did not die away. It left Bengal, spread through India and, on ships and with armies, went on to Southeast Asia, China, Korea and Japan, to the Persian Gulf and Mesopotamia, to the Caucasus and Astrakhan, and to Zanzibar and Mauritius. It is called the first Asiatic cholera pandemic, and it was the first of seven. Millions died, and the toll is still uncertain. Its dated arrivals run from Jessore in 1817 to Astrakhan in 1823, and transmission ended in 1824.""",
         outcome="Transmission ended in 1824, leaving pockets from which a second pandemic spread after 1826; Russia built an anti-cholera programme and a medical board.",
-        uncertainty="Every region hull and every route is reconstructed; for most places the article gives only the year or month of arrival, not how it travelled. Jessore as origin is suspected, and the Kumbh Mela link is a hypothesis. Death tolls conflict: the historian David Arnold judges the early 8.75 million for India, presumed by Moreau de Jonnes, an overestimate and suggests no more than one or two million; the Vietnamese archive count of 206,835 and the 100,000 for Korea and for Iran (which merges plague) are regional estimates. Japan's arrival is placed at Nagasaki as a guess, and Seoul, Saigon, Muscat and Port Louis stand for Korea, Vietnam, Oman and Mauritius. The cold-winter explanation for the end is a hypothesis.",
+        uncertainty="Every spread area and every route is reconstructed; for most places only the year or month of arrival is recorded, not how the disease travelled. Jessore as origin is suspected, and the Kumbh Mela link is a hypothesis. Death tolls conflict: the historian David Arnold judges the early 8.75 million for India, presumed by Moreau de Jonnes, an overestimate and suggests no more than one or two million; the Vietnamese archive count of 206,835 and the 100,000 for Korea and for Iran (which merges plague) are regional estimates. No town of arrival is recorded for Japan, Korea, Vietnam, Oman or Mauritius; putting the arrivals at Nagasaki, Seoul, Saigon, Muscat and Port Louis is a reconstruction, and Nagasaki only a guess. The cold-winter explanation for the end is a hypothesis.",
         legend=[{"swatch": "#b91c1c", "label": "Spread area (reconstructed)", "style": "fill"},
                 {"swatch": "#7c2d12", "label": "Likely path of spread (reconstructed)", "style": "line"},
                 {"swatch": "#dc2626", "label": "Outbreak site", "style": "dot"}],

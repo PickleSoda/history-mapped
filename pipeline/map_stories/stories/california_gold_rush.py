@@ -49,14 +49,17 @@ BRIDGE_GULCH = (-123.104, 40.492)     # P625 of the Bridge Gulch massacre articl
 # Atlantic leg through the Windward Passage, east of Jamaica (keeps the line off Cuba)
 CARIB = [NYC, (-72.0, 28.0), (-73.2, 22.0), (-74.0, 21.0), (-73.75, 20.0), (-75.5, 17.0)]
 HORN_A = [NYC, (-62.0, 28.0), (-38.0, 0.0), (-33.5, -6.0), (-37.5, -14.0), (-40.0, -22.5), (-42.0, -23.3), RIO,
-          (-52.0, -42.0), (-62.0, -55.0), HORN]
+          (-52.0, -42.0), (-56.0, -53.5), (-62.0, -55.0), HORN]   # east and south of the Falklands
 HORN_B = [HORN, (-70.0, -56.5), (-76.5, -53.5), (-77.0, -50.0), (-75.0, -38.0), VALPARAISO, (-82.0, -20.0),
           (-93.0, 0.0), (-108.0, 20.0), (-122.0, 33.0), GATE]
 ISTH_A = CARIB + [CHAGRES]
-ISTH_B = [PANAMA, (-79.4, 8.4), (-79.8, 7.2), (-82.0, 7.0), (-88.0, 7.5), ACAPULCO, (-112.0, 22.0), (-120.0, 31.0), GATE]
+# offshore of the Michoacan-Colima coast after Acapulco
+ISTH_B = [PANAMA, (-79.4, 8.4), (-79.8, 7.2), (-82.0, 7.0), (-88.0, 7.5), ACAPULCO, (-104.5, 17.2), (-112.0, 22.0),
+          (-120.0, 31.0), GATE]
 OVER_A = [INDEPENDENCE, (-99.0, 40.6), LARAMIE, SOUTHPASS, FORTHALL]
 OVER_B = [FORTHALL, (-115.0, 41.6), (-117.5, 40.9), (-118.8, 39.8), CARSON, FORT]
-CHILE = [VALPARAISO, (-78.0, -25.0), (-84.0, -8.0), (-96.0, 6.0), (-110.0, 20.0), (-122.0, 33.0), GATE]
+# east of the Galapagos
+CHILE = [VALPARAISO, (-78.0, -25.0), (-84.0, -8.0), (-87.0, 0.0), (-96.0, 6.0), (-110.0, 20.0), (-122.0, 33.0), GATE]
 HAWAII = [HONOLULU, (-150.0, 26.0), (-138.0, 33.0), (-128.0, 36.5), GATE]
 SONORAN = [SONORA, (-113.0, 31.8), (-117.1, 32.7), (-118.2, 34.05), (-120.5, 36.5), STOCKTON]
 OREGON = [OREGON_CITY, SISKIYOU, REDDING, (-121.8, 39.3), MILL]

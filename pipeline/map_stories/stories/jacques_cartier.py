@@ -20,19 +20,23 @@ CHALEUR = (-64.756, 48.087)
 LACHINE = (-73.594, 45.422)
 
 GULF_N = (-62.5, 50.05)   # Jacques Cartier Strait, between Anticosti and the north shore
-ATL_OUT = [SAINT_MALO, (-5.5, 48.4), (-20.0, 49.0), (-38.0, 49.6), BONAVISTA]
+# Out of Saint-Malo the ships keep to the Channel north of Brittany and round Ushant.
+ATL_OUT = [SAINT_MALO, (-2.2, 48.95), (-3.6, 49.05), (-4.9, 48.8), (-5.6, 48.5), (-20.0, 49.0), (-38.0, 49.6), BONAVISTA]
 # Home and 1535/1541 crossings go round Newfoundland's northern tip and through the strait, never over land.
-ATL_HOME = [BELLE_ISLE, (-55.3, 51.76), (-52.0, 51.4), (-45.0, 49.8), (-25.0, 49.2), (-6.0, 48.4), SAINT_MALO]
+ATL_HOME = [BELLE_ISLE, (-55.3, 51.76), (-52.0, 51.4), (-45.0, 49.8), (-25.0, 49.2), (-5.6, 48.5), (-4.9, 48.8),
+            (-3.6, 49.05), (-2.2, 48.95), SAINT_MALO]
 V2_IN = [(-38.0, 49.6), (-52.0, 51.4), (-55.3, 51.76), BELLE_ISLE]
 V1_NORTH = [BONAVISTA, (-54.0, 49.9), (-55.3, 51.76), BELLE_ISLE]
 V1_GULF = [BELLE_ISLE, (-56.6, 51.45), (-57.4, 51.2), (-57.8, 50.5), (-58.8, 48.9), (-60.3, 47.9), BRION]
 V1_SOUTH = [BRION, (-62.8, 47.1), (-64.2, 47.3), (-64.5, 47.9), CHALEUR]
 V1_GASPE = [CHALEUR, (-64.1, 48.6), GASPE]
-V1_OUT = [GASPE, (-64.1, 48.65), (-63.4, 48.95), (-61.2, 49.2), (-60.2, 49.95), (-58.5, 50.55), (-57.4, 51.2),
+V1_OUT = [GASPE, (-64.1, 48.65), (-63.4, 48.9), (-61.6, 48.85), (-60.9, 49.3), (-60.2, 49.95), (-58.5, 50.55), (-57.4, 51.2),
           (-56.6, 51.45), BELLE_ISLE]   # south of Anticosti and round its east end
 V2_GULF = [BELLE_ISLE, (-56.6, 51.45), (-57.4, 51.2), (-58.5, 50.55), (-60.2, 49.95), GULF_N]
-V2_ESTUARY = [GULF_N, (-64.6, 50.1), (-65.5, 49.4), (-68.0, 49.0), (-69.9, 48.2), (-70.4, 47.4), (-70.95, 46.95), STADACONA]
-V2_RIVER = [STADACONA, (-72.2, 46.5), (-72.9, 46.2), (-73.4, 45.7), HOCHELAGA]
+V2_ESTUARY = [GULF_N, (-64.6, 50.1), (-65.5, 49.4), (-68.0, 49.0), (-68.8, 48.6), (-69.55, 48.05), (-69.95, 47.68),
+              (-70.35, 47.25), (-70.55, 47.02), (-70.85, 46.91), (-71.0, 46.845), (-71.13, 46.815), STADACONA]
+V2_RIVER = [STADACONA, (-71.35, 46.735), (-71.6, 46.68), (-71.92, 46.63), (-72.2, 46.52), (-72.48, 46.33),
+            (-72.85, 46.2), (-73.13, 46.06), (-73.32, 45.82), (-73.47, 45.63), (-73.515, 45.55), HOCHELAGA]
 
 FRANCE = ("Kingdom of France", "Q70972")
 FRANCIS = ("Francis I of France", "Q129857")
@@ -53,7 +57,7 @@ def build() -> dict:
     st.put("fleet", start=list(SAINT_MALO), at=list(SAINT_MALO), move="sail")
 
     st.step("crossing34", "Across the ocean to Newfoundland", "May 1534",
-            """It took Cartier twenty days to sail across the ocean. From 10 May he explored parts of Newfoundland, the Strait of Belle Isle, the narrow passage between Newfoundland and the Labrador shore that leads into the Gulf of St Lawrence, and the southern shore of the Labrador Peninsula. The source gives neither his landfall nor his course: the Atlantic leg, the Cape Bonavista landfall and the coastal track drawn here are a reconstruction.""",
+            """It took Cartier twenty days to sail across the ocean. From 10 May he explored parts of Newfoundland, the Strait of Belle Isle, the narrow passage between Newfoundland and the Labrador shore that leads into the Gulf of St Lawrence, and the southern shore of the Labrador Peninsula. His Atlantic leg, the Cape Bonavista landfall and the coastal track are a reconstruction.""",
             date=when(1534, 5, end=(1534, 6)), camera={"center": [-30.0, 49.5], "zoom": 3.0},
             entities=fr)
     st.state("v1", active=True, line=chain(ATL_OUT, V1_NORTH))
@@ -81,7 +85,7 @@ def build() -> dict:
     conj(st)
 
     st.step("depart35", "Second voyage: three ships", "May 1535",
-            """Cartier set sail for a second voyage on 19 May 1535 with three ships, 110 men and his two Iroquoian captives from Gaspe. The ships were the Grande Hermine, given to him by the king that year, the Petite Hermine and the Emerillon. This time, on reaching the St Lawrence, he would sail upriver. The source does not describe his course across the ocean and the Gulf: the line here, through the Strait of Belle Isle and north of Anticosti Island, is a reconstruction.""",
+            """Cartier set sail for a second voyage on 19 May 1535 with three ships, 110 men and his two Iroquoian captives from Gaspe. The ships were the Grande Hermine, given to him by the king that year, the Petite Hermine and the Emerillon. This time, on reaching the St Lawrence, he would sail upriver. His course across the ocean and the Gulf, through the Strait of Belle Isle and north of Anticosti Island, is a reconstruction.""",
             date=when(1535, 5, end=(1535, 8)), camera={"center": [-32.0, 49.5], "zoom": 3.0},
             entities=fr + [ent(*CARTIER, role="commander")])
     st.state("v2", active=True, line=chain(ATL_OUT[:-1], V2_IN, V2_GULF))
@@ -105,8 +109,7 @@ def build() -> dict:
     st.state("v2", line=chain(ATL_OUT[:-1], V2_IN, V2_GULF, V2_ESTUARY, V2_RIVER))
     st.state("hochelaga", active=True)
     st.state("lachine", active=True)
-    st.put("fleet", at=list(HOCHELAGA), move="sail", via=V2_RIVER[1:-1])
-    conj(st)
+    # the main ships stay near Stadacona; the v2 line shows the run upriver in the smallest ship
 
     st.step("winter35", "A winter in the ice and scurvy", "Winter 1535-1536",
             """From mid-November to mid-April the ships lay frozen in the St Charles under the rock of Quebec, with ice over a fathom thick. Scurvy struck first the Iroquoians, then the French; by mid-February fewer than ten of 110 were well. On a visit to the French fort Domagaya told Cartier of a brew made from a tree called annedda, probably spruce or arbor vitae, which cured the sick. About 85 Frenchmen survived, and Cartier estimated the Iroquoian dead at fifty.""",
@@ -114,8 +117,6 @@ def build() -> dict:
             entities=fr + [ent("Scurvy", "Q163865", role="disease that struck the winter camp")])
     st.state("scurvy", active=True, state="peak", area=hull(STADACONA, offset(STADACONA, east=-3000, north=-3000),
                                                             offset(STADACONA, east=3000, north=3000), km=4))
-    st.put("fleet", at=list(STADACONA), move="sail", start=list(HOCHELAGA), via=V2_RIVER[-2::-1][:-1])
-    conj(st)
 
     st.step("return36", "Donnacona carried to France", "May-July 1536",
             """In early May 1536, ready to return to France, Cartier decided to kidnap Donnacona and take him along, so that the chief might tell the king in person of a country further north, the Kingdom of Saguenay, said to be full of gold, rubies and other treasures. So many sailors had died over the winter that the Petite Hermine was abandoned in the St Charles River. The other ships sailed down the St Lawrence and across the Atlantic, reaching Saint-Malo on 16 July 1536.""",
@@ -127,7 +128,7 @@ def build() -> dict:
     conj(st)
 
     st.step("depart41", "Third voyage: Roberval's chief navigator", "May 1541",
-            """Francis I named the courtier Jean-Francois de La Rocque de Roberval lieutenant general of the colony in January 1541, with Cartier as chief navigator. While Roberval waited for artillery, Cartier sailed ahead on 23 May with five ships. The passage to Asia was forgotten: the aims were the Kingdom of Saguenay and a permanent settlement on the river. The ships followed the known route to Stadacona, drawn here as a reconstruction.""",
+            """Francis I named the courtier Jean-Francois de La Rocque de Roberval lieutenant general of the colony in January 1541, with Cartier as chief navigator. While Roberval waited for artillery, Cartier sailed ahead on 23 May with five ships. The passage to Asia was forgotten: the aims were the Kingdom of Saguenay and a permanent settlement on the river. Their course to Stadacona is a reconstruction.""",
             date=when(1541, 5, end=(1541, 8)), camera={"center": [-38.0, 49.0], "zoom": 2.8},
             entities=fr + [ent(*ROBERVAL, role="lieutenant general"), ent(*CARTIER, role="chief navigator")])
     st.state("v3", active=True, line=chain(ATL_OUT[:-1], V2_IN, V2_GULF, V2_ESTUARY))
@@ -147,7 +148,7 @@ def build() -> dict:
             """Having set tasks for everyone, Cartier left with the longboats on 7 September to look for Saguenay. He reached Hochelaga again, but bad weather and the many rapids kept him from going on up to the Ottawa River. He returned to Charlesbourg-Royal without finding the realm, and found the situation ominous: the Iroquoians no longer made friendly visits or came to sell fish and game.""",
             date=when(1541, 9, end=(1541, 10)), camera={"center": [-72.4, 46.1], "zoom": 6.4},
             entities=fr)
-    st.state("v3recon", active=True, line=chain([CHARLESBOURG, STADACONA], V2_RIVER))   # longboats; the ships stay at Cap-Rouge
+    st.state("v3recon", active=True, line=chain([CHARLESBOURG], V2_RIVER[2:]))   # longboats; the ships stay at Cap-Rouge
 
     st.step("end42", "Winter, flight and return", "1541-1542",
             """No record of the winter at Charlesbourg-Royal survives; the story comes from returning sailors. The Iroquoians seem to have attacked and killed some 35 settlers before the French sheltered behind their walls. Cartier concluded he lacked the men both to hold the base and to seek Saguenay. In early June 1542 he sailed home, met Roberval on the Newfoundland coast, and slipped away by night, still carrying what he thought were diamonds and gold.""",
@@ -186,7 +187,7 @@ def build() -> dict:
         camera={"center": [-40.0, 49.0], "zoom": 2.8},
         intro="""Between 1534 and 1542 the Breton navigator Jacques Cartier made three voyages for Francis I to the Gulf of St Lawrence and the river beyond. The first mapped the Gulf's coasts and ended with a cross raised at Gaspe. The second took him upriver to Stadacona and Hochelaga, through a winter of ice and scurvy, and ended with the seizure of the chief Donnacona. The third tried to plant a colony at Cap-Rouge and find the Kingdom of Saguenay, and collapsed in hardship and hostility. Cartier was the first European to describe and map the Gulf and the shores of the river, in maps and accounts now lost. He hoped for a passage to Asia and found a land he called Canada, after the Iroquoian word for a village.""",
         outcome="""Cartier mapped the Gulf and the river as far as Montreal and named Canada, but his colony failed and France left the St Lawrence alone for decades before Champlain's Quebec.""",
-        uncertainty="""All sailing lines, the Atlantic crossings and the Gulf waypoints are reconstructed; Cartier's own maps and accounts are lost, and the Cape Bonavista landfall is assumed. The scurvy marker is a token placed at Stadacona, not a mapped area. The winter of 1541-42 is not documented; the settler death toll of about 35 comes from later returning sailors. The source gives no route for any crossing or for the 1535 and 1541 passages through the Gulf. Positions of Stadacona and Hochelaga are approximate.""",
+        uncertainty="""All sailing lines are reconstructed, including every Atlantic crossing, the Gulf waypoints and the 1535 and 1541 passages through the Gulf; Cartier's own maps and accounts are lost, and the Cape Bonavista landfall is assumed. The scurvy outbreak is located at Stadacona, where the French wintered; its extent is not reconstructed. The winter of 1541-42 is not documented; the settler death toll of about 35 comes from later returning sailors. Positions of Stadacona and Hochelaga are approximate.""",
         legend=[{"swatch": "#1d4ed8", "label": "Voyage route (reconstructed)", "style": "line"}],
         sources=[{"title": "Jacques Cartier - Wikipedia", "url": "https://en.wikipedia.org/wiki/Jacques_Cartier", "kind": "web"}],
         sides=[{"id": "fr", "name": "France", "color": "#1d4ed8", "polity": {"name": FRANCE[0], "wikidata": FRANCE[1]}}],

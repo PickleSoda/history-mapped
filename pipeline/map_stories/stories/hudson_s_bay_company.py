@@ -41,17 +41,26 @@ RUPERT_FT = (-127.41, 50.695)
 HUDSON_BAY_BATTLE = (-92.2, 57.1)  # P625 of the 1697 battle
 
 # ── route segments ──
-SEA1 = [LONDON, (-3.3, 58.96), (-12.0, 59.5), (-44.0, 59.8), (-56.0, 60.3), (-64.5, 60.6)]   # Orkney, Cape Farewell, Cape Chidley
-SEA2 = [(-64.5, 60.6), (-70.0, 61.9), (-77.5, 62.5), (-84.0, 60.8), (-91.0, 58.2), YORK]       # Hudson Strait, across the Bay
+SEA1 = [LONDON, (0.9, 51.5), (2.0, 52.1), (2.2, 52.9), (1.0, 54.5), (-1.0, 56.2), (-1.3, 57.4), (-2.6, 58.6),
+        (-2.8, 58.7), (-3.3, 58.715), (-3.55, 58.78), (-3.5, 58.92), (-3.36, 58.935), (-3.3, 58.96),
+        (-12.0, 59.5), (-44.0, 59.2), (-56.0, 60.3), (-64.5, 60.6)]   # Thames, North Sea, Pentland Firth, Hoy Sound to Stromness; south of Cape Farewell; Cape Chidley
+SEA2 = [(-64.5, 60.6), (-70.0, 61.9), (-72.5, 62.35), (-75.0, 62.95), (-77.0, 62.85), (-78.3, 62.75), (-81.0, 62.3),
+        (-84.0, 60.8), (-91.0, 58.2), YORK]       # Hudson Strait mid-channel, between Digges and Nottingham, north of Mansel, across the Bay
 SEA3 = [(-84.0, 60.8), (-81.0, 56.0), (-79.5, 53.0), RUPERT]                                    # down James Bay
 RAID = [MONTREAL, (-77.0, 46.2), (-79.4, 47.3), (-79.6, 48.9), (-80.3, 50.0), MOOSE]            # Ottawa River, Timiskaming, Abitibi
 INL1 = [YORK, (-94.5, 56.3), (-95.3, 54.9), NORWAY, (-99.3, 53.16), (-101.25, 53.82), CUMBERLAND]  # Hayes River, Lake Winnipeg, Saskatchewan
 INL2 = [CUMBERLAND, (-105.75, 53.2), (-108.3, 52.77), EDMONTON]
 INL3 = [EDMONTON, (-118.2, 52.4), (-118.12, 52.1), (-118.0, 50.3), COLVILLE, (-118.25, 47.95), (-118.98, 47.96), OKANOGAN,
         (-120.31, 47.42), (-119.9, 46.64), (-119.1, 46.23), NEZPERCES, (-119.34, 45.92), (-121.18, 45.6), (-121.89, 45.67), VANCOUVER_FT]  # Athabasca Pass, Boat Encampment, down the Columbia
-COAST1 = [VANCOUVER_FT, (-123.2, 47.0), LANGLEY]
-COAST2 = [LANGLEY, (-123.8, 49.3), (-125.9, 50.5), (-127.6, 50.8), MCLOUGHLIN, SIMPSON, STIKINE]
-COAST3 = [STIKINE, (-130.0, 54.2), (-127.6, 50.8), (-125.0, 49.6), VICTORIA]
+COAST1 = [VANCOUVER_FT, (-122.9, 46.1), (-122.9, 46.5), NISQUALLY, (-122.55, 47.27), (-122.42, 47.4), (-122.45, 47.6),
+          (-122.43, 47.8), (-122.6, 48.0), (-122.72, 48.15), (-122.8, 48.3), (-122.75, 48.45), (-122.78, 48.62), (-122.9, 48.8),
+          (-122.95, 49.02), (-122.75, 49.08), LANGLEY]   # Cowlitz Portage to Nisqually, up Puget Sound and Rosario Strait to Boundary Bay, rivers and portage to the Fraser
+NORTH = [(-123.8, 49.3), (-124.3, 49.37), (-124.58, 49.6), (-125.0, 49.85), (-125.22, 50.05), (-125.35, 50.15), (-125.45, 50.33),
+         (-125.9, 50.42), (-126.4, 50.52), (-126.9, 50.6), (-127.3, 50.75), (-127.6, 50.85)]   # Strait of Georgia west of Texada, Discovery Passage, Johnstone Strait, Queen Charlotte Strait
+NORTH2 = [(-128.6, 52.3), (-129.8, 52.8), (-131.0, 53.6), (-131.0, 54.3), (-130.65, 54.45)]          # Milbanke Sound, Hecate Strait, Chatham Sound
+NORTH3 = [(-130.75, 54.68), (-131.2, 54.72), (-131.7, 54.8), (-132.0, 55.3), (-132.3, 55.85), (-132.7, 56.05), (-132.6, 56.25)]  # Dixon Entrance, Clarence Strait, Stikine Strait
+COAST2 = [LANGLEY] + NORTH + [MCLOUGHLIN] + NORTH2 + [SIMPSON] + NORTH3 + [STIKINE]
+COAST3 = [STIKINE] + NORTH3[::-1] + [SIMPSON] + NORTH2[::-1] + [MCLOUGHLIN] + NORTH[::-1] + [(-123.35, 49.05), (-123.05, 48.78), (-123.25, 48.7), (-123.22, 48.5), (-123.3, 48.38), VICTORIA]  # back south, Boundary Pass, Haro Strait to Victoria
 
 BAY_POST = {"hbc": "#b91c1c"}
 
@@ -79,7 +88,7 @@ def build() -> dict:
             entities=[ent(*HBC, show=True), ent(*RL, show=True),
                       ent("Moose Factory", "Q3031892", role="founded 1673"),
                       ent("York Factory", "Q1313314", role="founded 1684")])
-    st.state("sea", active=True, line=chain(SEA1, SEA2))
+    st.state("sea", active=True, line=sea_chain(SEA1, SEA2))
     st.state("moose", active=True)
     st.state("albany", active=True)
     st.state("york", active=True)
@@ -170,10 +179,10 @@ def build() -> dict:
     st.step("coast", "Fort Langley and the northern coast", "1824 to 1838",
             """The 1818 treaty fixed the 49th parallel only as far as the Rockies, so the company looked for a site further west in case the line was extended. In 1824 James McMillan led three boats from Fort George to the lower Fraser River, and Fort Langley followed in 1827; it soon turned from furs to salmon. Fort Simpson on the Nass came in 1831, Fort McLoughlin in 1833 and the steamship Beaver in 1836, the first on this coast. By one account American competition on the coast was effectively over by 1837, and by 1838 the company had reached as far north as Fort Stikine in the Alaska Panhandle. Its hold on the coast also tightened its grip on the fur-rich New Caledonia district inland.""",
             date=when(1824, 5, end=(1838, 12)), camera={"center": [-126.0, 51.0], "zoom": 4.2},
-            entities=[ent(*HBC, show=True), ent("British Columbia", "Q1973", role="the later province")])
+            entities=[ent(*HBC, show=True), ent("Columbia District", "Q2980922", role="the company's Columbia Department")])
     st.hide("brigade")
     st.hide("express")
-    st.state("coast", active=True, line=chain(COAST1, COAST2))
+    st.state("coast", active=True, line=sea_chain(COAST1, COAST2))
     for fid in ("langley", "simpson", "mcloughlin", "stikine"):
         st.state(fid, active=True)
     st.put("steamer", start=list(LANGLEY), at=list(STIKINE), move="sail", via=COAST2[1:-1])
@@ -200,7 +209,7 @@ def build() -> dict:
                       ent("Guillaume Sayer", "Q3120179", role="Métis trader tried in 1849")])
     st.state("victoria", active=True)
     st.state("rupert-ft", active=True)
-    st.state("coast", line=chain(COAST1, COAST2, COAST3))
+    st.state("coast", line=sea_chain(COAST1, COAST2, COAST3))
     st.put("steamer", at=list(VICTORIA), move="sail", via=[(-123.15, 49.1), (-123.25, 48.7)])  # down the Fraser, Haro Strait
     conj(st)
 

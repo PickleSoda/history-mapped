@@ -85,7 +85,8 @@ def build() -> dict:
             camera={"center": [103.0, 4.0], "zoom": 5.6},
             entities=[ent("Sinking of HMS Prince of Wales and HMS Repulse", "Q700569", role="naval battle", show=False),
                       ent(*JAPAN, role="attacker", show=True), ent(*UK, role="defender", show=True)])
-    st.put("forcez", start=list(SINGAPORE), at=list(FORCE_Z_SITE), move="sail", via=[(104.3, 2.4)])
+    st.put("forcez", start=list(SINGAPORE), at=list(FORCE_Z_SITE), move="sail",
+           via=[(104.0, 1.24), (104.25, 1.29), (104.45, 1.42), (104.42, 1.9), (104.3, 2.4)])
     conj(st)
     st.put("jpeast", at=list(KOTA_BHARU))
 

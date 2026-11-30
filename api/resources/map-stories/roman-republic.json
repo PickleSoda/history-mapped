@@ -24,9 +24,9 @@
   ],
   "zoom": 3.6
  },
- "intro": "The Roman Republic began, in tradition, in 509 BCE with the expulsion of the last king and ended in 27 BCE\n        when the Senate gave Octavian the name Augustus. In between, a city-state in Latium won control of Italy, defeated\n        Carthage and the Hellenistic kingdoms, conquered Gaul and became hegemon of the Mediterranean world. This story follows\n        the territorial growth: the early wars with Latins and Etruscans, the Gallic sack, the Samnite and Pyrrhic wars, the\n        three Punic wars, the Macedonian and Seleucid wars, the rise of Marius and Sulla, Caesar's conquest of Gaul and the civil\n        wars that ended the Republic. The article stresses that the Republic was in near-perpetual war.",
+ "intro": "The Roman Republic began, in tradition, in 509 BCE with the expulsion of the last king and ended in 27 BCE\n        when the Senate gave Octavian the name Augustus. In between, a city-state in Latium won control of Italy, defeated\n        Carthage and the Hellenistic kingdoms, conquered Gaul and became hegemon of the Mediterranean world. This story follows\n        the territorial growth: the early wars with Latins and Etruscans, the Gallic sack, the Samnite and Pyrrhic wars, the\n        three Punic wars, the Macedonian and Seleucid wars, the rise of Marius and Sulla, Caesar's conquest of Gaul and the civil\n        wars that ended the Republic. Republican Rome was in a state of near-perpetual war.",
  "outcome": "Rome's rule grew from a Latian city to the whole Mediterranean, but the civil wars of 49-30 BCE destroyed the Republic; Octavian's title of Augustus in 27 is often taken as the start of the Empire.",
- "uncertainty": "All army and fleet routes are reconstructed waypoints, not sourced itineraries: Pyrrhus's, Hannibal's, the Roman\n        fleets, Scipio's, the eastern army's, Marius's, Sulla's, Caesar's and Octavian's. The shaded domain areas are hulls around named places, not borders. Sites\n        without checked points (Mylae, Ecnomus, Akragas, Cap Bon, Narbo, Populonia, the Rubicon, Sulla's position in Asia, Antioch, Zela,\n        Caralis) are approximate. The Allia and the Gallic sack are dated 390 by tradition and about 387 by most modern historians. The 509 foundation story, Cannae and other counts follow the traditional account and the article, and the\n        Republic's start is debated: modern scholars doubt the narrative of a popular revolution.",
+ "uncertainty": "All army and fleet routes are reconstructed waypoints, not sourced itineraries: Pyrrhus's, Hannibal's, the Roman\n        fleets, Scipio's, the eastern army's, Marius's, Sulla's, Caesar's and Octavian's. The shaded domain areas are hulls around named places, not borders. Sites\n        without checked points (Mylae, Ecnomus, Akragas, Cap Bon, Narbo, Populonia, the Rubicon, Sulla's position in Asia, Antioch, Zela,\n        Caralis) are approximate. The Allia and the Gallic sack are dated 390 by tradition and about 387 by most modern historians. The 509 date and the expulsion of the last king follow the traditional histories, and the\n        Republic's start is debated: modern scholars doubt the narrative of a popular revolution. Hannibal's army at the Ebro\n        is put at about 100,000 soldiers and 37 elephants, but the mobilisation for the invasion is also given as between\n        60,000 and 100,000 troops, and historians such as Serge Lancel have questioned the figures for the army that left\n        Hispania. Counts for Cannae differ: some 80,000 soldiers in eight legions, of whom only 14,500 escaped, or approximately\n        86,000 Roman and allied troops, of whom only about 15,000 survived, most of them from the camp garrisons that had not\n        fought. The Gallic Wars are dated 58 to 49 in one account and 58 to 50 in another, which notes that the war has no\n        precise end date; Caesar's troops were withdrawn in 50 as civil war approached.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -642,8 +642,36 @@
      38.22
     ],
     [
-     14.5901,
-     37.6618
+     15.45,
+     38.38
+    ],
+    [
+     15.7,
+     38.3
+    ],
+    [
+     15.62,
+     38.21
+    ],
+    [
+     15.56,
+     38.02
+    ],
+    [
+     15.45,
+     37.6
+    ],
+    [
+     15.42,
+     37.05
+    ],
+    [
+     15.22,
+     36.55
+    ],
+    [
+     14.45,
+     36.65
     ],
     [
      13.94,
@@ -3451,10 +3479,6 @@
        40.179
       ],
       [
-       14.2,
-       40.5
-      ],
-      [
        16.25,
        39.3
       ],
@@ -3492,6 +3516,38 @@
       [
        15.25,
        38.22
+      ],
+      [
+       15.45,
+       38.38
+      ],
+      [
+       15.7,
+       38.3
+      ],
+      [
+       15.62,
+       38.21
+      ],
+      [
+       15.56,
+       38.02
+      ],
+      [
+       15.45,
+       37.6
+      ],
+      [
+       15.42,
+       37.05
+      ],
+      [
+       15.22,
+       36.55
+      ],
+      [
+       14.45,
+       36.65
       ],
       [
        13.94,
@@ -3598,8 +3654,36 @@
        38.22
       ],
       [
-       14.5901,
-       37.6618
+       15.45,
+       38.38
+      ],
+      [
+       15.7,
+       38.3
+      ],
+      [
+       15.62,
+       38.21
+      ],
+      [
+       15.56,
+       38.02
+      ],
+      [
+       15.45,
+       37.6
+      ],
+      [
+       15.42,
+       37.05
+      ],
+      [
+       15.22,
+       36.55
+      ],
+      [
+       14.45,
+       36.65
       ],
       [
        13.94,
@@ -3641,7 +3725,7 @@
    "id": "hannibal",
    "title": "Hannibal crosses the Alps",
    "time": "219–216 BCE",
-   "narrative": "Carthage rebuilt its power in southern Hispania, and in 219 Hannibal took Saguntum, south of the Ebro, which began the Second Punic War. In 218 he crossed the Ebro with, the article gives, about 100,000 men and 37 elephants, passed through Gaul and over the Alps, perhaps by the Col de Clapier, losing nearly half his force. He then beat the Romans at the Ticino, the Trebia and Lake Trasimene. At Cannae in 216 he enveloped a Roman army the article puts at some 80,000: by its count only 14,500 escaped, and 80 senators died.",
+   "narrative": "Carthage rebuilt its power in southern Hispania, and in 219 Hannibal took Saguntum, south of the Ebro, which began the Second Punic War. In 218 he crossed the Ebro with about 100,000 men and 37 elephants, passed through Gaul and over the Alps, perhaps by the Col de Clapier, losing nearly half his force. He then beat the Romans at the Ticino, the Trebia and Lake Trasimene. At Cannae in 216 he enveloped a Roman army of some 80,000, of whom only 14,500 escaped, and 80 senators died.",
    "positions": {
     "rfleet": {
      "state": "hidden"
@@ -4932,7 +5016,7 @@
    "id": "sullaback",
    "title": "Sulla takes Rome",
    "time": "83–82 BCE",
-   "narrative": "Sulla came back from the East in 83 with a small but experienced army. Local feeling was against him at first, but a run of victories wore down resistance, and at the Battle of the Colline Gate, just outside Rome, his troops beat the Marian defenders and took the city. His soldiers ran riot, and Sulla drew up lists of the proscribed, who could be killed for their property without punishment; in November 82 he had himself made dictator. The route home is drawn as a simple line through Brundisium and Capua, because the article does not trace it.",
+   "narrative": "Sulla came back from the East in 83 with a small but experienced army. Local feeling was against him at first, but a run of victories wore down resistance, and at the Battle of the Colline Gate, just outside Rome, his troops beat the Marian defenders and took the city. His soldiers ran riot, and Sulla drew up lists of the proscribed, who could be killed for their property without punishment; in November 82 he had himself made dictator. The route home through Brundisium and Capua is a reconstruction.",
    "positions": {
     "sulla": {
      "at": [
@@ -5100,7 +5184,7 @@
    "id": "gaul",
    "title": "Caesar in Gaul",
    "time": "58–50 BCE",
-   "narrative": "Julius Caesar, after the consulship of 59 and an alliance with Pompey and Crassus, took Transalpine and Cisalpine Gaul and Illyria for five years and then more. His Gallic Wars ran from 58 to 49 by the article's count. He defeated large armies in 58 and 57, crossed to Britain in 55 and 54, the first Roman to do so, and broke a union of Gauls at Alesia. By 50 all of Gaul lay in Roman hands. Meanwhile Crassus had been killed in the east at Carrhae in 53, and the old alliance with Pompey was coming apart.",
+   "narrative": "Julius Caesar, after the consulship of 59 and an alliance with Pompey and Crassus, took Transalpine and Cisalpine Gaul and Illyria for five years and then more. His Gallic Wars began in 58. He defeated large armies in 58 and 57, crossed to Britain in 55 and 54, the first Roman to do so, and broke a union of Gauls at Alesia. By 50 all of Gaul lay in Roman hands. Meanwhile Crassus had been killed in the east at Carrhae in 53, and the old alliance with Pompey was coming apart.",
    "positions": {
     "sulla": {
      "state": "hidden"

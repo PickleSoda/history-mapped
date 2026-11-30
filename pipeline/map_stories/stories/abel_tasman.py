@@ -30,7 +30,7 @@ L5 = [FOULWIND, (171.9, -41.0), (172.0, -40.6), (172.5, -40.33), (173.1, -40.4),
 L6 = [GOLDEN, (173.8, -40.3), (172.9, -37.5), MARIA, KINGS]
 L7 = [KINGS, (178.0, -28.5), (-178.0, -24.0), TONGATAPU]
 L8 = [TONGATAPU, (-177.5, -19.5), CIKOBIA, (-179.5, -16.2), VANUA]
-L9 = [VANUA, (172.0, -12.0), (160.0, -7.0), (150.0, -3.5), (145.0, -3.0), (140.0, -1.8), (137.0, -0.6), (134.5, -0.2),
+L9 = [VANUA, (172.0, -12.0), (160.0, -7.0), (155.0, -3.2), (152.0, -1.6), (149.4, -2.2), (147.5, -3.1), (145.0, -3.0), (140.0, -1.8), (137.0, -0.6), (134.5, -0.2),
       (132.5, 0.1), (131.6, -0.55), (130.7, -0.65), (130.2, -0.7), (128.5, -2.2), (125.0, -3.0), (124.4, -5.0), (124.3, -6.3),
       (121.0, -6.6), (112.0, -5.5), (108.5, -5.75), BATAVIA]
 M1 = [BATAVIA, (108.5, -5.75), (112.0, -5.5), (118.0, -7.0), (124.6, -6.0), BANDA, (133.5, -7.2), (138.0, -8.7), (140.5, -9.5)]
@@ -52,13 +52,13 @@ def build() -> dict:
     st.state("batavia", active=True)
     st.put("fleet1", at=list(BATAVIA), state="ready")
 
-    st.step("mauritius", "Across to Mauritius", "14 August – 8 October 1642", """Tasman sailed from Batavia on 14 August 1642 and reached Mauritius after 22 days, on 5 September. The island offered fresh water and timber for repairs, and the crews could eat well, with help from the governor, Adriaan van der Stel. Mauritius was chosen as the turning point because of the prevailing winds: from there the ships could ride the westerlies east. The two ships stayed a little over four weeks and left on 8 October. The line across the Indian Ocean is a reconstruction, not a logged track.""",
+    st.step("mauritius", "Across to Mauritius", "14 August – 8 October 1642", """Tasman sailed from Batavia on 14 August 1642 and reached Mauritius after 22 days, on 5 September. The island offered fresh water and timber for repairs, and the crews could eat well, with help from the governor, Adriaan van der Stel. Mauritius was chosen as the turning point because of the prevailing winds: from there the ships could ride the westerlies east. The two ships stayed a little over four weeks and left on 8 October. The route across the Indian Ocean is a reconstruction, not a logged track.""",
             date=when(1642, 8, end=(1642, 10)), camera={"center": [82.0, -14.0], "zoom": 3.2}, entities=e_main)
     st.state("route", active=True, line=chain(L1))
     st.state("mauritius", active=True)
     st.put("fleet1", start=list(BATAVIA), at=list(MAURITIUS), move="sail", via=L1[1:-1]); conj(st)
 
-    st.step("forties", "Into the Roaring Forties", "8 October – 24 November 1642", """From Mauritius the two ships ran south into the Roaring Forties for a fast eastward crossing. No expedition had yet sailed so far east at that latitude; Pieter Nuyts had come closest in 1626 and 1627. On 7 November, nearly a month out, snow and hail made the ship's council turn northeast and aim instead for the Solomon Islands. The track here is a reconstruction from the dates the sources give, not a logged course.""",
+    st.step("forties", "Into the Roaring Forties", "8 October – 24 November 1642", """From Mauritius the two ships ran south into the Roaring Forties for a fast eastward crossing. No expedition had yet sailed so far east at that latitude; Pieter Nuyts had come closest in 1626 and 1627. On 7 November, nearly a month out, snow and hail made the ship's council turn northeast and aim instead for the Solomon Islands. The track is reconstructed from the recorded dates, not a logged course.""",
             date=when(1642, 10, end=(1642, 11)), camera={"center": [100.0, -38.0], "zoom": 3.0}, entities=e_main)
     st.state("route", line=chain(L1, L2))
     st.put("fleet1", at=list(TAS_SIGHT), move="sail", via=L2[1:-1]); conj(st)
@@ -95,14 +95,14 @@ def build() -> dict:
     st.state("route", line=chain(L1, L2, L3, L4, L5, L6))
     st.put("fleet1", at=list(KINGS), move="sail", via=L6[1:-1]); conj(st)
 
-    st.step("tonga", "Tonga", "20 January 1643", """Heading northeast, the ships came on the Tongan archipelago on 20 January 1643. This was on the way back to Batavia. The route from the Three Kings is reconstructed, and the point at Tongatapu stands for the whole archipelago. The ships were then about five weeks past their first sighting of New Zealand, which Tasman took for the western side of the Southern Land; that continent itself had not appeared.""",
+    st.step("tonga", "Tonga", "20 January 1643", """Heading northeast, the ships came on the Tongan archipelago on 20 January 1643. This was on the way back to Batavia. The route from the Three Kings is reconstructed, and the position at Tongatapu is an approximation for the whole archipelago. The ships were then about five weeks past their first sighting of New Zealand, which Tasman took for the western side of the Southern Land; that continent itself had not appeared.""",
             date=when(1643, 1, end=(1643, 1)), camera={"center": [-178.0, -25.0], "zoom": 4.6},
             entities=e_main + [ent("Tuʻi Tonga Empire", "Q842390", role="Tongan archipelago")])
     st.state("route", line=chain(L1, L2, L3, L4, L5, L6, L7))
     st.state("tonga", active=True)
     st.put("fleet1", at=list(TONGATAPU), move="sail", via=L7[1:-1]); conj(st)
 
-    st.step("fiji", "Reefs of Fiji", "Early 1643", """Sailing on, Tasman's ships came close to wreck on the dangerous reefs of northeastern Fiji. He charted the eastern tip of Vanua Levu and Cikobia-i-Lau before making his way back into the open sea. Fiji, like Tonga, lay on his route back to Batavia, and the point drawn at the eastern tip of Vanua Levu is approximate. The exact track through the reefs is not recoverable here; the line is a schematic reconstruction around those two charted points.""",
+    st.step("fiji", "Reefs of Fiji", "Early 1643", """Sailing on, Tasman's ships came close to wreck on the dangerous reefs of northeastern Fiji. He charted the eastern tip of Vanua Levu and Cikobia-i-Lau before making his way back into the open sea. Fiji, like Tonga, lay on his route back to Batavia, and the position at the eastern tip of Vanua Levu is approximate. The track through the reefs is a schematic reconstruction around those two charted points.""",
             date=when(1643, 1, end=(1643, 2)), camera={"center": [-179.0, -17.5], "zoom": 5.5}, entities=e_main)
     st.state("route", line=chain(L1, L2, L3, L4, L5, L6, L7, L8))
     st.put("fleet1", at=list(VANUA), move="sail", via=L8[1:-1]); conj(st)
@@ -113,13 +113,13 @@ def build() -> dict:
     st.state("route", line=chain(L1, L2, L3, L4, L5, L6, L7, L8, L9))
     st.put("fleet1", at=list(BATAVIA), move="sail", via=L9[1:-1]); conj(st)
 
-    st.step("second", "Second voyage: New Guinea", "From 30 January 1644", """Tasman left Batavia on 30 January 1644 with three vessels, Limmen, Zeemeeuw and the tender Braek. He followed the south coast of New Guinea eastward, hoping to find a passage to the east side of New Holland. His track is not traced here beyond the general direction. The Torres Strait lay between New Guinea and Australia, but Tasman missed it. The Company wanted a way to the eastern side of New Holland, a coast it knew only in pieces from accidental sightings, and the three vessels were meant to find it.""",
+    st.step("second", "Second voyage: New Guinea", "From 30 January 1644", """Tasman left Batavia on 30 January 1644 with three vessels, Limmen, Zeemeeuw and the tender Braek. He followed the south coast of New Guinea eastward, hoping to find a passage to the east side of New Holland. Beyond its general direction, his track is a reconstruction. The Torres Strait lay between New Guinea and Australia, but Tasman missed it. The Company wanted a way to the eastern side of New Holland, a coast it knew only in pieces from accidental sightings, and the three vessels were meant to find it.""",
             date=when(1644, 1, end=(1644, 4)), camera={"center": [127.0, -9.0], "zoom": 4.2}, entities=e_main)
     st.hide("fleet1")
     st.state("route2", active=True, line=chain(M1))
     st.put("fleet2", start=list(BATAVIA), at=list(M1[-1]), move="sail", via=M1[1:-1]); conj(st)
 
-    st.step("carpentaria", "The north Australian coast", "mid 1644", """Missing the strait, Tasman followed the shore of the Gulf of Carpentaria and then the north Australian coast westward, mapping it and noting New Holland and its people. Only the general course is documented; the line drawn from the gulf to the northwest coast of Australia is a schematic reconstruction. The Company was left with a charted coast, but no promising area for trade and no useful new shipping route.""",
+    st.step("carpentaria", "The north Australian coast", "mid 1644", """Missing the strait, Tasman followed the shore of the Gulf of Carpentaria and then the north Australian coast westward, mapping it and noting New Holland and its people. Only the general course is documented; the route from the gulf to the northwest coast of Australia is a schematic reconstruction. The Company was left with a charted coast, but no promising area for trade and no useful new shipping route.""",
             date=when(1644, 4, end=(1644, 7)), camera={"center": [128.0, -14.0], "zoom": 4.2}, entities=e_main)
     st.state("route2", line=chain(M1, M2))
     st.put("fleet2", at=list(M2[-1]), move="sail", via=M2[1:-1]); conj(st)
@@ -147,7 +147,7 @@ def build() -> dict:
         camera={"center": [140.0, -22.0], "zoom": 2.2},
         intro="""In 1642 the Dutch East India Company sent Abel Tasman from Batavia with two small ships, Heemskerck and Zeehaen, to look for new lands and trade in the unknown south and east. Sailing by Mauritius and then east in the Roaring Forties, he reached the west coast of Tasmania, which he named Van Diemen's Land, and in December became the first European to sight New Zealand. A fatal clash with Maori in Golden Bay followed. Returning by Tonga and the reefs of Fiji, he reached Batavia in June 1643. In 1644 he led a second voyage along the south coast of New Guinea and the north Australian coast. The Company judged the results disappointing, and for over a century no European returned to Tasmania or New Zealand.""",
         outcome="Tasman's voyages charted parts of Tasmania, New Zealand, Fiji and the north Australian coast, but the Company found neither a promising area for trade nor a useful new shipping route, and for over a century no Europeans visited Tasmania or New Zealand again.",
-        uncertainty="All open-sea legs are reconstructed from the dates and places in the Wikipedia article; the Roaring Forties track, the approaches to Tonga and Fiji, the route home in 1643 and the whole 1644 route (including the missed Torres Strait and the course to Australia's northwest) are conjectural. The Tongatapu point stands for the Tongan archipelago, and the eastern tip of Vanua Levu is approximate. Place names given by Tasman do not all match their modern locations.",
+        uncertainty="All open-sea legs are reconstructed from the recorded dates and places; the Roaring Forties track, the approaches to Tonga and Fiji, the route home in 1643 and the whole 1644 route (including the missed Torres Strait and the course to Australia's northwest) are conjectural. The position at Tongatapu is an approximation for the Tongan archipelago as a whole, and the position at the eastern tip of Vanua Levu is approximate. Place names given by Tasman do not all match their modern locations.",
         legend=[{"swatch": "#1d4ed8", "label": "Route (reconstructed)", "style": "line"}],
         sources=[{"title": "Abel Tasman — Wikipedia", "url": "https://en.wikipedia.org/wiki/Abel_Tasman", "kind": "web"}],
         sides=[{"id": "voc", "name": "Dutch East India Company", "color": "#1d4ed8", "polity": {"name": VOC[0], "wikidata": VOC[1]}}],

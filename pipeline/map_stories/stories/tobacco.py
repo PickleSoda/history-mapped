@@ -33,17 +33,33 @@ COSTA_MINA = (-1.0, 5.0)
 CAPE = (18.474, -34.357)
 CHESAPEAKE = (-76.2, 37.0)
 
-ATL1 = [HAVANA, (-70.0, 26.0), (-40.0, 33.0), (-20.0, 37.0), SEVILLE]
-LIS = [SEVILLE, (-8.0, 36.7), LISBON]
-EAST = [LISBON, (-17.0, 28.0), (-20.0, 5.0), (3.0, -30.0), CAPE, (40.0, -25.0), (60.0, -5.0), GOA]
-FR = [LISBON, (-9.0, 43.5), (-3.0, 47.0), PARIS]
-ENG = [BRISTOL, (-6.0, 49.5), (-30.0, 40.0), (-60.0, 36.0), ROANOKE]
-RETURN = [CHESAPEAKE, (-60.0, 38.0), (-25.0, 46.0), (-8.0, 50.0), LONDON]
+TAGUS = (-9.32, 38.65)          # mouth of the Tagus below Lisbon
+GUADALQUIVIR = (-6.4, 36.75)    # off the Guadalquivir mouth, Gulf of Cadiz
+ST_VINCENT = (-9.3, 36.7)       # off Cape St Vincent
+SEN_COAST = (-17.05, 14.3)      # Petite Cote, south of Cap-Vert
+# Up the Channel and the Thames to London.
+CHANNEL = [(-5.6, 49.75), (-2.5, 50.2), (0.0, 50.5), (1.45, 50.95), (1.6, 51.3), (1.0, 51.5), (0.45, 51.47), LONDON]
+# Down the Moroccan and Saharan coast, east of the outer Canaries.
+AFR_W = [(-12.0, 33.0), (-13.4, 28.4), (-15.5, 26.0), (-17.0, 23.5), (-17.8, 20.5)]
+
+ATL1 = [HAVANA, (-80.5, 23.8), (-79.7, 25.8), (-78.5, 28.5), (-72.0, 30.0), (-40.0, 33.0), (-20.0, 37.0), ST_VINCENT, GUADALQUIVIR, SEVILLE]
+LIS = [SEVILLE, GUADALQUIVIR, ST_VINCENT, (-9.5, 38.4), TAGUS, LISBON]
+# Round the Cape of Good Hope, up the Mozambique Channel and across to Goa.
+EAST = [LISBON, (-17.0, 28.0), (-20.0, 5.0), (3.0, -30.0), CAPE, (20.0, -35.3), (27.0, -34.6), (33.0, -30.5),
+        (36.0, -25.5), (40.0, -20.0), (42.5, -15.0), (42.0, -10.5), (42.0, -4.0), GOA]
+FR = [LISBON, TAGUS, (-9.6, 38.6), (-9.9, 40.0), (-9.6, 43.1), (-8.0, 44.0), (-3.0, 47.0), PARIS]
+# Down the Avon and the Bristol Channel, past Land's End.
+ENG = [BRISTOL, (-2.75, 51.5), (-3.2, 51.33), (-4.5, 51.35), (-6.2, 50.3), (-30.0, 40.0), (-60.0, 36.0), ROANOKE]
+RETURN = [CHESAPEAKE, (-60.0, 38.0), (-25.0, 46.0), (-8.0, 49.6)] + CHANNEL
 HOME = [ROANOKE] + RETURN[1:]
-OTT = [SEVILLE, (3.0, 38.0), (15.0, 35.5), (25.0, 36.0), ISTANBUL]
+# Through the Strait of Gibraltar, the Sicilian channel, the Aegean and the Dardanelles.
+OTT = [SEVILLE, GUADALQUIVIR, (-6.4, 36.2), (-5.6, 35.95), (-2.0, 36.3), (3.0, 37.8), (8.5, 37.9), (11.5, 37.4),
+       (13.0, 36.4), (14.5, 35.5), (23.15, 36.02), (25.0, 36.1), (26.2, 36.3), (26.15, 37.1), (25.8, 37.45),
+       (25.2, 38.4), (25.6, 39.45), (25.85, 39.85), (26.19, 40.02), (26.39, 40.14), (26.68, 40.38),
+       (27.0, 40.47), (27.3, 40.6), (27.42, 40.72), (28.0, 40.85), (28.5, 40.85), ISTANBUL]
 CARAV = [MOROCCO, (-6.0, 30.0), (-5.0, 23.0), TIMBUKTU]
-GAMB = [(-1.5, 46.0), (-14.0, 33.0), SENEGAL]
-SOUTH = [LISBON, (-20.0, 10.0), (3.0, -15.0), LUANDA]
+GAMB = [(-1.5, 46.0), (-8.5, 44.5), (-10.0, 43.0), (-10.2, 38.5)] + AFR_W + [(-17.0, 17.0), (-17.7, 15.0), (-17.7, 14.55), SEN_COAST]
+SOUTH = [LISBON, TAGUS, (-10.2, 38.5)] + AFR_W + [(-20.0, 10.0), (3.0, -15.0), LUANDA]
 BRAZ = [SALVADOR, (-25.0, -5.0), (-10.0, 0.0), COSTA_MINA]
 LEVANT = [ISTANBUL, (32.0, 38.0), (36.5, 36.5), DAMASCUS]
 
@@ -62,7 +78,7 @@ SAADI = ("Saadi dynasty", "Q1136188")
 def build() -> dict:
     st = Story()
 
-    st.step("cuba", "A smoke in Cuba", "1492", """Tobacco was an old American plant long before any European saw it. Archaeological finds point to human use thousands of years back, and many peoples smoked it, took it as medicine or offered it in ceremony and carried it as a trade item. Columbus landed on the northeast coast of Cuba in October 1492, and scouts he sent inland found men with lit rolls of dried leaf, as Bartolome de las Casas later described, drawing in smoke through the other end. From this island and from Hispaniola the plant first entered Spanish hands. The shaded area marks only the lands round the Gulf and the Caribbean, part of a far wider American range, drawn loosely.""",
+    st.step("cuba", "A smoke in Cuba", "1492", """Tobacco was an old American plant long before any European saw it. Archaeological finds point to human use thousands of years back, and many peoples smoked it, took it as medicine or offered it in ceremony and carried it as a trade item. Columbus landed on the northeast coast of Cuba in October 1492, and scouts he sent inland found men with lit rolls of dried leaf, as Bartolome de las Casas later described, drawing in smoke through the other end. From this island and from Hispaniola the plant first entered Spanish hands. The lands round the Gulf and the Caribbean were only part of the plant's far wider American range, and their outline is approximate.""",
             date=when(1492, 10, end=(1492, 12)), camera={"center": [-80.0, 24.0], "zoom": 3.4},
             entities=[ent(*SPAIN, role="the first Europeans to meet tobacco", show=True),
                       ent("Christopher Columbus", "Q7322", role="leader of the first voyage"),
@@ -70,7 +86,7 @@ def build() -> dict:
     st.state("homeland", active=True, area=hull(TABASCO, HAVANA, HISPANIOLA, (-85.0, 32.0), (-78.0, 40.0), km=250))
     st.note(CUBA_NE, "Rolls of leaf smoked inland, northeast Cuba", "event")
 
-    st.step("spain", "A tobacco merchant in Lisbon", "1528-1533", """The Spanish introduced tobacco to Europeans in about 1528, and the traffic sprang up quickly: by 1533 Diego Columbus had mentioned a tobacco merchant of Lisbon in his will. The French, Spanish and Portuguese at first called the plant the sacred herb, for its perceived medicinal value. Havana and Santo Domingo stand for the Caribbean ports of departure. The ship in the picture stands for the many unrecorded crossings to Seville and on to Lisbon, whose route is reconstructed.""",
+    st.step("spain", "A tobacco merchant in Lisbon", "1528-1533", """The Spanish introduced tobacco to Europeans in about 1528, and the traffic sprang up quickly: by 1533 Diego Columbus had mentioned a tobacco merchant of Lisbon in his will. The French, Spanish and Portuguese at first called the plant the sacred herb, for its perceived medicinal value. The Caribbean ports of departure and the many crossings to Seville and on to Lisbon are not recorded; Havana and Santo Domingo are representative ports, and the route is a reconstruction.""",
             date=when(1528, end=(1533, 12)), camera={"center": [-40.0, 33.0], "zoom": 2.9},
             entities=[ent(*SPAIN, role="first carriers to Europe", show=True), ent(*PORT, role="early port of call", show=True)])
     st.state("havana", active=True)
@@ -81,7 +97,7 @@ def build() -> dict:
     st.put("spanish-ship", start=list(HAVANA), at=list(LISBON), move="sail", via=ATL1[1:] + LIS[1:-1])
     conj(st)
 
-    st.step("japan", "Portuguese ships towards Japan", "1542", """The Japanese were introduced to tobacco by Portuguese sailors in 1542. The sources give the year and the carriers but neither the route nor the landing. The line drawn here is a reconstruction of the Portuguese sea road to Asia, from Lisbon round the Cape of Good Hope to Goa in India; Japan itself lies far beyond the frame. Later, in the Edo period, the shogunate would scorn some of the earliest Japanese tobacco plantations for wasting farmland that should have grown food.""",
+    st.step("japan", "Portuguese ships towards Japan", "1542", """The Japanese were introduced to tobacco by Portuguese sailors in 1542. The year and the carriers are recorded, but neither the route nor the landing. The line from Lisbon round the Cape of Good Hope to Goa in India is a reconstruction of the Portuguese sea road to Asia; Japan itself lies far to the east of Goa. Later, in the Edo period, the shogunate would scorn some of the earliest Japanese tobacco plantations for wasting farmland that should have grown food.""",
             date=when(1542), camera={"center": [30.0, -5.0], "zoom": 2.4},
             entities=[ent(*PORT, role="carriers", show=True), ent(*TOKU, role="later critic of tobacco farming")])
     st.state("indian", active=True, line=chain(EAST))
@@ -90,7 +106,7 @@ def build() -> dict:
     st.put("port-ship", start=list(LISBON), at=list(GOA), move="sail", via=EAST[1:-1])
     conj(st)
 
-    st.step("england", "A sailor in Bristol", "1556-1573", """The first report of a smoking Englishman is of a sailor in Bristol in 1556, seen sending smoke from his nostrils. John Hawkins is credited with bringing the first tobacco seeds to England, and by 1573 William Harrison's chronology mentions smoking in the country, well before Raleigh's men sent Virginia leaf home. The map marks Bristol, the port of that first sighting, and London; the English lane across the Atlantic only appears once there was an English post in America.""",
+    st.step("england", "A sailor in Bristol", "1556-1573", """The first report of a smoking Englishman is of a sailor in Bristol in 1556, seen sending smoke from his nostrils. John Hawkins is credited with bringing the first tobacco seeds to England, and by 1573 William Harrison's chronology mentions smoking in the country, well before Raleigh's men sent Virginia leaf home. Bristol was the port of that first sighting.""",
             date=when(1556, end=(1573, 12)), camera={"center": [-5.0, 48.0], "zoom": 4.0},
             entities=[ent(*ENGL, role="smokers before colonies", show=True)])
     st.state("bristol", active=True)
@@ -122,7 +138,7 @@ def build() -> dict:
     st.put("english-ship", start=list(BRISTOL), at=list(ROANOKE), move="sail", via=ENG[1:-1])
     conj(st)
 
-    st.step("africa", "Leaf into Africa", "c. 1600-1650", """Around 1600 French merchants brought tobacco to what are now Gambia and Senegal. At the same time caravans from Morocco carried it to the country around Timbuktu, and the Portuguese took the plant to southern Africa, so that by the 1650s tobacco was established across the continent. The caravan and ship lines are reconstructions; the sources give the carriers and regions, not the roads.""",
+    st.step("africa", "Leaf into Africa", "c. 1600-1650", """Around 1600 French merchants brought tobacco to what are now Gambia and Senegal. At the same time caravans from Morocco carried it to the country around Timbuktu, and the Portuguese took the plant to southern Africa, so that by the 1650s tobacco was established across the continent. The carriers and regions are recorded but not the roads, so the caravan and ship routes are reconstructions.""",
             date=when(1600, end=(1650, 12)), camera={"center": [0.0, 12.0], "zoom": 3.2},
             entities=[ent(*PORT, role="took the plant to southern Africa", show=True),
                       ent(*SAADI, role="Morocco, whose caravans reached Timbuktu", show=True)])
@@ -137,7 +153,7 @@ def build() -> dict:
     st.put("port-ship", start=list(LISBON), at=list(LUANDA), move="sail", via=SOUTH[1:-1])
     conj(st)
 
-    st.step("ottoman", "Smoke in the Ottoman world", "1602", """Tobacco came to the Ottoman Empire in the late sixteenth century, brought by the Spanish, and doctors first prescribed it as medicine before further study blamed it for dizziness, fatigue and a foul mouth. In the wider Islamic world the earliest known fatwa against tobacco dates from 1602; the source does not say where it was issued. The sea lane from Seville via the central Mediterranean to Istanbul is drawn as a reconstruction; the sources name the Spanish as carriers, not a port or route.""",
+    st.step("ottoman", "Smoke in the Ottoman world", "1602", """Tobacco came to the Ottoman Empire in the late sixteenth century, brought by the Spanish, and doctors first prescribed it as medicine before further study blamed it for dizziness, fatigue and a foul mouth. In the wider Islamic world the earliest known fatwa against tobacco dates from 1602. The Spanish are named as the carriers, but no port or route is recorded, so the sea lane from Seville via the central Mediterranean to Istanbul is a reconstruction.""",
             date=when(1602), camera={"center": [20.0, 38.0], "zoom": 4.0},
             entities=[ent(*OTTO, role="adopted tobacco and debated it", show=True), ent("Istanbul", "Q406", role="imperial capital")])
     st.state("ott-lane", active=True, line=chain(OTT))
@@ -180,7 +196,7 @@ def build() -> dict:
     st.put("bahia-ship", start=list(SALVADOR), at=list(COSTA_MINA), move="trade", via=BRAZ[1:-1])
     conj(st)
 
-    st.step("java", "Smoke across Islam and Java", "1682-1700", """In 1682 the Damascene jurist al-Nabulsi wrote that tobacco had become extremely famous in all the countries of Islam, and that children of five took to it. By the end of the seventeenth century it had also reached Java, where Dutch East India Company mercenaries recorded it grown and smoked as a crude wrapped roll. Java lies far east of this frame, so the map shows the Levant road to Damascus; the link to Java is not drawn.""",
+    st.step("java", "Smoke across Islam and Java", "1682-1700", """In 1682 the Damascene jurist al-Nabulsi wrote that tobacco had become extremely famous in all the countries of Islam, and that children of five took to it. By the end of the seventeenth century it had also reached Java, where Dutch East India Company mercenaries recorded it grown and smoked as a crude wrapped roll. The road from Istanbul to Damascus is a reconstruction.""",
             date=when(1682, end=(1700, 12)), camera={"center": [30.0, 38.0], "zoom": 4.2},
             entities=[ent(*DUTCH, role="company men who recorded it in Java", show=True),
                       ent(*OTTO, role="al-Nabulsi's remark on Islamic lands", show=True)])
@@ -236,7 +252,7 @@ def build() -> dict:
         camera={"center": [10.0, 25.0], "zoom": 1.9},
         intro="""Tobacco was grown and smoked in the Americas for thousands of years before Europeans met it in Cuba in 1492. Within two centuries it crossed the Atlantic, reached Africa, the Ottoman lands, Japan and Java, and became a heavily traded commodity. It went in ships and caravans along the lanes of empire and the Atlantic slave trade, used first as medicine and then for pleasure. A sultan, a patriarch and an emperor banned it, a king taxed it and a pope condemned it in churches, mostly in vain, and by the 1650s it was established across Africa. This replay follows the leaf from the Caribbean to the plantations of Virginia and Bahia and to the smokers of three continents.""",
         outcome="By 1700 tobacco was a major industry in Europe and its colonies, and most major civilisations had been introduced to it, many making it their own.",
-        uncertainty="Every lane is reconstructed, not traced. The sources name the carriers (the Spanish to the Ottoman lands, Moroccan caravans to Timbuktu, French and Portuguese ships to Africa) but no ports or roads; for Japan they give only the year and the Portuguese sailors, and for the Levant line no carrier at all. The Japanese and Javanese arrivals lie outside the frame and are not drawn. The Cuban note is placed inland from the northeast-coast landing; the sources say only the interior of Cuba. Seville, Istanbul, Luanda, Costa da Mina and other points stand for wider coasts, and every shaded region is an approximate hull. The sources differ on the first arrival in Spain (about 1528, or the seeds of 1559) and date the will of Diego Columbus naming a Lisbon tobacco merchant only as 'by 1533'. One dates Rolfe's first cash crop to 1612, another ties it to his arrival in 1609. The Ottoman arrival is given only as the late sixteenth century, the 1602 fatwa is not placed, and the Bahia trade is dated only to the seventeenth and eighteenth centuries.",
+        uncertainty="Every route is a reconstruction. The carriers are recorded (the Spanish to the Ottoman lands, Moroccan caravans to Timbuktu, French and Portuguese ships to Africa) but no ports or roads; for Japan only the year and the Portuguese sailors are recorded, and for the road from Istanbul to Damascus no carrier at all. No route is reconstructed beyond Goa towards Japan, or to Java. The scouts' sighting in Cuba is recorded only as in the interior of the island; its place inland from the northeast-coast landing is a reconstruction. Seville, Istanbul, Luanda, Costa da Mina and the other named places are representative of wider coasts, and every regional outline is approximate. Accounts differ on the first arrival in Spain: one gives about 1528, another the seeds Francisco Hernandez de Toledo brought in 1559. The will of Diego Columbus naming a Lisbon tobacco merchant is dated only as 'by 1533'. One account dates Rolfe's first cash crop to 1612, another ties it to his arrival in 1609. The Ottoman arrival is dated only to the late sixteenth century, the 1602 fatwa is given without a place of issue, and the Bahia trade is dated only to the seventeenth and eighteenth centuries.",
         legend=[{"swatch": "#92400e", "label": "Tobacco lane (reconstructed)", "style": "line"},
                 {"swatch": "#65a30d", "label": "Spread of the leaf", "style": "fill"}],
         sources=[{"title": "Tobacco, Wikipedia", "url": "https://en.wikipedia.org/wiki/Tobacco", "kind": "web"},

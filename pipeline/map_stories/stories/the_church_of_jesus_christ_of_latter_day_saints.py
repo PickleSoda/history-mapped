@@ -57,7 +57,7 @@ OHIO = ("Ohio", "Q1397")
 MISSOURI = ("Missouri", "Q1581")
 ILLINOIS = ("Illinois", "Q1204")
 UTAH = ("Utah Territory", "Q128026")
-NEBRASKA = ("Nebraska", "Q1553")
+INDIAN_COUNTRY = ("Indian Territory", "Q868245")  # Indian Country of the 1834 act; cut back by the Kansas-Nebraska Act of 1854
 JS = ("Joseph Smith", "Q47102")
 BY = ("Brigham Young", "Q203559")
 CHURCH = ("The Church of Jesus Christ of Latter-day Saints", "Q42504")
@@ -163,7 +163,7 @@ def build() -> dict:
     st.step("winterq", "Winter Quarters on the Missouri", "Winter 1846 to 1847",
             """Unable to reach the Great Basin that season, the Saints wintered on the Missouri River. Some founded Kanesville on the Iowa side, today's Council Bluffs; others crossed to the west bank, in present-day Nebraska, and built Winter Quarters, the largest camp. Accounts of its size differ: about 2,500 people and more than 800 cabins in one, an estimated 3,500 people in 700 dwellings in another. Others wintered in Iowa and nearby states. The Mormon Battalion, a volunteer infantry unit enlisted for the Mexican-American War, left in July 1846 and took some of the men away.""",
             date=when(1846, 7, end=(1847, 3)), camera={"center": [-95.9, 41.3], "zoom": 8.5},
-            entities=[ent(*BY, role="led the winter camp"), ent(*NEBRASKA, role="present-day state; then unorganized territory")])
+            entities=[ent(*BY, role="led the winter camp"), ent(*INDIAN_COUNTRY, role="unorganized Indian Country west of the Missouri, where the camp stood")])
     st.state("kanesville", active=True)
     st.state("winterq", active=True)
     st.put("church", at=list(WINTERQ), move="migrate")
@@ -171,7 +171,7 @@ def build() -> dict:
     st.step("vanguard", "The vanguard company to the Salt Lake Valley", "April to July 1847",
             """On 5 April 1847 a vanguard company of 143 men, three women and two children with 73 wagons left Winter Quarters. It reached Fort Laramie on 1 June and went on along the Oregon Trail past South Pass to Fort Bridger on 7 July. There Young chose the rougher track used by the Donner-Reed party the year before; the company came down Echo Canyon and over Big Mountain, and a "mountain fever" struck Young and several others. The company entered the Salt Lake Valley in July 1847, then outside the United States.""",
             date=when(1847, 4, end=(1847, 7)), camera={"center": [-103.0, 41.5], "zoom": 4.6},
-            entities=[ent(*BY, role="leader of the vanguard"), ent(*NEBRASKA, role="present-day state the trail crossed")])
+            entities=[ent(*BY, role="leader of the vanguard"), ent(*INDIAN_COUNTRY, role="unorganized Indian Country the trail crossed")])
     st.state("route-platte", active=True, line=chain(LEG_PLATTE))
     st.state("laramie", active=True)
     st.state("bridger", active=True)

@@ -340,7 +340,7 @@ def build() -> dict:
     st.state("r-galleys", line=sea_chain(G1, G2))
     st.put("ru-galleys", at=list(ALAND), move="sail", via=(G1 + G2)[1:-1])
     conj(st)
-    st.put("sw-fleet", start=list(HUM), at=[22.6, 59.7], move="sail", via=[[12.7, 55.5], *F1[:-1]])
+    st.put("sw-fleet", start=list(KARL), at=[22.6, 59.7], move="sail", via=F1[1:-1])
     conj(st)
     st.note(offset_pt(NAPUE, 0.3, 0.1), "Napue, 2 March 1714", "clash")
     st.note(offset_pt(GANGUT, -0.2, -0.3), "Gangut, 7 Aug 1714", "clash")
@@ -471,10 +471,10 @@ def build() -> dict:
         later the Swedish field army was lost. The coalition re-formed. Russia took the Baltic provinces and Finland, the Swedish king fell at Fredriksten in 1718, Russian galleys burned the Swedish
         coast, and the Peace of Nystad in 1721 made Russia the Baltic's leading power.""",
         outcome="Anti-Swedish coalition victory: Russia gained Estonia, Livonia and Ingria at Nystad; Hanover and Prussia took Swedish lands in Germany.",
-        uncertainty="""All of Charles XII's routes, the 1700 Baltic crossing, the flight to Bender, the ride home and the Russian galley tracks are reconstructed from the
-        sources' place names and marked conjectural. Perevolochna's exact spot, Baturyn, Staket and every shaded region (Ingria, Scania, Livonia and Estonia, Finland, the raided coast) are approximate.
+        uncertainty="""All of Charles XII's routes, the 1700 Baltic crossing, the flight to Bender, the ride home and the Russian galley tracks are reconstructed from
+        recorded place names and are conjectural. Perevolochna's exact spot, Baturyn, Staket and the extents of Ingria, Scania, Livonia and Estonia, Finland and the raided coast are approximate.
         Dates are new style, except Charles XII's death, given as 30 November 1718 old style, and Nystad, given in both styles.
-        Lesnaya is 9 October in its article, while Wikidata gives 28 September, eleven days earlier; Gangut is 27 July old style,
+        Lesnaya is dated 9 October; a date of 28 September, eleven days earlier, is also given without a named source. Gangut is 27 July old style,
         7 August new.""",
         legend=[{"swatch": "#1d4ed8", "label": "Sweden and allies, Charles's marches (reconstructed)", "style": "line"},
                 {"swatch": "#b91c1c", "label": "Russia and the coalition", "style": "line"},

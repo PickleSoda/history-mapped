@@ -119,7 +119,7 @@ def build() -> dict:
             """Muslim lords of Zaragoza, Girona, Barcelona and Huesca, enemies of the emir in Cordoba, asked Charlemagne for help. He crossed the Pyrenees in 778 but found Zaragoza's gates shut, and his rearguard was destroyed by Basques at Roncevaux on the way home. His son Louis, at the head of an army, besieged Barcelona for seven months until it surrendered in 801. Behind the passes the Franks set up vassal regions: Pamplona, Aragon and Catalonia, the last built of small counties that became the Marca Hispanica. These small states mattered more for what they held than for what they conquered.""",
             date=when(778, end=(801, 12)), camera={"center": [0.5, 42.0], "zoom": 5.6},
             entities=[ent("Charlemagne", "Q3044", role="crossed the Pyrenees, 778"),
-                      ent(*NAV, role="heir of Pamplona"),
+                      ent("Battle of Roncevaux Pass", "Q1233475", role="rearguard destroyed, 778"),
                       ent("Catalan counties", "Q1232459", role="Frankish march"),
                       ent("Barcelona", "Q1492", role="taken in 801")])
     st.hide("ast")

@@ -45,7 +45,7 @@ POL_BOH = ("Bohemia", "Q39193")
 POL_HUN = ("Kingdom of Hungary", "Q171150")
 POL_ORD = ("Teutonic Order", "Q48189")
 
-BALTIC = [LUBECK, (11.25, 54.55), (13.7, 54.85), (16.6, 54.9), (18.6, 56.0), (21.0, 57.35), (22.3, 57.8), (23.6, 57.3), RIGA]
+BALTIC = [LUBECK, (10.79, 53.893), (10.865, 53.935), (10.95, 54.02), (11.45, 54.25), (12.25, 54.58), (13.7, 54.85), (16.6, 54.9), (18.6, 56.0), (21.0, 57.35), (22.3, 57.8), (23.6, 57.3), RIGA]
 CRUSADE = [MAGDEBURG, HAVELBERG, DEMMIN, SZCZECIN]
 RHINE = [COLOGNE, MAGDEBURG, POZNAN, GRUDZIADZ, ELBING, KONIGSBERG]
 
@@ -66,7 +66,7 @@ def build() -> dict:
     st.put("flemish", at=list(RENDSBURG))
     st.state("rendsburg", active=True)
 
-    st.step("lubeck", "Wagria taken, Lübeck founded", "1139-1143", """In 1139 the land of the Wagri in eastern Holstein was conquered. In 1143 Lübeck was founded, and in the same year Count Adolf II of Schauenburg called on settlers to come to eastern Holstein. The article does not say where they came from, so the dashed line from the Eider is only a guess. Lübeck would become the model for a legal family of towns: its law, granted in 1188, later served around a hundred cities on the Baltic. The Holstein area drawn here is only a reconstructed block around the named places.""",
+    st.step("lubeck", "Wagria taken, Lübeck founded", "1139-1143", """In 1139 the land of the Wagri in eastern Holstein was conquered. In 1143 Lübeck was founded, and in the same year Count Adolf II of Schauenburg called on settlers to come to eastern Holstein. Linking them to the earlier settlers on the Eider, and their route from there, is a reconstruction. Lübeck would become the model for a legal family of towns: its law, granted in 1188, later served around a hundred cities on the Baltic. The extent of settled Holstein is reconstructed around the named places.""",
             date=when(1139, end=(1143, 12)), camera={"center": [10.4, 54.0], "zoom": 6.8},
             entities=[ent("Lübeck", "Q2843", role="founded 1143", show=False)])
     st.put("flemish", at=list(LUBECK), move="migrate")
@@ -75,7 +75,7 @@ def build() -> dict:
     st.state("holstein", active=True, state="new")
     st.state("route-holstein", active=True)
 
-    st.step("wendish", "The Wendish Crusade", "1147", """In 1147, as part of the Northern Crusades, a crusade was raised in the Duchy of Saxony to retake the marches lost in 983. The crusaders also went against Pomeranian Demmin and Szczecin, although those lands had already been successfully Christianized, and the campaign brought widespread devastation and slaughter. Weakened by internal conflict and constant warfare, the independent Wendish territories finally lost the capacity for effective military resistance. The route shown, from Magdeburg by Havelberg and Demmin to Szczecin, is a reconstruction, not a traced march.""",
+    st.step("wendish", "The Wendish Crusade", "1147", """In 1147, as part of the Northern Crusades, a crusade was raised in the Duchy of Saxony to retake the marches lost in 983. The crusaders also went against Pomeranian Demmin and Szczecin, although those lands had already been successfully Christianized, and the campaign brought widespread devastation and slaughter. Weakened by internal conflict and constant warfare, the independent Wendish territories finally lost the capacity for effective military resistance. The crusaders' path from Magdeburg by Havelberg and Demmin to Szczecin is a reconstruction.""",
             date=when(1147, end=(1147, 12)), camera={"center": [12.8, 53.2], "zoom": 6.0},
             entities=[ent("Wendish Crusade", "Q683635", role="aimed to retake the marches", show=False),
                       ent("Wends", "Q158281", role="the opponents"),
@@ -86,7 +86,7 @@ def build() -> dict:
     st.state("szczecin", active=True)
     st.state("route-crusade", active=True)
 
-    st.step("transylvania", "Géza II invites settlers to Transylvania", "1149", """Far to the south-east, King Géza II of Hungary invited German settlers to southern Transylvania in 1149. Written records at first call them Flemings, Teutons and Latins. The word Saxons appears in 1206 and became the official name in 1231, as a term of legal status more than of origin. They had diverse homelands, and their pottery, art and liturgy were not uniform. Hungary was never conquered by the Empire nor a focus of German settlement, yet it gained a sizable German population. The map marks Hermannstadt, now Sibiu, whose count would later share jurisdiction over their land with the king.""",
+    st.step("transylvania", "Géza II invites settlers to Transylvania", "1149", """Far to the south-east, King Géza II of Hungary invited German settlers to southern Transylvania in 1149. Written records at first call them Flemings, Teutons and Latins. The word Saxons appears in 1206 and became the official name in 1231, as a term of legal status more than of origin. They had diverse homelands, and their pottery, art and liturgy were not uniform. Hungary was never conquered by the Empire nor a focus of German settlement, yet it gained a sizable German population. The count of Hermannstadt, now Sibiu, would later share jurisdiction over their land with the king.""",
             date=when(1149), camera={"center": [24.5, 46.5], "zoom": 6.0},
             entities=[ent(*POL_HUN, role="host kingdom", show=True),
                       ent("Transylvania", "Q39473", role="settlement area")])
@@ -133,7 +133,7 @@ def build() -> dict:
     st.state("riga", active=True)
     st.state("route-hanse", active=True)
 
-    st.step("poland", "Magdeburg law in Poland and Silesia", "from about 1200", """Newcomers also came to Pomerania and the Polish lands, where Szczecin, Kraków and Wrocław were already large towns. They grew substantially from the end of the twelfth century through new settlers and the locatio civitatis, the planned foundation of a chartered town by a hired locator. Magdeburg law spread first into Brandenburg, Saxony and Lusatia and was then used, in forms such as the law of Środa, in Poland, Silesia, Bohemia and Moravia. Rulers here held large territories of which only small parts were arable, earning them little, so they offered settlers land and a better legal status. The reach area drawn here is reconstructed.""",
+    st.step("poland", "Magdeburg law in Poland and Silesia", "from about 1200", """Newcomers also came to Pomerania and the Polish lands, where Szczecin, Kraków and Wrocław were already large towns. They grew substantially from the end of the twelfth century through new settlers and the locatio civitatis, the planned foundation of a chartered town by a hired locator. Magdeburg law spread first into Brandenburg, Saxony and Lusatia and was then used, in forms such as the law of Środa, in Poland, Silesia, Bohemia and Moravia. Rulers here held large territories of which only small parts were arable, earning them little, so they offered settlers land and a better legal status. The extent of Magdeburg law's reach is reconstructed.""",
             date=when(1200, end=(1250, 12)), camera={"center": [16.0, 52.0], "zoom": 5.4},
             entities=[ent("Wrocław", "Q1799", role="grew with new settlers", show=False)])
     st.hide("hanse")
@@ -153,11 +153,11 @@ def build() -> dict:
     st.state("bistrita", active=True)
     st.state("konigsboden", active=True, state="new")
 
-    st.step("order", "The Teutonic State in Prussia", "1226-1255", """In 1226 Duke Konrad I of Masovia called the Teutonic Knights against the pagan Old Prussians and let them use Chełmno Land as a base. The Teutonic State, born of the Prussian, Livonian and wider Northern Crusades, built a full administration and set out to bring Germans into a sparsely populated land. Most settlers came from the Rhineland. They went mainly into towns such as Graudenz, Elbing and, in Livonia, Riga, and founded many rural estates known as Vorwerke. The Order built castles near populated places such as Königsberg, founded in 1255. East Prussia was heavily settled, but locals were Germanized too: by an estimate the article gives, 80% of German-speaking East Prussians in 1910 had Baltic or Slavic paternal origins.""",
+    st.step("order", "The Teutonic State in Prussia", "1226-1255", """In 1226 Duke Konrad I of Masovia called the Teutonic Knights against the pagan Old Prussians and let them use Chełmno Land as a base. The Teutonic State, born of the Prussian, Livonian and wider Northern Crusades, built a full administration and set out to bring Germans into a sparsely populated land. Most settlers came from the Rhineland. They went mainly into towns such as Graudenz, Elbing and, in Livonia, Riga, and founded many rural estates known as Vorwerke. The Order built castles near populated places such as Königsberg, founded in 1255. East Prussia was heavily settled, but locals were Germanized too.""",
             date=when(1226, end=(1255, 12)), camera={"center": [20.0, 53.9], "zoom": 5.6},
             entities=[ent(*POL_ORD, role="ruled the settlement", show=True),
                       ent("Königsberg", "Q4120832", role="founded 1255"),
-                      ent("East Prussia", "Q103801", role="later province")])
+                      ent("State of the Teutonic Order", "Q156020", role="the Order's polity in Prussia")])
     st.put("rhineland", start=list(COLOGNE), at=list(KONIGSBERG), move="migrate", via=RHINE[1:-1])
     conj(st)
     st.state("grudziadz", active=True)
@@ -166,11 +166,11 @@ def build() -> dict:
     st.state("prussia", active=True, state="new")
     st.state("route-rhine", active=True)
 
-    st.step("slowdown", "Settlement slows", "after 1300", """After about 1300 the movement slowed, and in the fourteenth century only a few new settlements with German-speaking participants were founded. The article finds no clear cause and no definite end point, and says any explanation must combine several factors it cannot weigh against each other. It points to the worsening climate from around 1300, the start of the Little Ice Age, and the agricultural crisis that began in the mid-fourteenth century. Its lead still calls the Ostsiedlung a purely medieval event that ended at the beginning of the fourteenth century. The map no longer adds ground.""",
+    st.step("slowdown", "Settlement slows", "after 1300", """After about 1300 the movement slowed, and in the fourteenth century only a few new settlements with German-speaking participants were founded. There is no clear cause and no definite end point, and any explanation must combine several factors that cannot be clearly weighed against each other. They include the worsening climate from around 1300, the start of the Little Ice Age, and the agricultural crisis that began in the mid-fourteenth century. Yet the Ostsiedlung is also considered a purely medieval event that ended at the beginning of the fourteenth century.""",
             date=when(1300, end=(1346, 12)), camera={"center": [16.0, 52.5], "zoom": 4.4},
             entities=[ent(*POL_HRE, show=True), ent(*POL_ORD, show=True)])
 
-    st.step("plague", "The Black Death and the slowdown", "1347 and after", """In the wake of the demographic slump caused by the plague of 1347, profound devastation followed; if a clear link could be shown, the end of the Ostsiedlung would be part of the crisis of the fourteenth century. Elsewhere the article says the migration slowed considerably in the mid-fourteenth century because of the Black Death, and economically marginal settlements were abandoned, especially on the coast of Pomerania and in western Prussia. In Bohemia settlement slowed with the plague and, in the early fifteenth century, the Hussite Wars, and Czech culture survived to flourish in the national revival. The German presence in many of these lands ended only after 1945.""",
+    st.step("plague", "The Black Death and the slowdown", "1347 and after", """In the wake of the demographic slump caused by the plague of 1347, profound devastation followed; if a clear link could be shown, the end of the Ostsiedlung would be part of the crisis of the fourteenth century. The migration slowed considerably in the mid-fourteenth century as a result of the Black Death, and economically marginal settlements were abandoned, especially on the coast of Pomerania and in western Prussia. In Bohemia settlement slowed with the plague and, in the early fifteenth century, the Hussite Wars, and Czech culture survived to flourish in the national revival. The German presence in many of these lands ended only after 1945.""",
             date=when(1347, end=(1350, 12)), camera={"center": [15.0, 51.5], "zoom": 4.2},
             entities=[ent("Black Death", "Q42005", role="slowed the migration"),
                       ent(*POL_HRE, show=True)])
@@ -196,7 +196,7 @@ def build() -> dict:
         city("konigsberg", KONIGSBERG, "Königsberg", name="Königsberg", qid="Q4120832", kind="city"),
         city("bistrita", BISTRITA, "Beszterce (Bistrița)", name="Bistrița", kind="town"),
         site("verchen-site", VERCHEN, "Verchen, 1164", "Battle of Verchen", None),
-        march("route-holstein", "Settlers into eastern Holstein (guessed line)", chain([RENDSBURG, NEUMUNSTER, SEGEBERG, LUBECK]), route_kind="migration"),
+        march("route-holstein", "Settlers into eastern Holstein (reconstructed)", chain([RENDSBURG, NEUMUNSTER, SEGEBERG, LUBECK]), route_kind="migration"),
         march("route-crusade", "Wendish Crusade, 1147 (reconstructed)", chain(CRUSADE), route_kind="campaign"),
         march("route-hanse", "Lübeck to Riga (reconstructed)", sea_chain(BALTIC), route_kind="trade"),
         march("route-rhine", "Rhineland settlers to Prussia (reconstructed)", chain(RHINE), route_kind="migration"),
@@ -218,7 +218,7 @@ def build() -> dict:
         camera={"center": [16.0, 52.5], "zoom": 4.4},
         intro="""Ostsiedlung, the East Settlement, is the name for the medieval movement of German-speaking settlers, with Flemish, Dutch and other newcomers among them, into lands east of the Elbe and Saale that Slavic, Baltic and other peoples had held. It was less a single migration than a stream of individual arrivals, invited by dukes, counts, margraves and the Teutonic Order, who needed settlers for under-used land and offered legal privileges and ownership. Locators laid out villages and chartered towns under Magdeburg and Lübeck law. This story follows the stream from the Elbe marches and Holstein through Brandenburg, Mecklenburg, Bohemia, Poland, Prussia and the Baltic coast to Hungarian Transylvania, until the movement slowed in the fourteenth century.""",
         outcome="""A belt of towns and villages under German town law spread from the Elbe to the Baltic and into Bohemia and Transylvania. After 1945 it was reversed east of the Oder and in the Czech lands; only areas settled in the twelfth and partly the thirteenth century stayed German.""",
-        uncertainty="""The article gives no routes, so the Eider-Lübeck, Magdeburg-Jüterbog, Magdeburg-Wrocław, Rhineland-Prussia, Sibiu-Bistrița and Lübeck-Riga lines and the crusade's Magdeburg-Szczecin route are reconstructions along known towns and a sea lane. The regions for Holstein, Brandenburg, Mecklenburg, the reach of Magdeburg law, Prussia and the Saxon land are hulls around named places, and the Sudeten rim follows the border ranges, not surveyed borders; the Hungarian waypoints near Mediaș and Sighișoara are guessed. The article dates the Teutonic State to 1207, while the Teutonic Order's own article dates Konrad of Masovia's call to the Knights against the Prussians to 1226, where the Prussian step starts. It gives no end date beyond a slowdown after 1300, cannot weigh climate, agrarian crisis and plague, and contradicts itself on the plague: one passage says the region was largely spared by the Black Death, another that migration slowed considerably because of it.""",
+        uncertainty="""The Eider-Lübeck, Magdeburg-Jüterbog, Magdeburg-Wrocław, Rhineland-Prussia, Sibiu-Bistrița and Lübeck-Riga routes and the crusade's Magdeburg-Szczecin route are reconstructions along known towns and a sea lane, and the Sibiu-Bistrița path by way of Mediaș and Sighișoara is assumed. The extents of settlement in Holstein, Brandenburg, Mecklenburg, the reach of Magdeburg law, Prussia and the Saxon land are reconstructed around named places, and the Sudeten rim follows the border ranges, not surveyed borders. The Teutonic State is dated to 2 February 1207, when it was established as a principality of the Holy Roman Empire; Duke Konrad I of Masovia's call to the Knights against the Prussians came in 1226, the year from which the settlement of Prussia is followed here. An unattributed estimate puts 80% of German-speaking East Prussians in 1910 as having Baltic or Slavic paternal origins. The movement has no definite end point, though it is also described as a purely medieval event that ended at the beginning of the fourteenth century; it slowed after 1300, and climate, agrarian crisis and plague cannot be clearly weighed against each other. Accounts differ on the plague: one says that, in contrast to Western Europe, the increased population of Central and Eastern Europe was largely spared by the fourteenth-century Black Death; another that the migration slowed considerably in the mid-fourteenth century as a result of it.""",
         legend=[{"swatch": "#b45309", "label": "Settler route (reconstructed)", "style": "line"},
                 {"swatch": "#1d4ed8", "label": "Settled area (reconstructed)", "style": "fill"}],
         sources=[{"title": "Ostsiedlung - Wikipedia", "url": "https://en.wikipedia.org/wiki/Ostsiedlung", "kind": "web"},

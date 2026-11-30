@@ -14,7 +14,7 @@ KYOTO = (135.77, 35.01)
 TAIWAN = (121.40, 25.15)  # Dapenkeng type site, Bali District, northern Taiwan
 LUZON = (121.0, 17.0)
 JAVA = (110.4, -7.3)
-BALI = (115.1, -8.4)
+BALI = (115.1, -8.2)  # north Bali, near the coast
 GANGES = (82.9, 26.9)
 INDUS = (68.0, 27.0)
 NIGER = (-4.2, 14.3)  # inland delta of the upper Niger, Mali (Djenne-Mopti), per the Oryza glaberrima article
@@ -46,7 +46,7 @@ CHARLESTON = (-79.94, 32.79)
 SAINT_LOUIS = (-16.5, 16.03)
 BASRA = (47.8, 30.5)
 SACRAMENTO = (-121.6, 39.4)
-CAPE = (18.5, -34.4)
+CAPE = (19.5, -35.5)  # at sea, south of Cape Agulhas
 
 # route segments
 ASIA1 = [YANGTZE_MID, (116.0, 30.8), YANGTZE_LOW]
@@ -54,20 +54,26 @@ NORTHWARD = [YANGTZE_LOW, (118.0, 33.0), NORTH]
 EASTWARD = [NORTH, (120.0, 37.0), KOREA, (129.0, 35.0), KYUSHU]
 JAPAN2 = [KYUSHU, (132.8, 34.3), KYOTO]
 STRAIT = [(119.5, 26.0), TAIWAN]
-LUZON_SEG = [TAIWAN, (120.0, 24.0), (120.4, 22.0), (121.5, 21.0), LUZON]
-ISEA = [LUZON, (118.5, 10.0), (113.5, 2.5), (106.0, -3.0), JAVA, BALI]
+LUZON_SEG = [TAIWAN, (121.2, 25.35), (120.0, 24.0), (119.9, 22.5), (120.5, 21.2), (120.6, 19.5), (120.2, 18.5),
+             (119.4, 16.0)]  # at sea, down the Taiwan Strait and off western Luzon
+ISEA = [(119.4, 16.0), (117.0, 10.0), (112.5, 4.0), (108.6, 2.5), (107.8, -1.5), (111.0, -5.5), (114.0, -6.3),
+        (115.0, -7.6), BALI]  # west of Palawan and Borneo, through the Java Sea
 INDIA = [GANGES, (75.0, 27.5), INDUS]
 LUZON_LAND = [(100.0, 21.0), (104.0, 13.0)]
 AFRICA1 = [NIGER, (-8.0, 13.0), (-12.0, 13.6), SENEGAL]
 OCEAN = [(105.5, -6.8), (85.0, -10.5), (62.0, -14.5), MADAGASCAR]
-EASTAF = [(47.0, -12.5), (43.3, -11.7), (41.0, -6.5), MOMBASA]
+EASTAF = [MADAGASCAR, (50.4, -17.0), (51.0, -15.3), (50.0, -11.5), (47.5, -11.3), (44.0, -10.9), (41.0, -6.5),
+          MOMBASA]  # round the northern cape of Madagascar, past the Comoros
 WEST = [BACTRIA, PARTHIA, BABYLON, SYRIA, CAESAREA, NILE]
-ISLAM = [NILE, (20.1, 32.1), (10.2, 36.8), (3.0, 36.7), (-5.9, 35.8), SEVILLE]
+ISLAM = [NILE, (28.5, 30.6), (20.1, 32.1), (20.4, 30.6), (19.0, 30.0), (17.0, 30.4), (15.5, 31.2), (14.3, 32.2),
+         (13.0, 32.6), (11.0, 33.0), (10.0, 33.7), (10.2, 35.6), (10.2, 36.8), (3.0, 36.7), (0.3, 35.7),
+         (-1.9, 34.7), (-4.0, 34.3), (-5.9, 35.8), SEVILLE]  # overland, round the Gulf of Sidra and inland of the Alboran Sea
 SICILY = [(10.2, 36.8), PALERMO]
 ITALY = [PALERMO, (12.5, 41.0), PISA, MILAN]
 GUAM_SEG = [MANILA, (133.0, 14.0), GUAM]
-ATL = [SEVILLE, (-9.5, 36.5), (-17.0, 28.0), (-45.0, 22.0), (-65.0, 19.5), (-85.5, 21.7), (-92.0, 21.0), VERACRUZ]
-BRAZIL = [(-9.14, 38.72), (-17.0, 28.0), (-30.0, 0.0), SALVADOR]
+ATL = [SEVILLE, (-9.5, 36.5), (-17.0, 30.0), (-45.0, 22.0), (-63.9, 18.1), (-64.7, 17.4), (-66.5, 17.4), (-71.5, 16.9),
+       (-76.0, 17.2), (-80.5, 18.3), (-85.8, 21.5), (-86.6, 22.6), (-92.5, 21.6), VERACRUZ]  # Anegada Passage, south of Cuba, Yucatan Channel
+BRAZIL = [(-9.14, 38.72), (-17.0, 28.0), (-30.0, 0.0), (-33.5, -8.0), (-37.5, -13.5), SALVADOR]  # off the Brazilian bulge
 MADA_CAR = [MADAGASCAR, (47.0, -26.0), (35.0, -34.0), CAPE, (0.0, -30.0), (-30.0, 0.0), (-65.0, 28.0), (-76.0, 32.0), CHARLESTON]
 SENEGAMBIA = [SAINT_LOUIS, (-35.0, 20.0), (-65.0, 28.0), (-76.0, 32.0), CHARLESTON]
 
@@ -77,8 +83,7 @@ def build() -> dict:
     st.step("yangtze", "Domestication on the Yangtze", "c. 7000 BC",
             """Archaeology and genetics put the first domestication of Asian rice, Oryza sativa, about 9,000 years ago in the Yangtze basin of China, from the wild grass Oryza rufipogon. Two centres are proposed: the lower Yangtze, linked to the ancestors of the Austronesians, and the middle Yangtze, linked to early Hmong-Mien speakers. Both were populous and traded with each other, which carried the crop through southern China. Genetic work finds a single domestication event behind both indica and japonica rice.""",
             date=when(-7000, end=(-5000,)), camera={"center": [116.5, 31.0], "zoom": 4.6},
-            entities=[ent("Yangtze Delta", "Q1195076", role="lower Yangtze centre"),
-                      ent("People's Republic of China", "Q148", role="modern country")])
+            entities=[ent("Yangtze Delta", "Q1195076", role="lower Yangtze centre")])
     st.state("origin-low", active=True, area=hull((120.0, 31.0), (121.5, 30.0), (119.5, 29.5), km=60))
     st.state("origin-mid", active=True, area=hull((111.5, 30.5), (113.5, 30.0), (112.5, 29.0), km=60))
     st.state("hearth", active=True)
@@ -89,17 +94,17 @@ def build() -> dict:
     st.step("north", "Into the millet lands", "c. 4000 BC",
             """By about 4000 to 3800 BC rice was a regular secondary crop in the southernmost Sino-Tibetan farming cultures, reaching the millet growers of the Yangshao and Dawenkou world by contact with the Yangtze cultures. It did not displace millet in the north, whose climate suited it less, and the two grains were grown side by side along the southern edge of the millet belt. In the late Neolithic, 3500 to 2500 BC, paddy fields and large settlements around the Qujialing-Shijiahe and Liangzhu centres show rice farming at an intensive scale.""",
             date=when(-4000, end=(-2500,)), camera={"center": [116.5, 32.5], "zoom": 4.6},
-            entities=[ent("People's Republic of China", "Q148", role="modern country")])
+            entities=[ent("Yangshao culture", "Q854631", role="millet farmers reached by rice"),
+                      ent("Liangzhu culture", "Q1204909", role="late Neolithic rice centre")])
     st.state("china-reach", active=True, area=hull(YANGTZE_MID, YANGTZE_LOW, NORTH, (110.0, 26.0), (118.0, 25.5), km=60))
     st.state("route-asia", line=chain(ASIA1, NORTHWARD))
     st.put("farmers", at=list(NORTH), move="spread", via=[(118.0, 33.0)])
     conj(st)
 
     st.step("taiwan", "Across the strait to Taiwan", "c. 3500-2000 BC",
-            """The Dapenkeng culture appeared in northern Taiwan between 4000 and 3000 BC, according to its own article; the history of rice dates the move to Taiwan between 3500 and 2000 BC. Most scholars think it was brought across the Taiwan Strait by speakers of early Austronesian languages. Carbonised rice and millet from the Nanguanli site, about 2800 BC, point to wet rice fields beside dry millet plots. A study of rice genomes links the southward push of tropical japonica rice to the cooling event of about 4,200 years ago. No mainland ancestor of the Dapenkeng culture has been identified, though shared features suggest continuing contacts.""",
+            """The Dapenkeng culture appeared in northern Taiwan between 4000 and 3000 BC by one dating; another places its migration into Taiwan between 3500 and 2000 BC. Most scholars think it was brought across the Taiwan Strait by speakers of early Austronesian languages. Carbonised rice and millet from the Nanguanli site, about 2800 BC, point to wet rice fields beside dry millet plots. A study of rice genomes links the southward push of tropical japonica rice to the cooling event of about 4,200 years ago. No mainland ancestor of the Dapenkeng culture has been identified, though shared features suggest continuing contacts.""",
             date=when(-3500, end=(-2000,)), camera={"center": [120.6, 24.6], "zoom": 5.0},
-            entities=[ent("Taiwan", "Q865", role="island of arrival"),
-                      ent("Dapenkeng culture", "Q9884947", role="first Austronesian farmers on Taiwan"),
+            entities=[ent("Dapenkeng culture", "Q9884947", role="first Austronesian farmers on Taiwan"),
                       ent("Austronesian peoples", "Q861225", role="carriers of rice southward")])
     st.hide("farmers")
     st.state("taiwan-reach", active=True, area=hull((121.5, 25.1), (120.2, 23.0), (120.9, 22.0), km=25))
@@ -109,10 +114,10 @@ def build() -> dict:
     conj(st)
 
     st.step("korea", "Dry rice to Korea and Japan", "3500-300 BC",
-            """Dry-land rice reached the Korean peninsula and Japan at some point between 3500 and 1200 BC, grown on small, impermanent plots, sometimes with wild grains mixed in. The sources find little social or economic effect before 1500 BC. Intensive wet-paddy farming came to Korea shortly before or during the Middle Mumun period, about 850 to 550 BC, and reached Japan by the end of the Jomon or the start of the Yayoi, about 300 BC. The temperate japonica rice of Korea and Japan is tied in the genetic work to the same cooling event.""",
+            """Dry-land rice reached the Korean peninsula and Japan at some point between 3500 and 1200 BC, grown on small, impermanent plots, sometimes with wild grains mixed in. Little social or economic effect shows in the archaeological record before 1500 BC. Intensive wet-paddy farming came to Korea shortly before or during the Middle Mumun period, about 850 to 550 BC, and reached Japan by the end of the Jomon or the start of the Yayoi, about 300 BC. The temperate japonica rice of Korea and Japan is tied in the genetic work to the same cooling event.""",
             date=when(-3500, end=(-300,)), camera={"center": [123.0, 36.0], "zoom": 4.4},
             entities=[ent("Korea", "Q18097", role="peninsula reached by rice"),
-                      ent("Japan", "Q17", role="archipelago reached by rice")])
+                      ent("Japanese archipelago", "Q841337", role="archipelago reached by rice")])
     st.hide("austro")
     st.state("ne-asia-reach", active=True, area=hull(KOREA, (126.2, 34.8), KYUSHU, (132.8, 34.4), (129.5, 36.0), km=50))
     st.state("route-asia", line=chain(ASIA1, NORTHWARD, EASTWARD))
@@ -122,7 +127,7 @@ def build() -> dict:
     st.step("india", "Rice in the Ganges plain", "c. 2000 BC",
             """Rice at Lahuradewa in Uttar Pradesh has been dated as early as 6000 BC, but whether it was domesticated is disputed, and the earliest remains there may come from hunter-gatherers collecting wild rice. The earliest unambiguous domesticated rice of northern India dates to about 2000 BC. Rice was already cultivated in the Indus Valley Civilisation in the 3rd millennium BC. One account has local indica rice, grown from wild Oryza nivara, joined around 2000 BC by wetland japonica; a genomic study instead proposes that indica arose when japonica reached India about 4,500 years ago and hybridised with a proto-indica or wild rice.""",
             date=when(-2000, end=(-1500,)), camera={"center": [77.0, 27.5], "zoom": 4.4},
-            entities=[ent("India", "Q668", role="modern country"),
+            entities=[ent("Lahuradewa", "Q24907868", role="early rice site, domestication disputed"),
                       ent("Indus Valley Civilisation", "Q42534", role="rice grown in the 3rd millennium BC")])
     st.hide("farmers")
     st.state("india-reach", active=True, area=hull(GANGES, (88.0, 25.0), (75.5, 28.5), (80.0, 24.0), km=70))
@@ -131,13 +136,14 @@ def build() -> dict:
     st.step("island-se-asia", "The Austronesian voyages south", "c. 2000-500 BC",
             """From about 2000 to 1500 BC settlers from Taiwan began the Austronesian expansion into Luzon, bringing rice farming with them. From Luzon they spread to Borneo, the Malay Peninsula and Sumatra, and south to Sulawesi and Java. By 500 BC intensive wet-rice agriculture is attested in Java and Bali, especially near fertile volcanic soils. Rice reached the Austroasiatic and Kra-Dai peoples of the mainland south by about 3000 BC through other contacts. It is speculated that rice did not survive the early voyages into Micronesia and the wider Pacific; only much later, between AD 900 and 1700, did Austronesian voyagers bring it to Guam.""",
             date=when(-2000, end=(-500,)), camera={"center": [112.0, 8.0], "zoom": 3.8},
-            entities=[ent("Philippines", "Q928", role="first island landfall after Taiwan"),
+            entities=[ent("Luzon", "Q125384", role="first island landfall after Taiwan"),
                       ent("Java", "Q3757", role="intensive paddies by 500 BC"),
                       ent("Austronesian peoples", "Q861225", role="seafaring carriers"),
                       ent("Southeast Asia", "Q11708", role="region")])
     st.state("isea-reach", active=True, area=hull(LUZON, (121.5, 14.0), (116.5, 6.0), (111.0, 1.5), (102.0, 3.0), (106.0, -6.2), (114.5, -8.2), km=70))
     st.state("route-taiwan", line=sea_chain(STRAIT, LUZON_SEG, ISEA))
-    st.put("austro", start=list(TAIWAN), at=list(BALI), move="sail", via=[LUZON, (113.5, 2.5)])
+    st.put("austro", start=list(TAIWAN), at=list(BALI), move="sail",
+           via=LUZON_SEG[1:] + ISEA[1:-1])
     conj(st)
 
     st.step("west-africa", "African rice on the inland Niger delta", "c. 1500-800 BC",
@@ -163,10 +169,9 @@ def build() -> dict:
     conj(st)
 
     st.step("madagascar", "Austronesian settlers reach Madagascar", "1st millennium AD",
-            """Rice and other Southeast Asian food plants reached Madagascar, the Comoros and the East African coast by about the first millennium AD, carried by Austronesian settlers from the Greater Sunda Islands. Asian rice was also introduced to East Africa early in the Common Era; the history article says it then spread westward and displaced the African species in places, while the African rice article dates its arrival in West Africa to the late 1800s. The sea road across the Indian Ocean is not traced in detail, so the line on the map is only a sketch between the known homeland and the known landfalls.""",
+            """Rice and other Southeast Asian food plants reached Madagascar, the Comoros and the East African coast by about the first millennium AD, carried by Austronesian settlers from the Greater Sunda Islands. Asian rice was also introduced to East Africa early in the Common Era; by one account it then spread westward and displaced the African species in places, by another it reached West Africa in the late 1800s. The sea road across the Indian Ocean is not recorded in detail; the route is a reconstruction between the known homeland and the known landfalls.""",
             date=when(1, end=(1000,)), camera={"center": [70.0, -8.0], "zoom": 3.0},
-            entities=[ent("Madagascar", "Q1019", role="far landfall of the Austronesians"),
-                      ent("Austronesian peoples", "Q861225", role="settlers")])
+            entities=[ent("Austronesian peoples", "Q861225", role="settlers")])
     st.hide("traders")
     st.state("madagascar-reach", active=True, area=hull((49.2, -15.5), (47.5, -24.0), (44.5, -21.0), (44.0, -16.5), km=40))
     st.state("route-ocean", active=True, line=sea_chain(OCEAN, EASTAF))
@@ -174,14 +179,14 @@ def build() -> dict:
     conj(st)
 
     st.step("islam", "Carried west by the Islamic world", "8th-9th century",
-            """The Umayyad Caliphate brought Asian rice to the Iberian Peninsula in the 8th century, from where it spread progressively from the south. The Islamic powers may also have started cultivation in Sicily in the 9th century. After the Islamic conquest, cultivation in the east moved north to Nisibin, to the southern Caspian shore in Gilan and Mazanderan, and beyond into the Volga valley. The article notes rice was already widespread in antiquity and was not a product of the Islamic agricultural revolution; the arrow shows a spread by stages rather than a single journey.""",
+            """The Umayyad Caliphate brought Asian rice to the Iberian Peninsula in the 8th century, from where it spread progressively from the south. The Islamic powers may also have started cultivation in Sicily in the 9th century. After the Islamic conquest, cultivation in the east moved north to Nisibin, to the southern Caspian shore in Gilan and Mazanderan, and beyond into the Volga valley. Rice was already relatively widespread in antiquity and was not a product of the Islamic Agricultural Revolution. The route is a reconstruction of a spread by stages, not a single journey.""",
             date=when(711, end=(900,)), camera={"center": [10.0, 36.0], "zoom": 3.4},
             entities=[ent("Umayyad Caliphate", "Q8575586", role="brought rice to Iberia")])
     st.hide("voyagers")
     st.state("iberia-reach", active=True, area=hull(SEVILLE, CORDOBA, VALENCIA, (-2.5, 38.0), km=60))
     st.state("sicily-reach", active=True, area=hull(PALERMO, (15.2, 37.5), (12.6, 37.7), km=40))
     st.state("route-islam", active=True, line=chain(ISLAM))
-    st.put("traders", start=list(NILE), at=list(SEVILLE), move="trade", via=[(20.1, 32.1), (10.2, 36.8), (-5.9, 35.8)])
+    st.put("traders", start=list(NILE), at=list(SEVILLE), move="trade", via=ISLAM[1:-1])
     conj(st)
 
     st.step("italy", "The Lombard plain", "1468-1475",
@@ -195,7 +200,7 @@ def build() -> dict:
     conj(st)
 
     st.step("columbian", "Across the Atlantic after 1492", "1520s",
-            """Rice crossed the ocean as part of the Columbian exchange. Spanish colonizers introduced Asian rice to Mexico in the 1520s at Veracruz, and the Portuguese, with the Africans they enslaved, brought it to colonial Brazil at about the same time. Recent scholarship suggests that enslaved Africans played an active part in establishing rice in the New World and that African rice was important early on. Rice was also independently domesticated in South America from Amazon wild rice before the 14th century, a separate strand the map does not draw.""",
+            """Rice crossed the ocean as part of the Columbian exchange. Spanish colonizers introduced Asian rice to Mexico in the 1520s at Veracruz, and the Portuguese, with the Africans they enslaved, brought it to colonial Brazil at about the same time. Recent scholarship suggests that enslaved Africans played an active part in establishing rice in the New World and that African rice was important early on. Rice was also independently domesticated in South America from Amazon wild rice before the 14th century, a separate strand not followed here.""",
             date=when(1520, end=(1530,)), camera={"center": [-45.0, 20.0], "zoom": 2.9},
             entities=[ent("Africa (continent)", "Q15", role="African rice and enslaved rice growers")])
     st.hide("traders")
@@ -203,11 +208,11 @@ def build() -> dict:
     st.state("brazil-reach", active=True, area=hull(SALVADOR, (-39.0, -12.0), (-38.8, -14.5), km=40))
     st.state("route-atl", active=True, line=sea_chain(ATL))
     st.state("route-brazil", active=True, line=sea_chain(BRAZIL))
-    st.put("carrier", start=list(SEVILLE), at=list(VERACRUZ), move="sail", via=[(-17.0, 28.0), (-45.0, 22.0), (-65.0, 19.5), (-85.5, 21.7)])
+    st.put("carrier", start=list(SEVILLE), at=list(VERACRUZ), move="sail", via=ATL[1:-1])
     conj(st)
 
     st.step("carolina", "Carolina rice", "1694-1787",
-            """In 1694 rice arrived in South Carolina, probably from Madagascar. A tradition the article calls possibly apocryphal has a pirate, blown off course on his way back from Madagascar, put into Charleston and give seed rice to Henry Woodward, who planted it. The settlers were unfamiliar with the crop, yet within the first fifty years of settlement it became the colony's dominant crop. Enslaved people from Senegambia and coastal Sierra Leone who knew rice fetched the highest prices at Charleston, and from them the planters learned to dike the marshes and flood the fields. Waterpower for the mills came in 1787. By the American Revolution rice was British North America's fourth most valuable export.""",
+            """In 1694 rice arrived in South Carolina, probably from Madagascar. By a tradition that may be apocryphal, a pirate, blown off course on his way back from Madagascar, put into Charleston and gave seed rice to Henry Woodward, who planted it. The settlers were unfamiliar with the crop, yet within the first fifty years of settlement it became the colony's dominant crop. Enslaved people from Senegambia and coastal Sierra Leone who knew rice fetched the highest prices at Charleston, and from them the planters learned to dike the marshes and flood the fields. Waterpower for the mills came in 1787. By the American Revolution rice was British North America's fourth most valuable export.""",
             date=when(1694, end=(1787,)), camera={"center": [-60.0, 28.0], "zoom": 3.0},
             entities=[ent("British North America", "Q248452", role="colonies growing the rice")])
     st.state("carolina-reach", active=True, area=hull(CHARLESTON, (-81.1, 32.0), (-79.3, 33.4), km=35))
@@ -266,9 +271,9 @@ def build() -> dict:
         date_label="c. 7000 BC - 1787", year=-7000,
         period={"start": {"year": -7000}, "end": {"year": 1787}},
         camera={"center": [80.0, 25.0], "zoom": 2.4},
-        intro="""Asian rice, Oryza sativa, was first domesticated about 9,000 years ago in the Yangtze basin of China, and from there it was carried by farmers, seafarers, merchants and conquerors until it reached every continent where it can be grown. It went north to millet farmers, across the Taiwan Strait with early Austronesians, on to Korea, Japan, India and the islands of Southeast Asia, and west through Persia and the Mediterranean world. Africa had a separate rice, Oryza glaberrima, domesticated about 3,000 years ago in West Africa. After 1492 the crop crossed the Atlantic, and in the Carolinas the knowledge of enslaved African rice growers built a plantation economy. The map follows these movements as dated waves, each as an approximate region and route.""",
+        intro="""Asian rice, Oryza sativa, was first domesticated about 9,000 years ago in the Yangtze basin of China, and from there it was carried by farmers, seafarers, merchants and conquerors until it reached every continent where it can be grown. It went north to millet farmers, across the Taiwan Strait with early Austronesians, on to Korea, Japan, India and the islands of Southeast Asia, and west through Persia and the Mediterranean world. Africa had a separate rice, Oryza glaberrima, domesticated about 3,000 years ago in West Africa. After 1492 the crop crossed the Atlantic, and in the Carolinas the knowledge of enslaved African rice growers built a plantation economy. These movements unfold as dated waves, each with an approximate region and route.""",
         outcome="In the age of European exploration rice reached all the continents, and it was one of the first crops British settlers planted in Australia. Today it is the staple food of over half the world's population, particularly in Africa and Asia.",
-        uncertainty="""Every route and every shaded reach region is a conjectural reconstruction around the named places, not a traced line; the sources give dates and regions, not paths. Dates are rounded as the sources round them and several conflict. The Rice article's lead puts the domestication of Asian rice 13,500 to 8,200 years ago, the history article about 9,000; a 2012 genome study placed it in the Pearl River valley, and archaeologists working in India argue for a separate start in the Ganges and Indus valleys. Some write of a single domestication, others of a japonica origin followed by hybridisation in India. Early rice at Lahuradewa is disputed as wild, and dry rice reached Korea and Japan anywhere between 3500 and 1200 BC. The history article has Asian rice spreading west across Africa from the early Common Era, the African rice article reaching West Africa in the late 1800s. Carolina rice probably came from Madagascar; the pirate's story is a tradition called possibly apocryphal. The Atlantic and Indian Ocean lines are sketches. The Amazon domestication, dated both before the 14th century and some 4,000 years ago, is mentioned but not mapped.""",
+        uncertainty="""Every route and every reach region is a conjectural reconstruction around the named places; the record gives dates and regions, not paths. Dates are rounded as they are given, and several conflict. The domestication of Asian rice is put both at 13,500 to 8,200 years ago and at about 9,000 years ago; a 2012 genome study placed it in the Pearl River valley, and archaeologists working in India argue for a separate start in the Ganges and Indus valleys. Some write of a single domestication, others of a japonica origin followed by hybridisation in India. The Dapenkeng culture is dated to 4000 to 3000 BC in one account, its migration into Taiwan to 3500 to 2000 BC in another. Early rice at Lahuradewa is disputed as wild, and dry rice reached Korea and Japan anywhere between 3500 and 1200 BC. In one account Asian rice reached East Africa early in the Common Era and spread westward; in another it came to West Africa in the late 1800s. Carolina rice probably came from Madagascar; the pirate's story is a tradition that may be apocryphal. The Atlantic and Indian Ocean routes are reconstructions, not recorded tracks. The Amazon domestication, dated both before the 14th century and some 4,000 years ago, is noted but not traced.""",
         legend=[{"swatch": "#65a30d", "label": "Where rice was grown (reconstructed)", "style": "fill"},
                 {"swatch": "#b45309", "label": "Route of spread (reconstructed)", "style": "line"}],
         sources=[{"title": "Rice - Wikipedia", "url": "https://en.wikipedia.org/wiki/Rice", "kind": "web"},

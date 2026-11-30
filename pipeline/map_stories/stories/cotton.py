@@ -47,8 +47,9 @@ MED2 = [PALERMO, (13.45, 38.2), (14.5, 38.3), (15.4, 38.33), (15.66, 38.26), (15
         (13.2, 44.5), VENICE]
 EUR = [VENICE, (11.5, 46.5), (8.0, 49.0), ANTWERP]
 BRIT = [ANTWERP, (2.0, 51.2), LONDON, (-1.0, 52.0), MANCH]
-# south of Sri Lanka, down the Mozambique Channel and along the Natal coast round the Cape
-INDIA_SEA = [DHAKA, (90.62, 23.25), (90.9, 22.6), (90.95, 22.0), (90.5, 21.3), (86.0, 17.0), (82.3, 7.0), (80.6, 5.4), (75.0, -2.0), (53.5, -8.5),
+# down the Meghna past Chandpur and Bhola to the bay, south of Sri Lanka, down the Mozambique Channel and along the Natal coast round the Cape
+INDIA_SEA = [DHAKA, (90.62, 23.25), (90.6, 23.1), (90.62, 22.95), (90.7, 22.85), (90.74, 22.72), (90.8, 22.62),
+             (90.9, 22.5), (90.95, 22.0), (90.5, 21.3), (86.0, 17.0), (82.3, 7.0), (80.6, 5.4), (75.0, -2.0), (53.5, -8.5),
              (48.5, -11.0), (42.0, -16.5), (39.0, -22.0), (36.0, -26.0), (32.0, -30.5), (27.5, -34.2), (24.5, -34.6),
              (20.0, -35.1), CAPE]
 # off West Africa, west of the Canaries and Madeira, up the Channel, through the Dover strait and up the Thames

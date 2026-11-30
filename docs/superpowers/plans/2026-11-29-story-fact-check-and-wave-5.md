@@ -193,6 +193,22 @@ $2.80 a story.
 checker saw plus Bosnian War, then the 59, then c4's unused description leads on four wave-4 stories,
 then P4.
 
+**Final outcome (2026-11-30): $1,003 of $1,050. Every story checked; P1–P4 done; P5 and P6 not started.**
+
+| Step after the raise | Stories | Cost | Result |
+|---|---|---|---|
+| Audit of the older sensitive stories (report check + adjudicator) | 15 | $41 | 3.9 material errors per story left by the first checker (Six-Day War 0) |
+| Targeted fixes, then a second audit of the five heaviest and a last targeted pass | 14, 5, 5 | $43 | second audit: no introduced error, 1-2 misses each, fixed |
+| Stage 4: the last 59 backlog stories + four description-lead passes | 63 | $207 | ~18 material errors per story; all 324 stories now have a fix-mode check |
+| Second passes (Leif Erikson, Lewis and Clark, Rum-running, Champlain's map) | 4 | $7 | two clean, Lakota standoff restored, one unsupported clause cut |
+| P3 wording pass: no reader text mentions the article, the map or the tools | 52 | $27 | 0 `meta` hints left |
+| Map-and-link pass on the 35 wave-4 stories checked before `hints` measured land | 35 | $34 | 137 geometry faults (sea legs over land) and 32 anachronistic links fixed |
+
+Open: `hints land` checks voyage, trade and naval features only, so sea legs drawn as
+`migration` marches go untested (Asian flu's were found by hand); CONCERN rows for Cannae,
+Carrhae, Megiddo and Granicus (disclosed reconstructions); wave 5 (P5) and publishing (P6) wait
+for the user.
+
 ## P3 — Wording cleanup on stories already checked
 
 The 61 checked stories with meta-phrases (51 from wave 4 with 181 hits, 10 audited earlier with 39);

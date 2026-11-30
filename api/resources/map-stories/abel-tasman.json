@@ -28,7 +28,7 @@
  },
  "intro": "In 1642 the Dutch East India Company sent Abel Tasman from Batavia with two small ships, Heemskerck and Zeehaen, to look for new lands and trade in the unknown south and east. Sailing by Mauritius and then east in the Roaring Forties, he reached the west coast of Tasmania, which he named Van Diemen's Land, and in December became the first European to sight New Zealand. A fatal clash with Maori in Golden Bay followed. Returning by Tonga and the reefs of Fiji, he reached Batavia in June 1643. In 1644 he led a second voyage along the south coast of New Guinea and the north Australian coast. The Company judged the results disappointing, and for over a century no European returned to Tasmania or New Zealand.",
  "outcome": "Tasman's voyages charted parts of Tasmania, New Zealand, Fiji and the north Australian coast, but the Company found neither a promising area for trade nor a useful new shipping route, and for over a century no Europeans visited Tasmania or New Zealand again.",
- "uncertainty": "All open-sea legs are reconstructed from the dates and places in the Wikipedia article; the Roaring Forties track, the approaches to Tonga and Fiji, the route home in 1643 and the whole 1644 route (including the missed Torres Strait and the course to Australia's northwest) are conjectural. The Tongatapu point stands for the Tongan archipelago, and the eastern tip of Vanua Levu is approximate. Place names given by Tasman do not all match their modern locations.",
+ "uncertainty": "All open-sea legs are reconstructed from the recorded dates and places; the Roaring Forties track, the approaches to Tonga and Fiji, the route home in 1643 and the whole 1644 route (including the missed Torres Strait and the course to Australia's northwest) are conjectural. The position at Tongatapu is an approximation for the Tongan archipelago as a whole, and the position at the eastern tip of Vanua Levu is approximate. Place names given by Tasman do not all match their modern locations.",
  "legend": [
   {
    "swatch": "#1d4ed8",
@@ -1183,72 +1183,80 @@
      -7.0
     ],
     [
-     159.162,
-     -6.715
+     159.2818,
+     -6.4597
     ],
     [
-     158.325,
-     -6.4286
+     158.5651,
+     -5.9184
     ],
     [
-     157.4889,
-     -6.1408
+     157.8498,
+     -5.3762
     ],
     [
-     156.6537,
-     -5.8517
+     157.1357,
+     -4.8332
     ],
     [
-     155.8194,
-     -5.5614
+     156.4228,
+     -4.2894
     ],
     [
-     154.9859,
-     -5.2699
+     155.711,
+     -3.745
     ],
     [
-     154.1532,
-     -4.9774
+     155.0,
+     -3.2
     ],
     [
-     153.3213,
-     -4.6837
+     154.2493,
+     -2.8007
     ],
     [
-     152.49,
-     -4.3891
+     153.4991,
+     -2.4008
     ],
     [
-     151.6594,
-     -4.0936
+     152.7494,
+     -2.0006
     ],
     [
-     150.8294,
-     -3.7972
+     152.0,
+     -1.6
     ],
     [
-     150.0,
-     -3.5
+     151.1335,
+     -1.8004
     ],
     [
-     149.1663,
-     -3.4184
+     150.2669,
+     -2.0004
     ],
     [
-     148.3328,
-     -3.3361
+     149.4,
+     -2.2
     ],
     [
-     147.4994,
-     -3.2531
+     148.767,
+     -2.5003
     ],
     [
-     146.6661,
-     -3.1694
+     148.1336,
+     -2.8003
     ],
     [
-     145.833,
-     -3.085
+     147.5,
+     -3.1
+    ],
+    [
+     146.6666,
+     -3.0673
+    ],
+    [
+     145.8333,
+     -3.034
     ],
     [
      145.0,
@@ -2023,7 +2031,7 @@
    "id": "mauritius",
    "title": "Across to Mauritius",
    "time": "14 August – 8 October 1642",
-   "narrative": "Tasman sailed from Batavia on 14 August 1642 and reached Mauritius after 22 days, on 5 September. The island offered fresh water and timber for repairs, and the crews could eat well, with help from the governor, Adriaan van der Stel. Mauritius was chosen as the turning point because of the prevailing winds: from there the ships could ride the westerlies east. The two ships stayed a little over four weeks and left on 8 October. The line across the Indian Ocean is a reconstruction, not a logged track.",
+   "narrative": "Tasman sailed from Batavia on 14 August 1642 and reached Mauritius after 22 days, on 5 September. The island offered fresh water and timber for repairs, and the crews could eat well, with help from the governor, Adriaan van der Stel. Mauritius was chosen as the turning point because of the prevailing winds: from there the ships could ride the westerlies east. The two ships stayed a little over four weeks and left on 8 October. The route across the Indian Ocean is a reconstruction, not a logged track.",
    "positions": {
     "fleet1": {
      "at": [
@@ -2696,7 +2704,7 @@
    "id": "forties",
    "title": "Into the Roaring Forties",
    "time": "8 October – 24 November 1642",
-   "narrative": "From Mauritius the two ships ran south into the Roaring Forties for a fast eastward crossing. No expedition had yet sailed so far east at that latitude; Pieter Nuyts had come closest in 1626 and 1627. On 7 November, nearly a month out, snow and hail made the ship's council turn northeast and aim instead for the Solomon Islands. The track here is a reconstruction from the dates the sources give, not a logged course.",
+   "narrative": "From Mauritius the two ships ran south into the Roaring Forties for a fast eastward crossing. No expedition had yet sailed so far east at that latitude; Pieter Nuyts had come closest in 1626 and 1627. On 7 November, nearly a month out, snow and hail made the ship's council turn northeast and aim instead for the Solomon Islands. The track is reconstructed from the recorded dates, not a logged course.",
    "positions": {
     "fleet1": {
      "at": [
@@ -13107,7 +13115,7 @@
    "id": "tonga",
    "title": "Tonga",
    "time": "20 January 1643",
-   "narrative": "Heading northeast, the ships came on the Tongan archipelago on 20 January 1643. This was on the way back to Batavia. The route from the Three Kings is reconstructed, and the point at Tongatapu stands for the whole archipelago. The ships were then about five weeks past their first sighting of New Zealand, which Tasman took for the western side of the Southern Land; that continent itself had not appeared.",
+   "narrative": "Heading northeast, the ships came on the Tongan archipelago on 20 January 1643. This was on the way back to Batavia. The route from the Three Kings is reconstructed, and the position at Tongatapu is an approximation for the whole archipelago. The ships were then about five weeks past their first sighting of New Zealand, which Tasman took for the western side of the Southern Land; that continent itself had not appeared.",
    "positions": {
     "fleet1": {
      "at": [
@@ -15264,7 +15272,7 @@
    "id": "fiji",
    "title": "Reefs of Fiji",
    "time": "Early 1643",
-   "narrative": "Sailing on, Tasman's ships came close to wreck on the dangerous reefs of northeastern Fiji. He charted the eastern tip of Vanua Levu and Cikobia-i-Lau before making his way back into the open sea. Fiji, like Tonga, lay on his route back to Batavia, and the point drawn at the eastern tip of Vanua Levu is approximate. The exact track through the reefs is not recoverable here; the line is a schematic reconstruction around those two charted points.",
+   "narrative": "Sailing on, Tasman's ships came close to wreck on the dangerous reefs of northeastern Fiji. He charted the eastern tip of Vanua Levu and Cikobia-i-Lau before making his way back into the open sea. Fiji, like Tonga, lay on his route back to Batavia, and the position at the eastern tip of Vanua Levu is approximate. The track through the reefs is a schematic reconstruction around those two charted points.",
    "positions": {
     "fleet1": {
      "at": [
@@ -17532,8 +17540,20 @@
        -7.0
       ],
       [
-       150.0,
-       -3.5
+       155.0,
+       -3.2
+      ],
+      [
+       152.0,
+       -1.6
+      ],
+      [
+       149.4,
+       -2.2
+      ],
+      [
+       147.5,
+       -3.1
       ],
       [
        145.0,
@@ -20048,176 +20068,196 @@
        -7.0
       ],
       [
-       159.6647,
-       -6.8862
+       159.7205,
+       -6.79
       ],
       [
-       159.3295,
-       -6.7721
+       159.4412,
+       -6.5799
       ],
       [
-       158.9945,
-       -6.6578
+       159.1622,
+       -6.3696
       ],
       [
-       158.6597,
-       -6.5433
+       158.8834,
+       -6.1591
       ],
       [
-       158.325,
-       -6.4286
+       158.6048,
+       -5.9485
       ],
       [
-       157.9904,
-       -6.3136
+       158.3265,
+       -5.7378
       ],
       [
-       157.656,
-       -6.1985
+       158.0483,
+       -5.5269
       ],
       [
-       157.3218,
-       -6.0831
+       157.7704,
+       -5.316
       ],
       [
-       156.9877,
-       -5.9675
+       157.4926,
+       -5.1048
       ],
       [
-       156.6537,
-       -5.8517
+       157.215,
+       -4.8936
       ],
       [
-       156.3199,
-       -5.7357
+       156.9376,
+       -4.6822
       ],
       [
-       155.9862,
-       -5.6196
+       156.6604,
+       -4.4708
       ],
       [
-       155.6526,
-       -5.5032
+       156.3833,
+       -4.2592
       ],
       [
-       155.3192,
-       -5.3867
+       156.1063,
+       -4.0476
       ],
       [
-       154.9859,
-       -5.2699
+       155.8296,
+       -3.8358
       ],
       [
-       154.6528,
-       -5.153
+       155.5529,
+       -3.6239
       ],
       [
-       154.3197,
-       -5.036
+       155.2764,
+       -3.412
       ],
       [
-       153.9868,
-       -4.9187
+       155.0,
+       -3.2
       ],
       [
-       153.654,
-       -4.8013
+       154.6997,
+       -3.0403
       ],
       [
-       153.3213,
-       -4.6837
+       154.3994,
+       -2.8806
       ],
       [
-       152.9887,
-       -4.566
+       154.0992,
+       -2.7207
       ],
       [
-       152.6562,
-       -4.4481
+       153.7991,
+       -2.5608
       ],
       [
-       152.3238,
-       -4.3301
+       153.4991,
+       -2.4008
       ],
       [
-       151.9916,
-       -4.2119
+       153.1992,
+       -2.2408
       ],
       [
-       151.6594,
-       -4.0936
+       152.8993,
+       -2.0807
       ],
       [
-       151.3273,
-       -3.9751
+       152.5995,
+       -1.9205
       ],
       [
-       150.9954,
-       -3.8565
+       152.2997,
+       -1.7603
       ],
       [
-       150.6635,
-       -3.7378
+       152.0,
+       -1.6
       ],
       [
-       150.3317,
-       -3.619
+       151.6751,
+       -1.6752
       ],
       [
-       150.0,
-       -3.5
+       151.3502,
+       -1.7504
       ],
       [
-       149.6427,
-       -3.4651
+       151.0252,
+       -1.8255
       ],
       [
-       149.2854,
-       -3.4301
+       150.7002,
+       -1.9005
       ],
       [
-       148.9281,
-       -3.395
+       150.3752,
+       -1.9755
       ],
       [
-       148.5709,
-       -3.3597
+       150.0502,
+       -2.0504
       ],
       [
-       148.2137,
-       -3.3243
+       149.7251,
+       -2.1252
       ],
       [
-       147.8565,
-       -3.2888
+       149.4,
+       -2.2
       ],
       [
-       147.4994,
-       -3.2531
+       149.0835,
+       -2.3502
       ],
       [
-       147.1423,
-       -3.2173
+       148.767,
+       -2.5003
       ],
       [
-       146.7851,
-       -3.1814
+       148.4503,
+       -2.6504
       ],
       [
-       146.4281,
-       -3.1454
+       148.1336,
+       -2.8003
       ],
       [
-       146.071,
-       -3.1092
+       147.8169,
+       -2.9502
       ],
       [
-       145.714,
-       -3.0729
+       147.5,
+       -3.1
       ],
       [
-       145.357,
-       -3.0365
+       147.1428,
+       -3.0861
+      ],
+      [
+       146.7857,
+       -3.072
+      ],
+      [
+       146.4285,
+       -3.0579
+      ],
+      [
+       146.0714,
+       -3.0436
+      ],
+      [
+       145.7142,
+       -3.0292
+      ],
+      [
+       145.3571,
+       -3.0146
       ],
       [
        145.0,
@@ -20731,7 +20771,7 @@
    "id": "second",
    "title": "Second voyage: New Guinea",
    "time": "From 30 January 1644",
-   "narrative": "Tasman left Batavia on 30 January 1644 with three vessels, Limmen, Zeemeeuw and the tender Braek. He followed the south coast of New Guinea eastward, hoping to find a passage to the east side of New Holland. His track is not traced here beyond the general direction. The Torres Strait lay between New Guinea and Australia, but Tasman missed it. The Company wanted a way to the eastern side of New Holland, a coast it knew only in pieces from accidental sightings, and the three vessels were meant to find it.",
+   "narrative": "Tasman left Batavia on 30 January 1644 with three vessels, Limmen, Zeemeeuw and the tender Braek. He followed the south coast of New Guinea eastward, hoping to find a passage to the east side of New Holland. Beyond its general direction, his track is a reconstruction. The Torres Strait lay between New Guinea and Australia, but Tasman missed it. The Company wanted a way to the eastern side of New Holland, a coast it knew only in pieces from accidental sightings, and the three vessels were meant to find it.",
    "positions": {
     "fleet1": {
      "state": "hidden"
@@ -21244,7 +21284,7 @@
    "id": "carpentaria",
    "title": "The north Australian coast",
    "time": "mid 1644",
-   "narrative": "Missing the strait, Tasman followed the shore of the Gulf of Carpentaria and then the north Australian coast westward, mapping it and noting New Holland and its people. Only the general course is documented; the line drawn from the gulf to the northwest coast of Australia is a schematic reconstruction. The Company was left with a charted coast, but no promising area for trade and no useful new shipping route.",
+   "narrative": "Missing the strait, Tasman followed the shore of the Gulf of Carpentaria and then the north Australian coast westward, mapping it and noting New Holland and its people. Only the general course is documented; the route from the gulf to the northwest coast of Australia is a schematic reconstruction. The Company was left with a charted coast, but no promising area for trade and no useful new shipping route.",
    "positions": {
     "fleet2": {
      "at": [

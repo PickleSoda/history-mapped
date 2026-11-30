@@ -26,9 +26,9 @@
   ],
   "zoom": 2.6
  },
- "intro": "Cholera was an old disease of the lower Ganges, where pilgrims often caught it and carried it home before it died away. In 1817 it did not die away. It left Bengal, spread through India and, on ships and with armies, went on to Southeast Asia, China, Korea and Japan, to the Persian Gulf and Mesopotamia, to the Caucasus and Astrakhan, and to Zanzibar and Mauritius. It is called the first Asiatic cholera pandemic, and it was the first of seven. Millions died, and the toll is still uncertain. The story follows the dated arrivals the sources give, from Jessore in 1817 to Astrakhan in 1823, until transmission ended in 1824.",
+ "intro": "Cholera was an old disease of the lower Ganges, where pilgrims often caught it and carried it home before it died away. In 1817 it did not die away. It left Bengal, spread through India and, on ships and with armies, went on to Southeast Asia, China, Korea and Japan, to the Persian Gulf and Mesopotamia, to the Caucasus and Astrakhan, and to Zanzibar and Mauritius. It is called the first Asiatic cholera pandemic, and it was the first of seven. Millions died, and the toll is still uncertain. Its dated arrivals run from Jessore in 1817 to Astrakhan in 1823, and transmission ended in 1824.",
  "outcome": "Transmission ended in 1824, leaving pockets from which a second pandemic spread after 1826; Russia built an anti-cholera programme and a medical board.",
- "uncertainty": "Every region hull and every route is reconstructed; for most places the article gives only the year or month of arrival, not how it travelled. Jessore as origin is suspected, and the Kumbh Mela link is a hypothesis. Death tolls conflict: the historian David Arnold judges the early 8.75 million for India, presumed by Moreau de Jonnes, an overestimate and suggests no more than one or two million; the Vietnamese archive count of 206,835 and the 100,000 for Korea and for Iran (which merges plague) are regional estimates. Japan's arrival is placed at Nagasaki as a guess, and Seoul, Saigon, Muscat and Port Louis stand for Korea, Vietnam, Oman and Mauritius. The cold-winter explanation for the end is a hypothesis.",
+ "uncertainty": "Every spread area and every route is reconstructed; for most places only the year or month of arrival is recorded, not how the disease travelled. Jessore as origin is suspected, and the Kumbh Mela link is a hypothesis. Death tolls conflict: the historian David Arnold judges the early 8.75 million for India, presumed by Moreau de Jonnes, an overestimate and suggests no more than one or two million; the Vietnamese archive count of 206,835 and the 100,000 for Korea and for Iran (which merges plague) are regional estimates. No town of arrival is recorded for Japan, Korea, Vietnam, Oman or Mauritius; putting the arrivals at Nagasaki, Seoul, Saigon, Muscat and Port Louis is a reconstruction, and Nagasaki only a guess. The cold-winter explanation for the end is a hypothesis.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -94,8 +94,8 @@
    "kind": "port",
    "label": "Bombay",
    "at": [
-    72.8775,
-    19.0758
+    72.832,
+    18.939
    ],
    "active": false,
    "entity": {
@@ -1032,64 +1032,60 @@
      15.0
     ],
     [
-     75.7959,
-     15.2731
+     75.778,
+     15.2829
     ],
     [
-     75.5913,
-     15.5461
+     75.5553,
+     15.5656
     ],
     [
-     75.3861,
-     15.8189
+     75.332,
+     15.8481
     ],
     [
-     75.1804,
-     16.0914
+     75.1082,
+     16.1303
     ],
     [
-     74.9741,
-     16.3638
+     74.8836,
+     16.4123
     ],
     [
-     74.7672,
-     16.636
+     74.6585,
+     16.6941
     ],
     [
-     74.5597,
-     16.908
+     74.4326,
+     16.9756
     ],
     [
-     74.3517,
-     17.1797
+     74.2061,
+     17.2569
     ],
     [
-     74.143,
-     17.4513
+     73.9789,
+     17.5379
     ],
     [
-     73.9337,
-     17.7226
+     73.751,
+     17.8187
     ],
     [
-     73.7238,
-     17.9937
+     73.5224,
+     18.0992
     ],
     [
-     73.5132,
-     18.2646
+     73.293,
+     18.3794
     ],
     [
-     73.302,
-     18.5352
+     73.0629,
+     18.6593
     ],
     [
-     73.0901,
-     18.8056
-    ],
-    [
-     72.8775,
-     19.0758
+     72.832,
+     18.939
     ]
    ],
    "active": false,
@@ -2466,168 +2462,192 @@
      24.72
     ],
     [
-     118.6495,
-     25.0316
+     118.6857,
+     24.6102
     ],
     [
-     118.8289,
-     25.343
+     118.9,
+     24.5
     ],
     [
-     119.0093,
-     25.6542
+     119.2234,
+     24.7011
     ],
     [
-     119.1905,
-     25.9652
+     119.5479,
+     24.9014
     ],
     [
-     119.3728,
-     26.2759
+     119.8734,
+     25.1011
     ],
     [
-     119.556,
-     26.5865
+     120.2,
+     25.3
     ],
     [
-     119.7402,
-     26.8967
+     120.3586,
+     25.5603
     ],
     [
-     119.9254,
-     27.2068
+     120.5179,
+     25.8205
     ],
     [
-     120.1117,
-     27.5166
+     120.6779,
+     26.0805
     ],
     [
-     120.299,
-     27.8261
+     120.8386,
+     26.3404
     ],
     [
-     120.4874,
-     28.1354
+     121.0,
+     26.6
     ],
     [
-     120.6769,
-     28.4444
+     121.183,
+     26.8722
     ],
     [
-     120.8675,
-     28.7532
+     121.3669,
+     27.1441
     ],
     [
-     121.0592,
-     29.0617
+     121.5516,
+     27.4158
     ],
     [
-     121.2521,
-     29.3699
+     121.7373,
+     27.6872
     ],
     [
-     121.4461,
-     29.6778
+     121.9239,
+     27.9584
     ],
     [
-     121.6413,
-     29.9855
+     122.1115,
+     28.2293
     ],
     [
-     121.8378,
-     30.2929
+     122.3,
+     28.5
     ],
     [
-     122.0355,
-     30.5999
+     122.4261,
+     28.8289
     ],
     [
-     122.2344,
-     30.9067
+     122.553,
+     29.1578
     ],
     [
-     122.4346,
-     31.2132
+     122.6807,
+     29.4865
     ],
     [
-     122.6361,
-     31.5193
+     122.8092,
+     29.815
     ],
     [
-     122.839,
-     31.8252
+     122.9386,
+     30.1435
     ],
     [
-     123.0431,
-     32.1307
+     123.0689,
+     30.4718
     ],
     [
-     123.2487,
-     32.4359
+     123.2,
+     30.8
     ],
     [
-     123.4556,
-     32.7407
+     123.3224,
+     31.1365
     ],
     [
-     123.664,
-     33.0452
+     123.4457,
+     31.473
     ],
     [
-     123.8738,
-     33.3494
+     123.5699,
+     31.8093
     ],
     [
-     124.0851,
-     33.6532
+     123.695,
+     32.1454
     ],
     [
-     124.2979,
-     33.9566
+     123.821,
+     32.4815
     ],
     [
-     124.5122,
-     34.2597
+     123.948,
+     32.8174
     ],
     [
-     124.7281,
-     34.5624
+     124.0759,
+     33.1532
     ],
     [
-     124.9455,
-     34.8647
+     124.2048,
+     33.4889
     ],
     [
-     125.1645,
-     35.1666
+     124.3347,
+     33.8244
     ],
     [
-     125.3852,
-     35.4681
+     124.4656,
+     34.1598
     ],
     [
-     125.6075,
-     35.7692
+     124.5976,
+     34.4951
     ],
     [
-     125.8315,
-     36.0699
+     124.7306,
+     34.8302
     ],
     [
-     126.0573,
-     36.3702
+     124.8648,
+     35.1652
     ],
     [
-     126.2848,
-     36.6701
+     125.0,
+     35.5
     ],
     [
-     126.514,
-     36.9695
+     125.1635,
+     35.8006
     ],
     [
-     126.7451,
-     37.2685
+     125.3282,
+     36.1009
+    ],
+    [
+     125.4942,
+     36.401
+    ],
+    [
+     125.6615,
+     36.7009
+    ],
+    [
+     125.8301,
+     37.0006
+    ],
+    [
+     126.0,
+     37.3
+    ],
+    [
+     126.3252,
+     37.3899
+    ],
+    [
+     126.6512,
+     37.4789
     ],
     [
      126.978,
@@ -2644,80 +2664,80 @@
    "label": "To the Gulf and Baghdad (reconstructed)",
    "line": [
     [
-     72.8775,
-     19.0758
+     72.832,
+     18.939
     ],
     [
-     72.5134,
-     19.0255
+     72.4706,
+     18.8957
     ],
     [
-     72.1496,
-     18.9744
+     72.1094,
+     18.8518
     ],
     [
-     71.7859,
-     18.9226
+     71.7484,
+     18.8072
     ],
     [
-     71.4225,
-     18.8702
+     71.3876,
+     18.7618
     ],
     [
-     71.0593,
-     18.817
+     71.027,
+     18.7158
     ],
     [
-     70.6964,
-     18.7631
+     70.6665,
+     18.6691
     ],
     [
-     70.3337,
-     18.7085
+     70.3063,
+     18.6217
     ],
     [
-     69.9712,
-     18.6533
+     69.9463,
+     18.5736
     ],
     [
-     69.6089,
-     18.5973
+     69.5865,
+     18.5248
     ],
     [
-     69.2469,
-     18.5406
+     69.2269,
+     18.4753
     ],
     [
-     68.8852,
-     18.4833
-    ],
-    [
-     68.5237,
+     68.8675,
      18.4252
     ],
     [
-     68.1624,
-     18.3665
+     68.5083,
+     18.3744
     ],
     [
-     67.8014,
-     18.3071
+     68.1493,
+     18.3229
     ],
     [
-     67.4406,
-     18.247
+     67.7905,
+     18.2707
     ],
     [
-     67.0801,
-     18.1863
+     67.432,
+     18.2179
     ],
     [
-     66.7198,
-     18.1249
+     67.0737,
+     18.1644
     ],
     [
-     66.3598,
-     18.0628
+     66.7155,
+     18.1103
+    ],
+    [
+     66.3577,
+     18.0555
     ],
     [
      66.0,
@@ -3436,292 +3456,312 @@
      5.0
     ],
     [
-     54.7062,
-     4.794
+     54.6985,
+     4.8152
     ],
     [
-     54.4126,
-     4.5879
+     54.3971,
+     4.6303
     ],
     [
-     54.1192,
-     4.3817
+     54.0959,
+     4.4453
     ],
     [
-     53.8259,
-     4.1754
+     53.7948,
+     4.2602
     ],
     [
-     53.5328,
-     3.969
+     53.4939,
+     4.0749
     ],
     [
-     53.2399,
-     3.7625
+     53.1931,
+     3.8895
     ],
     [
-     52.947,
-     3.5558
+     52.8925,
+     3.7041
     ],
     [
-     52.6543,
-     3.3491
+     52.592,
+     3.5185
     ],
     [
-     52.3618,
-     3.1423
+     52.2916,
+     3.3328
     ],
     [
-     52.0693,
-     2.9354
+     51.9913,
+     3.147
     ],
     [
-     51.777,
-     2.7284
+     51.6911,
+     2.9612
     ],
     [
-     51.4847,
-     2.5214
+     51.391,
+     2.7752
     ],
     [
-     51.1926,
-     2.3143
+     51.091,
+     2.5892
     ],
     [
-     50.9005,
-     2.1071
+     50.7911,
+     2.4032
     ],
     [
-     50.6085,
-     1.8999
+     50.4913,
+     2.217
     ],
     [
-     50.3166,
-     1.6926
+     50.1916,
+     2.0308
     ],
     [
-     50.0247,
-     1.4853
+     49.8919,
+     1.8445
     ],
     [
-     49.7329,
-     1.2779
+     49.5923,
+     1.6582
     ],
     [
-     49.4412,
-     1.0706
+     49.2927,
+     1.4719
     ],
     [
-     49.1495,
-     0.8631
+     48.9932,
+     1.2855
     ],
     [
-     48.8578,
-     0.6557
+     48.6938,
+     1.099
     ],
     [
-     48.5661,
-     0.4482
+     48.3944,
+     0.9125
     ],
     [
-     48.2745,
-     0.2408
+     48.095,
+     0.7261
     ],
     [
-     47.9828,
-     0.0333
+     47.7956,
+     0.5395
     ],
     [
-     47.6912,
-     -0.1742
+     47.4963,
+     0.353
     ],
     [
-     47.3996,
-     -0.3816
+     47.1969,
+     0.1665
     ],
     [
-     47.1079,
-     -0.5891
+     46.8976,
+     -0.0201
     ],
     [
-     46.8162,
-     -0.7965
+     46.5983,
+     -0.2066
     ],
     [
-     46.5245,
-     -1.004
+     46.2989,
+     -0.3931
     ],
     [
-     46.2328,
-     -1.2114
+     45.9996,
+     -0.5797
     ],
     [
-     45.941,
-     -1.4187
+     45.7002,
+     -0.7662
     ],
     [
-     45.6492,
-     -1.626
+     45.4008,
+     -0.9526
     ],
     [
-     45.3573,
-     -1.8333
+     45.1014,
+     -1.1391
     ],
     [
-     45.0653,
-     -2.0406
+     44.8019,
+     -1.3255
     ],
     [
-     44.7733,
-     -2.2478
+     44.5024,
+     -1.5119
     ],
     [
-     44.4811,
-     -2.4549
+     44.2028,
+     -1.6983
     ],
     [
-     44.1889,
-     -2.6619
+     43.9032,
+     -1.8846
     ],
     [
-     43.8966,
-     -2.8689
+     43.6035,
+     -2.0708
     ],
     [
-     43.6042,
-     -3.0759
+     43.3038,
+     -2.257
     ],
     [
-     43.3117,
-     -3.2827
+     43.0039,
+     -2.4432
     ],
     [
-     43.019,
-     -3.4895
+     42.704,
+     -2.6292
     ],
     [
-     42.7262,
-     -3.6961
+     42.404,
+     -2.8152
     ],
     [
-     42.4333,
-     -3.9027
+     42.1039,
+     -3.0012
     ],
     [
-     42.1402,
-     -4.1091
+     41.8037,
+     -3.187
     ],
     [
-     41.847,
-     -4.3155
+     41.5034,
+     -3.3727
     ],
     [
-     41.5536,
-     -4.5218
+     41.203,
+     -3.5584
     ],
     [
-     41.2601,
-     -4.7279
+     40.9024,
+     -3.744
     ],
     [
-     40.9664,
-     -4.9339
+     40.6018,
+     -3.9294
     ],
     [
-     40.6725,
-     -5.1398
+     40.3009,
+     -4.1148
     ],
     [
-     40.3784,
-     -5.3455
+     40.0,
+     -4.3
     ],
     [
-     40.0841,
-     -5.5511
+     39.7835,
+     -4.5667
     ],
     [
-     39.7896,
-     -5.7566
+     39.5668,
+     -4.8334
     ],
     [
-     39.4949,
-     -5.9619
+     39.35,
+     -5.1
+    ],
+    [
+     39.275,
+     -5.375
+    ],
+    [
+     39.2,
+     -5.65
+    ],
+    [
+     39.1,
+     -5.95
     ],
     [
      39.2,
      -6.167
     ],
     [
-     39.5031,
-     -6.3443
+     39.15,
+     -6.35
     ],
     [
-     39.8064,
-     -6.5214
+     39.2999,
+     -6.525
     ],
     [
-     40.1099,
-     -6.6983
+     39.45,
+     -6.7
     ],
     [
-     40.4136,
-     -6.875
+     39.7564,
+     -6.8574
     ],
     [
-     40.7176,
-     -7.0515
+     40.063,
+     -7.0146
     ],
     [
-     41.0218,
-     -7.2279
+     40.3698,
+     -7.1717
     ],
     [
-     41.3262,
-     -7.404
+     40.6769,
+     -7.3285
     ],
     [
-     41.6309,
-     -7.5799
+     40.9841,
+     -7.4851
     ],
     [
-     41.9358,
-     -7.7556
+     41.2916,
+     -7.6415
     ],
     [
-     42.241,
-     -7.9311
+     41.5993,
+     -7.7977
     ],
     [
-     42.5464,
-     -8.1064
+     41.9072,
+     -7.9536
     ],
     [
-     42.8521,
-     -8.2815
+     42.2153,
+     -8.1094
     ],
     [
-     43.1581,
-     -8.4563
+     42.5237,
+     -8.2649
     ],
     [
-     43.4644,
-     -8.6309
+     42.8324,
+     -8.4202
     ],
     [
-     43.7709,
-     -8.8052
+     43.1413,
+     -8.5752
     ],
     [
-     44.0777,
-     -8.9793
+     43.4504,
+     -8.73
     ],
     [
-     44.3849,
-     -9.1531
+     43.7598,
+     -8.8845
     ],
     [
-     44.6923,
-     -9.3267
+     44.0694,
+     -9.0388
+    ],
+    [
+     44.3794,
+     -9.1928
+    ],
+    [
+     44.6895,
+     -9.3465
     ],
     [
      45.0,
@@ -4307,7 +4347,7 @@
    "id": "bombay",
    "title": "Bombay and the west coast",
    "time": "1818",
-   "narrative": "In 1818 cholera broke out in Bombay on the west coast, so within about a year of Calcutta it had crossed the peninsula. The path it took between the two coasts is not recorded, and the line drawn is a reconstruction. The Bombay Army would matter later: one theory puts returning soldiers from it behind the arrival of cholera in England in 1832, well after this pandemic ended.",
+   "narrative": "In 1818 cholera broke out in Bombay on the west coast, so within about a year of Calcutta it had crossed the peninsula. The path it took between the two coasts is not recorded and is reconstructed. The Bombay Army would matter later: one theory puts returning soldiers from it behind the arrival of cholera in England in 1832, well after this pandemic ended.",
    "date": {
     "year": 1818,
     "month": 1,
@@ -4343,44 +4383,44 @@
      "state": "peak",
      "area": [
       [
-       81.2963,
+       81.2964,
        12.3075
       ],
       [
-       80.4019,
-       11.8268
+       80.4111,
+       11.8277
       ],
       [
-       79.4322,
-       12.1332
+       79.4462,
+       12.1213
       ],
       [
-       72.0464,
-       18.096
+       72.0166,
+       17.948
       ],
       [
-       71.7109,
-       18.4722
+       71.6744,
+       18.3217
       ],
       [
-       71.5507,
-       19.1891
+       71.5052,
+       19.0404
       ],
       [
-       72.0303,
-       20.0448
+       71.9799,
+       19.9034
       ],
       [
-       84.5067,
-       28.7416
+       84.5003,
+       28.7376
       ],
       [
-       84.9902,
-       28.9335
+       84.9842,
+       28.9322
       ],
       [
-       85.7791,
-       28.9023
+       85.7758,
+       28.9033
       ],
       [
        86.5709,
@@ -4619,64 +4659,60 @@
        15.0
       ],
       [
-       75.7959,
-       15.2731
+       75.778,
+       15.2829
       ],
       [
-       75.5913,
-       15.5461
+       75.5553,
+       15.5656
       ],
       [
-       75.3861,
-       15.8189
+       75.332,
+       15.8481
       ],
       [
-       75.1804,
-       16.0914
+       75.1082,
+       16.1303
       ],
       [
-       74.9741,
-       16.3638
+       74.8836,
+       16.4123
       ],
       [
-       74.7672,
-       16.636
+       74.6585,
+       16.6941
       ],
       [
-       74.5597,
-       16.908
+       74.4326,
+       16.9756
       ],
       [
-       74.3517,
-       17.1797
+       74.2061,
+       17.2569
       ],
       [
-       74.143,
-       17.4513
+       73.9789,
+       17.5379
       ],
       [
-       73.9337,
-       17.7226
+       73.751,
+       17.8187
       ],
       [
-       73.7238,
-       17.9937
+       73.5224,
+       18.0992
       ],
       [
-       73.5132,
-       18.2646
+       73.293,
+       18.3794
       ],
       [
-       73.302,
-       18.5352
+       73.0629,
+       18.6593
       ],
       [
-       73.0901,
-       18.8056
-      ],
-      [
-       72.8775,
-       19.0758
+       72.832,
+       18.939
       ]
      ]
     }
@@ -4686,7 +4722,7 @@
    "id": "siam",
    "title": "Siam, Bangkok and Manila",
    "time": "March to May 1820",
-   "narrative": "Ships carried the disease out of India. It was identified in Siam in March 1820 and by May had reached Bangkok and Manila. Navy and merchant vessels are blamed for this leg, and the Indian Ocean and South China Sea routes drawn here are conjectural. By some estimates Bangkok lost about 30,000 people. The economic historian Donato Gomez-Diaz ties the dispersion of cholera to advances in commercial exchange and navigation.",
+   "narrative": "Ships carried the disease out of India. It was identified in Siam in March 1820 and by May had reached Bangkok and Manila. Navy and merchant vessels are blamed for this leg; the exact routes across the Indian Ocean and South China Sea are not recorded and are a reconstruction. By some estimates Bangkok lost about 30,000 people. The economic historian Donato Gomez-Diaz ties the dispersion of cholera to advances in commercial exchange and navigation.",
    "date": {
     "year": 1820,
     "month": 3,
@@ -5753,7 +5789,7 @@
    "id": "java",
    "title": "Java, Oman and the China coast",
    "time": "Spring 1821",
-   "narrative": "In spring 1821 cholera reached Java, Oman and Anhai in China. Semarang in central Java lost 1,225 people in eleven days in April, and Java as a whole over 100,000 in the pandemic. Oman was infected by a British military force that had caught the disease in India, a case of army movement and not trade. Korea suffered too, with an estimate of up to 100,000 deaths in 1821, but the article gives no route there.",
+   "narrative": "In spring 1821 cholera reached Java, Oman and Anhai in China. Semarang in central Java lost 1,225 people in eleven days in April, and Java as a whole over 100,000 in the pandemic. Oman was infected by a British military force that had caught the disease in India, a case of army movement and not trade. Korea suffered too, with an estimate of up to 100,000 deaths in 1821, but how the disease reached Korea is not recorded.",
    "date": {
     "year": 1821,
     "month": 3,
@@ -5777,8 +5813,8 @@
      "show": true
     },
     {
-     "name": "Muscat and Oman",
-     "wikidata": "Q157734",
+     "name": "Omani Empire",
+     "wikidata": "Q22684779",
      "role": "infected by a British force"
     },
     {
@@ -6376,168 +6412,192 @@
        24.72
       ],
       [
-       118.6495,
-       25.0316
+       118.6857,
+       24.6102
       ],
       [
-       118.8289,
-       25.343
+       118.9,
+       24.5
       ],
       [
-       119.0093,
-       25.6542
+       119.2234,
+       24.7011
       ],
       [
-       119.1905,
-       25.9652
+       119.5479,
+       24.9014
       ],
       [
-       119.3728,
-       26.2759
+       119.8734,
+       25.1011
       ],
       [
-       119.556,
-       26.5865
+       120.2,
+       25.3
       ],
       [
-       119.7402,
-       26.8967
+       120.3586,
+       25.5603
       ],
       [
-       119.9254,
-       27.2068
+       120.5179,
+       25.8205
       ],
       [
-       120.1117,
-       27.5166
+       120.6779,
+       26.0805
       ],
       [
-       120.299,
-       27.8261
+       120.8386,
+       26.3404
       ],
       [
-       120.4874,
-       28.1354
+       121.0,
+       26.6
       ],
       [
-       120.6769,
-       28.4444
+       121.183,
+       26.8722
       ],
       [
-       120.8675,
-       28.7532
+       121.3669,
+       27.1441
       ],
       [
-       121.0592,
-       29.0617
+       121.5516,
+       27.4158
       ],
       [
-       121.2521,
-       29.3699
+       121.7373,
+       27.6872
       ],
       [
-       121.4461,
-       29.6778
+       121.9239,
+       27.9584
       ],
       [
-       121.6413,
-       29.9855
+       122.1115,
+       28.2293
       ],
       [
-       121.8378,
-       30.2929
+       122.3,
+       28.5
       ],
       [
-       122.0355,
-       30.5999
+       122.4261,
+       28.8289
       ],
       [
-       122.2344,
-       30.9067
+       122.553,
+       29.1578
       ],
       [
-       122.4346,
-       31.2132
+       122.6807,
+       29.4865
       ],
       [
-       122.6361,
-       31.5193
+       122.8092,
+       29.815
       ],
       [
-       122.839,
-       31.8252
+       122.9386,
+       30.1435
       ],
       [
-       123.0431,
-       32.1307
+       123.0689,
+       30.4718
       ],
       [
-       123.2487,
-       32.4359
+       123.2,
+       30.8
       ],
       [
-       123.4556,
-       32.7407
+       123.3224,
+       31.1365
       ],
       [
-       123.664,
-       33.0452
+       123.4457,
+       31.473
       ],
       [
-       123.8738,
-       33.3494
+       123.5699,
+       31.8093
       ],
       [
-       124.0851,
-       33.6532
+       123.695,
+       32.1454
       ],
       [
-       124.2979,
-       33.9566
+       123.821,
+       32.4815
       ],
       [
-       124.5122,
-       34.2597
+       123.948,
+       32.8174
       ],
       [
-       124.7281,
-       34.5624
+       124.0759,
+       33.1532
       ],
       [
-       124.9455,
-       34.8647
+       124.2048,
+       33.4889
       ],
       [
-       125.1645,
-       35.1666
+       124.3347,
+       33.8244
       ],
       [
-       125.3852,
-       35.4681
+       124.4656,
+       34.1598
       ],
       [
-       125.6075,
-       35.7692
+       124.5976,
+       34.4951
       ],
       [
-       125.8315,
-       36.0699
+       124.7306,
+       34.8302
       ],
       [
-       126.0573,
-       36.3702
+       124.8648,
+       35.1652
       ],
       [
-       126.2848,
-       36.6701
+       125.0,
+       35.5
       ],
       [
-       126.514,
-       36.9695
+       125.1635,
+       35.8006
       ],
       [
-       126.7451,
-       37.2685
+       125.3282,
+       36.1009
+      ],
+      [
+       125.4942,
+       36.401
+      ],
+      [
+       125.6615,
+       36.7009
+      ],
+      [
+       125.8301,
+       37.0006
+      ],
+      [
+       126.0,
+       37.3
+      ],
+      [
+       126.3252,
+       37.3899
+      ],
+      [
+       126.6512,
+       37.4789
       ],
       [
        126.978,
@@ -6549,80 +6609,80 @@
      "active": true,
      "line": [
       [
-       72.8775,
-       19.0758
+       72.832,
+       18.939
       ],
       [
-       72.5134,
-       19.0255
+       72.4706,
+       18.8957
       ],
       [
-       72.1496,
-       18.9744
+       72.1094,
+       18.8518
       ],
       [
-       71.7859,
-       18.9226
+       71.7484,
+       18.8072
       ],
       [
-       71.4225,
-       18.8702
+       71.3876,
+       18.7618
       ],
       [
-       71.0593,
-       18.817
+       71.027,
+       18.7158
       ],
       [
-       70.6964,
-       18.7631
+       70.6665,
+       18.6691
       ],
       [
-       70.3337,
-       18.7085
+       70.3063,
+       18.6217
       ],
       [
-       69.9712,
-       18.6533
+       69.9463,
+       18.5736
       ],
       [
-       69.6089,
-       18.5973
+       69.5865,
+       18.5248
       ],
       [
-       69.2469,
-       18.5406
+       69.2269,
+       18.4753
       ],
       [
-       68.8852,
-       18.4833
-      ],
-      [
-       68.5237,
+       68.8675,
        18.4252
       ],
       [
-       68.1624,
-       18.3665
+       68.5083,
+       18.3744
       ],
       [
-       67.8014,
-       18.3071
+       68.1493,
+       18.3229
       ],
       [
-       67.4406,
-       18.247
+       67.7905,
+       18.2707
       ],
       [
-       67.0801,
-       18.1863
+       67.432,
+       18.2179
       ],
       [
-       66.7198,
-       18.1249
+       67.0737,
+       18.1644
       ],
       [
-       66.3598,
-       18.0628
+       66.7155,
+       18.1103
+      ],
+      [
+       66.3577,
+       18.0555
       ],
       [
        66.0,
@@ -6831,80 +6891,80 @@
     "route-gulf1": {
      "line": [
       [
-       72.8775,
-       19.0758
+       72.832,
+       18.939
       ],
       [
-       72.5134,
-       19.0255
+       72.4706,
+       18.8957
       ],
       [
-       72.1496,
-       18.9744
+       72.1094,
+       18.8518
       ],
       [
-       71.7859,
-       18.9226
+       71.7484,
+       18.8072
       ],
       [
-       71.4225,
-       18.8702
+       71.3876,
+       18.7618
       ],
       [
-       71.0593,
-       18.817
+       71.027,
+       18.7158
       ],
       [
-       70.6964,
-       18.7631
+       70.6665,
+       18.6691
       ],
       [
-       70.3337,
-       18.7085
+       70.3063,
+       18.6217
       ],
       [
-       69.9712,
-       18.6533
+       69.9463,
+       18.5736
       ],
       [
-       69.6089,
-       18.5973
+       69.5865,
+       18.5248
       ],
       [
-       69.2469,
-       18.5406
+       69.2269,
+       18.4753
       ],
       [
-       68.8852,
-       18.4833
-      ],
-      [
-       68.5237,
+       68.8675,
        18.4252
       ],
       [
-       68.1624,
-       18.3665
+       68.5083,
+       18.3744
       ],
       [
-       67.8014,
-       18.3071
+       68.1493,
+       18.3229
       ],
       [
-       67.4406,
-       18.247
+       67.7905,
+       18.2707
       ],
       [
-       67.0801,
-       18.1863
+       67.432,
+       18.2179
       ],
       [
-       66.7198,
-       18.1249
+       67.0737,
+       18.1644
       ],
       [
-       66.3598,
-       18.0628
+       66.7155,
+       18.1103
+      ],
+      [
+       66.3577,
+       18.0555
       ],
       [
        66.0,
@@ -7170,7 +7230,7 @@
    "id": "baghdad",
    "title": "Baghdad, Syria and the Caucasus",
    "time": "1822",
-   "narrative": "In 1822 the pandemic was recorded in the Persian Gulf, in Baghdad, in Syria and in the Transcaucasus, and also in Japan. The sources do not trace the chain between these places: the lines drawn from Basra up to Baghdad and north into the Caucasus are reconstructions. Japan's arrival is placed at Nagasaki only as a guess, since the article names the country but no port.",
+   "narrative": "In 1822 the pandemic was recorded in the Persian Gulf, in Baghdad, in Syria and in the Transcaucasus, and also in Japan. The chain between these places is not recorded: the routes from Basra up to Baghdad and north into the Caucasus are reconstructions. For Japan only the country is recorded, not a port, so its arrival at Nagasaki is a guess.",
    "date": {
     "year": 1822,
     "month": 1,
@@ -7202,9 +7262,9 @@
      "role": "infected 1822"
     },
     {
-     "name": "Japan",
-     "wikidata": "Q17",
-     "role": "reached in 1822",
+     "name": "Tokugawa shogunate",
+     "wikidata": "Q205662",
+     "role": "ruled Japan, reached in 1822",
      "show": true
     }
    ],
@@ -7332,80 +7392,80 @@
     "route-gulf1": {
      "line": [
       [
-       72.8775,
-       19.0758
+       72.832,
+       18.939
       ],
       [
-       72.5134,
-       19.0255
+       72.4706,
+       18.8957
       ],
       [
-       72.1496,
-       18.9744
+       72.1094,
+       18.8518
       ],
       [
-       71.7859,
-       18.9226
+       71.7484,
+       18.8072
       ],
       [
-       71.4225,
-       18.8702
+       71.3876,
+       18.7618
       ],
       [
-       71.0593,
-       18.817
+       71.027,
+       18.7158
       ],
       [
-       70.6964,
-       18.7631
+       70.6665,
+       18.6691
       ],
       [
-       70.3337,
-       18.7085
+       70.3063,
+       18.6217
       ],
       [
-       69.9712,
-       18.6533
+       69.9463,
+       18.5736
       ],
       [
-       69.6089,
-       18.5973
+       69.5865,
+       18.5248
       ],
       [
-       69.2469,
-       18.5406
+       69.2269,
+       18.4753
       ],
       [
-       68.8852,
-       18.4833
-      ],
-      [
-       68.5237,
+       68.8675,
        18.4252
       ],
       [
-       68.1624,
-       18.3665
+       68.5083,
+       18.3744
       ],
       [
-       67.8014,
-       18.3071
+       68.1493,
+       18.3229
       ],
       [
-       67.4406,
-       18.247
+       67.7905,
+       18.2707
       ],
       [
-       67.0801,
-       18.1863
+       67.432,
+       18.2179
       ],
       [
-       66.7198,
-       18.1249
+       67.0737,
+       18.1644
       ],
       [
-       66.3598,
-       18.0628
+       66.7155,
+       18.1103
+      ],
+      [
+       66.3577,
+       18.0555
       ],
       [
        66.0,
@@ -7719,7 +7779,7 @@
    "id": "astrakhan",
    "title": "Astrakhan",
    "time": "1823",
-   "narrative": "In 1823 cholera reached Astrakhan in southern Russia. The Russian response was an anti-cholera programme headed by the German physician Dr. Rehmann, and Tsar Alexander I founded a medical administration board that inspired similar administration across Europe. The route drawn from the Caucasus is a reconstruction. Historians later theorized that cholera's return to Europe in the second pandemic was largely due to traffic on Russia's rivers.",
+   "narrative": "In 1823 cholera reached Astrakhan in southern Russia. The Russian response was an anti-cholera programme headed by the German physician Dr. Rehmann, and Tsar Alexander I founded a medical administration board that inspired similar administration across Europe. The route from the Caucasus is a reconstruction. Historians later theorized that cholera's return to Europe in the second pandemic was largely due to traffic on Russia's rivers.",
    "date": {
     "year": 1823,
     "month": 1,
@@ -7927,7 +7987,7 @@
    "id": "africa",
    "title": "Zanzibar and Mauritius",
    "time": "1823",
-   "narrative": "The same year cholera reached Zanzibar on the East African coast and Mauritius in the Indian Ocean. The article names only the arrival years, not the routes, so the sea lanes drawn are conjectural; it says only that navy and merchant ships carried the sick to the shores of the Indian Ocean, from Africa to Indonesia. The African coast was among the hardest hit areas in the pandemic. No death counts are given for either island.",
+   "narrative": "The same year cholera reached Zanzibar on the East African coast and Mauritius in the Indian Ocean. Only the arrival years are recorded, not the routes, so the sea lanes are a reconstruction; what is known is that navy and merchant ships carried the sick to the shores of the Indian Ocean, from Africa to Indonesia. The African coast was among the hardest hit areas in the pandemic. No death counts are given for either island.",
    "date": {
     "year": 1823,
     "month": 1,
@@ -8196,292 +8256,312 @@
        5.0
       ],
       [
-       54.7062,
-       4.794
+       54.6985,
+       4.8152
       ],
       [
-       54.4126,
-       4.5879
+       54.3971,
+       4.6303
       ],
       [
-       54.1192,
-       4.3817
+       54.0959,
+       4.4453
       ],
       [
-       53.8259,
-       4.1754
+       53.7948,
+       4.2602
       ],
       [
-       53.5328,
-       3.969
+       53.4939,
+       4.0749
       ],
       [
-       53.2399,
-       3.7625
+       53.1931,
+       3.8895
       ],
       [
-       52.947,
-       3.5558
+       52.8925,
+       3.7041
       ],
       [
-       52.6543,
-       3.3491
+       52.592,
+       3.5185
       ],
       [
-       52.3618,
-       3.1423
+       52.2916,
+       3.3328
       ],
       [
-       52.0693,
-       2.9354
+       51.9913,
+       3.147
       ],
       [
-       51.777,
-       2.7284
+       51.6911,
+       2.9612
       ],
       [
-       51.4847,
-       2.5214
+       51.391,
+       2.7752
       ],
       [
-       51.1926,
-       2.3143
+       51.091,
+       2.5892
       ],
       [
-       50.9005,
-       2.1071
+       50.7911,
+       2.4032
       ],
       [
-       50.6085,
-       1.8999
+       50.4913,
+       2.217
       ],
       [
-       50.3166,
-       1.6926
+       50.1916,
+       2.0308
       ],
       [
-       50.0247,
-       1.4853
+       49.8919,
+       1.8445
       ],
       [
-       49.7329,
-       1.2779
+       49.5923,
+       1.6582
       ],
       [
-       49.4412,
-       1.0706
+       49.2927,
+       1.4719
       ],
       [
-       49.1495,
-       0.8631
+       48.9932,
+       1.2855
       ],
       [
-       48.8578,
-       0.6557
+       48.6938,
+       1.099
       ],
       [
-       48.5661,
-       0.4482
+       48.3944,
+       0.9125
       ],
       [
-       48.2745,
-       0.2408
+       48.095,
+       0.7261
       ],
       [
-       47.9828,
-       0.0333
+       47.7956,
+       0.5395
       ],
       [
-       47.6912,
-       -0.1742
+       47.4963,
+       0.353
       ],
       [
-       47.3996,
-       -0.3816
+       47.1969,
+       0.1665
       ],
       [
-       47.1079,
-       -0.5891
+       46.8976,
+       -0.0201
       ],
       [
-       46.8162,
-       -0.7965
+       46.5983,
+       -0.2066
       ],
       [
-       46.5245,
-       -1.004
+       46.2989,
+       -0.3931
       ],
       [
-       46.2328,
-       -1.2114
+       45.9996,
+       -0.5797
       ],
       [
-       45.941,
-       -1.4187
+       45.7002,
+       -0.7662
       ],
       [
-       45.6492,
-       -1.626
+       45.4008,
+       -0.9526
       ],
       [
-       45.3573,
-       -1.8333
+       45.1014,
+       -1.1391
       ],
       [
-       45.0653,
-       -2.0406
+       44.8019,
+       -1.3255
       ],
       [
-       44.7733,
-       -2.2478
+       44.5024,
+       -1.5119
       ],
       [
-       44.4811,
-       -2.4549
+       44.2028,
+       -1.6983
       ],
       [
-       44.1889,
-       -2.6619
+       43.9032,
+       -1.8846
       ],
       [
-       43.8966,
-       -2.8689
+       43.6035,
+       -2.0708
       ],
       [
-       43.6042,
-       -3.0759
+       43.3038,
+       -2.257
       ],
       [
-       43.3117,
-       -3.2827
+       43.0039,
+       -2.4432
       ],
       [
-       43.019,
-       -3.4895
+       42.704,
+       -2.6292
       ],
       [
-       42.7262,
-       -3.6961
+       42.404,
+       -2.8152
       ],
       [
-       42.4333,
-       -3.9027
+       42.1039,
+       -3.0012
       ],
       [
-       42.1402,
-       -4.1091
+       41.8037,
+       -3.187
       ],
       [
-       41.847,
-       -4.3155
+       41.5034,
+       -3.3727
       ],
       [
-       41.5536,
-       -4.5218
+       41.203,
+       -3.5584
       ],
       [
-       41.2601,
-       -4.7279
+       40.9024,
+       -3.744
       ],
       [
-       40.9664,
-       -4.9339
+       40.6018,
+       -3.9294
       ],
       [
-       40.6725,
-       -5.1398
+       40.3009,
+       -4.1148
       ],
       [
-       40.3784,
-       -5.3455
+       40.0,
+       -4.3
       ],
       [
-       40.0841,
-       -5.5511
+       39.7835,
+       -4.5667
       ],
       [
-       39.7896,
-       -5.7566
+       39.5668,
+       -4.8334
       ],
       [
-       39.4949,
-       -5.9619
+       39.35,
+       -5.1
+      ],
+      [
+       39.275,
+       -5.375
+      ],
+      [
+       39.2,
+       -5.65
+      ],
+      [
+       39.1,
+       -5.95
       ],
       [
        39.2,
        -6.167
       ],
       [
-       39.5031,
-       -6.3443
+       39.15,
+       -6.35
       ],
       [
-       39.8064,
-       -6.5214
+       39.2999,
+       -6.525
       ],
       [
-       40.1099,
-       -6.6983
+       39.45,
+       -6.7
       ],
       [
-       40.4136,
-       -6.875
+       39.7564,
+       -6.8574
       ],
       [
-       40.7176,
-       -7.0515
+       40.063,
+       -7.0146
       ],
       [
-       41.0218,
-       -7.2279
+       40.3698,
+       -7.1717
       ],
       [
-       41.3262,
-       -7.404
+       40.6769,
+       -7.3285
       ],
       [
-       41.6309,
-       -7.5799
+       40.9841,
+       -7.4851
       ],
       [
-       41.9358,
-       -7.7556
+       41.2916,
+       -7.6415
       ],
       [
-       42.241,
-       -7.9311
+       41.5993,
+       -7.7977
       ],
       [
-       42.5464,
-       -8.1064
+       41.9072,
+       -7.9536
       ],
       [
-       42.8521,
-       -8.2815
+       42.2153,
+       -8.1094
       ],
       [
-       43.1581,
-       -8.4563
+       42.5237,
+       -8.2649
       ],
       [
-       43.4644,
-       -8.6309
+       42.8324,
+       -8.4202
       ],
       [
-       43.7709,
-       -8.8052
+       43.1413,
+       -8.5752
       ],
       [
-       44.0777,
-       -8.9793
+       43.4504,
+       -8.73
       ],
       [
-       44.3849,
-       -9.1531
+       43.7598,
+       -8.8845
       ],
       [
-       44.6923,
-       -9.3267
+       44.0694,
+       -9.0388
+      ],
+      [
+       44.3794,
+       -9.1928
+      ],
+      [
+       44.6895,
+       -9.3465
       ],
       [
        45.0,

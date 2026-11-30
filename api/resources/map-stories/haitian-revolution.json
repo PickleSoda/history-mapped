@@ -28,7 +28,7 @@
  },
  "intro": "On the night of 21 August 1791 the enslaved people of the north of Saint-Domingue, the richest colony in\n        the Caribbean, rose against their masters. What followed was more than twelve years of war among rebels, free men of colour,\n        white planters, republican commissioners, and the armies of Spain, Britain and Napoleonic France. The story\n        follows the revolt from Bois Caïman, the emancipation decrees, the invasions and the rise of Toussaint Louverture\n        to the French expedition of 1802, the renewed rising under Dessalines, the victory at Vertières and the\n        declaration of independence at Gonaïves on 1 January 1804. It remains the only slave rebellion to have won a nation its independence.",
  "outcome": "Haiti declared independence on 1 January 1804, the first independent nation in Latin America and the only one whose independence was won by a successful slave rebellion.",
- "uncertainty": "Every unit path, the Atlantic crossings of Leclerc's fleet and of Toussaint, and all shaded areas\n        (the northern rising, the southern rising, the third of the colony in 1792, the British enclaves and Rigaud's\n        south) are reconstructed from named towns. The sources give no exact site for the Bois Caïman ceremony (the\n        woods near Le Cap, or the northern mountains); the mapped point is Wikidata's. Sources differ on the date of the ceremony (14, 21 or 24 August), one critic doubts it took place at all, and\n        casualty estimates vary widely.\n        Toussaint's position before May 1794 and the British enclave dates are approximate.",
+ "uncertainty": "Every unit path, the Atlantic crossings of Leclerc's fleet and of Toussaint, and all areas of control\n        (the northern rising, the southern rising, the third of the colony in 1792, the British enclaves and Rigaud's\n        south) are reconstructed from named towns. No exact site is recorded for the Bois Caïman ceremony (the\n        woods near Le Cap, or the northern mountains), so its position is approximate. Sources differ on the date of the ceremony (14, 21 or 24 August), one critic doubts it took place at all, and\n        casualty estimates vary widely.\n        Toussaint's position before May 1794 and the British enclave dates are approximate.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -1519,7 +1519,7 @@
    "id": "commissioners",
    "title": "France concedes and sends troops",
    "time": "1792",
-   "narrative": "By 1792 the rebels controlled about a third of Saint-Domingue. The National Assembly granted civil and political rights to free men of colour in March and sent some 6,000 soldiers. A new commissioner from Paris, Léger-Félicité Sonthonax, fell out with the planters, whom he took for royalists. Many rebel leaders still professed loyalty to the French king. The source does not say which third of the colony the rebels held, so the shaded area on the northern plain, which stops short of Le Cap, is only a guess.",
+   "narrative": "By 1792 the rebels controlled about a third of Saint-Domingue. The National Assembly granted civil and political rights to free men of colour in March and sent some 6,000 soldiers. A new commissioner from Paris, Léger-Félicité Sonthonax, fell out with the planters, whom he took for royalists. Many rebel leaders still professed loyalty to the French king. Which third of the colony the rebels held is uncertain; the area on the northern plain, stopping short of Le Cap, is a reconstruction.",
    "positions": {
     "rebels-s": {
      "state": "hidden"
@@ -1632,7 +1632,7 @@
    "id": "emancipation",
    "title": "Freedom proclaimed in the colony",
    "time": "August to October 1793",
-   "narrative": "To keep the colony for the republic against Britain, Spain and the French royalists, the commissioners offered freedom to slaves who would fight for them. On 29 August 1793 Sonthonax proclaimed the abolition of slavery in the Northern Province and on 31 October Étienne Polverel did the same in the west and south. Sonthonax later refused two ultimatums from a British commodore to surrender Port-au-Prince. The route of the republican troops between the north and the capital is not documented and is drawn only as a plausible line along the coast.",
+   "narrative": "To keep the colony for the republic against Britain, Spain and the French royalists, the commissioners offered freedom to slaves who would fight for them. On 29 August 1793 Sonthonax proclaimed the abolition of slavery in the Northern Province and on 31 October Étienne Polverel did the same in the west and south. Sonthonax later refused two ultimatums from a British commodore to surrender Port-au-Prince. The route of the republican troops between the north and the capital is not documented; a route along the coast is a plausible reconstruction.",
    "positions": {
     "rebels-n": {
      "state": "hidden"
@@ -1751,12 +1751,24 @@
        17.97
       ],
       [
-       -75.0,
-       18.4
+       -76.8,
+       17.84
       ],
       [
-       -74.6,
-       18.8
+       -76.15,
+       17.72
+      ],
+      [
+       -75.3,
+       18.15
+      ],
+      [
+       -74.7,
+       18.55
+      ],
+      [
+       -74.4,
+       18.85
       ],
       [
        -73.9,
@@ -2176,12 +2188,36 @@
        18.547
       ],
       [
-       -74.6,
-       18.2
+       -72.5,
+       18.62
       ],
       [
-       -75.8,
-       17.9
+       -73.0,
+       18.62
+      ],
+      [
+       -73.6,
+       18.72
+      ],
+      [
+       -74.4,
+       18.85
+      ],
+      [
+       -74.7,
+       18.55
+      ],
+      [
+       -75.3,
+       18.15
+      ],
+      [
+       -76.15,
+       17.72
+      ],
+      [
+       -76.8,
+       17.84
       ],
       [
        -76.79,
@@ -2392,7 +2428,7 @@
    "id": "leclerc",
    "title": "Leclerc's expedition reaches Le Cap",
    "time": "February 1802",
-   "narrative": "Napoleon Bonaparte, now ruler of France, sent a large army under his brother-in-law Charles Leclerc to restore French authority and, as many suspected, slavery. The fleet arrived off Le Cap on 2 February 1802. Henri Christophe, who held the town, refused to hand it over, and when the French attacked the Haitians set Le Cap on fire rather than yield it. On 17 February Leclerc outlawed Toussaint and Christophe. The French departure port and the course across the Atlantic are drawn as the usual passage.",
+   "narrative": "Napoleon Bonaparte, now ruler of France, sent a large army under his brother-in-law Charles Leclerc to restore French authority and, as many suspected, slavery. The fleet arrived off Le Cap on 2 February 1802. Henri Christophe, who held the town, refused to hand it over, and when the French attacked the Haitians set Le Cap on fire rather than yield it. On 17 February Leclerc outlawed Toussaint and Christophe. The French departure port and the course across the Atlantic are reconstructed as the usual passage.",
    "positions": {
     "toussaint": {
      "state": "hidden"
@@ -3471,8 +3507,20 @@
        17.97
       ],
       [
-       -75.0,
-       19.0
+       -76.8,
+       17.84
+      ],
+      [
+       -76.15,
+       17.72
+      ],
+      [
+       -75.3,
+       18.15
+      ],
+      [
+       -74.8,
+       18.9
       ],
       [
        -74.2,

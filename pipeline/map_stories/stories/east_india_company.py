@@ -7,9 +7,9 @@ from pipeline.map_stories.layout import Story, ent, when
 from pipeline.map_stories.wide import chain, city, conj, hull, march, region, sea_chain, site
 
 LONDON = (-0.1, 51.5)
-CAPE = (18.474, -34.357)
+CAPE = (18.48, -34.48)
 SURAT = (72.84, 21.205)
-BOMBAY = (72.8775, 19.076)
+BOMBAY = (72.832, 18.939)
 MADRAS = (80.275, 13.0825)
 MASULI = (81.133, 16.167)
 CALCUTTA = (88.37, 22.5675)
@@ -32,11 +32,14 @@ BANTAM = (106.163, -6.037)
 SWALLY = (72.617, 21.167)
 STHELENA = (-5.715, -15.965)
 
-LEG_CAPE = [LONDON, (-5.0, 49.0), (-14.0, 38.0), (-20.0, 15.0), (-12.0, -10.0), (5.0, -30.0), CAPE]
-LEG_INDIAN = [CAPE, (35.0, -28.0), (48.0, -10.0), (62.0, 10.0), SURAT]
-LEG_SOUTH = [SURAT, (72.5, 15.0), (74.5, 9.0), (77.5, 7.8), (79.5, 10.5), MADRAS]
+LEG_CAPE = [LONDON, (0.55, 51.48), (1.0, 51.5), (1.7, 51.45), (1.75, 51.0), (0.6, 50.55), (-1.0, 50.35), (-5.0, 49.0), (-14.0, 38.0),
+            (-18.5, 33.5), (-19.5, 28.5), (-20.0, 15.0), (-12.0, -10.0), (5.0, -30.0), CAPE]
+LEG_INDIAN = [CAPE, (20.0, -35.7), (26.0, -34.7), (31.5, -31.6), (35.0, -28.0), (48.0, -10.0), (62.0, 10.0), SURAT]
+LEG_SOUTH = [SURAT, (72.5, 20.9), (72.25, 19.5), (72.5, 15.0), (74.5, 9.0), (77.5, 7.5), (80.0, 5.45), (81.4, 5.8),
+             (82.3, 7.0), (82.1, 9.3), (80.6, 12.0), MADRAS]
 LEG_BENGAL = [MADRAS, (82.5, 16.0), (86.0, 19.5), (88.2, 21.3), CALCUTTA]
-LEG_CHINA = [MADRAS, (86.0, 9.0), (95.0, 6.0), (100.0, 3.5), (103.8, 1.2), (108.0, 5.0), (112.0, 15.0), (113.6, 21.5), CANTON]
+LEG_CHINA = [MADRAS, (86.0, 9.0), (95.0, 6.3), (97.6, 5.8), (100.0, 3.5), (103.3, 1.22), (103.8, 1.19), (104.42, 1.3), (108.0, 5.0),
+             (112.0, 15.0), (113.6, 21.5), (113.76, 22.2), (113.72, 22.5), (113.66, 22.78), (113.45, 23.05), CANTON]
 MARCH_BUXAR = [PLASSEY, (87.5, 24.8), PATNA, BUXAR]
 
 POLITY_ENG = ("Kingdom of England", "Q179876")
@@ -163,7 +166,7 @@ def build() -> dict:
     st.state("route-china", active=True, line=chain(LEG_CHINA))
     st.state("canton", active=True)
     st.state("hongkong", active=True)
-    st.put("fleet", start=list(CALCUTTA), at=list(CANTON), move="sail", via=[MADRAS] + LEG_CHINA[1:-1])
+    st.put("fleet", start=list(CALCUTTA), at=list(CANTON), move="sail", via=LEG_BENGAL[-2:0:-1] + [MADRAS] + LEG_CHINA[1:-1])
     conj(st)
 
     st.step("sikh-1849", "The last conquests", "1848-1849",
@@ -202,7 +205,7 @@ def build() -> dict:
         city("bombay", BOMBAY, "Bombay", name="Bombay", qid="Q1156", kind="port"),
         city("calcutta", CALCUTTA, "Calcutta (Fort William)", name="Calcutta", qid="Q1348", kind="port"),
         city("canton", CANTON, "Canton", name="Guangzhou", kind="port"),
-        city("hongkong", HONGKONG, "Hong Kong", name="Hong Kong", qid="Q8646", kind="port"),
+        city("hongkong", HONGKONG, "Hong Kong", name="Hong Kong Island", qid="Q19483", kind="port"),
         city("ambon", AMBON, "Amboyna", name="Ambon", kind="port"),
         city("bantam", BANTAM, "Bantam", name="Bantam", kind="port"),
         city("srirangapatna", SRIRANGA, "Seringapatam", name="Srirangapatna", kind="city"),
@@ -230,7 +233,7 @@ def build() -> dict:
         camera={"center": [60.0, 20.0], "zoom": 2.6},
         intro="""An English joint-stock company chartered on 31 December 1600 for the Indian Ocean trade ended as the ruler of much of the Indian subcontinent. Its first voyages went round the Cape to Bantam and the Spice Islands; after the Dutch drove it from the islands it turned to India, with factories at Masulipatnam, Surat and Madras and later Bombay and Calcutta, and it lost a war to the Mughals in 1686-1690. After 1707 the Mughal order broke up, and Plassey in 1757 and the diwani of 1765 made the company a territorial and fiscal power. Wars against Mysore, the Marathas and the Sikhs followed, along with an opium trade to China. After the rebellion of 1857 the Crown took over, and the company was dissolved in 1874. This replay follows the posts, the fleets and the armies, and the widening land the company held.""",
         outcome="The Crown took over the company's Indian rule in 1858 and the company itself was dissolved on 1 June 1874.",
-        uncertainty="All sea routes and the army moves are reconstructed, as are the shaded areas of Company-held land and the famine zone, drawn as rough hulls round named places and not as actual borders. Bombay's passing to England is not dated in the source used, so it appears on the map only from the Mughal war of 1686-1690. Swally is dated 29-30 November 1612 as in its Wikipedia article; Wikidata gives 9-10 December. The 1770 famine's death toll is disputed: seven to ten million in the usual estimates, at least one million in lower scholarly ones. The exact course of the Sikh war and the 1857 rising on the map is simplified. Plassey's battle point is the Wikidata point.",
+        uncertainty="All sea routes and the army moves are reconstructed, as are the extents of Company-held land and of the famine zone: rough outlines round named places, not actual borders. Bombay passed from Portugal to England on 11 May 1661 as part of Catherine of Braganza's dowry, and under a royal charter of 27 March 1668 the Crown leased it to the company. The battle of Swally is dated 29-30 November 1612, and also 9-10 December 1612, the same days in the other calendar style; the account of the fighting itself has a skirmish on the 29th and the main action at daylight on 30 October, followed by a standoff until 5 December. The 1770 famine's death toll is disputed: seven to ten million in the usual estimates, at least one million in lower scholarly ones. The exact course of the Sikh war and of the 1857 rising is simplified.",
         legend=[{"swatch": "#1d4ed8", "label": "Sea route (reconstructed)", "style": "line"},
                 {"swatch": "#dc2626", "label": "Company-held land (rough)", "style": "fill"}],
         sources=[{"title": "East India Company - Wikipedia", "url": "https://en.wikipedia.org/wiki/East_India_Company", "kind": "web"}]

@@ -40,7 +40,7 @@ QUITO = (-78.512, -0.220)
 BORDER_N = (-77.5, 0.9)             # conjectural: the south-west tip of Colombia
 TUMBES = (-80.460, -3.571)
 PIURA = (-80.627, -5.197)
-PUNA = (-80.10, -2.80)
+PUNA = (-80.30, -2.87)              # just off the west shore of Puna island
 PANAMA = (-79.52, 8.98)
 TITICACA = (-69.376, -15.760)
 TIWANAKU = (-68.68, -16.553)
@@ -62,7 +62,7 @@ L_NORTH2 = [JAUJA, (-76.5, -9.8), (-77.6, -8.4), CAJAMARCA]
 L_CHIMOR = [CAJAMARCA, (-78.8, -7.6), CHANCHAN]
 L_SOUTH2 = [DESAGUADERO, TIWANAKU, COCHABAMBA, (-66.8, -21.0), SALTA, (-68.2, -24.0), COPIAPO, (-70.7, -30.5), SANTIAGO, MAULE]
 L_QUITO = [CAJAMARCA, (-79.4, -5.6), (-79.3, -4.2), TOMEBAMBA, (-78.9, -1.5), QUITO]
-L_SEA = [PANAMA, (-80.4, 7.0), (-80.9, 4.0), (-80.6, 0.5), (-81.3, -1.0), (-81.3, -2.4), PUNA, TUMBES]
+L_SEA = [PANAMA, (-79.75, 7.3), (-80.9, 4.0), (-80.6, 0.5), (-81.3, -1.0), (-81.3, -2.4), PUNA, (-80.55, -3.45), TUMBES]
 L_PIZ = [TUMBES, PIURA, (-79.6, -5.9), (-79.1, -6.6), CAJAMARCA]
 L_GARCIA = [ASUNCION, CONCEPCION_PY, FUERTE_OLIMPO, CORUMBA_S, (-60.0, -19.4), (-61.8, -19.6), CHARAGUA, TARABUCO]
 

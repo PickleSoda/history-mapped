@@ -34,7 +34,11 @@ FR_PORT = (-4.8, 48.15)         # landfall in France for Toussaint (conjectural)
 
 VOY_FR = [BREST, (-12.0, 44.0), (-30.0, 36.0), (-50.0, 28.0), (-65.0, 22.5), (-70.5, 21.0), OFF_CAP]
 VOY_TOU = [OFF_CAP, (-60.0, 28.0), (-40.0, 34.0), (-20.0, 41.0), (-9.0, 45.5), FR_PORT]
-CHANNEL = [KINGSTON, (-75.0, 19.0), (-74.2, 19.3), (-73.7, 20.1), (-72.6, 20.1), OFF_CAP]
+# at sea: out of Kingston harbour, round Morant Point and through the Jamaica Channel to west of Cap Dame-Marie
+JAM_EAST = [(-76.8, 17.84), (-76.15, 17.72), (-75.3, 18.15), (-74.7, 18.55)]
+# at sea: north of Jérémie, then the Gulf of Gonâve south of Gonâve island into the bay of Port-au-Prince
+GULF = [(-74.4, 18.85), (-73.6, 18.72), (-73.0, 18.62), (-72.5, 18.62)]
+CHANNEL = [KINGSTON] + JAM_EAST[:3] + [(-74.8, 18.9), (-74.2, 19.3), (-73.7, 20.1), (-72.6, 20.1), OFF_CAP]
 
 PUB = ("French First Republic", "Q58296")
 KING = ("French constitutional monarchy", "Q69323")
@@ -87,8 +91,8 @@ def build() -> dict:
             """By 1792 the rebels controlled about a third of Saint-Domingue. The National Assembly granted civil and
             political rights to free men of colour in March and sent some 6,000 soldiers. A new commissioner from
             Paris, Léger-Félicité Sonthonax, fell out with the planters, whom he took for royalists. Many rebel leaders
-            still professed loyalty to the French king. The source does not say which third of the colony the rebels
-            held, so the shaded area on the northern plain, which stops short of Le Cap, is only a guess.""",
+            still professed loyalty to the French king. Which third of the colony the rebels held is uncertain; the
+            area on the northern plain, stopping short of Le Cap, is a reconstruction.""",
             date=when(1792, 3, end=(1792, 12)), camera={"center": [-72.3, 19.4], "zoom": 6.8},
             entities=[ent(*SD, show=True), ent(*KING, role="granted rights, sent troops", show=True),
                       ent("Léger-Félicité Sonthonax", "Q1050194", role="commissioner")])
@@ -109,7 +113,7 @@ def build() -> dict:
             offered freedom to slaves who would fight for them. On 29 August 1793 Sonthonax proclaimed the abolition of slavery in the Northern Province and on 31
             October Étienne Polverel did the same in the west and south. Sonthonax later refused two ultimatums from a
             British commodore to surrender Port-au-Prince. The route of the republican troops between the north and the
-            capital is not documented and is drawn only as a plausible line along the coast.""",
+            capital is not documented; a route along the coast is a plausible reconstruction.""",
             date=when(1793, 8, end=(1793, 10)), camera={"center": [-72.4, 19.1], "zoom": 6.6},
             entities=[ent(*SD, show=True), ent(*PUB, role="the commissioners' state", show=True),
                       ent("Étienne Polverel", "Q3296729", role="commissioner"),
@@ -136,7 +140,7 @@ def build() -> dict:
     st.state("brit-mole", active=True)
     st.state("jeremie", active=True, state="captured", by="britain")
     st.state("mole", active=True, state="captured", by="britain")
-    st.put("british-fleet", start=list(KINGSTON), at=[-73.9, 18.85], move="sail", via=[(-75.0, 18.4), (-74.6, 18.8)])
+    st.put("british-fleet", start=list(KINGSTON), at=[-73.9, 18.85], move="sail", via=JAM_EAST + GULF[:1])
     conj(st)
     st.put("spain-army", start=list(SANTIAGO), at=list(OUANA), move="advance", via=[(-71.1, 19.5)])
     st.put("toussaint", start=[-71.9, 19.45], at=list(OUANA), move="march")
@@ -200,7 +204,7 @@ def build() -> dict:
     st.state("jeremie", state="captured", by="france")
     st.state("mole", state="captured", by="france")
     st.put("toussaint", at=list(PAP), move="march", via=[SAINTMARC])
-    st.put("british-fleet", at=list(KINGSTON), move="sail", via=[(-74.6, 18.2), (-75.8, 17.9)])
+    st.put("british-fleet", at=list(KINGSTON), move="sail", via=list(reversed(JAM_EAST + GULF)))
     conj(st)
     st.put("rigaud", at=list(JEREMIE), move="march", via=[(-74.0, 18.35)])
     conj(st)
@@ -230,7 +234,7 @@ def build() -> dict:
             restore French authority and, as many suspected, slavery. The fleet arrived off Le Cap on 2 February 1802.
             Henri Christophe, who held the town, refused to hand it over, and when the French attacked the Haitians set
             Le Cap on fire rather than yield it. On 17 February Leclerc outlawed Toussaint and Christophe. The French
-            departure port and the course across the Atlantic are drawn as the usual passage.""",
+            departure port and the course across the Atlantic are reconstructed as the usual passage.""",
             date=when(1802, 2), camera={"center": [-60.0, 30.0], "zoom": 2.9},
             entities=[ent(*PUB, role="sent the expedition", show=True), ent(*SD, show=True),
                       ent("Charles Leclerc", "Q503201", role="expedition commander"),
@@ -392,10 +396,10 @@ def build() -> dict:
         to the French expedition of 1802, the renewed rising under Dessalines, the victory at Vertières and the
         declaration of independence at Gonaïves on 1 January 1804. It remains the only slave rebellion to have won a nation its independence.""",
         outcome="Haiti declared independence on 1 January 1804, the first independent nation in Latin America and the only one whose independence was won by a successful slave rebellion.",
-        uncertainty="""Every unit path, the Atlantic crossings of Leclerc's fleet and of Toussaint, and all shaded areas
+        uncertainty="""Every unit path, the Atlantic crossings of Leclerc's fleet and of Toussaint, and all areas of control
         (the northern rising, the southern rising, the third of the colony in 1792, the British enclaves and Rigaud's
-        south) are reconstructed from named towns. The sources give no exact site for the Bois Caïman ceremony (the
-        woods near Le Cap, or the northern mountains); the mapped point is Wikidata's. Sources differ on the date of the ceremony (14, 21 or 24 August), one critic doubts it took place at all, and
+        south) are reconstructed from named towns. No exact site is recorded for the Bois Caïman ceremony (the
+        woods near Le Cap, or the northern mountains), so its position is approximate. Sources differ on the date of the ceremony (14, 21 or 24 August), one critic doubts it took place at all, and
         casualty estimates vary widely.
         Toussaint's position before May 1794 and the British enclave dates are approximate.""",
         legend=[{"swatch": "#b91c1c", "label": "Rebels and Haitian army", "style": "fill"},

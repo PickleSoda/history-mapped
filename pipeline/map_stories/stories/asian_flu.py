@@ -14,7 +14,7 @@ TOKYO = (139.692, 35.689)
 KYOTO = (135.768, 35.012)
 TAIWAN = (121.0, 24.0)
 MADRAS = (80.281, 13.080)
-BOMBAY = (72.878, 19.076)
+BOMBAY = (72.832, 18.939)
 CALCUTTA = (88.37, 22.568)
 TASHKENT = (69.279, 41.312)
 NOVOSIBIRSK = (82.952, 54.968)
@@ -29,8 +29,11 @@ KATOWICE = (19.02, 50.26)
 NEWPORT = (-71.314, 41.490)
 
 LEG_CN = [GUIYANG, (110.5, 24.5), HONGKONG]
-LEG_SEA = [HONGKONG, (110.0, 15.0), (106.0, 7.0), SINGAPORE]
-LEG_IN = [SINGAPORE, (98.0, 6.0), (92.0, 8.5), (84.5, 11.5), MADRAS]
+# Offshore of the Vietnamese coast, then in through the Singapore Strait
+LEG_SEA = [HONGKONG, (110.0, 15.0), (109.8, 11.5), (106.0, 7.0), (104.5, 1.3), SINGAPORE]
+# Down the Strait of Malacca and through the Six Degree Channel south of the Nicobars
+LEG_IN = [SINGAPORE, (103.5, 1.18), (102.2, 1.85), (101.3, 2.55), (100.3, 3.4), (99.0, 4.8), (97.0, 6.2), (93.0, 6.3),
+          (92.0, 8.5), (84.5, 11.5), MADRAS]
 LEG_CA = [TASHKENT, (76.0, 48.0), NOVOSIBIRSK]
 # Trans-Siberian main line west: Omsk, Tyumen, Yekaterinburg, Perm, Kirov, Yaroslavl
 LEG_RU = [NOVOSIBIRSK, OMSK, (65.53, 57.15), (60.61, 56.84), (56.25, 58.01), (49.67, 58.60), (39.89, 57.63), MOSCOW]
@@ -64,8 +67,8 @@ def build() -> dict:
         end of April, peaking in mid-May with 680 deaths. As its national influenza centre was the only one in southeast Asia
         reporting to the WHO, Singapore alerted the organisation on 4 May and described the disease as introduced from Hong Kong.""",
             date=when(1957, 4, end=(1957, 5)), camera={"center": [110.0, 15.0], "zoom": 3.4},
-            entities=[ent(*CHINA, show=True), ent("Hong Kong", "Q8646", role="first widely reported outbreak"),
-                      ent("Singapore", "Q334", role="notified the WHO")])
+            entities=[ent(*CHINA, show=True), ent("British Hong Kong", "Q1054923", role="first widely reported outbreak"),
+                      ent("Colony of Singapore", "Q4373718", role="notified the WHO")])
     st.state("route-asia", active=True, line=chain(LEG_CN, LEG_SEA))
     st.state("hongkong", active=True, state="peak")
     st.state("singapore", active=True, state="infected")
@@ -103,7 +106,7 @@ def build() -> dict:
         in Tashkent, Stalinabad, Ashgabat and other Central Asian cities. In the middle and later part of May it increased in Omsk and
         Novosibirsk. Through May and June it moved as limited outbreaks along the Trans-Siberian Railway and into parts of
         European Russia, among them Moscow and Leningrad, and then declined through the summer. How the virus reached Central Asia is not
-        set out in the article, so the lines drawn here only link the named cities, the western leg along the railway.""",
+        recorded; the spread lines are a reconstruction that only links the named cities, the western leg along the railway.""",
             date=when(1957, 5, end=(1957, 7)), camera={"center": [62.0, 47.0], "zoom": 3.3},
             entities=[ent("Soviet Union", "Q15180", role="spring wave", show=True)])
     st.state("route-ussr", active=True, line=chain(LEG_CA, LEG_RU))
@@ -206,13 +209,13 @@ def build() -> dict:
         where the Asian flu had first been widely reported eleven years before. The new pandemic is estimated to have killed between one
         and four million people.""",
             date=when(1968, 7, end=(1970, 12)), camera={"center": [114.0, 22.3], "zoom": 5.0},
-            entities=[ent("Hong Kong flu", "Q1069785", role="successor pandemic"), ent("Hong Kong", "Q8646")])
+            entities=[ent("Hong Kong flu", "Q1069785", role="successor pandemic"), ent("British Hong Kong", "Q1054923")])
     st.state("hongkong", state="new")
 
     features = [
         city("guiyang", GUIYANG, "Guiyang", name="Guiyang", qid=None),
         city("qujing", QUJING, "Qujing", name="Qujing", qid=None),
-        city("hongkong", HONGKONG, "Hong Kong", name="Hong Kong", qid="Q8646", kind="port"),
+        city("hongkong", HONGKONG, "Hong Kong", name="British Hong Kong", qid="Q1054923", kind="port"),
         city("singapore", SINGAPORE, "Singapore", name="Singapore", qid="Q334", kind="port"),
         city("tokyo", TOKYO, "Tokyo", name="Tokyo", qid="Q1490"),
         city("taiwan", TAIWAN, "Taiwan", name="Taiwan", qid="Q865", kind="label"),
@@ -263,7 +266,7 @@ def build() -> dict:
             spread. This story follows it step by step.""",
         outcome="Most estimates give 1 to 4 million excess deaths worldwide; vaccine is credited with saving many lives, and in 1968 H2N2 shifted into H3N2.",
         uncertainty="""Every shaded area and spread line is a reconstruction: hulls around named cities, not measured extents, and the routes only
-            join places the article names, the Siberian leg following the Trans-Siberian Railway. The start is given as February 1957 inside China, with some accounts reaching to 1956, and the US
+            join named places, the Siberian leg following the Trans-Siberian Railway. The start is given as February 1957 inside China, with some accounts reaching to 1956, and the US
             CDC states the first report came from Singapore in February 1957, contradicting most records. Whether Madras, Bombay and Calcutta
             were infected in sequence or independently is unclear. Excess-death estimates range from 1 to 4 million, and how much the US vaccine campaign changed the epidemic's course is questioned.""",
         legend=[{"swatch": "#dc2626", "label": "Area affected (reconstructed)", "style": "fill"},

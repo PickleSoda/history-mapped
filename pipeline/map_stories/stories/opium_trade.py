@@ -12,7 +12,7 @@ from pipeline.map_stories.wide import chain, city, conj, hull, march, region, se
 CALCUTTA = (88.37, 22.5675)
 PATNA = (85.141, 25.61)
 VARANASI = (83.013, 25.319)
-BOMBAY = (72.88, 19.08)
+BOMBAY = (72.832, 18.939)      # DB point (Q1156): the Fort at the island's south end
 MALWA = (75.54, 22.42)
 MACAU = (113.538, 22.19)
 GUANGZHOU = (113.26, 23.13)
@@ -31,14 +31,20 @@ GANGES = [PATNA, (85.919, 25.39), (86.465, 25.381), (87.017, 25.25), (87.65, 25.
 GANGES_UP = [VARANASI, (83.567, 25.583), (83.981, 25.56), PATNA]   # Ghazipur, Buxar
 # down the Hooghly past Diamond Harbour and Sagar Island before the open bay
 SEA_A = [CALCUTTA, (88.19, 22.19), (88.0, 21.5), (88.5, 19.0), (90.0, 13.0), (94.0, 8.0), (98.0, 5.8)]
-SEA_B = [(98.0, 5.8), (99.5, 4.6), (101.0, 2.5), (103.4, 1.5), (104.4, 1.3)]
+# mid-strait past Rupat and Bengkalis, then south of Tanjung Piai and Singapore, north of Karimun and Batam
+SEA_B = [(98.0, 5.8), (99.5, 4.6), (101.0, 2.5), (102.4, 1.85), (103.2, 1.35), (103.55, 1.17), (103.85, 1.2), (104.05, 1.25),
+         (104.4, 1.3)]
 SEA_C = [(104.4, 1.3), (107.5, 5.0), (110.5, 9.0), (113.5, 15.5), (113.6, 20.0), ESTUARY]
 MALWA_LAND = [MALWA, (74.3, 21.0), BOMBAY]
-BOMBAY_SEA = [BOMBAY, (71.5, 14.0), (75.0, 8.0), (80.5, 5.2), (86.0, 5.0), (92.0, 5.4), (98.0, 5.8)]
+BOMBAY_SEA = [BOMBAY, (72.86, 18.88), (71.5, 14.0), (75.0, 8.0), (80.5, 5.2), (86.0, 5.0), (92.0, 5.4), (98.0, 5.8)]
 POEARL_UP = [ESTUARY, (113.75, 22.5), HUMEN, (113.4, 23.0), GUANGZHOU]
 # kept offshore past Shantou, Nan'ao, Pingtan and the Zhejiang islands
 WAR_FLEET = [HONGKONG, (115.0, 22.2), (116.5, 22.75), (117.5, 23.3), (118.8, 24.2), (120.3, 25.6), (121.3, 27.3),
-             (122.3, 28.5), (122.5, 29.0), (122.4, 31.0), (121.9, 31.5), (120.3, 32.0), (119.4, 32.2), NANJING]
+             (122.3, 28.5), (122.5, 29.0), (122.4, 31.0), (122.1, 31.15),
+             # up the Yangtze's south channel past Wusong, the Sutong, Jiangyin, Runyang and Nanjing bridge sites
+             (121.53, 31.4), (121.3, 31.57), (120.995, 31.777), (120.83, 31.97), (120.6, 32.07), (120.27, 31.95),
+             (120.05, 31.96), (119.75, 32.12), (119.55, 32.22), (119.36, 32.22), (119.1, 32.22), (118.9, 32.16),
+             (118.74, 32.11), NANJING]
 # Malwa article's districts (P625): Neemuch, Mandsaur, Rajgarh, Shajapur, Dewas, Indore, Dhar, Jhabua
 MALWA_AREA = [(74.87, 24.45), (75.08, 24.03), (76.733, 24.008), (76.27, 23.43), (76.067, 22.967), (75.855, 22.719),
               (75.303, 22.599), (74.6, 22.77)]
@@ -170,7 +176,7 @@ def build() -> dict:
             camera={"center": [113.9, 22.6], "zoom": 8.2},
             entities=[ent(*W1, role="the war"),
                       ent(*QING, role="defender", show=True),
-                      ent("Hong Kong", "Q8646", role="occupied in January 1841")])
+                      ent("Hong Kong Island", "Q19483", role="occupied in January 1841")])
     st.state("hongkong", active=True, state="captured", held_by="brit")
     st.put("royal-fleet", at=list(HUMEN))
     st.note(offset(HUMEN, east=10_000, north=-20_000), "Convention of Chuenpi, 1841", "event")
@@ -251,9 +257,9 @@ def build() -> dict:
         city("patna", PATNA, "Patna", name="Patna", qid="Q80484", kind="city"),
         city("varanasi", VARANASI, "Varanasi", name="Varanasi", qid="Q79980", kind="city"),
         city("bombay", BOMBAY, "Bombay", name="Bombay", qid="Q1156", kind="port"),
-        city("macau", MACAU, "Macau", name="Macao", qid="Q14773", kind="port"),
+        city("macau", MACAU, "Macau", name="Portuguese Macau", qid="Q3916279", kind="port"),
         city("guangzhou", GUANGZHOU, "Canton", name="Guangzhou", qid="Q16572", kind="port"),
-        city("hongkong", HONGKONG, "Hong Kong", name="Hong Kong", qid="Q8646", kind="port"),
+        city("hongkong", HONGKONG, "Hong Kong", name="British Hong Kong", qid="Q1054923", kind="port"),
         city("shanghai", SHANGHAI, "Shanghai", name="Shanghai", qid="Q8686", kind="port"),
         city("nanjing", NANJING, "Nanjing", name="Nanjing", kind="city"),
         city("tianjin", TIANJIN, "Tianjin", name="Tianjin", kind="city"),

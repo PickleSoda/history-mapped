@@ -20,14 +20,20 @@ CAPE_ENGANO = (122.133, 18.581)
 FORMOSA_E = (123.8, 23.0)
 
 KURITA1 = [BRUNEI, (116.0, 7.5), (117.6, 9.8), (119.2, 11.6)]            # Palawan Passage
-KURITA2 = [(119.2, 11.6), (120.6, 12.3), SIBUYAN]                         # Mindoro Strait, Sibuyan Sea
-KURITA3 = [SIBUYAN, (123.4, 12.6), SAN_BERNARDINO]
-KURITA4 = [SAN_BERNARDINO, (125.4, 12.5), (126.2, 11.4)]
-KURITA5 = [(126.2, 11.4), (125.9, 12.4), SAN_BERNARDINO]
-NISH = [BRUNEI, (116.97, 7.6), (120.5, 8.8), (123.4, 9.3), (125.0, 9.7), SURIGAO]   # Balabac Strait, Sulu Sea
+# Mindoro Strait north of the Calamian group, round Mindoro's south, up Tablas Strait, into the Sibuyan Sea
+KURITA2 = [(119.2, 11.6), (119.75, 12.45), (120.6, 12.3), (121.0, 12.05), (121.6, 12.2), (121.75, 12.6),
+           (121.85, 13.05), (122.3, 13.0), SIBUYAN]
+KURITA3 = [SIBUYAN, (123.4, 12.69), (123.81, 12.71), (123.82, 12.55), (124.1, 12.52), SAN_BERNARDINO]  # past Ticao
+KURITA4 = [SAN_BERNARDINO, (124.55, 12.85), (125.2, 12.85), (125.6, 12.5), (126.2, 11.4)]  # off northern Samar
+KURITA5 = [(126.2, 11.4), (125.9, 12.4), (125.35, 12.95), (124.6, 12.95), SAN_BERNARDINO]
+# Leyte Gulf article: Sulu Sea, then past the southern tip of Negros into the Mindanao Sea, Mindanao to starboard
+NISH_A = [BRUNEI, (115.16, 5.0), (115.08, 5.4), (116.97, 7.6)]   # out of Brunei Bay, Balabac Strait
+NISH_B = [(116.97, 7.6), (120.5, 8.8)]                            # Sulu Sea
+NISH_C = [(120.5, 8.8), (122.9, 8.8), (123.6, 8.95), (125.0, 9.7), (125.4, 9.9), SURIGAO]
 # Ozawa article: on the morning of 24 Oct about 100 nmi from TG 38.3; at the first strike on 25 Oct
-# 140 nmi north-east of TF 38, having headed north at daybreak.
-OZAWA = [KURE, (131.0, 28.0), (127.6, 22.0), (126.2, 17.6)]
+# 140 nmi north-east of TF 38, having headed north at daybreak. Exit by the Bungo Channel is reconstructed.
+OZAWA = [KURE, (132.5, 34.22), (132.4, 34.1), (132.46, 34.0), (132.48, 33.9), (132.45, 33.75), (132.05, 33.6),
+         (131.95, 33.3), (132.15, 33.0), (132.1, 32.6), (131.0, 28.0), (127.6, 22.0), (126.2, 17.6)]
 OZAWA_N = [(126.2, 17.6), (125.7, 19.3)]
 TF38N = [(125.7, 14.5), (125.4, 16.3), (125.3, 17.6)]
 TF38A = [FORMOSA_E, (126.0, 18.0)]
@@ -87,16 +93,16 @@ def build() -> dict:
     st.state("beachhead", active=True)
     st.state("tacloban", active=True)
     st.state("brunei", active=True)
-    st.put("kurita", start=list(LINGGA), at=list(BRUNEI), move="sail", via=[(107.5, 1.5), (110.5, 3.6)])
+    st.put("kurita", start=list(LINGGA), at=list(BRUNEI), move="sail", via=[(107.5, 1.5), (109.0, 2.3), (110.5, 3.6)])
     conj(st)
     st.put("nishimura", at=list(BRUNEI))
     st.put("seventh", start=[126.5, 10.0], at=[125.5, 10.7], move="sail", via=[(126.0, 10.3)])
     conj(st)
     st.put("tf38", start=list(FORMOSA_E), at=[126.5, 15.5], move="sail", via=[(125.0, 20.0)])
     conj(st)
-    st.put("ozawa", start=list(KURE), at=list(OZAWA[1]), move="sail")
+    st.put("ozawa", start=list(KURE), at=list(OZAWA[-3]), move="sail", via=OZAWA[1:-3])
     conj(st)
-    st.state("ozawaroute", active=True, line=sea_chain(OZAWA[:2]))
+    st.state("ozawaroute", active=True, line=sea_chain(OZAWA[:-2]))
 
     st.step("palawan", "Submarines strike in Palawan Passage", "23 October 1944", """
         Around midnight Kurita's ships passed Palawan, where the American submarines Darter and Dace lay on
@@ -112,12 +118,12 @@ def build() -> dict:
     st.state("palawansite", active=True)
     st.put("kurita", start=list(BRUNEI), at=[119.2, 11.6], move="sail", via=KURITA1[1:-1])
     conj(st)
-    st.put("nishimura", start=list(BRUNEI), at=list(NISH[1]), move="sail")
+    st.put("nishimura", start=list(BRUNEI), at=list(NISH_A[-1]), move="sail", via=NISH_A[1:-1])
     conj(st)
-    st.state("nishimuraroute", active=True, line=sea_chain(NISH[:2]))
-    st.put("ozawa", at=list(OZAWA[2]), move="sail")
+    st.state("nishimuraroute", active=True, line=sea_chain(NISH_A))
+    st.put("ozawa", at=list(OZAWA[-2]), move="sail")
     conj(st)
-    st.state("ozawaroute", line=sea_chain(OZAWA[:3]))
+    st.state("ozawaroute", line=sea_chain(OZAWA[:-1]))
 
     st.step("sibuyan", "Air strikes in the Sibuyan Sea", "24 October 1944", """
         On 24 October Third Fleet's carriers struck Center Force in the Sibuyan Sea while Luzon-based
@@ -134,10 +140,10 @@ def build() -> dict:
     conj(st)
     st.put("nishimura", at=[120.5, 8.8], move="sail", via=[(119.0, 8.3)])
     conj(st)
-    st.state("nishimuraroute", line=sea_chain(NISH[:3]))
+    st.state("nishimuraroute", line=sea_chain(NISH_A, NISH_B))
     st.put("tf38", at=list(TF38N[0]), move="sail", via=[(126.4, 15.0)])
     conj(st)
-    st.put("ozawa", at=list(OZAWA[3]), move="sail")
+    st.put("ozawa", at=list(OZAWA[-1]), move="sail")
     conj(st)
     st.state("ozawaroute", line=sea_chain(OZAWA))
 
@@ -169,9 +175,9 @@ def build() -> dict:
             entities=[ent("Jesse B. Oldendorf", "Q1356563", role="Task Group 77.2 commander"),
                       ent("Shōji Nishimura", "Q935282", role="Southern Force commander, killed"),
                       ent("Battle of Leyte Gulf", "Q308999", role="the battle", show=False)])
-    st.state("nishimuraroute", line=sea_chain(NISH))
+    st.state("nishimuraroute", line=sea_chain(NISH_A, NISH_B, NISH_C))
     st.state("surigaosite", active=True)
-    st.put("nishimura", at=[125.3, 10.2], move="sail", via=NISH[3:-1])
+    st.put("nishimura", at=[125.3, 10.2], move="sail", via=NISH_C[1:-1])
     conj(st)
     st.put("nishimura", state="sunk")
     st.put("oldendorf", start=[125.5, 10.7], at=[125.35, 10.35])
@@ -252,7 +258,7 @@ def build() -> dict:
         region("beachhead", "extent", "Leyte landing area",
                hull((124.95, 11.2), (125.0, 10.3), (124.8, 10.8), (125.05, 10.9), km=20), side="us"),
         march("kuritaroute", "Center Force, Brunei to Samar and back", sea_chain(KURITA1, KURITA2, KURITA3, KURITA4, KURITA5), side="jp", route_kind="voyage"),
-        march("nishimuraroute", "Southern Force to Surigao Strait", sea_chain(NISH), side="jp", route_kind="voyage"),
+        march("nishimuraroute", "Southern Force to Surigao Strait", sea_chain(NISH_A, NISH_B, NISH_C), side="jp", route_kind="voyage"),
         march("ozawaroute", "Northern Force from Japan", sea_chain(OZAWA, OZAWA_N), side="jp", route_kind="voyage"),
         march("tf38route", "Third Fleet north to Cape Engaño", sea_chain(TF38N), side="us", route_kind="voyage"),
     ]
