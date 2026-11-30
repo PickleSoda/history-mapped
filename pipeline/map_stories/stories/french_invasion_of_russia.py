@@ -316,8 +316,8 @@ capture of Moscow and the long retreat to the Neman.""",
 hull of ground held by the French. Bagration's and Barclay's retreat paths, the north-flank positions near Polotsk and Riga and
 the Tarutino camp point and the Wittgenstein and Chichagov positions at the Berezina are approximate. Strengths and casualties vary widely between sources: the French and allied
 total is given as 600,000-685,000 men and losses as 580,000-630,000, while Russian casualties are given as about 410,000, with about
-210,000 dead (Bogdanovich); another count puts Russian losses at about 250,000 men. About 40,000 men are said to have got
-across the Berezina, though the main article gives 33,000 as the French strength there. Kutuzov's appointment in place of
+210,000 dead (Bogdanovich); another count puts Russian losses at about 250,000 men. One estimate, without a named source, has about
+40,000 of Napoleon's army saved at the Berezina, while another count gives 33,000 as the French strength there. Kutuzov's appointment in place of
 Barclay is dated 20 August in one account and 29 August in another, so the story gives no day.""",
         legend=[{"swatch": "#1d4ed8", "label": "French and allied advance and retreat (reconstructed)", "style": "line"},
                 {"swatch": "#1d4ed8", "label": "Ground held by the French", "style": "fill"},

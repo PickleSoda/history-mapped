@@ -52,7 +52,7 @@ def build() -> dict:
             governors in India and most of his troops west of the Indus. In the Ganges plain the Nanda kings held
             Magadha, a rich and militarised realm ruled from Pataliputra. The Roman writer Justin says the Indians
             killed Alexander's prefects after his death and that a man he calls Sandracottos, Chandragupta, led the
-            rising. Later legend adds the adviser Chanakya, a teacher at Taxila. Little here is firm: the Greek, Roman
+            rising. Later legend adds the adviser Chanakya, a teacher at Taxila. Little of this is firm: the Greek, Roman
             and Indian accounts were all written centuries later, and the usual dating of his victory over the Nanda
             would put this war in the Punjab after it, not before.""",
             date=when(-322, end=(-321,)), camera={"center": [77.0, 29.5], "zoom": 4.0},
@@ -70,8 +70,8 @@ def build() -> dict:
             """Buddhist and Jain texts describe Chandragupta and Chanakya striking at the frontier of the Nanda realm,
             taking territories one by one, leaving garrisons behind and only then besieging the capital. Hindu and
             Jain versions stress a hard-fought war against a strong, well-trained army; Buddhist ones a quick win.
-            Pataliputra fell and Dhana Nanda was exiled or killed, depending on the account. The march drawn here is
-            a plausible line along the Ganges plain, not a recorded itinerary.""",
+            Pataliputra fell and Dhana Nanda was exiled or killed, depending on the account. No itinerary is
+            recorded; the reconstructed march follows a plausible line along the Ganges plain.""",
             date=when(-321), camera={"center": [79.5, 28.5], "zoom": 4.3},
             entities=[ent(*NANDA, role="defeated", show=True),
                       ent(*MAURYA, role="founded by the conquest", show=True),
@@ -85,13 +85,13 @@ def build() -> dict:
     st.hide("nanda-army")
 
     st.step("founding", "The first Mauryan state", "c. 320–316 BCE",
-            """With Magadha in hand, Chandragupta took over the Nanda lands of the Ganges basin, and the article's
-            timeline dates his conquest of the north-west to 317–316 BCE. Pataliputra, on the site of modern Patna,
+            """With Magadha in hand, Chandragupta took over the Nanda lands of the Ganges basin; one chronology
+            dates his conquest of the north-west to 317–316 BCE. Pataliputra, on the site of modern Patna,
             became the capital; Megasthenes later described its wooden wall with 64 gates and 570 towers, and a
             council of thirty commissioners running the city. Only Magadha and some neighbouring old states were under
-            the emperor's direct rule; beyond that core his rule reached thinly into society, and the article calls
-            the empire loose-knit. The map shows only the Ganges plain and the Punjab, from the Indus to the lower
-            Ganges.""",
+            the emperor's direct rule; beyond that core his rule reached thinly into society, and the empire
+            remained loose-knit. No borders are recorded; the reconstructed extent covers only the Ganges plain and
+            the Punjab, from the Indus to the lower Ganges.""",
             date=when(-320, end=(-316,)), camera={"center": [79.0, 28.0], "zoom": 4.0},
             entities=[ent(*MAURYA, role="the new empire", show=True),
                       ent("Pataliputra", "Q389755", role="capital")])
@@ -101,10 +101,10 @@ def build() -> dict:
     st.step("seleucus-crosses", "Seleucus on the Indus", "c. 305–303 BCE",
             """Seleucus Nicator had made himself master of Alexander's eastern lands as far as Bactria and the Indus. Appian
             says he crossed the river and waged war with Sandrocottus until the two came to an understanding. Few
-            details are known: the article says the two may have settled without a real battle, while its timeline
-            speaks of Chandragupta defeating the Seleucids and another passage has Seleucus beaten and retreating into
-            the mountains of Afghanistan. The Seleucid route drawn from Susa through Arachosia to the Indus is a
-            guess, and the crossing point is only approximate.""",
+            details are known: the two may have settled without a real battle, while one
+            chronology speaks of Chandragupta defeating the Seleucids and another account has Seleucus beaten and
+            retreating into the mountains of Afghanistan. The Seleucid route from Susa through Arachosia to the Indus
+            is not recorded and is a guess, and the crossing point is only approximate.""",
             date=when(-305, end=(-303,)), camera={"center": [62.0, 32.5], "zoom": 4.0},
             entities=[ent(*SELEUCID, role="invaded from the west", show=True),
                       ent("Seleucus I Nicator", "Q184176", role="king"),
@@ -122,7 +122,7 @@ def build() -> dict:
             handed over the eastern satrapies, certainly Gandhara, Parapamisadae and eastern Gedrosia and possibly
             Arachosia and Aria as far as Herat; in return he received 500 war elephants, which served him at Ipsus in
             301 BCE. He also sent Megasthenes to Pataliputra, and his Indika became a main source for the empire. The
-            exact limits of the ceded land are disputed, so the area shown is a reconstruction.""",
+            exact limits of the ceded land are disputed, so its extent is a reconstruction.""",
             date=when(-303, end=(-302,)), camera={"center": [67.0, 32.5], "zoom": 4.3},
             entities=[ent(*SELEUCID, role="ceded the east", show=True),
                       ent(*MAURYA, role="gained the north-west", show=True),
@@ -138,8 +138,8 @@ def build() -> dict:
             """By his death Chandragupta's rule reached from Afghanistan below the Hindu Kush across northern, central and
             eastern India and south as far as the northern Deccan, with Pataliputra, Taxila and Ujjain among its hubs.
             A 12th-century Jain text says he gave up the throne to end his life as a Jain ascetic. The date is an
-            estimate: the historian Upinder Singh puts the accession of his son Bindusara at about 297 BCE, and the
-            article says Bindusara was just 22 when he inherited. The Deccan limit shown is only a rough guide.""",
+            estimate: the historian Upinder Singh puts the accession of his son Bindusara at about 297 BCE, and
+            Bindusara was just 22 when he inherited. The Deccan limit is only approximate.""",
             date=when(-297), camera={"center": [78.0, 26.5], "zoom": 4.0},
             entities=[ent(*MAURYA, role="empire", show=True),
                       ent("Chandragupta Maurya", "Q188541", role="died"),
@@ -158,7 +158,7 @@ def build() -> dict:
             helped him destroy the nobles and kings of sixteen kingdoms. He left the friendly Tamil kingdoms of the Cholas,
             Pandyas and Cheras alone, and Kalinga on the east coast stayed outside his empire. His son Ashoka served
             as viceroy of Avantirastra, and Seleucid diplomacy went on through the envoy Deimachus. The southern
-            conquests are reported late and without dates, so the added area is reconstructed from the later edict
+            conquests are reported late and without dates, so their extent is reconstructed from the later edict
             find spots.""",
             date=when(-297, end=(-273,)), camera={"center": [78.0, 20.0], "zoom": 4.0},
             entities=[ent(*MAURYA, role="expanding south", show=True),
@@ -189,10 +189,10 @@ def build() -> dict:
     st.step("kalinga", "The Kalinga war", "c. 262–261 BCE",
             """Eight years after his coronation, by his own edicts, Ashoka conquered Kalinga, an independent kingdom on the
             east coast. The archaeologist Dilip K. Chakrabarti suggests the army marched by way of Sarguja; the rest
-            of the line drawn is a guess. His army overwhelmed royal troops and citizen militias, in a battle presumed to
+            of the route is a guess. His army overwhelmed royal troops and citizen militias, in a battle presumed to
             have been fought on the Dhauli hills by the Daya river. Ashoka's edict counts 100,000 killed and 150,000
-            deported, with many more dead; the Maurya article counts over 10,000 Mauryan soldiers among some 100,000
-            dead, and the Kalinga War article puts the cost at nearly 250,000 lives. Kalinga was annexed, and this
+            deported, with many more dead; one estimate counts some 100,000 soldiers and civilians dead, over 10,000
+            of them Mauryan soldiers, and another puts the cost at nearly 250,000 lives; neither names its source. Kalinga was annexed, and this
             was the only major war of his reign.""",
             date=when(-262, end=(-261,)), camera={"center": [84.5, 22.7], "zoom": 5.2},
             entities=[ent("Kalinga War", "Q714557", role="the war"),
@@ -211,7 +211,7 @@ def build() -> dict:
             renounced war, though he kept a large army. His edicts in stone, from Afghanistan to Nellore District in
             the south, are mostly in Prakrit, with two in Greek and one in Greek and Aramaic. They name Antiochus II,
             Ptolemy II and other Hellenistic kings as recipients of his missions. In the east, Tosali became the seat
-            of a province under a prince. The envoy route shown from Pataliputra to the Seleucid heartland is a
+            of a province under a prince. The envoys' route from Pataliputra to the Seleucid heartland is a
             reconstruction; the edicts record the kings, not the road.""",
             date=when(-260, end=(-250,)), camera={"center": [66.0, 30.0], "zoom": 3.4},
             entities=[ent("Ashoka", "Q8589", role="emperor"),
@@ -251,9 +251,8 @@ def build() -> dict:
 
     st.step("fall", "The last Maurya and the Shunga", "c. 185–180 BCE",
             """Pushyamitra Shunga, a Mauryan general, killed the last Mauryan king, Brihadratha, who had no heir, during a
-            military parade, and founded the Shunga dynasty. The Maurya article's Decline section dates the killing to
-            180 BCE and its timeline to 184 BCE, while its lead and Wikidata end the empire in 185 BCE; none is
-            adjusted here. Reasons offered for the collapse include weak successors, the partition of the empire, its
+            military parade, and founded the Shunga dynasty. The killing is dated to 180 BCE in one account and
+            184 BCE in another, while the empire's end is also given as 185 BCE. Reasons offered for the collapse include weak successors, the partition of the empire, its
             unwieldy size and invasion by the Greco-Bactrians, whose king Demetrius took parts of the north-west
             around 180 BCE. Pataliputra stayed the capital of the new line.""",
             date=when(-185), camera={"center": [80.0, 26.0], "zoom": 4.2},
@@ -298,19 +297,19 @@ def build() -> dict:
         war, then turned to Buddhism and a policy of moral
         persuasion. This replay follows the empire from the conquest of Pataliputra, through the treaty with
         Seleucus, the southward growth under Bindusara and Ashoka's war on the Bay of Bengal coast, to the
-        fragmentation that ended with Pushyamitra Shunga's coup. The sources are thin and late, so routes and
-        borders here are reconstructions.""",
+        fragmentation that ended with Pushyamitra Shunga's coup. The surviving records are thin and late, so the
+        routes and borders are reconstructions.""",
         outcome="By about 185 BCE the Mauryan line had ended; the Shunga dynasty took the throne of Magadha, and around 180 BCE the Greco-Bactrian king Demetrius took parts of the north-west.",
-        uncertainty="""Every march, the envoy route and every territorial extent are reconstructions: the sources give no
-        borders, and the only route offered is Chakrabarti's suggestion that Ashoka's army went to Kalinga via
+        uncertainty="""Every march, the envoy route and every territorial extent are reconstructions: the surviving records
+        give no borders, and the only route offered is Chakrabarti's suggestion that Ashoka's army went to Kalinga via
         Sarguja. Chandragupta's conquest of the Nanda is known mainly from legend written centuries later; it is
         usually dated c. 322–319 BCE, but c. 311–305 is also possible, and whether his war in the Punjab came before
-        or after it is unsettled (the article's timeline puts the north-west at 317–316 BCE). The article dates
-        Seleucus's crossing of the Indus to 303–302 BCE in its text and 305–303 in its timeline. Kosmin counts
+        or after it is unsettled (one chronology puts the conquest of the north-west at 317–316 BCE). Seleucus's
+        crossing of the Indus is dated to 303–302 BCE in one account and 305–303 BCE in another. Kosmin counts
         Gandhara, Parapamisadae and eastern Gedrosia as surely ceded, Arachosia and Aria only possibly. Ashoka's
-        reign begins c. 272 BCE in one passage and c. 268 in another. The Kalinga dead are 100,000 in Ashoka's edict
-        and nearly 250,000 in the Kalinga War article. The fall is 185 BCE in the lead and Wikidata, 184 in the
-        timeline and 180 in the text. The Indus crossing, Suvarnagiri, Tosali and the lands of Sophagasenus are
+        reign begins c. 272 BCE in one account and c. 268 in another. The Kalinga dead are 100,000 in Ashoka's edict;
+        a figure of nearly 250,000 lives is given without a named source. The empire's end is given as 185 BCE,
+        and the killing of Brihadratha as 184 BCE in one account and 180 BCE in another. The Indus crossing, Suvarnagiri, Tosali and the lands of Sophagasenus are
         approximate.""",
         legend=[{"swatch": "#c2410c", "label": "Mauryan territory (reconstructed)", "style": "fill"},
                 {"swatch": "#1d4ed8", "label": "Seleucid movements", "style": "line"},

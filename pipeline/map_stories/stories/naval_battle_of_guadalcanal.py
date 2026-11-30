@@ -34,7 +34,7 @@ def build() -> dict:
             senior to Scott, took command of a column of five cruisers and eight destroyers. Abe's two
             battleships, a light cruiser and eleven destroyers were to shell Henderson Field so that Tanaka's
             eleven transports could land troops the next night. The positions of the American column are
-            reconstructed; the sources fix only the order of ships.""",
+            reconstructed from the recorded order of its ships.""",
             date=when(1942, 11, 12), entities=[ent("Daniel J. Callaghan", "Q94519", role="US commander", show=False),
                                                ent("Hiroaki Abe", "Q2734864", role="Japanese commander")])
     ship("us-van", -3000, -800, 290, 150, 1400, label="Van destroyers (4)", state="ready")
@@ -266,11 +266,12 @@ def build() -> dict:
         outcome="American victory: Henderson Field held, the Japanese lost two battleships and most of the convoy.",
         uncertainty="""Ship-by-ship tracks, headings and the exact places of the two night actions are
         reconstructed from timed narrative accounts, not from surveyed plots, and are marked conjectural.
-        Ships are grouped into the formations the sources name. The American column's course when contact
-        began and the position of the transports on 14 November are not fixed in the sources used. The
-        daybreak strikes on Mikawa's cruisers fell far to the west (Kinugasa sank southwest of Rendova), beyond
-        the map, so the force is shown only leaving the sound. The article gives Cushing's abandonment as both 02:30 and 03:15, and says Hiei sank perhaps
-        after being scuttled. Death tolls depend on scope: 1,439 American dead for the first night including
+        Ships are grouped into the formations recorded for each force. The American column's course when
+        contact began and the position of the transports on 14 November are not precisely recorded and are
+        reconstructed. The daybreak strikes on Mikawa's cruisers fell far to the west (Kinugasa sank southwest
+        of Rendova), outside Ironbottom Sound; only that force's departure from the sound is reconstructed.
+        Two times are given for the crew's abandonment of Cushing, 02:30 and 03:15, and Hiei sank perhaps
+        after being scuttled by her remaining crew. Death tolls depend on scope: 1,439 American dead for the first night including
         Juneau against about 1,732 for the whole battle, and a range of 550-800 Japanese dead for the first
         night against about 1,900 overall, not counting the transports.""",
         sources=[{"title": "Naval Battle of Guadalcanal - Wikipedia",

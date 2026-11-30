@@ -434,14 +434,15 @@ def build() -> dict:
         Sedgwick's attempt to relieve him was stopped at Salem Church, and Hooker recrossed the river on
         5-6 May. Some historians call it Lee's "perfect battle", and it cost him Jackson.""",
         outcome="Confederate victory: Hooker recrossed the Rappahannock on 5-6 May; Jackson, wounded on 2 May, died on 10 May.",
-        uncertainty="""The exact positions of the lines are reconstructed from the prose of the sources and are
-        conjectural: the Wilderness woods, the Turnpike and Plank Road courses (drawn on the assumption
+        uncertainty="""The exact positions of the lines are reconstructed from written accounts and are
+        conjectural: the Wilderness woods, the Turnpike and Plank Road courses (reconstructed on the assumption
         that modern Route 3 keeps the Turnpike's line and the Old and Orange Plank roads the Plank Road's,
         with straight gaps), the Union breastworks, the
         route of Jackson's march, the sites of Banks's and U.S. Fords, and the arrangement of the Union corps
-        in the horseshoe on 3 May. Division and brigade frontages are schematic. Clock times are the
-        article's, several of them given as approximate. Losses follow the article's summary (17,287 and
-        12,764); its own aftermath text gives 17,197 Union and 13,303 Confederate.""",
+        in the horseshoe on 3 May. Division and brigade frontages are schematic. Several of the clock
+        times are recorded only as approximate. Loss figures differ: one count gives 17,287 Union
+        casualties for the campaign and 12,764 Confederate; another gives 17,197 Union and 13,303
+        Confederate.""",
         sources=[{"title": "Battle of Chancellorsville - Wikipedia",
                   "url": "https://en.wikipedia.org/wiki/Battle_of_Chancellorsville", "kind": "web"}],
         sides=[

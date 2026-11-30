@@ -232,10 +232,10 @@ def build() -> dict:
         on the far bank changed nothing.""",
         outcome="American victory: by the British casualty returns the British lost 2,037 to the Americans' 71, and they withdrew from Louisiana in January 1815.",
         uncertainty="""Line Jackson's exact trace, the British camp at Villere, the British start lines, the right-bank positions and the
-        placement of Morgan's and Thornton's forces are reconstructed and marked conjectural; the source does not say where
-        Morgan's two positions stood, so they are drawn between Thornton's landing and the American battery opposite the line.
-        Unit sizes of the columns are not given in the sources used, so block widths are schematic. The source puts the advance
-        battery 800 yards (730 m) from Line Jackson but gives its distance ahead of the advance redoubt as either 880 or 500
+        placement of Morgan's and Thornton's forces are reconstructions. Where Morgan's two positions stood is not
+        recorded; placing them between Thornton's landing and the American battery opposite the line is a reconstruction.
+        The relative sizes of the main assault columns are approximate. The advance battery
+        stood 800 yards (730 m) from Line Jackson, but its distance ahead of the advance redoubt is given as either 880 or 500
         yards. Casualty figures are disputed: the 2,037 British losses come from the British casualty reports cited by Remini
         and Davis, while Colonel Hayne's dispatch of 13 January estimated 700 British dead, 1,400 wounded and 501 prisoners.
         Thornton's delay was eight hours by his own dispatch and twelve by a 2008 assessment. Times of the morning phases are

@@ -95,7 +95,7 @@ def build() -> dict:
     st.step("rescript", "An imperial rescript", "March-May 1891",
             """On 9 March 1891 the Russian government announced by imperial rescript that a railway would be built across Siberia. Until then the country's vast east depended on rivers, which carried traffic for about five months a year, and on winter sledge roads. Proposals for Siberian lines had existed since the 1850s, but the state had long held back, and the design process took ten years. On 19 May the tsarevich Nicholas, the future Nicholas II, inaugurated the work at Vladivostok, while a second front opened at Chelyabinsk in the west.""",
             date=when(1891, 3, end=(1891, 5)), camera={"center": [95.0, 53.0], "zoom": 2.7},
-            entities=[ent(*RU, role="the builder state", show=True), ent("Vladivostok", "Q959", role="eastern start"),
+            entities=[ent(*RU, role="announced the railway", show=True), ent("Vladivostok", "Q959", role="eastern start"),
                       ent("Chelyabinsk", "Q906", role="western start")])
     act("chelyabinsk", "vladivostok", "moscow")
     st.put("west", start=list(CHELYABINSK), at=list(CHELYABINSK))

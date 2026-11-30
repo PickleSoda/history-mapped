@@ -42,8 +42,8 @@ def build() -> dict:
         over the salient north of Messines Ridge on 10 June, with the French First Army on its left. Ahead lay the
         German 4th Army: ground-holding divisions in the forward zone and Eingreif counter-attack divisions stationed
         behind the Menin and Passchendaele ridges. The Gheluvelt plateau on the southern flank was the key ground,
-        and Haig and his army commanders saw its capture as essential to any advance further north. Positions in
-        the picture are schematic.""",
+        and Haig and his army commanders saw its capture as essential to any advance further north. Unit positions
+        throughout are a schematic reconstruction.""",
         date=when(1917, 7, 30),
         entities=[ent("Douglas Haig", "Q312564", "British commander-in-chief"),
                   ent("Hubert Gough", "Q1364768", "Fifth Army")])
@@ -272,12 +272,12 @@ def build() -> dict:
         positions in this reconstruction are schematic.""",
         outcome="""The Allies took Passchendaele ridge by 10 November but not Roulers or the coast; losses and the worth of
         the gain remain disputed.""",
-        uncertainty="""The sources give corps names, dates, distances and ground gained, not unit coordinates, so every
-        block position, width and arrow is a schematic reconstruction (conjectural). The Wikipedia text gives no unit
-        sizes; blocks are drawn to show relative front, not men. The Steenbeek line shown is only the stream's lower
-        course near Steenstraat. The ridge line, Menin Road and Polygon Wood outline are drawn by hand from named
-        place points. The 31 July advances are summarised by distance only, and Passchendaele's exact limit on
-        10 November is approximate.""",
+        uncertainty="""Corps names, dates, distances and ground gained are recorded, but not exact unit positions, so
+        every unit's position, frontage and line of advance is a schematic reconstruction. Unit sizes are not
+        given; frontages indicate relative front, not numbers of men. Only the lower course of the Steenbeek, near
+        Steenstraat, is reconstructed. The ridge line, the Menin Road and the outline of Polygon Wood are
+        reconstructed from named places. The 31 July advances are summarised by distance only, and
+        Passchendaele's exact limit on 10 November is approximate.""",
         sources=[{"title": "Third Battle of Ypres - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Passchendaele", "kind": "web"}],
         sides=[
             {"id": "a", "name": "Allies (British Empire, French, Belgian)", "color": "#b91c1c",

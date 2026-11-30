@@ -139,8 +139,8 @@ def build() -> dict:
     st.step("terek", "Terek: the end of Tokhtamysh", "1395", """After completing the conquest of western Persia, Armenia
         and Azerbaijan and subjugating Georgia in 1393-1394, Timur struck the Horde a second time, going round by the
         Caucasus instead of the steppe. In 1395 he defeated Tokhtamysh at the Terek River, ending the struggle between the two
-        rulers. Tokhtamysh never recovered his power and was killed about a decade later near present-day Tyumen. The battlefield
-        is placed on the Terek only as a best guess; the source gives the river, not a site.""",
+        rulers. Tokhtamysh never recovered his power and was killed about a decade later near present-day Tyumen. Only the river
+        is recorded, not the exact battlefield, whose position on the Terek is a reconstruction.""",
             date=when(1395), camera={"center": [45.0, 41.0], "zoom": 4.6},
             entities=[ent(*HORDE, role="defeated", show=True), ent(*TIMURID, show=True)])
     st.state("terek", active=True)
@@ -152,7 +152,7 @@ def build() -> dict:
 
     st.step("sarai", "Moscow spared, Sarai burned", "1395-1396", """Russian Orthodox tradition holds that in 1395 Timur
         reached the frontier of Ryazan, took Yelets and advanced towards Moscow, then withdrew after the clergy brought the
-        icon of the Theotokos of Vladimir to the city; that northern thrust is drawn as conjectural. His army destroyed
+        icon of the Theotokos of Vladimir to the city; that northern thrust is conjectural. His army destroyed
         Astrakhan and, in the winter of 1395-1396, sacked and burned Sarai, the Horde's capital, disrupting the Golden Horde's
         Silk Road. The Horde broke into smaller khanates within half a century, which let Moscow rise as the dominant Russian
         state.""",
@@ -215,8 +215,8 @@ def build() -> dict:
     st.step("syria", "Aleppo, Damascus and Baghdad", "1400-1401", """Timur next struck Syria, sacking Aleppo and Damascus; at
         Damascus the people were massacred except for the artisans, who were deported to Samarkand. In June 1401 he took
         Baghdad: 20,000 citizens were massacred, and every soldier was ordered to bring back at least two severed heads, so that
-        when men ran out many killed earlier prisoners, and then their own wives. The article does not date the Syrian cities
-        more closely than 1400-1401, so the step spans both years.""",
+        when men ran out many killed earlier prisoners, and then their own wives. Aleppo and Damascus are dated no more closely
+        than 1400-1401.""",
             date=when(1400, end=(1401, 6)), camera={"center": [40.0, 35.0], "zoom": 4.6},
             entities=[ent(*TIMURID, show=True), ent("Baghdad", "Q1530", role="sacked June 1401")])
     st.state("aleppo", active=True, state="captured", by="t")
@@ -328,15 +328,16 @@ def build() -> dict:
         western Chagatai Khanate around 1370 and spent thirty-five years at war. From Samarkand his armies went west over Persia,
         north across the steppe to break the Golden Horde, south over the Indus to sack Delhi, and then to Syria, Baghdad and
         Anatolia, where he captured the Ottoman sultan Bayezid at Ankara in 1402. He died on the road to China in
-        February 1405. This map follows the main campaigns in order, one front at a time; the army and its routes are drawn between the towns the sources name, and the shaded land is only approximate.""",
+        February 1405. The main campaigns follow in order, one front at a time; every march between the named towns is a
+        reconstruction, and the extent of the land taken is only approximate.""",
         outcome="A Timurid Empire over Central Asia, Iran and Afghanistan that fragmented shortly after his death; the Golden Horde never recovered, and Delhi took almost a century to recover.",
-        uncertainty="""Every march line is reconstructed from the towns the sources name; none is traced by a source. The
-        Mazandaran passage, the Indus crossing point and the Terek battlefield are conjectural. Sarai is placed at Selitrennoye,
+        uncertainty="""Every march is reconstructed from the named towns and battles; the roads Timur took are not recorded. The
+        Mazandaran passage, the Indus crossing point and the Terek battlefield are conjectural. Sarai is identified with Selitrennoye,
         which most scholars now take for New Sarai; it was long sought at Tsarev, and the identification of the sites is
-        still debated. The regions are rough hulls around named places, not borders. The northern thrust to Yelets and Moscow
-        rests on Russian Orthodox tradition; the Timur article also says that after Kondurcha his army burned Ryazan and
-        was pulled back from Moscow by Tokhtamysh's renewed campaign. The Syrian cities are not dated more closely than
-        1400-1401 here. Later Timurid histories give his birth as 1336, but sources from his lifetime point to the late
+        still debated. The conquered regions are rough outlines around named places, not borders. The northern thrust to Yelets and Moscow
+        rests on Russian Orthodox tradition. After Kondurcha his army burned Ryazan and advanced on Moscow, and was pulled
+        away before reaching the Oka by Tokhtamysh's renewed campaign. The sacks of Aleppo and Damascus are
+        dated only to 1400-1401. Later Timurid histories give his birth as 1336, but sources from his lifetime point to the late
         1320s.""",
         legend=[{"swatch": "#b91c1c", "label": "Timur's march (reconstructed)", "style": "line"},
                 {"swatch": "#f59e0b", "label": "Land taken (approximate)", "style": "fill"}],

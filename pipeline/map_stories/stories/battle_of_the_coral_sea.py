@@ -400,18 +400,18 @@ def build() -> dict:
         carrier, two fleet carriers and an invasion convoy. American codebreakers read enough of the plan to send
         Rear Admiral Fletcher's two carriers, with an Australian-American cruiser group under Crace, into the Coral
         Sea. From 4 to 8 May the two sides fought the first naval battle in which the ships never sighted or fired on
-        one another, and the first between aircraft carriers. The map follows each force from the build-up and the
-        Tulagi landing through the sinking of Shoho, the chase of a tanker mistaken for a carrier, the carrier duel
-        of 8 May and the retreats, to the feint that closed the campaign.""",
+        one another, and the first between aircraft carriers. The campaign ran from the build-up and the Tulagi
+        landing through the sinking of Shoho, the chase of a tanker mistaken for a carrier, the carrier duel of
+        8 May and the retreats, to the feint that closed it.""",
         outcome="The Port Moresby landing was turned back and Japan lost Shoho; the Allies lost Lexington. Shokaku and Zuikaku were unfit for Midway.",
-        uncertainty="""Routes are reconstructed between the positions the article quotes: the fleets' tracks before
-        4 May (the Carrier Strike Force's path from Truk, the covering group's passage between Bougainville and
-        Choiseul, the invasion convoy's course towards the Jomard Passage), Crace's course on 7-10 May and the
-        shaded carrier battle area. The article's own positions do not always agree: it puts the Japanese
-        carriers at dawn on 8 May both 100 nautical miles east of Rossel Island and at 10 25 S, 154 05 E (the map
-        uses the coordinates), and many sighting reports on 7 May were wrong. Operation RY's position for Halsey's
-        Task Force 16 on 15 May is inferred from a distance east of the Solomons. Aircraft figures differ between
-        sources: Japanese aircraft losses are given as 69 to 97.""",
+        uncertainty="""Routes are reconstructed between recorded positions: the fleets' tracks before 4 May (the
+        Carrier Strike Force's path from Truk, the covering group's passage between Bougainville and Choiseul, the
+        invasion convoy's course towards the Jomard Passage), Crace's course on 7-10 May and the extent of the
+        carrier battle area. The Japanese carriers' position at dawn on 8 May is given both as 100 nautical miles
+        east of Rossel Island and as 10 25 S, 154 05 E, which do not coincide; the reconstruction follows the
+        coordinates. Many sighting reports on 7 May were wrong. The position of Halsey's Task Force 16 on 15 May,
+        during Operation RY, is inferred from a distance east of the Solomons. Japanese aircraft losses are given
+        as a range of 69 to 97, without a named source for either figure.""",
         legend=[{"swatch": "#b91c1c", "label": "Japanese forces and tracks", "style": "line"},
                 {"swatch": "#1d4ed8", "label": "Allied forces and tracks", "style": "line"},
                 {"swatch": "#1d4ed8", "label": "Carrier battle area", "style": "fill"}],

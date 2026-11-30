@@ -228,11 +228,11 @@ def build() -> dict:
         northern cliffs, and ended in the biggest gyokusai charge of the Pacific War.""",
         outcome="American victory: Saipan was declared secure on 9 July, giving the United States bases within bomber range of Japan.",
         uncertainty="""Beach, Nafutan and village positions come from modern place coordinates; unit centres, the Japanese central line,
-        Death Valley and the ridge to Marpi are reconstructed from the sources' prose, not from surveyed lines, and are marked conjectural.
+        Death Valley and the ridge to Marpi are conjectural reconstructions from written accounts, not from surveyed lines.
         Which regiment of the 27th Division was left at Nafutan, the exact path of each Marine division from 25 June to 6 July and where
-        Japanese naval troops stood are not given, nor which Japanese units held the beaches. The source gives over 60,000 troops assigned to
-        the assault in one place and about 71,000 in the assault force in another, and over 25,000 Japanese dead buried by mid-August
-        against about 30,000 killed. Unit sizes are drawn to the quoted strengths, not to a known frontage.""",
+        Japanese naval troops stood are not given, nor which Japanese units held the beaches. Counts of the assault force differ:
+        over 60,000 troops assigned to the assault in one, about 71,000 in the assault force in another. Japanese dead are given both as
+        over 25,000 buried by mid-August and as about 30,000 killed. Unit sizes follow the recorded strengths; their frontages are not known.""",
         sources=[{"title": "Battle of Saipan - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Saipan", "kind": "web"}],
         sides=[
             {"id": "us", "name": "United States", "color": "#1d4ed8", "polity": {"name": "United States", "wikidata": "Q30"},

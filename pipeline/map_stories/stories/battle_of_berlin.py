@@ -305,9 +305,9 @@ def build() -> dict:
                "This story follows the armies from the Oder line through the Seelow Heights, the encirclement and the Halbe pocket to the Reichstag and the surrender."),
         outcome="Soviet victory: Berlin fell on 2 May 1945 and passed into the Soviet occupation zone; the war in Europe ended days later.",
         uncertainty=("Unit routes (1st Belorussian, 1st Ukrainian and 2nd Belorussian Fronts, the 9th Army breakout, Wenck's thrust "
-                     "and the garrison breakout) are reconstructed from the narrative, as are the encirclement ring, the Halbe pocket "
-                     "and the shrinking city-centre area. The Moltke Bridge point is approximate. Strengths and casualties vary by "
-                     "source: the article gives 2.3 million Soviet troops in its infobox and 2.5 million in its text, "
+                     "and the garrison breakout) are reconstructions from accounts of the fighting, as are the encirclement ring, the Halbe pocket "
+                     "and the shrinking city-centre area. The Moltke Bridge point is approximate. Strengths and casualties vary between "
+                     "accounts: Soviet strength is given both as 2.3 million troops and as 2.5 million men for the three fronts, "
                      "against 766,750 Germans. At the Seelow Heights Hastings and Beevor put Soviet dead at about 30,000 and Isaev "
                      "at 5,000-6,000 killed and missing, and German strength there is given as 100,000 to 112,143. For the whole "
                      "operation Krivosheev gives 81,116 Soviet dead from archival data and Erickson 304,877 Soviet killed, wounded "

@@ -338,15 +338,16 @@ def build() -> dict:
             siege of Port Arthur, the Japanese armies' advance from Korea through the Yalu, Liaoyang and Mukden, and the Russian
             Baltic Fleet's seven-month voyage to its destruction at Tsushima. Peace came through American mediation at Portsmouth.""",
         outcome="Japan won: it took Port Arthur, southern Sakhalin and the South Manchuria Railway, and Korea fell into its sphere.",
-        uncertainty="""Every army march and fleet track here is reconstructed from the named places and the narrative, not traced
-            by the sources: the advance from Seoul to the Yalu, the Liaodong landing and the Nanshan position, the Liaoyang and Mukden
-            movements, the retreat paths, and the Baltic Fleet legs (the Suez detachment is not drawn). The front, the Korea,
-            Sakhalin and Kwantung areas are hulls around named places, not surveyed lines. The Liaoyang point is the city's;
-            Wikidata gives Sandepu Mukden's own point, so it is placed 58 km south-west of Mukden, as its article says. The war
-            article dates Makarov's death 13 April and the Petropavlovsk sinking 12 April. Dates differ between articles: the siege
-            of Port Arthur begins in April, on 1 August or on 19 August; Sandepu runs 25-29 or 26-27 January; Mukden opens on 19, 20
-            or 21 February. Casualty figures vary widely: for Tsushima the war article gives eight battleships, over 5,000 men and
-            116 Japanese dead, the battle article six battleships sunk and two captured, 5,045 Russian and 117 Japanese dead.""",
+        uncertainty="""The exact routes of the armies and fleets are not recorded: the advance from Seoul to the Yalu, the Liaodong
+            landing and the Nanshan position, the Liaoyang and Mukden movements, the retreat paths and the Baltic Fleet's legs are
+            reconstructions from the named places, and the route of the detachment that went through Suez is not reconstructed. The
+            front and the Korea, Sakhalin and Kwantung areas are approximate outlines around named places, not surveyed boundaries.
+            The Liaoyang battle position is that of the city itself; the Sandepu position, among a group of villages about 58 km
+            south-west of Mukden, is approximate. The mining of the flagship Petropavlovsk, in which Makarov was killed, is dated
+            both 13 April and 12 April 1904. Other dates also differ between accounts: the siege of Port Arthur begins in April, on
+            1 August or on 19 August; Sandepu runs 25-29 or 26-27 January; Mukden opens on 19, 20 or 21 February. Losses at
+            Tsushima vary too: one account gives eight Russian battleships and more than 5,000 men lost against 116 Japanese,
+            another six battleships sunk and two captured, with 5,045 Russian and 117 Japanese dead.""",
         legend=[{"swatch": "#dc2626", "label": "Japanese forces and gains", "style": "fill"},
                 {"swatch": "#1d4ed8", "label": "Russian forces", "style": "fill"},
                 {"swatch": "#0f766e", "label": "Routes (reconstructed)", "style": "line"}],

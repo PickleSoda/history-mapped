@@ -171,8 +171,8 @@ def build() -> dict:
             surviving Korean fleets were active, joined by ships of Won Gyun, who had fled with only four. Guided by fishermen scouts, they destroyed
             26 Japanese ships at Okpo and 11 more at Jeokjinpo the next day without losing a ship. Feigned withdrawals
             then drew out and destroyed the squadrons at Sacheon, where Yi's newly completed turtle ship led the
-            attack, at Dangpo and at Danghangpo. The sources order these actions inconsistently, so the story gives
-            them as one summer campaign. The news of Okpo shocked the Japanese generals, who feared being cut off
+            attack, at Dangpo and at Danghangpo. The order and dates of these actions are recorded inconsistently;
+            together they make up one summer campaign. The news of Okpo shocked the Japanese generals, who feared being cut off
             from Japan.""",
             date=when(1592, 7, end=(1592, 7)), camera={"center": [128.2, 34.8], "zoom": 8.2},
             entities=[ent(*JOSEON, show=True),
@@ -231,7 +231,7 @@ def build() -> dict:
             """Once the Ningxia revolt was crushed the Ming had troops to spare, and in January 1593 the emperor sent
             Li Rusong into Korea with about 40,000 men by Song Yingchang's letters; King Seonjo welcomed the generals
             at Uiju. Before Pyongyang the allied army counted 43,000 Chinese, 10,000 Koreans, guerrillas and some
-            5,000 warrior monks. The article dates the siege to early February: a Japanese night raid was lured into
+            5,000 warrior monks. In the siege a Japanese night raid was lured into
             a trap by a feigned retreat, monks stormed Moranbong, and cannon and fire arrows set the city alight.
             Konishi's men broke out through the eastern walls and ran for Hanseong under ambush. Katō, short of food
             and freezing, abandoned Hamgyong and reached Hanseong around the end of February.""",
@@ -459,20 +459,21 @@ def build() -> dict:
         and transport troops to cross Korea and conquer Ming China. Landing at Busan on 23 May, his armies took Hanseong in under three weeks and Pyongyang
         by July. The advance then stalled: Yi Sun-sin's fleet cut the sea supply route, local militias wore down
         the garrisons, and a Ming army drove the Japanese back to the coast. After a failed truce Japan returned in
-        1597 and was again stopped, until Hideyoshi's death in September 1598 let the armies go home. The map follows
+        1597 and was again stopped, until Hideyoshi's death in September 1598 let the armies go home. The account follows
         the land campaign north from Busan, the naval campaign that decided it, and the second invasion.""",
         outcome="""Japan withdrew at the end of 1598 with nothing gained. Korea suffered most; George H. Jones put the
         war's military and civilian casualties at a million. Ming China bore a heavy financial burden, and the war
         weakened the Toyotomi clan, whose heir Tokugawa Ieyasu displaced.""",
-        uncertainty="""All march and sailing routes are reconstructed from the places named in the sources; the
+        uncertainty="""All march and sailing routes are reconstructed from the places named along them; the
         waypoints (Daegu, Anbyon, the sea points off Okpo, Hansan, Chilcheollyang, Myeongnyang and Noryang) are
-        conjectural. Chilcheollyang is drawn in the strait between Geoje and Chilcheon island, where the battle's
-        article puts it; its Wikidata point lies further south. The shaded Japanese-held areas are approximate hulls
-        round named towns. Uiju as the court's refuge and the positions of Byeokjegwan and Myeongnyang are placed
-        from modern points. Dates for the first naval battles conflict within the source article, which also dates
-        the Pyongyang siege to 5 February but places it before the January retaking of Kaesong. The war article
-        names Katō Kiyomasa as the attacker at Haengju, the battle's own article Ukita Hideie and others. Casualty
-        figures differ widely between Korean, Japanese and Chinese accounts.""",
+        conjectural. Chilcheollyang was fought in the strait between Geoje and Chilcheon island, where Won Gyun's
+        fleet had sat for a week. The extent of Japanese-held ground is approximate, outlined round the named
+        towns. Uiju as the court's refuge and the sites of Byeokjegwan and Myeongnyang are set at their modern
+        locations. The dates given for the first naval battles conflict with one another, and the Pyongyang siege
+        is dated to 5 February 1593 although Kaesong, retaken after Pyongyang, is dated to 19 January. Accounts
+        of Haengju differ on the Japanese commander: one names Katō Kiyomasa, another Ukita Hideie with Konishi
+        Yukinaga, Kuroda Nagamasa, Ishida Mitsunari and Kobayakawa Takakage. Casualty figures differ widely
+        between Korean, Japanese and Chinese accounts.""",
         legend=[{"swatch": "#b91c1c", "label": "Japanese advance (reconstructed)", "style": "line"},
                 {"swatch": "#1d4ed8", "label": "Korean and naval routes (reconstructed)", "style": "line"},
                 {"swatch": "#b91c1c", "label": "Japanese-held ground (approximate)", "style": "fill"}],

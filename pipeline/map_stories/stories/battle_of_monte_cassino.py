@@ -98,8 +98,8 @@ def build() -> dict:
     # ---- Step 6: Third battle, bombing
     st.step("third-bombing", "Third battle: bombing of Cassino town", "15 March 1944", """
         This time the attack came from the north, down the Rapido valley into the town. After 21 days of waiting
-        for fair weather, it opened at 08:30 with 750 tonnes of bombs from nearly 500 aircraft (another count in the
-        source gives 1,250 tonnes), then the guns of 746 pieces laid a creeping barrage ahead of the New Zealanders.
+        for fair weather, it opened at 08:30 with 750 tonnes of bombs from nearly 500 aircraft (another count gives
+        1,250 tonnes), then the guns of 746 pieces laid a creeping barrage ahead of the New Zealanders.
         Only a small part of the bombs fell near the target, but with the shelling about half of the roughly 300
         paratroopers in the town were killed. The defenders recovered faster than expected, bomb craters held up the
         tanks, and rain that evening turned the rubble to mud. The New Zealanders still took Castle Hill and Point
@@ -227,15 +227,15 @@ def build() -> dict:
             Cassino. The second (February) brought the bombing of the abbey, then failed attacks by Indian, British
             and Maori troops. The third (March) began with heavy bombing of the town and stalled in rain and rubble.
             The fourth, Operation Diadem in May, struck along a 32-kilometre front, and the Poles raised their flag
-            over the ruins on 18 May. The map shows the chief positions, simplified.""",
+            over the ruins on 18 May.""",
         outcome="""Allied victory on 18 May 1944: the Germans left the Cassino heights for the Hitler Line, at a very
             heavy cost to both sides.""",
         uncertainty="""Hill positions (Point 593, Hangman's Hill, Castle Hill), the route of the Cavendish Road, the
             line of the Hitler Line and the placement of the French, Goumier, XIII Corps and German Liri-valley units
-            are reconstructed (marked conjectural). Unit frontages are schematic. The source gives no exact positions
-            for the 1st Parachute Division's counter-attack on 19 March. Its bomb figures disagree: 1,400 tonnes on
-            the abbey in its summary but 1,150 in its account of the raid, and 750 tonnes on the town on 15 March in
-            its battle account but 1,250 in its casualty section. Casualty totals depend on the count: Axelrod gives
+            are reconstructed (marked conjectural). Unit frontages and the positions of the 1st Parachute Division's
+            counter-attack on 19 March are approximate. Bomb tonnages vary: 1,400 tonnes is given
+            for the abbey raid of 15 February but 1,150 in a detailed account of the raid, and 750 tonnes on the town
+            on 15 March in an account of the battle but 1,250 in a tally of the town's destruction. Casualty totals depend on the count: Axelrod gives
             about 55,000 Allied and 20,000 German casualties; Parker, counting Anzio and the capture of Rome, over
             105,000 Allied and at least 80,000 Axis.""",
         sources=[{"title": "Battle of Monte Cassino - Wikipedia",

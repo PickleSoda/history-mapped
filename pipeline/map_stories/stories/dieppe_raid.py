@@ -279,13 +279,16 @@ def build() -> dict:
         the town, with tanks. Only the Varengeville landing succeeded. The frontal attack, made without prior heavy bombing or battleship
         fire, was pinned at the seawall by defenders of the 302nd Static Division, and the survivors were evacuated by 14:00 at heavy cost.""",
         outcome="German victory: the main landings failed with heavy Canadian losses, though No. 4 Commando neutralised the Hess battery.",
-        uncertainty="""Positions of beaches, batteries, the bridge, radar station and the heights are placed from the mainstream reconstruction and
-        modern maps, not from surveyed sources, and are marked conjectural. Unit frontages are schematic. The
-        Wikipedia account dates the main assault oddly (03:30-03:40); here it is placed about half an hour after the first landings at 04:50.
-        The Essex Scottish on Red and the Hamilton Light Infantry on White follow the usual account, not the sources consulted.
-        Figures differ within the Wikipedia article: its infobox lists 907 Canadians killed, 2,460 wounded and 1,946 captured and
-        311 Germans killed, while its text gives 3,367 Canadian casualties in all, 1,874 prisoners and 322 German dead; the garrison
-        is put at 1,500 in one passage and the 302nd Division at some 6,000 men around Dieppe in another.""",
+        uncertainty="""Positions of beaches, batteries, the bridge, radar station and the heights are approximate, following the
+        mainstream reconstruction and modern maps rather than survey. Unit frontages are schematic. The timing of the main assault
+        is inconsistent: it is dated to between 03:30 and 03:40, yet also to 30 minutes after the initial landings, which began at 04:50;
+        the main assault is reconstructed as starting about half an hour after 04:50.
+        The Essex Scottish and the Royal Hamilton Light Infantry made the main frontal assault on Red and White Beaches; putting the
+        Essex Scottish on Red and the Royal Hamilton Light Infantry on White is the conventional assignment, a reconstruction.
+        Casualty figures differ, none with a named source: one tally gives 907 Canadians killed, 2,460 wounded and 1,946 captured and
+        311 Germans killed, another 3,367 Canadians killed, wounded or taken prisoner, 1,874 prisoners and 322 German dead. German
+        strength is given both as a 1,500-strong garrison from the 302nd Static Infantry Division and as some 6,000 men serving in the
+        302nd Division, which held the Dieppe area.""",
         sources=[{"title": "Dieppe Raid — Wikipedia", "url": "https://en.wikipedia.org/wiki/Dieppe_Raid", "kind": "web"}],
         sides=sides, units=units, terrain=terrain, schema=3,
     )

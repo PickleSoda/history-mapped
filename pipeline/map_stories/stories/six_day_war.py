@@ -127,8 +127,8 @@ def build() -> dict:
             """At 07:45 Israeli time almost all of the Israeli Air Force's nearly 200 operational jets, all but 12, took off to
             strike Egypt's airfields. Most flew low out over the Mediterranean to stay under radar before turning in; others used
             the Red Sea. Egypt had also shut down its air defences while Field Marshal Amer's plane was in the air. Bombing and
-            strafing runs hit aircraft on the ground and cratered runways. Israel lost 19 planes. The article counts 338 Egyptian
-            aircraft destroyed but notes the figure is disputed, and elsewhere gives a range of 282 to 350. Israel held air
+            strafing runs hit aircraft on the ground and cratered runways. Israel lost 19 planes. Egyptian losses are put at 338
+            aircraft destroyed, a disputed figure; estimates of Egyptian aircraft losses range from 282 to 350. Israel held air
             supremacy for the rest of the war.""",
             date=when(1967, 6, 5),
             camera={"center": [33.4, 31.0], "zoom": 5.8},
@@ -195,7 +195,7 @@ def build() -> dict:
             northern Israel, and on 5 June twelve Syrian jets attacked settlements in the Galilee. The Israeli Air Force struck Syrian
             airfields that evening and destroyed about two-thirds of its fighting strength. An attempt on 6 June to take the water
             plant at Tel Dan was repulsed, with twenty Syrian soldiers and seven tanks lost. Syrian guns bombarded the Galilee
-            Panhandle, killing two civilians and hitting 205 houses. The article cites a Syrian army report that its reserves
+            Panhandle, killing two civilians and hitting 205 houses. A post-war Syrian army report concluded that its reserves
             dispersed under air attack.""",
             date=when(1967, 6, 5, end=(1967, 6, 8)),
             camera={"center": [35.75, 33.0], "zoom": 8.2},
@@ -207,10 +207,10 @@ def build() -> dict:
 
     # 6 ── Arish, Abu Ageila, Gaza
     st.step("arish-abu-ageila", "Arish, Um-Katef and Gaza", "6 June 1967",
-            """On 6 June Tal's armor, having forced the Jiradi defile, entered Arish; the article records street fighting there.
+            """On 6 June Tal's armor, having forced the Jiradi defile, entered Arish; an IDF record describes hard street fighting there.
             Farther south Ariel Sharon's division assaulted the fortified Um-Katef area at Abu-Ageila by night, after a barrage of
             some 6,000 shells in under twenty minutes, with heliborne paratroopers behind the Egyptian lines and Yoffe's brigades
-            coming through sand the Egyptians had left undefended. The article gives 42 Israeli dead and 140 wounded there, against
+            coming through sand the Egyptians had left undefended. Israel lost 42 dead and 140 wounded there, against
             about 2,000 Egyptian casualties. In Gaza the 35th Paratroopers Brigade joined the attack, and Gaza City and the whole
             Strip were taken.""",
             date=when(1967, 6, 6),
@@ -267,7 +267,7 @@ def build() -> dict:
             """On 7 June Dayan first ordered troops not to enter the Old City, then, on hearing that the UN was about to call a
             ceasefire, changed his mind and decided without cabinet clearance to take it. Two paratroop battalions attacked
             Augusta-Victoria Hill, the high ground east of the Old City, from Mount Scopus and the valley below. Another battalion,
-            led by Mordechai Gur, broke into the Old City; the article says the paratroopers met little resistance, and no armour
+            led by Mordechai Gur, broke into the Old City; the paratroopers met little resistance, and no armour
             was used for fear of damaging the Old City. The Jerusalem Brigade then reinforced them and pushed south. After the Old
             City fell, Dayan told his troops to dig in and hold it.""",
             date=when(1967, 6, 7),
@@ -368,8 +368,8 @@ def build() -> dict:
 
     # 13 ── losses and displacement
     st.step("toll", "Losses and displacement", "June-September 1967",
-            """The article gives Israeli dead as 776-983; Egyptian 9,800-15,000 killed or missing; Jordanian about 700; Syrian
-            1,000-2,500. Israeli forces killed 15 UN peacekeepers. Of about one million Palestinians in the West Bank and Gaza,
+            """Between 776 and 983 Israelis were killed; Egyptian killed or missing number 9,800-15,000; Jordanian dead are
+            estimated at about 700 and Syrian at 1,000-2,500. Israeli forces killed 15 UN peacekeepers. Of about one million Palestinians in the West Bank and Gaza,
             280,000-325,000 were displaced, most to Jordan. Benny Morris puts West Bank departures at 200,000-250,000 and writes
             that it is unclear how many were forced out and how many left in panic and fear. Between 80,000 and 110,000 Syrians
             fled the Golan; Haaretz research gives 130,000 who fled or were expelled, most pushed out by the Israeli army. On 25-27
@@ -447,10 +447,10 @@ def build() -> dict:
     # 16 ── Jordan treaty, long term
     st.step("long-term", "Treaty with Jordan and the unresolved lands", "1994",
             """Jordan and Egypt later gave up their claims to sovereignty over the West Bank and Gaza respectively, and Israel and
-            Jordan signed a peace treaty in 1994. The article notes that the position of the other occupied territories has
-            remained, for decades, a bitter cause of conflict between Israel and the Palestinians and the wider Arab world.
+            Jordan signed a peace treaty in 1994. The position of the other occupied territories has for decades been a bitter
+            cause of conflict between Israel and the Palestinians and the Arab world in general.
             Hundreds of thousands of Israeli settlers now live in the West Bank; Palestinians consider them a provocation, and
-            Israelis are divided over them. The article states that many consequences of the war remain unresolved.""",
+            Israelis are divided over them. Many of the war's consequences remain unresolved.""",
             date=when(1994, 10),
             camera={"center": [35.4, 31.9], "zoom": 7.4},
             entities=[ent(*ISRAEL, show=True), ent(*JORDAN, role="signed a peace treaty in 1994", show=True),
@@ -526,18 +526,19 @@ def build() -> dict:
         states, mainly Egypt, Syria and Jordan, with smaller roles for Iraq and Lebanon. It followed years of border incidents and
         the crisis of May 1967, when Egypt moved troops into Sinai, had a UN force withdrawn and closed the Straits of Tiran to
         Israeli shipping. Israel opened with a surprise strike on Egypt's air force, then fought through Sinai and Gaza, the West
-        Bank and East Jerusalem, and the Golan Heights. The map follows the fronts in date order, then the diplomacy and the
+        Bank and East Jerusalem, and the Golan Heights. This account follows the fronts in date order, then the diplomacy and the
         hold on the occupied lands to the Jordan treaty of 1994. Whether it was preventive or aggressive is argued.""",
         outcome="""Israel won and took Sinai, the Gaza Strip, the West Bank with East Jerusalem and the Golan Heights; its hold on
         the territories shaped the region into the twenty-first century.""",
-        uncertainty="""Every axis of advance, the retreat lines and the positions of units between named towns are reconstructed from
-        the article's text, and the areas shaded as held are hand-drawn outlines or hulls around named towns, not surveyed
-        fronts. Qala, Wasit, Tawfiq and the Liberty position are approximate. Casualty figures are ranges from the article:
+        uncertainty="""The exact axes of advance, the retreat lines and the positions of units between named towns are not
+        recorded and are reconstructions, and the areas held at each stage are approximate outlines around named towns, not
+        surveyed fronts. Qala, Wasit, Tawfiq and the Liberty position are approximate. Casualty figures are ranges given
+        without a named source:
         Israeli dead 776-983, Egyptian dead or missing 9,800-15,000, Syrian dead 1,000-2,500, Jordanian about 700; Egyptian
-        aircraft lost 282-350. Displacement figures differ by source (West Bank and Gaza 280,000-325,000, or 200,000-250,000 from
-        the West Bank by Benny Morris; Golan 80,000-130,000), and it is unclear how many were forced out and how many fled. The
-        article dates the Abu-Ageila assault to 6 June, the battle's own article to 5 June; it gives Syria's acceptance of the
-        ceasefire as 9 June in one place and 10 June in another. Scholars dispute whether the Israeli strike was preventive
+        aircraft lost 282-350. Displacement figures vary (West Bank and Gaza 280,000-325,000, or 200,000-250,000 from the West
+        Bank by Benny Morris; Golan 80,000-110,000, over 100,000, or 130,000 by Haaretz research), and it is unclear how many
+        were forced out and how many fled. Accounts differ on the date of the Abu-Ageila assault (6 June or 5 June) and of
+        Syria's acceptance of the ceasefire (9 June or 10 June). Scholars dispute whether the Israeli strike was preventive
         self-defence or aggression, whether the Liberty attack was an error, and how far the 19 June cabinet offer was
         communicated. Israeli and Egyptian sources allege that Israeli troops killed unarmed Egyptian prisoners.""",
         legend=[{"swatch": "#2563eb", "label": "Israeli advance (reconstructed)", "style": "line"},

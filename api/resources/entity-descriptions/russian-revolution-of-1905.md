@@ -2,7 +2,7 @@
 wikidata: Q184928
 name: Russian Revolution of 1905
 ---
-The Russian Revolution of 1905, also called the First Russian Revolution, was a wave of strikes, peasant risings and military mutinies against Tsar Nicholas II and the autocracy. It began on 22 January 1905; the infobox of its Wikipedia article ends it on 16 June 1907. It ranged across the Russian Empire, from St Petersburg and Moscow to Poland, the Baltic provinces, Finland, the Caucasus and Siberia, and it forced the monarchy to grant its first constitution, in 1906.
+The Russian Revolution of 1905, also called the First Russian Revolution, was a wave of strikes, peasant risings and military mutinies against Tsar Nicholas II and the autocracy. It began on 22 January 1905 and is dated as ending on 16 June 1907. It ranged across the Russian Empire, from St Petersburg and Moscow to Poland, the Baltic provinces, Finland, the Caucasus and Siberia, and it forced the monarchy to grant its first constitution, in 1906.
 
 The roots lay in the grievances of peasants under semi-feudal landlords, harsh conditions and unemployment among urban workers, Russification that angered Poles, Finns and Baltic peoples, and a liberal opposition of zemstvo members and city dumas that demanded a representative legislature. Strike waves in the south in 1902 to 1904 and the losses of the Russo-Japanese War, including Mukden and Tsushima, deepened the crisis.
 
