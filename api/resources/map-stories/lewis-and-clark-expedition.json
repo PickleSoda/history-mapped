@@ -26,9 +26,9 @@
   ],
   "zoom": 3.7
  },
- "intro": "After the Louisiana Purchase of 1803, President Thomas Jefferson sent a small military party under\n        Captain Meriwether Lewis and Lieutenant William Clark to follow the Missouri to its source, cross the\n        mountains and find a practical route to the Pacific. The Corps of Discovery left Camp Dubois, Illinois,\n        on 14 May 1804, wintered with the Mandan, met the Shoshone on the far side of the Continental Divide,\n        came down the Columbia to the ocean and spent a second winter at Fort Clatsop. In 1806 they came back\n        by nearly the same road, divided to explore the Marias and Yellowstone rivers, and reached St. Louis\n        on 23 September. This map follows them step by step along the rivers and passes the sources name.",
- "outcome": "The Corps returned with maps, specimens and knowledge of some two dozen peoples and gave the United States a claim to the Columbia country.",
- "uncertainty": "Every river and trail line is reconstructed from named towns, passes and rivers on today's map, not\n        from the journals' day-by-day positions, so all routes are conjectural. The Two Medicine fight site, Dismal\n        Nitch, Camp Chopunnish, the Marias and Yellowstone junction points and all unit positions are approximate. The\n        two shaded areas are schematic, not borders. The sources vary on the size of the Corps (as many as 45\n        members), and place the reunion of Lewis and Clark near the Yellowstone's mouth on 11 August, with one\n        article putting it at Sanish, North Dakota. Sacagawea's illness is dated by the source to the Marias River\n        on 16 June, which sits oddly with the Great Falls date and is left loose. Dates of Lemhi Pass and the\n        Lolo crossing are given only as the sources round them.",
+ "intro": "After the Louisiana Purchase of 1803, President Thomas Jefferson sent a select group of Army and\n        civilian volunteers under Captain Meriwether Lewis and Second Lieutenant William Clark to explore the\n        Missouri and the new territory and find a practical route across the continent to the Pacific. The Corps\n        of Discovery left Camp Dubois, in present-day Illinois, on 14 May 1804, wintered with the Mandan, met the Shoshone on the\n        far side of the Continental Divide, came down the Columbia to the ocean and spent a second winter at Fort\n        Clatsop. In 1806 they came back up the Columbia and over the Lolo Trail, divided to explore the Marias\n        and Yellowstone rivers, and reached St. Louis on 23 September.",
+ "outcome": "The Corps reached the Pacific and came home with maps, journals and specimens, having established relations with at least two dozen Native nations and an American presence on which to base a legal claim to the land.",
+ "uncertainty": "Every river and trail line is drawn through today's towns, passes and rivers, not the\n        journals' daily positions. Fort Mandan's precise site is not known; it is believed to lie under the\n        river. Dismal Nitch, the Lakota council site, Camp\n        Chopunnish, the Marias and Yellowstone junction points and all unit positions are approximate. The\n        shaded areas are schematic, not borders. The Corps is believed to have had as many as 45 members. The Corps\n        left Fort Clatsop on 23 March 1806 in one account, 22 March in another. The reunion of 11 August 1806 is placed at the confluence of the Yellowstone\n        and Missouri rivers in one account and at Sanish, North Dakota, in another. One of Clark's hunters,\n        Pierre Cruzatte, shot Lewis as the parties reunited in one account, and while the two hunted together\n        in another. Sacagawea's illness is dated to 16 June 1805, when the expedition reached the\n        Marias River, in one account; another places it at the camp by the Great Falls, where water from Sulphur\n        Spring was used to treat her. According to her husband Toussaint Charbonneau she was born a Lemhi\n        Shoshone near present-day Salmon, Idaho; the Sacagawea Project Board's 2021 book Our Story of Eagle Woman\n        holds that she was born Hidatsa. Counts of the peoples the Corps met differ: more than two dozen\n        tribes in one account, over 70 in another. The Lolo crossing is dated only to\n        September 1805.",
  "legend": [
   {
    "swatch": "#1d4ed8",
@@ -69,7 +69,47 @@
   },
   {
    "title": "Lolo Pass - Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Lolo_Pass_(Idaho-Montana)",
+   "url": "https://en.wikipedia.org/wiki/Lolo_Pass_(Idaho–Montana)",
+   "kind": "web"
+  },
+  {
+   "title": "Travelers' Rest (Lolo, Montana) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Travelers'_Rest_(Lolo,_Montana)",
+   "kind": "web"
+  },
+  {
+   "title": "Lemhi Pass - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lemhi_Pass",
+   "kind": "web"
+  },
+  {
+   "title": "Sacagawea - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sacagawea",
+   "kind": "web"
+  },
+  {
+   "title": "Corps of Discovery - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Corps_of_Discovery",
+   "kind": "web"
+  },
+  {
+   "title": "Fort Pierre, South Dakota - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fort_Pierre,_South_Dakota",
+   "kind": "web"
+  },
+  {
+   "title": "Three Forks, Montana - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Three_Forks,_Montana",
+   "kind": "web"
+  },
+  {
+   "title": "Fort Clatsop - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fort_Clatsop",
+   "kind": "web"
+  },
+  {
+   "title": "Two Medicine Fight Site - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Two_Medicine_Fight_Site",
    "kind": "web"
   }
  ],
@@ -154,15 +194,14 @@
    "kind": "site",
    "label": "Floyd's Bluff: Sergeant Floyd buried",
    "at": [
-    -96.40588,
-    42.49668
+    -96.37752,
+    42.46257
    ],
    "entity": {
     "name": "Charles Floyd",
     "wikidata": "Q1064378"
    },
-   "active": false,
-   "conjectural": true
+   "active": false
   },
   {
    "id": "fort-pierre",
@@ -187,7 +226,8 @@
     "name": "Fort Mandan",
     "wikidata": "Q1147514"
    },
-   "active": false
+   "active": false,
+   "conjectural": true
   },
   {
    "id": "great-falls",
@@ -269,16 +309,6 @@
    "conjectural": true
   },
   {
-   "id": "cape-disappointment",
-   "kind": "site",
-   "label": "Cape Disappointment",
-   "at": [
-    -124.06221,
-    46.28869
-   ],
-   "active": false
-  },
-  {
    "id": "fort-clatsop",
    "kind": "site",
    "label": "Fort Clatsop",
@@ -306,13 +336,12 @@
   {
    "id": "two-medicine",
    "kind": "site",
-   "label": "Two Medicine fight (site approximate)",
+   "label": "Two Medicine Fight Site",
    "at": [
-    -112.3,
-    48.5
+    -112.46667,
+    48.46667
    ],
-   "active": false,
-   "conjectural": true
+   "active": false
   },
   {
    "id": "yellowstone-mouth",
@@ -812,8 +841,8 @@
      46.25
     ],
     [
-     -124.0622,
-     46.2887
+     -123.87,
+     46.18
     ],
     [
      -123.8803,
@@ -833,6 +862,18 @@
     [
      -123.8803,
      46.1336
+    ],
+    [
+     -123.87,
+     46.18
+    ],
+    [
+     -123.76,
+     46.215
+    ],
+    [
+     -123.55,
+     46.25
     ],
     [
      -123.38,
@@ -998,16 +1039,16 @@
      48.3
     ],
     [
-     -112.3,
-     48.5
+     -112.4667,
+     48.4667
     ],
     [
-     -112.0316,
-     48.334
+     -112.1425,
+     48.312
     ],
     [
-     -111.7649,
-     48.1673
+     -111.8203,
+     48.1565
     ],
     [
      -111.5,
@@ -1236,24 +1277,32 @@
      47.99
     ],
     [
-     -103.5759,
-     47.879
+     -103.6583,
+     47.8779
     ],
     [
-     -103.1139,
-     47.766
+     -103.2783,
+     47.7646
     ],
     [
-     -102.6538,
-     47.6513
+     -102.9,
+     47.65
     ],
     [
-     -102.1958,
-     47.5347
+     -102.5329,
+     47.6178
     ],
     [
-     -101.7399,
-     47.4163
+     -102.1662,
+     47.5845
+    ],
+    [
+     -101.8,
+     47.55
+    ],
+    [
+     -101.5424,
+     47.4233
     ],
     [
      -101.286,
@@ -1268,68 +1317,80 @@
      46.8083
     ],
     [
-     -100.7229,
-     46.4577
+     -100.7417,
+     46.6042
     ],
     [
-     -100.6629,
-     46.1071
+     -100.7,
+     46.4
     ],
     [
-     -100.6037,
-     45.7565
+     -100.6091,
+     46.1134
     ],
     [
-     -100.5451,
-     45.4058
+     -100.5191,
+     45.8267
     ],
     [
-     -100.4873,
-     45.055
+     -100.43,
+     45.54
     ],
     [
-     -100.4302,
-     44.7043
+     -100.4157,
+     45.2434
+    ],
+    [
+     -100.4016,
+     44.9468
+    ],
+    [
+     -100.3876,
+     44.6502
     ],
     [
      -100.3738,
      44.3535
     ],
     [
-     -99.966,
-     44.1741
+     -100.0237,
+     44.1734
     ],
     [
-     -99.5606,
-     43.9933
+     -99.6758,
+     43.9922
     ],
     [
-     -99.1578,
-     43.811
+     -99.33,
+     43.81
     ],
     [
-     -98.7574,
-     43.6273
+     -98.9372,
+     43.6246
     ],
     [
-     -98.3594,
-     43.4423
+     -98.5468,
+     43.4379
     ],
     [
-     -97.9639,
-     43.2558
+     -98.1588,
+     43.2499
     ],
     [
-     -97.5708,
-     43.068
+     -97.7732,
+     43.0606
     ],
     [
-     -97.1801,
-     42.8789
+     -97.39,
+     42.87
     ],
     [
-     -96.7918,
-     42.6884
+     -97.0606,
+     42.7465
+    ],
+    [
+     -96.7326,
+     42.6221
     ],
     [
      -96.4059,
@@ -1352,72 +1413,84 @@
      41.2587
     ],
     [
-     -95.7387,
-     40.9514
+     -95.7168,
+     40.9618
     ],
     [
-     -95.5408,
-     40.6436
+     -95.4972,
+     40.6645
     ],
     [
-     -95.3448,
-     40.3356
+     -95.2796,
+     40.3667
     ],
     [
-     -95.1505,
-     40.0272
+     -95.0638,
+     40.0686
     ],
     [
-     -94.958,
-     39.7185
+     -94.85,
+     39.77
     ],
     [
-     -94.7672,
-     39.4094
+     -94.7134,
+     39.4351
     ],
     [
      -94.5781,
      39.1001
     ],
     [
-     -94.1743,
-     39.0152
+     -94.118,
+     39.0703
     ],
     [
-     -93.7715,
-     38.9289
+     -93.6582,
+     39.0387
     ],
     [
-     -93.3696,
-     38.8412
+     -93.1989,
+     39.0052
     ],
     [
-     -92.9687,
-     38.7522
+     -92.74,
+     38.97
     ],
     [
-     -92.5688,
-     38.6618
+     -92.4542,
+     38.7703
     ],
     [
      -92.17,
      38.57
     ],
     [
-     -91.7564,
-     38.6268
+     -91.8054,
+     38.6406
     ],
     [
-     -91.3421,
-     38.6822
+     -91.44,
+     38.71
     ],
     [
-     -90.9272,
-     38.7362
+     -91.1308,
+     38.737
+    ],
+    [
+     -90.8213,
+     38.7632
     ],
     [
      -90.5117,
      38.7886
+    ],
+    [
+     -90.3,
+     38.82
+    ],
+    [
+     -90.12,
+     38.83
     ],
     [
      -90.1994,
@@ -1717,7 +1790,7 @@
    "id": "floyd",
    "title": "Up the Missouri to the Great Plains",
    "time": "May-August 1804",
-   "narrative": "From St. Charles the Corps worked the keelboat up the Missouri through what are now Kansas City and Omaha, making slow headway against the current. On 20 August Sergeant Charles Floyd died, apparently of a burst appendix, the only member lost on the whole journey. He was buried on a bluff by the river at what is now Sioux City, with a cedar post to mark the grave, and the Corps camped a mile upstream at a stream they named Floyd's River. In the last week of August they came to the edge of the Great Plains, a country of elk, deer, bison, pronghorn and beaver.",
+   "narrative": "From St. Charles the Corps worked the keelboat up the Missouri through what are now Kansas City and Omaha. On 20 August Sergeant Charles Floyd died, apparently of acute appendicitis, the only member lost on the whole journey. He was buried on a bluff by the river at what is now Sioux City, with a cedar post to mark the grave, and the Corps camped a mile upstream at a stream they named Floyd's River. In the last week of August they came to the edge of the Great Plains, a country of elk, deer, bison, pronghorn and beaver.",
    "positions": {
     "corps": {
      "at": [
@@ -1940,7 +2013,7 @@
    "id": "lakota",
    "title": "Tension with the Lakota",
    "time": "September 1804",
-   "narrative": "Earlier travellers had warned that the Teton Sioux, the Lakota, meant to hold the Missouri against free trade. The Corps met them near the mouth of the Bad River, at today's Fort Pierre. When the Americans thought a horse had been stolen, the council went badly: chiefs including Black Buffalo and the Partisan asked for tribute, warriors seized the boat's oar, and on 25 September Clark drew his sword while Lewis had the men present arms. Black Buffalo ordered his warriors back and the captains bought passage with more gifts and tobacco. The Corps then pushed upriver to the Arikara villages.",
+   "narrative": "According to Harry W. Fritz, all earlier Missouri River travellers had warned of the Lakota, the Teton Sioux, as a powerful tribe determined to block free trade on the river. The Corps met them on the south side of the mouth of the Bad River, at today's Fort Pierre, from 24 to 28 September. One of the expedition's horses had disappeared and the Americans blamed the Lakota, who asked the men to stay, or to give more gifts or tribute, before passing through their territory. On 25 September chiefs including Black Buffalo and the Partisan demanded tribute for passage. Some of the Partisan's warriors took hold of the boat and an oar; Lewis had the men present arms, Clark brandished his sword, and Black Buffalo ordered his warriors to back off. The captains negotiated passage with better gifts and a bottle of whiskey. The two sides came close to blows several times, until Black Buffalo persuaded Lewis to hand out more tobacco to the assembled warriors. Lewis did so, and the Corps was allowed to go on upstream to the Arikara villages.",
    "positions": {
     "corps": {
      "at": [
@@ -1980,7 +2053,7 @@
       -101.254224,
       44.713258
      ],
-     "text": "Black Buffalo calms the warriors, 25 Sept",
+     "text": "Black Buffalo orders his warriors back, 25 Sept",
      "kind": "clash"
     }
    ],
@@ -2015,12 +2088,12 @@
     {
      "name": "Meriwether Lewis",
      "wikidata": "Q313492",
-     "role": "gave the order to present arms"
+     "role": "had arms presented; handed out more tobacco"
     },
     {
      "name": "William Clark",
      "wikidata": "Q355348",
-     "role": "drew his sword"
+     "role": "brandished his sword"
     }
    ],
    "features": {
@@ -2189,7 +2262,7 @@
    "id": "fort-mandan",
    "title": "Winter at Fort Mandan",
    "time": "Winter 1804 - April 1805",
-   "narrative": "The Corps built Fort Mandan for the winter near today's Washburn, North Dakota, in Mandan country. The Mandan chiefs came to council and peace was sealed with a ceremonial pipe. There the captains met the French-Canadian trader Toussaint Charbonneau and his young Shoshone wife Sacagawea, and Charbonneau became an interpreter. Sacagawea gave birth to Jean Baptiste on 11 February 1805, perhaps at the fort. The men repaired gear and dried meat, Clark drew a map from what the chief Sheheke told him, and before they left on 7 April the keelboat went back to St. Louis with specimens and a report on the peoples of the Missouri.",
+   "narrative": "The Corps built Fort Mandan for the winter near today's Washburn, North Dakota, in Mandan country. The Mandan chiefs came to council and peace was sealed with a ceremonial pipe. There the captains met the French-Canadian fur trapper Toussaint Charbonneau and his young Shoshone wife Sacagawea, and Charbonneau became an interpreter. Sacagawea gave birth to Jean Baptiste on 11 February 1805, perhaps at the fort. The men repaired gear and dried meat, Clark drew a map from what the chief Sheheke told him, and before they left on 7 April the keelboat went back to St. Louis with specimens and a report on the peoples of the Missouri.",
    "positions": {
     "corps": {
      "at": [
@@ -2485,7 +2558,7 @@
    "id": "great-falls",
    "title": "The Great Falls portage",
    "time": "April-July 1805",
-   "narrative": "From Fort Mandan the party went on westward in canoes and pirogues over water no American had documented. They reached the Great Falls of the Missouri on 13 June 1805; Hidatsa friends had warned of them, and Lewis went ahead to scout the cascades. Clark chose a portage route that began up Belt Creek, and the boats were hauled on crude wagons built on the spot. The carry was about eighteen miles and took thirty-one days. The party's large pirogue was left behind, two canoes were built to replace it, and the Corps went on upstream on 15 July. Around these weeks Sacagawea fell dangerously ill and recovered after drinking mineral water.",
+   "narrative": "From Fort Mandan the party went on westward in canoes and pirogues into country unfamiliar to Europeans by any known record. They reached the Great Falls of the Missouri on 13 June 1805; the Hidatsa, with whom they had wintered, had warned them of the falls, and Lewis went ahead to scout the cascades. Clark chose a portage route that began up Belt Creek, and the boats were hauled on crude wagons built on the spot. The carry was about eighteen miles and took thirty-one days. The party's large pirogue was left behind, two canoes were built to replace it, and the Corps went on upstream on 15 July. Around these weeks Sacagawea fell dangerously ill and found relief by drinking mineral water from a sulphur spring.",
    "positions": {
     "corps": {
      "at": [
@@ -2558,8 +2631,8 @@
    },
    "camera": {
     "center": [
-     -107.0,
-     47.8
+     -108.3,
+     47.6
     ],
     "zoom": 5.6
    },
@@ -2888,7 +2961,7 @@
    "id": "lemhi",
    "title": "Across the divide at Lemhi Pass",
    "time": "July-August 1805",
-   "narrative": "Above the falls the river led south through the mountains to the Three Forks and then up the Beaverhead toward its headwaters. The Corps crossed the Continental Divide near Lemhi Pass, on the Montana-Idaho line at 2,247 metres, into the Shoshone country where Sacagawea had been born. Her presence, a woman with an infant, reassured the nations they met and she helped with diplomacy, though scholars stress she was an interpreter and not the expedition's guide. Beyond the pass the waters ran west toward the Columbia.",
+   "narrative": "Above the falls the Corps followed the Missouri on toward its headwaters, visiting the Three Forks on 28 July. On 12 August 1805 Lewis and three other men crossed the Continental Divide at Lemhi Pass, 2,247 metres up on today's Montana-Idaho line. The next day Lewis met Cameahwait and his band of Shoshone and came back over the pass with them to meet Clark. Cameahwait proved to be Sacagawea's brother (in Shoshoni the same word means brother and cousin), and with her interpreting the Shoshone agreed to barter horses and provide guides over the mountains. On 26 August the whole expedition crossed the pass. Scholars say that Sacagawea was an interpreter and not the expedition's guide; the sight of a woman with an infant would have reassured some of the nations they met, and she played an important role in diplomacy by talking to chiefs and easing tensions.",
    "positions": {
     "corps": {
      "at": [
@@ -2948,7 +3021,7 @@
       -112.555119,
       44.704374
      ],
-     "text": "Waters beyond the pass run west",
+     "text": "Lewis crosses 12 Aug; the Corps, 26 Aug",
      "kind": "label"
     }
    ],
@@ -2983,7 +3056,7 @@
     {
      "name": "Shoshone",
      "wikidata": "Q26774",
-     "role": "Sacagawea's people"
+     "role": "Cameahwait's band; bartered horses"
     },
     {
      "name": "Sacagawea",
@@ -3364,7 +3437,7 @@
    "id": "lolo",
    "title": "Over the Bitterroots by the Lolo Trail",
    "time": "September 1805",
-   "narrative": "The Corps went north through the Bitterroot valley to Travelers' Rest, where they stopped from 9 to 11 September, then took the Lolo Trail over the Bitterroot Range. The trail, the old route of the Nez Perce between the Bitterroot valley and Weippe Prairie, was followed under the guidance of Old Toby of the Shoshone through early snow. Lolo Pass, at 1,595 metres, is its highest point. The crossing was made in snow, and the Corps came down on foot and then took to canoes on the Clearwater, the first of the river legs that would carry them to the sea.",
+   "narrative": "The Corps went north through the Bitterroot valley to Travelers' Rest, where they stopped from 9 to 11 September, then took the Lolo Trail over the Bitterroot Range. The trail, the old route of the Nez Perce between the Bitterroot valley and Weippe Prairie, was followed under the guidance of Old Toby of the Shoshone. Lolo Pass, at 1,595 metres, is its highest point. The crossing was made in snow, and the Corps came down on foot and then took to canoes on the Clearwater, the first of the river legs that would carry them to the sea.",
    "positions": {
     "corps": {
      "at": [
@@ -3425,7 +3498,7 @@
       -114.318351,
       46.275672
      ],
-     "text": "Snowbound crossing on foot",
+     "text": "Snowbound crossing; descent on foot",
      "kind": "event"
     }
    ],
@@ -3995,7 +4068,7 @@
     {
      "name": "William Clark",
      "wikidata": "Q355348",
-     "role": "mapped the river"
+     "role": "co-commander"
     }
    ],
    "features": {
@@ -4571,8 +4644,8 @@
        46.25
       ],
       [
-       -124.06221,
-       46.28869
+       -123.87,
+       46.18
       ],
       [
        -123.919213,
@@ -5116,8 +5189,8 @@
        46.25
       ],
       [
-       -124.0622,
-       46.2887
+       -123.87,
+       46.18
       ],
       [
        -123.8803,
@@ -5131,9 +5204,6 @@
     },
     "dismal-nitch": {
      "active": true
-    },
-    "cape-disappointment": {
-     "active": true
     }
    }
   },
@@ -5141,7 +5211,7 @@
    "id": "homeward",
    "title": "Homeward up the Columbia",
    "time": "23 March - June 1806",
-   "narrative": "On 23 March 1806, once the stormy weather had eased, the Corps left Fort Clatsop and began the journey home by canoe up the Columbia and then overland. Before leaving, Clark gave the Chinook a letter for the next ship's captain, the same Hill, who took it to Canton and had it forwarded, so that Jefferson received it before the explorers came back. At Camp Chopunnish on the north bank of the Clearwater in Idaho the men bought sixty-five horses, but snow still lay on the Bitterroots and blocked the crossing for weeks. On 11 April the Corps' dog Seaman was stolen and retrieved.",
+   "narrative": "On 23 March 1806, once the stormy weather had eased, the Corps left Fort Clatsop and began the journey home by canoe up the Columbia and then overland. Before leaving, Clark gave the Chinook a letter for the next ship's captain, the same Hill, who took it to Canton and had it forwarded, so that Jefferson received it before the explorers came back. At Camp Chopunnish on the north bank of the Clearwater in Idaho the men collected sixty-five horses, but snow still lay on the Bitterroots and prevented the crossing. On 11 April, while they waited for the snow to diminish, Lewis's dog Seaman was stolen and soon retrieved.",
    "positions": {
     "corps": {
      "at": [
@@ -5158,6 +5228,18 @@
       [
        -123.919213,
        46.151596
+      ],
+      [
+       -123.87,
+       46.18
+      ],
+      [
+       -123.76,
+       46.215
+      ],
+      [
+       -123.55,
+       46.25
       ],
       [
        -123.38,
@@ -5188,7 +5270,7 @@
        46.25698
       ]
      ],
-     "label": "65 horses bought",
+     "label": "65 horses collected",
      "conjectural": true
     }
    ],
@@ -5248,9 +5330,6 @@
     "dismal-nitch": {
      "state": null
     },
-    "cape-disappointment": {
-     "state": null
-    },
     "camp-chopunnish": {
      "active": true
     },
@@ -5260,6 +5339,18 @@
       [
        -123.8803,
        46.1336
+      ],
+      [
+       -123.87,
+       46.18
+      ],
+      [
+       -123.76,
+       46.215
+      ],
+      [
+       -123.55,
+       46.25
       ],
       [
        -123.38,
@@ -5349,7 +5440,7 @@
    "id": "split",
    "title": "The Corps divides at Travelers' Rest",
    "time": "30 June - 3 July 1806",
-   "narrative": "Back over the Lolo Trail the Corps reached Travelers' Rest again from 30 June to 3 July. Here Lewis and Clark parted, planning to explore more of the country before meeting at the junction of the Yellowstone and the Missouri. Lewis went north to the Marias River, to study the country, with a few men. Clark turned south, retracing the route through the mountains toward the Three Forks, to reach the Yellowstone River and follow it down. The two parties kept apart until they reunited in August.",
+   "narrative": "Back over the Lolo Trail the Corps stopped at Travelers' Rest again from 30 June to 3 July. Lewis had decided that the party would go home by two routes, to see as much of the territory as possible. On 3 July, before crossing the Continental Divide, it split into two parties so that Lewis could explore the Marias River, while Clark's party went to explore the Yellowstone River. The two parties stayed apart until August.",
    "positions": {
     "corps": {
      "at": [
@@ -5360,14 +5451,14 @@
     },
     "lewis": {
      "at": [
-      -111.217988,
-      47.50413
+      -114.001825,
+      46.76587
      ]
     },
     "clark": {
      "at": [
-      -111.590214,
-      45.91959
+      -114.159295,
+      46.71191
      ]
     }
    },
@@ -5398,66 +5489,6 @@
       ]
      ],
      "label": "over the Lolo Trail",
-     "conjectural": true
-    },
-    {
-     "unit": "lewis",
-     "type": "explore",
-     "path": [
-      [
-       -114.02807,
-       46.756876
-      ],
-      [
-       -113.2,
-       46.95
-      ],
-      [
-       -112.46,
-       47.03
-      ],
-      [
-       -111.217988,
-       47.50413
-      ]
-     ],
-     "label": "to the Great Falls",
-     "conjectural": true
-    },
-    {
-     "unit": "clark",
-     "type": "explore",
-     "path": [
-      [
-       -114.13305,
-       46.720904
-      ],
-      [
-       -114.15,
-       46.25
-      ],
-      [
-       -114.05,
-       46.0
-      ],
-      [
-       -113.95,
-       45.69
-      ],
-      [
-       -112.64,
-       45.22
-      ],
-      [
-       -112.3,
-       45.5
-      ],
-      [
-       -111.590214,
-       45.91959
-      ]
-     ],
-     "label": "south to the Three Forks",
      "conjectural": true
     }
    ],
@@ -5525,6 +5556,18 @@
       [
        -123.8803,
        46.1336
+      ],
+      [
+       -123.87,
+       46.18
+      ],
+      [
+       -123.76,
+       46.215
+      ],
+      [
+       -123.55,
+       46.25
       ],
       [
        -123.38,
@@ -5631,96 +5674,6 @@
        46.7389
       ]
      ]
-    },
-    "lewis-route": {
-     "active": true,
-     "line": [
-      [
-       -114.0806,
-       46.7389
-      ],
-      [
-       -113.6411,
-       46.8453
-      ],
-      [
-       -113.2,
-       46.95
-      ],
-      [
-       -112.8303,
-       46.9906
-      ],
-      [
-       -112.46,
-       47.03
-      ],
-      [
-       -112.0266,
-       47.1987
-      ],
-      [
-       -111.5903,
-       47.3657
-      ],
-      [
-       -111.1514,
-       47.5311
-      ]
-     ]
-    },
-    "clark-route": {
-     "active": true,
-     "line": [
-      [
-       -114.0806,
-       46.7389
-      ],
-      [
-       -114.1154,
-       46.4945
-      ],
-      [
-       -114.15,
-       46.25
-      ],
-      [
-       -114.05,
-       46.0
-      ],
-      [
-       -113.95,
-       45.69
-      ],
-      [
-       -113.5109,
-       45.535
-      ],
-      [
-       -113.0742,
-       45.3783
-      ],
-      [
-       -112.64,
-       45.22
-      ],
-      [
-       -112.4704,
-       45.3601
-      ],
-      [
-       -112.3,
-       45.5
-      ],
-      [
-       -111.927,
-       45.6969
-      ],
-      [
-       -111.5515,
-       45.8926
-      ]
-     ]
     }
    }
   },
@@ -5728,12 +5681,12 @@
    "id": "marias",
    "title": "Lewis on the Marias: the Two Medicine fight",
    "time": "July 1806",
-   "narrative": "Lewis took a small party to explore the Marias River. In the Blackfeet country his group of four met some Blackfeet men, and in the night the Blackfeet tried to take the white men's weapons. In the struggle the soldiers killed two Blackfeet men. Lewis, George Drouillard and the two Field brothers fled more than a hundred miles in a day before camping again. Meanwhile Clark came down to the Yellowstone and into Crow country, where half his horses vanished one night without a Crow ever being seen.",
+   "narrative": "Lewis's party crossed by what is now the Alice Creek Historic District to the Missouri at today's Great Falls, and Lewis went on to explore the Marias River. His group of four met some men of the Blackfeet nation; in the night the Blackfeet tried to steal their weapons, and in the struggle, on 27 July at what is now the Two Medicine Fight Site, the soldiers killed two Blackfeet men. It was the expedition's only violent encounter. Lewis, George Drouillard and the Field brothers fled more than a hundred miles in a day before they camped again. Meanwhile Sacagawea told Clark of a gap in the mountains ahead, today's Gibbons Pass, and on 13 July advised him to cross into the Yellowstone basin at what is now Bozeman Pass. In Crow territory half of Clark's horses disappeared one night, though not a single Crow had been seen.",
    "positions": {
     "lewis": {
      "at": [
-      -112.340717,
-      48.464027
+      -112.50736,
+      48.430697
      ],
      "state": "engaged"
     },
@@ -5750,8 +5703,20 @@
      "type": "explore",
      "path": [
       [
-       -111.217988,
-       47.50413
+       -114.001825,
+       46.76587
+      ],
+      [
+       -113.2,
+       46.95
+      ],
+      [
+       -112.46,
+       47.03
+      ],
+      [
+       -111.15139,
+       47.53111
       ],
       [
        -111.5,
@@ -5762,8 +5727,8 @@
        48.3
       ],
       [
-       -112.340717,
-       48.464027
+       -112.50736,
+       48.430697
       ]
      ],
      "label": "Blackfeet attempt to steal arms",
@@ -5774,8 +5739,32 @@
      "type": "explore",
      "path": [
       [
-       -111.590214,
-       45.91959
+       -114.159295,
+       46.71191
+      ],
+      [
+       -114.15,
+       46.25
+      ],
+      [
+       -114.05,
+       46.0
+      ],
+      [
+       -113.95,
+       45.69
+      ],
+      [
+       -112.64,
+       45.22
+      ],
+      [
+       -112.3,
+       45.5
+      ],
+      [
+       -111.55145,
+       45.89261
       ],
       [
        -111.0,
@@ -5790,17 +5779,17 @@
        45.744027
       ]
      ],
-     "label": "down the Yellowstone",
+     "label": "to the Yellowstone",
      "conjectural": true
     }
    ],
    "notes": [
     {
      "at": [
-      -111.214225,
-      48.994626
+      -111.381608,
+      48.961296
      ],
-     "text": "Two Blackfeet men killed in the struggle",
+     "text": "Two Blackfeet men killed, 27 July",
      "kind": "death"
     }
    ],
@@ -5835,7 +5824,7 @@
     {
      "name": "William Clark",
      "wikidata": "Q355348",
-     "role": "lost half his horses to theft"
+     "role": "lost half his horses"
     },
     {
      "name": "Corps of Discovery",
@@ -5852,6 +5841,7 @@
      "state": "contested"
     },
     "lewis-route": {
+     "active": true,
      "line": [
       [
        -114.0806,
@@ -5902,12 +5892,13 @@
        48.3
       ],
       [
-       -112.3,
-       48.5
+       -112.4667,
+       48.4667
       ]
      ]
     },
     "clark-route": {
+     "active": true,
      "line": [
       [
        -114.0806,
@@ -5997,7 +5988,7 @@
    "id": "reunion",
    "title": "The reunion at the Yellowstone's mouth",
    "time": "August 1806",
-   "narrative": "Lewis fled back to the Missouri and went down it; Clark followed the Yellowstone down to its mouth. The two parties came together about 11 August at the junction of the Yellowstone and the Missouri. In the reunion one of Clark's hunters, Pierre Cruzatte, took Lewis for an elk and shot him in the thigh. With the whole Corps together again, and the current in its favour, it was able to go home down the Missouri quickly.",
+   "narrative": "Lewis's party went back down the Missouri and Clark's down the Yellowstone, and the two stayed apart until they reached the confluence of the Yellowstone and the Missouri on 11 August. In August Pierre Cruzatte, a boatman blind in one eye, mistook Lewis for an elk and shot him in the thigh. Once together, the Corps was able to return home quickly by the Missouri.",
    "positions": {
     "lewis": {
      "at": [
@@ -6019,8 +6010,8 @@
      "type": "explore",
      "path": [
       [
-       -112.340717,
-       48.464027
+       -112.50736,
+       48.430697
       ],
       [
        -111.5,
@@ -6081,7 +6072,7 @@
     "end": {
      "year": 1806,
      "month": 8,
-     "day": 12
+     "day": 11
     }
    },
    "camera": {
@@ -6172,16 +6163,16 @@
        48.3
       ],
       [
-       -112.3,
-       48.5
+       -112.4667,
+       48.4667
       ],
       [
-       -112.0316,
-       48.334
+       -112.1425,
+       48.312
       ],
       [
-       -111.7649,
-       48.1673
+       -111.8203,
+       48.1565
       ],
       [
        -111.5,
@@ -6394,8 +6385,8 @@
   {
    "id": "st-louis",
    "title": "Home to St. Louis",
-   "time": "12 August - 23 September 1806",
-   "narrative": "The reunited Corps went down the Missouri and reached St. Louis on 23 September 1806, six months after leaving the Pacific. They had made contact with some two dozen Native American nations and brought back maps, journals, plant and animal specimens and the Mandan chief Sheheke, whom they took east to visit the president. Jefferson told Congress only briefly of the success after two months. The journey made the new territory known, gave the United States a claim to the Columbia country and opened the Missouri and Pacific to later trade and exploration.",
+   "time": "August - 23 September 1806",
+   "narrative": "The reunited Corps went down the Missouri and reached St. Louis on 23 September 1806, six months after the journey home began at Fort Clatsop. They had established relations with at least two dozen Native American nations and brought back maps, journals, plant, seed and mineral specimens and the Mandan chief Sheheke, whom they took east to visit the president. Jefferson told Congress only briefly of the success after two months. The journey helped establish the American presence in the new territory and beyond, and opened the door to further exploration, trade and scientific discovery.",
    "positions": {
     "lewis": {
      "state": "hidden"
@@ -6420,6 +6411,14 @@
        47.99
       ],
       [
+       -102.9,
+       47.65
+      ],
+      [
+       -101.8,
+       47.55
+      ],
+      [
        -101.28599,
        47.29611
       ],
@@ -6428,8 +6427,24 @@
        46.80833
       ],
       [
+       -100.7,
+       46.4
+      ],
+      [
+       -100.43,
+       45.54
+      ],
+      [
        -100.37382,
        44.35353
+      ],
+      [
+       -99.33,
+       43.81
+      ],
+      [
+       -97.39,
+       42.87
       ],
       [
        -96.40588,
@@ -6440,16 +6455,36 @@
        41.25875
       ],
       [
+       -94.85,
+       39.77
+      ],
+      [
        -94.57814,
        39.1001
+      ],
+      [
+       -92.74,
+       38.97
       ],
       [
        -92.17,
        38.57
       ],
       [
+       -91.44,
+       38.71
+      ],
+      [
        -90.51167,
        38.78861
+      ],
+      [
+       -90.3,
+       38.82
+      ],
+      [
+       -90.12,
+       38.83
       ],
       [
        -90.164905,
@@ -6473,7 +6508,7 @@
    "date": {
     "year": 1806,
     "month": 8,
-    "day": 12,
+    "day": 11,
     "end": {
      "year": 1806,
      "month": 9,
@@ -6491,7 +6526,7 @@
     {
      "name": "United States",
      "wikidata": "Q30",
-     "role": "claimed the Columbia country",
+     "role": "its presence in the West established",
      "show": true
     },
     {
@@ -6527,6 +6562,18 @@
       [
        -123.8803,
        46.1336
+      ],
+      [
+       -123.87,
+       46.18
+      ],
+      [
+       -123.76,
+       46.215
+      ],
+      [
+       -123.55,
+       46.25
       ],
       [
        -123.38,
@@ -6642,24 +6689,32 @@
        47.99
       ],
       [
-       -103.5759,
-       47.879
+       -103.6583,
+       47.8779
       ],
       [
-       -103.1139,
-       47.766
+       -103.2783,
+       47.7646
       ],
       [
-       -102.6538,
-       47.6513
+       -102.9,
+       47.65
       ],
       [
-       -102.1958,
-       47.5347
+       -102.5329,
+       47.6178
       ],
       [
-       -101.7399,
-       47.4163
+       -102.1662,
+       47.5845
+      ],
+      [
+       -101.8,
+       47.55
+      ],
+      [
+       -101.5424,
+       47.4233
       ],
       [
        -101.286,
@@ -6674,68 +6729,80 @@
        46.8083
       ],
       [
-       -100.7229,
-       46.4577
+       -100.7417,
+       46.6042
       ],
       [
-       -100.6629,
-       46.1071
+       -100.7,
+       46.4
       ],
       [
-       -100.6037,
-       45.7565
+       -100.6091,
+       46.1134
       ],
       [
-       -100.5451,
-       45.4058
+       -100.5191,
+       45.8267
       ],
       [
-       -100.4873,
-       45.055
+       -100.43,
+       45.54
       ],
       [
-       -100.4302,
-       44.7043
+       -100.4157,
+       45.2434
+      ],
+      [
+       -100.4016,
+       44.9468
+      ],
+      [
+       -100.3876,
+       44.6502
       ],
       [
        -100.3738,
        44.3535
       ],
       [
-       -99.966,
-       44.1741
+       -100.0237,
+       44.1734
       ],
       [
-       -99.5606,
-       43.9933
+       -99.6758,
+       43.9922
       ],
       [
-       -99.1578,
-       43.811
+       -99.33,
+       43.81
       ],
       [
-       -98.7574,
-       43.6273
+       -98.9372,
+       43.6246
       ],
       [
-       -98.3594,
-       43.4423
+       -98.5468,
+       43.4379
       ],
       [
-       -97.9639,
-       43.2558
+       -98.1588,
+       43.2499
       ],
       [
-       -97.5708,
-       43.068
+       -97.7732,
+       43.0606
       ],
       [
-       -97.1801,
-       42.8789
+       -97.39,
+       42.87
       ],
       [
-       -96.7918,
-       42.6884
+       -97.0606,
+       42.7465
+      ],
+      [
+       -96.7326,
+       42.6221
       ],
       [
        -96.4059,
@@ -6758,72 +6825,84 @@
        41.2587
       ],
       [
-       -95.7387,
-       40.9514
+       -95.7168,
+       40.9618
       ],
       [
-       -95.5408,
-       40.6436
+       -95.4972,
+       40.6645
       ],
       [
-       -95.3448,
-       40.3356
+       -95.2796,
+       40.3667
       ],
       [
-       -95.1505,
-       40.0272
+       -95.0638,
+       40.0686
       ],
       [
-       -94.958,
-       39.7185
+       -94.85,
+       39.77
       ],
       [
-       -94.7672,
-       39.4094
+       -94.7134,
+       39.4351
       ],
       [
        -94.5781,
        39.1001
       ],
       [
-       -94.1743,
-       39.0152
+       -94.118,
+       39.0703
       ],
       [
-       -93.7715,
-       38.9289
+       -93.6582,
+       39.0387
       ],
       [
-       -93.3696,
-       38.8412
+       -93.1989,
+       39.0052
       ],
       [
-       -92.9687,
-       38.7522
+       -92.74,
+       38.97
       ],
       [
-       -92.5688,
-       38.6618
+       -92.4542,
+       38.7703
       ],
       [
        -92.17,
        38.57
       ],
       [
-       -91.7564,
-       38.6268
+       -91.8054,
+       38.6406
       ],
       [
-       -91.3421,
-       38.6822
+       -91.44,
+       38.71
       ],
       [
-       -90.9272,
-       38.7362
+       -91.1308,
+       38.737
+      ],
+      [
+       -90.8213,
+       38.7632
       ],
       [
        -90.5117,
        38.7886
+      ],
+      [
+       -90.3,
+       38.82
+      ],
+      [
+       -90.12,
+       38.83
       ],
       [
        -90.1994,

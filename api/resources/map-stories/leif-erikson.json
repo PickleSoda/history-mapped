@@ -6,8 +6,8 @@
   "name": "Leif Erikson",
   "wikidata": "Q42838"
  },
- "title": "Leif Erikson's voyage to Vinland, 1000-1003",
- "date_label": "1000-1003",
+ "title": "Leif Erikson's voyage to Vinland, c. 1000",
+ "date_label": "c. 1000",
  "year": 1000,
  "period": {
   "start": {
@@ -26,9 +26,9 @@
   ],
   "zoom": 2.8
  },
- "intro": "Around the year 1000 a Greenland chief's son named Leif Erikson sailed west from the Norse colony his father had\n        founded and reached the American coast, five centuries before Columbus. The two sagas that tell the story were written\n        down around 1200 and disagree on its shape: in one he finds the land by being blown off course on the way from Norway,\n        in the other he deliberately retraces the route of the trader Bjarni Herjolfsson, touching Helluland, Markland and a\n        wooded, grape-bearing country he calls Vinland. Archaeology at L'Anse aux Meadows in Newfoundland confirms a Norse\n        presence there around 1000. This map follows the second account and shows the Norway passage as an alternative.",
- "outcome": "Leif wintered in Vinland, returned to Greenland the next spring and became its chief. The sagas record no further\n        voyage by him, and Norse contact with the continent remained small and short-lived.",
- "uncertainty": "Every sailing line and the area called Vinland are reconstructed; the sagas give directions and day counts,\n        not coordinates. Helluland (Baffin Island or northern Labrador), Markland (near Cape Porcupine) and the Belle Isle and\n        Cape Bauld identifications are tentative, and L'Anse aux Meadows may be one base rather than Leifsbudir itself. The two\n        sagas conflict on whether Leif was blown off course from Norway or sought the land on purpose; the Norway leg is drawn as\n        an alternative. Whether Tyrker, Freydis or the missionary errand are historical is debated. Timing within the years is approximate.",
+ "intro": "Around the year 1000 a Greenland chief's son named Leif Erikson sailed west from the Norse colony his father had\n        founded and reached the American coast, five centuries before Columbus. The two sagas that tell the story are thought to\n        have been written around 1200 and disagree on its shape: in one he finds the land by being blown off course on the way\n        from Norway, in the other he deliberately retraces the route of the trader Bjarni Herjolfsson, touching Helluland,\n        Markland and a wooded, grape-bearing country he calls Vinland. Archaeology at L'Anse aux Meadows in Newfoundland\n        confirms a Norse presence there around 1000. This story follows the second account and gives the Norway version as an\n        alternative.",
+ "outcome": "Leif wintered in Vinland, returned to Greenland the next spring and became its paramount chief after his\n        father's death. He never went back. No permanent Norse settlement followed, though sporadic voyages, at least to\n        Markland for timber and trade, possibly went on for centuries.",
+ "uncertainty": "Every sailing line and the landfall area are reconstructed; the sagas give directions and day counts, not\n        coordinates. Helluland is generally taken to include Baffin Island (northern Labrador is the other suggestion) and\n        Markland at least southern Labrador; Cape Porcupine, Belle Isle and Cape Bauld are tentative identifications. L'Anse aux\n        Meadows has been suggested as Leifsbudir, but Hóp and Straumfjörð have also been matched to it; Stuart C. Brown called\n        Helge Ingstad's case for Leifsbudir \"wholly unconvincing\", and Erik Wahlgren argued that the site cannot be Vinland and\n        guessed that Leif camped at Passamaquoddy Bay. Later archaeological evidence suggests Vinland may have been the areas\n        around the Gulf of St. Lawrence, with L'Anse aux Meadows a ship-repair station and waypoint. The two sagas conflict on\n        whether Leif was blown off course from Norway or sought the land on purpose. Whether Tyrker, Freydís or the missionary\n        errand are historical is debated. The sagas are dated to around 1200 or to the 13th century; the voyage is placed around\n        1000. Accounts of Erik the Red's death differ: the winter after Leif's return, shortly after 1000; an epidemic that\n        killed many colonists in the winter after Leif set out; or an epidemic brought by immigrants who arrived in 1002.",
  "legend": [
   {
    "swatch": "#1d4ed8",
@@ -37,7 +37,7 @@
   },
   {
    "swatch": "#16a34a",
-   "label": "Vinland area (conjectural)",
+   "label": "Landfall area (conjectural)",
    "style": "fill"
   }
  ],
@@ -50,6 +50,26 @@
   {
    "title": "L'Anse aux Meadows — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/L%27Anse_aux_Meadows",
+   "kind": "web"
+  },
+  {
+   "title": "Vinland — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Vinland",
+   "kind": "web"
+  },
+  {
+   "title": "Erik the Red — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Erik_the_Red",
+   "kind": "web"
+  },
+  {
+   "title": "Norse settlements in Greenland — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Norse_settlements_in_Greenland",
+   "kind": "web"
+  },
+  {
+   "title": "Olaf Tryggvason — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Olaf_Tryggvason",
    "kind": "web"
   }
  ],
@@ -83,7 +103,8 @@
    ],
    "active": false,
    "entity": {
-    "name": "Trondheim"
+    "name": "Trondheim",
+    "wikidata": "Q25804"
    }
   },
   {
@@ -145,38 +166,58 @@
    "active": false
   },
   {
-   "id": "route",
+   "id": "passage",
    "kind": "route",
    "route_kind": "voyage",
-   "label": "Leif's outward voyage (reconstructed)",
+   "label": "Passage from Norway, alternative account (reconstructed)",
    "line": [
     [
      10.395,
      63.43
     ],
     [
-     8.4259,
-     63.3475
+     10.1,
+     63.48
     ],
     [
-     6.4699,
-     63.2379
+     9.85,
+     63.57
     ],
     [
-     4.5305,
-     63.1018
+     9.65,
+     63.68
     ],
     [
-     2.6109,
-     62.9394
+     9.3,
+     63.82
     ],
     [
-     0.7141,
-     62.7513
+     8.5,
+     64.05
     ],
     [
-     -1.157,
-     62.538
+     6.7755,
+     63.8582
+    ],
+    [
+     5.0756,
+     63.6461
+    ],
+    [
+     3.4021,
+     63.4143
+    ],
+    [
+     1.7566,
+     63.1632
+    ],
+    [
+     0.1403,
+     62.8934
+    ],
+    [
+     -1.4455,
+     62.6055
     ],
     [
      -3.0,
@@ -275,40 +316,94 @@
      59.3
     ],
     [
-     -43.3854,
-     59.6575
+     -42.9978,
+     59.3788
     ],
     [
-     -44.8,
-     60.0
+     -44.0,
+     59.45
     ],
     [
-     -45.1516,
-     60.5785
+     -45.1414,
+     59.705
     ],
+    [
+     -46.3,
+     59.95
+    ],
+    [
+     -47.2,
+     60.5
+    ],
+    [
+     -46.5,
+     60.72
+    ],
+    [
+     -46.1,
+     60.88
+    ],
+    [
+     -45.85,
+     61.0
+    ],
+    [
+     -45.62,
+     61.1
+    ],
+    [
+     -45.516,
+     61.156
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Leif's outward voyage (reconstructed)",
+   "line": [
     [
      -45.516,
      61.156
     ],
     [
-     -47.0164,
-     60.9862
+     -45.62,
+     61.1
+    ],
+    [
+     -45.85,
+     61.0
+    ],
+    [
+     -46.1,
+     60.88
+    ],
+    [
+     -46.5,
+     60.72
+    ],
+    [
+     -47.2,
+     60.5
     ],
     [
      -48.5,
-     60.8
+     60.2
     ],
     [
-     -49.8185,
-     61.2454
+     -49.8001,
+     60.7954
     ],
     [
-     -51.1743,
-     61.6776
+     -51.1489,
+     61.3777
     ],
     [
-     -52.568,
-     62.096
+     -52.5482,
+     61.9462
     ],
     [
      -54.0,
@@ -407,19 +502,23 @@
      54.2
     ],
     [
-     -55.3887,
-     53.4015
+     -55.5925,
+     53.4007
     ],
     [
-     -54.8,
+     -55.2,
      52.6
     ],
     [
-     -54.9,
+     -55.3,
+     52.06
+    ],
+    [
+     -55.48,
      51.9
     ],
     [
-     -55.3,
+     -55.38,
      51.7
     ]
    ],
@@ -433,16 +532,24 @@
    "label": "Return voyage (reconstructed)",
    "line": [
     [
+     -55.531,
+     51.595
+    ],
+    [
+     -55.45,
+     51.69
+    ],
+    [
      -55.3,
-     51.7
+     51.73
     ],
     [
-     -54.3849,
-     52.1406
+     -54.3845,
+     52.1606
     ],
     [
-     -53.4517,
-     52.5741
+     -53.4513,
+     52.5841
     ],
     [
      -52.5,
@@ -473,28 +580,36 @@
      57.0
     ],
     [
-     -47.6724,
-     57.6588
+     -48.1989,
+     57.8762
     ],
     [
-     -46.8143,
-     58.3119
+     -47.8827,
+     58.7516
     ],
     [
-     -45.9241,
-     58.9591
+     -47.5503,
+     59.6263
     ],
     [
-     -45.0,
-     59.6
+     -47.2,
+     60.5
     ],
     [
-     -44.8,
-     60.0
+     -46.5,
+     60.72
     ],
     [
-     -45.1516,
-     60.5785
+     -46.1,
+     60.88
+    ],
+    [
+     -45.85,
+     61.0
+    ],
+    [
+     -45.62,
+     61.1
     ],
     [
      -45.516,
@@ -508,51 +623,47 @@
    "id": "vinland",
    "kind": "region",
    "region_kind": "extent",
-   "label": "Vinland (conjectural area)",
+   "label": "Leif's landfall area (conjectural)",
    "area": [
     [
-     -55.2788,
-     51.3756
+     -55.2986,
+     51.522
     ],
     [
-     -55.43,
-     51.3326
+     -55.5218,
+     51.3592
     ],
     [
-     -55.6768,
-     51.341
+     -55.6686,
+     51.3385
     ],
     [
-     -55.8766,
-     51.4321
+     -55.8092,
+     51.3721
     ],
     [
-     -55.9642,
-     51.5765
+     -55.8965,
+     51.4487
     ],
     [
-     -55.7302,
-     52.0642
+     -55.8828,
+     51.5723
     ],
     [
-     -55.6159,
-     52.1446
+     -55.7017,
+     51.7174
     ],
     [
-     -55.3729,
-     52.1994
+     -55.613,
+     51.7487
     ],
     [
-     -55.0522,
-     52.128
+     -55.4135,
+     51.7395
     ],
     [
-     -54.9126,
-     51.9372
-    ],
-    [
-     -55.0246,
-     51.5433
+     -55.2833,
+     51.6455
     ]
    ],
    "active": false,
@@ -563,16 +674,8 @@
   {
    "id": "norway",
    "title": "At the court of Olaf",
-   "time": "Early 1000",
-   "narrative": "One saga has Leif at the Norwegian court of King Olaf Tryggvason, where he took the new faith and was sent to bring it to Greenland. On that way home a storm drove him off course to an unknown shore. This version is the Saga of Erik the Red; the other main source tells it differently, and some scholars doubt the missionary commission altogether. The line from Trondheim to Greenland is drawn only as the usual passage.",
-   "positions": {
-    "leif": {
-     "at": [
-      10.395,
-      63.43
-     ]
-    }
-   },
+   "time": "995-1000",
+   "narrative": "One saga has Leif at the Norwegian court of King Olaf Tryggvason, where he took the new faith and was sent to bring it to Greenland. On that way home a storm drove him off course to an unknown shore. This version is the Saga of Erik the Red; the Saga of the Greenlanders tells it differently, and Leif's missionary commission may itself be fictional. A version of Olaf Tryggvason's Saga in Flateyjarbók makes no mention of his being blown off course: after he reached Greenland, the whole country was converted, his father included.",
    "notes": [
     {
      "at": [
@@ -614,13 +717,16 @@
    "features": {
     "trondheim": {
      "active": true
+    },
+    "passage": {
+     "active": true
     }
    }
   },
   {
    "id": "greenland",
    "title": "Home in the Eastern Settlement",
-   "time": "Summer 1000",
+   "time": "c. 1000",
    "narrative": "Leif grew up at his father's estate of Brattahlid in the Eastern Settlement, the colony Erik the Red had founded in Greenland. In the Saga of the Greenlanders he buys the ship of Bjarni Herjolfsson, who had sighted unknown coasts years before, and gathers thirty-five men. Erik was meant to go too but fell from his horse on the way to the ship, which was read as a bad omen, so Leif sailed without him.",
    "positions": {
     "leif": {
@@ -630,43 +736,6 @@
      ]
     }
    },
-   "moves": [
-    {
-     "unit": "leif",
-     "type": "sail",
-     "path": [
-      [
-       10.395,
-       63.43
-      ],
-      [
-       -3.0,
-       62.3
-      ],
-      [
-       -20.0,
-       62.2
-      ],
-      [
-       -35.0,
-       60.6
-      ],
-      [
-       -42.0,
-       59.3
-      ],
-      [
-       -44.8,
-       60.0
-      ],
-      [
-       -45.516,
-       61.156
-      ]
-     ],
-     "conjectural": true
-    }
-   ],
    "date": {
     "year": 1000,
     "month": 6,
@@ -677,10 +746,10 @@
    },
    "camera": {
     "center": [
-     -35.0,
+     -45.5,
      61.0
     ],
-    "zoom": 3.4
+    "zoom": 5.0
    },
    "entities": [
     {
@@ -706,153 +775,11 @@
     }
    ],
    "features": {
-    "route": {
-     "active": true,
-     "line": [
-      [
-       10.395,
-       63.43
-      ],
-      [
-       8.4259,
-       63.3475
-      ],
-      [
-       6.4699,
-       63.2379
-      ],
-      [
-       4.5305,
-       63.1018
-      ],
-      [
-       2.6109,
-       62.9394
-      ],
-      [
-       0.7141,
-       62.7513
-      ],
-      [
-       -1.157,
-       62.538
-      ],
-      [
-       -3.0,
-       62.3
-      ],
-      [
-       -4.8794,
-       62.3914
-      ],
-      [
-       -6.7687,
-       62.4574
-      ],
-      [
-       -8.6647,
-       62.4977
-      ],
-      [
-       -10.5642,
-       62.5123
-      ],
-      [
-       -12.4639,
-       62.5011
-      ],
-      [
-       -14.3605,
-       62.4641
-      ],
-      [
-       -16.2509,
-       62.4015
-      ],
-      [
-       -18.1317,
-       62.3134
-      ],
-      [
-       -20.0,
-       62.2
-      ],
-      [
-       -21.7338,
-       62.1054
-      ],
-      [
-       -23.4557,
-       61.9892
-      ],
-      [
-       -25.1632,
-       61.8517
-      ],
-      [
-       -26.8544,
-       61.6933
-      ],
-      [
-       -28.5272,
-       61.5142
-      ],
-      [
-       -30.1797,
-       61.3149
-      ],
-      [
-       -31.8103,
-       61.0958
-      ],
-      [
-       -33.4175,
-       60.8573
-      ],
-      [
-       -35.0,
-       60.6
-      ],
-      [
-       -36.4433,
-       60.37
-      ],
-      [
-       -37.8656,
-       60.1247
-      ],
-      [
-       -39.2663,
-       59.8643
-      ],
-      [
-       -40.6446,
-       59.5893
-      ],
-      [
-       -42.0,
-       59.3
-      ],
-      [
-       -43.3854,
-       59.6575
-      ],
-      [
-       -44.8,
-       60.0
-      ],
-      [
-       -45.1516,
-       60.5785
-      ],
-      [
-       -45.516,
-       61.156
-      ]
-     ]
+    "passage": {
+     "active": false
     },
     "trondheim": {
-     "active": true
+     "active": false
     },
     "brattahlid": {
      "active": true
@@ -862,8 +789,8 @@
   {
    "id": "helluland",
    "title": "Flat-Rock Land",
-   "time": "Summer 1000",
-   "narrative": "Following Bjarni's course in reverse, Leif crossed the open sea to a coast of bare rock and ice that he named Helluland, Flat-Rock Land. He went ashore, found no grass, and judged the country of little use. Which coast this was is unsettled: southern Baffin Island is the usual guess, northern Labrador the other. The marker below is a stand-in for that uncertainty, not a surveyed landing.",
+   "time": "c. 1000",
+   "narrative": "Following Bjarni's course in reverse, Leif landed first on a rocky and desolate coast that he named Helluland, Flat-Rock Land. Which coast this was is unsettled: Helluland is generally taken to include Baffin Island, and northern Labrador has also been suggested.",
    "positions": {
     "leif": {
      "at": [
@@ -882,8 +809,28 @@
        61.156
       ],
       [
+       -45.62,
+       61.1
+      ],
+      [
+       -45.85,
+       61.0
+      ],
+      [
+       -46.1,
+       60.88
+      ],
+      [
+       -46.5,
+       60.72
+      ],
+      [
+       -47.2,
+       60.5
+      ],
+      [
        -48.5,
-       60.8
+       60.2
       ],
       [
        -54.0,
@@ -925,166 +872,47 @@
    ],
    "features": {
     "route": {
+     "active": true,
      "line": [
-      [
-       10.395,
-       63.43
-      ],
-      [
-       8.4259,
-       63.3475
-      ],
-      [
-       6.4699,
-       63.2379
-      ],
-      [
-       4.5305,
-       63.1018
-      ],
-      [
-       2.6109,
-       62.9394
-      ],
-      [
-       0.7141,
-       62.7513
-      ],
-      [
-       -1.157,
-       62.538
-      ],
-      [
-       -3.0,
-       62.3
-      ],
-      [
-       -4.8794,
-       62.3914
-      ],
-      [
-       -6.7687,
-       62.4574
-      ],
-      [
-       -8.6647,
-       62.4977
-      ],
-      [
-       -10.5642,
-       62.5123
-      ],
-      [
-       -12.4639,
-       62.5011
-      ],
-      [
-       -14.3605,
-       62.4641
-      ],
-      [
-       -16.2509,
-       62.4015
-      ],
-      [
-       -18.1317,
-       62.3134
-      ],
-      [
-       -20.0,
-       62.2
-      ],
-      [
-       -21.7338,
-       62.1054
-      ],
-      [
-       -23.4557,
-       61.9892
-      ],
-      [
-       -25.1632,
-       61.8517
-      ],
-      [
-       -26.8544,
-       61.6933
-      ],
-      [
-       -28.5272,
-       61.5142
-      ],
-      [
-       -30.1797,
-       61.3149
-      ],
-      [
-       -31.8103,
-       61.0958
-      ],
-      [
-       -33.4175,
-       60.8573
-      ],
-      [
-       -35.0,
-       60.6
-      ],
-      [
-       -36.4433,
-       60.37
-      ],
-      [
-       -37.8656,
-       60.1247
-      ],
-      [
-       -39.2663,
-       59.8643
-      ],
-      [
-       -40.6446,
-       59.5893
-      ],
-      [
-       -42.0,
-       59.3
-      ],
-      [
-       -43.3854,
-       59.6575
-      ],
-      [
-       -44.8,
-       60.0
-      ],
-      [
-       -45.1516,
-       60.5785
-      ],
       [
        -45.516,
        61.156
       ],
       [
-       -47.0164,
-       60.9862
+       -45.62,
+       61.1
+      ],
+      [
+       -45.85,
+       61.0
+      ],
+      [
+       -46.1,
+       60.88
+      ],
+      [
+       -46.5,
+       60.72
+      ],
+      [
+       -47.2,
+       60.5
       ],
       [
        -48.5,
-       60.8
+       60.2
       ],
       [
-       -49.8185,
-       61.2454
+       -49.8001,
+       60.7954
       ],
       [
-       -51.1743,
-       61.6776
+       -51.1489,
+       61.3777
       ],
       [
-       -52.568,
-       62.096
+       -52.5482,
+       61.9462
       ],
       [
        -54.0,
@@ -1128,8 +956,8 @@
   {
    "id": "markland",
    "title": "Forest Land",
-   "time": "Late summer 1000",
-   "narrative": "Turning south, the ship made a second landfall on a low, wooded coast with white sand beaches. Leif called it Markland, Forest Land. The saga stresses the timber, a resource Greenland lacked, but he did not stay. The usual reading places it on the Labrador coast near Cape Porcupine, though the sagas give no bearings that would let anyone fix it more tightly.",
+   "time": "c. 1000",
+   "narrative": "Sailing on, Leif made a second landfall in a forested country he named Markland, Forest Land. Wood was scarce in Greenland, and Greenlanders may have gone on fetching timber from Markland for centuries. Markland is generally taken to cover at least the southern part of Labrador; one suggestion puts this landing near Cape Porcupine.",
    "positions": {
     "leif": {
      "at": [
@@ -1189,164 +1017,44 @@
     "route": {
      "line": [
       [
-       10.395,
-       63.43
-      ],
-      [
-       8.4259,
-       63.3475
-      ],
-      [
-       6.4699,
-       63.2379
-      ],
-      [
-       4.5305,
-       63.1018
-      ],
-      [
-       2.6109,
-       62.9394
-      ],
-      [
-       0.7141,
-       62.7513
-      ],
-      [
-       -1.157,
-       62.538
-      ],
-      [
-       -3.0,
-       62.3
-      ],
-      [
-       -4.8794,
-       62.3914
-      ],
-      [
-       -6.7687,
-       62.4574
-      ],
-      [
-       -8.6647,
-       62.4977
-      ],
-      [
-       -10.5642,
-       62.5123
-      ],
-      [
-       -12.4639,
-       62.5011
-      ],
-      [
-       -14.3605,
-       62.4641
-      ],
-      [
-       -16.2509,
-       62.4015
-      ],
-      [
-       -18.1317,
-       62.3134
-      ],
-      [
-       -20.0,
-       62.2
-      ],
-      [
-       -21.7338,
-       62.1054
-      ],
-      [
-       -23.4557,
-       61.9892
-      ],
-      [
-       -25.1632,
-       61.8517
-      ],
-      [
-       -26.8544,
-       61.6933
-      ],
-      [
-       -28.5272,
-       61.5142
-      ],
-      [
-       -30.1797,
-       61.3149
-      ],
-      [
-       -31.8103,
-       61.0958
-      ],
-      [
-       -33.4175,
-       60.8573
-      ],
-      [
-       -35.0,
-       60.6
-      ],
-      [
-       -36.4433,
-       60.37
-      ],
-      [
-       -37.8656,
-       60.1247
-      ],
-      [
-       -39.2663,
-       59.8643
-      ],
-      [
-       -40.6446,
-       59.5893
-      ],
-      [
-       -42.0,
-       59.3
-      ],
-      [
-       -43.3854,
-       59.6575
-      ],
-      [
-       -44.8,
-       60.0
-      ],
-      [
-       -45.1516,
-       60.5785
-      ],
-      [
        -45.516,
        61.156
       ],
       [
-       -47.0164,
-       60.9862
+       -45.62,
+       61.1
+      ],
+      [
+       -45.85,
+       61.0
+      ],
+      [
+       -46.1,
+       60.88
+      ],
+      [
+       -46.5,
+       60.72
+      ],
+      [
+       -47.2,
+       60.5
       ],
       [
        -48.5,
-       60.8
+       60.2
       ],
       [
-       -49.8185,
-       61.2454
+       -49.8001,
+       60.7954
       ],
       [
-       -51.1743,
-       61.6776
+       -51.1489,
+       61.3777
       ],
       [
-       -52.568,
-       62.096
+       -52.5482,
+       61.9462
       ],
       [
        -54.0,
@@ -1457,12 +1165,12 @@
   {
    "id": "belle-isle",
    "title": "Island and cape",
-   "time": "September 1000",
-   "narrative": "After two more days at sea with a north-east wind, the crew reached an island lying north of the mainland. They landed, drank the dew from the grass and found it sweet. Then they sailed into the sound between the island and a cape that stretched north from the mainland, and steered west around it. The article's tentative matches are Belle Isle and Cape Bauld, at the mouth of the Strait of Belle Isle.",
+   "time": "c. 1000",
+   "narrative": "After two more days at sea, Leif landed on an island to the north. He then returned to the mainland, passing a cape on its north side, and sailed on to the west of it. The island may be Belle Isle and the cape Cape Bauld.",
    "positions": {
     "leif": {
      "at": [
-      -55.3,
+      -55.38,
       51.7
      ]
     }
@@ -1477,15 +1185,19 @@
        54.2
       ],
       [
-       -54.8,
+       -55.2,
        52.6
       ],
       [
-       -54.9,
+       -55.3,
+       52.06
+      ],
+      [
+       -55.48,
        51.9
       ],
       [
-       -55.3,
+       -55.38,
        51.7
       ]
      ],
@@ -1518,164 +1230,44 @@
     "route": {
      "line": [
       [
-       10.395,
-       63.43
-      ],
-      [
-       8.4259,
-       63.3475
-      ],
-      [
-       6.4699,
-       63.2379
-      ],
-      [
-       4.5305,
-       63.1018
-      ],
-      [
-       2.6109,
-       62.9394
-      ],
-      [
-       0.7141,
-       62.7513
-      ],
-      [
-       -1.157,
-       62.538
-      ],
-      [
-       -3.0,
-       62.3
-      ],
-      [
-       -4.8794,
-       62.3914
-      ],
-      [
-       -6.7687,
-       62.4574
-      ],
-      [
-       -8.6647,
-       62.4977
-      ],
-      [
-       -10.5642,
-       62.5123
-      ],
-      [
-       -12.4639,
-       62.5011
-      ],
-      [
-       -14.3605,
-       62.4641
-      ],
-      [
-       -16.2509,
-       62.4015
-      ],
-      [
-       -18.1317,
-       62.3134
-      ],
-      [
-       -20.0,
-       62.2
-      ],
-      [
-       -21.7338,
-       62.1054
-      ],
-      [
-       -23.4557,
-       61.9892
-      ],
-      [
-       -25.1632,
-       61.8517
-      ],
-      [
-       -26.8544,
-       61.6933
-      ],
-      [
-       -28.5272,
-       61.5142
-      ],
-      [
-       -30.1797,
-       61.3149
-      ],
-      [
-       -31.8103,
-       61.0958
-      ],
-      [
-       -33.4175,
-       60.8573
-      ],
-      [
-       -35.0,
-       60.6
-      ],
-      [
-       -36.4433,
-       60.37
-      ],
-      [
-       -37.8656,
-       60.1247
-      ],
-      [
-       -39.2663,
-       59.8643
-      ],
-      [
-       -40.6446,
-       59.5893
-      ],
-      [
-       -42.0,
-       59.3
-      ],
-      [
-       -43.3854,
-       59.6575
-      ],
-      [
-       -44.8,
-       60.0
-      ],
-      [
-       -45.1516,
-       60.5785
-      ],
-      [
        -45.516,
        61.156
       ],
       [
-       -47.0164,
-       60.9862
+       -45.62,
+       61.1
+      ],
+      [
+       -45.85,
+       61.0
+      ],
+      [
+       -46.1,
+       60.88
+      ],
+      [
+       -46.5,
+       60.72
+      ],
+      [
+       -47.2,
+       60.5
       ],
       [
        -48.5,
-       60.8
+       60.2
       ],
       [
-       -49.8185,
-       61.2454
+       -49.8001,
+       60.7954
       ],
       [
-       -51.1743,
-       61.6776
+       -51.1489,
+       61.3777
       ],
       [
-       -52.568,
-       62.096
+       -52.5482,
+       61.9462
       ],
       [
        -54.0,
@@ -1774,19 +1366,23 @@
        54.2
       ],
       [
-       -55.3887,
-       53.4015
+       -55.5925,
+       53.4007
       ],
       [
-       -54.8,
+       -55.2,
        52.6
       ],
       [
-       -54.9,
+       -55.3,
+       52.06
+      ],
+      [
+       -55.48,
        51.9
       ],
       [
-       -55.3,
+       -55.38,
        51.7
       ]
      ]
@@ -1802,8 +1398,8 @@
   {
    "id": "landfall",
    "title": "Leif's Booths",
-   "time": "Autumn 1000",
-   "narrative": "Where a river came down from a lake into the sea, the crew beached the ship, carried their sleeping skins ashore and decided to winter, since the land was mild and the water full of salmon. They built large houses, later remembered by Greenlanders as Leifsbudir, Leif's Booths. The Norse site at L'Anse aux Meadows on Newfoundland, dated to about 990 to 1050, is the leading candidate, perhaps one base among several.",
+   "time": "Autumn, c. 1000",
+   "narrative": "West of the cape they landed in a verdant country with a mild climate and plenty of salmon. As winter approached, Leif decided to camp there, and the crew built a small settlement that later visitors from Greenland called Leifsbudir, Leif's Booths. The Norse site at L'Anse aux Meadows on Newfoundland, carbon-dated to 990-1050 with tree-ring evidence of Norse activity in 1021, has been suggested as Leifsbudir; it may also have been a ship-repair station and waypoint within a wider Vinland.",
    "positions": {
     "leif": {
      "at": [
@@ -1818,7 +1414,7 @@
      "type": "sail",
      "path": [
       [
-       -55.3,
+       -55.38,
        51.7
       ],
       [
@@ -1852,7 +1448,7 @@
     {
      "name": "L'Anse aux Meadows",
      "wikidata": "Q189113",
-     "role": "likely site",
+     "role": "possible site",
      "show": false
     },
     {
@@ -1865,164 +1461,44 @@
     "route": {
      "line": [
       [
-       10.395,
-       63.43
-      ],
-      [
-       8.4259,
-       63.3475
-      ],
-      [
-       6.4699,
-       63.2379
-      ],
-      [
-       4.5305,
-       63.1018
-      ],
-      [
-       2.6109,
-       62.9394
-      ],
-      [
-       0.7141,
-       62.7513
-      ],
-      [
-       -1.157,
-       62.538
-      ],
-      [
-       -3.0,
-       62.3
-      ],
-      [
-       -4.8794,
-       62.3914
-      ],
-      [
-       -6.7687,
-       62.4574
-      ],
-      [
-       -8.6647,
-       62.4977
-      ],
-      [
-       -10.5642,
-       62.5123
-      ],
-      [
-       -12.4639,
-       62.5011
-      ],
-      [
-       -14.3605,
-       62.4641
-      ],
-      [
-       -16.2509,
-       62.4015
-      ],
-      [
-       -18.1317,
-       62.3134
-      ],
-      [
-       -20.0,
-       62.2
-      ],
-      [
-       -21.7338,
-       62.1054
-      ],
-      [
-       -23.4557,
-       61.9892
-      ],
-      [
-       -25.1632,
-       61.8517
-      ],
-      [
-       -26.8544,
-       61.6933
-      ],
-      [
-       -28.5272,
-       61.5142
-      ],
-      [
-       -30.1797,
-       61.3149
-      ],
-      [
-       -31.8103,
-       61.0958
-      ],
-      [
-       -33.4175,
-       60.8573
-      ],
-      [
-       -35.0,
-       60.6
-      ],
-      [
-       -36.4433,
-       60.37
-      ],
-      [
-       -37.8656,
-       60.1247
-      ],
-      [
-       -39.2663,
-       59.8643
-      ],
-      [
-       -40.6446,
-       59.5893
-      ],
-      [
-       -42.0,
-       59.3
-      ],
-      [
-       -43.3854,
-       59.6575
-      ],
-      [
-       -44.8,
-       60.0
-      ],
-      [
-       -45.1516,
-       60.5785
-      ],
-      [
        -45.516,
        61.156
       ],
       [
-       -47.0164,
-       60.9862
+       -45.62,
+       61.1
+      ],
+      [
+       -45.85,
+       61.0
+      ],
+      [
+       -46.1,
+       60.88
+      ],
+      [
+       -46.5,
+       60.72
+      ],
+      [
+       -47.2,
+       60.5
       ],
       [
        -48.5,
-       60.8
+       60.2
       ],
       [
-       -49.8185,
-       61.2454
+       -49.8001,
+       60.7954
       ],
       [
-       -51.1743,
-       61.6776
+       -51.1489,
+       61.3777
       ],
       [
-       -52.568,
-       62.096
+       -52.5482,
+       61.9462
       ],
       [
        -54.0,
@@ -2121,19 +1597,23 @@
        54.2
       ],
       [
-       -55.3887,
-       53.4015
+       -55.5925,
+       53.4007
       ],
       [
-       -54.8,
+       -55.2,
        52.6
       ],
       [
-       -54.9,
+       -55.3,
+       52.06
+      ],
+      [
+       -55.48,
        51.9
       ],
       [
-       -55.3,
+       -55.38,
        51.7
       ]
      ]
@@ -2149,13 +1629,13 @@
   {
    "id": "winter",
    "title": "Vines and the foster father",
-   "time": "Winter 1000-1001",
-   "narrative": "Leif split the men into parties that explored by day and came home by night, never going so far that they could not return. One evening his foster father Tyrker was missing. He turned up laughing and speaking in his native tongue, and then announced that he had found vines and grapes. Leif named the country Vinland. Some scholars regard Tyrker, like Leif's missionary errand, as a literary figure rather than a recorded person.",
+   "time": "Winter, c. 1000",
+   "narrative": "Leif sent out parties to explore the country. One day his old foster father Tyrker went missing and was found mumbling to himself; he explained that he had found vines and grapes, and Leif therefore named the land Vinland, Wineland. Several scholars have suggested that Tyrker is a work of fiction.",
    "notes": [
     {
      "at": [
-      -55.2,
-      52.05
+      -55.62,
+      51.5
      ],
      "text": "Grapes, timber, salmon",
      "kind": "event"
@@ -2192,8 +1672,8 @@
   {
    "id": "departure",
    "title": "Back across the sea",
-   "time": "Spring 1001",
-   "narrative": "In spring Leif loaded the ship with timber and vines and sailed for Greenland. On the way he sighted a reef with men clinging to it, a shipwrecked Icelander and his crew, and took them aboard. The saga says this rescue, together with the later Christian mission, earned him the name Leif the Lucky. He never went back to Vinland, though other Greenlanders and Icelanders did.",
+   "time": "The next spring",
+   "narrative": "In spring Leif sailed for Greenland with a cargo of grapes and timber. On the way he spotted a ship aground on the rocks and rescued its crew, an Icelandic castaway and his men. In the Saga of the Greenlanders this rescue earned him the name Leif the Lucky; the Saga of Erik the Red credits the name to the rescue and to his converting Greenland to Christianity. He never went back to Vinland, though other Greenlanders and Icelanders did.",
    "positions": {
     "leif": {
      "at": [
@@ -2210,6 +1690,14 @@
       [
        -55.531,
        51.595
+      ],
+      [
+       -55.45,
+       51.69
+      ],
+      [
+       -55.3,
+       51.73
       ],
       [
        -52.5,
@@ -2260,16 +1748,24 @@
      "active": true,
      "line": [
       [
+       -55.531,
+       51.595
+      ],
+      [
+       -55.45,
+       51.69
+      ],
+      [
        -55.3,
-       51.7
+       51.73
       ],
       [
-       -54.3849,
-       52.1406
+       -54.3845,
+       52.1606
       ],
       [
-       -53.4517,
-       52.5741
+       -53.4513,
+       52.5841
       ],
       [
        -52.5,
@@ -2300,28 +1796,36 @@
        57.0
       ],
       [
-       -47.6724,
-       57.6588
+       -48.1989,
+       57.8762
       ],
       [
-       -46.8143,
-       58.3119
+       -47.8827,
+       58.7516
       ],
       [
-       -45.9241,
-       58.9591
+       -47.5503,
+       59.6263
       ],
       [
-       -45.0,
-       59.6
+       -47.2,
+       60.5
       ],
       [
-       -44.8,
-       60.0
+       -46.5,
+       60.72
       ],
       [
-       -45.1516,
-       60.5785
+       -46.1,
+       60.88
+      ],
+      [
+       -45.85,
+       61.0
+      ],
+      [
+       -45.62,
+       61.1
       ],
       [
        -45.516,
@@ -2337,8 +1841,8 @@
   {
    "id": "home",
    "title": "Return to Brattahlid",
-   "time": "Summer 1001",
-   "narrative": "The ship came back into Eiriksfjord and Leif brought his cargo and the rescued crew to the family farm. The news of a mild, wooded land to the west spread through the colony and prompted further voyages by others, among them his brother Thorvald and later Thorfinn Karlsefni; the dates and order of those expeditions are not tied down here and lie outside this story.",
+   "time": "That spring",
+   "narrative": "The ship came back into Eiriksfjord with its cargo and the rescued crew. Leif's voyage encouraged other Norse to make the journey. In the Saga of the Greenlanders his brother Thorvald sailed in the autumn after Leif's return and Thorfinn Karlsefni later; the Saga of Erik the Red puts Thorvald in Karlsefni's expedition.",
    "positions": {
     "leif": {
      "at": [
@@ -2357,12 +1861,24 @@
        57.0
       ],
       [
-       -45.0,
-       59.6
+       -47.2,
+       60.5
       ],
       [
-       -44.8,
-       60.0
+       -46.5,
+       60.72
+      ],
+      [
+       -46.1,
+       60.88
+      ],
+      [
+       -45.85,
+       61.0
+      ],
+      [
+       -45.62,
+       61.1
       ],
       [
        -45.516,
@@ -2374,10 +1890,10 @@
    ],
    "date": {
     "year": 1001,
-    "month": 6,
+    "month": 5,
     "end": {
      "year": 1001,
-     "month": 8
+     "month": 6
     }
    },
    "camera": {
@@ -2405,16 +1921,24 @@
      "active": true,
      "line": [
       [
+       -55.531,
+       51.595
+      ],
+      [
+       -55.45,
+       51.69
+      ],
+      [
        -55.3,
-       51.7
+       51.73
       ],
       [
-       -54.3849,
-       52.1406
+       -54.3845,
+       52.1606
       ],
       [
-       -53.4517,
-       52.5741
+       -53.4513,
+       52.5841
       ],
       [
        -52.5,
@@ -2445,28 +1969,36 @@
        57.0
       ],
       [
-       -47.6724,
-       57.6588
+       -48.1989,
+       57.8762
       ],
       [
-       -46.8143,
-       58.3119
+       -47.8827,
+       58.7516
       ],
       [
-       -45.9241,
-       58.9591
+       -47.5503,
+       59.6263
       ],
       [
-       -45.0,
-       59.6
+       -47.2,
+       60.5
       ],
       [
-       -44.8,
-       60.0
+       -46.5,
+       60.72
       ],
       [
-       -45.1516,
-       60.5785
+       -46.1,
+       60.88
+      ],
+      [
+       -45.85,
+       61.0
+      ],
+      [
+       -45.62,
+       61.1
       ],
       [
        -45.516,
@@ -2482,8 +2014,8 @@
   {
    "id": "chief",
    "title": "Chief of Greenland",
-   "time": "Winter 1001 to 1003",
-   "narrative": "The winter after the voyage Erik the Red died, shortly after 1000 by the article's reckoning, and Leif became paramount chief of the Greenland settlements. He is last mentioned alive in 1018 and by 1025 his son Thorkell held the chieftaincy, so Leif probably died in Greenland between those dates. The sources place no later voyage by him, and the grave and exact death are unknown.",
+   "time": "Shortly after 1000",
+   "narrative": "The winter after Leif's return his father Erik the Red died, shortly after 1000, and Leif became paramount chief in Greenland. He is last mentioned alive in 1018, and by 1025 the chieftaincy of Eiriksfjord had passed to his son Thorkell, so Leif probably died in Greenland between those dates. Nothing is recorded of his death, and he never returned to Vinland.",
    "positions": {
     "leif": {
      "state": "hidden"
@@ -2526,164 +2058,44 @@
     "route": {
      "line": [
       [
-       10.395,
-       63.43
-      ],
-      [
-       8.4259,
-       63.3475
-      ],
-      [
-       6.4699,
-       63.2379
-      ],
-      [
-       4.5305,
-       63.1018
-      ],
-      [
-       2.6109,
-       62.9394
-      ],
-      [
-       0.7141,
-       62.7513
-      ],
-      [
-       -1.157,
-       62.538
-      ],
-      [
-       -3.0,
-       62.3
-      ],
-      [
-       -4.8794,
-       62.3914
-      ],
-      [
-       -6.7687,
-       62.4574
-      ],
-      [
-       -8.6647,
-       62.4977
-      ],
-      [
-       -10.5642,
-       62.5123
-      ],
-      [
-       -12.4639,
-       62.5011
-      ],
-      [
-       -14.3605,
-       62.4641
-      ],
-      [
-       -16.2509,
-       62.4015
-      ],
-      [
-       -18.1317,
-       62.3134
-      ],
-      [
-       -20.0,
-       62.2
-      ],
-      [
-       -21.7338,
-       62.1054
-      ],
-      [
-       -23.4557,
-       61.9892
-      ],
-      [
-       -25.1632,
-       61.8517
-      ],
-      [
-       -26.8544,
-       61.6933
-      ],
-      [
-       -28.5272,
-       61.5142
-      ],
-      [
-       -30.1797,
-       61.3149
-      ],
-      [
-       -31.8103,
-       61.0958
-      ],
-      [
-       -33.4175,
-       60.8573
-      ],
-      [
-       -35.0,
-       60.6
-      ],
-      [
-       -36.4433,
-       60.37
-      ],
-      [
-       -37.8656,
-       60.1247
-      ],
-      [
-       -39.2663,
-       59.8643
-      ],
-      [
-       -40.6446,
-       59.5893
-      ],
-      [
-       -42.0,
-       59.3
-      ],
-      [
-       -43.3854,
-       59.6575
-      ],
-      [
-       -44.8,
-       60.0
-      ],
-      [
-       -45.1516,
-       60.5785
-      ],
-      [
        -45.516,
        61.156
       ],
       [
-       -47.0164,
-       60.9862
+       -45.62,
+       61.1
+      ],
+      [
+       -45.85,
+       61.0
+      ],
+      [
+       -46.1,
+       60.88
+      ],
+      [
+       -46.5,
+       60.72
+      ],
+      [
+       -47.2,
+       60.5
       ],
       [
        -48.5,
-       60.8
+       60.2
       ],
       [
-       -49.8185,
-       61.2454
+       -49.8001,
+       60.7954
       ],
       [
-       -51.1743,
-       61.6776
+       -51.1489,
+       61.3777
       ],
       [
-       -52.568,
-       62.096
+       -52.5482,
+       61.9462
       ],
       [
        -54.0,
@@ -2782,19 +2194,23 @@
        54.2
       ],
       [
-       -55.3887,
-       53.4015
+       -55.5925,
+       53.4007
       ],
       [
-       -54.8,
+       -55.2,
        52.6
       ],
       [
-       -54.9,
+       -55.3,
+       52.06
+      ],
+      [
+       -55.48,
        51.9
       ],
       [
-       -55.3,
+       -55.38,
        51.7
       ]
      ]
@@ -2803,16 +2219,24 @@
      "active": true,
      "line": [
       [
+       -55.531,
+       51.595
+      ],
+      [
+       -55.45,
+       51.69
+      ],
+      [
        -55.3,
-       51.7
+       51.73
       ],
       [
-       -54.3849,
-       52.1406
+       -54.3845,
+       52.1606
       ],
       [
-       -53.4517,
-       52.5741
+       -53.4513,
+       52.5841
       ],
       [
        -52.5,
@@ -2843,28 +2267,36 @@
        57.0
       ],
       [
-       -47.6724,
-       57.6588
+       -48.1989,
+       57.8762
       ],
       [
-       -46.8143,
-       58.3119
+       -47.8827,
+       58.7516
       ],
       [
-       -45.9241,
-       58.9591
+       -47.5503,
+       59.6263
       ],
       [
-       -45.0,
-       59.6
+       -47.2,
+       60.5
       ],
       [
-       -44.8,
-       60.0
+       -46.5,
+       60.72
       ],
       [
-       -45.1516,
-       60.5785
+       -46.1,
+       60.88
+      ],
+      [
+       -45.85,
+       61.0
+      ],
+      [
+       -45.62,
+       61.1
       ],
       [
        -45.516,
