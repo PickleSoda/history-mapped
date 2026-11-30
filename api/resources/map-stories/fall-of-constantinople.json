@@ -9,9 +9,9 @@
  "title": "Fall of Constantinople",
  "date_label": "6 April - 29 May 1453",
  "year": 1453,
- "intro": "In the spring of 1453 the twenty-one-year-old Sultan Mehmed II besieged Constantinople, the last real stronghold of the Byzantine Empire and a city that had stood behind its walls for a thousand years. The defenders, about eight thousand strong including Genoese, Venetian, Catalan and other volunteers under Emperor Constantine XI, faced an army that Western accounts number at around a hundred thousand, together with a large fleet and an unusual train of heavy guns. The land walls on the west held for seven weeks against bombardment, assaults and mining, and the Golden Horn was sealed by a chain until the Ottomans dragged ships over the hill of Galata. Before dawn on 29 May the last attack broke through, helped by the wounding of the Genoese captain Giustiniani, and the city fell.",
- "outcome": "Ottoman victory: Constantinople taken, Constantine XI killed, the Byzantine Empire ended.",
- "uncertainty": "Troop figures are contemporary estimates and vary widely, as do fleet sizes and gun counts. The land wall line is drawn through the gate positions from map data and is approximate in between. The chain's line, the overland track of the ships, the reserve positions and the miners' sectors are reconstructions. Constantine's death and the performance of the Orban gun are disputed in the sources.",
+ "intro": "In the spring of 1453 the twenty-one-year-old Sultan Mehmed II besieged Constantinople, the capital of the Byzantine Empire, a city besieged many times in eleven centuries but sacked only once, by the Fourth Crusade in 1204. The defenders, some seven to eight thousand strong including Genoese, Venetian, Catalan and other volunteers under Emperor Constantine XI, faced an army that recent studies put at 50,000 to 80,000 men and Western eyewitnesses at 160,000 or more, together with a large fleet and an unusual train of heavy guns. The land walls on the west held for seven weeks against bombardment, assaults and mining, and the Golden Horn was sealed by a chain until the Ottomans dragged ships over the hill of Galata. On 29 May the last attack broke through, helped by the wounding of Giustiniani, the Genoese captain in charge of the land defence, and the city fell.",
+ "outcome": "Ottoman victory: Constantinople taken, Constantine XI dead, the Byzantine Empire effectively ended.",
+ "uncertainty": "Troop figures vary widely. Recent studies and Ottoman archival data put the Ottoman army at 50,000-80,000, with 5,000-10,000 Janissaries; contemporary Western witnesses give 160,000 to 300,000; a total of 100,000 (75,000 regulars, 20,000 irregulars, 5,000 Janissaries) is also given without a named source. The defenders are put at about 7,000, 2,000 of them foreigners, or at 8,000; Sphrantzes counted 4,773 Greeks and 200 foreigners, plus Genoese, Venetian and Galatan volunteers 'hardly as many as three thousand', something under 8,000 in all. Contemporary estimates of the Ottoman fleet run from 110 to 430 ships; a modern estimate gives 110. The Ottoman guns are counted at anywhere from 12 to 62, while recent studies give 70 cannons. The historian David Nicolle puts the Greek dead at about 4,000; around 30,000 citizens were enslaved, while Leonardo di Chio wrote of as many as 60,000 captives. The collapse of Orban's gun is reported only by Leonardo di Chio and the later chronicle of Nestor Iskander. Constantine is said to have died leading a last charge, but Barbaro claimed he hanged himself; his fate remains unknown. The final attack began shortly after midnight; in the account of Ulubatli Hasan's climb, the wall was stormed in the early morning, after the morning prayer. The land wall between the gates, the chain, the ships' route over the hill, the relief ships' approach, the reserves and the miners' sectors are reconstructions.",
  "sources": [
   {
    "title": "Fall of Constantinople - Wikipedia",
@@ -50,7 +50,7 @@
      "role": "Janissary"
     }
    ],
-   "strength": "c. 100,000 (reported); 5,000 Janissaries",
+   "strength": "50,000-80,000 (recent studies); 5,000-10,000 Janissaries",
    "losses": "Heavy; unknown"
   },
   {
@@ -73,8 +73,8 @@
      "role": "Genoese captain"
     }
    ],
-   "strength": "c. 8,000 men, 26 ships",
-   "losses": "Heavy; c. 4,000 civilians killed, c. 30,000 enslaved"
+   "strength": "c. 7,000-8,000 men, 26 ships",
+   "losses": "Heavy; c. 4,000 Greeks dead (Nicolle), c. 30,000 enslaved"
   }
  ],
  "units": [
@@ -83,7 +83,7 @@
    "side": "ottoman",
    "kind": "heavy_infantry",
    "label": "Janissaries",
-   "strength": "c. 5,000"
+   "strength": "5,000-10,000"
   },
   {
    "id": "o-guns",
@@ -108,8 +108,7 @@
    "id": "o-irregulars",
    "side": "ottoman",
    "kind": "light_infantry",
-   "label": "Azaps",
-   "strength": "c. 20,000"
+   "label": "Azaps"
   },
   {
    "id": "o-mehmed",
@@ -245,8 +244,8 @@
      41.021
     ],
     [
-     28.97279,
-     41.02529
+     28.975,
+     41.0222
     ]
    ],
    "conjectural": true
@@ -269,8 +268,8 @@
      41.03
     ],
     [
-     28.96508,
-     41.03504
+     28.9625,
+     41.032
     ]
    ],
    "conjectural": true
@@ -344,7 +343,7 @@
    "id": "camps",
    "title": "The Sultan's army reaches the walls",
    "time": "2-5 April 1453",
-   "narrative": "Mehmed II brings an army that Western sources put in the tens of thousands up to the Theodosian land walls, the one side of the city not guarded by water. The camp is pitched on Monday 2 April. His red-and-gold tent stands near the Mesoteichion, the middle stretch where the little river Lycus passes under the wall, and the guns and the elite Janissaries are placed around it. European regulars under Karaca Pasha stretch along the northern wall, Anatolian regulars under Ishak Pasha hold the southern stretch, and irregular bashi-bazouks wait behind. Zagan Pasha takes troops north of the Golden Horn. In the sea, Baltoghlu's fleet gathers.",
+   "narrative": "Mehmed II brings an army that recent studies put at 50,000 to 80,000 men up to the Theodosian land walls, the one side of the city not surrounded by water. The camp is pitched on Monday 2 April. His red-and-gold tent stands near the Mesoteichion, the middle stretch where the river Lycus crosses the wall, and the guns and the elite Janissaries are placed around it. European regulars under Karaca Pasha stretch out along the walls, Anatolian regulars under Ishak Pasha hold the stretch south of the Lycus down to the Sea of Marmara, and irregular bashi-bazouks wait behind the front lines. Zagan Pasha takes troops north of the Golden Horn. In the sea, Baltoghlu's fleet gathers.",
    "positions": {
     "o-janissaries": {
      "at": [
@@ -444,7 +443,7 @@
    "id": "defenders",
    "title": "The defenders take their posts",
    "time": "5 April 1453",
-   "narrative": "With about eight thousand fighting men for roughly twenty kilometres of walls, the defenders can only man the outer land wall. Emperor Constantine XI and his Greeks hold the Mesoteichion, the section feared most. Giovanni Giustiniani and his Genoese stand north of him at the Charisian Gate and later join the emperor at the centre. The Venetians under Minotto hold the Blachernae palace corner, while Theophilos Palaiologos, Filippo Contarini and Demetrios Kantakouzenos watch the southern gates. Reserves are kept back in the Petra quarter, and Alviso Diedo commands the ships inside the Golden Horn behind the chain.",
+   "narrative": "With some seven to eight thousand fighting men for roughly twenty kilometres of walls, the defenders can only man the outer land wall. Emperor Constantine XI and his Greeks hold the Mesoteichion, the section feared most. Giovanni Giustiniani and his Genoese stand north of him at the Charisian Gate and later join the emperor at the centre. The Venetians under Minotto hold the Blachernae palace corner, while Theophilos Palaiologos, Filippo Contarini and Demetrios Kantakouzenos watch the southern gates. Two reserves are kept back, under Loukas Notaras in the Petra quarter behind the land walls and under Nicephorus Palaeologus near the Church of the Holy Apostles, and Alviso Diedo commands the ships inside the Golden Horn behind the chain.",
    "positions": {
     "b-constantine": {
      "at": [
@@ -458,8 +457,8 @@
     },
     "b-giustiniani": {
      "at": [
-      28.929392,
-      41.026096
+      28.929988,
+      41.03329
      ],
      "facing": 270,
      "width": 500,
@@ -530,8 +529,8 @@
   {
    "id": "bombardment",
    "title": "The great guns open fire",
-   "time": "6 April - mid April",
-   "narrative": "The bombardment begins. Orban's giant gun, hauled from Edirne by a team of oxen and hundreds of men, and other bombards batter the wall around the Mesoteichion. They fire slowly and imprecisely, and each night the defenders mend the damage with timber, earth and barrels. Mehmed also sends detachments to take outlying strongholds such as Therapia and Studius. Janissary rushes against the wall cost many lives, as the Venetian surgeon Barbaro recorded, because the Turks would not leave their dead behind.",
+   "time": "From 6 April 1453",
+   "narrative": "The bombardment begins. Orban's giant gun, said to have been dragged from Edirne by 60 oxen and over 400 men, and other bombards batter the walls for weeks. They fire slowly and imprecisely, and the defenders repair most of the damage after each shot. Mehmed also sends some of his best troops to take the outlying strongholds of Therapia on the Bosphorus and Studius, which fall within a few days. Janissary rushes against the wall cost many lives, as the Venetian surgeon Barbaro recorded, because the Turks would not leave their dead behind.",
    "positions": {
     "o-janissaries": {
      "at": [
@@ -581,19 +580,14 @@
       28.927485,
       41.021779
      ],
-     "text": "Wall battered, repaired each night",
+     "text": "Wall battered, repaired after each shot",
      "kind": "event"
     }
    ],
    "date": {
     "year": 1453,
     "month": 4,
-    "day": 6,
-    "end": {
-     "year": 1453,
-     "month": 4,
-     "day": 18
-    }
+    "day": 6
    },
    "camera": {
     "center": [
@@ -607,7 +601,7 @@
    "id": "four-ships",
    "title": "Four ships break the blockade",
    "time": "20 April 1453",
-   "narrative": "Baltoghlu's fleet cannot force the chain across the mouth of the Golden Horn. On 20 April a small flotilla of Christian ships, running before a wind, fights its way through the Ottoman galleys and reaches the harbour. The success cheers the defenders and humiliates the Sultan; Baltoghlu, probably wounded in the eye, is stripped of his property and whipped. The relief also shows that Western help had not arrived in force.",
+   "narrative": "Baltoghlu's fleet cannot get past the chain across the mouth of the Golden Horn, and one of its main tasks is to keep foreign ships from entering. On 20 April a small flotilla of four Christian ships gets into the harbour after heavy fighting with the Ottoman fleet. The success strengthens the defenders' morale and embarrasses the Sultan; Baltoghlu, probably wounded in the eye, is stripped of his wealth and property and whipped.",
    "positions": {
     "o-janissaries": {
      "state": "ready"
@@ -628,10 +622,11 @@
       28.974,
       41.0195
      ],
-     "facing": 40,
+     "facing": 280,
      "width": 120,
      "depth": 60,
      "frame": false,
+     "conjectural": true,
      "state": "engaged"
     }
    },
@@ -655,16 +650,20 @@
      "type": "advance",
      "path": [
       [
-       28.97,
-       41.008
+       29.0,
+       41.003
       ],
       [
-       28.979,
+       28.995,
        41.011
       ],
       [
+       28.989,
+       41.019
+      ],
+      [
        28.981,
-       41.0165
+       41.02
       ],
       [
        28.974,
@@ -701,15 +700,15 @@
    "id": "portage",
    "title": "The fleet crosses the hill of Galata",
    "time": "22 April 1453",
-   "narrative": "Mehmed answers by building a track of greased logs over the hill behind Galata and hauling a part of his fleet overland from the Bosphorus shore to the upper Golden Horn, bypassing the chain. The sight of Ottoman ships floating inside the harbour demoralises the defenders and forces them to thin their land defences to guard the sea walls along the Horn. The exact route over the hill is not certain.",
+   "narrative": "Mehmed answers by building a road of greased logs across Galata, on the north side of the Golden Horn, and dragging ships over the hill directly into the Golden Horn, bypassing the chain. Ottoman ships inside the harbour seriously threaten the supplies that Genoese ships bring from the nominally neutral colony of Pera, and the move demoralises the defenders.",
    "positions": {
     "o-fleet": {
      "state": "ready"
     },
     "o-portage": {
      "at": [
-      28.9651,
-      41.035
+      28.9625,
+      41.032
      ],
      "facing": 250,
      "width": 200,
@@ -739,8 +738,8 @@
        41.03
       ],
       [
-       28.9651,
-       41.035
+       28.9625,
+       41.032
       ]
      ]
     }
@@ -782,19 +781,19 @@
    "id": "fireships",
    "title": "The fireship attack fails",
    "time": "28 April 1453",
-   "narrative": "On the night of 28 April the defenders try to burn the Ottoman ships now in the Golden Horn. The attempt fails, and many of the Italian crews are lost. Forty swimmers who reach the northern shore are impaled in view of the city; in reprisal the defenders execute 260 Ottoman prisoners on the walls. The failure leaves the defenders stretched, with part of their small force committed to the sea walls.",
+   "narrative": "On the night of 28 April the defenders send fire ships against the Ottoman ships now in the Golden Horn. The Ottomans drive them back with many casualties. Forty Italians who swim from their sinking ships to the northern shore are impaled on Mehmed's orders in view of the city; in reprisal the defenders execute 260 Ottoman prisoners on the walls. After the failure the defenders have to spread part of their small force along the sea walls of the Golden Horn.",
    "positions": {
     "o-portage": {
      "at": [
       28.96,
-      41.0335
+      41.033
      ],
      "state": "engaged"
     },
     "b-fleet": {
      "at": [
       28.9615,
-      41.0328
+      41.031
      ],
      "facing": 300,
      "state": "burning"
@@ -806,12 +805,12 @@
      "type": "advance",
      "path": [
       [
-       28.9651,
-       41.035
+       28.9625,
+       41.032
       ],
       [
        28.96,
-       41.0335
+       41.033
       ]
      ]
     },
@@ -825,7 +824,7 @@
       ],
       [
        28.9615,
-       41.0328
+       41.031
       ]
      ]
     }
@@ -858,9 +857,13 @@
    "id": "mines",
    "title": "Mines and countermines",
    "time": "16-25 May 1453",
-   "narrative": "Mehmed turns to the earth. Serbian miners from Novo Brdo, under Zagan Pasha, dig tunnels toward the walls. The German engineer Johannes Grant, serving with the Genoese, runs countermines, and the defenders break into the Ottoman galleries, kill the miners and use Greek fire. Tunnels are cut off on 16, 21, 23 and 25 May. Two captured Turkish officers on 23 May reveal where the rest run, and those are destroyed.",
+   "narrative": "Mehmed turns to the earth. Sappers, many of them Serbian miners from Novo Brdo under Zagan Pasha, dig tunnels toward the walls. The German engineer Johannes Grant, serving with the Genoese, runs countermines, and the defenders break into the Ottoman galleries, kill the miners and use Greek fire. Tunnels are cut off on 16, 21, 23 and 25 May. Two captured Turkish officers on 23 May reveal where the rest run, and those are destroyed.",
    "positions": {
     "o-portage": {
+     "at": [
+      28.96,
+      41.0335
+     ],
      "state": "ready"
     },
     "o-miners": {
@@ -875,7 +878,14 @@
      "state": "engaged"
     },
     "b-giustiniani": {
+     "at": [
+      28.929154,
+      41.024477
+     ],
      "state": "engaged"
+    },
+    "b-fleet": {
+     "state": "ready"
     }
    },
    "moves": [
@@ -890,6 +900,20 @@
       [
        28.928558,
        41.024747
+      ]
+     ]
+    },
+    {
+     "unit": "b-giustiniani",
+     "type": "march",
+     "path": [
+      [
+       28.929988,
+       41.03329
+      ],
+      [
+       28.929154,
+       41.024477
       ]
      ]
     }
@@ -927,7 +951,7 @@
    "id": "council",
    "title": "An offer refused, a council held",
    "time": "21-27 May 1453",
-   "narrative": "On 21 May Mehmed offers to lift the siege if the city is handed over: the emperor would keep life and goods and rule the Peloponnese. Constantine will pay more tribute but will not give up the city. Halil Pasha urges the Sultan to withdraw, while Zagan Pasha demands an all-out assault, and Mehmed chooses the assault. On 27 May a Venetian scouting squadron reaches the city and reports that no relief fleet is coming. By then the guns have fired about 5,000 shots.",
+   "narrative": "On 21 May Mehmed offers to lift the siege if the city is handed over: the emperor and any inhabitants could leave with their possessions, and the emperor would be recognised as governor of the Peloponnese. Constantine will pay more tribute but will not give up the city. At a final council the vizier Halil Pasha urges the Sultan to abandon the siege, while Zagan Pasha insists on an immediate attack, and Mehmed prepares an all-out assault. On 27 May a small Venetian fleet of 12 ships, back from searching the Aegean, reaches the city and reports that no large Venetian relief fleet is coming. By then the guns have fired about 5,000 shots.",
    "positions": {
     "o-miners": {
      "state": "hidden"
@@ -975,8 +999,8 @@
   {
    "id": "first-waves",
    "title": "Midnight: the irregular waves",
-   "time": "00:00-c. 04:00, 29 May 1453",
-   "narrative": "After a day of prayer and rest, the attack begins shortly after midnight on Tuesday 29 May with torches, horns and drums. First come the Christian troops of the Ottoman realm, then the poorly equipped azaps, then Anatolian Turkmen, who press on the older Blachernae stretch in the north-west. Turkmen warriors briefly get into the city there but are driven out. The defenders, thin on the ground, hold every point.",
+   "time": "Shortly after midnight, 29 May 1453",
+   "narrative": "After a day of prayer and rest, the attack begins shortly after midnight on Tuesday 29 May. First come the Christian troops of the Ottoman realm, then the poorly equipped azaps, then Anatolian Turkmen, who press on the older, weaker Blachernae stretch in the north-west. Turkmen warriors break into the city there but are quickly pushed back. The defenders, thin on the ground, still hold the wall.",
    "positions": {
     "b-constantine": {
      "state": "engaged"
@@ -986,8 +1010,8 @@
     },
     "o-irregulars": {
      "at": [
-      28.92882,
-      41.026096
+      28.928582,
+      41.024477
      ],
      "depth": 50,
      "width": 600,
@@ -1033,8 +1057,8 @@
        41.0207
       ],
       [
-       28.92882,
-       41.026096
+       28.928582,
+       41.024477
       ]
      ]
     },
@@ -1122,8 +1146,8 @@
   {
    "id": "janissaries",
    "title": "The Janissaries and Giustiniani's wound",
-   "time": "c. 04:00-05:00, 29 May",
-   "narrative": "The last wave is the Janissaries, fresh and disciplined, who storm the Mesoteichion and fight the Greeks and Genoese on the broken wall. Giustiniani, the commander of the Genoese on land, is badly wounded and carried from the ramparts. His men fall back toward the harbour, and panic spreads. Constantine and his Greeks keep fighting, but the line is now opening.",
+   "time": "29 May 1453",
+   "narrative": "The last wave is the elite Janissaries, who attack the wall held by Constantine's Greeks and Giustiniani's Genoese. Giustiniani, the Genoese general in charge of the defenders on land, is grievously wounded, and his evacuation from the ramparts causes panic in the ranks. His Genoese fall back into the city and toward the harbour. Constantine and his men, now left on their own, keep holding their ground against the Janissaries.",
    "positions": {
     "o-irregulars": {
      "at": [
@@ -1168,8 +1192,8 @@
      "type": "retreat",
      "path": [
       [
-       28.92882,
-       41.026096
+       28.928582,
+       41.024477
       ],
       [
        28.922836,
@@ -1224,8 +1248,8 @@
      "type": "retreat",
      "path": [
       [
-       28.929392,
-       41.026096
+       28.929154,
+       41.024477
       ],
       [
        28.938928,
@@ -1241,7 +1265,7 @@
       41.025376
      ],
      "text": "Giustiniani wounded, carried off",
-     "kind": "death"
+     "kind": "event"
     }
    ],
    "date": {
@@ -1261,8 +1285,8 @@
   {
    "id": "breach",
    "title": "The wall is lost",
-   "time": "c. 05:00-08:00, 29 May",
-   "narrative": "Janissaries led by Ulubatli Hasan pour over the wall and through the gaps, and the defence collapses at several points. Many Greeks run home to protect their families, the Venetians seek their ships, and a few Genoese flee to Galata. Constantine is last seen leading a final charge; sources differ and his fate is unknown. The Catalans on their stretch of wall are the last to fall. An Ottoman force reaches the Golden Horn walls from behind, and the Venetians break open a harbour gate to escape.",
+   "time": "29 May 1453, before midday",
+   "narrative": "Constantine's men cannot stop the Ottomans entering the city, and the defenders are overwhelmed at several points along the wall as Janissaries led by Ulubatli Hasan, among the first to climb it, press forward. Many Greeks run home to protect their families, the Venetians retreat to their ships, and a few Genoese flee to Galata. Constantine is said to have thrown aside his imperial regalia and led a final charge, dying in the fighting in the streets; the Venetian Barbaro claimed instead that he hanged himself, and his fate remains unknown. The Catalans on their stretch of wall are the last to fall. By the time the Venetians reach their ships the Ottomans have already taken the walls of the Golden Horn, and the Venetian captain has his men break open the harbour gate to escape.",
    "positions": {
     "o-janissaries": {
      "at": [
@@ -1286,8 +1310,8 @@
     },
     "o-turkmen": {
      "at": [
-      28.95,
-      41.0338
+      28.947,
+      41.0335
      ],
      "facing": 60,
      "state": "engaged"
@@ -1297,8 +1321,8 @@
     },
     "b-giustiniani": {
      "at": [
-      28.954,
-      41.031
+      28.953,
+      41.0278
      ],
      "state": "routed",
      "conjectural": true
@@ -1308,8 +1332,8 @@
     },
     "b-venetians": {
      "at": [
-      28.9565,
-      41.0335
+      28.9585,
+      41.0262
      ],
      "facing": 60,
      "state": "routed"
@@ -1319,8 +1343,7 @@
       28.96,
       41.031
      ],
-     "facing": 45,
-     "state": "ready"
+     "facing": 45
     }
    },
    "moves": [
@@ -1375,8 +1398,8 @@
        41.043183
       ],
       [
-       28.95,
-       41.0338
+       28.947,
+       41.0335
       ]
      ]
     },
@@ -1389,8 +1412,8 @@
        41.030143
       ],
       [
-       28.954,
-       41.031
+       28.953,
+       41.0278
       ]
      ]
     },
@@ -1403,8 +1426,8 @@
        41.038237
       ],
       [
-       28.9565,
-       41.0335
+       28.9585,
+       41.0262
       ]
      ]
     },
@@ -1414,7 +1437,7 @@
      "path": [
       [
        28.9615,
-       41.0328
+       41.031
       ],
       [
        28.96,
@@ -1429,7 +1452,7 @@
       28.928915,
       41.02124
      ],
-     "text": "Constantine XI last seen here (disputed)",
+     "text": "Constantine XI's end (disputed)",
      "kind": "death",
      "conjectural": true
     }
@@ -1451,8 +1474,8 @@
   {
    "id": "sack",
    "title": "The city is taken",
-   "time": "29 May 1453 (midday onward)",
-   "narrative": "The Ottoman army spreads along the Mese, the main avenue, past the great forums toward the Church of the Holy Apostles, while the navy takes control of the Golden Horn by midday. A few Venetian and Genoese ships escape with refugees. The crowds sheltering in Hagia Sophia are taken when the doors are broken, and the captives are sorted by value for the slave markets. Thousands die; sources count about 4,000 Greek civilians killed and some 30,000 enslaved. The Byzantine Empire is over.",
+   "time": "29 May 1453",
+   "narrative": "The Ottoman army fans out along the Mese, the main avenue, past the great forums and the Church of the Holy Apostles, while the navy takes control of the Golden Horn by midday. Just before, the Venetian ships, then a few Genoese and even the Emperor's ships, escape out of the Horn with soldiers and refugees. The crowds sheltering in Hagia Sophia are taken when the doors are broken, and the captives are sorted by the price they might bring in the slave markets. Thousands die; the historian David Nicolle puts the Greek dead of the siege at about 4,000, and around 30,000 citizens are enslaved. The Byzantine Empire is effectively at an end.",
    "positions": {
     "o-janissaries": {
      "at": [
@@ -1484,10 +1507,10 @@
     },
     "b-fleet": {
      "at": [
-      28.925,
-      41.06
+      28.996,
+      41.008
      ],
-     "facing": 0,
+     "facing": 150,
      "frame": false
     },
     "b-reserve": {
@@ -1560,8 +1583,24 @@
        41.031
       ],
       [
-       28.925,
-       41.06
+       28.968,
+       41.0218
+      ],
+      [
+       28.9745,
+       41.0198
+      ],
+      [
+       28.983,
+       41.0195
+      ],
+      [
+       28.993,
+       41.015
+      ],
+      [
+       28.996,
+       41.008
       ]
      ]
     }

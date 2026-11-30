@@ -9,9 +9,9 @@
  "title": "Battle of Vienna",
  "date_label": "12 September 1683",
  "year": 1683,
- "intro": "In the summer of 1683 the Ottoman army of Grand Vizier Kara Mustafa Pasha besieged Vienna, the Habsburg\n        capital, after the emperor and his court had fled. The siege began on 14 July and by September the walls were\n        undermined and the garrison under Count Starhemberg was close to collapse. A relief army of Poles under King\n        John III Sobieski, Imperial troops under Charles of Lorraine and German contingents from Saxony, Bavaria and\n        elsewhere came over the Vienna Woods. On 12 September the Ottomans attacked first at dawn, the Imperial left\n        took the villages by the Danube, Polish infantry took Gersthof, and at about six in the evening some 18,000\n        horsemen, led by Sobieski's Winged Hussars, charged down the hills and broke the Ottoman army.",
- "outcome": "Decisive victory for the Christian coalition: the siege of Vienna is lifted and the Ottoman army flees.",
- "uncertainty": "Times in the sources are approximate and sometimes disagree. Exact unit positions, frontages and\n        the orientation of the lines are reconstructed from the villages named in the accounts (conjectural), as are the\n        city walls, the Ottoman camp and the bridge on Brigittenau. The sizes of both armies are disputed: the\n        relief force is given as 70,000 to 80,000 and the Ottoman field force as 28,400 to 50,000. Historians also\n        doubt how far the Crimean Tatars took part in the final battle.",
+ "intro": "In the summer of 1683 the Ottoman army of Grand Vizier Kara Mustafa Pasha besieged Vienna, the Habsburg\n        capital, after the emperor and his court had fled. The siege began on 14 July and by September the walls were\n        undermined and the garrison under Count Starhemberg was close to collapse. A relief army of Poles under King\n        John III Sobieski, Imperial troops under Charles of Lorraine and German contingents from Saxony, Bavaria and\n        elsewhere came over the Vienna Woods. On 12 September the Ottomans attacked first at four in the morning, the Imperial left\n        took the villages by the Danube, Polish infantry took Gersthof, and at about six in the evening some 18,000\n        horsemen, led by Sobieski's Winged Hussars, charged down the hills and broke the Ottoman army.",
+ "outcome": "Victory for the Christian coalition: the siege of Vienna is lifted and the Ottoman army flees.",
+ "uncertainty": "Times are approximate: the great charge is put at about six in the evening or about five, with\n        Sobieski in Kara Mustafa's deserted tent by half past five. One account dates the battle to 11 September. Unit\n        positions and the lines are reconstructed from the villages named in the accounts (conjectural), as are the\n        city walls, the Ottoman camp and the Brigittenau bridge. The sizes of the armies are disputed: the relief force is given as 70,000 to 80,000, as 65,000 to\n        76,000 or as 65,000; the Ottoman force in the battle as 28,400 to 50,000, or about 35,000 left to face the\n        relief army, while another account has about 143,000; the garrison as 10,000 to 16,000 soldiers. Allied\n        losses in the battle are given as about 3,500 dead and wounded, including 1,300 Poles, or 4,500 (Tucker);\n        Ottoman losses as about 15,000 dead (Podhorodecki) or 8,000 to 15,000 dead and 5,000 to 10,000 captured\n        (Tucker). Romanian sources say Cantacuzino's Wallachians sabotaged the siege by abandoning the Danube bridge\n        on Brigittenau; one account puts this on the day of the battle, another has them leave work on the bridge at\n        the first cannon shots on 30 August and take no part in the fighting. Accounts differ on who ordered Kara\n        Mustafa's execution: Sultan Mehmed IV or the Janissary Agha. Historians also doubt how far the Crimean\n        Tatars took part in the final battle.",
  "sources": [
   {
    "title": "Battle of Vienna - Wikipedia",
@@ -46,7 +46,7 @@
     }
    ],
    "strength": "70,000-80,000 relief force; 16,000 in the city",
-   "losses": "c. 4,500 in the battle"
+   "losses": "c. 3,500-4,500 in the battle"
   },
   {
    "id": "ottomans",
@@ -144,19 +144,19 @@
    "id": "ot-right",
    "side": "ottomans",
    "kind": "infantry",
-   "label": "Ottoman right at Nussdorf"
+   "label": "Ottomans at Nussdorf"
   },
   {
    "id": "ot-centre",
    "side": "ottomans",
    "kind": "infantry",
-   "label": "Janissaries, Türkenschanze"
+   "label": "Ottoman centre, Türkenschanze"
   },
   {
    "id": "ot-left",
    "side": "ottomans",
    "kind": "light_cavalry",
-   "label": "Sipahis and Tatars"
+   "label": "Ottomans facing the Poles"
   },
   {
    "id": "wallachians",
@@ -640,7 +640,7 @@
    "id": "siege",
    "title": "Two months under siege",
    "time": "14 July – 11 September",
-   "narrative": "Since 14 July the Ottoman army of Grand Vizier Kara Mustafa has sat before Vienna, where Count Starhemberg commands a garrison and militia. Ottoman sappers have dug toward the north-western bastions and laid ten mines under them; the Ottoman camp lies south-west of the city, and janissaries hold the fortified post at the Türkenschanze and the villages Nussdorf and Heiligenstadt to the north. The city is close to falling.",
+   "narrative": "Since 14 July the Ottoman army of Grand Vizier Kara Mustafa has besieged Vienna, where Count Starhemberg commands the garrison and volunteers. In early September Ottoman sappers repeatedly bring down large stretches of the walls around the Burg and Löbel bastions, and on 8 September they occupy the Burg ravelin. Kara Mustafa's headquarters lies in the main camp, south of the Türkenschanze, the central Ottoman position. The defenders are on the verge of defeat.",
    "positions": {
     "garrison": {
      "at": [
@@ -719,7 +719,7 @@
       16.366205,
       48.217514
      ],
-     "text": "Ten mines laid under the bastions",
+     "text": "Walls breached by the sappers",
      "kind": "event"
     }
    ],
@@ -737,8 +737,8 @@
   {
    "id": "bonfires",
    "title": "Bonfires on the Kahlenberg",
-   "time": "11 September evening",
-   "narrative": "The relief army arrives over the Vienna Woods after crossing the Danube upstream. Poles under King John III Sobieski, Imperial troops under Charles of Lorraine, and Saxon, Bavarian and other German contingents gather on the Kahlenberg slopes and light bonfires to tell the city help is near. Jerzy Kulczycki, a Polish-born Turkish speaker, had slipped through the Ottoman lines with word of the plan. The Crimean Tatars under the khan, charged with guarding the rear, had refused to contest the crossing.",
+   "time": "6–11 September",
+   "narrative": "On 6 September the Poles under King John III Sobieski cross the Danube at Tulln, 30 km north-west of Vienna, to join the Imperial troops under Charles of Lorraine and the contingents from Saxony, Bavaria, Baden and other German states. The Crimean khan, charged with guarding the Ottoman rear, refuses to attack the relief army as it crosses the river or as it emerges from the Vienna Woods. The allies signal their arrival on the Kahlenberg with bonfires, and in response the city sends Jerzy Franciszek Kulczycki, a Polish nobleman, diplomat and trader fluent in Turkish, through the Ottoman lines to tell the relief troops when the joint attack is to be made.",
    "positions": {
     "imp-left": {
      "at": [
@@ -798,10 +798,7 @@
      "with": "pol-hussars"
     },
     "charles": {
-     "at": [
-      16.360804,
-      48.266976
-     ]
+     "with": "imp-left"
     }
    },
    "notes": [
@@ -817,14 +814,19 @@
    "date": {
     "year": 1683,
     "month": 9,
-    "day": 11
+    "day": 6,
+    "end": {
+     "year": 1683,
+     "month": 9,
+     "day": 11
+    }
    }
   },
   {
    "id": "attack",
    "title": "The Ottomans strike first",
    "time": "12 September, 04:00",
-   "narrative": "Before the allied columns have fully formed, Kara Mustafa tries to disrupt them by attacking at four in the morning. His right, holding the Danube-side villages, pushes up the slope against the Imperial left. The German troops are the first to answer, and the fighting there is hard and goes back and forth.",
+   "narrative": "The battle starts before all the allied units are deployed: at four in the morning the Ottoman army attacks, seeking to disrupt the allied deployment. The Germans are the first to counter-attack.",
    "positions": {
     "ot-right": {
      "at": [
@@ -868,7 +870,7 @@
    "id": "nussdorf",
    "title": "The Imperial left takes the villages",
    "time": "Morning to midday",
-   "narrative": "Charles of Lorraine commits the Imperial army on the left and the centre. After several Ottoman counter-attacks the fortified villages of Nussdorf and Heiligenstadt fall to him, and by noon the Ottoman right is badly mauled and the Imperials are close to a breakthrough along the Danube.",
+   "narrative": "Charles of Lorraine moves forward with the Imperial army on the left and other Imperial forces in the centre. After heavy fighting and several Ottoman counter-attacks the fortified villages of Nussdorf and Heiligenstadt fall to him, and by midday the Imperials have inflicted heavy damage on the Ottoman forces and are close to a breakthrough.",
    "positions": {
     "ot-right": {
      "at": [
@@ -949,7 +951,7 @@
    "id": "walls",
    "title": "The last assault on the walls fails",
    "time": "Midday",
-   "narrative": "Kara Mustafa throws counter-attacks at the Imperials but holds back his best janissaries and sipahis for a final push on the city. His sappers' great charge under the Löbelbastei is found and the ten mines are disarmed by the defenders. On the Danube flank the Wallachians of Șerban Cantacuzino, who secretly favour the allies, abandon the bridge on Brigittenau island that covered the Ottoman left.",
+   "narrative": "Kara Mustafa counter-attacks with most of his forces but holds back some of the elite janissary and sipahi units for a simultaneous assault on the city. His sappers have prepared a great final detonation under the Löbelbastei, but the defenders find the ten mines and disarm them. On the Danube flank, Romanian sources say, the Wallachians of Șerban Cantacuzino, who secretly support the allies, try to sabotage the siege by abandoning the bridge on Brigittenau island that covered the Ottoman left.",
    "positions": {
     "wallachians": {
      "at": [
@@ -1000,7 +1002,7 @@
    "id": "poles",
    "title": "The Polish infantry advance",
    "time": "Early afternoon to 16:00",
-   "narrative": "On the other side of the field Polish infantry move down from the woods against the Ottoman right flank, which is distracted by the siege works. By four o'clock they hold the village of Gersthof, which becomes the jumping-off point for the cavalry. The Polish horse, under cover of the woods and the infantry, form up behind them.",
+   "narrative": "In the early afternoon a large engagement opens on the other side of the field as the Polish infantry advance on the Ottoman right flank, while parts of the Ottoman army are still trying to break into the city. By four o'clock the Poles hold the village of Gersthof, which becomes the base for their cavalry charge. The Polish cavalry slowly emerge from a nearby forest to the cheers of the watching infantry.",
    "positions": {
     "ot-left": {
      "at": [
@@ -1213,7 +1215,7 @@
    "id": "charge-form",
    "title": "The cavalry forms on the slope",
    "time": "c. 17:00–18:00",
-   "narrative": "Sobieski and Charles of Lorraine each decide, without consulting the other, to press on. The Polish king draws his cavalry into four contingents: three Polish and one Imperial. Some 3,000 Winged Hussars, the heavy lancers, are under his own command. Allied Lipka Tatars wear straw in their helmets so that they are not mistaken for the Tatars on the Ottoman side.",
+   "narrative": "Sobieski and Charles of Lorraine each decide independently to press the offensive. The Polish king draws his cavalry into four contingents: three Polish and one Imperial. Some 3,000 Winged Hussars, the heavy lancers, are under his own command. Allied Lipka Tatars wear straw in their helmets so that they are not mistaken for the Tatars on the Ottoman side.",
    "positions": {
     "pol-hussars": {
      "at": [
@@ -1265,7 +1267,7 @@
    "id": "charge",
    "title": "The great cavalry charge",
    "time": "c. 18:00",
-   "narrative": "About 18,000 horsemen sweep down the hills, the largest cavalry charge on record. The tired and disheartened Ottoman line, shaken by the failed mine assault and the loss of the Türkenschanze, breaks almost at once. Cantacuzino's Wallachians also join the retreat, and the cavalry heads for Kara Mustafa's camp.",
+   "narrative": "About 18,000 horsemen sweep down the hills, the largest cavalry charge on record. The tired and disheartened Ottoman line, shaken by the failed mine assault and the allied infantry closing on the Türkenschanze, breaks almost at once. Cantacuzino's Wallachians also join the retreat, and the cavalry heads for Kara Mustafa's camp.",
    "positions": {
     "pol-hussars": {
      "at": [
@@ -1464,7 +1466,7 @@
    "id": "camp",
    "title": "The camp falls and the garrison sallies",
    "time": "Evening",
-   "narrative": "The horsemen ride straight on to the Ottoman camp and the vizier's headquarters while the remaining Viennese garrison sallies from the walls to join in. Less than three hours after the charge began, the battle is over and the siege lifted. Ottoman troops flee southward and eastward, leaving the camp, baggage and guns.",
+   "narrative": "The horsemen ride straight on to the Ottoman camp and the vizier's headquarters while the remaining Viennese garrison sallies from the walls to join in. Less than three hours after the charge began, the battle is won and Vienna saved. The allied troops and the Viennese take a great deal of loot from the Ottoman army: tents, sheep, cattle and camels.",
    "positions": {
     "pol-hussars": {
      "at": [
@@ -1603,7 +1605,7 @@
       16.3311,
       48.210319
      ],
-     "text": "Ottoman camp and baggage taken",
+     "text": "Ottoman camp taken",
      "kind": "capture"
     }
    ],
@@ -1612,8 +1614,8 @@
   {
    "id": "aftermath",
    "title": "Vienna is saved",
-   "time": "13 September onward",
-   "narrative": "The Ottoman army, its commander and most of its guns beaten, retreats toward Hungary. Sobieski sums up the day with a line adapted from Caesar: we came, we saw, God conquered. The Viennese cheer the deliverers, and the Habsburg alliance with Poland, Venice and the pope presses the war into Hungary, a long conflict that ends in Ottoman losses of Hungarian lands. Kara Mustafa is executed on his sultan's orders at the end of the year.",
+   "time": "After the battle",
+   "narrative": "The beaten Ottoman army retreats into Hungary. Sobieski sums up the day with a line adapted from Caesar: we came, we saw, God conquered. Starhemberg, he writes to his wife, hugged and kissed him and called him his saviour. Sobieski goes on to take Esztergom after the Battle of Parkany, and in a war that the Habsburgs, allied with Poland, Venice and the pope, fight until 1699, most of Ottoman Hungary is ceded to Emperor Leopold I. On 25 December Kara Mustafa is executed in Belgrade, strangled with a silk rope.",
    "positions": {
     "sobieski": {
      "at": [

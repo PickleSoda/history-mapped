@@ -25,9 +25,9 @@
   ],
   "zoom": 4.2
  },
- "intro": "The Hanseatic League, or Hansa, was a network of German merchant guilds and trading towns that dominated the sea trade of the Baltic and the North Sea from the thirteenth to the fifteenth century. Led by Lübeck, it carried furs, wax, grain, timber and fish west and cloth and salt east, and kept privileged trading houses, the Kontore, at Novgorod, Bergen, Bruges and London. It never had a standing army, a treasury or a permanent government, yet in 1370 it forced the king of Denmark to terms. This map follows its main lanes from the alliance of Lübeck and Hamburg to the closing of the London Steelyard.",
+ "intro": "The Hanseatic League, or Hansa, was a network of German merchant guilds and trading towns that dominated the sea trade of the Baltic and the North Sea from the thirteenth to the fifteenth century. Led by Lübeck, it carried furs, wax, grain and timber west and cloth east, dealt in salt, herring and stockfish, and kept privileged trading houses, the Kontore, at Novgorod, Bergen, Bruges and London. It never had a standing army, a treasury or a permanent government, yet in 1370 it forced the king of Denmark to terms. This map follows its main lanes from the alliance of Lübeck and Hamburg to the closing of the London Steelyard.",
  "outcome": "The Hansa peaked after the Peace of Stralsund in 1370, then lost ground to Dutch shipping and territorial princes; its last diet met in 1669.",
- "uncertainty": "The sea lanes are drawn through named straits and capes to show which towns traded with which, not the courses ships steered, and goods are listed only where the sources name them. The Hansa had no fixed membership, so the towns shown are a selection. Grain volumes are given only for the Vistula, the one route with a figure in the sources used. The founding date is a convention: the word Hanse appears in 1267, and a general diet first met around 1356, though some place the first diets around 1300.",
+ "uncertainty": "The sea lanes pass through named straits and capes to show which towns traded with which, not the courses ships steered, and goods are listed only where they are recorded. The Hansa had no fixed membership, so the towns shown are a selection; it is put at nearly 200 settlements at its widest, and its network of alliances at 70 to 170 cities. Grain volumes are given only for the Vistula, the one route with a recorded figure. The founding date is a convention: the word Hanse first appears in a document in 1267, and the diets of the towns began around 1300 or possibly in 1356, and were formalised from 1358 or possibly 1356. The Confederation of Cologne is dated either 19 November 1367 or 1368, and accounts differ on whether the Wendish towns joined it at the start or only later.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -60,6 +60,46 @@
    "title": "Battle of Helsingborg (1362) — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Helsingborg_(1362)",
    "kind": "web"
+  },
+  {
+   "title": "Confederation of Cologne — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Confederation_of_Cologne",
+   "kind": "web"
+  },
+  {
+   "title": "Treaty of Stralsund (1370) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Stralsund_(1370)",
+   "kind": "web"
+  },
+  {
+   "title": "Stecknitz Canal — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stecknitz_Canal",
+   "kind": "web"
+  },
+  {
+   "title": "Victual Brothers — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Victual_Brothers",
+   "kind": "web"
+  },
+  {
+   "title": "Black Death — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Black_Death",
+   "kind": "web"
+  },
+  {
+   "title": "Ivan III of Russia — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ivan_III_of_Russia",
+   "kind": "web"
+  },
+  {
+   "title": "Lübeck — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/L%C3%BCbeck",
+   "kind": "web"
+  },
+  {
+   "title": "Copenhagen — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Copenhagen",
+   "kind": "web"
   }
  ],
  "sides": [
@@ -77,8 +117,8 @@
    "name": "Denmark",
    "color": "#b91c1c",
    "polity": {
-    "name": "Denmark",
-    "wikidata": "Q35"
+    "name": "Kingdom of Denmark",
+    "wikidata": "Q28846511"
    },
    "commanders": [
     {
@@ -251,7 +291,6 @@
    "side": "hansa",
    "active": false,
    "goods": [
-    "wool",
     "cloth"
    ]
   },
@@ -474,12 +513,6 @@
      53.5502
     ]
    ],
-   "goods": [
-    "salt",
-    "cloth",
-    "furs",
-    "wax"
-   ],
    "bidirectional": true,
    "side": "hansa",
    "active": false
@@ -495,48 +528,68 @@
      53.8664
     ],
     [
+     10.9,
+     53.97
+    ],
+    [
      11.3,
-     54.45
+     54.2
     ],
     [
-     12.3909,
-     54.6266
+     11.5,
+     54.4
     ],
     [
-     13.491,
-     54.7933
+     12.4453,
+     54.6037
     ],
     [
-     14.6,
-     54.95
+     13.4,
+     54.8
     ],
     [
-     15.4424,
-     55.506
+     14.3494,
+     54.8287
     ],
     [
-     16.3087,
-     56.0561
+     15.3,
+     54.85
+    ],
+    [
+     15.9146,
+     55.4366
+    ],
+    [
+     16.5476,
+     56.02
     ],
     [
      17.2,
      56.6
     ],
     [
-     17.7413,
-     57.1201
+     17.5455,
+     57.0755
+    ],
+    [
+     17.9,
+     57.55
     ],
     [
      18.298,
      57.6379
     ],
     [
-     19.3726,
-     58.068
+     18.6,
+     58.0
     ],
     [
-     20.4731,
-     58.4888
+     19.5829,
+     58.3077
+    ],
+    [
+     20.5829,
+     58.6078
     ],
     [
      21.6,
@@ -611,32 +664,48 @@
      53.8664
     ],
     [
+     10.9,
+     53.97
+    ],
+    [
      11.3,
-     54.45
+     54.2
     ],
     [
-     12.3909,
-     54.6266
+     11.5,
+     54.4
     ],
     [
-     13.491,
-     54.7933
+     12.4453,
+     54.6037
     ],
     [
-     14.6,
+     13.4,
+     54.8
+    ],
+    [
+     14.2994,
+     54.8283
+    ],
+    [
+     15.2,
+     54.85
+    ],
+    [
+     16.2648,
+     54.8927
+    ],
+    [
+     17.3316,
+     54.926
+    ],
+    [
+     18.4,
      54.95
     ],
     [
-     15.8039,
-     54.8952
-    ],
-    [
-     17.0041,
-     54.8285
-    ],
-    [
-     18.2,
-     54.75
+     18.95,
+     54.6
     ],
     [
      18.654,
@@ -647,24 +716,40 @@
      54.95
     ],
     [
-     20.187,
-     55.677
+     20.162,
+     55.7019
     ],
     [
-     20.9,
-     56.4
+     20.85,
+     56.45
     ],
     [
-     21.3909,
-     57.076
+     20.85,
+     57.0
+    ],
+    [
+     21.25,
+     57.45
     ],
     [
      21.9,
-     57.75
+     57.72
     ],
     [
-     23.4,
-     57.4
+     22.35,
+     57.85
+    ],
+    [
+     22.95,
+     57.6
+    ],
+    [
+     23.6,
+     57.25
+    ],
+    [
+     24.03,
+     57.06
     ],
     [
      24.1052,
@@ -707,16 +792,16 @@
      53.75
     ],
     [
-     5.6936,
-     53.4534
+     5.5924,
+     53.4292
     ],
     [
-     4.8,
-     53.15
+     4.6,
+     53.1
     ],
     [
-     4.1905,
-     52.4515
+     4.0923,
+     52.4261
     ],
     [
      3.6,
@@ -741,7 +826,6 @@
    ],
    "goods": [
     "cloth",
-    "wool",
     "grain",
     "furs",
     "wax"
@@ -760,24 +844,56 @@
      53.8664
     ],
     [
+     10.9,
+     53.97
+    ],
+    [
      11.3,
-     54.45
+     54.2
     ],
     [
-     11.7947,
-     54.876
+     11.5,
+     54.4
     ],
     [
-     12.3,
-     55.3
+     12.15,
+     54.5
+    ],
+    [
+     12.75,
+     54.85
+    ],
+    [
+     12.72,
+     55.35
+    ],
+    [
+     12.86,
+     55.62
+    ],
+    [
+     12.75,
+     55.82
+    ],
+    [
+     12.62,
+     55.88
     ],
     [
      12.68,
      55.95
     ],
     [
-     12.1467,
-     56.4262
+     12.655,
+     56.04
+    ],
+    [
+     12.5,
+     56.14
+    ],
+    [
+     12.0545,
+     56.5208
     ],
     [
      11.6,
@@ -800,20 +916,44 @@
      58.1
     ],
     [
-     7.216,
-     58.5076
+     7.3,
+     57.85
     ],
     [
-     5.8,
-     58.9
+     6.5,
+     57.95
     ],
     [
-     5.4065,
-     59.4506
+     5.45,
+     58.55
     ],
     [
-     5.0,
+     5.2,
+     59.0
+    ],
+    [
+     4.95,
+     59.3
+    ],
+    [
+     4.95,
      60.0
+    ],
+    [
+     5.05,
+     60.13
+    ],
+    [
+     5.18,
+     60.2
+    ],
+    [
+     5.18,
+     60.3
+    ],
+    [
+     5.24,
+     60.36
     ],
     [
      5.3233,
@@ -884,10 +1024,6 @@
     [
      10.5514,
      53.379
-    ],
-    [
-     10.4079,
-     53.2487
     ]
    ],
    "entity": {
@@ -958,32 +1094,68 @@
      56.9
     ],
     [
-     12.1467,
-     56.4262
+     12.0545,
+     56.5208
+    ],
+    [
+     12.5,
+     56.14
+    ],
+    [
+     12.655,
+     56.04
     ],
     [
      12.68,
      55.95
     ],
     [
-     12.9,
-     55.2
+     12.62,
+     55.88
     ],
     [
-     14.2016,
-     55.1569
+     12.75,
+     55.82
     ],
     [
-     15.5,
-     55.1
+     12.86,
+     55.62
     ],
     [
-     16.5643,
-     54.8586
+     12.72,
+     55.35
     ],
     [
-     17.6157,
-     54.6079
+     12.75,
+     54.85
+    ],
+    [
+     13.4,
+     54.95
+    ],
+    [
+     14.3011,
+     54.9033
+    ],
+    [
+     15.2,
+     54.85
+    ],
+    [
+     16.2648,
+     54.8927
+    ],
+    [
+     17.3316,
+     54.926
+    ],
+    [
+     18.4,
+     54.95
+    ],
+    [
+     18.95,
+     54.6
     ],
     [
      18.654,
@@ -1004,7 +1176,7 @@
    "id": "lubeck-hamburg",
    "title": "Lübeck and Hamburg join hands",
    "time": "1241",
-   "narrative": "By the early thirteenth century German merchants sailing from Lübeck had joined the Gotlanders of Visby in the trade to Novgorod, the great market of the Russian north, where they kept a trading yard of their own, the Peterhof. In 1241 Lübeck, with its harbour on the Baltic and its fishing grounds, allied with Hamburg, which commanded the routes carrying salt from Lüneburg. The short land link between the two towns let goods pass from one sea to the other without sailing round Denmark.",
+   "narrative": "By the early thirteenth century German merchants sailing from Lübeck had joined the Gotlanders of Visby in the trade to Novgorod, the great market of the Russian north, where they kept a trading yard of their own, the Peterhof. In 1241 Lübeck, with access to the fishing grounds of the Baltic and the North Sea, allied with Hamburg, which controlled the salt-trade routes from Lüneburg. Lübeck, the nearest point on the Baltic to Hamburg, became a transshipment port for trade between the two seas.",
    "positions": {
     "cog-east": {
      "at": [
@@ -1023,40 +1195,20 @@
        54.226128
       ],
       [
-       13.491,
-       54.7933
+       11.5,
+       54.4
       ],
       [
-       14.6,
-       54.95
+       13.4,
+       54.8
       ],
       [
-       15.4424,
-       55.506
-      ],
-      [
-       16.3087,
-       56.0561
+       15.3,
+       54.85
       ],
       [
        17.2,
        56.6
-      ],
-      [
-       17.7413,
-       57.1201
-      ],
-      [
-       18.298,
-       57.6379
-      ],
-      [
-       19.3726,
-       58.068
-      ],
-      [
-       20.4731,
-       58.4888
       ],
       [
        17.961974,
@@ -1123,15 +1275,15 @@
    "id": "london",
    "title": "A charter in London",
    "time": "1266–1282",
-   "narrative": "In the west the merchants of Cologne already held privileges in England. In 1266 King Henry III granted the Hansa of Lübeck and Hamburg a charter of their own, and in 1282 the Cologne and Baltic groups joined to form a single Hanseatic colony in London, later known as the Steelyard, beside London Bridge. Bruges in Flanders became the other western pole of the trade. In the east the merchants twice blockaded Novgorod, in 1268 and 1277–1278, to defend their privileges there.",
+   "narrative": "In the west the merchants of Cologne already held privileges in England. In 1266 King Henry III granted the Hansa of Lübeck and Hamburg a charter of their own, and in 1282 the Cologne Hansa and the Wendish Hansa joined to form the Hanseatic colony in London, later known as the Steelyard, beside London Bridge, though they did not fully merge until the fifteenth century. In Flanders the merchants pressed Bruges by moving their market to Aardenburg from 1280 to 1282. In the east they blockaded Novgorod in 1268 and again in 1277–1278.",
    "positions": {
     "cog-east": {
      "state": "hidden"
     },
     "cog-west": {
      "at": [
-      0.487408,
-      51.457441
+      0.75,
+      51.49
      ]
     }
    },
@@ -1145,35 +1297,35 @@
        53.909928
       ],
       [
-       7.4978,
-       53.8534
+       8.4,
+       53.95
       ],
       [
        6.6,
        53.75
       ],
       [
-       5.6936,
-       53.4534
-      ],
-      [
-       4.8,
-       53.15
-      ],
-      [
-       4.1905,
-       52.4515
+       4.6,
+       53.1
       ],
       [
        3.6,
        51.75
       ],
       [
-       0.487408,
-       51.457441
+       2.6,
+       51.4
+      ],
+      [
+       1.5,
+       51.45
+      ],
+      [
+       0.75,
+       51.49
       ]
      ],
-     "label": "grain, furs and wax west; wool and cloth east"
+     "label": "grain, furs and wax west; cloth east"
     }
    ],
    "date": {
@@ -1228,17 +1380,17 @@
   },
   {
    "id": "kontore",
-   "title": "Kontore and a diet",
+   "title": "The Kontore organise",
    "time": "1347–1356",
-   "narrative": "By the middle of the fourteenth century the four great foreign trading houses, the Kontore at Novgorod, Bergen, Bruges and London, were organised corporations with their own treasuries, courts and seals. At Bergen the Germans traded grain for dried stockfish, and in Scania their seasonal stations salted the herring of the Sound. In 1347 the Bruges Kontor divided its members into three regional thirds, and in 1356 a diet of the towns met at Lübeck. The Black Death had just struck many of the towns in 1349 and 1350.",
+   "narrative": "By the middle of the fourteenth century the four great foreign trading houses, the Kontore at Novgorod, Bergen, Bruges and London, were organised corporations with their own treasuries, courts and seals. At Bergen the Germans traded grain for dried stockfish, and in Scania some thirty seasonal stations, the vitten, produced salted herring. In 1347 the Bruges Kontor divided its members into three regional thirds, and in 1356 a Hanseatic meeting, held to prepare the first diet of the towns or one of the first, confirmed that statute. The Black Death had swept through Germany and Scandinavia between 1348 and 1350; it reached Norway in 1349 and spread to Bergen.",
    "positions": {
     "cog-west": {
      "state": "hidden"
     },
     "cog-bergen": {
      "at": [
-      4.86816,
-      60.262602
+      5.05,
+      60.13
      ]
     }
    },
@@ -1252,44 +1404,80 @@
        54.31606
       ],
       [
+       12.15,
+       54.5
+      ],
+      [
+       12.75,
+       54.85
+      ],
+      [
+       12.72,
+       55.35
+      ],
+      [
+       12.86,
+       55.62
+      ],
+      [
+       12.75,
+       55.82
+      ],
+      [
+       12.62,
+       55.88
+      ],
+      [
        12.68,
        55.95
       ],
       [
-       12.1467,
-       56.4262
+       12.655,
+       56.04
+      ],
+      [
+       12.5,
+       56.14
       ],
       [
        11.6,
        56.9
       ],
       [
-       11.1805,
-       57.3757
-      ],
-      [
        10.75,
        57.85
-      ],
-      [
-       9.6788,
-       57.9795
       ],
       [
        8.6,
        58.1
       ],
       [
-       7.216,
-       58.5076
+       7.3,
+       57.85
       ],
       [
-       5.8,
-       58.9
+       6.5,
+       57.95
       ],
       [
-       4.86816,
-       60.262602
+       5.45,
+       58.55
+      ],
+      [
+       5.2,
+       59.0
+      ],
+      [
+       4.95,
+       59.3
+      ],
+      [
+       4.95,
+       60.0
+      ],
+      [
+       5.05,
+       60.13
       ]
      ],
      "label": "grain north, stockfish south"
@@ -1332,7 +1520,7 @@
     {
      "name": "Black Death",
      "wikidata": "Q42005",
-     "role": "struck the towns in 1349–1350"
+     "role": "reached Germany and Scandinavia, 1348–1350"
     }
    ],
    "features": {
@@ -1363,21 +1551,21 @@
    "id": "visby-falls",
    "title": "Valdemar IV takes Gotland",
    "time": "1361–1362",
-   "narrative": "In July 1361 King Valdemar IV of Denmark landed on Gotland and took Visby, opening a war with the Hanseatic towns over Gotland, Scania and the Sound. The Baltic towns struck back, but on 8 July 1362 the Danish fleet beat theirs off Helsingborg, and the Lübeck mayor Johann Wittenborg who had led it was later tried and executed at home. With the Sound contested, the herring fair in Scania and the voyages to Bergen were disrupted, and a truce in 1365 favoured Denmark.",
+   "narrative": "In July 1361 King Valdemar IV of Denmark landed on Gotland and took Visby, opening a war with the Hanseatic towns over Gotland, Scania and the Sound. The Wendish and Pomeranian towns broke off trade with Denmark and declared war, but on 8 July 1362 the Danish fleet beat theirs off Helsingborg, and the Lübeck mayor Johann Wittenborg who had led it was later tried and executed at home. Plans for a second expedition came to nothing, and a truce in 1365 favoured Denmark.",
    "positions": {
     "cog-bergen": {
      "state": "hidden"
     },
     "danish-fleet": {
      "at": [
-      12.510489,
-      56.008227
+      12.67,
+      55.99
      ]
     },
     "hansa-fleet": {
      "at": [
-      12.446086,
-      55.84635
+      12.66,
+      55.94
      ],
      "state": "routed"
     }
@@ -1392,12 +1580,28 @@
        54.31606
       ],
       [
-       12.3,
-       55.3
+       12.15,
+       54.5
       ],
       [
-       12.446086,
-       55.84635
+       12.75,
+       54.85
+      ],
+      [
+       12.72,
+       55.35
+      ],
+      [
+       12.86,
+       55.62
+      ],
+      [
+       12.75,
+       55.82
+      ],
+      [
+       12.66,
+       55.94
       ]
      ],
      "label": "Hanseatic fleet"
@@ -1406,8 +1610,8 @@
    "notes": [
     {
      "at": [
-      12.220673,
-      56.116146
+      12.66,
+      56.04
      ],
      "text": "Danish victory, 8 July 1362",
      "kind": "clash"
@@ -1435,8 +1639,8 @@
      "role": "took Visby, 1361"
     },
     {
-     "name": "Denmark",
-     "wikidata": "Q35",
+     "name": "Kingdom of Denmark",
+     "wikidata": "Q28846511",
      "show": true
     },
     {
@@ -1461,9 +1665,6 @@
      "held_by": "denmark",
      "label": "Visby (Danish from 1361)"
     },
-    "bergen-lane": {
-     "state": "disrupted"
-    },
     "scania": {
      "state": "contested"
     }
@@ -1473,7 +1674,7 @@
    "id": "confederation",
    "title": "The Confederation of Cologne",
    "time": "1367–1369",
-   "narrative": "Angered by the truce, the Prussian towns, Holland and Zeeland, and in the end the Wendish towns around Lübeck, bound themselves together at Cologne in November 1367. In 1368 their ships sacked Copenhagen and raided the Danish and Norwegian coasts, Valdemar left his kingdom, and in 1369 Helsingborg castle fell. Control of the Sound passed to the allied towns.",
+   "narrative": "Angered by the truce and by Valdemar's harassment of Prussian ships in the Sound, the Wendish towns around Lübeck, the Prussian towns and towns of Holland and Zeeland bound themselves together at Cologne on 19 November 1367. In 1368 their ships sacked Copenhagen and raided the Danish and Norwegian coasts, Valdemar left his kingdom, and when Helsingborg fell in September 1369 the Danish council sued for peace.",
    "positions": {
     "danish-fleet": {
      "state": "hidden"
@@ -1498,12 +1699,12 @@
      "type": "attack",
      "path": [
       [
-       12.446086,
-       55.84635
+       12.66,
+       55.94
       ],
       [
-       12.2,
-       55.2
+       12.75,
+       55.82
       ],
       [
        12.71368,
@@ -1571,11 +1772,11 @@
     {
      "name": "Helsingborg",
      "wikidata": "Q25411",
-     "role": "castle taken 1369"
+     "role": "taken 1369"
     },
     {
-     "name": "Denmark",
-     "wikidata": "Q35",
+     "name": "Kingdom of Denmark",
+     "wikidata": "Q28846511",
      "show": true
     }
    ],
@@ -1595,7 +1796,7 @@
    "id": "stralsund",
    "title": "The Peace of Stralsund",
    "time": "24 May 1370",
-   "narrative": "At Stralsund on 24 May 1370 Denmark made peace on the towns' terms. For fifteen years they held the fortresses on the Scanian shore of the Sound and a share of their revenues, their privileges in the Scanian herring trade were confirmed, and they gained a say over the next Danish king. The treaty marked the height of Hanseatic power; the lanes through the Sound reopened, and Gotland stayed Danish.",
+   "narrative": "At Stralsund on 24 May 1370 Denmark made peace on the towns' terms. For fifteen years they held four fortresses on the Scanian shore of the Sound, Malmö, Helsingborg, Skanör and Falsterbo, with two-thirds of their revenues; German merchants in Scania were freed from tolls, Denmark assured the towns free trade in the Baltic, and they gained a say in the election of Danish kings. The treaty marked the height of Hanseatic power. Visby's freedom was restored, though Gotland itself stayed Danish.",
    "positions": {
     "dutch-ships": {
      "state": "hidden"
@@ -1617,8 +1818,20 @@
        55.65972
       ],
       [
-       12.6,
-       55.0
+       12.7,
+       55.55
+      ],
+      [
+       12.72,
+       55.35
+      ],
+      [
+       13.0,
+       54.9
+      ],
+      [
+       13.12,
+       54.66
       ],
       [
        13.26708,
@@ -1658,13 +1871,10 @@
     "copenhagen": {
      "state": null
     },
-    "bergen-lane": {
-     "state": null
-    },
     "scania": {
      "state": "held",
      "held_by": "hansa",
-     "label": "Scania (Hanseatic for 15 years)"
+     "label": "Scanian forts (Hanseatic, 1370–1385)"
     }
    }
   },
@@ -1672,7 +1882,7 @@
    "id": "canal-and-pirates",
    "title": "A canal, pirates and Gotland",
    "time": "1391–1398",
-   "narrative": "Between 1391 and 1398 Lübeck dug the Stecknitz Canal toward Lauenburg on the Elbe, giving Lüneburg salt a water route to its harbour. The Baltic had become unsafe: the Victual Brothers, privateers first hired in a war over the Swedish crown, seized Visby and preyed on shipping. In 1398 the Teutonic Order, backed by the Prussian towns, drove them out of Gotland, and that year a consortium of Hanseatic towns handed back Stockholm, which it had governed since 1395.",
+   "narrative": "Between 1391 and 1398 Lübeck and Eric IV of Saxe-Lauenburg built the Stecknitz Canal from Lübeck to Lauenburg on the Elbe, and in July 1398 the first barges of Lüneburg salt reached Lübeck. The Baltic had become unsafe: the Victual Brothers, privateers hired in 1392 to fight for the captive King Albert of Sweden against Margaret I of Denmark, seized Visby and preyed on shipping. In 1398 the Teutonic Order, backed by the Prussian towns, drove them out of Gotland, and that year Stockholm, governed since 1395 by a consortium of seven Hanseatic towns, passed to Margaret.",
    "positions": {
     "hansa-fleet": {
      "state": "hidden"
@@ -1726,6 +1936,15 @@
      "state": "captured",
      "held_by": null,
      "label": "Visby (Teutonic Order, 1398)"
+    },
+    "scania": {
+     "state": null,
+     "held_by": null,
+     "label": "Scania herring fair"
+    },
+    "helsingborg": {
+     "state": null,
+     "held_by": null
     }
    }
   },
@@ -1733,13 +1952,13 @@
    "id": "dutch-rivals",
    "title": "The Dutch break in",
    "time": "1438–1441",
-   "narrative": "In the fifteenth century the Dutch and English pressed into Baltic trade. Lübeck took over the Sound toll in 1438, and in the Dutch–Hanseatic War of 1438–1441, fought mostly by privateers of the Wendish towns, the merchants of Amsterdam won free access to the Baltic. Prussian towns such as Danzig, which lived by shipping grain and timber west, gained from the Dutch carriers, whose freight was cheaper than the Hansa's.",
+   "narrative": "In the fifteenth century the Dutch and English pressed into Baltic trade. Lübeck took over the Sound toll in 1438, and in the Dutch–Hanseatic War of 1438–1441, fought mostly by privateers of the Wendish towns, the merchants of Amsterdam won free access to the Baltic. Keeping up the blockade of the grain trade ran against the interest of the Prussian towns such as Danzig, which shipped grain and timber west, and Dutch freight costs were much lower than the Hansa's.",
    "positions": {
     "dutch-ships": {
      "state": "ready",
      "at": [
-      18.345409,
-      54.618096
+      18.75,
+      54.48
      ]
     }
    },
@@ -1753,44 +1972,76 @@
        52.912692
       ],
       [
-       7.6897,
-       55.8674
+       5.1,
+       53.35
       ],
       [
-       7.9895,
-       56.5341
+       7.4,
+       55.2
       ],
       [
        8.3,
        57.2
       ],
       [
-       9.5141,
-       57.5309
-      ],
-      [
        10.75,
        57.85
-      ],
-      [
-       11.1805,
-       57.3757
       ],
       [
        11.6,
        56.9
       ],
       [
-       12.1467,
-       56.4262
+       12.5,
+       56.14
+      ],
+      [
+       12.655,
+       56.04
       ],
       [
        12.68,
        55.95
       ],
       [
-       18.345409,
-       54.618096
+       12.62,
+       55.88
+      ],
+      [
+       12.75,
+       55.82
+      ],
+      [
+       12.86,
+       55.62
+      ],
+      [
+       12.72,
+       55.35
+      ],
+      [
+       12.75,
+       54.85
+      ],
+      [
+       13.4,
+       54.95
+      ],
+      [
+       15.2,
+       54.85
+      ],
+      [
+       18.4,
+       54.95
+      ],
+      [
+       18.95,
+       54.6
+      ],
+      [
+       18.75,
+       54.48
       ]
      ],
      "label": "Dutch grain ships"
@@ -1824,6 +2075,10 @@
    "features": {
     "stecknitz": {
      "state": null
+    },
+    "visby": {
+     "state": null,
+     "label": "Visby"
     },
     "amsterdam": {
      "active": true
@@ -1901,7 +2156,7 @@
    "id": "steelyard-closes",
    "title": "The Kontore close",
    "time": "1520–1598",
-   "narrative": "As Atlantic trade grew, the western Kontore withered. The Bruges house moved to Antwerp in 1520, as the Zwin inlet that served Bruges silted up, and the Antwerp house closed in 1593. In 1597 Elizabeth I expelled the Hansa from London and the Steelyard was shut the next year. Only the Bergen Kontor lived on, until 1754, while the princes of Denmark, Sweden and the German lands reined in the towns.",
+   "narrative": "As Atlantic trade grew, the western Kontore withered. The Bruges house moved to Antwerp in 1520, as the Zwin inlet that served Bruges silted up, and the Antwerp house closed in 1593. In 1597 Elizabeth I expelled the Hansa from London and the Steelyard was shut the next year; the London Kontor returned in 1606 under James I but could not recover. The Bergen Kontor lasted until 1754. Meanwhile Denmark-Norway took control of the southern Baltic, Sweden regained control of its own trade, and the German princes curbed the independence of the towns.",
    "date": {
     "year": 1520,
     "end": {

@@ -45,7 +45,7 @@ def build() -> dict:
     st = Story()
 
     # ---- Step 1: blockade
-    st.step("blockade", "Blockade off the bay", "12 September to 12 October",
+    st.step("blockade", "Blockade off the bay", "12 September to 4 October",
             """Navarino Bay, about five kilometres long and sheltered by the islet of Sphacteria, was the Ottoman
             navy's main base in the Peloponnese. Ibrahim Pasha's fleet, which left Alexandria on 5 August and
             joined other Ottoman ships there on 8 September, lay at anchor inside. Codrington arrived off the
@@ -87,19 +87,21 @@ def build() -> dict:
     st.step("prepare", "Off the entrance", "1:30 p.m., 20 October",
             """Inside, the Ottoman-Egyptian fleet stood in a horseshoe plan devised by the French officer
             Letellier: three lines from Navarino fort round to the Sphacteria battery, ships of the line and large
-            frigates in front, corvettes and brigs behind to fire through the gaps, fireships on the ends. Outside,
+            frigates in front, the remaining frigates and smaller vessels behind to fire through the gaps, corvettes
+            and fireships on the ends. Outside,
             Codrington signalled to prepare for action. Gun ports stayed half open and captains were ordered to fire
             only if attacked. The wind blew from the south-west, straight up the entrance.""",
             camera=CAM_WIDE)
-    st.put("br-line", at=P(-300, -4300), move="sail")
-    st.put("br-frig", at=P(-430, -4150), move="sail")
-    st.put("br-small", at=P(-150, -4100), move="sail")
-    st.put("fr-sirene", at=P(130, -4450), move="sail")
-    st.put("fr-line", at=P(170, -4250), move="sail")
-    st.put("fr-breslaw", at=P(190, -4100), move="sail")
-    st.put("fr-small", at=P(330, -4200), move="sail")
-    st.put("ru-line", at=P(-800, -4500), move="sail")
-    st.put("ru-frig", at=P(-950, -4300), move="sail")
+    # approach order conjectural: British then French in one line, Russians to port, slightly behind
+    st.put("br-line", at=P(-100, -3900), move="sail")
+    st.put("br-frig", at=P(-100, -4150), move="sail")
+    st.put("br-small", at=P(-100, -4350), move="sail")
+    st.put("fr-sirene", at=P(-100, -4550), move="sail")
+    st.put("fr-line", at=P(-100, -4750), move="sail")
+    st.put("fr-breslaw", at=P(-100, -4950), move="sail")
+    st.put("fr-small", at=P(0, -5150), move="sail")
+    st.put("ru-line", at=P(-700, -4750), move="sail")
+    st.put("ru-frig", at=P(-700, -5050), move="sail")
     st.note(P(-300, -3800), "Signal: prepare for action", "event")
 
     # ---- Step 4: entry
@@ -110,15 +112,15 @@ def build() -> dict:
             was 1,500 m wide but only about 1,000 m usable because of rocks. A launch brings Ibrahim's protest. Codrington
             replies that he has come to give orders, not to receive them.""",
             camera=CAM_ENTRY)
-    st.put("br-line", at=P(-300, -3300), move="sail")
-    st.put("br-frig", at=P(-430, -3100), move="sail")
-    st.put("br-small", at=P(-150, -3450), move="sail")
-    st.put("fr-sirene", at=P(60, -3550), move="sail")
-    st.put("fr-line", at=P(150, -3250), move="sail")
-    st.put("fr-breslaw", at=P(180, -3450), move="sail")
-    st.put("fr-small", at=P(380, -3350), move="sail")
-    st.put("ru-line", at=P(-850, -3600), move="sail")
-    st.put("ru-frig", at=P(-1000, -3750), move="sail")
+    st.put("br-line", at=P(-100, -3050), move="sail")
+    st.put("br-frig", at=P(-100, -3350), move="sail")
+    st.put("br-small", at=P(-100, -3600), move="sail")
+    st.put("fr-sirene", at=P(-100, -3800), move="sail")
+    st.put("fr-line", at=P(-100, -4050), move="sail")
+    st.put("fr-breslaw", at=P(-100, -4300), move="sail")
+    st.put("fr-small", at=P(0, -4500), move="sail")
+    st.put("ru-line", at=P(-700, -4000), move="sail")
+    st.put("ru-frig", at=P(-700, -4300), move="sail")
     st.note(P(-300, -2950), "Entrance passed unopposed", "event")
 
     # ---- Step 5: anchoring
@@ -133,47 +135,48 @@ def build() -> dict:
     st.put("br-line", facing_off(ot_c, depth=50, gap=120, width=420, facing=0), move="advance")
     st.put("br-frig", at=P(-640, -1500), facing=0, width=170, depth=60, move="advance")
     st.put("fr-sirene", at=P(420, -2750), move="sail")
-    st.put("fr-line", at=P(480, -2450), move="sail")
-    st.put("fr-breslaw", at=P(-80, -2800), move="sail")
+    st.put("fr-line", at=P(400, -3050), move="sail")
+    st.put("fr-breslaw", at=P(300, -3300), move="sail")
     st.put("fr-small", at=P(650, -2900), move="sail")
-    st.put("ru-line", at=P(-850, -2700), move="sail")
-    st.put("ru-frig", at=P(-700, -3050), move="sail")
+    st.put("ru-line", at=P(-850, -3150), move="sail")
+    st.put("ru-frig", at=P(-700, -3450), move="sail")
     st.put("br-small", at=P(250, -2900), move="sail")
 
     # ---- Step 6: fireship, first shots
-    st.step("fireship", "The fireship and the first shots", "About 2:20 p.m.",
-            """At the mouth Captain Fellowes of Dartmouth, with two brigs and four schooners, was watching the
+    st.step("fireship", "The fireship and the first shots", "About 2:15 p.m.",
+            """By the Allied account, at the mouth Captain Fellowes of Dartmouth, with two brigs and four schooners, was watching the
             corvettes and fireships on the Ottoman left. He saw a fireship being readied and sent a boat to make the
             crew desist. The Ottomans fired on the boat and lit the fireship. A cutter sent to tow it away was also
             fired on, and Fellowes had his men cover it with muskets. Sirene, entering at the tail of the line,
-            joined in and an Ottoman corvette hit her with its guns.""",
+            joined in with muskets and an Ottoman corvette attacked her with its guns.""",
             camera=CAM_FIRE)
     st.put("br-small", at=P(250, -2450), facing=0, width=180, depth=50, move="advance", state="engaged")
     st.put("ot-fire", state="engaged")
     st.put("fr-sirene", at=P(380, -2600), move="advance", state="engaged")
-    st.put("ot-fort", state="engaged")
     st.note(P(500, -2250), "Fireship lit; first shots", "clash")
     st.note(P(150, -2650), "Fellowes' boat fired on", "event", conjectural=True)
 
     # ---- Step 7: French sector
     ot_l = st.pl("ot-left")
-    st.step("french", "The French on the Egyptian wing", "About 2:30 p.m.",
-            """The chain reaction ran along the line within minutes. Scipion, behind Rigny's Sirene, was hit by
-            Egyptian frigates on both sides, by the fort and by a fireship that jammed under her bowsprit and set
+    st.step("french", "The French on the Egyptian wing", "About 2:15 to 4 p.m.",
+            """The chain reaction ran along the line, and within a short time the fighting was general. Scipion,
+            behind Rigny's Sirene, was hit by Egyptian frigates on both sides, by the shore batteries and by a
+            fireship that jammed under her bowsprit and set
             her fore sails alight. Her crew went on firing while Trident took the fireship in tow with help from
-            Dartmouth. Sirene fought a long duel with the 64-gun Ihsania until the Ottoman frigate blew up, then
+            Dartmouth. Sirene fought a long duel with the 64-gun frigate Ihsania until Ihsania blew up, then
             with Trident and Scipion silenced the fort.""",
             camera=CAM_FRENCH)
     st.put("fr-sirene", at=rel(ot_l["at"], 235, ahead=150, right=-170), facing=55, width=110, depth=60, move="advance", state="engaged")
     st.put("fr-line", at=rel(ot_l["at"], 235, ahead=150, right=130), facing=55, width=230, depth=60, move="advance", state="engaged")
     st.put("fr-small", at=P(650, -2350), facing=0, width=170, depth=60, move="advance")
     st.put("ot-left", state="engaged")
+    st.put("ot-fort", state="engaged")
     st.put("ot-fire", state="burning")
     st.note(rel(ot_l["at"], 235, ahead=80), "Ihsania blows up", "death", conjectural=True)
     st.note(P(780, -2150), "Scipion nearly lost to fireship", "event")
 
     # ---- Step 8: centre
-    st.step("centre", "Asia in the centre", "About 3 p.m.",
+    st.step("centre", "Asia in the centre", "About 2:15 to 4 p.m.",
             """Codrington's Asia lay between the Capitan Bey's flagship Fahti Bahri and Moharram Bey's frigate
             Guerriere. Moharram sent word that he would not attack, so Asia pounded the poorly manned Fahti Bahri.
             When Codrington's Greek interpreter was shot dead boarding Guerriere, she opened fire and was soon a
@@ -181,21 +184,21 @@ def build() -> dict:
             the line until Breslaw left the French and came to her help.""",
             camera=CAM_CENTRE)
     st.put("fr-breslaw", at=P(-380, -1050), facing=0, width=110, depth=60, move="advance", state="engaged", conjectural=True)
+    ot_r = st.pl("ot-right")
+    st.put("ru-line", facing_off(ot_r, depth=60, gap=120, width=330, facing=315), move="advance", state="engaged")
     st.put("br-line", state="engaged")
     st.put("ot-centre", state="engaged")
     st.put("ot-second", state="engaged")
-    st.note(P(-100, -1000), "Guerriere set ablaze", "death", conjectural=True)
+    st.note(P(-430, -820), "Guerriere set ablaze", "death", conjectural=True)
 
     # ---- Step 9: Russians
-    st.step("russians", "The Russians on the exposed wing", "About 3:30 p.m.",
+    st.step("russians", "The Russians on the exposed wing", "About 2:15 to 4 p.m.",
             """The Russians under Van Heiden anchored last, on the right end of the Ottoman crescent, the most
             exposed position. Azov sank or disabled three large frigates and a corvette but took 153 hits, several
             below the waterline. The British frigates Armide and Talbot at first faced the Ottoman right-wing
             frigates and the Sphacteria battery alone, since their other two frigates were away, until the Russian
             frigates came up and saved them.""",
             camera=CAM_RUSS)
-    ot_r = st.pl("ot-right")
-    st.put("ru-line", facing_off(ot_r, depth=60, gap=120, width=330, facing=315), move="advance", state="engaged")
     st.put("ru-frig", at=rel(ot_r["at"], 135, ahead=150, right=-200), facing=315, width=170, depth=60, move="advance", state="engaged")
     st.put("br-frig", state="engaged")
     st.put("ot-right", state="engaged")
@@ -205,7 +208,7 @@ def build() -> dict:
     # ---- Step 10: first line broken
     st.step("first-line", "The first line is broken", "About 4 p.m.",
             """By around four o'clock all three Ottoman ships of the line and most of the large frigates of the
-            front line were finished, and the fort and the Sphacteria battery were silent. The small British and
+            front line were finished. The small British and
             French vessels under Dartmouth had kept the fireships away: apart from the attack on Scipion not one
             struck a target. The smaller craft of the second and third lines now lay open to Allied ships of the
             line, all of which were still fighting.""",
@@ -213,15 +216,14 @@ def build() -> dict:
     st.put("ot-centre", state="destroyed")
     st.put("ot-left", state="burning")
     st.put("ot-right", state="burning")
-    st.put("ot-fort", state="destroyed")
-    st.put("ot-batt", state="destroyed")
+    st.put("ot-fort", state="ready")  # battery silenced (no "silenced" state)
     st.put("ot-fire", state="destroyed")
     st.put("br-small", state="ready")
     st.put("fr-small", state="ready")
     st.note(P(-100, -700), "Tahir's Ghiuh Rewan destroyed", "death")
 
     # ---- Step 11: destruction
-    st.step("destruction", "Destruction of the rear lines", "4 to 6 p.m.",
+    st.step("destruction", "Destruction of the rear lines", "About 4 p.m. to dusk",
             """Codrington twice tried to order a ceasefire, but his signals vanished in the smoke or were ignored.
             Within two hours virtually the whole Ottoman fleet was destroyed, despite the bravery of its crews,
             which Codrington himself praised. Many dismasted hulks that could have been repaired were fired or
@@ -244,11 +246,12 @@ def build() -> dict:
     st.step("aftermath", "A shattered fleet", "Dusk, 20 October",
             """When the guns fell silent at dusk only eight of the 78 Ottoman and Egyptian vessels were seaworthy.
             Codrington reported 181 Allied dead and 480 wounded; Letellier gave about 3,000 Ottoman dead and 1,109
-            wounded, though Codrington thought the proportion might be reversed. Azov, Gangut and Iezekiil were
-            disabled, the three British ships of the line had to go home for repair, and no Allied ship was sunk.""",
+            wounded, though Codrington thought the reverse more likely. Azov, Gangut and Iezekiil were disabled,
+            and the three British ships of the line had to go home for repair.""",
             camera=CAM_LATE)
     st.put("ot-second", state="destroyed")
     st.put("ot-third", state="destroyed")
+    st.put("ot-batt", state="ready")
     st.put("br-line", state="ready")
     st.put("fr-sirene", state="ready")
     st.put("fr-line", state="ready")
@@ -263,22 +266,27 @@ def build() -> dict:
         title="Battle of Navarino", date_label="20 October 1827", year=1827,
         intro="""On 20 October 1827 a combined British, French and Russian fleet sailed into Navarino Bay on the
         south-west coast of the Peloponnese, where an Ottoman-Egyptian fleet lay at anchor. The Allies meant to
-        press an armistice on the Ottomans during the Greek War of Independence and had decided, after weeks of
-        blockade, that the only practical way was a show of force inside the harbour. Shots exchanged at the
-        harbour mouth grew into a general engagement fought mostly at point-blank range between anchored ships.
+        press an armistice on the Ottomans during the Greek War of Independence. After weeks of blockade they
+        judged a winter blockade impracticable and decided to anchor inside the harbour, a move Codrington said
+        was meant only as a show of force. Shots exchanged at the harbour mouth grew into a general engagement
+        fought mostly at very close range between anchored ships.
         In about four hours the Ottoman fleet was wrecked, at small cost to the Allies.""",
         outcome="Decisive Allied victory: most of the Ottoman-Egyptian fleet was destroyed; Allied losses were 181 killed and 480 wounded.",
         uncertainty="""Positions of individual ships, the exact curve of the Ottoman horseshoe and the Allied
-        approach lanes are reconstructed from the general description (conjectural). The sea and mainland coast are
-        left to the base map; only Sphacteria is outlined. Who fired first is disputed,
-        and the Allies blame the Ottomans. Ottoman casualty figures, about 3,000 killed and 1,109 wounded, come from
-        Letellier through Codrington, who thought the proportion might be reversed.""",
+        approach lanes are reconstructed (conjectural). How the firing began is told in Allied accounts,
+        and Codrington said the Ottomans started it. Ottoman casualty figures, about 3,000 killed and
+        1,109 wounded, come from Letellier through Codrington, who thought the reverse more likely. Ottoman
+        strength is hard to establish: the usual figures come mainly from Letellier, passed to one of Codrington's
+        officers and enclosed in Codrington's report; another Letellier report gives 60 warships in all, and James
+        counts an effective strength of only 36. One count gives 1,252 Allied guns against 2,158 Ottoman; another, which
+        excludes smaller boats and fireships, gives 1,258 against 2,180. That no Allied ship was sunk rests on a single unnamed
+        account.""",
         sources=[{"title": "Battle of Navarino — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Navarino", "kind": "web"}],
         sides=[
             {"id": "allied", "name": "Allied squadrons", "color": "#1d4ed8",
-             "polity": {"name": "British Empire", "wikidata": "Q8680"},
+             "polity": {"name": "United Kingdom of Great Britain and Ireland", "wikidata": "Q174193"},
              "contingents": [
-                 {"id": "british", "name": "British Empire", "wikidata": "Q8680", "color": "#1d4ed8"},
+                 {"id": "british", "name": "United Kingdom of Great Britain and Ireland", "wikidata": "Q174193", "color": "#1d4ed8"},
                  {"id": "french", "name": "Bourbon Restoration in France", "wikidata": "Q207162", "color": "#38bdf8"},
                  {"id": "russian", "name": "Russian Empire", "wikidata": "Q34266", "color": "#0f766e"}],
              "commanders": [{"name": "Edward Codrington", "wikidata": "Q958853", "role": "British commander, Asia"},
@@ -301,7 +309,7 @@ def build() -> dict:
             {"id": "fr-line", "side": "allied", "contingent": "french", "kind": "warship", "label": "Scipion, Trident", "strength": "2 ships"},
             {"id": "fr-breslaw", "side": "allied", "contingent": "french", "kind": "warship", "label": "Breslaw", "strength": "84 guns"},
             {"id": "fr-small", "side": "allied", "contingent": "french", "kind": "warship", "label": "French schooners", "strength": "Alcyone, Daphne"},
-            {"id": "ru-line", "side": "allied", "contingent": "russian", "kind": "warship", "label": "Russian line ships", "strength": "Azov, Gangut, Iezekiil"},
+            {"id": "ru-line", "side": "allied", "contingent": "russian", "kind": "warship", "label": "Russian line ships", "strength": "4 ships, incl. Azov, Gangut, Iezekiil"},
             {"id": "ru-frig", "side": "allied", "contingent": "russian", "kind": "warship", "label": "Russian frigates"},
             {"id": "codrington", "side": "allied", "contingent": "british", "kind": "commander", "label": "Codrington"},
             {"id": "rigny", "side": "allied", "contingent": "french", "kind": "commander", "label": "Rigny"},

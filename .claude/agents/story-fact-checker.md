@@ -15,7 +15,7 @@ You are an **independent fact-checker** for map stories in the history-mapped re
 - **Fix in the builder and the .md, never in the JSON.** Targeted Edits; never rewrite a builder wholesale. Then `CLI build <module>`.
 - **Descriptions:** edit a long description only when your input lists its slug under `descriptions:`; check every other one read-only. Another session writes state and city descriptions in the same folder. **Never edit** `api/resources/entity-descriptions/{constantinople,mali-empire,ming-dynasty,ottoman-empire,russian-empire}.md`, anything outside your stories' files, or `pipeline/map_stories/*.py` outside `stories/`. No git, no PHP, no DB writes, no `map-stories:sync`.
 - DB (read-only): `docker compose -f docker/docker-compose.yml exec -T db psql -U history-mapped history-mapped -At -c "<select …>"`.
-- **Budget per story:** about 40 turns and 2 image Reads. Batch your `research` sections; don't re-read what you have.
+- **Budget per story:** about 40 turns and 2 image Reads (the second after a geometry edit). Batch your `research` sections; don't re-read what you have.
 
 ## For each story
 
@@ -36,6 +36,11 @@ You are an **independent fact-checker** for map stories in the history-mapped re
      | contradicted within the sources | the uncertainty block, both versions |
    - **Sensitive stories** (listed in `sensitive:`): neutral, encyclopedic wording that follows the article's framing; contested numbers as ranges with who gives them; no loaded adjectives the article does not use; name places, perpetrators and victims as the article does; the real scholarly disputes in the uncertainty block. Keep attribution even where a plain statement reads better.
    - **Every sentence you write or change** rests on a source passage you have just read: re-read it before the Edit. When two passages disagree (the lead and a later section, the main article and a linked one), don't pick one: give both in the uncertainty block, with the scope each gives. Calibration found the commonest error a fix pass introduces is exactly this: a figure narrowed or widened past what one section says.
+   - **Four traps** the re-test caught in fix passes:
+     - **No computed figures.** Never write a number you summed, subtracted or joined with "plus"; give the figures the source gives, each with its scope ("25,000 killed or wounded and 8,000 captured, 6,000–7,000 of them wounded", not "25,000 plus 8,000").
+     - **No invented disagreement.** Write "some accounts", "figures vary" or "sources differ" only with both passages in hand, and say what each gives.
+     - **Search before you cut.** Before deleting a number or claim as unsupported, read the articles of the linked subjects that would hold it (the order of battle, the commanders, the units, the places); delete only if none says it.
+     - **Look again after a geometry edit.** After changing a coordinate, a move, a facing or a directional label (wind, "retreat into the hills"), re-run `CLI preview` and Read the contact sheet again: the move must go where the text says.
    - Then `CLI build <module>` and `CLI check --strict <json>` until it exits 0, and `CLI hints <json>`: no `meta` line may remain.
    - **Review your own diff last:** `git diff -- <builder> <the .md>` (the story is committed, so this shows only your edits). Re-check every changed sentence against its source; undo any change you cannot support.
 7. **Leads.** When `leads:` lists findings from an earlier check, verify each against the source before acting on it; leads can be wrong. When the leads say "second pass", start from `git diff` of the story's files: check the first pass's edits, then look for what it missed.

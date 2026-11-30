@@ -1,8 +1,11 @@
 export const meta = {
   name: 'story-fact-check',
   description: 'Independent fact-check of committed map stories with the story-fact-checker agent: fix or report mode, 1–3 stories per agent',
-  whenToUse: 'Fact-check backfills and calibration runs. args: {slugs: [...], mode: "fix"|"report", descriptions: [...], batch: 1|2|3, model: "opus"|"sonnet", sensitive: [...], leads: {slug: text}, focus: text}',
-  phases: [{ title: 'Check', detail: 'story-fact-checker, one batch per agent' }],
+  whenToUse: 'Fact-check backfills and calibration runs. args: {slugs: [...], mode: "fix"|"report", descriptions: [...], second: [slugs given a second fix pass], batch: 1|2|3, model: "opus"|"sonnet", sensitive: [...], leads: {slug: text}, focus: text}',
+  phases: [
+    { title: 'Check', detail: 'story-fact-checker, one batch per agent' },
+    { title: 'Second pass', detail: 'a fresh checker reviews the first pass\'s diff, for the stories in args.second' },
+  ],
 }
 
 // One story's result. `findings` is one line per material finding.
@@ -35,7 +38,10 @@ const leads = args.leads || {}
 // Slugs whose long description the checker may edit (tracked story descriptions; another session writes others).
 const editable = new Set(args.descriptions || [])
 
-function input(slugs) {
+const second = new Set(args.second || [])
+const SECOND = 'SECOND PASS. Another checker has just fixed this story; its edits are uncommitted, so `git diff -- <builder> <description>` shows them. First check every changed sentence against its source (errors a fix pass introduces are the commonest kind: a figure narrowed or widened past what one section says, a direction or attribution flipped), and restore supported text it cut. Then look for material errors it missed, starting from `hints`.'
+
+function input(slugs, pass2 = false) {
   const sens = slugs.filter((s) => sensitive.has(s))
   const lead = slugs.filter((s) => leads[s]).map((s) => `--- ${s}\n${leads[s]}`).join('\n')
   return [
@@ -43,23 +49,33 @@ function input(slugs) {
     `mode: ${mode}`,
     `descriptions: ${slugs.filter((s) => editable.has(s)).join(', ') || 'none'}`,
     `sensitive: ${sens.length ? sens.join(', ') : 'none'}`,
-    `leads: ${lead ? '\n' + lead : 'none'}`,
+    `leads: ${pass2 ? SECOND : lead ? '\n' + lead : 'none'}`,
     `focus: ${args.focus || 'none'}`,
   ].join('\n')
 }
 
-async function check(slugs) {
-  const opts = { label: `${slugs.join('+')}:${mode}`, phase: 'Check', schema: RESULT, model: args.model || 'opus' }
+async function check(slugs, pass2 = false) {
+  const opts = { label: `${slugs.join('+')}:${pass2 ? 'second' : mode}`, phase: pass2 ? 'Second pass' : 'Check', schema: RESULT, model: args.model || 'opus' }
+  const text = input(slugs, pass2)
   try {
-    return await agent(input(slugs), { ...opts, agentType: 'story-fact-checker' })
+    return await agent(text, { ...opts, agentType: 'story-fact-checker' })
   } catch (e) {
-    return await agent(`Read .claude/agents/story-fact-checker.md first: it is your role definition. Follow it exactly. Your input:\n\n${input(slugs)}`, opts)
+    return await agent(`Read .claude/agents/story-fact-checker.md first: it is your role definition. Follow it exactly. Your input:\n\n${text}`, opts)
   }
+}
+
+// The second pass runs only on single-story batches in fix mode; its result is kept beside the first.
+async function again(first, slugs) {
+  if (!first || mode !== 'fix' || slugs.length !== 1 || !second.has(slugs[0])) return first
+  const r = await check(slugs, true)
+  const st = r && r.stories && r.stories[0]
+  if (st) log(`${slugs[0]} second pass: ${st.verdict} (material ${Object.values(st.material).reduce((a, b) => a + b, 0)})`)
+  return { stories: (first.stories || []).map((x) => ({ ...x, second: st || null })) }
 }
 
 const batches = []
 for (let i = 0; i < (args.slugs || []).length; i += size) batches.push(args.slugs.slice(i, i + size))
-const results = (await pipeline(batches, (b) => check(b))).filter(Boolean)
+const results = (await pipeline(batches, (b) => check(b), (r, b) => again(r, b))).filter(Boolean)
 const stories = results.flatMap((r) => r.stories || [])
 const material = stories.reduce((t, s) => t + Object.values(s.material).reduce((a, b) => a + b, 0), 0)
 const missing = (args.slugs || []).filter((s) => !stories.some((x) => x.slug === s))

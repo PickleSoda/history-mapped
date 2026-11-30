@@ -9,9 +9,9 @@
  "title": "Battle of Tours",
  "date_label": "10 October 732",
  "year": 732,
- "intro": "In October 732 a Frankish army under Charles Martel met an Umayyad army from al-Andalus somewhere between\n            Tours and Poitiers, in the heart of Gaul. The Umayyads, led by the governor Abd al-Rahman al-Ghafiqi, had crushed\n            Duke Odo of Aquitaine and then pushed north, perhaps drawn by the wealth of the abbey of Saint Martin at Tours.\n            Charles, called in by Odo, marched by stealth, took high ground among trees and made his veteran infantry stand\n            in a dense block. After a week of skirmishing the Umayyads charged uphill. The Franks held, Abd al-Rahman was\n            killed, and the invaders withdrew south. The exact site, the numbers and the true weight of the victory are all\n            debated.",
+ "intro": "In October 732 a Frankish army under Charles Martel met an Umayyad army from al-Andalus somewhere between\n            Tours and Poitiers, in northern Aquitaine near the border of the Frankish realm. The Umayyads, led by the governor Abd al-Rahman al-Ghafiqi, had crushed\n            Duke Odo of Aquitaine and then pushed north, perhaps drawn by the wealth of the abbey of Saint Martin at Tours.\n            Charles, called in by Odo, marched by stealth, took high ground among trees and made his veteran infantry stand\n            in a dense block. After a week of skirmishing the Umayyads charged uphill. The Franks held, Abd al-Rahman was\n            killed, and the invaders withdrew south. The exact site, the numbers and the true weight of the victory are all\n            debated.",
  "outcome": "Frankish victory: Abd al-Rahman was killed and the Umayyad army withdrew south over the Pyrenees.",
- "uncertainty": "The site is unknown; Moussais-la-Bataille is only the traditional guess and Wikidata places it near\n            Tours. All unit positions, the hill, the woods and the Clain and Vienne lines are conjectural reconstructions.\n            Army sizes (about 15,000-30,000 Franks, 20,000-30,000 Umayyads) are contested, and older claims of heavy Frankish\n            inferiority are disputed. The timing of Abd al-Rahman's death and the exact retreat are not recorded in detail.",
+ "uncertainty": "The site is unknown: most historians assume the armies met where the Clain and the Vienne join,\n            between Tours and Poitiers; another account has them gather somewhere between the two rivers north of Poitiers.\n            Unit positions, the hill and the woods are conjectural. The year is sometimes given as 733. Army sizes are\n            unknown: Gore puts the Franks at 15,000-20,000 and the Umayyads at about 20,000-25,000; Hanson puts each army\n            at 20,000-30,000; Davis gives about 30,000 Franks and 80,000 Umayyads; Schoenfeld calls more than 50,000 Umayyads logistically impossible. Most sources make the Umayyads\n            the larger force, and many historians thought the Franks outnumbered at least two to one, but the Chronicle of\n            754 says the Austrasians were the more numerous. How Abd al-Rahman died is told differently: the Chronicle of\n            754 says the Austrasians struck him in the chest when they found him; another account has part of his army\n            break off to save its plunder when the camp was attacked, leaving him exposed as he tried to rally his men; and\n            Odo's forces are said to have broken into the Umayyad camp and set it on fire. The Chronicle of 754 has the\n            Umayyads slip away in the night after one day's fighting, while Thalheimer, writing in 1874, has the combat\n            renewed the next morning. Odo may have abdicated in 735 and died in a monastery, perhaps as late as 740.",
  "sources": [
   {
    "title": "Battle of Tours - Wikipedia",
@@ -40,7 +40,7 @@
      "role": "Duke of Aquitaine"
     }
    ],
-   "strength": "c. 15,000-30,000",
+   "strength": "15,000-20,000 (Gore) to c. 30,000 (Davis)",
    "losses": "Unknown"
   },
   {
@@ -58,7 +58,7 @@
      "role": "Governor of al-Andalus"
     }
    ],
-   "strength": "c. 20,000-30,000",
+   "strength": "20,000-25,000 (Gore) to 80,000 (Davis)",
    "losses": "Abd al-Rahman killed"
   }
  ],
@@ -67,7 +67,7 @@
    "id": "franks-allies",
    "side": "franks",
    "kind": "infantry",
-   "label": "Rhenish allies"
+   "label": "Auxiliaries"
   },
   {
    "id": "franks-main",
@@ -132,99 +132,99 @@
    "label": "Wooded high ground",
    "area": [
     [
-     0.50499,
+     0.524673,
      46.742556
     ],
     [
-     0.504409,
+     0.524092,
      46.744185
     ],
     [
-     0.502705,
+     0.522388,
      46.745704
     ],
     [
-     0.499994,
+     0.519677,
      46.747007
     ],
     [
-     0.49646,
+     0.516143,
      46.748008
     ],
     [
-     0.492346,
+     0.512029,
      46.748637
     ],
     [
-     0.48793,
+     0.507613,
      46.748851
     ],
     [
-     0.483514,
+     0.503197,
      46.748637
     ],
     [
-     0.4794,
+     0.499083,
      46.748008
     ],
     [
-     0.475866,
+     0.495549,
      46.747007
     ],
     [
-     0.473155,
+     0.492838,
      46.745704
     ],
     [
-     0.471451,
+     0.491134,
      46.744185
     ],
     [
-     0.47087,
+     0.490553,
      46.742556
     ],
     [
-     0.471451,
+     0.491134,
      46.740927
     ],
     [
-     0.473155,
+     0.492838,
      46.739408
     ],
     [
-     0.475866,
+     0.495549,
      46.738105
     ],
     [
-     0.4794,
+     0.499083,
      46.737104
     ],
     [
-     0.483514,
+     0.503197,
      46.736475
     ],
     [
-     0.48793,
+     0.507613,
      46.736261
     ],
     [
-     0.492346,
+     0.512029,
      46.736475
     ],
     [
-     0.49646,
+     0.516143,
      46.737104
     ],
     [
-     0.499994,
+     0.519677,
      46.738105
     ],
     [
-     0.502705,
+     0.522388,
      46.739408
     ],
     [
-     0.504409,
+     0.524092,
      46.740927
     ]
    ],
@@ -236,99 +236,99 @@
    "label": "Trees before the Franks",
    "area": [
     [
-     0.502365,
+     0.522048,
      46.73707
     ],
     [
-     0.501828,
+     0.521511,
      46.737722
     ],
     [
-     0.500255,
+     0.519938,
      46.738329
     ],
     [
-     0.497752,
+     0.517435,
      46.738851
     ],
     [
-     0.494491,
+     0.514174,
      46.739251
     ],
     [
-     0.490694,
+     0.510377,
      46.739502
     ],
     [
-     0.486618,
+     0.506301,
      46.739588
     ],
     [
-     0.482542,
+     0.502225,
      46.739502
     ],
     [
-     0.478745,
+     0.498428,
      46.739251
     ],
     [
-     0.475484,
+     0.495167,
      46.738851
     ],
     [
-     0.472981,
+     0.492664,
      46.738329
     ],
     [
-     0.471408,
+     0.491091,
      46.737722
     ],
     [
-     0.470871,
+     0.490554,
      46.73707
     ],
     [
-     0.471408,
+     0.491091,
      46.736418
     ],
     [
-     0.472981,
+     0.492664,
      46.735811
     ],
     [
-     0.475484,
+     0.495167,
      46.735289
     ],
     [
-     0.478745,
+     0.498428,
      46.734889
     ],
     [
-     0.482542,
+     0.502225,
      46.734638
     ],
     [
-     0.486618,
+     0.506301,
      46.734552
     ],
     [
-     0.490694,
+     0.510377,
      46.734638
     ],
     [
-     0.494491,
+     0.514174,
      46.734889
     ],
     [
-     0.497752,
+     0.517435,
      46.735289
     ],
     [
-     0.500255,
+     0.519938,
      46.735811
     ],
     [
-     0.501828,
+     0.521511,
      46.736418
     ]
    ],
@@ -372,7 +372,7 @@
    "label": "Vienne",
    "line": [
     [
-     0.556165,
+     0.556164,
      46.711529
     ],
     [
@@ -388,7 +388,7 @@
      46.772683
     ],
     [
-     0.556165,
+     0.556164,
      46.792468
     ]
    ],
@@ -427,11 +427,11 @@
    "id": "raid",
    "title": "The raiders push toward the Loire",
    "time": "Summer-autumn 732",
-   "narrative": "After beating Duke Odo on the Garonne, the Umayyad army of al-Andalus moved north through Aquitaine. Its fast cavalry had outrun the supply wagons and much of the host, and it split into raiding parties while the main body followed more slowly. The prize may have been the rich abbey of Saint Martin at Tours, the holiest shrine of the West. Abd al-Rahman waited for the harvest before moving, so that the army could eat off the land.",
+   "narrative": "After beating Duke Odo on the Garonne, the Umayyad army of al-Andalus moved north through Aquitaine. Its advance force had outrun the supply wagons and a large part of the army, and it split into raiding parties while the main body followed more slowly. The prize may have been the rich abbey of Saint Martin at Tours, the holiest shrine of the West. The campaign had probably been held back until the harvest was in, so that the army could live off the land.",
    "positions": {
     "umayyad-main": {
      "at": [
-      0.46431,
+      0.483993,
       46.698939
      ],
      "facing": 20,
@@ -440,7 +440,7 @@
     },
     "umayyad-raiders": {
      "at": [
-      0.438066,
+      0.470871,
       46.70973
      ],
      "facing": 15,
@@ -461,7 +461,7 @@
    "positions": {
     "franks-main": {
      "at": [
-      0.491867,
+      0.51155,
       46.783475
      ],
      "facing": 180,
@@ -470,7 +470,7 @@
     },
     "franks-allies": {
      "at": [
-      0.481369,
+      0.501052,
       46.785273
      ],
      "facing": 180,
@@ -488,11 +488,11 @@
      "type": "march",
      "path": [
       [
-       0.491867,
+       0.51155,
        46.817649
       ],
       [
-       0.491867,
+       0.51155,
        46.783475
       ]
      ],
@@ -508,7 +508,7 @@
    "positions": {
     "franks-allies": {
      "at": [
-      0.480582,
+      0.500265,
       46.742106
      ],
      "width": 560,
@@ -518,7 +518,7 @@
     },
     "franks-main": {
      "at": [
-      0.489242,
+      0.508925,
       46.742106
      ],
      "width": 760,
@@ -528,7 +528,7 @@
     },
     "franks-levies": {
      "at": [
-      0.496459,
+      0.516142,
       46.742106
      ],
      "facing": 180,
@@ -539,7 +539,7 @@
     },
     "umayyad-main": {
      "at": [
-      0.48793,
+      0.507613,
       46.72322
      ],
      "facing": 0,
@@ -550,7 +550,7 @@
     },
     "umayyad-raiders": {
      "at": [
-      0.472184,
+      0.491867,
       46.721422
      ],
      "facing": 0,
@@ -566,11 +566,11 @@
      "type": "advance",
      "path": [
       [
-       0.481369,
+       0.501052,
        46.785273
       ],
       [
-       0.480582,
+       0.500265,
        46.742106
       ]
      ]
@@ -580,11 +580,11 @@
      "type": "advance",
      "path": [
       [
-       0.491867,
+       0.51155,
        46.783475
       ],
       [
-       0.489242,
+       0.508925,
        46.742106
       ]
      ]
@@ -594,11 +594,11 @@
      "type": "advance",
      "path": [
       [
-       0.46431,
+       0.483993,
        46.698939
       ],
       [
-       0.48793,
+       0.507613,
        46.72322
       ]
      ]
@@ -608,11 +608,11 @@
      "type": "advance",
      "path": [
       [
-       0.438066,
+       0.470871,
        46.70973
       ],
       [
-       0.472184,
+       0.491867,
        46.721422
       ]
      ]
@@ -622,18 +622,18 @@
   {
    "id": "waiting",
    "title": "A week of skirmishing",
-   "time": "c. 3-9 October 732",
-   "narrative": "For about a week neither side wished to attack. The Umayyads waited for the rest of their strength to come up and hoped to draw the Franks down into open ground; they could not judge Frankish numbers. Charles, whose men were dressed for the northern cold and whose levies were foraging and harassing the enemy, was content to wait while winter drew nearer and the invaders' food ran short.",
+   "time": "The week before 10 October 732",
+   "narrative": "For about a week neither side wished to attack. The Umayyads waited for the rest of their strength to come up and hoped to draw the Franks down into open ground; they could not judge Frankish numbers. Charles, whose men were dressed for the cold and whose levies were gathering food and harassing the enemy, waited on the high ground for them to charge uphill.",
    "positions": {
     "umayyad-raiders": {
      "at": [
-      0.47612,
+      0.495803,
       46.72412
      ]
     },
     "franks-levies": {
      "at": [
-      0.49974,
+      0.519423,
       46.740757
      ],
      "facing": 160,
@@ -648,11 +648,11 @@
      "type": "march",
      "path": [
       [
-       0.472184,
+       0.491867,
        46.721422
       ],
       [
-       0.47612,
+       0.495803,
        46.72412
       ]
      ]
@@ -662,11 +662,11 @@
      "type": "feint",
      "path": [
       [
-       0.496459,
+       0.516142,
        46.742106
       ],
       [
-       0.49974,
+       0.519423,
        46.740757
       ]
      ]
@@ -675,7 +675,7 @@
    "notes": [
     {
      "at": [
-      0.49974,
+      0.519423,
       46.734911
      ],
      "text": "Skirmishes between the lines",
@@ -692,7 +692,7 @@
    "positions": {
     "umayyad-cav-1": {
      "at": [
-      0.484649,
+      0.504332,
       46.733113
      ],
      "facing": 0,
@@ -709,7 +709,7 @@
     },
     "umayyad-main": {
      "at": [
-      0.48793,
+      0.507613,
       46.726817
      ],
      "width": 1000
@@ -721,11 +721,11 @@
      "type": "charge",
      "path": [
       [
-       0.484649,
+       0.504332,
        46.728166
       ],
       [
-       0.484649,
+       0.504332,
        46.733113
       ]
      ]
@@ -735,11 +735,11 @@
      "type": "advance",
      "path": [
       [
-       0.48793,
+       0.507613,
        46.72322
       ],
       [
-       0.48793,
+       0.507613,
        46.726817
       ]
      ]
@@ -748,7 +748,7 @@
    "notes": [
     {
      "at": [
-      0.486618,
+      0.506301,
       46.739408
      ],
      "text": "Uphill through the trees",
@@ -761,17 +761,17 @@
    "id": "repeated-charges",
    "title": "Charge after charge",
    "time": "Through the day",
-   "narrative": "The charges came again and again all day. Arab accounts say the horsemen broke into the Frankish square more than once, and western accounts agree the fight was hard. Yet the formation re-closed each time. Charles's veterans, many of them campaigning with him for years, did what contemporaries thought impossible: they stood against heavy cavalry on foot and did not break.",
+   "narrative": "The charges came again and again all day. Arab accounts say the horsemen broke into the Frankish square several times, and according to Creasy both western and Muslim histories agree the fight was hard. Yet the Franks did not break. Charles's veterans, many of them campaigning with him for years, achieved what has been considered impossible at the time: infantry withstanding a heavy cavalry charge.",
    "positions": {
     "umayyad-cav-1": {
      "at": [
-      0.483993,
+      0.503676,
       46.735991
      ]
     },
     "umayyad-cav-2": {
      "at": [
-      0.492523,
+      0.512206,
       46.732933
      ],
      "facing": 0,
@@ -782,7 +782,7 @@
     },
     "umayyad-cav-3": {
      "at": [
-      0.478745,
+      0.498428,
       46.732213
      ],
      "facing": 0,
@@ -801,11 +801,11 @@
      "type": "charge",
      "path": [
       [
-       0.484649,
+       0.504332,
        46.733113
       ],
       [
-       0.483993,
+       0.503676,
        46.735991
       ]
      ]
@@ -815,11 +815,11 @@
      "type": "charge",
      "path": [
       [
-       0.492523,
+       0.512206,
        46.727717
       ],
       [
-       0.492523,
+       0.512206,
        46.732933
       ]
      ]
@@ -829,11 +829,11 @@
      "type": "charge",
      "path": [
       [
-       0.478745,
+       0.498428,
        46.727717
       ],
       [
-       0.478745,
+       0.498428,
        46.732213
       ]
      ]
@@ -842,10 +842,10 @@
    "notes": [
     {
      "at": [
-      0.48793,
+      0.507613,
       46.738958
      ],
-     "text": "Horsemen break in, Franks re-close",
+     "text": "Horsemen break in, Franks hold",
      "kind": "clash",
      "conjectural": true
     }
@@ -855,11 +855,11 @@
    "id": "al-ghafiqi-falls",
    "title": "The Umayyad commander is killed",
    "time": "10 October 732",
-   "narrative": "Abd al-Rahman al-Ghafiqi was killed in the fighting. Loss of the governor and commander unsettled an army that had already suffered losses and carried a great deal of plunder. The line of Umayyad cavalry stalled against the Frankish block. Where exactly and how he fell is not agreed; the mainstream account places it in the day's assaults on the hill.",
+   "narrative": "Abd al-Rahman al-Ghafiqi was killed in the fighting; the Chronicle of 754 says the Austrasians struck him in the chest when they found him. His army had taken losses before the battle and was burdened with plunder, and his death left it without a leader: the surviving generals quarrelled and could not agree on who should command them the next day. Accounts differ on how he fell.",
    "positions": {
     "abd-al-rahman": {
      "at": [
-      0.485962,
+      0.505645,
       46.734462
      ],
      "state": "killed",
@@ -878,7 +878,7 @@
    "notes": [
     {
      "at": [
-      0.485962,
+      0.505645,
       46.734462
      ],
      "text": "Abd al-Rahman killed",
@@ -891,11 +891,11 @@
    "id": "withdrawal",
    "title": "The invaders withdraw",
    "time": "After the battle",
-   "narrative": "With the commander dead and the Franks still standing on their hill, the Umayyad army gave up the attempt on Tours and retreated south, back over the Pyrenees. Charles did not follow far, and the Frankish army, which had no standing force to keep it in the field, returned north. The raid on the heartland of Francia had failed.",
+   "narrative": "Night ended the fighting. According to the Chronicle of 754, at dawn the Franks saw the Umayyad tents still standing and sent officers to scout them, who found them empty: the army had slipped away in the night in tight formation. It gave up the attempt on Tours and retreated south, back over the Pyrenees. Charles Oman wrote that there was no pursuit, as Charles would not let his men leave the line.",
    "positions": {
     "umayyad-main": {
      "at": [
-      0.48793,
+      0.507613,
       46.705234
      ],
      "facing": 180,
@@ -904,7 +904,7 @@
     },
     "umayyad-raiders": {
      "at": [
-      0.47612,
+      0.495803,
       46.706133
      ],
      "facing": 180,
@@ -912,7 +912,7 @@
     },
     "umayyad-cav-1": {
      "at": [
-      0.483993,
+      0.503676,
       46.715126
      ],
      "facing": 180,
@@ -920,7 +920,7 @@
     },
     "umayyad-cav-2": {
      "at": [
-      0.492523,
+      0.512206,
       46.716026
      ],
      "facing": 180,
@@ -928,7 +928,7 @@
     },
     "umayyad-cav-3": {
      "at": [
-      0.478745,
+      0.498428,
       46.714227
      ],
      "facing": 180,
@@ -950,11 +950,11 @@
      "type": "retreat",
      "path": [
       [
-       0.48793,
+       0.507613,
        46.726817
       ],
       [
-       0.48793,
+       0.507613,
        46.705234
       ]
      ]
@@ -964,11 +964,11 @@
      "type": "retreat",
      "path": [
       [
-       0.47612,
+       0.495803,
        46.72412
       ],
       [
-       0.47612,
+       0.495803,
        46.706133
       ]
      ]
@@ -978,11 +978,11 @@
      "type": "retreat",
      "path": [
       [
-       0.483993,
+       0.503676,
        46.735991
       ],
       [
-       0.483993,
+       0.503676,
        46.715126
       ]
      ]
@@ -992,11 +992,11 @@
      "type": "retreat",
      "path": [
       [
-       0.492523,
+       0.512206,
        46.732933
       ],
       [
-       0.492523,
+       0.512206,
        46.716026
       ]
      ]
@@ -1006,11 +1006,11 @@
      "type": "retreat",
      "path": [
       [
-       0.478745,
+       0.498428,
        46.732213
       ],
       [
-       0.478745,
+       0.498428,
        46.714227
       ]
      ]
@@ -1020,28 +1020,30 @@
   {
    "id": "aftermath",
    "title": "After Tours",
-   "time": "735-739",
-   "narrative": "Charles kept pressing south. Odo died around 735 and his son Hunald took the duchy, bowing to Charles when a fresh Umayyad force entered Provence. In 735 a new governor, Uqba ibn al-Hajjaj, took Arles and Avignon and held part of Provence and Septimania for four years; Charles campaigned there in 736 and 739. Raids went on, but no large Umayyad army crossed the Pyrenees again, and Charles's prestige paved the way for the Carolingian dynasty.",
+   "time": "732-739",
+   "narrative": "After the battle Charles headed back north to Francia, leaving Odo to rule Aquitaine, but in the following years he kept pressing south. Odo died around 735 and the Aquitanian nobles proclaimed his son Hunald duke; Charles recognised him when the Umayyads entered Provence, and Hunald in turn acknowledged Charles as his overlord. In 735 a new governor, Uqba ibn al-Hajjaj, invaded, took Arles and Avignon and held part of Provence and Septimania for four years; Charles campaigned in Septimania in 736 and 739. Raids went on, but no serious Muslim expedition crossed the Pyrenees again, and the battle helped lay the foundations of the Carolingian Empire.",
    "positions": {
     "franks-main": {
      "at": [
-      0.491867,
+      0.51155,
       46.752898
-     ]
+     ],
+     "facing": 0
     },
     "franks-allies": {
      "at": [
-      0.482681,
+      0.502364,
       46.752898
      ],
+     "facing": 0,
      "frame": false
     },
     "franks-levies": {
      "at": [
-      0.498428,
+      0.518111,
       46.751998
      ],
-     "facing": 180,
+     "facing": 0,
      "frame": false
     }
    },
@@ -1051,11 +1053,11 @@
      "type": "march",
      "path": [
       [
-       0.489242,
+       0.508925,
        46.742106
       ],
       [
-       0.491867,
+       0.51155,
        46.752898
       ]
      ]
@@ -1065,11 +1067,11 @@
      "type": "march",
      "path": [
       [
-       0.480582,
+       0.500265,
        46.742106
       ],
       [
-       0.482681,
+       0.502364,
        46.752898
       ]
      ]
@@ -1079,11 +1081,11 @@
      "type": "march",
      "path": [
       [
-       0.49974,
+       0.519423,
        46.740757
       ],
       [
-       0.498428,
+       0.518111,
        46.751998
       ]
      ]

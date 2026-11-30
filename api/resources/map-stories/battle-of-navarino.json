@@ -9,9 +9,9 @@
  "title": "Battle of Navarino",
  "date_label": "20 October 1827",
  "year": 1827,
- "intro": "On 20 October 1827 a combined British, French and Russian fleet sailed into Navarino Bay on the\n        south-west coast of the Peloponnese, where an Ottoman-Egyptian fleet lay at anchor. The Allies meant to\n        press an armistice on the Ottomans during the Greek War of Independence and had decided, after weeks of\n        blockade, that the only practical way was a show of force inside the harbour. Shots exchanged at the\n        harbour mouth grew into a general engagement fought mostly at point-blank range between anchored ships.\n        In about four hours the Ottoman fleet was wrecked, at small cost to the Allies.",
+ "intro": "On 20 October 1827 a combined British, French and Russian fleet sailed into Navarino Bay on the\n        south-west coast of the Peloponnese, where an Ottoman-Egyptian fleet lay at anchor. The Allies meant to\n        press an armistice on the Ottomans during the Greek War of Independence. After weeks of blockade they\n        judged a winter blockade impracticable and decided to anchor inside the harbour, a move Codrington said\n        was meant only as a show of force. Shots exchanged at the harbour mouth grew into a general engagement\n        fought mostly at very close range between anchored ships.\n        In about four hours the Ottoman fleet was wrecked, at small cost to the Allies.",
  "outcome": "Decisive Allied victory: most of the Ottoman-Egyptian fleet was destroyed; Allied losses were 181 killed and 480 wounded.",
- "uncertainty": "Positions of individual ships, the exact curve of the Ottoman horseshoe and the Allied\n        approach lanes are reconstructed from the general description (conjectural). The sea and mainland coast are\n        left to the base map; only Sphacteria is outlined. Who fired first is disputed,\n        and the Allies blame the Ottomans. Ottoman casualty figures, about 3,000 killed and 1,109 wounded, come from\n        Letellier through Codrington, who thought the proportion might be reversed.",
+ "uncertainty": "Positions of individual ships, the exact curve of the Ottoman horseshoe and the Allied\n        approach lanes are reconstructed (conjectural). How the firing began is told in Allied accounts,\n        and Codrington said the Ottomans started it. Ottoman casualty figures, about 3,000 killed and\n        1,109 wounded, come from Letellier through Codrington, who thought the reverse more likely. Ottoman\n        strength is hard to establish: the usual figures come mainly from Letellier, passed to one of Codrington's\n        officers and enclosed in Codrington's report; another Letellier report gives 60 warships in all, and James\n        counts an effective strength of only 36. One count gives 1,252 Allied guns against 2,158 Ottoman; another, which\n        excludes smaller boats and fireships, gives 1,258 against 2,180. That no Allied ship was sunk rests on a single unnamed\n        account.",
  "sources": [
   {
    "title": "Battle of Navarino — Wikipedia",
@@ -25,14 +25,14 @@
    "name": "Allied squadrons",
    "color": "#1d4ed8",
    "polity": {
-    "name": "British Empire",
-    "wikidata": "Q8680"
+    "name": "United Kingdom of Great Britain and Ireland",
+    "wikidata": "Q174193"
    },
    "contingents": [
     {
      "id": "british",
-     "name": "British Empire",
-     "wikidata": "Q8680",
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
      "color": "#1d4ed8"
     },
     {
@@ -153,7 +153,7 @@
    "contingent": "russian",
    "kind": "warship",
    "label": "Russian line ships",
-   "strength": "Azov, Gangut, Iezekiil"
+   "strength": "4 ships, incl. Azov, Gangut, Iezekiil"
   },
   {
    "id": "ru-frig",
@@ -547,7 +547,7 @@
   {
    "id": "blockade",
    "title": "Blockade off the bay",
-   "time": "12 September to 12 October",
+   "time": "12 September to 4 October",
    "narrative": "Navarino Bay, about five kilometres long and sheltered by the islet of Sphacteria, was the Ottoman navy's main base in the Peloponnese. Ibrahim Pasha's fleet, which left Alexandria on 5 August and joined other Ottoman ships there on 8 September, lay at anchor inside. Codrington arrived off the entrance on 12 September, talked with Ibrahim on 25 September and then withdrew to Zante, leaving a frigate to watch. Twice in early October he turned Ibrahim's sorties toward Patras back to port.",
    "positions": {
     "ot-centre": {
@@ -757,60 +757,60 @@
    "id": "prepare",
    "title": "Off the entrance",
    "time": "1:30 p.m., 20 October",
-   "narrative": "Inside, the Ottoman-Egyptian fleet stood in a horseshoe plan devised by the French officer Letellier: three lines from Navarino fort round to the Sphacteria battery, ships of the line and large frigates in front, corvettes and brigs behind to fire through the gaps, fireships on the ends. Outside, Codrington signalled to prepare for action. Gun ports stayed half open and captains were ordered to fire only if attacked. The wind blew from the south-west, straight up the entrance.",
+   "narrative": "Inside, the Ottoman-Egyptian fleet stood in a horseshoe plan devised by the French officer Letellier: three lines from Navarino fort round to the Sphacteria battery, ships of the line and large frigates in front, the remaining frigates and smaller vessels behind to fire through the gaps, corvettes and fireships on the ends. Outside, Codrington signalled to prepare for action. Gun ports stayed half open and captains were ordered to fire only if attacked. The wind blew from the south-west, straight up the entrance.",
    "positions": {
     "br-line": {
      "at": [
-      21.684405,
-      36.897159
+      21.686655,
+      36.900757
      ]
     },
     "br-frig": {
      "at": [
-      21.682942,
+      21.686655,
       36.898508
      ]
     },
     "br-small": {
      "at": [
-      21.686092,
-      36.898958
+      21.686655,
+      36.89671
      ]
     },
     "fr-sirene": {
      "at": [
-      21.689243,
-      36.89581
+      21.686655,
+      36.894911
      ]
     },
     "fr-line": {
      "at": [
-      21.689693,
-      36.897609
+      21.686655,
+      36.893112
      ]
     },
     "fr-breslaw": {
      "at": [
-      21.689918,
-      36.898958
+      21.686655,
+      36.891314
      ]
     },
     "fr-small": {
      "at": [
-      21.691493,
-      36.898059
+      21.68778,
+      36.889515
      ]
     },
     "ru-line": {
      "at": [
-      21.678779,
-      36.895361
+      21.679904,
+      36.893112
      ]
     },
     "ru-frig": {
      "at": [
-      21.677091,
-      36.897159
+      21.679904,
+      36.890414
      ]
     }
    },
@@ -824,8 +824,8 @@
        36.889065
       ],
       [
-       21.684405,
-       36.897159
+       21.686655,
+       36.900757
       ]
      ]
     },
@@ -838,7 +838,7 @@
        36.890864
       ],
       [
-       21.682942,
+       21.686655,
        36.898508
       ]
      ]
@@ -852,8 +852,8 @@
        36.890864
       ],
       [
-       21.686092,
-       36.898958
+       21.686655,
+       36.89671
       ]
      ]
     },
@@ -866,8 +866,8 @@
        36.887716
       ],
       [
-       21.689243,
-       36.89581
+       21.686655,
+       36.894911
       ]
      ]
     },
@@ -880,8 +880,8 @@
        36.890864
       ],
       [
-       21.689693,
-       36.897609
+       21.686655,
+       36.893112
       ]
      ]
     },
@@ -894,8 +894,8 @@
        36.892663
       ],
       [
-       21.689918,
-       36.898958
+       21.686655,
+       36.891314
       ]
      ]
     },
@@ -908,8 +908,8 @@
        36.890864
       ],
       [
-       21.691493,
-       36.898059
+       21.68778,
+       36.889515
       ]
      ]
     },
@@ -922,8 +922,8 @@
        36.887267
       ],
       [
-       21.678779,
-       36.895361
+       21.679904,
+       36.893112
       ]
      ]
     },
@@ -936,8 +936,8 @@
        36.889965
       ],
       [
-       21.677091,
-       36.897159
+       21.679904,
+       36.890414
       ]
      ]
     }
@@ -968,56 +968,56 @@
    "positions": {
     "br-line": {
      "at": [
-      21.684405,
-      36.906152
+      21.686655,
+      36.908401
      ]
     },
     "br-frig": {
      "at": [
-      21.682942,
-      36.907951
+      21.686655,
+      36.905703
      ]
     },
     "br-small": {
      "at": [
-      21.686092,
-      36.904803
+      21.686655,
+      36.903454
      ]
     },
     "fr-sirene": {
      "at": [
-      21.688455,
-      36.903904
+      21.686655,
+      36.901656
      ]
     },
     "fr-line": {
      "at": [
-      21.689468,
-      36.906602
+      21.686655,
+      36.899408
      ]
     },
     "fr-breslaw": {
      "at": [
-      21.689805,
-      36.904803
+      21.686655,
+      36.897159
      ]
     },
     "fr-small": {
      "at": [
-      21.692055,
-      36.905703
+      21.68778,
+      36.895361
      ]
     },
     "ru-line": {
      "at": [
-      21.678216,
-      36.903454
+      21.679904,
+      36.899857
      ]
     },
     "ru-frig": {
      "at": [
-      21.676529,
-      36.902105
+      21.679904,
+      36.897159
      ]
     }
    },
@@ -1027,12 +1027,12 @@
      "type": "sail",
      "path": [
       [
-       21.684405,
-       36.897159
+       21.686655,
+       36.900757
       ],
       [
-       21.684405,
-       36.906152
+       21.686655,
+       36.908401
       ]
      ]
     },
@@ -1041,12 +1041,12 @@
      "type": "sail",
      "path": [
       [
-       21.682942,
+       21.686655,
        36.898508
       ],
       [
-       21.682942,
-       36.907951
+       21.686655,
+       36.905703
       ]
      ]
     },
@@ -1055,12 +1055,12 @@
      "type": "sail",
      "path": [
       [
-       21.686092,
-       36.898958
+       21.686655,
+       36.89671
       ],
       [
-       21.686092,
-       36.904803
+       21.686655,
+       36.903454
       ]
      ]
     },
@@ -1069,12 +1069,12 @@
      "type": "sail",
      "path": [
       [
-       21.689243,
-       36.89581
+       21.686655,
+       36.894911
       ],
       [
-       21.688455,
-       36.903904
+       21.686655,
+       36.901656
       ]
      ]
     },
@@ -1083,12 +1083,12 @@
      "type": "sail",
      "path": [
       [
-       21.689693,
-       36.897609
+       21.686655,
+       36.893112
       ],
       [
-       21.689468,
-       36.906602
+       21.686655,
+       36.899408
       ]
      ]
     },
@@ -1097,12 +1097,12 @@
      "type": "sail",
      "path": [
       [
-       21.689918,
-       36.898958
+       21.686655,
+       36.891314
       ],
       [
-       21.689805,
-       36.904803
+       21.686655,
+       36.897159
       ]
      ]
     },
@@ -1111,12 +1111,12 @@
      "type": "sail",
      "path": [
       [
-       21.691493,
-       36.898059
+       21.68778,
+       36.889515
       ],
       [
-       21.692055,
-       36.905703
+       21.68778,
+       36.895361
       ]
      ]
     },
@@ -1125,12 +1125,12 @@
      "type": "sail",
      "path": [
       [
-       21.678779,
-       36.895361
+       21.679904,
+       36.893112
       ],
       [
-       21.678216,
-       36.903454
+       21.679904,
+       36.899857
       ]
      ]
     },
@@ -1139,12 +1139,12 @@
      "type": "sail",
      "path": [
       [
-       21.677091,
-       36.897159
+       21.679904,
+       36.890414
       ],
       [
-       21.676529,
-       36.902105
+       21.679904,
+       36.897159
       ]
      ]
     }
@@ -1197,14 +1197,14 @@
     },
     "fr-line": {
      "at": [
-      21.693181,
-      36.913797
+      21.69228,
+      36.908401
      ]
     },
     "fr-breslaw": {
      "at": [
-      21.68688,
-      36.910649
+      21.691155,
+      36.906152
      ]
     },
     "fr-small": {
@@ -1216,13 +1216,13 @@
     "ru-line": {
      "at": [
       21.678216,
-      36.911548
+      36.907501
      ]
     },
     "ru-frig": {
      "at": [
       21.679904,
-      36.908401
+      36.904803
      ]
     },
     "br-small": {
@@ -1238,8 +1238,8 @@
      "type": "advance",
      "path": [
       [
-       21.684405,
-       36.906152
+       21.686655,
+       36.908401
       ],
       [
        21.686655,
@@ -1252,8 +1252,8 @@
      "type": "advance",
      "path": [
       [
-       21.682942,
-       36.907951
+       21.686655,
+       36.905703
       ],
       [
        21.680579,
@@ -1266,8 +1266,8 @@
      "type": "sail",
      "path": [
       [
-       21.688455,
-       36.903904
+       21.686655,
+       36.901656
       ],
       [
        21.692506,
@@ -1280,12 +1280,12 @@
      "type": "sail",
      "path": [
       [
-       21.689468,
-       36.906602
+       21.686655,
+       36.899408
       ],
       [
-       21.693181,
-       36.913797
+       21.69228,
+       36.908401
       ]
      ]
     },
@@ -1294,12 +1294,12 @@
      "type": "sail",
      "path": [
       [
-       21.689805,
-       36.904803
+       21.686655,
+       36.897159
       ],
       [
-       21.68688,
-       36.910649
+       21.691155,
+       36.906152
       ]
      ]
     },
@@ -1308,8 +1308,8 @@
      "type": "sail",
      "path": [
       [
-       21.692055,
-       36.905703
+       21.68778,
+       36.895361
       ],
       [
        21.695093,
@@ -1322,12 +1322,12 @@
      "type": "sail",
      "path": [
       [
-       21.678216,
-       36.903454
+       21.679904,
+       36.899857
       ],
       [
        21.678216,
-       36.911548
+       36.907501
       ]
      ]
     },
@@ -1336,12 +1336,12 @@
      "type": "sail",
      "path": [
       [
-       21.676529,
-       36.902105
+       21.679904,
+       36.897159
       ],
       [
        21.679904,
-       36.908401
+       36.904803
       ]
      ]
     },
@@ -1350,8 +1350,8 @@
      "type": "sail",
      "path": [
       [
-       21.686092,
-       36.904803
+       21.686655,
+       36.903454
       ],
       [
        21.690593,
@@ -1371,8 +1371,8 @@
   {
    "id": "fireship",
    "title": "The fireship and the first shots",
-   "time": "About 2:20 p.m.",
-   "narrative": "At the mouth Captain Fellowes of Dartmouth, with two brigs and four schooners, was watching the corvettes and fireships on the Ottoman left. He saw a fireship being readied and sent a boat to make the crew desist. The Ottomans fired on the boat and lit the fireship. A cutter sent to tow it away was also fired on, and Fellowes had his men cover it with muskets. Sirene, entering at the tail of the line, joined in and an Ottoman corvette hit her with its guns.",
+   "time": "About 2:15 p.m.",
+   "narrative": "By the Allied account, at the mouth Captain Fellowes of Dartmouth, with two brigs and four schooners, was watching the corvettes and fireships on the Ottoman left. He saw a fireship being readied and sent a boat to make the crew desist. The Ottomans fired on the boat and lit the fireship. A cutter sent to tow it away was also fired on, and Fellowes had his men cover it with muskets. Sirene, entering at the tail of the line, joined in with muskets and an Ottoman corvette attacked her with its guns.",
    "positions": {
     "br-small": {
      "at": [
@@ -1391,9 +1391,6 @@
       21.692055,
       36.912448
      ],
-     "state": "engaged"
-    },
-    "ot-fort": {
      "state": "engaged"
     }
    },
@@ -1457,8 +1454,8 @@
   {
    "id": "french",
    "title": "The French on the Egyptian wing",
-   "time": "About 2:30 p.m.",
-   "narrative": "The chain reaction ran along the line within minutes. Scipion, behind Rigny's Sirene, was hit by Egyptian frigates on both sides, by the fort and by a fireship that jammed under her bowsprit and set her fore sails alight. Her crew went on firing while Trident took the fireship in tow with help from Dartmouth. Sirene fought a long duel with the 64-gun Ihsania until the Ottoman frigate blew up, then with Trident and Scipion silenced the fort.",
+   "time": "About 2:15 to 4 p.m.",
+   "narrative": "The chain reaction ran along the line, and within a short time the fighting was general. Scipion, behind Rigny's Sirene, was hit by Egyptian frigates on both sides, by the shore batteries and by a fireship that jammed under her bowsprit and set her fore sails alight. Her crew went on firing while Trident took the fireship in tow with help from Dartmouth. Sirene fought a long duel with the 64-gun frigate Ihsania until Ihsania blew up, then with Trident and Scipion silenced the fort.",
    "positions": {
     "fr-sirene": {
      "at": [
@@ -1490,6 +1487,9 @@
     "ot-left": {
      "state": "engaged"
     },
+    "ot-fort": {
+     "state": "engaged"
+    },
     "ot-fire": {
      "state": "burning"
     }
@@ -1514,8 +1514,8 @@
      "type": "advance",
      "path": [
       [
-       21.693181,
-       36.913797
+       21.69228,
+       36.908401
       ],
       [
        21.695685,
@@ -1568,7 +1568,7 @@
   {
    "id": "centre",
    "title": "Asia in the centre",
-   "time": "About 3 p.m.",
+   "time": "About 2:15 to 4 p.m.",
    "narrative": "Codrington's Asia lay between the Capitan Bey's flagship Fahti Bahri and Moharram Bey's frigate Guerriere. Moharram sent word that he would not attack, so Asia pounded the poorly manned Fahti Bahri. When Codrington's Greek interpreter was shot dead boarding Guerriere, she opened fire and was soon a burning wreck under the broadsides of Asia and Azov. Albion was pressed by all three Ottoman ships of the line until Breslaw left the French and came to her help.",
    "positions": {
     "fr-breslaw": {
@@ -1580,6 +1580,16 @@
      "depth": 60,
      "state": "engaged",
      "conjectural": true
+    },
+    "ru-line": {
+     "at": [
+      21.679648,
+      36.923443
+     ],
+     "facing": 315,
+     "depth": 60,
+     "width": 330,
+     "state": "engaged"
     },
     "br-line": {
      "state": "engaged"
@@ -1597,12 +1607,26 @@
      "type": "advance",
      "path": [
       [
-       21.68688,
-       36.910649
+       21.691155,
+       36.906152
       ],
       [
        21.683505,
        36.926387
+      ]
+     ]
+    },
+    {
+     "unit": "ru-line",
+     "type": "advance",
+     "path": [
+      [
+       21.678216,
+       36.907501
+      ],
+      [
+       21.679648,
+       36.923443
       ]
      ]
     }
@@ -1610,8 +1634,8 @@
    "notes": [
     {
      "at": [
-      21.686655,
-      36.926837
+      21.682942,
+      36.928456
      ],
      "text": "Guerriere set ablaze",
      "kind": "death",
@@ -1629,19 +1653,9 @@
   {
    "id": "russians",
    "title": "The Russians on the exposed wing",
-   "time": "About 3:30 p.m.",
+   "time": "About 2:15 to 4 p.m.",
    "narrative": "The Russians under Van Heiden anchored last, on the right end of the Ottoman crescent, the most exposed position. Azov sank or disabled three large frigates and a corvette but took 153 hits, several below the waterline. The British frigates Armide and Talbot at first faced the Ottoman right-wing frigates and the Sphacteria battery alone, since their other two frigates were away, until the Russian frigates came up and saved them.",
    "positions": {
-    "ru-line": {
-     "at": [
-      21.679648,
-      36.923443
-     ],
-     "facing": 315,
-     "depth": 60,
-     "width": 330,
-     "state": "engaged"
-    },
     "ru-frig": {
      "at": [
       21.681,
@@ -1667,26 +1681,12 @@
    },
    "moves": [
     {
-     "unit": "ru-line",
-     "type": "advance",
-     "path": [
-      [
-       21.678216,
-       36.911548
-      ],
-      [
-       21.679648,
-       36.923443
-      ]
-     ]
-    },
-    {
      "unit": "ru-frig",
      "type": "advance",
      "path": [
       [
        21.679904,
-       36.908401
+       36.904803
       ],
       [
        21.681,
@@ -1707,7 +1707,7 @@
    "id": "first-line",
    "title": "The first line is broken",
    "time": "About 4 p.m.",
-   "narrative": "By around four o'clock all three Ottoman ships of the line and most of the large frigates of the front line were finished, and the fort and the Sphacteria battery were silent. The small British and French vessels under Dartmouth had kept the fireships away: apart from the attack on Scipion not one struck a target. The smaller craft of the second and third lines now lay open to Allied ships of the line, all of which were still fighting.",
+   "narrative": "By around four o'clock all three Ottoman ships of the line and most of the large frigates of the front line were finished. The small British and French vessels under Dartmouth had kept the fireships away: apart from the attack on Scipion not one struck a target. The smaller craft of the second and third lines now lay open to Allied ships of the line, all of which were still fighting.",
    "positions": {
     "ot-centre": {
      "state": "destroyed"
@@ -1719,10 +1719,7 @@
      "state": "burning"
     },
     "ot-fort": {
-     "state": "destroyed"
-    },
-    "ot-batt": {
-     "state": "destroyed"
+     "state": "ready"
     },
     "ot-fire": {
      "state": "destroyed"
@@ -1755,7 +1752,7 @@
   {
    "id": "destruction",
    "title": "Destruction of the rear lines",
-   "time": "4 to 6 p.m.",
+   "time": "About 4 p.m. to dusk",
    "narrative": "Codrington twice tried to order a ceasefire, but his signals vanished in the smoke or were ignored. Within two hours virtually the whole Ottoman fleet was destroyed, despite the bravery of its crews, which Codrington himself praised. Many dismasted hulks that could have been repaired were fired or blown up by their own crews to keep them from Allied hands, and men were trapped in the burning ships. Some had been shackled to their posts. Three quarters of the fleet was sunk.",
    "positions": {
     "ot-second": {
@@ -1811,13 +1808,16 @@
    "id": "aftermath",
    "title": "A shattered fleet",
    "time": "Dusk, 20 October",
-   "narrative": "When the guns fell silent at dusk only eight of the 78 Ottoman and Egyptian vessels were seaworthy. Codrington reported 181 Allied dead and 480 wounded; Letellier gave about 3,000 Ottoman dead and 1,109 wounded, though Codrington thought the proportion might be reversed. Azov, Gangut and Iezekiil were disabled, the three British ships of the line had to go home for repair, and no Allied ship was sunk.",
+   "narrative": "When the guns fell silent at dusk only eight of the 78 Ottoman and Egyptian vessels were seaworthy. Codrington reported 181 Allied dead and 480 wounded; Letellier gave about 3,000 Ottoman dead and 1,109 wounded, though Codrington thought the reverse more likely. Azov, Gangut and Iezekiil were disabled, and the three British ships of the line had to go home for repair.",
    "positions": {
     "ot-second": {
      "state": "destroyed"
     },
     "ot-third": {
      "state": "destroyed"
+    },
+    "ot-batt": {
+     "state": "ready"
     },
     "br-line": {
      "state": "ready"

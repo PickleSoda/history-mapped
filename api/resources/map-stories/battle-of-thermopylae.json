@@ -9,9 +9,9 @@
  "title": "Battle of Thermopylae",
  "date_label": "August or September 480 BC",
  "year": -480,
- "intro": "In the summer of 480 BC Xerxes I of Persia led a vast army into Greece to punish Athens and Sparta and to add the mainland to his empire. The one land route south from Thessaly ran through Thermopylae, the Hot Gates, a coastal strip where the cliffs of Mt Kallidromos came close to the Malian Gulf. A small Greek force under the Spartan king Leonidas I blocked it for three days against Persian armies many times its size. The first two days were frontal fights that the defenders won. On the third a local man led a Persian column over the mountains, forcing Leonidas to send most of his army away and make a last stand with the Spartans, Thespians and Thebans. This map replays the fight step by step.",
+ "intro": "In the summer of 480 BC Xerxes I of Persia led a vast army into Greece, set on conquering all of it, a decade after his father Darius' invasion had failed at Marathon. The one land route south from Thessaly ran through Thermopylae, the Hot Gates, a coastal strip where the cliffs of Mt Kallidromos came close to the Malian Gulf. A small Greek force under the Spartan king Leonidas I held it for seven days, three of them days of battle, against a Persian army many times its size. The first two days of fighting were frontal assaults that the defenders won. On the third a local man led a Persian column over the mountains, forcing Leonidas to send most of his army away and make a last stand with the Spartans, Thespians and Thebans. This map replays the fight step by step.",
  "outcome": "Persian victory: the pass was forced and the way into central Greece opened.",
- "uncertainty": "Ancient sources give wildly inflated numbers, and modern estimates of Xerxes' army run from 40,000 to 300,000. Exact dates vary: 21-23 July, 20 August or 8-10 September. The unit sizes follow the standard modern count of about 7,000 Greeks. The position of the Phocian wall, the unit placements, the Persian camp, Hydarnes' route over the mountain and the order of the final retreat are reconstructed and marked conjectural. The shoreline has moved several kilometres; the base map shows the modern coast.",
+ "uncertainty": "Ancient writers vastly inflated the Persian numbers: Herodotus gave 2.6 million fighting men for the whole invasion. Modern estimates of that whole army are generally 120,000 to 300,000, a few as low as 40,000 or 65,000, and how many of them reached Thermopylae is unknown. Exact dates vary: 21-23 July, 20 August or 8-10 September, and Leonidas' death is also dated 11 August. Herodotus at one point gives 4,000 Greek dead, probably too high; an unattributed estimate puts the probable loss at about 2,000, including the first two days. Why Leonidas stayed is debated: Spartan law, the oracle, or a rearguard to cover the retreat. The unit sizes follow the standard modern count of about 7,000 Greeks. The position of the Phocian wall, the unit placements, the Persian camp, Hydarnes' route over the mountain and the order of the final retreat are reconstructed and marked conjectural. The shoreline has moved several kilometres; the base map shows the modern coast.",
  "sources": [
   {
    "title": "Battle of Thermopylae - Wikipedia",
@@ -41,7 +41,7 @@
     }
    ],
    "strength": "c. 7,000",
-   "losses": "up to c. 2,000 (Herodotus says 4,000)"
+   "losses": "4,000 (Herodotus), probably too high"
   },
   {
    "id": "b",
@@ -73,7 +73,7 @@
    "side": "a",
    "kind": "heavy_infantry",
    "label": "Greek allies",
-   "strength": "c. 3,000"
+   "strength": "over 3,000"
   },
   {
    "id": "g-spartans",
@@ -99,7 +99,7 @@
   {
    "id": "g-phocians",
    "side": "a",
-   "kind": "light_infantry",
+   "kind": "infantry",
    "label": "Phocians on the path",
    "strength": "1,000"
   },
@@ -146,7 +146,7 @@
    "id": "p-hydarnes",
    "side": "b",
    "kind": "infantry",
-   "label": "Hydarnes' column",
+   "label": "Hydarnes and the Immortals",
    "strength": "up to 20,000"
   },
   {
@@ -202,11 +202,11 @@
    "label": "Phocian wall",
    "line": [
     [
-     22.531381,
+     22.533111,
      38.79514
     ],
     [
-     22.531381,
+     22.533111,
      38.796175
     ]
    ],
@@ -247,99 +247,99 @@
    "area": [
     [
      22.532073,
-     38.79595
+     38.796238
     ],
     [
      22.532002,
-     38.796031
+     38.796285
     ],
     [
      22.531795,
-     38.796107
+     38.796328
     ],
     [
      22.531465,
-     38.796173
+     38.796365
     ],
     [
-     22.531034,
-     38.796223
+     22.531035,
+     38.796394
     ],
     [
      22.530534,
-     38.796254
+     38.796412
     ],
     [
      22.529996,
-     38.796265
+     38.796418
     ],
     [
      22.529458,
-     38.796254
+     38.796412
     ],
     [
-     22.528958,
-     38.796223
+     22.528957,
+     38.796394
     ],
     [
      22.528527,
-     38.796173
+     38.796365
     ],
     [
      22.528197,
-     38.796107
+     38.796328
     ],
     [
      22.52799,
-     38.796031
+     38.796285
     ],
     [
      22.527919,
-     38.79595
+     38.796238
     ],
     [
      22.52799,
-     38.795869
+     38.796191
     ],
     [
      22.528197,
-     38.795793
+     38.796148
     ],
     [
      22.528527,
-     38.795727
+     38.796111
     ],
     [
-     22.528958,
-     38.795677
+     22.528957,
+     38.796082
     ],
     [
      22.529458,
-     38.795646
+     38.796064
     ],
     [
      22.529996,
-     38.795635
+     38.796058
     ],
     [
      22.530534,
-     38.795646
+     38.796064
     ],
     [
-     22.531034,
-     38.795677
+     22.531035,
+     38.796082
     ],
     [
      22.531465,
-     38.795727
+     38.796111
     ],
     [
      22.531795,
-     38.795793
+     38.796148
     ],
     [
      22.532002,
-     38.795869
+     38.796191
     ]
    ],
    "conjectural": true
@@ -521,7 +521,7 @@
    "id": "deployment",
    "title": "The Greeks close the Hot Gates",
    "time": "Day 0 to 4",
-   "narrative": "Xerxes brought his host down from Thessaly and halted before the narrow coastal pass of Thermopylae. King Leonidas of Sparta had marched north with his 300 Spartans and a mixed force of allied Greeks, perhaps 7,000 men in all by the modern standard count. He posted them at the middle gate, where the Phocians had once built a wall, and where the cliffs of Mt Kallidromos on one side and the Malian Gulf on the other left a passage of roughly 100 metres. The Persians camped in the plain to the west and for four days did nothing, waiting for the Greeks to give way.",
+   "narrative": "Xerxes brought his host down from Thessaly and halted before the narrow coastal pass of Thermopylae. King Leonidas of Sparta had marched north with his 300 Spartans and a mixed force of allied Greeks, perhaps 7,000 men in all by the modern standard count. He posted them at the middle gate, where the Phocians had once built a wall, and where the cliffs of Mt Kallidromos on one side and the Malian Gulf on the other left a passage of roughly 100 metres. He stationed 1,000 Phocians on the heights to guard a mountain track that could be used to outflank the pass. Xerxes sent an envoy offering terms, which Leonidas refused, and then waited four days for the Greeks to disperse.",
    "positions": {
     "g-line": {
      "at": [
@@ -587,11 +587,12 @@
     },
     "p-camp": {
      "at": [
-      22.493302,
-      38.796669
+      22.4333,
+      38.800267
      ],
      "facing": 90,
      "label": "Persian camp",
+     "conjectural": true,
      "frame": false
     },
     "p-xerxes": {
@@ -601,6 +602,7 @@
      ],
      "facing": 90,
      "label": "Xerxes",
+     "conjectural": true,
      "frame": false
     },
     "p-archers": {
@@ -620,8 +622,8 @@
   {
    "id": "archers",
    "title": "Day one: the arrow barrage",
-   "time": "Day 5, morning",
-   "narrative": "On the fifth day Xerxes finally ordered an attack. He opened with 5,000 archers, who shot from beyond the reach of the Greek spears. The volleys did little harm: bronze helmets and big wooden shields caught most of the arrows, and the defenders stood behind their wall where the pass was narrowest, so few of them were exposed at any time. The Persians had to send in men on foot.",
+   "time": "Day 5, opening",
+   "narrative": "On the fifth day Xerxes finally ordered an attack. He opened with 5,000 archers, who by modern reckoning shot from at least 100 yards away. The volleys did little harm: the Greeks' wooden shields and bronze helmets deflected the arrows. Xerxes turned to his infantry.",
    "positions": {
     "p-archers": {
      "at": [
@@ -676,8 +678,8 @@
   {
    "id": "medes",
    "title": "Day one: Medes and Cissians",
-   "time": "Day 5, midday",
-   "narrative": "Xerxes sent 10,000 Medes and Cissians to take the defenders alive. They attacked in waves against the Greek front. Their shields were lighter and their spears and swords shorter than those of the hoplites, and in the narrow ground they could not use their numbers. Herodotus says the Greeks fought by city contingents and rotated men to rest, and that Xerxes leapt up three times from his throne as his troops were cut down. Ctesias claims the first wave was slaughtered for the loss of two or three Spartans.",
+   "time": "Day 5, first assault",
+   "narrative": "Xerxes sent 10,000 Medes and Cissians to take the defenders prisoner. They attacked in waves against the Greek front. The Greeks fought in front of the Phocian wall, at the narrowest part of the pass, where they needed as few men as possible. The Persians' weaker shields and shorter spears and swords kept them from engaging the hoplites effectively. Herodotus says the Greeks fought by city contingents and rotated units to prevent fatigue. So many Medes fell that Xerxes is said to have stood up three times from the seat where he watched. Ctesias claims the first wave was slaughtered for the loss of two or three Spartans.",
    "positions": {
     "p-archers": {
      "at": [
@@ -727,7 +729,7 @@
       22.530688,
       38.79631
      ],
-     "text": "Waves break on the wall",
+     "text": "Waves break on the phalanx",
      "kind": "clash"
     }
    ]
@@ -735,8 +737,8 @@
   {
    "id": "immortals",
    "title": "Day one: the Immortals",
-   "time": "Day 5, afternoon",
-   "narrative": "The same day the king committed his best troops, the 10,000 Immortals. They fared no better than the Medes. The Greeks are said to have used a trick, turning as if in flight and then wheeling on the pursuers once they had broken their own order. Whatever the details, the Persians could not make the weight of their numbers count in a space only one hundred metres wide, and withdrew at dusk.",
+   "time": "Day 5, second assault",
+   "narrative": "The same day the king committed his best troops, the 10,000 Immortals. They fared no better than the Medes. The Spartans reportedly feigned retreat, then turned and killed the enemy troops who ran after them. Whatever the details, the Persians could not make the weight of their numbers count in a pass only about one hundred metres wide.",
    "positions": {
     "p-medes": {
      "at": [
@@ -810,7 +812,7 @@
    "id": "day2",
    "title": "Day two: assaults again fail",
    "time": "Day 6",
-   "narrative": "On the second day Xerxes sent the infantry in again, believing the few Greeks must be worn down by their wounds. They held as before. Late in the day the king called off the attack and went back to his camp in perplexity. The pass was blocked and a frontal fight was costing him heavily, while his fleet was far away. Nothing in the sources suggests the Greeks yielded any ground.",
+   "narrative": "On the second day Xerxes sent the infantry in again, believing the few Greeks must be worn down by their wounds. They held as before. At last the king called off the attack and withdrew to his camp, totally perplexed. His army was too large to be supplied for long in one place, and advancing meant forcing the pass.",
    "positions": {
     "p-immortals": {
      "at": [
@@ -878,7 +880,7 @@
    "id": "ephialtes",
    "title": "Ephialtes shows the mountain path",
    "time": "Evening of day 6",
-   "narrative": "A local man from Trachis, Ephialtes, came to Xerxes and offered for a reward to guide troops over the mountain track that bypassed the pass. It climbed from the Asopos gorge, ran along the ridge of Mt Anopaea and came down toward Alpenus in Locris, behind the Greek position. Herodotus sends Hydarnes with the Immortals at nightfall, while Diodorus gives him 20,000 men. The route drawn here is reconstructed from the account, not surveyed.",
+   "narrative": "A local man from Trachis, Ephialtes, came to Xerxes and offered for a reward to guide troops over the mountain track that bypassed the pass. It led from east of the Persian camp along the ridge of Mt Anopaea, behind the cliffs that flanked the pass, and branched: one arm went to Phocis, the other down to the Malian Gulf at Alpenus, the first town of Locris, behind the Greek position. Herodotus says Xerxes sent Hydarnes that evening with the men under his command, the Immortals, while Diodorus gives him 20,000 men.",
    "positions": {
     "p-medes": {
      "at": [
@@ -886,6 +888,9 @@
       38.795725
      ],
      "state": "ready"
+    },
+    "p-immortals": {
+     "state": "hidden"
     },
     "p-hydarnes": {
      "at": [
@@ -896,7 +901,7 @@
      "width": 300,
      "depth": 40,
      "strength_n": 20000,
-     "label": "Hydarnes' flanking column",
+     "label": "Hydarnes and the Immortals",
      "conjectural": true,
      "frame": false
     },
@@ -951,8 +956,8 @@
   {
    "id": "phocians",
    "title": "Dawn: the Phocians are bypassed",
-   "time": "Dawn, day 7",
-   "narrative": "As day broke the Phocians who guarded the track heard the oak leaves rustle and saw armed men coming through the trees. They scrambled to their weapons and withdrew to a nearby height, thinking they were the target. Hydarnes, who had feared they were Spartans, merely loosed a volley and carried on downhill. A runner took word of it to Leonidas, who called a council of war at first light.",
+   "time": "Daybreak, day 7",
+   "narrative": "As day broke the Phocians who guarded the track became aware of the Persian column by the rustling of oak leaves. They hastily armed and withdrew to a nearby hill to make a stand, thinking they were the target. Hydarnes feared they were Spartans until Ephialtes told him they were not; not wishing to be delayed, the Persians merely shot a volley of arrows at them and went on with the encirclement. A runner took word to Leonidas, who called a council of war at dawn.",
    "positions": {
     "p-hydarnes": {
      "at": [
@@ -1049,7 +1054,7 @@
    "id": "council",
    "title": "Leonidas dismisses most of the army",
    "time": "Dawn, day 7",
-   "narrative": "Warned that he was surrounded, Leonidas held a council. Some wished to retreat; he himself would not leave, and told the allies that they were free to go. Most did, or were ordered away. Retreating over the open ground beyond the pass would have exposed them to cavalry, so the rearguard gave the rest a chance to get clear. Herodotus is unsure whether they left on orders or of their own accord. The 300 Spartans stayed, with 700 Thespians under Demophilus and about 400 Thebans.",
+   "narrative": "Warned that he was surrounded, Leonidas held a council. Some wished to retreat; he himself would not leave, and told the allies that they were free to go. Most did, or were ordered away; Herodotus is unsure whether they left on orders or of their own accord. One commonly accepted theory is that Leonidas formed a rearguard so the others could get away, since a general retreat over the open ground beyond the pass would have let the Persian cavalry run them down. The 300 Spartans stayed, with 700 Thespians under Demophilus, the 400 Thebans and probably the helots who had accompanied the Spartans.",
    "positions": {
     "p-ephialtes": {
      "state": "hidden"
@@ -1064,7 +1069,7 @@
      ],
      "facing": 90,
      "width": 80,
-     "label": "Allies leave (c. 3,000)"
+     "label": "Allies leave (over 3,000)"
     }
    },
    "moves": [
@@ -1098,7 +1103,7 @@
    "id": "sally",
    "title": "The Greeks sally out",
    "time": "Morning, day 7",
-   "narrative": "Xerxes poured libations at sunrise and waited until the Immortals could be expected to have come down the mountain, then ordered his front to advance. Knowing that they were about to be caught from behind, the Greeks left their wall and went out into the wider part of the pass to kill as many of the enemy as they could. They fought with spears until the shafts broke and then with their short swords. Two brothers of Xerxes, Abrocomes and Hyperanthes, fell. Leonidas was killed by arrows, and the Greeks won the fight over his body.",
+   "narrative": "Xerxes poured libations at sunrise and waited until the Immortals could be expected to have come down the mountain, then began his advance: 10,000 light infantry and cavalry charged the Greek front. Knowing that the end was near, the Greeks this time sallied out from the wall into the wider part of the pass to kill as many of the enemy as they could. They fought with spears until every spear was shattered and then with their short swords. Two brothers of Xerxes, Abrocomes and Hyperanthes, fell. Leonidas was killed by arrows, and the Greeks won the fight over his body.",
    "positions": {
     "p-light": {
      "at": [
@@ -1133,6 +1138,9 @@
       38.795968
      ],
      "state": "engaged"
+    },
+    "g-leonidas": {
+     "state": "killed"
     },
     "p-hydarnes": {
      "at": [
@@ -1229,8 +1237,8 @@
   {
    "id": "hill",
    "title": "Withdrawal to Kolonos Hill",
-   "time": "Midday, day 7",
-   "narrative": "Hydarnes' column came out of the hills onto the road behind the defenders and the Immortals pressed in from the front. The Greeks drew back through the wall onto a mound. The Thebans broke away, held up their hands and surrendered, though some were killed first, and Xerxes later had the survivors branded. Marinatos' 1939 excavation found masses of Persian arrowheads on Kolonos Hill, which is why the final stand is now placed there and not on a lower rise by the wall.",
+   "time": "Day 7",
+   "narrative": "As Hydarnes and the Immortals approached from behind, the Greeks drew back and took a stand on a hill behind the wall. The Thebans broke away, held up their hands and surrendered, though a few were killed before their surrender was accepted, and Xerxes later had the prisoners branded. Marinatos' 1939 excavation found large numbers of Persian arrowheads on Kolonos Hill, which is why the final stand is now placed there and not on a smaller hill nearer the wall.",
    "positions": {
     "p-hydarnes": {
      "at": [
@@ -1242,16 +1250,9 @@
      "state": "engaged",
      "frame": true
     },
-    "p-immortals": {
-     "at": [
-      22.531958,
-      38.795725
-     ],
-     "state": "engaged"
-    },
     "p-light": {
      "at": [
-      22.52965,
+      22.531958,
       38.795725
      ]
     },
@@ -1300,11 +1301,11 @@
      ]
     },
     {
-     "unit": "p-immortals",
+     "unit": "p-light",
      "type": "attack",
      "path": [
       [
-       22.519842,
+       22.529073,
        38.795725
       ],
       [
@@ -1370,8 +1371,8 @@
   {
    "id": "last-stand",
    "title": "The last stand",
-   "time": "Afternoon, day 7",
-   "narrative": "Surrounded on the hill, the survivors fought with what they had left. In Herodotus' words, those with swords used them and the rest struggled with hands and teeth. Xerxes ordered part of the wall pulled down and had the hill encircled, and his archers shot until no Greek was left standing. The Persian losses are given by Herodotus as up to 20,000; modern scholars regard that and the Greek figure of 4,000 dead as too high.",
+   "time": "Day 7",
+   "narrative": "Surrounded on the hill, the survivors fought with what they had left. In Herodotus' words, those with swords used them and the rest struggled with hands and teeth. Xerxes ordered part of the wall torn down and the hill surrounded, and the Persians rained down arrows until every last Greek was dead. Herodotus puts the Persian dead at up to 20,000. He also says at one point that 4,000 Greeks died, which by his own counts would be almost every Greek soldier present, and that figure is probably too high.",
    "positions": {
     "g-spartans": {
      "at": [
@@ -1387,7 +1388,7 @@
      ],
      "state": "destroyed"
     },
-    "p-immortals": {
+    "p-light": {
      "at": [
       22.534842,
       38.795725
@@ -1402,7 +1403,7 @@
    },
    "moves": [
     {
-     "unit": "p-immortals",
+     "unit": "p-light",
      "type": "attack",
      "path": [
       [
@@ -1430,7 +1431,7 @@
      ]
     },
     {
-     "unit": "p-immortals",
+     "unit": "p-light",
      "type": "fire",
      "path": [
       [
@@ -1459,16 +1460,9 @@
   {
    "id": "aftermath",
    "title": "The pass is open",
-   "time": "Evening, day 7",
-   "narrative": "The way to Phocis, Boeotia and Attica now lay open to the Persian army. The defenders had delayed it for several days, and the Greek fleet at Artemisium withdrew after hearing the news. The 300 Spartans and the Thespians were wiped out, while some 3,000 men of the other contingents had got away to fight again. Xerxes advanced south; the Greeks would answer at Salamis and Plataea.",
+   "time": "After the battle",
+   "narrative": "The way to Phocis, Boeotia and Attica now lay open to the Persian army. The defenders had delayed it for several days, and the Greek fleet at Artemisium withdrew after hearing the news. The 300 Spartans and the Thespians were wiped out, while the bulk of the Greek army had got away. Xerxes advanced south; the Greeks would answer at Salamis and Plataea.",
    "positions": {
-    "p-immortals": {
-     "at": [
-      22.542919,
-      38.795725
-     ],
-     "state": "ready"
-    },
     "p-hydarnes": {
      "at": [
       22.547535,
@@ -1479,7 +1473,7 @@
     },
     "p-light": {
      "at": [
-      22.540612,
+      22.541766,
       38.795725
      ],
      "state": "ready"
@@ -1489,20 +1483,6 @@
     }
    },
    "moves": [
-    {
-     "unit": "p-immortals",
-     "type": "march",
-     "path": [
-      [
-       22.534842,
-       38.795725
-      ],
-      [
-       22.542919,
-       38.795725
-      ]
-     ]
-    },
     {
      "unit": "p-hydarnes",
      "type": "march",
@@ -1522,11 +1502,11 @@
      "type": "march",
      "path": [
       [
-       22.52965,
+       22.534842,
        38.795725
       ],
       [
-       22.540612,
+       22.541766,
        38.795725
       ]
      ]

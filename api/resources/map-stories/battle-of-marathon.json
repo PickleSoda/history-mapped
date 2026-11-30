@@ -9,9 +9,9 @@
  "title": "Battle of Marathon",
  "date_label": "12 September 490 BC",
  "year": -490,
- "intro": "In the summer of 490 BC a Persian expedition under Datis and Artaphernes, sent by Darius I to punish\n        Athens and Eretria for helping the Ionian revolt, landed at the bay of Marathon on the Attic coast. Hippias,\n        the exiled Athenian tyrant, was with it. About 10,000 Athenians and Plataeans marched out, took a position on\n        the spur of Agrieliki above the plain and waited for the Spartans, who were held back by a festival. After about\n        five days of stalemate the Athenians attacked. They thinned their centre to match the longer Persian line,\n        crossed the Persian bowshot at a run, broke both Persian wings, and then turned in to destroy the centre. It\n        was the first great Greek victory over the Persians.",
+ "intro": "In the summer of 490 BC a Persian expedition under Datis and Artaphernes, sent by Darius I to punish\n        Athens and Eretria for helping the Ionian revolt, landed at the bay of Marathon on the Attic coast. Hippias,\n        the exiled Athenian tyrant, was with it. About 10,000 Athenians and Plataeans marched out, took a position on\n        the spur of Agrieliki above the plain and waited for the Spartans, who were held back by a festival. After about\n        five days of stalemate the Athenians attacked. They thinned their centre, probably to match the longer\n        Persian line, crossed the Persian bowshot at a run, broke both Persian wings, and then turned in to destroy the centre. It\n        was the first great Greek victory over the Persians.",
  "outcome": "Athenian and Plataean victory: Persian expedition repulsed, Athens saved from attack by sea.",
- "uncertainty": "Herodotus gives 6,400 Persian and 192 Athenian dead but no army sizes; the 10,000 Greeks and the\n        c. 25,000 Persian infantry with about 1,000 horse are the figures usually accepted. The exact date (12\n        September or a month earlier), why the Athenians attacked before the Spartans came, and whether the Persian\n        cavalry were absent are debated. Positions are reconstructed: the line, the Persian camp, the marsh into which\n        the Persians fled, the flank movements and the placement of the wings are conjectural.",
+ "uncertainty": "Herodotus gives 6,400 Persian and 192 Athenian dead but no army sizes. Later ancient writers give\n        9,000 or 10,000 Athenians and 1,000 Plataeans, which modern historians generally accept; modern estimates of\n        the Persian infantry run from 20,000 to 100,000, with a consensus of perhaps 25,000, and about 1,000 horse,\n        against 200,000 to 600,000 men in the ancient writers. The date (12 September by the conventional reckoning,\n        or 12 August if the Spartan calendar ran a month ahead of the Athenian), why the Athenians attacked before the\n        Spartans came, and whether the Persian cavalry were absent are debated. Why the centre was thinned is also\n        disputed: some modern commentators see a deliberate ploy to draw the Persians into a double envelopment;\n        others doubt the Greeks had such training and think it was only meant to make the line as long as the\n        Persian one; another account has Miltiades strengthening the flanks against the Persian cavalry. One account\n        has the army back in Athens in the late afternoon; another has it marching overnight, with\n        Datis fleeing at the sight of the men who had beaten him the previous evening. Positions\n        are reconstructed: the line, the Persian camp, the marsh into which the Persians fled, the flank movements\n        and the placement of the wings are conjectural.",
  "sources": [
   {
    "title": "Battle of Marathon — Wikipedia",
@@ -265,7 +265,16 @@
   {
    "id": "tumulus",
    "kind": "site",
-   "label": "Tumulus (Soros)",
+   "label": "Tumulus of the Athenians",
+   "at": [
+    23.97835,
+    38.11792
+   ]
+  },
+  {
+   "id": "plat-tumulus",
+   "kind": "site",
+   "label": "Tumulus of the Plataeans",
    "at": [
     23.949,
     38.12323
@@ -292,103 +301,51 @@
   {
    "id": "marsh",
    "kind": "marsh",
-   "label": "Great Marsh",
+   "label": "Schinias marsh",
    "area": [
     [
-     24.008644,
-     38.132686
+     24.01697,
+     38.14078
     ],
     [
-     24.008807,
-     38.133754
+     24.03079,
+     38.14524
     ],
     [
-     24.008373,
-     38.134917
+     24.02981,
+     38.15334
     ],
     [
-     24.007371,
-     38.136096
+     24.02747,
+     38.15353
     ],
     [
-     24.005871,
-     38.13721
+     24.02958,
+     38.15424
     ],
     [
-     24.003973,
-     38.138183
+     24.02696,
+     38.16203
     ],
     [
-     24.001809,
-     38.13895
+     24.01754,
+     38.15678
     ],
     [
-     23.999524,
-     38.139457
+     24.01917,
+     38.14948
     ],
     [
-     23.997275,
-     38.139671
+     24.01707,
+     38.14707
     ],
     [
-     23.995216,
-     38.139576
+     24.01869,
+     38.14159
     ],
     [
-     23.993485,
-     38.139179
-    ],
-    [
-     23.992202,
-     38.138508
-    ],
-    [
-     23.991454,
-     38.137608
-    ],
-    [
-     23.991291,
-     38.13654
-    ],
-    [
-     23.991725,
-     38.135377
-    ],
-    [
-     23.992727,
-     38.134198
-    ],
-    [
-     23.994227,
-     38.133084
-    ],
-    [
-     23.996125,
-     38.132111
-    ],
-    [
-     23.998289,
-     38.131344
-    ],
-    [
-     24.000574,
-     38.130837
-    ],
-    [
-     24.002823,
-     38.130623
-    ],
-    [
-     24.004882,
-     38.130718
-    ],
-    [
-     24.006613,
-     38.131115
-    ],
-    [
-     24.007896,
-     38.131786
+     24.01697,
+     38.14078
     ]
    ],
    "conjectural": true
@@ -526,8 +483,8 @@
   {
    "id": "landing",
    "title": "The Persians land at Marathon",
-   "time": "Early September 490 BC",
-   "narrative": "Datis and Artaphernes bring the fleet down the Attic coast on the advice of the exiled tyrant Hippias and beach it on the bay of Marathon, about 27 kilometres from Athens. The plain is a good place to land: open ground for horses, a long shore for the ships. Under Miltiades the Athenian army marches out fast and takes the high ground at the plain's south-western edge, on a spur of Mount Agrieliki, blocking the exits toward Athens.",
+   "time": "Summer 490 BC",
+   "narrative": "Datis and Artaphernes bring the fleet down the Attic coast on the advice of the exiled tyrant Hippias and beach it on the bay of Marathon, about 27 kilometres from Athens. Hippias suggested Marathon as the landing place best suited to the Persian cavalry. Guided by Miltiades, the Athenian army marches out fast, camps on a spur of Mount Agrieliki at the plain's south-western edge and blocks the two exits from the plain.",
    "positions": {
     "pers-fleet": {
      "at": [
@@ -594,7 +551,7 @@
   {
    "id": "stalemate",
    "title": "Five days of stalemate",
-   "time": "c. 7–11 September",
+   "time": "The days before the battle",
    "narrative": "The runner Pheidippides has gone to Sparta, but the Spartans cannot march before the full moon because of a religious festival. Athens must hold on. A full muster of 1,000 Plataean hoplites arrives, which steadies Athenian nerves. Ten generals share command, with the war archon Callimachus in overall charge. For about five days the armies sit facing each other across the plain: the Athenians gain by waiting for the Spartans, the Persians hesitate to attack hoplites head on.",
    "positions": {
     "plat-camp": {
@@ -637,8 +594,8 @@
   {
    "id": "deploy",
    "title": "The armies form their lines",
-   "time": "Morning of the battle",
-   "narrative": "Roughly a mile and a half apart, the two armies deploy. Miltiades thins the centre of the Athenian line, the Leontis and Antiochis tribes under Themistocles and Aristides drawn up four ranks deep, the other tribes eight, so that the Athenians match the length of the Persian line and cannot be outflanked. The Plataeans hold the left. The Persians put their own troops and the Sakae in the centre and weaker levies on the wings.",
+   "time": "Day of the battle",
+   "narrative": "About 1,500 metres apart (no less than eight stadia), the two armies deploy. Miltiades thins the centre of the Athenian line, the Leontis and Antiochis tribes under Themistocles and Aristides drawn up four ranks deep, the other tribes eight, probably so that the Athenian line is as long as the Persian one and cannot be outflanked. The polemarch Callimachus commands the Athenian right; the Plataeans hold the left. The Persians put their own troops and the Sakae in the centre and weaker levies on the wings.",
    "positions": {
     "ath-army": {
      "state": "hidden"
@@ -727,8 +684,8 @@
   {
    "id": "advance",
    "title": "The Athenians run at the arrows",
-   "time": "Morning",
-   "narrative": "At the signal the Athenians advance. They march until they reach the zone of the Persian arrows, roughly 200 metres out, and then break into a run, the first Greek army to charge a missile-armed enemy this way. Their armour carries most of them through the volleys. The Persians, who had never seen Greeks attack at the run without horse or archers, took it for madness.",
+   "time": "Day of the battle",
+   "narrative": "At the signal the Athenians advance. Herodotus implies they ran the whole way; more likely they march until they reach the zone of the Persian arrows, roughly 200 metres out, and then break into a run. Herodotus suggests no Greek army had run into battle like this before, probably because none had faced an enemy made up mainly of missile troops. Their armour protects most of them through the arrows. The Persians think them mad: few in number, without horse or archers, and coming on at a run.",
    "positions": {
     "plataeans": {
      "at": [
@@ -832,8 +789,8 @@
   {
    "id": "contact",
    "title": "The lines meet",
-   "time": "Mid-morning",
-   "narrative": "The phalanx crashes into the Persian line along its whole length. Hoplites with long spears and heavy shields have the advantage in a close melee, and the Persian infantry, lightly armoured and armed with short spears, cannot match them. The fight lasts a long time. The thin Athenian centre faces the best troops the Persians have.",
+   "time": "Day of the battle",
+   "narrative": "The Greek line reaches the Persian line and the armies close. The hoplite's strength is in the melee, and the lightly armoured Persian infantry is no match for hoplites head on. The fight lasts a long time. The thin Athenian centre faces the best troops the Persians have.",
    "positions": {
     "plataeans": {
      "at": [
@@ -935,8 +892,8 @@
   {
    "id": "centre-back",
    "title": "The Athenian centre gives way",
-   "time": "Midday",
-   "narrative": "In the middle the Persians and Sakae prevail. The four-deep Athenian centre is forced back and the Persian troops pursue it inland, toward the Athenian camp and the road to Athens. On both wings, meanwhile, the Athenians and Plataeans are winning, and the levies facing them begin to waver.",
+   "time": "Day of the battle",
+   "narrative": "In the middle the Persians and Sakae prevail. The four-deep Athenian centre is forced back and the Persian troops break through and pursue it inland. On both wings, meanwhile, the Athenians and Plataeans are winning, and the levies facing them begin to waver.",
    "positions": {
     "ath-centre": {
      "at": [
@@ -992,8 +949,8 @@
   {
    "id": "wings-win",
    "title": "The Persian wings break",
-   "time": "Early afternoon",
-   "narrative": "The wings break first. The Athenian right and the Plataeans on the left shatter the levies in front of them and, instead of chasing the fugitives toward the sea, stop. They let the wings run and turn inward to help the hard-pressed centre. This disciplined decision turns a local success into a double envelopment.",
+   "time": "Day of the battle",
+   "narrative": "The wings break first. The Athenian right and the Plataeans on the left rout the levies in front of them and, instead of chasing the fugitives toward the sea, stop. They let the wings run and turn inward to help the hard-pressed centre. The historian Lazenby counts this, with the run under the arrows, as the courage of amateur soldiers that won the battle.",
    "positions": {
     "pers-wing-n": {
      "at": [
@@ -1112,8 +1069,8 @@
   {
    "id": "envelop",
    "title": "The Persian centre is enclosed",
-   "time": "Afternoon",
-   "narrative": "With both wings closing like jaws, the Persian centre, which had advanced inland, is attacked from either flank while the Athenian centre, rallied, still holds its front. Caught away from its ships and its supports, it is now in a pocket. Some modern writers suspect that the Persians turned back once they saw their wings fail.",
+   "time": "Day of the battle",
+   "narrative": "The victorious Greek wings come together against the Persian centre, which had broken through inland, and close on it from both sides. It seems the Persian centre, seeing its wings broken, tried to turn back and was caught in the flanks.",
    "positions": {
     "ath-left": {
      "at": [
@@ -1140,14 +1097,14 @@
      "at": [
       23.961743,
       38.123
-     ],
-     "state": "engaged"
+     ]
     },
     "pers-centre": {
      "at": [
       23.966887,
       38.123
-     ]
+     ],
+     "facing": 90
     }
    },
    "moves": [
@@ -1208,21 +1165,20 @@
   {
    "id": "pursuit",
    "title": "Rout toward the ships and the marsh",
-   "time": "Late afternoon",
-   "narrative": "The Persian centre breaks and runs for the shore with the Athenians behind it. Some fugitives, ignorant of the ground, run into the marsh and drown in unknown numbers. The Greeks chase the survivors to the beach, call for fire and seize seven ships; the rest of the fleet pushes off. Cynaegirus, brother of the playwright Aeschylus, has his hand cut off as he grasps a ship's stern and dies.",
+   "time": "Day of the battle",
+   "narrative": "The Persian centre breaks and runs for the shore with the Athenians behind it. Some fugitives, ignorant of the ground, run into the marsh and drown in unknown numbers. The Greeks chase the survivors to the beach, call for fire and seize seven ships; the rest of the fleet gets away. Cynaegirus, brother of the playwright Aeschylus, grabs a Persian trireme to drag it ashore; a crewman cuts off his hand and he dies.",
    "positions": {
     "pers-centre": {
      "at": [
       23.98815,
       38.120302
      ],
-     "state": "routed",
-     "facing": 90
+     "state": "routed"
     },
     "pers-wing-n": {
      "at": [
-      23.995009,
-      38.133792
+      24.0175,
+      38.1415
      ],
      "facing": 45,
      "conjectural": true
@@ -1293,8 +1249,8 @@
        38.134691
       ],
       [
-       23.995009,
-       38.133792
+       24.0175,
+       38.1415
       ]
      ]
     },
@@ -1394,8 +1350,8 @@
     },
     {
      "at": [
-      24.000049,
-      38.135597
+      24.024,
+      38.151
      ],
      "text": "Fugitives drown in the marsh",
      "kind": "death",
@@ -1406,8 +1362,8 @@
   {
    "id": "aftermath",
    "title": "Dead counted, Athens defended",
-   "time": "Evening and next days",
-   "narrative": "Herodotus counts 6,400 Persian dead against 192 Athenians; among the Athenian dead are Callimachus and the general Stesilaus. The fleet sails around Cape Sounion to strike Athens directly, whether after the battle or, as some think, as its cause. The army marches home as fast as it can, leaving the two centre tribes under Aristides to guard the field, and arrives first. The Persians turn back toward Asia. The next day the Spartans reach Marathon.",
+   "time": "After the battle",
+   "narrative": "Herodotus counts 6,400 Persian dead against 192 Athenians; among the Athenian dead are Callimachus and the general Stesilaus. The fleet sails around Cape Sounion to strike Athens directly, whether after the battle or, as some modern historians think, as its cause. The army marches home as fast as it can, leaving the two centre tribes under Aristides to guard the field, and arrives in time to stop a Persian landing. The Persians turn back toward Asia. The next day the Spartans reach Marathon.",
    "positions": {
     "pers-fleet": {
      "at": [
@@ -1522,8 +1478,8 @@
    "notes": [
     {
      "at": [
-      23.949,
-      38.12323
+      23.97835,
+      38.11792
      ],
      "text": "Athenian dead buried in a tumulus",
      "kind": "label"

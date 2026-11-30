@@ -9,9 +9,9 @@
  "title": "Battle of Red Cliffs",
  "date_label": "Winter 208 AD",
  "year": 208,
- "intro": "In the winter of 208 AD, the warlord Cao Cao, master of northern China and the last Han court, marched south down the Yangtze to crush the remaining rivals. He faced an alliance of Sun Quan's forces from the lower Yangtze, Liu Bei, and Liu Qi. After a small clash at Red Cliffs, the two armies faced each other across the river. Cao Cao's fleet of captured ships, chained together to calm seasick northern soldiers, was set on fire by a feigned surrender led by Huang Gai. The fire and a quick assault broke the northern army, which fled through mud and disease. The exact place of the battle is still debated.",
- "outcome": "Allied victory. Cao Cao failed to cross the Yangtze, and Liu Bei gained much of Jingzhou.",
- "uncertainty": "The battle site is disputed among Chibi, Jiayu, Wuhan and Huangzhou; Chibi is used here by convention. All unit positions, river-side placements and routes are reconstructed. Strength figures are claims: 800,000 by Cao Cao, 220,000-240,000 by Zhou Yu's estimate. Casualties are unknown for the allies.",
+ "intro": "In the winter of 208 AD, the warlord Cao Cao, who controlled northern China and the Han imperial government, marched south and then down the Yangtze against his southern rivals. He faced an alliance of Sun Quan's forces from the lower Yangtze, Liu Bei, and Liu Qi. After a small clash at Red Cliffs, the two armies faced each other across the river. Cao Cao's fleet of surrendered Jingzhou ships, chained together possibly to ease seasickness among his northern soldiers, was set on fire by a feigned surrender led by Huang Gai. The fire and a quick assault broke the northern army, which fled through mud and disease. The exact place of the battle is still debated.",
+ "outcome": "Allied victory. Cao Cao failed to gain a foothold south of the Yangtze, and Liu Bei gained much of Jingzhou.",
+ "uncertainty": "The battle site is disputed: Chibi City (formerly Puqi), Jiayu, Wuhan and Huangzhou have all been proposed, though virtually all scholars dismiss Huangzhou; positions follow Chibi City, possibly the most widely accepted candidate. The battle is dated to the winter of 208, or of 208-209, and historians reconstruct its timeline differently. All unit positions, river-side placements and routes are reconstructed. Strength figures are claims: Cao Cao claimed 800,000 men, and Zhou Yu estimated Cao Cao's strength at closer to 230,000, or 220,000-240,000. Zhuge Liang told Sun Quan that Liu Bei and Liu Qi had 10,000 men each, numbers that may have been exaggerated. Casualties are unknown for the allies.",
  "sources": [
   {
    "title": "Battle of Red Cliffs - Wikipedia",
@@ -327,7 +327,7 @@
    "id": "approach",
    "title": "Cao Cao reaches the Yangtze",
    "time": "Autumn-winter 208",
-   "narrative": "After taking Jingzhou without a fight, Cao Cao's northern army came down the river towards Jiangling and on to the Yangtze, sick and tired from forced marches. Sun Quan and Liu Bei had agreed to stand together. Their fleet and Zhou Yu's troops waited downstream on the south bank, while Cao Cao gathered his fleet of captured Jingzhou ships and his foot and horse near Wulin. The exact stretch of river is argued over, so every position here is a reconstruction.",
+   "narrative": "Liu Cong, who had won the succession to his father Liu Biao in Jing Province, surrendered to Cao Cao, giving him a sizeable fleet and the naval base of Jiangling. From there Cao Cao's northern army advanced east down the Yangtze past Baqiu, plagued by disease and low morale after a series of forced marches. Sun Quan and Liu Bei had agreed to stand together, and their combined force lay downstream. Cao Cao's own position was on the north bank, at Wulin. The exact stretch of river is argued over, so every position is a reconstruction.",
    "positions": {
     "b-army": {
      "at": [
@@ -348,8 +348,8 @@
     },
     "b-fleet": {
      "at": [
-      113.604263,
-      29.878897
+      113.614813,
+      29.891114
      ],
      "facing": 130,
      "width": 1400,
@@ -358,30 +358,30 @@
     },
     "a-fleet": {
      "at": [
-      113.57488,
-      29.854127
+      113.648025,
+      29.918752
      ],
-     "facing": 40,
+     "facing": 220,
      "width": 900,
      "depth": 150,
      "conjectural": true
     },
     "a-army": {
      "at": [
-      113.590006,
-      29.835488
+      113.657562,
+      29.911814
      ],
-     "facing": 310,
+     "facing": 220,
      "width": 900,
      "depth": 200,
      "conjectural": true
     },
     "a-liu": {
      "at": [
-      113.586107,
-      29.82307
+      113.653149,
+      29.903055
      ],
-     "facing": 310,
+     "facing": 220,
      "width": 500,
      "depth": 150,
      "conjectural": true
@@ -394,13 +394,13 @@
   {
    "id": "skirmish",
    "title": "The first clash at Red Cliffs",
-   "time": "Early winter 208",
-   "narrative": "The allied fleet sailed upstream from Xiakou or Fankou and met Cao Cao's vanguard at Red Cliffs. The northern troops, sick and demoralised, could not win the small fight. Cao Cao fell back to Wulin on the north bank, and the allies drew back to the south, leaving the river between the two armies.",
+   "time": "Winter 208",
+   "narrative": "The allied fleet sailed upstream from Xiakou or Fankou and met Cao Cao's vanguard at Red Cliffs, on the south bank, where his forces were trying to establish a bridgehead. The northern troops, sick and demoralised, could not gain an advantage in the small fight. Cao Cao fell back to Wulin on the north bank, and the allies drew back to the south, leaving the river between the two armies.",
    "positions": {
     "b-van": {
      "at": [
-      113.606169,
-      29.869657
+      113.616208,
+      29.878165
      ],
      "facing": 130,
      "width": 500,
@@ -410,11 +410,24 @@
     },
     "a-fleet": {
      "at": [
-      113.597951,
-      29.867961
+      113.617132,
+      29.88545
      ],
-     "facing": 130,
      "state": "engaged"
+    },
+    "a-army": {
+     "at": [
+      113.635665,
+      29.887876
+     ],
+     "facing": 310
+    },
+    "a-liu": {
+     "at": [
+      113.644304,
+      29.893533
+     ],
+     "facing": 310
     }
    },
    "moves": [
@@ -423,12 +436,40 @@
      "type": "attack",
      "path": [
       [
-       113.57488,
-       29.854127
+       113.648025,
+       29.918752
       ],
       [
-       113.597951,
-       29.867961
+       113.617132,
+       29.88545
+      ]
+     ]
+    },
+    {
+     "unit": "a-army",
+     "type": "march",
+     "path": [
+      [
+       113.657562,
+       29.911814
+      ],
+      [
+       113.635665,
+       29.887876
+      ]
+     ]
+    },
+    {
+     "unit": "a-liu",
+     "type": "march",
+     "path": [
+      [
+       113.653149,
+       29.903055
+      ],
+      [
+       113.644304,
+       29.893533
       ]
      ]
     }
@@ -436,8 +477,8 @@
    "notes": [
     {
      "at": [
-      113.603785,
-      29.871392
+      113.614222,
+      29.879611
      ],
      "text": "Vanguard skirmish",
      "kind": "clash"
@@ -447,21 +488,22 @@
   {
    "id": "retreat",
    "title": "Both sides pull back",
-   "time": "Early winter 208",
-   "narrative": "Cao Cao's vanguard withdrew across the river to join the main army at Wulin. The allies returned to their south-bank anchorage. Cao Cao's northerners, mostly horsemen and foot, practised on the water for only a few days. To steady his seasick men he had his ships chained stem to stern, possibly for that reason.",
+   "time": "Winter 208",
+   "narrative": "Cao Cao's vanguard withdrew across the river to join the main army at Wulin. The allies returned to their positions on the south bank. Cao Cao's northerners, mostly cavalry and infantry, had only a few days of drills on the water. He had his ships chained stem to stern, possibly to reduce seasickness among men who were not used to living on ships.",
    "positions": {
     "b-van": {
      "at": [
-      113.591868,
-      29.880063
+      113.603623,
+      29.895277
      ],
      "state": "ready"
     },
     "a-fleet": {
      "at": [
-      113.57488,
-      29.854127
+      113.630231,
+      29.899786
      ],
+     "facing": 310,
      "state": "ready"
     },
     "b-fleet": {
@@ -474,12 +516,12 @@
      "type": "retreat",
      "path": [
       [
-       113.606169,
-       29.869657
+       113.616208,
+       29.878165
       ],
       [
-       113.591868,
-       29.880063
+       113.603623,
+       29.895277
       ]
      ]
     },
@@ -488,12 +530,12 @@
      "type": "retreat",
      "path": [
       [
-       113.597951,
-       29.867961
+       113.617132,
+       29.88545
       ],
       [
-       113.57488,
-       29.854127
+       113.630231,
+       29.899786
       ]
      ]
     }
@@ -502,13 +544,13 @@
   {
    "id": "ruse",
    "title": "Huang Gai's letter",
-   "time": "A night in winter 208",
-   "narrative": "The allied commander Huang Gai wrote to Cao Cao pretending to defect. He loaded several large warships with bundles of kindling, dry reeds and fatty oil. Cao Cao's chained fleet lay at the north bank, a tempting mass of timber. The allied squadron set out as if to surrender, with the south-east wind behind it.",
+   "time": "Winter 208",
+   "narrative": "Seeing the chained ships, the allied divisional commander Huang Gai sent Cao Cao a letter feigning surrender. He turned a squadron of capital ships into fire ships, filled with bundles of kindling, dry reeds and fatty oil. Cao Cao's chained fleet lay at the north bank. The squadron set out as if to defect, with the south-east wind behind it.",
    "positions": {
     "a-fire": {
      "at": [
-      113.602196,
-      29.872548
+      113.617594,
+      29.889091
      ],
      "facing": 310,
      "width": 300,
@@ -522,12 +564,12 @@
      "type": "advance",
      "path": [
       [
-       113.595431,
-       29.865957
+       113.620772,
+       29.886779
       ],
       [
-       113.602196,
-       29.872548
+       113.617594,
+       29.889091
       ]
      ]
     }
@@ -536,13 +578,13 @@
   {
    "id": "fire",
    "title": "The fire ships strike",
-   "time": "Night, winter 208",
-   "narrative": "At mid-river the crews lit their ships and escaped in small boats. Driven by the south-east wind, the burning hulls ran into Cao Cao's chained fleet and set it alight. The fire spread to the camps on the bank, and many men and horses burned or drowned.",
+   "time": "Winter 208",
+   "narrative": "At mid-river the crews set the ships alight and took to small boats. Carried by the south-east wind, the unmanned fire ships sped into Cao Cao's chained fleet and set it ablaze. Many men and horses burned to death or drowned.",
    "positions": {
     "a-fire": {
      "at": [
-      113.604263,
-      29.878897
+      113.61521,
+      29.890825
      ],
      "state": "engaged"
     },
@@ -556,12 +598,12 @@
      "type": "ram",
      "path": [
       [
-       113.602196,
-       29.872548
+       113.617594,
+       29.889091
       ],
       [
-       113.604263,
-       29.878897
+       113.61521,
+       29.890825
       ]
      ]
     }
@@ -569,8 +611,8 @@
    "notes": [
     {
      "at": [
-      113.605058,
-      29.878319
+      113.616005,
+      29.890247
      ],
      "text": "Fleet ablaze",
      "kind": "event"
@@ -580,13 +622,13 @@
   {
    "id": "assault",
    "title": "The allied assault",
-   "time": "Dawn",
-   "narrative": "Zhou Yu led a lightly armed force across behind the fire. Cao Cao's army, thrown into confusion by the blaze, was beaten on the north bank. Seeing the situation was hopeless, Cao Cao ordered a general retreat and had some remaining ships destroyed before he left.",
+   "time": "After the fire",
+   "narrative": "Zhou Yu led a lightly armed force across behind the fire. Cao Cao's army on the north bank was thrown into confusion and utterly defeated. Seeing the situation was hopeless, Cao Cao ordered a general retreat and had some remaining ships destroyed before he left.",
    "positions": {
     "a-army": {
      "at": [
-      113.594251,
-      29.878328
+      113.609313,
+      29.899092
      ],
      "state": "engaged"
     },
@@ -602,10 +644,9 @@
     },
     "a-fleet": {
      "at": [
-      113.597951,
-      29.867961
-     ],
-     "facing": 310
+      113.618849,
+      29.892155
+     ]
     }
    },
    "moves": [
@@ -614,12 +655,12 @@
      "type": "attack",
      "path": [
       [
-       113.590006,
-       29.835488
+       113.635665,
+       29.887876
       ],
       [
-       113.594251,
-       29.878328
+       113.609313,
+       29.899092
       ]
      ]
     },
@@ -628,12 +669,12 @@
      "type": "advance",
      "path": [
       [
-       113.57488,
-       29.854127
+       113.630231,
+       29.899786
       ],
       [
-       113.597951,
-       29.867961
+       113.618849,
+       29.892155
       ]
      ]
     }
@@ -642,8 +683,8 @@
   {
    "id": "rout",
    "title": "Cao Cao's retreat begins",
-   "time": "Days after the fire",
-   "narrative": "Cao Cao's army withdrew along the Huarong road towards Jiangling. Heavy rain turned the marshes north of Dongting Lake into mud. Sick soldiers carried bundles of grass to fill the track so the horsemen could pass, and many drowned or were trampled. The allies, led by Zhou Yu and Liu Bei, chased by land and water.",
+   "time": "After the battle",
+   "narrative": "Cao Cao's army retreated along the Huarong road, including a long stretch through the marshlands north of Dongting Lake, which heavy rain had made treacherous. Sick soldiers carried bundles of grass to fill the road so the horsemen could cross, and many drowned in the mud or were trampled. The allies, led by Zhou Yu and Liu Bei, chased by land and water.",
    "positions": {
     "b-army": {
      "at": [
@@ -708,8 +749,8 @@
      "type": "pursuit",
      "path": [
       [
-       113.594251,
-       29.878328
+       113.609313,
+       29.899092
       ],
       [
        113.580149,
@@ -722,8 +763,8 @@
      "type": "pursuit",
      "path": [
       [
-       113.586107,
-       29.82307
+       113.644304,
+       29.893533
       ],
       [
        113.585335,
@@ -747,7 +788,7 @@
    "id": "escape",
    "title": "Cao Cao escapes",
    "time": "Winter 208-209",
-   "narrative": "Hunger and disease finished much of what the chase left. Cao Cao got through Huarong Pass and then retreated north to Ye. He left Cao Ren and Xu Huang at Jiangling, Yue Jin at Xiangyang and Man Chong at Dangyang. Cao Cao later blamed sickness rather than Zhou Yu for the loss.",
+   "narrative": "The chase, with famine and disease, ravaged what was left of Cao Cao's army. Cao Cao got through Huarong Pass and then retreated north to Ye. He left Cao Ren and Xu Huang at Jiangling, Yue Jin at Xiangyang and Man Chong at Dangyang. Cao Cao later blamed sickness rather than Zhou Yu for the loss.",
    "positions": {
     "b-cao": {
      "at": [
@@ -819,16 +860,32 @@
    "id": "aftermath",
    "title": "A divided Jingzhou",
    "time": "209-210",
-   "narrative": "Zhou Yu took Jiangling by the end of 209, and Cao Cao's border shrank by some 160 km towards Xiangyang. Liu Qi died within months, and Liu Bei claimed Jingzhou, taking four commanderies south of the Yangtze. Zhou Yu died in 210. The victory fixed the split between north and south and made possible the later Three Kingdoms.",
+   "narrative": "Zhou Yu took Jiangling by the end of 209, and Cao Cao's border shrank by some 160 km to the area around Xiangyang. Liu Qi died of sickness within months and Sun Quan absorbed most of his lands. Liu Bei claimed the title of Inspector of Jing Province and took four commanderies south of the Yangtze. Zhou Yu died in 210. The victory confirmed the separation of the south from the northern heartland, and its frontiers later served as the basis for the Three Kingdoms states of Shu Han and Eastern Wu.",
    "positions": {
     "a-liu": {
      "at": [
-      113.58326,
-      29.883013
+      113.595926,
+      29.838806
      ],
      "state": "ready"
     }
-   }
+   },
+   "moves": [
+    {
+     "unit": "a-liu",
+     "type": "march",
+     "path": [
+      [
+       113.585335,
+       29.890208
+      ],
+      [
+       113.595926,
+       29.838806
+      ]
+     ]
+    }
+   ]
   }
  ]
 }
