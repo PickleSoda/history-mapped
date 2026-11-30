@@ -28,7 +28,7 @@
  },
  "intro": "During the 1948 Palestine war, more than 700,000 Palestinian Arabs, about half of Mandatory Palestine's Arab population, were expelled or fled from their homes. The expulsion and flight was a central part of the dispossession of Palestinian society known as the Nakba. Expulsions and attacks were carried out by the Zionist paramilitaries Haganah, Irgun and Lehi, which merged into the Israel Defense Forces after Israel was established part way through the war. Most scholarship today holds that expulsions and violence, and the fear of them, were the primary causes, with massacres, psychological warfare and the collapse of Palestinian leadership among the factors. Scholars widely describe the events as ethnic cleansing, though some disagree; a few historians, such as Efraim Karsh, argue that most Arabs left of their own accord or under Arab pressure. The story follows the main waves from the civil war of late 1947 through Haifa, Jaffa, Lydda and Ramla, the Galilee and the Negev to the laws that blocked return.",
  "outcome": "Roughly 700,000 people, about 80 percent of the Arab inhabitants of what became Israel, became refugees, and the laws of the new state prevented their return. Their status remains a central issue of the Israeli-Palestinian conflict.",
- "uncertainty": "The overall number is disputed: the article says around 700,000, UNRWA's final 1949 estimate was 726,000 and its registered number 914,000. Stage figures come from Benny Morris (250,000-300,000 before 15 May; about 100,000 in July; 200,000-230,000 in Yoav and Hiram) and Keesing's (300,000 before 15 May). The causes remain controversial in public and political debate, though most scholarship names expulsion, violence and fear of them as primary; Karsh is among the few who hold that most left voluntarily or at Arab urging. Whether Plan Dalet was a master plan for expulsion (Pappe) or ordered expulsion only where villages resisted (Gelber) is disputed, as is the Haifa evidence (Karsh, Khalidi, Morris, Pappe). Every flight route (Haifa by sea to Acre, Lydda to Ramallah, Galilee to Tyre, Beersheba to Gaza) is a schematic reconstruction, and all affected areas are conjectural hulls around named places.",
+ "uncertainty": "The precise number of refugees is disputed, though it is around 700,000; UNRWA's final 1949 estimate was 726,000 and its registered number 914,000. Stage figures come from Benny Morris (250,000-300,000 before 15 May; about 100,000 in July; 200,000-230,000 in Yoav and Hiram) and Keesing's (300,000 before 15 May). The causes remain controversial in public and political debate, though most scholarship names expulsion, violence and fear of them as primary; Karsh is among the few who hold that most left voluntarily or at Arab urging. Whether Plan Dalet was a master plan for expulsion (Pappe) or ordered expulsion only where villages resisted (Gelber) is disputed, as is the Haifa evidence (Karsh, Khalidi, Morris, Pappe). The start of the Lydda and Ramla expulsion is dated 14 July in one account, which also places it three days before Nazareth's surrender on 16 July; a detailed account has Ramla's residents leaving between 10 and 12 July and Lydda's from the morning of 13 July. Every flight route (Haifa by sea to Acre, Lydda to Ramallah, Galilee to Tyre, Beersheba to Gaza) is a schematic reconstruction, and all affected areas are approximate.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -386,51 +386,135 @@
    "id": "fl-north",
    "kind": "region",
    "region_kind": "affected",
-   "label": "Haifa area emptied, early 1948",
+   "label": "Qisarya evicted, February 1948",
    "area": [
     [
-     34.9017,
-     32.0012
+     34.9339,
+     32.4988
     ],
     [
-     34.8241,
-     31.9245
+     34.9331,
+     32.4918
     ],
     [
-     34.7355,
-     31.9101
+     34.9307,
+     32.485
     ],
     [
-     34.6299,
-     31.9568
+     34.9267,
+     32.4788
     ],
     [
-     34.5921,
-     32.0527
+     34.9214,
+     32.4733
     ],
     [
-     34.8565,
-     32.881
+     34.915,
+     32.4689
     ],
     [
-     34.9229,
-     32.9379
+     34.9076,
+     32.4655
     ],
     [
-     35.0161,
-     32.9533
+     34.8996,
+     32.4635
     ],
     [
-     35.1256,
-     32.9024
+     34.8913,
+     32.4628
     ],
     [
-     35.1861,
-     32.8331
+     34.883,
+     32.4635
     ],
     [
-     35.2018,
-     32.755
+     34.875,
+     32.4655
+    ],
+    [
+     34.8676,
+     32.4689
+    ],
+    [
+     34.8611,
+     32.4733
+    ],
+    [
+     34.8558,
+     32.4788
+    ],
+    [
+     34.8519,
+     32.485
+    ],
+    [
+     34.8494,
+     32.4918
+    ],
+    [
+     34.8486,
+     32.4988
+    ],
+    [
+     34.8494,
+     32.5058
+    ],
+    [
+     34.8519,
+     32.5125
+    ],
+    [
+     34.8558,
+     32.5188
+    ],
+    [
+     34.8611,
+     32.5242
+    ],
+    [
+     34.8676,
+     32.5287
+    ],
+    [
+     34.8749,
+     32.532
+    ],
+    [
+     34.8829,
+     32.5341
+    ],
+    [
+     34.8913,
+     32.5348
+    ],
+    [
+     34.8996,
+     32.5341
+    ],
+    [
+     34.9076,
+     32.532
+    ],
+    [
+     34.915,
+     32.5287
+    ],
+    [
+     34.9214,
+     32.5242
+    ],
+    [
+     34.9267,
+     32.5188
+    ],
+    [
+     34.9307,
+     32.5125
+    ],
+    [
+     34.9331,
+     32.5058
     ]
    ],
    "active": false,
@@ -441,55 +525,267 @@
    "id": "fl-central",
    "kind": "region",
    "region_kind": "affected",
-   "label": "Central and Tiberias areas, April 1948",
+   "label": "Deir Yassin and Tiberias, April 1948",
    "area": [
     [
-     35.3797,
-     31.7462
+     [
+      35.2299,
+      31.7777
+     ],
+     [
+      35.2269,
+      31.7693
+     ],
+     [
+      35.222,
+      31.7615
+     ],
+     [
+      35.2154,
+      31.7547
+     ],
+     [
+      35.2074,
+      31.7491
+     ],
+     [
+      35.1983,
+      31.7449
+     ],
+     [
+      35.1883,
+      31.7424
+     ],
+     [
+      35.178,
+      31.7415
+     ],
+     [
+      35.1677,
+      31.7424
+     ],
+     [
+      35.1578,
+      31.7449
+     ],
+     [
+      35.1487,
+      31.7491
+     ],
+     [
+      35.1406,
+      31.7547
+     ],
+     [
+      35.1341,
+      31.7615
+     ],
+     [
+      35.1292,
+      31.7693
+     ],
+     [
+      35.1262,
+      31.7777
+     ],
+     [
+      35.1251,
+      31.7865
+     ],
+     [
+      35.1261,
+      31.7952
+     ],
+     [
+      35.1291,
+      31.8037
+     ],
+     [
+      35.134,
+      31.8114
+     ],
+     [
+      35.1406,
+      31.8183
+     ],
+     [
+      35.1486,
+      31.8239
+     ],
+     [
+      35.1578,
+      31.828
+     ],
+     [
+      35.1677,
+      31.8306
+     ],
+     [
+      35.178,
+      31.8314
+     ],
+     [
+      35.1884,
+      31.8306
+     ],
+     [
+      35.1983,
+      31.828
+     ],
+     [
+      35.2074,
+      31.8239
+     ],
+     [
+      35.2154,
+      31.8183
+     ],
+     [
+      35.222,
+      31.8114
+     ],
+     [
+      35.2269,
+      31.8037
+     ],
+     [
+      35.2299,
+      31.7952
+     ],
+     [
+      35.2309,
+      31.7865
+     ]
     ],
     [
-     35.335,
-     31.681
-    ],
-    [
-     35.2263,
-     31.644
-    ],
-    [
-     35.0938,
-     31.6722
-    ],
-    [
-     35.0247,
-     31.7517
-    ],
-    [
-     35.1456,
-     32.7222
-    ],
-    [
-     35.1663,
-     32.7746
-    ],
-    [
-     35.2104,
-     32.8156
-    ],
-    [
-     35.459,
-     32.9128
-    ],
-    [
-     35.5549,
-     32.9222
-    ],
-    [
-     35.6601,
-     32.8622
-    ],
-    [
-     35.685,
-     32.7838
+     [
+      35.5667,
+      32.7827
+     ],
+     [
+      35.5642,
+      32.7759
+     ],
+     [
+      35.5603,
+      32.7697
+     ],
+     [
+      35.555,
+      32.7643
+     ],
+     [
+      35.5485,
+      32.7598
+     ],
+     [
+      35.5411,
+      32.7565
+     ],
+     [
+      35.5331,
+      32.7544
+     ],
+     [
+      35.5247,
+      32.7537
+     ],
+     [
+      35.5164,
+      32.7544
+     ],
+     [
+      35.5084,
+      32.7565
+     ],
+     [
+      35.501,
+      32.7598
+     ],
+     [
+      35.4945,
+      32.7643
+     ],
+     [
+      35.4891,
+      32.7697
+     ],
+     [
+      35.4852,
+      32.7759
+     ],
+     [
+      35.4828,
+      32.7827
+     ],
+     [
+      35.4819,
+      32.7897
+     ],
+     [
+      35.4827,
+      32.7967
+     ],
+     [
+      35.4852,
+      32.8035
+     ],
+     [
+      35.4891,
+      32.8097
+     ],
+     [
+      35.4945,
+      32.8152
+     ],
+     [
+      35.5009,
+      32.8196
+     ],
+     [
+      35.5083,
+      32.823
+     ],
+     [
+      35.5164,
+      32.825
+     ],
+     [
+      35.5247,
+      32.8257
+     ],
+     [
+      35.5331,
+      32.825
+     ],
+     [
+      35.5411,
+      32.823
+     ],
+     [
+      35.5485,
+      32.8196
+     ],
+     [
+      35.555,
+      32.8152
+     ],
+     [
+      35.5603,
+      32.8097
+     ],
+     [
+      35.5643,
+      32.8035
+     ],
+     [
+      35.5667,
+      32.7967
+     ],
+     [
+      35.5675,
+      32.7897
+     ]
     ]
    ],
    "active": false,
@@ -500,51 +796,397 @@
    "id": "fl-coast",
    "kind": "region",
    "region_kind": "affected",
-   "label": "Coastal plain, April-May 1948",
+   "label": "Jaffa, Tantura and Acre, April-May 1948",
    "area": [
     [
-     34.8726,
-     32.0125
+     [
+      34.7926,
+      32.0373
+     ],
+     [
+      34.7902,
+      32.0306
+     ],
+     [
+      34.7863,
+      32.0243
+     ],
+     [
+      34.781,
+      32.0189
+     ],
+     [
+      34.7746,
+      32.0144
+     ],
+     [
+      34.7672,
+      32.0111
+     ],
+     [
+      34.7593,
+      32.0091
+     ],
+     [
+      34.751,
+      32.0084
+     ],
+     [
+      34.7427,
+      32.0091
+     ],
+     [
+      34.7348,
+      32.0111
+     ],
+     [
+      34.7274,
+      32.0144
+     ],
+     [
+      34.721,
+      32.0189
+     ],
+     [
+      34.7157,
+      32.0243
+     ],
+     [
+      34.7118,
+      32.0306
+     ],
+     [
+      34.7094,
+      32.0373
+     ],
+     [
+      34.7086,
+      32.0443
+     ],
+     [
+      34.7094,
+      32.0514
+     ],
+     [
+      34.7118,
+      32.0581
+     ],
+     [
+      34.7157,
+      32.0643
+     ],
+     [
+      34.721,
+      32.0698
+     ],
+     [
+      34.7274,
+      32.0742
+     ],
+     [
+      34.7347,
+      32.0776
+     ],
+     [
+      34.7427,
+      32.0796
+     ],
+     [
+      34.751,
+      32.0803
+     ],
+     [
+      34.7593,
+      32.0796
+     ],
+     [
+      34.7672,
+      32.0776
+     ],
+     [
+      34.7746,
+      32.0742
+     ],
+     [
+      34.781,
+      32.0698
+     ],
+     [
+      34.7863,
+      32.0643
+     ],
+     [
+      34.7902,
+      32.0581
+     ],
+     [
+      34.7926,
+      32.0514
+     ],
+     [
+      34.7934,
+      32.0443
+     ]
     ],
     [
-     34.8118,
-     31.9495
+     [
+      34.9526,
+      32.5972
+     ],
+     [
+      34.9497,
+      32.5926
+     ],
+     [
+      34.9457,
+      32.5885
+     ],
+     [
+      34.9408,
+      32.5851
+     ],
+     [
+      34.9353,
+      32.5826
+     ],
+     [
+      34.9293,
+      32.5811
+     ],
+     [
+      34.9231,
+      32.5806
+     ],
+     [
+      34.9168,
+      32.5811
+     ],
+     [
+      34.9108,
+      32.5826
+     ],
+     [
+      34.9053,
+      32.5851
+     ],
+     [
+      34.9004,
+      32.5885
+     ],
+     [
+      34.8964,
+      32.5926
+     ],
+     [
+      34.8935,
+      32.5972
+     ],
+     [
+      34.8916,
+      32.6023
+     ],
+     [
+      34.891,
+      32.6076
+     ],
+     [
+      34.8916,
+      32.6128
+     ],
+     [
+      34.8935,
+      32.6179
+     ],
+     [
+      34.8964,
+      32.6226
+     ],
+     [
+      34.9004,
+      32.6266
+     ],
+     [
+      34.9053,
+      32.63
+     ],
+     [
+      34.9108,
+      32.6325
+     ],
+     [
+      34.9168,
+      32.634
+     ],
+     [
+      34.9231,
+      32.6345
+     ],
+     [
+      34.9293,
+      32.634
+     ],
+     [
+      34.9353,
+      32.6325
+     ],
+     [
+      34.9408,
+      32.63
+     ],
+     [
+      34.9457,
+      32.6266
+     ],
+     [
+      34.9497,
+      32.6226
+     ],
+     [
+      34.9526,
+      32.6179
+     ],
+     [
+      34.9545,
+      32.6128
+     ],
+     [
+      34.9551,
+      32.6076
+     ],
+     [
+      34.9545,
+      32.6023
+     ]
     ],
     [
-     34.7164,
-     31.9405
-    ],
-    [
-     34.6407,
-     31.9905
-    ],
-    [
-     34.6277,
-     32.0712
-    ],
-    [
-     34.799,
-     32.6346
-    ],
-    [
-     34.9563,
-     32.9683
-    ],
-    [
-     35.0014,
-     33.0163
-    ],
-    [
-     35.0949,
-     33.0349
-    ],
-    [
-     35.1777,
-     32.9939
-    ],
-    [
-     35.2034,
-     32.9162
+     [
+      35.1053,
+      32.9178
+     ],
+     [
+      35.1024,
+      32.9132
+     ],
+     [
+      35.0984,
+      32.9091
+     ],
+     [
+      35.0935,
+      32.9057
+     ],
+     [
+      35.0879,
+      32.9032
+     ],
+     [
+      35.0819,
+      32.9017
+     ],
+     [
+      35.0756,
+      32.9012
+     ],
+     [
+      35.0694,
+      32.9017
+     ],
+     [
+      35.0633,
+      32.9032
+     ],
+     [
+      35.0578,
+      32.9057
+     ],
+     [
+      35.0529,
+      32.9091
+     ],
+     [
+      35.0489,
+      32.9132
+     ],
+     [
+      35.0459,
+      32.9178
+     ],
+     [
+      35.0441,
+      32.9229
+     ],
+     [
+      35.0435,
+      32.9282
+     ],
+     [
+      35.0441,
+      32.9334
+     ],
+     [
+      35.0459,
+      32.9385
+     ],
+     [
+      35.0489,
+      32.9432
+     ],
+     [
+      35.0529,
+      32.9472
+     ],
+     [
+      35.0578,
+      32.9506
+     ],
+     [
+      35.0633,
+      32.9531
+     ],
+     [
+      35.0694,
+      32.9546
+     ],
+     [
+      35.0756,
+      32.9552
+     ],
+     [
+      35.0819,
+      32.9546
+     ],
+     [
+      35.0879,
+      32.9531
+     ],
+     [
+      35.0935,
+      32.9506
+     ],
+     [
+      35.0984,
+      32.9472
+     ],
+     [
+      35.1024,
+      32.9432
+     ],
+     [
+      35.1053,
+      32.9385
+     ],
+     [
+      35.1072,
+      32.9334
+     ],
+     [
+      35.1078,
+      32.9282
+     ],
+     [
+      35.1072,
+      32.9229
+     ]
     ]
    ],
    "active": false,
@@ -558,56 +1200,56 @@
    "label": "South, autumn 1948",
    "area": [
     [
-     34.9655,
-     31.1435
+     34.8639,
+     31.2304
     ],
     [
-     34.8347,
-     31.0695
+     34.8422,
+     31.1993
     ],
     [
-     34.6805,
-     31.0935
+     34.8039,
+     31.1835
     ],
     [
-     34.3144,
-     31.3813
+     34.7754,
+     31.1845
     ],
     [
-     34.2511,
-     31.4784
+     34.7387,
+     31.2028
     ],
     [
-     34.2668,
-     31.5888
+     34.6069,
+     31.4911
     ],
     [
-     34.5588,
-     32.1207
+     34.6158,
+     31.5311
     ],
     [
-     34.6379,
-     32.1966
+     34.6957,
+     31.6511
     ],
     [
-     34.7128,
-     32.2213
+     34.7403,
+     31.6807
     ],
     [
-     34.8675,
-     32.1947
+     34.9211,
+     31.6652
     ],
     [
-     35.3428,
-     31.9288
+     34.9453,
+     31.6539
     ],
     [
-     35.4337,
-     31.8125
+     34.9685,
+     31.6249
     ],
     [
-     35.3993,
-     31.676
+     34.97,
+     31.5899
     ]
    ],
    "active": false,
@@ -621,56 +1263,60 @@
    "label": "Upper Galilee, October 1948",
    "area": [
     [
-     35.7123,
-     32.8264
+     35.5636,
+     32.8047
     ],
     [
-     35.7049,
-     32.7328
+     35.567,
+     32.784
     ],
     [
-     35.6655,
-     32.6793
+     35.5561,
+     32.7653
     ],
     [
-     35.6048,
-     32.6425
+     35.5347,
+     32.7547
     ],
     [
-     35.4945,
-     32.6299
+     35.5099,
+     32.756
     ],
     [
-     34.9747,
-     32.7903
+     35.061,
+     32.8944
     ],
     [
-     34.8991,
-     32.863
+     35.0406,
+     32.9075
     ],
     [
-     34.8863,
-     32.959
+     35.0336,
+     32.9353
     ],
     [
-     34.9713,
-     33.0644
+     35.0461,
+     32.9542
     ],
     [
-     35.3617,
-     33.2701
+     35.0608,
+     32.9619
     ],
     [
-     35.4705,
-     33.2783
+     35.3802,
+     33.0607
     ],
     [
-     35.5385,
-     33.2551
+     35.4038,
+     33.0621
     ],
     [
-     35.6093,
-     33.1856
+     35.4248,
+     33.0528
+    ],
+    [
+     35.434,
+     33.0419
     ]
    ],
    "active": false,
@@ -738,48 +1384,132 @@
      "state": "disrupted",
      "area": [
       [
-       34.9017,
-       32.0012
+       34.9339,
+       32.4988
       ],
       [
-       34.8241,
-       31.9245
+       34.9331,
+       32.4918
       ],
       [
-       34.7355,
-       31.9101
+       34.9307,
+       32.485
       ],
       [
-       34.6299,
-       31.9568
+       34.9267,
+       32.4788
       ],
       [
-       34.5921,
-       32.0527
+       34.9214,
+       32.4733
       ],
       [
-       34.8565,
-       32.881
+       34.915,
+       32.4689
       ],
       [
-       34.9229,
-       32.9379
+       34.9076,
+       32.4655
       ],
       [
-       35.0161,
-       32.9533
+       34.8996,
+       32.4635
       ],
       [
-       35.1256,
-       32.9024
+       34.8913,
+       32.4628
       ],
       [
-       35.1861,
-       32.8331
+       34.883,
+       32.4635
       ],
       [
-       35.2018,
-       32.755
+       34.875,
+       32.4655
+      ],
+      [
+       34.8676,
+       32.4689
+      ],
+      [
+       34.8611,
+       32.4733
+      ],
+      [
+       34.8558,
+       32.4788
+      ],
+      [
+       34.8519,
+       32.485
+      ],
+      [
+       34.8494,
+       32.4918
+      ],
+      [
+       34.8486,
+       32.4988
+      ],
+      [
+       34.8494,
+       32.5058
+      ],
+      [
+       34.8519,
+       32.5125
+      ],
+      [
+       34.8558,
+       32.5188
+      ],
+      [
+       34.8611,
+       32.5242
+      ],
+      [
+       34.8676,
+       32.5287
+      ],
+      [
+       34.8749,
+       32.532
+      ],
+      [
+       34.8829,
+       32.5341
+      ],
+      [
+       34.8913,
+       32.5348
+      ],
+      [
+       34.8996,
+       32.5341
+      ],
+      [
+       34.9076,
+       32.532
+      ],
+      [
+       34.915,
+       32.5287
+      ],
+      [
+       34.9214,
+       32.5242
+      ],
+      [
+       34.9267,
+       32.5188
+      ],
+      [
+       34.9307,
+       32.5125
+      ],
+      [
+       34.9331,
+       32.5058
       ]
      ]
     },
@@ -851,52 +1581,264 @@
      "state": "disrupted",
      "area": [
       [
-       35.3797,
-       31.7462
+       [
+        35.2299,
+        31.7777
+       ],
+       [
+        35.2269,
+        31.7693
+       ],
+       [
+        35.222,
+        31.7615
+       ],
+       [
+        35.2154,
+        31.7547
+       ],
+       [
+        35.2074,
+        31.7491
+       ],
+       [
+        35.1983,
+        31.7449
+       ],
+       [
+        35.1883,
+        31.7424
+       ],
+       [
+        35.178,
+        31.7415
+       ],
+       [
+        35.1677,
+        31.7424
+       ],
+       [
+        35.1578,
+        31.7449
+       ],
+       [
+        35.1487,
+        31.7491
+       ],
+       [
+        35.1406,
+        31.7547
+       ],
+       [
+        35.1341,
+        31.7615
+       ],
+       [
+        35.1292,
+        31.7693
+       ],
+       [
+        35.1262,
+        31.7777
+       ],
+       [
+        35.1251,
+        31.7865
+       ],
+       [
+        35.1261,
+        31.7952
+       ],
+       [
+        35.1291,
+        31.8037
+       ],
+       [
+        35.134,
+        31.8114
+       ],
+       [
+        35.1406,
+        31.8183
+       ],
+       [
+        35.1486,
+        31.8239
+       ],
+       [
+        35.1578,
+        31.828
+       ],
+       [
+        35.1677,
+        31.8306
+       ],
+       [
+        35.178,
+        31.8314
+       ],
+       [
+        35.1884,
+        31.8306
+       ],
+       [
+        35.1983,
+        31.828
+       ],
+       [
+        35.2074,
+        31.8239
+       ],
+       [
+        35.2154,
+        31.8183
+       ],
+       [
+        35.222,
+        31.8114
+       ],
+       [
+        35.2269,
+        31.8037
+       ],
+       [
+        35.2299,
+        31.7952
+       ],
+       [
+        35.2309,
+        31.7865
+       ]
       ],
       [
-       35.335,
-       31.681
-      ],
-      [
-       35.2263,
-       31.644
-      ],
-      [
-       35.0938,
-       31.6722
-      ],
-      [
-       35.0247,
-       31.7517
-      ],
-      [
-       35.1456,
-       32.7222
-      ],
-      [
-       35.1663,
-       32.7746
-      ],
-      [
-       35.2104,
-       32.8156
-      ],
-      [
-       35.459,
-       32.9128
-      ],
-      [
-       35.5549,
-       32.9222
-      ],
-      [
-       35.6601,
-       32.8622
-      ],
-      [
-       35.685,
-       32.7838
+       [
+        35.5667,
+        32.7827
+       ],
+       [
+        35.5642,
+        32.7759
+       ],
+       [
+        35.5603,
+        32.7697
+       ],
+       [
+        35.555,
+        32.7643
+       ],
+       [
+        35.5485,
+        32.7598
+       ],
+       [
+        35.5411,
+        32.7565
+       ],
+       [
+        35.5331,
+        32.7544
+       ],
+       [
+        35.5247,
+        32.7537
+       ],
+       [
+        35.5164,
+        32.7544
+       ],
+       [
+        35.5084,
+        32.7565
+       ],
+       [
+        35.501,
+        32.7598
+       ],
+       [
+        35.4945,
+        32.7643
+       ],
+       [
+        35.4891,
+        32.7697
+       ],
+       [
+        35.4852,
+        32.7759
+       ],
+       [
+        35.4828,
+        32.7827
+       ],
+       [
+        35.4819,
+        32.7897
+       ],
+       [
+        35.4827,
+        32.7967
+       ],
+       [
+        35.4852,
+        32.8035
+       ],
+       [
+        35.4891,
+        32.8097
+       ],
+       [
+        35.4945,
+        32.8152
+       ],
+       [
+        35.5009,
+        32.8196
+       ],
+       [
+        35.5083,
+        32.823
+       ],
+       [
+        35.5164,
+        32.825
+       ],
+       [
+        35.5247,
+        32.8257
+       ],
+       [
+        35.5331,
+        32.825
+       ],
+       [
+        35.5411,
+        32.823
+       ],
+       [
+        35.5485,
+        32.8196
+       ],
+       [
+        35.555,
+        32.8152
+       ],
+       [
+        35.5603,
+        32.8097
+       ],
+       [
+        35.5643,
+        32.8035
+       ],
+       [
+        35.5667,
+        32.7967
+       ],
+       [
+        35.5675,
+        32.7897
+       ]
       ]
      ]
     }
@@ -1044,48 +1986,394 @@
      "state": "disrupted",
      "area": [
       [
-       34.8726,
-       32.0125
+       [
+        34.7926,
+        32.0373
+       ],
+       [
+        34.7902,
+        32.0306
+       ],
+       [
+        34.7863,
+        32.0243
+       ],
+       [
+        34.781,
+        32.0189
+       ],
+       [
+        34.7746,
+        32.0144
+       ],
+       [
+        34.7672,
+        32.0111
+       ],
+       [
+        34.7593,
+        32.0091
+       ],
+       [
+        34.751,
+        32.0084
+       ],
+       [
+        34.7427,
+        32.0091
+       ],
+       [
+        34.7348,
+        32.0111
+       ],
+       [
+        34.7274,
+        32.0144
+       ],
+       [
+        34.721,
+        32.0189
+       ],
+       [
+        34.7157,
+        32.0243
+       ],
+       [
+        34.7118,
+        32.0306
+       ],
+       [
+        34.7094,
+        32.0373
+       ],
+       [
+        34.7086,
+        32.0443
+       ],
+       [
+        34.7094,
+        32.0514
+       ],
+       [
+        34.7118,
+        32.0581
+       ],
+       [
+        34.7157,
+        32.0643
+       ],
+       [
+        34.721,
+        32.0698
+       ],
+       [
+        34.7274,
+        32.0742
+       ],
+       [
+        34.7347,
+        32.0776
+       ],
+       [
+        34.7427,
+        32.0796
+       ],
+       [
+        34.751,
+        32.0803
+       ],
+       [
+        34.7593,
+        32.0796
+       ],
+       [
+        34.7672,
+        32.0776
+       ],
+       [
+        34.7746,
+        32.0742
+       ],
+       [
+        34.781,
+        32.0698
+       ],
+       [
+        34.7863,
+        32.0643
+       ],
+       [
+        34.7902,
+        32.0581
+       ],
+       [
+        34.7926,
+        32.0514
+       ],
+       [
+        34.7934,
+        32.0443
+       ]
       ],
       [
-       34.8118,
-       31.9495
+       [
+        34.9526,
+        32.5972
+       ],
+       [
+        34.9497,
+        32.5926
+       ],
+       [
+        34.9457,
+        32.5885
+       ],
+       [
+        34.9408,
+        32.5851
+       ],
+       [
+        34.9353,
+        32.5826
+       ],
+       [
+        34.9293,
+        32.5811
+       ],
+       [
+        34.9231,
+        32.5806
+       ],
+       [
+        34.9168,
+        32.5811
+       ],
+       [
+        34.9108,
+        32.5826
+       ],
+       [
+        34.9053,
+        32.5851
+       ],
+       [
+        34.9004,
+        32.5885
+       ],
+       [
+        34.8964,
+        32.5926
+       ],
+       [
+        34.8935,
+        32.5972
+       ],
+       [
+        34.8916,
+        32.6023
+       ],
+       [
+        34.891,
+        32.6076
+       ],
+       [
+        34.8916,
+        32.6128
+       ],
+       [
+        34.8935,
+        32.6179
+       ],
+       [
+        34.8964,
+        32.6226
+       ],
+       [
+        34.9004,
+        32.6266
+       ],
+       [
+        34.9053,
+        32.63
+       ],
+       [
+        34.9108,
+        32.6325
+       ],
+       [
+        34.9168,
+        32.634
+       ],
+       [
+        34.9231,
+        32.6345
+       ],
+       [
+        34.9293,
+        32.634
+       ],
+       [
+        34.9353,
+        32.6325
+       ],
+       [
+        34.9408,
+        32.63
+       ],
+       [
+        34.9457,
+        32.6266
+       ],
+       [
+        34.9497,
+        32.6226
+       ],
+       [
+        34.9526,
+        32.6179
+       ],
+       [
+        34.9545,
+        32.6128
+       ],
+       [
+        34.9551,
+        32.6076
+       ],
+       [
+        34.9545,
+        32.6023
+       ]
       ],
       [
-       34.7164,
-       31.9405
-      ],
-      [
-       34.6407,
-       31.9905
-      ],
-      [
-       34.6277,
-       32.0712
-      ],
-      [
-       34.799,
-       32.6346
-      ],
-      [
-       34.9563,
-       32.9683
-      ],
-      [
-       35.0014,
-       33.0163
-      ],
-      [
-       35.0949,
-       33.0349
-      ],
-      [
-       35.1777,
-       32.9939
-      ],
-      [
-       35.2034,
-       32.9162
+       [
+        35.1053,
+        32.9178
+       ],
+       [
+        35.1024,
+        32.9132
+       ],
+       [
+        35.0984,
+        32.9091
+       ],
+       [
+        35.0935,
+        32.9057
+       ],
+       [
+        35.0879,
+        32.9032
+       ],
+       [
+        35.0819,
+        32.9017
+       ],
+       [
+        35.0756,
+        32.9012
+       ],
+       [
+        35.0694,
+        32.9017
+       ],
+       [
+        35.0633,
+        32.9032
+       ],
+       [
+        35.0578,
+        32.9057
+       ],
+       [
+        35.0529,
+        32.9091
+       ],
+       [
+        35.0489,
+        32.9132
+       ],
+       [
+        35.0459,
+        32.9178
+       ],
+       [
+        35.0441,
+        32.9229
+       ],
+       [
+        35.0435,
+        32.9282
+       ],
+       [
+        35.0441,
+        32.9334
+       ],
+       [
+        35.0459,
+        32.9385
+       ],
+       [
+        35.0489,
+        32.9432
+       ],
+       [
+        35.0529,
+        32.9472
+       ],
+       [
+        35.0578,
+        32.9506
+       ],
+       [
+        35.0633,
+        32.9531
+       ],
+       [
+        35.0694,
+        32.9546
+       ],
+       [
+        35.0756,
+        32.9552
+       ],
+       [
+        35.0819,
+        32.9546
+       ],
+       [
+        35.0879,
+        32.9531
+       ],
+       [
+        35.0935,
+        32.9506
+       ],
+       [
+        35.0984,
+        32.9472
+       ],
+       [
+        35.1024,
+        32.9432
+       ],
+       [
+        35.1053,
+        32.9385
+       ],
+       [
+        35.1072,
+        32.9334
+       ],
+       [
+        35.1078,
+        32.9282
+       ],
+       [
+        35.1072,
+        32.9229
+       ]
       ]
      ]
     }
@@ -1146,8 +2434,8 @@
   {
    "id": "lydda-ramla",
    "title": "Lydda and Ramla",
-   "time": "14 July 1948",
-   "narrative": "The largest single expulsion of the war began on 14 July during Operation Dani, when about 60,000 inhabitants of Lydda and Ramla were forcibly expelled on the orders of David Ben-Gurion and Yitzhak Rabin, in what is remembered as the Lydda death march. In Ramla the army provided buses and trucks; in Lydda people went on foot. Yitzhak Rabin's memoir, quoted in the article, recalls that Ben-Gurion's gesture meant 'drive them out' and that the people marched ten to fifteen miles to meet the Arab Legion. The line toward Ramallah here is a reconstruction; sources name the destination area, not the path.",
+   "time": "10-14 July 1948",
+   "narrative": "The largest single expulsion of the war came in mid-July during Operation Dani, when about 60,000 inhabitants of Lydda and Ramla were forcibly expelled on the orders of David Ben-Gurion and Yitzhak Rabin, in events that came to be known as the Lydda death march. Ramla's residents began leaving between 10 and 12 July; the expulsion order for Lydda, signed by Rabin, was issued on 12 July, and Lydda's residents began moving out on the morning of 13 July. In Ramla the army provided buses and trucks; in Lydda people went on foot. Yitzhak Rabin wrote in his memoirs that Ben-Gurion's gesture said 'Drive them out!' and that force and warning shots were needed to make the inhabitants march ten to fifteen miles to meet the Arab Legion. After three days of walking, the refugees from Lydda were picked up by the Arab Legion and driven to Ramallah.",
    "positions": {
     "g-haifa": {
      "state": "hidden"
@@ -1215,6 +2503,11 @@
      "name": "Arab Legion",
      "wikidata": "Q44202",
      "role": "met the expelled at its lines"
+    },
+    {
+     "name": "Palestinian expulsion from Lydda and Ramle",
+     "wikidata": "Q774054",
+     "role": "the expulsion"
     },
     {
      "name": "David Ben-Gurion",
@@ -1340,56 +2633,56 @@
      "state": "disrupted",
      "area": [
       [
-       34.9655,
-       31.1435
+       34.8639,
+       31.2304
       ],
       [
-       34.8347,
-       31.0695
+       34.8422,
+       31.1993
       ],
       [
-       34.6805,
-       31.0935
+       34.8039,
+       31.1835
       ],
       [
-       34.3144,
-       31.3813
+       34.7754,
+       31.1845
       ],
       [
-       34.2511,
-       31.4784
+       34.7387,
+       31.2028
       ],
       [
-       34.2668,
-       31.5888
+       34.6069,
+       31.4911
       ],
       [
-       34.5588,
-       32.1207
+       34.6158,
+       31.5311
       ],
       [
-       34.6379,
-       32.1966
+       34.6957,
+       31.6511
       ],
       [
-       34.7128,
-       32.2213
+       34.7403,
+       31.6807
       ],
       [
-       34.8675,
-       32.1947
+       34.9211,
+       31.6652
       ],
       [
-       35.3428,
-       31.9288
+       34.9453,
+       31.6539
       ],
       [
-       35.4337,
-       31.8125
+       34.9685,
+       31.6249
       ],
       [
-       35.3993,
-       31.676
+       34.97,
+       31.5899
       ]
      ]
     }
@@ -1399,7 +2692,7 @@
    "id": "hiram",
    "title": "Operation Hiram and Lebanon",
    "time": "29 - 31 October 1948",
-   "narrative": "Operation Hiram at the end of October captured the Upper Galilee. Commander Moshe Carmel's order of 31 October told units to clear conquered areas of hostile elements and to assist the inhabitants to leave. Acting UN Mediator Ralph Bunche reported systematic looting of Galilee villages and a new influx of refugees into Lebanon, with Israeli detachments holding about fifteen Lebanese villages. Morris argues that far fewer Galilee villages emptied of their own accord than earlier, because return was clearly not near; most departures came from expulsion and harassment. The route toward Tyre is a schematic reconstruction.",
+   "narrative": "Operation Hiram at the end of October captured the Upper Galilee. Commander Moshe Carmel's order of 31 October told units to clear conquered areas of hostile elements and to assist the inhabitants to leave. Acting UN Mediator Ralph Bunche reported systematic looting of Galilee villages and a new influx of refugees into Lebanon, with Israeli detachments holding about fifteen Lebanese villages. Morris argues that far fewer Galilee villages emptied of their own accord than earlier, because return was clearly not near; most departures came from expulsion and harassment.",
    "positions": {
     "g-galilee": {
      "at": [
@@ -1480,56 +2773,60 @@
      "state": "peak",
      "area": [
       [
-       35.7123,
-       32.8264
+       35.5636,
+       32.8047
       ],
       [
-       35.7049,
-       32.7328
+       35.567,
+       32.784
       ],
       [
-       35.6655,
-       32.6793
+       35.5561,
+       32.7653
       ],
       [
-       35.6048,
-       32.6425
+       35.5347,
+       32.7547
       ],
       [
-       35.4945,
-       32.6299
+       35.5099,
+       32.756
       ],
       [
-       34.9747,
-       32.7903
+       35.061,
+       32.8944
       ],
       [
-       34.8991,
-       32.863
+       35.0406,
+       32.9075
       ],
       [
-       34.8863,
-       32.959
+       35.0336,
+       32.9353
       ],
       [
-       34.9713,
-       33.0644
+       35.0461,
+       32.9542
       ],
       [
-       35.3617,
-       33.2701
+       35.0608,
+       32.9619
       ],
       [
-       35.4705,
-       33.2783
+       35.3802,
+       33.0607
       ],
       [
-       35.5385,
-       33.2551
+       35.4038,
+       33.0621
       ],
       [
-       35.6093,
-       33.1856
+       35.4248,
+       33.0528
+      ],
+      [
+       35.434,
+       33.0419
       ]
      ]
     },
@@ -1564,7 +2861,7 @@
    "id": "winter",
    "title": "Resolution 194 and the end of the Negev campaign",
    "time": "December 1948 - March 1949",
-   "narrative": "On 11 December 1948 the UN General Assembly passed Resolution 194, the first to call for refugees wishing to return and live at peace to be allowed to do so, with compensation for the rest. Operation Horev in December and Operation Uvda in March 1949 completed Israel's capture of the Negev. The article records Gaza among the places that received those who had fled earlier in 1948; the arrow here from Beersheba toward Gaza is a schematic reconstruction of southern flight, not a documented path.",
+   "narrative": "On 11 December 1948 the UN General Assembly passed Resolution 194, the first to call for refugees wishing to return and live at peace to be allowed to do so, with compensation for the rest. Operation Horev in December and Operation Uvda in March 1949 completed Israel's capture of the Negev. Gaza had been among the places that received those who fled in the first months of 1948. After Beersheba fell in October, the roughly 350 residents still living there were expelled to Gaza, and the United Nations Refugee Relief Project reported that the Gaza Strip's refugee population had jumped from 100,000 to 230,000 as a result of Operation Yoav, not counting those who fled to the Hebron Hills.",
    "positions": {
     "g-galilee": {
      "state": "hidden"
@@ -1622,6 +2919,16 @@
      "name": "Israel",
      "wikidata": "Q801",
      "show": true
+    },
+    {
+     "name": "Operation Yoav",
+     "wikidata": "Q2890420",
+     "role": "October 1948 operation"
+    },
+    {
+     "name": "Battle of Beersheba (1948)",
+     "wikidata": "Q3496729",
+     "role": "capture of Beersheba, 21 October 1948"
     }
    ],
    "features": {
@@ -1650,11 +2957,11 @@
   {
    "id": "lausanne",
    "title": "Lausanne and UNRWA",
-   "time": "May - December 1949",
-   "narrative": "At the Lausanne Conference, opened on 12 May 1949, Israel offered to let 100,000 refugees return, though not necessarily to their homes, including 25,000 who had come back unofficially and 10,000 family-reunion cases, if a peace treaty let it keep the territory it had captured and the Arab states absorbed the remaining 550,000-650,000; the Arab states rejected this and Israel withdrew it. Morris calls Lausanne perhaps the only chance of a settlement. UNRWA was created on 8 December 1949. Its final 1949 estimate was 726,000 refugees; the number registered was 914,000, a gap the UN Conciliation Commission put down to duplicate cards and others in need.",
+   "time": "April - December 1949",
+   "narrative": "The UN Conciliation Commission convened the Lausanne Conference from 27 April to 12 September 1949. Early in the conference, on 12 May, Israel agreed in principle to allow the return of some refugees. It then offered to let 100,000 refugees return, though not necessarily to their homes, including 25,000 who had come back unofficially and 10,000 family-reunion cases, if a peace treaty let it keep the territory it had captured and the Arab states absorbed the remaining 550,000-650,000; the Arab states rejected this and Israel withdrew it. Morris calls Lausanne perhaps the only chance of a settlement. UNRWA was created on 8 December 1949. Its final 1949 estimate was 726,000 refugees; the number registered was 914,000, a gap the UN Conciliation Commission put down to duplicate cards and others in need.",
    "date": {
     "year": 1949,
-    "month": 5,
+    "month": 4,
     "end": {
      "year": 1949,
      "month": 12
@@ -1677,6 +2984,11 @@
      "name": "Israel",
      "wikidata": "Q801",
      "show": true
+    },
+    {
+     "name": "Lausanne Conference of 1949",
+     "wikidata": "Q3538733",
+     "role": "conference"
     }
    ],
    "features": {
@@ -1719,10 +3031,10 @@
    ],
    "features": {
     "fl-central": {
-     "state": "recovered"
+     "state": "abandoned"
     },
     "fl-coast": {
-     "state": "recovered"
+     "state": "abandoned"
     }
    }
   }

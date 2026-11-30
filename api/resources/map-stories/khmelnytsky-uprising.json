@@ -28,7 +28,7 @@
  },
  "intro": "In January 1648 the Cossack Bohdan Khmelnytsky seized the Zaporozhian Sich and began a rebellion in the eastern lands of the Polish-Lithuanian Commonwealth. Allied at first with the Crimean Khanate and joined by a rebelling peasantry, the Cossacks beat Commonwealth armies at Zhovti Vody, Korsun and Pyliavtsi in 1648, reached Lviv and Zamosc, and won autonomy at Zboriv in 1649. The war was marked by mass killings of Poles, Jews and Roman Catholic and Uniate clergy by Cossacks and rebelling peasants, and by reprisals by the Polish nobility and army, especially Jeremi Wisniowiecki's troops. A defeat at Berestechko in 1651, the unratified Treaty of Bila Tserkva, the victory at Batih, the Zhvanets peace of 1653 and, in 1654, the Pereiaslav agreement with the Tsardom of Russia follow. This map follows the war from January 1648 to October 1654, with the main armies as reconstructed markers.",
  "outcome": "The uprising is generally seen as a Cossack success that created the Cossack Hetmanate; by 1654 it had become part of a wider Russo-Polish war.",
- "uncertainty": "All march lines and army positions between named battles are reconstructed. The revolt area and the autonomy areas are rough hulls around named towns, not borders. Army sizes are the article's ranges and vary by source. Sources differ on when the uprising ended: Russian and some Polish sources give 1654 (Pereiaslav), a few Polish sources 1655 (Jezierna), Ukrainian sources 1657 (Khmelnytsky's death). Estimates of Jewish deaths have been revised downwards: 17th-century chroniclers gave 60,000-100,000 (Hannover, Sabbatai Cohen) and early 20th-century figures (Dubnow, 1916) 100,000-500,000 or more; many modern sources still give 100,000 or more, others 40,000-100,000; a 1996 estimate gives 15,000-30,000 killed or captured; Shaul Stampfer (2003) and a 2014 estimate give 18,000-20,000 deaths, many from disease and famine; Pelenski 6,000-14,000; Subtelny gives tens of thousands, citing a lack of reliable data. In 1654 Paul of Aleppo reported that the Cossacks had killed hundreds of thousands of Poles. The nature of the Pereiaslav agreement is a matter of scholarly controversy (incorporation, autonomy, union, vassalage or protectorate). The article dates the taking of the Sich to 25 January 1648; the Mykytyn Sich article gives this as Old Style (4 February New Style) and dates the election of the hetman to mid-February. For Zhvanets the article gives 17 December 1653 in its text but 16 December in its infobox for the end of the fourth phase.",
+ "uncertainty": "All march lines and army positions between named battles are reconstructed; the revolt and autonomy areas are rough hulls around named towns. Sources differ on when the uprising ended: Russian and some Polish sources give 1654 (Pereiaslav), a few Polish sources 1655 (Jezierna), Ukrainian sources 1657 (Khmelnytsky's death). Army sizes, several battle dates and some events vary between accounts. The Commonwealth forces near Sokal in 1651 are given as 40,000 regulars, as many mercenaries and 60,000-80,000 noble militia, and the army at Berestechko as about 80,000, 20,000 of them mercenaries; no reliable figure exists for the Cossacks and Tatars, estimated at 90,000-130,000 in all, with 25,000-30,000 Tatars or fewer. Estimates of Jewish deaths have been revised downwards: 17th-century chroniclers gave 60,000-100,000 (Hannover, Sabbatai Cohen) and early 20th-century figures (Dubnow, 1916) 100,000-500,000 or more; many modern sources still give 100,000 or more, others 40,000-100,000; a 1996 estimate gives 15,000-30,000 killed or captured; Shaul Stampfer (2003) gives 18,000-20,000 deaths, many from disease and famine, and a 2014 estimate 18,000-20,000 for 1648-1649; Pelenski 6,000-14,000; Subtelny gives tens of thousands, citing a lack of reliable data. In 1654 Paul of Aleppo reported that the Cossacks had killed hundreds of thousands of Poles. The nature of the Pereiaslav agreement is a matter of scholarly controversy (incorporation, autonomy, union, vassalage or protectorate).",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -60,6 +60,41 @@
   {
    "title": "Mykytyn Sich - Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Mykytyn_Sich",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Zhovti Vody - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Zhovti_Vody",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Korsuń - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Korsuń",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Pyliavtsi - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Pyliavtsi",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Zbarazh - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Zbarazh",
+   "kind": "web"
+  },
+  {
+   "title": "Treaty of Zboriv - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Zboriv",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Berestechko - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Berestechko",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Zhvanets - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Zhvanets",
    "kind": "web"
   }
  ],
@@ -144,8 +179,8 @@
    "kind": "site",
    "label": "Zhovti Vody, April-May 1648",
    "at": [
-    33.5,
-    48.35
+    33.73,
+    48.63
    ],
    "entity": {
     "name": "Battle of Zhovti Vody",
@@ -376,12 +411,12 @@
      48.1
     ],
     [
-     33.8509,
-     48.2255
+     33.9662,
+     48.3652
     ],
     [
-     33.5,
-     48.35
+     33.73,
+     48.63
     ]
    ],
    "active": false,
@@ -597,7 +632,7 @@
    "id": "sich",
    "title": "Khmelnytsky takes the Sich",
    "time": "January 1648",
-   "narrative": "On 25 January 1648 Bohdan Khmelnytsky came to an island south of Khortytsia with a few hundred Cossacks and attacked the Sich on Mykytyn Rih, held by Crown troops and Registered Cossacks. The garrison was beaten, the Registered Cossacks joined him and a Commonwealth attempt to retake the Sich failed. By the end of the month the Cossack Rada had elected him hetman. He spent the following weeks recruiting, buying gunpowder and sending envoys to the Crimean Khanate, and in the spring Khan Islam III Giray agreed to an alliance.",
+   "narrative": "On 25 January 1648 (4 February New Style, in one account) Bohdan Khmelnytsky came to an island south of Khortytsia with a few hundred Cossacks and attacked the Sich on Mykytyn Rih, held by Crown troops and Registered Cossacks. The garrison was beaten, the Registered Cossacks joined him and a Commonwealth attempt to retake the Sich failed. He was elected hetman, by the end of the month in one account, in mid-February or at a council on 19 April in others. He spent the following weeks recruiting, buying gunpowder and sending envoys to the Crimean Khanate, and in the spring Khan Islam III Giray agreed to an alliance.",
    "positions": {
     "cos": {
      "at": [
@@ -672,24 +707,24 @@
    "id": "zhovti",
    "title": "Zhovti Vody",
    "time": "April-May 1648",
-   "narrative": "A Commonwealth force under Stefan Potocki, about 3,000 men, went to meet Khmelnytsky without waiting for Jeremi Wisniowiecki, while Registered Cossacks were sent down the Dnieper. Khmelnytsky's army of about 8,000 left the Sich in late April and joined 3,000-4,000 Tatars of Tugay Bey. From 29 April the Polish troops held a defensive camp at Zhovti Vody, while the main Cossack force went to the Dnieper and won over the Registered Cossacks there; two Cossack regiments in the Polish camp later deserted too. Talks failed, the camp was stormed on 14 May and on the night of 15-16 May the Polish troops were encircled and routed.",
+   "narrative": "A Commonwealth force under Stefan Potocki, given as about 3,000 or 3,500-5,000 men, went to meet Khmelnytsky without waiting for Jeremi Wisniowiecki, while Registered Cossacks were sent down the Dnieper. Khmelnytsky left the Sich in late April and joined 3,000-4,000 Tatars of Tugay Bey; his army is put at about 8,000 on leaving, or at a main body of 2,000 leaving on 22 April, with 4,000-5,000 Cossacks at the battle. From 29 April the Polish troops held a defensive camp at Zhovti Vody, while the main Cossack force went to the Dnieper and won over the Registered Cossacks there; two Cossack regiments in the Polish camp later deserted too, and talks began. In one account the talks failed and Khmelnytsky ordered the camp stormed on 14 May; in another the Poles gave up their cannon for safe passage, and Khmelnytsky broke the agreement and imprisoned their deputies. After a breakout attempt, on the night of 15-16 May the Polish troops were encircled and routed.",
    "positions": {
     "cos": {
      "at": [
-      33.5,
-      48.35
+      33.73,
+      48.63
      ]
     },
     "tat": {
      "at": [
-      33.5,
-      48.35
+      33.73,
+      48.63
      ]
     },
     "crown": {
      "at": [
-      33.5,
-      48.35
+      33.73,
+      48.63
      ]
     }
    },
@@ -707,8 +742,8 @@
        48.1
       ],
       [
-       33.5,
-       48.35
+       33.73,
+       48.63
       ]
      ]
     },
@@ -729,8 +764,8 @@
        47.3
       ],
       [
-       33.5,
-       48.35
+       33.73,
+       48.63
       ]
      ],
      "conjectural": true
@@ -744,8 +779,8 @@
        48.9
       ],
       [
-       33.5,
-       48.35
+       33.73,
+       48.63
       ]
      ]
     }
@@ -805,12 +840,12 @@
        48.1
       ],
       [
-       33.8509,
-       48.2255
+       33.9662,
+       48.3652
       ],
       [
-       33.5,
-       48.35
+       33.73,
+       48.63
       ]
      ]
     },
@@ -824,7 +859,7 @@
    "id": "korsun",
    "title": "Korsun",
    "time": "25-26 May 1648",
-   "narrative": "After Zhovti Vody the Cossacks marched north towards the camp of the two Crown hetmans, Mikolaj Potocki and Marcin Kalinowski, on the Ros river near Korsun. On 25 May the troops of Colonel Maksym Kryvonis, helped by Tugay Bey's Tatars, cut off the line of retreat. In a breakout attempt the hetmans' column was caught in a deep ravine on the road from Korsun to Bohuslav. Most of the soldiers died and both commanders were taken prisoner by the Tatars. King Wladyslaw IV had died a few days earlier, leaving the Crown without a ruler.",
+   "narrative": "After Zhovti Vody the Cossacks marched north towards the camp of the two Crown hetmans, Mikolaj Potocki and Marcin Kalinowski, on the Ros river near Korsun. On 25 May the troops of Colonel Maksym Kryvonis, helped by Tugay Bey's Tatars, cut off the line of retreat. In a breakout attempt the hetmans' column was caught in a deep ravine on the road from Korsun to Bohuslav. Both commanders were taken prisoner by the Tatars. In one account most of their soldiers died; in another over 8,500 were captured, about 1,500 escaped and the rest were killed, from an army put at 4,000 to 20,000; a third gives 500 killed and 95% of the army taken prisoner. King Wladyslaw IV had died a few days earlier, leaving the Crown without a ruler.",
    "positions": {
     "cos": {
      "at": [
@@ -854,8 +889,8 @@
      "type": "march",
      "path": [
       [
-       33.5,
-       48.35
+       33.73,
+       48.63
       ],
       [
        32.3,
@@ -872,8 +907,8 @@
      "type": "march",
      "path": [
       [
-       33.5,
-       48.35
+       33.73,
+       48.63
       ],
       [
        32.3,
@@ -960,20 +995,20 @@
        48.1
       ],
       [
-       33.8509,
-       48.2255
+       33.9662,
+       48.3652
       ],
       [
-       33.5,
-       48.35
+       33.73,
+       48.63
       ],
       [
-       33.1029,
-       48.5347
+       33.255,
+       48.722
       ],
       [
-       32.7029,
-       48.7181
+       32.7784,
+       48.812
       ],
       [
        32.3,
@@ -1096,20 +1131,20 @@
        48.1
       ],
       [
-       33.8509,
-       48.2255
+       33.9662,
+       48.3652
       ],
       [
-       33.5,
-       48.35
+       33.73,
+       48.63
       ],
       [
-       33.1029,
-       48.5347
+       33.255,
+       48.722
       ],
       [
-       32.7029,
-       48.7181
+       32.7784,
+       48.812
       ],
       [
        32.3,
@@ -1214,7 +1249,7 @@
    "id": "pyliavtsi",
    "title": "Pyliavtsi",
    "time": "September 1648",
-   "narrative": "From late June royal troops under Wladyslaw Dominik Zaslawski, Mikolaj Ostrorog and Aleksander Koniecpolski gathered in Volhynia, about 35,000-40,000 strong, slowed by an enormous baggage train. On reaching the Ikva river around 21-23 September they faced Cossacks reported at 50,000-70,000 with Tatar cavalry. At Pyliavtsi the Commonwealth infantry was destroyed and the commanders fled. The rebels took over 90 cannon and large stores valued at 7-10 million zloty, and the road west lay open.",
+   "narrative": "From late June royal troops under Wladyslaw Dominik Zaslawski, Mikolaj Ostrorog and Aleksander Koniecpolski gathered in Volhynia, slowed by an enormous baggage train; their strength is given as 35,000-40,000 or about 80,000. On the Ikva river they faced Cossacks, counted at 50,000-70,000, with Tatar cavalry; another count puts the Cossack and Tatar force at 84,000. At Pyliavtsi the Commonwealth infantry was destroyed and the commanders fled. The rebels took the Commonwealth artillery, over 90 cannon in one count and 80 in another, and large stores valued at 7-10 million zloty, and the road west lay open. The battle is dated 21-23 September, with the armies facing each other on the Ikva on 23 September; another account has the Crown army camped on the Ikva from 8 September and routed after an attack on 13 September.",
    "positions": {
     "cos": {
      "at": [
@@ -1341,20 +1376,20 @@
        48.1
       ],
       [
-       33.8509,
-       48.2255
+       33.9662,
+       48.3652
       ],
       [
-       33.5,
-       48.35
+       33.73,
+       48.63
       ],
       [
-       33.1029,
-       48.5347
+       33.255,
+       48.722
       ],
       [
-       32.7029,
-       48.7181
+       32.7784,
+       48.812
       ],
       [
        32.3,
@@ -1496,20 +1531,20 @@
        48.1
       ],
       [
-       33.8509,
-       48.2255
+       33.9662,
+       48.3652
       ],
       [
-       33.5,
-       48.35
+       33.73,
+       48.63
       ],
       [
-       33.1029,
-       48.5347
+       33.255,
+       48.722
       ],
       [
-       32.7029,
-       48.7181
+       32.7784,
+       48.812
       ],
       [
        32.3,
@@ -1767,20 +1802,20 @@
        48.1
       ],
       [
-       33.8509,
-       48.2255
+       33.9662,
+       48.3652
       ],
       [
-       33.5,
-       48.35
+       33.73,
+       48.63
       ],
       [
-       33.1029,
-       48.5347
+       33.255,
+       48.722
       ],
       [
-       32.7029,
-       48.7181
+       32.7784,
+       48.812
       ],
       [
        32.3,
@@ -1966,7 +2001,7 @@
    "id": "zboriv",
    "title": "Zbarazh and Zboriv",
    "time": "July-August 1649",
-   "narrative": "By late May 1649 a force reported at 120,000-150,000 men, among them 30,000-40,000 Cossacks, had gathered near Kyiv, with Khan Islam III Giray arriving in person. The Crown army, up to 15,000, fell back to the fortress of Zbarazh, which the Cossacks besieged from 20 July. When King John II Casimir advanced with a relief army, Khmelnytsky and the khan ambushed it at the Strypa near Zboriv on 15 August. The king was surrounded, and on 19 August the Treaty of Zboriv gave autonomy to the Kyiv, Bratslav and Chernihiv voivodeships and an amnesty to the rebels.",
+   "narrative": "By late May 1649 a force reported at 120,000-150,000 men, among them 30,000-40,000 Cossacks, had gathered near Kyiv, with Khan Islam III Giray arriving in person. The Crown army, up to 15,000, fell back to the fortress of Zbarazh; advance forces of the Cossacks and Tatars reached it by 10 July and, after failed assaults, besieged it (the siege is also dated from 20 July); the force there is put at around 130,000, two thirds of them Cossacks. When King John II Casimir advanced with a relief army, Khmelnytsky and the khan ambushed it at the Strypa near Zboriv on 15 August. The king was surrounded, and days later, on 17, 18 or 19 August by different accounts, the Treaty of Zboriv gave autonomy to the Kyiv, Bratslav and Chernihiv voivodeships and an amnesty to the rebels.",
    "positions": {
     "cos": {
      "at": [
@@ -2071,7 +2106,7 @@
       25.78,
       49.66
      ],
-     "text": "Zbarazh besieged from 20 July",
+     "text": "Zbarazh besieged, July-August 1649",
      "kind": "clash"
     }
    ],
@@ -2099,7 +2134,7 @@
     {
      "name": "Treaty of Zboriv",
      "wikidata": "Q729936",
-     "role": "19 August 1649"
+     "role": "signed August 1649"
     },
     {
      "name": "Crimean Khanate",
@@ -2129,20 +2164,20 @@
        48.1
       ],
       [
-       33.8509,
-       48.2255
+       33.9662,
+       48.3652
       ],
       [
-       33.5,
-       48.35
+       33.73,
+       48.63
       ],
       [
-       33.1029,
-       48.5347
+       33.255,
+       48.722
       ],
       [
-       32.7029,
-       48.7181
+       32.7784,
+       48.812
       ],
       [
        32.3,
@@ -2442,7 +2477,7 @@
    "id": "berestechko",
    "title": "Berestechko",
    "time": "June-July 1651",
-   "narrative": "After the Zboriv settlement collapsed, the Sejm in December 1650 raised the army and called a levy. By April 1651 about 40,000 regulars, as many mercenaries and 60,000-80,000 noble militia stood near Sokal, against Khmelnytsky's army of up to 100,000 and 30,000-40,000 Tatars. Fighting at Berestechko began on 28 June. During a night attack the Commonwealth cavalry and German mercenaries reached the khan's tent, the Tatars fled and Khmelnytsky, trying to stop them, was held captive by them. The Cossack camp held on for about ten days, and its retreat across the Pliashivka ended in the loss of the rearguard, over 8,000 dead, and much artillery.",
+   "narrative": "After the Zboriv settlement collapsed, the Sejm raised the army and called a levy in December 1650; by April 1651 regulars, mercenaries and noble militia stood near Sokal. Boguslaw Radziwill, one of the Polish commanders, put the Crown Army at 80,000 (40,000 regulars and 40,000 noble levy); the historians Wojcik, Gierowski and Czaplinski give 60,000-63,000. Khmelnytsky's army was reported at up to 100,000, with 30,000-40,000 Tatars. Fighting at Berestechko began on 28 June. Jeremi Wisniowiecki's cavalry and German mercenaries turned the battle: in one account the Germans reached the khan's tent after midnight; in another the charge came at 3 p.m. on 30 June and Polish artillery fired at the khan's standard. The Tatars fled and Khmelnytsky, trying to stop them, was held captive by them. The Cossack camp held for ten days; its retreat across the Pliashivka cost the rearguard and much artillery. Piasecki and Brzostowski, who fought there, put the Cossacks and peasants killed in the retreat at 3,000 and the Tsar's envoy Bogdanov at 4,000; another account gives over 8,000.",
    "positions": {
     "cos": {
      "at": [
@@ -2578,20 +2613,20 @@
        48.1
       ],
       [
-       33.8509,
-       48.2255
+       33.9662,
+       48.3652
       ],
       [
-       33.5,
-       48.35
+       33.73,
+       48.63
       ],
       [
-       33.1029,
-       48.5347
+       33.255,
+       48.722
       ],
       [
-       32.7029,
-       48.7181
+       32.7784,
+       48.812
       ],
       [
        32.3,
@@ -2829,7 +2864,7 @@
    "id": "bilatserkva",
    "title": "The Treaty of Bila Tserkva",
    "time": "Summer-September 1651",
-   "narrative": "After Berestechko Right-bank landowners regained their estates and many people fled east of the Dnieper. The Commonwealth pursuit was harassed by peasant partisans and weakened by hunger and epidemics, and Jeremi Wisniowiecki died on the march near Pavoloch. Khmelnytsky escaped captivity, reached Bila Tserkva and gathered an army of about 25,000 Cossacks and 6,000 Nogays. On 28 September (18 September Old Style) the exhausted sides signed the Treaty of Bila Tserkva, cutting the Cossack register to 20,000, limiting autonomy to the Kyiv voivodeship and barring foreign contacts. The Sejm of 1652 never ratified it, after a deputy used the liberum veto.",
+   "narrative": "After Berestechko Right-bank landowners regained their estates and many people fled east of the Dnieper. The Commonwealth pursuit was harassed by peasant partisans and weakened by hunger and epidemics, and Jeremi Wisniowiecki died on the march near Pavoloch. Khmelnytsky got free of Tatar captivity: in one account he escaped; in another the khan, Islam III Giray, soon released him after promises of money. He then reached Bila Tserkva and gathered an army of about 25,000 Cossacks and 6,000 Nogays. On 28 September (18 September Old Style) the exhausted sides signed the Treaty of Bila Tserkva, cutting the Cossack register to 20,000, limiting autonomy to the Kyiv voivodeship and barring foreign contacts. The Sejm of 1652 never ratified it, after a deputy used the liberum veto.",
    "positions": {
     "cos": {
      "at": [
@@ -2939,20 +2974,20 @@
        48.1
       ],
       [
-       33.8509,
-       48.2255
+       33.9662,
+       48.3652
       ],
       [
-       33.5,
-       48.35
+       33.73,
+       48.63
       ],
       [
-       33.1029,
-       48.5347
+       33.255,
+       48.722
       ],
       [
-       32.7029,
-       48.7181
+       32.7784,
+       48.812
       ],
       [
        32.3,
@@ -3290,7 +3325,7 @@
    "id": "batih",
    "title": "Batih",
    "time": "June 1652",
-   "narrative": "With the treaty unratified, Khmelnytsky prepared for new war in April 1652; the stated occasion was a Cossack and Tatar expedition into Moldova under his son Tymish. Field Hetman Marcin Kalinowski, with about 12,000 hussars and 8,000 infantry, camped at Batih mountain near Ladyzhyn to stop it. Tatar cavalry took the camp by surprise and surrounded it by the evening of 1 June. The next day it was stormed. Kalinowski died with half his hussars. Khmelnytsky ordered Polish prisoners, some of them bought from the Tatars, to be killed, in what the article calls the Batih massacre.",
+   "narrative": "With the treaty unratified, Khmelnytsky prepared for new war in April 1652; the stated occasion was a Cossack and Tatar expedition into Moldova under his son Tymish. Field Hetman Marcin Kalinowski, with about 12,000 hussars and 8,000 infantry, camped at Batih mountain near Ladyzhyn to stop it. In one account Tatar cavalry took the camp by surprise and surrounded it by the evening of 1 June; in another the Polish cavalry attacked a relatively small Tatar vanguard on 1 June, Khmelnytsky's main forces passed round the camp unnoticed in the night, and on the second day Kalinowski found himself surrounded by Cossack and Tatar forces. In both, the camp was stormed on the second day. Kalinowski died with half his hussars. Khmelnytsky ordered Polish prisoners, some of them bought from the Tatars, to be killed, in an event known as the Batih massacre.",
    "positions": {
     "cos": {
      "at": [
@@ -3418,20 +3453,20 @@
        48.1
       ],
       [
-       33.8509,
-       48.2255
+       33.9662,
+       48.3652
       ],
       [
-       33.5,
-       48.35
+       33.73,
+       48.63
       ],
       [
-       33.1029,
-       48.5347
+       33.255,
+       48.722
       ],
       [
-       32.7029,
-       48.7181
+       32.7784,
+       48.812
       ],
       [
        32.3,
@@ -3735,8 +3770,8 @@
   {
    "id": "zhvanets",
    "title": "Zhvanets",
-   "time": "October-December 1653",
-   "narrative": "After Batih the Sejm refused to restore the Treaty of Zboriv. In March 1653 Stefan Czarniecki's troops devastated the Bratslav area, and in July the king took command of the Crown army at Hlyniany near Lviv. In early October about 40,000 Commonwealth soldiers camped at Zhvanets on the Dniester, across from Khotyn. A Cossack army of similar size, supported by Tatars, blockaded them. After an exhausting siege Khan Islam III Giray began talks, and a peace treaty was signed on 17 December 1653, the date the article gives in its text.",
+   "time": "1653",
+   "narrative": "After Batih the Sejm refused to restore the Treaty of Zboriv. In March 1653 Stefan Czarniecki's troops devastated the Bratslav area, and in July the king took command of the Crown army at Hlyniany near Lviv. Later in the year about 40,000 Commonwealth soldiers camped at Zhvanets on the Dniester, across from Khotyn, where a Cossack army of similar size, supported by Tatars, blockaded them. After an exhausting siege Khan Islam III Giray began talks. In one account the royal army camped there in early October and a peace treaty was signed on 17 December 1653; in another the siege began in late August or September and ended on 15 or 16 December with an oral truce between the Poles and the Tatars, after which Khmelnytsky had to end the siege and the Poles agreed to renew the Treaty of Zboriv.",
    "positions": {
     "cos": {
      "at": [
@@ -3817,7 +3852,7 @@
    ],
    "date": {
     "year": 1653,
-    "month": 10,
+    "month": 3,
     "end": {
      "year": 1653,
      "month": 12
@@ -3869,20 +3904,20 @@
        48.1
       ],
       [
-       33.8509,
-       48.2255
+       33.9662,
+       48.3652
       ],
       [
-       33.5,
-       48.35
+       33.73,
+       48.63
       ],
       [
-       33.1029,
-       48.5347
+       33.255,
+       48.722
       ],
       [
-       32.7029,
-       48.7181
+       32.7784,
+       48.812
       ],
       [
        32.3,
@@ -4298,20 +4333,20 @@
        48.1
       ],
       [
-       33.8509,
-       48.2255
+       33.9662,
+       48.3652
       ],
       [
-       33.5,
-       48.35
+       33.73,
+       48.63
       ],
       [
-       33.1029,
-       48.5347
+       33.255,
+       48.722
       ],
       [
-       32.7029,
-       48.7181
+       32.7784,
+       48.812
       ],
       [
        32.3,
