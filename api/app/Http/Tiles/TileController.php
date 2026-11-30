@@ -15,7 +15,8 @@ use Symfony\Component\HttpFoundation\Response as BaseResponse;
  * The app as tile server (`TILES_DRIVER=app`), answering Martin's URLs with
  * Martin's semantics: `application/x-protobuf` with the function's key as
  * ETag, 304 on a matching If-None-Match, 204 for an empty tile, 404 for an
- * unknown source. Routes: routes/tiles.php; contract: docs/schemas/atlas-tiles.md.
+ * unknown source; the query string reaches a source that declares `params`
+ * (`?groups=ECONOMY` on atlas_entities), as Martin's `query_params`. Routes: routes/tiles.php; contract: docs/schemas/atlas-tiles.md.
  */
 class TileController
 {
@@ -41,7 +42,7 @@ class TileController
     public function tile(Request $request, string $source, int $z, int $x, int $y): BaseResponse
     {
         try {
-            $tile = $this->tiles->tile($source, $z, $x, $y);
+            $tile = $this->tiles->tile($source, $z, $x, $y, $request->query());
         } catch (UnknownTileSource) {
             abort(404);
         }

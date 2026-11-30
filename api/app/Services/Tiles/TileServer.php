@@ -14,12 +14,15 @@ use RuntimeException;
  *
  * A source (config/tiles.php) is a PostGIS function
  * `(z, x, y) RETURNS TABLE (mvt bytea, key text)`; its JSON comment carries
- * the TileJSON `vector_layers`. Rendered tiles are kept in the cache store for
- * `tiles.cache_ttl` seconds, like Martin's in-memory cache.
+ * the TileJSON `vector_layers`. A source with `params` takes a fourth
+ * argument, `query_params json`, which holds those keys of the tile URL's
+ * query string, as Martin passes it. Rendered tiles are kept in the cache
+ * store for `tiles.cache_ttl` seconds, like Martin's in-memory cache, keyed
+ * on the coordinates and those params.
  */
 class TileServer
 {
-    /** @return array<string, array{function: string, minzoom: int, maxzoom: int}> */
+    /** @return array<string, array{function: string, minzoom: int, maxzoom: int, params: list<string>|null}> */
     public function sources(): array
     {
         $sources = [];
@@ -28,6 +31,7 @@ class TileServer
                 'function' => (string) $source['function'],
                 'minzoom' => (int) ($source['minzoom'] ?? 0),
                 'maxzoom' => (int) ($source['maxzoom'] ?? 30),
+                'params' => isset($source['params']) ? array_values(array_map('strval', (array) $source['params'])) : null,
             ];
         }
 
@@ -39,14 +43,30 @@ class TileServer
         return array_key_exists($source, $this->sources());
     }
 
-    /** @throws UnknownTileSource */
-    public function tile(string $source, int $z, int $x, int $y): Tile
+    /**
+     * @param  array<string, mixed>  $query  the tile URL's query string; only the source's `params` are kept
+     *
+     * @throws UnknownTileSource
+     */
+    public function tile(string $source, int $z, int $x, int $y, array $query = []): Tile
     {
         $function = $this->functionFor($source);
+        $allowed = $this->sources()[$source]['params'];
         $ttl = (int) config('tiles.cache_ttl', 0);
 
-        $render = function () use ($function, $z, $x, $y): array {
-            $row = DB::selectOne("SELECT mvt, key FROM {$function}(?, ?, ?)", [$z, $x, $y]);
+        $params = [];
+        foreach ($allowed ?? [] as $name) {
+            if (is_string($query[$name] ?? null)) {
+                $params[$name] = $query[$name];
+            }
+        }
+        ksort($params);
+        $json = json_encode((object) $params, JSON_THROW_ON_ERROR | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE);
+
+        $render = function () use ($function, $allowed, $json, $z, $x, $y): array {
+            $row = $allowed === null
+                ? DB::selectOne("SELECT mvt, key FROM {$function}(?, ?, ?)", [$z, $x, $y])
+                : DB::selectOne("SELECT mvt, key FROM {$function}(?, ?, ?, ?::json)", [$z, $x, $y, $json]);
 
             return [
                 'mvt' => self::binary($row?->mvt),
@@ -54,8 +74,9 @@ class TileServer
             ];
         };
 
+        $cacheKey = "tiles:{$source}:{$z}/{$x}/{$y}".($params === [] ? '' : ':'.md5($json));
         $tile = $ttl > 0
-            ? Cache::remember("tiles:{$source}:{$z}/{$x}/{$y}", $ttl, $render)
+            ? Cache::remember($cacheKey, $ttl, $render)
             : $render();
 
         return new Tile($tile['mvt'], $tile['key']);
@@ -81,7 +102,7 @@ class TileServer
             'tiles' => [$tileUrlTemplate],
             'minzoom' => $meta['minzoom'],
             'maxzoom' => $meta['maxzoom'],
-            'vector_layers' => $this->vectorLayers($function),
+            'vector_layers' => $this->vectorLayers($source, $function),
         ];
     }
 
@@ -104,11 +125,14 @@ class TileServer
     }
 
     /** @return list<array<string, mixed>> */
-    private function vectorLayers(string $function): array
+    private function vectorLayers(string $source, string $function): array
     {
+        $signature = $this->sources()[$source]['params'] === null
+            ? '(integer,integer,integer)'
+            : '(integer,integer,integer,json)';
         $row = DB::selectOne(
-            "SELECT obj_description((? || '(integer,integer,integer)')::regprocedure, 'pg_proc') AS comment",
-            [$function],
+            "SELECT obj_description((? || ?)::regprocedure, 'pg_proc') AS comment",
+            [$function, $signature],
         );
         $comment = is_string($row?->comment) ? json_decode($row->comment, true) : null;
         $layers = is_array($comment) ? ($comment['vector_layers'] ?? null) : null;

@@ -18,12 +18,16 @@ return [
 
     // Public source name => the SQL function Martin would publish under that
     // name: `(z integer, x integer, y integer) RETURNS TABLE (mvt bytea, key text)`,
-    // with the TileJSON `vector_layers` in its JSON comment.
+    // with the TileJSON `vector_layers` in its JSON comment. A source with
+    // `params` takes Martin's fourth argument, `query_params json`, and gets
+    // those query-string keys of the tile URL (others are dropped, so they
+    // cannot split the cache).
     'sources' => [
         'atlas_entities' => [
             'function' => 'tiles.atlas_entities',
             'minzoom' => 0,
             'maxzoom' => 14,
+            'params' => ['groups'],
         ],
     ],
 

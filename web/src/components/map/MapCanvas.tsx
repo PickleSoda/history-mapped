@@ -37,6 +37,7 @@ import {
   isPoint,
   isPolygon,
   SOURCE_ID,
+  syncEntityTileSource,
 } from '@/lib/map-tiles';
 import { yearToOhmDate } from '@/lib/ohm-date';
 import {
@@ -49,7 +50,7 @@ import { applyOhmLayerDateFilter } from '@/lib/ohm-layer-date-filter';
 import { resolveOhmClickToEntity } from '@/lib/ohm-resolve';
 import { useTheme } from '@/lib/theme';
 import { useEphemeralStore } from '@/stores/ephemeral';
-import type { ViewMode } from '@/types/atlas';
+import type { EntityGroup, ViewMode } from '@/types/atlas';
 
 const FILL_LAYER = 'entities-fill';
 const LINE_LAYER = 'entities-line';
@@ -112,13 +113,18 @@ function groupColorExpression(): maplibregl.ExpressionSpecification {
  * Our entity overlay — source plus fill / outline / symbol layers — drawn over
  * whichever basemap is loaded. Group marker icons must be registered first.
  */
-function addEntityLayers(map: maplibregl.Map, data: FeatureCollection | undefined): void {
-  // Tile mode (VITE_MAP_TILES_URL): all-time vector tiles, filtered per layer
-  // by applyEntityLayerFilters; otherwise the viewport GeoJSON.
+function addEntityLayers(
+  map: maplibregl.Map,
+  data: FeatureCollection | undefined,
+  groups: readonly EntityGroup[],
+): void {
+  // Tile mode (VITE_MAP_TILES_URL): all-time vector tiles cut for the group
+  // filter, filtered per layer by applyEntityLayerFilters; otherwise the
+  // viewport GeoJSON.
   const tiles = isMapTilesEnabled();
   map.addSource(
     SOURCE_ID,
-    tiles ? entityTileSource() : { type: 'geojson', data: data ?? EMPTY_FC },
+    tiles ? entityTileSource(groups) : { type: 'geojson', data: data ?? EMPTY_FC },
   );
   const sourceLayer = tiles ? { 'source-layer': ENTITY_SOURCE_LAYER } : {};
 
@@ -384,7 +390,7 @@ export function MapCanvas() {
         // Unmounted, or superseded by another switch while the icons loaded.
         if (cancelled || map.style !== loading) return;
 
-        addEntityLayers(map, dataRef.current as FeatureCollection | undefined);
+        addEntityLayers(map, dataRef.current as FeatureCollection | undefined, groupsRef.current);
         const focus = focusRef.current as FeatureCollection | undefined;
         (map.getSource(FOCUS_SOURCE) as GeoJSONSource | undefined)?.setData(focus ?? EMPTY_FC);
         applyBaseFilters(map, focus !== undefined, timeRef.current, groupsRef.current);
@@ -571,6 +577,16 @@ export function MapCanvas() {
     if (!map || !styleReadyRef.current || !isMapTilesEnabled()) return;
     applyBaseFilters(map, focusRef.current !== undefined, time, groups);
   }, [time, groups]);
+
+  // ── tile mode: tiles cut for the group filter (atlas-tiles.md) ─────────────
+  // The client-side filter above only hides groups; at low zoom the tiles
+  // themselves must be thinned within the selected groups, or a small group
+  // such as Economy would show nothing until the camera is close in.
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !styleReadyRef.current || !isMapTilesEnabled()) return;
+    syncEntityTileSource(map, groups);
+  }, [groups]);
 
   // ── the focused set: an entity's relations, or a search word's matches ─────
   // It replaces the viewport's own markers and shows whole at any zoom.

@@ -1,6 +1,6 @@
 # Atlas vector tiles
 
-> **Audience:** developers, GIS users · **Last reviewed:** 2026-11-18 · **Overview:**
+> **Audience:** developers, GIS users · **Last reviewed:** 2026-11-30 · **Overview:**
 > [Maps, tiles and OHM](../architecture/ohm-integration.md)
 
 All-time vector tiles of our entity overlay, served from PostGIS by [Martin](https://martin.maplibre.org/) or by the app
@@ -9,7 +9,8 @@ itself (`TILES_DRIVER`, see Operations). The public SPA (`web/`) reads them when
 
 Code: `tiles` schema in `api/database/migrations/2026_10_31_000001_create_tiles_schema.php` (helpers + view
 `tiles.atlas_entity_features`), `2026_10_31_000002_create_atlas_entities_tile_function.php` (`tiles.atlas_entities(z, x, y)`) and
-`2026_11_18_000001_tiles_importance_gate_and_feature_table.php` (the feature table, importance gate and current function body);
+`2026_11_18_000001_tiles_importance_gate_and_feature_table.php` (the feature table and importance gate) and
+`2026_11_30_000002_tiles_follow_the_group_filter.php` (the group filter and current function body, `tiles.atlas_entities(z, x, y, query_params)`);
 refresh command `App\Console\Commands\RefreshTilesCommand`; Martin config `docker/martin/config.yaml`; app driver `api/routes/tiles.php` + `App\Services\Tiles\TileServer` (`config/tiles.php`);
 client `web/src/lib/map-tiles.ts`. Tests: `api/tests/Feature/Tiles/`.
 
@@ -23,13 +24,17 @@ the same way.
 |---|---|
 | `{TILES}/catalog` | The source list; `tiles.atlas_entities` appears as `atlas_entities` |
 | `{TILES}/atlas_entities` | TileJSON 3.0.0. `vector_layers` comes from the JSON comment on the SQL function; `tiles` is built from the request host |
-| `{TILES}/atlas_entities/{z}/{x}/{y}` | `application/x-protobuf` MVT, zoom 0–14 (the SPA overzooms past 14). Gzip when the client accepts it |
+| `{TILES}/atlas_entities/{z}/{x}/{y}` | `application/x-protobuf` MVT, zoom 0–14 (the SPA overzooms past 14). Gzip when the client accepts it. Optional `?groups=` (see [Group filter](#group-filter)) |
 
 - Martin answers only under `/tiles` (`route_prefix`); `/catalog` is 404.
 - The app driver's routes carry no middleware group (no session, CSRF or API throttle) and answer with
   `Access-Control-Allow-Origin: *`, as Martin does. An unknown source or a non-numeric coordinate is 404.
 - An empty tile is `204 No Content`. Coordinates outside the zoom's grid also return an empty tile, not a 500.
-- The SPA does not read the TileJSON. It builds `{VITE_MAP_TILES_URL}/atlas_entities/{z}/{x}/{y}` itself (`entityTileSource()`).
+- The SPA does not read the TileJSON. It builds `{VITE_MAP_TILES_URL}/atlas_entities/{z}/{x}/{y}` itself (`entityTileUrl()`),
+  plus `?groups=` while the map's group filter is on.
+- The function's fourth argument, `query_params json`, is how Martin hands a function the URL's query string. The app driver
+  passes the same object, holding only the keys a source lists under `params` in `config/tiles.php` (`groups` here), so other
+  keys cannot split its cache. It defaults to `'{}'`, so `tiles.atlas_entities(z, x, y)` still works in SQL.
 - Size on the dev DB, 2026-10-31: z0 `0/0/0` is 111,624 bytes (66,980 gzip).
 
 ## Features
@@ -131,6 +136,32 @@ century its period starts in. The REST impact ladder does not apply to tiles (D4
 
 On the 641k-entity database (57k periods), z0 went from 121 KB and 0.43 s to 41 KB and 22 ms; a world tile holds about 300
 features across all eras, with no city before z7 and no other place before z9.
+
+## Group filter
+
+```mermaid
+flowchart TB
+    F["Group filter in the SPA (?g=)"] --> L["Layer filter: hide other groups at once"]
+    F --> U["Tile URL: ?groups=ECONOMY,CULTURE"]
+    U --> S["tiles.atlas_entities: selected groups only, no importance gate, cap filled round-robin"]
+```
+
+The map's group filter used to hide groups on the client only. Tiles still held the top features of all groups, and at low
+zoom that meant polities and events: filtering on Economy showed an empty world map until the camera was close in. Now the SPA
+also puts the selection in the tile URL, and the function cuts the tile for it.
+
+| `groups` value | Tile |
+|---|---|
+| Absent, empty, only unknown names, or all five groups | The unfiltered tile: importance gate, then the cap per century (above) |
+| A strict subset, e.g. `ECONOMY` or `POLITY,ECONOMY` | Only those groups. The importance gate is lifted, so each group's best features show from z0. The cap per century keeps its size but is filled round-robin across the selected groups: each group's best, then each group's second, and so on, so a large group cannot crowd out a small one |
+
+- Names are comma-separated and case-insensitive; unknown names are ignored. The SPA sends them in canonical order
+  (`POLITY,PLACE,EVENT,ECONOMY,CULTURE`), upper case, so each subset has one URL and one cache entry.
+- A change of filter swaps the source's tile URL (`syncEntityTileSource`). MapLibre reloads the tiles in place, and the layer
+  filter hides the deselected groups until the new tiles land.
+- Places shown from z0 under a Place filter are ranked by score, which does not tell a capital from a hamlet (see the gate).
+- Local timings, 641k entities: unfiltered z0 about 11 ms; `ECONOMY` 9 ms; four groups 34 ms; `PLACE` alone 84 ms (43k
+  candidates, 80 KB). Martin caches per query string.
 
 ## The feature table: `tiles.atlas_features`
 

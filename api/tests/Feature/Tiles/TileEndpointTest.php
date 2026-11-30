@@ -113,6 +113,28 @@ class TileEndpointTest extends TestCase
         $this->assertNotSame($first, $fresh);
     }
 
+    public function test_the_groups_param_reaches_the_function_and_splits_the_cache(): void
+    {
+        $this->seedFeature('Empire Zed');
+        // Importance 65: gated until z7 unless the tile is cut for its group.
+        $this->seedFeature('Coinage Zed', EntityGroup::Economy, 65);
+
+        $plain = (string) $this->get('/tiles/atlas_entities/0/0/0')->getContent();
+        $this->assertStringContainsString('Empire Zed', $plain);
+        $this->assertStringNotContainsString('Coinage Zed', $plain);
+
+        $economy = $this->get('/tiles/atlas_entities/0/0/0?groups=ECONOMY');
+        $economy->assertOk();
+        $this->assertStringContainsString('Coinage Zed', (string) $economy->getContent());
+        $this->assertStringNotContainsString('Empire Zed', (string) $economy->getContent());
+        $this->assertSame('"'.md5((string) $economy->getContent()).'"', $economy->headers->get('ETag'));
+
+        // Undeclared params are dropped: same tile as without them.
+        $this->assertSame($plain, (string) $this->get('/tiles/atlas_entities/0/0/0?foo=bar')->getContent());
+        // An array-shaped param is ignored rather than an error.
+        $this->assertSame($plain, (string) $this->get('/tiles/atlas_entities/0/0/0?groups[]=ECONOMY')->getContent());
+    }
+
     public function test_a_zero_ttl_turns_the_cache_off(): void
     {
         config(['tiles.cache_ttl' => 0]);
@@ -132,12 +154,12 @@ class TileEndpointTest extends TestCase
         }
     }
 
-    /** One verified polity with one point period at (10.5, 40.5), important enough for z0. */
-    private function seedFeature(string $name): Entity
+    /** One verified entity (a polity unless given) with one point period at (10.5, 40.5), by default important enough for z0. */
+    private function seedFeature(string $name, EntityGroup $group = EntityGroup::Polity, int $impact = 95): Entity
     {
-        $entity = Entity::factory()->verified()->inGroup(EntityGroup::Polity)->create([
+        $entity = Entity::factory()->verified()->inGroup($group)->create([
             'name' => $name,
-            'impact_score' => 95,
+            'impact_score' => $impact,
         ]);
 
         DB::statement(

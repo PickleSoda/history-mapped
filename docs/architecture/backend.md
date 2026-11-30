@@ -232,7 +232,7 @@ Everything else is run on demand: tag sync, map-story sync and embeddings.
 | Images | `entities.attributes.media_refs` (links and credits) | `entity:fetch-images`, import, admin picker | entity payloads | [Entity images](entity-images.md) |
 | Long descriptions | `entities.description` | `entities:sync-descriptions` from `resources/entity-descriptions/*.md` | entity payloads | [Authoring map stories](../implementation-docs/map-story-authoring.md) |
 | AI assistant | `agent_conversations`, `agent_proposed_changes`, `…_parts` | the admin chat | the admin | [Admin and editing](admin-map-editor.md) |
-| Vector tiles | SQL function `tiles.atlas_entities(z,x,y)` | migrations | Martin or `TileController` | [Atlas vector tiles](../schemas/atlas-tiles.md) |
+| Vector tiles | SQL function `tiles.atlas_entities(z,x,y,query_params)` | migrations | Martin or `TileController` | [Atlas vector tiles](../schemas/atlas-tiles.md) |
 
 ## Testing
 

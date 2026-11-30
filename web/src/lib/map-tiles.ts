@@ -3,8 +3,10 @@
  * set, the `entities` source reads all-time vector tiles from Martin instead
  * of GeoJSON viewport queries, so the timeline year and the group filter
  * become client-side filter expressions on our three entity layers, built
- * here. The OHM basemap layers keep their own date filter
- * (`applyOhmLayerDateFilter`).
+ * here. The group filter also goes into the tile URL (`?groups=`), so the
+ * server thins each tile within the selected groups instead of leaving the
+ * low zooms to polities and events. The OHM basemap layers keep their own
+ * date filter (`applyOhmLayerDateFilter`).
  *
  * Tile contract: docs/schemas/atlas-tiles.md (spec §4).
  */
@@ -12,6 +14,7 @@ import type {
   FilterSpecification,
   Map as MapLibreMap,
   VectorSourceSpecification,
+  VectorTileSource,
 } from 'maplibre-gl';
 import { yearToOhmDate } from '@/lib/ohm-date';
 import { ohmDateRange } from '@/lib/ohm-layer-date-filter';
@@ -49,14 +52,49 @@ export function isMapTilesEnabled(): boolean {
   return mapTilesUrl() !== null;
 }
 
+/** True when `groups` is a real filter: some groups, not all of them. */
+function isGroupSubset(groups: readonly EntityGroup[]): boolean {
+  return groups.length > 0 && ENTITY_GROUPS.some((g) => !groups.includes(g));
+}
+
+/**
+ * The tile URL template. A group subset rides along as `?groups=` in canonical
+ * order and upper case (one URL per subset, so caches are shared): the tile
+ * function then lifts its importance gate and fills each tile's cap from those
+ * groups only (docs/schemas/atlas-tiles.md, "Group filter").
+ */
+export function entityTileUrl(groups: readonly EntityGroup[] = []): string {
+  const base = `${mapTilesUrl() ?? ''}/${TILE_FUNCTION}/{z}/{x}/{y}`;
+  if (!isGroupSubset(groups)) return base;
+  const selected = ENTITY_GROUPS.filter((g) => groups.includes(g)).map((g) => g.toUpperCase());
+  return `${base}?groups=${selected.join(',')}`;
+}
+
 /** The vector source for our overlay in tile mode. */
-export function entityTileSource(): VectorSourceSpecification {
+export function entityTileSource(groups: readonly EntityGroup[] = []): VectorSourceSpecification {
   return {
     type: 'vector',
-    tiles: [`${mapTilesUrl() ?? ''}/${TILE_FUNCTION}/{z}/{x}/{y}`],
+    tiles: [entityTileUrl(groups)],
     minzoom: 0,
     maxzoom: 14,
   };
+}
+
+/**
+ * Point our vector source at the tiles for `groups`, when it is not already.
+ * MapLibre reloads the tiles in place: the old ones stay drawn until the new
+ * ones land, and the client-side group filter hides the unselected groups
+ * meanwhile.
+ */
+export function syncEntityTileSource(
+  map: Pick<MapLibreMap, 'getSource'>,
+  groups: readonly EntityGroup[],
+): void {
+  const source = map.getSource(SOURCE_ID) as VectorTileSource | undefined;
+  if (source?.type !== 'vector') return;
+  const url = entityTileUrl(groups);
+  if (source.tiles?.length === 1 && source.tiles[0] === url) return;
+  source.setTiles([url]);
 }
 
 export interface EntityLayerFilterOptions {

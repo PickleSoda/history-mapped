@@ -5,9 +5,12 @@ import {
   applyEntityLayerFilters,
   entityLayerFilter,
   entityTileSource,
+  entityTileUrl,
   isMapTilesEnabled,
   isPoint,
   isPolygon,
+  SOURCE_ID,
+  syncEntityTileSource,
 } from './map-tiles';
 
 afterEach(() => {
@@ -62,6 +65,71 @@ describe('entityTileSource', () => {
     expect(entityTileSource().tiles).toEqual([
       'http://t/tiles/atlas_entities/{z}/{x}/{y}',
     ]);
+  });
+
+  it('cuts the tiles for a group subset', () => {
+    vi.stubEnv('VITE_MAP_TILES_URL', 'http://t/tiles');
+    expect(entityTileSource(['economy']).tiles).toEqual([
+      'http://t/tiles/atlas_entities/{z}/{x}/{y}?groups=ECONOMY',
+    ]);
+  });
+});
+
+describe('entityTileUrl', () => {
+  const base = 'http://t/tiles/atlas_entities/{z}/{x}/{y}';
+
+  it('adds no groups for no filter or for all groups', () => {
+    vi.stubEnv('VITE_MAP_TILES_URL', 'http://t/tiles');
+    expect(entityTileUrl()).toBe(base);
+    expect(entityTileUrl([])).toBe(base);
+    expect(entityTileUrl([...ENTITY_GROUPS].reverse())).toBe(base);
+  });
+
+  it('lists a subset in canonical order, upper case', () => {
+    vi.stubEnv('VITE_MAP_TILES_URL', 'http://t/tiles');
+    expect(entityTileUrl(['culture', 'polity', 'economy'])).toBe(
+      `${base}?groups=POLITY,ECONOMY,CULTURE`,
+    );
+  });
+});
+
+describe('syncEntityTileSource', () => {
+  function fakeMap(source: { type: string; tiles?: string[] } | undefined) {
+    const setTiles = vi.fn((tiles: string[]) => {
+      if (source) source.tiles = tiles;
+    });
+    const map = {
+      getSource: vi.fn((id: string) =>
+        id === SOURCE_ID && source ? { ...source, setTiles } : undefined,
+      ),
+    } as unknown as Pick<MapLibreMap, 'getSource'>;
+    return { map, setTiles };
+  }
+
+  it('swaps the tile URL when the group filter changes', () => {
+    vi.stubEnv('VITE_MAP_TILES_URL', 'http://t/tiles');
+    const { map, setTiles } = fakeMap({ type: 'vector', tiles: [entityTileUrl()] });
+    syncEntityTileSource(map, ['economy']);
+    expect(setTiles).toHaveBeenCalledWith([
+      'http://t/tiles/atlas_entities/{z}/{x}/{y}?groups=ECONOMY',
+    ]);
+  });
+
+  it('leaves the source alone when the URL is already right', () => {
+    vi.stubEnv('VITE_MAP_TILES_URL', 'http://t/tiles');
+    const { map, setTiles } = fakeMap({ type: 'vector', tiles: [entityTileUrl(['place'])] });
+    syncEntityTileSource(map, ['place']);
+    expect(setTiles).not.toHaveBeenCalled();
+  });
+
+  it('ignores a missing or GeoJSON source', () => {
+    vi.stubEnv('VITE_MAP_TILES_URL', 'http://t/tiles');
+    const missing = fakeMap(undefined);
+    syncEntityTileSource(missing.map, ['economy']);
+    expect(missing.setTiles).not.toHaveBeenCalled();
+    const geojson = fakeMap({ type: 'geojson' });
+    syncEntityTileSource(geojson.map, ['economy']);
+    expect(geojson.setTiles).not.toHaveBeenCalled();
   });
 });
 

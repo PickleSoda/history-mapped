@@ -13,7 +13,7 @@ use Illuminate\Support\Str;
 use Tests\TestCase;
 
 /**
- * `tiles.atlas_entities(z, x, y)` — the MVT function Martin publishes (D1, D4, D8).
+ * `tiles.atlas_entities(z, x, y[, query_params])` — the MVT function Martin publishes (D1, D4, D8).
  *
  * Every seeded entity sits at ST_Point(10.5, 40.5), which lies in tile z0 0/0
  * and z12 2167/1543. Names are fixed-width so that none is a prefix of another:
@@ -148,6 +148,65 @@ class AtlasEntitiesTileFunctionTest extends TestCase
         $this->assertTileHasName($z9, 'Monument Zed');
     }
 
+    public function test_a_group_filter_keeps_only_those_groups_and_lifts_the_gate(): void
+    {
+        $this->seedFeature('Empire Zed', 1200, 95);
+        // Importance 65: gated until z7 in the unfiltered tile.
+        $this->seedFeature('Coinage Zed', 1210, 65, group: EntityGroup::Economy);
+        // A city is gated until z7 whatever its score.
+        $this->seedFeature('Old City Zed', 1220, 95, type: EntityType::City);
+
+        $z0 = $this->tile(0, 0, 0);
+        $this->assertTileHasName($z0, 'Empire Zed');
+        $this->assertTileLacksName($z0, 'Coinage Zed');
+        $this->assertTileLacksName($z0, 'Old City Zed');
+
+        $economy = $this->tile(0, 0, 0, '{"groups":"ECONOMY"}');
+        $this->assertTileHasName($economy, 'Coinage Zed');
+        $this->assertTileLacksName($economy, 'Empire Zed');
+        $this->assertTileLacksName($economy, 'Old City Zed');
+
+        // Names are case-insensitive and may carry spaces.
+        $places = $this->tile(0, 0, 0, '{"groups":" place , economy"}');
+        $this->assertTileHasName($places, 'Old City Zed');
+        $this->assertTileHasName($places, 'Coinage Zed');
+        $this->assertTileLacksName($places, 'Empire Zed');
+    }
+
+    public function test_a_group_filter_fills_the_cap_round_robin(): void
+    {
+        $polities = [];
+        foreach (range(0, 7) as $i) {
+            $this->seedFeature($polities[] = sprintf('Realm%02d Zed', $i + 1), 1000 + $i, 99 - $i);
+        }
+        $this->seedFeature('Mint01 Zed', 1010, 60, group: EntityGroup::Economy);
+        $this->seedFeature('Mint02 Zed', 1020, 55, group: EntityGroup::Economy);
+
+        // z0 keeps 8 per century: alternating groups, the two weakest polities
+        // give way to the two economy features.
+        $z0 = $this->tile(0, 0, 0, '{"groups":"POLITY,ECONOMY"}');
+        $this->assertTileHasName($z0, 'Mint01 Zed');
+        $this->assertTileHasName($z0, 'Mint02 Zed');
+        foreach (array_slice($polities, 0, 6) as $name) {
+            $this->assertTileHasName($z0, $name);
+        }
+        $this->assertTileLacksName($z0, $polities[6]);
+        $this->assertTileLacksName($z0, $polities[7]);
+    }
+
+    public function test_no_groups_all_groups_or_unknown_names_cut_the_unfiltered_tile(): void
+    {
+        $this->seedFeature('Empire Zed', 1200, 95);
+        $this->seedFeature('Coinage Zed', 1210, 65, group: EntityGroup::Economy);
+
+        $plain = $this->tile(0, 0, 0);
+        $this->assertSame($plain, $this->tile(0, 0, 0, '{}'));
+        $this->assertSame($plain, $this->tile(0, 0, 0, '{"groups":""}'));
+        $this->assertSame($plain, $this->tile(0, 0, 0, '{"groups":"NOPE"}'));
+        $this->assertSame($plain, $this->tile(0, 0, 0, '{"groups":"CULTURE,ECONOMY,EVENT,PLACE,POLITY"}'));
+        $this->assertSame($plain, $this->tile(0, 0, 0, '{"other":"x"}'));
+    }
+
     public function test_refresh_command_runs_only_when_the_content_changed(): void
     {
         $this->artisan('tiles:refresh')->expectsOutputToContain('refreshed')->assertSuccessful();
@@ -189,7 +248,7 @@ class AtlasEntitiesTileFunctionTest extends TestCase
     public function test_tilejson_comment_declares_the_entities_layer(): void
     {
         $comment = DB::selectOne(
-            "SELECT obj_description('tiles.atlas_entities(integer,integer,integer)'::regprocedure, 'pg_proc') AS c",
+            "SELECT obj_description('tiles.atlas_entities(integer,integer,integer,json)'::regprocedure, 'pg_proc') AS c",
         )->c;
 
         $tileJson = json_decode((string) $comment, true, flags: JSON_THROW_ON_ERROR);
@@ -233,12 +292,18 @@ class AtlasEntitiesTileFunctionTest extends TestCase
 
     /**
      * One entity with one point period at (10.5, 40.5); display_priority NULL
-     * unless given, a polity unless a type is given.
+     * unless given, a polity unless a type or group is given.
      */
-    private function seedFeature(string $name, int $startYear, int $impact, ?int $displayPriority = null, ?EntityType $type = null): Entity
-    {
+    private function seedFeature(
+        string $name,
+        int $startYear,
+        int $impact,
+        ?int $displayPriority = null,
+        ?EntityType $type = null,
+        EntityGroup $group = EntityGroup::Polity,
+    ): Entity {
         $factory = Entity::factory()->verified();
-        $factory = $type === null ? $factory->inGroup(EntityGroup::Polity) : $factory->ofType($type);
+        $factory = $type === null ? $factory->inGroup($group) : $factory->ofType($type);
         $entity = $factory->create([
             'name' => $name,
             'impact_score' => $impact,
@@ -278,13 +343,15 @@ class AtlasEntitiesTileFunctionTest extends TestCase
     }
 
     /** The raw MVT bytes of one tile, cut after a refresh of the feature table. */
-    private function tile(int $z, int $x, int $y): string
+    private function tile(int $z, int $x, int $y, ?string $queryParams = null): string
     {
         $this->refreshFeatures();
-        $hex = DB::selectOne(
-            "SELECT encode(mvt, 'hex') AS hex FROM tiles.atlas_entities(?, ?, ?)",
-            [$z, $x, $y],
-        )->hex;
+        $hex = $queryParams === null
+            ? DB::selectOne("SELECT encode(mvt, 'hex') AS hex FROM tiles.atlas_entities(?, ?, ?)", [$z, $x, $y])->hex
+            : DB::selectOne(
+                "SELECT encode(mvt, 'hex') AS hex FROM tiles.atlas_entities(?, ?, ?, ?::json)",
+                [$z, $x, $y, $queryParams],
+            )->hex;
 
         return (string) hex2bin((string) $hex);
     }
