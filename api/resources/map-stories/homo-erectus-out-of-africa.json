@@ -24,9 +24,9 @@
   ],
   "zoom": 1.9
  },
- "intro": "For about a million and a half years, a long-legged, big-bodied kind of human spread beyond the continent where our genus began. Homo erectus evolved in Africa from Homo habilis, and the oldest named specimen is a 2.04 million-year-old skull from Drimolen. Its heirs carried Oldowan and then Acheulean stone tools across the Levant to Dmanisi in Georgia, east to Java and China, and finally to the far west of Europe, as far as Spain, France and Britain. This map follows that dispersal site by site. Every date is an estimate that rests on a method (magnetostratigraphy, sediments, animal remains, radiometric tests) and scholars still argue about where the species begins and ends, and what should be called erectus at all.",
+ "intro": "For about a million and a half years, the first kind of human with a humanlike body plan and gait spread out of Africa. Homo erectus evolved in Africa from Homo habilis, and the oldest identified specimen is a 2.04 million-year-old skull from Drimolen. Its populations and their heirs carried Oldowan and then Acheulean stone tools, probably through the Levant, to Dmanisi in Georgia, east to Java and China, and west into Europe, as far as Spain, France and Britain. This story follows that dispersal site by site. Every date is an estimate that rests on a method (magnetostratigraphy, sediments, animal remains, radiometric tests) and scholars still argue about where the species begins and ends, and what should be called erectus at all.",
  "outcome": "By about 400,000 years ago human populations of the erectus lineage and its heirs ranged from southern Africa to western Europe and East Asia.",
- "uncertainty": "Every route and every range area is reconstructed (conjectural): the Nile and Levant route to Dmanisi, the southern Asian belt to Java and China, the road across Europe to Spain and Britain, and the hulls around each site. Sources give only site points and age ranges. Dates are rounded 'years ago' figures and ranges: the Drimolen skull 2.04 million; Shangchen tools 1.26-2.12 million; the Peking Man deposits 800,000-230,000, with an unresolved chronology; Java Man 700,000-1.49 million. Whether Dmanisi, Tautavel and Boxgrove people are Homo erectus, or separate species such as H. georgicus and H. heidelbergensis, is disputed, and so are early fire claims at Wonderwerk and Zhoukoudian.",
+ "uncertainty": "Every route and every range area is reconstructed (conjectural): the way up the Nile and through the Levant to Dmanisi, the southern Asian belt to Java and China, the road across Europe to Spain and the crossing to Britain, and the range areas around each site. Only the sites and their age ranges are known. Several dates are disputed. The Yunxian skulls are dated about 1.77 million years by burial dating, but 600,000-400,000 by the animal fossils beside them. Java's Mojokerto and Sangiran sites are given as 1.6-1.8 million years old, but the Mojokerto child has been re-dated to at most about 1.49 million, Sangiran 2 may be as old as 1.66 million, and the Sangiran humans are also given as 1.6-1.5 million. Java Man is put at 700,000-1.49 million years: von Koenigswald dated it to about 700,000, a 1980s Dutch study to 900,000-1,000,000, and 2014 dating of shell-bearing sediment at Trinil gave a maximum of about 540,000 and a minimum of about 430,000 years. The Wonderwerk fire is put at 1.7 million years, and by a 2026 study at 1.07-1.79 million. At the Caune de l'Arago, evidence of fire is absent until bed C, about 400,000 years ago, by one account, while another holds that Tautavel Man does not seem to have used fire at all. Whether Dmanisi and Tautavel people are Homo erectus, or separate species such as H. georgicus and H. heidelbergensis, is disputed; Boxgrove Man is possibly heidelbergensis. Early fire claims at Wonderwerk and Zhoukoudian are disputed too.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -88,6 +88,31 @@
   {
    "title": "Tautavel Man — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Tautavel_Man",
+   "kind": "web"
+  },
+  {
+   "title": "Homo antecessor — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Homo_antecessor",
+   "kind": "web"
+  },
+  {
+   "title": "Happisburgh — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Happisburgh",
+   "kind": "web"
+  },
+  {
+   "title": "Yunxian Man — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yunxian_Man",
+   "kind": "web"
+  },
+  {
+   "title": "Turkana Boy — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Turkana_Boy",
+   "kind": "web"
+  },
+  {
+   "title": "Oldowan — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Oldowan",
    "kind": "web"
   }
  ],
@@ -3659,12 +3684,13 @@
    "kind": "site",
    "label": "Chenchiawo mandible, about 700,000 years old",
    "at": [
-    109.812276,
-    33.949204
+    109.346,
+    34.244
    ],
    "active": false,
    "entity": {
-    "name": "Chenchiawo"
+    "name": "Chenchiawo",
+    "wikidata": "Q1070074"
    }
   },
   {
@@ -3743,7 +3769,7 @@
    "id": "africa",
    "title": "Early Homo in Africa",
    "time": "about 2,000,000 BC",
-   "narrative": "Homo erectus took shape in Africa out of Homo habilis, and the two overlapped for roughly half a million years. The oldest specimen the sources name is a skull from Drimolen in South Africa, about 2.04 million years old. Toolmakers of the Oldowan tradition worked pebbles at sites like Olduvai, while the shores of Lake Turkana would later yield the richest fossils. Stone tools from Jordan's Zarqa Valley (perhaps 2.48 million years old) and from Shangchen in China (about 2.1 million) hint that some earlier hominin may have left already; whether it was Homo, and who made them, is unknown.",
+   "narrative": "Homo erectus took shape in Africa out of Homo habilis, and the two overlapped for roughly half a million years. The oldest identified specimen is a skull from Drimolen in South Africa, about 2.04 million years old. Toolmakers of the Oldowan tradition worked pebbles at sites like Olduvai, and the Koobi Fora sites by Lake Turkana have yielded over 200 hominins, Australopithecus and Homo among them. Stone tools from Jordan's Zarqa Valley (perhaps 2.48 million years old) and from Shangchen in China (about 2.1 million) hint that some earlier hominin may have left already; whether it was Homo, and who made them, is unknown.",
    "positions": {
     "g-africa": {
      "at": [
@@ -3842,7 +3868,7 @@
    "id": "dmanisi",
    "title": "Through the Levant to the Caucasus",
    "time": "about 1,800,000 BC",
-   "narrative": "Within a few hundred thousand years of their origin, humans stood outside Africa. At Dmanisi in Georgia, fossils and stone tools date to roughly 1.85 to 1.77 million years ago, the oldest well-dated human remains in Eurasia. Five skulls and over a hundred bones show small people, 145 to 166 cm tall, with brains of 545 to 775 cc, using Oldowan tools beside a lake. Their classification is disputed: Homo georgicus, H. erectus georgicus or something else. The way in is usually drawn through the Nile corridor and the Levant, which is the line shown here.",
+   "narrative": "Within a few hundred thousand years of their origin, humans stood outside Africa. At Dmanisi in Georgia, fossils and stone tools date to roughly 1.85 to 1.77 million years ago, the oldest well-dated human remains in Eurasia. Five skulls and over a hundred bones show small people, 145 to 166 cm tall, with brains of 545 to 775 cc, using Oldowan tools beside a lake. Their classification is disputed: Homo georgicus, H. erectus georgicus or something else. They probably reached Georgia through the Levantine corridor; the approach up the Nile is reconstructed.",
    "positions": {
     "g-levant": {
      "at": [
@@ -3917,9 +3943,9 @@
      "role": "tools used at Dmanisi"
     },
     {
-     "name": "Dmanisi",
-     "wikidata": "Q261243",
-     "role": "earliest well-dated site in Eurasia"
+     "name": "Dmanisi hominins",
+     "wikidata": "Q218815",
+     "role": "earliest well-dated human fossils in Eurasia"
     }
    ],
    "features": {
@@ -4501,7 +4527,7 @@
    "id": "acheulean",
    "title": "Hand axes and the Turkana people",
    "time": "about 1,760,000 BC",
-   "narrative": "Back in Africa a new toolkit appeared. The Acheulean, marked by oval and pear-shaped hand axes, is thought to have begun about 2 million years ago, derived from Oldowan technology, and is dated at Olduvai to roughly 1.75 million years. The skeleton of the Turkana Boy at Nariokotome, 1.5 to 1.6 million years old, shows what African erectus (sometimes called Homo ergaster) looked like: tall and nearly modern below the neck. A fire site at Wonderwerk Cave is claimed at 1.7 million years, but scholars doubt regular fire use before 400,000 to 300,000 years ago.",
+   "narrative": "Back in Africa a new toolkit appeared. The Acheulean, marked by oval and pear-shaped hand axes, is thought to have begun about 2 million years ago, derived from Oldowan technology. Acheulean tools from West Turkana in Kenya are dated by magnetostratigraphy to about 1.76 million years, and finds from Ethiopia to 1.95 million. At Olduvai, hand-axe industries lie above the oldest pebble-tool layers. The skeleton of the Turkana Boy at Nariokotome, 1.5 to 1.6 million years old, shows what African erectus (sometimes called Homo ergaster) looked like: relatively tall, with a human body plan. A fire site at Wonderwerk Cave is claimed at 1.7 million years, but fire does not become common in the archaeological record until 400,000 to 300,000 years ago.",
    "positions": {
     "g-africa": {
      "at": [
@@ -4550,7 +4576,7 @@
     {
      "name": "Olduvai Gorge",
      "wikidata": "Q217043",
-     "role": "dated about 1.75 million years ago"
+     "role": "hand-axe layers above the oldest pebble tools"
     },
     {
      "name": "Wonderwerk Cave",
@@ -4627,7 +4653,7 @@
    "id": "java",
    "title": "Across southern Asia to Java",
    "time": "about 1,700,000 BC",
-   "narrative": "Other groups carried on east. On Java, the Mojokerto and Sangiran sites are dated 1.6 to 1.8 million years ago, so people reached the far end of tropical Asia very early. Later finds in the Solo valley, at Trinil, gave the species its type specimen: Eugène Dubois's Java Man of 1891-92, which Wikipedia puts between 700,000 and 1.49 million years old. Nobody has traced the way there. The line drawn is a plausible tropical belt along the warm coast of Iran, India and Southeast Asia, nothing more.",
+   "narrative": "Other groups carried on east. On Java, the Mojokerto and Sangiran sites have been dated 1.6 to 1.8 million years ago, though other estimates are younger, so people reached the far end of tropical Asia early. Younger fossils from Trinil, on the Solo River, gave the species its type specimen: Eugène Dubois's Java Man, found in 1891-92 and estimated at between 700,000 and 1.49 million years old. Nobody has traced the way there; the route across Iran, India and mainland Southeast Asia is a reconstruction.",
    "positions": {
     "g-java": {
      "at": [
@@ -4699,7 +4725,7 @@
     {
      "name": "Sangiran",
      "wikidata": "Q842328",
-     "role": "early Javan site, 1.6 to 1.8 million years ago"
+     "role": "early Javan site, older than Dubois's Trinil finds"
     }
    ],
    "features": {
@@ -5729,7 +5755,7 @@
    "id": "china",
    "title": "Into China",
    "time": "about 1,650,000 BC",
-   "narrative": "In China the evidence is slimmer but early. The Yunxian skull in Hubei is dated about 1.77 million years ago, and the Gongwangling skull in Lantian County, Shaanxi, 1.65 to 1.59 million, which makes it the oldest firmly dated erectus in East Asia, after the Dmanisi group. Its brain measured about 780 cc. Shangchen, nearby, holds tools tentatively dated from 1.26 to 2.12 million years ago by magnetostratigraphy. Some scholars call East Asian populations Homo erectus in the strict sense, though how they relate to African ones is unsettled.",
+   "narrative": "In China the evidence is slimmer but early. The Yunxian skulls in Hubei have been dated to about 1.77 million years by burial dating of the gravels around them, though animal fossils beside them had suggested 600,000 to 400,000. The Gongwangling skull in Lantian County, Shaanxi, is 1.65 to 1.59 million years old, which makes it the second-oldest firmly dated erectus outside Africa, after the Dmanisi group, and the oldest in East Asia, though Yuanmou Man, which may date to 1.7 million years ago, is also called the earliest erectus in China. Its brain measured about 780 cc. Shangchen, nearby, holds tools tentatively dated from 1.26 to 2.12 million years ago by magnetostratigraphy. East Asian populations are sometimes called Homo erectus in the strict sense, though that may not reflect how they relate to African ones.",
    "positions": {
     "g-china": {
      "at": [
@@ -6630,9 +6656,9 @@
   },
   {
    "id": "europe",
-   "title": "First footprints in the far west",
+   "title": "First settlers in the far west",
    "time": "about 1,200,000 BC",
-   "narrative": "Europe came later, and its first settlers are poorly dated. In the Atapuerca hills of northern Spain, the oldest reliably dated remains are between about 1.2 million and 600,000 years old. From Gran Dolina come fossils of Homo antecessor, described in 1997 as a species living from about 1.2 to 0.8 million years ago, which some saw as the last common ancestor of Neanderthals and modern humans. Wikipedia's article says populations may have pushed into northwestern Europe at the same time, but the first settlers' road is unknown.",
+   "narrative": "Europe's first settlers are poorly dated; populations may have pushed into northwestern Europe about as early as the first dispersals into Georgia and Asia. Stone tools point to human activity in eastern Europe and Spain as early as 1.6 million years ago, and humans may have gained a foothold at Dmanisi before spreading further, since animal fossils of the same age, some with similar stone tools, are found in Romania, the Balkans and Spain. In the Atapuerca hills of northern Spain, the oldest reliably dated remains are between about 1.2 million and 630,000 years old. Homo antecessor, recorded at Atapuerca from about 1.2 to 0.8 million years ago and first found in the Gran Dolina cave, was described in 1997 as the last common ancestor of Neanderthals and modern humans; it has since been reinterpreted as an offshoot of the modern human line.",
    "positions": {
     "g-europe": {
      "at": [
@@ -6700,7 +6726,7 @@
     {
      "name": "Atapuerca Mountains",
      "wikidata": "Q48782131",
-     "role": "earliest well-dated human sites in western Europe"
+     "role": "among the earliest well-dated human sites in western Europe"
     }
    ],
    "features": {
@@ -7219,7 +7245,7 @@
    "id": "happisburgh",
    "title": "North to the Norfolk coast",
    "time": "about 800,000 BC",
-   "narrative": "By about 800,000 years ago humans lived at the northern edge of Europe. On the Norfolk coast at Happisburgh, evidence of early human activity reaches back about 800,000 years, and at Gran Dolina bone fragments of the same age show the oldest known cannibalism. Britain was then joined to the continent, so people could walk there; that is the mainstream reconstruction, not something the sources trace. Cold winters at such latitudes are one reason why scholars question whether early groups had fire or clothing.",
+   "narrative": "By about 800,000 years ago humans lived at the northern edge of Europe. On the beach at Happisburgh, on the Norfolk coast, flint tools and the oldest human footprints known outside Africa, more than 800,000 years old, have been found; the flints were probably left by Homo antecessor hunter-gatherers on the flood plains of an ancient course of the Thames. At Gran Dolina, in deposits of about the same age, many antecessor bones bear the cut marks of cannibalism. There is no evidence that the Gran Dolina people used fire; they probably withstood the cold physiologically, with a high-protein diet.",
    "positions": {
     "g-north": {
      "at": [
@@ -7489,7 +7515,7 @@
    "id": "lantian",
    "title": "Lantian: a mandible and a skull",
    "time": "about 700,000 BC",
-   "narrative": "Lantian County holds two erectus finds far apart in age. The Gongwangling skull is 1.65 to 1.59 million years old, but a nearly complete mandible from Chenchiawo village, found in 1963, dates to about 710,000 to 684,000 years ago. Together they show people living on the Loess Plateau for close to a million years, across many glacial swings. Their heavy brow ridges, thick skull bone and small teeth mark the classic erectus build. Woo Ju-Kan, who described them in 1964, thought them an ancestor of Peking Man.",
+   "narrative": "Lantian County holds two erectus finds far apart in age. The Gongwangling skull is 1.65 to 1.59 million years old, but a nearly complete mandible from Chenchiawo village, found in 1963, dates to about 710,000 to 684,000 years ago. The Loess Plateau where they lived broadly remained a mild grassland throughout the Pleistocene. Like Peking Man, Lantian Man has a heavy brow ridge, a receding forehead and greatly thickened skull bone, but the teeth are proportionally large for an Asian erectus. Woo Ju-Kan, who described the fossils in 1964, thought them an ancestor of Peking Man.",
    "date": {
     "year": -700000
    },
@@ -7501,6 +7527,11 @@
     "zoom": 4.4
    },
    "entities": [
+    {
+     "name": "Lantian Man",
+     "wikidata": "Q1067903",
+     "role": "Homo erectus of Lantian County"
+    },
     {
      "name": "Shangchen",
      "wikidata": "Q55501994",
@@ -7517,7 +7548,7 @@
    "id": "tautavel",
    "title": "Tautavel and the Pyrenees",
    "time": "about 550,000 BC",
-   "narrative": "In the Caune de l'Arago, a cave in the French Pyrenees foothills, humans lived from about 550,000 to 400,000 years ago. The Tautavel people stood roughly 166 cm tall and had brains of about 1,166 cc. Their classification is argued: some call them Homo heidelbergensis, others a European Homo erectus, H. e. tautavelensis. The climate swung from temperate forest to cold dry steppe during their stay. Oddly, sources say they do not appear to have used fire, even though occupation spans two cold periods.",
+   "narrative": "In the Caune de l'Arago, a limestone cave at Tautavel and one of the earliest known inhabited caves in the Pyrenees, humans lived from about 550,000 to 400,000 years ago. The Tautavel people may have averaged roughly 166 cm tall, and their reconstructed skull gives a brain capacity of about 1,166 cc. Their classification is argued: some call them Homo heidelbergensis, others a European Homo erectus, H. e. tautavelensis. The climate swung from temperate forest to cold dry steppe during their stay. Evidence of fire is absent until the last occupation bed, about 400,000 years ago, although occupation spans two cold periods.",
    "positions": {
     "g-europe": {
      "at": [
@@ -7639,7 +7670,7 @@
    "id": "zhoukoudian",
    "title": "Zhoukoudian and Peking Man",
    "time": "about 500,000 BC",
-   "narrative": "The cave at Zhoukoudian, southwest of Beijing, is the richest erectus site in the world. The first tooth was found in 1921. Fossils appear intermittently in its deposits from about 800,000 to 230,000 years ago, though the exact chronology is unclear. Brains averaged just over 1,000 cc. Over 100,000 stone pieces have come from the site, mostly simple choppers and flakes. Whether Peking Man hunted or scavenged, lived in the cave or was dumped there by giant hyenas, and controlled fire, which is claimed as far back as 770,000 years, is still debated.",
+   "narrative": "The cave at Zhoukoudian, southwest of Beijing, is the richest erectus site in the world. The first tooth was found in 1921. Fossils appear intermittently in its deposits from about 800,000 to 230,000 years ago, though the exact chronology is unclear. Brains averaged just over 1,000 cc. Over 100,000 stone pieces have come from the site, mostly waste from toolmaking but also many simple choppers and flakes. Whether Peking Man hunted or scavenged, lived in the cave or was dumped there by giant hyenas, and controlled fire, which is claimed as far back as 770,000 years, is still debated.",
    "positions": {
     "g-china": {
      "at": [
@@ -8193,7 +8224,7 @@
    "id": "boxgrove",
    "title": "Boxgrove: a shin and two teeth",
    "time": "about 480,000 BC",
-   "narrative": "The oldest fossils of the genus Homo found in Britain come from Boxgrove in West Sussex. A tibia shaft and two incisors, about 480,000 years old, belong to robust adults who are usually assigned to Homo heidelbergensis. The incisors resemble those of the Sima de los Huesos people in Spain, whom genetic evidence ties to the Neanderthal line. Classification keeps changing: heidelbergensis is a catch-all name for the 'muddle in the middle', the Middle Pleistocene humans who descended from or replaced erectus in many regions.",
+   "narrative": "The oldest fossils of the genus Homo found in Britain come from Boxgrove in West Sussex. A tibia shaft and two lower incisors, about 480,000 years old, come from mature adults, possibly Homo heidelbergensis; the tibia is robustly built. The incisors resemble those of the Sima de los Huesos people in Spain, whom genetic evidence ties to the Neanderthal line. Hundreds of Acheulean flint tools were found at the site. Heidelbergensis is one of the species that evolved from erectus, and the classification of Middle Pleistocene humans, a controversial topic, is called 'the muddle in the middle'.",
    "positions": {
     "g-north": {
      "at": [
@@ -8238,11 +8269,6 @@
     "zoom": 4.8
    },
    "entities": [
-    {
-     "name": "Boxgrove",
-     "wikidata": "Q549078",
-     "role": "source of Britain's oldest human fossils"
-    },
     {
      "name": "Boxgrove Man",
      "wikidata": "Q17002431",
@@ -8447,7 +8473,7 @@
    "id": "legacy",
    "title": "An old world settled",
    "time": "about 400,000 BC",
-   "narrative": "By about 400,000 years ago people of the erectus lineage and its heirs lived from southern Africa to the Atlantic and the Pacific. Fire only becomes common in the archaeological record from 300,000 to 400,000 years ago, and caves as homes from about 600,000, so the great dispersal probably owed less to fire than once thought. Heidelbergensis may be the common ancestor of Neanderthals, Denisovans and our own species. The youngest erectus, called Homo erectus soloensis in Java, is dated 108,000 to 117,000 years ago, long after this story ends.",
+   "narrative": "By about 400,000 years ago people of the erectus lineage and its heirs lived from southern Africa to the Atlantic and the Pacific. Fire only becomes common in the archaeological record from 300,000 to 400,000 years ago, and caves as homes from about 600,000, although the dispersal has often been credited to fire and cave dwelling; erectus may only have scavenged fire opportunistically. Heidelbergensis may be the common ancestor of Neanderthals, Denisovans and our own species. The youngest erectus, called Homo erectus soloensis in Java, is dated 108,000 to 117,000 years ago, long after this story ends.",
    "date": {
     "year": -400000
    },

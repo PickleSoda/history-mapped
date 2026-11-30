@@ -171,6 +171,23 @@ run.
 **Cost:** 204 × $2.31–4.34 = **$470–890** at wave 4's single-Opus rate (likely about $620). Batching or
 Sonnet, if P1 allows, lowers that; the stage-1 measurement replaces this estimate.
 
+**Outcome (2026-11-30): stopped at the 80% mark ($644 of $800) with 145 of 204 done; 59 left.**
+
+| Stage | Stories | Cost | Material errors fixed per story | Commit |
+|---|---|---|---|---|
+| 1 | 20 live + the 6 C1 stories, adjudicated leads | $62 | ~17 (live) | 962c92d |
+| re-test + targeted second pass | 6 + 5, then The Holocaust | $32 | residual 3.0 → 1.83, then fixed | 962c92d |
+| 2a | 16 live | $42 | ~16 | b3871b9, 7cbc6c9 |
+| 2b | 21 sensitive (5 with an in-run second pass), Teutoburg and Zama second pass | $81 | ~20 | 943593b, dfa72ca, 77aaae9 |
+| sensitive audit + targeted fixes + final audit of 4 | 21, 18, 4 | $109 | residual 2.7 one pass / 0.8 two passes → fixed | same |
+| 3a | 50 | $138 | ~16.5 | 14c9810 |
+| 3b | 38 + 3 second passes + Adwa geometry | $126 | ~18.6 | (this stage) |
+
+All 37 live stories and all 21 sensitive stories are checked; every sensitive story was also audited
+by a fresh report-only check and an Opus adjudicator. The ledger counts 265 of 324 stories checked.
+The 59 left are T3 stories (explorers, pirates, trades, migrations, late battles): about $165 at
+$2.80 a story.
+
 ## P3 — Wording cleanup on stories already checked
 
 The 61 checked stories with meta-phrases (51 from wave 4 with 181 hits, 10 audited earlier with 39);

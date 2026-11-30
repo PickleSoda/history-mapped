@@ -24,9 +24,9 @@
   ],
   "zoom": 2.3
  },
- "intro": "Gunpowder began as an accident of Chinese alchemy in the ninth century and became, in under seven hundred years, the common tool of war from Japan to Iberia. This story follows its documented stages: Daoist recipes of 808, first fire weapons in 904, the Song formula of the 1040s, the fire lances of 1132, the Mongol era when it spread to the Islamic world, India, Java and perhaps Europe, the cannon at Algeciras and Constantinople, the Ottoman and Gujarati guns at Diu, and the arrival of the matchlock in Japan in 1543. Few transmission routes are recorded by the sources, so the corridors drawn between these stages are reconstructions, marked as such, and the story ends before the year 1550 closes.",
+ "intro": "Gunpowder probably began as an accidental byproduct of Chinese alchemy in the ninth century, and by the mid-sixteenth century it was a weapon of war from Japan to Iberia. This story follows its documented stages: Daoist recipes of 808, first fire weapons in 904, the Song formula of the 1040s, the fire lances of 1132, the Mongol era when it spread to the Islamic world, India, Java and perhaps Europe, the cannon at Algeciras and Constantinople, the Ottoman and Gujarati guns at Diu, and the arrival of the matchlock in Japan in 1543. How the technology passed from China to the West is still debated.",
  "outcome": "By 1550 firearms were known from Japan to Iberia and no single people held them, and powder works had become part of state power.",
- "uncertainty": "No source traces how powder travelled, so the corridors to Persia, Hungary, Iberia, Delhi, Java and Japan, and the Portuguese voyage to Tanegashima, are reconstructions, as are all area hulls and the places of Angkor and the 1281 wreck. Mongol use at Mohi in 1241 and cannon at Ain Jalut in 1260 are disputed, because naft meant both naphtha and powder. The start in 808 precedes the nominal 900 span because the oldest recipe dates there.",
+ "uncertainty": "How gunpowder technology passed from China to the West is still debated, so the corridors to Persia, Hungary, Iberia and Delhi, the Yuan fleet's route to Java, the junk's approach to Tanegashima and all shaded areas are reconstructions, as are the places of Angkor and the 1281 wreck. Gunpowder at Mohi in 1241 rests on a report of a \"long lance\" sending forth \"evil-smelling vapors and smoke\", read variously as a gas attack, as the first cannon in Europe, or as a toxic gas with no gunpowder. Al-Hassan's claim of cannon at Ain Jalut in 1260 meets caution because Arabic naft meant first naphtha, later gunpowder. Paul E. J. Hammer holds that the Mamluks certainly used cannon by 1342, but the term midfa, found from 1342 to 1352, cannot be proven to mean true guns, and contemporary accounts of a metal-barrel cannon in the Islamic world begin in 1365. One account names the Jin as the Song's opponents at De'an in 1132; another names the besiegers as rebels led by Li Heng, during the Jin invasion of Hubei and Shaanxi. At Constantinople the Ottoman cannon are given 500-kilogram balls fired over 1.5 kilometres, and Orban's bombard a 600-pound (270 kg) stone ball hurled over a mile. The shipwrecked Ottoman admiral Seydi Ali Reis is credited with bringing India the earliest type of matchlock, used by the Ottomans at Diu in 1531; he was made commander of the Ottoman Indian Ocean fleet late in 1552 and, sailing from Basra in 1554, met the Portuguese and was driven by a storm to Gujarat.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -120,10 +120,16 @@
    "label": "Ottoman guns"
   },
   {
+   "id": "d",
+   "side": "ott",
+   "kind": "army",
+   "label": "Ottoman guns at Diu"
+  },
+  {
    "id": "p",
    "side": "pt",
    "kind": "fleet",
-   "label": "Portuguese ship"
+   "label": "Junk with two Portuguese"
   }
  ],
  "features": [
@@ -331,16 +337,29 @@
    }
   },
   {
-   "id": "lisbon",
-   "kind": "port",
-   "label": "Lisbon",
+   "id": "goa",
+   "kind": "city",
+   "label": "Goa armory",
    "at": [
-    -9.139,
-    38.722
+    73.9118,
+    15.5024
    ],
    "active": false,
    "entity": {
-    "name": "Lisbon"
+    "name": "Old Goa"
+   }
+  },
+  {
+   "id": "edirne",
+   "kind": "city",
+   "label": "Edirne",
+   "at": [
+    26.5736,
+    41.673
+   ],
+   "active": false,
+   "entity": {
+    "name": "Edirne"
    }
   },
   {
@@ -1616,76 +1635,84 @@
      34.5
     ],
     [
-     17.0324,
-     34.8165
+     17.1098,
+     34.7332
     ],
     [
-     16.0574,
-     35.1253
+     16.2146,
+     34.9599
     ],
     [
-     15.0751,
-     35.4262
+     15.3145,
+     35.18
     ],
     [
-     14.0855,
-     35.7191
+     14.4096,
+     35.3934
     ],
     [
-     13.0887,
-     36.0038
+     13.5,
+     35.6
     ],
     [
-     12.0848,
-     36.2802
+     12.8762,
+     36.1867
     ],
     [
-     11.0738,
-     36.5482
+     12.2429,
+     36.77
     ],
     [
-     10.056,
-     36.8076
+     11.6,
+     37.35
     ],
     [
-     9.0313,
-     37.0582
+     10.7042,
+     37.4727
+    ],
+    [
+     9.8054,
+     37.5887
+    ],
+    [
+     8.904,
+     37.6978
     ],
     [
      8.0,
-     37.3
+     37.8
     ],
     [
-     6.8786,
-     37.2417
+     6.8719,
+     37.6864
     ],
     [
-     5.7591,
-     37.1729
+     5.7473,
+     37.5621
     ],
     [
-     4.6417,
-     37.0935
+     4.6267,
+     37.4272
     ],
     [
-     3.5269,
-     37.0037
+     3.5102,
+     37.2818
     ],
     [
-     2.4148,
-     36.9035
+     2.3983,
+     37.1259
     ],
     [
-     1.3058,
-     36.7929
+     1.291,
+     36.9597
     ],
     [
-     0.2002,
-     36.6721
+     0.1887,
+     36.7832
     ],
     [
-     -0.9018,
-     36.5411
+     -0.9084,
+     36.5966
     ],
     [
      -2.0,
@@ -1936,124 +1963,136 @@
      20.0
     ],
     [
-     114.5968,
-     19.2351
+     114.2932,
+     19.6053
     ],
     [
-     114.1974,
-     18.4693
+     113.5899,
+     19.2079
     ],
     [
-     113.8015,
-     17.7027
+     112.8899,
+     18.8079
     ],
     [
-     113.409,
-     16.9353
+     112.1933,
+     18.4052
     ],
     [
-     113.0197,
-     16.1672
+     111.5,
+     18.0
     ],
     [
-     112.6334,
-     15.3983
+     111.0708,
+     17.3763
     ],
     [
-     112.25,
-     14.6288
+     110.6444,
+     16.7517
     ],
     [
-     111.8692,
-     13.8587
+     110.2209,
+     16.1263
     ],
     [
-     111.491,
-     13.088
+     109.8,
+     15.5
     ],
     [
-     111.1151,
-     12.3167
+     109.8,
+     14.75
     ],
     [
-     110.7414,
-     11.5449
+     109.8,
+     14.0
     ],
     [
-     110.3697,
-     10.7727
+     109.8,
+     13.25
     ],
     [
-     110.0,
-     10.0
+     109.8,
+     12.5
     ],
     [
-     109.7746,
-     9.2227
+     109.548,
+     11.7503
     ],
     [
-     109.5502,
-     8.4452
+     109.2975,
+     11.0004
     ],
     [
-     109.3268,
-     7.6676
+     109.0481,
+     10.2503
     ],
     [
-     109.1041,
-     6.8899
+     108.8,
+     9.5
     ],
     [
-     108.8821,
-     6.1121
+     108.569,
+     8.7146
     ],
     [
-     108.6609,
-     5.3342
+     108.3389,
+     7.9291
     ],
     [
-     108.4401,
-     4.5562
+     108.1097,
+     7.1435
     ],
     [
-     108.2199,
-     3.7781
+     107.8813,
+     6.3578
     ],
     [
-     108.0,
-     3.0
+     107.6537,
+     5.5719
     ],
     [
-     108.2223,
-     2.1667
+     107.4266,
+     4.786
     ],
     [
-     108.4444,
-     1.3333
+     107.2,
+     4.0
     ],
     [
-     108.6663,
-     0.5
+     107.4806,
+     3.1501
     ],
     [
-     108.8882,
-     -0.3334
+     107.7607,
+     2.3001
     ],
     [
-     109.1101,
-     -1.1668
+     108.0405,
+     1.4501
     ],
     [
-     109.3321,
-     -2.0002
+     108.3201,
+     0.6
     ],
     [
-     109.5544,
-     -2.8335
+     108.5995,
+     -0.2501
     ],
     [
-     109.777,
-     -3.6668
+     108.8791,
+     -1.1002
+    ],
+    [
+     109.1588,
+     -1.9502
+    ],
+    [
+     109.4387,
+     -2.8002
+    ],
+    [
+     109.7191,
+     -3.6501
     ],
     [
      110.0,
@@ -2074,1116 +2113,6 @@
     [
      112.5,
      -6.6
-    ]
-   ],
-   "active": false,
-   "conjectural": true
-  },
-  {
-   "id": "voyage",
-   "kind": "route",
-   "route_kind": "voyage",
-   "label": "Portuguese voyage to Japan",
-   "line": [
-    [
-     -9.139,
-     38.722
-    ],
-    [
-     -9.6259,
-     37.9376
-    ],
-    [
-     -10.1026,
-     37.1513
-    ],
-    [
-     -10.5694,
-     36.3631
-    ],
-    [
-     -11.0268,
-     35.5731
-    ],
-    [
-     -11.4753,
-     34.7814
-    ],
-    [
-     -11.9152,
-     33.9881
-    ],
-    [
-     -12.347,
-     33.1933
-    ],
-    [
-     -12.7711,
-     32.397
-    ],
-    [
-     -13.1877,
-     31.5993
-    ],
-    [
-     -13.5972,
-     30.8003
-    ],
-    [
-     -14.0,
-     30.0
-    ],
-    [
-     -14.2877,
-     29.1716
-    ],
-    [
-     -14.5708,
-     28.3426
-    ],
-    [
-     -14.8495,
-     27.513
-    ],
-    [
-     -15.124,
-     26.6829
-    ],
-    [
-     -15.3946,
-     25.8522
-    ],
-    [
-     -15.6614,
-     25.0211
-    ],
-    [
-     -15.9246,
-     24.1895
-    ],
-    [
-     -16.1843,
-     23.3574
-    ],
-    [
-     -16.4409,
-     22.5249
-    ],
-    [
-     -16.6944,
-     21.6921
-    ],
-    [
-     -16.9449,
-     20.8588
-    ],
-    [
-     -17.1927,
-     20.0252
-    ],
-    [
-     -17.4379,
-     19.1912
-    ],
-    [
-     -17.6806,
-     18.3569
-    ],
-    [
-     -17.921,
-     17.5223
-    ],
-    [
-     -18.1591,
-     16.6874
-    ],
-    [
-     -18.3952,
-     15.8523
-    ],
-    [
-     -18.6294,
-     15.0169
-    ],
-    [
-     -18.8617,
-     14.1812
-    ],
-    [
-     -19.0923,
-     13.3454
-    ],
-    [
-     -19.3213,
-     12.5093
-    ],
-    [
-     -19.5489,
-     11.673
-    ],
-    [
-     -19.7751,
-     10.8366
-    ],
-    [
-     -20.0,
-     10.0
-    ],
-    [
-     -19.7616,
-     9.1456
-    ],
-    [
-     -19.5243,
-     8.291
-    ],
-    [
-     -19.2881,
-     7.4363
-    ],
-    [
-     -19.0527,
-     6.5815
-    ],
-    [
-     -18.8182,
-     5.7266
-    ],
-    [
-     -18.5844,
-     4.8715
-    ],
-    [
-     -18.3512,
-     4.0164
-    ],
-    [
-     -18.1185,
-     3.1613
-    ],
-    [
-     -17.8861,
-     2.306
-    ],
-    [
-     -17.6541,
-     1.4508
-    ],
-    [
-     -17.4222,
-     0.5955
-    ],
-    [
-     -17.1903,
-     -0.2598
-    ],
-    [
-     -16.9585,
-     -1.1151
-    ],
-    [
-     -16.7265,
-     -1.9704
-    ],
-    [
-     -16.4943,
-     -2.8256
-    ],
-    [
-     -16.2617,
-     -3.6808
-    ],
-    [
-     -16.0287,
-     -4.536
-    ],
-    [
-     -15.7951,
-     -5.391
-    ],
-    [
-     -15.5609,
-     -6.246
-    ],
-    [
-     -15.3259,
-     -7.1009
-    ],
-    [
-     -15.09,
-     -7.9556
-    ],
-    [
-     -14.8532,
-     -8.8102
-    ],
-    [
-     -14.6152,
-     -9.6647
-    ],
-    [
-     -14.3761,
-     -10.519
-    ],
-    [
-     -14.1356,
-     -11.3731
-    ],
-    [
-     -13.8936,
-     -12.2271
-    ],
-    [
-     -13.6501,
-     -13.0808
-    ],
-    [
-     -13.4049,
-     -13.9343
-    ],
-    [
-     -13.1579,
-     -14.7875
-    ],
-    [
-     -12.9089,
-     -15.6405
-    ],
-    [
-     -12.6579,
-     -16.4932
-    ],
-    [
-     -12.4046,
-     -17.3456
-    ],
-    [
-     -12.149,
-     -18.1976
-    ],
-    [
-     -11.8908,
-     -19.0493
-    ],
-    [
-     -11.63,
-     -19.9007
-    ],
-    [
-     -11.3664,
-     -20.7517
-    ],
-    [
-     -11.0998,
-     -21.6023
-    ],
-    [
-     -10.83,
-     -22.4524
-    ],
-    [
-     -10.5569,
-     -23.3021
-    ],
-    [
-     -10.2803,
-     -24.1513
-    ],
-    [
-     -10.0,
-     -25.0
-    ],
-    [
-     -9.1653,
-     -25.4386
-    ],
-    [
-     -8.3245,
-     -25.8725
-    ],
-    [
-     -7.4775,
-     -26.3014
-    ],
-    [
-     -6.6243,
-     -26.7254
-    ],
-    [
-     -5.7647,
-     -27.1442
-    ],
-    [
-     -4.8987,
-     -27.5577
-    ],
-    [
-     -4.0263,
-     -27.9659
-    ],
-    [
-     -3.1472,
-     -28.3685
-    ],
-    [
-     -2.2615,
-     -28.7654
-    ],
-    [
-     -1.369,
-     -29.1565
-    ],
-    [
-     -0.4698,
-     -29.5416
-    ],
-    [
-     0.4362,
-     -29.9206
-    ],
-    [
-     1.3491,
-     -30.2934
-    ],
-    [
-     2.2689,
-     -30.6598
-    ],
-    [
-     3.1956,
-     -31.0197
-    ],
-    [
-     4.1293,
-     -31.3729
-    ],
-    [
-     5.07,
-     -31.7193
-    ],
-    [
-     6.0176,
-     -32.0587
-    ],
-    [
-     6.9723,
-     -32.3911
-    ],
-    [
-     7.9339,
-     -32.7162
-    ],
-    [
-     8.9025,
-     -33.0339
-    ],
-    [
-     9.878,
-     -33.344
-    ],
-    [
-     10.8604,
-     -33.6465
-    ],
-    [
-     11.8496,
-     -33.9412
-    ],
-    [
-     12.8456,
-     -34.2279
-    ],
-    [
-     13.8483,
-     -34.5064
-    ],
-    [
-     14.8576,
-     -34.7768
-    ],
-    [
-     15.8735,
-     -35.0387
-    ],
-    [
-     16.8958,
-     -35.2922
-    ],
-    [
-     17.9244,
-     -35.5369
-    ],
-    [
-     18.9592,
-     -35.7729
-    ],
-    [
-     20.0,
-     -36.0
-    ],
-    [
-     20.8791,
-     -35.4569
-    ],
-    [
-     21.7463,
-     -34.9076
-    ],
-    [
-     22.602,
-     -34.3521
-    ],
-    [
-     23.4463,
-     -33.7908
-    ],
-    [
-     24.2796,
-     -33.2238
-    ],
-    [
-     25.1021,
-     -32.6514
-    ],
-    [
-     25.914,
-     -32.0736
-    ],
-    [
-     26.7158,
-     -31.4907
-    ],
-    [
-     27.5075,
-     -30.9029
-    ],
-    [
-     28.2896,
-     -30.3104
-    ],
-    [
-     29.0622,
-     -29.7132
-    ],
-    [
-     29.8257,
-     -29.1116
-    ],
-    [
-     30.5802,
-     -28.5057
-    ],
-    [
-     31.3261,
-     -27.8957
-    ],
-    [
-     32.0636,
-     -27.2818
-    ],
-    [
-     32.793,
-     -26.664
-    ],
-    [
-     33.5145,
-     -26.0425
-    ],
-    [
-     34.2284,
-     -25.4175
-    ],
-    [
-     34.9348,
-     -24.7891
-    ],
-    [
-     35.6342,
-     -24.1574
-    ],
-    [
-     36.3266,
-     -23.5225
-    ],
-    [
-     37.0124,
-     -22.8846
-    ],
-    [
-     37.6918,
-     -22.2438
-    ],
-    [
-     38.3649,
-     -21.6002
-    ],
-    [
-     39.0321,
-     -20.9539
-    ],
-    [
-     39.6935,
-     -20.305
-    ],
-    [
-     40.3494,
-     -19.6537
-    ],
-    [
-     41.0,
-     -19.0
-    ],
-    [
-     41.6744,
-     -18.3819
-    ],
-    [
-     42.344,
-     -17.7615
-    ],
-    [
-     43.0089,
-     -17.1388
-    ],
-    [
-     43.6694,
-     -16.5139
-    ],
-    [
-     44.3256,
-     -15.887
-    ],
-    [
-     44.9778,
-     -15.2581
-    ],
-    [
-     45.626,
-     -14.6274
-    ],
-    [
-     46.2706,
-     -13.9948
-    ],
-    [
-     46.9116,
-     -13.3606
-    ],
-    [
-     47.5492,
-     -12.7248
-    ],
-    [
-     48.1836,
-     -12.0874
-    ],
-    [
-     48.815,
-     -11.4486
-    ],
-    [
-     49.4436,
-     -10.8085
-    ],
-    [
-     50.0695,
-     -10.1671
-    ],
-    [
-     50.6928,
-     -9.5245
-    ],
-    [
-     51.3139,
-     -8.8808
-    ],
-    [
-     51.9327,
-     -8.2361
-    ],
-    [
-     52.5495,
-     -7.5905
-    ],
-    [
-     53.1645,
-     -6.944
-    ],
-    [
-     53.7778,
-     -6.2967
-    ],
-    [
-     54.3896,
-     -5.6487
-    ],
-    [
-     55.0,
-     -5.0
-    ],
-    [
-     55.5986,
-     -4.3352
-    ],
-    [
-     56.1962,
-     -3.6699
-    ],
-    [
-     56.7929,
-     -3.0042
-    ],
-    [
-     57.3889,
-     -2.3382
-    ],
-    [
-     57.9843,
-     -1.6719
-    ],
-    [
-     58.5793,
-     -1.0055
-    ],
-    [
-     59.174,
-     -0.3389
-    ],
-    [
-     59.7687,
-     0.3277
-    ],
-    [
-     60.3634,
-     0.9942
-    ],
-    [
-     60.9584,
-     1.6607
-    ],
-    [
-     61.5538,
-     2.327
-    ],
-    [
-     62.1498,
-     2.993
-    ],
-    [
-     62.7465,
-     3.6587
-    ],
-    [
-     63.344,
-     4.324
-    ],
-    [
-     63.9426,
-     4.9888
-    ],
-    [
-     64.5425,
-     5.6531
-    ],
-    [
-     65.1437,
-     6.3168
-    ],
-    [
-     65.7464,
-     6.9797
-    ],
-    [
-     66.3509,
-     7.642
-    ],
-    [
-     66.9572,
-     8.3033
-    ],
-    [
-     67.5656,
-     8.9638
-    ],
-    [
-     68.1762,
-     9.6232
-    ],
-    [
-     68.7892,
-     10.2816
-    ],
-    [
-     69.4047,
-     10.9388
-    ],
-    [
-     70.023,
-     11.5948
-    ],
-    [
-     70.6442,
-     12.2495
-    ],
-    [
-     71.2684,
-     12.9027
-    ],
-    [
-     71.896,
-     13.5545
-    ],
-    [
-     72.527,
-     14.2047
-    ],
-    [
-     73.1616,
-     14.8532
-    ],
-    [
-     73.8,
-     15.5
-    ],
-    [
-     74.2587,
-     14.7545
-    ],
-    [
-     74.7143,
-     14.0082
-    ],
-    [
-     75.167,
-     13.261
-    ],
-    [
-     75.6169,
-     12.513
-    ],
-    [
-     76.0641,
-     11.7642
-    ],
-    [
-     76.509,
-     11.0148
-    ],
-    [
-     76.9516,
-     10.2647
-    ],
-    [
-     77.392,
-     9.514
-    ],
-    [
-     77.8306,
-     8.7628
-    ],
-    [
-     78.2674,
-     8.0111
-    ],
-    [
-     78.7026,
-     7.2589
-    ],
-    [
-     79.1363,
-     6.5063
-    ],
-    [
-     79.5687,
-     5.7533
-    ],
-    [
-     80.0,
-     5.0
-    ],
-    [
-     80.8999,
-     5.0118
-    ],
-    [
-     81.7998,
-     5.0223
-    ],
-    [
-     82.6998,
-     5.0316
-    ],
-    [
-     83.5998,
-     5.0397
-    ],
-    [
-     84.4998,
-     5.0465
-    ],
-    [
-     85.3998,
-     5.0521
-    ],
-    [
-     86.2998,
-     5.0564
-    ],
-    [
-     87.1999,
-     5.0595
-    ],
-    [
-     88.0999,
-     5.0614
-    ],
-    [
-     89.0,
-     5.062
-    ],
-    [
-     89.9001,
-     5.0614
-    ],
-    [
-     90.8001,
-     5.0595
-    ],
-    [
-     91.7002,
-     5.0564
-    ],
-    [
-     92.6002,
-     5.0521
-    ],
-    [
-     93.5002,
-     5.0465
-    ],
-    [
-     94.4002,
-     5.0397
-    ],
-    [
-     95.3002,
-     5.0316
-    ],
-    [
-     96.2002,
-     5.0223
-    ],
-    [
-     97.1001,
-     5.0118
-    ],
-    [
-     98.0,
-     5.0
-    ],
-    [
-     98.7103,
-     4.5332
-    ],
-    [
-     99.4197,
-     4.0656
-    ],
-    [
-     100.1283,
-     3.5975
-    ],
-    [
-     100.8361,
-     3.1288
-    ],
-    [
-     101.5433,
-     2.6596
-    ],
-    [
-     102.25,
-     2.19
-    ],
-    [
-     102.82,
-     2.8731
-    ],
-    [
-     103.3906,
-     3.5559
-    ],
-    [
-     103.9621,
-     4.2384
-    ],
-    [
-     104.5346,
-     4.9204
-    ],
-    [
-     105.1082,
-     5.602
-    ],
-    [
-     105.6832,
-     6.283
-    ],
-    [
-     106.2597,
-     6.9634
-    ],
-    [
-     106.8379,
-     7.643
-    ],
-    [
-     107.418,
-     8.3219
-    ],
-    [
-     108.0,
-     9.0
-    ],
-    [
-     108.5676,
-     9.6732
-    ],
-    [
-     109.1376,
-     10.3454
-    ],
-    [
-     109.7099,
-     11.0166
-    ],
-    [
-     110.2849,
-     11.6867
-    ],
-    [
-     110.8627,
-     12.3557
-    ],
-    [
-     111.4434,
-     13.0235
-    ],
-    [
-     112.0273,
-     13.6899
-    ],
-    [
-     112.6145,
-     14.355
-    ],
-    [
-     113.2052,
-     15.0186
-    ],
-    [
-     113.7995,
-     15.6807
-    ],
-    [
-     114.3977,
-     16.3412
-    ],
-    [
-     115.0,
-     17.0
-    ],
-    [
-     115.5636,
-     17.6806
-    ],
-    [
-     116.1315,
-     18.3596
-    ],
-    [
-     116.7039,
-     19.0369
-    ],
-    [
-     117.281,
-     19.7124
-    ],
-    [
-     117.8629,
-     20.386
-    ],
-    [
-     118.45,
-     21.0577
-    ],
-    [
-     119.0424,
-     21.7274
-    ],
-    [
-     119.6403,
-     22.3949
-    ],
-    [
-     120.2439,
-     23.0603
-    ],
-    [
-     120.8536,
-     23.7233
-    ],
-    [
-     121.4695,
-     24.3838
-    ],
-    [
-     122.0918,
-     25.0419
-    ],
-    [
-     122.7208,
-     25.6974
-    ],
-    [
-     123.3568,
-     26.3501
-    ],
-    [
-     124.0,
-     27.0
-    ],
-    [
-     124.8485,
-     27.4682
-    ],
-    [
-     125.7042,
-     27.9312
-    ],
-    [
-     126.5672,
-     28.3889
-    ],
-    [
-     127.4376,
-     28.8411
-    ],
-    [
-     128.3156,
-     29.2877
-    ],
-    [
-     129.2013,
-     29.7285
-    ],
-    [
-     130.0947,
-     30.1633
-    ],
-    [
-     130.996,
-     30.592
     ]
    ],
    "active": false,
@@ -3373,48 +2302,52 @@
    "label": "Powder in Latin Europe",
    "area": [
     [
-     29.8943,
-     41.5599
+     -4.7531,
+     35.439
     ],
     [
-     30.1138,
-     40.9107
+     -5.3251,
+     35.2377
     ],
     [
-     29.6797,
-     40.3305
+     -6.116,
+     35.4062
     ],
     [
-     28.8413,
-     40.1371
+     -6.4908,
+     35.8091
     ],
     [
-     28.2191,
-     40.3195
+     -6.5374,
+     36.315
     ],
     [
-     -0.4757,
-     50.6512
+     -1.4722,
+     51.7442
     ],
     [
-     -1.336,
-     51.0809
+     -1.0101,
+     52.1981
     ],
     [
-     -1.465,
-     51.7647
+     0.095,
+     52.4004
     ],
     [
-     -0.9994,
-     52.201
+     21.4305,
+     48.8045
     ],
     [
-     0.0856,
-     52.3958
+     22.1639,
+     48.312
     ],
     [
-     21.6963,
-     48.7111
+     22.1402,
+     47.6223
+    ],
+    [
+     21.3969,
+     47.1459
     ]
    ],
    "active": false,
@@ -3489,7 +2422,7 @@
   {
    "id": "alchemy",
    "title": "Fire medicine in Daoist workshops",
-   "time": "808 to about 860",
+   "time": "Ninth century",
    "narrative": "The oldest sure traces of gunpowder are recipes in Daoist alchemical texts of Tang China: a formula of sulfur, saltpeter and birthwort in a text of 808, and, about fifty years later, a warning that heated sulfur, realgar and saltpeter had burned the hands and faces of experimenters and a whole house down. Saltpeter was already known in China, mostly from Sichuan, Shanxi and Shandong. The Chinese name huoyao, fire medicine, keeps the memory of a search for an elixir that produced a hazard instead.",
    "positions": {
     "g": {
@@ -3610,7 +2543,7 @@
    "id": "904",
    "title": "First use in war",
    "time": "904",
-   "narrative": "The first recorded military use of the new mixture dates to 904, in the form of incendiary projectiles. At this stage the powder was a fire weapon more than an explosive. Through the tenth century it armed fire arrows, and the Song court later produced hundreds of thousands of them for its garrisons, a figure the sources give for 1083. Bombs and early fire lances followed in the twelfth century. Gunpowder had moved from the alchemist's bench to the arsenal.",
+   "narrative": "The first recorded military use of the new mixture dates to 904, in the form of incendiary projectiles. At this stage the powder was a fire weapon more than an explosive. From at least the tenth century it armed fire arrows, and by 1083 the Song court was producing hundreds of thousands of them for its garrisons. Bombs and the first fire lances became prominent in the twelfth century. Gunpowder had moved from the alchemist's bench to the arsenal.",
    "date": {
     "year": 904,
     "end": {
@@ -3619,6 +2552,11 @@
     }
    },
    "entities": [
+    {
+     "name": "Tang dynasty",
+     "wikidata": "Q9683",
+     "role": "ruled China in 904"
+    },
     {
      "name": "Song China",
      "wikidata": "Q7462",
@@ -3691,9 +2629,9 @@
   },
   {
    "id": "wujing",
-   "title": "The first formula in print",
+   "title": "The Song military formula",
    "time": "1040 to 1044",
-   "narrative": "Between 1040 and 1044 the court official Zeng Gongliang wrote down the earliest surviving gunpowder formulas in the Wujing Zongyao, a military compendium of the Song. Its mixtures held at most half saltpeter, too little to explode, so they burned rather than burst. The book also mentions slow matches for flamethrowers and fireworks. Sources note it had little immediate effect on warfare: the wars against the Tanguts that century do not mention gunpowder.",
+   "narrative": "Between 1040 and 1044 the court official Zeng Gongliang wrote the Wujing Zongyao, a military compendium of the Song that holds the earliest chemical formula for gunpowder. Its mixtures held at most half saltpeter, too little to explode, so they burned rather than burst. The book also mentions slow matches for flamethrowers and fireworks. There is little evidence that it had any immediate effect on warfare: the chronicles of the wars against the Tanguts that century do not mention its use.",
    "date": {
     "year": 1040,
     "end": {
@@ -3718,7 +2656,7 @@
    "id": "dean",
    "title": "Fire lances at De'an",
    "time": "1132",
-   "narrative": "In 1132 Song defenders used fire lances, tubes that threw flame and sometimes pellets, at the siege of De'an against the Jin, the first recorded use of the type. In the Jin-Song wars both sides refined bombs and proto-guns. By the early thirteenth century the Jin had iron-cased bombs, by 1257 some lances fired wads of bullets, and by 1287 at the latest the hand cannon, with metal barrel, touch hole and powder chamber, was a true gun.",
+   "narrative": "In 1132 Song defenders used fire lances, an early ancestor of firearms, at the siege of De'an, the first recorded use of the type in battle. The siege was part of the Jin-Song wars, fought during the Jin invasion of Hubei and Shaanxi, and the Song used bombs and fire lances through those wars. Later projectiles were added to fire lances, and their barrels came to be made of metal. By the early thirteenth century the Jin had iron-cased bombs, by 1257 some lances fired wads of bullets, and by 1287 at the latest the hand cannon, with metal barrel, touch hole and powder chamber, was a true gun.",
    "date": {
     "year": 1132,
     "end": {
@@ -3751,9 +2689,9 @@
   },
   {
    "id": "mongol",
-   "title": "Mongols open the road west",
+   "title": "The Mongols and the road west",
    "time": "1241 to 1258",
-   "narrative": "The Mongols carried the new weapons across Eurasia, though how much is unclear. Some sources suggest gunpowder weapons at the battle of Mohi in 1241, but there is no clear route of transmission and Timothy May finds no concrete evidence of regular use beyond China. Knowledge reached the Islamic world between 1240 and 1280, and in 1258 the Delhi sultan staged a fireworks display for a Mongol envoy, as a show of strength after the sack of Baghdad.",
+   "narrative": "The Mongols are often pointed to as the likeliest carriers of gunpowder to Europe. Iqtidar Alam Khan holds that they introduced it in their invasion of Persia and Mesopotamia, Kenneth Warren Chase credits them with bringing it into Europe, and some accounts mention possible gunpowder weapons at the battle of Mohi in 1241. Yet there is no clear route of transmission, and Timothy May finds no concrete evidence that the Mongols used gunpowder weapons on a regular basis outside China. Muslims acquired the knowledge sometime between 1240 and 1280. According to the Tarikh-i Firishta, written in 1606-1607, the Delhi sultan Nasiruddin Mahmud greeted an envoy of the Mongol ruler Hulegu in 1258 with a dazzling pyrotechnics display, to show his strength and ward off any Mongol attempt like the siege of Baghdad.",
    "positions": {
     "g": {
      "at": [
@@ -4891,8 +3829,8 @@
   {
    "id": "rammah",
    "title": "Recipes in Syria and Egypt",
-   "time": "1240 to 1300",
-   "narrative": "In Syria the engineer Hasan al-Rammah set down 107 gunpowder recipes, 22 of them for rockets, calling saltpeter Chinese snow, a hint that his knowledge came from China. One scholar argues, from his citing of his father and forefathers, that powder was common in Syria and Egypt by about 1200. A claim that the Mamluks used the first cannon at Ain Jalut in 1260 is disputed, because later Arabic texts use the same word for powder and for naphtha. Fire lances were used between Muslims and Mongols in 1299 and 1303.",
+   "time": "1240 to 1303",
+   "narrative": "In Syria the engineer Hasan al-Rammah set down 107 gunpowder recipes, 22 of them for rockets, calling saltpeter Chinese snow, a hint that his knowledge came from China. Because al-Rammah credits his material to his father and forefathers, Ahmad Y. al-Hassan argues that powder had become prevalent in Syria and Egypt by the end of the twelfth century or the beginning of the thirteenth. Al-Hassan also claims that the Mamluks used the first cannon in history at Ain Jalut in 1260; other historians urge caution, because late medieval Arabic texts used the same word, naft, for gunpowder and for the older incendiary naphtha. Fire lances were used in battles between Muslims and Mongols in 1299 and 1303.",
    "positions": {
     "g": {
      "at": [
@@ -5179,7 +4117,7 @@
    "id": "bacon",
    "title": "Recipes reach Latin Europe",
    "time": "1267 to 1300",
-   "narrative": "The earliest Western descriptions are by Roger Bacon in 1267, and the oldest recipes in continental Europe appear under the name Marcus Graecus, between 1280 and 1300, in the Book of Fires. How the knowledge came is unknown: the Mongols are the usual suspects, yet the sources say no clear route is proven. The map shows only two reconstructed corridors, the steppe road towards Hungary and the Mediterranean towards Iberia.",
+   "narrative": "The earliest Western accounts of gunpowder are in Roger Bacon's Opus Majus and Opus Tertium of 1267, and the oldest written recipes in continental Europe appear under the name Marcus Graecus, between 1280 and 1300, in the Book of Fires. How the knowledge came is unknown: the Mongols are often pointed to as the likeliest carriers, but no clear route of transmission is known.",
    "positions": {
     "w": {
      "at": [
@@ -5206,8 +4144,16 @@
        34.5
       ],
       [
+       13.5,
+       35.6
+      ],
+      [
+       11.6,
+       37.35
+      ],
+      [
        8.0,
-       37.3
+       37.8
       ],
       [
        -2.0,
@@ -5299,76 +4245,84 @@
        34.5
       ],
       [
-       17.0324,
-       34.8165
+       17.1098,
+       34.7332
       ],
       [
-       16.0574,
-       35.1253
+       16.2146,
+       34.9599
       ],
       [
-       15.0751,
-       35.4262
+       15.3145,
+       35.18
       ],
       [
-       14.0855,
-       35.7191
+       14.4096,
+       35.3934
       ],
       [
-       13.0887,
-       36.0038
+       13.5,
+       35.6
       ],
       [
-       12.0848,
-       36.2802
+       12.8762,
+       36.1867
       ],
       [
-       11.0738,
-       36.5482
+       12.2429,
+       36.77
       ],
       [
-       10.056,
-       36.8076
+       11.6,
+       37.35
       ],
       [
-       9.0313,
-       37.0582
+       10.7042,
+       37.4727
+      ],
+      [
+       9.8054,
+       37.5887
+      ],
+      [
+       8.904,
+       37.6978
       ],
       [
        8.0,
-       37.3
+       37.8
       ],
       [
-       6.8786,
-       37.2417
+       6.8719,
+       37.6864
       ],
       [
-       5.7591,
-       37.1729
+       5.7473,
+       37.5621
       ],
       [
-       4.6417,
-       37.0935
+       4.6267,
+       37.4272
       ],
       [
-       3.5269,
-       37.0037
+       3.5102,
+       37.2818
       ],
       [
-       2.4148,
-       36.9035
+       2.3983,
+       37.1259
       ],
       [
-       1.3058,
-       36.7929
+       1.291,
+       36.9597
       ],
       [
-       0.2002,
-       36.6721
+       0.1887,
+       36.7832
       ],
       [
-       -0.9018,
-       36.5411
+       -0.9084,
+       36.5966
       ],
       [
        -2.0,
@@ -5398,7 +4352,7 @@
    "id": "japan",
    "title": "Bombs off Japan",
    "time": "1274 to 1281",
-   "narrative": "Explosive bombs have been found in a shipwreck off the shore of Japan dated to 1281, during the Mongol invasions of Japan. Together with the Yuan attack on Java a decade later, it shows gunpowder travelling by sea with Chinese armies. The wreck's exact position is not given in the sources used here, so the marker sits on the Hakata coast as an approximation.",
+   "narrative": "Explosive bombs have been found in a shipwreck off the shore of Japan dated to 1281, during the Mongol invasions of Japan. X-rays of the excavated shells show that they held gunpowder and were packed with scrap iron. The invasions are an early example of gunpowder warfare outside China.",
    "positions": {
     "g": {
      "state": "hidden"
@@ -5440,7 +4394,7 @@
    "id": "java",
    "title": "Cannon to Java",
    "time": "1293",
-   "narrative": "In 1293 a Yuan army under Ike Mese sailed to invade Java, and the History of Yuan records cannon used against the forces of Daha. It is the earliest recorded arrival of the weapon in Maritime Southeast Asia, a landing that helped shape the rise of Majapahit. Later, in 1352, the Ayutthaya kingdom used cannon in its invasion of the Khmer Empire, and within a decade large stores of powder were found in Khmer lands.",
+   "narrative": "In 1293 a Yuan army under Ike Mese sailed to invade Java, and the History of Yuan records cannon used against the forces of Daha. Cannon were thus introduced to Majapahit, the new Javanese state under Raden Wijaya that first allied with the Yuan and then turned on them; the invasion ended in Yuan failure. Later, in 1352, the Ayutthaya kingdom used cannon in its invasion of the Khmer Empire, and within a decade large stores of powder were found in Khmer lands.",
    "positions": {
     "s": {
      "at": [
@@ -5463,12 +4417,24 @@
        20.0
       ],
       [
-       110.0,
-       10.0
+       111.5,
+       18.0
       ],
       [
-       108.0,
-       3.0
+       109.8,
+       15.5
+      ],
+      [
+       109.8,
+       12.5
+      ],
+      [
+       108.8,
+       9.5
+      ],
+      [
+       107.2,
+       4.0
       ],
       [
        110.0,
@@ -5549,124 +4515,136 @@
        20.0
       ],
       [
-       114.5968,
-       19.2351
+       114.2932,
+       19.6053
       ],
       [
-       114.1974,
-       18.4693
+       113.5899,
+       19.2079
       ],
       [
-       113.8015,
-       17.7027
+       112.8899,
+       18.8079
       ],
       [
-       113.409,
-       16.9353
+       112.1933,
+       18.4052
       ],
       [
-       113.0197,
-       16.1672
+       111.5,
+       18.0
       ],
       [
-       112.6334,
-       15.3983
+       111.0708,
+       17.3763
       ],
       [
-       112.25,
-       14.6288
+       110.6444,
+       16.7517
       ],
       [
-       111.8692,
-       13.8587
+       110.2209,
+       16.1263
       ],
       [
-       111.491,
-       13.088
+       109.8,
+       15.5
       ],
       [
-       111.1151,
-       12.3167
+       109.8,
+       14.75
       ],
       [
-       110.7414,
-       11.5449
+       109.8,
+       14.0
       ],
       [
-       110.3697,
-       10.7727
+       109.8,
+       13.25
       ],
       [
-       110.0,
-       10.0
+       109.8,
+       12.5
       ],
       [
-       109.7746,
-       9.2227
+       109.548,
+       11.7503
       ],
       [
-       109.5502,
-       8.4452
+       109.2975,
+       11.0004
       ],
       [
-       109.3268,
-       7.6676
+       109.0481,
+       10.2503
       ],
       [
-       109.1041,
-       6.8899
+       108.8,
+       9.5
       ],
       [
-       108.8821,
-       6.1121
+       108.569,
+       8.7146
       ],
       [
-       108.6609,
-       5.3342
+       108.3389,
+       7.9291
       ],
       [
-       108.4401,
-       4.5562
+       108.1097,
+       7.1435
       ],
       [
-       108.2199,
-       3.7781
+       107.8813,
+       6.3578
       ],
       [
-       108.0,
-       3.0
+       107.6537,
+       5.5719
       ],
       [
-       108.2223,
-       2.1667
+       107.4266,
+       4.786
       ],
       [
-       108.4444,
-       1.3333
+       107.2,
+       4.0
       ],
       [
-       108.6663,
-       0.5
+       107.4806,
+       3.1501
       ],
       [
-       108.8882,
-       -0.3334
+       107.7607,
+       2.3001
       ],
       [
-       109.1101,
-       -1.1668
+       108.0405,
+       1.4501
       ],
       [
-       109.3321,
-       -2.0002
+       108.3201,
+       0.6
       ],
       [
-       109.5544,
-       -2.8335
+       108.5995,
+       -0.2501
       ],
       [
-       109.777,
-       -3.6668
+       108.8791,
+       -1.1002
+      ],
+      [
+       109.1588,
+       -1.9502
+      ],
+      [
+       109.4387,
+       -2.8002
+      ],
+      [
+       109.7191,
+       -3.6501
       ],
       [
        110.0,
@@ -5751,7 +4729,7 @@
    "id": "algeciras",
    "title": "Cannon at Algeciras",
    "time": "1342 to 1346",
-   "narrative": "The Mamluks certainly used cannon by 1342. At Algeciras in 1343 the Moors are credited with firing them in the siege that Alfonso XI of Castile pressed from August 1342 to March 1344, one of the first European engagements to see powder used. In England powder was being made at the Tower of London by 1346. Within a few decades the weapon had been adopted in the courts and arsenals across Latin Europe.",
+   "narrative": "According to Paul E. J. Hammer, the Mamluks certainly used cannon by 1342. According to J. Lavin, the Moors used cannon at Algeciras in 1343, in the siege that Alfonso XI of Castile pressed from August 1342 to March 1344, one of the first military engagements in Europe where gunpowder was used. In England powder was being made at the Tower of London in 1346. In late fourteenth-century Europe powder was improved by corning, drying it into small clumps to improve its combustion and consistency.",
    "positions": {
     "s": {
      "state": "hidden"
@@ -5830,48 +4808,52 @@
      "active": true,
      "area": [
       [
-       29.8943,
-       41.5599
+       -4.7531,
+       35.439
       ],
       [
-       30.1138,
-       40.9107
+       -5.3251,
+       35.2377
       ],
       [
-       29.6797,
-       40.3305
+       -6.116,
+       35.4062
       ],
       [
-       28.8413,
-       40.1371
+       -6.4908,
+       35.8091
       ],
       [
-       28.2191,
-       40.3195
+       -6.5374,
+       36.315
       ],
       [
-       -0.4757,
-       50.6512
+       -1.4722,
+       51.7442
       ],
       [
-       -1.336,
-       51.0809
+       -1.0101,
+       52.1981
       ],
       [
-       -1.465,
-       51.7647
+       0.095,
+       52.4004
       ],
       [
-       -0.9994,
-       52.201
+       21.4305,
+       48.8045
       ],
       [
-       0.0856,
-       52.3958
+       22.1639,
+       48.312
       ],
       [
-       21.6963,
-       48.7111
+       22.1402,
+       47.6223
+      ],
+      [
+       21.3969,
+       47.1459
       ]
      ]
     }
@@ -5880,8 +4862,8 @@
   {
    "id": "india",
    "title": "Guns in the Indian courts",
-   "time": "1366 to 1473",
-   "narrative": "Firearms called top-o-tufak existed in several Muslim kingdoms of India by 1366, and in 1473 Sultan Muhammad Shah Bahmani used gunpowder at the siege of Belgaum. Sources say the Mongol raids on India helped bring the technology, as converted Mongol soldiers stayed in the north. Bronze guns were later dug up at Calicut, dated to 1504, and Gujarat, Bengal and Malwa became suppliers of saltpeter to Europe.",
+   "time": "1366 to 1504",
+   "narrative": "Gunpowder weapons reached India through the Mongol invasions: after Alauddin Khalji of the Delhi Sultanate defeated the Mongols, some of their soldiers converted to Islam and stayed in northern India. Firearms called top-o-tufak existed in many Muslim kingdoms of India by as early as 1366, and from then on gunpowder warfare was widespread there, as at the siege of Belgaum by Sultan Muhammad Shah Bahmani in 1473. In 1504 bronze guns were recovered from Calicut, the former capital of the Zamorins. Later, in the seventeenth century, Gujarat supplied Europe with saltpeter, and Bengal and Malwa also produced it.",
    "positions": {
     "i": {
      "at": [
@@ -5896,16 +4878,16 @@
      "type": "spread",
      "path": [
       [
-       44.387,
-       33.306
-      ],
-      [
        66.96,
        39.65
       ],
       [
        69.2,
        34.5
+      ],
+      [
+       71.1,
+       34.1
       ],
       [
        77.22,
@@ -5934,6 +4916,11 @@
      "name": "Delhi Sultanate",
      "wikidata": "Q229411",
      "show": true
+    },
+    {
+     "name": "Bahmani Sultanate",
+     "wikidata": "Q374521",
+     "role": "besieged Belgaum in 1473"
     }
    ],
    "features": {
@@ -6184,7 +5171,7 @@
    "id": "const",
    "title": "Walls broken by cannon",
    "time": "1453",
-   "narrative": "In 1453 Ottoman cannon and bombards fired stone balls of up to 500 kilograms over 1.5 kilometres and breached the Theodosian walls of Constantinople, which had stood for 800 years. The city fell on 29 May after a 53 day siege. Muskets had appeared in the Ottoman army by 1465, and state-controlled powder works in Anatolia, supplying nitre, sulphur and oak charcoal, supported its expansion over the next centuries.",
+   "narrative": "For the siege of Constantinople in 1453, Mehmed II had an artillery train of 70 large pieces dragged from his headquarters at Edirne, in addition to bombards cast on the spot. His cannon repeatedly fired cannonballs weighing 500 kilograms over 1.5 kilometres and opened gaps in the Theodosian walls, which had protected the city for 800 years. The city fell on 29 May after a 53-day siege. The musket appeared in the Ottoman Empire by 1465, and state-controlled powder making, with supply chains for nitre, sulphur and high-quality oak charcoal from Anatolia, contributed significantly to Ottoman expansion between the fifteenth and eighteenth centuries.",
    "positions": {
     "i": {
      "state": "hidden"
@@ -6202,12 +5189,8 @@
      "type": "spread",
      "path": [
       [
-       36.31,
-       33.513
-      ],
-      [
-       36.0,
-       37.0
+       26.5736,
+       41.673
       ],
       [
        28.935,
@@ -6252,6 +5235,9 @@
      "active": true,
      "state": "captured",
      "by": "ott"
+    },
+    "edirne": {
+     "active": true
     }
    }
   },
@@ -6259,40 +5245,18 @@
    "id": "diu",
    "title": "Ottoman firepower at Diu",
    "time": "1531",
-   "narrative": "In 1531 a combined Ottoman and Gujarati force held Diu against the Portuguese, partly through the guns deployed by the Ottoman expert Mustafa Bayram. Wikipedia credits the Ottoman admiral Seydi Ali Reis with bringing the earliest matchlocks to India, though he was wrecked there only later, in the 1550s. Victory was short, as the Portuguese sacked other Gujarati ports, but the siege showed three gunpowder cultures meeting on an Indian coast.",
+   "narrative": "In 1531 a combined Ottoman and Gujarati force defeated a Portuguese attempt to take Diu, a victory owed partly to Ottoman firepower deployed by Mustafa Bayram, an Ottoman expert. The Ottomans used early matchlock weapons against the Portuguese in the siege. The victory was short-lived: Diu was blockaded, and the Portuguese armada turned on more exposed Gujarati towns, sacking Ghogha, Surat, Bassein and many others.",
    "positions": {
     "o": {
+     "state": "hidden"
+    },
+    "d": {
      "at": [
       70.984,
       20.715
      ]
     }
    },
-   "moves": [
-    {
-     "unit": "o",
-     "type": "sail",
-     "path": [
-      [
-       28.935,
-       41.03
-      ],
-      [
-       45.0,
-       12.0
-      ],
-      [
-       60.0,
-       17.0
-      ],
-      [
-       70.984,
-       20.715
-      ]
-     ],
-     "conjectural": true
-    }
-   ],
    "date": {
     "year": 1531
    },
@@ -6314,6 +5278,11 @@
      "show": true
     },
     {
+     "name": "Gujarat Sultanate",
+     "wikidata": "Q507796",
+     "role": "Ottoman ally at Diu"
+    },
+    {
      "name": "Portuguese Empire",
      "wikidata": "Q200464",
      "show": true
@@ -6330,7 +5299,7 @@
    "id": "tanegashima",
    "title": "Matchlocks reach Japan",
    "time": "1543",
-   "narrative": "In 1543 Portuguese traders brought the matchlock arquebus to Japan, where it was called tanegashima after the island where it arrived. Samurai and foot soldiers adopted it, and within a few years it changed how wars were fought, though the bow kept its value for its rate of fire and its ability to work in rain. The voyage is reconstructed by the map; the sources give only the outcome. Japan thus completed a circuit: gunpowder returned to the east as a western gun.",
+   "narrative": "In 1543 a Chinese junk with two Portuguese adventurers aboard was driven by a storm to anchor at the Japanese island of Tanegashima. The island's lord, Tanegashima Tokitaka, bought two of their matchlock muskets and set a swordsmith to copy them, and the gun took the island's name. It seems to have been based on snap matchlocks made in the armory of Goa, in Portuguese India. Samurai and their ashigaru foot soldiers adopted it, and within a few years it changed how wars were fought in Japan, though it could not completely replace the bow, which kept the edge in rate of fire and in rain.",
    "positions": {
     "p": {
      "at": [
@@ -6345,60 +5314,8 @@
      "type": "sail",
      "path": [
       [
-       -9.139,
-       38.722
-      ],
-      [
-       -14.0,
-       30.0
-      ],
-      [
-       -20.0,
-       10.0
-      ],
-      [
-       -10.0,
-       -25.0
-      ],
-      [
-       20.0,
-       -36.0
-      ],
-      [
-       41.0,
-       -19.0
-      ],
-      [
-       55.0,
-       -5.0
-      ],
-      [
-       73.8,
-       15.5
-      ],
-      [
-       80.0,
-       5.0
-      ],
-      [
-       98.0,
-       5.0
-      ],
-      [
-       102.25,
-       2.19
-      ],
-      [
-       108.0,
-       9.0
-      ],
-      [
-       115.0,
-       17.0
-      ],
-      [
-       124.0,
-       27.0
+       131.2,
+       29.4
       ],
       [
        130.996,
@@ -6413,8 +5330,8 @@
    },
    "camera": {
     "center": [
-     110.0,
-     20.0
+     102.0,
+     22.0
     ],
     "zoom": 2.8
    },
@@ -6430,1124 +5347,19 @@
     }
    ],
    "features": {
-    "voyage": {
-     "active": true,
-     "line": [
-      [
-       -9.139,
-       38.722
-      ],
-      [
-       -9.6259,
-       37.9376
-      ],
-      [
-       -10.1026,
-       37.1513
-      ],
-      [
-       -10.5694,
-       36.3631
-      ],
-      [
-       -11.0268,
-       35.5731
-      ],
-      [
-       -11.4753,
-       34.7814
-      ],
-      [
-       -11.9152,
-       33.9881
-      ],
-      [
-       -12.347,
-       33.1933
-      ],
-      [
-       -12.7711,
-       32.397
-      ],
-      [
-       -13.1877,
-       31.5993
-      ],
-      [
-       -13.5972,
-       30.8003
-      ],
-      [
-       -14.0,
-       30.0
-      ],
-      [
-       -14.2877,
-       29.1716
-      ],
-      [
-       -14.5708,
-       28.3426
-      ],
-      [
-       -14.8495,
-       27.513
-      ],
-      [
-       -15.124,
-       26.6829
-      ],
-      [
-       -15.3946,
-       25.8522
-      ],
-      [
-       -15.6614,
-       25.0211
-      ],
-      [
-       -15.9246,
-       24.1895
-      ],
-      [
-       -16.1843,
-       23.3574
-      ],
-      [
-       -16.4409,
-       22.5249
-      ],
-      [
-       -16.6944,
-       21.6921
-      ],
-      [
-       -16.9449,
-       20.8588
-      ],
-      [
-       -17.1927,
-       20.0252
-      ],
-      [
-       -17.4379,
-       19.1912
-      ],
-      [
-       -17.6806,
-       18.3569
-      ],
-      [
-       -17.921,
-       17.5223
-      ],
-      [
-       -18.1591,
-       16.6874
-      ],
-      [
-       -18.3952,
-       15.8523
-      ],
-      [
-       -18.6294,
-       15.0169
-      ],
-      [
-       -18.8617,
-       14.1812
-      ],
-      [
-       -19.0923,
-       13.3454
-      ],
-      [
-       -19.3213,
-       12.5093
-      ],
-      [
-       -19.5489,
-       11.673
-      ],
-      [
-       -19.7751,
-       10.8366
-      ],
-      [
-       -20.0,
-       10.0
-      ],
-      [
-       -19.7616,
-       9.1456
-      ],
-      [
-       -19.5243,
-       8.291
-      ],
-      [
-       -19.2881,
-       7.4363
-      ],
-      [
-       -19.0527,
-       6.5815
-      ],
-      [
-       -18.8182,
-       5.7266
-      ],
-      [
-       -18.5844,
-       4.8715
-      ],
-      [
-       -18.3512,
-       4.0164
-      ],
-      [
-       -18.1185,
-       3.1613
-      ],
-      [
-       -17.8861,
-       2.306
-      ],
-      [
-       -17.6541,
-       1.4508
-      ],
-      [
-       -17.4222,
-       0.5955
-      ],
-      [
-       -17.1903,
-       -0.2598
-      ],
-      [
-       -16.9585,
-       -1.1151
-      ],
-      [
-       -16.7265,
-       -1.9704
-      ],
-      [
-       -16.4943,
-       -2.8256
-      ],
-      [
-       -16.2617,
-       -3.6808
-      ],
-      [
-       -16.0287,
-       -4.536
-      ],
-      [
-       -15.7951,
-       -5.391
-      ],
-      [
-       -15.5609,
-       -6.246
-      ],
-      [
-       -15.3259,
-       -7.1009
-      ],
-      [
-       -15.09,
-       -7.9556
-      ],
-      [
-       -14.8532,
-       -8.8102
-      ],
-      [
-       -14.6152,
-       -9.6647
-      ],
-      [
-       -14.3761,
-       -10.519
-      ],
-      [
-       -14.1356,
-       -11.3731
-      ],
-      [
-       -13.8936,
-       -12.2271
-      ],
-      [
-       -13.6501,
-       -13.0808
-      ],
-      [
-       -13.4049,
-       -13.9343
-      ],
-      [
-       -13.1579,
-       -14.7875
-      ],
-      [
-       -12.9089,
-       -15.6405
-      ],
-      [
-       -12.6579,
-       -16.4932
-      ],
-      [
-       -12.4046,
-       -17.3456
-      ],
-      [
-       -12.149,
-       -18.1976
-      ],
-      [
-       -11.8908,
-       -19.0493
-      ],
-      [
-       -11.63,
-       -19.9007
-      ],
-      [
-       -11.3664,
-       -20.7517
-      ],
-      [
-       -11.0998,
-       -21.6023
-      ],
-      [
-       -10.83,
-       -22.4524
-      ],
-      [
-       -10.5569,
-       -23.3021
-      ],
-      [
-       -10.2803,
-       -24.1513
-      ],
-      [
-       -10.0,
-       -25.0
-      ],
-      [
-       -9.1653,
-       -25.4386
-      ],
-      [
-       -8.3245,
-       -25.8725
-      ],
-      [
-       -7.4775,
-       -26.3014
-      ],
-      [
-       -6.6243,
-       -26.7254
-      ],
-      [
-       -5.7647,
-       -27.1442
-      ],
-      [
-       -4.8987,
-       -27.5577
-      ],
-      [
-       -4.0263,
-       -27.9659
-      ],
-      [
-       -3.1472,
-       -28.3685
-      ],
-      [
-       -2.2615,
-       -28.7654
-      ],
-      [
-       -1.369,
-       -29.1565
-      ],
-      [
-       -0.4698,
-       -29.5416
-      ],
-      [
-       0.4362,
-       -29.9206
-      ],
-      [
-       1.3491,
-       -30.2934
-      ],
-      [
-       2.2689,
-       -30.6598
-      ],
-      [
-       3.1956,
-       -31.0197
-      ],
-      [
-       4.1293,
-       -31.3729
-      ],
-      [
-       5.07,
-       -31.7193
-      ],
-      [
-       6.0176,
-       -32.0587
-      ],
-      [
-       6.9723,
-       -32.3911
-      ],
-      [
-       7.9339,
-       -32.7162
-      ],
-      [
-       8.9025,
-       -33.0339
-      ],
-      [
-       9.878,
-       -33.344
-      ],
-      [
-       10.8604,
-       -33.6465
-      ],
-      [
-       11.8496,
-       -33.9412
-      ],
-      [
-       12.8456,
-       -34.2279
-      ],
-      [
-       13.8483,
-       -34.5064
-      ],
-      [
-       14.8576,
-       -34.7768
-      ],
-      [
-       15.8735,
-       -35.0387
-      ],
-      [
-       16.8958,
-       -35.2922
-      ],
-      [
-       17.9244,
-       -35.5369
-      ],
-      [
-       18.9592,
-       -35.7729
-      ],
-      [
-       20.0,
-       -36.0
-      ],
-      [
-       20.8791,
-       -35.4569
-      ],
-      [
-       21.7463,
-       -34.9076
-      ],
-      [
-       22.602,
-       -34.3521
-      ],
-      [
-       23.4463,
-       -33.7908
-      ],
-      [
-       24.2796,
-       -33.2238
-      ],
-      [
-       25.1021,
-       -32.6514
-      ],
-      [
-       25.914,
-       -32.0736
-      ],
-      [
-       26.7158,
-       -31.4907
-      ],
-      [
-       27.5075,
-       -30.9029
-      ],
-      [
-       28.2896,
-       -30.3104
-      ],
-      [
-       29.0622,
-       -29.7132
-      ],
-      [
-       29.8257,
-       -29.1116
-      ],
-      [
-       30.5802,
-       -28.5057
-      ],
-      [
-       31.3261,
-       -27.8957
-      ],
-      [
-       32.0636,
-       -27.2818
-      ],
-      [
-       32.793,
-       -26.664
-      ],
-      [
-       33.5145,
-       -26.0425
-      ],
-      [
-       34.2284,
-       -25.4175
-      ],
-      [
-       34.9348,
-       -24.7891
-      ],
-      [
-       35.6342,
-       -24.1574
-      ],
-      [
-       36.3266,
-       -23.5225
-      ],
-      [
-       37.0124,
-       -22.8846
-      ],
-      [
-       37.6918,
-       -22.2438
-      ],
-      [
-       38.3649,
-       -21.6002
-      ],
-      [
-       39.0321,
-       -20.9539
-      ],
-      [
-       39.6935,
-       -20.305
-      ],
-      [
-       40.3494,
-       -19.6537
-      ],
-      [
-       41.0,
-       -19.0
-      ],
-      [
-       41.6744,
-       -18.3819
-      ],
-      [
-       42.344,
-       -17.7615
-      ],
-      [
-       43.0089,
-       -17.1388
-      ],
-      [
-       43.6694,
-       -16.5139
-      ],
-      [
-       44.3256,
-       -15.887
-      ],
-      [
-       44.9778,
-       -15.2581
-      ],
-      [
-       45.626,
-       -14.6274
-      ],
-      [
-       46.2706,
-       -13.9948
-      ],
-      [
-       46.9116,
-       -13.3606
-      ],
-      [
-       47.5492,
-       -12.7248
-      ],
-      [
-       48.1836,
-       -12.0874
-      ],
-      [
-       48.815,
-       -11.4486
-      ],
-      [
-       49.4436,
-       -10.8085
-      ],
-      [
-       50.0695,
-       -10.1671
-      ],
-      [
-       50.6928,
-       -9.5245
-      ],
-      [
-       51.3139,
-       -8.8808
-      ],
-      [
-       51.9327,
-       -8.2361
-      ],
-      [
-       52.5495,
-       -7.5905
-      ],
-      [
-       53.1645,
-       -6.944
-      ],
-      [
-       53.7778,
-       -6.2967
-      ],
-      [
-       54.3896,
-       -5.6487
-      ],
-      [
-       55.0,
-       -5.0
-      ],
-      [
-       55.5986,
-       -4.3352
-      ],
-      [
-       56.1962,
-       -3.6699
-      ],
-      [
-       56.7929,
-       -3.0042
-      ],
-      [
-       57.3889,
-       -2.3382
-      ],
-      [
-       57.9843,
-       -1.6719
-      ],
-      [
-       58.5793,
-       -1.0055
-      ],
-      [
-       59.174,
-       -0.3389
-      ],
-      [
-       59.7687,
-       0.3277
-      ],
-      [
-       60.3634,
-       0.9942
-      ],
-      [
-       60.9584,
-       1.6607
-      ],
-      [
-       61.5538,
-       2.327
-      ],
-      [
-       62.1498,
-       2.993
-      ],
-      [
-       62.7465,
-       3.6587
-      ],
-      [
-       63.344,
-       4.324
-      ],
-      [
-       63.9426,
-       4.9888
-      ],
-      [
-       64.5425,
-       5.6531
-      ],
-      [
-       65.1437,
-       6.3168
-      ],
-      [
-       65.7464,
-       6.9797
-      ],
-      [
-       66.3509,
-       7.642
-      ],
-      [
-       66.9572,
-       8.3033
-      ],
-      [
-       67.5656,
-       8.9638
-      ],
-      [
-       68.1762,
-       9.6232
-      ],
-      [
-       68.7892,
-       10.2816
-      ],
-      [
-       69.4047,
-       10.9388
-      ],
-      [
-       70.023,
-       11.5948
-      ],
-      [
-       70.6442,
-       12.2495
-      ],
-      [
-       71.2684,
-       12.9027
-      ],
-      [
-       71.896,
-       13.5545
-      ],
-      [
-       72.527,
-       14.2047
-      ],
-      [
-       73.1616,
-       14.8532
-      ],
-      [
-       73.8,
-       15.5
-      ],
-      [
-       74.2587,
-       14.7545
-      ],
-      [
-       74.7143,
-       14.0082
-      ],
-      [
-       75.167,
-       13.261
-      ],
-      [
-       75.6169,
-       12.513
-      ],
-      [
-       76.0641,
-       11.7642
-      ],
-      [
-       76.509,
-       11.0148
-      ],
-      [
-       76.9516,
-       10.2647
-      ],
-      [
-       77.392,
-       9.514
-      ],
-      [
-       77.8306,
-       8.7628
-      ],
-      [
-       78.2674,
-       8.0111
-      ],
-      [
-       78.7026,
-       7.2589
-      ],
-      [
-       79.1363,
-       6.5063
-      ],
-      [
-       79.5687,
-       5.7533
-      ],
-      [
-       80.0,
-       5.0
-      ],
-      [
-       80.8999,
-       5.0118
-      ],
-      [
-       81.7998,
-       5.0223
-      ],
-      [
-       82.6998,
-       5.0316
-      ],
-      [
-       83.5998,
-       5.0397
-      ],
-      [
-       84.4998,
-       5.0465
-      ],
-      [
-       85.3998,
-       5.0521
-      ],
-      [
-       86.2998,
-       5.0564
-      ],
-      [
-       87.1999,
-       5.0595
-      ],
-      [
-       88.0999,
-       5.0614
-      ],
-      [
-       89.0,
-       5.062
-      ],
-      [
-       89.9001,
-       5.0614
-      ],
-      [
-       90.8001,
-       5.0595
-      ],
-      [
-       91.7002,
-       5.0564
-      ],
-      [
-       92.6002,
-       5.0521
-      ],
-      [
-       93.5002,
-       5.0465
-      ],
-      [
-       94.4002,
-       5.0397
-      ],
-      [
-       95.3002,
-       5.0316
-      ],
-      [
-       96.2002,
-       5.0223
-      ],
-      [
-       97.1001,
-       5.0118
-      ],
-      [
-       98.0,
-       5.0
-      ],
-      [
-       98.7103,
-       4.5332
-      ],
-      [
-       99.4197,
-       4.0656
-      ],
-      [
-       100.1283,
-       3.5975
-      ],
-      [
-       100.8361,
-       3.1288
-      ],
-      [
-       101.5433,
-       2.6596
-      ],
-      [
-       102.25,
-       2.19
-      ],
-      [
-       102.82,
-       2.8731
-      ],
-      [
-       103.3906,
-       3.5559
-      ],
-      [
-       103.9621,
-       4.2384
-      ],
-      [
-       104.5346,
-       4.9204
-      ],
-      [
-       105.1082,
-       5.602
-      ],
-      [
-       105.6832,
-       6.283
-      ],
-      [
-       106.2597,
-       6.9634
-      ],
-      [
-       106.8379,
-       7.643
-      ],
-      [
-       107.418,
-       8.3219
-      ],
-      [
-       108.0,
-       9.0
-      ],
-      [
-       108.5676,
-       9.6732
-      ],
-      [
-       109.1376,
-       10.3454
-      ],
-      [
-       109.7099,
-       11.0166
-      ],
-      [
-       110.2849,
-       11.6867
-      ],
-      [
-       110.8627,
-       12.3557
-      ],
-      [
-       111.4434,
-       13.0235
-      ],
-      [
-       112.0273,
-       13.6899
-      ],
-      [
-       112.6145,
-       14.355
-      ],
-      [
-       113.2052,
-       15.0186
-      ],
-      [
-       113.7995,
-       15.6807
-      ],
-      [
-       114.3977,
-       16.3412
-      ],
-      [
-       115.0,
-       17.0
-      ],
-      [
-       115.5636,
-       17.6806
-      ],
-      [
-       116.1315,
-       18.3596
-      ],
-      [
-       116.7039,
-       19.0369
-      ],
-      [
-       117.281,
-       19.7124
-      ],
-      [
-       117.8629,
-       20.386
-      ],
-      [
-       118.45,
-       21.0577
-      ],
-      [
-       119.0424,
-       21.7274
-      ],
-      [
-       119.6403,
-       22.3949
-      ],
-      [
-       120.2439,
-       23.0603
-      ],
-      [
-       120.8536,
-       23.7233
-      ],
-      [
-       121.4695,
-       24.3838
-      ],
-      [
-       122.0918,
-       25.0419
-      ],
-      [
-       122.7208,
-       25.6974
-      ],
-      [
-       123.3568,
-       26.3501
-      ],
-      [
-       124.0,
-       27.0
-      ],
-      [
-       124.8485,
-       27.4682
-      ],
-      [
-       125.7042,
-       27.9312
-      ],
-      [
-       126.5672,
-       28.3889
-      ],
-      [
-       127.4376,
-       28.8411
-      ],
-      [
-       128.3156,
-       29.2877
-      ],
-      [
-       129.2013,
-       29.7285
-      ],
-      [
-       130.0947,
-       30.1633
-      ],
-      [
-       130.996,
-       30.592
-      ]
-     ]
-    },
     "tanega": {
      "active": true
     },
-    "lisbon": {
+    "goa": {
      "active": true
     }
    }
   },
   {
    "id": "end",
-   "title": "Printed knowledge",
+   "title": "No single centre",
    "time": "1544 to 1550",
-   "narrative": "By the mid-sixteenth century the technology had no single centre. Vannoccio Biringuccio's De la pirotechnia, published in 1540 after his death, broke the guild tradition of secrecy by setting out in the vernacular what he knew of powder and casting. Powder works and arsenals stood from Anatolia to England and from Gujarat to Japan. What began as an alchemical accident had become the common tool of states across the old world.",
+   "narrative": "By the mid-sixteenth century the technology had no single centre. In Italy, Vannoccio Biringuccio's De la pirotechnia, published after his death in 1540, had broken with his guild's tradition of secrecy by setting down in the vernacular everything he knew. In Japan, Oda Nobunaga ordered 500 guns for his armies in 1549, when other daimyo still doubted the worth of firearms over older weapons. What had probably begun as an alchemical accident had become a weapon of war across Eurasia.",
    "date": {
     "year": 1544,
     "end": {

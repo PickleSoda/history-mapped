@@ -25,9 +25,9 @@
   ],
   "zoom": 4.4
  },
- "intro": "Henry Morgan was a Welsh-born privateer who worked from English Jamaica after its capture in 1655. His early career is poorly documented. From 1668 he led a run of attacks on Spanish towns: Puerto del Principe in Cuba, Portobelo, Maracaibo and Gibraltar on Lake Maracaibo, and finally Panama in 1671, reached by a river and jungle march from the Caribbean. Each one went beyond the letter of marque he held, yet in London he was treated as a hero. The Treaty of Madrid, signed while he was at sea in 1670, turned his greatest success into a diplomatic embarrassment, and ended with his arrest, his knighthood and his return to Jamaica as deputy governor.",
- "outcome": "Morgan grew wealthy, was knighted in 1674 and sailed back to Jamaica as deputy governor; his Panama raid helped end the Spanish-English privateering era in the region.",
- "uncertainty": "Morgan's origins and his role before 1668 are unclear; sources differ on 1666 (second to Mansvelt or militia leader). All sea routes, the Chagres-Panama march line, the Gibraltar position, the lake mouth and the regions around the sacked towns are reconstructed; the fort San Carlos de la Barra point is approximate. Exquemelin's atrocity claims at Portobelo are disputed, and the Panama treasure value varies by source. The 1672 voyage to London is not drawn.",
+ "intro": "Henry Morgan was a Welsh-born privateer who worked from English Jamaica after its capture in 1655. His early career is poorly documented. From 1668 he led a run of attacks on Spanish towns: Puerto del Principe in Cuba, Portobelo, Maracaibo and Gibraltar on Lake Maracaibo, and finally Panama in 1671, reached by a river and jungle march from the Caribbean. His letter of marque allowed attacks on Spanish ships at sea, not on land, and the raids on Portobelo and Maracaibo went beyond his commission; yet in Britain he was widely seen as a national hero. News of the Treaty of Madrid, agreed between England and Spain in July 1670, did not reach the Caribbean in time to stop the attack on Panama; the crisis that followed led to his arrest, but he was later knighted and returned to Jamaica as deputy governor.",
+ "outcome": "With his prize money and plunder Morgan bought three large sugar plantations in Jamaica. Arrested in 1672 to appease Spain but never charged, he was knighted in November 1674 and returned to Jamaica as lieutenant governor.",
+ "uncertainty": "Morgan's origins and how he reached the Caribbean are unclear. Accounts place his service under Myngs in the late 1650s or the early 1660s, and the Santiago de Cuba raid in 1663 or in 1662 (Campeche fell in February 1663). For 1666, H. R. Allen makes Morgan second-in-command to Edward Mansvelt, while Jan Rogoziński and Stephan Talty have him overseeing the Port Royal militia. Exquemelin's atrocity claims at Portobelo are disputed; there is evidence of torture at Gibraltar, but Stephen Snelders notes that Spanish reports mention none at Portobelo or Gibraltar, while reliable reports place it at Panama. In one account of the 1 May 1669 fight the fire ship set the flagship Magdalen ablaze, the Soledad was taken and a third ship sunk; in another the fire ship burned the San Luis, the Magdalena was destroyed and the Soledad surrendered. Spanish losses at Panama are given as 400 to 500 men; Morgan's report gave 400 casualties, and the attack is also said to have cost thousands of lives. In one account the captain of artillery fired the gunpowder the governor had placed in Panama; in another either Morgan's men or the Captain General started the fire, though the contemporary words of the viceroy and of Morgan point to the inhabitants. Talty puts the Panama takings at 140,000 to 400,000 pesos. All sea routes, the Cuban landing, the Chagres-Panama march line and the regions around the sacked towns are reconstructed.",
  "legend": [
   {
    "swatch": "#1d4ed8",
@@ -44,6 +44,31 @@
   {
    "title": "Henry Morgan — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Henry_Morgan",
+   "kind": "web"
+  },
+  {
+   "title": "Treaty of Madrid (1670) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Madrid_(1670)",
+   "kind": "web"
+  },
+  {
+   "title": "Christopher Myngs — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Christopher_Myngs",
+   "kind": "web"
+  },
+  {
+   "title": "Maracaibo — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Maracaibo",
+   "kind": "web"
+  },
+  {
+   "title": "Chagres and Fort San Lorenzo — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chagres_and_Fort_San_Lorenzo",
+   "kind": "web"
+  },
+  {
+   "title": "Panamá Viejo — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Panamá_Viejo",
    "kind": "web"
   }
  ],
@@ -196,8 +221,8 @@
    "kind": "town",
    "label": "Gibraltar",
    "at": [
-    -71.12,
-    9.2
+    -71.134,
+    9.272
    ],
    "active": false,
    "entity": {
@@ -256,32 +281,64 @@
      17.9375
     ],
     [
-     -77.0697,
-     18.5689
+     -76.85,
+     17.75
     ],
     [
      -77.3,
-     19.2
+     17.55
     ],
     [
-     -77.5736,
-     19.9752
+     -77.949,
+     17.8261
+    ],
+    [
+     -78.6,
+     18.1
+    ],
+    [
+     -78.4507,
+     18.8501
+    ],
+    [
+     -78.3,
+     19.6
+    ],
+    [
+     -78.0,
+     20.3
     ],
     [
      -77.85,
      20.75
     ],
     [
-     -77.8249,
-     19.875
+     -78.0,
+     20.3
     ],
     [
-     -77.8,
-     19.0
+     -78.3,
+     19.6
     ],
     [
-     -77.319,
-     18.4694
+     -78.4507,
+     18.8501
+    ],
+    [
+     -78.6,
+     18.1
+    ],
+    [
+     -77.949,
+     17.8261
+    ],
+    [
+     -77.3,
+     17.55
+    ],
+    [
+     -76.85,
+     17.75
     ],
     [
      -76.841,
@@ -376,12 +433,16 @@
      17.9375
     ],
     [
-     -76.0594,
-     17.7948
+     -76.45,
+     17.7
     ],
     [
-     -75.2791,
-     17.6489
+     -75.7995,
+     17.6355
+    ],
+    [
+     -75.1495,
+     17.5688
     ],
     [
      -74.5,
@@ -396,40 +457,48 @@
      18.083
     ],
     [
-     -73.4194,
-     17.2362
+     -73.1972,
+     17.2877
     ],
     [
-     -73.2325,
-     16.3893
+     -72.79,
+     16.4915
     ],
     [
-     -73.0472,
-     15.5422
+     -72.386,
+     15.6946
     ],
     [
-     -72.8634,
-     14.6949
+     -71.9853,
+     14.897
     ],
     [
-     -72.681,
-     13.8475
+     -71.5875,
+     14.0986
     ],
     [
-     -72.5,
-     13.0
+     -71.1924,
+     13.2996
     ],
     [
-     -72.1818,
-     12.3337
+     -70.8,
+     12.5
     ],
     [
-     -71.8651,
-     11.667
+     -70.9002,
+     12.0
     ],
     [
-     -71.55,
-     11.0
+     -71.0,
+     11.5
+    ],
+    [
+     -71.45,
+     11.2
+    ],
+    [
+     -71.608,
+     10.986
     ],
     [
      -71.633,
@@ -440,16 +509,16 @@
      10.2
     ],
     [
-     -71.3596,
-     9.7001
+     -71.3667,
+     9.7361
     ],
     [
-     -71.12,
-     9.2
+     -71.134,
+     9.272
     ],
     [
-     -71.3596,
-     9.7001
+     -71.3667,
+     9.7361
     ],
     [
      -71.6,
@@ -460,44 +529,56 @@
      10.633
     ],
     [
-     -71.55,
-     11.0
+     -71.608,
+     10.986
     ],
     [
-     -71.8647,
-     11.8337
+     -71.45,
+     11.2
     ],
     [
-     -72.1813,
-     12.667
+     -71.0,
+     11.5
     ],
     [
-     -72.5,
-     13.5
+     -70.9002,
+     12.0
     ],
     [
-     -73.109,
-     14.139
+     -70.8,
+     12.5
     ],
     [
-     -73.7214,
-     14.7764
+     -71.4566,
+     13.1117
     ],
     [
-     -74.3374,
-     15.4122
+     -72.1164,
+     13.7217
     ],
     [
-     -74.9572,
-     16.0463
+     -72.7797,
+     14.33
     ],
     [
-     -75.5809,
-     16.6786
+     -73.4466,
+     14.9364
     ],
     [
-     -76.2088,
-     17.309
+     -74.1173,
+     15.5409
+    ],
+    [
+     -74.7918,
+     16.1434
+    ],
+    [
+     -75.4706,
+     16.7437
+    ],
+    [
+     -76.1535,
+     17.3418
     ],
     [
      -76.841,
@@ -569,44 +650,48 @@
    "label": "Raid on the lake towns",
    "area": [
     [
-     -70.8982,
-     9.2513
+     -70.9141,
+     9.3308
     ],
     [
-     -70.9294,
-     9.077
+     -70.9342,
+     9.1641
     ],
     [
-     -71.0344,
-     8.9917
+     -71.0655,
+     9.0576
     ],
     [
-     -71.2135,
-     8.995
+     -71.235,
+     9.0705
     ],
     [
-     -71.3348,
-     9.1253
+     -71.3483,
+     9.1957
     ],
     [
-     -71.859,
-     10.5985
+     -71.8595,
+     10.6018
     ],
     [
-     -71.76,
-     11.0897
+     -71.8288,
+     11.0459
     ],
     [
-     -71.6373,
-     11.2079
+     -71.7875,
+     11.1257
     ],
     [
-     -71.4654,
-     11.2089
+     -71.6755,
+     11.2009
     ],
     [
-     -71.3412,
-     11.0924
+     -71.4976,
+     11.183
+    ],
+    [
+     -71.4034,
+     11.0871
     ]
    ],
    "active": false,
@@ -620,48 +705,48 @@
    "label": "Spanish squadron at the bar",
    "area": [
     [
-     -71.3555,
-     10.9286
+     -71.4135,
+     10.9146
     ],
     [
-     -71.34,
-     10.8517
+     -71.398,
+     10.8377
     ],
     [
-     -71.3706,
-     10.7794
+     -71.4286,
+     10.7654
     ],
     [
-     -71.437,
-     10.736
+     -71.495,
+     10.722
     ],
     [
-     -71.5167,
-     10.736
+     -71.5747,
+     10.722
     ],
     [
-     -71.5979,
-     10.8016
+     -71.6409,
+     10.7656
     ],
     [
-     -71.6815,
-     10.9609
+     -71.7292,
+     10.9225
     ],
     [
-     -71.6815,
-     11.0392
+     -71.7395,
+     11.0252
     ],
     [
-     -71.6147,
-     11.119
+     -71.6727,
+     11.105
     ],
     [
-     -71.51,
-     11.1291
+     -71.568,
+     11.1151
     ],
     [
-     -71.4437,
-     11.0855
+     -71.5017,
+     11.0715
     ]
    ],
    "active": false,
@@ -725,7 +810,7 @@
    "id": "jamaica",
    "title": "A new English island",
    "time": "1655",
-   "narrative": "England's expedition took Jamaica from Spain in 1655, and the island became a base for raiders against the Spanish colonies. Where the young Morgan came from is unknown: he may have sailed with the Cromwellian army, gone as a servant, or arrived as a private gentleman soon afterwards. The sources do not decide it, so the map only shows the base he would later work from, Port Royal, and the Spanish possessions that lay all around it.",
+   "narrative": "England's expedition took Jamaica from Spain in 1655, and the island became a base for raiders against the Spanish colonies. How the young Welshman reached the Caribbean is unknown: he may have sailed with the army Cromwell sent against the Spanish West Indies, bound himself as an apprentice in return for his passage, been carried off and sold as a servant in Barbados, or arrived as a private gentleman soon after the capture. Port Royal would later be the base from which he raided the settlements and shipping of the Spanish Main.",
    "date": {
     "year": 1655
    },
@@ -765,7 +850,7 @@
    "id": "myngs",
    "title": "Under Myngs",
    "time": "about 1663",
-   "narrative": "In the early 1660s Morgan was probably among the privateers of Sir Christopher Myngs, and he may have captained one of the ships that struck Santiago de Cuba and Campeche in 1663. Governor Modyford, who took office in 1664, tried briefly to curb privateering, then let it run, since some 1,500 raiders brought the young colony its revenue. In August 1665 Morgan returned to Port Royal with a rich cargo; in 1666 he married and, on one account, led the local militia.",
+   "narrative": "In the early 1660s Morgan was probably among the privateers of Sir Christopher Myngs, and he is likely to have captained one of Myngs's ships in the raids on Santiago de Cuba and Campeche. Governor Modyford, who took office in 1664, tried briefly to curb privateering, then let it run, since some 1,500 privateers based on the island brought the young colony much revenue. In August 1665 Morgan returned to Port Royal with a rich cargo; in 1666 he married and, on one account, led the local militia.",
    "positions": {
     "morgan": {
      "at": [
@@ -784,8 +869,12 @@
        17.9375
       ],
       [
-       -76.5,
-       18.9
+       -76.45,
+       17.7
+      ],
+      [
+       -75.95,
+       17.85
       ],
       [
        -75.829,
@@ -801,7 +890,7 @@
       -80.433014,
       16.858316
      ],
-     "text": "Campeche 1663 lies off this frame",
+     "text": "Campeche, sacked Feb. 1663, lies far to the west in Yucatán",
      "kind": "event"
     }
    ],
@@ -848,7 +937,7 @@
    "id": "principe",
    "title": "Puerto del Principe",
    "time": "1668",
-   "narrative": "With relations between England and Spain worsening, Modyford gave Morgan a letter of marque and the rank of admiral. In January 1668 he gathered 10 ships and 500 men, joined by 2 ships and 200 men from Tortuga. Havana proved too well defended, so he turned on Puerto del Principe, now Camaguey, an inland town some 80 km from the coast. It fell, but the booty disappointed the men, and the French share left him soon afterwards.",
+   "narrative": "With relations between England and Spain worsening, Modyford gave Morgan a letter of marque and the rank of admiral. In January 1668 he gathered 10 ships and 500 men, joined by 2 ships and 200 men from Tortuga. Havana proved too well defended, so he turned on Puerto del Principe, now Camaguey, an inland town some 80 km from the coast. It fell, but the booty disappointed the men, and the 200 French privateers, unhappy with the division of the treasure and the killing of a countryman, soon left him for Tortuga.",
    "positions": {
     "morgan": {
      "at": [
@@ -867,12 +956,36 @@
        20.021
       ],
       [
+       -75.95,
+       17.85
+      ],
+      [
+       -76.45,
+       17.7
+      ],
+      [
        -76.841,
        17.9375
       ],
       [
+       -76.85,
+       17.75
+      ],
+      [
        -77.3,
-       19.2
+       17.55
+      ],
+      [
+       -78.6,
+       18.1
+      ],
+      [
+       -78.3,
+       19.6
+      ],
+      [
+       -78.0,
+       20.3
       ],
       [
        -77.85,
@@ -936,36 +1049,68 @@
        17.9375
       ],
       [
-       -76.9551,
-       18.2532
+       -76.85,
+       17.75
       ],
       [
-       -77.0697,
-       18.5689
-      ],
-      [
-       -77.1846,
-       18.8845
+       -77.0751,
+       17.6501
       ],
       [
        -77.3,
-       19.2
+       17.55
       ],
       [
-       -77.4091,
-       19.5101
+       -77.6242,
+       17.6883
       ],
       [
-       -77.5187,
-       19.8202
+       -77.949,
+       17.8261
       ],
       [
-       -77.6287,
-       20.1302
+       -78.2742,
+       17.9633
       ],
       [
-       -77.7391,
-       20.4401
+       -78.6,
+       18.1
+      ],
+      [
+       -78.5404,
+       18.4
+      ],
+      [
+       -78.4806,
+       18.7001
+      ],
+      [
+       -78.4206,
+       19.0001
+      ],
+      [
+       -78.3604,
+       19.3
+      ],
+      [
+       -78.3,
+       19.6
+      ],
+      [
+       -78.2003,
+       19.8334
+      ],
+      [
+       -78.1003,
+       20.0667
+      ],
+      [
+       -78.0,
+       20.3
+      ],
+      [
+       -77.9251,
+       20.525
       ],
       [
        -77.85,
@@ -996,6 +1141,26 @@
       [
        -77.85,
        20.75
+      ],
+      [
+       -78.0,
+       20.3
+      ],
+      [
+       -78.3,
+       19.6
+      ],
+      [
+       -78.6,
+       18.1
+      ],
+      [
+       -77.3,
+       17.55
+      ],
+      [
+       -76.85,
+       17.75
       ],
       [
        -76.841,
@@ -1057,72 +1222,136 @@
        17.9375
       ],
       [
-       -76.9551,
-       18.2532
+       -76.85,
+       17.75
       ],
       [
-       -77.0697,
-       18.5689
-      ],
-      [
-       -77.1846,
-       18.8845
+       -77.0751,
+       17.6501
       ],
       [
        -77.3,
-       19.2
+       17.55
       ],
       [
-       -77.4091,
-       19.5101
+       -77.6242,
+       17.6883
       ],
       [
-       -77.5187,
-       19.8202
+       -77.949,
+       17.8261
       ],
       [
-       -77.6287,
-       20.1302
+       -78.2742,
+       17.9633
       ],
       [
-       -77.7391,
-       20.4401
+       -78.6,
+       18.1
+      ],
+      [
+       -78.5404,
+       18.4
+      ],
+      [
+       -78.4806,
+       18.7001
+      ],
+      [
+       -78.4206,
+       19.0001
+      ],
+      [
+       -78.3604,
+       19.3
+      ],
+      [
+       -78.3,
+       19.6
+      ],
+      [
+       -78.2003,
+       19.8334
+      ],
+      [
+       -78.1003,
+       20.0667
+      ],
+      [
+       -78.0,
+       20.3
+      ],
+      [
+       -77.9251,
+       20.525
       ],
       [
        -77.85,
        20.75
       ],
       [
-       -77.8399,
-       20.4
+       -77.9251,
+       20.525
       ],
       [
-       -77.8299,
-       20.05
+       -78.0,
+       20.3
       ],
       [
-       -77.8199,
-       19.7
+       -78.1003,
+       20.0667
       ],
       [
-       -77.8099,
-       19.35
+       -78.2003,
+       19.8334
       ],
       [
-       -77.8,
-       19.0
+       -78.3,
+       19.6
       ],
       [
-       -77.5591,
-       18.7348
+       -78.3604,
+       19.3
       ],
       [
-       -77.319,
-       18.4694
+       -78.4206,
+       19.0001
       ],
       [
-       -77.0796,
-       18.2036
+       -78.4806,
+       18.7001
+      ],
+      [
+       -78.5404,
+       18.4
+      ],
+      [
+       -78.6,
+       18.1
+      ],
+      [
+       -78.2742,
+       17.9633
+      ],
+      [
+       -77.949,
+       17.8261
+      ],
+      [
+       -77.6242,
+       17.6883
+      ],
+      [
+       -77.3,
+       17.55
+      ],
+      [
+       -77.0751,
+       17.6501
+      ],
+      [
+       -76.85,
+       17.75
       ],
       [
        -76.841,
@@ -1294,7 +1523,7 @@
    "id": "oxford",
    "title": "Disaster at Ile-a-Vache",
    "time": "October 1668 - January 1669",
-   "narrative": "Back at Port Royal he took on loot worth between 70,000 and 100,000 pounds, more than Jamaica's yearly farm output. In October 1668 he sailed with ten ships and 800 men for Ile-a-Vache, aiming at Cartagena, the richest city of the coast. On 2 January 1669 his captains met aboard the frigate Oxford, which blew up and killed over 200 men. The fleet was now too small for Cartagena, and a French captain proposed Lake Maracaibo instead.",
+   "narrative": "He came back to Port Royal with between 70,000 and 100,000 pounds in money and valuables, which Zahedieh reports was more than the agricultural output of Jamaica. In October 1668 he sailed with ten ships and 800 men for Ile-a-Vache, aiming at Cartagena, the richest city of the coast. On 2 January 1669 his captains met aboard the frigate Oxford, which blew up and killed over 200 men. The fleet was now too small for Cartagena, and a French captain proposed Lake Maracaibo instead.",
    "positions": {
     "morgan": {
      "at": [
@@ -1315,6 +1544,10 @@
       [
        -76.841,
        17.9375
+      ],
+      [
+       -76.45,
+       17.7
       ],
       [
        -74.5,
@@ -1379,12 +1612,12 @@
    "id": "maracaibo",
    "title": "Maracaibo and Gibraltar",
    "time": "March - April 1669",
-   "narrative": "Morgan entered the narrow channel into Lake Maracaibo, stormed the undermanned San Carlos de la Barra fort, and found a slow fuse laid to its powder, which he put out. The townspeople of Maracaibo had fled, and he spent three weeks sacking it. He then crossed the lake to Gibraltar, took it from the landward side and stayed five weeks, with torture used on residents to uncover hidden valuables. Then he went back to Maracaibo.",
+   "narrative": "Morgan entered the narrow channel into Lake Maracaibo, stormed the undermanned San Carlos de la Barra fort, and found a slow fuse laid to its powder, which he put out. The townspeople of Maracaibo had fled, and he spent three weeks sacking it. He then crossed the lake to Gibraltar, took it from the landward side and stayed five weeks, and there is evidence that residents were tortured to reveal hidden money and valuables. Then he went back to Maracaibo.",
    "positions": {
     "morgan": {
      "at": [
-      -71.12,
-      9.2
+      -71.134,
+      9.272
      ]
     }
    },
@@ -1398,12 +1631,20 @@
        18.083
       ],
       [
-       -72.5,
-       13.0
+       -70.8,
+       12.5
       ],
       [
-       -71.55,
-       11.0
+       -71.0,
+       11.5
+      ],
+      [
+       -71.45,
+       11.2
+      ],
+      [
+       -71.608,
+       10.986
       ],
       [
        -71.633,
@@ -1414,8 +1655,8 @@
        10.2
       ],
       [
-       -71.12,
-       9.2
+       -71.134,
+       9.272
       ]
      ],
      "conjectural": true
@@ -1443,11 +1684,6 @@
      "role": "city sacked"
     },
     {
-     "name": "Venezuela",
-     "wikidata": "Q717",
-     "role": "modern country"
-    },
-    {
      "name": "Spanish Empire",
      "wikidata": "Q80702",
      "show": true
@@ -1461,72 +1697,136 @@
        17.9375
       ],
       [
-       -76.9551,
-       18.2532
+       -76.85,
+       17.75
       ],
       [
-       -77.0697,
-       18.5689
-      ],
-      [
-       -77.1846,
-       18.8845
+       -77.0751,
+       17.6501
       ],
       [
        -77.3,
-       19.2
+       17.55
       ],
       [
-       -77.4091,
-       19.5101
+       -77.6242,
+       17.6883
       ],
       [
-       -77.5187,
-       19.8202
+       -77.949,
+       17.8261
       ],
       [
-       -77.6287,
-       20.1302
+       -78.2742,
+       17.9633
       ],
       [
-       -77.7391,
-       20.4401
+       -78.6,
+       18.1
+      ],
+      [
+       -78.5404,
+       18.4
+      ],
+      [
+       -78.4806,
+       18.7001
+      ],
+      [
+       -78.4206,
+       19.0001
+      ],
+      [
+       -78.3604,
+       19.3
+      ],
+      [
+       -78.3,
+       19.6
+      ],
+      [
+       -78.2003,
+       19.8334
+      ],
+      [
+       -78.1003,
+       20.0667
+      ],
+      [
+       -78.0,
+       20.3
+      ],
+      [
+       -77.9251,
+       20.525
       ],
       [
        -77.85,
        20.75
       ],
       [
-       -77.8399,
-       20.4
+       -77.9251,
+       20.525
       ],
       [
-       -77.8299,
-       20.05
+       -78.0,
+       20.3
       ],
       [
-       -77.8199,
-       19.7
+       -78.1003,
+       20.0667
       ],
       [
-       -77.8099,
-       19.35
+       -78.2003,
+       19.8334
       ],
       [
-       -77.8,
-       19.0
+       -78.3,
+       19.6
       ],
       [
-       -77.5591,
-       18.7348
+       -78.3604,
+       19.3
       ],
       [
-       -77.319,
-       18.4694
+       -78.4206,
+       19.0001
       ],
       [
-       -77.0796,
-       18.2036
+       -78.4806,
+       18.7001
+      ],
+      [
+       -78.5404,
+       18.4
+      ],
+      [
+       -78.6,
+       18.1
+      ],
+      [
+       -78.2742,
+       17.9633
+      ],
+      [
+       -77.949,
+       17.8261
+      ],
+      [
+       -77.6242,
+       17.6883
+      ],
+      [
+       -77.3,
+       17.55
+      ],
+      [
+       -77.0751,
+       17.6501
+      ],
+      [
+       -76.85,
+       17.75
       ],
       [
        -76.841,
@@ -1741,28 +2041,32 @@
        17.9375
       ],
       [
-       -76.5059,
-       17.8767
+       -76.6454,
+       17.8188
       ],
       [
-       -76.171,
-       17.8153
+       -76.45,
+       17.7
       ],
       [
-       -75.8363,
-       17.7534
+       -76.1247,
+       17.668
       ],
       [
-       -75.5019,
-       17.6909
+       -75.7995,
+       17.6355
       ],
       [
-       -75.1677,
-       17.6278
+       -75.4745,
+       17.6024
       ],
       [
-       -74.8337,
-       17.5642
+       -75.1495,
+       17.5688
+      ],
+      [
+       -74.8247,
+       17.5347
       ],
       [
        -74.5,
@@ -1781,96 +2085,100 @@
        18.083
       ],
       [
-       -73.5323,
-       17.7443
+       -73.4478,
+       17.7738
       ],
       [
-       -73.457,
-       17.4056
+       -73.2882,
+       17.4645
       ],
       [
-       -73.3818,
-       17.0669
+       -73.1291,
+       17.1551
       ],
       [
-       -73.307,
-       16.7281
+       -72.9705,
+       16.8455
       ],
       [
-       -73.2325,
-       16.3893
+       -72.8125,
+       16.5358
       ],
       [
-       -73.1581,
-       16.0505
+       -72.655,
+       16.226
       ],
       [
-       -73.0841,
-       15.7116
+       -72.4979,
+       15.9161
       ],
       [
-       -73.0103,
-       15.3728
+       -72.3414,
+       15.606
       ],
       [
-       -72.9367,
-       15.0339
+       -72.1853,
+       15.2959
       ],
       [
-       -72.8634,
-       14.6949
+       -72.0297,
+       14.9856
       ],
       [
-       -72.7903,
-       14.356
+       -71.8745,
+       14.6753
       ],
       [
-       -72.7174,
-       14.017
+       -71.7198,
+       14.3648
       ],
       [
-       -72.6447,
-       13.678
+       -71.5655,
+       14.0542
       ],
       [
-       -72.5723,
-       13.339
+       -71.4116,
+       13.7436
       ],
       [
-       -72.5,
-       13.0
+       -71.2581,
+       13.4328
       ],
       [
-       -72.3634,
-       12.7145
+       -71.105,
+       13.122
       ],
       [
-       -72.2271,
-       12.4289
+       -70.9523,
+       12.811
       ],
       [
-       -72.0911,
-       12.1433
+       -70.8,
+       12.5
       ],
       [
-       -71.9554,
-       11.8575
+       -70.8668,
+       12.1667
       ],
       [
-       -71.82,
-       11.5718
+       -70.9335,
+       11.8333
       ],
       [
-       -71.6849,
-       11.2859
+       -71.0,
+       11.5
       ],
       [
-       -71.55,
-       11.0
+       -71.2251,
+       11.3501
       ],
       [
-       -71.5915,
-       10.8165
+       -71.45,
+       11.2
+      ],
+      [
+       -71.608,
+       10.986
       ],
       [
        -71.633,
@@ -1885,20 +2193,16 @@
        10.2
       ],
       [
-       -71.4797,
-       9.9501
+       -71.4444,
+       9.8907
       ],
       [
-       -71.3596,
-       9.7001
+       -71.289,
+       9.5814
       ],
       [
-       -71.2397,
-       9.4501
-      ],
-      [
-       -71.12,
-       9.2
+       -71.134,
+       9.272
       ]
      ]
     },
@@ -1916,44 +2220,48 @@
      "active": true,
      "area": [
       [
-       -70.8982,
-       9.2513
+       -70.9141,
+       9.3308
       ],
       [
-       -70.9294,
-       9.077
+       -70.9342,
+       9.1641
       ],
       [
-       -71.0344,
-       8.9917
+       -71.0655,
+       9.0576
       ],
       [
-       -71.2135,
-       8.995
+       -71.235,
+       9.0705
       ],
       [
-       -71.3348,
-       9.1253
+       -71.3483,
+       9.1957
       ],
       [
-       -71.859,
-       10.5985
+       -71.8595,
+       10.6018
       ],
       [
-       -71.76,
-       11.0897
+       -71.8288,
+       11.0459
       ],
       [
-       -71.6373,
-       11.2079
+       -71.7875,
+       11.1257
       ],
       [
-       -71.4654,
-       11.2089
+       -71.6755,
+       11.2009
       ],
       [
-       -71.3412,
-       11.0924
+       -71.4976,
+       11.183
+      ],
+      [
+       -71.4034,
+       11.0871
       ]
      ]
     }
@@ -1963,12 +2271,12 @@
    "id": "breakout",
    "title": "Fire ship at the lake mouth",
    "time": "April - May 1669",
-   "narrative": "Returning, Morgan learned that a Spanish squadron under Don Alonso del Campo y Espinosa, with 126 guns and the refortified fort, blocked the channel. After a week of talks his men voted to fight. A captured ship was dressed with log dummies and fake gun ports and sent as a fire ship; on 1 May it set the flagship Magdalen alight, one more ship was taken and another sunk. He then bargained his way past the fort by threatening to burn Maracaibo.",
+   "narrative": "Returning, Morgan learned that a Spanish squadron under Don Alonso del Campo y Espinosa, with 126 guns and the refortified fort, blocked the channel. After a week of talks his men voted to fight. A ship seized at Gibraltar was dressed with log dummies and fake gun ports and sent as a fire ship; on 1 May the flagship Magdalen was destroyed, another Spanish ship was lost and the Soledad was captured. The fort still barred the way. Morgan's threat to burn Maracaibo won a ransom from its citizens, but Espinosa would not negotiate; so Morgan faked a landing, and while the Spanish prepared for a night assault from the land, his fleet drifted past the fort on the tide, raising sail only once level with it.",
    "positions": {
     "morgan": {
      "at": [
-      -71.75,
-      11.25
+      -71.45,
+      11.2
      ]
     }
    },
@@ -1978,20 +2286,20 @@
      "type": "sail",
      "path": [
       [
-       -71.12,
-       9.2
+       -71.134,
+       9.272
       ],
       [
        -71.633,
        10.633
       ],
       [
-       -71.55,
-       11.0
+       -71.608,
+       10.986
       ],
       [
-       -71.75,
-       11.25
+       -71.45,
+       11.2
       ]
      ],
      "conjectural": true
@@ -2032,72 +2340,136 @@
        17.9375
       ],
       [
-       -76.9551,
-       18.2532
+       -76.85,
+       17.75
       ],
       [
-       -77.0697,
-       18.5689
-      ],
-      [
-       -77.1846,
-       18.8845
+       -77.0751,
+       17.6501
       ],
       [
        -77.3,
-       19.2
+       17.55
       ],
       [
-       -77.4091,
-       19.5101
+       -77.6242,
+       17.6883
       ],
       [
-       -77.5187,
-       19.8202
+       -77.949,
+       17.8261
       ],
       [
-       -77.6287,
-       20.1302
+       -78.2742,
+       17.9633
       ],
       [
-       -77.7391,
-       20.4401
+       -78.6,
+       18.1
+      ],
+      [
+       -78.5404,
+       18.4
+      ],
+      [
+       -78.4806,
+       18.7001
+      ],
+      [
+       -78.4206,
+       19.0001
+      ],
+      [
+       -78.3604,
+       19.3
+      ],
+      [
+       -78.3,
+       19.6
+      ],
+      [
+       -78.2003,
+       19.8334
+      ],
+      [
+       -78.1003,
+       20.0667
+      ],
+      [
+       -78.0,
+       20.3
+      ],
+      [
+       -77.9251,
+       20.525
       ],
       [
        -77.85,
        20.75
       ],
       [
-       -77.8399,
-       20.4
+       -77.9251,
+       20.525
       ],
       [
-       -77.8299,
-       20.05
+       -78.0,
+       20.3
       ],
       [
-       -77.8199,
-       19.7
+       -78.1003,
+       20.0667
       ],
       [
-       -77.8099,
-       19.35
+       -78.2003,
+       19.8334
       ],
       [
-       -77.8,
-       19.0
+       -78.3,
+       19.6
       ],
       [
-       -77.5591,
-       18.7348
+       -78.3604,
+       19.3
       ],
       [
-       -77.319,
-       18.4694
+       -78.4206,
+       19.0001
       ],
       [
-       -77.0796,
-       18.2036
+       -78.4806,
+       18.7001
+      ],
+      [
+       -78.5404,
+       18.4
+      ],
+      [
+       -78.6,
+       18.1
+      ],
+      [
+       -78.2742,
+       17.9633
+      ],
+      [
+       -77.949,
+       17.8261
+      ],
+      [
+       -77.6242,
+       17.6883
+      ],
+      [
+       -77.3,
+       17.55
+      ],
+      [
+       -77.0751,
+       17.6501
+      ],
+      [
+       -76.85,
+       17.75
       ],
       [
        -76.841,
@@ -2312,28 +2684,32 @@
        17.9375
       ],
       [
-       -76.5059,
-       17.8767
+       -76.6454,
+       17.8188
       ],
       [
-       -76.171,
-       17.8153
+       -76.45,
+       17.7
       ],
       [
-       -75.8363,
-       17.7534
+       -76.1247,
+       17.668
       ],
       [
-       -75.5019,
-       17.6909
+       -75.7995,
+       17.6355
       ],
       [
-       -75.1677,
-       17.6278
+       -75.4745,
+       17.6024
       ],
       [
-       -74.8337,
-       17.5642
+       -75.1495,
+       17.5688
+      ],
+      [
+       -74.8247,
+       17.5347
       ],
       [
        -74.5,
@@ -2352,96 +2728,100 @@
        18.083
       ],
       [
-       -73.5323,
-       17.7443
+       -73.4478,
+       17.7738
       ],
       [
-       -73.457,
-       17.4056
+       -73.2882,
+       17.4645
       ],
       [
-       -73.3818,
-       17.0669
+       -73.1291,
+       17.1551
       ],
       [
-       -73.307,
-       16.7281
+       -72.9705,
+       16.8455
       ],
       [
-       -73.2325,
-       16.3893
+       -72.8125,
+       16.5358
       ],
       [
-       -73.1581,
-       16.0505
+       -72.655,
+       16.226
       ],
       [
-       -73.0841,
-       15.7116
+       -72.4979,
+       15.9161
       ],
       [
-       -73.0103,
-       15.3728
+       -72.3414,
+       15.606
       ],
       [
-       -72.9367,
-       15.0339
+       -72.1853,
+       15.2959
       ],
       [
-       -72.8634,
-       14.6949
+       -72.0297,
+       14.9856
       ],
       [
-       -72.7903,
-       14.356
+       -71.8745,
+       14.6753
       ],
       [
-       -72.7174,
-       14.017
+       -71.7198,
+       14.3648
       ],
       [
-       -72.6447,
-       13.678
+       -71.5655,
+       14.0542
       ],
       [
-       -72.5723,
-       13.339
+       -71.4116,
+       13.7436
       ],
       [
-       -72.5,
-       13.0
+       -71.2581,
+       13.4328
       ],
       [
-       -72.3634,
-       12.7145
+       -71.105,
+       13.122
       ],
       [
-       -72.2271,
-       12.4289
+       -70.9523,
+       12.811
       ],
       [
-       -72.0911,
-       12.1433
+       -70.8,
+       12.5
       ],
       [
-       -71.9554,
-       11.8575
+       -70.8668,
+       12.1667
       ],
       [
-       -71.82,
-       11.5718
+       -70.9335,
+       11.8333
       ],
       [
-       -71.6849,
-       11.2859
+       -71.0,
+       11.5
       ],
       [
-       -71.55,
-       11.0
+       -71.2251,
+       11.3501
       ],
       [
-       -71.5915,
-       10.8165
+       -71.45,
+       11.2
+      ],
+      [
+       -71.608,
+       10.986
       ],
       [
        -71.633,
@@ -2456,32 +2836,24 @@
        10.2
       ],
       [
-       -71.4797,
-       9.9501
+       -71.4444,
+       9.8907
       ],
       [
-       -71.3596,
-       9.7001
+       -71.289,
+       9.5814
       ],
       [
-       -71.2397,
-       9.4501
+       -71.134,
+       9.272
       ],
       [
-       -71.12,
-       9.2
+       -71.289,
+       9.5814
       ],
       [
-       -71.2397,
-       9.4501
-      ],
-      [
-       -71.3596,
-       9.7001
-      ],
-      [
-       -71.4797,
-       9.9501
+       -71.4444,
+       9.8907
       ],
       [
        -71.6,
@@ -2496,108 +2868,120 @@
        10.633
       ],
       [
-       -71.5915,
-       10.8165
+       -71.608,
+       10.986
       ],
       [
-       -71.55,
-       11.0
+       -71.45,
+       11.2
       ],
       [
-       -71.6678,
-       11.3127
+       -71.2251,
+       11.3501
       ],
       [
-       -71.7858,
-       11.6253
+       -71.0,
+       11.5
       ],
       [
-       -71.9042,
-       11.9379
+       -70.9335,
+       11.8333
       ],
       [
-       -72.0227,
-       12.2504
+       -70.8668,
+       12.1667
       ],
       [
-       -72.1416,
-       12.5629
+       -70.8,
+       12.5
       ],
       [
-       -72.2608,
-       12.8753
+       -71.0565,
+       12.7396
       ],
       [
-       -72.3802,
-       13.1877
+       -71.3136,
+       12.9789
       ],
       [
-       -72.5,
-       13.5
+       -71.5711,
+       13.2179
       ],
       [
-       -72.7504,
-       13.7633
+       -71.8291,
+       13.4567
       ],
       [
-       -73.0013,
-       14.0263
+       -72.0877,
+       13.6953
       ],
       [
-       -73.2528,
-       14.2891
+       -72.3467,
+       13.9335
       ],
       [
-       -73.5048,
-       14.5516
+       -72.6063,
+       14.1715
       ],
       [
-       -73.7575,
-       14.8138
+       -72.8665,
+       14.4092
       ],
       [
-       -74.0108,
-       15.0758
+       -73.1272,
+       14.6467
       ],
       [
-       -74.2647,
-       15.3375
+       -73.3885,
+       14.8838
       ],
       [
-       -74.5193,
-       15.5989
+       -73.6503,
+       15.1206
       ],
       [
-       -74.7745,
-       15.86
+       -73.9127,
+       15.3572
       ],
       [
-       -75.0304,
-       16.1208
+       -74.1758,
+       15.5934
       ],
       [
-       -75.2869,
-       16.3813
+       -74.4394,
+       15.8293
       ],
       [
-       -75.5441,
-       16.6415
+       -74.7036,
+       16.0649
       ],
       [
-       -75.8021,
-       16.9013
+       -74.9685,
+       16.3002
       ],
       [
-       -76.0607,
-       17.1609
+       -75.234,
+       16.5351
       ],
       [
-       -76.3201,
-       17.4201
+       -75.5002,
+       16.7697
       ],
       [
-       -76.5802,
-       17.679
+       -75.767,
+       17.004
+      ],
+      [
+       -76.0345,
+       17.2379
+      ],
+      [
+       -76.3026,
+       17.4715
+      ],
+      [
+       -76.5715,
+       17.7047
       ],
       [
        -76.841,
@@ -2610,48 +2994,48 @@
      "state": "contested",
      "area": [
       [
-       -71.3555,
-       10.9286
+       -71.4135,
+       10.9146
       ],
       [
-       -71.34,
-       10.8517
+       -71.398,
+       10.8377
       ],
       [
-       -71.3706,
-       10.7794
+       -71.4286,
+       10.7654
       ],
       [
-       -71.437,
-       10.736
+       -71.495,
+       10.722
       ],
       [
-       -71.5167,
-       10.736
+       -71.5747,
+       10.722
       ],
       [
-       -71.5979,
-       10.8016
+       -71.6409,
+       10.7656
       ],
       [
-       -71.6815,
-       10.9609
+       -71.7292,
+       10.9225
       ],
       [
-       -71.6815,
-       11.0392
+       -71.7395,
+       11.0252
       ],
       [
-       -71.6147,
-       11.119
+       -71.6727,
+       11.105
       ],
       [
-       -71.51,
-       11.1291
+       -71.568,
+       11.1151
       ],
       [
-       -71.4437,
-       11.0855
+       -71.5017,
+       11.0715
       ]
      ]
     }
@@ -2661,7 +3045,7 @@
    "id": "santa-catalina",
    "title": "The great fleet",
    "time": "March - December 1670",
-   "narrative": "The Treaty of Madrid in 1670 was meant to end Caribbean hostilities, but Spanish privateers had struck English shipping in March and Modyford now commissioned Morgan to take any exploits needed for the island's safety. By December he had over 30 English and French ships, the largest privateer force then seen in the Caribbean. His first stroke was the seizure of Old Providence and Santa Catalina, a stepping stone toward the isthmus.",
+   "narrative": "In 1669 Spain's Queen Regent, Mariana, ordered attacks on English shipping in the Caribbean, and in March 1670 Spanish privateers struck English trading ships. In response Modyford commissioned Morgan \"to do and perform all manner of exploits, which may tend to the preservation and quiet of this island\". In July 1670 England and Spain agreed the Treaty of Madrid to settle their disputes in America, but the news did not reach the Caribbean in time to stop him. By December he had over 30 English and French ships, which Zahedieh calls the largest privateer army yet gathered in the Caribbean. His first stroke, that month, was the seizure of the connected islands of Old Providence and Santa Catalina.",
    "positions": {
     "morgan": {
      "at": [
@@ -2676,12 +3060,16 @@
      "type": "sail",
      "path": [
       [
-       -71.75,
-       11.25
+       -71.45,
+       11.2
       ],
       [
-       -72.5,
-       13.5
+       -71.0,
+       11.5
+      ],
+      [
+       -70.8,
+       12.5
       ],
       [
        -76.841,
@@ -2822,8 +3210,8 @@
   {
    "id": "chagres",
    "title": "Chagres and the river",
-   "time": "January 1671",
-   "narrative": "From Santa Catalina the fleet reached Chagres, port from which Panama's goods went to Spain. Morgan took the town, occupied Fort San Lorenzo and garrisoned it to guard his retreat. On 9 January he set off up the Chagres River with the rest of his men, partly in canoes and partly on foot through rain forest and swamp. Spanish troops sent to ambush them were beaten off, and after three days of river travel he left the water to cross overland.",
+   "time": "December 1670 - January 1671",
+   "narrative": "From Santa Catalina the fleet reached Chagres, port from which Panama's goods went to Spain. Morgan took the town, occupied Fort San Lorenzo and garrisoned it to guard his retreat. On 9 January he set off up the Chagres River with the rest of his men, partly in canoes and partly on foot through rain forest and swamp. The ambushes the governor of Panama sent against them failed, and after three days, with the river hard to navigate, he landed his men to cross the rest of the isthmus overland.",
    "positions": {
     "morgan": {
      "state": "hidden"
@@ -2857,8 +3245,8 @@
     }
    ],
    "date": {
-    "year": 1671,
-    "month": 1,
+    "year": 1670,
+    "month": 12,
     "end": {
      "year": 1671,
      "month": 1
@@ -3023,7 +3411,7 @@
    "id": "panama",
    "title": "The battle for Panama",
    "time": "27-28 January 1671",
-   "narrative": "The privateers reached Old Panama on 27 January, camped, and attacked next day against about 1,200 infantry and 400 cavalry, mostly inexperienced. A 300-man party slipped down a ravine toward the Spanish flank; the Spanish line chased what looked like a retreat and met disciplined fire, the cavalry charge was shot down, and a stampede of cattle sent against the privateers turned on the defenders. Between 400 and 500 Spaniards died against 15 privateers. The city's governor then had its gunpowder fired and the wooden town burned.",
+   "narrative": "The privateers reached Old Panama on 27 January, camped, and attacked next day against about 1,200 infantry and 400 cavalry, mostly inexperienced. A 300-man party slipped down a ravine toward the Spanish flank; the Spanish line chased what looked like a retreat and met disciplined fire, the cavalry charge was shot down, and a stampede of cattle sent against the privateers turned on the defenders. The Spanish lost between 400 and 500 men, against 15 privateers killed. The city then burned until the following day: its governor had sworn to burn it if his troops lost, and had placed barrels of gunpowder among its largely wooden buildings.",
    "positions": {
     "land": {
      "at": [
@@ -3278,7 +3666,7 @@
    "id": "return",
    "title": "Home with the plunder",
    "time": "February - March 1671",
-   "narrative": "The privateers spent about three weeks in the ruins. The value of the take is disputed, from 140,000 to 400,000 pesos by one historian's range, and spread over so large an army it gave each man little; Exquemelin accused Morgan of keeping the larger part. He reached Port Royal on 12 March to a warm welcome, and in April the Council of Jamaica formally thanked him. News of the peace treaty had by then reached the island.",
+   "narrative": "The privateers spent about three weeks in the ruins. The value of the take is disputed: Talty gives figures from 140,000 to 400,000 pesos, and spread over so large an army it gave each man little, which caused discontent; Exquemelin accused Morgan of keeping the larger part. He reached Port Royal on 12 March to a warm welcome, and in April the Council of Jamaica formally thanked him. News of the peace treaty had by then reached the island.",
    "positions": {
     "land": {
      "state": "hidden"
@@ -3605,7 +3993,7 @@
    "id": "arrest",
    "title": "Arrest ordered",
    "time": "April 1672",
-   "narrative": "The destruction of Panama so soon after the Treaty of Madrid caused an international crisis, and rumours reached London that Spain might declare war. Governor Modyford was arrested and sent home; Charles II ordered Morgan's arrest too, and he was taken to London in April 1672. He was never charged and seems to have lived freely, giving informal evidence that he had not known of the treaty. This voyage lies outside the map frame, so no leg is drawn.",
+   "narrative": "The destruction of Panama so soon after the Treaty of Madrid caused what Morgan's biographer H. R. Allen calls \"a crisis in international affairs\", and rumours reached London that Spain was considering war. Modyford was arrested and sent to England by his replacement, Sir Thomas Lynch; to appease Spain, Charles II ordered Morgan's arrest too, and he was taken to London in April 1672. He was never charged and seems to have lived freely, giving informal evidence that he had not known of the treaty.",
    "date": {
     "year": 1672,
     "month": 4
@@ -3639,7 +4027,7 @@
    "id": "knight",
    "title": "Knight and deputy governor",
    "time": "1674",
-   "narrative": "By January 1674 the king and his advisers decided to replace Governor Lynch with the Earl of Carbery and to send Morgan as deputy. In November 1674 he was made a Knight Bachelor, the first time his Welsh name Harri was written as Henry. Two months later he sailed for Jamaica with Carbery and with Modyford, released from the Tower and made chief justice. Their ship foundered on Ile-a-Vache, where the privateer's old rendezvous now stranded him.",
+   "narrative": "In January 1674 the king and his advisers decided to replace Governor Lynch with the Earl of Carbery and to send Morgan as deputy. In November 1674 he was made a Knight Bachelor, the first time his Welsh name Harri was officially Anglicised as Henry. Two months later he sailed for Jamaica with Carbery and with Modyford, released from the Tower and made chief justice. Their ship foundered on Ile-a-Vache, where the privateer's old rendezvous now stranded him.",
    "moves": [
     {
      "unit": "morgan",
@@ -3651,7 +4039,11 @@
       ],
       [
        -74.5,
-       17.8
+       17.6
+      ],
+      [
+       -76.45,
+       17.7
       ],
       [
        -76.841,

@@ -11,7 +11,7 @@
  "year": 1896,
  "intro": "On 1 March 1896 an Italian colonial army of roughly fifteen to eighteen thousand men marched\n        by night toward the Ethiopian camps near Adwa, hoping to seize high ground from which to meet a host\n        that outnumbered it several times over. Bad maps, poor reconnaissance and columns that soon lost touch\n        with one another turned the march into disaster. Albertone's\n        brigade strayed ahead and was crushed, Dabormida's drifted into a side valley, and the centre under\n        Arimondi was outflanked and broken by the combined Ethiopian regional armies under Emperor Menelik II,\n        Empress Taytu and the great rases. Historians often place it among the most notable military reverses\n        suffered by European powers during the Scramble for Africa. Positions of hills and valleys are\n        reconstructed.",
  "outcome": "Decisive Ethiopian victory; Italy recognised Ethiopian independence in the Treaty of Addis Ababa.",
- "uncertainty": "Only Adwa and Abba Garima are fixed points; the Sauria camp, the hills, the Mariam Shewito valley\n        and all unit positions are reconstructions. Baratieri's council of war and decision to attack are dated to 28 February in some accounts and to the evening of\n        29 February in another. The columns left at about 9 p.m. with Ellena an hour behind, or at\n        9:30 p.m. on 29 February with Ellena three hours behind; one account has the troops set out shortly\n        after midnight. Albertone's brigade broke at 8:30 a.m. or about 10:30, and the general retreat is put at about noon or at 12:30. One account has\n        Dabormida veer right, away from the army; another has him march west into the valley about three miles\n        north of Albertone. Galliano's battalion is placed on the Italian left in one account and on\n        Arimondi's right flank in another. Harold Marcus puts the Italian combat force at 14,519, David\n        Levering Lewis at 17,770; Ethiopian estimates run from 73,000 to over 100,000, the higher figure from\n        Pétridè and Pankhurst. George Berkeley records 6,133 killed on the Italian side, about 2,000 ascari\n        and 954 permanently missing among them, and 7,000 Ethiopians killed; Richard Caulk gives 5,900 dead,\n        1,000 of them askari, and, citing contemporary figures, 3,886 Ethiopians killed. The circumstances of Dabormida's death\n        remain unclear; the journalist Augustus Wylde recorded a warrior's account of shooting him.",
+ "uncertainty": "Only Adwa, Abba Garima and Yeha are fixed points; the Sauria camp, the hills, the Mariam Shewito valley\n        and all unit positions are reconstructions. Baratieri's council of war and decision to attack are dated to 28 February in some accounts and to the evening of\n        29 February in another. The columns left at about 9 p.m. with Ellena an hour behind, or at\n        9:30 p.m. on 29 February with Ellena three hours behind; one account has the troops set out shortly\n        after midnight. Albertone's brigade broke at 8:30 a.m. or about 10:30, and the general retreat is put at about noon or at 12:30. One account has\n        Dabormida veer right, away from the army; another has him march west into the valley about three miles\n        north of Albertone. Galliano's battalion is placed on the Italian left in one account and on\n        Arimondi's right flank in another. Harold Marcus puts the Italian combat force at 14,519, David\n        Levering Lewis at 17,770; Ethiopian estimates run from 73,000 to over 100,000, the higher figure from\n        Pétridè and Pankhurst. George Berkeley records 6,133 killed on the Italian side, about 2,000 ascari\n        and 954 permanently missing among them, and 7,000 Ethiopians killed; Richard Caulk gives 5,900 dead,\n        1,000 of them askari, and, citing contemporary figures, 3,886 Ethiopians killed. The circumstances of Dabormida's death\n        remain unclear; the journalist Augustus Wylde recorded a warrior's account of shooting him.",
  "sources": [
   {
    "title": "Battle of Adwa — Wikipedia",
@@ -260,105 +260,114 @@
    ]
   },
   {
+   "id": "yeha",
+   "kind": "town",
+   "label": "Yeha",
+   "at": [
+    39.01791,
+    14.28596
+   ]
+  },
+  {
    "id": "sauria",
    "kind": "camp",
    "label": "Italian camp (Sauria)",
    "area": [
     [
-     38.977965,
-     14.01889
+     39.126205,
+     14.246936
     ],
     [
-     38.977807,
-     14.019821
+     39.12592,
+     14.249031
     ],
     [
-     38.977344,
-     14.020689
+     39.125086,
+     14.250983
     ],
     [
-     38.976607,
-     14.021434
+     39.123759,
+     14.252659
     ],
     [
-     38.975647,
-     14.022005
+     39.122029,
+     14.253946
     ],
     [
-     38.97453,
-     14.022365
+     39.120015,
+     14.254754
     ],
     [
-     38.97333,
-     14.022487
+     39.117854,
+     14.25503
     ],
     [
-     38.97213,
-     14.022365
+     39.115693,
+     14.254754
     ],
     [
-     38.971013,
-     14.022005
+     39.113679,
+     14.253946
     ],
     [
-     38.970053,
-     14.021434
+     39.111949,
+     14.252659
     ],
     [
-     38.969316,
-     14.020689
+     39.110622,
+     14.250983
     ],
     [
-     38.968853,
-     14.019821
+     39.109788,
+     14.249031
     ],
     [
-     38.968695,
-     14.01889
+     39.109503,
+     14.246936
     ],
     [
-     38.968853,
-     14.017959
+     39.109788,
+     14.244841
     ],
     [
-     38.969316,
-     14.017091
+     39.110622,
+     14.242889
     ],
     [
-     38.970053,
-     14.016346
+     39.111949,
+     14.241213
     ],
     [
-     38.971013,
-     14.015775
+     39.113679,
+     14.239926
     ],
     [
-     38.97213,
-     14.015415
+     39.115693,
+     14.239118
     ],
     [
-     38.97333,
-     14.015293
+     39.117854,
+     14.238842
     ],
     [
-     38.97453,
-     14.015415
+     39.120015,
+     14.239118
     ],
     [
-     38.975647,
-     14.015775
+     39.122029,
+     14.239926
     ],
     [
-     38.976607,
-     14.016346
+     39.123759,
+     14.241213
     ],
     [
-     38.977344,
-     14.017091
+     39.125086,
+     14.242889
     ],
     [
-     38.977807,
-     14.017959
+     39.12592,
+     14.244841
     ]
    ],
    "conjectural": true
@@ -369,25 +378,39 @@
    "label": "Track from Sauria",
    "line": [
     [
-     38.97333,
-     14.01889
+     39.117854,
+     14.246936
     ],
     [
-     38.970964,
-     14.051544
+     39.06376,
+     14.238601
     ],
     [
-     38.961691,
-     14.08302
+     39.021095,
+     14.229608
     ],
     [
-     38.947782,
-     14.11
+     39.00069,
+     14.19993
     ],
     [
-     38.89116,
-     14.16707
+     38.966373,
+     14.171152
+    ],
+    [
+     38.95246,
+     14.166655
     ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "rebbi",
+   "kind": "pass",
+   "label": "Rebbi Arayeni",
+   "at": [
+    39.01667,
+    14.23333
    ],
    "conjectural": true
   },
@@ -397,20 +420,24 @@
    "label": "Rajo and Belah heights",
    "line": [
     [
-     38.936654,
-     14.107302
+     38.990488,
+     14.18734
     ],
     [
-     38.945927,
-     14.107752
+     38.992343,
+     14.190937
     ],
     [
-     38.9552,
-     14.105953
+     38.995125,
+     14.200829
     ],
     [
-     38.965401,
-     14.104154
+     38.997908,
+     14.210722
+    ],
+    [
+     38.99698,
+     14.214319
     ]
    ],
    "conjectural": true
@@ -421,16 +448,16 @@
    "label": "Kidane Mehret heights",
    "line": [
     [
-     38.918108,
-     14.127087
+     38.94875,
+     14.164857
     ],
     [
-     38.924599,
-     14.125288
+     38.95988,
+     14.167555
     ],
     [
-     38.931091,
-     14.124389
+     38.97101,
+     14.17295
     ]
    ],
    "conjectural": true
@@ -441,100 +468,100 @@
    "label": "Mariam Shewito valley",
    "area": [
     [
-     38.99713,
-     14.125786
+     38.995131,
+     14.21342
     ],
     [
-     38.997483,
-     14.127891
+     38.994309,
+     14.215282
     ],
     [
-     38.997039,
-     14.130125
+     38.991899,
+     14.217017
     ],
     [
-     38.99583,
-     14.132336
+     38.988066,
+     14.218507
     ],
     [
-     38.993938,
-     14.134372
+     38.98307,
+     14.219651
     ],
     [
-     38.99149,
-     14.136097
+     38.977253,
+     14.220369
     ],
     [
-     38.988656,
-     14.137391
+     38.97101,
+     14.220615
     ],
     [
-     38.985626,
-     14.138167
+     38.964767,
+     14.220369
     ],
     [
-     38.982609,
-     14.138371
+     38.95895,
+     14.219651
     ],
     [
-     38.979809,
-     14.137991
+     38.953954,
+     14.218507
     ],
     [
-     38.977417,
-     14.137051
+     38.950121,
+     14.217017
     ],
     [
-     38.975597,
-     14.135616
+     38.947711,
+     14.215282
     ],
     [
-     38.974472,
-     14.133784
+     38.946889,
+     14.21342
     ],
     [
-     38.974119,
-     14.131679
+     38.947711,
+     14.211558
     ],
     [
-     38.974563,
-     14.129445
+     38.950121,
+     14.209823
     ],
     [
-     38.975772,
-     14.127234
+     38.953954,
+     14.208333
     ],
     [
-     38.977664,
-     14.125198
+     38.95895,
+     14.207189
     ],
     [
-     38.980112,
-     14.123473
+     38.964767,
+     14.206471
     ],
     [
-     38.982946,
-     14.122179
+     38.97101,
+     14.206225
     ],
     [
-     38.985976,
-     14.121403
+     38.977253,
+     14.206471
     ],
     [
-     38.988993,
-     14.121199
+     38.98307,
+     14.207189
     ],
     [
-     38.991793,
-     14.121579
+     38.988066,
+     14.208333
     ],
     [
-     38.994185,
-     14.122519
+     38.991899,
+     14.209823
     ],
     [
-     38.996005,
-     14.123954
+     38.994309,
+     14.211558
     ]
    ],
    "conjectural": true
@@ -549,109 +576,109 @@
    "positions": {
     "it-albertone": {
      "at": [
-      38.960764,
-      14.023665
+      39.11507,
+      14.240641
      ],
-     "facing": 0,
+     "facing": 260,
      "width": 450,
      "depth": 80,
      "state": "ready"
     },
     "it-arimondi": {
      "at": [
-      38.970964,
-      14.024565
+      39.11507,
+      14.246936
      ],
-     "facing": 0,
+     "facing": 260,
      "width": 400,
      "depth": 80,
      "state": "ready"
     },
     "it-dabormida": {
      "at": [
-      38.980237,
-      14.026363
+      39.11507,
+      14.253231
      ],
-     "facing": 0,
+     "facing": 260,
      "width": 500,
      "depth": 90,
      "state": "ready"
     },
     "it-ellena": {
      "at": [
-      38.970964,
-      14.01737
+      39.122493,
+      14.246936
      ],
-     "facing": 0,
+     "facing": 260,
      "width": 350,
      "depth": 80,
      "state": "ready"
     },
     "it-baratieri": {
      "at": [
-      38.970964,
-      14.020967
+      39.11971,
+      14.249634
      ],
-     "facing": 0,
+     "facing": 260,
      "width": 40,
      "depth": 40
     },
     "et-menelik": {
      "at": [
-      38.896781,
-      14.157664
+      38.90423,
+      14.176548
      ],
-     "facing": 180,
+     "facing": 90,
      "width": 900,
      "depth": 300,
      "state": "ready"
     },
     "et-taytu": {
      "at": [
-      38.885653,
-      14.165758
+      38.897737,
+      14.162159
      ],
-     "facing": 180,
+     "facing": 90,
      "width": 300,
      "depth": 120,
      "state": "ready"
     },
     "et-makonnen": {
      "at": [
-      38.923672,
-      14.159463
+      38.912577,
+      14.192736
      ],
-     "facing": 180,
+     "facing": 90,
      "width": 700,
      "depth": 300,
      "state": "ready"
     },
     "et-alula": {
      "at": [
-      38.908835,
-      14.171154
+      38.91907,
+      14.165756
      ],
-     "facing": 180,
+     "facing": 90,
      "width": 600,
      "depth": 250,
      "state": "ready"
     },
     "et-mikael": {
      "at": [
-      38.903272,
-      14.14957
+      38.91165,
+      14.184642
      ],
-     "facing": 180,
+     "facing": 90,
      "width": 600,
      "depth": 250,
      "state": "ready"
     },
     "et-tekle": {
      "at": [
-      38.881944,
-      14.152268
+      38.913505,
+      14.152266
      ],
-     "facing": 180,
+     "facing": 90,
      "width": 300,
      "depth": 150,
      "state": "ready"
@@ -666,32 +693,32 @@
    "positions": {
     "it-dabormida": {
      "at": [
-      38.975601,
-      14.069531
+      39.069325,
+      14.252091
      ]
     },
     "it-arimondi": {
      "at": [
-      38.958909,
-      14.066833
+      39.066543,
+      14.242198
      ]
     },
     "it-albertone": {
      "at": [
-      38.942218,
-      14.075826
+      39.06376,
+      14.231406
      ]
     },
     "it-ellena": {
      "at": [
-      38.958909,
-      14.052443
+      39.091585,
+      14.243997
      ]
     },
     "it-baratieri": {
      "at": [
-      38.958909,
-      14.061437
+      39.088803,
+      14.246695
      ]
     }
    },
@@ -701,12 +728,12 @@
      "type": "march",
      "path": [
       [
-       38.980237,
-       14.026363
+       39.11507,
+       14.253231
       ],
       [
-       38.975601,
-       14.069531
+       39.069325,
+       14.252091
       ]
      ]
     },
@@ -715,12 +742,12 @@
      "type": "march",
      "path": [
       [
-       38.970964,
-       14.024565
+       39.11507,
+       14.246936
       ],
       [
-       38.958909,
-       14.066833
+       39.066543,
+       14.242198
       ]
      ]
     },
@@ -729,12 +756,12 @@
      "type": "march",
      "path": [
       [
-       38.960764,
-       14.023665
+       39.11507,
+       14.240641
       ],
       [
-       38.942218,
-       14.075826
+       39.06376,
+       14.231406
       ]
      ]
     },
@@ -743,12 +770,12 @@
      "type": "march",
      "path": [
       [
-       38.970964,
-       14.01737
+       39.122493,
+       14.246936
       ],
       [
-       38.958909,
-       14.052443
+       39.091585,
+       14.243997
       ]
      ]
     },
@@ -757,12 +784,12 @@
      "type": "march",
      "path": [
       [
-       38.970964,
-       14.020967
+       39.11971,
+       14.249634
       ],
       [
-       38.958909,
-       14.061437
+       39.088803,
+       14.246695
       ]
      ]
     }
@@ -776,36 +803,36 @@
    "positions": {
     "it-albertone": {
      "at": [
-      38.931091,
-      14.13608
+      38.95246,
+      14.166655
      ],
      "conjectural": true
     },
     "it-arimondi": {
      "at": [
-      38.954273,
-      14.101007
+      39.01182,
+      14.22601
      ],
      "conjectural": true
     },
     "it-dabormida": {
      "at": [
-      38.975601,
-      14.094712
+      39.013675,
+      14.238601
      ],
      "conjectural": true
     },
     "it-ellena": {
      "at": [
-      38.954273,
-      14.084819
+      39.032225,
+      14.234104
      ],
      "conjectural": true
     },
     "it-baratieri": {
      "at": [
-      38.953346,
-      14.092913
+      39.029443,
+      14.231406
      ]
     }
    },
@@ -815,12 +842,20 @@
      "type": "advance",
      "path": [
       [
-       38.942218,
-       14.075826
+       39.06376,
+       14.231406
       ],
       [
-       38.931091,
-       14.13608
+       39.021095,
+       14.229608
+      ],
+      [
+       39.00069,
+       14.19993
+      ],
+      [
+       38.95246,
+       14.166655
       ]
      ]
     },
@@ -829,12 +864,12 @@
      "type": "advance",
      "path": [
       [
-       38.958909,
-       14.066833
+       39.066543,
+       14.242198
       ],
       [
-       38.954273,
-       14.101007
+       39.01182,
+       14.22601
       ]
      ]
     },
@@ -843,12 +878,12 @@
      "type": "advance",
      "path": [
       [
-       38.975601,
-       14.069531
+       39.069325,
+       14.252091
       ],
       [
-       38.975601,
-       14.094712
+       39.013675,
+       14.238601
       ]
      ]
     },
@@ -857,12 +892,12 @@
      "type": "advance",
      "path": [
       [
-       38.958909,
-       14.052443
+       39.091585,
+       14.243997
       ],
       [
-       38.954273,
-       14.084819
+       39.032225,
+       14.234104
       ]
      ]
     },
@@ -871,12 +906,12 @@
      "type": "advance",
      "path": [
       [
-       38.958909,
-       14.061437
+       39.088803,
+       14.246695
       ],
       [
-       38.953346,
-       14.092913
+       39.029443,
+       14.231406
       ]
      ]
     }
@@ -884,8 +919,8 @@
    "notes": [
     {
      "at": [
-      38.931091,
-      14.145073
+      38.954315,
+      14.176548
      ],
      "text": "Albertone ahead and isolated",
      "kind": "label",
@@ -902,68 +937,53 @@
    "positions": {
     "it-albertone-guns": {
      "at": [
-      38.924599,
-      14.133382
+      38.949677,
+      14.165756
      ],
-     "facing": 0,
+     "facing": 270,
      "width": 120,
      "depth": 60,
      "state": "engaged"
     },
     "it-albertone": {
      "at": [
-      38.929236,
-      14.129785
+      38.966373,
+      14.171152
      ],
      "state": "engaged"
     },
     "et-alula": {
      "at": [
-      38.917181,
-      14.147771
+      38.94133,
+      14.167555
      ],
-     "facing": 150,
      "width": 800,
      "state": "engaged"
     },
     "et-mikael": {
      "at": [
-      38.906054,
-      14.138778
+      38.935765,
+      14.182843
      ],
-     "facing": 140,
+     "facing": 115,
      "width": 700,
      "state": "engaged"
     },
     "et-tekle": {
      "at": [
-      38.896781,
-      14.142376
+      38.931127,
+      14.154065
      ],
-     "facing": 150,
+     "facing": 70,
      "width": 400
     },
     "et-makonnen": {
      "at": [
-      38.938509,
-      14.154966
+      38.928345,
+      14.194534
      ],
-     "facing": 150,
+     "facing": 80,
      "width": 800
-    },
-    "et-menelik": {
-     "at": [
-      38.90049,
-      14.150469
-     ],
-     "facing": 150
-    },
-    "et-taytu": {
-     "at": [
-      38.893071,
-      14.157664
-     ],
-     "facing": 150
     }
    },
    "moves": [
@@ -972,12 +992,12 @@
      "type": "retreat",
      "path": [
       [
-       38.931091,
-       14.13608
+       38.95246,
+       14.166655
       ],
       [
-       38.929236,
-       14.129785
+       38.966373,
+       14.171152
       ]
      ]
     },
@@ -986,12 +1006,12 @@
      "type": "attack",
      "path": [
       [
-       38.908835,
-       14.171154
+       38.91907,
+       14.165756
       ],
       [
-       38.917181,
-       14.147771
+       38.94133,
+       14.167555
       ]
      ]
     },
@@ -1000,12 +1020,12 @@
      "type": "advance",
      "path": [
       [
-       38.903272,
-       14.14957
+       38.91165,
+       14.184642
       ],
       [
-       38.906054,
-       14.138778
+       38.935765,
+       14.182843
       ]
      ]
     },
@@ -1014,12 +1034,12 @@
      "type": "advance",
      "path": [
       [
-       38.881944,
-       14.152268
+       38.913505,
+       14.152266
       ],
       [
-       38.896781,
-       14.142376
+       38.931127,
+       14.154065
       ]
      ]
     },
@@ -1028,40 +1048,12 @@
      "type": "advance",
      "path": [
       [
-       38.923672,
-       14.159463
+       38.912577,
+       14.192736
       ],
       [
-       38.938509,
-       14.154966
-      ]
-     ]
-    },
-    {
-     "unit": "et-menelik",
-     "type": "advance",
-     "path": [
-      [
-       38.896781,
-       14.157664
-      ],
-      [
-       38.90049,
-       14.150469
-      ]
-     ]
-    },
-    {
-     "unit": "et-taytu",
-     "type": "advance",
-     "path": [
-      [
-       38.885653,
-       14.165758
-      ],
-      [
-       38.893071,
-       14.157664
+       38.928345,
+       14.194534
       ]
      ]
     }
@@ -1069,8 +1061,8 @@
    "notes": [
     {
      "at": [
-      38.922745,
-      14.134282
+      38.947822,
+      14.161259
      ],
      "text": "Two batteries overrun",
      "kind": "clash"
@@ -1086,36 +1078,46 @@
    "positions": {
     "it-dabormida": {
      "at": [
-      38.987656,
-      14.127087
+      38.969155,
+      14.209823
      ],
-     "facing": 20,
      "width": 900,
      "depth": 250,
      "state": "engaged"
     },
     "et-makonnen": {
      "at": [
-      38.975601,
-      14.142376
+      38.964518,
+      14.19993
      ],
-     "facing": 190,
+     "facing": 20,
      "width": 900,
      "state": "engaged"
     },
     "it-arimondi": {
      "at": [
-      38.953346,
-      14.107302
+      38.995125,
+      14.200829
      ],
-     "facing": 330,
-     "width": 500,
+     "width": 800,
      "depth": 100
     },
     "et-alula": {
      "at": [
-      38.915326,
-      14.142376
+      38.945967,
+      14.168454
+     ]
+    },
+    "et-menelik": {
+     "at": [
+      38.928345,
+      14.17385
+     ]
+    },
+    "et-taytu": {
+     "at": [
+      38.921852,
+      14.163058
      ]
     },
     "it-baratieri": {
@@ -1128,12 +1130,16 @@
      "type": "advance",
      "path": [
       [
-       38.975601,
-       14.094712
+       39.013675,
+       14.238601
       ],
       [
-       38.987656,
-       14.127087
+       38.997908,
+       14.210722
+      ],
+      [
+       38.969155,
+       14.209823
       ]
      ]
     },
@@ -1142,12 +1148,12 @@
      "type": "attack",
      "path": [
       [
-       38.938509,
-       14.154966
+       38.928345,
+       14.194534
       ],
       [
-       38.975601,
-       14.142376
+       38.964518,
+       14.19993
       ]
      ]
     },
@@ -1156,12 +1162,40 @@
      "type": "advance",
      "path": [
       [
-       38.954273,
-       14.101007
+       39.01182,
+       14.22601
       ],
       [
-       38.953346,
-       14.107302
+       38.995125,
+       14.200829
+      ]
+     ]
+    },
+    {
+     "unit": "et-menelik",
+     "type": "advance",
+     "path": [
+      [
+       38.90423,
+       14.176548
+      ],
+      [
+       38.928345,
+       14.17385
+      ]
+     ]
+    },
+    {
+     "unit": "et-taytu",
+     "type": "advance",
+     "path": [
+      [
+       38.897737,
+       14.162159
+      ],
+      [
+       38.921852,
+       14.163058
       ]
      ]
     }
@@ -1169,8 +1203,8 @@
    "notes": [
     {
      "at": [
-      38.972819,
-      14.114497
+      38.981213,
+      14.204427
      ],
      "text": "Gap of about two miles",
      "kind": "label",
@@ -1187,8 +1221,8 @@
    "positions": {
     "it-albertone": {
      "at": [
-      38.942218,
-      14.112698
+      38.983068,
+      14.18734
      ],
      "state": "routed"
     },
@@ -1197,27 +1231,26 @@
     },
     "et-menelik": {
      "at": [
-      38.923672,
-      14.129785
+      38.953388,
+      14.172051
      ],
-     "facing": 140,
      "width": 1100,
      "state": "engaged"
     },
     "et-taytu": {
      "at": [
-      38.912545,
-      14.131584
+      38.958025,
+      14.157662
      ],
-     "facing": 140,
+     "facing": 35,
      "state": "engaged"
     },
     "et-mikael": {
      "at": [
-      38.932018,
-      14.141476
+      38.95617,
+      14.184642
      ],
-     "facing": 170
+     "facing": 140
     }
    },
    "moves": [
@@ -1226,12 +1259,12 @@
      "type": "rout",
      "path": [
       [
-       38.929236,
-       14.129785
+       38.966373,
+       14.171152
       ],
       [
-       38.942218,
-       14.112698
+       38.983068,
+       14.18734
       ]
      ]
     },
@@ -1240,12 +1273,12 @@
      "type": "charge",
      "path": [
       [
-       38.90049,
-       14.150469
+       38.928345,
+       14.17385
       ],
       [
-       38.923672,
-       14.129785
+       38.953388,
+       14.172051
       ]
      ]
     },
@@ -1254,12 +1287,12 @@
      "type": "flank",
      "path": [
       [
-       38.893071,
-       14.157664
+       38.921852,
+       14.163058
       ],
       [
-       38.912545,
-       14.131584
+       38.958025,
+       14.157662
       ]
      ]
     },
@@ -1268,12 +1301,12 @@
      "type": "flank",
      "path": [
       [
-       38.906054,
-       14.138778
+       38.935765,
+       14.182843
       ],
       [
-       38.932018,
-       14.141476
+       38.95617,
+       14.184642
       ]
      ]
     }
@@ -1281,8 +1314,8 @@
    "notes": [
     {
      "at": [
-      38.932945,
-      14.127087
+      38.970083,
+      14.175648
      ],
      "text": "Albertone captured",
      "kind": "capture",
@@ -1299,10 +1332,10 @@
    "positions": {
     "it-stevani": {
      "at": [
-      38.962619,
-      14.102805
+      38.99698,
+      14.209823
      ],
-     "facing": 330,
+     "facing": 270,
      "width": 300,
      "depth": 60,
      "state": "engaged",
@@ -1310,48 +1343,45 @@
     },
     "it-galliano": {
      "at": [
-      38.938509,
-      14.107752
+      38.98956,
+      14.18734
      ],
-     "facing": 330,
+     "facing": 250,
      "width": 250,
      "depth": 60,
      "state": "engaged",
      "conjectural": true
     },
     "it-arimondi": {
-     "at": [
-      38.953346,
-      14.104604
-     ],
      "state": "engaged"
     },
     "et-menelik": {
      "at": [
-      38.949636,
-      14.117195
+      38.988633,
+      14.218816
      ],
-     "facing": 160,
+     "facing": 135,
      "width": 1200,
      "depth": 350
     },
     "et-mikael": {
      "at": [
-      38.927381,
-      14.117195
+      38.977503,
+      14.183742
      ],
-     "facing": 140
+     "facing": 75
     },
     "et-taytu": {
      "at": [
-      38.924599,
-      14.125288
-     ]
+      38.976575,
+      14.174749
+     ],
+     "facing": 60
     },
     "it-albertone": {
      "at": [
-      38.947782,
-      14.101007
+      39.0044,
+      14.195433
      ]
     }
    },
@@ -1361,12 +1391,12 @@
      "type": "attack",
      "path": [
       [
-       38.923672,
-       14.129785
+       38.953388,
+       14.172051
       ],
       [
-       38.949636,
-       14.117195
+       38.988633,
+       14.218816
       ]
      ]
     },
@@ -1375,12 +1405,12 @@
      "type": "attack",
      "path": [
       [
-       38.932018,
-       14.141476
+       38.95617,
+       14.184642
       ],
       [
-       38.927381,
-       14.117195
+       38.977503,
+       14.183742
       ]
      ]
     },
@@ -1389,12 +1419,12 @@
      "type": "advance",
      "path": [
       [
-       38.912545,
-       14.131584
+       38.958025,
+       14.157662
       ],
       [
-       38.924599,
-       14.125288
+       38.976575,
+       14.174749
       ]
      ]
     },
@@ -1403,12 +1433,12 @@
      "type": "retreat",
      "path": [
       [
-       38.942218,
-       14.112698
+       38.983068,
+       14.18734
       ],
       [
-       38.947782,
-       14.101007
+       39.0044,
+       14.195433
       ]
      ]
     }
@@ -1416,8 +1446,8 @@
    "notes": [
     {
      "at": [
-      38.954273,
-      14.118094
+      38.988633,
+      14.223312
      ],
      "text": "Zeban Daaro spur taken",
      "kind": "clash",
@@ -1437,10 +1467,10 @@
     },
     "it-ellena": {
      "at": [
-      38.9552,
-      14.092913
+      38.997908,
+      14.190038
      ],
-     "facing": 330,
+     "facing": 250,
      "width": 450,
      "depth": 90,
      "state": "engaged"
@@ -1453,17 +1483,16 @@
     },
     "et-menelik": {
      "at": [
-      38.948709,
-      14.110899
+      38.992343,
+      14.21342
      ],
-     "facing": 170
+     "facing": 150
     },
     "et-mikael": {
      "at": [
-      38.935727,
-      14.107302
-     ],
-     "facing": 150
+      38.983068,
+      14.18734
+     ]
     }
    },
    "moves": [
@@ -1472,12 +1501,12 @@
      "type": "advance",
      "path": [
       [
-       38.954273,
-       14.084819
+       39.032225,
+       14.234104
       ],
       [
-       38.9552,
-       14.092913
+       38.997908,
+       14.190038
       ]
      ]
     },
@@ -1486,12 +1515,12 @@
      "type": "attack",
      "path": [
       [
-       38.949636,
-       14.117195
+       38.988633,
+       14.218816
       ],
       [
-       38.948709,
-       14.110899
+       38.992343,
+       14.21342
       ]
      ]
     },
@@ -1500,12 +1529,12 @@
      "type": "attack",
      "path": [
       [
-       38.927381,
-       14.117195
+       38.977503,
+       14.183742
       ],
       [
-       38.935727,
-       14.107302
+       38.983068,
+       14.18734
       ]
      ]
     }
@@ -1513,8 +1542,8 @@
    "notes": [
     {
      "at": [
-      38.939436,
-      14.103705
+      38.986778,
+      14.183742
      ],
      "text": "Galliano killed after battalion breaks",
      "kind": "death",
@@ -1531,42 +1560,42 @@
    "positions": {
     "it-arimondi": {
      "at": [
-      38.958909,
-      14.07043
+      39.01553,
+      14.244896
      ],
-     "facing": 180,
+     "facing": 30,
      "state": "routed"
     },
     "it-stevani": {
      "at": [
-      38.967255,
-      14.075826
+      39.023878,
+      14.251191
      ],
-     "facing": 180,
+     "facing": 30,
      "state": "routed"
     },
     "it-ellena": {
      "at": [
-      38.949636,
-      14.068631
+      39.00811,
+      14.238601
      ],
-     "facing": 180,
+     "facing": 30,
      "state": "routed"
     },
     "et-mikael": {
      "at": [
-      38.953346,
-      14.084819
+      39.0044,
+      14.22601
      ],
-     "facing": 180,
+     "facing": 30,
      "conjectural": true
     },
     "et-menelik": {
      "at": [
-      38.949636,
-      14.101906
+      38.998835,
+      14.218816
      ],
-     "facing": 180,
+     "facing": 30,
      "conjectural": true
     }
    },
@@ -1576,12 +1605,12 @@
      "type": "retreat",
      "path": [
       [
-       38.953346,
-       14.104604
+       38.995125,
+       14.200829
       ],
       [
-       38.958909,
-       14.07043
+       39.01553,
+       14.244896
       ]
      ]
     },
@@ -1590,12 +1619,12 @@
      "type": "retreat",
      "path": [
       [
-       38.962619,
-       14.102805
+       38.99698,
+       14.209823
       ],
       [
-       38.967255,
-       14.075826
+       39.023878,
+       14.251191
       ]
      ]
     },
@@ -1604,12 +1633,12 @@
      "type": "retreat",
      "path": [
       [
-       38.9552,
-       14.092913
+       38.997908,
+       14.190038
       ],
       [
-       38.949636,
-       14.068631
+       39.00811,
+       14.238601
       ]
      ]
     },
@@ -1618,12 +1647,12 @@
      "type": "pursuit",
      "path": [
       [
-       38.935727,
-       14.107302
+       38.983068,
+       14.18734
       ],
       [
-       38.953346,
-       14.084819
+       39.0044,
+       14.22601
       ]
      ]
     },
@@ -1632,12 +1661,12 @@
      "type": "pursuit",
      "path": [
       [
-       38.948709,
-       14.110899
+       38.992343,
+       14.21342
       ],
       [
-       38.949636,
-       14.101906
+       38.998835,
+       14.218816
       ]
      ]
     }
@@ -1645,11 +1674,20 @@
    "notes": [
     {
      "at": [
-      38.954273,
-      14.092014
+      39.01182,
+      14.231406
      ],
      "text": "Cella's Alpini rearguard destroyed",
      "kind": "death",
+     "conjectural": true
+    },
+    {
+     "at": [
+      39.016458,
+      14.274574
+     ],
+     "text": "Brusati's rearguard, between Yeha and Kokma",
+     "kind": "event",
      "conjectural": true
     }
    ],
@@ -1663,18 +1701,18 @@
    "positions": {
     "et-makonnen": {
      "at": [
-      38.984874,
-      14.13698
+      38.958953,
+      14.208024
      ],
-     "facing": 200,
+     "facing": 80,
      "width": 1000
     },
     "et-menelik2": {
      "at": [
-      38.973746,
-      14.115396
+      38.979358,
+      14.215219
      ],
-     "facing": 60,
+     "facing": 200,
      "width": 700,
      "depth": 250,
      "state": "engaged",
@@ -1682,10 +1720,10 @@
     },
     "it-dabormida": {
      "at": [
-      38.984874,
-      14.125288
+      38.976575,
+      14.207125
      ],
-     "facing": 190,
+     "facing": 100,
      "state": "routed"
     }
    },
@@ -1695,12 +1733,12 @@
      "type": "attack",
      "path": [
       [
-       38.975601,
-       14.142376
+       38.964518,
+       14.19993
       ],
       [
-       38.984874,
-       14.13698
+       38.958953,
+       14.208024
       ]
      ]
     },
@@ -1709,26 +1747,26 @@
      "type": "flank",
      "path": [
       [
-       38.954273,
-       14.12349
+       38.988633,
+       14.218816
       ],
       [
-       38.973746,
-       14.115396
+       38.979358,
+       14.215219
       ]
      ]
     },
     {
      "unit": "it-dabormida",
-     "type": "attack",
+     "type": "retreat",
      "path": [
       [
-       38.987656,
-       14.127087
+       38.969155,
+       14.209823
       ],
       [
-       38.984874,
-       14.125288
+       38.976575,
+       14.207125
       ]
      ]
     }
@@ -1736,8 +1774,8 @@
    "notes": [
     {
      "at": [
-      38.990438,
-      14.116295
+      38.98956,
+      14.203527
      ],
      "text": "Rayneri holds the way to Erara",
      "kind": "event",
@@ -1754,20 +1792,26 @@
    "positions": {
     "it-ellena": {
      "at": [
-      38.949636,
-      14.047048
+      39.013675,
+      14.261983
      ]
     },
     "it-arimondi": {
      "at": [
-      38.957055,
-      14.04345
+      39.021095,
+      14.26648
      ]
     },
     "it-stevani": {
      "at": [
-      38.966328,
-      14.047048
+      39.028515,
+      14.263782
+     ]
+    },
+    "it-dabormida": {
+     "at": [
+      39.013675,
+      14.230507
      ]
     },
     "it-albertone": {
@@ -1789,12 +1833,12 @@
      "type": "retreat",
      "path": [
       [
-       38.949636,
-       14.068631
+       39.00811,
+       14.238601
       ],
       [
-       38.949636,
-       14.047048
+       39.013675,
+       14.261983
       ]
      ]
     },
@@ -1803,12 +1847,12 @@
      "type": "retreat",
      "path": [
       [
-       38.958909,
-       14.07043
+       39.01553,
+       14.244896
       ],
       [
-       38.957055,
-       14.04345
+       39.021095,
+       14.26648
       ]
      ]
     },
@@ -1817,12 +1861,30 @@
      "type": "retreat",
      "path": [
       [
-       38.967255,
-       14.075826
+       39.023878,
+       14.251191
       ],
       [
-       38.966328,
-       14.047048
+       39.028515,
+       14.263782
+      ]
+     ]
+    },
+    {
+     "unit": "it-dabormida",
+     "type": "retreat",
+     "path": [
+      [
+       38.976575,
+       14.207125
+      ],
+      [
+       39.00069,
+       14.19993
+      ],
+      [
+       39.013675,
+       14.230507
       ]
      ]
     }

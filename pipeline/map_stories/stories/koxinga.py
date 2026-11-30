@@ -13,17 +13,21 @@ TONGAN = (118.15, 24.73)
 PASS = (118.0, 27.3)
 ZHOUSHAN = (122.203, 29.987)
 NANJING = (118.779, 32.044)
-CHONGMING = (121.45, 31.65)
 PENGHU = (119.566, 23.570)
 TAINAN = (120.185, 22.991)
 ZEELANDIA = (120.161, 23.002)
 LUZON_MANILA = (120.980, 14.590)
 HIRADO = (129.554, 33.368)
 
-FLEET_SOUTH = [XIAMEN, (118.9, 24.0), PENGHU]
+NANJING_RIVER = (118.75, 32.10)
+FLEET_SOUTH = [KINMEN, (118.9, 24.0), PENGHU]
 FLEET_TAIWAN = [PENGHU, (120.0, 23.3), ZEELANDIA]
-YANGTZE = [XIAMEN, (120.5, 26.5), (122.0, 29.0), ZHOUSHAN, (122.2, 30.8), CHONGMING, (120.0, 32.0), NANJING]
-MANILA_LEG = [TAINAN, (120.4, 21.5), (120.2, 18.0), LUZON_MANILA]
+RIVER = [(122.1, 31.35), (121.6, 31.5), (121.15, 31.72), (120.75, 31.92), (120.27, 31.95), (119.95, 32.05),
+         (119.75, 32.25), (119.45, 32.25), (119.1, 32.25), (118.85, 32.17)]
+YANGTZE = [ZHOUSHAN, (122.2, 30.8), *RIVER, NANJING_RIVER]
+COAST_SOUTH = [(122.9, 30.4), (122.9, 29.8), (122.6, 29.0), (121.9, 28.0), (121.0, 27.0), (120.3, 26.2),
+               (119.9, 25.2), (119.2, 24.6), (118.3, 24.33)]
+MANILA_LEG = [TAINAN, (120.4, 21.5), (120.2, 18.0), (119.7, 16.2), (119.6, 15.5), (120.1, 14.5), (120.6, 14.33), LUZON_MANILA]
 FUJIAN_LAND = [PASS, FUZHOU]
 
 MING = ("Southern Ming", "Q1198163")
@@ -37,7 +41,7 @@ SPAIN = ("Captaincy General of the Philippines", "Q2721139")
 def build() -> dict:
     st = Story()
     st.step("fall-of-fujian", "The Qing break into Fujian", "September–October 1646",
-            """The Southern Ming court at Fuzhou lived under the protection of the Zheng family fleet and army. Koxinga, young and newly honoured with the imperial surname, had begun to lead Ming troops. His father Zheng Zhilong would not back a counteroffensive and ordered the defender of the Xianxia Pass to fall back, so the Qing columns crossed the mountains of northern Fujian almost unopposed. The Longwu Emperor was captured and executed in October. The family's strength lay at sea and on the coast, not in the passes the court relied on.""",
+            """The Longwu Emperor's Southern Ming court sat at Fuzhou, a city the Zheng family controlled, and was safe for a time behind Fujian's natural defences and the family's military resources. Koxinga, newly honoured with the imperial surname, had begun to lead Ming troops. His father Zheng Zhilong would not back a counteroffensive and ordered the defender of the Xianxia Pass to fall back to Fuzhou, so the Qing met little resistance, and in September they broke through the poorly defended mountain passes into Fujian. Zheng Zhilong withdrew to his coastal fortress and the emperor faced the Qing alone. The Longwu Emperor was captured and executed in October.""",
             date=when(1646, 9, end=(1646, 10)), camera={"center": [119.0, 26.5], "zoom": 5.4},
             entities=[ent(*MING, role="court at Fuzhou", show=True), ent(*QING, role="invaders", show=True),
                       ent("Zhu Yujian", "Q45697", role="Longwu Emperor"), ent("Zheng Zhilong", "Q652211", role="withheld support")])
@@ -47,16 +51,15 @@ def build() -> dict:
     conj(st)
 
     st.step("surrender", "Zheng Zhilong surrenders", "November 1646",
-            """Qing envoys offered Zheng Zhilong the governorship of Fujian and Guangdong, and on 21 November 1646 he gave himself up at Fuzhou against his family's wishes. His son did not follow. Koxinga and his uncles inherited the family's military forces, and Koxinga worked from the Xiamen area, recruiting men for several months. The surrender split the house of Zheng: the father went north into Qing service, the son kept the ships.""",
+            """Qing envoys offered Zheng Zhilong the governorship of Fujian and Guangdong, and on 21 November 1646 he gave himself up at Fuzhou against his family's wishes. His son did not follow. Koxinga and his uncles were left to lead the family's military forces, and Koxinga worked from the Xiamen area, recruiting men for several months. The surrender split the house of Zheng: the Qing put the father under house arrest and took him to Beijing, while the son took to the sea.""",
             date=when(1646, 11), camera={"center": [118.9, 25.3], "zoom": 6.0},
             entities=[ent("Zheng Zhilong", "Q652211", role="surrendered"), ent(*QING, show=True),
-                      ent("Koxinga", "Q197615", role="took the fleet"), ent("Xiamen", "Q68744", role="his base")])
+                      ent("Koxinga", "Q197615", role="fought on"), ent("Xiamen", "Q68744", role="his base")])
     st.state("xiamen", active=True)
-    st.put("zheng-fleet", start=list(FUZHOU), at=list(XIAMEN), move="sail", via=[(119.6, 25.5), (119.0, 24.9)])
-    conj(st)
+    st.put("zheng-fleet", at=list(XIAMEN))
 
     st.step("raids", "Amphibious raids and the loss of Anping", "1647",
-            """With naval superiority Koxinga raided Manchu-held Fujian from the sea and took Tong'an in Quanzhou prefecture in early 1647, but his troops could not hold what they had won. A Qing counterattack in the spring stormed Anping, the family's home town. His mother, Lady Tagawa, who had come from Japan in 1645 and had refused to follow her husband into surrender, was caught there and died by her own hand according to the traditional account.""",
+            """With naval superiority Koxinga raided Manchu-held Fujian from the sea and took Tong'an in Quanzhou prefecture in early 1647, but his troops could not hold what they had won. A Qing counterattack in the spring stormed Anping, the family's home town. His mother, Lady Tagawa, who had come from Japan in 1645 and had not followed her husband into surrender, was caught there and died by her own hand according to the traditional account.""",
             date=when(1647, 1, end=(1647, 5)), camera={"center": [118.4, 24.8], "zoom": 7.0},
             entities=[ent("Tagawa Matsu", "Q699779", role="his mother"), ent("Hirado", "Q328601", role="his birthplace")])
     st.state("tongan", active=True, state="captured", by="z")
@@ -64,16 +67,17 @@ def build() -> dict:
     st.put("qing", start=list(FUZHOU), at=list(QUANZHOU), move="advance")
     conj(st)
 
-    st.step("yanping", "Prince of Yanping", "1650–1654",
-            """By 1650 Koxinga headed the Zheng family and pledged himself to the Yongli Emperor, who named him Prince of Yanping. He could do nothing for the fugitive court and turned instead to making his own position on the southeast coast secure, winning a run of successes in southern Fujian in 1651 and 1652. Zheng Zhilong, writing from Beijing, urged talks, and the negotiations dragged on until November 1654 before failing. The Qing then named Prince Jidu to lead an attack on his territory.""",
-            date=when(1650, 1, end=(1654, 11)), camera={"center": [118.2, 24.8], "zoom": 6.6},
+    st.step("yanping", "Prince of Yanping", "1650–1655",
+            """By 1650 Koxinga headed the Zheng family and pledged himself to the Yongli Emperor. He could do nothing for the fugitive court and turned instead to making his own position on the southeast coast secure, winning a run of successes in southern Fujian in 1651 and 1652. Zheng Zhilong, writing from Beijing, urged talks, and the negotiations dragged on until November 1654 before failing. The Qing then named Prince Jidu to lead an attack on his territory. In 1655 the Yongli Emperor made Koxinga Prince of Yanping.""",
+            date=when(1650, 1, end=(1655, 12)), camera={"center": [118.2, 24.8], "zoom": 6.6},
             entities=[ent("Zhu Youlang", "Q1326844", role="Yongli Emperor"), ent(*MING, show=True), ent("Ming Zheng", "Q11088223", role="the Zheng regime")])
-    st.state("fujian-zone", active=True, area=hull(XIAMEN, KINMEN, QUANZHOU, TONGAN, km=40))
+    st.state("fujian-zone", active=True, area=hull(XIAMEN, KINMEN, km=40))
     st.put("zheng-fleet", at=list(XIAMEN), move="sail", via=[(118.2, 24.6)])
     st.hide("qing")
+    st.state("qing-route", active=False)
 
     st.step("kinmen", "Defeat of the Qing fleet at Kinmen", "May 1656",
-            """On 9 May 1656 Prince Jidu attacked Kinmen, the island off Xiamen where Koxinga trained his troops. A great storm helped the defenders, and the Manchus lost most of their fleet. Koxinga had already sent a naval commander to take Zhoushan, and with Qing sea power in Fujian briefly gone he could send a large army there as a base for an advance on Nanjing. The clash made the Zheng fleet the strongest force on the coast.""",
+            """On 9 May 1656 Prince Jidu attacked Kinmen, the island off Xiamen where Koxinga trained his troops. A great storm helped the defenders, and the Manchus lost most of their fleet. Koxinga had already sent a naval commander to take Zhoushan, and with Qing sea power in Fujian briefly gone he could send a large army there as a base for an advance on Nanjing.""",
             date=when(1656, 5, end=(1656, 6)), camera={"center": [119.5, 26.5], "zoom": 5.4},
             entities=[ent(*QING, show=True)])
     st.state("kinmen", active=True, state="held")
@@ -83,39 +87,39 @@ def build() -> dict:
     conj(st)
 
     st.step("nanjing", "The Yangtze campaign and Nanjing", "August–September 1659",
-            """Koxinga's fleet sailed from the Zhoushan base up the Yangtze and, after taking many counties by surprise, laid siege to Nanjing from 24 August. He had announced the decisive battle in advance, which gave the Qing time to prepare. The siege lasted almost three weeks, his troops never closed the encirclement, and Qing cavalry sorties beat his men. A threat to the Grand Canal supply line had alarmed Beijing, but the army was defeated and slipped back to its ships.""",
+            """In 1659 Koxinga's fleet sailed up the Yangtze and, after taking many counties by surprise, laid siege to Nanjing from 24 August. He had announced the decisive battle in advance, which gave the Qing time to prepare. The siege lasted almost three weeks, his troops never closed the encirclement, and Qing cavalry sorties beat his men. A threat to the Grand Canal supply line had alarmed Beijing, but the army was defeated and slipped back to its ships.""",
             date=when(1659, 8, end=(1659, 9)), camera={"center": [120.0, 30.5], "zoom": 5.0},
             entities=[ent("Nanjing", "Q16666", role="besieged city"), ent(*QING, show=True)])
     st.hide("qing-fleet")
     st.state("yangtze-route", active=True, line=sea_chain(YANGTZE))
     st.state("nanjing", active=True, state="contested")
-    st.put("zheng-fleet", start=list(KINMEN), at=list(NANJING), move="sail", via=YANGTZE[1:-1])
-    st.put("zheng-army", start=list(ZHOUSHAN), at=list(NANJING), move="march", via=[CHONGMING])
+    st.put("zheng-fleet", at=list(NANJING_RIVER), move="sail", via=[*reversed(COAST_SOUTH), *YANGTZE[1:-1]])
+    st.put("zheng-army", start=list(RIVER[-1]), at=list(NANJING), move="landing")
     conj(st)
 
     st.step("retreat", "Back to the coast and a new horizon", "Autumn 1659–1660",
-            """After the defeat the Zheng forces withdrew down the river to their ships, and the hold on the Zhoushan and Fujian coast grew harder to keep. The attempt to reach the Ming's old capital had failed, and the Qing were pressing the coast. Koxinga began to look for a base beyond reach of the mainland armies. Taiwan, held by the Dutch East India Company's colony, lay across the strait from Xiamen.""",
+            """After the defeat at Nanjing the Zheng forces slipped back to their ships. Koxinga judged that the Qing had made their position in China secure, while his own troops needed more supplies and soldiers, and he began to look for a new base. He Bin, a Chinese man working for the Dutch East India Company on Taiwan, fled to Koxinga's base at Xiamen and gave him a map of the island.""",
             date=when(1659, 9, end=(1660, 12)), camera={"center": [120.3, 28.5], "zoom": 5.0},
             entities=[ent(*DUTCH, role="the island's colonists", show=True)])
     st.state("nanjing", state="held")
-    st.put("zheng-fleet", at=list(XIAMEN), move="sail", via=[(121.5, 30.5), (122.0, 29.0), (120.5, 26.5)])
+    st.put("zheng-fleet", at=list(XIAMEN), move="sail", via=[*reversed(RIVER), *COAST_SOUTH])
     st.hide("zheng-army")
     conj(st)
 
     st.step("landing", "Landing on Taiwan", "March–May 1661",
             """In spring 1661 Koxinga took a large fleet from Kinmen, off Xiamen, by way of the Penghu islands and landed at Lakjemuyse near Fort Zeelandia. Aboriginal groups who had stood with the Dutch against the Guo Huaiyi rising of 1652 now went over to him, and he had a musketeer regiment of former Portuguese and Dutch slaves. On 4 April Valentyn surrendered Fort Provintia, and on 7 April the Chinese army surrounded Fort Zeelandia. Koxinga's claim was that the island had always belonged to China.""",
-            date=when(1661, 3, end=(1661, 4)), camera={"center": [120.3, 23.3], "zoom": 7.2},
+            date=when(1661, 3, end=(1661, 5)), camera={"center": [120.3, 23.3], "zoom": 7.2},
             entities=[ent(*DUTCH, show=True), ent(*VOC, role="colonial power"), ent("Siege of Fort Zeelandia", "Q697621", role="the siege begins")])
     st.state("taiwan-route", active=True, line=sea_chain(FLEET_SOUTH, FLEET_TAIWAN))
     st.state("fujian-zone", active=False)
     st.state("provintia", active=True, state="captured", by="z")
     st.state("zeelandia", active=True, state="contested")
-    st.put("zheng-fleet", start=list(XIAMEN), at=[120.05, 23.05], move="sail", via=[(118.9, 24.0), PENGHU, (119.9, 23.3)])
+    st.put("zheng-fleet", at=[120.05, 23.05], move="sail", via=[KINMEN, (118.9, 24.0), PENGHU, (119.9, 23.3)])
     st.put("zheng-army", start=[120.05, 23.05], at=[120.17, 23.0], move="landing")
     st.put("dutch-fleet", start=[120.12, 22.95], at=list(ZEELANDIA), move="back_water")
     conj(st)
 
-    st.step("blockade", "Assault repelled, blockade and relief fleets", "April–December 1661",
+    st.step("blockade", "Assault repelled, blockade and relief fleet", "April–December 1661",
             """Koxinga's first night bombardment and assault on Zeelandia was driven back with the loss of hundreds of his best soldiers, so he chose to starve the fort out. A relief fleet of twelve ships and 700 men sent from Batavia reached Taiwan on 5 July, and on 23 July it fought a major action against his blockade. A second attempt in October also failed, with the flagship Koukercken aground and sunk. In December deserting German mercenaries reported low morale, and a new assault was beaten off.""",
             date=when(1661, 4, end=(1661, 12)), camera={"center": [120.1, 23.0], "zoom": 8.4},
             entities=[ent("Frederick Coyett", "Q704384", role="Dutch governor"), ent(*VOC, show=True)])
@@ -124,12 +128,12 @@ def build() -> dict:
     st.put("zheng-army", at=[120.18, 23.01], move="march")
 
     st.step("surrender-fort", "Fall of Fort Zeelandia", "January–February 1662",
-            """In January 1662 a German sergeant, Hans Jurgen Radis, is said to have told Koxinga that a redoubt held the key to the fort, and it fell within a day. This comes from Governor Coyett's own account, which Chinese records do not support. A bombardment began on 12 January, and on 1 February 1662 Coyett surrendered. Thirty-eight years of Dutch rule ended, and the Kingdom of Tungning took over the island.""",
+            """In January 1662 a German sergeant, Hans Jurgen Radis, is said to have defected and shown Koxinga how to take the fortress from a redoubt whose importance the Chinese had missed, and the redoubt fell within a day. The claim comes from the account Governor Coyett wrote after the siege, which scholars note sought to clear him of blame; a Swiss soldier also wrote of the betrayal, but Ming records mention no defector. A bombardment began on 12 January, and on 1 February 1662 Coyett surrendered. Thirty-eight years of Dutch rule ended, and the Kingdom of Tungning took over the island.""",
             date=when(1662, 1, end=(1662, 2)), camera={"center": [120.15, 23.0], "zoom": 9.0},
             entities=[ent("Siege of Fort Zeelandia", "Q697621", role="siege ends"), ent(*TUNG, role="successor state"),
                       ent("Frederick Coyett", "Q704384", role="surrendered")])
     st.state("zeelandia", state="captured", by="z")
-    st.state("tainan", active=True, state="founded")
+    st.state("tainan", active=True, state="held")
     st.hide("dutch-fleet")
     st.put("zheng-army", at=list(ZEELANDIA), move="attack")
 
@@ -165,7 +169,7 @@ def build() -> dict:
         march("yangtze-route", "Yangtze expedition, 1659", sea_chain(YANGTZE), route_kind="campaign"),
         march("taiwan-route", "Crossing to Taiwan, 1661", sea_chain(FLEET_SOUTH), route_kind="voyage"),
         march("manila-route", "Envoy to Manila, 1662", sea_chain(MANILA_LEG), route_kind="voyage"),
-        region("fujian-zone", "extent", "Zheng-held coast, c. 1650", hull(XIAMEN, KINMEN, QUANZHOU, km=40), side="z"),
+        region("fujian-zone", "extent", "Zheng-held coast, c. 1650", hull(XIAMEN, KINMEN, km=40), side="z"),
         region("tungning", "extent", "Zheng rule on Taiwan, 1662", hull(TAINAN, ZEELANDIA, km=25), side="z"),
     ]
     return st.doc(
@@ -174,9 +178,9 @@ def build() -> dict:
         title="Koxinga and the Zheng fleet, 1646–1662", date_label="1646–1662", year=1646,
         period={"start": {"year": 1646, "month": 9}, "end": {"year": 1662, "month": 6}},
         camera={"center": [119.5, 26.0], "zoom": 5.0},
-        intro="""When the Qing swept into Fujian in 1646 the Zheng family held the coast through its ships, and its heir, known as Koxinga, kept the fleet while his father surrendered. For sixteen years he fought the Qing from the sea: raids on the mainland, the victory at Kinmen, and a failed drive up the Yangtze to Nanjing in 1659. Then he turned to Taiwan, landed in 1661, outlasted two Dutch relief fleets and took Fort Zeelandia on 1 February 1662. The story follows these moves to his death that June, with a last threat to Manila. It is a story of a maritime regime that lost the mainland and found an island, and its sources are mostly Chinese and Dutch accounts that disagree on details.""",
+        intro="""When the Qing invaded Fujian in 1646, Zheng Zhilong, the Longwu Emperor's strongest ally, surrendered, while his son, known as Koxinga, took to the sea. With his fleet he fought the Qing from the coast: raids on the mainland, the victory at Kinmen, and a failed drive up the Yangtze to Nanjing in 1659. Then he turned to Taiwan, landed in 1661, beat off a Dutch relief fleet and took Fort Zeelandia on 1 February 1662. The story follows these moves to his death that June, with a last threat to Manila. It is the story of a maritime power that could not defeat the Qing on the mainland and made Taiwan its base, and part of the Dutch account of the siege finds no echo in Ming records.""",
         outcome="""Koxinga drove the Dutch from Taiwan and founded the Kingdom of Tungning, which his heirs held until 1683, but he died in 1662 before his planned invasion of Luzon.""",
-        uncertainty="""All sea and land routes, the Xianxia Pass position, the Zheng-held coastal zone and the Taiwan area are reconstructed from the narrative, not traced by the sources. The Yangtze expedition is dated 1659 from general knowledge, as the section read gives only the day. Radis's defection rests on Coyett's account alone and Chinese records do not mention it. Accounts of Koxinga's death differ: illness, probably malaria, or a fit of madness in Qing history. Unit positions are schematic, and no trans-Pacific leg is drawn.""",
+        uncertainty="""All sea and land routes, the Xianxia Pass position, the Zheng-held coastal zone and the area of Zheng rule on Taiwan are approximate reconstructions, and unit positions are schematic. Some dates differ between accounts: the Longwu Emperor's capture is put on 6 October 1646 or in August, Zheng Zhilong's surrender on 21 November 1646 or in December, and the attempt on Nanjing in 1659 either from 24 August or in June. The title of Prince of Yanping is dated 1655; another account names it with his pledge to the Yongli Emperor by 1650 without giving a year. Coyett's surrender is dated 1 February 1662; one account gives 10 February. Radis's defection is told in Coyett's account and independently by a Swiss soldier; another version says the claim appears only in Coyett's account and has Radis warn Koxinga away from ramparts the Dutch would blow up. Ming records mention no defector. Accounts of Koxinga's death differ: contemporaries named heat stroke and cold, modern historians suspect malaria, suggested causes also include pneumonia and dysentery, and Qing history claimed a fit of madness.""",
         legend=[{"swatch": "#1d4ed8", "label": "Zheng fleet and routes (reconstructed)", "style": "line"},
                 {"swatch": "#b91c1c", "label": "Qing", "style": "dot"},
                 {"swatch": "#ea580c", "label": "Dutch", "style": "dot"}],

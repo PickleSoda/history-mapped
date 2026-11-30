@@ -25,9 +25,9 @@
   ],
   "zoom": 2.4
  },
- "intro": "John Hawkins of Plymouth (1532-1595) led the first English slaving voyages across the Atlantic. Between 1562 and 1568 he took ships to the Guinea coast, seized or bought several hundred people on each voyage, and forced their sale in Spanish Caribbean ports that were closed to English trade. The first two ventures were very profitable and Queen Elizabeth lent a ship to the second. The third ended in 1568 at San Juan de Ulua, where Spanish forces destroyed most of his fleet. Hawkins went on to modernise the Royal Navy as its Treasurer, served against the Spanish Armada in 1588, and died at sea off Puerto Rico in 1595. This story follows his voyages by sea and tells the suffering of the captives plainly.",
- "outcome": "Hawkins opened English participation in the Atlantic slave trade, then rebuilt the navy; he died at sea in 1595 after his last Caribbean venture.",
- "uncertainty": "Every sea track is reconstructed: the sources name ports and dates, not courses, so waypoints follow the usual routes by the Canaries, Cape Verde and the trade winds, and the return legs are guessed. The Florida Straits passage to Fort Caroline is plausible, not logged; the Fort Caroline point is the modern memorial. Lovell's 1566 Caribbean landing place is unrecorded, and the marker is conjectural. The 1588 step shows Plymouth only. The 1595 course to Puerto Rico is inferred from a report that he died near the island, and San Juan stands for that place. Sources differ in spelling and details such as Hawkins's birth date.",
+ "intro": "John Hawkins of Plymouth (1532-1595) pioneered English involvement in the Atlantic slave trade. Between 1562 and 1568 he took ships to the Guinea coast, seized or bought several hundred people on each of his voyages, and sold them, at times by force, in Spanish Caribbean ports where he had no permission to trade. The first two ventures were very profitable, and Queen Elizabeth provided a ship for the second. The third ended in 1568 at San Juan de Ulua, where Spanish forces sank or captured four of his six ships. Hawkins went on to modernise the Royal Navy as its Treasurer, served against the Spanish Armada in 1588, and died at sea off Puerto Rico in 1595.",
+ "outcome": "Hawkins pioneered English involvement in the Atlantic slave trade, then rebuilt the navy as its Treasurer; he died at sea in 1595 during his last Caribbean expedition.",
+ "uncertainty": "Every sea track is reconstructed: only ports and dates are recorded, not courses, so the tracks follow the usual routes by the Canaries, Cape Verde and the trade winds, and the return legs are guessed. The second voyage's African stops are not named; its track ends on the Sierra Leone coast, as on the first voyage. The Florida Straits passage is plausible, not logged; the fort's exact site is unknown, so it is placed near the modern national memorial. Lovell's 1566 Caribbean landing place is unrecorded and is placed by conjecture. For 1588, Plymouth, where the fleet set out, stands for the campaign. Hawkins is reported only to have died at sea close to Puerto Rico, so his death is placed off San Juan. His exact birth date is unknown, likely between November 1532 and March 1533, and his name is also spelled Hawkyns. Accounts of the third voyage's captives differ: one gives over 500 seized with the help of a local king in Sierra Leone, and elsewhere 400 captured in West Africa; another gives 400-500 taken on in Guinea in early February 1568; a third has Hawkins allied with two local kings for several hundred prisoners, of whom, according to Harry Kelsey, the kings kept the larger share. Hawkins's 1588 rank is given both as vice-admiral and, in an account that names Drake as vice admiral under Lord Howard of Effingham, as rear admiral. Richard Hawkins's capture is dated 1593 in one account; in another he leaves Plymouth in 1593 and surrenders at San Mateo Bay on 1 July 1594.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -45,6 +45,26 @@
    "title": "Battle of San Juan de Ulúa — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Battle_of_San_Juan_de_Ul%C3%BAa",
    "kind": "web"
+  },
+  {
+   "title": "Fort Caroline — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fort_Caroline",
+   "kind": "web"
+  },
+  {
+   "title": "Spanish Armada — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spanish_Armada",
+   "kind": "web"
+  },
+  {
+   "title": "Francis Drake — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Francis_Drake",
+   "kind": "web"
+  },
+  {
+   "title": "Richard Hawkins — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Richard_Hawkins",
+   "kind": "web"
   }
  ],
  "sides": [
@@ -58,8 +78,8 @@
    "name": "Spain",
    "color": "#ca8a04",
    "polity": {
-    "name": "Spanish West Indies",
-    "wikidata": "Q12213222"
+    "name": "Spanish Empire",
+    "wikidata": "Q80702"
    }
   }
  ],
@@ -101,7 +121,7 @@
   {
    "id": "dakar",
    "kind": "port",
-   "label": "Dakar",
+   "label": "Cap-Vert (modern Dakar)",
    "at": [
     -17.432,
     14.673
@@ -150,8 +170,7 @@
    ],
    "active": false,
    "entity": {
-    "name": "Puerto Rico",
-    "wikidata": "Q1183"
+    "name": "Puerto Rico"
    }
   },
   {
@@ -739,6 +758,14 @@
     [
      -71.074,
      19.884
+    ],
+    [
+     -71.3,
+     19.98
+    ],
+    [
+     -71.6,
+     19.98
     ],
     [
      -71.66,
@@ -1535,40 +1562,48 @@
      10.55
     ],
     [
-     -68.1411,
-     11.2668
+     -67.9316,
+     11.075
     ],
     [
-     -68.3201,
-     11.9834
+     -67.9,
+     11.6
     ],
     [
-     -68.5,
-     12.7
+     -67.9998,
+     12.075
     ],
     [
-     -69.1667,
-     12.7017
+     -68.1,
+     12.55
     ],
     [
-     -69.8333,
-     12.7017
+     -68.9,
+     12.75
+    ],
+    [
+     -69.7,
+     12.7512
     ],
     [
      -70.5,
+     12.75
+    ],
+    [
+     -71.1001,
+     12.7257
+    ],
+    [
+     -71.7,
      12.7
     ],
     [
-     -71.2507,
-     12.451
+     -72.3,
+     12.35
     ],
     [
-     -72.0,
-     12.2
-    ],
-    [
-     -72.4555,
-     11.9004
+     -72.6054,
+     11.9752
     ],
     [
      -72.91,
@@ -1663,36 +1698,48 @@
      23.6
     ],
     [
-     -83.6719,
-     24.0045
+     -83.7693,
+     23.8368
     ],
     [
-     -82.8386,
-     24.4046
+     -83.036,
+     24.0702
     ],
     [
-     -82.0,
-     24.8
+     -82.3,
+     24.3
     ],
     [
-     -81.4057,
-     25.3691
+     -81.6503,
+     24.3614
     ],
     [
-     -80.8057,
-     25.9358
+     -81.0,
+     24.42
+    ],
+    [
+     -80.6009,
+     24.6855
     ],
     [
      -80.2,
-     26.5
+     24.95
     ],
     [
-     -80.1015,
-     27.3334
+     -79.9,
+     25.8
     ],
     [
-     -80.0015,
-     28.1667
+     -79.9,
+     26.6
+    ],
+    [
+     -79.9,
+     27.4
+    ],
+    [
+     -79.9,
+     28.2
     ],
     [
      -79.9,
@@ -2493,40 +2540,48 @@
      10.55
     ],
     [
-     -68.1411,
-     11.2668
+     -67.9316,
+     11.075
     ],
     [
-     -68.3201,
-     11.9834
+     -67.9,
+     11.6
     ],
     [
-     -68.5,
-     12.7
+     -67.9998,
+     12.075
     ],
     [
-     -69.1667,
-     12.7017
+     -68.1,
+     12.55
     ],
     [
-     -69.8333,
-     12.7017
+     -68.9,
+     12.75
+    ],
+    [
+     -69.7,
+     12.7512
     ],
     [
      -70.5,
+     12.75
+    ],
+    [
+     -71.1001,
+     12.7257
+    ],
+    [
+     -71.7,
      12.7
     ],
     [
-     -71.2507,
-     12.451
+     -72.3,
+     12.35
     ],
     [
-     -72.0,
-     12.2
-    ],
-    [
-     -72.4555,
-     11.9004
+     -72.6054,
+     11.9752
     ],
     [
      -72.91,
@@ -3044,11 +3099,6 @@
      "name": "William Hawkins",
      "wikidata": "Q18531374",
      "role": "father"
-    },
-    {
-     "name": "Canary Islands",
-     "wikidata": "Q5813",
-     "role": "where he learned of the trade"
     }
    ],
    "features": {
@@ -3061,7 +3111,7 @@
    "id": "v1out",
    "title": "The first voyage to Guinea",
    "time": "1562",
-   "narrative": "In 1562 Hawkins sailed with three ships, Saloman, Jonas and Swallow, for the African coast. He had formed a syndicate of backers that included Sir William Winter, Sir Lionel Duckett, Sir Thomas Lodge and his father-in-law Benjamin Gonson. Working down the coast as far as Sierra Leone, he seized people and enslaved them as he went, around 300 in all. The exact route the ships took is not given in the sources, so the track shown here follows the usual sailing course by the Canaries and Cape Verde.",
+   "narrative": "In 1562 Hawkins sailed with three ships, Saloman, Jonas and Swallow, for the African coast. He had formed a syndicate of backers that included Sir William Winter, Sir Lionel Duckett, Sir Thomas Lodge and his father-in-law Benjamin Gonson. Working down the coast as far as Sierra Leone, he seized people and enslaved them as he went, around 300 in all.",
    "positions": {
     "hawkins": {
      "at": [
@@ -3142,11 +3192,6 @@
      "name": "Plymouth",
      "wikidata": "Q43382",
      "role": "home port"
-    },
-    {
-     "name": "Sierra Leone",
-     "wikidata": "Q1044",
-     "role": "where the captives were taken"
     },
     {
      "name": "Benjamin Gonson",
@@ -3705,7 +3750,7 @@
    "id": "v1sale",
    "title": "Selling captives on Hispaniola",
    "time": "1562 to 1563",
-   "narrative": "Crossing the Atlantic, Hawkins had no licence from Spain or Portugal to trade in their colonies. He sold the captives at Isabella, Puerto de Plata and Monte Christi, where the local authorities did not enforce the embargoes, and took pearls, hides and sugar in exchange. The profit was so large that Hawkins was granted a coat of arms showing an enslaved man. He is usually counted the first English merchant to profit from the triangular trade, which is why this voyage opens the story of English slaving.",
+   "narrative": "Crossing the Atlantic, Hawkins had no licence from Spain or Portugal to trade in their colonies. He sold the captives at Isabella, Puerto de Plata and Monte Christi, where the local authorities did not enforce the embargoes, and took pearls, hides and sugar in exchange. The trade was so prosperous that on his return the College of Arms granted him a coat of arms showing an enslaved man. He is widely considered the first English merchant to profit from the triangular trade: English goods for captives in Africa, the captives sold in the Americas, and foreign goods bought there for sale in England.",
    "positions": {
     "hawkins": {
      "at": [
@@ -3754,6 +3799,14 @@
       [
        -71.074,
        19.884
+      ],
+      [
+       -71.3,
+       19.98
+      ],
+      [
+       -71.6,
+       19.98
       ],
       [
        -71.66,
@@ -5024,8 +5077,12 @@
        19.884
       ],
       [
-       -71.367,
-       19.8822
+       -71.3,
+       19.98
+      ],
+      [
+       -71.6,
+       19.98
       ],
       [
        -71.66,
@@ -5778,7 +5835,7 @@
    "id": "v2out",
    "title": "The Queen's ship Jesus of Lubeck",
    "time": "October 1564 to January 1565",
-   "narrative": "For a second voyage Hawkins won the backing of Elizabeth I, who lent the 700-ton Jesus of Lubeck and let her royal standard fly from it. Courtiers including Robert Dudley and Edward Clinton invested, with William Cecil as supervisor. Four vessels left Plymouth on 18 October 1564. On the African coast Hawkins took over 400 people, buying some from the Portuguese and raiding for others, and left Africa on 29 January 1565.",
+   "narrative": "For a second voyage Hawkins won the backing of Elizabeth I, who let him use her 700-ton ship Jesus of Lubeck and fly her royal standard from it. Courtiers including Robert Dudley and Edward Clinton invested, with William Cecil as supervisor. Four vessels left Plymouth on 18 October 1564. On the African coast Hawkins took over 400 people, buying some from the Portuguese and raiding for others, and left Africa on 29 January 1565.",
    "positions": {
     "hawkins": {
      "at": [
@@ -5868,7 +5925,7 @@
     {
      "name": "Elizabeth I of England",
      "wikidata": "Q7207",
-     "role": "lent the Jesus of Lubeck"
+     "role": "provided the Jesus of Lubeck"
     },
     {
      "name": "Robert Dudley, 1st Earl of Leicester",
@@ -6436,8 +6493,8 @@
   {
    "id": "v2carib",
    "title": "Forcing sales at Borburata and Rio de la Hacha",
-   "time": "April 1565",
-   "narrative": "Reaching Borburata on 3 April 1565, Hawkins was told he could not trade without the governor's licence. After days of talks, officials agreed to buy a few sick captives while the governor decided. At Rio de la Hacha he used force to get the terms he thought fair and sold about 300 people, with cloth and wine, for gold, silver and other valuables. He took orders for a future voyage. The Atlantic leg and the track between the two towns are reconstructed.",
+   "time": "From April 1565",
+   "narrative": "Reaching Borburata on 3 April 1565, Hawkins was told he could not trade without the governor's licence. He asked to sell some of the sick captives, and after days of talks local officials agreed to buy a few while the governor decided. At Rio de la Hacha he used force to get the terms he thought fair and sold 300 people, with clothing, linen and wine, for gold, silver and other valuables. He took orders for captives on a future voyage.",
    "positions": {
     "hawkins": {
      "at": [
@@ -6480,16 +6537,28 @@
        10.55
       ],
       [
-       -68.5,
-       12.7
+       -67.9,
+       11.6
+      ],
+      [
+       -68.1,
+       12.55
+      ],
+      [
+       -68.9,
+       12.75
       ],
       [
        -70.5,
+       12.75
+      ],
+      [
+       -71.7,
        12.7
       ],
       [
-       -72.0,
-       12.2
+       -72.3,
+       12.35
       ],
       [
        -72.91,
@@ -7679,84 +7748,92 @@
        10.55
       ],
       [
-       -68.0392,
-       10.8572
+       -67.942,
+       10.9
       ],
       [
-       -68.1156,
-       11.1644
+       -67.9211,
+       11.25
       ],
       [
-       -68.1921,
-       11.4715
+       -67.9,
+       11.6
       ],
       [
-       -68.2688,
-       11.7787
+       -67.9665,
+       11.9167
       ],
       [
-       -68.3457,
-       12.0858
+       -68.0332,
+       12.2333
       ],
       [
-       -68.4228,
-       12.3929
+       -68.1,
+       12.55
       ],
       [
-       -68.5,
-       12.7
+       -68.3665,
+       12.6169
       ],
       [
-       -68.8333,
-       12.701
+       -68.6332,
+       12.6836
       ],
       [
-       -69.1667,
-       12.7017
+       -68.9,
+       12.75
       ],
       [
-       -69.5,
-       12.7019
+       -69.22,
+       12.7508
       ],
       [
-       -69.8333,
-       12.7017
+       -69.54,
+       12.7512
       ],
       [
-       -70.1667,
-       12.701
+       -69.86,
+       12.7512
+      ],
+      [
+       -70.18,
+       12.7508
       ],
       [
        -70.5,
+       12.75
+      ],
+      [
+       -70.8,
+       12.738
+      ],
+      [
+       -71.1001,
+       12.7257
+      ],
+      [
+       -71.4,
+       12.713
+      ],
+      [
+       -71.7,
        12.7
       ],
       [
-       -70.8005,
-       12.6007
+       -72.0002,
+       12.5252
       ],
       [
-       -71.1007,
-       12.501
+       -72.3,
+       12.35
       ],
       [
-       -71.4007,
-       12.401
+       -72.5037,
+       12.1001
       ],
       [
-       -71.7005,
-       12.3007
-      ],
-      [
-       -72.0,
-       12.2
-      ],
-      [
-       -72.3038,
-       12.0003
-      ],
-      [
-       -72.6071,
-       11.8003
+       -72.707,
+       11.8501
       ],
       [
        -72.91,
@@ -7775,8 +7852,8 @@
   {
    "id": "fortcaroline",
    "title": "Fort Caroline and home",
-   "time": "Mid 1565",
-   "narrative": "Short of water, Hawkins put in at the French colony of Fort Caroline in Florida. The colonists were in need and were preparing to leave, so he traded his smallest ship and supplies for cannon, powder and shot they no longer wanted. The provisions let the French prepare to sail home. Hawkins then returned to England, bringing the sweet potato and tobacco. The voyage was reported to have paid 60 percent. The Florida Straits track and the French site point are approximate.",
+   "time": "From 20 July 1565",
+   "narrative": "On 20 July 1565, short of water, Hawkins put in at the French colony of Fort Caroline in Florida. The colonists were in need and were preparing to leave, so he traded his smallest ship and supplies for cannon, powder and shot they no longer wanted. The provisions let the French prepare to sail home. Hawkins then returned to England, bringing the sweet potato and tobacco. The voyage was reported to have paid 60 percent.",
    "positions": {
     "hawkins": {
      "at": [
@@ -7815,12 +7892,20 @@
        23.6
       ],
       [
-       -82.0,
-       24.8
+       -82.3,
+       24.3
+      ],
+      [
+       -81.0,
+       24.42
       ],
       [
        -80.2,
-       26.5
+       24.95
+      ],
+      [
+       -79.9,
+       25.8
       ],
       [
        -79.9,
@@ -7868,7 +7953,8 @@
    ],
    "date": {
     "year": 1565,
-    "month": 6
+    "month": 7,
+    "day": 20
    },
    "camera": {
     "center": [
@@ -9036,84 +9122,92 @@
        10.55
       ],
       [
-       -68.0392,
-       10.8572
+       -67.942,
+       10.9
       ],
       [
-       -68.1156,
-       11.1644
+       -67.9211,
+       11.25
       ],
       [
-       -68.1921,
-       11.4715
+       -67.9,
+       11.6
       ],
       [
-       -68.2688,
-       11.7787
+       -67.9665,
+       11.9167
       ],
       [
-       -68.3457,
-       12.0858
+       -68.0332,
+       12.2333
       ],
       [
-       -68.4228,
-       12.3929
+       -68.1,
+       12.55
       ],
       [
-       -68.5,
-       12.7
+       -68.3665,
+       12.6169
       ],
       [
-       -68.8333,
-       12.701
+       -68.6332,
+       12.6836
       ],
       [
-       -69.1667,
-       12.7017
+       -68.9,
+       12.75
       ],
       [
-       -69.5,
-       12.7019
+       -69.22,
+       12.7508
       ],
       [
-       -69.8333,
-       12.7017
+       -69.54,
+       12.7512
       ],
       [
-       -70.1667,
-       12.701
+       -69.86,
+       12.7512
+      ],
+      [
+       -70.18,
+       12.7508
       ],
       [
        -70.5,
+       12.75
+      ],
+      [
+       -70.8,
+       12.738
+      ],
+      [
+       -71.1001,
+       12.7257
+      ],
+      [
+       -71.4,
+       12.713
+      ],
+      [
+       -71.7,
        12.7
       ],
       [
-       -70.8005,
-       12.6007
+       -72.0002,
+       12.5252
       ],
       [
-       -71.1007,
-       12.501
+       -72.3,
+       12.35
       ],
       [
-       -71.4007,
-       12.401
+       -72.5037,
+       12.1001
       ],
       [
-       -71.7005,
-       12.3007
-      ],
-      [
-       -72.0,
-       12.2
-      ],
-      [
-       -72.3038,
-       12.0003
-      ],
-      [
-       -72.6071,
-       11.8003
+       -72.707,
+       11.8501
       ],
       [
        -72.91,
@@ -9328,88 +9422,100 @@
        23.6
       ],
       [
-       -84.1901,
-       23.7522
+       -84.135,
+       23.7188
       ],
       [
-       -83.8794,
-       23.9038
+       -83.7693,
+       23.8368
       ],
       [
-       -83.568,
-       24.0548
+       -83.403,
+       23.9539
       ],
       [
-       -83.2559,
-       24.2051
+       -83.036,
+       24.0702
       ],
       [
-       -82.943,
-       24.3548
+       -82.6683,
+       24.1855
       ],
       [
-       -82.6294,
-       24.5038
+       -82.3,
+       24.3
       ],
       [
-       -82.3151,
-       24.6523
+       -81.9752,
+       24.331
       ],
       [
-       -82.0,
-       24.8
+       -81.6503,
+       24.3614
       ],
       [
-       -81.746,
-       25.0442
+       -81.3252,
+       24.391
       ],
       [
-       -81.4909,
-       25.2879
+       -81.0,
+       24.42
       ],
       [
-       -81.2348,
-       25.5313
+       -80.7341,
+       24.5971
       ],
       [
-       -80.9777,
-       25.7741
-      ],
-      [
-       -80.7196,
-       26.0166
-      ],
-      [
-       -80.4603,
-       26.2585
+       -80.4674,
+       24.7738
       ],
       [
        -80.2,
-       26.5
+       24.95
       ],
       [
-       -80.158,
-       26.8572
+       -80.1005,
+       25.2334
       ],
       [
-       -80.1157,
-       27.2144
+       -80.0005,
+       25.5167
       ],
       [
-       -80.0731,
-       27.5715
+       -79.9,
+       25.8
       ],
       [
-       -80.0303,
-       27.9287
+       -79.9,
+       26.1556
       ],
       [
-       -79.9871,
-       28.2858
+       -79.9,
+       26.5111
       ],
       [
-       -79.9437,
-       28.6429
+       -79.9,
+       26.8667
+      ],
+      [
+       -79.9,
+       27.2222
+      ],
+      [
+       -79.9,
+       27.5778
+      ],
+      [
+       -79.9,
+       27.9333
+      ],
+      [
+       -79.9,
+       28.2889
+      ],
+      [
+       -79.9,
+       28.6444
       ],
       [
        -79.9,
@@ -10143,7 +10249,7 @@
    "id": "lovell",
    "title": "John Lovell's voyage",
    "time": "1566 to 1567",
-   "narrative": "After the first two voyages angered Spain, the Queen forbade Hawkins to go to sea. He arranged the next slaving voyage under a relative, John Lovell, with Francis Drake aboard. Lovell reached West Africa in 1566 and took five ships by piracy, three of them slavers, then carried the cargo to the Spanish West Indies. The sale went badly: he put 92 enslaved people ashore unpaid. Drake later recalled the trip with embarrassment, and Hawkins blamed his deputies' simpleness. The Caribbean landing place is not named, so the point shown is a guess.",
+   "narrative": "After the first two voyages angered Spain, the Queen forbade Hawkins to go to sea. He arranged the next slaving voyage under a relative, John Lovell, with Francis Drake aboard. Lovell reached West Africa in 1566 and took five ships by piracy, three of them slavers, then carried the cargo to the Spanish West Indies. The sale went badly: he put 92 enslaved people ashore unpaid. Drake later recalled the trip with embarrassment, and Hawkins blamed his deputies' simpleness.",
    "positions": {
     "hawkins": {
      "state": "hidden"
@@ -10215,7 +10321,7 @@
    "id": "v3africa",
    "title": "The third voyage: failure on the Guinea coast",
    "time": "October 1567 to February 1568",
-   "narrative": "The Queen relented, and Hawkins left Plymouth on 2 October 1567, with Francis Drake again among the crew. Portuguese agents on the coast would not deal with him. A raid on a village on the Cap-Vert peninsula, near Dakar, was beaten off, Hawkins was wounded and eight men died from poisoned arrows. At Cacheu he took several trading vessels but was driven back by the Papel people and lancados. With the help of a Sierra Leone king he seized over 500 people and sailed west on 7 February 1568.",
+   "narrative": "The Queen relented, and Hawkins left Plymouth on 2 October 1567, with Francis Drake again among the crew. Portuguese agents on the coast would not deal with him. His raid to seize the people of a village on the Cap-Vert peninsula, near modern Dakar, was beaten off; Hawkins was wounded and eight of his men died from poisoned arrows. At Cacheu he took several trading vessels but was driven back by the Papel people and lancados. In Sierra Leone, with local help, he seized several hundred people, and on 7 February 1568 he sailed west.",
    "positions": {
     "lovell": {
      "state": "hidden"
@@ -10326,11 +10432,6 @@
      "name": "Dakar",
      "wikidata": "Q3718",
      "role": "near the failed raid"
-    },
-    {
-     "name": "Sierra Leone",
-     "wikidata": "Q1044",
-     "role": "where captives were taken"
     }
    ],
    "features": {
@@ -10914,7 +11015,7 @@
    "id": "v3carib",
    "title": "Margarita, Borburata and Rio de la Hacha",
    "time": "1568",
-   "narrative": "Hawkins sold captives at Margarita and at Borburata, again forcing the residents to buy. He careened his ships, and Francis Drake received command of the Judith. At Rio de la Hacha the governor refused leave to trade; Drake fired on the governor's house and Hawkins took the town in a fight before the sale went ahead. The fleet that had left Plymouth with six armed merchantmen was now deep in the Spanish Main, trading under a cooperation that Madrid regarded as plain smuggling.",
+   "narrative": "Hawkins sold captives at Margarita and at Borburata, again forcing the residents to buy. He careened his ships, and Francis Drake received command of the Judith. At Rio de la Hacha the governor refused leave to trade; Drake fired on the governor's house and Hawkins took the town in a fight before the sale went ahead. Hawkins's flotilla had traded along the Spanish Main with the cooperation of local officials; the central Spanish authorities considered this illegal smuggling.",
    "positions": {
     "hawkins": {
      "at": [
@@ -10965,16 +11066,28 @@
        10.55
       ],
       [
-       -68.5,
-       12.7
+       -67.9,
+       11.6
+      ],
+      [
+       -68.1,
+       12.55
+      ],
+      [
+       -68.9,
+       12.75
       ],
       [
        -70.5,
+       12.75
+      ],
+      [
+       -71.7,
        12.7
       ],
       [
-       -72.0,
-       12.2
+       -72.3,
+       12.35
       ],
       [
        -72.91,
@@ -12196,84 +12309,92 @@
        10.55
       ],
       [
-       -68.0392,
-       10.8572
+       -67.942,
+       10.9
       ],
       [
-       -68.1156,
-       11.1644
+       -67.9211,
+       11.25
       ],
       [
-       -68.1921,
-       11.4715
+       -67.9,
+       11.6
       ],
       [
-       -68.2688,
-       11.7787
+       -67.9665,
+       11.9167
       ],
       [
-       -68.3457,
-       12.0858
+       -68.0332,
+       12.2333
       ],
       [
-       -68.4228,
-       12.3929
+       -68.1,
+       12.55
       ],
       [
-       -68.5,
-       12.7
+       -68.3665,
+       12.6169
       ],
       [
-       -68.8333,
-       12.701
+       -68.6332,
+       12.6836
       ],
       [
-       -69.1667,
-       12.7017
+       -68.9,
+       12.75
       ],
       [
-       -69.5,
-       12.7019
+       -69.22,
+       12.7508
       ],
       [
-       -69.8333,
-       12.7017
+       -69.54,
+       12.7512
       ],
       [
-       -70.1667,
-       12.701
+       -69.86,
+       12.7512
+      ],
+      [
+       -70.18,
+       12.7508
       ],
       [
        -70.5,
+       12.75
+      ],
+      [
+       -70.8,
+       12.738
+      ],
+      [
+       -71.1001,
+       12.7257
+      ],
+      [
+       -71.4,
+       12.713
+      ],
+      [
+       -71.7,
        12.7
       ],
       [
-       -70.8005,
-       12.6007
+       -72.0002,
+       12.5252
       ],
       [
-       -71.1007,
-       12.501
+       -72.3,
+       12.35
       ],
       [
-       -71.4007,
-       12.401
+       -72.5037,
+       12.1001
       ],
       [
-       -71.7005,
-       12.3007
-      ],
-      [
-       -72.0,
-       12.2
-      ],
-      [
-       -72.3038,
-       12.0003
-      ],
-      [
-       -72.6071,
-       11.8003
+       -72.707,
+       11.8501
       ],
       [
        -72.91,
@@ -12300,14 +12421,14 @@
    "positions": {
     "hawkins": {
      "at": [
-      -96.170593,
-      19.189514
+      -96.135357,
+      19.200305
      ]
     },
     "spain": {
      "at": [
-      -96.10393,
-      19.22099
+      -96.128691,
+      19.203003
      ]
     }
    },
@@ -12353,8 +12474,8 @@
        19.5
       ],
       [
-       -96.170593,
-       19.189514
+       -96.135357,
+       19.200305
       ]
      ]
     },
@@ -12363,12 +12484,12 @@
      "type": "attack",
      "path": [
       [
-       -96.07536,
-       19.243473
+       -96.122977,
+       19.210198
       ],
       [
-       -96.10393,
-       19.22099
+       -96.128691,
+       19.203003
       ]
      ],
      "conjectural": true
@@ -12377,17 +12498,14 @@
    "date": {
     "year": 1568,
     "month": 9,
-    "end": {
-     "year": 1568,
-     "month": 9
-    }
+    "day": 24
    },
    "camera": {
     "center": [
-     -96.1,
-     19.2
+     -96.125,
+     19.203
     ],
-    "zoom": 8.0
+    "zoom": 11.0
    },
    "entities": [
     {
@@ -12401,9 +12519,9 @@
      "role": "whose officials attacked"
     },
     {
-     "name": "Spanish West Indies",
-     "wikidata": "Q12213222",
-     "role": "the viceroyalty's side",
+     "name": "New Spain",
+     "wikidata": "Q170603",
+     "role": "viceroyalty Enriquez came to govern",
      "show": true
     }
    ],
@@ -13587,84 +13705,92 @@
        10.55
       ],
       [
-       -68.0392,
-       10.8572
+       -67.942,
+       10.9
       ],
       [
-       -68.1156,
-       11.1644
+       -67.9211,
+       11.25
       ],
       [
-       -68.1921,
-       11.4715
+       -67.9,
+       11.6
       ],
       [
-       -68.2688,
-       11.7787
+       -67.9665,
+       11.9167
       ],
       [
-       -68.3457,
-       12.0858
+       -68.0332,
+       12.2333
       ],
       [
-       -68.4228,
-       12.3929
+       -68.1,
+       12.55
       ],
       [
-       -68.5,
-       12.7
+       -68.3665,
+       12.6169
       ],
       [
-       -68.8333,
-       12.701
+       -68.6332,
+       12.6836
       ],
       [
-       -69.1667,
-       12.7017
+       -68.9,
+       12.75
       ],
       [
-       -69.5,
-       12.7019
+       -69.22,
+       12.7508
       ],
       [
-       -69.8333,
-       12.7017
+       -69.54,
+       12.7512
       ],
       [
-       -70.1667,
-       12.701
+       -69.86,
+       12.7512
+      ],
+      [
+       -70.18,
+       12.7508
       ],
       [
        -70.5,
+       12.75
+      ],
+      [
+       -70.8,
+       12.738
+      ],
+      [
+       -71.1001,
+       12.7257
+      ],
+      [
+       -71.4,
+       12.713
+      ],
+      [
+       -71.7,
        12.7
       ],
       [
-       -70.8005,
-       12.6007
+       -72.0002,
+       12.5252
       ],
       [
-       -71.1007,
-       12.501
+       -72.3,
+       12.35
       ],
       [
-       -71.4007,
-       12.401
+       -72.5037,
+       12.1001
       ],
       [
-       -71.7005,
-       12.3007
-      ],
-      [
-       -72.0,
-       12.2
-      ],
-      [
-       -72.3038,
-       12.0003
-      ],
-      [
-       -72.6071,
-       11.8003
+       -72.707,
+       11.8501
       ],
       [
        -72.91,
@@ -13998,7 +14124,7 @@
    "id": "aftermath",
    "title": "Ruin, a pamphlet and the Navy",
    "time": "1569 to 1587",
-   "narrative": "The Minion limped home with the survivors. The expedition ruined Hawkins as a merchant, so he wrote a short pamphlet on the Spanish attack, and depositions were taken before the High Court of the Admiralty in March and April 1569, which won him compensation. In 1578 he became Treasurer of the Navy. He reformed its accounts, raised pay while saving about 4,000 pounds a year, and redesigned galleons to be longer, faster and better armed. By 1587 the Navy had 23 ships and 18 pinnaces. A royal commission in 1582 cleared him of fraud. The return track is reconstructed.",
+   "narrative": "The Minion limped home with the survivors. The expedition was financially devastating and damaged his reputation as a merchant, so to regain standing and seek compensation Hawkins wrote a short pamphlet on the Spanish attack. Depositions followed before the High Court of the Admiralty in March and April 1569, from which he was able to benefit. In 1578 he became Treasurer of the Navy. He reformed its administration, saving nearly 4,000 pounds a year while raising pay, and redesigned galleons to be longer, faster, more manoeuvrable and able to carry more guns. By 1587 the Navy had 23 ships and 18 pinnaces. In 1582 his rival Sir William Wynter accused him of malfeasance, and a royal commission found no corruption.",
    "positions": {
     "spain": {
      "state": "hidden"
@@ -14028,8 +14154,20 @@
        24.5
       ],
       [
-       -82.0,
-       25.0
+       -82.3,
+       24.3
+      ],
+      [
+       -81.0,
+       24.42
+      ],
+      [
+       -80.2,
+       24.95
+      ],
+      [
+       -79.9,
+       25.8
       ],
       [
        -79.8,
@@ -14097,9 +14235,9 @@
   },
   {
    "id": "armada",
-   "title": "Vice-Admiral against the Armada",
+   "title": "Third in command against the Armada",
    "time": "1588",
-   "narrative": "In 1588 Hawkins served as a vice-admiral under the English war council, third in command overall, against the Spanish Armada. His influence ran beyond his command, since the faster, heavier-gunned ships he had designed as Treasurer gave the fleet an edge. After the victory he was knighted. Afterwards he urged the seizure of Philip II's colonial treasure to keep Spain from rearming. Here the fleet is shown at Plymouth, the home of his career; the sources do not place him at particular actions within the fight.",
+   "narrative": "In 1588 Hawkins was third in command of the English fleet against the Spanish Armada and a member of its war council. The fleet set out from Plymouth under Lord Howard of Effingham. Off Calais Hawkins offered one of his own ships, the 150-ton Bark Bond, to be sent in as a fireship, and at Gravelines he was among the commanders who pounded the Spanish ships with their guns. His influence on the outcome went beyond his command: the ship designs he had improved as Treasurer had given the fleet more firepower and speed. He was knighted for gallantry in the victory. Afterwards he urged the seizure of Philip II's colonial treasure to keep Spain from rearming.",
    "date": {
     "year": 1588,
     "month": 7,
@@ -14146,7 +14284,7 @@
    "id": "final",
    "title": "The last voyage and death near Puerto Rico",
    "time": "August to November 1595",
-   "narrative": "After the Spanish captured his son Richard in 1593, Hawkins joined Francis Drake to raise a fleet of 27 ships against the Spanish West Indies. They sailed from Plymouth on 29 August 1595. Bad weather and clashes with Spanish ships hampered the effort to free Richard. On 12 November 1595 it was reported that Hawkins had died at sea close to Puerto Rico. The course and the final position are reconstructed from that report; no landfall is recorded here.",
+   "narrative": "After the Spanish captured his son Richard in the action of San Mateo Bay, Hawkins joined Francis Drake to raise a fleet of 27 ships against the Spanish West Indies. They sailed from Plymouth on 29 August 1595. Bad weather and clashes with Spanish ships hampered the effort to free Richard. On 12 November 1595 it was reported that Hawkins had died at sea close to Puerto Rico.",
    "positions": {
     "hawkins": {
      "at": [
@@ -14221,11 +14359,6 @@
      "name": "Richard Hawkins",
      "wikidata": "Q523616",
      "role": "his captured son"
-    },
-    {
-     "name": "Puerto Rico",
-     "wikidata": "Q1183",
-     "role": "where he died"
     }
    ],
    "features": {

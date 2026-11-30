@@ -5,6 +5,8 @@ Construction of the sarcophagus, Area cleanup).
 Anchors: the plant, Pripyat, Kyiv, Forsmark from their P625 or OSM points; reconstructed: the plume
 regions (the article names Ukraine, Belarus, Russia, Sweden and 'much of Europe' only), the evacuation
 road and the zone outlines."""
+import math
+
 from pipeline.map_stories.geo import offset
 from pipeline.map_stories.layout import Story, ent, when
 from pipeline.map_stories.wide import chain, city, conj, hull, march, region, site
@@ -22,16 +24,20 @@ WARSAW = (21.00672, 52.23196)
 VIENNA = (16.3725, 48.20835)
 STOCKHOLM = (18.07109, 59.32512)
 
-EVAC = [PRIPYAT, (30.20, 51.05), (30.40, 50.75), (30.52, 50.55)]   # conjectural road line towards Kyiv oblast
+EVAC = [PRIPYAT, (30.20, 51.05), (30.30, 50.85)]   # conjectural road line south into Kyiv oblast (the towns are not named)
 USSR = ("Soviet Union", "Q15180")
 UKR = ("Ukrainian SSR", "Q133356")
 PLANT_E = ("Chernobyl Nuclear Power Plant", "Q215419")
 PRIP_E = ("Pripyat", "Q170456")
 
-ZONE10 = hull(PLANT, offset(PLANT, east=9000, north=0), offset(PLANT, east=-9000, north=0),
-              offset(PLANT, east=0, north=9000), offset(PLANT, east=0, north=-9000), km=2)
-ZONE30 = hull(offset(PLANT, east=28000, north=0), offset(PLANT, east=-28000, north=0),
-              offset(PLANT, east=0, north=28000), offset(PLANT, east=0, north=-28000), km=2)
+def _disc(radius_m: float) -> list:
+    """A round zone: 16 points on a circle round the plant, buffered by 2 km."""
+    return hull(*[offset(PLANT, east=radius_m * math.cos(i * math.pi / 8), north=radius_m * math.sin(i * math.pi / 8))
+                  for i in range(16)], km=2)
+
+
+ZONE10 = _disc(8000)
+ZONE30 = _disc(28000)
 FALLOUT_NEAR = hull(PLANT, GOMEL, BRYANSK, offset(PLANT, east=-40000, north=60000), km=40)
 FALLOUT_EU = hull(PLANT, STOCKHOLM, WARSAW, VIENNA, MINSK, km=60)
 HOTSPOTS = hull(PLANT, GOMEL, MINSK, BRYANSK, KYIV, km=50)
@@ -51,14 +57,14 @@ def build() -> dict:
     st.put("crew", start=list(PLANT), at=list(PLANT))
 
     st.step("explosion", "The reactor explodes", "26 April 1986, 01:23",
-            """The reactor had been brought down to an unstable, low power. When the test ran and the operators pressed the emergency shutdown, a design flaw sent power up instead, to around ten times the normal level on the last reading. Steam explosions tore off the upper shield and ripped through the roof of the building. Burning graphite and fuel were thrown across the site. Two engineers died at once. Instruments could not read the true radiation, and the shift chief assumed the core was still intact.""",
+            """The reactor had been brought down to an unstable, low power. When the test ran and the operators pressed the emergency shutdown, a design flaw sent power up instead, to around ten times the normal level on the last reading. Steam explosions tore off the upper shield and ripped through the roof of the building. Burning graphite and fuel were thrown across the site. The explosions killed two engineers. Instruments could not read the true radiation, and the shift chief assumed the core was still intact.""",
             date=when(1986, 4, 26), camera={"center": [30.09, 51.39], "zoom": 12.5},
             entities=[ussr(), ent(*PLANT_E, role="reactor 4 destroyed")])
     st.state("plant", state="destroyed")
     st.note(offset(PLANT, east=800, north=900), "Reactor 4 destroyed, about 01:23", "event")
 
     st.step("fire", "Firefighters on the roof", "26 April 1986, night",
-            """Ejected debris started at least five fires on the roof of reactor 3, which was still running. The plant's own fire brigade under Lieutenant Volodymyr Pravyk arrived within minutes and had the roof fires out by about 05:00. The men were not told how radioactive the smoke and graphite were, and many received huge doses; Pravyk died two weeks later. The fire inside reactor 4 itself went on burning until 10 May. By evening two people were dead and 52 hospitalised.""",
+            """Ejected debris started at least five fires on the roof of reactor 3, which was still running. The plant's own fire brigade under Lieutenant Volodymyr Pravyk arrived shortly after, and the roof fires were out by 05:00. The men were not told how radioactive the smoke and debris were, though one fireman, Anatoli Zakharov, later said they knew; many received high doses, and Pravyk died of radiation sickness two weeks later. The fire inside reactor 4 itself went on burning until 10 May. By evening two people were dead and 52 hospitalised.""",
             date=when(1986, 4, 26), camera={"center": [30.09, 51.39], "zoom": 12.5},
             entities=[ussr(), ent(*PLANT_E, role="fires on the roofs")])
     st.state("plant", state="burning")
@@ -66,20 +72,21 @@ def build() -> dict:
     st.note(offset(PLANT, east=-1500, north=-1100), "Reactor 4 fire burns until 10 May", "event")
 
     st.step("evacuation", "Pripyat is emptied", "27 April 1986",
-            """Pripyat was not alerted overnight, and Moscow, which ran the plant, told Kyiv little. A government commission led by Boris Shcherbina, with the scientist Valery Legasov, flew in on the evening of the 26th, saw the damage and early in the 27th ordered the town evacuated. Buses came from 14:00 and by 15:00 some 53,000 people had left for the Kyiv region. Residents were told to take documents and food and that they would be away about three days; they never returned to live there.""",
+            """Pripyat was not alerted overnight, and since the plant was run from Moscow, the Ukrainian government in Kyiv got no prompt word of the accident. While a state commission under Boris Shcherbina was expected, a commission headed by the scientist Valery Legasov, with Evgeny Velikhov among its members, reached the plant on the evening of the 26th, saw the damage and early on the 27th ordered the town evacuated. Buses came from 14:00 and by 15:00 some 53,000 people had left for the Kyiv region. Residents were told to take documents and food and that they would be away about three days; they never returned to live there.""",
             date=when(1986, 4, 27), camera={"center": [30.3, 50.95], "zoom": 8.2},
             entities=[ussr(), ent(*PRIP_E, role="evacuated", show=True), ent("Valery Legasov", "Q377461", role="head of the investigating commission"),
-                      ent("Kyiv", "Q1899", role="reception area")])
+                      ent("Kyiv", "Q1899", role="seat of the Ukrainian government"),
+                      ent("Evgeny Velikhov", "Q4106859", role="commission member")])
     st.state("plant", state="burning")
     st.state("kyiv", active=True)
     st.state("evacroad", active=True, line=chain(EVAC))
     st.hide("crew")
     st.put("evacuees", start=list(PRIPYAT), at=list(EVAC[-1]), move="migrate", via=EVAC[1:-1])
     conj(st)
-    st.note(offset(PRIPYAT, east=-150_000, north=40_000), "53,000 leave by 15:00", "event")
+    st.note(offset(EVAC[1], east=-30_000, north=0), "53,000 leave by 15:00", "event")
 
     st.step("sweden", "Alarms in Sweden", "28 April 1986",
-            """Soviet authorities said nothing, but on the morning of the 28th radiation set off alarms at the Forsmark power plant in Sweden, more than 1,000 km away. Staff first suspected their own reactor; the Swedish radiation authority then judged that the source lay elsewhere. Sweden asked Moscow whether there had been an accident and was denied, until it hinted it would alert the International Atomic Energy Agency. The wind had carried the cloud north-west over Belarus and the Baltic within two days.""",
+            """Soviet authorities said nothing, but on the morning of the 28th radiation set off alarms at the Forsmark power plant in Sweden, more than 1,000 km away. Workers reported it to the Swedish Radiation Safety Authority, which judged that the radiation came from elsewhere. Sweden asked Moscow whether there had been an accident and was denied, until it hinted it would alert the International Atomic Energy Agency. Wind dispersed the fallout over Belarus as well as much of Europe.""",
             date=when(1986, 4, 28), camera={"center": [24.0, 55.5], "zoom": 4.3},
             entities=[ent("Sweden", "Q34", role="first to detect the fallout abroad", show=True), ent("Forsmark Nuclear Power Plant", "Q1575435", role="alarm raised"),
                       ent("Byelorussian SSR", "Q2895", role="downwind"), ussr()])
@@ -89,23 +96,23 @@ def build() -> dict:
     st.note(offset(FORSMARK, east=-300_000, north=-120_000), "Forsmark alarms, 28 April", "event")
 
     st.step("announcement", "Moscow admits an accident", "28–30 April 1986",
-            """At 21:02 on 28 April the Soviet evening news read a twenty-second statement: an accident had occurred at Chernobyl, one reactor was damaged, a commission was at work. It was the first time the Soviet Union had publicly acknowledged a nuclear accident. Evacuation had been under way for a day and a half. Moscow still said the May Day parade in Kyiv need not be postponed; on 30 April the Politburo only shortened the celebration to under two hours, while scientists reported normal background in Kyiv.""",
+            """At 21:02 on 28 April the Soviet evening news read a twenty-second statement: an accident had occurred at Chernobyl, one reactor was damaged, a commission was at work. It was the first time the Soviet Union had publicly acknowledged a nuclear accident. Evacuation had been under way for a day and a half. Moscow still said the May Day celebrations in Kyiv need not be postponed; on 30 April the Politburo only shortened the celebration to under two hours, while scientists reported normal background in Kyiv.""",
             date=when(1986, 4, 28, end=(1986, 4, 30)), camera={"center": [30.4, 50.8], "zoom": 7.0},
             entities=[ussr(), ent("Kyiv", "Q1899", role="held its May Day celebration"), ent(*UKR, role="republic", show=True)])
     st.state("kyiv", state="held")
     st.state("plumeeu", area=FALLOUT_EU)
 
     st.step("plume", "Fallout over Europe", "late April – May 1986",
-            """The release is put at several hundred times that of the Hiroshima and Nagasaki bombs together. Wind and rain scattered it unevenly over Ukraine, Belarus, western Russia and much of Europe, leaving some 100,000 square kilometres contaminated, mostly in those three countries. The forest just downwind of the plant, the Red Forest, was killed outright. The shaded plume here is a broad reconstruction: the sources trace no exact path, and real deposition was patchy, with isolated hotspots.""",
+            """The release is estimated at about 400 times the radioactive material of the Hiroshima and Nagasaki bombings combined. Wind dispersed it over Ukraine, Belarus, Russia and much of Europe, contaminating roughly 100,000 square kilometres of land, mostly in those three countries. The forest immediately downwind of the plant, since known as the Red Forest, was killed outright by acute radiation.""",
             date=when(1986, 4, 29, end=(1986, 5, 10)), camera={"center": [22.0, 53.0], "zoom": 3.9},
-            entities=[ent(*USSR, role="source of the release", show=True), ent("Byelorussian SSR", "Q2895", role="worst-hit republic", show=True),
-                      ent("Ukraine", "Q212", role="site of the plant")])
+            entities=[ent(*USSR, role="source of the release", show=True), ent("Byelorussian SSR", "Q2895", role="heavily contaminated republic", show=True),
+                      ent(*UKR, role="republic of the plant")])
     st.state("plumeeu", state="peak", area=hull(PLANT, STOCKHOLM, WARSAW, VIENNA, MINSK, km=120))
     st.state("plumenear", state="peak")
     st.state("forsmark", active=True)
 
     st.step("zone", "Helicopters, sand and a 30 km zone", "May 1986",
-            """The evacuation area was widened ten days after the accident, first to a 10 km ring and then to 30 km, and a zone has remained closed ever since. Around 600 pilots flew thousands of sorties dropping more than 5,000 tonnes of sand, lead, clay and boron on the burning core, though later checks found hardly any of it reached the fuel. The fire inside was finally out on 10 May. Molten fuel dripped into the flooded bubbler pools beneath, which spared the site a feared second explosion.""",
+            """Talks on clearing a 10 km zone began the day after the Pripyat evacuation, and ten days after the accident the evacuation area was widened to 30 km; an exclusion zone has remained ever since. Around 600 pilots flew thousands of sorties dropping more than 5,000 tonnes of sand, lead, clay and boron on the burning reactor, though it was later found that virtually none of it reached the core. The fire inside burned until 10 May. Molten fuel pooling beneath the reactor raised fears that, on reaching the water of the bubbler pools below, it would spread more contamination or even cause another explosion; instead it dripped harmlessly into the flooded pools before they could be drained.""",
             date=when(1986, 5, end=(1986, 5, 10)), camera={"center": [30.1, 51.39], "zoom": 8.6},
             entities=[ussr(), ent(*PLANT_E, role="the stricken plant"), ent(*PRIP_E, role="inside the zone")])
     st.state("zone30", active=True, state="disrupted", area=ZONE30)
@@ -117,19 +124,19 @@ def build() -> dict:
     conj(st)
 
     st.step("liquidators", "Liquidators and the sarcophagus", "June–November 1986",
-            """More than half a million people worked on the response, many of them conscripted liquidators who got a clean-up medal and often little protection. Land was scraped and sprayed with a sticky fluid to trap dust, and contaminated vehicles were buried or left standing in fields. Design of a concrete and steel shelter began on 20 May, and construction ran from June to late November, with crane drivers in lead-lined cabs. Unit 3 kept working beside it. The shelter was meant to last thirty years.""",
+            """More than 500,000 people took part in the response; the clean-up workers, known as liquidators, got a special medal and worked under poor conditions, uninformed and with little protection. Helicopters sprayed contaminated land with a sticky fluid to trap dust, and contaminated vehicles were buried in trenches or left standing in a field. Design of a concrete and steel shelter began on 20 May, and construction ran from June to late November, with crane drivers in lead-lined cabs and a thick shielding wall to protect the workers in reactor 3 next door. The shelter was meant to last only thirty years.""",
             date=when(1986, 6, end=(1986, 11)), camera={"center": [30.1, 51.39], "zoom": 11.0},
-            entities=[ussr(), ent(*PLANT_E, role="entombed in the sarcophagus"), ent("Evgeny Velikhov", "Q4106859", role="commission scientist")])
+            entities=[ussr(), ent(*PLANT_E, role="entombed in the sarcophagus")])
     st.state("plant", state="recovered")
     st.hide("helicopters")
     st.put("liquidators", start=list(CHORNOBYL), at=offset(PLANT, east=400, north=-200), move="march")
     conj(st)
 
     st.step("resettle", "Hotspots and resettlement", "1986–1990",
-            """Surveys over the following year found isolated fallout hotspots far outside the 30 km zone, mostly in Belarus, Ukraine and Russia, and brought long-term evacuees to 135,000. From 1986 to 2000 the number of people permanently resettled from the worst-contaminated areas almost tripled, to about 350,000. Within fifteen months three quarters of the cleaned land was back under cultivation, although only a third of the emptied villages were resettled. The ruling in Moscow was weakened by the cost and the secrecy; the article links the strain to the Union's end.""",
+            """Surveys over the following year found isolated fallout hotspots outside the zone, which eventually brought the long-term evacuees to 135,000 in all. From 1986 to 2000 the number of people permanently resettled from the worst-contaminated areas almost tripled, to about 350,000. Within fifteen months three quarters of the land was under cultivation, although only a third of the evacuated villages were resettled. The cost of the disaster added to the economic strain that hastened the dissolution of the Soviet Union, and the government's cover-up became a catalyst for glasnost.""",
             date=when(1986, 12, end=(1990, 12)), camera={"center": [30.5, 52.3], "zoom": 5.4},
             entities=[ent(*USSR, role="governing authority", show=True), ent("Byelorussian SSR", "Q2895", role="heavily contaminated", show=True),
-                      ent("Ukraine", "Q212", role="contaminated and resettled")])
+                      ent(*UKR, role="contaminated and resettled")])
     st.state("hotspots", active=True, state="disrupted", area=HOTSPOTS)
     st.state("plumeeu", active=False)
     st.state("plumenear", active=False)
@@ -139,9 +146,9 @@ def build() -> dict:
     conj(st)
 
     st.step("legacy", "Shelter fund and closure", "1997–2000",
-            """In 1997 an international Chernobyl Shelter Fund was founded to design and pay for a more durable cover for the unstable sarcophagus, which had never been built for long. Slavutych, a new town on the Dnieper marshes with a direct rail link to the plant, took over from Pripyat as home for the staff. Chernobyl's last working reactor was shut on 15 December 2000. Effects on the wider population remain contested: the 2005 Chernobyl Forum projects up to 4,000 eventual deaths, while other studies give far larger figures.""",
+            """In 1997 the international Chernobyl Shelter Fund was founded at the G8 summit in Denver to design and build a more permanent cover for the unstable sarcophagus, which had never been meant to last long. Slavutych, a new town across the Dnieper marshes with a direct rail link to the plant, took over from Pripyat as home for the staff. Chernobyl's last working reactor was shut on 15 December 2000. Effects on the wider population remain contested: the Chernobyl Forum in 2005 projected up to 4,000 eventual deaths among the roughly 600,000 people most exposed, while other assessments range from a few thousand to tens of thousands of cancer deaths.""",
             date=when(1997, 1, end=(2000, 12)), camera={"center": [30.4, 51.4], "zoom": 8.4},
-            entities=[ent(*UKR, role="state of the closed plant"), ent("Ukraine", "Q212", role="independent owner of the site", show=True),
+            entities=[ent("Ukraine", "Q212", role="independent owner of the site", show=True),
                       ent("United Nations", "Q1065", role="international assessment")])
     st.state("slavutych", state="held")
     st.state("zone30", state="recovered")
@@ -167,9 +174,9 @@ def build() -> dict:
         title="The Chernobyl disaster, 1986–2000", date_label="1986–2000", year=1986,
         period={"start": {"year": 1986, "month": 4, "day": 25}, "end": {"year": 2000, "month": 12}},
         camera={"center": [28.0, 52.0], "zoom": 4.6},
-        intro="""On 26 April 1986 reactor 4 of the Chernobyl power plant, next to Pripyat in the Ukrainian SSR, exploded during a badly planned safety test. A reactor-design flaw let power surge out of control, and a fire in the graphite core burned for days, throwing radioactive material over the Soviet Union and Europe. This story follows the night of the explosion, the firefighters, the evacuation of Pripyat, the cloud that set off alarms in Sweden before Moscow admitted anything, the sealing of the reactor, the resettlement of hundreds of thousands, and the closing of the plant in 2000. Plume and zone outlines are reconstructions.""",
-        outcome="Reactor 4 was sealed in a short-lived shelter, a 30 km zone was closed for good, and about 350,000 people were resettled by 2000.",
-        uncertainty="The plume regions, the Pripyat evacuation road, the 10 km and 30 km zone outlines and the hotspot belt are conjectural reconstructions; the sources name countries and the Forsmark alarm but trace no exact paths or borders. Events within the night of 26 April are given to the sources' precision. The full sequence of the second explosion is not reconstructable. Death toll estimates differ widely: 30 undisputed direct deaths, up to 4,000 projected by the Chernobyl Forum, far more in other studies.",
+        intro="""On 26 April 1986 reactor 4 of the Chernobyl power plant, next to Pripyat in the Ukrainian SSR, exploded during a safety test. A reactor-design flaw let power surge out of control, and a fire in the graphite core burned for days, throwing radioactive material over the Soviet Union and Europe. This story follows the night of the explosion, the firefighters, the evacuation of Pripyat, the cloud that set off alarms in Sweden before Moscow admitted anything, the sealing of the reactor, the resettlement of hundreds of thousands, and the closing of the plant in 2000. Plume and zone outlines are reconstructions.""",
+        outcome="Reactor 4 was sealed in a shelter meant to last only thirty years, an exclusion zone has remained round the plant ever since, and about 350,000 people had been permanently resettled by 2000.",
+        uncertainty="The plume regions, the Pripyat evacuation road, the 10 km and 30 km zone outlines and the hotspot belt are conjectural reconstructions, not traced paths or surveyed borders. The precise sequence that destroyed the reactor cannot be reconstructed, and the second, larger explosion is variously explained as burning hydrogen, a thermal explosion (Konstantin Checherov, 1998) or a brief nuclear fizzle (Sergei Pakhomov and Yuri Dubasov, 2009); De Geer, Persson and Rodhe (2017) judged a fizzle the more probable cause of the first explosion. Accounts of the first evacuation differ: a 10 km zone set up 36 hours after the accident with about 49,000 people evacuated at first, or 53,000 people evacuated to the Kyiv region by 15:00 on 27 April, with talks on clearing the 10 km zone only the next day. The sarcophagus is said to have been built from June to late November 1986, and also to have been completed in December 1986. The only undisputed direct deaths are two engineers killed by the explosions and 28 workers and responders who died of acute radiation syndrome within three months. Long-term estimates range from up to 4,000 deaths in Ukraine, Belarus and Russia, the United Nations figure, to 16,000 across Europe; the Chernobyl Forum (2005) projects up to 4,000 among the roughly 600,000 people most exposed, other assessments a few thousand to tens of thousands of cancer deaths, and a few widely disputed studies hundreds of thousands.",
         legend=[{"swatch": "#b91c1c", "label": "Fallout (reconstructed)", "style": "fill"},
                 {"swatch": "#d97706", "label": "Exclusion zones and hotspots", "style": "fill"},
                 {"swatch": "#1d4ed8", "label": "Evacuation road (reconstructed)", "style": "line"}],

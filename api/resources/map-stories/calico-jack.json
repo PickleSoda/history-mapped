@@ -27,8 +27,8 @@
   "zoom": 4.2
  },
  "intro": "John Rackham, remembered as Calico Jack, was an English pirate of the Bahamas and Jamaica at the end of the Golden Age of Piracy. He is famed for the two women in his crew, Anne Bonny and Mary Read. The record is thin. Almost all of his earlier life comes from Charles Johnson's General History of 1724, a book of doubtful reliability, and Rackham first shows up in documents in August 1720, when he stole a sloop from Nassau harbour. Sixty-one days later Jonathan Barnet took him off Negril. A Jamaican court tried him at Spanish Town and he was hanged at Port Royal on 18 November 1720. This story separates Johnson's tale from the documented final cruise.",
- "outcome": "Rackham and several of his crew were hanged in Jamaica in November 1720; Bonny and Read were stayed for pregnancy, and the Bahamas pirates lost another band.",
- "uncertainty": "Everything before August 1720 rests on Johnson's General History, which the sources call greatly unreliable; Rackham is absent from records before then and the Kingston prize is credited to Joseph Thompson. All sailing lines (Vane's brigantine, Cuban escape, 1720 cruise, Barnet's sloops) are reconstructed, as are the New York offshore point, the Cuban harbour (unplaced in the sources), Barnet's departure from Port Royal and the Davis's Cove landing beside Lucea. The nickname Calico Jack is likely fictional. Cuban birth is unclear: he said he was 'from Cuba'.",
+ "outcome": "Rackham and several of his crew were hanged in Jamaica in November 1720; Bonny and Read claimed to be pregnant and were given a temporary stay.",
+ "uncertainty": "Everything before August 1720 rests on Johnson's General History, a greatly unreliable series of pirate biographies; Rackham is absent from records before then, and the Kingston was in reality taken by Joseph Thompson. The dates of this tale do not agree: the Kingston is taken in a December after the 1719 pardon, yet the bounty hunters catch Rackham at Isla de los Pinos in February 1719. None of the courses sailed is recorded (Vane's brigantine, the Cuban escape, the 1720 cruise, Barnet's sloops), and neither are the position off New York, the Cuban harbour, Barnet's port of departure or the exact place of Davis's Cove near Lucea. The nickname Calico Jack is likely fictional. His origins are uncertain: Johnson calls him English, and he may be the John Rackham born at Linstead Parva in 1673, but he answered Barnet 'from Cuba', which could mean born in, living in or simply sailing from Cuba.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -57,11 +57,7 @@
   {
    "id": "p",
    "name": "Rackham's crew",
-   "color": "#b91c1c",
-   "polity": {
-    "name": "Republic of Pirates",
-    "wikidata": "Q18085321"
-   }
+   "color": "#b91c1c"
   },
   {
    "id": "j",
@@ -219,108 +215,236 @@
      33.0
     ],
     [
-     -74.8735,
-     32.2887
+     -74.7711,
+     32.1444
     ],
     [
-     -75.2411,
-     31.5764
+     -75.0371,
+     31.2883
     ],
     [
-     -75.6031,
-     30.863
+     -75.2983,
+     30.4316
     ],
     [
-     -75.9598,
-     30.1487
+     -75.555,
+     29.5744
     ],
     [
-     -76.3114,
-     29.4333
+     -75.8074,
+     28.7167
     ],
     [
-     -76.6581,
-     28.7171
+     -76.0556,
+     27.8586
     ],
     [
-     -77.0,
-     28.0
+     -76.3,
+     27.0
     ],
     [
-     -77.0864,
-     27.2696
+     -76.4507,
+     26.4251
     ],
     [
-     -77.1717,
-     26.5391
+     -76.6,
+     25.85
     ],
     [
-     -77.2558,
-     25.8086
+     -76.9707,
+     25.4645
     ],
     [
      -77.339,
      25.078
     ],
     [
-     -77.42,
-     24.289
+     -76.7209,
+     24.5545
     ],
     [
-     -77.5,
+     -76.1079,
+     24.0284
+    ],
+    [
+     -75.5,
      23.5
     ],
     [
-     -78.1696,
-     23.2028
+     -75.1536,
+     22.8414
     ],
     [
-     -78.8363,
-     22.9028
+     -74.8105,
+     22.1821
     ],
     [
-     -79.5,
-     22.6
+     -74.4706,
+     21.5221
     ],
     [
-     -80.3357,
-     22.4043
+     -74.1338,
+     20.8614
     ],
     [
-     -81.1691,
-     22.2042
+     -73.8,
+     20.2
+    ],
+    [
+     -74.404,
+     19.6686
+    ],
+    [
+     -75.0039,
+     19.1353
+    ],
+    [
+     -75.6,
+     18.6
+    ],
+    [
+     -75.8005,
+     18.1751
+    ],
+    [
+     -76.0,
+     17.75
+    ],
+    [
+     -76.8,
+     17.75
+    ],
+    [
+     -77.2,
+     17.6
+    ],
+    [
+     -78.0,
+     17.85
+    ],
+    [
+     -78.6,
+     18.2
+    ],
+    [
+     -78.974,
+     18.8416
+    ],
+    [
+     -79.3509,
+     19.4824
+    ],
+    [
+     -79.7308,
+     20.1224
+    ],
+    [
+     -80.1138,
+     20.7616
+    ],
+    [
+     -80.5,
+     21.4
+    ],
+    [
+     -81.2484,
+     21.7017
     ],
     [
      -82.0,
      22.0
     ],
     [
-     -81.1691,
-     22.2042
+     -81.2484,
+     21.7017
     ],
     [
-     -80.3357,
-     22.4043
+     -80.5,
+     21.4
     ],
     [
-     -79.5,
-     22.6
+     -80.1138,
+     20.7616
     ],
     [
-     -78.8363,
-     22.9028
+     -79.7308,
+     20.1224
     ],
     [
-     -78.1696,
-     23.2028
+     -79.3509,
+     19.4824
     ],
     [
-     -77.5,
+     -78.974,
+     18.8416
+    ],
+    [
+     -78.6,
+     18.2
+    ],
+    [
+     -78.0,
+     17.85
+    ],
+    [
+     -77.2,
+     17.6
+    ],
+    [
+     -76.8,
+     17.75
+    ],
+    [
+     -76.0,
+     17.75
+    ],
+    [
+     -75.8005,
+     18.1751
+    ],
+    [
+     -75.6,
+     18.6
+    ],
+    [
+     -75.0039,
+     19.1353
+    ],
+    [
+     -74.404,
+     19.6686
+    ],
+    [
+     -73.8,
+     20.2
+    ],
+    [
+     -74.1338,
+     20.8614
+    ],
+    [
+     -74.4706,
+     21.5221
+    ],
+    [
+     -74.8105,
+     22.1821
+    ],
+    [
+     -75.1536,
+     22.8414
+    ],
+    [
+     -75.5,
      23.5
     ],
     [
-     -77.42,
-     24.289
+     -76.1079,
+     24.0284
+    ],
+    [
+     -76.7209,
+     24.5545
     ],
     [
      -77.339,
@@ -397,8 +521,16 @@
      18.55
     ],
     [
-     -77.7754,
-     18.4339
+     -77.9,
+     18.57
+    ],
+    [
+     -78.25,
+     18.56
+    ],
+    [
+     -78.45,
+     18.4
     ],
     [
      -78.35,
@@ -419,19 +551,23 @@
      17.9375
     ],
     [
-     -76.5,
-     17.75
+     -76.85,
+     17.82
     ],
     [
-     -77.0998,
-     17.8009
+     -77.2,
+     17.6
     ],
     [
-     -77.7,
-     17.85
+     -77.75,
+     17.78
     ],
     [
-     -78.4,
+     -78.05,
+     18.0
+    ],
+    [
+     -78.45,
      18.2
     ]
    ],
@@ -444,7 +580,49 @@
    "id": "vane",
    "title": "Vane deposed",
    "time": "24 November 1718",
-   "narrative": "The only account of Rackham's rise is Charles Johnson's General History of the Pyrates, a book historians treat with caution. It says Rackham was quartermaster on Charles Vane's brigantine, working out of New Providence after robbing ships off New York. When a big French man-of-war gave chase and Vane ran, the crew voted him out and made Rackham captain. A trial transcript confirms that Vane lost a crew vote, but it never names the quartermaster, so Rackham's part is unproven.",
+   "narrative": "The only account of Rackham's rise is Charles Johnson's General History of the Pyrates, a book historians treat with caution. It says Rackham was quartermaster on Charles Vane's brigantine Ranger, operating out of New Providence. After robbing several ships off New York they met a large French man-of-war; when it gave chase and Vane ordered a retreat, the crew voted him out and made Rackham captain. A trial transcript confirms that Vane lost a crew vote, but it never names the quartermaster, so Rackham's part is unproven.",
+   "positions": {
+    "rackham": {
+     "at": [
+      -73.6,
+      40.2
+     ]
+    }
+   },
+   "date": {
+    "year": 1718,
+    "month": 11
+   },
+   "camera": {
+    "center": [
+     -76.0,
+     31.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "John Rackham",
+     "wikidata": "Q312905",
+     "role": "pirate captain"
+    },
+    {
+     "name": "Charles Vane",
+     "wikidata": "Q739652",
+     "role": "deposed captain"
+    }
+   ],
+   "features": {
+    "nassau": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "pardon",
+   "title": "Pardon from Woodes Rogers",
+   "time": "1719",
+   "narrative": "Johnson says Rackham sailed into Nassau in 1719 and, under a general amnesty for pirates, obtained a royal pardon and commission from Governor Woodes Rogers, who had been sent to the Bahamas to deal with the pirates attacking British ships. Yet Rackham's name is not on Vincent Pearse's list of pirates who surrendered for a pardon, no newspaper names him, and he appears in no record before August 1720, so this honest interlude may be part of Johnson's telling rather than the record. Nassau, on New Providence, had been a pirate base under Benjamin Hornigold since 1713.",
    "positions": {
     "rackham": {
      "at": [
@@ -467,8 +645,12 @@
        33.0
       ],
       [
-       -77.0,
-       28.0
+       -76.3,
+       27.0
+      ],
+      [
+       -76.6,
+       25.85
       ],
       [
        -77.339,
@@ -479,8 +661,7 @@
     }
    ],
    "date": {
-    "year": 1718,
-    "month": 11
+    "year": 1719
    },
    "camera": {
     "center": [
@@ -496,21 +677,16 @@
      "role": "pirate captain"
     },
     {
-     "name": "Charles Vane",
-     "wikidata": "Q739652",
-     "role": "deposed captain"
+     "name": "Woodes Rogers",
+     "wikidata": "Q114206",
+     "role": "governor"
     },
     {
-     "name": "Republic of Pirates",
-     "wikidata": "Q18085321",
-     "role": "the pirate haven at Nassau",
-     "show": true
+     "name": "Bahamas",
+     "role": "colony of the governor"
     }
    ],
    "features": {
-    "nassau": {
-     "active": true
-    },
     "route": {
      "active": true,
      "line": [
@@ -603,141 +779,107 @@
        33.0
       ],
       [
-       -74.6641,
-       32.689
+       -74.606,
+       32.6673
       ],
       [
-       -74.8271,
-       32.3777
+       -74.7113,
+       32.3346
       ],
       [
-       -74.989,
-       32.0662
+       -74.8158,
+       32.0018
       ],
       [
-       -75.1497,
-       31.7546
+       -74.9195,
+       31.6689
       ],
       [
-       -75.3094,
-       31.4427
+       -75.0224,
+       31.3359
       ],
       [
-       -75.468,
-       31.1307
+       -75.1247,
+       31.0028
       ],
       [
-       -75.6256,
-       30.8184
+       -75.2262,
+       30.6696
       ],
       [
-       -75.7822,
-       30.506
+       -75.3271,
+       30.3364
       ],
       [
-       -75.9377,
-       30.1933
+       -75.4272,
+       30.0031
       ],
       [
-       -76.0923,
-       29.8805
+       -75.5267,
+       29.6697
       ],
       [
-       -76.2459,
-       29.5675
+       -75.6255,
+       29.3362
       ],
       [
-       -76.3985,
-       29.2544
+       -75.7237,
+       29.0027
       ],
       [
-       -76.5503,
-       28.941
+       -75.8213,
+       28.6691
       ],
       [
-       -76.7011,
-       28.6275
+       -75.9182,
+       28.3354
       ],
       [
-       -76.851,
-       28.3138
+       -76.0145,
+       28.0016
       ],
       [
-       -77.0,
-       28.0
+       -76.1103,
+       27.6678
       ],
       [
-       -77.0385,
-       27.6754
+       -76.2054,
+       27.3339
       ],
       [
-       -77.0769,
-       27.3507
+       -76.3,
+       27.0
       ],
       [
-       -77.1149,
-       27.0261
+       -76.3756,
+       26.7126
       ],
       [
-       -77.1528,
-       26.7014
+       -76.4507,
+       26.4251
       ],
       [
-       -77.1905,
-       26.3768
+       -76.5256,
+       26.1376
       ],
       [
-       -77.2279,
-       26.0521
+       -76.6,
+       25.85
       ],
       [
-       -77.2651,
-       25.7274
+       -76.8474,
+       25.5931
       ],
       [
-       -77.3022,
-       25.4027
+       -77.0937,
+       25.3357
       ],
       [
        -77.339,
        25.078
       ]
      ]
-    }
-   }
-  },
-  {
-   "id": "pardon",
-   "title": "Pardon from Woodes Rogers",
-   "time": "1719",
-   "narrative": "Johnson says Rackham came into Nassau in 1719 and took the royal pardon that Governor Woodes Rogers offered to pirates, claiming Vane had forced him into the trade. Rogers hated Vane and chose to believe him. Yet Rackham appears on no surrender list and in no newspaper before August 1720, so this honest interlude may be part of Johnson's telling rather than the record. Nassau, on New Providence, had been a pirate base under Benjamin Hornigold since 1713.",
-   "date": {
-    "year": 1719
-   },
-   "camera": {
-    "center": [
-     -77.3,
-     24.5
-    ],
-    "zoom": 5.5
-   },
-   "entities": [
-    {
-     "name": "John Rackham",
-     "wikidata": "Q312905",
-     "role": "pirate captain"
     },
-    {
-     "name": "Woodes Rogers",
-     "wikidata": "Q114206",
-     "role": "governor"
-    },
-    {
-     "name": "Bahamas",
-     "role": "colony of the governor"
-    }
-   ],
-   "features": {
     "nassau": {
      "state": "held"
     }
@@ -747,7 +889,7 @@
    "id": "cuba",
    "title": "A sloop stolen in Cuba",
    "time": "1719",
-   "narrative": "In Johnson's story Rackham took a rich prize, the Kingston, within sight of Port Royal, and bounty hunters hunted him down. He and his men were refitting at a Cuban harbour when a Spanish coast-guard ship came in with a captured English sloop. At night they rowed over, overpowered the guards and slipped out in the prize while the Spaniards shelled their abandoned vessel at dawn. The article notes that the Kingston was really taken by Captain Joseph Thompson, so the tale is shaky.",
+   "narrative": "In Johnson's story Rackham took a rich prize, the Kingston, within sight of Port Royal, and the outraged merchants there fitted out bounty hunters to go after him. They caught up with him at Isla de los Pinos off Cuba and took his ship and the Kingston while he and most of his men hid ashore in the woods. Later, as they refitted a small sloop at a town in Cuba, a Spanish warship patrolling the coast came into the harbour with a captured English sloop. At night they rowed over, overpowered the Spanish guards and slipped out in the prize at dawn while the warship fired on their empty old vessel. In reality the Kingston was taken by Captain Joseph Thompson, not by Rackham.",
    "positions": {
     "rackham": {
      "at": [
@@ -766,12 +908,40 @@
        25.078
       ],
       [
-       -77.5,
+       -75.5,
        23.5
       ],
       [
-       -79.5,
-       22.6
+       -73.8,
+       20.2
+      ],
+      [
+       -75.6,
+       18.6
+      ],
+      [
+       -76.0,
+       17.75
+      ],
+      [
+       -76.8,
+       17.75
+      ],
+      [
+       -77.2,
+       17.6
+      ],
+      [
+       -78.0,
+       17.85
+      ],
+      [
+       -78.6,
+       18.2
+      ],
+      [
+       -80.5,
+       21.4
       ],
       [
        -82.0,
@@ -790,10 +960,10 @@
    },
    "camera": {
     "center": [
-     -79.8,
-     23.0
+     -78.5,
+     21.3
     ],
-    "zoom": 4.6
+    "zoom": 4.4
    },
    "entities": [
     {
@@ -802,9 +972,9 @@
      "role": "pirate captain"
     },
     {
-     "name": "Cuba",
-     "wikidata": "Q241",
-     "role": "where the escape happened"
+     "name": "Captaincy General of Cuba",
+     "wikidata": "Q2039931",
+     "role": "Spanish Cuba, where the escape happened"
     }
    ],
    "features": {
@@ -899,172 +1069,316 @@
        33.0
       ],
       [
-       -74.6641,
-       32.689
+       -74.606,
+       32.6673
       ],
       [
-       -74.8271,
-       32.3777
+       -74.7113,
+       32.3346
       ],
       [
-       -74.989,
-       32.0662
+       -74.8158,
+       32.0018
       ],
       [
-       -75.1497,
-       31.7546
+       -74.9195,
+       31.6689
       ],
       [
-       -75.3094,
-       31.4427
+       -75.0224,
+       31.3359
       ],
       [
-       -75.468,
-       31.1307
+       -75.1247,
+       31.0028
       ],
       [
-       -75.6256,
-       30.8184
+       -75.2262,
+       30.6696
       ],
       [
-       -75.7822,
-       30.506
+       -75.3271,
+       30.3364
       ],
       [
-       -75.9377,
-       30.1933
+       -75.4272,
+       30.0031
       ],
       [
-       -76.0923,
-       29.8805
+       -75.5267,
+       29.6697
       ],
       [
-       -76.2459,
-       29.5675
+       -75.6255,
+       29.3362
       ],
       [
-       -76.3985,
-       29.2544
+       -75.7237,
+       29.0027
       ],
       [
-       -76.5503,
-       28.941
+       -75.8213,
+       28.6691
       ],
       [
-       -76.7011,
-       28.6275
+       -75.9182,
+       28.3354
       ],
       [
-       -76.851,
-       28.3138
+       -76.0145,
+       28.0016
       ],
       [
-       -77.0,
-       28.0
+       -76.1103,
+       27.6678
       ],
       [
-       -77.0385,
-       27.6754
+       -76.2054,
+       27.3339
       ],
       [
-       -77.0769,
-       27.3507
+       -76.3,
+       27.0
       ],
       [
-       -77.1149,
-       27.0261
+       -76.3756,
+       26.7126
       ],
       [
-       -77.1528,
-       26.7014
+       -76.4507,
+       26.4251
       ],
       [
-       -77.1905,
-       26.3768
+       -76.5256,
+       26.1376
       ],
       [
-       -77.2279,
-       26.0521
+       -76.6,
+       25.85
       ],
       [
-       -77.2651,
-       25.7274
+       -76.8474,
+       25.5931
       ],
       [
-       -77.3022,
-       25.4027
+       -77.0937,
+       25.3357
       ],
       [
        -77.339,
        25.078
       ],
       [
-       -77.3715,
-       24.7624
+       -77.0735,
+       24.8539
       ],
       [
-       -77.4039,
-       24.4468
+       -76.8089,
+       24.6294
       ],
       [
-       -77.4361,
-       24.1312
+       -76.5452,
+       24.4044
       ],
       [
-       -77.4681,
-       23.8156
+       -76.2826,
+       24.179
       ],
       [
-       -77.5,
+       -76.0208,
+       23.9531
+      ],
+      [
+       -75.7599,
+       23.7268
+      ],
+      [
+       -75.5,
        23.5
       ],
       [
-       -77.8352,
-       23.3518
+       -75.3421,
+       23.2007
       ],
       [
-       -78.1696,
-       23.2028
+       -75.1849,
+       22.9013
       ],
       [
-       -78.5033,
-       23.0531
+       -75.0285,
+       22.6018
       ],
       [
-       -78.8363,
-       22.9028
+       -74.8726,
+       22.302
       ],
       [
-       -79.1685,
-       22.7517
+       -74.7175,
+       22.0022
       ],
       [
-       -79.5,
-       22.6
+       -74.563,
+       21.7022
       ],
       [
-       -79.8585,
-       22.5166
+       -74.4092,
+       21.402
       ],
       [
-       -80.2165,
-       22.4325
+       -74.256,
+       21.1017
       ],
       [
-       -80.5741,
-       22.3476
+       -74.1034,
+       20.8013
       ],
       [
-       -80.9312,
-       22.2618
+       -73.9514,
+       20.5007
       ],
       [
-       -81.2879,
-       22.1753
+       -73.8,
+       20.2
       ],
       [
-       -81.6442,
-       22.088
+       -74.0593,
+       19.9725
+      ],
+      [
+       -74.3179,
+       19.7447
+      ],
+      [
+       -74.5758,
+       19.5165
+      ],
+      [
+       -74.8329,
+       19.2879
+      ],
+      [
+       -75.0893,
+       19.0589
+      ],
+      [
+       -75.345,
+       18.8296
+      ],
+      [
+       -75.6,
+       18.6
+      ],
+      [
+       -75.7338,
+       18.3168
+      ],
+      [
+       -75.8671,
+       18.0334
+      ],
+      [
+       -76.0,
+       17.75
+      ],
+      [
+       -76.2667,
+       17.7504
+      ],
+      [
+       -76.5333,
+       17.7504
+      ],
+      [
+       -76.8,
+       17.75
+      ],
+      [
+       -77.0001,
+       17.6751
+      ],
+      [
+       -77.2,
+       17.6
+      ],
+      [
+       -77.4664,
+       17.6837
+      ],
+      [
+       -77.7331,
+       17.767
+      ],
+      [
+       -78.0,
+       17.85
+      ],
+      [
+       -78.2997,
+       18.0252
+      ],
+      [
+       -78.6,
+       18.2
+      ],
+      [
+       -78.7697,
+       18.4917
+      ],
+      [
+       -78.9399,
+       18.7833
+      ],
+      [
+       -79.1107,
+       19.0747
+      ],
+      [
+       -79.2821,
+       19.3659
+      ],
+      [
+       -79.4542,
+       19.657
+      ],
+      [
+       -79.6269,
+       19.948
+      ],
+      [
+       -79.8002,
+       20.2387
+      ],
+      [
+       -79.9741,
+       20.5293
+      ],
+      [
+       -80.1487,
+       20.8197
+      ],
+      [
+       -80.324,
+       21.1099
+      ],
+      [
+       -80.5,
+       21.4
+      ],
+      [
+       -80.799,
+       21.5211
+      ],
+      [
+       -81.0985,
+       21.6416
+      ],
+      [
+       -81.3985,
+       21.7616
+      ],
+      [
+       -81.699,
+       21.8811
       ],
       [
        -82.0,
@@ -1081,7 +1395,7 @@
    "id": "home",
    "title": "Back to Nassau",
    "time": "1719",
-   "narrative": "After the escape, Johnson has Rackham and his men sail back to Nassau, where they asked Rogers for a pardon and got it. The general account therefore ends 1719 with a pirate legally forgiven and living quietly among a harbour full of former colleagues. The history that can be checked starts only in the next year, when Rackham is named in a theft in the same harbour. Everything before that rests on a single book printed four years afterwards.",
+   "narrative": "After the escape, Johnson has Rackham and his men make their way back to Nassau, where they asked Governor Rogers for the royal pardon, claiming that Vane had forced them to become pirates. Rogers hated Vane and chose to believe them, granting the pardon and letting them stay; in Johnson's telling their time as honest men did not last long. The history that can be checked starts only in August 1720, when Rackham is named in a theft in the same harbour. Everything before that rests on a single book printed four years afterwards.",
    "positions": {
     "rackham": {
      "at": [
@@ -1100,11 +1414,39 @@
        22.0
       ],
       [
-       -79.5,
-       22.6
+       -80.5,
+       21.4
       ],
       [
-       -77.5,
+       -78.6,
+       18.2
+      ],
+      [
+       -78.0,
+       17.85
+      ],
+      [
+       -77.2,
+       17.6
+      ],
+      [
+       -76.8,
+       17.75
+      ],
+      [
+       -76.0,
+       17.75
+      ],
+      [
+       -75.6,
+       18.6
+      ],
+      [
+       -73.8,
+       20.2
+      ],
+      [
+       -75.5,
        23.5
       ],
       [
@@ -1125,9 +1467,9 @@
    "camera": {
     "center": [
      -78.5,
-     23.8
+     21.3
     ],
-    "zoom": 4.6
+    "zoom": 4.4
    },
    "entities": [
     {
@@ -1231,244 +1573,532 @@
        33.0
       ],
       [
-       -74.6641,
-       32.689
+       -74.606,
+       32.6673
       ],
       [
-       -74.8271,
-       32.3777
+       -74.7113,
+       32.3346
       ],
       [
-       -74.989,
-       32.0662
+       -74.8158,
+       32.0018
       ],
       [
-       -75.1497,
-       31.7546
+       -74.9195,
+       31.6689
       ],
       [
-       -75.3094,
-       31.4427
+       -75.0224,
+       31.3359
       ],
       [
-       -75.468,
-       31.1307
+       -75.1247,
+       31.0028
       ],
       [
-       -75.6256,
-       30.8184
+       -75.2262,
+       30.6696
       ],
       [
-       -75.7822,
-       30.506
+       -75.3271,
+       30.3364
       ],
       [
-       -75.9377,
-       30.1933
+       -75.4272,
+       30.0031
       ],
       [
-       -76.0923,
-       29.8805
+       -75.5267,
+       29.6697
       ],
       [
-       -76.2459,
-       29.5675
+       -75.6255,
+       29.3362
       ],
       [
-       -76.3985,
-       29.2544
+       -75.7237,
+       29.0027
       ],
       [
-       -76.5503,
-       28.941
+       -75.8213,
+       28.6691
       ],
       [
-       -76.7011,
-       28.6275
+       -75.9182,
+       28.3354
       ],
       [
-       -76.851,
-       28.3138
+       -76.0145,
+       28.0016
       ],
       [
-       -77.0,
-       28.0
+       -76.1103,
+       27.6678
       ],
       [
-       -77.0385,
-       27.6754
+       -76.2054,
+       27.3339
       ],
       [
-       -77.0769,
-       27.3507
+       -76.3,
+       27.0
       ],
       [
-       -77.1149,
-       27.0261
+       -76.3756,
+       26.7126
       ],
       [
-       -77.1528,
-       26.7014
+       -76.4507,
+       26.4251
       ],
       [
-       -77.1905,
-       26.3768
+       -76.5256,
+       26.1376
       ],
       [
-       -77.2279,
-       26.0521
+       -76.6,
+       25.85
       ],
       [
-       -77.2651,
-       25.7274
+       -76.8474,
+       25.5931
       ],
       [
-       -77.3022,
-       25.4027
+       -77.0937,
+       25.3357
       ],
       [
        -77.339,
        25.078
       ],
       [
-       -77.3715,
-       24.7624
+       -77.0735,
+       24.8539
       ],
       [
-       -77.4039,
-       24.4468
+       -76.8089,
+       24.6294
       ],
       [
-       -77.4361,
-       24.1312
+       -76.5452,
+       24.4044
       ],
       [
-       -77.4681,
-       23.8156
+       -76.2826,
+       24.179
       ],
       [
-       -77.5,
+       -76.0208,
+       23.9531
+      ],
+      [
+       -75.7599,
+       23.7268
+      ],
+      [
+       -75.5,
        23.5
       ],
       [
-       -77.8352,
-       23.3518
+       -75.3421,
+       23.2007
       ],
       [
-       -78.1696,
-       23.2028
+       -75.1849,
+       22.9013
       ],
       [
-       -78.5033,
-       23.0531
+       -75.0285,
+       22.6018
       ],
       [
-       -78.8363,
-       22.9028
+       -74.8726,
+       22.302
       ],
       [
-       -79.1685,
-       22.7517
+       -74.7175,
+       22.0022
       ],
       [
-       -79.5,
-       22.6
+       -74.563,
+       21.7022
       ],
       [
-       -79.8585,
-       22.5166
+       -74.4092,
+       21.402
       ],
       [
-       -80.2165,
-       22.4325
+       -74.256,
+       21.1017
       ],
       [
-       -80.5741,
-       22.3476
+       -74.1034,
+       20.8013
       ],
       [
-       -80.9312,
-       22.2618
+       -73.9514,
+       20.5007
       ],
       [
-       -81.2879,
-       22.1753
+       -73.8,
+       20.2
       ],
       [
-       -81.6442,
-       22.088
+       -74.0593,
+       19.9725
+      ],
+      [
+       -74.3179,
+       19.7447
+      ],
+      [
+       -74.5758,
+       19.5165
+      ],
+      [
+       -74.8329,
+       19.2879
+      ],
+      [
+       -75.0893,
+       19.0589
+      ],
+      [
+       -75.345,
+       18.8296
+      ],
+      [
+       -75.6,
+       18.6
+      ],
+      [
+       -75.7338,
+       18.3168
+      ],
+      [
+       -75.8671,
+       18.0334
+      ],
+      [
+       -76.0,
+       17.75
+      ],
+      [
+       -76.2667,
+       17.7504
+      ],
+      [
+       -76.5333,
+       17.7504
+      ],
+      [
+       -76.8,
+       17.75
+      ],
+      [
+       -77.0001,
+       17.6751
+      ],
+      [
+       -77.2,
+       17.6
+      ],
+      [
+       -77.4664,
+       17.6837
+      ],
+      [
+       -77.7331,
+       17.767
+      ],
+      [
+       -78.0,
+       17.85
+      ],
+      [
+       -78.2997,
+       18.0252
+      ],
+      [
+       -78.6,
+       18.2
+      ],
+      [
+       -78.7697,
+       18.4917
+      ],
+      [
+       -78.9399,
+       18.7833
+      ],
+      [
+       -79.1107,
+       19.0747
+      ],
+      [
+       -79.2821,
+       19.3659
+      ],
+      [
+       -79.4542,
+       19.657
+      ],
+      [
+       -79.6269,
+       19.948
+      ],
+      [
+       -79.8002,
+       20.2387
+      ],
+      [
+       -79.9741,
+       20.5293
+      ],
+      [
+       -80.1487,
+       20.8197
+      ],
+      [
+       -80.324,
+       21.1099
+      ],
+      [
+       -80.5,
+       21.4
+      ],
+      [
+       -80.799,
+       21.5211
+      ],
+      [
+       -81.0985,
+       21.6416
+      ],
+      [
+       -81.3985,
+       21.7616
+      ],
+      [
+       -81.699,
+       21.8811
       ],
       [
        -82.0,
        22.0
       ],
       [
-       -81.6442,
-       22.088
+       -81.699,
+       21.8811
       ],
       [
-       -81.2879,
-       22.1753
+       -81.3985,
+       21.7616
       ],
       [
-       -80.9312,
-       22.2618
+       -81.0985,
+       21.6416
       ],
       [
-       -80.5741,
-       22.3476
+       -80.799,
+       21.5211
       ],
       [
-       -80.2165,
-       22.4325
+       -80.5,
+       21.4
       ],
       [
-       -79.8585,
-       22.5166
+       -80.324,
+       21.1099
       ],
       [
-       -79.5,
-       22.6
+       -80.1487,
+       20.8197
       ],
       [
-       -79.1685,
-       22.7517
+       -79.9741,
+       20.5293
       ],
       [
-       -78.8363,
-       22.9028
+       -79.8002,
+       20.2387
       ],
       [
-       -78.5033,
-       23.0531
+       -79.6269,
+       19.948
       ],
       [
-       -78.1696,
-       23.2028
+       -79.4542,
+       19.657
       ],
       [
-       -77.8352,
-       23.3518
+       -79.2821,
+       19.3659
       ],
       [
-       -77.5,
+       -79.1107,
+       19.0747
+      ],
+      [
+       -78.9399,
+       18.7833
+      ],
+      [
+       -78.7697,
+       18.4917
+      ],
+      [
+       -78.6,
+       18.2
+      ],
+      [
+       -78.2997,
+       18.0252
+      ],
+      [
+       -78.0,
+       17.85
+      ],
+      [
+       -77.7331,
+       17.767
+      ],
+      [
+       -77.4664,
+       17.6837
+      ],
+      [
+       -77.2,
+       17.6
+      ],
+      [
+       -77.0001,
+       17.6751
+      ],
+      [
+       -76.8,
+       17.75
+      ],
+      [
+       -76.5333,
+       17.7504
+      ],
+      [
+       -76.2667,
+       17.7504
+      ],
+      [
+       -76.0,
+       17.75
+      ],
+      [
+       -75.8671,
+       18.0334
+      ],
+      [
+       -75.7338,
+       18.3168
+      ],
+      [
+       -75.6,
+       18.6
+      ],
+      [
+       -75.345,
+       18.8296
+      ],
+      [
+       -75.0893,
+       19.0589
+      ],
+      [
+       -74.8329,
+       19.2879
+      ],
+      [
+       -74.5758,
+       19.5165
+      ],
+      [
+       -74.3179,
+       19.7447
+      ],
+      [
+       -74.0593,
+       19.9725
+      ],
+      [
+       -73.8,
+       20.2
+      ],
+      [
+       -73.9514,
+       20.5007
+      ],
+      [
+       -74.1034,
+       20.8013
+      ],
+      [
+       -74.256,
+       21.1017
+      ],
+      [
+       -74.4092,
+       21.402
+      ],
+      [
+       -74.563,
+       21.7022
+      ],
+      [
+       -74.7175,
+       22.0022
+      ],
+      [
+       -74.8726,
+       22.302
+      ],
+      [
+       -75.0285,
+       22.6018
+      ],
+      [
+       -75.1849,
+       22.9013
+      ],
+      [
+       -75.3421,
+       23.2007
+      ],
+      [
+       -75.5,
        23.5
       ],
       [
-       -77.4681,
-       23.8156
+       -75.7599,
+       23.7268
       ],
       [
-       -77.4361,
-       24.1312
+       -76.0208,
+       23.9531
       ],
       [
-       -77.4039,
-       24.4468
+       -76.2826,
+       24.179
       ],
       [
-       -77.3715,
-       24.7624
+       -76.5452,
+       24.4044
+      ],
+      [
+       -76.8089,
+       24.6294
+      ],
+      [
+       -77.0735,
+       24.8539
       ],
       [
        -77.339,
@@ -1482,7 +2112,7 @@
    "id": "theft",
    "title": "The William is taken",
    "time": "22 August 1720",
-   "narrative": "On 22 August 1720 Rackham, Anne Bonny and a crew that included Mary Read took the sloop William, owned by the merchant and former pirate John Ham, from Nassau harbour. He got out of the harbour with ease. This is the first point at which Rackham appears in the records, and it begins a career of only 61 days. Johnson links Bonny to him as a lover, but her trial calls her a spinster, so what bound the two is unclear.",
+   "narrative": "On 22 August 1720 Rackham, Anne Bonny and a crew that included Mary Read took the sloop William, owned by the merchant and former pirate John Ham, from Nassau harbour. He got out of the harbour with ease. This is the first point at which Rackham appears in the records, and it begins a career of only 61 days. Johnson says Bonny had come to Nassau with her husband and began an affair with Rackham after his pardon, but her trial calls her a spinster, which makes that unlikely; what bound the two is unclear.",
    "positions": {
     "rackham": {
      "at": [
@@ -1630,244 +2260,532 @@
        33.0
       ],
       [
-       -74.6641,
-       32.689
+       -74.606,
+       32.6673
       ],
       [
-       -74.8271,
-       32.3777
+       -74.7113,
+       32.3346
       ],
       [
-       -74.989,
-       32.0662
+       -74.8158,
+       32.0018
       ],
       [
-       -75.1497,
-       31.7546
+       -74.9195,
+       31.6689
       ],
       [
-       -75.3094,
-       31.4427
+       -75.0224,
+       31.3359
       ],
       [
-       -75.468,
-       31.1307
+       -75.1247,
+       31.0028
       ],
       [
-       -75.6256,
-       30.8184
+       -75.2262,
+       30.6696
       ],
       [
-       -75.7822,
-       30.506
+       -75.3271,
+       30.3364
       ],
       [
-       -75.9377,
-       30.1933
+       -75.4272,
+       30.0031
       ],
       [
-       -76.0923,
-       29.8805
+       -75.5267,
+       29.6697
       ],
       [
-       -76.2459,
-       29.5675
+       -75.6255,
+       29.3362
       ],
       [
-       -76.3985,
-       29.2544
+       -75.7237,
+       29.0027
       ],
       [
-       -76.5503,
-       28.941
+       -75.8213,
+       28.6691
       ],
       [
-       -76.7011,
-       28.6275
+       -75.9182,
+       28.3354
       ],
       [
-       -76.851,
-       28.3138
+       -76.0145,
+       28.0016
       ],
       [
-       -77.0,
-       28.0
+       -76.1103,
+       27.6678
       ],
       [
-       -77.0385,
-       27.6754
+       -76.2054,
+       27.3339
       ],
       [
-       -77.0769,
-       27.3507
+       -76.3,
+       27.0
       ],
       [
-       -77.1149,
-       27.0261
+       -76.3756,
+       26.7126
       ],
       [
-       -77.1528,
-       26.7014
+       -76.4507,
+       26.4251
       ],
       [
-       -77.1905,
-       26.3768
+       -76.5256,
+       26.1376
       ],
       [
-       -77.2279,
-       26.0521
+       -76.6,
+       25.85
       ],
       [
-       -77.2651,
-       25.7274
+       -76.8474,
+       25.5931
       ],
       [
-       -77.3022,
-       25.4027
+       -77.0937,
+       25.3357
       ],
       [
        -77.339,
        25.078
       ],
       [
-       -77.3715,
-       24.7624
+       -77.0735,
+       24.8539
       ],
       [
-       -77.4039,
-       24.4468
+       -76.8089,
+       24.6294
       ],
       [
-       -77.4361,
-       24.1312
+       -76.5452,
+       24.4044
       ],
       [
-       -77.4681,
-       23.8156
+       -76.2826,
+       24.179
       ],
       [
-       -77.5,
+       -76.0208,
+       23.9531
+      ],
+      [
+       -75.7599,
+       23.7268
+      ],
+      [
+       -75.5,
        23.5
       ],
       [
-       -77.8352,
-       23.3518
+       -75.3421,
+       23.2007
       ],
       [
-       -78.1696,
-       23.2028
+       -75.1849,
+       22.9013
       ],
       [
-       -78.5033,
-       23.0531
+       -75.0285,
+       22.6018
       ],
       [
-       -78.8363,
-       22.9028
+       -74.8726,
+       22.302
       ],
       [
-       -79.1685,
-       22.7517
+       -74.7175,
+       22.0022
       ],
       [
-       -79.5,
-       22.6
+       -74.563,
+       21.7022
       ],
       [
-       -79.8585,
-       22.5166
+       -74.4092,
+       21.402
       ],
       [
-       -80.2165,
-       22.4325
+       -74.256,
+       21.1017
       ],
       [
-       -80.5741,
-       22.3476
+       -74.1034,
+       20.8013
       ],
       [
-       -80.9312,
-       22.2618
+       -73.9514,
+       20.5007
       ],
       [
-       -81.2879,
-       22.1753
+       -73.8,
+       20.2
       ],
       [
-       -81.6442,
-       22.088
+       -74.0593,
+       19.9725
+      ],
+      [
+       -74.3179,
+       19.7447
+      ],
+      [
+       -74.5758,
+       19.5165
+      ],
+      [
+       -74.8329,
+       19.2879
+      ],
+      [
+       -75.0893,
+       19.0589
+      ],
+      [
+       -75.345,
+       18.8296
+      ],
+      [
+       -75.6,
+       18.6
+      ],
+      [
+       -75.7338,
+       18.3168
+      ],
+      [
+       -75.8671,
+       18.0334
+      ],
+      [
+       -76.0,
+       17.75
+      ],
+      [
+       -76.2667,
+       17.7504
+      ],
+      [
+       -76.5333,
+       17.7504
+      ],
+      [
+       -76.8,
+       17.75
+      ],
+      [
+       -77.0001,
+       17.6751
+      ],
+      [
+       -77.2,
+       17.6
+      ],
+      [
+       -77.4664,
+       17.6837
+      ],
+      [
+       -77.7331,
+       17.767
+      ],
+      [
+       -78.0,
+       17.85
+      ],
+      [
+       -78.2997,
+       18.0252
+      ],
+      [
+       -78.6,
+       18.2
+      ],
+      [
+       -78.7697,
+       18.4917
+      ],
+      [
+       -78.9399,
+       18.7833
+      ],
+      [
+       -79.1107,
+       19.0747
+      ],
+      [
+       -79.2821,
+       19.3659
+      ],
+      [
+       -79.4542,
+       19.657
+      ],
+      [
+       -79.6269,
+       19.948
+      ],
+      [
+       -79.8002,
+       20.2387
+      ],
+      [
+       -79.9741,
+       20.5293
+      ],
+      [
+       -80.1487,
+       20.8197
+      ],
+      [
+       -80.324,
+       21.1099
+      ],
+      [
+       -80.5,
+       21.4
+      ],
+      [
+       -80.799,
+       21.5211
+      ],
+      [
+       -81.0985,
+       21.6416
+      ],
+      [
+       -81.3985,
+       21.7616
+      ],
+      [
+       -81.699,
+       21.8811
       ],
       [
        -82.0,
        22.0
       ],
       [
-       -81.6442,
-       22.088
+       -81.699,
+       21.8811
       ],
       [
-       -81.2879,
-       22.1753
+       -81.3985,
+       21.7616
       ],
       [
-       -80.9312,
-       22.2618
+       -81.0985,
+       21.6416
       ],
       [
-       -80.5741,
-       22.3476
+       -80.799,
+       21.5211
       ],
       [
-       -80.2165,
-       22.4325
+       -80.5,
+       21.4
       ],
       [
-       -79.8585,
-       22.5166
+       -80.324,
+       21.1099
       ],
       [
-       -79.5,
-       22.6
+       -80.1487,
+       20.8197
       ],
       [
-       -79.1685,
-       22.7517
+       -79.9741,
+       20.5293
       ],
       [
-       -78.8363,
-       22.9028
+       -79.8002,
+       20.2387
       ],
       [
-       -78.5033,
-       23.0531
+       -79.6269,
+       19.948
       ],
       [
-       -78.1696,
-       23.2028
+       -79.4542,
+       19.657
       ],
       [
-       -77.8352,
-       23.3518
+       -79.2821,
+       19.3659
       ],
       [
-       -77.5,
+       -79.1107,
+       19.0747
+      ],
+      [
+       -78.9399,
+       18.7833
+      ],
+      [
+       -78.7697,
+       18.4917
+      ],
+      [
+       -78.6,
+       18.2
+      ],
+      [
+       -78.2997,
+       18.0252
+      ],
+      [
+       -78.0,
+       17.85
+      ],
+      [
+       -77.7331,
+       17.767
+      ],
+      [
+       -77.4664,
+       17.6837
+      ],
+      [
+       -77.2,
+       17.6
+      ],
+      [
+       -77.0001,
+       17.6751
+      ],
+      [
+       -76.8,
+       17.75
+      ],
+      [
+       -76.5333,
+       17.7504
+      ],
+      [
+       -76.2667,
+       17.7504
+      ],
+      [
+       -76.0,
+       17.75
+      ],
+      [
+       -75.8671,
+       18.0334
+      ],
+      [
+       -75.7338,
+       18.3168
+      ],
+      [
+       -75.6,
+       18.6
+      ],
+      [
+       -75.345,
+       18.8296
+      ],
+      [
+       -75.0893,
+       19.0589
+      ],
+      [
+       -74.8329,
+       19.2879
+      ],
+      [
+       -74.5758,
+       19.5165
+      ],
+      [
+       -74.3179,
+       19.7447
+      ],
+      [
+       -74.0593,
+       19.9725
+      ],
+      [
+       -73.8,
+       20.2
+      ],
+      [
+       -73.9514,
+       20.5007
+      ],
+      [
+       -74.1034,
+       20.8013
+      ],
+      [
+       -74.256,
+       21.1017
+      ],
+      [
+       -74.4092,
+       21.402
+      ],
+      [
+       -74.563,
+       21.7022
+      ],
+      [
+       -74.7175,
+       22.0022
+      ],
+      [
+       -74.8726,
+       22.302
+      ],
+      [
+       -75.0285,
+       22.6018
+      ],
+      [
+       -75.1849,
+       22.9013
+      ],
+      [
+       -75.3421,
+       23.2007
+      ],
+      [
+       -75.5,
        23.5
       ],
       [
-       -77.4681,
-       23.8156
+       -75.7599,
+       23.7268
       ],
       [
-       -77.4361,
-       24.1312
+       -76.0208,
+       23.9531
       ],
       [
-       -77.4039,
-       24.4468
+       -76.2826,
+       24.179
       ],
       [
-       -77.3715,
-       24.7624
+       -76.5452,
+       24.4044
+      ],
+      [
+       -76.8089,
+       24.6294
+      ],
+      [
+       -77.0735,
+       24.8539
       ],
       [
        -77.339,
@@ -1881,7 +2799,7 @@
    "id": "proclaim",
    "title": "Declared pirates",
    "time": "September 1720",
-   "narrative": "In September Governor Rogers issued a proclamation naming Rackham and his crew pirates, though the American colonies did not see it in print until October. The crew went on cruising regardless. Johnson's route and the later capture imply a passage from the Bahamas through the Windward Passage to the north coast of Jamaica, where they stopped small fishing boats and frightened the fishermen. The exact track is not recorded.",
+   "narrative": "In September Governor Rogers issued a proclamation declaring Rackham and his crew pirates, though it was not published in the American colonies until October. Rogers sent pirate hunters after them, to no avail, and the crew went on plundering across the Caribbean for two months. Their track from the Bahamas is not recorded; after the proclamation they were capturing small fishing vessels and terrorising fishermen along the north coast of Jamaica.",
    "positions": {
     "rackham": {
      "at": [
@@ -2033,244 +2951,532 @@
        33.0
       ],
       [
-       -74.6641,
-       32.689
+       -74.606,
+       32.6673
       ],
       [
-       -74.8271,
-       32.3777
+       -74.7113,
+       32.3346
       ],
       [
-       -74.989,
-       32.0662
+       -74.8158,
+       32.0018
       ],
       [
-       -75.1497,
-       31.7546
+       -74.9195,
+       31.6689
       ],
       [
-       -75.3094,
-       31.4427
+       -75.0224,
+       31.3359
       ],
       [
-       -75.468,
-       31.1307
+       -75.1247,
+       31.0028
       ],
       [
-       -75.6256,
-       30.8184
+       -75.2262,
+       30.6696
       ],
       [
-       -75.7822,
-       30.506
+       -75.3271,
+       30.3364
       ],
       [
-       -75.9377,
-       30.1933
+       -75.4272,
+       30.0031
       ],
       [
-       -76.0923,
-       29.8805
+       -75.5267,
+       29.6697
       ],
       [
-       -76.2459,
-       29.5675
+       -75.6255,
+       29.3362
       ],
       [
-       -76.3985,
-       29.2544
+       -75.7237,
+       29.0027
       ],
       [
-       -76.5503,
-       28.941
+       -75.8213,
+       28.6691
       ],
       [
-       -76.7011,
-       28.6275
+       -75.9182,
+       28.3354
       ],
       [
-       -76.851,
-       28.3138
+       -76.0145,
+       28.0016
       ],
       [
-       -77.0,
-       28.0
+       -76.1103,
+       27.6678
       ],
       [
-       -77.0385,
-       27.6754
+       -76.2054,
+       27.3339
       ],
       [
-       -77.0769,
-       27.3507
+       -76.3,
+       27.0
       ],
       [
-       -77.1149,
-       27.0261
+       -76.3756,
+       26.7126
       ],
       [
-       -77.1528,
-       26.7014
+       -76.4507,
+       26.4251
       ],
       [
-       -77.1905,
-       26.3768
+       -76.5256,
+       26.1376
       ],
       [
-       -77.2279,
-       26.0521
+       -76.6,
+       25.85
       ],
       [
-       -77.2651,
-       25.7274
+       -76.8474,
+       25.5931
       ],
       [
-       -77.3022,
-       25.4027
+       -77.0937,
+       25.3357
       ],
       [
        -77.339,
        25.078
       ],
       [
-       -77.3715,
-       24.7624
+       -77.0735,
+       24.8539
       ],
       [
-       -77.4039,
-       24.4468
+       -76.8089,
+       24.6294
       ],
       [
-       -77.4361,
-       24.1312
+       -76.5452,
+       24.4044
       ],
       [
-       -77.4681,
-       23.8156
+       -76.2826,
+       24.179
       ],
       [
-       -77.5,
+       -76.0208,
+       23.9531
+      ],
+      [
+       -75.7599,
+       23.7268
+      ],
+      [
+       -75.5,
        23.5
       ],
       [
-       -77.8352,
-       23.3518
+       -75.3421,
+       23.2007
       ],
       [
-       -78.1696,
-       23.2028
+       -75.1849,
+       22.9013
       ],
       [
-       -78.5033,
-       23.0531
+       -75.0285,
+       22.6018
       ],
       [
-       -78.8363,
-       22.9028
+       -74.8726,
+       22.302
       ],
       [
-       -79.1685,
-       22.7517
+       -74.7175,
+       22.0022
       ],
       [
-       -79.5,
-       22.6
+       -74.563,
+       21.7022
       ],
       [
-       -79.8585,
-       22.5166
+       -74.4092,
+       21.402
       ],
       [
-       -80.2165,
-       22.4325
+       -74.256,
+       21.1017
       ],
       [
-       -80.5741,
-       22.3476
+       -74.1034,
+       20.8013
       ],
       [
-       -80.9312,
-       22.2618
+       -73.9514,
+       20.5007
       ],
       [
-       -81.2879,
-       22.1753
+       -73.8,
+       20.2
       ],
       [
-       -81.6442,
-       22.088
+       -74.0593,
+       19.9725
+      ],
+      [
+       -74.3179,
+       19.7447
+      ],
+      [
+       -74.5758,
+       19.5165
+      ],
+      [
+       -74.8329,
+       19.2879
+      ],
+      [
+       -75.0893,
+       19.0589
+      ],
+      [
+       -75.345,
+       18.8296
+      ],
+      [
+       -75.6,
+       18.6
+      ],
+      [
+       -75.7338,
+       18.3168
+      ],
+      [
+       -75.8671,
+       18.0334
+      ],
+      [
+       -76.0,
+       17.75
+      ],
+      [
+       -76.2667,
+       17.7504
+      ],
+      [
+       -76.5333,
+       17.7504
+      ],
+      [
+       -76.8,
+       17.75
+      ],
+      [
+       -77.0001,
+       17.6751
+      ],
+      [
+       -77.2,
+       17.6
+      ],
+      [
+       -77.4664,
+       17.6837
+      ],
+      [
+       -77.7331,
+       17.767
+      ],
+      [
+       -78.0,
+       17.85
+      ],
+      [
+       -78.2997,
+       18.0252
+      ],
+      [
+       -78.6,
+       18.2
+      ],
+      [
+       -78.7697,
+       18.4917
+      ],
+      [
+       -78.9399,
+       18.7833
+      ],
+      [
+       -79.1107,
+       19.0747
+      ],
+      [
+       -79.2821,
+       19.3659
+      ],
+      [
+       -79.4542,
+       19.657
+      ],
+      [
+       -79.6269,
+       19.948
+      ],
+      [
+       -79.8002,
+       20.2387
+      ],
+      [
+       -79.9741,
+       20.5293
+      ],
+      [
+       -80.1487,
+       20.8197
+      ],
+      [
+       -80.324,
+       21.1099
+      ],
+      [
+       -80.5,
+       21.4
+      ],
+      [
+       -80.799,
+       21.5211
+      ],
+      [
+       -81.0985,
+       21.6416
+      ],
+      [
+       -81.3985,
+       21.7616
+      ],
+      [
+       -81.699,
+       21.8811
       ],
       [
        -82.0,
        22.0
       ],
       [
-       -81.6442,
-       22.088
+       -81.699,
+       21.8811
       ],
       [
-       -81.2879,
-       22.1753
+       -81.3985,
+       21.7616
       ],
       [
-       -80.9312,
-       22.2618
+       -81.0985,
+       21.6416
       ],
       [
-       -80.5741,
-       22.3476
+       -80.799,
+       21.5211
       ],
       [
-       -80.2165,
-       22.4325
+       -80.5,
+       21.4
       ],
       [
-       -79.8585,
-       22.5166
+       -80.324,
+       21.1099
       ],
       [
-       -79.5,
-       22.6
+       -80.1487,
+       20.8197
       ],
       [
-       -79.1685,
-       22.7517
+       -79.9741,
+       20.5293
       ],
       [
-       -78.8363,
-       22.9028
+       -79.8002,
+       20.2387
       ],
       [
-       -78.5033,
-       23.0531
+       -79.6269,
+       19.948
       ],
       [
-       -78.1696,
-       23.2028
+       -79.4542,
+       19.657
       ],
       [
-       -77.8352,
-       23.3518
+       -79.2821,
+       19.3659
       ],
       [
-       -77.5,
+       -79.1107,
+       19.0747
+      ],
+      [
+       -78.9399,
+       18.7833
+      ],
+      [
+       -78.7697,
+       18.4917
+      ],
+      [
+       -78.6,
+       18.2
+      ],
+      [
+       -78.2997,
+       18.0252
+      ],
+      [
+       -78.0,
+       17.85
+      ],
+      [
+       -77.7331,
+       17.767
+      ],
+      [
+       -77.4664,
+       17.6837
+      ],
+      [
+       -77.2,
+       17.6
+      ],
+      [
+       -77.0001,
+       17.6751
+      ],
+      [
+       -76.8,
+       17.75
+      ],
+      [
+       -76.5333,
+       17.7504
+      ],
+      [
+       -76.2667,
+       17.7504
+      ],
+      [
+       -76.0,
+       17.75
+      ],
+      [
+       -75.8671,
+       18.0334
+      ],
+      [
+       -75.7338,
+       18.3168
+      ],
+      [
+       -75.6,
+       18.6
+      ],
+      [
+       -75.345,
+       18.8296
+      ],
+      [
+       -75.0893,
+       19.0589
+      ],
+      [
+       -74.8329,
+       19.2879
+      ],
+      [
+       -74.5758,
+       19.5165
+      ],
+      [
+       -74.3179,
+       19.7447
+      ],
+      [
+       -74.0593,
+       19.9725
+      ],
+      [
+       -73.8,
+       20.2
+      ],
+      [
+       -73.9514,
+       20.5007
+      ],
+      [
+       -74.1034,
+       20.8013
+      ],
+      [
+       -74.256,
+       21.1017
+      ],
+      [
+       -74.4092,
+       21.402
+      ],
+      [
+       -74.563,
+       21.7022
+      ],
+      [
+       -74.7175,
+       22.0022
+      ],
+      [
+       -74.8726,
+       22.302
+      ],
+      [
+       -75.0285,
+       22.6018
+      ],
+      [
+       -75.1849,
+       22.9013
+      ],
+      [
+       -75.3421,
+       23.2007
+      ],
+      [
+       -75.5,
        23.5
       ],
       [
-       -77.4681,
-       23.8156
+       -75.7599,
+       23.7268
       ],
       [
-       -77.4361,
-       24.1312
+       -76.0208,
+       23.9531
       ],
       [
-       -77.4039,
-       24.4468
+       -76.2826,
+       24.179
       ],
       [
-       -77.3715,
-       24.7624
+       -76.5452,
+       24.4044
+      ],
+      [
+       -76.8089,
+       24.6294
+      ],
+      [
+       -77.0735,
+       24.8539
       ],
       [
        -77.339,
@@ -2397,12 +3603,12 @@
    "id": "coast",
    "title": "Raiding the Jamaican coast",
    "time": "early October 1720",
-   "narrative": "Along northern Jamaica the pirates seized small fishing vessels and unsettled the coast, working westward toward Negril, the island's far western tip. They were few and their prizes small: this was a petty cruise, not a fleet action. The authorities in Port Royal were by now alert to the proclamation, and news of the raiders was reaching Jamaican shipowners. The sources give no dated sequence of seizures, so the sailing line here is drawn along the coast only to show direction.",
+   "narrative": "Along northern Jamaica the pirates captured numerous small fishing vessels and terrorised fishermen, sailing west toward Negril. Their ship was the William, a small but fast twelve-ton sloop armed with four cannons and two swivel guns. Over the whole cruise they took fishing boats, sloops and a schooner, only a handful of ships in all. The order and dates of the seizures are not recorded.",
    "positions": {
     "rackham": {
      "at": [
       -77.9,
-      18.55
+      18.57
      ]
     }
    },
@@ -2421,7 +3627,7 @@
       ],
       [
        -77.9,
-       18.55
+       18.57
       ]
      ],
      "conjectural": true
@@ -2573,6 +3779,14 @@
       [
        -77.2,
        18.55
+      ],
+      [
+       -77.55,
+       18.5603
+      ],
+      [
+       -77.9,
+       18.57
       ]
      ]
     }
@@ -2582,11 +3796,11 @@
    "id": "barnet",
    "title": "Barnet puts to sea",
    "time": "mid October 1720",
-   "narrative": "In mid October Jonathan Barnet, a former privateer, and a captain named Bonadvis left Jamaica in two trading sloops. They were not on a naval mission so much as hunting the pirates the Governor's proclamation had named. The sources do not give their departure port, so Port Royal is a guess and the course west along the south coast is conjectural. The two sloops were heading for the island's western end, where Rackham was believed to be.",
+   "narrative": "In mid October Jonathan Barnet, a former English privateer, sailed from Jamaica in a trading sloop, alongside a second sloop under a captain named Bonadvis. Neither their port of departure nor their course is recorded. By then Rackham and his crew were sailing west along the north coast towards Negril.",
    "positions": {
     "barnet": {
      "at": [
-      -78.4,
+      -78.45,
       18.2
      ]
     }
@@ -2601,15 +3815,23 @@
        17.9375
       ],
       [
-       -76.5,
-       17.75
+       -76.85,
+       17.82
       ],
       [
-       -77.7,
-       17.85
+       -77.2,
+       17.6
       ],
       [
-       -78.4,
+       -77.75,
+       17.78
+      ],
+      [
+       -78.05,
+       18.0
+      ],
+      [
+       -78.45,
        18.2
       ]
      ],
@@ -2643,39 +3865,39 @@
        17.9375
       ],
       [
-       -76.6704,
-       17.8438
+       -76.85,
+       17.82
       ],
       [
-       -76.5,
-       17.75
+       -77.0251,
+       17.7101
       ],
       [
-       -76.7999,
-       17.7757
+       -77.2,
+       17.6
       ],
       [
-       -77.0998,
-       17.8009
+       -77.4749,
+       17.6902
       ],
       [
-       -77.3999,
-       17.8257
+       -77.75,
+       17.78
       ],
       [
-       -77.7,
-       17.85
+       -77.8999,
+       17.8901
       ],
       [
-       -77.933,
-       17.9669
+       -78.05,
+       18.0
       ],
       [
-       -78.1664,
-       18.0836
+       -78.2499,
+       18.1001
       ],
       [
-       -78.4,
+       -78.45,
        18.2
       ]
      ]
@@ -2693,8 +3915,8 @@
    "positions": {
     "barnet": {
      "at": [
-      -78.33,
-      18.29
+      -78.4,
+      18.31
      ]
     },
     "rackham": {
@@ -2712,12 +3934,38 @@
      "type": "attack",
      "path": [
       [
-       -78.4,
+       -78.45,
        18.2
       ],
       [
-       -78.33,
-       18.29
+       -78.46,
+       18.26
+      ],
+      [
+       -78.4,
+       18.31
+      ]
+     ]
+    },
+    {
+     "unit": "rackham",
+     "type": "sail",
+     "path": [
+      [
+       -77.9,
+       18.57
+      ],
+      [
+       -78.25,
+       18.56
+      ],
+      [
+       -78.45,
+       18.4
+      ],
+      [
+       -78.35,
+       18.316
       ]
      ]
     }
@@ -2757,6 +4005,150 @@
    "features": {
     "capturesite": {
      "active": true
+    },
+    "cruise": {
+     "line": [
+      [
+       -77.339,
+       25.078
+      ],
+      [
+       -77.0735,
+       24.8539
+      ],
+      [
+       -76.8089,
+       24.6294
+      ],
+      [
+       -76.5452,
+       24.4044
+      ],
+      [
+       -76.2826,
+       24.179
+      ],
+      [
+       -76.0208,
+       23.9531
+      ],
+      [
+       -75.7599,
+       23.7268
+      ],
+      [
+       -75.5,
+       23.5
+      ],
+      [
+       -75.3421,
+       23.2007
+      ],
+      [
+       -75.1849,
+       22.9013
+      ],
+      [
+       -75.0285,
+       22.6018
+      ],
+      [
+       -74.8726,
+       22.302
+      ],
+      [
+       -74.7175,
+       22.0022
+      ],
+      [
+       -74.563,
+       21.7022
+      ],
+      [
+       -74.4092,
+       21.402
+      ],
+      [
+       -74.256,
+       21.1017
+      ],
+      [
+       -74.1034,
+       20.8013
+      ],
+      [
+       -73.9514,
+       20.5007
+      ],
+      [
+       -73.8,
+       20.2
+      ],
+      [
+       -74.1028,
+       19.983
+      ],
+      [
+       -74.4049,
+       19.7655
+      ],
+      [
+       -74.7061,
+       19.5474
+      ],
+      [
+       -75.0064,
+       19.3289
+      ],
+      [
+       -75.306,
+       19.1099
+      ],
+      [
+       -75.6048,
+       18.8904
+      ],
+      [
+       -75.9028,
+       18.6704
+      ],
+      [
+       -76.2,
+       18.45
+      ],
+      [
+       -76.5332,
+       18.4839
+      ],
+      [
+       -76.8665,
+       18.5173
+      ],
+      [
+       -77.2,
+       18.55
+      ],
+      [
+       -77.55,
+       18.5603
+      ],
+      [
+       -77.9,
+       18.57
+      ],
+      [
+       -78.25,
+       18.56
+      ],
+      [
+       -78.45,
+       18.4
+      ],
+      [
+       -78.35,
+       18.316
+      ]
+     ]
     }
    }
   },
@@ -2764,7 +4156,7 @@
    "id": "lucea",
    "title": "Ashore at Lucea",
    "time": "late October 1720",
-   "narrative": "Barnet put the prisoners ashore at Davis's Cove near Lucea. There Major Richard James, a militia officer, took them into custody. Lucea is the nearest recorded town, so the landing is placed beside it. From the north-west of Jamaica the prisoners were then taken across the island towards the capital. The record does not trace their route or its dates, and the overland track is not drawn here.",
+   "narrative": "Barnet put the prisoners ashore at Davis's Cove near Lucea. There Major Richard James, a militia officer, placed them under arrest. From the north-west of Jamaica the prisoners were then taken across the island to the capital. Neither their route nor its dates are recorded.",
    "positions": {
     "rackham": {
      "at": [
@@ -2789,6 +4181,14 @@
        18.316
       ],
       [
+       -78.42,
+       18.4
+      ],
+      [
+       -78.25,
+       18.52
+      ],
+      [
        -78.18,
        18.47
       ]
@@ -2799,8 +4199,16 @@
      "type": "sail",
      "path": [
       [
-       -78.33,
-       18.29
+       -78.4,
+       18.31
+      ],
+      [
+       -78.45,
+       18.38
+      ],
+      [
+       -78.28,
+       18.54
       ],
       [
        -78.22,
@@ -2829,7 +4237,7 @@
     {
      "name": "Lucea",
      "wikidata": "Q1632220",
-     "role": "where the prisoners were held"
+     "role": "town near Davis's Cove, where the prisoners were arrested"
     }
    ],
    "features": {
@@ -2842,7 +4250,7 @@
    "id": "trial",
    "title": "Trial at Spanish Town",
    "time": "November 1720",
-   "narrative": "The crew were brought to Spanish Town in November 1720. They were tried for piracy under Governor Sir Nicholas Lawes, convicted, and sentenced to hang. Spanish Town was the island's capital and seat of government. Besides Rackham, the court dealt with the men who had sailed with him: the master George Fetherston, quartermaster Richard Corner, John Davis and John Howell were among those sentenced. The two women pleaded pregnancy once they had been tried.",
+   "narrative": "The crew were brought to Spanish Town in November 1720. They were tried for piracy under Governor Sir Nicholas Lawes, convicted, and sentenced to hang. Spanish Town was then the island's capital. Besides Rackham, the court dealt with the men who had sailed with him: the master George Fetherston, quartermaster Richard Corner, John Davis and John Howell were among those sentenced. Anne Bonny and Mary Read came to trial later, ten days after Rackham's execution.",
    "positions": {
     "rackham": {
      "at": [
@@ -2917,7 +4325,7 @@
    "id": "hanged",
    "title": "Execution at Port Royal",
    "time": "18 November 1720",
-   "narrative": "Rackham was hanged at Port Royal on 18 November 1720, together with George Fetherston, Richard Corner, John Davis and John Howell. Four more men were hanged at Kingston the next day. According to James Knight his body was gibbeted on a small cay at the harbour entrance, afterwards called Rackham's Cay. Anne Bonny and Mary Read pleaded pregnancy ten days later and were stayed; Read died in April 1721, and no record shows what became of Bonny.",
+   "narrative": "Rackham was hanged at Port Royal on 18 November 1720, together with George Fetherston, Richard Corner, John Davis and John Howell. Four more men were hanged at Kingston the next day. According to the writer James Knight, Rackham was beheaded and his head gibbeted on a very small cay at the main entrance to Port Royal, Plumb-Point, which by the 1750s was known as Rackham's Cay. Anne Bonny and Mary Read, tried ten days later, both claimed to be pregnant and were given a temporary stay; Read died in late April 1721, and there is no record of Bonny's release or execution.",
    "positions": {
     "rackham": {
      "at": [

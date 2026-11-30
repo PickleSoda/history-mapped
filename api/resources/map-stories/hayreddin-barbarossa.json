@@ -25,9 +25,9 @@
   ],
   "zoom": 3.6
  },
- "intro": "Hayreddin Barbarossa was born on Lesbos and began as a sea trader and privateer with his brothers. From Djerba and La Goulette, then Algiers, they raided the Christian coasts of Spain, Italy and France, and in 1516 took Algiers, which they offered to the Ottoman sultan the next year. After Oruç died at Tlemcen in 1518, Khizr took the name Barbarossa, ran the western Mediterranean for fifteen years, and in 1533 became Suleiman's grand admiral. This story follows him from his first base on Djerba through Tunis, Preveza and Nice to his death at Constantinople in 1546, with the raiding years, the Habsburg counter-strokes and the French alliance in between. Every sailing line is a reconstruction around the ports and years the sources give.",
- "outcome": "Barbarossa made Algiers an Ottoman province and led the navy to command of the Mediterranean, which held until Lepanto in 1571.",
- "uncertainty": "Every sailing line is reconstructed: the sources name raids, ports and years, not tracks, so the waypoints at capes and straits are conjectural. The area held from Algiers is an outline around the named towns, not a border. The article gives birth as c. 1466 or 1483. Many dates are year-level only, and the Preveza command is credited to Sinan Reis in the article, with Barbarossa as admiral. Details like the Gibraltar sack and the 1541 siege of Algiers come from one article and are unverified here. No leg of this story crosses the 180th meridian.",
+ "intro": "Hayreddin Barbarossa was born on Lesbos and began as a sea trader and privateer with his brothers. From Djerba and La Goulette, then Cherchell, they raided the Christian coasts of Spain and Italy, and in 1516 took Algiers, which Oruç offered to the Ottoman sultan the next year. After Oruç died at Tlemcen in 1518, Khizr took the name Barbarossa and became the sultan's beylerbey at Algiers, and in 1533 Suleiman made him grand admiral. This story follows him from his first base on Djerba through Tunis, Preveza and Nice to his death at Constantinople in 1546, with the raiding years, the Habsburg counter-strokes and the French alliance in between. Every sailing line is a reconstruction between the named ports.",
+ "outcome": "Barbarossa served the Ottomans as beylerbey at Algiers and then as grand admiral, and established an Ottoman supremacy in the Mediterranean that lasted until Lepanto in 1571.",
+ "uncertainty": "Sailing lines are reconstructed between recorded ports, so waypoints at capes and straits are conjectural; the 1535 line follows the coast to Algiers. The area held from Algiers is an outline, not a border, and is kept through his loss of the town in 1524. His birth falls between 1466 and 1483. Accounts differ. Jijel was taken from Genoese control in 1514, or from the Spaniards in 1516. In 1516 the brothers took Algiers from the Spaniards as its ruler Abu Hamo Musa III fled, or were invited in by its ruler Sālim al-Tūmī, whom Oruç had strangled. Coron, Patras and Lepanto, taken by Doria in 1532, were recaptured by Yahya Pashazade Mehmed Bey, or by Barbarossa in April 1534. Charles V's 1535 force is given as 300 galleys and 24,000 soldiers, or as officially about 25,000 soldiers, with 412 ships by Cereceda's count. Barbarossa left Tunis well before the landing and raided the Tyrrhenian coast, or commanded the defence of La Goulette and Tunis, lost the ships he had left in the lake and escaped by Bône to Algiers. At Preveza his forces were led by Sinan Reis, or he led from the centre with Sinan Reis beside him; historian Roger Merriman found accounts of the battle \"so contradictory that it is almost impossible to reach the truth\". The 1543 fleet is given as 210 ships, or as 110 galleys and 50 galiots. Nice fell on 5 August 1543, or was attacked from 6 August and surrendered on 22 August, its castle untaken. The Habsburg–Ottoman truce is dated to 1544, or to 10 November 1545.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -44,6 +44,36 @@
   {
    "title": "Hayreddin Barbarossa — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Hayreddin_Barbarossa",
+   "kind": "web"
+  },
+  {
+   "title": "Capture of Algiers (1516) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Capture_of_Algiers_(1516)",
+   "kind": "web"
+  },
+  {
+   "title": "Capture of Peñón of Algiers (1529) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Capture_of_Pe%C3%B1%C3%B3n_of_Algiers_(1529)",
+   "kind": "web"
+  },
+  {
+   "title": "Conquest of Tunis (1535) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Conquest_of_Tunis_(1535)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Preveza — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Preveza",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Nice — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Nice",
+   "kind": "web"
+  },
+  {
+   "title": "Cherchell — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cherchell",
    "kind": "web"
   }
  ],
@@ -236,8 +266,8 @@
    ],
    "active": false,
    "entity": {
-    "name": "Istanbul",
-    "wikidata": "Q406"
+    "name": "Constantinople",
+    "wikidata": "Q16869"
    }
   },
   {
@@ -357,12 +387,20 @@
      33.774
     ],
     [
-     10.9424,
-     34.587
+     11.3,
+     34.0
     ],
     [
-     11.0,
-     35.4
+     11.6,
+     34.6
+    ],
+    [
+     11.45,
+     35.25
+    ],
+    [
+     11.4251,
+     35.725
     ],
     [
      11.4,
@@ -375,6 +413,14 @@
     [
      11.1,
      37.2
+    ],
+    [
+     10.6,
+     37.25
+    ],
+    [
+     10.45,
+     37.0
     ],
     [
      10.304,
@@ -443,16 +489,28 @@
      38.2
     ],
     [
-     13.8749,
-     38.1398
+     13.7969,
+     38.4777
     ],
     [
-     14.7483,
-     38.0731
+     14.6,
+     38.75
     ],
     [
-     15.62,
-     38.0
+     15.4,
+     38.45
+    ],
+    [
+     15.66,
+     38.29
+    ],
+    [
+     15.6,
+     38.12
+    ],
+    [
+     15.58,
+     37.9
     ],
     [
      16.2,
@@ -497,24 +555,28 @@
      38.5
     ],
     [
-     9.0485,
-     39.2
+     9.8,
+     39.0
     ],
     [
-     9.098,
-     39.9
+     9.8743,
+     39.65
     ],
     [
-     9.1484,
-     40.6
+     9.95,
+     40.3
     ],
     [
-     9.2,
-     41.3
+     9.85,
+     41.0
     ],
     [
-     9.7934,
-     42.0016
+     9.6,
+     41.4
+    ],
+    [
+     9.9959,
+     42.0507
     ],
     [
      10.4,
@@ -541,80 +603,152 @@
      39.0
     ],
     [
-     12.9144,
-     38.7605
+     12.8687,
+     38.9231
     ],
     [
-     13.8226,
-     38.5139
+     13.7354,
+     38.8397
     ],
     [
-     14.7245,
-     38.2604
+     14.6,
+     38.75
     ],
     [
-     15.62,
-     38.0
+     15.4,
+     38.45
     ],
     [
-     16.607,
-     37.7811
+     15.66,
+     38.29
     ],
     [
-     17.588,
-     37.554
+     15.6,
+     38.12
     ],
     [
-     18.563,
-     37.3189
+     15.58,
+     37.9
     ],
     [
-     19.5318,
-     37.0758
+     16.2,
+     37.8
     ],
     [
-     20.4943,
-     36.8248
+     17.0685,
+     38.0471
     ],
     [
-     21.4504,
-     36.5662
+     17.9429,
+     38.2877
+    ],
+    [
+     18.8229,
+     38.5218
+    ],
+    [
+     19.7087,
+     38.7493
+    ],
+    [
+     20.6,
+     38.97
+    ],
+    [
+     20.35,
+     38.75
+    ],
+    [
+     20.2,
+     38.2
+    ],
+    [
+     20.5,
+     37.6
+    ],
+    [
+     21.0033,
+     37.101
+    ],
+    [
+     21.5,
+     36.6
     ],
     [
      22.4,
      36.3
     ],
     [
-     23.2568,
-     36.7396
+     23.2,
+     36.4
     ],
     [
-     24.1234,
-     37.173
+     23.6484,
+     36.6758
+    ],
+    [
+     24.1,
+     36.95
+    ],
+    [
+     24.62,
+     37.35
+    ],
+    [
+     24.6,
+     37.8
+    ],
+    [
+     24.66,
+     38.07
+    ],
+    [
+     24.9,
+     38.6
     ],
     [
      25.0,
-     37.6
+     39.0
     ],
     [
-     25.6337,
-     38.1774
+     25.3979,
+     39.3757
     ],
     [
-     26.2775,
-     38.7514
+     25.8,
+     39.75
     ],
     [
-     26.9317,
-     39.3218
+     26.2,
+     40.02
     ],
     [
-     27.5967,
-     39.8884
+     26.395,
+     40.15
     ],
     [
-     28.2726,
-     40.4512
+     26.5,
+     40.24
+    ],
+    [
+     26.68,
+     40.38
+    ],
+    [
+     26.85,
+     40.47
+    ],
+    [
+     27.2,
+     40.56
+    ],
+    [
+     27.6,
+     40.82
+    ],
+    [
+     28.5,
+     40.88
     ],
     [
      28.96,
@@ -635,52 +769,104 @@
      41.01
     ],
     [
-     28.2726,
-     40.4512
+     28.5,
+     40.88
     ],
     [
-     27.5967,
-     39.8884
+     27.6,
+     40.82
     ],
     [
-     26.9317,
-     39.3218
+     27.2,
+     40.56
     ],
     [
-     26.2775,
-     38.7514
+     26.85,
+     40.47
     ],
     [
-     25.6337,
-     38.1774
+     26.68,
+     40.38
+    ],
+    [
+     26.5,
+     40.24
+    ],
+    [
+     26.395,
+     40.15
+    ],
+    [
+     26.2,
+     40.02
+    ],
+    [
+     25.8,
+     39.75
+    ],
+    [
+     25.3979,
+     39.3757
     ],
     [
      25.0,
-     37.6
+     39.0
     ],
     [
-     24.3937,
-     37.203
+     24.9,
+     38.6
     ],
     [
-     23.7937,
-     36.803
+     24.66,
+     38.07
+    ],
+    [
+     24.6,
+     37.8
+    ],
+    [
+     24.62,
+     37.35
+    ],
+    [
+     24.1,
+     36.95
+    ],
+    [
+     23.6484,
+     36.6758
     ],
     [
      23.2,
      36.4
     ],
     [
-     22.5796,
-     36.5996
+     22.4,
+     36.3
     ],
     [
      21.956,
      36.796
     ],
     [
-     21.8466,
-     37.5211
+     21.9,
+     36.62
+    ],
+    [
+     21.5,
+     36.6
+    ],
+    [
+     21.3,
+     37.1
+    ],
+    [
+     21.0,
+     37.95
+    ],
+    [
+     21.2,
+     38.22
     ],
     [
      21.735,
@@ -697,92 +883,140 @@
    "label": "Otranto, Corfu, Preveza, 1537–38",
    "line": [
     [
-     3.059,
-     36.773
+     28.96,
+     41.01
     ],
     [
-     3.3594,
-     37.556
+     28.5,
+     40.88
     ],
     [
-     3.6661,
-     38.3381
+     27.6,
+     40.82
     ],
     [
-     3.9795,
-     39.1195
+     27.2,
+     40.56
     ],
     [
-     4.3,
+     26.85,
+     40.47
+    ],
+    [
+     26.68,
+     40.38
+    ],
+    [
+     26.5,
+     40.24
+    ],
+    [
+     26.395,
+     40.15
+    ],
+    [
+     26.2,
+     40.02
+    ],
+    [
+     25.8,
+     39.75
+    ],
+    [
+     25.3979,
+     39.3757
+    ],
+    [
+     25.0,
+     39.0
+    ],
+    [
+     24.9,
+     38.6
+    ],
+    [
+     24.66,
+     38.07
+    ],
+    [
+     24.6,
+     37.8
+    ],
+    [
+     24.62,
+     37.35
+    ],
+    [
+     24.1,
+     36.95
+    ],
+    [
+     23.6484,
+     36.6758
+    ],
+    [
+     23.2,
+     36.4
+    ],
+    [
+     22.4,
+     36.3
+    ],
+    [
+     21.5,
+     36.6
+    ],
+    [
+     21.0033,
+     37.101
+    ],
+    [
+     20.5,
+     37.6
+    ],
+    [
+     20.2,
+     38.2
+    ],
+    [
+     20.35,
+     38.75
+    ],
+    [
+     19.6,
+     39.3
+    ],
+    [
+     19.1519,
+     39.6009
+    ],
+    [
+     18.7,
      39.9
-    ],
-    [
-     5.4248,
-     39.66
-    ],
-    [
-     6.5417,
-     39.4093
-    ],
-    [
-     7.6505,
-     39.1479
-    ],
-    [
-     8.7508,
-     38.8761
-    ],
-    [
-     9.8426,
-     38.5941
-    ],
-    [
-     10.9257,
-     38.302
-    ],
-    [
-     12.0,
-     38.0
-    ],
-    [
-     12.9049,
-     38.0104
-    ],
-    [
-     13.81,
-     38.0139
-    ],
-    [
-     14.7151,
-     38.0104
-    ],
-    [
-     15.62,
-     38.0
-    ],
-    [
-     16.3215,
-     38.543
-    ],
-    [
-     17.0337,
-     39.0818
-    ],
-    [
-     17.7567,
-     39.6162
     ],
     [
      18.491,
      40.146
     ],
     [
-     18.8474,
-     39.7735
+     19.1746,
+     39.735
     ],
     [
-     19.2,
-     39.4
+     19.85,
+     39.32
+    ],
+    [
+     20.18,
+     39.33
+    ],
+    [
+     20.12,
+     39.48
+    ],
+    [
+     20.0,
+     39.6
     ],
     [
      19.918,
@@ -799,92 +1033,168 @@
    "label": "The French alliance, 1543–44",
    "line": [
     [
-     20.75,
-     38.959
+     28.96,
+     41.01
     ],
     [
-     21.1737,
-     38.2964
+     28.5,
+     40.88
     ],
     [
-     21.5898,
-     37.6324
+     27.6,
+     40.82
     ],
     [
-     21.9984,
-     36.9669
+     27.2,
+     40.56
+    ],
+    [
+     26.85,
+     40.47
+    ],
+    [
+     26.68,
+     40.38
+    ],
+    [
+     26.5,
+     40.24
+    ],
+    [
+     26.395,
+     40.15
+    ],
+    [
+     26.2,
+     40.02
+    ],
+    [
+     25.8,
+     39.75
+    ],
+    [
+     25.3979,
+     39.3757
+    ],
+    [
+     25.0,
+     39.0
+    ],
+    [
+     24.9,
+     38.6
+    ],
+    [
+     24.66,
+     38.07
+    ],
+    [
+     24.6,
+     37.8
+    ],
+    [
+     24.62,
+     37.35
+    ],
+    [
+     24.1,
+     36.95
+    ],
+    [
+     23.6484,
+     36.6758
+    ],
+    [
+     23.2,
+     36.4
     ],
     [
      22.4,
      36.3
     ],
     [
-     21.4504,
-     36.5662
+     21.5,
+     36.6
     ],
     [
-     20.4943,
-     36.8248
+     20.4536,
+     36.8588
     ],
     [
-     19.5318,
-     37.0758
+     19.4003,
+     37.1083
     ],
     [
-     18.563,
-     37.3189
+     18.3402,
+     37.3484
     ],
     [
-     17.588,
-     37.554
+     17.2733,
+     37.579
     ],
     [
-     16.607,
-     37.7811
+     16.2,
+     37.8
     ],
     [
-     15.62,
-     38.0
+     15.58,
+     37.9
     ],
     [
-     15.0875,
-     38.5025
+     15.6,
+     38.12
     ],
     [
-     14.5476,
-     39.0025
+     15.66,
+     38.29
     ],
     [
-     14.0,
-     39.5
+     15.4,
+     38.45
     ],
     [
-     13.4215,
-     40.1061
+     14.6,
+     38.75
     ],
     [
-     12.8326,
-     40.7093
+     14.0561,
+     39.5263
     ],
     [
-     12.233,
-     41.3094
+     13.5,
+     40.3
     ],
     [
-     11.6222,
-     41.9063
+     12.8314,
+     40.927
     ],
     [
-     11.0,
-     42.5
+     12.15,
+     41.55
     ],
     [
-     10.0076,
-     42.742
+     11.5531,
+     41.8766
     ],
     [
-     9.0075,
-     42.9754
+     10.95,
+     42.2
+    ],
+    [
+     10.4522,
+     42.4761
+    ],
+    [
+     9.95,
+     42.75
+    ],
+    [
+     9.95,
+     43.2
+    ],
+    [
+     8.975,
+     43.2041
     ],
     [
      8.0,
@@ -1029,7 +1339,7 @@
    "id": "djerba",
    "title": "Djerba and La Goulette",
    "time": "1504",
-   "narrative": "Khizr began as a seaman in the Aegean, working out of Thessaloniki, while his brother Oruç raided in the Levant. In 1503 Oruç took Djerba as a base in the western Mediterranean and Khizr joined him there. In 1504 the brothers asked the Hafsid ruler of Tunis for the port of La Goulette and were allowed it on condition of a third of their spoils. From there they took papal galleys near Elba and a Sicilian warship near Lipari, and raided Calabria in 1505.",
+   "narrative": "Khizr began as a seaman in the Aegean, working out of Thessaloniki, while his brother Oruç operated in the Levant. In 1503 Oruç took Djerba as a base in the western Mediterranean and Khizr joined him there. In 1504 the brothers asked the Hafsid ruler of Tunis for the port of La Goulette and were allowed it on condition of a third of their spoils. From there they took papal galleys near Elba and a Sicilian warship near Lipari, and raided Calabria in 1505.",
    "positions": {
     "fleet": {
      "at": [
@@ -1048,8 +1358,16 @@
        33.774
       ],
       [
-       11.0,
-       35.4
+       11.3,
+       34.0
+      ],
+      [
+       11.6,
+       34.6
+      ],
+      [
+       11.45,
+       35.25
       ],
       [
        11.4,
@@ -1058,6 +1376,14 @@
       [
        11.1,
        37.2
+      ],
+      [
+       10.6,
+       37.25
+      ],
+      [
+       10.45,
+       37.0
       ],
       [
        10.304,
@@ -1112,32 +1438,36 @@
        33.774
       ],
       [
-       10.9084,
-       34.0992
+       11.0927,
+       33.8872
       ],
       [
-       10.9311,
-       34.4244
+       11.3,
+       34.0
       ],
       [
-       10.9539,
-       34.7496
+       11.4495,
+       34.3001
       ],
       [
-       10.9768,
-       35.0748
+       11.6,
+       34.6
       ],
       [
-       11.0,
-       35.4
+       11.5253,
+       34.925
       ],
       [
-       11.1324,
-       35.6668
+       11.45,
+       35.25
       ],
       [
-       11.2658,
-       35.9335
+       11.4335,
+       35.5667
+      ],
+      [
+       11.4168,
+       35.8833
       ],
       [
        11.4,
@@ -1156,12 +1486,16 @@
        37.2
       ],
       [
-       10.8338,
-       37.0726
+       10.8501,
+       37.2253
       ],
       [
-       10.5684,
-       36.9446
+       10.6,
+       37.25
+      ],
+      [
+       10.45,
+       37.0
       ],
       [
        10.304,
@@ -1175,7 +1509,7 @@
    "id": "bougie",
    "title": "Raids and a move to the west",
    "time": "1510–1514",
-   "narrative": "Through the 1510s the brothers raided Sicily, Calabria, Liguria and the Spanish coast, and in 1512 helped the exiled ruler of Bougie against the Spaniards, where Oruç lost an arm. Their fame grew with each haul of ships; the tale goes that the name Barbarossa came from Baba Oruç, Father Oruç, for ferrying Muslims out of Spain. In 1513 and 1514 they shifted their base to Cherchell, east of Algiers, destroyed two Spanish forts at Bougie and took Jijel, then Mahdia.",
+   "narrative": "Through the 1510s the brothers raided Sicily, Calabria, Liguria and the Spanish coast, and in 1512 helped the exiled ruler of Bougie against the Spaniards, where Oruç lost an arm. Their fame grew with each haul of ships; the tale goes that the name Barbarossa came from Baba Oruç, Father Oruç, for ferrying Muslims out of Spain. In 1513 and 1514 they shifted their base to Cherchell, west of Algiers, destroyed two Spanish forts at Bougie and took Jijel, then Mahdia.",
    "positions": {
     "fleet": {
      "at": [
@@ -1192,6 +1526,14 @@
       [
        10.304,
        36.869959
+      ],
+      [
+       10.45,
+       37.0
+      ],
+      [
+       10.6,
+       37.25
       ],
       [
        9.9,
@@ -1212,6 +1554,10 @@
       [
        3.8,
        37.0
+      ],
+      [
+       2.9,
+       36.9
       ],
       [
        2.19,
@@ -1259,32 +1605,36 @@
        33.774
       ],
       [
-       10.9084,
-       34.0992
+       11.0927,
+       33.8872
       ],
       [
-       10.9311,
-       34.4244
+       11.3,
+       34.0
       ],
       [
-       10.9539,
-       34.7496
+       11.4495,
+       34.3001
       ],
       [
-       10.9768,
-       35.0748
+       11.6,
+       34.6
       ],
       [
-       11.0,
-       35.4
+       11.5253,
+       34.925
       ],
       [
-       11.1324,
-       35.6668
+       11.45,
+       35.25
       ],
       [
-       11.2658,
-       35.9335
+       11.4335,
+       35.5667
+      ],
+      [
+       11.4168,
+       35.8833
       ],
       [
        11.4,
@@ -1303,24 +1653,32 @@
        37.2
       ],
       [
-       10.8338,
-       37.0726
+       10.8501,
+       37.2253
       ],
       [
-       10.5684,
-       36.9446
+       10.6,
+       37.25
+      ],
+      [
+       10.45,
+       37.0
       ],
       [
        10.304,
        36.816
       ],
       [
-       10.1701,
-       37.0442
+       10.45,
+       37.0
       ],
       [
-       10.0355,
-       37.2722
+       10.6,
+       37.25
+      ],
+      [
+       10.2506,
+       37.3755
       ],
       [
        9.9,
@@ -1403,16 +1761,20 @@
        37.0
       ],
       [
-       3.396,
-       36.904
+       3.4997,
+       36.9674
       ],
       [
-       2.9929,
-       36.8067
+       3.1997,
+       36.9341
       ],
       [
-       2.591,
-       36.708
+       2.9,
+       36.9
+      ],
+      [
+       2.5443,
+       36.7545
       ],
       [
        2.19,
@@ -1437,7 +1799,7 @@
    "id": "algiers1516",
    "title": "Algiers taken",
    "time": "1516–1517",
-   "narrative": "In 1516 the brothers took Jijel and Algiers from the Spaniards, and the previous ruler, Abu Hamo Musa, fled. The Spanish garrison retreated to the Peñón, the fortified islet off the town, and Charles V's fleet failed to dislodge the brothers. Seeking protection from Spain's chief rival, Oruç offered Algiers to Selim I in 1517; the sultan accepted it as a province and named him its governor and chief sea governor of the western Mediterranean.",
+   "narrative": "In 1516 the brothers took Algiers. The Spaniards held on to the Peñón, the fortified islet off the town, and asked Charles V to intervene, but the Spanish fleet failed to expel the brothers. Seeking protection from Spain's chief rival, Oruç offered Algiers to Selim I in 1517; the sultan accepted it as a province and named him its governor and chief sea governor of the western Mediterranean.",
    "positions": {
     "fleet": {
      "at": [
@@ -1456,8 +1818,8 @@
        36.652966
       ],
       [
-       3.9,
-       37.0
+       2.9,
+       36.9
       ],
       [
        3.059,
@@ -1571,7 +1933,7 @@
    "id": "tlemcen",
    "title": "Tlemcen and the loss of Oruç",
    "time": "1518–1519",
-   "narrative": "Oruç took Tlemcen and had its ruler executed, but in 1518 a Spanish force from Oran with local allies marched on the city, and Oruç and Ishak were killed after a defence of about twenty days. Khizr, now the senior brother, took the name Barbarossa and in 1519 sought the sultan's backing. Selim named him beylerbey and sent janissaries, galleys and cannon. He retook Tlemcen in December 1518, took Bône and beat a Spanish-Italian army before Algiers in 1519.",
+   "narrative": "Oruç took Tlemcen and had its ruler executed, but in 1518 a Spanish force from Oran with local allies marched on the city, and Oruç and Ishak were killed after a defence of about twenty days. Khizr took the name Barbarossa and in 1519 sought the sultan's backing. Selim named him beylerbey and sent janissaries, galleys and cannon. He retook Tlemcen in December 1518, took Bône and beat a Spanish-Italian army before Algiers in 1519.",
    "date": {
     "year": 1518,
     "month": 5,
@@ -1746,7 +2108,7 @@
    "id": "raids",
    "title": "Raiding Italy and Spain",
    "time": "1526–1530",
-   "narrative": "For years the Algiers fleet raided the Christian coasts. In 1526 Barbarossa landed at Crotone in Calabria and sacked it, then fell on Reggio and the Messina fort before turning off Piombino when Doria's galleys and the Knights appeared. In May 1529 he took the Peñón from its Spanish garrison. In August 1529 he carried tens of thousands of Andalusian Muslims across the strait to Algiers, in seven crossings. He raided Marseilles and the Balearics in 1530 and took Cabrera as a supply base.",
+   "narrative": "In 1524 Barbarossa had lost Algiers to a local Kabyle chieftain and fallen back on Jijel, but he kept raiding the Christian coasts. In 1526 he landed at Crotone in Calabria and sacked it, then fell on Reggio and the Messina fort before turning off Piombino when Doria's galleys and the Knights appeared. In May 1529, back in power in Algiers, he took the Peñón from its Spanish garrison. In August 1529 he raided the Spanish coast, and later carried tens of thousands of Andalusian Muslims across the strait to Algiers in seven crossings. He raided Marseilles and the Balearics in 1530 and took Cabrera as a supply base.",
    "positions": {
     "fleet": {
      "at": [
@@ -1777,8 +2139,24 @@
        38.2
       ],
       [
-       15.62,
-       38.0
+       14.6,
+       38.75
+      ],
+      [
+       15.4,
+       38.45
+      ],
+      [
+       15.66,
+       38.29
+      ],
+      [
+       15.6,
+       38.12
+      ],
+      [
+       15.58,
+       37.9
       ],
       [
        15.502855,
@@ -1803,9 +2181,9 @@
    },
    "entities": [
     {
-     "name": "Capture of Algiers",
+     "name": "Capture of Peñón of Algiers (1529)",
      "wikidata": "Q3403025",
-     "role": "Peñón, 1529"
+     "role": "May 1529"
     },
     {
      "name": "Peñón of Algiers",
@@ -1944,32 +2322,44 @@
        38.2
       ],
       [
-       13.4376,
-       38.1707
+       13.3977,
+       38.3395
       ],
       [
-       13.8749,
-       38.1398
+       13.7969,
+       38.4777
       ],
       [
-       14.3118,
-       38.1073
+       14.1977,
+       38.6145
       ],
       [
-       14.7483,
-       38.0731
+       14.6,
+       38.75
       ],
       [
-       15.1844,
-       38.0374
+       15.0008,
+       38.6007
       ],
       [
-       15.62,
-       38.0
+       15.4,
+       38.45
       ],
       [
-       15.9104,
-       37.9004
+       15.66,
+       38.29
+      ],
+      [
+       15.6,
+       38.12
+      ],
+      [
+       15.58,
+       37.9
+      ],
+      [
+       15.8902,
+       37.8504
       ],
       [
        16.2,
@@ -1995,7 +2385,7 @@
    "id": "doria1531",
    "title": "Doria repulsed; the sultan's summons",
    "time": "1531–1532",
-   "narrative": "Charles V sent Andrea Doria in 1531 to retake Jijel and the Peñón, and Barbarossa repulsed his Spanish-Genoese fleet of forty galleys. That year he also faced the flagship of the Maltese Knights off Favignana and assaulted Tripoli, which Charles had given the Order. When Doria seized Coron, Patras and Lepanto in 1532, Suleiman saw the need for a strong sea commander and summoned Barbarossa, who sailed in August, raided Sardinia, Corsica and Elba on the way, and took eighteen galleys near Messina.",
+   "narrative": "Charles V sent Andrea Doria in 1531 to retake Jijel and the Peñón, and Barbarossa repulsed his Spanish-Genoese fleet of forty galleys. That year he raided Favignana, where the flagship of the Maltese Knights attacked his fleet without success, and assaulted Tripoli, which Charles had given the Order. When Doria seized Coron, Patras and Lepanto in 1532, Suleiman saw the need for a strong sea commander and summoned Barbarossa, who sailed in August, raided Sardinia, Corsica and Elba on the way, and took eighteen galleys near Messina.",
    "positions": {
     "fleet": {
      "at": [
@@ -2014,16 +2404,44 @@
        38.050041
       ],
       [
-       15.0,
-       37.0
+       15.58,
+       37.9
+      ],
+      [
+       15.45,
+       37.4
+      ],
+      [
+       15.3,
+       36.6
       ],
       [
        12.5,
        36.2
       ],
       [
-       9.5,
-       37.4
+       11.1,
+       37.2
+      ],
+      [
+       10.6,
+       37.25
+      ],
+      [
+       9.9,
+       37.5
+      ],
+      [
+       7.5,
+       37.5
+      ],
+      [
+       5.2,
+       37.0
+      ],
+      [
+       3.8,
+       37.0
       ],
       [
        3.059,
@@ -2189,168 +2607,208 @@
        38.2
       ],
       [
-       13.4376,
-       38.1707
+       13.3977,
+       38.3395
       ],
       [
-       13.8749,
-       38.1398
+       13.7969,
+       38.4777
       ],
       [
-       14.3118,
-       38.1073
+       14.1977,
+       38.6145
       ],
       [
-       14.7483,
-       38.0731
+       14.6,
+       38.75
       ],
       [
-       15.1844,
-       38.0374
+       15.0008,
+       38.6007
       ],
       [
-       15.62,
-       38.0
+       15.4,
+       38.45
       ],
       [
-       15.9104,
-       37.9004
+       15.66,
+       38.29
+      ],
+      [
+       15.6,
+       38.12
+      ],
+      [
+       15.58,
+       37.9
+      ],
+      [
+       15.8902,
+       37.8504
       ],
       [
        16.2,
        37.8
       ],
       [
-       15.8976,
-       37.6011
+       15.8902,
+       37.8504
       ],
       [
-       15.5968,
-       37.4015
+       15.58,
+       37.9
       ],
       [
-       15.2976,
-       37.2011
+       15.5148,
+       37.65
       ],
       [
-       15.0,
-       37.0
+       15.45,
+       37.4
       ],
       [
-       14.6397,
-       36.8889
+       15.3996,
+       37.1334
       ],
       [
-       14.2804,
-       36.7768
+       15.3497,
+       36.8667
       ],
       [
-       13.9222,
-       36.6635
+       15.3,
+       36.6
       ],
       [
-       13.5651,
-       36.5492
+       14.8983,
+       36.5469
       ],
       [
-       13.209,
-       36.4339
+       14.4971,
+       36.4924
       ],
       [
-       12.854,
-       36.3175
+       14.0965,
+       36.4366
+      ],
+      [
+       13.6965,
+       36.3794
+      ],
+      [
+       13.297,
+       36.3209
+      ],
+      [
+       12.8982,
+       36.2611
       ],
       [
        12.5,
        36.2
       ],
       [
-       12.1301,
-       36.3541
+       12.2229,
+       36.4013
       ],
       [
-       11.7588,
-       36.507
+       11.9444,
+       36.602
       ],
       [
-       11.386,
-       36.6588
+       11.6644,
+       36.802
       ],
       [
-       11.0118,
-       36.8094
+       11.3829,
+       37.0013
       ],
       [
-       10.636,
-       36.9589
+       11.1,
+       37.2
       ],
       [
-       10.2588,
-       37.1071
+       10.8501,
+       37.2253
       ],
       [
-       9.8801,
-       37.2542
+       10.6,
+       37.25
+      ],
+      [
+       10.2506,
+       37.3755
+      ],
+      [
+       9.9,
+       37.5
       ],
       [
        9.5,
-       37.4
+       37.5034
       ],
       [
-       9.0675,
-       37.3691
+       9.1,
+       37.5054
       ],
       [
-       8.6354,
-       37.3366
+       8.7,
+       37.5061
       ],
       [
-       8.2037,
-       37.3026
+       8.3,
+       37.5054
       ],
       [
-       7.7724,
-       37.267
+       7.9,
+       37.5034
       ],
       [
-       7.3415,
-       37.2298
+       7.5,
+       37.5
       ],
       [
-       6.911,
-       37.1911
+       7.1146,
+       37.4198
       ],
       [
-       6.481,
-       37.1508
+       6.73,
+       37.3383
       ],
       [
-       6.0514,
-       37.109
+       6.3462,
+       37.2556
       ],
       [
-       5.6224,
-       37.0656
+       5.9633,
+       37.1716
       ],
       [
-       5.1938,
-       37.0206
+       5.5812,
+       37.0864
       ],
       [
-       4.7658,
-       36.9742
+       5.2,
+       37.0
       ],
       [
-       4.3382,
-       36.9262
+       4.85,
+       37.0015
       ],
       [
-       3.9113,
-       36.8766
+       4.5,
+       37.0021
       ],
       [
-       3.4848,
-       36.8256
+       4.15,
+       37.0015
+      ],
+      [
+       3.8,
+       37.0
+      ],
+      [
+       3.4289,
+       36.8871
       ],
       [
        3.059,
@@ -2364,7 +2822,7 @@
    "id": "istanbul1533",
    "title": "Kapudan Pasha",
    "time": "1532–1533",
-   "narrative": "After raids on the islands, Barbarossa met a Genoese force near Preveza, which fled after a short fight, leaving him seven galleys. He came to Constantinople with nineteen ships of the forty-four he started with, and Suleiman received him at Topkapi and made him Kapudan-i Derya of the navy and governor of North Africa, with the sanjaks of Rhodes, Euboea and Chios. In 1533 he sent an embassy to Francis I, the start of an alliance against the Habsburgs.",
+   "narrative": "Barbarossa raided the Calabrian coast and sailed for Preveza, where Doria's forces fled after a short fight, but only after he had taken seven of their galleys. He reached Preveza with forty-four galleys, sent twenty-five back to Algiers and went on to Constantinople with nineteen. Suleiman received him at Topkapi and made him Kapudan-i Derya, grand admiral of the navy, and beylerbey of North Africa, with the sanjaks of Rhodes, Euboea and Chios. In 1533 he sent an embassy to Francis I of France, who later asked him for naval support against the Habsburgs.",
    "positions": {
     "fleet": {
      "at": [
@@ -2387,8 +2845,20 @@
        38.5
       ],
       [
-       9.2,
-       41.3
+       9.8,
+       39.0
+      ],
+      [
+       9.95,
+       40.3
+      ],
+      [
+       9.85,
+       41.0
+      ],
+      [
+       9.6,
+       41.4
       ],
       [
        10.4,
@@ -2399,16 +2869,116 @@
        39.0
       ],
       [
-       15.62,
-       38.0
+       14.6,
+       38.75
+      ],
+      [
+       15.4,
+       38.45
+      ],
+      [
+       15.66,
+       38.29
+      ],
+      [
+       15.6,
+       38.12
+      ],
+      [
+       15.58,
+       37.9
+      ],
+      [
+       16.2,
+       37.8
+      ],
+      [
+       20.6,
+       38.97
+      ],
+      [
+       20.35,
+       38.75
+      ],
+      [
+       20.2,
+       38.2
+      ],
+      [
+       20.5,
+       37.6
+      ],
+      [
+       21.5,
+       36.6
       ],
       [
        22.4,
        36.3
       ],
       [
+       23.2,
+       36.4
+      ],
+      [
+       24.1,
+       36.95
+      ],
+      [
+       24.62,
+       37.35
+      ],
+      [
+       24.6,
+       37.8
+      ],
+      [
+       24.66,
+       38.07
+      ],
+      [
+       24.9,
+       38.6
+      ],
+      [
        25.0,
-       37.6
+       39.0
+      ],
+      [
+       25.8,
+       39.75
+      ],
+      [
+       26.2,
+       40.02
+      ],
+      [
+       26.395,
+       40.15
+      ],
+      [
+       26.5,
+       40.24
+      ],
+      [
+       26.68,
+       40.38
+      ],
+      [
+       26.85,
+       40.47
+      ],
+      [
+       27.2,
+       40.56
+      ],
+      [
+       27.6,
+       40.82
+      ],
+      [
+       28.5,
+       40.88
       ],
       [
        28.852739,
@@ -2450,8 +3020,8 @@
      "show": true
     },
     {
-     "name": "Istanbul",
-     "wikidata": "Q406",
+     "name": "Constantinople",
+     "wikidata": "Q16869",
      "role": "seat of the admiral"
     }
    ],
@@ -2520,52 +3090,60 @@
        38.5
       ],
       [
-       9.0241,
-       38.85
+       9.2654,
+       38.6673
       ],
       [
-       9.0485,
-       39.2
+       9.5321,
+       38.8339
       ],
       [
-       9.0731,
-       39.55
+       9.8,
+       39.0
       ],
       [
-       9.098,
-       39.9
+       9.837,
+       39.325
       ],
       [
-       9.1231,
-       40.25
+       9.8743,
+       39.65
       ],
       [
-       9.1484,
-       40.6
+       9.912,
+       39.975
       ],
       [
-       9.1741,
-       40.95
+       9.95,
+       40.3
       ],
       [
-       9.2,
-       41.3
+       9.9003,
+       40.65
       ],
       [
-       9.4358,
-       41.581
+       9.85,
+       41.0
       ],
       [
-       9.6737,
-       41.8615
+       9.7254,
+       41.2001
       ],
       [
-       9.9136,
-       42.1415
+       9.6,
+       41.4
       ],
       [
-       10.1557,
-       42.421
+       9.797,
+       41.7255
+      ],
+      [
+       9.9959,
+       42.0507
+      ],
+      [
+       10.1969,
+       42.3755
       ],
       [
        10.4,
@@ -2616,180 +3194,264 @@
        39.0
       ],
       [
-       12.4072,
-       38.8944
+       12.4346,
+       38.9623
       ],
       [
-       12.8131,
-       38.7875
+       12.8687,
+       38.9231
       ],
       [
-       13.2178,
-       38.6791
+       13.3023,
+       38.8822
       ],
       [
-       13.6213,
-       38.5693
+       13.7354,
+       38.8397
       ],
       [
-       14.0235,
-       38.4582
+       14.168,
+       38.7957
       ],
       [
-       14.4245,
-       38.3457
+       14.6,
+       38.75
       ],
       [
-       14.8243,
-       38.2318
+       15.0008,
+       38.6007
       ],
       [
-       15.2228,
-       38.1166
+       15.4,
+       38.45
       ],
       [
-       15.62,
-       38.0
+       15.66,
+       38.29
       ],
       [
-       16.0525,
-       37.9052
+       15.6,
+       38.12
       ],
       [
-       16.4839,
-       37.8089
+       15.58,
+       37.9
       ],
       [
-       16.9142,
-       37.711
+       15.8902,
+       37.8504
       ],
       [
-       17.3433,
-       37.6115
+       16.2,
+       37.8
       ],
       [
-       17.7713,
-       37.5105
+       16.5941,
+       37.9131
       ],
       [
-       18.1981,
-       37.408
+       16.9893,
+       38.0249
       ],
       [
-       18.6237,
-       37.3039
+       17.3858,
+       38.1353
       ],
       [
-       19.0482,
-       37.1983
+       17.7835,
+       38.2444
       ],
       [
-       19.4714,
-       37.0912
+       18.1823,
+       38.3522
       ],
       [
-       19.8934,
-       36.9826
+       18.5824,
+       38.4586
       ],
       [
-       20.3143,
-       36.8725
+       18.9836,
+       38.5636
       ],
       [
-       20.7339,
-       36.7609
+       19.3859,
+       38.6673
       ],
       [
-       21.1523,
-       36.6479
+       19.7895,
+       38.7696
       ],
       [
-       21.5694,
-       36.5333
+       20.1942,
+       38.8705
       ],
       [
-       21.9853,
-       36.4174
+       20.6,
+       38.97
+      ],
+      [
+       20.35,
+       38.75
+      ],
+      [
+       20.2747,
+       38.475
+      ],
+      [
+       20.2,
+       38.2
+      ],
+      [
+       20.3506,
+       37.9001
+      ],
+      [
+       20.5,
+       37.6
+      ],
+      [
+       20.7525,
+       37.3508
+      ],
+      [
+       21.0033,
+       37.101
+      ],
+      [
+       21.2525,
+       36.8508
+      ],
+      [
+       21.5,
+       36.6
+      ],
+      [
+       21.8008,
+       36.5008
+      ],
+      [
+       22.1008,
+       36.4007
       ],
       [
        22.4,
        36.3
       ],
       [
-       22.766,
-       36.4892
+       22.7997,
+       36.3507
       ],
       [
-       23.1338,
-       36.6772
+       23.2,
+       36.4
       ],
       [
-       23.5034,
-       36.8641
+       23.4986,
+       36.5841
       ],
       [
-       23.8748,
-       37.0498
+       23.7986,
+       36.7674
       ],
       [
-       24.2481,
-       37.2344
+       24.1,
+       36.95
       ],
       [
-       24.6231,
-       37.4178
+       24.3593,
+       37.1503
+      ],
+      [
+       24.62,
+       37.35
+      ],
+      [
+       24.61,
+       37.575
+      ],
+      [
+       24.6,
+       37.8
+      ],
+      [
+       24.66,
+       38.07
+      ],
+      [
+       24.7796,
+       38.3351
+      ],
+      [
+       24.9,
+       38.6
+      ],
+      [
+       24.9499,
+       38.8
       ],
       [
        25.0,
-       37.6
+       39.0
       ],
       [
-       25.2912,
-       37.8669
+       25.2648,
+       39.2506
       ],
       [
-       25.5846,
-       38.1331
+       25.5314,
+       39.5006
       ],
       [
-       25.8801,
-       38.3986
+       25.8,
+       39.75
       ],
       [
-       26.1778,
-       38.6633
+       25.9996,
+       39.8852
       ],
       [
-       26.4777,
-       38.9273
+       26.2,
+       40.02
       ],
       [
-       26.7798,
-       39.1905
+       26.395,
+       40.15
       ],
       [
-       27.0842,
-       39.4529
+       26.5,
+       40.24
       ],
       [
-       27.3909,
-       39.7145
+       26.68,
+       40.38
       ],
       [
-       27.6999,
-       39.9753
+       26.85,
+       40.47
       ],
       [
-       28.0113,
-       40.2352
+       27.2,
+       40.56
       ],
       [
-       28.3251,
-       40.4943
+       27.3996,
+       40.6902
       ],
       [
-       28.6413,
-       40.7526
+       27.6,
+       40.82
+      ],
+      [
+       28.0498,
+       40.8509
+      ],
+      [
+       28.5,
+       40.88
+      ],
+      [
+       28.7298,
+       40.9452
       ],
       [
        28.96,
@@ -2806,7 +3468,7 @@
    "id": "tunis1534",
    "title": "From the Morea to Tunis",
    "time": "1534",
-   "narrative": "Barbarossa sailed from Constantinople with eighty galleys in spring 1534 and retook Coron, Patras and Lepanto. In July he crossed the Strait of Messina, plundered Calabria, raided Capri and the Gulf of Naples and struck Fondi and Sperlonga, which sent alarm bells through Rome. In August he took Tunis and its Hafsid sultan, Mulay Hassan, fled. Charles V reportedly sent an agent with an offer of North African lordship, which Barbarossa refused.",
+   "narrative": "Barbarossa sailed from Constantinople with eighty galleys in spring 1534 and retook Coron, Patras and Lepanto. In July he crossed the Strait of Messina, plundered Calabria, raided Capri and the Gulf of Naples and struck Sperlonga and Fondi, the attack on Fondi setting the church bells of Rome ringing in alarm. In August he took Tunis and its Hafsid sultan, Mulay Hassan, fled. Charles V reportedly sent an agent with an offer of North African lordship, which Barbarossa refused.",
    "positions": {
     "fleet": {
      "at": [
@@ -2825,40 +3487,140 @@
        40.884095
       ],
       [
+       28.5,
+       40.88
+      ],
+      [
+       27.6,
+       40.82
+      ],
+      [
+       27.2,
+       40.56
+      ],
+      [
+       26.85,
+       40.47
+      ],
+      [
+       26.68,
+       40.38
+      ],
+      [
+       26.5,
+       40.24
+      ],
+      [
+       26.395,
+       40.15
+      ],
+      [
+       26.2,
+       40.02
+      ],
+      [
+       25.8,
+       39.75
+      ],
+      [
        25.0,
-       37.6
+       39.0
+      ],
+      [
+       24.9,
+       38.6
+      ],
+      [
+       24.66,
+       38.07
+      ],
+      [
+       24.6,
+       37.8
+      ],
+      [
+       24.62,
+       37.35
+      ],
+      [
+       24.1,
+       36.95
       ],
       [
        23.2,
        36.4
       ],
       [
-       21.956,
-       36.796
-      ],
-      [
-       21.735,
-       38.246
-      ],
-      [
-       21.735,
-       38.246
-      ],
-      [
        22.4,
        36.3
       ],
       [
-       17.0,
-       37.0
+       21.956,
+       36.796
       ],
       [
-       15.62,
+       21.9,
+       36.62
+      ],
+      [
+       21.5,
+       36.6
+      ],
+      [
+       21.3,
+       37.1
+      ],
+      [
+       21.0,
+       37.95
+      ],
+      [
+       21.2,
+       38.22
+      ],
+      [
+       21.735,
+       38.246
+      ],
+      [
+       21.735,
+       38.246
+      ],
+      [
+       21.2,
+       38.22
+      ],
+      [
+       21.0,
+       37.95
+      ],
+      [
+       20.6,
        38.0
       ],
       [
-       14.2,
-       39.2
+       16.2,
+       37.8
+      ],
+      [
+       15.58,
+       37.9
+      ],
+      [
+       15.6,
+       38.12
+      ],
+      [
+       15.66,
+       38.29
+      ],
+      [
+       15.4,
+       38.45
+      ],
+      [
+       14.6,
+       38.75
       ],
       [
        14.2,
@@ -2869,8 +3631,24 @@
        40.734
       ],
       [
-       11.0,
-       40.2
+       13.4,
+       41.15
+      ],
+      [
+       12.9,
+       40.8
+      ],
+      [
+       12.3,
+       38.3
+      ],
+      [
+       10.6,
+       37.25
+      ],
+      [
+       10.45,
+       37.0
       ],
       [
        10.304,
@@ -2921,240 +3699,272 @@
        41.01
       ],
       [
-       28.6413,
-       40.7526
+       28.7298,
+       40.9452
       ],
       [
-       28.3251,
-       40.4943
+       28.5,
+       40.88
       ],
       [
-       28.0113,
-       40.2352
+       28.0498,
+       40.8509
       ],
       [
-       27.6999,
-       39.9753
+       27.6,
+       40.82
       ],
       [
-       27.3909,
-       39.7145
+       27.3996,
+       40.6902
       ],
       [
-       27.0842,
-       39.4529
+       27.2,
+       40.56
       ],
       [
-       26.7798,
-       39.1905
+       26.85,
+       40.47
       ],
       [
-       26.4777,
-       38.9273
+       26.68,
+       40.38
       ],
       [
-       26.1778,
-       38.6633
+       26.5,
+       40.24
       ],
       [
-       25.8801,
-       38.3986
+       26.395,
+       40.15
       ],
       [
-       25.5846,
-       38.1331
+       26.2,
+       40.02
       ],
       [
-       25.2912,
-       37.8669
+       25.9996,
+       39.8852
+      ],
+      [
+       25.8,
+       39.75
+      ],
+      [
+       25.5314,
+       39.5006
+      ],
+      [
+       25.2648,
+       39.2506
       ],
       [
        25.0,
-       37.6
+       39.0
       ],
       [
-       24.696,
-       37.4019
+       24.9499,
+       38.8
       ],
       [
-       24.3937,
-       37.203
+       24.9,
+       38.6
       ],
       [
-       24.0929,
-       37.0034
+       24.7796,
+       38.3351
       ],
       [
-       23.7937,
-       36.803
+       24.66,
+       38.07
       ],
       [
-       23.4961,
-       36.6019
+       24.6,
+       37.8
+      ],
+      [
+       24.61,
+       37.575
+      ],
+      [
+       24.62,
+       37.35
+      ],
+      [
+       24.3593,
+       37.1503
+      ],
+      [
+       24.1,
+       36.95
+      ],
+      [
+       23.7986,
+       36.7674
+      ],
+      [
+       23.4986,
+       36.5841
       ],
       [
        23.2,
        36.4
       ],
       [
-       22.7868,
-       36.5334
-      ],
-      [
-       22.3721,
-       36.6654
-      ],
-      [
-       21.956,
-       36.796
-      ],
-      [
-       21.9125,
-       37.086
-      ],
-      [
-       21.8686,
-       37.376
-      ],
-      [
-       21.8244,
-       37.666
-      ],
-      [
-       21.7799,
-       37.956
-      ],
-      [
-       21.735,
-       38.246
-      ],
-      [
-       21.8483,
-       37.9219
-      ],
-      [
-       21.9605,
-       37.5977
-      ],
-      [
-       22.0718,
-       37.2735
-      ],
-      [
-       22.1821,
-       36.9491
-      ],
-      [
-       22.2915,
-       36.6246
+       22.7997,
+       36.3507
       ],
       [
        22.4,
        36.3
       ],
       [
-       21.9883,
-       36.3624
+       22.1787,
+       36.5482
       ],
       [
-       21.5758,
-       36.4235
+       21.956,
+       36.796
       ],
       [
-       21.1628,
-       36.4831
+       21.9,
+       36.62
       ],
       [
-       20.7491,
-       36.5413
+       21.5,
+       36.6
       ],
       [
-       20.3348,
-       36.598
+       21.4003,
+       36.85
       ],
       [
-       19.9199,
-       36.6534
+       21.3,
+       37.1
       ],
       [
-       19.5045,
-       36.7072
+       21.2008,
+       37.3834
       ],
       [
-       19.0884,
-       36.7597
+       21.1008,
+       37.6668
       ],
       [
-       18.6718,
-       36.8107
+       21.0,
+       37.95
       ],
       [
-       18.2546,
-       36.8602
+       21.2,
+       38.22
       ],
       [
-       17.8369,
-       36.9083
+       21.4675,
+       38.2333
       ],
       [
-       17.4187,
-       36.9549
+       21.735,
+       38.246
       ],
       [
-       17.0,
-       37.0
+       21.4675,
+       38.2333
       ],
       [
-       16.7269,
-       37.2013
+       21.2,
+       38.22
       ],
       [
-       16.4524,
-       37.4019
+       21.0,
+       37.95
       ],
       [
-       16.1764,
-       37.6019
-      ],
-      [
-       15.899,
-       37.8013
-      ],
-      [
-       15.62,
+       20.6,
        38.0
       ],
       [
-       15.3398,
-       38.2414
+       20.159,
+       37.9874
       ],
       [
-       15.0577,
-       38.4821
+       19.7182,
+       37.9731
       ],
       [
-       14.7737,
-       38.7221
+       19.2776,
+       37.9572
       ],
       [
-       14.4878,
-       38.9614
+       18.8372,
+       37.9397
       ],
       [
-       14.2,
-       39.2
+       18.397,
+       37.9205
       ],
       [
-       14.2,
-       39.525
+       17.9571,
+       37.8997
       ],
       [
-       14.2,
-       39.85
+       17.5174,
+       37.8772
       ],
       [
-       14.2,
-       40.175
+       17.0779,
+       37.8531
+      ],
+      [
+       16.6388,
+       37.8274
+      ],
+      [
+       16.2,
+       37.8
+      ],
+      [
+       15.8902,
+       37.8504
+      ],
+      [
+       15.58,
+       37.9
+      ],
+      [
+       15.6,
+       38.12
+      ],
+      [
+       15.66,
+       38.29
+      ],
+      [
+       15.4,
+       38.45
+      ],
+      [
+       15.0008,
+       38.6007
+      ],
+      [
+       14.6,
+       38.75
+      ],
+      [
+       14.5216,
+       39.1001
+      ],
+      [
+       14.4424,
+       39.4502
+      ],
+      [
+       14.3624,
+       39.8002
+      ],
+      [
+       14.2816,
+       40.1501
       ],
       [
        14.2,
@@ -3165,72 +3975,80 @@
        40.734
       ],
       [
-       13.5232,
-       40.6623
+       13.6744,
+       40.9423
       ],
       [
-       13.1003,
-       40.5891
+       13.4,
+       41.15
       ],
       [
-       12.6783,
-       40.5143
+       13.1493,
+       40.9753
       ],
       [
-       12.2572,
-       40.438
+       12.9,
+       40.8
       ],
       [
-       11.8372,
-       40.3602
+       12.8226,
+       40.4877
       ],
       [
-       11.4181,
-       40.2808
+       12.7459,
+       40.1753
       ],
       [
-       11.0,
-       40.2
+       12.6699,
+       39.8629
       ],
       [
-       10.9131,
-       39.8603
+       12.5946,
+       39.5504
       ],
       [
-       10.827,
-       39.5205
+       12.52,
+       39.2379
       ],
       [
-       10.7417,
-       39.1806
+       12.446,
+       38.9253
       ],
       [
-       10.6573,
-       38.8407
+       12.3727,
+       38.6127
       ],
       [
-       10.5737,
-       38.5007
+       12.3,
+       38.3
       ],
       [
-       10.4908,
-       38.1607
+       11.9561,
+       38.092
       ],
       [
-       10.4088,
-       37.8206
+       11.6142,
+       37.8829
       ],
       [
-       10.3274,
-       37.4805
+       11.2742,
+       37.6729
       ],
       [
-       10.2469,
-       37.1403
+       10.9362,
+       37.4619
       ],
       [
-       10.167,
-       36.8
+       10.6,
+       37.25
+      ],
+      [
+       10.45,
+       37.0
+      ],
+      [
+       10.304,
+       36.816
       ]
      ]
     },
@@ -3250,7 +4068,7 @@
    "id": "tunis1535",
    "title": "Tunis lost, Algiers kept",
    "time": "1535",
-   "narrative": "Mulay Hassan appealed to Charles V, whose force of about three hundred galleys and 24,000 soldiers recaptured Tunis, Bône and Mahdia in 1535. The article says Barbarossa left Tunis well before the landing, sailing into the Tyrrhenian Sea, where he bombarded ports and fortified Capri again. He then went home to Algiers, raided Mallorca and Menorca and freed Muslim oarsmen from captured galleys. In September 1535 he repulsed a further Spanish attack on Tlemcen.",
+   "narrative": "Mulay Hassan appealed to Charles V, whose Spanish-Italian force recaptured Tunis, Bône and Mahdia in 1535. Barbarossa got away to Algiers, from where he raided the Spanish coast, destroyed the ports of Mallorca and Menorca, took Spanish and Genoese galleys and freed their Muslim oarsmen. In September 1535 he repulsed a further Spanish attack on Tlemcen.",
    "positions": {
     "fleet": {
      "at": [
@@ -3269,20 +4087,28 @@
        36.869959
       ],
       [
-       10.5,
-       38.5
+       10.45,
+       37.0
       ],
       [
-       9.0,
-       39.0
+       10.6,
+       37.25
       ],
       [
-       4.3,
-       39.9
+       9.9,
+       37.5
       ],
       [
-       3.5,
-       38.2
+       7.5,
+       37.5
+      ],
+      [
+       5.2,
+       37.0
+      ],
+      [
+       3.8,
+       37.0
       ],
       [
        3.059,
@@ -3316,7 +4142,7 @@
     {
      "name": "Charles V",
      "wikidata": "Q32500",
-     "role": "led the landing"
+     "role": "led the expedition"
     },
     {
      "name": "Tlemcen",
@@ -3335,240 +4161,272 @@
        41.01
       ],
       [
-       28.6413,
-       40.7526
+       28.7298,
+       40.9452
       ],
       [
-       28.3251,
-       40.4943
+       28.5,
+       40.88
       ],
       [
-       28.0113,
-       40.2352
+       28.0498,
+       40.8509
       ],
       [
-       27.6999,
-       39.9753
+       27.6,
+       40.82
       ],
       [
-       27.3909,
-       39.7145
+       27.3996,
+       40.6902
       ],
       [
-       27.0842,
-       39.4529
+       27.2,
+       40.56
       ],
       [
-       26.7798,
-       39.1905
+       26.85,
+       40.47
       ],
       [
-       26.4777,
-       38.9273
+       26.68,
+       40.38
       ],
       [
-       26.1778,
-       38.6633
+       26.5,
+       40.24
       ],
       [
-       25.8801,
-       38.3986
+       26.395,
+       40.15
       ],
       [
-       25.5846,
-       38.1331
+       26.2,
+       40.02
       ],
       [
-       25.2912,
-       37.8669
+       25.9996,
+       39.8852
+      ],
+      [
+       25.8,
+       39.75
+      ],
+      [
+       25.5314,
+       39.5006
+      ],
+      [
+       25.2648,
+       39.2506
       ],
       [
        25.0,
-       37.6
+       39.0
       ],
       [
-       24.696,
-       37.4019
+       24.9499,
+       38.8
       ],
       [
-       24.3937,
-       37.203
+       24.9,
+       38.6
       ],
       [
-       24.0929,
-       37.0034
+       24.7796,
+       38.3351
       ],
       [
-       23.7937,
-       36.803
+       24.66,
+       38.07
       ],
       [
-       23.4961,
-       36.6019
+       24.6,
+       37.8
+      ],
+      [
+       24.61,
+       37.575
+      ],
+      [
+       24.62,
+       37.35
+      ],
+      [
+       24.3593,
+       37.1503
+      ],
+      [
+       24.1,
+       36.95
+      ],
+      [
+       23.7986,
+       36.7674
+      ],
+      [
+       23.4986,
+       36.5841
       ],
       [
        23.2,
        36.4
       ],
       [
-       22.7868,
-       36.5334
-      ],
-      [
-       22.3721,
-       36.6654
-      ],
-      [
-       21.956,
-       36.796
-      ],
-      [
-       21.9125,
-       37.086
-      ],
-      [
-       21.8686,
-       37.376
-      ],
-      [
-       21.8244,
-       37.666
-      ],
-      [
-       21.7799,
-       37.956
-      ],
-      [
-       21.735,
-       38.246
-      ],
-      [
-       21.8483,
-       37.9219
-      ],
-      [
-       21.9605,
-       37.5977
-      ],
-      [
-       22.0718,
-       37.2735
-      ],
-      [
-       22.1821,
-       36.9491
-      ],
-      [
-       22.2915,
-       36.6246
+       22.7997,
+       36.3507
       ],
       [
        22.4,
        36.3
       ],
       [
-       21.9883,
-       36.3624
+       22.1787,
+       36.5482
       ],
       [
-       21.5758,
-       36.4235
+       21.956,
+       36.796
       ],
       [
-       21.1628,
-       36.4831
+       21.9,
+       36.62
       ],
       [
-       20.7491,
-       36.5413
+       21.5,
+       36.6
       ],
       [
-       20.3348,
-       36.598
+       21.4003,
+       36.85
       ],
       [
-       19.9199,
-       36.6534
+       21.3,
+       37.1
       ],
       [
-       19.5045,
-       36.7072
+       21.2008,
+       37.3834
       ],
       [
-       19.0884,
-       36.7597
+       21.1008,
+       37.6668
       ],
       [
-       18.6718,
-       36.8107
+       21.0,
+       37.95
       ],
       [
-       18.2546,
-       36.8602
+       21.2,
+       38.22
       ],
       [
-       17.8369,
-       36.9083
+       21.4675,
+       38.2333
       ],
       [
-       17.4187,
-       36.9549
+       21.735,
+       38.246
       ],
       [
-       17.0,
-       37.0
+       21.4675,
+       38.2333
       ],
       [
-       16.7269,
-       37.2013
+       21.2,
+       38.22
       ],
       [
-       16.4524,
-       37.4019
+       21.0,
+       37.95
       ],
       [
-       16.1764,
-       37.6019
-      ],
-      [
-       15.899,
-       37.8013
-      ],
-      [
-       15.62,
+       20.6,
        38.0
       ],
       [
-       15.3398,
-       38.2414
+       20.159,
+       37.9874
       ],
       [
-       15.0577,
-       38.4821
+       19.7182,
+       37.9731
       ],
       [
-       14.7737,
-       38.7221
+       19.2776,
+       37.9572
       ],
       [
-       14.4878,
-       38.9614
+       18.8372,
+       37.9397
       ],
       [
-       14.2,
-       39.2
+       18.397,
+       37.9205
       ],
       [
-       14.2,
-       39.525
+       17.9571,
+       37.8997
       ],
       [
-       14.2,
-       39.85
+       17.5174,
+       37.8772
       ],
       [
-       14.2,
-       40.175
+       17.0779,
+       37.8531
+      ],
+      [
+       16.6388,
+       37.8274
+      ],
+      [
+       16.2,
+       37.8
+      ],
+      [
+       15.8902,
+       37.8504
+      ],
+      [
+       15.58,
+       37.9
+      ],
+      [
+       15.6,
+       38.12
+      ],
+      [
+       15.66,
+       38.29
+      ],
+      [
+       15.4,
+       38.45
+      ],
+      [
+       15.0008,
+       38.6007
+      ],
+      [
+       14.6,
+       38.75
+      ],
+      [
+       14.5216,
+       39.1001
+      ],
+      [
+       14.4424,
+       39.4502
+      ],
+      [
+       14.3624,
+       39.8002
+      ],
+      [
+       14.2816,
+       40.1501
       ],
       [
        14.2,
@@ -3579,184 +4437,168 @@
        40.734
       ],
       [
-       13.5232,
-       40.6623
+       13.6744,
+       40.9423
       ],
       [
-       13.1003,
-       40.5891
+       13.4,
+       41.15
       ],
       [
-       12.6783,
-       40.5143
+       13.1493,
+       40.9753
       ],
       [
-       12.2572,
-       40.438
+       12.9,
+       40.8
       ],
       [
-       11.8372,
-       40.3602
+       12.8226,
+       40.4877
       ],
       [
-       11.4181,
-       40.2808
+       12.7459,
+       40.1753
       ],
       [
-       11.0,
-       40.2
+       12.6699,
+       39.8629
       ],
       [
-       10.9131,
-       39.8603
+       12.5946,
+       39.5504
       ],
       [
-       10.827,
-       39.5205
+       12.52,
+       39.2379
       ],
       [
-       10.7417,
-       39.1806
+       12.446,
+       38.9253
       ],
       [
-       10.6573,
-       38.8407
+       12.3727,
+       38.6127
       ],
       [
-       10.5737,
-       38.5007
+       12.3,
+       38.3
       ],
       [
-       10.4908,
-       38.1607
+       11.9561,
+       38.092
       ],
       [
-       10.4088,
-       37.8206
+       11.6142,
+       37.8829
       ],
       [
-       10.3274,
-       37.4805
+       11.2742,
+       37.6729
       ],
       [
-       10.2469,
-       37.1403
+       10.9362,
+       37.4619
       ],
       [
-       10.167,
-       36.8
+       10.6,
+       37.25
       ],
       [
-       10.1258,
-       37.15
+       10.45,
+       37.0
       ],
       [
-       10.0843,
+       10.304,
+       36.816
+      ],
+      [
+       10.45,
+       37.0
+      ],
+      [
+       10.6,
+       37.25
+      ],
+      [
+       10.2506,
+       37.3755
+      ],
+      [
+       9.9,
        37.5
       ],
       [
-       10.0423,
-       37.85
+       9.5,
+       37.5034
       ],
       [
-       10.0,
-       38.2
+       9.1,
+       37.5054
       ],
       [
-       9.7529,
-       38.4758
+       8.7,
+       37.5061
       ],
       [
-       9.5039,
-       38.7511
+       8.3,
+       37.5054
       ],
       [
-       9.2529,
-       39.0258
+       7.9,
+       37.5034
       ],
       [
-       9.0,
-       39.3
+       7.5,
+       37.5
       ],
       [
-       9.4263,
-       39.4088
+       7.1146,
+       37.4198
       ],
       [
-       9.8539,
-       39.516
+       6.73,
+       37.3383
       ],
       [
-       10.2828,
-       39.6216
+       6.3462,
+       37.2556
       ],
       [
-       10.713,
-       39.7257
+       5.9633,
+       37.1716
       ],
       [
-       11.1444,
-       39.8282
+       5.5812,
+       37.0864
       ],
       [
-       11.5772,
-       39.929
+       5.2,
+       37.0
       ],
       [
-       12.0113,
-       40.0283
+       4.85,
+       37.0015
       ],
       [
-       12.4465,
-       40.1259
+       4.5,
+       37.0021
       ],
       [
-       12.8831,
-       40.2219
+       4.15,
+       37.0015
       ],
       [
-       13.3208,
-       40.3163
+       3.8,
+       37.0
       ],
       [
-       13.7598,
-       40.409
+       3.4289,
+       36.8871
       ],
       [
-       14.2,
-       40.5
-      ],
-      [
-       13.7964,
-       40.4173
-      ],
-      [
-       13.3939,
-       40.3333
-      ],
-      [
-       12.9923,
-       40.2478
-      ],
-      [
-       12.5918,
-       40.161
-      ],
-      [
-       12.1922,
-       40.0728
-      ],
-      [
-       11.7938,
-       39.9832
-      ],
-      [
-       11.3964,
-       39.8923
-      ],
-      [
-       11.0,
-       39.8
+       3.059,
+       36.773
       ]
      ]
     }
@@ -3766,12 +4608,12 @@
    "id": "otranto1537",
    "title": "Otranto and Corfu",
    "time": "1536–1537",
-   "narrative": "In 1536 Barbarossa was recalled to take command of 200 ships against the Kingdom of Naples. In July 1537 he landed at Otranto and took the town, the fortress of Castro and Ugento in Apulia. In August he and Lutfi Pasha took the Venetian islands of Syros, Aegina, Ios, Paros, Tinos, Karpathos, Kasos, Kythira and Naxos. At Corfu he stripped the countryside, but a garrison of 4,000 with 700 guns repelled assaults on the Old Fortress. These losses pushed Venice toward a Holy League.",
+   "narrative": "In 1536 Barbarossa was recalled to Constantinople to take command of 200 ships against the Kingdom of Naples. In July 1537 he landed at Otranto and took the town, the fortress of Castro and Ugento in Apulia. In August he and Lutfi Pasha took the Venetian islands of Syros, Aegina, Ios, Paros, Tinos, Karpathos, Kasos, Kythira and Naxos. At Corfu he stripped the countryside, but a garrison of 4,000 with 700 guns repelled assaults on the Old Fortress. These losses pushed Venice toward a Holy League.",
    "positions": {
     "fleet": {
      "at": [
-      19.742869,
-      39.639986
+      19.988052,
+      39.622
      ]
     }
    },
@@ -3785,28 +4627,232 @@
        36.808973
       ],
       [
-       4.3,
+       3.8,
+       37.0
+      ],
+      [
+       5.2,
+       37.0
+      ],
+      [
+       7.5,
+       37.5
+      ],
+      [
+       9.9,
+       37.5
+      ],
+      [
+       10.6,
+       37.25
+      ],
+      [
+       11.1,
+       37.2
+      ],
+      [
+       12.5,
+       36.2
+      ],
+      [
+       15.3,
+       36.6
+      ],
+      [
+       21.5,
+       36.6
+      ],
+      [
+       22.4,
+       36.3
+      ],
+      [
+       23.2,
+       36.4
+      ],
+      [
+       24.1,
+       36.95
+      ],
+      [
+       24.62,
+       37.35
+      ],
+      [
+       24.6,
+       37.8
+      ],
+      [
+       24.66,
+       38.07
+      ],
+      [
+       24.9,
+       38.6
+      ],
+      [
+       25.0,
+       39.0
+      ],
+      [
+       25.8,
+       39.75
+      ],
+      [
+       26.2,
+       40.02
+      ],
+      [
+       26.395,
+       40.15
+      ],
+      [
+       26.5,
+       40.24
+      ],
+      [
+       26.68,
+       40.38
+      ],
+      [
+       26.85,
+       40.47
+      ],
+      [
+       27.2,
+       40.56
+      ],
+      [
+       27.6,
+       40.82
+      ],
+      [
+       28.5,
+       40.88
+      ],
+      [
+       28.96,
+       41.01
+      ],
+      [
+       28.96,
+       41.01
+      ],
+      [
+       28.5,
+       40.88
+      ],
+      [
+       27.6,
+       40.82
+      ],
+      [
+       27.2,
+       40.56
+      ],
+      [
+       26.85,
+       40.47
+      ],
+      [
+       26.68,
+       40.38
+      ],
+      [
+       26.5,
+       40.24
+      ],
+      [
+       26.395,
+       40.15
+      ],
+      [
+       26.2,
+       40.02
+      ],
+      [
+       25.8,
+       39.75
+      ],
+      [
+       25.0,
+       39.0
+      ],
+      [
+       24.9,
+       38.6
+      ],
+      [
+       24.66,
+       38.07
+      ],
+      [
+       24.6,
+       37.8
+      ],
+      [
+       24.62,
+       37.35
+      ],
+      [
+       24.1,
+       36.95
+      ],
+      [
+       23.2,
+       36.4
+      ],
+      [
+       22.4,
+       36.3
+      ],
+      [
+       21.5,
+       36.6
+      ],
+      [
+       20.5,
+       37.6
+      ],
+      [
+       20.2,
+       38.2
+      ],
+      [
+       20.35,
+       38.75
+      ],
+      [
+       19.6,
+       39.3
+      ],
+      [
+       18.7,
        39.9
-      ],
-      [
-       12.0,
-       38.0
-      ],
-      [
-       15.62,
-       38.0
       ],
       [
        18.491,
        40.146
       ],
       [
-       19.2,
-       39.4
+       19.85,
+       39.32
       ],
       [
-       19.742869,
-       39.639986
+       20.18,
+       39.33
+      ],
+      [
+       20.12,
+       39.48
+      ],
+      [
+       20.0,
+       39.6
+      ],
+      [
+       19.988052,
+       39.622
       ]
      ],
      "conjectural": true
@@ -3848,200 +4894,548 @@
        36.773
       ],
       [
-       3.1784,
-       37.0863
+       3.4289,
+       36.8871
       ],
       [
-       3.2988,
-       37.3994
+       3.8,
+       37.0
       ],
       [
-       3.4202,
-       37.7125
+       4.15,
+       37.0015
       ],
       [
-       3.5426,
-       38.0254
+       4.5,
+       37.0021
       ],
       [
-       3.6661,
-       38.3381
+       4.85,
+       37.0015
       ],
       [
-       3.7907,
-       38.6508
+       5.2,
+       37.0
       ],
       [
-       3.9163,
-       38.9633
+       5.5812,
+       37.0864
       ],
       [
-       4.0431,
-       39.2757
+       5.9633,
+       37.1716
       ],
       [
-       4.171,
-       39.5879
+       6.3462,
+       37.2556
       ],
       [
-       4.3,
+       6.73,
+       37.3383
+      ],
+      [
+       7.1146,
+       37.4198
+      ],
+      [
+       7.5,
+       37.5
+      ],
+      [
+       7.9,
+       37.5034
+      ],
+      [
+       8.3,
+       37.5054
+      ],
+      [
+       8.7,
+       37.5061
+      ],
+      [
+       9.1,
+       37.5054
+      ],
+      [
+       9.5,
+       37.5034
+      ],
+      [
+       9.9,
+       37.5
+      ],
+      [
+       10.2506,
+       37.3755
+      ],
+      [
+       10.6,
+       37.25
+      ],
+      [
+       10.8501,
+       37.2253
+      ],
+      [
+       11.1,
+       37.2
+      ],
+      [
+       11.3829,
+       37.0013
+      ],
+      [
+       11.6644,
+       36.802
+      ],
+      [
+       11.9444,
+       36.602
+      ],
+      [
+       12.2229,
+       36.4013
+      ],
+      [
+       12.5,
+       36.2
+      ],
+      [
+       12.8982,
+       36.2611
+      ],
+      [
+       13.297,
+       36.3209
+      ],
+      [
+       13.6965,
+       36.3794
+      ],
+      [
+       14.0965,
+       36.4366
+      ],
+      [
+       14.4971,
+       36.4924
+      ],
+      [
+       14.8983,
+       36.5469
+      ],
+      [
+       15.3,
+       36.6
+      ],
+      [
+       15.7426,
+       36.6107
+      ],
+      [
+       16.1853,
+       36.6197
+      ],
+      [
+       16.6282,
+       36.627
+      ],
+      [
+       17.0711,
+       36.6328
+      ],
+      [
+       17.514,
+       36.6369
+      ],
+      [
+       17.957,
+       36.6393
+      ],
+      [
+       18.4,
+       36.6402
+      ],
+      [
+       18.843,
+       36.6393
+      ],
+      [
+       19.286,
+       36.6369
+      ],
+      [
+       19.7289,
+       36.6328
+      ],
+      [
+       20.1718,
+       36.627
+      ],
+      [
+       20.6147,
+       36.6197
+      ],
+      [
+       21.0574,
+       36.6107
+      ],
+      [
+       21.5,
+       36.6
+      ],
+      [
+       21.8008,
+       36.5008
+      ],
+      [
+       22.1008,
+       36.4007
+      ],
+      [
+       22.4,
+       36.3
+      ],
+      [
+       22.7997,
+       36.3507
+      ],
+      [
+       23.2,
+       36.4
+      ],
+      [
+       23.4986,
+       36.5841
+      ],
+      [
+       23.7986,
+       36.7674
+      ],
+      [
+       24.1,
+       36.95
+      ],
+      [
+       24.3593,
+       37.1503
+      ],
+      [
+       24.62,
+       37.35
+      ],
+      [
+       24.61,
+       37.575
+      ],
+      [
+       24.6,
+       37.8
+      ],
+      [
+       24.66,
+       38.07
+      ],
+      [
+       24.7796,
+       38.3351
+      ],
+      [
+       24.9,
+       38.6
+      ],
+      [
+       24.9499,
+       38.8
+      ],
+      [
+       25.0,
+       39.0
+      ],
+      [
+       25.2648,
+       39.2506
+      ],
+      [
+       25.5314,
+       39.5006
+      ],
+      [
+       25.8,
+       39.75
+      ],
+      [
+       25.9996,
+       39.8852
+      ],
+      [
+       26.2,
+       40.02
+      ],
+      [
+       26.395,
+       40.15
+      ],
+      [
+       26.5,
+       40.24
+      ],
+      [
+       26.68,
+       40.38
+      ],
+      [
+       26.85,
+       40.47
+      ],
+      [
+       27.2,
+       40.56
+      ],
+      [
+       27.3996,
+       40.6902
+      ],
+      [
+       27.6,
+       40.82
+      ],
+      [
+       28.0498,
+       40.8509
+      ],
+      [
+       28.5,
+       40.88
+      ],
+      [
+       28.7298,
+       40.9452
+      ],
+      [
+       28.96,
+       41.01
+      ],
+      [
+       28.7298,
+       40.9452
+      ],
+      [
+       28.5,
+       40.88
+      ],
+      [
+       28.0498,
+       40.8509
+      ],
+      [
+       27.6,
+       40.82
+      ],
+      [
+       27.3996,
+       40.6902
+      ],
+      [
+       27.2,
+       40.56
+      ],
+      [
+       26.85,
+       40.47
+      ],
+      [
+       26.68,
+       40.38
+      ],
+      [
+       26.5,
+       40.24
+      ],
+      [
+       26.395,
+       40.15
+      ],
+      [
+       26.2,
+       40.02
+      ],
+      [
+       25.9996,
+       39.8852
+      ],
+      [
+       25.8,
+       39.75
+      ],
+      [
+       25.5314,
+       39.5006
+      ],
+      [
+       25.2648,
+       39.2506
+      ],
+      [
+       25.0,
+       39.0
+      ],
+      [
+       24.9499,
+       38.8
+      ],
+      [
+       24.9,
+       38.6
+      ],
+      [
+       24.7796,
+       38.3351
+      ],
+      [
+       24.66,
+       38.07
+      ],
+      [
+       24.6,
+       37.8
+      ],
+      [
+       24.61,
+       37.575
+      ],
+      [
+       24.62,
+       37.35
+      ],
+      [
+       24.3593,
+       37.1503
+      ],
+      [
+       24.1,
+       36.95
+      ],
+      [
+       23.7986,
+       36.7674
+      ],
+      [
+       23.4986,
+       36.5841
+      ],
+      [
+       23.2,
+       36.4
+      ],
+      [
+       22.7997,
+       36.3507
+      ],
+      [
+       22.4,
+       36.3
+      ],
+      [
+       22.1008,
+       36.4007
+      ],
+      [
+       21.8008,
+       36.5008
+      ],
+      [
+       21.5,
+       36.6
+      ],
+      [
+       21.2525,
+       36.8508
+      ],
+      [
+       21.0033,
+       37.101
+      ],
+      [
+       20.7525,
+       37.3508
+      ],
+      [
+       20.5,
+       37.6
+      ],
+      [
+       20.3506,
+       37.9001
+      ],
+      [
+       20.2,
+       38.2
+      ],
+      [
+       20.2747,
+       38.475
+      ],
+      [
+       20.35,
+       38.75
+      ],
+      [
+       20.1013,
+       38.9339
+      ],
+      [
+       19.8513,
+       39.1172
+      ],
+      [
+       19.6,
+       39.3
+      ],
+      [
+       19.3017,
+       39.5008
+      ],
+      [
+       19.0017,
+       39.7008
+      ],
+      [
+       18.7,
        39.9
-      ],
-      [
-       4.7384,
-       39.808
-      ],
-      [
-       5.1756,
-       39.7143
-      ],
-      [
-       5.6116,
-       39.619
-      ],
-      [
-       6.0463,
-       39.522
-      ],
-      [
-       6.4799,
-       39.4235
-      ],
-      [
-       6.9122,
-       39.3233
-      ],
-      [
-       7.3433,
-       39.2215
-      ],
-      [
-       7.7731,
-       39.1182
-      ],
-      [
-       8.2017,
-       39.0133
-      ],
-      [
-       8.629,
-       38.9068
-      ],
-      [
-       9.0549,
-       38.7988
-      ],
-      [
-       9.4796,
-       38.6892
-      ],
-      [
-       9.903,
-       38.5781
-      ],
-      [
-       10.3251,
-       38.4655
-      ],
-      [
-       10.7458,
-       38.3513
-      ],
-      [
-       11.1652,
-       38.2357
-      ],
-      [
-       11.5833,
-       38.1186
-      ],
-      [
-       12.0,
-       38.0
-      ],
-      [
-       12.4524,
-       38.0061
-      ],
-      [
-       12.9049,
-       38.0104
-      ],
-      [
-       13.3574,
-       38.013
-      ],
-      [
-       13.81,
-       38.0139
-      ],
-      [
-       14.2626,
-       38.013
-      ],
-      [
-       14.7151,
-       38.0104
-      ],
-      [
-       15.1676,
-       38.0061
-      ],
-      [
-       15.62,
-       38.0
-      ],
-      [
-       15.9305,
-       38.2419
-      ],
-      [
-       16.2431,
-       38.4829
-      ],
-      [
-       16.5577,
-       38.7231
-      ],
-      [
-       16.8745,
-       38.9624
-      ],
-      [
-       17.1934,
-       39.2009
-      ],
-      [
-       17.5145,
-       39.4385
-      ],
-      [
-       17.8378,
-       39.6753
-      ],
-      [
-       18.1633,
-       39.9111
       ],
       [
        18.491,
        40.146
       ],
       [
-       18.729,
-       39.8978
+       18.8338,
+       39.941
       ],
       [
-       18.9654,
-       39.6491
+       19.1746,
+       39.735
       ],
       [
-       19.2,
-       39.4
+       19.5133,
+       39.528
       ],
       [
-       19.5584,
-       39.5116
+       19.85,
+       39.32
+      ],
+      [
+       20.18,
+       39.33
+      ],
+      [
+       20.12,
+       39.48
+      ],
+      [
+       20.0,
+       39.6
       ],
       [
        19.918,
@@ -4064,7 +5458,7 @@
    "id": "preveza",
    "title": "Preveza",
    "time": "September 1538",
-   "narrative": "In February 1538 Pope Paul III assembled a Holy League of the papacy, Spain, the Empire, Venice and the Knights. At Preveza on 28 September the Ottoman fleet beat the League's combined fleet under Andrea Doria. The article credits Sinan Reis with leading the forces here. The victory gave the Ottomans command of the Mediterranean for about thirty-three years, until Lepanto in 1571.",
+   "narrative": "In February 1538 Pope Paul III assembled a Holy League of the papacy, Spain, the Empire, Venice and the Knights. On 28 September, near Preveza, Barbarossa's fleet defeated the League's combined fleet under Andrea Doria, despite the League's great advantage in numbers and tonnage. The victory secured Ottoman dominance over the Mediterranean until Lepanto in 1571.",
    "positions": {
     "fleet": {
      "at": [
@@ -4079,12 +5473,28 @@
      "type": "sail",
      "path": [
       [
-       19.742869,
-       39.639986
+       19.988052,
+       39.622
       ],
       [
-       20.5,
-       37.6
+       20.0,
+       39.6
+      ],
+      [
+       20.12,
+       39.48
+      ],
+      [
+       20.18,
+       39.33
+      ],
+      [
+       20.32,
+       39.2
+      ],
+      [
+       20.6,
+       38.97
       ],
       [
        20.576519,
@@ -4131,240 +5541,572 @@
        36.773
       ],
       [
-       3.1784,
-       37.0863
+       3.4289,
+       36.8871
       ],
       [
-       3.2988,
-       37.3994
+       3.8,
+       37.0
       ],
       [
-       3.4202,
-       37.7125
+       4.15,
+       37.0015
       ],
       [
-       3.5426,
-       38.0254
+       4.5,
+       37.0021
       ],
       [
-       3.6661,
-       38.3381
+       4.85,
+       37.0015
       ],
       [
-       3.7907,
-       38.6508
+       5.2,
+       37.0
       ],
       [
-       3.9163,
-       38.9633
+       5.5812,
+       37.0864
       ],
       [
-       4.0431,
-       39.2757
+       5.9633,
+       37.1716
       ],
       [
-       4.171,
-       39.5879
+       6.3462,
+       37.2556
       ],
       [
-       4.3,
-       39.9
+       6.73,
+       37.3383
       ],
       [
-       4.7384,
-       39.808
+       7.1146,
+       37.4198
       ],
       [
-       5.1756,
-       39.7143
+       7.5,
+       37.5
       ],
       [
-       5.6116,
-       39.619
+       7.9,
+       37.5034
       ],
       [
-       6.0463,
-       39.522
+       8.3,
+       37.5054
       ],
       [
-       6.4799,
-       39.4235
+       8.7,
+       37.5061
       ],
       [
-       6.9122,
-       39.3233
+       9.1,
+       37.5054
       ],
       [
-       7.3433,
-       39.2215
+       9.5,
+       37.5034
       ],
       [
-       7.7731,
-       39.1182
+       9.9,
+       37.5
       ],
       [
-       8.2017,
-       39.0133
+       10.2506,
+       37.3755
       ],
       [
-       8.629,
-       38.9068
+       10.6,
+       37.25
       ],
       [
-       9.0549,
-       38.7988
+       10.8501,
+       37.2253
       ],
       [
-       9.4796,
-       38.6892
+       11.1,
+       37.2
       ],
       [
-       9.903,
-       38.5781
+       11.3829,
+       37.0013
       ],
       [
-       10.3251,
-       38.4655
+       11.6644,
+       36.802
       ],
       [
-       10.7458,
-       38.3513
+       11.9444,
+       36.602
       ],
       [
-       11.1652,
-       38.2357
+       12.2229,
+       36.4013
       ],
       [
-       11.5833,
-       38.1186
+       12.5,
+       36.2
       ],
       [
-       12.0,
-       38.0
+       12.8982,
+       36.2611
       ],
       [
-       12.4524,
-       38.0061
+       13.297,
+       36.3209
       ],
       [
-       12.9049,
-       38.0104
+       13.6965,
+       36.3794
       ],
       [
-       13.3574,
-       38.013
+       14.0965,
+       36.4366
       ],
       [
-       13.81,
-       38.0139
+       14.4971,
+       36.4924
       ],
       [
-       14.2626,
-       38.013
+       14.8983,
+       36.5469
       ],
       [
-       14.7151,
-       38.0104
+       15.3,
+       36.6
       ],
       [
-       15.1676,
-       38.0061
+       15.7426,
+       36.6107
       ],
       [
-       15.62,
-       38.0
+       16.1853,
+       36.6197
       ],
       [
-       15.9305,
-       38.2419
+       16.6282,
+       36.627
       ],
       [
-       16.2431,
-       38.4829
+       17.0711,
+       36.6328
       ],
       [
-       16.5577,
-       38.7231
+       17.514,
+       36.6369
       ],
       [
-       16.8745,
-       38.9624
+       17.957,
+       36.6393
       ],
       [
-       17.1934,
-       39.2009
+       18.4,
+       36.6402
       ],
       [
-       17.5145,
-       39.4385
+       18.843,
+       36.6393
       ],
       [
-       17.8378,
-       39.6753
+       19.286,
+       36.6369
       ],
       [
-       18.1633,
-       39.9111
+       19.7289,
+       36.6328
       ],
       [
-       18.491,
-       40.146
+       20.1718,
+       36.627
       ],
       [
-       18.729,
-       39.8978
+       20.6147,
+       36.6197
       ],
       [
-       18.9654,
-       39.6491
+       21.0574,
+       36.6107
       ],
       [
-       19.2,
-       39.4
+       21.5,
+       36.6
       ],
       [
-       19.5584,
-       39.5116
+       21.8008,
+       36.5008
       ],
       [
-       19.918,
-       39.622
+       22.1008,
+       36.4007
       ],
       [
-       20.0173,
-       39.2852
+       22.4,
+       36.3
       ],
       [
-       20.1157,
-       38.9483
+       22.7997,
+       36.3507
       ],
       [
-       20.2131,
-       38.6114
+       23.2,
+       36.4
       ],
       [
-       20.3096,
-       38.2743
+       23.4986,
+       36.5841
       ],
       [
-       20.4052,
-       37.9372
+       23.7986,
+       36.7674
+      ],
+      [
+       24.1,
+       36.95
+      ],
+      [
+       24.3593,
+       37.1503
+      ],
+      [
+       24.62,
+       37.35
+      ],
+      [
+       24.61,
+       37.575
+      ],
+      [
+       24.6,
+       37.8
+      ],
+      [
+       24.66,
+       38.07
+      ],
+      [
+       24.7796,
+       38.3351
+      ],
+      [
+       24.9,
+       38.6
+      ],
+      [
+       24.9499,
+       38.8
+      ],
+      [
+       25.0,
+       39.0
+      ],
+      [
+       25.2648,
+       39.2506
+      ],
+      [
+       25.5314,
+       39.5006
+      ],
+      [
+       25.8,
+       39.75
+      ],
+      [
+       25.9996,
+       39.8852
+      ],
+      [
+       26.2,
+       40.02
+      ],
+      [
+       26.395,
+       40.15
+      ],
+      [
+       26.5,
+       40.24
+      ],
+      [
+       26.68,
+       40.38
+      ],
+      [
+       26.85,
+       40.47
+      ],
+      [
+       27.2,
+       40.56
+      ],
+      [
+       27.3996,
+       40.6902
+      ],
+      [
+       27.6,
+       40.82
+      ],
+      [
+       28.0498,
+       40.8509
+      ],
+      [
+       28.5,
+       40.88
+      ],
+      [
+       28.7298,
+       40.9452
+      ],
+      [
+       28.96,
+       41.01
+      ],
+      [
+       28.7298,
+       40.9452
+      ],
+      [
+       28.5,
+       40.88
+      ],
+      [
+       28.0498,
+       40.8509
+      ],
+      [
+       27.6,
+       40.82
+      ],
+      [
+       27.3996,
+       40.6902
+      ],
+      [
+       27.2,
+       40.56
+      ],
+      [
+       26.85,
+       40.47
+      ],
+      [
+       26.68,
+       40.38
+      ],
+      [
+       26.5,
+       40.24
+      ],
+      [
+       26.395,
+       40.15
+      ],
+      [
+       26.2,
+       40.02
+      ],
+      [
+       25.9996,
+       39.8852
+      ],
+      [
+       25.8,
+       39.75
+      ],
+      [
+       25.5314,
+       39.5006
+      ],
+      [
+       25.2648,
+       39.2506
+      ],
+      [
+       25.0,
+       39.0
+      ],
+      [
+       24.9499,
+       38.8
+      ],
+      [
+       24.9,
+       38.6
+      ],
+      [
+       24.7796,
+       38.3351
+      ],
+      [
+       24.66,
+       38.07
+      ],
+      [
+       24.6,
+       37.8
+      ],
+      [
+       24.61,
+       37.575
+      ],
+      [
+       24.62,
+       37.35
+      ],
+      [
+       24.3593,
+       37.1503
+      ],
+      [
+       24.1,
+       36.95
+      ],
+      [
+       23.7986,
+       36.7674
+      ],
+      [
+       23.4986,
+       36.5841
+      ],
+      [
+       23.2,
+       36.4
+      ],
+      [
+       22.7997,
+       36.3507
+      ],
+      [
+       22.4,
+       36.3
+      ],
+      [
+       22.1008,
+       36.4007
+      ],
+      [
+       21.8008,
+       36.5008
+      ],
+      [
+       21.5,
+       36.6
+      ],
+      [
+       21.2525,
+       36.8508
+      ],
+      [
+       21.0033,
+       37.101
+      ],
+      [
+       20.7525,
+       37.3508
       ],
       [
        20.5,
        37.6
       ],
       [
-       20.5616,
-       37.9398
+       20.3506,
+       37.9001
       ],
       [
-       20.6238,
-       38.2796
+       20.2,
+       38.2
       ],
       [
-       20.6866,
-       38.6193
+       20.2747,
+       38.475
+      ],
+      [
+       20.35,
+       38.75
+      ],
+      [
+       20.1013,
+       38.9339
+      ],
+      [
+       19.8513,
+       39.1172
+      ],
+      [
+       19.6,
+       39.3
+      ],
+      [
+       19.3017,
+       39.5008
+      ],
+      [
+       19.0017,
+       39.7008
+      ],
+      [
+       18.7,
+       39.9
+      ],
+      [
+       18.491,
+       40.146
+      ],
+      [
+       18.8338,
+       39.941
+      ],
+      [
+       19.1746,
+       39.735
+      ],
+      [
+       19.5133,
+       39.528
+      ],
+      [
+       19.85,
+       39.32
+      ],
+      [
+       20.18,
+       39.33
+      ],
+      [
+       20.12,
+       39.48
+      ],
+      [
+       20.0,
+       39.6
+      ],
+      [
+       19.918,
+       39.622
+      ],
+      [
+       20.0,
+       39.6
+      ],
+      [
+       20.12,
+       39.48
+      ],
+      [
+       20.18,
+       39.33
+      ],
+      [
+       20.32,
+       39.2
+      ],
+      [
+       20.6,
+       38.97
       ],
       [
        20.75,
@@ -4382,7 +6124,120 @@
    "id": "aegean1539",
    "title": "Mopping up the Aegean",
    "time": "1539–1541",
-   "narrative": "In summer 1539 Barbarossa took Skiathos, Skyros, Andros and Serifos, retook Castelnuovo and Risan, and with Sinan Reis assailed Cattaro and Santa Veneranda near Pesaro. Venice signed peace in October 1540, accepting the Ottoman gains and paying 300,000 ducats. In 1540 he is said to have sacked Gibraltar, taking 75 prisoners. Charles V offered him the Admiralty and North African command; he refused, and in October 1541 the emperor himself besieged Algiers, but a storm wrecked the landing and he withdrew.",
+   "narrative": "In summer 1539 Barbarossa took Skiathos, Skyros, Andros and Serifos, retook Castelnuovo, took Risan, and with Sinan Reis assailed Cattaro and Santa Veneranda near Pesaro. Venice signed peace in October 1540, accepting the Ottoman gains and paying 300,000 ducats. In 1540 he is said to have sacked Gibraltar, taking 75 prisoners. Charles V offered him the Admiralty and North African command; he refused, and in October 1541 the emperor himself besieged Algiers, but a storm wrecked the landing and he withdrew.",
+   "positions": {
+    "fleet": {
+     "at": [
+      28.852739,
+      40.884095
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       20.576519,
+       38.93202
+      ],
+      [
+       20.6,
+       38.97
+      ],
+      [
+       20.35,
+       38.75
+      ],
+      [
+       20.2,
+       38.2
+      ],
+      [
+       20.5,
+       37.6
+      ],
+      [
+       21.5,
+       36.6
+      ],
+      [
+       22.4,
+       36.3
+      ],
+      [
+       23.2,
+       36.4
+      ],
+      [
+       24.1,
+       36.95
+      ],
+      [
+       24.62,
+       37.35
+      ],
+      [
+       24.6,
+       37.8
+      ],
+      [
+       24.66,
+       38.07
+      ],
+      [
+       24.9,
+       38.6
+      ],
+      [
+       25.0,
+       39.0
+      ],
+      [
+       25.8,
+       39.75
+      ],
+      [
+       26.2,
+       40.02
+      ],
+      [
+       26.395,
+       40.15
+      ],
+      [
+       26.5,
+       40.24
+      ],
+      [
+       26.68,
+       40.38
+      ],
+      [
+       26.85,
+       40.47
+      ],
+      [
+       27.2,
+       40.56
+      ],
+      [
+       27.6,
+       40.82
+      ],
+      [
+       28.5,
+       40.88
+      ],
+      [
+       28.852739,
+       40.884095
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
    "date": {
     "year": 1539,
     "month": 6,
@@ -4429,7 +6284,7 @@
    "id": "nice1543",
    "title": "Nice and Toulon",
    "time": "1543–1544",
-   "narrative": "In 1543 Barbarossa led 210 ships carrying some 30,000 men west to aid France. He rebuffed a Reggio Calabria governor who refused to yield, and on 5 August took Nice for Francis I; the siege ran from June to September. Francis ordered Toulon evacuated and handed it over, and the town served as a Turkish base for about six months, with a mosque and a slave market. He sacked San Remo and Ligurian ports, and left in 1544 after Charles and Suleiman agreed a truce.",
+   "narrative": "In mid-May 1543 Barbarossa left the Sea of Marmara with a fleet carrying some 30,000 men to aid France. Passing the Strait of Messina, he called on Diego Gaetani, governor of Reggio Calabria, to surrender; Gaetani answered with cannon fire that killed three Turkish sailors. In August the French and Ottomans attacked Nice for Francis I: the town surrendered, but they could not take the castle, and in September they withdrew as an Imperial army moved to relieve it. He sacked San Remo and other Ligurian ports. Francis ordered Toulon evacuated and placed it in Barbarossa's hands, and for about six months it served as a Turkish base, with a mosque and a slave market. He was later recalled to Constantinople.",
    "positions": {
     "fleet": {
      "at": [
@@ -4444,24 +6299,124 @@
      "type": "sail",
      "path": [
       [
-       20.576519,
-       38.93202
+       28.852739,
+       40.884095
+      ],
+      [
+       28.5,
+       40.88
+      ],
+      [
+       27.6,
+       40.82
+      ],
+      [
+       27.2,
+       40.56
+      ],
+      [
+       26.85,
+       40.47
+      ],
+      [
+       26.68,
+       40.38
+      ],
+      [
+       26.5,
+       40.24
+      ],
+      [
+       26.395,
+       40.15
+      ],
+      [
+       26.2,
+       40.02
+      ],
+      [
+       25.8,
+       39.75
+      ],
+      [
+       25.0,
+       39.0
+      ],
+      [
+       24.9,
+       38.6
+      ],
+      [
+       24.66,
+       38.07
+      ],
+      [
+       24.6,
+       37.8
+      ],
+      [
+       24.62,
+       37.35
+      ],
+      [
+       24.1,
+       36.95
+      ],
+      [
+       23.2,
+       36.4
       ],
       [
        22.4,
        36.3
       ],
       [
-       15.62,
-       38.0
+       21.5,
+       36.6
       ],
       [
-       14.0,
-       39.5
+       16.2,
+       37.8
       ],
       [
-       11.0,
-       42.5
+       15.58,
+       37.9
+      ],
+      [
+       15.6,
+       38.12
+      ],
+      [
+       15.66,
+       38.29
+      ],
+      [
+       15.4,
+       38.45
+      ],
+      [
+       14.6,
+       38.75
+      ],
+      [
+       13.5,
+       40.3
+      ],
+      [
+       12.15,
+       41.55
+      ],
+      [
+       10.95,
+       42.2
+      ],
+      [
+       9.95,
+       42.75
+      ],
+      [
+       9.95,
+       43.2
       ],
       [
        8.0,
@@ -4477,7 +6432,7 @@
    ],
    "date": {
     "year": 1543,
-    "month": 6,
+    "month": 5,
     "end": {
      "year": 1544,
      "month": 5
@@ -4512,200 +6467,308 @@
      "active": true,
      "line": [
       [
-       20.75,
-       38.959
+       28.96,
+       41.01
       ],
       [
-       20.9393,
-       38.6647
+       28.7298,
+       40.9452
       ],
       [
-       21.127,
-       38.3701
+       28.5,
+       40.88
       ],
       [
-       21.3132,
-       38.0752
+       28.0498,
+       40.8509
       ],
       [
-       21.498,
-       37.7801
+       27.6,
+       40.82
       ],
       [
-       21.6812,
-       37.4846
+       27.3996,
+       40.6902
       ],
       [
-       21.863,
-       37.1889
+       27.2,
+       40.56
       ],
       [
-       22.0434,
-       36.8928
+       26.85,
+       40.47
       ],
       [
-       22.2224,
-       36.5966
+       26.68,
+       40.38
+      ],
+      [
+       26.5,
+       40.24
+      ],
+      [
+       26.395,
+       40.15
+      ],
+      [
+       26.2,
+       40.02
+      ],
+      [
+       25.9996,
+       39.8852
+      ],
+      [
+       25.8,
+       39.75
+      ],
+      [
+       25.5314,
+       39.5006
+      ],
+      [
+       25.2648,
+       39.2506
+      ],
+      [
+       25.0,
+       39.0
+      ],
+      [
+       24.9499,
+       38.8
+      ],
+      [
+       24.9,
+       38.6
+      ],
+      [
+       24.7796,
+       38.3351
+      ],
+      [
+       24.66,
+       38.07
+      ],
+      [
+       24.6,
+       37.8
+      ],
+      [
+       24.61,
+       37.575
+      ],
+      [
+       24.62,
+       37.35
+      ],
+      [
+       24.3593,
+       37.1503
+      ],
+      [
+       24.1,
+       36.95
+      ],
+      [
+       23.7986,
+       36.7674
+      ],
+      [
+       23.4986,
+       36.5841
+      ],
+      [
+       23.2,
+       36.4
+      ],
+      [
+       22.7997,
+       36.3507
       ],
       [
        22.4,
        36.3
       ],
       [
-       21.9853,
-       36.4174
+       22.1008,
+       36.4007
       ],
       [
-       21.5694,
-       36.5333
+       21.8008,
+       36.5008
       ],
       [
-       21.1523,
-       36.6479
+       21.5,
+       36.6
       ],
       [
-       20.7339,
-       36.7609
+       21.0984,
+       36.7006
       ],
       [
-       20.3143,
-       36.8725
+       20.6957,
+       36.7999
       ],
       [
-       19.8934,
-       36.9826
+       20.292,
+       36.8977
       ],
       [
-       19.4714,
-       37.0912
+       19.8873,
+       36.9943
       ],
       [
-       19.0482,
-       37.1983
+       19.4816,
+       37.0894
       ],
       [
-       18.6237,
-       37.3039
+       19.0748,
+       37.1832
       ],
       [
-       18.1981,
-       37.408
+       18.6671,
+       37.2755
       ],
       [
-       17.7713,
-       37.5105
+       18.2583,
+       37.3665
       ],
       [
-       17.3433,
-       37.6115
+       17.8486,
+       37.456
       ],
       [
-       16.9142,
-       37.711
+       17.4379,
+       37.5442
       ],
       [
-       16.4839,
-       37.8089
+       17.0262,
+       37.6309
       ],
       [
-       16.0525,
-       37.9052
+       16.6136,
+       37.7162
       ],
       [
-       15.62,
-       38.0
+       16.2,
+       37.8
       ],
       [
-       15.3547,
-       38.2515
+       15.8902,
+       37.8504
       ],
       [
-       15.0875,
-       38.5025
+       15.58,
+       37.9
       ],
       [
-       14.8185,
-       38.7528
+       15.6,
+       38.12
       ],
       [
-       14.5476,
-       39.0025
+       15.66,
+       38.29
       ],
       [
-       14.2748,
-       39.2516
+       15.4,
+       38.45
       ],
       [
-       14.0,
-       39.5
+       15.0008,
+       38.6007
       ],
       [
-       13.7383,
-       39.7759
+       14.6,
+       38.75
       ],
       [
-       13.4745,
-       40.0511
+       14.3839,
+       39.0608
       ],
       [
-       13.2086,
-       40.3258
+       14.1659,
+       39.3712
       ],
       [
-       12.9405,
-       40.5998
+       13.9459,
+       39.6812
       ],
       [
-       12.6701,
-       40.8732
+       13.724,
+       39.9908
       ],
       [
-       12.3976,
-       41.146
+       13.5,
+       40.3
       ],
       [
-       12.1228,
-       41.4182
+       13.2341,
+       40.5512
       ],
       [
-       11.8456,
-       41.6896
+       12.9661,
+       40.8019
       ],
       [
-       11.5661,
-       41.9605
+       12.6961,
+       41.0519
       ],
       [
-       11.2843,
-       42.2306
+       12.4241,
+       41.3013
       ],
       [
-       11.0,
-       42.5
+       12.15,
+       41.55
       ],
       [
-       10.5756,
-       42.6048
+       11.8523,
+       41.7137
       ],
       [
-       10.1498,
-       42.708
+       11.5531,
+       41.8766
       ],
       [
-       9.7226,
-       42.8096
+       11.2523,
+       42.0387
       ],
       [
-       9.294,
-       42.9096
+       10.95,
+       42.2
       ],
       [
-       8.8641,
-       43.008
+       10.6186,
+       42.3843
       ],
       [
-       8.4327,
-       43.1048
+       10.2853,
+       42.5676
+      ],
+      [
+       9.95,
+       42.75
+      ],
+      [
+       9.95,
+       42.975
+      ],
+      [
+       9.95,
+       43.2
+      ],
+      [
+       9.4625,
+       43.2031
+      ],
+      [
+       8.975,
+       43.2041
+      ],
+      [
+       8.4875,
+       43.2031
       ],
       [
        8.0,
@@ -4727,12 +6790,11 @@
     },
     "nice": {
      "active": true,
-     "state": "captured",
-     "by": "o"
+     "state": "contested"
     },
     "toulon": {
      "active": true,
-     "state": "captured",
+     "state": "held",
      "by": "o"
     }
    }
@@ -4741,7 +6803,7 @@
    "id": "ischia1544",
    "title": "The last Italian landings",
    "time": "1544",
-   "narrative": "Leaving Provence in May 1544, Barbarossa hit San Remo a third time and took money from Genoa to spare its other towns. At Elba he threatened Piombino until its lord freed Sinan Reis's captured son. In July he landed at Ischia and Procida, driving off thirty galleys under Giannettino Doria, then crossed the strait for landings near Reggio and at Cariati. At Lipari he shelled the citadel for fifteen days until it fell, his last landing on the Italian mainland and islands.",
+   "narrative": "Leaving Provence in May 1544, Barbarossa hit San Remo a third time and took money from Genoa to spare its other towns. At Elba he threatened Piombino until its lord freed Sinan Reis's captured son. In July he landed at Ischia and Procida, driving off thirty galleys under Giannettino Doria, then crossed the strait for landings near Reggio and at Cariati. At Lipari he shelled the citadel for fifteen days until it fell, his last landing in Italy.",
    "positions": {
     "fleet": {
      "at": [
@@ -4760,12 +6822,20 @@
        43.619061
       ],
       [
-       10.4,
-       42.7
+       8.0,
+       43.2
       ],
       [
-       11.0,
-       40.2
+       9.95,
+       43.2
+      ],
+      [
+       9.95,
+       42.75
+      ],
+      [
+       10.95,
+       42.2
       ],
       [
        13.947,
@@ -4776,16 +6846,96 @@
        38.467
       ],
       [
-       15.62,
-       38.0
+       15.4,
+       38.45
+      ],
+      [
+       15.66,
+       38.29
+      ],
+      [
+       15.6,
+       38.12
+      ],
+      [
+       15.58,
+       37.9
+      ],
+      [
+       16.2,
+       37.8
+      ],
+      [
+       21.5,
+       36.6
       ],
       [
        22.4,
        36.3
       ],
       [
+       23.2,
+       36.4
+      ],
+      [
+       24.1,
+       36.95
+      ],
+      [
+       24.62,
+       37.35
+      ],
+      [
+       24.6,
+       37.8
+      ],
+      [
+       24.66,
+       38.07
+      ],
+      [
+       24.9,
+       38.6
+      ],
+      [
        25.0,
-       37.6
+       39.0
+      ],
+      [
+       25.8,
+       39.75
+      ],
+      [
+       26.2,
+       40.02
+      ],
+      [
+       26.395,
+       40.15
+      ],
+      [
+       26.5,
+       40.24
+      ],
+      [
+       26.68,
+       40.38
+      ],
+      [
+       26.85,
+       40.47
+      ],
+      [
+       27.2,
+       40.56
+      ],
+      [
+       27.6,
+       40.82
+      ],
+      [
+       28.5,
+       40.88
       ],
       [
        28.852739,
@@ -4831,200 +6981,308 @@
     "r6": {
      "line": [
       [
-       20.75,
-       38.959
+       28.96,
+       41.01
       ],
       [
-       20.9393,
-       38.6647
+       28.7298,
+       40.9452
       ],
       [
-       21.127,
-       38.3701
+       28.5,
+       40.88
       ],
       [
-       21.3132,
-       38.0752
+       28.0498,
+       40.8509
       ],
       [
-       21.498,
-       37.7801
+       27.6,
+       40.82
       ],
       [
-       21.6812,
-       37.4846
+       27.3996,
+       40.6902
       ],
       [
-       21.863,
-       37.1889
+       27.2,
+       40.56
       ],
       [
-       22.0434,
-       36.8928
+       26.85,
+       40.47
       ],
       [
-       22.2224,
-       36.5966
+       26.68,
+       40.38
+      ],
+      [
+       26.5,
+       40.24
+      ],
+      [
+       26.395,
+       40.15
+      ],
+      [
+       26.2,
+       40.02
+      ],
+      [
+       25.9996,
+       39.8852
+      ],
+      [
+       25.8,
+       39.75
+      ],
+      [
+       25.5314,
+       39.5006
+      ],
+      [
+       25.2648,
+       39.2506
+      ],
+      [
+       25.0,
+       39.0
+      ],
+      [
+       24.9499,
+       38.8
+      ],
+      [
+       24.9,
+       38.6
+      ],
+      [
+       24.7796,
+       38.3351
+      ],
+      [
+       24.66,
+       38.07
+      ],
+      [
+       24.6,
+       37.8
+      ],
+      [
+       24.61,
+       37.575
+      ],
+      [
+       24.62,
+       37.35
+      ],
+      [
+       24.3593,
+       37.1503
+      ],
+      [
+       24.1,
+       36.95
+      ],
+      [
+       23.7986,
+       36.7674
+      ],
+      [
+       23.4986,
+       36.5841
+      ],
+      [
+       23.2,
+       36.4
+      ],
+      [
+       22.7997,
+       36.3507
       ],
       [
        22.4,
        36.3
       ],
       [
-       21.9853,
-       36.4174
+       22.1008,
+       36.4007
       ],
       [
-       21.5694,
-       36.5333
+       21.8008,
+       36.5008
       ],
       [
-       21.1523,
-       36.6479
+       21.5,
+       36.6
       ],
       [
-       20.7339,
-       36.7609
+       21.0984,
+       36.7006
       ],
       [
-       20.3143,
-       36.8725
+       20.6957,
+       36.7999
       ],
       [
-       19.8934,
-       36.9826
+       20.292,
+       36.8977
       ],
       [
-       19.4714,
-       37.0912
+       19.8873,
+       36.9943
       ],
       [
-       19.0482,
-       37.1983
+       19.4816,
+       37.0894
       ],
       [
-       18.6237,
-       37.3039
+       19.0748,
+       37.1832
       ],
       [
-       18.1981,
-       37.408
+       18.6671,
+       37.2755
       ],
       [
-       17.7713,
-       37.5105
+       18.2583,
+       37.3665
       ],
       [
-       17.3433,
-       37.6115
+       17.8486,
+       37.456
       ],
       [
-       16.9142,
-       37.711
+       17.4379,
+       37.5442
       ],
       [
-       16.4839,
-       37.8089
+       17.0262,
+       37.6309
       ],
       [
-       16.0525,
-       37.9052
+       16.6136,
+       37.7162
       ],
       [
-       15.62,
-       38.0
+       16.2,
+       37.8
       ],
       [
-       15.3547,
-       38.2515
+       15.8902,
+       37.8504
       ],
       [
-       15.0875,
-       38.5025
+       15.58,
+       37.9
       ],
       [
-       14.8185,
-       38.7528
+       15.6,
+       38.12
       ],
       [
-       14.5476,
-       39.0025
+       15.66,
+       38.29
       ],
       [
-       14.2748,
-       39.2516
+       15.4,
+       38.45
       ],
       [
-       14.0,
-       39.5
+       15.0008,
+       38.6007
       ],
       [
-       13.7383,
-       39.7759
+       14.6,
+       38.75
       ],
       [
-       13.4745,
-       40.0511
+       14.3839,
+       39.0608
       ],
       [
-       13.2086,
-       40.3258
+       14.1659,
+       39.3712
       ],
       [
-       12.9405,
-       40.5998
+       13.9459,
+       39.6812
       ],
       [
-       12.6701,
-       40.8732
+       13.724,
+       39.9908
       ],
       [
-       12.3976,
-       41.146
+       13.5,
+       40.3
       ],
       [
-       12.1228,
-       41.4182
+       13.2341,
+       40.5512
       ],
       [
-       11.8456,
-       41.6896
+       12.9661,
+       40.8019
       ],
       [
-       11.5661,
-       41.9605
+       12.6961,
+       41.0519
       ],
       [
-       11.2843,
-       42.2306
+       12.4241,
+       41.3013
       ],
       [
-       11.0,
-       42.5
+       12.15,
+       41.55
       ],
       [
-       10.5756,
-       42.6048
+       11.8523,
+       41.7137
       ],
       [
-       10.1498,
-       42.708
+       11.5531,
+       41.8766
       ],
       [
-       9.7226,
-       42.8096
+       11.2523,
+       42.0387
       ],
       [
-       9.294,
-       42.9096
+       10.95,
+       42.2
       ],
       [
-       8.8641,
-       43.008
+       10.6186,
+       42.3843
       ],
       [
-       8.4327,
-       43.1048
+       10.2853,
+       42.5676
+      ],
+      [
+       9.95,
+       42.75
+      ],
+      [
+       9.95,
+       42.975
+      ],
+      [
+       9.95,
+       43.2
+      ],
+      [
+       9.4625,
+       43.2031
+      ],
+      [
+       8.975,
+       43.2041
+      ],
+      [
+       8.4875,
+       43.2031
       ],
       [
        8.0,
@@ -5043,88 +7301,80 @@
        43.7
       ],
       [
-       7.7208,
-       43.5624
+       7.5127,
+       43.5339
       ],
       [
-       8.1726,
-       43.4231
+       7.757,
+       43.3672
       ],
       [
-       8.6223,
-       43.2819
+       8.0,
+       43.2
       ],
       [
-       9.0699,
-       43.139
+       8.4875,
+       43.2031
       ],
       [
-       9.5154,
-       42.9944
+       8.975,
+       43.2041
       ],
       [
-       9.9587,
-       42.848
+       9.4625,
+       43.2031
       ],
       [
-       10.4,
-       42.7
+       9.95,
+       43.2
       ],
       [
-       10.4776,
-       42.3877
+       9.95,
+       42.975
       ],
       [
-       10.5544,
-       42.0753
+       9.95,
+       42.75
       ],
       [
-       10.6305,
-       41.7629
+       10.2853,
+       42.5676
       ],
       [
-       10.7058,
-       41.4504
+       10.6186,
+       42.3843
       ],
       [
-       10.7804,
-       41.1379
+       10.95,
+       42.2
       ],
       [
-       10.8543,
-       40.8253
+       11.3321,
+       42.0211
       ],
       [
-       10.9275,
-       40.5127
+       11.712,
+       41.8409
       ],
       [
-       11.0,
-       40.2
+       12.0898,
+       41.6594
       ],
       [
-       11.4181,
-       40.2808
+       12.4654,
+       41.4767
       ],
       [
-       11.8372,
-       40.3602
+       12.839,
+       41.2928
       ],
       [
-       12.2572,
-       40.438
+       13.2104,
+       41.1077
       ],
       [
-       12.6783,
-       40.5143
-      ],
-      [
-       13.1003,
-       40.5891
-      ],
-      [
-       13.5232,
-       40.6623
+       13.5797,
+       40.9215
       ],
       [
        13.947,
@@ -5159,152 +7409,208 @@
        38.467
       ],
       [
-       15.2886,
-       38.234
+       15.4,
+       38.45
       ],
       [
-       15.62,
-       38.0
+       15.66,
+       38.29
       ],
       [
-       16.0525,
-       37.9052
+       15.6,
+       38.12
       ],
       [
-       16.4839,
-       37.8089
+       15.58,
+       37.9
       ],
       [
-       16.9142,
-       37.711
+       15.8902,
+       37.8504
       ],
       [
-       17.3433,
-       37.6115
+       16.2,
+       37.8
       ],
       [
-       17.7713,
-       37.5105
+       16.6136,
+       37.7162
       ],
       [
-       18.1981,
-       37.408
+       17.0262,
+       37.6309
       ],
       [
-       18.6237,
-       37.3039
+       17.4379,
+       37.5442
       ],
       [
-       19.0482,
-       37.1983
+       17.8486,
+       37.456
       ],
       [
-       19.4714,
-       37.0912
+       18.2583,
+       37.3665
       ],
       [
-       19.8934,
-       36.9826
+       18.6671,
+       37.2755
       ],
       [
-       20.3143,
-       36.8725
+       19.0748,
+       37.1832
       ],
       [
-       20.7339,
-       36.7609
+       19.4816,
+       37.0894
       ],
       [
-       21.1523,
-       36.6479
+       19.8873,
+       36.9943
       ],
       [
-       21.5694,
-       36.5333
+       20.292,
+       36.8977
       ],
       [
-       21.9853,
-       36.4174
+       20.6957,
+       36.7999
+      ],
+      [
+       21.0984,
+       36.7006
+      ],
+      [
+       21.5,
+       36.6
+      ],
+      [
+       21.8008,
+       36.5008
+      ],
+      [
+       22.1008,
+       36.4007
       ],
       [
        22.4,
        36.3
       ],
       [
-       22.766,
-       36.4892
+       22.7997,
+       36.3507
       ],
       [
-       23.1338,
-       36.6772
+       23.2,
+       36.4
       ],
       [
-       23.5034,
-       36.8641
+       23.4986,
+       36.5841
       ],
       [
-       23.8748,
-       37.0498
+       23.7986,
+       36.7674
       ],
       [
-       24.2481,
-       37.2344
+       24.1,
+       36.95
       ],
       [
-       24.6231,
-       37.4178
+       24.3593,
+       37.1503
+      ],
+      [
+       24.62,
+       37.35
+      ],
+      [
+       24.61,
+       37.575
+      ],
+      [
+       24.6,
+       37.8
+      ],
+      [
+       24.66,
+       38.07
+      ],
+      [
+       24.7796,
+       38.3351
+      ],
+      [
+       24.9,
+       38.6
+      ],
+      [
+       24.9499,
+       38.8
       ],
       [
        25.0,
-       37.6
+       39.0
       ],
       [
-       25.2912,
-       37.8669
+       25.2648,
+       39.2506
       ],
       [
-       25.5846,
-       38.1331
+       25.5314,
+       39.5006
       ],
       [
-       25.8801,
-       38.3986
+       25.8,
+       39.75
       ],
       [
-       26.1778,
-       38.6633
+       25.9996,
+       39.8852
       ],
       [
-       26.4777,
-       38.9273
+       26.2,
+       40.02
       ],
       [
-       26.7798,
-       39.1905
+       26.395,
+       40.15
       ],
       [
-       27.0842,
-       39.4529
+       26.5,
+       40.24
       ],
       [
-       27.3909,
-       39.7145
+       26.68,
+       40.38
       ],
       [
-       27.6999,
-       39.9753
+       26.85,
+       40.47
       ],
       [
-       28.0113,
-       40.2352
+       27.2,
+       40.56
       ],
       [
-       28.3251,
-       40.4943
+       27.3996,
+       40.6902
       ],
       [
-       28.6413,
-       40.7526
+       27.6,
+       40.82
+      ],
+      [
+       28.0498,
+       40.8509
+      ],
+      [
+       28.5,
+       40.88
+      ],
+      [
+       28.7298,
+       40.9452
       ],
       [
        28.96,

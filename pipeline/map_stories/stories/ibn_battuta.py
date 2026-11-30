@@ -41,6 +41,9 @@ EGIRDIR = (30.85, 37.87)
 KONYA = (32.492, 37.873)
 IZNIK = (29.72, 40.43)
 SINOPE = (35.15, 42.03)
+CRIMEA = (35.38, 45.03)       # conjectural landfall
+# Strait of Malacca and Singapore Strait, eastbound (reversed for the voyage home)
+MALACCA = [(101.0, 2.8), (102.5, 1.9), (103.6, 1.15), (104.5, 1.35)]
 AZOV = (39.42, 47.11)
 MAJAR = (44.0, 44.2)          # conjectural
 BOLGHAR = (49.05, 54.97)
@@ -69,7 +72,7 @@ HANGZHOU = (120.167, 30.25)
 BEIJING = (116.408, 39.904)
 HOMS = (36.72, 34.73)
 GAZA = (34.47, 31.5)
-SARDINIA = (9.0, 39.5)        # conjectural
+SARDINIA = (9.1, 39.2)        # conjectural (south coast)
 FEZ = (-5.003, 34.043)
 GIBRALTAR = (-5.35, 36.14)
 GRANADA = (-3.6, 37.18)
@@ -108,15 +111,15 @@ CITIES = [
     ("tabriz", TABRIZ, "Tabriz", "Tabriz", "Q80053", "city"),
     ("aden", ADEN, "Aden", "Aden", "Q131694", "port"),
     ("mogadishu", MOGADISHU, "Mogadishu", "Mogadishu", "Q2449", "port"),
-    ("kilwa", KILWA, "Kilwa", "Kilwa Sultanate", "Q3107156", "port"),
-    ("istanbul", ISTANBUL, "Constantinople", "Istanbul", "Q406", "city"),
+    ("kilwa", KILWA, "Kilwa", "Kilwa Kisiwani", "Q1741475", "port"),
+    ("istanbul", ISTANBUL, "Constantinople", "Constantinople", "Q16869", "city"),
     ("samarkand", SAMARKAND, "Samarkand", "Samarkand", "Q5753", "city"),
     ("delhi", DELHI, "Delhi", "Delhi", "Q1353", "city"),
     ("calicut", CALICUT, "Calicut", "Calicut", "Q28729", "port"),
     ("male", MALE, "Malé", "Malé", "Q9347", "port"),
     ("quanzhou", QUANZHOU, "Quanzhou", "Quanzhou", "Q68695", "port"),
     ("hangzhou", HANGZHOU, "Hangzhou", "Hangzhou", "Q4970", "city"),
-    ("beijing", BEIJING, "Khanbaliq (Beijing)", "Beijing", "Q956", "city"),
+    ("beijing", BEIJING, "Khanbaliq (Beijing)", "Khanbaliq", "Q101186473", "city"),
     ("fez", FEZ, "Fez", "Fez", "Q80985", "city"),
     ("granada", GRANADA, "Granada", None, None, "city"),
     ("sijilmasa", SIJILMASA, "Sijilmasa", "Sijilmasa", "Q1334331", "market"),
@@ -150,10 +153,14 @@ def build() -> dict:
             """In mid-June 1325, at the age of twenty-one, Ibn Battuta left Tangier alone to make the pilgrimage to Mecca, a
             journey that would normally have taken about sixteen months. He went east along the North African coast through
             Tlemcen, Bejaia and Tunis, where he stayed two months, joining caravans for safety. In early spring 1326, after
-            some 3,500 km, he reached Alexandria, then under the Mamluks. He would not see Morocco again for twenty-four years.""",
+            more than 3,500 km, he reached Alexandria, then under the Mamluks. He would not see Morocco again for twenty-four years.""",
             date=when(1325, 6, end=(1326, 3)), camera={"center": [10.0, 34.0], "zoom": 4.2},
             entities=[ent(*MARINID, role="his home sultanate", show=True), ent(*HIM, role="traveller")])
-    leg([TANGIER, TLEMCEN, BEJAIA, TUNIS, (15.2, 32.4), (20.1, 32.1), (25.1, 31.6), ALEX], first=TANGIER)
+    leg([TANGIER, (-5.3, 35.2), (-4.0, 34.2), (-1.9, 34.68), TLEMCEN, BEJAIA, TUNIS, (10.55, 35.8), (10.76, 34.74),
+         (10.3, 34.55), (9.95, 34.2), (10.1, 33.88), (10.55, 33.3), (11.3, 33.05), (12.1, 32.8), (12.5, 32.7),
+         (13.19, 32.85), (14.2, 32.55), (15.09, 32.33), (15.0, 31.8), (16.0, 31.0), (16.59, 31.15), (17.6, 30.75),
+         (18.6, 30.4), (19.1, 30.1), (19.6, 30.3), (20.25, 30.7), (20.15, 31.9), (21.0, 32.4), (22.6, 32.7), (23.0, 32.2),
+         (23.5, 32.0), (24.5, 31.9), (25.15, 31.45), (27.2, 31.2), (28.9, 30.75), ALEX], first=TANGIER)
     on("tangier", "tunis", "alexandria")
     st.note(TUNIS, "Two months in Tunis", "label")
 
@@ -172,7 +179,7 @@ def build() -> dict:
     st.step("iraq-iran", "Najaf, Basra and Shiraz", "late 1326 – 1327",
             """After a month in Mecca he rode north with the returning caravan to Najaf, then began a six-month detour
             rather than follow it on to Baghdad. He went down the Tigris to Basra, crossed the Zagros to Isfahan, and
-            reached Shiraz, a city spared the worst Mongol destruction. He returned over the mountains to Baghdad in June
+            reached Shiraz, a flourishing city spared the destruction the Mongols had brought to many towns farther north. He returned over the mountains to Baghdad in June
             1327, where parts of the city still lay ruined from Hulagu's sack of 1258.""",
             date=when(1326, 11, end=(1327, 6)), camera={"center": [46.0, 31.5], "zoom": 5.0},
             entities=[ent(*ILKHANATE, role="Mongol rulers of Iraq and Iran", show=True)])
@@ -183,55 +190,65 @@ def build() -> dict:
     st.step("tabriz-and-back", "To Tabriz and back to Mecca", "mid–late 1327",
             """In Baghdad he found Abu Said, the last ruler of a united Ilkhanate, leaving with his court, and travelled with
             them for a time before turning north to Tabriz, a trading hub that had opened its gates to the Mongols. He
-            then went up the Tigris to Mosul and the hills toward Mardin and Sinjar, rejoined a pilgrim caravan at Baghdad
-            and crossed Arabia, ill, for his second hajj. He then stayed in or near Mecca for years.""",
+            then went up the Tigris to Mosul, Cizre and Mardin, and met a Kurdish mystic near Sinjar. Back in Mosul he
+            joined a caravan of pilgrims bound for Baghdad, where it met the main caravan across the desert, and he reached
+            Mecca ill for his second hajj. The Rihla has him stay there about three years, from September 1327 to autumn
+            1330, though commentators suggest he may have left after the hajj of 1328.""",
             date=when(1327, 7, end=(1327, 11)), camera={"center": [43.0, 28.0], "zoom": 4.0},
             entities=[ent(*ILKHANATE, role="Abu Said's realm", show=True)])
     leg([BAGHDAD, TABRIZ, MOSUL, BAGHDAD], [BAGHDAD, (42.0, 29.5), MECCA])
     on("tabriz")
 
     # 5
-    st.step("red-sea-africa", "Yemen, Somalia and the Swahili coast", "about 1329 – 1332",
-            """From Mecca he went down the Red Sea in small sewn-plank boats to Yemen, then to Aden. He took ship to Zeila and
-            Cape Guardafui, and to Mogadishu, which he found at the height of its prosperity under a Somali sultan, famed for
-            cloth. He went on by way of Mombasa to Kilwa, a gold-trade port whose sultan he praised. The Rihla's dates
-            for this circuit are confused: 1328 to 1332 are all proposed, and Kilwa is placed in 1330.""",
-            date=when(1329, end=(1332,)), camera={"center": [43.0, 6.0], "zoom": 3.8},
+    st.step("red-sea-africa", "Yemen, Somalia and the Swahili coast", "1328–30 or 1330–32",
+            """After the hajj of 1328 or 1330 he went down the Red Sea from Jeddah in small sewn-plank boats to Yemen, then
+            to Aden, which he reached around the beginning of 1329 or 1331. He took ship to Zeila and Cape Guardafui, and to
+            Mogadishu, which he found at the height of its prosperity under a Somali sultan, famed for cloth. He went on by
+            way of Mombasa to Kilwa, a gold-trade port whose sultan he praised. He dates his Kilwa visit to 1330, while his
+            arrival at Mogadishu, earlier on the same voyage, is given as 1332.""",
+            date=when(1328, 12, end=(1332,)), camera={"center": [43.0, 6.0], "zoom": 3.8},
             entities=[ent(*KILWA_S, role="gold-trade sultanate", show=True)])
-    leg([MECCA, JEDDAH, (38.5, 17.0), (42.8, 14.5), ADEN], [ADEN, ZEILA, GUARDAFUI],
-        [GUARDAFUI, (50.5, 8.0), (48.0, 4.5), MOGADISHU], [MOGADISHU, (42.5, -0.5), MOMBASA, (39.4, -6.5), KILWA], move="sail")
+    leg([MECCA, JEDDAH, (40.4, 17.0), (42.8, 14.5), ADEN], [ADEN, ZEILA, (46.0, 11.3), (50.0, 12.0), (51.1, 12.15), GUARDAFUI],
+        [GUARDAFUI, (51.7, 11.0), (51.8, 10.2), (50.5, 8.0), (49.0, 4.0), (46.3, 1.8), MOGADISHU],
+        [MOGADISHU, (42.5, -0.5), (40.6, -3.4), MOMBASA, (40.1, -4.6), (40.0, -5.6), (39.8, -6.6), (40.0, -8.0), (39.7, -8.8),
+         KILWA], move="sail")
     on("aden", "mogadishu", "kilwa")
 
     # 6
-    st.step("anatolia", "Across Anatolia", "1331 – 1333",
-            """With the monsoon he sailed back by Oman and Hormuz to Mecca for another hajj. Planning to seek a post at the
-            court of Delhi, he then went by the Red Sea and the Nile to Cairo, through Palestine to Latakia, and took a
-            Genoese ship to Alanya. In Anatolia the fityan brotherhoods housed him in more than twenty-five towns; at Iznik
-            and Bursa he met the rising Ottoman beylik. His own order of towns is garbled, so the route is a compromise.""",
-            date=when(1331, 6, end=(1333, 5)), camera={"center": [38.0, 34.0], "zoom": 3.9},
+    st.step("anatolia", "Across Anatolia", "1330–31 or 1332–33",
+            """With the change of the monsoon he sailed back by Oman and Hormuz to Mecca for the hajj of 1330 (or 1332).
+            Planning to seek a post at the court of Delhi, he then went by the Red Sea and the Nile to Cairo, through
+            Palestine to Latakia, and took a Genoese ship to Alanya. In Anatolia the fityan brotherhoods housed him in more
+            than twenty-five towns; he spent Ramadan at Eğirdir. At Iznik, just conquered by the Ottoman ruler Orhan, he was
+            received by Orhan's wife, and he saw Bursa, the Ottoman capital. His order of towns is confused: historians
+            believe he visited a number of towns in central Anatolia, but not in the order he gives.""",
+            date=when(1330, 10, end=(1333, 5)), camera={"center": [38.0, 34.0], "zoom": 3.9},
             entities=[ent(*MAMLUK, role="crossed on the way", show=True)])
-    leg([KILWA, (44.0, -5.0), (53.0, 10.0), (58.4, 23.6), HORMUZ], [HORMUZ, (50.0, 25.5), (45.0, 24.7), MECCA],
-        [MECCA, JEDDAH, (36.33, 22.34), (32.9, 24.1), CAIRO], [CAIRO, GAZA, LATAKIA], [LATAKIA, ALANYA, ANTALYA, EGIRDIR, KONYA],
-        [KONYA, IZNIK, SINOPE], move="explore")
-    on("istanbul")
+    leg([KILWA, (44.0, -5.0), (55.5, 10.5), (58.3, 18.0), (60.3, 22.2), (59.3, 23.2), (57.0, 25.0), (56.6, 26.6), HORMUZ],
+        [HORMUZ, (54.0, 26.1), (51.6, 26.5), (50.1, 26.4), (45.0, 24.7), MECCA],
+        [MECCA, JEDDAH, (36.33, 22.34), (32.9, 24.1), CAIRO], [CAIRO, GAZA, LATAKIA],
+        [LATAKIA, (34.6, 35.85), (33.0, 35.85), (31.9, 36.3), ALANYA, ANTALYA, EGIRDIR, KONYA], [KONYA, IZNIK, SINOPE], move="explore")
 
     # 7
-    st.step("golden-horde", "The Golden Horde and Constantinople", "1332 – 1334",
-            """By sea from Sinope he reached the Crimea and the Golden Horde, met the emir at Azov, and went to Uzbeg Khan's
-            travelling court. He went on to Bolghar, the northernmost point of his life, then back to Astrakhan. There he
-            joined the party of the khan's wife Bayalun, a Byzantine princess going home to give birth, and so entered
-            Constantinople, his first visit beyond the Muslim world. He saw Hagia Sophia. The year is 1332 or 1334.""",
+    st.step("golden-horde", "The Golden Horde and Constantinople", "to late 1332 (or 1334)",
+            """By sea from Sinope he reached the Crimea and the Golden Horde, met the khan's emir at Azov, and went by the
+            city of Majar to Uzbeg Khan's travelling court. He describes a journey from there to Bolghar, which would be the
+            northernmost point he reached, though modern scholars consider that trip very unlikely. With the khan's court
+            he moved to Astrakhan. There he joined the party of the khan's wife Bayalun, a Byzantine princess going home to
+            give birth, and so entered Constantinople, his first visit beyond the Muslim world. He met the emperor
+            Andronikos III and saw Hagia Sophia. He arrived towards the end of 1332 (or 1334).""",
             date=when(1332, end=(1334,)), camera={"center": [42.0, 46.5], "zoom": 4.0},
             entities=[ent(*HORDE, role="host of the court", show=True)])
-    leg([SINOPE, AZOV, MAJAR, BOLGHAR, ASTRAKHAN], [ASTRAKHAN, (38.0, 46.8), (33.0, 44.0), ISTANBUL])
-    st.note(BOLGHAR, "Northernmost point reached", "label")
+    leg([SINOPE, CRIMEA, AZOV, MAJAR, BOLGHAR, ASTRAKHAN], [ASTRAKHAN, (38.0, 46.8), (33.0, 44.0), ISTANBUL])
+    on("istanbul")
+    st.note(BOLGHAR, "Bolghar: his farthest north, if he went", "label")
 
     # 8
     st.step("to-india", "Samarkand, the Hindu Kush and the Indus", "1333",
             """He returned to Astrakhan and the capital Sarai, then crossed the steppe past the Caspian and Aral seas to
-            Bukhara and Samarkand, whose ruined walls recalled the Mongol conquest. At the court of the Chagatai ruler
-            Tarmashirin he heard of the road south. He passed through Afghanistan and over the Hindu Kush, and reached the
-            Indus on 12 September 1333. Which pass he used and how he then reached Delhi is not certain.""",
+            Bukhara and Samarkand, whose ruined walls recalled the Mongol conquest. There he visited the court of the
+            Chagatai khan Tarmashirin. He passed through Afghanistan and over the Hindu Kush, and reached the Indus on 12
+            September 1333. By which route he entered India is uncertain: perhaps the Khyber Pass, perhaps farther south.""",
             date=when(1333, 4, end=(1334, 2)), camera={"center": [62.0, 40.0], "zoom": 3.8},
             entities=[ent(*DELHI_S, role="the sultanate he sought", show=True)])
     leg([ISTANBUL, (33.0, 44.0), (38.0, 46.8), ASTRAKHAN, SARAI], [SARAI, (56.0, 45.0), BUKHARA, SAMARKAND, BALKH],
@@ -239,8 +256,8 @@ def build() -> dict:
     on("samarkand", "delhi")
 
     # 9
-    st.step("delhi", "Judge at the court of Delhi", "1334 – 1341",
-            """Sultan Muhammad bin Tughluq, then the richest ruler in the Muslim world, made him a qadi. Ibn Battuta found
+    st.step("delhi", "Judge at the court of Delhi", "to 1341",
+            """Sultan Muhammad bin Tughluq, renowned as the wealthiest man in the Muslim world, made him a qadi. Ibn Battuta found
             Islamic law hard to enforce beyond the court, and for six years he swung between favour and suspicion of
             treason. The sultan blocked a plan to leave on another pilgrimage. The chance came in 1341, when a Yuan embassy
             asked leave to rebuild a Himalayan Buddhist temple, and the sultan put him in charge of the return mission.""",
@@ -249,7 +266,7 @@ def build() -> dict:
     st.note(DELHI, "Six years as qadi", "label")
 
     # 10
-    st.step("calicut-maldives", "Shipwreck, Calicut and the Maldives", "1341 – 1344",
+    st.step("calicut-maldives", "Shipwreck, Calicut and the Maldives", "from 1341",
             """On the road to the coast his party was attacked by bandits and he was robbed and briefly captured, but he
             caught up within ten days. From Khambhat they sailed to Calicut, where a storm sank one ship of the embassy
             while he was ashore and the other sailed on without him. Afraid to go back to Delhi, he lived in southern
@@ -257,37 +274,44 @@ def build() -> dict:
             royal family. He stayed about nine months.""",
             date=when(1341, 7, end=(1344, 3)), camera={"center": [75.0, 15.0], "zoom": 3.7},
             entities=[ent(*DELHI_S, role="the embassy's sender", show=True)])
-    leg([DELHI, (74.64, 26.45), KHAMBHAT, (72.8, 19.0), (73.5, 15.5), CALICUT], [CALICUT, HONNAVAR, (74.0, 10.0), MALE], move="sail")
+    leg([DELHI, (74.64, 26.45), KHAMBHAT, (72.5, 21.0), (72.3, 19.5), (73.3, 15.5), (74.3, 13.0), (75.2, 11.6), CALICUT],
+        [CALICUT, (75.3, 11.6), (74.6, 13.0), (74.3, 13.8), HONNAVAR, (74.0, 10.0), MALE], move="sail")
     on("calicut", "male")
 
     # 11
-    st.step("ceylon-bengal", "Sri Lanka, Madurai and Bengal", "1344 – 1345",
-            """After resigning as judge he visited Sri Lanka, where he climbed to Sri Pada and saw Tenavaram, and his ship
+    st.step("ceylon-bengal", "Sri Lanka, Madurai and Bengal", "to 1345",
+            """After resigning as judge he visited Sri Lanka, where he saw Sri Pada and the Tenavaram temple, and his ship
             nearly foundered, with pirates attacking the rescue boat. He worked his way to the Madurai sultanate in India,
             went back to the Maldives and took a Chinese junk to Chittagong. From there he spent a month on a mountain road
-            to Sylhet to meet the saint Shah Jalal in 1345, then returned to the coast to resume his voyage to China.""",
+            to Sylhet to meet the saint Shah Jalal in 1345, went on north into Assam, then turned back to resume his voyage
+            to China.""",
             date=when(1344, 3, end=(1345, 3)), camera={"center": [84.0, 15.0], "zoom": 3.8},
             entities=[ent(*HIM, role="traveller")])
-    leg([MALE, (77.0, 5.0), (79.8, 8.0), ADAMS_PEAK, MADURAI], [MADURAI, (77.0, 6.0), MALE], [MALE, (85.0, 8.0), CHITTAGONG, SYLHET])
+    leg([MALE, (77.0, 5.0), (79.8, 8.0), ADAMS_PEAK, MADURAI], [MADURAI, (77.0, 6.0), MALE],
+        [MALE, (80.6, 5.3), (85.0, 8.0), CHITTAGONG, SYLHET])
     on("male")
 
     # 12
     st.step("to-china", "Sumatra and the sea to China", "1345",
-            """From Chittagong he sailed forty days to Samudra Pasai in northern Sumatra, whose pious sultan hosted him two
-            weeks; no land farther east was ruled by a Muslim. The sultan sent him on in one of his own junks. He also
-            describes a stop in Java and a visit to a princess, Urduja, in a land called Tawalisi; its site is disputed
-            (Champa, Dai Viet and the Philippines have all been proposed) and is left off the map. He reached Quanzhou in 1345.""",
+            """After a forty-day voyage from Sunur Kawan he reached Samudra Pasai in northern Sumatra, whose pious sultan
+            hosted him two weeks; no land farther east was ruled by a Muslim. The sultan sent him on in one of his own
+            junks. He describes sailing 21 days to Mul Jawa, on Java, and then to Kaylukari in the land of Tawalisi, where
+            he says he met a princess, Urduja; where Kaylukari and Tawalisi lay is disputed, with Champa, the Philippines
+            and Guangdong among the proposals. He reached Quanzhou in 1345.""",
             date=when(1345, 3, end=(1345, 12)), camera={"center": [105.0, 14.0], "zoom": 3.6},
             entities=[ent(*YUAN, role="rulers of China", show=True)])
-    leg([SYLHET, CHITTAGONG, (93.5, 15.0), (95.0, 8.0), PASAI], [PASAI, (101.0, 2.8), (104.2, 1.3), (109.0, 8.0), (113.5, 16.5), (117.0, 22.0), QUANZHOU], move="sail")
+    leg([SYLHET, CHITTAGONG, (91.6, 21.0), (93.5, 15.0), (95.0, 8.0), PASAI],
+        [PASAI, *MALACCA, (109.0, 8.0), (113.5, 16.5), (117.0, 22.0), QUANZHOU], move="sail")
     on("quanzhou")
 
     # 13
     st.step("china", "Quanzhou, Hangzhou and Khanbaliq", "1345 – 1346",
-            """In Quanzhou, which Muslims called Zaitun, he was welcomed by the Muslim merchants' leaders and praised the silk,
-            porcelain, paper money and shipbuilding. He went south to Guangzhou, back north to Fuzhou, and on to Hangzhou,
-            one of the largest cities he had seen. He then followed the Grand Canal to Khanbaliq, where he claimed an
-            audience with the emperor. Scholars note errors in his Chinese account, and some doubt he went north of Hangzhou.""",
+            """In Quanzhou, which Muslims called Zaitun, he was welcomed by the head of the Muslim merchants and praised the
+            craftsmen, silk, porcelain and paper money, and described the building of large ships. He went south to
+            Guangzhou, back north to Fuzhou, and on to Hangzhou, one of the largest cities he had seen. He then followed the
+            Grand Canal to Khanbaliq, where, he says, he presented himself as the long-lost ambassador of the Delhi Sultanate
+            and was invited to the court of Emperor Huizong. Scholars point out errors in his account of China, such as
+            confusing the Yellow River with the Grand Canal, and some question whether he visited China at all.""",
             date=when(1345, 12, end=(1346, 6)), camera={"center": [116.0, 32.0], "zoom": 3.9},
             entities=[ent(*YUAN, role="ruling China", show=True)])
     leg([QUANZHOU, (116.5, 22.7), GUANGZHOU], [GUANGZHOU, (116.5, 22.7), QUANZHOU, FUZHOU, HANGZHOU, (117.0, 36.7), BEIJING])
@@ -297,12 +321,15 @@ def build() -> dict:
     st.step("homeward", "The long way home", "1346 – 1348",
             """He left Quanzhou in 1346 on a junk of the sultan of Samudra Pasai and lost much of what he had gathered to
             overcharging crew. At Calicut he again thought of Delhi but decided against it. He passed the Strait of
-            Hormuz, learning that Abu Said had died and the Ilkhanate was falling into civil war, and went by Basra and
-            Baghdad to Damascus in 1348, the first stop on a road he had last seen as a young hajji.""",
+            Hormuz, learning that Abu Said had died; his realm had since collapsed in civil war. He went on to Basra. In
+            1348 he reached Damascus, meaning to retrace the route of his first hajj.""",
             date=when(1346, 6, end=(1348, 4)), camera={"center": [80.0, 18.0], "zoom": 2.9},
             entities=[ent(*ILKHANATE, role="collapsing as he passed", show=False)])
-    leg([BEIJING, (117.0, 36.7), HANGZHOU, FUZHOU, QUANZHOU], [QUANZHOU, (113.5, 16.5), (109.0, 8.0), (104.2, 1.3), (101.0, 2.8), (95.0, 6.0), (85.0, 6.5), CALICUT],
-        [CALICUT, (68.0, 17.0), (60.0, 22.5), HORMUZ, (53.0, 26.5), (50.2, 29.0), BASRA], [BASRA, BAGHDAD, (40.0, 34.5), DAMASCUS], move="sail")
+    leg([BEIJING, (117.0, 36.7), HANGZHOU, FUZHOU, QUANZHOU],
+        [QUANZHOU, (113.5, 16.5), (109.0, 8.0), *reversed(MALACCA), (98.5, 4.6), (97.5, 5.8), (95.0, 6.0), (85.0, 6.5),
+         (80.6, 5.4), (77.3, 7.4), (75.6, 10.0), (75.3, 11.0), CALICUT],
+        [CALICUT, (68.0, 17.0), (60.3, 22.2), (59.3, 23.2), (57.0, 25.0), (56.6, 26.6), HORMUZ, (54.0, 26.1), (51.5, 27.2),
+         (50.2, 29.0), BASRA], [BASRA, (43.5, 32.4), (40.0, 34.5), DAMASCUS], move="sail")
 
     # 15
     st.step("black-death", "The Black Death in Syria and Egypt", "1348",
@@ -320,10 +347,12 @@ def build() -> dict:
             """He made one last detour, to Sardinia, then returned to Tangier by way of Fez in 1349, nearly a quarter of a
             century after leaving, to find his mother dead as well. After a few days he set out for al-Andalus to help
             defend Gibraltar from Alfonso XI of Castile, but the king had died of the plague and the threat had passed. He
-            turned the trip into a tour that ended in Granada, then returned through Marrakesh, almost empty after the plague.""",
+            turned the trip into a tour that ended in Granada, then returned through Marrakesh, almost a ghost town after
+            the plague and the move of the capital to Fez.""",
             date=when(1349, end=(1351,)), camera={"center": [3.0, 36.0], "zoom": 4.2},
             entities=[ent(*MARINID, role="his sultan's realm", show=True)])
-    leg([MECCA, (33.5, 27.5), CAIRO, ALEX], [ALEX, (18.0, 36.0), SARDINIA, (3.0, 36.5), FEZ, TANGIER], [TANGIER, GIBRALTAR, GRANADA],
+    leg([MECCA, (33.5, 27.5), CAIRO, ALEX], [ALEX, (18.0, 36.0), (12.0, 36.9), SARDINIA, (9.0, 38.8), (3.0, 36.5), FEZ, TANGIER],
+        [TANGIER, GIBRALTAR, GRANADA],
         [GRANADA, (-5.5, 34.5), MARRAKESH], move="explore")
     on("fez", "granada")
 
@@ -342,11 +371,12 @@ def build() -> dict:
     st.note(MALI_CAPITAL, "Mali's capital (site uncertain)", "label")
 
     # 18
-    st.step("last-return", "The summons home to Fez", "September 1353 – early 1354",
-            """From Gao he travelled with a large caravan to the oasis of Takedda. There a message arrived from the sultan of
-            Morocco ordering him home. He left for Sijilmasa in September 1353 with a caravan that carried 600 women
-            slaves, and arrived back in Morocco early in 1354. His journeys had covered about 117,000 km. He soon dictated
-            the Rihla in Fez, and his route is among the earliest records of Islam's spread into West Africa.""",
+    st.step("last-return", "The summons home", "September 1353 – early 1354",
+            """From Gao he set off with a large caravan for the oasis of Takedda. On the way across the desert a message
+            reached him from the sultan of Morocco ordering him home. He left for Sijilmasa in September 1353 with a caravan
+            that carried 600 women slaves, and arrived back in Morocco early in 1354. His journeys had covered about
+            117,000 km. At the suggestion of the Marinid ruler Abu Inan Faris he dictated his account to the scholar Ibn
+            Juzayy. His itinerary gives scholars a glimpse of when Islam first began to spread into the heart of West Africa.""",
             date=when(1353, 9, end=(1354, 3)), camera={"center": [0.0, 24.0], "zoom": 4.3},
             entities=[ent(*MARINID, role="his sultan ordered him home", show=True)])
     leg([GAO, TAKEDDA, (5.5, 23.3), SIJILMASA, FEZ], move="march")
@@ -360,18 +390,26 @@ def build() -> dict:
         title="Ibn Battuta's travels, 1325–1354", date_label="1325–1354", year=1325,
         period={"start": {"year": 1325, "month": 6}, "end": {"year": 1354, "month": 3}},
         camera={"center": [50.0, 28.0], "zoom": 2.2},
-        intro="""In June 1325 a twenty-one-year-old legal scholar left Tangier to make the pilgrimage to Mecca. He came home
-        nearly thirty years later, having seen much of the Islamic world and beyond: North Africa, Egypt and Syria, Iraq
-        and Iran, Arabia, the Somali and Swahili coasts, Anatolia, the Golden Horde, Central Asia, Delhi, the Maldives,
-        Bengal, Sumatra and China, and then the Sahara and the Mali Empire. About 117,000 km in all, more than Marco Polo or
-        Zheng He. His account, the Rihla, was dictated in Fez after his return, and is a main source for many of these
-        places, though its chronology is often uncertain.""",
-        outcome="The Rihla, dictated in Fez, survives as a unique first-hand record of the 14th-century world from Mali to China.",
-        uncertainty="""Every route line and sea lane is reconstructed between the stops the Rihla names; it gives no roads or
-        sailing tracks. The years 1328 to 1333 are disputed: Mecca, Yemen, East Africa and Anatolia appear as 1328-30 or
-        1330-33 in different readings, and Constantinople as 1332 or 1334. His Anatolian itinerary is garbled and mapped
-        as a compromise. Sarai, Majar, Pasai, Taghaza, Tasarahla, Takedda, the Mali capital and the Indus crossing are
-        placed approximately. Tawalisi and Urduja's land are unplaced, and some scholars doubt his visit to northern China.""",
+        intro="""In June 1325 a twenty-one-year-old from a family of Islamic legal scholars left Tangier to make the
+        pilgrimage to Mecca. Between then and 1354 he travelled through much of the Islamic world and beyond: North Africa, Egypt and Syria, Iraq and Iran, Arabia, the Somali and Swahili coasts, Anatolia, the Golden
+        Horde, Central Asia, Delhi, the Maldives, Bengal, Sumatra and China, and then al-Andalus, the Sahara and the Mali
+        Empire. About 117,000 km in all, more than Marco Polo or Zheng He. His account, the Rihla, dictated after his
+        return, is the only source for his journeys; its chronology is often uncertain, and modern scholars do not
+        believe he visited every place it describes.""",
+        outcome="""The Rihla, dictated to Ibn Juzayy and completed in 1355, is the only source for his journeys. Even if not
+        all of it rests on what he saw himself, it is an important account of much of the 14th-century world.""",
+        uncertainty="""The routes between the stops the Rihla names are reconstructed. Its chronology for 1327 to 1333 is
+        disputed: the Rihla has him in Mecca from September 1327 to autumn 1330, but commentators suggest he may have left
+        after the hajj of 1328, and the dates that follow come in pairs: Aden around the beginning of 1329 or 1331, the
+        next hajj 1330 or 1332, Ramadan at Eğirdir June 1331 or May 1333, Constantinople late 1332 or 1334. He dates his
+        Kilwa visit to 1330, though his arrival at Mogadishu, earlier on that voyage, is given as 1332. Modern scholars do
+        not believe he visited every place he describes: they consider his trip up the Volga to Bolghar very unlikely,
+        have serious doubts about his tour of Anatolia, whose order of towns is confused, and some question whether he
+        visited China at all, since parts of his description may be copied from other writers. The temple the Yuan embassy of 1341 asked to rebuild
+        is described both as a Himalayan Buddhist temple popular with Chinese pilgrims and as a sacked temple at Sambhal. The sites of Sarai, Majar,
+        Pasai, Taghaza, Tasarahla, Takedda, the Mali capital and the Indus crossing are approximate. Sunur Kawan, his port
+        of departure for Sumatra, is not located, and where Kaylukari and Tawalisi lay is disputed; Henry Yule and William Henry Scott consider both Tawalisi and
+        Urduja fictitious.""",
         legend=[{"swatch": "#b45309", "label": "Route (reconstructed)", "style": "line"},
                 {"swatch": "#1d4ed8", "label": "Places he stayed", "style": "dot"}],
         sources=[{"title": "Ibn Battuta — Wikipedia", "url": "https://en.wikipedia.org/wiki/Ibn_Battuta", "kind": "web"}],

@@ -24,9 +24,9 @@
   ],
   "zoom": 2.2
  },
- "intro": "Coffee as a drink has a short documented history. The wild plant came from the southeastern Ethiopian highlands, but the first firm reports of drinking come from Sufi circles in 15th-century Yemen, which then supplied most of the world's coffee until the end of the 17th century. From Mocha it moved up the Red Sea to Mecca and Cairo, into the coffeehouses of Istanbul, through Venice into Europe, and onward in the hands of Dutch and French planters to Java, Ceylon, Martinique and Saint-Domingue, then Brazil. The story follows that spread and stops where Brazil overtakes the rest, before Central America and the nineteenth-century mass market.",
+ "intro": "Coffee as a drink appears to be a relatively recent development. There are some indications that its use spread from the 14th century among Islamized groups in southeastern Ethiopia, but the earliest reports of drinking come from Sufi circles in mid-15th-century Yemen, which supplied most of the world's coffee until the end of the 17th century. From Yemen it moved up the Red Sea to Jeddah and Cairo, into the coffeehouses of Istanbul, through Venice into Europe, and onward in the hands of Dutch and French planters to Java, Ceylon, Martinique and Saint-Domingue, and then to Brazil. The story follows that spread and stops where Brazil overtakes the rest, before Central America and the nineteenth-century mass market.",
  "outcome": "In four centuries coffee left a single corner of the Red Sea and became a plantation crop across three continents; by 1852 Brazil led the world.",
- "uncertainty": "No source places the plant's first drinking before the 15th century, and the origin tales (Kaldi, Sheikh Omar, the angel Gabriel) are legend. The accounts of who carried it to Yemen conflict. The Istanbul coffeehouse is dated 1555 (Tahtakale) and also 1475 in the same article. The Atlantic crossing to Martinique is generic. Every route (Red Sea, Jeddah to Cairo, Cairo to Istanbul, Istanbul to Venice, Batavia to Amsterdam) and every shaded spread area is reconstructed from named places, not traced. No Pacific leg is drawn. The Vienna capture story is told as tradition.",
+ "uncertainty": "There is no confirmed evidence, historical or archaeological, of coffee being drunk before the 15th century, and the origin tales (Kaldi, Sheikh Omar, the angel Gabriel) lack evidence. The accounts of who carried coffee to Yemen conflict. Istanbul's first coffeehouse is dated to 1555, in Tahtakale, and also to 1475, opened by traders from Damascus and Aleppo. Pope Clement VIII's approval of coffee in 1600 is given as fact in one account; another calls it a legend, says 1600 is the year often cited, and that it is not clear whether the story is true. Coffee growing in Saint-Domingue is dated from 1734, and Martinique, planted in the 1720s, is called the first coffee-growing area in the Western Hemisphere; another account, though, lists coffee among the plantation crops of the French colonisation of Hispaniola from 1665. Saint-Domingue's share is given as half the world's coffee by 1788, as about 60 percent of the coffee consumed in Europe in the 1780s, and as half of all the sugar and coffee consumed in Europe and the Americas by 1789. The Atlantic crossing to Martinique is generic. Every route (Red Sea, Jeddah to Cairo, Cairo to Istanbul, Istanbul to Venice, Batavia to Amsterdam, Martinique to Saint-Domingue) and every spread area is reconstructed from named places, not traced.",
  "legend": [
   {
    "swatch": "#92400e",
@@ -43,6 +43,71 @@
   {
    "title": "Coffee — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Coffee",
+   "kind": "web"
+  },
+  {
+   "title": "Adal Sultanate — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Adal_Sultanate",
+   "kind": "web"
+  },
+  {
+   "title": "Zeila — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zeila",
+   "kind": "web"
+  },
+  {
+   "title": "Rasulid dynasty — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Rasulid_dynasty",
+   "kind": "web"
+  },
+  {
+   "title": "Cairo — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Cairo",
+   "kind": "web"
+  },
+  {
+   "title": "Ottoman Empire — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ottoman_Empire",
+   "kind": "web"
+  },
+  {
+   "title": "Pope Clement VIII — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pope_Clement_VIII",
+   "kind": "web"
+  },
+  {
+   "title": "Charles II of England — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Charles_II_of_England",
+   "kind": "web"
+  },
+  {
+   "title": "London — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/London",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Vienna — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Vienna",
+   "kind": "web"
+  },
+  {
+   "title": "Java — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Java",
+   "kind": "web"
+  },
+  {
+   "title": "Dutch East India Company — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dutch_East_India_Company",
+   "kind": "web"
+  },
+  {
+   "title": "Martinique — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Martinique",
+   "kind": "web"
+  },
+  {
+   "title": "Saint-Domingue — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Saint-Domingue",
    "kind": "web"
   }
  ],
@@ -76,7 +141,7 @@
    "id": "dhow",
    "side": "ar",
    "kind": "merchant_ship",
-   "label": "Coffee dhow"
+   "label": "Red Sea coffee ship"
   },
   {
    "id": "caravan1",
@@ -94,7 +159,7 @@
    "id": "galley",
    "side": "eu",
    "kind": "merchant_ship",
-   "label": "Venetian trade ship"
+   "label": "Trade ship to Venice"
   },
   {
    "id": "voc-ship",
@@ -180,17 +245,17 @@
    }
   },
   {
-   "id": "mecca",
-   "kind": "city",
-   "label": "Mecca",
+   "id": "jeddah",
+   "kind": "port",
+   "label": "Jeddah",
    "at": [
-    39.827,
-    21.421
+    39.17,
+    21.54
    ],
    "active": false,
    "entity": {
-    "name": "Mecca",
-    "wikidata": "Q5806"
+    "name": "Jeddah",
+    "wikidata": "Q374365"
    }
   },
   {
@@ -301,8 +366,8 @@
    ],
    "active": false,
    "entity": {
-    "name": "Jakarta",
-    "wikidata": "Q3630"
+    "name": "Batavia",
+    "wikidata": "Q1199713"
    }
   },
   {
@@ -317,19 +382,6 @@
    "entity": {
     "name": "Martinique",
     "wikidata": "Q17054"
-   }
-  },
-  {
-   "id": "paramaribo",
-   "kind": "port",
-   "label": "Paramaribo",
-   "at": [
-    -55.166,
-    5.824
-   ],
-   "active": false,
-   "entity": {
-    "name": "Paramaribo"
    }
   },
   {
@@ -434,96 +486,92 @@
      38.0
     ],
     [
-     -12.3694,
-     37.2136
+     -12.8538,
+     37.4573
     ],
     [
-     -12.7312,
-     36.4261
+     -13.6952,
+     36.9086
     ],
     [
-     -13.0857,
-     35.6376
+     -14.5245,
+     36.354
     ],
     [
-     -13.4333,
-     34.848
+     -15.342,
+     35.7937
     ],
     [
-     -13.7743,
-     34.0574
+     -16.148,
+     35.228
     ],
     [
-     -14.109,
-     33.266
+     -16.9429,
+     34.657
     ],
     [
-     -14.4377,
-     32.4736
+     -17.7267,
+     34.081
     ],
     [
-     -14.7606,
-     31.6804
+     -18.5,
+     33.5
     ],
     [
-     -15.078,
-     30.8864
+     -18.707,
+     32.7006
     ],
     [
-     -15.3903,
-     30.0917
+     -18.9104,
+     31.9009
     ],
     [
-     -15.6975,
-     29.2962
+     -19.1102,
+     31.1009
     ],
     [
-     -16.0,
-     28.5
+     -19.3067,
+     30.3006
     ],
     [
-     -16.7885,
-     27.9804
+     -19.5,
+     29.5
     ],
     [
-     -17.5695,
-     27.4563
+     -20.0832,
+     28.7599
     ],
     [
-     -18.343,
-     26.9279
+     -20.6582,
+     28.0173
     ],
     [
-     -19.1092,
-     26.3954
+     -21.2252,
+     27.2724
     ],
     [
-     -19.8684,
-     25.8588
+     -21.7847,
+     26.5252
     ],
     [
-     -20.6208,
-     25.3183
+     -22.337,
+     25.7758
     ],
     [
-     -21.3664,
-     24.774
+     -22.8823,
+     25.0244
     ],
     [
-     -22.1055,
-     24.226
+     -23.421,
+     24.271
     ],
     [
-     -22.8382,
-     23.6745
+     -23.9533,
+     23.5158
     ],
     [
-     -23.5647,
-     23.1196
-    ],
-    [
-     -24.2853,
-     22.5614
+     -24.4796,
+     22.7587
     ],
     [
      -25.0,
@@ -732,44 +780,52 @@
      17.0
     ],
     [
-     -65.8303,
-     17.3368
+     -65.8309,
+     17.2701
     ],
     [
-     -66.6636,
-     17.6702
+     -66.6642,
+     17.5368
     ],
     [
      -67.5,
-     18.0
+     17.8
     ],
     [
-     -68.1662,
+     -68.1657,
+     17.9356
+    ],
+    [
+     -68.8323,
      18.069
-    ],
-    [
-     -68.8328,
-     18.1356
     ],
     [
      -69.5,
      18.2
     ],
     [
-     -70.2502,
-     18.1515
+     -70.0006,
+     18.0006
     ],
     [
-     -71.0,
+     -70.5,
+     17.8
+    ],
+    [
+     -71.001,
+     17.4506
+    ],
+    [
+     -71.5,
+     17.1
+    ],
+    [
+     -71.9986,
+     17.6006
+    ],
+    [
+     -72.5,
      18.1
-    ],
-    [
-     -71.6992,
-     18.3013
-    ],
-    [
-     -72.4,
-     18.5
     ]
    ],
    "active": false,
@@ -1030,148 +1086,152 @@
      -30.0
     ],
     [
-     54.0396,
-     -30.2472
+     54.0448,
+     -30.2722
     ],
     [
-     53.0744,
-     -30.4875
+     53.0844,
+     -30.5375
     ],
     [
-     52.1045,
-     -30.7205
+     52.1188,
+     -30.7956
     ],
     [
-     51.13,
-     -30.9463
+     51.1481,
+     -31.0466
     ],
     [
-     50.1509,
-     -31.1648
+     50.1723,
+     -31.2903
     ],
     [
-     49.1674,
-     -31.3758
+     49.1915,
+     -31.5265
     ],
     [
-     48.1796,
-     -31.5793
+     48.2058,
+     -31.7553
     ],
     [
-     47.1875,
-     -31.7752
+     47.2154,
+     -31.9764
     ],
     [
-     46.1912,
-     -31.9633
+     46.2202,
+     -32.1898
     ],
     [
-     45.191,
-     -32.1437
+     45.2205,
+     -32.3953
     ],
     [
-     44.1869,
-     -32.3161
+     44.2162,
+     -32.5929
     ],
     [
-     43.1791,
-     -32.4806
+     43.2076,
+     -32.7825
     ],
     [
-     42.1676,
-     -32.637
+     42.1948,
+     -32.964
     ],
     [
-     41.1527,
-     -32.7852
+     41.178,
+     -33.1373
     ],
     [
-     40.1345,
-     -32.9253
+     40.1572,
+     -33.3023
     ],
     [
-     39.1132,
-     -33.057
+     39.1326,
+     -33.4589
     ],
     [
-     38.0889,
-     -33.1804
+     38.1044,
+     -33.607
     ],
     [
-     37.0618,
-     -33.2954
+     37.0728,
+     -33.7467
     ],
     [
-     36.0321,
-     -33.402
+     36.0379,
+     -33.8777
     ],
     [
      35.0,
-     -33.5
+     -34.0
     ],
     [
-     33.9805,
-     -33.618
+     34.0115,
+     -34.1435
     ],
     [
-     32.9582,
-     -33.7275
+     33.0197,
+     -34.279
     ],
     [
-     31.9335,
-     -33.8286
+     32.0248,
+     -34.4065
     ],
     [
-     30.9064,
-     -33.9213
+     31.027,
+     -34.5259
     ],
     [
-     29.8773,
-     -34.0054
+     30.0264,
+     -34.6372
     ],
     [
-     28.8461,
-     -34.0809
+     29.0232,
+     -34.7403
     ],
     [
-     27.8133,
-     -34.1477
+     28.0176,
+     -34.8352
     ],
     [
-     26.7789,
-     -34.2059
+     27.0098,
+     -34.9218
     ],
     [
-     25.7431,
-     -34.2555
+     26.0,
+     -35.0
     ],
     [
-     24.7063,
-     -34.2962
+     25.0044,
+     -35.0872
     ],
     [
-     23.6686,
-     -34.3283
+     24.0068,
+     -35.1662
     ],
     [
-     22.6302,
-     -34.3516
+     23.0074,
+     -35.237
     ],
     [
-     21.5913,
-     -34.3661
+     22.0063,
+     -35.2996
     ],
     [
-     20.5522,
-     -34.3719
+     21.0038,
+     -35.354
     ],
     [
-     19.513,
-     -34.3688
+     20.0,
+     -35.4
     ],
     [
-     18.474,
-     -34.357
+     19.1458,
+     -35.003
+    ],
+    [
+     18.3,
+     -34.6
     ]
    ],
    "active": false,
@@ -1181,7 +1241,7 @@
    "id": "origin",
    "kind": "region",
    "region_kind": "spread",
-   "label": "Ethiopian highlands, wild coffee",
+   "label": "Southeastern Ethiopia, early coffee use",
    "area": [
     [
      43.0124,
@@ -1232,7 +1292,7 @@
    "id": "yemen-area",
    "kind": "region",
    "region_kind": "spread",
-   "label": "Yemen's coffee terraces",
+   "label": "Coffee drinking in Yemen",
    "area": [
     [
      43.6186,
@@ -1644,14 +1704,14 @@
  "steps": [
   {
    "id": "ethiopia",
-   "title": "Wild coffee in the Ethiopian highlands",
+   "title": "Wild coffee in southeastern Ethiopia",
    "time": "From the 14th century",
-   "narrative": "Coffee grew wild before anyone is known to have brewed it. The sources point to the highlands of southeastern Ethiopia, where certain Islamized communities seem to have used the plant from the 14th century, although direct evidence is scarce. Later tales of a goatherd called Kaldi, or of a sheikh exiled from Mocha, first appear in print centuries afterwards and are legend. The Adal Sultanate, with Harar and the port of Zeila on its side of the Red Sea, kept commercial and cultural ties with the Rasulid sultanate across the water, and that link is the likeliest door through which the plant passed.",
+   "narrative": "Coffee seems to have been collected from wild plants at first. There are some indications that its use spread from the 14th century among certain Islamized groups in southeastern Ethiopia, although direct evidence of early consumption is scarce. A tale of a goatherd, later named Kaldi, does not appear before 1671, and the story of a Sheikh Omar exiled from Mocha is likewise a legend without evidence. The Adal Sultanate, whose cities included Harar and the port of Zeila on the Gulf of Aden, kept commercial and cultural ties with the Rasulid sultanate of Yemen across the water, and the use of coffee is believed to have spread across the Red Sea to the Rasulids.",
    "notes": [
     {
      "at": [
-      38.5,
-      9.0
+      41.3,
+      8.3
      ],
      "text": "Wild coffee, scarce early evidence",
      "kind": "label"
@@ -1676,11 +1736,6 @@
      "wikidata": "Q2365048",
      "role": "trading partner of Yemen",
      "show": true
-    },
-    {
-     "name": "Ethiopia",
-     "wikidata": "Q115",
-     "role": "homeland of the wild plant"
     }
    ],
    "features": {
@@ -1695,52 +1750,44 @@
      "state": "new",
      "area": [
       [
-       38.2454,
-       6.5189
+       43.9961,
+       11.1844
       ],
       [
-       37.8337,
-       6.4864
+       41.3362,
+       6.5762
       ],
       [
-       37.518,
-       6.7507
+       41.0405,
+       6.4619
       ],
       [
-       37.4807,
-       7.1591
+       40.6436,
+       6.5927
       ],
       [
-       37.6558,
-       7.4173
+       40.0123,
+       7.7597
       ],
       [
-       43.1319,
-       11.7765
+       39.983,
+       8.1706
       ],
       [
-       43.4377,
-       11.8922
+       43.061,
+       11.7106
       ],
       [
-       43.8453,
-       11.7526
+       43.3318,
+       11.8752
       ],
       [
-       44.0102,
-       11.4755
+       43.6504,
+       11.8652
       ],
       [
-       43.9853,
-       11.1556
-      ],
-      [
-       42.5107,
-       8.9268
-      ],
-      [
-       40.2893,
-       7.5429
+       43.9667,
+       11.5947
       ]
      ]
     }
@@ -1750,7 +1797,7 @@
    "id": "yemen",
    "title": "The Sufis of Yemen",
    "time": "Mid-15th century",
-   "narrative": "By the late 15th century coffee drinking was well established among Sufi communities in Yemen, who used it to stay awake through night rituals; the brewing of roasted seeds recalls the accounts of Ahmed al-Ghaffar in the 1450s. Consumption first shows up in Aden, Mocha and Zabid under the Rasulid sultanate. Accounts differ on who brought it over: one credits Muhammad ibn Sa'd al-Dhabhani, who is said to have carried it to Aden from the Somali coast, another a Shadhili Sufi, Ali ben Omar. A dhow carrying coffee from Zeila to Al-Shihr is recorded in 1542.",
+   "narrative": "By the late 15th century coffee drinking was well established among Sufi communities in Yemen, who used it to stay awake for their religious rituals. The accounts of Ahmed al-Ghaffar, from the middle of the century, place in Yemen the first roasting and brewing of coffee seeds in a way similar to today's. Consumption first appears in Aden, Mocha and Zabid. The Rasulid dynasty ruled Yemen until 1454, when the Tahirids took over. Accounts differ on how coffee reached Yemen: it may have come from Ethiopia by the Red Sea trade; one account credits Muhammad ibn Sa'd al-Dhabhani with bringing it to Aden from the Somali coast, while others say Ali ben Omar of the Shadhili Sufi order first introduced it to Arabia. Later, in 1542, a Portuguese crew met a ship from Zeila carrying clarified butter and coffee to Al-Shihr in Yemen.",
    "positions": {
     "dhow": {
      "at": [
@@ -1797,18 +1844,13 @@
     {
      "name": "Rasulid dynasty",
      "wikidata": "Q2132267",
-     "role": "rulers of Yemen",
+     "role": "ruled Yemen until 1454",
      "show": true
     },
     {
      "name": "Sufism",
      "wikidata": "Q9603",
      "role": "first drinkers"
-    },
-    {
-     "name": "Yemen",
-     "wikidata": "Q805",
-     "role": "first coffee country"
     }
    ],
    "features": {
@@ -1908,9 +1950,9 @@
   },
   {
    "id": "hejaz-cairo",
-   "title": "Mecca, Cairo and the lawyers",
+   "title": "Cairo and the coffee debate",
    "time": "Early 16th century",
-   "narrative": "Coffee left Arabia's south by way of the Red Sea. Al-Jaziri, writing in 1587, says Sufi devotees introduced it to Cairo at the start of the 16th century, and by then it was reaching the rest of the Middle East and North Africa. Its legality was argued through the early century, variously permitted and prohibited, and was settled in favour of drinking by the 1550s. In Yemen a mountain-terrace farming economy was growing up behind Mocha, with trade lanes to Jeddah and Cairo. The drawn line is a plausible lane, not a documented one.",
+   "narrative": "Al-Jaziri, writing in 1587, says Sufi devotees introduced coffee to Cairo at the start of the 16th century, and by the 16th century it had reached the rest of the Middle East and North Africa. Its permissibility was debated in the Islamic world through the early part of the century, the drink being variously permitted and prohibited until it was accepted by the 1550s. Cairo passed Yemeni coffee on, mainly to Anatolia, North Africa and the Balkans. Later in the century Yemen built a booming coffee economy: farmers grew it on mountain terraces above the Tihamah plain, and trade routes linked its ports to Jeddah and Cairo.",
    "positions": {
     "dhow": {
      "at": [
@@ -1958,16 +2000,32 @@
        21.54
       ],
       [
-       36.5,
-       25.5
+       39.5,
+       22.6
       ],
       [
-       34.0,
-       28.0
+       38.8,
+       24.2
+      ],
+      [
+       37.3,
+       26.0
+      ],
+      [
+       36.3,
+       27.6
+      ],
+      [
+       35.15,
+       29.65
+      ],
+      [
+       33.8,
+       29.9
       ],
       [
        32.6,
-       29.9
+       30.0
       ],
       [
        31.236,
@@ -1992,9 +2050,9 @@
    },
    "entities": [
     {
-     "name": "Mecca",
-     "wikidata": "Q5806",
-     "role": "early coffee city"
+     "name": "Jeddah",
+     "wikidata": "Q374365",
+     "role": "port on Yemen's coffee trade"
     },
     {
      "name": "Cairo",
@@ -2142,136 +2200,160 @@
        21.54
       ],
       [
-       38.9701,
-       21.8462
+       39.252,
+       21.8051
       ],
       [
-       38.7694,
-       22.1521
+       39.3344,
+       22.0701
       ],
       [
-       38.5678,
-       22.4578
+       39.417,
+       22.3351
       ],
       [
-       38.3653,
-       22.7632
+       39.5,
+       22.6
       ],
       [
-       38.1619,
-       23.0684
+       39.3613,
+       22.9202
       ],
       [
-       37.9576,
-       23.3733
+       39.222,
+       23.2404
       ],
       [
-       37.7523,
-       23.678
+       39.082,
+       23.5604
       ],
       [
-       37.5461,
-       23.9824
+       38.9414,
+       23.8803
       ],
       [
-       37.3389,
-       24.2865
+       38.8,
+       24.2
       ],
       [
-       37.1307,
-       24.5903
+       38.5884,
+       24.4581
       ],
       [
-       36.9215,
-       24.8938
+       38.3759,
+       24.7158
       ],
       [
-       36.7113,
-       25.1971
+       38.1625,
+       24.9733
       ],
       [
-       36.5,
-       25.5
+       37.9483,
+       25.2304
       ],
       [
-       36.2549,
-       25.7519
+       37.7331,
+       25.4873
       ],
       [
-       36.0087,
-       26.0035
+       37.517,
+       25.7438
       ],
       [
-       35.7614,
-       26.2546
+       37.3,
+       26.0
       ],
       [
-       35.5131,
-       26.5052
+       37.1353,
+       26.2671
       ],
       [
-       35.2637,
-       26.7555
+       36.9698,
+       26.5341
       ],
       [
-       35.0133,
-       27.0053
+       36.8035,
+       26.8009
       ],
       [
-       34.7617,
-       27.2547
+       36.6365,
+       27.0675
       ],
       [
-       34.5089,
-       27.5036
+       36.4686,
+       27.3338
       ],
       [
-       34.255,
-       27.752
+       36.3,
+       27.6
       ],
       [
-       34.0,
-       28.0
+       36.1384,
+       27.8934
       ],
       [
-       33.8031,
-       28.2723
+       35.976,
+       28.1867
       ],
       [
-       33.6052,
-       28.5443
+       35.8126,
+       28.4798
       ],
       [
-       33.4063,
-       28.8161
+       35.6484,
+       28.7726
       ],
       [
-       33.2063,
-       29.0875
+       35.4832,
+       29.0653
       ],
       [
-       33.0053,
-       29.3586
+       35.3171,
+       29.3577
       ],
       [
-       32.8032,
-       29.6295
+       35.15,
+       29.65
       ],
       [
-       32.6,
+       34.8131,
+       29.7138
+      ],
+      [
+       34.4758,
+       29.7767
+      ],
+      [
+       34.1381,
+       29.8388
+      ],
+      [
+       33.8,
        29.9
       ],
       [
-       32.2594,
-       29.9373
+       33.4003,
+       29.9345
       ],
       [
-       31.9185,
-       29.9738
+       33.0003,
+       29.9679
       ],
       [
-       31.5774,
-       30.0093
+       32.6,
+       30.0
+      ],
+      [
+       32.2591,
+       30.0123
+      ],
+      [
+       31.9182,
+       30.0238
+      ],
+      [
+       31.5771,
+       30.0343
       ],
       [
        31.236,
@@ -2279,7 +2361,7 @@
       ]
      ]
     },
-    "mecca": {
+    "jeddah": {
      "active": true
     },
     "cairo": {
@@ -2341,7 +2423,7 @@
    "id": "istanbul",
    "title": "The first coffeehouses of Istanbul",
    "time": "1555",
-   "narrative": "In the Ottoman capital the first coffeehouse opened in 1555 in Tahtakale, west of the Bosporus, which probably makes it the first on European soil. The article also mentions an earlier opening in 1475 by traders from Damascus and Aleppo; the two dates disagree. Whichever is right, coffeehouses spread through Ottoman cities and became meeting places, while jurists who had argued about the drink came to accept it by the 1550s. From here the trade onward to Venice was short.",
+   "narrative": "The first coffeehouse in the Ottoman Empire opened in 1555 in Tahtakale, Istanbul; since Tahtakale lies west of the Bosporus, it was likely the first coffeehouse in Europe. Another account dates the first coffeehouse in Constantinople to 1475, opened by traders arriving from Damascus and Aleppo. Coffeehouses appeared in cities and towns across the empire, and Cairo grew into a major centre of the coffee trade. Thriving trade carried coffee, among many other goods, from the Ottoman Empire on to Venice.",
    "positions": {
     "dhow": {
      "state": "hidden"
@@ -2366,6 +2448,18 @@
        30.044
       ],
       [
+       32.3,
+       30.6
+      ],
+      [
+       33.8,
+       31.0
+      ],
+      [
+       34.6,
+       31.4
+      ],
+      [
        35.5,
        32.5
       ],
@@ -2378,8 +2472,32 @@
        36.2
       ],
       [
+       36.4,
+       36.95
+      ],
+      [
+       35.3,
+       37.0
+      ],
+      [
        32.5,
        37.9
+      ],
+      [
+       30.5,
+       39.8
+      ],
+      [
+       30.0,
+       40.8
+      ],
+      [
+       29.45,
+       40.98
+      ],
+      [
+       29.03,
+       41.03
       ],
       [
        28.976,
@@ -2403,7 +2521,7 @@
     {
      "name": "Ottoman Empire",
      "wikidata": "Q12560",
-     "role": "spread the drink",
+     "role": "coffeehouses across the empire",
      "show": true
     },
     {
@@ -2552,188 +2670,216 @@
        21.54
       ],
       [
-       38.9701,
-       21.8462
+       39.252,
+       21.8051
       ],
       [
-       38.7694,
-       22.1521
+       39.3344,
+       22.0701
       ],
       [
-       38.5678,
-       22.4578
+       39.417,
+       22.3351
       ],
       [
-       38.3653,
-       22.7632
+       39.5,
+       22.6
       ],
       [
-       38.1619,
-       23.0684
+       39.3613,
+       22.9202
       ],
       [
-       37.9576,
-       23.3733
+       39.222,
+       23.2404
       ],
       [
-       37.7523,
-       23.678
+       39.082,
+       23.5604
       ],
       [
-       37.5461,
-       23.9824
+       38.9414,
+       23.8803
       ],
       [
-       37.3389,
-       24.2865
+       38.8,
+       24.2
       ],
       [
-       37.1307,
-       24.5903
+       38.5884,
+       24.4581
       ],
       [
-       36.9215,
-       24.8938
+       38.3759,
+       24.7158
       ],
       [
-       36.7113,
-       25.1971
+       38.1625,
+       24.9733
       ],
       [
-       36.5,
-       25.5
+       37.9483,
+       25.2304
       ],
       [
-       36.2549,
-       25.7519
+       37.7331,
+       25.4873
       ],
       [
-       36.0087,
-       26.0035
+       37.517,
+       25.7438
       ],
       [
-       35.7614,
-       26.2546
+       37.3,
+       26.0
       ],
       [
-       35.5131,
-       26.5052
+       37.1353,
+       26.2671
       ],
       [
-       35.2637,
-       26.7555
+       36.9698,
+       26.5341
       ],
       [
-       35.0133,
-       27.0053
+       36.8035,
+       26.8009
       ],
       [
-       34.7617,
-       27.2547
+       36.6365,
+       27.0675
       ],
       [
-       34.5089,
-       27.5036
+       36.4686,
+       27.3338
       ],
       [
-       34.255,
-       27.752
+       36.3,
+       27.6
       ],
       [
-       34.0,
-       28.0
+       36.1384,
+       27.8934
       ],
       [
-       33.8031,
-       28.2723
+       35.976,
+       28.1867
       ],
       [
-       33.6052,
-       28.5443
+       35.8126,
+       28.4798
       ],
       [
-       33.4063,
-       28.8161
+       35.6484,
+       28.7726
       ],
       [
-       33.2063,
-       29.0875
+       35.4832,
+       29.0653
       ],
       [
-       33.0053,
-       29.3586
+       35.3171,
+       29.3577
       ],
       [
-       32.8032,
-       29.6295
+       35.15,
+       29.65
       ],
       [
-       32.6,
+       34.8131,
+       29.7138
+      ],
+      [
+       34.4758,
+       29.7767
+      ],
+      [
+       34.1381,
+       29.8388
+      ],
+      [
+       33.8,
        29.9
       ],
       [
-       32.2594,
-       29.9373
+       33.4003,
+       29.9345
       ],
       [
-       31.9185,
-       29.9738
+       33.0003,
+       29.9679
       ],
       [
-       31.5774,
-       30.0093
+       32.6,
+       30.0
+      ],
+      [
+       32.2591,
+       30.0123
+      ],
+      [
+       31.9182,
+       30.0238
+      ],
+      [
+       31.5771,
+       30.0343
       ],
       [
        31.236,
        30.044
       ],
       [
-       31.5562,
-       30.2378
+       31.5893,
+       30.2303
       ],
       [
-       31.8777,
-       30.4309
+       31.944,
+       30.4156
       ],
       [
-       32.2004,
-       30.6231
+       32.3,
+       30.6
       ],
       [
-       32.5245,
-       30.8145
+       32.6738,
+       30.7016
       ],
       [
-       32.8498,
-       31.0052
+       33.0484,
+       30.8022
       ],
       [
-       33.1764,
-       31.195
+       33.4238,
+       30.9016
       ],
       [
-       33.5044,
-       31.384
+       33.8,
+       31.0
       ],
       [
-       33.8336,
-       31.5721
+       34.0659,
+       31.1339
       ],
       [
-       34.1642,
-       31.7595
+       34.3326,
+       31.2672
       ],
       [
-       34.4961,
-       31.9459
+       34.6,
+       31.4
       ],
       [
-       34.8294,
-       32.1315
+       34.823,
+       31.6756
       ],
       [
-       35.164,
-       32.3162
+       35.0473,
+       31.9508
+      ],
+      [
+       35.273,
+       32.2256
       ],
       [
        35.5,
@@ -2788,96 +2934,108 @@
        36.2
       ],
       [
-       36.7796,
-       36.3485
+       36.9083,
+       36.4505
       ],
       [
-       36.3978,
-       36.4958
+       36.655,
+       36.7005
       ],
       [
-       36.0146,
-       36.6419
+       36.4,
+       36.95
       ],
       [
-       35.6299,
-       36.7868
+       36.0335,
+       36.9678
       ],
       [
-       35.2437,
-       36.9304
+       35.6668,
+       36.9845
       ],
       [
-       34.8561,
-       37.0728
+       35.3,
+       37.0
       ],
       [
-       34.4671,
-       37.2139
+       34.9041,
+       37.1326
       ],
       [
-       34.0765,
-       37.3537
+       34.5069,
+       37.2639
       ],
       [
-       33.6846,
-       37.4922
+       34.1083,
+       37.3938
       ],
       [
-       33.2912,
-       37.6295
+       33.7082,
+       37.5224
       ],
       [
-       32.8963,
-       37.7654
+       33.3069,
+       37.6496
+      ],
+      [
+       32.9041,
+       37.7755
       ],
       [
        32.5,
        37.9
       ],
       [
-       32.2181,
-       38.1628
+       32.2207,
+       38.1735
       ],
       [
-       31.9341,
-       38.4249
+       31.9394,
+       38.4463
       ],
       [
-       31.6481,
-       38.6863
+       31.6559,
+       38.7184
       ],
       [
-       31.36,
-       38.947
+       31.3703,
+       38.9899
       ],
       [
-       31.0697,
-       39.207
+       31.0824,
+       39.2607
       ],
       [
-       30.7773,
-       39.4663
+       30.7923,
+       39.5307
       ],
       [
-       30.4827,
-       39.7248
+       30.5,
+       39.8
       ],
       [
-       30.1859,
-       39.9826
+       30.335,
+       40.1336
       ],
       [
-       29.8869,
-       40.2396
+       30.1683,
+       40.4669
       ],
       [
-       29.5856,
-       40.4959
+       30.0,
+       40.8
       ],
       [
-       29.282,
-       40.7513
+       29.7254,
+       40.8903
+      ],
+      [
+       29.45,
+       40.98
+      ],
+      [
+       29.03,
+       41.03
       ],
       [
        28.976,
@@ -2944,7 +3102,7 @@
    "id": "venice",
    "title": "Venice and the Pope's blessing",
    "time": "1600–1647",
-   "narrative": "Venice, linked to the Ottoman world by busy trade, received coffee among its imports. Though some appealed to ban it as a Muslim drink, Pope Clement VIII is said to have declared it a Christian beverage in 1600, and the drink had spread across Italy by then. Europe's first coffeehouse outside the Ottoman Empire opened in Venice in 1647. The sea lane drawn from Istanbul through the Aegean and Adriatic is reconstructed.",
+   "narrative": "Venice, linked to the Ottoman world by thriving trade, received coffee among its imports. Despite appeals to ban the \"Muslim drink\", Pope Clement VIII is said to have declared it a Christian beverage in 1600, after which coffee became more widely accepted in Europe; it had spread to Italy by then. Europe's first coffeehouse outside the Ottoman Empire opened in Venice in 1647.",
    "positions": {
     "caravan2": {
      "state": "hidden"
@@ -2966,24 +3124,60 @@
        41.006
       ],
       [
-       26.4,
-       40.05
+       28.0,
+       40.8
+      ],
+      [
+       27.0,
+       40.5
+      ],
+      [
+       26.6,
+       40.33
+      ],
+      [
+       26.35,
+       40.1
+      ],
+      [
+       26.0,
+       39.9
       ],
       [
        24.5,
        38.0
       ],
       [
-       23.0,
-       36.3
+       24.15,
+       37.6
+      ],
+      [
+       23.4,
+       36.1
+      ],
+      [
+       22.4,
+       35.95
+      ],
+      [
+       21.4,
+       36.6
+      ],
+      [
+       20.3,
+       37.5
       ],
       [
        19.5,
        38.8
       ],
       [
-       18.6,
-       39.9
+       19.0,
+       40.2
+      ],
+      [
+       17.5,
+       41.6
       ],
       [
        15.5,
@@ -3018,12 +3212,12 @@
     {
      "name": "Venice",
      "wikidata": "Q641",
-     "role": "first coffeehouse outside the Ottomans"
+     "role": "first European coffeehouse outside the Ottoman Empire"
     },
     {
      "name": "Pope Clement VIII",
      "wikidata": "Q170395",
-     "role": "blessed the drink"
+     "role": "said to have approved the drink"
     }
    ],
    "features": {
@@ -3166,188 +3360,216 @@
        21.54
       ],
       [
-       38.9701,
-       21.8462
+       39.252,
+       21.8051
       ],
       [
-       38.7694,
-       22.1521
+       39.3344,
+       22.0701
       ],
       [
-       38.5678,
-       22.4578
+       39.417,
+       22.3351
       ],
       [
-       38.3653,
-       22.7632
+       39.5,
+       22.6
       ],
       [
-       38.1619,
-       23.0684
+       39.3613,
+       22.9202
       ],
       [
-       37.9576,
-       23.3733
+       39.222,
+       23.2404
       ],
       [
-       37.7523,
-       23.678
+       39.082,
+       23.5604
       ],
       [
-       37.5461,
-       23.9824
+       38.9414,
+       23.8803
       ],
       [
-       37.3389,
-       24.2865
+       38.8,
+       24.2
       ],
       [
-       37.1307,
-       24.5903
+       38.5884,
+       24.4581
       ],
       [
-       36.9215,
-       24.8938
+       38.3759,
+       24.7158
       ],
       [
-       36.7113,
-       25.1971
+       38.1625,
+       24.9733
       ],
       [
-       36.5,
-       25.5
+       37.9483,
+       25.2304
       ],
       [
-       36.2549,
-       25.7519
+       37.7331,
+       25.4873
       ],
       [
-       36.0087,
-       26.0035
+       37.517,
+       25.7438
       ],
       [
-       35.7614,
-       26.2546
+       37.3,
+       26.0
       ],
       [
-       35.5131,
-       26.5052
+       37.1353,
+       26.2671
       ],
       [
-       35.2637,
-       26.7555
+       36.9698,
+       26.5341
       ],
       [
-       35.0133,
-       27.0053
+       36.8035,
+       26.8009
       ],
       [
-       34.7617,
-       27.2547
+       36.6365,
+       27.0675
       ],
       [
-       34.5089,
-       27.5036
+       36.4686,
+       27.3338
       ],
       [
-       34.255,
-       27.752
+       36.3,
+       27.6
       ],
       [
-       34.0,
-       28.0
+       36.1384,
+       27.8934
       ],
       [
-       33.8031,
-       28.2723
+       35.976,
+       28.1867
       ],
       [
-       33.6052,
-       28.5443
+       35.8126,
+       28.4798
       ],
       [
-       33.4063,
-       28.8161
+       35.6484,
+       28.7726
       ],
       [
-       33.2063,
-       29.0875
+       35.4832,
+       29.0653
       ],
       [
-       33.0053,
-       29.3586
+       35.3171,
+       29.3577
       ],
       [
-       32.8032,
-       29.6295
+       35.15,
+       29.65
       ],
       [
-       32.6,
+       34.8131,
+       29.7138
+      ],
+      [
+       34.4758,
+       29.7767
+      ],
+      [
+       34.1381,
+       29.8388
+      ],
+      [
+       33.8,
        29.9
       ],
       [
-       32.2594,
-       29.9373
+       33.4003,
+       29.9345
       ],
       [
-       31.9185,
-       29.9738
+       33.0003,
+       29.9679
       ],
       [
-       31.5774,
-       30.0093
+       32.6,
+       30.0
+      ],
+      [
+       32.2591,
+       30.0123
+      ],
+      [
+       31.9182,
+       30.0238
+      ],
+      [
+       31.5771,
+       30.0343
       ],
       [
        31.236,
        30.044
       ],
       [
-       31.5562,
-       30.2378
+       31.5893,
+       30.2303
       ],
       [
-       31.8777,
-       30.4309
+       31.944,
+       30.4156
       ],
       [
-       32.2004,
-       30.6231
+       32.3,
+       30.6
       ],
       [
-       32.5245,
-       30.8145
+       32.6738,
+       30.7016
       ],
       [
-       32.8498,
-       31.0052
+       33.0484,
+       30.8022
       ],
       [
-       33.1764,
-       31.195
+       33.4238,
+       30.9016
       ],
       [
-       33.5044,
-       31.384
+       33.8,
+       31.0
       ],
       [
-       33.8336,
-       31.5721
+       34.0659,
+       31.1339
       ],
       [
-       34.1642,
-       31.7595
+       34.3326,
+       31.2672
       ],
       [
-       34.4961,
-       31.9459
+       34.6,
+       31.4
       ],
       [
-       34.8294,
-       32.1315
+       34.823,
+       31.6756
       ],
       [
-       35.164,
-       32.3162
+       35.0473,
+       31.9508
+      ],
+      [
+       35.273,
+       32.2256
       ],
       [
        35.5,
@@ -3402,316 +3624,352 @@
        36.2
       ],
       [
-       36.7796,
-       36.3485
+       36.9083,
+       36.4505
       ],
       [
-       36.3978,
-       36.4958
+       36.655,
+       36.7005
       ],
       [
-       36.0146,
-       36.6419
+       36.4,
+       36.95
       ],
       [
-       35.6299,
-       36.7868
+       36.0335,
+       36.9678
       ],
       [
-       35.2437,
-       36.9304
+       35.6668,
+       36.9845
       ],
       [
-       34.8561,
-       37.0728
+       35.3,
+       37.0
       ],
       [
-       34.4671,
-       37.2139
+       34.9041,
+       37.1326
       ],
       [
-       34.0765,
-       37.3537
+       34.5069,
+       37.2639
       ],
       [
-       33.6846,
-       37.4922
+       34.1083,
+       37.3938
       ],
       [
-       33.2912,
-       37.6295
+       33.7082,
+       37.5224
       ],
       [
-       32.8963,
-       37.7654
+       33.3069,
+       37.6496
+      ],
+      [
+       32.9041,
+       37.7755
       ],
       [
        32.5,
        37.9
       ],
       [
-       32.2181,
-       38.1628
+       32.2207,
+       38.1735
       ],
       [
-       31.9341,
-       38.4249
+       31.9394,
+       38.4463
       ],
       [
-       31.6481,
-       38.6863
+       31.6559,
+       38.7184
       ],
       [
-       31.36,
-       38.947
+       31.3703,
+       38.9899
       ],
       [
-       31.0697,
-       39.207
+       31.0824,
+       39.2607
       ],
       [
-       30.7773,
-       39.4663
+       30.7923,
+       39.5307
       ],
       [
-       30.4827,
-       39.7248
+       30.5,
+       39.8
       ],
       [
-       30.1859,
-       39.9826
+       30.335,
+       40.1336
       ],
       [
-       29.8869,
-       40.2396
+       30.1683,
+       40.4669
       ],
       [
-       29.5856,
-       40.4959
+       30.0,
+       40.8
       ],
       [
-       29.282,
-       40.7513
+       29.7254,
+       40.8903
+      ],
+      [
+       29.45,
+       40.98
+      ],
+      [
+       29.03,
+       41.03
       ],
       [
        28.976,
        41.006
       ],
       [
-       28.6862,
-       40.9026
+       28.65,
+       40.9382
       ],
       [
-       28.3972,
-       40.7985
+       28.3247,
+       40.8696
       ],
       [
-       28.1092,
-       40.6937
+       28.0,
+       40.8
       ],
       [
-       27.8221,
-       40.5882
+       27.6657,
+       40.701
       ],
       [
-       27.5358,
-       40.4819
+       27.3323,
+       40.601
       ],
       [
-       27.2505,
-       40.375
+       27.0,
+       40.5
       ],
       [
-       26.9661,
-       40.2674
+       26.6,
+       40.33
       ],
       [
-       26.6826,
-       40.159
+       26.35,
+       40.1
       ],
       [
-       26.4,
-       40.05
+       26.0,
+       39.9
       ],
       [
-       26.1833,
-       39.8238
+       25.8293,
+       39.6898
       ],
       [
-       25.9681,
-       39.5971
+       25.6596,
+       39.4794
       ],
       [
-       25.7543,
-       39.3701
+       25.491,
+       39.2688
       ],
       [
-       25.5419,
-       39.1427
+       25.3234,
+       39.0579
       ],
       [
-       25.3309,
-       38.9149
+       25.1567,
+       38.8468
       ],
       [
-       25.1212,
-       38.6867
+       24.9911,
+       38.6355
       ],
       [
-       24.9128,
-       38.4582
+       24.8264,
+       38.4239
       ],
       [
-       24.7058,
-       38.2293
+       24.6627,
+       38.2121
       ],
       [
        24.5,
        38.0
       ],
       [
-       24.2453,
-       37.718
+       24.3245,
+       37.8001
       ],
       [
-       23.9925,
-       37.4354
+       24.15,
+       37.6
       ],
       [
-       23.7416,
-       37.1524
+       24.0229,
+       37.3503
       ],
       [
-       23.4925,
-       36.8688
+       23.8967,
+       37.1005
       ],
       [
-       23.2453,
-       36.5847
+       23.7713,
+       36.8506
       ],
       [
-       23.0,
-       36.3
+       23.6467,
+       36.6005
       ],
       [
-       22.7739,
-       36.4698
+       23.523,
+       36.3503
       ],
       [
-       22.5467,
-       36.6392
+       23.4,
+       36.1
       ],
       [
-       22.3186,
-       36.8081
+       23.0662,
+       36.0509
       ],
       [
-       22.0895,
-       36.9766
+       22.7329,
+       36.0009
       ],
       [
-       21.8593,
-       37.1447
+       22.4,
+       35.95
       ],
       [
-       21.6281,
-       37.3123
+       22.1516,
+       36.1133
       ],
       [
-       21.3959,
-       37.4795
+       21.9021,
+       36.276
       ],
       [
-       21.1626,
-       37.6462
+       21.6516,
+       36.4383
       ],
       [
-       20.9283,
-       37.8125
+       21.4,
+       36.6
       ],
       [
-       20.6929,
-       37.9783
+       21.1275,
+       36.826
       ],
       [
-       20.4565,
-       38.1436
+       20.8533,
+       37.0513
       ],
       [
-       20.219,
-       38.3084
+       20.5775,
+       37.276
       ],
       [
-       19.9804,
-       38.4728
+       20.3,
+       37.5
       ],
       [
-       19.7408,
-       38.6366
+       20.1686,
+       37.717
+      ],
+      [
+       20.0365,
+       37.9339
+      ],
+      [
+       19.9036,
+       38.1507
+      ],
+      [
+       19.7699,
+       38.3673
+      ],
+      [
+       19.6353,
+       38.5837
       ],
       [
        19.5,
        38.8
       ],
       [
-       19.2776,
-       39.0757
+       19.418,
+       39.0335
       ],
       [
-       19.0535,
-       39.3509
+       19.3355,
+       39.2669
       ],
       [
-       18.8276,
-       39.6257
+       19.2525,
+       39.5003
       ],
       [
-       18.6,
-       39.9
+       19.1689,
+       39.7336
       ],
       [
-       18.3512,
-       40.1281
+       19.0847,
+       39.9668
       ],
       [
-       18.1008,
-       40.3557
+       19.0,
+       40.2
       ],
       [
-       17.8487,
-       40.5827
+       18.7544,
+       40.4347
       ],
       [
-       17.5949,
-       40.8092
+       18.507,
+       40.6688
       ],
       [
-       17.3393,
-       41.0351
+       18.2579,
+       40.9024
       ],
       [
-       17.082,
-       41.2604
+       18.0071,
+       41.1355
       ],
       [
-       16.8229,
-       41.4852
+       17.7545,
+       41.368
       ],
       [
-       16.562,
-       41.7093
+       17.5,
+       41.6
       ],
       [
-       16.2993,
-       41.9329
+       17.171,
+       41.769
       ],
       [
-       16.0347,
-       42.1559
+       16.8403,
+       41.9372
       ],
       [
-       15.7683,
-       42.3783
+       16.5079,
+       42.1043
+      ],
+      [
+       16.1737,
+       42.2705
+      ],
+      [
+       15.8377,
+       42.4357
       ],
       [
        15.5,
@@ -3836,9 +4094,9 @@
   },
   {
    "id": "england",
-   "title": "Oxford, London and France",
+   "title": "Oxford, England and France",
    "time": "1637–1657",
-   "narrative": "John Evelyn noted in May 1637 tasting coffee at Oxford, brought by Nathaniel Conopios of Crete, a Balliol student. Queen's Lane Coffee House opened there in 1654 and still stands. English interest grew through the East India Company's trade, and coffee came to France in 1657. Charles II once briefly outlawed coffeehouses, fearing they bred rebellion. The areas shaded are a loose picture of where the drink had taken hold, not a measured border.",
+   "narrative": "In a diary entry of May 1637 John Evelyn recorded tasting coffee at Oxford, where it had been brought by Nathaniel Conopios of Crete, a student of Balliol College. Oxford's Queen's Lane Coffee House, established in 1654, still exists. Through the efforts of the East India Company coffee became popular in England, and it was introduced in France in 1657. Later, as king from 1660, Charles II briefly outlawed coffeehouses to quell perceived rebellion, and in the 18th century Londoners debated in coffeehouses.",
    "date": {
     "year": 1637,
     "end": {
@@ -3861,7 +4119,7 @@
     {
      "name": "London",
      "wikidata": "Q84",
-     "role": "coffeehouse city"
+     "role": "coffeehouse debate, 18th century"
     },
     {
      "name": "John Evelyn",
@@ -3869,15 +4127,20 @@
      "role": "diarist"
     },
     {
-     "name": "France",
-     "wikidata": "Q142",
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
      "role": "coffee from 1657",
      "show": true
     },
     {
      "name": "East India Company",
      "wikidata": "Q83164",
-     "role": "brought coffee to England"
+     "role": "made coffee popular in England"
+    },
+    {
+     "name": "Charles II of England",
+     "wikidata": "Q122553",
+     "role": "briefly outlawed coffeehouses"
     }
    ],
    "features": {
@@ -3953,7 +4216,7 @@
    "id": "vienna",
    "title": "Coffee after the siege of Vienna",
    "time": "1683",
-   "narrative": "After the Ottoman army was beaten at Vienna on 12 September 1683, coffee was found among the captured supplies, and the drink is said to have entered Austria and Poland from that stock. The tale makes a tidy symbol but the article is brief on it. By now Yemen, with Mocha the world's largest coffee port, supplied most of the world's coffee; coffee had outstripped the spice trade in worth during the 17th century.",
+   "narrative": "Coffee was introduced in Austria and Poland after the Ottoman defeat at the Battle of Vienna on 12 September 1683, when it was captured from the supplies of the defeated Turks. Up to the end of the 17th century Yemen was the world's main producer of coffee and Mocha the world's largest coffee shipping port, and by the 17th century coffee had surpassed the global spice trade.",
    "date": {
     "year": 1683,
     "month": 9
@@ -4052,9 +4315,9 @@
   },
   {
    "id": "java",
-   "title": "The Dutch plant Java",
+   "title": "Java coffee reaches the Netherlands",
    "time": "1711",
-   "narrative": "The Dutch East India Company was the first to import coffee on a large scale, and it then grew the crop in Java and Ceylon (Ceylon is not drawn). In 1711 the first Javanese coffee reached the Netherlands. The Company's ships ran from Batavia round the Cape of Good Hope to Amsterdam, a long lane drawn here from the usual sea routes, not from a logbook. Coffee had left Arabia's monopoly for the first time.",
+   "narrative": "The Dutch East India Company was the first to import coffee on a large scale, and the Dutch later grew the crop in Java and Ceylon. Coffee was first grown on Java in 1699, and in 1711 the first Javanese coffee was exported to the Netherlands. Batavia was the Company's Asian capital and Amsterdam its headquarters, and its outpost at the Cape of Good Hope served Company ships on their journeys to and from East Asia. Until the end of the 17th century most of the world's coffee had come from Yemen.",
    "positions": {
     "voc-ship": {
      "at": [
@@ -4086,11 +4349,19 @@
       ],
       [
        35.0,
-       -33.5
+       -34.0
       ],
       [
-       18.474,
-       -34.357
+       26.0,
+       -35.0
+      ],
+      [
+       20.0,
+       -35.4
+      ],
+      [
+       18.3,
+       -34.6
       ],
       [
        12.0,
@@ -4121,8 +4392,16 @@
        46.5
       ],
       [
-       -1.0,
-       49.7
+       -5.6,
+       48.8
+      ],
+      [
+       -1.5,
+       50.1
+      ],
+      [
+       1.45,
+       51.0
       ],
       [
        2.0,
@@ -4154,13 +4433,13 @@
     {
      "name": "Dutch East India Company",
      "wikidata": "Q159766",
-     "role": "grew and shipped Java coffee",
+     "role": "first large-scale coffee importer",
      "show": true
     },
     {
      "name": "Java",
      "wikidata": "Q3757",
-     "role": "first colonial plantations"
+     "role": "coffee grown from 1699"
     },
     {
      "name": "Amsterdam",
@@ -4785,448 +5064,452 @@
        -30.0
       ],
       [
-       54.6086,
-       -30.1018
+       54.6108,
+       -30.1119
       ],
       [
-       54.2164,
-       -30.2024
+       54.2207,
+       -30.2227
       ],
       [
-       53.8233,
-       -30.3018
+       53.8297,
+       -30.3324
       ],
       [
-       53.4295,
-       -30.4
+       53.4378,
+       -30.4408
       ],
       [
-       53.0349,
-       -30.4971
+       53.0451,
+       -30.5481
       ],
       [
-       52.6395,
-       -30.593
+       52.6515,
+       -30.6543
       ],
       [
-       52.2434,
-       -30.6877
+       52.2571,
+       -30.7592
       ],
       [
-       51.8464,
-       -30.7811
+       51.8618,
+       -30.8629
       ],
       [
-       51.4487,
-       -30.8734
+       51.4656,
+       -30.9655
       ],
       [
-       51.0502,
-       -30.9644
+       51.0686,
+       -31.0668
       ],
       [
-       50.651,
-       -31.0543
+       50.6708,
+       -31.1669
       ],
       [
-       50.251,
-       -31.1429
+       50.2721,
+       -31.2658
       ],
       [
-       49.8503,
-       -31.2302
+       49.8726,
+       -31.3634
       ],
       [
-       49.4489,
-       -31.3163
+       49.4722,
+       -31.4598
       ],
       [
-       49.0467,
-       -31.4012
+       49.0711,
+       -31.5549
       ],
       [
-       48.6438,
-       -31.4848
+       48.6691,
+       -31.6488
       ],
       [
-       48.2402,
-       -31.5671
+       48.2663,
+       -31.7415
       ],
       [
-       47.8358,
-       -31.6482
+       47.8628,
+       -31.8328
       ],
       [
-       47.4308,
-       -31.7279
+       47.4584,
+       -31.9229
       ],
       [
-       47.0251,
-       -31.8065
-      ],
-      [
-       46.6187,
-       -31.8837
-      ],
-      [
-       46.2116,
-       -31.9596
-      ],
-      [
-       45.8039,
-       -32.0342
-      ],
-      [
-       45.3955,
-       -32.1075
-      ],
-      [
-       44.9864,
-       -32.1795
-      ],
-      [
-       44.5767,
-       -32.2502
-      ],
-      [
-       44.1664,
-       -32.3195
-      ],
-      [
-       43.7554,
-       -32.3876
-      ],
-      [
-       43.3438,
-       -32.4543
-      ],
-      [
-       42.9317,
-       -32.5196
-      ],
-      [
-       42.5189,
-       -32.5836
-      ],
-      [
-       42.1056,
-       -32.6463
-      ],
-      [
-       41.6916,
-       -32.7076
-      ],
-      [
-       41.2772,
-       -32.7675
-      ],
-      [
-       40.8621,
-       -32.8261
-      ],
-      [
-       40.4465,
-       -32.8833
-      ],
-      [
-       40.0304,
-       -32.9391
-      ],
-      [
-       39.6138,
-       -32.9935
-      ],
-      [
-       39.1967,
-       -33.0466
-      ],
-      [
-       38.779,
-       -33.0982
-      ],
-      [
-       38.3609,
-       -33.1485
-      ],
-      [
-       37.9423,
-       -33.1974
-      ],
-      [
-       37.5233,
-       -33.2449
-      ],
-      [
-       37.1038,
-       -33.2909
-      ],
-      [
-       36.6839,
-       -33.3356
-      ],
-      [
-       36.2635,
-       -33.3788
-      ],
-      [
-       35.8427,
-       -33.4206
-      ],
-      [
-       35.4216,
-       -33.461
-      ],
-      [
-       35.0,
-       -33.5
-      ],
-      [
-       34.5821,
-       -33.5494
-      ],
-      [
-       34.1637,
-       -33.5974
-      ],
-      [
-       33.7448,
-       -33.644
-      ],
-      [
-       33.3255,
-       -33.6892
-      ],
-      [
-       32.9058,
-       -33.7329
-      ],
-      [
-       32.4856,
-       -33.7752
-      ],
-      [
-       32.065,
-       -33.8162
-      ],
-      [
-       31.6441,
-       -33.8556
-      ],
-      [
-       31.2227,
-       -33.8937
-      ],
-      [
-       30.801,
-       -33.9303
-      ],
-      [
-       30.3789,
-       -33.9655
-      ],
-      [
-       29.9565,
-       -33.9992
-      ],
-      [
-       29.5337,
-       -34.0315
-      ],
-      [
-       29.1107,
-       -34.0623
-      ],
-      [
-       28.6873,
-       -34.0917
-      ],
-      [
-       28.2637,
-       -34.1196
-      ],
-      [
-       27.8398,
-       -34.1461
-      ],
-      [
-       27.4156,
-       -34.1711
-      ],
-      [
-       26.9912,
-       -34.1947
-      ],
-      [
-       26.5665,
-       -34.2168
-      ],
-      [
-       26.1416,
-       -34.2374
-      ],
-      [
-       25.7166,
-       -34.2566
-      ],
-      [
-       25.2913,
-       -34.2743
-      ],
-      [
-       24.8659,
-       -34.2905
-      ],
-      [
-       24.4403,
-       -34.3053
-      ],
-      [
-       24.0146,
-       -34.3186
-      ],
-      [
-       23.5887,
-       -34.3304
-      ],
-      [
-       23.1628,
-       -34.3407
-      ],
-      [
-       22.7367,
-       -34.3496
-      ],
-      [
-       22.3106,
-       -34.357
-      ],
-      [
-       21.8843,
-       -34.3629
-      ],
-      [
-       21.4581,
-       -34.3673
-      ],
-      [
-       21.0318,
-       -34.3703
-      ],
-      [
-       20.6054,
-       -34.3718
-      ],
-      [
-       20.1791,
-       -34.3718
-      ],
-      [
-       19.7528,
-       -34.3703
-      ],
-      [
-       19.3265,
-       -34.3673
-      ],
-      [
-       18.9002,
-       -34.3629
-      ],
-      [
-       18.474,
-       -34.357
-      ],
-      [
-       18.1859,
-       -34.099
-      ],
-      [
-       17.8996,
-       -33.8403
-      ],
-      [
-       17.6151,
-       -33.581
-      ],
-      [
-       17.3322,
-       -33.321
-      ],
-      [
-       17.051,
-       -33.0604
-      ],
-      [
-       16.7715,
-       -32.7991
-      ],
-      [
-       16.4937,
-       -32.5372
-      ],
-      [
-       16.2174,
-       -32.2748
-      ],
-      [
-       15.9427,
+       47.0532,
        -32.0117
       ],
       [
-       15.6696,
-       -31.748
+       46.6473,
+       -32.0993
       ],
       [
-       15.3981,
-       -31.4838
+       46.2406,
+       -32.1855
       ],
       [
-       15.1281,
-       -31.219
+       45.8331,
+       -32.2704
       ],
       [
-       14.8596,
-       -30.9536
+       45.4249,
+       -32.354
       ],
       [
-       14.5926,
-       -30.6877
+       45.0159,
+       -32.4363
       ],
       [
-       14.3271,
-       -30.4212
+       44.6061,
+       -32.5172
       ],
       [
-       14.063,
-       -30.1542
+       44.1957,
+       -32.5969
       ],
       [
-       13.8003,
-       -29.8867
+       43.7845,
+       -32.6752
       ],
       [
-       13.5391,
-       -29.6187
+       43.3726,
+       -32.7521
       ],
       [
-       13.2792,
-       -29.3501
+       42.96,
+       -32.8277
       ],
       [
-       13.0207,
-       -29.0811
+       42.5467,
+       -32.902
       ],
       [
-       12.7636,
-       -28.8115
+       42.1327,
+       -32.9749
       ],
       [
-       12.5077,
-       -28.5415
+       41.718,
+       -33.0464
       ],
       [
-       12.2532,
-       -28.271
+       41.3027,
+       -33.1165
+      ],
+      [
+       40.8867,
+       -33.1853
+      ],
+      [
+       40.4701,
+       -33.2527
+      ],
+      [
+       40.0528,
+       -33.3186
+      ],
+      [
+       39.6349,
+       -33.3832
+      ],
+      [
+       39.2164,
+       -33.4464
+      ],
+      [
+       38.7973,
+       -33.5082
+      ],
+      [
+       38.3776,
+       -33.5686
+      ],
+      [
+       37.9573,
+       -33.6275
+      ],
+      [
+       37.5364,
+       -33.685
+      ],
+      [
+       37.115,
+       -33.7411
+      ],
+      [
+       36.693,
+       -33.7958
+      ],
+      [
+       36.2705,
+       -33.849
+      ],
+      [
+       35.8475,
+       -33.9008
+      ],
+      [
+       35.424,
+       -33.9511
+      ],
+      [
+       35.0,
+       -34.0
+      ],
+      [
+       34.5768,
+       -34.0625
+      ],
+      [
+       34.1529,
+       -34.1235
+      ],
+      [
+       33.7285,
+       -34.183
+      ],
+      [
+       33.3034,
+       -34.2411
+      ],
+      [
+       32.8778,
+       -34.2977
+      ],
+      [
+       32.4516,
+       -34.3529
+      ],
+      [
+       32.0248,
+       -34.4065
+      ],
+      [
+       31.5975,
+       -34.4587
+      ],
+      [
+       31.1697,
+       -34.5094
+      ],
+      [
+       30.7414,
+       -34.5586
+      ],
+      [
+       30.3126,
+       -34.6063
+      ],
+      [
+       29.8833,
+       -34.6525
+      ],
+      [
+       29.4535,
+       -34.6972
+      ],
+      [
+       29.0232,
+       -34.7403
+      ],
+      [
+       28.5925,
+       -34.782
+      ],
+      [
+       28.1614,
+       -34.8222
+      ],
+      [
+       27.7299,
+       -34.8608
+      ],
+      [
+       27.298,
+       -34.8979
+      ],
+      [
+       26.8657,
+       -34.9335
+      ],
+      [
+       26.433,
+       -34.9675
+      ],
+      [
+       26.0,
+       -35.0
+      ],
+      [
+       25.5736,
+       -35.0384
+      ],
+      [
+       25.1468,
+       -35.0752
+      ],
+      [
+       24.7196,
+       -35.1106
+      ],
+      [
+       24.2921,
+       -35.1445
+      ],
+      [
+       23.8642,
+       -35.1768
+      ],
+      [
+       23.4359,
+       -35.2077
+      ],
+      [
+       23.0074,
+       -35.237
+      ],
+      [
+       22.5785,
+       -35.2649
+      ],
+      [
+       22.1494,
+       -35.2912
+      ],
+      [
+       21.72,
+       -35.316
+      ],
+      [
+       21.2904,
+       -35.3393
+      ],
+      [
+       20.8605,
+       -35.361
+      ],
+      [
+       20.4303,
+       -35.3813
+      ],
+      [
+       20.0,
+       -35.4
+      ],
+      [
+       19.6573,
+       -35.2419
+      ],
+      [
+       19.316,
+       -35.0828
+      ],
+      [
+       18.976,
+       -34.9228
+      ],
+      [
+       18.6373,
+       -34.7619
+      ],
+      [
+       18.3,
+       -34.6
+      ],
+      [
+       18.0189,
+       -34.3315
+      ],
+      [
+       17.7395,
+       -34.0624
+      ],
+      [
+       17.462,
+       -33.7927
+      ],
+      [
+       17.1861,
+       -33.5223
+      ],
+      [
+       16.912,
+       -33.2514
+      ],
+      [
+       16.6396,
+       -32.9798
+      ],
+      [
+       16.3689,
+       -32.7077
+      ],
+      [
+       16.0998,
+       -32.4349
+      ],
+      [
+       15.8323,
+       -32.1616
+      ],
+      [
+       15.5665,
+       -31.8878
+      ],
+      [
+       15.3022,
+       -31.6134
+      ],
+      [
+       15.0395,
+       -31.3384
+      ],
+      [
+       14.7783,
+       -31.0629
+      ],
+      [
+       14.5186,
+       -30.7869
+      ],
+      [
+       14.2604,
+       -30.5104
+      ],
+      [
+       14.0036,
+       -30.2334
+      ],
+      [
+       13.7484,
+       -29.9559
+      ],
+      [
+       13.4945,
+       -29.6779
+      ],
+      [
+       13.242,
+       -29.3994
+      ],
+      [
+       12.9909,
+       -29.1204
+      ],
+      [
+       12.7412,
+       -28.841
+      ],
+      [
+       12.4928,
+       -28.5611
+      ],
+      [
+       12.2458,
+       -28.2808
       ],
       [
        12.0,
@@ -6229,80 +6512,96 @@
        46.5
       ],
       [
-       -5.637,
-       46.7536
+       -5.945,
+       46.8287
       ],
       [
-       -5.2705,
-       47.006
+       -5.8893,
+       47.1573
       ],
       [
-       -4.9006,
-       47.2573
+       -5.8329,
+       47.4859
       ],
       [
-       -4.5272,
-       47.5074
+       -5.7758,
+       47.8145
       ],
       [
-       -4.1502,
-       47.7562
+       -5.7179,
+       48.143
       ],
       [
-       -3.7696,
-       48.0038
+       -5.6593,
+       48.4715
       ],
       [
-       -3.3853,
-       48.2501
+       -5.6,
+       48.8
       ],
       [
-       -2.9973,
-       48.4951
+       -5.1552,
+       48.9515
       ],
       [
-       -2.6055,
-       48.7388
+       -4.7077,
+       49.1013
       ],
       [
-       -2.21,
-       48.9812
+       -4.2575,
+       49.2493
       ],
       [
-       -1.8106,
-       49.2222
+       -3.8046,
+       49.3956
       ],
       [
-       -1.4073,
-       49.4618
+       -3.3491,
+       49.5401
       ],
       [
-       -1.0,
-       49.7
+       -2.8908,
+       49.6829
       ],
       [
-       -0.5838,
-       49.9332
+       -2.4299,
+       49.8238
       ],
       [
-       -0.1635,
-       50.1649
+       -1.9663,
+       49.9628
       ],
       [
-       0.2609,
-       50.3951
+       -1.5,
+       50.1
       ],
       [
-       0.6893,
-       50.6238
+       -1.0162,
+       50.2551
       ],
       [
-       1.122,
-       50.8508
+       -0.5292,
+       50.4082
       ],
       [
-       1.5589,
-       51.0762
+       -0.0391,
+       50.5593
+      ],
+      [
+       0.4542,
+       50.7083
+      ],
+      [
+       0.9505,
+       50.8552
+      ],
+      [
+       1.45,
+       51.0
+      ],
+      [
+       1.7241,
+       51.1503
       ],
       [
        2.0,
@@ -6394,7 +6693,7 @@
    "id": "martinique",
    "title": "A seedling to Martinique",
    "time": "1720s",
-   "narrative": "Frenchman Gabriel de Clieu took a coffee plant to Martinique in the 1720s, and much of the world's cultivated arabica descends from it. The plant thrived and was conveyed across the Americas. This is the Caribbean's start: a single carried plant, then plantations. The article records no route or port of departure; the crossing drawn is only a generic conjectural line from France.",
+   "narrative": "Frenchman Gabriel de Clieu took a coffee plant to the French territory of Martinique in the 1720s, and much of the world's cultivated arabica descends from it. Coffee thrived in the climate and was conveyed across the Americas. Its plantations made Martinique the first coffee-growing area in the Western Hemisphere.",
    "positions": {
     "voc-ship": {
      "state": "hidden"
@@ -6427,8 +6726,12 @@
        38.0
       ],
       [
-       -16.0,
-       28.5
+       -18.5,
+       33.5
+      ],
+      [
+       -19.5,
+       29.5
       ],
       [
        -25.0,
@@ -6471,8 +6774,8 @@
      "show": true
     },
     {
-     "name": "France",
-     "wikidata": "Q142",
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
      "role": "colonial power",
      "show": true
     }
@@ -6671,228 +6974,228 @@
        38.0
       ],
       [
-       -12.1593,
-       37.6631
+       -12.343,
+       37.7837
       ],
       [
-       -12.3171,
-       37.326
+       -12.684,
+       37.5663
       ],
       [
-       -12.4736,
-       36.9887
+       -13.023,
+       37.348
       ],
       [
-       -12.6286,
-       36.6512
+       -13.3601,
+       37.1288
       ],
       [
-       -12.7823,
-       36.3135
+       -13.6952,
+       36.9086
       ],
       [
-       -12.9347,
-       35.9757
+       -14.0283,
+       36.6874
       ],
       [
-       -13.0857,
-       35.6376
+       -14.3596,
+       36.4653
       ],
       [
-       -13.2355,
-       35.2993
+       -14.6889,
+       36.2423
       ],
       [
-       -13.3841,
-       34.9608
+       -15.0164,
+       36.0185
       ],
       [
-       -13.5314,
-       34.6222
+       -15.342,
+       35.7937
       ],
       [
-       -13.6776,
-       34.2834
+       -15.6658,
+       35.5681
       ],
       [
-       -13.8225,
-       33.9444
+       -15.9878,
+       35.3416
       ],
       [
-       -13.9663,
-       33.6053
+       -16.3079,
+       35.1142
       ],
       [
-       -14.109,
-       33.266
+       -16.6263,
+       34.886
       ],
       [
-       -14.2506,
-       32.9265
+       -16.9429,
+       34.657
       ],
       [
-       -14.3911,
-       32.5869
+       -17.2577,
+       34.4272
       ],
       [
-       -14.5305,
-       32.2471
+       -17.5708,
+       34.1966
       ],
       [
-       -14.6689,
-       31.9071
+       -17.8822,
+       33.9652
       ],
       [
-       -14.8063,
-       31.567
+       -18.192,
+       33.733
       ],
       [
-       -14.9426,
-       31.2268
+       -18.5,
+       33.5
       ],
       [
-       -15.078,
-       30.8864
+       -18.5867,
+       33.167
       ],
       [
-       -15.2125,
-       30.5459
+       -18.6728,
+       32.8339
       ],
       [
-       -15.346,
-       30.2052
+       -18.7582,
+       32.5007
       ],
       [
-       -15.4785,
-       29.8645
+       -18.843,
+       32.1675
       ],
       [
-       -15.6102,
-       29.5235
+       -18.9271,
+       31.8343
       ],
       [
-       -15.741,
-       29.1825
+       -19.0107,
+       31.501
       ],
       [
-       -15.8709,
-       28.8413
+       -19.0937,
+       31.1676
       ],
       [
-       -16.0,
-       28.5
+       -19.1761,
+       30.8342
       ],
       [
-       -16.3272,
-       28.2855
+       -19.2579,
+       30.5007
       ],
       [
-       -16.6531,
-       28.0703
+       -19.3391,
+       30.1672
       ],
       [
-       -16.9777,
-       27.8543
+       -19.4198,
+       29.8336
       ],
       [
-       -17.301,
-       27.6375
+       -19.5,
+       29.5
       ],
       [
-       -17.623,
-       27.42
+       -19.7343,
+       29.2043
       ],
       [
-       -17.9438,
-       27.2018
+       -19.9672,
+       28.9081
       ],
       [
-       -18.2633,
-       26.9828
+       -20.1988,
+       28.6116
       ],
       [
-       -18.5815,
-       26.7631
+       -20.4291,
+       28.3146
       ],
       [
-       -18.8986,
-       26.5427
+       -20.6582,
+       28.0173
       ],
       [
-       -19.2144,
-       26.3216
+       -20.8859,
+       27.7196
       ],
       [
-       -19.529,
-       26.0998
+       -21.1124,
+       27.4215
       ],
       [
-       -19.8424,
-       25.8773
+       -21.3377,
+       27.1231
       ],
       [
-       -20.1546,
-       25.6542
+       -21.5618,
+       26.8243
       ],
       [
-       -20.4657,
-       25.4304
+       -21.7847,
+       26.5252
       ],
       [
-       -20.7756,
-       25.206
+       -22.0065,
+       26.2257
       ],
       [
-       -21.0843,
-       24.9809
+       -22.2271,
+       25.9259
       ],
       [
-       -21.392,
-       24.7551
+       -22.4466,
+       25.6257
       ],
       [
-       -21.6985,
-       24.5288
+       -22.665,
+       25.3252
       ],
       [
-       -22.0039,
-       24.3018
+       -22.8823,
+       25.0244
       ],
       [
-       -22.3082,
-       24.0742
+       -23.0986,
+       24.7233
       ],
       [
-       -22.6115,
-       23.846
+       -23.3138,
+       24.4219
       ],
       [
-       -22.9136,
-       23.6173
+       -23.528,
+       24.1201
       ],
       [
-       -23.2147,
-       23.3879
+       -23.7411,
+       23.8181
       ],
       [
-       -23.5148,
-       23.158
+       -23.9533,
+       23.5158
       ],
       [
-       -23.8139,
-       22.9275
+       -24.1645,
+       23.2132
       ],
       [
-       -24.1119,
-       22.6964
+       -24.3748,
+       22.9103
       ],
       [
-       -24.4089,
-       22.4648
+       -24.5841,
+       22.6071
       ],
       [
-       -24.7049,
-       22.2327
+       -24.7925,
+       22.3037
       ],
       [
        -25.0,
@@ -7306,7 +7609,7 @@
    "id": "brazil-1727",
    "title": "Brazil and Saint-Domingue",
    "time": "1727–1788",
-   "narrative": "Coffee reached Brazil in 1727, though planting did not gather pace until independence in 1822. Saint-Domingue, today Haiti, began growing it in 1734 and by 1788 supplied half of the world's coffee. The labour of the enslaved people on its plantations counted among the causes of the Haitian Revolution, and the coffee industry there never fully recovered. In the same decades Britain drifted from coffee to tea, and in the American revolution the shortage of tea raised demand and prices for coffee.",
+   "narrative": "Coffee was introduced to Brazil in 1727, though its cultivation did not gather momentum until independence in 1822. Saint-Domingue, now Haiti, grew it from 1734 and by 1788 supplied half the world's coffee. The conditions the enslaved people worked in on its coffee plantations were a factor in the Haitian Revolution, and the coffee industry never fully recovered there. During the 18th century coffee drinking declined in Britain, giving way to tea, while in North America demand for coffee rose so much during the Revolutionary War that dealers hoarded scarce supplies and raised prices, partly because tea from British merchants was harder to get.",
    "date": {
     "year": 1727,
     "end": {
@@ -7322,76 +7625,18 @@
    },
    "entities": [
     {
-     "name": "Haiti",
-     "wikidata": "Q790",
-     "role": "Saint-Domingue, half the world's coffee by 1788",
+     "name": "Saint-Domingue",
+     "wikidata": "Q861551",
+     "role": "half the world's coffee by 1788",
      "show": true
     },
     {
-     "name": "Brazil",
-     "wikidata": "Q155",
+     "name": "Colonial Brazil",
+     "wikidata": "Q2088324",
      "role": "introduced in 1727"
-    },
-    {
-     "name": "Suriname",
-     "wikidata": "Q730",
-     "role": "Dutch Guiana"
     }
    ],
    "features": {
-    "brazil-area": {
-     "active": true,
-     "state": "new",
-     "area": [
-      [
-       -44.9863,
-       -23.7727
-      ],
-      [
-       -45.6732,
-       -23.3073
-      ],
-      [
-       -45.9585,
-       -22.5697
-      ],
-      [
-       -45.7518,
-       -21.8104
-      ],
-      [
-       -45.1288,
-       -21.2837
-      ],
-      [
-       -44.2986,
-       -21.1641
-      ],
-      [
-       -42.7432,
-       -21.6321
-      ],
-      [
-       -41.9021,
-       -22.3083
-      ],
-      [
-       -41.8189,
-       -23.3378
-      ],
-      [
-       -42.5565,
-       -24.1186
-      ],
-      [
-       -43.4032,
-       -24.2473
-      ]
-     ]
-    },
-    "paramaribo": {
-     "active": true
-    },
     "route-carib": {
      "active": true,
      "line": [
@@ -7456,92 +7701,100 @@
        17.0
       ],
       [
-       -65.311,
-       17.1267
+       -65.3558,
+       17.1162
       ],
       [
-       -65.6224,
-       17.2529
+       -65.7121,
+       17.2317
       ],
       [
-       -65.9343,
-       17.3787
+       -66.0688,
+       17.3467
       ],
       [
-       -66.2466,
-       17.5039
+       -66.4259,
+       17.461
       ],
       [
-       -66.5593,
-       17.6287
+       -66.7835,
+       17.5746
       ],
       [
-       -66.8724,
-       17.753
-      ],
-      [
-       -67.186,
-       17.8767
+       -67.1415,
+       17.6876
       ],
       [
        -67.5,
-       18.0
+       17.8
       ],
       [
-       -67.833,
-       18.0348
+       -67.8327,
+       17.8681
       ],
       [
-       -68.1662,
+       -68.1657,
+       17.9356
+      ],
+      [
+       -68.4989,
+       18.0026
+      ],
+      [
+       -68.8323,
        18.069
       ],
       [
-       -68.4994,
-       18.1026
-      ],
-      [
-       -68.8328,
-       18.1356
-      ],
-      [
-       -69.1664,
-       18.1681
+       -69.166,
+       18.1348
       ],
       [
        -69.5,
        18.2
       ],
       [
-       -69.8752,
-       18.1761
+       -69.8338,
+       18.0672
       ],
       [
-       -70.2502,
-       18.1515
+       -70.1672,
+       17.9339
       ],
       [
-       -70.6252,
-       18.1261
+       -70.5,
+       17.8
       ],
       [
-       -71.0,
+       -70.7507,
+       17.6255
+      ],
+      [
+       -71.001,
+       17.4506
+      ],
+      [
+       -71.2507,
+       17.2755
+      ],
+      [
+       -71.5,
+       17.1
+      ],
+      [
+       -71.749,
+       17.3505
+      ],
+      [
+       -71.9986,
+       17.6006
+      ],
+      [
+       -72.249,
+       17.8505
+      ],
+      [
+       -72.5,
        18.1
-      ],
-      [
-       -71.3494,
-       18.201
-      ],
-      [
-       -71.6992,
-       18.3013
-      ],
-      [
-       -72.0494,
-       18.401
-      ],
-      [
-       -72.4,
-       18.5
       ]
      ]
     },
@@ -7608,7 +7861,7 @@
    "id": "brazil-1800",
    "title": "Brazil rises",
    "time": "1800–1852",
-   "narrative": "Brazil had essentially no coffee exports in 1800, became a significant regional producer by 1830 and the largest in the world by 1852. After independence rainforest was cleared for plantations, first around Rio de Janeiro and then São Paulo. Meanwhile Yemen's lead was gone, Mocha's trade partly captured by British-held Aden. Over the 19th and 20th centuries Central America joined, usually by displacing indigenous people, and the United States became the largest consumer. Those later phases fall outside the span drawn.",
+   "narrative": "Brazil went from essentially no coffee exports in 1800 to being a significant regional producer in 1830 and the largest producer in the world by 1852. After independence in 1822, massive tracts of rainforest were cleared for coffee plantations, first around Rio de Janeiro and later São Paulo. In the 19th century, according to Captain Haines, colonial administrator of Aden, Mocha's coffee trade was captured by British-controlled Aden. In the latter half of the century many Central American countries took up coffee, almost all of them involved in the large-scale displacement and exploitation of indigenous people, and by 1860 the United States was already the world's largest coffee consumer. Those later phases lie beyond this story.",
    "positions": {
     "seedling": {
      "state": "hidden"
@@ -7629,14 +7882,15 @@
    },
    "entities": [
     {
-     "name": "Brazil",
-     "wikidata": "Q155",
+     "name": "Empire of Brazil",
+     "wikidata": "Q217230",
      "role": "largest producer by 1852",
      "show": true
     }
    ],
    "features": {
     "brazil-area": {
+     "active": true,
      "state": "peak",
      "area": [
       [

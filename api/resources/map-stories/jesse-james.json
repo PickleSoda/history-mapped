@@ -26,9 +26,9 @@
   ],
   "zoom": 4.4
  },
- "intro": "Jesse James was a Confederate guerrilla at sixteen and, for the next sixteen years, the most famous robber in America. After the Civil War, Missouri stayed split between Unionists and ex-secessionists, and bands of former bushwhackers turned to robbing banks, a fair, stagecoaches and trains. With his brother Frank and the Younger brothers, he ranged from Minnesota to Alabama, though his heartland remained the counties along the Missouri River. This story follows the robberies the sources can name, from Liberty in 1866 and the failed raid on Northfield in 1876 to his shooting by Robert Ford at St. Joseph in 1882.",
- "outcome": "Jesse James was shot dead on 3 April 1882 by Robert Ford, who was pardoned the same day.",
- "uncertainty": "Every riding route and both regions are reconstructed: the sources name robberies, not roads. Whether Jesse and Frank took part in the Liberty (1866) and Richmond (1867) robberies is unknown, and Russellville (1868) is only 'allegedly'. The Glendale point is a guess among several places of that name. The 1879-81 southern robberies are given loosely in the source, so their order and dates are approximate. Who shot Heywood at Northfield is not settled.",
+ "intro": "Jesse James was a Confederate guerrilla at sixteen and, after the war, a bank and train robber of national fame. Missouri came out of the Civil War deeply divided between Republican Unionists, conservative Unionists and ex-Confederates, and bands of former bushwhackers turned to robbing banks, a fair, stagecoaches and trains. With his brother Frank and the Younger brothers, Jesse robbed from Minnesota to Texas and from Kansas to West Virginia; from 1879 he robbed with a new gang as far afield as Alabama and Mississippi. This story follows the robberies that can be named and placed, from Liberty in 1866 and the failed raid on Northfield in 1876 to his shooting by Robert Ford at St. Joseph in 1882.",
+ "outcome": "Jesse James was shot dead on 3 April 1882 by Robert Ford, who was later indicted, sentenced to hang and pardoned by the governor in the course of a single day.",
+ "uncertainty": "Every riding route and both regions are reconstructed: only the robbery sites are known, not the roads. Whether Jesse and Frank rode with Clement's men at Liberty (1866), Lexington (1866) or Richmond (1867) is unknown, and their part in the Russellville raid (1868) is only alleged. Glendale is now part of Independence; the exact site of the hold-up is approximate, as are the place where the Youngers were caught and the site of the Kemp Plantation. The Killen robbery and the two further train hold-ups are undated, and the Mississippi store robberies are dated only to 1879, so their order here is approximate. Frank James was later tried for two 1881 robberies, an Army Corps of Engineers payroll at Muscle Shoals, Alabama, on 11 March and a Rock Island Line train at Winston, Missouri, on 15 July, and was acquitted of both. Who shot Heywood at Northfield has not been settled. The gang is also believed to have burned 14 Rice County mills soon after the Northfield raid, a claim for which no historian is named. Governor Thomas T. Crittenden is named as the governor who set a reward for Jesse after Gallatin in 1869, though Crittenden governed Missouri from 1881 to 1885.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -45,6 +45,26 @@
   {
    "title": "Jesse James - Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Jesse_James",
+   "kind": "web"
+  },
+  {
+   "title": "Archie Clement - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Archie_Clement",
+   "kind": "web"
+  },
+  {
+   "title": "Frank James - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Frank_James",
+   "kind": "web"
+  },
+  {
+   "title": "Robert Ford (outlaw) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Robert_Ford_(outlaw)",
+   "kind": "web"
+  },
+  {
+   "title": "Thomas Theodore Crittenden - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Theodore_Crittenden",
    "kind": "web"
   }
  ],
@@ -248,6 +268,19 @@
    "active": false,
    "entity": {
     "name": "Fayette, Mississippi"
+   }
+  },
+  {
+   "id": "stjosephla",
+   "kind": "town",
+   "label": "St. Joseph (La.)",
+   "at": [
+    -91.237,
+    31.918
+   ],
+   "active": false,
+   "entity": {
+    "name": "St. Joseph, Louisiana"
    }
   },
   {
@@ -873,120 +906,160 @@
      31.712
     ],
     [
-     -90.8923,
-     32.0227
+     -91.245,
+     31.85
     ],
     [
-     -90.7225,
-     32.3332
+     -91.0437,
+     32.1199
     ],
     [
-     -90.5516,
-     32.6435
+     -90.8412,
+     32.3895
     ],
     [
-     -90.3794,
-     32.9535
+     -90.6374,
+     32.6588
     ],
     [
-     -90.206,
-     33.2633
+     -90.4325,
+     32.9277
     ],
     [
-     -90.0314,
-     33.5728
+     -90.2263,
+     33.1963
     ],
     [
-     -89.8556,
-     33.8822
+     -90.0188,
+     33.4645
     ],
     [
-     -89.6784,
-     34.1912
+     -89.8101,
+     33.7324
     ],
     [
-     -89.5,
-     34.5
+     -89.6,
+     34.0
     ],
     [
-     -89.7446,
-     34.7518
+     -89.2933,
+     34.2434
     ],
     [
-     -89.9907,
-     35.0031
+     -88.9848,
+     34.486
     ],
     [
-     -90.2384,
-     35.2538
+     -88.6746,
+     34.7279
     ],
     [
-     -90.4875,
-     35.5041
+     -88.3625,
+     34.969
     ],
     [
-     -90.7383,
-     35.7539
+     -88.0485,
+     35.2092
     ],
     [
-     -90.9906,
-     36.0031
+     -87.7327,
+     35.4487
     ],
     [
-     -91.2445,
-     36.2518
+     -87.4151,
+     35.6873
     ],
     [
-     -91.5,
-     36.5
+     -87.0955,
+     35.9251
     ],
     [
-     -91.7442,
-     36.7518
+     -86.774,
+     36.162
     ],
     [
-     -91.99,
-     37.0031
+     -87.1162,
+     36.3316
     ],
     [
-     -92.2375,
-     37.2539
+     -87.4599,
+     36.5002
     ],
     [
-     -92.4866,
-     37.5042
+     -87.8051,
+     36.6678
     ],
     [
-     -92.7374,
-     37.754
+     -88.1518,
+     36.8344
     ],
     [
-     -92.9899,
-     38.0032
+     -88.5,
+     37.0
     ],
     [
-     -93.2441,
-     38.2519
+     -88.7782,
+     37.2733
     ],
     [
-     -93.5,
-     38.5
+     -89.0584,
+     37.546
     ],
     [
-     -93.7655,
-     38.755
+     -89.3406,
+     37.8181
     ],
     [
-     -94.033,
-     39.0095
+     -89.625,
+     38.0894
     ],
     [
-     -94.3024,
-     39.2633
+     -89.9114,
+     38.36
     ],
     [
-     -94.5737,
-     39.5165
+     -90.2,
+     38.63
+    ],
+    [
+     -90.6168,
+     38.767
+    ],
+    [
+     -91.0352,
+     38.9025
+    ],
+    [
+     -91.4552,
+     39.0365
+    ],
+    [
+     -91.8768,
+     39.169
+    ],
+    [
+     -92.3,
+     39.3
+    ],
+    [
+     -92.7221,
+     39.382
+    ],
+    [
+     -93.1452,
+     39.4625
+    ],
+    [
+     -93.5692,
+     39.5414
+    ],
+    [
+     -93.9942,
+     39.6189
+    ],
+    [
+     -94.4201,
+     39.6947
     ],
     [
      -94.847,
@@ -1000,7 +1073,7 @@
    "id": "core",
    "kind": "region",
    "region_kind": "front",
-   "label": "Home ground: Clay, Jackson and Ray counties",
+   "label": "Home ground: Clay County and the early raids",
    "area": [
     [
      -93.6517,
@@ -1059,7 +1132,7 @@
    "id": "range",
    "kind": "region",
    "region_kind": "extent",
-   "label": "Range of the robberies, 1866-81",
+   "label": "Raids and hideouts in this story, 1866-82",
    "area": [
     [
      -90.7485,
@@ -1128,7 +1201,7 @@
    "id": "liberty",
    "title": "A bank in Liberty",
    "time": "February 1866",
-   "narrative": "The war was over, but Missouri was not at peace. In Clay County, a band of former bushwhackers under Archie Clement stayed together and harassed the Republican authorities. On 13 February 1866 armed men took the Clay County Savings Association in Liberty, widely called the first daylight armed bank robbery in the United States in peacetime, and shot a student dead in the street. Whether Frank and Jesse James rode in it is unknown: Jesse was recovering from a chest wound at Harlem, and later admirers simply credited the brothers.",
+   "narrative": "The war was over, but Missouri was not at peace. Archie Clement kept his band of former bushwhackers together and harassed the Republican authorities. On 13 February 1866 armed men robbed the Clay County Savings Association in Liberty, the first daylight armed bank robbery in the United States in peacetime, and shot a student, George Wymore, dead in the street as they escaped. Clement's men were the likely culprits. Whether Frank and Jesse James rode with them is unclear: some later observers credited the brothers with leading the raid, while others have argued that Jesse, recovering from a chest wound, was still bedridden and could not have taken part.",
    "positions": {
     "gang": {
      "at": [
@@ -1157,8 +1230,8 @@
    "notes": [
     {
      "at": [
-      -94.767377,
-      39.605728
+      -94.488675,
+      39.290966
      ],
      "text": "Liberty bank robbed, 13 Feb 1866",
      "kind": "event"
@@ -1274,7 +1347,7 @@
    "id": "lexington",
    "title": "Clement's end at Lexington",
    "time": "Late 1866",
-   "narrative": "Violence in the state kept rising, and the governor sent militia into Johnson County against the guerrillas. Clement carried the provocation to Lexington, which his men occupied on election day in 1866. Soon afterwards state militia shot him dead; the exact date is not given here. Jesse wrote bitterly about it a decade later. With Clement gone, the survivors drifted into small robberies, and the James brothers emerge from the record as the best known of them.",
+   "narrative": "Violence in the state kept rising, and Governor Thomas Fletcher ordered a company of militia into Johnson County against the guerrillas. On election day in November 1866 Clement led some 100 former bushwhackers into Lexington, and their gunfire and intimidation led to the Republicans' defeat in the election. When he returned on 13 December, state militia shot him dead in the town. Jesse wrote bitterly about it a decade later. Clement's band kept robbing after his death, hunted by government troops, and out of it rose Jesse James.",
    "positions": {
     "gang": {
      "at": [
@@ -1429,7 +1502,7 @@
    "id": "russellville",
    "title": "Out of state: Russellville",
    "time": "1868",
-   "narrative": "In 1868 the brothers allegedly joined Cole Younger in robbing a bank in Russellville, Kentucky. It was the first raid outside Missouri attributed to them, and the first sign of the loose alliance with the Younger family that would become the James-Younger Gang. The source gives only the year and says 'allegedly', so the ride from Clay County, which must have crossed the Mississippi near St. Louis, is a plain reconstruction.",
+   "narrative": "In 1868 the brothers allegedly joined Cole Younger in robbing a bank in Russellville, Kentucky. Cole and his brothers would later ride with the James brothers in what came to be known as the James-Younger Gang. Frank James was involved in at least four robberies between 1868 and 1876 that left bank employees or citizens dead.",
    "positions": {
     "gang": {
      "at": [
@@ -1585,7 +1658,7 @@
    "id": "gallatin",
    "title": "Gallatin and the outlaw's name",
    "time": "7 December 1869",
-   "narrative": "Jesse's name reached the newspapers on 7 December 1869, when he and most likely Frank robbed the Daviess County Savings Association in Gallatin. The haul was small. Jesse is believed to have shot the cashier, John Sheets, mistaking him for the militia officer who had killed Bloody Bill Anderson. Their escape through the middle of a posse made the papers, and the governor set a reward. Editor John Newman Edwards then began printing Jesse's letters, turning a killer into a symbol of Confederate defiance.",
+   "narrative": "Jesse James first became well known on 7 December 1869, when he and most likely Frank robbed the Daviess County Savings Association in Gallatin. The haul was small. Jesse is believed to have shot the cashier, John Sheets, mistaking him for the militia officer who had killed Bloody Bill Anderson. The brothers' escape through the middle of a posse shortly afterwards drew newspaper coverage for the first time; Jesse was publicly called an outlaw, and the governor set a reward for his capture. Six months later editor John Newman Edwards began printing Jesse's letters, which with Edwards's admiring editorials helped make him a symbol of Confederate defiance.",
    "positions": {
     "gang": {
      "at": [
@@ -1687,7 +1760,7 @@
    "id": "adair",
    "title": "The first train: Adair",
    "time": "21 July 1873",
-   "narrative": "By now the brothers rode with the Younger brothers John, Jim and Bob, Clell Miller and other ex-Confederates: the James-Younger Gang. On 21 July 1873 they derailed a Rock Island Line train west of Adair, Iowa, and took about three thousand dollars, wearing Ku Klux Klan masks. Former rebels often cast the railroads as symbols of a threatening central power. Later train robberies were gentler: the gang took the express safe and held up passengers only twice. Edwards used that restraint to paint Jesse as a Robin Hood, though nothing shows the money was shared outside the gang.",
+   "narrative": "By now the brothers rode with Cole Younger and his brothers John, Jim and Bob, Clell Miller and other ex-Confederates: the James-Younger Gang. On 21 July 1873 they derailed a Rock Island Line train west of Adair, Iowa, and took about three thousand dollars, wearing Ku Klux Klan masks. Former rebels often cast the railroads as symbols of a threatening central power. Later train robberies were gentler: the gang held up passengers only twice, otherwise taking only the contents of the express safe. Edwards used that restraint to paint Jesse as a Robin Hood, though nothing shows the money was shared outside the gang.",
    "positions": {
     "gang": {
      "at": [
@@ -1797,7 +1870,7 @@
    "id": "pinkerton",
    "title": "The Pinkertons and the farm",
    "time": "1874 - January 1875",
-   "narrative": "In 1874 the Adams Express Company hired the Pinkerton agency. Missouri's ex-Confederates sheltered the gang, so the detectives fared badly: one infiltrator was found dead, and a second pair clashed with the Youngers on 17 March 1874, leaving agent Lull and John Younger dead. Allan Pinkerton made it a personal vendetta. On the night of 25 January 1875 his men threw an incendiary into the James family house, killing Jesse's young half-brother Archie and blowing off their mother's arm. Public anger was fierce, and the legislature came close to praising the outlaws.",
+   "narrative": "In 1874 the Adams Express Company hired the Pinkerton agency. Missouri's ex-Confederates sheltered the gang, so the detectives fared badly: one infiltrator was found dead, and a second pair clashed with the Youngers on 17 March 1874, in a gunfight that left agent Lull, John Younger and a deputy sheriff, Edwin Daniels, dead. Allan Pinkerton made it a personal vendetta. On the night of 25 January 1875 his men threw an incendiary into the James family house, killing Jesse's young half-brother Archie and blowing off their mother's arm. Many residents were outraged, and the Missouri legislature only narrowly defeated a bill that praised the James and Younger brothers and offered them amnesty.",
    "positions": {
     "gang": {
      "at": [
@@ -1857,7 +1930,7 @@
     "month": 3,
     "end": {
      "year": 1875,
-     "month": 4
+     "month": 1
     }
    },
    "camera": {
@@ -1891,7 +1964,7 @@
    "id": "northfield",
    "title": "Disaster at Northfield",
    "time": "7 September 1876",
-   "narrative": "On 7 September 1876 eight men tried the First National Bank of Northfield, Minnesota, a bank the Youngers linked to Republican leaders of Reconstruction. Three entered, two guarded the door and three waited near the bridge. Acting cashier Joseph Heywood refused to open the safe and was shot dead; townspeople took cover and fired back, killing two of the bandits and wounding the rest. A bystander, Nicholas Gustafson, also died. Who fired the shot at Heywood has never been settled.",
+   "narrative": "On 7 September 1876 the gang tried the First National Bank of Northfield, Minnesota. Cole and Bob Younger later said they chose it because they believed it was tied to the Republican Adelbert Ames, Reconstruction governor of Mississippi, and to the Union general Benjamin Butler. Three men entered, two guarded the door and three waited near a bridge. Acting cashier Joseph Heywood refused to open the safe. Outside, townspeople raised the alarm, took cover and fired back, killing two of the bandits and wounding the rest. As the robbers inside fled, one of them shot the unarmed Heywood in the head; historians have not agreed on who fired. The gang also killed Nicholas Gustafson, a Swedish immigrant.",
    "positions": {
     "posse": {
      "state": "hidden",
@@ -2047,7 +2120,7 @@
    "id": "flight",
    "title": "The manhunt and the break-up",
    "time": "September 1876",
-   "narrative": "A manhunt closed in across southern Minnesota, and the sources say the gang is believed to have burned fourteen Rice County mills in the aftermath. The brothers split from the rest and slipped back to Missouri. Militia caught up with the Youngers and one more man; Charlie Pitts died in a gunfight and the Youngers were taken prisoner. Only Frank and Jesse remained free. The James-Younger Gang, as a force, was finished. The brothers' line of retreat is reconstructed, since the source gives only the outcome.",
+   "narrative": "The gang barely escaped Northfield, leaving two dead companions behind, and a large manhunt followed. The James brothers eventually split from the others and escaped to Missouri. The militia soon found the Youngers and one more bandit, Charlie Pitts; Pitts died in a gunfight and the Youngers were taken prisoner. Only Frank and Jesse remained free. Except for the two of them, the James-Younger Gang was destroyed.",
    "positions": {
     "gang": {
      "at": [
@@ -2280,7 +2353,7 @@
    "id": "nashville",
    "title": "Hiding as Howard and Woodson",
    "time": "Late 1876 - 1879",
-   "narrative": "Later in 1876 Jesse and Frank surfaced near Nashville, Tennessee, living as Thomas Howard and B. J. Woodson. Frank seemed to settle into a quiet life, but Jesse stayed restless. Over the next years Tennessee became their home base, until local authorities grew suspicious and the brothers returned to Missouri in 1881. The route south is conjectural, and the source does not give the dates of the move.",
+   "narrative": "Later in 1876 Jesse and Frank surfaced in the Nashville area of Tennessee, living as Thomas Howard and B. J. Woodson. Frank seemed to settle down, but Jesse stayed restless. Tennessee remained their refuge until, by 1881, local authorities grew suspicious and the brothers returned to Missouri.",
    "positions": {
     "youngers": {
      "state": "hidden"
@@ -2457,7 +2530,7 @@
    "id": "glendale",
    "title": "A new gang at Glendale",
    "time": "8 October 1879",
-   "narrative": "In 1879 Jesse recruited a new gang and went back to crime. On 8 October they held up a train at Glendale, Missouri, today part of Independence. Unlike the old guerrillas, the recruits were not battle-hardened; they soon turned on one another or were captured. Jesse grew suspicious, scared one man away, and some believe he killed another. The Glendale point is a best guess, because several places carry the name and the article does not give coordinates.",
+   "narrative": "In 1879 Jesse recruited a new gang and went back to crime. On 8 October they held up a train at Glendale, Missouri, today part of Independence. Unlike the old guerrillas, the recruits were not battle-hardened; they soon turned on one another or were captured. Jesse grew suspicious, scared one man away, and some believe he killed another.",
    "positions": {
     "gang": {
      "at": [
@@ -2702,18 +2775,18 @@
    "id": "south",
    "title": "Alabama and Mississippi",
    "time": "1879 - 1881",
-   "narrative": "The Glendale hold-up opened a spree: the federal paymaster of a canal project was robbed at Killen, Alabama, and two more trains were held up. In 1879 the gang also robbed stores at Washington and Fayette in far western Mississippi and sheltered in abandoned cabins on a plantation near St. Joseph, Louisiana. A posse attacked there, killing two outlaws, though the rest got away. The scattered dates are as the source gives them, so this step spans the later robberies as one move south.",
+   "narrative": "The Glendale hold-up opened a spree: the federal paymaster of a canal project was robbed at Killen, Alabama, and two more trains were held up. In 1879 the gang also robbed two stores in far western Mississippi, at Washington and Fayette, left the second with $2,000 in cash, and sheltered in abandoned cabins on the Kemp Plantation south of St. Joseph, Louisiana. A law enforcement posse attacked there and killed two of the outlaws but failed to capture the whole gang.",
    "positions": {
     "gang": {
      "at": [
-      -91.061,
-      31.712
+      -91.245,
+      31.85
      ]
     },
     "posse": {
      "at": [
-      -91.27243,
-      31.397238
+      -91.297937,
+      31.85
      ]
     }
    },
@@ -2741,6 +2814,10 @@
       [
        -91.061,
        31.712
+      ],
+      [
+       -91.245,
+       31.85
       ]
      ],
      "conjectural": true
@@ -2750,14 +2827,15 @@
      "type": "march",
      "path": [
       [
-       -91.378146,
-       31.352272
+       -91.456746,
+       31.885973
       ],
       [
-       -91.27243,
-       31.397238
+       -91.297937,
+       31.85
       ]
-     ]
+     ],
+     "conjectural": true
     }
    ],
    "date": {
@@ -2803,6 +2881,9 @@
      "active": true,
      "state": "captured",
      "by": "outlaws"
+    },
+    "stjosephla": {
+     "active": true
     },
     "trailsouth": {
      "active": true,
@@ -2886,6 +2967,10 @@
       [
        -91.061,
        31.712
+      ],
+      [
+       -91.245,
+       31.85
       ]
      ]
     }
@@ -2895,7 +2980,7 @@
    "id": "stjoseph",
    "title": "Home to St. Joseph",
    "time": "November 1881",
-   "narrative": "By 1881 the Tennessee authorities were growing suspicious, and the brothers went back to Missouri, where they felt safer. In November Jesse moved his family to St. Joseph, not far from where he had been born. Frank went east to settle in Virginia. Both meant to give up crime, and the gang was now just the two of them. For Jesse, who trusted few men by then, that left an opening for anyone he let into the house.",
+   "narrative": "By 1881 the Tennessee authorities were growing suspicious, and the brothers went back to Missouri, where they felt safer. In November Jesse moved his family to St. Joseph, not far from where he had been born. Frank went east to settle in Virginia. Both meant to give up crime, and the gang was now just the two of them.",
    "positions": {
     "gang": {
      "at": [
@@ -2910,20 +2995,28 @@
      "type": "march",
      "path": [
       [
-       -91.061,
-       31.712
+       -91.245,
+       31.85
       ],
       [
-       -89.5,
-       34.5
+       -89.6,
+       34.0
       ],
       [
-       -91.5,
-       36.5
+       -86.774,
+       36.162
       ],
       [
-       -93.5,
-       38.5
+       -88.5,
+       37.0
+      ],
+      [
+       -90.2,
+       38.63
+      ],
+      [
+       -92.3,
+       39.3
       ],
       [
        -94.847,
@@ -3043,120 +3136,160 @@
        31.712
       ],
       [
-       -90.8923,
-       32.0227
+       -91.245,
+       31.85
       ],
       [
-       -90.7225,
-       32.3332
+       -91.0437,
+       32.1199
       ],
       [
-       -90.5516,
-       32.6435
+       -90.8412,
+       32.3895
       ],
       [
-       -90.3794,
-       32.9535
+       -90.6374,
+       32.6588
       ],
       [
-       -90.206,
-       33.2633
+       -90.4325,
+       32.9277
       ],
       [
-       -90.0314,
-       33.5728
+       -90.2263,
+       33.1963
       ],
       [
-       -89.8556,
-       33.8822
+       -90.0188,
+       33.4645
       ],
       [
-       -89.6784,
-       34.1912
+       -89.8101,
+       33.7324
       ],
       [
-       -89.5,
-       34.5
+       -89.6,
+       34.0
       ],
       [
-       -89.7446,
-       34.7518
+       -89.2933,
+       34.2434
       ],
       [
-       -89.9907,
-       35.0031
+       -88.9848,
+       34.486
       ],
       [
-       -90.2384,
-       35.2538
+       -88.6746,
+       34.7279
       ],
       [
-       -90.4875,
-       35.5041
+       -88.3625,
+       34.969
       ],
       [
-       -90.7383,
-       35.7539
+       -88.0485,
+       35.2092
       ],
       [
-       -90.9906,
-       36.0031
+       -87.7327,
+       35.4487
       ],
       [
-       -91.2445,
-       36.2518
+       -87.4151,
+       35.6873
       ],
       [
-       -91.5,
-       36.5
+       -87.0955,
+       35.9251
       ],
       [
-       -91.7442,
-       36.7518
+       -86.774,
+       36.162
       ],
       [
-       -91.99,
-       37.0031
+       -87.1162,
+       36.3316
       ],
       [
-       -92.2375,
-       37.2539
+       -87.4599,
+       36.5002
       ],
       [
-       -92.4866,
-       37.5042
+       -87.8051,
+       36.6678
       ],
       [
-       -92.7374,
-       37.754
+       -88.1518,
+       36.8344
       ],
       [
-       -92.9899,
-       38.0032
+       -88.5,
+       37.0
       ],
       [
-       -93.2441,
-       38.2519
+       -88.7782,
+       37.2733
       ],
       [
-       -93.5,
-       38.5
+       -89.0584,
+       37.546
       ],
       [
-       -93.7655,
-       38.755
+       -89.3406,
+       37.8181
       ],
       [
-       -94.033,
-       39.0095
+       -89.625,
+       38.0894
       ],
       [
-       -94.3024,
-       39.2633
+       -89.9114,
+       38.36
       ],
       [
-       -94.5737,
-       39.5165
+       -90.2,
+       38.63
+      ],
+      [
+       -90.6168,
+       38.767
+      ],
+      [
+       -91.0352,
+       38.9025
+      ],
+      [
+       -91.4552,
+       39.0365
+      ],
+      [
+       -91.8768,
+       39.169
+      ],
+      [
+       -92.3,
+       39.3
+      ],
+      [
+       -92.7221,
+       39.382
+      ],
+      [
+       -93.1452,
+       39.4625
+      ],
+      [
+       -93.5692,
+       39.5414
+      ],
+      [
+       -93.9942,
+       39.6189
+      ],
+      [
+       -94.4201,
+       39.6947
       ],
       [
        -94.847,
@@ -3170,7 +3303,7 @@
    "id": "death",
    "title": "Killed by Robert Ford",
    "time": "3 April 1882",
-   "narrative": "With his gang nearly gone, Jesse trusted only Charley and Robert Ford, who lived with his family. Robert had already bargained with Governor Crittenden, who had turned to the railroads and express companies for a bounty of five thousand dollars on each brother. On 3 April 1882, as Jesse stood on a chair to straighten a picture, Robert shot him in the back of the head. The Fords were sentenced to hang and pardoned the same day, which hinted that the governor knew a killing was planned. Jesse's death became a national sensation.",
+   "narrative": "With his gang nearly gone, Jesse trusted only Charley and Robert Ford, whom he had asked to move in with him and his family. Robert had already negotiated in secret with Governor Crittenden, who, barred by law from offering a large reward, had turned to the railroad and express companies for a bounty of five thousand dollars for the delivery of each brother and five thousand more for the conviction of either. On 3 April 1882, as Jesse stood on a chair to clean a dusty picture, Robert shot him in the back of the head. Later, in the course of a single day, the Fords were indicted, pleaded guilty, were sentenced to hang and were pardoned by the governor; the quick pardon suggested he knew they meant to kill Jesse rather than capture him. Jesse's death became a national sensation.",
    "positions": {
     "gang": {
      "state": "killed"

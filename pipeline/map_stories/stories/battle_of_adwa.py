@@ -1,27 +1,44 @@
 """Battle of Adwa, 1 March 1896 — map story builder.
 
-Anchors: Adwa town and Abba Garima monastery from OSM (places); Sauria camp from the
-Wikidata P625 of the battle (38.973, 14.019). Hills Rajo, Belah, Semaiata, Kidane Mehret and the
-Mariam Shewito valley are not found by `places` near the real field, so they are placed where
-the mainstream reconstruction implies (all conjectural), roughly 4-10 km S/SE of Adwa.
-Orientation: Italians marched north (night 28 Feb-1 Mar) from Sauria in three parallel columns,
-Albertone left (west), Arimondi centre, Dabormida right (east), Ellena reserve behind Arimondi;
-the Ethiopians came down from the Adwa camps facing south/south-east. Dabormida drifted east
-into the Mariam Shewito valley; Albertone strayed north-west toward Abba Garima.
-Sources: Wikipedia (Battle of Adwa) via research tool.
+Anchors from OSM (`places`): Adwa town; Abba Garima monastery and the Aba Gerima peak (Mount
+Abba Gerima); the village of Mariam Shewito; the locality Rebbi Arienni (rounded to the
+arc-minute, so treated as conjectural); Yeha (the DB point agrees within 0.3 km). Sauria is not
+found: it is put 26 km from Adwa (the distance the Dabormida and Arimondi articles give from
+Menelik's camp) to the east-north-east, on the line of the retreat to Adi Keyh, since Ragni's
+survivors went "towards the old Italian camp in Saurià ... then headed towards Adi Keyh".
+Orientation, from the articles: the Italians marched west on "the hill east of Adwa"; Albertone
+(left, so south) was to keep "west toward the Kidane Mehret Pass" and was led as far as Mount Abba
+Gerima, 6.4 km beyond Erarà hill; Dabormida (right, so north) went by the Spur of Belah and then
+"westward" into the west-east arm of the Mariam Shewito valley, about 3 miles north of Albertone;
+Arimondi's line ran from Mount Rajo (left) to Belah (right), with the Zeban Daaro spur north-west
+of Belah; Ellena held the Rebbi Arienni; the retreat ran toward Yeha, Adi Ugri and Adi Keyh, i.e.
+north and north-east. Rajo, Belah, Semaiata, Kidane Mehret, Erarà and Zeban Daaro are placed by
+those relations (all conjectural). The battle's own Wikidata P625 (38.973, 14.019) lies about
+16 km south of Abba Garima, away from every place the accounts name, and is not used.
+Sources: Wikipedia (Battle of Adwa, First Italo-Ethiopian War, Baratieri, Dabormida, Albertone,
+Arimondi) via the research tool.
 """
-from pipeline.map_stories.geo import local, offset
+from pipeline.map_stories.geo import dest, offset
 from pipeline.map_stories.layout import Story, local_frame
 
-ANCHOR = (38.945, 14.110)
-P = local_frame(ANCHOR)
-ADWA = (38.89116, 14.16707)
-GARIMA = (38.95246, 14.16036)
-SAURIA = (38.97333, 14.01889)
+ADWA = (38.89116, 14.16707)         # OSM town
+GARIMA = (38.95246, 14.16036)       # OSM monastery
+REBBI = (39.01667, 14.23333)        # OSM locality "Rebbi Arienni" (arc-minute precision)
+YEHA = (39.01791, 14.28596)         # OSM village; DB 39.0167, 14.2833
+SAURIA = dest(ADWA, 70, 26_000)     # conjectural, see above
+ANCHOR = GARIMA
+P = local_frame(ANCHOR)             # Aba Gerima peak P(-672, 148); Mariam Shewito village P(428, 6448)
 
-RIDGE_RAJO_BELAH = [list(p) for p in [P(-900, -300), P(100, -250), P(1100, -450), P(2200, -650)]]
-KIDANE_MEHRET_RIDGE = [list(p) for p in [P(-2900, 1900), P(-2200, 1700), P(-1500, 1600)]]
-APPROACH_ROAD = [list(p) for p in [SAURIA, P(2800, -6500), P(1800, -3000), P(300, 0), ADWA]]
+KIDANE = P(0, 700)          # Enda Kidane Mehret, at the foot of Mount Abba Gerima (conjectural)
+SEMAIATA_W = P(1500, 1200)  # western slopes of Mount Semaiata (conjectural)
+ERARA = P(5200, 4400)       # Erarà hill, about 6.4 km east of the real Kidane Meret (conjectural)
+RAJO = P(4300, 3400)        # Mount Rajo, south end of Arimondi's line (conjectural)
+BELAH = P(4900, 5600)       # Mount Belah, north end of Arimondi's line (conjectural)
+ZEBAN = P(3900, 6500)       # Zeban Daaro spur, north-west of Belah (conjectural)
+
+RIDGE_RAJO_BELAH = [list(p) for p in [P(4100, 3000), RAJO, P(4600, 4500), BELAH, P(4800, 6000)]]
+KIDANE_MEHRET_RIDGE = [list(p) for p in [P(-400, 500), P(800, 800), P(2000, 1400)]]
+APPROACH_ROAD = [list(p) for p in [SAURIA, P(12000, 8700), P(7400, 7700), ERARA, SEMAIATA_W, KIDANE]]
 
 
 def ring(c, rx, ry, rot=0):
@@ -40,17 +57,17 @@ def build() -> dict:
         wrongly reported the Ethiopians scattered across the hills, foraging. Baratieri decided on a night
         march to seize high ground from which to meet the Ethiopians. Unknown to him, Menelik's army had
         exhausted what the local peasants could supply, and the emperor planned to break camp.""")
-    st.put("it-albertone", at=P(1700, -9600), facing=0, width=450, depth=80, state="ready")
-    st.put("it-arimondi", at=P(2800, -9500), facing=0, width=400, depth=80, state="ready")
-    st.put("it-dabormida", at=P(3800, -9300), facing=0, width=500, depth=90, state="ready")
-    st.put("it-ellena", at=P(2800, -10300), facing=0, width=350, depth=80, state="ready")
-    st.put("it-baratieri", at=P(2800, -9900), facing=0, width=40, depth=40)
-    st.put("et-menelik", at=P(-5200, 5300), facing=180, width=900, depth=300, state="ready")
-    st.put("et-taytu", at=P(-6400, 6200), facing=180, width=300, depth=120, state="ready")
-    st.put("et-makonnen", at=P(-2300, 5500), facing=180, width=700, depth=300, state="ready")
-    st.put("et-alula", at=P(-3900, 6800), facing=180, width=600, depth=250, state="ready")
-    st.put("et-mikael", at=P(-4500, 4400), facing=180, width=600, depth=250, state="ready")
-    st.put("et-tekle", at=P(-6800, 4700), facing=180, width=300, depth=150, state="ready")
+    st.put("it-albertone", at=offset(SAURIA, -300, -700), facing=260, width=450, depth=80, state="ready")
+    st.put("it-arimondi", at=offset(SAURIA, -300, 0), facing=260, width=400, depth=80, state="ready")
+    st.put("it-dabormida", at=offset(SAURIA, -300, 700), facing=260, width=500, depth=90, state="ready")
+    st.put("it-ellena", at=offset(SAURIA, 500, 0), facing=260, width=350, depth=80, state="ready")
+    st.put("it-baratieri", at=offset(SAURIA, 200, 300), facing=260, width=40, depth=40)
+    st.put("et-menelik", at=P(-5200, 1800), facing=90, width=900, depth=300, state="ready")
+    st.put("et-taytu", at=P(-5900, 200), facing=90, width=300, depth=120, state="ready")
+    st.put("et-makonnen", at=P(-4300, 3600), facing=90, width=700, depth=300, state="ready")
+    st.put("et-alula", at=P(-3600, 600), facing=90, width=600, depth=250, state="ready")
+    st.put("et-mikael", at=P(-4400, 2700), facing=90, width=600, depth=250, state="ready")
+    st.put("et-tekle", at=P(-4200, -900), facing=90, width=300, depth=150, state="ready")
 
     # --- 2 night march
     st.step("night-march", "The night march", "Night of 29 February to 1 March", """
@@ -60,11 +77,11 @@ def build() -> dict:
         the maps were based on local accounts and the guides' names for passes did not match the paper. The
         brigades were meant to support each other by crossfire; instead they strung out over broken ground, and
         contact between columns was soon lost.""")
-    st.put("it-dabormida", at=P(3300, -4500), move="march")
-    st.put("it-arimondi", at=P(1500, -4800), move="march")
-    st.put("it-albertone", at=P(-300, -3800), move="march")
-    st.put("it-ellena", at=P(1500, -6400), move="march")
-    st.put("it-baratieri", at=P(1500, -5400), move="march")
+    st.put("it-dabormida", at=P(12600, 10200), move="march")
+    st.put("it-arimondi", at=P(12300, 9100), move="march")
+    st.put("it-albertone", at=P(12000, 7900), move="march")
+    st.put("it-ellena", at=P(15000, 9300), move="march")
+    st.put("it-baratieri", at=P(14700, 9600), move="march")
 
     # --- 3 Albertone strays
     st.step("albertone-strays", "Albertone strays ahead", "2:30 a.m. to dawn", """
@@ -74,12 +91,12 @@ def build() -> dict:
         others, cut off from the army. At the start of the day Awalom of Enticho, an Ethiopian informant
         working as Baratieri's interpreter, reported the Italian movements to Ras Alula, who alerted the
         commanders facing Albertone.""", conjectural=True)
-    st.put("it-albertone", at=P(-1500, 2900), move="advance", conjectural=True)
-    st.put("it-arimondi", at=P(1000, -1000), move="advance", conjectural=True)
-    st.put("it-dabormida", at=P(3300, -1700), move="advance", conjectural=True)
-    st.put("it-ellena", at=P(1000, -2800), move="advance", conjectural=True)
-    st.put("it-baratieri", at=P(900, -1900), move="advance")
-    st.note(P(-1500, 3900), "Albertone ahead and isolated", "label", conjectural=True)
+    st.put("it-albertone", at=KIDANE, move="advance", via=(P(7400, 7700), ERARA), conjectural=True)
+    st.put("it-arimondi", at=P(6400, 7300), move="advance", conjectural=True)
+    st.put("it-dabormida", at=P(6600, 8700), move="advance", conjectural=True)
+    st.put("it-ellena", at=P(8600, 8200), move="advance", conjectural=True)
+    st.put("it-baratieri", at=P(8300, 7900), move="advance")
+    st.note(P(200, 1800), "Albertone ahead and isolated", "label", conjectural=True)
 
     # --- 4 first clash
     st.step("first-clash", "The Ethiopians strike Albertone", "c. 6 a.m.", """
@@ -88,15 +105,13 @@ def build() -> dict:
         Albertone back to the western slopes of Semaiata. Two mountain batteries stayed forward with orders to
         hold to the last, and were overrun, their commanders killed. Columns under Tekle Haymanot, Mikael,
         Makonnen, Olie and the Wagshum came into action.""", conjectural=True)
-    st.put("it-albertone-guns", at=P(-2200, 2600), facing=0, width=120, depth=60, state="engaged")
-    st.put("it-albertone", at=P(-1700, 2200), move="retreat", state="engaged", conjectural=True)
-    st.put("et-alula", at=P(-3000, 4200), facing=150, width=800, depth=250, move="attack", state="engaged")
-    st.put("et-mikael", at=P(-4200, 3200), facing=140, width=700, depth=250, move="advance", state="engaged")
-    st.put("et-tekle", at=P(-5200, 3600), facing=150, width=400, depth=150, move="advance")
-    st.put("et-makonnen", at=P(-700, 5000), facing=150, width=800, depth=300, move="advance")
-    st.put("et-menelik", at=P(-4800, 4500), facing=150, width=900, depth=300, move="advance")
-    st.put("et-taytu", at=P(-5600, 5300), facing=150, move="advance")
-    st.note(P(-2400, 2700), "Two batteries overrun", "clash")
+    st.put("it-albertone-guns", at=P(-300, 600), facing=270, width=120, depth=60, state="engaged")
+    st.put("it-albertone", at=SEMAIATA_W, move="retreat", state="engaged", conjectural=True)
+    st.put("et-alula", at=P(-1200, 800), facing=90, width=800, depth=250, move="attack", state="engaged")
+    st.put("et-mikael", at=P(-1800, 2500), facing=115, width=700, depth=250, move="advance", state="engaged")
+    st.put("et-tekle", at=P(-2300, -700), facing=70, width=400, depth=150, move="advance")
+    st.put("et-makonnen", at=P(-2600, 3800), facing=80, width=800, depth=300, move="advance")
+    st.note(P(-500, 100), "Two batteries overrun", "clash")
 
     # --- 5 Dabormida drifts
     st.step("dabormida-drifts", "Dabormida drifts away", "7 to 9 a.m.", """
@@ -105,12 +120,14 @@ def build() -> dict:
         to the right, and a gap of about two miles opened between his brigade and the rest. Ras Makonnen
         lunged into the gap, and the two forces met in the valley, where Dabormida's brigade fought off four
         attacks. Menelik and Taytu arrived on the field at eight, but remained in reserve.""", conjectural=True)
-    st.put("it-dabormida", at=P(4600, 1900), facing=20, width=900, depth=250, move="advance", state="engaged", conjectural=True)
-    st.put("et-makonnen", at=P(3300, 3600), facing=190, width=900, depth=300, move="attack", state="engaged")
-    st.put("it-arimondi", at=P(900, -300), facing=330, width=500, depth=100, move="advance", conjectural=True)
-    st.put("et-alula", at=P(-3200, 3600), state="engaged")
+    st.put("it-dabormida", at=P(1800, 5500), facing=260, width=900, depth=250, move="advance", via=(BELAH,), state="engaged", conjectural=True)
+    st.put("et-makonnen", at=P(1300, 4400), facing=20, width=900, depth=300, move="attack", state="engaged")
+    st.put("it-arimondi", at=P(4600, 4500), facing=260, width=800, depth=100, move="advance", conjectural=True)
+    st.put("et-alula", at=P(-700, 900), state="engaged")
     st.put("it-albertone", state="engaged")
-    st.note(P(3000, 500), "Gap of about two miles", "label", conjectural=True)
+    st.put("et-menelik", at=P(-2600, 1500), move="advance")
+    st.put("et-taytu", at=P(-3300, 300), move="advance")
+    st.note(P(3100, 4900), "Gap of about two miles", "label", conjectural=True)
     st.pin("it-baratieri", "it-arimondi")
 
     # --- 6 Albertone routs
@@ -120,12 +137,12 @@ def build() -> dict:
         Mengesha urged him to throw in his reserve of 25,000 men. His guard struck the Italians head-on, while
         Taytu's troops attacked on the right and Mikael's on the left. At 8:30 Albertone's brigade was outflanked and its fighting retreat became a rout. The covering
         batteries were taken, Major De Rosa fell, and Albertone, his mule hit, was captured.""", conjectural=True)
-    st.put("it-albertone", at=P(-300, 300), move="rout", state="routed", conjectural=True)
+    st.put("it-albertone", at=P(3300, 3000), move="rout", state="routed", conjectural=True)
     st.put("it-albertone-guns", state="destroyed")
-    st.put("et-menelik", at=P(-2300, 2200), facing=140, width=1100, depth=300, move="charge", state="engaged")
-    st.put("et-taytu", at=P(-3500, 2400), facing=140, width=300, depth=120, move="flank", state="engaged")
-    st.put("et-mikael", at=P(-1400, 3500), facing=170, move="flank")
-    st.note(P(-1300, 1900), "Albertone captured", "capture", conjectural=True)
+    st.put("et-menelik", at=P(100, 1300), facing=90, width=1100, depth=300, move="charge", state="engaged")
+    st.put("et-taytu", at=P(600, -300), facing=35, width=300, depth=120, move="flank", state="engaged")
+    st.put("et-mikael", at=P(400, 2700), facing=140, move="flank")
+    st.note(P(1900, 1700), "Albertone captured", "capture", conjectural=True)
 
     # --- 7 centre attacked
     st.step("arimondi-attacked", "Arimondi's hills under attack", "9 to 11 a.m.", """
@@ -135,14 +152,14 @@ def build() -> dict:
         unexpectedly occupied the rocky spur of Zeban Daaro north-west of Belah and outflanked the Italian
         right. Stevani sent two Bersaglieri companies to retake it, but only 40 men managed to scale the rock
         face, and they were swept away.""", conjectural=True)
-    st.put("it-stevani", at=P(1900, -800), facing=330, width=300, depth=60, state="engaged", conjectural=True)
-    st.put("it-galliano", at=P(-700, -250), facing=330, width=250, depth=60, state="engaged", conjectural=True)
-    st.put("it-arimondi", at=P(900, -600), state="engaged")
-    st.put("et-menelik", at=P(500, 800), facing=160, width=1200, depth=350, move="attack", state="engaged")
-    st.put("et-mikael", at=P(-1900, 800), facing=140, width=700, depth=250, move="attack", state="engaged")
-    st.put("et-taytu", at=P(-2200, 1700), facing=140, move="advance", state="engaged")
-    st.put("it-albertone", at=P(300, -1000), move="retreat", state="routed", conjectural=True)
-    st.note(P(1000, 900), "Zeban Daaro spur taken", "clash", conjectural=True)
+    st.put("it-stevani", at=P(4800, 5500), facing=270, width=300, depth=60, state="engaged", conjectural=True)
+    st.put("it-galliano", at=P(4000, 3000), facing=250, width=250, depth=60, state="engaged", conjectural=True)
+    st.put("it-arimondi", state="engaged")
+    st.put("et-menelik", at=ZEBAN, facing=135, width=1200, depth=350, move="attack", state="engaged")
+    st.put("et-mikael", at=P(2700, 2600), facing=75, width=700, depth=250, move="attack", state="engaged")
+    st.put("et-taytu", at=P(2600, 1600), facing=60, move="advance", state="engaged")
+    st.put("it-albertone", at=P(5600, 3900), move="retreat", state="routed", conjectural=True)
+    st.note(P(3900, 7000), "Zeban Daaro spur taken", "clash", conjectural=True)
 
     # --- 8 centre collapses
     st.step("centre-collapses", "The centre collapses", "c. 11 a.m. to noon", """
@@ -152,12 +169,12 @@ def build() -> dict:
         overwhelmed. Pressed in front and outflanked on both sides, Arimondi's brigade gave way about noon, and
         Baratieri ordered a general retreat toward Adi Ugri and Adi Keyh.""", conjectural=True)
     st.put("it-galliano", state="destroyed")
-    st.put("it-ellena", at=P(1100, -1900), facing=330, width=450, depth=90, move="advance", state="engaged", conjectural=True)
+    st.put("it-ellena", at=P(4900, 3300), facing=250, width=450, depth=90, move="advance", state="engaged", conjectural=True)
     st.put("it-arimondi", state="wavering")
     st.put("it-stevani", state="wavering")
-    st.put("et-menelik", at=P(400, 100), facing=170, move="attack", state="engaged")
-    st.put("et-mikael", at=P(-1000, -300), facing=150, move="attack", state="engaged")
-    st.note(P(-600, -700), "Galliano killed after battalion breaks", "death", conjectural=True)
+    st.put("et-menelik", at=P(4300, 5900), facing=150, move="attack", state="engaged")
+    st.put("et-mikael", at=P(3300, 3000), facing=75, move="attack", state="engaged")
+    st.note(P(3700, 2600), "Galliano killed after battalion breaks", "death", conjectural=True)
 
     # --- 9 retreat and pursuit
     st.step("retreat-pursuit", "Retreat and pursuit", "Noon to 3 p.m.", """
@@ -166,12 +183,13 @@ def build() -> dict:
         the fugitives. Barely a hundred Alpini under Captain Cella formed a rearguard and were annihilated,
         buying time for the rest. Between 2:30 and 3 p.m. Colonel Brusati built another rearguard on a height
         between Yeha and Kokma, and the Italian retreat continued through the night until 3 a.m.""", conjectural=True)
-    st.put("it-arimondi", at=P(1500, -4400), facing=180, move="retreat", state="routed", conjectural=True)
-    st.put("it-stevani", at=P(2400, -3800), facing=180, move="retreat", state="routed", conjectural=True)
-    st.put("it-ellena", at=P(500, -4600), facing=180, move="retreat", state="routed", conjectural=True)
-    st.put("et-mikael", at=P(900, -2800), facing=180, width=700, depth=250, move="pursuit", state="engaged", conjectural=True)
-    st.put("et-menelik", at=P(500, -900), facing=180, move="pursuit", conjectural=True)
-    st.note(P(1000, -2000), "Cella's Alpini rearguard destroyed", "death", conjectural=True)
+    st.put("it-arimondi", at=P(6800, 9400), facing=30, move="retreat", state="routed", conjectural=True)
+    st.put("it-stevani", at=P(7700, 10100), facing=30, move="retreat", state="routed", conjectural=True)
+    st.put("it-ellena", at=P(6000, 8700), facing=30, move="retreat", state="routed", conjectural=True)
+    st.put("et-mikael", at=P(5600, 7300), facing=30, width=700, depth=250, move="pursuit", state="engaged", conjectural=True)
+    st.put("et-menelik", at=P(5000, 6500), facing=30, move="pursuit", conjectural=True)
+    st.note(P(6400, 7900), "Cella's Alpini rearguard destroyed", "death", conjectural=True)
+    st.note(P(6900, 12700), "Brusati's rearguard, between Yeha and Kokma", "event", conjectural=True)
 
     # --- 10 Dabormida
     st.step("dabormida-falls", "Dabormida's last attack", "10 a.m. to evening", """
@@ -183,10 +201,10 @@ def build() -> dict:
         Erara heights so that many could escape. Dabormida disappeared in the last stages of the fighting, and
         the battle ended with the fall of his column; in the evening its survivors, now under Colonel Ragni,
         began their final retreat.""", conjectural=True)
-    st.put("et-makonnen", at=P(4300, 3000), facing=200, width=1000, depth=300, move="attack", state="engaged")
-    st.put("et-menelik2", at=P(3100, 600), start=P(1000, 1500), facing=60, width=700, depth=250, move="flank", state="engaged", conjectural=True)
-    st.put("it-dabormida", at=P(4300, 1700), facing=190, move="attack", state="routed", conjectural=True)
-    st.note(P(4900, 700), "Rayneri holds the way to Erara", "event", conjectural=True)
+    st.put("et-makonnen", at=P(700, 5300), facing=80, width=1000, depth=300, move="attack", state="engaged")
+    st.put("et-menelik2", at=P(2900, 6100), start=ZEBAN, facing=200, width=700, depth=250, move="flank", state="engaged", conjectural=True)
+    st.put("it-dabormida", at=P(2600, 5200), facing=100, move="retreat", state="routed", conjectural=True)
+    st.note(P(4000, 4800), "Rayneri holds the way to Erara", "event", conjectural=True)
 
     # --- 11 aftermath
     st.step("aftermath", "A victory that held", "Evening, 1 March 1896", """
@@ -197,13 +215,14 @@ def build() -> dict:
         of rations, and facing the coming rains. He limited his demands to little more than the abrogation of
         the Treaty of Wuchale. Italy signed the Treaty of Addis Ababa,
         recognised Ethiopian independence, and Crispi's government fell.""")
-    st.put("it-ellena", at=P(500, -7000), move="retreat", state="routed", conjectural=True)
-    st.put("it-arimondi", at=P(1300, -7400), move="retreat", conjectural=True)
-    st.put("it-stevani", at=P(2300, -7000), move="retreat", conjectural=True)
+    st.put("it-ellena", at=P(6600, 11300), move="retreat", state="routed", conjectural=True)
+    st.put("it-arimondi", at=P(7400, 11800), move="retreat", conjectural=True)
+    st.put("it-stevani", at=P(8200, 11500), move="retreat", conjectural=True)
+    st.put("it-dabormida", at=P(6600, 7800), move="retreat", via=(ERARA,), conjectural=True)
     st.hide("it-albertone")
-    st.put("et-menelik", at=P(500, -900), state="ready")
-    st.put("et-mikael", at=P(900, -2800), state="ready")
-    st.put("et-makonnen", at=P(4300, 3000), state="ready")
+    st.put("et-menelik", state="ready")
+    st.put("et-mikael", state="ready")
+    st.put("et-makonnen", state="ready")
 
     return st.doc(
         slug="battle-of-adwa", kind="battle",
@@ -219,7 +238,7 @@ def build() -> dict:
         suffered by European powers during the Scramble for Africa. Positions of hills and valleys are
         reconstructed.""",
         outcome="Decisive Ethiopian victory; Italy recognised Ethiopian independence in the Treaty of Addis Ababa.",
-        uncertainty="""Only Adwa and Abba Garima are fixed points; the Sauria camp, the hills, the Mariam Shewito valley
+        uncertainty="""Only Adwa, Abba Garima and Yeha are fixed points; the Sauria camp, the hills, the Mariam Shewito valley
         and all unit positions are reconstructions. Baratieri's council of war and decision to attack are dated to 28 February in some accounts and to the evening of
         29 February in another. The columns left at about 9 p.m. with Ellena an hour behind, or at
         9:30 p.m. on 29 February with Ellena three hours behind; one account has the troops set out shortly
@@ -279,10 +298,12 @@ def build() -> dict:
         terrain=[
             {"id": "adwa", "kind": "town", "label": "Adwa", "at": list(ADWA)},
             {"id": "garima", "kind": "building", "label": "Abba Garima monastery", "at": list(GARIMA)},
-            {"id": "sauria", "kind": "camp", "label": "Italian camp (Sauria)", "area": ring(SAURIA, 500, 400), "conjectural": True},
+            {"id": "yeha", "kind": "town", "label": "Yeha", "at": list(YEHA)},
+            {"id": "sauria", "kind": "camp", "label": "Italian camp (Sauria)", "area": ring(SAURIA, 900, 900), "conjectural": True},
             {"id": "road", "kind": "road", "label": "Track from Sauria", "line": APPROACH_ROAD, "conjectural": True},
+            {"id": "rebbi", "kind": "pass", "label": "Rebbi Arayeni", "at": list(REBBI), "conjectural": True},
             {"id": "rajo-belah", "kind": "ridge", "label": "Rajo and Belah heights", "line": RIDGE_RAJO_BELAH, "conjectural": True},
             {"id": "kidane", "kind": "ridge", "label": "Kidane Mehret heights", "line": KIDANE_MEHRET_RIDGE, "conjectural": True},
-            {"id": "shewito", "kind": "field", "label": "Mariam Shewito valley", "area": ring(P(4400, 2200), 1300, 900, 20), "conjectural": True},
+            {"id": "shewito", "kind": "field", "label": "Mariam Shewito valley", "area": ring(P(2000, 5900), 2600, 800, 0), "conjectural": True},
         ],
     )

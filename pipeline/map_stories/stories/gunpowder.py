@@ -2,7 +2,7 @@
 Sources: Wikipedia 'Gunpowder' (China, Middle East, Europe, India, Southeast Asia), plus the lead articles on
 Tanegashima, the Fall of Constantinople, the sieges of Diu and Algeciras, read through `brief` and `research`.
 Anchors: battle and city points from P625 (brief) or OSM through `places`. Reconstructed: every transmission route
-and every area hull (the sources give no routes), Angkor and the sea legs, the Portuguese voyage to Tanegashima.
+and every area hull (the sources give no routes), Angkor and the sea legs, the junk's approach to Tanegashima; Ottoman route to Diu not drawn.
 Left out: no trans-Pacific legs."""
 from pipeline.map_stories.layout import Story, ent, when
 from pipeline.map_stories.wide import chain, city, conj, hull, march, region, sea_chain, site
@@ -29,17 +29,16 @@ ANGKOR = (103.86, 13.41)
 MAJAPAHIT = (112.5, -7.7)
 JAPANWRECK = (129.99, 33.48)
 TANEGA = (130.996, 30.592)
-LISBON = (-9.139, 38.722)
+EDIRNE = (26.5736, 41.673)
+GOA = (73.9118, 15.5024)
+SAMARKAND = (66.96, 39.65)
 
-SILK = [KAIFENG, (108.94, 34.34), (94.66, 40.14), (66.96, 39.65), BAGHDAD]
+SILK = [KAIFENG, (108.94, 34.34), (94.66, 40.14), SAMARKAND, BAGHDAD]
 SILK2 = [BAGHDAD, DAMASCUS, CAIRO]
-STEPPE = [(66.96, 39.65), (52.0, 44.0), (38.0, 47.0), MOHI]
-MED = [(29.9, 31.2), (18.0, 34.5), (8.0, 37.3), (-2.0, 36.4), ALGECIRAS]
-INDIA = [(66.96, 39.65), (69.2, 34.5), (71.1, 34.1), DELHI]
-JAVA = [QUANZHOU, (115.0, 20.0), (110.0, 10.0), (108.0, 3.0), (110.0, -4.5), (112.5, -6.6)]
-PORT = [LISBON, (-14.0, 30.0), (-20.0, 10.0), (-10.0, -25.0), (20.0, -36.0), (41.0, -19.0), (55.0, -5.0), (73.8, 15.5),
-        (80.0, 5.0), (98.0, 5.0), (102.25, 2.19), (108.0, 9.0), (115.0, 17.0), (124.0, 27.0), TANEGA]
-IND_SEA = [(73.8, 15.5), DIU]
+STEPPE = [SAMARKAND, (52.0, 44.0), (38.0, 47.0), MOHI]
+MED = [(29.9, 31.2), (18.0, 34.5), (13.5, 35.6), (11.6, 37.35), (8.0, 37.8), (-2.0, 36.4), ALGECIRAS]
+INDIA = [SAMARKAND, (69.2, 34.5), (71.1, 34.1), DELHI]
+JAVA = [QUANZHOU, (115.0, 20.0), (111.5, 18.0), (109.8, 15.5), (109.8, 12.5), (108.8, 9.5), (107.2, 4.0), (110.0, -4.5), (112.5, -6.6)]
 
 
 def build() -> dict:
@@ -52,7 +51,7 @@ def build() -> dict:
     OTT = ("Ottoman Empire", "Q12560")
     DEL = ("Delhi Sultanate", "Q229411")
 
-    st.step("alchemy", "Fire medicine in Daoist workshops", "808 to about 860",
+    st.step("alchemy", "Fire medicine in Daoist workshops", "Ninth century",
             """The oldest sure traces of gunpowder are recipes in Daoist alchemical texts of Tang China: a formula of sulfur, saltpeter and birthwort in a text of 808, and, about fifty years later, a warning that heated sulfur, realgar and saltpeter had burned the hands and faces of experimenters and a whole house down. Saltpeter was already known in China, mostly from Sichuan, Shanxi and Shandong. The Chinese name huoyao, fire medicine, keeps the memory of a search for an elixir that produced a hazard instead.""",
             date=when(808, end=(860, 12)), camera={"center": [110.0, 34.0], "zoom": 4.6},
             entities=[ent(*CN, role="where the recipes were written", show=True), ent("Gunpowder", "Q12861", role="the subject")])
@@ -62,21 +61,21 @@ def build() -> dict:
     conj(st)
 
     st.step("904", "First use in war", "904",
-            """The first recorded military use of the new mixture dates to 904, in the form of incendiary projectiles. At this stage the powder was a fire weapon more than an explosive. Through the tenth century it armed fire arrows, and the Song court later produced hundreds of thousands of them for its garrisons, a figure the sources give for 1083. Bombs and early fire lances followed in the twelfth century. Gunpowder had moved from the alchemist's bench to the arsenal.""",
-            date=when(904, end=(1083, 12)), entities=[ent(*SONG, role="arsenals from the tenth century", show=True)])
+            """The first recorded military use of the new mixture dates to 904, in the form of incendiary projectiles. At this stage the powder was a fire weapon more than an explosive. From at least the tenth century it armed fire arrows, and by 1083 the Song court was producing hundreds of thousands of them for its garrisons. Bombs and the first fire lances became prominent in the twelfth century. Gunpowder had moved from the alchemist's bench to the arsenal.""",
+            date=when(904, end=(1083, 12)), entities=[ent(*CN, role="ruled China in 904"), ent(*SONG, role="arsenals from the tenth century", show=True)])
     st.state("china", area=hull(SICHUAN, SHANXI, SHANDONG, KAIFENG, DEAN, km=80))
 
-    st.step("wujing", "The first formula in print", "1040 to 1044",
-            """Between 1040 and 1044 the court official Zeng Gongliang wrote down the earliest surviving gunpowder formulas in the Wujing Zongyao, a military compendium of the Song. Its mixtures held at most half saltpeter, too little to explode, so they burned rather than burst. The book also mentions slow matches for flamethrowers and fireworks. Sources note it had little immediate effect on warfare: the wars against the Tanguts that century do not mention gunpowder.""",
+    st.step("wujing", "The Song military formula", "1040 to 1044",
+            """Between 1040 and 1044 the court official Zeng Gongliang wrote the Wujing Zongyao, a military compendium of the Song that holds the earliest chemical formula for gunpowder. Its mixtures held at most half saltpeter, too little to explode, so they burned rather than burst. The book also mentions slow matches for flamethrowers and fireworks. There is little evidence that it had any immediate effect on warfare: the chronicles of the wars against the Tanguts that century do not mention its use.""",
             date=when(1040, end=(1044, 12)), entities=[ent(*SONG, show=True), ent("Zeng Gongliang", "Q8069062", role="author")])
 
     st.step("dean", "Fire lances at De'an", "1132",
-            """In 1132 Song defenders used fire lances, tubes that threw flame and sometimes pellets, at the siege of De'an against the Jin, the first recorded use of the type. In the Jin-Song wars both sides refined bombs and proto-guns. By the early thirteenth century the Jin had iron-cased bombs, by 1257 some lances fired wads of bullets, and by 1287 at the latest the hand cannon, with metal barrel, touch hole and powder chamber, was a true gun.""",
+            """In 1132 Song defenders used fire lances, an early ancestor of firearms, at the siege of De'an, the first recorded use of the type in battle. The siege was part of the Jin-Song wars, fought during the Jin invasion of Hubei and Shaanxi, and the Song used bombs and fire lances through those wars. Later projectiles were added to fire lances, and their barrels came to be made of metal. By the early thirteenth century the Jin had iron-cased bombs, by 1257 some lances fired wads of bullets, and by 1287 at the latest the hand cannon, with metal barrel, touch hole and powder chamber, was a true gun.""",
             date=when(1132, end=(1287, 12)), entities=[ent(*SONG, show=True), ent(*JIN, role="enemy of the Song", show=True), ent("Siege of De'an", "Q27627848")])
     st.state("dean", active=True)
 
-    st.step("mongol", "Mongols open the road west", "1241 to 1258",
-            """The Mongols carried the new weapons across Eurasia, though how much is unclear. Some sources suggest gunpowder weapons at the battle of Mohi in 1241, but there is no clear route of transmission and Timothy May finds no concrete evidence of regular use beyond China. Knowledge reached the Islamic world between 1240 and 1280, and in 1258 the Delhi sultan staged a fireworks display for a Mongol envoy, as a show of strength after the sack of Baghdad.""",
+    st.step("mongol", "The Mongols and the road west", "1241 to 1258",
+            """The Mongols are often pointed to as the likeliest carriers of gunpowder to Europe. Iqtidar Alam Khan holds that they introduced it in their invasion of Persia and Mesopotamia, Kenneth Warren Chase credits them with bringing it into Europe, and some accounts mention possible gunpowder weapons at the battle of Mohi in 1241. Yet there is no clear route of transmission, and Timothy May finds no concrete evidence that the Mongols used gunpowder weapons on a regular basis outside China. Muslims acquired the knowledge sometime between 1240 and 1280. According to the Tarikh-i Firishta, written in 1606-1607, the Delhi sultan Nasiruddin Mahmud greeted an envoy of the Mongol ruler Hulegu in 1258 with a dazzling pyrotechnics display, to show his strength and ward off any Mongol attempt like the siege of Baghdad.""",
             date=when(1241, end=(1258, 12)), camera={"center": [65.0, 38.0], "zoom": 2.9},
             entities=[ent("Mongols", "Q41975", role="the likeliest carriers", show=True), ent("Battle of Mohi", "Q705874"), ent(*DEL, show=True)])
     st.state("silk", active=True, line=chain(SILK))
@@ -88,8 +87,8 @@ def build() -> dict:
     st.put("w", start=list(BAGHDAD), at=list(BAGHDAD))
     st.hide("w")
 
-    st.step("rammah", "Recipes in Syria and Egypt", "1240 to 1300",
-            """In Syria the engineer Hasan al-Rammah set down 107 gunpowder recipes, 22 of them for rockets, calling saltpeter Chinese snow, a hint that his knowledge came from China. One scholar argues, from his citing of his father and forefathers, that powder was common in Syria and Egypt by about 1200. A claim that the Mamluks used the first cannon at Ain Jalut in 1260 is disputed, because later Arabic texts use the same word for powder and for naphtha. Fire lances were used between Muslims and Mongols in 1299 and 1303.""",
+    st.step("rammah", "Recipes in Syria and Egypt", "1240 to 1303",
+            """In Syria the engineer Hasan al-Rammah set down 107 gunpowder recipes, 22 of them for rockets, calling saltpeter Chinese snow, a hint that his knowledge came from China. Because al-Rammah credits his material to his father and forefathers, Ahmad Y. al-Hassan argues that powder had become prevalent in Syria and Egypt by the end of the twelfth century or the beginning of the thirteenth. Al-Hassan also claims that the Mamluks used the first cannon in history at Ain Jalut in 1260; other historians urge caution, because late medieval Arabic texts used the same word, naft, for gunpowder and for the older incendiary naphtha. Fire lances were used in battles between Muslims and Mongols in 1299 and 1303.""",
             date=when(1260, end=(1303, 12)), camera={"center": [38.0, 33.0], "zoom": 4.6},
             entities=[ent(*MAM, show=True), ent("Hasan al-Rammah", "Q3128063"), ent("Battle of Ain Jalut", "Q244356"), ent("Ilkhanate", "Q178084", show=True)])
     st.state("silk2", active=True, line=chain(SILK2))
@@ -100,7 +99,7 @@ def build() -> dict:
     conj(st)
 
     st.step("bacon", "Recipes reach Latin Europe", "1267 to 1300",
-            """The earliest Western descriptions are by Roger Bacon in 1267, and the oldest recipes in continental Europe appear under the name Marcus Graecus, between 1280 and 1300, in the Book of Fires. How the knowledge came is unknown: the Mongols are the usual suspects, yet the sources say no clear route is proven. The map shows only two reconstructed corridors, the steppe road towards Hungary and the Mediterranean towards Iberia.""",
+            """The earliest Western accounts of gunpowder are in Roger Bacon's Opus Majus and Opus Tertium of 1267, and the oldest written recipes in continental Europe appear under the name Marcus Graecus, between 1280 and 1300, in the Book of Fires. How the knowledge came is unknown: the Mongols are often pointed to as the likeliest carriers, but no clear route of transmission is known.""",
             date=when(1267, end=(1300, 12)), camera={"center": [10.0, 44.0], "zoom": 3.4},
             entities=[ent("Roger Bacon", "Q171677", role="first Western account")])
     st.state("med", active=True, line=sea_chain(MED))
@@ -108,14 +107,14 @@ def build() -> dict:
     conj(st)
 
     st.step("japan", "Bombs off Japan", "1274 to 1281",
-            """Explosive bombs have been found in a shipwreck off the shore of Japan dated to 1281, during the Mongol invasions of Japan. Together with the Yuan attack on Java a decade later, it shows gunpowder travelling by sea with Chinese armies. The wreck's exact position is not given in the sources used here, so the marker sits on the Hakata coast as an approximation.""",
+            """Explosive bombs have been found in a shipwreck off the shore of Japan dated to 1281, during the Mongol invasions of Japan. X-rays of the excavated shells show that they held gunpowder and were packed with scrap iron. The invasions are an early example of gunpowder warfare outside China.""",
             date=when(1274, end=(1281, 12)), camera={"center": [122.0, 31.0], "zoom": 4.2},
             entities=[ent(*YUAN, role="sent the fleets", show=True), ent("Mongol invasions of Japan", "Q208156")])
     st.state("wreck", active=True)
     st.hide("g")
 
     st.step("java", "Cannon to Java", "1293",
-            """In 1293 a Yuan army under Ike Mese sailed to invade Java, and the History of Yuan records cannon used against the forces of Daha. It is the earliest recorded arrival of the weapon in Maritime Southeast Asia, a landing that helped shape the rise of Majapahit. Later, in 1352, the Ayutthaya kingdom used cannon in its invasion of the Khmer Empire, and within a decade large stores of powder were found in Khmer lands.""",
+            """In 1293 a Yuan army under Ike Mese sailed to invade Java, and the History of Yuan records cannon used against the forces of Daha. Cannon were thus introduced to Majapahit, the new Javanese state under Raden Wijaya that first allied with the Yuan and then turned on them; the invasion ended in Yuan failure. Later, in 1352, the Ayutthaya kingdom used cannon in its invasion of the Khmer Empire, and within a decade large stores of powder were found in Khmer lands.""",
             date=when(1293, end=(1352, 12)), camera={"center": [108.0, 8.0], "zoom": 3.6},
             entities=[ent(*YUAN, show=True), ent("Majapahit Empire", "Q49326", show=True), ent("Mongol invasion of Java", "Q2672432")])
     st.state("javaroute", active=True, line=sea_chain(JAVA))
@@ -126,57 +125,58 @@ def build() -> dict:
     conj(st)
 
     st.step("algeciras", "Cannon at Algeciras", "1342 to 1346",
-            """The Mamluks certainly used cannon by 1342. At Algeciras in 1343 the Moors are credited with firing them in the siege that Alfonso XI of Castile pressed from August 1342 to March 1344, one of the first European engagements to see powder used. In England powder was being made at the Tower of London by 1346. Within a few decades the weapon had been adopted in the courts and arsenals across Latin Europe.""",
+            """According to Paul E. J. Hammer, the Mamluks certainly used cannon by 1342. According to J. Lavin, the Moors used cannon at Algeciras in 1343, in the siege that Alfonso XI of Castile pressed from August 1342 to March 1344, one of the first military engagements in Europe where gunpowder was used. In England powder was being made at the Tower of London in 1346. In late fourteenth-century Europe powder was improved by corning, drying it into small clumps to improve its combustion and consistency.""",
             date=when(1342, 8, end=(1346, 12)), camera={"center": [-3.0, 43.0], "zoom": 3.8},
             entities=[ent("Siege of Algeciras", "Q3066445"), ent("Tower of London", "Q62378", role="powder made here by 1346"), ent(*MAM, show=True)])
     st.state("algeciras", active=True)
     st.state("tower", active=True)
     st.hide("s")
-    st.state("europe", active=True, area=hull(TOWER, MOHI, CONST, km=100))
+    st.state("europe", active=True, area=hull(TOWER, ALGECIRAS, MOHI, km=100))
     st.put("w", at=list(TOWER), move="spread", via=[(-3.0, 42.0), (2.0, 47.0)])
     conj(st)
 
-    st.step("india", "Guns in the Indian courts", "1366 to 1473",
-            """Firearms called top-o-tufak existed in several Muslim kingdoms of India by 1366, and in 1473 Sultan Muhammad Shah Bahmani used gunpowder at the siege of Belgaum. Sources say the Mongol raids on India helped bring the technology, as converted Mongol soldiers stayed in the north. Bronze guns were later dug up at Calicut, dated to 1504, and Gujarat, Bengal and Malwa became suppliers of saltpeter to Europe.""",
+    st.step("india", "Guns in the Indian courts", "1366 to 1504",
+            """Gunpowder weapons reached India through the Mongol invasions: after Alauddin Khalji of the Delhi Sultanate defeated the Mongols, some of their soldiers converted to Islam and stayed in northern India. Firearms called top-o-tufak existed in many Muslim kingdoms of India by as early as 1366, and from then on gunpowder warfare was widespread there, as at the siege of Belgaum by Sultan Muhammad Shah Bahmani in 1473. In 1504 bronze guns were recovered from Calicut, the former capital of the Zamorins. Later, in the seventeenth century, Gujarat supplied Europe with saltpeter, and Bengal and Malwa also produced it.""",
             date=when(1366, end=(1504, 12)), camera={"center": [76.0, 22.0], "zoom": 3.9},
-            entities=[ent(*DEL, show=True)])
+            entities=[ent(*DEL, show=True), ent("Bahmani Sultanate", "Q374521", role="besieged Belgaum in 1473")])
     st.state("indiaroute", active=True, line=chain(INDIA))
     st.state("calicut", active=True)
     st.state("india", active=True, area=hull(DELHI, DIU, CALICUT, km=100))
     st.hide("s")
-    st.put("i", start=list(BAGHDAD), at=list(DELHI), move="spread", via=[(66.96, 39.65), (69.2, 34.5)])
+    st.put("i", start=list(SAMARKAND), at=list(DELHI), move="spread", via=INDIA[1:-1])
     conj(st)
 
     st.step("const", "Walls broken by cannon", "1453",
-            """In 1453 Ottoman cannon and bombards fired stone balls of up to 500 kilograms over 1.5 kilometres and breached the Theodosian walls of Constantinople, which had stood for 800 years. The city fell on 29 May after a 53 day siege. Muskets had appeared in the Ottoman army by 1465, and state-controlled powder works in Anatolia, supplying nitre, sulphur and oak charcoal, supported its expansion over the next centuries.""",
+            """For the siege of Constantinople in 1453, Mehmed II had an artillery train of 70 large pieces dragged from his headquarters at Edirne, in addition to bombards cast on the spot. His cannon repeatedly fired cannonballs weighing 500 kilograms over 1.5 kilometres and opened gaps in the Theodosian walls, which had protected the city for 800 years. The city fell on 29 May after a 53-day siege. The musket appeared in the Ottoman Empire by 1465, and state-controlled powder making, with supply chains for nitre, sulphur and high-quality oak charcoal from Anatolia, contributed significantly to Ottoman expansion between the fifteenth and eighteenth centuries.""",
             date=when(1453, 4, end=(1465, 12)), camera={"center": [30.0, 40.0], "zoom": 4.6},
             entities=[ent("Fall of Constantinople", "Q160077"), ent(*OTT, show=True), ent("Byzantine Empire", "Q12544")])
     st.state("const", active=True, state="captured", by="ott")
     st.hide("w")
     st.hide("i")
-    st.put("o", start=list(DAMASCUS), at=list(CONST), move="spread", via=[(36.0, 37.0)])
+    st.state("edirne", active=True)
+    st.put("o", start=list(EDIRNE), at=list(CONST), move="spread")
     conj(st)
 
     st.step("diu", "Ottoman firepower at Diu", "1531",
-            """In 1531 a combined Ottoman and Gujarati force held Diu against the Portuguese, partly through the guns deployed by the Ottoman expert Mustafa Bayram. Wikipedia credits the Ottoman admiral Seydi Ali Reis with bringing the earliest matchlocks to India, though he was wrecked there only later, in the 1550s. Victory was short, as the Portuguese sacked other Gujarati ports, but the siege showed three gunpowder cultures meeting on an Indian coast.""",
+            """In 1531 a combined Ottoman and Gujarati force defeated a Portuguese attempt to take Diu, a victory owed partly to Ottoman firepower deployed by Mustafa Bayram, an Ottoman expert. The Ottomans used early matchlock weapons against the Portuguese in the siege. The victory was short-lived: Diu was blockaded, and the Portuguese armada turned on more exposed Gujarati towns, sacking Ghogha, Surat, Bassein and many others.""",
             date=when(1531), camera={"center": [72.0, 20.0], "zoom": 5.0},
-            entities=[ent("Siege of Diu", "Q7509975"), ent(*OTT, show=True), ent("Portuguese Empire", "Q200464", show=True)])
+            entities=[ent("Siege of Diu", "Q7509975"), ent(*OTT, show=True), ent("Gujarat Sultanate", "Q507796", role="Ottoman ally at Diu"),
+                      ent("Portuguese Empire", "Q200464", show=True)])
     st.state("diu", active=True, state="contested")
-    st.put("o", at=list(DIU), move="sail", via=[(45.0, 12.0), (60.0, 17.0)], start=list(CONST))
-    conj(st)
+    st.hide("o")
+    st.put("d", start=list(DIU), at=list(DIU))
 
     st.step("tanegashima", "Matchlocks reach Japan", "1543",
-            """In 1543 Portuguese traders brought the matchlock arquebus to Japan, where it was called tanegashima after the island where it arrived. Samurai and foot soldiers adopted it, and within a few years it changed how wars were fought, though the bow kept its value for its rate of fire and its ability to work in rain. The voyage is reconstructed by the map; the sources give only the outcome. Japan thus completed a circuit: gunpowder returned to the east as a western gun.""",
-            date=when(1543), camera={"center": [110.0, 20.0], "zoom": 2.8},
+            """In 1543 a Chinese junk with two Portuguese adventurers aboard was driven by a storm to anchor at the Japanese island of Tanegashima. The island's lord, Tanegashima Tokitaka, bought two of their matchlock muskets and set a swordsmith to copy them, and the gun took the island's name. It seems to have been based on snap matchlocks made in the armory of Goa, in Portuguese India. Samurai and their ashigaru foot soldiers adopted it, and within a few years it changed how wars were fought in Japan, though it could not completely replace the bow, which kept the edge in rate of fire and in rain.""",
+            date=when(1543), camera={"center": [102.0, 22.0], "zoom": 2.8},
             entities=[ent("Tanegashima (gun)", "Q358057"), ent("Portuguese Empire", "Q200464", show=True)])
-    st.state("voyage", active=True, line=sea_chain(PORT))
     st.state("tanega", active=True)
-    st.state("lisbon", active=True)
-    st.put("p", start=list(LISBON), at=list(TANEGA), move="sail", via=PORT[1:-1])
+    st.state("goa", active=True)
+    st.put("p", start=[131.2, 29.4], at=list(TANEGA), move="sail")
     conj(st)
 
-    st.step("end", "Printed knowledge", "1544 to 1550",
-            """By the mid-sixteenth century the technology had no single centre. Vannoccio Biringuccio's De la pirotechnia, published in 1540 after his death, broke the guild tradition of secrecy by setting out in the vernacular what he knew of powder and casting. Powder works and arsenals stood from Anatolia to England and from Gujarat to Japan. What began as an alchemical accident had become the common tool of states across the old world.""",
+    st.step("end", "No single centre", "1544 to 1550",
+            """By the mid-sixteenth century the technology had no single centre. In Italy, Vannoccio Biringuccio's De la pirotechnia, published after his death in 1540, had broken with his guild's tradition of secrecy by setting down in the vernacular everything he knew. In Japan, Oda Nobunaga ordered 500 guns for his armies in 1549, when other daimyo still doubted the worth of firearms over older weapons. What had probably begun as an alchemical accident had become a weapon of war across Eurasia.""",
             date=when(1544, end=(1550, 12)), camera={"center": [70.0, 35.0], "zoom": 2.3},
             entities=[ent("Gunpowder", "Q12861", role="the subject")])
 
@@ -196,18 +196,18 @@ def build() -> dict:
         site("const", CONST, "Fall of Constantinople, 1453", "Fall of Constantinople", "Q160077"),
         site("diu", DIU, "Siege of Diu, 1531", "Siege of Diu", "Q7509975"),
         city("tanega", TANEGA, "Tanegashima", name="Tanegashima", kind="port"),
-        city("lisbon", LISBON, "Lisbon", name="Lisbon", kind="port"),
+        city("goa", GOA, "Goa armory", name="Old Goa", kind="city"),
+        city("edirne", EDIRNE, "Edirne", name="Edirne", kind="city"),
         march("silk", "Overland corridor to Persia", chain(SILK), route_kind="trade"),
         march("silk2", "Syria and Egypt", chain(SILK2), route_kind="trade"),
         march("steppe", "Steppe road to Hungary", chain(STEPPE), route_kind="campaign"),
         march("med", "Mediterranean to Iberia", sea_chain(MED), route_kind="trade"),
         march("indiaroute", "Mountain road to Delhi", chain(INDIA), route_kind="trade"),
         march("javaroute", "Yuan fleet to Java", sea_chain(JAVA), route_kind="voyage"),
-        march("voyage", "Portuguese voyage to Japan", sea_chain(PORT), route_kind="voyage"),
         region("china", "spread", "Chinese powder heartland", hull(SICHUAN, SHANXI, SHANDONG, KAIFENG, km=60), side="cn"),
         region("islam", "spread", "Powder in the Islamic Near East", hull(BAGHDAD, DAMASCUS, CAIRO, km=90), side="isl"),
         region("seasia", "spread", "Powder in Southeast Asia", hull(AYUTTHAYA, ANGKOR, MAJAPAHIT, km=120), side="sea"),
-        region("europe", "spread", "Powder in Latin Europe", hull(TOWER, MOHI, CONST, km=100), side="eu"),
+        region("europe", "spread", "Powder in Latin Europe", hull(TOWER, ALGECIRAS, MOHI, km=100), side="eu"),
         region("india", "spread", "Powder in India", hull(DELHI, DIU, CALICUT, km=100), side="in"),
     ]
     return st.doc(
@@ -216,9 +216,9 @@ def build() -> dict:
         title="Gunpowder and firearms from China across Eurasia, 808-1550", date_label="808-1550", year=808,
         period={"start": {"year": 808}, "end": {"year": 1550}},
         camera={"center": [70.0, 35.0], "zoom": 2.3},
-        intro="""Gunpowder began as an accident of Chinese alchemy in the ninth century and became, in under seven hundred years, the common tool of war from Japan to Iberia. This story follows its documented stages: Daoist recipes of 808, first fire weapons in 904, the Song formula of the 1040s, the fire lances of 1132, the Mongol era when it spread to the Islamic world, India, Java and perhaps Europe, the cannon at Algeciras and Constantinople, the Ottoman and Gujarati guns at Diu, and the arrival of the matchlock in Japan in 1543. Few transmission routes are recorded by the sources, so the corridors drawn between these stages are reconstructions, marked as such, and the story ends before the year 1550 closes.""",
+        intro="""Gunpowder probably began as an accidental byproduct of Chinese alchemy in the ninth century, and by the mid-sixteenth century it was a weapon of war from Japan to Iberia. This story follows its documented stages: Daoist recipes of 808, first fire weapons in 904, the Song formula of the 1040s, the fire lances of 1132, the Mongol era when it spread to the Islamic world, India, Java and perhaps Europe, the cannon at Algeciras and Constantinople, the Ottoman and Gujarati guns at Diu, and the arrival of the matchlock in Japan in 1543. How the technology passed from China to the West is still debated.""",
         outcome="""By 1550 firearms were known from Japan to Iberia and no single people held them, and powder works had become part of state power.""",
-        uncertainty="""No source traces how powder travelled, so the corridors to Persia, Hungary, Iberia, Delhi, Java and Japan, and the Portuguese voyage to Tanegashima, are reconstructions, as are all area hulls and the places of Angkor and the 1281 wreck. Mongol use at Mohi in 1241 and cannon at Ain Jalut in 1260 are disputed, because naft meant both naphtha and powder. The start in 808 precedes the nominal 900 span because the oldest recipe dates there.""",
+        uncertainty="""How gunpowder technology passed from China to the West is still debated, so the corridors to Persia, Hungary, Iberia and Delhi, the Yuan fleet's route to Java, the junk's approach to Tanegashima and all shaded areas are reconstructions, as are the places of Angkor and the 1281 wreck. Gunpowder at Mohi in 1241 rests on a report of a "long lance" sending forth "evil-smelling vapors and smoke", read variously as a gas attack, as the first cannon in Europe, or as a toxic gas with no gunpowder. Al-Hassan's claim of cannon at Ain Jalut in 1260 meets caution because Arabic naft meant first naphtha, later gunpowder. Paul E. J. Hammer holds that the Mamluks certainly used cannon by 1342, but the term midfa, found from 1342 to 1352, cannot be proven to mean true guns, and contemporary accounts of a metal-barrel cannon in the Islamic world begin in 1365. One account names the Jin as the Song's opponents at De'an in 1132; another names the besiegers as rebels led by Li Heng, during the Jin invasion of Hubei and Shaanxi. At Constantinople the Ottoman cannon are given 500-kilogram balls fired over 1.5 kilometres, and Orban's bombard a 600-pound (270 kg) stone ball hurled over a mile. The shipwrecked Ottoman admiral Seydi Ali Reis is credited with bringing India the earliest type of matchlock, used by the Ottomans at Diu in 1531; he was made commander of the Ottoman Indian Ocean fleet late in 1552 and, sailing from Basra in 1554, met the Portuguese and was driven by a storm to Gujarat.""",
         legend=[{"swatch": "#b91c1c", "label": "Area where powder was known (reconstructed)", "style": "fill"},
                 {"swatch": "#1d4ed8", "label": "Route of transmission (reconstructed)", "style": "line"}],
         sources=[{"title": "Gunpowder - Wikipedia", "url": "https://en.wikipedia.org/wiki/Gunpowder", "kind": "web"},
@@ -232,6 +232,7 @@ def build() -> dict:
                {"id": "s", "side": "sea", "kind": "expedition", "label": "Yuan fleet to Java"},
                {"id": "i", "side": "in", "kind": "group", "label": "Guns to India"},
                {"id": "o", "side": "ott", "kind": "army", "label": "Ottoman guns"},
-               {"id": "p", "side": "pt", "kind": "fleet", "label": "Portuguese ship"}],
+               {"id": "d", "side": "ott", "kind": "army", "label": "Ottoman guns at Diu"},
+               {"id": "p", "side": "pt", "kind": "fleet", "label": "Junk with two Portuguese"}],
         features=features,
     )

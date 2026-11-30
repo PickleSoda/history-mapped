@@ -6,15 +6,15 @@
   "name": "chariot",
   "wikidata": "Q203788"
  },
- "title": "The spread of the chariot, 1950-1000 BC",
- "date_label": "1950-1000 BC",
+ "title": "The spread of the chariot, about 1950-1046 BC",
+ "date_label": "about 1950-1046 BC",
  "year": -1950,
  "period": {
   "start": {
    "year": -1950
   },
   "end": {
-   "year": -1000
+   "year": -1046
   }
  },
  "camera": {
@@ -24,9 +24,9 @@
   ],
   "zoom": 2.6
  },
- "intro": "The spoked-wheel horse chariot first appears in burials of the Sintashta culture in the southern Urals, about 1950 BC, and within a thousand years it was the lead weapon of the Near East, Egypt, Mycenaean Greece and Shang China. This story follows the idea outward from the steppe: a seal in Anatolia, the Hyksos in the Nile Delta, the Mycenaeans' borrowing from the Hittites, the clash at Kadesh in 1274 BC, the vehicle's arrival in China, and a carved slab in Sweden. The sources give dates for finds and images, not for journeys, so every route here is a reconstruction between dated points, and the Pacific is never crossed.",
- "outcome": "By 1000 BC the chariot was known from Sweden to China, but cavalry was already beginning to replace it in war.",
- "uncertainty": "Every route (steppe to Anatolia, Egypt, Greece, China and Sweden) and the Andronovo, Sintashta and Hittite areas are reconstructed, since the sources give no paths or borders. Some scholars say the Sintashta finds are carts, not true chariots, and the Hyksos credit for the chariot is disputed. The Hittite and Kivik steps are loosely dated. The Shang route and the Kivik date are the least secure. Positions of units are symbolic.",
+ "intro": "The spoked-wheel horse chariot first appears in burials of the Sintashta culture in the southern Urals, about 1950 BC, and over the following centuries it spread to the Near East, Egypt, Mycenaean Greece, Scandinavia and Shang China. This story follows it outward from the steppe: seals in Anatolia, Egypt in the time of the Hyksos, the Mycenaeans' probable borrowing from the Hittites, a carving in a Swedish grave, the clash at Kadesh in 1274 BC and the vehicle's arrival in China. Finds and images carry dates; the journeys between them do not, so every route is a reconstruction between dated points.",
+ "outcome": "By the time the Zhou took power, about 1046 BC, the chariot was known from Sweden to China. Cavalry replaced it only later: in the Near East, where heavy Assyrian chariots of the 7th century BC added to a growing preference for cavalry, and in China after the Warring States period (476-221 BC).",
+ "uncertainty": "Every route and the Sintashta, Andronovo and Hittite areas are reconstructions; the route to Anatolia follows the Sintashta metal trade with Central Asia, whose routes later carried chariots into the Near East. The first chariots are dated in several ways: about 1950-1880 BC for the Sintashta burials; around 2000 BC for the earliest fully developed chariots at Andronovo (Timber-Grave) sites; about 2050-1750 BC for their appearance in the southern Trans-Urals; and, according to Chechuskov and Epimakhov (2018), likely before 2000 BC in a Sintashta homeland between the Don and the Volga. Littauer and Crouwel (1996) and Raulwing and Burmeister (2012) class the Sintashta vehicles as carts, not true chariots. One account has the Hyksos using chariots extensively from the 16th century BC; another finds no archaeological, pictorial or textual evidence that they possessed any. One account ties the chariot's arrival in Egypt to the establishment of the Fourteenth Dynasty; the Hyksos kings were the Fifteenth Dynasty, which replaced the Fourteenth at Avaris. The King's Grave is dated to about the 15th century BC, and radiocarbon dates put burials in it between about 1400 and 800 BC. Kadesh is generally dated to May 1274 BC by the low chronology; the high chronology puts it about 20 years earlier. The Hittite step stands for the Late Bronze Age as a whole. Positions of units are symbolic.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -54,6 +54,46 @@
    "title": "Hyksos - Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Hyksos",
    "kind": "web"
+  },
+  {
+   "title": "Andronovo culture - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Andronovo_culture",
+   "kind": "web"
+  },
+  {
+   "title": "Hittites - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hittites",
+   "kind": "web"
+  },
+  {
+   "title": "Mitanni - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mitanni",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Kadesh - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kadesh",
+   "kind": "web"
+  },
+  {
+   "title": "Tutankhamun - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tutankhamun",
+   "kind": "web"
+  },
+  {
+   "title": "The King's Grave - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/The_King%27s_Grave",
+   "kind": "web"
+  },
+  {
+   "title": "Yinxu - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yinxu",
+   "kind": "web"
+  },
+  {
+   "title": "Zhou dynasty - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Zhou_dynasty",
+   "kind": "web"
   }
  ],
  "sides": [
@@ -68,11 +108,20 @@
   },
   {
    "id": "h",
-   "name": "Hyksos and Egypt",
+   "name": "Hyksos",
    "color": "#2563eb",
    "polity": {
     "name": "Hyksos",
     "wikidata": "Q192319"
+   }
+  },
+  {
+   "id": "e",
+   "name": "New Kingdom Egypt",
+   "color": "#65a30d",
+   "polity": {
+    "name": "New Kingdom",
+    "wikidata": "Q180568"
    }
   },
   {
@@ -114,11 +163,11 @@
    "id": "hyksos",
    "side": "h",
    "kind": "group",
-   "label": "Hyksos charioteers"
+   "label": "Chariot use"
   },
   {
    "id": "egypt",
-   "side": "h",
+   "side": "e",
    "kind": "army",
    "label": "Egyptian chariots"
   },
@@ -144,7 +193,7 @@
    "id": "north",
    "side": "s",
    "kind": "group",
-   "label": "Northern image"
+   "label": "Kivik carving"
   }
  ],
  "features": [
@@ -234,30 +283,30 @@
   },
   {
    "id": "anyang",
-   "kind": "city",
-   "label": "Anyang",
+   "kind": "site",
+   "label": "Yinxu",
    "at": [
-    114.34614,
-    36.09561
+    114.31861,
+    36.1225
    ],
    "active": false,
    "entity": {
-    "name": "Anyang",
-    "wikidata": "Q324293"
+    "name": "Yinxu",
+    "wikidata": "Q464904"
    }
   },
   {
    "id": "kivik",
-   "kind": "town",
-   "label": "Kivik",
+   "kind": "site",
+   "label": "King's Grave, Kivik",
    "at": [
-    14.22026,
-    55.6851
+    14.23389,
+    55.6825
    ],
    "active": false,
    "entity": {
-    "name": "Kivik",
-    "wikidata": "Q1743988"
+    "name": "King's Grave",
+    "wikidata": "Q1540741"
    }
   },
   {
@@ -278,263 +327,463 @@
    "id": "ranat",
    "kind": "route",
    "route_kind": "migration",
-   "label": "Steppe to Anatolia (reconstructed)",
+   "label": "Steppe to Anatolia by way of Central Asia (reconstructed)",
    "line": [
     [
      59.5715,
      52.6493
     ],
     [
-     59.0926,
-     52.4487
+     59.7741,
+     52.3297
     ],
     [
-     58.618,
-     52.2463
+     59.9737,
+     52.0098
     ],
     [
-     58.1478,
-     52.042
+     60.1705,
+     51.6896
     ],
     [
-     57.6819,
-     51.8358
+     60.3646,
+     51.3691
     ],
     [
-     57.2202,
-     51.6278
+     60.5559,
+     51.0482
     ],
     [
-     56.7628,
-     51.418
+     60.7447,
+     50.727
     ],
     [
-     56.3096,
-     51.2064
+     60.9308,
+     50.4056
     ],
     [
-     55.8605,
-     50.9931
+     61.1144,
+     50.0838
     ],
     [
-     55.4156,
-     50.7781
+     61.2956,
+     49.7618
     ],
     [
-     54.9747,
-     50.5614
+     61.4744,
+     49.4394
     ],
     [
-     54.5379,
-     50.3431
+     61.6509,
+     49.1168
     ],
     [
-     54.1051,
-     50.1231
+     61.8251,
+     48.794
     ],
     [
-     53.6763,
-     49.9016
+     61.997,
+     48.4709
     ],
     [
-     53.2514,
-     49.6785
+     62.1668,
+     48.1475
     ],
     [
-     52.8305,
-     49.4538
+     62.3344,
+     47.8239
     ],
     [
-     52.4133,
-     49.2277
+     62.5,
+     47.5
     ],
     [
-     52.0,
-     49.0
+     62.5684,
+     47.1565
     ],
     [
-     51.6792,
-     48.7122
+     62.6359,
+     46.813
     ],
     [
-     51.362,
-     48.4236
+     62.7026,
+     46.4694
     ],
     [
-     51.0484,
-     48.1341
+     62.7684,
+     46.1258
     ],
     [
-     50.7383,
-     47.8437
+     62.8335,
+     45.7822
     ],
     [
-     50.4317,
-     47.5526
+     62.8977,
+     45.4385
     ],
     [
-     50.1285,
-     47.2606
+     62.9611,
+     45.0948
     ],
     [
-     49.8286,
-     46.9678
+     63.0238,
+     44.7511
     ],
     [
-     49.532,
-     46.6742
+     63.0858,
+     44.4073
     ],
     [
-     49.2386,
-     46.3799
+     63.147,
+     44.0635
     ],
     [
-     48.9483,
-     46.0849
+     63.2075,
+     43.7197
     ],
     [
-     48.6612,
-     45.7891
+     63.2673,
+     43.3758
     ],
     [
-     48.377,
-     45.4926
+     63.3265,
+     43.0319
     ],
     [
-     48.0959,
-     45.1954
+     63.3849,
+     42.688
     ],
     [
-     47.8177,
-     44.8976
+     63.4428,
+     42.344
     ],
     [
-     47.5423,
-     44.599
-    ],
-    [
-     47.2698,
-     44.2998
-    ],
-    [
-     47.0,
-     44.0
-    ],
-    [
-     46.6569,
-     43.7817
-    ],
-    [
-     46.3163,
-     43.5624
-    ],
-    [
-     45.9782,
-     43.3421
-    ],
-    [
-     45.6425,
-     43.1208
-    ],
-    [
-     45.3093,
-     42.8985
-    ],
-    [
-     44.9784,
-     42.6753
-    ],
-    [
-     44.6499,
-     42.4511
-    ],
-    [
-     44.3238,
-     42.226
-    ],
-    [
-     44.0,
+     63.5,
      42.0
     ],
     [
-     43.5917,
-     41.8563
+     63.5499,
+     41.6645
     ],
     [
-     43.1853,
-     41.7112
+     63.5993,
+     41.329
     ],
     [
-     42.7807,
-     41.5646
+     63.6481,
+     40.9934
     ],
     [
-     42.3779,
-     41.4167
+     63.6965,
+     40.6578
     ],
     [
-     41.977,
-     41.2673
+     63.7444,
+     40.3223
     ],
     [
-     41.578,
-     41.1166
+     63.7918,
+     39.9866
     ],
     [
-     41.1807,
-     40.9644
+     63.8388,
+     39.651
     ],
     [
-     40.7853,
-     40.811
+     63.8853,
+     39.3154
     ],
     [
-     40.3917,
-     40.6561
+     63.9314,
+     38.9797
     ],
     [
-     40.0,
-     40.5
+     63.977,
+     38.644
     ],
     [
-     39.5944,
-     40.3569
+     64.0222,
+     38.3083
     ],
     [
-     39.1905,
-     40.2123
+     64.067,
+     37.9726
     ],
     [
-     38.7884,
-     40.0664
+     64.1113,
+     37.6369
     ],
     [
-     38.388,
-     39.919
+     64.1553,
+     37.3011
     ],
     [
-     37.9893,
-     39.7703
+     63.7189,
+     37.2875
     ],
     [
-     37.5923,
-     39.6202
+     63.2826,
+     37.2723
     ],
     [
-     37.1971,
-     39.4688
+     62.8466,
+     37.2555
     ],
     [
-     36.8036,
-     39.3161
+     62.4107,
+     37.2371
     ],
     [
-     36.4118,
-     39.162
+     61.975,
+     37.2171
     ],
     [
-     36.0217,
-     39.0067
+     61.5396,
+     37.1956
+    ],
+    [
+     61.1045,
+     37.1724
+    ],
+    [
+     60.6696,
+     37.1476
+    ],
+    [
+     60.235,
+     37.1212
+    ],
+    [
+     59.8008,
+     37.0933
+    ],
+    [
+     59.3668,
+     37.0638
+    ],
+    [
+     58.9332,
+     37.0327
+    ],
+    [
+     58.5,
+     37.0
+    ],
+    [
+     58.0968,
+     36.9361
+    ],
+    [
+     57.6943,
+     36.8707
+    ],
+    [
+     57.2924,
+     36.8041
+    ],
+    [
+     56.8913,
+     36.7361
+    ],
+    [
+     56.4909,
+     36.6667
+    ],
+    [
+     56.0912,
+     36.596
+    ],
+    [
+     55.6923,
+     36.524
+    ],
+    [
+     55.2941,
+     36.4507
+    ],
+    [
+     54.8967,
+     36.376
+    ],
+    [
+     54.5,
+     36.3
+    ],
+    [
+     54.0676,
+     36.2528
+    ],
+    [
+     53.6357,
+     36.2041
+    ],
+    [
+     53.2044,
+     36.1538
+    ],
+    [
+     52.7736,
+     36.102
+    ],
+    [
+     52.3434,
+     36.0486
+    ],
+    [
+     51.9138,
+     35.9938
+    ],
+    [
+     51.4848,
+     35.9373
+    ],
+    [
+     51.0564,
+     35.8794
+    ],
+    [
+     50.6287,
+     35.8199
+    ],
+    [
+     50.2016,
+     35.7589
+    ],
+    [
+     49.7752,
+     35.6964
+    ],
+    [
+     49.3494,
+     35.6325
+    ],
+    [
+     48.9244,
+     35.567
+    ],
+    [
+     48.5,
+     35.5
+    ],
+    [
+     48.0897,
+     35.6162
+    ],
+    [
+     47.6783,
+     35.731
+    ],
+    [
+     47.2656,
+     35.8444
+    ],
+    [
+     46.8518,
+     35.9563
+    ],
+    [
+     46.4369,
+     36.0669
+    ],
+    [
+     46.0207,
+     36.176
+    ],
+    [
+     45.6034,
+     36.2837
+    ],
+    [
+     45.185,
+     36.3899
+    ],
+    [
+     44.7654,
+     36.4946
+    ],
+    [
+     44.3447,
+     36.5979
+    ],
+    [
+     43.9229,
+     36.6997
+    ],
+    [
+     43.5,
+     36.8
+    ],
+    [
+     43.1048,
+     36.906
+    ],
+    [
+     42.7086,
+     37.0107
+    ],
+    [
+     42.3112,
+     37.1141
+    ],
+    [
+     41.9128,
+     37.2161
+    ],
+    [
+     41.5133,
+     37.3168
+    ],
+    [
+     41.1127,
+     37.4162
+    ],
+    [
+     40.7111,
+     37.5142
+    ],
+    [
+     40.3084,
+     37.6108
+    ],
+    [
+     39.9047,
+     37.7061
+    ],
+    [
+     39.5,
+     37.8
+    ],
+    [
+     39.0759,
+     37.9229
+    ],
+    [
+     38.6505,
+     38.0442
+    ],
+    [
+     38.2236,
+     38.1641
+    ],
+    [
+     37.7953,
+     38.2823
+    ],
+    [
+     37.3657,
+     38.399
+    ],
+    [
+     36.9346,
+     38.5142
+    ],
+    [
+     36.5022,
+     38.6277
+    ],
+    [
+     36.0685,
+     38.7397
     ],
     [
      35.6333,
@@ -548,127 +797,75 @@
    "id": "regy",
    "kind": "route",
    "route_kind": "migration",
-   "label": "Anatolia to the Delta (reconstructed)",
+   "label": "Levant to the Delta (reconstructed)",
    "line": [
-    [
-     35.6333,
-     38.85
-    ],
-    [
-     35.7808,
-     38.5421
-    ],
-    [
-     35.9271,
-     38.234
-    ],
-    [
-     36.0721,
-     37.9258
-    ],
-    [
-     36.2159,
-     37.6174
-    ],
-    [
-     36.3585,
-     37.3088
-    ],
-    [
-     36.5,
-     37.0
-    ],
-    [
-     36.4426,
-     36.6668
-    ],
-    [
-     36.3856,
-     36.3335
-    ],
-    [
-     36.3291,
-     36.0002
-    ],
-    [
-     36.2732,
-     35.6669
-    ],
-    [
-     36.2176,
-     35.3336
-    ],
-    [
-     36.1626,
-     35.0002
-    ],
-    [
-     36.1079,
-     34.6668
-    ],
-    [
-     36.0538,
-     34.3334
-    ],
     [
      36.0,
      34.0
     ],
     [
-     35.7436,
-     33.7523
+     35.8276,
+     33.7005
     ],
     [
-     35.4886,
-     33.504
+     35.6565,
+     33.4007
     ],
     [
-     35.2351,
-     33.2553
+     35.4865,
+     33.1007
     ],
     [
-     34.9831,
-     33.006
+     35.3177,
+     32.8005
     ],
     [
-     34.7325,
-     32.7562
+     35.15,
+     32.5
     ],
     [
-     34.4832,
-     32.5059
+     35.0113,
+     32.2252
     ],
     [
-     34.2354,
-     32.2552
+     34.8734,
+     31.9503
     ],
     [
-     33.9889,
-     32.0039
+     34.7363,
+     31.6752
     ],
     [
-     33.7438,
-     31.7522
+     34.6,
+     31.4
     ],
     [
-     33.5,
-     31.5
+     34.2994,
+     31.2253
     ],
     [
-     33.1625,
-     31.359
+     34.0,
+     31.05
     ],
     [
-     32.826,
-     31.2171
+     33.6497,
+     30.9755
     ],
     [
-     32.4905,
-     31.0743
+     33.3,
+     30.9
     ],
     [
-     32.156,
-     30.9307
+     32.9499,
+     30.8755
+    ],
+    [
+     32.6,
+     30.85
+    ],
+    [
+     32.2111,
+     30.8187
     ],
     [
      31.8225,
@@ -816,7 +1013,7 @@
    "id": "rchn",
    "kind": "route",
    "route_kind": "migration",
-   "label": "Steppe to Anyang (reconstructed)",
+   "label": "Steppe to Yinxu (reconstructed)",
    "line": [
     [
      59.5715,
@@ -1203,104 +1400,104 @@
      39.5
     ],
     [
-     104.432,
-     39.3818
+     104.4307,
+     39.3828
     ],
     [
-     104.8625,
-     39.262
+     104.86,
+     39.264
     ],
     [
-     105.2916,
-     39.1406
+     105.2878,
+     39.1436
     ],
     [
-     105.7192,
-     39.0177
+     105.7141,
+     39.0216
     ],
     [
-     106.1453,
-     38.8932
+     106.139,
+     38.8981
     ],
     [
-     106.5698,
-     38.7671
+     106.5623,
+     38.7731
     ],
     [
-     106.9929,
-     38.6395
+     106.9842,
+     38.6466
     ],
     [
-     107.4145,
-     38.5104
+     107.4046,
+     38.5185
     ],
     [
-     107.8345,
-     38.3798
+     107.8235,
+     38.389
     ],
     [
-     108.253,
-     38.2477
+     108.2408,
+     38.2579
     ],
     [
-     108.67,
-     38.1142
+     108.6567,
+     38.1254
     ],
     [
-     109.0855,
-     37.9791
+     109.0711,
+     37.9914
     ],
     [
-     109.4994,
-     37.8426
+     109.4839,
+     37.856
     ],
     [
-     109.9118,
-     37.7047
+     109.8952,
+     37.7192
     ],
     [
-     110.3226,
-     37.5653
+     110.305,
+     37.5809
     ],
     [
-     110.7319,
-     37.4245
+     110.7132,
+     37.4412
     ],
     [
-     111.1397,
-     37.2823
+     111.12,
+     37.3001
     ],
     [
-     111.5459,
-     37.1387
+     111.5251,
+     37.1576
     ],
     [
-     111.9506,
-     36.9937
+     111.9288,
+     37.0138
     ],
     [
-     112.3537,
-     36.8474
+     112.3309,
+     36.8686
     ],
     [
-     112.7553,
-     36.6997
+     112.7315,
+     36.722
     ],
     [
-     113.1553,
-     36.5507
+     113.1306,
+     36.5741
     ],
     [
-     113.5538,
-     36.4003
+     113.5281,
+     36.4249
     ],
     [
-     113.9507,
-     36.2486
+     113.9241,
+     36.2743
     ],
     [
-     114.3461,
-     36.0956
+     114.3186,
+     36.1225
     ]
    ],
    "active": false,
@@ -1537,96 +1734,96 @@
      53.5
     ],
     [
-     27.434,
-     53.6266
+     27.4345,
+     53.6264
     ],
     [
-     26.8646,
-     53.7505
+     26.8657,
+     53.7501
     ],
     [
-     26.2919,
-     53.8717
+     26.2935,
+     53.8712
     ],
     [
-     25.7159,
-     53.9901
+     25.718,
+     53.9894
     ],
     [
-     25.1367,
-     54.1058
+     25.1393,
+     54.105
     ],
     [
-     24.5542,
-     54.2186
+     24.5575,
+     54.2177
     ],
     [
-     23.9686,
-     54.3287
+     23.9724,
+     54.3276
     ],
     [
-     23.3799,
-     54.4359
+     23.3843,
+     54.4346
     ],
     [
-     22.7882,
-     54.5402
+     22.7931,
+     54.5388
     ],
     [
-     22.1935,
-     54.6416
+     22.199,
+     54.6401
     ],
     [
-     21.5958,
-     54.7401
+     21.6019,
+     54.7385
     ],
     [
-     20.9952,
-     54.8357
+     21.0019,
+     54.8339
     ],
     [
-     20.3919,
-     54.9282
+     20.3992,
+     54.9264
     ],
     [
-     19.7858,
-     55.0178
+     19.7937,
+     55.0158
     ],
     [
-     19.1771,
-     55.1043
+     19.1856,
+     55.1023
     ],
     [
-     18.5657,
-     55.1878
+     18.5749,
+     55.1857
     ],
     [
-     17.9519,
-     55.2682
+     17.9616,
+     55.266
     ],
     [
-     17.3356,
-     55.3456
+     17.346,
+     55.3433
     ],
     [
-     16.7169,
-     55.4198
+     16.7279,
+     55.4174
     ],
     [
-     16.0959,
-     55.4909
+     16.1076,
+     55.4884
     ],
     [
-     15.4728,
-     55.5588
+     15.4851,
+     55.5563
     ],
     [
-     14.8475,
-     55.6235
+     14.8605,
+     55.621
     ],
     [
-     14.2203,
-     55.6851
+     14.2339,
+     55.6825
     ]
    ],
    "active": false,
@@ -1759,56 +1956,60 @@
    "label": "Hittite heartland",
    "area": [
     [
-     36.9296,
-     39.2386
+     36.324,
+     38.809
     ],
     [
-     37.7719,
-     34.3108
+     36.1788,
+     38.5186
     ],
     [
-     37.4128,
-     33.7863
+     35.9763,
+     38.3816
     ],
     [
-     36.7748,
-     33.501
+     35.4564,
+     38.3284
     ],
     [
-     36.0533,
-     33.5415
+     33.3082,
+     39.1099
     ],
     [
-     32.1464,
-     36.1665
+     33.0115,
+     39.309
     ],
     [
-     31.7945,
-     36.5185
+     32.9127,
+     39.4985
     ],
     [
-     31.6503,
-     36.9555
+     32.9493,
+     39.8013
     ],
     [
-     31.7425,
-     37.4015
+     33.6387,
+     41.1052
     ],
     [
-     33.3125,
-     40.4379
+     33.9148,
+     41.3549
     ],
     [
-     34.0745,
-     41.0175
+     34.4777,
+     41.4227
     ],
     [
-     34.8931,
-     41.078
+     35.9887,
+     41.1204
     ],
     [
-     35.4027,
-     40.9172
+     36.3402,
+     40.9519
+    ],
+    [
+     36.5083,
+     40.5579
     ]
    ],
    "active": false,
@@ -1820,7 +2021,7 @@
    "id": "sintashta",
    "title": "Burials in the southern Urals",
    "time": "about 1950 BC",
-   "narrative": "The oldest known chariots come from burials of the Sintashta culture in what is now Chelyabinsk Oblast, dated to about 1950-1880 BC. The people lived in fortified settlements and mined copper on an unusual scale for the steppe. The enabling invention was the spoked wheel, which let a vehicle be light enough for horses to pull fast. A few scholars doubt that these finds are true chariots and call them carts, so the exact moment of invention is not settled.",
+   "narrative": "The oldest known chariots come from burials of the Sintashta culture in what is now Chelyabinsk Oblast, dated to about 1950-1880 BC. The people lived in fortified settlements and mined copper on an unusual scale for the steppe. The enabling invention was the spoked wheel, which made light, horse-drawn chariots possible. The culture is considered a strong candidate for the origin of the technology, but Littauer and Crouwel (1996) and Raulwing and Burmeister (2012) class these finds as carts rather than true chariots.",
    "positions": {
     "steppe": {
      "at": [
@@ -1910,7 +2111,7 @@
    "id": "kanesh",
    "title": "A seal at Kanesh",
    "time": "about 1900 BC",
-   "narrative": "Cylinder seals from Kultepe in central Anatolia, dated to about 1900 BC, show chariots, so the vehicle was known in the Near East almost as early as in the Urals. How it travelled so far is not recorded. The usual picture sends the idea south through the Caucasus, but that line is only a reconstruction between two dated points, with nothing found along the way.",
+   "narrative": "Cylinder seals from Kultepe in central Anatolia, dated to about 1900 BC, show chariots, so the vehicle was known in the Near East almost as early as in the Urals. Much Sintashta metal went to the cities of the Bactria-Margiana complex in Central Asia, a trade that linked the steppe to the metal markets of Iran and Mesopotamia, and those trade routes later carried horses and chariots from the steppe into the Near East. The way the vehicle reached Anatolia by 1900 BC is reconstructed along that link.",
    "positions": {
     "steppe": {
      "at": [
@@ -1929,20 +2130,36 @@
        52.64926
       ],
       [
-       52.0,
-       49.0
+       62.5,
+       47.5
       ],
       [
-       47.0,
-       44.0
-      ],
-      [
-       44.0,
+       63.5,
        42.0
       ],
       [
-       40.0,
-       40.5
+       64.15531,
+       37.30111
+      ],
+      [
+       58.5,
+       37.0
+      ],
+      [
+       54.5,
+       36.3
+      ],
+      [
+       48.5,
+       35.5
+      ],
+      [
+       43.5,
+       36.8
+      ],
+      [
+       39.5,
+       37.8
       ],
       [
        35.63333,
@@ -1957,10 +2174,10 @@
    },
    "camera": {
     "center": [
-     45.0,
-     46.0
+     50.0,
+     44.0
     ],
-    "zoom": 3.6
+    "zoom": 3.2
    },
    "entities": [
     {
@@ -1986,256 +2203,456 @@
        52.6493
       ],
       [
-       59.0926,
-       52.4487
+       59.7741,
+       52.3297
       ],
       [
-       58.618,
-       52.2463
+       59.9737,
+       52.0098
       ],
       [
-       58.1478,
-       52.042
+       60.1705,
+       51.6896
       ],
       [
-       57.6819,
-       51.8358
+       60.3646,
+       51.3691
       ],
       [
-       57.2202,
-       51.6278
+       60.5559,
+       51.0482
       ],
       [
-       56.7628,
-       51.418
+       60.7447,
+       50.727
       ],
       [
-       56.3096,
-       51.2064
+       60.9308,
+       50.4056
       ],
       [
-       55.8605,
-       50.9931
+       61.1144,
+       50.0838
       ],
       [
-       55.4156,
-       50.7781
+       61.2956,
+       49.7618
       ],
       [
-       54.9747,
-       50.5614
+       61.4744,
+       49.4394
       ],
       [
-       54.5379,
-       50.3431
+       61.6509,
+       49.1168
       ],
       [
-       54.1051,
-       50.1231
+       61.8251,
+       48.794
       ],
       [
-       53.6763,
-       49.9016
+       61.997,
+       48.4709
       ],
       [
-       53.2514,
-       49.6785
+       62.1668,
+       48.1475
       ],
       [
-       52.8305,
-       49.4538
+       62.3344,
+       47.8239
       ],
       [
-       52.4133,
-       49.2277
+       62.5,
+       47.5
       ],
       [
-       52.0,
-       49.0
+       62.5684,
+       47.1565
       ],
       [
-       51.6792,
-       48.7122
+       62.6359,
+       46.813
       ],
       [
-       51.362,
-       48.4236
+       62.7026,
+       46.4694
       ],
       [
-       51.0484,
-       48.1341
+       62.7684,
+       46.1258
       ],
       [
-       50.7383,
-       47.8437
+       62.8335,
+       45.7822
       ],
       [
-       50.4317,
-       47.5526
+       62.8977,
+       45.4385
       ],
       [
-       50.1285,
-       47.2606
+       62.9611,
+       45.0948
       ],
       [
-       49.8286,
-       46.9678
+       63.0238,
+       44.7511
       ],
       [
-       49.532,
-       46.6742
+       63.0858,
+       44.4073
       ],
       [
-       49.2386,
-       46.3799
+       63.147,
+       44.0635
       ],
       [
-       48.9483,
-       46.0849
+       63.2075,
+       43.7197
       ],
       [
-       48.6612,
-       45.7891
+       63.2673,
+       43.3758
       ],
       [
-       48.377,
-       45.4926
+       63.3265,
+       43.0319
       ],
       [
-       48.0959,
-       45.1954
+       63.3849,
+       42.688
       ],
       [
-       47.8177,
-       44.8976
+       63.4428,
+       42.344
       ],
       [
-       47.5423,
-       44.599
-      ],
-      [
-       47.2698,
-       44.2998
-      ],
-      [
-       47.0,
-       44.0
-      ],
-      [
-       46.6569,
-       43.7817
-      ],
-      [
-       46.3163,
-       43.5624
-      ],
-      [
-       45.9782,
-       43.3421
-      ],
-      [
-       45.6425,
-       43.1208
-      ],
-      [
-       45.3093,
-       42.8985
-      ],
-      [
-       44.9784,
-       42.6753
-      ],
-      [
-       44.6499,
-       42.4511
-      ],
-      [
-       44.3238,
-       42.226
-      ],
-      [
-       44.0,
+       63.5,
        42.0
       ],
       [
-       43.5917,
-       41.8563
+       63.5499,
+       41.6645
       ],
       [
-       43.1853,
-       41.7112
+       63.5993,
+       41.329
       ],
       [
-       42.7807,
-       41.5646
+       63.6481,
+       40.9934
       ],
       [
-       42.3779,
-       41.4167
+       63.6965,
+       40.6578
       ],
       [
-       41.977,
-       41.2673
+       63.7444,
+       40.3223
       ],
       [
-       41.578,
-       41.1166
+       63.7918,
+       39.9866
       ],
       [
-       41.1807,
-       40.9644
+       63.8388,
+       39.651
       ],
       [
-       40.7853,
-       40.811
+       63.8853,
+       39.3154
       ],
       [
-       40.3917,
-       40.6561
+       63.9314,
+       38.9797
       ],
       [
-       40.0,
-       40.5
+       63.977,
+       38.644
       ],
       [
-       39.5944,
-       40.3569
+       64.0222,
+       38.3083
       ],
       [
-       39.1905,
-       40.2123
+       64.067,
+       37.9726
       ],
       [
-       38.7884,
-       40.0664
+       64.1113,
+       37.6369
       ],
       [
-       38.388,
-       39.919
+       64.1553,
+       37.3011
       ],
       [
-       37.9893,
-       39.7703
+       63.7189,
+       37.2875
       ],
       [
-       37.5923,
-       39.6202
+       63.2826,
+       37.2723
       ],
       [
-       37.1971,
-       39.4688
+       62.8466,
+       37.2555
       ],
       [
-       36.8036,
-       39.3161
+       62.4107,
+       37.2371
       ],
       [
-       36.4118,
-       39.162
+       61.975,
+       37.2171
       ],
       [
-       36.0217,
-       39.0067
+       61.5396,
+       37.1956
+      ],
+      [
+       61.1045,
+       37.1724
+      ],
+      [
+       60.6696,
+       37.1476
+      ],
+      [
+       60.235,
+       37.1212
+      ],
+      [
+       59.8008,
+       37.0933
+      ],
+      [
+       59.3668,
+       37.0638
+      ],
+      [
+       58.9332,
+       37.0327
+      ],
+      [
+       58.5,
+       37.0
+      ],
+      [
+       58.0968,
+       36.9361
+      ],
+      [
+       57.6943,
+       36.8707
+      ],
+      [
+       57.2924,
+       36.8041
+      ],
+      [
+       56.8913,
+       36.7361
+      ],
+      [
+       56.4909,
+       36.6667
+      ],
+      [
+       56.0912,
+       36.596
+      ],
+      [
+       55.6923,
+       36.524
+      ],
+      [
+       55.2941,
+       36.4507
+      ],
+      [
+       54.8967,
+       36.376
+      ],
+      [
+       54.5,
+       36.3
+      ],
+      [
+       54.0676,
+       36.2528
+      ],
+      [
+       53.6357,
+       36.2041
+      ],
+      [
+       53.2044,
+       36.1538
+      ],
+      [
+       52.7736,
+       36.102
+      ],
+      [
+       52.3434,
+       36.0486
+      ],
+      [
+       51.9138,
+       35.9938
+      ],
+      [
+       51.4848,
+       35.9373
+      ],
+      [
+       51.0564,
+       35.8794
+      ],
+      [
+       50.6287,
+       35.8199
+      ],
+      [
+       50.2016,
+       35.7589
+      ],
+      [
+       49.7752,
+       35.6964
+      ],
+      [
+       49.3494,
+       35.6325
+      ],
+      [
+       48.9244,
+       35.567
+      ],
+      [
+       48.5,
+       35.5
+      ],
+      [
+       48.0897,
+       35.6162
+      ],
+      [
+       47.6783,
+       35.731
+      ],
+      [
+       47.2656,
+       35.8444
+      ],
+      [
+       46.8518,
+       35.9563
+      ],
+      [
+       46.4369,
+       36.0669
+      ],
+      [
+       46.0207,
+       36.176
+      ],
+      [
+       45.6034,
+       36.2837
+      ],
+      [
+       45.185,
+       36.3899
+      ],
+      [
+       44.7654,
+       36.4946
+      ],
+      [
+       44.3447,
+       36.5979
+      ],
+      [
+       43.9229,
+       36.6997
+      ],
+      [
+       43.5,
+       36.8
+      ],
+      [
+       43.1048,
+       36.906
+      ],
+      [
+       42.7086,
+       37.0107
+      ],
+      [
+       42.3112,
+       37.1141
+      ],
+      [
+       41.9128,
+       37.2161
+      ],
+      [
+       41.5133,
+       37.3168
+      ],
+      [
+       41.1127,
+       37.4162
+      ],
+      [
+       40.7111,
+       37.5142
+      ],
+      [
+       40.3084,
+       37.6108
+      ],
+      [
+       39.9047,
+       37.7061
+      ],
+      [
+       39.5,
+       37.8
+      ],
+      [
+       39.0759,
+       37.9229
+      ],
+      [
+       38.6505,
+       38.0442
+      ],
+      [
+       38.2236,
+       38.1641
+      ],
+      [
+       37.7953,
+       38.2823
+      ],
+      [
+       37.3657,
+       38.399
+      ],
+      [
+       36.9346,
+       38.5142
+      ],
+      [
+       36.5022,
+       38.6277
+      ],
+      [
+       36.0685,
+       38.7397
       ],
       [
        35.6333,
@@ -2249,7 +2666,7 @@
    "id": "andronovo",
    "title": "The steppe belt",
    "time": "about 1800 BC",
-   "narrative": "Chariot burials of the Andronovo or Timber-Grave sites, in Russia and Kazakhstan, carry the Sintashta tradition across the steppe from about 2000 BC onward. These are the earliest fully developed spoke-wheeled horse chariots in the sources. The area shaded here is a rough hull around the culture's known centre, not a surveyed boundary, and it widens through the following centuries.",
+   "narrative": "The earliest fully developed spoke-wheeled horse chariots come from chariot burials at Andronovo (Timber-Grave) sites of the Sintashta-Petrovka culture in Russia and Kazakhstan, from around 2000 BC. The Andronovo culture, a collection of similar local Late Bronze Age cultures of about 2000-1150 BC, was at first limited to the northern and western steppes of the southern Urals and Kazakhstan. Through its Alakul, Fedorovo and Alekseyevka phases it moved east as far as the upper Yenisei, and its sites reached south into Tajikistan and Uzbekistan.",
    "positions": {
     "steppe": {
      "state": "hidden"
@@ -2344,7 +2761,7 @@
    "id": "hyksos",
    "title": "Into the Nile Delta",
    "time": "about 1650 BC",
-   "narrative": "Chariot use reached Egypt around 1650 BC with the Hyksos, who ruled from Avaris and founded the Fourteenth Dynasty. They are credited with bringing the horse and chariot, though that credit is disputed by some scholars. The Hyksos did not hold all of Egypt: the Theban dynasties lived beside them in the south. The route from the Levant to the Delta is assumed here, as no source traces it.",
+   "narrative": "Chariot use reached Egypt around 1650 BC, in the time of the Hyksos, the Fifteenth Dynasty kings who ruled from Avaris in the Nile Delta. They have been credited with bringing the horse and chariot to Egypt, a disputed theory: their horse burials suggest it, but no archaeological, pictorial or textual evidence shows that they possessed chariots. The Hyksos did not hold all of Egypt; they coexisted with the Sixteenth and Seventeenth Dynasties, based at Thebes.",
    "positions": {
     "hyksos": {
      "at": [
@@ -2359,20 +2776,28 @@
      "type": "spread",
      "path": [
       [
-       35.63333,
-       38.85
-      ],
-      [
-       36.5,
-       37.0
-      ],
-      [
        36.0,
        34.0
       ],
       [
-       33.5,
-       31.5
+       35.15,
+       32.5
+      ],
+      [
+       34.6,
+       31.4
+      ],
+      [
+       34.0,
+       31.05
+      ],
+      [
+       33.3,
+       30.9
+      ],
+      [
+       32.6,
+       30.85
       ],
       [
        31.82253,
@@ -2399,7 +2824,7 @@
     {
      "name": "Hyksos",
      "wikidata": "Q192319",
-     "role": "brought the chariot to Egypt",
+     "role": "credited, disputedly, with bringing the chariot",
      "show": true
     }
    ],
@@ -2414,124 +2839,72 @@
      "active": true,
      "line": [
       [
-       35.6333,
-       38.85
-      ],
-      [
-       35.7808,
-       38.5421
-      ],
-      [
-       35.9271,
-       38.234
-      ],
-      [
-       36.0721,
-       37.9258
-      ],
-      [
-       36.2159,
-       37.6174
-      ],
-      [
-       36.3585,
-       37.3088
-      ],
-      [
-       36.5,
-       37.0
-      ],
-      [
-       36.4426,
-       36.6668
-      ],
-      [
-       36.3856,
-       36.3335
-      ],
-      [
-       36.3291,
-       36.0002
-      ],
-      [
-       36.2732,
-       35.6669
-      ],
-      [
-       36.2176,
-       35.3336
-      ],
-      [
-       36.1626,
-       35.0002
-      ],
-      [
-       36.1079,
-       34.6668
-      ],
-      [
-       36.0538,
-       34.3334
-      ],
-      [
        36.0,
        34.0
       ],
       [
-       35.7436,
-       33.7523
+       35.8276,
+       33.7005
       ],
       [
-       35.4886,
-       33.504
+       35.6565,
+       33.4007
       ],
       [
-       35.2351,
-       33.2553
+       35.4865,
+       33.1007
       ],
       [
-       34.9831,
-       33.006
+       35.3177,
+       32.8005
       ],
       [
-       34.7325,
-       32.7562
+       35.15,
+       32.5
       ],
       [
-       34.4832,
-       32.5059
+       35.0113,
+       32.2252
       ],
       [
-       34.2354,
-       32.2552
+       34.8734,
+       31.9503
       ],
       [
-       33.9889,
-       32.0039
+       34.7363,
+       31.6752
       ],
       [
-       33.7438,
-       31.7522
+       34.6,
+       31.4
       ],
       [
-       33.5,
-       31.5
+       34.2994,
+       31.2253
       ],
       [
-       33.1625,
-       31.359
+       34.0,
+       31.05
       ],
       [
-       32.826,
-       31.2171
+       33.6497,
+       30.9755
       ],
       [
-       32.4905,
-       31.0743
+       33.3,
+       30.9
       ],
       [
-       32.156,
-       30.9307
+       32.9499,
+       30.8755
+      ],
+      [
+       32.6,
+       30.85
+      ],
+      [
+       32.2111,
+       30.8187
       ],
       [
        31.8225,
@@ -2545,7 +2918,7 @@
    "id": "mycenae",
    "title": "Mycenaean Greece adopts it",
    "time": "about 1600 BC",
-   "narrative": "The Mycenaean Greeks used chariots heavily from about 1600 BC, most probably copying the Hittites. Linear B tablets from the palaces list chariots in large inventories, even noting which were stored in pieces. The rocky Greek mainland suited wheeled war poorly, and the vehicle later served mostly in games and processions. The sea crossing from Anatolia is drawn only to show direction of borrowing.",
+   "narrative": "The Mycenaean Greeks used chariots heavily from about 1600 BC, most probably copying the Hittites. Linear B tablets from the palaces list chariots in large inventories, even noting which were stored in pieces. The rocky terrain of the Greek mainland was unsuitable for wheeled vehicles, and later Greeks used chariots in games and processions, notably for races at the Olympic and Panathenaic Games.",
    "positions": {
     "hyksos": {
      "state": "hidden"
@@ -2745,18 +3118,12 @@
   },
   {
    "id": "ahmose",
-   "title": "Egypt turns the weapon on its inventors",
+   "title": "Egyptian chariots after the Hyksos",
    "time": "about 1550 BC",
-   "narrative": "Warfare between the Hyksos and the late Seventeenth Dynasty ended with Ahmose I defeating them and founding the Eighteenth Dynasty. In the New Kingdom that followed, Egyptians used the chariot as a mobile archery platform, with a driver and a bowman in each. Around 1500 BC they also invented the yoke-saddle harness. The best preserved Egyptian examples, four from the tomb of Tutankhamun, belong to the dynasty that followed.",
+   "narrative": "Warfare between the Hyksos and the late Seventeenth Dynasty ended with Ahmose I defeating them and founding the Eighteenth Dynasty. Chariots are first mentioned at the close of Hyksos rule, by Ahmose, son of Ebana, as ridden by Egyptians in the war against them, though they do not appear to have played a large part in the Hyksos expulsion. Egyptians used the chariot as a mobile archery platform, with a driver and an archer in each, and invented the yoke-saddle harness around 1500 BC. The best preserved Egyptian chariots, four from the tomb of Tutankhamun, come from the same Eighteenth Dynasty.",
    "positions": {
     "myc": {
      "state": "hidden"
-    },
-    "hyksos": {
-     "at": [
-      32.61028,
-      25.72056
-     ]
     },
     "egypt": {
      "at": [
@@ -2766,20 +3133,6 @@
     }
    },
    "moves": [
-    {
-     "unit": "hyksos",
-     "type": "retreat",
-     "path": [
-      [
-       31.82253,
-       30.78623
-      ],
-      [
-       32.61028,
-       25.72056
-      ]
-     ]
-    },
     {
      "unit": "egypt",
      "type": "march",
@@ -2835,7 +3188,7 @@
    "id": "shaft",
    "title": "A stele at Mycenae",
    "time": "about 1500 BC",
-   "narrative": "A gravestone from Shaft Grave V at Mycenae, dated to the Late Helladic II period about 1500 BC, carries one of the earliest Achaean images of the chariot: a single man driving a small two-wheeled box. Greek chariots of the time ran on two horses hitched to a central pole, wheels of four to eight spokes fitted with bronze or iron, and had no seat. The picture is evidence that the vehicle was by then a mark of elite status.",
+   "narrative": "A gravestone from the royal Shaft Grave V at Mycenae, dated to the Late Helladic II period about 1500 BC, carries one of the earliest Achaean images of the chariot: a single man driving a small two-wheeled box. Greek chariots were made to be drawn by two horses attached to a central pole. Their wheels, usually of wood, had four to eight spokes, and the basket rested directly on the axle, with no suspension.",
    "positions": {
     "egypt": {
      "state": "hidden"
@@ -2865,16 +3218,404 @@
    ]
   },
   {
+   "id": "north",
+   "title": "A chariot carved in Sweden",
+   "time": "15th century BC",
+   "narrative": "In Scania, in southern Sweden, the King's Grave near Kivik is an unusually grand Nordic Bronze Age burial cairn, dated to about the 15th century BC. Eight of the ten stone slabs lining its burial chamber are carved with people, ships, birds, fish, horses and other figures, among them a two-wheeled vehicle drawn by two horses on four-spoked wheels, often interpreted as a chariot. Radiocarbon dates show that the chamber went on receiving burials for about 600 years, between about 1400 and 800 BC.",
+   "positions": {
+    "north": {
+     "at": [
+      14.23389,
+      55.6825
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "north",
+     "type": "spread",
+     "path": [
+      [
+       59.5715,
+       52.64926
+      ],
+      [
+       40.0,
+       52.0
+      ],
+      [
+       28.0,
+       53.5
+      ],
+      [
+       14.23389,
+       55.6825
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": -1500,
+    "end": {
+     "year": -1400
+    }
+   },
+   "camera": {
+    "center": [
+     30.0,
+     48.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "King's Grave",
+     "wikidata": "Q1540741",
+     "role": "chariot carving"
+    }
+   ],
+   "features": {
+    "kivik": {
+     "active": true
+    },
+    "reu": {
+     "active": true,
+     "line": [
+      [
+       59.5715,
+       52.6493
+      ],
+      [
+       58.9941,
+       52.6766
+      ],
+      [
+       58.416,
+       52.7012
+      ],
+      [
+       57.8374,
+       52.7229
+      ],
+      [
+       57.2581,
+       52.7418
+      ],
+      [
+       56.6784,
+       52.7579
+      ],
+      [
+       56.0984,
+       52.7712
+      ],
+      [
+       55.518,
+       52.7816
+      ],
+      [
+       54.9373,
+       52.7892
+      ],
+      [
+       54.3565,
+       52.794
+      ],
+      [
+       53.7756,
+       52.7959
+      ],
+      [
+       53.1947,
+       52.795
+      ],
+      [
+       52.6139,
+       52.7913
+      ],
+      [
+       52.0332,
+       52.7847
+      ],
+      [
+       51.4527,
+       52.7753
+      ],
+      [
+       50.8725,
+       52.763
+      ],
+      [
+       50.2926,
+       52.748
+      ],
+      [
+       49.7132,
+       52.7301
+      ],
+      [
+       49.1344,
+       52.7094
+      ],
+      [
+       48.5561,
+       52.6858
+      ],
+      [
+       47.9784,
+       52.6595
+      ],
+      [
+       47.4015,
+       52.6303
+      ],
+      [
+       46.8254,
+       52.5984
+      ],
+      [
+       46.2502,
+       52.5636
+      ],
+      [
+       45.6759,
+       52.5261
+      ],
+      [
+       45.1026,
+       52.4858
+      ],
+      [
+       44.5304,
+       52.4428
+      ],
+      [
+       43.9594,
+       52.3969
+      ],
+      [
+       43.3896,
+       52.3484
+      ],
+      [
+       42.8211,
+       52.2971
+      ],
+      [
+       42.2539,
+       52.2431
+      ],
+      [
+       41.6882,
+       52.1863
+      ],
+      [
+       41.1239,
+       52.1269
+      ],
+      [
+       40.5611,
+       52.0648
+      ],
+      [
+       40.0,
+       52.0
+      ],
+      [
+       39.4492,
+       52.0984
+      ],
+      [
+       38.896,
+       52.1941
+      ],
+      [
+       38.3404,
+       52.2873
+      ],
+      [
+       37.7825,
+       52.3779
+      ],
+      [
+       37.2224,
+       52.4658
+      ],
+      [
+       36.6601,
+       52.5511
+      ],
+      [
+       36.0956,
+       52.6337
+      ],
+      [
+       35.529,
+       52.7136
+      ],
+      [
+       34.9603,
+       52.7908
+      ],
+      [
+       34.3897,
+       52.8653
+      ],
+      [
+       33.8172,
+       52.937
+      ],
+      [
+       33.2427,
+       53.006
+      ],
+      [
+       32.6665,
+       53.0722
+      ],
+      [
+       32.0886,
+       53.1356
+      ],
+      [
+       31.5089,
+       53.1961
+      ],
+      [
+       30.9277,
+       53.2539
+      ],
+      [
+       30.3449,
+       53.3088
+      ],
+      [
+       29.7607,
+       53.3609
+      ],
+      [
+       29.1751,
+       53.4102
+      ],
+      [
+       28.5882,
+       53.4565
+      ],
+      [
+       28.0,
+       53.5
+      ],
+      [
+       27.4345,
+       53.6264
+      ],
+      [
+       26.8657,
+       53.7501
+      ],
+      [
+       26.2935,
+       53.8712
+      ],
+      [
+       25.718,
+       53.9894
+      ],
+      [
+       25.1393,
+       54.105
+      ],
+      [
+       24.5575,
+       54.2177
+      ],
+      [
+       23.9724,
+       54.3276
+      ],
+      [
+       23.3843,
+       54.4346
+      ],
+      [
+       22.7931,
+       54.5388
+      ],
+      [
+       22.199,
+       54.6401
+      ],
+      [
+       21.6019,
+       54.7385
+      ],
+      [
+       21.0019,
+       54.8339
+      ],
+      [
+       20.3992,
+       54.9264
+      ],
+      [
+       19.7937,
+       55.0158
+      ],
+      [
+       19.1856,
+       55.1023
+      ],
+      [
+       18.5749,
+       55.1857
+      ],
+      [
+       17.9616,
+       55.266
+      ],
+      [
+       17.346,
+       55.3433
+      ],
+      [
+       16.7279,
+       55.4174
+      ],
+      [
+       16.1076,
+       55.4884
+      ],
+      [
+       15.4851,
+       55.5563
+      ],
+      [
+       14.8605,
+       55.621
+      ],
+      [
+       14.2339,
+       55.6825
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "hittites",
    "title": "Hittite war chariots",
    "time": "about 1400 BC",
-   "narrative": "The Hittites were famous charioteers. Their design had lighter, four-spoked wheels set near the vehicle's centre for balance, and a body wide enough for three men: a driver, an archer and a shield-bearer. Mitanni, a neighbour in the south-east, also appears in this chariot-using Near East. The date is loose; the source speaks only of the Late Bronze Age, so this step stands for a long period rather than one year.",
+   "narrative": "The Hittites were renowned charioteers. Their design had lighter wheels, typically with four spokes, set near the centre of the vehicle for balance, and a body wide enough for three warriors: one steered, one was the main archer and the third a shield-bearer or close-combat fighter. To the south-east lay Mitanni, whose army received chariots made in local workshops and whose chariot drivers, the maryannu, formed a social category of their own. Chariots played a major role in Late Bronze Age warfare.",
    "positions": {
     "hit": {
      "at": [
       34.61528,
       40.01972
      ]
+    },
+    "north": {
+     "state": "hidden"
     }
    },
    "date": {
@@ -2909,56 +3650,60 @@
      "active": true,
      "area": [
       [
-       36.9296,
-       39.2386
+       36.324,
+       38.809
       ],
       [
-       37.7719,
-       34.3108
+       36.1788,
+       38.5186
       ],
       [
-       37.4128,
-       33.7863
+       35.9763,
+       38.3816
       ],
       [
-       36.7748,
-       33.501
+       35.4564,
+       38.3284
       ],
       [
-       36.0533,
-       33.5415
+       33.3082,
+       39.1099
       ],
       [
-       32.1464,
-       36.1665
+       33.0115,
+       39.309
       ],
       [
-       31.7945,
-       36.5185
+       32.9127,
+       39.4985
       ],
       [
-       31.6503,
-       36.9555
+       32.9493,
+       39.8013
       ],
       [
-       31.7425,
-       37.4015
+       33.6387,
+       41.1052
       ],
       [
-       33.3125,
-       40.4379
+       33.9148,
+       41.3549
       ],
       [
-       34.0745,
-       41.0175
+       34.4777,
+       41.4227
       ],
       [
-       34.8931,
-       41.078
+       35.9887,
+       41.1204
       ],
       [
-       35.4027,
-       40.9172
+       36.3402,
+       40.9519
+      ],
+      [
+       36.5083,
+       40.5579
       ]
      ]
     }
@@ -2968,18 +3713,18 @@
    "id": "kadesh",
    "title": "Kadesh, the great chariot battle",
    "time": "May 1274 BC",
-   "narrative": "At Kadesh in 1274 BC the Egyptian Empire met the Hittites in one of the largest chariot engagements the sources describe. Both sides brought masses of the vehicles drawn from the same technical tradition that began on the Urals steppe seven centuries before. The battle shows chariots at the centre of Late Bronze Age war. Its site on the Orontes is taken from the battle's own coordinates.",
+   "narrative": "At Kadesh on the Orontes, in May 1274 BC by the standard chronology, Ramesses II of Egypt attacked the Hittite king Muwatalli II. It is believed to be the largest battle ever fought with chariots, some 5,000 to 6,000 of them. Ramesses had marched from his capital Pi-Ramesses, past the fortress of Tjaru and along the coast to Gaza. Ambushed and surrounded, he led a charge through the Hittite ranks with his bodyguard and, when an Egyptian rearguard arrived, drove the Hittites off; the outcome is considered a stalemate.",
    "positions": {
     "hit": {
      "at": [
-      36.3,
-      34.9
+      36.5,
+      34.75
      ]
     },
     "egypt": {
      "at": [
-      36.6,
-      34.2
+      36.55,
+      34.3
      ]
     }
    },
@@ -2993,12 +3738,24 @@
        40.01972
       ],
       [
-       35.5,
-       36.5
+       35.3,
+       37.1
       ],
       [
        36.3,
-       34.9
+       37.1
+      ],
+      [
+       36.75,
+       36.2
+      ],
+      [
+       36.75,
+       35.2
+      ],
+      [
+       36.5,
+       34.75
       ]
      ]
     },
@@ -3011,12 +3768,32 @@
        30.78623
       ],
       [
-       34.0,
-       32.0
+       32.6,
+       30.85
       ],
       [
-       36.6,
-       34.2
+       33.3,
+       30.9
+      ],
+      [
+       34.0,
+       31.05
+      ],
+      [
+       34.6,
+       31.4
+      ],
+      [
+       35.15,
+       32.5
+      ],
+      [
+       35.95,
+       33.9
+      ],
+      [
+       36.55,
+       34.3
       ]
      ]
     }
@@ -3028,9 +3805,9 @@
    "camera": {
     "center": [
      35.5,
-     35.5
+     34.5
     ],
-    "zoom": 6.0
+    "zoom": 5.4
    },
    "entities": [
     {
@@ -3059,12 +3836,12 @@
    "id": "shang",
    "title": "The Shang receive chariots",
    "time": "about 1250 BC",
-   "narrative": "The earliest archaeological evidence for chariots in China is Late Shang, about 1250 BC. Oracle bone texts suggest that the Shang's western enemies used a few in battle, while the Shang themselves used them as command vehicles and in royal hunts. Elite burials included a chariot, horses and a charioteer. The path from the steppe to Anyang is entirely reconstructed, since the sources do not describe the transfer.",
+   "narrative": "The earliest archaeological evidence for chariots in China dates to the Late Shang period, about 1250 BC, when Yin, at modern Anyang, was the Shang capital; chariot burials appear there along with its first large buildings. Oracle bone inscriptions suggest that the Shang's western enemies used limited numbers of chariots in battle, while the Shang themselves used them as mobile command vehicles and in royal hunts. Members of the royal family were buried with attendants, including a chariot, horses and a charioteer. Andronovo influence is thought to have reached the Shang, bringing chariots, likely through the Karasuk variant of Andronovo and possibly other intermediary cultures.",
    "positions": {
     "shang": {
      "at": [
-      114.34614,
-      36.09561
+      114.31861,
+      36.1225
      ]
     },
     "hit": {
@@ -3097,8 +3874,8 @@
        39.5
       ],
       [
-       114.34614,
-       36.09561
+       114.31861,
+       36.1225
       ]
      ],
      "conjectural": true
@@ -3122,9 +3899,9 @@
      "show": true
     },
     {
-     "name": "Anyang",
-     "wikidata": "Q324293",
-     "role": "burials"
+     "name": "Yinxu",
+     "wikidata": "Q464904",
+     "role": "Late Shang capital, chariot burials"
     }
    ],
    "features": {
@@ -3519,104 +4296,104 @@
        39.5
       ],
       [
-       104.432,
-       39.3818
+       104.4307,
+       39.3828
       ],
       [
-       104.8625,
-       39.262
+       104.86,
+       39.264
       ],
       [
-       105.2916,
-       39.1406
+       105.2878,
+       39.1436
       ],
       [
-       105.7192,
-       39.0177
+       105.7141,
+       39.0216
       ],
       [
-       106.1453,
-       38.8932
+       106.139,
+       38.8981
       ],
       [
-       106.5698,
-       38.7671
+       106.5623,
+       38.7731
       ],
       [
-       106.9929,
-       38.6395
+       106.9842,
+       38.6466
       ],
       [
-       107.4145,
-       38.5104
+       107.4046,
+       38.5185
       ],
       [
-       107.8345,
-       38.3798
+       107.8235,
+       38.389
       ],
       [
-       108.253,
-       38.2477
+       108.2408,
+       38.2579
       ],
       [
-       108.67,
-       38.1142
+       108.6567,
+       38.1254
       ],
       [
-       109.0855,
-       37.9791
+       109.0711,
+       37.9914
       ],
       [
-       109.4994,
-       37.8426
+       109.4839,
+       37.856
       ],
       [
-       109.9118,
-       37.7047
+       109.8952,
+       37.7192
       ],
       [
-       110.3226,
-       37.5653
+       110.305,
+       37.5809
       ],
       [
-       110.7319,
-       37.4245
+       110.7132,
+       37.4412
       ],
       [
-       111.1397,
-       37.2823
+       111.12,
+       37.3001
       ],
       [
-       111.5459,
-       37.1387
+       111.5251,
+       37.1576
       ],
       [
-       111.9506,
-       36.9937
+       111.9288,
+       37.0138
       ],
       [
-       112.3537,
-       36.8474
+       112.3309,
+       36.8686
       ],
       [
-       112.7553,
-       36.6997
+       112.7315,
+       36.722
       ],
       [
-       113.1553,
-       36.5507
+       113.1306,
+       36.5741
       ],
       [
-       113.5538,
-       36.4003
+       113.5281,
+       36.4249
       ],
       [
-       113.9507,
-       36.2486
+       113.9241,
+       36.2743
       ],
       [
-       114.3461,
-       36.0956
+       114.3186,
+       36.1225
       ]
      ]
     }
@@ -3624,9 +4401,9 @@
   },
   {
    "id": "zhou",
-   "title": "Peak use in China",
-   "time": "from 1046 BC",
-   "narrative": "Under the Zhou the chariot saw more use than under the Shang. A new four-horse harness is credited to them, and a crew of an archer, a driver and sometimes a spearman or dagger-axe bearer. From the 8th to the 5th century BC Chinese chariot use reached its height; masses of chariots became obsolete only after the Warring States period as cavalry proved better. This step marks the start of that era, not its peak.",
+   "title": "Chariots under the Zhou",
+   "time": "from about 1046 BC",
+   "narrative": "According to the historian Jacques Gernet, the Zhou, who took power about 1046 BC, made more use of the chariot than the Shang and invented a new harness with four horses abreast. The Zhou period saw the first major use of chariots in battle in China. A crew was an archer, a driver and sometimes a third warrior armed with a spear or dagger-axe. Chinese chariot use reached its peak from the 8th to the 5th century BC, and massed-chariot warfare became largely obsolete after the Warring States period (476-221 BC), as cavalry became more effective.",
    "positions": {
     "shang": {
      "state": "hidden"
@@ -3650,388 +4427,6 @@
      "show": true
     }
    ]
-  },
-  {
-   "id": "north",
-   "title": "Images in the north",
-   "time": "by about 1000 BC",
-   "narrative": "In Sweden, the Kivik grave of the Nordic Bronze Age has carved slabs, one showing a two-wheeled vehicle often read as a chariot. It is the northernmost image in this story and, like the Iron Age that begins around 1200 BC in the Near East, it marks a world where the vehicle was widely known. The source gives no date for the slab, so this step is a loose end-point, and any route from the steppe is imagined.",
-   "positions": {
-    "north": {
-     "at": [
-      14.22026,
-      55.6851
-     ]
-    }
-   },
-   "moves": [
-    {
-     "unit": "north",
-     "type": "spread",
-     "path": [
-      [
-       59.5715,
-       52.64926
-      ],
-      [
-       40.0,
-       52.0
-      ],
-      [
-       28.0,
-       53.5
-      ],
-      [
-       14.22026,
-       55.6851
-      ]
-     ],
-     "conjectural": true
-    }
-   ],
-   "date": {
-    "year": -1000
-   },
-   "camera": {
-    "center": [
-     30.0,
-     48.0
-    ],
-    "zoom": 3.4
-   },
-   "entities": [
-    {
-     "name": "Kivik",
-     "wikidata": "Q1743988",
-     "role": "chariot image"
-    }
-   ],
-   "features": {
-    "kivik": {
-     "active": true
-    },
-    "reu": {
-     "active": true,
-     "line": [
-      [
-       59.5715,
-       52.6493
-      ],
-      [
-       58.9941,
-       52.6766
-      ],
-      [
-       58.416,
-       52.7012
-      ],
-      [
-       57.8374,
-       52.7229
-      ],
-      [
-       57.2581,
-       52.7418
-      ],
-      [
-       56.6784,
-       52.7579
-      ],
-      [
-       56.0984,
-       52.7712
-      ],
-      [
-       55.518,
-       52.7816
-      ],
-      [
-       54.9373,
-       52.7892
-      ],
-      [
-       54.3565,
-       52.794
-      ],
-      [
-       53.7756,
-       52.7959
-      ],
-      [
-       53.1947,
-       52.795
-      ],
-      [
-       52.6139,
-       52.7913
-      ],
-      [
-       52.0332,
-       52.7847
-      ],
-      [
-       51.4527,
-       52.7753
-      ],
-      [
-       50.8725,
-       52.763
-      ],
-      [
-       50.2926,
-       52.748
-      ],
-      [
-       49.7132,
-       52.7301
-      ],
-      [
-       49.1344,
-       52.7094
-      ],
-      [
-       48.5561,
-       52.6858
-      ],
-      [
-       47.9784,
-       52.6595
-      ],
-      [
-       47.4015,
-       52.6303
-      ],
-      [
-       46.8254,
-       52.5984
-      ],
-      [
-       46.2502,
-       52.5636
-      ],
-      [
-       45.6759,
-       52.5261
-      ],
-      [
-       45.1026,
-       52.4858
-      ],
-      [
-       44.5304,
-       52.4428
-      ],
-      [
-       43.9594,
-       52.3969
-      ],
-      [
-       43.3896,
-       52.3484
-      ],
-      [
-       42.8211,
-       52.2971
-      ],
-      [
-       42.2539,
-       52.2431
-      ],
-      [
-       41.6882,
-       52.1863
-      ],
-      [
-       41.1239,
-       52.1269
-      ],
-      [
-       40.5611,
-       52.0648
-      ],
-      [
-       40.0,
-       52.0
-      ],
-      [
-       39.4492,
-       52.0984
-      ],
-      [
-       38.896,
-       52.1941
-      ],
-      [
-       38.3404,
-       52.2873
-      ],
-      [
-       37.7825,
-       52.3779
-      ],
-      [
-       37.2224,
-       52.4658
-      ],
-      [
-       36.6601,
-       52.5511
-      ],
-      [
-       36.0956,
-       52.6337
-      ],
-      [
-       35.529,
-       52.7136
-      ],
-      [
-       34.9603,
-       52.7908
-      ],
-      [
-       34.3897,
-       52.8653
-      ],
-      [
-       33.8172,
-       52.937
-      ],
-      [
-       33.2427,
-       53.006
-      ],
-      [
-       32.6665,
-       53.0722
-      ],
-      [
-       32.0886,
-       53.1356
-      ],
-      [
-       31.5089,
-       53.1961
-      ],
-      [
-       30.9277,
-       53.2539
-      ],
-      [
-       30.3449,
-       53.3088
-      ],
-      [
-       29.7607,
-       53.3609
-      ],
-      [
-       29.1751,
-       53.4102
-      ],
-      [
-       28.5882,
-       53.4565
-      ],
-      [
-       28.0,
-       53.5
-      ],
-      [
-       27.434,
-       53.6266
-      ],
-      [
-       26.8646,
-       53.7505
-      ],
-      [
-       26.2919,
-       53.8717
-      ],
-      [
-       25.7159,
-       53.9901
-      ],
-      [
-       25.1367,
-       54.1058
-      ],
-      [
-       24.5542,
-       54.2186
-      ],
-      [
-       23.9686,
-       54.3287
-      ],
-      [
-       23.3799,
-       54.4359
-      ],
-      [
-       22.7882,
-       54.5402
-      ],
-      [
-       22.1935,
-       54.6416
-      ],
-      [
-       21.5958,
-       54.7401
-      ],
-      [
-       20.9952,
-       54.8357
-      ],
-      [
-       20.3919,
-       54.9282
-      ],
-      [
-       19.7858,
-       55.0178
-      ],
-      [
-       19.1771,
-       55.1043
-      ],
-      [
-       18.5657,
-       55.1878
-      ],
-      [
-       17.9519,
-       55.2682
-      ],
-      [
-       17.3356,
-       55.3456
-      ],
-      [
-       16.7169,
-       55.4198
-      ],
-      [
-       16.0959,
-       55.4909
-      ],
-      [
-       15.4728,
-       55.5588
-      ],
-      [
-       14.8475,
-       55.6235
-      ],
-      [
-       14.2203,
-       55.6851
-      ]
-     ]
-    }
-   }
   }
  ]
 }

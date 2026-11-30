@@ -26,9 +26,9 @@
   ],
   "zoom": 1.9
  },
- "intro": "The Dutch East India Company, the VOC, was chartered in March 1602 as a joint-stock company with a monopoly of Dutch trade east of the Cape. It sent ships round Africa to Batavia, its Asian headquarters, and from there ran lanes to the Spice Islands, Ceylon, India, Taiwan and Japan. Its idea was that trade inside Asia would pay for spices bound for Europe. The company fought Portuguese, English, Chinese and Indian rulers for posts, and it lost some of them. This story follows the Cape route, its main forts and factories, and the long decline to nationalisation at the end of 1799. The lanes are drawn only as far as the sources name ports and stops.",
- "outcome": "The company's charter lapsed on 31 December 1799 and the state took over its debts and posts, leaving the Dutch East Indies, Ceylon until 1796 and the Cape Colony as its legacy.",
- "uncertainty": "Every shipping lane is a reconstruction through named capes and straits (Cape of Good Hope, Sunda Strait, Karimata, Taiwan Strait); the sources name ports, not courses. The Spice Islands, Ceylon, Malabar and 1780 belt areas are rough hulls, not borders. The Banten and Cape steps simplify dates where the sources are general, and the article gives 1609 for Hirado without exact month. The article's own range for the Dutch Coromandel is inconsistent, so it is not drawn. The trans-Pacific Manila link is left out.",
+ "intro": "The Dutch East India Company, the VOC, was chartered in March 1602 as a joint-stock company with a monopoly of Dutch trade in Asia. It sent ships round Africa to Batavia, its Asian headquarters, and from there ran lanes to the Spice Islands, Ceylon, India, Taiwan and Japan. Its idea was that trade inside Asia would pay for spices bound for Europe. The company fought the Portuguese, the English, Chinese forces and Indian rulers for posts, and it lost some of them. This story follows the Cape route, its main forts and factories, and the long decline to nationalisation at the end of 1799.",
+ "outcome": "The company's charter expired on 31 December 1799, and the government of the Batavian Republic took over its possessions and debts; the colony of the Dutch East Indies dates from 1800. By then the Cape, Malacca, the Malabar posts and Ceylon were in British hands.",
+ "uncertainty": "Every shipping lane is a reconstruction through named capes and straits (Cape of Good Hope, Sunda Strait, Karimata Strait, Taiwan Strait); it does not follow the company's own charts or sailing instructions. The Spice Islands, Ceylon, Malabar and 1780 belt areas are rough outlines, not borders. The Hirado post is dated only to 1609, and the move of the Coromandel stronghold from Pulicat to Nagapattinam is not dated; it is grouped here with the Banten treaty of 1684. The end of the company is dated in more than one way: its charter expired on 31 December 1799, after its directors had been dismissed in 1796, but one account has the Batavians nationalise the company in 1796 and the company hand its territories to the Batavian Republic in 1798, while the Dutch East Indies is dated from 1800. The French conquest of the Dutch Republic is dated to 1794 in one account and to 1795 in others. The workforce is given as 50,000 employees in 1669, and elsewhere as 25,000 employees working in Asia and 11,000 en route at the height of the company's existence.",
  "legend": [
   {
    "swatch": "#c2410c",
@@ -61,6 +61,15 @@
    "polity": {
     "name": "Dutch East India Company",
     "wikidata": "Q159766"
+   }
+  },
+  {
+   "id": "gb",
+   "name": "Great Britain",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Kingdom of Great Britain",
+    "wikidata": "Q161885"
    }
   }
  ],
@@ -261,7 +270,22 @@
    ],
    "active": false,
    "entity": {
-    "name": "Hirado"
+    "name": "Hirado",
+    "wikidata": "Q328601"
+   },
+   "conjectural": false
+  },
+  {
+   "id": "colachel",
+   "kind": "site",
+   "label": "Colachel",
+   "at": [
+    77.252,
+    8.175
+   ],
+   "active": false,
+   "entity": {
+    "name": "Colachel"
    },
    "conjectural": false
   },
@@ -344,80 +368,84 @@
      51.0
     ],
     [
-     0.7055,
-     50.6288
+     0.5792,
+     50.7436
     ],
     [
-     -0.3717,
-     50.2475
+     -0.6279,
+     50.4747
     ],
     [
-     -1.4315,
-     49.8565
+     -1.8211,
+     50.1934
     ],
     [
-     -2.4741,
-     49.4559
+     -3.0,
+     49.9
     ],
     [
-     -3.4996,
-     49.0461
+     -4.0176,
+     49.4753
     ],
     [
-     -4.5082,
-     48.6274
+     -5.0175,
+     49.0419
     ],
     [
-     -5.5,
-     48.2
+     -6.0,
+     48.6
     ],
     [
-     -6.1298,
-     47.432
+     -6.6448,
+     47.9526
     ],
     [
-     -6.7415,
-     46.6607
+     -7.2736,
+     47.3018
     ],
     [
-     -7.3359,
-     45.8862
+     -7.8871,
+     46.6475
     ],
     [
-     -7.914,
-     45.1088
+     -8.4859,
+     45.9901
     ],
     [
-     -8.4765,
-     44.3285
+     -9.0706,
+     45.3296
     ],
     [
-     -9.0241,
-     43.5455
+     -9.6418,
+     44.6662
     ],
     [
-     -9.5578,
-     42.7599
+     -10.2,
+     44.0
     ],
     [
-     -10.078,
-     41.9719
+     -10.5555,
+     43.1458
     ],
     [
-     -10.5855,
-     41.1817
+     -10.9011,
+     42.2905
     ],
     [
-     -11.0809,
-     40.3893
+     -11.2375,
+     41.4342
     ],
     [
-     -11.5647,
-     39.5948
+     -11.5651,
+     40.577
     ],
     [
-     -12.0376,
-     38.7983
+     -11.8845,
+     39.7188
+    ],
+    [
+     -12.196,
+     38.8598
     ],
     [
      -12.5,
@@ -1204,32 +1232,52 @@
      -10.0
     ],
     [
-     104.363,
-     -9.2007
+     104.151,
+     -9.1501
     ],
     [
-     104.7243,
-     -8.401
+     104.3013,
+     -8.3001
     ],
     [
-     105.0842,
-     -7.6009
+     104.4509,
+     -7.4501
     ],
     [
-     105.4427,
-     -6.8006
+     104.6,
+     -6.6
     ],
     [
-     105.8,
-     -6.0
+     105.1002,
+     -6.4252
+    ],
+    [
+     105.6,
+     -6.25
+    ],
+    [
+     105.93,
+     -5.92
+    ],
+    [
+     106.05,
+     -5.82
+    ],
+    [
+     106.17,
+     -5.95
     ],
     [
      106.163,
      -6.037
     ],
     [
+     106.2,
+     -5.9
+    ],
+    [
      106.6,
-     -5.8
+     -5.85
     ],
     [
      106.813,
@@ -1396,48 +1444,60 @@
      -6.135
     ],
     [
-     106.3065,
-     -6.1677
+     106.6,
+     -5.85
     ],
     [
-     105.8,
-     -6.2
+     106.05,
+     -5.82
     ],
     [
-     104.9197,
-     -6.1865
+     105.93,
+     -5.92
     ],
     [
-     104.0395,
-     -6.1715
+     105.6,
+     -6.25
     ],
     [
-     103.1593,
-     -6.1551
+     105.1002,
+     -6.4252
     ],
     [
-     102.2792,
-     -6.1372
+     104.6,
+     -6.6
     ],
     [
-     101.3992,
-     -6.1179
+     103.7547,
+     -6.5388
     ],
     [
-     100.5192,
-     -6.0972
+     102.9096,
+     -6.4763
     ],
     [
-     99.6393,
-     -6.075
+     102.0647,
+     -6.4123
     ],
     [
-     98.7594,
-     -6.0514
+     101.2201,
+     -6.347
     ],
     [
-     97.8797,
-     -6.0264
+     100.3756,
+     -6.2802
+    ],
+    [
+     99.5314,
+     -6.2122
+    ],
+    [
+     98.6874,
+     -6.1428
+    ],
+    [
+     97.8436,
+     -6.072
     ],
     [
      97.0,
@@ -1558,80 +1618,100 @@
      -6.135
     ],
     [
-     107.1108,
-     -5.3514
+     107.0567,
+     -5.5675
     ],
     [
-     107.4078,
-     -4.5677
+     107.3,
+     -5.0
     ],
     [
-     107.7042,
-     -3.7839
+     107.8006,
+     -4.5337
     ],
     [
-     108.0,
-     -3.0
+     108.3006,
+     -4.067
     ],
     [
-     108.2145,
-     -2.1429
+     108.8,
+     -3.6
     ],
     [
-     108.4288,
-     -1.2857
+     108.6499,
+     -2.8
     ],
     [
-     108.643,
-     -0.4286
+     108.5,
+     -2.0
     ],
     [
-     108.857,
-     0.4286
+     108.425,
+     -1.25
     ],
     [
-     109.0712,
-     1.2857
+     108.35,
+     -0.5
     ],
     [
-     109.2855,
-     2.1429
+     108.275,
+     0.25
     ],
     [
-     109.5,
-     3.0
+     108.2,
+     1.0
     ],
     [
-     109.8848,
-     3.7788
+     107.9005,
+     1.7501
     ],
     [
-     110.2702,
-     4.5574
+     107.6007,
+     2.5001
     ],
     [
-     110.6565,
-     5.3358
+     107.3006,
+     3.2501
     ],
     [
-     111.0438,
-     6.114
+     107.0,
+     4.0
     ],
     [
-     111.4321,
-     6.8919
+     107.5939,
+     4.603
     ],
     [
-     111.8218,
-     7.6695
+     108.1887,
+     5.2055
     ],
     [
-     112.2129,
-     8.4467
+     108.7847,
+     5.8075
     ],
     [
-     112.6056,
-     9.2236
+     109.382,
+     6.4089
+    ],
+    [
+     109.9807,
+     7.0095
+    ],
+    [
+     110.5809,
+     7.6094
+    ],
+    [
+     111.1828,
+     8.2085
+    ],
+    [
+     111.7865,
+     8.8066
+    ],
+    [
+     112.3922,
+     9.4038
     ],
     [
      113.0,
@@ -1808,12 +1888,16 @@
      7.5
     ],
     [
-     76.7491,
-     8.3228
+     76.5008,
+     8.1503
     ],
     [
-     76.4971,
-     9.1455
+     76.0,
+     8.8
+    ],
+    [
+     76.1218,
+     9.384
     ],
     [
      76.244,
@@ -1936,44 +2020,44 @@
    "label": "Dutch Malabar",
    "area": [
     [
-     75.5397,
-     11.1628
+     75.983,
+     9.8863
     ],
     [
-     75.553,
-     11.3688
+     75.9808,
+     10.0429
     ],
     [
-     75.7111,
-     11.5053
+     76.1117,
+     10.2043
     ],
     [
-     75.8708,
-     11.5107
+     76.3203,
+     10.2271
     ],
     [
-     76.0381,
-     11.3852
+     76.484,
+     10.0981
     ],
     [
-     76.5156,
-     10.0031
+     76.8624,
+     8.9165
     ],
     [
-     76.4896,
-     9.8486
+     76.8332,
+     8.7625
     ],
     [
-     76.3809,
-     9.7343
+     76.7224,
+     8.6505
     ],
     [
-     76.1732,
-     9.7074
+     76.5148,
+     8.6279
     ],
     [
-     76.0069,
-     9.833
+     76.3518,
+     8.757
     ]
    ],
    "active": false,
@@ -2047,9 +2131,9 @@
  "steps": [
   {
    "id": "charter",
-   "title": "A monopoly chartered at Amsterdam",
+   "title": "The States General charters a monopoly",
    "time": "March 1602",
-   "narrative": "Dutch merchants had sailed to Banten in 1595 and to the Spice Islands in 1598, and Jacob van Neck's eight ships came home with a profit of about 400 percent. Rival Dutch syndicates were now bidding against each other, while the English had pooled their capital in 1600. On 20 March 1602 the States General merged the Dutch ventures into one United East India Company, with a monopoly of Asian trade for 21 years, a capital of 6,440,200 guilders, and the right to build forts, keep armies and make treaties. Shares could be bought by any citizen.",
+   "narrative": "Dutch merchants had sailed to Banten in 1595 and to the Spice Islands in 1598, and Jacob van Neck's eight ships came home with a profit of about 400 percent. Competing Dutch merchant groups were now sending out rival fleets, while the English had pooled their capital in 1600. On 20 March 1602 the States General merged the Dutch ventures into one United East India Company, with a monopoly of Asian trade for 21 years, a capital of 6,440,200 guilders, and the right to build forts, keep armies and make treaties. Shares could be bought by any citizen.",
    "positions": {
     "fleet": {
      "at": [
@@ -2089,7 +2173,7 @@
     {
      "name": "Jacob van Neck",
      "wikidata": "Q2617124",
-     "role": "led the first fleet to Maluku"
+     "role": "led the first Dutch fleet to Maluku"
     },
     {
      "name": "Cornelis de Houtman",
@@ -2107,7 +2191,7 @@
    "id": "banten",
    "title": "The first post at Banten",
    "time": "1603",
-   "narrative": "The company's fleets now sailed the long Cape route that the Portuguese had kept secret. In February 1603 it took the carrack Santa Catarina off the Malay coast, and a joint Dutch and English force took another off Macau; the sale of the two cargoes was worth over half the original capital. In 1603 the first permanent Dutch post in Indonesia was set up at Banten, the pepper port of West Java. Banten was ruled by a strong local sultan and crowded with Chinese and English traders, a weakness that later drove the search for a better base.",
+   "narrative": "The company's fleets now sailed the long Cape route that the Portuguese had kept secret. In February 1603 it took the carrack Santa Catarina off the Malay coast, and a joint Dutch and English force took another off Macau; the sale of the two cargoes was worth over half the original capital. In 1603 the first permanent Dutch post in Indonesia was set up at Banten, the pepper port of West Java. Banten was controlled by a powerful local ruler and faced stiff competition from Chinese and English traders, a weakness that later drove the search for a better base.",
    "positions": {
     "fleet": {
      "at": [
@@ -2130,8 +2214,16 @@
        51.0
       ],
       [
-       -5.5,
-       48.2
+       -3.0,
+       49.9
+      ],
+      [
+       -6.0,
+       48.6
+      ],
+      [
+       -10.2,
+       44.0
       ],
       [
        -12.5,
@@ -2178,8 +2270,24 @@
        -10.0
       ],
       [
-       105.8,
-       -6.0
+       104.6,
+       -6.6
+      ],
+      [
+       105.6,
+       -6.25
+      ],
+      [
+       105.93,
+       -5.92
+      ],
+      [
+       106.05,
+       -5.82
+      ],
+      [
+       106.17,
+       -5.95
       ],
       [
        106.163,
@@ -2248,192 +2356,204 @@
        51.0
       ],
       [
-       1.319,
-       50.8389
+       1.3101,
+       50.899
       ],
       [
-       0.8413,
-       50.6758
+       0.8223,
+       50.7959
       ],
       [
-       0.367,
-       50.5107
+       0.3367,
+       50.6909
       ],
       [
-       -0.104,
-       50.3438
+       -0.1467,
+       50.5838
       ],
       [
-       -0.5717,
-       50.175
+       -0.6279,
+       50.4747
       ],
       [
-       -1.0361,
-       50.0043
+       -1.1069,
+       50.3636
       ],
       [
-       -1.4972,
-       49.8317
+       -1.5836,
+       50.2506
       ],
       [
-       -1.955,
-       49.6574
+       -2.058,
+       50.1357
       ],
       [
-       -2.4095,
-       49.4812
+       -2.5302,
+       50.0188
       ],
       [
-       -2.8607,
-       49.3033
+       -3.0,
+       49.9
       ],
       [
-       -3.3086,
-       49.1236
+       -3.4383,
+       49.7191
       ],
       [
-       -3.7534,
-       48.9423
+       -3.8733,
+       49.5366
       ],
       [
-       -4.1948,
-       48.7592
+       -4.3051,
+       49.3524
       ],
       [
-       -4.6331,
-       48.5744
+       -4.7336,
+       49.1666
       ],
       [
-       -5.0681,
-       48.388
+       -5.1589,
+       48.9793
       ],
       [
-       -5.5,
-       48.2
+       -5.5811,
+       48.7904
       ],
       [
-       -5.7581,
-       47.8884
+       -6.0,
+       48.6
       ],
       [
-       -6.0131,
-       47.5763
+       -6.2841,
+       48.3172
       ],
       [
-       -6.2651,
-       47.2636
+       -6.5651,
+       48.0338
       ],
       [
-       -6.5142,
-       46.9504
+       -6.843,
+       47.7496
       ],
       [
-       -6.7603,
-       46.6366
+       -7.1179,
+       47.4648
       ],
       [
-       -7.0036,
-       46.3223
+       -7.3898,
+       47.1793
       ],
       [
-       -7.2441,
-       46.0075
+       -7.6588,
+       46.8932
       ],
       [
-       -7.4819,
-       45.6922
+       -7.925,
+       46.6065
       ],
       [
-       -7.7171,
-       45.3764
+       -8.1883,
+       46.3192
       ],
       [
-       -7.9496,
-       45.0601
+       -8.4489,
+       46.0313
       ],
       [
-       -8.1795,
-       44.7433
+       -8.7068,
+       45.7427
       ],
       [
-       -8.407,
-       44.4262
+       -8.962,
+       45.4537
       ],
       [
-       -8.632,
-       44.1085
+       -9.2146,
+       45.164
       ],
       [
-       -8.8545,
-       43.7904
+       -9.4647,
+       44.8738
       ],
       [
-       -9.0748,
-       43.4719
+       -9.7122,
+       44.5831
       ],
       [
-       -9.2927,
-       43.153
+       -9.9573,
+       44.2918
       ],
       [
-       -9.5083,
-       42.8337
+       -10.2,
+       44.0
       ],
       [
-       -9.7217,
-       42.5139
+       -10.3394,
+       43.6679
       ],
       [
-       -9.933,
-       42.1938
+       -10.4773,
+       43.3357
       ],
       [
-       -10.1421,
-       41.8733
+       -10.6137,
+       43.0033
       ],
       [
-       -10.3492,
-       41.5524
+       -10.7487,
+       42.6708
       ],
       [
-       -10.5541,
-       41.2312
+       -10.8822,
+       42.338
       ],
       [
-       -10.7571,
-       40.9095
+       -11.0143,
+       42.0052
       ],
       [
-       -10.9582,
-       40.5876
+       -11.145,
+       41.6722
       ],
       [
-       -11.1572,
-       40.2653
+       -11.2743,
+       41.339
       ],
       [
-       -11.3544,
-       39.9426
+       -11.4024,
+       41.0057
       ],
       [
-       -11.5498,
-       39.6196
+       -11.5292,
+       40.6723
       ],
       [
-       -11.7433,
-       39.2963
+       -11.6547,
+       40.3387
       ],
       [
-       -11.9351,
-       38.9727
+       -11.7789,
+       40.005
       ],
       [
-       -12.1251,
-       38.6488
+       -11.902,
+       39.6711
       ],
       [
-       -12.3134,
-       38.3245
+       -12.0239,
+       39.3371
+      ],
+      [
+       -12.1446,
+       39.003
+      ],
+      [
+       -12.2642,
+       38.6688
+      ],
+      [
+       -12.3826,
+       38.3345
       ],
       [
        -12.5,
@@ -4356,60 +4476,72 @@
        -10.0
       ],
       [
-       104.1398,
-       -9.6926
+       104.0605,
+       -9.66
       ],
       [
-       104.2794,
-       -9.3852
+       104.1209,
+       -9.3201
       ],
       [
-       104.4187,
-       -9.0776
+       104.1811,
+       -8.9801
       ],
       [
-       104.5577,
-       -8.7701
+       104.2413,
+       -8.6401
       ],
       [
-       104.6966,
-       -8.4625
+       104.3013,
+       -8.3001
       ],
       [
-       104.8352,
-       -8.1548
+       104.3612,
+       -7.9601
       ],
       [
-       104.9736,
-       -7.8471
+       104.4211,
+       -7.6201
       ],
       [
-       105.1118,
-       -7.5394
+       104.4808,
+       -7.2801
       ],
       [
-       105.2498,
-       -7.2316
+       104.5404,
+       -6.94
       ],
       [
-       105.3876,
-       -6.9237
+       104.6,
+       -6.6
       ],
       [
-       105.5252,
-       -6.6159
+       104.9335,
+       -6.4835
       ],
       [
-       105.6627,
-       -6.3079
+       105.2668,
+       -6.3669
       ],
       [
-       105.8,
-       -6.0
+       105.6,
+       -6.25
       ],
       [
-       105.9815,
-       -6.0185
+       105.7651,
+       -6.085
+      ],
+      [
+       105.93,
+       -5.92
+      ],
+      [
+       106.05,
+       -5.82
+      ],
+      [
+       106.17,
+       -5.95
       ],
       [
        106.163,
@@ -4426,7 +4558,7 @@
    "id": "hirado",
    "title": "A trading post in Japan",
    "time": "1609",
-   "narrative": "In 1609 the company opened a post at Hirado, in western Japan, the first of its stations on the Japanese islands. It was small, but it mattered more than it looked: Japanese silver and copper would later pay for Indian cloth and Chinese silk, which in turn bought spices. The company's Japanese base stood at Hirado and then Nagasaki from 1609 to 1641. The post is anchored to the town; the shipping lane to it is drawn later, when Batavia could supply it.",
+   "narrative": "In 1609 the company opened a post at Hirado, the first of its posts in Japan. Japanese silver and copper would later pay for Indian and Chinese silk, cotton and porcelain, which in turn bought spices. The post stayed at Hirado until 1641.",
    "date": {
     "year": 1609
    },
@@ -4454,7 +4586,7 @@
    "id": "batavia",
    "title": "Coen takes Jayakarta and builds Batavia",
    "time": "May 1619",
-   "narrative": "The first governors-general worked from Ambon, which sat among the spices but far from Asia's trade lanes. In 1619 Jan Pieterszoon Coen, now governor-general, stormed Jayakarta on 30 May with nineteen ships and drove out the Banten forces. On the ashes he founded Batavia, the headquarters of the company in Asia. Coen's larger idea was a trade inside Asia whose profits would pay for spices, so that silver need not be shipped out from Europe. Batavia became the hub of every Dutch lane in the East.",
+   "narrative": "The first governors-general worked from Ambon, which sat among the spices but far from Asia's trade lanes. In 1619 Jan Pieterszoon Coen, now governor-general, stormed Jayakarta on 30 May with nineteen ships and drove out the Banten forces. On the ashes he founded Batavia, the headquarters of the company in Asia. Coen's larger idea was a trade inside Asia whose profits would pay for spices, so that silver need not be shipped out from Europe. Batavia became the hub of the company's trade in Asia.",
    "positions": {
     "fleet": {
      "at": [
@@ -4473,8 +4605,12 @@
        -6.037
       ],
       [
-       106.5,
-       -5.8
+       106.2,
+       -5.9
+      ],
+      [
+       106.6,
+       -5.85
       ],
       [
        106.813,
@@ -4547,192 +4683,204 @@
        51.0
       ],
       [
-       1.319,
-       50.8389
+       1.3101,
+       50.899
       ],
       [
-       0.8413,
-       50.6758
+       0.8223,
+       50.7959
       ],
       [
-       0.367,
-       50.5107
+       0.3367,
+       50.6909
       ],
       [
-       -0.104,
-       50.3438
+       -0.1467,
+       50.5838
       ],
       [
-       -0.5717,
-       50.175
+       -0.6279,
+       50.4747
       ],
       [
-       -1.0361,
-       50.0043
+       -1.1069,
+       50.3636
       ],
       [
-       -1.4972,
-       49.8317
+       -1.5836,
+       50.2506
       ],
       [
-       -1.955,
-       49.6574
+       -2.058,
+       50.1357
       ],
       [
-       -2.4095,
-       49.4812
+       -2.5302,
+       50.0188
       ],
       [
-       -2.8607,
-       49.3033
+       -3.0,
+       49.9
       ],
       [
-       -3.3086,
-       49.1236
+       -3.4383,
+       49.7191
       ],
       [
-       -3.7534,
-       48.9423
+       -3.8733,
+       49.5366
       ],
       [
-       -4.1948,
-       48.7592
+       -4.3051,
+       49.3524
       ],
       [
-       -4.6331,
-       48.5744
+       -4.7336,
+       49.1666
       ],
       [
-       -5.0681,
-       48.388
+       -5.1589,
+       48.9793
       ],
       [
-       -5.5,
-       48.2
+       -5.5811,
+       48.7904
       ],
       [
-       -5.7581,
-       47.8884
+       -6.0,
+       48.6
       ],
       [
-       -6.0131,
-       47.5763
+       -6.2841,
+       48.3172
       ],
       [
-       -6.2651,
-       47.2636
+       -6.5651,
+       48.0338
       ],
       [
-       -6.5142,
-       46.9504
+       -6.843,
+       47.7496
       ],
       [
-       -6.7603,
-       46.6366
+       -7.1179,
+       47.4648
       ],
       [
-       -7.0036,
-       46.3223
+       -7.3898,
+       47.1793
       ],
       [
-       -7.2441,
-       46.0075
+       -7.6588,
+       46.8932
       ],
       [
-       -7.4819,
-       45.6922
+       -7.925,
+       46.6065
       ],
       [
-       -7.7171,
-       45.3764
+       -8.1883,
+       46.3192
       ],
       [
-       -7.9496,
-       45.0601
+       -8.4489,
+       46.0313
       ],
       [
-       -8.1795,
-       44.7433
+       -8.7068,
+       45.7427
       ],
       [
-       -8.407,
-       44.4262
+       -8.962,
+       45.4537
       ],
       [
-       -8.632,
-       44.1085
+       -9.2146,
+       45.164
       ],
       [
-       -8.8545,
-       43.7904
+       -9.4647,
+       44.8738
       ],
       [
-       -9.0748,
-       43.4719
+       -9.7122,
+       44.5831
       ],
       [
-       -9.2927,
-       43.153
+       -9.9573,
+       44.2918
       ],
       [
-       -9.5083,
-       42.8337
+       -10.2,
+       44.0
       ],
       [
-       -9.7217,
-       42.5139
+       -10.3394,
+       43.6679
       ],
       [
-       -9.933,
-       42.1938
+       -10.4773,
+       43.3357
       ],
       [
-       -10.1421,
-       41.8733
+       -10.6137,
+       43.0033
       ],
       [
-       -10.3492,
-       41.5524
+       -10.7487,
+       42.6708
       ],
       [
-       -10.5541,
-       41.2312
+       -10.8822,
+       42.338
       ],
       [
-       -10.7571,
-       40.9095
+       -11.0143,
+       42.0052
       ],
       [
-       -10.9582,
-       40.5876
+       -11.145,
+       41.6722
       ],
       [
-       -11.1572,
-       40.2653
+       -11.2743,
+       41.339
       ],
       [
-       -11.3544,
-       39.9426
+       -11.4024,
+       41.0057
       ],
       [
-       -11.5498,
-       39.6196
+       -11.5292,
+       40.6723
       ],
       [
-       -11.7433,
-       39.2963
+       -11.6547,
+       40.3387
       ],
       [
-       -11.9351,
-       38.9727
+       -11.7789,
+       40.005
       ],
       [
-       -12.1251,
-       38.6488
+       -11.902,
+       39.6711
       ],
       [
-       -12.3134,
-       38.3245
+       -12.0239,
+       39.3371
+      ],
+      [
+       -12.1446,
+       39.003
+      ],
+      [
+       -12.2642,
+       38.6688
+      ],
+      [
+       -12.3826,
+       38.3345
       ],
       [
        -12.5,
@@ -6655,76 +6803,88 @@
        -10.0
       ],
       [
-       104.1398,
-       -9.6926
+       104.0605,
+       -9.66
       ],
       [
-       104.2794,
-       -9.3852
+       104.1209,
+       -9.3201
       ],
       [
-       104.4187,
-       -9.0776
+       104.1811,
+       -8.9801
       ],
       [
-       104.5577,
-       -8.7701
+       104.2413,
+       -8.6401
       ],
       [
-       104.6966,
-       -8.4625
+       104.3013,
+       -8.3001
       ],
       [
-       104.8352,
-       -8.1548
+       104.3612,
+       -7.9601
       ],
       [
-       104.9736,
-       -7.8471
+       104.4211,
+       -7.6201
       ],
       [
-       105.1118,
-       -7.5394
+       104.4808,
+       -7.2801
       ],
       [
-       105.2498,
-       -7.2316
+       104.5404,
+       -6.94
       ],
       [
-       105.3876,
-       -6.9237
+       104.6,
+       -6.6
       ],
       [
-       105.5252,
-       -6.6159
+       104.9335,
+       -6.4835
       ],
       [
-       105.6627,
-       -6.3079
+       105.2668,
+       -6.3669
       ],
       [
-       105.8,
-       -6.0
+       105.6,
+       -6.25
       ],
       [
-       105.9815,
-       -6.0185
+       105.7651,
+       -6.085
+      ],
+      [
+       105.93,
+       -5.92
+      ],
+      [
+       106.05,
+       -5.82
+      ],
+      [
+       106.17,
+       -5.95
       ],
       [
        106.163,
        -6.037
       ],
       [
-       106.3815,
-       -5.9185
+       106.2,
+       -5.9
+      ],
+      [
+       106.4,
+       -5.875
       ],
       [
        106.6,
-       -5.8
-      ],
-      [
-       106.7065,
-       -5.9675
+       -5.85
       ],
       [
        106.813,
@@ -6742,7 +6902,7 @@
    "id": "banda",
    "title": "Banda, Amboyna and the Pescadores",
    "time": "1620-1624",
-   "narrative": "The 1620s were the company's violent years. The Banda Islands were emptied of most of their people, who were driven away, starved or killed, so that Dutch-run plantations could grow nutmeg. The Amboyna massacre of 1623 belongs to the rivalry with the English over the same trade. Farther north, an attempt to force Ming China open by arms failed: the Chinese defeated the Dutch in a war over the Penghu islands in 1623 and 1624, and the company abandoned its Fort Vlissingen there for Taiwan.",
+   "narrative": "In the 1620s almost the entire native population of the Banda Islands was driven away, starved to death or killed, to make way for Dutch plantations growing nutmeg for export. In 1623 company agents on Ambon tortured and executed twenty-one men, ten of them in the service of the English East India Company, on charges of treason; this Amboyna massacre grew out of the rivalry with the English over spices. Farther north, an attempt to force Ming China open by arms failed: the Chinese defeated the Dutch in a war over the Penghu islands in 1623 and 1624, and the company abandoned its Fort Vlissingen there for Taiwan.",
    "positions": {
     "fleet": {
      "state": "hidden"
@@ -7154,6 +7314,9 @@
      "active": true,
      "state": "abandoned"
     },
+    "zeelandia": {
+     "active": true
+    },
     "spiceisles": {
      "active": true,
      "area": [
@@ -7209,7 +7372,7 @@
    "id": "captures",
    "title": "Galle, Malacca and Dejima",
    "time": "1640-1641",
-   "narrative": "In 1640 the company took the port of Galle in Ceylon from the Portuguese, breaking their hold on cinnamon, and in 1641 it took Malacca, which commanded the strait. The same year its Japanese post moved from Hirado to the island of Dejima in Nagasaki, where it stayed for over two hundred years as the only place in Japan where Europeans might trade. Batavia now had three working lanes: to the Spice Islands, to Ceylon and to Japan, each fed by goods the others supplied.",
+   "narrative": "In 1640 the company took the port of Galle in Ceylon from the Portuguese, breaking their hold on cinnamon, and in 1641 it took Malacca, which commanded the strait. The same year its Japanese post moved from Hirado to the island of Dejima in Nagasaki, where it stayed for over two hundred years as the only place in Japan where Europeans might trade. Batavia, the hub, now linked the Spice Islands, Ceylon and Japan.",
    "positions": {
     "spice": {
      "state": "hidden"
@@ -7237,8 +7400,24 @@
        -6.135
       ],
       [
-       105.8,
-       -6.2
+       106.6,
+       -5.85
+      ],
+      [
+       106.05,
+       -5.82
+      ],
+      [
+       105.93,
+       -5.92
+      ],
+      [
+       105.6,
+       -6.25
+      ],
+      [
+       104.6,
+       -6.6
       ],
       [
        97.0,
@@ -7268,12 +7447,24 @@
        -6.135
       ],
       [
-       108.0,
-       -3.0
+       107.3,
+       -5.0
       ],
       [
-       109.5,
-       3.0
+       108.8,
+       -3.6
+      ],
+      [
+       108.5,
+       -2.0
+      ],
+      [
+       108.2,
+       1.0
+      ],
+      [
+       107.0,
+       4.0
       ],
       [
        113.0,
@@ -7348,112 +7539,124 @@
        -6.135
       ],
       [
-       106.4754,
-       -6.1569
+       106.6,
+       -5.85
       ],
       [
-       106.1377,
-       -6.1785
+       106.325,
+       -5.8351
       ],
       [
-       105.8,
-       -6.2
+       106.05,
+       -5.82
       ],
       [
-       105.4479,
-       -6.1948
+       105.93,
+       -5.92
       ],
       [
-       105.0958,
-       -6.1893
+       105.7651,
+       -6.085
       ],
       [
-       104.7437,
-       -6.1836
+       105.6,
+       -6.25
       ],
       [
-       104.3916,
-       -6.1777
+       105.2668,
+       -6.3669
       ],
       [
-       104.0395,
-       -6.1715
+       104.9335,
+       -6.4835
       ],
       [
-       103.6874,
-       -6.1651
+       104.6,
+       -6.6
       ],
       [
-       103.3354,
-       -6.1585
+       104.2542,
+       -6.5752
       ],
       [
-       102.9833,
-       -6.1516
+       103.9084,
+       -6.5501
       ],
       [
-       102.6313,
-       -6.1445
+       103.5626,
+       -6.5247
       ],
       [
-       102.2792,
-       -6.1372
+       103.2169,
+       -6.4992
       ],
       [
-       101.9272,
-       -6.1296
+       102.8712,
+       -6.4734
       ],
       [
-       101.5752,
-       -6.1219
+       102.5255,
+       -6.4474
       ],
       [
-       101.2232,
-       -6.1139
+       102.1799,
+       -6.4211
       ],
       [
-       100.8712,
-       -6.1056
+       101.8343,
+       -6.3946
       ],
       [
-       100.5192,
-       -6.0972
+       101.4888,
+       -6.3679
       ],
       [
-       100.1672,
-       -6.0885
+       101.1433,
+       -6.3409
       ],
       [
-       99.8153,
-       -6.0795
+       100.7978,
+       -6.3138
       ],
       [
-       99.4633,
-       -6.0704
+       100.4524,
+       -6.2864
       ],
       [
-       99.1114,
-       -6.061
+       100.107,
+       -6.2587
       ],
       [
-       98.7594,
-       -6.0514
+       99.7616,
+       -6.2309
       ],
       [
-       98.4075,
-       -6.0416
+       99.4163,
+       -6.2028
       ],
       [
-       98.0556,
-       -6.0315
+       99.071,
+       -6.1745
       ],
       [
-       97.7037,
-       -6.0212
+       98.7257,
+       -6.1459
       ],
       [
-       97.3519,
-       -6.0107
+       98.3805,
+       -6.1172
+      ],
+      [
+       98.0353,
+       -6.0882
+      ],
+      [
+       97.6902,
+       -6.059
+      ],
+      [
+       97.3451,
+       -6.0296
       ],
       [
        97.0,
@@ -7705,200 +7908,228 @@
        -6.135
       ],
       [
-       106.9322,
-       -5.8216
+       106.9349,
+       -5.8513
       ],
       [
-       107.0513,
-       -5.5082
+       107.0567,
+       -5.5675
       ],
       [
-       107.1702,
-       -5.1947
+       107.1784,
+       -5.2838
       ],
       [
-       107.2891,
-       -4.8812
+       107.3,
+       -5.0
       ],
       [
-       107.4078,
-       -4.5677
+       107.5504,
+       -4.7669
       ],
       [
-       107.5264,
-       -4.2542
+       107.8006,
+       -4.5337
       ],
       [
-       107.6449,
-       -3.9407
+       108.0507,
+       -4.3004
       ],
       [
-       107.7634,
-       -3.6271
+       108.3006,
+       -4.067
       ],
       [
-       107.8817,
-       -3.3136
+       108.5504,
+       -3.8335
       ],
       [
-       108.0,
-       -3.0
+       108.8,
+       -3.6
       ],
       [
-       108.0835,
-       -2.6667
+       108.7399,
+       -3.28
       ],
       [
-       108.1669,
-       -2.3334
+       108.6799,
+       -2.96
       ],
       [
-       108.2503,
+       108.6199,
+       -2.64
+      ],
+      [
+       108.5599,
+       -2.32
+      ],
+      [
+       108.5,
        -2.0
       ],
       [
-       108.3336,
+       108.4666,
        -1.6667
       ],
       [
-       108.4169,
-       -1.3334
+       108.4333,
+       -1.3333
       ],
       [
-       108.5002,
+       108.4,
        -1.0
       ],
       [
-       108.5835,
+       108.3666,
        -0.6667
       ],
       [
-       108.6667,
+       108.3333,
        -0.3333
       ],
       [
-       108.75,
-       0.0
+       108.3,
+       -0.0
       ],
       [
-       108.8333,
+       108.2667,
        0.3333
       ],
       [
-       108.9165,
+       108.2333,
        0.6667
       ],
       [
-       108.9998,
+       108.2,
        1.0
       ],
       [
-       109.0831,
+       108.0669,
        1.3334
       ],
       [
-       109.1664,
-       1.6667
+       107.9338,
+       1.6668
       ],
       [
-       109.2497,
-       2.0
+       107.8006,
+       2.0001
       ],
       [
-       109.3331,
-       2.3334
+       107.6673,
+       2.3335
       ],
       [
-       109.4165,
-       2.6667
+       107.534,
+       2.6668
       ],
       [
-       109.5,
-       3.0
+       107.4007,
+       3.0001
       ],
       [
-       109.6573,
-       3.3186
+       107.2672,
+       3.3334
       ],
       [
-       109.8148,
-       3.6372
+       107.1336,
+       3.6667
       ],
       [
-       109.9723,
-       3.9558
+       107.0,
+       4.0
       ],
       [
-       110.13,
-       4.2743
+       107.2473,
+       4.2513
       ],
       [
-       110.2877,
-       4.5928
+       107.4948,
+       4.5025
       ],
       [
-       110.4457,
-       4.9113
+       107.7425,
+       4.7537
       ],
       [
-       110.6038,
-       5.2297
+       107.9903,
+       5.0048
       ],
       [
-       110.762,
-       5.5481
+       108.2383,
+       5.2557
       ],
       [
-       110.9204,
-       5.8664
+       108.4866,
+       5.5066
       ],
       [
-       111.079,
-       6.1848
+       108.735,
+       5.7574
       ],
       [
-       111.2378,
-       6.503
+       108.9837,
+       6.008
       ],
       [
-       111.3968,
-       6.8212
+       109.2325,
+       6.2586
       ],
       [
-       111.556,
-       7.1394
+       109.4817,
+       6.509
       ],
       [
-       111.7154,
-       7.4575
+       109.731,
+       6.7593
       ],
       [
-       111.8751,
-       7.7755
+       109.9807,
+       7.0095
       ],
       [
-       112.035,
-       8.0935
+       110.2306,
+       7.2596
       ],
       [
-       112.1951,
-       8.4114
+       110.4808,
+       7.5095
       ],
       [
-       112.3555,
-       8.7293
+       110.7312,
+       7.7592
       ],
       [
-       112.5162,
-       9.0471
+       110.982,
+       8.0089
       ],
       [
-       112.6772,
-       9.3648
+       111.2331,
+       8.2583
       ],
       [
-       112.8384,
-       9.6824
+       111.4844,
+       8.5077
+      ],
+      [
+       111.7362,
+       8.7568
+      ],
+      [
+       111.9882,
+       9.0058
+      ],
+      [
+       112.2406,
+       9.2546
+      ],
+      [
+       112.4934,
+       9.5033
+      ],
+      [
+       112.7465,
+       9.7517
       ],
       [
        113.0,
@@ -8242,6 +8473,9 @@
     },
     "dejima": {
      "active": true
+    },
+    "hirado": {
+     "state": "abandoned"
     }
    }
   },
@@ -8249,7 +8483,7 @@
    "id": "cape",
    "title": "A refreshment post at the Cape",
    "time": "April 1652",
-   "narrative": "In 1652 Jan van Riebeeck set up a supply station at the Cape of Storms to serve company ships on the way to and from East Asia. Non-company ships could use it but were charged heavily. It was meant as a garden and a harbour, not a colony, yet it grew into the Cape Colony as Dutch and other European settlers arrived. Halfway down the long voyage, the station shortened sickness and hunger on a run that otherwise lasted many months.",
+   "narrative": "In 1652 Jan van Riebeeck set up a supply station at the Cape of Storms to serve company ships on the way to and from East Asia. Non-company ships could use it but were charged heavily. It was meant as a garden and a harbour, not a colony, yet it grew into the Cape Colony as Dutch and other European settlers arrived. Its main purpose was to supply fresh provisions to the fleets sailing between the Republic and Batavia, on a run where deaths were very high.",
    "positions": {
     "ceylon": {
      "state": "hidden"
@@ -8278,8 +8512,16 @@
        51.0
       ],
       [
-       -5.5,
-       48.2
+       -3.0,
+       49.9
+      ],
+      [
+       -6.0,
+       48.6
+      ],
+      [
+       -10.2,
+       44.0
       ],
       [
        -12.5,
@@ -8349,7 +8591,7 @@
    "id": "ceylon",
    "title": "Colombo, Malabar and the loss of Taiwan",
    "time": "1658-1663",
-   "narrative": "Colombo fell to the company in 1658 after a siege under Gerard Hulft, with help from the king of Kandy, and by 1659 the Portuguese were gone from the coast of Ceylon, leaving the cinnamon monopoly to the Dutch. The company then went after the Malabar Coast of India so that neither the Portuguese nor the English could return. In the east it lost ground: in 1661 and 1662 Koxinga's fleet besieged Fort Zeelandia, defeated the relief force from Java, and forced Frederick Coyett to surrender Taiwan.",
+   "narrative": "Colombo fell to the company in 1658 after a siege under Gerard Hulft, with help from the king of Kandy, and by 1659 the Portuguese were gone from the coast of Ceylon, leaving the cinnamon monopoly to the Dutch. To keep the Portuguese and the English from ever taking Ceylon, the company then seized the Portuguese posts on the Malabar Coast of India; the Portuguese garrison of Cochin capitulated in January 1663. In the east it lost ground: in 1661 and 1662 Koxinga's fleet besieged Fort Zeelandia, defeated the relief force from Java, and forced Frederick Coyett to surrender Taiwan.",
    "positions": {
     "ceylon": {
      "at": [
@@ -8374,6 +8616,10 @@
       [
        77.0,
        7.5
+      ],
+      [
+       76.0,
+       8.8
       ],
       [
        76.244,
@@ -8412,6 +8658,11 @@
      "name": "Dutch Ceylon",
      "wikidata": "Q1841483",
      "show": true
+    },
+    {
+     "name": "Koxinga",
+     "wikidata": "Q197615",
+     "role": "took Taiwan from the company"
     }
    ],
    "features": {
@@ -8424,8 +8675,7 @@
      "active": true
     },
     "zeelandia": {
-     "active": true,
-     "state": "abandoned"
+     "state": "captured"
     },
     "rmalabar": {
      "active": true,
@@ -8479,32 +8729,36 @@
        7.5
       ],
       [
-       76.906,
-       7.8086
+       76.8005,
+       7.7602
       ],
       [
-       76.8119,
-       8.1171
+       76.6008,
+       8.0203
       ],
       [
-       76.7177,
-       8.4257
+       76.4008,
+       8.2803
       ],
       [
-       76.6233,
-       8.7342
+       76.2005,
+       8.5402
       ],
       [
-       76.5287,
-       9.0427
+       76.0,
+       8.8
       ],
       [
-       76.434,
-       9.3511
+       76.0608,
+       9.092
       ],
       [
-       76.3391,
-       9.6596
+       76.1218,
+       9.384
+      ],
+      [
+       76.1828,
+       9.676
       ],
       [
        76.244,
@@ -8561,44 +8815,44 @@
      "active": true,
      "area": [
       [
-       75.5397,
-       11.1628
+       75.983,
+       9.8863
       ],
       [
-       75.553,
-       11.3688
+       75.9808,
+       10.0429
       ],
       [
-       75.7111,
-       11.5053
+       76.1117,
+       10.2043
       ],
       [
-       75.8708,
-       11.5107
+       76.3203,
+       10.2271
       ],
       [
-       76.0381,
-       11.3852
+       76.484,
+       10.0981
       ],
       [
-       76.5156,
-       10.0031
+       76.8624,
+       8.9165
       ],
       [
-       76.4896,
-       9.8486
+       76.8332,
+       8.7625
       ],
       [
-       76.3809,
-       9.7343
+       76.7224,
+       8.6505
       ],
       [
-       76.1732,
-       9.7074
+       76.5148,
+       8.6279
       ],
       [
-       76.0069,
-       9.833
+       76.3518,
+       8.757
       ]
      ]
     }
@@ -8608,7 +8862,7 @@
    "id": "peak",
    "title": "The richest private company",
    "time": "1669",
-   "narrative": "By 1669 the company was the richest private company the world had known. It had more than 150 merchant ships, 40 warships, 50,000 employees and a private army of 10,000, and it paid a dividend of 40 percent on the original investment. Silver and copper from Japan bought Indian and Chinese cloth, silk and porcelain, which were traded within Asia for spices or carried home. Posts stretched from Persia and Bengal to Siam, the Coromandel Coast and the Cape; Batavia stood at the centre of them all.",
+   "narrative": "By 1669 the company was the richest private company the world had known. It had more than 150 merchant ships, 40 warships, 50,000 employees and a private army of 10,000, and it paid a dividend of 40 percent on the original investment. Silver and copper from Japan bought Indian and Chinese cloth, silk and porcelain, which were traded within Asia for spices or carried home. It had posts in Persia, Bengal and Siam, on the Malabar and Coromandel coasts and at the Cape; Batavia stood at the centre of them all.",
    "positions": {
     "fleet": {
      "at": [
@@ -8647,12 +8901,24 @@
        -10.0
       ],
       [
-       105.8,
-       -6.0
+       104.6,
+       -6.6
+      ],
+      [
+       105.6,
+       -6.25
+      ],
+      [
+       105.93,
+       -5.92
+      ],
+      [
+       106.05,
+       -5.82
       ],
       [
        106.6,
-       -5.8
+       -5.85
       ],
       [
        106.813,
@@ -8685,9 +8951,6 @@
     }
    ],
    "features": {
-    "nagapattinam": {
-     "active": true
-    },
     "pulicat": {
      "active": true
     }
@@ -8697,7 +8960,7 @@
    "id": "bantenclosed",
    "title": "Pepper wars and a shrinking Japan trade",
    "time": "1684",
-   "narrative": "From about 1670 growth stalled. Japan's shogunate limited exports of silver and gold, and by 1685 the island no longer carried the company's Asian trade. The Third Anglo-Dutch War interrupted the Europe run and opened the pepper market to the English company, which flooded it. The Dutch could outlast the English, whose shares fell from 600 to 250 by 1683, but French and Danish companies were also pressing in. In 1684 the company closed the open pepper market of Banten by treaty with the sultan and moved its Coromandel stronghold from Pulicat to Nagapattinam.",
+   "narrative": "From about 1670 growth stalled. Japan's shogunate limited exports of silver and gold, and by 1685 Japan had ceased to be the linchpin of the company's trade within Asia. The Third Anglo-Dutch War interrupted the Europe run and drove up the price of pepper, drawing the English company into the market, which it flooded with pepper from India. The Dutch could outlast the English, whose shares fell from 600 to 250 by 1683, but French and Danish companies were also pressing in. In 1684 the company closed the open pepper market of Banten by treaty with the sultan. On the Coromandel Coast it moved its chief stronghold from Pulicat to Nagapattinam, to secure the pepper trade against the French and the Danes.",
    "date": {
     "year": 1684
    },
@@ -8726,17 +8989,16 @@
     }
    ],
    "features": {
-    "banten": {
-     "state": "captured",
-     "by": "voc"
+    "nagapattinam": {
+     "active": true
     }
    }
   },
   {
    "id": "zamorin",
-   "title": "The Malabar Coast given up",
+   "title": "Retreat on the Malabar Coast",
    "time": "1710-1721",
-   "narrative": "In 1710 the company forced the Zamorin of Calicut to trade only with it and to expel other Europeans. In 1715, urged on by the English, the Zamorin renounced the treaty. A Dutch army put down the revolt, but the Zamorin kept trading with the English and French. In 1721 the company decided that the pepper and spice trade of Malabar was no longer worth the cost, scaled down its garrisons and in effect left the field to the English. This was the first large retreat from a region that had been won by arms.",
+   "narrative": "In 1710 the company forced the Zamorin of Calicut to trade only with it and to expel other Europeans. In 1715, urged on by the English, the Zamorin renounced the treaty. A Dutch army put down the revolt for a time, but the Zamorin kept trading with the English and French. In 1721 the company decided that it was no longer worth trying to dominate the pepper and spice trade of Malabar, scaled down its military presence and in effect yielded the area to English influence. Its posts on the coast, centred on Cochin, stayed Dutch until 1795.",
    "date": {
     "year": 1710,
     "end": {
@@ -8773,7 +9035,7 @@
    "id": "massacre",
    "title": "Batavia 1740 and Colachel 1741",
    "time": "1740-1741",
-   "narrative": "After 1730 the company's fortunes fell. In 1740 Batavia's Chinese community, hit by the failing sugar trade, was the target of rumours of deportation; troops searched Chinese houses for weapons, a fire broke out, and soldiers and poor townspeople killed and plundered the Chinese. The directors ordered an official inquiry into the government of the Indies for the first time. In 1741 the warriors of Travancore under Marthanda Varma beat the Dutch at Colachel and took their commander captive.",
+   "narrative": "After 1730 the company's fortunes fell. From 1720 the market for Indonesian sugar declined, dozens of Chinese sugar traders went bankrupt, and the unemployment that followed left gangs of jobless coolies. In 1740 rumours that the gangs would be deported from the Batavia area led to widespread rioting. Troops searched Chinese houses in Batavia for weapons; when a house burnt down by accident, soldiers and impoverished townspeople began killing and plundering the Chinese community. The directors ordered an official inquiry into the government of the Indies for the first time. In 1741 the warriors of Travancore under Marthanda Varma beat the Dutch at Colachel and captured their commander, Eustachius De Lannoy.",
    "date": {
     "year": 1740,
     "end": {
@@ -8792,14 +9054,20 @@
      "name": "Batavia",
      "wikidata": "Q1199713",
      "role": "1740 massacre"
+    },
+    {
+     "name": "Battle of Colachel",
+     "wikidata": "Q2663849",
+     "role": "Travancore defeats the company, 1741"
     }
    ],
    "features": {
     "batavia": {
      "state": "disrupted"
     },
-    "cochin": {
-     "state": "disrupted"
+    "colachel": {
+     "active": true,
+     "state": "contested"
     }
    }
   },
@@ -8807,7 +9075,7 @@
    "id": "war",
    "title": "The Fourth Anglo-Dutch War",
    "time": "1780-1783",
-   "narrative": "In 1780 war with Britain broke out, and British attacks cut the company's fleet by half and badly weakened its Asian position. The war cost it damages of up to 43 million guilders; loans to keep it running reduced its net assets to zero. Before the war the company had still been an enormous concern, with Asian capital of 46 million guilders, and had confined itself to a belt from Ceylon through the archipelago. After 1783 its financial troubles grew worse, and the phrase perished under corruption began to be used of it.",
+   "narrative": "In 1780 war with Britain broke out, and British attacks cut the company's fleet by half and badly weakened its Asian position. The war cost it damages of up to 43 million guilders; loans to keep it running reduced its net assets to zero. Before the war the company had still been an enormous concern, with Asian capital of 46 million guilders, and had confined itself to a belt from Ceylon through the archipelago. After 1783 its financial troubles grew worse, and from about the 1790s the phrase perished under corruption came to sum up its future.",
    "date": {
     "year": 1780,
     "end": {
@@ -8889,6 +9157,9 @@
     },
     "batavia": {
      "state": "held"
+    },
+    "colachel": {
+     "active": false
     }
    }
   },
@@ -8896,7 +9167,7 @@
    "id": "end",
    "title": "Nationalised on the last day of 1799",
    "time": "1795-1799",
-   "narrative": "After the French invasion of 1795 the Dutch Republic was replaced by the Batavian Republic, which put it at war with Britain and exposed company ships and colonies to attack. In 1796 the directors were dismissed and a state committee took over management. The charter was renewed several times, then allowed to lapse on 31 December 1799, and the company became state property. Its posts passed to the state, and Dutch rule in the East continued as the Dutch East Indies.",
+   "narrative": "In early 1795 French intervention brought down the Dutch Republic, and its replacement by the Batavian Republic put the Dutch at war with Britain. British attacks on company shipping and colonies brought more losses. The British occupied the Cape in 1795 and Malacca from the same year, the Malabar posts were surrendered to them in 1795, and the Dutch forces in Ceylon surrendered on 14 February 1796. In 1796 the directors were dismissed and a Committee for Affairs relating to East India Trade and Possessions took over management. The charter was renewed several times, then allowed to expire on 31 December 1799, nationalising the company. The government of the Batavian Republic took over its possessions and debts, and the colony of the Dutch East Indies dates from 1800.",
    "date": {
     "year": 1795,
     "end": {
@@ -8926,11 +9197,33 @@
    ],
    "features": {
     "fleetrange": {
-     "state": "recovered"
+     "state": "disrupted"
     },
     "capetown": {
      "state": "captured",
-     "by": "voc"
+     "by": "gb"
+    },
+    "cochin": {
+     "state": "captured",
+     "by": "gb"
+    },
+    "colombo": {
+     "state": "captured",
+     "by": "gb"
+    },
+    "galle": {
+     "state": "captured",
+     "by": "gb"
+    },
+    "malacca": {
+     "state": "captured",
+     "by": "gb"
+    },
+    "ceylonarea": {
+     "active": false
+    },
+    "malabararea": {
+     "active": false
     }
    }
   }

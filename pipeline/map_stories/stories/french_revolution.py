@@ -72,6 +72,7 @@ ST_FLORENT = (-1.01081, 47.34559)
 LAVAL = (-0.7734, 48.07067)
 GRANVILLE = (-1.59592, 48.83763)
 SAVENAY = (-1.94212, 47.35923)
+LE_MANS = (0.19582, 48.00841)
 BASEL = (7.58783, 47.55811)
 MONTENOTTE = (8.35, 44.4)              # approximate: the 1796 opening battles above Savona
 LODI = (9.50889, 45.31917)
@@ -93,9 +94,10 @@ FLIGHT = [TUILERIES, (2.62, 48.93), MEAUX, (3.12, 48.95), (3.54, 48.87), FROMENT
           STE_MENEHOULD, CLERMONT_ARGONNE, VARENNES]
 FLIGHT_PLANNED = [VARENNES, (5.15, 49.37), MONTMEDY]
 RETURN = [VARENNES, STE_MENEHOULD, CHALONS, EPERNAY, (3.4, 49.0), MEAUX, TUILERIES]
-PRUSSIANS = [LONGWY, VERDUN, (5.15, 49.1), (4.95, 49.08), (4.80, 49.04)]
-VENDEE_RAID = [CHOLET, ANGERS, ST_FLORENT, (-0.95, 47.9), LAVAL, (-1.2, 48.5), GRANVILLE]
-VENDEE_BACK = [GRANVILLE, (-1.4, 48.4), (-1.7, 47.8), SAVENAY]
+# north through the Argonne woods, round to the west of Sainte-Menehould (the French ended east of them)
+PRUSSIANS = [LONGWY, VERDUN, (5.1, 49.3), (4.87, 49.33), (4.74, 49.2), (4.72, 49.06)]
+VENDEE_RAID = [CHOLET, ST_FLORENT, (-0.95, 47.9), LAVAL, (-1.2, 48.5), GRANVILLE]
+VENDEE_BACK = [GRANVILLE, (-1.0, 48.55), (-0.5, 48.3), LE_MANS, (-0.6, 47.75), (-1.3, 47.45), SAVENAY]
 ITALY = [MONTENOTTE, (8.9, 44.9), LODI, MILAN, (10.3, 45.35), ARCOLE, RIVOLI, (12.0, 45.8), CAMPO_FORMIO]
 # Toulon → Malta → Alexandria: south of Corsica and Sardinia, then through the Sicilian channel
 MED_OUT = [(5.97, 43.07), (6.0, 42.6), (7.4, 41.2), (7.9, 39.6), (8.3, 38.4), (10.5, 38.0), (11.8, 37.45), (13.0, 36.5), VALLETTA,
@@ -165,9 +167,9 @@ def build() -> dict:
 
     # 1 ── May–June 1789
     st.step("estates-general", "The Estates-General at Versailles", "May–June 1789", """
-        Bankruptcy forced Louis XVI to summon the Estates-General, which met in May 1789 for the first time
-        since 1614. Of the deputies, 303 spoke for the clergy, three quarters of them poor parish priests, 322
-        for the nobility and 610 for the Third Estate, most of them lawyers and officeholders. The Third
+        A financial crisis led Louis XVI to summon the Estates-General, which met in May 1789 for the first time
+        since 1614. Of the deputies, 303 spoke for the clergy, three quarters of them parish priests, many of them
+        poor, 322 for the nobility and 610 for the Third Estate, about two-thirds of them men with legal qualifications. The Third
         Estate refused to sit as a separate order. In June it broke away and declared itself a National
         Assembly, and on 20 June, shut out of its hall, its deputies swore on a nearby tennis court not to
         part until France had a constitution. The old kingdom's order of privilege was already breaking.""",
@@ -182,11 +184,10 @@ def build() -> dict:
 
     # 2 ── July 1789
     st.step("bastille", "Paris takes the Bastille", "11–17 July 1789", """
-        On 11 July the king dismissed his minister Necker, and the Assembly sat in non-stop session in fear of
-        troops. Crowds filled the streets of Paris, and soldiers of the Gardes Françaises refused to disperse
+        On 11 July the king dismissed his minister Necker, and on the 12th the Assembly went into non-stop session,
+        fearing troops would be used to close it. Crowds filled the streets of Paris, and soldiers of the Gardes Françaises refused to disperse
         them. On 14 July many joined the attack on the Bastille, a royal fortress full of arms; its governor,
-        de Launay, surrendered after hours of fighting that killed 83 of the attackers, and was killed
-        himself. The fortress held only seven prisoners, but it stood for royal power. Louis appointed
+        de Launay, surrendered after several hours of fighting, and was killed himself. The fortress held only seven prisoners, but it stood for royal power. Louis appointed
         Lafayette to command the National Guard, and on 17 July came to Paris and accepted the tricolour
         cockade.""",
         date=when(1789, 7, 11, end=(1789, 7, 17)), camera={"center": [2.3, 48.85], "zoom": 10.4},
@@ -198,10 +199,10 @@ def build() -> dict:
     st.put("louis", start=offset(VERSAILLES, east=700, north=300), move="march", via=[(2.24, 48.825)], at=offset(PARIS, east=-1_200, north=800),
            mlabel="17 July: the king visits Paris")
     conj()
-    st.note(offset(BASTILLE, east=1_500, north=-1_500), "14 July: 83 attackers killed; seven prisoners freed", "capture")
+    st.note(offset(BASTILLE, east=1_500, north=-1_500), "14 July: the Bastille falls; seven prisoners freed", "capture")
 
     # 3 ── July–August 1789
-    st.step("great-fear", "The Great Fear", "20 July – 6 August 1789", """
+    st.step("great-fear", "The Great Fear", "22 July – 6 August 1789", """
         While Paris was in arms, the countryside rose. After a spring of grain shortage, rumours of armed
         brigands and of aristocrats plotting to starve the people sent villagers to arms, ringing church
         bells. One panic started in Franche-Comté and ran south down the Rhône to Provence and east towards
@@ -209,7 +210,7 @@ def build() -> dict:
         Berry and the Auvergne. Peasants burned the documents that bound them to their lords and sometimes the
         manor houses with them. To calm the country the Assembly abolished the feudal regime in the August
         Decrees on 4 August.""",
-        date=when(1789, 7, 20, end=(1789, 8, 6)), camera={"center": [2.6, 46.6], "zoom": 5.4},
+        date=when(1789, 7, 22, end=(1789, 8, 6)), camera={"center": [2.6, 46.6], "zoom": 5.4},
         entities=france_old + [ent("Great Fear", "Q370029", role="the rural panic"), ent("Versailles", "Q621", role="the August Decrees")])
     for fid in ("paris", "versailles", "bastille"):
         st.state(fid, active=(fid == "paris"))
@@ -221,8 +222,8 @@ def build() -> dict:
 
     # 4 ── 5–6 October 1789
     st.step("october-days", "The march on Versailles", "5–6 October 1789", """
-        On the morning of 5 October the market women of Paris, angry at the price of bread, ransacked the
-        city armoury and set out for Versailles, and thousands more joined them on the road. They besieged
+        On the morning of 5 October the market women of Paris rioted over the price of bread; with their allies
+        they grew into a crowd of thousands, ransacked the city armoury and marched on Versailles. They besieged
         the palace and in a violent confrontation forced the king to accept their demands. The next day the
         crowd made Louis XVI and his family return with them to Paris, and in the following weeks most of
         the Assembly followed. The king was now living among the people of the capital, and the court
@@ -243,8 +244,8 @@ def build() -> dict:
     # 5 ── June 1791
     st.step("varennes", "The flight to Varennes", "20–21 June 1791", """
         Held in the Tuileries, Louis XVI resolved to reach Montmédy, where General Bouillé had gathered some
-        10,000 loyal regulars. The royal family left Paris near midnight in one heavy coach, disguised as a
-        Russian baroness and her household. Delays and a broken harness slowed them; the king chatted with
+        10,000 loyal regulars. The royal family left the Tuileries at about midnight in one heavy coach, in
+        disguise: the governess played a Russian baroness, the family her household. Delays and a broken harness slowed them; the king chatted with
         peasants at Fromentières and the queen gave silver to an official at Chaintrix, and townspeople
         cheered at Châlons. At Sainte-Menehould the postmaster Drouet recognised the king, and they were
         stopped at Varennes, 50 km short of Montmédy. They were brought back under guard to the capital.""",
@@ -271,7 +272,8 @@ def build() -> dict:
     # 6 ── April–August 1792
     st.step("war-and-tuileries", "War, and the fall of the king", "April–10 August 1792", """
         After Varennes republicans grew bolder, and in the Legislative Assembly the Brissotins pressed for
-        war on Austria and Prussia, while the court hoped a French defeat would restore the king. War
+        war on Austria and Prussia, while conservatives headed by Marie Antoinette also favoured war, as a way
+        to regain control of the army and restore royal authority. War
         began on 20 April 1792 and opened with disasters. When the Brunswick Manifesto, threatening
         vengeance on Paris, reached the city on 1 August, anger boiled over. On 10 August Paris guardsmen and
         provincial fédérés stormed the Tuileries, killing many of the Swiss Guards. Louis took refuge with
@@ -297,10 +299,11 @@ def build() -> dict:
         on 2 September, and moved on Paris through the Argonne. In Paris the news set off the September
         Massacres, in which between 1,100 and 1,600 prisoners were killed. Dumouriez turned back from the
         Netherlands and Kellermann came from Metz, joining him at Sainte-Menehould on 19 September. On the
-        20th the French stood their ground under the Prussian guns at Valmy, and Brunswick turned back. Two
+        20th the French batteries got the better of a long artillery duel at Valmy, the Prussian infantry's
+        advance under fire came to nothing, and Brunswick broke off the action. Two
         days later the Convention declared the First Republic.""",
         date=when(1792, 8, 23, end=(1792, 9, 22)), camera={"center": [5.0, 49.2], "zoom": 7.6},
-        entities=france_new + [ent("Battle of Valmy", "Q4411", role="20 September 1792"), ent("Kingdom of Prussia", "Q27306", role="Brunswick's army"),
+        entities=france_old + [ent(*REPUBLIC, role="proclaimed 22 September 1792"), ent("Battle of Valmy", "Q4411", role="20 September 1792"), ent("Kingdom of Prussia", "Q27306", role="Brunswick's army"),
                                ent("Charles François Dumouriez", "Q378572", role="turned back from the Netherlands"),
                                ent("François Christophe de Kellermann", "Q356933", role="came from Metz")])
     st.state("tuileries", active=False)
@@ -311,7 +314,7 @@ def build() -> dict:
     st.put("prussians", start=offset(LONGWY, east=12_000, north=6_000), move="march", via=PRUSSIANS[1:-1], at=offset(VALMY, east=-4_500, north=-2_500),
            mlabel="Brunswick: Longwy, Verdun, the Argonne")
     conj()
-    st.put("dumouriez", start=(4.4, 50.0), move="march", via=[(4.7, 49.5)], at=offset(STE_MENEHOULD, east=-4_000, north=2_000), mlabel="turned back from the north")
+    st.put("dumouriez", start=(4.4, 50.0), move="march", via=[(4.7, 49.5)], at=offset(STE_MENEHOULD, east=3_000, north=-3_000), mlabel="turned back from the north")
     conj()
     st.put("kellermann", start=offset(METZ, east=-4_000, north=0), move="march", via=[(5.4, 48.9)], at=offset(VALMY, east=2_500, north=1_000), mlabel="from Metz")
     conj()
@@ -319,11 +322,12 @@ def build() -> dict:
 
     # 8 ── November 1792 – March 1793
     st.step("republic-and-regicide", "Jemappes, and the king's death", "6 November 1792 – 18 March 1793", """
-        Emboldened, the Convention ordered the Republic's armies forward. On 6 November Dumouriez's volunteers
+        The Republic's armies went on the offensive. On 6 November Dumouriez's volunteers
         beat a smaller Austrian army at Jemappes and overran the Austrian Netherlands within a month. In Paris
-        the Convention tried the former king; on 17 January 1793 it sentenced him to death by 361 votes to
-        288, and he was guillotined on 21 January on what is now the Place de la Concorde. Conservative
-        Europe called for war, and in February France declared war on Britain and the Dutch Republic. On 18
+        the Convention tried the former king; on 17 January 1793 it sentenced him to death, 361 deputies
+        voting for death, 288 against and 72 for death with delaying conditions, and he was guillotined on
+        21 January on what is now the Place de la Concorde. Conservatives across Europe called for the
+        destruction of revolutionary France, and in February France declared war on Britain and the Dutch Republic. On 18
         March Dumouriez was beaten at Neerwinden and later went over to the Austrians.""",
         date=when(1792, 11, 6, end=(1793, 3, 18)), camera={"center": [3.4, 49.8], "zoom": 6.2},
         entities=france_new + [ent("Battle of Jemappes", "Q855271", role="6 November 1792"), ent("Execution of Louis XVI", "Q3062714", role="21 January 1793"),
@@ -350,8 +354,8 @@ def build() -> dict:
         insurrection led by priests and local nobles, and a Catholic and Royal Army overran Thouars,
         Fontenay-le-Comte, Saumur and Angers before it was halted at Nantes. In October the Republicans,
         reinforced from Mainz, beat it at Cholet on 17 October. Some 25,000 rebels and many civilians crossed
-        the Loire for Granville, hoping for a British fleet that never came, and were destroyed at
-        Savenay on 23 December.""",
+        the Loire for Granville, hoping for a British fleet that never came, and in December were destroyed
+        at Le Mans and at Savenay, where the last, decisive battle was fought on 23 December.""",
         date=when(1793, 3, 3, end=(1793, 12, 23)), camera={"center": [-1.2, 47.6], "zoom": 7.0},
         entities=france_new + [ent("War in the Vendée", "Q8628", role="1793–1796"), ent("Cholet", "Q185066", role="heart of the revolt"),
                                ent("Nantes", "Q12191", role="the rebels halted here")])
@@ -366,7 +370,7 @@ def build() -> dict:
     st.state("savenay", active=True, state="contested")
     st.state("vendee-raid", active=True, line=_line(VENDEE_RAID, VENDEE_BACK))
     st.put("vendean", start=offset(CHOLET, east=3_000, north=-3_000), move="march", via=VENDEE_RAID[1:] + VENDEE_BACK[1:-1],
-           at=offset(SAVENAY, east=2_500, north=-1_500), state="destroyed", mlabel="October: over the Loire to Granville, then Savenay")
+           at=offset(SAVENAY, east=2_500, north=-1_500), state="destroyed", mlabel="October: over the Loire to Granville; December: Le Mans, Savenay")
     conj()
     st.note(offset(NANTES, east=-40_000, north=-10_000), "Rebels halted at Nantes, summer 1793", "clash")
 
@@ -374,14 +378,15 @@ def build() -> dict:
     st.step("federalist-revolts", "Lyon, Marseille, Toulon, Bordeaux and Caen", "June–December 1793", """
         After the Girondin deputies were arrested on 2 June, provincial cities that resented rule from Paris
         rose in the Federalist revolts: Bordeaux, Caen, Lyon, Marseille and Toulon. They were not coordinated.
-        Republican troops besieged Lyon from 9 August to 9 October. At Toulon the rebels let in a British and
-        Spanish fleet carrying 13,000 men on 28 August; the siege that followed was won by Republican gunners
-        under a young artillery officer, Napoleon Bonaparte, and on 19 December the troops entered the town
-        and shot up to 800 royalist prisoners. By mid-October Lyon, Marseille and Bordeaux had been retaken.""",
+        Republican troops besieged Lyon from 9 August to 9 October. At Toulon, where royalists had supplanted
+        the federalists, the port was delivered to an Anglo-Spanish fleet that arrived on 28 August with 13,000
+        British, Spanish, Neapolitan and Sardinian troops. In the siege that followed a young officer, Napoleon
+        Bonaparte, commanded the Republican artillery, whose batteries made the defenders' position untenable;
+        on 19 December the troops entered the town and executed up to 800 royalist prisoners. By mid-October Lyon, Marseille and Bordeaux had been retaken.""",
         date=when(1793, 6, 2, end=(1793, 12, 19)), camera={"center": [2.2, 45.5], "zoom": 5.5},
         entities=france_new + [ent("Federalist revolts", "Q2055515", role="summer 1793"), ent("Siege of Lyon", "Q1136002", role="9 August – 9 October"),
                                ent("Siege of Toulon", "Q815228", role="29 August – 19 December"), ent("Napoleon", "Q517", role="commanded the artillery at Toulon"),
-                               ent("Lyon", "Q456", role="besieged and retaken"), ent("Marseille", "Q23482", role="retaken in October"),
+                               ent("Lyon", "Q456", role="besieged and retaken"), ent("Marseille", "Q23482", role="retaken 25 August"),
                                ent("Toulon", "Q44160", role="held by the allies")])
     for fid in ("nantes", "cholet", "granville", "savenay"):
         st.state(fid, active=False)
@@ -401,10 +406,10 @@ def build() -> dict:
     st.step("terror", "The Terror", "September 1793 – July 1794", """
         Under the Committee of Public Safety, formed on 6 April and led by the Montagnards from 10 June, the
         Convention suspended the 1793 constitution and fought both the war and its enemies at home. Historians
-        disagree on when the Terror began; the Law of Suspects of 17 September is a common marker. From June
-        1793 to July 1794 official sentences came to 16,594 deaths, 2,639 of them in Paris, and ten to twenty
-        thousand more people were shot without trial or died in prison. The levée en masse of 17 August
-        raised the armies. On 27 July 1794 Robespierre fell, and was guillotined the next day.""",
+        disagree on when the Terror began; Will Durant dated it from the Law of Suspects of 17 September. From June
+        1793 to July 1794 official sentences came to 16,594 deaths, 2,639 of them in Paris, and an estimated ten
+        to twenty thousand more people were executed without trial or died in prison awaiting trial. A second
+        levée en masse, voted on 17 August, raised the armies. On 27 July 1794 Robespierre fell, and was guillotined the next day.""",
         date=when(1793, 9, 5, end=(1794, 7, 28)), camera={"center": [2.2, 47.0], "zoom": 5.4},
         entities=france_new + [ent("Reign of Terror", "Q193547", role="1793–1794"), ent("Committee of Public Safety", "Q724922", role="the executive"),
                                ent("Maximilien Robespierre", "Q44197", role="fell 27 July 1794"), ent("Paris", "Q90", role="2,639 sentences")])
@@ -412,7 +417,7 @@ def build() -> dict:
     for fid in ("lyon", "marseille", "toulon", "bordeaux", "caen"):
         st.state(fid, active=False)
     st.state("lyon", active=True, state="captured", held_by="france", label="Lyon (retaken 9 Oct 1793)")
-    st.state("marseille", active=True, state="captured", held_by="france", label="Marseille (retaken Oct 1793)")
+    st.state("marseille", active=True, state="captured", held_by="france", label="Marseille (retaken 25 Aug 1793)")
     st.state("toulon", active=True, state="captured", held_by="france", label="Toulon (retaken 19 Dec 1793)")
     st.state("paris", active=True)
     st.hide("lyon-siege")
@@ -424,7 +429,7 @@ def build() -> dict:
     st.step("fleurus", "Fleurus", "26 June 1794", """
         While the Terror raged in Paris, the republican armies were turning the war. On 26 June 1794, at
         Fleurus in the Low Countries, Jourdan's army concentrated its forces and beat the Austro-Dutch army of
-        the Prince of Coburg, the largest battle of that theatre. The defeat cost the Allies the Austrian
+        the Prince of Coburg, the most significant battle of that theatre. The defeat cost the Allies the Austrian
         Netherlands for good and led to the dissolution of the Dutch Republic, and the victory set the
         French army on a course of success for the rest of the War of the First Coalition.""",
         date=when(1794, 6, 26), camera={"center": [4.4, 50.3], "zoom": 7.6},
@@ -434,14 +439,15 @@ def build() -> dict:
         st.state(fid, active=False)
     st.state("fleurus", active=True, state="contested")
     st.put("coburg", at=offset(FLEURUS, east=6_000, north=5_000), state="wavering")
-    st.put("jourdan", start=offset(FLEURUS, east=-60_000, north=-15_000), move="march", via=[(3.9, 50.3)], at=offset(FLEURUS, east=-5_000, north=-3_000), state="engaged")
+    st.put("jourdan", start=offset(FLEURUS, east=-10_000, north=-14_000), move="march", via=[(4.44, 50.40)], at=offset(FLEURUS, east=-5_000, north=-3_000), state="engaged")
     conj()
 
     # 13 ── July 1794 – October 1795
     st.step("thermidor-directory", "Thermidor and the Directory", "July 1794 – October 1795", """
         After Robespierre's fall the Convention turned on the Jacobins, though men who had served the Terror,
         Barras and Fouché among them, kept their places. In January 1795 French forces helped set up the
-        Batavian Republic, in February the Treaty of La Jaunaye ended the first Vendée war, and in April the Peace
+        Batavian Republic, between February and May treaties with the Vendée leaders, among them La Jaunaye,
+        ended the first Vendée war, and in April the Peace
         of Basel ended the war with Prussia. A starving winter brought another rising in Paris. The
         Constitution of the Year III, approved on 23 September, set up two councils and five directors. On
         5 October troops led by Napoleon put down a royalist rising, and the Directory took office.""",
@@ -459,12 +465,12 @@ def build() -> dict:
     # 14 ── April 1796 – October 1797
     st.step("italy", "Bonaparte in Italy", "April 1796 – October 1797", """
         On 10 April 1796 the Army of Italy under Napoleon Bonaparte went on the offensive against Austria and
-        its Italian ally Sardinia. His quick campaign in the hills above the Riviera knocked Sardinia out
+        its Italian ally Sardinia. His lightning Montenotte campaign knocked Sardinia out
         of the war, with peace on 15 May, and he turned on the Austrians, who were beaten at Lodi on 10 May, at Arcole in
         mid-November and at Rivoli in January 1797. The Peace of Leoben followed on 18 April. At Campo Formio
         he signed the treaty that ended the War of the First Coalition. Troops from his army, under
         Augereau, also served the Directory's coup of 4 September 1797.""",
-        date=when(1796, 4, 10, end=(1797, 10, 18)), camera={"center": [10.4, 45.3], "zoom": 6.4},
+        date=when(1796, 4, 10, end=(1797, 10, 17)), camera={"center": [10.4, 45.3], "zoom": 6.4},
         entities=france_new + [ent("Napoleon", "Q517", role="commander of the Army of Italy"), ent("Battle of Lodi", "Q900945", role="10 May 1796"),
                                ent("Battle of Arcole", "Q776609", role="15–17 November 1796"), ent("Battle of Rivoli", "Q1069936", role="14 January 1797"),
                                ent("Treaty of Campo Formio", "Q206752", role="17 October 1797"), ent("Habsburg monarchy", "Q153136", role="the enemy")])
@@ -481,7 +487,7 @@ def build() -> dict:
     st.step("egypt", "To Egypt: the Pyramids and the Nile", "May–August 1798", """
         In May 1798 the Directory sent Bonaparte and about 36,000 men from Toulon to take Egypt and strike at
         British trade. Rear-Admiral Nelson chased them for more than two months and missed them; Bonaparte
-        took Malta on the way and landed at Alexandria on 28 June. He beat the Mamluks at the Battle of the
+        took Malta on the way and landed at Alexandria. He beat the Mamluks at the Battle of the
         Pyramids on 21 July and entered Cairo. The French fleet lay at anchor in Aboukir Bay; between 1 and
         3 August Nelson destroyed it, cutting the army off from home. The Ottoman Empire, whose province
         Egypt was, was now an enemy.""",
@@ -514,8 +520,8 @@ def build() -> dict:
         War of the Second Coalition began. In Syria his army was repelled at Acre by Anglo-Ottoman forces
         supported by the Royal Navy. In Paris the Directory, unable to call new elections, leaned on the army;
         the elections of 1798 brought a revival of the Jacobins, and the directors were widely held
-        corrupt. In August 1799 Napoleon left Egypt for France, leaving Kléber in command. His ship made a
-        landfall on the south coast of France.""",
+        corrupt. In August 1799 Napoleon left Egypt for France on the frigate Muiron, leaving Kléber in
+        command, and on 16 October he reached Paris.""",
         date=when(1799, 8, end=(1799, 10)), camera={"center": [18.0, 38.5], "zoom": 3.8},
         entities=france_new + [ent("French Directory", "Q219817", role="unstable, reliant on the army"), ent("Napoleon", "Q517", role="left Egypt, August 1799")])
     for fid in ("toulon", "valletta", "pyramids", "nile"):
@@ -527,6 +533,7 @@ def build() -> dict:
     st.hide("nelson")
     st.state("acre", active=True, state="held", held_by="coalition")
     st.state("home-sea", active=True, line=_sea(HOME_1799))
+    st.state("to-paris", active=True, line=_line(TO_PARIS_1799))
     st.put("bonaparte-1799", start=offset(ALEXANDRIA, east=0, north=18_000), move="sail", via=HOME_1799[1:], at=offset(PROVENCE_COAST, east=0, north=-4_000),
            mlabel="August 1799: home from Egypt")
     conj()
@@ -534,7 +541,7 @@ def build() -> dict:
 
     # 17 ── 9 November 1799
     st.step("brumaire", "The coup of 18 Brumaire", "9–10 November 1799", """
-        The architect of the Directory's end was the director Sieyès, who first removed Barras with the help
+        The architect of the Directory's end was the director Sieyès, who removed Barras with the help
         of Talleyrand and Napoleon's brother Lucien, president of the Council of 500. On 9 November, 18
         Brumaire in the Republican calendar, a bloodless coup replaced the five directors with a Consulate of
         three, Napoleon, Sieyès and Roger Ducos. Most historians end the Revolution here; ten years earlier
@@ -548,12 +555,9 @@ def build() -> dict:
     st.state("egypt-sea", active=False)
     st.state("home-sea", active=False)
     st.state("paris", active=True)
-    st.state("lyon", active=True, state=None, label="Lyon")
-    st.state("to-paris", active=True, line=_line(TO_PARIS_1799))
+    st.state("to-paris", active=False)
     st.hide("bonaparte-1799")
-    st.put("bonaparte-paris", start=PROVENCE_COAST, move="march", via=TO_PARIS_1799[1:-1], at=offset(PARIS, east=-2_500, north=-1_500),
-           mlabel="landfall to Paris", state="ready")
-    conj()
+    st.put("bonaparte-paris", at=offset(PARIS, east=-2_500, north=-1_500), state="ready")
     st.note(offset(PARIS, east=15_000, north=18_000), "9 Nov: the Directory replaced by the Consulate", "event")
 
     # ── features ────────────────────────────────────────────────────────────
@@ -629,7 +633,7 @@ def build() -> dict:
         march("egypt-sea", "Toulon to Alexandria, 1798", "france", _sea(MED_OUT), kind="voyage"),
         march("egypt-march", "Alexandria to the Pyramids, 1798", "france", _line(EGYPT_MARCH)),
         march("home-sea", "Return from Egypt, 1799", "france", _sea(HOME_1799), kind="voyage"),
-        march("to-paris", "To Paris, 1799", "france", _line(TO_PARIS_1799), kind="road"),
+        march("to-paris", "To Paris, October 1799", "france", _line(TO_PARIS_1799), kind="road"),
     ]
 
     for step in st.steps:
@@ -658,15 +662,18 @@ def build() -> dict:
         ),
         outcome="On 9 November 1799 the Directory was replaced by a Consulate of three, Napoleon Bonaparte, Sieyès and Roger Ducos, and most historians end the Revolution there.",
         uncertainty=(
-            "Dates differ between sources: the article puts the Revolution's start at the Estates-General of 5 May 1789, "
-            "while Wikidata gives 14 July; the Great Fear is 20 July in Wikidata and 22 July in the article; the flight to "
-            "Varennes began on the night of 20-21 June; Campo Formio is 17 October in the article and 18 October in Wikidata; "
-            "the landing in Egypt is 28 June or 1 July; and historians disagree on when the Terror began. The route of the "
-            "return from Varennes, the Vendée's march to Granville, the Prussian and French march routes of 1792, Bonaparte's "
-            "line through Italy, every sea voyage and his landfall in France are reconstructions that join the places the "
-            "sources name. The shaded areas are hulls around named towns, not borders: the Great Fear, the Vendée militaire, "
-            "the federalist cities and the Austrian Netherlands of 1792 had ragged edges. The sites of the Neerwinden battle "
-            "and the Montenotte fighting are approximate. Casualty figures for the Bastille differ: 83 or 94 killed."
+            "Figures and dates differ between accounts. The Bastille dead are given as 83 attackers, as 94 deaths, or as 98 "
+            "attackers and one defender, counting those who died of wounds. Louis XVI's sentence is given as 361 votes for death, "
+            "288 against and 72 for death with delaying conditions, and as a majority of one vote. The Republic is dated 22 "
+            "September 1792, or one day after Valmy. The siege of Lyon began on 9 August 1793, or on 7 August; Toulon was "
+            "delivered to the allies when their fleet arrived on 28 August, or surrendered to them on 18 August. The Vendéans' "
+            "decisive defeat of 23 December 1793 is placed at Savenay or at Le Mans, and La Jaunaye is dated 15 February 1795 "
+            "or December 1794. Beyond the 16,594 official death sentences, an estimated ten to twenty thousand were executed "
+            "without trial or died awaiting trial; another account says 40,000 may have, from September 1793 to July 1794. The "
+            "Terror's start is also put at 10 March or 5 September 1793, the September Massacres of 1792 or July 1789. The "
+            "Directory took office on 26 October or in November 1795. The landing in Egypt is dated 28 June or 1 July 1798. "
+            "Every march route, sea voyage and landfall is a reconstruction joining named places; the shaded areas are hulls "
+            "around named towns, not borders; the Neerwinden and Montenotte sites are approximate."
         ),
         legend=[
             {"swatch": "#1d4ed8", "label": "Revolution and Republic (reconstructed routes)", "style": "line"},
@@ -681,6 +688,14 @@ def build() -> dict:
             {"title": "Reign of Terror — Wikipedia", "url": "https://en.wikipedia.org/wiki/Reign_of_Terror", "kind": "web"},
             {"title": "French invasion of Egypt and Syria — Wikipedia", "url": "https://en.wikipedia.org/wiki/French_invasion_of_Egypt_and_Syria", "kind": "web"},
             {"title": "Coup of 18 Brumaire — Wikipedia", "url": "https://en.wikipedia.org/wiki/Coup_of_18_Brumaire", "kind": "web"},
+            {"title": "Storming of the Bastille — Wikipedia", "url": "https://en.wikipedia.org/wiki/Storming_of_the_Bastille", "kind": "web"},
+            {"title": "Battle of Valmy — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Valmy", "kind": "web"},
+            {"title": "Federalist revolts — Wikipedia", "url": "https://en.wikipedia.org/wiki/Federalist_revolts", "kind": "web"},
+            {"title": "Siege of Lyon — Wikipedia", "url": "https://en.wikipedia.org/wiki/Siege_of_Lyon", "kind": "web"},
+            {"title": "Siege of Toulon (1793) — Wikipedia", "url": "https://en.wikipedia.org/wiki/Siege_of_Toulon_(1793)", "kind": "web"},
+            {"title": "Battle of Fleurus (1794) — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Fleurus_(1794)", "kind": "web"},
+            {"title": "Treaty of Campo Formio — Wikipedia", "url": "https://en.wikipedia.org/wiki/Treaty_of_Campo_Formio", "kind": "web"},
+            {"title": "Napoleon — Wikipedia", "url": "https://en.wikipedia.org/wiki/Napoleon", "kind": "web"},
         ],
         sides=[
             {"id": "france", "name": "The Revolution and the Republic", "color": "#1d4ed8", "polity": {"name": "French First Republic", "wikidata": "Q58296"},
@@ -710,7 +725,7 @@ def build() -> dict:
             {"id": "egypt-army", "side": "france", "kind": "army", "label": "Army of the Orient"},
             {"id": "nelson", "side": "coalition", "kind": "fleet", "label": "Nelson's fleet"},
             {"id": "bonaparte-1799", "side": "france", "kind": "expedition", "label": "Bonaparte sails home"},
-            {"id": "bonaparte-paris", "side": "france", "kind": "group", "label": "Bonaparte's road to Paris"},
+            {"id": "bonaparte-paris", "side": "france", "kind": "group", "label": "Bonaparte in Paris"},
         ],
         features=features,
     )

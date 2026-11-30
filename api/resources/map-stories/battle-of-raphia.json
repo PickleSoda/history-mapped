@@ -9,9 +9,9 @@
  "title": "Battle of Raphia",
  "date_label": "22 June 217 BC",
  "year": -217,
- "intro": "On 22 June 217 BC the armies of Ptolemy IV of Egypt and Antiochus III of the Seleucid Empire met\n        on the coastal plain by Raphia, the last town of Syria before the Sinai road to Egypt. It was one of the\n        biggest battles between Hellenistic kingdoms: Polybius gives Ptolemy about 70,000 foot, 5,000 horse and\n        73 elephants against 62,000 foot, 6,000 horse and 102 elephants for Antiochus. Each king arrayed his\n        phalanxes in the centre with elephants in front of the wings. Antiochus won on his own wing but,\n        pursuing too far, was absent when the infantry decided the day.",
- "outcome": "Ptolemaic victory: Antiochus lost the field and retreated to Gaza, leaving Coele-Syria with Egypt until 200 BC.",
- "uncertainty": "Numbers are Polybius's, as relayed by modern summaries. Where the sources do not place\n        things, such as the exact camps, the split of elephants between wings, unit order within the line and\n        the positions of the kings during the fight, the map follows the usual reconstruction and marks\n        them conjectural. Ancient accounts also say little about the terrain; the dunes and coast road are\n        schematic.",
+ "intro": "On 22 June 217 BC the armies of Ptolemy IV of Egypt and Antiochus III of the Seleucid Empire met\n        near the small Syrian town of Raphia, modern Rafah. It was one of the largest battles of the Hellenistic\n        kingdoms: Polybius gives Ptolemy about 70,000 foot, 5,000 horse and\n        73 elephants against 62,000 foot, 6,000 horse and 102 elephants for Antiochus. Each king arrayed his\n        phalanxes in the centre with elephants in front of the wings. Antiochus won on his own wing but,\n        pursuing too far, was absent when the infantry decided the day.",
+ "outcome": "Ptolemaic victory: Antiochus lost the field and retreated to Gaza, leaving Coele-Syria with Egypt until he retook it at Panium.",
+ "uncertainty": "The army totals and losses are Polybius's. The order of battle has 20,000 Egyptians in the\n        Ptolemaic phalanx, while Sosibius is said to have enrolled at least 30,000 native Egyptians as\n        phalangites; totals of over 100,000 and of over 150,000 soldiers in the battle are also given, and one\n        figure puts Ptolemy's army at 55,000 against 68,000 for Antiochus. The exact\n        place of the field and of the camps, the split of the elephants between the wings, the order of units\n        within each line and the kings' movements during the fight are reconstructions. The Battle of Panium,\n        at which Antiochus retook Coele-Syria, is dated 200 BC, though one account of his reign places it in\n        198 BC.",
  "sources": [
   {
    "title": "Battle of Raphia — Wikipedia",
@@ -86,14 +86,13 @@
    "id": "raid",
    "side": "s",
    "kind": "group",
-   "label": "Theodotus's raiders"
+   "label": "Theodotus"
   },
   {
    "id": "p-cav-left",
    "side": "p",
    "kind": "cavalry",
-   "label": "Cav.",
-   "strength": "c. 3,000"
+   "label": "Cav."
   },
   {
    "id": "p-merc-left",
@@ -106,7 +105,7 @@
    "side": "p",
    "kind": "heavy_infantry",
    "label": "Agema",
-   "strength": "5,000"
+   "strength": "3,000"
   },
   {
    "id": "p-phalanx",
@@ -132,8 +131,7 @@
    "id": "p-cav-right",
    "side": "p",
    "kind": "cavalry",
-   "label": "Cav.",
-   "strength": "c. 2,000"
+   "label": "Cav."
   },
   {
    "id": "p-ele-left",
@@ -157,15 +155,13 @@
    "id": "s-cav-left",
    "side": "s",
    "kind": "cavalry",
-   "label": "Cav.",
-   "strength": "4,000"
+   "label": "Cav."
   },
   {
    "id": "s-medes-arabs",
    "side": "s",
    "kind": "light_infantry",
-   "label": "Medes",
-   "strength": "c. 15,000"
+   "label": "Medes, Arabs"
   },
   {
    "id": "s-phalanx",
@@ -191,8 +187,7 @@
    "id": "s-cav-right",
    "side": "s",
    "kind": "cavalry",
-   "label": "Guard horse",
-   "strength": "c. 2,000"
+   "label": "Cav."
   },
   {
    "id": "s-ele-right",
@@ -226,351 +221,103 @@
   {
    "id": "plain",
    "kind": "field",
-   "label": "Raphia plain",
+   "label": "Battlefield",
    "area": [
     [
-     34.297192,
-     31.28861
+     34.275096,
+     31.27419
     ],
     [
-     34.29565,
-     31.294429
+     34.274021,
+     31.277681
     ],
     [
-     34.29113,
-     31.299852
+     34.270867,
+     31.280935
     ],
     [
-     34.283938,
-     31.304508
+     34.265851,
+     31.283729
     ],
     [
-     34.274566,
-     31.308081
+     34.259313,
+     31.285873
     ],
     [
-     34.263652,
-     31.310327
+     34.2517,
+     31.28722
     ],
     [
-     34.25194,
-     31.311093
+     34.24353,
+     31.28768
     ],
     [
-     34.240228,
-     31.310327
+     34.23536,
+     31.28722
     ],
     [
-     34.229314,
-     31.308081
+     34.227747,
+     31.285873
     ],
     [
-     34.219942,
-     31.304508
+     34.221209,
+     31.283729
     ],
     [
-     34.21275,
-     31.299852
+     34.216193,
+     31.280935
     ],
     [
-     34.20823,
-     31.294429
+     34.213039,
+     31.277681
     ],
     [
-     34.206688,
-     31.28861
+     34.211964,
+     31.27419
     ],
     [
-     34.20823,
-     31.282791
+     34.213039,
+     31.270699
     ],
     [
-     34.21275,
-     31.277368
+     34.216193,
+     31.267445
     ],
     [
-     34.219942,
-     31.272712
+     34.221209,
+     31.264651
     ],
     [
-     34.229314,
-     31.269139
+     34.227747,
+     31.262507
     ],
     [
-     34.240228,
-     31.266893
+     34.23536,
+     31.26116
     ],
     [
-     34.25194,
-     31.266127
+     34.24353,
+     31.2607
     ],
     [
-     34.263652,
-     31.266893
+     34.2517,
+     31.26116
     ],
     [
-     34.274566,
-     31.269139
+     34.259313,
+     31.262507
     ],
     [
-     34.283938,
-     31.272712
+     34.265851,
+     31.264651
     ],
     [
-     34.29113,
-     31.277368
+     34.270867,
+     31.267445
     ],
     [
-     34.29565,
-     31.282791
-    ]
-   ],
-   "conjectural": true
-  },
-  {
-   "id": "dunes",
-   "kind": "ridge",
-   "label": "Coastal dunes (schematic)",
-   "line": [
-    [
-     34.220621,
-     31.268825
-    ],
-    [
-     34.222579,
-     31.28861
-    ],
-    [
-     34.220621,
-     31.308395
-    ]
-   ],
-   "conjectural": true
-  },
-  {
-   "id": "coast-road",
-   "kind": "road",
-   "label": "Coast road to Gaza (schematic)",
-   "line": [
-    [
-     34.225841,
-     31.257134
-    ],
-    [
-     34.238891,
-     31.285013
-    ],
-    [
-     34.261727,
-     31.320086
-    ]
-   ],
-   "conjectural": true
-  },
-  {
-   "id": "p-camp-area",
-   "kind": "camp",
-   "label": "Ptolemaic camp",
-   "area": [
-    [
-     34.261515,
-     31.267026
-    ],
-    [
-     34.2613,
-     31.267841
-    ],
-    [
-     34.260669,
-     31.2686
-    ],
-    [
-     34.259666,
-     31.269252
-    ],
-    [
-     34.258358,
-     31.269752
-    ],
-    [
-     34.256836,
-     31.270066
-    ],
-    [
-     34.255202,
-     31.270174
-    ],
-    [
-     34.253568,
-     31.270066
-    ],
-    [
-     34.252046,
-     31.269752
-    ],
-    [
-     34.250738,
-     31.269252
-    ],
-    [
-     34.249735,
-     31.2686
-    ],
-    [
-     34.249104,
-     31.267841
-    ],
-    [
-     34.248889,
-     31.267026
-    ],
-    [
-     34.249104,
-     31.266211
-    ],
-    [
-     34.249735,
-     31.265452
-    ],
-    [
-     34.250738,
-     31.2648
-    ],
-    [
-     34.252046,
-     31.2643
-    ],
-    [
-     34.253568,
-     31.263986
-    ],
-    [
-     34.255202,
-     31.263878
-    ],
-    [
-     34.256836,
-     31.263986
-    ],
-    [
-     34.258358,
-     31.2643
-    ],
-    [
-     34.259666,
-     31.2648
-    ],
-    [
-     34.260669,
-     31.265452
-    ],
-    [
-     34.2613,
-     31.266211
-    ]
-   ],
-   "conjectural": true
-  },
-  {
-   "id": "s-camp-area",
-   "kind": "camp",
-   "label": "Seleucid camp",
-   "area": [
-    [
-     34.261517,
-     31.3021
-    ],
-    [
-     34.261302,
-     31.302915
-    ],
-    [
-     34.260671,
-     31.303674
-    ],
-    [
-     34.259667,
-     31.304326
-    ],
-    [
-     34.25836,
-     31.304826
-    ],
-    [
-     34.256836,
-     31.30514
-    ],
-    [
-     34.255202,
-     31.305248
-    ],
-    [
-     34.253568,
-     31.30514
-    ],
-    [
-     34.252044,
-     31.304826
-    ],
-    [
-     34.250737,
-     31.304326
-    ],
-    [
-     34.249733,
-     31.303674
-    ],
-    [
-     34.249102,
-     31.302915
-    ],
-    [
-     34.248887,
-     31.3021
-    ],
-    [
-     34.249102,
-     31.301285
-    ],
-    [
-     34.249733,
-     31.300526
-    ],
-    [
-     34.250737,
-     31.299874
-    ],
-    [
-     34.252044,
-     31.299374
-    ],
-    [
-     34.253568,
-     31.29906
-    ],
-    [
-     34.255202,
-     31.298952
-    ],
-    [
-     34.256836,
-     31.29906
-    ],
-    [
-     34.25836,
-     31.299374
-    ],
-    [
-     34.259667,
-     31.299874
-    ],
-    [
-     34.260671,
-     31.300526
-    ],
-    [
-     34.261302,
-     31.301285
+     34.274021,
+     31.270699
     ]
    ],
    "conjectural": true
@@ -579,34 +326,34 @@
  "steps": [
   {
    "id": "camps",
-   "title": "Two camps on the Raphia plain",
-   "time": "Early June 217 BC",
-   "narrative": "Ptolemy IV marched out of Egypt with his newly trained army and met Antiochus III on the coastal plain by Raphia, the last town before the Sinai. Antiochus first pitched his camp about two kilometres from the Ptolemaic one and then moved it to roughly one kilometre. Both kings had come to settle who held Coele-Syria after three years of the Fourth Syrian War.",
+   "title": "Two camps by Raphia",
+   "time": "June 217 BC",
+   "narrative": "Ptolemy IV led his newly retrained Egyptian army into the Levant and met Antiochus III near the small Syrian town of Raphia. Antiochus first pitched his camp about two kilometres from the Ptolemaic one and then moved it to about one kilometre. The Fourth Syrian War had begun in 219 BC, and this battle would decide who held Coele-Syria.",
    "positions": {
     "p-camp": {
      "at": [
-      34.255202,
-      31.267026
+      34.246792,
+      31.269693
      ],
      "facing": 0,
      "width": 900,
-     "depth": 500,
+     "depth": 180,
      "conjectural": true
     },
     "s-camp": {
      "at": [
-      34.255202,
-      31.3021
+      34.246792,
+      31.278687
      ],
      "facing": 180,
      "width": 900,
-     "depth": 500,
+     "depth": 180,
      "conjectural": true
     },
     "p-army": {
      "at": [
-      34.25194,
-      31.258932
+      34.24353,
+      31.259351
      ],
      "facing": 0,
      "width": 1400,
@@ -615,8 +362,8 @@
     },
     "s-army": {
      "at": [
-      34.25194,
-      31.312892
+      34.24353,
+      31.285432
      ],
      "facing": 180,
      "width": 1400,
@@ -627,8 +374,8 @@
    "notes": [
     {
      "at": [
-      34.255202,
-      31.284563
+      34.246792,
+      31.27419
      ],
      "text": "Camps about 1 km apart",
      "kind": "label",
@@ -640,12 +387,12 @@
    "id": "skirmishes",
    "title": "Five days of skirmishing",
    "time": "Days before 22 June",
-   "narrative": "For several days the armies fought small actions around the edges of their camps, probing each other's foragers and outposts. In one episode Theodotus the Aetolian, a former Ptolemaic officer now in Antiochus's service, slipped into the Ptolemaic camp by night hoping to kill the king in his tent. Ptolemy was elsewhere and the attempt failed, but it showed how thin the margin between the camps was.",
+   "narrative": "For several days there were small skirmishes around the edges of each army. In one episode Theodotus the Aetolian, a former Ptolemaic officer now in Antiochus's service, slipped into the Ptolemaic camp by night and reached what he took to be the king's tent, meaning to kill him. Ptolemy was not there and the attempt failed.",
    "positions": {
     "raid": {
      "at": [
-      34.259117,
-      31.269724
+      34.249401,
+      31.269693
      ],
      "facing": 0,
      "width": 80,
@@ -660,16 +407,16 @@
      "type": "attack",
      "path": [
       [
-       34.258465,
-       31.298503
+       34.250054,
+       31.278237
       ],
       [
-       34.258465,
-       31.276919
+       34.249728,
+       31.27419
       ],
       [
-       34.259117,
-       31.269724
+       34.249401,
+       31.269693
       ]
      ]
     }
@@ -678,16 +425,16 @@
   {
    "id": "deployment",
    "title": "The armies draw up",
-   "time": "Morning, 22 June",
-   "narrative": "After five days both kings accepted a full battle. Each put his phalanxes in the centre, with light troops and mercenaries beside them, the elephants in front of the wings and the cavalry on the outer flanks. Ptolemy took the left of his line and Antiochus the right of his, so the two kings stood opposite each other on the western side nearer the sea, while their cavalry on the east faced off as well.",
+   "time": "22 June",
+   "narrative": "After five days of skirmishing both kings drew up their armies for battle. Each put his phalanxes in the centre, with light troops and mercenaries beside them, the elephants in front of these and the cavalry on the outer wings. Ptolemy took his place on the left of his line and Antiochus on the right of his, so the two kings stood opposite each other.",
    "positions": {
     "raid": {
      "state": "hidden"
     },
     "p-cav-left": {
      "at": [
-      34.238362,
-      31.281595
+      34.229954,
+      31.270548
      ],
      "facing": 0,
      "width": 272,
@@ -696,8 +443,8 @@
     },
     "p-merc-left": {
      "at": [
-      34.24122,
-      31.281595
+      34.232812,
+      31.270548
      ],
      "facing": 0,
      "width": 272,
@@ -706,8 +453,8 @@
     },
     "p-agema": {
      "at": [
-      34.243841,
-      31.281595
+      34.235432,
+      31.270548
      ],
      "facing": 0,
      "width": 226,
@@ -716,8 +463,8 @@
     },
     "p-phalanx": {
      "at": [
-      34.249796,
-      31.281595
+      34.241387,
+      31.270548
      ],
      "facing": 0,
      "width": 905,
@@ -726,8 +473,8 @@
     },
     "p-egyptians": {
      "at": [
-      34.258371,
-      31.281595
+      34.249961,
+      31.270548
      ],
      "facing": 0,
      "width": 724,
@@ -736,8 +483,8 @@
     },
     "p-merc-right": {
      "at": [
-      34.263612,
-      31.281595
+      34.255201,
+      31.270548
      ],
      "facing": 0,
      "width": 272,
@@ -746,8 +493,8 @@
     },
     "p-cav-right": {
      "at": [
-      34.265994,
-      31.281595
+      34.257582,
+      31.270548
      ],
      "facing": 0,
      "width": 181,
@@ -756,8 +503,8 @@
     },
     "s-cav-left": {
      "at": [
-      34.265181,
-      31.295625
+      34.25677,
+      31.277832
      ],
      "facing": 180,
      "width": 336,
@@ -766,8 +513,8 @@
     },
     "s-medes-arabs": {
      "at": [
-      34.260474,
-      31.295625
+      34.252062,
+      31.277832
      ],
      "facing": 180,
      "width": 559,
@@ -776,8 +523,8 @@
     },
     "s-phalanx": {
      "at": [
-      34.252823,
-      31.295625
+      34.244412,
+      31.277832
      ],
      "facing": 180,
      "width": 895,
@@ -786,8 +533,8 @@
     },
     "s-argyraspides": {
      "at": [
-      34.245172,
-      31.295625
+      34.236763,
+      31.277832
      ],
      "facing": 180,
      "width": 559,
@@ -796,8 +543,8 @@
     },
     "s-light-right": {
      "at": [
-      34.240758,
-      31.295625
+      34.23235,
+      31.277832
      ],
      "facing": 180,
      "width": 280,
@@ -806,8 +553,8 @@
     },
     "s-cav-right": {
      "at": [
-      34.23811,
-      31.295625
+      34.229702,
+      31.277832
      ],
      "facing": 180,
      "width": 224,
@@ -816,8 +563,8 @@
     },
     "p-ele-left": {
      "at": [
-      34.239543,
-      31.284833
+      34.231135,
+      31.272301
      ],
      "facing": 0,
      "width": 400,
@@ -826,8 +573,8 @@
     },
     "p-ele-right": {
      "at": [
-      34.264337,
-      31.284833
+      34.255925,
+      31.272301
      ],
      "facing": 0,
      "width": 350,
@@ -836,8 +583,8 @@
     },
     "s-ele-right": {
      "at": [
-      34.239543,
-      31.292387
+      34.231135,
+      31.276079
      ],
      "facing": 180,
      "width": 500,
@@ -846,8 +593,8 @@
     },
     "s-ele-left": {
      "at": [
-      34.264337,
-      31.292387
+      34.255925,
+      31.276079
      ],
      "facing": 180,
      "width": 450,
@@ -870,8 +617,8 @@
    "notes": [
     {
      "at": [
-      34.235628,
-      31.28861
+      34.227221,
+      31.27419
      ],
      "text": "The two kings face each other",
      "kind": "label",
@@ -883,19 +630,39 @@
    "id": "elephants",
    "title": "The elephants charge",
    "time": "Opening of the battle",
-   "narrative": "The elephants on the wings moved forward first. Ptolemy's smaller African animals would not stand against the larger Indian elephants of Antiochus. They turned and ran back through the infantry drawn up behind them, spreading disorder among the Ptolemaic troops on that wing. Only a few of the beasts had fought before the line began to break up where it mattered most for the king.",
+   "narrative": "The elephants on the wings of both armies moved forward first. Ptolemy's smaller African animals would not stand against the larger Indian elephants of Antiochus. They turned in panic and ran back through their own infantry drawn up behind them, throwing the Ptolemaic ranks into disorder.",
    "positions": {
+    "p-camp": {
+     "state": "hidden"
+    },
+    "s-camp": {
+     "state": "hidden"
+    },
     "s-ele-right": {
      "at": [
-      34.239543,
-      31.287711
+      34.231135,
+      31.27374
      ],
      "state": "engaged"
     },
     "p-ele-left": {
      "at": [
-      34.239543,
-      31.280516
+      34.230483,
+      31.268344
+     ],
+     "state": "routed"
+    },
+    "s-ele-left": {
+     "at": [
+      34.255925,
+      31.27374
+     ],
+     "state": "engaged"
+    },
+    "p-ele-right": {
+     "at": [
+      34.25723,
+      31.268344
      ],
      "state": "routed"
     },
@@ -912,12 +679,12 @@
      "type": "charge",
      "path": [
       [
-       34.239543,
-       31.292387
+       34.231135,
+       31.276079
       ],
       [
-       34.239543,
-       31.287711
+       34.231135,
+       31.27374
       ]
      ]
     },
@@ -926,26 +693,58 @@
      "type": "rout",
      "path": [
       [
-       34.239543,
-       31.285642
+       34.231135,
+       31.272706
       ],
       [
-       34.240195,
-       31.283214
+       34.231787,
+       31.271492
       ],
       [
-       34.239543,
-       31.280516
+       34.230483,
+       31.268344
       ]
      ],
      "label": "African elephants flee"
+    },
+    {
+     "unit": "s-ele-left",
+     "type": "charge",
+     "path": [
+      [
+       34.255925,
+       31.276079
+      ],
+      [
+       34.255925,
+       31.27374
+      ]
+     ]
+    },
+    {
+     "unit": "p-ele-right",
+     "type": "rout",
+     "path": [
+      [
+       34.255925,
+       31.272301
+      ],
+      [
+       34.255925,
+       31.271267
+      ],
+      [
+       34.25723,
+       31.268344
+      ]
+     ]
     }
    ],
    "notes": [
     {
      "at": [
-      34.238891,
-      31.284563
+      34.230483,
+      31.272167
      ],
      "text": "Panicked elephants hit own lines",
      "kind": "clash",
@@ -957,26 +756,26 @@
    "id": "antiochus-right",
    "title": "Antiochus breaks the Ptolemaic left",
    "time": "Early phase",
-   "narrative": "Antiochus himself led the cavalry of his right wing around the flank of the Ptolemaic elephants and fell on the horsemen opposite. With the elephants already tangled in their own infantry, the Ptolemaic left cavalry and the troops beside it gave way and were driven off the field. Ptolemy's wing wheeled back to shield itself from the panicking beasts, and for the moment the Seleucid right had won.",
+   "narrative": "With the Ptolemaic elephants already in flight, Antiochus himself led the cavalry of his right wing past their flank and charged the horsemen opposite. He routed them and broke the Ptolemaic left wing; for the moment the Seleucid right had won.",
    "positions": {
     "s-cav-right": {
      "at": [
-      34.237259,
-      31.285912
+      34.228852,
+      31.272841
      ],
      "state": "engaged"
     },
     "p-cav-left": {
      "at": [
-      34.236281,
-      31.27512
+      34.227873,
+      31.267445
      ],
      "state": "routed"
     },
     "p-merc-left": {
      "at": [
-      34.240848,
-      31.279617
+      34.23244,
+      31.269693
      ]
     }
    },
@@ -986,16 +785,16 @@
      "type": "charge",
      "path": [
       [
-       34.23811,
-       31.295625
+       34.229702,
+       31.277832
       ],
       [
-       34.236933,
-       31.291308
+       34.228525,
+       31.275539
       ],
       [
-       34.237259,
-       31.285912
+       34.228852,
+       31.272841
       ]
      ]
     },
@@ -1004,12 +803,12 @@
      "type": "rout",
      "path": [
       [
-       34.238362,
-       31.281595
+       34.229954,
+       31.270548
       ],
       [
-       34.236281,
-       31.27512
+       34.227873,
+       31.267445
       ]
      ]
     },
@@ -1018,12 +817,12 @@
      "type": "retreat",
      "path": [
       [
-       34.24122,
-       31.281595
+       34.232812,
+       31.270548
       ],
       [
-       34.240848,
-       31.279617
+       34.23244,
+       31.269693
       ]
      ]
     }
@@ -1031,8 +830,8 @@
    "notes": [
     {
      "at": [
-      34.235628,
-      31.285912
+      34.227221,
+      31.272841
      ],
      "text": "Antiochus's charge",
      "kind": "clash",
@@ -1042,32 +841,29 @@
   },
   {
    "id": "ptolemy-right",
-   "title": "Echecrates wins on the east",
+   "title": "Ptolemy's cavalry wins on the right",
    "time": "Same time",
-   "narrative": "On the far side of the field the roles were reversed. The Ptolemaic cavalry on the right, with the mercenary horse under Echecrates, beat Antipater's Seleucid left wing and pushed it back. The elephants there played little part. This success was real, but it lay at the far edge of a front whose west end was already collapsing, so the outcome depended on what the two infantry masses did in the middle.",
+   "narrative": "On the other side of the field the roles were reversed. Ptolemy's right wing was falling back and wheeling to protect itself from the panicked elephants, but on the far right the Ptolemaic cavalry routed the Seleucid horsemen opposite them. The decision would come in the centre.",
    "positions": {
     "p-cav-right": {
      "at": [
-      34.266621,
-      31.294905
+      34.258208,
+      31.277338
      ],
      "state": "engaged"
     },
     "s-cav-left": {
      "at": [
-      34.266947,
-      31.3021
+      34.258535,
+      31.280935
      ],
      "state": "routed"
     },
-    "s-ele-left": {
+    "p-merc-right": {
      "at": [
-      34.264337,
-      31.291308
+      34.255207,
+      31.269693
      ],
-     "state": "wavering"
-    },
-    "p-ele-right": {
      "state": "wavering"
     }
    },
@@ -1077,12 +873,12 @@
      "type": "pursuit",
      "path": [
       [
-       34.265994,
-       31.281595
+       34.257582,
+       31.270548
       ],
       [
-       34.266621,
-       31.294905
+       34.258208,
+       31.277338
       ]
      ]
     },
@@ -1091,26 +887,26 @@
      "type": "rout",
      "path": [
       [
-       34.265181,
-       31.295625
+       34.25677,
+       31.277832
       ],
       [
-       34.266947,
-       31.3021
+       34.258535,
+       31.280935
       ]
      ]
     },
     {
-     "unit": "s-ele-left",
+     "unit": "p-merc-right",
      "type": "retreat",
      "path": [
       [
-       34.264337,
-       31.292387
+       34.255201,
+       31.270548
       ],
       [
-       34.264337,
-       31.291308
+       34.255207,
+       31.269693
       ]
      ]
     }
@@ -1119,75 +915,62 @@
   {
    "id": "phalanxes",
    "title": "The phalanxes clash",
-   "time": "Midday",
-   "narrative": "In the centre the two great infantry bodies came together. Antiochus had his picked Silver Shields, but Ptolemy's Macedonian phalanx was stiffened by the newly drilled Egyptian phalanx, a native force never before used in such numbers. Ptolemy rode to the centre from his broken wing and urged the men forward. Polybius says they advanced with alacrity and spirit, and the fight became a long, confused push.",
+   "time": "Main phase",
+   "narrative": "In the centre the two phalanxes engaged. Antiochus had his Silver Shields, but Ptolemy's Macedonians were bolstered by the newly trained Egyptian phalanx; for the first time native Egyptians made up a large part of the Ptolemaic phalanx. Ptolemy rode from his broken left wing to the centre and urged his phalanx to attack, Polybius says \"with alacrity and spirit\", and the two lines fell into a stiff and chaotic fight.",
    "positions": {
     "p-agema": {
      "at": [
-      34.243841,
-      31.284563
+      34.235432,
+      31.272032
      ],
      "state": "engaged"
     },
     "p-phalanx": {
      "at": [
-      34.249796,
-      31.284563
+      34.241387,
+      31.272032
      ],
      "state": "engaged"
     },
     "p-egyptians": {
      "at": [
-      34.258371,
-      31.284563
-     ],
-     "state": "engaged"
-    },
-    "p-merc-right": {
-     "at": [
-      34.263612,
-      31.284563
+      34.249961,
+      31.272032
      ],
      "state": "engaged"
     },
     "s-argyraspides": {
      "at": [
-      34.245172,
-      31.292657
+      34.236763,
+      31.276348
      ],
      "state": "engaged"
     },
     "s-phalanx": {
      "at": [
-      34.252823,
-      31.292657
+      34.244412,
+      31.276348
      ],
      "state": "engaged"
     },
     "s-medes-arabs": {
      "at": [
-      34.260474,
-      31.292657
+      34.252062,
+      31.276348
      ],
      "state": "engaged"
     },
     "s-light-right": {
      "at": [
-      34.240758,
-      31.292657
+      34.23235,
+      31.276348
      ],
      "state": "engaged"
     },
-    "p-ele-right": {
-     "at": [
-      34.264337,
-      31.287801
-     ]
-    },
     "p-king": {
      "at": [
-      34.245415,
-      31.280966
+      34.241573,
+      31.270368
      ]
     }
    },
@@ -1197,12 +980,12 @@
      "type": "advance",
      "path": [
       [
-       34.243841,
-       31.281595
+       34.235432,
+       31.270548
       ],
       [
-       34.243841,
-       31.284563
+       34.235432,
+       31.272032
       ]
      ]
     },
@@ -1211,12 +994,12 @@
      "type": "advance",
      "path": [
       [
-       34.249796,
-       31.281595
+       34.241387,
+       31.270548
       ],
       [
-       34.249796,
-       31.284563
+       34.241387,
+       31.272032
       ]
      ]
     },
@@ -1225,26 +1008,12 @@
      "type": "advance",
      "path": [
       [
-       34.258371,
-       31.281595
+       34.249961,
+       31.270548
       ],
       [
-       34.258371,
-       31.284563
-      ]
-     ]
-    },
-    {
-     "unit": "p-merc-right",
-     "type": "advance",
-     "path": [
-      [
-       34.263612,
-       31.281595
-      ],
-      [
-       34.263612,
-       31.284563
+       34.249961,
+       31.272032
       ]
      ]
     },
@@ -1253,12 +1022,12 @@
      "type": "advance",
      "path": [
       [
-       34.245172,
-       31.295625
+       34.236763,
+       31.277832
       ],
       [
-       34.245172,
-       31.292657
+       34.236763,
+       31.276348
       ]
      ]
     },
@@ -1267,12 +1036,12 @@
      "type": "advance",
      "path": [
       [
-       34.252823,
-       31.295625
+       34.244412,
+       31.277832
       ],
       [
-       34.252823,
-       31.292657
+       34.244412,
+       31.276348
       ]
      ]
     },
@@ -1281,12 +1050,12 @@
      "type": "advance",
      "path": [
       [
-       34.260474,
-       31.295625
+       34.252062,
+       31.277832
       ],
       [
-       34.260474,
-       31.292657
+       34.252062,
+       31.276348
       ]
      ]
     },
@@ -1295,26 +1064,12 @@
      "type": "advance",
      "path": [
       [
-       34.240758,
-       31.295625
+       34.23235,
+       31.277832
       ],
       [
-       34.240758,
-       31.292657
-      ]
-     ]
-    },
-    {
-     "unit": "p-ele-right",
-     "type": "advance",
-     "path": [
-      [
-       34.264337,
-       31.284833
-      ],
-      [
-       34.264337,
-       31.287801
+       34.23235,
+       31.276348
       ]
      ]
     },
@@ -1323,16 +1078,16 @@
      "type": "march",
      "path": [
       [
-       34.240848,
-       31.279617
+       34.23244,
+       31.269693
       ],
       [
-       34.242153,
-       31.280516
+       34.233744,
+       31.270143
       ],
       [
-       34.245415,
-       31.280966
+       34.241573,
+       31.270368
       ]
      ]
     }
@@ -1340,46 +1095,46 @@
   },
   {
    "id": "pursuit",
-   "title": "Antiochus chases the wrong enemy",
-   "time": "Afternoon",
-   "narrative": "Antiochus, certain that he was winning, pursued the fleeing Ptolemaic horsemen far across the plain with his cavalry. While he was away the infantry struggle was decided. The Ptolemaic phalanx, with its Egyptian and Macedonian ranks working together, pushed the Seleucid phalanx back step by step and the line began to give way behind the king's back.",
+   "title": "Antiochus rides off in pursuit",
+   "time": "Later in the battle",
+   "narrative": "Antiochus, believing he had won the day, pursued the fleeing Ptolemaic horsemen with his cavalry. While he was away the infantry struggle was decided: the Ptolemaic phalanxes, Egyptian and Macedonian together, drove the Seleucid phalanxes back.",
    "positions": {
     "s-cav-right": {
      "at": [
-      34.236933,
-      31.271523
+      34.228525,
+      31.265646
      ]
     },
     "s-phalanx": {
      "at": [
-      34.252823,
-      31.298053
+      34.244412,
+      31.279046
      ],
      "state": "wavering"
     },
     "s-argyraspides": {
      "at": [
-      34.245172,
-      31.298053
+      34.236763,
+      31.279046
      ],
      "state": "wavering"
     },
     "p-phalanx": {
      "at": [
-      34.249796,
-      31.289509
+      34.241387,
+      31.274505
      ]
     },
     "p-agema": {
      "at": [
-      34.243841,
-      31.289509
+      34.235432,
+      31.274505
      ]
     },
     "p-egyptians": {
      "at": [
-      34.258371,
-      31.289509
+      34.249961,
+      31.274505
      ]
     }
    },
@@ -1389,12 +1144,12 @@
      "type": "pursuit",
      "path": [
       [
-       34.237259,
-       31.285912
+       34.228852,
+       31.272841
       ],
       [
-       34.236933,
-       31.271523
+       34.228525,
+       31.265646
       ]
      ]
     },
@@ -1403,12 +1158,12 @@
      "type": "retreat",
      "path": [
       [
-       34.252823,
-       31.292657
+       34.244412,
+       31.276348
       ],
       [
-       34.252823,
-       31.298053
+       34.244412,
+       31.279046
       ]
      ]
     },
@@ -1417,12 +1172,12 @@
      "type": "retreat",
      "path": [
       [
-       34.245172,
-       31.292657
+       34.236763,
+       31.276348
       ],
       [
-       34.245172,
-       31.298053
+       34.236763,
+       31.279046
       ]
      ]
     },
@@ -1431,12 +1186,12 @@
      "type": "advance",
      "path": [
       [
-       34.249796,
-       31.284563
+       34.241387,
+       31.272032
       ],
       [
-       34.249796,
-       31.289509
+       34.241387,
+       31.274505
       ]
      ]
     },
@@ -1445,12 +1200,12 @@
      "type": "advance",
      "path": [
       [
-       34.243841,
-       31.284563
+       34.235432,
+       31.272032
       ],
       [
-       34.243841,
-       31.289509
+       34.235432,
+       31.274505
       ]
      ]
     },
@@ -1459,12 +1214,12 @@
      "type": "advance",
      "path": [
       [
-       34.258371,
-       31.284563
+       34.249961,
+       31.272032
       ],
       [
-       34.258371,
-       31.289509
+       34.249961,
+       31.274505
       ]
      ]
     }
@@ -1472,8 +1227,8 @@
    "notes": [
     {
      "at": [
-      34.25194,
-      31.289959
+      34.24353,
+      31.274864
      ],
      "text": "Centre pushes the Seleucid phalanx back",
      "kind": "clash",
@@ -1484,103 +1239,96 @@
   {
    "id": "rout",
    "title": "The Seleucid line breaks",
-   "time": "Late afternoon",
-   "narrative": "When Antiochus finally turned back, the Seleucid infantry had already been beaten. The phalanx was in retreat and, with the troops around it, could no longer be rallied. The king rode back toward his own lines but could not stop the flight. Ptolemaic infantry advanced across the plain and the battle was over, decided in the centre while the king's own wing had won its fight and then wandered off.",
+   "time": "End of the battle",
+   "narrative": "Antiochus soon saw that he had misjudged the day and tried to ride back, but by the time he returned his troops were routed and could no longer be regrouped. The rest of the Seleucid army had turned and fled while the king was still chasing the Ptolemaic left, and the battle was over.",
    "positions": {
     "s-cav-right": {
      "at": [
-      34.238891,
-      31.3021
+      34.227221,
+      31.280036
      ],
      "state": "ready"
     },
     "s-phalanx": {
      "at": [
-      34.252823,
-      31.307046
+      34.244412,
+      31.283543
      ],
      "state": "routed"
     },
     "s-argyraspides": {
      "at": [
-      34.245172,
-      31.307046
+      34.236763,
+      31.283543
      ],
      "state": "routed"
     },
     "s-medes-arabs": {
      "at": [
-      34.260474,
-      31.30165
+      34.252062,
+      31.280845
      ],
      "state": "routed"
     },
     "s-light-right": {
      "at": [
-      34.240758,
-      31.30165
+      34.23235,
+      31.280845
      ],
      "state": "routed"
     },
     "s-ele-left": {
      "at": [
-      34.264337,
-      31.3021
+      34.256577,
+      31.279811
      ],
      "state": "routed"
     },
     "s-cav-left": {
      "at": [
-      34.266947,
-      31.311093
+      34.258535,
+      31.285432
      ]
     },
     "s-ele-right": {
      "at": [
-      34.239543,
-      31.300301
+      34.231135,
+      31.280036
      ],
      "state": "routed"
     },
-    "p-ele-right": {
-     "at": [
-      34.268252,
-      31.290409
-     ],
-     "state": "ready"
-    },
     "p-phalanx": {
      "at": [
-      34.249796,
-      31.296704
+      34.241387,
+      31.278102
      ],
      "state": "ready"
     },
     "p-agema": {
      "at": [
-      34.243841,
-      31.296704
+      34.235432,
+      31.278102
      ],
      "state": "ready"
     },
     "p-egyptians": {
      "at": [
-      34.258371,
-      31.296704
+      34.249961,
+      31.278102
      ],
      "state": "ready"
     },
     "p-merc-right": {
      "at": [
-      34.263612,
-      31.291758
+      34.255207,
+      31.27329
      ],
      "state": "ready"
     },
     "p-cav-right": {
      "at": [
-      34.266947,
-      31.304798
+      34.258535,
+      31.282284
      ],
      "state": "ready"
     }
@@ -1591,16 +1339,16 @@
      "type": "march",
      "path": [
       [
-       34.236933,
-       31.271523
+       34.228525,
+       31.265646
       ],
       [
-       34.236933,
-       31.286811
+       34.227873,
+       31.273291
       ],
       [
-       34.238891,
-       31.3021
+       34.227221,
+       31.280036
       ]
      ]
     },
@@ -1609,12 +1357,12 @@
      "type": "rout",
      "path": [
       [
-       34.252823,
-       31.298053
+       34.244412,
+       31.279046
       ],
       [
-       34.252823,
-       31.307046
+       34.244412,
+       31.283543
       ]
      ]
     },
@@ -1623,12 +1371,12 @@
      "type": "rout",
      "path": [
       [
-       34.245172,
-       31.298053
+       34.236763,
+       31.279046
       ],
       [
-       34.245172,
-       31.307046
+       34.236763,
+       31.283543
       ]
      ]
     },
@@ -1637,12 +1385,12 @@
      "type": "rout",
      "path": [
       [
-       34.260474,
-       31.292657
+       34.252062,
+       31.276348
       ],
       [
-       34.260474,
-       31.30165
+       34.252062,
+       31.280845
       ]
      ]
     },
@@ -1651,12 +1399,12 @@
      "type": "rout",
      "path": [
       [
-       34.240758,
-       31.292657
+       34.23235,
+       31.276348
       ],
       [
-       34.240758,
-       31.30165
+       34.23235,
+       31.280845
       ]
      ]
     },
@@ -1665,12 +1413,12 @@
      "type": "rout",
      "path": [
       [
-       34.264337,
-       31.291308
+       34.255925,
+       31.27374
       ],
       [
-       34.264337,
-       31.3021
+       34.256577,
+       31.279811
       ]
      ]
     },
@@ -1679,12 +1427,12 @@
      "type": "rout",
      "path": [
       [
-       34.266947,
-       31.3021
+       34.258535,
+       31.280935
       ],
       [
-       34.266947,
-       31.311093
+       34.258535,
+       31.285432
       ]
      ]
     },
@@ -1693,26 +1441,12 @@
      "type": "rout",
      "path": [
       [
-       34.239543,
-       31.287711
+       34.231135,
+       31.27374
       ],
       [
-       34.239543,
-       31.300301
-      ]
-     ]
-    },
-    {
-     "unit": "p-ele-right",
-     "type": "advance",
-     "path": [
-      [
-       34.264337,
-       31.287801
-      ],
-      [
-       34.268252,
-       31.290409
+       34.231135,
+       31.280036
       ]
      ]
     },
@@ -1721,12 +1455,12 @@
      "type": "pursuit",
      "path": [
       [
-       34.249796,
-       31.289509
+       34.241387,
+       31.274505
       ],
       [
-       34.249796,
-       31.296704
+       34.241387,
+       31.278102
       ]
      ]
     },
@@ -1735,12 +1469,12 @@
      "type": "pursuit",
      "path": [
       [
-       34.243841,
-       31.289509
+       34.235432,
+       31.274505
       ],
       [
-       34.243841,
-       31.296704
+       34.235432,
+       31.278102
       ]
      ]
     },
@@ -1749,12 +1483,12 @@
      "type": "pursuit",
      "path": [
       [
-       34.258371,
-       31.289509
+       34.249961,
+       31.274505
       ],
       [
-       34.258371,
-       31.296704
+       34.249961,
+       31.278102
       ]
      ]
     },
@@ -1763,12 +1497,12 @@
      "type": "pursuit",
      "path": [
       [
-       34.263612,
-       31.284563
+       34.255207,
+       31.269693
       ],
       [
-       34.263612,
-       31.291758
+       34.255207,
+       31.27329
       ]
      ]
     },
@@ -1777,12 +1511,12 @@
      "type": "pursuit",
      "path": [
       [
-       34.266621,
-       31.294905
+       34.258208,
+       31.277338
       ],
       [
-       34.266947,
-       31.304798
+       34.258535,
+       31.282284
       ]
      ]
     }
@@ -1791,7 +1525,7 @@
   {
    "id": "retreat",
    "title": "Into Raphia and on to Gaza",
-   "time": "Evening and next days",
+   "time": "After the battle",
    "narrative": "Antiochus had meant to rally at a camp outside Raphia, but most of his men had already sought refuge in the town, so he had to go in with them. From there he marched to Gaza and asked Ptolemy for the usual truce to bury the dead, which was granted. Polybius counts almost 10,000 Seleucid infantry, about 300 horse and 5 elephants dead, with 4,000 men taken prisoner.",
    "positions": {
     "s-medes-arabs": {
@@ -1811,30 +1545,30 @@
     },
     "s-phalanx": {
      "at": [
-      34.238891,
-      31.291308
+      34.233744,
+      31.286556
      ],
      "width": 380,
      "depth": 120
     },
     "s-argyraspides": {
      "at": [
-      34.243458,
-      31.291308
+      34.237659,
+      31.286556
      ],
      "width": 380,
      "depth": 120
     },
     "s-king": {
      "at": [
-      34.242153,
-      31.294905
+      34.238311,
+      31.286331
      ]
     },
     "s-cav-right": {
      "at": [
-      34.244763,
-      31.296704
+      34.240921,
+      31.285432
      ]
     },
     "s-ele-left": {
@@ -1845,26 +1579,26 @@
     },
     "p-phalanx": {
      "at": [
-      34.249796,
-      31.301201
+      34.241387,
+      31.28035
      ]
     },
     "p-agema": {
      "at": [
-      34.243841,
-      31.301201
+      34.235432,
+      31.28035
      ]
     },
     "p-egyptians": {
      "at": [
-      34.258371,
-      31.301201
+      34.249961,
+      31.28035
      ]
     },
     "p-merc-right": {
      "at": [
-      34.263612,
-      31.296255
+      34.255207,
+      31.275538
      ]
     }
    },
@@ -1874,12 +1608,12 @@
      "type": "retreat",
      "path": [
       [
-       34.252823,
-       31.307046
+       34.244412,
+       31.283543
       ],
       [
-       34.238891,
-       31.291308
+       34.233744,
+       31.286556
       ]
      ]
     },
@@ -1888,12 +1622,12 @@
      "type": "retreat",
      "path": [
       [
-       34.245172,
-       31.307046
+       34.236763,
+       31.283543
       ],
       [
-       34.243458,
-       31.291308
+       34.237659,
+       31.286556
       ]
      ]
     },
@@ -1902,16 +1636,16 @@
      "type": "retreat",
      "path": [
       [
-       34.238891,
-       31.3021
+       34.227221,
+       31.280036
       ],
       [
-       34.240848,
-       31.3021
+       34.233744,
+       31.283633
       ],
       [
-       34.242153,
-       31.294905
+       34.238311,
+       31.286331
       ]
      ]
     },
@@ -1920,12 +1654,12 @@
      "type": "retreat",
      "path": [
       [
-       34.238891,
-       31.3021
+       34.227221,
+       31.280036
       ],
       [
-       34.244763,
-       31.296704
+       34.240921,
+       31.285432
       ]
      ]
     },
@@ -1934,16 +1668,16 @@
      "type": "retreat",
      "path": [
       [
-       34.242153,
-       31.293107
+       34.237659,
+       31.288129
       ],
       [
-       34.250635,
-       31.308395
+       34.244835,
+       31.293525
       ],
       [
-       34.261075,
-       31.322784
+       34.252011,
+       31.299371
       ]
      ],
      "conjectural": true,
@@ -1954,12 +1688,12 @@
      "type": "advance",
      "path": [
       [
-       34.249796,
-       31.296704
+       34.241387,
+       31.278102
       ],
       [
-       34.249796,
-       31.301201
+       34.241387,
+       31.28035
       ]
      ]
     },
@@ -1968,12 +1702,12 @@
      "type": "advance",
      "path": [
       [
-       34.243841,
-       31.296704
+       34.235432,
+       31.278102
       ],
       [
-       34.243841,
-       31.301201
+       34.235432,
+       31.28035
       ]
      ]
     },
@@ -1982,12 +1716,12 @@
      "type": "advance",
      "path": [
       [
-       34.258371,
-       31.296704
+       34.249961,
+       31.278102
       ],
       [
-       34.258371,
-       31.301201
+       34.249961,
+       31.28035
       ]
      ]
     },
@@ -1996,12 +1730,12 @@
      "type": "advance",
      "path": [
       [
-       34.263612,
-       31.291758
+       34.255207,
+       31.27329
       ],
       [
-       34.263612,
-       31.296255
+       34.255207,
+       31.275538
       ]
      ]
     }
@@ -2009,8 +1743,8 @@
    "notes": [
     {
      "at": [
-      34.238891,
-      31.289329
+      34.23244,
+      31.288354
      ],
      "text": "Survivors crowd into Raphia",
      "kind": "event",
@@ -2022,7 +1756,7 @@
    "id": "aftermath",
    "title": "Egypt keeps Coele-Syria",
    "time": "217 BC and after",
-   "narrative": "Polybius puts Ptolemaic losses at 1,500 foot, 700 horse and 16 elephants. The victory secured Coele-Syria for Egypt for a generation, until Antiochus won it back at Panium in 200 BC. The native Egyptians who had fought in the phalanx gained confidence, and Upper Egypt later seceded under its own pharaohs. A priestly decree of November 217 gave Ptolemy full pharaonic honours in Greek as well as Egyptian.",
+   "narrative": "Polybius puts Ptolemaic losses at 1,500 foot, 700 horse and 16 elephants. The victory secured Coele-Syria for Egypt, but only for a time: Antiochus won it back at the Battle of Panium. Polybius counted the confidence the native Egyptians gained in the phalanx among the causes of the later secession of Upper Egypt under its own pharaohs. A priestly decree issued at Memphis in November 217 gave Ptolemy full pharaonic honours in the Greek as well as the Egyptian text.",
    "positions": {
     "s-phalanx": {
      "state": "hidden"
@@ -2038,40 +1772,40 @@
     },
     "p-phalanx": {
      "at": [
-      34.247373,
-      31.290858
+      34.238963,
+      31.275314
      ],
      "width": 900,
      "depth": 150
     },
     "p-egyptians": {
      "at": [
-      34.256507,
-      31.290858
+      34.248097,
+      31.275314
      ],
      "width": 900,
      "depth": 150
     },
     "p-agema": {
      "at": [
-      34.240848,
-      31.290858
+      34.23244,
+      31.275314
      ],
      "width": 450,
      "depth": 150
     },
     "p-merc-right": {
      "at": [
-      34.263032,
-      31.290858
+      34.25462,
+      31.275314
      ],
      "width": 450,
      "depth": 150
     },
     "p-king": {
      "at": [
-      34.247373,
-      31.287261
+      34.238963,
+      31.273516
      ],
      "state": "ready"
     }
@@ -2082,12 +1816,12 @@
      "type": "march",
      "path": [
       [
-       34.249796,
-       31.301201
+       34.241387,
+       31.28035
       ],
       [
-       34.247373,
-       31.290858
+       34.238963,
+       31.275314
       ]
      ]
     },
@@ -2096,12 +1830,12 @@
      "type": "march",
      "path": [
       [
-       34.258371,
-       31.301201
+       34.249961,
+       31.28035
       ],
       [
-       34.256507,
-       31.290858
+       34.248097,
+       31.275314
       ]
      ]
     },
@@ -2110,12 +1844,12 @@
      "type": "march",
      "path": [
       [
-       34.243841,
-       31.301201
+       34.235432,
+       31.28035
       ],
       [
-       34.240848,
-       31.290858
+       34.23244,
+       31.275314
       ]
      ]
     },
@@ -2124,12 +1858,12 @@
      "type": "march",
      "path": [
       [
-       34.263612,
-       31.296255
+       34.255207,
+       31.275538
       ],
       [
-       34.263032,
-       31.290858
+       34.25462,
+       31.275314
       ]
      ]
     }
@@ -2137,8 +1871,8 @@
    "notes": [
     {
      "at": [
-      34.25194,
-      31.296704
+      34.24353,
+      31.278237
      ],
      "text": "Ptolemy IV holds the field",
      "kind": "label"

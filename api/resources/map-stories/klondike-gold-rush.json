@@ -26,9 +26,9 @@
   ],
   "zoom": 4.0
  },
- "intro": "In August 1896 gold was found on a tributary of the Klondike River in Yukon, and the news that reached San Francisco and Seattle the next summer set off one of history's great stampedes. An estimated 100,000 people set out, most of them Americans with no mining experience, and only 30,000 to 40,000 reached Dawson City. Most went by sea to Skagway and Dyea, then climbed the Chilkoot or White Pass and floated down the Yukon River, each hauling about a ton of Canadian-required supplies. Others took the long all-water route or trails from Wrangell, Valdez, Ashcroft and Edmonton. Few got rich, and the rush faded in 1898 and 1899.",
- "outcome": "Dawson peaked near 17,000 people in 1898 and then emptied. The rush ended by 1899 as the telegraph came and the White Pass railway made the passes obsolete.",
- "uncertainty": "Every route line is a reconstruction from named places, not a surveyed track: the Inside Passage and Pacific legs, the Yukon River legs, the Chilkoot and White Pass trails, and the Stikine and Ashcroft routes. The Edmonton and Valdez trails are named but not drawn. The goldfield and boat-camp areas are approximate. Skagway, Dyea, Fort Yukon, Circle and Fortymile points are place centroids. Sources disagree on who found the gold first, Carmack or Skookum Jim, and the totals (100,000 setting out, 30,000-40,000 arriving) are estimates. Positions of the units are illustrative.",
+ "intro": "In August 1896 gold was found on a tributary of the Klondike River in Yukon, and the news that reached San Francisco and Seattle the next summer set off a stampede of prospectors. An estimated 100,000 people set out, most of them Americans or recent immigrants and most with no mining experience, and only 30,000 to 40,000 reached Dawson City. Most went by sea to Skagway and Dyea, then climbed the Chilkoot or White Pass and floated down the Yukon River, each hauling about a ton of Canadian-required supplies. Others took the long all-water route or trails from Wrangell, Valdez, Ashcroft and Edmonton. Few got rich, and the rush faded in 1898 and 1899.",
+ "outcome": "Dawson held roughly 17,000 people by summer 1898, but by 1899 its population had fallen to about 8,000. The rush faltered from 1898 despite the telegraph and the White Pass railway, and in 1899 prospectors left the Klondike for new goldfields at Nome.",
+ "uncertainty": "Every route line is a reconstruction from named places, not a surveyed track: the Inside Passage and Pacific legs, the Yukon River legs, the Chilkoot and White Pass trails, and the Stikine and Ashcroft routes. The Edmonton and Valdez trails are named but not drawn. The goldfield and boat-camp areas are approximate. Skagway, Dyea, Fort Yukon, Circle and Fortymile points are place centroids. Who found the gold is uncertain: one account leaves it unclear whether Carmack or Skookum Jim made the find, another says Skookum Jim found it and Carmack staked the discovery claim under a pact between them. The totals (100,000 setting out, 30,000-40,000 arriving) are estimates. The Portland's arrival at Seattle is dated both 15 July 1897 and three days after the Excelsior's arrival at San Francisco on 14 July. Dawson is said to have held 500 people by the winter of 1896, but its founding by Joseph Ladue is also dated to January 1897; the town is put at roughly 17,000, or 16,000-17,000, by 1898, and the Dawson area with its goldfields at 30,000 in spring 1898. Deaths at Miles Canyon and the White Horse Rapids are given as several hundred before the Mounted Police imposed safety rules, and as five by June 1898 at the Canyon City bottleneck. About 2,500 are said to have left Dawson for Nome in August and September 1899, and 8,000 in August by another count. Positions of the units are illustrative.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -317,8 +317,8 @@
    "kind": "site",
    "label": "Lake Bennett",
    "at": [
-    -135.02,
-    59.77
+    -134.983,
+    59.85
    ],
    "active": false
   },
@@ -393,48 +393,48 @@
    "label": "Boat-building camps",
    "area": [
     [
-     -134.8542,
-     59.7367
+     -134.8948,
+     59.7576
     ],
     [
-     -134.9477,
-     59.6878
+     -134.9775,
+     59.7258
     ],
     [
-     -135.0145,
-     59.6801
+     -135.1146,
+     59.7283
     ],
     [
-     -135.1132,
-     59.6933
+     -135.1925,
+     59.7631
     ],
     [
-     -135.1814,
-     59.7316
+     -135.2138,
+     59.8314
     ],
     [
-     -135.215,
-     59.8287
+     -134.8454,
+     60.2235
     ],
     [
-     -134.8456,
-     60.2234
+     -134.7618,
+     60.2545
     ],
     [
-     -134.7633,
-     60.2543
+     -134.6576,
+     60.2574
     ],
     [
-     -134.6603,
-     60.2577
+     -134.5462,
+     60.2173
     ],
     [
-     -134.5485,
-     60.2192
+     -134.5238,
+     60.1499
     ],
     [
-     -134.5226,
-     60.1528
+     -134.8193,
+     59.8137
     ]
    ],
    "active": false,
@@ -455,8 +455,12 @@
      48.15
     ],
     [
-     -123.37,
-     48.43
+     -123.24,
+     48.57
+    ],
+    [
+     -123.1,
+     48.77
     ],
     [
      -123.5,
@@ -495,36 +499,52 @@
      52.8
     ],
     [
-     -130.6478,
-     53.4037
+     -130.5182,
+     53.4023
     ],
     [
-     -131.3142,
-     54.0037
+     -131.0513,
+     54.0024
     ],
     [
-     -132.0,
+     -131.6,
      54.6
     ],
     [
-     -132.1965,
-     55.3002
+     -131.8,
+     55.1
+    ],
+    [
+     -132.15,
+     55.6
     ],
     [
      -132.4,
      56.0
     ],
     [
-     -132.8438,
-     56.5258
+     -132.45,
+     56.3
     ],
     [
-     -133.3,
-     57.05
+     -132.95,
+     56.47
     ],
     [
-     -133.6454,
-     57.5255
+     -132.94,
+     56.635
+    ],
+    [
+     -132.96,
+     56.82
+    ],
+    [
+     -132.95,
+     56.97
+    ],
+    [
+     -133.6,
+     57.15
     ],
     [
      -134.0,
@@ -709,36 +729,48 @@
      56.5
     ],
     [
-     -165.884,
-     57.3752
+     -166.536,
+     57.3288
     ],
     [
-     -165.7623,
-     58.2502
+     -167.0967,
+     58.1552
     ],
     [
-     -165.6345,
-     59.1252
+     -167.684,
+     58.979
     ],
     [
-     -165.5,
-     60.0
+     -168.3,
+     59.8
     ],
     [
-     -164.9861,
-     60.7032
+     -167.7628,
+     60.5511
     ],
     [
-     -164.4493,
-     61.4044
+     -167.2,
+     61.3
     ],
     [
-     -163.8879,
-     62.1034
+     -166.7573,
+     61.8007
     ],
     [
-     -163.3,
-     62.8
+     -166.3,
+     62.3
+    ],
+    [
+     -165.463,
+     62.7526
+    ],
+    [
+     -164.6,
+     63.2
+    ],
+    [
+     -163.3257,
+     63.3447
     ],
     [
      -162.039,
@@ -759,104 +791,168 @@
      63.478
     ],
     [
-     -161.5694,
-     63.2733
+     -162.5511,
+     63.3338
     ],
     [
-     -161.1064,
-     63.067
+     -163.0581,
+     63.1878
     ],
     [
-     -160.65,
-     62.8592
+     -163.56,
+     63.04
+    ],
+    [
+     -163.6145,
+     62.7234
+    ],
+    [
+     -163.6678,
+     62.4067
+    ],
+    [
+     -163.72,
+     62.09
+    ],
+    [
+     -163.1181,
+     62.0189
+    ],
+    [
+     -162.5191,
+     61.9452
+    ],
+    [
+     -161.9231,
+     61.8689
+    ],
+    [
+     -161.33,
+     61.79
+    ],
+    [
+     -160.8147,
+     61.9286
+    ],
+    [
+     -160.2947,
+     62.0653
+    ],
+    [
+     -159.77,
+     62.2
+    ],
+    [
+     -159.9834,
+     62.4252
     ],
     [
      -160.2,
      62.65
     ],
     [
-     -159.5554,
-     62.8522
+     -159.9652,
+     62.931
     ],
     [
-     -158.902,
-     63.0513
+     -159.7258,
+     63.2117
     ],
     [
-     -158.2397,
-     63.2474
+     -159.4818,
+     63.4919
     ],
     [
-     -157.5683,
-     63.4404
+     -159.2329,
+     63.7717
     ],
     [
-     -156.888,
-     63.6302
+     -158.979,
+     64.0511
     ],
     [
-     -156.1985,
-     63.8168
+     -158.72,
+     64.33
     ],
     [
-     -155.5,
-     64.0
+     -158.4122,
+     64.5253
     ],
     [
-     -154.9213,
-     64.201
+     -158.1,
+     64.72
     ],
     [
-     -154.3343,
-     64.3997
+     -157.4902,
+     64.7313
     ],
     [
-     -153.7387,
-     64.596
+     -156.88,
+     64.74
     ],
     [
-     -153.1345,
-     64.7898
+     -156.185,
+     64.7416
     ],
     [
-     -152.5216,
-     64.9812
+     -155.49,
+     64.74
     ],
     [
-     -151.9,
+     -154.8169,
+     64.8322
+    ],
+    [
+     -154.1392,
+     64.9213
+    ],
+    [
+     -153.4571,
+     65.0074
+    ],
+    [
+     -152.7707,
+     65.0903
+    ],
+    [
+     -152.08,
      65.17
     ],
     [
-     -151.1995,
-     65.3388
+     -151.4422,
+     65.2861
     ],
     [
-     -150.49,
-     65.5043
+     -150.7989,
+     65.3994
     ],
     [
-     -149.7716,
-     65.6664
+     -150.15,
+     65.51
     ],
     [
-     -149.0442,
-     65.8252
+     -149.63,
+     65.7559
     ],
     [
-     -148.3079,
-     65.9804
+     -149.1,
+     66.0
     ],
     [
-     -147.5626,
-     66.1321
+     -148.3487,
+     66.1205
     ],
     [
-     -146.8085,
-     66.2801
+     -147.5903,
+     66.2373
     ],
     [
-     -146.0456,
-     66.4244
+     -146.825,
+     66.3503
+    ],
+    [
+     -146.0528,
+     66.4596
     ],
     [
      -145.274,
@@ -875,32 +971,36 @@
      65.83
     ],
     [
-     -143.5351,
-     65.5676
+     -143.4777,
+     65.6264
     ],
     [
-     -143.0109,
-     65.3033
+     -142.8947,
+     65.4206
     ],
     [
-     -142.4972,
-     65.0372
+     -142.3209,
+     65.2125
     ],
     [
-     -141.9936,
-     64.7695
+     -141.756,
+     65.0023
     ],
     [
-     -141.5,
-     64.5
+     -141.2,
+     64.79
     ],
     [
-     -140.8034,
-     64.3569
+     -140.873,
+     64.6204
     ],
     [
-     -140.114,
-     64.2106
+     -140.55,
+     64.45
+    ],
+    [
+     -139.9871,
+     64.2566
     ],
     [
      -139.432,
@@ -933,8 +1033,8 @@
      59.81
     ],
     [
-     -135.02,
-     59.77
+     -134.983,
+     59.85
     ]
    ],
    "active": false,
@@ -963,8 +1063,8 @@
      59.7
     ],
     [
-     -135.02,
-     59.77
+     -134.983,
+     59.85
     ]
    ],
    "active": false,
@@ -977,12 +1077,8 @@
    "label": "Lakes to Whitehorse",
    "line": [
     [
-     -135.02,
-     59.77
-    ],
-    [
-     -134.861,
-     59.9701
+     -134.983,
+     59.85
     ],
     [
      -134.7,
@@ -1031,16 +1127,28 @@
      61.17
     ],
     [
-     -135.4799,
-     61.4459
+     -135.051,
+     61.3701
     ],
     [
-     -135.7647,
-     61.7212
+     -134.9,
+     61.57
     ],
     [
-     -136.0547,
-     61.9959
+     -134.95,
+     61.88
+    ],
+    [
+     -135.3239,
+     61.9705
+    ],
+    [
+     -135.7,
+     62.06
+    ],
+    [
+     -136.3,
+     62.09
     ],
     [
      -136.35,
@@ -1055,24 +1163,28 @@
      62.775
     ],
     [
-     -137.687,
-     62.984
+     -137.932,
+     62.8795
     ],
     [
-     -137.9913,
-     63.1923
+     -138.4809,
+     62.9818
     ],
     [
-     -138.3,
-     63.4
+     -139.0335,
+     63.082
     ],
     [
-     -138.6715,
-     63.6213
+     -139.59,
+     63.18
     ],
     [
-     -139.0488,
-     63.8417
+     -139.6593,
+     63.485
+    ],
+    [
+     -139.73,
+     63.79
     ],
     [
      -139.432,
@@ -1097,68 +1209,72 @@
      56.8
     ],
     [
-     -132.0287,
-     57.0629
+     -132.0018,
+     57.0605
     ],
     [
-     -131.855,
-     57.3255
+     -131.8007,
+     57.3207
     ],
     [
-     -131.6788,
-     57.5879
+     -131.5968,
+     57.5805
     ],
     [
-     -131.5,
-     57.85
+     -131.39,
+     57.84
     ],
     [
-     -131.6616,
-     58.1864
+     -131.5664,
+     58.1779
     ],
     [
-     -131.8264,
-     58.5225
+     -131.7462,
+     58.5156
     ],
     [
-     -131.9943,
-     58.8585
+     -131.9295,
+     58.853
     ],
     [
-     -132.1655,
-     59.1942
+     -132.1164,
+     59.1902
     ],
     [
-     -132.3401,
-     59.5297
+     -132.3071,
+     59.5271
     ],
     [
-     -132.5183,
-     59.865
+     -132.5015,
+     59.8637
     ],
     [
      -132.7,
      60.2
     ],
     [
-     -133.1907,
-     60.3537
+     -132.9986,
+     60.3503
     ],
     [
-     -133.6861,
-     60.5056
+     -133.3,
+     60.5
     ],
     [
-     -134.1861,
-     60.6556
+     -133.69,
+     60.7693
     ],
     [
-     -134.6907,
-     60.8038
+     -134.0865,
+     61.0374
     ],
     [
-     -135.2,
-     60.95
+     -134.4898,
+     61.3043
+    ],
+    [
+     -134.9,
+     61.57
     ]
    ],
    "active": false,
@@ -1247,44 +1363,44 @@
      55.3
     ],
     [
-     -127.9669,
-     55.5603
+     -127.9566,
+     55.559
     ],
     [
-     -128.3387,
-     55.8195
+     -128.318,
+     55.817
     ],
     [
-     -128.7154,
-     56.0776
+     -128.6842,
+     56.0739
     ],
     [
-     -129.0972,
-     56.3345
+     -129.0553,
+     56.3297
     ],
     [
-     -129.4842,
-     56.5902
+     -129.4313,
+     56.5844
     ],
     [
-     -129.8765,
-     56.8447
+     -129.8125,
+     56.8379
     ],
     [
-     -130.2741,
-     57.098
+     -130.1989,
+     57.0903
     ],
     [
-     -130.6771,
-     57.35
+     -130.5905,
+     57.3414
     ],
     [
-     -131.0857,
-     57.6007
+     -130.9875,
+     57.5913
     ],
     [
-     -131.5,
-     57.85
+     -131.39,
+     57.84
     ]
    ],
    "active": false,
@@ -1296,12 +1412,12 @@
    "id": "discovery",
    "title": "Gold on Rabbit Creek",
    "time": "August 1896",
-   "narrative": "On 16 August 1896 George Carmack and two Tagish men, Skookum Jim and Tagish Charlie, prospected a Klondike tributary then called Rabbit Creek, later Bonanza Creek. Sources disagree on whether Carmack or Skookum Jim found the gold; the party let Carmack stand as discoverer because they feared an Indigenous claimant would not be recognised. The ground was staked and registered the next day at the police post by the Fortymile River. By the end of the month the whole creek was claimed, and the neighbouring Eldorado Creek proved richer still.",
+   "narrative": "On 16 August 1896 George Carmack and two Tagish men, Skookum Jim and Tagish Charlie, prospected a Klondike tributary then called Rabbit Creek, later Bonanza Creek. Who found the gold, Carmack or Skookum Jim, is uncertain; the party let Carmack stand as official discoverer because they feared the authorities would not recognise an Indigenous claimant. Carmack staked the claims, and they were registered the next day at the police post at the mouth of the Fortymile River. By the end of the month the whole creek was claimed, and the neighbouring Eldorado Creek proved richer still.",
    "positions": {
     "locals": {
      "at": [
-      -141.3,
-      64.43
+      -140.55,
+      64.45
      ]
     }
    },
@@ -1315,8 +1431,8 @@
        63.919
       ],
       [
-       -141.3,
-       64.43
+       -140.55,
+       64.45
       ]
      ],
      "conjectural": true
@@ -1368,7 +1484,7 @@
    "id": "circle",
    "title": "News crosses the winter",
    "time": "December 1896",
-   "narrative": "The mining camps of the Yukon valley heard first. Word reached Circle City just before Christmas, and in spite of the cold many men set out at once by dog sled, wanting to arrive before the best ground was gone. The outside world knew nothing yet. Canadian officials had sent word to Ottawa, which paid little attention, and ice closed the river to boats, so nothing could leave the valley before June 1897. Dawson, a camp at the mouth of the Klondike, had perhaps 500 people.",
+   "narrative": "The mining camps of the Yukon valley heard first. Word reached Circle City just before Christmas, and in spite of the cold many men set out at once by dog sled, wanting to arrive before the best ground was gone. The outside world was still largely unaware. Canadian officials had sent word to Ottawa, where the government paid it little attention, and winter stopped river traffic, so the first boats did not leave until June 1897. Dawson, a camp at the mouth of the Klondike, had perhaps 500 people.",
    "positions": {
     "sled": {
      "at": [
@@ -1432,7 +1548,7 @@
    "id": "ships",
    "title": "Gold reaches the coast",
    "time": "July 1897",
-   "narrative": "The first boats left the Yukon in June 1897 with the season's gold and the full story. On 14 July the Excelsior docked at San Francisco, and on 17 July the Portland reached Seattle. The press put the gold aboard at about 1,139,000 dollars, an undercount. Hard times after the Panic of 1893 and a shortage of gold made the news irresistible. Seattle's publicists, led by the newspaperman Erastus Brainerd, sold the city as the outfitting port, and it beat San Francisco for the trade.",
+   "narrative": "The first boats left the Yukon in June 1897 with the season's gold and the full story. On 14 July the Excelsior docked at San Francisco, and within days the Portland reached Seattle. The press put the gold the two ships brought at 1,139,000 dollars, which proved an underestimate. The news came amid the recessions of the 1890s, including the Panic of 1893, and a shortage of gold. A worldwide publicity campaign engineered largely by the Seattle newspaperman Erastus Brainerd helped make that city the main supply centre, and it won the larger share of the trade in its rivalry with San Francisco.",
    "positions": {
     "locals": {
      "state": "hidden"
@@ -1457,12 +1573,20 @@
        63.478
       ],
       [
-       -163.3,
-       62.8
+       -164.6,
+       63.2
       ],
       [
-       -165.5,
-       60.0
+       -166.3,
+       62.3
+      ],
+      [
+       -167.2,
+       61.3
+      ],
+      [
+       -168.3,
+       59.8
       ],
       [
        -166.0,
@@ -1608,7 +1732,7 @@
    "id": "allwater",
    "title": "The rich man's route",
    "time": "July 1897",
-   "narrative": "The all-water route ran from Seattle across the north Pacific to St. Michael on the Yukon delta, then up the river by steamer, about 4,700 miles in all. Fares began near 150 dollars and settled at 1,000 dollars in winter 1897-98. About 1,800 people tried it in 1897. The river froze in October and only 43 reached Dawson before winter, of whom 35 had thrown away their gear to get there. The rest were stranded in camps along the ice.",
+   "narrative": "The all-water route ran from Seattle across the north Pacific to St. Michael on the Yukon delta, then up the river by steamer, about 4,700 miles in all. Fares began near 150 dollars and settled at 1,000 dollars in winter 1897-98. About 1,800 people tried it in 1897. The river froze in October and only 43 reached the Klondike before winter, and 35 of them had to turn back, having thrown away their equipment to get there in time. Most of the rest were stranded in isolated camps along the frozen river.",
    "positions": {
     "portland": {
      "state": "hidden"
@@ -1662,12 +1786,20 @@
        56.5
       ],
       [
-       -165.5,
-       60.0
+       -168.3,
+       59.8
       ],
       [
-       -163.3,
-       62.8
+       -167.2,
+       61.3
+      ],
+      [
+       -166.3,
+       62.3
+      ],
+      [
+       -164.6,
+       63.2
       ],
       [
        -162.039,
@@ -1694,10 +1826,15 @@
    },
    "entities": [
     {
-     "name": "Alaska",
-     "wikidata": "Q797",
+     "name": "District of Alaska",
+     "wikidata": "Q163801",
      "role": "district crossed by the route",
      "show": true
+    },
+    {
+     "name": "William D. Wood",
+     "wikidata": "Q130385357",
+     "role": "Seattle mayor who resigned and shipped prospectors to St. Michael"
     }
    ],
    "features": {
@@ -1860,36 +1997,48 @@
        56.5
       ],
       [
-       -165.884,
-       57.3752
+       -166.536,
+       57.3288
       ],
       [
-       -165.7623,
-       58.2502
+       -167.0967,
+       58.1552
       ],
       [
-       -165.6345,
-       59.1252
+       -167.684,
+       58.979
       ],
       [
-       -165.5,
-       60.0
+       -168.3,
+       59.8
       ],
       [
-       -164.9861,
-       60.7032
+       -167.7628,
+       60.5511
       ],
       [
-       -164.4493,
-       61.4044
+       -167.2,
+       61.3
       ],
       [
-       -163.8879,
-       62.1034
+       -166.7573,
+       61.8007
       ],
       [
-       -163.3,
-       62.8
+       -166.3,
+       62.3
+      ],
+      [
+       -165.463,
+       62.7526
+      ],
+      [
+       -164.6,
+       63.2
+      ],
+      [
+       -163.3257,
+       63.3447
       ],
       [
        -162.039,
@@ -1905,104 +2054,168 @@
        63.478
       ],
       [
-       -161.5694,
-       63.2733
+       -162.5511,
+       63.3338
       ],
       [
-       -161.1064,
-       63.067
+       -163.0581,
+       63.1878
       ],
       [
-       -160.65,
-       62.8592
+       -163.56,
+       63.04
+      ],
+      [
+       -163.6145,
+       62.7234
+      ],
+      [
+       -163.6678,
+       62.4067
+      ],
+      [
+       -163.72,
+       62.09
+      ],
+      [
+       -163.1181,
+       62.0189
+      ],
+      [
+       -162.5191,
+       61.9452
+      ],
+      [
+       -161.9231,
+       61.8689
+      ],
+      [
+       -161.33,
+       61.79
+      ],
+      [
+       -160.8147,
+       61.9286
+      ],
+      [
+       -160.2947,
+       62.0653
+      ],
+      [
+       -159.77,
+       62.2
+      ],
+      [
+       -159.9834,
+       62.4252
       ],
       [
        -160.2,
        62.65
       ],
       [
-       -159.5554,
-       62.8522
+       -159.9652,
+       62.931
       ],
       [
-       -158.902,
-       63.0513
+       -159.7258,
+       63.2117
       ],
       [
-       -158.2397,
-       63.2474
+       -159.4818,
+       63.4919
       ],
       [
-       -157.5683,
-       63.4404
+       -159.2329,
+       63.7717
       ],
       [
-       -156.888,
-       63.6302
+       -158.979,
+       64.0511
       ],
       [
-       -156.1985,
-       63.8168
+       -158.72,
+       64.33
       ],
       [
-       -155.5,
-       64.0
+       -158.4122,
+       64.5253
       ],
       [
-       -154.9213,
-       64.201
+       -158.1,
+       64.72
       ],
       [
-       -154.3343,
-       64.3997
+       -157.4902,
+       64.7313
       ],
       [
-       -153.7387,
-       64.596
+       -156.88,
+       64.74
       ],
       [
-       -153.1345,
-       64.7898
+       -156.185,
+       64.7416
       ],
       [
-       -152.5216,
-       64.9812
+       -155.49,
+       64.74
       ],
       [
-       -151.9,
+       -154.8169,
+       64.8322
+      ],
+      [
+       -154.1392,
+       64.9213
+      ],
+      [
+       -153.4571,
+       65.0074
+      ],
+      [
+       -152.7707,
+       65.0903
+      ],
+      [
+       -152.08,
        65.17
       ],
       [
-       -151.1995,
-       65.3388
+       -151.4422,
+       65.2861
       ],
       [
-       -150.49,
-       65.5043
+       -150.7989,
+       65.3994
       ],
       [
-       -149.7716,
-       65.6664
+       -150.15,
+       65.51
       ],
       [
-       -149.0442,
-       65.8252
+       -149.63,
+       65.7559
       ],
       [
-       -148.3079,
-       65.9804
+       -149.1,
+       66.0
       ],
       [
-       -147.5626,
-       66.1321
+       -148.3487,
+       66.1205
       ],
       [
-       -146.8085,
-       66.2801
+       -147.5903,
+       66.2373
       ],
       [
-       -146.0456,
-       66.4244
+       -146.825,
+       66.3503
+      ],
+      [
+       -146.0528,
+       66.4596
       ],
       [
        -145.274,
@@ -2021,32 +2234,36 @@
        65.83
       ],
       [
-       -143.5351,
-       65.5676
+       -143.4777,
+       65.6264
       ],
       [
-       -143.0109,
-       65.3033
+       -142.8947,
+       65.4206
       ],
       [
-       -142.4972,
-       65.0372
+       -142.3209,
+       65.2125
       ],
       [
-       -141.9936,
-       64.7695
+       -141.756,
+       65.0023
       ],
       [
-       -141.5,
-       64.5
+       -141.2,
+       64.79
       ],
       [
-       -140.8034,
-       64.3569
+       -140.873,
+       64.6204
       ],
       [
-       -140.114,
-       64.2106
+       -140.55,
+       64.45
+      ],
+      [
+       -139.9871,
+       64.2566
       ],
       [
        -139.432,
@@ -2066,7 +2283,7 @@
    "id": "insidepassage",
    "title": "Up the Inside Passage",
    "time": "August 1897",
-   "narrative": "Most stampeders chose Skagway and Dyea, at the head of Lynn Canal at the end of the Inside Passage. Every kind of hull was pressed into service, old paddle wheelers, fishing boats, barges and coal ships still black with dust. All were overloaded and some sank. A cabin ticket to Dyea began at 40 dollars and soon fetched premiums. Wrangell and Juneau were the doors to other trails. In all, perhaps 100,000 set out for the goldfields, although only 30,000 to 40,000 got there.",
+   "narrative": "Most stampeders chose Skagway and Dyea, at the head of Lynn Canal at the end of the Inside Passage. A range of vessels was pressed into service, old paddle wheelers, fishing boats, barges and coal ships still full of coal dust. All were overloaded and many sank. A cabin ticket to Dyea began at 40 dollars and soon fetched premiums. Wrangell and Juneau were the doors to other trails. In all, perhaps 100,000 set out for the goldfields, although only 30,000 to 40,000 got there.",
    "positions": {
     "allwater": {
      "state": "hidden"
@@ -2092,8 +2309,12 @@
        48.15
       ],
       [
-       -123.37,
-       48.43
+       -123.24,
+       48.57
+      ],
+      [
+       -123.1,
+       48.77
       ],
       [
        -123.5,
@@ -2112,16 +2333,44 @@
        52.8
       ],
       [
-       -132.0,
+       -131.6,
        54.6
+      ],
+      [
+       -131.8,
+       55.1
+      ],
+      [
+       -132.15,
+       55.6
       ],
       [
        -132.4,
        56.0
       ],
       [
-       -133.3,
-       57.05
+       -132.45,
+       56.3
+      ],
+      [
+       -132.95,
+       56.47
+      ],
+      [
+       -132.94,
+       56.635
+      ],
+      [
+       -132.96,
+       56.82
+      ],
+      [
+       -132.95,
+       56.97
+      ],
+      [
+       -133.6,
+       57.15
       ],
       [
        -134.0,
@@ -2162,15 +2411,10 @@
      "show": false
     },
     {
-     "name": "Alaska",
-     "wikidata": "Q797",
+     "name": "District of Alaska",
+     "wikidata": "Q163801",
      "role": "district of Skagway and Dyea",
      "show": true
-    },
-    {
-     "name": "William D. Wood",
-     "wikidata": "Q130385357",
-     "role": "Seattle mayor who resigned to run a transport company"
     }
    ],
    "features": {
@@ -2186,8 +2430,12 @@
        48.15
       ],
       [
-       -123.37,
-       48.43
+       -123.24,
+       48.57
+      ],
+      [
+       -123.1,
+       48.77
       ],
       [
        -123.5,
@@ -2226,36 +2474,52 @@
        52.8
       ],
       [
-       -130.6478,
-       53.4037
+       -130.5182,
+       53.4023
       ],
       [
-       -131.3142,
-       54.0037
+       -131.0513,
+       54.0024
       ],
       [
-       -132.0,
+       -131.6,
        54.6
       ],
       [
-       -132.1965,
-       55.3002
+       -131.8,
+       55.1
+      ],
+      [
+       -132.15,
+       55.6
       ],
       [
        -132.4,
        56.0
       ],
       [
-       -132.8438,
-       56.5258
+       -132.45,
+       56.3
       ],
       [
-       -133.3,
-       57.05
+       -132.95,
+       56.47
       ],
       [
-       -133.6454,
-       57.5255
+       -132.94,
+       56.635
+      ],
+      [
+       -132.96,
+       56.82
+      ],
+      [
+       -132.95,
+       56.97
+      ],
+      [
+       -133.6,
+       57.15
       ],
       [
        -134.0,
@@ -2290,7 +2554,7 @@
    "id": "whitepass",
    "title": "Dead Horse Trail",
    "time": "September 1897",
-   "narrative": "Those landing at Skagway took the White Pass to Bennett Lake. The trail narrowed to two feet in places and was strewn with sharp rocks, and so many horses died that it was nicknamed Dead Horse Trail. By late 1897 rain and traffic had made it impassable and it was closed, leaving around 5,000 people stuck in Skagway. A toll road for wagons was later built, and frozen ground let the route reopen. Everything had to be relayed in packs of about 65 pounds.",
+   "narrative": "Those landing at Skagway took the White Pass to Bennett Lake. The trail narrowed to two feet in places and was strewn with sharp rocks, and so many horses died that it was nicknamed Dead Horse Trail. By late 1897 rain and traffic had made it impassable and it was closed, leaving around 5,000 people stuck in Skagway. A toll road for wagons was later built, and frozen ground let the route reopen. Supplies had to be moved in stages, most of them in packs of about 65 pounds carried on a man's back.",
    "positions": {
     "fleet": {
      "state": "hidden"
@@ -2340,8 +2604,8 @@
    },
    "entities": [
     {
-     "name": "Alaska",
-     "wikidata": "Q797",
+     "name": "District of Alaska",
+     "wikidata": "Q163801",
      "role": "the ports",
      "show": true
     }
@@ -2373,7 +2637,7 @@
    "id": "chilkoot",
    "title": "Over the Chilkoot",
    "time": "December 1897",
-   "narrative": "Dyea's trail climbed to a flat ledge called the Scales, where goods were weighed before entering Canada, and then up a slope too steep for animals. Around 22,000 used it. Stampeders cut a 1,500-step staircase into the ice, the Golden Steps, and Archie Burns built the first tramway by December 1897. The North-West Mounted Police stationed at the summit and at the White Pass enforced the rule that each person bring a year's food, roughly 1,150 pounds, and charged customs, which Americans resented.",
+   "narrative": "Dyea's trail climbed to a flat ledge called the Scales, where goods were weighed before entering Canada, and then up a slope too steep for animals. Around 22,000 used it. Entrepreneurs cut a 1,500-step staircase into the ice, the Golden Steps, charging a daily fee for its use, and Archie Burns built the first tramway by December 1897. The North-West Mounted Police stationed at the summit and at the White Pass enforced the rule that each person bring a year's food, roughly 1,150 pounds, and charged customs, which Americans resented.",
    "positions": {
     "chilgroup": {
      "at": [
@@ -2434,7 +2698,7 @@
     {
      "name": "Sam Steele",
      "wikidata": "Q2219427",
-     "role": "Mounted Police commander in the Yukon"
+     "role": "sent in January 1898 to set up customs posts on the passes"
     },
     {
      "name": "Eric A. Hegg",
@@ -2469,7 +2733,7 @@
    "id": "altroutes",
    "title": "The other roads",
    "time": "February 1898",
-   "narrative": "Dozens of other trails were tried in 1898. The Stikine route went up the river from Wrangell to Glenora and overland to Teslin Lake. The Ashcroft route in British Columbia ran about 1,000 miles to Glenora; at least 1,500 tried it and about 5,000 the Stikine. Three Edmonton routes were barely trails, and of 1,660 who tried them 685 arrived. From Valdez, 3,500 faced a glacier that only 200 crossed. These all-Canadian and all-American routes avoided customs and cost many lives, with scurvy a killer.",
+   "narrative": "Several other routes were tried. The Stikine route went up the river from Wrangell to Glenora and overland to Teslin Lake. The Ashcroft route in British Columbia ran about 1,000 miles to Glenora; at least 1,500 tried it and about 5,000 the Stikine. Three Edmonton routes were barely trails, and of an estimated 1,660 who tried them only 685 arrived. From Valdez, 3,500 faced a glacier that only 200 crossed. The all-Canadian routes avoided American customs and the all-American Valdez route was meant to evade Canadian customs; by 1899 cold and scurvy were killing many of those left on the Valdez route.",
    "positions": {
     "whitegroup": {
      "state": "hidden"
@@ -2498,8 +2762,8 @@
        56.8
       ],
       [
-       -131.5,
-       57.85
+       -131.39,
+       57.84
       ],
       [
        -132.7,
@@ -2528,7 +2792,7 @@
     {
      "name": "Edmonton",
      "wikidata": "Q2096",
-     "role": "start of three overland routes"
+     "role": "start of three routes to the Klondike"
     },
     {
      "name": "Scurvy",
@@ -2549,68 +2813,72 @@
        56.8
       ],
       [
-       -132.0287,
-       57.0629
+       -132.0018,
+       57.0605
       ],
       [
-       -131.855,
-       57.3255
+       -131.8007,
+       57.3207
       ],
       [
-       -131.6788,
-       57.5879
+       -131.5968,
+       57.5805
       ],
       [
-       -131.5,
-       57.85
+       -131.39,
+       57.84
       ],
       [
-       -131.6616,
-       58.1864
+       -131.5664,
+       58.1779
       ],
       [
-       -131.8264,
-       58.5225
+       -131.7462,
+       58.5156
       ],
       [
-       -131.9943,
-       58.8585
+       -131.9295,
+       58.853
       ],
       [
-       -132.1655,
-       59.1942
+       -132.1164,
+       59.1902
       ],
       [
-       -132.3401,
-       59.5297
+       -132.3071,
+       59.5271
       ],
       [
-       -132.5183,
-       59.865
+       -132.5015,
+       59.8637
       ],
       [
        -132.7,
        60.2
       ],
       [
-       -133.1907,
-       60.3537
+       -132.9986,
+       60.3503
       ],
       [
-       -133.6861,
-       60.5056
+       -133.3,
+       60.5
       ],
       [
-       -134.1861,
-       60.6556
+       -133.69,
+       60.7693
       ],
       [
-       -134.6907,
-       60.8038
+       -134.0865,
+       61.0374
       ],
       [
-       -135.2,
-       60.95
+       -134.4898,
+       61.3043
+      ],
+      [
+       -134.9,
+       61.57
       ]
      ]
     },
@@ -2694,44 +2962,44 @@
        55.3
       ],
       [
-       -127.9669,
-       55.5603
+       -127.9566,
+       55.559
       ],
       [
-       -128.3387,
-       55.8195
+       -128.318,
+       55.817
       ],
       [
-       -128.7154,
-       56.0776
+       -128.6842,
+       56.0739
       ],
       [
-       -129.0972,
-       56.3345
+       -129.0553,
+       56.3297
       ],
       [
-       -129.4842,
-       56.5902
+       -129.4313,
+       56.5844
       ],
       [
-       -129.8765,
-       56.8447
+       -129.8125,
+       56.8379
       ],
       [
-       -130.2741,
-       57.098
+       -130.1989,
+       57.0903
       ],
       [
-       -130.6771,
-       57.35
+       -130.5905,
+       57.3414
       ],
       [
-       -131.0857,
-       57.6007
+       -130.9875,
+       57.5913
       ],
       [
-       -131.5,
-       57.85
+       -131.39,
+       57.84
       ]
      ]
     },
@@ -2750,7 +3018,7 @@
    "id": "lakes",
    "title": "Boats at the headwaters",
    "time": "April 1898",
-   "narrative": "On 3 April 1898 an avalanche on the Chilkoot killed more than 60 travellers. At Lindeman and Bennett lakes the survivors waited out the ice, felling the forests for timber to build boats. When the lakes opened in May 1898, 7,124 boats of every quality set out for the 500 miles to Dawson. An aerial tramway lifted about nine tonnes an hour to the summit that spring. Whitehorse grew at the head of navigation, below the lakes.",
+   "narrative": "On 3 April 1898 an avalanche on the Chilkoot killed more than 60 travellers. At Lindeman and Bennett lakes the prospectors camped to build boats, and the forests around the lakes were largely cut down for timber. When the ice went out in May 1898, 7,124 boats of varying size and quality set out for the final 500 miles to Dawson. On the Chilkoot an aerial tramway built that spring could lift 9 tonnes of goods an hour to the summit. Below the lakes and the rapids, river boats could navigate the Yukon in summer from Whitehorse all the way to the delta.",
    "positions": {
     "stikgroup": {
      "state": "hidden"
@@ -2760,8 +3028,8 @@
     },
     "boats": {
      "at": [
-      -135.02,
-      59.77
+      -134.983,
+      59.85
      ]
     }
    },
@@ -2799,12 +3067,8 @@
      "active": true,
      "line": [
       [
-       -135.02,
-       59.77
-      ],
-      [
-       -134.861,
-       59.9701
+       -134.983,
+       59.85
       ],
       [
        -134.7,
@@ -2822,7 +3086,7 @@
    "id": "river",
    "title": "Down the Yukon",
    "time": "June 1898",
-   "narrative": "The route downstream passed Miles Canyon and the White Horse Rapids, where many boats broke up and several hundred died. The Mounted Police inspected every craft, banned women and children from the rapids and required a licensed pilot, around 25 dollars. Norman Macaulay's horse-powered tramway later carried boats around the canyon. Then came Lake Laberge, Five Finger Rapids and Fort Selkirk, and the last stretch to Dawson, where those who arrived by summer found most claims long since staked.",
+   "narrative": "The route downstream passed Miles Canyon and the White Horse Rapids, where many boats were wrecked and lives were lost. The Mounted Police vetted the boats, banned women and children from the rapids and required a licensed pilot, typically 25 dollars, for any boat carrying passengers. That summer Norman Macaulay's horse-powered tramway began carrying boats through the canyon. Then came Lake Laberge, Five Finger Rapids and Fort Selkirk, and the last stretch to Dawson, where those arriving in 1898 found the best creeks already claimed.",
    "positions": {
     "boats": {
      "at": [
@@ -2837,8 +3101,8 @@
      "type": "sail",
      "path": [
       [
-       -135.02,
-       59.77
+       -134.983,
+       59.85
       ],
       [
        -134.7,
@@ -2847,6 +3111,10 @@
       [
        -134.27,
        60.31
+      ],
+      [
+       -134.3,
+       60.45
       ],
       [
        -135.03,
@@ -2861,12 +3129,36 @@
        61.17
       ],
       [
+       -134.9,
+       61.57
+      ],
+      [
+       -134.95,
+       61.88
+      ],
+      [
+       -135.7,
+       62.06
+      ],
+      [
+       -136.3,
+       62.09
+      ],
+      [
        -136.35,
        62.27
       ],
       [
        -137.387,
        62.775
+      ],
+      [
+       -139.59,
+       63.18
+      ],
+      [
+       -139.73,
+       63.79
       ],
       [
        -139.432,
@@ -2905,12 +3197,8 @@
     "route-lakes": {
      "line": [
       [
-       -135.02,
-       59.77
-      ],
-      [
-       -134.861,
-       59.9701
+       -134.983,
+       59.85
       ],
       [
        -134.7,
@@ -2954,16 +3242,28 @@
        61.17
       ],
       [
-       -135.4799,
-       61.4459
+       -135.051,
+       61.3701
       ],
       [
-       -135.7647,
-       61.7212
+       -134.9,
+       61.57
       ],
       [
-       -136.0547,
-       61.9959
+       -134.95,
+       61.88
+      ],
+      [
+       -135.3239,
+       61.9705
+      ],
+      [
+       -135.7,
+       62.06
+      ],
+      [
+       -136.3,
+       62.09
       ],
       [
        -136.35,
@@ -2978,24 +3278,28 @@
        62.775
       ],
       [
-       -137.687,
-       62.984
+       -137.932,
+       62.8795
       ],
       [
-       -137.9913,
-       63.1923
+       -138.4809,
+       62.9818
       ],
       [
-       -138.3,
-       63.4
+       -139.0335,
+       63.082
       ],
       [
-       -138.6715,
-       63.6213
+       -139.59,
+       63.18
       ],
       [
-       -139.0488,
-       63.8417
+       -139.6593,
+       63.485
+      ],
+      [
+       -139.73,
+       63.79
       ],
       [
        -139.432,
@@ -3015,7 +3319,7 @@
    "id": "dawson",
    "title": "Dawson City boom",
    "time": "Summer 1898",
-   "narrative": "Dawson, 500 people in 1896, held roughly 17,000 by summer 1898, the largest town in the north-west. Prices were extreme and wages fell as more men arrived; many found nothing left to claim. Mounted Police kept order. Life brought saloons, theatres and later bathtubs, pianos and billiard tables. Jack London left for gold but earned more working for others. The rush peaked between summer 1897 and summer 1898.",
+   "narrative": "Dawson, 500 people in 1896, held roughly 17,000 by summer 1898, the largest of the rush's boom towns. Prices were high, casual wages were depressed by the number of men, and the best creeks had already been claimed. Mounted Police kept order. The rich spent lavishly in saloons, dance halls and opera houses, and through 1898 the town gained zinc bathtubs, pianos and billiard tables. Jack London left for gold but earned more working for others. The rush peaked between summer 1897 and summer 1898.",
    "date": {
     "year": 1898,
     "month": 7,
@@ -3062,7 +3366,7 @@
    "id": "end",
    "title": "The rush ebbs",
    "time": "1899",
-   "narrative": "From the summer of 1898 disappointed arrivals went home. Casual wages fell to about 100 dollars a month by 1899. The Spanish-American War took the Klondike out of the headlines, and 'go to the Klondike' became an insult. By 1899 the telegraph linked Skagway and Dawson, and the White Pass and Yukon Route railway, begun in 1898, reached the Yukon in 1900 and made the Chilkoot obsolete. Dawson turned into a sober town.",
+   "narrative": "From the summer of 1898 many arrivals who could not make a living went home. Casual wages fell to about 100 dollars a month by 1899. In spring 1898 the Spanish-American War took the Klondike out of the headlines, and 'go to the Klondike' became a phrase of disgust. By 1899 the telegraph linked Skagway and Dawson, and the White Pass and Yukon Route railway, begun in 1898, was completed in 1900 and made the Chilkoot trail obsolete, but the rush faltered all the same. Dawson turned into a sober town, and in 1899 a flood of prospectors left for new goldfields at Nome, in Alaska, ending the Klondike rush.",
    "positions": {
     "boats": {
      "state": "hidden"

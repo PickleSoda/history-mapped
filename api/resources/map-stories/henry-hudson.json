@@ -26,9 +26,9 @@
   ],
   "zoom": 2.4
  },
- "intro": "Henry Hudson, an English navigator, spent five years looking for a short way to Asia. In 1607 and 1608 he tried to sail over the top of\n        the world and round northern Russia for English merchants, and was stopped by ice off Spitsbergen and Novaya Zemlya. In 1609, hired by the\n        Dutch East India Company, he turned his ship west instead, explored the American coast and ascended the river that now bears his name, laying the\n        base of Dutch New Netherland. In 1610 he sailed again for English backers, passed through Hudson Strait and into the huge bay beyond, and wintered\n        at its southern end. In June 1611 his crew cast him, his son and seven others adrift, and nothing more is known for certain.",
- "outcome": "No passage was found, but Hudson opened Spitsbergen's waters, the Hudson valley and Hudson Bay to European trade and claims, and he\n        vanished in the bay in 1611.",
- "uncertainty": "Every sea and river track is a reconstruction through the capes, fjords and landfalls the sources name, joined by plausible sea lanes:\n        the Greenland landfall of 1607, the Novaya Zemlya turning point of 1608, the Atlantic crossings, the river course and the Hudson Strait and Bay legs.\n        The wintering place and the mutiny spot in James Bay are placed only roughly, and the highlighted river area is a conjectural hull. Hudson's farthest north in\n        1607 is disputed (80 23 by his count, perhaps 79 23). The mutiny rests on Pricket's account, which scholars doubt, and the fate of the boat is unknown;\n        Inuit tradition and a carved stone found in Ontario remain unproved. Hudson's supposed discovery of Jan Mayen is not shown, since it lacks proof.",
+ "intro": "Henry Hudson, an English navigator, made four voyages between 1607 and 1611 looking for a short way to Asia. In 1607 and 1608 he tried\n        to sail over the top of the world and round northern Russia for English merchants, and was stopped by ice off Spitsbergen and Novaya Zemlya. In 1609,\n        hired by the Dutch East India Company, he turned his ship west instead, explored the American coast and ascended the river that now bears his name,\n        laying the foundation for Dutch colonization of the region. In 1610 he sailed again for English backers, passed through Hudson Strait and into the\n        immense bay beyond, and wintered on the shore of James Bay at its southern end. In June 1611 most of his crew mutinied and cast him, his son and\n        several others adrift, and what then happened to them is unknown.",
+ "outcome": "No passage was found. The 1609 voyage established Dutch claims to the Hudson valley and its fur trade, the bay Hudson was the first\n        European to see later let the Hudson's Bay Company exploit a fur trade along its shores for more than two centuries, and Hudson himself vanished there in 1611.",
+ "uncertainty": "Every sea and river track is a reconstruction through the capes, fjords and landfalls named for each voyage, joined by plausible sea\n        lanes: the Greenland landfall of 1607, the Novaya Zemlya turning point of 1608, the Atlantic crossings, the LaHave anchorage, the river course,\n        the 1610 departure from the Thames and the Hudson Strait and Bay legs. The wintering place in James Bay, the spot where the shallop was set adrift\n        and the outline of the river reached in 1609 are conjectural. The 1609 landfalls are also given as Newfoundland first and Cape Cod second, with no\n        stop near LaHave. On 13 July 1607 Hudson and his crew reckoned they were at 80 degrees 23 minutes\n        north, but 79 degrees 23 minutes is more likely; on 16 July they reached Hakluyt's Headland at 79 degrees 49 minutes. The mutiny rests largely on\n        Pricket's account, whose reliability some historians question. The number cast adrift is given differently: Hudson, his teenage son John and\n        seven crewmen in Pricket's narrative, but also Hudson, his son and six others, or Hudson and seven others. The fate of the shallop is unknown;\n        Inuit testimonies, a stone near Deep River, Ontario, carved with Hudson's initials and 1612, and Nicolas\n        de Vignau's 1612 claim of English wreckage in James Bay are all unconfirmed. Hudson's supposed discovery of Jan Mayen is doubtful: he made no\n        mention of it in his journal, and there is no cartographical proof.",
  "legend": [
   {
    "swatch": "#1d4ed8",
@@ -174,8 +174,8 @@
    ],
    "active": false,
    "entity": {
-    "name": "New Amsterdam",
-    "wikidata": "Q223308"
+    "name": "Manhattan",
+    "wikidata": "Q11988039"
    }
   },
   {
@@ -271,20 +271,28 @@
      51.461
     ],
     [
-     1.5,
+     0.75,
+     51.49
+    ],
+    [
+     1.1,
+     51.53
+    ],
+    [
+     1.7,
      51.8
     ],
     [
-     1.3819,
-     52.6002
+     2.2,
+     52.6
     ],
     [
-     1.2594,
-     53.4003
+     1.8151,
+     53.4013
     ],
     [
-     1.1322,
-     54.2002
+     1.4154,
+     54.2013
     ],
     [
      1.0,
@@ -571,36 +579,44 @@
      58.0
     ],
     [
-     1.0809,
-     57.1716
+     1.1926,
+     57.2293
     ],
     [
-     1.1582,
-     56.3431
+     1.3774,
+     56.4584
     ],
     [
-     1.2323,
-     55.5145
+     1.5548,
+     55.6872
     ],
     [
-     1.3033,
-     54.686
+     1.7253,
+     54.9157
     ],
     [
-     1.3714,
-     53.8573
+     1.8894,
+     54.144
     ],
     [
-     1.437,
-     53.0287
+     2.0475,
+     53.3721
     ],
     [
-     1.5,
-     52.2
+     2.2,
+     52.6
     ],
     [
-     0.9243,
-     51.8319
+     1.7,
+     51.8
+    ],
+    [
+     1.1,
+     51.53
+    ],
+    [
+     0.75,
+     51.49
     ],
     [
      0.358,
@@ -621,40 +637,48 @@
      51.442
     ],
     [
-     1.0801,
-     51.7232
+     0.75,
+     51.49
     ],
     [
-     1.8,
-     52.0
+     1.1,
+     51.53
     ],
     [
-     1.9283,
-     52.8756
+     1.7,
+     51.8
     ],
     [
-     2.0619,
-     53.751
+     2.2,
+     52.6
     ],
     [
-     2.2012,
-     54.6263
+     2.2866,
+     53.4003
     ],
     [
-     2.3466,
-     55.5015
+     2.3764,
+     54.2005
     ],
     [
-     2.4986,
-     56.3764
+     2.4699,
+     55.0006
     ],
     [
-     2.6578,
-     57.2512
+     2.5671,
+     55.8006
     ],
     [
-     2.8247,
-     58.1257
+     2.6684,
+     56.6006
+    ],
+    [
+     2.7741,
+     57.4005
+    ],
+    [
+     2.8845,
+     58.2003
     ],
     [
      3.0,
@@ -905,40 +929,48 @@
      59.0
     ],
     [
-     2.8247,
-     58.1257
+     2.8845,
+     58.2003
     ],
     [
-     2.6578,
-     57.2512
+     2.7741,
+     57.4005
     ],
     [
-     2.4986,
-     56.3764
+     2.6684,
+     56.6006
     ],
     [
-     2.3466,
-     55.5015
+     2.5671,
+     55.8006
     ],
     [
-     2.2012,
-     54.6263
+     2.4699,
+     55.0006
     ],
     [
-     2.0619,
-     53.751
+     2.3764,
+     54.2005
     ],
     [
-     1.9283,
-     52.8756
+     2.2866,
+     53.4003
     ],
     [
-     1.8,
-     52.0
+     2.2,
+     52.6
     ],
     [
-     1.0801,
-     51.7232
+     1.7,
+     51.8
+    ],
+    [
+     1.1,
+     51.53
+    ],
+    [
+     0.75,
+     51.49
     ],
     [
      0.369,
@@ -1047,28 +1079,32 @@
      68.0
     ],
     [
-     13.5788,
-     68.5969
+     13.2166,
+     68.6046
     ],
     [
-     15.2426,
-     69.1782
+     14.5,
+     69.2
     ],
     [
-     16.9963,
-     69.7426
+     15.719,
+     69.7294
     ],
     [
-     18.8445,
-     70.2886
+     17.0,
+     70.25
     ],
     [
-     20.7918,
-     70.8146
+     18.7196,
+     70.6084
     ],
     [
-     22.8424,
-     71.319
+     20.5,
+     70.95
+    ],
+    [
+     22.7005,
+     71.3884
     ],
     [
      25.0,
@@ -1111,104 +1147,108 @@
      70.5
     ],
     [
-     10.1125,
-     69.9131
+     10.3046,
+     69.8754
     ],
     [
-     8.3295,
-     69.3072
+     8.7083,
+     69.2355
     ],
     [
-     6.645,
-     68.684
+     7.2043,
+     68.5818
     ],
     [
-     5.0529,
-     68.045
+     5.7861,
+     67.9154
     ],
     [
-     3.5475,
-     67.3914
+     4.4476,
+     67.2374
     ],
     [
-     2.1232,
-     66.7245
+     3.1831,
+     66.5489
     ],
     [
-     0.7745,
-     66.0455
+     1.9872,
+     65.8508
     ],
     [
-     -0.5034,
-     65.3553
+     0.855,
+     65.1438
     ],
     [
-     -1.7156,
-     64.6549
+     -0.2181,
+     64.4288
     ],
     [
-     -2.8663,
-     63.945
+     -1.2364,
+     63.7063
     ],
     [
-     -3.9598,
-     63.2265
+     -2.2038,
+     62.977
     ],
     [
-     -5.0,
-     62.5
+     -3.1239,
+     62.2414
     ],
     [
-     -6.6879,
-     62.1463
+     -4.0,
+     61.5
     ],
     [
-     -8.3357,
-     61.7726
+     -5.7169,
+     61.2285
     ],
     [
-     -9.9429,
-     61.3796
+     -7.4033,
+     60.9357
     ],
     [
-     -11.5093,
-     60.9681
+     -9.0579,
+     60.6222
     ],
     [
-     -13.0349,
-     60.5389
+     -10.6797,
+     60.2887
     ],
     [
-     -14.5197,
-     60.0928
+     -12.2677,
+     59.9358
     ],
     [
-     -15.9642,
-     59.6305
+     -13.8215,
+     59.5643
     ],
     [
-     -17.3688,
-     59.1527
+     -15.3405,
+     59.1747
     ],
     [
-     -18.7341,
-     58.6602
+     -16.8246,
+     58.7679
     ],
     [
-     -20.0609,
-     58.1537
+     -18.2736,
+     58.3443
     ],
     [
-     -21.3499,
-     57.6338
+     -19.6876,
+     57.9049
     ],
     [
-     -22.6022,
-     57.1011
+     -21.0669,
+     57.4501
     ],
     [
-     -23.8185,
-     56.5563
+     -22.4117,
+     56.9806
+    ],
+    [
+     -23.7226,
+     56.497
     ],
     [
      -25.0,
@@ -1343,24 +1383,28 @@
      44.0
     ],
     [
-     -63.5,
-     44.0
+     -64.25,
+     44.2
     ],
     [
-     -64.4236,
-     43.6143
+     -64.25,
+     44.2
     ],
     [
-     -65.3352,
-     43.2212
+     -64.8807,
+     43.6517
     ],
     [
-     -66.2351,
-     42.8211
+     -65.5,
+     43.1
     ],
     [
-     -67.1233,
-     42.4139
+     -66.3431,
+     42.7394
+    ],
+    [
+     -67.1764,
+     42.3727
     ],
     [
      -68.0,
@@ -1431,20 +1475,36 @@
      38.8
     ],
     [
-     -74.2789,
-     39.6255
+     -74.1,
+     39.3
+    ],
+    [
+     -73.85,
+     39.85
     ],
     [
      -73.95,
-     40.45
+     40.47
+    ],
+    [
+     -74.03,
+     40.53
+    ],
+    [
+     -74.03,
+     40.53
+    ],
+    [
+     -74.04,
+     40.61
     ],
     [
      -74.04,
      40.68
     ],
     [
-     -74.04,
-     40.68
+     -74.02,
+     40.75
     ],
     [
      -73.95,
@@ -1475,60 +1535,88 @@
      42.39
     ],
     [
-     -73.8671,
-     41.52
+     -73.86,
+     42.22
+    ],
+    [
+     -73.94,
+     41.7
+    ],
+    [
+     -73.99,
+     41.31
+    ],
+    [
+     -73.88,
+     41.07
     ],
     [
      -73.95,
-     40.65
+     40.85
     ],
     [
-     -73.9,
-     40.45
+     -74.02,
+     40.75
     ],
     [
-     -72.7541,
-     40.5593
+     -74.04,
+     40.68
     ],
     [
-     -71.6046,
-     40.6572
+     -74.04,
+     40.61
     ],
     [
-     -70.452,
-     40.7437
+     -74.03,
+     40.53
     ],
     [
-     -69.2966,
-     40.8187
+     -73.95,
+     40.47
     ],
     [
-     -68.1387,
-     40.8822
+     -72.7997,
+     40.5781
     ],
     [
-     -66.9789,
-     40.934
+     -71.6459,
+     40.6747
     ],
     [
-     -65.8174,
-     40.9743
+     -70.4889,
+     40.7599
     ],
     [
-     -64.6547,
-     41.0028
+     -69.3291,
+     40.8334
     ],
     [
-     -63.4912,
-     41.0197
+     -68.167,
+     40.8953
     ],
     [
-     -62.3273,
-     41.0248
+     -67.0029,
+     40.9456
     ],
     [
-     -61.1634,
-     41.0183
+     -65.8373,
+     40.9841
+    ],
+    [
+     -64.6705,
+     41.0108
+    ],
+    [
+     -63.5029,
+     41.0258
+    ],
+    [
+     -62.335,
+     41.029
+    ],
+    [
+     -61.1673,
+     41.0204
     ],
     [
      -60.0,
@@ -1667,56 +1755,64 @@
      49.0
     ],
     [
-     -18.6945,
-     49.1718
+     -18.6873,
+     49.1387
     ],
     [
-     -17.3804,
-     49.3288
+     -17.3676,
+     49.2625
     ],
     [
-     -16.0582,
-     49.4708
+     -16.0417,
+     49.3711
     ],
     [
-     -14.7287,
-     49.5977
+     -14.7103,
+     49.4645
     ],
     [
-     -13.3928,
-     49.7092
+     -13.3743,
+     49.5426
     ],
     [
-     -12.0511,
-     49.8053
+     -12.0344,
+     49.6053
     ],
     [
-     -10.7045,
-     49.8859
+     -10.6915,
+     49.6524
     ],
     [
-     -9.3539,
-     49.9508
+     -9.3464,
+     49.684
     ],
     [
      -8.0,
-     50.0
+     49.7
     ],
     [
-     -6.8797,
-     50.0788
+     -7.0686,
+     49.7575
     ],
     [
-     -5.7559,
-     50.1467
+     -6.1352,
+     49.8075
     ],
     [
-     -4.6292,
-     50.2038
+     -5.2,
+     49.85
     ],
     [
-     -3.5,
-     50.25
+     -4.4125,
+     50.0027
+    ],
+    [
+     -3.62,
+     50.15
+    ],
+    [
+     -3.54,
+     50.3
     ]
    ],
    "active": false,
@@ -1733,28 +1829,32 @@
      51.442
     ],
     [
-     1.0801,
-     51.7232
+     0.75,
+     51.49
     ],
     [
-     1.8,
-     52.0
+     1.1,
+     51.53
     ],
     [
-     1.6519,
-     52.8004
+     1.7,
+     51.8
     ],
     [
-     1.4983,
-     53.6006
+     2.2,
+     52.6
     ],
     [
-     1.3387,
-     54.4006
+     1.9182,
+     53.4511
     ],
     [
-     1.1727,
-     55.2004
+     1.6248,
+     54.3015
+    ],
+    [
+     1.319,
+     55.1511
     ],
     [
      1.0,
@@ -1945,48 +2045,60 @@
      60.9
     ],
     [
-     -64.9711,
-     61.2164
+     -64.9941,
+     61.0333
     ],
     [
-     -66.4713,
-     61.5166
+     -66.5,
+     61.15
+    ],
+    [
+     -67.2422,
+     61.4771
     ],
     [
      -68.0,
      61.8
     ],
     [
-     -69.3244,
-     61.9129
+     -69.3141,
+     62.0294
     ],
     [
-     -70.6581,
-     62.0129
+     -70.6477,
+     62.2462
     ],
     [
      -72.0,
-     62.1
+     62.45
     ],
     [
-     -73.4457,
-     62.1477
+     -73.1393,
+     62.7297
     ],
     [
-     -74.8952,
-     62.1803
+     -74.3,
+     63.0
     ],
     [
-     -76.3471,
-     62.1978
+     -75.4019,
+     62.9543
     ],
     [
-     -77.8,
-     62.2
+     -76.5,
+     62.9
     ],
     [
-     -78.4069,
-     61.8513
+     -77.6,
+     62.85
+    ],
+    [
+     -78.2085,
+     62.4263
+    ],
+    [
+     -78.8,
+     62.0
     ],
     [
      -79.0,
@@ -2081,92 +2193,108 @@
      58.0
     ],
     [
-     -80.1324,
-     58.7023
+     -80.1536,
+     58.8766
     ],
     [
-     -79.7497,
-     59.4036
+     -79.7893,
+     59.7521
     ],
     [
-     -79.3509,
-     60.1037
+     -79.4053,
+     60.6266
     ],
     [
-     -78.9347,
-     60.8025
-    ],
-    [
-     -78.5,
+     -79.0,
      61.5
     ],
     [
-     -77.0165,
-     61.683
-    ],
-    [
-     -75.516,
-     61.8498
-    ],
-    [
-     -74.0,
+     -78.8,
      62.0
     ],
     [
-     -72.4934,
-     61.9745
+     -78.2085,
+     62.4263
     ],
     [
-     -70.9902,
-     61.9326
+     -77.6,
+     62.85
     ],
     [
-     -69.4919,
-     61.8744
+     -76.5,
+     62.9
+    ],
+    [
+     -75.4019,
+     62.9543
+    ],
+    [
+     -74.3,
+     63.0
+    ],
+    [
+     -73.1393,
+     62.7297
+    ],
+    [
+     -72.0,
+     62.45
+    ],
+    [
+     -70.6477,
+     62.2462
+    ],
+    [
+     -69.3141,
+     62.0294
     ],
     [
      -68.0,
      61.8
     ],
     [
-     -66.4539,
-     61.5002
+     -67.2422,
+     61.4771
     ],
     [
-     -64.9382,
-     61.1832
+     -66.5,
+     61.15
     ],
     [
-     -63.4534,
-     60.8496
+     -64.9941,
+     61.0333
     ],
     [
-     -62.0,
-     60.5
+     -63.5,
+     60.9
     ],
     [
-     -60.2915,
-     60.5659
+     -61.8019,
+     60.9245
     ],
     [
-     -58.5773,
-     60.6099
+     -60.1023,
+     60.9277
     ],
     [
-     -56.8595,
-     60.6319
+     -58.4035,
+     60.9094
     ],
     [
-     -55.1405,
-     60.6319
+     -56.7078,
+     60.8698
     ],
     [
-     -53.4227,
-     60.6099
+     -55.0174,
+     60.8089
     ],
     [
-     -51.7085,
-     60.5659
+     -53.3346,
+     60.7268
+    ],
+    [
+     -51.6614,
+     60.6238
     ],
     [
      -50.0,
@@ -2345,7 +2473,7 @@
    "id": "hopewell-1607",
    "title": "Over the top of the world",
    "time": "May 1607",
-   "narrative": "The Muscovy Company hired Hudson to look for a northerly way to the Pacific coast of Asia, in the belief that the summer sun would melt the ice of the high north. On 1 May 1607 he sailed in the 80-ton Hopewell with ten men and a boy. By 13 May the ship was off the east coast of Greenland, and he coasted north to about 73 degrees, naming a round-topped peak the Mount of God's Mercy and the land behind it Hold with Hope. The English and the Dutch were then contending for the northern routes, and this was the first of Hudson's four tries.",
+   "narrative": "The Muscovy Company hired Hudson to look for a northerly way to the Pacific coast of Asia, in the belief that the summer sun would melt the ice of the high north. On 1 May 1607 he sailed in the 80-ton Hopewell with ten men and a boy. By 13 May the ship was off the east coast of Greenland, and he coasted north until 22 May, naming a very high mount like a round castle the Mount of God's Mercy and land at 73 degrees north Hold with Hope. The English and the Dutch were then contending for control of the north-west routes, and this was the first of Hudson's four tries.",
    "positions": {
     "hope": {
      "at": [
@@ -2364,8 +2492,20 @@
        51.461
       ],
       [
-       1.5,
+       0.75,
+       51.49
+      ],
+      [
+       1.1,
+       51.53
+      ],
+      [
+       1.7,
        51.8
+      ],
+      [
+       2.2,
+       52.6
       ],
       [
        1.0,
@@ -2443,48 +2583,56 @@
        51.461
       ],
       [
-       0.7368,
-       51.5752
+       0.75,
+       51.49
       ],
       [
-       1.1174,
-       51.6882
+       1.1,
+       51.53
       ],
       [
-       1.5,
+       1.3991,
+       51.6654
+      ],
+      [
+       1.7,
        51.8
       ],
       [
-       1.448,
-       52.1557
+       1.8647,
+       52.0669
       ],
       [
-       1.3952,
-       52.5113
+       2.0313,
+       52.3336
       ],
       [
-       1.3416,
-       52.8669
+       2.2,
+       52.6
       ],
       [
-       1.287,
-       53.2225
+       2.0368,
+       52.9436
       ],
       [
-       1.2316,
-       53.578
+       1.871,
+       53.2869
       ],
       [
-       1.1752,
-       53.9336
+       1.7025,
+       53.63
       ],
       [
-       1.1178,
-       54.2891
+       1.5312,
+       53.9729
       ],
       [
-       1.0594,
-       54.6446
+       1.3571,
+       54.3155
+      ],
+      [
+       1.18,
+       54.6579
       ],
       [
        1.0,
@@ -2736,8 +2884,8 @@
   {
    "id": "spitsbergen-1607",
    "title": "Spitsbergen and the ice wall",
-   "time": "July to September 1607",
-   "narrative": "Turning east, Hudson raised Spitsbergen on 27 May and spent the summer working its western fjords, among them what he called Whales Bay. By his own reckoning he reached 80 degrees 23 minutes north on 13 July, though later scholars think 79 degrees 23 minutes more likely. On 16 July he stood off Hakluyt's Headland, believed the land ran on north, and met pack ice along its north coast. He turned back and was at Tilbury Hope on the Thames on 15 September. His whale reports are often said to have started the northern whale fishery, a claim others dispute.",
+   "time": "Late May to September 1607",
+   "narrative": "Turning east, Hudson sighted Spitsbergen on 27 May, near the mouth of the bay he later named the Great Indraught, today's Isfjorden. On 13 July he and his crew reckoned they had reached 80 degrees 23 minutes north, though 79 degrees 23 minutes is more likely, and the next day they entered what he named Whales Bay. On 16 July they reached Hakluyt's Headland, at 79 degrees 49 minutes, thought the land ran on north when it really trended east, and met pack ice along its north coast. He turned back and was at Tilbury Hope on the Thames on 15 September. Many authors credit his whale reports with sending several nations whaling to the islands, a contentious claim: others point to Jonas Poole's reports of 1610 as what led to English whaling.",
    "positions": {
     "hope": {
      "at": [
@@ -2792,8 +2940,20 @@
        58.0
       ],
       [
-       1.5,
-       52.2
+       2.2,
+       52.6
+      ],
+      [
+       1.7,
+       51.8
+      ],
+      [
+       1.1,
+       51.53
+      ],
+      [
+       0.75,
+       51.49
       ],
       [
        0.358,
@@ -2809,13 +2969,13 @@
       9.5,
       79.8
      ],
-     "text": "Furthest north, about 79-80 N",
+     "text": "Hakluyt's Headland, 79 49 N",
      "kind": "event"
     }
    ],
    "date": {
     "year": 1607,
-    "month": 7,
+    "month": 5,
     "end": {
      "year": 1607,
      "month": 9
@@ -2823,10 +2983,10 @@
    },
    "camera": {
     "center": [
-     4.0,
-     65.0
+     5.0,
+     66.5
     ],
-    "zoom": 2.6
+    "zoom": 2.2
    },
    "entities": [
     {
@@ -2838,7 +2998,7 @@
     {
      "name": "Jonas Poole",
      "wikidata": "Q539447",
-     "role": "later whaling pioneer"
+     "role": "his 1610 reports credited by others"
     },
     {
      "name": "Kingdom of England",
@@ -2854,48 +3014,56 @@
        51.461
       ],
       [
-       0.7368,
-       51.5752
+       0.75,
+       51.49
       ],
       [
-       1.1174,
-       51.6882
+       1.1,
+       51.53
       ],
       [
-       1.5,
+       1.3991,
+       51.6654
+      ],
+      [
+       1.7,
        51.8
       ],
       [
-       1.448,
-       52.1557
+       1.8647,
+       52.0669
       ],
       [
-       1.3952,
-       52.5113
+       2.0313,
+       52.3336
       ],
       [
-       1.3416,
-       52.8669
+       2.2,
+       52.6
       ],
       [
-       1.287,
-       53.2225
+       2.0368,
+       52.9436
       ],
       [
-       1.2316,
-       53.578
+       1.871,
+       53.2869
       ],
       [
-       1.1752,
-       53.9336
+       1.7025,
+       53.63
       ],
       [
-       1.1178,
-       54.2891
+       1.5312,
+       53.9729
       ],
       [
-       1.0594,
-       54.6446
+       1.3571,
+       54.3155
+      ],
+      [
+       1.18,
+       54.6579
       ],
       [
        1.0,
@@ -3522,80 +3690,92 @@
        58.0
       ],
       [
-       1.0338,
-       57.6589
+       1.0853,
+       57.6629
       ],
       [
-       1.0669,
-       57.3178
+       1.169,
+       57.3257
       ],
       [
-       1.0994,
-       56.9766
+       1.2512,
+       56.9884
       ],
       [
-       1.1313,
-       56.6355
+       1.3319,
+       56.6511
       ],
       [
-       1.1627,
-       56.2943
+       1.4112,
+       56.3138
       ],
       [
-       1.1935,
-       55.9532
+       1.4891,
+       55.9764
       ],
       [
-       1.2237,
-       55.612
+       1.5656,
+       55.639
       ],
       [
-       1.2535,
-       55.2708
+       1.6409,
+       55.3015
       ],
       [
-       1.2827,
-       54.9297
+       1.7148,
+       54.9639
       ],
       [
-       1.3114,
-       54.5885
+       1.7876,
+       54.6263
       ],
       [
-       1.3397,
-       54.2473
+       1.8591,
+       54.2887
       ],
       [
-       1.3675,
-       53.9061
+       1.9295,
+       53.9511
       ],
       [
-       1.3949,
-       53.5649
+       1.9987,
+       53.6133
       ],
       [
-       1.4218,
-       53.2237
+       2.0669,
+       53.2756
       ],
       [
-       1.4483,
-       52.8825
+       2.134,
+       52.9378
       ],
       [
-       1.4743,
-       52.5412
+       2.2,
+       52.6
       ],
       [
-       1.5,
-       52.2
+       2.0313,
+       52.3336
       ],
       [
-       1.1152,
-       51.9549
+       1.8647,
+       52.0669
       ],
       [
-       0.7345,
-       51.7086
+       1.7,
+       51.8
+      ],
+      [
+       1.3991,
+       51.6654
+      ],
+      [
+       1.1,
+       51.53
+      ],
+      [
+       0.75,
+       51.49
       ],
       [
        0.358,
@@ -3612,7 +3792,7 @@
    "id": "novaya-zemlya-1608",
    "title": "East round Russia, 1608",
    "time": "April to August 1608",
-   "narrative": "In 1608 the East India and Muscovy Companies sent Hudson out again in Hopewell, now to find a passage to the Indies east around northern Russia. He left London on 22 April and covered nearly 2,500 miles, reaching Novaya Zemlya well above the Arctic Circle in July. Even in summer the ice there was impenetrable, and he turned back, arriving at Gravesend on 26 August. Two tries from England had shown that the sea route over the pole did not open, which left the idea of a passage through North America.",
+   "narrative": "In 1608 the East India and Muscovy Companies sent Hudson out again in Hopewell, now to find a passage to the Indies east around northern Russia. He left London on 22 April and covered nearly 2,500 miles, reaching Novaya Zemlya well above the Arctic Circle in July. Even in summer the ice there was impenetrable, and he turned back, arriving at Gravesend on 26 August.",
    "positions": {
     "hope": {
      "at": [
@@ -3631,8 +3811,20 @@
        51.442
       ],
       [
-       1.8,
-       52.0
+       0.75,
+       51.49
+      ],
+      [
+       1.1,
+       51.53
+      ],
+      [
+       1.7,
+       51.8
+      ],
+      [
+       2.2,
+       52.6
       ],
       [
        3.0,
@@ -3679,8 +3871,20 @@
        59.0
       ],
       [
-       1.8,
-       52.0
+       2.2,
+       52.6
+      ],
+      [
+       1.7,
+       51.8
+      ],
+      [
+       1.1,
+       51.53
+      ],
+      [
+       0.75,
+       51.49
       ],
       [
        0.369,
@@ -3734,92 +3938,100 @@
        51.442
       ],
       [
-       0.8421,
-       51.6299
+       0.75,
+       51.49
       ],
       [
-       1.3191,
-       51.8159
+       1.1,
+       51.53
       ],
       [
-       1.8,
-       52.0
+       1.3991,
+       51.6654
       ],
       [
-       1.8507,
-       52.3503
+       1.7,
+       51.8
       ],
       [
-       1.9022,
-       52.7005
+       1.8647,
+       52.0669
       ],
       [
-       1.9546,
-       53.0507
+       2.0313,
+       52.3336
       ],
       [
-       2.0078,
-       53.4009
+       2.2,
+       52.6
       ],
       [
-       2.0619,
-       53.751
+       2.2381,
+       52.9557
       ],
       [
-       2.1169,
-       54.1012
+       2.2768,
+       53.3113
       ],
       [
-       2.1729,
-       54.4513
+       2.3161,
+       53.667
       ],
       [
-       2.2298,
-       54.8014
+       2.3562,
+       54.0226
       ],
       [
-       2.2877,
-       55.1514
+       2.3969,
+       54.3783
       ],
       [
-       2.3466,
-       55.5015
+       2.4383,
+       54.7339
       ],
       [
-       2.4066,
-       55.8515
+       2.4805,
+       55.0895
       ],
       [
-       2.4677,
-       56.2014
+       2.5234,
+       55.4451
       ],
       [
-       2.5299,
-       56.5514
+       2.5671,
+       55.8006
       ],
       [
-       2.5932,
-       56.9013
+       2.6116,
+       56.1562
       ],
       [
-       2.6578,
-       57.2512
+       2.6569,
+       56.5117
       ],
       [
-       2.7236,
-       57.601
+       2.7031,
+       56.8673
       ],
       [
-       2.7907,
-       57.9508
+       2.7502,
+       57.2228
       ],
       [
-       2.8591,
-       58.3006
+       2.7982,
+       57.5782
       ],
       [
-       2.9288,
-       58.6503
+       2.8472,
+       57.9337
+      ],
+      [
+       2.8971,
+       58.2892
+      ],
+      [
+       2.948,
+       58.6446
       ],
       [
        3.0,
@@ -4402,92 +4614,100 @@
        59.0
       ],
       [
-       2.9288,
-       58.6503
+       2.948,
+       58.6446
       ],
       [
-       2.8591,
-       58.3006
+       2.8971,
+       58.2892
       ],
       [
-       2.7907,
-       57.9508
+       2.8472,
+       57.9337
       ],
       [
-       2.7236,
-       57.601
+       2.7982,
+       57.5782
       ],
       [
-       2.6578,
-       57.2512
+       2.7502,
+       57.2228
       ],
       [
-       2.5932,
-       56.9013
+       2.7031,
+       56.8673
       ],
       [
-       2.5299,
-       56.5514
+       2.6569,
+       56.5117
       ],
       [
-       2.4677,
-       56.2014
+       2.6116,
+       56.1562
       ],
       [
-       2.4066,
-       55.8515
+       2.5671,
+       55.8006
       ],
       [
-       2.3466,
-       55.5015
+       2.5234,
+       55.4451
       ],
       [
-       2.2877,
-       55.1514
+       2.4805,
+       55.0895
       ],
       [
-       2.2298,
-       54.8014
+       2.4383,
+       54.7339
       ],
       [
-       2.1729,
-       54.4513
+       2.3969,
+       54.3783
       ],
       [
-       2.1169,
-       54.1012
+       2.3562,
+       54.0226
       ],
       [
-       2.0619,
-       53.751
+       2.3161,
+       53.667
       ],
       [
-       2.0078,
-       53.4009
+       2.2768,
+       53.3113
       ],
       [
-       1.9546,
-       53.0507
+       2.2381,
+       52.9557
       ],
       [
-       1.9022,
-       52.7005
+       2.2,
+       52.6
       ],
       [
-       1.8507,
-       52.3503
+       2.0313,
+       52.3336
       ],
       [
-       1.8,
-       52.0
+       1.8647,
+       52.0669
       ],
       [
-       1.3191,
-       51.8159
+       1.7,
+       51.8
       ],
       [
-       0.8421,
-       51.6299
+       1.3991,
+       51.6654
+      ],
+      [
+       1.1,
+       51.53
+      ],
+      [
+       0.75,
+       51.49
       ],
       [
        0.369,
@@ -4507,7 +4727,7 @@
    "id": "amsterdam-1609",
    "title": "A Dutch commission",
    "time": "April to May 1609",
-   "narrative": "In 1609 the Dutch East India Company took Hudson on, to seek an eastern passage to Asia. While waiting in Amsterdam for orders and supplies he heard talk of a north-west way through America. He left on 4 April in the Halve Maen, the Half Moon, and sailed north round Norway. Somewhere east of the North Cape, in mid-May, ice blocked him as it had blocked every earlier ship, and he swung the ship about. Against his instructions he then chose to sail west and try for a passage through North America.",
+   "narrative": "In 1609 the Dutch East India Company took Hudson on, to seek an eastern passage to Asia. While waiting in Amsterdam for orders and supplies he heard talk of a north-west way through America. He left on 4 April in the Halve Maen, the Half Moon, and sailed north round Norway. Somewhere east of the North Cape, in mid-May, ice blocked him as it had blocked every earlier such voyage, and he turned the ship around. Acting outside his instructions, he then pointed her west to try for a passage through North America.",
    "positions": {
     "hope": {
      "state": "hidden"
@@ -4549,6 +4769,18 @@
        68.0
       ],
       [
+       14.5,
+       69.2
+      ],
+      [
+       17.0,
+       70.25
+      ],
+      [
+       20.5,
+       70.95
+      ],
+      [
        25.0,
        71.8
       ],
@@ -4563,10 +4795,10 @@
    "notes": [
     {
      "at": [
-      25.786,
-      71.17
+      28.0,
+      72.0
      ],
-     "text": "North Cape: ice, then about turn",
+     "text": "Ice east of the North Cape: turned back",
      "kind": "event"
     }
    ],
@@ -4801,68 +5033,72 @@
        68.0
       ],
       [
-       12.6401,
-       68.2476
+       12.4789,
+       68.2429
       ],
       [
-       13.2941,
-       68.4927
+       12.9681,
+       68.4844
       ],
       [
-       13.9624,
-       68.7351
+       13.4678,
+       68.7245
       ],
       [
-       14.6454,
-       68.9749
+       13.9783,
+       68.963
       ],
       [
-       15.3432,
-       69.2119
+       14.5,
+       69.2
       ],
       [
-       16.0564,
-       69.446
+       15.102,
+       69.4658
       ],
       [
-       16.7851,
-       69.6771
+       15.719,
+       69.7294
       ],
       [
-       17.5298,
-       69.9051
+       16.3515,
+       69.9909
       ],
       [
-       18.2908,
-       70.13
+       17.0,
+       70.25
       ],
       [
-       19.0683,
-       70.3515
+       17.8523,
+       70.4312
       ],
       [
-       19.8628,
-       70.5697
+       18.7196,
+       70.6084
       ],
       [
-       20.6744,
-       70.7843
+       19.6022,
+       70.7813
       ],
       [
-       21.5035,
-       70.9952
+       20.5,
+       70.95
       ],
       [
-       22.3504,
-       71.2024
+       21.3683,
+       71.1284
       ],
       [
-       23.2153,
-       71.4057
+       22.2525,
+       71.3028
       ],
       [
-       24.0984,
-       71.6049
+       23.1524,
+       71.4729
+      ],
+      [
+       24.0683,
+       71.6387
       ],
       [
        25.0,
@@ -4891,12 +5127,12 @@
    "id": "lahave-1609",
    "title": "Across the Atlantic to Nova Scotia",
    "time": "July 1609",
-   "narrative": "Sailing west, the Halve Maen reached the Grand Banks of Newfoundland on 2 July and in mid-July made landfall near LaHave in Nova Scotia. The people there, used to trading with the French, were ready to sell beaver pelts, but no trade seems to have followed. The ship lay about ten days while the crew replaced a broken mast and fished. On 25 July about a dozen men went ashore with muskets and small cannon, drove the people out of the village by the anchorage and took a boat and other property.",
+   "narrative": "Sailing west, the Halve Maen reached the Grand Banks of Newfoundland on 2 July and in mid-July made landfall near the LaHave area of what is now Nova Scotia. The Indigenous people there, used to trading with the French, were willing to trade beaver pelts, but apparently no trade took place. The ship lay about ten days while the crew replaced a broken mast and fished. On 25 July a dozen men went ashore with muskets and small cannon, assaulted the village near the anchorage, drove the people out and took their boat and other property, probably pelts and trade goods.",
    "positions": {
     "half": {
      "at": [
-      -63.5,
-      44.0
+      -64.25,
+      44.2
      ]
     }
    },
@@ -4914,8 +5150,8 @@
        70.5
       ],
       [
-       -5.0,
-       62.5
+       -4.0,
+       61.5
       ],
       [
        -25.0,
@@ -4928,6 +5164,10 @@
       [
        -63.5,
        44.0
+      ],
+      [
+       -64.25,
+       44.2
       ]
      ],
      "conjectural": true
@@ -4946,9 +5186,9 @@
    },
    "entities": [
     {
-     "name": "Nova Scotia",
-     "wikidata": "Q1952",
-     "role": "landfall"
+     "name": "LaHave",
+     "wikidata": "Q3209812",
+     "role": "landfall area"
     },
     {
      "name": "Dutch East India Company",
@@ -5156,68 +5396,72 @@
        68.0
       ],
       [
-       12.6401,
-       68.2476
+       12.4789,
+       68.2429
       ],
       [
-       13.2941,
-       68.4927
+       12.9681,
+       68.4844
       ],
       [
-       13.9624,
-       68.7351
+       13.4678,
+       68.7245
       ],
       [
-       14.6454,
-       68.9749
+       13.9783,
+       68.963
       ],
       [
-       15.3432,
-       69.2119
+       14.5,
+       69.2
       ],
       [
-       16.0564,
-       69.446
+       15.102,
+       69.4658
       ],
       [
-       16.7851,
-       69.6771
+       15.719,
+       69.7294
       ],
       [
-       17.5298,
-       69.9051
+       16.3515,
+       69.9909
       ],
       [
-       18.2908,
-       70.13
+       17.0,
+       70.25
       ],
       [
-       19.0683,
-       70.3515
+       17.8523,
+       70.4312
       ],
       [
-       19.8628,
-       70.5697
+       18.7196,
+       70.6084
       ],
       [
-       20.6744,
-       70.7843
+       19.6022,
+       70.7813
       ],
       [
-       21.5035,
-       70.9952
+       20.5,
+       70.95
       ],
       [
-       22.3504,
-       71.2024
+       21.3683,
+       71.1284
       ],
       [
-       23.2153,
-       71.4057
+       22.2525,
+       71.3028
       ],
       [
-       24.0984,
-       71.6049
+       23.1524,
+       71.4729
+      ],
+      [
+       24.0683,
+       71.6387
       ],
       [
        25.0,
@@ -5296,252 +5540,260 @@
        70.5
       ],
       [
-       11.2059,
-       70.2595
+       11.2765,
+       70.24
       ],
       [
-       10.4303,
-       70.0157
+       10.5711,
+       69.9772
       ],
       [
-       9.6728,
-       69.7685
+       9.8834,
+       69.7117
       ],
       [
-       8.9329,
-       69.5182
+       9.2128,
+       69.4435
       ],
       [
-       8.2103,
-       69.2648
+       8.5588,
+       69.1729
       ],
       [
-       7.5044,
-       69.0084
+       7.9209,
+       68.8998
       ],
       [
-       6.8148,
-       68.7492
+       7.2986,
+       68.6244
       ],
       [
-       6.1413,
-       68.4873
+       6.6915,
+       68.3467
       ],
       [
-       5.4832,
-       68.2227
+       6.0991,
+       68.0669
       ],
       [
-       4.8402,
-       67.9556
+       5.521,
+       67.785
       ],
       [
-       4.212,
-       67.6861
+       4.9566,
+       67.5012
       ],
       [
-       3.598,
-       67.4141
+       4.4057,
+       67.2154
       ],
       [
-       2.998,
-       67.1399
+       3.8677,
+       66.9277
       ],
       [
-       2.4115,
-       66.8635
+       3.3423,
+       66.6383
       ],
       [
-       1.8381,
-       66.585
+       2.8291,
+       66.3472
       ],
       [
-       1.2775,
-       66.3044
+       2.3276,
+       66.0544
       ],
       [
-       0.7293,
-       66.0219
+       1.8376,
+       65.76
       ],
       [
-       0.1932,
-       65.7374
+       1.3587,
+       65.4641
       ],
       [
-       -0.3312,
-       65.4511
+       0.8906,
+       65.1668
       ],
       [
-       -0.8442,
-       65.1631
+       0.4328,
+       64.8679
       ],
       [
-       -1.3462,
-       64.8733
+       -0.0148,
+       64.5678
       ],
       [
-       -1.8374,
-       64.5819
+       -0.4527,
+       64.2663
       ],
       [
-       -2.3182,
-       64.2888
+       -0.8811,
+       63.9635
       ],
       [
-       -2.7888,
-       63.9943
+       -1.3003,
+       63.6594
       ],
       [
-       -3.2496,
-       63.6982
+       -1.7107,
+       63.3542
       ],
       [
-       -3.7009,
-       63.4007
+       -2.1123,
+       63.0478
       ],
       [
-       -4.1429,
-       63.1018
+       -2.5056,
+       62.7404
       ],
       [
-       -4.5758,
-       62.8016
+       -2.8908,
+       62.4318
       ],
       [
-       -5.0,
-       62.5
+       -3.2681,
+       62.1222
       ],
       [
-       -5.6998,
-       62.3568
+       -3.6378,
+       61.8116
       ],
       [
-       -6.3929,
-       62.2102
+       -4.0,
+       61.5
       ],
       [
-       -7.0792,
-       62.0602
+       -4.7106,
+       61.3908
       ],
       [
-       -7.7587,
-       61.9067
+       -5.4161,
+       61.278
       ],
       [
-       -8.4313,
-       61.75
+       -6.1165,
+       61.1615
       ],
       [
-       -9.0971,
-       61.59
+       -6.8117,
+       61.0414
       ],
       [
-       -9.7559,
-       61.4268
+       -7.5016,
+       60.9178
       ],
       [
-       -10.4079,
-       61.2604
+       -8.186,
+       60.7907
       ],
       [
-       -11.0529,
-       61.091
+       -8.865,
+       60.6601
       ],
       [
-       -11.6909,
-       60.9185
+       -9.5384,
+       60.5262
       ],
       [
-       -12.322,
-       60.743
+       -10.2062,
+       60.3888
       ],
       [
-       -12.9463,
-       60.5646
+       -10.8683,
+       60.2482
       ],
       [
-       -13.5636,
-       60.3833
+       -11.5247,
+       60.1042
       ],
       [
-       -14.174,
-       60.1992
+       -12.1753,
+       59.9571
       ],
       [
-       -14.7775,
-       60.0123
+       -12.8201,
+       59.8068
       ],
       [
-       -15.3743,
-       59.8227
+       -13.459,
+       59.6533
       ],
       [
-       -15.9642,
-       59.6305
+       -14.0921,
+       59.4968
       ],
       [
-       -16.5473,
-       59.4356
+       -14.7193,
+       59.3373
       ],
       [
-       -17.1238,
-       59.2381
+       -15.3405,
+       59.1747
       ],
       [
-       -17.6935,
-       59.0381
+       -15.9558,
+       59.0092
       ],
       [
-       -18.2566,
-       58.8357
+       -16.5652,
+       58.8409
       ],
       [
-       -18.8132,
-       58.6308
+       -17.1687,
+       58.6697
       ],
       [
-       -19.3632,
-       58.4236
+       -17.7661,
+       58.4957
       ],
       [
-       -19.9068,
-       58.214
+       -18.3577,
+       58.3189
       ],
       [
-       -20.4439,
-       58.0021
+       -18.9433,
+       58.1395
       ],
       [
-       -20.9747,
-       57.788
+       -19.523,
+       57.9574
       ],
       [
-       -21.4992,
-       57.5717
+       -20.0969,
+       57.7727
       ],
       [
-       -22.0174,
-       57.3533
+       -20.6648,
+       57.5854
       ],
       [
-       -22.5295,
-       57.1328
+       -21.2269,
+       57.3956
       ],
       [
-       -23.0355,
-       56.9102
+       -21.7831,
+       57.2033
       ],
       [
-       -23.5355,
-       56.6856
+       -22.3336,
+       57.0086
       ],
       [
-       -24.0295,
-       56.459
+       -22.8782,
+       56.8115
       ],
       [
-       -24.5177,
-       56.2304
+       -23.4172,
+       56.612
+      ],
+      [
+       -23.9504,
+       56.4103
+      ],
+      [
+       -24.478,
+       56.2062
       ],
       [
        -25.0,
@@ -5866,6 +6118,14 @@
       [
        -63.5,
        44.0
+      ],
+      [
+       -63.8744,
+       44.1006
+      ],
+      [
+       -64.25,
+       44.2
       ]
      ]
     },
@@ -5878,12 +6138,12 @@
    "id": "coast-1609",
    "title": "Down the American coast",
    "time": "August to early September 1609",
-   "narrative": "On 4 August the ship was at Cape Cod. Hudson ran south to the mouth of the Chesapeake but did not enter, turning to follow the coast northward instead, and so found Delaware Bay. On 3 September he came to the estuary of the river then called the North River, or Mauritius, now named for him. He was not the first European there, since Verrazzano had known the estuary in 1524. On 6 September John Colman of the crew was killed by an arrow in the neck in a clash with local people.",
+   "narrative": "On 4 August the ship was at Cape Cod. Hudson ran south to the mouth of the Chesapeake but did not enter, turning to follow the coast northward instead, and so found Delaware Bay. On 3 September he came to the estuary of the river first called the North River, or Mauritius, now named for him. He was not the first European there, since the estuary had been known since Verrazzano's voyage of 1524. On 6 September John Colman of the crew was killed by local people with an arrow to the neck.",
    "positions": {
     "half": {
      "at": [
-      -74.04,
-      40.68
+      -74.03,
+      40.53
      ]
     }
    },
@@ -5893,8 +6153,12 @@
      "type": "sail",
      "path": [
       [
-       -63.5,
-       44.0
+       -64.25,
+       44.2
+      ],
+      [
+       -65.5,
+       43.1
       ],
       [
        -68.0,
@@ -5925,12 +6189,20 @@
        38.8
       ],
       [
-       -73.95,
-       40.45
+       -74.1,
+       39.3
       ],
       [
-       -74.04,
-       40.68
+       -73.85,
+       39.85
+      ],
+      [
+       -73.95,
+       40.47
+      ],
+      [
+       -74.03,
+       40.53
       ]
      ],
      "conjectural": true
@@ -6178,68 +6450,72 @@
        68.0
       ],
       [
-       12.6401,
-       68.2476
+       12.4789,
+       68.2429
       ],
       [
-       13.2941,
-       68.4927
+       12.9681,
+       68.4844
       ],
       [
-       13.9624,
-       68.7351
+       13.4678,
+       68.7245
       ],
       [
-       14.6454,
-       68.9749
+       13.9783,
+       68.963
       ],
       [
-       15.3432,
-       69.2119
+       14.5,
+       69.2
       ],
       [
-       16.0564,
-       69.446
+       15.102,
+       69.4658
       ],
       [
-       16.7851,
-       69.6771
+       15.719,
+       69.7294
       ],
       [
-       17.5298,
-       69.9051
+       16.3515,
+       69.9909
       ],
       [
-       18.2908,
-       70.13
+       17.0,
+       70.25
       ],
       [
-       19.0683,
-       70.3515
+       17.8523,
+       70.4312
       ],
       [
-       19.8628,
-       70.5697
+       18.7196,
+       70.6084
       ],
       [
-       20.6744,
-       70.7843
+       19.6022,
+       70.7813
       ],
       [
-       21.5035,
-       70.9952
+       20.5,
+       70.95
       ],
       [
-       22.3504,
-       71.2024
+       21.3683,
+       71.1284
       ],
       [
-       23.2153,
-       71.4057
+       22.2525,
+       71.3028
       ],
       [
-       24.0984,
-       71.6049
+       23.1524,
+       71.4729
+      ],
+      [
+       24.0683,
+       71.6387
       ],
       [
        25.0,
@@ -6318,252 +6594,260 @@
        70.5
       ],
       [
-       11.2059,
-       70.2595
+       11.2765,
+       70.24
       ],
       [
-       10.4303,
-       70.0157
+       10.5711,
+       69.9772
       ],
       [
-       9.6728,
-       69.7685
+       9.8834,
+       69.7117
       ],
       [
-       8.9329,
-       69.5182
+       9.2128,
+       69.4435
       ],
       [
-       8.2103,
-       69.2648
+       8.5588,
+       69.1729
       ],
       [
-       7.5044,
-       69.0084
+       7.9209,
+       68.8998
       ],
       [
-       6.8148,
-       68.7492
+       7.2986,
+       68.6244
       ],
       [
-       6.1413,
-       68.4873
+       6.6915,
+       68.3467
       ],
       [
-       5.4832,
-       68.2227
+       6.0991,
+       68.0669
       ],
       [
-       4.8402,
-       67.9556
+       5.521,
+       67.785
       ],
       [
-       4.212,
-       67.6861
+       4.9566,
+       67.5012
       ],
       [
-       3.598,
-       67.4141
+       4.4057,
+       67.2154
       ],
       [
-       2.998,
-       67.1399
+       3.8677,
+       66.9277
       ],
       [
-       2.4115,
-       66.8635
+       3.3423,
+       66.6383
       ],
       [
-       1.8381,
-       66.585
+       2.8291,
+       66.3472
       ],
       [
-       1.2775,
-       66.3044
+       2.3276,
+       66.0544
       ],
       [
-       0.7293,
-       66.0219
+       1.8376,
+       65.76
       ],
       [
-       0.1932,
-       65.7374
+       1.3587,
+       65.4641
       ],
       [
-       -0.3312,
-       65.4511
+       0.8906,
+       65.1668
       ],
       [
-       -0.8442,
-       65.1631
+       0.4328,
+       64.8679
       ],
       [
-       -1.3462,
-       64.8733
+       -0.0148,
+       64.5678
       ],
       [
-       -1.8374,
-       64.5819
+       -0.4527,
+       64.2663
       ],
       [
-       -2.3182,
-       64.2888
+       -0.8811,
+       63.9635
       ],
       [
-       -2.7888,
-       63.9943
+       -1.3003,
+       63.6594
       ],
       [
-       -3.2496,
-       63.6982
+       -1.7107,
+       63.3542
       ],
       [
-       -3.7009,
-       63.4007
+       -2.1123,
+       63.0478
       ],
       [
-       -4.1429,
-       63.1018
+       -2.5056,
+       62.7404
       ],
       [
-       -4.5758,
-       62.8016
+       -2.8908,
+       62.4318
       ],
       [
-       -5.0,
-       62.5
+       -3.2681,
+       62.1222
       ],
       [
-       -5.6998,
-       62.3568
+       -3.6378,
+       61.8116
       ],
       [
-       -6.3929,
-       62.2102
+       -4.0,
+       61.5
       ],
       [
-       -7.0792,
-       62.0602
+       -4.7106,
+       61.3908
       ],
       [
-       -7.7587,
-       61.9067
+       -5.4161,
+       61.278
       ],
       [
-       -8.4313,
-       61.75
+       -6.1165,
+       61.1615
       ],
       [
-       -9.0971,
-       61.59
+       -6.8117,
+       61.0414
       ],
       [
-       -9.7559,
-       61.4268
+       -7.5016,
+       60.9178
       ],
       [
-       -10.4079,
-       61.2604
+       -8.186,
+       60.7907
       ],
       [
-       -11.0529,
-       61.091
+       -8.865,
+       60.6601
       ],
       [
-       -11.6909,
-       60.9185
+       -9.5384,
+       60.5262
       ],
       [
-       -12.322,
-       60.743
+       -10.2062,
+       60.3888
       ],
       [
-       -12.9463,
-       60.5646
+       -10.8683,
+       60.2482
       ],
       [
-       -13.5636,
-       60.3833
+       -11.5247,
+       60.1042
       ],
       [
-       -14.174,
-       60.1992
+       -12.1753,
+       59.9571
       ],
       [
-       -14.7775,
-       60.0123
+       -12.8201,
+       59.8068
       ],
       [
-       -15.3743,
-       59.8227
+       -13.459,
+       59.6533
       ],
       [
-       -15.9642,
-       59.6305
+       -14.0921,
+       59.4968
       ],
       [
-       -16.5473,
-       59.4356
+       -14.7193,
+       59.3373
       ],
       [
-       -17.1238,
-       59.2381
+       -15.3405,
+       59.1747
       ],
       [
-       -17.6935,
-       59.0381
+       -15.9558,
+       59.0092
       ],
       [
-       -18.2566,
-       58.8357
+       -16.5652,
+       58.8409
       ],
       [
-       -18.8132,
-       58.6308
+       -17.1687,
+       58.6697
       ],
       [
-       -19.3632,
-       58.4236
+       -17.7661,
+       58.4957
       ],
       [
-       -19.9068,
-       58.214
+       -18.3577,
+       58.3189
       ],
       [
-       -20.4439,
-       58.0021
+       -18.9433,
+       58.1395
       ],
       [
-       -20.9747,
-       57.788
+       -19.523,
+       57.9574
       ],
       [
-       -21.4992,
-       57.5717
+       -20.0969,
+       57.7727
       ],
       [
-       -22.0174,
-       57.3533
+       -20.6648,
+       57.5854
       ],
       [
-       -22.5295,
-       57.1328
+       -21.2269,
+       57.3956
       ],
       [
-       -23.0355,
-       56.9102
+       -21.7831,
+       57.2033
       ],
       [
-       -23.5355,
-       56.6856
+       -22.3336,
+       57.0086
       ],
       [
-       -24.0295,
-       56.459
+       -22.8782,
+       56.8115
       ],
       [
-       -24.5177,
-       56.2304
+       -23.4172,
+       56.612
+      ],
+      [
+       -23.9504,
+       56.4103
+      ],
+      [
+       -24.478,
+       56.2062
       ],
       [
        -25.0,
@@ -6890,44 +7174,48 @@
        44.0
       ],
       [
-       -63.9213,
-       43.8256
+       -63.8744,
+       44.1006
       ],
       [
-       -64.3401,
-       43.6497
+       -64.25,
+       44.2
       ],
       [
-       -64.7564,
-       43.4722
+       -64.5668,
+       43.9263
       ],
       [
-       -65.1704,
-       43.2932
+       -64.8807,
+       43.6517
       ],
       [
-       -65.5818,
-       43.1128
+       -65.1918,
+       43.3763
       ],
       [
-       -65.9909,
-       42.9309
+       -65.5,
+       43.1
       ],
       [
-       -66.3975,
-       42.7475
+       -65.9228,
+       42.9205
       ],
       [
-       -66.8017,
-       42.5628
+       -66.3431,
+       42.7394
       ],
       [
-       -67.2035,
-       42.3766
+       -66.761,
+       42.5568
       ],
       [
-       -67.6029,
-       42.189
+       -67.1764,
+       42.3727
+      ],
+      [
+       -67.5894,
+       42.1871
       ],
       [
        -68.0,
@@ -7062,28 +7350,32 @@
        38.8
       ],
       [
-       -74.4725,
-       39.1303
+       -74.3509,
+       39.0503
       ],
       [
-       -74.3437,
-       39.4604
+       -74.1,
+       39.3
       ],
       [
-       -74.2137,
-       39.7904
+       -73.9755,
+       39.5751
       ],
       [
-       -74.0825,
-       40.1203
+       -73.85,
+       39.85
+      ],
+      [
+       -73.8998,
+       40.16
       ],
       [
        -73.95,
-       40.45
+       40.47
       ],
       [
-       -74.04,
-       40.68
+       -74.03,
+       40.53
       ]
      ]
     },
@@ -7096,7 +7388,7 @@
    "id": "river-1609",
    "title": "Up the river",
    "time": "11 to 23 September 1609",
-   "narrative": "On 11 September Hudson took the ship into Upper New York Bay, and the next day 28 Lenape canoes came out, from whom he bought oysters and beans. Over about ten days the Halve Maen ascended the river as far as the neighbourhood of Stuyvesant Landing, and the ship's boat, with five men, went on to the vicinity of today's Albany. The water stayed narrow and fresh, so it was no strait. On 23 September Hudson turned back. He had traded for furs, and his voyage gave the Dutch their claim to the region.",
+   "narrative": "On 11 September Hudson took the ship into Upper New York Bay, and the next day 28 Lenape canoes came out, from whom he bought oysters and beans. Over about ten days the Halve Maen ascended the river as far as the neighbourhood of Stuyvesant Landing, and the ship's boat, with five men, went on to the vicinity of today's Albany. On 23 September Hudson decided to return to Europe. Along the river he had traded with several native groups, mainly for furs, and his voyage established Dutch claims to the region and to its fur trade.",
    "positions": {
     "half": {
      "at": [
@@ -7111,8 +7403,20 @@
      "type": "sail",
      "path": [
       [
+       -74.03,
+       40.53
+      ],
+      [
+       -74.04,
+       40.61
+      ],
+      [
        -74.04,
        40.68
+      ],
+      [
+       -74.02,
+       40.75
       ],
       [
        -73.95,
@@ -7176,8 +7480,8 @@
     {
      "name": "New Netherland",
      "wikidata": "Q382593",
-     "role": "Dutch claim that followed",
-     "show": true
+     "role": "Dutch colony that followed",
+     "show": false
     },
     {
      "name": "Albany",
@@ -7385,68 +7689,72 @@
        68.0
       ],
       [
-       12.6401,
-       68.2476
+       12.4789,
+       68.2429
       ],
       [
-       13.2941,
-       68.4927
+       12.9681,
+       68.4844
       ],
       [
-       13.9624,
-       68.7351
+       13.4678,
+       68.7245
       ],
       [
-       14.6454,
-       68.9749
+       13.9783,
+       68.963
       ],
       [
-       15.3432,
-       69.2119
+       14.5,
+       69.2
       ],
       [
-       16.0564,
-       69.446
+       15.102,
+       69.4658
       ],
       [
-       16.7851,
-       69.6771
+       15.719,
+       69.7294
       ],
       [
-       17.5298,
-       69.9051
+       16.3515,
+       69.9909
       ],
       [
-       18.2908,
-       70.13
+       17.0,
+       70.25
       ],
       [
-       19.0683,
-       70.3515
+       17.8523,
+       70.4312
       ],
       [
-       19.8628,
-       70.5697
+       18.7196,
+       70.6084
       ],
       [
-       20.6744,
-       70.7843
+       19.6022,
+       70.7813
       ],
       [
-       21.5035,
-       70.9952
+       20.5,
+       70.95
       ],
       [
-       22.3504,
-       71.2024
+       21.3683,
+       71.1284
       ],
       [
-       23.2153,
-       71.4057
+       22.2525,
+       71.3028
       ],
       [
-       24.0984,
-       71.6049
+       23.1524,
+       71.4729
+      ],
+      [
+       24.0683,
+       71.6387
       ],
       [
        25.0,
@@ -7525,252 +7833,260 @@
        70.5
       ],
       [
-       11.2059,
-       70.2595
+       11.2765,
+       70.24
       ],
       [
-       10.4303,
-       70.0157
+       10.5711,
+       69.9772
       ],
       [
-       9.6728,
-       69.7685
+       9.8834,
+       69.7117
       ],
       [
-       8.9329,
-       69.5182
+       9.2128,
+       69.4435
       ],
       [
-       8.2103,
-       69.2648
+       8.5588,
+       69.1729
       ],
       [
-       7.5044,
-       69.0084
+       7.9209,
+       68.8998
       ],
       [
-       6.8148,
-       68.7492
+       7.2986,
+       68.6244
       ],
       [
-       6.1413,
-       68.4873
+       6.6915,
+       68.3467
       ],
       [
-       5.4832,
-       68.2227
+       6.0991,
+       68.0669
       ],
       [
-       4.8402,
-       67.9556
+       5.521,
+       67.785
       ],
       [
-       4.212,
-       67.6861
+       4.9566,
+       67.5012
       ],
       [
-       3.598,
-       67.4141
+       4.4057,
+       67.2154
       ],
       [
-       2.998,
-       67.1399
+       3.8677,
+       66.9277
       ],
       [
-       2.4115,
-       66.8635
+       3.3423,
+       66.6383
       ],
       [
-       1.8381,
-       66.585
+       2.8291,
+       66.3472
       ],
       [
-       1.2775,
-       66.3044
+       2.3276,
+       66.0544
       ],
       [
-       0.7293,
-       66.0219
+       1.8376,
+       65.76
       ],
       [
-       0.1932,
-       65.7374
+       1.3587,
+       65.4641
       ],
       [
-       -0.3312,
-       65.4511
+       0.8906,
+       65.1668
       ],
       [
-       -0.8442,
-       65.1631
+       0.4328,
+       64.8679
       ],
       [
-       -1.3462,
-       64.8733
+       -0.0148,
+       64.5678
       ],
       [
-       -1.8374,
-       64.5819
+       -0.4527,
+       64.2663
       ],
       [
-       -2.3182,
-       64.2888
+       -0.8811,
+       63.9635
       ],
       [
-       -2.7888,
-       63.9943
+       -1.3003,
+       63.6594
       ],
       [
-       -3.2496,
-       63.6982
+       -1.7107,
+       63.3542
       ],
       [
-       -3.7009,
-       63.4007
+       -2.1123,
+       63.0478
       ],
       [
-       -4.1429,
-       63.1018
+       -2.5056,
+       62.7404
       ],
       [
-       -4.5758,
-       62.8016
+       -2.8908,
+       62.4318
       ],
       [
-       -5.0,
-       62.5
+       -3.2681,
+       62.1222
       ],
       [
-       -5.6998,
-       62.3568
+       -3.6378,
+       61.8116
       ],
       [
-       -6.3929,
-       62.2102
+       -4.0,
+       61.5
       ],
       [
-       -7.0792,
-       62.0602
+       -4.7106,
+       61.3908
       ],
       [
-       -7.7587,
-       61.9067
+       -5.4161,
+       61.278
       ],
       [
-       -8.4313,
-       61.75
+       -6.1165,
+       61.1615
       ],
       [
-       -9.0971,
-       61.59
+       -6.8117,
+       61.0414
       ],
       [
-       -9.7559,
-       61.4268
+       -7.5016,
+       60.9178
       ],
       [
-       -10.4079,
-       61.2604
+       -8.186,
+       60.7907
       ],
       [
-       -11.0529,
-       61.091
+       -8.865,
+       60.6601
       ],
       [
-       -11.6909,
-       60.9185
+       -9.5384,
+       60.5262
       ],
       [
-       -12.322,
-       60.743
+       -10.2062,
+       60.3888
       ],
       [
-       -12.9463,
-       60.5646
+       -10.8683,
+       60.2482
       ],
       [
-       -13.5636,
-       60.3833
+       -11.5247,
+       60.1042
       ],
       [
-       -14.174,
-       60.1992
+       -12.1753,
+       59.9571
       ],
       [
-       -14.7775,
-       60.0123
+       -12.8201,
+       59.8068
       ],
       [
-       -15.3743,
-       59.8227
+       -13.459,
+       59.6533
       ],
       [
-       -15.9642,
-       59.6305
+       -14.0921,
+       59.4968
       ],
       [
-       -16.5473,
-       59.4356
+       -14.7193,
+       59.3373
       ],
       [
-       -17.1238,
-       59.2381
+       -15.3405,
+       59.1747
       ],
       [
-       -17.6935,
-       59.0381
+       -15.9558,
+       59.0092
       ],
       [
-       -18.2566,
-       58.8357
+       -16.5652,
+       58.8409
       ],
       [
-       -18.8132,
-       58.6308
+       -17.1687,
+       58.6697
       ],
       [
-       -19.3632,
-       58.4236
+       -17.7661,
+       58.4957
       ],
       [
-       -19.9068,
-       58.214
+       -18.3577,
+       58.3189
       ],
       [
-       -20.4439,
-       58.0021
+       -18.9433,
+       58.1395
       ],
       [
-       -20.9747,
-       57.788
+       -19.523,
+       57.9574
       ],
       [
-       -21.4992,
-       57.5717
+       -20.0969,
+       57.7727
       ],
       [
-       -22.0174,
-       57.3533
+       -20.6648,
+       57.5854
       ],
       [
-       -22.5295,
-       57.1328
+       -21.2269,
+       57.3956
       ],
       [
-       -23.0355,
-       56.9102
+       -21.7831,
+       57.2033
       ],
       [
-       -23.5355,
-       56.6856
+       -22.3336,
+       57.0086
       ],
       [
-       -24.0295,
-       56.459
+       -22.8782,
+       56.8115
       ],
       [
-       -24.5177,
-       56.2304
+       -23.4172,
+       56.612
+      ],
+      [
+       -23.9504,
+       56.4103
+      ],
+      [
+       -24.478,
+       56.2062
       ],
       [
        -25.0,
@@ -8097,44 +8413,48 @@
        44.0
       ],
       [
-       -63.9213,
-       43.8256
+       -63.8744,
+       44.1006
       ],
       [
-       -64.3401,
-       43.6497
+       -64.25,
+       44.2
       ],
       [
-       -64.7564,
-       43.4722
+       -64.5668,
+       43.9263
       ],
       [
-       -65.1704,
-       43.2932
+       -64.8807,
+       43.6517
       ],
       [
-       -65.5818,
-       43.1128
+       -65.1918,
+       43.3763
       ],
       [
-       -65.9909,
-       42.9309
+       -65.5,
+       43.1
       ],
       [
-       -66.3975,
-       42.7475
+       -65.9228,
+       42.9205
       ],
       [
-       -66.8017,
-       42.5628
+       -66.3431,
+       42.7394
       ],
       [
-       -67.2035,
-       42.3766
+       -66.761,
+       42.5568
       ],
       [
-       -67.6029,
-       42.189
+       -67.1764,
+       42.3727
+      ],
+      [
+       -67.5894,
+       42.1871
       ],
       [
        -68.0,
@@ -8269,28 +8589,44 @@
        38.8
       ],
       [
-       -74.4725,
-       39.1303
+       -74.3509,
+       39.0503
       ],
       [
-       -74.3437,
-       39.4604
+       -74.1,
+       39.3
       ],
       [
-       -74.2137,
-       39.7904
+       -73.9755,
+       39.5751
       ],
       [
-       -74.0825,
-       40.1203
+       -73.85,
+       39.85
+      ],
+      [
+       -73.8998,
+       40.16
       ],
       [
        -73.95,
-       40.45
+       40.47
+      ],
+      [
+       -74.03,
+       40.53
+      ],
+      [
+       -74.04,
+       40.61
       ],
       [
        -74.04,
        40.68
+      ],
+      [
+       -74.02,
+       40.75
       ],
       [
        -73.95,
@@ -8379,13 +8715,13 @@
   {
    "id": "dartmouth-1609",
    "title": "Home by Dartmouth",
-   "time": "October to November 1609",
-   "narrative": "The Halve Maen recrossed the Atlantic and on 7 November put in at Dartmouth in England, where the authorities held Hudson, an Englishman sailing for foreigners, because they wanted his log. He passed the journal to the Dutch ambassador in England, who sent it with his own report to Amsterdam. A trading post followed at Albany in 1614, and New Amsterdam on Manhattan became the capital of New Netherland in 1625. Hudson himself did not sail for the Dutch again.",
+   "time": "Late September to November 1609",
+   "narrative": "On the way back to Holland the Halve Maen put in at Dartmouth in England on 7 November, and Hudson was detained by authorities who wanted access to his log. He passed the log to the Dutch ambassador to England, who sent it, along with his report, to Amsterdam. A trading post followed at Albany in 1614, and New Amsterdam on Manhattan became the capital of New Netherland in 1625. Hudson himself did not sail for the Dutch again.",
    "positions": {
     "half": {
      "at": [
-      -3.5,
-      50.25
+      -3.54,
+      50.3
      ]
     }
    },
@@ -8399,12 +8735,44 @@
        42.39
       ],
       [
-       -73.95,
-       40.65
+       -73.86,
+       42.22
       ],
       [
-       -73.9,
-       40.45
+       -73.94,
+       41.7
+      ],
+      [
+       -73.99,
+       41.31
+      ],
+      [
+       -73.88,
+       41.07
+      ],
+      [
+       -73.95,
+       40.85
+      ],
+      [
+       -74.02,
+       40.75
+      ],
+      [
+       -74.04,
+       40.68
+      ],
+      [
+       -74.04,
+       40.61
+      ],
+      [
+       -74.03,
+       40.53
+      ],
+      [
+       -73.95,
+       40.47
       ],
       [
        -60.0,
@@ -8420,11 +8788,19 @@
       ],
       [
        -8.0,
-       50.0
+       49.7
       ],
       [
-       -3.5,
-       50.25
+       -5.2,
+       49.85
+      ],
+      [
+       -3.62,
+       50.15
+      ],
+      [
+       -3.54,
+       50.3
       ]
      ],
      "conjectural": true
@@ -8432,7 +8808,7 @@
    ],
    "date": {
     "year": 1609,
-    "month": 10,
+    "month": 9,
     "end": {
      "year": 1609,
      "month": 11
@@ -8657,68 +9033,72 @@
        68.0
       ],
       [
-       12.6401,
-       68.2476
+       12.4789,
+       68.2429
       ],
       [
-       13.2941,
-       68.4927
+       12.9681,
+       68.4844
       ],
       [
-       13.9624,
-       68.7351
+       13.4678,
+       68.7245
       ],
       [
-       14.6454,
-       68.9749
+       13.9783,
+       68.963
       ],
       [
-       15.3432,
-       69.2119
+       14.5,
+       69.2
       ],
       [
-       16.0564,
-       69.446
+       15.102,
+       69.4658
       ],
       [
-       16.7851,
-       69.6771
+       15.719,
+       69.7294
       ],
       [
-       17.5298,
-       69.9051
+       16.3515,
+       69.9909
       ],
       [
-       18.2908,
-       70.13
+       17.0,
+       70.25
       ],
       [
-       19.0683,
-       70.3515
+       17.8523,
+       70.4312
       ],
       [
-       19.8628,
-       70.5697
+       18.7196,
+       70.6084
       ],
       [
-       20.6744,
-       70.7843
+       19.6022,
+       70.7813
       ],
       [
-       21.5035,
-       70.9952
+       20.5,
+       70.95
       ],
       [
-       22.3504,
-       71.2024
+       21.3683,
+       71.1284
       ],
       [
-       23.2153,
-       71.4057
+       22.2525,
+       71.3028
       ],
       [
-       24.0984,
-       71.6049
+       23.1524,
+       71.4729
+      ],
+      [
+       24.0683,
+       71.6387
       ],
       [
        25.0,
@@ -8797,252 +9177,260 @@
        70.5
       ],
       [
-       11.2059,
-       70.2595
+       11.2765,
+       70.24
       ],
       [
-       10.4303,
-       70.0157
+       10.5711,
+       69.9772
       ],
       [
-       9.6728,
-       69.7685
+       9.8834,
+       69.7117
       ],
       [
-       8.9329,
-       69.5182
+       9.2128,
+       69.4435
       ],
       [
-       8.2103,
-       69.2648
+       8.5588,
+       69.1729
       ],
       [
-       7.5044,
-       69.0084
+       7.9209,
+       68.8998
       ],
       [
-       6.8148,
-       68.7492
+       7.2986,
+       68.6244
       ],
       [
-       6.1413,
-       68.4873
+       6.6915,
+       68.3467
       ],
       [
-       5.4832,
-       68.2227
+       6.0991,
+       68.0669
       ],
       [
-       4.8402,
-       67.9556
+       5.521,
+       67.785
       ],
       [
-       4.212,
-       67.6861
+       4.9566,
+       67.5012
       ],
       [
-       3.598,
-       67.4141
+       4.4057,
+       67.2154
       ],
       [
-       2.998,
-       67.1399
+       3.8677,
+       66.9277
       ],
       [
-       2.4115,
-       66.8635
+       3.3423,
+       66.6383
       ],
       [
-       1.8381,
-       66.585
+       2.8291,
+       66.3472
       ],
       [
-       1.2775,
-       66.3044
+       2.3276,
+       66.0544
       ],
       [
-       0.7293,
-       66.0219
+       1.8376,
+       65.76
       ],
       [
-       0.1932,
-       65.7374
+       1.3587,
+       65.4641
       ],
       [
-       -0.3312,
-       65.4511
+       0.8906,
+       65.1668
       ],
       [
-       -0.8442,
-       65.1631
+       0.4328,
+       64.8679
       ],
       [
-       -1.3462,
-       64.8733
+       -0.0148,
+       64.5678
       ],
       [
-       -1.8374,
-       64.5819
+       -0.4527,
+       64.2663
       ],
       [
-       -2.3182,
-       64.2888
+       -0.8811,
+       63.9635
       ],
       [
-       -2.7888,
-       63.9943
+       -1.3003,
+       63.6594
       ],
       [
-       -3.2496,
-       63.6982
+       -1.7107,
+       63.3542
       ],
       [
-       -3.7009,
-       63.4007
+       -2.1123,
+       63.0478
       ],
       [
-       -4.1429,
-       63.1018
+       -2.5056,
+       62.7404
       ],
       [
-       -4.5758,
-       62.8016
+       -2.8908,
+       62.4318
       ],
       [
-       -5.0,
-       62.5
+       -3.2681,
+       62.1222
       ],
       [
-       -5.6998,
-       62.3568
+       -3.6378,
+       61.8116
       ],
       [
-       -6.3929,
-       62.2102
+       -4.0,
+       61.5
       ],
       [
-       -7.0792,
-       62.0602
+       -4.7106,
+       61.3908
       ],
       [
-       -7.7587,
-       61.9067
+       -5.4161,
+       61.278
       ],
       [
-       -8.4313,
-       61.75
+       -6.1165,
+       61.1615
       ],
       [
-       -9.0971,
-       61.59
+       -6.8117,
+       61.0414
       ],
       [
-       -9.7559,
-       61.4268
+       -7.5016,
+       60.9178
       ],
       [
-       -10.4079,
-       61.2604
+       -8.186,
+       60.7907
       ],
       [
-       -11.0529,
-       61.091
+       -8.865,
+       60.6601
       ],
       [
-       -11.6909,
-       60.9185
+       -9.5384,
+       60.5262
       ],
       [
-       -12.322,
-       60.743
+       -10.2062,
+       60.3888
       ],
       [
-       -12.9463,
-       60.5646
+       -10.8683,
+       60.2482
       ],
       [
-       -13.5636,
-       60.3833
+       -11.5247,
+       60.1042
       ],
       [
-       -14.174,
-       60.1992
+       -12.1753,
+       59.9571
       ],
       [
-       -14.7775,
-       60.0123
+       -12.8201,
+       59.8068
       ],
       [
-       -15.3743,
-       59.8227
+       -13.459,
+       59.6533
       ],
       [
-       -15.9642,
-       59.6305
+       -14.0921,
+       59.4968
       ],
       [
-       -16.5473,
-       59.4356
+       -14.7193,
+       59.3373
       ],
       [
-       -17.1238,
-       59.2381
+       -15.3405,
+       59.1747
       ],
       [
-       -17.6935,
-       59.0381
+       -15.9558,
+       59.0092
       ],
       [
-       -18.2566,
-       58.8357
+       -16.5652,
+       58.8409
       ],
       [
-       -18.8132,
-       58.6308
+       -17.1687,
+       58.6697
       ],
       [
-       -19.3632,
-       58.4236
+       -17.7661,
+       58.4957
       ],
       [
-       -19.9068,
-       58.214
+       -18.3577,
+       58.3189
       ],
       [
-       -20.4439,
-       58.0021
+       -18.9433,
+       58.1395
       ],
       [
-       -20.9747,
-       57.788
+       -19.523,
+       57.9574
       ],
       [
-       -21.4992,
-       57.5717
+       -20.0969,
+       57.7727
       ],
       [
-       -22.0174,
-       57.3533
+       -20.6648,
+       57.5854
       ],
       [
-       -22.5295,
-       57.1328
+       -21.2269,
+       57.3956
       ],
       [
-       -23.0355,
-       56.9102
+       -21.7831,
+       57.2033
       ],
       [
-       -23.5355,
-       56.6856
+       -22.3336,
+       57.0086
       ],
       [
-       -24.0295,
-       56.459
+       -22.8782,
+       56.8115
       ],
       [
-       -24.5177,
-       56.2304
+       -23.4172,
+       56.612
+      ],
+      [
+       -23.9504,
+       56.4103
+      ],
+      [
+       -24.478,
+       56.2062
       ],
       [
        -25.0,
@@ -9369,44 +9757,48 @@
        44.0
       ],
       [
-       -63.9213,
-       43.8256
+       -63.8744,
+       44.1006
       ],
       [
-       -64.3401,
-       43.6497
+       -64.25,
+       44.2
       ],
       [
-       -64.7564,
-       43.4722
+       -64.5668,
+       43.9263
       ],
       [
-       -65.1704,
-       43.2932
+       -64.8807,
+       43.6517
       ],
       [
-       -65.5818,
-       43.1128
+       -65.1918,
+       43.3763
       ],
       [
-       -65.9909,
-       42.9309
+       -65.5,
+       43.1
       ],
       [
-       -66.3975,
-       42.7475
+       -65.9228,
+       42.9205
       ],
       [
-       -66.8017,
-       42.5628
+       -66.3431,
+       42.7394
       ],
       [
-       -67.2035,
-       42.3766
+       -66.761,
+       42.5568
       ],
       [
-       -67.6029,
-       42.189
+       -67.1764,
+       42.3727
+      ],
+      [
+       -67.5894,
+       42.1871
       ],
       [
        -68.0,
@@ -9541,28 +9933,44 @@
        38.8
       ],
       [
-       -74.4725,
-       39.1303
+       -74.3509,
+       39.0503
       ],
       [
-       -74.3437,
-       39.4604
+       -74.1,
+       39.3
       ],
       [
-       -74.2137,
-       39.7904
+       -73.9755,
+       39.5751
       ],
       [
-       -74.0825,
-       40.1203
+       -73.85,
+       39.85
+      ],
+      [
+       -73.8998,
+       40.16
       ],
       [
        -73.95,
-       40.45
+       40.47
+      ],
+      [
+       -74.03,
+       40.53
+      ],
+      [
+       -74.04,
+       40.61
       ],
       [
        -74.04,
        40.68
+      ],
+      [
+       -74.02,
+       40.75
       ],
       [
        -73.95,
@@ -9597,144 +10005,168 @@
        42.39
       ],
       [
-       -73.8163,
-       42.042
+       -73.86,
+       42.22
       ],
       [
-       -73.8503,
-       41.694
+       -73.9002,
+       41.96
       ],
       [
-       -73.8839,
-       41.346
+       -73.94,
+       41.7
       ],
       [
-       -73.9171,
-       40.998
+       -73.9651,
+       41.505
+      ],
+      [
+       -73.99,
+       41.31
+      ],
+      [
+       -73.88,
+       41.07
       ],
       [
        -73.95,
-       40.65
+       40.85
       ],
       [
-       -73.9,
-       40.45
+       -74.02,
+       40.75
       ],
       [
-       -73.4421,
-       40.4951
+       -74.04,
+       40.68
       ],
       [
-       -72.9836,
-       40.5383
+       -74.04,
+       40.61
       ],
       [
-       -72.5245,
-       40.5798
+       -74.03,
+       40.53
       ],
       [
-       -72.0648,
-       40.6194
+       -73.95,
+       40.47
       ],
       [
-       -71.6046,
-       40.6572
+       -73.4903,
+       40.5146
       ],
       [
-       -71.144,
-       40.6932
+       -73.03,
+       40.5574
       ],
       [
-       -70.6828,
-       40.7273
+       -72.5692,
+       40.5983
       ],
       [
-       -70.2211,
-       40.7596
+       -72.1078,
+       40.6375
       ],
       [
-       -69.7591,
-       40.7901
+       -71.6459,
+       40.6747
       ],
       [
-       -69.2966,
-       40.8187
+       -71.1834,
+       40.7102
       ],
       [
-       -68.8337,
-       40.8455
+       -70.7205,
+       40.7438
       ],
       [
-       -68.3705,
-       40.8704
+       -70.2571,
+       40.7755
       ],
       [
-       -67.9069,
-       40.8935
+       -69.7933,
+       40.8054
       ],
       [
-       -67.443,
-       40.9147
+       -69.3291,
+       40.8334
       ],
       [
-       -66.9789,
-       40.934
+       -68.8645,
+       40.8596
       ],
       [
-       -66.5144,
-       40.9515
+       -68.3996,
+       40.8839
       ],
       [
-       -66.0498,
-       40.9671
+       -67.9343,
+       40.9063
       ],
       [
-       -65.5849,
-       40.9809
+       -67.4688,
+       40.9269
       ],
       [
-       -65.1199,
-       40.9928
+       -67.0029,
+       40.9456
       ],
       [
-       -64.6547,
-       41.0028
+       -66.5368,
+       40.9624
       ],
       [
-       -64.1893,
-       41.011
+       -66.0705,
+       40.9773
       ],
       [
-       -63.7239,
+       -65.604,
+       40.9904
+      ],
+      [
+       -65.1373,
+       41.0015
+      ],
+      [
+       -64.6705,
+       41.0108
+      ],
+      [
+       -64.2035,
+       41.0182
+      ],
+      [
+       -63.7365,
+       41.0237
+      ],
+      [
+       -63.2693,
+       41.0274
+      ],
+      [
+       -62.8022,
+       41.0291
+      ],
+      [
+       -62.335,
+       41.029
+      ],
+      [
+       -61.8679,
+       41.027
+      ],
+      [
+       -61.4008,
+       41.023
+      ],
+      [
+       -60.9338,
        41.0172
       ],
       [
-       -63.2584,
-       41.0216
-      ],
-      [
-       -62.7929,
-       41.0242
-      ],
-      [
-       -62.3273,
-       41.0248
-      ],
-      [
-       -61.8617,
-       41.0236
-      ],
-      [
-       -61.3962,
-       41.0205
-      ],
-      [
-       -60.9307,
-       41.0155
-      ],
-      [
-       -60.4653,
-       41.0087
+       -60.4668,
+       41.0096
       ],
       [
        -60.0,
@@ -10073,128 +10505,132 @@
        49.0
       ],
       [
-       -19.467,
-       49.0721
+       -19.4639,
+       49.0585
       ],
       [
-       -18.9326,
-       49.1417
+       -18.9265,
+       49.1146
       ],
       [
-       -18.3966,
-       49.2088
+       -18.3879,
+       49.1682
       ],
       [
-       -17.8592,
-       49.2734
+       -17.8483,
+       49.2192
       ],
       [
-       -17.3204,
-       49.3356
+       -17.3075,
+       49.2677
       ],
       [
-       -16.7803,
-       49.3952
+       -16.7656,
+       49.3137
       ],
       [
-       -16.2389,
-       49.4523
+       -16.2228,
+       49.3572
       ],
       [
-       -15.6963,
-       49.5069
+       -15.6791,
+       49.3981
       ],
       [
-       -15.1525,
-       49.5589
+       -15.1345,
+       49.4365
       ],
       [
-       -14.6076,
-       49.6084
+       -14.5891,
+       49.4723
       ],
       [
-       -14.0615,
-       49.6553
+       -14.0428,
+       49.5055
       ],
       [
-       -13.5145,
-       49.6997
+       -13.4959,
+       49.5361
       ],
       [
-       -12.9665,
-       49.7415
+       -12.9483,
+       49.5642
       ],
       [
-       -12.4175,
-       49.7806
+       -12.4002,
+       49.5897
       ],
       [
-       -11.8677,
-       49.8172
+       -11.8514,
+       49.6126
       ],
       [
-       -11.3172,
-       49.8512
+       -11.3022,
+       49.6329
       ],
       [
-       -10.7658,
-       49.8826
+       -10.7526,
+       49.6506
       ],
       [
-       -10.2138,
-       49.9113
+       -10.2026,
+       49.6657
       ],
       [
-       -9.6611,
-       49.9374
+       -9.6523,
+       49.6782
       ],
       [
-       -9.1079,
-       49.9609
+       -9.1017,
+       49.6881
       ],
       [
-       -8.5542,
-       49.9818
+       -8.5509,
+       49.6953
       ],
       [
        -8.0,
-       50.0
+       49.7
       ],
       [
-       -7.5025,
-       50.0363
+       -7.5346,
+       49.7297
       ],
       [
-       -7.0043,
-       50.0706
+       -7.0686,
+       49.7575
       ],
       [
-       -6.5054,
-       50.1026
+       -6.6022,
+       49.7834
       ],
       [
-       -6.0059,
-       50.1326
+       -6.1352,
+       49.8075
       ],
       [
-       -5.5057,
-       50.1604
+       -5.6678,
+       49.8297
       ],
       [
-       -5.005,
-       50.186
+       -5.2,
+       49.85
       ],
       [
-       -4.5038,
-       50.2095
+       -4.6755,
+       49.9524
       ],
       [
-       -4.0021,
-       50.2308
+       -4.1489,
+       50.0524
       ],
       [
-       -3.5,
-       50.25
+       -3.62,
+       50.15
+      ],
+      [
+       -3.54,
+       50.3
       ]
      ]
     },
@@ -10210,7 +10646,7 @@
    "id": "iceland-1610",
    "title": "Discovery sails west",
    "time": "May to June 1610",
-   "narrative": "For 1610 Hudson found English backers, the Virginia Company and the East India Company, and took command of the Discovery. He chose a northerly course, some say because he thought he had gone too far south in 1609. He reached Iceland on 11 May, the south of Greenland on 4 June, and rounded Greenland's southern tip. The ship then crossed Davis Strait towards Labrador, the first step in an English search for the north-west passage that would take the whole summer.",
+   "narrative": "For 1610 Hudson found English backers, the Virginia Company and the East India Company, and took command of the Discovery, this time under the English flag. He sailed to the north; some claim he had deliberately stayed too far south on his Dutch-funded voyage of 1609. He reached Iceland on 11 May, the south of Greenland on 4 June, and rounded Greenland's southern tip, still searching for the North-west Passage.",
    "positions": {
     "half": {
      "state": "hidden"
@@ -10232,8 +10668,20 @@
        51.442
       ],
       [
-       1.8,
-       52.0
+       0.75,
+       51.49
+      ],
+      [
+       1.1,
+       51.53
+      ],
+      [
+       1.7,
+       51.8
+      ],
+      [
+       2.2,
+       52.6
       ],
       [
        1.0,
@@ -10285,7 +10733,7 @@
       -43.912,
       59.774
      ],
-     "text": "Cape Farewell, rounded",
+     "text": "Southern tip of Greenland, rounded",
      "kind": "event"
     }
    ],
@@ -10306,7 +10754,7 @@
    },
    "entities": [
     {
-     "name": "Virginia Company of London",
+     "name": "Virginia Company",
      "wikidata": "Q1152507",
      "role": "backer"
     },
@@ -10314,11 +10762,6 @@
      "name": "East India Company",
      "wikidata": "Q83164",
      "role": "backer"
-    },
-    {
-     "name": "Iceland",
-     "wikidata": "Q189",
-     "role": "landfall"
     },
     {
      "name": "Kingdom of England",
@@ -10338,60 +10781,68 @@
        51.442
       ],
       [
-       0.8421,
-       51.6299
+       0.75,
+       51.49
       ],
       [
-       1.3191,
-       51.8159
+       1.1,
+       51.53
       ],
       [
-       1.8,
-       52.0
+       1.3991,
+       51.6654
       ],
       [
-       1.7389,
-       52.3335
+       1.7,
+       51.8
       ],
       [
-       1.677,
-       52.667
+       1.8647,
+       52.0669
       ],
       [
-       1.614,
-       53.0005
+       2.0313,
+       52.3336
       ],
       [
-       1.5501,
-       53.3339
+       2.2,
+       52.6
       ],
       [
-       1.4852,
-       53.6673
+       2.0886,
+       52.9405
       ],
       [
-       1.4192,
-       54.0007
+       1.9754,
+       53.2809
       ],
       [
-       1.3522,
-       54.334
+       1.8604,
+       53.6212
       ],
       [
-       1.2841,
-       54.6673
+       1.7436,
+       53.9614
       ],
       [
-       1.2148,
-       55.0005
+       1.6248,
+       54.3015
       ],
       [
-       1.1444,
-       55.3337
+       1.504,
+       54.6414
       ],
       [
-       1.0728,
-       55.6669
+       1.3812,
+       54.9813
+      ],
+      [
+       1.2563,
+       55.321
+      ],
+      [
+       1.1293,
+       55.6606
       ],
       [
        1.0,
@@ -10813,7 +11264,7 @@
    "id": "strait-1610",
    "title": "Hudson Strait and the great bay",
    "time": "25 June to autumn 1610",
-   "narrative": "On 25 June the Discovery reached what is now Hudson Strait, at the northern tip of Labrador. Keeping to its southern coast, the ship entered Hudson Bay on 2 August. The crew thought the passage to Asia had been found. Hudson spent the following months mapping and exploring the bay's eastern shores but found no way on to the Pacific. He was the first European to see the strait and the bay that now bear his name.",
+   "narrative": "On 25 June the Discovery reached what is now Hudson Strait, at the northern tip of Labrador. Keeping to its southern coast, the ship entered Hudson Bay on 2 August. The crew were excited, expecting that they had found the North-west Passage at last. Hudson spent the following months mapping and exploring the bay's eastern shores but found no way on to the Pacific. He was the first European to see the strait and the bay that now bear his name.",
    "positions": {
     "disc": {
      "at": [
@@ -10832,16 +11283,32 @@
        60.9
       ],
       [
+       -66.5,
+       61.15
+      ],
+      [
        -68.0,
        61.8
       ],
       [
        -72.0,
-       62.1
+       62.45
       ],
       [
-       -77.8,
-       62.2
+       -74.3,
+       63.0
+      ],
+      [
+       -76.5,
+       62.9
+      ],
+      [
+       -77.6,
+       62.85
+      ],
+      [
+       -78.8,
+       62.0
       ],
       [
        -79.0,
@@ -10866,10 +11333,10 @@
    "notes": [
     {
      "at": [
-      -70.0,
-      62.3
+      -65.0,
+      60.9
      ],
-     "text": "Hudson Strait entered 25 June",
+     "text": "Hudson Strait reached 25 June",
      "kind": "event"
     }
    ],
@@ -10903,60 +11370,68 @@
        51.442
       ],
       [
-       0.8421,
-       51.6299
+       0.75,
+       51.49
       ],
       [
-       1.3191,
-       51.8159
+       1.1,
+       51.53
       ],
       [
-       1.8,
-       52.0
+       1.3991,
+       51.6654
       ],
       [
-       1.7389,
-       52.3335
+       1.7,
+       51.8
       ],
       [
-       1.677,
-       52.667
+       1.8647,
+       52.0669
       ],
       [
-       1.614,
-       53.0005
+       2.0313,
+       52.3336
       ],
       [
-       1.5501,
-       53.3339
+       2.2,
+       52.6
       ],
       [
-       1.4852,
-       53.6673
+       2.0886,
+       52.9405
       ],
       [
-       1.4192,
-       54.0007
+       1.9754,
+       53.2809
       ],
       [
-       1.3522,
-       54.334
+       1.8604,
+       53.6212
       ],
       [
-       1.2841,
-       54.6673
+       1.7436,
+       53.9614
       ],
       [
-       1.2148,
-       55.0005
+       1.6248,
+       54.3015
       ],
       [
-       1.1444,
-       55.3337
+       1.504,
+       54.6414
       ],
       [
-       1.0728,
-       55.6669
+       1.3812,
+       54.9813
+      ],
+      [
+       1.2563,
+       55.321
+      ],
+      [
+       1.1293,
+       55.6606
       ],
       [
        1.0,
@@ -11371,96 +11846,112 @@
        60.9
       ],
       [
-       -64.1269,
-       61.0376
+       -64.0961,
+       60.9553
       ],
       [
-       -64.7592,
-       61.1722
+       -64.6943,
+       61.008
       ],
       [
-       -65.3968,
-       61.3039
+       -65.2944,
+       61.058
       ],
       [
-       -66.0398,
-       61.4325
+       -65.8963,
+       61.1053
       ],
       [
-       -66.688,
-       61.5581
+       -66.5,
+       61.15
       ],
       [
-       -67.3414,
-       61.6806
+       -66.9931,
+       61.3685
+      ],
+      [
+       -67.493,
+       61.5852
       ],
       [
        -68.0,
        61.8
       ],
       [
-       -68.661,
-       61.858
+       -68.6546,
+       61.9163
       ],
       [
-       -69.3244,
-       61.9129
+       -69.3141,
+       62.0294
       ],
       [
-       -69.9902,
-       61.9645
+       -69.9785,
+       62.1394
       ],
       [
-       -70.6581,
-       62.0129
+       -70.6477,
+       62.2462
       ],
       [
-       -71.3281,
-       62.0581
+       -71.3216,
+       62.3497
       ],
       [
        -72.0,
-       62.1
+       62.45
       ],
       [
-       -72.7223,
-       62.1257
+       -72.567,
+       62.591
       ],
       [
-       -73.4457,
-       62.1477
+       -73.1393,
+       62.7297
       ],
       [
-       -74.1701,
-       62.1659
+       -73.717,
+       62.866
       ],
       [
-       -74.8952,
-       62.1803
+       -74.3,
+       63.0
       ],
       [
-       -75.621,
-       62.1909
+       -75.035,
+       62.9705
       ],
       [
-       -76.3471,
-       62.1978
+       -75.7684,
+       62.9371
       ],
       [
-       -77.0735,
-       62.2008
+       -76.5,
+       62.9
       ],
       [
-       -77.8,
-       62.2
+       -77.0505,
+       62.8761
       ],
       [
-       -78.2061,
-       61.9678
+       -77.6,
+       62.85
       ],
       [
-       -78.6061,
-       61.7345
+       -78.0076,
+       62.5678
+      ],
+      [
+       -78.4075,
+       62.2845
+      ],
+      [
+       -78.8,
+       62.0
+      ],
+      [
+       -78.9008,
+       61.75
       ],
       [
        -79.0,
@@ -11570,7 +12061,7 @@
    "id": "james-bay-1610",
    "title": "Frozen in at James Bay",
    "time": "November 1610 to spring 1611",
-   "narrative": "In November the ice closed round the ship in James Bay, the southern lobe of the bay, and the crew moved ashore for the winter. The exact site is not fixed by the sources. Stores ran short and tempers worsened over the long dark months. When the ice cleared in spring 1611 Hudson announced that the Discovery would go on exploring the bay for a passage, though one historian suggests he may also have been looking for mineral wealth. Most of the crew wanted to go home.",
+   "narrative": "In November the ice closed round the ship in James Bay, the southern lobe of the bay, and the crew moved ashore for the winter. When the ice cleared in spring 1611 Hudson announced that the Discovery would go on exploring Hudson Bay, with the professed goal of finding a passage; one historian gives an alternative motive, a search for mineral wealth. Most of the crew wanted to go home instead.",
    "positions": {
     "disc": {
      "at": [
@@ -11631,60 +12122,68 @@
        51.442
       ],
       [
-       0.8421,
-       51.6299
+       0.75,
+       51.49
       ],
       [
-       1.3191,
-       51.8159
+       1.1,
+       51.53
       ],
       [
-       1.8,
-       52.0
+       1.3991,
+       51.6654
       ],
       [
-       1.7389,
-       52.3335
+       1.7,
+       51.8
       ],
       [
-       1.677,
-       52.667
+       1.8647,
+       52.0669
       ],
       [
-       1.614,
-       53.0005
+       2.0313,
+       52.3336
       ],
       [
-       1.5501,
-       53.3339
+       2.2,
+       52.6
       ],
       [
-       1.4852,
-       53.6673
+       2.0886,
+       52.9405
       ],
       [
-       1.4192,
-       54.0007
+       1.9754,
+       53.2809
       ],
       [
-       1.3522,
-       54.334
+       1.8604,
+       53.6212
       ],
       [
-       1.2841,
-       54.6673
+       1.7436,
+       53.9614
       ],
       [
-       1.2148,
-       55.0005
+       1.6248,
+       54.3015
       ],
       [
-       1.1444,
-       55.3337
+       1.504,
+       54.6414
       ],
       [
-       1.0728,
-       55.6669
+       1.3812,
+       54.9813
+      ],
+      [
+       1.2563,
+       55.321
+      ],
+      [
+       1.1293,
+       55.6606
       ],
       [
        1.0,
@@ -12099,96 +12598,112 @@
        60.9
       ],
       [
-       -64.1269,
-       61.0376
+       -64.0961,
+       60.9553
       ],
       [
-       -64.7592,
-       61.1722
+       -64.6943,
+       61.008
       ],
       [
-       -65.3968,
-       61.3039
+       -65.2944,
+       61.058
       ],
       [
-       -66.0398,
-       61.4325
+       -65.8963,
+       61.1053
       ],
       [
-       -66.688,
-       61.5581
+       -66.5,
+       61.15
       ],
       [
-       -67.3414,
-       61.6806
+       -66.9931,
+       61.3685
+      ],
+      [
+       -67.493,
+       61.5852
       ],
       [
        -68.0,
        61.8
       ],
       [
-       -68.661,
-       61.858
+       -68.6546,
+       61.9163
       ],
       [
-       -69.3244,
-       61.9129
+       -69.3141,
+       62.0294
       ],
       [
-       -69.9902,
-       61.9645
+       -69.9785,
+       62.1394
       ],
       [
-       -70.6581,
-       62.0129
+       -70.6477,
+       62.2462
       ],
       [
-       -71.3281,
-       62.0581
+       -71.3216,
+       62.3497
       ],
       [
        -72.0,
-       62.1
+       62.45
       ],
       [
-       -72.7223,
-       62.1257
+       -72.567,
+       62.591
       ],
       [
-       -73.4457,
-       62.1477
+       -73.1393,
+       62.7297
       ],
       [
-       -74.1701,
-       62.1659
+       -73.717,
+       62.866
       ],
       [
-       -74.8952,
-       62.1803
+       -74.3,
+       63.0
       ],
       [
-       -75.621,
-       62.1909
+       -75.035,
+       62.9705
       ],
       [
-       -76.3471,
-       62.1978
+       -75.7684,
+       62.9371
       ],
       [
-       -77.0735,
-       62.2008
+       -76.5,
+       62.9
       ],
       [
-       -77.8,
-       62.2
+       -77.0505,
+       62.8761
       ],
       [
-       -78.2061,
-       61.9678
+       -77.6,
+       62.85
       ],
       [
-       -78.6061,
-       61.7345
+       -78.0076,
+       62.5678
+      ],
+      [
+       -78.4075,
+       62.2845
+      ],
+      [
+       -78.8,
+       62.0
+      ],
+      [
+       -78.9008,
+       61.75
       ],
       [
        -79.0,
@@ -12325,7 +12840,7 @@
    "id": "mutiny-1611",
    "title": "Mutiny and the open boat",
    "time": "June 1611",
-   "narrative": "The crew mutinied in June 1611. Pricket, one of the mutineers, named Henry Greene and Robert Juet as the leaders, and he told how Hudson, his teenage son John and seven sick or loyal men were put into a shallop, an open boat, and cast adrift. They were given some clothing, powder and shot, pikes, an iron pot and food. Because only the mutineers lived to tell it, the account is one-sided, and the place is not recorded. Pricket's version has been criticised because he wrote to avoid blame.",
+   "narrative": "Most of the crew mutinied in June 1611. Pricket, one of the mutineers, named Henry Greene and Robert Juet as the leaders, and he told how Hudson, his teenage son John and seven sick or loyal men were put into a shallop, an open boat, and cast adrift in Hudson Bay. His journal reports that they were given clothing, powder and shot, some pikes, an iron pot and some food. Accounts of the mutiny are one-sided, because the only survivors were the mutineers and those who went along with them. Some historians have questioned Pricket's account as biased: he knew the survivors would be tried in England for piracy, and the two men he blamed, Greene and Juet, did not survive the voyage home.",
    "positions": {
     "disc": {
      "at": [
@@ -12377,7 +12892,7 @@
       -80.1,
       52.130204
      ],
-     "text": "Hudson and eight others cast adrift",
+     "text": "Hudson's party cast adrift",
      "kind": "death"
     }
    ],
@@ -12417,8 +12932,8 @@
   {
    "id": "return-1611",
    "title": "A ship home, a boat lost",
-   "time": "Summer to autumn 1611",
-   "narrative": "At first the men in the shallop rowed to keep up with the Discovery, but the mutineers set more sail and left the boat behind. Hudson and the eight others were never seen by Europeans again, and later searches, including Thomas Button's in 1612, found nothing. The Discovery made home by way of Ireland, with Juet said to have died of hunger a few days before landfall. Only eight of the thirteen mutineers survived. They were arrested but, as far as the sources show, never punished.",
+   "time": "From late June 1611",
+   "narrative": "Pricket recalled that the men in the shallop rowed for some time to keep up with the Discovery, until the mutineers tired of the pursuit, set more sail and left the boat behind. Hudson and those with him were never seen by Europeans again, and despite later searches, including Thomas Button's in 1612, their fate is unknown. Juet, the navigator on the way home, was said to have died of starvation a few days before the Discovery reached Ireland. Only eight of the thirteen mutineers survived the return voyage. They were arrested in England and some were put on trial, but no punishment was imposed for the mutiny.",
    "positions": {
     "disc": {
      "at": [
@@ -12445,20 +12960,40 @@
        58.0
       ],
       [
-       -78.5,
+       -79.0,
        61.5
       ],
       [
-       -74.0,
+       -78.8,
        62.0
+      ],
+      [
+       -77.6,
+       62.85
+      ],
+      [
+       -76.5,
+       62.9
+      ],
+      [
+       -74.3,
+       63.0
+      ],
+      [
+       -72.0,
+       62.45
       ],
       [
        -68.0,
        61.8
       ],
       [
-       -62.0,
-       60.5
+       -66.5,
+       61.15
+      ],
+      [
+       -63.5,
+       60.9
       ],
       [
        -50.0,
@@ -12492,7 +13027,7 @@
    ],
    "date": {
     "year": 1611,
-    "month": 7,
+    "month": 6,
     "end": {
      "year": 1611,
      "month": 9
@@ -12525,60 +13060,68 @@
        51.442
       ],
       [
-       0.8421,
-       51.6299
+       0.75,
+       51.49
       ],
       [
-       1.3191,
-       51.8159
+       1.1,
+       51.53
       ],
       [
-       1.8,
-       52.0
+       1.3991,
+       51.6654
       ],
       [
-       1.7389,
-       52.3335
+       1.7,
+       51.8
       ],
       [
-       1.677,
-       52.667
+       1.8647,
+       52.0669
       ],
       [
-       1.614,
-       53.0005
+       2.0313,
+       52.3336
       ],
       [
-       1.5501,
-       53.3339
+       2.2,
+       52.6
       ],
       [
-       1.4852,
-       53.6673
+       2.0886,
+       52.9405
       ],
       [
-       1.4192,
-       54.0007
+       1.9754,
+       53.2809
       ],
       [
-       1.3522,
-       54.334
+       1.8604,
+       53.6212
       ],
       [
-       1.2841,
-       54.6673
+       1.7436,
+       53.9614
       ],
       [
-       1.2148,
-       55.0005
+       1.6248,
+       54.3015
       ],
       [
-       1.1444,
-       55.3337
+       1.504,
+       54.6414
       ],
       [
-       1.0728,
-       55.6669
+       1.3812,
+       54.9813
+      ],
+      [
+       1.2563,
+       55.321
+      ],
+      [
+       1.1293,
+       55.6606
       ],
       [
        1.0,
@@ -12993,96 +13536,112 @@
        60.9
       ],
       [
-       -64.1269,
-       61.0376
+       -64.0961,
+       60.9553
       ],
       [
-       -64.7592,
-       61.1722
+       -64.6943,
+       61.008
       ],
       [
-       -65.3968,
-       61.3039
+       -65.2944,
+       61.058
       ],
       [
-       -66.0398,
-       61.4325
+       -65.8963,
+       61.1053
       ],
       [
-       -66.688,
-       61.5581
+       -66.5,
+       61.15
       ],
       [
-       -67.3414,
-       61.6806
+       -66.9931,
+       61.3685
+      ],
+      [
+       -67.493,
+       61.5852
       ],
       [
        -68.0,
        61.8
       ],
       [
-       -68.661,
-       61.858
+       -68.6546,
+       61.9163
       ],
       [
-       -69.3244,
-       61.9129
+       -69.3141,
+       62.0294
       ],
       [
-       -69.9902,
-       61.9645
+       -69.9785,
+       62.1394
       ],
       [
-       -70.6581,
-       62.0129
+       -70.6477,
+       62.2462
       ],
       [
-       -71.3281,
-       62.0581
+       -71.3216,
+       62.3497
       ],
       [
        -72.0,
-       62.1
+       62.45
       ],
       [
-       -72.7223,
-       62.1257
+       -72.567,
+       62.591
       ],
       [
-       -73.4457,
-       62.1477
+       -73.1393,
+       62.7297
       ],
       [
-       -74.1701,
-       62.1659
+       -73.717,
+       62.866
       ],
       [
-       -74.8952,
-       62.1803
+       -74.3,
+       63.0
       ],
       [
-       -75.621,
-       62.1909
+       -75.035,
+       62.9705
       ],
       [
-       -76.3471,
-       62.1978
+       -75.7684,
+       62.9371
       ],
       [
-       -77.0735,
-       62.2008
+       -76.5,
+       62.9
       ],
       [
-       -77.8,
-       62.2
+       -77.0505,
+       62.8761
       ],
       [
-       -78.2061,
-       61.9678
+       -77.6,
+       62.85
       ],
       [
-       -78.6061,
-       61.7345
+       -78.0076,
+       62.5678
+      ],
+      [
+       -78.4075,
+       62.2845
+      ],
+      [
+       -78.8,
+       62.0
+      ],
+      [
+       -78.9008,
+       61.75
       ],
       [
        -79.0,
@@ -13285,208 +13844,228 @@
        58.0
       ],
       [
-       -80.3347,
-       58.3194
+       -80.3635,
+       58.3507
       ],
       [
-       -80.1665,
-       58.6385
+       -80.2243,
+       58.7013
       ],
       [
-       -79.9951,
-       58.9575
+       -80.0823,
+       59.0517
       ],
       [
-       -79.8205,
-       59.2762
+       -79.9373,
+       59.402
       ],
       [
-       -79.6426,
-       59.5946
+       -79.7893,
+       59.7521
       ],
       [
-       -79.4613,
-       59.9129
+       -79.6382,
+       60.1021
       ],
       [
-       -79.2765,
-       60.2308
+       -79.4838,
+       60.4518
       ],
       [
-       -79.0881,
-       60.5485
+       -79.326,
+       60.8014
       ],
       [
-       -78.896,
-       60.866
+       -79.1648,
+       61.1508
       ],
       [
-       -78.7,
-       61.1831
-      ],
-      [
-       -78.5,
+       -79.0,
        61.5
       ],
       [
-       -77.8663,
-       61.5804
+       -78.9008,
+       61.75
       ],
       [
-       -77.2295,
-       61.6578
-      ],
-      [
-       -76.5894,
-       61.7323
-      ],
-      [
-       -75.9464,
-       61.8038
-      ],
-      [
-       -75.3004,
-       61.8722
-      ],
-      [
-       -74.6515,
-       61.9376
-      ],
-      [
-       -74.0,
+       -78.8,
        62.0
       ],
       [
-       -73.2464,
-       61.9893
+       -78.4075,
+       62.2845
       ],
       [
-       -72.4934,
-       61.9745
+       -78.0076,
+       62.5678
       ],
       [
-       -71.7413,
-       61.9556
+       -77.6,
+       62.85
       ],
       [
-       -70.9902,
-       61.9326
+       -77.0505,
+       62.8761
       ],
       [
-       -70.2403,
-       61.9056
+       -76.5,
+       62.9
       ],
       [
-       -69.4919,
-       61.8744
+       -75.7684,
+       62.9371
       ],
       [
-       -68.745,
-       61.8392
+       -75.035,
+       62.9705
+      ],
+      [
+       -74.3,
+       63.0
+      ],
+      [
+       -73.717,
+       62.866
+      ],
+      [
+       -73.1393,
+       62.7297
+      ],
+      [
+       -72.567,
+       62.591
+      ],
+      [
+       -72.0,
+       62.45
+      ],
+      [
+       -71.3216,
+       62.3497
+      ],
+      [
+       -70.6477,
+       62.2462
+      ],
+      [
+       -69.9785,
+       62.1394
+      ],
+      [
+       -69.3141,
+       62.0294
+      ],
+      [
+       -68.6546,
+       61.9163
       ],
       [
        -68.0,
        61.8
       ],
       [
-       -67.3091,
-       61.6689
+       -67.493,
+       61.5852
       ],
       [
-       -66.6242,
-       61.5343
+       -66.9931,
+       61.3685
       ],
       [
-       -65.9453,
-       61.3964
+       -66.5,
+       61.15
       ],
       [
-       -65.2723,
-       61.2551
+       -65.8963,
+       61.1053
       ],
       [
-       -64.6055,
-       61.1105
+       -65.2944,
+       61.058
       ],
       [
-       -63.9448,
-       60.9626
+       -64.6943,
+       61.008
       ],
       [
-       -63.2903,
-       60.8115
+       -64.0961,
+       60.9553
       ],
       [
-       -62.642,
-       60.6573
+       -63.5,
+       60.9
       ],
       [
-       -62.0,
-       60.5
+       -62.7853,
+       60.9129
       ],
       [
-       -61.2974,
-       60.5298
+       -62.0702,
+       60.9221
       ],
       [
-       -60.5935,
-       60.5559
+       -61.3547,
+       60.9274
       ],
       [
-       -59.8886,
-       60.5782
+       -60.639,
+       60.929
       ],
       [
-       -59.1828,
-       60.5969
+       -59.9234,
+       60.9268
       ],
       [
-       -58.4763,
-       60.6118
+       -59.208,
+       60.9207
       ],
       [
-       -57.7692,
-       60.623
+       -58.4929,
+       60.9109
       ],
       [
-       -57.0617,
-       60.6305
+       -57.7783,
+       60.8973
       ],
       [
-       -56.3539,
-       60.6342
+       -57.0644,
+       60.8799
       ],
       [
-       -55.6461,
-       60.6342
+       -56.3514,
+       60.8587
       ],
       [
-       -54.9383,
-       60.6305
+       -55.6395,
+       60.8338
       ],
       [
-       -54.2308,
-       60.623
+       -54.9287,
+       60.8051
       ],
       [
-       -53.5237,
-       60.6118
+       -54.2192,
+       60.7726
       ],
       [
-       -52.8172,
-       60.5969
+       -53.5113,
+       60.7364
       ],
       [
-       -52.1114,
-       60.5782
+       -52.8051,
+       60.6965
       ],
       [
-       -51.4065,
-       60.5559
+       -52.1007,
+       60.6529
       ],
       [
-       -50.7026,
-       60.5298
+       -51.3983,
+       60.6056
+      ],
+      [
+       -50.698,
+       60.5546
       ],
       [
        -50.0,

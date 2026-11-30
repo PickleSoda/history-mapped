@@ -26,9 +26,9 @@
   ],
   "zoom": 2.6
  },
- "intro": "Ernest Shackleton meant to make the first crossing of the Antarctic continent, from the Weddell Sea by way of the Pole to the\n            Ross Sea, with a second ship laying supply depots from the other side. Endurance sailed in August 1914 and was beset in the\n            Weddell pack before she could land a shore party. She drifted with the ice for ten months and was crushed. The men\n            then lived on floes, took three lifeboats to Elephant Island, and sent six men in the James Caird to South Georgia. Three of\n            them crossed the island on foot to reach help. After four attempts the Chilean tug Yelcho took everyone off the island in\n            August 1916. The Ross Sea party carried out its own ordeal on the other side of the continent.",
+ "intro": "Ernest Shackleton meant to make the first crossing of the Antarctic continent, from the Weddell Sea by way of the Pole to the\n            Ross Sea, with a supporting party, landed by a second ship, laying supply depots from the other side. Endurance sailed in\n            August 1914 and was beset in the Weddell pack before she could land a shore party. She drifted north with the ice through\n            the winter of 1915 and was crushed. The men\n            then lived on floes, took three lifeboats to Elephant Island, and sent six men in the James Caird to South Georgia. Three of\n            them crossed the island on foot to reach help. After four attempts the Chilean tug Yelcho took everyone off the island in\n            August 1916. The Ross Sea party carried out its own ordeal on the other side of the continent.",
  "outcome": "The crossing was never made, but every man of the Weddell Sea party survived. The Ross Sea party laid its depots at the cost\n            of three lives and was relieved in January 1917.",
- "uncertainty": "The outward sea lanes, the drift line between the dated fixes, Ocean and Patience Camp, the boat passage, the James\n            Caird's track, the South Georgia walking line and the rescue ships' courses are reconstructed. The Ross Sea party is shown as\n            sites only: its depot journeys and Aurora's drift are not traced, and no leg is drawn between the two sectors.",
+ "uncertainty": "The outward sea lanes, the drift line between the dated fixes, Ocean and Patience Camp, the boat passage, the James\n            Caird's track, the South Georgia walking line and the rescue ships' courses are reconstructed. The Ross Sea party is shown as\n            sites only: its depot journeys and Aurora's drift are not traced, and no leg is drawn between the two sectors. Accounts\n            differ in places. One has a storm on 18 May delay the South Georgia crossing until the early hours of 19 May, with\n            Stromness reached on 20 May; another has the three men set out early on 18 May and a whale catcher sent for the others on\n            the evening of 19 May. One calls Stromness Endurance's last port of call on the way out; another gives Grytviken. One has\n            the Uruguayan trawler start south on 10 June and the schooner Emma, found through her owner at Punta Arenas, beaten by the\n            pack; another has the Uruguayan mission launched on 9 June and Emma found while Shackleton searched the Falkland Islands,\n            her engine failing.",
  "legend": [
   {
    "swatch": "#1d4ed8",
@@ -1257,12 +1257,20 @@
      -62.4
     ],
     [
-     -54.1552,
-     -61.9504
+     -54.2065,
+     -61.9006
     ],
     [
-     -54.5,
-     -61.5
+     -54.6,
+     -61.4
+    ],
+    [
+     -54.45,
+     -61.12
+    ],
+    [
+     -54.68,
+     -61.05
     ],
     [
      -54.861,
@@ -1427,24 +1435,76 @@
      -57.0
     ],
     [
-     -48.8399,
-     -57.6122
+     -48.9978,
+     -57.6975
     ],
     [
-     -49.7084,
-     -58.2187
+     -50.0345,
+     -58.3868
     ],
     [
-     -50.6069,
-     -58.819
+     -51.1123,
+     -59.0673
     ],
     [
-     -51.537,
-     -59.4129
+     -52.2333,
+     -59.7386
     ],
     [
-     -52.5,
-     -60.0
+     -53.4,
+     -60.4
+    ],
+    [
+     -53.8802,
+     -59.6705
+    ],
+    [
+     -54.3399,
+     -58.9393
+    ],
+    [
+     -54.7806,
+     -58.2066
+    ],
+    [
+     -55.2034,
+     -57.4724
+    ],
+    [
+     -55.6095,
+     -56.7368
+    ],
+    [
+     -56.0,
+     -56.0
+    ],
+    [
+     -56.3036,
+     -55.1513
+    ],
+    [
+     -56.5946,
+     -54.302
+    ],
+    [
+     -56.8738,
+     -53.4519
+    ],
+    [
+     -57.142,
+     -52.6013
+    ],
+    [
+     -57.4,
+     -51.75
+    ],
+    [
+     -57.72,
+     -51.66
+    ],
+    [
+     -57.857,
+     -51.693
     ]
    ],
    "active": false,
@@ -1600,7 +1660,7 @@
    "id": "outbound",
    "title": "Endurance sails south",
    "time": "August - December 1914",
-   "narrative": "Shackleton's plan was to land a party on the Weddell Sea coast and march across the continent by way of the Pole, while a second ship laid supply depots from the Ross Sea. Endurance left Plymouth on 8 August 1914 without him, reached Buenos Aires, where he joined, and took on Hurley, Bakewell and the stowaway Blackborow. She arrived at South Georgia on 5 November, and after a month at the Grytviken whaling station she sailed for the ice on 5 December.",
+   "narrative": "Shackleton's plan was to land a party on the Weddell Sea coast and march across the continent by way of the Pole, while a supporting party, carried by a second ship, laid supply depots from the Ross Sea. Endurance left Plymouth on 8 August 1914 without him and reached Buenos Aires, where he rejoined her and Hurley, Bakewell and the stowaway Blackborow came aboard. She arrived at South Georgia on 5 November, and after a month at the Grytviken whaling station she sailed for the ice on 5 December.",
    "positions": {
     "endurance": {
      "at": [
@@ -1619,20 +1679,40 @@
        50.371
       ],
       [
+       -9.5,
+       46.0
+      ],
+      [
        -18.0,
        30.0
+      ],
+      [
+       -28.0,
+       8.0
       ],
       [
        -33.0,
        -5.0
       ],
       [
+       -39.0,
+       -22.0
+      ],
+      [
        -50.0,
+       -35.0
+      ],
+      [
+       -56.5,
        -35.0
       ],
       [
        -58.389,
        -34.61
+      ],
+      [
+       -55.0,
+       -38.0
       ],
       [
        -50.0,
@@ -1641,6 +1721,10 @@
       [
        -44.0,
        -50.0
+      ],
+      [
+       -35.5,
+       -53.4
       ],
       [
        -36.51,
@@ -1680,7 +1764,7 @@
     {
      "name": "Grytviken",
      "wikidata": "Q185672",
-     "role": "last port before the ice"
+     "role": "month-long halt before the ice"
     },
     {
      "name": "Perce Blackborow",
@@ -2301,7 +2385,7 @@
    "id": "pack",
    "title": "Into the Weddell pack",
    "time": "December 1914 - January 1915",
-   "narrative": "Pack ice appeared as far north as 57 degrees south, earlier than Shackleton had hoped, and the ship spent days stopped or threading leads. From 22 December the way opened and she ran deep into the Weddell Sea. In the second week of January she skirted the ice cliffs of Coats Land and named the Caird Coast. Vahsel Bay, the intended base, lay beyond; a glacier bay passed on 15 January was judged too far north, a choice Shackleton later regretted.",
+   "narrative": "Pack ice appeared as far north as 57 degrees south, earlier than Shackleton had hoped, and the ship spent days stopped or threading leads. From 22 December the way opened and she ran deep into the Weddell Sea. A run south on 7-10 January brought her close to the ice walls of Coats Land. On 15 January she came abreast of a glacier bay that looked a good landing place, but Shackleton judged it too far north of Vahsel Bay, the intended base, a decision he later regretted. On 17 January, at 76 degrees 27 minutes south, he named the faintly seen land the Caird Coast, after his principal backer.",
    "positions": {
     "endurance": {
      "at": [
@@ -2511,9 +2595,9 @@
   },
   {
    "id": "ross",
-   "title": "The Ross Sea party across the continent",
+   "title": "The Ross Sea party on the far side",
    "time": "January 1915 - January 1917",
-   "narrative": "On the far side of Antarctica a second ship, Aurora, reached McMurdo Sound on 15 January 1915 to lay depots for a crossing that was never to happen. In May she broke from her moorings in a gale and drifted away in the ice, leaving the shore party short of supplies. They still laid the depots to the foot of the Beardmore Glacier. Chaplain Spencer-Smith died, and Mackintosh and Hayward vanished on the sea ice in May 1916. The survivors were taken off by Aurora in January 1917.",
+   "narrative": "On the far side of Antarctica a second ship, Aurora, reached McMurdo Sound on 15 January 1915 with the party that was to lay depots for a crossing that never happened. In May she broke from her moorings in a gale and drifted away in the ice, leaving the shore party short of supplies. They still laid the depots to the foot of the Beardmore Glacier. Chaplain Spencer-Smith died, and Mackintosh and Hayward vanished on the sea ice in May 1916. The survivors were taken off by Aurora in January 1917.",
    "positions": {
     "endurance": {
      "state": "hidden"
@@ -2918,7 +3002,7 @@
    "id": "camps",
    "title": "Ocean Camp and Patience Camp",
    "time": "November 1915 - April 1916",
-   "narrative": "The ice carried the camp north at times seven miles a day. A second march began on 23 December, but twelve miles of hauling cost a week and Shackleton halted it on 29 December: three hundred days to reach land. Patience Camp became home for over three months. The dogs were shot, seal meat became the staple, and by 17 March the floe lay level with Paulet Island but about 60 nautical miles to its east, too far across broken ice to reach.",
+   "narrative": "The ice carried the camp north at times seven miles a day. A second march began on 23 December through soft snow and pressure ridges. On 27 December McNish refused to work until Shackleton brought him to heel. Two days later, with only seven and a half miles made in seven days, Shackleton called a halt: it would take over three hundred days to reach land. Patience Camp became home for over three months. The dogs were shot, seal meat became the staple, and by 17 March the floe lay level with Paulet Island but about 60 nautical miles to its east, too far across broken ice to reach.",
    "positions": {
     "party": {
      "at": [
@@ -3058,7 +3142,7 @@
    "id": "boats",
    "title": "Three boats to Elephant Island",
    "time": "April 1916",
-   "narrative": "On 8 April the floe split under the camp. Next afternoon three boats were launched: Shackleton in the James Caird, Worsley in the Dudley Docker and Crean effectively commanding the Stancomb Wills. They worked through leads, hauled out onto floes at night and soaked in icy water. On 14 April they lay off Elephant Island, whose south-east shore was cliff and glacier. They rounded to a narrow beach on the north side, then moved a few miles west to a spit later named Cape Wild.",
+   "narrative": "On 8 April the floe split under the camp. Next afternoon three boats were launched: Shackleton in the James Caird, Worsley in the Dudley Docker and Crean effectively commanding the Stancomb Wills. They worked through leads, often tied up to floes or dragged onto them to camp, and were soaked in icy water. On 14 April they lay off Elephant Island, whose south-east shore was cliff and glacier. Next day they rounded the eastern point to a narrow beach on the north side, then moved seven miles west to a long spit later named Cape Wild.",
    "positions": {
     "endurance": {
      "state": "hidden"
@@ -3084,8 +3168,16 @@
        -62.4
       ],
       [
-       -54.5,
-       -61.5
+       -54.6,
+       -61.4
+      ],
+      [
+       -54.45,
+       -61.12
+      ],
+      [
+       -54.68,
+       -61.05
       ],
       [
        -54.861,
@@ -3144,12 +3236,20 @@
        -62.4
       ],
       [
-       -54.1552,
-       -61.9504
+       -54.2065,
+       -61.9006
       ],
       [
-       -54.5,
-       -61.5
+       -54.6,
+       -61.4
+      ],
+      [
+       -54.45,
+       -61.12
+      ],
+      [
+       -54.68,
+       -61.05
       ],
       [
        -54.861,
@@ -3215,7 +3315,7 @@
    "id": "caird",
    "title": "The voyage of the James Caird",
    "time": "April - May 1916",
-   "narrative": "Shackleton chose Worsley, Crean, McNish, Vincent and McCarthy for an 800-mile run to South Georgia in the 22.5-foot James Caird, launched 24 April with four weeks of food. Worsley's navigation depended on rare sights of the sun. Ice built up on the hull, a gale on 5 May brought the largest waves Shackleton had seen in 26 years at sea, and South Georgia was sighted on 8 May. Hurricane winds delayed the landing at King Haakon Bay until 10 May.",
+   "narrative": "Shackleton chose Worsley, Crean, McNish, Vincent and McCarthy for an 800-mile run to South Georgia in the 22.5-foot James Caird, launched 24 April with four weeks of food. Worsley's navigation depended on brief sightings of the sun. Ice built up on the hull, a gale on 5 May brought the largest waves Shackleton had seen in 26 years at sea, and South Georgia was sighted on 8 May. Hurricane winds delayed the landing at King Haakon Bay until 10 May.",
    "positions": {
     "caird": {
      "at": [
@@ -3373,7 +3473,7 @@
    "id": "crossing",
    "title": "Across South Georgia",
    "time": "May 1916",
-   "narrative": "The boat was no longer fit for another sea passage, so Shackleton, Worsley and Crean left the others at Peggotty Camp and crossed the island's unmapped interior on foot, setting out about 3 a.m. on 19 May in clear weather. The goal was Stromness, the whaling station where Endurance had last called, about 26 miles away over the Allardyce Range. Prince Olav Harbour lay nearer, but was thought empty in winter.",
+   "narrative": "The boat was no longer fit for another sea passage, so Shackleton, Worsley and Crean left the others at Peggotty Camp and crossed the island's unmapped interior on foot. After a storm the sky cleared by two in the morning, and an hour later they set out. The goal was the whaling station at Stromness, about 26 miles away across the edge of the Allardyce Range. Prince Olav Harbour lay nearer, but was thought empty in winter. The march over the mountains and glaciers took some 36 hours.",
    "positions": {
     "caird": {
      "state": "hidden"
@@ -3477,12 +3577,12 @@
    "id": "attempts",
    "title": "Three failed rescue attempts",
    "time": "May - July 1916",
-   "narrative": "Worsley guided a whaler to Peggotty Camp, and all six of the James Caird party were safe by 21 May. Shackleton then needed a ship. The whaler Southern Sky left on 22 May but met pack 70 miles short of Elephant Island and went to Port Stanley. A trawler lent by Uruguay sailed on 10 June, and the schooner Emma left Punta Arenas on 12 July. The pack turned both back, and the Admiralty offered nothing before October.",
+   "narrative": "Worsley guided a whaler to Peggotty Camp, and all six of the James Caird party were safe by 21 May. Shackleton then needed a ship. The whaler Southern Sky was ready to sail by the morning of 22 May but met pack 70 miles short of Elephant Island and went to Port Stanley, where the Admiralty told him nothing was available before October. A trawler lent by Uruguay started south on 10 June and was stopped by the ice. The schooner Emma left on 12 July and also failed to reach the island.",
    "positions": {
     "rescue": {
      "at": [
-      -52.5,
-      -60.0
+      -57.857,
+      -51.693
      ]
     }
    },
@@ -3504,8 +3604,24 @@
        -57.0
       ],
       [
-       -52.5,
-       -60.0
+       -53.4,
+       -60.4
+      ],
+      [
+       -56.0,
+       -56.0
+      ],
+      [
+       -57.4,
+       -51.75
+      ],
+      [
+       -57.72,
+       -51.66
+      ],
+      [
+       -57.857,
+       -51.693
       ]
      ],
      "conjectural": true
@@ -3592,24 +3708,76 @@
        -57.0
       ],
       [
-       -48.8399,
-       -57.6122
+       -48.9978,
+       -57.6975
       ],
       [
-       -49.7084,
-       -58.2187
+       -50.0345,
+       -58.3868
       ],
       [
-       -50.6069,
-       -58.819
+       -51.1123,
+       -59.0673
       ],
       [
-       -51.537,
-       -59.4129
+       -52.2333,
+       -59.7386
       ],
       [
-       -52.5,
-       -60.0
+       -53.4,
+       -60.4
+      ],
+      [
+       -53.8802,
+       -59.6705
+      ],
+      [
+       -54.3399,
+       -58.9393
+      ],
+      [
+       -54.7806,
+       -58.2066
+      ],
+      [
+       -55.2034,
+       -57.4724
+      ],
+      [
+       -55.6095,
+       -56.7368
+      ],
+      [
+       -56.0,
+       -56.0
+      ],
+      [
+       -56.3036,
+       -55.1513
+      ],
+      [
+       -56.5946,
+       -54.302
+      ],
+      [
+       -56.8738,
+       -53.4519
+      ],
+      [
+       -57.142,
+       -52.6013
+      ],
+      [
+       -57.4,
+       -51.75
+      ],
+      [
+       -57.72,
+       -51.66
+      ],
+      [
+       -57.857,
+       -51.693
       ]
      ]
     },
@@ -3798,7 +3966,7 @@
    "id": "end",
    "title": "Home, and the end of the Ross Sea party",
    "time": "January 1917",
-   "narrative": "Every man of the Weddell Sea party had come through alive. Elsewhere the cost was heavier. On 10 January 1917 the refitted Aurora reached Cape Evans to take off the Ross Sea party, having been held back by lack of money. Shackleton sailed in her as a supernumerary officer, since the governments that financed the relief had denied him command. Three men of that party had died. The crossing was never attempted, but the survival is the expedition's lasting record.",
+   "narrative": "Every man of the Weddell Sea party had come through alive. Elsewhere the cost was heavier. On 10 January 1917 the refitted Aurora reached Cape Evans to take off the Ross Sea party, having been held back by lack of money. Shackleton sailed in her as a supernumerary officer, since the governments that financed the relief had denied him command. Three men of that party had died. The crossing was never attempted, but the expedition came to be recognised as an epic feat of endurance.",
    "positions": {
     "yelcho": {
      "state": "hidden"

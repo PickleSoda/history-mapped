@@ -24,9 +24,9 @@
   ],
   "zoom": 3.4
  },
- "intro": "From the late second century BC the Mediterranean had no fleet strong enough to keep order. Carthage was destroyed, the Seleucids and Ptolemies were failing, and Rome relied on hired ships. Pirate fleets grew out of Cilicia, on the rugged south coast of Asia Minor, and out of independent Crete. They fed the Roman slave markets, plundered coasts and temples, ransomed notables and, by 68 BC, burned ships in Rome's own port of Ostia. Rome's earlier expeditions, under Antonius and Servilius, pushed them back without ending the threat. Then Pompey, with a command that covered the whole sea, cleared the west and cornered the east in a campaign the sources reckon at eighty-nine days.",
+ "intro": "From the late second century BC the Mediterranean had no fleet strong enough to keep order. Carthage was destroyed, the Seleucids and Ptolemies were failing, and Rome relied on hired ships. Pirate fleets grew out of Cilicia, on the rugged south coast of Asia Minor, and out of independent Crete. They fed the Roman slave markets, plundered coasts and temples, ransomed notables and, by 68 BC, burned ships in Rome's own port of Ostia. Rome's earlier expeditions, under Antonius and Servilius, pushed them back without ending the threat. Then Pompey, with a command that covered the whole sea, cleared the west and cornered the east in a campaign of eighty-nine days.",
  "outcome": "Pompey broke the Cilician pirates' power in a single campaign and resettled many of them on the southern coast of Asia Minor.",
- "uncertainty": "Every sea route, the Cilician and Cretan strongholds, the pirate-reach region, Servilius's coast, the district map and the resettlement area are reconstructions drawn from the article's prose, not traced by the sources. The place of Caesar's capture and of Clodius's capture is not given; Pompey's start from Ostia and his eastern start from Brundisium are conjectural. Sources conflict on dating: the article gives Pompey's campaign as 66 BC but the command and sweep are usually placed in 67 BC; here they are shown at 67 BC. Plutarch's 1,000 ships and 400 towns, and Strabo's 1,300 destroyed ships, are ancient figures. The Sertorius episode is left out because the sources give no date.",
+ "uncertainty": "Sea routes, strongholds and regions are approximate reconstructions. The places of Caesar's and Clodius's capture are not given, and Pompey's tracks and start ports are conjectures. Dates for Pompey's campaign differ: the lex Gabinia was passed and the battle at Coracesium fought in 67 BC, and Pompey's defeat of the pirates is placed in that year, but another account sets the 89-day campaign in the summer of 66 BC and dates the pirates' suppression to 67-66 BC; the story follows 67 BC. Pompey's dispositions are given as thirteen districts, each with its own fleet and commander, and as fifteen legates with set areas to patrol; the law let him appoint 25 legates. The commander of 102 BC was Marcus Antonius the Orator, though one account names him Marcus Antonius Creticus, who was his son. Caesar's capture was a story later much embellished: the recorded fifty-talent ransom is considered literary embellishment, and the pirates were more likely sold into slavery, as Velleius Paterculus has it, than executed. Clodius's release is told two ways: the pirates, amused by Ptolemy's offer of only two talents, let him go anyway; or, after he appealed to Ptolemy, he was ransomed or released as a gesture of good will. Plutarch's 1,000 pirate ships and 400 captured towns, and Strabo's 1,300 destroyed ships, are ancient figures; a figure of 10,000 slaves passing through the Delos markets in a single day at their height is given without a named authority.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -43,6 +43,46 @@
   {
    "title": "Cilician pirates - Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Cilician_pirates",
+   "kind": "web"
+  },
+  {
+   "title": "Pompey - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pompey",
+   "kind": "web"
+  },
+  {
+   "title": "Lex Gabinia de piratis persequendis - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lex_Gabinia_de_piratis_persequendis",
+   "kind": "web"
+  },
+  {
+   "title": "Third Servile War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Third_Servile_War",
+   "kind": "web"
+  },
+  {
+   "title": "Julius Caesar - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Julius_Caesar",
+   "kind": "web"
+  },
+  {
+   "title": "Ostia Antica - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ostia_Antica",
+   "kind": "web"
+  },
+  {
+   "title": "Publius Clodius Pulcher - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Publius_Clodius_Pulcher",
+   "kind": "web"
+  },
+  {
+   "title": "Delos - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Delos",
+   "kind": "web"
+  },
+  {
+   "title": "Marcus Antonius (orator) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Marcus_Antonius_(orator)",
    "kind": "web"
   }
  ],
@@ -74,6 +114,12 @@
    "side": "pirates",
    "kind": "fleet",
    "label": "Cretan pirate fleet"
+  },
+  {
+   "id": "raiders",
+   "side": "pirates",
+   "kind": "fleet",
+   "label": "Cilician pirate squadron"
   },
   {
    "id": "servilius",
@@ -166,7 +212,8 @@
    ],
    "active": false,
    "entity": {
-    "name": "Ostia"
+    "name": "Ostia",
+    "wikidata": "Q1012797"
    }
   },
   {
@@ -233,12 +280,16 @@
      36.5436
     ],
     [
-     30.9969,
-     36.4374
+     31.2472,
+     36.2741
     ],
     [
-     29.9969,
-     36.3229
+     30.5,
+     36.0
+    ],
+    [
+     29.6,
+     36.05
     ],
     [
      29.0,
@@ -684,56 +735,60 @@
    "label": "Thirteen districts of the sea",
    "area": [
     [
-     30.8291,
-     31.3008
+     30.0045,
+     30.6678
     ],
     [
-     30.7305,
-     30.8243
+     29.6897,
+     30.6896
     ],
     [
-     30.4911,
-     30.5727
+     -5.7836,
+     35.2405
     ],
     [
-     30.1557,
-     30.4227
+     -6.2502,
+     35.3746
     ],
     [
-     29.5924,
-     30.4354
+     -6.4669,
+     35.7314
     ],
     [
-     -5.7751,
-     34.9748
+     -6.3085,
+     36.1103
     ],
     [
-     -6.4687,
-     35.1752
+     2.6063,
+     43.4544
     ],
     [
-     -6.7979,
-     35.7051
+     13.106,
+     45.5334
     ],
     [
-     -6.681,
-     36.1457
+     36.364,
+     37.0494
     ],
     [
-     -6.2792,
-     36.4661
+     36.5622,
+     36.8929
     ],
     [
-     12.3856,
-     42.5585
+     36.6632,
+     36.6864
     ],
     [
-     29.6257,
-     37.1331
+     36.6502,
+     36.4653
     ],
     [
-     29.9987,
-     36.6063
+     35.1111,
+     31.481
+    ],
+    [
+     34.6837,
+     31.2684
     ]
    ],
    "active": false,
@@ -801,7 +856,7 @@
    "id": "havens",
    "title": "Cilicia and Crete as havens",
    "time": "c. 100 BC",
-   "narrative": "By 100 BC no sea power was left in the Mediterranean to police it. Carthage was gone, the Seleucids were weak and Rome, a land power, kept only the nearer Tyrrhenian and Adriatic. Pirates organised themselves into fleets from the rugged coast of Cilicia, where good harbours were easy to defend, and from independent Crete. Marcus Antonius had led Rome's first expedition against Cilicia in 102 BC and won a triumph, but the pirates only withdrew to Crete and soon came back. Rome looked away again for more than two decades.",
+   "narrative": "No strong sea power was left in the Mediterranean to police it. Carthage was gone, the Seleucids were weak and Rome, a land power, kept only the nearer Tyrrhenian and Adriatic. Pirates organised themselves into fleets from the rugged coast of Cilicia, where good harbours were easy to defend, and from independent Crete. Marcus Antonius had led Rome's first expedition against Cilicia in 102 BC and celebrated a triumph in 100 BC, but the pirates only withdrew to Crete and soon came back. Rome looked away again for more than two decades.",
    "positions": {
     "piratescil": {
      "at": [
@@ -911,8 +966,8 @@
   {
    "id": "delos",
    "title": "Slaves for Rome",
-   "time": "from c. 100 BC",
-   "narrative": "Slaving paid for the pirates' fleets. Roman estates, above all in Sicily, ran on bought labour, and when Rome was not at war the pirates were its steadiest supplier. Delos became the centre of the trade, with Rhodes and Alexandria as other markets; at its height the sources say ten thousand people could pass through Delos in a single day. Business interests in Rome profited and lobbied for inaction, one reason the Senate let the problem grow.",
+   "time": "c. 100-67 BC",
+   "narrative": "Slavery was one of the pirates' main sources of income. Roman estates, above all in Sicily, ran on slave labour, and when Rome was not at war the pirates were its most consistent supplier. Delos became the centre of the trade, where Roman traders bought tens of thousands of slaves taken by the Cilician pirates or in the wars that followed the break-up of the Seleucid Empire; Rhodes and Alexandria were other markets. Powerful interest groups in Rome, mainly the business class, lobbied for inaction.",
    "positions": {
     "piratescil": {
      "at": [
@@ -929,6 +984,14 @@
       [
        31.9997,
        36.5436
+      ],
+      [
+       30.5,
+       36.0
+      ],
+      [
+       29.6,
+       36.05
       ],
       [
        29.0,
@@ -973,7 +1036,7 @@
     {
      "name": "Ptolemaic Kingdom",
      "wikidata": "Q2320005",
-     "role": "market and victim",
+     "role": "ruled Alexandria, a slave market",
      "show": true
     }
    ],
@@ -995,28 +1058,36 @@
        36.5436
       ],
       [
-       31.5696,
-       36.4991
+       31.6228,
+       36.4095
       ],
       [
-       31.14,
-       36.4531
+       31.2472,
+       36.2741
       ],
       [
-       30.7109,
-       36.4055
+       30.873,
+       36.1377
       ],
       [
-       30.2823,
-       36.3564
+       30.5,
+       36.0
       ],
       [
-       29.8543,
-       36.3058
+       30.2001,
+       36.0174
       ],
       [
-       29.4269,
-       36.2537
+       29.9001,
+       36.0341
+      ],
+      [
+       29.6,
+       36.05
+      ],
+      [
+       29.3003,
+       36.1254
       ],
       [
        29.0,
@@ -1070,7 +1141,48 @@
    "id": "mithridates",
    "title": "War feeds the pirates",
    "time": "89-85 BC",
-   "narrative": "The First Mithridatic War stripped Asia of its livelihoods, and Appian said that ruined people took to the sea, first in small boats and then in larger ships. When the war ended the piracy did not. Squadrons besieged towns, kidnapped the wealthy for ransom and used the Crags of Cilicia at Coracesium as their chief anchorage, drawing men from Pamphylia, Pontus, Cyprus and Syria. Plutarch added that Mithridates later encouraged them, and that Roman civil wars left the sea unguarded.",
+   "narrative": "Appian traced the escalation to the First Mithridatic War: when Mithridates plundered the Roman province of Asia, people who lost their livelihood took to the sea, first in a few small boats and then, as the war dragged on, in larger ships. When the war ended the piracy did not. Squadrons besieged towns, kidnapped the wealthy for ransom and made the Crags of Cilicia, the promontory of Coracesium, their main base, drawing men from Pamphylia, Pontus, Cyprus and Syria. Plutarch tied the pirates' growing boldness to Mithridates' later war with Rome, from 73 BC, and to the Roman civil wars that left the sea unguarded.",
+   "positions": {
+    "piratescil": {
+     "at": [
+      31.9997,
+      36.5436
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "piratescil",
+     "type": "sail",
+     "path": [
+      [
+       25.2711,
+       37.3911
+      ],
+      [
+       27.0,
+       36.7
+      ],
+      [
+       29.0,
+       36.2
+      ],
+      [
+       29.6,
+       36.05
+      ],
+      [
+       30.5,
+       36.0
+      ],
+      [
+       31.9997,
+       36.5436
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
    "date": {
     "year": -89,
     "end": {
@@ -1165,7 +1277,7 @@
    "id": "servilius",
    "title": "Servilius against the coast",
    "time": "78-74 BC",
-   "narrative": "Publius Servilius Vatia was given Cilicia and a command against the pirates in 79 BC and spent the next years on it. He won several naval victories off Cilicia and took the coasts of nearby Lycia and Pamphylia. He earned the name Isauricus by defeating the Isauri in the Taurus and joining Isauria to the province. Appian judged that he and Murena before him achieved nothing lasting: much of the flat Cilicia belonged to Armenia and rugged Cilicia stayed in pirate hands.",
+   "narrative": "Publius Servilius Vatia was given Cilicia and a command against the pirates in 79 BC and spent the next years on it. He won several naval victories off Cilicia and took the coasts of nearby Lycia and Pamphylia. He defeated the Isauri in the Taurus, earning the name Isauricus, and joined Isauria to the province. Yet much of flat Cilicia belonged to the kingdom of Armenia and rugged Cilicia stayed in pirate hands. His campaign gave only temporary relief, and Appian judged that neither he nor Murena before him accomplished anything against the pirates.",
    "positions": {
     "servilius": {
      "at": [
@@ -1184,8 +1296,16 @@
        36.1
       ],
       [
-       29.8,
-       36.2
+       29.6,
+       36.05
+      ],
+      [
+       30.5,
+       36.05
+      ],
+      [
+       30.7,
+       36.3
       ],
       [
        30.6,
@@ -1215,7 +1335,7 @@
      "role": "Roman commander"
     },
     {
-     "name": "Rome",
+     "name": "Roman Republic",
      "wikidata": "Q17167",
      "role": "sent him",
      "show": true
@@ -1291,7 +1411,7 @@
    "id": "caesar",
    "title": "Caesar taken for ransom",
    "time": "75 BC",
-   "narrative": "On his way to study oratory at Rhodes, the young Julius Caesar was seized by pirates in 75 BC. They asked twenty talents; he told them he was worth fifty, and his retinue raised the sum in nearby cities. Once freed he gathered ships and men, caught the pirates and had them crucified, as he had promised in jest during his captivity, merciful only in cutting their throats first. The story shows how freely the pirates took Roman prisoners and how Rome's elite answered them privately.",
+   "narrative": "On his way to Rhodes to study oratory, the young Julius Caesar was seized by pirates in 75 BC and held for ransom. He is said to have felt insulted at a demand of twenty talents and to have insisted on fifty, a sum more suited to his status; his retinue raised the money in the local cities. Plutarch and Suetonius tell that he was freed after paying fifty talents and returned with a fleet to capture and execute the pirates. He is said to have crucified them, as he had promised during his captivity, a promise the pirates had taken as a joke, though as a form of leniency he first had their throats cut.",
    "positions": {
     "servilius": {
      "state": "hidden"
@@ -1330,7 +1450,7 @@
       26.5,
       36.9
      ],
-     "text": "Ransom 50 talents (not 20)",
+     "text": "Ransom 50 talents (Plutarch, Suetonius)",
      "kind": "event",
      "conjectural": true
     }
@@ -1362,38 +1482,40 @@
    "id": "spartacus",
    "title": "The deal with Spartacus",
    "time": "71 BC",
-   "narrative": "During the Third Servile War the rebel leader Spartacus is said to have bargained with the pirates to ferry his men to Sicily, the island of the great slave estates. In 71 BC the pirates abandoned him and the plan collapsed. The anecdote shows pirates acting as an independent naval power that could be bought, and it hints at how far their dealings reached from Cilicia into Italian waters. The place of the bargain is not given, so the arrow is only a general sketch.",
+   "narrative": "During the Third Servile War the rebel leader Spartacus, driven south to the straits near Messina, made a bargain with Cilician pirates, by Plutarch's account, to carry him and some 2,000 of his men to Sicily, the island of the great slave estates, where he meant to stir a slave revolt. In 71 BC the pirates took his payment and abandoned him, and he had to give up the crossing. By then the pirates roamed the whole Mediterranean and attacked the towns of Italy itself.",
    "positions": {
     "caesar": {
      "state": "hidden"
     },
+    "piratescil": {
+     "state": "hidden"
+    },
     "piratescrete": {
+     "state": "hidden"
+    },
+    "raiders": {
      "at": [
-      15.0,
-      36.5
+      15.5,
+      37.9
      ]
     }
    },
    "moves": [
     {
-     "unit": "piratescrete",
+     "unit": "raiders",
      "type": "sail",
      "path": [
       [
-       24.893,
-       35.31
+       18.5,
+       37.2
       ],
       [
-       22.0,
-       35.0
+       16.0,
+       37.75
       ],
       [
-       18.0,
-       36.0
-      ],
-      [
-       15.0,
-       36.5
+       15.5,
+       37.9
       ]
      ],
      "conjectural": true
@@ -1411,7 +1533,17 @@
    },
    "entities": [
     {
-     "name": "Rome",
+     "name": "Third Servile War",
+     "wikidata": "Q194378",
+     "role": "the slave revolt"
+    },
+    {
+     "name": "Spartacus",
+     "wikidata": "Q83406",
+     "role": "rebel leader"
+    },
+    {
+     "name": "Roman Republic",
      "wikidata": "Q17167",
      "role": "faced the revolt",
      "show": true
@@ -1427,12 +1559,9 @@
    "id": "ostia",
    "title": "Ostia burned",
    "time": "68 BC",
-   "narrative": "In 68 BC the pirates sailed into the harbour of Ostia, barely fifteen miles from Rome, and burned the consular war fleet at its moorings. The port went up in flames and grain shortage tightened its grip on the city, and hungry citizens crowded the Forum demanding action. Ostia had been plundered before, but this raid on Rome's own harbour made the sea war a political emergency and opened the way for an extraordinary command.",
+   "narrative": "In 68 BC the pirates sailed into the harbour of Ostia, barely fifteen miles from Rome, burned the consular war fleet and kidnapped two prominent senators. The port went up in flames, the grip of famine tightened around Rome, and hungry citizens crowded the Forum demanding action. Ostia had been plundered before, by Marius in 87 BC, but this attack caused such panic in Rome that Pompey arranged for the tribune Aulus Gabinius to propose a law giving him an extraordinary command against the pirates.",
    "positions": {
-    "piratescil": {
-     "state": "hidden"
-    },
-    "piratescrete": {
+    "raiders": {
      "at": [
       12.2857,
       41.7536
@@ -1441,20 +1570,24 @@
    },
    "moves": [
     {
-     "unit": "piratescrete",
+     "unit": "raiders",
      "type": "sail",
      "path": [
       [
-       15.0,
-       36.5
+       15.5,
+       37.9
       ],
       [
-       15.0,
-       38.0
+       15.65,
+       38.1
       ],
       [
-       13.5,
-       40.6
+       14.5,
+       39.2
+      ],
+      [
+       12.8,
+       40.8
       ],
       [
        12.2857,
@@ -1476,7 +1609,7 @@
    },
    "entities": [
     {
-     "name": "Rome",
+     "name": "Roman Republic",
      "wikidata": "Q17167",
      "role": "harbour burned",
      "show": true
@@ -1553,9 +1686,9 @@
    "id": "clodius",
    "title": "A Roman governor's kin captured",
    "time": "67 BC",
-   "narrative": "Quintus Marcius Rex, governor of Cilicia, sent his brother-in-law Publius Clodius Pulcher with a fleet to patrol the coast. The pirates seized the patrol commander instead. They asked ransom from the Ptolemy of Cyprus, who offered only two talents, so little that the amused pirates let Clodius go anyway. The episode shows the pirates at their boldest, taking a Roman officer from a hunting fleet, only months before the law that finally dealt with them.",
+   "narrative": "Quintus Marcius Rex, governor of Cilicia, sent his brother-in-law Publius Clodius Pulcher with a fleet to patrol the coast. The pirates seized the patrol commander instead. They asked ransom from the Ptolemy of Cyprus, who offered only two talents, so little that the amused pirates let Clodius go anyway. He was released shortly before Pompey's campaign against the pirates.",
    "positions": {
-    "piratescrete": {
+    "raiders": {
      "state": "hidden"
     },
     "piratescil": {
@@ -1594,9 +1727,14 @@
    },
    "entities": [
     {
-     "name": "Cyprus",
-     "wikidata": "Q229",
-     "role": "ransom sought from its ruler"
+     "name": "Publius Clodius Pulcher",
+     "wikidata": "Q313664",
+     "role": "captured patrol commander"
+    },
+    {
+     "name": "Ptolemy of Cyprus",
+     "wikidata": "Q888470",
+     "role": "asked to ransom Clodius"
     }
    ],
    "features": {
@@ -1609,7 +1747,7 @@
    "id": "gabinia",
    "title": "Pompey's command",
    "time": "67 BC",
-   "narrative": "Under the lex Gabinia, Pompey was given extraordinary powers to end the piracy. He planned a two-stage campaign: first clear the western Mediterranean, then crush the pirates trapped in the east. To keep any pirate from slipping away he divided the whole sea into thirteen districts and gave each its own fleet and commander, an unusually thorough and costly dragnet. Pompey kept the strongest fleet for himself and began from the Italian coast.",
+   "narrative": "Under the lex Gabinia, passed in 67 BC, Pompey was given extraordinary powers to end the piracy. He planned a two-stage campaign: first clear the western Mediterranean, then crush the pirates trapped in the east. To keep any pirate from slipping away he divided the whole sea into thirteen districts and gave each its own fleet and commander, a costly dragnet. Pompey kept a powerful fleet of his own and secured the grain route to Rome.",
    "positions": {
     "pompey": {
      "at": [
@@ -1623,10 +1761,10 @@
    },
    "camera": {
     "center": [
-     14.0,
-     38.0
+     16.0,
+     37.5
     ],
-    "zoom": 3.6
+    "zoom": 3.4
    },
    "entities": [
     {
@@ -1635,10 +1773,15 @@
      "role": "commander with extraordinary powers"
     },
     {
-     "name": "Rome",
+     "name": "Roman Republic",
      "wikidata": "Q17167",
      "role": "granted the command",
      "show": true
+    },
+    {
+     "name": "Lex Gabinia",
+     "wikidata": "Q605548",
+     "role": "law granting the command"
     }
    ],
    "features": {
@@ -1646,56 +1789,60 @@
      "active": true,
      "area": [
       [
-       30.8291,
-       31.3008
+       30.0045,
+       30.6678
       ],
       [
-       30.7305,
-       30.8243
+       29.6897,
+       30.6896
       ],
       [
-       30.4911,
-       30.5727
+       -5.7836,
+       35.2405
       ],
       [
-       30.1557,
-       30.4227
+       -6.2502,
+       35.3746
       ],
       [
-       29.5924,
-       30.4354
+       -6.4669,
+       35.7314
       ],
       [
-       -5.7751,
-       34.9748
+       -6.3085,
+       36.1103
       ],
       [
-       -6.4687,
-       35.1752
+       2.6063,
+       43.4544
       ],
       [
-       -6.7979,
-       35.7051
+       13.106,
+       45.5334
       ],
       [
-       -6.681,
-       36.1457
+       36.364,
+       37.0494
       ],
       [
-       -6.2792,
-       36.4661
+       36.5622,
+       36.8929
       ],
       [
-       12.3856,
-       42.5585
+       36.6632,
+       36.6864
       ],
       [
-       29.6257,
-       37.1331
+       36.6502,
+       36.4653
       ],
       [
-       29.9987,
-       36.6063
+       35.1111,
+       31.481
+      ],
+      [
+       34.6837,
+       31.2684
       ]
      ]
     }
@@ -1705,7 +1852,7 @@
    "id": "west",
    "title": "The western sweep",
    "time": "67 BC",
-   "narrative": "Pompey swept through the western Mediterranean with his own fleet, driving pirates out or into the paths of his other commanders. Because every district was watched at the same time there was nowhere to run or hide, and the pirates who did escape fled east. The sources record that this first stage took forty days. Pompey's own track is reconstructed here from Ostia through the Strait of Messina and the south of Sicily to the Strait of Gibraltar, only a plausible line for a sweep of the whole west.",
+   "narrative": "Pompey swept through the western Mediterranean with his own fleet, driving pirates out or into the paths of his other commanders. Because every district was watched at the same time there was nowhere to run or hide, and the pirates who did escape fled east. This first stage took forty days.",
    "positions": {
     "pompey": {
      "at": [
@@ -2185,9 +2332,9 @@
      "role": "besieged the stronghold"
     },
     {
-     "name": "Alanya",
-     "wikidata": "Q171810",
-     "role": "site of Coracesium"
+     "name": "Battle of Korakesion",
+     "wikidata": "Q3310201",
+     "role": "decisive battle"
     }
    ],
    "features": {
@@ -2416,8 +2563,20 @@
        36.28
       ],
       [
-       33.2,
-       36.4
+       32.4,
+       36.05
+      ],
+      [
+       32.85,
+       35.9
+      ],
+      [
+       33.7,
+       36.0
+      ],
+      [
+       34.3,
+       36.45
       ],
       [
        34.514,

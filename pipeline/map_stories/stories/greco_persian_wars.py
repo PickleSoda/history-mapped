@@ -56,6 +56,10 @@ PHASELIS = (30.55222, 36.52361)
 MEMPHIS = (31.25092, 29.84467)
 KITION = (33.63054, 34.9233)
 SALAMIS_CY = (33.9, 35.18333)
+THASOS_SEA = (24.6, 40.5)               # off southern Thasos
+AEGINA = (23.40, 37.75)                 # anchorage off Aegina town
+CYPRUS_SEA = (32.9, 34.45)              # off southern Cyprus (conjectural)
+SOUNION_E = [(23.68, 37.82), (23.95, 37.6), (24.4, 37.5)]   # round Cape Sounion, eastbound
 
 
 def _line(*segments: list) -> list:
@@ -80,24 +84,31 @@ def _hull(*pts, km: float = 30) -> list:
 IONIAN_SARDIS = [EPHESUS, (27.7, 38.1), (27.9, 38.3), SARDIS]
 MARDONIUS_492 = [ABYDOS, (26.0, 40.7), DORISKOS, (25.0, 40.95), EION, (23.4, 40.65), THERMA]
 MARDONIUS_FLEET = [(26.2, 40.05), (25.5, 40.4), (24.9, 40.35), (24.5, 40.1)]
-DATIS = [CILICIA_SEA, (33.0, 36.2), (30.5, 36.1), LINDOS, (26.8, 36.5), NAXOS]
-DATIS_2 = [NAXOS, (25.1, 37.6), (24.7, 38.05), (24.2, 38.2), ERETRIA]
+DATIS = [CILICIA_SEA, (33.9, 36.0), (32.8, 35.88), (30.5, 36.1), LINDOS, (28.2, 36.2), (28.35, 36.5), (26.8, 36.5), NAXOS]
+DATIS_2 = [NAXOS, (25.3, 37.3), (25.08, 37.45), (24.88, 37.62), (24.6, 37.85), (24.25, 37.95), (24.08, 38.08), (24.05, 38.22), ERETRIA]
 XERXES_1 = [SARDIS, (27.2, 39.2), (26.6, 40.0), ABYDOS, (26.0, 40.7), DORISKOS, (25.0, 40.95), EION, THERMA]
 XERXES_2 = [THERMA, TEMPE, LARISSA, LAMIA, THERMOPYLAE]
 XERXES_3 = [THERMOPYLAE, (22.9, 38.55), THEBES, (23.55, 38.15), ATHENS]
-XERXES_FLEET_1 = [DORISKOS, (25.6, 40.55), THASOS, (24.4, 40.25), ATHOS_CANAL, (23.5, 40.2), (23.3, 39.7), (23.5, 39.3), ARTEMISIUM]
-ALLIED_FLEET_1 = [(23.4, 38.7), (23.6, 38.4), (23.75, 38.2), SALAMIS]
+XERXES_FLEET_1 = [DORISKOS, (25.6, 40.55), THASOS_SEA, (24.15, 40.42), (23.97, 40.40), ATHOS_CANAL, (23.97, 40.28)]
+XERXES_FLEET_2 = [(23.97, 40.28), (24.1, 40.1), (24.0, 39.85), (23.75, 39.82), (23.3, 39.7), (23.5, 39.3), ARTEMISIUM]
+ALLIED_FLEET_1 = [(23.05, 39.0), (23.15, 38.78), (23.4, 38.6), (23.59, 38.465), (23.66, 38.38), (23.85, 38.345), (24.05, 38.2),
+                  (24.08, 38.05), (24.22, 37.75), (24.15, 37.55), (23.95, 37.6), (23.68, 37.82), SALAMIS]   # Euripus, then round Sounion
 LEONIDAS = [SPARTA, (22.3, 37.6), ISTHMUS, (23.1, 38.2), THEBES, (22.9, 38.55), THERMOPYLAE]
 RETREAT_480 = [ATHENS, THEBES, LAMIA, LARISSA, TEMPE, THERMA, EION, DORISKOS, ABYDOS]
 MARDONIUS_479 = [LARISSA, (22.9, 38.8), THEBES, (23.55, 38.15), ATHENS]
 PAUSANIAS = [SPARTA, (22.3, 37.6), ISTHMUS, (23.4, 38.05), PLATAEA]
-GREEK_FLEET_479 = [SALAMIS, (24.2, 37.7), (25.2, 37.6), (26.2, 37.7), SAMOS]
-EGYPT = [PIRAEUS, (24.8, 37.3), (26.5, 36.3), (28.5, 35.6), (31.0, 34.4), (32.4, 33.0), (31.8, 31.6), (31.2, 30.6), MEMPHIS]
-CIMON_EURY = [PIRAEUS, (24.8, 37.3), (26.6, 36.3), (28.5, 35.9), PHASELIS, EURYMEDON_SEA]
-CIMON_CYPRUS = [PIRAEUS, (24.8, 37.3), (26.6, 36.3), (28.5, 35.6), (31.0, 34.5), (32.6, 34.5), KITION]
-CIMON_THRACE = [PIRAEUS, (24.2, 38.3), (24.8, 39.6), THASOS, (24.1, 40.55), EION]
-FLEET_478 = [SALAMIS, (24.8, 37.7), (26.5, 37.0), (28.5, 36.0), (31.0, 34.6), (33.0, 34.8), SALAMIS_CY]
-FLEET_478_2 = [SALAMIS_CY, (31.0, 35.4), (28.0, 36.0), (26.0, 37.0), (25.5, 39.0), (26.0, 40.0), (27.0, 40.7), BYZANTIUM]
+GREEK_FLEET_479 = [AEGINA, (23.45, 37.64), (23.95, 37.6), (24.4, 37.5), (24.9, 37.3), (25.25, 37.36), (25.6, 37.3), (26.4, 37.45),
+                   (26.75, 37.6), (26.95, 37.65)]   # Aegina, Delos, Samos
+EGYPT = [CYPRUS_SEA, (32.2, 32.4), (31.8, 31.6), (31.2, 30.6), MEMPHIS]   # the League fleet diverted from Cyprus
+CIMON_EURY = [PIRAEUS, *SOUNION_E, (24.8, 37.3), (26.55, 36.3), (27.6, 35.78), (28.5, 35.85), (29.6, 36.0), (30.45, 36.12), (30.65, 36.45),
+              PHASELIS, EURYMEDON_SEA]
+CIMON_CYPRUS = [PIRAEUS, *SOUNION_E, (24.8, 37.3), (26.55, 36.3), (27.6, 35.78), (28.5, 35.6), (31.0, 34.5), (32.6, 34.5), (33.0, 34.48),
+                (33.45, 34.68), (33.68, 34.85), KITION]
+CIMON_THRACE = [PIRAEUS, (23.68, 37.82), (23.95, 37.6), (24.15, 37.55), (24.22, 37.75), (24.45, 37.9), (24.75, 38.1), (24.8, 39.6),
+                THASOS_SEA, (24.1, 40.55), EION]
+FLEET_478 = [SALAMIS, *SOUNION_E, (24.8, 37.3), (26.55, 36.3), (27.6, 35.78), (28.5, 35.65), (31.0, 34.6), CYPRUS_SEA]
+FLEET_478_2 = [CYPRUS_SEA, (31.0, 34.75), (28.5, 35.72), (27.6, 35.8), (26.0, 37.0), (25.4, 39.0), (25.75, 39.75), (26.15, 40.0),
+               (26.21, 40.03), (26.39, 40.15), (26.39, 40.2), (26.62, 40.37), (26.85, 40.45), (27.5, 40.8), BYZANTIUM]   # via the Dardanelles
 
 # ── regions (schematic hulls around towns the sources name) ─────────────────
 IONIA_REVOLT = _hull(MILETUS, EPHESUS, PEDASA, (27.6, 38.2), km=28)
@@ -144,14 +155,15 @@ def build() -> dict:
         In 499 BC Aristagoras, tyrant of Miletus, joined the Persian satrap Artaphernes in an expedition to
         take Naxos. It was a debacle, and Aristagoras, fearing for his place, chose to raise all Ionia against
         King Darius. The cities threw out their Persian-appointed tyrants. In 498, with troops from Athens and
-        Eretria, the rebels marched inland from Ephesus, took the satrapal capital Sardis and burnt it. On the
+        Eretria, the rebels marched inland from Ephesus and took the lower city of Sardis, the satrapal capital,
+        which burnt while Artaphernes held the citadel. On the
         way back to the coast the Persians caught them and beat them at Ephesus. It was the rebels' only
         offensive; Darius is said to have vowed to punish Athens and Eretria.""",
         date=when(-499, end=(-498,)), camera={"center": [26.8, 38.3], "zoom": 7.3},
         entities=polities("Darius I's empire; Ionia in revolt", "sent ships to Ionia")
         + [ent("Ionian Revolt", "Q208261", role="499-493 BC"), ent("Aristagoras", "Q318627", role="tyrant of Miletus; raised the revolt"),
            ent("Artaphernes", "Q312893", role="satrap at Sardis"), ent("Battle of Ephesus", "Q2478443", role="Persian victory, c. 498"),
-           ent("Sardis", "Q232615", role="burnt by the rebels")])
+           ent("Sardis", "Q232615", role="lower city burnt, 498")])
     for fid in ("miletus", "ephesus", "sardis", "naxos", "ionian-sardis", "ionia-revolt"):
         st.state(fid, active=True)
     st.state("sardis", state="burning")
@@ -170,7 +182,7 @@ def build() -> dict:
         495. In 494 the regrouped Persian army and fleet made straight for Miletus. The Ionian fleet came out
         to defend it at Lade, but the Samians defected and the Persians won decisively. Miletus was besieged
         and taken; most of its men were killed and its women and children enslaved. In 493 the Persians
-        reduced the remaining coastal cities and imposed a settlement on Ionia that the sources call fair.""",
+        reduced the remaining coastal cities and imposed a peace settlement on Ionia that was considered just and fair.""",
         date=when(-497, end=(-493,)), camera={"center": [27.2, 37.7], "zoom": 7.6},
         entities=polities("reconquering Ionia", None)
         + [ent("Battle of Lade", "Q427565", role="Ionian fleet beaten, 494"), ent("Miletus", "Q169460", role="besieged and taken"),
@@ -216,7 +228,7 @@ def build() -> dict:
     st.note(offset(MOUNT_ATHOS, east=45_000, north=-35_000), "492: the fleet wrecked off Mount Athos", "event")
 
     # 4 ── 490: Eretria
-    st.step("eretria", "Datis and Artaphernes: Naxos and Eretria", "Summer 490 BC", """
+    st.step("eretria", "Datis and Artaphernes: Naxos and Eretria", "490 BC", """
         In 490 Datis and Artaphernes, the satrap's son, took an amphibious force from Cilicia. At Rhodes Datis
         besieged Lindos without success; at Naxos the Persians burnt the city and temples and enslaved those
         they caught. They then island-hopped across the Aegean, taking hostages and troops from each island,
@@ -245,8 +257,8 @@ def build() -> dict:
         The fleet next sailed down the Attic coast and landed at the bay of Marathon, about 40 kilometres from
         Athens. Under Miltiades, the general with most experience of Persian fighting, the Athenians marched
         out to block both exits from the plain. After five days of stalemate the Persians began to re-embark,
-        cavalry first, and the roughly 10,000 Athenians came down from the hills, routed the weaker Persian
-        wings and then turned on the centre. Herodotus counts 6,400 Persian dead against 192 Athenians. The
+        cavalry first, and the roughly 10,000 Athenians came down from the hills, crushed the weaker Persian
+        foot soldiers by routing the wings, and then turned on the centre. Herodotus counts 6,400 Persian dead against 192 Athenians. The
         Athenians raced back to Athens in time to stop Artaphernes landing, and the fleet went home.""",
         date=when(-490, 9, 12), camera={"center": [24.1, 38.1], "zoom": 8.4},
         entities=polities("fleet turned back after Marathon", "victory at Marathon")
@@ -258,7 +270,7 @@ def build() -> dict:
     st.put("athenians-490", at=offset(ATHENS, east=-2_000, north=0))
     st.put("athenians-490", move="march", at=offset(MARATHON, east=-1_500, north=0), state="engaged", mlabel="the 10,000 hoplites")
     conj()
-    st.note(offset(MARATHON, east=-14_000, north=-14_000), "6,400 Persians and 192 Athenians killed", "death")
+    st.note(offset(MARATHON, east=-14_000, north=-14_000), "Herodotus: 6,400 Persian dead, 192 Athenian", "death")
 
     # 6 ── 490-481
     st.step("preparations", "Ten years of preparation", "490-481 BC", """
@@ -304,7 +316,7 @@ def build() -> dict:
     st.put("xerxes-army", move="march", via=XERXES_1[1:-1], at=offset(THERMA, east=-10_000, north=-10_000), mlabel="three months from the Hellespont")
     conj()
     st.put("xerxes-fleet", at=offset(DORISKOS, east=-4_000, north=-10_000))
-    st.put("xerxes-fleet", move="sail", via=XERXES_FLEET_1[1:-4], at=offset(ATHOS_CANAL, east=-14_000, north=-10_000), mlabel="through the Athos canal")
+    st.put("xerxes-fleet", move="sail", via=XERXES_FLEET_1[1:-1], at=list(XERXES_FLEET_1[-1]), mlabel="through the Athos canal")
     conj()
     st.note(offset(TEMPE, east=-45_000, north=10_000), "Tempe abandoned after Alexander's warning", "event")
 
@@ -328,25 +340,25 @@ def build() -> dict:
     st.state("persian-north", area=PERSIAN_CENTRAL_480)
     st.put("xerxes-army", move="march", via=XERXES_2[1:-1], at=offset(THERMOPYLAE, east=10_000, north=8_000), state="engaged")
     conj()
-    st.put("xerxes-fleet", move="sail", via=XERXES_FLEET_1[-4:-1], at=offset(ARTEMISIUM, east=-10_000, north=12_000), state="engaged")
+    st.put("xerxes-fleet", move="sail", via=XERXES_FLEET_2[1:-1], at=offset(ARTEMISIUM, east=-10_000, north=12_000), state="engaged")
     conj()
     st.put("leonidas-army", at=offset(SPARTA, east=0, north=12_000))
     st.put("leonidas-army", move="march", via=LEONIDAS[1:-1], at=offset(THERMOPYLAE, east=-3_000, north=-3_000), state="destroyed", mlabel="Leonidas with the allies")
     conj()
-    st.put("allied-fleet", at=offset(ARTEMISIUM, east=-4_000, north=-14_000), state="engaged")
+    st.put("allied-fleet", at=offset(ARTEMISIUM, east=4_000, north=5_000), state="engaged")
 
     # 9 ── September 480
     st.step("salamis", "Athens burnt and Salamis", "September 480 BC", """
         Attica lay open. The rest of Athens's population was evacuated to Salamis with the help of the fleet,
         the Peloponnesians began a wall across the Isthmus of Corinth, and Xerxes took Athens, stormed the
-        Acropolis and ordered the city destroyed. Themistocles' deception drew the Persian fleet into the
-        cramped straits of Salamis, where its numbers turned against it. The allied fleet sank or captured at
+        Acropolis and ordered the city destroyed. Partly through Themistocles' deception, the fleets met in the
+        cramped straits of Salamis, where the Persian numbers became a hindrance. The allied fleet sank or captured at
         least 200 ships and the Peloponnese was safe. Xerxes is said to have tried a causeway to Salamis, then
         abandoned it; fearing for the Hellespont bridges, he withdrew with most of the army.""",
         date=when(-480, 9), camera={"center": [23.5, 38.1], "zoom": 8.2},
         entities=polities("Athens taken and burnt", "Athens evacuated to Salamis", sparta=True)
         + [ent("Battle of Salamis", "Q178850", role="allied naval victory, September 480"), ent("Themistocles", "Q179552", role="architect of the victory"),
-           ent("Artemisia I of Caria", "Q232128", role="Persian squadron commander"), ent("Xerxes I", "Q129165", role="withdrew to Asia")])
+           ent("Artemisia I of Caria", "Q232128", role="commanded ships for Xerxes"), ent("Xerxes I", "Q129165", role="withdrew to Asia")])
     for fid in ("salamis", "athens-480", "free-peloponnese"):
         st.state(fid, active=True)
     st.state("athens", state="burning")
@@ -359,13 +371,13 @@ def build() -> dict:
     st.hide("leonidas-army")
     st.put("xerxes-army", move="march", via=XERXES_3[1:-1], at=offset(ATHENS, east=-6_000, north=8_000), state="ready")
     conj()
-    st.put("xerxes-fleet", start=offset(ARTEMISIUM, east=-10_000, north=12_000), move="sail", via=[(24.55, 38.45), (24.15, 37.55)],
+    st.put("xerxes-fleet", start=offset(ARTEMISIUM, east=-10_000, north=12_000), move="sail", via=[(23.6, 39.08), (24.55, 38.45), (24.75, 38.1), (24.45, 37.9), (24.15, 37.55), (23.95, 37.6), (23.7, 37.8)],
            at=offset(SALAMIS, east=8_000, north=-8_000), state="routed", mlabel="beaten in the straits")
     conj()
-    st.put("allied-fleet", start=offset(ARTEMISIUM, east=-4_000, north=-14_000), move="sail", via=ALLIED_FLEET_1[:-1], at=offset(SALAMIS, east=-4_000, north=2_000), state="ready",
+    st.put("allied-fleet", start=offset(ARTEMISIUM, east=4_000, north=5_000), move="sail", via=ALLIED_FLEET_1[:-1], at=offset(SALAMIS, east=-4_000, north=2_000), state="ready",
            mlabel="withdrew to Salamis")
     conj()
-    st.note(offset(TROEZEN, east=-15_000, north=-25_000), "Isthmus wall: the Peloponnese held", "event")
+    st.note(offset(ISTHMUS, east=-8_000, north=-14_000), "Isthmus wall: the Peloponnese held", "event")
 
     # 10 ── autumn 480 - spring 479
     st.step("mardonius-479", "Mardonius stays on", "Autumn 480 - summer 479 BC", """
@@ -413,7 +425,7 @@ def build() -> dict:
         st.state(fid, active=True)
     st.state("plataea", state="contested")
     st.state("mycale", state="contested")
-    st.state("athens", state=None)
+    st.state("athens", state=None, label="Athens")
     st.state("persian-479", active=False)
     st.state("retreat-480", active=False)
     st.state("greek-fleet-479", line=_sea(GREEK_FLEET_479))
@@ -425,8 +437,8 @@ def build() -> dict:
     st.put("allied-army", at=offset(SPARTA, east=0, north=12_000))
     st.put("allied-army", move="march", via=PAUSANIAS[1:-1], at=offset(PLATAEA, east=-6_000, north=-6_000), state="engaged", mlabel="Pausanias on the high ground")
     conj()
-    st.put("greek-fleet", at=offset(SALAMIS, east=-4_000, north=-3_000))
-    st.put("greek-fleet", move="sail", via=GREEK_FLEET_479[1:-1], at=offset(MYCALE, east=-8_000, north=-4_000), state="engaged", mlabel="Leotychides to Samos and Mycale")
+    st.put("greek-fleet", at=AEGINA)
+    st.put("greek-fleet", move="sail", via=GREEK_FLEET_479[1:], at=offset(MYCALE, east=-8_000, north=-4_000), state="engaged", mlabel="Leotychides by Delos to Samos and Mycale")
     conj()
     st.put("persian-fleet-479", at=offset(MYCALE, east=-3_000, north=4_000), state="burning")
 
@@ -436,18 +448,21 @@ def build() -> dict:
         Peloponnesians went home, but the Athenians besieged Sestos for several months until the garrison,
         short of food, slipped out at night; its governor Artayctes was caught and put to death, and the
         bridge cables were taken home as trophies. In 478 a fleet of 20 Peloponnesian and 30 Athenian ships
-        under Pausanias sailed to Cyprus, where it raided or subdued much of the island, and then took
-        Byzantium, giving the allies command of the straits and the Black Sea trade.""",
+        and some allies, under Pausanias, sailed to Cyprus and, in Thucydides' words, "subdued most of the
+        island" (Sealey reads it as a raid on the Persian garrisons), and then took Byzantium, giving the allies command of the straits and the Black Sea trade.""",
         date=when(-479, 9, end=(-478,)), camera={"center": [28.0, 38.5], "zoom": 5.2},
-        entities=polities("expelled from Thrace and the Hellespont", "Athenians besiege Sestos", sparta=True)
-        + [ent("Sestos", "Q593737", role="siege, winter 479-478"), ent("Byzantium", "Q23725", role="taken by Pausanias, 478"),
-           ent("Salamis (Cyprus)", "Q767089", role="raided in 478"), ent("Pausanias", "Q314518", role="commanded the 478 fleet")])
-    for fid in ("byzantium", "salamis-cyprus", "fleet-478"):
+        entities=polities("expelled from Sestos and Byzantium", "Athenians besiege Sestos", sparta=True)
+        + [ent("Sestos", "Q593737", role="besieged and taken, 479"), ent("Byzantium", "Q23725", role="taken by Pausanias, 478"),
+           ent("Pausanias", "Q314518", role="commanded the 478 fleet")])
+    for fid in ("byzantium", "fleet-478"):
         st.state(fid, active=True)
     st.state("sestos", state="captured", by="greeks", label="Sestos (taken by Athens)")
     st.state("byzantium", state="captured", by="greeks", label="Byzantium (taken, 478)")
     st.state("plataea", state=None)
     st.state("mycale", state=None)
+    st.state("miletus", state=None, label="Miletus")
+    for fid in ("athens-480", "free-peloponnese", "hellespont-bridges"):
+        st.state(fid, active=False)
     st.state("fleet-478", line=_sea(FLEET_478, FLEET_478_2))
     st.state("greek-fleet-479", active=False)
     st.state("pausanias-route", active=False)
@@ -457,7 +472,7 @@ def build() -> dict:
     st.hide("greek-fleet")
     st.put("sestos-fleet", at=offset(SESTOS, east=-4_000, north=-3_000), state="ready")
     st.put("fleet-pausanias", at=offset(SALAMIS, east=-3_000, north=-3_000))
-    st.put("fleet-pausanias", move="sail", via=(FLEET_478 + FLEET_478_2[1:-1])[1:-1], at=offset(BYZANTIUM, east=-14_000, north=-8_000), mlabel="Cyprus, then Byzantium")
+    st.put("fleet-pausanias", move="sail", via=(FLEET_478 + FLEET_478_2[1:-1])[1:], at=offset(BYZANTIUM, east=-14_000, north=-8_000), mlabel="Cyprus, then Byzantium")
     conj()
 
     # 13 ── 477-466
@@ -465,11 +480,12 @@ def build() -> dict:
         After Byzantium the Spartans withdrew, Pausanias's arbitrary conduct had alienated the allies, and the
         Ionians asked Athens to lead. A congress on Delos founded the Delian League, whose members chose to
         supply ships or pay a tax; most paid. Through the 470s the League, mostly under the Athenian Cimon,
-        cleared the remaining Persian garrisons from Thrace and the Aegean, among them towns such as Eion on
-        the Strymon. At the Eurymedon in Pamphylia (469 or 466, the sources differ) the Athenians and their
+        campaigned to remove the remaining Persian garrisons from Thrace and the Aegean, opening with Eion at
+        the mouth of the Strymon; Doriscus was never taken. At the Eurymedon in Pamphylia, in 469 or 466, the
+        Athenians and their
         allies destroyed a Persian fleet and then landed their marines to rout the army.""",
         date=when(-477, end=(-466,)), camera={"center": [28.0, 38.3], "zoom": 5.1},
-        entities=polities("garrisons driven from Thrace and the Aegean", None, delian=True)
+        entities=polities("garrisons driven from Thrace and the Aegean, save Doriscus", None, delian=True)
         + [ent("Cimon", "Q218102", role="Athenian commander"), ent("Battle of Eurymedon", "Q607987", role="double victory, 469 or 466"),
            ent("Eion", "Q1268859", role="Persian-held town on the Strymon"), ent("Wars of the Delian League", "Q3562309", role="477-449 BC")])
     for fid in ("league-reach", "eion", "eurymedon", "cimon-eurymedon", "cimon-thrace"):
@@ -496,11 +512,12 @@ def build() -> dict:
 
     # 14 ── c. 460-454
     st.step("egypt", "The Egyptian expedition", "Towards the end of the 460s - c. 454 BC", """
-        Towards the end of the 460s the Athenians took the bold decision to back a revolt in the Egyptian
-        satrapy. Their task force won early successes but could not take the Persian garrison in Memphis,
-        despite a siege that lasted three years. The Persians then counterattacked, and the Athenian force was
-        itself besieged for eighteen months before it was wiped out. The disaster, together with warfare at
-        home in Greece, put the Athenians off renewing the fight with Persia for several years.""",
+        Towards the end of the 460s the Athenians took the ambitious decision to back a revolt in the Egyptian
+        satrapy, and a League fleet already campaigning in Cyprus was diverted to Egypt. The task force won
+        early successes but could not take the Persian garrison in Memphis, despite a siege of several years.
+        The Persians then counterattacked and drove the Athenians from Memphis to the island of Prosopitis in
+        the Nile delta, where they were besieged for eighteen months before being wiped out. The disaster,
+        together with warfare at home in Greece, put the Athenians off renewing the fight with Persia.""",
         date=when(-460, end=(-454,)), camera={"center": [31.0, 33.0], "zoom": 5.4},
         entities=polities("Egypt in revolt; Memphis held", "backed the Egyptian rebels", delian=True)
         + [ent("Memphis", "Q5715", role="Persian garrison besieged"), ent("Ancient Egypt", "Q11768", role="rebel satrapy")])
@@ -514,17 +531,17 @@ def build() -> dict:
     st.hide("cimon-fleet")
     st.hide("cimon-eurymedon-fleet")
     st.hide("persian-fleet-eury")
-    st.put("egypt-fleet", at=offset(PIRAEUS, east=-4_000, north=-4_000))
-    st.put("egypt-fleet", move="sail", via=EGYPT[1:-1], at=offset(MEMPHIS, east=-4_000, north=5_000), state="destroyed", mlabel="Athenian task force")
+    st.put("egypt-fleet", at=CYPRUS_SEA)
+    st.put("egypt-fleet", move="sail", via=EGYPT[1:-1], at=offset(MEMPHIS, east=-4_000, north=5_000), state="engaged", mlabel="diverted from Cyprus")
     conj()
-    st.note(offset(MEMPHIS, east=-30_000, north=-35_000), "Three-year siege of Memphis; then the force wiped out", "death")
+    st.note(offset(MEMPHIS, east=-30_000, north=-35_000), "Memphis besieged; the force later destroyed on Prosopitis", "death")
 
     # 15 ── 451-449
     st.step("callias", "Cyprus and the Peace of Callias", "451-449 BC", """
         In 451 a truce in Greece freed Cimon to lead an expedition to Cyprus. While besieging Kition he died,
         and the Athenians withdrew, winning a double victory at Salamis-in-Cyprus to extricate themselves; it
-        was the last fighting of the wars. Diodorus reports a formal Peace of Callias: Greek cities of Asia
-        to be autonomous, Persian armies kept back from the Aegean, Persian warships west of Phaselis and the
+        was the last fighting of the wars. Diodorus reports a formal Peace of Callias, and the ancient accounts
+        broadly agree on its terms: Greek cities of Asia to be autonomous, Persian armies kept back from the Aegean, Persian warships west of Phaselis and the
         Cyanaean rocks barred, Athens to stay out of the king's lands. Thucydides is silent, ancient writers
         disagreed and modern historians remain split on whether any treaty was made.""",
         date=when(-451, end=(-449,)), camera={"center": [30.0, 36.0], "zoom": 5.3},
@@ -540,7 +557,7 @@ def build() -> dict:
     st.state("memphis", active=False)
     st.hide("egypt-fleet")
     st.put("cyprus-fleet", at=offset(PIRAEUS, east=-4_000, north=-4_000))
-    st.put("cyprus-fleet", move="sail", via=CIMON_CYPRUS[1:-1], at=offset(KITION, east=-8_000, north=-6_000), state="engaged", mlabel="Cimon's last expedition")
+    st.put("cyprus-fleet", move="sail", via=CIMON_CYPRUS[1:-1], at=offset(KITION, east=4_000, north=-6_000), state="engaged", mlabel="Cimon's last expedition")
     conj()
     st.note(offset(PHASELIS, east=-20_000, north=22_000), "Phaselis: the limit set for Persian warships", "label")
 
@@ -590,7 +607,7 @@ def build() -> dict:
         site("salamis", SALAMIS, "Salamis, 480", "Battle of Salamis", "Q178850"),
         site("plataea", PLATAEA, "Plataea, 479", "Battle of Plataea", "Q204636"),
         site("mycale", MYCALE, "Mycale, 479", "Battle of Mycale", "Q503982"),
-        site("eurymedon", EURYMEDON, "Eurymedon, c. 466", "Battle of Eurymedon", "Q607987", conjectural=True),
+        site("eurymedon", EURYMEDON, "Eurymedon, 469 or 466", "Battle of Eurymedon", "Q607987", conjectural=True),
         site("athos-canal", ATHOS_CANAL, "Xerxes' canal", "Xerxes Canal", "Q974205"),
         site("hellespont-bridges", ABYDOS, "Hellespont bridges, 480", "Xerxes' Pontoon Bridges", "Q1315391", conjectural=True),
         region("ionia-revolt", "front", "Ionia in revolt", "greeks", IONIA_REVOLT),
@@ -631,26 +648,29 @@ def build() -> dict:
         camera={"center": [27.0, 38.8], "zoom": 5.0},
         intro=(
             "The Greco-Persian Wars were fifty years of fighting between the Achaemenid Empire and the Greek city-states, from "
-            "the Ionian Revolt of 499 BC to the last Athenian expedition to Cyprus in 449. They began when the Greek cities of "
+            "the Ionian Revolt of 499 BC to the Athenian withdrawal from Cyprus in 449. They began when the Greek cities of "
             "Asia Minor rose against their Persian-appointed tyrants and burnt Sardis with help from Athens and Eretria. Darius "
-            "crushed the revolt and then set out to punish Athens: Mardonius's expedition of 492 ended in a storm off Mount "
-            "Athos, and the force of Datis and Artaphernes was beaten at Marathon in 490. Xerxes returned in 480 with an army "
+            "crushed the revolt and then set out to punish Athens and Eretria: Mardonius's expedition of 492 was halted when "
+            "its fleet was wrecked in a storm off Mount Athos, and the force of Datis and Artaphernes was beaten at Marathon in 490. Xerxes invaded in person in 480 with an army "
             "and fleet he had spent years preparing, bridging the Hellespont and cutting a canal through the Athos peninsula, and "
-            "was stopped at sea at Salamis and on land at Plataea and Mycale. The Greeks then took the offensive under the "
+            "his invasion was broken at Salamis, Plataea and Mycale. The Greeks then took the offensive under the "
             "Delian League, won at the Eurymedon, lost a task force in Egypt and ended with a peace whose very existence is "
-            "debated. The routes and shaded areas below are reconstructions."
+            "debated."
         ),
-        outcome="Greek victory: Persia lost Europe and the Aegean coast, the Ionian cities were freed, and Athens grew from leader of the Delian League into an empire.",
+        outcome="Greek victory: Persian forces withdrew from the Greek lands of Europe and Ionia, the Ionian cities regained their independence, and the Athens-led Delian League became an Athenian empire.",
         uncertainty=(
-            "Almost every route is reconstructed: Herodotus names few places on the marches, so the lines of Mardonius, Xerxes and "
-            "the withdrawal run through towns the sources mention and are otherwise schematic, as are all sea tracks, including "
-            "the course of Datis and Artaphernes and the Athenian voyages to Egypt and Cyprus. The shaded areas are hulls drawn "
-            "around named places, not borders. The bridge site at Abydos and Sestos, the Eurymedon mouth, the Vale of Tempe, "
-            "Larissa and Lamia are approximate. Sources disagree on dates: Wikidata puts Artemisium on 21-23 July but the war article has "
-            "it simultaneous with Thermopylae in mid-August; the Plataea section is headed June 479 while the battle article "
-            "says August; the Eurymedon is 469 or 466; the Egyptian expedition is dated only to the end of the 460s, and its "
-            "years here are approximate. Whether the Peace of Callias existed is unresolved, and the Eion garrisons are "
-            "placed from the article's general account."
+            "Almost every route is reconstructed: the marches of Mardonius and Xerxes run through towns named in the accounts and "
+            "are otherwise schematic, as are all sea tracks, including the passages round Cape Sounion and through the Euripus. "
+            "The shaded areas are hulls around named places, not borders. The bridge site by Abydos and Sestos, the Eurymedon mouth, Tempe, Larissa "
+            "and Lamia are approximate; Prosopitis is not placed. Dates vary: Thermopylae is dated 21-23 July, 20 August or 8-10 "
+            "September 480, and Artemisium, fought at the same time, 21-23 July or August or September; Plataea and Mycale are "
+            "dated to August 479 (27 or 28 August in Paul Rahe's estimate) but also to June 479; the Eurymedon is 469 "
+            "or 466. The stand-off before Plataea is given as eleven days, while a day-by-day account has the armies facing each "
+            "other eight days and the retreat and battle on the thirteenth day after the Greeks arrived. The Egyptian expedition "
+            "is placed towards the end of the 460s and generally thought to have begun in 460; the siege of Memphis is given as "
+            "three years, or as probably at least four (459-455); the Egyptian rebels fought on until 454. "
+            "Whether the Peace of Callias existed is unresolved; its date is usually placed after the Eurymedon or after "
+            "Salamis-in-Cyprus. Doriscus was never taken; its garrison was probably recalled around 465."
         ),
         legend=[
             {"swatch": "#6d28d9", "label": "Persian route or ground (reconstructed)", "style": "line"},
@@ -663,6 +683,11 @@ def build() -> dict:
             {"title": "Battle of Mycale - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Mycale", "kind": "web"},
             {"title": "Xerxes Canal - Wikipedia", "url": "https://en.wikipedia.org/wiki/Xerxes_Canal", "kind": "web"},
             {"title": "Peace of Callias - Wikipedia", "url": "https://en.wikipedia.org/wiki/Peace_of_Callias", "kind": "web"},
+            {"title": "Wars of the Delian League - Wikipedia", "url": "https://en.wikipedia.org/wiki/Wars_of_the_Delian_League", "kind": "web"},
+            {"title": "Ionian Revolt - Wikipedia", "url": "https://en.wikipedia.org/wiki/Ionian_Revolt", "kind": "web"},
+            {"title": "Battle of Thermopylae - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Thermopylae", "kind": "web"},
+            {"title": "Battle of Artemisium - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Artemisium", "kind": "web"},
+            {"title": "Battle of the Eurymedon - Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_the_Eurymedon", "kind": "web"},
         ],
         sides=[
             {"id": "persia", "name": "Achaemenid Empire and its allies", "color": "#6d28d9", "polity": {"name": "Achaemenid Empire", "wikidata": "Q389688"},
@@ -680,7 +705,7 @@ def build() -> dict:
         ],
         units=[
             {"id": "ionians", "side": "greeks", "kind": "army", "label": "Ionians, Athenians and Eretrians"},
-            {"id": "persian-sardis", "side": "persia", "kind": "army", "label": "Persian garrison at Sardis"},
+            {"id": "persian-sardis", "side": "persia", "kind": "army", "label": "Persian relief force"},
             {"id": "persian-caria", "side": "persia", "kind": "army", "label": "Persian army in Caria"},
             {"id": "persian-fleet", "side": "persia", "kind": "fleet", "label": "Persian fleet at Lade"},
             {"id": "ionian-fleet", "side": "greeks", "kind": "fleet", "label": "Ionian fleet"},

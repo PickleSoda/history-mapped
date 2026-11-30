@@ -28,7 +28,7 @@
  },
  "intro": "In May 1539 Hernando de Soto landed on the Gulf coast of Florida with more than 620 men and about 220 horses, hoping for gold and a passage to the Pacific. Over three years his army wandered through what are now Florida, Georgia, the Carolinas, Tennessee, Alabama, Mississippi and Arkansas, fighting Native chiefdoms of the Mississippian world and living off their stores. De Soto became the first European documented to cross the Mississippi, and died beside it in May 1542. His successor Moscoso led the survivors down the river and along the Gulf to Panuco and Mexico City, where about 311 of the roughly 700 recorded at the start arrived in 1543.",
  "outcome": "The expedition found no gold and founded no colony, and 300 to 350 of about 700 men returned; but its chroniclers left the earliest record of the Southeast's Native societies.",
- "uncertainty": "Every site and the whole route are reconstructions: Swanton and Hudson disagree on the passage from Tennessee to Alabama, and the map follows Hudson. The landing place (Tampa Bay, Charlotte Harbor or San Carlos Bay), Napituca, Cofitachequi, Coosa, Mabila, the Tupelo camp, the crossing place, and Guachoya (Lake Village or Ferriday) are conjectural, as are the Texas turnaround, the river and Gulf legs, and the shaded area. Casualty figures come from the chroniclers; the Mabila toll especially is an estimate.",
+ "uncertainty": "Apart from Anhaica, tied to the expedition by archaeology, the sites and route are reconstructions; the course is disputed only in details up to Mabila, contested beyond. From eastern Tennessee, Swanton takes de Soto along the Tennessee River into Alabama, Hudson south into northern Georgia; this account follows Hudson. Also uncertain: the landing, the Napituca site, Cofitachequi, Coosa, Mabila (central or southern Alabama; 2021 finds in Marengo County point to its province), the Tupelo camp, the crossing (Sunflower Landing; or Commerce, Friars Point, Walls, Memphis), Guachoya, the Texas turnaround, the river and Gulf legs. Coosa is called both a vassal of Tuskaloosa by then and itself a paramount chiefdom over a wider confederation. The 1541 march west is said to have crossed Arkansas, Oklahoma and Texas, though the expedition's states are elsewhere listed as ending with \"most likely Arkansas\". Starting figures: over 620 men and 220 horses landed, 237 horses shipped, 700 participants, or 600 to 1,000 men and 200 horses. At Mabila an estimate of 2,000 to 6,000 Native dead names no source; Spanish accounts of the time gave 2,500 to 3,000. Spaniards killed in action are put at 22, 18, 25, 20 or 82 by Ranjel-Oviedo, Elvas, Canete, Biedma and Garcilaso, though Elvas is also quoted saying 200 fell; twenty more died within weeks by one count, 48 or more within days by another. Horses lost: nearly a quarter, or 12 in the fire (Elvas), 7 (Ranjel-Oviedo) or 45 (Garcilaso).",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -45,6 +45,26 @@
   {
    "title": "Hernando de Soto - Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Hernando_de_Soto",
+   "kind": "web"
+  },
+  {
+   "title": "Mabila - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mabila",
+   "kind": "web"
+  },
+  {
+   "title": "Luis de Moscoso Alvarado - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Luis_de_Moscoso_Alvarado",
+   "kind": "web"
+  },
+  {
+   "title": "Tuskaloosa - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tuskaloosa",
+   "kind": "web"
+  },
+  {
+   "title": "Coosa chiefdom - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Coosa_chiefdom",
    "kind": "web"
   }
  ],
@@ -99,13 +119,13 @@
   {
    "id": "napituca",
    "kind": "site",
-   "label": "Napituca / Two-mile Pond (conjectural)",
+   "label": "Two-mile Pond, Melrose (conjectural)",
    "at": [
     -82.04,
     29.7
    ],
    "entity": {
-    "name": "Napituca"
+    "name": "Two-mile Pond"
    },
    "active": false,
    "conjectural": true
@@ -143,8 +163,8 @@
    "kind": "site",
    "label": "Coosa (conjectural)",
    "at": [
-    -85.35,
-    34.25
+    -84.68,
+    34.6
    ],
    "entity": {
     "name": "Coosa"
@@ -157,8 +177,8 @@
    "kind": "site",
    "label": "Mabila (conjectural)",
    "at": [
-    -87.6,
-    31.5
+    -87.789,
+    32.242
    ],
    "entity": {
     "name": "Battle of Mabila",
@@ -228,8 +248,8 @@
    "kind": "site",
    "label": "Panuco",
    "at": [
-    -98.2,
-    22.2
+    -98.183,
+    22.05
    ],
    "entity": {
     "name": "Panuco"
@@ -433,120 +453,120 @@
      33.9
     ],
     [
-     -80.8976,
-     34.1261
+     -80.7826,
+     34.2167
     ],
     [
-     -81.1968,
-     34.3515
+     -80.9666,
+     34.5331
     ],
     [
-     -81.4976,
-     34.5761
+     -81.1521,
+     34.8493
     ],
     [
-     -81.8,
-     34.8
+     -81.3389,
+     35.1651
     ],
     [
-     -82.1982,
-     34.927
+     -81.5272,
+     35.4807
     ],
     [
-     -82.5976,
-     35.0526
+     -81.717,
+     35.796
     ],
     [
-     -82.9982,
-     35.177
+     -82.1574,
+     35.8324
     ],
     [
-     -83.4,
-     35.3
+     -82.5983,
+     35.8672
     ],
     [
-     -83.7347,
-     35.1342
+     -83.0395,
+     35.9004
     ],
     [
-     -84.068,
-     34.9676
+     -83.4811,
+     35.932
     ],
     [
-     -84.4,
-     34.8
+     -83.923,
+     35.962
     ],
     [
-     -84.7181,
-     34.6175
+     -84.0765,
+     35.69
     ],
     [
-     -85.0347,
-     34.4341
+     -84.2289,
+     35.4178
     ],
     [
-     -85.35,
-     34.25
+     -84.3802,
+     35.1454
     ],
     [
-     -85.5109,
-     33.9755
+     -84.5306,
+     34.8728
     ],
     [
-     -85.6707,
-     33.7008
+     -84.68,
+     34.6
     ],
     [
-     -85.8295,
-     33.4259
+     -84.9161,
+     34.3156
     ],
     [
-     -85.9873,
-     33.1508
+     -85.1506,
+     34.0307
     ],
     [
-     -86.1441,
-     32.8755
+     -85.3835,
+     33.7454
+    ],
+    [
+     -85.6149,
+     33.4597
+    ],
+    [
+     -85.8448,
+     33.1736
+    ],
+    [
+     -86.0731,
+     32.887
     ],
     [
      -86.3,
      32.6
     ],
     [
-     -86.5625,
-     32.3811
+     -86.6734,
+     32.5121
     ],
     [
-     -86.8238,
-     32.1616
+     -87.046,
+     32.4232
     ],
     [
-     -87.0837,
-     31.9416
+     -87.4179,
+     32.3331
     ],
     [
-     -87.3425,
-     31.7211
+     -87.789,
+     32.242
     ],
     [
-     -87.6,
-     31.5
+     -87.9253,
+     32.4615
     ],
     [
-     -87.7185,
-     31.7802
-    ],
-    [
-     -87.8378,
-     32.0603
-    ],
-    [
-     -87.9578,
-     32.3403
-    ],
-    [
-     -88.0785,
-     32.6202
+     -88.0623,
+     32.6808
     ],
     [
      -88.2,
@@ -593,84 +613,156 @@
      34.17
     ],
     [
-     -90.9678,
-     33.8802
+     -91.1773,
+     34.3128
     ],
     [
-     -91.1345,
-     33.5902
+     -91.5559,
+     34.4543
+    ],
+    [
+     -91.9358,
+     34.5948
+    ],
+    [
+     -92.317,
+     34.734
+    ],
+    [
+     -92.6435,
+     34.6518
+    ],
+    [
+     -92.9693,
+     34.5687
+    ],
+    [
+     -93.2945,
+     34.4848
+    ],
+    [
+     -93.619,
+     34.4
+    ],
+    [
+     -93.2144,
+     34.3595
+    ],
+    [
+     -92.8102,
+     34.3177
+    ],
+    [
+     -92.4064,
+     34.2745
+    ],
+    [
+     -92.003,
+     34.23
+    ],
+    [
+     -91.8258,
+     33.9979
+    ],
+    [
+     -91.6496,
+     33.7655
+    ],
+    [
+     -91.4743,
+     33.5329
     ],
     [
      -91.3,
      33.3
     ],
     [
-     -91.5975,
-     33.4814
+     -91.6684,
+     33.2194
     ],
     [
-     -91.8962,
-     33.6622
+     -92.0361,
+     33.1376
     ],
     [
-     -92.1962,
-     33.8422
+     -92.4031,
+     33.0548
     ],
     [
-     -92.4975,
-     34.0215
+     -92.7695,
+     32.971
     ],
     [
-     -92.8,
-     34.2
+     -93.1351,
+     32.886
     ],
     [
-     -93.177,
-     34.0517
+     -93.5,
+     32.8
     ],
     [
-     -93.5526,
-     33.9023
+     -93.7782,
+     32.601
     ],
     [
-     -93.927,
-     33.7517
+     -94.0552,
+     32.4014
     ],
     [
-     -94.3,
-     33.6
+     -94.331,
+     32.2012
     ],
     [
-     -93.9591,
-     33.5419
+     -94.6055,
+     32.0004
     ],
     [
-     -93.6186,
-     33.4828
+     -94.8788,
+     31.799
     ],
     [
-     -93.2786,
-     33.4228
+     -95.151,
+     31.597
     ],
     [
-     -92.9391,
-     33.3619
+     -94.7948,
+     31.7167
     ],
     [
-     -92.6,
-     33.3
+     -94.4377,
+     31.8354
     ],
     [
-     -92.275,
-     33.3013
+     -94.0796,
+     31.953
     ],
     [
-     -91.95,
-     33.3017
+     -93.7207,
+     32.0697
     ],
     [
-     -91.625,
-     33.3013
+     -93.3608,
+     32.1854
+    ],
+    [
+     -93.0,
+     32.3
+    ],
+    [
+     -92.663,
+     32.5018
+    ],
+    [
+     -92.3246,
+     32.7028
+    ],
+    [
+     -91.9846,
+     32.9028
+    ],
+    [
+     -91.6431,
+     33.1018
     ],
     [
      -91.3,
@@ -853,44 +945,52 @@
      24.5
     ],
     [
-     -97.516,
-     24.1717
+     -97.4555,
+     24.1811
     ],
     [
-     -97.6314,
-     23.8433
+     -97.5108,
+     23.8621
     ],
     [
-     -97.7463,
-     23.5148
+     -97.5657,
+     23.5431
     ],
     [
-     -97.8605,
-     23.1862
+     -97.6204,
+     23.2241
     ],
     [
-     -97.9742,
-     22.8576
+     -97.6749,
+     22.9051
     ],
     [
-     -98.0874,
-     22.5288
+     -97.7291,
+     22.5861
     ],
     [
-     -98.2,
-     22.2
+     -97.783,
+     22.267
     ],
     [
-     -98.3761,
-     21.9003
+     -97.9832,
+     22.1586
     ],
     [
-     -98.5515,
-     21.6004
+     -98.183,
+     22.05
     ],
     [
-     -98.7261,
-     21.3003
+     -98.3632,
+     21.7878
+    ],
+    [
+     -98.5428,
+     21.5254
+    ],
+    [
+     -98.7217,
+     21.2628
     ],
     [
      -98.9,
@@ -927,64 +1027,60 @@
    "label": "Country traversed (conjectural)",
    "area": [
     [
-     -81.9839,
-     27.5508
+     -79.9534,
+     33.8463
     ],
     [
-     -82.1735,
-     27.2814
+     -82.0907,
+     27.3592
     ],
     [
-     -82.3824,
-     27.1764
+     -82.3827,
+     27.1763
     ],
     [
-     -82.6207,
-     27.1515
+     -82.7396,
+     27.1708
     ],
     [
-     -82.9527,
+     -82.9528,
      27.2693
     ],
     [
-     -91.6625,
-     32.8545
+     -91.6623,
+     32.8544
     ],
     [
      -91.9017,
-     33.1063
+     33.1061
     ],
     [
      -91.9278,
-     33.4273
+     33.4271
     ],
     [
-     -91.3296,
-     34.4859
+     -91.324,
+     34.4922
     ],
     [
-     -90.9431,
-     34.6962
+     -91.02,
+     34.6778
     ],
     [
-     -83.3471,
-     35.8378
+     -83.9873,
+     36.499
     ],
     [
-     -83.0621,
-     35.7643
+     -81.6472,
+     36.3324
     ],
     [
-     -80.1578,
-     34.296
+     -81.2806,
+     36.204
     ],
     [
-     -79.9732,
-     34.0449
-    ],
-    [
-     -79.9759,
-     33.751
+     -80.0117,
+     34.1309
     ]
    ],
    "active": false,
@@ -997,7 +1093,7 @@
    "id": "landing",
    "title": "Landing at Espiritu Santo",
    "time": "May 1539",
-   "narrative": "In May 1539 de Soto brought nine ships, more than 620 men and about 220 horses ashore in La Florida, most likely at Tampa Bay, though Weddle argues for Charlotte Harbor or San Carlos Bay. He named the country Espiritu Santo. The company included priests, craftsmen, farmers and merchants, some with families, from Cuba, Europe and Africa. Near the landing the Spaniards found Juan Ortiz, a survivor of the earlier Narvaez expedition who had learned Timucua and now became the interpreter on whom the march relied.",
+   "narrative": "In May 1539 de Soto brought nine ships, more than 620 men and about 220 horses ashore in La Florida, most likely at Tampa Bay, though Weddle argues for Charlotte Harbor or San Carlos Bay. He named the country Espiritu Santo. The company included priests, craftsmen, farmers and merchants, some with families, from Cuba, Europe and Africa. Near the landing the Spaniards found Juan Ortiz, a Spaniard who had been captured by the Uzita while searching for the lost Narvaez expedition and was living with the Mocoso people; he had learned Timucua and now became the interpreter on whom the march relied.",
    "positions": {
     "soto": {
      "at": [
@@ -1142,7 +1238,7 @@
    "id": "timucua",
    "title": "Timucua country and Napituca",
    "time": "Summer-autumn 1539",
-   "narrative": "The army marched north along the Gulf side, seizing stored food, taking captives as bearers and guides, and meeting ambushes. It fought two actions with Timucua groups. After the battle with the followers of Chief Vitachuco, about 200 prisoners were executed at Napituca, which the article calls the first large-scale massacre by Europeans in what is now the United States. The Two-mile Pond fight at Melrose belongs to the same campaign; its exact site is a modern identification.",
+   "narrative": "The army marched north along Florida's west coast, meeting ambushes; it seized the food stored in villages, captured women to be used as sexual slaves by the soldiers, and forced men and boys to serve as guides and bearers. It fought two battles with Timucua groups, with heavy Timucua losses. After defeating the warriors who resisted, de Soto had 200 executed, in what came to be called the Napituca Massacre, the first large-scale massacre by Europeans in what is now the United States. In a 1539 battle with Chief Vitachuco, who had plotted to kill de Soto but was betrayed by interpreters, survivors took refuge in Two-mile Pond at Melrose and fought on from the water until most surrendered.",
    "positions": {
     "soto": {
      "at": [
@@ -1163,10 +1259,6 @@
       [
        -82.3,
        28.7
-      ],
-      [
-       -82.04,
-       29.7
       ],
       [
        -82.04,
@@ -1292,18 +1384,6 @@
       [
        -82.04,
        29.7
-      ],
-      [
-       -82.4259,
-       29.8011
-      ],
-      [
-       -82.8126,
-       29.9011
-      ],
-      [
-       -83.2,
-       30.0
       ]
      ]
     },
@@ -1749,12 +1829,12 @@
    "id": "appalachia",
    "title": "The Appalachians and Coosa",
    "time": "Summer 1540",
-   "narrative": "De Soto climbed into the Appalachians of western North Carolina and spent a month resting the horses while men looked for gold. He then entered eastern Tennessee. Swanton had him follow the Tennessee River into Alabama; Hudson, whose reconstruction came forty years later with better archaeology, has him turn south through northern Georgia. The map follows Hudson. The army then stayed about a month in Coosa, a chiefdom subject to the paramount chief Tuskaloosa.",
+   "narrative": "De Soto climbed into the Appalachians of western North Carolina and spent a month resting the horses while men looked for gold. He then entered eastern Tennessee. Swanton had him follow the Tennessee River into Alabama; Hudson, whose reconstruction came forty years later with better archaeology, has him turn south through northern Georgia. The army then stayed about a month in the Coosa chiefdom.",
    "positions": {
     "soto": {
      "at": [
-      -85.35,
-      34.25
+      -84.68,
+      34.6
      ]
     }
    },
@@ -1768,20 +1848,16 @@
        33.9
       ],
       [
-       -81.8,
-       34.8
+       -81.717,
+       35.796
       ],
       [
-       -83.4,
-       35.3
+       -83.923,
+       35.962
       ],
       [
-       -84.4,
-       34.8
-      ],
-      [
-       -85.35,
-       34.25
+       -84.68,
+       34.6
       ]
      ],
      "conjectural": true
@@ -1797,10 +1873,10 @@
    },
    "camera": {
     "center": [
-     -84.5,
-     34.6
+     -82.7,
+     35.1
     ],
-    "zoom": 6.2
+    "zoom": 6.0
    },
    "entities": [
     {
@@ -1989,60 +2065,68 @@
        33.9
       ],
       [
-       -80.8976,
-       34.1261
+       -80.7826,
+       34.2167
       ],
       [
-       -81.1968,
-       34.3515
+       -80.9666,
+       34.5331
       ],
       [
-       -81.4976,
-       34.5761
+       -81.1521,
+       34.8493
       ],
       [
-       -81.8,
-       34.8
+       -81.3389,
+       35.1651
       ],
       [
-       -82.1982,
-       34.927
+       -81.5272,
+       35.4807
       ],
       [
-       -82.5976,
-       35.0526
+       -81.717,
+       35.796
       ],
       [
-       -82.9982,
-       35.177
+       -82.1574,
+       35.8324
       ],
       [
-       -83.4,
-       35.3
+       -82.5983,
+       35.8672
       ],
       [
-       -83.7347,
-       35.1342
+       -83.0395,
+       35.9004
       ],
       [
-       -84.068,
-       34.9676
+       -83.4811,
+       35.932
       ],
       [
-       -84.4,
-       34.8
+       -83.923,
+       35.962
       ],
       [
-       -84.7181,
-       34.6175
+       -84.0765,
+       35.69
       ],
       [
-       -85.0347,
-       34.4341
+       -84.2289,
+       35.4178
       ],
       [
-       -85.35,
-       34.25
+       -84.3802,
+       35.1454
+      ],
+      [
+       -84.5306,
+       34.8728
+      ],
+      [
+       -84.68,
+       34.6
       ]
      ]
     },
@@ -2055,12 +2139,12 @@
    "id": "mabila",
    "title": "The Battle of Mabila",
    "time": "18 October 1540",
-   "narrative": "Heading south to meet supply ships from Havana, the Spaniards seized Tuskaloosa and demanded women and bearers. He led them to his fortified town of Mabila, where a fight broke out, whether by ambush or by a Spanish forcing of a house. After nine hours the town was burned. About 200 Spaniards died, by Elvas's account, and an estimated 2,000 to 6,000 Native people. De Soto won but lost most of his goods and a quarter of his horses, and he steered away from the coast so that news of the loss would not reach Spain.",
+   "narrative": "Heading south toward the Gulf to meet two supply ships from Havana, de Soto demanded women and servants from Tuskaloosa and, when he refused, took him hostage. Tuskaloosa then gave him bearers and said the women would be handed over at his fortified town of Mabila. There a fight broke out, whether by ambush or after Spaniards tried to force their way into a house occupied by Tuskaloosa. The Spaniards fought their way out and burned the town; the fighting lasted eight or nine hours. The chronicler Elvas wrote that about 2,500 perished there and that 200 Spaniards fell, with 150 more badly wounded. De Soto won but lost most of his goods and nearly a quarter of his horses, and he steered away from the coast so that news of the loss would not reach Spain.",
    "positions": {
     "soto": {
      "at": [
-      -87.6,
-      31.5
+      -87.789,
+      32.242
      ]
     }
    },
@@ -2070,16 +2154,16 @@
      "type": "march",
      "path": [
       [
-       -85.35,
-       34.25
+       -84.68,
+       34.6
       ],
       [
        -86.3,
        32.6
       ],
       [
-       -87.6,
-       31.5
+       -87.789,
+       32.242
       ]
      ],
      "conjectural": true
@@ -2289,104 +2373,112 @@
        33.9
       ],
       [
-       -80.8976,
-       34.1261
+       -80.7826,
+       34.2167
       ],
       [
-       -81.1968,
-       34.3515
+       -80.9666,
+       34.5331
       ],
       [
-       -81.4976,
-       34.5761
+       -81.1521,
+       34.8493
       ],
       [
-       -81.8,
-       34.8
+       -81.3389,
+       35.1651
       ],
       [
-       -82.1982,
-       34.927
+       -81.5272,
+       35.4807
       ],
       [
-       -82.5976,
-       35.0526
+       -81.717,
+       35.796
       ],
       [
-       -82.9982,
-       35.177
+       -82.1574,
+       35.8324
       ],
       [
-       -83.4,
-       35.3
+       -82.5983,
+       35.8672
       ],
       [
-       -83.7347,
-       35.1342
+       -83.0395,
+       35.9004
       ],
       [
-       -84.068,
-       34.9676
+       -83.4811,
+       35.932
       ],
       [
-       -84.4,
-       34.8
+       -83.923,
+       35.962
       ],
       [
-       -84.7181,
-       34.6175
+       -84.0765,
+       35.69
       ],
       [
-       -85.0347,
-       34.4341
+       -84.2289,
+       35.4178
       ],
       [
-       -85.35,
-       34.25
+       -84.3802,
+       35.1454
       ],
       [
-       -85.5109,
-       33.9755
+       -84.5306,
+       34.8728
       ],
       [
-       -85.6707,
-       33.7008
+       -84.68,
+       34.6
       ],
       [
-       -85.8295,
-       33.4259
+       -84.9161,
+       34.3156
       ],
       [
-       -85.9873,
-       33.1508
+       -85.1506,
+       34.0307
       ],
       [
-       -86.1441,
-       32.8755
+       -85.3835,
+       33.7454
+      ],
+      [
+       -85.6149,
+       33.4597
+      ],
+      [
+       -85.8448,
+       33.1736
+      ],
+      [
+       -86.0731,
+       32.887
       ],
       [
        -86.3,
        32.6
       ],
       [
-       -86.5625,
-       32.3811
+       -86.6734,
+       32.5121
       ],
       [
-       -86.8238,
-       32.1616
+       -87.046,
+       32.4232
       ],
       [
-       -87.0837,
-       31.9416
+       -87.4179,
+       32.3331
       ],
       [
-       -87.3425,
-       31.7211
-      ],
-      [
-       -87.6,
-       31.5
+       -87.789,
+       32.242
       ]
      ]
     },
@@ -2400,7 +2492,7 @@
    "id": "tupelo",
    "title": "Winter among the Chickasaw",
    "time": "Winter 1540-1541",
-   "narrative": "De Soto turned inland into Mississippi and wintered near the present Tupelo area. In the spring of 1541 he asked the Chickasaw for 200 porters, they refused, and they attacked the Spanish camp at night. The expedition by now had lost many men and animals, and the survivors were poorly clothed. The Tupelo placement is the one most often given for the winter camp, not a certainty.",
+   "narrative": "Wounded and sick, without equipment and surrounded by enemies, the Spaniards turned inland into Mississippi and wintered, most likely near present-day Tupelo. In the spring of 1541 de Soto demanded 200 men as porters from the Chickasaw; they refused and attacked the Spanish camp at night.",
    "positions": {
     "soto": {
      "at": [
@@ -2415,8 +2507,8 @@
      "type": "march",
      "path": [
       [
-       -87.6,
-       31.5
+       -87.789,
+       32.242
       ],
       [
        -88.2,
@@ -2632,120 +2724,120 @@
        33.9
       ],
       [
-       -80.8976,
-       34.1261
+       -80.7826,
+       34.2167
       ],
       [
-       -81.1968,
-       34.3515
+       -80.9666,
+       34.5331
       ],
       [
-       -81.4976,
-       34.5761
+       -81.1521,
+       34.8493
       ],
       [
-       -81.8,
-       34.8
+       -81.3389,
+       35.1651
       ],
       [
-       -82.1982,
-       34.927
+       -81.5272,
+       35.4807
       ],
       [
-       -82.5976,
-       35.0526
+       -81.717,
+       35.796
       ],
       [
-       -82.9982,
-       35.177
+       -82.1574,
+       35.8324
       ],
       [
-       -83.4,
-       35.3
+       -82.5983,
+       35.8672
       ],
       [
-       -83.7347,
-       35.1342
+       -83.0395,
+       35.9004
       ],
       [
-       -84.068,
-       34.9676
+       -83.4811,
+       35.932
       ],
       [
-       -84.4,
-       34.8
+       -83.923,
+       35.962
       ],
       [
-       -84.7181,
-       34.6175
+       -84.0765,
+       35.69
       ],
       [
-       -85.0347,
-       34.4341
+       -84.2289,
+       35.4178
       ],
       [
-       -85.35,
-       34.25
+       -84.3802,
+       35.1454
       ],
       [
-       -85.5109,
-       33.9755
+       -84.5306,
+       34.8728
       ],
       [
-       -85.6707,
-       33.7008
+       -84.68,
+       34.6
       ],
       [
-       -85.8295,
-       33.4259
+       -84.9161,
+       34.3156
       ],
       [
-       -85.9873,
-       33.1508
+       -85.1506,
+       34.0307
       ],
       [
-       -86.1441,
-       32.8755
+       -85.3835,
+       33.7454
+      ],
+      [
+       -85.6149,
+       33.4597
+      ],
+      [
+       -85.8448,
+       33.1736
+      ],
+      [
+       -86.0731,
+       32.887
       ],
       [
        -86.3,
        32.6
       ],
       [
-       -86.5625,
-       32.3811
+       -86.6734,
+       32.5121
       ],
       [
-       -86.8238,
-       32.1616
+       -87.046,
+       32.4232
       ],
       [
-       -87.0837,
-       31.9416
+       -87.4179,
+       32.3331
       ],
       [
-       -87.3425,
-       31.7211
+       -87.789,
+       32.242
       ],
       [
-       -87.6,
-       31.5
+       -87.9253,
+       32.4615
       ],
       [
-       -87.7185,
-       31.7802
-      ],
-      [
-       -87.8378,
-       32.0603
-      ],
-      [
-       -87.9578,
-       32.3403
-      ],
-      [
-       -88.0785,
-       32.6202
+       -88.0623,
+       32.6808
       ],
       [
        -88.2,
@@ -3010,120 +3102,120 @@
        33.9
       ],
       [
-       -80.8976,
-       34.1261
+       -80.7826,
+       34.2167
       ],
       [
-       -81.1968,
-       34.3515
+       -80.9666,
+       34.5331
       ],
       [
-       -81.4976,
-       34.5761
+       -81.1521,
+       34.8493
       ],
       [
-       -81.8,
-       34.8
+       -81.3389,
+       35.1651
       ],
       [
-       -82.1982,
-       34.927
+       -81.5272,
+       35.4807
       ],
       [
-       -82.5976,
-       35.0526
+       -81.717,
+       35.796
       ],
       [
-       -82.9982,
-       35.177
+       -82.1574,
+       35.8324
       ],
       [
-       -83.4,
-       35.3
+       -82.5983,
+       35.8672
       ],
       [
-       -83.7347,
-       35.1342
+       -83.0395,
+       35.9004
       ],
       [
-       -84.068,
-       34.9676
+       -83.4811,
+       35.932
       ],
       [
-       -84.4,
-       34.8
+       -83.923,
+       35.962
       ],
       [
-       -84.7181,
-       34.6175
+       -84.0765,
+       35.69
       ],
       [
-       -85.0347,
-       34.4341
+       -84.2289,
+       35.4178
       ],
       [
-       -85.35,
-       34.25
+       -84.3802,
+       35.1454
       ],
       [
-       -85.5109,
-       33.9755
+       -84.5306,
+       34.8728
       ],
       [
-       -85.6707,
-       33.7008
+       -84.68,
+       34.6
       ],
       [
-       -85.8295,
-       33.4259
+       -84.9161,
+       34.3156
       ],
       [
-       -85.9873,
-       33.1508
+       -85.1506,
+       34.0307
       ],
       [
-       -86.1441,
-       32.8755
+       -85.3835,
+       33.7454
+      ],
+      [
+       -85.6149,
+       33.4597
+      ],
+      [
+       -85.8448,
+       33.1736
+      ],
+      [
+       -86.0731,
+       32.887
       ],
       [
        -86.3,
        32.6
       ],
       [
-       -86.5625,
-       32.3811
+       -86.6734,
+       32.5121
       ],
       [
-       -86.8238,
-       32.1616
+       -87.046,
+       32.4232
       ],
       [
-       -87.0837,
-       31.9416
+       -87.4179,
+       32.3331
       ],
       [
-       -87.3425,
-       31.7211
+       -87.789,
+       32.242
       ],
       [
-       -87.6,
-       31.5
+       -87.9253,
+       32.4615
       ],
       [
-       -87.7185,
-       31.7802
-      ],
-      [
-       -87.8378,
-       32.0603
-      ],
-      [
-       -87.9578,
-       32.3403
-      ],
-      [
-       -88.0785,
-       32.6202
+       -88.0623,
+       32.6808
       ],
       [
        -88.2,
@@ -3180,7 +3272,7 @@
    "id": "death",
    "title": "Death of de Soto",
    "time": "21 May 1542",
-   "narrative": "De Soto died of fever on 21 May 1542 in the village of Guachoya. Sources disagree whether that lay near Lake Village, Arkansas, or near Ferriday, Louisiana. Luis de Moscoso Alvarado, his field commander, took charge. Some Native people had been led to believe de Soto was an immortal Son of the Sun, so his death was hidden; by one account the body was weighted with sand and sunk in the river at night. His burial place is unknown.",
+   "narrative": "After the crossing the army travelled west through what is now Arkansas, wintering at Autiamique on the Arkansas River and clashing with the Tula on the Caddo River in October 1541; its interpreter Juan Ortiz died, and it eventually returned to the Mississippi. De Soto died of fever on 21 May 1542 in the village of Guachoya. Sources disagree whether that lay near Lake Village or McArthur, Arkansas, or near Ferriday, Louisiana. Before his death he chose Luis de Moscoso Alvarado, his former field commander, to take command. De Soto had deceived the local people into believing he was a deity, an \"immortal Son of the Sun\"; as some had grown sceptical, his men hid his death, and by one account they sank his body, wrapped in blankets weighted with sand, in the river at night. His burial place is unknown.",
    "positions": {
     "soto": {
      "at": [
@@ -3199,8 +3291,16 @@
        34.17
       ],
       [
-       -92.8,
-       34.2
+       -92.317,
+       34.734
+      ],
+      [
+       -93.619,
+       34.4
+      ],
+      [
+       -92.003,
+       34.23
       ],
       [
        -91.3,
@@ -3217,10 +3317,10 @@
    },
    "camera": {
     "center": [
-     -91.4,
-     32.8
+     -92.2,
+     33.9
     ],
-    "zoom": 7.2
+    "zoom": 6.4
    },
    "entities": [
     {
@@ -3414,120 +3514,120 @@
        33.9
       ],
       [
-       -80.8976,
-       34.1261
+       -80.7826,
+       34.2167
       ],
       [
-       -81.1968,
-       34.3515
+       -80.9666,
+       34.5331
       ],
       [
-       -81.4976,
-       34.5761
+       -81.1521,
+       34.8493
       ],
       [
-       -81.8,
-       34.8
+       -81.3389,
+       35.1651
       ],
       [
-       -82.1982,
-       34.927
+       -81.5272,
+       35.4807
       ],
       [
-       -82.5976,
-       35.0526
+       -81.717,
+       35.796
       ],
       [
-       -82.9982,
-       35.177
+       -82.1574,
+       35.8324
       ],
       [
-       -83.4,
-       35.3
+       -82.5983,
+       35.8672
       ],
       [
-       -83.7347,
-       35.1342
+       -83.0395,
+       35.9004
       ],
       [
-       -84.068,
-       34.9676
+       -83.4811,
+       35.932
       ],
       [
-       -84.4,
-       34.8
+       -83.923,
+       35.962
       ],
       [
-       -84.7181,
-       34.6175
+       -84.0765,
+       35.69
       ],
       [
-       -85.0347,
-       34.4341
+       -84.2289,
+       35.4178
       ],
       [
-       -85.35,
-       34.25
+       -84.3802,
+       35.1454
       ],
       [
-       -85.5109,
-       33.9755
+       -84.5306,
+       34.8728
       ],
       [
-       -85.6707,
-       33.7008
+       -84.68,
+       34.6
       ],
       [
-       -85.8295,
-       33.4259
+       -84.9161,
+       34.3156
       ],
       [
-       -85.9873,
-       33.1508
+       -85.1506,
+       34.0307
       ],
       [
-       -86.1441,
-       32.8755
+       -85.3835,
+       33.7454
+      ],
+      [
+       -85.6149,
+       33.4597
+      ],
+      [
+       -85.8448,
+       33.1736
+      ],
+      [
+       -86.0731,
+       32.887
       ],
       [
        -86.3,
        32.6
       ],
       [
-       -86.5625,
-       32.3811
+       -86.6734,
+       32.5121
       ],
       [
-       -86.8238,
-       32.1616
+       -87.046,
+       32.4232
       ],
       [
-       -87.0837,
-       31.9416
+       -87.4179,
+       32.3331
       ],
       [
-       -87.3425,
-       31.7211
+       -87.789,
+       32.242
       ],
       [
-       -87.6,
-       31.5
+       -87.9253,
+       32.4615
       ],
       [
-       -87.7185,
-       31.7802
-      ],
-      [
-       -87.8378,
-       32.0603
-      ],
-      [
-       -87.9578,
-       32.3403
-      ],
-      [
-       -88.0785,
-       32.6202
+       -88.0623,
+       32.6808
       ],
       [
        -88.2,
@@ -3574,36 +3674,68 @@
        34.17
       ],
       [
-       -90.9678,
-       33.8802
+       -91.1773,
+       34.3128
       ],
       [
-       -91.1345,
-       33.5902
+       -91.5559,
+       34.4543
+      ],
+      [
+       -91.9358,
+       34.5948
+      ],
+      [
+       -92.317,
+       34.734
+      ],
+      [
+       -92.6435,
+       34.6518
+      ],
+      [
+       -92.9693,
+       34.5687
+      ],
+      [
+       -93.2945,
+       34.4848
+      ],
+      [
+       -93.619,
+       34.4
+      ],
+      [
+       -93.2144,
+       34.3595
+      ],
+      [
+       -92.8102,
+       34.3177
+      ],
+      [
+       -92.4064,
+       34.2745
+      ],
+      [
+       -92.003,
+       34.23
+      ],
+      [
+       -91.8258,
+       33.9979
+      ],
+      [
+       -91.6496,
+       33.7655
+      ],
+      [
+       -91.4743,
+       33.5329
       ],
       [
        -91.3,
        33.3
-      ],
-      [
-       -91.5975,
-       33.4814
-      ],
-      [
-       -91.8962,
-       33.6622
-      ],
-      [
-       -92.1962,
-       33.8422
-      ],
-      [
-       -92.4975,
-       34.0215
-      ],
-      [
-       -92.8,
-       34.2
       ]
      ]
     },
@@ -3616,7 +3748,7 @@
    "id": "texas",
    "title": "The turn west and back",
    "time": "Summer 1542 to spring 1543",
-   "narrative": "Moscoso's leaders chose to go home by land to Mexico. They went southwest into a dry country in present-day Texas where hunter-gatherers lived and no villages could be raided, and the army was too large to feed itself. They backtracked to the farming country along the Mississippi and built seven pinnaces, melting down all the iron, including horse tackle and shackles, for nails. Spring floods delayed the launch by about two months. The Texas turnaround point is reconstructed.",
+   "narrative": "Moscoso's leaders chose to go home by land to Mexico. They went southwest into a dry country in present-day Texas where hunter-gatherers lived and no villages could be raided, and the army was too large to feed itself. They backtracked to the farming country along the Mississippi and built seven pinnaces, melting down all the iron, including horse tackle and slave shackles, for nails. Spring floods delayed the launch by about two months. The Texas turnaround point is reconstructed.",
    "moves": [
     {
      "unit": "soto",
@@ -3627,16 +3759,16 @@
        33.3
       ],
       [
-       -92.8,
-       34.2
+       -93.5,
+       32.8
       ],
       [
-       -94.3,
-       33.6
+       -95.151,
+       31.597
       ],
       [
-       -92.6,
-       33.3
+       -93.0,
+       32.3
       ],
       [
        -91.3,
@@ -3656,10 +3788,10 @@
    },
    "camera": {
     "center": [
-     -92.5,
-     33.5
+     -93.2,
+     32.6
     ],
-    "zoom": 6.6
+    "zoom": 6.2
    },
    "entities": [
     {
@@ -3848,120 +3980,120 @@
        33.9
       ],
       [
-       -80.8976,
-       34.1261
+       -80.7826,
+       34.2167
       ],
       [
-       -81.1968,
-       34.3515
+       -80.9666,
+       34.5331
       ],
       [
-       -81.4976,
-       34.5761
+       -81.1521,
+       34.8493
       ],
       [
-       -81.8,
-       34.8
+       -81.3389,
+       35.1651
       ],
       [
-       -82.1982,
-       34.927
+       -81.5272,
+       35.4807
       ],
       [
-       -82.5976,
-       35.0526
+       -81.717,
+       35.796
       ],
       [
-       -82.9982,
-       35.177
+       -82.1574,
+       35.8324
       ],
       [
-       -83.4,
-       35.3
+       -82.5983,
+       35.8672
       ],
       [
-       -83.7347,
-       35.1342
+       -83.0395,
+       35.9004
       ],
       [
-       -84.068,
-       34.9676
+       -83.4811,
+       35.932
       ],
       [
-       -84.4,
-       34.8
+       -83.923,
+       35.962
       ],
       [
-       -84.7181,
-       34.6175
+       -84.0765,
+       35.69
       ],
       [
-       -85.0347,
-       34.4341
+       -84.2289,
+       35.4178
       ],
       [
-       -85.35,
-       34.25
+       -84.3802,
+       35.1454
       ],
       [
-       -85.5109,
-       33.9755
+       -84.5306,
+       34.8728
       ],
       [
-       -85.6707,
-       33.7008
+       -84.68,
+       34.6
       ],
       [
-       -85.8295,
-       33.4259
+       -84.9161,
+       34.3156
       ],
       [
-       -85.9873,
-       33.1508
+       -85.1506,
+       34.0307
       ],
       [
-       -86.1441,
-       32.8755
+       -85.3835,
+       33.7454
+      ],
+      [
+       -85.6149,
+       33.4597
+      ],
+      [
+       -85.8448,
+       33.1736
+      ],
+      [
+       -86.0731,
+       32.887
       ],
       [
        -86.3,
        32.6
       ],
       [
-       -86.5625,
-       32.3811
+       -86.6734,
+       32.5121
       ],
       [
-       -86.8238,
-       32.1616
+       -87.046,
+       32.4232
       ],
       [
-       -87.0837,
-       31.9416
+       -87.4179,
+       32.3331
       ],
       [
-       -87.3425,
-       31.7211
+       -87.789,
+       32.242
       ],
       [
-       -87.6,
-       31.5
+       -87.9253,
+       32.4615
       ],
       [
-       -87.7185,
-       31.7802
-      ],
-      [
-       -87.8378,
-       32.0603
-      ],
-      [
-       -87.9578,
-       32.3403
-      ],
-      [
-       -88.0785,
-       32.6202
+       -88.0623,
+       32.6808
       ],
       [
        -88.2,
@@ -4008,84 +4140,156 @@
        34.17
       ],
       [
-       -90.9678,
-       33.8802
+       -91.1773,
+       34.3128
       ],
       [
-       -91.1345,
-       33.5902
+       -91.5559,
+       34.4543
+      ],
+      [
+       -91.9358,
+       34.5948
+      ],
+      [
+       -92.317,
+       34.734
+      ],
+      [
+       -92.6435,
+       34.6518
+      ],
+      [
+       -92.9693,
+       34.5687
+      ],
+      [
+       -93.2945,
+       34.4848
+      ],
+      [
+       -93.619,
+       34.4
+      ],
+      [
+       -93.2144,
+       34.3595
+      ],
+      [
+       -92.8102,
+       34.3177
+      ],
+      [
+       -92.4064,
+       34.2745
+      ],
+      [
+       -92.003,
+       34.23
+      ],
+      [
+       -91.8258,
+       33.9979
+      ],
+      [
+       -91.6496,
+       33.7655
+      ],
+      [
+       -91.4743,
+       33.5329
       ],
       [
        -91.3,
        33.3
       ],
       [
-       -91.5975,
-       33.4814
+       -91.6684,
+       33.2194
       ],
       [
-       -91.8962,
-       33.6622
+       -92.0361,
+       33.1376
       ],
       [
-       -92.1962,
-       33.8422
+       -92.4031,
+       33.0548
       ],
       [
-       -92.4975,
-       34.0215
+       -92.7695,
+       32.971
       ],
       [
-       -92.8,
-       34.2
+       -93.1351,
+       32.886
       ],
       [
-       -93.177,
-       34.0517
+       -93.5,
+       32.8
       ],
       [
-       -93.5526,
-       33.9023
+       -93.7782,
+       32.601
       ],
       [
-       -93.927,
-       33.7517
+       -94.0552,
+       32.4014
       ],
       [
-       -94.3,
-       33.6
+       -94.331,
+       32.2012
       ],
       [
-       -93.9591,
-       33.5419
+       -94.6055,
+       32.0004
       ],
       [
-       -93.6186,
-       33.4828
+       -94.8788,
+       31.799
       ],
       [
-       -93.2786,
-       33.4228
+       -95.151,
+       31.597
       ],
       [
-       -92.9391,
-       33.3619
+       -94.7948,
+       31.7167
       ],
       [
-       -92.6,
-       33.3
+       -94.4377,
+       31.8354
       ],
       [
-       -92.275,
-       33.3013
+       -94.0796,
+       31.953
       ],
       [
-       -91.95,
-       33.3017
+       -93.7207,
+       32.0697
       ],
       [
-       -91.625,
-       33.3013
+       -93.3608,
+       32.1854
+      ],
+      [
+       -93.0,
+       32.3
+      ],
+      [
+       -92.663,
+       32.5018
+      ],
+      [
+       -92.3246,
+       32.7028
+      ],
+      [
+       -91.9846,
+       32.9028
+      ],
+      [
+       -91.6431,
+       33.1018
       ],
       [
        -91.3,
@@ -4331,120 +4535,120 @@
        33.9
       ],
       [
-       -80.8976,
-       34.1261
+       -80.7826,
+       34.2167
       ],
       [
-       -81.1968,
-       34.3515
+       -80.9666,
+       34.5331
       ],
       [
-       -81.4976,
-       34.5761
+       -81.1521,
+       34.8493
       ],
       [
-       -81.8,
-       34.8
+       -81.3389,
+       35.1651
       ],
       [
-       -82.1982,
-       34.927
+       -81.5272,
+       35.4807
       ],
       [
-       -82.5976,
-       35.0526
+       -81.717,
+       35.796
       ],
       [
-       -82.9982,
-       35.177
+       -82.1574,
+       35.8324
       ],
       [
-       -83.4,
-       35.3
+       -82.5983,
+       35.8672
       ],
       [
-       -83.7347,
-       35.1342
+       -83.0395,
+       35.9004
       ],
       [
-       -84.068,
-       34.9676
+       -83.4811,
+       35.932
       ],
       [
-       -84.4,
-       34.8
+       -83.923,
+       35.962
       ],
       [
-       -84.7181,
-       34.6175
+       -84.0765,
+       35.69
       ],
       [
-       -85.0347,
-       34.4341
+       -84.2289,
+       35.4178
       ],
       [
-       -85.35,
-       34.25
+       -84.3802,
+       35.1454
       ],
       [
-       -85.5109,
-       33.9755
+       -84.5306,
+       34.8728
       ],
       [
-       -85.6707,
-       33.7008
+       -84.68,
+       34.6
       ],
       [
-       -85.8295,
-       33.4259
+       -84.9161,
+       34.3156
       ],
       [
-       -85.9873,
-       33.1508
+       -85.1506,
+       34.0307
       ],
       [
-       -86.1441,
-       32.8755
+       -85.3835,
+       33.7454
+      ],
+      [
+       -85.6149,
+       33.4597
+      ],
+      [
+       -85.8448,
+       33.1736
+      ],
+      [
+       -86.0731,
+       32.887
       ],
       [
        -86.3,
        32.6
       ],
       [
-       -86.5625,
-       32.3811
+       -86.6734,
+       32.5121
       ],
       [
-       -86.8238,
-       32.1616
+       -87.046,
+       32.4232
       ],
       [
-       -87.0837,
-       31.9416
+       -87.4179,
+       32.3331
       ],
       [
-       -87.3425,
-       31.7211
+       -87.789,
+       32.242
       ],
       [
-       -87.6,
-       31.5
+       -87.9253,
+       32.4615
       ],
       [
-       -87.7185,
-       31.7802
-      ],
-      [
-       -87.8378,
-       32.0603
-      ],
-      [
-       -87.9578,
-       32.3403
-      ],
-      [
-       -88.0785,
-       32.6202
+       -88.0623,
+       32.6808
       ],
       [
        -88.2,
@@ -4491,84 +4695,156 @@
        34.17
       ],
       [
-       -90.9678,
-       33.8802
+       -91.1773,
+       34.3128
       ],
       [
-       -91.1345,
-       33.5902
+       -91.5559,
+       34.4543
+      ],
+      [
+       -91.9358,
+       34.5948
+      ],
+      [
+       -92.317,
+       34.734
+      ],
+      [
+       -92.6435,
+       34.6518
+      ],
+      [
+       -92.9693,
+       34.5687
+      ],
+      [
+       -93.2945,
+       34.4848
+      ],
+      [
+       -93.619,
+       34.4
+      ],
+      [
+       -93.2144,
+       34.3595
+      ],
+      [
+       -92.8102,
+       34.3177
+      ],
+      [
+       -92.4064,
+       34.2745
+      ],
+      [
+       -92.003,
+       34.23
+      ],
+      [
+       -91.8258,
+       33.9979
+      ],
+      [
+       -91.6496,
+       33.7655
+      ],
+      [
+       -91.4743,
+       33.5329
       ],
       [
        -91.3,
        33.3
       ],
       [
-       -91.5975,
-       33.4814
+       -91.6684,
+       33.2194
       ],
       [
-       -91.8962,
-       33.6622
+       -92.0361,
+       33.1376
       ],
       [
-       -92.1962,
-       33.8422
+       -92.4031,
+       33.0548
       ],
       [
-       -92.4975,
-       34.0215
+       -92.7695,
+       32.971
       ],
       [
-       -92.8,
-       34.2
+       -93.1351,
+       32.886
       ],
       [
-       -93.177,
-       34.0517
+       -93.5,
+       32.8
       ],
       [
-       -93.5526,
-       33.9023
+       -93.7782,
+       32.601
       ],
       [
-       -93.927,
-       33.7517
+       -94.0552,
+       32.4014
       ],
       [
-       -94.3,
-       33.6
+       -94.331,
+       32.2012
       ],
       [
-       -93.9591,
-       33.5419
+       -94.6055,
+       32.0004
       ],
       [
-       -93.6186,
-       33.4828
+       -94.8788,
+       31.799
       ],
       [
-       -93.2786,
-       33.4228
+       -95.151,
+       31.597
       ],
       [
-       -92.9391,
-       33.3619
+       -94.7948,
+       31.7167
       ],
       [
-       -92.6,
-       33.3
+       -94.4377,
+       31.8354
       ],
       [
-       -92.275,
-       33.3013
+       -94.0796,
+       31.953
       ],
       [
-       -91.95,
-       33.3017
+       -93.7207,
+       32.0697
       ],
       [
-       -91.625,
-       33.3013
+       -93.3608,
+       32.1854
+      ],
+      [
+       -93.0,
+       32.3
+      ],
+      [
+       -92.663,
+       32.5018
+      ],
+      [
+       -92.3246,
+       32.7028
+      ],
+      [
+       -91.9846,
+       32.9028
+      ],
+      [
+       -91.6431,
+       33.1018
       ],
       [
        -91.3,
@@ -4676,8 +4952,12 @@
        24.5
       ],
       [
-       -98.2,
-       22.2
+       -97.783,
+       22.267
+      ],
+      [
+       -98.183,
+       22.05
       ],
       [
        -98.9,
@@ -4899,120 +5179,120 @@
        33.9
       ],
       [
-       -80.8976,
-       34.1261
+       -80.7826,
+       34.2167
       ],
       [
-       -81.1968,
-       34.3515
+       -80.9666,
+       34.5331
       ],
       [
-       -81.4976,
-       34.5761
+       -81.1521,
+       34.8493
       ],
       [
-       -81.8,
-       34.8
+       -81.3389,
+       35.1651
       ],
       [
-       -82.1982,
-       34.927
+       -81.5272,
+       35.4807
       ],
       [
-       -82.5976,
-       35.0526
+       -81.717,
+       35.796
       ],
       [
-       -82.9982,
-       35.177
+       -82.1574,
+       35.8324
       ],
       [
-       -83.4,
-       35.3
+       -82.5983,
+       35.8672
       ],
       [
-       -83.7347,
-       35.1342
+       -83.0395,
+       35.9004
       ],
       [
-       -84.068,
-       34.9676
+       -83.4811,
+       35.932
       ],
       [
-       -84.4,
-       34.8
+       -83.923,
+       35.962
       ],
       [
-       -84.7181,
-       34.6175
+       -84.0765,
+       35.69
       ],
       [
-       -85.0347,
-       34.4341
+       -84.2289,
+       35.4178
       ],
       [
-       -85.35,
-       34.25
+       -84.3802,
+       35.1454
       ],
       [
-       -85.5109,
-       33.9755
+       -84.5306,
+       34.8728
       ],
       [
-       -85.6707,
-       33.7008
+       -84.68,
+       34.6
       ],
       [
-       -85.8295,
-       33.4259
+       -84.9161,
+       34.3156
       ],
       [
-       -85.9873,
-       33.1508
+       -85.1506,
+       34.0307
       ],
       [
-       -86.1441,
-       32.8755
+       -85.3835,
+       33.7454
+      ],
+      [
+       -85.6149,
+       33.4597
+      ],
+      [
+       -85.8448,
+       33.1736
+      ],
+      [
+       -86.0731,
+       32.887
       ],
       [
        -86.3,
        32.6
       ],
       [
-       -86.5625,
-       32.3811
+       -86.6734,
+       32.5121
       ],
       [
-       -86.8238,
-       32.1616
+       -87.046,
+       32.4232
       ],
       [
-       -87.0837,
-       31.9416
+       -87.4179,
+       32.3331
       ],
       [
-       -87.3425,
-       31.7211
+       -87.789,
+       32.242
       ],
       [
-       -87.6,
-       31.5
+       -87.9253,
+       32.4615
       ],
       [
-       -87.7185,
-       31.7802
-      ],
-      [
-       -87.8378,
-       32.0603
-      ],
-      [
-       -87.9578,
-       32.3403
-      ],
-      [
-       -88.0785,
-       32.6202
+       -88.0623,
+       32.6808
       ],
       [
        -88.2,
@@ -5059,84 +5339,156 @@
        34.17
       ],
       [
-       -90.9678,
-       33.8802
+       -91.1773,
+       34.3128
       ],
       [
-       -91.1345,
-       33.5902
+       -91.5559,
+       34.4543
+      ],
+      [
+       -91.9358,
+       34.5948
+      ],
+      [
+       -92.317,
+       34.734
+      ],
+      [
+       -92.6435,
+       34.6518
+      ],
+      [
+       -92.9693,
+       34.5687
+      ],
+      [
+       -93.2945,
+       34.4848
+      ],
+      [
+       -93.619,
+       34.4
+      ],
+      [
+       -93.2144,
+       34.3595
+      ],
+      [
+       -92.8102,
+       34.3177
+      ],
+      [
+       -92.4064,
+       34.2745
+      ],
+      [
+       -92.003,
+       34.23
+      ],
+      [
+       -91.8258,
+       33.9979
+      ],
+      [
+       -91.6496,
+       33.7655
+      ],
+      [
+       -91.4743,
+       33.5329
       ],
       [
        -91.3,
        33.3
       ],
       [
-       -91.5975,
-       33.4814
+       -91.6684,
+       33.2194
       ],
       [
-       -91.8962,
-       33.6622
+       -92.0361,
+       33.1376
       ],
       [
-       -92.1962,
-       33.8422
+       -92.4031,
+       33.0548
       ],
       [
-       -92.4975,
-       34.0215
+       -92.7695,
+       32.971
       ],
       [
-       -92.8,
-       34.2
+       -93.1351,
+       32.886
       ],
       [
-       -93.177,
-       34.0517
+       -93.5,
+       32.8
       ],
       [
-       -93.5526,
-       33.9023
+       -93.7782,
+       32.601
       ],
       [
-       -93.927,
-       33.7517
+       -94.0552,
+       32.4014
       ],
       [
-       -94.3,
-       33.6
+       -94.331,
+       32.2012
       ],
       [
-       -93.9591,
-       33.5419
+       -94.6055,
+       32.0004
       ],
       [
-       -93.6186,
-       33.4828
+       -94.8788,
+       31.799
       ],
       [
-       -93.2786,
-       33.4228
+       -95.151,
+       31.597
       ],
       [
-       -92.9391,
-       33.3619
+       -94.7948,
+       31.7167
       ],
       [
-       -92.6,
-       33.3
+       -94.4377,
+       31.8354
       ],
       [
-       -92.275,
-       33.3013
+       -94.0796,
+       31.953
       ],
       [
-       -91.95,
-       33.3017
+       -93.7207,
+       32.0697
       ],
       [
-       -91.625,
-       33.3013
+       -93.3608,
+       32.1854
+      ],
+      [
+       -93.0,
+       32.3
+      ],
+      [
+       -92.663,
+       32.5018
+      ],
+      [
+       -92.3246,
+       32.7028
+      ],
+      [
+       -91.9846,
+       32.9028
+      ],
+      [
+       -91.6431,
+       33.1018
       ],
       [
        -91.3,
@@ -5319,44 +5671,52 @@
        24.5
       ],
       [
-       -97.516,
-       24.1717
+       -97.4555,
+       24.1811
       ],
       [
-       -97.6314,
-       23.8433
+       -97.5108,
+       23.8621
       ],
       [
-       -97.7463,
-       23.5148
+       -97.5657,
+       23.5431
       ],
       [
-       -97.8605,
-       23.1862
+       -97.6204,
+       23.2241
       ],
       [
-       -97.9742,
-       22.8576
+       -97.6749,
+       22.9051
       ],
       [
-       -98.0874,
-       22.5288
+       -97.7291,
+       22.5861
       ],
       [
-       -98.2,
-       22.2
+       -97.783,
+       22.267
       ],
       [
-       -98.3761,
-       21.9003
+       -97.9832,
+       22.1586
       ],
       [
-       -98.5515,
-       21.6004
+       -98.183,
+       22.05
       ],
       [
-       -98.7261,
-       21.3003
+       -98.3632,
+       21.7878
+      ],
+      [
+       -98.5428,
+       21.5254
+      ],
+      [
+       -98.7217,
+       21.2628
       ],
       [
        -98.9,

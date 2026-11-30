@@ -25,9 +25,9 @@
   ],
   "zoom": 3.2
  },
- "intro": "Jan Janszoon of Haarlem began as a Dutch privateer against Spain in 1600 and ended as Murat Reis, a Muslim corsair admiral on the Barbary coast, where the Dutch family he had left behind came to find him. Captured by Algerian corsairs off Lanzarote in 1618, he converted, sailed from Algiers and then from Salé, and was elected first President of the Republic of Salé. His career took his ships further than most corsairs ever went: to Veere in Zeeland, to Lundy in the Bristol Channel, to Iceland in 1627 and to Baltimore in West Cork in 1631. The Knights of Malta took him in 1635; he escaped in 1640 and ended as governor of Oualidia. The map follows him step by step; every sea track is a reconstruction between ports the sources name, and the Mediterranean raids are shown as a single area because the sources give no dates for them.",
- "outcome": "Janszoon vanishes from the record after 1641 as governor of Oualidia; his raids on Iceland and Baltimore remain remembered there as local catastrophes.",
- "uncertainty": "No source traces his voyages: every sea route is reconstructed from the named ports, as are the Mediterranean raiding waters (the sources name islands but no dates) and the 1635 capture point off Cape Bon. His early Barbary years, 1600–1618, are unrecorded. The Lundy occupation is dated 1627 for five years; the port he left from for Baltimore is assumed. His death date is unknown.",
+ "intro": "Jan Janszoon of Haarlem began as a Dutch privateer against Spain in 1600 and ended as Murat Reis, a Muslim corsair admiral on the Barbary coast, where his Dutch daughter Lysbeth came to visit him in 1640. Captured by Algerian corsairs off Lanzarote in 1618, he converted, sailed from Algiers and then from Salé, and by one account was elected first President of the Republic of Salé. His ships went to Veere in Zeeland, to Lundy in the Bristol Channel, to Iceland in 1627 and to Baltimore in West Cork in 1631. The Knights of Malta took him in 1635; he escaped in 1640 and ended as governor of Oualidia.",
+ "outcome": "Little is known of Janszoon after August 1641, when his daughter left Oualidia, and the date of his death is unknown. In Iceland the 1627 abductions are still viewed as a major event; Baltimore's remaining villagers moved to Skibbereen, and the village was virtually deserted for generations.",
+ "uncertainty": "Janszoon's voyages are not traced in detail: every sea route is reconstructed between named ports, including the 1618 track from Dutch waters to the Canaries, as are the undated Mediterranean raiding waters and the 1635 capture point, placed off Cape Bon because only the Tunisian coast is named. Accounts differ on Salé: one has the rovers declare a republic in 1619 and elect Janszoon its first President; another has the Hornacheros expel the Sherif's governor in April 1627 and the Moriscos proclaim the republic after Janszoon left that year. At Grindavík he took twelve Icelanders and three Danes by one count, between 12 and 15 Icelanders and a similar number of Danish and Dutch sailors by another. The Algiers ships reach Iceland on 4 July in one account; in another they loot the East Fjords from 5 to 13 July and reach Vestmannaeyjar on 16 July. Of the Icelanders taken, fewer than 50 are estimated to have regained their freedom, or 50 by another count. The Baltimore captives number 108, or at least 107 with some reports as high as 237; one account has Janszoon release the Irish, the other counts some local Irish among the captives. Sulayman Rais died in 1619, or on 10 October 1620 near Cartagena; Simon de Danser, said to have sailed with them after 1618, is elsewhere said to have died around 1615. Lundy was held for five years from 1627.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -44,6 +44,31 @@
   {
    "title": "Jan Janszoon — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Jan_Janszoon",
+   "kind": "web"
+  },
+  {
+   "title": "Republic of Salé — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Republic_of_Sal%C3%A9",
+   "kind": "web"
+  },
+  {
+   "title": "Lundy — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lundy",
+   "kind": "web"
+  },
+  {
+   "title": "Turkish Abductions — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Turkish_Abductions",
+   "kind": "web"
+  },
+  {
+   "title": "Guðríður Símonardóttir — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gu%C3%B0r%C3%AD%C3%B0ur_S%C3%ADmonard%C3%B3ttir",
+   "kind": "web"
+  },
+  {
+   "title": "Sack of Baltimore — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sack_of_Baltimore",
    "kind": "web"
   }
  ],
@@ -138,7 +163,7 @@
   {
    "id": "valletta",
    "kind": "port",
-   "label": "Malta (Valletta)",
+   "label": "Malta",
    "at": [
     14.514,
     35.899
@@ -229,7 +254,7 @@
   {
    "id": "lundy",
    "kind": "site",
-   "label": "Lundy, held 1627–1632",
+   "label": "Lundy, held from 1627",
    "at": [
     -4.669,
     51.18
@@ -466,7 +491,7 @@
    "id": "privateer",
    "title": "A Haarlem privateer",
    "time": "1600",
-   "narrative": "Jan Janszoon, born in Haarlem around 1570, begins as a Dutch privateer in 1600. The Eighty Years' War is in its fourth decade, and his letters of marque license him to prey on Spanish shipping. He oversteps them. The sources say he found his way to the semi-independent ports of the Barbary coast, where he could attack the ships of any state, flying the Dutch flag against Spain and a Turkish or other flag against everyone else. In these years he also left his Dutch wife and daughters behind. The unit here marks only his home waters; his routes in this period are not recorded.",
+   "narrative": "Jan Janszoon, born in Haarlem around 1570, begins as a Dutch privateer in 1600, sailing from his home port with letters of marque to harass Spanish shipping in the Eighty Years' War. He oversteps them and finds his way to the semi-independent port states of the Barbary coast, where he can attack the ships of any state, flying the Dutch flag against Spain and a Turkish or other flag against everyone else. In these years he also abandons his Dutch wife and daughters.",
    "positions": {
     "jan": {
      "at": [
@@ -517,7 +542,7 @@
    "id": "lanzarote",
    "title": "Captured off Lanzarote",
    "time": "1618",
-   "narrative": "In 1618 Algerian corsairs capture Janszoon off Lanzarote in the Canary Islands and take him to Algiers as a captive. There he turns Muslim and takes the name Murad. Some historians suspect the conversion was forced, though he afterwards pressed it on other Christian captives with zeal. The voyage south from the Netherlands is drawn as a plausible track along the Atlantic coast, since no record of how he reached the Canaries survives.",
+   "narrative": "In 1618 Algerian corsairs capture Janszoon off Lanzarote in the Canary Islands and take him to Algiers as a captive. There he turns Muslim and takes the name Murad. Some historians speculate that the conversion was forced, though he himself later worked hard to convert fellow European Christians to Islam.",
    "positions": {
     "jan": {
      "at": [
@@ -589,9 +614,9 @@
      "show": true
     },
     {
-     "name": "Canary Islands",
-     "wikidata": "Q5813",
-     "role": "place of capture"
+     "name": "Lanzarote",
+     "wikidata": "Q182432",
+     "role": "island where he was captured"
     }
    ],
    "features": {
@@ -942,7 +967,7 @@
    "id": "algiers",
    "title": "A convert in Algiers",
    "time": "1618–1619",
-   "narrative": "In Algiers Murad joins the corsair Sulayman Rais, a fellow Dutchman born De Veenboer who had also turned Muslim, and sails with him and the corsair Simon de Danser. Algiers has by now made peace with several European states, which makes it a poor market for captured ships and cargo. After Sulayman Rais is killed by a cannonball in 1619, Janszoon looks for a better base on the Atlantic coast of Morocco.",
+   "narrative": "In Algiers Murad joins the corsair Sulayman Rais, a fellow Dutchman born De Veenboer who had also turned Muslim, and sails with him, accompanied, by one account, by the corsair Simon de Danser. Algiers has by now made peace with several European states, which makes it a poor market for captured ships and cargo. After Sulayman Rais is killed by a cannonball, Janszoon moves to the ancient port of Salé in Morocco.",
    "positions": {
     "jan": {
      "at": [
@@ -1575,9 +1600,9 @@
   },
   {
    "id": "sale",
-   "title": "President of Salé",
-   "time": "1619–1624",
-   "narrative": "Janszoon moves to Salé and operates from it as a corsair. In 1619 the Salé rovers declare the port independent of the Sultan, with a government of fourteen pirate leaders, and elect him President; as admiral he is known as Murat Reis. Their fleet numbers about eighteen small ships, since the harbour bar is shallow. After a failed siege the Sultan of Morocco, Zidan, accepts the arrangement and names him ceremonial governor. Piracy and the trade in stolen goods fill the town's coffers.",
+   "title": "Murat Reis of Salé",
+   "time": "From 1619",
+   "narrative": "Janszoon operates from Salé as a corsair. By one account, in 1619 the Salé rovers declare the port an independent republic free of the Sultan, with a government of fourteen pirate leaders, and elect him President; he also serves as their Grand Admiral, known as Murat Reis. Their fleet numbers about eighteen ships, all small because the harbour entrance is very shallow. After a failed siege of the city the Sultan of Morocco, Zidan Abu Maali, acknowledges its semi-autonomy and formally appoints Janszoon his ceremonial governor. Piracy, shipping and the trade in stolen goods remain the town's main sources of income, and Janszoon grows very wealthy.",
    "positions": {
     "jan": {
      "at": [
@@ -1620,10 +1645,7 @@
     }
    ],
    "date": {
-    "year": 1619,
-    "end": {
-     "year": 1624
-    }
+    "year": 1619
    },
    "camera": {
     "center": [
@@ -1636,7 +1658,7 @@
     {
      "name": "Republic of Salé",
      "wikidata": "Q2412900",
-     "role": "the republic he led",
+     "role": "the corsair republic at Salé",
      "show": false
     },
     {
@@ -2324,7 +2346,7 @@
    "id": "veere",
    "title": "Under the Moroccan flag at Veere",
    "time": "1622",
-   "narrative": "In 1622 Janszoon and his crews sail into the English Channel with no clear plan. Short of supplies, they put into Veere in Zeeland under the Moroccan flag and claim diplomatic privileges as Admiral of Morocco. Treaties between the Sultan and the Dutch Republic leave the authorities unable to refuse two ships. They bring his Dutch wife and children to the quay to talk him out of piracy, and the attempt fails completely. The step overlaps the Salé period and is dated to the visit itself.",
+   "narrative": "In 1622 Janszoon and his crews sail into the English Channel with no clear plan. Short of supplies, they put into Veere in Zeeland under the Moroccan flag and claim diplomatic privileges as Admiral of Morocco. Peace treaties and trade agreements between the Sultan and the Dutch Republic leave the Dutch authorities unable to refuse his two ships. They bring his Dutch wife and children to the port to persuade him to give up piracy, and the attempt fails completely.",
    "positions": {
     "jan": {
      "at": [
@@ -2396,8 +2418,8 @@
      "show": true
     },
     {
-     "name": "Zeeland",
-     "wikidata": "Q705",
+     "name": "County of Zeeland",
+     "wikidata": "Q1945565",
      "role": "province of Veere"
     }
    ],
@@ -3346,8 +3368,8 @@
   {
    "id": "lundy",
    "title": "Lundy in the Bristol Channel",
-   "time": "1627–1632",
-   "narrative": "In 1627 Janszoon seizes Lundy, the island at the mouth of the Bristol Channel, and holds it for five years as a base for raiding. It lies on the shipping lanes between Ireland, Wales and the English west country. By the end of 1627 the political climate in Salé has soured, and he is soon to move his family and operation back to Algiers. The route out from Salé is a reconstruction around Cape Finisterre and Ushant.",
+   "time": "From 1627",
+   "narrative": "In 1627 Janszoon seizes Lundy, an island in the Bristol Channel, and holds it for five years as a base for raiding, flying a Moorish flag over it. Ships bound for Bristol are forced to pass close to the island, which makes it a profitable place from which to prey on them. Europeans captured in raids from Lundy are held there before being sent to Algiers to be sold as slaves.",
    "positions": {
     "jan": {
      "at": [
@@ -3408,6 +3430,10 @@
       [
        -6.0,
        48.3
+      ],
+      [
+       -6.8,
+       49.8
       ],
       [
        -6.5,
@@ -3644,28 +3670,32 @@
        48.3
       ],
       [
-       -6.0686,
-       48.6287
+       -6.1562,
+       48.6004
       ],
       [
-       -6.1381,
-       48.9574
+       -6.3142,
+       48.9007
       ],
       [
-       -6.2086,
-       49.286
+       -6.4742,
+       49.2007
       ],
       [
-       -6.2799,
-       49.6146
+       -6.6361,
+       49.5004
       ],
       [
-       -6.3523,
-       49.9431
+       -6.8,
+       49.8
       ],
       [
-       -6.4256,
-       50.2716
+       -6.7011,
+       50.0668
+      ],
+      [
+       -6.6011,
+       50.3334
       ],
       [
        -6.5,
@@ -3703,7 +3733,7 @@
    "id": "iceland",
    "title": "To Iceland, summer 1627",
    "time": "June–July 1627",
-   "narrative": "Guided by a captured Danish crewman, Janszoon's ships reach Iceland in 1627 and raid the fishing village of Grindavík for salted fish and hides, taking twelve Icelanders and three Danes. Flying a false flag, they also capture a passing Danish merchantman. They try to land at Bessastaðir, the Danish governor's seat, but cannon fire and a hastily raised party of lancers drive them off. Two Algiers ships, possibly linked to this raid, strike on 4 July and then Vestmannaeyjar, in the raid Icelanders call Tyrkjaránið.",
+   "narrative": "Piloted by a Danish captive, most likely a crewman from a Danish ship taken as a prize, Janszoon's ships from Salé reach Iceland in 1627 and on 20 June raid the fishing village of Grindavík. They take some salted fish and a few hides, and capture, by one count, twelve Icelanders and three Danes; leaving, they trick and capture a passing Danish merchant ship by flying a false flag. They sail on to raid Bessastaðir, the Danish governor's seat, but cannot land; it is said that cannon fire from the local fort and a quickly mustered band of lancers thwart them. Corsair ships from Algiers, possibly connected to his raid, arrive in July, plunder the East Fjords and then raid Vestmannaeyjar for three days. The raids of that summer are known in Iceland as Tyrkjaránið, the Turkish Abductions.",
    "positions": {
     "jan": {
      "at": [
@@ -3724,6 +3754,14 @@
       [
        -6.5,
        50.6
+      ],
+      [
+       -9.0,
+       50.6
+      ],
+      [
+       -11.5,
+       51.3
       ],
       [
        -11.5,
@@ -3758,6 +3796,10 @@
        64.0
       ],
       [
+       -22.8,
+       64.13
+      ],
+      [
        -22.3,
        64.1
       ]
@@ -3771,7 +3813,7 @@
       -20.3,
       62.7
      ],
-     "text": "Algiers ships raid 4 July",
+     "text": "Algiers ships raid Vestmannaeyjar, July",
      "kind": "event"
     }
    ],
@@ -3792,15 +3834,15 @@
    },
    "entities": [
     {
-     "name": "Denmark",
-     "wikidata": "Q35",
+     "name": "Denmark–Norway",
+     "wikidata": "Q62651",
      "role": "ruler of Iceland",
      "show": true
     },
     {
-     "name": "Iceland",
-     "wikidata": "Q189",
-     "role": "raided island"
+     "name": "Turkish Abductions",
+     "wikidata": "Q2149737",
+     "role": "the raids of 1627"
     }
    ],
    "features": {
@@ -3827,48 +3869,68 @@
        50.6
       ],
       [
-       -6.8924,
-       50.8495
+       -7.0,
+       50.6043
       ],
       [
-       -7.289,
-       51.0976
+       -7.5,
+       50.6064
       ],
       [
-       -7.6899,
-       51.3444
+       -8.0,
+       50.6064
       ],
       [
-       -8.0951,
-       51.5899
+       -8.5,
+       50.6043
       ],
       [
-       -8.5047,
-       51.8339
+       -9.0,
+       50.6
       ],
       [
-       -8.9188,
-       52.0764
+       -9.494,
+       50.7442
       ],
       [
-       -9.3374,
-       52.3175
+       -9.991,
+       50.8864
       ],
       [
-       -9.7605,
+       -10.491,
+       51.0264
+      ],
+      [
+       -10.994,
+       51.1643
+      ],
+      [
+       -11.5,
+       51.3
+      ],
+      [
+       -11.5,
+       51.6143
+      ],
+      [
+       -11.5,
+       51.9286
+      ],
+      [
+       -11.5,
+       52.2429
+      ],
+      [
+       -11.5,
        52.5571
       ],
       [
-       -10.1883,
-       52.7952
+       -11.5,
+       52.8714
       ],
       [
-       -10.6207,
-       53.0317
-      ],
-      [
-       -11.058,
-       53.2667
+       -11.5,
+       53.1857
       ],
       [
        -11.5,
@@ -4023,6 +4085,10 @@
        64.0
       ],
       [
+       -22.8,
+       64.13
+      ],
+      [
        -22.3,
        64.1
       ]
@@ -4030,7 +4096,7 @@
     },
     "grindavik": {
      "active": true,
-     "state": "burning"
+     "state": "disrupted"
     },
     "bessastadir": {
      "active": true,
@@ -4046,7 +4112,7 @@
    "id": "captives",
    "title": "Captives sold at Salé; move to Algiers",
    "time": "Late 1627",
-   "narrative": "Janszoon sails home to Salé with his captives, who are sold into slavery. The Icelanders suffer badly: as many as a hundred die of disease or injury before or soon after reaching Africa, and fewer than fifty are estimated ever to regain freedom. One of the few to return to Iceland, Guðríður Símonardóttir, was sold as a concubine. As Salé's politics sour toward the end of 1627, he moves his family and his whole operation back to Algiers.",
+   "narrative": "Janszoon sails home to Salé, where his captives are sold at the slave market. The Icelanders carried off that summer fare badly: as many as 100 die of disease or injury before or soon after reaching Africa, and by one estimate fewer than 50 ever regain their freedom. Guðríður Símonardóttir, taken in the raid on Vestmannaeyjar, is sold in Algeria as a slave and concubine; nearly a decade later she is one of the few ransomed by King Christian IV of Denmark, and she returns to Iceland. As the political climate in Salé worsens toward the end of 1627, Janszoon moves his family and his whole operation back to Algiers.",
    "positions": {
     "jan": {
      "at": [
@@ -4063,6 +4129,14 @@
       [
        -22.3,
        64.1
+      ],
+      [
+       -22.8,
+       64.13
+      ],
+      [
+       -22.95,
+       63.85
       ],
       [
        -23.5,
@@ -4143,7 +4217,7 @@
     {
      "name": "Guðríður Símonardóttir",
      "wikidata": "Q2681319",
-     "role": "captive from Iceland"
+     "role": "captive taken at Vestmannaeyjar"
     }
    ],
    "features": {
@@ -4154,16 +4228,20 @@
        64.1
       ],
       [
-       -22.6088,
-       63.8259
+       -22.8,
+       64.13
       ],
       [
-       -22.9116,
-       63.5513
+       -22.95,
+       63.85
       ],
       [
-       -23.2086,
-       63.2759
+       -23.137,
+       63.5669
+      ],
+      [
+       -23.3203,
+       63.2836
       ],
       [
        -23.5,
@@ -4666,7 +4744,7 @@
    "id": "mediterranean",
    "title": "Raiding the Mediterranean",
    "time": "1627–1635",
-   "narrative": "From Algiers Murat Reis raids the Balearics, Corsica, Sardinia and the south coast of Sicily, and sells most of his goods at Tunis, where he befriends the Dey. He sails the Ionian Sea and fights the Venetians off Crete and Cyprus with a mixed crew of Dutch, Moriscos, Arabs, Turks and Janissaries. He also helps shape the Franco-Moroccan treaty of 1631 between Louis XIII and Sultan Abd al-Malik II. The sources date none of these raids, so this step covers the whole span and the area is approximate.",
+   "narrative": "Murat Reis raids Mediterranean islands such as the Balearics, Corsica and Sardinia, and the south coast of Sicily, and often sells most of his goods at Tunis, where he befriends the Dey. He sails the Ionian Sea and fights the Venetians near Crete and Cyprus with a corsair crew of Dutch, Moriscos, Arabs, Turks and Janissaries. Knowing several languages, while in Algiers he also contributes to the Franco-Moroccan Treaty of 1631 between Louis XIII and Sultan Abu Marwan Abd al-Malik II.",
    "positions": {
     "jan": {
      "at": [
@@ -4690,7 +4768,7 @@
       ],
       [
        8.5,
-       39.2
+       38.5
       ],
       [
        11.5,
@@ -4776,88 +4854,84 @@
        39.0
       ],
       [
-       3.3294,
-       39.0249
+       3.3334,
+       38.9711
       ],
       [
-       3.7592,
-       39.0482
+       3.7663,
+       38.9405
       ],
       [
-       4.1892,
-       39.0699
+       4.199,
+       38.9084
       ],
       [
-       4.6194,
-       39.0901
+       4.6312,
+       38.8747
       ],
       [
-       5.0499,
-       39.1086
+       5.063,
+       38.8394
       ],
       [
-       5.4806,
-       39.1256
+       5.4943,
+       38.8025
       ],
       [
-       5.9115,
-       39.141
+       5.9252,
+       38.764
       ],
       [
-       6.3426,
-       39.1548
+       6.3556,
+       38.7239
       ],
       [
-       6.7738,
-       39.167
+       6.7856,
+       38.6823
       ],
       [
-       7.2052,
-       39.1777
+       7.215,
+       38.639
       ],
       [
-       7.6367,
-       39.1867
+       7.6439,
+       38.5943
       ],
       [
-       8.0683,
-       39.1941
+       8.0722,
+       38.5479
       ],
       [
        8.5,
-       39.2
+       38.5
       ],
       [
-       8.8403,
-       39.0149
+       8.8795,
+       38.3792
       ],
       [
-       9.1789,
-       38.8289
+       9.2577,
+       38.2572
       ],
       [
-       9.5157,
-       38.6419
+       9.6346,
+       38.134
       ],
       [
-       9.8507,
-       38.4539
+       10.0102,
+       38.0095
       ],
       [
-       10.184,
-       38.265
+       10.3846,
+       37.8839
       ],
       [
-       10.5156,
-       38.0751
+       10.7577,
+       37.7571
       ],
       [
-       10.8454,
-       37.8843
-      ],
-      [
-       11.1736,
-       37.6926
+       11.1295,
+       37.6291
       ],
       [
        11.5,
@@ -5006,7 +5080,7 @@
    "id": "baltimore",
    "title": "The sack of Baltimore",
    "time": "20 June 1631",
-   "narrative": "After two lean months at sea, Janszoon asks a captive, the Catholic John Hackett, where a rich raid might be made. Hackett steers him to Baltimore, a small English Protestant settlement in West Cork, away from his own town. On 20 June 1631 the corsairs sack Baltimore, take little property and carry off 108 captives, who are sold into slavery in North Africa. He is said to have freed the Irish and kept only the English. Hackett is later arrested and hanged. Where he sailed from is not stated; Algiers is assumed.",
+   "narrative": "After two months at sea with little to show for the voyage, Janszoon asks a captive, the Roman Catholic John Hackett, where a profitable raid could be made. Hackett directs him to Baltimore, a small town in West Cork whose English Puritan settlers are resented by the local Gaels, and away from his own. On 20 June 1631 Janszoon's force of the Regency of Algiers sacks Baltimore, seizing little property but carrying off, by one count, 108 captives, who are sold as slaves in North Africa. Shortly after the sack Hackett is arrested and hanged.",
    "positions": {
     "jan": {
      "at": [
@@ -5042,7 +5116,7 @@
       ],
       [
        8.5,
-       39.2
+       38.5
       ],
       [
        2.9,
@@ -5100,6 +5174,17 @@
     "zoom": 3.4
    },
    "entities": [
+    {
+     "name": "Sack of Baltimore",
+     "wikidata": "Q4118844",
+     "role": "the raid"
+    },
+    {
+     "name": "Regency of Algiers",
+     "wikidata": "Q3045696",
+     "role": "home of his force",
+     "show": true
+    },
     {
      "name": "Jan Janszoon",
      "wikidata": "Q544509",
@@ -5428,7 +5513,7 @@
     },
     "baltimore": {
      "active": true,
-     "state": "burning"
+     "state": "disrupted"
     }
    }
   },
@@ -5436,7 +5521,7 @@
    "id": "malta",
    "title": "Taken by the Knights of Malta",
    "time": "1635",
-   "narrative": "In 1635, off the Tunisian coast, Murat Reis is outnumbered and surprised by a sudden attack, and the Knights of Malta take him and many of his men. He is held in the island's notorious dark dungeons, where he is ill-treated and tortured and his health declines. The exact place of the fight is not named beyond the Tunisian coast, so the encounter is shown off Cape Bon, the nearest headland, as a conjecture.",
+   "narrative": "In 1635, near the Tunisian coast, Murat Reis is outnumbered and surprised by a sudden attack, and the Knights of Malta capture him and many of his men. He is imprisoned in the island's notorious dark dungeons, where he is mistreated and tortured and suffers ill health.",
    "positions": {
     "jan": {
      "at": [
@@ -5483,12 +5568,16 @@
        37.0
       ],
       [
-       2.9,
-       39.0
+       3.1,
+       36.95
       ],
       [
-       8.5,
-       39.2
+       8.0,
+       37.6
+      ],
+      [
+       9.7,
+       37.75
       ],
       [
        10.8,
@@ -5602,7 +5691,7 @@
    "id": "escape",
    "title": "Rescue and escape, 1640",
    "time": "1640",
-   "narrative": "In 1640 Janszoon barely escapes after a massive corsair attack, planned with care by the Dey of Tunis to free their captured comrades. He is praised on his return to Algeria and the nearby Barbary states. He then returns to Morocco and is appointed governor of the fortress of Oualidia, near Safi, where he lives in the castle. The route home along the north African coast is reconstructed.",
+   "narrative": "In 1640 Janszoon barely escapes after a massive corsair attack, carefully planned by the Dey of Tunis to rescue their fellow sailors and corsairs. He is praised on his return to Algeria and the nearby Barbary states. He then returns to Morocco and is appointed governor of the great fortress of Oualidia, near Safi, residing at the Castle of Maladia.",
    "positions": {
     "jan": {
      "at": [
@@ -5641,8 +5730,16 @@
        36.95
       ],
       [
+       10.5,
+       37.5
+      ],
+      [
+       9.7,
+       37.75
+      ],
+      [
        8.0,
-       37.4
+       37.6
       ],
       [
        3.1,
@@ -5700,7 +5797,7 @@
     {
      "name": "Tunis",
      "wikidata": "Q3572",
-     "role": "where the rescue was planned"
+     "role": "seat of the Dey who planned the rescue"
     }
    ],
    "features": {
@@ -5763,68 +5860,76 @@
        36.95
       ],
       [
-       10.0854,
-       37.0286
+       10.5,
+       37.225
       ],
       [
-       9.67,
-       37.1058
+       10.5,
+       37.5
       ],
       [
-       9.2537,
-       37.1816
+       10.1007,
+       37.6257
       ],
       [
-       8.8366,
-       37.2558
+       9.7,
+       37.75
       ],
       [
-       8.4187,
-       37.3287
+       9.2744,
+       37.7148
+      ],
+      [
+       8.8491,
+       37.6781
+      ],
+      [
+       8.4243,
+       37.6398
       ],
       [
        8.0,
-       37.4
+       37.6
       ],
       [
-       7.5523,
-       37.3675
+       7.5512,
+       37.5493
       ],
       [
-       7.1049,
-       37.3332
+       7.103,
+       37.4969
       ],
       [
-       6.658,
-       37.2973
+       6.6554,
+       37.4428
       ],
       [
-       6.2116,
-       37.2597
+       6.2085,
+       37.3871
       ],
       [
-       5.7655,
-       37.2205
+       5.7623,
+       37.3296
       ],
       [
-       5.32,
-       37.1796
+       5.3167,
+       37.2705
       ],
       [
-       4.8749,
-       37.137
+       4.8719,
+       37.2097
       ],
       [
-       4.4304,
-       37.0927
+       4.4278,
+       37.1472
       ],
       [
-       3.9864,
-       37.0468
+       3.9844,
+       37.0831
       ],
       [
-       3.5429,
-       36.9992
+       3.5418,
+       37.0174
       ],
       [
        3.1,
@@ -5989,7 +6094,7 @@
    "id": "oualidia",
    "title": "Governor at Oualidia",
    "time": "December 1640 – August 1641",
-   "narrative": "In December 1640 a ship brings a new Dutch consul to Morocco and with him Lysbeth, Janszoon's daughter by his Dutch wife. She finds him seated in state on a carpet with silk cushions and servants around him, but he has become a feeble old man. She stays until August 1641 and then returns to Holland. After that very little is known, and the date of his death is not recorded; the usual estimate of about 1641 rests on that silence.",
+   "narrative": "In December 1640 a ship brings a new Dutch consul to Morocco and with him Lysbeth, Janszoon's daughter by his Dutch wife. She finds him seated in state on a carpet with silk cushions and servants around him, but he has become a feeble old man. She stays until August 1641 and then returns to Holland. Little is known of Janszoon after that, and the date of his death is unknown.",
    "date": {
     "year": 1640,
     "month": 12,

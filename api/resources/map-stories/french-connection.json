@@ -26,8 +26,8 @@
   "zoom": 3.0
  },
  "intro": "The French Connection was the smuggling chain that took heroin from Indochina and then Turkey to Marseille, where Corsican gangs refined it, and on to the United States and Canada. Heroin laboratories were first found near Marseille in 1937. The trade reached its peak in the 1960s, when French traffickers supplied the United States with 80 percent of its heroin, and was dismantled in the early 1970s after Turkey banned the poppy and French and American police shut the laboratories. The story follows the route, the seizures that mark it, the gangs and the roundups, to the death of Marcel Francisci in 1982.",
- "outcome": "Turkey's poppy ban of 1971 and the 1972-73 raids on Marseille laboratories broke the chain; the Corsican old guard faded by 1982.",
- "uncertainty": "Every sea lane (Istanbul, Beirut or Marseille to New York or Miami) is reconstructed; the sources name ports and ships, not courses. The Turkish poppy area, the Marseille laboratory area and the gang-war zone are rough areas drawn around named places. Step dates for the late 1940s supply are an approximation of the article's undated account. The part played by Jean Jehan rests on the testimony of Sonny Grosso and William Friedkin, and the Wikipedia article gives no firm date for the end of the network.",
+ "outcome": "Turkey's poppy ban of 1971 and the 1972-73 raids on Marseille laboratories broke the chain; the Guérini clan was wiped out in the underworld's internal wars, and Marcel Francisci was shot dead in Paris in 1982.",
+ "uncertainty": "Every sea lane (Istanbul, Beirut or Marseille to New York or Miami) is reconstructed: no course is recorded, only ports and ships. No Turkish port or poppy province is named, so the Istanbul departure and the Turkish poppy area are stand-ins, as is the point marking Indochina; the liner crossings are drawn from Marseille, though no departure port is given for them. The Marseille laboratory area and the gang-war zone are rough areas around the city. The supply step is undated and placed in the late 1940s by assumption. The Rosal case is dated only to a June, as the first major seizure of the 1960s; the year 1960 is assumed. The gang war is dated differently: one account puts Robert Blemant's assassination by Antoine Guérini and the start of the casino war at the end of the 1960s, while Marcel Francisci's biography dates the war against the Guérini clan to 1965-1967, with the shooting of Antoine Guérini on 23 June 1967 and attempts on Francisci's life into June 1968. The part played by Jean Jehan rests on the word of the detective Sonny Grosso and the director William Friedkin, and on unattributed reports. No firm date is given for the end of the network.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -126,7 +126,7 @@
   {
    "id": "saigon",
    "kind": "port",
-   "label": "Saigon",
+   "label": "Indochina",
    "at": [
     106.7,
     10.78
@@ -214,84 +214,100 @@
      41.01
     ],
     [
-     28.1118,
-     40.6964
+     28.0,
+     40.75
     ],
     [
-     27.2518,
-     40.3764
+     27.2,
+     40.52
     ],
     [
-     26.4,
-     40.05
+     26.7,
+     40.375
     ],
     [
-     26.0394,
-     39.3391
+     26.39,
+     40.15
     ],
     [
-     25.6861,
-     38.6271
+     26.17,
+     40.02
     ],
     [
-     25.3397,
-     37.914
+     25.9,
+     39.97
     ],
     [
-     25.0,
-     37.2
+     25.6,
+     39.4
     ],
     [
-     24.3275,
-     36.8704
+     25.5,
+     39.0
     ],
     [
-     23.6609,
-     36.537
+     25.2,
+     38.3
     ],
     [
-     23.0,
-     36.2
+     24.63,
+     38.06
     ],
     [
-     22.0144,
-     36.4374
+     24.5,
+     37.62
     ],
     [
-     21.0229,
-     36.6667
+     24.3,
+     37.5
     ],
     [
-     20.0255,
-     36.8877
+     23.7953,
+     36.776
     ],
     [
-     19.0225,
-     37.1003
+     23.3,
+     36.05
     ],
     [
-     18.0139,
-     37.3045
+     22.2668,
+     36.3145
+    ],
+    [
+     21.2267,
+     36.5701
+    ],
+    [
+     20.1798,
+     36.8165
+    ],
+    [
+     19.1263,
+     37.0538
+    ],
+    [
+     18.0663,
+     37.2816
     ],
     [
      17.0,
      37.5
     ],
     [
-     15.9949,
-     37.4169
+     16.1444,
+     37.003
     ],
     [
-     14.9921,
-     37.3253
+     15.3,
+     36.5
     ],
     [
-     13.9919,
-     37.2252
+     14.2048,
+     36.6768
     ],
     [
-     12.9945,
-     37.1168
+     13.1047,
+     36.8435
     ],
     [
      12.0,
@@ -310,16 +326,16 @@
      38.0
     ],
     [
-     9.0132,
-     38.6282
+     8.7542,
+     38.4024
     ],
     [
-     8.5178,
-     39.2543
+     8.0,
+     38.8
     ],
     [
-     8.0135,
-     39.8782
+     7.7531,
+     39.6503
     ],
     [
      7.5,
@@ -469,16 +485,16 @@
      38.0
     ],
     [
-     9.0132,
-     38.6282
+     8.7542,
+     38.4024
     ],
     [
-     8.5178,
-     39.2543
+     8.0,
+     38.8
     ],
     [
-     8.0135,
-     39.8782
+     7.7531,
+     39.6503
     ],
     [
      7.5,
@@ -844,7 +860,7 @@
    "id": "r-miami",
    "kind": "route",
    "route_kind": "trade",
-   "label": "Marseille to Miami (reconstructed)",
+   "label": "Marseille to Miami, intended course (reconstructed)",
    "line": [
     [
      5.376,
@@ -1406,7 +1422,7 @@
    "id": "labs",
    "title": "Heroin labs found at Marseille",
    "time": "1937",
-   "narrative": "In 1937 French police found illegal heroin laboratories near Marseille. They were run by the Corsican gang leader Paul Carbone, and the discovery named the city as a refining centre. Corsican underworld figures had already made and sold heroin for years, chiefly for the United States. Marseille suited the trade: it was one of the busiest ports of the western Mediterranean, ships came in from poppy-growing lands, and its heroin was reckoned to be of high quality. The network later took the name the French Connection.",
+   "narrative": "In 1937 illegal heroin laboratories were first discovered near Marseille. They were run by the Corsican gang leader Paul Carbone. Corsican underworld figures had already made and sold heroin for years, chiefly for the United States. Marseille suited the trade: it was one of the busiest ports of the western Mediterranean, ships came in from poppy-growing lands, and its heroin was reckoned to be of high quality. The network later took the name the French Connection.",
    "date": {
     "year": 1937
    },
@@ -1419,8 +1435,8 @@
    },
    "entities": [
     {
-     "name": "France",
-     "wikidata": "Q142",
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
      "role": "home of the laboratories",
      "show": false
     },
@@ -1456,7 +1472,7 @@
    "id": "guerini",
    "title": "Carbone's death and the Guérini clan",
    "time": "December 1943",
-   "narrative": "Paul Carbone died on 16 December 1943. His partner François Spirito is named beside him as a head of the operation. The Guérini clan then became the ruling dynasty of the Corsican Unione Corse and organised the smuggling of opium from Turkey and other Middle Eastern countries. After the Second World War the Corsican gang was protected by the CIA and the French SDECE, in return for helping keep French Communists from taking the Old Port of Marseille.",
+   "narrative": "Paul Carbone died on 16 December 1943 in a train crash caused by Resistance sabotage. His partner François Spirito, one of the leaders of the French Connection, carried on the clan's affairs. The Guérini clan then became the ruling dynasty of the Corsican Unione Corse and organised the smuggling of opium from Turkey and other Middle Eastern countries. After the Second World War the Corsican gang was protected by the CIA and the French SDECE, in return for helping keep French Communists from taking the Old Port of Marseille.",
    "date": {
     "year": 1943,
     "month": 12,
@@ -1473,11 +1489,6 @@
     "zoom": 5.2
    },
    "entities": [
-    {
-     "name": "France",
-     "wikidata": "Q142",
-     "show": false
-    },
     {
      "name": "Marseille",
      "wikidata": "Q23482",
@@ -1509,7 +1520,7 @@
    "id": "supply",
    "title": "Opium from Turkey and the Near East",
    "time": "Late 1940s",
-   "narrative": "Raw material for American heroin came from Indochina, then Turkey. Turkish farmers held licences to grow poppies for legal drug firms, but many sold their surplus to the underworld. Morphine base was carried to Marseille from the Near East and the Far East, by ships calling at the port, and refined in the Corsican laboratories. The courses drawn here, from Istanbul and Beirut, are reconstructions: the sources name the ports and not the sea lanes. The poppy area is shown only roughly.",
+   "narrative": "The raw material for most of the heroin used in the United States came from Indochina, then Turkey. Turkish farmers held licences to grow poppies for legal drug firms, but many sold their surplus to the underworld. With ships arriving often from opium-producing countries, morphine base was easily smuggled to Marseille from the Near East or the Far East and refined in the Corsican laboratories.",
    "positions": {
     "base": {
      "at": [
@@ -1545,7 +1556,7 @@
       106.7,
       10.78
      ],
-     "text": "Indochina: the earlier source",
+     "text": "Earlier source of the raw material",
      "kind": "label"
     }
    ],
@@ -1570,11 +1581,6 @@
      "show": true
     },
     {
-     "name": "Beirut",
-     "wikidata": "Q3820",
-     "role": "morphine base port"
-    },
-    {
      "name": "Marseille",
      "wikidata": "Q23482",
      "role": "refining port"
@@ -1587,9 +1593,6 @@
    ],
    "features": {
     "istanbul": {
-     "active": true
-    },
-    "beirut": {
      "active": true
     },
     "saigon": {
@@ -1660,237 +1663,100 @@
        41.01
       ],
       [
-       28.1118,
-       40.6964
+       28.0,
+       40.75
       ],
       [
-       27.2518,
-       40.3764
+       27.2,
+       40.52
       ],
       [
-       26.4,
-       40.05
+       26.7,
+       40.375
       ],
       [
-       26.0394,
-       39.3391
+       26.39,
+       40.15
       ],
       [
-       25.6861,
-       38.6271
+       26.17,
+       40.02
       ],
       [
-       25.3397,
-       37.914
+       25.9,
+       39.97
       ],
       [
-       25.0,
-       37.2
+       25.6,
+       39.4
       ],
       [
-       24.3275,
-       36.8704
+       25.5,
+       39.0
       ],
       [
-       23.6609,
-       36.537
+       25.2,
+       38.3
       ],
       [
-       23.0,
-       36.2
+       24.63,
+       38.06
       ],
       [
-       22.0144,
-       36.4374
+       24.5,
+       37.62
       ],
       [
-       21.0229,
-       36.6667
+       24.3,
+       37.5
       ],
       [
-       20.0255,
-       36.8877
+       23.7953,
+       36.776
       ],
       [
-       19.0225,
-       37.1003
+       23.3,
+       36.05
       ],
       [
-       18.0139,
-       37.3045
+       22.2668,
+       36.3145
+      ],
+      [
+       21.2267,
+       36.5701
+      ],
+      [
+       20.1798,
+       36.8165
+      ],
+      [
+       19.1263,
+       37.0538
+      ],
+      [
+       18.0663,
+       37.2816
       ],
       [
        17.0,
        37.5
       ],
       [
-       15.9949,
-       37.4169
+       16.1444,
+       37.003
       ],
       [
-       14.9921,
-       37.3253
+       15.3,
+       36.5
       ],
       [
-       13.9919,
-       37.2252
+       14.2048,
+       36.6768
       ],
       [
-       12.9945,
-       37.1168
-      ],
-      [
-       12.0,
-       37.0
-      ],
-      [
-       11.1741,
-       37.3392
-      ],
-      [
-       10.3408,
-       37.6725
-      ],
-      [
-       9.5,
-       38.0
-      ],
-      [
-       9.0132,
-       38.6282
-      ],
-      [
-       8.5178,
-       39.2543
-      ],
-      [
-       8.0135,
-       39.8782
-      ],
-      [
-       7.5,
-       40.5
-      ],
-      [
-       6.9443,
-       41.1361
-      ],
-      [
-       6.3778,
-       41.7695
-      ],
-      [
-       5.8,
-       42.4
-      ],
-      [
-       5.5895,
-       42.8487
-      ],
-      [
-       5.376,
-       43.297
-      ]
-     ]
-    },
-    "r-beirut": {
-     "active": true,
-     "line": [
-      [
-       35.513,
-       33.887
-      ],
-      [
-       34.6781,
-       34.0303
-      ],
-      [
-       33.8404,
-       34.168
-      ],
-      [
-       33.0,
-       34.3
-      ],
-      [
-       31.9974,
-       34.2703
-      ],
-      [
-       30.9955,
-       34.2325
-      ],
-      [
-       29.9947,
-       34.1865
-      ],
-      [
-       28.995,
-       34.1324
-      ],
-      [
-       27.9967,
-       34.0702
-      ],
-      [
-       27.0,
-       34.0
-      ],
-      [
-       26.0021,
-       34.0562
-      ],
-      [
-       25.0029,
-       34.1043
-      ],
-      [
-       24.0027,
-       34.1443
-      ],
-      [
-       23.0017,
-       34.1762
-      ],
-      [
-       22.0,
-       34.2
-      ],
-      [
-       21.0177,
-       34.5762
-      ],
-      [
-       20.0265,
-       34.9445
-      ],
-      [
-       19.0265,
-       35.3047
-      ],
-      [
-       18.0177,
-       35.6566
-      ],
-      [
-       17.0,
-       36.0
-      ],
-      [
-       16.0105,
-       36.2166
-      ],
-      [
-       15.0156,
-       36.425
-      ],
-      [
-       14.0154,
-       36.6251
-      ],
-      [
-       13.0102,
-       36.8168
+       13.1047,
+       36.8435
       ],
       [
        12.0,
@@ -1909,16 +1775,16 @@
        38.0
       ],
       [
-       9.0132,
-       38.6282
+       8.7542,
+       38.4024
       ],
       [
-       8.5178,
-       39.2543
+       8.0,
+       38.8
       ],
       [
-       8.0135,
-       39.8782
+       7.7531,
+       39.6503
       ],
       [
        7.5,
@@ -1950,9 +1816,9 @@
   },
   {
    "id": "seizures",
-   "title": "Seizures reach New York",
+   "title": "Post-war seizures of French heroin",
    "time": "February 1947 - January 1949",
-   "narrative": "The first notable post-war seizure came in New York on 5 February 1947: seven pounds of heroin, taken from a Corsican sailor leaving a ship from France. On 17 March 1947 officers found 28 pounds on the French liner St. Tropez, and on 7 January 1949 more than 50 pounds of opium and heroin on the French ship Batista. The finds showed the French underworld growing in skill and volume, and they fixed the Marseille to New York crossing as the trade's main artery.",
+   "narrative": "The first significant post-war seizure came in New York on 5 February 1947: seven pounds of heroin, taken from a Corsican sailor leaving a ship just arrived from France. On 17 March 1947, 28 pounds of heroin were found on the French liner St. Tropez, and on 7 January 1949 more than 50 pounds of opium and heroin were seized on the French ship Batista. The French underworld was growing not only in its share of the trade but in expertise and efficiency, and it shipped large quantities of heroin from Marseille to New York City.",
    "positions": {
     "base": {
      "state": "hidden"
@@ -2032,7 +1898,7 @@
     {
      "name": "New York City",
      "wikidata": "Q60",
-     "role": "port of arrival",
+     "role": "first significant post-war seizure",
      "show": false
     },
     {
@@ -2040,11 +1906,6 @@
      "wikidata": "Q30",
      "role": "destination",
      "show": true
-    },
-    {
-     "name": "France",
-     "wikidata": "Q142",
-     "show": false
     }
    ],
    "features": {
@@ -2382,7 +2243,7 @@
    "id": "palermo",
    "title": "Mafia meeting in Palermo",
    "time": "October 1957",
-   "narrative": "In October 1957 members of the Sicilian Mafia and the American Mafia met at the Grand Hotel et des Palmes in Palermo to talk over the international heroin trade, the French Connection among it. The meeting links the Corsican supply chain to American crime families, who handled the drug on the New York side. What was agreed there is not recorded in the sources used here, so the story shows the meeting only as a place and a date.",
+   "narrative": "In October 1957 members of the Sicilian Mafia and the American Mafia met at the Grand Hotel et des Palmes in Palermo to talk over the international heroin trade, the French Connection among it. Across the Atlantic, François Spirito had moved to Montreal in 1946 and organised heroin shipments into New York from there; their distribution in New York was handled by the Lucchese crime family.",
    "positions": {
     "liner": {
      "state": "hidden"
@@ -2421,7 +2282,7 @@
    "id": "rosal",
    "title": "A Guatemalan ambassador carries the base",
    "time": "June 1960",
-   "narrative": "In June 1960 an informant told an American drug agent in Lebanon that Mauricio Rosal, Guatemala's ambassador to Belgium, the Netherlands and Luxembourg, was smuggling morphine base from Beirut to Marseille. Rosal used diplomatic cover to bring in about 440 pounds in one year. Agents had been seizing about 200 pounds in a typical year, while Corsican traffickers were moving that much every other week. The Federal Bureau of Narcotics estimated that 2,600 to 5,000 pounds a year entered the United States from France.",
+   "narrative": "The first major French Connection seizure of the 1960s began in June, when an informant told a drug agent in Lebanon that Mauricio Rosal, Guatemala's ambassador to Belgium, the Netherlands and Luxembourg, was smuggling morphine base from Beirut to Marseille. Rosal used diplomatic cover to bring in about 440 pounds in one year. Agents had been seizing about 200 pounds in a typical year, while Corsican traffickers were moving that much every other week. The Federal Bureau of Narcotics estimated that 2,600 to 5,000 pounds a year entered the United States from France.",
    "positions": {
     "base": {
      "at": [
@@ -2462,6 +2323,10 @@
       [
        9.5,
        38.0
+      ],
+      [
+       8.0,
+       38.8
       ],
       [
        7.5,
@@ -2507,13 +2372,171 @@
      "wikidata": "Q3820",
      "role": "departure of the base"
     }
-   ]
+   ],
+   "features": {
+    "beirut": {
+     "active": true
+    },
+    "r-beirut": {
+     "active": true,
+     "line": [
+      [
+       35.513,
+       33.887
+      ],
+      [
+       34.6781,
+       34.0303
+      ],
+      [
+       33.8404,
+       34.168
+      ],
+      [
+       33.0,
+       34.3
+      ],
+      [
+       31.9974,
+       34.2703
+      ],
+      [
+       30.9955,
+       34.2325
+      ],
+      [
+       29.9947,
+       34.1865
+      ],
+      [
+       28.995,
+       34.1324
+      ],
+      [
+       27.9967,
+       34.0702
+      ],
+      [
+       27.0,
+       34.0
+      ],
+      [
+       26.0021,
+       34.0562
+      ],
+      [
+       25.0029,
+       34.1043
+      ],
+      [
+       24.0027,
+       34.1443
+      ],
+      [
+       23.0017,
+       34.1762
+      ],
+      [
+       22.0,
+       34.2
+      ],
+      [
+       21.0177,
+       34.5762
+      ],
+      [
+       20.0265,
+       34.9445
+      ],
+      [
+       19.0265,
+       35.3047
+      ],
+      [
+       18.0177,
+       35.6566
+      ],
+      [
+       17.0,
+       36.0
+      ],
+      [
+       16.0105,
+       36.2166
+      ],
+      [
+       15.0156,
+       36.425
+      ],
+      [
+       14.0154,
+       36.6251
+      ],
+      [
+       13.0102,
+       36.8168
+      ],
+      [
+       12.0,
+       37.0
+      ],
+      [
+       11.1741,
+       37.3392
+      ],
+      [
+       10.3408,
+       37.6725
+      ],
+      [
+       9.5,
+       38.0
+      ],
+      [
+       8.7542,
+       38.4024
+      ],
+      [
+       8.0,
+       38.8
+      ],
+      [
+       7.7531,
+       39.6503
+      ],
+      [
+       7.5,
+       40.5
+      ],
+      [
+       6.9443,
+       41.1361
+      ],
+      [
+       6.3778,
+       41.7695
+      ],
+      [
+       5.8,
+       42.4
+      ],
+      [
+       5.5895,
+       42.8487
+      ],
+      [
+       5.376,
+       43.297
+      ]
+     ]
+    }
+   }
   },
   {
    "id": "jehan",
    "title": "The 1962 deal and its unarrested kingpin",
    "time": "1962",
-   "narrative": "In 1962 a deal of 64 pounds of pure heroin went wrong in New York. The former New York detective Sonny Grosso names the Corsican Jean Jehan as the kingpin of the ring through the 1950s and into the 1960s, and as the man behind that deal. Jehan was never arrested, and warrants against him stayed open. William Friedkin, who directed the 1971 film, was told Jehan had been in the French Resistance and later died at home in Corsica. These claims come from Grosso and Friedkin alone.",
+   "narrative": "In 1962 a famous deal of 64 pounds of \"pure\" heroin went wrong. The former New York police narcotics detective Sonny Grosso has said that the Corsican Jean Jehan was the kingpin of the French Connection ring from the 1950s into the 1960s, and Jehan is reported to have arranged that deal. He was never arrested, and according to Grosso all warrants for his arrest were left open. William Friedkin, who directed the 1971 film, said Jehan had been in the French Resistance and that French officials refused to arrest him for that reason; Friedkin was told Jehan died of old age at his home in Corsica.",
    "moves": [
     {
      "unit": "liner",
@@ -2577,7 +2600,7 @@
     {
      "name": "New York City",
      "wikidata": "Q60",
-     "role": "where the deal went wrong"
+     "role": "Grosso's police force"
     },
     {
      "name": "Corsica",
@@ -2590,7 +2613,7 @@
    "id": "ssfrance",
    "title": "A car on the liner France",
    "time": "26 April 1968",
-   "narrative": "On 26 April 1968 customs agents in New York made a record seizure of 246 pounds of heroin, packed inside a Citroën DS that had crossed on the ocean liner SS France. The arrested smuggler Jacques Bousquet said the car had carried 1,606 pounds in all over many Atlantic crossings. The same year American officials negotiated with Turkey, and Ankara agreed to limit opium production beginning with the 1968 crop. The pressure now fell on the supply end.",
+   "narrative": "On 26 April 1968 a record seizure was made: 246 pounds of heroin smuggled to New York inside a Citroën DS carried on the ocean liner SS France. The arrested smuggler Jacques Bousquet said the car had carried 1,606 pounds in all over many Atlantic crossings. To limit the nearest source of supply to the Corsican cartel, American officials had gone to Turkey to negotiate the phasing out of opium production, and the Turkish government at first agreed to limit its output starting with the 1968 crop.",
    "moves": [
     {
      "unit": "liner",
@@ -2674,8 +2697,8 @@
   {
    "id": "gangwar",
    "title": "A gang war in Marseille",
-   "time": "1969",
-   "narrative": "At the end of the 1960s Antoine Guérini killed Robert Blemant, and a gang war broke out in Marseille over casino revenue. Marcel Francisci, Blemant's associate, carried the war on over the next years. The Guérini clan was in the end wiped out in the fighting inside the French underworld. By 1969 French traffickers were supplying the United States with 80 percent of its heroin, so the feud broke out when the trade was at its height.",
+   "time": "Late 1960s",
+   "narrative": "Robert Blemant was assassinated by Antoine Guérini, and a gang war broke out in Marseille over casino revenue. Marcel Francisci, Blemant's associate, carried the war on over the next years. Antoine Guérini was himself hit by eleven bullets fired by two masked motorcyclists at a Marseille petrol station, and the Guérini clan was in the end wiped out in the fighting inside the French underworld. By 1969 French traffickers were supplying the United States with 80 percent of its heroin.",
    "date": {
     "year": 1969
    },
@@ -2761,7 +2784,7 @@
    "id": "ban",
    "title": "Turkey bans the poppy",
    "time": "29 June 1971",
-   "narrative": "After five years of concessions and international cooperation, the Turkish government agreed in 1971 to a complete ban on growing poppies for opium, effective 29 June 1971. This cut off the nearest source of supply to the Corsican laboratories. The ban followed the partial limits begun with the 1968 crop. Meanwhile the Bureau of Narcotics accused Marcel Francisci in 1971 of trafficking heroin between Marseille and New York.",
+   "narrative": "After five years of concessions and international cooperation, the Turkish government agreed in 1971 to a complete ban on growing poppies for opium, effective 29 June 1971. The ban was aimed at the nearest source of supply to the Corsican cartel. The ban followed the partial limits begun with the 1968 crop. Meanwhile the U.S. Bureau of Narcotics accused Marcel Francisci in 1971 of trafficking heroin between Marseille and New York.",
    "date": {
     "year": 1971,
     "month": 6
@@ -2839,12 +2862,12 @@
    "id": "sergeant",
    "title": "A sergeant, a shrimp boat and Miami",
    "time": "February 1972",
-   "narrative": "In February 1972 French traffickers offered a United States Army sergeant 96,000 dollars to carry 240 pounds of heroin home. He told his superior, who told the narcotics bureau, and the case ended in arrests of five men in New York and two in Paris with 264 pounds. On 29 February French authorities seized the shrimp boat Caprice des Temps as it left Marseille for Miami, with 915 pounds aboard. The Miami course is a reconstruction.",
+   "narrative": "In February 1972 French traffickers offered a United States Army sergeant 96,000 dollars to smuggle 240 pounds of heroin into the United States. He told his superior, who told the narcotics bureau, and the case ended in arrests of five men in New York and two in Paris with 264 pounds. On 29 February French authorities seized the shrimp boat Caprice des Temps as it put to sea near Marseille, heading for Miami, with 915 pounds aboard.",
    "positions": {
     "boat": {
      "at": [
-      -80.194,
-      25.774
+      5.35,
+      43.15
      ]
     }
    },
@@ -2858,40 +2881,8 @@
        43.297
       ],
       [
-       5.0,
-       38.5
-      ],
-      [
-       0.0,
-       37.0
-      ],
-      [
-       -5.6,
-       36.0
-      ],
-      [
-       -9.0,
-       37.0
-      ],
-      [
-       -40.0,
-       30.0
-      ],
-      [
-       -70.0,
-       28.0
-      ],
-      [
-       -79.0,
-       27.5
-      ],
-      [
-       -79.9,
-       25.8
-      ],
-      [
-       -80.194,
-       25.774
+       5.35,
+       43.15
       ]
      ],
      "conjectural": true
@@ -3316,8 +3307,8 @@
   {
    "id": "labsend",
    "title": "Six laboratories dismantled",
-   "time": "February 1972 - April 1973",
-   "narrative": "In the 14 months after February 1972, French narcotics police working with American agents seized and dismantled six major illicit heroin laboratories in the suburbs of Marseille. With the Turkish supply cut, the refining end of the chain fell too. The same inquiry broke up the New York crew of the Lucchese mobster Vincent Papa, whose men had been stealing seized French Connection heroin from the police property room and replacing it with flour and corn starch. Papa was later murdered in a federal prison in Atlanta.",
+   "time": "14 months from February 1972",
+   "narrative": "In a 14-month period starting in February 1972, French national narcotics police working with agents of the United States Drug Enforcement Administration seized and dismantled six major illicit heroin laboratories in the suburbs of Marseille. The same investigation broke up the crew of the Lucchese family mobster Vincent Papa. Papa and his partners had helped themselves to heroin from the New York police property room, where hundreds of kilograms seized in the French Connection bust lay, and replaced it with flour and corn starch; officials suspect corrupt officers gave them access. Papa was later murdered in a federal prison in Atlanta.",
    "positions": {
     "boat": {
      "state": "hidden"
@@ -3327,8 +3318,7 @@
     "year": 1972,
     "month": 2,
     "end": {
-     "year": 1973,
-     "month": 4
+     "year": 1973
     }
    },
    "camera": {
@@ -3370,9 +3360,9 @@
   },
   {
    "id": "francisci",
-   "title": "The last of the old chiefs",
+   "title": "Marcel Francisci shot in Paris",
    "time": "16 January 1982",
-   "narrative": "On 16 January 1982 Marcel Francisci was shot dead as he entered his car in the car park of his Paris home. The Bureau of Narcotics had accused him in 1971 of moving heroin between Marseille and New York. His death came ten years after the roundups of 1972 and has no part in what the sources tie to the dismantling itself, but it marks the close of the generation that had run the Corsican network. The trade did not end with the French Connection, and other routes took over supply.",
+   "narrative": "On 16 January 1982 Marcel Francisci was shot dead as he entered his car in the car park of the building where he lived in Paris. The U.S. Bureau of Narcotics had accused him in 1971 of involvement in heroin trafficking between Marseille and New York, and he was accused of masterminding the French Connection. His family has denied his alleged involvement in organised crime, and in Corsica he is remembered favourably as a philanthropic businessman who paid for roads, schools and clinics.",
    "date": {
     "year": 1982,
     "month": 1

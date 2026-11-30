@@ -14,7 +14,7 @@
    "year": -70000
   },
   "end": {
-   "year": -12000
+   "year": -10000
   }
  },
  "camera": {
@@ -24,9 +24,9 @@
   ],
   "zoom": 3.0
  },
- "intro": "The best-supported account holds that every living non-African descends mainly from a small population of Homo sapiens that left East Africa between about 70,000 and 50,000 years ago, after earlier exits that left no lasting trace. They are thought to have followed the southern coast of Asia, reached Sahul (Australia and New Guinea) by 65,000 to 50,000 years ago, entered Europe and northern Asia by about 45,000 to 40,000 years ago, and approached Beringia before the end of the last Ice Age. The sources' dates are ranges, built from bones, tools and genetics, and many are disputed. Every route here is a reconstruction.",
+ "intro": "The recent African origin theory holds that modern humans outside Africa descend mainly from a small population of Homo sapiens that left East Africa about 70,000 to 50,000 years ago, after earlier exits that left no lasting trace. They are thought to have followed the southern coast of Asia, reached Sahul (Australia and New Guinea) by 65,000 to 50,000 years ago, spread across Europe by about 40,000 years ago and settled Siberia, Korea and Japan by about 35,000, and crossed Beringia into the Americas by the end of the last Ice Age. The dates are ranges, built from bones, tools and genetics, and many are disputed. The routes are reconstructions.",
  "outcome": "By about 12,000 years ago modern humans lived on every continent but Antarctica, having replaced or absorbed other human groups.",
- "uncertainty": "All routes (southern coastal route, westward, steppe and Siberian, East Asian, Arctic Russia) and all shaded areas are conjectural, drawn through named straits, mountains and regions. Dates are ranges from Wikipedia, converted as 1950 minus years ago and rounded. Scholars disagree on the Bab-el-Mandeb versus the Sinai route, on earlier exits (Misliya, Apidima, Jwalapuram), on a single source versus several, and on the effect of the 38,000 BCE eruption. The map stops at 177 degrees east, so the Americas are only described.",
+ "uncertainty": "Every route and occupied area is a reconstruction through named straits, mountains and regions. The Zagros entry comes from a separate account from the coastal route; branching it off the Persian coast is a reconstruction. Dates are approximate ranges in years before present. Scholars disagree on the Bab-el-Mandeb versus the Sinai route, on earlier exits (Misliya, Apidima, Jwalapuram, Jebel Faya), on a single source for non-Africans versus several that mixed, and on whether the Toba eruption of 74,000 years ago explains why the earlier exits died out; some argue it scarcely affected human population. Modern human remains in Germany are dated to 45,000 to 47,000 years ago, yet presence in Europe is also called certain only after 40,000 years ago, possibly 43,000. The Neanderthals are described both as rapidly replaced and as slowly displaced while Europe was colonised over perhaps 15,000 to 20,000 years. They are said to have disappeared about 40,000 years ago, and recent research holds that the Phlegraean eruption of about 38,000 BCE wiped out the last of them, but Neanderthal evidence at Byzovaya in the Urals is dated to 33,000 years ago. The move into the Americas is placed after the Last Glacial Maximum, about 20,000 years ago, and also during it, with conventional estimates of 15,000 to 20,000 years ago for the arrival in North America; the Paleo-Indians' origin is given both as Central Asia and as the North Asian mammoth steppe.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -43,6 +43,36 @@
   {
    "title": "Early human migrations — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Early_human_migrations",
+   "kind": "web"
+  },
+  {
+   "title": "Peopling of the Americas — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Peopling_of_the_Americas",
+   "kind": "web"
+  },
+  {
+   "title": "Bab al-Mandab Strait — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bab_al-Mandab_Strait",
+   "kind": "web"
+  },
+  {
+   "title": "Tianyuan man — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tianyuan_man",
+   "kind": "web"
+  },
+  {
+   "title": "Altai Mountains — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Altai_Mountains",
+   "kind": "web"
+  },
+  {
+   "title": "Jwalapuram — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jwalapuram",
+   "kind": "web"
+  },
+  {
+   "title": "Shangchen — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Shangchen",
    "kind": "web"
   }
  ],
@@ -156,7 +186,11 @@
     43.4,
     12.65
    ],
-   "active": false
+   "active": false,
+   "entity": {
+    "name": "Bab-el-Mandeb",
+    "wikidata": "Q83318"
+   }
   },
   {
    "id": "phlegraean",
@@ -431,204 +465,200 @@
      15.3
     ],
     [
-     78.2845,
-     14.5456
+     78.7019,
+     15.0021
     ],
     [
-     78.567,
-     13.7909
+     79.4019,
+     14.7021
     ],
     [
-     78.8477,
-     13.0359
+     80.1,
+     14.4
     ],
     [
-     79.1268,
-     12.2805
+     80.645,
+     15.027
     ],
     [
-     79.4042,
-     11.5249
+     81.1933,
+     15.6527
     ],
     [
-     79.6801,
-     10.769
+     81.7449,
+     16.2771
     ],
     [
-     79.9546,
-     10.0129
+     82.3,
+     16.9
     ],
     [
-     80.2279,
-     9.2566
+     82.9908,
+     17.485
     ],
     [
-     80.5,
-     8.5
+     83.686,
+     18.0676
     ],
     [
-     80.8089,
-     9.2881
+     84.3858,
+     18.6477
     ],
     [
-     81.1192,
-     10.076
+     85.0904,
+     19.2252
     ],
     [
-     81.431,
-     10.8635
+     85.8,
+     19.8
     ],
     [
-     81.7444,
-     11.6508
+     86.197,
+     20.3676
     ],
     [
-     82.0596,
-     12.4377
+     86.597,
+     20.9343
     ],
     [
-     82.3768,
-     13.2242
+     87.0,
+     21.5
     ],
     [
-     82.696,
-     14.0104
+     87.8318,
+     21.6375
     ],
     [
-     83.0173,
-     14.7961
+     88.6651,
+     21.7708
     ],
     [
-     83.3411,
-     15.5814
+     89.5,
+     21.9
     ],
     [
-     83.6673,
-     16.3662
+     90.3015,
+     21.7705
     ],
     [
-     83.9961,
-     17.1505
+     91.1015,
+     21.6372
     ],
     [
-     84.3277,
-     17.9342
+     91.9,
+     21.5
     ],
     [
-     84.6623,
-     18.7174
+     92.4023,
+     20.8007
     ],
     [
-     85.0,
-     19.5
+     92.9,
+     20.1
     ],
     [
-     85.884,
-     19.2643
+     93.3047,
+     19.4513
     ],
     [
-     86.7654,
-     19.0244
+     93.7062,
+     18.8017
     ],
     [
-     87.6442,
-     18.7804
+     94.1046,
+     18.1513
     ],
     [
-     88.5205,
-     18.5322
-    ],
-    [
-     89.3942,
-     18.28
-    ],
-    [
-     90.2653,
-     18.0239
-    ],
-    [
-     91.1339,
-     17.7638
-    ],
-    [
-     92.0,
+     94.5,
      17.5
     ],
     [
-     92.5627,
-     16.8247
+     95.0685,
+     17.2016
     ],
     [
-     93.1214,
-     16.1479
+     95.6351,
+     16.9016
     ],
     [
-     93.6764,
-     15.4696
+     96.2,
+     16.6
     ],
     [
-     94.2276,
-     14.79
+     96.9004,
+     16.5012
     ],
     [
-     94.7755,
-     14.1091
+     97.6,
+     16.4
     ],
     [
-     95.32,
-     13.4269
+     97.8015,
+     15.6335
     ],
     [
-     95.8615,
-     12.7436
+     98.0014,
+     14.8668
     ],
     [
-     96.4001,
-     12.0592
+     98.2,
+     14.1
     ],
     [
-     96.9359,
-     11.3737
+     98.281,
+     13.28
     ],
     [
-     97.4692,
-     10.6873
+     98.3615,
+     12.4601
     ],
     [
-     98.0,
+     98.4414,
+     11.6401
+    ],
+    [
+     98.5209,
+     10.82
+    ],
+    [
+     98.6,
      10.0
     ],
     [
-     98.3381,
-     9.2232
+     98.5331,
+     9.3333
     ],
     [
-     98.6746,
-     8.4461
+     98.4664,
+     8.6667
     ],
     [
-     99.0099,
-     7.6688
+     98.4,
+     8.0
     ],
     [
-     99.3439,
-     6.8911
+     98.877,
+     7.3507
     ],
     [
-     99.6768,
-     6.1132
+     99.3525,
+     6.7009
     ],
     [
-     100.0087,
-     5.3352
+     99.8268,
+     6.0507
     ],
     [
-     100.3398,
-     4.5569
+     100.3,
+     5.4
     ],
     [
-     100.6702,
-     3.7785
+     100.5338,
+     4.6001
+    ],
+    [
+     100.7671,
+     3.8001
     ],
     [
      101.0,
@@ -2881,192 +2911,244 @@
      39.8
     ],
     [
-     116.4518,
-     39.7423
+     116.416,
+     39.9015
     ],
     [
-     116.9028,
-     39.6829
+     116.8332,
+     40.0014
     ],
     [
-     117.3531,
-     39.6217
+     117.2516,
+     40.0999
     ],
     [
-     117.8025,
-     39.5588
+     117.6712,
+     40.1969
     ],
     [
-     118.2512,
-     39.4941
+     118.092,
+     40.2923
     ],
     [
-     118.6989,
-     39.4278
+     118.514,
+     40.3862
     ],
     [
-     119.1458,
-     39.3597
+     118.9372,
+     40.4786
     ],
     [
-     119.5919,
-     39.2899
+     119.3615,
+     40.5694
     ],
     [
-     120.037,
-     39.2184
+     119.787,
+     40.6587
     ],
     [
-     120.4812,
-     39.1453
+     120.2136,
+     40.7464
     ],
     [
-     120.9245,
-     39.0704
+     120.6413,
+     40.8325
     ],
     [
-     121.3668,
-     38.9939
+     121.0701,
+     40.917
     ],
     [
-     121.8082,
-     38.9157
+     121.5,
+     41.0
     ],
     [
-     122.2486,
-     38.8358
+     121.9329,
+     40.8905
     ],
     [
-     122.688,
-     38.7543
+     122.3644,
+     40.7794
     ],
     [
-     123.1263,
-     38.6712
+     122.7945,
+     40.6667
     ],
     [
-     123.5637,
+     123.2231,
+     40.5524
+    ],
+    [
+     123.6502,
+     40.4365
+    ],
+    [
+     124.0758,
+     40.319
+    ],
+    [
+     124.5,
+     40.2
+    ],
+    [
+     124.7587,
+     39.9325
+    ],
+    [
+     125.0154,
+     39.6643
+    ],
+    [
+     125.2701,
+     39.3957
+    ],
+    [
+     125.5229,
+     39.1264
+    ],
+    [
+     125.7737,
+     38.8567
+    ],
+    [
+     126.0227,
      38.5864
     ],
     [
-     124.0,
-     38.5
+     126.2697,
+     38.3155
     ],
     [
-     124.3726,
-     38.3239
+     126.515,
+     38.0442
     ],
     [
-     124.7433,
-     38.1465
+     126.7584,
+     37.7723
     ],
     [
-     125.1123,
-     37.9681
+     127.0,
+     37.5
     ],
     [
-     125.4794,
-     37.7884
+     127.2713,
+     37.2348
     ],
     [
-     125.8448,
-     37.6077
+     127.5408,
+     36.9691
     ],
     [
-     126.2084,
-     37.4258
+     127.8083,
+     36.7027
     ],
     [
-     126.5702,
-     37.2428
+     128.074,
+     36.4357
     ],
     [
-     126.9303,
-     37.0587
+     128.3379,
+     36.1681
     ],
     [
-     127.2886,
-     36.8735
+     128.6,
+     35.9
     ],
     [
-     127.6452,
-     36.6873
+     128.7341,
+     35.6668
     ],
     [
-     128.0,
-     36.5
+     128.8674,
+     35.4335
     ],
     [
-     128.4258,
-     36.4607
+     129.0,
+     35.2
     ],
     [
-     128.8511,
-     36.42
+     129.2371,
+     34.9345
     ],
     [
-     129.2759,
-     36.3777
+     129.4726,
+     34.6684
     ],
     [
-     129.7003,
-     36.3339
+     129.7067,
+     34.402
     ],
     [
-     130.1242,
-     36.2886
+     129.9393,
+     34.1351
     ],
     [
-     130.5476,
-     36.2419
+     130.1703,
+     33.8678
     ],
     [
-     130.9705,
-     36.1936
+     130.4,
+     33.6
     ],
     [
-     131.3929,
-     36.1439
+     130.7473,
+     33.7358
     ],
     [
-     131.8147,
-     36.0926
+     131.0956,
+     33.8706
     ],
     [
-     132.236,
-     36.0399
+     131.4451,
+     34.0045
     ],
     [
-     132.6567,
-     35.9858
+     131.7956,
+     34.1373
     ],
     [
-     133.0768,
-     35.9301
+     132.1473,
+     34.2692
     ],
     [
-     133.4963,
-     35.873
+     132.5,
+     34.4
     ],
     [
-     133.9152,
-     35.8145
+     132.9272,
+     34.4473
     ],
     [
-     134.3334,
-     35.7544
+     133.3549,
+     34.4932
     ],
     [
-     134.7511,
-     35.693
+     133.7831,
+     34.5376
     ],
     [
-     135.168,
-     35.6301
+     134.2117,
+     34.5804
     ],
     [
-     135.5844,
-     35.5658
+     134.6407,
+     34.6218
+    ],
+    [
+     135.0701,
+     34.6616
+    ],
+    [
+     135.5,
+     34.7
+    ],
+    [
+     135.6656,
+     34.9669
+    ],
+    [
+     135.8322,
+     35.2336
     ],
     [
      136.0,
@@ -3555,56 +3637,60 @@
    "label": "Sahul",
    "area": [
     [
-     145.5755,
-     -38.2924
+     145.567,
+     -38.2962
     ],
     [
-     145.2597,
-     -38.4988
+     145.2496,
+     -38.5027
     ],
     [
-     144.9857,
-     -38.536
+     144.9754,
+     -38.5371
     ],
     [
-     114.5779,
-     -34.4096
+     114.5806,
+     -34.4117
     ],
     [
-     114.3523,
-     -34.036
+     114.3567,
+     -34.0416
     ],
     [
-     113.4205,
-     -22.0433
+     113.4218,
+     -21.9469
     ],
     [
-     113.5444,
-     -21.668
+     113.6431,
+     -21.5866
     ],
     [
-     129.7662,
-     -11.5115
+     134.197,
+     -3.5542
     ],
     [
-     141.9412,
-     -10.466
+     140.9758,
+     -1.9616
     ],
     [
-     142.2468,
-     -10.518
+     141.2608,
+     -2.0279
     ],
     [
-     142.4722,
-     -10.727
+     147.83,
+     -5.5718
     ],
     [
-     153.5869,
-     -26.8719
+     150.9545,
+     -10.1981
     ],
     [
-     153.5245,
-     -27.2674
+     151.0438,
+     -10.4349
+    ],
+    [
+     153.5942,
+     -27.1009
     ]
    ],
    "active": false,
@@ -3755,7 +3841,7 @@
    "id": "origin",
    "title": "A species out of East Africa",
    "time": "About 70,000 years ago",
-   "narrative": "Homo sapiens had been spreading across Africa since its emergence some 300,000 years ago, and earlier forays had already reached the Levant: a jaw from Misliya Cave is dated to roughly 185,000 years ago, and Qafzeh may be 120,000 to 100,000 years old. Those early groups appear to have died out or been absorbed. The population that left a lasting mark in the genes of every living non-African is thought to have begun in East Africa, possibly fewer than a thousand people carrying mitochondrial lineage L3. Their departure is dated by genetics and archaeology between 70,000 and 50,000 years ago, and the dates remain argued.",
+   "narrative": "Homo sapiens had been spreading across Africa since its emergence some 300,000 years ago, and earlier forays had already reached the Levant: a jaw from Misliya Cave is dated to roughly 185,000 years ago, and Qafzeh may be 120,000 to 100,000 years old. Those early groups appear to have died out or been absorbed. The population that left a lasting mark in the genes of every living non-African is thought to have begun in East Africa, possibly fewer than a thousand people carrying mitochondrial lineage L3. Their departure is dated to about 70,000 to 50,000 years ago, while other research supports a migration out of Africa between about 65,000 and 50,000 years ago.",
    "positions": {
     "gsouth": {
      "at": [
@@ -3835,7 +3921,7 @@
    "id": "babelmandeb",
    "title": "Crossing the Red Sea strait",
    "time": "After about 75,000 years ago",
-   "narrative": "One reconstruction sends a small band, possibly under a thousand people, across the Bab-el-Mandeb strait to what is now Yemen. Sea level was lower and the strait narrower, though still a crossing of open water. A recent review also supports a northern route through the Sinai Peninsula and the Levant, and the two are not exclusive. The southern crossing is the one tied to mitochondrial haplogroups M and N, both descended from L3. The earlier Levantine groups of Misliya are shown fading, since they left no clear genetic legacy.",
+   "narrative": "One reconstruction sends a small band, possibly under a thousand people, across the Bab-el-Mandeb strait to what is now Yemen. The oceans are presumed to have been much lower then, and the strait much shallower or even dry. A recent review also supports a northern route through the Sinai Peninsula and the Levant. The coastal migration that followed is associated with mitochondrial haplogroups M and N, both descended from L3. The earlier exits, such as the one that reached Misliya, had receded by about 80,000 years ago and left no trace in genetic studies of the Y chromosome and mitochondrial DNA.",
    "positions": {
     "gsouth": {
      "at": [
@@ -3958,8 +4044,8 @@
   {
    "id": "arabia",
    "title": "Along the shores of Arabia and Persia",
-   "time": "About 65,000 to 55,000 years ago",
-   "narrative": "From Yemen the coastal route is traced east along southern Arabia, past Oman and through the Strait of Hormuz, then onward along the Iranian shore. Stone tools at Jebel Faya in the Emirates and in Oman hint at much earlier presence, but no human bones have been found there, so the attribution to modern humans rests on tool resemblance. The sources place the arrival in South Asia before 55,000 years ago. The line here is a plausible shoreline walk, since any camps on the ice-age coast now lie under the sea.",
+   "time": "Before about 55,000 years ago",
+   "narrative": "From Yemen the coastal route is traced east along southern Arabia, past Oman and through the Strait of Hormuz, then onward along the Iranian shore. Stone tools at Jebel Faya in the Emirates and in Oman hint at much earlier presence, but no human bones have been found there, so the attribution to modern humans rests on tool resemblance. The coastal people reached South Asia before 55,000 years ago. Any evidence of coastal occupation during the last Ice Age would now lie under the sea, which has risen by up to a hundred metres since then.",
    "positions": {
     "gsouth": {
      "at": [
@@ -4397,7 +4483,7 @@
    "id": "southasia",
    "title": "A long pause in South Asia",
    "time": "About 60,000 to 50,000 years ago",
-   "narrative": "The coastal people reached South Asia and seem to have stayed for a time, roughly 60,000 to 50,000 years ago, before spreading further across Eurasia. Stone tools at Jwalapuram in southern India, dated near 75,000 years ago, are claimed by some to be the work of modern humans, which would be earlier than the genetic picture suggests; that claim is disputed. This subcontinental base is where the Eurasian family tree is thought to have branched, though a recent review argues that non-Africans may descend from several sources that mixed, rather than from one founding band.",
+   "narrative": "The coastal people reached South Asia and seem to have stayed for a time, roughly 60,000 to 50,000 years ago, before spreading further across Eurasia. Stone tools at Jwalapuram in southern India, dated near 75,000 years ago, resemble tools from Jebel Faya and Africa and are taken by some as the work of modern humans from an earlier exit that left no genetic trace; with no fossils found, it is unclear which humans made them. This subcontinental base is where the Eurasian family tree is thought to have branched, though a recent review argues that non-Africans may descend from several sources that mixed, rather than from one founding band.",
    "positions": {
     "gsouth": {
      "at": [
@@ -5125,7 +5211,7 @@
    "id": "sunda",
    "title": "Down the coast to Sunda",
    "time": "About 65,000 to 50,000 years ago",
-   "narrative": "Further groups followed the Asian coast around the Bay of Bengal and southeast, towards a lowered-sea landmass called Sunda that joined much of today's Maritime Southeast Asia to the mainland. The route ends at the straits beyond Java. Earlier Homo erectus had reached Flores across the Lombok Strait, so island hopping was no novelty in the region, but Australia remained out of reach for them. Interbreeding with Denisovans is inferred from DNA shared by Melanesians, Aboriginal Australians and the Mamanwa of the Philippines.",
+   "narrative": "Further groups followed the Asian coast around the Bay of Bengal and southeast, towards Sunda: with the sea much lower, most of Maritime Southeast Asia formed this one landmass. The coastal route continued southeast to the straits between Sunda and Sahul. Homo erectus had earlier crossed the Lombok Strait as far as Flores, but never reached Australia. Interbreeding with Denisovans is inferred from DNA shared by Melanesians, Aboriginal Australians and the Mamanwa of the Philippines.",
    "positions": {
     "gsouth": {
      "at": [
@@ -5144,20 +5230,60 @@
        15.3
       ],
       [
-       80.5,
-       8.5
+       80.1,
+       14.4
       ],
       [
-       85.0,
-       19.5
+       82.3,
+       16.9
       ],
       [
-       92.0,
+       85.8,
+       19.8
+      ],
+      [
+       87.0,
+       21.5
+      ],
+      [
+       89.5,
+       21.9
+      ],
+      [
+       91.9,
+       21.5
+      ],
+      [
+       92.9,
+       20.1
+      ],
+      [
+       94.5,
        17.5
       ],
       [
-       98.0,
+       96.2,
+       16.6
+      ],
+      [
+       97.6,
+       16.4
+      ],
+      [
+       98.2,
+       14.1
+      ],
+      [
+       98.6,
        10.0
+      ],
+      [
+       98.4,
+       8.0
+      ],
+      [
+       100.3,
+       5.4
       ],
       [
        101.0,
@@ -5820,492 +5946,460 @@
        15.3
       ],
       [
-       78.1222,
-       14.9767
+       78.3011,
+       15.1726
       ],
       [
-       78.244,
-       14.6534
+       78.6018,
+       15.0448
       ],
       [
-       78.3654,
-       14.33
+       78.9021,
+       14.9166
       ],
       [
-       78.4865,
-       14.0066
+       79.2021,
+       14.788
       ],
       [
-       78.6072,
-       13.6831
+       79.5018,
+       14.6591
       ],
       [
-       78.7276,
-       13.3595
+       79.8011,
+       14.5297
       ],
       [
-       78.8477,
-       13.0359
+       80.1,
+       14.4
       ],
       [
-       78.9675,
-       12.7122
+       80.3176,
+       14.651
       ],
       [
-       79.087,
-       12.3885
+       80.5358,
+       14.9017
       ],
       [
-       79.2062,
-       12.0647
+       80.7544,
+       15.1523
       ],
       [
-       79.3251,
-       11.7408
+       80.9736,
+       15.4026
       ],
       [
-       79.4437,
-       11.4169
+       81.1933,
+       15.6527
       ],
       [
-       79.562,
-       11.093
+       81.4135,
+       15.9027
       ],
       [
-       79.6801,
-       10.769
+       81.6343,
+       16.1523
       ],
       [
-       79.7979,
-       10.445
+       81.8556,
+       16.4018
       ],
       [
-       79.9155,
-       10.1209
+       82.0775,
+       16.651
       ],
       [
-       80.0328,
-       9.7968
+       82.3,
+       16.9
       ],
       [
-       80.15,
-       9.4727
+       82.5652,
+       17.1253
       ],
       [
-       80.2668,
-       9.1485
+       82.831,
+       17.3502
       ],
       [
-       80.3835,
-       8.8243
+       83.0974,
+       17.5748
       ],
       [
-       80.5,
-       8.5
+       83.3645,
+       17.799
       ],
       [
-       80.6309,
-       8.8344
+       83.6323,
+       18.0229
       ],
       [
-       80.762,
-       9.1687
+       83.9008,
+       18.2464
       ],
       [
-       80.8934,
-       9.503
+       84.17,
+       18.4695
       ],
       [
-       81.025,
-       9.8373
+       84.4398,
+       18.6922
       ],
       [
-       81.1569,
-       10.1715
+       84.7104,
+       18.9146
       ],
       [
-       81.289,
-       10.5056
+       84.9817,
+       19.1365
       ],
       [
-       81.4215,
-       10.8397
+       85.2537,
+       19.3581
       ],
       [
-       81.5542,
-       11.1737
+       85.5265,
+       19.5793
       ],
       [
-       81.6873,
-       11.5077
+       85.8,
+       19.8
       ],
       [
-       81.8206,
-       11.8416
+       85.9982,
+       20.0839
       ],
       [
-       81.9543,
-       12.1754
+       86.197,
+       20.3676
       ],
       [
-       82.0884,
-       12.5092
+       86.3966,
+       20.651
       ],
       [
-       82.2227,
-       12.8429
+       86.597,
+       20.9343
       ],
       [
-       82.3575,
-       13.1766
+       86.7981,
+       21.2172
       ],
       [
-       82.4926,
-       13.5101
+       87.0,
+       21.5
       ],
       [
-       82.6281,
-       13.8436
+       87.3563,
+       21.5594
       ],
       [
-       82.7639,
-       14.1771
+       87.7129,
+       21.6181
       ],
       [
-       82.9002,
-       14.5104
+       88.0697,
+       21.676
       ],
       [
-       83.0369,
-       14.8437
+       88.4269,
+       21.7332
       ],
       [
-       83.174,
-       15.1769
+       88.7843,
+       21.7895
       ],
       [
-       83.3115,
-       15.51
+       89.142,
+       21.8452
       ],
       [
-       83.4495,
-       15.843
+       89.5,
+       21.9
       ],
       [
-       83.588,
-       16.176
+       89.8437,
+       21.845
       ],
       [
-       83.7269,
-       16.5088
+       90.1871,
+       21.7892
       ],
       [
-       83.8662,
-       16.8416
+       90.5302,
+       21.7328
       ],
       [
-       84.0061,
-       17.1742
+       90.8731,
+       21.6757
       ],
       [
-       84.1465,
-       17.5068
+       91.2157,
+       21.6178
       ],
       [
-       84.2874,
-       17.8392
+       91.558,
+       21.5593
       ],
       [
-       84.4288,
-       18.1716
+       91.9,
+       21.5
       ],
       [
-       84.5708,
-       18.5039
+       92.1015,
+       21.2205
       ],
       [
-       84.7133,
-       18.836
+       92.3022,
+       20.9407
       ],
       [
-       84.8563,
-       19.1681
+       92.5022,
+       20.6607
       ],
       [
-       85.0,
-       19.5
+       92.7015,
+       20.3805
       ],
       [
-       85.3539,
-       19.4062
+       92.9,
+       20.1
       ],
       [
-       85.7074,
-       19.3118
+       93.0803,
+       19.8118
       ],
       [
-       86.0604,
-       19.2167
+       93.2599,
+       19.5234
       ],
       [
-       86.4131,
-       19.1209
+       93.4389,
+       19.2349
       ],
       [
-       86.7654,
-       19.0244
+       93.6172,
+       18.9461
       ],
       [
-       87.1172,
-       18.9273
+       93.795,
+       18.6572
       ],
       [
-       87.4686,
-       18.8295
+       93.9721,
+       18.3682
       ],
       [
-       87.8197,
-       18.7311
+       94.1486,
+       18.0789
       ],
       [
-       88.1703,
-       18.632
+       94.3246,
+       17.7895
       ],
       [
-       88.5205,
-       18.5322
-      ],
-      [
-       88.8703,
-       18.4318
-      ],
-      [
-       89.2196,
-       18.3308
-      ],
-      [
-       89.5686,
-       18.2291
-      ],
-      [
-       89.9172,
-       18.1268
-      ],
-      [
-       90.2653,
-       18.0239
-      ],
-      [
-       90.6131,
-       17.9203
-      ],
-      [
-       90.9604,
-       17.8162
-      ],
-      [
-       91.3074,
-       17.7114
-      ],
-      [
-       91.6539,
-       17.606
-      ],
-      [
-       92.0,
+       94.5,
        17.5
       ],
       [
-       92.2298,
-       17.2251
+       94.7845,
+       17.351
       ],
       [
-       92.4588,
-       16.9499
+       95.0685,
+       17.2016
       ],
       [
-       92.6872,
-       16.6744
+       95.352,
+       17.0518
       ],
       [
-       92.915,
-       16.3987
+       95.6351,
+       16.9016
       ],
       [
-       93.1421,
-       16.1228
+       95.9178,
+       16.751
       ],
       [
-       93.3685,
-       15.8466
+       96.2,
+       16.6
       ],
       [
-       93.5944,
-       15.5702
+       96.5503,
+       16.5509
       ],
       [
-       93.8196,
-       15.2936
+       96.9004,
+       16.5012
       ],
       [
-       94.0443,
-       15.0167
+       97.2503,
+       16.4509
       ],
       [
-       94.2683,
-       14.7396
+       97.6,
+       16.4
       ],
       [
-       94.4918,
-       14.4623
+       97.6865,
+       16.0715
       ],
       [
-       94.7148,
-       14.1848
+       97.7728,
+       15.743
       ],
       [
-       94.9372,
-       13.9071
+       97.8588,
+       15.4145
       ],
       [
-       95.159,
-       13.6292
+       97.9445,
+       15.0859
       ],
       [
-       95.3804,
-       13.351
+       98.0299,
+       14.7573
       ],
       [
-       95.6012,
-       13.0727
+       98.1151,
+       14.4287
       ],
       [
-       95.8215,
-       12.7942
+       98.2,
+       14.1
       ],
       [
-       96.0414,
-       12.5156
+       98.2338,
+       13.7584
       ],
       [
-       96.2607,
-       12.2367
+       98.2676,
+       13.4167
       ],
       [
-       96.4796,
-       11.9577
+       98.3012,
+       13.0751
       ],
       [
-       96.6981,
-       11.6785
+       98.3347,
+       12.7334
       ],
       [
-       96.9161,
-       11.3991
+       98.3682,
+       12.3917
       ],
       [
-       97.1337,
-       11.1196
+       98.4015,
+       12.0501
       ],
       [
-       97.3509,
-       10.8399
+       98.4348,
+       11.7084
       ],
       [
-       97.5676,
-       10.5601
+       98.468,
+       11.3667
       ],
       [
-       97.784,
-       10.2801
+       98.5011,
+       11.0251
       ],
       [
-       98.0,
+       98.5341,
+       10.6834
+      ],
+      [
+       98.5671,
+       10.3417
+      ],
+      [
+       98.6,
        10.0
       ],
       [
-       98.1385,
-       9.6823
+       98.5665,
+       9.6667
       ],
       [
-       98.2767,
-       9.3645
+       98.5331,
+       9.3333
       ],
       [
-       98.4147,
-       9.0466
+       98.4997,
+       9.0
       ],
       [
-       98.5524,
-       8.7287
+       98.4664,
+       8.6667
       ],
       [
-       98.6899,
-       8.4108
+       98.4332,
+       8.3333
       ],
       [
-       98.8272,
-       8.0928
+       98.4,
+       8.0
       ],
       [
-       98.9642,
-       7.7748
+       98.6122,
+       7.7115
       ],
       [
-       99.1011,
-       7.4567
+       98.824,
+       7.4229
       ],
       [
-       99.2377,
-       7.1386
+       99.0356,
+       7.1342
       ],
       [
-       99.3742,
-       6.8204
+       99.247,
+       6.8454
       ],
       [
-       99.5105,
-       6.5022
+       99.458,
+       6.5565
       ],
       [
-       99.6466,
-       6.184
+       99.6689,
+       6.2675
       ],
       [
-       99.7825,
-       5.8657
+       99.8795,
+       5.9784
       ],
       [
-       99.9183,
-       5.5474
+       100.0898,
+       5.6892
       ],
       [
-       100.0539,
-       5.2291
+       100.3,
+       5.4
       ],
       [
-       100.1894,
-       4.9107
+       100.4003,
+       5.0572
       ],
       [
-       100.3248,
-       4.5923
+       100.5005,
+       4.7144
       ],
       [
-       100.46,
-       4.2739
+       100.6005,
+       4.3715
       ],
       [
-       100.5952,
-       3.9554
+       100.7005,
+       4.0286
       ],
       [
-       100.7302,
-       3.637
+       100.8004,
+       3.6858
       ],
       [
-       100.8651,
-       3.3185
+       100.9002,
+       3.3429
       ],
       [
        101.0,
@@ -6597,7 +6691,7 @@
    "id": "sahul",
    "title": "Reaching Sahul",
    "time": "By about 65,000 to 50,000 years ago",
-   "narrative": "Beyond Wallacea lay Sahul, the joined land of Australia and New Guinea. The gaps along the Weber Line run up to 90 km, so the crossing demanded watercraft, and with it H. sapiens for the first time lived beyond the range of H. erectus. The earliest artifacts are dated to at least 65,000 years ago, and the oldest human remains to about 40,000. One Aboriginal genome points to a single early movement. The big animals of Australia vanished between about 46,000 and 15,000 years ago, a pattern some, like Tim Flannery, blame on people, while others dispute it.",
+   "narrative": "Beyond Wallacea lay Sahul, the joined land of Australia and New Guinea. The gaps along the Weber Line run up to 90 km, so the crossing demanded watercraft, and with it H. sapiens for the first time lived beyond the range of H. erectus. The earliest artifacts are dated to at least 65,000 years ago, and the oldest human remains to about 40,000. One Aboriginal genome points to a single early movement. Tim Flannery argues that people drove the big animals of Australia to extinction between about 46,000 and 15,000 years ago.",
    "positions": {
     "gsouth": {
      "at": [
@@ -7264,492 +7358,460 @@
        15.3
       ],
       [
-       78.1222,
-       14.9767
+       78.3011,
+       15.1726
       ],
       [
-       78.244,
-       14.6534
+       78.6018,
+       15.0448
       ],
       [
-       78.3654,
-       14.33
+       78.9021,
+       14.9166
       ],
       [
-       78.4865,
-       14.0066
+       79.2021,
+       14.788
       ],
       [
-       78.6072,
-       13.6831
+       79.5018,
+       14.6591
       ],
       [
-       78.7276,
-       13.3595
+       79.8011,
+       14.5297
       ],
       [
-       78.8477,
-       13.0359
+       80.1,
+       14.4
       ],
       [
-       78.9675,
-       12.7122
+       80.3176,
+       14.651
       ],
       [
-       79.087,
-       12.3885
+       80.5358,
+       14.9017
       ],
       [
-       79.2062,
-       12.0647
+       80.7544,
+       15.1523
       ],
       [
-       79.3251,
-       11.7408
+       80.9736,
+       15.4026
       ],
       [
-       79.4437,
-       11.4169
+       81.1933,
+       15.6527
       ],
       [
-       79.562,
-       11.093
+       81.4135,
+       15.9027
       ],
       [
-       79.6801,
-       10.769
+       81.6343,
+       16.1523
       ],
       [
-       79.7979,
-       10.445
+       81.8556,
+       16.4018
       ],
       [
-       79.9155,
-       10.1209
+       82.0775,
+       16.651
       ],
       [
-       80.0328,
-       9.7968
+       82.3,
+       16.9
       ],
       [
-       80.15,
-       9.4727
+       82.5652,
+       17.1253
       ],
       [
-       80.2668,
-       9.1485
+       82.831,
+       17.3502
       ],
       [
-       80.3835,
-       8.8243
+       83.0974,
+       17.5748
       ],
       [
-       80.5,
-       8.5
+       83.3645,
+       17.799
       ],
       [
-       80.6309,
-       8.8344
+       83.6323,
+       18.0229
       ],
       [
-       80.762,
-       9.1687
+       83.9008,
+       18.2464
       ],
       [
-       80.8934,
-       9.503
+       84.17,
+       18.4695
       ],
       [
-       81.025,
-       9.8373
+       84.4398,
+       18.6922
       ],
       [
-       81.1569,
-       10.1715
+       84.7104,
+       18.9146
       ],
       [
-       81.289,
-       10.5056
+       84.9817,
+       19.1365
       ],
       [
-       81.4215,
-       10.8397
+       85.2537,
+       19.3581
       ],
       [
-       81.5542,
-       11.1737
+       85.5265,
+       19.5793
       ],
       [
-       81.6873,
-       11.5077
+       85.8,
+       19.8
       ],
       [
-       81.8206,
-       11.8416
+       85.9982,
+       20.0839
       ],
       [
-       81.9543,
-       12.1754
+       86.197,
+       20.3676
       ],
       [
-       82.0884,
-       12.5092
+       86.3966,
+       20.651
       ],
       [
-       82.2227,
-       12.8429
+       86.597,
+       20.9343
       ],
       [
-       82.3575,
-       13.1766
+       86.7981,
+       21.2172
       ],
       [
-       82.4926,
-       13.5101
+       87.0,
+       21.5
       ],
       [
-       82.6281,
-       13.8436
+       87.3563,
+       21.5594
       ],
       [
-       82.7639,
-       14.1771
+       87.7129,
+       21.6181
       ],
       [
-       82.9002,
-       14.5104
+       88.0697,
+       21.676
       ],
       [
-       83.0369,
-       14.8437
+       88.4269,
+       21.7332
       ],
       [
-       83.174,
-       15.1769
+       88.7843,
+       21.7895
       ],
       [
-       83.3115,
-       15.51
+       89.142,
+       21.8452
       ],
       [
-       83.4495,
-       15.843
+       89.5,
+       21.9
       ],
       [
-       83.588,
-       16.176
+       89.8437,
+       21.845
       ],
       [
-       83.7269,
-       16.5088
+       90.1871,
+       21.7892
       ],
       [
-       83.8662,
-       16.8416
+       90.5302,
+       21.7328
       ],
       [
-       84.0061,
-       17.1742
+       90.8731,
+       21.6757
       ],
       [
-       84.1465,
-       17.5068
+       91.2157,
+       21.6178
       ],
       [
-       84.2874,
-       17.8392
+       91.558,
+       21.5593
       ],
       [
-       84.4288,
-       18.1716
+       91.9,
+       21.5
       ],
       [
-       84.5708,
-       18.5039
+       92.1015,
+       21.2205
       ],
       [
-       84.7133,
-       18.836
+       92.3022,
+       20.9407
       ],
       [
-       84.8563,
-       19.1681
+       92.5022,
+       20.6607
       ],
       [
-       85.0,
-       19.5
+       92.7015,
+       20.3805
       ],
       [
-       85.3539,
-       19.4062
+       92.9,
+       20.1
       ],
       [
-       85.7074,
-       19.3118
+       93.0803,
+       19.8118
       ],
       [
-       86.0604,
-       19.2167
+       93.2599,
+       19.5234
       ],
       [
-       86.4131,
-       19.1209
+       93.4389,
+       19.2349
       ],
       [
-       86.7654,
-       19.0244
+       93.6172,
+       18.9461
       ],
       [
-       87.1172,
-       18.9273
+       93.795,
+       18.6572
       ],
       [
-       87.4686,
-       18.8295
+       93.9721,
+       18.3682
       ],
       [
-       87.8197,
-       18.7311
+       94.1486,
+       18.0789
       ],
       [
-       88.1703,
-       18.632
+       94.3246,
+       17.7895
       ],
       [
-       88.5205,
-       18.5322
-      ],
-      [
-       88.8703,
-       18.4318
-      ],
-      [
-       89.2196,
-       18.3308
-      ],
-      [
-       89.5686,
-       18.2291
-      ],
-      [
-       89.9172,
-       18.1268
-      ],
-      [
-       90.2653,
-       18.0239
-      ],
-      [
-       90.6131,
-       17.9203
-      ],
-      [
-       90.9604,
-       17.8162
-      ],
-      [
-       91.3074,
-       17.7114
-      ],
-      [
-       91.6539,
-       17.606
-      ],
-      [
-       92.0,
+       94.5,
        17.5
       ],
       [
-       92.2298,
-       17.2251
+       94.7845,
+       17.351
       ],
       [
-       92.4588,
-       16.9499
+       95.0685,
+       17.2016
       ],
       [
-       92.6872,
-       16.6744
+       95.352,
+       17.0518
       ],
       [
-       92.915,
-       16.3987
+       95.6351,
+       16.9016
       ],
       [
-       93.1421,
-       16.1228
+       95.9178,
+       16.751
       ],
       [
-       93.3685,
-       15.8466
+       96.2,
+       16.6
       ],
       [
-       93.5944,
-       15.5702
+       96.5503,
+       16.5509
       ],
       [
-       93.8196,
-       15.2936
+       96.9004,
+       16.5012
       ],
       [
-       94.0443,
-       15.0167
+       97.2503,
+       16.4509
       ],
       [
-       94.2683,
-       14.7396
+       97.6,
+       16.4
       ],
       [
-       94.4918,
-       14.4623
+       97.6865,
+       16.0715
       ],
       [
-       94.7148,
-       14.1848
+       97.7728,
+       15.743
       ],
       [
-       94.9372,
-       13.9071
+       97.8588,
+       15.4145
       ],
       [
-       95.159,
-       13.6292
+       97.9445,
+       15.0859
       ],
       [
-       95.3804,
-       13.351
+       98.0299,
+       14.7573
       ],
       [
-       95.6012,
-       13.0727
+       98.1151,
+       14.4287
       ],
       [
-       95.8215,
-       12.7942
+       98.2,
+       14.1
       ],
       [
-       96.0414,
-       12.5156
+       98.2338,
+       13.7584
       ],
       [
-       96.2607,
-       12.2367
+       98.2676,
+       13.4167
       ],
       [
-       96.4796,
-       11.9577
+       98.3012,
+       13.0751
       ],
       [
-       96.6981,
-       11.6785
+       98.3347,
+       12.7334
       ],
       [
-       96.9161,
-       11.3991
+       98.3682,
+       12.3917
       ],
       [
-       97.1337,
-       11.1196
+       98.4015,
+       12.0501
       ],
       [
-       97.3509,
-       10.8399
+       98.4348,
+       11.7084
       ],
       [
-       97.5676,
-       10.5601
+       98.468,
+       11.3667
       ],
       [
-       97.784,
-       10.2801
+       98.5011,
+       11.0251
       ],
       [
-       98.0,
+       98.5341,
+       10.6834
+      ],
+      [
+       98.5671,
+       10.3417
+      ],
+      [
+       98.6,
        10.0
       ],
       [
-       98.1385,
-       9.6823
+       98.5665,
+       9.6667
       ],
       [
-       98.2767,
-       9.3645
+       98.5331,
+       9.3333
       ],
       [
-       98.4147,
-       9.0466
+       98.4997,
+       9.0
       ],
       [
-       98.5524,
-       8.7287
+       98.4664,
+       8.6667
       ],
       [
-       98.6899,
-       8.4108
+       98.4332,
+       8.3333
       ],
       [
-       98.8272,
-       8.0928
+       98.4,
+       8.0
       ],
       [
-       98.9642,
-       7.7748
+       98.6122,
+       7.7115
       ],
       [
-       99.1011,
-       7.4567
+       98.824,
+       7.4229
       ],
       [
-       99.2377,
-       7.1386
+       99.0356,
+       7.1342
       ],
       [
-       99.3742,
-       6.8204
+       99.247,
+       6.8454
       ],
       [
-       99.5105,
-       6.5022
+       99.458,
+       6.5565
       ],
       [
-       99.6466,
-       6.184
+       99.6689,
+       6.2675
       ],
       [
-       99.7825,
-       5.8657
+       99.8795,
+       5.9784
       ],
       [
-       99.9183,
-       5.5474
+       100.0898,
+       5.6892
       ],
       [
-       100.0539,
-       5.2291
+       100.3,
+       5.4
       ],
       [
-       100.1894,
-       4.9107
+       100.4003,
+       5.0572
       ],
       [
-       100.3248,
-       4.5923
+       100.5005,
+       4.7144
       ],
       [
-       100.46,
-       4.2739
+       100.6005,
+       4.3715
       ],
       [
-       100.5952,
-       3.9554
+       100.7005,
+       4.0286
       ],
       [
-       100.7302,
-       3.637
+       100.8004,
+       3.6858
       ],
       [
-       100.8651,
-       3.3185
+       100.9002,
+       3.3429
       ],
       [
        101.0,
@@ -8162,56 +8224,60 @@
      "state": "peak",
      "area": [
       [
-       145.5755,
-       -38.2924
+       145.567,
+       -38.2962
       ],
       [
-       145.2597,
-       -38.4988
+       145.2496,
+       -38.5027
       ],
       [
-       144.9857,
-       -38.536
+       144.9754,
+       -38.5371
       ],
       [
-       114.5779,
-       -34.4096
+       114.5806,
+       -34.4117
       ],
       [
-       114.3523,
-       -34.036
+       114.3567,
+       -34.0416
       ],
       [
-       113.4205,
-       -22.0433
+       113.4218,
+       -21.9469
       ],
       [
-       113.5444,
-       -21.668
+       113.6431,
+       -21.5866
       ],
       [
-       129.7662,
-       -11.5115
+       134.197,
+       -3.5542
       ],
       [
-       141.9412,
-       -10.466
+       140.9758,
+       -1.9616
       ],
       [
-       142.2468,
-       -10.518
+       141.2608,
+       -2.0279
       ],
       [
-       142.4722,
-       -10.727
+       147.83,
+       -5.5718
       ],
       [
-       153.5869,
-       -26.8719
+       150.9545,
+       -10.1981
       ],
       [
-       153.5245,
-       -27.2674
+       151.0438,
+       -10.4349
+      ],
+      [
+       153.5942,
+       -27.1009
       ]
      ]
     }
@@ -8221,7 +8287,7 @@
    "id": "zagros",
    "title": "Inland: Zagros and the steppe",
    "time": "About 50,000 years ago",
-   "narrative": "From the Persian coast, one account has early Eurasians entering the interior by the Zagros Mountains about 50,000 years ago: one group settling the Indian Ocean coasts, another going north to the steppes of Central Asia. Mitochondrial haplogroup R and its descendants are tied to the westward spread. The sources do not map these paths, and the line shown simply follows valleys and passes that make geographic sense. Meanwhile Neanderthals still held the Middle East and Europe, and the newcomers were meeting them.",
+   "narrative": "One account has the Cro-Magnons, the first modern humans in Europe, entering Eurasia by the Zagros Mountains, near present-day Iran and eastern Turkey, about 50,000 years ago: one group rapidly settling coastal areas around the Indian Ocean, another going north to the steppes of Central Asia. Mitochondrial haplogroup R and its descendants are tied to the westward spread through Asia and Europe. Neanderthals were present in both the Middle East and Europe, and the newcomers interbred with them to a limited degree.",
    "positions": {
     "gwest": {
      "at": [
@@ -8841,7 +8907,7 @@
    "id": "europe",
    "title": "Into Europe",
    "time": "About 47,000 to 43,000 years ago",
-   "narrative": "Remains of modern humans from 45,000 to 47,000 years ago turn up in Germany, and finds of 43,000 to 45,000 years ago in Italy and Britain, though the datings are debated. Apidima Cave in Greece has a skull fragment dated near 210,000 years ago that some attribute to H. sapiens, which cannot be confidently confirmed. Interbreeding with Neanderthals happened mostly before 47,000 years ago, in the Middle East. After arrival the newcomers replaced Neanderthal populations fairly quickly, adapting to a steppe of big game.",
+   "narrative": "Modern human remains dated to 45,000 to 47,000 years ago have been found in Germany, and finds of 43,000 to 45,000 years ago in Italy and Britain, though another estimate holds modern human presence in Europe certain only after 40,000 years ago, possibly as early as 43,000. Apidima Cave in Greece has a skull fragment dated near 210,000 years ago that some attribute to H. sapiens, which cannot be confidently confirmed. Substantial interbreeding with Neanderthals seems to have ceased before 47,000 years ago, before modern humans entered Europe; it is thought to have taken place somewhere in Western Eurasia, possibly the Middle East. The newcomers' arrival from Central Asia and the Middle East is put down to a cultural adaptation to hunting the big game of the sub-glacial steppe. Accounts differ on the pace: one has them rapidly replacing the Neanderthals, another has the Neanderthals slowly displaced over the 15,000 to 20,000 years that Europe may have taken to colonise.",
    "positions": {
     "gwest": {
      "at": [
@@ -9666,8 +9732,8 @@
   {
    "id": "arctic",
    "title": "North to Arctic Russia, then ash",
-   "time": "About 40,000 to 38,000 years ago",
-   "narrative": "Humans, Neanderthal or Cro-Magnon, reached Arctic Russia by about 40,000 years ago. They hunted reindeer in winters of minus 20 to minus 30 degrees, using tailored fur clothing, bone-fuelled hearths and ice cellars dug in the permafrost. Then came a disaster: a supervolcano eruption in the Phlegraean Fields near Naples, dated to about 38,000 BCE, covered much of eastern Europe in ash. Recent work holds that it wiped out the last Neanderthals and also the first H. sapiens of Europe, and living Europeans descend only from later arrivals. This is one recent interpretation.",
+   "time": "About 40,000 years ago",
+   "narrative": "Humans, Neanderthal or Cro-Magnon, reached Arctic Russia by about 40,000 years ago. West of the Urals they hunted reindeer especially, in winters averaging minus 20 to minus 30 °C, using tailored fur clothing, bone-fuelled hearths and ice cellars dug in the permafrost. Then came a disaster: a supervolcano eruption in the Phlegraean Fields near Naples, dated to about 38,000 BCE, covered much of eastern Europe in ash. Recent work holds that it wiped out the last Neanderthals and also the first H. sapiens of Europe, and living Europeans descend only from later arrivals. This is one recent interpretation.",
    "positions": {
     "garctic": {
      "at": [
@@ -9709,10 +9775,10 @@
    },
    "camera": {
     "center": [
-     32.0,
-     52.0
+     36.0,
+     54.0
     ],
-    "zoom": 3.4
+    "zoom": 2.9
    },
    "features": {
     "routearctic": {
@@ -10074,7 +10140,7 @@
    "id": "eastasia",
    "title": "East Asia and the north",
    "time": "About 40,000 to 35,000 years ago",
-   "narrative": "Tianyuan Man, who lived near Beijing about 40,000 years ago, carried Neanderthal ancestry and is related to modern East Asians and Native Americans. Mitochondrial lineages A, B and G arose about 50,000 years ago, and by about 35,000 years ago their carriers had settled Siberia, Korea and Japan. A 2022 review proposes an East and Southeast Asian lineage that formed in mainland Southeast Asia around 50,000 years ago and spread north and south in several waves. The Altai Mountains, where Denisovans lived, sit on the northern path, while the Shangchen site in China has very old tools of debated authorship.",
+   "narrative": "Tianyuan Man, who lived near Beijing about 40,000 years ago, carried Neanderthal ancestry and is related to modern East Asians and Native Americans. Mitochondrial lineages A, B and G arose about 50,000 years ago, and by about 35,000 years ago their carriers had settled Siberia, Korea and Japan. A 2022 review by Melinda A. Yang places the origin of an East and Southeast Asian lineage, ancestral to modern East Asians, Southeast Asians, Polynesians and Siberians, in mainland Southeast Asia at about 50,000 BC, from where it spread north and south in several waves. The Altai Mountains, home to the Denisovans, sit on the northern path; Denisova Cave there is the only place where Denisovans, Neanderthals and modern humans are all known to have lived. Far older are the possible stone tools at the Shangchen site in China, tentatively dated to as much as 2.12 million years ago and claimed as the earliest evidence of hominins outside Africa.",
    "positions": {
     "geast": {
      "at": [
@@ -10115,12 +10181,36 @@
        39.8
       ],
       [
-       124.0,
-       38.5
+       121.5,
+       41.0
       ],
       [
-       128.0,
-       36.5
+       124.5,
+       40.2
+      ],
+      [
+       127.0,
+       37.5
+      ],
+      [
+       128.6,
+       35.9
+      ],
+      [
+       129.0,
+       35.2
+      ],
+      [
+       130.4,
+       33.6
+      ],
+      [
+       132.5,
+       34.4
+      ],
+      [
+       135.5,
+       34.7
       ],
       [
        136.0,
@@ -10161,16 +10251,16 @@
    },
    "camera": {
     "center": [
-     112.0,
-     42.0
+     114.0,
+     36.0
     ],
-    "zoom": 3.3
+    "zoom": 2.7
    },
    "entities": [
     {
      "name": "Altai region",
      "wikidata": "Q5955",
-     "role": "Denisovan homeland, northern path"
+     "role": "home to Denisovans, northern path"
     },
     {
      "name": "Shangchen",
@@ -10649,192 +10739,244 @@
        39.8
       ],
       [
-       116.4518,
-       39.7423
+       116.416,
+       39.9015
       ],
       [
-       116.9028,
-       39.6829
+       116.8332,
+       40.0014
       ],
       [
-       117.3531,
-       39.6217
+       117.2516,
+       40.0999
       ],
       [
-       117.8025,
-       39.5588
+       117.6712,
+       40.1969
       ],
       [
-       118.2512,
-       39.4941
+       118.092,
+       40.2923
       ],
       [
-       118.6989,
-       39.4278
+       118.514,
+       40.3862
       ],
       [
-       119.1458,
-       39.3597
+       118.9372,
+       40.4786
       ],
       [
-       119.5919,
-       39.2899
+       119.3615,
+       40.5694
       ],
       [
-       120.037,
-       39.2184
+       119.787,
+       40.6587
       ],
       [
-       120.4812,
-       39.1453
+       120.2136,
+       40.7464
       ],
       [
-       120.9245,
-       39.0704
+       120.6413,
+       40.8325
       ],
       [
-       121.3668,
-       38.9939
+       121.0701,
+       40.917
       ],
       [
-       121.8082,
-       38.9157
+       121.5,
+       41.0
       ],
       [
-       122.2486,
-       38.8358
+       121.9329,
+       40.8905
       ],
       [
-       122.688,
-       38.7543
+       122.3644,
+       40.7794
       ],
       [
-       123.1263,
-       38.6712
+       122.7945,
+       40.6667
       ],
       [
-       123.5637,
+       123.2231,
+       40.5524
+      ],
+      [
+       123.6502,
+       40.4365
+      ],
+      [
+       124.0758,
+       40.319
+      ],
+      [
+       124.5,
+       40.2
+      ],
+      [
+       124.7587,
+       39.9325
+      ],
+      [
+       125.0154,
+       39.6643
+      ],
+      [
+       125.2701,
+       39.3957
+      ],
+      [
+       125.5229,
+       39.1264
+      ],
+      [
+       125.7737,
+       38.8567
+      ],
+      [
+       126.0227,
        38.5864
       ],
       [
-       124.0,
-       38.5
+       126.2697,
+       38.3155
       ],
       [
-       124.3726,
-       38.3239
+       126.515,
+       38.0442
       ],
       [
-       124.7433,
-       38.1465
+       126.7584,
+       37.7723
       ],
       [
-       125.1123,
-       37.9681
+       127.0,
+       37.5
       ],
       [
-       125.4794,
-       37.7884
+       127.2713,
+       37.2348
       ],
       [
-       125.8448,
-       37.6077
+       127.5408,
+       36.9691
       ],
       [
-       126.2084,
-       37.4258
+       127.8083,
+       36.7027
       ],
       [
-       126.5702,
-       37.2428
+       128.074,
+       36.4357
       ],
       [
-       126.9303,
-       37.0587
+       128.3379,
+       36.1681
       ],
       [
-       127.2886,
-       36.8735
+       128.6,
+       35.9
       ],
       [
-       127.6452,
-       36.6873
+       128.7341,
+       35.6668
       ],
       [
-       128.0,
-       36.5
+       128.8674,
+       35.4335
       ],
       [
-       128.4258,
-       36.4607
+       129.0,
+       35.2
       ],
       [
-       128.8511,
-       36.42
+       129.2371,
+       34.9345
       ],
       [
-       129.2759,
-       36.3777
+       129.4726,
+       34.6684
       ],
       [
-       129.7003,
-       36.3339
+       129.7067,
+       34.402
       ],
       [
-       130.1242,
-       36.2886
+       129.9393,
+       34.1351
       ],
       [
-       130.5476,
-       36.2419
+       130.1703,
+       33.8678
       ],
       [
-       130.9705,
-       36.1936
+       130.4,
+       33.6
       ],
       [
-       131.3929,
-       36.1439
+       130.7473,
+       33.7358
       ],
       [
-       131.8147,
-       36.0926
+       131.0956,
+       33.8706
       ],
       [
-       132.236,
-       36.0399
+       131.4451,
+       34.0045
       ],
       [
-       132.6567,
-       35.9858
+       131.7956,
+       34.1373
       ],
       [
-       133.0768,
-       35.9301
+       132.1473,
+       34.2692
       ],
       [
-       133.4963,
-       35.873
+       132.5,
+       34.4
       ],
       [
-       133.9152,
-       35.8145
+       132.9272,
+       34.4473
       ],
       [
-       134.3334,
-       35.7544
+       133.3549,
+       34.4932
       ],
       [
-       134.7511,
-       35.693
+       133.7831,
+       34.5376
       ],
       [
-       135.168,
-       35.6301
+       134.2117,
+       34.5804
       ],
       [
-       135.5844,
-       35.5658
+       134.6407,
+       34.6218
+      ],
+      [
+       135.0701,
+       34.6616
+      ],
+      [
+       135.5,
+       34.7
+      ],
+      [
+       135.6656,
+       34.9669
+      ],
+      [
+       135.8322,
+       35.2336
       ],
       [
        136.0,
@@ -11524,7 +11666,7 @@
    "id": "beringia",
    "title": "Towards the Bering land bridge",
    "time": "About 20,000 to 15,000 years ago",
-   "narrative": "Ice sheets peaked about 20,000 years ago and humans retreated south, then spread north again as the cold eased. Paleo-Indians are traced to Central Asian ancestors who crossed the land bridge of Beringia between eastern Siberia and Alaska. The route here follows the Siberian side only, ending on the Anadyr lowlands at the edge of the map. The conventional estimate for entry into North America is 15,000 to 20,000 years ago, either by an ice-free corridor between the two great ice sheets or by boat along the Pacific coast; the dates and paths are under active research.",
+   "narrative": "Ice sheets peaked about 20,000 years ago and humans retreated south, then spread north again as the cold eased. Paleo-Indians are traced to Central Asian ancestors who crossed the land bridge of Beringia between eastern Siberia and Alaska. The conventional estimate for entry into North America is 15,000 to 20,000 years ago, either along ice-free corridors between the Laurentide and Cordilleran ice sheets or down the Pacific coast, on foot or in boats; the dates and routes are still under research and discussion.",
    "positions": {
     "gnorth": {
      "at": [
@@ -11575,12 +11717,12 @@
     {
      "name": "peopling of the Americas",
      "wikidata": "Q13925462",
-     "role": "next chapter"
+     "role": "entry into the Americas"
     },
     {
      "name": "Paleo-Indians",
      "wikidata": "Q888099",
-     "role": "ancestors"
+     "role": "first peoples of the Americas"
     }
    ],
    "features": {
@@ -12566,13 +12708,13 @@
   },
   {
    "id": "world",
-   "title": "The Siberian edge of the known world",
+   "title": "By the end of the Ice Age",
    "time": "By about 12,000 years ago",
-   "narrative": "By the end of the last Ice Age people had spread across Africa, Eurasia and Sahul, and the sources hold that their descendants were living throughout the Americas by about 12,000 years ago. The map ends where the Siberian record ends. Later movements, such as Austronesian seafarers into the Pacific and farming spreads, belong to other stories. The picture painted here depends on rare bones, stone tools and ancient DNA, and each new find, from Apidima to Shangchen, has pushed or questioned the dates.",
+   "narrative": "By the end of the last Ice Age people had spread across Africa, Eurasia and Sahul, and they occupied both North and South America no later than 14,000 years ago, possibly before 20,000. Later movements followed in the Holocene, taken to begin 12,000 years ago, among them early farmers from the Near East into Europe, the Paleo-Eskimo expansion into Arctic Canada and Greenland, and the Austronesian expansion across the Pacific. The picture rests on bones, stone tools and ancient DNA, and finds such as the Misliya jaw and the disputed Apidima skull have pushed back the dates of the earliest known H. sapiens outside Africa.",
    "date": {
-    "year": -15000,
+    "year": -12000,
     "end": {
-     "year": -12000
+     "year": -10000
     }
    },
    "camera": {
@@ -12586,7 +12728,7 @@
     {
      "name": "peopling of the Americas",
      "wikidata": "Q13925462",
-     "role": "continues here"
+     "role": "the Americas"
     }
    ]
   }

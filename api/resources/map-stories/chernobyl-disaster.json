@@ -27,9 +27,9 @@
   ],
   "zoom": 4.6
  },
- "intro": "On 26 April 1986 reactor 4 of the Chernobyl power plant, next to Pripyat in the Ukrainian SSR, exploded during a badly planned safety test. A reactor-design flaw let power surge out of control, and a fire in the graphite core burned for days, throwing radioactive material over the Soviet Union and Europe. This story follows the night of the explosion, the firefighters, the evacuation of Pripyat, the cloud that set off alarms in Sweden before Moscow admitted anything, the sealing of the reactor, the resettlement of hundreds of thousands, and the closing of the plant in 2000. Plume and zone outlines are reconstructions.",
- "outcome": "Reactor 4 was sealed in a short-lived shelter, a 30 km zone was closed for good, and about 350,000 people were resettled by 2000.",
- "uncertainty": "The plume regions, the Pripyat evacuation road, the 10 km and 30 km zone outlines and the hotspot belt are conjectural reconstructions; the sources name countries and the Forsmark alarm but trace no exact paths or borders. Events within the night of 26 April are given to the sources' precision. The full sequence of the second explosion is not reconstructable. Death toll estimates differ widely: 30 undisputed direct deaths, up to 4,000 projected by the Chernobyl Forum, far more in other studies.",
+ "intro": "On 26 April 1986 reactor 4 of the Chernobyl power plant, next to Pripyat in the Ukrainian SSR, exploded during a safety test. A reactor-design flaw let power surge out of control, and a fire in the graphite core burned for days, throwing radioactive material over the Soviet Union and Europe. This story follows the night of the explosion, the firefighters, the evacuation of Pripyat, the cloud that set off alarms in Sweden before Moscow admitted anything, the sealing of the reactor, the resettlement of hundreds of thousands, and the closing of the plant in 2000. Plume and zone outlines are reconstructions.",
+ "outcome": "Reactor 4 was sealed in a shelter meant to last only thirty years, an exclusion zone has remained round the plant ever since, and about 350,000 people had been permanently resettled by 2000.",
+ "uncertainty": "The plume regions, the Pripyat evacuation road, the 10 km and 30 km zone outlines and the hotspot belt are conjectural reconstructions, not traced paths or surveyed borders. The precise sequence that destroyed the reactor cannot be reconstructed, and the second, larger explosion is variously explained as burning hydrogen, a thermal explosion (Konstantin Checherov, 1998) or a brief nuclear fizzle (Sergei Pakhomov and Yuri Dubasov, 2009); De Geer, Persson and Rodhe (2017) judged a fizzle the more probable cause of the first explosion. Accounts of the first evacuation differ: a 10 km zone set up 36 hours after the accident with about 49,000 people evacuated at first, or 53,000 people evacuated to the Kyiv region by 15:00 on 27 April, with talks on clearing the 10 km zone only the next day. The sarcophagus is said to have been built from June to late November 1986, and also to have been completed in December 1986. The only undisputed direct deaths are two engineers killed by the explosions and 28 workers and responders who died of acute radiation syndrome within three months. Long-term estimates range from up to 4,000 deaths in Ukraine, Belarus and Russia, the United Nations figure, to 16,000 across Europe; the Chernobyl Forum (2005) projects up to 4,000 among the roughly 600,000 people most exposed, other assessments a few thousand to tens of thousands of cancer deaths, and a few widely disputed studies hundreds of thousands.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -180,12 +180,8 @@
      51.05
     ],
     [
-     30.4,
-     50.75
-    ],
-    [
-     30.52,
-     50.55
+     30.3,
+     50.85
     ]
    ],
    "active": false,
@@ -332,52 +328,68 @@
    "label": "10 km zone",
    "area": [
     [
-     30.1195,
-     51.2959
+     30.1048,
+     51.3
     ],
     [
-     30.0992,
-     51.2906
+     30.044,
+     51.3065
     ],
     [
-     30.0788,
-     51.2959
+     29.9973,
+     51.3259
     ],
     [
-     29.9491,
-     51.3768
+     29.966,
+     51.3551
     ],
     [
-     29.9406,
+     29.955,
      51.3895
     ],
     [
-     29.949,
-     51.4023
+     29.966,
+     51.424
     ],
     [
-     30.0787,
-     51.4832
+     29.9972,
+     51.4531
+    ],
+    [
+     30.044,
+     51.4726
     ],
     [
      30.0992,
-     51.4885
+     51.4795
     ],
     [
-     30.1196,
-     51.4832
+     30.1543,
+     51.4726
     ],
     [
-     30.2493,
-     51.4023
+     30.2011,
+     51.4531
     ],
     [
-     30.2577,
+     30.2323,
+     51.424
+    ],
+    [
+     30.2433,
      51.3895
     ],
     [
-     30.2492,
-     51.3768
+     30.2323,
+     51.3551
+    ],
+    [
+     30.201,
+     51.3259
+    ],
+    [
+     30.1543,
+     51.3065
     ]
    ],
    "active": false,
@@ -391,52 +403,68 @@
    "label": "30 km exclusion zone (approximate)",
    "area": [
     [
-     30.1194,
-     51.125
+     30.1047,
+     51.1201
     ],
     [
-     30.0992,
-     51.1198
+     29.9338,
+     51.1403
     ],
     [
-     30.0789,
-     51.125
+     29.7936,
+     51.1987
     ],
     [
-     29.6753,
-     51.3768
+     29.6998,
+     51.2863
     ],
     [
      29.6668,
      51.3895
     ],
     [
-     29.6752,
-     51.4022
+     29.6996,
+     51.4928
     ],
     [
-     30.0787,
-     51.6541
+     29.7933,
+     51.5803
+    ],
+    [
+     29.9336,
+     51.6388
     ],
     [
      30.0992,
      51.6593
     ],
     [
-     30.1196,
-     51.6541
+     30.2647,
+     51.6388
     ],
     [
-     30.5231,
-     51.4022
+     30.405,
+     51.5803
+    ],
+    [
+     30.4987,
+     51.4928
     ],
     [
      30.5315,
      51.3895
     ],
     [
-     30.523,
-     51.3768
+     30.4985,
+     51.2863
+    ],
+    [
+     30.4047,
+     51.1987
+    ],
+    [
+     30.2645,
+     51.1403
     ]
    ],
    "active": false,
@@ -570,7 +598,7 @@
    "id": "explosion",
    "title": "The reactor explodes",
    "time": "26 April 1986, 01:23",
-   "narrative": "The reactor had been brought down to an unstable, low power. When the test ran and the operators pressed the emergency shutdown, a design flaw sent power up instead, to around ten times the normal level on the last reading. Steam explosions tore off the upper shield and ripped through the roof of the building. Burning graphite and fuel were thrown across the site. Two engineers died at once. Instruments could not read the true radiation, and the shift chief assumed the core was still intact.",
+   "narrative": "The reactor had been brought down to an unstable, low power. When the test ran and the operators pressed the emergency shutdown, a design flaw sent power up instead, to around ten times the normal level on the last reading. Steam explosions tore off the upper shield and ripped through the roof of the building. Burning graphite and fuel were thrown across the site. The explosions killed two engineers. Instruments could not read the true radiation, and the shift chief assumed the core was still intact.",
    "notes": [
     {
      "at": [
@@ -616,7 +644,7 @@
    "id": "fire",
    "title": "Firefighters on the roof",
    "time": "26 April 1986, night",
-   "narrative": "Ejected debris started at least five fires on the roof of reactor 3, which was still running. The plant's own fire brigade under Lieutenant Volodymyr Pravyk arrived within minutes and had the roof fires out by about 05:00. The men were not told how radioactive the smoke and graphite were, and many received huge doses; Pravyk died two weeks later. The fire inside reactor 4 itself went on burning until 10 May. By evening two people were dead and 52 hospitalised.",
+   "narrative": "Ejected debris started at least five fires on the roof of reactor 3, which was still running. The plant's own fire brigade under Lieutenant Volodymyr Pravyk arrived shortly after, and the roof fires were out by 05:00. The men were not told how radioactive the smoke and debris were, though one fireman, Anatoli Zakharov, later said they knew; many received high doses, and Pravyk died of radiation sickness two weeks later. The fire inside reactor 4 itself went on burning until 10 May. By evening two people were dead and 52 hospitalised.",
    "positions": {
     "crew": {
      "at": [
@@ -686,15 +714,15 @@
    "id": "evacuation",
    "title": "Pripyat is emptied",
    "time": "27 April 1986",
-   "narrative": "Pripyat was not alerted overnight, and Moscow, which ran the plant, told Kyiv little. A government commission led by Boris Shcherbina, with the scientist Valery Legasov, flew in on the evening of the 26th, saw the damage and early in the 27th ordered the town evacuated. Buses came from 14:00 and by 15:00 some 53,000 people had left for the Kyiv region. Residents were told to take documents and food and that they would be away about three days; they never returned to live there.",
+   "narrative": "Pripyat was not alerted overnight, and since the plant was run from Moscow, the Ukrainian government in Kyiv got no prompt word of the accident. While a state commission under Boris Shcherbina was expected, a commission headed by the scientist Valery Legasov, with Evgeny Velikhov among its members, reached the plant on the evening of the 26th, saw the damage and early on the 27th ordered the town evacuated. Buses came from 14:00 and by 15:00 some 53,000 people had left for the Kyiv region. Residents were told to take documents and food and that they would be away about three days; they never returned to live there.",
    "positions": {
     "crew": {
      "state": "hidden"
     },
     "evacuees": {
      "at": [
-      30.52,
-      50.55
+      30.3,
+      50.85
      ]
     }
    },
@@ -712,12 +740,8 @@
        51.05
       ],
       [
-       30.4,
-       50.75
-      ],
-      [
-       30.52,
-       50.55
+       30.3,
+       50.85
       ]
      ],
      "conjectural": true
@@ -726,8 +750,8 @@
    "notes": [
     {
      "at": [
-      27.894686,
-      51.765838
+      29.770827,
+      51.05
      ],
      "text": "53,000 leave by 15:00",
      "kind": "event"
@@ -766,7 +790,12 @@
     {
      "name": "Kyiv",
      "wikidata": "Q1899",
-     "role": "reception area"
+     "role": "seat of the Ukrainian government"
+    },
+    {
+     "name": "Evgeny Velikhov",
+     "wikidata": "Q4106859",
+     "role": "commission member"
     }
    ],
    "features": {
@@ -792,12 +821,8 @@
        51.05
       ],
       [
-       30.4,
-       50.75
-      ],
-      [
-       30.52,
-       50.55
+       30.3,
+       50.85
       ]
      ]
     }
@@ -807,7 +832,7 @@
    "id": "sweden",
    "title": "Alarms in Sweden",
    "time": "28 April 1986",
-   "narrative": "Soviet authorities said nothing, but on the morning of the 28th radiation set off alarms at the Forsmark power plant in Sweden, more than 1,000 km away. Staff first suspected their own reactor; the Swedish radiation authority then judged that the source lay elsewhere. Sweden asked Moscow whether there had been an accident and was denied, until it hinted it would alert the International Atomic Energy Agency. The wind had carried the cloud north-west over Belarus and the Baltic within two days.",
+   "narrative": "Soviet authorities said nothing, but on the morning of the 28th radiation set off alarms at the Forsmark power plant in Sweden, more than 1,000 km away. Workers reported it to the Swedish Radiation Safety Authority, which judged that the radiation came from elsewhere. Sweden asked Moscow whether there had been an accident and was denied, until it hinted it would alert the International Atomic Energy Agency. Wind dispersed the fallout over Belarus as well as much of Europe.",
    "notes": [
     {
      "at": [
@@ -980,7 +1005,7 @@
    "id": "announcement",
    "title": "Moscow admits an accident",
    "time": "28–30 April 1986",
-   "narrative": "At 21:02 on 28 April the Soviet evening news read a twenty-second statement: an accident had occurred at Chernobyl, one reactor was damaged, a commission was at work. It was the first time the Soviet Union had publicly acknowledged a nuclear accident. Evacuation had been under way for a day and a half. Moscow still said the May Day parade in Kyiv need not be postponed; on 30 April the Politburo only shortened the celebration to under two hours, while scientists reported normal background in Kyiv.",
+   "narrative": "At 21:02 on 28 April the Soviet evening news read a twenty-second statement: an accident had occurred at Chernobyl, one reactor was damaged, a commission was at work. It was the first time the Soviet Union had publicly acknowledged a nuclear accident. Evacuation had been under way for a day and a half. Moscow still said the May Day celebrations in Kyiv need not be postponed; on 30 April the Politburo only shortened the celebration to under two hours, while scientists reported normal background in Kyiv.",
    "date": {
     "year": 1986,
     "month": 4,
@@ -1091,7 +1116,7 @@
    "id": "plume",
    "title": "Fallout over Europe",
    "time": "late April – May 1986",
-   "narrative": "The release is put at several hundred times that of the Hiroshima and Nagasaki bombs together. Wind and rain scattered it unevenly over Ukraine, Belarus, western Russia and much of Europe, leaving some 100,000 square kilometres contaminated, mostly in those three countries. The forest just downwind of the plant, the Red Forest, was killed outright. The shaded plume here is a broad reconstruction: the sources trace no exact path, and real deposition was patchy, with isolated hotspots.",
+   "narrative": "The release is estimated at about 400 times the radioactive material of the Hiroshima and Nagasaki bombings combined. Wind dispersed it over Ukraine, Belarus, Russia and much of Europe, contaminating roughly 100,000 square kilometres of land, mostly in those three countries. The forest immediately downwind of the plant, since known as the Red Forest, was killed outright by acute radiation.",
    "date": {
     "year": 1986,
     "month": 4,
@@ -1119,13 +1144,13 @@
     {
      "name": "Byelorussian SSR",
      "wikidata": "Q2895",
-     "role": "worst-hit republic",
+     "role": "heavily contaminated republic",
      "show": true
     },
     {
-     "name": "Ukraine",
-     "wikidata": "Q212",
-     "role": "site of the plant"
+     "name": "Ukrainian SSR",
+     "wikidata": "Q133356",
+     "role": "republic of the plant"
     }
    ],
    "features": {
@@ -1202,7 +1227,7 @@
    "id": "zone",
    "title": "Helicopters, sand and a 30 km zone",
    "time": "May 1986",
-   "narrative": "The evacuation area was widened ten days after the accident, first to a 10 km ring and then to 30 km, and a zone has remained closed ever since. Around 600 pilots flew thousands of sorties dropping more than 5,000 tonnes of sand, lead, clay and boron on the burning core, though later checks found hardly any of it reached the fuel. The fire inside was finally out on 10 May. Molten fuel dripped into the flooded bubbler pools beneath, which spared the site a feared second explosion.",
+   "narrative": "Talks on clearing a 10 km zone began the day after the Pripyat evacuation, and ten days after the accident the evacuation area was widened to 30 km; an exclusion zone has remained ever since. Around 600 pilots flew thousands of sorties dropping more than 5,000 tonnes of sand, lead, clay and boron on the burning reactor, though it was later found that virtually none of it reached the core. The fire inside burned until 10 May. Molten fuel pooling beneath the reactor raised fears that, on reaching the water of the bubbler pools below, it would spread more contamination or even cause another explosion; instead it dripped harmlessly into the flooded pools before they could be drained.",
    "positions": {
     "evacuees": {
      "state": "hidden"
@@ -1275,52 +1300,68 @@
      "state": "disrupted",
      "area": [
       [
-       30.1194,
-       51.125
+       30.1047,
+       51.1201
       ],
       [
-       30.0992,
-       51.1198
+       29.9338,
+       51.1403
       ],
       [
-       30.0789,
-       51.125
+       29.7936,
+       51.1987
       ],
       [
-       29.6753,
-       51.3768
+       29.6998,
+       51.2863
       ],
       [
        29.6668,
        51.3895
       ],
       [
-       29.6752,
-       51.4022
+       29.6996,
+       51.4928
       ],
       [
-       30.0787,
-       51.6541
+       29.7933,
+       51.5803
+      ],
+      [
+       29.9336,
+       51.6388
       ],
       [
        30.0992,
        51.6593
       ],
       [
-       30.1196,
-       51.6541
+       30.2647,
+       51.6388
       ],
       [
-       30.5231,
-       51.4022
+       30.405,
+       51.5803
+      ],
+      [
+       30.4987,
+       51.4928
       ],
       [
        30.5315,
        51.3895
       ],
       [
-       30.523,
-       51.3768
+       30.4985,
+       51.2863
+      ],
+      [
+       30.4047,
+       51.1987
+      ],
+      [
+       30.2645,
+       51.1403
       ]
      ]
     },
@@ -1329,52 +1370,68 @@
      "state": "disrupted",
      "area": [
       [
-       30.1195,
-       51.2959
+       30.1048,
+       51.3
       ],
       [
-       30.0992,
-       51.2906
+       30.044,
+       51.3065
       ],
       [
-       30.0788,
-       51.2959
+       29.9973,
+       51.3259
       ],
       [
-       29.9491,
-       51.3768
+       29.966,
+       51.3551
       ],
       [
-       29.9406,
+       29.955,
        51.3895
       ],
       [
-       29.949,
-       51.4023
+       29.966,
+       51.424
       ],
       [
-       30.0787,
-       51.4832
+       29.9972,
+       51.4531
+      ],
+      [
+       30.044,
+       51.4726
       ],
       [
        30.0992,
-       51.4885
+       51.4795
       ],
       [
-       30.1196,
-       51.4832
+       30.1543,
+       51.4726
       ],
       [
-       30.2493,
-       51.4023
+       30.2011,
+       51.4531
       ],
       [
-       30.2577,
+       30.2323,
+       51.424
+      ],
+      [
+       30.2433,
        51.3895
       ],
       [
-       30.2492,
-       51.3768
+       30.2323,
+       51.3551
+      ],
+      [
+       30.201,
+       51.3259
+      ],
+      [
+       30.1543,
+       51.3065
       ]
      ]
     },
@@ -1387,7 +1444,7 @@
    "id": "liquidators",
    "title": "Liquidators and the sarcophagus",
    "time": "June–November 1986",
-   "narrative": "More than half a million people worked on the response, many of them conscripted liquidators who got a clean-up medal and often little protection. Land was scraped and sprayed with a sticky fluid to trap dust, and contaminated vehicles were buried or left standing in fields. Design of a concrete and steel shelter began on 20 May, and construction ran from June to late November, with crane drivers in lead-lined cabs. Unit 3 kept working beside it. The shelter was meant to last thirty years.",
+   "narrative": "More than 500,000 people took part in the response; the clean-up workers, known as liquidators, got a special medal and worked under poor conditions, uninformed and with little protection. Helicopters sprayed contaminated land with a sticky fluid to trap dust, and contaminated vehicles were buried in trenches or left standing in a field. Design of a concrete and steel shelter began on 20 May, and construction ran from June to late November, with crane drivers in lead-lined cabs and a thick shielding wall to protect the workers in reactor 3 next door. The shelter was meant to last only thirty years.",
    "positions": {
     "helicopters": {
      "state": "hidden"
@@ -1442,11 +1499,6 @@
      "name": "Chernobyl Nuclear Power Plant",
      "wikidata": "Q215419",
      "role": "entombed in the sarcophagus"
-    },
-    {
-     "name": "Evgeny Velikhov",
-     "wikidata": "Q4106859",
-     "role": "commission scientist"
     }
    ],
    "features": {
@@ -1459,7 +1511,7 @@
    "id": "resettle",
    "title": "Hotspots and resettlement",
    "time": "1986–1990",
-   "narrative": "Surveys over the following year found isolated fallout hotspots far outside the 30 km zone, mostly in Belarus, Ukraine and Russia, and brought long-term evacuees to 135,000. From 1986 to 2000 the number of people permanently resettled from the worst-contaminated areas almost tripled, to about 350,000. Within fifteen months three quarters of the cleaned land was back under cultivation, although only a third of the emptied villages were resettled. The ruling in Moscow was weakened by the cost and the secrecy; the article links the strain to the Union's end.",
+   "narrative": "Surveys over the following year found isolated fallout hotspots outside the zone, which eventually brought the long-term evacuees to 135,000 in all. From 1986 to 2000 the number of people permanently resettled from the worst-contaminated areas almost tripled, to about 350,000. Within fifteen months three quarters of the land was under cultivation, although only a third of the evacuated villages were resettled. The cost of the disaster added to the economic strain that hastened the dissolution of the Soviet Union, and the government's cover-up became a catalyst for glasnost.",
    "positions": {
     "liquidators": {
      "state": "hidden"
@@ -1477,8 +1529,8 @@
      "type": "migrate",
      "path": [
       [
-       30.52,
-       50.55
+       30.3,
+       50.85
       ],
       [
        30.55,
@@ -1521,8 +1573,8 @@
      "show": true
     },
     {
-     "name": "Ukraine",
-     "wikidata": "Q212",
+     "name": "Ukrainian SSR",
+     "wikidata": "Q133356",
      "role": "contaminated and resettled"
     }
    ],
@@ -1601,7 +1653,7 @@
    "id": "legacy",
    "title": "Shelter fund and closure",
    "time": "1997–2000",
-   "narrative": "In 1997 an international Chernobyl Shelter Fund was founded to design and pay for a more durable cover for the unstable sarcophagus, which had never been built for long. Slavutych, a new town on the Dnieper marshes with a direct rail link to the plant, took over from Pripyat as home for the staff. Chernobyl's last working reactor was shut on 15 December 2000. Effects on the wider population remain contested: the 2005 Chernobyl Forum projects up to 4,000 eventual deaths, while other studies give far larger figures.",
+   "narrative": "In 1997 the international Chernobyl Shelter Fund was founded at the G8 summit in Denver to design and build a more permanent cover for the unstable sarcophagus, which had never been meant to last long. Slavutych, a new town across the Dnieper marshes with a direct rail link to the plant, took over from Pripyat as home for the staff. Chernobyl's last working reactor was shut on 15 December 2000. Effects on the wider population remain contested: the Chernobyl Forum in 2005 projected up to 4,000 eventual deaths among the roughly 600,000 people most exposed, while other assessments range from a few thousand to tens of thousands of cancer deaths.",
    "date": {
     "year": 1997,
     "month": 1,
@@ -1618,11 +1670,6 @@
     "zoom": 8.4
    },
    "entities": [
-    {
-     "name": "Ukrainian SSR",
-     "wikidata": "Q133356",
-     "role": "state of the closed plant"
-    },
     {
      "name": "Ukraine",
      "wikidata": "Q212",

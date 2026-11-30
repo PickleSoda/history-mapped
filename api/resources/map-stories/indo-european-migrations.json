@@ -24,9 +24,9 @@
   ],
   "zoom": 2.8
  },
- "intro": "How the Indo-European languages came to be spoken from the Atlantic to the Indian subcontinent is explained, in the steppe or Kurgan reading, by movements out of the Pontic-Caspian steppe between about 4000 and 1000 BCE. This story follows that reading: the Yamnaya horizon, eastward groups to the Altai, westward streams up the Danube and into Corded Ware and Bell Beaker Europe, a Greek branch, Anatolian speakers, then Sintashta, Andronovo and the southward and westward Indo-Iranian movements. It rests on linguistics, archaeology and ancient DNA, not on texts. Every route and every shaded area is a reconstruction and the dates are as rounded as the sources give them.",
+ "intro": "How the Indo-European languages came to be spoken from the Atlantic to the Indian subcontinent is explained, in the steppe or Kurgan reading, by movements out of the Pontic-Caspian steppe between about 4000 and 1000 BCE. This story follows that reading: the Yamnaya horizon, eastward groups to the Altai, westward streams up the Danube and into Corded Ware and Bell Beaker Europe, a Greek branch, Anatolian speakers, then Sintashta, Andronovo and the southward and westward Indo-Iranian movements. It rests on linguistics, archaeology and ancient DNA, not on texts. Every route and every shaded area is a reconstruction and the dates are approximate.",
  "outcome": "By 1000 BCE Indo-European languages were spoken from Atlantic Europe to the Punjab, though how far this came through migration, elite recruitment or older networks is still debated.",
- "uncertainty": "All routes are conjectural: the Anatolian route, the Afanasievo line east (and its last stretch towards the Tarim, where 2021 work contradicts the old Tocharian-mummy link), the Danube and Carpathian line against Anthony's older Dniester route, the Proto-Greek line, the Bell Beaker lines, the Indo-Aryan path via Bactria and the passage to Mitanni. Every shaded area is a hull around named places, not a surveyed extent. Sintashta has no coordinate and is placed in the southern Urals by estimate. Sources disagree whether Corded Ware was a migration (Anthony, Cunliffe) or a local network (Furholt). The Anatolian and Armenian hypotheses are shown only as rivals.",
+ "uncertainty": "All routes are conjectural: the Anatolian route, the Afanasievo line east (a 2021 study found the Tarim mummies unrelated to the Afanasievo people), the Danube and Carpathian line against Anthony's older Dniester route, the Proto-Greek line, the Bell Beaker lines, the Indo-Aryan path via Bactria and the passage to Mitanni. Every shaded area is a hull around named places, not a surveyed extent. Sintashta is placed in the southern Urals by estimate. The village of Andronovo lies in the Uzhursky District of Krasnoyarsk Krai in one account, at 55°53′N 55°42′E in another; the first is followed. Scholars disagree whether Corded Ware was a migration (Anthony, Cunliffe) or a local network (Furholt). The Anatolian and Armenian hypotheses are shown only as rivals. Anthony puts the Yamnaya origin in the Don-Volga area about 3400 BCE; archaeological and genetic data place the core Yamnaya culture (3750–3350 BCE) in the lower Dnieper–Don steppe. Anthony's accounts start the Afanasievo founders from the Repin culture on the Don, or as Repin-type migrants probably from the middle Volga-Ural region, about 3700–3300 BCE. Narasimhan et al. (2018) put the Andronovo expansion towards the Bactria-Margiana complex through the Inner Asia Mountain Corridor. Dates vary: Sintashta about 2100–1800 or 2200–1900 BCE; Andronovo about 1800–900, 1800–800, 2000–1450 or 2000–1150 BCE; Mitanni about 1500–1300 or 1550–1260 BCE; Bell Beaker from about 2900 BCE, or arising as early as 2800 BCE.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -141,16 +141,17 @@
   {
    "id": "andronovo",
    "kind": "site",
-   "label": "Andronovo",
+   "label": "Andronovo (approx.)",
    "at": [
-    55.7,
-    55.883
+    89.82,
+    55.32
    ],
    "entity": {
     "name": "Andronovo culture",
     "wikidata": "Q459376"
    },
-   "active": false
+   "active": false,
+   "conjectural": true
   },
   {
    "id": "bmac",
@@ -297,52 +298,52 @@
    "label": "Corded Ware zone",
    "area": [
     [
-     20.9153,
-     50.576
+     20.8943,
+     50.5918
     ],
     [
-     21.1951,
-     50.1405
+     21.1925,
+     50.1563
     ],
     [
-     21.0485,
-     49.6797
+     21.0566,
+     49.6895
     ],
     [
-     20.5349,
-     49.348
+     20.5435,
+     49.3511
     ],
     [
-     19.8278,
-     49.2544
+     19.8303,
+     49.2543
     ],
     [
-     13.0189,
-     50.3817
+     13.484,
+     50.2571
     ],
     [
-     12.5453,
-     50.7545
+     12.8555,
+     50.4652
     ],
     [
-     8.8833,
-     55.8165
+     8.2262,
+     55.8171
     ],
     [
-     8.7495,
-     56.1202
+     8.0511,
+     56.2778
     ],
     [
-     8.953,
-     56.5716
+     8.3692,
+     56.7145
     ],
     [
-     9.8524,
-     56.9362
+     9.3707,
+     57.006
     ],
     [
-     10.962,
-     56.8407
+     10.4524,
+     56.8144
     ]
    ],
    "active": false,
@@ -458,44 +459,44 @@
    "label": "Andronovo horizon",
    "area": [
     [
-     74.0324,
-     50.5865
+     73.9618,
+     48.9873
     ],
     [
-     74.6202,
-     49.9298
+     72.8365,
+     48.8268
     ],
     [
-     74.3125,
-     49.2012
+     71.8585,
+     49.2265
     ],
     [
-     73.3163,
-     48.822
+     71.5865,
+     49.9612
     ],
     [
-     72.1991,
-     49.0056
+     72.2074,
+     50.6055
     ],
     [
-     55.0293,
-     54.9718
+     89.1646,
+     56.2363
     ],
     [
-     54.0821,
-     55.502
+     90.5258,
+     56.2254
     ],
     [
-     54.0596,
-     56.2576
+     91.4502,
+     55.6749
     ],
     [
-     55.0194,
-     56.7967
+     91.4002,
+     54.9196
     ],
     [
-     56.401,
-     56.7909
+     90.4476,
+     54.4007
     ]
    ],
    "active": false,
@@ -628,115 +629,151 @@
    "line": [
     [
      37.0,
-     47.0
+     47.3
     ],
     [
-     36.659,
-     46.7525
+     36.4969,
+     47.2494
     ],
     [
-     36.3211,
-     46.5039
+     35.9947,
+     47.1966
     ],
     [
-     35.9863,
-     46.2544
+     35.4936,
+     47.1416
     ],
     [
-     35.6546,
-     46.0039
+     34.9935,
+     47.0845
     ],
     [
-     35.3258,
-     45.7524
+     34.4945,
+     47.0251
     ],
     [
-     35.0,
-     45.5
+     33.9967,
+     46.9636
     ],
     [
-     34.4963,
-     45.4655
+     33.5,
+     46.9
     ],
     [
-     33.9932,
-     45.4288
+     33.0415,
+     46.8769
     ],
     [
-     33.4908,
-     45.3899
+     32.5834,
+     46.852
     ],
     [
-     32.989,
-     45.3488
+     32.1257,
+     46.8252
     ],
     [
-     32.4881,
-     45.3055
+     31.6685,
+     46.7966
     ],
     [
-     31.9879,
-     45.26
+     31.2118,
+     46.7662
     ],
     [
-     31.4885,
-     45.2123
+     30.7556,
+     46.734
     ],
     [
-     30.99,
-     45.1625
+     30.3,
+     46.7
     ],
     [
-     30.4924,
-     45.1105
+     29.9943,
+     46.4416
     ],
     [
-     29.9957,
-     45.0563
+     29.6915,
+     46.1824
     ],
     [
-     29.5,
-     45.0
+     29.3915,
+     45.9223
     ],
     [
-     29.4518,
-     44.6455
+     29.0944,
+     45.6616
     ],
     [
-     29.4042,
-     44.2911
+     28.8,
+     45.4
     ],
     [
-     29.3572,
-     43.9366
+     28.5157,
+     45.1814
     ],
     [
-     29.3107,
-     43.5821
+     28.2336,
+     44.9621
     ],
     [
-     29.2648,
-     43.2275
+     27.9536,
+     44.742
     ],
     [
-     29.2194,
-     42.873
+     27.6757,
+     44.5214
     ],
     [
-     29.1745,
-     42.5184
+     27.4,
+     44.3
     ],
     [
-     29.1302,
-     42.1638
+     27.2652,
+     43.9668
     ],
     [
-     29.0863,
-     41.8092
+     27.1319,
+     43.6335
     ],
     [
-     29.0429,
-     41.4546
+     27.0,
+     43.3
+    ],
+    [
+     26.9663,
+     42.9667
+    ],
+    [
+     26.933,
+     42.6333
+    ],
+    [
+     26.9,
+     42.3
+    ],
+    [
+     27.1782,
+     42.051
+    ],
+    [
+     27.4543,
+     41.8013
+    ],
+    [
+     27.7282,
+     41.551
+    ],
+    [
+     28.0,
+     41.3
+    ],
+    [
+     28.334,
+     41.2343
+    ],
+    [
+     28.6673,
+     41.1676
     ],
     [
      29.0,
@@ -1515,36 +1552,40 @@
      53.5
     ],
     [
-     10.4646,
-     53.8313
+     10.247,
+     53.7811
     ],
     [
-     10.4286,
-     54.1626
+     9.9905,
+     54.0617
     ],
     [
-     10.3921,
-     54.4938
+     9.7306,
+     54.3417
     ],
     [
-     10.3549,
-     54.8251
+     9.4671,
+     54.6211
     ],
     [
-     10.3172,
-     55.1563
+     9.2,
+     54.9
     ],
     [
-     10.2788,
-     55.4876
+     9.2,
+     55.25
     ],
     [
-     10.2397,
-     55.8188
+     9.2,
+     55.6
     ],
     [
-     10.2,
-     56.15
+     9.3488,
+     55.9001
+    ],
+    [
+     9.5,
+     56.2
     ]
    ],
    "active": false,
@@ -1554,7 +1595,7 @@
    "id": "r-baltic",
    "kind": "route",
    "route_kind": "migration",
-   "label": "To the Baltic and Scandinavia",
+   "label": "To the Baltic",
    "line": [
     [
      19.94,
@@ -1647,66 +1688,6 @@
     [
      24.1,
      56.95
-    ],
-    [
-     23.494,
-     57.0788
-    ],
-    [
-     22.8837,
-     57.2046
-    ],
-    [
-     22.2694,
-     57.3274
-    ],
-    [
-     21.651,
-     57.4472
-    ],
-    [
-     21.0286,
-     57.564
-    ],
-    [
-     20.4022,
-     57.6777
-    ],
-    [
-     19.7719,
-     57.7883
-    ],
-    [
-     19.1378,
-     57.8957
-    ],
-    [
-     18.5,
-     58.0
-    ],
-    [
-     18.3566,
-     58.3104
-    ],
-    [
-     18.2107,
-     58.6207
-    ],
-    [
-     18.0621,
-     58.9308
-    ],
-    [
-     17.9109,
-     59.2407
-    ],
-    [
-     17.7569,
-     59.5504
-    ],
-    [
-     17.6,
-     59.86
     ]
    ],
    "active": false,
@@ -1771,32 +1752,52 @@
      40.64
     ],
     [
-     23.0421,
-     40.3078
+     22.6,
+     40.6
     ],
     [
-     23.1432,
-     39.9755
+     22.5248,
+     40.425
     ],
     [
-     23.2433,
-     39.6431
+     22.45,
+     40.25
     ],
     [
-     23.3425,
-     39.3107
+     22.4349,
+     39.945
     ],
     [
-     23.4407,
-     38.9781
+     22.42,
+     39.64
     ],
     [
-     23.5381,
-     38.6455
+     22.4234,
+     39.3933
     ],
     [
-     23.6345,
-     38.3128
+     22.4267,
+     39.1467
+    ],
+    [
+     22.43,
+     38.9
+    ],
+    [
+     22.7283,
+     38.7074
+    ],
+    [
+     23.0249,
+     38.5141
+    ],
+    [
+     23.32,
+     38.32
+    ],
+    [
+     23.5255,
+     38.1502
     ],
     [
      23.73,
@@ -1810,123 +1811,143 @@
    "id": "r-beaker",
    "kind": "route",
    "route_kind": "migration",
-   "label": "Bell Beaker movements",
+   "label": "Bell Beaker: Atlantic and Loire-Seine",
    "line": [
     [
      -9.14,
      38.72
     ],
     [
-     -9.129,
-     39.0767
+     -9.3702,
+     38.6602
     ],
     [
-     -9.1179,
-     39.4333
+     -9.6,
+     38.6
     ],
     [
-     -9.1067,
-     39.79
+     -9.6661,
+     38.9
     ],
     [
-     -9.0953,
-     40.1467
+     -9.7328,
+     39.2
     ],
     [
-     -9.0838,
-     40.5034
+     -9.8,
+     39.5
     ],
     [
-     -9.0723,
-     40.86
+     -9.7723,
+     39.8572
     ],
     [
-     -9.0606,
-     41.2167
+     -9.7444,
+     40.2143
     ],
     [
-     -9.0487,
-     41.5734
+     -9.7161,
+     40.5715
     ],
     [
-     -9.0367,
-     41.93
+     -9.6876,
+     40.9286
     ],
     [
-     -9.0246,
-     42.2867
+     -9.6587,
+     41.2857
     ],
     [
-     -9.0124,
-     42.6433
+     -9.6295,
+     41.6429
     ],
     [
-     -9.0,
-     43.0
+     -9.6,
+     42.0
     ],
     [
-     -8.6789,
-     43.2715
+     -9.6,
+     42.325
     ],
     [
-     -8.3549,
-     43.5421
+     -9.6,
+     42.65
     ],
     [
-     -8.0281,
-     43.8118
+     -9.6,
+     42.975
     ],
     [
-     -7.6982,
-     44.0805
+     -9.6,
+     43.3
     ],
     [
-     -7.3654,
-     44.3483
+     -9.2644,
+     43.5414
     ],
     [
-     -7.0295,
-     44.6151
+     -8.9261,
+     43.7819
     ],
     [
-     -6.6905,
-     44.8809
+     -8.5851,
+     44.0213
     ],
     [
-     -6.3483,
-     45.1457
+     -8.2414,
+     44.2597
     ],
     [
-     -6.003,
-     45.4094
+     -7.8948,
+     44.497
     ],
     [
-     -5.6545,
-     45.6721
+     -7.5454,
+     44.7334
     ],
     [
-     -5.3026,
-     45.9338
+     -7.1932,
+     44.9686
     ],
     [
-     -4.9474,
-     46.1943
+     -6.8381,
+     45.2027
     ],
     [
-     -4.5889,
-     46.4538
+     -6.48,
+     45.4358
     ],
     [
-     -4.2269,
-     46.7121
+     -6.119,
+     45.6677
     ],
     [
-     -3.8615,
-     46.9692
+     -5.7549,
+     45.8984
     ],
     [
-     -3.4925,
-     47.2252
+     -5.3879,
+     46.128
+    ],
+    [
+     -5.0178,
+     46.3564
+    ],
+    [
+     -4.6445,
+     46.5836
+    ],
+    [
+     -4.2682,
+     46.8096
+    ],
+    [
+     -3.8887,
+     47.0343
+    ],
+    [
+     -3.506,
+     47.2578
     ],
     [
      -3.12,
@@ -2027,314 +2048,232 @@
     [
      5.85,
      51.84
-    ],
-    [
-     5.5259,
-     51.5474
-    ],
-    [
-     5.2059,
-     51.254
-    ],
-    [
-     4.89,
-     50.9597
-    ],
-    [
-     4.578,
-     50.6646
-    ],
-    [
-     4.27,
-     50.3686
-    ],
-    [
-     3.9658,
-     50.0719
-    ],
-    [
-     3.6653,
-     49.7743
-    ],
-    [
-     3.3685,
-     49.476
-    ],
-    [
-     3.0754,
-     49.1769
-    ],
-    [
-     2.7857,
-     48.8771
-    ],
-    [
-     2.4995,
-     48.5766
-    ],
-    [
-     2.2167,
-     48.2754
-    ],
-    [
-     1.9371,
-     47.9735
-    ],
-    [
-     1.6609,
-     47.6709
-    ],
-    [
-     1.3878,
-     47.3677
-    ],
-    [
-     1.1179,
-     47.0639
-    ],
-    [
-     0.851,
-     46.7594
-    ],
-    [
-     0.5871,
-     46.4543
-    ],
-    [
-     0.3262,
-     46.1485
-    ],
-    [
-     0.0682,
-     45.8422
-    ],
-    [
-     -0.1871,
-     45.5354
-    ],
-    [
-     -0.4395,
-     45.2279
-    ],
-    [
-     -0.6892,
-     44.92
-    ],
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-beaker-s",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Bell Beaker: Mediterranean and Po",
+   "line": [
     [
-     -0.9363,
-     44.6114
+     -9.14,
+     38.72
     ],
     [
-     -1.1807,
-     44.3024
+     -9.3702,
+     38.6602
     ],
     [
-     -1.4226,
-     43.9928
+     -9.6,
+     38.6
     ],
     [
-     -1.662,
-     43.6828
+     -9.4982,
+     38.2702
     ],
     [
-     -1.8989,
-     43.3722
+     -9.3973,
+     37.9403
     ],
     [
-     -2.1334,
-     43.0612
+     -9.2973,
+     37.6103
     ],
     [
-     -2.3655,
-     42.7496
+     -9.1982,
+     37.2802
     ],
     [
-     -2.5953,
-     42.4377
+     -9.1,
+     36.95
     ],
     [
-     -2.8228,
-     42.1252
+     -8.733,
+     36.9178
     ],
     [
-     -3.0481,
-     41.8123
+     -8.3663,
+     36.8845
     ],
     [
-     -3.2712,
-     41.499
+     -8.0,
+     36.85
     ],
     [
-     -3.4922,
-     41.1853
+     -7.6243,
+     36.8018
     ],
     [
-     -3.711,
-     40.8711
+     -7.249,
+     36.7524
     ],
     [
-     -3.9278,
-     40.5565
+     -6.8743,
+     36.7018
     ],
     [
-     -4.1425,
-     40.2416
+     -6.5,
+     36.65
     ],
     [
-     -4.3553,
-     39.9262
+     -6.3996,
+     36.375
     ],
     [
-     -4.5661,
-     39.6104
+     -6.3,
+     36.1
     ],
     [
-     -4.7749,
-     39.2943
+     -5.9497,
+     36.0255
     ],
     [
-     -4.9819,
-     38.9778
+     -5.6,
+     35.95
     ],
     [
-     -5.1871,
-     38.6609
+     -5.2021,
+     36.0053
     ],
     [
-     -5.3905,
-     38.3437
+     -4.8036,
+     36.0593
     ],
     [
-     -5.592,
-     38.0262
+     -4.4046,
+     36.112
     ],
     [
-     -5.7919,
-     37.7082
+     -4.0051,
+     36.1633
     ],
     [
-     -5.99,
-     37.39
+     -3.6051,
+     36.2133
     ],
     [
-     -5.5774,
-     37.4488
+     -3.2045,
+     36.262
     ],
     [
-     -5.1642,
-     37.5062
+     -2.8035,
+     36.3093
     ],
     [
-     -4.7504,
-     37.5622
+     -2.402,
+     36.3553
     ],
     [
-     -4.3359,
-     37.6167
+     -2.0,
+     36.4
     ],
     [
-     -3.9209,
-     37.6697
+     -1.671,
+     36.6023
     ],
     [
-     -3.5053,
-     37.7213
+     -1.3403,
+     36.8037
     ],
     [
-     -3.0891,
-     37.7714
+     -1.0079,
+     37.0042
     ],
     [
-     -2.6723,
-     37.8201
+     -0.6737,
+     37.2037
     ],
     [
-     -2.255,
-     37.8673
+     -0.3377,
+     37.4023
     ],
     [
-     -1.8372,
-     37.913
+     0.0,
+     37.6
     ],
     [
-     -1.4188,
-     37.9572
+     0.198,
+     37.8505
     ],
     [
-     -1.0,
-     38.0
+     0.3973,
+     38.1007
     ],
     [
-     -0.7628,
-     38.3001
+     0.5979,
+     38.3505
     ],
     [
-     -0.5236,
-     38.5997
+     0.8,
+     38.6
     ],
     [
-     -0.2824,
-     38.8989
+     0.9378,
+     38.8803
     ],
     [
-     -0.0392,
-     39.1975
+     1.0766,
+     39.1605
     ],
     [
-     0.2062,
-     39.4957
+     1.2166,
+     39.4405
     ],
     [
-     0.4536,
-     39.7933
+     1.3577,
+     39.7203
     ],
     [
-     0.7032,
-     40.0903
+     1.5,
+     40.0
     ],
     [
-     0.9549,
-     40.3869
+     1.7546,
+     40.2895
     ],
     [
-     1.2089,
-     40.6829
+     2.0113,
+     40.5785
     ],
     [
-     1.4651,
-     40.9783
+     2.2703,
+     40.8669
     ],
     [
-     1.7237,
-     41.2732
+     2.5316,
+     41.1548
     ],
     [
-     1.9846,
-     41.5674
+     2.7951,
+     41.442
     ],
     [
-     2.2479,
-     41.8611
+     3.061,
+     41.7286
     ],
     [
-     2.5136,
-     42.1542
+     3.3293,
+     42.0146
     ],
     [
-     2.7817,
-     42.4466
+     3.6,
+     42.3
     ],
     [
-     3.0524,
-     42.7385
+     3.6495,
+     42.6334
     ],
     [
-     3.3257,
-     43.0296
+     3.6995,
+     42.9667
     ],
     [
-     3.6015,
-     43.3201
+     3.75,
+     43.3
     ],
     [
      3.88,
@@ -2978,7 +2917,7 @@
    "id": "steppe",
    "title": "Homeland on the steppe",
    "time": "c. 4000–3500 BCE",
-   "narrative": "On the Pontic-Caspian steppe, herders with cattle, wagons and horses formed the cultural root that the steppe hypothesis ties to early Proto-Indo-European. Khvalynsk on the middle Volga and Sredny Stog on the Dnieper are the usual candidates, with the Don-based Repin group between them. Sources date the roots of the language to about 4500 BCE, so the story opens on a society that already exists. A drying, cooling climate between 3500 and 3000 BCE favoured mobile herding with wagons and riding. The shaded area is a loose hull around these named regions, not a boundary.",
+   "narrative": "On the Pontic-Caspian steppe, herders with cattle, wagons and horses formed the cultural root that the steppe hypothesis ties to early Proto-Indo-European. Khvalynsk on the middle Volga and Sredny Stog on the Dnieper are the cultures proposed as roots of the later Yamnaya, with the Don-based Repin culture between them. Anthony dates the roots of Early Proto-Indo-European, in the Khvalynsk culture, to about 4500 BCE, so the story opens on a society that already exists. A drying, cooling climate between 3500 and 3000 BCE favoured mobile herding with wagons and riding. The shaded area is a loose hull around these named regions, not a boundary.",
    "positions": {
     "steppe": {
      "at": [
@@ -3132,11 +3071,6 @@
      "name": "Kurgan hypothesis",
      "wikidata": "Q221513",
      "role": "the steppe model"
-    },
-    {
-     "name": "Hittites",
-     "wikidata": "Q5406",
-     "role": "Anatolia in the rival model"
     }
    ],
    "features": {
@@ -3264,12 +3198,12 @@
    "id": "anatolia",
    "title": "Towards Anatolia and the Danube",
    "time": "c. 4000–3500 BCE",
-   "narrative": "The earliest movement out is the least secure. Anthony places steppe herders in the lower Danube valley around 4200 BCE, either causing or exploiting the collapse of the farming world sometimes called Old Europe. On his view the Anatolian branch, the Hittites among them, reached Anatolia by way of the Danube valley, which is why the route here runs around the western Black Sea and across the Bosporus. Genetic studies of Bronze Age Anatolia (Damgaard 2018) found no large steppe ancestry there, and Lazaridis and Anthony (2025) instead bring the branch through the Caucasus, so this line is only one reading. The Hittites appear in writing only in the 2nd millennium BCE.",
+   "narrative": "The earliest movement out is the least secure. Anthony places steppe herders in the lower Danube valley about 4200–4000 BCE, either causing or exploiting the collapse of the pre-Indo-European Neolithic and Copper Age culture of the lower Danube called Old Europe. On his view the Anatolian branch, the Hittites among them, reached Anatolia by way of the Danube valley, which is why the route here runs around the western Black Sea and across the Bosporus. He puts their move on into Anatolia at an unknown time, perhaps as early as 3000 BCE, and Mallory has the Anatolians arrive from the north, by the Balkans or the Caucasus, in the 3rd millennium BCE. Genetic studies of Bronze Age Anatolia (Damgaard 2018) found no large steppe ancestry there, and Lazaridis and Anthony (2025) instead bring the branch through the Caucasus, so this line is only one reading. The Hittites appear in writing only in the 2nd millennium BCE.",
    "positions": {
     "anat": {
      "at": [
-      34.61,
-      40.02
+      27.4,
+      44.3
      ]
     }
    },
@@ -3279,28 +3213,24 @@
      "type": "migrate",
      "path": [
       [
-       35.0,
-       47.5
+       37.0,
+       47.3
       ],
       [
-       35.0,
-       45.5
+       33.5,
+       46.9
       ],
       [
-       29.5,
-       45.0
+       30.3,
+       46.7
       ],
       [
-       29.0,
-       41.1
+       28.8,
+       45.4
       ],
       [
-       31.0,
-       40.7
-      ],
-      [
-       34.61,
-       40.02
+       27.4,
+       44.3
       ]
      ],
      "conjectural": true
@@ -3324,12 +3254,12 @@
     {
      "name": "Old Europe",
      "wikidata": "Q1241067",
-     "role": "farming world that collapsed"
+     "role": "pre-Indo-European culture that collapsed"
     },
     {
-     "name": "Hittites",
-     "wikidata": "Q5406",
-     "role": "Anatolian-branch speakers"
+     "name": "Anatolian languages",
+     "wikidata": "Q147085",
+     "role": "the branch, attested later"
     }
    ],
    "features": {
@@ -3338,115 +3268,151 @@
      "line": [
       [
        37.0,
-       47.0
+       47.3
       ],
       [
-       36.659,
-       46.7525
+       36.4969,
+       47.2494
       ],
       [
-       36.3211,
-       46.5039
+       35.9947,
+       47.1966
       ],
       [
-       35.9863,
-       46.2544
+       35.4936,
+       47.1416
       ],
       [
-       35.6546,
-       46.0039
+       34.9935,
+       47.0845
       ],
       [
-       35.3258,
-       45.7524
+       34.4945,
+       47.0251
       ],
       [
-       35.0,
-       45.5
+       33.9967,
+       46.9636
       ],
       [
-       34.4963,
-       45.4655
+       33.5,
+       46.9
       ],
       [
-       33.9932,
-       45.4288
+       33.0415,
+       46.8769
       ],
       [
-       33.4908,
-       45.3899
+       32.5834,
+       46.852
       ],
       [
-       32.989,
-       45.3488
+       32.1257,
+       46.8252
       ],
       [
-       32.4881,
-       45.3055
+       31.6685,
+       46.7966
       ],
       [
-       31.9879,
-       45.26
+       31.2118,
+       46.7662
       ],
       [
-       31.4885,
-       45.2123
+       30.7556,
+       46.734
       ],
       [
-       30.99,
-       45.1625
+       30.3,
+       46.7
       ],
       [
-       30.4924,
-       45.1105
+       29.9943,
+       46.4416
       ],
       [
-       29.9957,
-       45.0563
+       29.6915,
+       46.1824
       ],
       [
-       29.5,
-       45.0
+       29.3915,
+       45.9223
       ],
       [
-       29.4518,
-       44.6455
+       29.0944,
+       45.6616
       ],
       [
-       29.4042,
-       44.2911
+       28.8,
+       45.4
       ],
       [
-       29.3572,
-       43.9366
+       28.5157,
+       45.1814
       ],
       [
-       29.3107,
-       43.5821
+       28.2336,
+       44.9621
       ],
       [
-       29.2648,
-       43.2275
+       27.9536,
+       44.742
       ],
       [
-       29.2194,
-       42.873
+       27.6757,
+       44.5214
       ],
       [
-       29.1745,
-       42.5184
+       27.4,
+       44.3
       ],
       [
-       29.1302,
-       42.1638
+       27.2652,
+       43.9668
       ],
       [
-       29.0863,
-       41.8092
+       27.1319,
+       43.6335
       ],
       [
-       29.0429,
-       41.4546
+       27.0,
+       43.3
+      ],
+      [
+       26.9663,
+       42.9667
+      ],
+      [
+       26.933,
+       42.6333
+      ],
+      [
+       26.9,
+       42.3
+      ],
+      [
+       27.1782,
+       42.051
+      ],
+      [
+       27.4543,
+       41.8013
+      ],
+      [
+       27.7282,
+       41.551
+      ],
+      [
+       28.0,
+       41.3
+      ],
+      [
+       28.334,
+       41.2343
+      ],
+      [
+       28.6673,
+       41.1676
       ],
       [
        29.0,
@@ -3512,7 +3478,7 @@
    "id": "yamnaya",
    "title": "The Yamnaya horizon",
    "time": "c. 3300–2600 BCE",
-   "narrative": "Late Proto-Indo-European is linked to the Yamnaya culture, which on Anthony's reading began in the Don-Volga area about 3400 BCE and filled the steppes quickly. Its pit graves under mounds and its wagons made it a recognisable horizon across the whole west Eurasian steppe. From it the later movements radiate, both west into Europe and east towards Siberia. The area drawn is a hull around the named river regions and is meant as the zone the sources describe, not a surveyed extent.",
+   "narrative": "Late Proto-Indo-European is linked to the Yamnaya culture, which on Anthony's reading began in the Don-Volga area about 3400 BCE and filled the steppes quickly. Its pit graves under mounds and its wagons made it a recognisable horizon across the Pontic-Caspian steppe. From it the later movements radiate, both west into Europe and east towards Siberia. The area drawn is a hull around the named river regions, not a surveyed extent.",
    "positions": {
     "steppe": {
      "at": [
@@ -3630,7 +3596,7 @@
    "id": "afanasievo",
    "title": "East to the Altai",
    "time": "c. 3300–2500 BCE",
-   "narrative": "From the Repin group on the Don, migrants crossed the steppe to the Minusinsk Basin, the Altai and eastern Kazakhstan, where the Afanasievo culture appears about 3300 BCE. A radiocarbon date near 3700 BCE has been rejected. The culture is tied to the Tocharians, whose languages were written down in the Tarim Basin only 500 to 1000 CE. A 2021 study found the Tarim mummies to be local people, and suggested Afanasievo migrants may instead have carried Proto-Tocharian into Dzungaria in the Early Bronze Age. The final stretch to the Tarim is shown dotted for that reason.",
+   "narrative": "From the Repin group on the Don, migrants crossed the steppe to the Minusinsk Basin, the Altai and eastern Kazakhstan, where the Afanasievo culture appears about 3300 BCE. A radiocarbon date near 3700 BCE has been rejected. The culture is tied to the Tocharians, whose languages were written down in the Tarim Basin only 500 to 1000 CE. A 2021 study found the Tarim mummies to be local people, and suggested Afanasievo migrants may instead have carried Proto-Tocharian into Dzungaria in the Early Bronze Age.",
    "positions": {
     "east": {
      "at": [
@@ -4175,7 +4141,7 @@
    "id": "danube",
    "title": "Up the Danube",
    "time": "c. 3000 BCE",
-   "narrative": "Around 3000 BCE a stream of Yamnaya-linked people moved west along the Danube; the intrusive burial mounds in eastern Hungary mark it, and Anthony relates the origin of the Corded Ware horizon to the continuation of this stream across the Carpathians into southern Poland. Earlier accounts had a route up the Dniester instead. The two routes differ and both are reconstructions, so the line here follows the river valley and the mountain gap only as the 2017 account implies.",
+   "narrative": "Around 3000 BCE a stream of Yamnaya-linked people moved west along the Danube; the intrusive burial mounds in eastern Hungary mark it, and Anthony relates the origin of the Corded Ware horizon to the continuation of this stream across the Carpathians into southern Poland. Anthony's own earlier account (2007) had a migration up the Dniester instead. The two routes differ and both are reconstructions, so the line here follows the river valley and the mountain gap only as the 2017 account implies.",
    "positions": {
     "west": {
      "at": [
@@ -4477,7 +4443,7 @@
    "id": "greek",
    "title": "Proto-Greek in the south",
    "time": "c. 3000–2500 BCE",
-   "narrative": "Proto-Greek speakers are placed in the Early Helladic period, with proposed arrival dates from about 3200 BCE or early in the third millennium. The sources describe a move from a homeland north-east of the Black Sea into the Balkans and Greece. Mallory notes that the Corded Ware cannot account for Greek, Illyrian or Thracian, which may come from south-east Europe, so this line branches from the Danube corridor, not from the north. A closer link between Greek and Armenian has been proposed but remains thinly supported.",
+   "narrative": "Proto-Greek speakers are placed in the Early Helladic period, with proposed arrival dates from about 3200 BCE or early in the third millennium. In the late Neolithic, speakers of the dialect that became Proto-Greek moved from a homeland north-east of the Black Sea into the Balkans and the Greek peninsula. Mallory notes that the Corded Ware cannot account for Greek, Illyrian or Thracian, which may come from south-east Europe, so this line branches from the Danube corridor, not from the north. A closer link between Greek and Armenian has been proposed but remains thinly supported.",
    "positions": {
     "west": {
      "state": "hidden"
@@ -4505,6 +4471,26 @@
       [
        22.94,
        40.64
+      ],
+      [
+       22.6,
+       40.6
+      ],
+      [
+       22.45,
+       40.25
+      ],
+      [
+       22.42,
+       39.64
+      ],
+      [
+       22.43,
+       38.9
+      ],
+      [
+       23.32,
+       38.32
       ],
       [
        23.73,
@@ -4592,32 +4578,52 @@
        40.64
       ],
       [
-       23.0421,
-       40.3078
+       22.6,
+       40.6
       ],
       [
-       23.1432,
-       39.9755
+       22.5248,
+       40.425
       ],
       [
-       23.2433,
-       39.6431
+       22.45,
+       40.25
       ],
       [
-       23.3425,
-       39.3107
+       22.4349,
+       39.945
       ],
       [
-       23.4407,
-       38.9781
+       22.42,
+       39.64
       ],
       [
-       23.5381,
-       38.6455
+       22.4234,
+       39.3933
       ],
       [
-       23.6345,
-       38.3128
+       22.4267,
+       39.1467
+      ],
+      [
+       22.43,
+       38.9
+      ],
+      [
+       22.7283,
+       38.7074
+      ],
+      [
+       23.0249,
+       38.5141
+      ],
+      [
+       23.32,
+       38.32
+      ],
+      [
+       23.5255,
+       38.1502
       ],
       [
        23.73,
@@ -4631,15 +4637,15 @@
    "id": "corded",
    "title": "Corded Ware across the north",
    "time": "c. 2900–2400 BCE",
-   "narrative": "The Corded Ware horizon, with an initial rapid spread between 2900 and 2700 BCE, grew up north-east of the Carpathians and spread over northern Europe. Mallory sees it as the common ancestor of the later Celtic, Germanic, Baltic and Slavic languages, and possibly some in Italy; Anthony names Germanic, Baltic and Slavic. Furholt argues instead that it was a local network and not a migration, and Cunliffe calls the expansion clearly intrusive. The shaded zone and the arrows are conjectural hulls over the named regions.",
+   "narrative": "The Corded Ware horizon, with an initial rapid spread between 2900 and 2700 BCE, grew up north-east of the Carpathians and spread over northern Europe. Mallory suggests it may be the common prehistoric ancestor of the later Celtic, Germanic, Baltic and Slavic languages, and possibly some in Italy; Anthony names Germanic, Baltic and Slavic. Furholt argues instead that it was a local network and not a migration, and Cunliffe calls most of the expansion clearly intrusive. The shaded zone and the arrows are conjectural hulls over the named regions.",
    "positions": {
     "greek": {
      "state": "hidden"
     },
     "west": {
      "at": [
-      10.2,
-      56.15
+      9.5,
+      56.2
      ]
     }
    },
@@ -4661,8 +4667,16 @@
        53.5
       ],
       [
-       10.2,
-       56.15
+       9.2,
+       54.9
+      ],
+      [
+       9.2,
+       55.6
+      ],
+      [
+       9.5,
+       56.2
       ]
      ],
      "conjectural": true
@@ -4989,36 +5003,40 @@
        53.5
       ],
       [
-       10.4646,
-       53.8313
+       10.247,
+       53.7811
       ],
       [
-       10.4286,
-       54.1626
+       9.9905,
+       54.0617
       ],
       [
-       10.3921,
-       54.4938
+       9.7306,
+       54.3417
       ],
       [
-       10.3549,
-       54.8251
+       9.4671,
+       54.6211
       ],
       [
-       10.3172,
-       55.1563
+       9.2,
+       54.9
       ],
       [
-       10.2788,
-       55.4876
+       9.2,
+       55.25
       ],
       [
-       10.2397,
-       55.8188
+       9.2,
+       55.6
       ],
       [
-       10.2,
-       56.15
+       9.3488,
+       55.9001
+      ],
+      [
+       9.5,
+       56.2
       ]
      ]
     },
@@ -5116,66 +5134,6 @@
       [
        24.1,
        56.95
-      ],
-      [
-       23.494,
-       57.0788
-      ],
-      [
-       22.8837,
-       57.2046
-      ],
-      [
-       22.2694,
-       57.3274
-      ],
-      [
-       21.651,
-       57.4472
-      ],
-      [
-       21.0286,
-       57.564
-      ],
-      [
-       20.4022,
-       57.6777
-      ],
-      [
-       19.7719,
-       57.7883
-      ],
-      [
-       19.1378,
-       57.8957
-      ],
-      [
-       18.5,
-       58.0
-      ],
-      [
-       18.3566,
-       58.3104
-      ],
-      [
-       18.2107,
-       58.6207
-      ],
-      [
-       18.0621,
-       58.9308
-      ],
-      [
-       17.9109,
-       59.2407
-      ],
-      [
-       17.7569,
-       59.5504
-      ],
-      [
-       17.6,
-       59.86
       ]
      ]
     },
@@ -5183,64 +5141,56 @@
      "active": true,
      "area": [
       [
-       21.132,
-       49.8036
+       21.1323,
+       49.8039
       ],
       [
-       20.5186,
-       49.3423
+       20.519,
+       49.3425
       ],
       [
-       19.5884,
-       49.2839
+       19.8234,
+       49.2547
       ],
       [
-       5.7145,
-       51.0361
+       13.4848,
+       50.2569
       ],
       [
-       5.2321,
-       51.1285
+       5.4753,
+       51.0658
       ],
       [
-       4.6979,
-       51.4604
+       4.865,
+       51.3106
       ],
       [
-       4.5475,
-       51.7628
+       4.5412,
+       51.8747
       ],
       [
-       4.6949,
-       52.2252
+       8.1979,
+       56.5681
       ],
       [
-       8.9587,
-       56.577
+       8.8283,
+       56.9197
       ],
       [
-       17.0925,
-       60.6288
+       13.9027,
+       58.1937
       ],
       [
-       18.041,
-       60.6393
+       24.6269,
+       57.7069
       ],
       [
-       18.6063,
-       60.4959
+       25.3242,
+       57.4135
       ],
       [
-       25.1318,
-       57.5358
-      ],
-      [
-       25.5546,
-       57.119
-      ],
-      [
-       25.4686,
-       56.646
+       25.5544,
+       56.7998
       ]
      ]
     }
@@ -5250,7 +5200,7 @@
    "id": "beaker",
    "title": "Bell Beaker by sea and river",
    "time": "c. 2900–1800 BCE",
-   "narrative": "The Bell Beaker phenomenon may be ancestral to Proto-Celtic and to a north-west Indo-European sprachbund with Italic, Germanic and Balto-Slavic. Its first moves left the Tagus estuary by sea. One branch founded enclaves in south-west Spain and around the Gulf of Lion and on to the Po valley; another reached southern Brittany and then travelled by the Loire and Seine to the lower Rhine about 2600 BCE. The link between Beaker people and any language is inference, not record, and the lines show a pattern of contacts only.",
+   "narrative": "The Bell Beaker phenomenon may be ancestral to Proto-Celtic, which spread west from the Alpine regions and formed a north-west Indo-European sprachbund with Italic, Germanic and Balto-Slavic. Its first moves left the Tagus estuary by sea. One branch founded enclaves in south-west Spain and around the Gulf of Lion and on to the Po valley; another reached southern Brittany and then travelled by the Loire and Seine to the lower Rhine about 2600 BCE. The link between Beaker people and any language is inference, not record, and the lines show a pattern of contacts only.",
    "positions": {
     "beaker": {
      "at": [
@@ -5269,8 +5219,20 @@
        38.72
       ],
       [
-       -9.0,
-       43.0
+       -9.6,
+       38.6
+      ],
+      [
+       -9.8,
+       39.5
+      ],
+      [
+       -9.6,
+       42.0
+      ],
+      [
+       -9.6,
+       43.3
       ],
       [
        -3.12,
@@ -5322,116 +5284,136 @@
        38.72
       ],
       [
-       -9.129,
-       39.0767
+       -9.3702,
+       38.6602
       ],
       [
-       -9.1179,
-       39.4333
+       -9.6,
+       38.6
       ],
       [
-       -9.1067,
-       39.79
+       -9.6661,
+       38.9
       ],
       [
-       -9.0953,
-       40.1467
+       -9.7328,
+       39.2
       ],
       [
-       -9.0838,
-       40.5034
+       -9.8,
+       39.5
       ],
       [
-       -9.0723,
-       40.86
+       -9.7723,
+       39.8572
       ],
       [
-       -9.0606,
-       41.2167
+       -9.7444,
+       40.2143
       ],
       [
-       -9.0487,
-       41.5734
+       -9.7161,
+       40.5715
       ],
       [
-       -9.0367,
-       41.93
+       -9.6876,
+       40.9286
       ],
       [
-       -9.0246,
-       42.2867
+       -9.6587,
+       41.2857
       ],
       [
-       -9.0124,
-       42.6433
+       -9.6295,
+       41.6429
       ],
       [
-       -9.0,
-       43.0
+       -9.6,
+       42.0
       ],
       [
-       -8.6789,
-       43.2715
+       -9.6,
+       42.325
       ],
       [
-       -8.3549,
-       43.5421
+       -9.6,
+       42.65
       ],
       [
-       -8.0281,
-       43.8118
+       -9.6,
+       42.975
       ],
       [
-       -7.6982,
-       44.0805
+       -9.6,
+       43.3
       ],
       [
-       -7.3654,
-       44.3483
+       -9.2644,
+       43.5414
       ],
       [
-       -7.0295,
-       44.6151
+       -8.9261,
+       43.7819
       ],
       [
-       -6.6905,
-       44.8809
+       -8.5851,
+       44.0213
       ],
       [
-       -6.3483,
-       45.1457
+       -8.2414,
+       44.2597
       ],
       [
-       -6.003,
-       45.4094
+       -7.8948,
+       44.497
       ],
       [
-       -5.6545,
-       45.6721
+       -7.5454,
+       44.7334
       ],
       [
-       -5.3026,
-       45.9338
+       -7.1932,
+       44.9686
       ],
       [
-       -4.9474,
-       46.1943
+       -6.8381,
+       45.2027
       ],
       [
-       -4.5889,
-       46.4538
+       -6.48,
+       45.4358
       ],
       [
-       -4.2269,
-       46.7121
+       -6.119,
+       45.6677
       ],
       [
-       -3.8615,
-       46.9692
+       -5.7549,
+       45.8984
       ],
       [
-       -3.4925,
-       47.2252
+       -5.3879,
+       46.128
+      ],
+      [
+       -5.0178,
+       46.3564
+      ],
+      [
+       -4.6445,
+       46.5836
+      ],
+      [
+       -4.2682,
+       46.8096
+      ],
+      [
+       -3.8887,
+       47.0343
+      ],
+      [
+       -3.506,
+       47.2578
       ],
       [
        -3.12,
@@ -5532,314 +5514,227 @@
       [
        5.85,
        51.84
-      ],
-      [
-       5.5259,
-       51.5474
-      ],
-      [
-       5.2059,
-       51.254
-      ],
-      [
-       4.89,
-       50.9597
-      ],
-      [
-       4.578,
-       50.6646
-      ],
-      [
-       4.27,
-       50.3686
-      ],
-      [
-       3.9658,
-       50.0719
-      ],
-      [
-       3.6653,
-       49.7743
-      ],
-      [
-       3.3685,
-       49.476
-      ],
-      [
-       3.0754,
-       49.1769
-      ],
-      [
-       2.7857,
-       48.8771
-      ],
-      [
-       2.4995,
-       48.5766
-      ],
-      [
-       2.2167,
-       48.2754
-      ],
-      [
-       1.9371,
-       47.9735
-      ],
-      [
-       1.6609,
-       47.6709
-      ],
-      [
-       1.3878,
-       47.3677
-      ],
-      [
-       1.1179,
-       47.0639
-      ],
-      [
-       0.851,
-       46.7594
-      ],
-      [
-       0.5871,
-       46.4543
-      ],
-      [
-       0.3262,
-       46.1485
-      ],
-      [
-       0.0682,
-       45.8422
-      ],
-      [
-       -0.1871,
-       45.5354
-      ],
-      [
-       -0.4395,
-       45.2279
-      ],
-      [
-       -0.6892,
-       44.92
-      ],
+      ]
+     ]
+    },
+    "r-beaker-s": {
+     "active": true,
+     "line": [
       [
-       -0.9363,
-       44.6114
+       -9.14,
+       38.72
       ],
       [
-       -1.1807,
-       44.3024
+       -9.3702,
+       38.6602
       ],
       [
-       -1.4226,
-       43.9928
+       -9.6,
+       38.6
       ],
       [
-       -1.662,
-       43.6828
+       -9.4982,
+       38.2702
       ],
       [
-       -1.8989,
-       43.3722
+       -9.3973,
+       37.9403
       ],
       [
-       -2.1334,
-       43.0612
+       -9.2973,
+       37.6103
       ],
       [
-       -2.3655,
-       42.7496
+       -9.1982,
+       37.2802
       ],
       [
-       -2.5953,
-       42.4377
+       -9.1,
+       36.95
       ],
       [
-       -2.8228,
-       42.1252
+       -8.733,
+       36.9178
       ],
       [
-       -3.0481,
-       41.8123
+       -8.3663,
+       36.8845
       ],
       [
-       -3.2712,
-       41.499
+       -8.0,
+       36.85
       ],
       [
-       -3.4922,
-       41.1853
+       -7.6243,
+       36.8018
       ],
       [
-       -3.711,
-       40.8711
+       -7.249,
+       36.7524
       ],
       [
-       -3.9278,
-       40.5565
+       -6.8743,
+       36.7018
       ],
       [
-       -4.1425,
-       40.2416
+       -6.5,
+       36.65
       ],
       [
-       -4.3553,
-       39.9262
+       -6.3996,
+       36.375
       ],
       [
-       -4.5661,
-       39.6104
+       -6.3,
+       36.1
       ],
       [
-       -4.7749,
-       39.2943
+       -5.9497,
+       36.0255
       ],
       [
-       -4.9819,
-       38.9778
+       -5.6,
+       35.95
       ],
       [
-       -5.1871,
-       38.6609
+       -5.2021,
+       36.0053
       ],
       [
-       -5.3905,
-       38.3437
+       -4.8036,
+       36.0593
       ],
       [
-       -5.592,
-       38.0262
+       -4.4046,
+       36.112
       ],
       [
-       -5.7919,
-       37.7082
+       -4.0051,
+       36.1633
       ],
       [
-       -5.99,
-       37.39
+       -3.6051,
+       36.2133
       ],
       [
-       -5.5774,
-       37.4488
+       -3.2045,
+       36.262
       ],
       [
-       -5.1642,
-       37.5062
+       -2.8035,
+       36.3093
       ],
       [
-       -4.7504,
-       37.5622
+       -2.402,
+       36.3553
       ],
       [
-       -4.3359,
-       37.6167
+       -2.0,
+       36.4
       ],
       [
-       -3.9209,
-       37.6697
+       -1.671,
+       36.6023
       ],
       [
-       -3.5053,
-       37.7213
+       -1.3403,
+       36.8037
       ],
       [
-       -3.0891,
-       37.7714
+       -1.0079,
+       37.0042
       ],
       [
-       -2.6723,
-       37.8201
+       -0.6737,
+       37.2037
       ],
       [
-       -2.255,
-       37.8673
+       -0.3377,
+       37.4023
       ],
       [
-       -1.8372,
-       37.913
+       0.0,
+       37.6
       ],
       [
-       -1.4188,
-       37.9572
+       0.198,
+       37.8505
       ],
       [
-       -1.0,
-       38.0
+       0.3973,
+       38.1007
       ],
       [
-       -0.7628,
-       38.3001
+       0.5979,
+       38.3505
       ],
       [
-       -0.5236,
-       38.5997
+       0.8,
+       38.6
       ],
       [
-       -0.2824,
-       38.8989
+       0.9378,
+       38.8803
       ],
       [
-       -0.0392,
-       39.1975
+       1.0766,
+       39.1605
       ],
       [
-       0.2062,
-       39.4957
+       1.2166,
+       39.4405
       ],
       [
-       0.4536,
-       39.7933
+       1.3577,
+       39.7203
       ],
       [
-       0.7032,
-       40.0903
+       1.5,
+       40.0
       ],
       [
-       0.9549,
-       40.3869
+       1.7546,
+       40.2895
       ],
       [
-       1.2089,
-       40.6829
+       2.0113,
+       40.5785
       ],
       [
-       1.4651,
-       40.9783
+       2.2703,
+       40.8669
       ],
       [
-       1.7237,
-       41.2732
+       2.5316,
+       41.1548
       ],
       [
-       1.9846,
-       41.5674
+       2.7951,
+       41.442
       ],
       [
-       2.2479,
-       41.8611
+       3.061,
+       41.7286
       ],
       [
-       2.5136,
-       42.1542
+       3.3293,
+       42.0146
       ],
       [
-       2.7817,
-       42.4466
+       3.6,
+       42.3
       ],
       [
-       3.0524,
-       42.7385
+       3.6495,
+       42.6334
       ],
       [
-       3.3257,
-       43.0296
+       3.6995,
+       42.9667
       ],
       [
-       3.6015,
-       43.3201
+       3.75,
+       43.3
       ],
       [
        3.88,
@@ -6014,7 +5909,7 @@
    "id": "aryan",
    "title": "Indo-Aryans reach South Asia",
    "time": "c. 1900–1400 BCE",
-   "narrative": "The route into South Asia is argued from language, archaeology and the Rig Veda. Parpola posits a first wave as early as 1900 BCE, tied to Cemetery H and the Copper Hoard cultures, and a later arrival in the Punjab about 1700 to 1400 BCE. The older picture of a single invasion has given way to a slow spread of small groups with large social effect. The line passes the Bactria-Margiana complex, whose role is debated, and the Hindu Kush, and ends in the Punjab; it is a schematic path.",
+   "narrative": "The route into South Asia is argued from language, archaeology and the Rig Veda. Parpola posits a first wave as early as 1900 BCE, tied to Cemetery H and the Copper Hoard cultures, and a later arrival in the Punjab about 1700 to 1400 BCE. The older picture of a large-scale invasion has given way to a slow spread of small groups with large social effect. The line passes the Bactria-Margiana complex, whose role is debated, and the Hindu Kush, and ends in the Punjab; it is a schematic path.",
    "positions": {
     "aryan": {
      "at": [
@@ -6477,7 +6372,7 @@
    "id": "andronovo",
    "title": "The Andronovo horizon",
    "time": "c. 1800–1000 BCE",
-   "narrative": "Andronovo is a family of related Bronze Age cultures in western Siberia and the steppe of Central Asia, about 1800 to 900 BCE, probably better seen as a horizon than a single culture. Its sub-cultures run from Alakul between the Oxus and Jaxartes to Fedorovo in southern Siberia, and expand south and east. Sintashta is now treated as its predecessor. The shaded area is a hull around named centres and is only the broad zone the sources describe; the horizon is read as Indo-Iranian.",
+   "narrative": "Andronovo is a family of related Bronze Age cultures in western Siberia and the steppe of Central Asia, about 1800 to 900 BCE, probably better seen as a horizon than a single culture. Its sub-cultures run from Alakul between the Oxus and Jaxartes to Fedorovo in southern Siberia, and expand south and east. Sintashta is now treated as its predecessor. The shaded area is a hull around named centres, not a surveyed extent. Most researchers associate the horizon with early Indo-Iranian languages.",
    "positions": {
     "aryan": {
      "state": "hidden"
@@ -6512,64 +6407,60 @@
      "active": true,
      "area": [
       [
-       67.8429,
-       38.9381
+       67.841,
+       38.9388
       ],
       [
-       66.9331,
-       38.661
+       66.93,
+       38.6614
       ],
       [
-       66.0389,
-       38.9666
+       66.0365,
+       38.9676
       ],
       [
-       54.7709,
-       46.4816
+       54.7533,
+       46.5015
       ],
       [
-       54.5506,
-       46.9771
+       54.5509,
+       47.0353
       ],
       [
-       53.9421,
-       55.8463
+       54.6708,
+       47.3974
       ],
       [
-       54.0374,
-       56.2233
+       58.834,
+       53.1443
       ],
       [
-       54.6438,
-       56.6793
+       59.6839,
+       53.6159
       ],
       [
-       55.6194,
-       56.868
+       73.1122,
+       55.9682
       ],
       [
-       84.3457,
-       54.2753
+       89.9712,
+       56.2991
       ],
       [
-       84.9178,
-       54.0673
+       91.1885,
+       55.9366
       ],
       [
-       85.3952,
-       53.5549
+       91.5392,
+       55.1962
       ],
       [
-       85.391,
-       53.1615
+       90.8489,
+       54.536
       ],
       [
-       84.9185,
-       52.6487
-      ],
-      [
-       70.3225,
-       40.7449
+       70.2834,
+       40.7056
       ]
      ]
     }
@@ -6579,7 +6470,7 @@
    "id": "iranian",
    "title": "Iranian plateau and Mitanni",
    "time": "c. 1500–1300 BCE",
-   "narrative": "Other Indo-Iranian speakers turned west. Iranian-speaking peoples such as the Medes and Persians are recorded on the plateau only from about 800 BCE, long after this step. In northern Syria and south-east Anatolia the kingdom of Mitanni, recorded about 1500 to 1300 BCE, shows Indo-Aryan names and terms in an otherwise Hurrian setting. That evidence is why scholars follow an Indo-Aryan trail west as well as east. The route here, from the Central Asian south through Iran to the Euphrates, is a reconstruction with no known itinerary; the sources do not fix how or when these groups came.",
+   "narrative": "Other Indo-Iranian speakers turned west. Iranian-speaking peoples such as the Medes and Persians appear on the western plateau only from about 800 BCE, long after this step, though the Iranians may have reached western Iran before 1300 BCE. In northern Syria and south-east Anatolia the kingdom of Mitanni, recorded about 1500 to 1300 BCE, shows Indo-Aryan names and terms in an otherwise Hurrian setting. That evidence is why scholars follow an Indo-Aryan trail west as well as east. The Indo-Aryans split off around 1800–1600 BCE, or between 2000 and 1600 BCE in another account, and from the Bactria-Margiana area groups then moved into northern Syria; the path through Iran is a reconstruction.",
    "positions": {
     "iran": {
      "at": [

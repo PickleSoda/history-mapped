@@ -27,9 +27,9 @@
   ],
   "zoom": 4.6
  },
- "intro": "The Hundred Years' War was a series of wars between the English Plantagenet kings and the French Valois kings, fought mostly on French soil from 1337 to 1453, with long truces between the campaigns. It began as a quarrel over Gascony and over Edward III's claim to the French crown. In its Edwardian phase the English longbow won at Crécy and Poitiers, and the Treaty of Brétigny gave England a large Aquitaine. Under Charles V and Du Guesclin the French avoided pitched battle and won most of it back. After a long lull, Henry V revived the war, won at Agincourt, conquered Normandy and was named heir to France at Troyes. Joan of Arc, the coronation at Reims, Burgundy's change of sides and the new French artillery then undid it all, ending at Formigny and Castillon. This map follows the war in eighteen steps, with English-held France shaded as it grew and shrank. The routes and shaded areas are reconstructions.",
- "outcome": "France won. England lost every continental possession except Calais, which it held until 1558, and the Valois kings emerged with a stronger state, a standing army and the best artillery in Europe.",
- "uncertainty": "Every route is a reconstruction: the chroniclers name only a few towns, so the lines for Edward's 1346 march, the two Black Prince raids, the 1359 invasion, Gaunt's 1373 march across France, Henry's 1415 march and Joan's road to Reims run through the places the sources mention and are schematic between them. The shaded English-held area is a set of hulls drawn around towns, not a border; the extent of the Brétigny gains, of the 1372 remnant and of the Lancastrian conquest of 1420 had ragged and changing edges, and many towns inside them held for the other side. The sources disagree on some figures and dates: the siege of Orléans is dated 12 October 1428 - 8 May 1429 in its article and 21 October 1428 - 17 May 1429 on Wikidata (the map follows the article), Sluys is dated 24 June 1340 in the database while the war article has the fleet sailing on 22 June, and Baugé is 21 or 22 March 1421. The site of La Rochelle is the sea off the port. Troop numbers are estimates.",
+ "intro": "The Hundred Years' War was a series of wars between the English Plantagenet kings and the French Valois kings, fought mostly on French soil from 1337 to 1453, with long truces between the campaigns. It began as a quarrel over Gascony and over Edward III's claim to the French crown. In its Edwardian phase the English longbow won at Crécy and Poitiers, and the Treaty of Brétigny gave England a large Aquitaine. Under Charles V and Du Guesclin the French avoided pitched battle and won most of it back. After a long lull, Henry V revived the war, won at Agincourt, conquered Normandy and was named heir to France at Troyes. Joan of Arc, the coronation at Reims, Burgundy's change of sides and the new French artillery then undid it all, ending at Formigny and Castillon. The story follows the war in eighteen steps, with English-held France shaded as it grew and shrank. The routes and shaded areas are reconstructions.",
+ "outcome": "France won. England lost every continental possession except Calais, which it held until 1558, and the Valois kings emerged with a stronger state, a standing army and an artillery reputed the best in the world.",
+ "uncertainty": "Every route is a reconstruction: the chroniclers name only a few towns, so the lines for Edward's 1346 march, the two Black Prince raids, the 1359 invasion, Gaunt's 1373 march across France, Henry's 1415 march and Joan's road to Reims run through the places they name and are schematic between them. The shaded English-held area is a set of hulls drawn around towns, not a border; the extent of the Brétigny gains, of the 1372 remnant and of the Lancastrian conquest of 1420 had ragged and changing edges, and many towns inside them held for the other side. Some figures are disputed. French losses at Poitiers are given as 5,800 killed in one account, and elsewhere as about 2,500 men-at-arms killed, with 3,300 common soldiers dead by English accounts or 700 by French ones. For La Rochelle in 1372 the Spanish naval historian Cesáreo Fernández Duro claims 400 English knights and 8,000 soldiers taken prisoner, while English chronicles speak of about 1,500 casualties, 800 dead and 160 to 400 prisoners. At Agincourt most primary sources have the English outnumbered several times; Anne Curry, working from administrative records, put the French at 12,000 and the English at 9,000, while Juliet Barker, Jonathan Sumption and Clifford Rogers criticised her reliance on those records. Charles VII's coronation is dated 16 July 1429 in one account; in another Reims opened its gates on 16 July and the consecration took place the next morning. The site of La Rochelle is the sea off the port.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -71,6 +71,26 @@
   {
    "title": "Bertrand du Guesclin - Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Bertrand_du_Guesclin",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Sluys - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Sluys",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Poitiers - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Poitiers",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of La Rochelle - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_La_Rochelle",
+   "kind": "web"
+  },
+  {
+   "title": "Joan of Arc - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Joan_of_Arc",
    "kind": "web"
   }
  ],
@@ -687,12 +707,16 @@
      49.5877
     ],
     [
-     -0.9,
-     49.4
+     -1.33,
+     49.42
     ],
     [
-     -0.6312,
-     49.291
+     -1.2,
+     49.22
+    ],
+    [
+     -0.75,
+     49.17
     ],
     [
      -0.3636,
@@ -1207,14 +1231,6 @@
     [
      2.1414,
      50.4633
-    ],
-    [
-     1.95,
-     50.75
-    ],
-    [
-     1.8538,
-     50.9525
     ]
    ],
    "active": false,
@@ -1308,7 +1324,7 @@
    "id": "homage-ends",
    "title": "Gascony confiscated, a crown claimed",
    "time": "May 1337 - early 1340",
-   "narrative": "The war grew out of a feudal quarrel. Edward III of England held Gascony, the last scrap of the old Aquitaine, as a vassal of the French crown, and in May 1337 Philip VI's council declared the duchy forfeit because Edward had sheltered Philip's enemy Robert d'Artois. Edward answered by challenging Philip's right to the throne itself, which he claimed through his mother Isabella, daughter of Philip IV. In January 1340 the great Flemish towns of Ghent, Ypres and Bruges proclaimed him king of France, and he took the title and the arms. Flanders mattered because its weavers depended on English wool, and the English wool tax paid for much of the war.",
+   "narrative": "The war grew out of a feudal quarrel. Edward III of England held Gascony, the last scrap of the old Aquitaine, as a vassal of the French crown, and in May 1337 Philip VI's council declared the duchy forfeit because Edward had broken his obligations as a vassal and sheltered Philip's \"mortal enemy\" Robert d'Artois. Edward answered by challenging Philip's right to the throne itself, which he claimed through his mother Isabella, daughter of Philip IV. In January 1340 the great Flemish towns of Ghent, Ypres and Bruges proclaimed him king of France, and he took the title and the arms. Flanders mattered because its cloth towns depended on English wool, and English governments raised large sums by taxing it.",
    "notes": [
     {
      "at": [
@@ -1433,7 +1449,7 @@
    "id": "sluys",
    "title": "Sluys and the Breton succession",
    "time": "June 1340 - 1345",
-   "narrative": "On 22 June 1340 Edward sailed for the Flemish coast and lay off the Zwin estuary next day, where the French fleet had drawn up in a defensive formation off Sluis. The English pretended to withdraw, then, when the wind turned in the late afternoon, attacked with wind and sun behind them and all but destroyed the French. From then on England ruled the Channel and France could not invade. Edward's money soon ran out, but in 1341 the death of the Duke of Brittany set his half-brother John of Montfort against Charles of Blois, and the two kings took sides. Vannes changed hands several times, and the English-backed Montfort did not win the duchy until 1364.",
+   "narrative": "On 22 June 1340 Edward sailed for the Flemish coast and lay off the Zwin estuary next day, where the French fleet had drawn up in a defensive formation off Sluis. The English pretended to withdraw, then, when the wind turned in the late afternoon, attacked with wind and sun behind them and all but destroyed the French on 24 June. The victory gave England command of the Channel and kept France from invading. Edward's money soon ran out, but in 1341 the death of the Duke of Brittany set his half-brother John of Montfort against Charles of Blois, and the two kings took sides. Vannes changed hands several times, and the English-backed Montfort did not win the duchy until 1364.",
    "positions": {
     "english-fleet": {
      "at": [
@@ -1506,7 +1522,7 @@
     {
      "name": "Battle of Sluys",
      "wikidata": "Q871366",
-     "role": "French fleet destroyed, June 1340"
+     "role": "French fleet destroyed, 24 June 1340"
     },
     {
      "name": "Duchy of Brittany",
@@ -1551,7 +1567,7 @@
    "id": "crecy",
    "title": "Across Normandy to Crécy",
    "time": "July - 26 August 1346",
-   "narrative": "In July 1346 Edward landed on the Cotentin at St Vaast and took Caen in a single day. Philip raised a great army, and Edward marched north, pillaging, until he found the Seine crossings broken. He went south towards Paris, almost to the gates, until at Poissy his carpenters mended a half-wrecked bridge. He then turned for Flanders and crossed the Somme by the tidal ford at Blanchetaque, leaving Philip stranded behind him. Unable to shake off the French, he made a stand, and at Crécy on 26 August his longbowmen broke an assault that Philip had let loose before his army was ready. The defeat was a disaster for France.",
+   "narrative": "In July 1346 Edward landed on the Cotentin at St Vaast and took Caen in a single day. Philip raised a great army, and Edward marched north, pillaging, until he found the Seine crossings broken. He went south, dangerously close to Paris, until at Poissy his carpenters mended a half-wrecked bridge. He then turned for Flanders and crossed the Somme by the tidal ford at Blanchetaque, leaving Philip stranded behind him. Unable to shake off the French, he made a stand, and at Crécy on 26 August his longbowmen broke an assault that Philip had let loose before his army was ready. The defeat was a disaster for France.",
    "positions": {
     "english-fleet": {
      "state": "hidden"
@@ -1581,8 +1597,16 @@
        49.56072
       ],
       [
-       -0.9,
-       49.4
+       -1.33,
+       49.42
+      ],
+      [
+       -1.2,
+       49.22
+      ],
+      [
+       -0.75,
+       49.17
       ],
       [
        -0.36356,
@@ -1723,12 +1747,16 @@
        49.5877
       ],
       [
-       -0.9,
-       49.4
+       -1.33,
+       49.42
       ],
       [
-       -0.6312,
-       49.291
+       -1.2,
+       49.22
+      ],
+      [
+       -0.75,
+       49.17
       ],
       [
        -0.3636,
@@ -1798,7 +1826,7 @@
    "id": "calais",
    "title": "Calais and Neville's Cross",
    "time": "September 1346 - August 1347",
-   "narrative": "Philip appealed to his Scottish allies, and David II invaded northern England, but he was beaten and taken prisoner at Neville's Cross on 17 October 1346, which ended the Scottish threat for a time. In France Edward moved north unopposed to the Channel and laid siege to Calais, which fell in 1347 after a year of blockade. The town became the most useful prize of the war: a safe landing place where English troops could gather in northern France. It stayed in English hands long after the rest of the conquests were lost, until 1558. Behind the lines the Black Death reached Paris in 1348 and ended the fighting for years.",
+   "narrative": "Philip appealed to his Scottish allies, and David II invaded northern England, but he was beaten and taken prisoner at Neville's Cross on 17 October 1346, which greatly reduced the threat from Scotland. In France Edward moved north unopposed to the Channel and laid siege to Calais, which fell after eleven months, in August 1347. The town became an important strategic asset: a place where English troops could be kept safely in northern France. It stayed in English hands long after the rest of the conquests were lost, until 1558. The Black Death reached Paris in 1348, and a truce and the plague held the fighting in check for years.",
    "positions": {
     "philip-vi": {
      "state": "hidden"
@@ -1839,10 +1867,10 @@
    "notes": [
     {
      "at": [
-      2.710384,
-      51.357174
+      -1.59333,
+      54.7725
      ],
-     "text": "Neville's Cross (Durham): David II taken, 17 Oct 1346",
+     "text": "Neville's Cross: David II taken, 17 Oct 1346",
      "kind": "event"
     }
    ],
@@ -1857,10 +1885,10 @@
    },
    "camera": {
     "center": [
-     2.2,
-     50.6
+     0.6,
+     52.7
     ],
-    "zoom": 6.6
+    "zoom": 5.4
    },
    "entities": [
     {
@@ -1896,12 +1924,16 @@
        49.5877
       ],
       [
-       -0.9,
-       49.4
+       -1.33,
+       49.42
       ],
       [
-       -0.6312,
-       49.291
+       -1.2,
+       49.22
+      ],
+      [
+       -0.75,
+       49.17
       ],
       [
        -0.3636,
@@ -2088,7 +2120,7 @@
    "id": "black-prince",
    "title": "The Black Prince's raids and Poitiers",
    "time": "Autumn 1355 - 19 September 1356",
-   "narrative": "In 1355 Edward's son, the Black Prince, rode out of Gascony and plundered Avignonet, Castelnaudary, Carcassonne and Narbonne, a round trip of some 1,086 kilometres. In August 1356 he set out again from Bergerac with about 6,000 men, hoping to meet two other English forces on the Loire, and ravaged Auvergne, Limousin and Berry but could not take Bourges. By September he faced King John II's much larger army alone. At Poitiers on 19 September the French attacked in four waves and each was beaten off; a mounted flank attack under the captal de Buch trapped the last, and John and one of his sons were taken. About 5,800 Frenchmen died and 2,000 to 3,000 men-at-arms were captured.",
+   "narrative": "In 1355 Edward's son, the Black Prince, rode out of Gascony and plundered Avignonet, Castelnaudary, Carcassonne and Narbonne, a round trip of some 1,086 kilometres. In August 1356 he set out again from Bergerac with about 6,000 men, hoping to meet two other English forces on the Loire, and ravaged Auvergne, Limousin and Berry but could not take Bourges. By September he faced King John II's much larger army alone. At Poitiers on 19 September the French attacked in four waves and each was beaten off; a mounted flank attack under the captal de Buch trapped the last, and John and one of his sons were taken, with 2,000 to 3,000 men-at-arms. About 2,500 French men-at-arms were killed; the dead among the common soldiers were 3,300 by English accounts and 700 by French ones.",
    "positions": {
     "edward": {
      "state": "hidden"
@@ -2226,6 +2258,9 @@
     }
    ],
    "features": {
+    "edward-1346": {
+     "active": false
+    },
     "calais": {
      "state": "held",
      "held_by": "england",
@@ -2910,7 +2945,7 @@
    "id": "war-resumes",
    "title": "The war resumes: Du Guesclin's recovery",
    "time": "1369 - June 1372",
-   "narrative": "When the Gascon lords appealed, the Black Prince answered that he would come to Paris with sixty thousand men, and war broke out again. Charles V declared the English fiefs forfeit, and by the end of 1369 Aquitaine was in revolt. Du Guesclin, recalled from Castile and made Constable on 2 October 1370, shattered the remnant of Robert Knolles' army at Pontvallain that December and then reconquered Poitou and Saintonge, and the sick Black Prince went home in January 1371. In June 1372 a Franco-Castilian fleet destroyed the English fleet off La Rochelle, taking more than 400 knights and 8,000 soldiers. Du Guesclin's strategy was to avoid pitched battle and strike weak columns.",
+   "narrative": "When the Gascon lords appealed, the Black Prince answered that he would come to Paris with sixty thousand men, and war broke out again. Charles V declared the English fiefs forfeit, and by the end of 1369 Aquitaine was in revolt. Du Guesclin, recalled from Castile and made Constable on 2 October 1370, defeated the remnant of Robert Knolles' army at Pontvallain that December and then reconquered Poitou and Saintonge, and the sick Black Prince went home in January 1371. In June 1372 a Castilian fleet, allied to France, burned or captured the whole English fleet off La Rochelle and took its commander, the Earl of Pembroke. Du Guesclin's strategy was to avoid pitched battle and strike weak columns.",
    "positions": {
     "du-guesclin": {
      "at": [
@@ -2947,7 +2982,7 @@
       -2.318686,
       46.301598
      ],
-     "text": "1372: 400 knights and 8,000 men taken at sea",
+     "text": "1372: English fleet lost, Pembroke taken",
      "kind": "capture"
     }
    ],
@@ -3573,7 +3608,7 @@
    "id": "agincourt",
    "title": "Harfleur and Agincourt",
    "time": "August - 25 October 1415",
-   "narrative": "Henry V, who had put his claim to Charles VI and been mocked, landed near the Seine in August 1415 and spent more than five weeks taking Harfleur, which surrendered on 22 September. With the season nearly gone he led some 9,000 of his survivors north-east towards Calais, a march that was also a defiance. The French held the Somme and forced him south to the fords at Béthencourt and Voyennes, and he covered some 420 kilometres in two and a half weeks, hungry and sick. At Agincourt on 25 October his archers and dismounted men-at-arms beat a French army several times larger, which cost France roughly 6,000 dead, many of them great nobles.",
+   "narrative": "Henry V, whose claims the French had rejected and, the English felt, mocked, landed near the Seine in August 1415 and besieged Harfleur, which held out longer than expected and surrendered on 22 September. With the season nearly gone he led some 9,000 of his survivors north-east towards Calais, a march that was also a defiance. The French held the Somme and forced him south to the fords at Béthencourt and Voyennes, and he covered some 420 kilometres in two and a half weeks, hungry and sick. At Agincourt on 25 October his archers and dismounted men-at-arms beat a much larger French army, which cost France roughly 6,000 dead, many of them great nobles.",
    "positions": {
     "henry-v": {
      "at": [
@@ -3626,14 +3661,6 @@
       [
        2.3,
        50.35
-      ],
-      [
-       2.14139,
-       50.46333
-      ],
-      [
-       1.95,
-       50.75
       ],
       [
        2.099007,
@@ -3795,14 +3822,6 @@
       [
        2.1414,
        50.4633
-      ],
-      [
-       1.95,
-       50.75
-      ],
-      [
-       1.8538,
-       50.9525
       ]
      ]
     },
@@ -4019,7 +4038,7 @@
    "id": "troyes",
    "title": "Normandy conquered; the Treaty of Troyes",
    "time": "1417 - 1422",
-   "narrative": "Henry took Caen in 1417 and, after a siege from July 1418, Rouen on 19 January 1419, making Normandy English for the first time in two centuries. Burgundy, which had taken Paris in 1418, became his ally after Duke John the Fearless was murdered in 1419. By the Treaty of Troyes of May 1420 Henry married Catherine, Charles VI's daughter, and was made heir to the French throne, the Dauphin being declared illegitimate. In March 1421 the Duke of Clarence was killed at Baugé by a Franco-Scottish force. Henry took Meaux after seven months, but died of illness on 31 August 1422, followed by Charles VI in October, leaving an infant, Henry VI.",
+   "narrative": "Henry took Caen in 1417 and, after a siege from July 1418, Rouen on 19 January 1419, making Normandy English for the first time in two centuries. He made a formal alliance with Burgundy, which had taken Paris in 1418; its duke, John the Fearless, was murdered in 1419. By the Treaty of Troyes of May 1420 Henry married Catherine, Charles VI's daughter, and was made heir to the French throne, the Dauphin being declared illegitimate. In March 1421 the Duke of Clarence was killed at Baugé by a Franco-Scottish force. Henry took Meaux after seven months, but died of illness on 31 August 1422, followed by Charles VI in October, leaving an infant, Henry VI.",
    "positions": {
     "henry-v": {
      "state": "hidden",
@@ -4050,15 +4069,15 @@
        49.44046
       ],
       [
-       2.32004,
-       48.85889
+       2.6,
+       48.6
       ],
       [
        3.912412,
        48.369106
       ]
      ],
-     "label": "1417-20: Caen, Rouen, Paris, Troyes",
+     "label": "1417-20: Caen, Rouen, Troyes",
      "conjectural": true
     }
    ],
@@ -4392,7 +4411,7 @@
    "id": "orleans",
    "title": "Verneuil and the siege of Orléans",
    "time": "August 1424 - May 1429",
-   "narrative": "The Duke of Bedford ruled English France for the infant Henry VI. At Verneuil on 17 August 1424 his archers fought to deadly effect and virtually wiped out the Dauphin's field army and its Scots. In October 1428 the English and Burgundians laid siege to Orléans, key to the Loire; contemporaries thought its fall would complete Henry V's dream of conquering France. Food ran short, and the city seemed doomed. In April 1429 Joan of Arc, who said that visions had told her to drive out the English, persuaded the Dauphin to let her go to its relief and entered the city on 29 April. Within days the French stormed the English redoubts and the siege collapsed on 8 May.",
+   "narrative": "The Duke of Bedford ruled English France for the infant Henry VI. At Verneuil on 17 August 1424 his archers fought to deadly effect and virtually wiped out the Dauphin's field army and its Scots. In October 1428 the English and Burgundians laid siege to Orléans, key to the Loire; contemporaries thought its fall would complete Henry V's dream of conquering France. Food ran short, and the city looked likely to be forced to surrender. In April 1429 Joan of Arc, who said that visions had told her to drive out the English, persuaded the Dauphin to let her go to its relief and entered the city on 29 April. Within days the French stormed the English redoubts and the siege collapsed on 8 May.",
    "positions": {
     "bedford": {
      "at": [
@@ -4410,8 +4429,8 @@
     },
     "joan": {
      "at": [
-      1.88206,
-      47.884514
+      1.93572,
+      47.893507
      ],
      "state": "ready"
     }
@@ -4422,16 +4441,24 @@
      "type": "advance",
      "path": [
       [
-       1.506446,
-       47.776595
+       1.439372,
+       47.67767
       ],
       [
-       1.5,
-       47.78
+       1.6,
+       47.75
       ],
       [
-       1.88206,
-       47.884514
+       1.95,
+       47.83
+      ],
+      [
+       2.03,
+       47.88
+      ],
+      [
+       1.93572,
+       47.893507
       ]
      ],
      "conjectural": true
@@ -4505,7 +4532,7 @@
    "id": "reims-coronation",
    "title": "Patay and the road to Reims",
    "time": "June - September 1429",
-   "narrative": "Inspired by Joan, the French took the English strongholds along the Loire. The English fell back pursued by a French army, and near Patay the French cavalry broke through a unit of longbowmen sent to block the road and rode down the retreating army, killing 2,200 men and capturing the commander, John Talbot. The way to Reims was open, and the Dauphin was crowned Charles VII there on 16 July 1429. The momentum did not last: an attempt on Paris was beaten off on 8 September and Charles withdrew behind the Loire. Henry VI was crowned king of England on 5 November.",
+   "narrative": "Inspired by Joan, the French took several English strongholds along the Loire. The English fell back pursued by a French army, and near Patay the French cavalry broke through a unit of longbowmen sent to block the road and rode down the retreating army. The English lost 2,200 men, and their commander, John Talbot, was captured. The way to Reims was open: Troyes, with a small English and Burgundian garrison, surrendered when Joan made ready to storm it, Reims opened its gates on 16 July 1429, and the Dauphin was crowned Charles VII there. The momentum did not last: an attempt on Paris was beaten off on 8 September and Charles withdrew behind the Loire. Henry VI was crowned king of England on 5 November.",
    "positions": {
     "bedford": {
      "state": "hidden"
@@ -4551,8 +4578,8 @@
      "type": "march",
      "path": [
       [
-       1.88206,
-       47.884514
+       1.93572,
+       47.893507
       ],
       [
        1.69583,
@@ -4619,12 +4646,12 @@
     {
      "name": "Battle of Patay",
      "wikidata": "Q648535",
-     "role": "27 June 1429"
+     "role": "18 June 1429"
     },
     {
      "name": "Charles VII of France",
      "wikidata": "Q133372",
-     "role": "crowned at Reims, 16 July"
+     "role": "crowned at Reims, July 1429"
     },
     {
      "name": "John Talbot, 1st Earl of Shrewsbury",
@@ -4651,7 +4678,12 @@
      "active": true,
      "state": "held",
      "held_by": "france",
-     "label": "Reims (coronation, 16 July 1429)"
+     "label": "Reims (coronation, July 1429)"
+    },
+    "troyes": {
+     "state": "captured",
+     "held_by": "france",
+     "label": "Troyes (surrenders, July 1429)"
     },
     "joan-march": {
      "active": true,
@@ -4713,7 +4745,7 @@
    "id": "burgundy-turns",
    "title": "Joan taken; Burgundy changes sides",
    "time": "May 1430 - September 1435",
-   "narrative": "Joan was captured by the Burgundians at the siege of Compiègne on 23 May 1430 and sold to the English, who tried her at Rouen under Bishop Pierre Cauchon; she was burned on 30 May 1431. The English crowned Henry VI king of France at Notre-Dame on 16 December 1431, but their fortunes now turned. Their council could not agree whether to defend Normandy, Calais or to make peace, and their demands at the congress of Arras in 1435 were unrealistic. A few days after it closed, Philip the Good, Duke of Burgundy, made peace with Charles VII, returning Paris to him. Bedford had died on 14 September 1435, and the Duke of York replaced him.",
+   "narrative": "Joan was captured by the Burgundians at the siege of Compiègne on 23 May 1430 and sold to the English, who tried her at Rouen under Bishop Pierre Cauchon; she was burned on 30 May 1431. The English crowned Henry VI king of France at Notre-Dame on 16 December 1431, but their fortunes now turned. Their council could not agree whether to defend Normandy, Calais or to make peace, and at the congress of Arras in 1435 their demands seem to have been unrealistic. A few days after it closed, Philip the Good, Duke of Burgundy, made peace with Charles VII, returning Paris to him. Bedford had died on 14 September 1435, and the Duke of York replaced him.",
    "positions": {
     "english-loire": {
      "state": "hidden"
@@ -4822,9 +4854,12 @@
     },
     "compiegne": {
      "active": true,
-     "state": "captured",
-     "held_by": "england",
+     "state": "held",
+     "held_by": "france",
      "label": "Compiègne (Joan taken, 1430)"
+    },
+    "troyes": {
+     "active": false
     },
     "paris": {
      "state": "captured",
@@ -5052,7 +5087,7 @@
    "id": "normandy-lost",
    "title": "Normandy lost: Formigny",
    "time": "1449 - 1450",
-   "narrative": "Truces gave Charles VII time to build a professional army and the finest artillery in the world, and a castle that once needed a long siege could now fall in days. By 1449 the French had retaken Rouen. On 15 April 1450 an English army sent to relieve Caen was caught at Formigny by the Count of Clermont's French army and was close to winning when Arthur de Richemont's force fell on its flank and rear and routed it. Normandy, the last of the Lancastrian conquests in the north, was lost, and Charles VII turned his efforts to Gascony, the last province still in English hands.",
+   "narrative": "Truces gave Charles VII time to build a professional army and an artillery reputed the best in the world, and a castle that once needed a long siege could now fall in days. By 1449 the French had retaken Rouen. On 15 April 1450 an English army sent to relieve Caen was caught at Formigny by the Count of Clermont's French army and was close to winning when Arthur de Richemont's force fell on its flank and rear and routed it. Normandy was lost, and Charles VII turned his efforts to Gascony, the last province still in English hands.",
    "positions": {
     "joan": {
      "state": "hidden"
@@ -5163,6 +5198,9 @@
      "state": "captured",
      "held_by": "france",
      "label": "Rouen (French again, 1449)"
+    },
+    "harfleur": {
+     "active": false
     },
     "formigny": {
      "active": true,
@@ -5279,7 +5317,7 @@
    "id": "bordeaux",
    "title": "Bordeaux falls twice",
    "time": "June 1451 - October 1452",
-   "narrative": "With Normandy secured, Charles turned to Gascony, the last English province. Bordeaux, its capital, surrendered to the French on 30 June 1451. The Gascons, who had little love for French rule, still felt English, and on 23 October 1452 John Talbot, the old commander of Patay and Orléans, returned with an army and took Bordeaux back. The French then marched on the province again.",
+   "narrative": "With Normandy secured, Charles turned to Gascony, the last English province. Bordeaux, its capital, surrendered to the French on 30 June 1451. Largely because of the Gascons' English sympathies, this was reversed on 23 October 1452, when John Talbot, the old commander of Patay and Orléans, returned with an army and retook the city. The French then marched on the province again.",
    "positions": {
     "english-relief": {
      "state": "hidden"
@@ -5311,8 +5349,8 @@
        44.886196
       ],
       [
-       0.1,
-       44.9
+       -0.3,
+       44.86
       ],
       [
        -0.503941,

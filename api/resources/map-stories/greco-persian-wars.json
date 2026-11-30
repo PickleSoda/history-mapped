@@ -27,9 +27,9 @@
   ],
   "zoom": 5.0
  },
- "intro": "The Greco-Persian Wars were fifty years of fighting between the Achaemenid Empire and the Greek city-states, from the Ionian Revolt of 499 BC to the last Athenian expedition to Cyprus in 449. They began when the Greek cities of Asia Minor rose against their Persian-appointed tyrants and burnt Sardis with help from Athens and Eretria. Darius crushed the revolt and then set out to punish Athens: Mardonius's expedition of 492 ended in a storm off Mount Athos, and the force of Datis and Artaphernes was beaten at Marathon in 490. Xerxes returned in 480 with an army and fleet he had spent years preparing, bridging the Hellespont and cutting a canal through the Athos peninsula, and was stopped at sea at Salamis and on land at Plataea and Mycale. The Greeks then took the offensive under the Delian League, won at the Eurymedon, lost a task force in Egypt and ended with a peace whose very existence is debated. The routes and shaded areas below are reconstructions.",
- "outcome": "Greek victory: Persia lost Europe and the Aegean coast, the Ionian cities were freed, and Athens grew from leader of the Delian League into an empire.",
- "uncertainty": "Almost every route is reconstructed: Herodotus names few places on the marches, so the lines of Mardonius, Xerxes and the withdrawal run through towns the sources mention and are otherwise schematic, as are all sea tracks, including the course of Datis and Artaphernes and the Athenian voyages to Egypt and Cyprus. The shaded areas are hulls drawn around named places, not borders. The bridge site at Abydos and Sestos, the Eurymedon mouth, the Vale of Tempe, Larissa and Lamia are approximate. Sources disagree on dates: Wikidata puts Artemisium on 21-23 July but the war article has it simultaneous with Thermopylae in mid-August; the Plataea section is headed June 479 while the battle article says August; the Eurymedon is 469 or 466; the Egyptian expedition is dated only to the end of the 460s, and its years here are approximate. Whether the Peace of Callias existed is unresolved, and the Eion garrisons are placed from the article's general account.",
+ "intro": "The Greco-Persian Wars were fifty years of fighting between the Achaemenid Empire and the Greek city-states, from the Ionian Revolt of 499 BC to the Athenian withdrawal from Cyprus in 449. They began when the Greek cities of Asia Minor rose against their Persian-appointed tyrants and burnt Sardis with help from Athens and Eretria. Darius crushed the revolt and then set out to punish Athens and Eretria: Mardonius's expedition of 492 was halted when its fleet was wrecked in a storm off Mount Athos, and the force of Datis and Artaphernes was beaten at Marathon in 490. Xerxes invaded in person in 480 with an army and fleet he had spent years preparing, bridging the Hellespont and cutting a canal through the Athos peninsula, and his invasion was broken at Salamis, Plataea and Mycale. The Greeks then took the offensive under the Delian League, won at the Eurymedon, lost a task force in Egypt and ended with a peace whose very existence is debated.",
+ "outcome": "Greek victory: Persian forces withdrew from the Greek lands of Europe and Ionia, the Ionian cities regained their independence, and the Athens-led Delian League became an Athenian empire.",
+ "uncertainty": "Almost every route is reconstructed: the marches of Mardonius and Xerxes run through towns named in the accounts and are otherwise schematic, as are all sea tracks, including the passages round Cape Sounion and through the Euripus. The shaded areas are hulls around named places, not borders. The bridge site by Abydos and Sestos, the Eurymedon mouth, Tempe, Larissa and Lamia are approximate; Prosopitis is not placed. Dates vary: Thermopylae is dated 21-23 July, 20 August or 8-10 September 480, and Artemisium, fought at the same time, 21-23 July or August or September; Plataea and Mycale are dated to August 479 (27 or 28 August in Paul Rahe's estimate) but also to June 479; the Eurymedon is 469 or 466. The stand-off before Plataea is given as eleven days, while a day-by-day account has the armies facing each other eight days and the retreat and battle on the thirteenth day after the Greeks arrived. The Egyptian expedition is placed towards the end of the 460s and generally thought to have begun in 460; the siege of Memphis is given as three years, or as probably at least four (459-455); the Egyptian rebels fought on until 454. Whether the Peace of Callias existed is unresolved; its date is usually placed after the Eurymedon or after Salamis-in-Cyprus. Doriscus was never taken; its garrison was probably recalled around 465.",
  "legend": [
   {
    "swatch": "#6d28d9",
@@ -71,6 +71,31 @@
   {
    "title": "Peace of Callias - Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Peace_of_Callias",
+   "kind": "web"
+  },
+  {
+   "title": "Wars of the Delian League - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wars_of_the_Delian_League",
+   "kind": "web"
+  },
+  {
+   "title": "Ionian Revolt - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ionian_Revolt",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Thermopylae - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Thermopylae",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Artemisium - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Artemisium",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of the Eurymedon - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Eurymedon",
    "kind": "web"
   }
  ],
@@ -159,7 +184,7 @@
    "id": "persian-sardis",
    "side": "persia",
    "kind": "army",
-   "label": "Persian garrison at Sardis"
+   "label": "Persian relief force"
   },
   {
    "id": "persian-caria",
@@ -668,7 +693,7 @@
   {
    "id": "eurymedon",
    "kind": "site",
-   "label": "Eurymedon, c. 466",
+   "label": "Eurymedon, 469 or 466",
    "at": [
     31.17306,
     36.83
@@ -1256,20 +1281,24 @@
      36.5
     ],
     [
-     33.9482,
-     36.3538
+     34.3984,
+     36.251
     ],
     [
-     33.0,
-     36.2
+     33.9,
+     36.0
     ],
     [
-     32.166,
-     36.1724
+     32.8,
+     35.88
     ],
     [
-     31.3326,
-     36.1391
+     32.0348,
+     35.9582
+    ],
+    [
+     31.2681,
+     36.0315
     ],
     [
      30.5,
@@ -1288,8 +1317,16 @@
      36.0913
     ],
     [
-     27.4444,
-     36.2974
+     28.2,
+     36.2
+    ],
+    [
+     28.35,
+     36.5
+    ],
+    [
+     27.575,
+     36.5025
     ],
     [
      26.8,
@@ -1304,16 +1341,32 @@
      37.0833
     ],
     [
-     25.1,
-     37.6
+     25.3,
+     37.3
     ],
     [
-     24.7,
-     38.05
+     25.08,
+     37.45
     ],
     [
-     24.2,
-     38.2
+     24.88,
+     37.62
+    ],
+    [
+     24.6,
+     37.85
+    ],
+    [
+     24.25,
+     37.95
+    ],
+    [
+     24.08,
+     38.08
+    ],
+    [
+     24.05,
+     38.22
     ],
     [
      23.8022,
@@ -1556,24 +1609,44 @@
    "side": "greeks",
    "line": [
     [
-     23.5667,
-     37.9514
+     23.4,
+     37.75
     ],
     [
-     24.2,
-     37.7
+     23.45,
+     37.64
     ],
     [
-     25.2,
+     23.95,
      37.6
     ],
     [
-     26.2,
-     37.7
+     24.4,
+     37.5
     ],
     [
-     26.8333,
-     37.75
+     24.9,
+     37.3
+    ],
+    [
+     25.25,
+     37.36
+    ],
+    [
+     25.6,
+     37.3
+    ],
+    [
+     26.4,
+     37.45
+    ],
+    [
+     26.75,
+     37.6
+    ],
+    [
+     26.95,
+     37.65
     ]
    ],
    "active": false,
@@ -1591,124 +1664,140 @@
      37.9514
     ],
     [
-     24.1844,
-     37.8273
+     23.68,
+     37.82
+    ],
+    [
+     23.95,
+     37.6
+    ],
+    [
+     24.4,
+     37.5
     ],
     [
      24.8,
-     37.7
+     37.3
     ],
     [
-     25.654,
-     37.353
+     25.6807,
+     36.8032
     ],
     [
-     26.5,
-     37.0
+     26.55,
+     36.3
     ],
     [
-     27.1724,
-     36.6704
+     27.0767,
+     36.0411
     ],
     [
-     27.8391,
-     36.337
+     27.6,
+     35.78
     ],
     [
      28.5,
-     36.0
+     35.65
     ],
     [
-     29.343,
-     35.5391
+     29.3405,
+     35.3057
     ],
     [
-     30.1763,
-     35.0724
+     30.1738,
+     34.9557
     ],
     [
      31.0,
      34.6
     ],
     [
-     31.9988,
-     34.7041
+     31.9509,
+     34.5287
     ],
     [
-     33.0,
-     34.8
+     32.9,
+     34.45
     ],
     [
-     33.9,
-     35.1833
-    ],
-    [
-     32.9351,
-     35.2632
-    ],
-    [
-     31.9684,
-     35.3355
+     31.9517,
+     34.6037
     ],
     [
      31.0,
-     35.4
+     34.75
     ],
     [
-     30.005,
-     35.6083
+     30.1733,
+     35.079
     ],
     [
-     29.005,
-     35.8083
+     29.34,
+     35.4024
     ],
     [
-     28.0,
-     36.0
+     28.5,
+     35.72
     ],
     [
-     27.3391,
-     36.337
+     27.6,
+     35.8
     ],
     [
-     26.6724,
-     36.6704
+     26.8062,
+     36.4027
     ],
     [
      26.0,
      37.0
     ],
     [
-     25.8363,
-     37.6669
+     25.8036,
+     37.667
     ],
     [
-     25.6697,
-     38.3336
+     25.6037,
+     38.3337
     ],
     [
-     25.5,
+     25.4,
      39.0
     ],
     [
-     25.7482,
-     39.5003
+     25.75,
+     39.75
     ],
     [
-     26.0,
+     26.15,
      40.0
     ],
     [
-     26.4974,
-     40.3511
+     26.21,
+     40.03
     ],
     [
-     27.0,
-     40.7
+     26.39,
+     40.15
     ],
     [
-     27.9895,
-     40.861
+     26.39,
+     40.2
+    ],
+    [
+     26.62,
+     40.37
+    ],
+    [
+     26.85,
+     40.45
+    ],
+    [
+     27.5,
+     40.8
+    ],
+    [
+     28.2406,
+     40.9091
     ],
     [
      28.9836,
@@ -1730,24 +1819,44 @@
      37.94
     ],
     [
-     24.2,
-     38.3
+     23.68,
+     37.82
     ],
     [
-     24.4972,
-     38.9504
+     23.95,
+     37.6
+    ],
+    [
+     24.15,
+     37.55
+    ],
+    [
+     24.22,
+     37.75
+    ],
+    [
+     24.45,
+     37.9
+    ],
+    [
+     24.75,
+     38.1
+    ],
+    [
+     24.7747,
+     38.85
     ],
     [
      24.8,
      39.6
     ],
     [
-     24.7311,
-     40.1471
+     24.7007,
+     40.05
     ],
     [
-     24.6611,
-     40.6942
+     24.6,
+     40.5
     ],
     [
      24.1,
@@ -1773,32 +1882,56 @@
      37.94
     ],
     [
-     24.2225,
-     37.6214
+     23.68,
+     37.82
+    ],
+    [
+     23.95,
+     37.6
+    ],
+    [
+     24.4,
+     37.5
     ],
     [
      24.8,
      37.3
     ],
     [
-     25.7059,
-     36.8034
+     25.6807,
+     36.8032
     ],
     [
-     26.6,
+     26.55,
      36.3
     ],
     [
-     27.5524,
-     36.1037
+     27.0767,
+     36.0411
+    ],
+    [
+     27.6,
+     35.78
     ],
     [
      28.5,
-     35.9
+     35.85
     ],
     [
-     29.522,
-     36.2162
+     29.0495,
+     35.9263
+    ],
+    [
+     29.6,
+     36.0
+    ],
+    [
+     30.45,
+     36.12
+    ],
+    [
+     30.65,
+     36.45
     ],
     [
      30.5522,
@@ -1820,60 +1953,20 @@
    "side": "greeks",
    "line": [
     [
-     23.64,
-     37.94
+     32.9,
+     34.45
     ],
     [
-     24.2225,
-     37.6214
+     32.663,
+     33.7671
     ],
     [
-     24.8,
-     37.3
+     32.4297,
+     33.0838
     ],
     [
-     25.6555,
-     36.803
-    ],
-    [
-     26.5,
-     36.3
-    ],
-    [
-     27.5044,
-     35.9541
-    ],
-    [
-     28.5,
-     35.6
-    ],
-    [
-     29.3415,
-     35.2057
-    ],
-    [
-     30.1748,
-     34.8057
-    ],
-    [
-     31.0,
-     34.4
-    ],
-    [
-     31.4718,
-     33.9351
-    ],
-    [
-     31.9384,
-     33.4684
-    ],
-    [
-     32.4,
-     33.0
-    ],
-    [
-     32.0977,
-     32.3004
+     32.2,
+     32.4
     ],
     [
      31.8,
@@ -1907,24 +2000,36 @@
      37.94
     ],
     [
-     24.2225,
-     37.6214
+     23.68,
+     37.82
+    ],
+    [
+     23.95,
+     37.6
+    ],
+    [
+     24.4,
+     37.5
     ],
     [
      24.8,
      37.3
     ],
     [
-     25.7059,
-     36.8034
+     25.6807,
+     36.8032
     ],
     [
-     26.6,
+     26.55,
      36.3
     ],
     [
-     27.5542,
-     35.9537
+     27.0767,
+     36.0411
+    ],
+    [
+     27.6,
+     35.78
     ],
     [
      28.5,
@@ -1951,8 +2056,16 @@
      34.5
     ],
     [
-     33.114,
-     34.7127
+     33.0,
+     34.48
+    ],
+    [
+     33.45,
+     34.68
+    ],
+    [
+     33.68,
+     34.85
     ],
     [
      33.6305,
@@ -1968,7 +2081,7 @@
    "id": "ionian-revolt",
    "title": "The Ionian Revolt and the burning of Sardis",
    "time": "499-498 BC",
-   "narrative": "In 499 BC Aristagoras, tyrant of Miletus, joined the Persian satrap Artaphernes in an expedition to take Naxos. It was a debacle, and Aristagoras, fearing for his place, chose to raise all Ionia against King Darius. The cities threw out their Persian-appointed tyrants. In 498, with troops from Athens and Eretria, the rebels marched inland from Ephesus, took the satrapal capital Sardis and burnt it. On the way back to the coast the Persians caught them and beat them at Ephesus. It was the rebels' only offensive; Darius is said to have vowed to punish Athens and Eretria.",
+   "narrative": "In 499 BC Aristagoras, tyrant of Miletus, joined the Persian satrap Artaphernes in an expedition to take Naxos. It was a debacle, and Aristagoras, fearing for his place, chose to raise all Ionia against King Darius. The cities threw out their Persian-appointed tyrants. In 498, with troops from Athens and Eretria, the rebels marched inland from Ephesus and took the lower city of Sardis, the satrapal capital, which burnt while Artaphernes held the citadel. On the way back to the coast the Persians caught them and beat them at Ephesus. It was the rebels' only offensive; Darius is said to have vowed to punish Athens and Eretria.",
    "positions": {
     "persian-sardis": {
      "at": [
@@ -2088,7 +2201,7 @@
     {
      "name": "Sardis",
      "wikidata": "Q232615",
-     "role": "burnt by the rebels"
+     "role": "lower city burnt, 498"
     }
    ],
    "features": {
@@ -2136,7 +2249,7 @@
    "id": "lade-miletus",
    "title": "Caria, Lade and the fall of Miletus",
    "time": "497-493 BC",
-   "narrative": "In 497 the Persians struck back in three columns, but the revolt had spread to Caria and the largest army went there instead. It was destroyed in an ambush at Pedasus, and the war stalled through 496 and 495. In 494 the regrouped Persian army and fleet made straight for Miletus. The Ionian fleet came out to defend it at Lade, but the Samians defected and the Persians won decisively. Miletus was besieged and taken; most of its men were killed and its women and children enslaved. In 493 the Persians reduced the remaining coastal cities and imposed a settlement on Ionia that the sources call fair.",
+   "narrative": "In 497 the Persians struck back in three columns, but the revolt had spread to Caria and the largest army went there instead. It was destroyed in an ambush at Pedasus, and the war stalled through 496 and 495. In 494 the regrouped Persian army and fleet made straight for Miletus. The Ionian fleet came out to defend it at Lade, but the Samians defected and the Persians won decisively. Miletus was besieged and taken; most of its men were killed and its women and children enslaved. In 493 the Persians reduced the remaining coastal cities and imposed a peace settlement on Ionia that was considered just and fair.",
    "positions": {
     "ionians": {
      "state": "hidden"
@@ -2531,7 +2644,7 @@
   {
    "id": "eretria",
    "title": "Datis and Artaphernes: Naxos and Eretria",
-   "time": "Summer 490 BC",
+   "time": "490 BC",
    "narrative": "In 490 Datis and Artaphernes, the satrap's son, took an amphibious force from Cilicia. At Rhodes Datis besieged Lindos without success; at Naxos the Persians burnt the city and temples and enslaved those they caught. They then island-hopped across the Aegean, taking hostages and troops from each island, and landed on Euboea. The Eretrians did not oppose the landing and were besieged; for six days the walls held, but on the seventh two respected citizens opened the gates. The city was razed, its shrines burnt and the survivors enslaved, as Darius had ordered.",
    "positions": {
     "mardonius-army": {
@@ -2557,8 +2670,12 @@
        36.5
       ],
       [
-       33.0,
-       36.2
+       33.9,
+       36.0
+      ],
+      [
+       32.8,
+       35.88
       ],
       [
        30.5,
@@ -2569,6 +2686,14 @@
        36.0913
       ],
       [
+       28.2,
+       36.2
+      ],
+      [
+       28.35,
+       36.5
+      ],
+      [
        26.8,
        36.5
       ],
@@ -2577,16 +2702,32 @@
        37.08333
       ],
       [
-       25.1,
-       37.6
+       25.3,
+       37.3
       ],
       [
-       24.7,
-       38.05
+       25.08,
+       37.45
       ],
       [
-       24.2,
-       38.2
+       24.88,
+       37.62
+      ],
+      [
+       24.6,
+       37.85
+      ],
+      [
+       24.25,
+       37.95
+      ],
+      [
+       24.08,
+       38.08
+      ],
+      [
+       24.05,
+       38.22
       ],
       [
        23.744822,
@@ -2666,20 +2807,24 @@
        36.5
       ],
       [
-       33.9482,
-       36.3538
+       34.3984,
+       36.251
       ],
       [
-       33.0,
-       36.2
+       33.9,
+       36.0
       ],
       [
-       32.166,
-       36.1724
+       32.8,
+       35.88
       ],
       [
-       31.3326,
-       36.1391
+       32.0348,
+       35.9582
+      ],
+      [
+       31.2681,
+       36.0315
       ],
       [
        30.5,
@@ -2698,8 +2843,16 @@
        36.0913
       ],
       [
-       27.4444,
-       36.2974
+       28.2,
+       36.2
+      ],
+      [
+       28.35,
+       36.5
+      ],
+      [
+       27.575,
+       36.5025
       ],
       [
        26.8,
@@ -2714,16 +2867,32 @@
        37.0833
       ],
       [
-       25.1,
-       37.6
+       25.3,
+       37.3
       ],
       [
-       24.7,
-       38.05
+       25.08,
+       37.45
       ],
       [
-       24.2,
-       38.2
+       24.88,
+       37.62
+      ],
+      [
+       24.6,
+       37.85
+      ],
+      [
+       24.25,
+       37.95
+      ],
+      [
+       24.08,
+       38.08
+      ],
+      [
+       24.05,
+       38.22
       ],
       [
        23.8022,
@@ -2743,7 +2912,7 @@
    "id": "marathon",
    "title": "Marathon",
    "time": "September 490 BC",
-   "narrative": "The fleet next sailed down the Attic coast and landed at the bay of Marathon, about 40 kilometres from Athens. Under Miltiades, the general with most experience of Persian fighting, the Athenians marched out to block both exits from the plain. After five days of stalemate the Persians began to re-embark, cavalry first, and the roughly 10,000 Athenians came down from the hills, routed the weaker Persian wings and then turned on the centre. Herodotus counts 6,400 Persian dead against 192 Athenians. The Athenians raced back to Athens in time to stop Artaphernes landing, and the fleet went home.",
+   "narrative": "The fleet next sailed down the Attic coast and landed at the bay of Marathon, about 40 kilometres from Athens. Under Miltiades, the general with most experience of Persian fighting, the Athenians marched out to block both exits from the plain. After five days of stalemate the Persians began to re-embark, cavalry first, and the roughly 10,000 Athenians came down from the hills, crushed the weaker Persian foot soldiers by routing the wings, and then turned on the centre. Herodotus counts 6,400 Persian dead against 192 Athenians. The Athenians raced back to Athens in time to stop Artaphernes landing, and the fleet went home.",
    "positions": {
     "datis-fleet": {
      "at": [
@@ -2803,7 +2972,7 @@
       23.818296,
       37.992155
      ],
-     "text": "6,400 Persians and 192 Athenians killed",
+     "text": "Herodotus: 6,400 Persian dead, 192 Athenian",
      "kind": "death"
     }
    ],
@@ -2979,8 +3148,8 @@
     },
     "xerxes-fleet": {
      "at": [
-      23.759236,
-      40.283268
+      23.97,
+      40.28
      ]
     }
    },
@@ -3042,20 +3211,24 @@
        40.55
       ],
       [
-       24.66111,
-       40.69417
+       24.6,
+       40.5
       ],
       [
-       24.4,
-       40.25
+       24.15,
+       40.42
+      ],
+      [
+       23.97,
+       40.4
       ],
       [
        23.9245,
        40.3732
       ],
       [
-       23.759236,
-       40.283268
+       23.97,
+       40.28
       ]
      ],
      "label": "through the Athos canal",
@@ -3302,8 +3475,8 @@
     },
     "allied-fleet": {
      "at": [
-      23.271477,
-      38.926795
+      23.364123,
+      39.097666
      ],
      "state": "engaged"
     }
@@ -3341,12 +3514,20 @@
      "type": "sail",
      "path": [
       [
-       23.759236,
-       40.283268
+       23.97,
+       40.28
       ],
       [
-       23.5,
-       40.2
+       24.1,
+       40.1
+      ],
+      [
+       24.0,
+       39.85
+      ],
+      [
+       23.75,
+       39.82
       ],
       [
        23.3,
@@ -3654,7 +3835,7 @@
    "id": "salamis",
    "title": "Athens burnt and Salamis",
    "time": "September 480 BC",
-   "narrative": "Attica lay open. The rest of Athens's population was evacuated to Salamis with the help of the fleet, the Peloponnesians began a wall across the Isthmus of Corinth, and Xerxes took Athens, stormed the Acropolis and ordered the city destroyed. Themistocles' deception drew the Persian fleet into the cramped straits of Salamis, where its numbers turned against it. The allied fleet sank or captured at least 200 ships and the Peloponnese was safe. Xerxes is said to have tried a causeway to Salamis, then abandoned it; fearing for the Hellespont bridges, he withdrew with most of the army.",
+   "narrative": "Attica lay open. The rest of Athens's population was evacuated to Salamis with the help of the fleet, the Peloponnesians began a wall across the Isthmus of Corinth, and Xerxes took Athens, stormed the Acropolis and ordered the city destroyed. Partly through Themistocles' deception, the fleets met in the cramped straits of Salamis, where the Persian numbers became a hindrance. The allied fleet sank or captured at least 200 ships and the Peloponnese was safe. Xerxes is said to have tried a causeway to Salamis, then abandoned it; fearing for the Hellespont bridges, he withdrew with most of the army.",
    "positions": {
     "leonidas-army": {
      "state": "hidden"
@@ -3718,12 +3899,32 @@
        39.160618
       ],
       [
+       23.6,
+       39.08
+      ],
+      [
        24.55,
        38.45
       ],
       [
+       24.75,
+       38.1
+      ],
+      [
+       24.45,
+       37.9
+      ],
+      [
        24.15,
        37.55
+      ],
+      [
+       23.95,
+       37.6
+      ],
+      [
+       23.7,
+       37.8
       ],
       [
        23.65791,
@@ -3738,20 +3939,56 @@
      "type": "sail",
      "path": [
       [
-       23.271477,
-       38.926795
+       23.364123,
+       39.097666
+      ],
+      [
+       23.05,
+       39.0
+      ],
+      [
+       23.15,
+       38.78
       ],
       [
        23.4,
-       38.7
+       38.6
       ],
       [
-       23.6,
-       38.4
+       23.59,
+       38.465
       ],
       [
-       23.75,
+       23.66,
+       38.38
+      ],
+      [
+       23.85,
+       38.345
+      ],
+      [
+       24.05,
        38.2
+      ],
+      [
+       24.08,
+       38.05
+      ],
+      [
+       24.22,
+       37.75
+      ],
+      [
+       24.15,
+       37.55
+      ],
+      [
+       23.95,
+       37.6
+      ],
+      [
+       23.68,
+       37.82
       ],
       [
        23.52105,
@@ -3765,8 +4002,8 @@
    "notes": [
     {
      "at": [
-      23.193081,
-      37.2724
+      22.898787,
+      37.804095
      ],
      "text": "Isthmus wall: the Peloponnese held",
      "kind": "event"
@@ -3814,7 +4051,7 @@
     {
      "name": "Artemisia I of Caria",
      "wikidata": "Q232128",
-     "role": "Persian squadron commander"
+     "role": "commanded ships for Xerxes"
     },
     {
      "name": "Xerxes I",
@@ -4580,27 +4817,51 @@
      "type": "sail",
      "path": [
       [
-       23.52105,
-       37.92441
+       23.4,
+       37.75
       ],
       [
-       24.2,
-       37.7
+       23.45,
+       37.64
       ],
       [
-       25.2,
+       23.95,
        37.6
       ],
       [
-       26.2,
-       37.7
+       24.4,
+       37.5
+      ],
+      [
+       24.9,
+       37.3
+      ],
+      [
+       25.25,
+       37.36
+      ],
+      [
+       25.6,
+       37.3
+      ],
+      [
+       26.4,
+       37.45
+      ],
+      [
+       26.75,
+       37.6
+      ],
+      [
+       26.95,
+       37.65
       ],
       [
        27.066482,
        37.654927
       ]
      ],
-     "label": "Leotychides to Samos and Mycale",
+     "label": "Leotychides by Delos to Samos and Mycale",
      "conjectural": true
     }
    ],
@@ -4672,24 +4933,44 @@
      "active": true,
      "line": [
       [
-       23.5667,
-       37.9514
+       23.4,
+       37.75
       ],
       [
-       24.2,
-       37.7
+       23.45,
+       37.64
       ],
       [
-       25.2,
+       23.95,
        37.6
       ],
       [
-       26.2,
-       37.7
+       24.4,
+       37.5
       ],
       [
-       26.8333,
-       37.75
+       24.9,
+       37.3
+      ],
+      [
+       25.25,
+       37.36
+      ],
+      [
+       25.6,
+       37.3
+      ],
+      [
+       26.4,
+       37.45
+      ],
+      [
+       26.75,
+       37.6
+      ],
+      [
+       26.95,
+       37.65
       ]
      ]
     },
@@ -4727,7 +5008,8 @@
      ]
     },
     "athens": {
-     "state": null
+     "state": null,
+     "label": "Athens"
     },
     "persian-479": {
      "active": false
@@ -4742,7 +5024,7 @@
    "id": "sestos-byzantium",
    "title": "Sestos, Cyprus and Byzantium",
    "time": "Autumn 479 - 478 BC",
-   "narrative": "The allied fleet sailed to the Hellespont to break the bridges and found it already done. The Peloponnesians went home, but the Athenians besieged Sestos for several months until the garrison, short of food, slipped out at night; its governor Artayctes was caught and put to death, and the bridge cables were taken home as trophies. In 478 a fleet of 20 Peloponnesian and 30 Athenian ships under Pausanias sailed to Cyprus, where it raided or subdued much of the island, and then took Byzantium, giving the allies command of the straits and the Black Sea trade.",
+   "narrative": "The allied fleet sailed to the Hellespont to break the bridges and found it already done. The Peloponnesians went home, but the Athenians besieged Sestos for several months until the garrison, short of food, slipped out at night; its governor Artayctes was caught and put to death, and the bridge cables were taken home as trophies. In 478 a fleet of 20 Peloponnesian and 30 Athenian ships and some allies, under Pausanias, sailed to Cyprus and, in Thucydides' words, \"subdued most of the island\" (Sealey reads it as a raid on the Persian garrisons), and then took Byzantium, giving the allies command of the straits and the Black Sea trade.",
    "positions": {
     "mardonius-479": {
      "state": "hidden"
@@ -4780,48 +5062,92 @@
        37.92441
       ],
       [
-       24.8,
-       37.7
+       23.68,
+       37.82
       ],
       [
-       26.5,
-       37.0
+       23.95,
+       37.6
+      ],
+      [
+       24.4,
+       37.5
+      ],
+      [
+       24.8,
+       37.3
+      ],
+      [
+       26.55,
+       36.3
+      ],
+      [
+       27.6,
+       35.78
       ],
       [
        28.5,
-       36.0
+       35.65
       ],
       [
        31.0,
        34.6
       ],
       [
-       33.0,
-       34.8
-      ],
-      [
-       33.9,
-       35.18333
+       32.9,
+       34.45
       ],
       [
        31.0,
-       35.4
+       34.75
       ],
       [
-       28.0,
-       36.0
+       28.5,
+       35.72
+      ],
+      [
+       27.6,
+       35.8
       ],
       [
        26.0,
        37.0
       ],
       [
-       25.5,
+       25.4,
        39.0
       ],
       [
-       26.0,
+       25.75,
+       39.75
+      ],
+      [
+       26.15,
        40.0
+      ],
+      [
+       26.21,
+       40.03
+      ],
+      [
+       26.39,
+       40.15
+      ],
+      [
+       26.39,
+       40.2
+      ],
+      [
+       26.62,
+       40.37
+      ],
+      [
+       26.85,
+       40.45
+      ],
+      [
+       27.5,
+       40.8
       ],
       [
        28.81678,
@@ -4850,7 +5176,7 @@
     {
      "name": "Achaemenid Empire",
      "wikidata": "Q389688",
-     "role": "expelled from Thrace and the Hellespont",
+     "role": "expelled from Sestos and Byzantium",
      "show": true
     },
     {
@@ -4867,17 +5193,12 @@
     {
      "name": "Sestos",
      "wikidata": "Q593737",
-     "role": "siege, winter 479-478"
+     "role": "besieged and taken, 479"
     },
     {
      "name": "Byzantium",
      "wikidata": "Q23725",
      "role": "taken by Pausanias, 478"
-    },
-    {
-     "name": "Salamis (Cyprus)",
-     "wikidata": "Q767089",
-     "role": "raided in 478"
     },
     {
      "name": "Pausanias",
@@ -4892,9 +5213,6 @@
      "by": "greeks",
      "label": "Byzantium (taken, 478)"
     },
-    "salamis-cyprus": {
-     "active": true
-    },
     "fleet-478": {
      "active": true,
      "line": [
@@ -4903,124 +5221,140 @@
        37.9514
       ],
       [
-       24.1844,
-       37.8273
+       23.68,
+       37.82
+      ],
+      [
+       23.95,
+       37.6
+      ],
+      [
+       24.4,
+       37.5
       ],
       [
        24.8,
-       37.7
+       37.3
       ],
       [
-       25.654,
-       37.353
+       25.6807,
+       36.8032
       ],
       [
-       26.5,
-       37.0
+       26.55,
+       36.3
       ],
       [
-       27.1724,
-       36.6704
+       27.0767,
+       36.0411
       ],
       [
-       27.8391,
-       36.337
+       27.6,
+       35.78
       ],
       [
        28.5,
-       36.0
+       35.65
       ],
       [
-       29.343,
-       35.5391
+       29.3405,
+       35.3057
       ],
       [
-       30.1763,
-       35.0724
+       30.1738,
+       34.9557
       ],
       [
        31.0,
        34.6
       ],
       [
-       31.9988,
-       34.7041
+       31.9509,
+       34.5287
       ],
       [
-       33.0,
-       34.8
+       32.9,
+       34.45
       ],
       [
-       33.9,
-       35.1833
-      ],
-      [
-       32.9351,
-       35.2632
-      ],
-      [
-       31.9684,
-       35.3355
+       31.9517,
+       34.6037
       ],
       [
        31.0,
-       35.4
+       34.75
       ],
       [
-       30.005,
-       35.6083
+       30.1733,
+       35.079
       ],
       [
-       29.005,
-       35.8083
+       29.34,
+       35.4024
       ],
       [
-       28.0,
-       36.0
+       28.5,
+       35.72
       ],
       [
-       27.3391,
-       36.337
+       27.6,
+       35.8
       ],
       [
-       26.6724,
-       36.6704
+       26.8062,
+       36.4027
       ],
       [
        26.0,
        37.0
       ],
       [
-       25.8363,
-       37.6669
+       25.8036,
+       37.667
       ],
       [
-       25.6697,
-       38.3336
+       25.6037,
+       38.3337
       ],
       [
-       25.5,
+       25.4,
        39.0
       ],
       [
-       25.7482,
-       39.5003
+       25.75,
+       39.75
       ],
       [
-       26.0,
+       26.15,
        40.0
       ],
       [
-       26.4974,
-       40.3511
+       26.21,
+       40.03
       ],
       [
-       27.0,
-       40.7
+       26.39,
+       40.15
       ],
       [
-       27.9895,
-       40.861
+       26.39,
+       40.2
+      ],
+      [
+       26.62,
+       40.37
+      ],
+      [
+       26.85,
+       40.45
+      ],
+      [
+       27.5,
+       40.8
+      ],
+      [
+       28.2406,
+       40.9091
       ],
       [
        28.9836,
@@ -5039,6 +5373,19 @@
     "mycale": {
      "state": null
     },
+    "miletus": {
+     "state": null,
+     "label": "Miletus"
+    },
+    "athens-480": {
+     "active": false
+    },
+    "free-peloponnese": {
+     "active": false
+    },
+    "hellespont-bridges": {
+     "active": false
+    },
     "greek-fleet-479": {
      "active": false
     },
@@ -5051,7 +5398,7 @@
    "id": "delian-league",
    "title": "The Delian League and the Eurymedon",
    "time": "477-466 BC",
-   "narrative": "After Byzantium the Spartans withdrew, Pausanias's arbitrary conduct had alienated the allies, and the Ionians asked Athens to lead. A congress on Delos founded the Delian League, whose members chose to supply ships or pay a tax; most paid. Through the 470s the League, mostly under the Athenian Cimon, cleared the remaining Persian garrisons from Thrace and the Aegean, among them towns such as Eion on the Strymon. At the Eurymedon in Pamphylia (469 or 466, the sources differ) the Athenians and their allies destroyed a Persian fleet and then landed their marines to rout the army.",
+   "narrative": "After Byzantium the Spartans withdrew, Pausanias's arbitrary conduct had alienated the allies, and the Ionians asked Athens to lead. A congress on Delos founded the Delian League, whose members chose to supply ships or pay a tax; most paid. Through the 470s the League, mostly under the Athenian Cimon, campaigned to remove the remaining Persian garrisons from Thrace and the Aegean, opening with Eion at the mouth of the Strymon; Doriscus was never taken. At the Eurymedon in Pamphylia, in 469 or 466, the Athenians and their allies destroyed a Persian fleet and then landed their marines to rout the army.",
    "positions": {
     "sestos-fleet": {
      "state": "hidden"
@@ -5090,16 +5437,36 @@
        37.904027
       ],
       [
-       24.2,
-       38.3
+       23.68,
+       37.82
+      ],
+      [
+       23.95,
+       37.6
+      ],
+      [
+       24.15,
+       37.55
+      ],
+      [
+       24.22,
+       37.75
+      ],
+      [
+       24.45,
+       37.9
+      ],
+      [
+       24.75,
+       38.1
       ],
       [
        24.8,
        39.6
       ],
       [
-       24.66111,
-       40.69417
+       24.6,
+       40.5
       ],
       [
        24.1,
@@ -5161,7 +5528,7 @@
     {
      "name": "Achaemenid Empire",
      "wikidata": "Q389688",
-     "role": "garrisons driven from Thrace and the Aegean",
+     "role": "garrisons driven from Thrace and the Aegean, save Doriscus",
      "show": true
     },
     {
@@ -5303,32 +5670,56 @@
        37.94
       ],
       [
-       24.2225,
-       37.6214
+       23.68,
+       37.82
+      ],
+      [
+       23.95,
+       37.6
+      ],
+      [
+       24.4,
+       37.5
       ],
       [
        24.8,
        37.3
       ],
       [
-       25.7059,
-       36.8034
+       25.6807,
+       36.8032
       ],
       [
-       26.6,
+       26.55,
        36.3
       ],
       [
-       27.5524,
-       36.1037
+       27.0767,
+       36.0411
+      ],
+      [
+       27.6,
+       35.78
       ],
       [
        28.5,
-       35.9
+       35.85
       ],
       [
-       29.522,
-       36.2162
+       29.0495,
+       35.9263
+      ],
+      [
+       29.6,
+       36.0
+      ],
+      [
+       30.45,
+       36.12
+      ],
+      [
+       30.65,
+       36.45
       ],
       [
        30.5522,
@@ -5348,24 +5739,44 @@
        37.94
       ],
       [
-       24.2,
-       38.3
+       23.68,
+       37.82
       ],
       [
-       24.4972,
-       38.9504
+       23.95,
+       37.6
+      ],
+      [
+       24.15,
+       37.55
+      ],
+      [
+       24.22,
+       37.75
+      ],
+      [
+       24.45,
+       37.9
+      ],
+      [
+       24.75,
+       38.1
+      ],
+      [
+       24.7747,
+       38.85
       ],
       [
        24.8,
        39.6
       ],
       [
-       24.7311,
-       40.1471
+       24.7007,
+       40.05
       ],
       [
-       24.6611,
-       40.6942
+       24.6,
+       40.5
       ],
       [
        24.1,
@@ -5396,7 +5807,7 @@
    "id": "egypt",
    "title": "The Egyptian expedition",
    "time": "Towards the end of the 460s - c. 454 BC",
-   "narrative": "Towards the end of the 460s the Athenians took the bold decision to back a revolt in the Egyptian satrapy. Their task force won early successes but could not take the Persian garrison in Memphis, despite a siege that lasted three years. The Persians then counterattacked, and the Athenian force was itself besieged for eighteen months before it was wiped out. The disaster, together with warfare at home in Greece, put the Athenians off renewing the fight with Persia for several years.",
+   "narrative": "Towards the end of the 460s the Athenians took the ambitious decision to back a revolt in the Egyptian satrapy, and a League fleet already campaigning in Cyprus was diverted to Egypt. The task force won early successes but could not take the Persian garrison in Memphis, despite a siege of several years. The Persians then counterattacked and drove the Athenians from Memphis to the island of Prosopitis in the Nile delta, where they were besieged for eighteen months before being wiped out. The disaster, together with warfare at home in Greece, put the Athenians off renewing the fight with Persia.",
    "positions": {
     "cimon-fleet": {
      "state": "hidden"
@@ -5412,7 +5823,7 @@
       31.209447,
       29.889636
      ],
-     "state": "destroyed"
+     "state": "engaged"
     }
    },
    "moves": [
@@ -5421,28 +5832,12 @@
      "type": "sail",
      "path": [
       [
-       23.594387,
-       37.904027
+       32.9,
+       34.45
       ],
       [
-       24.8,
-       37.3
-      ],
-      [
-       26.5,
-       36.3
-      ],
-      [
-       28.5,
-       35.6
-      ],
-      [
-       31.0,
-       34.4
-      ],
-      [
-       32.4,
-       33.0
+       32.2,
+       32.4
       ],
       [
        31.8,
@@ -5457,7 +5852,7 @@
        29.889636
       ]
      ],
-     "label": "Athenian task force",
+     "label": "diverted from Cyprus",
      "conjectural": true
     }
    ],
@@ -5467,7 +5862,7 @@
       30.939872,
       29.529908
      ],
-     "text": "Three-year siege of Memphis; then the force wiped out",
+     "text": "Memphis besieged; the force later destroyed on Prosopitis",
      "kind": "death"
     }
    ],
@@ -5522,60 +5917,20 @@
      "active": true,
      "line": [
       [
-       23.64,
-       37.94
+       32.9,
+       34.45
       ],
       [
-       24.2225,
-       37.6214
+       32.663,
+       33.7671
       ],
       [
-       24.8,
-       37.3
+       32.4297,
+       33.0838
       ],
       [
-       25.6555,
-       36.803
-      ],
-      [
-       26.5,
-       36.3
-      ],
-      [
-       27.5044,
-       35.9541
-      ],
-      [
-       28.5,
-       35.6
-      ],
-      [
-       29.3415,
-       35.2057
-      ],
-      [
-       30.1748,
-       34.8057
-      ],
-      [
-       31.0,
-       34.4
-      ],
-      [
-       31.4718,
-       33.9351
-      ],
-      [
-       31.9384,
-       33.4684
-      ],
-      [
-       32.4,
-       33.0
-      ],
-      [
-       32.0977,
-       32.3004
+       32.2,
+       32.4
       ],
       [
        31.8,
@@ -5731,14 +6086,14 @@
    "id": "callias",
    "title": "Cyprus and the Peace of Callias",
    "time": "451-449 BC",
-   "narrative": "In 451 a truce in Greece freed Cimon to lead an expedition to Cyprus. While besieging Kition he died, and the Athenians withdrew, winning a double victory at Salamis-in-Cyprus to extricate themselves; it was the last fighting of the wars. Diodorus reports a formal Peace of Callias: Greek cities of Asia to be autonomous, Persian armies kept back from the Aegean, Persian warships west of Phaselis and the Cyanaean rocks barred, Athens to stay out of the king's lands. Thucydides is silent, ancient writers disagreed and modern historians remain split on whether any treaty was made.",
+   "narrative": "In 451 a truce in Greece freed Cimon to lead an expedition to Cyprus. While besieging Kition he died, and the Athenians withdrew, winning a double victory at Salamis-in-Cyprus to extricate themselves; it was the last fighting of the wars. Diodorus reports a formal Peace of Callias, and the ancient accounts broadly agree on its terms: Greek cities of Asia to be autonomous, Persian armies kept back from the Aegean, Persian warships west of Phaselis and the Cyanaean rocks barred, Athens to stay out of the king's lands. Thucydides is silent, ancient writers disagreed and modern historians remain split on whether any treaty was made.",
    "positions": {
     "egypt-fleet": {
      "state": "hidden"
     },
     "cyprus-fleet": {
      "at": [
-      33.542793,
+      33.674414,
       34.869341
      ],
      "state": "engaged"
@@ -5754,12 +6109,28 @@
        37.904027
       ],
       [
+       23.68,
+       37.82
+      ],
+      [
+       23.95,
+       37.6
+      ],
+      [
+       24.4,
+       37.5
+      ],
+      [
        24.8,
        37.3
       ],
       [
-       26.6,
+       26.55,
        36.3
+      ],
+      [
+       27.6,
+       35.78
       ],
       [
        28.5,
@@ -5774,7 +6145,19 @@
        34.5
       ],
       [
-       33.542793,
+       33.0,
+       34.48
+      ],
+      [
+       33.45,
+       34.68
+      ],
+      [
+       33.68,
+       34.85
+      ],
+      [
+       33.674414,
        34.869341
       ]
      ],
@@ -5861,24 +6244,36 @@
        37.94
       ],
       [
-       24.2225,
-       37.6214
+       23.68,
+       37.82
+      ],
+      [
+       23.95,
+       37.6
+      ],
+      [
+       24.4,
+       37.5
       ],
       [
        24.8,
        37.3
       ],
       [
-       25.7059,
-       36.8034
+       25.6807,
+       36.8032
       ],
       [
-       26.6,
+       26.55,
        36.3
       ],
       [
-       27.5542,
-       35.9537
+       27.0767,
+       36.0411
+      ],
+      [
+       27.6,
+       35.78
       ],
       [
        28.5,
@@ -5905,8 +6300,16 @@
        34.5
       ],
       [
-       33.114,
-       34.7127
+       33.0,
+       34.48
+      ],
+      [
+       33.45,
+       34.68
+      ],
+      [
+       33.68,
+       34.85
       ],
       [
        33.6305,

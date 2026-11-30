@@ -26,9 +26,9 @@
   ],
   "zoom": 2.2
  },
- "intro": "Between 1888 and 1896 the Norwegian Fridtjof Nansen carried out two bold polar ventures built on one idea: use the movement of ice and the lack of any line of retreat. In 1888 he led five companions on skis from the icebound east coast of Greenland to the west coast, the first crossing of the interior. In 1893 he had the ship Fram frozen into the pack off Siberia to drift with the current, then left her with Hjalmar Johansen to push toward the pole, reaching 86°13′N, the farthest north then recorded. A winter in a stone hut on Franz Josef Land and a chance meeting with a British expedition led to their rescue, and Fram herself emerged from the ice near Spitsbergen as Nansen had forecast.",
- "outcome": "Greenland was crossed in 1888, Fram came out of the ice as predicted, and Nansen's 86°13′N record stood until the 20th century.",
- "uncertainty": "All routes are reconstructions: the Greenland track after Umivik, the Fram drift (known only at a few dated positions such as 78°49′N 132°53′E and 83°34′N), the sledge track, the kayak leg and the position of the wintering hut. Cape Flora and Umivik are approximate. Because the chronometers were unwound, the pair's own longitude after 13 April 1895 was a guess. Nansen's route to Godthaab was a change of plan, not the first aim. Trans-Pacific legs are not part of the story.",
+ "intro": "Between 1888 and 1896 the Norwegian Fridtjof Nansen carried out two polar ventures: a Greenland crossing planned to leave no line of retreat, and a voyage meant to work with the polar current rather than against it. In 1888 he led five companions on skis from the icebound east coast of Greenland to the west coast, the first crossing of the interior. In 1893 he had the ship Fram frozen into the pack off Siberia to drift with the current, then left her with Hjalmar Johansen to push toward the pole, reaching 86°13′N, the farthest north then recorded. A winter in a stone hut on Franz Josef Land and a chance meeting with a British expedition led to their rescue, and Fram herself emerged from the ice near Spitsbergen as Nansen had forecast.",
+ "outcome": "Greenland was crossed in 1888, Fram came out of the ice as predicted, and Nansen's farthest north stood until 24 April 1900, when members of the Duke of the Abruzzi's Italian expedition reached 86°34′N.",
+ "uncertainty": "All routes are reconstructions: the Greenland track after Umivik, the Fram drift (known only at a few dated positions such as 78°49′N 132°53′E, 83°34′N, 85°55′N on 15 November 1895 and 84°25′N 12°50′E in mid-March 1896), the sledge track, the kayak leg and the position of the wintering hut on Jackson Island. Cape Flora is approximate. Because the chronometers were unwound, the pair's own longitude after 13 April 1895 was a guess. Nansen's farthest north is recorded as 86°13.6′N, as 86°13′6″N and as 86°14′. Nansen's route to Godthaab was a change of plan, not the first aim.",
  "legend": [
   {
    "swatch": "#1d4ed8",
@@ -45,6 +45,11 @@
   {
    "title": "Fridtjof Nansen — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Fridtjof_Nansen",
+   "kind": "web"
+  },
+  {
+   "title": "Nansen's Fram expedition — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Nansen%27s_Fram_expedition",
    "kind": "web"
   }
  ],
@@ -82,7 +87,7 @@
    "id": "windward",
    "side": "n",
    "kind": "ship",
-   "label": "Windward"
+   "label": "Windward (Jackson's ship)"
   }
  ],
  "features": [
@@ -158,8 +163,8 @@
    "kind": "site",
    "label": "Umivik Bay, start of the crossing",
    "at": [
-    -40.0,
-    64.0
+    -40.6,
+    64.23
    ],
    "entity": {
     "name": "Umivik Bay"
@@ -182,10 +187,10 @@
   {
    "id": "hut",
    "kind": "site",
-   "label": "Winter hut (approximate)",
+   "label": "Winter hut, Jackson Island (approximate)",
    "at": [
-    55.0,
-    80.3
+    56.3,
+    81.2
    ],
    "entity": {
     "name": "Winter hut"
@@ -242,16 +247,8 @@
      59.91
     ],
     [
-     9.7926,
-     59.2798
-    ],
-    [
-     8.8799,
-     58.643
-    ],
-    [
-     8.0,
-     58.0
+     10.6,
+     59.4
     ]
    ],
    "active": false,
@@ -342,28 +339,24 @@
    "label": "Fram's way to Tromsø, 1896",
    "line": [
     [
-     5.0,
-     80.5
+     8.0,
+     80.4
     ],
     [
-     6.1335,
-     79.7567
+     8.5325,
+     79.5212
     ],
     [
-     7.1148,
-     79.01
+     8.9834,
+     78.6417
     ],
     [
-     7.9725,
-     78.2605
+     9.3702,
+     77.7616
     ],
     [
-     8.7285,
-     77.5088
-    ],
-    [
-     9.3998,
-     76.7552
+     9.7059,
+     76.881
     ],
     [
      10.0,
@@ -416,8 +409,8 @@
    "notes": [
     {
      "at": [
-      -28.662872,
-      67.868641
+      -23.12,
+      66.879388
      ],
      "text": "Jason, 3 June 1888",
      "kind": "event"
@@ -447,7 +440,7 @@
     {
      "name": "Otto Sverdrup",
      "wikidata": "Q321261",
-     "role": "second member of the party"
+     "role": "member of the party"
     },
     {
      "name": "Denmark",
@@ -547,12 +540,12 @@
    "id": "boats",
    "title": "Adrift on the floes, rowing north",
    "time": "July–August 1888",
-   "narrative": "On 17 July the party left Jason in small boats within sight of Sermilik Fjord, which Nansen hoped would lead up onto the icecap. The ice carried them south instead, and by 29 July they stood 380 kilometres below their starting point. They rowed north through the floes for twelve days, meeting an Inuit camp near Cape Steen Bille, and reached Umivik Bay on 11 August, far south of the intended start but late in the season.",
+   "narrative": "On 17 July the party left Jason in small boats within sight of Sermilik Fjord, which Nansen hoped would lead up onto the icecap. The ice carried them south instead, and by 29 July they stood 380 kilometres below their starting point. They rowed north through the floes for twelve days, meeting an Inuit camp near Cape Steen Bille, and reached Umivik Bay on 11 August, still far south of the intended start, but the season was growing late.",
    "positions": {
     "gl": {
      "at": [
-      -40.0,
-      64.0
+      -40.6,
+      64.23
      ]
     }
    },
@@ -567,11 +560,19 @@
       ],
       [
        -39.0,
-       64.8
+       64.6
+      ],
+      [
+       -41.6,
+       62.05
       ],
       [
        -40.0,
-       64.0
+       63.6
+      ],
+      [
+       -40.6,
+       64.23
       ]
      ],
      "conjectural": true
@@ -584,6 +585,13 @@
      "year": 1888,
      "month": 8
     }
+   },
+   "camera": {
+    "center": [
+     -39.0,
+     64.0
+    ],
+    "zoom": 4.6
    },
    "entities": [
     {
@@ -678,32 +686,72 @@
        65.95
       ],
       [
-       -38.1396,
-       65.6633
+       -38.1413,
+       65.6133
       ],
       [
-       -38.4327,
-       65.3761
+       -38.4348,
+       65.2761
       ],
       [
-       -38.7194,
-       65.0883
+       -38.721,
+       64.9383
       ],
       [
        -39.0,
-       64.8
+       64.6
       ],
       [
-       -39.2712,
-       64.5672
+       -39.3511,
+       64.2839
       ],
       [
-       -39.5379,
-       64.3338
+       -39.6942,
+       63.967
       ],
       [
-       -39.8,
-       64.1
+       -40.0296,
+       63.6494
+      ],
+      [
+       -40.3576,
+       63.3309
+      ],
+      [
+       -40.6784,
+       63.0117
+      ],
+      [
+       -40.9922,
+       62.6918
+      ],
+      [
+       -41.2994,
+       62.3712
+      ],
+      [
+       -41.6,
+       62.05
+      ],
+      [
+       -41.2933,
+       62.3614
+      ],
+      [
+       -40.9801,
+       62.6722
+      ],
+      [
+       -40.6603,
+       62.9822
+      ],
+      [
+       -40.3337,
+       63.2915
+      ],
+      [
+       -40.0,
+       63.6
       ]
      ]
     },
@@ -731,8 +779,8 @@
      "type": "explore",
      "path": [
       [
-       -40.0,
-       64.0
+       -40.6,
+       64.23
       ],
       [
        -43.0,
@@ -780,7 +828,7 @@
     {
      "name": "Otto Sverdrup",
      "wikidata": "Q321261",
-     "role": "inventor of the sledge boat"
+     "role": "member of the party"
     }
    ],
    "features": {
@@ -863,44 +911,88 @@
        65.95
       ],
       [
-       -38.1396,
-       65.6633
+       -38.1413,
+       65.6133
       ],
       [
-       -38.4327,
-       65.3761
+       -38.4348,
+       65.2761
       ],
       [
-       -38.7194,
-       65.0883
+       -38.721,
+       64.9383
       ],
       [
        -39.0,
-       64.8
+       64.6
       ],
       [
-       -39.2712,
-       64.5672
+       -39.3511,
+       64.2839
       ],
       [
-       -39.5379,
-       64.3338
+       -39.6942,
+       63.967
       ],
       [
-       -39.8,
-       64.1
+       -40.0296,
+       63.6494
       ],
       [
-       -40.5934,
-       64.1815
+       -40.3576,
+       63.3309
       ],
       [
-       -41.3913,
-       64.2587
+       -40.6784,
+       63.0117
       ],
       [
-       -42.1936,
-       64.3316
+       -40.9922,
+       62.6918
+      ],
+      [
+       -41.2994,
+       62.3712
+      ],
+      [
+       -41.6,
+       62.05
+      ],
+      [
+       -41.2933,
+       62.3614
+      ],
+      [
+       -40.9801,
+       62.6722
+      ],
+      [
+       -40.6603,
+       62.9822
+      ],
+      [
+       -40.3337,
+       63.2915
+      ],
+      [
+       -40.0,
+       63.6
+      ],
+      [
+       -40.5863,
+       63.7649
+      ],
+      [
+       -41.1794,
+       63.9274
+      ],
+      [
+       -41.7794,
+       64.0874
+      ],
+      [
+       -42.3862,
+       64.245
       ],
       [
        -43.0,
@@ -929,8 +1021,8 @@
   {
    "id": "godthaab",
    "title": "Down to Godthaab",
-   "time": "September–October 1888",
-   "narrative": "From the summit the slope eased, but fresh snow made the sledges drag like loads in sand. On 26 September they reached a fjord edge, and Sverdrup built a makeshift boat from sledge parts, willows and the tent. Nansen and Sverdrup rowed the last stage, reaching Godthaab on 3 October after 49 days; the rest followed on 12 October. Waiting for a ship, they stayed seven months, and the Danish vessel Hvidbjørnen took them off on 15 April 1889.",
+   "time": "September 1888 – April 1889",
+   "narrative": "From the summit the slope eased, but fresh snow made the sledges drag like loads in sand. On 26 September they reached a fjord edge, and Sverdrup built a makeshift boat from sledge parts, willows and the tent. Nansen and Sverdrup rowed the last stage, reaching Godthaab on 3 October after 49 days; the rest followed on 12 October. Waiting for a ship, they stayed seven months in Greenland, until the Danish ship Hvidbjørnen entered the harbour on 15 April 1889.",
    "positions": {
     "gl": {
      "at": [
@@ -1068,44 +1160,88 @@
        65.95
       ],
       [
-       -38.1396,
-       65.6633
+       -38.1413,
+       65.6133
       ],
       [
-       -38.4327,
-       65.3761
+       -38.4348,
+       65.2761
       ],
       [
-       -38.7194,
-       65.0883
+       -38.721,
+       64.9383
       ],
       [
        -39.0,
-       64.8
+       64.6
       ],
       [
-       -39.2712,
-       64.5672
+       -39.3511,
+       64.2839
       ],
       [
-       -39.5379,
-       64.3338
+       -39.6942,
+       63.967
       ],
       [
-       -39.8,
-       64.1
+       -40.0296,
+       63.6494
       ],
       [
-       -40.5934,
-       64.1815
+       -40.3576,
+       63.3309
       ],
       [
-       -41.3913,
-       64.2587
+       -40.6784,
+       63.0117
       ],
       [
-       -42.1936,
-       64.3316
+       -40.9922,
+       62.6918
+      ],
+      [
+       -41.2994,
+       62.3712
+      ],
+      [
+       -41.6,
+       62.05
+      ],
+      [
+       -41.2933,
+       62.3614
+      ],
+      [
+       -40.9801,
+       62.6722
+      ],
+      [
+       -40.6603,
+       62.9822
+      ],
+      [
+       -40.3337,
+       63.2915
+      ],
+      [
+       -40.0,
+       63.6
+      ],
+      [
+       -40.5863,
+       63.7649
+      ],
+      [
+       -41.1794,
+       63.9274
+      ],
+      [
+       -41.7794,
+       64.0874
+      ],
+      [
+       -42.3862,
+       64.245
       ],
       [
        -43.0,
@@ -1162,8 +1298,7 @@
      ]
     },
     "godthaab": {
-     "active": true,
-     "state": "founded"
+     "active": true
     }
    }
   },
@@ -1178,8 +1313,8 @@
     },
     "fram": {
      "at": [
-      14.0,
-      67.5
+      8.0,
+      57.8
      ]
     }
    },
@@ -1193,16 +1328,16 @@
        59.91
       ],
       [
+       10.6,
+       59.4
+      ],
+      [
+       10.5,
+       58.9
+      ],
+      [
        8.0,
-       58.0
-      ],
-      [
-       5.0,
-       62.0
-      ],
-      [
-       14.0,
-       67.5
+       57.8
       ]
      ],
      "conjectural": true
@@ -1214,10 +1349,10 @@
    },
    "camera": {
     "center": [
-     14.0,
-     66.0
+     10.0,
+     61.0
     ],
-    "zoom": 4.0
+    "zoom": 4.4
    },
    "entities": [
     {
@@ -1255,156 +1390,40 @@
        59.91
       ],
       [
-       10.3296,
-       59.6408
+       10.6695,
+       59.655
       ],
       [
-       9.9258,
-       59.3703
+       10.6,
+       59.4
       ],
       [
-       9.5284,
-       59.0985
+       10.5496,
+       59.15
       ],
       [
-       9.1373,
-       58.8256
+       10.5,
+       58.9
       ],
       [
-       8.7522,
-       58.5515
+       9.9875,
+       58.6839
       ],
       [
-       8.3732,
-       58.2763
+       9.4813,
+       58.4659
+      ],
+      [
+       8.9813,
+       58.2458
+      ],
+      [
+       8.4876,
+       58.0239
       ],
       [
        8.0,
-       58.0
-      ],
-      [
-       7.7763,
-       58.3358
-      ],
-      [
-       7.5483,
-       58.6712
-      ],
-      [
-       7.3159,
-       59.0061
-      ],
-      [
-       7.079,
-       59.3407
-      ],
-      [
-       6.8373,
-       59.6748
-      ],
-      [
-       6.5907,
-       60.0085
-      ],
-      [
-       6.3392,
-       60.3417
-      ],
-      [
-       6.0824,
-       60.6744
-      ],
-      [
-       5.8203,
-       61.0066
-      ],
-      [
-       5.5527,
-       61.3383
-      ],
-      [
-       5.2793,
-       61.6694
-      ],
-      [
-       5.0,
-       62.0
-      ],
-      [
-       5.3893,
-       62.3017
-      ],
-      [
-       5.7864,
-       62.6023
-      ],
-      [
-       6.1917,
-       62.9018
-      ],
-      [
-       6.6053,
-       63.2001
-      ],
-      [
-       7.0275,
-       63.4971
-      ],
-      [
-       7.4585,
-       63.7929
-      ],
-      [
-       7.8987,
-       64.0874
-      ],
-      [
-       8.3482,
-       64.3805
-      ],
-      [
-       8.8074,
-       64.6722
-      ],
-      [
-       9.2766,
-       64.9624
-      ],
-      [
-       9.7561,
-       65.2512
-      ],
-      [
-       10.2461,
-       65.5383
-      ],
-      [
-       10.747,
-       65.8239
-      ],
-      [
-       11.2591,
-       66.1078
-      ],
-      [
-       11.7828,
-       66.39
-      ],
-      [
-       12.3183,
-       66.6703
-      ],
-      [
-       12.8661,
-       66.9489
-      ],
-      [
-       13.4266,
-       67.2254
-      ],
-      [
-       14.0,
-       67.5
+       57.8
       ]
      ]
     },
@@ -1432,8 +1451,56 @@
      "type": "sail",
      "path": [
       [
-       14.0,
-       67.5
+       8.0,
+       57.8
+      ],
+      [
+       5.3,
+       58.4
+      ],
+      [
+       4.5,
+       60.4
+      ],
+      [
+       4.6,
+       62.2
+      ],
+      [
+       8.0,
+       63.7
+      ],
+      [
+       11.5,
+       65.6
+      ],
+      [
+       11.0,
+       67.6
+      ],
+      [
+       13.5,
+       69.0
+      ],
+      [
+       16.0,
+       70.0
+      ],
+      [
+       19.5,
+       70.9
+      ],
+      [
+       25.8,
+       71.5
+      ],
+      [
+       31.6,
+       70.8
+      ],
+      [
+       31.1,
+       70.37
       ],
       [
        45.0,
@@ -1444,8 +1511,8 @@
        70.2
       ],
       [
-       70.0,
-       73.0
+       68.0,
+       74.0
       ],
       [
        85.0,
@@ -1494,244 +1561,292 @@
        59.91
       ],
       [
-       10.3296,
-       59.6408
+       10.6695,
+       59.655
       ],
       [
-       9.9258,
-       59.3703
+       10.6,
+       59.4
       ],
       [
-       9.5284,
-       59.0985
+       10.5496,
+       59.15
       ],
       [
-       9.1373,
-       58.8256
+       10.5,
+       58.9
       ],
       [
-       8.7522,
-       58.5515
+       9.9875,
+       58.6839
       ],
       [
-       8.3732,
-       58.2763
+       9.4813,
+       58.4659
+      ],
+      [
+       8.9813,
+       58.2458
+      ],
+      [
+       8.4876,
+       58.0239
       ],
       [
        8.0,
-       58.0
+       57.8
       ],
       [
-       7.7763,
-       58.3358
+       7.4673,
+       57.9245
       ],
       [
-       7.5483,
-       58.6712
+       6.9309,
+       58.0468
       ],
       [
-       7.3159,
-       59.0061
+       6.3909,
+       58.1669
       ],
       [
-       7.079,
-       59.3407
+       5.8472,
+       58.2846
       ],
       [
-       6.8373,
-       59.6748
+       5.3,
+       58.4
       ],
       [
-       6.5907,
-       60.0085
+       5.1731,
+       58.7337
       ],
       [
-       6.3392,
-       60.3417
+       5.0437,
+       59.0672
       ],
       [
-       6.0824,
-       60.6744
+       4.9118,
+       59.4006
       ],
       [
-       5.8203,
-       61.0066
+       4.7773,
+       59.7339
       ],
       [
-       5.5527,
-       61.3383
+       4.64,
+       60.067
       ],
       [
-       5.2793,
-       61.6694
+       4.5,
+       60.4
       ],
       [
-       5.0,
-       62.0
+       4.5159,
+       60.7
       ],
       [
-       5.3893,
-       62.3017
+       4.5321,
+       61.0
       ],
       [
-       5.7864,
-       62.6023
+       4.5486,
+       61.3
       ],
       [
-       6.1917,
-       62.9018
+       4.5654,
+       61.6
       ],
       [
-       6.6053,
-       63.2001
+       4.5825,
+       61.9
       ],
       [
-       7.0275,
-       63.4971
+       4.6,
+       62.2
       ],
       [
-       7.4585,
-       63.7929
+       5.1428,
+       62.4556
       ],
       [
-       7.8987,
-       64.0874
+       5.6948,
+       62.709
       ],
       [
-       8.3482,
-       64.3805
+       6.2564,
+       62.9602
       ],
       [
-       8.8074,
-       64.6722
+       6.8277,
+       63.2092
       ],
       [
-       9.2766,
-       64.9624
+       7.4088,
+       63.4558
       ],
       [
-       9.7561,
-       65.2512
+       8.0,
+       63.7
       ],
       [
-       10.2461,
-       65.5383
+       8.4706,
+       63.9764
       ],
       [
-       10.747,
-       65.8239
+       8.9506,
+       64.2512
       ],
       [
-       11.2591,
-       66.1078
+       9.4402,
+       64.5243
       ],
       [
-       11.7828,
-       66.39
+       9.9397,
+       64.7959
       ],
       [
-       12.3183,
-       66.6703
+       10.4493,
+       65.0657
       ],
       [
-       12.8661,
-       66.9489
+       10.9693,
+       65.3338
       ],
       [
-       13.4266,
-       67.2254
+       11.5,
+       65.6
       ],
       [
-       14.0,
-       67.5
+       11.4221,
+       65.9334
       ],
       [
-       14.4788,
-       67.7968
+       11.3422,
+       66.2668
       ],
       [
-       14.9699,
-       68.0922
+       11.2601,
+       66.6002
       ],
       [
-       15.4738,
-       68.3861
+       11.1758,
+       66.9335
       ],
       [
-       15.9908,
-       68.6784
+       11.0891,
+       67.2668
       ],
       [
-       16.5215,
-       68.9691
+       11.0,
+       67.6
       ],
       [
-       17.0663,
-       69.2581
+       11.4758,
+       67.8829
       ],
       [
-       17.6258,
-       69.5454
+       11.9634,
+       68.1645
       ],
       [
-       18.2005,
-       69.8308
+       12.4629,
+       68.4445
       ],
       [
-       18.7909,
-       70.1143
+       12.975,
+       68.7231
       ],
       [
-       19.3977,
-       70.3958
+       13.5,
+       69.0
       ],
       [
-       20.0213,
-       70.6752
+       14.1033,
+       69.2533
       ],
       [
-       20.6625,
-       70.9525
+       14.7208,
+       69.5045
       ],
       [
-       21.3219,
-       71.2274
+       15.3529,
+       69.7534
       ],
       [
-       22.0,
+       16.0,
+       70.0
+      ],
+      [
+       16.6754,
+       70.1853
+      ],
+      [
+       17.3629,
+       70.368
+      ],
+      [
+       18.0628,
+       70.5481
+      ],
+      [
+       18.7751,
+       70.7255
+      ],
+      [
+       19.5,
+       70.9
+      ],
+      [
+       20.5223,
+       71.0145
+      ],
+      [
+       21.5563,
+       71.1233
+      ],
+      [
+       22.6015,
+       71.2264
+      ],
+      [
+       23.6575,
+       71.3236
+      ],
+      [
+       24.7239,
+       71.4148
+      ],
+      [
+       25.8,
        71.5
       ],
       [
-       23.0609,
-       71.397
+       26.795,
+       71.3959
       ],
       [
-       24.1102,
-       71.288
+       27.7791,
+       71.2867
       ],
       [
-       25.1475,
-       71.1733
+       28.7519,
+       71.1724
       ],
       [
-       26.1724,
-       71.053
+       29.7132,
+       71.0531
       ],
       [
-       27.1846,
-       70.9271
+       30.6626,
+       70.929
       ],
       [
-       28.1836,
-       70.7957
+       31.6,
+       70.8
       ],
       [
-       29.1694,
-       70.659
-      ],
-      [
-       30.1416,
-       70.5171
+       31.3473,
+       70.5852
       ],
       [
        31.1,
@@ -1842,112 +1957,112 @@
        70.2
       ],
       [
-       58.7433,
-       70.4233
+       58.5872,
+       70.4868
       ],
       [
-       59.503,
-       70.6434
+       59.1911,
+       70.7716
       ],
       [
-       60.2793,
-       70.8603
+       59.8124,
+       71.0543
       ],
       [
-       61.0726,
-       71.0739
+       60.4518,
+       71.335
       ],
       [
-       61.8833,
-       71.2841
+       61.1099,
+       71.6134
       ],
       [
-       62.7115,
-       71.4906
+       61.7874,
+       71.8895
       ],
       [
-       63.5576,
-       71.6936
+       62.4852,
+       72.1631
       ],
       [
-       64.4218,
-       71.8926
+       63.2038,
+       72.4342
       ],
       [
-       65.3044,
-       72.0878
+       63.9442,
+       72.7026
       ],
       [
-       66.2056,
-       72.2789
+       64.707,
+       72.9683
       ],
       [
-       67.1256,
-       72.4658
+       65.4932,
+       73.2309
       ],
       [
-       68.0646,
-       72.6484
+       66.3035,
+       73.4906
       ],
       [
-       69.0227,
-       72.8265
+       67.1388,
+       73.747
       ],
       [
-       70.0,
-       73.0
+       68.0,
+       74.0
       ],
       [
-       70.89,
-       73.2449
+       69.0633,
+       74.182
       ],
       [
-       71.8055,
-       73.4858
+       70.1503,
+       74.3588
       ],
       [
-       72.7471,
-       73.7226
+       71.2612,
+       74.5301
       ],
       [
-       73.7155,
-       73.9552
+       72.3959,
+       74.6957
       ],
       [
-       74.7113,
-       74.1832
+       73.5544,
+       74.8555
       ],
       [
-       75.7352,
-       74.4066
+       74.7366,
+       75.0092
       ],
       [
-       76.7878,
-       74.6252
+       75.9422,
+       75.1568
       ],
       [
-       77.8697,
-       74.8386
+       77.171,
+       75.2979
       ],
       [
-       78.9813,
-       75.0468
+       78.4225,
+       75.4325
       ],
       [
-       80.1232,
-       75.2494
+       79.6962,
+       75.5602
       ],
       [
-       81.2957,
-       75.4463
+       80.9916,
+       75.681
       ],
       [
-       82.4992,
-       75.6372
+       82.3079,
+       75.7947
       ],
       [
-       83.734,
-       75.8218
+       83.6444,
+       75.9011
       ],
       [
        85.0,
@@ -2023,12 +2138,12 @@
    "id": "beset",
    "title": "Into the pack",
    "time": "September 1893 – 1894",
-   "narrative": "Heavy pack ice appeared near 78 degrees north, where the Jeannette had been crushed. Nansen followed the ice edge to 78°49′N 132°53′E, stopped the engine and raised the rudder: the drift began. It wandered north and south at first, and by 19 November Fram lay south of her entry latitude. Only in January 1894 did the northward set steady, and 80°N fell on 22 March. At a pace rarely above 1.5 kilometres a day, Nansen began to doubt the ship would reach the pole in under five years.",
+   "narrative": "Heavy pack ice appeared near 78 degrees north, as Fram neared the area where the Jeannette had been crushed. Nansen followed the ice edge to 78°49′N 132°53′E, stopped the engine and raised the rudder: the drift began. It wandered north and south at first, and by 19 November Fram lay south of her entry latitude. Only in January 1894 did the northward set steady, and 80°N fell on 22 March. Nansen calculated that at this rate the ship might take five years to reach the pole, and her northward progress rarely exceeded 1.5 kilometres a day.",
    "positions": {
     "fram": {
      "at": [
       118.0,
-      79.5
+      80.0
      ]
     }
    },
@@ -2042,12 +2157,20 @@
        77.72
       ],
       [
+       118.0,
+       77.8
+      ],
+      [
+       132.9,
+       78.8
+      ],
+      [
        125.0,
        77.5
       ],
       [
        118.0,
-       79.5
+       80.0
       ]
      ],
      "conjectural": true
@@ -2098,244 +2221,292 @@
        59.91
       ],
       [
-       10.3296,
-       59.6408
+       10.6695,
+       59.655
       ],
       [
-       9.9258,
-       59.3703
+       10.6,
+       59.4
       ],
       [
-       9.5284,
-       59.0985
+       10.5496,
+       59.15
       ],
       [
-       9.1373,
-       58.8256
+       10.5,
+       58.9
       ],
       [
-       8.7522,
-       58.5515
+       9.9875,
+       58.6839
       ],
       [
-       8.3732,
-       58.2763
+       9.4813,
+       58.4659
+      ],
+      [
+       8.9813,
+       58.2458
+      ],
+      [
+       8.4876,
+       58.0239
       ],
       [
        8.0,
-       58.0
+       57.8
       ],
       [
-       7.7763,
-       58.3358
+       7.4673,
+       57.9245
       ],
       [
-       7.5483,
-       58.6712
+       6.9309,
+       58.0468
       ],
       [
-       7.3159,
-       59.0061
+       6.3909,
+       58.1669
       ],
       [
-       7.079,
-       59.3407
+       5.8472,
+       58.2846
       ],
       [
-       6.8373,
-       59.6748
+       5.3,
+       58.4
       ],
       [
-       6.5907,
-       60.0085
+       5.1731,
+       58.7337
       ],
       [
-       6.3392,
-       60.3417
+       5.0437,
+       59.0672
       ],
       [
-       6.0824,
-       60.6744
+       4.9118,
+       59.4006
       ],
       [
-       5.8203,
-       61.0066
+       4.7773,
+       59.7339
       ],
       [
-       5.5527,
-       61.3383
+       4.64,
+       60.067
       ],
       [
-       5.2793,
-       61.6694
+       4.5,
+       60.4
       ],
       [
-       5.0,
-       62.0
+       4.5159,
+       60.7
       ],
       [
-       5.3893,
-       62.3017
+       4.5321,
+       61.0
       ],
       [
-       5.7864,
-       62.6023
+       4.5486,
+       61.3
       ],
       [
-       6.1917,
-       62.9018
+       4.5654,
+       61.6
       ],
       [
-       6.6053,
-       63.2001
+       4.5825,
+       61.9
       ],
       [
-       7.0275,
-       63.4971
+       4.6,
+       62.2
       ],
       [
-       7.4585,
-       63.7929
+       5.1428,
+       62.4556
       ],
       [
-       7.8987,
-       64.0874
+       5.6948,
+       62.709
       ],
       [
-       8.3482,
-       64.3805
+       6.2564,
+       62.9602
       ],
       [
-       8.8074,
-       64.6722
+       6.8277,
+       63.2092
       ],
       [
-       9.2766,
-       64.9624
+       7.4088,
+       63.4558
       ],
       [
-       9.7561,
-       65.2512
+       8.0,
+       63.7
       ],
       [
-       10.2461,
-       65.5383
+       8.4706,
+       63.9764
       ],
       [
-       10.747,
-       65.8239
+       8.9506,
+       64.2512
       ],
       [
-       11.2591,
-       66.1078
+       9.4402,
+       64.5243
       ],
       [
-       11.7828,
-       66.39
+       9.9397,
+       64.7959
       ],
       [
-       12.3183,
-       66.6703
+       10.4493,
+       65.0657
       ],
       [
-       12.8661,
-       66.9489
+       10.9693,
+       65.3338
       ],
       [
-       13.4266,
-       67.2254
+       11.5,
+       65.6
       ],
       [
-       14.0,
-       67.5
+       11.4221,
+       65.9334
       ],
       [
-       14.4788,
-       67.7968
+       11.3422,
+       66.2668
       ],
       [
-       14.9699,
-       68.0922
+       11.2601,
+       66.6002
       ],
       [
-       15.4738,
-       68.3861
+       11.1758,
+       66.9335
       ],
       [
-       15.9908,
-       68.6784
+       11.0891,
+       67.2668
       ],
       [
-       16.5215,
-       68.9691
+       11.0,
+       67.6
       ],
       [
-       17.0663,
-       69.2581
+       11.4758,
+       67.8829
       ],
       [
-       17.6258,
-       69.5454
+       11.9634,
+       68.1645
       ],
       [
-       18.2005,
-       69.8308
+       12.4629,
+       68.4445
       ],
       [
-       18.7909,
-       70.1143
+       12.975,
+       68.7231
       ],
       [
-       19.3977,
-       70.3958
+       13.5,
+       69.0
       ],
       [
-       20.0213,
-       70.6752
+       14.1033,
+       69.2533
       ],
       [
-       20.6625,
-       70.9525
+       14.7208,
+       69.5045
       ],
       [
-       21.3219,
-       71.2274
+       15.3529,
+       69.7534
       ],
       [
-       22.0,
+       16.0,
+       70.0
+      ],
+      [
+       16.6754,
+       70.1853
+      ],
+      [
+       17.3629,
+       70.368
+      ],
+      [
+       18.0628,
+       70.5481
+      ],
+      [
+       18.7751,
+       70.7255
+      ],
+      [
+       19.5,
+       70.9
+      ],
+      [
+       20.5223,
+       71.0145
+      ],
+      [
+       21.5563,
+       71.1233
+      ],
+      [
+       22.6015,
+       71.2264
+      ],
+      [
+       23.6575,
+       71.3236
+      ],
+      [
+       24.7239,
+       71.4148
+      ],
+      [
+       25.8,
        71.5
       ],
       [
-       23.0609,
-       71.397
+       26.795,
+       71.3959
       ],
       [
-       24.1102,
-       71.288
+       27.7791,
+       71.2867
       ],
       [
-       25.1475,
-       71.1733
+       28.7519,
+       71.1724
       ],
       [
-       26.1724,
-       71.053
+       29.7132,
+       71.0531
       ],
       [
-       27.1846,
-       70.9271
+       30.6626,
+       70.929
       ],
       [
-       28.1836,
-       70.7957
+       31.6,
+       70.8
       ],
       [
-       29.1694,
-       70.659
-      ],
-      [
-       30.1416,
-       70.5171
+       31.3473,
+       70.5852
       ],
       [
        31.1,
@@ -2446,112 +2617,112 @@
        70.2
       ],
       [
-       58.7433,
-       70.4233
+       58.5872,
+       70.4868
       ],
       [
-       59.503,
-       70.6434
+       59.1911,
+       70.7716
       ],
       [
-       60.2793,
-       70.8603
+       59.8124,
+       71.0543
       ],
       [
-       61.0726,
-       71.0739
+       60.4518,
+       71.335
       ],
       [
-       61.8833,
-       71.2841
+       61.1099,
+       71.6134
       ],
       [
-       62.7115,
-       71.4906
+       61.7874,
+       71.8895
       ],
       [
-       63.5576,
-       71.6936
+       62.4852,
+       72.1631
       ],
       [
-       64.4218,
-       71.8926
+       63.2038,
+       72.4342
       ],
       [
-       65.3044,
-       72.0878
+       63.9442,
+       72.7026
       ],
       [
-       66.2056,
-       72.2789
+       64.707,
+       72.9683
       ],
       [
-       67.1256,
-       72.4658
+       65.4932,
+       73.2309
       ],
       [
-       68.0646,
-       72.6484
+       66.3035,
+       73.4906
       ],
       [
-       69.0227,
-       72.8265
+       67.1388,
+       73.747
       ],
       [
-       70.0,
-       73.0
+       68.0,
+       74.0
       ],
       [
-       70.89,
-       73.2449
+       69.0633,
+       74.182
       ],
       [
-       71.8055,
-       73.4858
+       70.1503,
+       74.3588
       ],
       [
-       72.7471,
-       73.7226
+       71.2612,
+       74.5301
       ],
       [
-       73.7155,
-       73.9552
+       72.3959,
+       74.6957
       ],
       [
-       74.7113,
-       74.1832
+       73.5544,
+       74.8555
       ],
       [
-       75.7352,
-       74.4066
+       74.7366,
+       75.0092
       ],
       [
-       76.7878,
-       74.6252
+       75.9422,
+       75.1568
       ],
       [
-       77.8697,
-       74.8386
+       77.171,
+       75.2979
       ],
       [
-       78.9813,
-       75.0468
+       78.4225,
+       75.4325
       ],
       [
-       80.1232,
-       75.2494
+       79.6962,
+       75.5602
       ],
       [
-       81.2957,
-       75.4463
+       80.9916,
+       75.681
       ],
       [
-       82.4992,
-       75.6372
+       82.3079,
+       75.7947
       ],
       [
-       83.734,
-       75.8218
+       83.6444,
+       75.9011
       ],
       [
        85.0,
@@ -2719,32 +2890,36 @@
        77.5
       ],
       [
-       124.1398,
-       77.7953
+       124.2813,
+       77.8207
       ],
       [
-       123.2379,
-       78.0877
+       123.5244,
+       78.1394
       ],
       [
-       122.2915,
-       78.3772
+       122.7265,
+       78.4559
       ],
       [
-       121.2976,
-       78.6634
+       121.8844,
+       78.7702
       ],
       [
-       120.2533,
-       78.9461
+       120.9947,
+       79.082
       ],
       [
-       119.1553,
-       79.2251
+       120.0535,
+       79.391
+      ],
+      [
+       119.0567,
+       79.6971
       ],
       [
        118.0,
-       79.5
+       80.0
       ]
      ]
     }
@@ -2770,7 +2945,7 @@
      "path": [
       [
        118.0,
-       79.5
+       80.0
       ],
       [
        110.0,
@@ -2848,52 +3023,52 @@
        77.5
       ],
       [
-       124.1398,
-       77.7953
+       124.2813,
+       77.8207
       ],
       [
-       123.2379,
-       78.0877
+       123.5244,
+       78.1394
       ],
       [
-       122.2915,
-       78.3772
+       122.7265,
+       78.4559
       ],
       [
-       121.2976,
-       78.6634
+       121.8844,
+       78.7702
       ],
       [
-       120.2533,
-       78.9461
+       120.9947,
+       79.082
       ],
       [
-       119.1553,
-       79.2251
+       120.0535,
+       79.391
+      ],
+      [
+       119.0567,
+       79.6971
       ],
       [
        118.0,
-       79.5
+       80.0
       ],
       [
-       116.8299,
-       79.7622
+       116.5318,
+       80.2141
       ],
       [
-       115.5996,
-       80.0201
+       114.9997,
+       80.4215
       ],
       [
-       114.3052,
-       80.2732
+       113.4015,
+       80.622
       ],
       [
-       112.9431,
-       80.5211
-      ],
-      [
-       111.5094,
-       80.7636
+       111.7354,
+       80.815
       ],
       [
        110.0,
@@ -2939,7 +3114,7 @@
    "id": "dash",
    "title": "The dash for the pole",
    "time": "March–April 1895",
-   "narrative": "With the ship at 84°04′N, Nansen and Johansen left on 14 March 1895 after two false starts, with dogs, sledges and kayaks. They allowed 50 days for 660 kilometres, but broken ice slowed them and the floes drifted south under their feet. On 7 April, facing a chaos of ice blocks, Nansen fixed 86°13′N, almost three degrees beyond the old record, and turned back. Neither the pole nor Fram's own course was reached.",
+   "narrative": "With the ship at 84°04′N, Nansen and Johansen left on 14 March 1895 after two false starts, with dogs, sledges and kayaks. They allowed 50 days for 660 kilometres, but uneven surfaces slowed them and the floes drifted south under their feet. On 3 April Nansen began to doubt that the pole was attainable: unless their speed improved, their food would not last to the pole and on to Franz Josef Land. On 7 April, facing a chaos of ice blocks, he recorded 86°13′N, almost three degrees beyond the old record, and turned back.",
    "positions": {
     "sledge": {
      "at": [
@@ -3075,7 +3250,7 @@
    "id": "retreat",
    "title": "South with unwound watches",
    "time": "April–August 1895",
-   "narrative": "The turn south went well until 13 April, when both men forgot to wind their chronometers, so their longitude was lost; Nansen restarted them on a guess of 86°E. Fox, bear and seal tracks marked the months, and by 31 May he judged Cape Fligely 93 kilometres off. They rested a month on a floe from 22 June, then glimpsed land. At the ice edge on 6 August they shot the last dogs, lashed the kayaks together, rigged a sail and made for the unknown coast.",
+   "narrative": "The turn south went well until 13 April, when both men forgot to wind their chronometers, so their longitude was lost; Nansen restarted them on a guess of 86°E. Fox and then bear tracks appeared, seals were plentiful by the end of May, and on 31 May he judged Cape Fligely 93 kilometres off. They rested a month on a floe from 22 June, then glimpsed land. At the ice edge on 6 August they shot the last dogs, lashed the kayaks together, rigged a sail and made for the unknown coast.",
    "positions": {
     "sledge": {
      "at": [
@@ -3085,8 +3260,8 @@
     },
     "fram": {
      "at": [
-      66.0,
-      85.9
+      85.0,
+      85.0
      ]
     }
    },
@@ -3123,12 +3298,12 @@
        84.5
       ],
       [
-       85.0,
-       85.0
+       95.0,
+       84.8
       ],
       [
-       66.0,
-       85.9
+       85.0,
+       85.0
       ]
      ],
      "conjectural": true
@@ -3281,18 +3456,18 @@
    "id": "hut",
    "title": "Eight months in a stone hut",
    "time": "August 1895 – May 1896",
-   "narrative": "Among the islands Nansen tentatively named a headland Cape Felder on the archipelago's western edge. Late in August, with the cold coming on, they camped in a sheltered cove and built a hut from stones and moss, roofed with walrus hide. Bear, walrus and seal filled the larder, so the enemy was idleness rather than hunger. After a muted Christmas, they could not leave until 19 May 1896. The wintering site is placed only approximately here.",
+   "narrative": "Among the islands Nansen tentatively identified a headland as Cape Felder, on the western edge of Franz Josef Land. Late in August, with the cold coming on, they camped in a sheltered cove on what is now called Jackson Island and built a hut from stones and moss, roofed with walrus hide. Bear, walrus and seal filled the larder, so the enemy was idleness rather than hunger. After a muted Christmas, they could not leave until 19 May 1896.",
    "positions": {
     "sledge": {
      "at": [
-      55.0,
-      80.3
+      56.3,
+      81.2
      ]
     },
     "fram": {
      "at": [
-      40.0,
-      83.5
+      12.8,
+      84.4
      ]
     }
    },
@@ -3306,12 +3481,16 @@
        81.4
       ],
       [
-       57.0,
-       80.7
+       59.0,
+       81.5
       ],
       [
-       55.0,
-       80.3
+       57.0,
+       81.4
+      ],
+      [
+       56.3,
+       81.2
       ]
      ],
      "conjectural": true
@@ -3321,16 +3500,20 @@
      "type": "sail",
      "path": [
       [
+       85.0,
+       85.0
+      ],
+      [
        66.0,
        85.9
       ],
       [
-       55.0,
-       84.5
+       40.0,
+       85.3
       ],
       [
-       40.0,
-       83.5
+       12.8,
+       84.4
       ]
      ],
      "conjectural": true
@@ -3477,24 +3660,20 @@
        81.4
       ],
       [
-       60.2464,
-       81.1742
+       60.5087,
+       81.4529
       ],
       [
-       58.5811,
-       80.9407
+       59.0,
+       81.5
       ],
       [
        57.0,
-       80.7
+       81.4
       ],
       [
-       55.9791,
-       80.5014
-      ],
-      [
-       55.0,
-       80.3
+       56.3,
+       81.2
       ]
      ]
     },
@@ -3506,9 +3685,9 @@
   },
   {
    "id": "jackson",
-   "title": "A chance meeting at Cape Flora",
+   "title": "A chance meeting near Cape Flora",
    "time": "May–August 1896",
-   "narrative": "On 19 May they resumed the journey south by kayak and sledge. On 17 June, repairing kayaks damaged by a walrus, Nansen heard a dog and human voices; the figure who approached was the British explorer Frederick Jackson, camped at Cape Flora on Northbrook Island. Nansen thought that without the walrus delay the two parties might never have met. After weeks of rest, the pair boarded Jackson's supply ship Windward on 7 August and reached Vardø on 13 August.",
+   "narrative": "On 19 May they resumed the journey south along the shore. On 17 June, repairing kayaks damaged by a walrus, Nansen heard a dog and human voices; the figure who approached was the British explorer Frederick Jackson, camped at Cape Flora on Northbrook Island. Nansen thought that without the walrus delay the two parties might never have met. After weeks of rest, the pair boarded Jackson's supply ship Windward on 7 August and reached Vardø on 13 August.",
    "positions": {
     "fram": {
      "state": "hidden"
@@ -3532,12 +3711,16 @@
      "type": "sail",
      "path": [
       [
-       55.0,
-       80.3
+       56.3,
+       81.2
       ],
       [
-       53.0,
-       80.1
+       54.0,
+       80.8
+      ],
+      [
+       51.5,
+       80.2
       ],
       [
        50.0,
@@ -3711,36 +3894,40 @@
        81.4
       ],
       [
-       60.2464,
-       81.1742
+       60.5087,
+       81.4529
       ],
       [
-       58.5811,
-       80.9407
+       59.0,
+       81.5
       ],
       [
        57.0,
-       80.7
+       81.4
       ],
       [
-       55.9791,
-       80.5014
+       56.3,
+       81.2
       ],
       [
-       55.0,
-       80.3
+       55.1247,
+       81.0018
       ],
       [
-       53.9899,
-       80.2015
+       54.0,
+       80.8
       ],
       [
-       53.0,
-       80.1
+       53.1316,
+       80.602
       ],
       [
-       51.4888,
-       80.0283
+       52.2989,
+       80.402
+      ],
+      [
+       51.5,
+       80.2
       ],
       [
        50.0,
@@ -3890,7 +4077,7 @@
    "id": "framout",
    "title": "Fram comes home",
    "time": "August–September 1896",
-   "narrative": "Reaching Hammerfest on 18 August, Nansen learned that Fram had been sighted: she had come out of the ice north and west of Spitsbergen, just as he had predicted, and was heading for Tromsø. She had not crossed the pole nor beaten his northern mark. The two parties met in Tromsø, and on 9 September Fram entered Christiania harbour to the largest crowds the city had seen. King Oscar II received the crew and tributes came from the world.",
+   "narrative": "Nansen reached Hammerfest on 18 August, and on 20 August he heard that Sverdrup had brought Fram to Skjervøy: she had come out of the ice north and west of Spitsbergen, as Nansen had predicted, and was heading for Tromsø. She had not crossed the pole nor beaten his northern mark. The two parties met in Tromsø, and on 9 September Fram entered Christiania harbour to what the historian Roland Huntford called the largest crowds the city had ever seen. King Oscar II received the crew and tributes came from the world.",
    "positions": {
     "sledge": {
      "state": "hidden"
@@ -3911,12 +4098,12 @@
      "type": "sail",
      "path": [
       [
-       5.0,
-       80.5
+       12.8,
+       84.4
       ],
       [
-       5.0,
-       80.5
+       8.0,
+       80.4
       ],
       [
        10.0,
@@ -3999,52 +4186,52 @@
        77.5
       ],
       [
-       124.1398,
-       77.7953
+       124.2813,
+       77.8207
       ],
       [
-       123.2379,
-       78.0877
+       123.5244,
+       78.1394
       ],
       [
-       122.2915,
-       78.3772
+       122.7265,
+       78.4559
       ],
       [
-       121.2976,
-       78.6634
+       121.8844,
+       78.7702
       ],
       [
-       120.2533,
-       78.9461
+       120.9947,
+       79.082
       ],
       [
-       119.1553,
-       79.2251
+       120.0535,
+       79.391
+      ],
+      [
+       119.0567,
+       79.6971
       ],
       [
        118.0,
-       79.5
+       80.0
       ],
       [
-       116.8299,
-       79.7622
+       116.5318,
+       80.2141
       ],
       [
-       115.5996,
-       80.0201
+       114.9997,
+       80.4215
       ],
       [
-       114.3052,
-       80.2732
+       113.4015,
+       80.622
       ],
       [
-       112.9431,
-       80.5211
-      ],
-      [
-       111.5094,
-       80.7636
+       111.7354,
+       80.815
       ],
       [
        110.0,
@@ -4131,112 +4318,108 @@
        85.9
       ],
       [
-       62.637,
-       85.6946
+       61.2369,
+       85.8648
       ],
       [
-       59.589,
-       85.4758
+       56.5854,
+       85.8016
       ],
       [
-       56.8285,
-       85.2455
+       52.0999,
+       85.7118
       ],
       [
-       54.3278,
-       85.0052
+       47.8229,
+       85.597
       ],
       [
-       52.06,
-       84.7563
+       43.7839,
+       85.459
       ],
       [
-       50.0,
-       84.5
+       40.0,
+       85.3
       ],
       [
-       46.9616,
-       84.357
+       36.1349,
+       85.2538
       ],
       [
-       44.0805,
-       84.199
+       32.3609,
+       85.1865
       ],
       [
-       41.358,
-       84.0272
+       28.7058,
+       85.0991
       ],
       [
-       38.7926,
-       83.8429
+       25.1922,
+       84.9925
       ],
       [
-       36.3802,
-       83.6469
+       21.8366,
+       84.8681
       ],
       [
-       34.1153,
-       83.4405
+       18.6496,
+       84.727
       ],
       [
-       31.9911,
-       83.2246
+       15.637,
+       84.5705
       ],
       [
-       30.0,
-       83.0
+       12.8,
+       84.4
       ],
       [
-       27.4932,
-       82.8198
+       12.1546,
+       84.0691
       ],
       [
-       25.1127,
-       82.6267
+       11.5773,
+       83.7375
       ],
       [
-       22.8568,
-       82.4216
+       11.0579,
+       83.4053
       ],
       [
-       20.722,
-       82.2056
+       10.5881,
+       83.0726
       ],
       [
-       18.7043,
-       81.9794
+       10.1612,
+       82.7396
       ],
       [
-       16.7988,
-       81.7439
+       9.7715,
+       82.4061
       ],
       [
-       15.0,
-       81.5
+       9.4145,
+       82.0724
       ],
       [
-       13.1791,
-       81.3527
+       9.0862,
+       81.7383
       ],
       [
-       11.4204,
-       81.1971
+       8.7832,
+       81.4041
       ],
       [
-       9.7238,
-       81.0336
+       8.5027,
+       81.0696
       ],
       [
-       8.0888,
-       80.8626
+       8.2424,
+       80.7349
       ],
       [
-       6.5146,
-       80.6846
-      ],
-      [
-       5.0,
-       80.5
+       8.0,
+       80.4
       ]
      ]
     },
@@ -4244,56 +4427,56 @@
      "active": true,
      "line": [
       [
-       5.0,
-       80.5
+       8.0,
+       80.4
       ],
       [
-       5.5442,
-       80.1574
+       8.2158,
+       80.0621
       ],
       [
-       6.0521,
-       79.814
+       8.4176,
+       79.7241
       ],
       [
-       6.5272,
-       79.4698
+       8.6067,
+       79.3859
       ],
       [
-       6.9725,
-       79.125
+       8.7842,
+       79.0477
       ],
       [
-       7.3908,
-       78.7796
+       8.9511,
+       78.7094
       ],
       [
-       7.7843,
-       78.4337
+       9.1085,
+       78.3709
       ],
       [
-       8.1553,
-       78.0872
+       9.2572,
+       78.0324
       ],
       [
-       8.5056,
-       77.7403
+       9.3977,
+       77.6938
       ],
       [
-       8.8369,
-       77.3929
+       9.5309,
+       77.3552
       ],
       [
-       9.1507,
-       77.0452
+       9.6572,
+       77.0165
       ],
       [
-       9.4483,
-       76.6971
+       9.7771,
+       76.6777
       ],
       [
-       9.7311,
-       76.3487
+       9.8913,
+       76.3389
       ],
       [
        10.0,
