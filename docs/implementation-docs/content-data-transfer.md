@@ -38,12 +38,15 @@ What's deliberately **excluded** from the dump, and why:
 | `stars`, `saved_folders`, `saved_folder_star`, `contributions` | Per-user data created on prod (saved items, suggested edits) — never overwrite it, and never ship local test rows |
 | `collections` | Curated sets for the public site's browse pages. They ship with the code, not the content: the rows come from `api/resources/collections/*.json` through `php artisan collections:sync`, which the prod `migrate` job runs on every deploy (format: [collections.md](../schemas/collections.md)). Entity refs are Wikidata ids resolved when served and the table has no foreign keys, so a load neither carries nor truncates it: `output/truncate-content.sql` must not list `collections` |
 | `agent_conversations`, `agent_conversation_messages`, `agent_proposed_changes`, `agent_proposed_change_parts` | AI assistant chats and the proposals made in them: per environment and per user (`user_id` points at local users, which are not transferred). Local test chats must not ship. No content table references them, so the load's `TRUNCATE … CASCADE` leaves prod's own chats alone; `output/truncate-content.sql` must not list them |
+| `persona_conversations`, `persona_messages`, `persona_daily_usage` | "Talk with" chats with person entities: per user (`user_id` points at local users, which are not transferred), so local test chats must not ship. `persona_conversations` references `entities`, so the load's `TRUNCATE entities … CASCADE` **empties prod's chats** (and their messages): back them up before the load and restore them after (Step 3). `persona_daily_usage` references only `users` and survives |
+| `oauth_clients`, `oauth_access_tokens`, `oauth_auth_codes`, `oauth_device_codes`, `oauth_refresh_tokens` | The MCP connector's OAuth state: secrets and tokens per environment. Local test clients must never ship; no content table references them, so a load leaves prod's alone |
 | `map_story_revisions` | Edit history of map stories, per environment: its `user_id`s are local users (not transferred), it holds up to 50 full documents per story (large, and useless on prod), and prod keeps its own history. Note that the load's `TRUNCATE map_stories … CASCADE` empties prod's revisions anyway |
 | `cache`, `cache_locks`, `jobs`, `job_batches`, `failed_jobs`, `sessions`, `password_reset_tokens` | Laravel runtime/volatile state — rebuilt on demand |
 | `migrations` | Prod's migration ledger is managed by `migrate`, not us |
 | `spatial_ref_sys` + `tiger.*`, `tiger_data.*`, `topology.*` schemas | PostGIS extension-owned; already present on prod, would conflict |
 
-What's **included** — the 28 content + reference tables: `entities`,
+What's **included** — the 31 content + reference tables: `entities`,
+`entity_names`, `entity_personas`, `discover_anniversaries`,
 `entity_aliases`, `entity_geo_refs`, `entity_locations`, `entity_phases` (also reloadable from files with `entity-profiles:sync`), `entity_tags`, `tags`,
 `chronicle_tags`, `map_stories` (also reloadable from files with `map-stories:sync`; see the gotcha on admin edits below),
 `entity_temporal_ranges`, `entity_timeline_entries`, `relationships`,
@@ -66,7 +69,9 @@ password_reset_tokens sessions spatial_ref_sys users roles permissions \
 model_has_permissions model_has_roles role_has_permissions \
 stars saved_folders saved_folder_star contributions map_story_revisions \
 collections agent_conversations agent_conversation_messages \
-agent_proposed_changes agent_proposed_change_parts"
+agent_proposed_changes agent_proposed_change_parts \
+persona_conversations persona_messages persona_daily_usage \
+oauth_clients oauth_access_tokens oauth_auth_codes oauth_device_codes oauth_refresh_tokens"
 ARGS=""
 for t in $EXCLUDES; do ARGS="$ARGS --exclude-table-data=public.$t"; done
 
@@ -90,7 +95,7 @@ Flag notes:
 **Verify** the dump contains only the intended tables:
 
 ```bash
-grep '^COPY ' "$OUT" | sed 's/ (.*//' | sort   # should list the 28 content tables only
+grep '^COPY ' "$OUT" | sed 's/ (.*//' | sort   # should list the 31 content tables only: no users, oauth_*, persona_* or agent_*
 ```
 
 `output/` is gitignored — the dump never lands in a commit.
@@ -127,6 +132,8 @@ bash output/load-content-on-droplet.sh output/history-mapped-content-<date>.sql
 
 The loader (`output/load-content-on-droplet.sh`) does:
 
+0. Back up prod's persona chats (`pg_dump --data-only -t persona_conversations -t persona_messages` →
+   `output/persona-backup-<stamp>.sql`): the truncate below cascades to them.
 1. `pg_dump` current prod content → `output/prod-content-backup-<stamp>.sql` (rollback insurance).
 2. `cat truncate-content.sql <dump> | psql -1 -v ON_ERROR_STOP=1` — **atomic** truncate + load.
 3. `php artisan db:repair-sequences`: move every sequence back up to its column's max (see Gotchas).
@@ -135,12 +142,20 @@ The loader (`output/load-content-on-droplet.sh`) does:
    [Atlas vector tiles](../schemas/atlas-tiles.md#the-feature-table-tilesatlas_features)).
 5. Print row counts (`entities`, `relationships`, `geometry_periods`) to confirm the load.
 6. `php artisan cache:clear` + `config:clear`.
+7. Restore the persona chats from step 0 (`psql -1 -f`); if an entity they reference is gone the
+   restore fails and the backup stays for a hand fix.
+8. Null the local user ids the dump carries: `map_stories.edited_by` and `entities.reviewer_id`.
 
-The load also empties `discover_anniversaries`, the table behind the "on this day" card: it
-references `entities`, so the truncate cascades to it. The scheduler rebuilds it within the hour
-(`discover:build-anniversaries --if-empty`). To have the card back at once, run
-`php artisan discover:build-anniversaries` after the load (see
-[Discover](../architecture/discover.md#operations)).
+Then, from a shell on the droplet: `VACUUM (ANALYZE, PARALLEL 0)` (about 2 minutes at 640k
+entities), `map-stories:sync`, `entities:sync-descriptions`, `chronicles:import resources/chronicles --all`,
+`collections:sync`, and `restart martin`. A full replace needs about 12 GB free: the dump, the prod
+backup, and the old and new rows side by side until the load commits (2026-12-01: 3.1 GB dump,
+2.5 GB backup).
+
+`discover_anniversaries`, the table behind the "on this day" card, references `entities`, so the
+truncate cascades to it; the dump ships its rows, so it comes back with the load. If it is ever left
+empty, the scheduler rebuilds it within the hour (`discover:build-anniversaries --if-empty`), or run
+`php artisan discover:build-anniversaries` (see [Discover](../architecture/discover.md#operations)).
 
 If your prod compose file or service names differ, edit the `COMPOSE=` line at the
 top of the loader — it's the only environment-specific knob.
@@ -162,8 +177,12 @@ cat output/truncate-content.sql output/prod-content-backup-<stamp>.sql \
   load. Use a full `pg_dump --clean --if-exists` into a fresh DB instead, or drop
   FKs around a data-only load.
 - **Keep the table list in three places in sync**: the dump's `--exclude-table-data`
-  set, `truncate-content.sql`, and this doc. A table added to the schema later
-  must be added to (or excluded from) all three.
+  set, `truncate-content.sql`, and this doc. **Every migration that creates a table** must class it
+  in the same commit: per-user or secret data goes to EXCLUDES (and the table above), content goes
+  to `truncate-content.sql` (unless a foreign key to `entities` already cascades to it). The list
+  drifted once (the OAuth and persona tables would have shipped local secrets and test chats);
+  before each dump, compare the live tables with both lists:
+  `psql -At -c "select relname from pg_stat_user_tables where schemaname='public' order by 1"`.
 - **This is a destructive full replace of prod content.** It assumes prod has no
   hand-entered content worth keeping (true while `migrate` is the only seeding
   path). The auto-backup covers you regardless.

@@ -193,7 +193,7 @@ $2.80 a story.
 checker saw plus Bosnian War, then the 59, then c4's unused description leads on four wave-4 stories,
 then P4.
 
-**Final outcome (2026-11-30): $1,003 of $1,050. Every story checked; P1–P4 done; P5 and P6 not started.**
+**Final outcome (2026-11-30): $1,003 of $1,050. Every story checked; P1–P4 done; P6 published 2026-12-01; P5 (wave 5) not started.**
 
 | Step after the raise | Stories | Cost | Result |
 |---|---|---|---|
@@ -220,7 +220,7 @@ Open:
   (Q798672) and the Lewis and Clark Expedition (Q505802) were imported (slices
   `story-subjects-places`, `story-subjects-expeditions`) and the stories now link them.
 - CONCERN rows for Cannae, Carrhae, Megiddo and Granicus (disclosed reconstructions).
-- Wave 5 (P5) and publishing (P6) wait for the user.
+- Wave 5 (P5) waits for the user; the plan moves to the archive after it.
 
 ## P3 — Wording cleanup on stories already checked
 
@@ -264,9 +264,11 @@ P2's checker handles the backlog.
 
 ## P6 — Land and publish (only when the user asks to deploy)
 
-- [ ] Docs: the playbook's fact-check section (calibration results, the ledger, the wording rule);
+- [x] Docs: the playbook's fact-check section (calibration results, the ledger, the wording rule);
   `docs/architecture/map-stories.md` "What exists"; `docs/plans/STATUS.md`.
-- [ ] Publish per D5: on prod, the bulk slices that import the story subjects
+- [x] Published 2026-12-01 (Tbilisi) with the user's go-ahead: main c4095f90, then a full content
+  replace from the local DB, which carried the story subjects, tags and descriptions; all 324
+  stories are checked, so D5 holds for every one. Superseded plan for the record: on prod, the bulk slices that import the story subjects
   (`story-subjects-migration`, `-trade-route`, `-resources`, `-migration-2`, `-cultures`, `-war`,
   `-religion`) before `map-stories:sync --slug $(factcheck-ledger.py slugs --checked)`; then
   `entities:sync-descriptions`, `tags:sync` and the migrations listed in the session memory.

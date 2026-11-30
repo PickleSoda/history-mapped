@@ -36,7 +36,7 @@ flowchart TB
 
 ## What exists
 
-There are 324 stories (2026-11-29). 88 are battlefield maps: 75 battles, 8 naval battles and 5
+There are 324 stories, all live since 2026-12-01, and each has had an independent fact-check (the ledger is `pipeline/map_stories/factcheck.tsv`; see [Story waves](../implementation-docs/story-waves.md)). 88 are battlefield maps: 75 battles, 8 naval battles and 5
 sieges, from Megiddo to Dien Bien Phu. The other 236 are wide stories, from Homo erectus leaving
 Africa (about 2 million years ago) to the Chernobyl disaster. They end by 2000:
 
