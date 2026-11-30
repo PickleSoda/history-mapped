@@ -175,12 +175,12 @@ def build() -> dict:
         "title": "Blücher marches to join Wellington",
         "time": "06:00–11:00",
         "narrative": (
-            "Rain fell all night and the clay fields were still sodden at dawn. Wellington had said he would stand at "
+            "Heavy rain fell all night and the fields were still sodden at dawn. Wellington had said he would stand at "
             "Mont-Saint-Jean only if the Prussians sent him at least one corps; early on the 18th Blücher replied that he "
             "would come with three. Bülow's IV Corps, the one corps not mauled at Ligny, led the march from Wavre, but its "
             "columns and 88 guns crawled through the town's narrow streets, around a fire that blocked several of them, and "
-            "along mud tracks; its rear only got clear around 10:00. Zieten's I Corps and Pirch's II Corps were to follow. Thirteen kilometres to "
-            "the west, the two armies spent the morning forming up on facing ridges about 1,300 metres apart."
+            "along mud tracks; its rear only got clear around 10:00, six hours after its leading elements had set out. Zieten's I Corps and Pirch's II Corps were to follow. Thirteen kilometres to "
+            "the west, the two armies spent the morning forming up on facing ridges."
         ),
         "positions": {
             **AL, **FR,
@@ -204,10 +204,10 @@ def build() -> dict:
         "time": "c. 11:00",
         "narrative": (
             "Wellington's line ran for about four kilometres along the Mont-Saint-Jean ridge, with the sunken Ohain road "
-            "following its crest. As in Spain, he kept most of his infantry lying down just behind it, so the French could "
+            "following its crest. As he had many times before, he kept most of his infantry just behind it, so the French could "
             "see only skirmishers and guns. Three groups of farm buildings in front of the ridge served as breakwaters: the "
             "walled château of Hougoumont on the right, La Haye Sainte beside the Brussels road in the centre, and Papelotte "
-            "with the hamlets of Smohain on the left, where the Prussians were expected. Napoleon, unable to see the allied "
+            "and the buildings around Smohain on the left, where the Prussians were expected. Napoleon, unable to see the allied "
             "army, drew up symmetrically on the La Belle Alliance ridge: Reille's II Corps west of the road, d'Erlon's I Corps "
             "east of it, Kellermann's and Milhaud's cuirassiers behind them, and Lobau's VI Corps and the Imperial Guard in "
             "reserve. He let the ground dry before committing his guns and horses."
@@ -239,12 +239,14 @@ def build() -> dict:
         "time": "c. 11:30",
         "narrative": (
             "The battle opened on the French left, where Jérôme Bonaparte's division pushed into the Hougoumont wood. "
-            "Bauduin's brigade cleared the trees but was cut down by British guns on the ridge, and Bauduin was killed. "
-            "Soye's brigade reached the walls, and a party led by Sous-Lieutenant Legros axed open the north gate, until "
-            "Lieutenant-Colonel Macdonell and a few Guardsmen forced it shut; the Frenchmen trapped inside were killed. "
-            "Napoleon hoped the attack would draw in Wellington's reserves, but it did the opposite: brigade after brigade of "
-            "Reille's corps, eventually some 14,000 men, was fed into the fight for a farm that the Coldstream and 3rd Guards, "
-            "steadily reinforced down the hollow lane behind it, held until nightfall."
+            "Bauduin's brigade cleared the wood and park but was driven back by heavy British artillery fire, and Bauduin "
+            "was killed. A second attack by Soye's brigade and the remains of Bauduin's reached the walls, and Sous-Lieutenant "
+            "Legros of the 1st Léger axed open the north gate, until Lieutenant-Colonel Macdonell, a few officers and "
+            "Sergeant James Graham forced it shut; the Frenchmen trapped inside were killed. Napoleon had expected the attack "
+            "to draw in Wellington's reserves, but the fight drew in both armies: over the afternoon Napoleon sent 33 "
+            "battalions, about 14,000 men with Kellermann's cavalry, against the château and its surroundings, while "
+            "Wellington committed 21 battalions, about 12,000 men, to keeping open the hollow lane that supplied it. The "
+            "Coldstream and 3rd Guards held the buildings until the end of the battle."
         ),
         "camera": {"center": [4.3975, 50.6738], "zoom": 13.55},
         "positions": {
@@ -272,14 +274,14 @@ def build() -> dict:
         "title": "The Grand Battery opens; Prussians sighted",
         "time": "c. 12:00–13:30",
         "narrative": (
-            "Around midday some eighty French guns, massed on a spur in front of d'Erlon's corps, opened on the allied left "
-            "centre. They could see little beyond the skirmishers and Bylandt's Dutch-Belgian brigade, and many balls buried "
-            "themselves in the mud, but the bombardment still bled the battalions waiting behind the crest. At about 13:15 "
-            "Napoleon made out dark columns near Chapelle-Saint-Lambert, six or seven kilometres to his right: Bülow's "
-            "vanguard. He "
-            "sent word for Grouchy to come west, turned Lobau's VI Corps and the light cavalry of Domon and Subervie to face "
-            "the Bois de Paris, and moved his own post up to La Belle Alliance. Bülow halted at Chapelle-Saint-Lambert until "
-            "his long column closed up before tackling the deep Lasne valley."
+            "Around midday some eighty French guns, massed in the centre in front of d'Erlon's corps, opened on the allied "
+            "left centre. Drawn up too far back to aim accurately, they could see little beyond the skirmishers and "
+            "Perponcher's Dutch-Belgian division; some balls buried themselves in the soft ground, but most found their marks "
+            "on the reverse slope, among the battalions waiting behind the crest. At about 13:15 Napoleon made out the first "
+            "Prussian columns near Chapelle-Saint-Lambert, six to eight kilometres to his right: Bülow's vanguard, still some "
+            "three hours' march away. He had Soult send word for Grouchy to come to the battlefield, sent Lobau's VI Corps "
+            "and the light cavalry of Domon and Subervie to his right flank to hold the Prussians back, and moved his own "
+            "post up to La Belle Alliance."
         ),
         "camera": {"center": [4.4540, 50.6790], "zoom": 12.15},
         "positions": {
@@ -313,11 +315,12 @@ def build() -> dict:
         "time": "c. 13:30",
         "narrative": (
             "D'Erlon then sent about 14,000 infantry up the slope east of the road. His divisions advanced in echelon as "
-            "enormous columns, each a block of eight or nine battalions stacked one behind another with a front of some two "
-            "hundred men, hard to manoeuvre and slow to deploy. Quiot's division on the left split to surround La Haye "
-            "Sainte, whose garrison held its walls. The columns drove in the skirmishers and reached the hedges of the "
-            "sunken lane, where Bylandt's brigade gave way; Kempt's and Pack's brigades rose to fire, Picton was shot dead "
-            "leading them forward, and for a few minutes the French were breaking into Wellington's left centre."
+            "enormous columns, each a block of eight or nine battalions stacked one behind another with a front of 160 to "
+            "200 files, masses that the military writer Jomini later judged \"very much too deep\". Quiot's division on the "
+            "left split to surround La Haye Sainte, whose garrison held its walls. The columns drove in the skirmishers and "
+            "reached the hedges of the sunken lane, where Bylandt's brigade gave way; Kempt's and Pack's brigades rose to "
+            "fire, Picton was killed shortly after ordering a counter-attack, and by two o'clock the French were forcing "
+            "Wellington's left centre back."
         ),
         "camera": {"center": [4.4195, 50.6775], "zoom": 13.75},
         "positions": {
@@ -354,10 +357,10 @@ def build() -> dict:
             "Brigade, charging astride the road, swept away the cuirassiers screening the French flank and rode into the "
             "leading infantry; "
             "Ponsonby's Union Brigade burst through its own infantry and caught d'Erlon's columns while they were still "
-            "struggling through the hedges. Packed too deep to form square, the French divisions collapsed: the Royals and "
-            "the Scots Greys each took an eagle, and about 3,000 men were lost, over two thousand as prisoners. Only Durutte's "
-            "division on the right kept its order. But the troopers would not rally, and on blown horses they galloped on "
-            "across the valley into the Grand Battery, sabring its gunners."
+            "struggling through the hedges. The French divisions collapsed: the Royals and the Scots Greys each took an "
+            "eagle, and about 3,000 men were lost, over two thousand as prisoners. Only Durutte's division on the right had "
+            "time to form squares. But the officers could not rein their troopers back, and on blown horses some galloped on "
+            "across the valley into the Grand Battery, killing or scattering its gunners."
         ),
         "camera": {"center": [4.4180, 50.6775], "zoom": 13.75},
         "positions": {
@@ -389,14 +392,14 @@ def build() -> dict:
     steps.append({
         "id": "counterstroke",
         "title": "Cuirassiers and lancers strike back",
-        "time": "c. 14:15",
+        "time": "c. 14:00–16:00",
         "narrative": (
             "Napoleon answered at once. Two of Milhaud's cuirassier brigades and Jacquinot's lancers fell on the scattered "
-            "British horsemen in the valley. Ponsonby was caught by lancers and killed, the Scots Greys were all but "
-            "destroyed, and the two brigades suffered losses they never made good before the survivors regained their own "
-            "lines, covered by Vandeleur's light dragoons and the Dutch-Belgian cavalry. The Grand Battery was soon firing again, "
-            "but d'Erlon's corps needed until about 16:00 to re-form, and its attack had used up Napoleon's best chance of "
-            "breaking the allied left before the Prussians arrived."
+            "British horsemen in the valley. Ponsonby was caught by lancers and killed, and the French drove the Union "
+            "Brigade from the valley with very heavy losses until Vandeleur's light dragoons and the Dutch-Belgian cavalry "
+            "countercharged and threw them back. Barbero judges the Scots Greys practically wiped out; Clark-Kennedy and "
+            "Wood describe both heavy brigades countercharging French cavalry again through the afternoon. D'Erlon's shaken "
+            "corps needed until about 16:00 to re-form, and valuable time had been lost."
         ),
         "camera": {"center": [4.4185, 50.6785], "zoom": 13.6},
         "positions": {
@@ -431,9 +434,9 @@ def build() -> dict:
             "Ney, commanding the front line, took the wounded streaming to the rear of Wellington's centre for the start "
             "of a retreat. With little infantry left to hand, he sent Milhaud's cuirassiers and the Guard light cavalry up the "
             "open slope between Hougoumont and La Haye Sainte, then added Kellermann's corps and the Guard heavy cavalry: "
-            "around 9,000 horsemen in wave after wave. The allied infantry formed squares in a chequerboard behind the "
+            "around 9,000 horsemen in wave after wave. The allied infantry formed squares behind the "
             "crest; the gunners fired until the last moment, sheltered inside, and returned to their pieces as each wave "
-            "ebbed. No square broke. Wellington fed the Brunswickers into the line, pushed Adam's brigade forward above "
+            "ebbed. The squares held. Wellington fed the Brunswickers into the line, pushed Adam's brigade forward above "
             "Hougoumont and called Chassé's division in from Braine-l'Alleud. Without infantry or guns close behind them, "
             "the charges used up the French cavalry instead."
         ),
@@ -462,7 +465,7 @@ def build() -> dict:
             mv("chasse", "march", AL["chasse"]["at"], (4.3850, 50.6850), (4.3935, 50.6868)),
         ],
         "notes": [
-            note((4.4040, 50.6845), "Allied infantry in squares; no square breaks"),
+            note((4.4040, 50.6845), "Allied infantry in squares hold firm"),
             note((4.4000, 50.6738), "Some 9,000 horsemen in successive waves", "label"),
         ],
         # Shelled on Napoleon's order during the afternoon, the château burned (its garrison held on).
@@ -479,12 +482,12 @@ def build() -> dict:
         "time": "c. 16:30–18:00",
         "narrative": (
             "While the horsemen fought on the ridge, Bülow's corps finished crossing the Lasne valley and came out of the "
-            "Bois de Paris around 16:30, aiming at Plancenoit and the French rear. One brigade drove Lobau's men back from "
-            "Frichermont while Hiller's brigade stormed Plancenoit, a village behind Napoleon's line and close to his only "
-            "road of retreat. Napoleon sent the eight battalions of the Young Guard, who won the village back after savage "
-            "fighting and then lost it again; two battalions of the Old Guard finally cleared it with the bayonet. Every man "
-            "held at Plancenoit was a man Napoleon could not send against Wellington. Meanwhile Zieten's I Corps had set out "
-            "from Wavre toward Ohain."
+            "Bois de Paris around 16:30, aiming at Plancenoit and the French rear. The 15th Brigade threw Lobau's men out "
+            "of Frichermont and pushed on toward Plancenoit, a village behind Napoleon's line and close to his only road of "
+            "retreat, while Hiller's brigade pressed forward against it. Napoleon sent the eight battalions of the Young "
+            "Guard, who secured the village after very hard fighting and were then driven out; two battalions of the Middle "
+            "and Old Guard retook it with the bayonet. Every man held at Plancenoit was a man Napoleon could not send against "
+            "Wellington. Meanwhile Zieten's I Corps, following Bülow from Wavre, was coming up toward the allied left."
         ),
         "camera": {"center": [4.4480, 50.6740], "zoom": 12.55},
         "positions": {
@@ -522,14 +525,14 @@ def build() -> dict:
     steps.append({
         "id": "la-haye-sainte",
         "title": "La Haye Sainte falls",
-        "time": "c. 18:00–18:30",
+        "time": "c. 18:00",
         "narrative": (
             "Ordered once more to take La Haye Sainte, Ney sent in rallied men of d'Erlon's corps led by the 13e Léger, with "
-            "engineers and guns. The German riflemen had fired off nearly all their ammunition and the farm fell; only a few "
-            "dozen got back to the ridge. Ney pushed horse artillery and skirmishers up to the farm and the knoll beside it "
+            "engineers and guns. The German riflemen had fired off all their ammunition, and the farm fell; the survivors "
+            "fell back to the ridge. Ney pushed horse artillery and skirmishers up to the farm and the knoll beside it "
             "and raked the squares at close range, and Ompteda's battalion, sent down to retake the farm, was ridden over by "
             "cuirassiers. West of it, Bachelu's and part of Foy's infantry tried a late combined attack and were shot back by "
-            "Adam's brigade. Wellington's centre was perilously thin, but Zieten's van was appearing near Ohain, freeing "
+            "Adam's brigade. Wellington's centre was perilously thin, but Zieten's van was arriving north of La Haie, freeing "
             "Vivian's and Vandeleur's light cavalry to ride across behind the line to the centre."
         ),
         "camera": {"center": [4.4250, 50.6785], "zoom": 13.0},
@@ -644,12 +647,13 @@ def build() -> dict:
         "time": "c. 20:00",
         "narrative": (
             "The cry that the Guard was falling back ran along the French line, and with Zieten's Prussians breaking in near "
-            "Papelotte, panic spread from the right. Wellington rode to the crest, raised his hat and sent the whole allied "
+            "Papelotte, panic spread from the right. Wellington stood in his stirrups, waved his hat and sent the whole allied "
             "line forward, with Vivian's and Vandeleur's fresh light cavalry ahead of it. Guard battalions rallied in squares "
             "south of La Haye Sainte to cover the retreat, but Adam's brigade and the hussars swept them back toward La Belle "
             "Alliance. At Plancenoit the Prussians attacked for the third time while Pirch's II Corps worked round through "
             "the Chantelet wood to the south; the Guard defenders gave way, and the village changed hands for the last time. "
-            "Reille's, d'Erlon's and Lobau's corps dissolved into crowds streaming south down the Charleroi road."
+            "D'Erlon's corps broke and fled, two-thirds of Lobau's corps ceased to exist, and the retreat turned into a rout "
+            "toward Charleroi."
         ),
         "camera": {"center": [4.4190, 50.6700], "zoom": 12.95},
         "light": "dusk",
@@ -714,15 +718,15 @@ def build() -> dict:
     steps.append({
         "id": "pursuit",
         "title": "Rout and pursuit",
-        "time": "c. 20:30–23:00",
+        "time": "c. 21:00–23:00",
         "narrative": (
-            "Two Old Guard battalions in square beside La Belle Alliance were the last French formations on the field. "
-            "Napoleon sheltered in one until his staff persuaded him to go, and both squares drew off in fair order into the "
-            "dusk while everything else broke. Around 21:00 Wellington and Blücher met near the inn. The exhausted allied "
-            "army halted on the field, and the Prussian cavalry under Gneisenau took up the pursuit by moonlight, driving the "
-            "fugitives through Genappe, where Napoleon's carriage was captured. The French left almost all their guns behind "
-            "and lost some 25,000 killed and wounded and thousands of prisoners, against about 17,000 allied and 7,000 "
-            "Prussian casualties. Napoleon abdicated four days later."
+            "Two Old Guard battalions in square beside La Belle Alliance were the last cohesive French force on the field. "
+            "Napoleon commanded one of them until he was persuaded that the battle was lost and he should leave, and both "
+            "squares drew off in fair order into the dusk while everything else broke. Around 21:00 Wellington and Blücher "
+            "met near the inn. Coalition cavalry harried the fugitives until about 23:00, Gneisenau pursuing them as far as "
+            "Genappe before he called a halt; there Napoleon's abandoned carriage was captured. The French left almost all "
+            "their guns behind and lost some 24,000 to 26,000 killed and wounded, 6,000 to 7,000 of them captured, against "
+            "about 17,000 allied and 7,000 Prussian casualties. Napoleon abdicated four days later."
         ),
         "camera": {"center": [4.4290, 50.6425], "zoom": 11.7},
         "positions": {
@@ -791,11 +795,20 @@ def build() -> dict:
             "the French army, and Napoleon abdicated four days later."
         ),
         "uncertainty": (
-            "Witnesses' watches disagreed: the first attack on Hougoumont is timed anywhere from 10:00 to 11:30, and La Haye "
-            "Sainte fell between 18:00 and 18:30; this map uses the times most modern accounts give. Strengths and losses "
-            "vary by source. The Grand Battery's exact position is debated; it is drawn on a spur in front of d'Erlon's "
-            "corps. Which Guard battalions attacked at 19:30, and in squares or columns, is still argued; this follows the "
-            "five Middle Guard battalions in squares. Farms are placed at today's buildings; Rossomme, Smohain and the 1815 "
+            "Witnesses' watches disagreed: Wellington timed the first attack on Hougoumont at about ten o'clock, other "
+            "accounts at about 11:30; Lord Hill had the Grand Battery open fire at 11:50, others between noon and 13:30; and "
+            "La Haye Sainte is said to have fallen at 18:00, or simply in the early evening. The Hougoumont fight has often "
+            "been described as a diversion meant to draw in Wellington's reserves that drew in French reserves instead; "
+            "there is also a good case that both commanders saw holding it as key to the battle. "
+            "French losses: Barbero gives 24,000 to 26,000 killed and wounded, 6,000 to 7,000 of them captured; "
+            "Clodfelter 25,000 killed and wounded and 8,000 captured; as 6,000 to 7,000 of those were wounded, "
+            "about 26,000 to 27,000 in all. "
+            "Chandler and others hold that the British heavy cavalry was destroyed as a fighting force by its first charge; "
+            "Clark-Kennedy and Wood have both brigades countercharging all afternoon, the Union Brigade still fielding "
+            "three squadrons at 18:00. Which Guard units made the 19:30 attack was long unclear; "
+            "it appears to have been five Middle Guard battalions in squares, with three Old Guard battalions in reserve. "
+            "Napoleon offered to abdicate in favour of his son on 22 June; his second "
+            "abdication was announced on 24 June. Farms are placed at today's buildings; Rossomme, Smohain and the 1815 "
             "Bois de Paris are approximate, and the Lion's Mound later cut away the ridge west of the crossroads. Each block "
             "stands for many battalions, squares or batteries."
         ),
@@ -820,7 +833,7 @@ def build() -> dict:
                     {"name": "Prince of Orange", "role": "I Corps"},
                     {"name": "Lord Hill", "role": "II Corps"},
                 ],
-                "strength": "c. 68,000–73,000; 156 guns (British, KGL, Dutch-Belgian, Hanoverian, Brunswick, Nassau)",
+                "strength": "c. 68,000–74,000; 156 guns (British, KGL, Dutch-Belgian, Hanoverian, Brunswick, Nassau)",
                 # Mixed formations (Alten's and Picton's divisions, the light cavalry) have no contingent.
                 "contingents": [
                     {"id": "british", "name": "British", "color": "#c0392b"},
@@ -829,7 +842,7 @@ def build() -> dict:
                     {"id": "brunswick", "name": "Brunswickers"},
                     {"id": "nassau", "name": "Nassauers"},
                 ],
-                "losses": "c. 15,000–17,000 killed, wounded and missing",
+                "losses": "c. 16,000–17,000 killed, wounded and missing",
             },
             {
                 "id": "prussia",
@@ -844,7 +857,7 @@ def build() -> dict:
                     {"name": "Georg von Pirch", "role": "II Corps"},
                 ],
                 "strength": "c. 48,000 engaged by evening",
-                "losses": "c. 7,000 killed and wounded",
+                "losses": "c. 6,600–7,000 killed, wounded and missing",
             },
             {
                 "id": "france",
@@ -859,8 +872,8 @@ def build() -> dict:
                     {"name": "Jean-Baptiste Drouet, Comte d'Erlon", "wikidata": "Q921887", "role": "I Corps"},
                     {"name": "Georges Mouton, Comte de Lobau", "wikidata": "Q1509041", "role": "VI Corps"},
                 ],
-                "strength": "c. 72,000–74,000; c. 250 guns",
-                "losses": "c. 24,000–26,000 killed and wounded, 6,000–7,000 captured; c. 15,000 deserted afterwards",
+                "strength": "c. 72,000–74,500; c. 250 guns",
+                "losses": "c. 24,000–26,000 killed and wounded, including 6,000–7,000 captured; c. 15,000 deserted afterwards",
             },
         ],
         "units": UNITS,
@@ -872,41 +885,41 @@ def build() -> dict:
 UNITS = [
     # ── Anglo-allied ──
     {"id": "wellington", "side": "allied", "kind": "commander", "label": "Wellington", "wikidata": "Q131691"},
-    {"id": "hougoumont", "side": "allied", "contingent": "british", "kind": "infantry", "label": "Hougoumont garrison", "strength": "c. 1,500, later more",
+    {"id": "hougoumont", "side": "allied", "contingent": "british", "kind": "infantry", "label": "Hougoumont garrison", "strength": "four Guards light companies at first, later reinforced",
      "commander": "James Macdonell, later Francis Home",
      "note": "Guards light companies, then Byng's Coldstream and 3rd Guards; Nassauers and Hanoverian jäger in wood and orchard"},
-    {"id": "maitland", "side": "allied", "contingent": "british", "kind": "infantry", "label": "Maitland's Foot Guards", "strength": "c. 1,500–1,900",
+    {"id": "maitland", "side": "allied", "contingent": "british", "kind": "infantry", "label": "Maitland's Foot Guards", "strength": "c. 1,500",
      "commander": "Peregrine Maitland", "note": "2nd and 3rd battalions, 1st Foot Guards (Cooke's division)"},
     {"id": "adam", "side": "allied", "contingent": "british", "kind": "light_infantry", "label": "Adam's brigade (52nd)", "strength": "c. 2,600",
      "commander": "Frederick Adam; John Colborne (52nd)",
      "note": "52nd and 71st Light Infantry and two battalions of the 95th Rifles (Clinton's 2nd Division)"},
-    {"id": "brunswick", "side": "allied", "contingent": "brunswick", "kind": "infantry", "label": "Brunswick contingent", "strength": "c. 5,900",
+    {"id": "brunswick", "side": "allied", "contingent": "brunswick", "kind": "infantry", "label": "Brunswick contingent", "strength": "c. 6,100",
      "commander": "Johann Elias Olfermann", "note": "Their Duke had been killed at Quatre Bras two days earlier"},
-    {"id": "alten", "side": "allied", "kind": "infantry", "label": "Alten's division", "strength": "c. 7,000",
+    {"id": "alten", "side": "allied", "kind": "infantry", "label": "Alten's division",
      "commander": "Charles Alten",
      "note": "Colin Halkett's British, Ompteda's King's German Legion and Kielmansegge's Hanoverian brigades"},
-    {"id": "lhs", "side": "allied", "contingent": "kgl-hanoverian", "kind": "light_infantry", "label": "La Haye Sainte (KGL)", "strength": "c. 400, later c. 800",
+    {"id": "lhs", "side": "allied", "contingent": "kgl-hanoverian", "kind": "light_infantry", "label": "La Haye Sainte (KGL)", "strength": "c. 400, later reinforced",
      "commander": "George Baring",
      "note": "2nd Light Battalion, King's German Legion, later reinforced; 95th Rifles in the sandpit opposite"},
-    {"id": "picton", "side": "allied", "kind": "infantry", "label": "Picton & Bylandt", "strength": "c. 10,000",
+    {"id": "picton", "side": "allied", "kind": "infantry", "label": "Picton & Bylandt", "strength": "c. 6,000",
      "commander": "Thomas Picton",
      "note": "Kempt's and Pack's British brigades, Bylandt's Dutch-Belgian brigade, Best's and Vincke's Hanoverians"},
     {"id": "heavy-cav", "side": "allied", "contingent": "british", "kind": "heavy_cavalry", "label": "Household & Union Bdes", "strength": "c. 2,000",
      "commander": "Earl of Uxbridge; Lord Edward Somerset, Sir William Ponsonby",
      "note": "Life Guards, Blues, King's Dragoon Guards; Royals, Scots Greys, Inniskillings"},
-    {"id": "light-cav", "side": "allied", "kind": "light_cavalry", "label": "Vivian & Vandeleur", "strength": "c. 2,500",
+    {"id": "light-cav", "side": "allied", "kind": "light_cavalry", "label": "Vivian & Vandeleur",
      "commander": "Hussey Vivian, John Ormsby Vandeleur", "note": "British and KGL light dragoons and hussars"},
-    {"id": "saxe-weimar", "side": "allied", "contingent": "nassau", "kind": "light_infantry", "label": "Saxe-Weimar's Nassauers", "strength": "c. 4,000",
+    {"id": "saxe-weimar", "side": "allied", "contingent": "nassau", "kind": "light_infantry", "label": "Saxe-Weimar's Nassauers",
      "commander": "Prince Bernhard of Saxe-Weimar", "note": "Holding Papelotte, La Haie, Smohain and Frichermont"},
     {"id": "chasse", "side": "allied", "contingent": "dutch-belgian", "kind": "infantry", "label": "Chassé's division", "strength": "c. 6,500",
      "commander": "David Hendrik Chassé", "note": "3rd Netherlands Division: Detmers' and d'Aubremé's brigades"},
     # ── French ──
     {"id": "napoleon", "side": "france", "kind": "commander", "label": "Napoleon", "wikidata": "Q517"},
-    {"id": "jerome", "side": "france", "kind": "infantry", "label": "Jérôme's division", "strength": "c. 6,500",
+    {"id": "jerome", "side": "france", "kind": "infantry", "label": "Jérôme's division",
      "commander": "Jérôme Bonaparte", "note": "Reille's II Corps: Bauduin's and Soye's brigades"},
-    {"id": "foy-bachelu", "side": "france", "kind": "infantry", "label": "Foy & Bachelu", "strength": "c. 9,000",
-     "commander": "Honoré Reille", "note": "The rest of II Corps; Piré's lancers watched the far left"},
-    {"id": "kellermann", "side": "france", "kind": "heavy_cavalry", "label": "Kellermann's cuirassiers", "strength": "c. 5,700",
+    {"id": "foy-bachelu", "side": "france", "kind": "infantry", "label": "Foy & Bachelu",
+     "commander": "Honoré Reille", "note": "The rest of II Corps, which had 13,000 infantry with Jérôme's division"},
+    {"id": "kellermann", "side": "france", "kind": "heavy_cavalry", "label": "Kellermann's cuirassiers", "strength": "c. 4,200 with the Guard heavy cavalry",
      "commander": "François Étienne de Kellermann", "note": "III Cavalry Corps, with Guyot's Guard heavy cavalry behind"},
     {"id": "quiot", "side": "france", "kind": "infantry", "label": "Quiot's division", "strength": "c. 4,000",
      "commander": "Joachim Quiot", "note": "I Corps; one brigade against La Haye Sainte, one (Bourgeois) east of the road"},
@@ -918,25 +931,25 @@ UNITS = [
      "commander": "Pierre François Durutte", "note": "I Corps; fought for Papelotte and La Haie all afternoon"},
     {"id": "grand-battery", "side": "france", "kind": "artillery", "label": "Grand Battery (c. 80 guns)",
      "note": "Massed guns of I, II and VI Corps, many of them 12-pounders"},
-    {"id": "milhaud", "side": "france", "kind": "heavy_cavalry", "label": "Milhaud's cuirassiers", "strength": "c. 5,800",
+    {"id": "milhaud", "side": "france", "kind": "heavy_cavalry", "label": "Milhaud's cuirassiers", "strength": "c. 4,800 with the Guard light cavalry",
      "commander": "Édouard Jean-Baptiste Milhaud",
      "note": "IV Cavalry Corps, with Lefebvre-Desnoëttes' Guard lancers and chasseurs; Jacquinot's lancers on the far right"},
-    {"id": "lobau", "side": "france", "kind": "infantry", "label": "Lobau's VI Corps", "strength": "c. 6,500 foot, 2,300 horse",
+    {"id": "lobau", "side": "france", "kind": "infantry", "label": "Lobau's VI Corps", "strength": "c. 6,000, with light cavalry",
      "commander": "Georges Mouton, Comte de Lobau", "note": "With Domon's and Subervie's light cavalry divisions"},
-    {"id": "young-guard", "side": "france", "kind": "infantry", "label": "Young Guard", "strength": "c. 4,500",
+    {"id": "young-guard", "side": "france", "kind": "infantry", "label": "Young Guard", "strength": "eight battalions",
      "commander": "Philibert Guillaume Duhesme", "note": "Eight battalions of tirailleurs and voltigeurs; Duhesme mortally wounded"},
     {"id": "guard-grenadiers", "side": "france", "kind": "infantry", "label": "Middle Guard grenadiers", "strength": "c. 1,100",
      "commander": "Louis Friant", "note": "1st/3rd and 4th Grenadiers, in battalion squares"},
     {"id": "guard-chasseurs", "side": "france", "kind": "infantry", "label": "Middle Guard chasseurs", "strength": "c. 1,900",
      "commander": "Claude-Étienne Michel", "note": "1st/3rd, 2nd/3rd and 4th Chasseurs; Michel was killed"},
-    {"id": "old-guard", "side": "france", "kind": "infantry", "label": "Old Guard", "strength": "eight battalions",
+    {"id": "old-guard", "side": "france", "kind": "infantry", "label": "Old Guard",
      "commander": "Antoine Drouot", "note": "1st and 2nd Grenadiers and Chasseurs; two battalions went to Plancenoit"},
     # ── Prussian ──
     {"id": "blucher", "side": "prussia", "kind": "commander", "label": "Blücher", "wikidata": "Q153522"},
-    {"id": "bulow", "side": "prussia", "kind": "infantry", "label": "Bülow's IV Corps", "strength": "c. 30,000",
+    {"id": "bulow", "side": "prussia", "kind": "infantry", "label": "Bülow's IV Corps",
      "commander": "Friedrich Wilhelm von Bülow",
      "note": "Losthin's, Hiller's, Hacke's and Ryssel's brigades with reserve cavalry; Pirch's II Corps followed"},
-    {"id": "zieten", "side": "prussia", "kind": "infantry", "label": "Zieten's I Corps", "strength": "c. 18,000 (its van engaged)",
+    {"id": "zieten", "side": "prussia", "kind": "infantry", "label": "Zieten's I Corps",
      "commander": "Hans Ernst Karl von Zieten", "note": "Steinmetz's brigade and the reserve cavalry led the way in"},
 ]
 

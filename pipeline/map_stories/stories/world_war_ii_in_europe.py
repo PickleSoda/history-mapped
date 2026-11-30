@@ -919,7 +919,7 @@ def build() -> dict:
     go("konev", offset(BERLIN, east=0, north=-14_000), start=offset(WROCLAW, east=0, north=0), via=[(15.5, 51.3)] + E_KONEV[:-1], label="from the Neisse")
     go("western-allies-45", offset(TORGAU, east=-10_000, north=0), start=offset((7.5, 51.4), east=0, north=0), via=E_WEST[1:-1], label="to the Elbe, 25 April")
     go("german-berlin", offset(BERLIN, east=0, north=3_000), state="destroyed")
-    st.note(offset(BOLOGNA, east=-10_000, north=-60_000), "German forces in Italy surrender", "event")
+    st.note(offset(BOLOGNA, east=-10_000, north=-60_000), "German forces in Italy surrender, end of April", "event")
 
     # ── features ────────────────────────────────────────────────────────────
     def city(fid: str, at, label: str, side: str, name: str | None = None, qid: str | None = None, **extra) -> dict:  # noqa: ANN001

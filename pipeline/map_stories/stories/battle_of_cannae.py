@@ -114,26 +114,30 @@ def build() -> dict:
             "and Gaius Terentius Varro, with eight legions and as many allied troops, the largest army the Republic had "
             "ever put into a single field. Hannibal drew it south into Apulia by seizing the hilltop depot at Cannae, and "
             "the two armies camped facing each other along the river Aufidus, the modern Ofanto, a few kilometres from the "
-            "Adriatic. The consuls took command on alternate days. On 2 August it was Varro's turn: he crossed the river "
-            "and offered battle on the narrow plain below the Cannae ridge, trusting the sheer weight of his infantry. "
-            "Hannibal, outnumbered by almost two to one, arranged his army so that this weight would carry the Romans "
-            "into a trap."
+            "Adriatic. The consuls took command on alternate days. On 2 August, in the traditional account, it was Varro's "
+            "turn: he led the army out and offered battle on the narrow plain below the Cannae ridge, trusting the sheer "
+            "weight of his infantry. Hannibal, heavily outnumbered, arranged his army so that this weight would carry the "
+            "Romans into a trap."
         ),
         "outcome": (
             "A crushing Carthaginian victory: the Roman army was surrounded and largely destroyed, Paullus was killed and "
             "Varro fled, in one of the bloodiest single days of battle in ancient history."
         ),
         "uncertainty": (
-            "Where the battle was fought is disputed. This map follows the view of most modern historians (among them "
-            "Goldsworthy) and of the Cannae site museum: the right, south-eastern bank, in the plain between the river and "
-            "the Cannae ridge, with the Romans facing roughly south-west and their right on the river. Older scholars such "
-            "as Delbrück put it on the left bank. The river is drawn on its modern course, but the Aufidus has moved since "
-            "216 BC and probably ran a few hundred metres further north-west, which would have widened the field; the "
-            "frontages here are therefore slightly compressed; the river is drawn dashed for that reason. The camp sites, "
-            "the crossings and Varro's route are conjectural. The legions are drawn in the usual three lines, though "
-            "Connolly thought the triarii stayed behind to guard the camps. Livy's wind, the Volturnus, is usually read as "
-            "a south-easterly; Dodge made it easterly. Numbers follow Polybius and Goldsworthy; Livy's differ, and modern "
-            "estimates of the Roman dead vary widely."
+            "Whether the battle was fought on the right (south-eastern) or the left bank of the Aufidus is much disputed. "
+            "This reconstruction puts it on the right bank, in the plain between the river and the Cannae ridge, with the "
+            "Romans facing roughly south-west and their right on the river; other accounts have Hannibal manoeuvre the "
+            "Romans to face east, so that the low morning sun shone in their eyes, and give the wind that blew dust into "
+            "their faces as south-easterly or as easterly. The modern course of the Aufidus may not be "
+            "that of 216 BC. The camp sites, the crossings and Varro's route are conjectural; some accounts put the "
+            "main Roman camp east of the river, Hannibal's on the left bank. Most historians think the "
+            "crescent's withdrawal was deliberate; others see the natural curve of an advancing line or the "
+            "effect of the massed Roman push. The traditional account puts Varro in command on the day, but Martin Samuels "
+            "and Gregory Daly doubt it. Polybius gives the Carthaginian right wing to Hanno, Livy to Maharbal; Appian "
+            "puts Maharbal over the cavalry reserve. 2 August is a pre-Julian Roman date; P. S. Derow equated it with "
+            "1 July 216 BC (Julian), others with other dates. All figures are unreliable, especially for the Carthaginians, put at 40,000 to 50,000. Some "
+            "modern historians accept Livy's 48,000 Roman dead; Cantalupi (1891) proposed Roman losses of only 10,500 to 16,000. Livy's "
+            "story of Tuditanus's breakout is not in Polybius, and its historicity is doubted."
         ),
         "alt_sites": [
             {
@@ -161,12 +165,12 @@ def build() -> dict:
                 "color": "#b91c1c",
                 "polity": {"name": "Roman Republic", "wikidata": "Q17167"},
                 "commanders": [
-                    {"name": "Gaius Terentius Varro", "wikidata": "Q315274", "role": "consul, in command on the day; left wing"},
+                    {"name": "Gaius Terentius Varro", "wikidata": "Q315274", "role": "consul, in command on the day in the traditional account; left wing"},
                     {"name": "Lucius Aemilius Paullus", "wikidata": "Q432244", "role": "consul, right wing; killed"},
                     {"name": "Gnaeus Servilius Geminus", "wikidata": "Q554632", "role": "proconsul, centre; killed"},
                 ],
                 "strength": "c. 86,000 (c. 76,000 on the field, 10,000 guarding the camps)",
-                "losses": "c. 48,000–70,000 killed; c. 10,000–19,000 captured",
+                "losses": "c. 48,000 (Livy) to 70,000 (Polybius) killed; c. 10,000 (Polybius) to 19,000 (Livy) captured",
             },
             {
                 "id": "carthage",
@@ -179,7 +183,7 @@ def build() -> dict:
                     {"name": "Hasdrubal", "role": "heavy cavalry, left wing"},
                     {"name": "Hanno", "role": "Numidian cavalry, right wing (Livy names Maharbal)"},
                 ],
-                "strength": "c. 50,000 (40,000 foot, 10,000 horse)",
+                "strength": "c. 40,000–50,000, about 10,000 of them horse",
                 "losses": "c. 5,700–8,000 killed",
             },
         ],
@@ -192,10 +196,10 @@ def build() -> dict:
                 "label": "Legions & allied foot",
                 "strength": "c. 55,000",
                 "commander": "Gnaeus Servilius Geminus",
-                "note": "Maniples closed up and stacked perhaps 70 ranks deep",
+                "note": "Maniples closed up, deeper than their front",
             },
             {"id": "roman-horse", "side": "rome", "kind": "cavalry", "label": "Roman cavalry", "strength": "c. 2,400", "commander": "Paullus"},
-            {"id": "allied-horse", "side": "rome", "kind": "cavalry", "label": "Allied cavalry", "strength": "c. 3,600", "commander": "Varro"},
+            {"id": "allied-horse", "side": "rome", "kind": "cavalry", "label": "Allied cavalry", "strength": "c. 4,000", "commander": "Varro"},
             {"id": "paullus", "side": "rome", "kind": "commander", "label": "Paullus", "wikidata": "Q432244"},
             {"id": "varro", "side": "rome", "kind": "commander", "label": "Varro", "wikidata": "Q315274"},
             {"id": "slingers", "side": "carthage", "kind": "light_infantry", "label": "Slingers & spearmen", "strength": "c. 8,000", "note": "Balearic slingers and light spearmen"},
@@ -208,17 +212,17 @@ def build() -> dict:
                 "commander": "Hasdrubal",
                 "note": "Massed deep on the river flank",
             },
-            {"id": "africans-left", "side": "carthage", "kind": "heavy_infantry", "label": "African foot", "strength": "c. 5,000", "note": "Libyan veterans in captured Roman armour"},
+            {"id": "africans-left", "side": "carthage", "kind": "heavy_infantry", "label": "African foot", "strength": "c. 4,000", "note": "Libyan veterans in captured Roman armour"},
             {
                 "id": "gauls-spaniards",
                 "side": "carthage",
                 "kind": "infantry",
                 "label": "Gauls & Spaniards",
-                "strength": "c. 22,000",
+                "strength": "c. 16,000",
                 "commander": "Hannibal and Mago",
-                "note": "Alternating Gallic and Spanish companies",
+                "note": "Alternating Gallic and Spanish companies; another 8,000 Gauls stayed in camp",
             },
-            {"id": "africans-right", "side": "carthage", "kind": "heavy_infantry", "label": "African foot", "strength": "c. 5,000", "note": "Libyan veterans in captured Roman armour"},
+            {"id": "africans-right", "side": "carthage", "kind": "heavy_infantry", "label": "African foot", "strength": "c. 4,000", "note": "Libyan veterans in captured Roman armour"},
             {
                 "id": "numidians",
                 "side": "carthage",
@@ -252,11 +256,11 @@ def steps() -> list[dict]:
             "title": "Camps on the Aufidus",
             "time": "1 August",
             "narrative": (
-                "The Romans had shadowed Hannibal south and built two camps astride the Aufidus: the main one, holding about "
-                "two-thirds of the army, on the north-western bank, and a smaller one across the river some two kilometres "
-                "away to cover foraging on that side. Hannibal pitched his camp on the same bank as the main Roman camp. On 1 "
-                "August he drew up his army and offered battle, but Paullus, in command that day, would not be hurried. "
-                "Hannibal then sent his Numidian horsemen across the river to fall on the water parties of the smaller camp."
+                "The Romans had followed Hannibal south and built two camps astride the Aufidus: the main one, holding about "
+                "two-thirds of the army, and a smaller one on the opposite bank some two kilometres away, to cover their own "
+                "foraging parties and harass the enemy's. Hannibal was camped on the left bank. On 1 August he drew up his "
+                "army and offered battle, but Paullus, in command that day, refused. Hannibal then sent his cavalry against "
+                "the smaller camp to harass the men fetching water outside its fortifications."
             ),
             "camera": {"center": L(900, 150), "zoom": 13.0},
             "positions": {
@@ -266,7 +270,7 @@ def steps() -> list[dict]:
                 {"unit": "numidians", "type": "attack", "path": [PUNIC_CAMP, L(400, -500), L(1700, -150), raid_at], "label": "raid"},
             ],
             "notes": [
-                {"at": L(2900, 650), "text": "Numidians strike the water parties", "kind": "event"},
+                {"at": L(2900, 650), "text": "Cavalry harass the water parties", "kind": "event"},
             ],
             "focus": ["numidians"],
         }
@@ -276,16 +280,15 @@ def steps() -> list[dict]:
     s.append(
         {
             "id": "varro-crosses",
-            "title": "Varro crosses the river",
-            "time": "2 August, dawn",
+            "title": "Varro leads the army out",
+            "time": "2 August, morning",
             "narrative": (
-                "Command passed to Varro, who meant to fight. At first light the army marched out of the main camp, forded "
-                "the river and joined the troops of the smaller camp on the south-eastern bank. He formed it facing roughly "
-                "south-west across a cramped plain: the citizen cavalry under Paullus on the right against the river, the "
-                "allied cavalry under Varro himself on the left beneath the Cannae ridge, and between them the heavy infantry "
-                "under Gnaeus Servilius Geminus. The maniples were closed up and stacked many times deeper than their width, "
-                "so some 55,000 men held only about a kilometre of front, screened by the light-armed velites. About 10,000 "
-                "men stayed behind to hold the camps."
+                "Command passed to Varro, who meant to fight, and against Paullus's advice he led the army out. He drew it "
+                "up on a cramped plain in front of the hill of Cannae: the citizen cavalry under Paullus on the right against "
+                "the river, the allied cavalry under Varro himself on the left beneath the Cannae ridge, and between them the "
+                "heavy infantry under Gnaeus Servilius Geminus. The maniples were closed up and drawn deeper than their front, "
+                "so that some 55,000 men held a line no wider than that of the smaller Carthaginian army, screened by the "
+                "light-armed velites. About 10,000 men stayed behind to hold the camps."
             ),
             "light": "dawn",
             "positions": {
@@ -316,18 +319,16 @@ def steps() -> list[dict]:
             "title": "Hannibal forms the crescent",
             "time": "Early morning",
             "narrative": (
-                "Hannibal answered by sending his Balearic slingers and light spearmen over the river as a screen and "
-                "following with the rest of the army at two crossings. Beside the river he massed the Spanish and Gallic "
+                "Hannibal answered by deploying his army, with his Balearic slingers and light spearmen out in front as a "
+                "screen. Beside the river he massed the Spanish and Gallic "
                 "heavy horse under Hasdrubal, opposite the Roman cavalry; on the far right, under the ridge, stood the "
                 "Numidians. The centre was Gallic and Spanish foot in alternating companies, which he pushed forward into a "
-                "thin convex crescent, while the veteran African infantry waited in deep blocks on either side of it, held "
-                "back from the bulge. Hannibal and his brother Mago took post in the centre. Livy says a wind the locals "
-                "called the Volturnus rose against the Romans and drove dust into their faces, while the morning sun fell "
-                "side-on to both armies."
+                "thin convex crescent, while the veteran African infantry stood on either side of it, held back from the "
+                "bulge. Hannibal and his brother Mago took post in the centre."
             ),
             "light": "day",
-            "wind": {"from": 135, "label": "Volturnus: dust in Roman faces (Livy)"},
-            "sun": {"from": 95, "label": "Morning sun, side-on to both lines (Livy)"},
+            "wind": {"from": 135, "label": "Wind from the south-east or east"},
+            "sun": {"from": 95, "label": "Morning sun"},
             "positions": {
                 "slingers": {"at": F(225, P_VC), "facing": PUNIC_FACING, "width": 860, "depth": 15},
                 "gauls-spaniards": dict(CRESCENT),
@@ -338,11 +339,8 @@ def steps() -> list[dict]:
                 "hannibal": {"with": "gauls-spaniards"},
             },
             "moves": [
-                {"side": "carthage", "type": "march", "path": [PUNIC_CAMP, L(-350, -620), L(150, -660), HASDRUBAL["at"]], "label": "first crossing", "conjectural": True},
-                {"side": "carthage", "type": "march", "path": [PUNIC_CAMP, L(-500, -1000), L(80, -1050), CRESCENT["at"]], "label": "second crossing", "conjectural": True},
-            ],
-            "notes": [
-                {"at": F(80, 520), "text": "Volturnus wind blows dust at the Romans", "kind": "event"},
+                {"side": "carthage", "type": "march", "path": [PUNIC_CAMP, L(-350, -620), L(150, -660), HASDRUBAL["at"]], "conjectural": True},
+                {"side": "carthage", "type": "march", "path": [PUNIC_CAMP, L(-500, -1000), L(80, -1050), CRESCENT["at"]], "conjectural": True},
             ],
             "focus": ["gauls-spaniards", "africans-left", "africans-right", "hasdrubal-horse", "numidians"],
         }
@@ -352,25 +350,22 @@ def steps() -> list[dict]:
     s.append(
         {
             "id": "skirmish",
-            "title": "The skirmishers open the battle",
+            "title": "The skirmishers clash",
             "time": "Morning",
             "narrative": (
-                "The light troops opened the battle in the space between the lines. Hannibal's slingers and spearmen were "
-                "far better trained than the velites, but neither screen could drive off the other, and the exchange of "
-                "stones and javelins settled nothing and killed few. Livy says Paullus was badly hurt by a sling-stone at "
-                "the outset yet stayed with his horsemen. Behind the screens the heavy troops finished forming up."
+                "In the space between the lines the light troops of both sides skirmished, but neither screen could drive "
+                "off the other, and the exchange of stones and javelins settled nothing and killed few."
             ),
             "positions": {
                 "velites": {"at": F(40, 0), "state": "engaged"},
                 "slingers": {"at": F(130, P_VC), "state": "engaged"},
-                "paullus": {"state": "wounded"},
             },
             "moves": [
                 {"unit": "velites", "type": "advance", "path": [F(-140, 0), F(40, 0)]},
                 {"unit": "slingers", "type": "advance", "path": [F(225, P_VC), F(130, P_VC)]},
             ],
             "notes": [
-                {"at": F(-280, 490), "text": "Paullus hit by a sling-stone (Livy)", "kind": "event"},
+                {"at": F(85, -50), "text": "Indecisive skirmishing, few casualties", "kind": "clash"},
             ],
             "focus": ["velites", "slingers"],
         }
@@ -386,10 +381,11 @@ def steps() -> list[dict]:
             "title": "Hasdrubal charges by the river",
             "time": "Morning",
             "narrative": (
-                "As the skirmishers fell back through the gaps in their own lines, Hasdrubal led his heavy horsemen straight "
-                "at the Roman cavalry along the river. Hemmed in between the water and the infantry, neither side had room "
-                "to wheel, so the clash turned into a savage standing fight in which many riders dismounted and grappled on "
-                "foot. Outnumbered nearly three to one, the Roman citizen cavalry was being cut to pieces. On the opposite "
+                "The battle opened with a fierce cavalry fight on the flanks, while the skirmishers withdrew through the "
+                "ranks of their heavy infantry. By the river Hasdrubal led his heavy horsemen straight at the Roman cavalry. "
+                "Hemmed in between the water and the infantry, neither side had room to wheel, so the clash turned into a "
+                "savage standing fight in which many of the Spanish and Gallic riders dismounted to fight on foot. "
+                "Outnumbered nearly three to one, the Roman citizen cavalry was cut down without quarter. On the opposite "
                 "wing the Numidians rode out against the allied horse and kept it busy, darting in to throw javelins and "
                 "wheeling away before it could close."
             ),
@@ -426,10 +422,10 @@ def steps() -> list[dict]:
             "title": "The crescent bends back",
             "time": "Late morning",
             "narrative": (
-                "The broken Roman horsemen fled along the riverbank and were hunted down, while Hasdrubal rallied his "
-                "squadrons instead of chasing far. Paullus escaped the wreck of his wing and joined the infantry in the "
-                "centre. The legions now advanced and struck the bulge of the crescent, which gave ground slowly, as Hannibal "
-                "intended, until its centre had been pressed back into a hollow. Pouring after it, the Romans crowded in "
+                "The broken Roman horsemen fled along the riverbank, but Hasdrubal kept his squadrons under control and did "
+                "not chase them. The legions now advanced and struck the bulge of the crescent, which gave ground step by "
+                "step in a controlled retreat, as most historians believe Hannibal intended, until its centre had been "
+                "pressed back into a hollow. Pouring after it, the Romans crowded in "
                 "towards the middle, losing their order and pushing ever deeper between the two African blocks, which had "
                 "not yet moved."
             ),
@@ -441,8 +437,8 @@ def steps() -> list[dict]:
             },
             "moves": [
                 {"unit": "roman-horse", "type": "rout", "path": [R_HORSE["at"], F(-420, 330), roman_rout]},
-                {"unit": "hasdrubal-horse", "type": "pursuit", "path": [hasdrubal_clash, F(-330, 400), hasdrubal_rally]},
-                {"unit": "paullus", "type": "march", "path": [R_HORSE["at"], F(-330, 240), R_INF["at"]]},
+                {"unit": "hasdrubal-horse", "type": "march", "path": [hasdrubal_clash, F(-330, 400), hasdrubal_rally]},
+                {"unit": "paullus", "type": "march", "path": [R_HORSE["at"], F(-330, 240), R_INF["at"]], "conjectural": True},
             ],
             "beats": [
                 {
@@ -464,7 +460,7 @@ def steps() -> list[dict]:
                         {"unit": "roman-infantry", "type": "attack", "path": [roman_contact, roman_mass]},
                         {"unit": "gauls-spaniards", "type": "retreat", "path": [CRESCENT["at"], F(BENT_AT, P_VC)]},
                     ],
-                    "notes": [{"at": F(660, 120), "text": "The centre gives ground on purpose", "kind": "event"}],
+                    "notes": [{"at": F(660, 120), "text": "The centre gives ground step by step", "kind": "event"}],
                 },
             ],
             "focus": ["roman-infantry", "gauls-spaniards"],
@@ -487,9 +483,8 @@ def steps() -> list[dict]:
             "narrative": (
                 "Hasdrubal now led his rallied horsemen right across the field behind the backs of the struggling legions to "
                 "the far wing. The allied cavalry, still tangled with the Numidians, saw this mass of heavy horse bearing "
-                "down on its rear and broke without waiting for the blow. Varro fled with them and, with some seventy "
-                "riders, eventually reached Venusia, about 45 km to the south-west. Hasdrubal left the chase to the "
-                "Numidians, who were ideal for running down fugitives, and kept his own squadrons in hand for the decisive "
+                "down on it and broke before he could charge into contact. Livy and Polybius agree that Varro "
+                "escaped with some seventy horsemen to Venusia. Hasdrubal left the chase to the Numidians and kept his own squadrons in hand for the decisive "
                 "stroke."
             ),
             "sun": {"from": 180, "label": "Midday sun"},
@@ -507,8 +502,8 @@ def steps() -> list[dict]:
                 {"unit": "varro", "type": "retreat", "path": varro_path, "label": "to Venusia", "conjectural": True},
             ],
             "notes": [
-                {"at": F(-60, -720), "text": "Allied cavalry breaks without a fight", "kind": "clash"},
-                {"at": varro_path[-1], "text": "Varro flees towards Venusia, c. 45 km", "kind": "event"},
+                {"at": F(-60, -720), "text": "Allied cavalry breaks before the charge", "kind": "clash"},
+                {"at": varro_path[-1], "text": "Varro flees towards Venusia", "kind": "event"},
             ],
             "focus": ["hasdrubal-horse", "allied-horse", "varro"],
         }
@@ -525,9 +520,9 @@ def steps() -> list[dict]:
             "narrative": (
                 "With the Roman mass now deep inside the hollow, the African infantry on each wing turned to face inward and "
                 "advanced against its open flanks, the block by the river wheeling to its right and the block under the "
-                "ridge to its left. These were seasoned troops, many of them wearing armour stripped from Roman dead at the "
-                "Trebia and Trasimene. The legionaries, packed so tightly that men in the middle could barely use their "
-                "weapons, could not turn to meet them."
+                "ridge to its left. These were veterans who, Polybius says, fought with equipment taken from Romans they "
+                "had beaten earlier. The legionaries were packed so tightly that they had little room to wield their "
+                "weapons."
             ),
             "positions": {
                 "allied-horse": {"state": "hidden"},
@@ -557,9 +552,8 @@ def steps() -> list[dict]:
             "narrative": (
                 "Hasdrubal's horsemen fell on the rear of the legions and completed the ring: Gauls and Spaniards in front, "
                 "Africans on both flanks, cavalry behind. The Roman army, still more numerous than its enemy, was now "
-                "trapped on a front of a few hundred metres. Its outer ranks had to fight in every direction while the men "
-                "inside were crushed together, unable to reach the enemy or to escape, and repeated charges against the "
-                "rear stopped the mass from turning to break out."
+                "enclosed in a pocket with no means of escape. Its outer ranks were cut down one after another, while the "
+                "survivors were forced back to huddle together, unable to reach the enemy or to break out."
             ),
             "positions": {
                 "hasdrubal-horse": {"at": rear_attack, "width": 560, "depth": 60, "shape": "crescent", "curve": 120, "state": "engaged"},
@@ -581,11 +575,11 @@ def steps() -> list[dict]:
             "title": "The slaughter",
             "time": "Afternoon to evening",
             "narrative": (
-                "For hours the trapped army was cut down from the edges inward. Livy tells how Paullus, wounded and sitting "
-                "on a stone, refused a horse that would have let him escape and died with his men; Servilius Geminus and "
-                "Marcus Minucius Rufus fell too, with dozens of senators and military tribunes. Polybius puts the Roman dead "
-                "at about 70,000 and Livy at about 48,000, against 5,700 to 8,000 on Hannibal's side, most of them Gauls of "
-                "the centre. Only a few thousand Romans cut their way out and scattered to the camps and nearby towns."
+                "For hours the trapped army was cut down from the edges inward. Paullus died on the field; Livy lists among "
+                "the dead Servilius Geminus, Marcus Minucius Rufus, 29 of the 48 military tribunes and 80 senators or men "
+                "qualified to sit in the Senate. Polybius puts the Roman dead at about 70,000 and Livy at about 48,000. "
+                "Hannibal lost 5,700 men by Polybius's count, 4,000 of them Gauls of the centre, or about 8,000 by Livy's. "
+                "Polybius says only about 3,000 Roman foot and 300 allied horse got away."
             ),
             "sun": {"from": 255, "label": "Afternoon sun"},
             "positions": {
@@ -605,23 +599,22 @@ def steps() -> list[dict]:
         {
             "id": "camps-fall",
             "title": "The camps surrender",
-            "time": "Night and 3 August",
+            "time": "After the battle",
             "narrative": (
-                "The men left to guard the main camp had attacked Hannibal's camp during the battle, Polybius says, and were "
-                "driven back once the fighting on the plain was over. That night a group from the smaller camp under the "
-                "tribune Publius Sempronius Tuditanus cut its way through to the main camp, and from there several thousand "
-                "survivors slipped away to Canusium. The next day both camps surrendered. Within weeks Capua and much of "
-                "southern Italy went over to Hannibal, but Rome refused to treat with him and fought on."
+                "Livy tells how some 600 men in the smaller camp, led by the tribune Publius Sempronius Tuditanus, cut "
+                "their way through to the main camp and on to Canusium, and how another 4,000 foot and 200 horse from the "
+                "larger camp also reached Canusium. The rest of the men in the camps surrendered: Livy counts 7,000 "
+                "prisoners in the smaller camp and 5,800 in the larger. After the defeat Capua and much of southern Italy "
+                "went over to Hannibal, but Rome refused to treat with him and fought on."
             ),
             "positions": {
                 "slingers": {"state": "hidden"},
             },
             "moves": [
-                {"side": "rome", "type": "attack", "path": [MAIN_CAMP, L(300, 250), PUNIC_CAMP], "label": "camp guard"},
                 {"side": "rome", "type": "retreat", "path": [SMALL_CAMP, L(2300, 650), MAIN_CAMP], "label": "Tuditanus"},
             ],
             "notes": [
-                {"at": L(1500, 1500), "text": "Both camps surrender the next day", "kind": "capture"},
+                {"at": L(1500, 1500), "text": "Both camps surrender", "kind": "capture"},
                 {"at": L(3000, -250), "text": "Tuditanus breaks out; survivors reach Canusium", "kind": "event"},
             ],
         }

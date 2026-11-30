@@ -146,15 +146,15 @@ def build() -> dict:
     st.step(
         "approach",
         "Two armies close in",
-        "Night of 13 October to c. 8:00",
-        """Harold's army, rushed south from London barely two weeks after destroying a
-        Norwegian invasion at Stamford Bridge, spent the night assembling at a landmark the
-        English chronicle calls the hoary apple tree, probably on Caldbec Hill. Before dawn
-        William led his men out of their fortified camp at Hastings and north along the
-        ridgeway. On Telham Hill, about two and a half kilometres short of the English, the
-        column halted so that the knights could put on their mail and the divisions could
-        sort themselves into order. The road they had come up was the only way out of the
-        Norman beachhead, and Harold was already sitting across it.""",
+        "Night of 13 October to early morning",
+        """Harold's army, rushed south from London less than three weeks after defeating a
+        Norwegian invasion at Stamford Bridge, camped for the night on Caldbec Hill, near a
+        landmark remembered as the hoary apple tree. Harold hoped to surprise the Normans, but
+        William's scouts reported the English arrival, and William led his army out of his
+        castle at Hastings and advanced towards them. From Telham Hill he first caught sight
+        of the English forming up on the next ridge. Modern historians see one reason for
+        Harold's haste in a wish to contain William's raiding and keep him from breaking out
+        of his beachhead.""",
         camera={"center": P(3300, -2700), "zoom": 11.6},
     )
     st.put("fyrd-west", at=P(-300, 905), facing=175, width=200, depth=45)
@@ -180,24 +180,25 @@ def build() -> dict:
         }
     )
     st.note(P(-110, 1010), "English muster at the hoary apple tree")
-    st.note(along(TELHAM_ROAD, 0.5), "Normans halt on Telham Hill to arm")
+    st.note(along(TELHAM_ROAD, 0.5), "William sights the English from Telham Hill")
     st.markers()
 
     # ── 2. Deployment ───────────────────────────────────────────────────────
     st.step(
         "deployment",
         "The shield wall and the three divisions",
-        "c. 8:00–9:00",
+        "Early morning, before 9 am",
         """The English came south along the ridge and locked shields on its crest, where
-        Battle Abbey now stands, in a dense line about 750 metres long. The housecarls of the
-        king and his brothers, armoured professionals with long Danish axes, held the centre
-        around Harold's two standards, the Dragon of Wessex and his own Fighting Man; the shire
-        levies of the fyrd filled out the wings. William's army filed down off Telham and spread
+        Battle Abbey now stands, in a small, dense formation with woods on its flanks and
+        marshy ground in front. The housecarls of the king and his brothers, armoured
+        professionals with two-handed Danish axes, held the centre around Harold's standard,
+        and probably also the front ranks of both flanks, with the shire levies of the fyrd,
+        most of the army, behind them. William's army filed down off Telham and spread
         across the valley in three divisions: Bretons, with men of Anjou, Poitou and Maine, on
         the left under Alan the Red; Normans in the centre under the duke; and French and
-        Flemish contingents on the right under William fitzOsbern and Eustace of Boulogne. Each
-        division put its bowmen and crossbowmen in front, armoured foot behind them and the
-        mounted knights at the back.""",
+        Flemish contingents on the right under William fitzOsbern and Eustace of Boulogne. Archers,
+        probably with a few crossbowmen and slingers among them, formed the front lines, spearmen
+        on foot stood behind them, and the mounted knights were held in reserve.""",
         camera={"center": P(200, -400), "zoom": 14.4},
     )
     W, A, B, E = (-480, -75), (-200, -58), (60, -48), (330, -15)
@@ -237,13 +238,12 @@ def build() -> dict:
     st.step(
         "archery",
         "Arrows against the shields",
-        "c. 9:00",
-        """Trumpets opened the fighting at about nine o'clock. The Norman archers walked up
-        the slope to within easy range and shot into the English line, but shooting uphill at
-        men crouched behind overlapping shields did little damage: arrows stuck in the boards
-        or sailed over the crest. Harold's army had very few archers, so almost nothing came
-        back down that the Normans could gather up and shoot again, and their quivers soon
-        began to run low.""",
+        "9 am",
+        """The fighting began at nine o'clock. The Norman archers walked up the slope and shot
+        into the English line, but shooting uphill at men behind close-held or overlapping
+        shields did little damage: arrows bounced off the shields or flew over the top of the
+        hill. Harold's army had very few archers, so few English arrows came back down that
+        the Normans could gather up and shoot again.""",
         focus=["breton-archers", "norman-archers", "french-archers"],
     )
     st.put("baggage", state="hidden")  # stays at the foot of Telham Hill, off the fighting field
@@ -253,18 +253,16 @@ def build() -> dict:
     st.fire("breton-archers", P(-335, -82))
     st.fire("norman-archers", P(-60, -66))
     st.fire("french-archers", P(220, -48))
-    st.note(P(-190, -125), "Arrows lodge in shields or fly over the crest")
+    st.note(P(-190, -125), "Arrows bounce off shields or fly over the crest")
 
     # ── 4. The foot assault ─────────────────────────────────────────────────
     st.step(
         "foot-assault",
         "The foot climb the hill",
-        "c. 9:30–10:30",
-        """The archers fell back and the armoured spearmen of all three divisions laboured up
-        the hill to close with the shield wall. The English met them with thrusting spears,
-        axes, javelins and stones hurled from the rear ranks, and a two-handed Danish axe could
-        split a shield and the man behind it. The Bretons on the left had the steepest climb
-        and the wettest ground to cross at the foot of the slope, and made the least headway.""",
+        "Morning",
+        """The archers fell back and William sent the spearmen of all three divisions up the
+        hill to close with the shield wall. The English met them with a barrage of spears,
+        axes and stones, and the infantry could not force an opening in the wall.""",
         focus=["breton-foot", "norman-foot", "french-foot"],
     )
     st.put("breton-archers", at=b_arch)
@@ -282,12 +280,10 @@ def build() -> dict:
     st.step(
         "cavalry",
         "The knights ride up in support",
-        "c. 10:30–11:00",
-        """With the foot making no impression, William sent his mounted knights up the slope
-        behind them. Riding uphill in small troops they could not build up speed, and no horse
-        would hurl itself onto a solid hedge of shields and blades, so the riders jabbed and
-        threw their lances, wheeled away and came back again. In places the English line bent,
-        but nowhere did it break.""",
+        "Morning",
+        """With the foot making no impression, William's mounted knights advanced up the slope
+        in support. The ground was unfavourable for long cavalry charges, and the horsemen too
+        failed to make headway against the shield wall.""",
         focus=["breton-horse", "norman-knights", "french-horse"],
     )
     for foot, horse, target, depth in (
@@ -298,7 +294,7 @@ def build() -> dict:
         st.put(horse, move="charge", state="engaged", **facing_off(target, depth))
         st.put(foot, state="ready", **facing_off(target, st.cur[foot]["depth"], gap=70))
     st.markers()
-    st.note(rel(hc["at"], hc["facing"], ahead=95, right=-60), "Horses balk at the wall of shields")
+    st.note(rel(hc["at"], hc["facing"], ahead=95, right=-60), "Horsemen make no headway against the wall")
 
     # ── 6. The Breton rout ──────────────────────────────────────────────────
     st.step(
@@ -306,11 +302,11 @@ def build() -> dict:
         "The Breton wing gives way",
         "Late morning",
         """The left broke first. Horse and foot of the Breton division turned and fled back
-        down the slope, and part of the English right came off the ridge after them to cut
-        down the fugitives in the valley. Alarm ran along the whole Norman line as men began
-        to give ground, and a rumour spread that the duke himself had been killed. Whether
-        Harold ordered the pursuit or his men simply broke ranks is not known; only one late
-        writer says he told them to stand fast.""",
+        down the slope, and part of the English right came off the ridge in pursuit. A general
+        retreat spread along the Norman line, and a rumour that the duke himself had been
+        killed added to the confusion. Whether Harold ordered the pursuit or his men broke
+        ranks on their own is not known; only the 12th-century chronicler Wace says he told
+        them to stay in formation.""",
         focus=["breton-horse", "breton-foot", "west-pursuers"],
     )
     st.put("breton-horse", move="rout", via=[P(-420, -380)], at=P(-480, -660), facing=195, state="routed")
@@ -333,11 +329,12 @@ def build() -> dict:
         "hillock",
         "William lifts his helmet",
         "Late morning",
-        """William rode across the front of his wavering men, pushed his helmet back so they
-        could see his face and shouted that he was alive; the Bayeux Tapestry shows Bishop Odo
-        rallying the young horsemen at the same moment. Knights from the centre wheeled left
-        into the flank of the English who had come down the hill. Cut off from their line, the
-        pursuers gathered on a small hillock and were surrounded and killed there. The Tapestry
+        """William rode through his wavering men, raised his helmet so they could see his face
+        and shouted that he was alive; the Bayeux Tapestry shows Bishop Odo, club in hand,
+        rallying the troops in the same part of the battle. William then led a counter-attack
+        against the English who had come down the hill, catching them with their flanks
+        exposed. Some of the pursuers rallied on a small hillock before they were overwhelmed
+        there. The Tapestry
         puts the deaths of Harold's brothers Gyrth and Leofwine just before this scene, although
         William of Poitiers says their bodies lay close to the king's.""",
         focus=["norman-knights", "west-pursuers", "william"],
@@ -359,14 +356,13 @@ def build() -> dict:
         "feigned-flight",
         "The feigned flight",
         "Early afternoon",
-        """After a lull in which both armies re-formed, the Normans turned the morning's near
-        disaster into a ruse. A body of horsemen rode up against the English line, then
-        pretended to break and galloped back down the slope, and a group of Englishmen left the
-        wall to chase them. Once the pursuers were well clear of the ridge the riders wheeled
-        about while other knights rode in from the flank, and the English were caught in the
-        open and killed. William of Poitiers says the ruse was played twice. Where on the field
-        it happened is not recorded; the map shows it on the right, where the gentler saddle
-        suited horses.""",
+        """A lull, with a break for rest and food, probably came early in the afternoon. The
+        morning's English pursuit and its bloody end may have given William a new idea: send
+        horsemen against the shield wall, pretend to flee, and draw more Englishmen off the
+        ridge. The riders then turned on their pursuers and cut them down in the open. William
+        of Poitiers says the ruse was used twice. Some historians have argued that the feigned
+        flight was invented after the battle, but most agree that the Normans used it at
+        Hastings.""",
         focus=["french-horse", "feint-followers", "norman-knights"],
         camera={"center": P(320, -300), "zoom": 15.2},
     )
@@ -397,14 +393,15 @@ def build() -> dict:
     st.step(
         "attrition",
         "The long afternoon",
-        "c. 14:00–16:00",
-        """Each time the shield wall closed up behind its losses, levies of the fyrd taking the
-        places of fallen housecarls. Through the afternoon William alternated his arms: archers
-        to wear the line down, then foot and horse together to test it. Twelfth-century writers say he had the bowmen
-        shoot high so that their arrows dropped onto the ranks behind the shields, though the
-        accounts written soon after the battle do not mention it. The duke fought in the thick
-        of it and had two or, by another account, three horses killed under him. The English,
-        exhausted and bleeding, held a front that had shrunk inwards along the crest.""",
+        "Afternoon",
+        """The feigned flights did not break the line, but they probably thinned out the
+        housecarls in the shield wall; levies of the fyrd took their places, and the wall held.
+        Archers appear to have been used again, before and during an assault by horse and foot
+        led by William; how many assaults there were is not known. Twelfth-century writers say
+        the bowmen were ordered to shoot high, over the front of the shield wall, though the
+        accounts written closer to the battle do not mention it. The duke fought in the thick
+        of it: the Carmen says he had two horses killed under him, William of Poitiers
+        three.""",
     )
     W2, A2, B2, E2 = (-420, -68), (-180, -56), (50, -48), (280, -24)
     for uid, (a, b) in (("fyrd-west", (W2, A2)), ("housecarls", (A2, B2)), ("fyrd-east", (B2, E2))):
@@ -417,7 +414,7 @@ def build() -> dict:
     st.put("breton-archers", at=P(-470, -170), facing=10)
     st.put("norman-archers", at=P(-210, -175), facing=0)
     st.put("french-archers", at=P(320, -175), facing=330)
-    st.fire("breton-archers", P(-330, -20), mlabel="Shot high", arc=True)
+    st.fire("breton-archers", P(-330, -20), mlabel="Shot high, say later writers", arc=True)
     st.fire("norman-archers", P(-110, 0))
     st.fire("french-archers", P(170, 10))
     st.put("breton-horse", at=P(-330, -265), facing=0, state="ready")
@@ -431,12 +428,13 @@ def build() -> dict:
         "harold-falls",
         "Harold falls",
         "Late afternoon",
-        """Late in the day Harold was killed beside his standards on the crest. The Bayeux
-        Tapestry shows one warrior with an arrow at his eye and another cut down by a horseman
-        beneath the words announcing the king's death; whether Harold is one figure, the other
-        or both is still argued over. With the king dead the English wings broke and began to
-        flee north, while the royal household fought on around his body until it was
-        overwhelmed. The high altar of Battle Abbey was later raised over the spot.""",
+        """Harold appears to have been killed late in the day, though the accounts contradict
+        one another. The Bayeux Tapestry shows one warrior with an arrow at his eye and another
+        struck down with a sword beneath the words announcing the king's death; whether Harold
+        is one figure, the other or both is still argued over. With the king dead the English
+        army, now leaderless, began to collapse and many fled, while the soldiers of the royal
+        household gathered around his body and fought to the end. The high altar of Battle
+        Abbey is said to have been placed on the spot where he fell.""",
         focus=["housecarls", "harold", "norman-knights"],
     )
     st.put("housecarls", at=P(-15, 0), facing=175, width=130, depth=110, shape="circle")
@@ -450,21 +448,22 @@ def build() -> dict:
     st.put("norman-foot", at=P(-60, -150), state="ready")
     st.put("french-foot", at=P(250, -90), state="ready")
     st.markers()
-    st.note(P(60, -25), "Harold is killed beside his standards", "death")
+    st.note(P(60, -25), "Harold is killed", "death")
 
     # ── 12. Rout and the Malfosse ───────────────────────────────────────────
     gill = P(-250, 1365)
     st.step(
         "malfosse",
         "Rout and the Malfosse",
-        "Dusk, c. 17:00",
-        """As the light failed the English streamed back over Caldbec Hill towards the
-        woods of the Weald, the way they had come, with Norman horsemen at their heels. At a
-        place later remembered as the Malfosse, the evil ditch, a band of them turned at a
-        steep ravine or old earthwork; pursuing riders tumbled into it in the dusk and Eustace
-        of Boulogne was badly wounded before the English were overcome. William spent the
-        night on the battlefield among the dead, and Harold's Fighting Man banner was later
-        sent to the pope.""",
+        "Dusk",
+        """The battle lasted until dusk; the sun set a few minutes before five, and with no
+        moon until late at night the field soon grew dark. The Normans pursued the fleeing
+        English, and the fighting was over except for a rearguard action at a place remembered
+        as the Malfosse, the evil ditch. What happened there, and where, is unclear: at a small
+        fortification or set of trenches some of the English rallied and seriously wounded
+        Eustace of Boulogne before they were overcome. The Chronicle of Battle Abbey tells of a
+        great ditch there into which many men of both sides fell and were trampled to death.
+        Harold's personal standard was presented to William and later sent to the pope.""",
         camera={"center": P(-150, 720), "zoom": 13.9},
     )
     st.put("housecarls", state="destroyed")
@@ -476,8 +475,8 @@ def build() -> dict:
     st.put("william", at=P(40, -40))
     st.put("standards", state="captured", by="normans")
     st.markers()
-    st.note(rel(gill, 270, ahead=120), "Malfosse: riders plunge into a hidden ditch", "clash")
-    st.note(P(80, 1170), "Eustace of Boulogne badly wounded")
+    st.note(rel(gill, 270, ahead=120), "Malfosse: English rally at a fortification or trenches", "clash")
+    st.note(P(80, 1170), "Eustace of Boulogne seriously wounded")
     st.note(P(60, -10), "Harold's standard taken", "capture")
 
     return {
@@ -492,25 +491,31 @@ def build() -> dict:
             "On 14 October 1066 King Harold II of England, crowned only that January, met William, Duke of "
             "Normandy, on a ridge about 11 kilometres north-west of Hastings. William had crossed the Channel and "
             "landed at Pevensey on 28 September with Normans, Bretons, Frenchmen and Flemings to enforce his claim "
-            "to the English throne, then moved east to Hastings and fortified a base there. Harold, who had wiped "
-            "out a Norwegian invasion at Stamford Bridge near York on 25 September, marched south at speed and "
-            "planted his army across the only road out of the Norman beachhead. The result was an unusually long "
-            "medieval battle: a whole day in which an English army fighting entirely on foot behind a shield wall "
+            "to the English throne, then moved east to Hastings and built a wooden castle there. Harold, who had "
+            "defeated a Norwegian invasion at Stamford Bridge near York on 25 September, marched south at speed and "
+            "took up a defensive position on Senlac Hill, about 10 kilometres from William's castle. The battle that "
+            "followed lasted a whole day, in which an English army fighting entirely on foot behind a shield wall "
             "held a hilltop against a Norman army that combined archers, armoured infantry and mounted knights."
         ),
         "outcome": (
             "Decisive Norman victory: Harold and his brothers Gyrth and Leofwine were killed, the English army was "
-            "destroyed, and William was crowned king of England on Christmas Day 1066."
+            "defeated, and William was crowned king of England on Christmas Day 1066."
         ),
         "uncertainty": (
-            "This map follows the traditional site, with the English on the ridge now occupied by Battle Abbey. "
-            "Some writers put the fight on Caldbec Hill, 1.5 km north, or near Crowhurst, 5 km south, and a 2013 "
-            "landscape study argued that the main Norman thrust came up the Hastings road from the south-east. "
-            "Army sizes (each perhaps 7,000–8,000), frontages, the split into units and the clock times are "
-            "reconstructions. The hillock, the feigned flights and the Malfosse are not located by the sources: "
-            "here the hillock sits on the spur below the English right and the Malfosse at Oakwood Gill, one of "
-            "several proposed sites. Gyrth and Leofwine may have died in the morning or at the end. High-angle "
-            "archery is reported only by 12th-century writers. The ponds in the valley are later abbey works."
+            "This reconstruction follows the traditional site, with the English on the ridge now occupied by Battle "
+            "Abbey; some newer accounts put the fight on Caldbec Hill, just to the north. The early accounts often "
+            "contradict one another, and only the 9 a.m. start and the end at dusk are undisputed. Most historians "
+            "have the Normans march out from Hastings on the morning of the battle, but M. K. Lawson follows William "
+            "of Jumièges, who places them at the site the night before. Army sizes are unknown: modern estimates run "
+            "from 5,000 to 13,000 for the English, most of them 7,000–8,000, and from 7,000 to 12,000 for the "
+            "invaders. Frontages, the split into units and the order of events within the morning and the afternoon "
+            "are reconstructions. The hillock, the feigned flights and the Malfosse cannot be placed on the ground: "
+            "the hillock is drawn on the spur below the English right, the feigned flight on the Norman right and "
+            "the Malfosse at Oakwood Gill, north of Caldbec Hill, all as illustrations. Gyrth and Leofwine may have died in the morning or at "
+            "the end. How Harold died is disputed: the Carmen counts William among his killers, William of Jumièges "
+            "puts his death in the morning, the arrow in the eye is first written down by Amatus of Montecassino "
+            "(perhaps in a later addition), and the arrow on the Bayeux Tapestry may be a later restoration. The abbey's building work has altered the ground: the slope is much less steep than in 1066, "
+            "and the top of the ridge has been built up and levelled."
         ),
         "sources": [
             {"title": "William of Poitiers, Gesta Guillelmi (c. 1071–1077)", "kind": "primary"},
@@ -543,8 +548,8 @@ def build() -> dict:
                     {"name": "Gyrth Godwinson", "wikidata": "Q1249857", "role": "Earl of East Anglia, Harold's brother (killed)"},
                     {"name": "Leofwine Godwinson", "wikidata": "Q1249624", "role": "Earl, Harold's brother (killed)"},
                 ],
-                "strength": "c. 7,000–8,000 (estimates range 5,000–13,000)",
-                "losses": "Perhaps 4,000 killed, including the king and his brothers",
+                "strength": "Unknown; most historians suggest 7,000–8,000 (estimates range 5,000–13,000)",
+                "losses": "Unknown; the historian Peter Marren suggests perhaps 4,000 killed, including the king and his brothers",
             },
             {
                 "id": "normans",
@@ -553,13 +558,13 @@ def build() -> dict:
                 "polity": {"name": "Duchy of Normandy", "wikidata": "Q842091"},
                 "commanders": [
                     {"name": "William the Conqueror", "wikidata": "Q37594", "role": "Duke of Normandy, commander-in-chief"},
-                    {"name": "Odo of Bayeux", "role": "Bishop of Bayeux, William's half-brother"},
+                    {"name": "Odo of Bayeux", "wikidata": "Q49961", "role": "Bishop of Bayeux, William's half-brother"},
                     {"name": "Alan the Red", "wikidata": "Q2067294", "role": "Breton division (left)"},
                     {"name": "William fitzOsbern", "wikidata": "Q1244579", "role": "Franco-Flemish division (right)"},
-                    {"name": "Eustace II of Boulogne", "role": "Franco-Flemish division (right)"},
+                    {"name": "Eustace II of Boulogne", "wikidata": "Q451790", "role": "Franco-Flemish division (right)"},
                 ],
-                "strength": "c. 8,000, about a quarter mounted (estimates 7,000–12,000)",
-                "losses": "Perhaps 2,000 killed",
+                "strength": "Unknown; modern estimates 7,000–12,000, about a quarter of them cavalry",
+                "losses": "Unknown; the historian Peter Marren suggests perhaps 2,000 killed",
             },
         ],
         "units": [
@@ -574,9 +579,9 @@ def build() -> dict:
             {"id": "feint-followers", "side": "english", "kind": "infantry", "label": "English pursuers", "strength": "Several hundred?",
              "note": "Drawn off the ridge by a feigned flight"},
             {"id": "harold", "side": "english", "kind": "commander", "label": "Harold", "wikidata": "Q159597",
-             "note": "Fought on foot beside his standards at the crest"},
-            {"id": "standards", "side": "english", "kind": "standard", "label": "Dragon & Fighting Man",
-             "note": "Harold's two standards: the Dragon of Wessex and his own Fighting Man, later sent to the pope"},
+             "note": "Fought on foot, with his housecarls around his standard in the centre"},
+            {"id": "standards", "side": "english", "kind": "standard", "label": "Harold's standard",
+             "note": "Harold's personal standard, presented to William after the battle and later sent to the pope"},
             {"id": "breton-archers", "side": "normans", "kind": "archers", "label": "Breton archers", "strength": "c. 500"},
             {"id": "breton-foot", "side": "normans", "kind": "infantry", "label": "Breton foot", "strength": "c. 1,000",
              "note": "Bretons with men of Anjou, Poitou and Maine"},
@@ -584,9 +589,9 @@ def build() -> dict:
             {"id": "norman-archers", "side": "normans", "kind": "archers", "label": "Norman archers & crossbows", "strength": "c. 1,000",
              "note": "Self bows, some crossbows and perhaps a few slingers"},
             {"id": "norman-foot", "side": "normans", "kind": "infantry", "label": "Norman foot", "strength": "c. 2,000",
-             "note": "Spearmen in mail or quilted coats with round or kite shields"},
+             "note": "Spearmen in mail hauberks, usually with round shields"},
             {"id": "norman-knights", "side": "normans", "kind": "heavy_cavalry", "label": "Norman knights", "strength": "c. 1,000",
-             "note": "Mail hauberks, kite shields and lances; fought in small troops"},
+             "note": "Mail hauberks, kite shields and lances"},
             {"id": "french-archers", "side": "normans", "kind": "archers", "label": "Franco-Flemish archers", "strength": "c. 500"},
             {"id": "french-foot", "side": "normans", "kind": "infantry", "label": "Franco-Flemish foot", "strength": "c. 1,000",
              "note": "Frenchmen with men of Picardy, Boulogne and Flanders"},

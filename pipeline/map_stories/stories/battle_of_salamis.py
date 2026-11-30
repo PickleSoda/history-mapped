@@ -218,29 +218,37 @@ def build() -> dict:
         "intro": (
             "By September 480 BC the Persian invasion of Greece under Xerxes had reached Attica. Thermopylae "
             "had fallen, the allied fleet had given up the straits of Artemisium, and Athens, emptied of its "
-            "people, had been taken and burned. Roughly 370 triremes of the Greek alliance, more than half of "
-            "them Athenian, lay on the beaches of Salamis, the island that closes the bay of Eleusis, while the "
+            "people, had been taken and burned. Herodotus counts 378 triremes in the Greek alliance (his "
+            "contingents add up to 371), 180 of them Athenian; they lay on the beaches of Salamis, the island "
+            "that closes the bay of Eleusis, while the "
             "larger Persian fleet of Phoenician, Egyptian, Cypriot, Cilician and Ionian Greek squadrons rode at "
             "Phalerum a few kilometres to the east. The Peloponnesian captains wanted to fall back on the "
             "Isthmus of Corinth; the Athenian Themistocles held out for a fight in the narrow channel between "
             "Salamis and the mainland, where Persian numbers and seamanship would count for less than the "
             "weight of the Greek ships and their armoured marines. A message he sent to the king convinced "
             "Xerxes that the Greeks were about to slip away, and the Persian fleet spent the night closing the "
-            "exits before rowing into the strait at dawn."
+            "exits and attacked in the strait at daylight."
         ),
         "outcome": (
             "Decisive Greek victory: the Persians lost perhaps 200 to 300 ships to the Greeks' 40, Xerxes "
             "returned to Asia with much of his army, and the invasion lost command of the sea."
         ),
         "uncertainty": (
-            "The ancient accounts are brief and disagree, so this is one reconstruction. It follows Herodotus: "
-            "the Greek line runs across the western end of the strait from St George's islet to the Kynosoura "
-            "peninsula rather than inside the bay of Ambelaki, which at about 400 m wide could shelter the fleet "
-            "(its anchorage was found there in 2017) but not hold a line of 300-plus ships. Diodorus's Egyptian "
-            "detour round Salamis is disputed but shown. Fleet sizes are modern estimates (c. 370 Greek, perhaps "
-            "600 to 800 Persian, not Herodotus's 1,207); blocks assume two Greek and three Persian ranks at "
-            "about 17 to 25 m a ship. The coast is today's, less the modern quays at Perama, Keratsini and "
-            "Piraeus. Proposed dates run from about 22 to 29 September."
+            "The ancient accounts are brief and disagree, so this is one reconstruction. The Greek line follows "
+            "Herodotus, running from St George's islet to the Kynosoura peninsula with the Athenians on the left "
+            "and probably the Spartans on the right; Diodorus aligns it east–west across the strait toward Mount "
+            "Aigaleo and puts the Megarians and Aeginetans on the right. Herodotus has the Persians enter the "
+            "strait at nightfall; other historians have them only block the exits by night and row in by "
+            "daylight, as here. Diodorus's Egyptian detour round Salamis is not in Herodotus, and some "
+            "historians dismiss it. Ariabignes is said to have been killed early on "
+            "the Greek left, leaving the Phoenicians leaderless, yet he is also named commander of the Carian "
+            "and Ionian forces, whose Ionian squadrons stood on the Persian left. Fleet sizes: Herodotus gives "
+            "the Greeks 378 triremes, though his contingents add up to 371, Aeschylus 310 and Hyperides 220; "
+            "for the Persians Herodotus and Aeschylus give 1,207, while most modern historians favour 600 to "
+            "800 ships at Salamis and some estimates go as low as 400. Herodotus puts Xerxes' causeway across "
+            "the strait after the battle, Strabo and Ctesias before it. The exact day is uncertain: 26 or 27 "
+            "September is given, after perhaps two or three weeks spent taking Athens and refitting. Formations assume two Greek and three Persian ranks at about 17 to 25 m a ship; the coast "
+            "is today's, less the modern quays at Perama, Keratsini and Piraeus."
         ),
         "sources": [
             {"title": "Herodotus, Histories 8.40–96", "kind": "primary"},
@@ -264,7 +272,7 @@ def build() -> dict:
                     {"name": "Adeimantus", "wikidata": "Q353577", "role": "Corinthian commander"},
                     {"name": "Aristides", "wikidata": "Q294942", "role": "led the landing on Psyttaleia"},
                 ],
-                "strength": "c. 370 triremes (Herodotus: 378)",
+                "strength": "378 triremes (Herodotus; his contingents add up to 371)",
                 "losses": "c. 40 ships",
             },
             {
@@ -278,32 +286,32 @@ def build() -> dict:
                     {"name": "Achaemenes", "wikidata": "Q561925", "role": "admiral of the Egyptian squadron"},
                     {"name": "Artemisia I of Caria", "wikidata": "Q232128", "role": "queen of Halicarnassus, Carian ships"},
                 ],
-                "strength": "c. 600–800 ships (Herodotus: 1,207)",
+                "strength": "c. 600–800 ships (modern estimates; Herodotus: 1,207)",
                 "losses": "c. 200–300 ships",
             },
         ],
         "units": [
-            {"id": "athenians", "side": "greeks", "kind": "warship", "label": "Athenians", "strength": "200 triremes", "strength_n": 200,
-             "commander": "Themistocles", "note": "180 Athenian triremes and 20 more lent to crews from Chalcis"},
+            {"id": "athenians", "side": "greeks", "kind": "warship", "label": "Athenians & Chalcidians", "strength": "200 triremes", "strength_n": 200,
+             "commander": "Themistocles", "note": "Athens 180 and Chalcis 20 (Herodotus)"},
             {"id": "corinthians", "side": "greeks", "kind": "warship", "label": "Corinthians", "strength": "40 triremes", "strength_n": 40,
              "commander": "Adeimantus", "note": "Said by the Athenians to have fled north; the other Greeks denied it"},
             {"id": "greek-centre", "side": "greeks", "kind": "warship", "label": "Megarians & islanders", "strength": "c. 47 triremes",
              "note": "Megara 20, Eretria 7, Ambracia 7, Naxos 4, Leucas 3 and small island crews"},
             {"id": "aeginetans", "side": "greeks", "kind": "warship", "label": "Aeginetans", "strength": "30 triremes", "strength_n": 30,
-             "note": "Judged the bravest of the Greeks that day"},
+             "note": "Aegina later won the allies' prize for civic achievement"},
             {"id": "spartans", "side": "greeks", "kind": "warship", "label": "Spartans & Peloponnesians", "strength": "c. 49 triremes",
              "commander": "Eurybiades", "note": "Sparta 16, Sicyon 15, Epidaurus 10, Troezen 5, Hermione 3"},
             {"id": "hoplites", "side": "greeks", "kind": "heavy_infantry", "label": "Aristides' hoplites",
-             "commander": "Aristides", "note": "Athenian hoplites posted along the Salamis shore"},
+             "commander": "Aristides", "note": "Athenian infantry landed on Psyttaleia"},
             {"id": "themistocles", "side": "greeks", "kind": "commander", "label": "Themistocles", "wikidata": "Q179552"},
             {"id": "eurybiades", "side": "greeks", "kind": "commander", "label": "Eurybiades", "wikidata": "Q499025"},
             {"id": "greek-base", "side": "greeks", "kind": "camp", "label": "Greek base, Salamis"},
             {"id": "phoenicians", "side": "persia", "kind": "warship", "label": "Phoenicians", "strength": "300 at the muster",
-             "note": "The best squadrons of the fleet, from Sidon, Tyre and Arwad"},
+             "note": "The ships of Sidon were reckoned the best in the fleet"},
             {"id": "persian-centre", "side": "persia", "kind": "warship", "label": "Cypriots, Cilicians & others",
              "strength": "330 at the muster", "note": "Cyprus 150, Cilicia 100, Lycia 50, Pamphylia 30"},
-            {"id": "carians", "side": "persia", "kind": "warship", "label": "Carians & Artemisia", "strength": "c. 75 at the muster",
-             "commander": "Artemisia", "note": "70 Carian ships, with Artemisia's five from Halicarnassus and nearby islands"},
+            {"id": "carians", "side": "persia", "kind": "warship", "label": "Carians & Artemisia", "strength": "70 at the muster",
+             "commander": "Artemisia", "note": "Caria 70; Artemisia supplied five ships from Halicarnassus and nearby islands"},
             {"id": "ionians", "side": "persia", "kind": "warship", "label": "Ionians & Asian Greeks", "strength": "c. 300 at the muster",
              "note": "Ionians 100, Hellespontines 100, Aeolians 60, Dorians 30"},
             {"id": "egyptians", "side": "persia", "kind": "warship", "label": "Egyptians", "strength": "200 at the muster",
@@ -350,9 +358,9 @@ def build() -> dict:
             "its ships up on the island's east coast, around the bay of Ambelaki below the old town of Salamis. "
             "Xerxes' army marched into the empty city and burned the Acropolis, and his fleet, refitted after "
             "the storms and fighting off Euboea, anchored in the open bay of Phalerum. In the allied council "
-            "the Peloponnesians pressed to withdraw to the Isthmus, where their army was walling the road. "
-            "Themistocles argued that in open water the Greeks would be beaten ship by ship, and that only in "
-            "the narrows of Salamis could they fight on equal terms."
+            "the Peloponnesians pressed to withdraw to the Isthmus, where their army was building a wall. "
+            "Themistocles, invoking the lessons of Artemisium, insisted on fighting in the narrows of Salamis, "
+            "where the strait would cancel the Persian advantage in numbers."
         ),
         "camera": {"center": [23.6220, 37.9440], "zoom": 11.05},
         "positions": {
@@ -375,8 +383,8 @@ def build() -> dict:
         "title": "Themistocles' message to the king",
         "time": "Evening before the battle",
         "narrative": (
-            "With the allies still quarrelling, Themistocles sent Sicinnus, a slave who tutored his sons, across "
-            "by boat to the Persian camp. The message said that Themistocles secretly wished the king well, that the "
+            "With the allies still quarrelling, Themistocles sent Sicinnus, a servant who according to Plutarch "
+            "tutored his children, across by boat to the Persian camp. The message said that Themistocles secretly wished the king well, that the "
             "Greeks were at odds and meant to escape during the night, and that the Persians had only to close "
             "the exits to destroy them. Xerxes, eager to finish the campaign before winter, believed it. At an "
             "earlier council at Phalerum Artemisia, queen of Halicarnassus, had warned him that he could win "
@@ -408,7 +416,7 @@ def build() -> dict:
         "time": "Night",
         "narrative": (
             "After dark the Persian squadrons rowed out of Phalerum and took station across the eastern exits "
-            "of the strait, on either side of the islet of Psyttaleia, where some 400 picked soldiers were "
+            "of the strait, on either side of the islet of Psyttaleia, where some 400 troops were "
             "landed to kill or capture any Greeks cast ashore there. According to Diodorus the Egyptian "
             "squadron was sent right round Salamis to block the western channel by Megara, so that no ship "
             "could slip away toward the Isthmus. The Persian crews spent the whole night at the oars. Before "
@@ -431,13 +439,12 @@ def build() -> dict:
         "title": "The Greeks form their line",
         "time": "Dawn",
         "narrative": (
-            "At first light Themistocles spoke to the marines and the crews launched from the beaches of "
-            "Ambelaki and Paloukia. The fleet formed in two ranks across the western end of the strait, from "
-            "St George's islet to the Kynosoura peninsula: the Athenians on the left toward Eleusis, the "
-            "Megarians and island crews in the centre, then the Aeginetans, and the Spartans under Eurybiades, "
-            "the allied commander, on the right. The Corinthians lay beyond the Athenian wing, near the channel "
-            "to the north. Across the water Xerxes took his seat on the lower slope of Mount Aigaleo, with "
-            "scribes beside him to record which captains fought well."
+            "At first light Themistocles spoke to the marines and the crews launched from their beaches. The "
+            "fleet formed, probably in two ranks, along the strait from St George's islet to the Kynosoura "
+            "peninsula: the Athenians on the left toward Eleusis, the Megarians and island crews in the centre, "
+            "then the Aeginetans, and probably the Spartans under Eurybiades, the allied commander, on the "
+            "right. Across the water Xerxes took his seat on the lower slope of Mount Aigaleo, with scribes "
+            "beside him to record which captains fought well."
         ),
         "camera": {"center": at(600, -500), "zoom": 12.85},
         "light": "dawn",
@@ -480,10 +487,10 @@ def build() -> dict:
             "Phoenicians leading toward Eleusis to form the right of the line, Cypriots, Cilicians and other "
             "contingents in the centre, and the Carians and Ionian Greeks on the left, opposite the Spartans. "
             "In Aeschylus, who is said to have fought there, the Persians hear the Greek battle hymn ringing "
-            "off the rocks before they see a single ship. As the fight was about to open, the Corinthians "
-            "hoisted their sails and stood away north up the channel. The Athenians later called it flight; the "
-            "other Greeks denied it, and some modern historians think they went to watch for the Egyptians "
-            "coming round the island."
+            "off the rocks before they see a single ship. According to the Athenians, as the fight was about to "
+            "open the Corinthians hoisted their sails and fled north up the channel; all the other Greeks "
+            "denied the story. If they did go, one suggestion is that they were sent to scout the northern exit "
+            "in case the Egyptians were coming round the island."
         ),
         "camera": {"center": at(-200, 1000), "zoom": 12.4},
         "light": "day",
@@ -491,7 +498,7 @@ def build() -> dict:
             uid: p_pos(uid, p_deploy, ds=deploy_ds[uid]) for uid in P
         } | {"corinthians": dict(CORINTH_NORTH)},
         "moves": [{"unit": uid, "type": "advance", "path": p, "orient": "path"} for uid, p in persian_in.items()]
-        + [{"unit": "corinthians", "type": "feint", "path": path(CORINTH_LINE["at"], at(-1500, 2200), CORINTH_NORTH["at"]), "label": "Corinthians sail north", "orient": "path"}],
+        + [{"unit": "corinthians", "type": "feint", "path": path(CORINTH_LINE["at"], at(-1500, 2200), CORINTH_NORTH["at"]), "label": "Corinthians sail north", "orient": "path", "conjectural": True}],
         "focus": list(P),
     })
 
@@ -501,11 +508,11 @@ def build() -> dict:
         "title": "The Greeks back water",
         "time": "Morning",
         "narrative": (
-            "Instead of charging, the Greek line backed water toward the Salamis shore and drew the Persians "
-            "deeper into the narrows. Three ranks deep and still arriving from the mouth, the Persian ships "
-            "bunched as the channel closed around them and their lines lost order. Plutarch says Themistocles "
-            "was waiting for the morning breeze, which raised a swell in the strait that rolled the tall "
-            "Persian ships but hardly troubled the low Greek hulls. Then one ship shot out of the Greek line "
+            "Instead of charging, the Greek line backed water toward the Salamis shore, as if in fear. Three "
+            "ranks deep and still arriving from the mouth, the Persian ships bunched as the channel closed "
+            "around them and their lines lost order. Plutarch says the Greeks were gaining a better position "
+            "and waiting for the early morning wind; it has been suggested that their heavier ships rode the "
+            "wind off Salamis more steadily. Then one ship shot out of the Greek line "
             "and rammed the nearest enemy: the Athenians said it was Ameinias of Pallene, the Aeginetans "
             "claimed it for one of theirs."
         ),
@@ -513,7 +520,7 @@ def build() -> dict:
         "positions": {
             **{uid: g_pos(uid, g_back) for uid in G},
             **{uid: p_pos(uid, p_press, state="wavering") for uid in P},
-            "corinthians": {"frame": False},  # away up the northern channel until evening
+            "corinthians": {"frame": False},  # away up the northern channel until the main attack
         },
         "moves": [
             {"unit": uid, "type": "back_water", "path": path(line(G[uid][0], g_form), line(G[uid][0], g_back))} for uid in G
@@ -533,18 +540,22 @@ def build() -> dict:
         "narrative": (
             "The whole Greek line followed and drove into the disordered Persian front. On the left the "
             "Athenians fell on the Phoenicians, and early in the fighting the Persian admiral Ariabignes, a "
-            "brother of Xerxes, was killed as he tried to board an Athenian ship. Packed too close to turn, "
-            "the Persian ships were rammed in the side or boarded by the Greeks' armoured hoplite marines, and "
-            "crews who could not swim drowned in great numbers. On the right the Spartans and Aeginetans met "
-            "the Ionians, some of whom fought hard under the eyes of their king."
+            "brother of Xerxes, was killed; Plutarch says he was speared as he tried to board an Athenian ship. "
+            "Packed too close to turn, the Persian ships were rammed or boarded by the Greeks' armoured hoplite "
+            "marines, and crews who could not swim drowned in great numbers. On the right the Spartans and "
+            "Aeginetans met the Ionians, some of whom fought hard under the eyes of their king. The "
+            "Corinthians, if they had ever left, soon returned to the fight."
         ),
         "camera": strait_cam,
         "positions": {
             **{uid: g_pos(uid, g_strike, state="engaged") for uid in G},
             **{uid: p_pos(uid, p_contact, state="engaged") for uid in P},
+            "corinthians": {**CORINTH_LINE, "frame": False},
         },
         "moves": [
             {"unit": uid, "type": "ram", "path": path(line(G[uid][0], g_back), line(G[uid][0], g_strike))} for uid in G
+        ] + [
+            {"unit": "corinthians", "type": "march", "path": path(CORINTH_NORTH["at"], at(-1500, 2200), CORINTH_LINE["at"]), "label": "Corinthians return", "conjectural": True},
         ],
         "notes": [
             {"at": line(1000, 360), "text": "Ariabignes killed", "kind": "death"},
@@ -560,8 +571,8 @@ def build() -> dict:
         "time": "Late morning",
         "narrative": (
             "The Phoenicians, leaderless and pinned against the Attic shore, broke first, and many of their "
-            "ships ran aground below the king's seat. Ships in the Persian front that turned to escape fouled "
-            "the rear ranks still pushing forward to be seen by Xerxes, and a Greek thrust split the centre. "
+            "ships ran aground below the king's seat. Ships in the Persian front, pushed back by the Greeks, "
+            "fouled the second and third ranks still advancing behind them, and a Greek thrust split the centre. "
             "In the turmoil Artemisia, chased by Ameinias, rammed and sank a ship of her own side from Calynda; "
             "the Athenian took her for a friend and let her go, while Xerxes, watching, thought she had sunk a "
             "Greek and remarked that his men had become women and his women men."
@@ -617,12 +628,12 @@ def build() -> dict:
         "title": "The Aeginetans close the exit",
         "time": "Afternoon",
         "narrative": (
-            "The beaten Persian fleet streamed back toward Phalerum, and every ship had to pass the mouth of "
-            "the strait by Kynosoura. There the Aeginetans lay in wait and caught the ships coming out, while "
-            "the Athenians pressed on those still fighting or trying to turn inside the strait. Herodotus has "
-            "the Aeginetan captain Polycritus ramming a Sidonian ship and shouting across to Themistocles, "
-            "mocking the Athenian charge that Aegina had sided with Persia. Wreckage drifted down the Attic "
-            "coast as far as Cape Kolias."
+            "The beaten Persian fleet began to retreat toward Phalerum, and according to Herodotus the "
+            "Aeginetans waited at the mouth of the strait and ambushed the ships as they tried to leave. Before "
+            "the fighting ended, shipwrecked Phoenician captains tried to blame the Ionians for cowardice; "
+            "Xerxes, who had just watched an Ionian ship capture an Aeginetan one, had them beheaded for "
+            "slandering \"more noble men\". Diodorus says the king put to death the Phoenicians chiefly "
+            "responsible for beginning the flight."
         ),
         "camera": {"center": at(1300, -650), "zoom": 12.9},
         "positions": {
@@ -657,11 +668,9 @@ def build() -> dict:
         "title": "Aristides clears Psyttaleia",
         "time": "Afternoon",
         "narrative": (
-            "Once the sea fight had turned, Aristides took a body of Athenian hoplites who had been posted "
-            "along the shore of Salamis, ferried them across to Psyttaleia and killed the whole Persian "
-            "detachment on the island. Aeschylus makes this slaughter of picked men, in full view of the king "
-            "on the mainland, the bitterest moment of the day for Xerxes. The Persian ships that had escaped "
-            "the strait were by now rowing for Phalerum."
+            "Once the sea fight had turned, Aristides took a body of Athenian hoplites across to Psyttaleia. "
+            "The Persian ships that had escaped the strait were rowing for Phalerum, and the garrison they had "
+            "put on the island was left behind; Aristides' men killed every one of them."
         ),
         "camera": {"center": at(1500, -1550), "zoom": 13.3},
         "positions": {
@@ -687,12 +696,11 @@ def build() -> dict:
         "title": "Back to Phalerum",
         "time": "Evening",
         "narrative": (
-            "The surviving Persian ships gathered at Phalerum under the shelter of the army, while the Greeks "
-            "towed what wrecks they could to Salamis and stood ready for a second attack that never came. The "
-            "Corinthians returned to find the battle over. Xerxes began a causeway toward Salamis but soon "
-            "gave it up; within days, fearing for his bridges over the Hellespont, he started for Asia with "
-            "much of his army and left Mardonius to finish the war on land. The next summer the Greeks won at "
-            "Plataea and Mycale."
+            "The surviving Persian ships limped back to the harbour of Phalerum and the shelter of the army. "
+            "Xerxes began a causeway across the strait toward Salamis, but with the Greek fleet now confidently "
+            "patrolling the strait the project was soon abandoned. Fearing that the Greeks would attack his "
+            "bridges over the Hellespont, he started for Asia with the greater part of his army and left "
+            "Mardonius to finish the war on land. The next summer the Greeks won at Plataea and Mycale."
         ),
         "camera": {"center": [23.6150, 37.9450], "zoom": 11.4},
         "light": "dusk",
@@ -710,10 +718,9 @@ def build() -> dict:
             {"unit": uid, "type": "retreat", "path": path(off_piraeus[uid], [23.6400, 37.9150], [23.6600, 37.9200], pl["at"]), "orient": "path"}
             for uid, pl in phalerum_return.items()
         ] + [
-            {"unit": "corinthians", "type": "march", "path": path(CORINTH_NORTH["at"], at(-1500, 2200), CORINTH_LINE["at"]), "label": "Corinthians return"},
             {"unit": "xerxes", "type": "march", "path": path(XERXES_SEAT, [23.6400, 37.9600], PERSIAN_BASE)},
         ],
-        "notes": [{"at": [23.6000, 37.9150], "text": "Wreckage drifts toward Cape Kolias", "kind": "event"}],
+        "notes": [{"at": line(1950, 300), "text": "Greek fleet patrols the strait", "kind": "event"}],
     })
 
     return doc

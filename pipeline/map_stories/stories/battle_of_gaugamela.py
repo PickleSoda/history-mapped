@@ -150,7 +150,7 @@ def build() -> dict:
                 {"name": "Alexander the Great", "wikidata": "Q8409", "role": "king, commander-in-chief and the right wing"},
                 {"name": "Parmenion", "wikidata": "Q296233", "role": "left wing"},
                 {"name": "Philotas", "wikidata": "Q346665", "role": "Companion cavalry"},
-                {"name": "Craterus", "wikidata": "Q297390", "role": "infantry of the left"},
+                {"name": "Craterus", "wikidata": "Q297390", "role": "phalanx battalion, far left"},
                 {"name": "Coenus", "wikidata": "Q561955", "role": "phalanx battalion (wounded)"},
                 {"name": "Polyperchon", "wikidata": "Q312008", "role": "phalanx battalion"},
             ],
@@ -161,7 +161,7 @@ def build() -> dict:
                 {"id": "balkan-allies", "name": "Thracians, Agrianians and Paeonians"},
                 {"id": "mercenaries", "name": "Greek mercenaries"},
             ],
-            "losses": "probably a few hundred to c. 1,500 killed; Arrian: c. 100 men and over 1,000 horses",
+            "losses": "uncertain; figures of c. 1,100-1,500 (about 1,000 horsemen, 100-500 foot) are given",
         },
         {
             "id": "persia",
@@ -173,14 +173,14 @@ def build() -> dict:
                 {"name": "Bessus", "wikidata": "Q296434", "role": "satrap of Bactria, left wing"},
                 {"name": "Mazaeus", "wikidata": "Q561959", "role": "right wing"},
             ],
-            "strength": "c. 50,000-120,000 (modern estimates), much of it cavalry; 200 scythed chariots, 15 elephants",
+            "strength": "c. 50,000-250,000 (modern estimates), much of it cavalry; 200 scythed chariots, 15 elephants",
             # Arrian 3.11: the peoples of each wing (the king's own centre is drawn in the side colour).
             "contingents": [
                 {"id": "eastern", "name": "Bessus's wing: Bactrians and the eastern peoples"},
                 {"id": "western", "name": "Mazaeus's wing: Syrians, Medes and the northern peoples"},
                 {"id": "greek-mercenaries", "name": "Greek mercenaries"},
             ],
-            "losses": "unknown but very heavy; ancient claims run from 40,000 to 300,000",
+            "losses": "very heavy but uncertain; figures of c. 40,000-90,000 are given, and Arrian has over 300,000 captured",
         },
     ]
 
@@ -188,35 +188,35 @@ def build() -> dict:
         # Macedonians
         {"id": "alexander", "side": "macedon", "kind": "commander", "label": "Alexander", "wikidata": "Q8409"},
         {"id": "parmenion", "side": "macedon", "kind": "commander", "label": "Parmenion", "wikidata": "Q296233"},
-        {"id": "baggage", "side": "macedon", "kind": "baggage", "label": "Baggage & captives", "note": "Guarded by Thracian infantry; Darius's mother and family were held here"},
-        {"id": "companions", "side": "macedon", "kind": "heavy_cavalry", "label": "Companion cavalry", "strength": "c. 1,800-2,000", "commander": "Philotas, under Alexander", "note": "Eight squadrons, the royal squadron under Cleitus nearest the flank"},
-        {"id": "screen", "side": "macedon", "kind": "light_infantry", "label": "Javelinmen & archers", "strength": "c. 1,500", "commander": "Balacrus", "note": "Half the Agrianians and archers with Balacrus's javelinmen, posted to meet the chariots"},
+        {"id": "baggage", "side": "macedon", "kind": "baggage", "label": "Baggage & captives", "note": "Darius's mother Sisygambis and the captive royal family were kept here"},
+        {"id": "companions", "side": "macedon", "kind": "heavy_cavalry", "label": "Companion cavalry", "strength": "c. 1,800-2,000", "commander": "Philotas, under Alexander", "note": "Eight squadrons, among them the royal squadron under Cleitus"},
+        {"id": "screen", "side": "macedon", "kind": "light_infantry", "label": "Javelinmen & archers", "note": "Agrianians and other javelin-throwers posted in front of the Companions"},
         {"id": "hypaspists", "side": "macedon", "kind": "heavy_infantry", "label": "Hypaspists", "strength": "c. 3,000", "commander": "Nicanor, son of Parmenion"},
-        {"id": "phalanx-right", "side": "macedon", "kind": "pikemen", "label": "Phalanx, four battalions", "strength": "c. 6,000", "commander": "Coenus, Perdiccas, Meleager, Polyperchon", "note": "Sarissa phalanx, about 16 deep"},
+        {"id": "phalanx-right", "side": "macedon", "kind": "pikemen", "label": "Phalanx, four battalions", "strength": "c. 6,000", "commander": "Coenus, Perdiccas, Meleager, Polyperchon", "note": "Sarissa phalanx, from right to left the battalions of Coenus, Perdiccas, Meleager and Polyperchon"},
         {"id": "phalanx-left", "side": "macedon", "kind": "pikemen", "label": "Simmias & Craterus", "strength": "c. 3,000", "commander": "Simmias (for Amyntas) and Craterus", "note": "The two left battalions of the phalanx"},
-        {"id": "thessalians", "side": "macedon", "kind": "heavy_cavalry", "label": "Thessalian & allied horse", "strength": "c. 2,500", "commander": "Philip son of Menelaus; Erigyius; under Parmenion", "note": "Thessalian squadrons, the Pharsalians round Parmenion, with the allied Greek horse", "contingent": "greek-allies"},
-        {"id": "left-flank", "side": "macedon", "kind": "cavalry", "label": "Thracian & allied flank", "strength": "c. 3,000-4,000", "commander": "Sitalces, Coeranus, Agathon, Andromachus", "note": "Angled-back left flank: Thracian javelinmen, allied and Odrysian horse, mercenary horse in front", "contingent": "balkan-allies"},
-        {"id": "right-flank", "side": "macedon", "kind": "light_infantry", "label": "Agrianians & mercenary foot", "strength": "c. 3,000", "commander": "Attalus, Brison, Cleander", "note": "Angled-back right flank: Agrianians, Macedonian archers and Cleander's veteran mercenaries", "contingent": "balkan-allies"},
-        {"id": "aretes", "side": "macedon", "kind": "light_cavalry", "label": "Aretes' lancers", "strength": "c. 600-800", "commander": "Aretes", "note": "Prodromoi (scouts, armed with long lances)"},
+        {"id": "thessalians", "side": "macedon", "kind": "heavy_cavalry", "label": "Thessalian & allied horse", "commander": "Philip; Erigyius; under Parmenion", "note": "Thessalian cavalry under Philip, with the allied Greek horse under Erigyius", "contingent": "greek-allies"},
+        {"id": "left-flank", "side": "macedon", "kind": "cavalry", "label": "Thracian & allied flank", "note": "Angled-back left flank: Thracian cavalry and Greek mercenaries", "contingent": "balkan-allies"},
+        {"id": "right-flank", "side": "macedon", "kind": "light_infantry", "label": "Agrianians & mercenary foot", "note": "Angled-back right flank: Agrianians, archers and veteran mercenaries", "contingent": "balkan-allies"},
+        {"id": "aretes", "side": "macedon", "kind": "light_cavalry", "label": "Aretes' lancers", "strength": "c. 600", "commander": "Aretes", "note": "Prodromoi (scouts, armed with long lances)"},
         {"id": "ariston", "side": "macedon", "kind": "light_cavalry", "label": "Ariston's Paeonians", "strength": "a few hundred", "commander": "Ariston", "contingent": "balkan-allies"},
-        {"id": "menidas", "side": "macedon", "kind": "cavalry", "label": "Menidas' mercenary horse", "strength": "c. 400-500", "commander": "Menidas", "note": "Ordered to take any flanking force in the flank", "contingent": "mercenaries"},
-        {"id": "rear-line", "side": "macedon", "kind": "heavy_infantry", "label": "Reserve line (Greek foot)", "strength": "c. 10,000+", "note": "Greek allied and mercenary infantry, ordered to face about if the army was surrounded", "contingent": "greek-allies"},
+        {"id": "menidas", "side": "macedon", "kind": "cavalry", "label": "Menidas' mercenary horse", "strength": "a small body", "commander": "Menidas", "note": "Greek mercenary cavalry", "contingent": "mercenaries"},
+        {"id": "rear-line", "side": "macedon", "kind": "heavy_infantry", "label": "Reserve line (Greek foot)", "note": "Mostly mercenaries, ordered to deal with any force that got round the flanks", "contingent": "greek-allies"},
         # Persians
         {"id": "darius", "side": "persia", "kind": "commander", "label": "Darius III", "wikidata": "Q102865"},
         {"id": "bessus", "side": "persia", "kind": "commander", "label": "Bessus", "wikidata": "Q296434"},
         {"id": "mazaeus", "side": "persia", "kind": "commander", "label": "Mazaeus"},
-        {"id": "guard", "side": "persia", "kind": "heavy_infantry", "label": "Royal guard (apple-bearers)", "strength": "up to c. 10,000", "note": "Persian guard foot (the 'Immortals' of Greek writers) with the Kinsmen horse, Carians and Mardian archers"},
-        {"id": "greeks-l", "side": "persia", "kind": "heavy_infantry", "label": "Greek mercenaries", "strength": "a few thousand in all", "note": "One of two divisions posted either side of Darius, facing the phalanx", "contingent": "greek-mercenaries"},
-        {"id": "greeks-r", "side": "persia", "kind": "heavy_infantry", "label": "Greek mercenaries", "note": "The second division, on Darius's right", "contingent": "greek-mercenaries"},
-        {"id": "chariots-left", "side": "persia", "kind": "chariots", "label": "Scythed chariots (100)", "strength": "100", "note": "Arrian: 100 before the left, 50 before Darius, 50 before the right wing (not drawn)"},
-        {"id": "chariots-centre", "side": "persia", "kind": "chariots", "label": "Scythed chariots (50)", "strength": "50"},
-        {"id": "elephants", "side": "persia", "kind": "elephants", "label": "Indian elephants (15)", "strength": "15", "note": "Listed in Darius's order but never mentioned in the fighting; captured in the camp"},
+        {"id": "guard", "side": "persia", "kind": "heavy_infantry", "label": "Royal guard (apple-bearers)", "strength": "up to c. 10,000", "note": "Persian guard foot (the 'Immortals' of Greek writers) with the Persian horse guards, Carian cavalry and Mardian archers"},
+        {"id": "greeks-l", "side": "persia", "kind": "heavy_infantry", "label": "Greek mercenaries", "strength": "c. 2,000 in all", "note": "Greek mercenary hoplites beside Darius, facing the phalanx", "contingent": "greek-mercenaries"},
+        {"id": "greeks-r", "side": "persia", "kind": "heavy_infantry", "label": "Greek mercenaries", "note": "On Darius's right", "contingent": "greek-mercenaries"},
+        {"id": "chariots-left", "side": "persia", "kind": "chariots", "label": "Scythed chariots", "note": "200 in all according to Arrian, Diodorus and Curtius; placed in front with a small group of Bactrians"},
+        {"id": "chariots-centre", "side": "persia", "kind": "chariots", "label": "Scythed chariots"},
+        {"id": "elephants", "side": "persia", "kind": "elephants", "label": "Indian elephants (15)", "strength": "15", "note": "Not mentioned in the fighting; captured in the Persian camp afterwards"},
         {"id": "left-horse", "side": "persia", "kind": "cavalry", "label": "Persian & Cadusian horse", "note": "Horsemen of the left-centre (Persians, Susians, Cadusians)", "contingent": "eastern"},
-        {"id": "left-foot", "side": "persia", "kind": "infantry", "label": "Persian & Susian foot", "note": "Arrian: Persians, horse and foot mixed, then Susians and Cadusians", "contingent": "eastern"},
-        {"id": "bessus-horse", "side": "persia", "kind": "cavalry", "label": "Bactrian & Arachosian horse", "strength": "c. 8,000+", "commander": "Bessus", "note": "Bactrians with Dahae and Arachosians; Curtius gives Bessus 8,000 Bactrian horse", "contingent": "eastern"},
-        {"id": "scythians", "side": "persia", "kind": "heavy_cavalry", "label": "Scythian & Bactrian horse", "strength": "c. 2,000+", "note": "Armoured Saca horsemen (horse and rider) and about 1,000 Bactrians, out in front of the left", "contingent": "eastern"},
-        {"id": "indian-horse", "side": "persia", "kind": "cavalry", "label": "Indian & Persian horse", "strength": "a few thousand"},
-        {"id": "levies", "side": "persia", "kind": "infantry", "label": "Babylonians & levies", "note": "Uxians, Babylonians, Red Sea peoples and Sitacenians, drawn up deep behind the centre"},
+        {"id": "left-foot", "side": "persia", "kind": "infantry", "label": "Persian infantry", "contingent": "eastern"},
+        {"id": "bessus-horse", "side": "persia", "kind": "cavalry", "label": "Bactrian & Arachosian horse", "commander": "Bessus", "note": "Bactrians with Dahae and Arachosians", "contingent": "eastern"},
+        {"id": "scythians", "side": "persia", "kind": "heavy_cavalry", "label": "Scythian & Bactrian horse", "note": "Scythian horsemen, riders and horses armoured, with Bactrians drawn up beside them, in front of the left", "contingent": "eastern"},
+        {"id": "indian-horse", "side": "persia", "kind": "cavalry", "label": "Indian & Persian horse"},
+        {"id": "levies", "side": "persia", "kind": "infantry", "label": "Infantry levies"},
         {"id": "syrian-median", "side": "persia", "kind": "cavalry", "label": "Syrian & Median horse", "commander": "Mazaeus", "note": "Coele-Syrians, Mesopotamians and Medes", "contingent": "western"},
         {"id": "parthian-horse", "side": "persia", "kind": "cavalry", "label": "Parthian & Hyrcanian horse", "note": "Parthians, Sacae, Tapurians, Hyrcanians, Albanians and Sacesinians at the end of the line", "contingent": "western"},
         {"id": "arm-capp", "side": "persia", "kind": "cavalry", "label": "Armenian & Cappadocian horse", "note": "Posted in front of the right wing", "contingent": "western"},
@@ -259,15 +259,14 @@ def build() -> dict:
     step1 = {
         "id": "eve",
         "title": "Darius waits on his levelled plain",
-        "time": "30 September, evening and night",
+        "time": "Eve of the battle, evening and night",
         "narrative": (
-            "Darius drew his army up on the open plain in front of Gaugamela and, afraid of a surprise attack, kept it "
-            "standing in battle order all night. Cavalry held both wings: Bessus with the Bactrians and the eastern "
-            "peoples on the left, Mazaeus with the Syrian, Median and Parthian horse on the right. The king stood in the "
-            "centre among his guard and Greek mercenaries, with scythed chariots and a few Indian elephants out in front. "
-            "About 30 stades away, on the hills to the north-west, Alexander camped his army in fighting order, rode round "
-            "the ground with his Companions and light troops to look for traps, and turned down Parmenion's advice to "
-            "attack in the dark."
+            "Darius drew his army up on the open plain in front of Gaugamela. Cavalry held both wings: Bessus with the "
+            "Bactrians and the eastern peoples on the left, Mazaeus with the Syrian, Median and Parthian horse on the "
+            "right. The king stood in the centre with his best infantry, his guard and Greek mercenaries, with scythed "
+            "chariots out in front and 15 Indian elephants. To the north-west Alexander's army had made camp. Parmenion "
+            "urged a night attack; Alexander, judging that Darius would keep his men at the ready all night, chose to "
+            "rest his own and fight by daylight."
         ),
         "positions": {
             **persian_line,
@@ -275,12 +274,10 @@ def build() -> dict:
             "baggage": blk(*BAGGAGE),
         },
         "moves": [
-            mv("alexander", "march", (-150, 5300), (1200, 3900), (2900, 2500), (1500, 2100), (-1200, 2200), (-2900, 2800), (-1600, 4300), (-150, 5300), label="Reconnaissance"),
         ],
         "notes": [
             note(-150, 5750, "Parmenion urges a night attack; Alexander refuses"),
-            note(0, -600, "The Persians stand under arms all night"),
-            note(-1400, 3300, "About 30 stades (5.5 km) between the armies", "label"),
+            note(0, -600, "The Persian army waits in battle order"),
         ],
     }
 
@@ -288,14 +285,13 @@ def build() -> dict:
     step2 = {
         "id": "deployment",
         "title": "Alexander's two-line array",
-        "time": "1 October, morning",
+        "time": "1 October",
         "narrative": (
-            "Alexander brought his army down onto the plain and formed it against a line far longer than his own. The "
-            "hypaspists and the phalanx held the centre, the Companion cavalry the right under his own command, the "
-            "Thessalian and allied Greek horse the left under Parmenion. Both ends were bent back at an angle with light "
-            "infantry and horse, so that Persians riding round a wing would meet a front instead of a bare flank, and a "
-            "second line of Greek allied and mercenary foot stood behind, ready to face about. Arrian notes that Darius's "
-            "own station lay opposite Alexander's squadron: the Persian left reached far beyond the Macedonian right."
+            "Alexander brought his army down onto the plain and formed it against a line that reached more than a mile "
+            "beyond his own. The hypaspists and the phalanx held the centre, the Companion cavalry the right under his own "
+            "command, the Thessalian and allied Greek horse the left under Parmenion. Both wings were echeloned back at "
+            "an angle with light infantry and horse, to lure the Persian cavalry into attacking, and a second line, mostly "
+            "mercenaries, stood behind with orders to deal with any force that got round the flanks."
         ),
         "positions": {
             **mac_deploy(U2, V2, sized=True),
@@ -317,13 +313,12 @@ def build() -> dict:
     step3 = {
         "id": "march-right",
         "title": "The march to the right",
-        "time": "Morning",
+        "time": "1 October",
         "narrative": (
-            "Rather than advance straight at the Persians, Alexander led the whole army obliquely to the right as it "
-            "closed. Darius kept pace, shifting and stretching his left wing so that it still overlapped the Macedonian "
-            "right, while the Scythian horse out in front rode along the line and skirmished with Alexander's leading "
-            "troops. The Macedonian right was now nearing the end of the cleared ground, and beyond it the chariots "
-            "would be of no use."
+            "As his army advanced, Alexander kept moving to the right at the head of the Companions. He meant to draw as "
+            "much of the Persian cavalry as possible out to the flank and so open a gap in the enemy line. The Scythian "
+            "horse on the Persian left rode along the line and clashed with his leading troops, but he marched on until "
+            "his right had almost passed beyond the cleared ground, where the chariots would be of no use."
         ),
         "positions": {
             **mac_deploy(U3, V3, sized=False),
@@ -355,11 +350,11 @@ def build() -> dict:
         "title": "Bessus's horse rides round the flank",
         "camera": {"center": P(1750, 1250), "zoom": 13.7},
         "narrative": (
-            "To stop Alexander slipping off the prepared ground, Darius ordered the leading horsemen of his left, the "
-            "armoured Scythians and about a thousand Bactrians, to ride round the Macedonian right. This was the threat "
-            "the angled flank had been built to meet. Alexander sent Menidas with the mercenary cavalry posted in front "
-            "of it to charge them, as his orders anticipated, but Menidas had only a few hundred riders against many "
-            "times that number."
+            "Fearing that his chariots would be useless on uneven ground, Darius ordered the front ranks of his left "
+            "wing to ride round the Macedonian right and stop Alexander going any further. This was the attack the "
+            "angled flank had been meant to draw. Alexander sent Menidas with the Greek mercenary cavalry to charge "
+            "them, but the Scythians and the Bactrians drawn up with them rode out against this small body of horse in "
+            "far greater numbers."
         ),
         "positions": {
             "scythians": blk(*scy4, toward(scy4, men4), width=450, depth=100, state="engaged"),
@@ -382,11 +377,11 @@ def build() -> dict:
         "title": "The cavalry fight on the right",
         "camera": {"center": P(1800, 1250), "zoom": 13.7},
         "narrative": (
-            "Menidas's horsemen were driven back. Alexander answered with Ariston's Paeonians and the mercenaries, who "
-            "made the Scythians give way, but the main body of Bessus's Bactrian cavalry then came up, rallied them and "
-            "turned the clash into a general cavalry battle. Better armoured and far more numerous, the Persian riders "
-            "inflicted heavy losses, yet the Macedonian squadrons held and charged again and again, keeping the "
-            "flanking force busy well away from the main line."
+            "Menidas's horsemen were routed. Alexander answered with Ariston's Paeonians and the Greek auxiliaries, who "
+            "made the Scythians give way, but the rest of the Bactrians then came up, turned their comrades back into "
+            "the fight and brought on a general cavalry battle. Outnumbered, and facing Scythians whose riders and "
+            "horses were far better armoured, Alexander's horsemen lost more men, yet they held and charged squadron by "
+            "squadron until they broke the enemy's ranks, keeping the flanking force busy away from the main line."
         ),
         "positions": {
             "menidas": blk(*men5, MF + 45, state="routed"),
@@ -413,12 +408,11 @@ def build() -> dict:
         "id": "chariots",
         "title": "The scythed chariots fail",
         "narrative": (
-            "Darius now loosed his scythed chariots at Alexander's part of the line, hoping to break up the phalanx "
-            "before the infantry met. The Agrianians, archers and Balacrus's javelinmen in front of the Companions shot "
-            "down drivers and teams, and some ran in to seize the reins. Where chariots got through, the files stepped "
-            "apart as they had been drilled to and let them run on down the lanes, to be finished off by the grooms and "
-            "hypaspists behind. The elephants seem to have been kept back; they were found in the Persian camp after the "
-            "battle."
+            "Darius now launched his scythed chariots at the troops under Alexander's own command. The Agrianians and "
+            "other javelin-throwers posted in front of the Companions intercepted many of them. Where chariots got "
+            "through, the Macedonian lines opened their ranks and let them pass harmlessly down the alleys, to be "
+            "finished off by the hypaspists and the armed grooms of the cavalry. The elephants seem to have been "
+            "withdrawn: they are not mentioned in the fighting and were captured in the Persian camp afterwards."
         ),
         "positions": {
             "chariots-left": blk(*ch_l6, MF + 180, state="destroyed"),
@@ -434,8 +428,8 @@ def build() -> dict:
             mv("elephants", "march", (-250, 230), (-300, -900), (-350, -1700)),
         ],
         "notes": [
-            note(750, 870, "Javelinmen shoot the drivers and seize reins", "clash"),
-            note(250, 1300, "Files open lanes; chariots are taken behind", "event"),
+            note(750, 870, "Agrianians and javelinmen intercept the chariots", "clash"),
+            note(250, 1300, "Ranks open alleys; chariots are taken behind", "event"),
         ],
         "focus": ["chariots-left", "chariots-centre", "screen"],
     }
@@ -448,11 +442,11 @@ def build() -> dict:
         "id": "gap",
         "title": "A gap opens in the Persian line",
         "narrative": (
-            "Darius set his whole line moving forward. On his left still more horsemen rode out to join the fight on the "
-            "Macedonian flank, and as the Persian and Cadusian cavalry beside the centre left their place, a gap opened "
-            "between the king's Greek mercenaries and the foot further out. Alexander sent Aretes and his lancers against "
-            "the riders working round his wing. On the far side of the field the Armenian and Cappadocian cavalry charged "
-            "Parmenion's angled left."
+            "Darius's hand was forced, and his line moved forward to the attack. On his left more and more horsemen "
+            "rode out to join the fight on the Macedonian flank, and a gap "
+            "opened in the Persian line beside the centre. Alexander sent Aretes and his lancers against the riders "
+            "working round his wing. On the far side of the field the Armenian and Cappadocian cavalry, posted in front "
+            "of Mazaeus's wing, led the attack on Parmenion's angled left."
         ),
         "positions": {
             "guard": blk(0, 350),
@@ -493,10 +487,11 @@ def build() -> dict:
         "title": "The wedge drives at Darius",
         "camera": {"center": P(450, 650), "zoom": 13.7},
         "narrative": (
-            "This was the opening Alexander had been waiting for. He swung the Companions, until then moving to the right "
-            "in column, into the gap in a wedge, with the hypaspists and the nearest phalanx battalions charging beside "
-            "them, and drove straight for Darius. The horsemen pressed in close, thrusting at faces; the sarissas of the "
-            "phalanx came in alongside; and the Greek mercenaries and the royal guard took the full weight of the blow."
+            "This was the opening Alexander had been waiting for. He disengaged the Companions and formed them, with the "
+            "hypaspists and the phalanx battalions he could spare, into a great wedge, led it into the gap himself and "
+            "drove straight for Darius. The horsemen pressed in close, striking at faces with their spears; the phalanx "
+            "came on in dense array behind its long pikes; and the royal guard and the Greek mercenaries took the full "
+            "weight of the blow."
         ),
         "positions": {
             "companions": blk(*com8, toward(com8, (0, 330)), shape="wedge", width=450, depth=260, state="engaged"),
@@ -525,10 +520,10 @@ def build() -> dict:
         "id": "flight",
         "title": "Darius flees",
         "narrative": (
-            "Under this pressure Darius turned his chariot and fled, by Arrian's account the first in his centre to break; "
-            "Diodorus has a javelin aimed at the king strike his charioteer instead, so that those nearby thought Darius "
-            "had fallen. The centre gave way behind him, and the horsemen working round the Macedonian right broke as "
-            "Aretes charged them and streamed away to the rear. Alexander set off after the king with the Companions."
+            "Under this pressure Darius turned his chariot and fled, by Arrian's account the first to turn; in another "
+            "account his charioteer was killed by a spear and many thought the king himself had fallen. The centre gave "
+            "way behind him, and the horsemen working round the Macedonian right broke as Aretes charged them and fled, "
+            "with the Macedonians cutting them down. Alexander pressed on through the broken centre with the Companions."
         ),
         "positions": {
             "darius": blk(*dar9),
@@ -549,7 +544,7 @@ def build() -> dict:
         "moves": [
             mv("darius", "retreat", (0, 300), (-100, -1200), dar9, label="Darius flees"),
             mv("guard", "rout", (0, 350), (100, -650)),
-            mv("companions", "pursuit", com8, (500, -500), com9),
+            mv("companions", "advance", com8, (500, -500), com9),
             mv("bessus-horse", "retreat", bes5, (2700, 0), bes9),
             mv("aretes", "pursuit", are7, are9),
         ],
@@ -563,17 +558,17 @@ def build() -> dict:
     ind10 = (-500, 4850)
     par10 = (-2000, 1950)
     syr10 = (-950, 1060)
-    com10 = (500, -3200)
+    com10 = com9  # Alexander turns back instead of chasing Darius
     step10 = {
         "id": "left-pressed",
         "title": "The phalanx tears; Parmenion hard pressed",
         "narrative": (
-            "Not every battalion could follow. Simmias held his battalion back because the left was reported to be in "
-            "trouble, and with Craterus's beside it stayed to fight while the rest went forward, so a gap opened in the "
-            "phalanx. Indian and Persian horsemen poured through it, rode past the second "
-            "line and fell on the baggage, where the Persian prisoners rose to help them. Meanwhile Mazaeus's wing, unaware "
-            "that Darius had gone, pressed the Thessalians from the front while Parthian and other horse rode round the "
-            "angled flank and struck Parmenion's wing in the side. Parmenion sent riders after Alexander for help."
+            "Not every battalion could follow. Simmias's battalion, hard pressed on the left, could not keep up with "
+            "Alexander's attack, and a gap opened between the left and centre of the phalanx. Persian and Indian horsemen "
+            "from Darius's centre broke through it, but instead of taking the phalanx or Parmenion in the rear they rode "
+            "on to loot the Macedonian camp. Meanwhile the cavalry of Mazaeus's wing all but surrounded Parmenion, the "
+            "Albanian horse riding round his angled flank; attacked from all sides, his wing fell into confusion. "
+            "Parmenion sent desperate messages to Alexander for help."
         ),
         "positions": {
             "darius": {"state": "hidden"},
@@ -592,12 +587,11 @@ def build() -> dict:
             mv("indian-horse", "charge", (-800, 350), (-200, 950), (-600, 1750), (-700, 3200), ind10, label="Through the gap"),
             mv("parthian-horse", "flank", (-2600, 400), (-3000, 1300), par10),
             mv("syrian-median", "attack", (-1600, 400), syr10),
-            mv("companions", "pursuit", com9, com10),
             mv("phalanx-right", "advance", (-20, 120), (-20, -350)),
         ],
         "notes": [
-            note(-170, 1250, "Simmias halts: the phalanx line breaks", "event"),
-            note(-1100, 1450, "Parmenion sends riders to recall Alexander", "event"),
+            note(-170, 1250, "Simmias cannot follow: the phalanx opens", "event"),
+            note(-1100, 1450, "Parmenion sends to Alexander for help", "event"),
         ],
         "focus": ["indian-horse", "parthian-horse", "phalanx-left", "thessalians"],
     }
@@ -613,12 +607,12 @@ def build() -> dict:
         "id": "return",
         "title": "Alexander turns back",
         "narrative": (
-            "The officers of the second line faced about and caught the raiders at the baggage from behind, killing many "
-            "and scattering the rest; Darius's mother Sisygambis is said to have refused to leave with them. Alexander "
-            "broke off the chase and rode back toward the Persian right, running into Parthian, Indian and Persian horse "
-            "retreating in deep formation. In the hardest cavalry fight of the day about sixty Companions fell and "
-            "Hephaestion, Coenus and Menidas were wounded. By the time Alexander broke through, the Thessalians had charged "
-            "and Mazaeus's wing was already giving way."
+            "The reserve line turned about and fell on the raiders while they were looting, scattering them; Darius's "
+            "mother Sisygambis, whom they tried to rescue, refused to go with them. Rather than chase Darius, Alexander "
+            "turned back to help Parmenion and ran into the cavalry of the Persian right, Indians, Parthians and Persians, "
+            "trying desperately to get through and escape. In what Arrian called the fiercest fight of the battle sixty "
+            "Companions were killed and Hephaestion, Coenus and Menidas were wounded. Alexander prevailed; Mazaeus began "
+            "to pull back, and his wing fell into disorder as the Thessalians and other horse charged after it."
         ),
         "positions": {
             "companions": blk(*com11, toward(com11, par11), state="engaged"),
@@ -633,7 +627,7 @@ def build() -> dict:
             "phalanx-left": {"state": "ready"},
         },
         "moves": [
-            mv("companions", "charge", com10, (-900, -2300), (-1500, -700), com11, label="Alexander rides back"),
+            mv("companions", "charge", com10, (-700, -1500), (-1500, -700), com11, label="Alexander rides back"),
             mv("parthian-horse", "retreat", par10, (-2200, 1200), par11),
             mv("rear-line", "attack", F3["rear-line"], (-500, 3000), rear11, label="Reserve faces about"),
             mv("indian-horse", "rout", ind10, (-1600, 4500), ind11),
@@ -641,7 +635,7 @@ def build() -> dict:
             mv("syrian-median", "rout", syr10, (-1300, 300), syr11),
         ],
         "notes": [
-            note(-1950, -100, "Hardest fight of the day: about 60 Companions fall", "clash"),
+            note(-1950, -100, "Fiercest fight of the battle: 60 Companions fall", "clash"),
             note(-600, 5450, "Sisygambis refuses to go with the raiders", "event"),
         ],
         "focus": ["companions", "parthian-horse", "thessalians", "rear-line"],
@@ -654,13 +648,13 @@ def build() -> dict:
     step12 = {
         "id": "pursuit",
         "title": "Pursuit toward Arbela",
-        "time": "Until nightfall; Arbela the next day",
+        "time": "After the battle",
         "narrative": (
-            "With both Persian wings beaten, Alexander took up the chase again for as long as the light lasted, crossed "
-            "the Lycus (Great Zab), rested his horses until midnight and rode on to Arbela, which he reached the next day. "
-            "Darius had already gone, but his treasure, chariot and weapons were taken there. Parmenion, following the "
-            "enemy on his own front, seized the Persian camp with its baggage, elephants and camels. Darius escaped into "
-            "Media and never again led an army against Alexander."
+            "With both Persian wings beaten, Alexander and his bodyguard rode after Darius, across the Great Zab and on "
+            "to Arbela, but the king had already fled through the city. Parmenion rounded up the Persian baggage train "
+            "and took the camp, where the elephants were captured; the spoils included 4,000 talents and the king's own "
+            "chariot and bow. Darius escaped to Ecbatana in Media with a small part of his army intact and never again "
+            "raised an imperial army."
         ),
         "positions": {
             **gone,
@@ -673,13 +667,13 @@ def build() -> dict:
             "hypaspists": {"state": "ready"},
         },
         "moves": [
-            mv("companions", "pursuit", com11, (-1100, -3500), com12, label="To the Lycus and Arbela"),
+            mv("companions", "pursuit", com11, (-1100, -3500), com12, label="To Arbela"),
             mv("thessalians", "pursuit", the11, (-1600, -1000), the12),
             mv("parmenion", "march", the11, (-900, -600), CAMP_PER),
         ],
         "notes": [
-            note(-500, -1450, "Parmenion takes the Persian camp, elephants and camels", "capture"),
-            note(-600, -11900, "On to the Lycus and Arbela, c. 70 km", "label"),
+            note(-500, -1450, "Parmenion takes the Persian camp and elephants", "capture"),
+            note(-600, -11900, "On to Arbela", "label"),
         ],
         "terrain_state": {"persian-camp": {"held_by": "macedon", "state": "captured"}},
         "focus": ["companions", "parmenion"],
@@ -694,29 +688,32 @@ def build() -> dict:
         "date_label": "1 October 331 BC",
         "year": -331,
         "intro": (
-            "In the late summer of 331 BC Alexander of Macedon crossed the Euphrates and the Tigris in search of the "
-            "battle that would decide the war with Persia. Darius III, beaten at Issus two years before, had spent the "
-            "interval raising a far larger army from the eastern satrapies, strong above all in cavalry, and he chose his "
-            "ground with care: an open plain beside the village of Gaugamela, east of the Tigris, where rough patches "
-            "were cleared and levelled so that scythed chariots and horsemen could charge freely. Alexander came down "
-            "the Tigris from the north-west, rested his army for four days once his scouts had found the enemy, and on "
-            "30 September halted on low hills about 30 stades from the Persian line. The next day some 47,000 "
-            "Macedonians and Greeks faced an army that probably outnumbered them two to one and whose line overlapped "
-            "theirs at both ends."
+            "In the summer of 331 BC Alexander of Macedon crossed the Euphrates, and in September the undefended Tigris, "
+            "in search of the battle that would decide the war with Persia. Darius III, beaten at Issus two years before, had "
+            "spent the interval raising a new and far larger army, with the finest cavalry of his eastern satrapies, and "
+            "he waited on an open plain beside the village of Gaugamela, east of the Tigris, where the ground was "
+            "cleared and levelled for his scythed chariots. Alexander had taken a northern route through Mesopotamia; "
+            "once captured scouts told him where the enemy lay, he rested his army for four days, and on the eve of "
+            "battle camped within reach of the Persian line. The next day some 47,000 Macedonians and Greeks faced an "
+            "army that heavily outnumbered them and whose line reached more than a mile beyond theirs."
         ),
         "outcome": (
             "A decisive Macedonian victory: Darius fled, the royal army broke up, and Babylon, Susa and Persepolis "
             "lay open to Alexander."
         ),
         "uncertainty": (
-            "The site is disputed. This map follows the northern identification on the Navkur plain by Tell Gomel, whose "
-            "name echoes Gaugamela, with the Macedonian camp on the hills west of Mahad; the older southern candidate, "
-            "Karamlesh, lies about 30 km to the south. The orientation, frontages and block sizes are reconstructed from "
-            "Arrian's order of battle and the ground, not from surveyed evidence; his remark that Darius stood opposite "
-            "Alexander's own squadron fixes the opening alignment. Arrian credits Darius with 40,000 horse "
-            "and a million foot, Diodorus with a million men, Curtius with about 245,000; modern estimates range from "
-            "roughly 50,000 to 120,000. In Arrian the baggage was raided by Indian and Persian horse riding through a gap "
-            "in the phalanx; Diodorus and Curtius instead have Mazaeus send a detachment round the flank to the camp."
+            "The site is disputed. Tel Gomel, Karamlesh, Qaraqosh, Tell Aswad and a mound south of Wardak have all been "
+            "proposed, all in the Nineveh Plains east of Mosul and west of Erbil; Karamlesh, suggested by Aurel Stein in "
+            "1938, is the most commonly accepted, while another account puts the battle in Iraqi Kurdistan, possibly "
+            "near Dohuk. This reconstruction follows the northern candidate, Tel Gomel on the Navkur plain, with the "
+            "Macedonian camp on the hills west of Mahad. The orientation, frontages and block sizes are reconstructed "
+            "from Arrian's order of battle and the ground, not from surveyed evidence. Arrian credits Darius with 40,000 "
+            "horse and a million foot, Diodorus with 200,000 horse and 800,000 foot, Plutarch with a million men, Curtius "
+            "with 45,000 horse and 200,000 foot; modern estimates range from about 50,000 to 250,000, among them Warry's "
+            "91,000, Engels's and Green's 100,000 at most and Harbottle's 120,000. Casualty figures are uncertain: estimates of "
+            "about 1,100-1,500 Macedonian and 40,000-90,000 Persian casualties are given without a named authority, and "
+            "Arrian has over 300,000 Persians captured. Accounts differ on who raided the Macedonian baggage: Persian and Indian horse from Darius's centre "
+            "in one version, Scythian cavalry in another."
         ),
         "sources": [
             {"title": "Arrian, Anabasis of Alexander 3.7-3.16", "kind": "primary"},
