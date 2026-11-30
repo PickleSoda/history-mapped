@@ -26,9 +26,9 @@
   ],
   "zoom": 4.2
  },
- "intro": "After the Kristallnacht pogrom of November 1938 Britain agreed to admit unaccompanied Jewish children, and over the next nine months nearly\n        10,000 children from Germany, Austria, Czechoslovakia and the Free City of Danzig came by rail across Germany to the\n        Netherlands and by ferry to Harwich. The British government waived visa rules but left funding, homes and organisation to Jewish\n        and Quaker agencies, which guaranteed 50 pounds for every child. Most parents stayed behind, and for many the children were the only\n        survivors of their families. This story follows the main stages, from the first Berlin train to the last ship from IJmuiden.",
+ "intro": "After the Kristallnacht pogrom of November 1938 Britain agreed to admit unaccompanied Jewish children, and over the next nine months nearly\n        10,000 children from Germany, Austria, Czechoslovakia and the Free City of Danzig came to Britain, most of them by rail across\n        Germany to the Netherlands and by ferry, generally to Harwich. The British government waived visa rules but left funding, homes\n        and organisation to voluntary agencies, which had to guarantee 50 pounds for every child. Most parents stayed behind, and for many the children were the only\n        survivors of their families. This story follows the main stages, from the first Berlin train to the last ship from IJmuiden.",
  "outcome": "About 10,000 children reached Britain before the war ended the scheme in September 1939, with one final Dutch sailing in May 1940; many never saw their parents again.",
- "uncertainty": "The rail corridors from Berlin, Vienna and Prague to the Hook of Holland, the ferry track and the gathering area are reconstructed: the sources name the stages, not every station or crossing. Dates for the Orthodox transports and the Prague trains are given only to the year or span the sources allow. Children counts differ by source and by what is counted as a Kindertransport; the story uses 'nearly 10,000' as the article does. Transports to Canada and Australia are left out of the map.",
+ "uncertainty": "The rail corridors from Berlin, Vienna and Prague to the Hook of Holland, the ferry track, the Bodegraven's track to Liverpool and the gathering area are reconstructed. Only the stages, the ports and the border crossings are recorded: trains from the north-east passed Bentheim and trains from the south-east came via Emmerich; the stations between are not. Rabbi Schonfeld's Orthodox transports are not dated more closely than the programme itself. Accounts of the last group from Prague differ: in one it left Prague on 3 September 1939 and was sent back; in another the intended last transport was due to leave on 3 September but did not set off because the war had begun; in a third the last group was scheduled to leave on 1 September, the day Germany invaded Poland, and was unable to depart, and of the 250 children due on that train only two survived the war. The total is given as nearly 10,000 or about 10,000 children, and depends on what is counted as a Kindertransport.",
  "legend": [
   {
    "swatch": "#b45309",
@@ -56,6 +56,16 @@
    "title": "Nicholas Winton — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Nicholas_Winton",
    "kind": "web"
+  },
+  {
+   "title": "Geertruida Wijsmuller-Meijer — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Geertruida_Wijsmuller-Meijer",
+   "kind": "web"
+  },
+  {
+   "title": "Kristallnacht — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kristallnacht",
+   "kind": "web"
   }
  ],
  "sides": [
@@ -64,8 +74,8 @@
    "name": "Rescue effort",
    "color": "#b45309",
    "polity": {
-    "name": "Parliament of the United Kingdom",
-    "wikidata": "Q11010"
+    "name": "United Kingdom",
+    "wikidata": "Q145"
    }
   }
  ],
@@ -229,6 +239,20 @@
    }
   },
   {
+   "id": "liverpool",
+   "kind": "port",
+   "label": "Liverpool",
+   "at": [
+    -2.99168,
+    53.4072
+   ],
+   "active": false,
+   "entity": {
+    "name": "Liverpool",
+    "wikidata": "Q24826"
+   }
+  },
+  {
    "id": "rail-berlin",
    "kind": "route",
    "route_kind": "migration",
@@ -267,36 +291,36 @@
      52.37
     ],
     [
-     9.1909,
-     52.3511
+     9.2147,
+     52.3621
     ],
     [
-     8.6422,
-     52.3296
+     8.6895,
+     52.3518
     ],
     [
-     8.0942,
-     52.3056
+     8.1647,
+     52.3392
     ],
     [
-     7.5467,
-     52.2791
+     7.6401,
+     52.3242
     ],
     [
-     7.0,
-     52.25
+     7.116,
+     52.307
     ],
     [
-     6.5288,
-     52.2128
+     6.6152,
+     52.2559
     ],
     [
-     6.0583,
-     52.1737
+     6.1156,
+     52.2027
     ],
     [
-     5.5887,
-     52.1328
+     5.6172,
+     52.1474
     ],
     [
      5.12,
@@ -409,24 +433,28 @@
      50.94
     ],
     [
-     6.554,
-     51.1069
+     6.7241,
+     51.2378
     ],
     [
-     6.1451,
-     51.2725
+     6.4851,
+     51.5352
     ],
     [
-     5.7333,
-     51.4365
+     6.243,
+     51.832
     ],
     [
-     5.3185,
-     51.5992
+     5.8029,
+     51.8565
     ],
     [
-     4.9007,
-     51.7603
+     5.3624,
+     51.8793
+    ],
+    [
+     4.9214,
+     51.9005
     ],
     [
      4.48,
@@ -515,24 +543,28 @@
      50.94
     ],
     [
-     6.554,
-     51.1069
+     6.7241,
+     51.2378
     ],
     [
-     6.1451,
-     51.2725
+     6.4851,
+     51.5352
     ],
     [
-     5.7333,
-     51.4365
+     6.243,
+     51.832
     ],
     [
-     5.3185,
-     51.5992
+     5.8029,
+     51.8565
     ],
     [
-     4.9007,
-     51.7603
+     5.3624,
+     51.8793
+    ],
+    [
+     4.9214,
+     51.9005
     ],
     [
      4.48,
@@ -667,7 +699,7 @@
    "id": "pogrom",
    "title": "After the Night of Broken Glass",
    "time": "November 1938",
-   "narrative": "On 9 and 10 November 1938 the Kristallnacht pogrom burned synagogues and shops across Germany and annexed Austria, and the Jewish parents who had thought the worst would pass began to look for any way out for their children. Britain had its own immigration rules, and entry for whole families was nearly closed. What was about to be proposed was narrower: take the children alone, and let the parents stay behind. This story follows that rescue from its starting cities to the British coast.",
+   "narrative": "On 9 and 10 November 1938 the Kristallnacht pogrom destroyed synagogues and damaged or destroyed Jewish businesses across Germany, annexed Austria and the Sudetenland, and 30,000 Jewish men were arrested and held in concentration camps. Wilfrid Israel, speaking for the German Jewish community bodies, urged a rescue plan on the British Foreign Office and helped British Quakers visit Jewish communities across Germany to show that parents were prepared to part with their children. What was about to be proposed was narrow: the children would come alone and the parents would stay behind. This story follows that rescue from its starting cities to the British coast.",
    "positions": {
     "berlin-party": {
      "at": [
@@ -812,8 +844,8 @@
    },
    "entities": [
     {
-     "name": "Parliament of the United Kingdom",
-     "wikidata": "Q11010",
+     "name": "United Kingdom",
+     "wikidata": "Q145",
      "role": "waived the visa rules",
      "show": true
     },
@@ -835,7 +867,7 @@
     {
      "name": "Mandatory Palestine",
      "wikidata": "Q193714",
-     "role": "refused a request to take 10,000 children"
+     "role": "the Colonial Office refused to admit 10,000 children here"
     }
    ],
    "features": {
@@ -848,7 +880,7 @@
    "id": "homes",
    "title": "Finding homes",
    "time": "Late November 1938",
-   "narrative": "The agencies formed the Movement for the Care of Children from Germany, later the Refugee Children's Movement. On 25 November Viscount Samuel appealed for foster homes on the BBC Home Service, and about 500 offers came in at once. In Germany and Austria organisers drew up priority lists: teenagers in danger of arrest, children whose parents were in camps, orphans, and children of families too poor to keep them. Each child could carry a small sealed suitcase and ten marks.",
+   "narrative": "The agencies formed the Movement for the Care of Children from Germany, later the Refugee Children's Movement. On 25 November the former Home Secretary Viscount Samuel appealed for foster homes on the BBC Home Service, and soon there were 500 offers. In Germany organisers drew up priority lists of those most in peril: teenagers in concentration camps or in danger of arrest, Polish children threatened with deportation, children in Jewish orphanages, children with a parent in a concentration camp, and children whose parents were too poor to keep them. Each child could take only a small sealed suitcase, no valuables and ten marks or less.",
    "date": {
     "year": 1938,
     "month": 11,
@@ -871,8 +903,8 @@
      "role": "made the radio appeal"
     },
     {
-     "name": "Parliament of the United Kingdom",
-     "wikidata": "Q11010",
+     "name": "United Kingdom",
+     "wikidata": "Q145",
      "role": "host country",
      "show": true
     }
@@ -882,7 +914,7 @@
    "id": "berlin",
    "title": "The first train from Berlin",
    "time": "1 December 1938",
-   "narrative": "The first transport left Berlin on 1 December 1938 and reached Harwich on 2 December with 196 children, most from a Berlin Jewish orphanage burned during the pogrom, the rest from Hamburg. The Nazis had ruled that the evacuations must not clog German ports, so the parties went by rail across Germany to the Netherlands, then by ferry from the Hook of Holland. Parents saw their children off at the station, and few saw them again.",
+   "narrative": "The first transport left Berlin on 1 December 1938 and reached Harwich on 2 December with 196 children, most from a Berlin Jewish orphanage burned by the Nazis on the night of 9 November, the rest from Hamburg. The Nazis had ruled that the evacuations must not block German ports, so most parties went by rail across Germany to the Netherlands, then by ferry from the Hook of Holland. The first party crossed on the steamer Prague and landed at Parkeston Quay.",
    "positions": {
     "berlin-party": {
      "at": [
@@ -905,8 +937,8 @@
        52.37
       ],
       [
-       7.0,
-       52.25
+       7.116,
+       52.307
       ],
       [
        5.12,
@@ -951,7 +983,7 @@
     {
      "name": "Rotterdam",
      "wikidata": "Q34370",
-     "role": "rail stage near the ferry"
+     "role": "city near the Hook of Holland"
     },
     {
      "name": "Harwich",
@@ -996,36 +1028,36 @@
        52.37
       ],
       [
-       9.1909,
-       52.3511
+       9.2147,
+       52.3621
       ],
       [
-       8.6422,
-       52.3296
+       8.6895,
+       52.3518
       ],
       [
-       8.0942,
-       52.3056
+       8.1647,
+       52.3392
       ],
       [
-       7.5467,
-       52.2791
+       7.6401,
+       52.3242
       ],
       [
-       7.0,
-       52.25
+       7.116,
+       52.307
       ],
       [
-       6.5288,
-       52.2128
+       6.6152,
+       52.2559
       ],
       [
-       6.0583,
-       52.1737
+       6.1156,
+       52.2027
       ],
       [
-       5.5887,
-       52.1328
+       5.6172,
+       52.1474
       ],
       [
        5.12,
@@ -1078,12 +1110,12 @@
    "id": "harwich",
    "title": "Harwich and the holiday camps",
    "time": "December 1938",
-   "narrative": "The ferry from the Hook of Holland reached Harwich, and from the port a train took some children to Liverpool Street station in London, where volunteer foster parents waited. Children with no prearranged home went to holiday camps used as reception centres, notably Dovercourt beside Harwich, and Pakefield. It was a winter landing in seaside huts built for summer visitors.",
+   "narrative": "The ferry from the Hook of Holland reached Harwich, and from the port a train took some children to Liverpool Street station in London, where volunteer foster parents waited. Children with no prearranged home went to holiday camps used as reception centres, notably Dovercourt beside Harwich, and Pakefield. It was a winter landing in camps built for summer holidays.",
    "positions": {
     "berlin-party": {
      "at": [
-      -0.0828,
-      51.518
+      1.29,
+      51.945
      ]
     }
    },
@@ -1097,16 +1129,12 @@
        51.977
       ],
       [
+       3.0,
+       52.0
+      ],
+      [
        1.29,
        51.945
-      ],
-      [
-       0.9,
-       51.85
-      ],
-      [
-       -0.0828,
-       51.518
       ]
      ],
      "conjectural": true
@@ -1134,8 +1162,8 @@
      "role": "port of arrival"
     },
     {
-     "name": "Parliament of the United Kingdom",
-     "wikidata": "Q11010",
+     "name": "United Kingdom",
+     "wikidata": "Q145",
      "role": "host country",
      "show": true
     }
@@ -1173,9 +1201,9 @@
   },
   {
    "id": "vienna",
-   "title": "Vienna and Eichmann's 600",
+   "title": "The first train from Vienna",
    "time": "10 December 1938",
-   "narrative": "The first train from Vienna left on 10 December with 600 children. It came out of the work of the Dutch organiser Geertruida Wijsmuller-Meijer, who went to Vienna to bargain directly with Adolf Eichmann. Turned away at first, she persisted, and Eichmann gave her 600 children, apparently hoping to overload her and make a transport at such short notice impossible. She managed it: 500 went on to Harwich and Dovercourt and 100 found refuge in the Netherlands.",
+   "narrative": "The first train from Vienna left on 10 December with 600 children. It came out of the work of the Dutch organiser Geertruida Wijsmuller-Meijer, who went to Vienna to negotiate directly with Adolf Eichmann. Turned away at first, she persisted, and, as she later wrote, Eichmann suddenly \"gave\" her 600 children, intending to overload her and make a transport at such short notice impossible. She managed it: 500 went on to Harwich and the holiday camp at Dovercourt, and 100 found refuge in the Netherlands.",
    "positions": {
     "vienna-party": {
      "at": [
@@ -1208,6 +1236,10 @@
       [
        6.96,
        50.94
+      ],
+      [
+       6.243,
+       51.832
       ],
       [
        4.48,
@@ -1349,24 +1381,28 @@
        50.94
       ],
       [
-       6.554,
-       51.1069
+       6.7241,
+       51.2378
       ],
       [
-       6.1451,
-       51.2725
+       6.4851,
+       51.5352
       ],
       [
-       5.7333,
-       51.4365
+       6.243,
+       51.832
       ],
       [
-       5.3185,
-       51.5992
+       5.8029,
+       51.8565
       ],
       [
-       4.9007,
-       51.7603
+       5.3624,
+       51.8793
+      ],
+      [
+       4.9214,
+       51.9005
       ],
       [
        4.48,
@@ -1407,9 +1443,9 @@
      "role": "compiled the list in Prague"
     },
     {
-     "name": "First Czechoslovak Republic",
-     "wikidata": "Q140359",
-     "role": "home of the children",
+     "name": "Second Czechoslovak Republic",
+     "wikidata": "Q2010024",
+     "role": "where the children had taken refuge",
      "show": true
     },
     {
@@ -1432,10 +1468,15 @@
   {
    "id": "orthodox",
    "title": "Orthodox children and Rabbi Schonfeld",
-   "time": "1939",
-   "narrative": "Rabbi Solomon Schonfeld, working through the Chief Rabbi's Religious Emergency Council, brought 300 Orthodox children to Britain. At first he housed many in his own London home, and in the Blitz he found them places in the countryside, often with non-Jewish families. To keep the dietary laws he told the children to say they were fish-eating vegetarians. A separate channel from the main committees, it reflected how many agencies shared the rescue.",
+   "time": "1938–1939",
+   "narrative": "Rabbi Solomon Schonfeld, working through the Chief Rabbi's Religious Emergency Council, brought 300 Orthodox children to Britain. At first he housed many in his own London home, and in the Blitz he found them places in the countryside, often with non-Jewish families. To keep the dietary laws he told the children to say they were fish-eating vegetarians.",
    "date": {
-    "year": 1939
+    "year": 1938,
+    "month": 12,
+    "end": {
+     "year": 1939,
+     "month": 8
+    }
    },
    "camera": {
     "center": [
@@ -1446,8 +1487,8 @@
    },
    "entities": [
     {
-     "name": "Parliament of the United Kingdom",
-     "wikidata": "Q11010",
+     "name": "United Kingdom",
+     "wikidata": "Q145",
      "role": "host country",
      "show": true
     }
@@ -1457,7 +1498,7 @@
    "id": "prague-trains",
    "title": "The Czech Kindertransport",
    "time": "1939",
-   "narrative": "Through 1939 a total of 669 children left Czechoslovakia for Britain, thanks to Winton in London and to Chadwick, Doreen Warriner, Beatrice Wellington, Waitstill and Martha Sharp, Tessa Rowntree and other Quaker volunteers on the spot. The children travelled while their parents stayed in Czechoslovakia. It was seen as a temporary measure, but the war was coming.",
+   "narrative": "Through 1939 a total of 669 children left Czechoslovakia for Britain, through the work of Chadwick, Doreen Warriner, Beatrice Wellington, the Americans Waitstill and Martha Sharp, Quaker volunteers such as Tessa Rowntree, and others on the spot, while Winton worked in Britain. The children travelled while their parents stayed in Czechoslovakia. It was seen as a temporary measure, but the war was coming.",
    "positions": {
     "prague-party": {
      "at": [
@@ -1486,6 +1527,10 @@
       [
        6.96,
        50.94
+      ],
+      [
+       6.243,
+       51.832
       ],
       [
        4.48,
@@ -1600,24 +1645,28 @@
        50.94
       ],
       [
-       6.554,
-       51.1069
+       6.7241,
+       51.2378
       ],
       [
-       6.1451,
-       51.2725
+       6.4851,
+       51.5352
       ],
       [
-       5.7333,
-       51.4365
+       6.243,
+       51.832
       ],
       [
-       5.3185,
-       51.5992
+       5.8029,
+       51.8565
       ],
       [
-       4.9007,
-       51.7603
+       5.3624,
+       51.8793
+      ],
+      [
+       4.9214,
+       51.9005
       ],
       [
        4.48,
@@ -1633,9 +1682,9 @@
   },
   {
    "id": "last-train",
-   "title": "The train that did not leave",
-   "time": "3 September 1939",
-   "narrative": "The last group of children left Prague on 3 September 1939, the day Britain declared war after Germany's invasion of Poland, and was turned back. The programme's rail and sea corridor through Germany shut at once. Danzig, Germany, Austria and Czechoslovakia had all been sources; the nearly 10,000 children admitted to Britain by that time were the whole of what the scheme would carry from the continent, apart from one last sailing from the Netherlands.",
+   "title": "The last Prague group",
+   "time": "September 1939",
+   "narrative": "The last group of children left Germany on 1 September 1939, the day Germany invaded Poland; two days later Britain and France declared war on Germany. The last group from Prague never reached Britain: accounts differ on whether it left on 3 September and was sent back, or could not leave at all. The outbreak of war closed the borders to Britain and ended the transports. Danzig, Germany, Austria and Czechoslovakia had all been sources, and by then about 10,000 children had reached Britain; one last sailing from the Netherlands was still to come.",
    "date": {
     "year": 1939,
     "month": 9
@@ -1656,7 +1705,7 @@
     {
      "name": "Free City of Danzig",
      "wikidata": "Q216173",
-     "role": "source of some children, ended 1 September 1939",
+     "role": "source of some children, incorporated into Germany 1 September 1939",
      "show": true
     },
     {
@@ -1675,13 +1724,13 @@
   {
    "id": "bodegraven",
    "title": "The last ship from IJmuiden",
-   "time": "14 May 1940",
-   "narrative": "Germany invaded the Netherlands on 10 May 1940. On 14 May the passenger-freighter SS Bodegraven left IJmuiden with 74 children, 66 of them collected by Wijsmuller-Meijer from the orphanage on the Kalverstraat in Amsterdam. She could have sailed with them but stayed. The Dutch surrender was announced that evening, and this was the last ship to leave the country freely. The parents had not been told in advance, and some were upset.",
+   "time": "14 to 19 May 1940",
+   "narrative": "Germany invaded the Netherlands on 10 May 1940. On 14 May the passenger-freighter SS Bodegraven left IJmuiden with 74 children, 66 of them collected by Wijsmuller-Meijer from the orphanage on the Kalverstraat in Amsterdam. She could have sailed with them but stayed. The Dutch surrender was announced on the radio that evening, and this was the last ship to leave the country freely. Because the children were German nationals they were at first not allowed to land in England, and the ship finally moored at Liverpool on 19 May. The parents had not been told in advance, and according to unnamed accounts some were at first very upset.",
    "positions": {
     "ss-bodegraven": {
      "at": [
-      1.29,
-      51.945
+      -2.99168,
+      53.4072
      ]
     }
    },
@@ -1699,12 +1748,64 @@
        52.3
       ],
       [
-       2.3,
-       52.1
+       2.5,
+       51.6
       ],
       [
-       1.29,
-       51.945
+       1.55,
+       51.05
+      ],
+      [
+       0.5,
+       50.6
+      ],
+      [
+       -1.5,
+       50.3
+      ],
+      [
+       -3.5,
+       50.0
+      ],
+      [
+       -5.5,
+       49.8
+      ],
+      [
+       -6.0,
+       49.95
+      ],
+      [
+       -6.0,
+       51.0
+      ],
+      [
+       -5.6,
+       52.0
+      ],
+      [
+       -5.0,
+       53.0
+      ],
+      [
+       -4.8,
+       53.5
+      ],
+      [
+       -3.8,
+       53.5
+      ],
+      [
+       -3.2,
+       53.48
+      ],
+      [
+       -3.03,
+       53.45
+      ],
+      [
+       -2.99168,
+       53.4072
       ]
      ],
      "conjectural": true
@@ -1716,10 +1817,10 @@
    },
    "camera": {
     "center": [
-     3.0,
-     52.2
+     0.5,
+     52.0
     ],
-    "zoom": 6.0
+    "zoom": 5.0
    },
    "entities": [
     {
@@ -1737,6 +1838,11 @@
      "name": "Gertruida Wijsmuller-Meier",
      "wikidata": "Q129771",
      "role": "organiser who stayed behind"
+    },
+    {
+     "name": "Liverpool",
+     "wikidata": "Q24826",
+     "role": "where the ship finally moored"
     }
    ],
    "features": {
@@ -1745,6 +1851,9 @@
     },
     "ferry": {
      "active": false
+    },
+    "liverpool": {
+     "active": true
     }
    }
   },
@@ -1752,7 +1861,7 @@
    "id": "internment",
    "title": "Internment and service",
    "time": "June to July 1940",
-   "narrative": "In June 1940 Churchill ordered the internment of male refugees from enemy countries aged 16 to 70, and about 1,000 earlier Kinder, now young men, were interned, many on the Isle of Man. Some 400 were sent overseas to Canada and Australia; that shipping lies outside this map. The liner Arandora Star was sunk by a U-boat on 2 July 1940 with 805 dead, among them former Kinder. Those who reached 18 could do war work or join the Pioneer Corps, and about 1,000 went on to serve in the forces.",
+   "narrative": "In June 1940 Churchill ordered the internment of male refugees from enemy countries aged 16 to 70, and about 1,000 earlier Kinder, now young men, were interned, many on the Isle of Man. Some 400 were sent overseas to Canada and Australia. Many of the refugees and internees aboard the liner Arandora Star, sunk by the German submarine U-47 on 2 July 1940 with the loss of 805 lives, were former Kinder. Those who reached 18 could do war work or join the Pioneer Corps, and about 1,000 went on to serve in the British forces.",
    "date": {
     "year": 1940,
     "month": 6,
@@ -1770,8 +1879,8 @@
    },
    "entities": [
     {
-     "name": "Parliament of the United Kingdom",
-     "wikidata": "Q11010",
+     "name": "United Kingdom",
+     "wikidata": "Q145",
      "role": "interning state",
      "show": true
     },

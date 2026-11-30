@@ -29,14 +29,15 @@ IZMIR = (27.138, 38.413)
 CONSTANTINOPLE = (28.976, 41.012)
 
 R_PORT = [TOLEDO, (-5.6, 39.4), ELVAS]
-R_PORT2 = [ELVAS, (-8.2, 38.8), LISBON]
+R_PORT2 = [ELVAS, (-8.2, 38.95), (-9.0, 38.95), LISBON]
 R_MAGH_SEA = [CADIZ, (-6.3, 35.9), ASILAH]
 R_MAGH_LAND = [ASILAH, (-5.6, 34.8), FEZ]
 R_ORAN = [VALENCIA, (0.8, 38.6), (0.2, 37.0), ORAN]
 R_ITALY = [BARCELONA, (3.6, 40.6), (6.5, 39.8), (9.2, 38.4), (12.0, 39.2), (13.8, 40.5), NAPLES]
 R_ROME = [NAPLES, (13.3, 41.3), ROME]
-R_OTT = [BARCELONA, (3.6, 40.6), (6.5, 39.8), (9.2, 38.4), (12.0, 36.8), (14.5, 35.3), (18.0, 36.3),
-         (22.5, 36.0), (24.0, 37.5), (24.8, 39.3), (23.8, 39.9), (23.0, 40.3), SALONICA]
+R_OTT = [BARCELONA, (3.6, 40.6), (6.5, 39.8), (9.2, 38.4), (12.3, 37.0), (14.5, 35.3), (18.0, 36.3),
+         (22.5, 35.9), (23.3, 35.95), (23.75, 36.9), (24.05, 37.45), (24.3, 37.85), (24.7, 38.1),
+         (24.6, 38.6), (24.15, 38.95), (24.45, 39.45), (23.3, 39.75), (22.75, 40.4), (22.8, 40.55), SALONICA]
 R_BACK = [FEZ, (-5.6, 34.8), ASILAH, (-6.3, 35.9), CADIZ]
 
 CASTILE = ("Crown of Castile", "Q217196")
@@ -49,7 +50,7 @@ def build() -> dict:
     st = Story()
     mon = [ent(*CASTILE, role="issued the decree", show=True), ent(*ARAGON, role="issued the decree", show=True)]
 
-    st.step("granada", "Granada falls", "January 1492", """The decree has a long fuse. Ferdinand and Isabella asked Rome in 1478 for an Inquisition to test whether Jewish converts were sincere, and in 1487 Ferdinand pushed for tribunals in Castile. Jews and conversos helped finance the last war on the emirate of Granada, which made them more resented and, once the war was won, less useful to the crown. The city fell in the first days of 1492, ending Muslim rule on the peninsula and leaving the monarchs free to deal with the remaining Jewish communities.""",
+    st.step("granada", "Granada falls", "January 1492", """The decree has a long fuse. Ferdinand and Isabella asked Rome in 1478 for an Inquisition to test whether Jewish converts were sincere; they named the first inquisitors on 27 September 1480, and the first auto de fé was held in Seville in February 1481. Jews and conversos helped raise money and weapons for the last war on the emirate of Granada, and the Jewish population emerged from it more hated by the populace and less useful to the crown. On 2 January 1492 the emir surrendered the city and the Alhambra, ending Muslim rule on the peninsula, and the monarchs quickly moved to expel the Jews.""",
             date=when(1492, 1), camera={"center": [-4.5, 38.5], "zoom": 5.0},
             entities=mon + [ent("Isabella I of Castile", "Q45859", role="queen of Castile"),
                             ent("Ferdinand II of Aragon", "Q12860", role="king of Aragon"),
@@ -58,7 +59,7 @@ def build() -> dict:
     st.state("toledo", active=True)
     st.note(GRANADA, "Granada taken, January 1492", "event")
 
-    st.step("decree", "The edict of 31 March", "31 March 1492", """Issued from the Alhambra, the edict ordered every unconverted Jew out of the Crowns of Castile and Aragon and their possessions by 31 July. Its stated aim was to cut contact between Jews and the huge converso population so that converts could not drift back. Earlier expulsions in Europe, from England in 1290 and from France, had mostly been about money and were often reversed; this one was the largest and, officially, the longest lasting in western Europe.""",
+    st.step("decree", "The edict of 31 March", "31 March 1492", """Issued from the Alhambra, the edict ordered every unconverted Jew out of the Crowns of Castile and Aragon and their possessions by 31 July. Its primary purpose was to curb the influence of the remaining Jews on the large converso population, so that converts would be less able to practise their former faith in secret. Earlier expulsions in Europe, from England in 1290 and from France, had mostly been about money and were often reversed; this one was the largest and, officially, the longest lasting in western Europe.""",
             date=when(1492, 3), camera={"center": [-3.0, 39.5], "zoom": 5.0},
             entities=mon + [ent("Sephardic Jews", "Q102251", role="ordered to leave or convert")])
     st.state("zaragoza", active=True)
@@ -66,13 +67,13 @@ def build() -> dict:
     st.state("valencia", active=True)
     st.state("barcelona", active=True)
 
-    st.step("choice", "Convert or leave", "April-July 1492", """The edict forced a choice. Over 200,000 people of Jewish origin out of an estimated 300,000 had already become Christians, through the 1391 pogroms, later pressure and now the deadline itself. Between 40,000 and 100,000 stayed Jewish and faced exile, and the true figure is probably nearer the lower end. Those who converted came under Inquisition suspicion and, later, blood-purity statutes, which barred their descendants from posts and from emigrating to the Americas.""",
+    st.step("choice", "Convert or leave", "April-July 1492", """The edict forced a choice. Of an estimated 300,000 people of Jewish origin, about 200,000 by Joseph Pérez's count had already become Christians in the persecutions since the 1391 pogroms, and more now converted rather than face expulsion. Those who stayed Jewish were expelled; how many they were is disputed, and scholars' estimates differ widely. Converts came under Inquisition suspicion, and blood-purity statutes, first passed in the mid-15th century, discriminated against their descendants, barring them from certain positions and from emigrating to the Americas.""",
             date=when(1492, 4, end=(1492, 7)), camera={"center": [-3.5, 39.0], "zoom": 5.2},
             entities=mon + [ent("Spanish Inquisition", "Q184725", role="watched the converts"),
                             ent("Sephardic Jews", "Q102251", role="deciding to stay as converts or leave")])
     st.put("exilesport", start=list(TOLEDO), at=list(TOLEDO))
 
-    st.step("portugal", "Overland to Portugal", "Spring-summer 1492", """Most of those who left went to Portugal, crossing the frontier on foot and by cart. About 600 families bought the right to stay on, at a heavy price, and the rest were allowed only a short stay. Portugal had roughly a tenth of its population in Jewish households and its king relied on them economically. The route drawn here is a reconstruction through frontier towns; the sources name the country, not the roads.""",
+    st.step("portugal", "To Portugal", "Spring-summer 1492", """Most of those who left went to Portugal, where they gained only a few years of respite from persecution. About 600 Jewish families were allowed to stay on after paying an exorbitant bribe.""",
             date=when(1492, 4, end=(1492, 8)), camera={"center": [-6.5, 39.0], "zoom": 5.6},
             entities=[ent(*PORTUGAL, role="main refuge", show=True), ent(*CASTILE, role="country of departure", show=True)])
     st.state("routeport", active=True, line=chain(R_PORT, R_PORT2))
@@ -82,7 +83,7 @@ def build() -> dict:
     st.put("exilesport", at=list(LISBON), move="migrate", via=R_PORT[1:] + R_PORT2[1:-1])
     conj(st)
 
-    st.step("maghreb", "By sea to the Maghreb", "Summer 1492", """Others took ship from Andalusian and Valencian ports for North Africa. The exiles who stayed there merged with the older Arabic- and Berber-speaking Jewish communities and became the ancestors of the Moroccan, Algerian, Tunisian and Libyan Jewish populations. The welcome was uneven: the region was in famine and several Moroccan cities refused entry. Here the sea legs run from Cadiz to the Atlantic coast near Asilah and on to Fez, and from Valencia to Oran; the sources do not name these ports.""",
+    st.step("maghreb", "By sea to the Maghreb", "Summer 1492", """Others crossed to North Africa and dispersed through the Maghreb, where earlier Sephardic immigrants had already reinvigorated the Jewish communities. The welcome was uneven: Morocco was suffering severe famine, and a number of its cities refused to let the exiles in. Those who stayed often intermingled with the existing Arabic- and Berber-speaking Jewish communities and became the ancestors of the Moroccan, Algerian, Tunisian and Libyan Jewish communities.""",
             date=when(1492, 5, end=(1492, 9)), camera={"center": [-3.0, 36.5], "zoom": 5.4},
             entities=[ent("Sephardic Jews", "Q102251", role="exiles crossing to the Maghreb")])
     st.state("routemagh", active=True, line=chain(R_MAGH_SEA, R_MAGH_LAND))
@@ -95,7 +96,7 @@ def build() -> dict:
     st.put("exilesoran", start=list(VALENCIA), at=list(ORAN), move="sail", via=R_ORAN[1:-1])
     conj(st)
 
-    st.step("italy", "To Naples, Rome and Ferrara", "1492", """About 9,000 Jews reached Italy in 1492, mainly the kingdom of Naples, the duchy of Ferrara and the Papal States. Pope Alexander VI let the refugees settle in Rome even though the city's own Jewish community objected and Ferdinand urged him to expel them as well. The map draws a sea route from Barcelona to Naples and a road on to Rome; the real crossings used many ports and are not recorded in the sources I used.""",
+    st.step("italy", "To Naples, Rome and Ferrara", "1492", """About 9,000 Jews reached Italy in 1492, mainly the kingdom of Naples, the duchy of Ferrara and the Papal States. Pope Alexander VI let the refugees settle in Rome even though the city's own Jewish community objected and Ferdinand urged him to expel them as well.""",
             date=when(1492, 6, end=(1492, 12)), camera={"center": [10.0, 40.5], "zoom": 4.6},
             entities=[ent("Sephardic Jews", "Q102251", role="refugees to Italy")])
     st.hide("exilesport")
@@ -107,7 +108,7 @@ def build() -> dict:
     st.put("exilesitaly", start=list(BARCELONA), at=list(ROME), move="sail", via=R_ITALY[1:] + R_ROME[1:-1])
     conj(st)
 
-    st.step("ottoman", "Refuge under the sultan", "1492", """Sultan Bayezid II took the exiles in. One account says he sent the Ottoman navy to carry them, chiefly to Salonica and Izmir, and many settled elsewhere in the Balkans, in what are now Bulgaria, Serbia and Bosnia. A saying credited to him mocks Ferdinand and Isabella as fools for enriching an enemy; it is reported as alleged. The Aegean path is a reconstruction. Salonica later became a major Sephardic centre.""",
+    st.step("ottoman", "Refuge under the sultan", "1492", """Many exiles found refuge in the Ottoman Empire. Sultan Bayezid II sent the Ottoman navy under admiral Kemal Reis to bring them safely to Ottoman lands, mainly to Salonica and Izmir, and ordered the governors of his European provinces to give them a friendly reception. Many settled elsewhere in the Balkans, in what are now Bulgaria, Serbia and Bosnia. He is said to have mocked those who called Ferdinand wise, since Ferdinand had impoverished his own country and enriched the sultan's. Within a few generations these communities became the heart of the Sephardic world; census figures show that Salonica had over 16,500 Jews by 1519, and the Jewish population of Constantinople grew fivefold to about 40,000 between 1477 and 1535.""",
             date=when(1492, 7, end=(1492, 12)), camera={"center": [18.0, 38.5], "zoom": 4.0},
             entities=[ent(*OTTOMAN, role="gave refuge", show=True), ent("Bayezid II", "Q165983", role="sultan")])
     st.hide("exilesport")
@@ -119,7 +120,7 @@ def build() -> dict:
     st.put("exilesott", start=list(BARCELONA), at=list(SALONICA), move="sail", via=R_OTT[1:-1])
     conj(st)
 
-    st.step("returns", "Hardship and return", "August 1492-1499", """Refuge was not always safe. Morocco's famine left many refugees starving and open to slave dealers, though the local ruler later cancelled many of the sales. A good number went back to Spain and took baptism. The Ordinance of 10 November 1492 set out how returnees' baptisms had to be witnessed and let them recover their property at the price they had sold it for. Returnees are recorded as late as 1499. Estimates of those expelled range widely, probably under 100,000 and possibly as low as 40,000.""",
+    st.step("returns", "Hardship and return", "August 1492-1499", """Refuge was not always safe. Morocco's famine left many refugees starving and open to slave dealers, though the regional ruler cancelled many of the sales within a few years. A good number went back to Spain and took baptism, driven by the hostile reception in their places of refuge, notably Fez. The Ordinance of 10 November 1492 set out how returnees' baptisms had to be witnessed and let them recover their property at the price they had sold it for. Returnees are recorded as late as 1499; estimates that put the expelled below 100,000 leave them out.""",
             date=when(1492, 8, end=(1499, 12)), camera={"center": [-5.5, 36.0], "zoom": 5.6},
             entities=mon + [ent("Sephardic Jews", "Q102251", role="some returning and converting")])
     st.hide("exilesitaly")
@@ -129,9 +130,9 @@ def build() -> dict:
     st.put("returnees", start=list(FEZ), at=list(CADIZ), move="migrate", via=R_BACK[1:-1])
     conj(st)
 
-    st.step("portugal1496", "Portugal closes its door", "1496-1497", """Portugal's welcome ended within a few years. Manuel I had eased conditions for Jews at the start of his reign, but in 1496, while seeking to marry a daughter of Ferdinand and Isabella, he decreed that Jews who refused baptism must leave. Before the deadline he converted them all by royal decree, and Jews who tried to depart were seized and baptised, in some cases after being parted from their children. Portugal's Jews, and the 1492 arrivals, became New Christians. When emigration was later allowed, many went to Italy and the Low Countries.""",
+    st.step("portugal1496", "Portugal closes its door", "1496-1497", """Portugal's welcome ended within a few years. Manuel I had eased conditions for Jews at the start of his reign, but he was caught between his economic reliance on them, perhaps then some 10% of Portugal's population, and his wish for an alliance with Spain. In 1496, while seeking to marry a daughter of Ferdinand and Isabella, he gave way to their pressure and decreed that Jews who refused baptism must leave. Before the deadline, in 1497, he converted them all by royal decree instead, and Jews who tried to depart were seized and forcibly baptised after being separated from their children. Portugal's Jews, and the 1492 arrivals, became New Christians. It was years before they were allowed to emigrate; when the ban was lifted, many went to the Low Countries and Italy.""",
             date=when(1496, 1, end=(1497, 12)), camera={"center": [-7.0, 38.8], "zoom": 5.8},
-            entities=[ent(*PORTUGAL, role="expelled then forcibly baptised its Jews", show=True),
+            entities=[ent(*PORTUGAL, role="ordered its Jews out, then forcibly baptised them", show=True),
                       ent("Manuel I of Portugal", "Q191231", role="king of Portugal")])
     st.hide("exilesmagh")
     st.hide("exilesitaly")
@@ -149,8 +150,8 @@ def build() -> dict:
     st.hide("exilesott")
     st.hide("returnees")
 
-    st.step("commemoration", "Five hundred years on", "1992", """In 1992, at a ceremony for the 500th anniversary of the edict, King Juan Carlos prayed in the Beth Yaacov synagogue alongside Israeli president Chaim Herzog. He said that Sefarad was no longer a nostalgic memory. The question of how many were expelled, how many converted and how many died on the road is still debated, and Sephardic communities from Salonica to Fez remember the exile in their traditions to this day.""",
-            date=when(1992, 3), camera={"center": [-3.7, 40.0], "zoom": 5.0},
+    st.step("commemoration", "Five hundred years on", "1992", """In 1992, at a ceremony for the 500th anniversary of the edict, King Juan Carlos prayed in the Beth Yaacov synagogue alongside Israeli president Chaim Herzog and members of the Jewish community. He said that Sefarad, the Hebrew name for Spain, was no longer a nostalgic memory but a place where Hispano-Jews are at home. Scholars still give widely differing numbers for those expelled.""",
+            date=when(1992), camera={"center": [-3.7, 40.0], "zoom": 5.0},
             entities=[ent("Sephardic Jews", "Q102251", role="descendants honoured by Spain")])
 
     features = [
@@ -187,14 +188,18 @@ def build() -> dict:
         title="The Alhambra Decree and the exile of Spain's Jews", date_label="1492-1992", year=1492,
         period={"start": {"year": 1492, "month": 1}, "end": {"year": 1992, "month": 12}},
         camera={"center": [5.0, 38.5], "zoom": 3.6},
-        intro="""On 31 March 1492 Ferdinand and Isabella, from the Alhambra in newly conquered Granada, ordered every Jew who had not been baptised to leave the crowns of Castile and Aragon by the end of July. The edict capped a century of pogroms, forced conversions and Inquisition suspicion. Most of Spain's roughly 300,000 people of Jewish origin were by then at least nominally Christian, and between 40,000 and 100,000 chose exile. They dispersed to Portugal, North Africa, Italy and the Ottoman Empire, met famine, slavers and a short-lived Portuguese welcome, and some came home as converts. The story follows the exile routes and then the edict's revocation in 1968 and the ceremony of 1992.""",
-        outcome="Spain's Jewish communities were uprooted and spread across the Mediterranean; the edict was formally revoked in 1968.",
-        uncertainty="All exile routes and the four refuge areas (Portugal, Maghreb, Italy, Ottoman lands) are reconstructions; the sources name destinations, not ports or roads. Counts of the expelled vary widely, from about 40,000 to 100,000, and the groups on the map are symbolic. The Ottoman navy's rescue is reported as one account. No trans-Pacific or American leg is drawn. The sources give no date for the Italian and Ottoman arrivals beyond 1492.",
+        intro="""On 31 March 1492 Ferdinand and Isabella, from the Alhambra in newly conquered Granada, ordered every Jew who had not been baptised to leave the crowns of Castile and Aragon by 31 July. The edict capped a century of pogroms, forced conversions and Inquisition suspicion. Most of Spain's estimated 300,000 people of Jewish origin had already converted, and more converted to stay; those who remained Jewish were expelled, in numbers scholars still dispute. They dispersed to Portugal, North Africa, Italy and the Ottoman Empire, met famine, slavers and a short-lived Portuguese welcome, and some came home as converts. The story follows the exile routes and then the edict's revocation in 1968 and the ceremony of 1992.""",
+        outcome="Spain's remaining Jewish communities were expelled and scattered to Portugal, North Africa, Italy and the Ottoman Empire; the edict was formally revoked in 1968.",
+        uncertainty="Scholars give widely differing numbers for the expelled. One reckoning puts those who stayed Jewish and were expelled at between 40,000 and 100,000, likely below 100,000 and possibly as low as 40,000, not counting the significant number who later returned to Spain; wider estimates run from a few tens of thousands to about 200,000. Joseph Pérez counts 200,000 converts before the decree; with those who converted to avoid expulsion, over 200,000 of an estimated 300,000 people of Jewish origin became Christians. Accounts date the Inquisition's tribunals in Castile differently: a first tribunal set up in Seville in 1480, permanent tribunals at Seville and Córdoba from 1482, or Ferdinand promoting the tribunals in Castile in 1487. The exile routes, the ports on them (Cadiz, Asilah, Valencia, Oran, Barcelona), the road from Toledo by Elvas to Lisbon and the extent of the four refuge areas are reconstructed from the destinations alone; the Italian and Ottoman arrivals are dated only to 1492, and the exile groups and their paths are symbolic. The figures of some 9,000 exiles reaching Italy and about 600 families allowed to stay in Portugal are unattributed estimates. Later emigration to the Americas is left out.",
         legend=[{"swatch": "#7c3aed", "label": "Exile route (reconstructed)", "style": "line"},
                 {"swatch": "#f59e0b", "label": "Refuge area (conjectural)", "style": "fill"}],
         sources=[{"title": "Alhambra Decree - Wikipedia", "url": "https://en.wikipedia.org/wiki/Alhambra_Decree", "kind": "web"},
-                 {"title": "Manuel I of Portugal - Wikipedia", "url": "https://en.wikipedia.org/wiki/Manuel_I_of_Portugal", "kind": "web"}],
-        sides=[{"id": "jews", "name": "Sephardic Jews", "color": "#7c3aed", "polity": {"name": "Jews", "wikidata": "Q7325"}},
+                 {"title": "Manuel I of Portugal - Wikipedia", "url": "https://en.wikipedia.org/wiki/Manuel_I_of_Portugal", "kind": "web"},
+                 {"title": "Sephardic Jews - Wikipedia", "url": "https://en.wikipedia.org/wiki/Sephardic_Jews", "kind": "web"},
+                 {"title": "Bayezid II - Wikipedia", "url": "https://en.wikipedia.org/wiki/Bayezid_II", "kind": "web"},
+                 {"title": "Granada War - Wikipedia", "url": "https://en.wikipedia.org/wiki/Granada_War", "kind": "web"},
+                 {"title": "Spanish Inquisition - Wikipedia", "url": "https://en.wikipedia.org/wiki/Spanish_Inquisition", "kind": "web"}],
+        sides=[{"id": "jews", "name": "Sephardic Jews", "color": "#7c3aed", "polity": {"name": "Sephardi Jews", "wikidata": "Q102251"}},
                {"id": "crowns", "name": "Catholic Monarchs", "color": "#b91c1c", "polity": {"name": CASTILE[0], "wikidata": CASTILE[1]}}],
         units=[{"id": "exilesport", "side": "jews", "kind": "group", "label": "Exiles to Portugal"},
                {"id": "exilesmagh", "side": "jews", "kind": "group", "label": "Exiles to Fez"},

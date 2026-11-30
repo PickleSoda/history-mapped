@@ -26,9 +26,9 @@
   ],
   "zoom": 3.4
  },
- "intro": "Between 1755 and 1764 Britain forcibly removed most of the French-speaking Acadians of the Maritime region, in the North American theatre of the Seven Years' War. Of an estimated 14,100 Acadians, about 11,500 were deported and roughly 5,000 died of disease, starvation or shipwreck. The first wave in 1755 scattered families along the seaboard of the Thirteen Colonies, and after the fall of Louisbourg in 1758 a second wave shipped them to France and Britain. Others fled to refuge camps or slipped away, and the 1764 census still counted 2,600 in Nova Scotia. This story follows the roundups, the sea lanes, the fugitives and the last returns.",
- "outcome": "About 11,500 of some 14,100 Acadians were deported and some 5,000 of them died; in July 1764 return to British lands became legally possible, but the land was gone.",
- "uncertainty": "All sea lanes and overland tracks are conjectural reconstructions between named places, as are the hulls for settled land, cleared districts, refuge camps and the Poitou settlement. The sources give approximate figures, and the use of the word genocide is debated by scholars. Settlement points are modern town centres, not exact parish sites. The Georgia and Carolina return attempt is undated in the article, so it is placed loosely in the 1760s. The wreck of Violet and Duke William is shown mid-Atlantic only as an indicative mark. Louisiana is mentioned only in the closing narrative, because the sources date the Louisiana migration later.",
+ "intro": "Between 1755 and 1764 Britain forcibly removed most of the French-speaking Acadians of the Maritime region, in the North American theatre of the Seven Years' War. Of an estimated 14,100 Acadians, about 11,500 were deported and roughly 5,000 died of disease, starvation or shipwreck. The first wave, from 1755, scattered them among the Thirteen Colonies, and after the fall of Louisbourg in 1758 a second wave shipped them to France and Britain. Others fled to refuge camps or slipped away, and a 1764 census still counted 2,600 in Nova Scotia. This story follows the roundups, the sea lanes, the fugitives and the last returns.",
+ "outcome": "Of an estimated 14,100 Acadians, about 11,500 were deported and some 5,000 of them died; from July 1764 they could legally return to British territory, but their land had been forfeited.",
+ "uncertainty": "Routes, tracks and areas are conjectural; settlements are at modern town centres. The totals (14,100 Acadians, 11,500 deported, 5,000 dead) have no named authority; the earlier population is also put at 14,000. The deportations began on 10 or 11 August 1755. Violet (about 280 aboard), Duke William (over 360) and Ruby sank with almost 1,000 dead; another account has 756 dead on the first two, 103 on Ruby and about 1,500 Île Saint-Jean deportees dead en route, with both sinkings off Land's End or mid-Atlantic; the wreck mark is indicative. Monckton's Saint John force is given as 1,150 and as 2,000 and Hazen's party as about fifteen and as 22; the valley is said to have been cleared in 1758, though Acadians remained in 1761. The Petit-Rochelle camp is called Boishébert's and, in 1758, Jean-François Bourdon de Dombourg's; its capture is dated to 1760 and to late 1761. The undated Georgia and Carolina return is placed in 1756–1757, when John Reynolds, who issued Georgia's passports, was governor. The expulsion is largely regarded as a crime against humanity. John Mack Faragher likens it to ethnic cleansing, with religious as well as military motives; John Grenier says he overstates religion; A. J. B. Johnston and Naomi Griffiths compare it to other deportations of the period, not ethnic cleansing. Maurice Basque rejects the term genocide, and John G. Reid doubts that 20th-century terms fit. Basque also argues Evangeline leads accounts to stress neutral Acadians over resisters.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -50,6 +50,21 @@
   {
    "title": "Expulsion of the Acadians — Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Expulsion_of_the_Acadians",
+   "kind": "web"
+  },
+  {
+   "title": "Bay of Fundy campaign — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bay_of_Fundy_campaign",
+   "kind": "web"
+  },
+  {
+   "title": "Ile Saint-Jean campaign — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ile_Saint-Jean_campaign",
+   "kind": "web"
+  },
+  {
+   "title": "John Reynolds (Royal Navy officer) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Reynolds_(Royal_Navy_officer)",
    "kind": "web"
   }
  ],
@@ -110,7 +125,13 @@
    "id": "refugees",
    "side": "acad",
    "kind": "group",
-   "label": "Refugees with Boishébert"
+   "label": "Acadian refugees"
+  },
+  {
+   "id": "fugitives",
+   "side": "acad",
+   "kind": "group",
+   "label": "Escapees from Annapolis Royal"
   },
   {
    "id": "returnees",
@@ -337,19 +358,6 @@
    }
   },
   {
-   "id": "falmouth",
-   "kind": "port",
-   "label": "Falmouth",
-   "at": [
-    -5.069,
-    50.155
-   ],
-   "active": false,
-   "entity": {
-    "name": "Falmouth"
-   }
-  },
-  {
    "id": "wreck",
    "kind": "site",
    "label": "Ships lost at sea, 1758",
@@ -373,20 +381,32 @@
      45.105
     ],
     [
-     -64.5,
-     45.34
+     -64.2,
+     45.22
+    ],
+    [
+     -64.3,
+     45.31
+    ],
+    [
+     -64.44,
+     45.355
+    ],
+    [
+     -64.7,
+     45.25
     ],
     [
      -65.6,
      44.95
     ],
     [
-     -66.0024,
-     44.6007
+     -66.5,
+     44.4
     ],
     [
-     -66.4,
-     44.25
+     -66.5504,
+     43.9
     ],
     [
      -66.6,
@@ -415,20 +435,32 @@
      45.105
     ],
     [
-     -64.5,
-     45.34
+     -64.2,
+     45.22
+    ],
+    [
+     -64.3,
+     45.31
+    ],
+    [
+     -64.44,
+     45.355
+    ],
+    [
+     -64.7,
+     45.25
     ],
     [
      -65.6,
      44.95
     ],
     [
-     -66.0024,
-     44.6007
+     -66.5,
+     44.4
     ],
     [
-     -66.4,
-     44.25
+     -66.5504,
+     43.9
     ],
     [
      -66.6,
@@ -465,24 +497,44 @@
    "label": "To the southern colonies",
    "line": [
     [
-     -64.306,
-     45.105
+     -64.2916,
+     45.8646
     ],
     [
-     -64.5,
-     45.34
+     -64.34,
+     45.835
+    ],
+    [
+     -64.4,
+     45.79
+    ],
+    [
+     -64.48,
+     45.72
+    ],
+    [
+     -64.67,
+     45.62
+    ],
+    [
+     -64.9,
+     45.52
+    ],
+    [
+     -65.05,
+     45.32
     ],
     [
      -65.6,
      44.95
     ],
     [
-     -66.0024,
-     44.6007
+     -66.5,
+     44.4
     ],
     [
-     -66.4,
-     44.25
+     -66.5504,
+     43.9
     ],
     [
      -66.6,
@@ -497,75 +549,91 @@
      42.8
     ],
     [
-     -69.0152,
-     42.4047
+     -68.5423,
+     42.2691
     ],
     [
-     -70.0175,
-     42.0005
+     -69.0756,
+     41.7358
     ],
     [
-     -71.0071,
-     41.5877
+     -69.6,
+     41.2
     ],
     [
-     -71.984,
-     41.1665
+     -70.3016,
+     41.0521
     ],
     [
-     -72.9482,
-     40.7372
+     -71.0,
+     40.9
     ],
     [
-     -73.9,
-     40.3
+     -72.0037,
+     40.6543
     ],
     [
-     -74.4054,
-     39.5511
+     -73.0,
+     40.4
+    ],
+    [
+     -73.8,
+     40.1
+    ],
+    [
+     -74.2,
+     39.3
+    ],
+    [
+     -74.7,
+     38.75
     ],
     [
      -74.9,
-     38.8
+     38.0
     ],
     [
-     -75.4,
-     38.4
+     -75.2526,
+     37.4505
     ],
     [
-     -75.4258,
-     37.6
+     -75.6,
+     36.9
     ],
     [
-     -75.451,
-     36.8
+     -75.4486,
+     36.1501
     ],
     [
-     -75.4758,
-     36.0
+     -75.3,
+     35.4
     ],
     [
-     -75.5,
-     35.2
+     -75.35,
+     35.05
     ],
     [
-     -76.2173,
-     34.688
+     -75.8269,
+     34.7259
     ],
     [
-     -76.9257,
-     34.1719
+     -76.3,
+     34.4
     ],
     [
-     -77.6255,
-     33.6518
+     -77.0535,
+     34.0023
     ],
     [
-     -78.3169,
-     33.1278
+     -77.8,
+     33.6
     ],
     [
-     -79.0,
+     -78.5543,
+     33.1022
+    ],
+    [
+     -79.3,
      32.6
     ],
     [
@@ -587,24 +655,52 @@
      46.195
     ],
     [
-     -62.2,
+     -63.15,
+     46.1
+    ],
+    [
+     -63.1,
+     45.98
+    ],
+    [
+     -62.7,
      45.85
     ],
     [
-     -61.596,
-     45.4766
+     -61.95,
+     46.0
     ],
     [
-     -61.0,
-     45.1
+     -61.55,
+     45.8
     ],
     [
-     -60.0,
-     45.2
+     -61.42,
+     45.66
     ],
     [
-     -59.254,
-     45.5025
+     -61.36,
+     45.58
+    ],
+    [
+     -61.27,
+     45.5
+    ],
+    [
+     -61.05,
+     45.45
+    ],
+    [
+     -60.8,
+     45.38
+    ],
+    [
+     -60.4,
+     45.3
+    ],
+    [
+     -59.4542,
+     45.5539
     ],
     [
      -58.5,
@@ -799,228 +895,6 @@
    "conjectural": true
   },
   {
-   "id": "route-nantes",
-   "kind": "route",
-   "route_kind": "migration",
-   "label": "To Nantes, 1758",
-   "line": [
-    [
-     -63.135,
-     46.195
-    ],
-    [
-     -62.2,
-     45.85
-    ],
-    [
-     -61.596,
-     45.4766
-    ],
-    [
-     -61.0,
-     45.1
-    ],
-    [
-     -60.0,
-     45.2
-    ],
-    [
-     -59.254,
-     45.5025
-    ],
-    [
-     -58.5,
-     45.8
-    ],
-    [
-     -57.3003,
-     45.9384
-    ],
-    [
-     -56.0949,
-     46.0641
-    ],
-    [
-     -54.8842,
-     46.1771
-    ],
-    [
-     -53.6688,
-     46.2773
-    ],
-    [
-     -52.4493,
-     46.3646
-    ],
-    [
-     -51.2262,
-     46.4388
-    ],
-    [
-     -50.0,
-     46.5
-    ],
-    [
-     -48.7828,
-     46.6635
-    ],
-    [
-     -47.5585,
-     46.814
-    ],
-    [
-     -46.3277,
-     46.9514
-    ],
-    [
-     -45.0908,
-     47.0755
-    ],
-    [
-     -43.8484,
-     47.1862
-    ],
-    [
-     -42.6012,
-     47.2835
-    ],
-    [
-     -41.3497,
-     47.3672
-    ],
-    [
-     -40.0945,
-     47.4372
-    ],
-    [
-     -38.8364,
-     47.4935
-    ],
-    [
-     -37.5758,
-     47.536
-    ],
-    [
-     -36.3136,
-     47.5647
-    ],
-    [
-     -35.0503,
-     47.5795
-    ],
-    [
-     -33.7866,
-     47.5804
-    ],
-    [
-     -32.5232,
-     47.5675
-    ],
-    [
-     -31.2608,
-     47.5406
-    ],
-    [
-     -30.0,
-     47.5
-    ],
-    [
-     -28.7303,
-     47.6145
-    ],
-    [
-     -27.4555,
-     47.715
-    ],
-    [
-     -26.176,
-     47.8013
-    ],
-    [
-     -24.8926,
-     47.8733
-    ],
-    [
-     -23.6061,
-     47.931
-    ],
-    [
-     -22.317,
-     47.9743
-    ],
-    [
-     -21.0261,
-     48.0032
-    ],
-    [
-     -19.7341,
-     48.0175
-    ],
-    [
-     -18.4417,
-     48.0174
-    ],
-    [
-     -17.1498,
-     48.0028
-    ],
-    [
-     -15.8589,
-     47.9737
-    ],
-    [
-     -14.5698,
-     47.9302
-    ],
-    [
-     -13.2833,
-     47.8723
-    ],
-    [
-     -12.0,
-     47.8
-    ],
-    [
-     -10.7722,
-     47.9466
-    ],
-    [
-     -9.5377,
-     48.08
-    ],
-    [
-     -8.2971,
-     48.2001
-    ],
-    [
-     -7.051,
-     48.3068
-    ],
-    [
-     -5.8,
-     48.4
-    ],
-    [
-     -5.1443,
-     47.9518
-    ],
-    [
-     -4.5,
-     47.5
-    ],
-    [
-     -3.197,
-     47.334
-    ],
-    [
-     -2.4,
-     47.1
-    ]
-   ],
-   "active": false,
-   "conjectural": true
-  },
-  {
    "id": "route-gulf",
    "kind": "route",
    "route_kind": "campaign",
@@ -1031,32 +905,68 @@
      45.8925
     ],
     [
-     -60.5,
-     46.7
+     -59.75,
+     46.05
     ],
     [
-     -61.2465,
-     46.9524
+     -59.95,
+     46.6
+    ],
+    [
+     -60.0,
+     47.35
+    ],
+    [
+     -60.9938,
+     47.6793
     ],
     [
      -62.0,
-     47.2
+     48.0
     ],
     [
-     -62.6556,
-     47.6372
+     -62.9444,
+     48.3039
     ],
     [
-     -63.3221,
-     48.0705
+     -63.9,
+     48.6
     ],
     [
-     -64.0,
-     48.5
+     -64.1,
+     48.68
+    ],
+    [
+     -64.3,
+     48.74
     ],
     [
      -64.5,
      48.83
+    ],
+    [
+     -64.3,
+     48.74
+    ],
+    [
+     -64.1,
+     48.65
+    ],
+    [
+     -63.95,
+     48.4
+    ],
+    [
+     -64.3,
+     47.9
+    ],
+    [
+     -64.6,
+     47.4
+    ],
+    [
+     -64.9,
+     47.17
     ]
    ],
    "active": false,
@@ -1099,36 +1009,44 @@
      47.03
     ],
     [
-     -65.2483,
-     47.2204
+     -65.1,
+     47.1
     ],
     [
-     -65.0249,
-     47.4104
+     -64.9,
+     47.17
     ],
     [
-     -64.8,
-     47.6
+     -64.6,
+     47.4
     ],
     [
-     -64.8996,
-     47.8
+     -64.3,
+     47.9
+    ],
+    [
+     -64.55,
+     48.12
     ],
     [
      -65.0,
-     48.0
+     47.97
     ],
     [
-     -65.4997,
-     48.0361
+     -65.6,
+     47.88
     ],
     [
-     -66.0,
-     48.07
+     -66.1,
+     48.02
     ],
     [
-     -66.3402,
-     48.0405
+     -66.38,
+     48.085
+    ],
+    [
+     -66.55,
+     48.05
     ],
     [
      -66.68,
@@ -1149,76 +1067,104 @@
      32.079
     ],
     [
-     -80.5183,
-     32.4348
+     -80.7,
+     31.9
     ],
     [
-     -79.94,
-     32.788
+     -80.2018,
+     32.226
     ],
     [
-     -79.3104,
-     33.4902
+     -79.7,
+     32.55
     ],
     [
-     -78.6705,
-     34.1893
+     -79.0717,
+     32.9032
     ],
     [
-     -78.0199,
-     34.8849
+     -78.4384,
+     33.2532
     ],
     [
-     -77.3582,
-     35.577
+     -77.8,
+     33.6
     ],
     [
-     -76.6851,
-     36.2654
+     -77.0535,
+     34.0023
     ],
     [
-     -76.0,
-     36.95
+     -76.3,
+     34.4
     ],
     [
-     -75.6394,
-     37.5678
+     -75.8269,
+     34.7259
     ],
     [
-     -75.2728,
-     38.1845
+     -75.35,
+     35.05
+    ],
+    [
+     -75.3,
+     35.4
+    ],
+    [
+     -75.4486,
+     36.1501
+    ],
+    [
+     -75.6,
+     36.9
+    ],
+    [
+     -75.2526,
+     37.4505
     ],
     [
      -74.9,
-     38.8
+     38.0
     ],
     [
-     -73.9896,
-     39.3549
+     -74.7,
+     38.75
     ],
     [
-     -73.0647,
-     39.9027
+     -74.2,
+     39.3
     ],
     [
-     -72.125,
-     40.4429
+     -73.8,
+     40.1
     ],
     [
-     -71.1702,
-     40.9755
+     -73.0,
+     40.4
     ],
     [
-     -70.2,
-     41.5
+     -72.0037,
+     40.6543
     ],
     [
-     -69.4767,
-     41.938
+     -71.0,
+     40.9
     ],
     [
-     -68.7434,
-     42.3714
+     -70.3016,
+     41.0521
+    ],
+    [
+     -69.6,
+     41.2
+    ],
+    [
+     -69.0756,
+     41.7358
+    ],
+    [
+     -68.5423,
+     42.2691
     ],
     [
      -68.0,
@@ -1233,16 +1179,24 @@
      43.4
     ],
     [
-     -66.4,
-     44.25
+     -66.6,
+     43.85
     ],
     [
-     -66.0024,
-     44.6007
+     -66.6,
+     44.3
     ],
     [
-     -65.6,
-     44.95
+     -65.82,
+     44.7
+    ],
+    [
+     -65.7,
+     44.66
+    ],
+    [
+     -65.516,
+     44.742
     ]
    ],
    "active": false,
@@ -1573,6 +1527,65 @@
    "active": false,
    "conjectural": true,
    "side": "acad"
+  },
+  {
+   "id": "french-shore",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "French Shore fishing settlements",
+   "area": [
+    [
+     -65.9971,
+     43.8249
+    ],
+    [
+     -66.0293,
+     43.7784
+    ],
+    [
+     -66.0917,
+     43.7524
+    ],
+    [
+     -66.1854,
+     43.7635
+    ],
+    [
+     -66.2332,
+     43.8024
+    ],
+    [
+     -66.2653,
+     44.1963
+    ],
+    [
+     -66.2524,
+     44.2399
+    ],
+    [
+     -66.0801,
+     44.4846
+    ],
+    [
+     -66.0231,
+     44.5145
+    ],
+    [
+     -65.976,
+     44.5199
+    ],
+    [
+     -65.8904,
+     44.4932
+    ],
+    [
+     -65.8541,
+     44.4318
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "acad"
   }
  ],
  "steps": [
@@ -1580,7 +1593,7 @@
    "id": "eve",
    "title": "Acadia in 1755",
    "time": "Summer 1755",
-   "narrative": "After Britain took Acadia in 1713 the French-speaking settlers on the Bay of Fundy and at Chignecto never gave the unconditional oath of loyalty that London wanted. They had negotiated a conditional, neutral one, and many were bound to their Mi'kmaq neighbours by marriage. With the Seven Years' War opening in North America, Governor Charles Lawrence and his council saw them as a threat that fed and sheltered the French at Louisbourg and Fort Beauséjour. The plan to expel them followed the British capture of Beauséjour.",
+   "narrative": "After Britain took Acadia in 1713 the French-speaking settlers on the Bay of Fundy and at Chignecto never gave the unconditional oath of loyalty that London wanted. They had negotiated a conditional, neutral one, and many were bound to their Mi'kmaq neighbours by marriage. With the Seven Years' War opening in North America, Governor Charles Lawrence and the Nova Scotia Council saw them as a military threat: some had helped supply the French fortresses of Louisbourg and Beauséjour, and in the council's view Acadian civilians had provided intelligence, sanctuary and logistical support while others fought the British. After the British captured Beauséjour, Lawrence and the council ordered all Acadians expelled, without distinguishing those who had stayed neutral from those who had taken up arms.",
    "date": {
     "year": 1755,
     "month": 6
@@ -1641,8 +1654,8 @@
   {
    "id": "fundy",
    "title": "The Bay of Fundy roundup",
-   "time": "August to October 1755",
-   "narrative": "On 10 August 1755 the first wave began at Chignecto and moved to Grand-Pré, Piziquid (Windsor) and Annapolis Royal. Men and boys were gathered, then families were loaded onto transports and houses and barns were burned behind them. Some escaped toward the Saint John and Petitcodiac rivers and the Miramichi. Acadians and Mi'kmaq won the Battle of Petitcodiac that year, but the deportations went on, and in November George Scott led 700 troops against Memramcook.",
+   "time": "August to December 1755",
+   "narrative": "On 10 August 1755 the first wave began at Chignecto and moved to Grand-Pré, Piziquid (Windsor) and Annapolis Royal. John Winslow seized 400 men at Fort Cumberland, and at Grand-Pré 418 males aged ten and older were imprisoned in the church for five weeks; their families were deported with them. Monckton at Chignecto and Winslow at Grand-Pré burned the villages to prevent a return, Winslow recording 255 homes and 276 barns, but the buildings at Piziquid were left standing. At Annapolis Royal the Acadians were embarked in December, and those aboard the Pembroke seized the ship. Some escaped toward the Saint John and Petitcodiac rivers and the Miramichi. Acadians and Mi'kmaq won the Battle of Petitcodiac that year, but the deportations went on, and in November George Scott led 700 troops against Memramcook.",
    "positions": {
     "brit-army": {
      "at": [
@@ -1660,15 +1673,55 @@
    "moves": [
     {
      "unit": "brit-army",
-     "type": "march",
+     "type": "sail",
      "path": [
       [
        -64.2916,
        45.8646
       ],
       [
+       -64.34,
+       45.835
+      ],
+      [
+       -64.4,
+       45.79
+      ],
+      [
+       -64.48,
+       45.72
+      ],
+      [
+       -64.67,
+       45.62
+      ],
+      [
+       -64.9,
+       45.52
+      ],
+      [
+       -65.05,
+       45.32
+      ],
+      [
+       -64.85,
+       45.22
+      ],
+      [
+       -64.7,
+       45.25
+      ],
+      [
+       -64.44,
+       45.355
+      ],
+      [
+       -64.3,
+       45.31
+      ],
+      [
        -64.2,
-       45.5
+       45.22
       ],
       [
        -64.306,
@@ -1686,12 +1739,32 @@
        45.105
       ],
       [
-       -64.5,
-       45.34
+       -64.2,
+       45.22
+      ],
+      [
+       -64.3,
+       45.31
+      ],
+      [
+       -64.44,
+       45.355
+      ],
+      [
+       -64.7,
+       45.25
       ],
       [
        -65.6,
        44.95
+      ],
+      [
+       -65.82,
+       44.7
+      ],
+      [
+       -65.7,
+       44.66
       ],
       [
        -65.516,
@@ -1706,7 +1779,7 @@
     "month": 8,
     "end": {
      "year": 1755,
-     "month": 11
+     "month": 12
     }
    },
    "camera": {
@@ -1739,56 +1812,40 @@
        45.105
       ],
       [
-       -64.5,
-       45.34
+       -64.2,
+       45.22
       ],
       [
-       -64.8683,
-       45.2112
+       -64.3,
+       45.31
       ],
       [
-       -65.235,
-       45.0812
+       -64.44,
+       45.355
+      ],
+      [
+       -64.7,
+       45.25
       ],
       [
        -65.6,
        44.95
       ],
       [
-       -65.8688,
-       44.7173
+       -66.5,
+       44.4
       ],
       [
-       -66.1355,
-       44.484
-      ],
-      [
-       -66.4,
-       44.25
-      ],
-      [
-       -66.4673,
-       43.9667
-      ],
-      [
-       -66.534,
-       43.6834
+       -66.5504,
+       43.9
       ],
       [
        -66.6,
        43.4
       ],
       [
-       -66.9526,
-       43.2516
-      ],
-      [
        -67.3034,
        43.1021
-      ],
-      [
-       -67.6526,
-       42.9516
       ],
       [
        -68.0,
@@ -1802,7 +1859,7 @@
    "id": "colonies",
    "title": "Scattered among the Thirteen Colonies",
    "time": "Late 1755 to 1756",
-   "narrative": "The transports carried the exiles to colonies from Massachusetts to Georgia, about 2,000 to Massachusetts, 700 to Connecticut, 1,000 to Maryland and 500 to Pennsylvania. Governor Shirley kept some ships offshore for four winter months, and half aboard died. Virginia refused its shipload, which was held at Williamsburg and later sent on to Britain. About 1,400, mostly Chignecto people, reached the Carolinas and Georgia. Families were split, and children were bound out to local households.",
+   "narrative": "The transports carried the exiles to colonies from Massachusetts to Georgia: about 2,000 landed in Massachusetts and about 1,000 went to Maryland, Connecticut prepared for 700 and Pennsylvania took in 500. In Massachusetts, William Shirley, who had ordered their deportation, kept them from landing for four winter months, and half died of cold and starvation aboard the ships. Virginia refused to accept the Acadians sent to it; they were detained at Williamsburg, where hundreds died, and later sent on to Britain. About 1,400 settled in the Carolinas and Georgia; those who had resisted most, particularly the people of Chignecto, were reported to have been sent there. In Massachusetts some men and women were forced into servitude, and children were taken from their parents and placed with families across the colony.",
    "positions": {
     "fleet1": {
      "at": [
@@ -1830,16 +1887,16 @@
        44.742
       ],
       [
-       -64.5,
-       45.34
+       -65.7,
+       44.66
       ],
       [
-       -65.6,
-       44.95
+       -65.82,
+       44.7
       ],
       [
-       -66.4,
-       44.25
+       -66.5,
+       44.4
       ],
       [
        -66.6,
@@ -1865,20 +1922,40 @@
      "type": "sail",
      "path": [
       [
-       -64.306,
-       45.105
+       -64.2916,
+       45.8646
       ],
       [
-       -64.5,
-       45.34
+       -64.34,
+       45.835
+      ],
+      [
+       -64.4,
+       45.79
+      ],
+      [
+       -64.48,
+       45.72
+      ],
+      [
+       -64.67,
+       45.62
+      ],
+      [
+       -64.9,
+       45.52
+      ],
+      [
+       -65.05,
+       45.32
       ],
       [
        -65.6,
        44.95
       ],
       [
-       -66.4,
-       44.25
+       -66.5,
+       44.4
       ],
       [
        -66.6,
@@ -1889,27 +1966,55 @@
        42.8
       ],
       [
-       -70.2,
-       41.3
+       -69.6,
+       41.2
       ],
       [
-       -73.9,
-       40.3
+       -71.0,
+       40.9
+      ],
+      [
+       -73.0,
+       40.4
+      ],
+      [
+       -73.8,
+       40.1
+      ],
+      [
+       -74.2,
+       39.3
+      ],
+      [
+       -74.7,
+       38.75
       ],
       [
        -74.9,
-       38.8
+       38.0
       ],
       [
-       -75.4,
-       38.4
+       -75.6,
+       36.9
       ],
       [
-       -75.5,
-       35.2
+       -75.3,
+       35.4
       ],
       [
-       -79.0,
+       -75.35,
+       35.05
+      ],
+      [
+       -76.3,
+       34.4
+      ],
+      [
+       -77.8,
+       33.6
+      ],
+      [
+       -79.3,
        32.6
       ],
       [
@@ -1952,84 +2057,52 @@
        45.105
       ],
       [
-       -64.5,
-       45.34
+       -64.2,
+       45.22
       ],
       [
-       -64.8683,
-       45.2112
+       -64.3,
+       45.31
       ],
       [
-       -65.235,
-       45.0812
+       -64.44,
+       45.355
+      ],
+      [
+       -64.7,
+       45.25
       ],
       [
        -65.6,
        44.95
       ],
       [
-       -65.8688,
-       44.7173
+       -66.5,
+       44.4
       ],
       [
-       -66.1355,
-       44.484
-      ],
-      [
-       -66.4,
-       44.25
-      ],
-      [
-       -66.4673,
-       43.9667
-      ],
-      [
-       -66.534,
-       43.6834
+       -66.5504,
+       43.9
       ],
       [
        -66.6,
        43.4
       ],
       [
-       -66.9526,
-       43.2516
-      ],
-      [
        -67.3034,
        43.1021
-      ],
-      [
-       -67.6526,
-       42.9516
       ],
       [
        -68.0,
        42.8
       ],
       [
-       -68.4434,
-       42.6834
-      ],
-      [
-       -68.8851,
-       42.5651
-      ],
-      [
-       -69.3251,
-       42.445
-      ],
-      [
-       -69.7634,
-       42.3234
+       -69.1053,
+       42.5053
       ],
       [
        -70.2,
        42.2
-      ],
-      [
-       -70.6285,
-       42.2803
       ],
       [
        -71.058,
@@ -2041,236 +2114,144 @@
      "active": true,
      "line": [
       [
-       -64.306,
-       45.105
+       -64.2916,
+       45.8646
       ],
       [
-       -64.5,
-       45.34
+       -64.34,
+       45.835
       ],
       [
-       -64.8683,
-       45.2112
+       -64.4,
+       45.79
       ],
       [
-       -65.235,
-       45.0812
+       -64.48,
+       45.72
+      ],
+      [
+       -64.67,
+       45.62
+      ],
+      [
+       -64.9,
+       45.52
+      ],
+      [
+       -65.05,
+       45.32
       ],
       [
        -65.6,
        44.95
       ],
       [
-       -65.8688,
-       44.7173
+       -66.5,
+       44.4
       ],
       [
-       -66.1355,
-       44.484
-      ],
-      [
-       -66.4,
-       44.25
-      ],
-      [
-       -66.4673,
-       43.9667
-      ],
-      [
-       -66.534,
-       43.6834
+       -66.5504,
+       43.9
       ],
       [
        -66.6,
        43.4
       ],
       [
-       -67.0243,
-       43.2403
+       -67.3034,
+       43.1021
       ],
       [
-       -67.4463,
-       43.079
+       -68.0,
+       42.8
       ],
       [
-       -67.8662,
-       42.9162
+       -68.5423,
+       42.2691
       ],
       [
-       -68.2838,
-       42.7518
+       -69.0756,
+       41.7358
       ],
       [
-       -68.6991,
-       42.586
+       -69.6,
+       41.2
       ],
       [
-       -69.1123,
-       42.4186
+       -70.3016,
+       41.0521
       ],
       [
-       -69.5233,
-       42.2498
+       -71.0,
+       40.9
       ],
       [
-       -69.932,
-       42.0795
+       -72.0037,
+       40.6543
       ],
       [
-       -70.3386,
-       41.9078
+       -73.0,
+       40.4
       ],
       [
-       -70.743,
-       41.7346
+       -73.8,
+       40.1
       ],
       [
-       -71.1451,
-       41.5601
+       -74.2,
+       39.3
       ],
       [
-       -71.5451,
-       41.3841
-      ],
-      [
-       -71.943,
-       41.2068
-      ],
-      [
-       -72.3387,
-       41.0281
-      ],
-      [
-       -72.7322,
-       40.848
-      ],
-      [
-       -73.1236,
-       40.6667
-      ],
-      [
-       -73.5129,
-       40.484
-      ],
-      [
-       -73.9,
-       40.3
-      ],
-      [
-       -74.1035,
-       40.0007
-      ],
-      [
-       -74.3052,
-       39.701
-      ],
-      [
-       -74.5052,
-       39.401
-      ],
-      [
-       -74.7034,
-       39.1007
+       -74.7,
+       38.75
       ],
       [
        -74.9,
-       38.8
+       38.0
       ],
       [
-       -75.1507,
-       38.6003
+       -75.2526,
+       37.4505
       ],
       [
-       -75.4,
-       38.4
+       -75.6,
+       36.9
       ],
       [
-       -75.4115,
-       38.0444
+       -75.4486,
+       36.1501
       ],
       [
-       -75.423,
-       37.6889
+       -75.3,
+       35.4
       ],
       [
-       -75.4343,
-       37.3333
+       -75.35,
+       35.05
       ],
       [
-       -75.4455,
-       36.9778
+       -75.8269,
+       34.7259
       ],
       [
-       -75.4566,
-       36.6222
+       -76.3,
+       34.4
       ],
       [
-       -75.4676,
-       36.2667
+       -77.0535,
+       34.0023
       ],
       [
-       -75.4785,
-       35.9111
+       -77.8,
+       33.6
       ],
       [
-       -75.4893,
-       35.5556
+       -78.5543,
+       33.1022
       ],
       [
-       -75.5,
-       35.2
-      ],
-      [
-       -75.8272,
-       34.9678
-      ],
-      [
-       -76.1525,
-       34.7348
-      ],
-      [
-       -76.4759,
-       34.5008
-      ],
-      [
-       -76.7976,
-       34.2661
-      ],
-      [
-       -77.1174,
-       34.0305
-      ],
-      [
-       -77.4355,
-       33.7941
-      ],
-      [
-       -77.7518,
-       33.5568
-      ],
-      [
-       -78.0664,
-       33.3188
-      ],
-      [
-       -78.3793,
-       33.08
-      ],
-      [
-       -78.6905,
-       32.8404
-      ],
-      [
-       -79.0,
+       -79.3,
        32.6
-      ],
-      [
-       -79.3129,
-       32.6634
-      ],
-      [
-       -79.6262,
-       32.7261
       ],
       [
        -79.94,
@@ -2302,7 +2283,7 @@
    "id": "resist",
    "title": "Resistance and refuge",
    "time": "1756 to 1757",
-   "narrative": "Some Acadians slipped away, and Charles Deschamps de Boishébert led Acadian and Mi'kmaq partisans in a guerrilla war. A party of about 55 who had evaded the roundup at Annapolis reached Cape Sable, from where raids hit Lunenburg nine times in three years. Partisans ambushed soldiers at Fort Edward, raided Fort Cumberland in April 1757 and won at Bloody Creek that year. Back in Britain's colonies, exiles refused to stay in rural allotments and drifted into port cities, and some threatened to go north.",
+   "narrative": "Some Acadians slipped away, and the French officer Charles Deschamps de Boishébert led the Mi'kmaq and the Acadians in a guerrilla war. About 55 who had escaped the deportation at Annapolis Royal are reported to have reached the Cape Sable region and joined raids on Lunenburg, which Acadians and Mi'kmaq raided nine times in three years. Partisans ambushed soldiers outside Fort Edward in September 1756, raided Fort Edward and Fort Cumberland in April 1757 and won at Bloody Creek that year. In the colonies, exiles refused to stay in the rural communities they had been assigned and drifted into port cities, and some threatened to go north to French-held regions.",
    "positions": {
     "fleet1": {
      "state": "hidden"
@@ -2315,6 +2296,12 @@
       -65.47,
       47.03
      ]
+    },
+    "fugitives": {
+     "at": [
+      -65.62,
+      43.39
+     ]
     }
    },
    "moves": [
@@ -2323,24 +2310,39 @@
      "type": "migrate",
      "path": [
       [
-       -65.62,
-       43.39
+       -64.2916,
+       45.8646
       ],
       [
-       -65.9,
-       44.2
+       -64.78,
+       46.09
       ],
       [
-       -65.8,
-       45.0
-      ],
-      [
-       -65.2,
-       46.0
+       -65.0,
+       46.5
       ],
       [
        -65.47,
        47.03
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fugitives",
+     "type": "migrate",
+     "path": [
+      [
+       -65.516,
+       44.742
+      ],
+      [
+       -65.55,
+       44.1
+      ],
+      [
+       -65.62,
+       43.39
       ]
      ],
      "conjectural": true
@@ -2457,12 +2459,297 @@
    }
   },
   {
+   "id": "south",
+   "title": "Georgia and Carolina exiles try to go home",
+   "time": "1756 to 1757",
+   "narrative": "Under the leadership of Jacques Maurice Vigneau of Baie Verte, most of the Acadians in Georgia received passports from the governor, John Reynolds, letting them leave the colony, and South Carolina followed, supplying two vessels. After running aground repeatedly, some set out for the Bay of Fundy and were captured and imprisoned on the way; only 900 reached Acadia, less than half of those who had begun the voyage. The South Carolina Gazette reported that in February about 30 Acadians, among them Alexandre Broussard, brother of Joseph Broussard, fled the island where they were confined. About a dozen are recorded as reaching Acadia after an overland journey of some 6,800 km.",
+   "positions": {
+    "returnees": {
+     "at": [
+      -65.516,
+      44.742
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "returnees",
+     "type": "sail",
+     "path": [
+      [
+       -81.092,
+       32.079
+      ],
+      [
+       -80.7,
+       31.9
+      ],
+      [
+       -79.7,
+       32.55
+      ],
+      [
+       -77.8,
+       33.6
+      ],
+      [
+       -76.3,
+       34.4
+      ],
+      [
+       -75.35,
+       35.05
+      ],
+      [
+       -75.3,
+       35.4
+      ],
+      [
+       -75.6,
+       36.9
+      ],
+      [
+       -74.9,
+       38.0
+      ],
+      [
+       -74.7,
+       38.75
+      ],
+      [
+       -74.2,
+       39.3
+      ],
+      [
+       -73.8,
+       40.1
+      ],
+      [
+       -73.0,
+       40.4
+      ],
+      [
+       -71.0,
+       40.9
+      ],
+      [
+       -69.6,
+       41.2
+      ],
+      [
+       -68.0,
+       42.8
+      ],
+      [
+       -66.6,
+       43.4
+      ],
+      [
+       -66.6,
+       44.3
+      ],
+      [
+       -65.82,
+       44.7
+      ],
+      [
+       -65.7,
+       44.66
+      ],
+      [
+       -65.516,
+       44.742
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1756,
+    "month": 4,
+    "end": {
+     "year": 1757,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -72.0,
+     39.0
+    ],
+    "zoom": 4.1
+   },
+   "entities": [
+    {
+     "name": "British America",
+     "wikidata": "Q258532",
+     "role": "the colonies they left",
+     "show": true
+    }
+   ],
+   "features": {
+    "savannah": {
+     "active": true
+    },
+    "charleston": {
+     "active": true
+    },
+    "route-return": {
+     "active": true,
+     "line": [
+      [
+       -81.092,
+       32.079
+      ],
+      [
+       -80.7,
+       31.9
+      ],
+      [
+       -80.2018,
+       32.226
+      ],
+      [
+       -79.7,
+       32.55
+      ],
+      [
+       -79.0717,
+       32.9032
+      ],
+      [
+       -78.4384,
+       33.2532
+      ],
+      [
+       -77.8,
+       33.6
+      ],
+      [
+       -77.0535,
+       34.0023
+      ],
+      [
+       -76.3,
+       34.4
+      ],
+      [
+       -75.8269,
+       34.7259
+      ],
+      [
+       -75.35,
+       35.05
+      ],
+      [
+       -75.3,
+       35.4
+      ],
+      [
+       -75.4486,
+       36.1501
+      ],
+      [
+       -75.6,
+       36.9
+      ],
+      [
+       -75.2526,
+       37.4505
+      ],
+      [
+       -74.9,
+       38.0
+      ],
+      [
+       -74.7,
+       38.75
+      ],
+      [
+       -74.2,
+       39.3
+      ],
+      [
+       -73.8,
+       40.1
+      ],
+      [
+       -73.0,
+       40.4
+      ],
+      [
+       -72.0037,
+       40.6543
+      ],
+      [
+       -71.0,
+       40.9
+      ],
+      [
+       -70.3016,
+       41.0521
+      ],
+      [
+       -69.6,
+       41.2
+      ],
+      [
+       -69.0756,
+       41.7358
+      ],
+      [
+       -68.5423,
+       42.2691
+      ],
+      [
+       -68.0,
+       42.8
+      ],
+      [
+       -67.3034,
+       43.1021
+      ],
+      [
+       -66.6,
+       43.4
+      ],
+      [
+       -66.6,
+       43.85
+      ],
+      [
+       -66.6,
+       44.3
+      ],
+      [
+       -65.82,
+       44.7
+      ],
+      [
+       -65.7,
+       44.66
+      ],
+      [
+       -65.516,
+       44.742
+      ]
+     ]
+    }
+   }
+  },
+  {
    "id": "louisbourg",
    "title": "Louisbourg falls and the second wave begins",
    "time": "June to autumn 1758",
-   "narrative": "After the Siege of Louisbourg of summer 1758 the British dropped the policy of sending the Acadians to the Thirteen Colonies and began shipping them straight to France. Thousands were taken from Île Saint-Jean and Île Royale. The ships Violet, carrying about 280 people, and Duke William, with over 360, foundered on the crossing, and almost 1,000 died together with the Ruby. The Île Saint-Jean campaign had the highest share of deaths of any region. Hundreds from Île Royale instead fled to Boishébert's camps.",
+   "narrative": "After the Siege of Louisbourg of summer 1758 the British dropped the policy of sending the Acadians to the Thirteen Colonies and began deporting them directly to France. Thousands were deported from Île Saint-Jean and Île Royale. The transports Duke William, Violet and Ruby sank on the way to France in 1758 with hundreds of deportees aboard, and the loss of Violet and Duke William brought the highest death toll of the expulsion. The Île Saint-Jean campaign had the largest share of deaths among the deported. Hundreds of Île Royale Acadians instead fled to one of Boishébert's refugee camps south of the Baie des Chaleurs.",
    "positions": {
     "refugees": {
+     "state": "hidden"
+    },
+    "fugitives": {
+     "state": "hidden"
+    },
+    "returnees": {
      "state": "hidden"
     },
     "exiles-france": {
@@ -2482,16 +2769,48 @@
        46.195
       ],
       [
-       -62.2,
+       -63.15,
+       46.1
+      ],
+      [
+       -63.1,
+       45.98
+      ],
+      [
+       -62.7,
        45.85
       ],
       [
-       -61.0,
-       45.1
+       -61.95,
+       46.0
       ],
       [
-       -60.0,
-       45.2
+       -61.55,
+       45.8
+      ],
+      [
+       -61.42,
+       45.66
+      ],
+      [
+       -61.36,
+       45.58
+      ],
+      [
+       -61.27,
+       45.5
+      ],
+      [
+       -61.05,
+       45.45
+      ],
+      [
+       -60.8,
+       45.38
+      ],
+      [
+       -60.4,
+       45.3
       ],
       [
        -58.5,
@@ -2563,488 +2882,236 @@
        46.195
       ],
       [
-       -62.822,
-       46.0808
+       -63.15,
+       46.1
       ],
       [
-       -62.5104,
-       45.9658
+       -63.1,
+       45.98
       ],
       [
-       -62.2,
+       -62.7,
        45.85
       ],
       [
-       -61.897,
-       45.6637
+       -61.95,
+       46.0
       ],
       [
-       -61.596,
-       45.4766
+       -61.55,
+       45.8
       ],
       [
-       -61.297,
-       45.2887
+       -61.42,
+       45.66
       ],
       [
-       -61.0,
-       45.1
+       -61.36,
+       45.58
       ],
       [
-       -60.5004,
-       45.1511
+       -61.27,
+       45.5
       ],
       [
-       -60.0,
-       45.2
+       -61.05,
+       45.45
       ],
       [
-       -59.628,
-       45.3518
+       -60.8,
+       45.38
       ],
       [
-       -59.254,
-       45.5025
+       -60.4,
+       45.3
       ],
       [
-       -58.878,
-       45.6518
+       -59.4542,
+       45.5539
       ],
       [
        -58.5,
        45.8
       ],
       [
-       -58.0067,
-       45.8585
+       -57.3003,
+       45.9384
       ],
       [
-       -57.5124,
-       45.9149
+       -56.0949,
+       46.0641
       ],
       [
-       -57.0172,
-       45.9691
+       -54.8842,
+       46.1771
       ],
       [
-       -56.5209,
-       46.0212
+       -53.6688,
+       46.2773
       ],
       [
-       -56.0238,
-       46.0711
+       -52.4493,
+       46.3646
       ],
       [
-       -55.5258,
-       46.1189
-      ],
-      [
-       -55.0269,
-       46.1645
-      ],
-      [
-       -54.5272,
-       46.2079
-      ],
-      [
-       -54.0268,
-       46.2492
-      ],
-      [
-       -53.5256,
-       46.2882
-      ],
-      [
-       -53.0237,
-       46.3251
-      ],
-      [
-       -52.5212,
-       46.3598
-      ],
-      [
-       -52.018,
-       46.3923
-      ],
-      [
-       -51.5143,
-       46.4225
-      ],
-      [
-       -51.01,
-       46.4506
-      ],
-      [
-       -50.5052,
-       46.4764
+       -51.2262,
+       46.4388
       ],
       [
        -50.0,
        46.5
       ],
       [
-       -49.4884,
-       46.5704
+       -48.7828,
+       46.6635
       ],
       [
-       -48.9755,
-       46.6385
+       -47.5585,
+       46.814
       ],
       [
-       -48.4613,
-       46.7044
+       -46.3277,
+       46.9514
       ],
       [
-       -47.9459,
-       46.7679
+       -45.0908,
+       47.0755
       ],
       [
-       -47.4293,
-       46.8291
+       -43.8484,
+       47.1862
       ],
       [
-       -46.9115,
-       46.8879
+       -42.6012,
+       47.2835
       ],
       [
-       -46.3926,
-       46.9445
-      ],
-      [
-       -45.8726,
-       46.9986
-      ],
-      [
-       -45.3516,
-       47.0505
-      ],
-      [
-       -44.8297,
-       47.0999
-      ],
-      [
-       -44.3067,
-       47.147
-      ],
-      [
-       -43.7829,
-       47.1917
-      ],
-      [
-       -43.2582,
-       47.234
-      ],
-      [
-       -42.7327,
-       47.2739
-      ],
-      [
-       -42.2064,
-       47.3114
-      ],
-      [
-       -41.6794,
-       47.3465
-      ],
-      [
-       -41.1517,
-       47.3792
-      ],
-      [
-       -40.6234,
-       47.4094
+       -41.3497,
+       47.3672
       ],
       [
        -40.0945,
        47.4372
       ],
       [
-       -39.5651,
-       47.4626
+       -38.8364,
+       47.4935
       ],
       [
-       -39.0352,
-       47.4855
+       -37.5758,
+       47.536
       ],
       [
-       -38.5049,
-       47.506
+       -36.3136,
+       47.5647
       ],
       [
-       -37.9741,
-       47.5241
+       -35.0503,
+       47.5795
       ],
       [
-       -37.443,
-       47.5397
+       -33.7866,
+       47.5804
       ],
       [
-       -36.9117,
-       47.5528
+       -32.5232,
+       47.5675
       ],
       [
-       -36.3801,
-       47.5635
-      ],
-      [
-       -35.8483,
-       47.5717
-      ],
-      [
-       -35.3163,
-       47.5775
-      ],
-      [
-       -34.7843,
-       47.5808
-      ],
-      [
-       -34.2522,
-       47.5817
-      ],
-      [
-       -33.7201,
-       47.5801
-      ],
-      [
-       -33.1881,
-       47.576
-      ],
-      [
-       -32.6562,
-       47.5695
-      ],
-      [
-       -32.1244,
-       47.5605
-      ],
-      [
-       -31.5929,
-       47.549
-      ],
-      [
-       -31.0616,
-       47.5351
-      ],
-      [
-       -30.5306,
-       47.5188
+       -31.2608,
+       47.5406
       ],
       [
        -30.0,
        47.5
       ],
       [
-       -29.4779,
-       47.5489
+       -28.7303,
+       47.6145
       ],
       [
-       -28.9548,
-       47.5953
+       -27.4555,
+       47.715
       ],
       [
-       -28.4308,
-       47.6394
+       -26.176,
+       47.8013
       ],
       [
-       -27.906,
-       47.6812
+       -24.8926,
+       47.8733
       ],
       [
-       -27.3803,
-       47.7205
+       -23.6061,
+       47.931
       ],
       [
-       -26.8539,
-       47.7574
-      ],
-      [
-       -26.3267,
-       47.7919
-      ],
-      [
-       -25.7989,
-       47.824
-      ],
-      [
-       -25.2705,
-       47.8536
-      ],
-      [
-       -24.7414,
-       47.8809
-      ],
-      [
-       -24.2119,
-       47.9057
-      ],
-      [
-       -23.6818,
-       47.928
-      ],
-      [
-       -23.1513,
-       47.9479
-      ],
-      [
-       -22.6205,
-       47.9654
-      ],
-      [
-       -22.0893,
-       47.9805
-      ],
-      [
-       -21.5578,
-       47.993
+       -22.317,
+       47.9743
       ],
       [
        -21.0261,
        48.0032
       ],
       [
-       -20.4942,
-       48.0108
+       -19.7341,
+       48.0175
       ],
       [
-       -19.9621,
-       48.0161
+       -18.4417,
+       48.0174
       ],
       [
-       -19.43,
-       48.0188
+       -17.1498,
+       48.0028
       ],
       [
-       -18.8979,
-       48.0191
+       -15.8589,
+       47.9737
       ],
       [
-       -18.3657,
-       48.017
+       -14.5698,
+       47.9302
       ],
       [
-       -17.8337,
-       48.0123
-      ],
-      [
-       -17.3017,
-       48.0053
-      ],
-      [
-       -16.77,
-       47.9958
-      ],
-      [
-       -16.2384,
-       47.9838
-      ],
-      [
-       -15.7071,
-       47.9693
-      ],
-      [
-       -15.1762,
-       47.9525
-      ],
-      [
-       -14.6456,
-       47.9332
-      ],
-      [
-       -14.1154,
-       47.9114
-      ],
-      [
-       -13.5858,
-       47.8872
-      ],
-      [
-       -13.0566,
-       47.8606
-      ],
-      [
-       -12.528,
-       47.8315
+       -13.2833,
+       47.8723
       ],
       [
        -12.0,
        47.8
       ],
       [
-       -11.4893,
-       47.8627
+       -10.7722,
+       47.9466
       ],
       [
-       -10.9773,
-       47.923
+       -9.5377,
+       48.08
       ],
       [
-       -10.4642,
-       47.9812
+       -8.2971,
+       48.2001
       ],
       [
-       -9.9499,
-       48.037
-      ],
-      [
-       -9.4345,
-       48.0905
-      ],
-      [
-       -8.9181,
-       48.1417
-      ],
-      [
-       -8.4007,
-       48.1906
-      ],
-      [
-       -7.8823,
-       48.2372
-      ],
-      [
-       -7.363,
-       48.2814
-      ],
-      [
-       -6.8428,
-       48.3233
-      ],
-      [
-       -6.3218,
-       48.3628
+       -7.051,
+       48.3068
       ],
       [
        -5.8,
        48.4
       ],
       [
-       -5.3635,
-       48.5033
-      ],
-      [
-       -4.9252,
-       48.605
-      ],
-      [
-       -4.4852,
-       48.705
-      ],
-      [
-       -4.0435,
-       48.8034
+       -4.7055,
+       48.6552
       ],
       [
        -3.6,
        48.9
       ],
       [
-       -3.0736,
-       48.8191
-      ],
-      [
-       -2.5489,
-       48.7357
+       -2.811,
+       48.7777
       ],
       [
        -2.026,
@@ -3052,511 +3119,7 @@
       ]
      ]
     },
-    "route-nantes": {
-     "active": true,
-     "line": [
-      [
-       -63.135,
-       46.195
-      ],
-      [
-       -62.822,
-       46.0808
-      ],
-      [
-       -62.5104,
-       45.9658
-      ],
-      [
-       -62.2,
-       45.85
-      ],
-      [
-       -61.897,
-       45.6637
-      ],
-      [
-       -61.596,
-       45.4766
-      ],
-      [
-       -61.297,
-       45.2887
-      ],
-      [
-       -61.0,
-       45.1
-      ],
-      [
-       -60.5004,
-       45.1511
-      ],
-      [
-       -60.0,
-       45.2
-      ],
-      [
-       -59.628,
-       45.3518
-      ],
-      [
-       -59.254,
-       45.5025
-      ],
-      [
-       -58.878,
-       45.6518
-      ],
-      [
-       -58.5,
-       45.8
-      ],
-      [
-       -58.0067,
-       45.8585
-      ],
-      [
-       -57.5124,
-       45.9149
-      ],
-      [
-       -57.0172,
-       45.9691
-      ],
-      [
-       -56.5209,
-       46.0212
-      ],
-      [
-       -56.0238,
-       46.0711
-      ],
-      [
-       -55.5258,
-       46.1189
-      ],
-      [
-       -55.0269,
-       46.1645
-      ],
-      [
-       -54.5272,
-       46.2079
-      ],
-      [
-       -54.0268,
-       46.2492
-      ],
-      [
-       -53.5256,
-       46.2882
-      ],
-      [
-       -53.0237,
-       46.3251
-      ],
-      [
-       -52.5212,
-       46.3598
-      ],
-      [
-       -52.018,
-       46.3923
-      ],
-      [
-       -51.5143,
-       46.4225
-      ],
-      [
-       -51.01,
-       46.4506
-      ],
-      [
-       -50.5052,
-       46.4764
-      ],
-      [
-       -50.0,
-       46.5
-      ],
-      [
-       -49.4884,
-       46.5704
-      ],
-      [
-       -48.9755,
-       46.6385
-      ],
-      [
-       -48.4613,
-       46.7044
-      ],
-      [
-       -47.9459,
-       46.7679
-      ],
-      [
-       -47.4293,
-       46.8291
-      ],
-      [
-       -46.9115,
-       46.8879
-      ],
-      [
-       -46.3926,
-       46.9445
-      ],
-      [
-       -45.8726,
-       46.9986
-      ],
-      [
-       -45.3516,
-       47.0505
-      ],
-      [
-       -44.8297,
-       47.0999
-      ],
-      [
-       -44.3067,
-       47.147
-      ],
-      [
-       -43.7829,
-       47.1917
-      ],
-      [
-       -43.2582,
-       47.234
-      ],
-      [
-       -42.7327,
-       47.2739
-      ],
-      [
-       -42.2064,
-       47.3114
-      ],
-      [
-       -41.6794,
-       47.3465
-      ],
-      [
-       -41.1517,
-       47.3792
-      ],
-      [
-       -40.6234,
-       47.4094
-      ],
-      [
-       -40.0945,
-       47.4372
-      ],
-      [
-       -39.5651,
-       47.4626
-      ],
-      [
-       -39.0352,
-       47.4855
-      ],
-      [
-       -38.5049,
-       47.506
-      ],
-      [
-       -37.9741,
-       47.5241
-      ],
-      [
-       -37.443,
-       47.5397
-      ],
-      [
-       -36.9117,
-       47.5528
-      ],
-      [
-       -36.3801,
-       47.5635
-      ],
-      [
-       -35.8483,
-       47.5717
-      ],
-      [
-       -35.3163,
-       47.5775
-      ],
-      [
-       -34.7843,
-       47.5808
-      ],
-      [
-       -34.2522,
-       47.5817
-      ],
-      [
-       -33.7201,
-       47.5801
-      ],
-      [
-       -33.1881,
-       47.576
-      ],
-      [
-       -32.6562,
-       47.5695
-      ],
-      [
-       -32.1244,
-       47.5605
-      ],
-      [
-       -31.5929,
-       47.549
-      ],
-      [
-       -31.0616,
-       47.5351
-      ],
-      [
-       -30.5306,
-       47.5188
-      ],
-      [
-       -30.0,
-       47.5
-      ],
-      [
-       -29.4779,
-       47.5489
-      ],
-      [
-       -28.9548,
-       47.5953
-      ],
-      [
-       -28.4308,
-       47.6394
-      ],
-      [
-       -27.906,
-       47.6812
-      ],
-      [
-       -27.3803,
-       47.7205
-      ],
-      [
-       -26.8539,
-       47.7574
-      ],
-      [
-       -26.3267,
-       47.7919
-      ],
-      [
-       -25.7989,
-       47.824
-      ],
-      [
-       -25.2705,
-       47.8536
-      ],
-      [
-       -24.7414,
-       47.8809
-      ],
-      [
-       -24.2119,
-       47.9057
-      ],
-      [
-       -23.6818,
-       47.928
-      ],
-      [
-       -23.1513,
-       47.9479
-      ],
-      [
-       -22.6205,
-       47.9654
-      ],
-      [
-       -22.0893,
-       47.9805
-      ],
-      [
-       -21.5578,
-       47.993
-      ],
-      [
-       -21.0261,
-       48.0032
-      ],
-      [
-       -20.4942,
-       48.0108
-      ],
-      [
-       -19.9621,
-       48.0161
-      ],
-      [
-       -19.43,
-       48.0188
-      ],
-      [
-       -18.8979,
-       48.0191
-      ],
-      [
-       -18.3657,
-       48.017
-      ],
-      [
-       -17.8337,
-       48.0123
-      ],
-      [
-       -17.3017,
-       48.0053
-      ],
-      [
-       -16.77,
-       47.9958
-      ],
-      [
-       -16.2384,
-       47.9838
-      ],
-      [
-       -15.7071,
-       47.9693
-      ],
-      [
-       -15.1762,
-       47.9525
-      ],
-      [
-       -14.6456,
-       47.9332
-      ],
-      [
-       -14.1154,
-       47.9114
-      ],
-      [
-       -13.5858,
-       47.8872
-      ],
-      [
-       -13.0566,
-       47.8606
-      ],
-      [
-       -12.528,
-       47.8315
-      ],
-      [
-       -12.0,
-       47.8
-      ],
-      [
-       -11.4893,
-       47.8627
-      ],
-      [
-       -10.9773,
-       47.923
-      ],
-      [
-       -10.4642,
-       47.9812
-      ],
-      [
-       -9.9499,
-       48.037
-      ],
-      [
-       -9.4345,
-       48.0905
-      ],
-      [
-       -8.9181,
-       48.1417
-      ],
-      [
-       -8.4007,
-       48.1906
-      ],
-      [
-       -7.8823,
-       48.2372
-      ],
-      [
-       -7.363,
-       48.2814
-      ],
-      [
-       -6.8428,
-       48.3233
-      ],
-      [
-       -6.3218,
-       48.3628
-      ],
-      [
-       -5.8,
-       48.4
-      ],
-      [
-       -5.4707,
-       48.1764
-      ],
-      [
-       -5.1443,
-       47.9518
-      ],
-      [
-       -4.8208,
-       47.7264
-      ],
-      [
-       -4.5,
-       47.5
-      ],
-      [
-       -4.0648,
-       47.4463
-      ],
-      [
-       -3.6304,
-       47.391
-      ],
-      [
-       -3.197,
-       47.334
-      ],
-      [
-       -2.7976,
-       47.2177
-      ],
-      [
-       -2.4,
-       47.1
-      ]
-     ]
-    },
     "stmalo": {
-     "active": true
-    },
-    "nantes": {
      "active": true
     },
     "portlajoye": {
@@ -3568,6 +3131,15 @@
     },
     "refuge": {
      "active": false
+    },
+    "route-return": {
+     "active": false
+    },
+    "savannah": {
+     "active": false
+    },
+    "charleston": {
+     "active": false
     }
    }
   },
@@ -3575,7 +3147,7 @@
    "id": "petitcodiac",
    "title": "Rangers on the Petitcodiac and in the Gulf",
    "time": "June to November 1758",
-   "narrative": "Those who had fled earlier were hunted down. From June to November, Benoni Danks and Gorham's Rangers cleared the Petitcodiac, and on 1 July they ambushed about 30 Acadians led by Joseph Broussard dit Beausoleil near present-day Moncton, wounding him. In September Charles Hardy and James Wolfe took 1,500 troops in nine vessels to Gaspé Bay and sent parties to Miramichi, Grande-Rivière, Pabos and Mont-Louis, destroying about 200 fishing vessels and taking some 200 prisoners.",
+   "narrative": "The British moved against Acadians who lived along the Petitcodiac or had taken refuge there from the earlier deportations. From June to November, Benoni Danks and Gorham's Rangers carried out the operation, Danks waging frontier warfare contrary to Governor Lawrence's direction. On 1 July Danks began pursuing Acadians on the river; near present-day Moncton his Rangers ambushed about 30 led by Joseph Broussard dit Beausoleil, of whom three were killed and scalped and the rest captured, and Broussard was seriously wounded. In September Charles Hardy and James Wolfe took 1,500 troops in nine vessels to Gaspé Bay and sent parties to Miramichi Bay, Grande-Rivière, Pabos and Mont-Louis; over the following weeks Hardy destroyed about 200 fishing vessels and took about 200 prisoners.",
    "positions": {
     "exiles-france": {
      "state": "hidden"
@@ -3622,16 +3194,32 @@
        45.8925
       ],
       [
-       -60.5,
-       46.7
+       -59.75,
+       46.05
+      ],
+      [
+       -59.95,
+       46.6
+      ],
+      [
+       -60.0,
+       47.35
       ],
       [
        -62.0,
-       47.2
+       48.0
       ],
       [
-       -64.0,
-       48.5
+       -63.9,
+       48.6
+      ],
+      [
+       -64.1,
+       48.68
+      ],
+      [
+       -64.3,
+       48.74
       ],
       [
        -64.5,
@@ -3682,13 +3270,7 @@
     "route-france": {
      "active": false
     },
-    "route-nantes": {
-     "active": false
-    },
     "stmalo": {
-     "active": false
-    },
-    "nantes": {
      "active": false
     },
     "portlajoye": {
@@ -3705,64 +3287,68 @@
        45.8925
       ],
       [
-       -60.155,
-       46.1619
+       -59.75,
+       46.05
       ],
       [
-       -60.3266,
-       46.4311
+       -59.95,
+       46.6
       ],
       [
-       -60.5,
-       46.7
+       -60.0,
+       47.35
       ],
       [
-       -60.8724,
-       46.8268
-      ],
-      [
-       -61.2465,
-       46.9524
-      ],
-      [
-       -61.6224,
-       47.0768
+       -60.9938,
+       47.6793
       ],
       [
        -62.0,
-       47.2
+       48.0
       ],
       [
-       -62.3264,
-       47.4191
+       -62.9444,
+       48.3039
       ],
       [
-       -62.6556,
-       47.6372
+       -63.9,
+       48.6
       ],
       [
-       -62.9875,
-       47.8543
+       -64.1,
+       48.68
       ],
       [
-       -63.3221,
-       48.0705
-      ],
-      [
-       -63.6596,
-       48.2858
-      ],
-      [
-       -64.0,
-       48.5
-      ],
-      [
-       -64.2492,
-       48.6653
+       -64.3,
+       48.74
       ],
       [
        -64.5,
        48.83
+      ],
+      [
+       -64.3,
+       48.74
+      ],
+      [
+       -64.1,
+       48.65
+      ],
+      [
+       -63.95,
+       48.4
+      ],
+      [
+       -64.3,
+       47.9
+      ],
+      [
+       -64.6,
+       47.4
+      ],
+      [
+       -64.9,
+       47.17
       ]
      ]
     },
@@ -3818,7 +3404,7 @@
    "id": "saintjohn",
    "title": "Up the Saint John River",
    "time": "Autumn 1758 to February 1759",
-   "narrative": "Colonel Robert Monckton led 1,150 soldiers with Ranger companies up the Saint John River, destroying Acadian settlements from the river's mouth, where Fort Frederick was built, through Grimross and Jemseg to the largest village, Sainte-Anne des Pays-Bas. On 18 February 1759 Lieutenant Moses Hazen and about fifteen men burned its 147 buildings and two churches, against the governor's orders. The Saint John valley, a refuge for those who had escaped in 1755, was emptied.",
+   "narrative": "Colonel Robert Monckton led British soldiers, with New England Rangers, up the Saint John River to destroy the Acadian settlements, raiding from the river's mouth, where Fort Frederick was built, through Grimross and Jemseg to the largest village, Sainte-Anne des Pays-Bas. On 18 February 1759 Lieutenant Moses Hazen and a party of Rangers, acting contrary to Governor Lawrence's direction, pillaged and burned its 147 buildings and two Catholic churches, in what has become known as the 'Ste Anne's Massacre'. Only a handful of Acadians were found there, as most had already fled north with their families. The Acadian militia under Joseph Godin-Bellefontaine ambushed the Rangers but was overwhelmed, and Godin refused to swear an oath even as the Rangers tortured and killed his daughter and three of his grandchildren in front of him. Most of the river's Acadians were refugees from the earlier deportations. The Acadians and Maliseet of the river surrendered after the fall of Quebec in September 1759, but in 1761 there were still 42 Acadians at Sainte-Anne and 10–12 at Grimross.",
    "positions": {
     "gulf-force": {
      "state": "hidden"
@@ -3843,12 +3429,28 @@
        44.649
       ],
       [
-       -64.0,
-       44.4
+       -63.53,
+       44.47
+      ],
+      [
+       -64.2,
+       44.1
+      ],
+      [
+       -64.6,
+       43.85
       ],
       [
        -65.6,
-       43.9
+       43.25
+      ],
+      [
+       -66.4,
+       43.35
+      ],
+      [
+       -66.6,
+       44.3
       ],
       [
        -66.059,
@@ -3986,9 +3588,9 @@
   },
   {
    "id": "restigouche",
-   "title": "The last camps at Restigouche",
+   "title": "The refugee camp at Restigouche",
    "time": "1760 to late 1761",
-   "narrative": "The remaining refugees gathered along the Baie des Chaleurs and the Restigouche River, where Boishébert kept a camp at Petit-Rochelle, probably near present-day Pointe-à-la-Croix. In late 1761, the year after the Battle of Restigouche, Captain Roderick Mackenzie and his force captured over 330 Acadians there. By this time most of the settled land had been given to New England Planters, who began to arrive in 1760, and the wartime Acadia the exiles had known was gone.",
+   "narrative": "Acadians took refuge along the Baie des Chaleurs and the Restigouche River, where Boishébert had a refugee camp at Petit-Rochelle, probably near present-day Pointe-à-la-Croix. Several hundred Acadians were captured at the camp: over 330 in late 1761, the year after the Battle of Restigouche, by Captain Roderick Mackenzie and his force, though another account ties the capture to the 1760 battle itself. Meanwhile, from 1760, much of the Acadians' former land was granted to New England Planters.",
    "positions": {
     "refugees": {
      "at": [
@@ -4007,16 +3609,44 @@
        47.03
       ],
       [
-       -64.8,
-       47.6
+       -65.1,
+       47.1
+      ],
+      [
+       -64.9,
+       47.17
+      ],
+      [
+       -64.6,
+       47.4
+      ],
+      [
+       -64.3,
+       47.9
+      ],
+      [
+       -64.55,
+       48.12
       ],
       [
        -65.0,
-       48.0
+       47.97
       ],
       [
-       -66.0,
-       48.07
+       -65.6,
+       47.88
+      ],
+      [
+       -66.1,
+       48.02
+      ],
+      [
+       -66.38,
+       48.085
+      ],
+      [
+       -66.55,
+       48.05
       ],
       [
        -66.68,
@@ -4045,7 +3675,7 @@
     {
      "name": "Charles Deschamps de Boishébert et de Raffetot",
      "wikidata": "Q2958896",
-     "role": "kept the refugee camp"
+     "role": "had a refugee camp at Petit-Rochelle"
     }
    ],
    "features": {
@@ -4054,7 +3684,7 @@
     },
     "settle-sj": {
      "active": true,
-     "state": "abandoned"
+     "state": "destroyed"
     },
     "sainteanne": {
      "active": false
@@ -4117,36 +3747,44 @@
        47.03
       ],
       [
-       -65.2483,
-       47.2204
+       -65.1,
+       47.1
       ],
       [
-       -65.0249,
-       47.4104
+       -64.9,
+       47.17
       ],
       [
-       -64.8,
-       47.6
+       -64.6,
+       47.4
       ],
       [
-       -64.8996,
-       47.8
+       -64.3,
+       47.9
+      ],
+      [
+       -64.55,
+       48.12
       ],
       [
        -65.0,
-       48.0
+       47.97
       ],
       [
-       -65.4997,
-       48.0361
+       -65.6,
+       47.88
       ],
       [
-       -66.0,
-       48.07
+       -66.1,
+       48.02
       ],
       [
-       -66.3402,
-       48.0405
+       -66.38,
+       48.085
+      ],
+      [
+       -66.55,
+       48.05
       ],
       [
        -66.68,
@@ -4160,7 +3798,7 @@
    "id": "france",
    "title": "Exile in Britain and France",
    "time": "1763",
-   "narrative": "With the Treaty of Paris in 1763 the deported who had been held in Britain, where some lived in crowded warehouses and suffered plague, were freed. Around 3,000 refugees gathered in French port cities, especially Nantes. Seventy-eight families were settled on Belle-Île-en-Mer off Brittany, and Louis XV offered land in Poitou to 626 families, the 'Grande Ligne'. About 1,500 accepted, but the soil was poor and by the end of 1775 most had left. Virginia's shipload had also been sent on to Britain.",
+   "narrative": "The Acadians Virginia had refused, sent on to Britain, were held there as prisoners until the Treaty of Paris in 1763. Many Acadians sent to Britain were housed in crowded warehouses and subject to plagues, while others were allowed to join local communities. About 3,000 Acadian refugees eventually gathered in France's port cities and went to Nantes. After the treaty, 78 families were settled on Belle-Île-en-Mer off Brittany, and Louis XV offered land in Poitou to 626 families, in a region they called La Grande Ligne. About 1,500 Acadians accepted, but the land proved infertile, and by the end of 1775 most had left.",
    "positions": {
     "exiles-france": {
      "at": [
@@ -4225,9 +3863,6 @@
     "belleile": {
      "active": true
     },
-    "falmouth": {
-     "active": true
-    },
     "poitou": {
      "active": true,
      "state": "new",
@@ -4285,348 +3920,15 @@
    }
   },
   {
-   "id": "south",
-   "title": "Georgia and Carolina exiles try to go home",
-   "time": "1760s",
-   "narrative": "Acadians in Georgia, led by Jacques Maurice Vigneau of Baie Verte, obtained passports from Governor John Reynolds, and South Carolina followed and supplied two vessels. After repeated groundings, the voyagers returned toward the Bay of Fundy, were captured on the way and imprisoned, and only 900 reached Acadia, under half of those who set out. About thirty fled a confinement island in February, and about a dozen are recorded as returning overland, a journey given as 6,800 km.",
-   "positions": {
-    "returnees": {
-     "at": [
-      -65.516,
-      44.742
-     ]
-    }
-   },
-   "moves": [
-    {
-     "unit": "returnees",
-     "type": "sail",
-     "path": [
-      [
-       -81.092,
-       32.079
-      ],
-      [
-       -79.94,
-       32.788
-      ],
-      [
-       -79.0,
-       32.6
-      ],
-      [
-       -75.5,
-       35.2
-      ],
-      [
-       -74.9,
-       38.8
-      ],
-      [
-       -70.2,
-       41.5
-      ],
-      [
-       -68.0,
-       42.8
-      ],
-      [
-       -66.6,
-       43.4
-      ],
-      [
-       -66.4,
-       44.25
-      ],
-      [
-       -65.516,
-       44.742
-      ]
-     ],
-     "conjectural": true
-    }
-   ],
-   "date": {
-    "year": 1764,
-    "month": 1
-   },
-   "camera": {
-    "center": [
-     -72.0,
-     39.0
-    ],
-    "zoom": 4.1
-   },
-   "entities": [
-    {
-     "name": "British America",
-     "wikidata": "Q258532",
-     "role": "the colonies they left",
-     "show": true
-    }
-   ],
-   "features": {
-    "stmalo": {
-     "active": false
-    },
-    "nantes": {
-     "active": false
-    },
-    "belleile": {
-     "active": false
-    },
-    "falmouth": {
-     "active": false
-    },
-    "poitou": {
-     "active": false
-    },
-    "savannah": {
-     "active": true
-    },
-    "charleston": {
-     "active": true
-    },
-    "route-return": {
-     "active": true,
-     "line": [
-      [
-       -81.092,
-       32.079
-      ],
-      [
-       -80.8057,
-       32.2572
-      ],
-      [
-       -80.5183,
-       32.4348
-      ],
-      [
-       -80.2297,
-       32.6117
-      ],
-      [
-       -79.94,
-       32.788
-      ],
-      [
-       -79.6894,
-       33.0693
-      ],
-      [
-       -79.4371,
-       33.35
-      ],
-      [
-       -79.1832,
-       33.6303
-      ],
-      [
-       -78.9277,
-       33.91
-      ],
-      [
-       -78.6705,
-       34.1893
-      ],
-      [
-       -78.4115,
-       34.4679
-      ],
-      [
-       -78.1509,
-       34.746
-      ],
-      [
-       -77.8885,
-       35.0236
-      ],
-      [
-       -77.6243,
-       35.3006
-      ],
-      [
-       -77.3582,
-       35.577
-      ],
-      [
-       -77.0904,
-       35.8528
-      ],
-      [
-       -76.8207,
-       36.128
-      ],
-      [
-       -76.549,
-       36.4026
-      ],
-      [
-       -76.2755,
-       36.6766
-      ],
-      [
-       -76.0,
-       36.95
-      ],
-      [
-       -75.8205,
-       37.259
-      ],
-      [
-       -75.6394,
-       37.5678
-      ],
-      [
-       -75.4569,
-       37.8763
-      ],
-      [
-       -75.2728,
-       38.1845
-      ],
-      [
-       -75.0872,
-       38.4924
-      ],
-      [
-       -74.9,
-       38.8
-      ],
-      [
-       -74.5515,
-       39.0143
-      ],
-      [
-       -74.201,
-       39.2275
-      ],
-      [
-       -73.8483,
-       39.4397
-      ],
-      [
-       -73.4934,
-       39.6508
-      ],
-      [
-       -73.1364,
-       39.8608
-      ],
-      [
-       -72.7772,
-       40.0697
-      ],
-      [
-       -72.4158,
-       40.2775
-      ],
-      [
-       -72.0521,
-       40.4842
-      ],
-      [
-       -71.6862,
-       40.6897
-      ],
-      [
-       -71.3181,
-       40.8941
-      ],
-      [
-       -70.9477,
-       41.0972
-      ],
-      [
-       -70.575,
-       41.2992
-      ],
-      [
-       -70.2,
-       41.5
-      ],
-      [
-       -69.8396,
-       41.7196
-      ],
-      [
-       -69.4767,
-       41.938
-      ],
-      [
-       -69.1113,
-       42.1553
-      ],
-      [
-       -68.7434,
-       42.3714
-      ],
-      [
-       -68.373,
-       42.5863
-      ],
-      [
-       -68.0,
-       42.8
-      ],
-      [
-       -67.6526,
-       42.9516
-      ],
-      [
-       -67.3034,
-       43.1021
-      ],
-      [
-       -66.9526,
-       43.2516
-      ],
-      [
-       -66.6,
-       43.4
-      ],
-      [
-       -66.534,
-       43.6834
-      ],
-      [
-       -66.4673,
-       43.9667
-      ],
-      [
-       -66.4,
-       44.25
-      ],
-      [
-       -66.1355,
-       44.484
-      ],
-      [
-       -65.8688,
-       44.7173
-      ],
-      [
-       -65.6,
-       44.95
-      ]
-     ]
-    }
-   }
-  },
-  {
    "id": "order",
    "title": "The order-in-council of 1764",
    "time": "11 July 1764",
-   "narrative": "On 11 July 1764 the British government allowed the Acadians to return to British territory in small isolated groups, provided each took an unqualified oath. Their lands had been forfeited and were often already granted to the New England Planters, so many became fishermen on Nova Scotia's French Shore, and others were scattered along eastern New Brunswick and the Gulf shore. A 1764 census counted 2,600 still in Nova Scotia. Of some 14,100 Acadians about 11,500 were deported and 5,000 died. Other exiles later reached Spanish Louisiana, where their descendants became the Cajuns.",
+   "narrative": "On 11 July 1764 the British government allowed the Acadians to return to British territory in small isolated groups, provided each took an unqualified oath. Their lands had been forfeited and were often already granted to the New England Planters, so many became fishermen on the west coast of Nova Scotia, the French Shore, and the British authorities scattered others in groups along the shores of eastern New Brunswick and the Gulf of St. Lawrence. A 1764 census counted 2,600 Acadians who had eluded capture still in Nova Scotia. Of an estimated 14,100 Acadians, about 11,500 had been deported and 5,000 of them had died. Many of those deported to Britain and France later went to Spanish Louisiana, where 'Acadians' eventually became 'Cajuns'.",
    "positions": {
-    "returnees": {
-     "state": "hidden"
-    },
     "settlers": {
      "at": [
-      -65.516,
-      44.742
+      -66.0,
+      44.2
      ]
     }
    },
@@ -4640,16 +3942,16 @@
        44.649
       ],
       [
-       -64.2,
+       -64.3,
+       44.75
+      ],
+      [
+       -65.2,
        44.4
       ],
       [
-       -65.1,
-       44.1
-      ],
-      [
-       -65.516,
-       44.742
+       -66.0,
+       44.2
       ]
      ],
      "conjectural": true
@@ -4668,12 +3970,6 @@
    },
    "entities": [
     {
-     "name": "Nova Scotia",
-     "wikidata": "Q1952",
-     "role": "where the returnees went",
-     "show": false
-    },
-    {
      "name": "Kingdom of Great Britain",
      "wikidata": "Q161885",
      "role": "issued the order",
@@ -4681,63 +3977,21 @@
     }
    ],
    "features": {
-    "route-return": {
+    "stmalo": {
      "active": false
     },
-    "savannah": {
+    "nantes": {
      "active": false
     },
-    "charleston": {
+    "belleile": {
      "active": false
     },
-    "settle-fundy": {
-     "state": "recovered",
-     "area": [
-      [
-       -65.4606,
-       43.3407
-      ],
-      [
-       -65.5266,
-       43.284
-      ],
-      [
-       -65.6591,
-       43.2673
-      ],
-      [
-       -65.7681,
-       43.3247
-      ],
-      [
-       -65.793,
-       43.3967
-      ],
-      [
-       -65.693,
-       44.7489
-      ],
-      [
-       -65.6345,
-       44.8357
-      ],
-      [
-       -65.5064,
-       44.8677
-      ],
-      [
-       -65.4096,
-       44.8428
-      ],
-      [
-       -65.3488,
-       44.7839
-      ],
-      [
-       -65.0248,
-       44.0954
-      ]
-     ]
+    "poitou": {
+     "active": false
+    },
+    "french-shore": {
+     "active": true,
+     "state": "new"
     }
    }
   }

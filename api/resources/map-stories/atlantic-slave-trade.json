@@ -9,12 +9,12 @@
  "chronicle": {
   "slug": "the-atlantic-slave-trade-c-1441-1750-ce"
  },
- "title": "The Atlantic slave trade, 1501–1867",
- "date_label": "16th–19th century",
- "year": 1501,
+ "title": "The Atlantic slave trade, 1441–1867",
+ "date_label": "15th–19th century",
+ "year": 1441,
  "period": {
   "start": {
-   "year": 1501
+   "year": 1441
   },
   "end": {
    "year": 1867
@@ -27,9 +27,9 @@
   ],
   "zoom": 2.7
  },
- "intro": "Between the sixteenth and nineteenth centuries about 12.5 million people were taken from Africa and put on ships bound for the Americas; some 10.7 million survived the crossing. It was a forced migration: the people were seized in war and raids, sold on the African coast, carried in chains and sold again on arrival to labour on plantations and in mines. Portugal, Britain, Spain, France, the Netherlands, the United States and Denmark ran the traffic, with African rulers and merchants as suppliers. This map follows the lanes from the Portuguese beginnings to the last voyage to Cuba in 1867, the main regions of embarkation and arrival, the triangle of goods, and the long campaign of abolition.",
- "outcome": "About 12.5 million people were embarked and about 10.7 million landed; Britain and the United States banned the trade in 1807 and the illegal traffic lasted until 1867.",
- "uncertainty": "Every sea lane is schematic, drawn through named capes and passages, and the embarkation and destination regions are hulls round named ports, not borders; the Bight of Biafra label is the mainstream geography, while the text read names Bonny and Calabar. Totals differ by source: 12.5 million embarked and 10.7 million landed (Anderson), 12.75 million loaded (lead), 12 million and 10.5 million (Manning); deaths at sea 1.8 million, up to 2 million, or 1.5 million. After 1807 the text gives both 3.2 million and over 3.5 million for 1810–1860. Hawkins's first voyage is dated 1562 by Hakluyt's account and 1564 elsewhere. No regional figures are drawn; the Mozambique trade has no figures in the sources used.",
+ "intro": "Between the sixteenth and nineteenth centuries some 12 to 12.75 million people, by different estimates, were taken from Africa and put on ships bound for the Americas, and up to two million of them died on the voyage. It was a forced migration: the people were seized in war and raids, sold on the African coast, carried in chains and sold again on arrival to labour on plantations and in mines. Portugal, Britain, Spain, France, the Netherlands, the United States and Denmark ran the traffic, with African rulers and merchants as suppliers. The story follows the lanes from the Portuguese beginnings in the 1440s to the last voyage to Cuba in 1867, the main regions of embarkation and arrival, the triangle of goods, and the long campaign of abolition.",
+ "outcome": "Richard Anderson and colleagues estimate that about 12.5 million people were carried off and about 10.7 million survived the voyage; Britain and the United States banned the trade in 1807, and the illegal traffic to Cuba lasted until 1867.",
+ "uncertainty": "Sea lanes are schematic lines through named capes and passages; embarkation and arrival regions are hulls round named ports, not borders (the Bight of Biafra round Bonny and Calabar); ships are illustrative. The beginning is dated variously: Prince Henry's ships brought enslaved people from West Africa from 1441; Arlindo Caldeira says historians recognise the Lagos landing of 1444 as the beginning; the trade to the Americas began in the 16th century. The Royal African Company is dated to 1672 or 1660, and the loss of its monopoly to 1698 or 1697. Totals differ: Richard Anderson and colleagues give 12.5 million carried off and 10.7 million surviving; another current estimate, 12.75 million loaded and up to 2 million dead on the voyage; Patrick Manning, about 12 million, 1.5 million dying on board and 10.5 million arriving; at least 1.8 million were buried at sea. Unsourced figures for the illegal period give 3.2 million embarked after 1807, 2.8 million surviving and 175,000 liberated by mostly British naval vessels, or over 3.5 million carried in 1810–1860, 850,000 in the 1820s. The West Africa Squadron alone is credited with seizing about 1,600 ships and freeing 150,000 people in 1807–1860; its impact is debated. Walter Rodney saw the trade as a demographic disaster that left Africa permanently disadvantaged; John Thornton argues that African states and elites took part voluntarily and that it was not nearly as critical to the African economy as such scholars believed.",
  "legend": [
   {
    "swatch": "#b91c1c",
@@ -64,8 +64,18 @@
    "kind": "web"
   },
   {
-   "title": "Portuguese Mozambique — Wikipedia",
-   "url": "https://en.wikipedia.org/wiki/Portuguese_Mozambique",
+   "title": "Dutch West India Company — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dutch_West_India_Company",
+   "kind": "web"
+  },
+  {
+   "title": "West Africa Squadron — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/West_Africa_Squadron",
+   "kind": "web"
+  },
+  {
+   "title": "Royal African Company — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Royal_African_Company",
    "kind": "web"
   }
  ],
@@ -105,11 +115,6 @@
    "id": "squadron",
    "kind": "fleet",
    "label": "West Africa Squadron"
-  },
-  {
-   "id": "ship-moz",
-   "kind": "ship",
-   "label": "Slave ship from Mozambique"
   },
   {
    "id": "ship-last",
@@ -252,20 +257,6 @@
    "entity": {
     "name": "Benguela",
     "wikidata": "Q214248"
-   }
-  },
-  {
-   "id": "mozambique-island",
-   "kind": "port",
-   "label": "Island of Mozambique",
-   "at": [
-    40.73278,
-    -15.03667
-   ],
-   "active": false,
-   "entity": {
-    "name": "Mozambique Island",
-    "wikidata": "Q331099"
    }
   },
   {
@@ -874,40 +865,6 @@
    "active": false,
    "conjectural": true,
    "bidirectional": true
-  },
-  {
-   "id": "r-bight-sao-tome",
-   "kind": "route",
-   "route_kind": "migration",
-   "label": "Bight of Biafra to São Tomé (forced)",
-   "line": [
-    [
-     7.1667,
-     4.4333
-    ],
-    [
-     7.0332,
-     3.7167
-    ],
-    [
-     6.9,
-     3.0
-    ],
-    [
-     6.8427,
-     2.1125
-    ],
-    [
-     6.7855,
-     1.225
-    ],
-    [
-     6.7283,
-     0.3375
-    ]
-   ],
-   "active": false,
-   "conjectural": true
   },
   {
    "id": "r-sao-tome-hispaniola",
@@ -1570,104 +1527,6 @@
    "conjectural": true
   },
   {
-   "id": "r-to-luanda",
-   "kind": "route",
-   "route_kind": "migration",
-   "label": "São Tomé to Luanda and Benguela",
-   "line": [
-    [
-     6.7283,
-     0.3375
-    ],
-    [
-     7.1521,
-     -0.375
-    ],
-    [
-     7.576,
-     -1.0875
-    ],
-    [
-     8.0,
-     -1.8
-    ],
-    [
-     8.4991,
-     -2.5003
-    ],
-    [
-     8.9986,
-     -3.2005
-    ],
-    [
-     9.4989,
-     -3.9004
-    ],
-    [
-     10.0,
-     -4.6
-    ],
-    [
-     10.3326,
-     -5.2669
-    ],
-    [
-     10.6659,
-     -5.9335
-    ],
-    [
-     11.0,
-     -6.6
-    ],
-    [
-     11.465,
-     -7.3672
-    ],
-    [
-     11.9316,
-     -8.1339
-    ],
-    [
-     12.4,
-     -8.9
-    ],
-    [
-     13.23,
-     -8.815
-    ],
-    [
-     13.0652,
-     -9.3075
-    ],
-    [
-     12.9,
-     -9.8
-    ],
-    [
-     12.8501,
-     -10.65
-    ],
-    [
-     12.8,
-     -11.5
-    ],
-    [
-     12.8,
-     -12.0
-    ],
-    [
-     12.8,
-     -12.5
-    ],
-    [
-     13.4167,
-     -12.55
-    ]
-   ],
-   "active": false,
-   "conjectural": true
-  },
-  {
    "id": "r-luanda-salvador",
    "kind": "route",
    "route_kind": "migration",
@@ -1925,7 +1784,7 @@
    "id": "r-benguela-rio",
    "kind": "route",
    "route_kind": "migration",
-   "label": "Benguela to Rio (forced crossing)",
+   "label": "Angola to Rio (forced crossing)",
    "line": [
     [
      13.4167,
@@ -2166,432 +2025,6 @@
     [
      -39.054,
      -23.448
-    ],
-    [
-     -40.0,
-     -23.5
-    ],
-    [
-     -40.7508,
-     -23.4554
-    ],
-    [
-     -41.5011,
-     -23.4072
-    ],
-    [
-     -42.2509,
-     -23.3554
-    ],
-    [
-     -43.0,
-     -23.3
-    ],
-    [
-     -43.2056,
-     -22.9111
-    ]
-   ],
-   "active": false,
-   "conjectural": true
-  },
-  {
-   "id": "r-mozambique-rio",
-   "kind": "route",
-   "route_kind": "migration",
-   "label": "Mozambique to Rio by the Cape (forced)",
-   "line": [
-    [
-     40.7328,
-     -15.0367
-    ],
-    [
-     40.9869,
-     -15.6914
-    ],
-    [
-     41.2426,
-     -16.3459
-    ],
-    [
-     41.5,
-     -17.0
-    ],
-    [
-     41.0726,
-     -17.782
-    ],
-    [
-     40.6414,
-     -18.5631
-    ],
-    [
-     40.2063,
-     -19.3433
-    ],
-    [
-     39.767,
-     -20.1223
-    ],
-    [
-     39.3233,
-     -20.9003
-    ],
-    [
-     38.875,
-     -21.6771
-    ],
-    [
-     38.4219,
-     -22.4527
-    ],
-    [
-     37.9636,
-     -23.227
-    ],
-    [
-     37.5,
-     -24.0
-    ],
-    [
-     36.9823,
-     -24.7592
-    ],
-    [
-     36.4582,
-     -25.5166
-    ],
-    [
-     35.9275,
-     -26.2722
-    ],
-    [
-     35.3898,
-     -27.0257
-    ],
-    [
-     34.8449,
-     -27.7772
-    ],
-    [
-     34.2924,
-     -28.5265
-    ],
-    [
-     33.732,
-     -29.2735
-    ],
-    [
-     33.1634,
-     -30.0182
-    ],
-    [
-     32.5862,
-     -30.7604
-    ],
-    [
-     32.0,
-     -31.5
-    ],
-    [
-     31.1518,
-     -32.0246
-    ],
-    [
-     30.2938,
-     -32.5435
-    ],
-    [
-     29.426,
-     -33.0565
-    ],
-    [
-     28.548,
-     -33.5634
-    ],
-    [
-     27.6597,
-     -34.0641
-    ],
-    [
-     26.761,
-     -34.5582
-    ],
-    [
-     25.8516,
-     -35.0458
-    ],
-    [
-     24.9313,
-     -35.5264
-    ],
-    [
-     24.0,
-     -36.0
-    ],
-    [
-     22.9898,
-     -35.9222
-    ],
-    [
-     21.9817,
-     -35.8359
-    ],
-    [
-     20.9759,
-     -35.7413
-    ],
-    [
-     19.9726,
-     -35.6383
-    ],
-    [
-     18.972,
-     -35.527
-    ],
-    [
-     17.9742,
-     -35.4074
-    ],
-    [
-     16.9795,
-     -35.2797
-    ],
-    [
-     15.9881,
-     -35.1439
-    ],
-    [
-     15.0,
-     -35.0
-    ],
-    [
-     14.0043,
-     -34.6797
-    ],
-    [
-     13.0164,
-     -34.3513
-    ],
-    [
-     12.0363,
-     -34.0151
-    ],
-    [
-     11.064,
-     -33.6711
-    ],
-    [
-     10.0995,
-     -33.3196
-    ],
-    [
-     9.1428,
-     -32.9607
-    ],
-    [
-     8.194,
-     -32.5946
-    ],
-    [
-     7.253,
-     -32.2214
-    ],
-    [
-     6.3197,
-     -31.8413
-    ],
-    [
-     5.3942,
-     -31.4544
-    ],
-    [
-     4.4763,
-     -31.061
-    ],
-    [
-     3.5661,
-     -30.661
-    ],
-    [
-     2.6634,
-     -30.2548
-    ],
-    [
-     1.7682,
-     -29.8425
-    ],
-    [
-     0.8804,
-     -29.4242
-    ],
-    [
-     0.0,
-     -29.0
-    ],
-    [
-     -0.994,
-     -28.8567
-    ],
-    [
-     -1.9852,
-     -28.7061
-    ],
-    [
-     -2.9735,
-     -28.5483
-    ],
-    [
-     -3.9588,
-     -28.3833
-    ],
-    [
-     -4.9409,
-     -28.2113
-    ],
-    [
-     -5.9198,
-     -28.0323
-    ],
-    [
-     -6.8954,
-     -27.8464
-    ],
-    [
-     -7.8676,
-     -27.6537
-    ],
-    [
-     -8.8363,
-     -27.4542
-    ],
-    [
-     -9.8015,
-     -27.248
-    ],
-    [
-     -10.7631,
-     -27.0352
-    ],
-    [
-     -11.7209,
-     -26.816
-    ],
-    [
-     -12.675,
-     -26.5903
-    ],
-    [
-     -13.6253,
-     -26.3582
-    ],
-    [
-     -14.5717,
-     -26.12
-    ],
-    [
-     -15.5142,
-     -25.8755
-    ],
-    [
-     -16.4528,
-     -25.625
-    ],
-    [
-     -17.3874,
-     -25.3686
-    ],
-    [
-     -18.318,
-     -25.1062
-    ],
-    [
-     -19.2446,
-     -24.8381
-    ],
-    [
-     -20.1671,
-     -24.5643
-    ],
-    [
-     -21.0856,
-     -24.2849
-    ],
-    [
-     -22.0,
-     -24.0
-    ],
-    [
-     -22.9487,
-     -24.0262
-    ],
-    [
-     -23.8977,
-     -24.0466
-    ],
-    [
-     -24.8469,
-     -24.0611
-    ],
-    [
-     -25.7964,
-     -24.0698
-    ],
-    [
-     -26.7459,
-     -24.0726
-    ],
-    [
-     -27.6954,
-     -24.0695
-    ],
-    [
-     -28.6448,
-     -24.0606
-    ],
-    [
-     -29.5941,
-     -24.0459
-    ],
-    [
-     -30.5431,
-     -24.0252
-    ],
-    [
-     -31.4917,
-     -23.9988
-    ],
-    [
-     -32.4399,
-     -23.9665
-    ],
-    [
-     -33.3876,
-     -23.9284
-    ],
-    [
-     -34.3347,
-     -23.8845
-    ],
-    [
-     -35.2811,
-     -23.8347
-    ],
-    [
-     -36.2267,
-     -23.7793
-    ],
-    [
-     -37.1715,
-     -23.718
-    ],
-    [
-     -38.1154,
-     -23.651
-    ],
-    [
-     -39.0582,
-     -23.5784
     ],
     [
      -40.0,
@@ -3794,7 +3227,7 @@
    "id": "reg-bight-biafra",
    "kind": "region",
    "region_kind": "extent",
-   "label": "Bonny and Calabar coast (Bight of Biafra)",
+   "label": "Bight of Biafra (Bonny and Calabar)",
    "area": [
     [
      7.2589,
@@ -3913,68 +3346,6 @@
     [
      15.5607,
      -12.2168
-    ]
-   ],
-   "active": false,
-   "conjectural": true
-  },
-  {
-   "id": "reg-south-east",
-   "kind": "region",
-   "region_kind": "extent",
-   "label": "Mozambique coast",
-   "area": [
-    [
-     40.0537,
-     -16.3696
-    ],
-    [
-     37.4859,
-     -17.2244
-    ],
-    [
-     37.359,
-     -17.1799
-    ],
-    [
-     37.2982,
-     -17.1155
-    ],
-    [
-     37.2651,
-     -16.9902
-    ],
-    [
-     37.7737,
-     -14.9476
-    ],
-    [
-     37.8702,
-     -14.8134
-    ],
-    [
-     37.9921,
-     -14.7753
-    ],
-    [
-     40.5894,
-     -14.6754
-    ],
-    [
-     40.6764,
-     -14.6877
-    ],
-    [
-     40.783,
-     -14.7612
-    ],
-    [
-     40.8316,
-     -14.8788
-    ],
-    [
-     40.8068,
-     -15.0031
     ]
    ],
    "active": false,
@@ -4448,9 +3819,9 @@
  "steps": [
   {
    "id": "portugal-guinea",
-   "title": "Portugal's trade and the first crossing",
-   "time": "1501–1525",
-   "narrative": "Europeans had bought and seized people on the Guinea coast since the 1440s: in 1441 captains of Prince Henry's took twelve at Cape Blanc, and in 1444 six caravels landed 235 at Lagos. Ivana Elbl reckons that between 1450 and 1521 Portugal shipped about 2,164 people a year, some 155,800 in all, to Portugal and the sugar islands. By 1494 the Portuguese crown had agreements with coastal rulers. The Atlantic crossing itself began in 1525, when people were carried from Portuguese São Tomé to Hispaniola. Spain was barred from African ports by the Treaty of Tordesillas and relied on Portuguese ships. Every one of these people was bought, held and shipped against their will.",
+   "title": "Portugal's early trade and the direct crossing",
+   "time": "1441–1525",
+   "narrative": "Europeans had bought and seized people on the West African coast since the 1440s: in 1441 captains of Prince Henry's took twelve at Cape Blanc, and in 1444 six caravels landed 235 at Lagos. Ivana Elbl estimates that between 1450 and 1521 this early, Portuguese-dominated trade shipped an average of 2,164 people a year, some 155,800 in all. By 1494 the Portuguese crown had agreements with coastal rulers. From 1525 people were carried directly from Portuguese São Tomé across the Atlantic to Hispaniola. Spain was barred from African ports by the Treaty of Tordesillas and relied on Portuguese ships.",
    "positions": {
     "ship-1525": {
      "at": [
@@ -4526,7 +3897,7 @@
     }
    ],
    "date": {
-    "year": 1501,
+    "year": 1441,
     "end": {
      "year": 1525
     }
@@ -4561,25 +3932,13 @@
      "role": "depot for the crossing, from 1525"
     },
     {
-     "name": "Santo Domingo",
-     "wikidata": "Q34820",
-     "role": "first American landfall of the direct voyages"
+     "name": "Hispaniola",
+     "wikidata": "Q25277",
+     "role": "goal of the direct voyages from São Tomé, from 1525"
     }
    ],
    "features": {
     "lisbon": {
-     "active": true
-    },
-    "goree": {
-     "active": true
-    },
-    "elmina": {
-     "active": true
-    },
-    "ouidah": {
-     "active": true
-    },
-    "bonny": {
      "active": true
     },
     "sao-tome": {
@@ -4589,9 +3948,6 @@
      "active": true
     },
     "r-lisbon-guinea": {
-     "active": true
-    },
-    "r-bight-sao-tome": {
      "active": true
     },
     "r-sao-tome-hispaniola": {
@@ -4604,7 +3960,7 @@
    "id": "kongo-hawkins",
    "title": "Kongo's protest and Hawkins's voyages",
    "time": "1526–1567",
-   "narrative": "In 1526 Afonso I of Kongo wrote to King João III of Portugal that his own people were being kidnapped and sold. The Spanish colonies kept asking for labour: some 1,000 Black people lived in greater Peru by the late 1530s and about 3,000 by the 1550s. English ships then joined in. John Hawkins sailed to Sierra Leone in 1562 and, by Hakluyt's account, took 300 Africans to Hispaniola; in 1564 he took more than 400, partly by direct capture and partly by purchase from the Portuguese, and reached Borburata in Venezuela on 3 April 1565. His third voyage, in 1567, ended in disaster.",
+   "narrative": "Afonso I of Kongo complained that Portuguese slave traders were kidnapping his people, and in 1526, suspecting the Portuguese of receiving illegally enslaved people to sell, he wrote to King João III of Portugal imploring him to stop it. In the Spanish colonies, Matthew Restall estimates there were probably a thousand Black people in greater Peru by the late 1530s; by the 1550s there were some 3,000 in Peru. English ships also joined in. John Hawkins sailed to Sierra Leone in 1562 and, by Hakluyt's account, took 300 Africans to Hispaniola; in 1564 he took more than 400, partly by direct capture and partly by purchase from the Portuguese, and reached Borburata in Venezuela on 3 April 1565. His third voyage, in 1567, ended in disaster.",
    "positions": {
     "ship-1525": {
      "state": "hidden"
@@ -4671,7 +4027,7 @@
     {
      "name": "Kingdom of Kongo",
      "wikidata": "Q796583",
-     "role": "Afonso I protested the kidnappings, 1526",
+     "role": "Afonso I wrote to João III, 1526",
      "show": true
     },
     {
@@ -4680,9 +4036,9 @@
      "role": "began the English slave trade, 1562"
     },
     {
-     "name": "Santo Domingo",
-     "wikidata": "Q34820",
-     "role": "Hispaniola"
+     "name": "Hispaniola",
+     "wikidata": "Q25277",
+     "role": "Hawkins's destination, 1562"
     }
    ],
    "features": {
@@ -4696,7 +4052,7 @@
    "id": "brazil-asiento",
    "title": "Brazil, Angola and the asiento",
    "time": "1560–1640",
-   "narrative": "Around 1560 the Portuguese began carrying people to Brazil. In 1571 Portugal, backed by Kongo, took control of south-western Angola, and from 1580 to 1640 the Iberian crowns were united. Spain licensed the supply of its colonies through the asiento, awarded to Genoese bankers, then to Portuguese contractors. Cartagena, Veracruz, Buenos Aires and Hispaniola received most of the arrivals, mainly from Angola, and Mexico was Spanish America's largest market until the mid-17th century. David Eltis counts 439,500 people carried in Portuguese ships in 1601–1650, before about 20 per cent mortality on the short South Atlantic route.",
+   "narrative": "Around 1560 the Portuguese began carrying people to Brazil. In 1571 Portugal, backed by Kongo, took control of south-western Angola, and from 1580 to 1640 the Iberian crowns were united. Spain licensed the supply of its colonies through the asiento, awarded to Genoese merchant bankers and to Portuguese contractors. Cartagena, Veracruz, Buenos Aires and Hispaniola received most of the arrivals, mainly from Angola, and Mexico was Spanish America's largest market until the mid-17th century. David Eltis counts 439,500 people carried in Portuguese ships in 1601–1650, before about 20 per cent mortality on the short South Atlantic route.",
    "positions": {
     "ship-hawkins": {
      "state": "hidden"
@@ -4819,9 +4175,6 @@
     "buenos-aires": {
      "active": true
     },
-    "r-to-luanda": {
-     "active": true
-    },
     "r-luanda-salvador": {
      "active": true
     },
@@ -4838,7 +4191,7 @@
    "id": "dutch-rivals",
    "title": "The Dutch and the end of the Iberian grip",
    "time": "1621–1674",
-   "narrative": "The Dutch West India Company was chartered in 1621, and the Dutch sugar colony of Dutch Brazil centred on Recife drew on the traffic. In Angola the queen Nzinga, at war with Portugal from 1626, later allied with the company and between 1641 and 1647 won back much of Ndongo. After Portugal broke from the Iberian Union in 1640, Spain's own traffic shrank to trivial levels from 1641, and the trade was opened to Spain's enemies, so the Dutch, French and English took a large share. A New West India Company took a deeper part in the trade in 1674.",
+   "narrative": "The Dutch West India Company was chartered in 1621, and Dutch Brazil, a sugar colony the Dutch lost with the recapture of Recife in 1654, drew on the traffic. In Angola the queen Nzinga, at war with Portugal from 1626, later allied with the company and between 1641 and 1647 won back much of Ndongo. After Portugal broke from the Iberian Union in 1640, Spain's own traffic shrank to trivial levels from 1641, and the trade was opened to Spain's enemies, so the Dutch, French and English took a large share. A New West India Company took a deeper part in the trade in 1674.",
    "positions": {
     "ship-south": {
      "state": "hidden"
@@ -4882,12 +4235,12 @@
     {
      "name": "Recife",
      "wikidata": "Q48344",
-     "role": "centre of Dutch Brazil"
+     "role": "Dutch until recaptured, 1654"
     },
     {
      "name": "Amsterdam",
      "wikidata": "Q727",
-     "role": "the company's home city"
+     "role": "sent 8 of the company's 19 directors"
     }
    ],
    "features": {
@@ -4904,7 +4257,7 @@
    "id": "england-france",
    "title": "England and France reach the coast",
    "time": "1672–1698",
-   "narrative": "The Royal African Company was founded in 1672. From 1677 the French Compagnie du Sénégal housed the people it bought on Gorée. The English company sold to all comers from its factories at Kingston in Jamaica and Bridgetown in Barbados, and in 1682 Spain let its governors at Havana, Porto Bello, Panama and Cartagena buy people from Jamaica. By the 1690s the English were shipping the most from Guinea. When the company lost its monopoly in 1698, merchants of Bristol and Liverpool crowded in. The northern wheel of winds and currents now carried most voyages to the Caribbean.",
+   "narrative": "The Royal African Company was founded in 1672. From 1677 the French Compagnie du Sénégal housed the people it bought on Gorée. The English company sold to all comers from its factories at Kingston in Jamaica and Bridgetown in Barbados, and in 1682 Spain let its governors at Havana, Porto Bello, Panama and Cartagena buy people from Jamaica. By the 1690s the English were shipping the most from Guinea. When the company lost its monopoly in 1698, merchants of Bristol and Liverpool became increasingly involved. The northern wheel of winds and currents, which David Eltis describes as linking western Europe and West Africa with the Caribbean and North America, was dominated by the English.",
    "positions": {
     "ship-north": {
      "at": [
@@ -4998,15 +4351,21 @@
     {
      "name": "Bristol",
      "wikidata": "Q23154",
-     "role": "entered the trade after 1698"
+     "role": "more involved after 1698"
     },
     {
      "name": "Liverpool",
      "wikidata": "Q24826",
-     "role": "entered the trade after 1698"
+     "role": "more involved after 1698"
     }
    ],
    "features": {
+    "goree": {
+     "active": true
+    },
+    "elmina": {
+     "active": true
+    },
     "cape-coast": {
      "active": true
     },
@@ -5129,7 +4488,7 @@
     {
      "name": "Cap-Haïtien",
      "wikidata": "Q216835",
-     "role": "port of Saint-Domingue"
+     "role": "capital of Saint-Domingue, 1711–1770"
     }
    ],
    "features": {
@@ -5146,7 +4505,7 @@
    "id": "slave-coast",
    "title": "Dahomey and the suppliers on the coast",
    "time": "1724–1727",
-   "narrative": "Africans were not only victims: rulers, merchants and military elites sold captives, mostly taken in war, and Europeans seldom raided themselves. In the Bight of Benin constant wars fed the trade, and King Agaja of Dahomey conquered Allada in 1724 and Whydah in 1727, making the sale of captives a state monopoly. Bonny was the predominant market, and the Loango kingdoms kept Europeans out of forts. Marches to the coast killed 10 to 15 per cent of captives on average, and far more in Angola, before anyone reached a ship.",
+   "narrative": "African rulers, traders and military aristocrats played a direct role in the trade, selling captives taken in wars; Europeans were involved in some raiding, but it was uncommon and discouraged. Patrick Manning points to the constant wars in the Bight of Benin in the late 17th and early 18th centuries, when its exports were greatest. King Agaja of Dahomey conquered Allada in 1724 and Whydah in 1727, after which, according to Falola and Warnock, slavery became a state monopoly. Bonny, in what is now Nigeria, became the predominant slave market in Africa, while, as Ana Lucia Araujo notes, the three kingdoms of the Loango coast never let a European power build forts or permanent trading posts. Michael A. Gomez puts deaths between capture and the coastal barracoons at 10 to 15 per cent on average and as high as 40 per cent in Angola; Nathan Nunn gives 10 to 50 per cent for the forced marches to the ports.",
    "positions": {
     "ship-british": {
      "state": "hidden"
@@ -5189,6 +4548,12 @@
     }
    ],
    "features": {
+    "ouidah": {
+     "active": true
+    },
+    "bonny": {
+     "active": true
+    },
     "calabar": {
      "active": true
     },
@@ -5203,9 +4568,9 @@
   },
   {
    "id": "triangle",
-   "title": "The triangular trade at its height",
+   "title": "The triangular trade and the peak of the traffic",
    "time": "1750–1790",
-   "narrative": "In the triangular trade a ship left Europe with guns, gunpowder, alcohol and Indian cloth, exchanged them on the African coast for people, carried them across the Atlantic, and came home with sugar, tobacco, cotton, coffee and rum. Liverpool alone landed more than 1,171,000 people in the New World, but ships from Rio de Janeiro, Salvador and Recife together carried more than those of London, Liverpool, Bristol and Nantes. Thomas Kitchin put the Caribbean intake at 52,000 a year in 1778, and Saint-Domingue took some 30,000 a year before the French Revolution. The traffic peaked in the last two decades of the century.",
+   "narrative": "In the triangular trade a ship left Europe with guns, gunpowder, alcohol and Indian cloth, exchanged them on the African coast for people, carried them across the Atlantic, and came home with sugar, tobacco, cotton, coffee and rum. Kenneth Morgan estimates that over the whole British trade Liverpool ships delivered more than 1,171,000 people to the New World, but ships from Rio de Janeiro, Salvador and Recife together carried more than those of London, Liverpool, Bristol and Nantes. Thomas Kitchin put the Caribbean intake at 52,000 a year in 1778, and Frank Moya Pons writes that Saint-Domingue's planters imported an average of 30,000 a year before the French Revolution. The traffic peaked in the last two decades of the century.",
    "positions": {
     "ship-liverpool": {
      "at": [
@@ -5373,7 +4738,7 @@
    "id": "middle-passage",
    "title": "The Middle Passage",
    "time": "January 1789",
-   "narrative": "The crossing was the middle leg of the triangle. In January 1789 the abolition society published the plan of the Liverpool ship Brooks, which has come to stand for the horror; it carried more than double the usual number, which was about 267 captives for a British vessel and 325 for a French one. People were packed below for weeks, force-fed if they refused food, and made to exercise on deck. Up to two million died at sea, and about 1.8 million at least were buried at sea. Voyages that took two and a half months in the 1700s were shorter in the 1800s, and mortality fell with them.",
+   "narrative": "The crossing was the middle leg of the triangle. In January 1789 the abolition society published the plan of the Liverpool ship Brooks, which has come to stand for the horror; the unusually large Brooks carried more than double the average British vessel, which held about 267 captives (French slavers about 325). People were packed into tight, unsanitary spaces for months at a time, force-fed if they tried to starve themselves, and made to \"dance\" on deck as exercise. Estimates of deaths at sea run from Patrick Manning's 1.5 million to up to two million. Raymond Cohn found that mortality fell as voyages grew shorter: many took at least two and a half months in the 18th century, two months at most in the 19th.",
    "positions": {
     "ship-liverpool": {
      "state": "hidden"
@@ -5463,7 +4828,7 @@
    "id": "revolution-bans",
    "title": "Revolution and the first bans",
    "time": "1791–1804",
-   "narrative": "In August 1791 the enslaved of Saint-Domingue rose in the revolution that ended in 1804 with Haiti's independence. Denmark passed the first law against the trade in 1792, to take effect in 1803, and Congress barred the outfitting of US ships for it in 1794. William Wilberforce had been leading the fight in Parliament since 1789. In Africa, Granville Sharp's colony of Freetown began with 459 settlers in 1787 and passed to the Sierra Leone Company in 1791; in 1792 some 1,200 Black Loyalists came from Nova Scotia.",
+   "narrative": "In August 1791 the enslaved of Saint-Domingue rose in the revolution that ended in 1804 with Haiti's independence. Denmark was the first country to ban the trade by law, in 1792, with effect from 1803. In 1794 Congress barred the outfitting of US ships for slaving voyages to foreign countries. William Wilberforce had been leading the fight in Parliament since 1789. In Africa, Granville Sharp's colony of Freetown began with 459 settlers in 1787 and passed to the Sierra Leone Company in 1791; in 1792 some 1,200 Black Loyalists came from Nova Scotia.",
    "notes": [
     {
      "at": [
@@ -5560,7 +4925,7 @@
     {
      "name": "Charleston",
      "wikidata": "Q47716",
-     "role": "port of the US trade"
+     "role": "major slave market after 1790"
     }
    ],
    "features": {
@@ -5576,7 +4941,7 @@
    "id": "west-africa-squadron",
    "title": "The West Africa Squadron",
    "time": "1808–1867",
-   "narrative": "The Royal Navy's West Africa Squadron was set up in 1808 and by 1848 had about 25 vessels. Over a quarter of those carried across the Atlantic, some 3.2 million people, embarked after British abolition, when the trade was illegal. About 2.8 million of them survived the crossing, and about 175,000 were freed by ships that stopped the slavers. Between 1800 and 1867 Britain detained 1,596 slave vessels. Freed people were landed at Freetown, and from 1820 the American Colonization Society sent African Americans to Liberia.",
+   "narrative": "The Royal Navy's West Africa Squadron was set up in 1808 and by 1848 had about 25 vessels. Even so, over a quarter of all those carried across the Atlantic embarked after British abolition, when the trade was illegal and suppressed. Naval vessels, mostly British, under orders to intercept slave ships before they reached their destinations liberated some of the captives, and Domingues da Silva, Eltis and colleagues count 1,596 slave vessels detained by Britain between 1800 and 1867. Most of the people the squadron freed chose to settle in Sierra Leone, often in or near Freetown, and from 1820 the American Colonization Society sent African Americans to Liberia.",
    "positions": {
     "squadron": {
      "at": [
@@ -5599,8 +4964,20 @@
        6.0
       ],
       [
-       -6.0,
+       -9.8,
+       4.6
+      ],
+      [
+       -7.7,
+       3.8
+      ],
+      [
+       -4.0,
        4.0
+      ],
+      [
+       -2.4,
+       4.35
       ],
       [
        1.0,
@@ -5628,12 +5005,12 @@
     {
      "name": "West Africa Squadron",
      "wikidata": "Q17020194",
-     "role": "Royal Navy, 1808–1870"
+     "role": "Royal Navy, formed 1808"
     },
     {
      "name": "Freetown",
      "wikidata": "Q3780",
-     "role": "landing place of the freed"
+     "role": "naval station from 1819; many of the freed settled here"
     },
     {
      "name": "Monrovia",
@@ -5651,12 +5028,12 @@
    "id": "brazil-cuba",
    "title": "Brazil and Cuba keep buying",
    "time": "1810–1860",
-   "narrative": "After abolition the traffic did not stop. Between 1810 and 1860 over 3.5 million people were carried, 850,000 of them in the 1820s. Brazil outlawed the trade in 1831 but ended it only with the Queirós Law of 1850, and Spain's 1817 treaty with Britain made the trade to Cuba illegal from 1820, yet colonial officials colluded with the traffickers; for the last sixteen years Spain was the only empire still carrying people. Ships from Mozambique now rounded the Cape for Rio, though the sources used give no figures for them. Into the United States, no more than 54,000 were smuggled in 1808–1861, by Curtin's estimate.",
+   "narrative": "After the British and US bans the traffic declined, but the years that followed still accounted for a substantial part of the whole trade. Brazil outlawed the trade in 1831 but ended it only with the Queirós Law of 1850, and Spain's 1817 treaty with Britain made the trade to Cuba illegal from 1820, yet, as Laird Bergad writes, collusion between Spanish colonial officials and Cuban slave traders had long circumvented the British campaign; for the last sixteen years Spain was the only empire still carrying people. Ana Lucia Araujo, citing the Trans-Atlantic Slave Trade Database, gives 564,488 people leaving African ports for Brazil in 1831–1850, of whom 502,307 landed. Into the United States, no more than 54,000 were smuggled in 1808–1861, by Curtin's estimate.",
    "positions": {
     "squadron": {
      "state": "hidden"
     },
-    "ship-moz": {
+    "ship-south": {
      "at": [
       -43.20556,
       -22.91111
@@ -5665,40 +5042,28 @@
    },
    "moves": [
     {
-     "unit": "ship-moz",
+     "unit": "ship-south",
      "type": "sail",
      "path": [
       [
-       40.73278,
-       -15.03667
+       13.2,
+       -12.45
       ],
       [
-       41.5,
-       -17.0
+       12.5,
+       -13.0
       ],
       [
-       37.5,
-       -24.0
+       5.0,
+       -16.0
       ],
       [
-       32.0,
-       -31.5
+       -10.0,
+       -20.0
       ],
       [
-       24.0,
-       -36.0
-      ],
-      [
-       15.0,
-       -35.0
-      ],
-      [
-       0.0,
-       -29.0
-      ],
-      [
-       -22.0,
-       -24.0
+       -25.0,
+       -22.0
       ],
       [
        -40.0,
@@ -5713,7 +5078,7 @@
        -22.91111
       ]
      ],
-     "label": "Mozambique to Rio",
+     "label": "Angola to Rio",
      "conjectural": true
     }
    ],
@@ -5750,12 +5115,7 @@
     {
      "name": "Rio de Janeiro",
      "wikidata": "Q8678",
-     "role": "largest Brazilian slaving port"
-    },
-    {
-     "name": "Portuguese Mozambique",
-     "wikidata": "Q889394",
-     "role": "supplied captives, no figures here"
+     "role": "one of South America's three largest slaving ports"
     },
     {
      "name": "Galveston",
@@ -5764,19 +5124,10 @@
     }
    ],
    "features": {
-    "mozambique-island": {
-     "active": true
-    },
     "galveston": {
      "active": true
     },
     "r-benguela-rio": {
-     "active": true
-    },
-    "r-mozambique-rio": {
-     "active": true
-    },
-    "reg-south-east": {
      "active": true
     },
     "reg-brazil": {
@@ -5791,11 +5142,8 @@
    "id": "last-voyages",
    "title": "The last voyages",
    "time": "1850–1867",
-   "narrative": "The Queirós Law of 1850 closed Brazil's trade. In 1860 the schooner Clotilda smuggled 110 Africans into Mobile Bay, the last slave ship known to land on US soil; slavery there ended with the war in 1865. The last slave ship known to reach Cuba made its voyage in 1867, though Cuban slavery lasted until 1886 and Brazil's until 1888. About 12.5 million people had been taken from Africa since the 16th century, and 10.7 million lived to land in the Americas.",
+   "narrative": "The Queirós Law of 1850 closed Brazil's trade. In 1860 the schooner Clotilda smuggled 110 Africans into Mobile Bay, the last slave ship known to land on US soil; slavery there ended with the war in 1865. The last slave ship known to reach Cuba made its voyage in 1867, though Cuban slavery lasted until 1886 and Brazil's until 1888. Richard Anderson and colleagues estimate that about 12.5 million people had been carried off from Africa, and that 10.7 million survived the voyage.",
    "positions": {
-    "ship-moz": {
-     "state": "hidden"
-    },
     "ship-last": {
      "at": [
       -82.1,
@@ -5809,8 +5157,36 @@
      "type": "sail",
      "path": [
       [
-       -72.0,
-       24.5
+       -71.0,
+       20.6
+      ],
+      [
+       -73.6,
+       20.55
+      ],
+      [
+       -74.6,
+       20.75
+      ],
+      [
+       -75.6,
+       21.35
+      ],
+      [
+       -77.0,
+       21.95
+      ],
+      [
+       -78.5,
+       22.8
+      ],
+      [
+       -79.6,
+       23.25
+      ],
+      [
+       -80.7,
+       23.4
       ],
       [
        -82.1,
@@ -5853,7 +5229,7 @@
     {
      "name": "Havana",
      "wikidata": "Q1563",
-     "role": "last ship to Cuba, 1867"
+     "role": "Cuban slave market"
     },
     {
      "name": "Empire of Brazil",

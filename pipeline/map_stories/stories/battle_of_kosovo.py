@@ -23,13 +23,14 @@ def build() -> dict:
     st = Story()
 
     # ---------------- 1 deployment
-    st.step("deployment", "Two armies on the Kosovo Field", "Morning, 15 June",
-        """The Serbian coalition has come down from the north and the Ottoman host up from the south, and they meet on
-        the open plain a few kilometres north-west of Pristina. Lazar holds the centre, Vuk Brankovic the right and
-        the Bosnian Vlatko Vukovic the left, with the heavy horse massed in front. Murad faces them with the
-        Anatolian troops under Yakub on his left, the Rumelian troops under Bayezid on his right, archers on both
-        wings and the Janissaries in the middle. The numbers are uncertain: the leading estimate is 15,000 to 20,000
-        for Lazar and 27,000 to 30,000 for Murad.""")
+    st.step("deployment", "Two armies on the Kosovo Field", "15 June, before the fighting",
+        """The Serbian coalition has come into Kosovo by way of Prokuplje and the Ottoman host by way of Pristina,
+        which Murad reached on 14 June, and they meet on the open plain a few kilometres north-west of the town.
+        Lazar holds the centre, Vuk Brankovic the right and the Bosnian Vlatko Vukovic the left with the foreign
+        contingents, with the heavy horse massed in front. Murad faces them with the Anatolian troops under Yakub on
+        his left, the Rumelian troops under Bayezid on his right, archers on both wings and the Janissaries in the
+        middle. The numbers are uncertain: the leading estimate among Western scholars is 15,000 to 20,000 for Lazar
+        and 27,000 to 30,000 for Murad.""")
     st.put("sr-right", at=P(-750, 650), facing=180, width=800, depth=45, state="ready")
     st.put("sr-centre", at=P(50, 650), facing=180, width=700, depth=50, state="ready")
     st.put("sr-left", at=P(800, 650), facing=180, width=800, depth=45, state="ready")
@@ -60,82 +61,77 @@ def build() -> dict:
     st.note(P(50, 0), "Ground between the lines", "label", conjectural=True)
 
     # ---------------- 2 archers and camels
-    st.step("archers", "Archers open the fight", "Early morning",
-        """The fighting opens with Ottoman archers shooting at the Serbian horse, whose knights then make ready to
-        charge. In the Ottoman account Murad has set camels in front of his line to frighten the enemy horses, and a
-        Florentine letter later speaks of a circle of chained camels around the sultan's tent. The detail is
-        reported, not proven, so the camel screen here is a reconstruction. The Serbian knights form up in a wedge
-        and aim at the Ottoman left, where Yakub's Anatolians stand.""")
+    st.step("archers", "Archers open the fight", "The opening",
+        """The fighting is believed to open with Ottoman archers shooting at the Serbian horse, whose knights then
+        make ready to charge. Ottoman sources claim that Murad set camels in front of his line to scare the Serbian
+        cavalry, and a Florentine letter of 1389 speaks of attackers breaking through the enemy lines and a circle of
+        chained camels to reach the sultan's tent. The Serbian knights form up in a wedge and aim at the Ottoman
+        left, where Yakub's Anatolians stand.""")
     st.put("ot-archers-w", at=P(-750, -300), move="advance", state="engaged")
     st.put("ot-archers-e", at=P(800, -300), move="advance")
     st.put("sr-knights", at=P(-250, 330), shape="wedge", width=700, depth=60)
     st.note(P(-750, -150), "Arrow volleys on the knights", "event", conjectural=True)
 
     # ---------------- 3 the charge
-    st.step("charge", "The knights' charge", "Mid-morning",
-        """The Serbian heavy horse drives into the Ottoman left and breaks through it. This is the best moment of the
-        day for the coalition: the wing commanded by Yakub Celebi is badly hurt. Against the centre and the
-        right the charge does less, because the Janissaries and Bayezid's Rumelians stand firm. The knights, deep in
-        the enemy position, have spent their momentum and are now exposed.""")
+    st.step("charge", "The knights' charge", "After the archery",
+        """The Serbian heavy horse drives into the Ottoman left and breaks through it. The Serbs have the early
+        advantage: the wing commanded by Yakub Celebi is badly damaged. Against the centre and the right wing the
+        charge is less successful.""")
     st.put("ot-archers-w", at=P(-800, -520), move="retreat", state="wavering")
-    st.put("sr-knights", at=P(-700, -480), facing=180 + 180, shape="wedge", width=600, depth=60,
+    st.put("sr-knights", at=P(-700, -480), facing=180, shape="wedge", width=600, depth=60,
            move="charge", state="engaged")
     st.put("ot-left", at=P(-750, -750), state="wavering")
-    st.note(P(-720, -620), "Yakub's wing broken", "clash")
+    st.note(P(-720, -620), "Yakub's wing breached", "clash")
 
     # ---------------- 4 ottoman counter
-    st.step("counter", "Light horse hit back", "Late morning",
-        """When the charge runs out of strength, light Ottoman cavalry and light infantry counterattack the knights.
-        What was an advantage a few minutes earlier, heavy armour and heavy horses, now works against the Serbs in
-        the churning melee. The knights are worn down and pushed back, and the Ottoman left closes up again. The
-        Serbian charge has hurt the enemy without ending the battle.""")
+    st.step("counter", "Light horse hit back", "When the charge is spent",
+        """When the knights' charge is over, light Ottoman cavalry and light infantry counterattack, and the Serbs'
+        heavy armour becomes a disadvantage. The Serbian charge has hurt the enemy without ending the battle.""")
     st.put("ot-cav-w", at=P(-1250, -420), move="charge", state="engaged", width=400)
-    st.put("ot-left", at=P(-750, -650), state="engaged")
-    st.put("sr-knights", at=P(-650, -350), facing=180, state="wavering", move="retreat")
-    st.put("sr-right", at=P(-750, 400), move="advance", state="engaged")
+    st.put("ot-left", at=P(-750, -650), state="engaged", conjectural=True)
+    st.put("sr-knights", at=P(-650, -350), facing=180, state="wavering", move="retreat", conjectural=True)
+    st.put("sr-right", at=P(-750, 400), move="advance", state="engaged", conjectural=True)
 
     # ---------------- 5 centre and Bosnians
-    st.step("centre", "The centre and the Bosnians", "Midday",
-        """In the centre the Serbian foot under Lazar drives the Ottoman line back. On the other wing Vlatko
-        Vukovic's Bosnians meet Bayezid's wing and barely let it advance, inflicting losses far heavier than their
-        own. Murad stands behind the Janissaries with his cavalry guard while the issue hangs. Both flanks still
-        hold, and the Bosnians begin to drift toward the centre to cover the losses of the Serbian infantry.""")
-    st.put("sr-centre", at=P(50, 100), facing=180, move="advance", state="engaged")
-    st.put("ot-janissaries", at=P(50, -150), facing=0, move="retreat", state="engaged")
-    st.put("sr-left", at=P(800, 0), move="advance", state="engaged")
-    st.put("ot-right", at=P(800, -150), state="engaged", move="retreat")
+    st.step("centre", "The centre and the Bosnians", "Meanwhile",
+        """In the centre the Serbian foot under Lazar pushes the Ottoman line back. On the other wing Bayezid's
+        troops barely hold off Vlatko Vukovic's Bosnians, who inflict disproportionately heavy losses on them. Murad
+        stands behind the Janissaries with his cavalry guard while the issue hangs.""")
+    st.put("sr-centre", at=P(50, -560), facing=180, move="advance", state="engaged")
+    st.put("ot-camels", at=P(50, -630), state="wavering", move="retreat", conjectural=True)
+    st.put("ot-janissaries", at=P(50, -700), facing=0, move="retreat", state="engaged")
+    st.put("sr-left", at=P(800, -590), move="advance", state="engaged")
+    st.put("ot-archers-e", at=P(800, -760), move="retreat", state="wavering", conjectural=True)
+    st.put("ot-right", state="engaged")
     st.put("ot-cav-w", at=P(-950, -300), state="engaged")
-    st.put("sr-horse-e", at=P(1350, 100), move="advance", state="engaged")
-    st.put("ot-cav-e", at=P(1500, -150), move="advance", state="engaged")
 
     # ---------------- 6 murad
     st.step("murad", "The sultan is killed", "Time disputed",
-        """Murad dies on the field, the only Ottoman sultan ever killed in battle. Serbian tradition names Milos
-        Obilic, who pretended to desert and stabbed Murad when brought before him. A Florentine letter of 1389
-        speaks of twelve lords cutting their way to the tent. Accounts disagree on who did it and even when: early,
-        mid-battle or after the fight turned. The marker shows only the area; the sequence of events is uncertain.""")
+        """Murad is killed, the only Ottoman sultan ever killed in battle. The killing is attributed to the Serbian
+        knight Milos Obilic, who in one early account pretended to desert and, when brought before Murad, killed him
+        with a hidden dagger. A Florentine letter of 1389 speaks of twelve lords cutting their way to the sultan's
+        tent but does not name the killer. Accounts disagree on who did it and when: early on, once the battle had
+        turned against the Serbs, or just after it ended.""")
     st.put("murad", at=P(50, -800), state="killed", conjectural=True)
     st.note(P(50, -850), "Murad I killed", "death", conjectural=True)
     st.put("ot-guard", at=P(50, -800), state="engaged", conjectural=True)
 
     # ---------------- 7 bayezid counter
-    st.step("bayezid", "Bayezid turns the day", "Afternoon",
-        """With his father dead, Bayezid leads a fierce counterattack on the Ottoman right. The Serbs, already thinned
-        by hours of hand-to-hand fighting, are pushed back, and later in the day the Ottoman line prevails and breaks
-        the Serbian infantry. The Bosnians, drawn toward the middle, keep the flanks from collapsing, but
-        the centre is lost.""")
+    st.step("bayezid", "Bayezid turns the day", "The turn",
+        """Bayezid leads a ferocious Ottoman counterattack that pushes the Serbian forces back. Both flanks still
+        hold, and Vukovic's Bosnians drift toward the centre to make up for the heavy losses of the Serbian
+        infantry.""")
     st.put("ot-right", at=P(800, 150), move="charge", state="engaged")
     st.put("ot-janissaries", at=P(50, 200), move="advance", state="engaged")
     st.put("sr-centre", at=P(50, 350), state="wavering", move="retreat")
     st.put("sr-left", at=P(550, 250), state="engaged", move="retreat")
-    st.put("ot-cav-e", at=P(1250, 300), move="flank", state="engaged")
+    st.put("sr-knights", at=P(-350, 520), move="retreat", state="wavering", conjectural=True)
 
     # ---------------- 8 vuk
-    st.step("vuk", "Brankovic leaves the field", "Late afternoon",
-        """Vuk Brankovic sees the day is lost once Lazar is taken, and withdraws with as many men as he can save. A
-        later Serbian tradition, first written down by Mavro Orbini in 1601, makes this a betrayal of Lazar, but
-        the claim is largely rejected as unfounded. His departure uncovers the Serbian right, and the remaining
-        Bosnian and Serbian forces conclude that victory is out of reach.""")
+    st.step("vuk", "Brankovic leaves the field", "Later in the day",
+        """Vuk Brankovic sees there is no hope of victory once Lazar is taken, and withdraws to save as many men as
+        he can. Popular tradition later made this a betrayal of Lazar, a charge largely seen as unfounded. Some time
+        after his withdrawal, the remaining Bosnian and Serbian forces conclude that victory is out of reach.""")
     st.put("sr-right", at=P(-1000, 900), move="retreat", state="ready", facing=180)
     st.put("sr-horse-w", at=P(-1350, 950), move="retreat")
     st.put("ot-left", at=P(-750, 100), move="advance", state="engaged")
@@ -143,11 +139,10 @@ def build() -> dict:
     st.note(P(50, 560), "Lazar captured", "capture", conjectural=True)
 
     # ---------------- 9 rout
-    st.step("rout", "The coalition yields the field", "Evening",
-        """The remnants of Lazar's army give up the ground. Most of the Serbian infantry is routed, the Bosnian
-        contingent withdraws and the Ottomans keep the field. Both armies are shattered. Lazar is dead, Murad is
-        dead and the casualty figures are described only as very heavy, with no reliable count. Neither side's
-        report is neutral, so the sense of who won is itself disputed.""")
+    st.step("rout", "The coalition yields the field", "Later in the day",
+        """The Ottomans prevail and rout the Serbian infantry, and the remaining Bosnian and Serbian forces yield the
+        field. Both armies are destroyed. Lazar is dead, Murad is dead and the casualties are known only to have
+        been very heavy. Neither side's reports are neutral, so who won is itself disputed.""")
     st.put("sr-centre", at=P(50, 800), move="rout", state="routed")
     st.put("sr-left", at=P(700, 800), move="retreat", state="wavering")
     st.put("sr-knights", at=P(-650, 700), move="rout", state="routed")
@@ -155,40 +150,48 @@ def build() -> dict:
     st.put("ot-janissaries", at=P(50, 400), state="ready")
     st.put("ot-right", at=P(800, 350), state="ready")
     st.put("ot-left", at=P(-750, 300), state="ready")
-    st.put("ot-cav-w", at=P(-950, 450), move="pursuit")
-    st.put("ot-cav-e", at=P(1250, 550), move="pursuit")
+    st.put("ot-cav-w", at=P(-950, 450), move="pursuit", conjectural=True)
+    st.put("ot-cav-e", at=P(1250, 550), move="pursuit", conjectural=True)
     st.put("lazar", state="killed")
 
     # ---------------- 10 aftermath
-    st.step("aftermath", "What the field left", "Evening and after",
-        """The Ottoman army holds the plain and the Serbian army has gone. Moravian Serbia can never again field a
-        large force, while the Ottomans draw new reserves from Anatolia. The Serbian principalities not already
-        vassals become so in the following years. In Europe the report that Murad had died was taken as proof of a
-        Christian victory: King Tvrtko wrote to Trogir and Florence claiming exactly that. The battle later became
-        the centre of the Kosovo Myth, remembered each year on Vidovdan.""")
-    st.put("ot-janissaries", at=P(50, 450), facing=0, state="ready")
-    st.put("ot-guard", at=P(50, 100), state="ready", move="advance")
-    st.note(P(50, 250), "Field held by the Ottomans", "label", conjectural=True)
+    st.step("aftermath", "What the field left", "After the battle",
+        """Both armies have been destroyed and both leaders are dead. Serbian manpower is depleted, and Serbia can
+        no longer field large armies against later Ottoman campaigns, which draw on new reserves from Anatolia. The
+        Serbian principalities not already vassals become so in the following years. Early reports in Europe dwelt
+        on the sultan's death, and King Tvrtko wrote to Trogir and to Florence claiming that he had defeated the
+        Ottomans. The battle later became the centre of the Kosovo Myth, remembered each year on Vidovdan.""")
+    st.put("ot-janissaries", at=P(50, 450), facing=0, state="ready", conjectural=True)
+    st.put("ot-guard", at=P(50, 100), state="ready", move="advance", conjectural=True)
+    st.note(P(50, 250), "Both armies destroyed", "label", conjectural=True)
 
     return st.doc(
         slug="battle-of-kosovo", kind="battle", schema=2,
         entity={"name": "Battle of Kosovo", "wikidata": "Q179288"},
         title="Battle of Kosovo",
-        date_label="15 June (28 June Gregorian) 1389", year=1389,
+        date_label="15 June 1389", year=1389,
         intro="""On the Kosovo Field north-west of modern Pristina, the Serbian prince Lazar Hrebeljanovic and an
         invading Ottoman army under Sultan Murad I fought one of the largest battles of the late Middle Ages. Lazar
         led his own Moravian Serbs, a contingent of his son-in-law Vuk Brankovic and a force from King Tvrtko of
         Bosnia under Vlatko Vukovic, with some foreign contingents. Murad led Anatolian and Rumelian troops with his
-        sons Yakub and Bayezid and the Janissary core. Sources are scarce, late and partisan, so the reconstruction
-        here follows the mainstream sequence: archers, a Serbian knightly charge that breaks the Ottoman left, an
-        Ottoman counterattack, and a hard day that ends with the coalition giving up the field.""",
-        outcome="Inconclusive in the sources: both Lazar and Murad died, the armies were broken, and Serbia fell under Ottoman vassalage.",
-        uncertainty="""The sources are unreliable and disagree on almost everything. Army sizes are estimates (15,000 to
-        20,000 Serbs against 27,000 to 30,000 Ottomans; higher guesses 25,000 and 40,000). Every position, distance and
-        time on this map is reconstructed, as are the camel screen, the Ottoman reserves and archer placement. The
-        timing and manner of Murad's death, Milos Obilic's role, Brankovic's withdrawal and who captured Lazar are all
-        disputed. The date is 15 June in the Julian calendar, 28 June Gregorian; the battlefield is placed at the
-        traditional Gazimestan site.""",
+        sons Yakub and Bayezid and the Janissary core. Reliable accounts are scarce and partisan, and the course of
+        the battle is known only in outline: archers, a Serbian knightly charge that breaks through the Ottoman left,
+        an Ottoman counterattack, and a hard day that ends with the coalition giving up the field.""",
+        outcome="Inconclusive: Lazar and Murad were both killed, both armies were destroyed, and in the following years the Serbian principalities not already Ottoman vassals became so.",
+        uncertainty="""The leading estimate among Western scholars gives
+        Lazar 15,000 to 20,000 men and Murad 27,000 to 30,000, a higher one 25,000 and 40,000; other figures for
+        Lazar run from 12,000 to 30,000. The coalition's make-up is disputed: Albanian historiography, on Ottoman
+        sources, says Albanians may have been a quarter of it, Serbian historiography minimises them, and Dejan
+        Djokic came to doubt a broad multi-ethnic coalition. Positions and distances are reconstructed, as are the
+        camel screen, the Ottoman reserves and archer positions (around 1,000 on the wings); one
+        account puts Bayezid on the left wing. Who killed Murad (Milos Obilic, Lazar in Mignanelli's 1416 account, or a Hungarian knight) and
+        when (early, once the battle turned, or after it) are disputed. One account has Lazar captured, another
+        killed in the fighting. The betrayal charge against Brankovic is traced both to Mavro Orbini (1601) and to
+        Kosovo-myth narratives first created by Lazar's son Stefan Lazarevic; it is largely seen as unfounded,
+        though Momcilo Spremic held it possible. One account has the Serbian and Bosnian forces yielding the field,
+        another has the remnants of both armies retreating. The battle is dated 15 June 1389, but the Florentine
+        reply of 20 October 1389 is read as placing it on 28 June, St Vitus's day; Vidovdan, kept by the Julian
+        calendar, falls on 28 June Gregorian in the 20th and 21st centuries.""",
         sources=[{"title": "Battle of Kosovo — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Kosovo", "kind": "web"}],
         sides=[
             {"id": "serb", "name": "Lazar's coalition", "color": "#b91c1c",
@@ -218,8 +221,8 @@ def build() -> dict:
             {"id": "ot-janissaries", "side": "ottoman", "kind": "heavy_infantry", "label": "Janissaries",
              "strength": "up to 2,000", "strength_n": 2000},
             {"id": "ot-right", "side": "ottoman", "kind": "infantry", "label": "Rumelians under Bayezid"},
-            {"id": "ot-archers-w", "side": "ottoman", "kind": "archers", "label": "Archers (west)", "strength": "c. 500"},
-            {"id": "ot-archers-e", "side": "ottoman", "kind": "archers", "label": "Archers (east)", "strength": "c. 500"},
+            {"id": "ot-archers-w", "side": "ottoman", "kind": "archers", "label": "Archers (west)"},
+            {"id": "ot-archers-e", "side": "ottoman", "kind": "archers", "label": "Archers (east)"},
             {"id": "ot-camels", "side": "ottoman", "kind": "camels", "label": "Camel screen"},
             {"id": "ot-guard", "side": "ottoman", "kind": "cavalry", "label": "Sultan's guard"},
             {"id": "ot-cav-w", "side": "ottoman", "kind": "light_cavalry", "label": "Light horse (west)"},

@@ -34,8 +34,28 @@ KHARTOUM = (32.53, 15.61)              # Siege of Khartoum P625
 OMDURMAN = (32.47773, 15.64455)
 OMDURMAN_BATTLE = (32.52013, 15.75194) # Battle of Omdurman P625
 KODOK = (32.10834, 9.8875)             # Fashoda (Kodok), Fashoda Incident P625
-WHITE_NILE_1 = (32.45, 13.4)           # conjectural vertex on the White Nile
-WHITE_NILE_2 = (31.7, 11.7)            # conjectural vertex on the White Nile
+# Nile towns (OSM place=city/town through `places`), vertices that keep the march on the river
+BENI_SUEF = (31.09826, 29.07298)
+MINYA = (30.75706, 28.08933)
+ASYUT = (31.18538, 27.18328)
+SOHAG = (31.69926, 26.54775)
+QENA = (32.71629, 26.15931)
+LUXOR = (32.64719, 25.70210)
+EDFU = (32.87472, 24.98028)
+ABU_SIMBEL = (31.61791, 22.36096)
+AKASHA = (30.70847, 21.08296)
+KERMA = (30.40910, 19.59310)
+DONGOLA = (30.47316, 19.17285)         # taken by Kitchener 21 September 1896
+DEBBA = (30.95119, 18.04399)
+KORTI = (31.56498, 18.09737)
+MEROWE = (31.81717, 18.48120)
+BERBER = (33.99257, 18.02632)
+SHENDI = (33.43229, 16.68850)
+ED_DUEIM = (32.30946, 13.99719)        # White Nile towns, upstream to Fashoda
+KOSTI = (32.67251, 13.15219)
+JEBELEIN = (32.80883, 12.59499)
+RENK = (32.80877, 11.75194)
+MELUT = (32.20247, 10.44197)
 TUNIS = (10.18578, 36.80021)
 ALGIERS = (3.05884, 36.77293)
 CONSTANTINE = (6.60843, 36.36416)
@@ -130,16 +150,22 @@ WATERBERG = (17.30806, -20.47667)      # Battle of Waterberg P625
 
 # conjectural vertices
 GUELEMOU = (-7.9, 7.0)                 # Guélémou, western Ivory Coast: site not placed by the sources
+DABAKALA = (-4.42849, 8.36324)         # Samori's base from 1895 (OSM)
+BOUNA = (-2.99898, 9.26872)            # OSM
+KANKAN = (-9.31752, 10.62484)          # OSM
+SIGUIRI = (-9.17515, 11.41953)         # OSM
+ITALIAN_CAMP = (39.2, 13.98)           # conjectural: Italian positions in Tigray, east of Adwa
 MATUMBI = (38.7, -8.6)                 # Matumbi Hills
 HERERO_FLIGHT = (18.6, -20.9)
 FR_SUDAN_E = (23.5, 7.0)               # on Marchand's overland leg
 FR_SUDAN_E2 = (28.0, 8.2)
-KITCHENER_NILE = [CAIRO, ASWAN, WADI_HALFA, ABU_HAMED, ATBARA, OMDURMAN]
-KITCHENER_FASHODA = [OMDURMAN, WHITE_NILE_1, WHITE_NILE_2, KODOK]
+KITCHENER_NILE = [CAIRO, BENI_SUEF, MINYA, ASYUT, SOHAG, QENA, LUXOR, EDFU, ASWAN, ABU_SIMBEL, WADI_HALFA,
+                  AKASHA, KERMA, DONGOLA, DEBBA, KORTI, MEROWE, ABU_HAMED, BERBER, ATBARA, SHENDI, OMDURMAN]
+KITCHENER_FASHODA = [OMDURMAN, ED_DUEIM, KOSTI, JEBELEIN, RENK, MELUT, KODOK]
 MARCHAND = [LIBREVILLE, (12.5, -1.5), (14.0, -3.2), BRAZZAVILLE, (16.5, 0.0), (17.5, 2.5), BANGUI, FR_SUDAN_E, FR_SUDAN_E2, KODOK]
-SAMORI_FLIGHT = [BISSANDOUGOU, (-9.6, 8.6), (-8.8, 7.6), GUELEMOU]
+SAMORI_FLIGHT = [DABAKALA, (-5.8, 7.9), MAN, GUELEMOU]
 MENELIK = [ADDIS, (38.9, 10.8), (39.0, 12.3), (39.0, 13.4), ADWA]
-BARATIERI = [ASMARA, (38.98, 14.8), (38.95, 14.3), ADWA]
+BARATIERI = [ITALIAN_CAMP, ADWA]
 BRIT_SA = [CAPE_TOWN, (21.5, -31.0), KIMBERLEY, BLOEMFONTEIN, (27.4, -27.5), PRETORIA]
 GERMAN_GSW = [WINDHOEK, (17.1, -21.5), WATERBERG]
 HERERO = [OKAHANDJA, WATERBERG, HERERO_FLIGHT]
@@ -206,7 +232,8 @@ IT_1912 = merge_rings(IT_1890, _hull(TRIPOLI, MISRATA, km=40), _hull(BENGHAZI, T
 ES_1912 = merge_rings(_hull(CEUTA, TETOUAN, (-5.2, 35.0), km=35), _hull(MELILLA, (-3.5, 34.9), km=35))
 # resistance and fronts
 MAHDIST = _hull(KHARTOUM, ATBARA, KODOK, km=120)
-SAMORI = _hull(BISSANDOUGOU, KONG, MAN, km=60)
+SAMORI = _hull(BISSANDOUGOU, KANKAN, SIGUIRI, km=60)
+SAMORI_1898 = _hull(DABAKALA, KONG, BOUNA, km=60)
 BOER_FRONT = _hull(MAFEKING, KIMBERLEY, LADYSMITH, km=45)
 HERERO_LAND = _hull(OKAHANDJA, WATERBERG, WINDHOEK, km=50)
 NAMA_LAND = _hull(KEETMANSHOOP, LUDERITZ, km=60)
@@ -267,7 +294,6 @@ def build() -> dict:
     st.state("samori-state", active=True)
     for fid in ("dakar", "kayes", "bamako"):
         st.state(fid, active=True)
-    st.state("samori-route", active=True, line=_line(SAMORI_FLIGHT[:1] + [(-9.4, 11.2)]))
     st.put("samori", at=offset(BISSANDOUGOU, east=-10_000, north=20_000))
     st.put("french-soudan", start=KAYES, move="march", via=FR_SOUDAN[1:-1], at=offset(BAMAKO, east=-6_000, north=3_000),
            mlabel="to the Niger; Bamako fort, 1883")
@@ -295,11 +321,12 @@ def build() -> dict:
 
     # 4 ── 1884–85
     st.step("khartoum", "Khartoum and the Mahdist state", "March 1884 – January 1885", """
-        The Mahdist revolt had grown into a state. Muhammad Ahmad, who called himself the Mahdi, had cut Egyptian
-        authority in Sudan from 1881, and Britain, now answerable for Egypt, was drawn into what became the Mahdist
-        War. The British officer General Charles Gordon was besieged in Khartoum from 13 March 1884; on 26 January 1885
-        a Mahdist army took the city and killed him. For thirteen years the Mahdist state held the middle Nile, a
-        barrier between British Egypt and the interior.""",
+        The Egyptian army could not put down the Mahdist revolt. Muhammad Ahmad, who called himself the Mahdi, had cut
+        Egyptian authority in Sudan from 1881, and Britain, now answerable for Egypt, was drawn into what became the
+        Mahdist War. Rather than send an army, Britain made General Charles Gordon Governor-General of Sudan with orders
+        to evacuate Khartoum; he fortified the city instead and was besieged there from 13 March 1884. On 26 January
+        1885, as a British relief column approached, a Mahdist army took the city and killed him and the garrison. The
+        Mahdi founded a religious state, and the Mahdists held Sudan until 1898.""",
         date=when(1884, 3, end=(1885, 1, 26)), camera={"center": [32.5, 18.0], "zoom": 5.0},
         entities=[ent(*UK, role="Egypt's occupier", show=True), ent("Siege of Khartoum", "Q815159", role="13 March 1884 – 26 January 1885"),
                   ent("Charles George Gordon", "Q310035", role="killed at Khartoum"), ent("Muhammad Ahmad", "Q298678", role="the Mahdi"),
@@ -316,12 +343,13 @@ def build() -> dict:
 
     # 5 ── Nov 1884 – Feb 1885
     st.step("berlin", "The Berlin Conference", "15 November 1884 – 26 February 1885", """
-        In 1884 Bismarck gathered the powers in Berlin. The conference said little about Africans and much about
-        keeping the Europeans out of war with one another. It put the Congo basin under Leopold II as a free-trade
-        zone and laid down that a claim needed effective occupation and notice to the other powers, which turned a
-        scramble for coasts into a race for the interior. In the same months Germany took Togoland, Kamerun and South
-        West Africa, with East Africa following in 1885, and the sultan of Zanzibar's mainland coast was shared between
-        Germany and Britain.""",
+        In 1884 Bismarck gathered the powers in Berlin. Their main concern was to keep the Europeans out of war with
+        one another as they divided the continent. The conference put the area along the Congo River under Leopold II
+        as a neutral zone of free trade and navigation, and laid down that no territory could be claimed without
+        effective occupation and notice to the other powers, turning informal economic penetration into systematic
+        political control. In 1884 Germany declared Togoland, Kamerun and South West Africa under its protection; East
+        Africa followed in 1885, and in 1886 Germany and Britain divided between them the mainland claimed by the sultan
+        of Zanzibar.""",
         date=when(1884, 11, 15, end=(1885, 2, 26)), camera={"center": [18.0, 0.0], "zoom": 3.4},
         entities=[ent(*GERMANY, role="took four colonies, 1884–85", show=True), ent(*UK, show=True), ent(*FRANCE, show=True), ent(*PORTUGAL, show=True),
                   ent("Berlin Conference", "Q13582", role="15 November 1884 – 26 February 1885"), ent("Otto von Bismarck", "Q8442", role="convened it"),
@@ -333,18 +361,19 @@ def build() -> dict:
     st.hide("gordon")
     st.hide("mahdists")
     st.state("germany", active=True)
-    for fid in ("dar", "windhoek", "zanzibar"):
+    for fid in ("dar", "windhoek"):
         st.state(fid, active=True)
-    st.note(offset(ZANZIBAR, east=50_000, north=120_000), "Zanzibar's coast shared by Germany and Britain", "event")
+    st.note(offset(ZANZIBAR, east=50_000, north=120_000), "Zanzibar's mainland divided by Germany and Britain, 1886", "event")
 
     # 6 ── 1885–1908
     st.step("congo", "Leopold's Congo", "1885–1908", """
         Leopold II treated the Congo as a private estate. Henry Morton Stanley made treaties with river chiefs on his
         behalf, and the Free State was recognised after Berlin. By 1890 it held the river between Leopoldville and
-        Stanleyville. Then Leopold and Cecil Rhodes raced for Katanga: Rhodes's envoys were turned away, and Leopold's
-        Stairs expedition shot the king Msiri, bringing the state to 2.3 million square kilometres, seventy-five times
-        Belgium. Forced labour and killings killed millions, estimates running as high as eight million, until Belgium
-        annexed the colony on 20 August 1908.""",
+        Stanleyville. Then Leopold and Cecil Rhodes raced for Katanga: Rhodes's two expeditions failed, and when the
+        king Msiri refused Leopold's Stairs expedition he was shot, which brought the state to 2.3 million square
+        kilometres, seventy-five times Belgium. Its regime of forced labour and mass killing became an international
+        scandal. Violence, famine, disease and falling births cut the population; estimates of the loss run from a
+        fall of 1.2 to 1.5 million in recent demographic research to the 10 million given by Adam Hochschild. Belgium annexed the colony in 1908.""",
         date=when(1885, 7, end=(1908, 8, 20)), camera={"center": [22.0, -3.0], "zoom": 4.3},
         entities=[ent("Congo Free State", "Q76048", role="1885–1908", show=True), ent("Leopold II", "Q12967", role="its sovereign"),
                   ent("Henry Morton Stanley", "Q171421", role="made treaties for Leopold"), ent("Cecil Rhodes", "Q19825", role="rival for Katanga")])
@@ -357,11 +386,12 @@ def build() -> dict:
     # 7 ── 1890
     st.step("lines-1890", "Lines drawn on paper", "1890", """
         In 1890 the powers settled part of their rivalry in treaties. On 11 January Britain gave Portugal an ultimatum
-        that stopped its dream of a belt of land from Angola to Mozambique, and the outrage in Lisbon shaped what
-        followed. Britain and France agreed that France would recognise a British protectorate over Zanzibar, while
-        Britain accepted French claims to Madagascar and a French sphere in the Sahara down to Sokoto. On 1 July the
-        Heligoland-Zanzibar Treaty made the island a British protectorate. In the south Rhodes's company sent a pioneer
-        column north through Matabeleland into Mashonaland.""",
+        that forced it to withdraw from the belt of land it claimed between Angola and Mozambique, and the outrage in
+        Lisbon shaped what followed. On 1 July the Heligoland-Zanzibar Treaty, in which Germany recognised British
+        authority in Zanzibar, made the island a British protectorate. Britain and France agreed that France would
+        recognise that protectorate, while Britain accepted French claims to Madagascar and a French sphere in North
+        Africa down to the region of Sokoto. In the south Rhodes's company sent a pioneer column north through
+        Matabeleland into Mashonaland.""",
         date=when(1890, 1, end=(1890, 7)), camera={"center": [27.0, -9.0], "zoom": 3.6},
         entities=[ent(*UK, role="ultimatum to Portugal, 11 January", show=True), ent(*PORTUGAL, role="forced to yield", show=True),
                   ent(*FRANCE, show=True), ent(*GERMANY, show=True),
@@ -370,6 +400,7 @@ def build() -> dict:
     st.state("britain-south", active=True, area=BR_1890)
     st.state("portugal-pink", active=True)
     st.state("antananarivo", active=True)
+    st.state("zanzibar", active=True)
     st.state("congo-free-state", active=True)
     st.note(offset(KUITO, east=250_000, north=-200_000), "Portugal's claimed land bridge", "label")
 
@@ -392,9 +423,10 @@ def build() -> dict:
     st.step("adwa", "Adwa: Ethiopia stays free", "1 March 1896", """
         Italy had proclaimed Eritrea on the Red Sea after 1889 and held part of Somaliland to the south, and it wanted
         a protectorate over the Ethiopian empire between them, on its own reading of the Treaty of Wuchale. Menelik II
-        armed a very large army, 73,000 to over 100,000 men, with French and Russian rifles. On 1 March General
-        Baratieri, pressed by Rome, sent his columns against the camp near Adwa; they lost touch with one another and
-        were overwhelmed, with more than 6,000 killed. The Treaty of Addis Ababa recognised Ethiopian independence.""",
+        mobilised a very large army, 73,000 to over 100,000 men, mostly armed with French and Russian rifles. On
+        1 March General Baratieri, pressed by Rome, sent his columns from their positions in Tigray against the camp
+        near Adwa; they lost touch with one another and were overwhelmed, with some 6,000 Italian and colonial troops
+        killed. The Treaty of Addis Ababa recognised Ethiopian independence.""",
         date=when(1896, 3, 1), camera={"center": [39.5, 12.5], "zoom": 5.6},
         entities=[ent(*ITALY, role="proclaimed Eritrea; beaten", show=True), ent("Ethiopian Empire", "Q207521", role="Menelik II", show=True),
                   ent("Battle of Adwa", "Q302519", role="1 March 1896"), ent("First Italo-Ethiopian War", "Q989115", role="1895–96"),
@@ -405,18 +437,20 @@ def build() -> dict:
         st.state(fid, active=(fid != "kuito"))
     st.state("kuito", active=False)
     st.put("menelik", at=offset(ADDIS, east=0, north=40_000))
-    st.put("menelik", move="march", via=MENELIK[1:-1], at=offset(ADWA, east=3_000, north=-3_000), state="engaged", mlabel="73,000 to 100,000 men")
+    st.put("menelik", move="march", via=MENELIK[1:-1], at=offset(ADWA, east=3_000, north=-3_000), state="engaged", mlabel="73,000 to over 100,000 men")
     conj()
-    st.put("baratieri", at=offset(ASMARA, east=0, north=-15_000))
-    st.put("baratieri", move="advance", via=BARATIERI[1:-1], at=offset(ADWA, east=-5_000, north=5_000), state="routed")
+    st.put("baratieri", at=ITALIAN_CAMP)
+    st.put("baratieri", move="advance", via=BARATIERI[1:-1], at=offset(ADWA, east=-5_000, north=5_000), state="routed",
+           mlabel="from the Italian positions in Tigray")
     conj()
-    st.note(offset(ADWA, east=30_000, north=-25_000), "Over 6,000 Italians and colonial troops killed", "death")
+    st.note(offset(ADWA, east=30_000, north=-25_000), "Some 6,000 Italian and colonial troops killed", "death")
 
     # 10 ── 1898 (Samori)
     st.step("samori-1898", "Samori's last march", "May–September 1898", """
-        By 1898 France was closing on Samori from every side. The fall of Sikasso, the capital of his enemy Kenedougou, on
-        1 May freed the French for a concentrated assault. Samori turned south-west towards Liberia, but a march through
-        the mountains and forests of western Ivory Coast, among hostile peoples and under attack from the colonial
+        War between France and Samori, now based in the east at Dabakala, had flared again in August 1897,
+        when a French column was destroyed outside Bouna. The fall of Sikasso, the capital of his enemy Kenedougou, on
+        1 May 1898 freed the French for a concentrated assault. Samori turned towards Liberia, but a march through
+        the mountains of western Ivory Coast, among hostile peoples and under attack from the colonial
         columns, became a disaster in which thousands starved. On 29 September Captain Henri Gouraud, helped by
         deserters, surprised his camp at Guelemou and took him without a fight. He was sentenced to exile in December and
         died in 1900.""",
@@ -424,8 +458,7 @@ def build() -> dict:
         entities=[ent(*FRANCE, show=True), ent("Wassoulou Empire", "Q568712", role="ended 29 September 1898", show=True),
                   ent("Samori Touré", "Q469314", role="captured at Guelemou")])
     st.state("france", area=FR_W98)
-    st.state("samori-state", active=True)
-    st.state("italy", active=False)
+    st.state("samori-state", active=True, area=SAMORI_1898, label="Samori's second empire")
     st.state("adwa-site", state=None)
     st.state("asmara", active=False)
     st.state("addis-ababa", active=False)
@@ -433,7 +466,7 @@ def build() -> dict:
     st.hide("menelik")
     st.hide("baratieri")
     st.state("sikasso", active=True, state="captured", held_by="france", label="Sikasso (fell 1 May 1898)")
-    st.put("samori", start=offset(BISSANDOUGOU, east=-10_000, north=20_000), move="march", via=SAMORI_FLIGHT[1:-1], at=offset(GUELEMOU, east=3_000, north=3_000),
+    st.put("samori", start=offset(DABAKALA, east=-10_000, north=10_000), move="march", via=SAMORI_FLIGHT[1:-1], at=offset(GUELEMOU, east=3_000, north=3_000),
            state="captured", by="france", mlabel="flight towards Liberia")
     conj()
     st.put("gouraud", at=offset(GUELEMOU, east=40_000, north=25_000))
@@ -442,11 +475,12 @@ def build() -> dict:
 
     # 11 ── 2 Sept 1898
     st.step("omdurman", "Omdurman", "2 September 1898", """
-        Britain moved against the Mahdist state in 1898, to avenge Gordon and to hold the upper Nile before a rival
-        could. Kitchener's British-Egyptian army marched and steamed up the river and met the Khalifa Abdallahi's host at
-        Kerreri, north of Omdurman, on 2 September. Some 35,000 to 50,000 Sudanese charged lines armed with magazine
-        rifles, machine guns and artillery and were destroyed; the 21st Lancers, with Winston Churchill among them,
-        charged another force on the British right. A year later the last Mahdist forces were beaten and the
+        Britain had decided in 1896 to reconquer Sudan, to protect its interests, the Suez Canal above all, and to
+        suppress the slave trade; its commander Kitchener also sought revenge for Gordon. His British-Egyptian army
+        marched up the Nile with a flotilla of gunboats, beat the Mahdists at the Atbara in April 1898 and met the
+        Khalifa Abdallahi's army at Kerreri, north of Omdurman, on 2 September. Some 35,000 to 50,000 Sudanese attacked
+        in a disastrous series of charges against lines armed with modern rifles, machine guns and artillery; the 21st
+        Lancers, with Winston Churchill among them, charged another force on the British right. A year later the last Mahdist forces were beaten and the
         Anglo-Egyptian Sudan was set up.""",
         date=when(1898, 9, 2), camera={"center": [32.6, 21.0], "zoom": 4.8},
         entities=[ent(*UK, role="Kitchener's reconquest", show=True), ent("Mahdist Sudan", "Q3125368", role="the Khalifa's state", show=True),
@@ -468,14 +502,15 @@ def build() -> dict:
 
     # 12 ── Fashoda
     st.step("fashoda", "Fashoda", "September–November 1898", """
-        France wanted a belt of territory across Africa to break Britain's hold on the Nile. Captain Jean-Baptiste
-        Marchand landed at Libreville in June 1896 with about 120 African soldiers and a dozen French officers, steamed
-        up the Ubangi, hauled a steel boat overland and reached Fashoda on the White Nile. After Omdurman Kitchener went
-        up the river to meet him, with 1,500 men against his 132. The meeting was friendly, but in Europe it brought a
-        war scare. Under heavy pressure France withdrew in November, leaving the Nile valley to Britain.""",
+        France wanted a belt of territory across Africa, and sent an expedition to Fashoda on the White Nile to win the
+        Upper Nile and shut Britain out of Sudan. Captain Jean-Baptiste Marchand reached Libreville in June 1896 with
+        120 African soldiers and a dozen French officers and staff, steamed up the Ubangi, hauled a steel boat overland
+        and reached Fashoda on 10 July 1898. After Omdurman Kitchener went up the river to meet him, with 1,500 men
+        against his 132. The meeting was friendly, but in Europe it brought a war scare. Under heavy pressure France
+        withdrew in November, leaving the area under Anglo-Egyptian control.""",
         date=when(1898, 9, 18, end=(1898, 11, 3)), camera={"center": [28.0, 9.0], "zoom": 4.4},
         entities=[ent(*FRANCE, role="Marchand's mission", show=True), ent(*UK, role="held the Nile", show=True),
-                  ent("Fashoda Incident", "Q722699", role="18 September – 3 November 1898"),
+                  ent("Fashoda Incident", "Q722699", role="10 July – 3 November 1898"),
                   ent("Jean-Baptiste Marchand", "Q947371", role="led the French mission"), ent("Horatio Herbert Kitchener", "Q216129", role="met him at Fashoda")])
     st.state("omdurman-site", state=None)
     st.state("mahdist-state", active=False)
@@ -522,10 +557,12 @@ def build() -> dict:
     # 14 ── Herero
     st.step("herero-nama", "The Herero and Nama war", "1904–1908", """
         In German South West Africa the Herero rose on 12 January 1904 with some 8,000 warriors, killing between 123 and
-        160 Germans, mostly farmers and traders, and blockading Windhoek, Okahandja and other places. Berlin sent
-        reinforcements under Lothar von Trotha, who beat the Herero at Waterberg on 11 August. The campaign to clear
-        the bush then became genocide: as many as 65,000 Herero and 10,000 Nama, who had also rebelled, starved, died of
-        thirst or were worked to death in camps such as Shark Island by 1908.""",
+        160 Germans, mostly farmers and traders, and blockading Windhoek, Okahandja and other places. Germany sent
+        troops, and Wilhelm II gave command to General Lothar von Trotha, who beat the Herero at Waterberg on
+        11 August. Most escaped east into the Omaheke desert; von Trotha ordered their pursuit there, and on 2 October
+        he ordered that any Herero found within German borders be shot. The Nama had also rebelled. German efforts to
+        clear the bush of civilians became a genocide: by 1908 tens of thousands of Herero and Nama had been killed,
+        starved, died of thirst or been worked to death in camps such as Shark Island.""",
         date=when(1904, 1, 12, end=(1908,)), camera={"center": [17.5, -23.0], "zoom": 5.6},
         entities=[ent(*GERMANY, role="colonial power", show=True), ent("Herero and Nama rebellion", "Q16512674", role="1904–1908"),
                   ent("Battle of Waterberg", "Q178842", role="11 August 1904"), ent("Samuel Maharero", "Q520226", role="Herero chief"),
@@ -543,7 +580,7 @@ def build() -> dict:
     st.state("waterberg-site", active=True, state="contested")
     st.state("herero-route", active=True, line=_line(HERERO))
     st.put("herero", at=offset(OKAHANDJA, east=0, north=8_000))
-    st.put("herero", move="retreat", via=HERERO[1:-1], at=offset(HERERO_FLIGHT, east=0, north=0), mlabel="from Waterberg into dry country east")
+    st.put("herero", move="retreat", via=HERERO[1:-1], at=offset(HERERO_FLIGHT, east=0, north=0), mlabel="east from Waterberg into the Omaheke")
     conj()
     st.put("german-gsw", at=offset(WINDHOEK, east=0, north=8_000))
     st.put("german-gsw", move="advance", via=GERMAN_GSW[1:-1], at=offset(WATERBERG, east=-12_000, north=-6_000), mlabel="von Trotha's force")
@@ -554,10 +591,10 @@ def build() -> dict:
     st.step("morocco-1905", "Morocco: the Tangier crisis", "March 1905 – May 1906", """
         Morocco, still independent, became a stage for the rivalry of the powers. On 31 March 1905 Kaiser Wilhelm II
         landed at Tangier and spoke for Moroccan independence, challenging French influence that Britain and Spain had
-        accepted the year before. The crisis eased only after the French foreign minister was forced out in June. At
-        the Algeciras Conference, which met from January to April 1906, Germany found only Austria-Hungary on its side;
-        the agreement signed on 31 May left France in charge of the key areas and drew Britain and France closer
-        together.""",
+        accepted the year before. The crisis peaked in mid-June, when the French foreign minister Théophile Delcassé
+        was forced out, but by July Germany was becoming isolated and France agreed to a conference. At the Algeciras
+        Conference, which met from January to April 1906, Germany found only Austria-Hungary on its side; the
+        agreement it accepted left France in control of the key areas and drew Britain and France closer together.""",
         date=when(1905, 3, 31, end=(1906, 5, 31)), camera={"center": [-6.0, 33.5], "zoom": 5.6},
         entities=[ent(*FRANCE, role="held its position", show=True), ent(*GERMANY, role="challenged it", show=True), ent("Spain", "Q29", role="Algeciras host; backed France", show=True),
                   ent("Algeciras Conference", "Q163573", role="January–April 1906")])
@@ -577,8 +614,9 @@ def build() -> dict:
         In German East Africa the order to grow cotton for export provoked a rising across the south. The medium
         Kinjikitile Ngwale gave out a water medicine, maji, said to turn bullets to water. Matumbi villagers destroyed a
         cotton plot on 31 July 1905, Ngindo, Yao and others joined, and the rebels overran the garrison at Ifakara
-        on 16 August before failing at Mahenge. Ngoni warriors were shot down by machine guns on 21 October. Governor von
-        Götzen's scorched-earth campaign then brought famine, and 75,000 to 300,000 people died.""",
+        on 16 August before failing at Mahenge. The Ngoni joined the revolt, but on 21 October German troops with
+        machine guns attacked their camp and they fell back. Governor von Götzen then waged a scorched-earth campaign;
+        tens or even hundreds of thousands of people died in the war, overwhelmingly from famine.""",
         date=when(1905, 7, end=(1907, 8)), camera={"center": [37.5, -8.5], "zoom": 5.6},
         entities=[ent(*GERMANY, role="colonial power", show=True), ent("Maji Maji Rebellion", "Q705553", role="1905–1907"),
                   ent("German East Africa", "Q153963", role="the colony"), ent("Kinjikitile Ngwale", "Q876815", role="spirit medium"),
@@ -602,7 +640,7 @@ def build() -> dict:
         with the Ottoman Empire from 29 September 1911 to October 1912, took Tripolitania and Cyrenaica, which
         became Italian Libya.""",
         date=when(1911, 7, end=(1912, 10, 18)), camera={"center": [6.0, 31.5], "zoom": 4.3},
-        entities=[ent(*FRANCE, role="protectorate over Morocco, 1912", show=True), ent("Spain", "Q29", role="northern Morocco, 1912", show=True),
+        entities=[ent(*FRANCE, role="protectorate over Morocco, 1912", show=True), ent("Spain", "Q29", role="protectorate in Morocco, 1912", show=True),
                   ent(*ITALY, role="took Libya", show=True), ent(*GERMANY, role="won part of Middle Congo", show=True),
                   ent("Agadir Crisis", "Q164771", role="1911"), ent("Italo-Turkish War", "Q203824", role="1911–12")])
     st.state("maji-land", active=False)
@@ -616,10 +654,11 @@ def build() -> dict:
     st.put("panther", at=offset(AGADIR, east=-12_000, north=4_000))
 
     # 18 ── 1914
-    st.step("map-1914", "The map of 1914", "1914", """
-        By 1914 only two states stood outside European rule. Ethiopia had beaten Italy at Adwa, and Liberia, founded by
-        freed Americans and seen by the powers as an American concern, kept its independence. Belgium had taken over the
-        Congo from Leopold in 1908. Egypt became a British protectorate that year. In the Horn the Dervish state of
+    st.step("map-1914", "Africa in 1914", "1914", """
+        By 1914 only Ethiopia and Liberia remained outside European control. Ethiopia had beaten Italy at Adwa, and
+        Liberia, founded by the American Colonization Society for freed slaves and seen by the powers as an American
+        concern, kept its independence. Belgium had taken over the Congo from Leopold in 1908. In 1914 Egypt became a
+        British protectorate. In the Horn the Dervish state of
         Mohammed Abdullah Hassan still defied Britain, Italy and Ethiopia, and Portugal's wars of pacification
         continued into the 1910s. Italy would not occupy Ethiopia until 1936.""",
         date=when(1914), camera={"center": [16.0, 1.0], "zoom": 2.3},
@@ -668,8 +707,8 @@ def build() -> dict:
         city("antananarivo", (47.52558, -18.91001), "Madagascar (French claim recognised 1890)", "france"),
         city("kuito", KUITO, "Viye (annexed 1890)", "portugal"),
         city("asmara", ASMARA, "Asmara", "italy"), city("addis-ababa", ADDIS, "Addis Ababa", "africa"),
-        city("kimberley", KIMBERLEY, "Kimberley", "boers"), city("pretoria", PRETORIA, "Pretoria", "boers"),
-        city("tangier", TANGIER, "Tangier", "france"), city("rabat", RABAT, "Rabat", "france"),
+        city("kimberley", KIMBERLEY, "Kimberley", "britain"), city("pretoria", PRETORIA, "Pretoria", "boers"),
+        city("tangier", TANGIER, "Tangier", "africa"), city("rabat", RABAT, "Rabat", "africa"),
         city("tripoli", TRIPOLI, "Tripoli", "italy"),
         city("monrovia", MONROVIA, "Monrovia", "africa", entity=ent("Liberia", "Q1014")),
         site("tel-el-kebir", TEL_EL_KEBIR, "Tel el-Kebir, 1882", "Battle of Tell El Kebir", "Q1420382"),
@@ -699,9 +738,9 @@ def build() -> dict:
         region("nama-land", "affected", "Nama lands", "africa", NAMA_LAND),
         region("morocco-front", "front", "Morocco in contest", "france", MOROCCO_FRONT),
         region("maji-land", "affected", "Maji Maji rising", "africa", MAJI_LAND),
-        region("spain", "extent", "Spanish northern Morocco", "spain", ES_1912),
+        region("spain", "extent", "Spanish Morocco", "spain", ES_1912),
         march("samori-route", "Samori's flight, 1898", "africa", _line([BISSANDOUGOU, (-9.4, 11.2)])),
-        march("kitchener-route", "Kitchener's advance, 1898", "britain", _line(KITCHENER_NILE)),
+        march("kitchener-route", "Kitchener's advance, 1896–98", "britain", _line(KITCHENER_NILE)),
         march("marchand-route", "Marchand's mission, 1896–98", "france", _line(MARCHAND)),
         march("british-route", "British advance on Pretoria, 1900", "britain", _line(BRIT_SA)),
         march("herero-route", "Herero retreat, 1904", "africa", _line(HERERO)),
@@ -726,24 +765,27 @@ def build() -> dict:
         intro=(
             "In the 1870s Europeans held about a tenth of Africa, nearly all of it near the coast. Within a generation seven "
             "powers, Belgium, France, Germany, Italy, Portugal, Spain and Britain, divided almost the whole continent, driven by "
-            "the Second Industrial Revolution, by strategic rivalry and by national pride. The Suez Canal of 1869 and Britain's "
-            "occupation of Egypt in 1882 opened the race, Leopold II's Congo and the Berlin Conference of 1884-85 gave it "
-            "rules, and after them came conquest by gunboat, rifle and machine gun. Africans fought back, from the Mahdist "
+            "the Second Industrial Revolution, by strategic rivalry and by national pride. Britain's occupation of Egypt in "
+            "1882 and Leopold II's acquisition of the Congo were the first great moves, the Berlin Conference of 1884-85 set "
+            "the rules, and after them came conquest by gunboat, rifle and machine gun. Africans fought back, from the Mahdist "
             "state and Samori Ture to the Herero, the Nama and the Maji Maji, and Ethiopia beat Italy at Adwa. By 1914 only "
-            "Ethiopia and Liberia were free. This map follows eighteen steps; the shaded claims are schematic."
+            "Ethiopia and Liberia remained outside European control."
         ),
-        outcome="Almost all of Africa came under European rule by 1914, ruled directly through conquest, with only Ethiopia and Liberia independent; resistance cost many lives, and Europe's own rivalries nearly led to war at Fashoda and in Morocco.",
+        outcome="By 1914 almost all of Africa was under European rule, with only Ethiopia and Liberia independent; resistance cost many lives, and Europe's own rivalries brought a war scare at Fashoda and talk of war over Agadir.",
         uncertainty=(
-            "Every shaded region is a hull drawn around towns the sources name, not a border: colonial claims overlapped, were "
-            "contested and often rested on treaties with no occupation, and the 1914 map is a coarse sketch of British, French, "
-            "German, Portuguese, Belgian, Italian and Spanish holdings, with several colonies missing. Routes are reconstructions: "
-            "Kitchener's advance and the leg to Fashoda, Marchand's overland leg beyond the Ubangi, Samori's flight to Guelemou "
-            "(site not placed by the sources), the Herero retreat, Menelik's and Baratieri's approaches, and the movements of the "
-            "Boer War and Maji Maji armies. Sources disagree in places: the Fashoda crisis is dated from 10 July in the article "
-            "and from 18 September in Wikidata; the annexation of the Congo is 20 August 1908 in the article and 2 April 1908 "
-            "in Wikidata; the Agadir crisis began in July 1911 but Wikidata dates it to November. The Wikipedia articles say the "
-            "Herero fled into the Namib; the dry country east of Waterberg is the usual account. Deaths in the Congo are "
-            "estimates from four million to eight million or more."
+            "Shaded regions are hulls around named towns, not borders: claims overlapped and often rested on treaties "
+            "without occupation, and the 1914 picture omits several colonies. All routes are reconstructions; Guelemou's "
+            "position is approximate. Dates differ: the Fashoda crisis runs from Marchand's arrival on 10 July 1898, and "
+            "Kitchener's gunboats arrived on 18 September or Kitchener on the 19th; Belgium annexed the Congo on 20 August "
+            "or 15 November 1908; the Algeciras Conference closed on 7 April 1906, but one account dates the agreement to "
+            "31 May. The Dervish state (to 1920), the Mbunda Kingdom (to 1917) and Egba (to 1914) also stayed outside "
+            "European control. Death tolls are estimates. Congo: a population fall of 1.2 to 1.5 million (recent "
+            "demography), three million (Casement Report), at least five million (Forbath), up to eight million, or ten "
+            "million (Hochschild and Vansina, who later revised his view), with disease, famine and fewer births among the "
+            "causes. South West Africa: up to 65,000 Herero and 10,000 Nama, or 24,000 to 100,000 Herero, or 34,000 to "
+            "110,000 Africans in all. Maji Maji: 75,000 to 300,000. Adwa: 6,133 Italian and colonial dead (George Berkeley) or 5,900 (Richard Caulk). One "
+            "account has the Herero trapped in the Namib Desert rather than the Omaheke. A 2024 study found the Berlin "
+            "Conference set only the Congo region's borders."
         ),
         legend=[
             {"swatch": "#b91c1c", "label": "British claims", "style": "fill"}, {"swatch": "#1d4ed8", "label": "French claims", "style": "fill"},
@@ -762,6 +804,14 @@ def build() -> dict:
             {"title": "Samori Ture — Wikipedia", "url": "https://en.wikipedia.org/wiki/Samori_Ture", "kind": "web"},
             {"title": "Maji Maji Rebellion — Wikipedia", "url": "https://en.wikipedia.org/wiki/Maji_Maji_Rebellion", "kind": "web"},
             {"title": "Herero and Nama War — Wikipedia", "url": "https://en.wikipedia.org/wiki/Herero_uprising", "kind": "web"},
+            {"title": "Battle of Waterberg — Wikipedia", "url": "https://en.wikipedia.org/wiki/Battle_of_Waterberg", "kind": "web"},
+            {"title": "Berlin Conference — Wikipedia", "url": "https://en.wikipedia.org/wiki/Berlin_Conference", "kind": "web"},
+            {"title": "Congo Free State — Wikipedia", "url": "https://en.wikipedia.org/wiki/Congo_Free_State", "kind": "web"},
+            {"title": "German East Africa — Wikipedia", "url": "https://en.wikipedia.org/wiki/German_East_Africa", "kind": "web"},
+            {"title": "Siege of Khartoum — Wikipedia", "url": "https://en.wikipedia.org/wiki/Siege_of_Khartoum", "kind": "web"},
+            {"title": "Heligoland–Zanzibar Treaty — Wikipedia", "url": "https://en.wikipedia.org/wiki/Heligoland%E2%80%93Zanzibar_Treaty", "kind": "web"},
+            {"title": "Algeciras Conference — Wikipedia", "url": "https://en.wikipedia.org/wiki/Algeciras_Conference", "kind": "web"},
+            {"title": "Agadir Crisis — Wikipedia", "url": "https://en.wikipedia.org/wiki/Agadir_Crisis", "kind": "web"},
         ],
         sides=[{"id": k, "name": n, "color": SIDE_COLORS[k]} for k, n in (
             ("britain", "Britain and Egypt under British control"), ("france", "France"), ("germany", "Germany"), ("portugal", "Portugal"),

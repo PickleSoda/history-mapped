@@ -26,9 +26,9 @@
   ],
   "zoom": 4.6
  },
- "intro": "On 30 January 1923 the governments of Greece and Turkey, meeting at Lausanne after the Greco-Turkish War, agreed to a compulsory exchange of populations, defined by religion. About 1.2 million Greek Orthodox Christians from Asia Minor, Eastern Thrace, Pontus and the Caucasus and some 355,000 to 400,000 Muslims from Greece were made refugees. Most of the Greeks had in fact fled before the convention took effect on 1 May 1923, while most of the Muslims left in 1923 and 1924. Nansen of the League of Nations designed it. This story follows who moved from where to where, who was exempted, and how the two countries absorbed the newcomers.",
- "outcome": "Greece took in 1,221,489 Orthodox refugees and Turkey about 355,000 Muslims; both states became far more religiously uniform, and Turkey's non-Muslim share fell to 2.6 percent by 1927.",
- "uncertainty": "Every route here is conjectural: the sources name origins and destinations (Kayseri, Trabzon, Kars, Thessaloniki, Crete) but not itineraries or ports, so the inland, Black Sea, Kars, Macedonian and Cretan lines are reconstructions. The three shaded areas (Aegean Turkey, Western Thrace, Macedonian settlement) are hulls around named towns, not boundaries. Numbers differ by source: the Mixed Commission counts about 190,000 Greeks under the formal exchange, others 1.2 to 1.3 million arrivals in total, and Muslim figures run from 354,647 to 400,000. Estimates of Greek deaths range from 289,000 to 900,000.",
+ "intro": "On 30 January 1923 the governments of Greece and Turkey, meeting at Lausanne after the Greco-Turkish War, agreed to a compulsory exchange of populations, defined by religion. About 1.2 million Greek Orthodox Christians from Asia Minor, Eastern Thrace, Pontus and the Caucasus and some 355,000 to 400,000 Muslims from Greece were displaced, most of them forcibly made refugees. Most of the Greeks covered had already been ethnically cleansed from Turkey by late 1922, before the agreement, while most of the Muslims left in 1923 and 1924, after it. Fridtjof Nansen of the League of Nations was the architect of the exchange. This story follows who moved from where to where, who was exempted, and how the two countries absorbed the newcomers.",
+ "outcome": "Greece took in 1,221,489 new citizens from Turkey and Turkey 355,000 to 400,000 Muslims from Greece; both states became far more religiously uniform, and by one count the non-Muslim share of Turkey's population fell to 2.6 percent by 1927.",
+ "uncertainty": "Routes are reconstructions: Kayseri, Piraeus, Smyrna and the other end points stand in for named regions, no itineraries or ports are given, and the Pontic line via the Bosporus and Dardanelles is inferred from geography. Areas are approximations around named towns; Igoumenitsa marks Chameria. Figures differ. The Mixed Commission counts about 190,000 Greeks under the formal exchange; Greece absorbed 1,221,489 new citizens, or 1,221,849 refugees by the 1928 census; an unattributed tally gives 1,310,000 arrivals, 280,000 of them Pontic, plus 50,000 Greeks from the Caucasus. Muslims: c. 354,647, 355,000 (Mixed Commission) or 400,000. Greeks left in 1924: 220,000 in Istanbul, or a 200,000-strong minority. Turkey in 1927: 2.6 percent non-Muslim, or 3 to 5.5 percent Christian. Article 1 set the exchange to begin on 1 May 1923, but Article 19 tied entry into effect to the peace treaty; ratification came on 23 and 25 August 1923. Ottoman Greeks killed 1914-1923: commonly 300,000 to 900,000; for Anatolia 1914-1922, 289,000 to 750,000, the top one Adam Jones's. The legal criterion was religion, but one reading holds the exchange was based on ethnic identity, religion serving as a \"safe criterion\". Norman Naimark called the treaty the last part of an ethnic cleansing campaign, and Dinah Shelton wrote that it completed the forcible transfer of the Greeks; others defend the exchange as having prevented another potential genocide.",
  "legend": [
   {
    "swatch": "#1d4ed8",
@@ -305,16 +305,17 @@
    }
   },
   {
-   "id": "ioannina",
+   "id": "thesprotia",
    "kind": "city",
-   "label": "Ioannina (Epirus)",
+   "label": "Igoumenitsa (Thesprotia, Epirus)",
    "at": [
-    20.852,
-    39.664
+    20.26361,
+    39.50028
    ],
    "active": false,
    "entity": {
-    "name": "Ioannina"
+    "name": "Igoumenitsa",
+    "wikidata": "Q213874"
    }
   },
   {
@@ -722,51 +723,55 @@
    "id": "emptied",
    "kind": "region",
    "region_kind": "affected",
-   "label": "Aegean Turkey emptied of Greeks by 1922",
+   "label": "Aegean Turkey: most Greeks fled by 1923",
    "area": [
     [
-     27.5222,
-     38.1432
+     27.3091,
+     38.2933
     ],
     [
-     27.1498,
-     38.0084
+     27.1926,
+     38.2383
     ],
     [
-     26.9441,
-     38.0381
+     27.1013,
+     38.2355
     ],
     [
-     26.7042,
-     38.1942
+     27.0158,
+     38.2608
     ],
     [
-     26.1769,
-     39.2485
+     26.9273,
+     38.3419
     ],
     [
-     26.2669,
-     39.5545
+     26.6727,
+     39.2627
     ],
     [
-     29.6891,
-     41.125
+     26.7068,
+     39.4002
     ],
     [
-     30.0042,
-     41.1747
+     29.8276,
+     40.9257
     ],
     [
-     30.2999,
-     41.079
+     29.9581,
+     40.9518
     ],
     [
-     30.4689,
-     40.8729
+     30.1211,
+     40.8976
     ],
     [
-     30.4033,
-     40.5575
+     30.1885,
+     40.7731
+    ],
+    [
+     30.123,
+     40.6481
     ]
    ],
    "active": false,
@@ -780,52 +785,226 @@
    "label": "Western Thrace, exempted",
    "area": [
     [
-     26.2926,
-     40.9582
-    ],
-    [
-     26.2065,
-     40.8381
-    ],
-    [
-     26.0447,
-     40.7777
-    ],
-    [
-     25.3294,
-     40.9003
-    ],
-    [
-     24.5516,
-     41.1049
-    ],
-    [
-     24.4335,
-     41.1981
-    ],
-    [
-     24.4143,
-     41.3673
-    ],
-    [
-     24.5104,
-     41.4741
-    ],
-    [
-     24.6691,
-     41.5236
-    ],
-    [
-     26.1955,
-     41.6132
-    ],
-    [
-     26.3421,
-     41.5328
-    ],
-    [
-     26.3997,
-     41.4037
+     [
+      25.5125,
+      40.8805
+     ],
+     [
+      25.1154,
+      40.9375
+     ],
+     [
+      25.0595,
+      41.0006
+     ],
+     [
+      24.8762,
+      40.9111
+     ],
+     [
+      24.8538,
+      40.908
+     ],
+     [
+      24.8387,
+      40.9143
+     ],
+     [
+      24.8324,
+      40.9216
+     ],
+     [
+      24.7707,
+      41.1658
+     ],
+     [
+      24.771,
+      41.1754
+     ],
+     [
+      24.7811,
+      41.1874
+     ],
+     [
+      24.9541,
+      41.2934
+     ],
+     [
+      24.9769,
+      41.2983
+     ],
+     [
+      24.9883,
+      41.2953
+     ],
+     [
+      25.0003,
+      41.2853
+     ],
+     [
+      25.08,
+      41.1526
+     ],
+     [
+      25.4354,
+      41.2035
+     ],
+     [
+      25.6197,
+      41.1922
+     ],
+     [
+      25.6562,
+      41.2613
+     ],
+     [
+      25.6674,
+      41.2717
+     ],
+     [
+      25.6845,
+      41.2755
+     ],
+     [
+      26.1436,
+      41.2674
+     ],
+     [
+      26.2359,
+      41.2159
+     ],
+     [
+      26.2246,
+      41.403
+     ],
+     [
+      26.2174,
+      41.427
+     ],
+     [
+      26.2177,
+      41.4283
+     ],
+     [
+      26.217,
+      41.43
+     ],
+     [
+      26.2171,
+      41.5815
+     ],
+     [
+      26.2321,
+      41.6815
+     ],
+     [
+      26.2341,
+      41.6864
+     ],
+     [
+      26.2414,
+      41.6919
+     ],
+     [
+      26.2549,
+      41.693
+     ],
+     [
+      26.4449,
+      41.653
+     ],
+     [
+      26.4557,
+      41.6466
+     ],
+     [
+      26.5175,
+      41.5633
+     ],
+     [
+      26.5675,
+      41.403
+     ],
+     [
+      26.5677,
+      41.3978
+     ],
+     [
+      26.5632,
+      41.3909
+     ],
+     [
+      26.5082,
+      41.3459
+     ],
+     [
+      26.5071,
+      41.3454
+     ],
+     [
+      26.506,
+      41.3443
+     ],
+     [
+      26.4076,
+      41.2878
+     ],
+     [
+      26.2942,
+      41.2686
+     ],
+     [
+      26.3068,
+      41.2013
+     ],
+     [
+      26.3058,
+      41.1961
+     ],
+     [
+      26.303,
+      41.1933
+     ],
+     [
+      26.2794,
+      41.1831
+     ],
+     [
+      26.1872,
+      40.8808
+     ],
+     [
+      26.1763,
+      40.8712
+     ],
+     [
+      26.166,
+      40.868
+     ],
+     [
+      25.8841,
+      40.824
+     ],
+     [
+      25.8677,
+      40.8249
+     ],
+     [
+      25.8545,
+      40.8322
+     ],
+     [
+      25.6958,
+      40.9885
+     ],
+     [
+      25.5426,
+      40.8868
+     ],
+     [
+      25.5254,
+      40.8805
+     ]
     ]
    ],
    "active": false,
@@ -839,48 +1018,52 @@
    "label": "Macedonia: first refugee settlement",
    "area": [
     [
-     23.0298,
-     40.3798
+     22.983,
+     40.5099
     ],
     [
-     21.2907,
-     40.5233
+     21.6953,
+     40.6216
     ],
     [
-     21.0796,
-     40.6624
+     21.5911,
+     40.6893
     ],
     [
-     21.066,
-     40.8744
+     21.5812,
+     40.793
     ],
     [
-     21.1966,
-     41.0017
+     21.6161,
+     40.839
     ],
     [
-     21.3286,
-     41.0443
+     21.705,
+     40.8805
     ],
     [
-     23.559,
-     41.3597
+     23.5492,
+     41.2249
     ],
     [
-     24.56,
-     41.1826
+     24.4538,
+     41.0681
     ],
     [
-     24.7433,
-     41.0383
+     24.5409,
+     41.0304
     ],
     [
-     24.7443,
-     40.8386
+     24.5775,
+     40.9878
     ],
     [
-     24.5639,
-     40.6929
+     24.5783,
+     40.8879
+    ],
+    [
+     24.4881,
+     40.815
     ]
    ],
    "active": false,
@@ -893,7 +1076,7 @@
    "id": "lausanne",
    "title": "Signed at Lausanne",
    "time": "30 January 1923",
-   "narrative": "The compulsory exchange begins on paper in Lausanne, where the Ankara government and Greece sign a convention on 30 January 1923. Fridtjof Nansen, working for the League of Nations, is its architect; Eleftherios Venizelos had asked for such an exchange after Greece's defeat. The text names Turkish nationals of the Greek Orthodox religion and Greek nationals of the Muslim religion, so faith, not language, decides who must go. Article 3 reaches back to people who left after 18 October 1912, the first day of the First Balkan War. Property left behind is to be listed and valued, and the two states are to settle the balance.",
+   "narrative": "The compulsory exchange begins on paper in Lausanne, where the Ankara government and Greece sign a convention on 30 January 1923. Fridtjof Nansen, working for the League of Nations, is its architect; Eleftherios Venizelos had asked for such an exchange after Greece's defeat. The text names Turkish nationals of the Greek Orthodox religion and Greek nationals of the Muslim religion, so faith, not language, decides who must go. Article 3 reaches back to people who had left since 18 October 1912, the date the First Balkan War was declared. Property left behind is to be listed and valued, and the two states are to settle the balance.",
    "date": {
     "year": 1923,
     "month": 1
@@ -928,8 +1111,8 @@
      "show": true
     },
     {
-     "name": "Turkey",
-     "wikidata": "Q43",
+     "name": "Ankara government",
+     "wikidata": "Q2949827",
      "role": "party",
      "show": true
     },
@@ -955,7 +1138,7 @@
    "id": "already",
    "title": "The Greeks who had already fled",
    "time": "February-April 1923",
-   "narrative": "When the convention is signed, most of the Greeks of Aegean Turkey are already gone. After the capture of Smyrna in September 1922 over a million Orthodox subjects had left their homes, and about 900,000 reached Greece in the autumn of 1922, a third of them from Eastern Thrace by Nansen's count. The coast around Smyrna, Aivali, Bursa and Nicomedia stands half empty. The treaty therefore turns a flight that has already happened into law, and it bars the refugees from coming back.",
+   "narrative": "When the convention is signed, most of the Greeks of Aegean Turkey are already gone. By the time Mustafa Kemal's forces took Smyrna in September 1922 over a million Greek Orthodox Ottoman subjects had fled their homes in Turkey. By some calculations about 900,000 Greeks reached Greece in the autumn of 1922; Nansen counted a third of them from Eastern Thrace and two thirds from Asia Minor. The Orthodox of Ionia, such as Smyrna and Aivali, of Bursa and of Nicomedia are among those the convention covers. Article 3 counts those who have already left as exchanged. Most surviving Greeks of Turkey have by now fled recent genocidal massacres, and the new Turkish state sees the exchange as a way to formalize and make permanent their flight.",
    "date": {
     "year": 1923,
     "month": 2,
@@ -973,8 +1156,8 @@
    },
    "entities": [
     {
-     "name": "Turkey",
-     "wikidata": "Q43",
+     "name": "Ankara government",
+     "wikidata": "Q2949827",
      "show": true
     },
     {
@@ -1008,48 +1191,52 @@
      "state": "disrupted",
      "area": [
       [
-       27.5222,
-       38.1432
+       27.3091,
+       38.2933
       ],
       [
-       27.1498,
-       38.0084
+       27.1926,
+       38.2383
       ],
       [
-       26.9441,
-       38.0381
+       27.1013,
+       38.2355
       ],
       [
-       26.7042,
-       38.1942
+       27.0158,
+       38.2608
       ],
       [
-       26.1769,
-       39.2485
+       26.9273,
+       38.3419
       ],
       [
-       26.2669,
-       39.5545
+       26.6727,
+       39.2627
       ],
       [
-       29.6891,
-       41.125
+       26.7068,
+       39.4002
       ],
       [
-       30.0042,
-       41.1747
+       29.8276,
+       40.9257
       ],
       [
-       30.2999,
-       41.079
+       29.9581,
+       40.9518
       ],
       [
-       30.4689,
-       40.8729
+       30.1211,
+       40.8976
       ],
       [
-       30.4033,
-       40.5575
+       30.1885,
+       40.7731
+      ],
+      [
+       30.123,
+       40.6481
       ]
      ]
     },
@@ -1060,9 +1247,9 @@
   },
   {
    "id": "effect",
-   "title": "The exchange takes effect",
+   "title": "The exchange is due to begin",
    "time": "1 May 1923",
-   "narrative": "The compulsory exchange formally starts on 1 May 1923. What remains to be moved are the Greeks of central Anatolia, whether they speak Greek or Turkish, those of Pontus and those of the Kars region of the Caucasus. The Mixed Commission records about 190,000 Greeks moved under the formal scheme against roughly 355,000 Muslims from Greece, a count far smaller than the earlier flight. In Greece the whole sequence is remembered as the Asia Minor Catastrophe. Turkey and Greece both exempt some communities.",
+   "narrative": "Under Article 1 the compulsory exchange is to begin on 1 May 1923. What remains to be moved are the Greeks of central Anatolia, whether they speak Greek or Turkish, those of Pontus and those of the Kars region of the Caucasus. The Mixed Commission records about 190,000 Greeks moved under the formal scheme against roughly 355,000 Muslims from Greece, a count far smaller than the earlier flight. In Greece the exchange is counted among the events called the Asia Minor Catastrophe. Article 2 exempts the Greeks of Constantinople and the Muslims of Western Thrace.",
    "date": {
     "year": 1923,
     "month": 5
@@ -1078,7 +1265,7 @@
     {
      "name": "Convention Concerning the Exchange of Greek and Turkish Populations",
      "wikidata": "Q5166224",
-     "role": "in force from 1 May 1923"
+     "role": "exchange to begin 1 May 1923"
     },
     {
      "name": "Kingdom of Greece",
@@ -1086,8 +1273,8 @@
      "show": true
     },
     {
-     "name": "Turkey",
-     "wikidata": "Q43",
+     "name": "Ankara government",
+     "wikidata": "Q2949827",
      "show": true
     }
    ],
@@ -1108,9 +1295,9 @@
   },
   {
    "id": "inland",
-   "title": "From inner Anatolia to the coast",
-   "time": "Summer 1923",
-   "narrative": "From Cappadocia and other inland districts, Greek- and Turkish-speaking Orthodox families are moved towards the western ports and then by ship to Greece. The sources name the origins and the destination but not the roads or the sailings, so the line on the map is a reconstruction through Konya, Afyon and Smyrna. Abandoned houses were often occupied or looted before any organised settlement, as the property left behind passed to the Turkish state.",
+   "title": "From inner Anatolia to Greece",
+   "time": "1923",
+   "narrative": "From Cappadocia and other inland districts, the Greek- and Turkish-speaking Orthodox are removed from Turkey to Greece. Property the Greeks abandoned in Turkey was often looted by arriving immigrants, and many homes were occupied by people displaced by the war before the government could seize them; all possessions left in Turkey belonged to the Turkish state.",
    "positions": {
     "ortinland": {
      "at": [
@@ -1181,14 +1368,14 @@
    },
    "entities": [
     {
-     "name": "Turkey",
-     "wikidata": "Q43",
+     "name": "Ankara government",
+     "wikidata": "Q2949827",
      "show": true
     },
     {
      "name": "İzmir",
      "wikidata": "Q35997",
-     "role": "port of embarkation"
+     "role": "port on the reconstructed route"
     }
    ],
    "features": {
@@ -1346,8 +1533,8 @@
   {
    "id": "pontus",
    "title": "Pontic Greeks leave the Black Sea",
-   "time": "Summer-autumn 1923",
-   "narrative": "The Greek Orthodox people of the Pontic coast, such as Trabzon and Samsun, are exchanged too. About 280,000 Pontic Greeks are counted among the arrivals in Greece. Their natural way out is the Black Sea, through the Bosporus, past Istanbul and down the Dardanelles into the Aegean. That itinerary is inferred from geography; the article names the regions of origin, not the ships or ports.",
+   "time": "1923",
+   "narrative": "The Greek Orthodox people of the Pontus region, such as Trabzon and Samsun, are exchanged too. One tally of arrivals in Greece from the exchange, 1,310,000 in all, counts about 280,000 Pontic Greeks. Many Pontic Greeks who had historically converted to Islam and adopted the Turkish language and national identity are simply classed as Turks for the purposes of the convention.",
    "positions": {
     "ortinland": {
      "state": "hidden"
@@ -1449,8 +1636,8 @@
    },
    "entities": [
     {
-     "name": "Turkey",
-     "wikidata": "Q43",
+     "name": "Ankara government",
+     "wikidata": "Q2949827",
      "show": true
     },
     {
@@ -1466,7 +1653,7 @@
     {
      "name": "Istanbul",
      "wikidata": "Q406",
-     "role": "straits"
+     "role": "on the reconstructed sea route"
     }
    ],
    "features": {
@@ -1688,7 +1875,7 @@
    "id": "kars",
    "title": "From the Kars region",
    "time": "1923",
-   "narrative": "A smaller stream comes from the former Russian province of Kars in the south Caucasus, whose Orthodox population is likewise covered by the convention. Of the Greeks who reached Greece from outside Anatolia, some 50,000 are counted from the Caucasus. No source traces their journey here; the line to the Black Sea coast at Trabzon, where they would have taken ship, is conjectural.",
+   "narrative": "Another stream comes from the former Russian Caucasus province of Kars, whose Greek Orthodox population is likewise expelled or formally denaturalized under the convention. The Kars region is one of the three areas, with central Anatolia and Pontus, whose remaining Greeks the formal exchange involved.",
    "positions": {
     "ortpontus": {
      "state": "hidden"
@@ -1746,8 +1933,8 @@
    },
    "entities": [
     {
-     "name": "Turkey",
-     "wikidata": "Q43",
+     "name": "Ankara government",
+     "wikidata": "Q2949827",
      "show": true
     }
    ],
@@ -1807,7 +1994,7 @@
    "id": "macedonia",
    "title": "Muslims leave Macedonia",
    "time": "1923-1924",
-   "narrative": "The traffic runs the other way for the Muslims of Greece, who were almost untouched by the war and so left in 1923 and 1924. About 354,647 moved to Turkey after the agreement, most from northern Greece. Thessaloniki and Kavala are the best documented gathering points. The sea lane to Smyrna on the map is reconstructed; the sources do not give the ports or ships. Their houses and fields would shelter the farm families arriving from Anatolia.",
+   "narrative": "The traffic runs the other way for the Muslims of Greece, who were almost untouched by the recent war and so mostly left in 1923 and 1924, after the agreement. About 354,647 moved to Turkey, particularly from the north of the country. The Greek authorities decided to deport thousands of Muslims from Thesprotia, Larissa, Langadas, Drama, Edessa, Serres, Florina, Kilkis, Kavala and Thessaloniki. Their houses and fields would shelter the farm families arriving from Turkey.",
    "positions": {
     "ortkars": {
      "state": "hidden"
@@ -1889,7 +2076,7 @@
     {
      "name": "Thessaloniki",
      "wikidata": "Q17151",
-     "role": "main port of Macedonia"
+     "role": "Muslims deported from here"
     }
    ],
    "features": {
@@ -1978,7 +2165,7 @@
    "id": "crete",
    "title": "Cretan and Epirote Muslims",
    "time": "1923-1924",
-   "narrative": "The exchange also takes Cretan Muslims, one of whom later said that migrants were born in one place and grew old in another, strangers in both. In Epirus the Muslim Albanians of Chameria raised a hard question at Lausanne about who counted as Greek, Turkish or Albanian, because the convention sorted people by religion, not ethnicity. The Cretan sea route to Izmir is a conjecture, as is the Epirote point at Ioannina, used here only as the region's town.",
+   "narrative": "The exchange also takes the Greek- and Turkish-speaking Muslims of Crete, who move principally to the Anatolian coast, but also to Syria, Lebanon and Egypt; Greeks from Asia Minor, principally Smyrna, arrive in Crete. Ayse Lahur Kirtunc, a Cretan Muslim expelled to Turkey, later spoke of birth in one place, growing old in another, and feeling a stranger in both. Many Muslims of Greece were not Turkish in ethnicity, notably the ethnic Albanians of the Chameria region of Epirus. At Lausanne the question of exactly who was Greek, Turkish or Albanian was routinely brought up; Greek and Albanian representatives found the Albanians distinguishable from the Turks, yet Ankara still expected a thousand \"Turkish-speakers\" from Chameria to settle in Turkey.",
    "positions": {
     "musmac": {
      "state": "hidden"
@@ -2054,7 +2241,7 @@
     "heraklion": {
      "active": true
     },
-    "ioannina": {
+    "thesprotia": {
      "active": true
     },
     "rcrete": {
@@ -2132,7 +2319,7 @@
    "id": "exempt",
    "title": "Who was allowed to stay",
    "time": "1923-1924",
-   "narrative": "The Muslims of Western Thrace were exempted, as were the Greeks of Constantinople and of the islands of Imbros and Tenedos. Yet Greeks who had fled Istanbul before the Turkish army entered were not allowed back. About 340,000 Greeks remained in Turkey, 220,000 of them in Istanbul in 1924. Turkish measures such as the 1932 law closing thirty trades to Greek citizens later pushed the figure lower.",
+   "narrative": "The Turks and other Muslims of Western Thrace were exempted, as were the Greeks of Constantinople and of the islands of Imbros and Tenedos. Yet Greeks who had fled Istanbul before the Turkish army entered were not allowed back by Turkey. One count puts the Greeks who remained in Turkey at about 340,000, 220,000 of them in Istanbul in 1924; another gives the Greek minority as 200,000 strong in 1924. Turkish measures such as the 1932 law barring Greek citizens from thirty trades and professions correlated with a reduction in the Greek population of Istanbul, Imbros and Tenedos.",
    "positions": {
     "muscrete": {
      "state": "hidden"
@@ -2175,52 +2362,226 @@
      "state": "held",
      "area": [
       [
-       26.2926,
-       40.9582
-      ],
-      [
-       26.2065,
-       40.8381
-      ],
-      [
-       26.0447,
-       40.7777
-      ],
-      [
-       25.3294,
-       40.9003
-      ],
-      [
-       24.5516,
-       41.1049
-      ],
-      [
-       24.4335,
-       41.1981
-      ],
-      [
-       24.4143,
-       41.3673
-      ],
-      [
-       24.5104,
-       41.4741
-      ],
-      [
-       24.6691,
-       41.5236
-      ],
-      [
-       26.1955,
-       41.6132
-      ],
-      [
-       26.3421,
-       41.5328
-      ],
-      [
-       26.3997,
-       41.4037
+       [
+        25.5125,
+        40.8805
+       ],
+       [
+        25.1154,
+        40.9375
+       ],
+       [
+        25.0595,
+        41.0006
+       ],
+       [
+        24.8762,
+        40.9111
+       ],
+       [
+        24.8538,
+        40.908
+       ],
+       [
+        24.8387,
+        40.9143
+       ],
+       [
+        24.8324,
+        40.9216
+       ],
+       [
+        24.7707,
+        41.1658
+       ],
+       [
+        24.771,
+        41.1754
+       ],
+       [
+        24.7811,
+        41.1874
+       ],
+       [
+        24.9541,
+        41.2934
+       ],
+       [
+        24.9769,
+        41.2983
+       ],
+       [
+        24.9883,
+        41.2953
+       ],
+       [
+        25.0003,
+        41.2853
+       ],
+       [
+        25.08,
+        41.1526
+       ],
+       [
+        25.4354,
+        41.2035
+       ],
+       [
+        25.6197,
+        41.1922
+       ],
+       [
+        25.6562,
+        41.2613
+       ],
+       [
+        25.6674,
+        41.2717
+       ],
+       [
+        25.6845,
+        41.2755
+       ],
+       [
+        26.1436,
+        41.2674
+       ],
+       [
+        26.2359,
+        41.2159
+       ],
+       [
+        26.2246,
+        41.403
+       ],
+       [
+        26.2174,
+        41.427
+       ],
+       [
+        26.2177,
+        41.4283
+       ],
+       [
+        26.217,
+        41.43
+       ],
+       [
+        26.2171,
+        41.5815
+       ],
+       [
+        26.2321,
+        41.6815
+       ],
+       [
+        26.2341,
+        41.6864
+       ],
+       [
+        26.2414,
+        41.6919
+       ],
+       [
+        26.2549,
+        41.693
+       ],
+       [
+        26.4449,
+        41.653
+       ],
+       [
+        26.4557,
+        41.6466
+       ],
+       [
+        26.5175,
+        41.5633
+       ],
+       [
+        26.5675,
+        41.403
+       ],
+       [
+        26.5677,
+        41.3978
+       ],
+       [
+        26.5632,
+        41.3909
+       ],
+       [
+        26.5082,
+        41.3459
+       ],
+       [
+        26.5071,
+        41.3454
+       ],
+       [
+        26.506,
+        41.3443
+       ],
+       [
+        26.4076,
+        41.2878
+       ],
+       [
+        26.2942,
+        41.2686
+       ],
+       [
+        26.3068,
+        41.2013
+       ],
+       [
+        26.3058,
+        41.1961
+       ],
+       [
+        26.303,
+        41.1933
+       ],
+       [
+        26.2794,
+        41.1831
+       ],
+       [
+        26.1872,
+        40.8808
+       ],
+       [
+        26.1763,
+        40.8712
+       ],
+       [
+        26.166,
+        40.868
+       ],
+       [
+        25.8841,
+        40.824
+       ],
+       [
+        25.8677,
+        40.8249
+       ],
+       [
+        25.8545,
+        40.8322
+       ],
+       [
+        25.6958,
+        40.9885
+       ],
+       [
+        25.5426,
+        40.8868
+       ],
+       [
+        25.5254,
+        40.8805
+       ]
       ]
      ]
     }
@@ -2230,7 +2591,7 @@
    "id": "greece",
    "title": "Settling a million newcomers in Greece",
    "time": "1923-1924",
-   "narrative": "Greece, with just over five million people, has to take in 1,221,489 new citizens. When the Refugee Settlement Commission arrives it has no statistics on the number of refugees or on the available acres. The government has already placed 72,581 farming families provisionally, almost all in Macedonia, where the houses of the exchanged Muslims make settlement practicable. The shaded area is an approximation of that zone.",
+   "narrative": "Greece, with just over five million people, has to take in 1,221,489 new citizens. When the Refugee Settlement Commission arrives it has no statistics on the number of refugees or on the available acres. The government has already placed 72,581 farming families provisionally, almost all in Macedonia, where the houses abandoned by the exchanged Muslims and the fertility of the land make settlement practicable. The 1928 census would count refugees as 45 percent of the population of Macedonia and 20 percent of that of Greece.",
    "date": {
     "year": 1924,
     "month": 3,
@@ -2248,8 +2609,8 @@
    },
    "entities": [
     {
-     "name": "Kingdom of Greece",
-     "wikidata": "Q209065",
+     "name": "Second Hellenic Republic",
+     "wikidata": "Q265824",
      "role": "host state",
      "show": true
     },
@@ -2268,48 +2629,52 @@
      "state": "disrupted",
      "area": [
       [
-       23.0298,
-       40.3798
+       22.983,
+       40.5099
       ],
       [
-       21.2907,
-       40.5233
+       21.6953,
+       40.6216
       ],
       [
-       21.0796,
-       40.6624
+       21.5911,
+       40.6893
       ],
       [
-       21.066,
-       40.8744
+       21.5812,
+       40.793
       ],
       [
-       21.1966,
-       41.0017
+       21.6161,
+       40.839
       ],
       [
-       21.3286,
-       41.0443
+       21.705,
+       40.8805
       ],
       [
-       23.559,
-       41.3597
+       23.5492,
+       41.2249
       ],
       [
-       24.56,
-       41.1826
+       24.4538,
+       41.0681
       ],
       [
-       24.7433,
-       41.0383
+       24.5409,
+       41.0304
       ],
       [
-       24.7443,
-       40.8386
+       24.5775,
+       40.9878
       ],
       [
-       24.5639,
-       40.6929
+       24.5783,
+       40.8879
+      ],
+      [
+       24.4881,
+       40.815
       ]
      ]
     }
@@ -2319,7 +2684,7 @@
    "id": "turkey",
    "title": "Resettling Anatolia",
    "time": "1924-1925",
-   "narrative": "In Turkey the Muslim newcomers find that many Greek homes have been looted or taken over by people displaced by the war before the state can seize them, so settling the exchange population is hard. Property left by the Greek elite exceeded that left by the Muslim farmers of Greece, and the two sides drew up claims for a mixed commission to balance. The towns of the west had been emptied of their Christians and now fill with Muslims.",
+   "narrative": "In Turkey settling the newcomers is hard, because Greek property had often been looted by arriving immigrants and many homes occupied by people displaced by the war before the government could seize them. The possessions the Greek economic elite left in Anatolia exceeded those of the Muslim farmers of Greece; under the agreement the two states were to value what each side left and the country with a surplus was to pay the difference. By 1927 Turkish officials had settled 32,315 people from Greece in the province of Bursa alone.",
    "date": {
     "year": 1924,
     "month": 6,
@@ -2358,7 +2723,7 @@
    "id": "thess27",
    "title": "Newcomers and neighbours in Thessaloniki",
    "time": "1927",
-   "narrative": "Thessaloniki, then the Balkans' largest Jewish city, takes in many refugees, who compete with the Ladino-speaking Sephardic community for jobs and trade. Refugees tended to vote for Venizelos's Liberals while Jews and the remaining Muslims leaned to his opponents. In 1927 a group of refugee merchants founded the antisemitic National Union of Greece, which never became a major party. Many Jews turned to Zionism and emigrated to Palestine in the interwar years.",
+   "narrative": "Thessaloniki, then the Balkans' largest Jewish city, takes in many refugees, who compete with the Ladino-speaking Sephardic community for jobs and trade. Refugees tended to vote for Venizelos's Liberals, so the Jews and the remaining Muslims of Thrace and Macedonia tended to vote for the anti-Venizelist parties. In 1927 a group of refugee merchants in Thessaloniki founded the republican and antisemitic National Union of Greece to press for the removal of the Jews from the city; it never became a major party. Owing to rising antisemitism, many Jews of Thessaloniki became Zionists and emigrated to Mandatory Palestine in the interwar years.",
    "date": {
     "year": 1927,
     "month": 1
@@ -2372,8 +2737,8 @@
    },
    "entities": [
     {
-     "name": "Kingdom of Greece",
-     "wikidata": "Q209065",
+     "name": "Second Hellenic Republic",
+     "wikidata": "Q265824",
      "show": true
     },
     {
@@ -2387,7 +2752,7 @@
    "id": "balance",
    "title": "What the exchange left",
    "time": "1927-1930",
-   "narrative": "By 1927 the non-Muslim share of Turkey's population had fallen from about 20 percent in 1906 to 2.6 percent, and the Muslim minority of Greece outside Thrace was largely gone. Both states had achieved the religious homogeneity they sought, at the cost of about 1.2 million Orthodox and 400,000 Muslim lives uprooted. Estimates of Greek deaths in Anatolia from 1914 to 1923 range from 289,000 to 900,000, and scholars still argue about how to classify the exchange.",
+   "narrative": "By one count the non-Muslim share of the population of present-day Turkey fell from nearly 20 percent in 1906 to 2.6 percent in 1927; another puts the Christian share at 20 to 25 percent in 1914 and 3 to 5.5 percent in 1927. The exchange had taken most of the native Muslim population of Greece, outside exempted Western Thrace. If its aim was religious homogeneity, both Turkey and Greece achieved it, uprooting about 1.2 million Orthodox Christians and 355,000 to 400,000 Muslims. The most common estimates of Ottoman Greeks killed from 1914 to 1923 run from 300,000 to 900,000; academic estimates for the whole of Anatolia from 1914 to 1922 run from 289,000 to 750,000. Some scholars call the exchange a legalized form of mutual ethnic cleansing; others defend it as having prevented another potential genocide of Greek Orthodox Christians in Turkey.",
    "date": {
     "year": 1927,
     "month": 6,
@@ -2405,8 +2770,8 @@
    },
    "entities": [
     {
-     "name": "Kingdom of Greece",
-     "wikidata": "Q209065",
+     "name": "Second Hellenic Republic",
+     "wikidata": "Q265824",
      "show": true
     },
     {
