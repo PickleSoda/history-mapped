@@ -1,0 +1,15 @@
+---
+wikidata: Q208404
+name: Kingdom of Armenia (antiquity)
+---
+The Kingdom of Greater Armenia was a kingdom of the ancient Near East that lasted from 189 BCE to 428 CE. Its roots lay in the Achaemenid satrapy of Armenia, formed from the territory of Urartu, which became autonomous after Alexander the Great's conquests under the Orontid dynasty. Under the Seleucid Empire the Armenian throne was divided between Greater Armenia and Sophene, and both passed to members of the Artaxiad dynasty in 189 BCE.
+
+Artaxias I seized Yervandashat, united the Armenian Highlands at the expense of neighbouring tribes and founded a new royal capital, Artaxata, near the Araxes river. The city stood at a junction of trade routes linking the Greek world with Bactria, India and the Black Sea, and the kingdom prospered. Around 120 BCE Mithridates II of Parthia invaded and made King Artavasdes I acknowledge Parthian suzerainty.
+
+Tigranes the Great, installed around 96 BCE, saw an opportunity in the civil strife to the south. In 83 BCE he entered Syria at the invitation of one faction and made himself its ruler, putting the Seleucid Empire virtually at an end. At his height Armenia held parts of the Caucasus and of what is now south-eastern Turkey, Iran, Syria and Lebanon, and he founded Tigranakert as a new capital. Rome ended this reach. After Mithridates VI of Pontus fled to Armenia, Pompey invaded in 66 BCE, and Tigranes surrendered, gave up his Syrian conquests and kept Armenia as a Roman client kingdom.
+
+For generations Rome and Parthia fought over the country. Mark Antony invaded in 34 BCE, and in 20 BCE Augustus agreed a truce that made Armenia a buffer zone. The Artaxiad line was overthrown in 12 CE over its possible allegiance to Parthia. Rival kings followed, among them Mithridates of Iberia and Rhadamistus. Nero's general Corbulo took the capital Artaxata in 58, and in 63 the Treaty of Rhandeia settled that members of the Parthian Arsacid dynasty would rule Armenia as client kings of Rome. Tiridates I, a Zoroastrian priest and brother of Vologases I, founded the Armenian Arsacid line.
+
+Later campaigns kept the border moving. Trajan made Armenia a Roman province from 114 to 118. In 162-165 Lucius Verus retook the capital and installed Sohaemus, but the Parthians recovered most of the land in 166 and restored the Arsacids. The Sasanians occupied Armenia in 252. Tiridates III was brought to power by Roman armies and, after Gregory the Illuminator preached in Armenia, made Christianity the state religion. Tradition dates this to 301, and some scholars favour a date nearer 314. Armenia was thus the first state in history to officially embrace Christianity.
+
+In 387 the kingdom was partitioned. The western part became a Roman province and later Byzantine Armenia, and about four-fifths of the territory went to Persia. Eastern Armenia remained a kingdom within Persia until 428, when the local nobility overthrew the last Arsacid king and the Sasanians installed a marzban. Independent Armenian statehood did not return until the Bagratid dynasty regained independence in 885.

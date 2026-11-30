@@ -66,8 +66,10 @@ class SyncEntityProfileFileAction
 
     /**
      * `$descriptionIfEmpty` (written-text batches) sets a description only
-     * where the entity has none, so a reviewed description file is never
-     * replaced by a generated text.
+     * where the entity has none or where an earlier batch wrote it and nobody
+     * edited it since (`_description_by` = `writer:…`), so a reviewed
+     * description file is never replaced by a generated text. An empty
+     * description in such a batch clears a description an earlier batch wrote.
      *
      * @param  array<mixed>|null  $doc
      * @return array{status: 'set'|'unchanged'|'edited'|'unresolved'|'invalid', file: string, entity: string|null, message: string|null, phases: int, relationships: array{set: int, unchanged: int, edited: int, owned: list<string>, unmatched: list<string>}}
@@ -129,15 +131,28 @@ class SyncEntityProfileFileAction
             // Long description, guarded like the description files.
             $description = isset($doc['description']) ? trim((string) $doc['description']) : '';
             $current = (string) $entity->description;
-            if ($descriptionIfEmpty && $current !== '') {
+            $descKey = SyncEntityDescriptionFileAction::SYNC_KEY;
+            $byKey = SyncEntityDescriptionFileAction::BY_KEY;
+            $writerOwned = str_starts_with((string) ($attributes[$byKey] ?? ''), 'writer:')
+                && $current !== '' && sha1($current) === ($attributes[$descKey] ?? null);
+            if ($descriptionIfEmpty && $current !== '' && ! $writerOwned) {
                 $description = '';
+            } elseif ($descriptionIfEmpty && $writerOwned && $description === '' && array_key_exists('description', $doc)) {
+                // A later check emptied a text an earlier batch wrote: take it down.
+                $entity->description = null;
+                unset($attributes[$descKey], $attributes[$byKey]);
+                $changed = true;
             }
             if ($description !== '' && $description !== $entity->description) {
-                $descKey = SyncEntityDescriptionFileAction::SYNC_KEY;
                 $untouched = $current === '' || sha1($current) === ($attributes[$descKey] ?? null);
                 if ($untouched || $force) {
                     $entity->description = $description;
                     $attributes[$descKey] = sha1($description);
+                    if ($descriptionIfEmpty) {
+                        $attributes[$byKey] = $createdBy;
+                    } else {
+                        unset($attributes[$byKey]);
+                    }
                     $changed = true;
                 } else {
                     $edited[] = 'description';

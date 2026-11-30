@@ -1,0 +1,43 @@
+{
+  "wikidata": "Q221",
+  "name": "North Macedonia",
+  "summary": "Landlocked country in Southeastern Europe, bordering Greece, Albania, Bulgaria, Kosovo and Serbia, with Skopje as its capital. It was a republic of Yugoslavia until its peaceful secession in 1991.",
+  "significance": "It left Yugoslavia without war in 1991, and its name dispute with Greece was settled by the Prespa Agreement in 2018. It joined NATO in 2020.",
+  "phases": [
+    {
+      "start": 1991,
+      "end": 2001,
+      "title": "Independence from Yugoslavia",
+      "summary": "A referendum endorsed independence from Yugoslavia, and 8 September 1991 is celebrated as Independence Day. The new state took the name Republic of Macedonia. Bulgaria was the first country to recognise it, on 15 January 1992, and it joined the United Nations in 1993. It remained at peace through the 1990s. The Kosovo War shook it in 1999, when an estimated 360,000 ethnic Albanian refugees from Kosovo took shelter there; they departed shortly after the war."
+    },
+    {
+      "start": 2001,
+      "end": 2019,
+      "title": "Ohrid Agreement and the name dispute",
+      "summary": "From February to August 2001 the government fought ethnic Albanian insurgents, mostly in the north and west. The war ended with the intervention of a NATO ceasefire monitoring force, and under the Ohrid Agreement the government agreed to give the Albanian minority more political power and cultural recognition. The country became an EU candidate in 2005. After it was not invited to NATO in 2008, the VMRO-DPMNE government erected statues of Alexander the Great and Philip of Macedon and renamed airports and highways after them, actions seen as deliberate provocations in Greece. The Prespa Agreement of 2018 ended the dispute: the country agreed to be called North Macedonia, and the new name took effect in February 2019."
+    },
+    {
+      "start": 2019,
+      "end": null,
+      "title": "NATO member and EU candidate",
+      "summary": "After the name change took effect in February 2019, North Macedonia acceded to NATO in March 2020 as its 30th member. The EU approved the start of accession talks in March 2020, but Bulgaria refused in November 2020 to approve the negotiation framework. Talks officially began in July 2022 after the Assembly passed the French proposal. In September 2024 the EU separated Albania from North Macedonia on the accession path because of the disputes with Bulgaria."
+    }
+  ],
+  "relationships": [
+    {
+      "other": "Q1290149",
+      "other_name": "Federal People's Republic of Yugoslavia",
+      "type": "split_from",
+      "year": 1991,
+      "description": "The Republic of Macedonia, which had been one of the six republics of the Yugoslav federation since 1944, declared independence from Yugoslavia on 8 September 1991 after a referendum endorsed it. It left peacefully."
+    },
+    {
+      "other": "Kosovo Albanian exodus",
+      "other_name": "Kosovo Albanian exodus",
+      "type": "spread_to",
+      "year": 1999,
+      "description": "During the Kosovo War in 1999, an estimated 360,000 ethnic Albanian refugees from Kosovo took shelter in Macedonia. They departed shortly after the war, but the Kosovo War seriously destabilised the country."
+    }
+  ],
+  "sources": ["wiki:North Macedonia#History", "brief"]
+}

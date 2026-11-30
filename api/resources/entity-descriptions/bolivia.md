@@ -1,0 +1,15 @@
+---
+wikidata: Q750
+name: Bolivia
+---
+Bolivia is a landlocked country in central South America. Its geography runs from the Andes in the west, with the high Altiplano, to tropical lowlands in the east and north. Most people and towns lie in the Andean region, while the largest city, Santa Cruz de la Sierra, is in the eastern lowlands. The seat of government is La Paz, and the constitutional capital is Sucre.
+
+Long before the Spanish came, the region formed part of the Tiwanaku polity, which disappeared around 1150. The Inca Empire expanded into the area in the fifteenth century, and Spanish conquistadors took control in the sixteenth. The territory was known as Charcas, or Upper Peru, and was governed by the Real Audiencia of Charcas, based at Chuquisaca, modern Sucre. Silver from Potosí and its Cerro Rico gave Spain much of its wealth, and Potosí became the largest city in the Western Hemisphere. Charcas was moved to the Viceroyalty of the Río de la Plata in 1776. Indigenous revolts, among them the 1781 siege of La Paz by Túpac Katari, marked the late colonial period.
+
+As Spanish authority weakened during the Napoleonic Wars, Chuquisaca deposed the president of the audiencia on 25 May 1809, and Pedro Domingo Murillo led a revolt in La Paz on 16 July. Both were put down, and sixteen years of fighting followed. An assembly declared Bolivia an independent republic on 6 August 1825 and named it for Simón Bolívar. In 1826 congress approved a constitution drafted by Bolívar and elected Antonio José de Sucre president.
+
+Under Marshal Andrés de Santa Cruz, Bolivia joined Peru in the Peru-Bolivian Confederation from 1836 to 1839, until defeat at Yungay. Coups and short-lived constitutions then dominated politics for nearly forty years. In the War of the Pacific, begun when Chile occupied Antofagasta in 1879, Bolivia lost its Pacific coast and the nitrate fields beside it. It ceded Acre to Brazil in 1903 and signed a border treaty with Chile in 1904. Tin replaced silver as the main source of wealth, while most of the indigenous majority worked in the mines or on large estates, with no access to education or political participation.
+
+Defeat by Paraguay in the Chaco War from 1932 to 1935 discredited the old ruling classes. In April 1952 the Revolutionary Nationalist Movement won a revolt, and Víctor Paz Estenssoro's government introduced universal adult suffrage, nationalised the largest tin mines and carried out land reform. A coup in 1964 began what many see as nearly twenty years of military rule, in which Che Guevara was executed in La Higuera in 1967. Bolivia returned to elected government in 1982 and faced hyperinflation, which was brought under control from 1985.
+
+Protests in Cochabamba in 2000 forced the government to reverse the privatisation of the city's water, and the Gas War of 2003 drove President Sánchez de Lozada from office. Evo Morales won the 2005 election as the first Indigenous president and nationalised the gas fields in 2006. A new constitution of 2009 gave Bolivians of indigenous descent more rights, and Morales resigned in the wake of the 2019 political crisis.

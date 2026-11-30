@@ -27,9 +27,9 @@ from pipeline.local_db import dsn
 
 TRIAGE = _REPO_ROOT / "output" / "triage"
 OUT = _REPO_ROOT / "output" / "writer"
-WIKI_CHARS = 6500          # article text per entity in the brief
-LEAD_CHARS = 2500
-SECTION_CHARS = 900
+WIKI_CHARS = 3500          # article text per entity in the brief
+LEAD_CHARS = 2000
+SECTION_CHARS = 600
 # Sections that carry the story, matched as substrings of the heading.
 STORY = ("history", "biography", "life", "career", "reign", "rule", "background", "course", "battle", "siege",
          "aftermath", "legacy", "death", "founding", "decline", "fall", "description", "content", "plot",
@@ -37,7 +37,7 @@ STORY = ("history", "biography", "life", "career", "reign", "rule", "background"
 NOT_STORY = ("etymology", "name", "toponymy", "pronunciation", "gallery", "see also", "notes", "references",
              "further reading", "external links", "bibliography", "sources", "citations", "footnotes",
              "popular culture", "filmography", "discography", "honours", "awards")
-RELS_PER_ENTITY = 12
+RELS_PER_ENTITY = 8
 
 SUMMARY_MIN, SUMMARY_MAX = 80, 320
 SIG_MAX = 300
@@ -135,6 +135,22 @@ def brief_sections_rel(text: str) -> dict[str, str]:
         m = re.search(r"^- id: (\S+)", part, re.M)
         if m:
             out[m.group(1)] = part
+    return out
+
+
+_NUMBER = re.compile(r"\d[\d,]*\d|\d")
+
+
+def numbers_not_in(source: str, text: str) -> list[str]:
+    """Numbers of two or more digits in `text` (thousands separators ignored)
+    that `source` does not contain: the cheap guard against invented dates and
+    figures."""
+    have = {n.replace(",", "") for n in _NUMBER.findall(source)}
+    out: list[str] = []
+    for n in _NUMBER.findall(text):
+        v = n.replace(",", "")
+        if len(v) >= 2 and v not in have and v not in out:
+            out.append(v)
     return out
 
 
@@ -426,7 +442,9 @@ def status_cmd(prefixes: tuple[str, ...]) -> None:
 
 @cli.command("stage")
 @click.argument("prefixes", nargs=-1, required=True)
-def stage_cmd(prefixes: tuple[str, ...]) -> None:
+@click.option("--unchecked", is_flag=True,
+              help="Also stage written batches no fact-checker has reviewed (writer-only waves; `check` must still pass).")
+def stage_cmd(prefixes: tuple[str, ...], unchecked: bool) -> None:
     """Copy every checked batch (review.jsonl present, `check` OK) into
     api/storage/app/entity-texts/<batch>/ for `php artisan entity-texts:load`."""
     import shutil
@@ -437,7 +455,7 @@ def stage_cmd(prefixes: tuple[str, ...]) -> None:
         for n in batches_of(prefix):
             rels = (OUT / n / "rels-plan.json").exists()
             leads = (OUT / n / "leads-plan.json").exists()  # summary-only batches: checked by leads-check alone
-            if stage_of(n) != "checked" and not (leads and stage_of(n) == "written"):
+            if stage_of(n) != "checked" and not ((leads or unchecked) and stage_of(n) == "written"):
                 continue
             staged = _REPO_ROOT / ("api/storage/app/relationship-texts" if rels else "api/storage/app/entity-texts")
             cmd = "rels-check" if rels else "leads-check" if leads else "check"
@@ -532,6 +550,10 @@ def check_cmd(batch: str, fname: str) -> None:
         lost = lost_accents(sources.get(d["id"], m["name"]), " ".join((s, sig, desc)))
         if lost:
             errors.append(f"{m['name']}: accents dropped ({', '.join(lost[:4])}); spell names as the brief does")
+        bad_numbers = numbers_not_in(sources.get(d["id"], ""), " ".join((s, sig, desc)))
+        if bad_numbers:
+            errors.append(f"{m['name']}: numbers not in the brief: {', '.join(bad_numbers[:6])}; remove them or use the "
+                          "brief's own figures (a duration you computed can be said with its two years instead)")
         if m["had_description"] and desc:
             errors.append(f"{m['name']}: already has a description; leave `description` empty")
         if not m["wiki_chars"] and desc:

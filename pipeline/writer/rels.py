@@ -53,11 +53,26 @@ def run_facts(run: str) -> dict[str, str]:
 
 
 def profile_ids() -> set[str]:
+    """Entities in the profile queue whose profile is not written yet: their
+    profile author will rewrite their rows. (Rows a synced profile owns are
+    excluded separately, from the DB.)"""
     ids: set[str] = set()
     q = REPO / "output" / "profiles" / "queue-20261130.json"
     if q.exists():
-        ids |= {x["id"] for x in json.loads(q.read_text())}
+        profiles = REPO / "api" / "resources" / "entity-profiles"
+        ids |= {x["id"] for x in json.loads(q.read_text())
+                if not x.get("skip") and not (profiles / f"{x['slug']}.json").exists()}
     return ids
+
+
+def ranked_top(n: int) -> set[str]:
+    """Ids of the top `n` entities of the latest profile ranking (`pipeline` ranks the
+    pending profile queue by how much dated history the atlas holds)."""
+    ranked = sorted((REPO / "output" / "profiles").glob("ranked-*.tsv"))
+    if not ranked:
+        raise click.ClickException("no output/profiles/ranked-*.tsv to cut from")
+    with ranked[-1].open(newline="") as fh:
+        return {r["id"] for r in csv.DictReader(fh, delimiter="\t") if int(r["rank"]) <= n}
 
 
 def bands() -> dict[str, int]:
@@ -80,9 +95,12 @@ def register(cli: click.Group) -> None:
     @click.option("--size", default=40, show_default=True)
     @click.option("--exclude-profiles/--include-profiles", default=True, show_default=True,
                   help="Skip rows touching an entity in the profile queue (its profile writes them).")
-    def rels_plan(prefix: str, size: int, exclude_profiles: bool) -> None:
+    @click.option("--profile-top", type=int, default=None,
+                  help="Leave out only rows of the top N entities of the latest output/profiles/ranked-*.tsv "
+                       "(the ones that will get a profile), instead of the whole profile queue.")
+    def rels_plan(prefix: str, size: int, exclude_profiles: bool, profile_top: int | None) -> None:
         """Batch the campaign relationship rows nobody has rewritten yet, most important first."""
-        skip = profile_ids() if exclude_profiles else set()
+        skip = (ranked_top(profile_top) if profile_top is not None else profile_ids()) if exclude_profiles else set()
         band = bands()
         taken = rels_assigned()
         with psycopg.connect(dsn(), row_factory=dict_row) as conn:

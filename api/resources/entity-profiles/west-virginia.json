@@ -1,0 +1,69 @@
+{
+  "wikidata": "Q1371",
+  "name": "West Virginia",
+  "summary": "West Virginia is a mountainous, landlocked US state in the Appalachian region, admitted to the Union on June 20, 1863 after Virginia's western counties split from it during the Civil War.",
+  "significance": "It is the only state formed by separating from a Confederate state. Railroads later opened its coalfields, and by the early 20th century it was one of the country's leading coal producers.",
+  "phases": [
+    {
+      "start": 1863,
+      "end": 1872,
+      "title": "New Union state and Reconstruction",
+      "summary": "West Virginia entered the Union on June 20, 1863 as the 35th state, after Lincoln's enabling act required that its constitution provide for the gradual abolition of slavery. Slavery was abolished by a gradual process. In 1865 and 1866 the state stripped voting rights from men who had aided the Confederacy; Democrats took control in 1870 and the 1866 amendment was repealed in 1871. An entirely new constitution, favorable to ex-Confederates, was adopted on August 22, 1872. Virginia sued over Berkeley and Jefferson counties, and the Supreme Court ruled for West Virginia in 1871."
+    },
+    {
+      "start": 1872,
+      "end": 1900,
+      "title": "Railroads open the coalfields",
+      "summary": "After Reconstruction, mineral resources shaped the new state more than any other activity. The Chesapeake and Ohio Railway reached Huntington on the Ohio River in 1872 and opened the New River Coal Field. In 1881 the owners of the Norfolk and Western turned toward the Pocahontas seam, and in 1889 Bluefield was founded as the centre of the Pocahontas coalfield. In July 1877 the Great Railroad Strike began at Martinsburg after the Baltimore and Ohio Railroad cut wages. Population grew on the jobs that coal and logging provided."
+    },
+    {
+      "start": 1900,
+      "end": 1945,
+      "title": "Coal, labor strife and old debts",
+      "summary": "By 1900 only the most rugged parts of the southern state lay far from a railroad. The Virginian Railway, finished in 1909 with Henry H. Rogers's money, became a third line carrying West Virginia coal to Hampton Roads. Coal made the state one of the nation's leading producers early in the century, and mining brought considerable labor strife over working conditions, safety and pay. In 1910 the Supreme Court rejected Maryland's claims to land north of the South Branch of the Potomac. In 1915 it ruled that West Virginia owed Virginia $12,393,929.50 of the old state debt; the last installment was paid in 1939. From the Great Depression the state voted heavily Democratic, on a tradition of union politics."
+    },
+    {
+      "start": 1945,
+      "end": 2000,
+      "title": "Surface mining and a shrinking population",
+      "summary": "On February 9, 1950, Senator Joseph McCarthy gave his speech at Wheeling claiming to hold a list of Communists in the State Department. Underground mining was replaced by surface mining, which is much safer and employs far fewer workers. Since the mid-20th century, young residents with a good education have left for better-paying work elsewhere, and the population has declined steadily. The state kept voting heavily Democratic until the 1990s."
+    },
+    {
+      "start": 2000,
+      "end": null,
+      "title": "A Republican state with a smaller population",
+      "summary": "Since 2000 West Virginia has voted Republican in every presidential election, and in 2024 Donald Trump won all of its counties. Coal remains central: the state is second only to Wyoming among coal producers, and nearly all its electricity comes from coal-fired plants. In 2017 the coal industry accounted for 2% of state employment. West Virginia lost one of its three US House seats in the 2020 census and has 1,778,373 residents."
+    }
+  ],
+  "relationships": [
+    {
+      "other": "Q1370",
+      "other_name": "Virginia",
+      "type": "split_from",
+      "year": 1863,
+      "description": "Western Virginia's counties split from Virginia after it seceded in 1861. Unionist delegates at the Wheeling Conventions set up a Restored Government of Virginia, which approved the new state. West Virginia was admitted to the Union on June 20, 1863, making it the only state to separate from a Confederate state."
+    },
+    {
+      "other": "Q30",
+      "other_name": "United States",
+      "type": "part_of",
+      "year": 1863,
+      "description": "West Virginia was admitted to the United States on June 20, 1863 as the 35th state. President Lincoln signed the enabling act on December 31, 1862 on condition that the constitution provide for gradual abolition of slavery, and proclaimed its admission on April 20, 1863."
+    },
+    {
+      "other": "Q5599833",
+      "other_name": "Great Railroad Strike",
+      "type": "located_at",
+      "year": 1877,
+      "description": "The Great Railroad Strike began at Martinsburg, West Virginia, in July 1877 after the Baltimore and Ohio Railroad cut wages. President Rutherford B. Hayes sent federal troops to put down the walkouts that followed across the country."
+    },
+    {
+      "other": "Q189197",
+      "other_name": "Joseph McCarthy",
+      "type": "resided_in",
+      "year": 1950,
+      "description": "On February 9, 1950, Senator Joseph McCarthy of Wisconsin spoke at Wheeling, West Virginia, claiming to hold a list of Communists in the State Department. The speech launched the anti-Communist crusade known as McCarthyism."
+    }
+  ],
+  "sources": ["wiki:West Virginia#History", "wiki:History of West Virginia", "brief"]
+}

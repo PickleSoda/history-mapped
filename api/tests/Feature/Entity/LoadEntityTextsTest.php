@@ -94,4 +94,25 @@ class LoadEntityTextsTest extends TestCase
         $this->artisan('entity-texts:load', ['path' => [$again], '--force' => true])->assertExitCode(0);
         $this->assertSame('A second written summary.', $e->refresh()->summary);
     }
+
+    public function test_a_later_batch_replaces_or_clears_its_own_description_but_not_an_edited_one(): void
+    {
+        $e = Entity::factory()->create(['summary' => 'Old.']);
+        $first = "First paragraph of the first text.\n\nSecond paragraph.";
+        $this->artisan('entity-texts:load', ['path' => [$this->batch([['id' => $e->entity_id, 'description' => $first]])]])->assertExitCode(0);
+        $this->assertSame($first, $e->refresh()->description);
+        $this->assertStringStartsWith('writer:', $e->attributes[SyncEntityDescriptionFileAction::BY_KEY]);
+
+        $second = "First paragraph, corrected by a later check.\n\nSecond paragraph.";
+        $this->artisan('entity-texts:load', ['path' => [$this->batch([['id' => $e->entity_id, 'description' => $second]])]])->assertExitCode(0);
+        $this->assertSame($second, $e->refresh()->description, 'a text an earlier batch wrote is replaced');
+
+        $this->artisan('entity-texts:load', ['path' => [$this->batch([['id' => $e->entity_id, 'description' => '']])]])->assertExitCode(0);
+        $this->assertNull($e->refresh()->description, 'an emptied text takes the old one down');
+
+        $this->artisan('entity-texts:load', ['path' => [$this->batch([['id' => $e->entity_id, 'description' => $first]])]])->assertExitCode(0);
+        $e->refresh()->update(['description' => 'Edited in the admin.']);
+        $this->artisan('entity-texts:load', ['path' => [$this->batch([['id' => $e->entity_id, 'description' => $second]])]])->assertExitCode(0);
+        $this->assertSame('Edited in the admin.', $e->refresh()->description, 'an edited text is kept');
+    }
 }

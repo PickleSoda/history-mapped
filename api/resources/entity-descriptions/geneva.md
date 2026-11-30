@@ -1,0 +1,15 @@
+---
+wikidata: Q71
+name: Geneva
+---
+Geneva lies in the southwest of Switzerland, where the Rhone leaves Lake Geneva, with the Jura, the Vuache and the Salève around it. It is the second-most populous city in Switzerland and the largest in French-speaking Romandy. The city proper had 203,856 residents in January 2021 within about 16 square kilometres, and the cross-border metropolitan area had more than a million. It is the capital of the Republic and Canton of Geneva.
+
+The city first appears in history as an Allobrogian border town, fortified against the Helvetii, which the Roman Republic took in 121 BCE. In 58 BCE Caesar destroyed the bridge over the Rhone and built an earthwork from the lake to the Jura to block the Helvetii's migration, and he helped make Geneva a Roman city. It became an episcopal seat in the 4th century. Burgundy took it in 443 and the Franks in 534, and in 1033 the Holy Roman Emperor took it over with the Kingdom of Burgundy.
+
+In the Middle Ages the bishops of Geneva held the rank of prince of the Empire from 1154 and struggled for independence against the counts of Geneva and later the House of Savoy. Bishop Adhemar Fabry granted the great charter of self-government in 1387. The Savoy dynasty ruled the see until popular pressure ended it in 1490, and a Grand Council had been set up in 1457. After a Savoyard invasion in 1519, the council made an alliance with Bern and Fribourg on 20 February 1526.
+
+The Reformation made Geneva a Protestant republic on 21 May 1536. John Calvin became its spiritual leader, was expelled in 1538 and returned in 1541, when the Ecclesiastical Ordinances created the Consistory to supervise public morals. Michael Servetus was burned in the city in 1553, and the Geneva Academy was founded in 1559. Calvin died in 1564. John Knox lived in Geneva in exile before going back to Scotland in 1559, and Geneva was known as the Protestant Rome. Savoyard troops tried to take the city by stealth in the Escalade of December 1602 and were repelled.
+
+In the 17th and 18th centuries power passed to a few families, and the Geneva Revolution of 1782 was put down by French, Bernese and Savoyard forces. Montesquieu's The Spirit of the Laws was published there in 1748. France annexed Geneva in 1798. It regained independence in 1813, and on 19 May 1815 it joined the Swiss Confederation, with its neutrality guaranteed at the Congress of Vienna. Church and state were separated in 1907.
+
+The modern city is tied to international law and organisations. Henry Dunant published A Memory of Solferino there in 1862, the International Committee of the Red Cross was constituted in 1863, and the First Geneva Convention was adopted in 1864. Geneva became the seat of the League of Nations in 1919, and after the Second World War it received the European headquarters of the United Nations and dozens of other bodies, including the World Health Organization and the World Trade Organization. CERN, founded in 1954, lies near the city. Geneva hosts more international organisations than any other city.

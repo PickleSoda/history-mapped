@@ -1,0 +1,68 @@
+{
+  "wikidata": "Q37230",
+  "name": "Central Intelligence Agency",
+  "summary": "Civilian foreign intelligence service of the United States, created in 1947 and based in Langley, Virginia. It collects and analyzes intelligence from abroad and carries out covert operations.",
+  "significance": "Its history includes covert operations such as the 1953 coup in Iran and the 1954 coup in Guatemala, and the 1975 Church Committee findings on illegal operations. It has reported to the director of national intelligence since 2004.",
+  "phases": [
+    {
+      "start": 1947,
+      "end": 1953,
+      "title": "Founding and first covert action",
+      "summary": "President Truman signed the National Security Act on 26 July 1947, creating the CIA. Its direct predecessor was the Central Intelligence Group, which Truman had created in 1946 after abolishing the wartime OSS. In June 1948 a National Security Council directive called for covert action against the Soviet Union, and the Office of Policy Coordination was set up inside the agency. The CIA influenced Italy's 1948 election, but missed the Soviet atomic bomb and China's entry into the Korean War. Walter Bedell Smith became director in August 1950."
+    },
+    {
+      "start": 1953,
+      "end": 1961,
+      "title": "Coups and regime change under Allen Dulles",
+      "summary": "Under Director Allen Dulles the agency became a major instrument of U.S. foreign policy. Operation Ajax helped overthrow Iran's prime minister Mosaddegh in August 1953, and Operation PBSuccess removed Guatemala's president Arbenz in June 1954 after Carlos Castillo Armas crossed the border with 480 CIA-trained men. Its Directorate of Science and Technology developed the U-2 reconnaissance aircraft in cooperation with the U.S. Air Force. In March 1960 President Eisenhower allocated $13.1 million to the CIA to plan the overthrow of Fidel Castro."
+    },
+    {
+      "start": 1961,
+      "end": 1975,
+      "title": "Bay of Pigs to the Church Committee",
+      "summary": "On 17 April 1961 the CIA-trained Brigade 2506 invaded Cuba at the Bay of Pigs and was defeated within three days. The Taylor Board and the CIA's own Inspector General reviewed the failure, and the Inspector General called for drastic improvement in the agency's organization and management. The Directorate of Intelligence created the Office of Strategic Research in 1967. The agency is named among those backing the 1973 coup in Chile. In 1975 the Senate's Church Committee revealed illegal operations including MKUltra and CHAOS."
+    },
+    {
+      "start": 1975,
+      "end": 1991,
+      "title": "Late Cold War: Afghanistan, Nicaragua and Iran",
+      "summary": "In the 1980s the CIA supported the Afghan mujahideen through Pakistan's Inter-Services Intelligence, sending about 2,300 Stinger missiles in all. It also armed and trained the Nicaraguan Contras in Honduras against the Sandinista government, and was involved in the Iran-Contra affair, whose repercussions included the creation of the Intelligence Authorization Act in 1991. In March 1980 CIA operatives flew an Air Force combat controller to survey the Desert One site, and the agency ran an in-country team for the failed Operation Eagle Claw hostage rescue in Iran. Its numbers on the Soviet economy were wrong, and Gorbachev's announced cut of 500,000 troops took it by surprise."
+    },
+    {
+      "start": 1991,
+      "end": 2001,
+      "title": "After the Cold War: failures and budget cuts",
+      "summary": "The end of the Cold War brought a cut in the CIA's training budget, which hurt employee retention. The Aldrich Ames spy case, exposed in February 1994, showed that many of its sources on the USSR had been feeding it Soviet disinformation. Failures included the slow confirmation of the Srebrenica massacre in 1995, the bombing of the Chinese embassy during NATO strikes on Serbia, after the agency gave wrong coordinates, and surprise at India's 1998 nuclear test. Director George Tenet promised a new working agency by 2002."
+    },
+    {
+      "start": 2001,
+      "end": null,
+      "title": "War on Terror and the DNI era",
+      "summary": "After the September 11 attacks, President Bush adopted Director Tenet's plan on 15 September 2001 for a covert war in Afghanistan, with CIA paramilitary officers working alongside anti-Taliban guerrillas. Johnny Spann, killed at Qala-i-Jangi in November 2001, was the first American to die in combat there. CIA intelligence on Iraq's weapons programs before the 2003 invasion proved inaccurate. The 2004 Intelligence Reform Act created the director of national intelligence, who took over some community-wide functions, and in 2015 the agency opened a Directorate of Digital Innovation."
+    }
+  ],
+  "relationships": [
+    {
+      "other": "Q30",
+      "other_name": "United States",
+      "type": "located_at",
+      "year": 1947,
+      "description": "The Central Intelligence Agency was created on 26 July 1947 when President Truman signed the National Security Act, and it is the civilian foreign intelligence service of the United States federal government. It is headquartered in Langley, Virginia, and since 2004 has reported to the director of national intelligence."
+    },
+    {
+      "other": "Q593774",
+      "other_name": "1953 Iranian coup d'etat",
+      "type": "victorious_at",
+      "year": 1953,
+      "description": "Under Director Allen Dulles, the CIA ran Operation Ajax with Britain's MI6 to overthrow Iran's prime minister Mohammad Mosaddegh. The first attempt failed on 15 to 16 August, but on 19 August demonstrators and military units backed by the CIA, under General Fazlollah Zahedi, seized the government. The Shah returned on 22 August and ruled more firmly as monarch."
+    },
+    {
+      "other": "Q612739",
+      "other_name": "Operation Eagle Claw",
+      "type": "participated_in",
+      "year": 1980,
+      "description": "The failed April 1980 attempt to rescue 52 American hostages in Tehran was a Defense Department operation, but the CIA supported it. In March its operatives flew a combat controller to survey the Desert One landing site, and an in-country team under Richard Meadows was to gather information on the hostages and move the rescue force from Desert Two to the embassy."
+    }
+  ],
+  "sources": ["wiki:Central Intelligence Agency", "wiki:1953 Iranian coup d'état", "wiki:Operation Eagle Claw", "brief"]
+}

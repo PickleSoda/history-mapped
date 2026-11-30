@@ -1,0 +1,45 @@
+{
+  "wikidata": "Q5090",
+  "name": "Rice",
+  "summary": "Rice is a cereal grain, the seed of Oryza sativa (Asian rice) or Oryza glaberrima (African rice), and the staple food of over half of the world's population, mainly in Africa and Asia.",
+  "significance": "Asian rice was domesticated in China some 9,000 years ago and spread across Asia, then to the rest of the world; in 2023 about 800 million tons were produced, third among crops after sugarcane and maize.",
+  "phases": [
+    {
+      "start": -7000,
+      "end": -3000,
+      "title": "Early rice finds and domestication",
+      "summary": "Asian rice was first domesticated in the Yangtze basin of China about 9,000 years ago, from the wild rice Oryza rufipogon. Carbonised rice grains from Yuezhuang in Shandong, where the Houli culture grew rice and millet, date to about 6000-5700 BCE. In India, rice with pottery is reported from Chopani Mando, Lahuradewa and Koldihwa around 7000 BCE, but Dorian Fuller argues the Lahuradewa rice is wild and doubts the early Koldihwa date. Rice reached the Yangshao millet farmers of northern China, who grew some alongside much more millet."
+    },
+    {
+      "start": -3000,
+      "end": -1500,
+      "title": "Wetland rice and the Austronesian voyages",
+      "summary": "Rice farming grew more intensive. At Nanguanli in Taiwan, about 2800 BCE, the Dapenkeng culture left carbonised rice grown in wetland conditions beside foxtail millet. In the Yangtze region the late Neolithic brought paddy fields and rapid population growth. Rice was also reaching mainland Southeast Asia, and from about 2000 to 1500 BCE settlers from Taiwan carried rice to Luzon in the Philippines. Rice remains in pottery at Andarayan in northern Luzon are part of the earliest dated rice there, of about 2025 to 1432 BCE."
+    },
+    {
+      "start": -1500,
+      "end": 1492,
+      "title": "Spread across Asia and the Indian Ocean",
+      "summary": "Rice moved on from Luzon with Austronesian settlers; by 500 BCE intensive wetland rice farming was established in Java and Bali. The Bali Neolithic culture, which grew rice and spoke Austronesian languages, is dated from about 3000 BCE on a broad estimate. Rice also reached the Korean peninsula and Japan, and African rice was domesticated independently in West Africa about 3,000 years ago. By about the 1st millennium CE Austronesian settlers brought rice to Madagascar, the Comoros and the East African coast, and to Guam during the Latte Period (AD 900 to 1700)."
+    },
+    {
+      "start": 1492,
+      "end": null,
+      "title": "A global staple",
+      "summary": "Rice spread to the Americas as part of the Columbian exchange after 1492, and African rice was carried there too. By the start of the American War of Independence rice was the fourth most valuable export of British North America, behind tobacco, wheat and fish. Today rice feeds over half of the world's population. China and India produce 52% of the world crop, and 90% comes from Asia. Less than 8% is traded internationally; by 2012 India was the largest exporter, with Thailand and Vietnam the other largest."
+    }
+  ],
+  "relationships": [
+    { "other": "Q24952204", "other_name": "Chopani Mando", "type": "produces", "year": -7000, "description": "Pottery and rice are reported from Chopani Mando in the Belan Valley of Uttar Pradesh, India, dated to about 7000 to 6000 BCE. G. R. Sharma excavated the site in 1967 and 1977, and the dating of the rice is treated cautiously." },
+    { "other": "Q24907868", "other_name": "Lahuradewa", "type": "produces", "year": -7000, "description": "Radiocarbon dates from Period IA of Lahuradewa in Uttar Pradesh, India, are reported for rice and pottery around 7000 BCE. The archaeobotanist Dorian Fuller argues that this rice is wild and that the site was occupied by hunter-gatherers." },
+    { "other": "Q60792137", "other_name": "Koldihwa", "type": "produces", "year": -7000, "description": "Excavations of 1972 to 1976 reported pottery and rice at Koldihwa in Uttar Pradesh, India, dated by carbon to about 7000 BCE. Dorian Fuller's re-dating puts clear occupation only after about 1900 BCE, so the early date is doubted." },
+    { "other": "Q601258", "other_name": "Houli culture", "type": "produces", "year": -6000, "description": "The Houli culture grew rice at Yuezhuang in Shandong, China, between about 6000 and 5700 BCE, alongside its millet. The carbonised grains are radiocarbon dated to about 8010 to 7700 years before present." },
+    { "other": "Q668", "other_name": "India", "type": "produces", "year": -5440, "description": "Wild rice cultivation is reported in the Ganges Valley of India from about 5440 BCE, and in the Belan Valley from about 4530 BCE. Dorian Fuller and others treat early rice dates from this region with caution." },
+    { "other": "Q854631", "other_name": "Yangshao culture", "type": "produces", "year": -5000, "description": "From about 5000 BCE the Yangshao villagers of the middle Yellow River grew some rice. Millet was the larger part of their farming: they grew foxtail and broomcorn millet and raised pigs as their main source of meat." },
+    { "other": "Q4648", "other_name": "Bali", "type": "spread_to", "year": -3000, "description": "From about 3000 BCE, on a broad and approximate dating, a Neolithic culture emerged on Bali, brought by new Austronesian-speaking inhabitants who grew rice. It lasted until about 600 BCE." },
+    { "other": "Q31850469", "other_name": "Andarayan", "type": "produces", "year": -2025, "description": "Rice remains in pottery from Andarayan in northern Luzon show early rice in the Philippines. They belong to the earliest dated rice evidence there, of about 2025 to 1432 BCE." },
+    { "other": "Q928", "other_name": "Republic of the Philippines", "type": "spread_to", "year": -2025, "description": "Rice reached the Philippines between about 2025 and 1432 BCE, the earliest dated evidence of rice there. On the Austronesian expansion model, settlers from Taiwan brought rice cultivation to Luzon." },
+    { "other": "Q125384", "other_name": "Luzon", "type": "spread_to", "year": -2000, "description": "On the Austronesian expansion model, settlers from Taiwan brought rice to Luzon between about 2000 and 1500 BCE. From Luzon, Austronesians went on to colonise the rest of Island Southeast Asia." }
+  ],
+  "sources": ["wiki:Rice#History", "wiki:History of rice cultivation", "brief"]
+}

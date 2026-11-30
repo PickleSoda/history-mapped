@@ -1,0 +1,15 @@
+---
+wikidata: Q309272
+name: Mauretania
+---
+Mauretania is the Latin name for a region of the ancient Maghreb. It began in the northwest of Morocco and at its height covered northern and central Morocco and western and central Algeria. Its people, of Imazighen and Phoenician ancestry, were known to the Romans as the Mauri. The Phoenicians had called the land "Western Land", and the Latin name means "Land of the Moors".
+
+The first historically documented king was Bagas, who around 225 BCE freed the region from the long Carthaginian sphere of influence. His kingdom stretched from the Atlantic coast of northern Morocco to the Moulouya River. In the Second Punic War it stayed formally neutral, but in 206 BCE Bagas sheltered the defeated Massylian prince Masinissa and gave him an escort of 4,000 cavalry. After Bagas the record has a gap until Bocchus I.
+
+Bocchus I reigned from about 110 to 80 BCE. His son-in-law Jugurtha, the Numidian ruler, urged him to join the war against Rome, and in 107 BCE Bocchus sent an army under his son Volux. Sulla, sent by the consul Marius, negotiated with the Mauretanian court, and Bocchus handed Jugurtha over to the Romans, ending the war. Bocchus then asked the Senate for a gilded monument on the Capitoline Hill celebrating Sulla and himself. His son Mastanesosus succeeded him around 80 BCE and put down a separatist revolt around Tingis with help from the Marian general Sertorius.
+
+When Mastanesosus died in 49 BCE the kingdom was split between his sons Bogud in the west, at Tingis, and Bocchus II in the east, at Iol. Both sided with Caesar. Their attack on Numidia, with the mercenary Publius Sittius, helped Caesar win at Thapsus in 46 BCE, and Bogud's cavalry helped him at Munda in 45 BCE. In 38 BCE, with Octavian's backing, Bocchus II was proclaimed sole king and Bogud fled to Mark Antony. Bocchus died in 33 BCE and left the kingdom to Octavian.
+
+Augustus wanted a province, but the local nobility refused and the legions were busy elsewhere, so for about eight years officials sent by him ran the land. In 25 BCE they agreed on a client kingdom, and he chose Juba II, raised in Rome. Juba married Cleopatra Selene II, daughter of Mark Antony and Cleopatra VII, renamed Iol as Caesarea, rebuilt cities in Greco-Roman style and developed a purple dye industry near Mogador. His Romanizing policy angered the Moorish nobility. His son Ptolemy, co-ruler from 21 CE, ruled alone after Juba's death in 23 or 24 CE until Caligula had him killed in 40 CE.
+
+Aedemon, a freedman, then led a revolt against Roman colonies, and after his death in 42 CE the general Sabalus carried it on until he surrendered to Rome. Claudius annexed the kingdom and divided it along the Mulucha River into Mauretania Tingitana in the west, with its capital at Tingis, and Mauretania Caesariensis in the east, with its capital at Caesarea. Later the region produced one emperor, Macrinus, and under the Tetrarchy in 293 Sitifensis was split from Caesariensis. In the 3rd century Berber tribes retook parts of it, and local Mauro-Roman kingdoms such as Altava followed.

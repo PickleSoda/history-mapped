@@ -20,6 +20,9 @@ class SyncEntityDescriptionFileAction
 {
     public const SYNC_KEY = '_description_sync';
 
+    /** Who set the description: `writer:<batch>` for a written-text batch; absent for a file. */
+    public const BY_KEY = '_description_by';
+
     /**
      * @return array{status: 'set'|'unchanged'|'edited'|'unresolved'|'invalid', file: string, entity: string|null, message: string|null}
      */
@@ -51,6 +54,7 @@ class SyncEntityDescriptionFileAction
             return ['status' => 'edited', 'file' => $file, 'entity' => $entity->name, 'message' => 'edited since the last sync; --force overwrites'];
         }
 
+        unset($attributes[self::BY_KEY]); // a reviewed file owns it from now on
         $entity->forceFill([
             'description' => $body,
             'attributes' => [...$attributes, self::SYNC_KEY => sha1($body)],

@@ -1,0 +1,17 @@
+---
+wikidata: Q7192
+name: Qin Shi Huang
+---
+Qin Shi Huang, born Ying Zheng, founded the Qin dynasty and was the first emperor of China. He was born in the first month of 259 BCE at Handan, the capital of Zhao, where his father, the Qin prince Yiren, was held as a hostage to guarantee an armistice between Qin and Zhao. His mother was known as Lady Zhao, and the merchant Lü Buwei helped Yiren become King Zhuangxiang of Qin. Later Han writers claimed that Lü Buwei was the real father, but modern scholars have called that story slander.
+
+King Zhuangxiang died after three years, and his 13-year-old son became King of Qin, with Lü Buwei as regent. In 238 BCE Lao Ai, a favourite of the queen mother, seized her seal and raised an army in a coup. It failed, and Lao Ai was torn apart by carriages. In 235 BCE Lü Buwei was banished and killed himself with poison, and Zheng took full power. Li Si became chancellor.
+
+From 230 BCE Qin ended the Warring States period one state at a time. Han fell in 230 BCE, Zhao's capital Handan in 228, Yan's capital Ji in 226, Wei in 225, Chu's capital Shouchun in 223, and the last Yan and Zhao remnants in 222. In 227 BCE Crown Prince Dan of Yan sent Jing Ke to kill the king; the attempt failed and gave Zheng a pretext to invade Yan. In 221 BCE Qi surrendered, and all Chinese lands were united under Qin.
+
+Zheng then created a new title, huangdi, combining the names of the mythical Three Sovereigns and Five Emperors, and took the name Shi Huangdi, First Emperor. He made Xianyang his capital. With Li Si he abolished the feudal system and divided the empire into 36 commanderies, later 40, then counties and townships, with officials appointed on merit rather than by birth. Weights and measures, wagon axle lengths, coinage and the written script were standardised, and a network of roads and canals was built, including the 34-kilometre Lingqu Canal begun in 214 BCE. He also had the weapons of the conquered states cast into twelve bronze colossi and had the Heshibi jade carved into the Heirloom Seal of the Realm.
+
+His generals expanded the state. Campaigns south of Chu added the Yue lands of Hunan and Guangdong, and in 215 BCE General Meng Tian drove the Xiongnu from the Ordos Plateau. Walls along the northern frontier were joined up, and the walls between the former states were torn down. Hundreds of thousands of workers were mobilised, and an unknown number died.
+
+In 213 BCE, at Li Si's urging, he ordered most books burned, sparing works on astrology, agriculture, medicine, divination and Qin's own history. The Shiji says that the next year about 460 scholars were buried alive; some recent research suggests the victims were alchemists who had deceived him. As he aged he searched for the elixir of life and sponsored Xu Fu's voyage in search of Mount Penglai. He also built a vast tomb at the foot of Mount Li, guarded by the Terracotta Army, which farmers found in 1974.
+
+He fell ill on his fifth tour of eastern China and died in July or August 210 BCE at Shaqiu, aged 49. Li Si and the eunuch Zhao Gao hid his death, forged a letter that forced the eldest son Fusu to take his own life, and put the younger son Huhai on the throne as Qin Er Shi. Traditional historians portrayed the First Emperor as a tyrant, a view that comes partly from the harsh judgements of the Han dynasty that followed. Since the mid-20th century scholars have questioned it. The sinologist Michael Loewe wrote that few would deny that his reign's achievements have had a paramount influence on China's later history.

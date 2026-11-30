@@ -60,3 +60,11 @@ def test_writer_ipa_check_spares_real_letters():
     assert _IPA.search("Teterow [ˈteːtəʁoː] is a town")
     assert _IPA.search("pronounced /ˈbɛlə/")
     assert not _IPA.search("Suðuroy is the southernmost island; Cædmon was a poet.")
+
+
+def test_numbers_not_in_finds_invented_figures_only():
+    from pipeline.writer.__main__ import numbers_not_in
+
+    source = "Founded in 1243. Its population was 42,000 in 2010. It lies 3 km from the coast."
+    assert numbers_not_in(source, "Founded in 1243, it had 42,000 people in 2010, 3 km inland.") == []
+    assert numbers_not_in(source, "Founded in 1234 with 5,000 people.") == ["1234", "5000"]

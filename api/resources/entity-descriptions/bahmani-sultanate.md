@@ -1,0 +1,15 @@
+---
+wikidata: Q374521
+name: Bahmani Sultanate
+---
+The Bahmani Sultanate, also called the Bahmani Kingdom, was a late medieval Persianate kingdom that ruled the Deccan Plateau of India. It was the first independent Muslim sultanate of the Deccan. It came to power in 1347, during the rebellion of Ismail Mukh against Muhammad bin Tughluq, the Sultan of Delhi.
+
+The founder was Hasan Gangu, known as Zafar Khan. The chronicler Ziauddin Barani says he was born in humble circumstances, and the Delhi Sultan made him a commander of a hundred horsemen. He took part in the conquest of Kampili and was among the people moved from Delhi to build a Muslim settlement around Daulatabad. On 3 August 1347 Ismail Mukh abdicated in his favour, and he was crowned Alauddin Bahman Shah with the backing of Chishti Sufi shaikhs. His headquarters were at Gulbarga, where his coins were minted.
+
+His son Muhammad Shah I ruled from 1358 to 1375 and began the long wars with the Vijayanagara Empire to the south. The two states fought over the Godavari basin, the Tungabhadra doab and the Marathwada country, and the chronicler Ferishta says the population of the Carnatic was so reduced that it did not recover for several ages. At Adoni in 1368 the Bahmani army used a train of artillery against Harihara II of Vijayanagara, the first recorded use of firearms in South Asia. After 1397 Taj ud-Din Firuz Shah won against Vijayanagara in 1398 and 1406, admitted Hindus to high office, and became the first author to write in the Dakhni dialect of Urdu.
+
+Ahmad Shah I, who ruled from 1422 to 1436, besieged the Vijayanagara capital in 1423 and fought Malwa and Gujarat. Around 1429 he moved the capital from Gulbarga to Bidar and built Bidar Fort. His son Ala-ud-Din Ahmad II won the last major conflict with Vijayanagara in 1443, and the Chand Minar at Daulatabad was built in 1445 to mark it. The sultans now recruited foreigners from overseas, which set the Deccani nobles, descended from Sunni settlers from the north, against the mostly Shi'a Afaqis. In 1446 Deccani nobles massacred Persian Sayyids.
+
+The vizier Mahmud Gawan ruled as regent from 1466 for the young sultans. He took Kanchipuram and Goa, led campaigns against Malwa, Vijayanagara and the Gajapatis, and brought the sultanate to its greatest extent. He raised the provinces from four to eight and founded the Mahmud Gawan Madrasa at Bidar. Caught between the two noble factions, he was framed with a forged letter, and Muhammad Shah III had him executed in 1481.
+
+The sultanate then declined under Mahmood Shah, the last Bahmani ruler with real power. In 1490 the governors of Ahmadnagar, Bijapur and Berar asserted their independence, and Qasim Barid I founded the Bidar Sultanate in 1492. Golconda followed in 1518, and the sultanate split into the five Deccan sultanates. The last Bahmani rulers were puppets of the Barid Shahi prime ministers, and the kingdom was formally dissolved in 1527. The Bahmani sultans left mosques, tombs, madrasas and forts in Gulbarga and Bidar, and Bidriware metalwork developed in Bidar under their rule.

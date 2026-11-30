@@ -1,0 +1,621 @@
+{
+ "wikidata": "Q748",
+ "name": "Buddhism",
+ "summary": "Indian religion and philosophy based on the teachings of the Buddha, which began in the Ganges plain around the 6th to 5th centuries BCE and spread across much of Asia. Its main living branches are Theravada and Mahayana, with Vajrayana counted either as a third or within Mahayana.",
+ "significance": "It has played a significant role in Asian culture and spirituality. It is the world's fourth-largest religion, with about 320 million followers, about 4.1% of the world's population.",
+ "phases": [
+  {
+   "start": -500,
+   "end": -268,
+   "title": "Origins in the Ganges plain",
+   "summary": "Buddhism arose in the eastern Gangetic plain, in and around the kingdom of Magadha, as one of the sramana movements of wandering ascetics. Its teacher, the Buddha, was born at Lumbini, awakened under the Bodhi tree at Bodh Gaya, taught for 45 years across the Ganges plain and died at about 80 at Kushinagar. His dates are uncertain, with the 5th century BCE the best estimate. Tradition places a First Council at Rajagriha soon after his death and a Second at Vaishali about a century later, though scholars doubt the first."
+  },
+  {
+   "start": -268,
+   "end": 30,
+   "title": "Ashoka, the missions and the early schools",
+   "summary": "Under the Mauryan emperor Ashoka (268-232 BCE) Buddhism gained royal support and spread across most of the subcontinent, with stupas such as Sanchi. Theravadin sources place a third council at Pataliputra around 250 BCE, followed by missions, among them Mahinda's to Sri Lanka, where King Devanampiya Tissa adopted the faith. The sangha divided into Sthavira and Mahasamghika groups and then into many schools, each with its own Tripitaka. Sri Lankan chronicles say the Tipitaka was first written down there between 29 and 17 BCE."
+  },
+  {
+   "start": 30,
+   "end": 400,
+   "title": "Kushans, the Silk Road and the road into China",
+   "summary": "The Kushan Empire (30-375 CE), a centre of trade between Rome and China, patronised Buddhism, and Gandharan sculptors were making stone Buddha images by about 50. From the 2nd century Central Asian monks translated Indian texts at Luoyang and Nanjing, An Shigao from 148 and Lokaksema, the first to translate Mahayana scriptures, from 167. Early Mahayana was a set of ideals rather than a separate school, and its monks often shared monasteries with others. Cave temples rose at Kizil and Mogao, and Buddhism reached Goguryeo in 372 and Baekje in 384."
+  },
+  {
+   "start": 400,
+   "end": 750,
+   "title": "Pilgrims, Gupta India and the East Asian courts",
+   "summary": "Chinese pilgrims, Faxian from 399 and Xuanzang between 629 and 644, travelled to India for texts, and Kumarajiva began translating at Chang'an in 401. Gupta rulers built Buddhist temples and Kumaragupta I enlarged Nalanda, but the Hun invasions of the 6th century left monasteries in the northwest in ruins. In China Taiwu of Northern Wei banned Buddhism in 446 and Wencheng restored it in 452. From Korea it reached Japan, traditionally in 552, and Prince Shotoku promoted it from 593. It arrived in Tibet in the 7th century."
+  },
+  {
+   "start": 750,
+   "end": 1200,
+   "title": "Pala patronage, Tibet and the loss of India",
+   "summary": "The Pala dynasty of Bengal (8th-12th centuries) supported Nalanda, Bodh Gaya and new centres such as Vikramashila, where Vajrayana, Madhyamaka and Yogacara thought was developed. Vajrayana spread from there to Tibet, which saw Buddhism peak under King Ralpachan (817-836) and reverse under Langdarma (836-842). In Japan Saicho and Kukai brought home Tendai in 805 and Shingon in 806, and in China Wuzong closed many monasteries in 845. Turkic raiders burned Nalanda in 1193, and Indian Buddhism retreated to the Himalayan foothills and Sri Lanka."
+  },
+  {
+   "start": 1200,
+   "end": 1750,
+   "title": "Mongol patronage and Tibetan Buddhism",
+   "summary": "The Yuan emperors (1271-1368) converted to Tibetan Buddhism, and Kublai Khan invited the Sakya lama Phagpa to spread it through his realm. The Mongols turned back to shamanic traditions after the Yuan fell in 1368, but in 1578 Altan Khan gave the Gelug leader Sonam Gyatso the title Dalai Lama, and Gelug Buddhism spread through Mongolia in the next century. Other Mongol khanates, the Ilkhanate, Chagatai Khanate and Golden Horde, eventually converted to Islam. In Southeast Asia the Khmer king Jayavarman VII (1181-1219) had built Mahayana monuments at Bayon and Angkor Thom."
+  },
+  {
+   "start": 1750,
+   "end": 1950,
+   "title": "Colonial pressure and Buddhist modernism",
+   "summary": "Colonial rule weakened the political structures that had supported Buddhism, and Christian missions challenged it. In British Ceylon the monk Gunananda won the 1873 Panadura debate before a crowd of 10,000, and a modernist Buddhism arose with Henry Olcott and Anagarika Dharmapala, who founded the Maha Bodhi Society in 1891. King Mindon of Burma held a fifth council in 1868-71, while Japan separated Buddhism from Shinto in 1868. The Taiping Rebellion (1850-64) destroyed much of Chinese Buddhism, which revived modestly under the Republic."
+  },
+  {
+   "start": 1950,
+   "end": null,
+   "title": "Exile, revival and a global faith",
+   "summary": "Chinese forces entered Tibet in 1950, and the 14th Dalai Lama fled in 1959; Red Guards destroyed about 6,000 Tibetan monasteries in 1966-67. In China the Cultural Revolution (1966-76) closed all Buddhist monasteries, and policy shifted from 1977. In 1956 B. R. Ambedkar led hundreds of thousands in conversion at Nagpur, and U Nu presided over a sixth council in Burma. Buddhism is now the world's fourth-largest religion, with about 320 million followers, and has spread to the West since the 19th century."
+  }
+ ],
+ "relationships": [
+  {
+   "other": "Q9441",
+   "other_name": "Buddha",
+   "type": "adheres_to",
+   "year": -528,
+   "description": "Siddhartha Gautama, the Buddha, attained awakening at Bodh Gaya under the Bodhi tree and then taught for the rest of his life, founding a monastic order. On one traditional chronology this was around 528 BCE, and his first sermon to five ascetics followed at Sarnath near Varanasi; his dates remain uncertain."
+  },
+  {
+   "other_name": "Sramana movement",
+   "type": "part_of",
+   "year": -528,
+   "description": "Buddhism arose as one of the sramana movements, wandering ascetic traditions that ran parallel to the Vedic religion alongside Jainism and Ajivika. Like the others, it broke with Brahmanical views on the soul, Brahman and the authority of the Vedas."
+  },
+  {
+   "other": "Q193944",
+   "other_name": "Buddhist sangha",
+   "type": "part_of",
+   "year": -528,
+   "description": "The sangha, the community of monks and nuns who follow the Buddha's monastic discipline, formed around him after his awakening and first sermon at Sarnath. It preserves and passes down the teachings and is one of the Three Jewels, with the Buddha and the Dharma."
+  },
+  {
+   "other": "Q989085",
+   "other_name": "First Buddhist Council",
+   "type": "part_of",
+   "year": -483,
+   "description": "According to Buddhist tradition, 499 arhats met at Rajagriha soon after the Buddha's death to recite his teachings so that they would not be lost in oral transmission. Many modern scholars doubt that the council happened as told."
+  },
+  {
+   "other": "Q335304",
+   "other_name": "Mahakassapa",
+   "type": "adheres_to",
+   "year": -483,
+   "description": "Mahakassapa, one of the Buddha's most senior disciples, is by tradition the monk who presided over the First Council at Rajagriha after the Buddha's death."
+  },
+  {
+   "other": "Q1091291",
+   "other_name": "Second Buddhist Council",
+   "type": "part_of",
+   "year": -383,
+   "description": "In the Vaishali tradition, the Second Council met at Vaishali in the Valukarama monastery under King Kalashoka, about a century after the Buddha's death. The Theravada tradition links it to the first schism of the sangha, into the Sthavira and Mahasamghika groups, though accounts of the council are confused."
+  },
+  {
+   "other": "Q374326",
+   "other_name": "Mahaparinibbana Sutta",
+   "type": "part_of",
+   "year": -350,
+   "description": "The Pali Mahaparinibbana Sutta, the account of the Buddha's last days and death, was composed no later than 350 to 320 BCE on Oskar von Hinuber's proposal. It is part of the early Buddhist texts that later schools inherited."
+  },
+  {
+   "other_name": "Ashoka's dhamma",
+   "type": "influenced_by",
+   "year": -260,
+   "description": "Around 260 BCE, in his tenth regnal year, the Mauryan emperor Ashoka travelled to Bodh Gaya, the site of the Buddha's awakening, and promoted the Buddhist dhamma. His dhamma, set out in edicts on rocks and pillars, urged respect for all animal life and for the Dharma."
+  },
+  {
+   "other": "Q8589",
+   "other_name": "Ashoka",
+   "type": "adheres_to",
+   "year": -250,
+   "description": "Around 250 BCE Ashoka's Bhabra Minor Rock Edict, found at Bairat in Rajasthan, addressed the Buddhist sangha of Magadha and named the Buddha, the dhamma and the sangha as objects of his faith. His royal support took Buddhism across most of the subcontinent."
+  },
+  {
+   "other": "Q1941127",
+   "other_name": "Suvannabhumi",
+   "type": "spread_to",
+   "year": -250,
+   "description": "In the Sri Lankan tradition, Moggaliputta Tissa sent nine Buddhist missions from Pataliputra around 250 BCE, among them Sona and Uttara to Suvannabhumi. The mission is known from the Sri Lankan tradition."
+  },
+  {
+   "other": "Q62943",
+   "other_name": "Maurya Empire",
+   "type": "spread_to",
+   "year": -250,
+   "description": "Theravadin sources say Ashoka convened a third council at Pataliputra around 250 BCE with the elder Moggaliputtatissa to purify the sangha. In the Sri Lankan tradition Moggaliputta Tissa then sent nine missions to the border areas of the Mauryan Empire and beyond."
+  },
+  {
+   "other": "Q3025383",
+   "other_name": "Devanampiya Tissa",
+   "type": "adheres_to",
+   "year": -247,
+   "description": "In the Mahavamsa tradition, Ashoka's son Mahinda reached Anuradhapura around 247 BCE and converted King Devanampiya Tissa, who then sponsored the new faith in Sri Lanka."
+  },
+  {
+   "other": "Q854",
+   "other_name": "Sri Lanka",
+   "type": "spread_to",
+   "year": -247,
+   "description": "According to the Sri Lankan chronicles, the monk Mahinda, described as Ashoka's son, arrived in Sri Lanka in 247 BCE as a missionary. King Devanampiya Tissa converted and sponsored Buddhism, which went on to anchor the Theravada tradition on the island."
+  },
+  {
+   "other": "Q1965597",
+   "other_name": "Anuradhapura Kingdom",
+   "type": "spread_to",
+   "year": -247,
+   "description": "Mahinda carried Buddhism to Anuradhapura around 247 BCE, where the king, Devanampiya Tissa, adopted it. Under a later king, Valagamba, monks of the kingdom wrote down the Tipitaka in books for the first time, according to the chronicle Dipavamsa."
+  },
+  {
+   "other": "Q119973",
+   "other_name": "Pushyamitra Shunga",
+   "type": "persecuted_by",
+   "year": -180,
+   "description": "From about 180 BCE later Buddhist texts such as the Ashokavadana and the Vibhasa accused the ruler Pushyamitra Shunga of persecuting monks and destroying monasteries. Modern scholars doubt these claims."
+  },
+  {
+   "other": "Q347878",
+   "other_name": "Menander I Soter",
+   "type": "adheres_to",
+   "year": -100,
+   "description": "The Pali Milindapanha pictures the Indo-Greek king Menander I as a patron of Buddhism, guarded by 500 Greek soldiers. Some scholars doubt whether Menander was a Buddhist or only favourably disposed to Buddhist monks."
+  },
+  {
+   "other": "Q127035",
+   "other_name": "Nagasena",
+   "type": "adheres_to",
+   "year": -100,
+   "description": "The monk Nagasena is the Buddhist teacher in the Milindapanha, a Pali text composed between about 100 BCE and 200 CE, which records his dialogue with the Indo-Greek king Menander I, called Milinda."
+  },
+  {
+   "other": "Q184427",
+   "other_name": "Ajanta Caves",
+   "type": "part_of",
+   "year": -100,
+   "description": "On one dating by Walter Spink, the first phase of the Buddhist rock-cut caves at Ajanta in Maharashtra began around 100 BCE, probably under Satavahana patronage. The caves later became a large painted and sculpted monastic complex."
+  },
+  {
+   "other": "Q215685",
+   "other_name": "Tipitaka",
+   "type": "part_of",
+   "year": -29,
+   "description": "According to the Sri Lankan chronicle Dipavamsa, King Valagamba of Anuradhapura patronised monks who wrote down the Tipitaka and its commentary in books for the first time between 29 and 17 BCE, because of famine and war. The date is debated. The Tipitaka is the canon of the Theravada tradition."
+  },
+  {
+   "other": "Q1008014",
+   "other_name": "Greco-Buddhist art",
+   "type": "contributed_to",
+   "year": 50,
+   "description": "Around 50 CE sculptors in Gandhara, working in a Greco-Buddhist style inherited from the Indo-Greek kingdoms, began producing datable stone images of the Buddha in human form, the first surviving devotional Buddha images. The Kushan Empire later patronised the art."
+  },
+  {
+   "other": "Q213651",
+   "other_name": "Gandhara",
+   "type": "spread_to",
+   "year": 50,
+   "description": "Gandhara, in modern Pakistan and Afghanistan, was where datable stone Buddha images in human form appeared from around 50 CE. Gandharan manuscripts are also among the earliest Buddhist texts to survive, dating from about the 1st century CE."
+  },
+  {
+   "other": "Q2280431",
+   "other_name": "Buddhacarita",
+   "type": "contributed_to",
+   "year": 100,
+   "description": "Around 100 CE the Indian poet-philosopher Asvaghosa is traditionally credited with composing the Buddhacarita, an epic poem in Sanskrit on the life of the Buddha."
+  },
+  {
+   "other": "Q1147037",
+   "other_name": "Eastern Han",
+   "type": "spread_to",
+   "year": 148,
+   "description": "In 148 the Parthian prince and monk An Shigao settled at Luoyang, capital of the Eastern Han dynasty. He made the first known Chinese translations of Indian Buddhist texts, among them the Anban shouyi jing on breath meditation."
+  },
+  {
+   "other": "Q15927530",
+   "other_name": "Jiaozhi",
+   "type": "spread_to",
+   "year": 168,
+   "description": "According to Vietnamese Buddhist tradition, the Indian monks Mahajivaka and Kalacarya reached Luy Lau, seat of the Han governor Shi Xie in Jiaozhi, between about 168 and 189, in the reign of Emperor Ling of Han. Jiaozhi lay in what is now northern Vietnam."
+  },
+  {
+   "other": "Q200311",
+   "other_name": "Mathura",
+   "type": "spread_to",
+   "year": 180,
+   "description": "Around 180 a stone inscription at Mathura in Uttar Pradesh gave the earliest known stone-inscribed mention of Amitabha Buddha in a recognisably Mahayana formulation."
+  },
+  {
+   "other": "Q274488",
+   "other_name": "Eastern Wu",
+   "type": "spread_to",
+   "year": 220,
+   "description": "Between about 220 and 252 the monk Zhi Qian, a Kushan whose grandfather had settled in China, translated Buddhist sutras into Chinese in the south during the Three Kingdoms period, in the territory of Eastern Wu."
+  },
+  {
+   "other": "Q131165",
+   "other_name": "Manichaeism",
+   "type": "spread_to",
+   "year": 240,
+   "description": "In 240 or 241 the prophet Mani sailed to the Indus Valley and converted a Buddhist king, the Turan Shah, as Manichaeism followed the Sasanian expansion eastward into regions where Buddhism was established."
+  },
+  {
+   "other": "Q1330294",
+   "other_name": "Jianye",
+   "type": "spread_to",
+   "year": 247,
+   "description": "In 247 the monk Kang Senghui, born in Jiaozhi to a Sogdian merchant father, reached Jianye, now Nanjing and the capital of Eastern Wu. He translated Buddhist texts there until his death in 280."
+  },
+  {
+   "other_name": "Kushan Empire",
+   "type": "contributed_to",
+   "year": 250,
+   "description": "Around 250 patronage of Buddhist sites in Gandhara rose sharply under the Kushan Empire, with many more images and shrines added over the following centuries. Gandharan art reached its zenith in the 3rd to 5th centuries."
+  },
+  {
+   "other": "Q65896349",
+   "other_name": "Zhu Shixing",
+   "type": "contributed_to",
+   "year": 260,
+   "description": "In 260 the Chinese monk Zhu Shixing travelled to Khotan in Xinjiang to look for original Sanskrit scriptures. There he found a 25,000-line Prajnaparamita manuscript, which he tried to send to China."
+  },
+  {
+   "other": "Q914898",
+   "other_name": "Khotan",
+   "type": "spread_to",
+   "year": 260,
+   "description": "Khotan, in Xinjiang, was where the Chinese monk Zhu Shixing found a 25,000-line Prajnaparamita manuscript in 260 while searching for original Sanskrit scriptures. Its monasteries lay on the Silk Road route between India and China."
+  },
+  {
+   "other": "Q79203",
+   "other_name": "Dharmaraksa",
+   "type": "contributed_to",
+   "year": 266,
+   "description": "Dharmaraksa, born to a family settled at Dunhuang, began his translation career at Chang'an in 266 under the Western Jin dynasty. He is credited with translating about 154 sutras."
+  },
+  {
+   "other": "Q1145470",
+   "other_name": "Western Jin",
+   "type": "spread_to",
+   "year": 266,
+   "description": "From 266 the monk Dharmaraksa translated Buddhist sutras at Chang'an under the Western Jin, adding to the body of Buddhist scripture available in Chinese."
+  },
+  {
+   "other": "Q1234019",
+   "other_name": "Kizil Caves",
+   "type": "contributed_to",
+   "year": 300,
+   "description": "Around 300, radiocarbon-dated to about that year, monks began carving the earliest cave temples at Kizil near Kucha in the Tarim Basin of Xinjiang, on the Silk Road."
+  },
+  {
+   "other": "Q655451",
+   "other_name": "Fotudeng",
+   "type": "spread_to",
+   "year": 310,
+   "description": "In 310 the Kuchean monk Fotudeng, who had studied in Kashmir, arrived at Luoyang under the Western Jin and began propagating Buddhism in northern China."
+  },
+  {
+   "other": "Q1196190",
+   "other_name": "Shi Le",
+   "type": "adheres_to",
+   "year": 319,
+   "description": "In 319 the Jie warlord Shi Le founded the Later Zhao dynasty in northern China. He had been converted to Buddhism by Fotudeng, who became his closest adviser."
+  },
+  {
+   "other": "Q43286",
+   "other_name": "Mogao Caves",
+   "type": "contributed_to",
+   "year": 366,
+   "description": "According to the Fokan Ji account, in 366 the monk Le Zun had a vision of a thousand Buddhas at the Mogao Caves near Dunhuang and excavated the first cave there. Another source gives 353. The site grew into a Buddhist cave-temple complex on the Silk Road."
+  },
+  {
+   "other": "Q11253034",
+   "other_name": "Sundo",
+   "type": "adheres_to",
+   "year": 372,
+   "description": "In 372 the monk Sundo, sent from the Former Qin state of Fu Jian, brought Buddhist scriptures and images to the Goguryeo kingdom in northern Korea."
+  },
+  {
+   "other": "Q28370",
+   "other_name": "Goguryeo",
+   "type": "spread_to",
+   "year": 372,
+   "description": "Buddhism first reached the Korean peninsula in 372, when the monk Sundo brought scriptures and images to Goguryeo from the Former Qin state of Fu Jian."
+  },
+  {
+   "other": "Q6754777",
+   "other_name": "Malananta",
+   "type": "adheres_to",
+   "year": 384,
+   "description": "In 384 the Indian monk Malananta arrived in Baekje in southwestern Korea from Eastern Jin China and brought Buddhism to King Chimnyu in the year of his coronation."
+  },
+  {
+   "other": "Q28428",
+   "other_name": "Baekje",
+   "type": "spread_to",
+   "year": 384,
+   "description": "Buddhism reached Baekje in 384 through the Indian monk Malananta, who came from Eastern Jin China and taught King Chimnyu. Baekje later sent Buddhism on to Japan."
+  },
+  {
+   "other": "Q312978",
+   "other_name": "Faxian",
+   "type": "adheres_to",
+   "year": 399,
+   "description": "In 399 the Chinese monk Faxian set out on foot for India to obtain monastic texts. He reached India around 405 and returned to China in 412, then wrote the travel account A Record of Buddhistic Kingdoms around 414."
+  },
+  {
+   "other": "Q3179625",
+   "other_name": "Tianzhu",
+   "type": "spread_to",
+   "year": 399,
+   "description": "In 399 the Chinese monk Faxian set out from Chang'an overland for India, which Chinese sources called Tianzhu, to find Buddhist texts. His journey is one of the pilgrimages that linked Chinese and Indian Buddhism."
+  },
+  {
+   "other": "Q335293",
+   "other_name": "Kumarajiva",
+   "type": "adheres_to",
+   "year": 401,
+   "description": "Kumarajiva reached Chang'an in the Later Qin state in 401 after his journey from Kucha. He is seen as one of the greatest translators of Buddhist texts into Chinese."
+  },
+  {
+   "other": "Q1194206",
+   "other_name": "Huiyuan",
+   "type": "adheres_to",
+   "year": 402,
+   "description": "In 402 the monk Huiyuan organised monks and lay people at Mount Lu in Jiangxi into a devotional society to Amitabha, regarded as a foundation of Chinese Pure Land Buddhism."
+  },
+  {
+   "other": "Q262244",
+   "other_name": "Pure Land Buddhism",
+   "type": "part_of",
+   "year": 402,
+   "description": "Pure Land devotion to Amitabha began to take shape in China in 402, when Huiyuan gathered monks and lay people on Mount Lu into a devotional society. An earlier stone inscription at Mathura, around 180, already names Amitabha."
+  },
+  {
+   "other_name": "Buddhist persecution under Emperor Taiwu",
+   "type": "part_of",
+   "year": 446,
+   "description": "In 446 Emperor Taiwu of Northern Wei, a devout Taoist influenced by his minister Cui Hao, ordered Buddhism abolished on pain of death, after suspecting Buddhists of backing the rebel Gai Wu. Some sources give 444 or 445. It was the first of the Three Disasters of Wu."
+  },
+  {
+   "other": "Q1074798",
+   "other_name": "Emperor Wencheng of Northern Wei",
+   "type": "adopted",
+   "year": 452,
+   "description": "In 452 the eunuch Zong Ai killed Taiwu, and his successor Emperor Wencheng restored Buddhism in Northern Wei, ending the ban of 446."
+  },
+  {
+   "other": "Q354548",
+   "other_name": "Song Yun",
+   "type": "adheres_to",
+   "year": 520,
+   "description": "Around 520 the Chinese monk Song Yun met the Alchon Hun king Mihirakula in north-western India during his Buddhist pilgrimage. Mihirakula is known from other sources for persecuting Buddhists in Gandhara."
+  },
+  {
+   "other": "Q187172",
+   "other_name": "Bodhidharma",
+   "type": "adheres_to",
+   "year": 527,
+   "description": "According to the Anthology of the Patriarchal Hall, compiled in 952, the semi-legendary monk Bodhidharma reached Liang China in 527 and met Emperor Wu of Liang. Modern scholars regard his life as only loosely datable."
+  },
+  {
+   "other": "Q736726",
+   "other_name": "Emperor Wu of Liang",
+   "type": "patron_of",
+   "year": 527,
+   "description": "Emperor Wu of Liang patronised Buddhism and, according to the Anthology of the Patriarchal Hall of 952, received the monk Bodhidharma in 527. Scholars treat the story of the meeting as only loosely datable."
+  },
+  {
+   "other": "Q595897",
+   "other_name": "Soga no Iname",
+   "type": "adheres_to",
+   "year": 552,
+   "description": "By the traditional Nihon Shoki date of 552, King Seong of Baekje sent Emperor Kinmei of Japan a gilt-bronze Buddha image, banners and sutras. Soga no Iname favoured worshipping the image while Mononobe no Okoshi opposed it. Other sources give 538, and both dates are doubted."
+  },
+  {
+   "other": "Q497911",
+   "other_name": "Seong of Baekje",
+   "type": "patron_of",
+   "year": 552,
+   "description": "King Seong of Baekje sent Emperor Kinmei of Japan a gilt-bronze Buddha image, banners and sutras, by the traditional Nihon Shoki date of 552. Other sources date this introduction of Buddhism to Japan to 538, and both dates are doubted."
+  },
+  {
+   "other": "Q263972",
+   "other_name": "Prince Shōtoku",
+   "type": "adheres_to",
+   "year": 593,
+   "description": "In 593 Empress Suiko appointed her nephew Prince Shotoku regent at the Yamato court. He worked with Soga no Umako to promote Buddhism, and in 604 issued the Seventeen-Article Constitution, influenced by Confucian and Buddhist ethics."
+  },
+  {
+   "other": "Q1191233",
+   "other_name": "Soga no Umako",
+   "type": "adheres_to",
+   "year": 593,
+   "description": "Soga no Umako backed Buddhism at the Yamato court and, from 593, worked with Prince Shotoku, whom Empress Suiko had appointed regent that year, to promote it."
+  },
+  {
+   "other": "Q7418",
+   "other_name": "Emperor Wen of Sui",
+   "type": "adheres_to",
+   "year": 601,
+   "description": "In 601 Emperor Wen of Sui distributed relics of the Buddha to temples throughout China, a sign of state support for Buddhism under the Sui."
+  },
+  {
+   "other": "Q7405",
+   "other_name": "Sui dynasty",
+   "type": "spread_to",
+   "year": 601,
+   "description": "Emperor Wen of the Sui dynasty distributed relics of the Buddha to temples throughout China in 601. The emperor's act was a public show of support for Buddhism."
+  },
+  {
+   "other": "Q197248",
+   "other_name": "Seventeen-Article Constitution",
+   "type": "influenced_by",
+   "year": 604,
+   "description": "Prince Shotoku issued the Seventeen-Article Constitution in 604, a code of conduct for officials of the Yamato court in Japan. It drew on Confucian and Buddhist ethics."
+  },
+  {
+   "other": "Q17",
+   "other_name": "Japan",
+   "type": "adopted",
+   "year": 624,
+   "description": "The Nihon Shoki records 46 Buddhist temples in Japan in 624, about seven decades after the traditional date of 552 for the faith's introduction from Korea."
+  },
+  {
+   "other": "Q216895",
+   "other_name": "Harsha Vardhana",
+   "type": "patron_of",
+   "year": 643,
+   "description": "Around 643, as Xuanzang describes, Harsha Vardhana held a great assembly at Kannauj and a charitable assembly at Prayaga, where he gave away his accumulated wealth. Xuanzang read this as patronage of Buddhism and complimented his support."
+  },
+  {
+   "other": "Q28456",
+   "other_name": "Silla",
+   "type": "adopted",
+   "year": 646,
+   "description": "In 643 the Silla monk Jajang returned from Tang China with Buddha relics, and Queen Seondeok honoured him highly. In 646 he founded Tongdosa temple near Busan, an example of Silla's royal support for Buddhism."
+  },
+  {
+   "other": "Q1141038",
+   "other_name": "Jajang",
+   "type": "adheres_to",
+   "year": 646,
+   "description": "The Silla monk Jajang brought Buddha relics back from Tang China in 643, received high honours from Queen Seondeok, and in 646 founded Tongdosa temple near Busan."
+  },
+  {
+   "other": "Q42063",
+   "other_name": "Xuanzang",
+   "type": "adheres_to",
+   "year": 399,
+   "description": "Xuanzang travelled from China to India between 629 and 644 to study Buddhism and to obtain texts. He reported that Buddhism was popular in Andhra Pradesh and Tamil Nadu, saw many deserted stupas near modern Nepal, and complimented Harsha's patronage. He died in 664 after translating scriptures at Chang'an."
+  },
+  {
+   "other": "Q940709",
+   "other_name": "Chan Buddhism",
+   "type": "part_of",
+   "year": 632,
+   "description": "Between 632 and 646 the Korean monk Beomnang, a student of the Fourth Patriarch Daoxin in China, was the first to bring Chan teachings to Korea."
+  },
+  {
+   "other": "Q137145243",
+   "other_name": "Vikramashila",
+   "type": "part_of",
+   "year": 783,
+   "description": "Between 783 and 820 the Pala king Dharmapala founded the monastery of Vikramashila in Bengal as a rival centre of learning to Nalanda. The Palas, strong supporters of Buddhism, also built Somapura and Odantapuri."
+  },
+  {
+   "other": "Q216243",
+   "other_name": "Nalanda",
+   "type": "part_of",
+   "year": 783,
+   "description": "Nalanda was the established Buddhist university that Vikramashila was founded to rival around 800. Under the Gupta emperor Kumaragupta I it had been enlarged, and under the Palas it was supported again. Turkic raiders burned it in 1193."
+  },
+  {
+   "other": "Q449943",
+   "other_name": "Saichō",
+   "type": "adheres_to",
+   "year": 788,
+   "description": "In 788 the monk Saicho founded a small hermitage on Mount Hiei in Japan, the origin of the Enryaku-ji monastery. In 804 he sailed to Tang China and in 805 returned to establish the Tendai school there."
+  },
+  {
+   "other": "Q222227",
+   "other_name": "Kukai",
+   "type": "adheres_to",
+   "year": 804,
+   "description": "In 804 the monks Kukai and Saicho sailed to Tang China on a Japanese embassy sent by Emperor Kammu. Kukai returned in 806 and introduced the esoteric Shingon school to Japan."
+  },
+  {
+   "other": "Q855964",
+   "other_name": "Tendai",
+   "type": "part_of",
+   "year": 805,
+   "description": "Saicho returned from Tang China in 805 and established the Tendai school of Buddhism at Mount Hiei in Japan, based on the Tiantai teaching he had studied in China."
+  },
+  {
+   "other": "Q550182",
+   "other_name": "Shingon",
+   "type": "part_of",
+   "year": 806,
+   "description": "In 806 Kukai returned from Tang China and introduced the esoteric Shingon school of Buddhism to Japan. Emperor Kammu died the same year."
+  },
+  {
+   "other": "Q5598658",
+   "other_name": "Huichang Persecution",
+   "type": "defeated_at",
+   "year": 845,
+   "description": "In 845 Emperor Wuzong of Tang issued an edict closing many Buddhist monasteries, confiscating bronze images and land, and returning monks and nuns to lay life. His death in 846 ended the persecution, and Chinese Buddhism recovered in later dynasties."
+  },
+  {
+   "other": "Q17",
+   "other_name": "Japan",
+   "type": "located_at",
+   "year": 1868,
+   "description": "In 1868 the new Meiji government of Japan ordered Shinto and Buddhism separated, stripping Buddhist temples of their roles at Shinto shrines. Buddhism had been mixed with Shinto for centuries. In 1872 the government also decreed that Buddhist clerics could marry."
+  },
+  {
+   "other": "Q1970535",
+   "other_name": "Shinbutsu bunri",
+   "type": "weakened",
+   "year": 1868,
+   "description": "The shinbutsu bunri policy of 1868 ordered Shinto and Buddhism separated, which sparked anti-Buddhist violence across Japan. Buddhist temples lost their roles at shrines. State Shinto became a strong competitor to Buddhism."
+  },
+  {
+   "other": "Q2606262",
+   "other_name": "Maha Bodhi Society",
+   "type": "part_of",
+   "year": 1891,
+   "description": "In May 1891 Anagarika Dharmapala of Ceylon founded the Maha Bodhi Society to restore Buddhist control of Bodh Gaya in India. The society helped usher in a revival of Buddhism in India."
+  },
+  {
+   "other": "Q17293",
+   "other_name": "14th Dalai Lama",
+   "type": "adheres_to",
+   "year": 1950,
+   "description": "On 17 November 1950 the fifteen-year-old Tenzin Gyatso, the 14th Dalai Lama, took full political power in Tibet as Chinese forces advanced at Chamdo. He fled Tibet in 1959 and became a prominent Buddhist leader in exile at Dharamsala."
+  },
+  {
+   "other": "Q231690",
+   "other_name": "B. R. Ambedkar",
+   "type": "adheres_to",
+   "year": 1956,
+   "description": "On 14 October 1956 B. R. Ambedkar converted to Buddhism at Nagpur with hundreds of thousands of followers. He rejected caste-based Hindu society and became leader of the Dalit Buddhist movement."
+  },
+  {
+   "other": "Q3273436",
+   "other_name": "Dalit Buddhist movement",
+   "type": "part_of",
+   "year": 1956,
+   "description": "The Dalit Buddhist movement began on 14 October 1956, when B. R. Ambedkar converted at Nagpur together with about 500,000 followers. He urged low-caste Indian Dalits to turn to Buddhism."
+  },
+  {
+   "other": "Q668",
+   "other_name": "India",
+   "type": "spread_to",
+   "year": 1956,
+   "description": "Buddhism, which had largely been ousted from India by about the 12th century, gained new followers there when B. R. Ambedkar converted at Nagpur in 1956 with hundreds of thousands of people."
+  },
+  {
+   "other": "Q17",
+   "other_name": "Japan",
+   "type": "spread_to",
+   "year": 753,
+   "description": "In 753 the Chinese monk Jianzhen, called Ganjin in Japan, reached Japan on a Japanese embassy ship, blind after earlier failed attempts to cross. He later founded the Toshodai-ji temple at Nara, bringing Chinese Buddhist teaching to Japan."
+  },
+  {
+   "other": "Q732282",
+   "other_name": "Ennin",
+   "type": "adheres_to",
+   "year": 838,
+   "description": "In 838 the monk Ennin was among the members of the last official Japanese embassy to Tang China, which sailed that year."
+  }
+ ],
+ "sources": [
+  "wiki:Buddhism",
+  "wiki:History of Buddhism",
+  "wiki:Spread of Buddhism",
+  "wiki:Decline of Buddhism in the Indian subcontinent",
+  "brief"
+ ]
+}

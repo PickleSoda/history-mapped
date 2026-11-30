@@ -1,0 +1,15 @@
+---
+wikidata: Q3110
+name: São Salvador
+---
+São Salvador was the name used from 1570 for Mbanza Kongo, the capital of the Kingdom of Kongo. It sits on top of a flat-topped mountain in what is now northwestern Angola, close to the border with the Democratic Republic of the Congo, with the Luezi River running in the valley to the south. It was the capital from the kingdom's foundation, before the Portuguese arrived in 1483, until the monarchy was abolished, apart from a gap in the seventeenth century.
+
+Kongo's first manikongo, Lukeni, founded the city at a junction of major trade routes, and it was known by older names such as Nkumba a Ngudi, Mongo wa Kaila and Kongo dia Ngunga. When the Portuguese arrived it was already a large town, perhaps the largest in sub-equatorial Africa. A Portuguese ambassador compared the area inside its inner walls to the town of Évora. The Portuguese first reached it in 1491, after ten days of travel from the mouth of the Congo River. The earliest kings called it "the city of Congo". The name São Salvador first appears in the letters of Álvaro I, who ruled from 1568 to 1587.
+
+By the 1550s the city had a community of Portuguese traders and Jesuit missionaries, some of whom conspired to overthrow the manikongo Diogo I Nkumbi a Mpudi. In 1568 the invading Jagas drove Álvaro I out and sacked the city. He took it back with Portuguese military help, but had to give up Luanda, the source of the kingdom's nzimbu currency, as payment. Under Afonso II stone buildings were added, including a palace and several churches. The church of São Salvador was elevated to a cathedral in 1596.
+
+A statement of the 1620s records 4,500 baptisms in the city and its hinterland, which fits a total population of around 130,000 people. Perhaps 30,000 to 45,000 of them lived in the city on the mountain. It had some twelve churches and a two-story royal palace, the only such building in Kongo according to the visitor Giovanni Francesco da Roma in 1648.
+
+The civil wars that followed the Battle of Mbwila in 1665 brought repeated sackings, and the city was abandoned in 1678. In 1705 the followers of Dona Beatriz Kimpa Vita, leader of the Antonian movement, reoccupied it. She was burned as a heretic on 2 July 1706 by forces of King Pedro IV. In 1709 Pedro IV's forces took the city, which broke the Antonian movement's political strength, and he restored it as Kongo's capital. It was never depopulated again, although its population fluctuated a good deal in the eighteenth and nineteenth centuries.
+
+From 1862 the kingdom functioned intermittently as a vassal state of Portugal, and in 1914, after a Kongo revolt was suppressed, Portugal abolished the titular monarchy. The name was changed back to Mbanza Kongo shortly after Angolan independence, having been São Salvador from 1570 to 1976. The town is now the capital of Zaire Province, with a population of 221,141 in 2024. Mbanza Kongo was declared a UNESCO World Heritage Site in 2017. Its sites include the ruins of its sixteenth-century cathedral and, on the royal palace grounds, the Manikongo's judgement tree.

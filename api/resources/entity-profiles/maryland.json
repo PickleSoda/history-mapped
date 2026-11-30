@@ -1,0 +1,63 @@
+{
+  "wikidata": "Q1391",
+  "name": "Maryland",
+  "summary": "One of the original Thirteen Colonies and now a US state in the Mid-Atlantic, chartered in 1632 to the Calvert family as a proprietary colony and first settled in 1634. Its capital is Annapolis and its largest city is Baltimore.",
+  "significance": "Founded primarily as a haven for England's Catholic minority, it adopted a 1649 act granting religious liberty to Trinitarian Christians, ratified the Articles of Confederation in 1781 and stayed in the Union through the Civil War.",
+  "phases": [
+    {
+      "start": 1632,
+      "end": 1689,
+      "title": "Calvert proprietary colony",
+      "summary": "Charles I granted the Maryland charter to Cecilius Calvert, 2nd Baron Baltimore, on 20 June 1632. His brother Leonard Calvert led the first settlers, who landed in March 1634 and founded St. Mary's City, the capital. Tobacco made the colony profitable. The 1649 Act concerning Religion granted religious liberty to Trinitarian Christians. Puritans revolted in 1650 and ruled until 1658, when the Calverts regained control and re-enacted the Toleration Act."
+    },
+    {
+      "start": 1689,
+      "end": 1715,
+      "title": "Royal province after the Glorious Revolution",
+      "summary": "In 1689 rebels against the Catholic proprietary regime overthrew the government, and Lord Baltimore lost his right to govern, though not his territorial rights. The Crown ran Maryland through appointed governors until 1715. The Anglican Church became the established church. In 1695 Governor Francis Nicholson moved the seat of government from St. Mary's City to Annapolis, and in 1704 the assembly restricted Catholic schools and sacraments."
+    },
+    {
+      "start": 1715,
+      "end": 1776,
+      "title": "Tobacco province and the border settled",
+      "summary": "Benedict Calvert, 4th Baron Baltimore, had converted to Anglicanism and was restored as proprietor in 1715. The economy rested on tobacco plantations worked by indentured servants, transported convicts and a growing enslaved population. A long boundary dispute with the Penn family of Pennsylvania led to Cresap's War in the 1730s and ended with a final agreement in 1760 that fixed the line later known as the Mason-Dixon line."
+    },
+    {
+      "start": 1776,
+      "end": 1861,
+      "title": "State in the new republic",
+      "summary": "Maryland joined the American Revolution and in 1781 became the last state to approve the Articles of Confederation, after the larger states agreed to give up their western land claims. It ratified the federal Constitution in 1788, and in 1790 gave land for the national capital. Many planters freed their slaves after the Revolution. Fort McHenry at Baltimore withstood British bombardment in 1814, and the Baltimore and Ohio Railroad opened its first track in 1830."
+    },
+    {
+      "start": 1861,
+      "end": 1865,
+      "title": "Border state in the Civil War",
+      "summary": "Maryland was a slave state but stayed in the Union, helped by its demographics and Federal intervention: nearly half its African Americans were free in 1860. Lincoln had pro-slavery politicians arrested and suspended habeas corpus. In April 1861 the Baltimore riot became the first bloodshed of the war. The largest battle fought in the state was Antietam, near Sharpsburg, on 17 September 1862. A new constitution abolished slavery in 1864."
+    },
+    {
+      "start": 1865,
+      "end": 1900,
+      "title": "Industrial growth and disenfranchisement",
+      "summary": "Democrats replaced the 1864 constitution with the Constitution of 1867, and the state extended suffrage to non-white men that year. After Reconstruction ended in 1877, Democrats worked to disenfranchise Black voters, who resisted. Baltimore grew through the Industrial Revolution thanks to its seaport and rail links, drawing European immigrant labor. Johns Hopkins, Enoch Pratt, George Peabody and Henry Walters founded institutions that bear their names. Cumberland became the second-largest city."
+    },
+    {
+      "start": 1900,
+      "end": null,
+      "title": "Progressive reform to the present",
+      "summary": "Reformers passed ballot and labor laws, and Black voters and immigrants defeated disenfranchisement efforts in 1905, 1907 and 1911. The Great Baltimore Fire of 1904 destroyed 1,526 buildings. World War I brought new military bases such as Camp Meade and Aberdeen Proving Ground. In the 1920s the nickname Free State arose over Prohibition. Today the economy benefits from proximity to Washington, D.C., with defense, research and government work, and Johns Hopkins is the largest single employer in the Baltimore area."
+    }
+  ],
+  "relationships": [
+    { "other": "Q678692", "other_name": "Cecil Calvert, 2nd Baron Baltimore", "type": "founded", "year": 1632, "description": "Cecil Calvert, 2nd Baron Baltimore, received the Maryland charter from Charles I in 1632, after his father George Calvert died. He sent the first settlers in 1634 under his brother Leonard, and the colony was meant as a refuge for England's Catholic minority." },
+    { "other": "Q81506", "other_name": "Charles I of England", "type": "founded", "year": 1632, "description": "King Charles I granted the charter for Maryland in 1632 to Cecil Calvert. The charter named the colony Terra Mariae, in honor of the king's wife Henrietta Maria, and gave the Calverts the land north of the Potomac." },
+    { "other": "Q678692", "other_name": "Cecil Calvert, 2nd Baron Baltimore", "type": "rules", "year": 1632, "description": "As lord proprietor, Cecil Calvert held authority over Maryland from the charter of 1632. The Puritan revolt of 1650 to 1658 interrupted this, and he regained control in 1658. He held the proprietorship until his death in 1675." },
+    { "other": "Q2321360", "other_name": "St. Mary's City", "type": "capital_of", "year": 1634, "description": "St. Mary's City, on the north shore of the Potomac, was Maryland's first capital. Settlers founded it in 1634 on a site bought from the local paramount chief, and it stayed the seat of government for 60 years, until 1695 when it moved to Annapolis." },
+    { "other": "Q2321360", "other_name": "St. Mary's City", "type": "part_of", "year": 1634, "description": "St. Mary's City, founded in 1634 by Leonard Calvert's settlers, was the first permanent settlement and administrative center of Maryland Colony. It was the largest settlement in the colony until the seat of government moved to Annapolis in 1695." },
+    { "other": "Q679316", "other_name": "Leonard Calvert", "type": "rules", "year": 1634, "description": "Leonard Calvert, younger brother of Cecil Calvert, led the first settlers in 1634 and was the first provincial governor of Maryland. He summoned an assembly in 1635 and returned with troops in 1646 to retake St. Mary's City after Claiborne's uprising." },
+    { "other": "Q6781520", "other_name": "Maryland Toleration Act", "type": "adopted", "year": 1649, "description": "Maryland's assembly passed the Act concerning Religion, the Toleration Act, in 1649. It granted religious liberty to Trinitarian Christians and is described as one of the first laws to define tolerance of varieties of Christianity. The Calverts re-enacted it in 1658." },
+    { "other": "Q5092", "other_name": "Baltimore", "type": "located_at", "year": 1814, "description": "Baltimore, Maryland's most populous city, was the target of a British attempt to capture it in the War of 1812. Fort McHenry withstood the naval bombardment of 13-14 September 1814, and Francis Scott Key wrote the poem that became The Star-Spangled Banner." },
+    { "other": "Q30", "other_name": "United States", "type": "part_of", "year": 1814, "description": "Maryland is one of the original Thirteen Colonies and a US state. It approved the Articles of Confederation in 1781 and ratified the federal Constitution in 1788, and it defended Baltimore's Fort McHenry as part of the United States in 1814." },
+    { "other": "Q215562", "other_name": "Frederick Douglass", "type": "born_in", "year": 1818, "description": "Frederick Douglass was born into slavery in Talbot County, Maryland, and escaped from the state. He published his Narrative of the Life of Frederick Douglass, an American Slave, in Boston in 1845." }
+  ],
+  "sources": ["wiki:Maryland#History", "wiki:History of Maryland", "brief"]
+}

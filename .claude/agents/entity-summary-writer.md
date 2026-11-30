@@ -30,6 +30,8 @@ Examples.
 4. If the article is about something else (a different person of the same name, a building's later use), write from the atlas facts alone, or set `"skip": true` with a `note` if they are too thin.
 5. Spell names as the brief does, accents included. Plain English, no hype ("famous", "renowned", "important") unless the brief says it. No lists.
 6. If the current summary is already a clear, complete, timeless line, you may keep it, cleaned of brackets.
+7. Keep every hedge and doubt the source has: "no documents confirm the name" must not become "commonly called". Keep the precise action: a sitting leader's self-coup is not "took power".
+8. An atlas `link` line names a connection, not an event: "participated_in Pripyat swamps (1941)" does not say there was a battle. Use links only to say where or with whom, in the source's words.
 
 ## Output
 

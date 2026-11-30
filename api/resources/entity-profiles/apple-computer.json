@@ -1,0 +1,57 @@
+{
+  "wikidata": "Q312",
+  "name": "Apple Computer",
+  "summary": "American technology company founded in 1976 in Cupertino, California, by Steve Jobs, Steve Wozniak and Ronald Wayne. It was incorporated as Apple Computer, Inc. in 1977 and renamed Apple Inc. in 2007.",
+  "significance": "Its Apple II was one of the first successful mass-produced personal microcomputers, and its Macintosh popularized graphical interfaces navigated by a mouse. It later sold the iPod, iPhone and iPad.",
+  "phases": [
+    {
+      "start": 1976, "end": 1984,
+      "title": "Garage start-up to public company",
+      "summary": "Apple began as a partnership on 1 April 1976, founded by Steve Jobs, Steve Wozniak and Ronald Wayne to market Wozniak's hand-built Apple I. Wayne sold his share back for $800 twelve days later. Apple Computer, Inc. was incorporated in Cupertino on 3 January 1977 with investment from Mike Markkula, and the Apple II followed in April 1977. VisiCalc made the Apple II a business tool in 1979, and the December 1980 IPO was the largest since Ford's in 1956. The Lisa of 1983 brought a graphical interface, but sold poorly."
+    },
+    {
+      "start": 1984, "end": 1991,
+      "title": "The Macintosh and desktop publishing",
+      "summary": "Apple launched the Macintosh on 24 January 1984 with a Super Bowl advertisement directed by Ridley Scott. Sales fell after the first months, and a power struggle between Steve Jobs and CEO John Sculley ended with Jobs resigning in September 1985 to found NeXT. Steve Wozniak also left active employment that year. The Macintosh, LaserWriter and PageMaker helped establish the desktop publishing market, and Apple followed a premium pricing policy. After sales declined in late 1989, cheaper models and the 1991 PowerBook sold well."
+    },
+    {
+      "start": 1991, "end": 1997,
+      "title": "Confusion and decline",
+      "summary": "Overlapping product lines such as Quadra, Centris and Performa confused buyers, and Apple discontinued the Apple II in 1993. Windows 95 added to the pressure from lower-priced PCs, and a 1994 ruling went against Apple in the lawsuit it had filed against Microsoft in 1988. Michael Spindler replaced Sculley as CEO in 1993 and Gil Amelio replaced Spindler in 1996. Efforts to replace the Mac operating system, including Copland, failed. In 1997 Apple bought NeXT for $427 million, which brought Jobs back."
+    },
+    {
+      "start": 1997, "end": 2007,
+      "title": "Jobs returns: iMac to iPod",
+      "summary": "Jobs became interim CEO in September 1997 after the board ousted Amelio. He took a $150 million investment from Microsoft, ended Macintosh cloning, cut about 70 percent of the product models and returned Apple to profit by the end of 1997. The iMac, designed by Jony Ive, was unveiled in 1998. Mac OS X, based on NeXTSTEP, arrived in March 2001, the first Apple Stores opened in May 2001, and the iPod followed that November. The iTunes Store opened in 2003, and Macs moved to Intel processors in 2006."
+    },
+    {
+      "start": 2007, "end": 2011,
+      "title": "iPhone and iPad",
+      "summary": "On 9 January 2007 Jobs announced that Apple Computer, Inc. would be renamed Apple Inc. to reflect its focus on consumer electronics, and introduced the iPhone, released in the United States on 29 June 2007. The App Store opened in July 2008, and the iPad went on sale in April 2010. In May 2010 Apple's market capitalization exceeded Microsoft's for the first time since 1989. Jobs resigned as CEO on 24 August 2011, Tim Cook succeeded him, and Jobs died on 5 October 2011."
+    },
+    {
+      "start": 2011, "end": 2020,
+      "title": "The Tim Cook years",
+      "summary": "Under Tim Cook Apple's market capitalization reached a then-record $624 billion in August 2012. In 2014 it agreed to buy Beats Electronics for $3 billion, then its largest acquisition, and it introduced the Apple Watch. Apple Music launched in 2015 on the basis of the Beats purchase. The iPhone X of 2017 introduced Face ID, and in 2017 Apple formed a video unit for original series and films. On 19 August 2020 Apple became the first US company worth $2 trillion."
+    },
+    {
+      "start": 2020, "end": null,
+      "title": "Apple silicon and a new CEO",
+      "summary": "Apple announced in 2020 that Macs would move from Intel processors to Apple-designed chips, and the first M1 Macs followed later that year. The Vision Pro headset was announced in 2023 and released in February 2024, and Apple Intelligence was introduced at WWDC 2024. In 2025 Apple announced plans to invest more than $500 billion in the United States over four years. On 1 September 2026 Tim Cook stepped down as CEO and became executive chairman, and John Ternus succeeded him."
+    }
+  ],
+  "relationships": [
+    { "other": "Q19837", "other_name": "Steve Jobs", "type": "founded", "year": 1976, "description": "Steve Jobs founded Apple with Steve Wozniak and Ronald Wayne on 1 April 1976 in Cupertino, California. Jobs left in 1985 after losing a power struggle with John Sculley, and returned in 1997 when Apple bought his company NeXT." },
+    { "other": "Q483382", "other_name": "Steve Wozniak", "type": "founded", "year": 1976, "description": "Steve Wozniak designed and hand-built the Apple I, the first product of the company he founded with Steve Jobs and Ronald Wayne on 1 April 1976. He also designed the Apple II, and left active employment at Apple in 1985." },
+    { "other": "Q332591", "other_name": "Ronald Wayne", "type": "founded", "year": 1976, "description": "Ronald Wayne was the third founder of Apple in April 1976, alongside Steve Jobs and Steve Wozniak. He left twelve days later and sold his share back to Jobs and Wozniak for $800." },
+    { "other": "Q30", "other_name": "United States", "type": "located_at", "year": 1976, "description": "Apple was founded in 1976 in Cupertino, California, and was incorporated there in January 1977. Its first Apple Stores opened in Virginia and California in 2001, and in 2025 Apple announced plans to invest more than $500 billion in the United States over four years." },
+    { "other": "Q3017175", "other_name": "Apple II", "type": "built_by", "year": 1977, "description": "Apple II was the personal computer Apple introduced on 16 April 1977 at the first West Coast Computer Faire. Designed by Steve Wozniak, it was a complete machine with a built-in keyboard and color graphics, and VisiCalc in 1979 made it Apple's first major commercial success." },
+    { "other": "Q3017175", "other_name": "Apple II", "type": "invented", "year": 1977, "description": "Apple began selling the Apple II, designed by Steve Wozniak, in 1977. Unlike the hand-built Apple I it was mass-produced as a complete computer, and it stayed in production until Apple discontinued it in 1993." },
+    { "other": "Q1137478", "other_name": "Macintosh", "type": "built_by", "year": 1984, "description": "Macintosh was the computer Apple launched on 24 January 1984, introduced by a Super Bowl advertisement directed by Ridley Scott. It popularized the graphical interface and mouse, though sales fell after the first months, and reviewers criticized its 128 KB of RAM and $2,495 price." },
+    { "other": "Q1137478", "other_name": "Macintosh", "type": "invented", "year": 1984, "description": "Apple introduced the Macintosh on 24 January 1984 after Steve Jobs took over a project Jef Raskin had conceived as a low-cost portable computer. Jobs turned it into a mouse-driven computer with a graphical interface similar to the Lisa's." },
+    { "other": "Q189471", "other_name": "Cupertino", "type": "located_at", "year": 1984, "description": "Apple Computer, Inc. was incorporated in Cupertino, California, on 3 January 1977, and the Macintosh was introduced there in 1984. Apple is still headquartered in Cupertino, in Silicon Valley." },
+    { "other": "Q14091", "other_name": "iMac", "type": "built_by", "year": 1998, "description": "iMac was the all-in-one computer Apple unveiled on 6 May 1998, designed by Jony Ive with a translucent enclosure and USB, and without a floppy disk drive. It sold about 800,000 units in its first five months." },
+    { "other": "Q19837", "other_name": "Steve Jobs", "type": "rules", "year": 1998, "description": "Steve Jobs became Apple's de facto leader in 1997 and was formally appointed interim CEO on 16 September 1997. He led the company through the iMac, iPod, iPhone and iPad, and resigned as CEO on 24 August 2011, six weeks before his death." }
+  ],
+  "sources": ["wiki:Apple Inc.#History", "brief"]
+}

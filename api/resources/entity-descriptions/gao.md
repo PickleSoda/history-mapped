@@ -1,0 +1,17 @@
+---
+wikidata: Q188904
+name: Gao
+---
+Gao is a city in Mali, on the left bank of the River Niger, about 320 km east-southeast of Timbuktu, where the Tilemsi valley meets the river. For much of its history it was an important commercial centre in the trans-Saharan trade. Arab writers knew it as Kawkaw or Kuku, and it was the capital of the Songhai Empire.
+
+The city grew from two settlements on the east bank of the Niger. Gao-Saney, about 4 km inland, was occupied by about 700 and was a centre of manufacturing, iron smelting and trade, the southern end of a trade route to the Mediterranean. Gao Ancien lay within the modern town. Pottery, glass and enamel ware found in the digs show that Gao belonged to a regional market and also took part in long-distance trade. In the first half of the 9th century al-Khwarizmi wrote that Gao was already an important regional power. Around 872 al-Yaqubi called the Kawkaw the greatest of the realms of the Sudan, and around 903 Ibn al-Faqih named it on a caravan route from Egypt to Ghana.
+
+By the end of the 10th century Gao's ruler was said to be a Muslim. The Tarikh al-Sudan lists 32 rulers of the Zuwa dynasty and says the fifteenth, Zuwa Kusoy, was the first to convert, in 1009-1010. The oldest of more than one hundred medieval Arabic inscriptions from Gao and Gao-Saney dates to 1042. They include poetry and epitaphs that document many generations of kings and queens. Around 1079-1082 a Sanhaja Berber group, inspired by the Almoravids, took control of the area and left royal epitaphs at Gao-Saney. Al-Zuhri placed Gao's conversion to Islam in 1083.
+
+Towards the end of the 13th century Gao lost its independence and became part of the Mali Empire. Ibn Battuta stayed a month there in 1352-53, when Mansa Suleyman ruled, and called it one of the finest, biggest and most fertile cities of the Sudan. In 1374-75, Ibn Khaldun records, Mali fought Tuareg forces over Gao and devastated it. In the first half of the 15th century Sunni Sulayman Dama threw off Malian rule. His successor Sunni Ali Ber, who ruled from 1464 to 1492, greatly expanded Songhai territory, established the Songhai Empire and made Gao his capital.
+
+In April 1493 the general Muhammad Ture defeated Sunni Baru at the Battle of Anfao, outside Gao. He took the title Askia as Askia Muhammad I and founded the Askia dynasty. In 1496 he set out from Gao on the hajj to Mecca. His tomb and mosque there, built between 1493 and 1538, is now a UNESCO World Heritage Site. Leo Africanus, visiting between 1506 and 1510, found a large town with no surrounding wall, full of rich merchants. A survey under Askiya al-Hajj (1582-1586) counted 7,626 houses, which implies about 45,000 people. Towards the end of the 16th century Gao controlled an empire of over 1,400,000 km2.
+
+The Moroccan invasion of 1591 brought the empire down. The invaders chose Timbuktu as their capital, and Gao's importance fell. The soldiers who stayed intermarried with local Songhai women and became the ruling class known as the Arma. When Heinrich Barth came in 1854 he found an impoverished village of about 300 matting huts. The modern town has since grown to be the largest in eastern Mali, with 86,633 people in the urban commune in 2009.
+
+In 2012 Gao was taken from the Malian army by MNLA and Ansar Dine forces, and the MNLA named it the capital of the Azawad state it had declared. Islamist militias drove the MNLA out after the Battle of Gao in June 2012. French and Malian forces recaptured the city on 26 January 2013.

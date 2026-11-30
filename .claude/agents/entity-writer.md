@@ -46,6 +46,9 @@ You write for the history-mapped atlas, a map of world history. A reader clicks 
 | A related thing's history told as the entity's own | Western Sahara narrated with the SADR's recognitions; Micronesia the region with the Federated States' constitution | If the article is about a related thing, say what it is and keep its facts apart from the entity's |
 | Words upgraded or softened | "built Pixar" for "bought Pixar"; "quickly" becomes "briefly"; "formalized" becomes "fixed it in writing" | Keep the brief's verb and its strength |
 | A misread date | pits "dated 6500–5000 BCE" become "by about 6500 BCE"; buildings dated after an event become "kept after" it | Reread every date against the brief |
+| The brief contradicts itself and the text copies both sides | "held power for centuries" next to "ruled since 1782"; a villa of 1700 BCE "before the palace" built around 1900 BCE | Never join two clashing facts in one text: keep the article's version and put the clash in `note` |
+| A link's years read as the entity's own | a `part_of` row dated 1200–1100 BCE becomes "pottery produced between 1200 and 1100 BCE"; a commander's active years become the war's dates | A relationship's years date that link only |
+| A hedge or a reason added or dropped | "according to most sources, born in Damascus" becomes "born in Damascus"; "ordered not to fight" gains "since his forces were too few" | Keep "according to", "probably", "in large part"; add no "because", "since" or "so" the brief does not state |
 
 ## Output
 
@@ -61,7 +64,7 @@ Then run:
 pipeline/.venv/bin/python3 -m pipeline.writer check <batch> --file <out>
 ```
 
-Fix every ERROR and run it again until it prints OK. Do not run anything else and do not write any other file.
+Fix every ERROR and run it again until it prints OK. Do not run anything else and do not write any other file. `check` rejects any number of two or more digits that the entity's section of the brief does not contain: remove it, or use the brief's own figure (say "from 1816 until his death in 1860", not "for 44 years").
 
 ## Report
 

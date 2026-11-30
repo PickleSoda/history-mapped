@@ -1,0 +1,616 @@
+{
+  "wikidata": "Q30",
+  "name": "United States",
+  "summary": "A federal republic in North America of 50 states and a federal capital district, founded when thirteen British colonies declared independence in 1776. It expanded across the continent and overseas and became a global power.",
+  "significance": "Its economy has been the world's largest since about 1890, and the Soviet Union's collapse in 1991 left it as the world's sole superpower.",
+  "phases": [
+    {
+      "start": 1776,
+      "end": 1789,
+      "title": "Independence and the Articles of Confederation",
+      "summary": "The thirteen colonies declared independence from Britain in July 1776 and fought the Revolutionary War until the British surrender at Yorktown in 1781, won with French help. The Treaty of Paris of 1783 recognised American sovereignty and gave the country land west to the Mississippi, north to present-day Canada and south to Spanish Florida. The Articles of Confederation, ratified in 1781, set up a decentralized government. The Northwest Ordinance of 1787 set the precedent that new territory would join as new states."
+    },
+    {
+      "start": 1789,
+      "end": 1815,
+      "title": "The Constitution and the early republic",
+      "summary": "The Constitution took effect in 1789 and made the country a federal republic with three branches of government. George Washington was the first president, and the Bill of Rights followed in 1791. Washington's refusal to run for a third term set a precedent for peaceful transfer of power. The capital moved from Philadelphia to Washington, D.C. in 1800. The Louisiana Purchase of 1803 from France nearly doubled the national territory. The country fought the Quasi-War with France from 1798 and the War of 1812 with Britain, which ended in a draw."
+    },
+    {
+      "start": 1815,
+      "end": 1861,
+      "title": "Westward expansion and the road to civil war",
+      "summary": "Settlers moved west with a sense of manifest destiny. Spain ceded Florida in 1819, Texas was annexed in 1845, the Oregon Treaty of 1846 brought the Northwest, and the Mexican Cession of 1848 added California and the Southwest after the Mexican-American War. The Indian Removal Act of 1830 led to the Trail of Tears. The Missouri Compromise of 1820 tried to balance slave and free states, but the Fugitive Slave Act, the Kansas-Nebraska Act and the Dred Scott decision deepened the split over slavery."
+    },
+    {
+      "start": 1861,
+      "end": 1877,
+      "title": "Civil War and Reconstruction",
+      "summary": "Eleven slave states seceded in 1860 and 1861 to form the Confederate States of America, and war began in April 1861 when the Confederacy bombarded Fort Sumter. The Emancipation Proclamation took effect on 1 January 1863. The war began to turn in the Union's favor after Vicksburg and Gettysburg that year, and the Confederates surrendered in 1865. After Lincoln's assassination three Reconstruction Amendments abolished slavery and protected civil rights. Alaska was bought from Russia in 1867. The Compromise of 1877 is generally taken to end Reconstruction."
+    },
+    {
+      "start": 1877,
+      "end": 1917,
+      "title": "Gilded Age, reform and overseas territories",
+      "summary": "Technology and cheap immigrant labor drove rapid economic growth. The economy has been the world's largest since about 1890, and tycoons built railroad, petroleum and steel empires through trusts and monopolies. From 1865 to 1917, 24.4 million Europeans arrived, many through the Port of New York. Labor unions grew, and the Progressive Era brought reforms. Jim Crow laws spread in the South. In 1898 Hawaii was annexed and Spain ceded Puerto Rico, the Philippines and Guam, and by 1900 the country was a great power."
+    },
+    {
+      "start": 1917,
+      "end": 1945,
+      "title": "World wars and the Great Depression",
+      "summary": "The United States entered World War I alongside the Allies in 1917. A constitutional amendment gave women the vote nationwide in 1920. The Wall Street Crash of 1929 triggered the Great Depression, and President Franklin D. Roosevelt answered with the New Deal. Neutral at first in World War II, the country supplied the Allies from March 1941 and entered the war in December after Pearl Harbor. It concentrated first on Germany and Italy, developed the first nuclear weapons and used them on Hiroshima and Nagasaki in August 1945."
+    },
+    {
+      "start": 1945,
+      "end": 1991,
+      "title": "Cold War superpower",
+      "summary": "The war left the United States and the Soviet Union as rival superpowers. The United States pursued containment of Soviet influence, raced the Soviets in nuclear arms, and won the Space Race, which ended with the first crewed Moon landing in 1969. At home the economy grew sharply and the civil rights movement emerged, and the Great Society laws of Lyndon Johnson's administration followed. The Vietnam War ended in a total withdrawal in 1975. The Soviet Union's dissolution in 1991 left the United States the sole superpower."
+    },
+    {
+      "start": 1991,
+      "end": null,
+      "title": "Sole superpower and polarization",
+      "summary": "The 1990s brought the longest economic expansion recorded to that point. In the Gulf War of 1991 an American-led coalition expelled Iraqi forces from Kuwait. The September 11 attacks of 2001 led to the war on terror and to wars in Afghanistan and Iraq. The Great Recession followed the housing bubble of 2007, and Barack Obama became the first African-American president in 2009. From the 2010s political polarization grew, and the Capitol attack of January 2021 followed. In the 2020s China's rise has challenged American standing."
+    }
+  ],
+  "relationships": [
+    {
+      "other": "Q40949",
+      "other_name": "American Revolutionary War",
+      "type": "victorious_at",
+      "year": 1775,
+      "description": "The United States won independence from Britain in the Revolutionary War of 1775 to 1783, which began with the battles of Lexington and Concord. The Treaty of Paris of 1783 recognised American sovereignty, and the country gained territory west to the Mississippi, north to present-day Canada and south to Spanish Florida."
+    },
+    {
+      "other": "Q161885",
+      "other_name": "Kingdom of Great Britain",
+      "type": "at_war_with",
+      "year": 1776,
+      "description": "The United States fought Britain from 1776 until the peace of 1783. The colonists had resisted British taxation without representation in Parliament, and Britain recognised American independence in the Treaty of Paris."
+    },
+    {
+      "other": "Q1983034",
+      "other_name": "Second Continental Congress",
+      "type": "founded",
+      "year": 1776,
+      "description": "The Second Continental Congress made George Washington commander of the Continental Army and passed the Lee Resolution on 2 July 1776. Two days later, on 4 July, it adopted the Declaration of Independence, which Thomas Jefferson had drafted."
+    },
+    {
+      "other": "Q161885",
+      "other_name": "Kingdom of Great Britain",
+      "type": "split_from",
+      "year": 1776,
+      "description": "The thirteen colonies broke from Britain in 1776. Independence was formally declared in the Lee Resolution of 2 July, and the Declaration of Independence was adopted on 4 July."
+    },
+    {
+      "other": "Q846674",
+      "other_name": "Battles of Saratoga",
+      "type": "victorious_at",
+      "year": 1777,
+      "description": "At Saratoga in October 1777 an American force made a British army surrender. The victory helped convince France to recognise the United States and ally with it in early 1778."
+    },
+    {
+      "other": "Q459447",
+      "other_name": "Siege of Yorktown",
+      "type": "victorious_at",
+      "year": 1781,
+      "description": "American and French forces trapped Cornwallis's British army at Yorktown in October 1781 and forced its surrender. The Treaty of Paris of 1783 then recognised American sovereignty."
+    },
+    {
+      "other": "Q1195929",
+      "other_name": "Confederation Congress",
+      "type": "part_of",
+      "year": 1781,
+      "description": "The Confederation Congress governed the United States under the Articles of Confederation, ratified in 1781. The Articles set up a decentralized government that lasted until the Constitution replaced it in 1789."
+    },
+    {
+      "other": "Q669315",
+      "other_name": "Northwest Territory",
+      "type": "controlled_by",
+      "year": 1787,
+      "description": "The Northwest Ordinance of 1787 organised the Northwest Territory under American government. It set the precedent that the country would grow by admitting new states, not by enlarging existing ones."
+    },
+    {
+      "other": "Q11268",
+      "other_name": "United States Congress",
+      "type": "part_of",
+      "year": 1789,
+      "description": "Congress has been the legislative branch of the federal government since the Constitution took effect in 1789. It has two houses: the House of Representatives, based on population, and the Senate, with equal representation for each state."
+    },
+    {
+      "other": "Q23",
+      "other_name": "George Washington",
+      "type": "rules",
+      "year": 1789,
+      "description": "George Washington was the first president under the Constitution, serving from 1789 to 1797. His refusal to run for a third term set a precedent for the peaceful transfer of power."
+    },
+    {
+      "other": "Q61",
+      "other_name": "Washington, D.C.",
+      "type": "capital_of",
+      "year": 1800,
+      "description": "Washington, D.C. became the capital of the United States in 1800, replacing Philadelphia. It is now a federal capital district and not part of any state."
+    },
+    {
+      "other": "Q11812",
+      "other_name": "Thomas Jefferson",
+      "type": "rules",
+      "year": 1801,
+      "description": "Thomas Jefferson, who drafted the Declaration of Independence, was president from 1801 to 1809. In 1803, during his presidency, the Louisiana Purchase from France nearly doubled the country's territory."
+    },
+    {
+      "other": "Q161885",
+      "other_name": "Great Britain",
+      "type": "at_war_with",
+      "year": 1812,
+      "description": "The United States and Britain were at war from 1812 to 1815, after lingering disputes between them. The war was fought to a draw."
+    },
+    {
+      "other": "Q26013",
+      "other_name": "War of 1812",
+      "type": "victorious_at",
+      "year": 1815,
+      "description": "The American victory at New Orleans in January 1815, won by Andrew Jackson, was a strategic success for the United States. The War of 1812 as a whole ended in a draw."
+    },
+    {
+      "other": "Q812",
+      "other_name": "Florida",
+      "type": "part_of",
+      "year": 1819,
+      "description": "Spain ceded Florida and its Gulf Coast territory to the United States in 1819 under the Adams-Onis Treaty."
+    },
+    {
+      "other": "Q724",
+      "other_name": "Maine",
+      "type": "part_of",
+      "year": 1820,
+      "description": "Maine was admitted as a free state in 1820, balancing Missouri's admission as a slave state in the Missouri Compromise. The Compromise also barred slavery from the rest of the Louisiana Purchase north of the 36 degrees 30 minutes parallel."
+    },
+    {
+      "other": "Q11817",
+      "other_name": "Andrew Jackson",
+      "type": "rules",
+      "year": 1829,
+      "description": "Andrew Jackson was president from 1829 to 1837. The Indian Removal Act of 1830 was a key policy of his, and it led to the Trail of Tears, in which about 60,000 Native Americans were forced west of the Mississippi."
+    },
+    {
+      "other": "Q868245",
+      "other_name": "Indian Territory",
+      "type": "part_of",
+      "year": 1838,
+      "description": "Indian Territory was land in the west set aside for Native Americans removed from the east. The forced marches of the Trail of Tears, from 1830 to 1850, killed an estimated 13,200 to 16,700 people."
+    },
+    {
+      "other": "Q1439",
+      "other_name": "Texas",
+      "type": "part_of",
+      "year": 1845,
+      "description": "The United States annexed the Republic of Texas in 1845, and Texas was admitted as the 28th state on 29 December. A dispute with Mexico over Texas led to the Mexican-American War."
+    },
+    {
+      "other": "Q6683",
+      "other_name": "Mexican-American War",
+      "type": "participated_in",
+      "year": 1846,
+      "description": "The United States fought Mexico from May 1846 to February 1848. In the 1848 Mexican Cession Mexico recognised American sovereignty over Texas, New Mexico and California, and the cession also included the future states of Nevada, Colorado and Utah."
+    },
+    {
+      "other": "Q99",
+      "other_name": "California",
+      "type": "part_of",
+      "year": 1849,
+      "description": "The California gold rush of 1848 and 1849 sent a huge wave of settlers to the Pacific coast. It led to more confrontations with Native peoples, including the genocide of thousands of Native Californians, which lasted into the mid-1870s."
+    },
+    {
+      "other": "Q816",
+      "other_name": "Arizona",
+      "type": "part_of",
+      "year": 1853,
+      "description": "The Gadsden Purchase of 1853 added land in the southwest that became part of Arizona. It was one of the treaty purchases by which the United States expanded across North America in the mid-nineteenth century."
+    },
+    {
+      "other": "Q1456",
+      "other_name": "South Carolina",
+      "type": "split_from",
+      "year": 1860,
+      "description": "South Carolina was the first of 11 slave states to secede from the United States, voting to leave in December 1860. The seceding states formed the Confederate States of America."
+    },
+    {
+      "other": "Q81931",
+      "other_name": "Confederate States of America",
+      "type": "at_war_with",
+      "year": 1861,
+      "description": "The United States fought the Confederacy in the Civil War of 1861 to 1865. War began in April 1861 when the Confederacy bombarded Fort Sumter, and the Confederates surrendered in 1865."
+    },
+    {
+      "other": "Q91",
+      "other_name": "Abraham Lincoln",
+      "type": "rules",
+      "year": 1861,
+      "description": "Abraham Lincoln was president during the Civil War, and the Emancipation Proclamation took effect on 1 January 1863. His assassination came before the Reconstruction Amendments were ratified."
+    },
+    {
+      "other": "Q8676",
+      "other_name": "American Civil War",
+      "type": "victorious_at",
+      "year": 1861,
+      "description": "The Union defeated the Confederacy in 1865 and the country was reunified. Slavery was abolished, and the Reconstruction Amendments written into the Constitution afterwards protected civil rights."
+    },
+    {
+      "other": "Q297308",
+      "other_name": "William H. Seward",
+      "type": "rules",
+      "year": 1861,
+      "description": "William H. Seward was Secretary of State from 1861 to 1869. He negotiated the Alaska Purchase, by which the United States bought Alaska from Russia in 1867."
+    },
+    {
+      "other": "Q1753108",
+      "other_name": "First transcontinental railroad",
+      "type": "adopted",
+      "year": 1869,
+      "description": "The first transcontinental railroad was completed in 1869, with the lines meeting at Promontory Summit in Utah. Railroads and the telegraph spurred growth in the American frontier."
+    },
+    {
+      "other": "Q351",
+      "other_name": "Yellowstone National Park",
+      "type": "built_by",
+      "year": 1872,
+      "description": "The United States set aside Yellowstone as a national park in 1872. The park lies above the Yellowstone Caldera, the largest volcanic feature on the continent."
+    },
+    {
+      "other": "Q375791",
+      "other_name": "Standard Oil Trust",
+      "type": "part_of",
+      "year": 1882,
+      "description": "The Standard Oil Trust was a major monopoly of the Gilded Age. Tycoons led the growth of the railroad, petroleum and steel industries and formed trusts to prevent open competition."
+    },
+    {
+      "other": "Q202175",
+      "other_name": "Ellis Island",
+      "type": "part_of",
+      "year": 1892,
+      "description": "Ellis Island became the main immigration gateway into the United States in 1892. Most of the 24.4 million Europeans who arrived between 1865 and 1917 came through the Port of New York."
+    },
+    {
+      "other": "Q156418",
+      "other_name": "Kingdom of Hawaii",
+      "type": "part_of",
+      "year": 1898,
+      "description": "Pro-American elements overthrew the Hawaiian monarchy, and the islands were annexed in 1898 by the Newlands Resolution. Hawaii became a territory in 1900 and a state in 1959."
+    },
+    {
+      "other": "Q214456",
+      "other_name": "Philippine-American War",
+      "type": "fought_at",
+      "year": 1899,
+      "description": "American forces fought Filipino forces in the Philippine-American War from 4 February 1899, after the United States took the Philippines from Spain. The war was declared over on 4 July 1902."
+    },
+    {
+      "other": "Q928",
+      "other_name": "Republic of the Philippines",
+      "type": "controlled_by",
+      "year": 1898,
+      "description": "Spain ceded the Philippines to the United States in 1898 under the Treaty of Paris. The islands were granted full independence on 4 July 1946, after World War II."
+    },
+    {
+      "other": "Q361",
+      "other_name": "World War I",
+      "type": "participated_in",
+      "year": 1917,
+      "description": "The United States entered World War I in April 1917 on the Allied side. Its entry helped turn the tide against the Central Powers, and it shared in the Allied victory of November 1918."
+    },
+    {
+      "other": "Q43287",
+      "other_name": "German Empire",
+      "type": "at_war_with",
+      "year": 1917,
+      "description": "The United States declared war on Germany in April 1917. The Zimmermann Telegram, in which Germany proposed an alliance with Mexico, had been aimed at it."
+    },
+    {
+      "other": "Q13677",
+      "other_name": "New York Stock Exchange",
+      "type": "located_at",
+      "year": 1929,
+      "description": "The New York Stock Exchange was at the center of the Wall Street Crash of 1929, which triggered the Great Depression in the United States."
+    },
+    {
+      "other": "Q8007",
+      "other_name": "Franklin D. Roosevelt",
+      "type": "rules",
+      "year": 1933,
+      "description": "Franklin D. Roosevelt was president from 1933 until his death in April 1945. He answered the Great Depression with the New Deal, a program of reform, recovery and relief that included employment projects and financial regulation."
+    },
+    {
+      "other": "Q1367577",
+      "other_name": "Tennessee Valley Authority",
+      "type": "part_of",
+      "year": 1933,
+      "description": "The Tennessee Valley Authority became a major federal agency in 1933 as part of the New Deal's relief and development programs, during the Great Depression."
+    },
+    {
+      "other": "Q188712",
+      "other_name": "Empire of Japan",
+      "type": "at_war_with",
+      "year": 1941,
+      "description": "The United States declared war on Japan on 8 December 1941, the day after the attack on Pearl Harbor, and fought it until 1945."
+    },
+    {
+      "other": "Q52418",
+      "other_name": "Attack on Pearl Harbor",
+      "type": "defeated_at",
+      "year": 1941,
+      "description": "Japan struck the US Pacific Fleet at Pearl Harbor in Hawaii in December 1941, a major American defeat. The attack brought the United States into World War II."
+    },
+    {
+      "other": "Q173034",
+      "other_name": "Battle of Midway",
+      "type": "victorious_at",
+      "year": 1942,
+      "description": "US carriers sank four Japanese carriers at Midway in June 1942, an American naval victory against Japan in the Pacific."
+    },
+    {
+      "other": "Q16470",
+      "other_name": "Normandy landings",
+      "type": "victorious_at",
+      "year": 1944,
+      "description": "The United States took part in the Allied landings on the Normandy beaches on 6 June 1944. The United States had agreed with its allies to concentrate first on Germany and Italy."
+    },
+    {
+      "other": "Q703203",
+      "other_name": "Atomic bombing of Hiroshima",
+      "type": "victorious_at",
+      "year": 1945,
+      "description": "The United States dropped an atomic bomb on Hiroshima on 6 August 1945. Historians consider the use of nuclear weapons central to the end of World War II in Asia."
+    },
+    {
+      "other": "Q4382340",
+      "other_name": "Atomic bombing of Nagasaki",
+      "type": "victorious_at",
+      "year": 1945,
+      "description": "The United States bombed Nagasaki with a second atomic bomb on 9 August 1945, three days after the attack on Hiroshima."
+    },
+    {
+      "other": "Q207342",
+      "other_name": "Trinity test",
+      "type": "victorious_at",
+      "year": 1945,
+      "description": "The United States carried out the first nuclear test, Trinity, in July 1945. It was the first country to develop nuclear weapons."
+    },
+    {
+      "other": "Q1065",
+      "other_name": "United Nations",
+      "type": "part_of",
+      "year": 1945,
+      "description": "The United States joined the United Nations in 1945 as a founding member and a permanent member of the Security Council."
+    },
+    {
+      "other": "Q8683",
+      "other_name": "Cold War",
+      "type": "participated_in",
+      "year": 1947,
+      "description": "From 1947 to 1991 the United States led the Western bloc against the Soviet Union. It pursued containment of Soviet influence, raced the Soviets in nuclear arms and in space, and the Cold War ended with the Soviet collapse."
+    },
+    {
+      "other": "Q151349",
+      "other_name": "Berlin Blockade",
+      "type": "participated_in",
+      "year": 1948,
+      "description": "During the Berlin airlift of 1948 and 1949 the United States flew most of the supplies into West Berlin, which the Soviets had blockaded."
+    },
+    {
+      "other": "Q8663",
+      "other_name": "Korean War",
+      "type": "participated_in",
+      "year": 1950,
+      "description": "The United States led the United Nations force that fought in Korea from 1950 to 1953."
+    },
+    {
+      "other": "Q248542",
+      "other_name": "Ivy Mike",
+      "type": "victorious_at",
+      "year": 1952,
+      "description": "The United States exploded the first thermonuclear device, Ivy Mike, in November 1952, during the nuclear arms race with the Soviet Union."
+    },
+    {
+      "other": "Q94247",
+      "other_name": "Interstate Highway System",
+      "type": "controlled_by",
+      "year": 1956,
+      "description": "The Interstate Highway System was created by American law in 1956. It was built in the era of postwar economic growth and urbanization."
+    },
+    {
+      "other": "Q23548",
+      "other_name": "NASA",
+      "type": "part_of",
+      "year": 1958,
+      "description": "NASA became the United States space agency in 1958, the year the country placed its first satellite, Explorer 1, in orbit. The agency worked in the Space Race with the Soviet Union."
+    },
+    {
+      "other": "Q191721",
+      "other_name": "Bay of Pigs Invasion",
+      "type": "participated_in",
+      "year": 1961,
+      "description": "The CIA organised the Bay of Pigs invasion of Cuba in April 1961, under President John F. Kennedy. The invasion collapsed."
+    },
+    {
+      "other": "Q128160",
+      "other_name": "Cuban Missile Crisis",
+      "type": "participated_in",
+      "year": 1962,
+      "description": "In October 1962 the United States imposed a naval quarantine on Cuba during the Cuban Missile Crisis with the Soviet Union."
+    },
+    {
+      "other": "Q172640",
+      "other_name": "Democratic Republic of Vietnam",
+      "type": "at_war_with",
+      "year": 1964,
+      "description": "The United States fought North Vietnam from 1964 until the Paris Peace Accords of 1973. It committed hundreds of thousands of troops to the war, and a total withdrawal came in 1975."
+    },
+    {
+      "other": "Q184201",
+      "other_name": "Apollo 8",
+      "type": "participated_in",
+      "year": 1968,
+      "description": "The United States sent the first crew into lunar orbit on Apollo 8 in 1968. The Space Race with the Soviet Union ended with the first crewed Moon landing in 1969."
+    },
+    {
+      "other": "Q180971",
+      "other_name": "Apollo 17",
+      "type": "participated_in",
+      "year": 1972,
+      "description": "The United States flew the last Moon landing mission, Apollo 17, in December 1972."
+    },
+    {
+      "other": "Q589673",
+      "other_name": "Iran hostage crisis",
+      "type": "participated_in",
+      "year": 1979,
+      "description": "After the US embassy in Tehran was seized in November 1979, Iran held American embassy personnel hostage for 444 days."
+    },
+    {
+      "other": "Q6541036",
+      "other_name": "Liberation of Kuwait",
+      "type": "victorious_at",
+      "year": 1991,
+      "description": "An American-led coalition freed Kuwait from Iraqi occupation in February 1991, in the Gulf War, after US forces had deployed to Saudi Arabia in August 1990."
+    },
+    {
+      "other": "Q310847",
+      "other_name": "John Jay",
+      "type": "rules",
+      "year": 1789,
+      "description": "John Jay, one of the Founding Fathers, served as Chief Justice of the United States from 1789 to 1795, in the first years of the Supreme Court under the new Constitution."
+    },
+    {
+      "other": "Q11806",
+      "other_name": "John Adams",
+      "type": "rules",
+      "year": 1797,
+      "description": "John Adams, one of the Founding Fathers, was the second president, from 1797 to 1801. The Quasi-War with France began in 1798, during his term."
+    },
+    {
+      "other": "Q11813",
+      "other_name": "James Madison",
+      "type": "rules",
+      "year": 1809,
+      "description": "James Madison, one of the Founding Fathers, was president from 1809 to 1817, the years of the War of 1812 against Britain."
+    },
+    {
+      "other": "Q11815",
+      "other_name": "James Monroe",
+      "type": "rules",
+      "year": 1817,
+      "description": "James Monroe was the fifth president, from 1817 to 1825. Spain ceded Florida to the United States in 1819 and the Missouri Compromise was passed in 1820, during his term."
+    },
+    {
+      "other": "Q35686",
+      "other_name": "Rutherford B. Hayes",
+      "type": "rules",
+      "year": 1877,
+      "description": "Rutherford B. Hayes was president from 1877 to 1881. The Compromise of 1877 settled the disputed 1876 election, and he reduced the role of federal troops in the South, which is generally taken to end Reconstruction."
+    },
+    {
+      "other": "Q34836",
+      "other_name": "Ulysses S. Grant",
+      "type": "rules",
+      "year": 1869,
+      "description": "Ulysses S. Grant was president from 1869 to 1877. The first transcontinental railroad was completed in 1869 and Yellowstone was made a national park in 1872 during his term."
+    },
+    {
+      "other": "Q34296",
+      "other_name": "Woodrow Wilson",
+      "type": "rules",
+      "year": 1913,
+      "description": "Woodrow Wilson was president from 1913 to 1921. He ordered military interventions in Mexico in 1914 and 1916, and the United States entered World War I in April 1917 during his presidency."
+    },
+    {
+      "other": "Q35236",
+      "other_name": "Herbert Hoover",
+      "type": "rules",
+      "year": 1928,
+      "description": "Herbert Hoover was elected in November 1928 and was president until March 1933. The Wall Street Crash of 1929, which triggered the Great Depression, came in his term."
+    },
+    {
+      "other": "Q11613",
+      "other_name": "Harry S. Truman",
+      "type": "rules",
+      "year": 1945,
+      "description": "Harry S. Truman was president from 1945 to 1953. The atomic bombings of Hiroshima and Nagasaki came in August 1945, early in his presidency, and the United States led the UN force in the Korean War from 1950."
+    },
+    {
+      "other": "Q9696",
+      "other_name": "John F. Kennedy",
+      "type": "rules",
+      "year": 1961,
+      "description": "John F. Kennedy was president during the failed Bay of Pigs invasion of Cuba in April 1961 and the Cuban Missile Crisis in October 1962, when the United States imposed a naval quarantine on Cuba."
+    },
+    {
+      "other": "Q9588",
+      "other_name": "Richard Nixon",
+      "type": "rules",
+      "year": 1969,
+      "description": "Richard Nixon was president from 1969 to 1974. His term included the Apollo missions up to Apollo 17 in 1972, the visit to China in 1972 and the Operation Linebacker II bombing campaign in Vietnam in December 1972."
+    },
+    {
+      "other": "Q9960",
+      "other_name": "Ronald Reagan",
+      "type": "rules",
+      "year": 1981,
+      "description": "Ronald Reagan was president from 1981 to 1989. The air traffic controllers' strike of August 1981 and the invasion of Grenada in October 1983 came in his term."
+    },
+    {
+      "other": "Q23505",
+      "other_name": "George H. W. Bush",
+      "type": "rules",
+      "year": 1989,
+      "description": "George H. W. Bush was president from 1989 to 1993. The United States invaded Panama in Operation Just Cause in December 1989, and led the coalition that freed Kuwait in February 1991."
+    },
+    {
+      "other": "Q1124",
+      "other_name": "Bill Clinton",
+      "type": "rules",
+      "year": 1993,
+      "description": "Bill Clinton became president in 1993. American troops landed in Haiti in 1994, and the United States carried out Operation Desert Fox against Iraq in December 1998."
+    },
+    {
+      "other": "Q928",
+      "other_name": "Republic of the Philippines",
+      "type": "rules",
+      "year": 1898,
+      "description": "The United States gained colonial rule over the Philippines through the Treaty of Paris of 1898. It fought the First Philippine Republic from 1899 to 1902 and granted the islands full independence on 4 July 1946."
+    },
+    {
+      "other": "Q683",
+      "other_name": "Samoa",
+      "type": "rules",
+      "year": 1899,
+      "description": "The Tripartite Convention of 1899 gave the United States the eastern Samoan islands, including Tutuila."
+    },
+    {
+      "other": "Q709",
+      "other_name": "Marshall Islands",
+      "type": "rules",
+      "year": 1947,
+      "description": "The United States administered the Marshall Islands from 1947 under a United Nations trust. It had begun using Bikini Atoll for nuclear tests in 1946, and tested Castle Bravo there in March 1954."
+    },
+    {
+      "other": "Q129237",
+      "other_name": "Trust Territory of the Pacific Islands",
+      "type": "controlled_by",
+      "year": 1947,
+      "description": "The United States administered the Trust Territory of the Pacific Islands from 1947 to 1994; the United Nations created it. The Marshall Islands were part of it."
+    },
+    {
+      "other": "Q695",
+      "other_name": "Palau",
+      "type": "signed_by",
+      "year": 1994,
+      "description": "Palau signed the Compact of Free Association with the United States when it became independent in 1994."
+    }
+  ],
+  "sources": [
+    "wiki:United States#History",
+    "wiki:History of the United States",
+    "brief"
+  ]
+}
