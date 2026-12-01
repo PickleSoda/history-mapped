@@ -104,6 +104,10 @@ class FactEditProposalTest extends ContributeTestCase
         $this->assertSame([1652, 1910], [$colony->primaryTemporalRange->start_year, $colony->primaryTemporalRange->end_year]);
         $this->assertEqualsWithDelta(18.4241, $colony->primaryLocation->geom['coordinates'][0], 0.0001);
         $this->assertSame('approved', $c->fresh()->status->value);
+
+        // Reviewed: no "changed since" column, though the record now holds the proposed value.
+        $this->actingAs($this->moderator)->get("/contributions/{$c->id}")
+            ->assertInertia(fn (AssertableInertia $page) => $page->where('fact_edit.rows.0.now', null));
     }
 
     public function test_a_type_correction_moves_the_group_too(): void

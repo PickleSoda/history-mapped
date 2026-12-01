@@ -135,7 +135,11 @@ the OAuth endpoints itself (`/.well-known/oauth-protected-resource/mcp/contribut
 by `config/mcp.php` to `https://claude.ai/`, `https://claude.com/` and localhost) and opens the atlas sign-in
 in the browser. Sign in with the normal account (Fortify, 2FA included); you return to a consent page
 ("Authorize Claude"), approve, and Claude holds a token for 30 days (refresh 90) acting as you. Without
-a token the server answers `401` with a `WWW-Authenticate` resource-metadata header.
+a token the server answers `401` with a `WWW-Authenticate` resource-metadata header. Claude reads the tool list
+when a chat starts: after a deploy that adds or changes tools, start a new chat (an open one keeps the old list).
+
+**Approved proposals edit prod only.** A full content replace from local (content-data-transfer) overwrites
+them, so carry each approved `fact_edit`, `story_edit` or text correction back to the local database first.
 
 | Tool | Does |
 |---|---|

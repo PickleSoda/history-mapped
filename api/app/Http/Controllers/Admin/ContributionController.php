@@ -203,7 +203,8 @@ class ContributionController extends Controller
         $entity = $c->target_id === null ? null : Entity::query()->find($c->target_id);
 
         return [
-            'rows' => FactEditProposal::rows($c, $entity),
+            // "Now" matters only while it is pending; once reviewed, the record holds the outcome.
+            'rows' => FactEditProposal::rows($c, $c->isPending() ? $entity : null),
             'sources' => $c->payload['sources'] ?? [],
             'entity_exists' => $entity !== null,
         ];
