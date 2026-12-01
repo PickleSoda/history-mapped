@@ -24,6 +24,7 @@ import { StepsTab } from '@/components/map-story/steps-tab';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import AppLayout from '@/layouts/app-layout';
+import { setAiFocus } from '@/lib/ai-focus';
 import { issueTarget, moveUnitTo } from '@/lib/map-story-doc';
 import type {
     LinkedEntity,
@@ -292,6 +293,27 @@ export default function MapStoryEdit({
         }
         // eslint-disable-next-line react-hooks/exhaustive-deps
     }, [document_json]);
+
+    // Tell the AI panel which step is open, so "move this unit" means this step.
+    const focusedStep = (doc.steps as StoryDoc[] | undefined)?.[step];
+    const focusedStepId =
+        typeof focusedStep?.id === 'string' ? focusedStep.id : null;
+    const focusedStepTitle =
+        typeof focusedStep?.title === 'string' ? focusedStep.title : null;
+    useEffect(() => {
+        setAiFocus(
+            focusedStepId === null
+                ? null
+                : {
+                      map_story: story.slug,
+                      step_id: focusedStepId,
+                      step_number: step + 1,
+                      step_title: focusedStepTitle,
+                      dirty,
+                  },
+        );
+    }, [story.slug, focusedStepId, focusedStepTitle, step, dirty]);
+    useEffect(() => () => setAiFocus(null), []);
 
     // Leaving with unsaved edits asks first.
     useEffect(() => {

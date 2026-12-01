@@ -2,6 +2,7 @@
 
 namespace App\Ai\Agents;
 
+use App\Ai\EditorFocus;
 use App\Ai\Tools\CreateEntity;
 use App\Ai\Tools\CreateMapStory;
 use App\Ai\Tools\CreateRelationship;
@@ -51,7 +52,7 @@ class EntityEditorAgent implements Agent, Conversational, HasTools
                 'outgoingRelationships.targetEntity',
                 'incomingRelationships.sourceEntity',
             ]),
-        ])->render();
+        ])->render().EditorFocus::note($this->context['focus'] ?? null);
     }
 
     /**

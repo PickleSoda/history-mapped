@@ -2,6 +2,7 @@ import { Chat } from '@ai-sdk/react';
 import { DefaultChatTransport } from 'ai';
 import type { UIMessage } from 'ai';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { getAiFocus } from '@/lib/ai-focus';
 
 function getCsrfToken(): string {
     return (
@@ -81,6 +82,12 @@ export function useSessionChat({
                                   context_type: contextType,
                                   context_id: contextId ?? null,
                               }
+                            : {}),
+                        // What the page has open (a map-story step), read at send time.
+                        ...(kind !== 'global' &&
+                        mode !== 'create' &&
+                        getAiFocus()
+                            ? { focus: getAiFocus() }
                             : {}),
                     }),
                     // Intercept responses to capture X-Conversation-Id from the

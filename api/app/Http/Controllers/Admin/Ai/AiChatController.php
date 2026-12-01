@@ -7,6 +7,7 @@ use App\Ai\Agents\ChronicleEditorAgent;
 use App\Ai\Agents\EntityCreatorAgent;
 use App\Ai\Agents\EntityEditorAgent;
 use App\Ai\Agents\GlobalAgent;
+use App\Ai\EditorFocus;
 use App\Http\Controllers\Controller;
 use App\Models\Chronicle;
 use App\Models\Entity;
@@ -47,6 +48,11 @@ class AiChatController extends Controller
             'prompt' => 'nullable|string',
             'messages' => 'nullable|array',
             'conversation_id' => 'nullable|string',
+            // What the editor has open (EditorFocus); checked against the bound record below.
+            'focus' => 'nullable|array',
+            'focus.map_story' => 'nullable|string|max:200',
+            'focus.step_id' => 'nullable|string|max:200',
+            'focus.dirty' => 'nullable|boolean',
         ]);
 
         // Derive the prompt text from either the legacy `prompt` field or the
@@ -138,6 +144,10 @@ class AiChatController extends Controller
         // Pre-check the format so we always get a clean 404 for unresolvable ids.
         if (! $isGlobal && $mode === 'edit' && ! Str::isUuid($contextId)) {
             abort(404, 'Record not found.');
+        }
+
+        if (! $isGlobal && $mode === 'edit' && ! empty($data['focus'])) {
+            $context['focus'] = EditorFocus::resolve($data['focus'], $data['context_type'], (string) $contextId);
         }
 
         $agent = match (true) {

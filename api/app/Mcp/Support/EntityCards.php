@@ -127,12 +127,17 @@ final class EntityCards
         return [round((float) $geom['coordinates'][0], 5), round((float) $geom['coordinates'][1], 5)];
     }
 
+    /**
+     * The primary location's name, unless it only repeats the entity's own name: most derived points are
+     * labelled with it (about 83% of primary locations), which reads as "Napoleon at Napoleon".
+     */
     private static function place(Entity $e): ?string
     {
         $name = array_key_exists('location_name', $e->getAttributes())
             ? $e->getAttribute('location_name')
             : ($e->relationLoaded('primaryLocation') ? $e->primaryLocation?->location_name : null);
+        $name = trim((string) $name);
 
-        return $name !== null && $name !== '' ? (string) $name : null;
+        return $name === '' || mb_strtolower($name) === mb_strtolower(trim((string) $e->name)) ? null : $name;
     }
 }

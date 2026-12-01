@@ -20,6 +20,7 @@ export const TARGET_TYPE_LABELS: Record<ContributionTargetType, string> = {
     relationship: 'Relationship',
     chronicle: 'Chronicle',
     chronicle_entry: 'Chronicle step',
+    map_story: 'Map story',
 };
 
 const FIELD_LABELS: Record<string, string> = {
@@ -72,6 +73,17 @@ export function TargetBadges({
     field: string;
     kind?: ContributionKind;
 }) {
+    if (kind === 'story_edit') {
+        return (
+            <>
+                <Badge variant="outline">
+                    {TARGET_TYPE_LABELS[type] ?? type}
+                </Badge>
+                <Badge variant="secondary">Story change</Badge>
+            </>
+        );
+    }
+
     if (kind === 'create') {
         return (
             <>

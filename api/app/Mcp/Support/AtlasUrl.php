@@ -26,6 +26,12 @@ final class AtlasUrl
         return self::base().'/app?t='.$year.($selectedId !== null ? '&sel='.$selectedId : '');
     }
 
+    /** A map story in the atlas player, optionally at a step (0-based, as the player counts). */
+    public static function story(string $slug, ?int $step = null): string
+    {
+        return self::base().'/app?story='.rawurlencode($slug).($step !== null && $step > 0 ? '&sstep='.$step : '');
+    }
+
     private static function base(): string
     {
         return rtrim((string) config('app.frontend_url'), '/');

@@ -150,6 +150,9 @@ export default function ContributionsIndex({
                                 <SelectItem value="create">
                                     New records
                                 </SelectItem>
+                                <SelectItem value="story_edit">
+                                    Map story changes
+                                </SelectItem>
                             </SelectContent>
                         </Select>
                         <Select
@@ -257,7 +260,7 @@ export default function ContributionsIndex({
                                             )}
                                         </TableCell>
                                         <TableCell>
-                                            {c.kind === 'create' ? (
+                                            {c.kind !== 'edit' ? (
                                                 <span className="text-sm text-muted-foreground">
                                                     {c.summary}
                                                 </span>

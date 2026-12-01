@@ -8,6 +8,7 @@ use App\Actions\Graph\GetEntityGraphAction;
 use App\Enums\RelationshipType;
 use App\Mcp\Resources\ConnectionsApp;
 use App\Mcp\Support\EntityCards;
+use App\Mcp\Support\EntityRef;
 use App\Mcp\Support\OutputSchemas;
 use App\Mcp\Support\RelationshipLabels;
 use App\Mcp\Support\Reply;
@@ -32,7 +33,7 @@ class GetConnections extends Tool
     public function schema(JsonSchema $schema): array
     {
         return [
-            'id' => $schema->string()->description('Entity uuid, from search_atlas.')->format('uuid')->required(),
+            ...EntityRef::schema($schema),
             'types' => $schema->array()->items($schema->string()->enum(array_column(RelationshipType::cases(), 'value')))
                 ->description('Only these relationship types, e.g. ["succeeded_by", "participated_in"].'),
             'limit' => $schema->integer()->description('Connections to return, 1 to 40 (default 25).')->min(1)->max(40),
@@ -55,18 +56,18 @@ class GetConnections extends Tool
         ];
     }
 
-    public function handle(Request $request, GetEntityGraphAction $graph): Response|ResponseFactory
+    public function handle(Request $request, GetEntityGraphAction $graph, EntityRef $ref): Response|ResponseFactory
     {
-        $input = $request->validate([
-            'id' => ['required', 'uuid'],
+        $input = EntityRef::validate($request, [
             'types' => ['sometimes', 'nullable', 'array', 'max:30'],
             'types.*' => ['string', Rule::enum(RelationshipType::class)],
             'limit' => ['sometimes', 'nullable', 'integer', 'min:1', 'max:40'],
         ]);
 
-        $center = Entity::query()->withGeoJson()->where('entities.entity_id', $input['id'])->first();
+        $id = $ref->resolve($input);
+        $center = $id !== null ? Entity::query()->withGeoJson()->where('entities.entity_id', $id)->first() : null;
         if ($center === null) {
-            return Response::error("No atlas entity has id {$input['id']}. Use search_atlas to find the right id.");
+            return Response::error('No atlas entity matches '.EntityRef::describe($input).'. Use search_atlas to find the right id.');
         }
 
         $g = $graph($center->entity_id, array_filter([

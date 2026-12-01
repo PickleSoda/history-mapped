@@ -22,7 +22,7 @@ class MapStoryRevision extends Model
     public const MAX_PER_STORY = 50;
 
     /** Where a version came from. */
-    public const SOURCES = ['admin', 'ai', 'sync', 'import', 'restore'];
+    public const SOURCES = ['admin', 'ai', 'sync', 'import', 'restore', 'contribution'];
 
     protected $table = 'map_story_revisions';
 

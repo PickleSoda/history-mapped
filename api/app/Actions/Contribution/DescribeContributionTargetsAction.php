@@ -10,6 +10,7 @@ use App\Models\ChronicleEntry;
 use App\Models\Contribution;
 use App\Models\Entity;
 use App\Models\EntityRelationship;
+use App\Models\MapStory;
 use App\Support\ContributionFields;
 use App\Support\ContributionProposal;
 use Illuminate\Support\Collection;
@@ -42,6 +43,7 @@ class DescribeContributionTargetsAction
                 ContributionTargetType::Relationship => $this->relationships($ids),
                 ContributionTargetType::Chronicle => $this->chronicles($ids),
                 ContributionTargetType::ChronicleEntry => $this->entries($ids),
+                ContributionTargetType::MapStory => $this->mapStories($ids),
             };
             foreach ($described as $id => $d) {
                 $out["{$type}:{$id}"] = $d;
@@ -107,6 +109,24 @@ class DescribeContributionTargetsAction
                 'admin_url' => url('/entities/'.rawurlencode($r->source_entity_id)),
                 'public_url' => self::atlas(['sel' => $r->source_entity_id, 'full' => '1']),
                 'fields' => ['description' => $r->description],
+            ]])
+            ->all();
+    }
+
+    /**
+     * A map story has no prose field a correction targets; `story_edit` proposals patch its document.
+     *
+     * @param  list<string>  $ids
+     * @return array<string, array{label: string, admin_url: string, public_url: string, fields: array<string, string|null>}>
+     */
+    private function mapStories(array $ids): array
+    {
+        return MapStory::query()->whereKey($ids)->get(['story_id', 'slug', 'title'])
+            ->mapWithKeys(fn (MapStory $s) => [$s->story_id => [
+                'label' => (string) ($s->title ?: $s->slug),
+                'admin_url' => url('/map-stories/'.rawurlencode($s->slug).'/edit'),
+                'public_url' => self::atlas(['story' => $s->slug]),
+                'fields' => [],
             ]])
             ->all();
     }

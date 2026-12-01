@@ -10,13 +10,14 @@ use App\Actions\Graph\GetEntityGraphAction;
 use App\Mcp\Resources\EntityCardApp;
 use App\Mcp\Support\AtlasUrl;
 use App\Mcp\Support\EntityCards;
-use App\Mcp\Support\EntitySearch;
+use App\Mcp\Support\EntityRef;
 use App\Mcp\Support\OutputSchemas;
 use App\Mcp\Support\RelationshipLabels;
 use App\Mcp\Support\Reply;
 use App\Mcp\Support\Text;
 use App\Models\Chronicle;
 use App\Models\Entity;
+use App\Models\MapStory;
 use Illuminate\Contracts\JsonSchema\JsonSchema;
 use Illuminate\Database\Eloquent\ModelNotFoundException;
 use Illuminate\Support\Facades\DB;
@@ -46,9 +47,7 @@ class GetEntity extends Tool
     public function schema(JsonSchema $schema): array
     {
         return [
-            'id' => $schema->string()->description('Entity uuid, from search_atlas or an atlas_url.')->format('uuid'),
-            'qid' => $schema->string()->description('Wikidata id such as "Q517". Use when id is unknown.')->pattern('^[Qq][0-9]+$'),
-            'name' => $schema->string()->description('Entity name; the best match is returned. Prefer id or qid when ambiguous.')->min(2)->max(200),
+            ...EntityRef::schema($schema),
         ];
     }
 
@@ -95,6 +94,12 @@ class GetEntity extends Tool
                     'title' => $schema->string()->required(),
                     'atlas_url' => $schema->string()->required(),
                 ]))->required(),
+                'map_stories' => $schema->array()->items($schema->object([
+                    'slug' => $schema->string()->required(),
+                    'title' => $schema->string()->required(),
+                    'kind' => $schema->string()->required(),
+                    'atlas_url' => $schema->string()->required(),
+                ]))->description('Animated map stories about this entity; read one with get-map-story.')->required(),
             ])->required(),
         ];
     }
@@ -102,23 +107,15 @@ class GetEntity extends Tool
     public function handle(
         Request $request,
         GetEntityAction $get,
-        EntitySearch $search,
+        EntityRef $ref,
         GetEntityGraphAction $graph,
         GetEntityChroniclesAction $chronicles,
     ): Response|ResponseFactory {
-        $input = $request->validate([
-            'id' => ['required_without_all:qid,name', 'nullable', 'uuid'],
-            'qid' => ['required_without_all:id,name', 'nullable', 'regex:/^[Qq][0-9]+$/'],
-            'name' => ['required_without_all:id,qid', 'nullable', 'string', 'min:2', 'max:200'],
-        ], [
-            'required_without_all' => 'Give one of id, qid or name.',
-        ]);
+        $input = EntityRef::validate($request);
 
-        $id = $this->resolve($input, $search);
+        $id = $ref->resolve($input);
         if ($id === null) {
-            $which = isset($input['id']) ? 'id '.$input['id'] : (isset($input['qid']) ? 'QID '.strtoupper($input['qid']) : 'name "'.$input['name'].'"');
-
-            return Response::error("No atlas entity matches {$which}. Use search_atlas to find the right id.");
+            return Response::error('No atlas entity matches '.EntityRef::describe($input).'. Use search_atlas to find the right id.');
         }
 
         try {
@@ -146,10 +143,19 @@ class GetEntity extends Tool
                 'title' => $c->title,
                 'atlas_url' => AtlasUrl::chronicle($c->slug),
             ])->values()->all(),
+            'map_stories' => MapStory::query()->where('entity_id', $entity->entity_id)
+                ->orderBy('year')->orderBy('title')->limit(self::CHRONICLES)
+                ->get(['slug', 'title', 'kind'])
+                ->map(fn (MapStory $m): array => [
+                    'slug' => $m->slug,
+                    'title' => (string) $m->title,
+                    'kind' => (string) $m->kind,
+                    'atlas_url' => AtlasUrl::story($m->slug),
+                ])->values()->all(),
         ];
 
         $text = sprintf(
-            '%s (%s%s)%s%s %d relationship(s) and %d chronicle(s) listed.',
+            '%s (%s%s)%s%s %d relationship(s) and %d chronicle(s) listed.%s',
             $detail['name'],
             $detail['type_label'],
             $detail['date_label'] ? ', '.$detail['date_label'] : '',
@@ -157,27 +163,10 @@ class GetEntity extends Tool
             $detail['summary'] ? '. '.$detail['summary'] : '.',
             count($detail['relationships']),
             count($detail['chronicles']),
+            $detail['map_stories'] === [] ? '' : ' Map stories: '.implode('; ', array_map(fn (array $m): string => $m['title'].' ('.$m['slug'].')', $detail['map_stories'])).'.',
         );
 
         return Reply::make($text, ['entity' => $detail]);
-    }
-
-    /**
-     * @param  array<string, mixed>  $input
-     */
-    private function resolve(array $input, EntitySearch $search): ?string
-    {
-        if (isset($input['id'])) {
-            return (string) $input['id'];
-        }
-        if (isset($input['qid'])) {
-            return Entity::query()->where('wikidata_id', strtoupper((string) $input['qid']))->value('entity_id');
-        }
-
-        // The same ranking as search_atlas: the most important close match.
-        $hit = $search(trim((string) $input['name']), null, null, 1)['items'][0] ?? null;
-
-        return $hit?->entity_id;
     }
 
     /** @return list<array{name: string|null, lng: float|null, lat: float|null, is_primary: bool}> */

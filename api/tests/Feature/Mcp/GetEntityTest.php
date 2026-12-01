@@ -142,6 +142,18 @@ class GetEntityTest extends McpTestCase
             ->assertStructuredContentPath('entity.chronicles.0.slug', 'shown-story');
     }
 
+    public function test_a_place_that_only_repeats_the_entity_name_is_left_out(): void
+    {
+        $e = Entity::factory()->verified()->atLocation('Selfnamed Testus')->create(['name' => 'Selfnamed Testus', 'wikidata_id' => 'Q4242420']);
+
+        AtlasServer::tool(GetEntity::class, ['qid' => 'Q4242420'])
+            ->assertOk()
+            ->assertStructuredContentPath('entity.id', $e->entity_id)
+            ->assertStructuredContentPath('entity.place', null)
+            ->assertDontSee('at Selfnamed Testus');
+        AtlasServer::tool(GetEntity::class, ['id' => 'Q4242420'])->assertOk()->assertStructuredContentPath('entity.id', $e->entity_id);
+    }
+
     public function test_unknown_ids_return_a_helpful_error(): void
     {
         AtlasServer::tool(GetEntity::class, ['id' => '00000000-0000-4000-8000-000000000000'])

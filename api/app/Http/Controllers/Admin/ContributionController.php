@@ -7,14 +7,17 @@ namespace App\Http\Controllers\Admin;
 use App\Actions\Contribution\ApproveContributionAction;
 use App\Actions\Contribution\CloseContributionAction;
 use App\Actions\Contribution\DescribeContributionTargetsAction;
+use App\Actions\MapStory\PatchMapStoryAction;
 use App\Enums\ContributionKind;
 use App\Enums\ContributionStatus;
 use App\Enums\ContributionTargetType;
 use App\Http\Controllers\Controller;
 use App\Http\Requests\ReviewContributionRequest;
 use App\Models\Contribution;
+use App\Models\MapStory;
 use App\Support\ContributionFields;
 use App\Support\ContributionProposal;
+use App\Support\StoryEditProposal;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
 use Inertia\Inertia;
@@ -24,7 +27,8 @@ use Inertia\Response;
  * Review queue for contributions: text corrections submitted from the public
  * atlas (diff viewer; approve applies the text) and proposals for new entities
  * and relationships, from the atlas or the MCP connector (approve creates the
- * record). Reject closes either kind.
+ * record), and map-story patches from the connector (approve applies the patch
+ * as one revision). Reject closes any kind.
  */
 class ContributionController extends Controller
 {
@@ -68,7 +72,7 @@ class ContributionController extends Controller
         ]);
     }
 
-    public function show(Contribution $contribution, DescribeContributionTargetsAction $describe): Response
+    public function show(Contribution $contribution, DescribeContributionTargetsAction $describe, PatchMapStoryAction $patch): Response
     {
         $contribution->load(['user:id,name,email', 'reviewer:id,name']);
         $info = $describe([$contribution]);
@@ -85,13 +89,14 @@ class ContributionController extends Controller
                 'review_note' => $contribution->review_note,
             ],
             'proposal' => $contribution->isCreate() ? self::proposal($contribution) : null,
+            'story_edit' => $contribution->isStoryEdit() ? self::storyEdit($contribution, $stale, $patch) : null,
             'current_text' => $current,
             'current_diff' => $stale && $current !== null
                 ? ContributionFields::diff($contribution->field, $current, $contribution->proposed_text)
                 : null,
             'admin_url' => $target['admin_url'] ?? null,
             'public_url' => $target['public_url'] ?? null,
-            'other_pending' => $contribution->isCreate() ? 0 : Contribution::query()
+            'other_pending' => $contribution->isCreate() || $contribution->isStoryEdit() ? 0 : Contribution::query()
                 ->where('status', ContributionStatus::Pending)
                 ->where('target_type', $contribution->target_type)
                 ->where('target_id', $contribution->target_id)
@@ -134,7 +139,11 @@ class ContributionController extends Controller
             'kind' => $c->kind->value,
             'source' => $c->source->value,
             'client' => $c->client,
-            'summary' => $c->isCreate() ? ContributionProposal::summary($c) : null,
+            'summary' => match (true) {
+                $c->isCreate() => ContributionProposal::summary($c),
+                $c->isStoryEdit() => StoryEditProposal::summary($c),
+                default => null,
+            },
             'target_type' => $c->target_type->value,
             'target_id' => $c->target_id,
             'field' => $c->field ?? '',
@@ -149,6 +158,33 @@ class ContributionController extends Controller
             'reviewer' => $c->reviewer?->only(['id', 'name']),
             'created_at' => $c->created_at?->toISOString(),
             'reviewed_at' => $c->reviewed_at?->toISOString(),
+        ];
+    }
+
+    /**
+     * A `story_edit` proposal as the review page shows it: each operation's before and after as
+     * proposed, the checker's warnings and, when the story changed since, whether the patch still
+     * applies to the story as it is now (a dry run).
+     *
+     * @return array<string, mixed>
+     */
+    private static function storyEdit(Contribution $c, bool $stale, PatchMapStoryAction $patch): array
+    {
+        $payload = $c->payload ?? [];
+        $story = $c->target_id === null ? null : MapStory::query()->find($c->target_id);
+        $now = $stale && $story !== null && $c->isPending()
+            ? $patch($story, $payload['ops'] ?? [], 'contribution', dryRun: true)
+            : null;
+
+        return [
+            'slug' => $payload['slug'] ?? null,
+            'summary' => $payload['summary'] ?? '',
+            'changes' => $payload['changes'] ?? [],
+            'warnings' => $payload['warnings'] ?? [],
+            'ops' => $payload['ops'] ?? [],
+            'story_exists' => $story !== null,
+            'applies_now' => $now === null ? null : $now['errors'] === [],
+            'apply_errors' => $now === null ? [] : array_slice($now['errors'], 0, 10),
         ];
     }
 

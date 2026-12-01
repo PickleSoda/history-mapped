@@ -66,10 +66,21 @@ class GetConnectionsTest extends McpTestCase
             ->assertStructuredContentPath('edges', []);
     }
 
+    public function test_the_center_can_be_named_by_qid_or_name_and_a_qid_given_as_id_works(): void
+    {
+        $hub = $this->entity('Connectus Hub', EntityType::Person, ['wikidata_id' => 'Q424242']);
+        $this->relate($hub, $this->entity('Friend'), 'allied_with');
+
+        AtlasServer::tool(GetConnections::class, ['qid' => 'q424242'])->assertOk()->assertStructuredContentPath('center.id', $hub->entity_id);
+        AtlasServer::tool(GetConnections::class, ['id' => 'Q424242'])->assertOk()->assertStructuredContentPath('center.id', $hub->entity_id);
+        AtlasServer::tool(GetConnections::class, ['name' => 'Connectus Hub'])->assertOk()->assertStructuredContentPath('center.id', $hub->entity_id);
+        AtlasServer::tool(GetConnections::class, ['qid' => 'Q999999999'])->assertHasErrors(['Q999999999', 'search_atlas']);
+    }
+
     public function test_unknown_id_and_validation_errors(): void
     {
         AtlasServer::tool(GetConnections::class, ['id' => '00000000-0000-4000-8000-000000000000'])->assertHasErrors(['search_atlas']);
-        AtlasServer::tool(GetConnections::class, [])->assertHasErrors();
+        AtlasServer::tool(GetConnections::class, [])->assertHasErrors(['Give one of id, qid or name.']);
         AtlasServer::tool(GetConnections::class, ['id' => 'nope'])->assertHasErrors();
         $e = $this->entity('Any');
         AtlasServer::tool(GetConnections::class, ['id' => $e->entity_id, 'limit' => 41])->assertHasErrors();

@@ -12,4 +12,7 @@ enum ContributionKind: string
 
     /** A proposed new entity or relationship, created only when a moderator approves. */
     case Create = 'create';
+
+    /** A JSON Patch to a map story (StoryEditProposal), applied only when a moderator approves. */
+    case StoryEdit = 'story_edit';
 }

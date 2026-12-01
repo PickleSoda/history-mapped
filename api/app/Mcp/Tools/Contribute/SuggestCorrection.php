@@ -27,7 +27,7 @@ class SuggestCorrection extends ContributeTool
     public function schema(JsonSchema $schema): array
     {
         return [
-            'target_type' => $schema->string()->enum(array_column(ContributionTargetType::cases(), 'value'))
+            'target_type' => $schema->string()->enum(array_column(ContributionTargetType::correctable(), 'value'))
                 ->description('entity, relationship, chronicle or chronicle_entry.')->required(),
             'target_id' => $schema->string()->format('uuid')
                 ->description('Id of the record (entity id, relationship id, chronicle id or chronicle step id, from the read tools).')->required(),
@@ -52,7 +52,7 @@ class SuggestCorrection extends ContributeTool
     public function handle(Request $request, SubmitContributionAction $submit): ResponseFactory
     {
         $input = $request->validate([
-            'target_type' => ['required', 'string', Rule::enum(ContributionTargetType::class)],
+            'target_type' => ['required', 'string', Rule::enum(ContributionTargetType::class)->only(ContributionTargetType::correctable())],
             'target_id' => ['required', 'uuid'],
             'field' => ['required', 'string', 'max:64'],
             'proposed_text' => ['required', 'string', 'max:'.ContributionTargetType::MAX_TEXT_LENGTH],

@@ -18,9 +18,15 @@ use Laravel\Passport\Passport;
 /** /mcp/contribute: OAuth protection, discovery, and who sees which tools. */
 class ContributeServerTest extends ContributeTestCase
 {
-    private const READ = ['search-atlas', 'get-entity', 'what-was-happening', 'get-connections', 'find-chronicles', 'get-chronicle'];
+    private const READ = ['search-atlas', 'get-entity', 'what-was-happening', 'get-connections', 'find-chronicles', 'get-chronicle', 'find-map-stories', 'get-map-story'];
 
-    private const WRITE = ['suggest-correction', 'propose-entity', 'propose-relationship', 'my-contributions'];
+    private const WRITE = ['suggest-correction', 'propose-entity', 'propose-relationship', 'my-contributions', 'propose-story-edit'];
+
+    /** Contributor-only and read-only: a map story's source with its JSON Pointers, for propose-story-edit. */
+    private const SOURCE = ['get-map-story-source'];
+
+    /** Contributor-only, but read-only: outside lookups (Wikidata, the OHM gazetteer). */
+    private const LOOKUP = ['lookup-wikidata', 'find-place'];
 
     private const HEADERS = ['Accept' => 'application/json, text/event-stream'];
 
@@ -128,7 +134,7 @@ class ContributeServerTest extends ContributeTestCase
     {
         $names = $this->listedOverHttp($this->userWithRole('user'));
 
-        $this->assertEqualsCanonicalizing([...self::READ, ...self::WRITE], $names);
+        $this->assertEqualsCanonicalizing([...self::READ, ...self::WRITE, ...self::LOOKUP, ...self::SOURCE], $names);
     }
 
     public function test_an_account_without_the_permission_sees_only_the_read_tools(): void
@@ -148,8 +154,14 @@ class ContributeServerTest extends ContributeTestCase
             $this->assertFalse($tools[$name]['annotations']['readOnlyHint'], $name);
             $this->assertNotEmpty($tools[$name]['inputSchema']['properties'], $name);
         }
-        foreach (self::READ as $name) {
+        foreach ([...self::READ, ...self::LOOKUP, ...self::SOURCE] as $name) {
             $this->assertTrue($tools[$name]['annotations']['readOnlyHint'], $name);
+        }
+        // Any JSON value in a patch operation.
+        $value = $tools['propose-story-edit']['inputSchema']['properties']['ops']['items']['properties']['value'];
+        $this->assertCount(5, $value['anyOf']);
+        foreach (self::LOOKUP as $name) {
+            $this->assertTrue($tools[$name]['annotations']['openWorldHint'], $name);
         }
     }
 

@@ -10,6 +10,7 @@ use App\Http\Api\V1\Controllers\ContributionController;
 use App\Mcp\Support\Reply;
 use App\Models\Contribution;
 use App\Support\ContributionProposal;
+use App\Support\StoryEditProposal;
 use Illuminate\Contracts\JsonSchema\JsonSchema;
 use Illuminate\Validation\Rule;
 use Laravel\Mcp\Request;
@@ -40,7 +41,7 @@ class MyContributions extends ContributeTool
         return [
             'contributions' => $schema->array()->items($schema->object([
                 'id' => $schema->integer()->required(),
-                'kind' => $schema->string()->description('edit (a text correction), or create (a proposed new entity or relationship).')->required(),
+                'kind' => $schema->string()->description('edit (a text correction), create (a proposed new entity or relationship) or story_edit (a proposed change to a map story).')->required(),
                 'about' => $schema->string()->description('The record or proposal this concerns.')->required(),
                 'field' => $schema->string()->nullable()->required(),
                 'summary' => $schema->string()->description('What was proposed.')->required(),
@@ -76,9 +77,11 @@ class MyContributions extends ContributeTool
             'kind' => $c->kind->value,
             'about' => $c->targetInfo['label'] ?? 'Removed record',
             'field' => $c->field,
-            'summary' => $c->isCreate()
-                ? ContributionProposal::summary($c)
-                : '“'.mb_strimwidth((string) $c->proposed_text, 0, 200, '…').'”',
+            'summary' => match (true) {
+                $c->isCreate() => ContributionProposal::summary($c),
+                $c->isStoryEdit() => StoryEditProposal::summary($c),
+                default => '“'.mb_strimwidth((string) $c->proposed_text, 0, 200, '…').'”',
+            },
             'status' => $c->status->value,
             'review_note' => $c->review_note,
             'created_entity_id' => $c->isCreate() ? $c->target_id : null,

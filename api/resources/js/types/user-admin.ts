@@ -3,6 +3,7 @@
  * Contract: docs/superpowers/specs/2026-10-18-user-accounts-saved-contributions-design.md §7.
  */
 import type {
+    ContributionKind,
     ContributionStatus,
     ContributionTargetType,
 } from './contribution';
@@ -36,7 +37,7 @@ export type UsersIndexProps = {
 
 export type UserRecentContribution = {
     id: number;
-    kind: 'edit' | 'create';
+    kind: ContributionKind;
     target_type: ContributionTargetType;
     field: string;
     target_label: string;

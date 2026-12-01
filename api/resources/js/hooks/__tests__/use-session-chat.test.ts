@@ -3,6 +3,7 @@ import { Chat } from '@ai-sdk/react';
 import { renderHook, act } from '@testing-library/react';
 import { DefaultChatTransport } from 'ai';
 import { describe, afterEach, expect, it, vi } from 'vitest';
+import { setAiFocus } from '@/lib/ai-focus';
 import { useSessionChat } from '../use-session-chat';
 
 vi.mock('@ai-sdk/react', () => ({
@@ -139,6 +140,62 @@ describe('useSessionChat', () => {
         expect(body.mode).toBe('edit');
         expect(body.context_type).toBe('entity');
         expect(body.context_id).toBe('e1');
+    });
+
+    it('sends the editor focus read at send time, never for global or create chats', () => {
+        const transportMock = vi.mocked(DefaultChatTransport);
+        const focus = {
+            map_story: 'battle-of-hastings',
+            step_id: 'archery',
+            step_number: 3,
+            step_title: 'Arrows',
+            dirty: false,
+        };
+
+        renderHook(() =>
+            useSessionChat({
+                sessionId: null,
+                kind: 'entity',
+                contextType: 'entity',
+                contextId: 'e1',
+            }),
+        );
+        const body = (
+            transportMock.mock.calls.at(-1)![0] as {
+                body: () => Record<string, unknown>;
+            }
+        ).body;
+
+        expect('focus' in body()).toBe(false);
+        setAiFocus(focus);
+        expect(body().focus).toEqual(focus);
+
+        renderHook(() => useSessionChat({ sessionId: null, kind: 'global' }));
+        const globalBody = (
+            transportMock.mock.calls.at(-1)![0] as {
+                body: () => Record<string, unknown>;
+            }
+        ).body;
+        expect('focus' in globalBody()).toBe(false);
+
+        renderHook(() =>
+            useSessionChat({
+                sessionId: null,
+                kind: 'entity',
+                contextType: 'entity',
+                contextId: null,
+                mode: 'create',
+            }),
+        );
+        const createBody = (
+            transportMock.mock.calls.at(-1)![0] as {
+                body: () => Record<string, unknown>;
+            }
+        ).body;
+        expect('focus' in createBody()).toBe(false);
+
+        setAiFocus(null);
+        expect('focus' in body()).toBe(false);
     });
 
     it('omits mode from the body when not provided', () => {

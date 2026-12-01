@@ -10,7 +10,7 @@ export type ContributionStatus =
     | 'withdrawn';
 
 /** `edit` corrects one text field; `create` proposes a new entity or relationship. */
-export type ContributionKind = 'edit' | 'create';
+export type ContributionKind = 'edit' | 'create' | 'story_edit';
 
 /** Where it was submitted: the public atlas, or an MCP client such as Claude. */
 export type ContributionSource = 'atlas' | 'mcp';
@@ -19,7 +19,8 @@ export type ContributionTargetType =
     | 'entity'
     | 'relationship'
     | 'chronicle'
-    | 'chronicle_entry';
+    | 'chronicle_entry'
+    | 'map_story';
 
 /**
  * One diff op: `=` unchanged, `-` removed, `+` added. Concatenating the `=`/`-`
@@ -114,10 +115,34 @@ export type ContributionProposal = {
     waiting: { id: number; label: string; url: string }[];
 };
 
+/** One JSON Patch operation of a `story_edit` proposal, with its value before and after. */
+export type StoryEditChange = {
+    op: string;
+    path: string;
+    from: string | null;
+    before: string | null;
+    after: string | null;
+};
+
+/** A `story_edit` proposal (a patch to a map story) as the review page shows it. */
+export type StoryEditDetails = {
+    slug: string | null;
+    summary: string;
+    changes: StoryEditChange[];
+    warnings: string[];
+    ops: Record<string, unknown>[];
+    story_exists: boolean;
+    /** When the story changed since: whether the patch still applies today (null when not checked). */
+    applies_now: boolean | null;
+    apply_errors: string[];
+};
+
 export type ContributionShowProps = {
     contribution: ContributionDetail;
     /** Set for `create` proposals; null for edits. */
     proposal: ContributionProposal | null;
+    /** Set for `story_edit` proposals; null otherwise. */
+    story_edit: StoryEditDetails | null;
     /** Null when the target record has been deleted. */
     current_text: string | null;
     /** Current → proposed, only when the contribution is stale. */

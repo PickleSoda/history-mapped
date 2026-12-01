@@ -9,6 +9,7 @@ use App\Enums\ContributionSource;
 use App\Enums\ContributionStatus;
 use App\Enums\ContributionTargetType;
 use App\Support\ContributionFields;
+use App\Support\StoryEditProposal;
 use App\Support\TextDiff;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Model;
@@ -18,7 +19,8 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
  * A user's proposal held for staff review. Either (`edit`) a correction to one
  * prose field of one record, stored as a base snapshot + proposal + word-level
  * diff, or (`create`) a new entity or relationship, stored as a validated
- * `payload` and only created when a moderator approves it.
+ * `payload` and only created when a moderator approves it, or (`story_edit`) a
+ * JSON Patch to a map story (StoryEditProposal), applied when approved.
  */
 #[Fillable([
     'user_id', 'kind', 'payload', 'source', 'client', 'target_type', 'target_id', 'field', 'base_text', 'proposed_text',
@@ -70,6 +72,11 @@ class Contribution extends Model
         return $this->kind === ContributionKind::Create;
     }
 
+    public function isStoryEdit(): bool
+    {
+        return $this->kind === ContributionKind::StoryEdit;
+    }
+
     public function isPending(): bool
     {
         return $this->status === ContributionStatus::Pending;
@@ -94,6 +101,9 @@ class Contribution extends Model
     {
         if ($this->isCreate()) {
             return false; // a proposal for a new record has no base text to go stale
+        }
+        if ($this->isStoryEdit()) {
+            return StoryEditProposal::isStale($this); // against the story as it was proposed on, not a text
         }
 
         return $current === null

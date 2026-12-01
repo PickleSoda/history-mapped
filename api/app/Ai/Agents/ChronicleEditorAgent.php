@@ -2,6 +2,7 @@
 
 namespace App\Ai\Agents;
 
+use App\Ai\EditorFocus;
 use App\Ai\Tools\CreateChronicleEntry;
 use App\Ai\Tools\CreateEntity;
 use App\Ai\Tools\CreateMapStory;
@@ -60,7 +61,7 @@ class ChronicleEditorAgent implements Agent, Conversational, HasTools
         return view('ai.instructions.chronicle-editor', [
             'chronicle' => $chronicle,
             'entities' => $entities,
-        ])->render();
+        ])->render().EditorFocus::note($this->context['focus'] ?? null);
     }
 
     /**

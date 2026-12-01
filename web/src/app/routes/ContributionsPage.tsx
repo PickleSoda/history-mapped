@@ -29,6 +29,7 @@ const TARGET_LABEL: Record<Contribution['target_type'], string> = {
   relationship: 'Relationship',
   chronicle: 'Chronicle',
   chronicle_entry: 'Chronicle step',
+  map_story: 'Map story',
 };
 
 const FIELD_LABEL: Record<string, string> = { narrative_text: 'Narrative', aliases: 'Other names' };
@@ -62,9 +63,11 @@ function ContributionCard({ c }: { c: Contribution }) {
         <span className="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">
           {c.kind === 'create'
             ? `New ${TARGET_LABEL[c.target_type].toLowerCase()}`
-            : `${TARGET_LABEL[c.target_type]} · ${FIELD_LABEL[c.field] ?? humanise(c.field)}`}
+            : c.kind === 'story_edit'
+              ? 'Map story change'
+              : `${TARGET_LABEL[c.target_type]} · ${FIELD_LABEL[c.field] ?? humanise(c.field)}`}
         </span>
-        {c.kind === 'create' ? (
+        {c.kind !== 'edit' ? (
           c.source === 'mcp' && (
             <span className="text-[11px] text-muted-foreground">via {c.client ?? 'a connected app'}</span>
           )
@@ -77,8 +80,8 @@ function ContributionCard({ c }: { c: Contribution }) {
         <TargetLink c={c} />
       </div>
       <div className="mt-3 rounded-lg border bg-muted/30 px-3 py-2.5">
-        {c.kind === 'create' ? (
-          <p className="text-[13px]">{c.summary ?? 'Proposed new record'}</p>
+        {c.kind !== 'edit' ? (
+          <p className="text-[13px]">{c.summary ?? 'Proposed change'}</p>
         ) : (
           <DiffText chunks={c.diff} />
         )}

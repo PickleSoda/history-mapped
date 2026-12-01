@@ -9,6 +9,7 @@ use App\Enums\EntityType;
 use App\Enums\TagSource;
 use App\Mcp\Servers\AtlasServer;
 use App\Mcp\Tools\WhatWasHappening;
+use Illuminate\Support\Facades\DB;
 
 class WhatWasHappeningTest extends McpTestCase
 {
@@ -83,6 +84,66 @@ class WhatWasHappeningTest extends McpTestCase
         AtlasServer::tool(WhatWasHappening::class, ['year' => 1500, 'types' => ['event_battle']])
             ->assertStructuredContentPath('total', 1)
             ->assertStructuredContentPath('types', ['event_battle']);
+    }
+
+    public function test_equal_impact_is_ordered_by_chronicle_mentions_then_name(): void
+    {
+        $this->placed('Beta Realm', 10, 45, 1400, 1600, ['impact_score' => 98]);
+        $this->placed('Alpha Realm', 11, 45, 1400, 1600, ['impact_score' => 98]);
+        $told = $this->placed('Zeta Realm', 12, 45, 1400, 1600, ['impact_score' => 98]);
+        $this->entry($this->chronicle('A Story'), 1, 'Zeta Realm rose.', [$told]);
+
+        AtlasServer::tool(WhatWasHappening::class, ['year' => 1500])
+            ->assertStructuredContentPath('entities.0.name', 'Zeta Realm')
+            ->assertStructuredContentPath('entities.1.name', 'Alpha Realm')
+            ->assertStructuredContentPath('entities.2.name', 'Beta Realm');
+    }
+
+    public function test_the_much_told_tie_at_the_capped_bonus_and_go_by_mentions(): void
+    {
+        $fewer = $this->placed('Aardvark Realm', 10, 45, 1400, 1600, ['impact_score' => 96]);
+        $more = $this->placed('Zebra Realm', 11, 45, 1400, 1600, ['impact_score' => 96]);
+        $story = $this->chronicle('A Long Story');
+        foreach (range(1, 60) as $i) {
+            $this->entry($story, $i, "Step {$i}.", $i <= 50 ? [$fewer, $more] : [$more]);
+        }
+
+        // 50 and 60 mentions both earn the capped 30 points; the more-told comes first despite its name.
+        AtlasServer::tool(WhatWasHappening::class, ['year' => 1500])
+            ->assertStructuredContentPath('entities.0.name', 'Zebra Realm')
+            ->assertStructuredContentPath('entities.1.name', 'Aardvark Realm');
+    }
+
+    public function test_the_years_own_events_keep_up_to_a_third_of_the_places(): void
+    {
+        foreach (range(1, 4) as $i) {
+            $this->placed("Great Realm {$i}", 10 + $i, 45, 1000, 1200, ['impact_score' => 98]);
+        }
+        $this->placed('Small Battle', 10, 46, 1066, 1066, ['impact_score' => 40, 'entity_type' => EntityType::EventBattle->value]);
+        $this->placed('Long War', 10, 47, 1040, 1090, ['impact_score' => 40, 'entity_type' => EntityType::EventWar->value]);
+
+        AtlasServer::tool(WhatWasHappening::class, ['year' => 1066, 'limit' => 3])
+            ->assertStructuredContentCount(3, 'entities')
+            ->assertStructuredContentPath('entities.0.name', 'Great Realm 1')
+            ->assertStructuredContentPath('entities.1.name', 'Great Realm 2')
+            ->assertStructuredContentPath('entities.2.name', 'Small Battle')
+            ->assertSee('Events of the year: Small Battle.');
+
+        // Only an event of at most ten years counts as the year's.
+        AtlasServer::tool(WhatWasHappening::class, ['year' => 1066, 'limit' => 6])
+            ->assertStructuredContentPath('entities.5.name', 'Long War');
+    }
+
+    public function test_undated_rows_and_long_past_open_ended_events_are_left_out(): void
+    {
+        $this->placed('Dated Realm', 10, 45, 1400, 1600, ['impact_score' => 50]);
+        $this->placed('Undated Realm', 10, 45, null, null, ['impact_score' => 99]);
+        $old = $this->placed('Old Open Battle', 10, 45, 1200, 1200, ['impact_score' => 99, 'entity_type' => EntityType::EventBattle->value]);
+        DB::table('entity_temporal_ranges')->where('entity_id', $old->entity_id)->update(['end_year' => null]);
+
+        AtlasServer::tool(WhatWasHappening::class, ['year' => 1500])
+            ->assertStructuredContentCount(1, 'entities')
+            ->assertStructuredContentPath('entities.0.name', 'Dated Realm');
     }
 
     public function test_an_empty_year_is_an_empty_list(): void

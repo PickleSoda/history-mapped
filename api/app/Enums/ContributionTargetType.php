@@ -8,6 +8,7 @@ use App\Models\Chronicle;
 use App\Models\ChronicleEntry;
 use App\Models\Entity;
 use App\Models\EntityRelationship;
+use App\Models\MapStory;
 use App\Support\ContributionFields;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Support\Str;
@@ -23,6 +24,9 @@ enum ContributionTargetType: string
     case Chronicle = 'chronicle';
     case ChronicleEntry = 'chronicle_entry';
 
+    /** Only through `story_edit` proposals (a JSON Patch), never a prose field. */
+    case MapStory = 'map_story';
+
     /** Longest proposed text accepted for a prose field. */
     public const MAX_TEXT_LENGTH = 10000;
 
@@ -37,7 +41,14 @@ enum ContributionTargetType: string
             self::Relationship => EntityRelationship::class,
             self::Chronicle => Chronicle::class,
             self::ChronicleEntry => ChronicleEntry::class,
+            self::MapStory => MapStory::class,
         };
+    }
+
+    /** @return list<self> the types with prose fields a correction can target (not map stories) */
+    public static function correctable(): array
+    {
+        return array_values(array_filter(self::cases(), fn (self $t): bool => $t->editableFields() !== []));
     }
 
     /** @return list<string> */
@@ -48,6 +59,7 @@ enum ContributionTargetType: string
             self::Relationship => ['description'],
             self::Chronicle => ['title', 'description'],
             self::ChronicleEntry => ['narrative_text'],
+            self::MapStory => [],
         };
     }
 

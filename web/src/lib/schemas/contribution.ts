@@ -6,6 +6,7 @@ export const CONTRIBUTION_TARGET_TYPES = [
   'relationship',
   'chronicle',
   'chronicle_entry',
+  'map_story',
 ] as const;
 export type ContributionTargetType = (typeof CONTRIBUTION_TARGET_TYPES)[number];
 
@@ -15,8 +16,11 @@ export type ContributionStatus = (typeof CONTRIBUTION_STATUSES)[number];
 /** One diff chunk: `=` unchanged, `-` removed, `+` added. */
 export const DiffChunkSchema = z.tuple([z.enum(['=', '-', '+']), z.string()]);
 
-/** `edit` corrects one text field; `create` proposes a new entity or relationship (made via the MCP connector). */
-export const CONTRIBUTION_KINDS = ['edit', 'create'] as const;
+/**
+ * `edit` corrects one text field; `create` proposes a new entity or relationship and
+ * `story_edit` a change to a map story (both made via the MCP connector).
+ */
+export const CONTRIBUTION_KINDS = ['edit', 'create', 'story_edit'] as const;
 export type ContributionKind = (typeof CONTRIBUTION_KINDS)[number];
 
 export const ContributionSchema = z.object({

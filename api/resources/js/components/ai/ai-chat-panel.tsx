@@ -17,6 +17,7 @@ import {
 } from '@/components/ui/ai/message';
 import { Button } from '@/components/ui/button';
 import { Textarea } from '@/components/ui/textarea';
+import { useAiFocus } from '@/lib/ai-focus';
 import { cn } from '@/lib/utils';
 
 type Props = {
@@ -46,6 +47,7 @@ export function AiChatPanel({
     const { messages, sendMessage, status, stop, error } = useChat({ chat });
     const [input, setInput] = useState('');
     const textareaRef = useRef<HTMLTextAreaElement>(null);
+    const focus = useAiFocus();
 
     const isStreaming = status === 'streaming' || status === 'submitted';
     const canSend = !isStreaming && input.trim().length > 0;
@@ -185,6 +187,21 @@ export function AiChatPanel({
             )}
 
             <div className="border-t p-3">
+                {focus && (
+                    <p
+                        className="mb-2 truncate text-xs text-muted-foreground"
+                        title="Sent with each message, so the assistant knows which step you mean"
+                    >
+                        Open: step {focus.step_number}
+                        {focus.step_title ? ` · ${focus.step_title}` : ''}
+                        {focus.dirty && (
+                            <span className="text-amber-600 dark:text-amber-400">
+                                {' '}
+                                · unsaved edits: save so the assistant sees them
+                            </span>
+                        )}
+                    </p>
+                )}
                 <div className="flex items-end gap-2">
                     <Textarea
                         ref={textareaRef}

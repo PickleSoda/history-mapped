@@ -35,6 +35,7 @@ import type {
     ContributionDetail,
     ContributionProposal,
     ContributionShowProps,
+    StoryEditDetails,
 } from '@/types';
 
 type ReviewForm = {
@@ -55,6 +56,7 @@ function ReviewPanel({
     blocked: boolean;
 }) {
     const isCreate = contribution.kind === 'create';
+    const isStoryEdit = contribution.kind === 'story_edit';
     const form = useForm<ReviewForm>({
         review_note: '',
         force: false,
@@ -107,7 +109,9 @@ function ReviewPanel({
                 <CardDescription>
                     {isCreate
                         ? `Approving creates the ${contribution.target_type} (verified, credited to the contributor). Nothing exists until you do.`
-                        : 'Approving writes the proposed text to the record.'}{' '}
+                        : isStoryEdit
+                          ? 'Approving applies the patch to the story as one revision (source “contribution”, credited to the contributor), after checking it again.'
+                          : 'Approving writes the proposed text to the record.'}{' '}
                     The contributor sees your note either way.
                 </CardDescription>
             </CardHeader>
@@ -117,7 +121,9 @@ function ReviewPanel({
                         errors={otherErrors}
                         title={
                             errors.conflict
-                                ? 'The text changed before approval.'
+                                ? isStoryEdit
+                                    ? 'The story changed before approval.'
+                                    : 'The text changed before approval.'
                                 : errors.dependency
                                   ? 'It cannot be approved yet.'
                                   : undefined
@@ -180,12 +186,14 @@ function ReviewPanel({
                         />
                         <div className="grid gap-1">
                             <Label htmlFor="force">
-                                Overwrite the current text
+                                {isStoryEdit
+                                    ? 'Apply to the story as it is now'
+                                    : 'Overwrite the current text'}
                             </Label>
                             <p className="text-xs text-muted-foreground">
-                                The record changed after this was submitted.
-                                Approving replaces the current text with the
-                                proposal, discarding the later change.
+                                {isStoryEdit
+                                    ? 'The story changed after this was proposed. The patch is applied on top of the later change, only if it still applies cleanly.'
+                                    : 'The record changed after this was submitted. Approving replaces the current text with the proposal, discarding the later change.'}
                             </p>
                             <InputError message={errors.force} />
                         </div>
@@ -211,6 +219,105 @@ function ReviewPanel({
                 </div>
             </CardContent>
         </Card>
+    );
+}
+
+function StoryEditPanel({
+    details,
+    stale,
+}: {
+    details: StoryEditDetails;
+    stale: boolean;
+}) {
+    return (
+        <>
+            {stale && (
+                <Alert
+                    variant={
+                        details.applies_now === false
+                            ? 'destructive'
+                            : 'default'
+                    }
+                    className={
+                        details.applies_now === false
+                            ? undefined
+                            : 'border-amber-300 bg-amber-50 text-amber-950 dark:border-amber-500/40 dark:bg-amber-950/40 dark:text-amber-100'
+                    }
+                >
+                    <AlertTriangle />
+                    <AlertTitle>
+                        The story has changed since this was proposed
+                    </AlertTitle>
+                    <AlertDescription>
+                        {details.applies_now === false ? (
+                            <>
+                                The patch no longer applies to the story as it
+                                is now, so it can only be rejected:
+                                <ul className="list-disc pl-4">
+                                    {details.apply_errors.map((e) => (
+                                        <li key={e}>{e}</li>
+                                    ))}
+                                </ul>
+                            </>
+                        ) : (
+                            'The patch still applies on top of the later change. The before values below are from when it was proposed; check them against the story before approving.'
+                        )}
+                    </AlertDescription>
+                </Alert>
+            )}
+
+            <Card>
+                <CardHeader>
+                    <CardTitle className="text-base">
+                        Proposed story change
+                    </CardTitle>
+                    <CardDescription>{details.summary}</CardDescription>
+                </CardHeader>
+                <CardContent className="flex flex-col gap-3">
+                    {details.changes.map((c, i) => (
+                        <div
+                            key={`${i}-${c.path}`}
+                            className="rounded-md border p-3 text-sm"
+                        >
+                            <p className="mb-2 font-mono text-xs text-muted-foreground">
+                                {i + 1}. {c.op} {c.from ? `${c.from} → ` : ''}
+                                {c.path}
+                            </p>
+                            <div className="grid gap-2 md:grid-cols-2">
+                                <div>
+                                    <p className="text-xs font-medium text-muted-foreground">
+                                        Before
+                                    </p>
+                                    <pre className="mt-1 max-h-64 overflow-auto rounded bg-red-50 p-2 text-xs whitespace-pre-wrap text-red-950 dark:bg-red-950/30 dark:text-red-100">
+                                        {c.before ?? '—'}
+                                    </pre>
+                                </div>
+                                <div>
+                                    <p className="text-xs font-medium text-muted-foreground">
+                                        After
+                                    </p>
+                                    <pre className="mt-1 max-h-64 overflow-auto rounded bg-emerald-50 p-2 text-xs whitespace-pre-wrap text-emerald-950 dark:bg-emerald-950/30 dark:text-emerald-100">
+                                        {c.after ?? '—'}
+                                    </pre>
+                                </div>
+                            </div>
+                        </div>
+                    ))}
+                    {details.warnings.length > 0 && (
+                        <div className="text-sm">
+                            <p className="font-medium">
+                                Story checker warnings
+                            </p>
+                            <ul className="list-disc pl-4 text-muted-foreground">
+                                {details.warnings.map((w) => (
+                                    <li key={w}>{w}</li>
+                                ))}
+                            </ul>
+                        </div>
+                    )}
+                </CardContent>
+            </Card>
+        </>
     );
 }
 
@@ -373,10 +480,13 @@ export default function ContributionShow({
     public_url,
     other_pending,
     proposal,
+    story_edit,
 }: ContributionShowProps) {
     const pending = contribution.status === 'pending';
     const isCreate = proposal !== null;
-    const targetMissing = !isCreate && current_text === null;
+    const targetMissing = story_edit
+        ? !story_edit.story_exists
+        : !isCreate && current_text === null;
     const stale = contribution.is_stale;
 
     const breadcrumbs: BreadcrumbItem[] = [
@@ -478,7 +588,7 @@ export default function ContributionShow({
                     </Alert>
                 )}
 
-                {pending && stale && !targetMissing && (
+                {pending && stale && !targetMissing && !story_edit && (
                     <Alert className="border-amber-300 bg-amber-50 text-amber-950 dark:border-amber-500/40 dark:bg-amber-950/40 dark:text-amber-100">
                         <AlertTriangle />
                         <AlertTitle>
@@ -505,8 +615,15 @@ export default function ContributionShow({
 
                 {proposal && <ProposalDetails proposal={proposal} />}
 
+                {story_edit && (
+                    <StoryEditPanel
+                        details={story_edit}
+                        stale={pending && stale}
+                    />
+                )}
+
                 {/* Diff */}
-                {!isCreate && (
+                {!isCreate && !story_edit && (
                     <Card>
                         <CardHeader>
                             <CardTitle className="text-base">
@@ -552,7 +669,10 @@ export default function ContributionShow({
                         contribution={contribution}
                         stale={stale}
                         targetMissing={targetMissing}
-                        blocked={proposal?.blocked ?? false}
+                        blocked={
+                            (proposal?.blocked ?? false) ||
+                            story_edit?.applies_now === false
+                        }
                     />
                 ) : (
                     <ReviewOutcome contribution={contribution} />

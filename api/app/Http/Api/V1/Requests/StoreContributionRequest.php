@@ -28,7 +28,7 @@ class StoreContributionRequest extends FormRequest
         $field = (string) $this->input('field');
 
         return [
-            'target_type' => ['required', 'string', Rule::enum(ContributionTargetType::class)],
+            'target_type' => ['required', 'string', Rule::enum(ContributionTargetType::class)->only(ContributionTargetType::correctable())],
             'target_id' => ['required', 'uuid'],
             'field' => ['required', 'string', Rule::in($type?->editableFields() ?? [])],
             // Empty is allowed (clearing a prose field); null arrives for "".

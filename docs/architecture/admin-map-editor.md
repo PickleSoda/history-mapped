@@ -137,6 +137,14 @@ sequenceDiagram
 - **Staging tools:** create an entity, chronicle or entry; update fields; set the location or the
   QID; create a relationship; merge duplicates; create or patch a map story. Map-story edits are
   RFC 6902 JSON Patches, checked when proposed and checked again when applied.
+- **Open step:** on a map story's page the panel is bound to the story's entity, or to its chronicle
+  when it has none. The editor also sends the open story and step with each message (`focus`, read
+  from `resources/js/lib/ai-focus.ts` at send time), and the panel shows it above the input.
+  `App\Ai\EditorFocus` checks it against the bound record (the record must own the story, and the
+  step is found by id). It then adds one line to the agent's instructions: the step number, its
+  id and JSON Pointer, and that "this step" means it. When the editor has unsaved changes, the line
+  says so: the agent reads the saved version, and the editor asks which version to keep when an
+  applied edit arrives.
 - **Provenance:** records created this way have `created_by = agent:{user id}`. Map-story edits are
   saved as revisions with source `ai`.
 - **Retention:** `ai:prune-proposals` runs daily. It removes pending and discarded parts after 7
@@ -189,7 +197,9 @@ sequenceDiagram
 - The iframe loads `${FRONTEND_URL}/app?story=<slug>&sstep=0&preview=1`. Both sides check message
   origins: the public app trusts only `VITE_ADMIN_ORIGINS`, and the admin trusts only the iframe.
 - Renaming a side, unit or feature id rewrites every reference to it.
-- The last 50 revisions are kept, and any of them can be restored.
+- The last 50 revisions are kept, and any of them can be restored. A revision's source says where it came
+  from: `admin`, `ai` (the assistant), `contribution` (an approved `story_edit` proposal from the
+  [contributor connector](mcp-connector.md#contributing-mcpcontribute)), `sync`, `import` or `restore`.
 - [Map stories](map-stories.md) covers the document format and how stories reach the database.
 
 ## Known limits

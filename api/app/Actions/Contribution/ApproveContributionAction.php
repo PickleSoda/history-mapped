@@ -16,7 +16,7 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Validation\ValidationException;
 
 /**
- * (`create` proposals are handed to ApproveProposalAction.)
+ * (`create` proposals are handed to ApproveProposalAction, `story_edit` ones to ApproveStoryEditAction.)
  *
  * Apply a pending contribution's proposed text to its target and mark it
  * approved. The target row is locked while comparing; if the field changed
@@ -34,6 +34,7 @@ class ApproveContributionAction
     public function __construct(
         private readonly SyncEntityAliasesAction $syncAliases,
         private readonly ApproveProposalAction $approveProposal,
+        private readonly ApproveStoryEditAction $approveStoryEdit,
     ) {}
 
     public function __invoke(
@@ -46,6 +47,10 @@ class ApproveContributionAction
         // A proposal for a new record is approved by creating it.
         if ($contribution->isCreate()) {
             return ($this->approveProposal)($contribution, $reviewer, $note);
+        }
+        // A map-story patch is approved by applying it.
+        if ($contribution->isStoryEdit()) {
+            return ($this->approveStoryEdit)($contribution, $reviewer, $note, $force);
         }
 
         return DB::transaction(function () use ($contribution, $reviewer, $note, $force, $keepOldNameAsAlias): Contribution {
