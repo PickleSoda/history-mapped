@@ -1,0 +1,3484 @@
+{
+ "schema": 3,
+ "slug": "first-indochina-war",
+ "kind": "war",
+ "entity": {
+  "name": "First Indochina War",
+  "wikidata": "Q748780"
+ },
+ "title": "First Indochina War, 1946-1954",
+ "date_label": "1946-1954",
+ "year": 1946,
+ "period": {
+  "start": {
+   "year": 1946,
+   "month": 11
+  },
+  "end": {
+   "year": 1955,
+   "month": 10
+  }
+ },
+ "camera": {
+  "center": [
+   105.5,
+   21.0
+  ],
+  "zoom": 5.8
+ },
+ "intro": "The First Indochina War was fought from December 1946 to August 1954 between the French Union and the Viet\n        Minh, with their respective allies, mostly in Vietnam. France sought to restore its colonial rule after\n        1945; the Viet Minh, led by Ho Chi Minh, had proclaimed an independent republic. After the French held\n        the towns in 1947, the Viet Minh sheltered in the northern mountains, then used the victory of the Chinese\n        communists in 1949 to open a supply route. Under Vo Nguyen Giap it grew into a conventional army that won on\n        Colonial Route 4 in 1950, was beaten in the Red River Delta in 1951, and finally destroyed the French\n        position at Dien Bien Phu in 1954.",
+ "outcome": "Viet Minh victory: the Geneva Accords of 1954 ended French rule and split Vietnam at the 17th parallel.",
+ "uncertainty": "Every route and its end points, and the Viet Bac, border-zone and delta areas, are reconstructed from\n        the operations described, not traced; Muong Khoua, Viengxay and the 17th parallel marker are placed\n        approximately. One account dates the Haiphong bombardment to 23 October 1946, not 23 November, and has Ho's\n        government leave Hanoi on 27 November. Viet Minh losses in Lea and Ceinture are given as 7,200 to 9,500 killed;\n        for Lea alone a Western estimate gives 7,200 killed and 1,000 captured, another count 260 killed and 168\n        wounded. The Cao Bang column left on 3 October or on 1 October. At Vinh Yen the French Union force in the battle\n        is put at 9,000, and Viet Minh losses at 5,000 to 6,000 dead and 500 captured, in a Western estimate at 6,000 to 9,000\n        killed, 8,000 wounded and 500 to 600 captured, and in Viet Minh figures at 815 killed or missing and 2,048\n        wounded. Na San is dated from 2 October 1952 or to 23 November-2 December 1952. The Dien Bien Phu garrison is\n        given as 15,000, as 20,000, or as about 10,800 on 13 March and 14,000 on 7 May; French losses there as at\n        least 2,200 dead and 1,729 missing, or 1,142 to 2,293 killed in action, 429 died of wounds and 1,606 missing.\n        Viet Minh dead or missing in the war are put at 175,000 to 300,000 by Western historians and 191,605 by the\n        Vietnamese government; an estimated 400,000 to 842,707 soldiers died in all.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Viet Minh route or area (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "French route or front (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Viet Minh base area",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "First Indochina War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Indochina_War",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "vm",
+   "name": "Viet Minh",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Democratic Republic of Vietnam",
+    "wikidata": "Q172640"
+   }
+  },
+  {
+   "id": "fr",
+   "name": "French Union",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "French Union",
+    "wikidata": "Q848478"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "vm-main",
+   "side": "vm",
+   "kind": "army",
+   "label": "Viet Minh main force (Giap)"
+  },
+  {
+   "id": "vm-dbp",
+   "side": "vm",
+   "kind": "army",
+   "label": "Viet Minh divisions at Dien Bien Phu"
+  },
+  {
+   "id": "pl",
+   "side": "vm",
+   "kind": "group",
+   "label": "Pathet Lao"
+  },
+  {
+   "id": "fr-delta",
+   "side": "fr",
+   "kind": "army",
+   "label": "French forces in the Delta"
+  },
+  {
+   "id": "fr-lea",
+   "side": "fr",
+   "kind": "army",
+   "label": "Operation Lea force"
+  },
+  {
+   "id": "fr-rc4",
+   "side": "fr",
+   "kind": "army",
+   "label": "Cao Bang column"
+  },
+  {
+   "id": "fr-relief",
+   "side": "fr",
+   "kind": "army",
+   "label": "That Khe column"
+  },
+  {
+   "id": "fr-hb",
+   "side": "fr",
+   "kind": "army",
+   "label": "Hoa Binh force"
+  },
+  {
+   "id": "fr-nasan",
+   "side": "fr",
+   "kind": "army",
+   "label": "Na San garrison"
+  },
+  {
+   "id": "fr-lor",
+   "side": "fr",
+   "kind": "army",
+   "label": "Operation Lorraine force"
+  },
+  {
+   "id": "fr-dbp",
+   "side": "fr",
+   "kind": "army",
+   "label": "Dien Bien Phu garrison"
+  },
+  {
+   "id": "gm100",
+   "side": "fr",
+   "kind": "army",
+   "label": "Groupe Mobile 100"
+  },
+  {
+   "id": "evac",
+   "side": "fr",
+   "kind": "fleet",
+   "label": "Passage to Freedom ships"
+  }
+ ],
+ "features": [
+  {
+   "id": "hanoi",
+   "kind": "city",
+   "label": "Hanoi",
+   "at": [
+    105.854,
+    21.028
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hanoi",
+    "wikidata": "Q1858"
+   }
+  },
+  {
+   "id": "haiphong",
+   "kind": "port",
+   "label": "Haiphong",
+   "at": [
+    106.679,
+    20.883
+   ],
+   "active": false,
+   "entity": {
+    "name": "Haiphong"
+   }
+  },
+  {
+   "id": "hue",
+   "kind": "city",
+   "label": "Hue",
+   "at": [
+    107.586,
+    16.464
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hue"
+   }
+  },
+  {
+   "id": "saigon",
+   "kind": "city",
+   "label": "Saigon",
+   "at": [
+    106.717,
+    10.774
+   ],
+   "active": false,
+   "entity": {
+    "name": "Saigon"
+   }
+  },
+  {
+   "id": "backan",
+   "kind": "town",
+   "label": "Bac Kan",
+   "at": [
+    105.833,
+    22.133
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bac Kan"
+   }
+  },
+  {
+   "id": "caobang",
+   "kind": "town",
+   "label": "Cao Bang",
+   "at": [
+    106.259,
+    22.666
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cao Bang"
+   }
+  },
+  {
+   "id": "dongkhe",
+   "kind": "town",
+   "label": "Dong Khe",
+   "at": [
+    106.432,
+    22.43
+   ],
+   "active": false,
+   "entity": {
+    "name": "Dong Khe"
+   }
+  },
+  {
+   "id": "thatkhe",
+   "kind": "town",
+   "label": "That Khe",
+   "at": [
+    106.476,
+    22.256
+   ],
+   "active": false,
+   "entity": {
+    "name": "That Khe"
+   }
+  },
+  {
+   "id": "langson",
+   "kind": "town",
+   "label": "Lang Son",
+   "at": [
+    106.762,
+    21.851
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lang Son"
+   }
+  },
+  {
+   "id": "laocai",
+   "kind": "town",
+   "label": "Lao Cai",
+   "at": [
+    103.966,
+    22.5
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lao Cai"
+   }
+  },
+  {
+   "id": "vinhyen",
+   "kind": "town",
+   "label": "Vinh Yen",
+   "at": [
+    105.599,
+    21.306
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vinh Yen"
+   }
+  },
+  {
+   "id": "maokhe",
+   "kind": "town",
+   "label": "Mao Khe",
+   "at": [
+    106.599,
+    21.058
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mao Khe"
+   }
+  },
+  {
+   "id": "phuly",
+   "kind": "town",
+   "label": "Phu Ly",
+   "at": [
+    105.919,
+    20.531
+   ],
+   "active": false,
+   "entity": {
+    "name": "Phu Ly"
+   }
+  },
+  {
+   "id": "phatdiem",
+   "kind": "town",
+   "label": "Phat Diem",
+   "at": [
+    106.081,
+    20.09
+   ],
+   "active": false,
+   "entity": {
+    "name": "Phat Diem"
+   }
+  },
+  {
+   "id": "hoabinh",
+   "kind": "town",
+   "label": "Hoa Binh",
+   "at": [
+    105.338,
+    20.813
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hoa Binh"
+   }
+  },
+  {
+   "id": "nghialo",
+   "kind": "town",
+   "label": "Nghia Lo",
+   "at": [
+    104.514,
+    21.596
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nghia Lo"
+   }
+  },
+  {
+   "id": "phutho",
+   "kind": "town",
+   "label": "Phu Tho",
+   "at": [
+    105.214,
+    21.403
+   ],
+   "active": false,
+   "entity": {
+    "name": "Phu Tho"
+   }
+  },
+  {
+   "id": "tuyenquang",
+   "kind": "town",
+   "label": "Tuyen Quang",
+   "at": [
+    105.218,
+    21.82
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tuyen Quang"
+   }
+  },
+  {
+   "id": "kampot",
+   "kind": "town",
+   "label": "Kampot",
+   "at": [
+    104.133,
+    10.631
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kampot"
+   }
+  },
+  {
+   "id": "ankhe",
+   "kind": "town",
+   "label": "An Khe",
+   "at": [
+    108.657,
+    13.953
+   ],
+   "active": false,
+   "entity": {
+    "name": "An Khe"
+   }
+  },
+  {
+   "id": "muongkhoua",
+   "kind": "town",
+   "label": "Muong Khoua",
+   "at": [
+    102.52,
+    21.07
+   ],
+   "active": false,
+   "conjectural": true,
+   "entity": {
+    "name": "Muong Khoua"
+   }
+  },
+  {
+   "id": "viengxay",
+   "kind": "town",
+   "label": "Viengxay",
+   "at": [
+    104.284,
+    20.389
+   ],
+   "active": false,
+   "conjectural": true,
+   "entity": {
+    "name": "Viengxay"
+   }
+  },
+  {
+   "id": "nasan",
+   "kind": "site",
+   "label": "Na San garrison, 1952",
+   "at": [
+    104.036,
+    21.215
+   ],
+   "entity": {
+    "name": "Battle of Nà Sản",
+    "wikidata": "Q2889446"
+   },
+   "active": false
+  },
+  {
+   "id": "dienbienphu",
+   "kind": "site",
+   "label": "Dien Bien Phu, 1953-54",
+   "at": [
+    103.016,
+    21.387
+   ],
+   "entity": {
+    "name": "Battle of Dien Bien Phu",
+    "wikidata": "Q604897"
+   },
+   "active": false
+  },
+  {
+   "id": "benhai",
+   "kind": "label",
+   "label": "17th parallel demarcation line",
+   "at": [
+    107.05,
+    17.0
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rt-retreat",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Government withdraws into the Viet Bac",
+   "line": [
+    [
+     105.854,
+     21.028
+    ],
+    [
+     105.9,
+     21.3
+    ],
+    [
+     105.84,
+     21.59
+    ],
+    [
+     105.7,
+     21.9
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rt-lea",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Operation Lea",
+   "line": [
+    [
+     106.762,
+     21.851
+    ],
+    [
+     106.6192,
+     22.0536
+    ],
+    [
+     106.476,
+     22.256
+    ],
+    [
+     106.432,
+     22.43
+    ],
+    [
+     106.259,
+     22.666
+    ],
+    [
+     105.96,
+     22.65
+    ],
+    [
+     105.8964,
+     22.3915
+    ],
+    [
+     105.833,
+     22.133
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rt-border",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Viet Minh to the border, 1950",
+   "line": [
+    [
+     105.7,
+     21.9
+    ],
+    [
+     105.5003,
+     22.1001
+    ],
+    [
+     105.3,
+     22.3
+    ],
+    [
+     104.9502,
+     22.3754
+    ],
+    [
+     104.6,
+     22.45
+    ],
+    [
+     104.2831,
+     22.4753
+    ],
+    [
+     103.966,
+     22.5
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rt-rc4",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Viet Minh offensive on Colonial Route 4, 1950",
+   "line": [
+    [
+     103.966,
+     22.5
+    ],
+    [
+     104.277,
+     22.5673
+    ],
+    [
+     104.5884,
+     22.6339
+    ],
+    [
+     104.9,
+     22.7
+    ],
+    [
+     105.2332,
+     22.734
+    ],
+    [
+     105.5665,
+     22.7674
+    ],
+    [
+     105.9,
+     22.8
+    ],
+    [
+     106.1664,
+     22.6152
+    ],
+    [
+     106.432,
+     22.43
+    ],
+    [
+     106.476,
+     22.256
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rt-delta",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Offensives on the Delta, 1951",
+   "line": [
+    [
+     106.432,
+     22.43
+    ],
+    [
+     106.2541,
+     22.2202
+    ],
+    [
+     106.0768,
+     22.0102
+    ],
+    [
+     105.9,
+     21.8
+    ],
+    [
+     105.7492,
+     21.5531
+    ],
+    [
+     105.599,
+     21.306
+    ],
+    [
+     105.8996,
+     21.2533
+    ],
+    [
+     106.2,
+     21.2
+    ],
+    [
+     106.3996,
+     21.1291
+    ],
+    [
+     106.599,
+     21.058
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rt-day",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Day River offensive, 1951",
+   "line": [
+    [
+     105.5,
+     20.65
+    ],
+    [
+     105.7096,
+     20.5906
+    ],
+    [
+     105.919,
+     20.531
+    ],
+    [
+     105.972,
+     20.257
+    ],
+    [
+     106.081,
+     20.09
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rt-hb",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Hoa Binh drop, 1951",
+   "line": [
+    [
+     105.854,
+     21.028
+    ],
+    [
+     105.6,
+     20.9
+    ],
+    [
+     105.338,
+     20.813
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rt-lorraine",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Operation Lorraine, 1952",
+   "line": [
+    [
+     105.854,
+     21.028
+    ],
+    [
+     105.5344,
+     21.2158
+    ],
+    [
+     105.214,
+     21.403
+    ],
+    [
+     104.95,
+     21.55
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rt-blackriver",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Viet Minh into the Black River valley",
+   "line": [
+    [
+     105.338,
+     20.813
+    ],
+    [
+     105.1192,
+     20.9566
+    ],
+    [
+     104.9,
+     21.1
+    ],
+    [
+     104.7073,
+     21.3481
+    ],
+    [
+     104.514,
+     21.596
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rt-laos",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Invasion of Laos, 1953",
+   "line": [
+    [
+     104.514,
+     21.596
+    ],
+    [
+     104.2421,
+     21.4311
+    ],
+    [
+     103.9707,
+     21.2658
+    ],
+    [
+     103.7,
+     21.1
+    ],
+    [
+     103.3998,
+     21.0253
+    ],
+    [
+     103.1,
+     20.95
+    ],
+    [
+     102.8101,
+     21.0102
+    ],
+    [
+     102.52,
+     21.07
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rt-pl",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Pathet Lao to Viengxay",
+   "line": [
+    [
+     104.514,
+     21.596
+    ],
+    [
+     104.4819,
+     21.298
+    ],
+    [
+     104.45,
+     21.0
+    ],
+    [
+     104.3668,
+     20.6945
+    ],
+    [
+     104.284,
+     20.389
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rt-dbp",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Concentration on Dien Bien Phu",
+   "line": [
+    [
+     105.599,
+     21.306
+    ],
+    [
+     105.3328,
+     21.3544
+    ],
+    [
+     105.0665,
+     21.4024
+    ],
+    [
+     104.8,
+     21.45
+    ],
+    [
+     104.4331,
+     21.4008
+    ],
+    [
+     104.0664,
+     21.3508
+    ],
+    [
+     103.7,
+     21.3
+    ],
+    [
+     103.5001,
+     21.3401
+    ],
+    [
+     103.3,
+     21.38
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rt-gm100",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Groupe Mobile 100",
+   "line": [
+    [
+     108.657,
+     13.953
+    ],
+    [
+     108.4535,
+     13.9766
+    ],
+    [
+     108.25,
+     14.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rt-passage",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Operation Passage to Freedom",
+   "line": [
+    [
+     106.85,
+     20.75
+    ],
+    [
+     107.1763,
+     20.1253
+    ],
+    [
+     107.5,
+     19.5
+    ],
+    [
+     107.8043,
+     18.6757
+    ],
+    [
+     108.1056,
+     17.8509
+    ],
+    [
+     108.4041,
+     17.0257
+    ],
+    [
+     108.7,
+     16.2
+    ],
+    [
+     108.9022,
+     15.4003
+    ],
+    [
+     109.1029,
+     14.6003
+    ],
+    [
+     109.3021,
+     13.8002
+    ],
+    [
+     109.5,
+     13.0
+    ],
+    [
+     109.4329,
+     12.1667
+    ],
+    [
+     109.3663,
+     11.3333
+    ],
+    [
+     109.3,
+     10.5
+    ],
+    [
+     108.6994,
+     10.3344
+    ],
+    [
+     108.0994,
+     10.1678
+    ],
+    [
+     107.5,
+     10.0
+    ],
+    [
+     107.05,
+     10.33
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "viet-bac",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Viet Bac base area",
+   "area": [
+    [
+     106.0536,
+     22.2269
+    ],
+    [
+     106.0643,
+     21.5063
+    ],
+    [
+     105.9765,
+     21.4045
+    ],
+    [
+     105.7957,
+     21.369
+    ],
+    [
+     105.129,
+     21.6109
+    ],
+    [
+     104.9926,
+     21.738
+    ],
+    [
+     104.9829,
+     21.8741
+    ],
+    [
+     105.0257,
+     21.9568
+    ],
+    [
+     105.5827,
+     22.597
+    ],
+    [
+     105.7274,
+     22.6234
+    ],
+    [
+     105.862,
+     22.5677
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "vm"
+  },
+  {
+   "id": "border-zone",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Border zone taken, 1950",
+   "area": [
+    [
+     103.9905,
+     22.367
+    ],
+    [
+     103.8824,
+     22.3894
+    ],
+    [
+     103.8303,
+     22.4504
+    ],
+    [
+     103.8316,
+     22.5528
+    ],
+    [
+     103.8855,
+     22.6125
+    ],
+    [
+     104.8652,
+     22.981
+    ],
+    [
+     105.8201,
+     23.1836
+    ],
+    [
+     105.9131,
+     23.1359
+    ],
+    [
+     106.0893,
+     22.8414
+    ],
+    [
+     106.0814,
+     22.7406
+    ],
+    [
+     106.0251,
+     22.6843
+    ],
+    [
+     105.9727,
+     22.6667
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "vm"
+  },
+  {
+   "id": "delta-line",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "De Lattre Line delta",
+   "area": [
+    [
+     106.7967,
+     20.8049
+    ],
+    [
+     106.1575,
+     19.9758
+    ],
+    [
+     106.0766,
+     19.9552
+    ],
+    [
+     105.9971,
+     19.9805
+    ],
+    [
+     105.9463,
+     20.0432
+    ],
+    [
+     105.4634,
+     21.2589
+    ],
+    [
+     105.4678,
+     21.3631
+    ],
+    [
+     105.5508,
+     21.4332
+    ],
+    [
+     105.6358,
+     21.4365
+    ],
+    [
+     106.6611,
+     21.1798
+    ],
+    [
+     106.7196,
+     21.1324
+    ],
+    [
+     106.8119,
+     20.9359
+    ],
+    [
+     106.8234,
+     20.8823
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "fr"
+  }
+ ],
+ "steps": [
+  {
+   "id": "haiphong-1946",
+   "title": "Haiphong and Hanoi, late 1946",
+   "time": "November-December 1946",
+   "narrative": "After the Japanese surrender in 1945, France set out to restore its rule in Indochina while Ho Chi Minh's government held Hanoi. Talks produced the March 1946 accord and a September modus vivendi, but neither settled the status of Cochinchina. In November a dispute over customs at Haiphong turned into fighting, and on 23 November the French fleet bombarded the Vietnamese quarters of the port. On 19 December hostilities broke out in Hanoi, and Ho Chi Minh and his government left the capital for remote forested uplands.",
+   "positions": {
+    "fr-delta": {
+     "at": [
+      106.679,
+      20.883
+     ]
+    },
+    "vm-main": {
+     "at": [
+      105.854,
+      21.028
+     ]
+    }
+   },
+   "date": {
+    "year": 1946,
+    "month": 11,
+    "end": {
+     "year": 1946,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     106.2,
+     21.0
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "Viet Minh government",
+     "show": true
+    },
+    {
+     "name": "French Fourth Republic",
+     "wikidata": "Q69829",
+     "role": "colonial power",
+     "show": true
+    },
+    {
+     "name": "Ho Chi Minh",
+     "wikidata": "Q36014",
+     "role": "president of the DRV"
+    },
+    {
+     "name": "Viet Minh",
+     "wikidata": "Q190949",
+     "role": "national front"
+    }
+   ],
+   "features": {
+    "hanoi": {
+     "active": true
+    },
+    "haiphong": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "viet-bac",
+   "title": "Into the Viet Bac, 1947",
+   "time": "1947",
+   "narrative": "By January 1947 most provincial capitals were in French hands, and Hue fell in February after a six-week siege. Ho Chi Minh and Vo Nguyen Giap withdrew with their command into the Viet Bac, the mountain forests of the north, and by March France held the main population centres. The French did not pursue before the seasonal rains began in May, so large operations waited until the rains ended.",
+   "positions": {
+    "fr-delta": {
+     "at": [
+      105.854,
+      21.028
+     ]
+    },
+    "vm-main": {
+     "at": [
+      105.7,
+      21.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-delta",
+     "type": "advance",
+     "path": [
+      [
+       106.679,
+       20.883
+      ],
+      [
+       106.3,
+       20.95
+      ],
+      [
+       105.854,
+       21.028
+      ]
+     ]
+    },
+    {
+     "unit": "vm-main",
+     "type": "retreat",
+     "path": [
+      [
+       105.854,
+       21.028
+      ],
+      [
+       105.9,
+       21.3
+      ],
+      [
+       105.84,
+       21.59
+      ],
+      [
+       105.7,
+       21.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1947,
+    "month": 1,
+    "end": {
+     "year": 1947,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     106.0,
+     21.6
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "Viet Minh government",
+     "show": true
+    },
+    {
+     "name": "French Union",
+     "wikidata": "Q848478",
+     "role": "French Union",
+     "show": true
+    },
+    {
+     "name": "Võ Nguyên Giáp",
+     "wikidata": "Q179910",
+     "role": "Viet Minh commander"
+    }
+   ],
+   "features": {
+    "hue": {
+     "active": true,
+     "state": "captured",
+     "by": "fr"
+    },
+    "rt-retreat": {
+     "active": true,
+     "line": [
+      [
+       105.854,
+       21.028
+      ],
+      [
+       105.9,
+       21.3
+      ],
+      [
+       105.84,
+       21.59
+      ],
+      [
+       105.7,
+       21.9
+      ]
+     ]
+    },
+    "viet-bac": {
+     "active": true,
+     "area": [
+      [
+       106.0536,
+       22.2269
+      ],
+      [
+       106.0643,
+       21.5063
+      ],
+      [
+       105.9765,
+       21.4045
+      ],
+      [
+       105.7957,
+       21.369
+      ],
+      [
+       105.129,
+       21.6109
+      ],
+      [
+       104.9926,
+       21.738
+      ],
+      [
+       104.9829,
+       21.8741
+      ],
+      [
+       105.0257,
+       21.9568
+      ],
+      [
+       105.5827,
+       22.597
+      ],
+      [
+       105.7274,
+       22.6234
+      ],
+      [
+       105.862,
+       22.5677
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "operation-lea",
+   "title": "Operations Lea and Ceinture",
+   "time": "October-November 1947",
+   "narrative": "In October the French launched Operation Lea to destroy the main Viet Minh units and capture the leadership at its base around Bac Kan, and followed it in November with Operation Ceinture. The Viet Minh lost supplies and suffered heavy losses. Yet neither operation caught Ho Chi Minh or his senior colleagues, and the main battle units survived. Lea was soon called off and the French withdrew to the lowlands.",
+   "positions": {
+    "fr-lea": {
+     "at": [
+      105.833,
+      22.133
+     ]
+    },
+    "vm-main": {
+     "at": [
+      105.4,
+      22.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-lea",
+     "type": "attack",
+     "path": [
+      [
+       106.762,
+       21.851
+      ],
+      [
+       106.476,
+       22.256
+      ],
+      [
+       106.432,
+       22.43
+      ],
+      [
+       106.259,
+       22.666
+      ],
+      [
+       105.96,
+       22.65
+      ],
+      [
+       105.833,
+       22.133
+      ]
+     ]
+    },
+    {
+     "unit": "vm-main",
+     "type": "retreat",
+     "path": [
+      [
+       105.7,
+       21.9
+      ],
+      [
+       105.6,
+       22.0
+      ],
+      [
+       105.4,
+       22.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1947,
+    "month": 10,
+    "end": {
+     "year": 1947,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     106.1,
+     22.1
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "French Union",
+     "wikidata": "Q848478",
+     "role": "French Union",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "Viet Minh government",
+     "show": true
+    },
+    {
+     "name": "Operation Léa",
+     "wikidata": "Q3354762",
+     "role": "French offensive on Bac Kan"
+    }
+   ],
+   "features": {
+    "backan": {
+     "active": true,
+     "state": "contested"
+    },
+    "rt-lea": {
+     "active": true,
+     "line": [
+      [
+       106.762,
+       21.851
+      ],
+      [
+       106.6192,
+       22.0536
+      ],
+      [
+       106.476,
+       22.256
+      ],
+      [
+       106.432,
+       22.43
+      ],
+      [
+       106.259,
+       22.666
+      ],
+      [
+       105.96,
+       22.65
+      ],
+      [
+       105.8964,
+       22.3915
+      ],
+      [
+       105.833,
+       22.133
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "bao-dai-state",
+   "title": "A Vietnamese state under Bao Dai",
+   "time": "1948-1949",
+   "narrative": "Without a military decision, France looked for a political answer. In 1948 it backed a government led by the former emperor Bao Dai, with limited autonomy within the French Union, and in 1949 this became the State of Vietnam. It did not at first include the colony of Cochinchina, and many non-communist nationalists rejected it. Through 1948 and 1949 the Viet Minh ambushed convoys and sabotaged roads while the French, short of manpower, mounted no major operations.",
+   "positions": {
+    "fr-lea": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      106.717,
+      10.774
+     ],
+     "text": "Cochinchina, the French colony",
+     "kind": "label"
+    },
+    {
+     "at": [
+      107.586,
+      16.464
+     ],
+     "text": "Hue, French-held from 1947",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1948,
+    "month": 1,
+    "end": {
+     "year": 1949,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     106.5,
+     17.5
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "French Union",
+     "wikidata": "Q848478",
+     "role": "French Union",
+     "show": true
+    },
+    {
+     "name": "State of Vietnam",
+     "wikidata": "Q1193879",
+     "role": "Bao Dai's state",
+     "show": true
+    },
+    {
+     "name": "Bảo Đại",
+     "wikidata": "Q223771",
+     "role": "head of state"
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "Viet Minh government",
+     "show": true
+    }
+   ],
+   "features": {
+    "viet-bac": {
+     "active": false
+    },
+    "saigon": {
+     "active": true
+    },
+    "backan": {
+     "active": true,
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "border-1950",
+   "title": "Reaching the Chinese border",
+   "time": "February-April 1950",
+   "narrative": "The communist victory in China in October 1949 gave the Viet Minh a friendly neighbour, with advisers, weapons and training camps. In January 1950 Beijing and Moscow recognised Ho's government. In February Giap's Operation Le Hong Phong I took Lao Cai, and by April most of the north-eastern border was in Viet Minh hands apart from a chain of posts along Colonial Route 4: Cao Bang, Dong Khe, That Khe and Lang Son. In 1950 and 1951 Giap shaped his local forces into five infantry divisions.",
+   "positions": {
+    "vm-main": {
+     "at": [
+      103.966,
+      22.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vm-main",
+     "type": "march",
+     "path": [
+      [
+       105.4,
+       22.1
+      ],
+      [
+       105.3,
+       22.3
+      ],
+      [
+       104.6,
+       22.45
+      ],
+      [
+       103.966,
+       22.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1950,
+    "month": 2,
+    "end": {
+     "year": 1950,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     105.2,
+     22.0
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "Viet Minh government",
+     "show": true
+    },
+    {
+     "name": "People's Army of Vietnam",
+     "wikidata": "Q3936506",
+     "role": "Giap's field army"
+    },
+    {
+     "name": "Võ Nguyên Giáp",
+     "wikidata": "Q179910",
+     "role": "commander"
+    }
+   ],
+   "features": {
+    "laocai": {
+     "active": true,
+     "state": "captured",
+     "by": "vm"
+    },
+    "caobang": {
+     "active": true,
+     "state": "held"
+    },
+    "dongkhe": {
+     "active": true,
+     "state": "held"
+    },
+    "thatkhe": {
+     "active": true,
+     "state": "held"
+    },
+    "langson": {
+     "active": true,
+     "state": "held"
+    },
+    "rt-border": {
+     "active": true,
+     "line": [
+      [
+       105.7,
+       21.9
+      ],
+      [
+       105.5003,
+       22.1001
+      ],
+      [
+       105.3,
+       22.3
+      ],
+      [
+       104.9502,
+       22.3754
+      ],
+      [
+       104.6,
+       22.45
+      ],
+      [
+       104.2831,
+       22.4753
+      ],
+      [
+       103.966,
+       22.5
+      ]
+     ]
+    },
+    "border-zone": {
+     "active": true,
+     "area": [
+      [
+       103.9905,
+       22.367
+      ],
+      [
+       103.8824,
+       22.3894
+      ],
+      [
+       103.8303,
+       22.4504
+      ],
+      [
+       103.8316,
+       22.5528
+      ],
+      [
+       103.8855,
+       22.6125
+      ],
+      [
+       104.8652,
+       22.981
+      ],
+      [
+       105.8201,
+       23.1836
+      ],
+      [
+       105.9131,
+       23.1359
+      ],
+      [
+       106.0893,
+       22.8414
+      ],
+      [
+       106.0814,
+       22.7406
+      ],
+      [
+       106.0251,
+       22.6843
+      ],
+      [
+       105.9727,
+       22.6667
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "allies-1950",
+   "title": "Allies in Laos and Cambodia",
+   "time": "April-August 1950",
+   "narrative": "The Viet Minh helped its partners in the other two states. In April 1950 a Khmer resistance congress at Kampot founded the United Issarak Front, with Son Ngoc Minh at its head, and he later declared Cambodian independence. In August Prince Souphanouvong convened the first Pathet Lao congress at the Viet Minh headquarters in Tuyen Quang, where he was elected president. Supported by the Viet Minh, the Pathet Lao became the vehicle for the communist challenge to French rule.",
+   "positions": {
+    "pl": {
+     "at": [
+      105.218,
+      21.82
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      104.133,
+      10.631
+     ],
+     "text": "United Issarak Front founded, April 1950",
+     "kind": "event"
+    },
+    {
+     "at": [
+      105.218,
+      21.82
+     ],
+     "text": "Pathet Lao congress, August 1950",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1950,
+    "month": 4,
+    "end": {
+     "year": 1950,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     105.0,
+     16.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "Viet Minh government",
+     "show": true
+    },
+    {
+     "name": "Pathet Lao",
+     "wikidata": "Q858887",
+     "role": "Lao allies"
+    },
+    {
+     "name": "Souphanouvong",
+     "wikidata": "Q320103",
+     "role": "Pathet Lao president"
+    },
+    {
+     "name": "Son Ngoc Minh",
+     "wikidata": "Q2034851",
+     "role": "Issarak leader"
+    },
+    {
+     "name": "Kingdom of Laos",
+     "wikidata": "Q870055",
+     "role": "royal Laos"
+    },
+    {
+     "name": "French Union",
+     "wikidata": "Q848478",
+     "role": "French Union",
+     "show": true
+    }
+   ],
+   "features": {
+    "kampot": {
+     "active": true
+    },
+    "tuyenquang": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "rc4",
+   "title": "Cao Bang and Colonial Route 4",
+   "time": "September-October 1950",
+   "narrative": "On 16 September Hoang Van Thai's forces opened Operation Le Hong Phong II and took Dong Khe two days later. The French chose to evacuate the isolated Cao Bang, whose column, carrying its artillery, marched south at the start of October while a second force moved north from That Khe to retake Dong Khe. Both were encircled and defeated near it, and the operation cost the French about 6,000 soldiers. On 17 October they abandoned Lang Son and left much of their stores behind. The Viet Minh now held most of northern Tonkin.",
+   "positions": {
+    "fr-delta": {
+     "state": "hidden"
+    },
+    "vm-main": {
+     "at": [
+      106.432,
+      22.43
+     ]
+    },
+    "fr-rc4": {
+     "at": [
+      106.38,
+      22.46
+     ]
+    },
+    "fr-relief": {
+     "at": [
+      106.39,
+      22.41
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vm-main",
+     "type": "attack",
+     "path": [
+      [
+       103.966,
+       22.5
+      ],
+      [
+       104.9,
+       22.7
+      ],
+      [
+       105.9,
+       22.8
+      ],
+      [
+       106.432,
+       22.43
+      ]
+     ]
+    },
+    {
+     "unit": "fr-rc4",
+     "type": "retreat",
+     "path": [
+      [
+       106.259,
+       22.666
+      ],
+      [
+       106.35,
+       22.52
+      ],
+      [
+       106.38,
+       22.46
+      ]
+     ]
+    },
+    {
+     "unit": "fr-relief",
+     "type": "advance",
+     "path": [
+      [
+       106.476,
+       22.256
+      ],
+      [
+       106.44,
+       22.36
+      ],
+      [
+       106.39,
+       22.41
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      106.762,
+      21.851
+     ],
+     "text": "Lang Son given up, 17 October",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1950,
+    "month": 9,
+    "end": {
+     "year": 1950,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     106.3,
+     22.2
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Route Coloniale 4",
+     "wikidata": "Q2748355",
+     "role": "the Cao Bang road"
+    },
+    {
+     "name": "Hoàng Văn Thái",
+     "wikidata": "Q700897",
+     "role": "Viet Minh commander"
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "Viet Minh government",
+     "show": true
+    },
+    {
+     "name": "French Union",
+     "wikidata": "Q848478",
+     "role": "French Union",
+     "show": true
+    }
+   ],
+   "features": {
+    "border-zone": {
+     "active": false
+    },
+    "dongkhe": {
+     "active": true,
+     "state": "captured",
+     "by": "vm"
+    },
+    "langson": {
+     "active": true,
+     "state": "captured",
+     "by": "vm"
+    },
+    "caobang": {
+     "active": true,
+     "state": "captured",
+     "by": "vm"
+    },
+    "rt-rc4": {
+     "active": true,
+     "line": [
+      [
+       103.966,
+       22.5
+      ],
+      [
+       104.277,
+       22.5673
+      ],
+      [
+       104.5884,
+       22.6339
+      ],
+      [
+       104.9,
+       22.7
+      ],
+      [
+       105.2332,
+       22.734
+      ],
+      [
+       105.5665,
+       22.7674
+      ],
+      [
+       105.9,
+       22.8
+      ],
+      [
+       106.1664,
+       22.6152
+      ],
+      [
+       106.432,
+       22.43
+      ],
+      [
+       106.476,
+       22.256
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "vinh-yen",
+   "title": "Vinh Yen, January 1951",
+   "time": "January 1951",
+   "narrative": "Jean de Lattre de Tassigny took command in December 1950 and began the De Lattre Line of fortifications around the Red River Delta. Giap decided on a general counter-offensive, and on 13 January 1951 sent the 308th and 312th Divisions, more than 20,000 men, against Vinh Yen, held by 6,000 French troops. The attack made early gains, but French air power, with reinforcements flown in and the largest aerial bombardment of the war, forced a Viet Minh withdrawal by noon on 17 January. Viet Minh losses were heavy, though Western and Viet Minh counts of them differ widely.",
+   "positions": {
+    "fr-rc4": {
+     "state": "hidden"
+    },
+    "fr-relief": {
+     "state": "hidden"
+    },
+    "vm-main": {
+     "at": [
+      105.599,
+      21.306
+     ]
+    },
+    "fr-delta": {
+     "at": [
+      105.75,
+      21.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vm-main",
+     "type": "attack",
+     "path": [
+      [
+       106.432,
+       22.43
+      ],
+      [
+       105.9,
+       21.8
+      ],
+      [
+       105.599,
+       21.306
+      ]
+     ]
+    },
+    {
+     "unit": "fr-delta",
+     "type": "advance",
+     "path": [
+      [
+       105.854,
+       21.028
+      ],
+      [
+       105.75,
+       21.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1951,
+    "month": 1,
+    "end": {
+     "year": 1951,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     105.7,
+     21.3
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Vĩnh Yên",
+     "wikidata": "Q4872690",
+     "role": "first set-piece battle"
+    },
+    {
+     "name": "Jean de Lattre de Tassigny",
+     "wikidata": "Q81114",
+     "role": "French commander"
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "Viet Minh government",
+     "show": true
+    },
+    {
+     "name": "French Union",
+     "wikidata": "Q848478",
+     "role": "French Union",
+     "show": true
+    }
+   ],
+   "features": {
+    "vinhyen": {
+     "active": true,
+     "state": "contested"
+    },
+    "rt-delta": {
+     "active": true,
+     "line": [
+      [
+       106.432,
+       22.43
+      ],
+      [
+       106.2541,
+       22.2202
+      ],
+      [
+       106.0768,
+       22.0102
+      ],
+      [
+       105.9,
+       21.8
+      ],
+      [
+       105.7492,
+       21.5531
+      ],
+      [
+       105.599,
+       21.306
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "delta-1951",
+   "title": "Mao Khe and the Day River",
+   "time": "March-June 1951",
+   "narrative": "Giap tried again on 23 March, sending the 316th Division, 11,000 men, at Mao Khe, to cut the French off from the port of Haiphong. Paratroopers and naval gunfire helped the French hold, and between 1,500 and 3,000 Viet Minh were killed. On 29 May he struck at three points on the southern delta, at Phu Ly, Ninh Binh and Phat Diem, and lost heavily. De Lattre then counter-attacked and by 18 June had cleared the Viet Minh pockets in the delta, costing the Viet Minh over 10,000 killed.",
+   "positions": {
+    "vm-main": {
+     "at": [
+      105.972,
+      20.257
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vm-main",
+     "type": "attack",
+     "path": [
+      [
+       105.599,
+       21.306
+      ],
+      [
+       105.35,
+       21.1
+      ],
+      [
+       105.5,
+       20.65
+      ],
+      [
+       105.919,
+       20.531
+      ],
+      [
+       105.972,
+       20.257
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1951,
+    "month": 3,
+    "end": {
+     "year": 1951,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     106.1,
+     20.8
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "French Union",
+     "wikidata": "Q848478",
+     "role": "French Union",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "Viet Minh government",
+     "show": true
+    },
+    {
+     "name": "Jean de Lattre de Tassigny",
+     "wikidata": "Q81114",
+     "role": "French commander"
+    }
+   ],
+   "features": {
+    "vinhyen": {
+     "active": true,
+     "state": "held"
+    },
+    "maokhe": {
+     "active": true,
+     "state": "contested"
+    },
+    "phuly": {
+     "active": true,
+     "state": "contested"
+    },
+    "phatdiem": {
+     "active": true,
+     "state": "contested"
+    },
+    "delta-line": {
+     "active": true,
+     "area": [
+      [
+       106.7967,
+       20.8049
+      ],
+      [
+       106.1575,
+       19.9758
+      ],
+      [
+       106.0766,
+       19.9552
+      ],
+      [
+       105.9971,
+       19.9805
+      ],
+      [
+       105.9463,
+       20.0432
+      ],
+      [
+       105.4634,
+       21.2589
+      ],
+      [
+       105.4678,
+       21.3631
+      ],
+      [
+       105.5508,
+       21.4332
+      ],
+      [
+       105.6358,
+       21.4365
+      ],
+      [
+       106.6611,
+       21.1798
+      ],
+      [
+       106.7196,
+       21.1324
+      ],
+      [
+       106.8119,
+       20.9359
+      ],
+      [
+       106.8234,
+       20.8823
+      ]
+     ]
+    },
+    "rt-delta": {
+     "line": [
+      [
+       106.432,
+       22.43
+      ],
+      [
+       106.2541,
+       22.2202
+      ],
+      [
+       106.0768,
+       22.0102
+      ],
+      [
+       105.9,
+       21.8
+      ],
+      [
+       105.7492,
+       21.5531
+      ],
+      [
+       105.599,
+       21.306
+      ],
+      [
+       105.8996,
+       21.2533
+      ],
+      [
+       106.2,
+       21.2
+      ],
+      [
+       106.3996,
+       21.1291
+      ],
+      [
+       106.599,
+       21.058
+      ]
+     ]
+    },
+    "rt-day": {
+     "active": true,
+     "line": [
+      [
+       105.5,
+       20.65
+      ],
+      [
+       105.7096,
+       20.5906
+      ],
+      [
+       105.919,
+       20.531
+      ],
+      [
+       105.972,
+       20.257
+      ],
+      [
+       106.081,
+       20.09
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "hoa-binh",
+   "title": "Hoa Binh salient",
+   "time": "November 1951-February 1952",
+   "narrative": "After the Viet Minh defeats on the Hanoi perimeter, De Lattre decided to seize Hoa Binh, which he took by parachute drop on 14 November 1951, to cut supplies flowing from Tonkin to the centre and south and to keep the loyalty of the Muong troops. The battle grew costly. After De Lattre, mortally ill, returned to Paris, Raoul Salan withdrew from the salient. Historian Spencer Tucker puts French losses at 894 killed and missing, while Phillip Davidson gives nearly 5,000 French.",
+   "positions": {
+    "pl": {
+     "state": "hidden"
+    },
+    "fr-hb": {
+     "at": [
+      105.338,
+      20.813
+     ]
+    },
+    "vm-main": {
+     "at": [
+      105.0,
+      20.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-hb",
+     "type": "landing",
+     "path": [
+      [
+       105.854,
+       21.028
+      ],
+      [
+       105.6,
+       20.9
+      ],
+      [
+       105.338,
+       20.813
+      ]
+     ]
+    },
+    {
+     "unit": "vm-main",
+     "type": "march",
+     "path": [
+      [
+       105.972,
+       20.257
+      ],
+      [
+       105.0,
+       20.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1951,
+    "month": 11,
+    "end": {
+     "year": 1952,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     105.5,
+     20.9
+    ],
+    "zoom": 8.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Hòa Bình",
+     "wikidata": "Q4871237",
+     "role": "Hoa Binh operation"
+    },
+    {
+     "name": "Raoul Salan",
+     "wikidata": "Q241944",
+     "role": "French commander from 1952"
+    },
+    {
+     "name": "French Union",
+     "wikidata": "Q848478",
+     "role": "French Union",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "Viet Minh government",
+     "show": true
+    }
+   ],
+   "features": {
+    "rt-hb": {
+     "active": true,
+     "line": [
+      [
+       105.854,
+       21.028
+      ],
+      [
+       105.6,
+       20.9
+      ],
+      [
+       105.338,
+       20.813
+      ]
+     ]
+    },
+    "hoabinh": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "black-river",
+   "title": "The Black River valley",
+   "time": "October-December 1952",
+   "narrative": "In October 1952 Giap attacked the French garrisons along Nghia Lo, north-west of Hanoi, and overran much of the Black River valley, except the airfield at Na San, where a strong French garrison dug in as a hedgehog meant to draw the Viet Minh into open battle. Salan answered with Operation Lorraine: on 29 October 30,000 French Union soldiers left the De Lattre Line, took Phu Tho on 5 November, and then took Phu Doan by parachute drop. He cancelled it on 14 November, and the Viet Minh ambushed the withdrawing column at Chan Muong.",
+   "positions": {
+    "fr-hb": {
+     "state": "hidden"
+    },
+    "vm-main": {
+     "at": [
+      104.514,
+      21.596
+     ]
+    },
+    "fr-nasan": {
+     "at": [
+      104.036,
+      21.215
+     ]
+    },
+    "fr-lor": {
+     "at": [
+      104.95,
+      21.55
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vm-main",
+     "type": "attack",
+     "path": [
+      [
+       105.0,
+       20.6
+      ],
+      [
+       104.9,
+       21.1
+      ],
+      [
+       104.514,
+       21.596
+      ]
+     ]
+    },
+    {
+     "unit": "fr-lor",
+     "type": "attack",
+     "path": [
+      [
+       105.854,
+       21.028
+      ],
+      [
+       105.214,
+       21.403
+      ],
+      [
+       104.95,
+       21.55
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1952,
+    "month": 10,
+    "end": {
+     "year": 1952,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     104.9,
+     21.4
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Battle of Nà Sản",
+     "wikidata": "Q2889446",
+     "role": "hedgehog garrison"
+    },
+    {
+     "name": "Raoul Salan",
+     "wikidata": "Q241944",
+     "role": "French commander"
+    },
+    {
+     "name": "French Union",
+     "wikidata": "Q848478",
+     "role": "French Union",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "Viet Minh government",
+     "show": true
+    }
+   ],
+   "features": {
+    "nghialo": {
+     "active": true,
+     "state": "captured",
+     "by": "vm"
+    },
+    "phutho": {
+     "active": true,
+     "state": "captured",
+     "by": "fr"
+    },
+    "nasan": {
+     "active": true,
+     "state": "held"
+    },
+    "rt-lorraine": {
+     "active": true,
+     "line": [
+      [
+       105.854,
+       21.028
+      ],
+      [
+       105.5344,
+       21.2158
+      ],
+      [
+       105.214,
+       21.403
+      ],
+      [
+       104.95,
+       21.55
+      ]
+     ]
+    },
+    "rt-blackriver": {
+     "active": true,
+     "line": [
+      [
+       105.338,
+       20.813
+      ],
+      [
+       105.1192,
+       20.9566
+      ],
+      [
+       104.9,
+       21.1
+      ],
+      [
+       104.7073,
+       21.3481
+      ],
+      [
+       104.514,
+       21.596
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "laos-1953",
+   "title": "Invasion of Laos",
+   "time": "April 1953",
+   "narrative": "On 9 April 1953, having failed in direct assaults on French positions, Giap changed strategy and invaded Laos, surrounding and defeating several outposts such as Muong Khoua. Pathet Lao fighters accompanied the Viet Minh force, and set up a government at Viengxay in Houaphanh province. In May General Henri Navarre replaced Salan as French commander.",
+   "positions": {
+    "fr-nasan": {
+     "state": "hidden"
+    },
+    "fr-lor": {
+     "state": "hidden"
+    },
+    "vm-main": {
+     "at": [
+      102.52,
+      21.07
+     ]
+    },
+    "pl": {
+     "at": [
+      104.284,
+      20.389
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vm-main",
+     "type": "attack",
+     "path": [
+      [
+       104.514,
+       21.596
+      ],
+      [
+       103.7,
+       21.1
+      ],
+      [
+       103.1,
+       20.95
+      ],
+      [
+       102.52,
+       21.07
+      ]
+     ]
+    },
+    {
+     "unit": "pl",
+     "type": "march",
+     "path": [
+      [
+       104.514,
+       21.596
+      ],
+      [
+       104.45,
+       21.0
+      ],
+      [
+       104.284,
+       20.389
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1953,
+    "month": 4,
+    "end": {
+     "year": 1953,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     103.8,
+     20.6
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Laos",
+     "wikidata": "Q870055",
+     "role": "Kingdom of Laos",
+     "show": true
+    },
+    {
+     "name": "Pathet Lao",
+     "wikidata": "Q858887",
+     "role": "Lao communists"
+    },
+    {
+     "name": "Henri Navarre",
+     "wikidata": "Q1354290",
+     "role": "French commander from May"
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "Viet Minh government",
+     "show": true
+    },
+    {
+     "name": "French Union",
+     "wikidata": "Q848478",
+     "role": "French Union",
+     "show": true
+    }
+   ],
+   "features": {
+    "rt-laos": {
+     "active": true,
+     "line": [
+      [
+       104.514,
+       21.596
+      ],
+      [
+       104.2421,
+       21.4311
+      ],
+      [
+       103.9707,
+       21.2658
+      ],
+      [
+       103.7,
+       21.1
+      ],
+      [
+       103.3998,
+       21.0253
+      ],
+      [
+       103.1,
+       20.95
+      ],
+      [
+       102.8101,
+       21.0102
+      ],
+      [
+       102.52,
+       21.07
+      ]
+     ]
+    },
+    "rt-pl": {
+     "active": true,
+     "line": [
+      [
+       104.514,
+       21.596
+      ],
+      [
+       104.4819,
+       21.298
+      ],
+      [
+       104.45,
+       21.0
+      ],
+      [
+       104.3668,
+       20.6945
+      ],
+      [
+       104.284,
+       20.389
+      ]
+     ]
+    },
+    "muongkhoua": {
+     "active": true,
+     "state": "captured",
+     "by": "vm"
+    },
+    "viengxay": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "castor",
+   "title": "Navarre and Operation Castor",
+   "time": "November 1953-March 1954",
+   "narrative": "Navarre told the government that victory could not be won and the best hope was stalemate. His plan was to hold key towns and roads. He fortified Dien Bien Phu, in a mountain-ringed valley on the route from Hanoi to Vientiane, to block the Viet Minh's connections with Laos. On 20 November 1953 Operation Castor dropped 1,800 paratroopers into the valley. Giap saw the weakness of the position and moved most of his forces from the De Lattre Line, and by March more than 40,000 Viet Minh troops encircled the French garrison.",
+   "positions": {
+    "vm-main": {
+     "state": "hidden"
+    },
+    "fr-dbp": {
+     "at": [
+      103.016,
+      21.387
+     ]
+    },
+    "vm-dbp": {
+     "at": [
+      103.3,
+      21.38
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vm-dbp",
+     "type": "march",
+     "path": [
+      [
+       105.599,
+       21.306
+      ],
+      [
+       104.8,
+       21.45
+      ],
+      [
+       103.7,
+       21.3
+      ],
+      [
+       103.3,
+       21.38
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1953,
+    "month": 11,
+    "end": {
+     "year": 1954,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     103.8,
+     21.3
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "Henri Navarre",
+     "wikidata": "Q1354290",
+     "role": "French commander"
+    },
+    {
+     "name": "Battle of Dien Bien Phu",
+     "wikidata": "Q604897",
+     "role": "the valley fortress"
+    },
+    {
+     "name": "Kingdom of Laos",
+     "wikidata": "Q870055",
+     "role": "the Lao front",
+     "show": true
+    },
+    {
+     "name": "French Union",
+     "wikidata": "Q848478",
+     "role": "French Union",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "Viet Minh government",
+     "show": true
+    }
+   ],
+   "features": {
+    "dienbienphu": {
+     "active": true,
+     "state": "held"
+    },
+    "rt-dbp": {
+     "active": true,
+     "line": [
+      [
+       105.599,
+       21.306
+      ],
+      [
+       105.3328,
+       21.3544
+      ],
+      [
+       105.0665,
+       21.4024
+      ],
+      [
+       104.8,
+       21.45
+      ],
+      [
+       104.4331,
+       21.4008
+      ],
+      [
+       104.0664,
+       21.3508
+      ],
+      [
+       103.7,
+       21.3
+      ],
+      [
+       103.5001,
+       21.3401
+      ],
+      [
+       103.3,
+       21.38
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "dien-bien-phu",
+   "title": "Dien Bien Phu",
+   "time": "13 March-8 May 1954",
+   "narrative": "The battle began on 13 March when the Viet Minh attacked to isolate the strongpoints, and their artillery damaged both airfields. Supply by air failed, made worse by the monsoon. By late April the French held three strongpoints; the last French offensive on 4 May was ineffective. On 6 May the Viet Minh began their final attack, and a huge frontal assault eventually overran the French; Cogny ordered de Castries to cease fire at 5:30 pm. Most fighting ended on 7 May; Isabelle fought on until 1:00 am on 8 May. The Viet Minh took 11,721 prisoners, a third of all they captured in the war.",
+   "positions": {
+    "vm-dbp": {
+     "at": [
+      103.1,
+      21.4
+     ]
+    },
+    "fr-dbp": {
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "vm-dbp",
+     "type": "attack",
+     "path": [
+      [
+       103.3,
+       21.38
+      ],
+      [
+       103.1,
+       21.4
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1954,
+    "month": 3,
+    "end": {
+     "year": 1954,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     103.2,
+     21.4
+    ],
+    "zoom": 9.5
+   },
+   "entities": [
+    {
+     "name": "Battle of Dien Bien Phu",
+     "wikidata": "Q604897",
+     "role": "decisive battle"
+    },
+    {
+     "name": "Võ Nguyên Giáp",
+     "wikidata": "Q179910",
+     "role": "Viet Minh commander"
+    },
+    {
+     "name": "French Union",
+     "wikidata": "Q848478",
+     "role": "French Union",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "Viet Minh government",
+     "show": true
+    }
+   ],
+   "features": {
+    "delta-line": {
+     "active": false
+    },
+    "dienbienphu": {
+     "active": true,
+     "state": "captured",
+     "by": "vm"
+    }
+   }
+  },
+  {
+   "id": "armistice",
+   "title": "Mang Yang Pass and the ceasefire",
+   "time": "June-August 1954",
+   "narrative": "A month after Dien Bien Phu, Groupe Mobile 100 evacuated the An Khe outpost in the central highlands. A larger Viet Minh force ambushed it at Mang Yang Pass on 24 June and again at Chu Dreh Pass on 17 July, inflicting heavy losses. This was the last battle of the war. The Geneva Conference, opened on 26 April while Dien Bien Phu was still being fought, produced accords signed four days after the Chu Dreh ambush, and the final ceasefire took effect on 11 August 1954.",
+   "positions": {
+    "vm-dbp": {
+     "state": "hidden"
+    },
+    "fr-dbp": {
+     "state": "hidden"
+    },
+    "gm100": {
+     "at": [
+      108.25,
+      14.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gm100",
+     "type": "retreat",
+     "path": [
+      [
+       108.657,
+       13.953
+      ],
+      [
+       108.25,
+       14.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1954,
+    "month": 6,
+    "end": {
+     "year": 1954,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     108.3,
+     14.2
+    ],
+    "zoom": 8.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Mang Yang Pass",
+     "wikidata": "Q4871659",
+     "role": "one of the last battles"
+    },
+    {
+     "name": "Geneva Conference",
+     "wikidata": "Q482407",
+     "role": "peace conference"
+    },
+    {
+     "name": "French Union",
+     "wikidata": "Q848478",
+     "role": "French Union",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Vietnam",
+     "wikidata": "Q172640",
+     "role": "Viet Minh government",
+     "show": true
+    }
+   ],
+   "features": {
+    "ankhe": {
+     "active": true,
+     "state": "held"
+    },
+    "rt-gm100": {
+     "active": true,
+     "line": [
+      [
+       108.657,
+       13.953
+      ],
+      [
+       108.4535,
+       13.9766
+      ],
+      [
+       108.25,
+       14.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "partition",
+   "title": "Partition at the 17th parallel",
+   "time": "August 1954 onward",
+   "narrative": "Geneva set the 17th parallel as a provisional military demarcation line, dividing Vietnam into two zones, and promised elections for 1956. The United States and the State of Vietnam did not sign. From August, Operation Passage to Freedom carried up to a million civilians from north to south, about one-tenth that number going the other way. In 1955 Ngo Dinh Diem, Bao Dai's prime minister, staged a referendum that removed the former emperor and turned the regime into the Republic of Vietnam. When the elections failed to occur, Viet Minh forces left in the south took up arms against Diem's government, and the fighting escalated into the Second Indochina War.",
+   "positions": {
+    "gm100": {
+     "state": "hidden"
+    },
+    "evac": {
+     "at": [
+      107.05,
+      10.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "evac",
+     "type": "sail",
+     "path": [
+      [
+       106.679,
+       20.883
+      ],
+      [
+       107.5,
+       19.5
+      ],
+      [
+       108.7,
+       16.2
+      ],
+      [
+       109.5,
+       13.0
+      ],
+      [
+       109.3,
+       10.5
+      ],
+      [
+       107.5,
+       10.0
+      ],
+      [
+       107.05,
+       10.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      107.05,
+      17.0
+     ],
+     "text": "17th parallel",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1954,
+    "month": 8,
+    "end": {
+     "year": 1955,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     108.0,
+     15.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Geneva Conference",
+     "wikidata": "Q482407",
+     "role": "set the line"
+    },
+    {
+     "name": "North Vietnam",
+     "wikidata": "Q172640",
+     "role": "north of the line",
+     "show": true
+    },
+    {
+     "name": "South Vietnam",
+     "wikidata": "Q180573",
+     "role": "from 1955"
+    },
+    {
+     "name": "State of Vietnam",
+     "wikidata": "Q1193879",
+     "role": "signed no accord",
+     "show": true
+    }
+   ],
+   "features": {
+    "benhai": {
+     "active": true
+    },
+    "rt-passage": {
+     "active": true,
+     "line": [
+      [
+       106.85,
+       20.75
+      ],
+      [
+       107.1763,
+       20.1253
+      ],
+      [
+       107.5,
+       19.5
+      ],
+      [
+       107.8043,
+       18.6757
+      ],
+      [
+       108.1056,
+       17.8509
+      ],
+      [
+       108.4041,
+       17.0257
+      ],
+      [
+       108.7,
+       16.2
+      ],
+      [
+       108.9022,
+       15.4003
+      ],
+      [
+       109.1029,
+       14.6003
+      ],
+      [
+       109.3021,
+       13.8002
+      ],
+      [
+       109.5,
+       13.0
+      ],
+      [
+       109.4329,
+       12.1667
+      ],
+      [
+       109.3663,
+       11.3333
+      ],
+      [
+       109.3,
+       10.5
+      ],
+      [
+       108.6994,
+       10.3344
+      ],
+      [
+       108.0994,
+       10.1678
+      ],
+      [
+       107.5,
+       10.0
+      ],
+      [
+       107.05,
+       10.33
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

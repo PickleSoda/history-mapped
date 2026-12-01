@@ -1,0 +1,2328 @@
+{
+ "schema": 3,
+ "slug": "hungarian-conquest-of-the-carpathian-basin",
+ "kind": "migration",
+ "entity": {
+  "name": "Hungarian conquest of the Carpathian Basin",
+  "wikidata": "Q4218"
+ },
+ "title": "Hungarian conquest of the Carpathian Basin, 895–907",
+ "date_label": "c. 895–907",
+ "year": 895,
+ "period": {
+  "start": {
+   "year": 895
+  },
+  "end": {
+   "year": 907,
+   "month": 8
+  }
+ },
+ "camera": {
+  "center": [
+   20.0,
+   47.0
+  ],
+  "zoom": 4.6
+ },
+ "intro": "In the last years of the ninth century the Hungarians left the Pontic steppe, crossed the Carpathians and settled in the basin that became their homeland. Three powers, Bulgaria, East Francia and Moravia, had competed there since the collapse of the Avar Khaganate and sometimes hired Hungarian horsemen, so the land was known to them. Whether the move was planned, as Anonymus and later chronicles suggest, or forced by a Pecheneg and Bulgarian attack, as the Annals of Fulda, Regino of Prüm and Porphyrogenitus imply, is still argued. From the basin they raided Italy, Bavaria and Moravia, and in 907 they destroyed an East Francian army made up mostly of Bavarians. This story follows the movement from about 895 to the victory of 907.",
+ "outcome": "The Hungarians held the basin and kept raiding western Europe from it until their defeat at the Lechfeld in 955.",
+ "uncertainty": "The date and route of the crossing are disputed: chronicles give years from 677 to 902 and disagree on the pass, so the migration line is reconstructed. The steppe start, the raid routes, the Brenta point and the shaded areas are reconstructed; the sources do not trace their extent. Kurszán's death is placed in 902 or 904. Anonymus's accounts of Zobor, Menumorut and Glad are debated; Zobor and Menumorut are not mentioned by chroniclers of the late ninth century. Luitpold's victory at the Fischa is placed in 901, as Aventinus describes it, or in 903. The site of Brezalauspurc is Pressburg for most historians, Mosaburg for Boba and Bowlus. The collapse of Moravia is dated between 902 and 906, or between 902 and 907; the 902 note that the land succumbed is ambiguous, and Moravian markets are still mentioned around 905.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Migration and raid routes (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#f59e0b",
+   "label": "Hungarian-held land (reconstructed)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Hungarian conquest of the Carpathian Basin — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hungarian_conquest_of_the_Carpathian_Basin",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Pressburg — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Pressburg",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "hu",
+   "name": "Hungarians",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Principality of Hungary",
+    "wikidata": "Q2899771"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "magyars",
+   "side": "hu",
+   "kind": "group",
+   "label": "Hungarian tribes"
+  },
+  {
+   "id": "raiders",
+   "side": "hu",
+   "kind": "army",
+   "label": "Hungarian raiding army"
+  }
+ ],
+ "features": [
+  {
+   "id": "migration",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Hungarian migration over the Carpathians (reconstructed)",
+   "line": [
+    [
+     32.0,
+     47.5
+    ],
+    [
+     31.5043,
+     47.5701
+    ],
+    [
+     31.0074,
+     47.638
+    ],
+    [
+     30.5091,
+     47.7038
+    ],
+    [
+     30.0096,
+     47.7674
+    ],
+    [
+     29.5089,
+     47.8288
+    ],
+    [
+     29.0071,
+     47.8881
+    ],
+    [
+     28.5041,
+     47.9451
+    ],
+    [
+     28.0,
+     48.0
+    ],
+    [
+     27.5033,
+     48.0721
+    ],
+    [
+     27.0053,
+     48.142
+    ],
+    [
+     26.5059,
+     48.2098
+    ],
+    [
+     26.0052,
+     48.2754
+    ],
+    [
+     25.5032,
+     48.3388
+    ],
+    [
+     25.0,
+     48.4
+    ],
+    [
+     24.5453,
+     48.5052
+    ],
+    [
+     24.0887,
+     48.6086
+    ],
+    [
+     23.6303,
+     48.7102
+    ],
+    [
+     23.17,
+     48.81
+    ],
+    [
+     22.8234,
+     48.609
+    ],
+    [
+     22.4795,
+     48.407
+    ],
+    [
+     22.1384,
+     48.204
+    ],
+    [
+     21.8,
+     48.0
+    ],
+    [
+     21.5313,
+     47.8006
+    ],
+    [
+     21.2646,
+     47.6006
+    ],
+    [
+     21.0,
+     47.4
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "raiditaly",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Raid on Italy, 899–900 (reconstructed)",
+   "line": [
+    [
+     19.4,
+     46.8
+    ],
+    [
+     18.9041,
+     46.7345
+    ],
+    [
+     18.4095,
+     46.6668
+    ],
+    [
+     17.916,
+     46.5971
+    ],
+    [
+     17.4239,
+     46.5252
+    ],
+    [
+     16.9331,
+     46.4512
+    ],
+    [
+     16.4437,
+     46.3751
+    ],
+    [
+     15.9556,
+     46.2969
+    ],
+    [
+     15.469,
+     46.2167
+    ],
+    [
+     14.9838,
+     46.1344
+    ],
+    [
+     14.5,
+     46.05
+    ],
+    [
+     14.0625,
+     45.9458
+    ],
+    [
+     13.6266,
+     45.8399
+    ],
+    [
+     13.1924,
+     45.7324
+    ],
+    [
+     12.7599,
+     45.6232
+    ],
+    [
+     12.3291,
+     45.5124
+    ],
+    [
+     11.9,
+     45.4
+    ],
+    [
+     11.5725,
+     45.1496
+    ],
+    [
+     11.2478,
+     44.8983
+    ],
+    [
+     10.926,
+     44.646
+    ],
+    [
+     10.513,
+     44.7629
+    ],
+    [
+     10.0983,
+     44.8784
+    ],
+    [
+     9.6819,
+     44.9923
+    ],
+    [
+     9.2639,
+     45.1048
+    ],
+    [
+     8.8443,
+     45.2157
+    ],
+    [
+     8.423,
+     45.325
+    ],
+    [
+     8.9191,
+     45.3422
+    ],
+    [
+     9.4154,
+     45.3572
+    ],
+    [
+     9.912,
+     45.3701
+    ],
+    [
+     10.4088,
+     45.3808
+    ],
+    [
+     10.9057,
+     45.3893
+    ],
+    [
+     11.4028,
+     45.3957
+    ],
+    [
+     11.9,
+     45.4
+    ],
+    [
+     12.3291,
+     45.5124
+    ],
+    [
+     12.7599,
+     45.6232
+    ],
+    [
+     13.1924,
+     45.7324
+    ],
+    [
+     13.6266,
+     45.8399
+    ],
+    [
+     14.0625,
+     45.9458
+    ],
+    [
+     14.5,
+     46.05
+    ],
+    [
+     14.9386,
+     46.1576
+    ],
+    [
+     15.3789,
+     46.2635
+    ],
+    [
+     15.821,
+     46.3677
+    ],
+    [
+     16.2647,
+     46.4702
+    ],
+    [
+     16.71,
+     46.571
+    ],
+    [
+     17.157,
+     46.67
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "raidbavaria",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Raid on Bavaria, 900 (reconstructed)",
+   "line": [
+    [
+     17.157,
+     46.67
+    ],
+    [
+     17.3192,
+     47.0102
+    ],
+    [
+     17.4836,
+     47.3502
+    ],
+    [
+     17.65,
+     47.69
+    ],
+    [
+     17.235,
+     47.7948
+    ],
+    [
+     16.8183,
+     47.8982
+    ],
+    [
+     16.4,
+     48.0
+    ],
+    [
+     16.0016,
+     48.2062
+    ],
+    [
+     15.6,
+     48.411
+    ],
+    [
+     15.2254,
+     48.3465
+    ],
+    [
+     14.8517,
+     48.2809
+    ],
+    [
+     14.479,
+     48.214
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "raidmoravia",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Raids on Moravia, 901–902 (reconstructed)",
+   "line": [
+    [
+     17.157,
+     46.67
+    ],
+    [
+     17.3192,
+     47.0102
+    ],
+    [
+     17.4836,
+     47.3502
+    ],
+    [
+     17.65,
+     47.69
+    ],
+    [
+     17.3802,
+     47.9168
+    ],
+    [
+     17.108,
+     48.143
+    ],
+    [
+     17.5977,
+     48.229
+    ],
+    [
+     18.089,
+     48.313
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "raiditalytwo",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Italy, 904 (reconstructed)",
+   "line": [
+    [
+     17.157,
+     46.67
+    ],
+    [
+     16.71,
+     46.571
+    ],
+    [
+     16.2647,
+     46.4702
+    ],
+    [
+     15.821,
+     46.3677
+    ],
+    [
+     15.3789,
+     46.2635
+    ],
+    [
+     14.9386,
+     46.1576
+    ],
+    [
+     14.5,
+     46.05
+    ],
+    [
+     14.0625,
+     45.9458
+    ],
+    [
+     13.6266,
+     45.8399
+    ],
+    [
+     13.1924,
+     45.7324
+    ],
+    [
+     12.7599,
+     45.6232
+    ],
+    [
+     12.3291,
+     45.5124
+    ],
+    [
+     11.9,
+     45.4
+    ],
+    [
+     11.4231,
+     45.328
+    ],
+    [
+     10.9475,
+     45.2539
+    ],
+    [
+     10.4731,
+     45.1779
+    ],
+    [
+     10.0,
+     45.1
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lowland",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Lowland settlement east of the Danube (reconstructed)",
+   "area": [
+    [
+     21.0922,
+     44.6333
+    ],
+    [
+     20.9522,
+     44.6074
+    ],
+    [
+     20.8271,
+     44.6592
+    ],
+    [
+     18.8075,
+     46.466
+    ],
+    [
+     18.5454,
+     47.8194
+    ],
+    [
+     18.578,
+     47.8658
+    ],
+    [
+     18.6686,
+     47.9121
+    ],
+    [
+     23.1082,
+     48.9386
+    ],
+    [
+     23.2281,
+     48.9394
+    ],
+    [
+     23.328,
+     48.896
+    ],
+    [
+     23.3738,
+     48.8233
+    ],
+    [
+     23.7596,
+     46.0806
+    ],
+    [
+     23.7501,
+     46.0247
+    ],
+    [
+     23.6779,
+     45.9577
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "hu"
+  },
+  {
+   "id": "pannonia",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Pannonia, taken 900 (reconstructed)",
+   "area": [
+    [
+     18.358,
+     45.9785
+    ],
+    [
+     18.2532,
+     45.9461
+    ],
+    [
+     18.108,
+     45.975
+    ],
+    [
+     17.0358,
+     46.5639
+    ],
+    [
+     16.9691,
+     46.6306
+    ],
+    [
+     16.9616,
+     46.6848
+    ],
+    [
+     17.4954,
+     47.7759
+    ],
+    [
+     17.6225,
+     47.8236
+    ],
+    [
+     18.7545,
+     47.9205
+    ],
+    [
+     18.8631,
+     47.8926
+    ],
+    [
+     18.9391,
+     47.8034
+    ],
+    [
+     19.1756,
+     46.5204
+    ],
+    [
+     19.1076,
+     46.4277
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "hu"
+  },
+  {
+   "id": "kyiv",
+   "kind": "city",
+   "label": "Kyiv",
+   "at": [
+    30.524,
+    50.45
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kyiv",
+    "wikidata": "Q1899"
+   }
+  },
+  {
+   "id": "nitra",
+   "kind": "city",
+   "label": "Nitra",
+   "at": [
+    18.089,
+    48.313
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nitra",
+    "wikidata": "Q26397"
+   }
+  },
+  {
+   "id": "zalavar",
+   "kind": "city",
+   "label": "Zalavár",
+   "at": [
+    17.157,
+    46.67
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zalavár",
+    "wikidata": "Q145036"
+   }
+  },
+  {
+   "id": "venice",
+   "kind": "port",
+   "label": "Venice",
+   "at": [
+    12.335,
+    45.437
+   ],
+   "active": false
+  },
+  {
+   "id": "alba",
+   "kind": "city",
+   "label": "Alba Iulia",
+   "at": [
+    23.566,
+    46.068
+   ],
+   "active": false
+  },
+  {
+   "id": "banat",
+   "kind": "city",
+   "label": "Timișoara",
+   "at": [
+    21.226,
+    45.754
+   ],
+   "active": false
+  },
+  {
+   "id": "pressburg",
+   "kind": "site",
+   "label": "Battle of Pressburg, 907 (site debated)",
+   "at": [
+    17.108,
+    48.143
+   ],
+   "entity": {
+    "name": "Battle of Pressburg",
+    "wikidata": "Q697722"
+   },
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "steppe",
+   "title": "Driven from the steppe",
+   "time": "c. 895",
+   "narrative": "The Hungarians lived on the Pontic-Caspian steppe east of the Carpathians. In 894 Byzantine ships took their warriors across the Lower Danube against Tsar Simeon of Bulgaria, who fled to Dristra while Preslav was plundered. Simeon then incited the Pechenegs, who struck the Hungarian dwellings from the east, and, according to Porphyrogenitus, the Bulgarians routed the army. Porphyrogenitus and the Annals of Fulda tie the exodus to this double attack. Historians disagree: Bakay and Padányi see a planned conquest, Kristó a forced flight, Róna-Tas a long-considered move that the attack hastened.",
+   "positions": {
+    "magyars": {
+     "at": [
+      28.0,
+      48.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "magyars",
+     "type": "migrate",
+     "path": [
+      [
+       32.0,
+       47.5
+      ],
+      [
+       28.0,
+       48.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      29.5,
+      46.4
+     ],
+     "text": "Pecheneg attack from the east",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 895
+   },
+   "camera": {
+    "center": [
+     27.0,
+     47.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Hungarians",
+     "wikidata": "Q133032",
+     "role": "the migrating people",
+     "show": true
+    },
+    {
+     "name": "First Bulgarian Empire",
+     "wikidata": "Q203817",
+     "role": "enemy",
+     "show": true
+    },
+    {
+     "name": "Pechenegs",
+     "wikidata": "Q181752",
+     "role": "attackers from the east",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "hired the Hungarians in 894",
+     "show": true
+    }
+   ],
+   "features": {
+    "migration": {
+     "active": true,
+     "line": [
+      [
+       32.0,
+       47.5
+      ],
+      [
+       31.5043,
+       47.5701
+      ],
+      [
+       31.0074,
+       47.638
+      ],
+      [
+       30.5091,
+       47.7038
+      ],
+      [
+       30.0096,
+       47.7674
+      ],
+      [
+       29.5089,
+       47.8288
+      ],
+      [
+       29.0071,
+       47.8881
+      ],
+      [
+       28.5041,
+       47.9451
+      ],
+      [
+       28.0,
+       48.0
+      ]
+     ]
+    },
+    "kyiv": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "crossing",
+   "title": "Over the Carpathians",
+   "time": "c. 895",
+   "narrative": "The survivors crossed the Carpathians in search of a new homeland. Which pass they used is disputed: Anonymus and Simon of Kéza have the invaders come over the north-eastern passes, while the Illuminated Chronicle speaks of their arrival in Transylvania, where they rested their herds. The Hungarian chronicles give widely different dates, from 677 to 902, but contemporary sources suggest it followed the Bulgarian-Byzantine war of 894. The Illuminated Chronicle says that Álmos, Árpád's father, did not enter Pannonia, for he was killed in Transylvania.",
+   "positions": {
+    "magyars": {
+     "at": [
+      21.0,
+      47.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "magyars",
+     "type": "migrate",
+     "path": [
+      [
+       28.0,
+       48.0
+      ],
+      [
+       25.0,
+       48.4
+      ],
+      [
+       23.17,
+       48.81
+      ],
+      [
+       21.8,
+       48.0
+      ],
+      [
+       21.0,
+       47.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 895
+   },
+   "camera": {
+    "center": [
+     24.5,
+     47.8
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Hungarians",
+     "wikidata": "Q133032",
+     "role": "crossing the mountains",
+     "show": true
+    },
+    {
+     "name": "Árpád",
+     "wikidata": "Q210207",
+     "role": "leader"
+    },
+    {
+     "name": "Álmos",
+     "wikidata": "Q250708",
+     "role": "first head of the tribes, said to have been killed in Transylvania"
+    }
+   ],
+   "features": {
+    "migration": {
+     "line": [
+      [
+       32.0,
+       47.5
+      ],
+      [
+       31.5043,
+       47.5701
+      ],
+      [
+       31.0074,
+       47.638
+      ],
+      [
+       30.5091,
+       47.7038
+      ],
+      [
+       30.0096,
+       47.7674
+      ],
+      [
+       29.5089,
+       47.8288
+      ],
+      [
+       29.0071,
+       47.8881
+      ],
+      [
+       28.5041,
+       47.9451
+      ],
+      [
+       28.0,
+       48.0
+      ],
+      [
+       27.5033,
+       48.0721
+      ],
+      [
+       27.0053,
+       48.142
+      ],
+      [
+       26.5059,
+       48.2098
+      ],
+      [
+       26.0052,
+       48.2754
+      ],
+      [
+       25.5032,
+       48.3388
+      ],
+      [
+       25.0,
+       48.4
+      ],
+      [
+       24.5453,
+       48.5052
+      ],
+      [
+       24.0887,
+       48.6086
+      ],
+      [
+       23.6303,
+       48.7102
+      ],
+      [
+       23.17,
+       48.81
+      ],
+      [
+       22.8234,
+       48.609
+      ],
+      [
+       22.4795,
+       48.407
+      ],
+      [
+       22.1384,
+       48.204
+      ],
+      [
+       21.8,
+       48.0
+      ],
+      [
+       21.5313,
+       47.8006
+      ],
+      [
+       21.2646,
+       47.6006
+      ],
+      [
+       21.0,
+       47.4
+      ]
+     ]
+    },
+    "alba": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "settling",
+   "title": "The lowlands along the Danube and Tisza",
+   "time": "896–898",
+   "narrative": "The Hungarians settled the lowlands along the Danube, the Tisza and their tributaries, where they could keep a semi-nomadic life. Regino of Prüm says they roamed the wilderness of the Pannonians and Avars, living by hunting and fishing. Árpád and Kurszán are named as leaders in near-contemporary sources. In 896 Emperor Arnulf entrusted the defence of Pannonia to Braslav, ruler between the Drava and Sava. There is no mention of Hungarian activity in 897 or 898. Aventinus, a late source, says the Hungarians had already taken lands east of the Danube in 893, and Kristó argues that he and the Hungarian tradition point to an early occupation of the eastern basin by auxiliary troops.",
+   "positions": {
+    "magyars": {
+     "at": [
+      20.2,
+      46.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "magyars",
+     "type": "migrate",
+     "path": [
+      [
+       21.0,
+       47.4
+      ],
+      [
+       20.2,
+       46.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 896,
+    "end": {
+     "year": 898,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     20.5,
+     47.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Principality of Hungary",
+     "wikidata": "Q2899771",
+     "role": "the new principality",
+     "show": true
+    },
+    {
+     "name": "East Francia",
+     "wikidata": "Q153080",
+     "role": "Arnulf's kingdom, to the west",
+     "show": true
+    }
+   ],
+   "features": {
+    "lowland": {
+     "active": true
+    },
+    "migration": {
+     "line": [
+      [
+       32.0,
+       47.5
+      ],
+      [
+       31.5043,
+       47.5701
+      ],
+      [
+       31.0074,
+       47.638
+      ],
+      [
+       30.5091,
+       47.7038
+      ],
+      [
+       30.0096,
+       47.7674
+      ],
+      [
+       29.5089,
+       47.8288
+      ],
+      [
+       29.0071,
+       47.8881
+      ],
+      [
+       28.5041,
+       47.9451
+      ],
+      [
+       28.0,
+       48.0
+      ],
+      [
+       27.5033,
+       48.0721
+      ],
+      [
+       27.0053,
+       48.142
+      ],
+      [
+       26.5059,
+       48.2098
+      ],
+      [
+       26.0052,
+       48.2754
+      ],
+      [
+       25.5032,
+       48.3388
+      ],
+      [
+       25.0,
+       48.4
+      ],
+      [
+       24.5453,
+       48.5052
+      ],
+      [
+       24.0887,
+       48.6086
+      ],
+      [
+       23.6303,
+       48.7102
+      ],
+      [
+       23.17,
+       48.81
+      ],
+      [
+       22.8234,
+       48.609
+      ],
+      [
+       22.4795,
+       48.407
+      ],
+      [
+       22.1384,
+       48.204
+      ],
+      [
+       21.8,
+       48.0
+      ],
+      [
+       21.5313,
+       47.8006
+      ],
+      [
+       21.2646,
+       47.6006
+      ],
+      [
+       21.0,
+       47.4
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "brenta",
+   "title": "Raid into Italy",
+   "time": "September 899",
+   "narrative": "A letter of Archbishop Theotmar of Salzburg and his suffragans suggests that Emperor Arnulf set the Hungarians on King Berengar I of Italy. On 2 September 899 they routed the Italian troops at the river Brenta in a great battle, then plundered the region of Vercelli and Modena in the winter.",
+   "positions": {
+    "magyars": {
+     "state": "hidden"
+    },
+    "raiders": {
+     "at": [
+      8.423,
+      45.325
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "raiders",
+     "type": "march",
+     "path": [
+      [
+       19.4,
+       46.8
+      ],
+      [
+       14.5,
+       46.05
+      ],
+      [
+       11.9,
+       45.4
+      ],
+      [
+       10.926,
+       44.646
+      ],
+      [
+       8.423,
+       45.325
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      11.9,
+      45.4
+     ],
+     "text": "Brenta, 2 September 899",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 899,
+    "month": 9,
+    "end": {
+     "year": 899,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     12.5,
+     45.9
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Hungarians",
+     "wikidata": "Q133032",
+     "role": "raiders",
+     "show": true
+    },
+    {
+     "name": "East Francia",
+     "wikidata": "Q153080",
+     "role": "Arnulf, said to have incited the raid",
+     "show": true
+    }
+   ],
+   "features": {
+    "raiditaly": {
+     "active": true,
+     "line": [
+      [
+       19.4,
+       46.8
+      ],
+      [
+       18.9041,
+       46.7345
+      ],
+      [
+       18.4095,
+       46.6668
+      ],
+      [
+       17.916,
+       46.5971
+      ],
+      [
+       17.4239,
+       46.5252
+      ],
+      [
+       16.9331,
+       46.4512
+      ],
+      [
+       16.4437,
+       46.3751
+      ],
+      [
+       15.9556,
+       46.2969
+      ],
+      [
+       15.469,
+       46.2167
+      ],
+      [
+       14.9838,
+       46.1344
+      ],
+      [
+       14.5,
+       46.05
+      ],
+      [
+       14.0625,
+       45.9458
+      ],
+      [
+       13.6266,
+       45.8399
+      ],
+      [
+       13.1924,
+       45.7324
+      ],
+      [
+       12.7599,
+       45.6232
+      ],
+      [
+       12.3291,
+       45.5124
+      ],
+      [
+       11.9,
+       45.4
+      ],
+      [
+       11.5725,
+       45.1496
+      ],
+      [
+       11.2478,
+       44.8983
+      ],
+      [
+       10.926,
+       44.646
+      ],
+      [
+       10.513,
+       44.7629
+      ],
+      [
+       10.0983,
+       44.8784
+      ],
+      [
+       9.6819,
+       44.9923
+      ],
+      [
+       9.2639,
+       45.1048
+      ],
+      [
+       8.8443,
+       45.2157
+      ],
+      [
+       8.423,
+       45.325
+      ]
+     ]
+    },
+    "venice": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "venice",
+   "title": "Defeat at Venice",
+   "time": "June 900",
+   "narrative": "The doge of Venice, Pietro Tribuno, defeated the Hungarians at Venice on 29 June 900. They returned from Italy when they learned of Arnulf's death at the end of 899. Arnulf's death had freed the Hungarians from their alliance with East Francia, and they now turned to the lands he had held.",
+   "positions": {
+    "raiders": {
+     "at": [
+      17.157,
+      46.67
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "raiders",
+     "type": "march",
+     "path": [
+      [
+       8.423,
+       45.325
+      ],
+      [
+       11.9,
+       45.4
+      ],
+      [
+       14.5,
+       46.05
+      ],
+      [
+       17.157,
+       46.67
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      12.335,
+      45.437
+     ],
+     "text": "Defeat by the doge, 29 June 900",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 900,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     14.5,
+     46.2
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Hungarians",
+     "wikidata": "Q133032",
+     "role": "raiders",
+     "show": true
+    }
+   ],
+   "features": {
+    "raiditaly": {
+     "line": [
+      [
+       19.4,
+       46.8
+      ],
+      [
+       18.9041,
+       46.7345
+      ],
+      [
+       18.4095,
+       46.6668
+      ],
+      [
+       17.916,
+       46.5971
+      ],
+      [
+       17.4239,
+       46.5252
+      ],
+      [
+       16.9331,
+       46.4512
+      ],
+      [
+       16.4437,
+       46.3751
+      ],
+      [
+       15.9556,
+       46.2969
+      ],
+      [
+       15.469,
+       46.2167
+      ],
+      [
+       14.9838,
+       46.1344
+      ],
+      [
+       14.5,
+       46.05
+      ],
+      [
+       14.0625,
+       45.9458
+      ],
+      [
+       13.6266,
+       45.8399
+      ],
+      [
+       13.1924,
+       45.7324
+      ],
+      [
+       12.7599,
+       45.6232
+      ],
+      [
+       12.3291,
+       45.5124
+      ],
+      [
+       11.9,
+       45.4
+      ],
+      [
+       11.5725,
+       45.1496
+      ],
+      [
+       11.2478,
+       44.8983
+      ],
+      [
+       10.926,
+       44.646
+      ],
+      [
+       10.513,
+       44.7629
+      ],
+      [
+       10.0983,
+       44.8784
+      ],
+      [
+       9.6819,
+       44.9923
+      ],
+      [
+       9.2639,
+       45.1048
+      ],
+      [
+       8.8443,
+       45.2157
+      ],
+      [
+       8.423,
+       45.325
+      ],
+      [
+       8.9191,
+       45.3422
+      ],
+      [
+       9.4154,
+       45.3572
+      ],
+      [
+       9.912,
+       45.3701
+      ],
+      [
+       10.4088,
+       45.3808
+      ],
+      [
+       10.9057,
+       45.3893
+      ],
+      [
+       11.4028,
+       45.3957
+      ],
+      [
+       11.9,
+       45.4
+      ],
+      [
+       12.3291,
+       45.5124
+      ],
+      [
+       12.7599,
+       45.6232
+      ],
+      [
+       13.1924,
+       45.7324
+      ],
+      [
+       13.6266,
+       45.8399
+      ],
+      [
+       14.0625,
+       45.9458
+      ],
+      [
+       14.5,
+       46.05
+      ],
+      [
+       14.9386,
+       46.1576
+      ],
+      [
+       15.3789,
+       46.2635
+      ],
+      [
+       15.821,
+       46.3677
+      ],
+      [
+       16.2647,
+       46.4702
+      ],
+      [
+       16.71,
+       46.571
+      ],
+      [
+       17.157,
+       46.67
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "pannonia",
+   "title": "Pannonia taken",
+   "time": "900",
+   "narrative": "After Italy the Hungarians extended their rule over Pannonia, the land west of the Danube, and so became masters of the Carpathian Basin. At the coronation of Louis the Child in 900 they are said to have claimed the Moravians, whom Arnulf had subdued with their help, as their own, according to Liutprand of Cremona. The Primary Chronicle may remember this when it says the Magyars drove out the Volokhi, whom scholars identify variously as Franks, Vlachs or Romans.",
+   "positions": {
+    "magyars": {
+     "at": [
+      18.0,
+      47.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "magyars",
+     "type": "migrate",
+     "path": [
+      [
+       20.2,
+       46.9
+      ],
+      [
+       18.0,
+       47.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 900,
+    "month": 7,
+    "end": {
+     "year": 900,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     18.0,
+     47.2
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Principality of Hungary",
+     "wikidata": "Q2899771",
+     "role": "now holding the basin",
+     "show": true
+    },
+    {
+     "name": "East Francia",
+     "wikidata": "Q153080",
+     "role": "loses Pannonia",
+     "show": true
+    }
+   ],
+   "features": {
+    "pannonia": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "passau",
+   "title": "Bavarian answer on the Danube",
+   "time": "November 900",
+   "narrative": "A Hungarian contingent crossed the Danube and plundered the north bank, but Luitpold, Margrave of Bavaria, gathered troops and routed it between Passau and Krems on 20 November 900. He then had a strong fortress built on the Enns against them. The Annals of Fulda mention only that the Hungarians reached the Enns. Aventinus, a late source, says the Hungarians and Moravians jointly invaded Bavaria, which the contemporary annals do not confirm.",
+   "positions": {
+    "raiders": {
+     "at": [
+      14.479,
+      48.214
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "raiders",
+     "type": "march",
+     "path": [
+      [
+       17.157,
+       46.67
+      ],
+      [
+       17.65,
+       47.69
+      ],
+      [
+       16.4,
+       48.0
+      ],
+      [
+       15.6,
+       48.411
+      ],
+      [
+       14.479,
+       48.214
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      14.8,
+      48.3
+     ],
+     "text": "Hungarians routed, 20 November 900",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 900,
+    "month": 11
+   },
+   "camera": {
+    "center": [
+     15.5,
+     48.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "East Francia",
+     "wikidata": "Q153080",
+     "role": "Bavarian defenders",
+     "show": true
+    },
+    {
+     "name": "Hungarians",
+     "wikidata": "Q133032",
+     "role": "raiders",
+     "show": true
+    }
+   ],
+   "features": {
+    "raidbavaria": {
+     "active": true,
+     "line": [
+      [
+       17.157,
+       46.67
+      ],
+      [
+       17.3192,
+       47.0102
+      ],
+      [
+       17.4836,
+       47.3502
+      ],
+      [
+       17.65,
+       47.69
+      ],
+      [
+       17.235,
+       47.7948
+      ],
+      [
+       16.8183,
+       47.8982
+      ],
+      [
+       16.4,
+       48.0
+      ],
+      [
+       16.0016,
+       48.2062
+      ],
+      [
+       15.6,
+       48.411
+      ],
+      [
+       15.2254,
+       48.3465
+      ],
+      [
+       14.8517,
+       48.2809
+      ],
+      [
+       14.479,
+       48.214
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "moravia",
+   "title": "Raids on Moravia",
+   "time": "901–902",
+   "narrative": "In April 901 a Hungarian army invading Carinthia was defeated, and Aventinus reports another defeat by Luitpold at the river Fischa that year. In Moravia the Annals of Fulda mention several devastating raids, such as those on Staré Město and Nitra. The Moravian envoys sought peace with East Francia in 901 because the Hungarians had plundered their country. Whether Moravia fell in 902 is uncertain: a short note in the Annales Alamannici says the land succumbed in a war with the Hungarians that year, but the text is ambiguous, and customs rules of about 905 still mention Moravian markets.",
+   "positions": {
+    "raiders": {
+     "at": [
+      18.089,
+      48.313
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "raiders",
+     "type": "march",
+     "path": [
+      [
+       17.157,
+       46.67
+      ],
+      [
+       17.65,
+       47.69
+      ],
+      [
+       17.108,
+       48.143
+      ],
+      [
+       18.089,
+       48.313
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 901,
+    "month": 4,
+    "end": {
+     "year": 902,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     17.5,
+     48.2
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Great Moravia",
+     "wikidata": "Q193152",
+     "role": "devastated",
+     "show": true
+    },
+    {
+     "name": "Principality of Hungary",
+     "wikidata": "Q2899771",
+     "role": "raiders",
+     "show": true
+    }
+   ],
+   "features": {
+    "raidmoravia": {
+     "active": true,
+     "line": [
+      [
+       17.157,
+       46.67
+      ],
+      [
+       17.3192,
+       47.0102
+      ],
+      [
+       17.4836,
+       47.3502
+      ],
+      [
+       17.65,
+       47.69
+      ],
+      [
+       17.3802,
+       47.9168
+      ],
+      [
+       17.108,
+       48.143
+      ],
+      [
+       17.5977,
+       48.229
+      ],
+      [
+       18.089,
+       48.313
+      ]
+     ]
+    },
+    "nitra": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "kurszan",
+   "title": "The death of Kurszán",
+   "time": "902–904",
+   "narrative": "The Bavarians invited the Hungarian leader Kurszán to a dinner on the pretext of peace talks and murdered him. The longer Annals of Saint Gall place the event in 902, while the Annales Alamannici and Annals of Einsiedeln say 904. Kristó and other Hungarian historians argue that the dual leadership of the Hungarians ended with his death. Anonymus also tells of wars against Zobor near Nitra and against Glad in the Banat. His account of Glad is debated: Macartney sees in it a transcription of a much later report of the early 11th-century Achtum, Glad's alleged descendant, while Madgearu holds that place names in the Banat preserve the memory of a local ruler named Glad.",
+   "notes": [
+    {
+     "at": [
+      21.226,
+      45.754
+     ],
+     "text": "Anonymus: wars with Glad",
+     "kind": "event",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 902,
+    "end": {
+     "year": 904,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     19.0,
+     47.2
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Principality of Hungary",
+     "wikidata": "Q2899771",
+     "role": "dual leadership ends, Kristó argues",
+     "show": true
+    },
+    {
+     "name": "Great Moravia",
+     "wikidata": "Q193152",
+     "role": "its fate debated",
+     "show": true
+    }
+   ],
+   "features": {
+    "zalavar": {
+     "active": true
+    },
+    "banat": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "italy904",
+   "title": "Berengar's allies on the Po",
+   "time": "904",
+   "narrative": "In 904 the Hungarians again entered Italy on the road later called the Strada Ungarorum, from Pannonia to Lombardy. This time they came as allies of King Berengar I against his rival Louis of Provence. They devastated the territory Louis had taken along the Po, which secured Berengar's victory. Berengar let them pillage the towns that had accepted his rival and agreed to pay a yearly tribute of about 375 kilograms of silver.",
+   "positions": {
+    "raiders": {
+     "at": [
+      10.0,
+      45.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "raiders",
+     "type": "march",
+     "path": [
+      [
+       17.157,
+       46.67
+      ],
+      [
+       14.5,
+       46.05
+      ],
+      [
+       11.9,
+       45.4
+      ],
+      [
+       10.0,
+       45.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 904
+   },
+   "camera": {
+    "center": [
+     11.5,
+     45.6
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Hungarians",
+     "wikidata": "Q133032",
+     "role": "Berengar's allies",
+     "show": true
+    }
+   ],
+   "features": {
+    "raiditalytwo": {
+     "active": true,
+     "line": [
+      [
+       17.157,
+       46.67
+      ],
+      [
+       16.71,
+       46.571
+      ],
+      [
+       16.2647,
+       46.4702
+      ],
+      [
+       15.821,
+       46.3677
+      ],
+      [
+       15.3789,
+       46.2635
+      ],
+      [
+       14.9386,
+       46.1576
+      ],
+      [
+       14.5,
+       46.05
+      ],
+      [
+       14.0625,
+       45.9458
+      ],
+      [
+       13.6266,
+       45.8399
+      ],
+      [
+       13.1924,
+       45.7324
+      ],
+      [
+       12.7599,
+       45.6232
+      ],
+      [
+       12.3291,
+       45.5124
+      ],
+      [
+       11.9,
+       45.4
+      ],
+      [
+       11.4231,
+       45.328
+      ],
+      [
+       10.9475,
+       45.2539
+      ],
+      [
+       10.4731,
+       45.1779
+      ],
+      [
+       10.0,
+       45.1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "pressburg",
+   "title": "Victory at Brezalauspurc",
+   "time": "4–6 July 907",
+   "narrative": "In a three-day battle from 4 to 6 July 907, the East Francian army, made up mostly of Bavarians under Margrave Luitpold, was annihilated by the Hungarians. The Annals of Saint Gall name Archbishop Theotmar and two bishops among the dead, and others add Luitpold and 19 counts. Most historians, among them Engel, Makkai and Spinei, place Brezalauspurc at Pressburg (Bratislava); Boba and Bowlus argue for Mosaburg on the Zala. East Francia never regained the March of Pannonia, and the Hungarians held what they had taken.",
+   "positions": {
+    "raiders": {
+     "at": [
+      17.108,
+      48.143
+     ]
+    }
+   },
+   "date": {
+    "year": 907,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     16.5,
+     47.6
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Pressburg",
+     "wikidata": "Q697722",
+     "role": "decisive battle",
+     "show": false
+    },
+    {
+     "name": "East Francia",
+     "wikidata": "Q153080",
+     "role": "beaten",
+     "show": true
+    },
+    {
+     "name": "Principality of Hungary",
+     "wikidata": "Q2899771",
+     "role": "victors",
+     "show": true
+    }
+   ],
+   "features": {
+    "pressburg": {
+     "active": true
+    },
+    "raiditalytwo": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "legacy",
+   "title": "A new homeland",
+   "time": "907",
+   "narrative": "The Hungarians held the lowlands along the Danube, the Tisza and their tributaries and left empty marches, called the gyepű, in the borderlands. Early graves of Hungarian warriors cluster around the Transylvanian salt mines; others lie east of the Carpathians. They feared the Pechenegs and, instead of attacking them, raided western Europe. About 20 percent of Hungarian vocabulary is of Slavic origin, from contact with local Slavs. The arrival drove a non-Slavic wedge between West and South Slavs.",
+   "positions": {
+    "magyars": {
+     "at": [
+      19.5,
+      47.2
+     ]
+    },
+    "raiders": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "magyars",
+     "type": "migrate",
+     "path": [
+      [
+       18.0,
+       47.1
+      ],
+      [
+       19.5,
+       47.2
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 907,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     20.0,
+     47.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Principality of Hungary",
+     "wikidata": "Q2899771",
+     "role": "the settled principality",
+     "show": true
+    },
+    {
+     "name": "Pechenegs",
+     "wikidata": "Q181752",
+     "role": "feared eastern neighbours",
+     "show": true
+    }
+   ],
+   "features": {
+    "pannonia": {
+     "active": true
+    },
+    "lowland": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

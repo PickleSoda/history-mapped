@@ -1,0 +1,2872 @@
+{
+ "schema": 3,
+ "slug": "second-boer-war",
+ "kind": "war",
+ "entity": {
+  "name": "Second Boer War",
+  "wikidata": "Q215112"
+ },
+ "title": "The Second Boer War, 1899-1902",
+ "date_label": "1899-1902",
+ "year": 1899,
+ "period": {
+  "start": {
+   "year": 1899,
+   "month": 10
+  },
+  "end": {
+   "year": 1902,
+   "month": 5
+  }
+ },
+ "camera": {
+  "center": [
+   27.0,
+   -28.0
+  ],
+  "zoom": 5.0
+ },
+ "intro": "The Second Boer War was fought between 1899 and 1902 by the British Empire against the two Boer republics, the South African Republic and the Orange Free State. It followed the Witwatersrand gold rush and a dispute over the voting rights of British expatriates, the Uitlanders, and the failed Bloemfontein Conference of June 1899. The war falls into three phases. In the first, the Boers invaded Natal and the Cape and besieged Ladysmith, Mafeking and Kimberley, beating the British at Stormberg, Magersfontein, Colenso and Spion Kop. In the second, Roberts relieved the sieges and took both capitals. In the third, the Boers waged a guerrilla war that the British met with blockhouses, scorched earth and concentration camps for civilians.",
+ "outcome": "British victory; the Treaty of Vereeniging of 31 May 1902 brought the Boer republics into the British Empire.",
+ "uncertainty": "March lines, unit positions, area outlines, the blockhouse line and the sites of Modder River, Magersfontein and Bergendal are approximate reconstructions. Counts of the camp dead differ: for Boers, around 26,370 women and children; 26,000 of over 100,000 civilians relocated; at least 28,000 of 116,000 women, children and Boer soldiers confined; between 18,000 and 26,000 dead of disease; and 27,927 in a report after the war. For black and Coloured internees, around 20,000 deaths are reported of more than 120,000 held, or 20,000 or more of 115,000; another estimate is about 14,154, some 12 per cent of 107,000 Black Africans interned. The British saw scorched earth and the camps as a legitimate way of depriving the guerrillas of supplies and safe havens; the Boers saw them as an attempt to coerce surrender, with the inmates, mainly families of Boer fighters, deliberately kept in poor conditions. The first camps were \"refugee camps\" in the army's term, but are also described as conceived by Roberts to control the families whose farms he had destroyed. Niall Ferguson blames the deaths on a disastrous lack of foresight and incompetence by the military, not a deliberately genocidal policy. S. B. Spies and Thomas Pakenham see Kitchener's late-1901 refusal to bring more families into the camps as a deliberate move against the Boers. Boer prisoners sent overseas are given as 25,630 of 28,000 captured, or as 24,000. At the end of the war 21,256 bitter-enders surrendered.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "British forces and routes (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#15803d",
+   "label": "Boer forces and areas (reconstructed)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Second Boer War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Second_Boer_War",
+   "kind": "web"
+  },
+  {
+   "title": "Second Boer War concentration camps — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Second_Boer_War_concentration_camps",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "british",
+   "name": "British Empire",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "British Empire",
+    "wikidata": "Q8680"
+   }
+  },
+  {
+   "id": "boer",
+   "name": "Boer republics",
+   "color": "#15803d",
+   "polity": {
+    "name": "South African Republic",
+    "wikidata": "Q550374"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "b-natal",
+   "side": "british",
+   "kind": "army",
+   "label": "Buller's Natal army"
+  },
+  {
+   "id": "b-west",
+   "side": "british",
+   "kind": "army",
+   "label": "Methuen's column"
+  },
+  {
+   "id": "b-roberts",
+   "side": "british",
+   "kind": "army",
+   "label": "Roberts's main army"
+  },
+  {
+   "id": "b-french",
+   "side": "british",
+   "kind": "army",
+   "label": "French's cavalry"
+  },
+  {
+   "id": "b-maf",
+   "side": "british",
+   "kind": "army",
+   "label": "Mafeking relief force"
+  },
+  {
+   "id": "b-kitch",
+   "side": "british",
+   "kind": "army",
+   "label": "Kitchener's columns"
+  },
+  {
+   "id": "garr-l",
+   "side": "british",
+   "kind": "army",
+   "label": "Ladysmith garrison"
+  },
+  {
+   "id": "garr-m",
+   "side": "british",
+   "kind": "army",
+   "label": "Mafeking garrison"
+  },
+  {
+   "id": "garr-k",
+   "side": "british",
+   "kind": "army",
+   "label": "Kimberley garrison"
+  },
+  {
+   "id": "br-lady",
+   "side": "boer",
+   "kind": "army",
+   "label": "Boers at Ladysmith"
+  },
+  {
+   "id": "br-maf",
+   "side": "boer",
+   "kind": "army",
+   "label": "Boers at Mafeking"
+  },
+  {
+   "id": "br-kimb",
+   "side": "boer",
+   "kind": "army",
+   "label": "Boers at Kimberley"
+  },
+  {
+   "id": "bo-cronje",
+   "side": "boer",
+   "kind": "army",
+   "label": "Cronjé's force"
+  },
+  {
+   "id": "bo-botha",
+   "side": "boer",
+   "kind": "army",
+   "label": "Botha's Transvaalers"
+  },
+  {
+   "id": "bo-dewet",
+   "side": "boer",
+   "kind": "army",
+   "label": "De Wet's commando"
+  },
+  {
+   "id": "bo-delarey",
+   "side": "boer",
+   "kind": "army",
+   "label": "De la Rey's commandos"
+  },
+  {
+   "id": "bo-smuts",
+   "side": "boer",
+   "kind": "army",
+   "label": "Smuts's commando"
+  },
+  {
+   "id": "kruger",
+   "side": "boer",
+   "kind": "group",
+   "label": "Kruger and government"
+  }
+ ],
+ "features": [
+  {
+   "id": "ladysmith",
+   "kind": "city",
+   "label": "Ladysmith",
+   "at": [
+    29.782,
+    -28.558
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ladysmith"
+   }
+  },
+  {
+   "id": "mafeking",
+   "kind": "city",
+   "label": "Mafeking",
+   "at": [
+    25.659,
+    -25.864
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mafikeng"
+   }
+  },
+  {
+   "id": "kimberley",
+   "kind": "city",
+   "label": "Kimberley",
+   "at": [
+    24.764,
+    -28.738
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kimberley"
+   }
+  },
+  {
+   "id": "bloem",
+   "kind": "city",
+   "label": "Bloemfontein",
+   "at": [
+    26.216,
+    -29.116
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bloemfontein"
+   }
+  },
+  {
+   "id": "pretoria",
+   "kind": "city",
+   "label": "Pretoria",
+   "at": [
+    28.188,
+    -25.746
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pretoria"
+   }
+  },
+  {
+   "id": "joburg",
+   "kind": "city",
+   "label": "Johannesburg",
+   "at": [
+    28.05,
+    -26.205
+   ],
+   "active": false,
+   "entity": {
+    "name": "Johannesburg"
+   }
+  },
+  {
+   "id": "lm",
+   "kind": "port",
+   "label": "Lourenco Marques",
+   "at": [
+    32.573,
+    -25.969
+   ],
+   "active": false,
+   "entity": {
+    "name": "Maputo"
+   }
+  },
+  {
+   "id": "ver",
+   "kind": "city",
+   "label": "Vereeniging",
+   "at": [
+    27.926,
+    -26.675
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vereeniging"
+   }
+  },
+  {
+   "id": "talana",
+   "kind": "site",
+   "label": "Talana Hill, 20 Oct 1899",
+   "at": [
+    30.235,
+    -28.161
+   ],
+   "entity": {
+    "name": "Battle of Talana Hill"
+   },
+   "active": false
+  },
+  {
+   "id": "modder",
+   "kind": "site",
+   "label": "Modder River, 28 Nov 1899",
+   "at": [
+    24.628,
+    -29.038
+   ],
+   "entity": {
+    "name": "Battle of Modder River"
+   },
+   "active": false
+  },
+  {
+   "id": "stormberg",
+   "kind": "site",
+   "label": "Stormberg, 10 Dec 1899",
+   "at": [
+    26.291,
+    -31.283
+   ],
+   "entity": {
+    "name": "Battle of Stormberg"
+   },
+   "active": false
+  },
+  {
+   "id": "magersfontein",
+   "kind": "site",
+   "label": "Magersfontein, 11 Dec 1899",
+   "at": [
+    24.738,
+    -29.009
+   ],
+   "entity": {
+    "name": "Battle of Magersfontein"
+   },
+   "active": false
+  },
+  {
+   "id": "colenso",
+   "kind": "site",
+   "label": "Colenso, 15 Dec 1899",
+   "at": [
+    29.825,
+    -28.74
+   ],
+   "entity": {
+    "name": "Second Battle of Colenso"
+   },
+   "active": false
+  },
+  {
+   "id": "paardeberg",
+   "kind": "site",
+   "label": "Paardeberg, Feb 1900",
+   "at": [
+    25.093,
+    -28.983
+   ],
+   "entity": {
+    "name": "Battle of Paardeberg",
+    "wikidata": "Q2237713"
+   },
+   "active": false
+  },
+  {
+   "id": "sanna",
+   "kind": "site",
+   "label": "Sanna's Post, 31 Mar 1900",
+   "at": [
+    26.536,
+    -29.157
+   ],
+   "entity": {
+    "name": "Battle of Sanna's Post"
+   },
+   "active": false
+  },
+  {
+   "id": "bergendal",
+   "kind": "site",
+   "label": "Bergendal, Aug 1900",
+   "at": [
+    30.11,
+    -25.73
+   ],
+   "entity": {
+    "name": "Battle of Bergendal"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "w-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Methuen's advance, Nov 1899",
+   "line": [
+    [
+     24.01,
+     -30.65
+    ],
+    [
+     24.1408,
+     -30.3668
+    ],
+    [
+     24.2707,
+     -30.0835
+    ],
+    [
+     24.4,
+     -29.8
+    ],
+    [
+     24.4764,
+     -29.546
+    ],
+    [
+     24.5524,
+     -29.292
+    ],
+    [
+     24.628,
+     -29.038
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Roberts's advance, 1900",
+   "line": [
+    [
+     24.628,
+     -29.038
+    ],
+    [
+     24.88,
+     -29.3
+    ],
+    [
+     24.94,
+     -29.0
+    ],
+    [
+     25.093,
+     -28.983
+    ],
+    [
+     25.3465,
+     -28.9917
+    ],
+    [
+     25.6,
+     -29.0
+    ],
+    [
+     25.9078,
+     -29.0584
+    ],
+    [
+     26.216,
+     -29.116
+    ],
+    [
+     26.4116,
+     -28.8776
+    ],
+    [
+     26.6062,
+     -28.6389
+    ],
+    [
+     26.8,
+     -28.4
+    ],
+    [
+     26.946,
+     -28.1512
+    ],
+    [
+     27.0913,
+     -27.9022
+    ],
+    [
+     27.236,
+     -27.653
+    ],
+    [
+     27.4096,
+     -27.4088
+    ],
+    [
+     27.5825,
+     -27.1644
+    ],
+    [
+     27.7546,
+     -26.9198
+    ],
+    [
+     27.926,
+     -26.675
+    ],
+    [
+     27.9881,
+     -26.44
+    ],
+    [
+     28.05,
+     -26.205
+    ],
+    [
+     28.1191,
+     -25.9755
+    ],
+    [
+     28.188,
+     -25.746
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "k-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Kruger's route to the coast, 1900",
+   "line": [
+    [
+     28.188,
+     -25.746
+    ],
+    [
+     28.5161,
+     -25.7356
+    ],
+    [
+     28.8441,
+     -25.7245
+    ],
+    [
+     29.1721,
+     -25.7126
+    ],
+    [
+     29.5,
+     -25.7
+    ],
+    [
+     29.85,
+     -25.7004
+    ],
+    [
+     30.2,
+     -25.7
+    ],
+    [
+     30.5518,
+     -25.6483
+    ],
+    [
+     30.9033,
+     -25.5957
+    ],
+    [
+     31.2545,
+     -25.5423
+    ],
+    [
+     31.6054,
+     -25.4881
+    ],
+    [
+     31.956,
+     -25.433
+    ],
+    [
+     32.1611,
+     -25.612
+    ],
+    [
+     32.3667,
+     -25.7906
+    ],
+    [
+     32.573,
+     -25.969
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "invasion",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Boer invasion of Natal, 1899",
+   "area": [
+    [
+     30.0863,
+     -28.8827
+    ],
+    [
+     29.8921,
+     -29.0033
+    ],
+    [
+     29.6577,
+     -28.9665
+    ],
+    [
+     29.5416,
+     -28.8455
+    ],
+    [
+     29.4807,
+     -28.5059
+    ],
+    [
+     29.566,
+     -28.3663
+    ],
+    [
+     30.019,
+     -27.97
+    ],
+    [
+     30.1735,
+     -27.8967
+    ],
+    [
+     30.2912,
+     -27.8958
+    ],
+    [
+     30.4856,
+     -28.0064
+    ],
+    [
+     30.5369,
+     -28.2055
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "boer"
+  },
+  {
+   "id": "occupied",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "British-held ground, 1900",
+   "area": [
+    [
+     26.6277,
+     -29.1231
+    ],
+    [
+     26.347,
+     -30.1982
+    ],
+    [
+     26.1714,
+     -30.3278
+    ],
+    [
+     26.0205,
+     -30.3593
+    ],
+    [
+     25.7956,
+     -30.3133
+    ],
+    [
+     23.7239,
+     -29.2669
+    ],
+    [
+     23.5988,
+     -29.0799
+    ],
+    [
+     23.6194,
+     -28.8642
+    ],
+    [
+     23.8517,
+     -28.6646
+    ],
+    [
+     24.7931,
+     -28.3792
+    ],
+    [
+     26.4019,
+     -28.7952
+    ],
+    [
+     26.5686,
+     -28.9307
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "british"
+  },
+  {
+   "id": "guerr",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Guerrilla war zone",
+   "area": [
+    [
+     29.8701,
+     -28.9552
+    ],
+    [
+     26.1047,
+     -29.5088
+    ],
+    [
+     25.868,
+     -29.3835
+    ],
+    [
+     25.7558,
+     -29.163
+    ],
+    [
+     25.8075,
+     -28.926
+    ],
+    [
+     27.7883,
+     -25.5618
+    ],
+    [
+     28.0574,
+     -25.3589
+    ],
+    [
+     28.4057,
+     -25.3921
+    ],
+    [
+     28.5898,
+     -25.5655
+    ],
+    [
+     30.1913,
+     -28.3728
+    ],
+    [
+     30.2417,
+     -28.5322
+    ],
+    [
+     30.2154,
+     -28.696
+    ],
+    [
+     30.0443,
+     -28.891
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "boer"
+  },
+  {
+   "id": "campzone",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Scorched earth and concentration camps",
+   "area": [
+    [
+     28.6864,
+     -25.7695
+    ],
+    [
+     27.4168,
+     -30.0677
+    ],
+    [
+     27.1832,
+     -30.2207
+    ],
+    [
+     26.7964,
+     -30.2136
+    ],
+    [
+     25.8494,
+     -29.4321
+    ],
+    [
+     25.7333,
+     -29.2729
+    ],
+    [
+     25.7025,
+     -29.0861
+    ],
+    [
+     25.7621,
+     -28.9048
+    ],
+    [
+     27.7441,
+     -25.5412
+    ],
+    [
+     27.9427,
+     -25.3547
+    ],
+    [
+     28.2219,
+     -25.2974
+    ],
+    [
+     28.5609,
+     -25.4476
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "british"
+  },
+  {
+   "id": "westcape",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Western Transvaal and Cape raids",
+   "area": [
+    [
+     26.4985,
+     -26.1299
+    ],
+    [
+     25.777,
+     -31.5302
+    ],
+    [
+     25.6479,
+     -31.6385
+    ],
+    [
+     25.4702,
+     -31.6686
+    ],
+    [
+     25.3534,
+     -31.6391
+    ],
+    [
+     23.3008,
+     -30.2076
+    ],
+    [
+     23.2216,
+     -30.1214
+    ],
+    [
+     23.192,
+     -29.9597
+    ],
+    [
+     25.9424,
+     -25.9617
+    ],
+    [
+     26.0694,
+     -25.8572
+    ],
+    [
+     26.2392,
+     -25.8325
+    ],
+    [
+     26.4362,
+     -25.9336
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "boer"
+  },
+  {
+   "id": "blockline",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Blockhouse line (schematic)",
+   "line": [
+    [
+     28.188,
+     -25.746
+    ],
+    [
+     28.1191,
+     -25.9755
+    ],
+    [
+     28.05,
+     -26.205
+    ],
+    [
+     27.9881,
+     -26.44
+    ],
+    [
+     27.926,
+     -26.675
+    ],
+    [
+     27.7546,
+     -26.9198
+    ],
+    [
+     27.5825,
+     -27.1644
+    ],
+    [
+     27.4096,
+     -27.4088
+    ],
+    [
+     27.236,
+     -27.653
+    ],
+    [
+     27.0342,
+     -27.9462
+    ],
+    [
+     26.8314,
+     -28.2391
+    ],
+    [
+     26.6274,
+     -28.5317
+    ],
+    [
+     26.4223,
+     -28.824
+    ],
+    [
+     26.216,
+     -29.116
+    ],
+    [
+     25.852,
+     -29.023
+    ],
+    [
+     25.4887,
+     -28.9289
+    ],
+    [
+     25.126,
+     -28.834
+    ],
+    [
+     24.764,
+     -28.738
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "outbreak",
+   "title": "The Boers strike first",
+   "time": "October 1899",
+   "narrative": "After the Bloemfontein Conference failed in June 1899 and Britain decided to send 10,000 troops, war broke out in October. The two republics, the South African Republic and the Orange Free State, moved first. On 12 October the Boers attacked at Kraaipan, and their commandos drove into Natal and the Cape Colony toward the British garrisons at Ladysmith, Mafeking and Kimberley. The quick mobilisation brought early successes against scattered British forces.",
+   "positions": {
+    "br-lady": {
+     "at": [
+      29.700088,
+      -28.504041
+     ]
+    },
+    "br-maf": {
+     "at": [
+      25.748949,
+      -25.828027
+     ]
+    },
+    "br-kimb": {
+     "at": [
+      24.846052,
+      -28.675048
+     ]
+    },
+    "garr-l": {
+     "at": [
+      29.782,
+      -28.558
+     ]
+    },
+    "garr-m": {
+     "at": [
+      25.659,
+      -25.864
+     ]
+    },
+    "garr-k": {
+     "at": [
+      24.764,
+      -28.738
+     ]
+    }
+   },
+   "date": {
+    "year": 1899,
+    "month": 10,
+    "end": {
+     "year": 1899,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     27.5,
+     -27.8
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "role": "empire at war",
+     "show": true
+    },
+    {
+     "name": "South African Republic",
+     "wikidata": "Q550374",
+     "role": "Boer republic",
+     "show": true
+    },
+    {
+     "name": "Orange Free State",
+     "wikidata": "Q218023",
+     "role": "Boer republic",
+     "show": true
+    }
+   ],
+   "features": {
+    "kimberley": {
+     "active": true
+    },
+    "ladysmith": {
+     "active": true
+    },
+    "mafeking": {
+     "active": true
+    },
+    "invasion": {
+     "active": true,
+     "area": [
+      [
+       30.0863,
+       -28.8827
+      ],
+      [
+       29.8921,
+       -29.0033
+      ],
+      [
+       29.6577,
+       -28.9665
+      ],
+      [
+       29.5416,
+       -28.8455
+      ],
+      [
+       29.4807,
+       -28.5059
+      ],
+      [
+       29.566,
+       -28.3663
+      ],
+      [
+       30.019,
+       -27.97
+      ],
+      [
+       30.1735,
+       -27.8967
+      ],
+      [
+       30.2912,
+       -27.8958
+      ],
+      [
+       30.4856,
+       -28.0064
+      ],
+      [
+       30.5369,
+       -28.2055
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sieges",
+   "title": "Talana Hill, Elandslaagte and the sieges",
+   "time": "October to November 1899",
+   "narrative": "At Talana Hill on 20 October the British drove the Boers off the hill at a cost of 446 British casualties, including General Penn Symons. At Elandslaagte a British force under French and Hamilton won tactically, but White ordered a retreat, and the Dundee detachment had to make an exhausting march to rejoin him. White's sortie from Ladysmith ended with 140 killed and over 1,000 captured. Mafeking's siege began on 13 October; at Kimberley, with Robert Kekewich commanding and Rhodes prominent, about 7,500 Boers invested the town in early November.",
+   "date": {
+    "year": 1899,
+    "month": 10,
+    "end": {
+     "year": 1899,
+     "month": 11
+    }
+   },
+   "entities": [
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "show": true
+    },
+    {
+     "name": "South African Republic",
+     "wikidata": "Q550374",
+     "show": true
+    },
+    {
+     "name": "Orange Free State",
+     "wikidata": "Q218023",
+     "show": true
+    },
+    {
+     "name": "Piet Cronjé",
+     "wikidata": "Q591879",
+     "role": "commanded the Boers at Mafeking"
+    }
+   ],
+   "features": {
+    "talana": {
+     "active": true
+    },
+    "invasion": {
+     "area": [
+      [
+       30.0863,
+       -28.8827
+      ],
+      [
+       29.8921,
+       -29.0033
+      ],
+      [
+       29.6577,
+       -28.9665
+      ],
+      [
+       29.5416,
+       -28.8455
+      ],
+      [
+       29.4807,
+       -28.5059
+      ],
+      [
+       29.566,
+       -28.3663
+      ],
+      [
+       30.019,
+       -27.97
+      ],
+      [
+       30.1735,
+       -27.8967
+      ],
+      [
+       30.2912,
+       -27.8958
+      ],
+      [
+       30.4856,
+       -28.0064
+      ],
+      [
+       30.5369,
+       -28.2055
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "relief-attempts",
+   "title": "Buller's army corps divides",
+   "time": "November to early December 1899",
+   "narrative": "Redvers Buller reached South Africa on 31 October and, finding garrisons under siege, split his army corps. Methuen followed the Western Railway toward Kimberley and won costly actions at Belmont (23 November), Graspan (25 November) and Modder River (28 November), where the British lost 71 dead and over 400 wounded. Gatacre, with about 3,000 men, advanced toward Stormberg. Buller himself took the main part to relieve Ladysmith. The raid at Enslin Station on 7 December showed how exposed the British supply line was.",
+   "positions": {
+    "b-west": {
+     "at": [
+      24.628,
+      -29.038
+     ]
+    },
+    "b-natal": {
+     "at": [
+      31.01,
+      -29.862
+     ]
+    },
+    "bo-cronje": {
+     "at": [
+      24.738,
+      -29.009
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-west",
+     "type": "march",
+     "path": [
+      [
+       24.01,
+       -30.65
+      ],
+      [
+       24.4,
+       -29.8
+      ],
+      [
+       24.628,
+       -29.038
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1899,
+    "month": 11,
+    "end": {
+     "year": 1899,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "Redvers Buller",
+     "wikidata": "Q726293",
+     "role": "commanded the army corps"
+    },
+    {
+     "name": "Paul Methuen, 3rd Baron Methuen",
+     "wikidata": "Q336745",
+     "role": "advanced on Kimberley"
+    }
+   ],
+   "features": {
+    "w-route": {
+     "active": true,
+     "line": [
+      [
+       24.01,
+       -30.65
+      ],
+      [
+       24.1408,
+       -30.3668
+      ],
+      [
+       24.2707,
+       -30.0835
+      ],
+      [
+       24.4,
+       -29.8
+      ],
+      [
+       24.4764,
+       -29.546
+      ],
+      [
+       24.5524,
+       -29.292
+      ],
+      [
+       24.628,
+       -29.038
+      ]
+     ]
+    },
+    "modder": {
+     "active": true
+    },
+    "invasion": {
+     "area": [
+      [
+       30.0863,
+       -28.8827
+      ],
+      [
+       29.8921,
+       -29.0033
+      ],
+      [
+       29.6577,
+       -28.9665
+      ],
+      [
+       29.5416,
+       -28.8455
+      ],
+      [
+       29.4807,
+       -28.5059
+      ],
+      [
+       29.566,
+       -28.3663
+      ],
+      [
+       30.019,
+       -27.97
+      ],
+      [
+       30.1735,
+       -27.8967
+      ],
+      [
+       30.2912,
+       -27.8958
+      ],
+      [
+       30.4856,
+       -28.0064
+      ],
+      [
+       30.5369,
+       -28.2055
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "black-week",
+   "title": "Black Week",
+   "time": "10 to 15 December 1899",
+   "narrative": "Between 10 and 15 December the British were beaten on three fronts. At Stormberg Gatacre's attack, after a failed night march, was marked by blunders and ended in defeat; British losses are given as 135 killed and wounded, two guns and over 600 troops captured, or as 26 killed, 68 wounded and 696 captured. At Magersfontein on 11 December Methuen's 14,000 men attacked at dawn; the Highland Brigade was pinned down for nine hours and then broke, and the British lost 120 killed and 690 wounded. On 15 December at Colenso 21,000 men under Buller failed to cross the Tugela against Louis Botha's 8,000 Transvaalers. Magersfontein helped fix a doctrine of the strength of the defence.",
+   "positions": {
+    "b-west": {
+     "at": [
+      24.70715,
+      -29.026986
+     ]
+    },
+    "b-natal": {
+     "at": [
+      29.845513,
+      -28.775973
+     ]
+    },
+    "bo-botha": {
+     "at": [
+      29.809615,
+      -28.708524
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-west",
+     "type": "advance",
+     "path": [
+      [
+       24.628,
+       -29.038
+      ],
+      [
+       24.70715,
+       -29.026986
+      ]
+     ]
+    },
+    {
+     "unit": "b-natal",
+     "type": "march",
+     "path": [
+      [
+       31.01,
+       -29.862
+      ],
+      [
+       30.4,
+       -29.3
+      ],
+      [
+       29.845513,
+       -28.775973
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1899,
+    "month": 12,
+    "end": {
+     "year": 1899,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "Louis Botha",
+     "wikidata": "Q159397",
+     "role": "held the Tugela line"
+    },
+    {
+     "name": "Koos de la Rey",
+     "wikidata": "Q380938",
+     "role": "had the trenches dug at Magersfontein"
+    }
+   ],
+   "features": {
+    "stormberg": {
+     "active": true
+    },
+    "magersfontein": {
+     "active": true
+    },
+    "colenso": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "roberts-reliefs",
+   "title": "Roberts relieves Kimberley, Paardeberg and Ladysmith",
+   "time": "February 1900",
+   "narrative": "Roberts launched his main attack on 10 February by one account; by others the British advance began on 11 February, when his force marched east in secret. Swinging round the Boer left, across the Riet to the Modder fords at Klip Drift, it outflanked Magersfontein. French's cavalry broke the Boer line and entered Kimberley on the evening of 15 February, ending a 124-day siege. Roberts then caught Cronjé, whose force was about 7,000 strong, at Paardeberg, where fighting ran from 18 to 27 February; after uncoordinated assaults he bombarded the Boers until Cronjé surrendered with 4,000 men. Typhoid from the polluted Modder killed many British troops. In Natal, Buller's all-out attack across the Tugela relieved Ladysmith, which his troops entered on 28 February after a 118-day siege, at a total cost of 7,000 British casualties.",
+   "positions": {
+    "br-kimb": {
+     "state": "hidden"
+    },
+    "br-lady": {
+     "state": "hidden"
+    },
+    "garr-l": {
+     "state": "hidden"
+    },
+    "garr-k": {
+     "state": "hidden"
+    },
+    "b-roberts": {
+     "at": [
+      25.093,
+      -28.983
+     ]
+    },
+    "b-french": {
+     "at": [
+      24.764,
+      -28.738
+     ]
+    },
+    "b-west": {
+     "state": "hidden"
+    },
+    "bo-cronje": {
+     "at": [
+      25.062158,
+      -28.983
+     ]
+    },
+    "b-natal": {
+     "at": [
+      29.782,
+      -28.558
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-roberts",
+     "type": "march",
+     "path": [
+      [
+       24.628,
+       -29.038
+      ],
+      [
+       24.88,
+       -29.3
+      ],
+      [
+       24.94,
+       -29.0
+      ],
+      [
+       25.093,
+       -28.983
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "b-french",
+     "type": "advance",
+     "path": [
+      [
+       24.628,
+       -29.038
+      ],
+      [
+       24.88,
+       -29.3
+      ],
+      [
+       24.94,
+       -29.0
+      ],
+      [
+       24.764,
+       -28.738
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "bo-cronje",
+     "type": "retreat",
+     "path": [
+      [
+       24.738,
+       -29.009
+      ],
+      [
+       25.062158,
+       -28.983
+      ]
+     ]
+    },
+    {
+     "unit": "b-natal",
+     "type": "advance",
+     "path": [
+      [
+       29.845513,
+       -28.775973
+      ],
+      [
+       29.782,
+       -28.558
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1900,
+    "month": 2,
+    "end": {
+     "year": 1900,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     26.0,
+     -28.8
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Paardeberg",
+     "wikidata": "Q2237713",
+     "role": "Cronjé surrendered here"
+    },
+    {
+     "name": "Frederick Roberts, 1st Earl Roberts",
+     "wikidata": "Q335008",
+     "role": "commander-in-chief"
+    },
+    {
+     "name": "Piet Cronjé",
+     "wikidata": "Q591879",
+     "role": "surrendered"
+    }
+   ],
+   "features": {
+    "invasion": {
+     "active": false
+    },
+    "kimberley": {
+     "state": "held"
+    },
+    "ladysmith": {
+     "state": "held"
+    },
+    "paardeberg": {
+     "active": true
+    },
+    "r-route": {
+     "active": true,
+     "line": [
+      [
+       24.628,
+       -29.038
+      ],
+      [
+       24.88,
+       -29.3
+      ],
+      [
+       24.94,
+       -29.0
+      ],
+      [
+       25.093,
+       -28.983
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "bloemfontein",
+   "title": "Bloemfontein falls; Mafeking relieved",
+   "time": "March to May 1900",
+   "narrative": "After Poplar Grove, Roberts took Bloemfontein unopposed on 13 March, and the Boer defenders scattered. On 31 March Christiaan de Wet, with about 1,500 men, struck at the waterworks east of the city and ambushed a convoy at Sanna's Post, causing 155 British casualties and taking seven guns, 117 wagons and 428 prisoners. A small force was sent to relieve Baden-Powell. Mafeking was relieved on 18 May, or on 17 May by another account, after a siege of 217 days, and the relief set off celebrations in Britain. The Orange Free State was annexed as the Orange River Colony on 28 May, or on 24 May by another account.",
+   "positions": {
+    "b-roberts": {
+     "at": [
+      26.216,
+      -29.116
+     ]
+    },
+    "b-french": {
+     "state": "hidden"
+    },
+    "bo-cronje": {
+     "state": "hidden"
+    },
+    "bo-botha": {
+     "state": "hidden"
+    },
+    "br-maf": {
+     "state": "hidden"
+    },
+    "b-maf": {
+     "at": [
+      25.659,
+      -25.864
+     ]
+    },
+    "garr-m": {
+     "state": "hidden"
+    },
+    "bo-dewet": {
+     "at": [
+      26.536,
+      -29.157
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-roberts",
+     "type": "march",
+     "path": [
+      [
+       25.093,
+       -28.983
+      ],
+      [
+       25.6,
+       -29.0
+      ],
+      [
+       26.216,
+       -29.116
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "b-maf",
+     "type": "march",
+     "path": [
+      [
+       24.764,
+       -28.738
+      ],
+      [
+       25.2,
+       -27.3
+      ],
+      [
+       25.659,
+       -25.864
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1900,
+    "month": 3,
+    "end": {
+     "year": 1900,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     26.0,
+     -27.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Orange Free State",
+     "wikidata": "Q218023",
+     "role": "capital taken",
+     "show": true
+    },
+    {
+     "name": "Robert Baden-Powell",
+     "wikidata": "Q12665",
+     "role": "defended Mafeking"
+    },
+    {
+     "name": "Christiaan de Wet",
+     "wikidata": "Q547828",
+     "role": "led the attack at Sanna's Post"
+    }
+   ],
+   "features": {
+    "bloem": {
+     "active": true,
+     "state": "captured",
+     "by": "british"
+    },
+    "mafeking": {
+     "state": "held"
+    },
+    "sanna": {
+     "active": true
+    },
+    "r-route": {
+     "line": [
+      [
+       24.628,
+       -29.038
+      ],
+      [
+       24.88,
+       -29.3
+      ],
+      [
+       24.94,
+       -29.0
+      ],
+      [
+       25.093,
+       -28.983
+      ],
+      [
+       25.3465,
+       -28.9917
+      ],
+      [
+       25.6,
+       -29.0
+      ],
+      [
+       25.9078,
+       -29.0584
+      ],
+      [
+       26.216,
+       -29.116
+      ]
+     ]
+    },
+    "occupied": {
+     "active": true,
+     "area": [
+      [
+       26.4065,
+       -30.0745
+      ],
+      [
+       26.2412,
+       -30.2931
+      ],
+      [
+       25.9477,
+       -30.3568
+      ],
+      [
+       21.9338,
+       -29.855
+      ],
+      [
+       21.6684,
+       -29.7152
+      ],
+      [
+       21.5901,
+       -29.4545
+      ],
+      [
+       21.6849,
+       -29.2677
+      ],
+      [
+       21.8807,
+       -29.1557
+      ],
+      [
+       24.8012,
+       -28.3798
+      ],
+      [
+       26.3306,
+       -28.7706
+      ],
+      [
+       26.523,
+       -28.8767
+      ],
+      [
+       26.6277,
+       -29.1231
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "pretoria",
+   "title": "Johannesburg and Pretoria",
+   "time": "May to June 1900",
+   "narrative": "Held for several weeks at Bloemfontein by a shortage of supplies, typhoid and poor medical care, and for ten days at Kroonstad when his medical and supply systems collapsed, Roberts took Johannesburg on 31 May, or 30 May by another account, and Pretoria on 5 June, though one account dates its capture to 31 May. The Boers had removed the artillery from the forts south of Pretoria for field use and abandoned the capital without a fight. The Boers had already met at Kroonstad, the temporary Free State capital, and planned a guerrilla campaign against British supply and communication lines. At Diamond Hill on 11 and 12 June Roberts drove Botha's remnant field army from its position, though Botha, who inflicted 162 casualties against about 50 of his own, did not regard it as a defeat.",
+   "positions": {
+    "b-roberts": {
+     "at": [
+      28.188,
+      -25.746
+     ]
+    },
+    "bo-botha": {
+     "at": [
+      28.467,
+      -25.783
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-roberts",
+     "type": "march",
+     "path": [
+      [
+       26.216,
+       -29.116
+      ],
+      [
+       26.8,
+       -28.4
+      ],
+      [
+       27.236,
+       -27.653
+      ],
+      [
+       27.926,
+       -26.675
+      ],
+      [
+       28.05,
+       -26.205
+      ],
+      [
+       28.188,
+       -25.746
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1900,
+    "month": 5,
+    "end": {
+     "year": 1900,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     27.6,
+     -27.0
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "South African Republic",
+     "wikidata": "Q550374",
+     "role": "capital taken",
+     "show": true
+    },
+    {
+     "name": "Louis Botha",
+     "wikidata": "Q159397",
+     "role": "fought at Diamond Hill"
+    }
+   ],
+   "features": {
+    "pretoria": {
+     "active": true,
+     "state": "captured",
+     "by": "british"
+    },
+    "joburg": {
+     "active": true,
+     "state": "captured",
+     "by": "british"
+    },
+    "r-route": {
+     "line": [
+      [
+       24.628,
+       -29.038
+      ],
+      [
+       24.88,
+       -29.3
+      ],
+      [
+       24.94,
+       -29.0
+      ],
+      [
+       25.093,
+       -28.983
+      ],
+      [
+       25.3465,
+       -28.9917
+      ],
+      [
+       25.6,
+       -29.0
+      ],
+      [
+       25.9078,
+       -29.0584
+      ],
+      [
+       26.216,
+       -29.116
+      ],
+      [
+       26.4116,
+       -28.8776
+      ],
+      [
+       26.6062,
+       -28.6389
+      ],
+      [
+       26.8,
+       -28.4
+      ],
+      [
+       26.946,
+       -28.1512
+      ],
+      [
+       27.0913,
+       -27.9022
+      ],
+      [
+       27.236,
+       -27.653
+      ],
+      [
+       27.4096,
+       -27.4088
+      ],
+      [
+       27.5825,
+       -27.1644
+      ],
+      [
+       27.7546,
+       -26.9198
+      ],
+      [
+       27.926,
+       -26.675
+      ],
+      [
+       27.9881,
+       -26.44
+      ],
+      [
+       28.05,
+       -26.205
+      ],
+      [
+       28.1191,
+       -25.9755
+      ],
+      [
+       28.188,
+       -25.746
+      ]
+     ]
+    },
+    "occupied": {
+     "area": [
+      [
+       26.374,
+       -30.1569
+      ],
+      [
+       26.1982,
+       -30.3163
+      ],
+      [
+       25.9475,
+       -30.3569
+      ],
+      [
+       21.9338,
+       -29.8549
+      ],
+      [
+       21.6601,
+       -29.7051
+      ],
+      [
+       21.5948,
+       -29.4302
+      ],
+      [
+       21.7762,
+       -29.1981
+      ],
+      [
+       27.955,
+       -25.4542
+      ],
+      [
+       28.1651,
+       -25.3869
+      ],
+      [
+       28.3136,
+       -25.4046
+      ],
+      [
+       28.4973,
+       -25.5187
+      ],
+      [
+       28.5845,
+       -25.7041
+      ],
+      [
+       28.4372,
+       -26.2984
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "kruger-flight",
+   "title": "Bergendal, Kruger's flight and the Brandwater Basin",
+   "time": "July to October 1900",
+   "narrative": "President Kruger and the Transvaal government had withdrawn to the eastern Transvaal. Roberts, joined by Buller's troops from Natal, broke the last Boer defensive position at Bergendal on 26 August, or 27 August by another account, in a battle dated 21 to 27 August, and Kruger sought asylum in Portuguese East Africa; in October he left aboard the Dutch warship De Gelderland. Botha's core of fighters broke back through the Drakensberg onto the highveld. In the Brandwater Basin Hunter trapped the Free State Boers, and 4,500 surrendered, but De Wet and President Steyn had already left. The hard core of the Boer armies and their most determined leaders remained at large.",
+   "positions": {
+    "b-maf": {
+     "state": "hidden"
+    },
+    "b-roberts": {
+     "at": [
+      31.956,
+      -25.433
+     ]
+    },
+    "b-natal": {
+     "at": [
+      30.11,
+      -25.801946
+     ]
+    },
+    "kruger": {
+     "at": [
+      32.573,
+      -25.969
+     ]
+    },
+    "bo-dewet": {
+     "at": [
+      27.0,
+      -26.7
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-roberts",
+     "type": "march",
+     "path": [
+      [
+       28.188,
+       -25.746
+      ],
+      [
+       29.5,
+       -25.7
+      ],
+      [
+       30.2,
+       -25.7
+      ],
+      [
+       31.956,
+       -25.433
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "b-natal",
+     "type": "march",
+     "path": [
+      [
+       29.782,
+       -28.558
+      ],
+      [
+       30.235,
+       -28.161
+      ],
+      [
+       29.9,
+       -27.0
+      ],
+      [
+       30.11,
+       -25.801946
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "kruger",
+     "type": "march",
+     "path": [
+      [
+       28.188,
+       -25.746
+      ],
+      [
+       29.5,
+       -25.7
+      ],
+      [
+       30.2,
+       -25.7
+      ],
+      [
+       31.956,
+       -25.433
+      ],
+      [
+       32.573,
+       -25.969
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "bo-dewet",
+     "type": "march",
+     "path": [
+      [
+       26.536,
+       -29.157
+      ],
+      [
+       28.0,
+       -28.5
+      ],
+      [
+       27.0,
+       -26.7
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1900,
+    "month": 7,
+    "end": {
+     "year": 1900,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     29.2,
+     -26.8
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Paul Kruger",
+     "wikidata": "Q244407",
+     "role": "left for Portuguese East Africa"
+    },
+    {
+     "name": "Martinus Theunis Steyn",
+     "wikidata": "Q2355196",
+     "role": "Free State president"
+    }
+   ],
+   "features": {
+    "k-route": {
+     "active": true,
+     "line": [
+      [
+       28.188,
+       -25.746
+      ],
+      [
+       28.5161,
+       -25.7356
+      ],
+      [
+       28.8441,
+       -25.7245
+      ],
+      [
+       29.1721,
+       -25.7126
+      ],
+      [
+       29.5,
+       -25.7
+      ],
+      [
+       29.85,
+       -25.7004
+      ],
+      [
+       30.2,
+       -25.7
+      ],
+      [
+       30.5518,
+       -25.6483
+      ],
+      [
+       30.9033,
+       -25.5957
+      ],
+      [
+       31.2545,
+       -25.5423
+      ],
+      [
+       31.6054,
+       -25.4881
+      ],
+      [
+       31.956,
+       -25.433
+      ],
+      [
+       32.1611,
+       -25.612
+      ],
+      [
+       32.3667,
+       -25.7906
+      ],
+      [
+       32.573,
+       -25.969
+      ]
+     ]
+    },
+    "lm": {
+     "active": true
+    },
+    "bergendal": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "guerrilla",
+   "title": "The guerrilla war begins",
+   "time": "September 1900 to 1901",
+   "narrative": "By September 1900 the British nominally held both republics, except the north Transvaal, but controlled only the ground their columns stood on. Roberts's declaration that the war was over proved premature. The Boers fought on in small mobile commandos, and Kitchener, who took over in late 1900, answered with mobile columns that swept the countryside. The British destroyed crops, poisoned wells, burned homesteads and farms, and interned Boer and African civilians in concentration camps. Many of the 90 or so mobile columns mixed British and colonial troops with a large minority of armed Africans, and Boers who changed sides enlisted as National Scouts. In late January 1901 De Wet led a renewed invasion of the Cape Colony, but no general uprising followed, and in March his men narrowly escaped across the Orange.",
+   "positions": {
+    "b-roberts": {
+     "state": "hidden"
+    },
+    "kruger": {
+     "state": "hidden"
+    },
+    "b-natal": {
+     "state": "hidden"
+    },
+    "b-kitch": {
+     "at": [
+      27.185235,
+      -27.653
+     ]
+    },
+    "bo-dewet": {
+     "at": [
+      25.6,
+      -30.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-kitch",
+     "type": "march",
+     "path": [
+      [
+       28.188,
+       -25.746
+      ],
+      [
+       27.8,
+       -26.8
+      ],
+      [
+       27.185235,
+       -27.653
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "bo-dewet",
+     "type": "march",
+     "path": [
+      [
+       27.0,
+       -26.7
+      ],
+      [
+       26.0,
+       -28.4
+      ],
+      [
+       25.6,
+       -30.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1900,
+    "month": 9,
+    "end": {
+     "year": 1901,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     27.0,
+     -27.5
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Herbert Kitchener, 1st Earl Kitchener",
+     "wikidata": "Q216129",
+     "role": "succeeded Roberts"
+    },
+    {
+     "name": "Christiaan de Wet",
+     "wikidata": "Q547828",
+     "role": "Free State guerrilla leader"
+    }
+   ],
+   "features": {
+    "guerr": {
+     "active": true,
+     "area": [
+      [
+       29.87,
+       -28.9552
+      ],
+      [
+       26.1046,
+       -29.5088
+      ],
+      [
+       25.8679,
+       -29.3835
+      ],
+      [
+       25.7758,
+       -29.2426
+      ],
+      [
+       25.7721,
+       -29.0014
+      ],
+      [
+       27.9051,
+       -25.4319
+      ],
+      [
+       28.1617,
+       -25.342
+      ],
+      [
+       28.3447,
+       -25.3668
+      ],
+      [
+       30.65,
+       -26.1184
+      ],
+      [
+       30.857,
+       -26.252
+      ],
+      [
+       30.9504,
+       -26.4649
+      ],
+      [
+       30.9328,
+       -26.6178
+      ],
+      [
+       30.2223,
+       -28.6779
+      ],
+      [
+       30.0514,
+       -28.8866
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "camps",
+   "title": "Concentration camps and scorched earth",
+   "time": "1900 to 1902",
+   "narrative": "The British Army first set up the camps as what it called \"refugee camps\" for families forced from home by the war. When Kitchener took over in late 1900 he brought in new tactics to break the guerrilla campaign, and the influx grew dramatically: as farms were burned and crops destroyed under the scorched-earth policy, many tens of thousands of women and children were forcibly moved into concentration camps. In all, 45 tented camps held Boer internees and 64 held black Africans. The camps were poorly administered and grew overcrowded, and conditions were terrible: neglect, bad sanitation and meagre rations led to malnutrition and to measles, typhoid and dysentery, to which children were especially vulnerable. A report after the war counted 27,927 Boer dead in the camps, 24,074 of them children under 16; about one in four Boer inmates died. Few records were kept of the black Africans interned, and the precise number of their dead is unknown. Emily Hobhouse made the conditions known in Britain. Most Boer prisoners of war were sent overseas to camps across the British Empire.",
+   "date": {
+    "year": 1900,
+    "month": 11,
+    "end": {
+     "year": 1902,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     27.5,
+     -27.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Herbert Kitchener, 1st Earl Kitchener",
+     "wikidata": "Q216129",
+     "role": "expanded the system"
+    }
+   ],
+   "features": {
+    "campzone": {
+     "active": true,
+     "area": [
+      [
+       27.3737,
+       -30.1119
+      ],
+      [
+       27.1074,
+       -30.2399
+      ],
+      [
+       26.7129,
+       -30.1746
+      ],
+      [
+       25.8494,
+       -29.4321
+      ],
+      [
+       25.7333,
+       -29.2729
+      ],
+      [
+       25.7026,
+       -29.0861
+      ],
+      [
+       25.7622,
+       -28.9048
+      ],
+      [
+       27.744,
+       -25.5413
+      ],
+      [
+       27.9445,
+       -25.3537
+      ],
+      [
+       28.2261,
+       -25.2977
+      ],
+      [
+       28.4951,
+       -25.3918
+      ],
+      [
+       30.3046,
+       -26.6419
+      ],
+      [
+       30.441,
+       -26.782
+      ],
+      [
+       30.5013,
+       -27.0527
+      ],
+      [
+       30.3724,
+       -27.3038
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "blockhouses",
+   "title": "Blockhouses and drives",
+   "time": "1901 to early 1902",
+   "narrative": "To restrict the commandos' movement the British built over 8,000 blockhouses along railways and roads, each holding six to eight soldiers under a non-commissioned officer, costing 800 to 1,000 pounds and taking three months to build. More than 50,000 British troops did blockhouse duty, against roughly 30,000 Boers in the field, and up to 16,000 Africans served as armed guards. Barbed wire joined the lines, and the new drives swept areas the lines enclosed. By early 1902 better intelligence and these methods were reducing the Boers' fighting strength and freedom of manoeuvre.",
+   "date": {
+    "year": 1901,
+    "month": 6,
+    "end": {
+     "year": 1902,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     27.3,
+     -27.6
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Herbert Kitchener, 1st Earl Kitchener",
+     "wikidata": "Q216129",
+     "role": "directed the system"
+    }
+   ],
+   "features": {
+    "blockline": {
+     "active": true,
+     "line": [
+      [
+       28.188,
+       -25.746
+      ],
+      [
+       28.1191,
+       -25.9755
+      ],
+      [
+       28.05,
+       -26.205
+      ],
+      [
+       27.9881,
+       -26.44
+      ],
+      [
+       27.926,
+       -26.675
+      ],
+      [
+       27.7546,
+       -26.9198
+      ],
+      [
+       27.5825,
+       -27.1644
+      ],
+      [
+       27.4096,
+       -27.4088
+      ],
+      [
+       27.236,
+       -27.653
+      ],
+      [
+       27.0342,
+       -27.9462
+      ],
+      [
+       26.8314,
+       -28.2391
+      ],
+      [
+       26.6274,
+       -28.5317
+      ],
+      [
+       26.4223,
+       -28.824
+      ],
+      [
+       26.216,
+       -29.116
+      ],
+      [
+       25.9106,
+       -29.1114
+      ],
+      [
+       25.6053,
+       -29.106
+      ],
+      [
+       25.3,
+       -29.1
+      ],
+      [
+       25.0315,
+       -28.9193
+      ],
+      [
+       24.764,
+       -28.738
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "west-and-cape",
+   "title": "Western Transvaal and the Cape",
+   "time": "September 1901 to March 1902",
+   "narrative": "In the western Transvaal the Boer commandos were very active after September 1901: Koos de la Rey's forces attacked British camps and outposts at Moedwil on 30 September and Driefontein on 24 October. Accounts of the outcome differ: in one, his forces were forced to withdraw when the British resisted strongly; in another, both are counted among De la Rey's victories. In the Cape Colony, where no general uprising had followed the early invasion, De Wet had left Kritzinger and Gideon Scheepers to carry on the guerrilla campaign, and the fighting there was among the least chivalrous of the war. Smuts entered the Cape in September 1901 and eventually led about 3,000 men, many of them Cape rebels. Several captured Boers, including Lotter and Scheepers, were executed by the British for treason or for capital crimes such as the murder of British prisoners or unarmed civilians.",
+   "positions": {
+    "bo-delarey": {
+     "at": [
+      26.2,
+      -26.1
+     ]
+    },
+    "bo-smuts": {
+     "at": [
+      25.5,
+      -31.4
+     ]
+    }
+   },
+   "date": {
+    "year": 1901,
+    "month": 9,
+    "end": {
+     "year": 1902,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     25.0,
+     -28.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Koos de la Rey",
+     "wikidata": "Q380938",
+     "role": "western Transvaal"
+    },
+    {
+     "name": "Jan Smuts",
+     "wikidata": "Q214321",
+     "role": "raided the Cape"
+    }
+   ],
+   "features": {
+    "westcape": {
+     "active": true,
+     "area": [
+      [
+       25.7605,
+       -31.553
+      ],
+      [
+       25.5461,
+       -31.6669
+      ],
+      [
+       25.3022,
+       -31.6106
+      ],
+      [
+       23.3008,
+       -30.2076
+      ],
+      [
+       23.2216,
+       -30.1214
+      ],
+      [
+       23.1921,
+       -29.9596
+      ],
+      [
+       25.9423,
+       -25.9617
+      ],
+      [
+       26.0743,
+       -25.8551
+      ],
+      [
+       26.25,
+       -25.834
+      ],
+      [
+       26.4084,
+       -25.9058
+      ],
+      [
+       26.4941,
+       -26.0456
+      ],
+      [
+       27.31,
+       -29.4973
+      ],
+      [
+       27.2578,
+       -29.6501
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "peace",
+   "title": "Vereeniging",
+   "time": "May 1902",
+   "narrative": "By May 1902 about 15,000 Boer fighters, almost half the Boer strength, were still in the field, but Britain was running short of time, patience and money, and Boer women and children were dying in the camps. The British had offered terms before, notably in March 1901, but Botha and the bitter-enders rejected them. The last Boers surrendered in late May. Sixty Boer delegates debated the terms at Vereeniging and on 31 May voted 54 to 6 to accept them, and the Treaty of Vereeniging was signed that day at Melrose House in Pretoria. The republics were placed within the British Empire; the Boers received 3,000,000 pounds for reconstruction and the promise of limited self-government, granted in 1906 and 1907.",
+   "positions": {
+    "bo-smuts": {
+     "state": "hidden"
+    },
+    "bo-delarey": {
+     "state": "hidden"
+    },
+    "b-kitch": {
+     "at": [
+      28.188,
+      -25.746
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-kitch",
+     "type": "march",
+     "path": [
+      [
+       27.185235,
+       -27.653
+      ],
+      [
+       28.188,
+       -25.746
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1902,
+    "month": 5,
+    "end": {
+     "year": 1902,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     27.8,
+     -26.8
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Treaty of Vereeniging",
+     "wikidata": "Q927606",
+     "role": "ended the war"
+    },
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "show": true
+    }
+   ],
+   "features": {
+    "ver": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

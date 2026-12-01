@@ -1,0 +1,2781 @@
+{
+ "schema": 3,
+ "slug": "seljuk-empire",
+ "kind": "expansion",
+ "entity": {
+  "name": "Seljuk Empire",
+  "wikidata": "Q3708094"
+ },
+ "title": "The Seljuk Empire's rise, 1037–1092",
+ "date_label": "1037–1092",
+ "year": 1037,
+ "period": {
+  "start": {
+   "year": 1037
+  },
+  "end": {
+   "year": 1092,
+   "month": 11
+  }
+ },
+ "camera": {
+  "center": [
+   48.0,
+   37.0
+  ],
+  "zoom": 3.6
+ },
+ "intro": "The Seljuks were a Qiniq clan of Oghuz Turks, led by Tughril and Chaghri, who moved from the steppe borders of Transoxiana into Khorasan in the early eleventh century. Within about two decades they took Merv and Nishapur, beat the Ghaznavids at Dandanaqan in 1040, and in 1055 entered Baghdad as protectors of the Abbasid caliph. Under Alp Arslan they went on to Armenia, and in 1071 the defeat of the Byzantine army at Manzikert opened Anatolia to Turkmen settlement. The story follows that rise to 1092, the death of Malik-Shah, when the empire stretched from Anatolia and the Levant to Central Asia.",
+ "outcome": "By Malik-Shah's death in 1092 the Seljuks ruled Iran and Iraq and bordered Byzantium, and Turkmen principalities held much of Anatolia.",
+ "uncertainty": "All marching lines, unit positions and extent regions are reconstructed; none traces a documented route. Kapetron is dated 10 September 1048 in some accounts and 18 September in others, the Saturday on which, according to Skylitzes, Liparit refused to fight; Ibrahim's invasion is usually dated to 1048, though some date it to 1049. Ibn al-Athir's 100,000 captives and 10,000 camel loads of loot are an obvious exaggeration made for propaganda. The fate of Tarchaniotes's detachment before Manzikert is unknown: Islamic sources say Alp Arslan smashed it, Byzantine sources make no mention of such an encounter, and Attaleiates suggests Tarchaniotes fled. Accounts differ on whether the Armenians on the Byzantine side were the first to flee or stood firm. Romanos's army is put at around 40,000, while Matthew of Edessa and Muslim sources give more than 200,000, and later sources greatly exaggerated the troops and casualties; Seljuk strength is put at 35,000–50,000. The Sultanate of Rum is dated to its secession in 1077, but another account has Suleiman gaining Nicaea between 1075 and 1081 and setting up his sultanate about two years later, nominally still a Byzantine vassal; Malik-Shah recognised it as a vassal state in 1084. Accounts differ on who moved the capital from Ray to Isfahan: Malik-Shah in one, Tughril, after he captured Isfahan, in another. The dates of Seljuk entry into Iran are approximate, and the Anatolian principalities' extents by 1075 are schematic.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Seljuk march (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b45309",
+   "label": "Seljuk-held land (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#7c3aed",
+   "label": "Byzantine march",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Seljuk Empire — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Seljuk_Empire",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Manzikert — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Manzikert",
+   "kind": "web"
+  },
+  {
+   "title": "Sultanate of Rum — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sultanate_of_Rum",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Dandanaqan — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Dandanaqan",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Kapetron — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kapetron",
+   "kind": "web"
+  },
+  {
+   "title": "Alp Arslan — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alp_Arslan",
+   "kind": "web"
+  },
+  {
+   "title": "Tughril — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tughril",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "s",
+   "name": "Seljuks",
+   "color": "#b45309",
+   "polity": {
+    "name": "Seljuk Empire",
+    "wikidata": "Q3708094"
+   }
+  },
+  {
+   "id": "b",
+   "name": "Byzantine Empire",
+   "color": "#7c3aed",
+   "polity": {
+    "name": "Byzantine Empire",
+    "wikidata": "Q12544"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "seljuks",
+   "side": "s",
+   "kind": "group",
+   "label": "Tughril's Seljuks"
+  },
+  {
+   "id": "alp",
+   "side": "s",
+   "kind": "army",
+   "label": "Alp Arslan's army"
+  },
+  {
+   "id": "romanos",
+   "side": "b",
+   "kind": "army",
+   "label": "Romanos's army"
+  },
+  {
+   "id": "turkmens",
+   "side": "s",
+   "kind": "group",
+   "label": "Turkmen bands"
+  }
+ ],
+ "features": [
+  {
+   "id": "merv",
+   "kind": "city",
+   "label": "Merv",
+   "at": [
+    62.1925,
+    37.6628
+   ],
+   "active": false,
+   "entity": {
+    "name": "Merv",
+    "wikidata": "Q193325"
+   }
+  },
+  {
+   "id": "nishapur",
+   "kind": "city",
+   "label": "Nishapur",
+   "at": [
+    58.796,
+    36.213
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nishapur",
+    "wikidata": "Q131350"
+   }
+  },
+  {
+   "id": "baghdad",
+   "kind": "city",
+   "label": "Baghdad",
+   "at": [
+    44.387,
+    33.306
+   ],
+   "active": false,
+   "entity": {
+    "name": "Baghdad"
+   }
+  },
+  {
+   "id": "ani",
+   "kind": "city",
+   "label": "Ani",
+   "at": [
+    43.574,
+    40.506
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ani"
+   }
+  },
+  {
+   "id": "isfahan",
+   "kind": "city",
+   "label": "Isfahan",
+   "at": [
+    51.675,
+    32.653
+   ],
+   "active": false,
+   "entity": {
+    "name": "Isfahan",
+    "wikidata": "Q42053"
+   }
+  },
+  {
+   "id": "nicaea",
+   "kind": "city",
+   "label": "Nicaea",
+   "at": [
+    29.722,
+    40.43
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nicaea"
+   }
+  },
+  {
+   "id": "dandanaqan",
+   "kind": "site",
+   "label": "Dandanaqan, 1040",
+   "at": [
+    61.345,
+    37.392
+   ],
+   "entity": {
+    "name": "Battle of Dandanaqan",
+    "wikidata": "Q26493"
+   },
+   "active": false
+  },
+  {
+   "id": "kapetron",
+   "kind": "site",
+   "label": "Kapetron, 1048",
+   "at": [
+    41.676,
+    39.98
+   ],
+   "entity": {
+    "name": "Battle of Kapetron",
+    "wikidata": "Q2628015"
+   },
+   "active": false
+  },
+  {
+   "id": "manzikert",
+   "kind": "site",
+   "label": "Manzikert, 1071",
+   "at": [
+    42.54,
+    39.15
+   ],
+   "entity": {
+    "name": "Battle of Manzikert",
+    "wikidata": "Q200032"
+   },
+   "active": false
+  },
+  {
+   "id": "route1",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Seljuk advance, 1037–38",
+   "line": [
+    [
+     58.344,
+     37.946
+    ],
+    [
+     58.6775,
+     37.8187
+    ],
+    [
+     59.0099,
+     37.6904
+    ],
+    [
+     59.3411,
+     37.5612
+    ],
+    [
+     59.6711,
+     37.431
+    ],
+    [
+     60.0,
+     37.3
+    ],
+    [
+     60.4368,
+     37.3758
+    ],
+    [
+     60.8744,
+     37.45
+    ],
+    [
+     61.313,
+     37.5225
+    ],
+    [
+     61.7523,
+     37.5935
+    ],
+    [
+     62.1925,
+     37.6628
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "s"
+  },
+  {
+   "id": "route2",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "To Dandanaqan, 1040",
+   "line": [
+    [
+     58.796,
+     36.213
+    ],
+    [
+     59.1195,
+     36.4111
+    ],
+    [
+     59.4447,
+     36.6083
+    ],
+    [
+     59.7715,
+     36.8046
+    ],
+    [
+     60.1,
+     37.0
+    ],
+    [
+     60.5136,
+     37.1321
+    ],
+    [
+     60.9286,
+     37.2628
+    ],
+    [
+     61.345,
+     37.392
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "s"
+  },
+  {
+   "id": "route3",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Tughril to Baghdad, 1055",
+   "line": [
+    [
+     58.796,
+     36.213
+    ],
+    [
+     58.3742,
+     36.2175
+    ],
+    [
+     57.9524,
+     36.2205
+    ],
+    [
+     57.5306,
+     36.222
+    ],
+    [
+     57.1088,
+     36.222
+    ],
+    [
+     56.6869,
+     36.2206
+    ],
+    [
+     56.2651,
+     36.2177
+    ],
+    [
+     55.8434,
+     36.2132
+    ],
+    [
+     55.4216,
+     36.2074
+    ],
+    [
+     55.0,
+     36.2
+    ],
+    [
+     54.6011,
+     36.1383
+    ],
+    [
+     54.2029,
+     36.0754
+    ],
+    [
+     53.8054,
+     36.0111
+    ],
+    [
+     53.4084,
+     35.9455
+    ],
+    [
+     53.0122,
+     35.8786
+    ],
+    [
+     52.6166,
+     35.8104
+    ],
+    [
+     52.2217,
+     35.7409
+    ],
+    [
+     51.8275,
+     35.6701
+    ],
+    [
+     51.434,
+     35.598
+    ],
+    [
+     51.1046,
+     35.4402
+    ],
+    [
+     50.7765,
+     35.2814
+    ],
+    [
+     50.4497,
+     35.1218
+    ],
+    [
+     50.1242,
+     34.9613
+    ],
+    [
+     49.8,
+     34.8
+    ],
+    [
+     49.3723,
+     34.8015
+    ],
+    [
+     48.9447,
+     34.8015
+    ],
+    [
+     48.517,
+     34.8
+    ],
+    [
+     48.1782,
+     34.669
+    ],
+    [
+     47.8404,
+     34.537
+    ],
+    [
+     47.5037,
+     34.4041
+    ],
+    [
+     47.168,
+     34.2703
+    ],
+    [
+     46.8335,
+     34.1356
+    ],
+    [
+     46.5,
+     34.0
+    ],
+    [
+     46.1455,
+     33.8868
+    ],
+    [
+     45.7919,
+     33.7727
+    ],
+    [
+     45.4392,
+     33.6575
+    ],
+    [
+     45.0875,
+     33.5413
+    ],
+    [
+     44.7368,
+     33.4242
+    ],
+    [
+     44.387,
+     33.306
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "s"
+  },
+  {
+   "id": "route4",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Alp Arslan to Ani, 1064",
+   "line": [
+    [
+     58.796,
+     36.213
+    ],
+    [
+     58.3601,
+     36.1893
+    ],
+    [
+     57.9245,
+     36.1641
+    ],
+    [
+     57.4891,
+     36.1373
+    ],
+    [
+     57.0541,
+     36.1089
+    ],
+    [
+     56.6194,
+     36.0789
+    ],
+    [
+     56.185,
+     36.0474
+    ],
+    [
+     55.751,
+     36.0143
+    ],
+    [
+     55.3174,
+     35.9796
+    ],
+    [
+     54.8841,
+     35.9434
+    ],
+    [
+     54.4513,
+     35.9056
+    ],
+    [
+     54.0188,
+     35.8663
+    ],
+    [
+     53.5868,
+     35.8254
+    ],
+    [
+     53.1553,
+     35.783
+    ],
+    [
+     52.7242,
+     35.7391
+    ],
+    [
+     52.2937,
+     35.6936
+    ],
+    [
+     51.8636,
+     35.6466
+    ],
+    [
+     51.434,
+     35.598
+    ],
+    [
+     51.0843,
+     35.7762
+    ],
+    [
+     50.7331,
+     35.9533
+    ],
+    [
+     50.3802,
+     36.1294
+    ],
+    [
+     50.0258,
+     36.3045
+    ],
+    [
+     49.6698,
+     36.4785
+    ],
+    [
+     49.3122,
+     36.6515
+    ],
+    [
+     48.953,
+     36.8234
+    ],
+    [
+     48.5922,
+     36.9942
+    ],
+    [
+     48.2298,
+     37.1639
+    ],
+    [
+     47.8657,
+     37.3325
+    ],
+    [
+     47.5,
+     37.5
+    ],
+    [
+     47.2012,
+     37.6446
+    ],
+    [
+     46.9013,
+     37.7885
+    ],
+    [
+     46.6003,
+     37.9316
+    ],
+    [
+     46.298,
+     38.074
+    ],
+    [
+     46.0425,
+     38.3603
+    ],
+    [
+     45.785,
+     38.6461
+    ],
+    [
+     45.5254,
+     38.9313
+    ],
+    [
+     45.2638,
+     39.216
+    ],
+    [
+     45.0,
+     39.5
+    ],
+    [
+     44.7181,
+     39.7026
+    ],
+    [
+     44.4346,
+     39.9045
+    ],
+    [
+     44.1495,
+     40.1057
+    ],
+    [
+     43.8626,
+     40.3062
+    ],
+    [
+     43.574,
+     40.506
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "s"
+  },
+  {
+   "id": "route5",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Romanos's march, 1071",
+   "line": [
+    [
+     37.04,
+     39.747
+    ],
+    [
+     37.4717,
+     39.7608
+    ],
+    [
+     37.9036,
+     39.773
+    ],
+    [
+     38.3356,
+     39.7836
+    ],
+    [
+     38.7678,
+     39.7926
+    ],
+    [
+     39.2,
+     39.8
+    ],
+    [
+     39.6141,
+     39.8241
+    ],
+    [
+     40.0284,
+     39.8468
+    ],
+    [
+     40.443,
+     39.868
+    ],
+    [
+     40.8579,
+     39.8878
+    ],
+    [
+     41.273,
+     39.906
+    ],
+    [
+     41.5874,
+     39.7034
+    ],
+    [
+     41.9,
+     39.5
+    ],
+    [
+     42.2208,
+     39.3254
+    ],
+    [
+     42.54,
+     39.15
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "b"
+  },
+  {
+   "id": "khorasan",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Khorasan held, c. 1040",
+   "area": [
+    [
+     59.1195,
+     35.7412
+    ],
+    [
+     58.6366,
+     35.6891
+    ],
+    [
+     58.4109,
+     35.7725
+    ],
+    [
+     58.1792,
+     36.0061
+    ],
+    [
+     57.6598,
+     37.943
+    ],
+    [
+     57.7144,
+     38.1591
+    ],
+    [
+     57.8749,
+     38.3398
+    ],
+    [
+     58.1149,
+     38.4546
+    ],
+    [
+     58.3938,
+     38.4841
+    ],
+    [
+     62.2702,
+     38.1988
+    ],
+    [
+     62.7288,
+     37.9971
+    ],
+    [
+     62.869,
+     37.5988
+    ],
+    [
+     62.6129,
+     37.2389
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "s"
+  },
+  {
+   "id": "west",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Western lands, from 1055",
+   "area": [
+    [
+     52.1547,
+     32.6791
+    ],
+    [
+     52.0341,
+     32.3845
+    ],
+    [
+     51.7953,
+     32.2613
+    ],
+    [
+     51.6077,
+     32.2524
+    ],
+    [
+     44.3526,
+     32.9026
+    ],
+    [
+     44.0139,
+     33.0487
+    ],
+    [
+     43.9063,
+     33.3551
+    ],
+    [
+     44.0261,
+     33.5761
+    ],
+    [
+     44.1836,
+     33.6731
+    ],
+    [
+     48.3531,
+     35.1818
+    ],
+    [
+     51.4811,
+     36.0008
+    ],
+    [
+     51.755,
+     35.9077
+    ],
+    [
+     51.9143,
+     35.7049
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "s"
+  },
+  {
+   "id": "armenia",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Armenia, 1064",
+   "area": [
+    [
+     46.8119,
+     38.0656
+    ],
+    [
+     46.7223,
+     37.8463
+    ],
+    [
+     46.583,
+     37.7375
+    ],
+    [
+     46.3048,
+     37.6694
+    ],
+    [
+     46.1123,
+     37.6968
+    ],
+    [
+     42.279,
+     38.7999
+    ],
+    [
+     42.0365,
+     39.0448
+    ],
+    [
+     42.0451,
+     39.2793
+    ],
+    [
+     43.1148,
+     40.7116
+    ],
+    [
+     43.3303,
+     40.866
+    ],
+    [
+     46.3245,
+     41.0838
+    ],
+    [
+     46.5429,
+     41.0603
+    ],
+    [
+     46.8013,
+     40.9084
+    ],
+    [
+     46.8934,
+     40.6711
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "s"
+  },
+  {
+   "id": "anatolia",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Turkmen Anatolia, to c. 1075",
+   "area": [
+    [
+     32.589,
+     37.5217
+    ],
+    [
+     32.3423,
+     37.5334
+    ],
+    [
+     32.1395,
+     37.6455
+    ],
+    [
+     29.3663,
+     40.1941
+    ],
+    [
+     29.2503,
+     40.453
+    ],
+    [
+     29.4079,
+     40.6991
+    ],
+    [
+     29.7492,
+     40.7888
+    ],
+    [
+     42.6326,
+     39.5019
+    ],
+    [
+     42.8764,
+     39.3977
+    ],
+    [
+     42.9986,
+     39.2047
+    ],
+    [
+     42.9068,
+     38.9307
+    ],
+    [
+     42.5887,
+     38.7929
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "s"
+  }
+ ],
+ "steps": [
+  {
+   "id": "merv-nishapur",
+   "title": "Merv and Nishapur taken",
+   "time": "1037–1038",
+   "narrative": "Seljuk's Oghuz clan had converted to Islam in 985 on the banks of the Syr Darya, near Jend. Led by Musa and his nephews Tughril and Chaghri, Turkmen groups moved south through Transoxiana in the decades after about 1020. Around 1034 they were beaten by the Oghuz Yabghu Ali Tegin and fled; in 1035 the killing of the Ghaznavid governor Harun, who had sheltered them, sent them south across the Karakum. They turned from Merv to Nisa, then pushed into Khorasan, and in 1037–1038 Tughril and Chaghri captured Merv and Nishapur from the Ghaznavids.",
+   "positions": {
+    "seljuks": {
+     "at": [
+      58.796,
+      36.213
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "seljuks",
+     "type": "march",
+     "path": [
+      [
+       58.344,
+       37.946
+      ],
+      [
+       60.0,
+       37.3
+      ],
+      [
+       62.1925,
+       37.6628
+      ],
+      [
+       60.5,
+       36.8
+      ],
+      [
+       58.796,
+       36.213
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1037,
+    "end": {
+     "year": 1038
+    }
+   },
+   "camera": {
+    "center": [
+     59.5,
+     37.3
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Seljuk Empire",
+     "wikidata": "Q3708094",
+     "role": "the new power",
+     "show": true
+    },
+    {
+     "name": "Ghaznavid Empire",
+     "wikidata": "Q249578",
+     "role": "lost Merv and Nishapur",
+     "show": true
+    },
+    {
+     "name": "Tughril I",
+     "wikidata": "Q144565",
+     "role": "leader"
+    },
+    {
+     "name": "Chaghri Beg",
+     "wikidata": "Q870223",
+     "role": "co-leader"
+    },
+    {
+     "name": "Merv",
+     "wikidata": "Q193325",
+     "role": "captured"
+    },
+    {
+     "name": "Nishapur",
+     "wikidata": "Q131350",
+     "role": "captured"
+    }
+   ],
+   "features": {
+    "route1": {
+     "active": true,
+     "line": [
+      [
+       58.344,
+       37.946
+      ],
+      [
+       58.6775,
+       37.8187
+      ],
+      [
+       59.0099,
+       37.6904
+      ],
+      [
+       59.3411,
+       37.5612
+      ],
+      [
+       59.6711,
+       37.431
+      ],
+      [
+       60.0,
+       37.3
+      ],
+      [
+       60.4368,
+       37.3758
+      ],
+      [
+       60.8744,
+       37.45
+      ],
+      [
+       61.313,
+       37.5225
+      ],
+      [
+       61.7523,
+       37.5935
+      ],
+      [
+       62.1925,
+       37.6628
+      ],
+      [
+       61.8509,
+       37.4922
+      ],
+      [
+       61.5108,
+       37.3206
+      ],
+      [
+       61.1724,
+       37.148
+      ],
+      [
+       60.8354,
+       36.9745
+      ],
+      [
+       60.5,
+       36.8
+      ],
+      [
+       60.1571,
+       36.6845
+      ],
+      [
+       59.8153,
+       36.5681
+      ],
+      [
+       59.4745,
+       36.4507
+      ],
+      [
+       59.1347,
+       36.3323
+      ],
+      [
+       58.796,
+       36.213
+      ]
+     ]
+    },
+    "khorasan": {
+     "active": true,
+     "area": [
+      [
+       59.1195,
+       35.7412
+      ],
+      [
+       58.6366,
+       35.6891
+      ],
+      [
+       58.4109,
+       35.7725
+      ],
+      [
+       58.1792,
+       36.0061
+      ],
+      [
+       57.6598,
+       37.943
+      ],
+      [
+       57.7144,
+       38.1591
+      ],
+      [
+       57.8749,
+       38.3398
+      ],
+      [
+       58.1149,
+       38.4546
+      ],
+      [
+       58.3938,
+       38.4841
+      ],
+      [
+       62.2702,
+       38.1988
+      ],
+      [
+       62.7288,
+       37.9971
+      ],
+      [
+       62.869,
+       37.5988
+      ],
+      [
+       62.6129,
+       37.2389
+      ]
+     ]
+    },
+    "merv": {
+     "active": true,
+     "state": "captured",
+     "by": "s"
+    },
+    "nishapur": {
+     "active": true,
+     "state": "captured",
+     "by": "s"
+    }
+   }
+  },
+  {
+   "id": "dandanaqan",
+   "title": "Dandanaqan, 1040",
+   "time": "May 1040",
+   "narrative": "The Seljuks repeatedly raided and traded territory with the Ghaznavid sultan Masud I across Khorasan and Balkh. In 1040, at the Battle of Dandanaqan near Merv, they decisively defeated him, and he abandoned most of his western territories. The victors then employed Khorasanians and set up a Persian bureaucracy to administer their new polity, with Tughril as nominal overlord and his brother Chaghri co-ruling.",
+   "positions": {
+    "seljuks": {
+     "at": [
+      61.345,
+      37.392
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "seljuks",
+     "type": "march",
+     "path": [
+      [
+       58.796,
+       36.213
+      ],
+      [
+       60.1,
+       37.0
+      ],
+      [
+       61.345,
+       37.392
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1040,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     60.5,
+     37.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Seljuk Empire",
+     "wikidata": "Q3708094",
+     "show": true
+    },
+    {
+     "name": "Ghaznavid Empire",
+     "wikidata": "Q249578",
+     "role": "defeated",
+     "show": true
+    },
+    {
+     "name": "Battle of Dandanaqan",
+     "wikidata": "Q26493",
+     "role": "decisive victory"
+    }
+   ],
+   "features": {
+    "route2": {
+     "active": true,
+     "line": [
+      [
+       58.796,
+       36.213
+      ],
+      [
+       59.1195,
+       36.4111
+      ],
+      [
+       59.4447,
+       36.6083
+      ],
+      [
+       59.7715,
+       36.8046
+      ],
+      [
+       60.1,
+       37.0
+      ],
+      [
+       60.5136,
+       37.1321
+      ],
+      [
+       60.9286,
+       37.2628
+      ],
+      [
+       61.345,
+       37.392
+      ]
+     ]
+    },
+    "dandanaqan": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "recognition",
+   "title": "A caliph's diploma",
+   "time": "1046",
+   "narrative": "After Dandanaqan, Tughril and the Seljuk leadership wrote to the Abbasid caliph al-Qaim asking for an official decree of authority, and by 1046 the caliph had sent Tughril a diploma recognising Seljuk rule over Khorasan. Al-Qaim's reign saw the end of the dominance of the Shia Buyid amirs over the caliphate; the Seljuks were pious Sunnis.",
+   "positions": {
+    "seljuks": {
+     "at": [
+      58.796,
+      36.213
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "seljuks",
+     "type": "march",
+     "path": [
+      [
+       61.345,
+       37.392
+      ],
+      [
+       60.1,
+       37.0
+      ],
+      [
+       58.796,
+       36.213
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1046
+   },
+   "camera": {
+    "center": [
+     52.0,
+     35.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Seljuk Empire",
+     "wikidata": "Q3708094",
+     "show": true
+    },
+    {
+     "name": "Abbasid Caliphate",
+     "wikidata": "Q12536",
+     "role": "recognised Seljuk rule",
+     "show": true
+    },
+    {
+     "name": "Al-Qa'im",
+     "wikidata": "Q293626",
+     "role": "caliph"
+    },
+    {
+     "name": "Buyid dynasty",
+     "wikidata": "Q273874",
+     "role": "rulers of Iraq"
+    }
+   ],
+   "features": {
+    "baghdad": {
+     "active": true
+    },
+    "nishapur": {
+     "state": "held"
+    },
+    "merv": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "kapetron",
+   "title": "Raids on Byzantine Iberia",
+   "time": "1048",
+   "narrative": "In 1048–1049 the Seljuks, commanded by Ibrahim Yinal, Tughril's uterine brother, made their first incursion into the Byzantine frontier region of Iberia. In September 1048 they met a combined Byzantine and Georgian army, the Georgians under Liparit IV of Kldekari, at the Battle of Kapetron; Ibn al-Athir put the allied army at 50,000 and Aristakes Lastivertsi at 60,000, figures modern historians consider clearly exaggerated. In a night battle the allies repelled the Turks, but Ibrahim captured Liparit and returned to Ray with enormous plunder. In 1051–1052 the Byzantine magnate Eustathios Boilas described the devastated land as foul and unmanageable, inhabited by snakes and scorpions, and the Arab chronicler Ibn al-Athir wrote that Ibrahim brought back 100,000 captives and 10,000 camel loads of loot.",
+   "positions": {
+    "seljuks": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1048,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     44.0,
+     39.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Seljuk Empire",
+     "wikidata": "Q3708094",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "defended the frontier",
+     "show": true
+    },
+    {
+     "name": "Duchy of Kldekari",
+     "wikidata": "Q2920715",
+     "role": "Georgian ally under Liparit IV"
+    },
+    {
+     "name": "Battle of Kapetron",
+     "wikidata": "Q2628015",
+     "role": "inconclusive battle"
+    }
+   ],
+   "features": {
+    "kapetron": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "baghdad",
+   "title": "Tughril enters Baghdad",
+   "time": "1055",
+   "narrative": "In 1055 Tughril entered Baghdad and ended the influence of the Buyid dynasty, acting under a commission from the Abbasid caliph. During the occupation the library built by Sabur ibn Ardashir was burned. Tughril became the first Seljuk ruler to style himself sultan and protector of the caliphate, and in 1058 the caliph granted him the title King of East and West. From then on the Abbasids were puppets of the Seljuks, who held Iraq until 1135.",
+   "positions": {
+    "seljuks": {
+     "at": [
+      44.387,
+      33.306
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "seljuks",
+     "type": "march",
+     "path": [
+      [
+       58.796,
+       36.213
+      ],
+      [
+       55.0,
+       36.2
+      ],
+      [
+       51.434,
+       35.598
+      ],
+      [
+       49.8,
+       34.8
+      ],
+      [
+       48.517,
+       34.8
+      ],
+      [
+       46.5,
+       34.0
+      ],
+      [
+       44.387,
+       33.306
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1055
+   },
+   "camera": {
+    "center": [
+     49.0,
+     35.2
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Seljuk Empire",
+     "wikidata": "Q3708094",
+     "show": true
+    },
+    {
+     "name": "Abbasid Caliphate",
+     "wikidata": "Q12536",
+     "role": "protected, and controlled",
+     "show": true
+    },
+    {
+     "name": "Tughril I",
+     "wikidata": "Q144565",
+     "role": "first sultan"
+    },
+    {
+     "name": "Al-Qa'im",
+     "wikidata": "Q293626",
+     "role": "caliph"
+    },
+    {
+     "name": "Buyid dynasty",
+     "wikidata": "Q273874",
+     "role": "expelled"
+    }
+   ],
+   "features": {
+    "route3": {
+     "active": true,
+     "line": [
+      [
+       58.796,
+       36.213
+      ],
+      [
+       58.3742,
+       36.2175
+      ],
+      [
+       57.9524,
+       36.2205
+      ],
+      [
+       57.5306,
+       36.222
+      ],
+      [
+       57.1088,
+       36.222
+      ],
+      [
+       56.6869,
+       36.2206
+      ],
+      [
+       56.2651,
+       36.2177
+      ],
+      [
+       55.8434,
+       36.2132
+      ],
+      [
+       55.4216,
+       36.2074
+      ],
+      [
+       55.0,
+       36.2
+      ],
+      [
+       54.6011,
+       36.1383
+      ],
+      [
+       54.2029,
+       36.0754
+      ],
+      [
+       53.8054,
+       36.0111
+      ],
+      [
+       53.4084,
+       35.9455
+      ],
+      [
+       53.0122,
+       35.8786
+      ],
+      [
+       52.6166,
+       35.8104
+      ],
+      [
+       52.2217,
+       35.7409
+      ],
+      [
+       51.8275,
+       35.6701
+      ],
+      [
+       51.434,
+       35.598
+      ],
+      [
+       51.1046,
+       35.4402
+      ],
+      [
+       50.7765,
+       35.2814
+      ],
+      [
+       50.4497,
+       35.1218
+      ],
+      [
+       50.1242,
+       34.9613
+      ],
+      [
+       49.8,
+       34.8
+      ],
+      [
+       49.3723,
+       34.8015
+      ],
+      [
+       48.9447,
+       34.8015
+      ],
+      [
+       48.517,
+       34.8
+      ],
+      [
+       48.1782,
+       34.669
+      ],
+      [
+       47.8404,
+       34.537
+      ],
+      [
+       47.5037,
+       34.4041
+      ],
+      [
+       47.168,
+       34.2703
+      ],
+      [
+       46.8335,
+       34.1356
+      ],
+      [
+       46.5,
+       34.0
+      ],
+      [
+       46.1455,
+       33.8868
+      ],
+      [
+       45.7919,
+       33.7727
+      ],
+      [
+       45.4392,
+       33.6575
+      ],
+      [
+       45.0875,
+       33.5413
+      ],
+      [
+       44.7368,
+       33.4242
+      ],
+      [
+       44.387,
+       33.306
+      ]
+     ]
+    },
+    "west": {
+     "active": true,
+     "area": [
+      [
+       52.1547,
+       32.6791
+      ],
+      [
+       52.0341,
+       32.3845
+      ],
+      [
+       51.7953,
+       32.2613
+      ],
+      [
+       51.6077,
+       32.2524
+      ],
+      [
+       44.3526,
+       32.9026
+      ],
+      [
+       44.0139,
+       33.0487
+      ],
+      [
+       43.9063,
+       33.3551
+      ],
+      [
+       44.0261,
+       33.5761
+      ],
+      [
+       44.1836,
+       33.6731
+      ],
+      [
+       48.3531,
+       35.1818
+      ],
+      [
+       51.4811,
+       36.0008
+      ],
+      [
+       51.755,
+       35.9077
+      ],
+      [
+       51.9143,
+       35.7049
+      ]
+     ]
+    },
+    "baghdad": {
+     "state": "captured",
+     "by": "s"
+    }
+   }
+  },
+  {
+   "id": "ani",
+   "title": "Alp Arslan takes Ani",
+   "time": "1064",
+   "narrative": "Alp Arslan, son of Chaghri Beg, expanded Tughril's holdings by adding Armenia and Georgia in 1064. A large Seljuk army attacked the Byzantine theme of Iberia and took Ani after a siege of 25 days; the Byzantines had earlier disbanded the so-called Iberian Army, which Skylitzes put at 50,000 men, and had made a truce with the Seljuks that ran until 1064. Earlier in the same campaign Alp Arslan had entered Georgia, and King Bagrat IV sought a treaty that made the Kingdom of Georgia a Seljuk vassal.",
+   "positions": {
+    "alp": {
+     "at": [
+      43.574,
+      40.506
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "alp",
+     "type": "march",
+     "path": [
+      [
+       58.796,
+       36.213
+      ],
+      [
+       51.434,
+       35.598
+      ],
+      [
+       47.5,
+       37.5
+      ],
+      [
+       46.298,
+       38.074
+      ],
+      [
+       45.0,
+       39.5
+      ],
+      [
+       43.574,
+       40.506
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1064
+   },
+   "camera": {
+    "center": [
+     45.0,
+     39.7
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Seljuk Empire",
+     "wikidata": "Q3708094",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "lost Ani",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Georgia",
+     "wikidata": "Q154667",
+     "role": "made a Seljuk vassal",
+     "show": true
+    },
+    {
+     "name": "Alp Arslan",
+     "wikidata": "Q200193",
+     "role": "sultan"
+    }
+   ],
+   "features": {
+    "route4": {
+     "active": true,
+     "line": [
+      [
+       58.796,
+       36.213
+      ],
+      [
+       58.3601,
+       36.1893
+      ],
+      [
+       57.9245,
+       36.1641
+      ],
+      [
+       57.4891,
+       36.1373
+      ],
+      [
+       57.0541,
+       36.1089
+      ],
+      [
+       56.6194,
+       36.0789
+      ],
+      [
+       56.185,
+       36.0474
+      ],
+      [
+       55.751,
+       36.0143
+      ],
+      [
+       55.3174,
+       35.9796
+      ],
+      [
+       54.8841,
+       35.9434
+      ],
+      [
+       54.4513,
+       35.9056
+      ],
+      [
+       54.0188,
+       35.8663
+      ],
+      [
+       53.5868,
+       35.8254
+      ],
+      [
+       53.1553,
+       35.783
+      ],
+      [
+       52.7242,
+       35.7391
+      ],
+      [
+       52.2937,
+       35.6936
+      ],
+      [
+       51.8636,
+       35.6466
+      ],
+      [
+       51.434,
+       35.598
+      ],
+      [
+       51.0843,
+       35.7762
+      ],
+      [
+       50.7331,
+       35.9533
+      ],
+      [
+       50.3802,
+       36.1294
+      ],
+      [
+       50.0258,
+       36.3045
+      ],
+      [
+       49.6698,
+       36.4785
+      ],
+      [
+       49.3122,
+       36.6515
+      ],
+      [
+       48.953,
+       36.8234
+      ],
+      [
+       48.5922,
+       36.9942
+      ],
+      [
+       48.2298,
+       37.1639
+      ],
+      [
+       47.8657,
+       37.3325
+      ],
+      [
+       47.5,
+       37.5
+      ],
+      [
+       47.2012,
+       37.6446
+      ],
+      [
+       46.9013,
+       37.7885
+      ],
+      [
+       46.6003,
+       37.9316
+      ],
+      [
+       46.298,
+       38.074
+      ],
+      [
+       46.0425,
+       38.3603
+      ],
+      [
+       45.785,
+       38.6461
+      ],
+      [
+       45.5254,
+       38.9313
+      ],
+      [
+       45.2638,
+       39.216
+      ],
+      [
+       45.0,
+       39.5
+      ],
+      [
+       44.7181,
+       39.7026
+      ],
+      [
+       44.4346,
+       39.9045
+      ],
+      [
+       44.1495,
+       40.1057
+      ],
+      [
+       43.8626,
+       40.3062
+      ],
+      [
+       43.574,
+       40.506
+      ]
+     ]
+    },
+    "ani": {
+     "active": true,
+     "state": "captured",
+     "by": "s"
+    },
+    "armenia": {
+     "active": true,
+     "area": [
+      [
+       46.8119,
+       38.0656
+      ],
+      [
+       46.7223,
+       37.8463
+      ],
+      [
+       46.583,
+       37.7375
+      ],
+      [
+       46.3048,
+       37.6694
+      ],
+      [
+       46.1123,
+       37.6968
+      ],
+      [
+       42.279,
+       38.7999
+      ],
+      [
+       42.0365,
+       39.0448
+      ],
+      [
+       42.0451,
+       39.2793
+      ],
+      [
+       43.1148,
+       40.7116
+      ],
+      [
+       43.3303,
+       40.866
+      ],
+      [
+       46.3245,
+       41.0838
+      ],
+      [
+       46.5429,
+       41.0603
+      ],
+      [
+       46.8013,
+       40.9084
+      ],
+      [
+       46.8934,
+       40.6711
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "approach",
+   "title": "Romanos marches east",
+   "time": "June 1071",
+   "narrative": "After Alp Arslan failed to capture Edessa he besieged Aleppo, and the emperor Romanos IV Diogenes saw a chance to recover the fortresses in Armenia. His large and diverse army rested at Sebasteia and reached Theodosiopolis in June 1071. It included regular tagmata, Armenian and Georgian contingents, Norman and Turkic mercenaries and some of the Varangian Guard. Romanos split his force, sending Tarchaniotes toward Khliat while he went on to Manzikert; the sultan was already near and his scouts knew where the emperor was.",
+   "positions": {
+    "romanos": {
+     "at": [
+      42.54,
+      39.15
+     ]
+    },
+    "alp": {
+     "at": [
+      42.6,
+      39.05
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "romanos",
+     "type": "march",
+     "path": [
+      [
+       37.04,
+       39.747
+      ],
+      [
+       39.2,
+       39.8
+      ],
+      [
+       41.273,
+       39.906
+      ],
+      [
+       41.9,
+       39.5
+      ],
+      [
+       42.54,
+       39.15
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "alp",
+     "type": "march",
+     "path": [
+      [
+       37.164,
+       36.199
+      ],
+      [
+       39.5,
+       37.2
+      ],
+      [
+       41.0,
+       38.1
+      ],
+      [
+       42.6,
+       39.05
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1071,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     40.5,
+     38.7
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "advancing",
+     "show": true
+    },
+    {
+     "name": "Seljuk Empire",
+     "wikidata": "Q3708094",
+     "show": true
+    },
+    {
+     "name": "Romanos IV Diogenes",
+     "wikidata": "Q41834",
+     "role": "emperor"
+    },
+    {
+     "name": "Alp Arslan",
+     "wikidata": "Q200193",
+     "role": "sultan"
+    }
+   ],
+   "features": {
+    "route5": {
+     "active": true,
+     "line": [
+      [
+       37.04,
+       39.747
+      ],
+      [
+       37.4717,
+       39.7608
+      ],
+      [
+       37.9036,
+       39.773
+      ],
+      [
+       38.3356,
+       39.7836
+      ],
+      [
+       38.7678,
+       39.7926
+      ],
+      [
+       39.2,
+       39.8
+      ],
+      [
+       39.6141,
+       39.8241
+      ],
+      [
+       40.0284,
+       39.8468
+      ],
+      [
+       40.443,
+       39.868
+      ],
+      [
+       40.8579,
+       39.8878
+      ],
+      [
+       41.273,
+       39.906
+      ],
+      [
+       41.5874,
+       39.7034
+      ],
+      [
+       41.9,
+       39.5
+      ],
+      [
+       42.2208,
+       39.3254
+      ],
+      [
+       42.54,
+       39.15
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "manzikert",
+   "title": "Manzikert, 26 August 1071",
+   "time": "26 August 1071",
+   "narrative": "Romanos took Manzikert on 23 August and was harassed by Seljuk horse archers. On 26 August the Byzantine army advanced on the Seljuks, who disengaged and shot into its wings. As the emperor ordered a withdrawal at nightfall, the rearguard under Andronikos Doukas marched back to camp instead of covering it, and the Seljuks attacked the confused army. The right wing was routed, Bryennios's left wing soon followed, and the remnants of the centre and the Varangians were encircled. Romanos was wounded and captured, the only Byzantine emperor ever made prisoner by a Muslim commander.",
+   "positions": {
+    "romanos": {
+     "at": [
+      42.5,
+      39.2
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "romanos",
+     "type": "rout",
+     "path": [
+      [
+       42.54,
+       39.15
+      ],
+      [
+       42.5,
+       39.2
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1071,
+    "month": 8,
+    "end": {
+     "year": 1071,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     42.5,
+     39.2
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Manzikert",
+     "wikidata": "Q200032",
+     "role": "decisive Seljuk victory"
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "defeated",
+     "show": true
+    },
+    {
+     "name": "Seljuk Empire",
+     "wikidata": "Q3708094",
+     "show": true
+    },
+    {
+     "name": "Alp Arslan",
+     "wikidata": "Q200193",
+     "role": "victor"
+    },
+    {
+     "name": "Romanos IV Diogenes",
+     "wikidata": "Q41834",
+     "role": "captured"
+    }
+   ],
+   "features": {
+    "manzikert": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "Turkmens pour into Anatolia",
+   "time": "1071–1075",
+   "narrative": "Romanos was released after about a week on agreed terms, then deposed and blinded in the civil war that followed. Modern scholars hold that Manzikert was by no means the massacre earlier historians presumed, and that it did not directly change the balance of power; the Byzantine civil war that followed did. Alp Arslan authorised Turkmen generals to carve out principalities in Anatolia as his atabegs, and within two years they held land as far as the Aegean: the Saltukids, Mengujekids, Artuqids, Danishmendis, the Rum Seljuks in the west and Tzachas at Smyrna. By 1080 about 78,000 square kilometres had been gained.",
+   "positions": {
+    "romanos": {
+     "state": "hidden"
+    },
+    "alp": {
+     "state": "hidden"
+    },
+    "turkmens": {
+     "at": [
+      32.492,
+      37.873
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "turkmens",
+     "type": "migrate",
+     "path": [
+      [
+       42.54,
+       39.15
+      ],
+      [
+       40.0,
+       39.5
+      ],
+      [
+       37.04,
+       39.747
+      ],
+      [
+       35.487,
+       38.722
+      ],
+      [
+       32.492,
+       37.873
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1071,
+    "month": 9,
+    "end": {
+     "year": 1075
+    }
+   },
+   "camera": {
+    "center": [
+     36.5,
+     39.0
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Seljuk Empire",
+     "wikidata": "Q3708094",
+     "show": true
+    },
+    {
+     "name": "Byzantine Empire",
+     "wikidata": "Q12544",
+     "role": "losing Anatolia",
+     "show": true
+    },
+    {
+     "name": "Alp Arslan",
+     "wikidata": "Q200193",
+     "role": "authorised the principalities"
+    }
+   ],
+   "features": {
+    "anatolia": {
+     "active": true,
+     "area": [
+      [
+       32.589,
+       37.5217
+      ],
+      [
+       32.3423,
+       37.5334
+      ],
+      [
+       32.1395,
+       37.6455
+      ],
+      [
+       29.3663,
+       40.1941
+      ],
+      [
+       29.2503,
+       40.453
+      ],
+      [
+       29.4079,
+       40.6991
+      ],
+      [
+       29.7492,
+       40.7888
+      ],
+      [
+       42.6326,
+       39.5019
+      ],
+      [
+       42.8764,
+       39.3977
+      ],
+      [
+       42.9986,
+       39.2047
+      ],
+      [
+       42.9068,
+       38.9307
+      ],
+      [
+       42.5887,
+       38.7929
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "malik-shah",
+   "title": "Malik-Shah's golden age",
+   "time": "1072–1087",
+   "narrative": "Under Alp Arslan's son Malik-Shah I and his Persian vizier Nizam al-Mulk, the empire expanded until it bordered China in the east and the Byzantines in the west. Malik-Shah ruled from Isfahan, which had replaced Ray as the capital. Nizam al-Mulk set up the iqta military system and the Nizamiyya of Baghdad, and some contemporary chroniclers called the period the Nizam's state. In 1087 the Abbasid caliph gave Malik-Shah the title Sultan of the East and West. Even so, the Turkmen warlords in Anatolia largely kept their independence.",
+   "date": {
+    "year": 1072,
+    "end": {
+     "year": 1087
+    }
+   },
+   "camera": {
+    "center": [
+     48.0,
+     35.0
+    ],
+    "zoom": 4.3
+   },
+   "entities": [
+    {
+     "name": "Seljuk Empire",
+     "wikidata": "Q3708094",
+     "show": true
+    },
+    {
+     "name": "Abbasid Caliphate",
+     "wikidata": "Q12536",
+     "role": "conferred the title",
+     "show": true
+    },
+    {
+     "name": "Malik-Shah I",
+     "wikidata": "Q311482",
+     "role": "sultan"
+    },
+    {
+     "name": "Nizam al-Mulk",
+     "wikidata": "Q298427",
+     "role": "vizier"
+    },
+    {
+     "name": "Isfahan",
+     "wikidata": "Q42053",
+     "role": "capital"
+    },
+    {
+     "name": "Ray",
+     "wikidata": "Q636188",
+     "role": "earlier capital"
+    }
+   ],
+   "features": {
+    "isfahan": {
+     "active": true,
+     "state": "held"
+    },
+    "west": {
+     "area": [
+      [
+       52.2079,
+       32.6819
+      ],
+      [
+       52.1359,
+       32.4267
+      ],
+      [
+       51.9971,
+       32.295
+      ],
+      [
+       51.6008,
+       32.2085
+      ],
+      [
+       36.314,
+       33.0645
+      ],
+      [
+       35.9222,
+       33.2016
+      ],
+      [
+       35.7712,
+       33.5333
+      ],
+      [
+       36.6244,
+       36.3123
+      ],
+      [
+       36.7787,
+       36.5241
+      ],
+      [
+       37.0496,
+       36.6383
+      ],
+      [
+       51.5027,
+       36.0436
+      ],
+      [
+       51.7982,
+       35.9366
+      ],
+      [
+       51.9686,
+       35.7143
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "rum",
+   "title": "The Sultanate of Rum breaks away",
+   "time": "1077",
+   "narrative": "In 1073 the Seljuk amirs of Ganja, Dvin and Dmanisi invaded Georgia and were beaten by George II, who took Kars, before Amir Ahmad defeated the Georgians at Kvelistsikhe. In the west, Suleiman ibn Qutalmish had begun carving out a state in Anatolia, and in 1077 the Sultanate of Rum seceded from the Seljuk Empire under Suleiman, with its capital first at Nicaea and later at Iconium. Malik-Shah recognised it as a vassal state only in 1084. In 1086 Suleiman died at the Battle of Ain Salm against Malik-Shah's brother Tutush, either in the fighting or by suicide.",
+   "positions": {
+    "turkmens": {
+     "at": [
+      29.722,
+      40.43
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "turkmens",
+     "type": "march",
+     "path": [
+      [
+       32.492,
+       37.873
+      ],
+      [
+       32.492,
+       37.873
+      ],
+      [
+       31.0,
+       39.0
+      ],
+      [
+       29.722,
+       40.43
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1077
+   },
+   "camera": {
+    "center": [
+     34.0,
+     39.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Seljuk Empire",
+     "wikidata": "Q3708094",
+     "show": true
+    },
+    {
+     "name": "Sultanate of Rum",
+     "wikidata": "Q975405",
+     "role": "seceded"
+    },
+    {
+     "name": "Kingdom of Georgia",
+     "wikidata": "Q154667",
+     "role": "resisted",
+     "show": true
+    },
+    {
+     "name": "Suleiman ibn Qutalmish",
+     "wikidata": "Q730338",
+     "role": "founder of Rum"
+    }
+   ],
+   "features": {
+    "nicaea": {
+     "active": true,
+     "state": "held"
+    },
+    "anatolia": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "end-1092",
+   "title": "1092: the vizier and the sultan die",
+   "time": "1092",
+   "narrative": "Nizam al-Mulk was killed in October 1092, and Malik-Shah died in November. The Order of the Assassins under Hasan-i Sabbah had become a force in his reign and, according to many sources, the victims included Nizam al-Mulk. On Malik-Shah's death the empire split as his brother Tutush and his four sons quarrelled over its division; Ahmad Sanjar later ruled most of Iran from Merv. In the long run the Great Seljuks held Iraq until 1135 and lost Khorasan after Sanjar's capture by Turkmens in 1153.",
+   "date": {
+    "year": 1092,
+    "month": 10,
+    "end": {
+     "year": 1092,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     50.0,
+     35.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Seljuk Empire",
+     "wikidata": "Q3708094",
+     "show": true
+    },
+    {
+     "name": "Malik-Shah I",
+     "wikidata": "Q311482",
+     "role": "died"
+    },
+    {
+     "name": "Nizam al-Mulk",
+     "wikidata": "Q298427",
+     "role": "killed"
+    },
+    {
+     "name": "Ahmad Sanjar",
+     "wikidata": "Q337506",
+     "role": "later sultan"
+    }
+   ],
+   "features": {
+    "isfahan": {
+     "state": "held"
+    }
+   }
+  }
+ ]
+}

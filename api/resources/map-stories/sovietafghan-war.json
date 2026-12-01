@@ -1,0 +1,2199 @@
+{
+ "schema": 3,
+ "slug": "sovietafghan-war",
+ "kind": "war",
+ "entity": {
+  "name": "Soviet–Afghan War",
+  "wikidata": "Q83085"
+ },
+ "title": "Soviet–Afghan War, 1979–1989",
+ "date_label": "1979–1989",
+ "year": 1979,
+ "period": {
+  "start": {
+   "year": 1979,
+   "month": 3
+  },
+  "end": {
+   "year": 1996,
+   "month": 9
+  }
+ },
+ "camera": {
+  "center": [
+   66.5,
+   34.2
+  ],
+  "zoom": 5.0
+ },
+ "intro": "The Soviet–Afghan War was fought in Afghanistan from December 1979 to February 1989 between the Soviet Union with the Afghan government and the rebelling Afghan mujahideen. After a coup in 1978 and revolts across the country, Moscow sent the 40th Army in on 25 December 1979, killed Hafizullah Amin in Kabul and installed Babrak Karmal. The Soviets held the cities and roads; the mujahideen held much of the countryside and drew aid through Pakistan from the United States, Saudi Arabia, the United Kingdom, China and others. Under Gorbachev the Soviet Union sought a way out, agreed the Geneva Accords in 1988 and withdrew by 15 February 1989. The Kabul government fell in 1992. Between one and three million Afghans died and millions fled.",
+ "outcome": "The Soviet Union withdrew by 15 February 1989; the Kabul government fought on until April 1992, when the mujahideen took Kabul and a second civil war began.",
+ "uncertainty": "The starting points of the two ground routes of December 1979 (Termez and Kushka) and their roads, the column movements, the refugee roads and all unit positions are reconstructed. The Panjshir, Nuristan and Hazarajat areas are approximate. The reasons for the Soviet decision to invade are not entirely clear; the journalist Patrick Brogan saw it as being sucked in, as the United States was in Vietnam. Moscow's claim that Amin was a CIA agent is widely discredited, and his own request for Soviet help in the north is reported by Colonel General Tukharinov and Merimsky. The Stinger's effect is disputed between Western and Russian analysts. The timing of the second half of the withdrawal varies: one account has it run from 15 November 1988 to 15 February 1989, another says little was withdrawn from September to December 1988, while the Najibullah government tried to keep part of the 40th Army, and that the withdrawal resumed on 27 January 1989. Typhoon's toll is given as 600 of Massoud's fighters killed and wounded, or, by Soviet estimates, over 600 killed; over a thousand civilians in the north are reported killed in it. Afghan deaths are put at between one and three million, or at about three million; civilian deaths are estimated at 562,000 to 2,000,000. Official Soviet fatalities came to 14,453, while in reports by the Russian General Staff the 40th Army's dead exceeded 26,000. Refugees are put at 5.5 million, or 6.2 million in another estimate.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Soviet and Afghan government forces",
+   "style": "dot"
+  },
+  {
+   "swatch": "#15803d",
+   "label": "Mujahideen",
+   "style": "dot"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Soviet routes (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#6b7280",
+   "label": "Refugee roads (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Soviet–Afghan War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Soviet–Afghan_War",
+   "kind": "web"
+  },
+  {
+   "title": "40th Army — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/40th_Army",
+   "kind": "web"
+  },
+  {
+   "title": "Operation Magistral — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Operation_Magistral",
+   "kind": "web"
+  },
+  {
+   "title": "Operation Typhoon (1989) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Operation_Typhoon_(1989)",
+   "kind": "web"
+  },
+  {
+   "title": "Geneva Accords (1988) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Geneva_Accords_(1988)",
+   "kind": "web"
+  },
+  {
+   "title": "Ahmad Shah Massoud — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ahmad_Shah_Massoud",
+   "kind": "web"
+  },
+  {
+   "title": "Mohammad Najibullah — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mohammad_Najibullah",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "sov",
+   "name": "Soviet Union and Afghan government",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Soviet Union",
+    "wikidata": "Q15180"
+   }
+  },
+  {
+   "id": "muj",
+   "name": "Afghan mujahideen",
+   "color": "#15803d"
+  }
+ ],
+ "units": [
+  {
+   "id": "sov-air",
+   "side": "sov",
+   "kind": "army",
+   "label": "Soviet airborne and special forces"
+  },
+  {
+   "id": "sov-n",
+   "side": "sov",
+   "kind": "army",
+   "label": "40th Army, northern column"
+  },
+  {
+   "id": "sov-w",
+   "side": "sov",
+   "kind": "army",
+   "label": "40th Army, western column"
+  },
+  {
+   "id": "muj-pj",
+   "side": "muj",
+   "kind": "group",
+   "label": "Massoud's fighters"
+  },
+  {
+   "id": "muj-e",
+   "side": "muj",
+   "kind": "group",
+   "label": "Pakistan-based fighters"
+  },
+  {
+   "id": "refugees",
+   "side": "muj",
+   "kind": "group",
+   "label": "Afghan refugees"
+  }
+ ],
+ "features": [
+  {
+   "id": "kabul",
+   "kind": "city",
+   "label": "Kabul",
+   "at": [
+    69.166,
+    34.533
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kabul",
+    "wikidata": "Q5838"
+   }
+  },
+  {
+   "id": "herat",
+   "kind": "city",
+   "label": "Herat",
+   "at": [
+    62.203,
+    34.342
+   ],
+   "active": false,
+   "entity": {
+    "name": "Herat",
+    "wikidata": "Q45313"
+   }
+  },
+  {
+   "id": "termez",
+   "kind": "city",
+   "label": "Termez",
+   "at": [
+    67.278,
+    37.224
+   ],
+   "active": false,
+   "entity": {
+    "name": "Termez",
+    "wikidata": "Q491879"
+   }
+  },
+  {
+   "id": "kandahar",
+   "kind": "city",
+   "label": "Kandahar",
+   "at": [
+    65.716,
+    31.621
+   ],
+   "active": false
+  },
+  {
+   "id": "bagram",
+   "kind": "site",
+   "label": "Bagram",
+   "at": [
+    69.234,
+    34.933
+   ],
+   "active": false
+  },
+  {
+   "id": "kushka",
+   "kind": "city",
+   "label": "Kushka",
+   "at": [
+    62.325,
+    35.274
+   ],
+   "active": false
+  },
+  {
+   "id": "shindand",
+   "kind": "city",
+   "label": "Shindand",
+   "at": [
+    62.157,
+    33.306
+   ],
+   "active": false
+  },
+  {
+   "id": "peshawar",
+   "kind": "city",
+   "label": "Peshawar",
+   "at": [
+    71.579,
+    34.012
+   ],
+   "active": false
+  },
+  {
+   "id": "torkham",
+   "kind": "city",
+   "label": "Torkham",
+   "at": [
+    71.1,
+    34.121
+   ],
+   "active": false
+  },
+  {
+   "id": "jalalabad",
+   "kind": "city",
+   "label": "Jalalabad",
+   "at": [
+    70.46,
+    34.43
+   ],
+   "active": false
+  },
+  {
+   "id": "khost",
+   "kind": "city",
+   "label": "Khost",
+   "at": [
+    69.921,
+    33.339
+   ],
+   "active": false
+  },
+  {
+   "id": "gardez",
+   "kind": "city",
+   "label": "Gardez",
+   "at": [
+    69.224,
+    33.601
+   ],
+   "active": false
+  },
+  {
+   "id": "panjshir",
+   "kind": "site",
+   "label": "Panjshir Valley",
+   "at": [
+    69.505,
+    35.302
+   ],
+   "active": false
+  },
+  {
+   "id": "balahissar",
+   "kind": "building",
+   "label": "Bala Hissar",
+   "at": [
+    69.192,
+    34.506
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bala Hissar",
+    "wikidata": "Q804581"
+   }
+  },
+  {
+   "id": "tajbeg",
+   "kind": "building",
+   "label": "Tajbeg Palace",
+   "at": [
+    69.114,
+    34.455
+   ],
+   "active": false
+  },
+  {
+   "id": "r-north",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Northern column, Termez to Kabul (reconstructed)",
+   "line": [
+    [
+     67.278,
+     37.224
+    ],
+    [
+     67.42,
+     37.18
+    ],
+    [
+     67.265,
+     36.9446
+    ],
+    [
+     67.111,
+     36.709
+    ],
+    [
+     67.4005,
+     36.6999
+    ],
+    [
+     67.69,
+     36.69
+    ],
+    [
+     67.8555,
+     36.4751
+    ],
+    [
+     68.02,
+     36.26
+    ],
+    [
+     68.3607,
+     36.1005
+    ],
+    [
+     68.7,
+     35.94
+    ],
+    [
+     68.8692,
+     35.6271
+    ],
+    [
+     69.037,
+     35.314
+    ],
+    [
+     69.17,
+     35.0
+    ],
+    [
+     69.168,
+     34.7665
+    ],
+    [
+     69.166,
+     34.533
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "sov"
+  },
+  {
+   "id": "r-west",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Western column, Kushka to Kandahar (reconstructed)",
+   "line": [
+    [
+     62.325,
+     35.274
+    ],
+    [
+     62.3125,
+     35.037
+    ],
+    [
+     62.3,
+     34.8
+    ],
+    [
+     62.2514,
+     34.571
+    ],
+    [
+     62.203,
+     34.342
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "sov"
+  },
+  {
+   "id": "r-out",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Withdrawal of the western column (reconstructed)",
+   "line": [
+    [
+     62.325,
+     35.274
+    ],
+    [
+     62.3125,
+     35.037
+    ],
+    [
+     62.3,
+     34.8
+    ],
+    [
+     62.2514,
+     34.571
+    ],
+    [
+     62.203,
+     34.342
+    ],
+    [
+     62.1875,
+     33.9967
+    ],
+    [
+     62.1722,
+     33.6513
+    ],
+    [
+     62.157,
+     33.306
+    ],
+    [
+     62.1412,
+     32.994
+    ],
+    [
+     62.1256,
+     32.682
+    ],
+    [
+     62.11,
+     32.37
+    ],
+    [
+     62.522,
+     32.2816
+    ],
+    [
+     62.9333,
+     32.192
+    ],
+    [
+     63.3437,
+     32.1009
+    ],
+    [
+     63.7533,
+     32.0086
+    ],
+    [
+     64.1621,
+     31.915
+    ],
+    [
+     64.57,
+     31.82
+    ],
+    [
+     64.9525,
+     31.7548
+    ],
+    [
+     65.3345,
+     31.6885
+    ],
+    [
+     65.716,
+     31.621
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "sov"
+  },
+  {
+   "id": "r-pak",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Refugee road to Pakistan (reconstructed)",
+   "line": [
+    [
+     69.166,
+     34.533
+    ],
+    [
+     69.5333,
+     34.467
+    ],
+    [
+     69.9,
+     34.4
+    ],
+    [
+     70.1799,
+     34.4153
+    ],
+    [
+     70.46,
+     34.43
+    ],
+    [
+     70.7806,
+     34.2759
+    ],
+    [
+     71.1,
+     34.121
+    ],
+    [
+     71.3397,
+     34.0667
+    ],
+    [
+     71.579,
+     34.012
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-iran",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Refugee road toward Iran (reconstructed)",
+   "line": [
+    [
+     62.203,
+     34.342
+    ],
+    [
+     61.9018,
+     34.4214
+    ],
+    [
+     61.6,
+     34.5
+    ],
+    [
+     61.3502,
+     34.5753
+    ],
+    [
+     61.1,
+     34.65
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "reg-pj",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Panjshir Valley, resistance area",
+   "area": [
+    [
+     69.4036,
+     35.0121
+    ],
+    [
+     69.2538,
+     34.9926
+    ],
+    [
+     69.1545,
+     35.0403
+    ],
+    [
+     69.1022,
+     35.1571
+    ],
+    [
+     69.1405,
+     35.246
+    ],
+    [
+     69.4298,
+     35.4518
+    ],
+    [
+     69.7631,
+     35.5591
+    ],
+    [
+     69.9136,
+     35.5328
+    ],
+    [
+     69.9959,
+     35.4269
+    ],
+    [
+     69.9607,
+     35.305
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "muj"
+  },
+  {
+   "id": "reg-nur",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Nuristan, little touched by fighting",
+   "area": [
+    [
+     70.9902,
+     35.8092
+    ],
+    [
+     71.2342,
+     35.8684
+    ],
+    [
+     71.4123,
+     35.8076
+    ],
+    [
+     71.5305,
+     35.6247
+    ],
+    [
+     71.4914,
+     35.4713
+    ],
+    [
+     70.7556,
+     34.9621
+    ],
+    [
+     70.6327,
+     34.9315
+    ],
+    [
+     70.4452,
+     34.9618
+    ],
+    [
+     70.2845,
+     35.1209
+    ],
+    [
+     70.3082,
+     35.3265
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "muj"
+  },
+  {
+   "id": "reg-haz",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Hazarajat, little touched by fighting",
+   "area": [
+    [
+     67.0925,
+     33.6004
+    ],
+    [
+     66.8443,
+     33.4874
+    ],
+    [
+     66.5714,
+     33.5492
+    ],
+    [
+     65.7172,
+     34.0894
+    ],
+    [
+     65.623,
+     34.2551
+    ],
+    [
+     65.6562,
+     34.4362
+    ],
+    [
+     65.8746,
+     34.5973
+    ],
+    [
+     67.6803,
+     35.0991
+    ],
+    [
+     67.977,
+     35.0793
+    ],
+    [
+     68.1668,
+     34.8918
+    ],
+    [
+     68.1364,
+     34.6495
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "muj"
+  }
+ ],
+ "steps": [
+  {
+   "id": "requests-1979",
+   "title": "Requests for troops, 1979",
+   "time": "March – December 1979",
+   "narrative": "After the Saur Revolution of 1978 the Kabul government faced revolt in the provinces. After Soviet technicians were killed in Herat in March 1979, Afghan requests for Soviet help began; on 14 April Kabul asked for 15 to 20 helicopters with their crews, and from July it asked repeatedly for regiments and whole divisions. Moscow was in no hurry: Kosygin and Gromyko opposed intervention. A Soviet airborne battalion arrived at Bagram on 7 July, disguised as technical specialists, to guard Taraki. In September Amin seized power and Taraki was killed, and Soviet leaders came to see Amin as destabilising the country.",
+   "positions": {
+    "sov-air": {
+     "at": [
+      69.234,
+      34.933
+     ]
+    }
+   },
+   "date": {
+    "year": 1979,
+    "month": 3,
+    "end": {
+     "year": 1979,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     66.5,
+     34.2
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "the patron state",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Afghanistan",
+     "wikidata": "Q476757",
+     "role": "the Kabul government",
+     "show": true
+    },
+    {
+     "name": "1979 Herat uprising",
+     "wikidata": "Q4578716",
+     "role": "rising in March 1979"
+    },
+    {
+     "name": "Nur Muhammad Taraki",
+     "wikidata": "Q299559",
+     "role": "General Secretary until Amin's coup"
+    },
+    {
+     "name": "Hafizullah Amin",
+     "wikidata": "Q63831",
+     "role": "Taraki's successor"
+    }
+   ],
+   "features": {
+    "kabul": {
+     "active": true
+    },
+    "herat": {
+     "active": true
+    },
+    "bagram": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "kabul-prepared",
+   "title": "Moscow decides, Kabul is isolated",
+   "time": "September – December 1979",
+   "narrative": "In Moscow in the autumn of 1979, Andropov, Gromyko and Ustinov pressed hardest for intervention, arguing that Amin had lost control and that a radical Islamist government in Kabul might spread radicalism into Soviet Central Asia. They expected a short stay that would replace Amin with Babrak Karmal. Marshal Ogarkov's warning of a protracted guerrilla war was dismissed. Between 9 and 12 November a Spetsnaz battalion in Afghan uniform was brought to Kabul, and it moved to Tajbeg Palace, where Amin was settling. Afghan armour was steered into maintenance cycles and links beyond Kabul were cut.",
+   "positions": {
+    "sov-air": {
+     "at": [
+      69.114,
+      34.455
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sov-air",
+     "type": "march",
+     "path": [
+      [
+       69.234,
+       34.933
+      ],
+      [
+       69.2,
+       34.75
+      ],
+      [
+       69.114,
+       34.455
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      69.564,
+      34.505
+     ],
+     "text": "Spetsnaz battalion, 9-12 Nov",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1979,
+    "month": 9,
+    "end": {
+     "year": 1979,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     67.5,
+     35.0
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "the Politburo and KGB",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Afghanistan",
+     "wikidata": "Q476757",
+     "show": true
+    },
+    {
+     "name": "Yuri Andropov",
+     "wikidata": "Q44071",
+     "role": "KGB chairman"
+    },
+    {
+     "name": "Dmitriy Ustinov",
+     "wikidata": "Q48067",
+     "role": "Defence Minister"
+    },
+    {
+     "name": "Leonid Brezhnev",
+     "wikidata": "Q765165",
+     "role": "General Secretary"
+    }
+   ],
+   "features": {
+    "tajbeg": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "crossing",
+   "title": "The 40th Army crosses the border",
+   "time": "25–27 December 1979",
+   "narrative": "Ustinov ordered the 40th Army across the frontier at 15:00 on 25 December. Troops entered along two ground routes and one air corridor: ground forces under Marshal Sergey Sokolov came in from the north on 27 December, and that morning the 103rd Guards Airborne Division landed at Bagram. The initial force is put at about 80,000 soldiers with 1,800 tanks and 2,000 armoured vehicles, rising above 100,000 with two later divisions. Amin had moved his offices to Tajbeg Palace; according to Colonel General Tukharinov and Merimsky, he had himself asked for Soviet military help in northern Afghanistan on 17 December.",
+   "positions": {
+    "sov-n": {
+     "at": [
+      69.166,
+      34.533
+     ]
+    },
+    "sov-w": {
+     "at": [
+      62.203,
+      34.342
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sov-n",
+     "type": "march",
+     "path": [
+      [
+       67.278,
+       37.224
+      ],
+      [
+       67.42,
+       37.18
+      ],
+      [
+       67.111,
+       36.709
+      ],
+      [
+       67.69,
+       36.69
+      ],
+      [
+       68.02,
+       36.26
+      ],
+      [
+       68.7,
+       35.94
+      ],
+      [
+       69.037,
+       35.314
+      ],
+      [
+       69.17,
+       35.0
+      ],
+      [
+       69.166,
+       34.533
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "sov-w",
+     "type": "march",
+     "path": [
+      [
+       62.325,
+       35.274
+      ],
+      [
+       62.3,
+       34.8
+      ],
+      [
+       62.203,
+       34.342
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1979,
+    "month": 12,
+    "day": 25,
+    "end": {
+     "year": 1979,
+     "month": 12,
+     "day": 27
+    }
+   },
+   "camera": {
+    "center": [
+     65.5,
+     35.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "invading state",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Afghanistan",
+     "wikidata": "Q476757",
+     "show": true
+    },
+    {
+     "name": "Cold War",
+     "wikidata": "Q8683",
+     "role": "the wider confrontation"
+    }
+   ],
+   "features": {
+    "termez": {
+     "active": true
+    },
+    "kushka": {
+     "active": true
+    },
+    "r-north": {
+     "active": true,
+     "line": [
+      [
+       67.278,
+       37.224
+      ],
+      [
+       67.42,
+       37.18
+      ],
+      [
+       67.265,
+       36.9446
+      ],
+      [
+       67.111,
+       36.709
+      ],
+      [
+       67.4005,
+       36.6999
+      ],
+      [
+       67.69,
+       36.69
+      ],
+      [
+       67.8555,
+       36.4751
+      ],
+      [
+       68.02,
+       36.26
+      ],
+      [
+       68.3607,
+       36.1005
+      ],
+      [
+       68.7,
+       35.94
+      ],
+      [
+       68.8692,
+       35.6271
+      ],
+      [
+       69.037,
+       35.314
+      ],
+      [
+       69.17,
+       35.0
+      ],
+      [
+       69.168,
+       34.7665
+      ],
+      [
+       69.166,
+       34.533
+      ]
+     ]
+    },
+    "r-west": {
+     "active": true,
+     "line": [
+      [
+       62.325,
+       35.274
+      ],
+      [
+       62.3125,
+       35.037
+      ],
+      [
+       62.3,
+       34.8
+      ],
+      [
+       62.2514,
+       34.571
+      ],
+      [
+       62.203,
+       34.342
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "tajbeg",
+   "title": "Storm-333 and a new leader",
+   "time": "27–28 December 1979",
+   "narrative": "On the evening of 27 December about 700 Soviet troops in Afghan uniform, including KGB and GRU special forces, seized government, military and media buildings in Kabul. At 19:00 the Zenith Group destroyed the communications hub, and at 19:15 the assault on Tajbeg Palace began. Amin was killed as planned, and the operation was complete by the morning of the 28th. Moscow's version was that a revolutionary committee had tried and executed him; that committee then installed Babrak Karmal. Soviet airborne troops secured the capital and disarmed Afghan units without opposition.",
+   "positions": {
+    "sov-air": {
+     "at": [
+      69.166,
+      34.533
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sov-air",
+     "type": "march",
+     "path": [
+      [
+       69.114,
+       34.455
+      ],
+      [
+       69.166,
+       34.533
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      69.114,
+      34.43
+     ],
+     "text": "Amin killed, 27 Dec",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1979,
+    "month": 12,
+    "day": 27,
+    "end": {
+     "year": 1979,
+     "month": 12,
+     "day": 28
+    }
+   },
+   "camera": {
+    "center": [
+     69.15,
+     34.55
+    ],
+    "zoom": 9.0
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Afghanistan",
+     "wikidata": "Q476757",
+     "show": true
+    },
+    {
+     "name": "Hafizullah Amin",
+     "wikidata": "Q63831",
+     "role": "killed at Tajbeg Palace"
+    },
+    {
+     "name": "Babrak Karmal",
+     "wikidata": "Q63827",
+     "role": "installed as leader"
+    }
+   ],
+   "features": {
+    "tajbeg": {
+     "state": "captured",
+     "by": "sov"
+    },
+    "kabul": {
+     "state": "captured",
+     "by": "sov"
+    }
+   }
+  },
+  {
+   "id": "unrest-1980",
+   "title": "Unrest in the cities",
+   "time": "January – February 1980",
+   "narrative": "The occupation widened the revolt. On 1 January 1980 Soviet paratroopers ordered the Afghan 26th Airborne Regiment at Bala Hissar to disarm; it refused and fired, and 700 Afghan paratroopers were killed or captured. In Kandahar, a few days after the invasion, civilians rose against Soviet soldiers, who fell back on their garrison. In Kabul attacks on Soviet soldiers became common, with soldiers roaming the city often killed in broad daylight, and during the 3 Hoot uprising on 22 February Soviet soldiers killed hundreds of protesters. Karmal demanded that the 40th Army to put down the rebellion because his own army had proved untrustworthy.",
+   "positions": {
+    "sov-w": {
+     "at": [
+      65.716,
+      31.621
+     ]
+    },
+    "muj-e": {
+     "at": [
+      71.579,
+      34.012
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sov-w",
+     "type": "march",
+     "path": [
+      [
+       62.203,
+       34.342
+      ],
+      [
+       62.157,
+       33.306
+      ],
+      [
+       62.11,
+       32.37
+      ],
+      [
+       64.57,
+       31.82
+      ],
+      [
+       65.716,
+       31.621
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1980,
+    "month": 1,
+    "end": {
+     "year": 1980,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     67.5,
+     33.5
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Afghanistan",
+     "wikidata": "Q476757",
+     "show": true
+    },
+    {
+     "name": "Babrak Karmal",
+     "wikidata": "Q63827",
+     "role": "head of government"
+    },
+    {
+     "name": "Afghan mujahideen",
+     "wikidata": "Q21000730",
+     "role": "the rising resistance"
+    }
+   ],
+   "features": {
+    "balahissar": {
+     "active": true,
+     "state": "contested"
+    },
+    "kandahar": {
+     "active": true
+    },
+    "r-west": {
+     "line": [
+      [
+       62.325,
+       35.274
+      ],
+      [
+       62.3125,
+       35.037
+      ],
+      [
+       62.3,
+       34.8
+      ],
+      [
+       62.2514,
+       34.571
+      ],
+      [
+       62.203,
+       34.342
+      ],
+      [
+       62.1875,
+       33.9967
+      ],
+      [
+       62.1722,
+       33.6513
+      ],
+      [
+       62.157,
+       33.306
+      ],
+      [
+       62.1412,
+       32.994
+      ],
+      [
+       62.1256,
+       32.682
+      ],
+      [
+       62.11,
+       32.37
+      ],
+      [
+       62.522,
+       32.2816
+      ],
+      [
+       62.9333,
+       32.192
+      ],
+      [
+       63.3437,
+       32.1009
+      ],
+      [
+       63.7533,
+       32.0086
+      ],
+      [
+       64.1621,
+       31.915
+      ],
+      [
+       64.57,
+       31.82
+      ],
+      [
+       64.9525,
+       31.7548
+      ],
+      [
+       65.3345,
+       31.6885
+      ],
+      [
+       65.716,
+       31.621
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "cities-and-valleys",
+   "title": "Cities held, countryside contested",
+   "time": "1980 – 1985",
+   "narrative": "The Soviets held the cities and main roads, notably the Termez–Kabul axis, while the mujahideen waged guerrilla war from the mountains; almost 80 percent of the country was outside government control. Nine offensives between 1980 and 1985 entered the Panjshir Valley, where Ahmad Shah Massoud led the resistance, without improving government control. Herat and Kandahar were always partly held by the resistance, and Nuristan and Hazarajat were largely untouched by the fighting. The Soviets bombed villages near attacks, used KHAD for intelligence and bribed local leaders. Olivier Roy counts at least 4,000 mujahideen bases after four years.",
+   "positions": {
+    "muj-pj": {
+     "at": [
+      69.505,
+      35.302
+     ]
+    }
+   },
+   "date": {
+    "year": 1980,
+    "month": 3,
+    "end": {
+     "year": 1985,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     67.3,
+     34.5
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Afghanistan",
+     "wikidata": "Q476757",
+     "show": true
+    },
+    {
+     "name": "Afghan mujahideen",
+     "wikidata": "Q21000730",
+     "role": "resistance groups"
+    },
+    {
+     "name": "Ahmad Shah Massoud",
+     "wikidata": "Q200029",
+     "role": "Panjshir commander"
+    }
+   ],
+   "features": {
+    "panjshir": {
+     "active": true
+    },
+    "reg-pj": {
+     "active": true
+    },
+    "reg-nur": {
+     "active": true
+    },
+    "reg-haz": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "pakistan-base",
+   "title": "Pakistan as a base, refugees to Pakistan and Iran",
+   "time": "1980 – 1985",
+   "narrative": "Pakistan's North-West Frontier Province became a base for the resistance. The CIA channelled aid through Pakistani intelligence in Operation Cyclone, with Saudi Arabia, the United Kingdom, China, Egypt and others also helping. In May 1985 the seven principal rebel organisations formed the Seven Party Mujahideen Alliance. Volunteers known as Afghan Arabs came too; an estimated 2,000 fought at any one time, compared with about 250,000 Afghan fighters and 125,000 Soviet troops. Over the whole war 5.5 million Afghans, a third of the pre-war population, were made refugees, fleeing to Pakistan or Iran.",
+   "positions": {
+    "refugees": {
+     "at": [
+      71.579,
+      34.012
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "refugees",
+     "type": "migrate",
+     "path": [
+      [
+       69.166,
+       34.533
+      ],
+      [
+       69.9,
+       34.4
+      ],
+      [
+       70.46,
+       34.43
+      ],
+      [
+       71.1,
+       34.121
+      ],
+      [
+       71.579,
+       34.012
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      60.9,
+      34.2
+     ],
+     "text": "To Iran",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1980,
+    "month": 6,
+    "end": {
+     "year": 1985,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     66.5,
+     34.3
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Afghan mujahideen",
+     "wikidata": "Q21000730",
+     "role": "supplied through Pakistan"
+    },
+    {
+     "name": "Operation Cyclone",
+     "wikidata": "Q1585785",
+     "role": "CIA aid programme"
+    },
+    {
+     "name": "Democratic Republic of Afghanistan",
+     "wikidata": "Q476757",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    }
+   ],
+   "features": {
+    "peshawar": {
+     "active": true
+    },
+    "torkham": {
+     "active": true
+    },
+    "r-pak": {
+     "active": true,
+     "line": [
+      [
+       69.166,
+       34.533
+      ],
+      [
+       69.5333,
+       34.467
+      ],
+      [
+       69.9,
+       34.4
+      ],
+      [
+       70.1799,
+       34.4153
+      ],
+      [
+       70.46,
+       34.43
+      ],
+      [
+       70.7806,
+       34.2759
+      ],
+      [
+       71.1,
+       34.121
+      ],
+      [
+       71.3397,
+       34.0667
+      ],
+      [
+       71.579,
+       34.012
+      ]
+     ]
+    },
+    "r-iran": {
+     "active": true,
+     "line": [
+      [
+       62.203,
+       34.342
+      ],
+      [
+       61.9018,
+       34.4214
+      ],
+      [
+       61.6,
+       34.5
+      ],
+      [
+       61.3502,
+       34.5753
+      ],
+      [
+       61.1,
+       34.65
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "khost-1983",
+   "title": "The siege of Khost",
+   "time": "July 1983",
+   "narrative": "According to Olivier Roy, tribal fighting forces, called lashkar, could quickly reach more than 10,000 men when large Soviet assaults came in the eastern provinces or when the mujahideen besieged towns, as at Khost in Paktia in July 1983. But in sieges these traditional surges of manpower, customary right after the harvest, proved obsolete against well dug-in defenders with modern weapons; lashkars were notoriously short-lived, and few sieges succeeded. Heavy fighting also took place in the provinces next to Pakistan, where towns and outposts were repeatedly besieged. Large Soviet operations broke the sieges, but the mujahideen returned once the troops left.",
+   "positions": {
+    "muj-e": {
+     "at": [
+      69.921,
+      33.339
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "muj-e",
+     "type": "march",
+     "path": [
+      [
+       71.579,
+       34.012
+      ],
+      [
+       70.7,
+       33.6
+      ],
+      [
+       69.921,
+       33.339
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1983,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     69.6,
+     33.8
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Afghan mujahideen",
+     "wikidata": "Q21000730",
+     "role": "besieging lashkar"
+    },
+    {
+     "name": "Democratic Republic of Afghanistan",
+     "wikidata": "Q476757",
+     "role": "garrison",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    }
+   ],
+   "features": {
+    "khost": {
+     "active": true,
+     "state": "contested"
+    },
+    "gardez": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "gorbachev-najibullah",
+   "title": "Gorbachev, Najibullah and the Stinger",
+   "time": "1985 – 1986",
+   "narrative": "Gorbachev became General Secretary in 1985. The first step of the exit strategy was to shift the fighting to the Afghan armed forces, built up to an official strength of 302,000 in 1986 though plagued by desertion, while Soviet forces gave artillery, air and technical support. In May 1986 Mohammad Najibullah, former head of KHAD, replaced Karmal as PDPA General Secretary. In September 1986 the mujahideen began using the Stinger missile. Many Western analysts credit it with most of the over 350 Soviet and Afghan government aircraft shot down in the last two years of the war. Many Russian analysts are dismissive of its impact, a Russian general said the United States greatly exaggerated the losses, and Soviet figures give 35 planes and 63 helicopters destroyed by all causes in 1987–88; Gorbachev said in 2010 that the Stinger did not influence his decisions.",
+   "date": {
+    "year": 1985,
+    "month": 3,
+    "end": {
+     "year": 1986,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     66.5,
+     34.3
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Mikhail Gorbachev",
+     "wikidata": "Q30487",
+     "role": "Soviet General Secretary"
+    },
+    {
+     "name": "Mohammad Najibullah",
+     "wikidata": "Q207728",
+     "role": "PDPA General Secretary from May 1986"
+    },
+    {
+     "name": "Babrak Karmal",
+     "wikidata": "Q63827",
+     "role": "replaced as party leader"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Afghanistan",
+     "wikidata": "Q476757",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "reconciliation-1987",
+   "title": "National Reconciliation and the announcement",
+   "time": "1987 – January 1988",
+   "narrative": "At the start of 1987 Najibullah launched National Reconciliation, offering talks with the mujahideen and a role for other parties; a six-month ceasefire had begun in December 1986. In May 1987 an Afghan government force attacked well-entrenched mujahideen positions in Arghandab District; the defenders held and the attackers suffered heavy casualties. On 20 July 1987 the withdrawal of Soviet troops was announced. In November a loya jirga chosen by the authorities passed a new constitution. From late November 1987 to early January 1988 Operation Magistral, one of the last Soviet offensive operations, cleared the road between Gardez and Khost.",
+   "notes": [
+    {
+     "at": [
+      65.6,
+      31.85
+     ],
+     "text": "Arghandab, May 1987",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      69.5725,
+      33.59
+     ],
+     "text": "Magistral, Gardez to Khost",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1987,
+    "month": 1,
+    "end": {
+     "year": 1988,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     66.5,
+     33.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Mohammad Najibullah",
+     "wikidata": "Q207728",
+     "role": "President"
+    },
+    {
+     "name": "Democratic Republic of Afghanistan",
+     "wikidata": "Q476757",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Afghan mujahideen",
+     "wikidata": "Q21000730",
+     "role": "resistance groups"
+    },
+    {
+     "name": "Operation Magistral",
+     "wikidata": "Q2702724",
+     "role": "road-clearing sweep, 1987–88"
+    }
+   ],
+   "features": {
+    "khost": {
+     "active": true
+    },
+    "gardez": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "geneva-1988",
+   "title": "The Geneva Accords",
+   "time": "April 1988",
+   "narrative": "After lengthy negotiations, Afghanistan and Pakistan signed the Geneva Accords in 1988, agreeing to non-interference in each other's territory and to allow Afghan refugees to return voluntarily; the Soviet Union and the United States agreed to halt their own interference. The accords set a timetable for full Soviet withdrawal under a United Nations mission. But the United States reneged on an agreement of December 1985 to stop the supply of arms to the mujahideen through Pakistan once the Soviet withdrawal was complete, and the accords were supplanted with a contradictory understanding that the arms supply would continue. After the withdrawal the Soviet Union still supported Najibullah with economic and military aid, while Pakistan and the United States continued their support for the mujahideen. The mujahideen were not parties to the accords, and the accords did not adequately address who would govern afterwards. Pakistan, whose President Zia-ul-Haq wanted a conservative Islamic ally in power in Kabul, had refused the former king Zahir Shah a visa for talks with the mujahideen.",
+   "date": {
+    "year": 1988,
+    "month": 4
+   },
+   "camera": {
+    "center": [
+     66.5,
+     34.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Afghanistan",
+     "wikidata": "Q476757",
+     "show": true
+    },
+    {
+     "name": "Cold War",
+     "wikidata": "Q8683",
+     "role": "superpower easing"
+    },
+    {
+     "name": "Geneva Accords (1988)",
+     "wikidata": "Q957806",
+     "role": "signed 14 April 1988"
+    }
+   ]
+  },
+  {
+   "id": "first-half-out",
+   "title": "The first half leaves",
+   "time": "15 May – 16 August 1988",
+   "narrative": "The first half of the Soviet contingent was withdrawn between 15 May and 16 August 1988. To ensure safe passage, the Soviets negotiated ceasefires with local mujahideen commanders. The 40th Army's units concentrated in its two largest garrisons, Kabul and Shindand, which were to leave last, and along the withdrawal highways, Shindand to Kushka in the west and Kabul to Termez in the east. On 5 November the withdrawal was suspended because of attacks on Soviet troops.",
+   "positions": {
+    "sov-w": {
+     "at": [
+      62.157,
+      33.306
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sov-w",
+     "type": "retreat",
+     "path": [
+      [
+       65.716,
+       31.621
+      ],
+      [
+       64.57,
+       31.82
+      ],
+      [
+       62.11,
+       32.37
+      ],
+      [
+       62.157,
+       33.306
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1988,
+    "month": 5,
+    "end": {
+     "year": 1988,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     65.0,
+     33.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Afghanistan",
+     "wikidata": "Q476757",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-out": {
+     "active": true
+    },
+    "shindand": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "last-column",
+   "title": "Typhoon and the last crossing",
+   "time": "15 November 1988 – 15 February 1989",
+   "narrative": "The second half of the contingent left between 15 November and 15 February 1989, with ceasefires negotiated along the way; the withdrawal was generally peaceful except for Operation Typhoon. Defence Minister Yazov ordered the 40th Army to break its agreement with Ahmad Shah Massoud, who commanded a large force in the Panjshir Valley, and attack his forces; General Gromov objected but obeyed. Typhoon began on 23 January and lasted three days, striking Massoud's fighters in Parwan, Baghlan and Kunduz provinces with long-range artillery and missiles, and numerous civilian casualties were reported. Massoud had not threatened the withdrawal and did not attack Soviet forces after the agreement was broken; the attack was a defeat for his forces. The last Soviet troops left on schedule on 15 February 1989; the army commander, Boris Gromov, was the last to cross back, at Termez.",
+   "positions": {
+    "sov-air": {
+     "state": "hidden"
+    },
+    "sov-n": {
+     "at": [
+      67.278,
+      37.224
+     ]
+    },
+    "sov-w": {
+     "at": [
+      62.325,
+      35.274
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sov-n",
+     "type": "retreat",
+     "path": [
+      [
+       69.166,
+       34.533
+      ],
+      [
+       69.17,
+       35.0
+      ],
+      [
+       69.037,
+       35.314
+      ],
+      [
+       68.7,
+       35.94
+      ],
+      [
+       68.02,
+       36.26
+      ],
+      [
+       67.69,
+       36.69
+      ],
+      [
+       67.111,
+       36.709
+      ],
+      [
+       67.42,
+       37.18
+      ],
+      [
+       67.278,
+       37.224
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "sov-w",
+     "type": "retreat",
+     "path": [
+      [
+       62.157,
+       33.306
+      ],
+      [
+       62.203,
+       34.342
+      ],
+      [
+       62.3,
+       34.8
+      ],
+      [
+       62.325,
+       35.274
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      69.305,
+      35.452
+     ],
+     "text": "Typhoon, from 23 Jan 1989",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1988,
+    "month": 11,
+    "day": 15,
+    "end": {
+     "year": 1989,
+     "month": 2,
+     "day": 15
+    }
+   },
+   "camera": {
+    "center": [
+     66.0,
+     35.4
+    ],
+    "zoom": 5.5
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "withdrawing",
+     "show": true
+    },
+    {
+     "name": "Democratic Republic of Afghanistan",
+     "wikidata": "Q476757",
+     "show": true
+    },
+    {
+     "name": "Ahmad Shah Massoud",
+     "wikidata": "Q200029",
+     "role": "attacked in Typhoon"
+    }
+   ]
+  },
+  {
+   "id": "jalalabad-1989",
+   "title": "Jalalabad, spring 1989",
+   "time": "March 1989",
+   "narrative": "After the Soviets left, the Afghan government forces were expected not to resist the mujahideen for long. An Interim Afghan Government, formed in exile in 1988–89 as an alliance of mujahideen groups, saw the defeat of the Kabul government as the way to peace; this confidence, sharpened by distrust of the United Nations, virtually guaranteed its refusal to accept a political compromise. In the March 1989 battle for Jalalabad the mujahideen besieged the city, with Afghan Arab volunteers among them. Government forces, though demoralised by the Soviet departure, broke the siege and won the first major government victory in years; this success renewed the government's determination and let it survive three more years. In 1990 its forces also launched successful assaults on fortified complexes at Paghman.",
+   "positions": {
+    "sov-w": {
+     "state": "hidden"
+    },
+    "sov-n": {
+     "state": "hidden"
+    },
+    "muj-e": {
+     "at": [
+      70.46,
+      34.43
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "muj-e",
+     "type": "march",
+     "path": [
+      [
+       69.921,
+       33.339
+      ],
+      [
+       70.3,
+       33.9
+      ],
+      [
+       70.46,
+       34.43
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1989,
+    "month": 3
+   },
+   "camera": {
+    "center": [
+     69.8,
+     34.2
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Democratic Republic of Afghanistan",
+     "wikidata": "Q476757",
+     "show": true
+    },
+    {
+     "name": "Afghan mujahideen",
+     "wikidata": "Q21000730",
+     "role": "besieging Jalalabad"
+    }
+   ],
+   "features": {
+    "jalalabad": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "Fall of the Kabul government",
+   "time": "1992 and after",
+   "narrative": "Najibullah remained in power until 15 April 1992, when he stepped down as mujahideen forces moved into Kabul in the first Afghan civil war. Blocked from flying to India at the airport, he took refuge in a United Nations compound. After a four-year power struggle among the victors, the Taliban took Kabul. The war left between one and three million Afghans dead, with civilian deaths estimated at 562,000 to 2,000,000. By 1988, 3.3 million Afghan refugees were in Pakistan and close to two million in Iran. Official fatalities of the Soviet armed forces, border and internal troops came to 14,453; in reports by the Russian General Staff, the 40th Army's dead exceeded 26,000.",
+   "positions": {
+    "muj-pj": {
+     "at": [
+      69.17,
+      34.7
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "muj-pj",
+     "type": "march",
+     "path": [
+      [
+       69.505,
+       35.302
+      ],
+      [
+       69.4,
+       34.95
+      ],
+      [
+       69.17,
+       34.7
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1992,
+    "month": 4,
+    "end": {
+     "year": 1996,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     67.0,
+     34.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Mohammad Najibullah",
+     "wikidata": "Q207728",
+     "role": "President until April 1992"
+    },
+    {
+     "name": "Afghan mujahideen",
+     "wikidata": "Q21000730",
+     "role": "entered Kabul in April 1992"
+    }
+   ],
+   "features": {
+    "kabul": {
+     "state": "captured",
+     "by": "muj"
+    }
+   }
+  }
+ ]
+}

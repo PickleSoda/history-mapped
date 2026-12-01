@@ -1,0 +1,2918 @@
+{
+ "schema": 3,
+ "slug": "russo-turkish-war-18771878",
+ "kind": "war",
+ "entity": {
+  "name": "Russo-Turkish War (1877-1878)",
+  "wikidata": "Q174205"
+ },
+ "title": "Russo-Turkish War, 1877-1878",
+ "date_label": "1877-1878",
+ "year": 1877,
+ "period": {
+  "start": {
+   "year": 1877,
+   "month": 4
+  },
+  "end": {
+   "year": 1878,
+   "month": 7
+  }
+ },
+ "camera": {
+  "center": [
+   32.0,
+   43.0
+  ],
+  "zoom": 4.2
+ },
+ "intro": "On 24 April 1877 Russia declared war on the Ottoman Empire, at the head of a coalition that included Romania, Serbia and Montenegro. Its aims included recovering territory lost in the Crimean War of 1853-1856 and supporting Balkan peoples seeking freedom from Ottoman rule. The war was fought in two theatres. In the Balkans the Russians crossed the Danube at Svishtov in June, were held for months by Osman Pasha's fortified stand at Plevna, then crossed the Balkan Mountains in winter and reached the gates of Constantinople. In the Caucasus they took Ardahan, Kars and Erzurum. After a truce, and with a British fleet sent to deter them from entering Constantinople, they stopped at San Stefano, where a treaty was signed on 3 March 1878.",
+ "outcome": "The Russian-led coalition won; Romania, Serbia and Montenegro were recognised as independent, Bulgaria became autonomous, and Russia gained Kars and Batum.",
+ "uncertainty": "All army routes and the Russian-held, Bulgarian, Eastern Rumelian and Kars and Batum outlines are reconstructions: hulls drawn around named towns, not surveyed borders. Suleiman Pasha's August attack on the Shipka Pass is dated 9 August 1877 in one account, which also dates Prince Carol's command at Gorni Studen to 16 August, and 21-26 August in another; the defenders are given as Bulgarian volunteers relieved by Radetsky in the first, and as 5,000 Bulgarian volunteers and 2,500 Russian troops in the second. For the first Russian assault on Plevna, strengths of 6,500 Russians and 5,000 Ottomans are also given. In the Caucasus the Ottoman army is put at 100,000 under Ahmed Muhtar Pasha in one account and at 70,000 at the outbreak of war in another, which gives 75,000 for the Russian Caucasian Army at the start. One account places Batum with Kars, Ardahan, Olti and Sarikamish in the Kars Oblast; in another, the Kars Oblast bordered a separate Batum Oblast to the north. Gurko's occupation of Adrianople is dated only as before the armistice at the end of January 1878. The Russian expeditionary force that crossed the Danube in June is put at about 185,000; Ottoman totals are given as 281,000, and for spring 1877 as 378,000 (Barry) or 490,000-530,000 (Olender). Positions of armies at Shipka, Kars and Edirne are approximate, and the British fleet's position is conjectural.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Russian-led advance",
+   "style": "line"
+  },
+  {
+   "swatch": "#15803d",
+   "label": "Ottoman moves",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Russian-held area (approx.)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Russo-Turkish War (1877-1878) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Russo-Turkish_War_(1877%E2%80%931878)",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "r",
+   "name": "Russia and allies",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Russian Empire",
+    "wikidata": "Q34266"
+   }
+  },
+  {
+   "id": "o",
+   "name": "Ottoman Empire",
+   "color": "#15803d",
+   "polity": {
+    "name": "Ottoman Empire",
+    "wikidata": "Q12560"
+   }
+  },
+  {
+   "id": "b",
+   "name": "British Royal Navy",
+   "color": "#1d4ed8"
+  }
+ ],
+ "units": [
+  {
+   "id": "ru-dan",
+   "side": "r",
+   "kind": "army",
+   "label": "Russian Army of the Danube"
+  },
+  {
+   "id": "ru-gurko",
+   "side": "r",
+   "kind": "army",
+   "label": "Gurko's force"
+  },
+  {
+   "id": "ru-west",
+   "side": "r",
+   "kind": "army",
+   "label": "Western Detachment"
+  },
+  {
+   "id": "ro-army",
+   "side": "r",
+   "kind": "army",
+   "label": "Romanian army"
+  },
+  {
+   "id": "serb",
+   "side": "r",
+   "kind": "army",
+   "label": "Serbian army"
+  },
+  {
+   "id": "ru-cauc",
+   "side": "r",
+   "kind": "army",
+   "label": "Russian Caucasus corps"
+  },
+  {
+   "id": "ot-osman",
+   "side": "o",
+   "kind": "army",
+   "label": "Osman Pasha's army"
+  },
+  {
+   "id": "ot-suleiman",
+   "side": "o",
+   "kind": "army",
+   "label": "Suleiman Pasha's army"
+  },
+  {
+   "id": "ot-cauc",
+   "side": "o",
+   "kind": "army",
+   "label": "Ottoman army of the Caucasus"
+  },
+  {
+   "id": "brit",
+   "side": "b",
+   "kind": "fleet",
+   "label": "British fleet"
+  }
+ ],
+ "features": [
+  {
+   "id": "bucharest",
+   "kind": "city",
+   "label": "Bucharest",
+   "at": [
+    26.1,
+    44.43
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bucharest"
+   }
+  },
+  {
+   "id": "svishtov",
+   "kind": "town",
+   "label": "Svishtov",
+   "at": [
+    25.351,
+    43.616
+   ],
+   "active": false,
+   "entity": {
+    "name": "Svishtov"
+   }
+  },
+  {
+   "id": "nikopol",
+   "kind": "town",
+   "label": "Nikopol",
+   "at": [
+    24.9,
+    43.707
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nikopol"
+   }
+  },
+  {
+   "id": "sofia",
+   "kind": "city",
+   "label": "Sofia",
+   "at": [
+    23.322,
+    42.698
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sofia"
+   }
+  },
+  {
+   "id": "nis",
+   "kind": "city",
+   "label": "Nis",
+   "at": [
+    21.896,
+    43.321
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nis"
+   }
+  },
+  {
+   "id": "edirne",
+   "kind": "city",
+   "label": "Adrianople",
+   "at": [
+    26.559,
+    41.676
+   ],
+   "active": false,
+   "entity": {
+    "name": "Edirne"
+   }
+  },
+  {
+   "id": "erzurum",
+   "kind": "city",
+   "label": "Erzurum",
+   "at": [
+    41.273,
+    39.906
+   ],
+   "active": false,
+   "entity": {
+    "name": "Erzurum"
+   }
+  },
+  {
+   "id": "kars",
+   "kind": "city",
+   "label": "Kars",
+   "at": [
+    43.095,
+    40.607
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kars"
+   }
+  },
+  {
+   "id": "ardahan",
+   "kind": "town",
+   "label": "Ardahan",
+   "at": [
+    42.746,
+    41.037
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ardahan"
+   }
+  },
+  {
+   "id": "bayazid",
+   "kind": "town",
+   "label": "Bayazid",
+   "at": [
+    44.079,
+    39.548
+   ],
+   "active": false,
+   "entity": {
+    "name": "Dogubayazit"
+   }
+  },
+  {
+   "id": "sanstefano",
+   "kind": "town",
+   "label": "San Stefano",
+   "at": [
+    28.825,
+    40.963
+   ],
+   "active": false,
+   "entity": {
+    "name": "San Stefano"
+   }
+  },
+  {
+   "id": "plevna",
+   "kind": "site",
+   "label": "Siege of Plevna, 1877",
+   "at": [
+    24.618,
+    43.409
+   ],
+   "entity": {
+    "name": "Siege of Plevna",
+    "wikidata": "Q780367"
+   },
+   "active": false
+  },
+  {
+   "id": "tashkessen",
+   "kind": "site",
+   "label": "Tashkessen, 1877",
+   "at": [
+    23.775,
+    42.724
+   ],
+   "entity": {
+    "name": "Battle of Tashkessen",
+    "wikidata": "Q3394726"
+   },
+   "active": false
+  },
+  {
+   "id": "shipka",
+   "kind": "site",
+   "label": "Shipka Pass, 1877",
+   "at": [
+    25.321,
+    42.748
+   ],
+   "active": false,
+   "entity": {
+    "name": "Shipka Pass"
+   }
+  },
+  {
+   "id": "grivitsa",
+   "kind": "site",
+   "label": "Grivitsa redoubt",
+   "at": [
+    24.72,
+    43.45
+   ],
+   "active": false,
+   "entity": {
+    "name": "Grivitsa redoubt"
+   }
+  },
+  {
+   "id": "route-dan",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Russian approach to the Danube",
+   "line": [
+    [
+     27.8,
+     47.21
+    ],
+    [
+     27.5966,
+     46.908
+    ],
+    [
+     27.3955,
+     46.6057
+    ],
+    [
+     27.1967,
+     46.303
+    ],
+    [
+     27.0,
+     46.0
+    ],
+    [
+     27.0673,
+     45.7334
+    ],
+    [
+     27.134,
+     45.4667
+    ],
+    [
+     27.2,
+     45.2
+    ],
+    [
+     26.9222,
+     45.0085
+    ],
+    [
+     26.6463,
+     44.8163
+    ],
+    [
+     26.3723,
+     44.6235
+    ],
+    [
+     26.1,
+     44.43
+    ],
+    [
+     25.8532,
+     44.1719
+    ],
+    [
+     25.6085,
+     43.9132
+    ],
+    [
+     25.366,
+     43.654
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-gurko",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Gurko to the Shipka Pass",
+   "line": [
+    [
+     25.351,
+     43.616
+    ],
+    [
+     25.5,
+     43.35
+    ],
+    [
+     25.632,
+     43.082
+    ],
+    [
+     25.7,
+     42.85
+    ],
+    [
+     25.75,
+     42.68
+    ],
+    [
+     25.393,
+     42.619
+    ],
+    [
+     25.321,
+     42.748
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-osman",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Osman Pasha from Vidin",
+   "line": [
+    [
+     22.877,
+     43.986
+    ],
+    [
+     23.2391,
+     43.8936
+    ],
+    [
+     23.6,
+     43.8
+    ],
+    [
+     23.9006,
+     43.6754
+    ],
+    [
+     24.2,
+     43.55
+    ],
+    [
+     24.618,
+     43.409
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-gurko2",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Across the Balkan range",
+   "line": [
+    [
+     23.9,
+     43.0
+    ],
+    [
+     23.85,
+     42.85
+    ],
+    [
+     23.775,
+     42.724
+    ],
+    [
+     23.322,
+     42.698
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-gurko3",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "To the gates of Constantinople",
+   "line": [
+    [
+     23.322,
+     42.698
+    ],
+    [
+     23.6617,
+     42.5745
+    ],
+    [
+     24.0,
+     42.45
+    ],
+    [
+     24.3759,
+     42.2966
+    ],
+    [
+     24.75,
+     42.142
+    ],
+    [
+     25.1257,
+     42.0216
+    ],
+    [
+     25.5,
+     41.9
+    ],
+    [
+     25.8538,
+     41.8264
+    ],
+    [
+     26.2068,
+     41.7517
+    ],
+    [
+     26.559,
+     41.676
+    ],
+    [
+     26.8736,
+     41.5849
+    ],
+    [
+     27.1872,
+     41.4929
+    ],
+    [
+     27.5,
+     41.4
+    ],
+    [
+     27.8329,
+     41.2922
+    ],
+    [
+     28.1647,
+     41.1834
+    ],
+    [
+     28.4954,
+     41.0737
+    ],
+    [
+     28.825,
+     40.963
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "held",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Russian-held Bulgaria (approx.)",
+   "area": [
+    [
+     25.8393,
+     43.1394
+    ],
+    [
+     25.834,
+     43.0156
+    ],
+    [
+     25.7107,
+     42.9307
+    ],
+    [
+     25.5826,
+     42.9242
+    ],
+    [
+     25.4445,
+     42.9958
+    ],
+    [
+     25.1308,
+     43.5883
+    ],
+    [
+     25.1465,
+     43.6816
+    ],
+    [
+     25.2313,
+     43.7528
+    ],
+    [
+     25.4003,
+     43.7739
+    ],
+    [
+     25.5403,
+     43.7023
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "r"
+  },
+  {
+   "id": "bulgaria-ss",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Bulgaria as at San Stefano (approx.)",
+   "area": [
+    [
+     23.4204,
+     42.5842
+    ],
+    [
+     23.2823,
+     42.5663
+    ],
+    [
+     23.1674,
+     42.6254
+    ],
+    [
+     23.1427,
+     42.7271
+    ],
+    [
+     23.2232,
+     42.8117
+    ],
+    [
+     25.2545,
+     43.7315
+    ],
+    [
+     25.3958,
+     43.7469
+    ],
+    [
+     25.5107,
+     43.6856
+    ],
+    [
+     25.5318,
+     43.5835
+    ],
+    [
+     25.4471,
+     43.5005
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "r"
+  },
+  {
+   "id": "bulgaria-n",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Principality of Bulgaria (approx.)",
+   "area": [
+    [
+     23.4204,
+     42.5842
+    ],
+    [
+     23.2823,
+     42.5663
+    ],
+    [
+     23.1674,
+     42.6254
+    ],
+    [
+     23.1427,
+     42.7271
+    ],
+    [
+     23.2232,
+     42.8117
+    ],
+    [
+     25.2545,
+     43.7315
+    ],
+    [
+     25.3958,
+     43.7469
+    ],
+    [
+     25.5107,
+     43.6856
+    ],
+    [
+     25.5318,
+     43.5835
+    ],
+    [
+     25.4471,
+     43.5005
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "r"
+  },
+  {
+   "id": "rumelia",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Eastern Rumelia (approx.)",
+   "area": [
+    [
+     25.5536,
+     42.5489
+    ],
+    [
+     25.6937,
+     42.5503
+    ],
+    [
+     25.794,
+     42.4782
+    ],
+    [
+     25.7957,
+     42.375
+    ],
+    [
+     25.7294,
+     42.3138
+    ],
+    [
+     24.7897,
+     42.0104
+    ],
+    [
+     24.6846,
+     42.0161
+    ],
+    [
+     24.6014,
+     42.0643
+    ],
+    [
+     24.5707,
+     42.165
+    ],
+    [
+     24.6451,
+     42.2523
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "o"
+  },
+  {
+   "id": "kars-oblast",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Kars and Batum oblasts (approx.)",
+   "area": [
+    [
+     43.3988,
+     40.7473
+    ],
+    [
+     43.4502,
+     40.5987
+    ],
+    [
+     43.3422,
+     40.4134
+    ],
+    [
+     43.0957,
+     40.3372
+    ],
+    [
+     42.9022,
+     40.3805
+    ],
+    [
+     41.3425,
+     41.4943
+    ],
+    [
+     41.275,
+     41.6466
+    ],
+    [
+     41.3351,
+     41.8006
+    ],
+    [
+     41.5723,
+     41.9166
+    ],
+    [
+     41.849,
+     41.869
+    ],
+    [
+     43.0106,
+     41.2188
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "r"
+  }
+ ],
+ "steps": [
+  {
+   "id": "declaration",
+   "title": "War declared, the Danube and Armenia",
+   "time": "April 1877",
+   "narrative": "Romania allowed Russian troops to cross its territory on 12 April 1877. Russia declared war on 24 April, and its columns entered Romania over the newly built bridge over the Prut near Ungheni. In the Caucasus, a Russian force under Ter-Gukasov, advancing from the Yerevan area, took the town of Bayazid on 27 April. The Ottoman commanders at Constantinople assumed that the Russians would march along the Black Sea coast, where the strongest fortresses stood, and left most of the Danube line lightly held.",
+   "positions": {
+    "ru-dan": {
+     "at": [
+      26.1,
+      44.43
+     ]
+    },
+    "ru-cauc": {
+     "at": [
+      44.079,
+      39.548
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-dan",
+     "type": "march",
+     "path": [
+      [
+       27.8,
+       47.21
+      ],
+      [
+       27.0,
+       46.0
+      ],
+      [
+       27.2,
+       45.2
+      ],
+      [
+       26.1,
+       44.43
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ru-cauc",
+     "type": "advance",
+     "path": [
+      [
+       44.513,
+       40.178
+      ],
+      [
+       44.079,
+       39.548
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1877,
+    "month": 4,
+    "end": {
+     "year": 1877,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     32.0,
+     44.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "declared war",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "United Principalities of Moldavia and Wallachia",
+     "wikidata": "Q958291",
+     "role": "gave passage",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-dan": {
+     "active": true,
+     "line": [
+      [
+       27.8,
+       47.21
+      ],
+      [
+       27.5966,
+       46.908
+      ],
+      [
+       27.3955,
+       46.6057
+      ],
+      [
+       27.1967,
+       46.303
+      ],
+      [
+       27.0,
+       46.0
+      ],
+      [
+       27.0673,
+       45.7334
+      ],
+      [
+       27.134,
+       45.4667
+      ],
+      [
+       27.2,
+       45.2
+      ],
+      [
+       26.9222,
+       45.0085
+      ],
+      [
+       26.6463,
+       44.8163
+      ],
+      [
+       26.3723,
+       44.6235
+      ],
+      [
+       26.1,
+       44.43
+      ],
+      [
+       25.8532,
+       44.1719
+      ],
+      [
+       25.6085,
+       43.9132
+      ],
+      [
+       25.366,
+       43.654
+      ]
+     ]
+    },
+    "bayazid": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "bucharest": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "danube-fleet",
+   "title": "Romania independent, Danube cleared",
+   "time": "May 1877",
+   "narrative": "On 10 May 1877 the Principality of Romania, nominally under Ottoman suzerainty, declared its independence. On the Danube the Russians and Romanians had destroyed vessels and mined the river, so that the army could cross at any point without resistance from the Ottoman navy. A Russian battery destroyed the turret ship Lutf-u Celil on 11 May, and on the night of 25-26 May a Romanian torpedo boat with a mixed crew sank the monitor Seyfi. In the Caucasus the Russians took Ardahan on 17 May and besieged Kars in the last week of May, but Ottoman reinforcements lifted the siege.",
+   "positions": {
+    "ru-dan": {
+     "at": [
+      25.366,
+      43.654
+     ]
+    },
+    "ru-cauc": {
+     "at": [
+      42.746,
+      41.037
+     ]
+    },
+    "ot-cauc": {
+     "at": [
+      43.095,
+      40.607
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-dan",
+     "type": "march",
+     "path": [
+      [
+       26.1,
+       44.43
+      ],
+      [
+       25.9,
+       44.1
+      ],
+      [
+       25.366,
+       43.654
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ru-cauc",
+     "type": "advance",
+     "path": [
+      [
+       44.079,
+       39.548
+      ],
+      [
+       44.0,
+       40.2
+      ],
+      [
+       43.7,
+       40.95
+      ],
+      [
+       42.746,
+       41.037
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      25.7,
+      43.76
+     ],
+     "text": "Danube mined",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1877,
+    "month": 5,
+    "end": {
+     "year": 1877,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     34.0,
+     43.5
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "United Principalities of Moldavia and Wallachia",
+     "wikidata": "Q958291",
+     "role": "declared independence",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "ardahan": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    }
+   }
+  },
+  {
+   "id": "crossing",
+   "title": "Crossing the Danube at Svishtov",
+   "time": "27-28 June 1877",
+   "narrative": "On the night of 27-28 June 1877 under Major-General Dragomirov the Russians built a pontoon bridge over the Danube at Svishtov. After a short fight, in which they lost 812 killed and wounded, they secured the far bank and drove off the Ottoman brigade there. The army was then divided: an Eastern Detachment under the Tsarevich Alexander Alexandrovich was to take Ruschuk and cover the eastern flank; a Western Detachment was to take Nikopol; and Gurko's Advance Detachment was to move by Veliko Tarnovo into the Balkan Mountains. The Ottomans had expected a crossing nearer the coast.",
+   "positions": {
+    "ru-cauc": {
+     "state": "hidden"
+    },
+    "ot-cauc": {
+     "state": "hidden"
+    },
+    "ru-dan": {
+     "at": [
+      25.351,
+      43.616
+     ]
+    },
+    "ru-gurko": {
+     "at": [
+      25.351,
+      43.616
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-dan",
+     "type": "march",
+     "path": [
+      [
+       25.366,
+       43.654
+      ],
+      [
+       25.351,
+       43.616
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1877,
+    "month": 6,
+    "end": {
+     "year": 1877,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     25.3,
+     43.5
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-dan": {
+     "line": [
+      [
+       27.8,
+       47.21
+      ],
+      [
+       27.5966,
+       46.908
+      ],
+      [
+       27.3955,
+       46.6057
+      ],
+      [
+       27.1967,
+       46.303
+      ],
+      [
+       27.0,
+       46.0
+      ],
+      [
+       27.0673,
+       45.7334
+      ],
+      [
+       27.134,
+       45.4667
+      ],
+      [
+       27.2,
+       45.2
+      ],
+      [
+       26.9222,
+       45.0085
+      ],
+      [
+       26.6463,
+       44.8163
+      ],
+      [
+       26.3723,
+       44.6235
+      ],
+      [
+       26.1,
+       44.43
+      ],
+      [
+       25.8532,
+       44.1719
+      ],
+      [
+       25.6085,
+       43.9132
+      ],
+      [
+       25.366,
+       43.654
+      ],
+      [
+       25.351,
+       43.616
+      ]
+     ]
+    },
+    "svishtov": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "held": {
+     "active": true,
+     "area": [
+      [
+       25.5567,
+       43.5426
+      ],
+      [
+       25.5663,
+       43.4803
+      ],
+      [
+       25.5265,
+       43.4247
+      ],
+      [
+       25.451,
+       43.3945
+      ],
+      [
+       25.3651,
+       43.3997
+      ],
+      [
+       25.2834,
+       43.4572
+      ],
+      [
+       25.2053,
+       43.5933
+      ],
+      [
+       25.2124,
+       43.6557
+      ],
+      [
+       25.2918,
+       43.7151
+      ],
+      [
+       25.4061,
+       43.7163
+      ],
+      [
+       25.4738,
+       43.6772
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "advance",
+   "title": "Gurko over the Balkans, Osman to Plevna",
+   "time": "July 1877",
+   "narrative": "Gurko's detachment took Veliko Tarnovo, crossed the Balkan range by the Haim Boaz pass, took Kazanlak and attacked the Shipka Pass, which the Ottomans evacuated; meanwhile the Western Detachment captured Nikopol. Ordered east from Vidin to hold Nikopol, Osman Nuri Pasha found it already taken and instead occupied the crossroads town of Plevna on 19 July with about 15,000 men. A Russian force of about 9,000 under Schilder-Schuldner arrived outside the town on 19 July and attacked the next day. Two Russian assaults were beaten back with heavy losses; with no reserves left, the Russians went on the defensive, and the siege of Plevna began.",
+   "positions": {
+    "ru-gurko": {
+     "at": [
+      25.321,
+      42.748
+     ]
+    },
+    "ot-osman": {
+     "at": [
+      24.618,
+      43.409
+     ]
+    },
+    "ru-west": {
+     "at": [
+      24.618,
+      43.409
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-gurko",
+     "type": "advance",
+     "path": [
+      [
+       25.351,
+       43.616
+      ],
+      [
+       25.5,
+       43.35
+      ],
+      [
+       25.632,
+       43.082
+      ],
+      [
+       25.7,
+       42.85
+      ],
+      [
+       25.75,
+       42.68
+      ],
+      [
+       25.393,
+       42.619
+      ],
+      [
+       25.321,
+       42.748
+      ]
+     ]
+    },
+    {
+     "unit": "ot-osman",
+     "type": "march",
+     "path": [
+      [
+       22.877,
+       43.986
+      ],
+      [
+       23.6,
+       43.8
+      ],
+      [
+       24.2,
+       43.55
+      ],
+      [
+       24.618,
+       43.409
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ru-west",
+     "type": "advance",
+     "path": [
+      [
+       25.351,
+       43.616
+      ],
+      [
+       24.9,
+       43.6
+      ],
+      [
+       24.618,
+       43.409
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1877,
+    "month": 7,
+    "end": {
+     "year": 1877,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     25.0,
+     43.2
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Siege of Plevna",
+     "wikidata": "Q780367",
+     "role": "siege begins"
+    },
+    {
+     "name": "Osman Nuri Pasha",
+     "wikidata": "Q546595",
+     "role": "Ottoman commander"
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-gurko": {
+     "active": true,
+     "line": [
+      [
+       25.351,
+       43.616
+      ],
+      [
+       25.5,
+       43.35
+      ],
+      [
+       25.632,
+       43.082
+      ],
+      [
+       25.7,
+       42.85
+      ],
+      [
+       25.75,
+       42.68
+      ],
+      [
+       25.393,
+       42.619
+      ],
+      [
+       25.321,
+       42.748
+      ]
+     ]
+    },
+    "held": {
+     "area": [
+      [
+       25.8047,
+       43.1299
+      ],
+      [
+       25.8114,
+       43.0502
+      ],
+      [
+       25.7553,
+       42.9816
+      ],
+      [
+       25.6193,
+       42.9474
+      ],
+      [
+       25.5175,
+       42.9762
+      ],
+      [
+       24.7376,
+       43.6406
+      ],
+      [
+       24.7139,
+       43.717
+      ],
+      [
+       24.7528,
+       43.79
+      ],
+      [
+       24.8079,
+       43.8244
+      ],
+      [
+       24.9137,
+       43.8415
+      ],
+      [
+       25.4634,
+       43.7236
+      ],
+      [
+       25.5251,
+       43.6643
+      ]
+     ]
+    },
+    "route-osman": {
+     "active": true,
+     "line": [
+      [
+       22.877,
+       43.986
+      ],
+      [
+       23.2391,
+       43.8936
+      ],
+      [
+       23.6,
+       43.8
+      ],
+      [
+       23.9006,
+       43.6754
+      ],
+      [
+       24.2,
+       43.55
+      ],
+      [
+       24.618,
+       43.409
+      ]
+     ]
+    },
+    "plevna": {
+     "active": true,
+     "state": "contested"
+    },
+    "nikopol": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    }
+   }
+  },
+  {
+   "id": "plevna-shipka",
+   "title": "Shipka Pass held, Romanians join",
+   "time": "August 1877",
+   "narrative": "In August Suleiman Pasha tried to relieve Osman with about 30,000 men but was stopped at the Shipka Pass, where the defenders included Bulgarian volunteers; after three days of fighting a Russian force under Radetsky relieved them, and the Ottoman force withdrew. Soon afterwards the Romanian army crossed the Danube and joined the siege, and on 16 August at Gorni Studen the forces around Plevna were placed under Prince Carol I of Romania, assisted by Zotov and Cernat. The Russians lacked the troops to blockade the town properly until late August, and the pause delayed the campaign by about two months.",
+   "positions": {
+    "ot-suleiman": {
+     "at": [
+      25.33,
+      42.7
+     ]
+    },
+    "ro-army": {
+     "at": [
+      24.75,
+      43.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ot-suleiman",
+     "type": "attack",
+     "path": [
+      [
+       25.626,
+       42.425
+      ],
+      [
+       25.33,
+       42.7
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ro-army",
+     "type": "march",
+     "path": [
+      [
+       26.1,
+       44.43
+      ],
+      [
+       25.366,
+       43.654
+      ],
+      [
+       25.0,
+       43.65
+      ],
+      [
+       24.75,
+       43.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1877,
+    "month": 8,
+    "end": {
+     "year": 1877,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     25.0,
+     43.0
+    ],
+    "zoom": 7.3
+   },
+   "entities": [
+    {
+     "name": "Carol I of Romania",
+     "wikidata": "Q57146",
+     "role": "commanded the siege army"
+    },
+    {
+     "name": "United Principalities of Moldavia and Wallachia",
+     "wikidata": "Q958291",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "shipka": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "siege",
+   "title": "The ring closes round Plevna",
+   "time": "September-November 1877",
+   "narrative": "Russian and Romanian forces gradually reduced the Ottoman strongpoints around Plevna. The Romanian 4th Division under Manu took the Grivitsa redoubt after four bloody assaults and held it to the end. Rahova (Oryahovo) was captured in November by a Russian and Romanian force under Slaniceanu and Meyendorf. In October Gurko, now commanding the allied cavalry, attacked Plevna's line of communication to Orhanie, taking Gorni Dubnik, Telish and Vratsa, and Orhanie itself in mid-November. Once all supply routes into Plevna had been cut, the garrison's supplies ran low. Further south, Ottoman attacks on the Shipka Pass failed to reopen the route to Osman; the attempt is regarded as one of the war's mistakes, because other passes were almost unguarded.",
+   "positions": {
+    "ro-army": {
+     "at": [
+      24.72,
+      43.45
+     ]
+    },
+    "ru-west": {
+     "at": [
+      24.65,
+      43.44
+     ]
+    },
+    "ru-gurko": {
+     "at": [
+      23.9,
+      43.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ro-army",
+     "type": "advance",
+     "path": [
+      [
+       24.75,
+       43.5
+      ],
+      [
+       24.72,
+       43.45
+      ]
+     ]
+    },
+    {
+     "unit": "ru-west",
+     "type": "advance",
+     "path": [
+      [
+       24.618,
+       43.409
+      ],
+      [
+       24.65,
+       43.44
+      ]
+     ]
+    },
+    {
+     "unit": "ru-gurko",
+     "type": "advance",
+     "path": [
+      [
+       25.321,
+       42.748
+      ],
+      [
+       25.2,
+       43.0
+      ],
+      [
+       24.7,
+       43.25
+      ],
+      [
+       24.2,
+       43.3
+      ],
+      [
+       23.9,
+       43.0
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1877,
+    "month": 9,
+    "end": {
+     "year": 1877,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     25.0,
+     43.3
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Siege of Plevna",
+     "wikidata": "Q780367",
+     "role": "the siege tightens"
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    },
+    {
+     "name": "United Principalities of Moldavia and Wallachia",
+     "wikidata": "Q958291",
+     "show": true
+    }
+   ],
+   "features": {
+    "plevna": {
+     "state": "contested"
+    },
+    "grivitsa": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    }
+   }
+  },
+  {
+   "id": "kars",
+   "title": "Kars taken",
+   "time": "November 1877",
+   "narrative": "In the Caucasus, reinforced Russian forces under Lazarev attacked Kars again in November 1877, suppressed the southern forts that guarded the approach, and captured the city on 18 November. The Russian 1st Caucasus Army Corps, about 50,000 men and 202 guns, faced the Ottoman army of Ahmed Muhtar Pasha; the Russians were better prepared but outgunned in heavy artillery by the long-range Krupp guns Germany had supplied to the Ottomans. The corps was led by four Armenian generals: Loris-Melikov, Ter-Gukasov, Lazarev and Shelkovnikov.",
+   "positions": {
+    "ru-cauc": {
+     "at": [
+      43.095,
+      40.607
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-cauc",
+     "type": "attack",
+     "path": [
+      [
+       42.746,
+       41.037
+      ],
+      [
+       43.3,
+       40.8
+      ],
+      [
+       43.095,
+       40.607
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1877,
+    "month": 11,
+    "end": {
+     "year": 1877,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     43.3,
+     40.6
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "Ahmed Muhtar Pasha",
+     "wikidata": "Q401411",
+     "role": "Ottoman commander"
+    },
+    {
+     "name": "Arshak Ter-Gukasov",
+     "wikidata": "Q2429538",
+     "role": "Russian general"
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "kars": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    }
+   }
+  },
+  {
+   "id": "plevna-falls",
+   "title": "The sortie and surrender of Plevna",
+   "time": "9-10 December 1877",
+   "narrative": "Short of supplies, Osman Pasha tried to break out to the north-west, towards Opanets. In the middle of the night of 9 December the Ottomans bridged the Vit, crossed, and broke through the first line of Russian trenches; there was hand-to-hand fighting. The Russians, who outnumbered them almost five to one, drove them back over the river. Osman was wounded in the leg when a stray bullet killed his horse. Driven back into the city, the Ottomans lost about 5,000 men to the Russians' 2,000. On 10 December Osman surrendered the garrison to the Romanian colonel Mihail Cerchez, and many of the prisoners died in the snow on the march into captivity.",
+   "positions": {
+    "ot-osman": {
+     "at": [
+      24.54,
+      43.45
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ot-osman",
+     "type": "attack",
+     "path": [
+      [
+       24.618,
+       43.409
+      ],
+      [
+       24.54,
+       43.45
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1877,
+    "month": 12,
+    "end": {
+     "year": 1877,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     24.6,
+     43.4
+    ],
+    "zoom": 8.3
+   },
+   "entities": [
+    {
+     "name": "Siege of Plevna",
+     "wikidata": "Q780367",
+     "role": "falls",
+     "show": false
+    },
+    {
+     "name": "Osman Nuri Pasha",
+     "wikidata": "Q546595",
+     "role": "surrendered"
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    },
+    {
+     "name": "United Principalities of Moldavia and Wallachia",
+     "wikidata": "Q958291",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "plevna": {
+     "state": "captured",
+     "by": "r"
+    }
+   }
+  },
+  {
+   "id": "serbia",
+   "title": "Serbia reenters the war",
+   "time": "December 1877",
+   "narrative": "After Plevna fell, Serbia, having obtained financial aid from Russia, declared war on the Ottoman Empire again. Under the nominal command of Prince Milan, with the chief of staff Kosta Protic holding the effective command, the Serbian army advanced in what is now eastern south Serbia. A planned move into the Sanjak of Novi Pazar was cancelled under strong Austro-Hungarian diplomatic pressure, since Vienna wanted to keep Serbia and Montenegro apart. By the end of the fighting the Serbs held Ak-Palanka (Bela Palanka), Pirot, Nis and Vranje.",
+   "positions": {
+    "serb": {
+     "at": [
+      21.896,
+      43.321
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "serb",
+     "type": "advance",
+     "path": [
+      [
+       21.8,
+       43.9
+      ],
+      [
+       21.7,
+       43.6
+      ],
+      [
+       21.896,
+       43.321
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1877,
+    "month": 12,
+    "end": {
+     "year": 1878,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     22.0,
+     43.2
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Principality of Serbia",
+     "wikidata": "Q684030",
+     "role": "declared war",
+     "show": true
+    },
+    {
+     "name": "Kosta Protic",
+     "wikidata": "Q4381809",
+     "role": "chief of staff"
+    },
+    {
+     "name": "Austria-Hungary",
+     "wikidata": "Q28513",
+     "role": "blocked the Novi Pazar move"
+    },
+    {
+     "name": "Principality of Montenegro",
+     "wikidata": "Q779011",
+     "show": true
+    }
+   ],
+   "features": {
+    "nis": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    }
+   }
+  },
+  {
+   "id": "balkans",
+   "title": "Across the Balkan range to Sofia",
+   "time": "December 1877-January 1878",
+   "narrative": "After Plevna fell, Gurko led his troops over a high, snowy pass of the Balkan range in winter, guided and helped by local Bulgarians; the Ottoman army had not expected the crossing. He defeated the Ottomans at Tashkessen on 31 December 1877 and took Sofia, and the way lay open through Plovdiv and Adrianople towards Constantinople. In January 1878 a final Russian offensive crushed the Ottomans around the Shipka Pass. A huge Ottoman force remained fortified along the Black Sea coast and took little part in the operations.",
+   "positions": {
+    "ru-gurko": {
+     "at": [
+      23.322,
+      42.698
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-gurko",
+     "type": "advance",
+     "path": [
+      [
+       23.9,
+       43.0
+      ],
+      [
+       23.85,
+       42.85
+      ],
+      [
+       23.775,
+       42.724
+      ],
+      [
+       23.322,
+       42.698
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1877,
+    "month": 12,
+    "end": {
+     "year": 1878,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     24.6,
+     42.8
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Battle of Tashkessen",
+     "wikidata": "Q3394726",
+     "role": "Ottoman defeat"
+    },
+    {
+     "name": "Iosif Gurko",
+     "wikidata": "Q701635",
+     "role": "Russian commander"
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-gurko2": {
+     "active": true,
+     "line": [
+      [
+       23.9,
+       43.0
+      ],
+      [
+       23.85,
+       42.85
+      ],
+      [
+       23.775,
+       42.724
+      ],
+      [
+       23.322,
+       42.698
+      ]
+     ]
+    },
+    "tashkessen": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "sofia": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "held": {
+     "area": [
+      [
+       23.3332,
+       42.5183
+      ],
+      [
+       23.2004,
+       42.542
+      ],
+      [
+       23.1055,
+       42.6144
+      ],
+      [
+       23.0781,
+       42.713
+      ],
+      [
+       23.1272,
+       42.807
+      ],
+      [
+       24.7373,
+       43.8432
+      ],
+      [
+       24.8695,
+       43.8855
+      ],
+      [
+       24.9664,
+       43.8804
+      ],
+      [
+       25.4617,
+       43.7771
+      ],
+      [
+       25.5628,
+       43.7103
+      ],
+      [
+       25.8782,
+       43.0778
+      ],
+      [
+       25.8349,
+       42.9802
+      ],
+      [
+       25.4576,
+       42.5988
+      ],
+      [
+       25.3264,
+       42.5682
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "truce",
+   "title": "Truce and the road to Adrianople",
+   "time": "January-February 1878",
+   "narrative": "Gurko defeated Suleiman Pasha at the Battle of Philippopolis and occupied Adrianople (Edirne). Under British pressure, Russia accepted an Ottoman offer of a truce on 31 January 1878, yet its forces kept moving towards Constantinople, and the British sent a fleet of battleships to deter them from entering the city. In the Caucasus the fortress of Erzurum fell to the Russians on 19 February 1878 after a lengthy siege; the Russians later gave it back at the end of the war.",
+   "positions": {
+    "ru-gurko": {
+     "at": [
+      26.559,
+      41.676
+     ]
+    },
+    "ru-cauc": {
+     "at": [
+      41.273,
+      39.906
+     ]
+    },
+    "brit": {
+     "at": [
+      28.0,
+      40.85
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-gurko",
+     "type": "advance",
+     "path": [
+      [
+       23.322,
+       42.698
+      ],
+      [
+       24.0,
+       42.45
+      ],
+      [
+       24.75,
+       42.142
+      ],
+      [
+       25.5,
+       41.9
+      ],
+      [
+       26.559,
+       41.676
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ru-cauc",
+     "type": "advance",
+     "path": [
+      [
+       43.095,
+       40.607
+      ],
+      [
+       42.4,
+       40.1
+      ],
+      [
+       41.273,
+       39.906
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "brit",
+     "type": "sail",
+     "path": [
+      [
+       26.2,
+       40.0
+      ],
+      [
+       26.4,
+       40.15
+      ],
+      [
+       26.7,
+       40.4
+      ],
+      [
+       27.4,
+       40.75
+      ],
+      [
+       28.0,
+       40.85
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1878,
+    "month": 1,
+    "end": {
+     "year": 1878,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     35.0,
+     41.2
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    },
+    {
+     "name": "Constantinople",
+     "wikidata": "Q16869",
+     "role": "the objective"
+    }
+   ],
+   "features": {
+    "route-gurko3": {
+     "active": true,
+     "line": [
+      [
+       23.322,
+       42.698
+      ],
+      [
+       23.6617,
+       42.5745
+      ],
+      [
+       24.0,
+       42.45
+      ],
+      [
+       24.3759,
+       42.2966
+      ],
+      [
+       24.75,
+       42.142
+      ],
+      [
+       25.1257,
+       42.0216
+      ],
+      [
+       25.5,
+       41.9
+      ],
+      [
+       25.8538,
+       41.8264
+      ],
+      [
+       26.2068,
+       41.7517
+      ],
+      [
+       26.559,
+       41.676
+      ]
+     ]
+    },
+    "edirne": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    },
+    "erzurum": {
+     "active": true,
+     "state": "captured",
+     "by": "r"
+    }
+   }
+  },
+  {
+   "id": "san-stefano",
+   "title": "Treaty of San Stefano",
+   "time": "3 March 1878",
+   "narrative": "The Russian army halted at San Stefano, then a village west of Constantinople, and the treaty was signed there on 3 March 1878. The Ottoman Empire was to recognise the independence of Romania, Serbia and Montenegro, and the autonomy of Bulgaria. Bulgarians celebrate the day of the signing as Liberation Day. The large Bulgaria envisaged at San Stefano stretched from the Black Sea to the Aegean and included most of Moesia, Thrace and Macedonia, but this enlargement was never implemented.",
+   "positions": {
+    "ru-dan": {
+     "at": [
+      28.825,
+      40.963
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru-dan",
+     "type": "advance",
+     "path": [
+      [
+       25.351,
+       43.616
+      ],
+      [
+       25.632,
+       43.082
+      ],
+      [
+       25.321,
+       42.748
+      ],
+      [
+       25.626,
+       42.425
+      ],
+      [
+       26.559,
+       41.676
+      ],
+      [
+       27.5,
+       41.4
+      ],
+      [
+       28.825,
+       40.963
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1878,
+    "month": 3,
+    "end": {
+     "year": 1878,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     25.5,
+     42.2
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Principality of Bulgaria",
+     "wikidata": "Q815731",
+     "role": "autonomy agreed",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    },
+    {
+     "name": "Principality of Serbia",
+     "wikidata": "Q684030",
+     "show": true
+    },
+    {
+     "name": "Principality of Montenegro",
+     "wikidata": "Q779011",
+     "show": true
+    },
+    {
+     "name": "United Principalities of Moldavia and Wallachia",
+     "wikidata": "Q958291",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-gurko3": {
+     "line": [
+      [
+       23.322,
+       42.698
+      ],
+      [
+       23.6617,
+       42.5745
+      ],
+      [
+       24.0,
+       42.45
+      ],
+      [
+       24.3759,
+       42.2966
+      ],
+      [
+       24.75,
+       42.142
+      ],
+      [
+       25.1257,
+       42.0216
+      ],
+      [
+       25.5,
+       41.9
+      ],
+      [
+       25.8538,
+       41.8264
+      ],
+      [
+       26.2068,
+       41.7517
+      ],
+      [
+       26.559,
+       41.676
+      ],
+      [
+       26.8736,
+       41.5849
+      ],
+      [
+       27.1872,
+       41.4929
+      ],
+      [
+       27.5,
+       41.4
+      ],
+      [
+       27.8329,
+       41.2922
+      ],
+      [
+       28.1647,
+       41.1834
+      ],
+      [
+       28.4954,
+       41.0737
+      ],
+      [
+       28.825,
+       40.963
+      ]
+     ]
+    },
+    "sanstefano": {
+     "active": true
+    },
+    "bulgaria-ss": {
+     "active": true,
+     "area": [
+      [
+       23.911,
+       40.7654
+      ],
+      [
+       20.7879,
+       40.9655
+      ],
+      [
+       20.6918,
+       40.9926
+      ],
+      [
+       20.6312,
+       41.0552
+      ],
+      [
+       20.6379,
+       41.1573
+      ],
+      [
+       21.3357,
+       42.2582
+      ],
+      [
+       22.7581,
+       44.0904
+      ],
+      [
+       22.8852,
+       44.1208
+      ],
+      [
+       26.0004,
+       43.9787
+      ],
+      [
+       28.0377,
+       43.2902
+      ],
+      [
+       28.0833,
+       43.2187
+      ],
+      [
+       28.0789,
+       43.1658
+      ],
+      [
+       27.7767,
+       42.3163
+      ],
+      [
+       27.7071,
+       42.2408
+      ],
+      [
+       25.1783,
+       40.8288
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "berlin",
+   "title": "After San Stefano",
+   "time": "1878",
+   "narrative": "Alarmed by the extension of Russian power through the new Bulgaria and its closeness to the Straits, the Great Powers had the treaty revised at the Congress of Berlin. Bulgaria was split: a northern principality, and an autonomous southern province, Eastern Rumelia; the Macedonian region went back to direct Ottoman rule. In the Caucasus, Russia acquired Batum, Ardahan, Kars, Olti and Sarikamish, and it annexed southern Bessarabia from Romania. Romania took northern Dobruja, Britain occupied Cyprus and Austria-Hungary occupied Bosnia; three years later, by the Convention of Constantinople, Greece gained most of Thessaly and Arta.",
+   "positions": {
+    "ru-gurko": {
+     "state": "hidden"
+    },
+    "brit": {
+     "state": "hidden"
+    },
+    "ru-dan": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1878,
+    "month": 7,
+    "end": {
+     "year": 1878,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     33.0,
+     42.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Principality of Bulgaria",
+     "wikidata": "Q815731",
+     "show": true
+    },
+    {
+     "name": "Kars Oblast",
+     "wikidata": "Q60011",
+     "role": "Russian gain",
+     "show": true
+    },
+    {
+     "name": "Batumi Oblast",
+     "wikidata": "Q72670",
+     "role": "Russian gain"
+    },
+    {
+     "name": "Kingdom of Greece",
+     "wikidata": "Q209065",
+     "role": "gained Thessaly"
+    },
+    {
+     "name": "Austria-Hungary",
+     "wikidata": "Q28513",
+     "role": "occupied Bosnia"
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "show": true
+    }
+   ],
+   "features": {
+    "bulgaria-ss": {
+     "active": false
+    },
+    "bulgaria-n": {
+     "active": true,
+     "area": [
+      [
+       23.3213,
+       42.566
+      ],
+      [
+       23.211,
+       42.5821
+      ],
+      [
+       23.1538,
+       42.6185
+      ],
+      [
+       23.1215,
+       42.6688
+      ],
+      [
+       22.6949,
+       43.9541
+      ],
+      [
+       22.6923,
+       44.0092
+      ],
+      [
+       22.7206,
+       44.0604
+      ],
+      [
+       22.775,
+       44.0992
+      ],
+      [
+       22.8467,
+       44.1191
+      ],
+      [
+       26.0003,
+       43.9787
+      ],
+      [
+       27.9793,
+       43.3219
+      ],
+      [
+       28.0577,
+       43.2706
+      ],
+      [
+       28.0825,
+       43.2224
+      ],
+      [
+       28.0525,
+       43.1237
+      ],
+      [
+       27.937,
+       43.0678
+      ],
+      [
+       26.0409,
+       42.7685
+      ]
+     ]
+    },
+    "rumelia": {
+     "active": true,
+     "area": [
+      [
+       25.5514,
+       41.6707
+      ],
+      [
+       25.4761,
+       41.6663
+      ],
+      [
+       25.4049,
+       41.6853
+      ],
+      [
+       24.627,
+       42.0427
+      ],
+      [
+       24.5682,
+       42.1372
+      ],
+      [
+       24.6177,
+       42.2346
+      ],
+      [
+       25.6185,
+       42.5598
+      ],
+      [
+       26.9607,
+       42.2272
+      ],
+      [
+       27.0636,
+       42.1589
+      ],
+      [
+       27.0721,
+       42.0567
+      ],
+      [
+       26.9817,
+       41.9795
+      ]
+     ]
+    },
+    "kars-oblast": {
+     "active": true,
+     "area": [
+      [
+       43.7295,
+       40.0956
+      ],
+      [
+       43.7418,
+       39.9355
+      ],
+      [
+       43.6815,
+       39.8382
+      ],
+      [
+       43.5764,
+       39.7666
+      ],
+      [
+       43.3731,
+       39.731
+      ],
+      [
+       41.7733,
+       40.3361
+      ],
+      [
+       41.6513,
+       40.4817
+      ],
+      [
+       41.2859,
+       41.5856
+      ],
+      [
+       41.2986,
+       41.7475
+      ],
+      [
+       41.3772,
+       41.8394
+      ],
+      [
+       41.5691,
+       41.9161
+      ],
+      [
+       41.7854,
+       41.8967
+      ],
+      [
+       43.0106,
+       41.2188
+      ],
+      [
+       43.4271,
+       40.7035
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

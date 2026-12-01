@@ -1,0 +1,1765 @@
+{
+ "schema": 3,
+ "slug": "winter-war",
+ "kind": "war",
+ "entity": {
+  "name": "Winter War",
+  "wikidata": "Q134949"
+ },
+ "title": "The Winter War, 1939–1940",
+ "date_label": "1939–1940",
+ "year": 1939,
+ "period": {
+  "start": {
+   "year": 1939,
+   "month": 11
+  },
+  "end": {
+   "year": 1940,
+   "month": 3
+  }
+ },
+ "camera": {
+  "center": [
+   28.0,
+   63.0
+  ],
+  "zoom": 4.4
+ },
+ "intro": "On 30 November 1939 the Soviet Union invaded Finland, three months after the Second World War began in Europe, after Finland refused to cede border territory that Moscow said it needed to secure Leningrad. The Red Army expected a victory in weeks, and most sources conclude that Moscow meant to take all of Finland, though some dispute this. Instead Finnish defenders, fighting in the forests and snow at temperatures as low as minus 43 degrees Celsius, stopped the attackers on the Karelian Isthmus, north of Lake Ladoga, at Suomussalmi and in Lapland for more than two months. A reorganised Red Army broke through at Summa in February 1940, and the Moscow Peace Treaty ended the war on 13 March, with Finland ceding about nine per cent of its territory but keeping its independence.",
+ "outcome": "Finland kept its independence but ceded the Karelian Isthmus, most of Ladoga Karelia and other land; the Soviet Union was expelled from the League of Nations.",
+ "uncertainty": "Arrows, front lines, unit positions and battle sites are approximate reconstructions, and the ceded area is a rough hull around named places, not the treaty line. Estimates of Soviet strength range widely (425,000 to 760,000 men; 2,514 to 6,541 tanks); the February build-up is given as 600,000 soldiers in 25 to 26 divisions, the Isthmus strength on 11 February as about 460,000. Historians disagree on whether Stalin aimed at conquering all of Finland: Dan Reiter and István Ravasz point to plans for regime change or for restoring the Tsarist borders, while William R. Trotter, Bradley Lightbody, A. Chubaryan and Stephen Kotkin argue against full conquest. The Tolvajärvi victory is dated 11 or 12 December; one account has the battle begin on 12 December and last about a week and a half. On the Raate road the Soviet force is given as about 14,000 or as 13,962 to 25,000; Soviet losses as 7,000 to 9,000 casualties, as 7,000 to 9,000 killed and 1,300 captured (Finnish estimates) or as 4,674 casualties (Soviet figures); Finnish losses as 400, or as 310 killed, 618 wounded and 92 missing. For the whole Suomussalmi battle, 12,972 to 29,100 Soviet and 2,700 Finnish casualties are given. Molotov ended the puppet government on 29 January 1940; it was dissolved into the Karelo-Finnish SSR when the treaty was signed. Soviet propaganda claimed the Mannerheim Line was as strong as the Maginot Line or stronger; Finnish historians have belittled its strength.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Soviet advance (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Finnish positions",
+   "style": "dot"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Territory ceded in 1940",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Winter War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Winter_War",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "fi",
+   "name": "Finland",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Finland",
+    "wikidata": "Q33"
+   }
+  },
+  {
+   "id": "su",
+   "name": "Soviet Union",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Soviet Union",
+    "wikidata": "Q15180"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "su-isth",
+   "side": "su",
+   "kind": "army",
+   "label": "Soviet forces, Karelian Isthmus"
+  },
+  {
+   "id": "su-lad",
+   "side": "su",
+   "kind": "army",
+   "label": "Soviet 8th Army, Ladoga Karelia"
+  },
+  {
+   "id": "su-kai",
+   "side": "su",
+   "kind": "army",
+   "label": "Soviet 44th and 163rd Divisions"
+  },
+  {
+   "id": "su-sal",
+   "side": "su",
+   "kind": "army",
+   "label": "Soviet 88th and 122nd Divisions"
+  },
+  {
+   "id": "su-pet",
+   "side": "su",
+   "kind": "army",
+   "label": "Soviet 104th Mountain Division"
+  },
+  {
+   "id": "fi-isth",
+   "side": "fi",
+   "kind": "army",
+   "label": "Finnish defenders, Isthmus"
+  },
+  {
+   "id": "fi-lad",
+   "side": "fi",
+   "kind": "army",
+   "label": "Finnish 12th and 13th Divisions"
+  },
+  {
+   "id": "fi-kai",
+   "side": "fi",
+   "kind": "army",
+   "label": "Finnish 9th Division"
+  },
+  {
+   "id": "fi-sal",
+   "side": "fi",
+   "kind": "army",
+   "label": "Finnish Lapland Group"
+  },
+  {
+   "id": "fi-pet",
+   "side": "fi",
+   "kind": "army",
+   "label": "Finnish cover company"
+  }
+ ],
+ "features": [
+  {
+   "id": "leningrad",
+   "kind": "city",
+   "label": "Leningrad",
+   "at": [
+    30.316,
+    59.939
+   ],
+   "active": false,
+   "entity": {
+    "name": "Saint Petersburg",
+    "wikidata": "Q656"
+   }
+  },
+  {
+   "id": "helsinki",
+   "kind": "city",
+   "label": "Helsinki",
+   "at": [
+    24.944,
+    60.167
+   ],
+   "active": false,
+   "entity": {
+    "name": "Helsinki"
+   }
+  },
+  {
+   "id": "viipuri",
+   "kind": "city",
+   "label": "Viipuri",
+   "at": [
+    28.744,
+    60.709
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vyborg"
+   }
+  },
+  {
+   "id": "terijoki",
+   "kind": "town",
+   "label": "Terijoki",
+   "at": [
+    29.707,
+    60.197
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zelenogorsk"
+   }
+  },
+  {
+   "id": "salla",
+   "kind": "village",
+   "label": "Salla",
+   "at": [
+    28.667,
+    66.832
+   ],
+   "active": false,
+   "entity": {
+    "name": "Salla"
+   }
+  },
+  {
+   "id": "kuhmo",
+   "kind": "town",
+   "label": "Kuhmo",
+   "at": [
+    29.52,
+    64.126
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kuhmo"
+   }
+  },
+  {
+   "id": "pechenga",
+   "kind": "port",
+   "label": "Petsamo",
+   "at": [
+    31.212,
+    69.548
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pechenga"
+   }
+  },
+  {
+   "id": "hanko",
+   "kind": "port",
+   "label": "Hanko",
+   "at": [
+    22.968,
+    59.825
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hanko"
+   }
+  },
+  {
+   "id": "taipale-site",
+   "kind": "site",
+   "label": "Taipale",
+   "at": [
+    30.42,
+    60.65
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "tolvajarvi-site",
+   "kind": "site",
+   "label": "Tolvajärvi",
+   "at": [
+    31.488,
+    62.288
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "kollaa-site",
+   "kind": "site",
+   "label": "Kollaa",
+   "at": [
+    32.256,
+    62.028
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "suomussalmi-site",
+   "kind": "site",
+   "label": "Suomussalmi",
+   "at": [
+    28.915,
+    64.885
+   ],
+   "entity": {
+    "name": "Battle of Suomussalmi",
+    "wikidata": "Q477095"
+   },
+   "active": false
+  },
+  {
+   "id": "petsamo-site",
+   "kind": "site",
+   "label": "Petsamo, 1939–40",
+   "at": [
+    30.567,
+    69.25
+   ],
+   "entity": {
+    "name": "Battle of Petsamo",
+    "wikidata": "Q2981215"
+   },
+   "active": false
+  },
+  {
+   "id": "summa-site",
+   "kind": "site",
+   "label": "Summa",
+   "at": [
+    29.012,
+    60.507
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "front-isth",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Soviet advance on the Isthmus",
+   "line": [
+    [
+     30.316,
+     59.939
+    ],
+    [
+     30.0099,
+     60.1449
+    ],
+    [
+     29.7,
+     60.35
+    ],
+    [
+     29.4,
+     60.4
+    ],
+    [
+     29.012,
+     60.507
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "motti",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Soviet pockets north of Ladoga",
+   "area": [
+    [
+     32.044,
+     61.5261
+    ],
+    [
+     31.9721,
+     61.4211
+    ],
+    [
+     31.9246,
+     61.4066
+    ],
+    [
+     31.8868,
+     61.4055
+    ],
+    [
+     31.8359,
+     61.4171
+    ],
+    [
+     31.4232,
+     61.6037
+    ],
+    [
+     31.4061,
+     61.6355
+    ],
+    [
+     31.4265,
+     61.6584
+    ],
+    [
+     31.6039,
+     61.7293
+    ],
+    [
+     31.6567,
+     61.7349
+    ],
+    [
+     31.7073,
+     61.7258
+    ],
+    [
+     32.0318,
+     61.5524
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "fi"
+  },
+  {
+   "id": "ceded",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Territory ceded in March 1940",
+   "area": [
+    [
+     29.8088,
+     60.2025
+    ],
+    [
+     29.7307,
+     60.1797
+    ],
+    [
+     29.6406,
+     60.1844
+    ],
+    [
+     28.4925,
+     60.4339
+    ],
+    [
+     28.4299,
+     60.4591
+    ],
+    [
+     28.4054,
+     60.5103
+    ],
+    [
+     28.5596,
+     61.0234
+    ],
+    [
+     29.1959,
+     61.5521
+    ],
+    [
+     30.1159,
+     61.9601
+    ],
+    [
+     31.4054,
+     62.3489
+    ],
+    [
+     31.4926,
+     62.3599
+    ],
+    [
+     31.5518,
+     62.3536
+    ],
+    [
+     32.3687,
+     62.0769
+    ],
+    [
+     32.407,
+     62.0406
+    ],
+    [
+     32.3976,
+     62.0004
+    ],
+    [
+     30.5446,
+     60.6121
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "su"
+  }
+ ],
+ "steps": [
+  {
+   "id": "mainila",
+   "title": "A border incident and Soviet demands",
+   "time": "26 November 1939",
+   "narrative": "On 26 November 1939 a shelling was reported near the Soviet village of Mainila, close to the Finnish border. Moscow said Finnish artillery had killed four border guards and wounded nine, and demanded an apology and a Finnish withdrawal 20 to 25 km from the frontier. Finland denied responsibility and proposed a joint inquiry. Several Finnish and Russian historians have since concluded that the shelling was carried out from the Soviet side by an NKVD unit, to give the Soviets a pretext to leave the non-aggression pact, though the question still divides Russian historiography. The Soviet Union had earlier demanded that Finland cede border land, citing the protection of Leningrad, only 32 km from the frontier, and Finland had refused.",
+   "date": {
+    "year": 1939,
+    "month": 11,
+    "end": {
+     "year": 1939,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     28.0,
+     61.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Finland",
+     "wikidata": "Q33",
+     "role": "refused the Soviet demands",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "made the demands",
+     "show": true
+    }
+   ],
+   "features": {
+    "leningrad": {
+     "active": true
+    },
+    "viipuri": {
+     "active": true
+    },
+    "helsinki": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "invasion",
+   "title": "The Red Army crosses the border",
+   "time": "30 November 1939",
+   "narrative": "On 30 November 1939 Soviet forces invaded Finland without a declaration of war, with 21 divisions of about 450,000 men, and bombed Helsinki. Moscow had expected a victory within weeks. Mannerheim became commander-in-chief and Risto Ryti replaced Cajander as head of government. The Soviets installed a puppet government under Otto Wille Kuusinen, the Finnish Democratic Republic, also called the Terijoki Government after Terijoki, the first settlement taken. Finland took the matter to the League of Nations, which expelled the Soviet Union on 14 December. Soviet forces attacked on the Karelian Isthmus, north of Lake Ladoga, in North Karelia and Kainuu, at Salla in Lapland and at the Arctic port of Petsamo.",
+   "positions": {
+    "su-isth": {
+     "at": [
+      29.7,
+      60.35
+     ]
+    },
+    "su-lad": {
+     "at": [
+      32.9,
+      62.0
+     ]
+    },
+    "su-kai": {
+     "at": [
+      31.2,
+      64.9
+     ]
+    },
+    "su-sal": {
+     "at": [
+      30.3,
+      66.8
+     ]
+    },
+    "su-pet": {
+     "at": [
+      32.5,
+      69.6
+     ]
+    },
+    "fi-isth": {
+     "at": [
+      29.45,
+      60.42
+     ]
+    },
+    "fi-lad": {
+     "at": [
+      32.45,
+      62.05
+     ]
+    },
+    "fi-kai": {
+     "at": [
+      29.5,
+      64.9
+     ]
+    },
+    "fi-sal": {
+     "at": [
+      28.6,
+      66.4
+     ]
+    },
+    "fi-pet": {
+     "at": [
+      31.0,
+      69.45
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "su-isth",
+     "type": "advance",
+     "path": [
+      [
+       30.316,
+       59.939
+      ],
+      [
+       29.7,
+       60.35
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1939,
+    "month": 11,
+    "end": {
+     "year": 1939,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     28.0,
+     63.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Finland",
+     "wikidata": "Q33",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Finnish Democratic Republic",
+     "wikidata": "Q62519",
+     "role": "Soviet puppet government"
+    },
+    {
+     "name": "Carl Gustaf Emil Mannerheim",
+     "wikidata": "Q152306",
+     "role": "commander-in-chief"
+    }
+   ],
+   "features": {
+    "terijoki": {
+     "active": true,
+     "state": "captured",
+     "by": "su"
+    },
+    "front-isth": {
+     "active": true,
+     "line": [
+      [
+       30.316,
+       59.939
+      ],
+      [
+       30.0099,
+       60.1449
+      ],
+      [
+       29.7,
+       60.35
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "border-zone",
+   "title": "Delaying actions before the Mannerheim Line",
+   "time": "December 1939",
+   "narrative": "On the Karelian Isthmus about 250,000 Red Army soldiers faced 130,000 Finns. The Finns put about 21,000 men in front of the Mannerheim Line to delay and wear down the attackers before they reached it. Soviet tanks caused the most confusion at first, since the Finns had few anti-tank weapons. Logs and crowbars in the bogie wheels, and then the Molotov cocktail, mass-produced by the Alko company, answered them. Eighty Soviet tanks were destroyed in the border-zone fighting. By 6 December all the Finnish covering forces had withdrawn to the Mannerheim Line, which lay roughly 30 to 75 km from the border.",
+   "positions": {
+    "su-isth": {
+     "at": [
+      29.15,
+      60.44
+     ]
+    },
+    "fi-isth": {
+     "at": [
+      29.012,
+      60.507
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "su-isth",
+     "type": "advance",
+     "path": [
+      [
+       29.7,
+       60.35
+      ],
+      [
+       29.4,
+       60.4
+      ],
+      [
+       29.15,
+       60.44
+      ]
+     ]
+    },
+    {
+     "unit": "fi-isth",
+     "type": "retreat",
+     "path": [
+      [
+       29.45,
+       60.42
+      ],
+      [
+       29.012,
+       60.507
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1939,
+    "month": 12,
+    "end": {
+     "year": 1939,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     29.0,
+     60.6
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Finland",
+     "wikidata": "Q33",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    }
+   ],
+   "features": {
+    "front-isth": {
+     "line": [
+      [
+       30.316,
+       59.939
+      ],
+      [
+       30.0099,
+       60.1449
+      ],
+      [
+       29.7,
+       60.35
+      ],
+      [
+       29.4,
+       60.4
+      ],
+      [
+       29.012,
+       60.507
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "taipale",
+   "title": "Taipale: the first assault on the Line",
+   "time": "6–14 December 1939",
+   "narrative": "The first major Soviet attack on the Mannerheim Line came at Taipale, between Lake Ladoga, the Taipale river and the Suvanto waterway. The Finns had slightly higher and drier ground and had prepared fire plans for the Finnish artillery. After a forty-hour Soviet barrage the infantry crossed open ground and was repulsed with heavy losses. From 6 to 12 December a single division kept trying; then artillery, tanks and the 150th Rifle Division were brought up, and an attack on 14 December was thrown back as well. One hour-long assault left 1,000 dead and 27 tanks on the ice.",
+   "positions": {
+    "su-isth": {
+     "at": [
+      30.42,
+      60.59
+     ]
+    },
+    "fi-isth": {
+     "at": [
+      30.4,
+      60.68
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "su-isth",
+     "type": "advance",
+     "path": [
+      [
+       30.4,
+       60.52
+      ],
+      [
+       30.42,
+       60.59
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1939,
+    "month": 12,
+    "end": {
+     "year": 1939,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     30.1,
+     60.65
+    ],
+    "zoom": 7.5
+   },
+   "entities": [
+    {
+     "name": "Finland",
+     "wikidata": "Q33",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    }
+   ],
+   "features": {
+    "taipale-site": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ladoga",
+   "title": "Tolvajärvi and Kollaa in Ladoga Karelia",
+   "time": "December 1939",
+   "narrative": "North of Lake Ladoga the Red Army's strength surprised Finnish headquarters. Two Finnish divisions, with three support brigades, totalled over 30,000 men; the Soviets sent a division down nearly every road toward the border and had a 3:1 advantage in men, 5:1 in artillery, and air supremacy. Finnish units fell back to the Kollaa stream on 7 December, where ridges up to ten metres high gave a line that held until the war's end: Kollaa kestää, Kollaa holds. To the north, at Tolvajärvi, a much smaller Finnish force under Paavo Talvela defeated the Soviet 139th Division, supported by the 56th, on 11 or 12 December, the first Finnish victory of the war.",
+   "positions": {
+    "su-lad": {
+     "at": [
+      32.35,
+      62.03
+     ]
+    },
+    "fi-lad": {
+     "at": [
+      32.15,
+      62.03
+     ]
+    },
+    "fi-isth": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "su-lad",
+     "type": "advance",
+     "path": [
+      [
+       32.9,
+       62.0
+      ],
+      [
+       32.6,
+       62.03
+      ],
+      [
+       32.35,
+       62.03
+      ]
+     ]
+    },
+    {
+     "unit": "fi-lad",
+     "type": "retreat",
+     "path": [
+      [
+       32.45,
+       62.05
+      ],
+      [
+       32.15,
+       62.03
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1939,
+    "month": 12,
+    "end": {
+     "year": 1939,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     31.9,
+     62.0
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Finland",
+     "wikidata": "Q33",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    }
+   ],
+   "features": {
+    "tolvajarvi-site": {
+     "active": true
+    },
+    "kollaa-site": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "suomussalmi",
+   "title": "Suomussalmi and the Raate road",
+   "time": "December 1939 – January 1940",
+   "narrative": "In Kainuu the Finns did not expect a large attack, but the Red Army committed two divisions to cross the wilderness, take Oulu and cut Finland in two. Two roads led to Suomussalmi, the Juntusranta road to the north and the Raate road to the south. The Soviet 44th and parts of the 163rd Rifle Division, some 14,000 men, were almost destroyed in a Finnish ambush on the Raate road. A small unit blocked the advance, while Colonel Hjalmar Siilasvuo's 9th Division cut the retreat, split the column into mottis and destroyed them in detail. The Soviets suffered 7,000 to 9,000 casualties there, the Finnish units 400.",
+   "positions": {
+    "su-kai": {
+     "at": [
+      28.915,
+      64.885
+     ]
+    },
+    "fi-kai": {
+     "at": [
+      29.4,
+      64.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "su-kai",
+     "type": "advance",
+     "path": [
+      [
+       31.2,
+       64.9
+      ],
+      [
+       30.2,
+       64.85
+      ],
+      [
+       29.66,
+       64.81
+      ],
+      [
+       28.915,
+       64.885
+      ]
+     ]
+    },
+    {
+     "unit": "fi-kai",
+     "type": "attack",
+     "path": [
+      [
+       29.5,
+       64.9
+      ],
+      [
+       29.4,
+       64.8
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1939,
+    "month": 12,
+    "end": {
+     "year": 1940,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     29.5,
+     64.7
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Suomussalmi",
+     "wikidata": "Q477095",
+     "role": "Finnish victory",
+     "show": false
+    },
+    {
+     "name": "Finland",
+     "wikidata": "Q33",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    }
+   ],
+   "features": {
+    "suomussalmi-site": {
+     "active": true
+    },
+    "kuhmo": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "lapland",
+   "title": "Salla and Petsamo in the far north",
+   "time": "December 1939",
+   "narrative": "In Lapland the Finns had expected only patrols, and the Soviets sent full divisions. At Salla the 88th and 122nd Divisions, together 35,000 men, advanced easily to the fork toward Kemijärvi and Pelkosenniemi. On 17 December a Soviet northern group was outflanked by a Finnish battalion, and the 122nd retreated, leaving much heavy equipment. The Finns reinforced their line in front of Kemijärvi, which held; after a Finnish counter-attack the Soviets fell back to a new line, where they stayed for the rest of the war. In the Arctic the Soviet 104th Division attacked the Finnish cover company at Petsamo, the Finns abandoned the port and fought delaying actions, hitting supply lines in the dark.",
+   "positions": {
+    "su-sal": {
+     "at": [
+      28.667,
+      66.832
+     ]
+    },
+    "su-pet": {
+     "at": [
+      31.212,
+      69.548
+     ]
+    },
+    "fi-sal": {
+     "at": [
+      27.433,
+      66.716
+     ]
+    },
+    "fi-pet": {
+     "at": [
+      30.4,
+      69.1
+     ]
+    },
+    "su-lad": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "su-sal",
+     "type": "advance",
+     "path": [
+      [
+       30.3,
+       66.8
+      ],
+      [
+       29.4,
+       66.8
+      ],
+      [
+       28.667,
+       66.832
+      ]
+     ]
+    },
+    {
+     "unit": "su-pet",
+     "type": "advance",
+     "path": [
+      [
+       32.5,
+       69.6
+      ],
+      [
+       31.9,
+       69.55
+      ],
+      [
+       31.212,
+       69.548
+      ]
+     ]
+    },
+    {
+     "unit": "fi-sal",
+     "type": "retreat",
+     "path": [
+      [
+       28.6,
+       66.4
+      ],
+      [
+       27.433,
+       66.716
+      ]
+     ]
+    },
+    {
+     "unit": "fi-pet",
+     "type": "retreat",
+     "path": [
+      [
+       31.0,
+       69.45
+      ],
+      [
+       30.4,
+       69.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1939,
+    "month": 12,
+    "end": {
+     "year": 1939,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     29.5,
+     68.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Petsamo",
+     "wikidata": "Q2981215",
+     "role": "Soviet capture of the Arctic port"
+    },
+    {
+     "name": "Finland",
+     "wikidata": "Q33",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    }
+   ],
+   "features": {
+    "salla": {
+     "active": true
+    },
+    "petsamo-site": {
+     "active": true
+    },
+    "pechenga": {
+     "active": true,
+     "state": "captured",
+     "by": "su"
+    }
+   }
+  },
+  {
+   "id": "summa-1",
+   "title": "The first battle of Summa",
+   "time": "16–22 December 1939",
+   "narrative": "On 16 December Soviet units reached the Finnish line at Summa near Viipuri, where the Finns had built 41 reinforced-concrete bunkers, the strongest part of the Line. A planning error left a gap about one kilometre wide at the Munasuo swamp. On 19 December Soviet tanks broke through, but poor co-operation between arms meant they could not exploit it, and the Finns, who had no proper anti-tank weapons, stayed in their trenches. The tanks, stranded behind the line, struck strongpoints at random until they were destroyed, 20 tanks in all. By 22 December the Finns had won. A Finnish counter-attack under Harald Öhquist on 23 December failed, with 1,300 Finnish men lost.",
+   "positions": {
+    "su-isth": {
+     "at": [
+      29.08,
+      60.47
+     ]
+    },
+    "fi-isth": {
+     "at": [
+      29.012,
+      60.507
+     ]
+    },
+    "su-kai": {
+     "state": "hidden"
+    },
+    "fi-kai": {
+     "state": "hidden"
+    },
+    "fi-sal": {
+     "state": "hidden"
+    },
+    "fi-pet": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "su-isth",
+     "type": "advance",
+     "path": [
+      [
+       29.2,
+       60.42
+      ],
+      [
+       29.08,
+       60.47
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1939,
+    "month": 12,
+    "end": {
+     "year": 1939,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     29.0,
+     60.55
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Harald Öhquist",
+     "wikidata": "Q2727101",
+     "role": "Finnish corps commander"
+    },
+    {
+     "name": "Finland",
+     "wikidata": "Q33",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    }
+   ],
+   "features": {
+    "summa-site": {
+     "active": true
+    },
+    "viipuri": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "mottis",
+   "title": "Mottis and trench warfare",
+   "time": "January 1940",
+   "narrative": "In January the Isthmus front was quieter, but Soviet bombardments wore down the defenders, who sheltered in their fortifications by day and repaired them by night. Finnish artillery was ordered to fire only at direct ground threats because ammunition was short, and over 3,000 Finns were lost in trench warfare. North of Lake Ladoga, from 6 to 16 January the Finns resumed their offensive and divided Soviet divisions into smaller mottis. The encircled Soviet troops dug in and waited for air supply rather than breaking out. Short of men and heavy weapons, the Finns often attacked only the most dangerous pockets. In North Karelia the Soviets had decided to withdraw by the end of December.",
+   "positions": {
+    "fi-lad": {
+     "at": [
+      31.65,
+      61.67
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fi-lad",
+     "type": "attack",
+     "path": [
+      [
+       31.6,
+       61.76
+      ],
+      [
+       31.65,
+       61.67
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 1,
+    "end": {
+     "year": 1940,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     30.8,
+     61.2
+    ],
+    "zoom": 6.5
+   },
+   "entities": [
+    {
+     "name": "Finland",
+     "wikidata": "Q33",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    }
+   ],
+   "features": {
+    "motti": {
+     "active": true,
+     "area": [
+      [
+       32.044,
+       61.5261
+      ],
+      [
+       31.9721,
+       61.4211
+      ],
+      [
+       31.9246,
+       61.4066
+      ],
+      [
+       31.8868,
+       61.4055
+      ],
+      [
+       31.8359,
+       61.4171
+      ],
+      [
+       31.4232,
+       61.6037
+      ],
+      [
+       31.4061,
+       61.6355
+      ],
+      [
+       31.4265,
+       61.6584
+      ],
+      [
+       31.6039,
+       61.7293
+      ],
+      [
+       31.6567,
+       61.7349
+      ],
+      [
+       31.7073,
+       61.7258
+      ],
+      [
+       32.0318,
+       61.5524
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "summa-2",
+   "title": "The February breakthrough at Summa",
+   "time": "February 1940",
+   "narrative": "On 1 February the Soviets stepped up artillery and air bombardment on the Isthmus. After ten days of constant barrage they broke through in the second battle of Summa. Attacks were now screened by smoke, heavy artillery and armour, though infantry still charged in dense formations. By 11 February the Red Army had about 460,000 men, 3,350 guns, 3,000 tanks and 1,300 aircraft there, against eight Finnish divisions of about 150,000. Strongpoints fell one by one, and on 15 February Mannerheim authorised a general retreat of II Corps to a fallback line. On the eastern side the Finns kept the Soviets stalled at Taipale.",
+   "positions": {
+    "su-isth": {
+     "at": [
+      28.96,
+      60.55
+     ]
+    },
+    "fi-isth": {
+     "at": [
+      28.88,
+      60.63
+     ]
+    },
+    "fi-lad": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "su-isth",
+     "type": "attack",
+     "path": [
+      [
+       29.08,
+       60.47
+      ],
+      [
+       28.96,
+       60.55
+      ]
+     ]
+    },
+    {
+     "unit": "fi-isth",
+     "type": "retreat",
+     "path": [
+      [
+       29.012,
+       60.507
+      ],
+      [
+       28.88,
+       60.63
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 2,
+    "end": {
+     "year": 1940,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     28.9,
+     60.65
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Carl Gustaf Emil Mannerheim",
+     "wikidata": "Q152306",
+     "role": "authorised the retreat"
+    },
+    {
+     "name": "Finland",
+     "wikidata": "Q33",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    }
+   ],
+   "features": {
+    "front-isth": {
+     "line": [
+      [
+       30.316,
+       59.939
+      ],
+      [
+       30.0099,
+       60.1449
+      ],
+      [
+       29.7,
+       60.35
+      ],
+      [
+       29.4,
+       60.4
+      ],
+      [
+       29.012,
+       60.507
+      ],
+      [
+       28.96,
+       60.55
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "vyborg",
+   "title": "Viipuri and the road to peace",
+   "time": "March 1940",
+   "narrative": "On 5 March the Red Army advanced 10 to 15 km beyond the Mannerheim Line, entered the suburbs of Viipuri and set up a beachhead on the western Gulf of Viipuri. The Finns proposed an armistice on 6 March; the Soviets, wanting to keep up the pressure, declined. The Finnish delegation reached Moscow on 7 March and found Stalin absent and the demands raised. By 9 March artillery ammunition was exhausted and the hoped-for Franco-British expedition would not arrive in time, since Norway and Sweden had not granted passage. President Kallio reluctantly agreed to sign.",
+   "positions": {
+    "su-isth": {
+     "at": [
+      28.8,
+      60.67
+     ]
+    },
+    "fi-isth": {
+     "at": [
+      28.72,
+      60.76
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "su-isth",
+     "type": "attack",
+     "path": [
+      [
+       28.96,
+       60.55
+      ],
+      [
+       28.8,
+       60.67
+      ]
+     ]
+    },
+    {
+     "unit": "fi-isth",
+     "type": "retreat",
+     "path": [
+      [
+       28.88,
+       60.63
+      ],
+      [
+       28.72,
+       60.76
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 3,
+    "end": {
+     "year": 1940,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     28.5,
+     60.7
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Kyösti Kallio",
+     "wikidata": "Q209441",
+     "role": "Finnish president who accepted the terms"
+    },
+    {
+     "name": "Finland",
+     "wikidata": "Q33",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    }
+   ],
+   "features": {
+    "viipuri": {
+     "state": "contested"
+    },
+    "front-isth": {
+     "line": [
+      [
+       30.316,
+       59.939
+      ],
+      [
+       30.0099,
+       60.1449
+      ],
+      [
+       29.7,
+       60.35
+      ],
+      [
+       29.4,
+       60.4
+      ],
+      [
+       29.012,
+       60.507
+      ],
+      [
+       28.96,
+       60.55
+      ],
+      [
+       28.8,
+       60.67
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "treaty",
+   "title": "The Moscow Peace Treaty",
+   "time": "12–13 March 1940",
+   "narrative": "The Moscow Peace Treaty was signed on 12 March 1940 and a cease-fire took effect at noon Leningrad time the next day. Finland ceded the Karelian Isthmus and most of Ladoga Karelia, including Viipuri, together with part of Salla, the Rybachy Peninsula and four Gulf of Finland islands, about nine per cent of its territory. Hanko was leased to the Soviet Union as a base for 30 years. Petsamo, taken in the war, was returned. Between 422,000 and 450,000 Karelians were evacuated. The terms went beyond the pre-war Soviet demands. Finland kept its independence; the puppet Finnish Democratic Republic was reabsorbed into the Soviet Union.",
+   "positions": {
+    "su-isth": {
+     "state": "hidden"
+    },
+    "su-sal": {
+     "state": "hidden"
+    },
+    "su-pet": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1940,
+    "month": 3,
+    "end": {
+     "year": 1940,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     28.0,
+     63.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Moscow Peace Treaty",
+     "wikidata": "Q695285",
+     "role": "ended the war"
+    },
+    {
+     "name": "Finland",
+     "wikidata": "Q33",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    }
+   ],
+   "features": {
+    "ceded": {
+     "active": true,
+     "area": [
+      [
+       29.8088,
+       60.2025
+      ],
+      [
+       29.7307,
+       60.1797
+      ],
+      [
+       29.6406,
+       60.1844
+      ],
+      [
+       28.4925,
+       60.4339
+      ],
+      [
+       28.4299,
+       60.4591
+      ],
+      [
+       28.4054,
+       60.5103
+      ],
+      [
+       28.5596,
+       61.0234
+      ],
+      [
+       29.1959,
+       61.5521
+      ],
+      [
+       30.1159,
+       61.9601
+      ],
+      [
+       31.4054,
+       62.3489
+      ],
+      [
+       31.4926,
+       62.3599
+      ],
+      [
+       31.5518,
+       62.3536
+      ],
+      [
+       32.3687,
+       62.0769
+      ],
+      [
+       32.407,
+       62.0406
+      ],
+      [
+       32.3976,
+       62.0004
+      ],
+      [
+       30.5446,
+       60.6121
+      ]
+     ]
+    },
+    "hanko": {
+     "active": true
+    },
+    "viipuri": {
+     "state": "captured",
+     "by": "su"
+    },
+    "pechenga": {
+     "state": "recovered"
+    },
+    "front-isth": {
+     "active": false
+    }
+   }
+  }
+ ]
+}

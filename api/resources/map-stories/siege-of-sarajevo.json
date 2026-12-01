@@ -1,0 +1,1216 @@
+{
+ "schema": 3,
+ "slug": "siege-of-sarajevo",
+ "kind": "siege",
+ "entity": {
+  "name": "Siege of Sarajevo",
+  "wikidata": "Q175653"
+ },
+ "title": "Siege of Sarajevo",
+ "date_label": "5 April 1992 - 29 February 1996",
+ "year": 1992,
+ "intro": "The Siege of Sarajevo was the blockade of the capital of Bosnia and Herzegovina by Bosnian Serb forces during the Bosnian War. It began on 5 April 1992 and ended on 29 February 1996, 1,425 days, which makes it widely regarded as the longest siege of a capital in modern warfare. The city lies in a valley along the Miljacka, and the besiegers held the surrounding hills and several suburbs, with an initial force of about 13,000 soldiers, while about 70,000 ARBiH and HVO troops defended the city, far weaker in heavy weapons. After the JNA withdrew, its Bosnian Serb personnel and equipment passed to the Army of Republika Srpska. The city endured shelling and sniper fire until Operation Deliberate Force, a ceasefire in October 1995 and the Dayton Agreement ended the war.",
+ "outcome": "Ceasefire in October 1995, Dayton Agreement on 14 December 1995; the siege was declared over on 29 February 1996.",
+ "uncertainty": "Ilidza, Nedzarici, parts of Grbavica, Lukavica and the surrounding hills are named as Serb-held; other positions and the 1995 attack axes are reconstructed. The 15 October 1991 declaration is called one of independence or of sovereignty; independence was officially declared on 3 March 1992. Besiegers: about 13,000 at the start, also given as 15,000-20,000 and 23,000 soldiers; defenders: about 70,000 ARBiH and HVO troops, also given as about 73,141 soldiers, militia fighters, local police and irregulars. The Dobrovoljacka Street toll is given, unattributed, as 6 to 42 soldiers; another account gives five JNA officers and one civilian killed and calls the propaganda figure of 42 disinformation. The first Markale shelling wounded 144, also given as 200; the second is described as five shells, while the ICTY concluded that a 120 mm mortar shell fired from Sarajevo-Romanija Corps positions hit the market. The Research and Documentation Center in Sarajevo counts 13,952 dead, among them 2,241 soldiers of the JNA or the VRS (also given as VRS losses alone); an ICTY report gave 4,548 ARBiH soldiers and 4,954 civilians; historian Smail Cekic gives 3,587 ARBiH casualties in the city. Federation officials have estimated that at least 150 Sarajevan Serb civilians were killed by government forces, while some nationalist groups among Serbs and Republika Srpska officials have put the number at 'many thousands'; efforts to substantiate the Bosnian Serb claims have been unconvincing.",
+ "sources": [
+  {
+   "title": "Siege of Sarajevo - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Sarajevo",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "a",
+   "name": "Republic of Bosnia and Herzegovina (ARBiH and HVO)",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Republic of Bosnia and Herzegovina",
+    "wikidata": "Q1274468"
+   },
+   "commanders": [
+    {
+     "name": "Alija Izetbegovic",
+     "wikidata": "Q183848",
+     "role": "President"
+    },
+    {
+     "name": "Jovan Divjak",
+     "wikidata": "Q716049",
+     "role": "ARBiH commander in Sarajevo"
+    },
+    {
+     "name": "Rasim Delic",
+     "wikidata": "Q463856",
+     "role": "ARBiH commander"
+    }
+   ],
+   "strength": "c. 70,000 in the city, ARBiH with HVO",
+   "losses": "6,137 ARBiH soldiers killed (Research and Documentation Center count; an ICTY report gives 4,548); 5,434 civilians of all communities killed in the siege (RDC; the ICTY report gives 4,954)"
+  },
+  {
+   "id": "b",
+   "name": "JNA, then Bosnian Serb forces (VRS)",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Republika Srpska"
+   },
+   "commanders": [
+    {
+     "name": "Milutin Kukanjac",
+     "wikidata": "Q2679231",
+     "role": "JNA commander in Sarajevo"
+    },
+    {
+     "name": "Ratko Mladic",
+     "wikidata": "Q93167",
+     "role": "VRS commander"
+    },
+    {
+     "name": "Radovan Karadzic",
+     "wikidata": "Q123923",
+     "role": "Bosnian Serb leader"
+    },
+    {
+     "name": "Stanislav Galic",
+     "wikidata": "Q1273114",
+     "role": "general, later convicted by the ICTY"
+    }
+   ],
+   "strength": "c. 13,000 at the start of the siege",
+   "losses": "2,241 soldiers of the JNA or the VRS killed (Research and Documentation Center count)"
+  },
+  {
+   "id": "c",
+   "name": "UNPROFOR and NATO",
+   "color": "#0f766e",
+   "polity": {
+    "name": "United Nations Protection Force (UNPROFOR)"
+   },
+   "commanders": [
+    {
+     "name": "Lewis MacKenzie",
+     "wikidata": "Q3237299",
+     "role": "UN commander in Sarajevo in 1992"
+    }
+   ],
+   "strength": "UNPROFOR 4,600 total personnel",
+   "losses": "UNPROFOR: France 20 killed (11 in accidents) and 25 wounded; Ireland 1 killed in an accident; Canada 15 wounded; Ukraine 2 wounded. Airlift: one Italian G.222 transport shot down, 4 crew killed"
+  }
+ ],
+ "units": [
+  {
+   "id": "a-city",
+   "side": "a",
+   "kind": "infantry",
+   "label": "ARBiH defenders of the city",
+   "strength": "c. 70,000 with HVO"
+  },
+  {
+   "id": "a-dobrinja",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Dobrinja defenders"
+  },
+  {
+   "id": "a-south",
+   "side": "a",
+   "kind": "infantry",
+   "label": "12th Division, 1995 attack"
+  },
+  {
+   "id": "b-west",
+   "side": "b",
+   "kind": "artillery",
+   "label": "Ilidza and Nedzarici ring"
+  },
+  {
+   "id": "b-grbavica",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Grbavica and Vraca"
+  },
+  {
+   "id": "b-trebevic",
+   "side": "b",
+   "kind": "artillery",
+   "label": "Trebevic positions"
+  },
+  {
+   "id": "b-north",
+   "side": "b",
+   "kind": "artillery",
+   "label": "Northern positions"
+  },
+  {
+   "id": "b-east",
+   "side": "b",
+   "kind": "infantry",
+   "label": "Eastern positions"
+  },
+  {
+   "id": "b-jna",
+   "side": "b",
+   "kind": "infantry",
+   "label": "JNA garrison"
+  },
+  {
+   "id": "b-airport",
+   "side": "b",
+   "kind": "infantry",
+   "label": "JNA at the airport"
+  },
+  {
+   "id": "c-unprofor",
+   "side": "c",
+   "kind": "infantry",
+   "label": "UNPROFOR at the airport"
+  },
+  {
+   "id": "c-nato",
+   "side": "c",
+   "kind": "group",
+   "label": "NATO air campaign",
+   "strength": "up to 400 aircraft"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "miljacka",
+   "kind": "river",
+   "label": "Miljacka",
+   "line": [
+    [
+     18.34105,
+     43.84717
+    ],
+    [
+     18.34324,
+     43.84935
+    ],
+    [
+     18.34618,
+     43.84681
+    ],
+    [
+     18.35607,
+     43.84932
+    ],
+    [
+     18.36024,
+     43.8454
+    ],
+    [
+     18.36446,
+     43.84847
+    ],
+    [
+     18.37645,
+     43.84897
+    ],
+    [
+     18.37963,
+     43.85122
+    ],
+    [
+     18.40787,
+     43.85354
+    ],
+    [
+     18.43691,
+     43.86031
+    ],
+    [
+     18.43881,
+     43.85826
+    ]
+   ]
+  },
+  {
+   "id": "trebevic",
+   "kind": "hill",
+   "label": "Trebevic",
+   "area": [
+    [
+     18.4909,
+     43.8184
+    ],
+    [
+     18.486880762113532,
+     43.8244
+    ],
+    [
+     18.4759,
+     43.82879230484541
+    ],
+    [
+     18.4609,
+     43.8304
+    ],
+    [
+     18.445899999999998,
+     43.82879230484541
+    ],
+    [
+     18.434919237886465,
+     43.8244
+    ],
+    [
+     18.430899999999998,
+     43.8184
+    ],
+    [
+     18.434919237886465,
+     43.8124
+    ],
+    [
+     18.445899999999998,
+     43.808007695154586
+    ],
+    [
+     18.4609,
+     43.8064
+    ],
+    [
+     18.4759,
+     43.808007695154586
+    ],
+    [
+     18.486880762113532,
+     43.8124
+    ]
+   ]
+  },
+  {
+   "id": "zuc",
+   "kind": "hill",
+   "label": "Zuc",
+   "area": [
+    [
+     18.3676,
+     43.8808
+    ],
+    [
+     18.365724355652983,
+     43.8848
+    ],
+    [
+     18.3606,
+     43.887728203230274
+    ],
+    [
+     18.3536,
+     43.8888
+    ],
+    [
+     18.3466,
+     43.887728203230274
+    ],
+    [
+     18.341475644347017,
+     43.8848
+    ],
+    [
+     18.3396,
+     43.8808
+    ],
+    [
+     18.341475644347017,
+     43.8768
+    ],
+    [
+     18.3466,
+     43.87387179676973
+    ],
+    [
+     18.3536,
+     43.8728
+    ],
+    [
+     18.3606,
+     43.87387179676973
+    ],
+    [
+     18.365724355652983,
+     43.8768
+    ]
+   ]
+  },
+  {
+   "id": "debelo",
+   "kind": "hill",
+   "label": "Debelo Brdo",
+   "area": [
+    [
+     18.417,
+     43.8469
+    ],
+    [
+     18.416196152422707,
+     43.8489
+    ],
+    [
+     18.414,
+     43.850364101615135
+    ],
+    [
+     18.411,
+     43.850899999999996
+    ],
+    [
+     18.408,
+     43.850364101615135
+    ],
+    [
+     18.405803847577296,
+     43.8489
+    ],
+    [
+     18.405,
+     43.8469
+    ],
+    [
+     18.405803847577296,
+     43.844899999999996
+    ],
+    [
+     18.408,
+     43.84343589838486
+    ],
+    [
+     18.411,
+     43.8429
+    ],
+    [
+     18.414,
+     43.84343589838486
+    ],
+    [
+     18.416196152422707,
+     43.844899999999996
+    ]
+   ]
+  },
+  {
+   "id": "ilidza",
+   "kind": "town",
+   "label": "Ilidza",
+   "at": [
+    18.3077,
+    43.8306
+   ]
+  },
+  {
+   "id": "airport",
+   "kind": "site",
+   "label": "Airport",
+   "at": [
+    18.3332,
+    43.8254
+   ]
+  },
+  {
+   "id": "grbavica",
+   "kind": "town",
+   "label": "Grbavica",
+   "at": [
+    18.3876,
+    43.8466
+   ]
+  },
+  {
+   "id": "vraca",
+   "kind": "site",
+   "label": "Vraca",
+   "at": [
+    18.3949,
+    43.8453
+   ]
+  },
+  {
+   "id": "dobrinja",
+   "kind": "town",
+   "label": "Dobrinja",
+   "at": [
+    18.3464,
+    43.8291
+   ]
+  },
+  {
+   "id": "markale",
+   "kind": "market",
+   "label": "Markale market",
+   "at": [
+    18.4233,
+    43.859
+   ]
+  },
+  {
+   "id": "tunnel",
+   "kind": "route",
+   "label": "Sarajevo Tunnel",
+   "route_kind": "road",
+   "line": [
+    [
+     18.3464,
+     43.8291
+    ],
+    [
+     18.3257,
+     43.8191
+    ]
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "background",
+   "title": "Sarajevo in the hills",
+   "time": "Early 1992",
+   "narrative": "Sarajevo lies in a long valley along the Miljacka, ringed by hills and mountains. In the months before the war the Yugoslav People's Army (JNA) mobilised in those hills, moving in the artillery and other equipment that would matter in the siege. The government of Bosnia and Herzegovina had made a declaration on 15 October 1991, called both one of sovereignty and one of independence, and a referendum on 29 February and 1 March 1992 produced a 99.7 percent vote for independence on a 63.4 percent turnout, boycotted by the great majority of Serbs.",
+   "positions": {
+    "b-west": {
+     "at": [
+      18.322,
+      43.834
+     ],
+     "facing": 90,
+     "width": 1800,
+     "depth": 500,
+     "shape": "block",
+     "state": "ready"
+    },
+    "b-grbavica": {
+     "at": [
+      18.392,
+      43.8445
+     ],
+     "facing": 50,
+     "width": 1200,
+     "depth": 400,
+     "shape": "block"
+    },
+    "b-trebevic": {
+     "at": [
+      18.452,
+      43.826
+     ],
+     "facing": 318,
+     "width": 1600,
+     "depth": 500,
+     "shape": "block",
+     "conjectural": true
+    },
+    "b-north": {
+     "at": [
+      18.355,
+      43.874
+     ],
+     "facing": 112,
+     "width": 1600,
+     "depth": 500,
+     "shape": "block",
+     "conjectural": true
+    },
+    "b-east": {
+     "at": [
+      18.468,
+      43.864
+     ],
+     "facing": 260,
+     "width": 1400,
+     "depth": 400,
+     "shape": "block",
+     "conjectural": true
+    },
+    "b-jna": {
+     "at": [
+      18.388,
+      43.8605
+     ],
+     "facing": 0,
+     "width": 400,
+     "depth": 200,
+     "shape": "block",
+     "conjectural": true
+    },
+    "a-city": {
+     "at": [
+      18.428,
+      43.8575
+     ],
+     "facing": 0,
+     "width": 3000,
+     "depth": 650,
+     "shape": "block",
+     "state": "ready"
+    },
+    "a-dobrinja": {
+     "at": [
+      18.3464,
+      43.8291
+     ],
+     "facing": 270,
+     "width": 700,
+     "depth": 300,
+     "shape": "block"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      18.4126,
+      43.8571
+     ],
+     "text": "Sarajevo, capital of Bosnia and Herzegovina",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1992,
+    "month": 2,
+    "end": {
+     "year": 1992,
+     "month": 4
+    }
+   },
+   "light": "day"
+  },
+  {
+   "id": "mobilisation",
+   "title": "Mobilisation and the first shots",
+   "time": "4-6 April 1992",
+   "narrative": "On 4 April Alija Izetbegovic ordered reservists and police in Sarajevo to mobilise, and the Serb Democratic Party called on the city's Serbs to leave, the \"definite rupture between the Bosnian government and Serbs\". The next day Serb policemen attacked police stations and the interior ministry training school at Vraca, and a JNA unit seized the airport. After the presidency declared a state of emergency, Serb paramilitaries again put up barricades in the city; a peace march of 50,000 to 100,000 people of all communities rallied in protest, and when the crowd approached a barricade Serb forces killed a demonstrator. International recognition came on 6 April, the day most commonly taken as the start of the war, and Serb forces began shelling the city.",
+   "positions": {
+    "b-airport": {
+     "at": [
+      18.3332,
+      43.8254
+     ],
+     "facing": 45,
+     "width": 500,
+     "depth": 300,
+     "shape": "block",
+     "state": "ready",
+     "conjectural": true
+    },
+    "b-grbavica": {
+     "state": "engaged"
+    },
+    "a-city": {
+     "state": "engaged"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      18.3949,
+      43.8453
+     ],
+     "text": "Interior ministry school attacked",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      18.404,
+      43.8564
+     ],
+     "text": "Peace march of 50,000-100,000",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1992,
+    "month": 4,
+    "day": 4,
+    "end": {
+     "year": 1992,
+     "month": 4,
+     "day": 6
+    }
+   }
+  },
+  {
+   "id": "blockade",
+   "title": "The ring closes",
+   "time": "May 1992",
+   "narrative": "On 2 May Bosnian Serb forces established a total blockade, closing the main roads and cutting food, medicine, water, electricity and heating. The same day Bosniak forces fired on a column of JNA medical vehicles, an attack that caused the JNA to retreat to Serb-held positions in Lukavica, and the Green Berets and local gang members fought back a disorganised Serb attack meant to cut the city in two. The besiegers were far outnumbered by the ARBiH defenders but held the heavier weapons, and settled into at least 200 reinforced positions and bunkers in the hills, from which they bombarded the city.",
+   "positions": {
+    "b-jna": {
+     "at": [
+      18.3682,
+      43.8219
+     ],
+     "facing": 90,
+     "width": 500,
+     "depth": 250,
+     "state": "ready",
+     "conjectural": false
+    },
+    "b-west": {
+     "state": "engaged"
+    },
+    "b-trebevic": {
+     "state": "engaged"
+    },
+    "b-north": {
+     "state": "engaged"
+    },
+    "b-east": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-jna",
+     "type": "retreat",
+     "path": [
+      [
+       18.388,
+       43.8605
+      ],
+      [
+       18.3682,
+       43.8219
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      18.3682,
+      43.8219
+     ],
+     "text": "JNA retreats to Lukavica",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1992,
+    "month": 5,
+    "day": 2,
+    "end": {
+     "year": 1992,
+     "month": 5,
+     "day": 31
+    }
+   }
+  },
+  {
+   "id": "convoy",
+   "title": "Izetbegovic detained; the Dobrovoljacka convoy",
+   "time": "3 May - 6 June 1992",
+   "narrative": "Izetbegovic was detained at Sarajevo Airport, on 3 May by JNA officers in one account and on 2 May by Yugoslav police in another, and was used to gain safe passage for JNA troops leaving the city centre. On 3 May ARBiH members attacked the convoy of withdrawing JNA soldiers on Dobrovoljacka Street, breaking that agreement; the attack is thought to have been retaliation for Izetbegovic's arrest. General Milutin Kukanjac, the JNA commander in Sarajevo, confirmed four officers, one soldier and one civilian killed on Dobrovoljacka Street alone. On 30 May Bosnian forces attacked the JNA barracks in the city, followed by heavy shelling, and on 5 and 6 June the last JNA personnel left during street fighting and shelling.",
+   "positions": {
+    "b-jna": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      18.4214,
+      43.856
+     ],
+     "text": "3 May: convoy attacked, Dobrovoljacka St",
+     "kind": "clash"
+    },
+    {
+     "at": [
+      18.3332,
+      43.8254
+     ],
+     "text": "2 or 3 May: Izetbegovic detained at airport",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1992,
+    "month": 5,
+    "day": 3,
+    "end": {
+     "year": 1992,
+     "month": 6,
+     "day": 6
+    }
+   }
+  },
+  {
+   "id": "airport",
+   "title": "The airport passes to the United Nations",
+   "time": "June 1992",
+   "narrative": "A cease-fire on 20 June, meant to allow the UN to take over Sarajevo Airport for humanitarian flights, was broken as both sides fought for the ground between the city and the airport. Boutros-Ghali issued an ultimatum on 26 June, demanding that the Serbs stop attacks, let the UN take the airport and place heavy weapons under UN supervision. François Mitterrand visited on 28 and 29 June, and on 29 June the Serbs handed the airport to UNPROFOR.",
+   "positions": {
+    "b-airport": {
+     "state": "hidden"
+    },
+    "b-north": {
+     "at": [
+      18.362,
+      43.899
+     ],
+     "facing": 139
+    },
+    "c-unprofor": {
+     "at": [
+      18.3332,
+      43.8254
+     ],
+     "facing": 0,
+     "width": 500,
+     "depth": 300,
+     "shape": "block",
+     "state": "ready"
+    },
+    "a-dobrinja": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-north",
+     "type": "retreat",
+     "path": [
+      [
+       18.355,
+       43.874
+      ],
+      [
+       18.362,
+       43.899
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      18.3332,
+      43.8254
+     ],
+     "text": "29 Jun: airport handed to UNPROFOR",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1992,
+    "month": 6,
+    "day": 20,
+    "end": {
+     "year": 1992,
+     "month": 6,
+     "day": 29
+    }
+   }
+  },
+  {
+   "id": "shelling",
+   "title": "Shelling, sniping and the city under fire",
+   "time": "Summer 1992 onward",
+   "narrative": "From the hills the besiegers fired on the city with artillery, tanks, mortars and small arms, including sniper fire; an estimated 500,000 shells were fired at the city over the whole siege. Civilian casualties of the 27 May shelling led to UN sanctions on 30 May, and on 25 and 26 August, under Colonel Tomislav Sipcic, Serb gunners burned down the City Hall. On 30 August a shell hit a crowded market on the city's western edge, killing 15 and wounding 100. Residents faced utility cuts lasting up to six months in places. Particularly dangerous streets, most notably Ulica Zmaja od Bosne, the main street toward the airport, became known as \"sniper alleys\".",
+   "moves": [
+    {
+     "unit": "b-trebevic",
+     "type": "fire",
+     "path": [
+      [
+       18.452,
+       43.826
+      ],
+      [
+       18.4334,
+       43.8592
+      ]
+     ],
+     "label": "shelling"
+    },
+    {
+     "unit": "b-north",
+     "type": "fire",
+     "path": [
+      [
+       18.362,
+       43.899
+      ],
+      [
+       18.4126,
+       43.8571
+      ]
+     ],
+     "label": "shelling"
+    },
+    {
+     "unit": "b-grbavica",
+     "type": "fire",
+     "path": [
+      [
+       18.392,
+       43.8445
+      ],
+      [
+       18.413,
+       43.856
+      ]
+     ],
+     "label": "sniping"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      18.4334,
+      43.8592
+     ],
+     "text": "25-26 Aug 1992: City Hall burned",
+     "kind": "event"
+    },
+    {
+     "at": [
+      18.413,
+      43.856
+     ],
+     "text": "Sniper Alley",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1992,
+    "month": 6,
+    "day": 29,
+    "end": {
+     "year": 1993,
+     "month": 12
+    }
+   }
+  },
+  {
+   "id": "airlift",
+   "title": "The airlift and the tunnel",
+   "time": "1992 - 1995",
+   "narrative": "With the airport under UNPROFOR control, relief flights supplied the city from mid-1992 to early 1995: more than 13,000 flights, the largest airlift to a capital since Berlin. The airstrip was the only way in or out, and several hundred people died running across it. Defenders then dug the Sarajevo Tunnel beneath the runway between Dobrinja and Butmir, which became the city's only land link with the outside world. The Italian transport that was shot down on 3 September 1992 crashed about 35 kilometres west of the city, killing its four crew.",
+   "positions": {
+    "c-unprofor": {
+     "state": "engaged"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      18.3257,
+      43.8191
+     ],
+     "text": "Tunnel end at Butmir",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1992,
+    "month": 7,
+    "end": {
+     "year": 1995,
+     "month": 1
+    }
+   }
+  },
+  {
+   "id": "turajlic",
+   "title": "The assassination of Hakija Turajlic; a Safe Area",
+   "time": "8 January and 6 May 1993",
+   "narrative": "On 8 January 1993 Deputy Prime Minister Hakija Turajlic, riding back from the airport in a UN armoured vehicle manned by three French soldiers, was stopped by two tanks and 40 to 50 Bosnian Serb soldiers. They demanded he be handed over, and when the rear door was opened a Bosnian Serb soldier shot him dead. Goran Vasic, charged with the killing, was acquitted in 2002. On 6 May UN Security Council Resolution 824 declared Sarajevo a UN Safe Area, placing it under the protection of UNPROFOR.",
+   "notes": [
+    {
+     "at": [
+      18.3332,
+      43.8254
+     ],
+     "text": "8 Jan: Turajlic killed on the road back from the airport",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1993,
+    "month": 1,
+    "day": 8,
+    "end": {
+     "year": 1993,
+     "month": 5,
+     "day": 6
+    }
+   }
+  },
+  {
+   "id": "markale1",
+   "title": "First Markale massacre and the exclusion zone",
+   "time": "5 February 1994 onward",
+   "narrative": "At 12:10-12:15 on 5 February 1994 a 120 mm mortar shell landed in the crowded Markale market, killing 68 and wounding 144. The ICTY deemed the Army of Republika Srpska the likely perpetrator, and in convicting General Stanislav Galic in December 2003 concluded that the Serb forces around Sarajevo committed the massacre. On 9 February NATO authorised air strikes and set an ultimatum for heavy weapons to be removed from around the city by midnight of 20-21 February. A heavy-weapons exclusion zone was created and 12 February was the first casualty-free day in 22 months. In August and September 1994 NATO aircraft struck Serb targets after weapons seizures and an attack on a French armoured vehicle.",
+   "positions": {
+    "b-trebevic": {
+     "state": "ready"
+    },
+    "c-nato": {
+     "at": [
+      18.31,
+      43.822
+     ],
+     "facing": 0,
+     "width": 300,
+     "depth": 150,
+     "shape": "block",
+     "state": "engaged",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "c-nato",
+     "type": "attack",
+     "path": [
+      [
+       18.29,
+       43.79
+      ],
+      [
+       18.31,
+       43.822
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      18.4233,
+      43.859
+     ],
+     "text": "5 Feb 1994: Markale, 68 killed",
+     "kind": "death"
+    },
+    {
+     "at": [
+      18.3077,
+      43.8306
+     ],
+     "text": "5 Aug: weapons seized at Ilidza site",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1994,
+    "month": 2,
+    "day": 5,
+    "end": {
+     "year": 1994,
+     "month": 9,
+     "day": 22
+    }
+   }
+  },
+  {
+   "id": "offensive",
+   "title": "The June 1995 offensive",
+   "time": "15-22 June 1995",
+   "narrative": "From 15 to 22 June 1995 the ARBiH launched an offensive into the Sarajevo region to recover lost ground. In the north the 16th Division recaptured the Cemerska hills, which the Serbs then retook; in the centre the 12th Division attacked the Serb position at Debelo Brdo; in the south the 14th Division pushed the Serbs back to Route Viper and took the most ground of the offensive. The encirclement was not broken.",
+   "positions": {
+    "a-south": {
+     "at": [
+      18.411,
+      43.8469
+     ],
+     "facing": 160,
+     "width": 500,
+     "depth": 250,
+     "shape": "block",
+     "state": "engaged",
+     "conjectural": true
+    },
+    "c-nato": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-south",
+     "type": "attack",
+     "path": [
+      [
+       18.405,
+       43.8505
+      ],
+      [
+       18.411,
+       43.8469
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      18.411,
+      43.8469
+     ],
+     "text": "12th Division attacks Debelo Brdo",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1995,
+    "month": 6,
+    "day": 15,
+    "end": {
+     "year": 1995,
+     "month": 6,
+     "day": 22
+    }
+   }
+  },
+  {
+   "id": "markale2",
+   "title": "Second Markale massacre and Operation Deliberate Force",
+   "time": "28 August 1995",
+   "narrative": "At about 11:00 on 28 August 1995 five shells were fired onto the Markale market, killing 43 and wounding 73. In 2007 the ICTY found General Dragomir Milosevic, who had replaced Stanislav Galic as commander of the VRS's Sarajevo-Romanija Corps, guilty of the shelling and sniper terror campaign against the city from August 1994 to late 1995, including this massacre. Hours before the attack the Bosnian Serb authorities had tentatively said they would accept Richard Holbrooke's peace plan. On 30 August NATO announced the start of Operation Deliberate Force, a sustained air campaign against Bosnian Serb military positions, including those near Sarajevo; as many as 400 NATO aircraft took part in the air campaign.",
+   "positions": {
+    "a-south": {
+     "state": "hidden"
+    },
+    "c-nato": {
+     "at": [
+      18.455,
+      43.822
+     ],
+     "facing": 300,
+     "state": "engaged",
+     "frame": false
+    },
+    "b-trebevic": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "c-nato",
+     "type": "attack",
+     "path": [
+      [
+       18.5,
+       43.78
+      ],
+      [
+       18.455,
+       43.822
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      18.4233,
+      43.859
+     ],
+     "text": "28 Aug 1995: 43 killed",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1995,
+    "month": 8,
+    "day": 28,
+    "end": {
+     "year": 1995,
+     "month": 9
+    }
+   }
+  },
+  {
+   "id": "lifting",
+   "title": "Ceasefire, Dayton and the end of the siege",
+   "time": "October 1995 - 29 February 1996",
+   "narrative": "Joint Bosnian and Croatian forces advanced in Operations Mistral 2, Sana and Southern Move in September and October 1995, and the Serbs were slowly driven back, allowing the city's heating, electricity and water to be restored. A ceasefire came in October and the Dayton Agreement on 14 December. One of the last hostile acts was on 9 January 1996, when a grenade fired from Grbavica hit a tram. The Bosnian government declared the siege over on 29 February 1996, as Bosnian Serb forces left positions around the city.",
+   "positions": {
+    "b-west": {
+     "state": "ready"
+    },
+    "b-trebevic": {
+     "state": "ready",
+     "at": [
+      18.478,
+      43.82
+     ],
+     "facing": 90
+    },
+    "b-north": {
+     "state": "ready"
+    },
+    "b-east": {
+     "state": "ready",
+     "at": [
+      18.495,
+      43.865
+     ],
+     "facing": 90
+    },
+    "b-grbavica": {
+     "state": "wavering"
+    },
+    "c-nato": {
+     "state": "hidden"
+    },
+    "a-city": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "b-trebevic",
+     "type": "retreat",
+     "path": [
+      [
+       18.452,
+       43.826
+      ],
+      [
+       18.478,
+       43.82
+      ]
+     ]
+    },
+    {
+     "unit": "b-east",
+     "type": "retreat",
+     "path": [
+      [
+       18.468,
+       43.864
+      ],
+      [
+       18.495,
+       43.865
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      18.3876,
+      43.8466
+     ],
+     "text": "9 Jan 1996: grenade fired at a tram",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1995,
+    "month": 10,
+    "end": {
+     "year": 1996,
+     "month": 2,
+     "day": 29
+    }
+   }
+  }
+ ]
+}

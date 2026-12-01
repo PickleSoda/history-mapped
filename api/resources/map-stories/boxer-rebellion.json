@@ -1,0 +1,2334 @@
+{
+ "schema": 3,
+ "slug": "boxer-rebellion",
+ "kind": "war",
+ "entity": {
+  "name": "Boxer Rebellion",
+  "wikidata": "Q150229"
+ },
+ "title": "Boxer Rebellion, 1899–1901",
+ "date_label": "1899–1901",
+ "year": 1899,
+ "period": {
+  "start": {
+   "year": 1899,
+   "month": 9
+  },
+  "end": {
+   "year": 1901,
+   "month": 9
+  }
+ },
+ "camera": {
+  "center": [
+   117.0,
+   38.5
+  ],
+  "zoom": 5.0
+ },
+ "intro": "The Boxer Rising began among villagers of inland Shandong who feared foreign influence and resented missionaries and their converts. From 1899 the Society of Righteous and Harmonious Fists spread across Shandong and the North China Plain, burning churches and killing Chinese Christians, and in June 1900 converged on Beijing under the slogan of supporting the Qing and destroying the foreigners. The court first hesitated, then declared war on 21 June. Foreign diplomats and refugees held out in the Legation Quarter until an Eight-Nation Alliance force marched from Tianjin and relieved them in August. The court fled to Xi'an, the powers occupied the north, Russia took Manchuria, and in 1901 the Boxer Protocol imposed a vast indemnity.",
+ "outcome": "The Eight-Nation Alliance relieved the legations on 14 August 1900; the Boxer Protocol of 7 September 1901 imposed an indemnity of 450,000,000 taels and executions.",
+ "uncertainty": "The Boxers' spread, the rail and march lines, the court's road via Taiyuan, Seymour's turn on the Beihe, the Xigu arsenal, the Russian moves and the shaded areas are reconstructed, and the Legation Quarter's position is approximate. The besiegers' numbers are unknown, and those of Qing troops and Boxers on the road to Beijing approximate. Seymour's losses are given as 62 killed and 228 wounded, and as more than 300 casualties. The Alliance is given as eventually 55,000 strong, or about 45,000. About 20,000 marched on Beijing; the expeditionary force when the siege was lifted is also given as about 33,000, of whom 13,000 were Japanese, though the Japanese, over 20,840, are also called the majority. Ketteler is said to have been bound for the palace and killed by a Hushenying (Tiger Spirit Division) captain, or bound for the Zongli Yamen and shot by one of a party resembling imperial lancers or Hushenying bannermen. Accounts differ too on whether his 12 June assault on a suspected Boxer prompted the Boxers' entry into the walled city or followed it. Russia's 200,000 troops in Manchuria are said to have been led by Paul von Rennenkampf, whose own campaign was a cavalry raid by a small detachment. The historian Roger R. Thompson questions the eyewitness account of the Taiyuan massacre and finds the evidence points to a mob rather than Yuxian's orders. Death tolls for Christians are estimates, and each side blamed the other for the fire that destroyed the Hanlin Academy's books.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Boxers and Qing forces",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Eight-Nation Alliance",
+   "style": "fill"
+  },
+  {
+   "swatch": "#475569",
+   "label": "Russia in Manchuria",
+   "style": "fill"
+  },
+  {
+   "swatch": "#f59e0b",
+   "label": "Marches and rail (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Boxer Rebellion — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Boxer_Rebellion",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "allies",
+   "name": "Eight-Nation Alliance",
+   "color": "#1d4ed8"
+  },
+  {
+   "id": "qing",
+   "name": "Qing court and army",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Qing dynasty",
+    "wikidata": "Q8733"
+   }
+  },
+  {
+   "id": "boxers",
+   "name": "Boxers",
+   "color": "#f59e0b",
+   "polity": {
+    "name": "Boxers",
+    "wikidata": "Q1335146"
+   }
+  },
+  {
+   "id": "russia",
+   "name": "Russian Empire",
+   "color": "#475569",
+   "polity": {
+    "name": "Russian Empire",
+    "wikidata": "Q34266"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "boxers",
+   "side": "boxers",
+   "kind": "group",
+   "label": "Boxers"
+  },
+  {
+   "id": "fleet",
+   "side": "allies",
+   "kind": "fleet",
+   "label": "Allied warships, Bohai Bay"
+  },
+  {
+   "id": "guards",
+   "side": "allies",
+   "kind": "army",
+   "label": "Legation guard, 435 men"
+  },
+  {
+   "id": "seymour",
+   "side": "allies",
+   "kind": "army",
+   "label": "Seymour's column, 2,000"
+  },
+  {
+   "id": "defenders",
+   "side": "allies",
+   "kind": "army",
+   "label": "Legation defenders"
+  },
+  {
+   "id": "besiegers",
+   "side": "qing",
+   "kind": "army",
+   "label": "Qing troops besieging"
+  },
+  {
+   "id": "russians",
+   "side": "russia",
+   "kind": "army",
+   "label": "Russian army in Manchuria"
+  },
+  {
+   "id": "allies",
+   "side": "allies",
+   "kind": "army",
+   "label": "Gaselee's force"
+  },
+  {
+   "id": "court",
+   "side": "qing",
+   "kind": "expedition",
+   "label": "The Qing court"
+  }
+ ],
+ "features": [
+  {
+   "id": "jinan",
+   "kind": "city",
+   "label": "Jinan",
+   "at": [
+    117.114,
+    36.652
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jinan"
+   }
+  },
+  {
+   "id": "tianjin",
+   "kind": "port",
+   "label": "Tianjin",
+   "at": [
+    117.206,
+    39.147
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tianjin",
+    "wikidata": "Q11736"
+   }
+  },
+  {
+   "id": "beijing",
+   "kind": "city",
+   "label": "Beijing",
+   "at": [
+    116.391,
+    39.906
+   ],
+   "active": false,
+   "entity": {
+    "name": "Beijing"
+   }
+  },
+  {
+   "id": "taiyuan",
+   "kind": "city",
+   "label": "Taiyuan",
+   "at": [
+    112.544,
+    37.87
+   ],
+   "active": false,
+   "entity": {
+    "name": "Taiyuan"
+   }
+  },
+  {
+   "id": "xian",
+   "kind": "city",
+   "label": "Xi'an",
+   "at": [
+    108.942,
+    34.261
+   ],
+   "active": false,
+   "entity": {
+    "name": "Xi'an"
+   }
+  },
+  {
+   "id": "wuhan",
+   "kind": "city",
+   "label": "Wuhan",
+   "at": [
+    114.292,
+    30.579
+   ],
+   "active": false,
+   "entity": {
+    "name": "Wuhan"
+   }
+  },
+  {
+   "id": "nanjing",
+   "kind": "city",
+   "label": "Nanjing",
+   "at": [
+    118.779,
+    32.044
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nanjing"
+   }
+  },
+  {
+   "id": "shanghai",
+   "kind": "port",
+   "label": "Shanghai",
+   "at": [
+    121.47,
+    31.231
+   ],
+   "active": false,
+   "entity": {
+    "name": "Shanghai"
+   }
+  },
+  {
+   "id": "blag",
+   "kind": "city",
+   "label": "Blagoveshchensk",
+   "at": [
+    127.534,
+    50.26
+   ],
+   "active": false,
+   "entity": {
+    "name": "Blagoveshchensk"
+   }
+  },
+  {
+   "id": "harbin",
+   "kind": "city",
+   "label": "Harbin",
+   "at": [
+    126.628,
+    45.759
+   ],
+   "active": false,
+   "entity": {
+    "name": "Harbin"
+   }
+  },
+  {
+   "id": "mukden",
+   "kind": "city",
+   "label": "Mukden",
+   "at": [
+    123.428,
+    41.803
+   ],
+   "active": false,
+   "entity": {
+    "name": "Shenyang"
+   }
+  },
+  {
+   "id": "port-arthur",
+   "kind": "port",
+   "label": "Port Arthur",
+   "at": [
+    121.257,
+    38.851
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lüshunkou"
+   }
+  },
+  {
+   "id": "taku",
+   "kind": "site",
+   "label": "Dagu Forts",
+   "at": [
+    117.705,
+    38.977
+   ],
+   "entity": {
+    "name": "Dagu Forts",
+    "wikidata": "Q548289"
+   },
+   "active": false
+  },
+  {
+   "id": "langfang",
+   "kind": "site",
+   "label": "Fighting at Langfang, 18 June",
+   "at": [
+    116.693,
+    39.53
+   ],
+   "entity": {
+    "name": "Langfang"
+   },
+   "active": false
+  },
+  {
+   "id": "xigu",
+   "kind": "site",
+   "label": "Xigu arsenal (placed approximately)",
+   "at": [
+    117.2,
+    39.17
+   ],
+   "entity": {
+    "name": "Xigu arsenal"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "legations",
+   "kind": "site",
+   "label": "Legation Quarter",
+   "at": [
+    116.405,
+    39.902
+   ],
+   "entity": {
+    "name": "Legation Quarter, Beijing"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rail",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Tianjin–Beijing railway, 1900",
+   "line": [
+    [
+     117.705,
+     38.977
+    ],
+    [
+     117.4558,
+     39.0623
+    ],
+    [
+     117.206,
+     39.147
+    ],
+    [
+     117.07,
+     39.383
+    ],
+    [
+     116.693,
+     39.53
+    ],
+    [
+     116.5424,
+     39.7181
+    ],
+    [
+     116.391,
+     39.906
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-relief",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Gaselee's march, August 1900",
+   "line": [
+    [
+     117.206,
+     39.147
+    ],
+    [
+     117.12,
+     39.28
+    ],
+    [
+     117.07,
+     39.383
+    ],
+    [
+     116.95,
+     39.62
+    ],
+    [
+     116.8013,
+     39.7636
+    ],
+    [
+     116.652,
+     39.907
+    ],
+    [
+     116.391,
+     39.906
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-flight",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "The court's flight, 1900",
+   "line": [
+    [
+     116.391,
+     39.906
+    ],
+    [
+     115.9896,
+     39.8084
+    ],
+    [
+     115.5894,
+     39.7095
+    ],
+    [
+     115.1903,
+     39.6091
+    ],
+    [
+     114.7923,
+     39.5074
+    ],
+    [
+     114.3956,
+     39.4044
+    ],
+    [
+     114.0,
+     39.3
+    ],
+    [
+     113.7533,
+     39.0629
+    ],
+    [
+     113.5082,
+     38.8253
+    ],
+    [
+     113.2648,
+     38.5873
+    ],
+    [
+     113.0229,
+     38.3487
+    ],
+    [
+     112.7827,
+     38.1096
+    ],
+    [
+     112.544,
+     37.87
+    ],
+    [
+     112.3329,
+     37.575
+    ],
+    [
+     112.1234,
+     37.2796
+    ],
+    [
+     111.9156,
+     36.9839
+    ],
+    [
+     111.7093,
+     36.6878
+    ],
+    [
+     111.5047,
+     36.3914
+    ],
+    [
+     111.3016,
+     36.0946
+    ],
+    [
+     111.1001,
+     35.7975
+    ],
+    [
+     110.9,
+     35.5
+    ],
+    [
+     110.5695,
+     35.2957
+    ],
+    [
+     110.2408,
+     35.0905
+    ],
+    [
+     109.9136,
+     34.8844
+    ],
+    [
+     109.5881,
+     34.6775
+    ],
+    [
+     109.2643,
+     34.4697
+    ],
+    [
+     108.942,
+     34.261
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "boxer-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Boxer-active countryside",
+   "area": [
+    [
+     117.464,
+     36.5103
+    ],
+    [
+     116.4988,
+     35.5299
+    ],
+    [
+     116.2893,
+     35.4854
+    ],
+    [
+     116.0266,
+     35.5769
+    ],
+    [
+     115.121,
+     36.3068
+    ],
+    [
+     115.0626,
+     36.5509
+    ],
+    [
+     115.1794,
+     36.7145
+    ],
+    [
+     115.3925,
+     36.7949
+    ],
+    [
+     117.0681,
+     36.9646
+    ],
+    [
+     117.2925,
+     36.9324
+    ],
+    [
+     117.4126,
+     36.8566
+    ],
+    [
+     117.5036,
+     36.6897
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "boxers"
+  },
+  {
+   "id": "occupied-zone",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Allied-occupied zone around Beijing and Tianjin",
+   "area": [
+    [
+     117.4756,
+     39.3178
+    ],
+    [
+     117.5527,
+     39.1698
+    ],
+    [
+     117.5084,
+     39.014
+    ],
+    [
+     117.3588,
+     38.9047
+    ],
+    [
+     117.1562,
+     38.88
+    ],
+    [
+     115.7959,
+     39.2487
+    ],
+    [
+     115.66,
+     39.3573
+    ],
+    [
+     115.6206,
+     39.5053
+    ],
+    [
+     115.6906,
+     39.6464
+    ],
+    [
+     116.1118,
+     40.0705
+    ],
+    [
+     116.2807,
+     40.1622
+    ],
+    [
+     116.4191,
+     40.1749
+    ],
+    [
+     116.6615,
+     40.0787
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "allies"
+  },
+  {
+   "id": "russian-front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Russian operations in Manchuria",
+   "area": [
+    [
+     121.6105,
+     38.7001
+    ],
+    [
+     121.441,
+     38.5713
+    ],
+    [
+     121.131,
+     38.552
+    ],
+    [
+     120.8956,
+     38.7111
+    ],
+    [
+     120.8756,
+     38.954
+    ],
+    [
+     127.0828,
+     50.3852
+    ],
+    [
+     127.3449,
+     50.5505
+    ],
+    [
+     127.714,
+     50.5531
+    ],
+    [
+     127.9812,
+     50.3916
+    ],
+    [
+     128.0201,
+     50.2153
+    ],
+    [
+     127.0528,
+     45.654
+    ],
+    [
+     123.7956,
+     41.649
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "russia"
+  }
+ ],
+ "steps": [
+  {
+   "id": "origins",
+   "title": "Boxers in Shandong",
+   "time": "September – December 1899",
+   "narrative": "The Righteous and Harmonious Fists arose in inland Shandong, a province long troubled by sects and martial societies. Villagers feared foreign spheres of influence after the First Sino-Japanese War and resented missionaries who shielded their converts in court; floods and drought in 1898 deepened the anger. In 1895 the prefect Yuxian had worked with the Big Swords Society against bandits, and the Boxers came to see missionaries as the chief enemy and Chinese converts as a lesser one. Leaders such as Zhu Hongdeng took up the slogan to revive the Qing and destroy the foreigners. In December 1899 the court replaced Yuxian as Shandong governor with Yuan Shikai, who tried to suppress the movement.",
+   "positions": {
+    "boxers": {
+     "at": [
+      115.445,
+      36.483
+     ]
+    }
+   },
+   "date": {
+    "year": 1899,
+    "month": 9,
+    "end": {
+     "year": 1899,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     117.0,
+     37.0
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Shandong",
+     "wikidata": "Q43407",
+     "role": "where the Boxers arose"
+    },
+    {
+     "name": "Boxers",
+     "wikidata": "Q1335146",
+     "role": "the movement",
+     "show": false
+    },
+    {
+     "name": "Yuxian",
+     "wikidata": "Q842272",
+     "role": "prefect, then governor of Shandong"
+    },
+    {
+     "name": "Yuan Shikai",
+     "wikidata": "Q210329",
+     "role": "governor of Shandong from December 1899"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "ruling dynasty",
+     "show": true
+    }
+   ],
+   "features": {
+    "boxer-area": {
+     "active": true
+    },
+    "jinan": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "spread-north",
+   "title": "Spread across the North China Plain",
+   "time": "January – May 1900",
+   "narrative": "In January 1900 the conservatives at court prevailed and Empress Dowager Cixi issued edicts in the Boxers' defence, although few provincial officials followed her lead. In the spring the movement spread rapidly north from Shandong into the countryside near Beijing. Boxers burned churches, killed Chinese Christians and cowed officials who stood in their way. In April foreign warships took up stations in Bohai Bay as a show of force. Yuxian, moved to Shanxi, continued to back the Boxers.",
+   "positions": {
+    "boxers": {
+     "at": [
+      115.969,
+      39.483
+     ]
+    },
+    "fleet": {
+     "at": [
+      118.0,
+      38.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "boxers",
+     "type": "migrate",
+     "path": [
+      [
+       115.445,
+       36.483
+      ],
+      [
+       115.3,
+       37.7
+      ],
+      [
+       115.6,
+       38.6
+      ],
+      [
+       115.969,
+       39.483
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1900,
+    "month": 1,
+    "end": {
+     "year": 1900,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     116.5,
+     38.4
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Empress Dowager Cixi",
+     "wikidata": "Q47842",
+     "role": "turned to support the Boxers"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "court in Beijing",
+     "show": true
+    },
+    {
+     "name": "Boxers",
+     "wikidata": "Q1335146",
+     "role": "spreading north"
+    }
+   ],
+   "features": {
+    "boxer-area": {
+     "area": [
+      [
+       115.4971,
+       36.1711
+      ],
+      [
+       115.1987,
+       36.2386
+      ],
+      [
+       115.0982,
+       36.3374
+      ],
+      [
+       115.0569,
+       36.5244
+      ],
+      [
+       115.5649,
+       39.5261
+      ],
+      [
+       115.7219,
+       39.7337
+      ],
+      [
+       116.0241,
+       39.7949
+      ],
+      [
+       117.3436,
+       39.4432
+      ],
+      [
+       117.4874,
+       39.3742
+      ],
+      [
+       117.5822,
+       39.2658
+      ],
+      [
+       117.5061,
+       36.6424
+      ],
+      [
+       117.428,
+       36.4637
+      ],
+      [
+       117.237,
+       36.3532
+      ]
+     ]
+    },
+    "tianjin": {
+     "active": true
+    },
+    "beijing": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "guards-to-beijing",
+   "title": "Guards sent to the legations",
+   "time": "30 May – 5 June 1900",
+   "narrative": "On 30 May the diplomats, led by the British minister Claude MacDonald, asked for troops to guard the legations. The Chinese government reluctantly agreed, and next day a multinational force of 435 naval troops from eight countries landed from the warships and went by train from the Taku Forts to Beijing, setting up perimeters around their missions. On 5 June Boxers in the countryside cut the railway to Tianjin, and Beijing was isolated.",
+   "positions": {
+    "guards": {
+     "at": [
+      116.391,
+      39.906
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "guards",
+     "type": "march",
+     "path": [
+      [
+       117.705,
+       38.977
+      ],
+      [
+       117.206,
+       39.147
+      ],
+      [
+       117.07,
+       39.383
+      ],
+      [
+       116.693,
+       39.53
+      ],
+      [
+       116.391,
+       39.906
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1900,
+    "month": 5,
+    "end": {
+     "year": 1900,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     117.0,
+     39.4
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "Claude Maxwell MacDonald",
+     "wikidata": "Q1096957",
+     "role": "British minister"
+    },
+    {
+     "name": "Eight-Nation Alliance",
+     "wikidata": "Q320404",
+     "role": "powers sending troops"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "host government",
+     "show": true
+    }
+   ],
+   "features": {
+    "taku": {
+     "active": true
+    },
+    "rail": {
+     "active": true,
+     "line": [
+      [
+       117.705,
+       38.977
+      ],
+      [
+       117.4558,
+       39.0623
+      ],
+      [
+       117.206,
+       39.147
+      ],
+      [
+       117.07,
+       39.383
+      ],
+      [
+       116.693,
+       39.53
+      ],
+      [
+       116.5424,
+       39.7181
+      ],
+      [
+       116.391,
+       39.906
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "seymour-sets-out",
+   "title": "Seymour's relief column",
+   "time": "10 – 18 June 1900",
+   "narrative": "On 10 June a second force of 2,000 sailors and marines under Vice Admiral Edward Seymour, the British the largest contingent, went by train from Taku to Tianjin, about 120 km from Beijing, and on towards the capital. The line beyond Tianjin had been cut. General Nie Shicheng, bewildered by conflicting orders, let the trains pass. At Langfang the rails were torn up in front and behind, and the column was attacked from all sides by irregulars and imperial troops. Some 5,000 of Dong Fuxiang's Gansu Braves and an unknown number of Boxers won a costly victory over the column there on 18 June.",
+   "positions": {
+    "seymour": {
+     "at": [
+      116.693,
+      39.53
+     ]
+    },
+    "boxers": {
+     "at": [
+      116.391,
+      39.906
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "seymour",
+     "type": "march",
+     "path": [
+      [
+       117.705,
+       38.977
+      ],
+      [
+       117.206,
+       39.147
+      ],
+      [
+       117.07,
+       39.383
+      ],
+      [
+       116.693,
+       39.53
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "boxers",
+     "type": "march",
+     "path": [
+      [
+       115.969,
+       39.483
+      ],
+      [
+       116.2,
+       39.6
+      ],
+      [
+       116.391,
+       39.906
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1900,
+    "month": 6,
+    "end": {
+     "year": 1900,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     117.0,
+     39.3
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Nie Shicheng",
+     "wikidata": "Q2578502",
+     "role": "Qing general at Tianjin"
+    },
+    {
+     "name": "Dong Fuxiang",
+     "wikidata": "Q5295726",
+     "role": "commander of the Gansu Braves"
+    },
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "role": "largest contingent",
+     "show": true
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "imperial troops",
+     "show": true
+    }
+   ],
+   "features": {
+    "rail": {
+     "line": [
+      [
+       117.705,
+       38.977
+      ],
+      [
+       117.4558,
+       39.0623
+      ],
+      [
+       117.206,
+       39.147
+      ],
+      [
+       117.07,
+       39.383
+      ],
+      [
+       116.693,
+       39.53
+      ],
+      [
+       116.5424,
+       39.7181
+      ],
+      [
+       116.391,
+       39.906
+      ]
+     ]
+    },
+    "langfang": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "dagu-forts",
+   "title": "The Dagu Forts fall",
+   "time": "17 June 1900",
+   "narrative": "On 17 June allied forces under the Russian admiral Yevgeni Alekseyev took the Dagu Forts, which command the approaches to Tianjin, and began landing larger numbers of troops there. The same day, the Chinese court received an ultimatum; the empress dowager is recorded as answering that the nation faced extinction and that it would be better to fight. On 19 June news of the forts' fall reached her, and an order followed for the foreigners in Beijing to leave within 24 hours. The Qing had laid electric mines in the Beihe River on 15 June to stop allied ships.",
+   "positions": {
+    "fleet": {
+     "at": [
+      117.92,
+      38.93
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       118.0,
+       38.8
+      ],
+      [
+       117.92,
+       38.93
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1900,
+    "month": 6,
+    "end": {
+     "year": 1900,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     117.6,
+     39.0
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Dagu Forts",
+     "wikidata": "Q548289",
+     "role": "seized by the allies"
+    },
+    {
+     "name": "Yevgeni Alekseyev",
+     "wikidata": "Q701150",
+     "role": "Russian admiral"
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "commander of the assault",
+     "show": true
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "holders of the forts",
+     "show": true
+    }
+   ],
+   "features": {
+    "taku": {
+     "state": "captured",
+     "by": "allies"
+    }
+   }
+  },
+  {
+   "id": "seymour-retreat",
+   "title": "Seymour turns back",
+   "time": "19 – 26 June 1900",
+   "narrative": "Learning of the attacks on the Legation Quarter, Seymour pressed on along the Beihe River towards Tongzhou, 25 km from Beijing, but stiffening resistance halted him on 19 June and he retreated south along the river with over 200 wounded and little food or ammunition. His men found a hidden Qing arsenal, the Xigu arsenal, dug in and held on. A Chinese servant slipped through the lines to Tianjin, and a relief column of 1,800 men reached the column on 25 June. The arsenal was destroyed and all marched back to Tianjin unopposed next day. Seymour lost 62 killed and 228 wounded.",
+   "positions": {
+    "seymour": {
+     "at": [
+      117.206,
+      39.147
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "seymour",
+     "type": "march",
+     "path": [
+      [
+       116.693,
+       39.53
+      ],
+      [
+       116.9,
+       39.5
+      ],
+      [
+       117.2,
+       39.17
+      ],
+      [
+       117.206,
+       39.147
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1900,
+    "month": 6,
+    "end": {
+     "year": 1900,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     117.0,
+     39.35
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "role": "Seymour's largest contingent",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "900 troops in the relief column"
+    }
+   ],
+   "features": {
+    "xigu": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "court-declares-war",
+   "title": "The court declares war",
+   "time": "20 – 21 June 1900",
+   "narrative": "On 12 June the German minister Clemens von Ketteler assaulted a suspected Boxer, and thousands of Boxers burst into Beijing's walled city and burned churches. On 20 June Ketteler set out against advice to carry his complaints to the Qing authorities and was killed in the street by the Manchu captain Enhai. On 21 June an imperial decree declared hostilities and ordered the regular army to join the Boxers. Governors in the south, among them Li Hongzhang, Zhang Zhidong, Liu Kunyi and Yuan Shikai, refused to treat it as lawful and formed the Mutual Protection of Southeast China, keeping most Chinese forces out of the war.",
+   "date": {
+    "year": 1900,
+    "month": 6,
+    "end": {
+     "year": 1900,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     116.5,
+     34.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Clemens von Ketteler",
+     "wikidata": "Q215788",
+     "role": "German minister, killed"
+    },
+    {
+     "name": "Li Hongzhang",
+     "wikidata": "Q378517",
+     "role": "southern governor"
+    },
+    {
+     "name": "Zhang Zhidong",
+     "wikidata": "Q197344",
+     "role": "governor at Wuhan"
+    },
+    {
+     "name": "Liu Kunyi",
+     "wikidata": "Q338088",
+     "role": "governor at Nanjing"
+    },
+    {
+     "name": "Mutual Protection of Southeast China",
+     "wikidata": "Q838098",
+     "role": "neutral southern governors"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "court at war",
+     "show": true
+    }
+   ],
+   "features": {
+    "wuhan": {
+     "active": true
+    },
+    "nanjing": {
+     "active": true
+    },
+    "shanghai": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "siege",
+   "title": "The siege of the legations",
+   "time": "20 June – 14 August 1900",
+   "narrative": "Chinese troops and Boxers besieged the Legation Quarter from 20 June to 14 August. Inside were 473 foreign civilians, 409 soldiers, marines and sailors of eight countries and about 3,000 Chinese Christians, under MacDonald; the defenders had three machine guns and one old cannon nicknamed the International Gun. The Beitang cathedral held out separately with 43 French and Italian soldiers and about 3,200 Chinese Catholics. The Chinese pressed forward by barricades and mines rather than a direct assault. On 30 June the Germans were driven off the Tartar Wall, and on 3 July 56 British, Russian and American marines and sailors under Captain Myers cleared a barricade on the wall. An armistice came on 17 July.",
+   "positions": {
+    "defenders": {
+     "at": [
+      116.405,
+      39.902
+     ]
+    },
+    "besiegers": {
+     "at": [
+      116.413206,
+      39.906497
+     ]
+    },
+    "boxers": {
+     "at": [
+      116.394449,
+      39.908295
+     ]
+    },
+    "guards": {
+     "state": "hidden"
+    },
+    "seymour": {
+     "state": "hidden"
+    },
+    "fleet": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1900,
+    "month": 6,
+    "end": {
+     "year": 1900,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     116.42,
+     39.91
+    ],
+    "zoom": 10.5
+   },
+   "entities": [
+    {
+     "name": "Claude Maxwell MacDonald",
+     "wikidata": "Q1096957",
+     "role": "commander of the defence"
+    },
+    {
+     "name": "Forbidden City",
+     "wikidata": "Q80290",
+     "role": "palace beside the quarter"
+    },
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "role": "host of the refugees",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "held the Tartar Wall"
+    },
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "held the Tartar Wall"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "held the Fu"
+    },
+    {
+     "name": "Kingdom of Italy",
+     "wikidata": "Q172579",
+     "role": "held the Fu"
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "role": "defended the legations"
+    },
+    {
+     "name": "Austria-Hungary",
+     "wikidata": "Q28513",
+     "role": "defended the legations"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "besiegers",
+     "show": true
+    }
+   ],
+   "features": {
+    "legations": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "manchuria",
+   "title": "Russia moves into Manchuria",
+   "time": "June – July 1900",
+   "narrative": "Local Chinese in Manchuria were angered by Russian advances and harassed Russian institutions such as the Chinese Eastern Railway, guarded by Pavel Mishchenko's troops. In June the Chinese bombarded Blagoveshchensk, on the Russian bank of the Amur. At the insistence of war minister Aleksey Kuropatkin, Russia used the Boxer activity as pretext to send some 200,000 troops into the region to crush the Boxers, and from late July, after the occupation of Aigun near Blagoveshchensk, Paul von Rennenkampf led a cavalry raid into Manchuria. On 27 July arson destroyed a railway bridge and a barracks, and Boxers attacked the railway and burned the Yantai mines. Russia went on to occupy Manchuria.",
+   "positions": {
+    "russians": {
+     "at": [
+      126.628,
+      45.759
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "russians",
+     "type": "march",
+     "path": [
+      [
+       127.534,
+       50.26
+      ],
+      [
+       127.0,
+       48.0
+      ],
+      [
+       126.9,
+       46.9
+      ],
+      [
+       126.628,
+       45.759
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1900,
+    "month": 6,
+    "end": {
+     "year": 1900,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     125.0,
+     45.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Aleksey Kuropatkin",
+     "wikidata": "Q527156",
+     "role": "Russian war minister"
+    },
+    {
+     "name": "Paul von Rennenkampf",
+     "wikidata": "Q4012",
+     "role": "led a cavalry raid"
+    },
+    {
+     "name": "Pavel Mishchenko",
+     "wikidata": "Q2443464",
+     "role": "guarded the railway"
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "invader of Manchuria",
+     "show": true
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "Manchuria's sovereign",
+     "show": true
+    }
+   ],
+   "features": {
+    "blag": {
+     "active": true
+    },
+    "harbin": {
+     "active": true
+    },
+    "mukden": {
+     "active": true
+    },
+    "port-arthur": {
+     "active": true
+    },
+    "russian-front": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "taiyuan",
+   "title": "Shanxi and the Taiyuan reports",
+   "time": "9 July 1900",
+   "narrative": "After the declaration of war Yuxian, named governor of Shanxi in March, pursued a harsh anti-foreign and anti-Christian policy. On 9 July reports circulated that he had executed forty-four foreigners, women and children among them, from missionary families he had invited to the provincial capital Taiyuan on a promise of protection. The historian Roger R. Thompson has questioned the purported eyewitness account, but the Taiyuan massacre became a notorious symbol of Chinese anger. By summer's end more foreigners and as many as 2,000 Chinese Christians had been put to death in Shanxi. Across the north, Orthodox, Protestant and Catholic missionaries and converts were killed by Boxers and by government troops alike.",
+   "positions": {
+    "russians": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1900,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     113.0,
+     38.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Yuxian",
+     "wikidata": "Q842272",
+     "role": "governor of Shanxi"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "provincial authorities",
+     "show": true
+    }
+   ],
+   "features": {
+    "taiyuan": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "tianjin",
+   "title": "Tianjin taken",
+   "time": "14 July 1900",
+   "narrative": "The British general Alfred Gaselee acted as commanding officer of the Eight-Nation Alliance; he was nominally put in charge of the expedition because the powers refused to let the Japanese general Yamaguchi Motomi, the highest-ranking officer present, lead it. Japanese forces under Fukushima Yasumasa and Yamaguchi, over 20,840 men, were the largest contingent. The French under General Frey were largely conscripts from Indochina. The international force captured Tianjin on 14 July, at the cost of its heaviest casualties of the whole conflict, and made the city its base for the march on the capital. The Qing defenders included Nie Shicheng's modernised Tenacious Army.",
+   "positions": {
+    "allies": {
+     "at": [
+      117.206,
+      39.147
+     ]
+    }
+   },
+   "date": {
+    "year": 1900,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     116.9,
+     39.5
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Alfred Gaselee",
+     "wikidata": "Q4722709",
+     "role": "allied commander"
+    },
+    {
+     "name": "Fukushima Yasumasa",
+     "wikidata": "Q481405",
+     "role": "Japanese commander"
+    },
+    {
+     "name": "Yamaguchi Motomi",
+     "wikidata": "Q11467415",
+     "role": "Japanese commander"
+    },
+    {
+     "name": "Henri Frey",
+     "wikidata": "Q18114987",
+     "role": "French commander"
+    },
+    {
+     "name": "Tianjin",
+     "wikidata": "Q11736",
+     "role": "city taken by the allies"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "largest contingent",
+     "show": true
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "defenders",
+     "show": true
+    }
+   ],
+   "features": {
+    "tianjin": {
+     "state": "captured",
+     "by": "allies"
+    }
+   }
+  },
+  {
+   "id": "relief-march",
+   "title": "March from Tianjin",
+   "time": "4 – 14 August 1900",
+   "narrative": "From Tianjin about 20,000 allied troops marched towards Beijing, some 120 km away. Roughly 70,000 Qing imperial troops and between 50,000 and 100,000 Boxers were reported along the route on 4 August, yet the allies met only minor resistance, fighting at Beicang and Yangcun, where the Russian general Nikolai Linevich led the assault with American and British troops. The weather was a major obstacle: in humid heat of up to 42 °C, plagued by insects, soldiers became dehydrated, some died of the heat, and horses died. Atrocities were committed by both sides along the road.",
+   "positions": {
+    "allies": {
+     "at": [
+      116.95,
+      39.62
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "allies",
+     "type": "march",
+     "path": [
+      [
+       117.206,
+       39.147
+      ],
+      [
+       117.12,
+       39.28
+      ],
+      [
+       117.07,
+       39.383
+      ],
+      [
+       116.95,
+       39.62
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1900,
+    "month": 8,
+    "end": {
+     "year": 1900,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     117.0,
+     39.6
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Nikolai Linevich",
+     "wikidata": "Q888207",
+     "role": "Russian general at Yangcun"
+    },
+    {
+     "name": "Alfred Gaselee",
+     "wikidata": "Q4722709",
+     "role": "allied commander"
+    },
+    {
+     "name": "Adna Chaffee",
+     "wikidata": "Q2541061",
+     "role": "American commander"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "China Relief Expedition",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "assaulted at Yangcun"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "resisting",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-relief": {
+     "active": true,
+     "line": [
+      [
+       117.206,
+       39.147
+      ],
+      [
+       117.12,
+       39.28
+      ],
+      [
+       117.07,
+       39.383
+      ],
+      [
+       116.95,
+       39.62
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "relief-beijing",
+   "title": "Relief of the legations",
+   "time": "14 – 16 August 1900",
+   "narrative": "The allied force reached Beijing on 14 August, and the British won the race to the besieged Legation Quarter, arriving that afternoon and relieving it. American marines scaling the city wall became the campaign's iconic image. The Beitang cathedral was relieved on 16 August, first by Japanese soldiers and then officially by the French. The siege had lasted from 20 June. The Gansu Braves, the most ferocious of the besiegers, and Prince Duan's Tiger Spirit Division, which had joined them in attacking the foreigners, had failed to take the quarter.",
+   "positions": {
+    "allies": {
+     "at": [
+      116.391,
+      39.906
+     ]
+    },
+    "besiegers": {
+     "state": "hidden"
+    },
+    "boxers": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "allies",
+     "type": "march",
+     "path": [
+      [
+       116.95,
+       39.62
+      ],
+      [
+       116.652,
+       39.907
+      ],
+      [
+       116.391,
+       39.906
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1900,
+    "month": 8,
+    "end": {
+     "year": 1900,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     116.5,
+     39.9
+    ],
+    "zoom": 9.4
+   },
+   "entities": [
+    {
+     "name": "British Empire",
+     "wikidata": "Q8680",
+     "role": "first to reach the legations",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "relieved the Beitang"
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "role": "officially relieved the Beitang"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "scaled the walls"
+    },
+    {
+     "name": "Forbidden City",
+     "wikidata": "Q80290",
+     "role": "the court's palace"
+    }
+   ],
+   "features": {
+    "route-relief": {
+     "line": [
+      [
+       117.206,
+       39.147
+      ],
+      [
+       117.12,
+       39.28
+      ],
+      [
+       117.07,
+       39.383
+      ],
+      [
+       116.95,
+       39.62
+      ],
+      [
+       116.8013,
+       39.7636
+      ],
+      [
+       116.652,
+       39.907
+      ],
+      [
+       116.391,
+       39.906
+      ]
+     ]
+    },
+    "legations": {
+     "state": "held"
+    },
+    "beijing": {
+     "state": "captured",
+     "by": "allies"
+    },
+    "boxer-area": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "court-flight",
+   "title": "The court flees to Xi'an",
+   "time": "August 1900",
+   "narrative": "As the foreign armies reached Beijing the Qing court left the capital, Cixi disguised as a Buddhist nun. The journey was hard for lack of preparation, and the empress dowager insisted it was a tour of inspection, not a retreat. After weeks of travel, including several weeks at Taiyuan, where Yuxian received the court, the party arrived in Xi'an, beyond protective mountain passes and in country guarded by the Gansu Braves. The foreigners had no orders to pursue her and stayed put. Some of Cixi's advisers urged continuing the war, but she judged the terms offered generous enough and accepted them once assured of her continued reign.",
+   "positions": {
+    "court": {
+     "at": [
+      108.942,
+      34.261
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "court",
+     "type": "march",
+     "path": [
+      [
+       116.391,
+       39.906
+      ],
+      [
+       114.0,
+       39.3
+      ],
+      [
+       112.544,
+       37.87
+      ],
+      [
+       110.9,
+       35.5
+      ],
+      [
+       108.942,
+       34.261
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1900,
+    "month": 8,
+    "end": {
+     "year": 1900,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     112.0,
+     36.8
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Empress Dowager Cixi",
+     "wikidata": "Q47842",
+     "role": "fled with the court"
+    },
+    {
+     "name": "Guangxu Emperor",
+     "wikidata": "Q299710",
+     "role": "emperor"
+    },
+    {
+     "name": "Yuxian",
+     "wikidata": "Q842272",
+     "role": "received the court at Taiyuan"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "court in exile",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-flight": {
+     "active": true,
+     "line": [
+      [
+       116.391,
+       39.906
+      ],
+      [
+       115.9896,
+       39.8084
+      ],
+      [
+       115.5894,
+       39.7095
+      ],
+      [
+       115.1903,
+       39.6091
+      ],
+      [
+       114.7923,
+       39.5074
+      ],
+      [
+       114.3956,
+       39.4044
+      ],
+      [
+       114.0,
+       39.3
+      ],
+      [
+       113.7533,
+       39.0629
+      ],
+      [
+       113.5082,
+       38.8253
+      ],
+      [
+       113.2648,
+       38.5873
+      ],
+      [
+       113.0229,
+       38.3487
+      ],
+      [
+       112.7827,
+       38.1096
+      ],
+      [
+       112.544,
+       37.87
+      ],
+      [
+       112.3329,
+       37.575
+      ],
+      [
+       112.1234,
+       37.2796
+      ],
+      [
+       111.9156,
+       36.9839
+      ],
+      [
+       111.7093,
+       36.6878
+      ],
+      [
+       111.5047,
+       36.3914
+      ],
+      [
+       111.3016,
+       36.0946
+      ],
+      [
+       111.1001,
+       35.7975
+      ],
+      [
+       110.9,
+       35.5
+      ],
+      [
+       110.5695,
+       35.2957
+      ],
+      [
+       110.2408,
+       35.0905
+      ],
+      [
+       109.9136,
+       34.8844
+      ],
+      [
+       109.5881,
+       34.6775
+      ],
+      [
+       109.2643,
+       34.4697
+      ],
+      [
+       108.942,
+       34.261
+      ]
+     ]
+    },
+    "xian": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "occupation",
+   "title": "Occupation and punitive expeditions",
+   "time": "September 1900 – 1901",
+   "narrative": "The Alliance occupied Beijing, Tianjin and Zhili province for more than a year under the German field marshal Alfred von Waldersee, who reached China only after the main fighting. Russia held Manchuria; the rest of China, protected by the southern governors' pact, was not occupied. From September 1900 to March 1901 the powers sent punitive expeditions into the countryside, with looting, burning and killing of civilians, and British and American observers criticised the Germans, Russians and Japanese most. Yuan Shikai's army, paid by Americans and British, killed tens of thousands in the anti-Boxer campaign in Zhili and Shandong.",
+   "positions": {
+    "court": {
+     "state": "hidden"
+    },
+    "defenders": {
+     "state": "hidden"
+    },
+    "russians": {
+     "at": [
+      123.428,
+      41.803
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "russians",
+     "type": "march",
+     "path": [
+      [
+       126.628,
+       45.759
+      ],
+      [
+       125.5,
+       43.9
+      ],
+      [
+       123.428,
+       41.803
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1900,
+    "month": 9,
+    "end": {
+     "year": 1901,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     118.0,
+     40.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Alfred von Waldersee",
+     "wikidata": "Q60680",
+     "role": "allied supreme commander"
+    },
+    {
+     "name": "Yuan Shikai",
+     "wikidata": "Q210329",
+     "role": "suppressed the Boxers"
+    },
+    {
+     "name": "German Empire",
+     "wikidata": "Q43287",
+     "role": "punitive expeditions",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "held Manchuria",
+     "show": true
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "occupied",
+     "show": true
+    }
+   ],
+   "features": {
+    "occupied-zone": {
+     "active": true,
+     "state": "captured",
+     "by": "allies"
+    },
+    "russian-front": {
+     "state": "captured",
+     "by": "russia"
+    }
+   }
+  },
+  {
+   "id": "protocol",
+   "title": "The Boxer Protocol",
+   "time": "7 September 1901",
+   "narrative": "On 7 September 1901 the Qing court accepted the Boxer Protocol with the Eight-Nation Alliance. It ordered ten high-ranking officials executed, along with others found guilty of killing foreigners, and set an indemnity of 450,000,000 taels of silver, payable by 1940, or 982,238,150 taels with 4 per cent interest. Yuxian was executed, but the court refused to execute Dong Fuxiang, who was cashiered. China paid 668,661,220 taels between 1901 and 1939, and the debt was lifted during the Second World War. Part of the American share funded Chinese students in the United States and the institute that became Tsinghua University.",
+   "positions": {
+    "allies": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1901,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     116.5,
+     36.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Boxer Protocol",
+     "wikidata": "Q672556",
+     "role": "peace treaty"
+    },
+    {
+     "name": "Yikuang, Prince Qing",
+     "wikidata": "Q1204208",
+     "role": "signed for the Qing"
+    },
+    {
+     "name": "Dong Fuxiang",
+     "wikidata": "Q5295726",
+     "role": "spared execution"
+    },
+    {
+     "name": "Empress Dowager Cixi",
+     "wikidata": "Q47842",
+     "role": "accepted the terms"
+    },
+    {
+     "name": "Eight-Nation Alliance",
+     "wikidata": "Q320404",
+     "role": "signatory"
+    },
+    {
+     "name": "Qing dynasty",
+     "wikidata": "Q8733",
+     "role": "paid the indemnity",
+     "show": true
+    }
+   ],
+   "features": {
+    "occupied-zone": {
+     "state": "held"
+    }
+   }
+  }
+ ]
+}

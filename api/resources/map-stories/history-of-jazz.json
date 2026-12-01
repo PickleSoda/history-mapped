@@ -1,0 +1,5299 @@
+{
+ "schema": 3,
+ "slug": "history-of-jazz",
+ "kind": "diffusion",
+ "entity": {
+  "name": "jazz",
+  "wikidata": "Q8341"
+ },
+ "title": "Jazz",
+ "date_label": "1895-1960",
+ "year": 1895,
+ "period": {
+  "start": {
+   "year": 1895
+  },
+  "end": {
+   "year": 1960
+  }
+ },
+ "camera": {
+  "center": [
+   -60.0,
+   40.0
+  ],
+  "zoom": 2.8
+ },
+ "intro": "Jazz originated in the African-American communities of New Orleans in the late nineteenth and early twentieth centuries, with roots in blues, ragtime, marches, spirituals, European harmony and African rhythmic rituals; it did not begin as a single musical tradition, in New Orleans or elsewhere. From 1914 vaudeville shows carried it to cities in the north and west of the United States, and after Storyville closed in 1917 some musicians left New Orleans for cities such as Chicago; from 1919 New Orleans players worked in California, and in the 1920s in Chicago and New York. European jazz traced many of its roots to the live performances of American musicians who visited Europe during and after the First World War, and a distinct European style began to emerge between the wars. In the 1940s bebop made jazz music to be listened to rather than danced to, and Cuban musicians in New York joined clave to it. A revival of Dixieland followed in the late 1940s.",
+ "outcome": "By 1960 jazz had spread around the world and given rise to different styles: bebop had become an accepted part of the jazz vocabulary, and Dixieland was among the most commercially popular jazz styles in the United States, Europe and Japan.",
+ "uncertainty": "All routes (the Creole Band from San Francisco to Winnipeg, players to California, Chicago and New York, the Atlantic crossing) and the spread regions are reconstructed from the places named, not traced from the musicians' journeys. Jazz did not begin as a single musical tradition; following the New Orleans bands first simplifies its several roots. Bix Beiderbecke is said in one account to have formed the Wolverines in 1924, and in another to have joined the Wolverine Orchestra late in 1923, when it played at the Stockton Club near Hamilton, Ohio. Bessie Smith's first recordings are placed in one account in 1922, the year Kid Ory's band first recorded, and in another at her first Columbia session, on 15 February 1923. The spread of jazz through vaudeville is dated from 1914 in one account, but the Creole Band was on the Orpheum circuit out of San Francisco in 1913, and Jelly Roll Morton toured with vaudeville shows to southern cities, Chicago and New York from 1904. Individual journeys are dated only where a date is known.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Spread of jazz (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Players' routes (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Jazz - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Jazz",
+   "kind": "web"
+  },
+  {
+   "title": "Freddie Keppard - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Freddie_Keppard",
+   "kind": "web"
+  },
+  {
+   "title": "Storyville, New Orleans - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Storyville,_New_Orleans",
+   "kind": "web"
+  },
+  {
+   "title": "Louis Armstrong - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Louis_Armstrong",
+   "kind": "web"
+  },
+  {
+   "title": "Bix Beiderbecke - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bix_Beiderbecke",
+   "kind": "web"
+  },
+  {
+   "title": "Fletcher Henderson - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fletcher_Henderson",
+   "kind": "web"
+  },
+  {
+   "title": "Bessie Smith - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bessie_Smith",
+   "kind": "web"
+  },
+  {
+   "title": "Quintette du Hot Club de France - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Quintette_du_Hot_Club_de_France",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "j",
+   "name": "Jazz musicians",
+   "color": "#b45309"
+  }
+ ],
+ "units": [
+  {
+   "id": "band",
+   "side": "j",
+   "kind": "group",
+   "label": "New Orleans bands"
+  },
+  {
+   "id": "creole",
+   "side": "j",
+   "kind": "group",
+   "label": "Creole Band"
+  },
+  {
+   "id": "ory",
+   "side": "j",
+   "kind": "group",
+   "label": "Kid Ory's band"
+  },
+  {
+   "id": "armstrong",
+   "side": "j",
+   "kind": "group",
+   "label": "Armstrong and Chicago players"
+  },
+  {
+   "id": "odjb",
+   "side": "j",
+   "kind": "group",
+   "label": "Touring American bands"
+  }
+ ],
+ "features": [
+  {
+   "id": "nola",
+   "kind": "city",
+   "label": "New Orleans",
+   "at": [
+    -90.078,
+    29.976
+   ],
+   "active": false,
+   "entity": {
+    "name": "New Orleans",
+    "wikidata": "Q34404"
+   }
+  },
+  {
+   "id": "chicago",
+   "kind": "city",
+   "label": "Chicago",
+   "at": [
+    -87.63,
+    41.88
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chicago",
+    "wikidata": "Q1297"
+   }
+  },
+  {
+   "id": "nyc",
+   "kind": "port",
+   "label": "New York",
+   "at": [
+    -74.006,
+    40.713
+   ],
+   "active": false,
+   "entity": {
+    "name": "New York",
+    "wikidata": "Q60"
+   }
+  },
+  {
+   "id": "kc",
+   "kind": "city",
+   "label": "Kansas City",
+   "at": [
+    -94.58,
+    39.1
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kansas City",
+    "wikidata": "Q41819"
+   }
+  },
+  {
+   "id": "la",
+   "kind": "city",
+   "label": "Los Angeles",
+   "at": [
+    -118.24,
+    34.05
+   ],
+   "active": false,
+   "entity": {
+    "name": "Los Angeles"
+   }
+  },
+  {
+   "id": "sf",
+   "kind": "city",
+   "label": "San Francisco",
+   "at": [
+    -122.42,
+    37.77
+   ],
+   "active": false,
+   "entity": {
+    "name": "San Francisco"
+   }
+  },
+  {
+   "id": "winnipeg",
+   "kind": "city",
+   "label": "Winnipeg",
+   "at": [
+    -97.14,
+    49.9
+   ],
+   "active": false,
+   "entity": {
+    "name": "Winnipeg"
+   }
+  },
+  {
+   "id": "london",
+   "kind": "port",
+   "label": "London",
+   "at": [
+    -0.128,
+    51.507
+   ],
+   "active": false,
+   "entity": {
+    "name": "London",
+    "wikidata": "Q84"
+   }
+  },
+  {
+   "id": "paris",
+   "kind": "city",
+   "label": "Paris",
+   "at": [
+    2.352,
+    48.857
+   ],
+   "active": false,
+   "entity": {
+    "name": "Paris",
+    "wikidata": "Q90"
+   }
+  },
+  {
+   "id": "cotton",
+   "kind": "site",
+   "label": "Cotton Club",
+   "at": [
+    -73.937,
+    40.8185
+   ],
+   "entity": {
+    "name": "Cotton Club",
+    "wikidata": "Q1136776"
+   },
+   "active": false
+  },
+  {
+   "id": "routewpg",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Creole Band to Winnipeg, 1914",
+   "line": [
+    [
+     -122.42,
+     37.77
+    ],
+    [
+     -122.0248,
+     37.9364
+    ],
+    [
+     -121.6278,
+     38.1015
+    ],
+    [
+     -121.2291,
+     38.2653
+    ],
+    [
+     -120.8285,
+     38.4277
+    ],
+    [
+     -120.4262,
+     38.5888
+    ],
+    [
+     -120.022,
+     38.7484
+    ],
+    [
+     -119.616,
+     38.9067
+    ],
+    [
+     -119.2083,
+     39.0635
+    ],
+    [
+     -118.7987,
+     39.219
+    ],
+    [
+     -118.3873,
+     39.3729
+    ],
+    [
+     -117.9741,
+     39.5255
+    ],
+    [
+     -117.5591,
+     39.6765
+    ],
+    [
+     -117.1423,
+     39.8261
+    ],
+    [
+     -116.7236,
+     39.9742
+    ],
+    [
+     -116.3032,
+     40.1207
+    ],
+    [
+     -115.881,
+     40.2658
+    ],
+    [
+     -115.4569,
+     40.4093
+    ],
+    [
+     -115.0311,
+     40.5512
+    ],
+    [
+     -114.6034,
+     40.6916
+    ],
+    [
+     -114.174,
+     40.8304
+    ],
+    [
+     -113.7427,
+     40.9675
+    ],
+    [
+     -113.3097,
+     41.1031
+    ],
+    [
+     -112.8749,
+     41.2371
+    ],
+    [
+     -112.4383,
+     41.3694
+    ],
+    [
+     -112.0,
+     41.5
+    ],
+    [
+     -111.6646,
+     41.7388
+    ],
+    [
+     -111.3268,
+     41.9765
+    ],
+    [
+     -110.9864,
+     42.2133
+    ],
+    [
+     -110.6435,
+     42.4491
+    ],
+    [
+     -110.298,
+     42.6838
+    ],
+    [
+     -109.9498,
+     42.9175
+    ],
+    [
+     -109.5991,
+     43.1502
+    ],
+    [
+     -109.2456,
+     43.3817
+    ],
+    [
+     -108.8895,
+     43.6122
+    ],
+    [
+     -108.5306,
+     43.8415
+    ],
+    [
+     -108.1689,
+     44.0697
+    ],
+    [
+     -107.8045,
+     44.2968
+    ],
+    [
+     -107.4372,
+     44.5227
+    ],
+    [
+     -107.0671,
+     44.7474
+    ],
+    [
+     -106.6941,
+     44.9709
+    ],
+    [
+     -106.3182,
+     45.1931
+    ],
+    [
+     -105.9393,
+     45.4142
+    ],
+    [
+     -105.5575,
+     45.6339
+    ],
+    [
+     -105.1727,
+     45.8524
+    ],
+    [
+     -104.7849,
+     46.0696
+    ],
+    [
+     -104.394,
+     46.2855
+    ],
+    [
+     -104.0,
+     46.5
+    ],
+    [
+     -103.5974,
+     46.724
+    ],
+    [
+     -103.1915,
+     46.9466
+    ],
+    [
+     -102.7822,
+     47.1678
+    ],
+    [
+     -102.3695,
+     47.3874
+    ],
+    [
+     -101.9534,
+     47.6056
+    ],
+    [
+     -101.5338,
+     47.8223
+    ],
+    [
+     -101.1107,
+     48.0374
+    ],
+    [
+     -100.684,
+     48.251
+    ],
+    [
+     -100.2538,
+     48.463
+    ],
+    [
+     -99.82,
+     48.6733
+    ],
+    [
+     -99.3825,
+     48.882
+    ],
+    [
+     -98.9414,
+     49.0891
+    ],
+    [
+     -98.4966,
+     49.2944
+    ],
+    [
+     -98.0482,
+     49.498
+    ],
+    [
+     -97.596,
+     49.6999
+    ],
+    [
+     -97.14,
+     49.9
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routela",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "New Orleans players to California",
+   "line": [
+    [
+     -90.078,
+     29.976
+    ],
+    [
+     -90.4699,
+     30.0385
+    ],
+    [
+     -90.8623,
+     30.0998
+    ],
+    [
+     -91.2552,
+     30.1599
+    ],
+    [
+     -91.6485,
+     30.2189
+    ],
+    [
+     -92.0423,
+     30.2767
+    ],
+    [
+     -92.4366,
+     30.3333
+    ],
+    [
+     -92.8313,
+     30.3888
+    ],
+    [
+     -93.2265,
+     30.443
+    ],
+    [
+     -93.6221,
+     30.4961
+    ],
+    [
+     -94.0181,
+     30.5479
+    ],
+    [
+     -94.4146,
+     30.5986
+    ],
+    [
+     -94.8114,
+     30.6481
+    ],
+    [
+     -95.2087,
+     30.6963
+    ],
+    [
+     -95.6063,
+     30.7434
+    ],
+    [
+     -96.0044,
+     30.7892
+    ],
+    [
+     -96.4028,
+     30.8338
+    ],
+    [
+     -96.8016,
+     30.8772
+    ],
+    [
+     -97.2007,
+     30.9193
+    ],
+    [
+     -97.6002,
+     30.9603
+    ],
+    [
+     -98.0,
+     31.0
+    ],
+    [
+     -98.3913,
+     31.0948
+    ],
+    [
+     -98.7833,
+     31.1884
+    ],
+    [
+     -99.1762,
+     31.2808
+    ],
+    [
+     -99.5698,
+     31.3721
+    ],
+    [
+     -99.9641,
+     31.4621
+    ],
+    [
+     -100.3592,
+     31.5509
+    ],
+    [
+     -100.7551,
+     31.6385
+    ],
+    [
+     -101.1517,
+     31.7249
+    ],
+    [
+     -101.549,
+     31.81
+    ],
+    [
+     -101.947,
+     31.8939
+    ],
+    [
+     -102.3458,
+     31.9766
+    ],
+    [
+     -102.7453,
+     32.058
+    ],
+    [
+     -103.1455,
+     32.1382
+    ],
+    [
+     -103.5464,
+     32.2171
+    ],
+    [
+     -103.948,
+     32.2947
+    ],
+    [
+     -104.3503,
+     32.371
+    ],
+    [
+     -104.7532,
+     32.4461
+    ],
+    [
+     -105.1568,
+     32.5199
+    ],
+    [
+     -105.5611,
+     32.5924
+    ],
+    [
+     -105.966,
+     32.6636
+    ],
+    [
+     -106.3716,
+     32.7335
+    ],
+    [
+     -106.7777,
+     32.8021
+    ],
+    [
+     -107.1846,
+     32.8694
+    ],
+    [
+     -107.592,
+     32.9354
+    ],
+    [
+     -108.0,
+     33.0
+    ],
+    [
+     -108.4211,
+     33.0604
+    ],
+    [
+     -108.8429,
+     33.1194
+    ],
+    [
+     -109.2651,
+     33.177
+    ],
+    [
+     -109.688,
+     33.2332
+    ],
+    [
+     -110.1113,
+     33.2879
+    ],
+    [
+     -110.5352,
+     33.3412
+    ],
+    [
+     -110.9596,
+     33.3931
+    ],
+    [
+     -111.3845,
+     33.4435
+    ],
+    [
+     -111.8099,
+     33.4924
+    ],
+    [
+     -112.2357,
+     33.5399
+    ],
+    [
+     -112.6621,
+     33.586
+    ],
+    [
+     -113.0888,
+     33.6305
+    ],
+    [
+     -113.516,
+     33.6737
+    ],
+    [
+     -113.9437,
+     33.7153
+    ],
+    [
+     -114.3717,
+     33.7555
+    ],
+    [
+     -114.8001,
+     33.7941
+    ],
+    [
+     -115.2289,
+     33.8313
+    ],
+    [
+     -115.6581,
+     33.8671
+    ],
+    [
+     -116.0876,
+     33.9013
+    ],
+    [
+     -116.5175,
+     33.934
+    ],
+    [
+     -116.9477,
+     33.9653
+    ],
+    [
+     -117.3781,
+     33.995
+    ],
+    [
+     -117.8089,
+     34.0233
+    ],
+    [
+     -118.24,
+     34.05
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routechi",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Northward to Chicago",
+   "line": [
+    [
+     -90.078,
+     29.976
+    ],
+    [
+     -90.0898,
+     30.3284
+    ],
+    [
+     -90.1017,
+     30.6808
+    ],
+    [
+     -90.1136,
+     31.0332
+    ],
+    [
+     -90.1257,
+     31.3856
+    ],
+    [
+     -90.1378,
+     31.738
+    ],
+    [
+     -90.1501,
+     32.0904
+    ],
+    [
+     -90.1624,
+     32.4428
+    ],
+    [
+     -90.1748,
+     32.7952
+    ],
+    [
+     -90.1874,
+     33.1476
+    ],
+    [
+     -90.2,
+     33.5
+    ],
+    [
+     -90.1326,
+     33.8502
+    ],
+    [
+     -90.0647,
+     34.2003
+    ],
+    [
+     -89.9963,
+     34.5504
+    ],
+    [
+     -89.9272,
+     34.9005
+    ],
+    [
+     -89.8576,
+     35.2505
+    ],
+    [
+     -89.7873,
+     35.6005
+    ],
+    [
+     -89.7164,
+     35.9504
+    ],
+    [
+     -89.6449,
+     36.3003
+    ],
+    [
+     -89.5728,
+     36.6502
+    ],
+    [
+     -89.5,
+     37.0
+    ],
+    [
+     -89.3831,
+     37.3262
+    ],
+    [
+     -89.2653,
+     37.6523
+    ],
+    [
+     -89.1463,
+     37.9783
+    ],
+    [
+     -89.0264,
+     38.3042
+    ],
+    [
+     -88.9053,
+     38.6299
+    ],
+    [
+     -88.7831,
+     38.9556
+    ],
+    [
+     -88.6599,
+     39.281
+    ],
+    [
+     -88.5354,
+     39.6064
+    ],
+    [
+     -88.4098,
+     39.9316
+    ],
+    [
+     -88.283,
+     40.2567
+    ],
+    [
+     -88.1549,
+     40.5817
+    ],
+    [
+     -88.0256,
+     40.9065
+    ],
+    [
+     -87.8951,
+     41.2311
+    ],
+    [
+     -87.7632,
+     41.5556
+    ],
+    [
+     -87.63,
+     41.88
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routenyc",
+   "kind": "route",
+   "route_kind": "migration",
+   "label": "Chicago to New York",
+   "line": [
+    [
+     -90.078,
+     29.976
+    ],
+    [
+     -90.0898,
+     30.3284
+    ],
+    [
+     -90.1017,
+     30.6808
+    ],
+    [
+     -90.1136,
+     31.0332
+    ],
+    [
+     -90.1257,
+     31.3856
+    ],
+    [
+     -90.1378,
+     31.738
+    ],
+    [
+     -90.1501,
+     32.0904
+    ],
+    [
+     -90.1624,
+     32.4428
+    ],
+    [
+     -90.1748,
+     32.7952
+    ],
+    [
+     -90.1874,
+     33.1476
+    ],
+    [
+     -90.2,
+     33.5
+    ],
+    [
+     -90.1326,
+     33.8502
+    ],
+    [
+     -90.0647,
+     34.2003
+    ],
+    [
+     -89.9963,
+     34.5504
+    ],
+    [
+     -89.9272,
+     34.9005
+    ],
+    [
+     -89.8576,
+     35.2505
+    ],
+    [
+     -89.7873,
+     35.6005
+    ],
+    [
+     -89.7164,
+     35.9504
+    ],
+    [
+     -89.6449,
+     36.3003
+    ],
+    [
+     -89.5728,
+     36.6502
+    ],
+    [
+     -89.5,
+     37.0
+    ],
+    [
+     -89.3831,
+     37.3262
+    ],
+    [
+     -89.2653,
+     37.6523
+    ],
+    [
+     -89.1463,
+     37.9783
+    ],
+    [
+     -89.0264,
+     38.3042
+    ],
+    [
+     -88.9053,
+     38.6299
+    ],
+    [
+     -88.7831,
+     38.9556
+    ],
+    [
+     -88.6599,
+     39.281
+    ],
+    [
+     -88.5354,
+     39.6064
+    ],
+    [
+     -88.4098,
+     39.9316
+    ],
+    [
+     -88.283,
+     40.2567
+    ],
+    [
+     -88.1549,
+     40.5817
+    ],
+    [
+     -88.0256,
+     40.9065
+    ],
+    [
+     -87.8951,
+     41.2311
+    ],
+    [
+     -87.7632,
+     41.5556
+    ],
+    [
+     -87.63,
+     41.88
+    ],
+    [
+     -87.1594,
+     41.8277
+    ],
+    [
+     -86.6895,
+     41.7734
+    ],
+    [
+     -86.2204,
+     41.7172
+    ],
+    [
+     -85.7522,
+     41.6592
+    ],
+    [
+     -85.2849,
+     41.5992
+    ],
+    [
+     -84.8184,
+     41.5373
+    ],
+    [
+     -84.3528,
+     41.4736
+    ],
+    [
+     -83.8882,
+     41.408
+    ],
+    [
+     -83.4245,
+     41.3405
+    ],
+    [
+     -82.9617,
+     41.2712
+    ],
+    [
+     -82.5,
+     41.2
+    ],
+    [
+     -82.0489,
+     41.1879
+    ],
+    [
+     -81.598,
+     41.174
+    ],
+    [
+     -81.1473,
+     41.1584
+    ],
+    [
+     -80.6968,
+     41.141
+    ],
+    [
+     -80.2466,
+     41.1219
+    ],
+    [
+     -79.7966,
+     41.101
+    ],
+    [
+     -79.347,
+     41.0784
+    ],
+    [
+     -78.8976,
+     41.054
+    ],
+    [
+     -78.4486,
+     41.0279
+    ],
+    [
+     -78.0,
+     41.0
+    ],
+    [
+     -77.5546,
+     40.9749
+    ],
+    [
+     -77.1096,
+     40.9481
+    ],
+    [
+     -76.6649,
+     40.9197
+    ],
+    [
+     -76.2207,
+     40.8895
+    ],
+    [
+     -75.7768,
+     40.8576
+    ],
+    [
+     -75.3334,
+     40.824
+    ],
+    [
+     -74.8904,
+     40.7887
+    ],
+    [
+     -74.448,
+     40.7517
+    ],
+    [
+     -74.006,
+     40.713
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "routeatl",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Across the Atlantic",
+   "line": [
+    [
+     -74.006,
+     40.713
+    ],
+    [
+     -73.5499,
+     40.7856
+    ],
+    [
+     -73.0929,
+     40.8565
+    ],
+    [
+     -72.6349,
+     40.9255
+    ],
+    [
+     -72.1759,
+     40.9927
+    ],
+    [
+     -71.716,
+     41.0581
+    ],
+    [
+     -71.2552,
+     41.1217
+    ],
+    [
+     -70.7935,
+     41.1834
+    ],
+    [
+     -70.331,
+     41.2433
+    ],
+    [
+     -69.8676,
+     41.3013
+    ],
+    [
+     -69.4035,
+     41.3575
+    ],
+    [
+     -68.9385,
+     41.4118
+    ],
+    [
+     -68.4728,
+     41.4642
+    ],
+    [
+     -68.0063,
+     41.5148
+    ],
+    [
+     -67.5391,
+     41.5634
+    ],
+    [
+     -67.0712,
+     41.6102
+    ],
+    [
+     -66.6027,
+     41.655
+    ],
+    [
+     -66.1335,
+     41.698
+    ],
+    [
+     -65.6637,
+     41.739
+    ],
+    [
+     -65.1933,
+     41.7781
+    ],
+    [
+     -64.7224,
+     41.8154
+    ],
+    [
+     -64.2509,
+     41.8506
+    ],
+    [
+     -63.779,
+     41.884
+    ],
+    [
+     -63.3065,
+     41.9154
+    ],
+    [
+     -62.8336,
+     41.9449
+    ],
+    [
+     -62.3603,
+     41.9724
+    ],
+    [
+     -61.8865,
+     41.998
+    ],
+    [
+     -61.4124,
+     42.0216
+    ],
+    [
+     -60.938,
+     42.0433
+    ],
+    [
+     -60.4633,
+     42.063
+    ],
+    [
+     -59.9882,
+     42.0808
+    ],
+    [
+     -59.513,
+     42.0966
+    ],
+    [
+     -59.0375,
+     42.1105
+    ],
+    [
+     -58.5618,
+     42.1224
+    ],
+    [
+     -58.0859,
+     42.1323
+    ],
+    [
+     -57.6099,
+     42.1402
+    ],
+    [
+     -57.1339,
+     42.1462
+    ],
+    [
+     -56.6577,
+     42.1503
+    ],
+    [
+     -56.1815,
+     42.1523
+    ],
+    [
+     -55.7052,
+     42.1524
+    ],
+    [
+     -55.229,
+     42.1505
+    ],
+    [
+     -54.7529,
+     42.1466
+    ],
+    [
+     -54.2768,
+     42.1408
+    ],
+    [
+     -53.8008,
+     42.133
+    ],
+    [
+     -53.3249,
+     42.1233
+    ],
+    [
+     -52.8492,
+     42.1115
+    ],
+    [
+     -52.3737,
+     42.0978
+    ],
+    [
+     -51.8984,
+     42.0822
+    ],
+    [
+     -51.4233,
+     42.0646
+    ],
+    [
+     -50.9486,
+     42.045
+    ],
+    [
+     -50.4741,
+     42.0235
+    ],
+    [
+     -50.0,
+     42.0
+    ],
+    [
+     -49.5656,
+     42.1575
+    ],
+    [
+     -49.129,
+     42.3134
+    ],
+    [
+     -48.6903,
+     42.4676
+    ],
+    [
+     -48.2494,
+     42.6202
+    ],
+    [
+     -47.8064,
+     42.771
+    ],
+    [
+     -47.3612,
+     42.9201
+    ],
+    [
+     -46.9139,
+     43.0675
+    ],
+    [
+     -46.4644,
+     43.2132
+    ],
+    [
+     -46.0128,
+     43.357
+    ],
+    [
+     -45.5591,
+     43.4991
+    ],
+    [
+     -45.1032,
+     43.6394
+    ],
+    [
+     -44.6452,
+     43.7779
+    ],
+    [
+     -44.1851,
+     43.9145
+    ],
+    [
+     -43.7229,
+     44.0493
+    ],
+    [
+     -43.2586,
+     44.1822
+    ],
+    [
+     -42.7922,
+     44.3132
+    ],
+    [
+     -42.3238,
+     44.4423
+    ],
+    [
+     -41.8533,
+     44.5695
+    ],
+    [
+     -41.3807,
+     44.6947
+    ],
+    [
+     -40.9061,
+     44.818
+    ],
+    [
+     -40.4295,
+     44.9393
+    ],
+    [
+     -39.9509,
+     45.0586
+    ],
+    [
+     -39.4703,
+     45.1759
+    ],
+    [
+     -38.9877,
+     45.2912
+    ],
+    [
+     -38.5032,
+     45.4045
+    ],
+    [
+     -38.0168,
+     45.5157
+    ],
+    [
+     -37.5285,
+     45.6248
+    ],
+    [
+     -37.0382,
+     45.7318
+    ],
+    [
+     -36.5461,
+     45.8367
+    ],
+    [
+     -36.0522,
+     45.9395
+    ],
+    [
+     -35.5564,
+     46.0402
+    ],
+    [
+     -35.0589,
+     46.1387
+    ],
+    [
+     -34.5596,
+     46.2351
+    ],
+    [
+     -34.0585,
+     46.3293
+    ],
+    [
+     -33.5558,
+     46.4212
+    ],
+    [
+     -33.0513,
+     46.511
+    ],
+    [
+     -32.5453,
+     46.5985
+    ],
+    [
+     -32.0376,
+     46.6838
+    ],
+    [
+     -31.5283,
+     46.7669
+    ],
+    [
+     -31.0175,
+     46.8477
+    ],
+    [
+     -30.5051,
+     46.9262
+    ],
+    [
+     -29.9913,
+     47.0024
+    ],
+    [
+     -29.476,
+     47.0763
+    ],
+    [
+     -28.9593,
+     47.1479
+    ],
+    [
+     -28.4413,
+     47.2172
+    ],
+    [
+     -27.9219,
+     47.2841
+    ],
+    [
+     -27.4012,
+     47.3486
+    ],
+    [
+     -26.8792,
+     47.4108
+    ],
+    [
+     -26.3561,
+     47.4707
+    ],
+    [
+     -25.8318,
+     47.5281
+    ],
+    [
+     -25.3064,
+     47.5832
+    ],
+    [
+     -24.7798,
+     47.6358
+    ],
+    [
+     -24.2523,
+     47.686
+    ],
+    [
+     -23.7237,
+     47.7338
+    ],
+    [
+     -23.1942,
+     47.7792
+    ],
+    [
+     -22.6638,
+     47.8222
+    ],
+    [
+     -22.1326,
+     47.8626
+    ],
+    [
+     -21.6005,
+     47.9007
+    ],
+    [
+     -21.0677,
+     47.9363
+    ],
+    [
+     -20.5342,
+     47.9694
+    ],
+    [
+     -20.0,
+     48.0
+    ],
+    [
+     -19.4804,
+     48.0923
+    ],
+    [
+     -18.9589,
+     48.1823
+    ],
+    [
+     -18.4357,
+     48.2698
+    ],
+    [
+     -17.9106,
+     48.355
+    ],
+    [
+     -17.3839,
+     48.4378
+    ],
+    [
+     -16.8554,
+     48.5182
+    ],
+    [
+     -16.3253,
+     48.5962
+    ],
+    [
+     -15.7935,
+     48.6717
+    ],
+    [
+     -15.2602,
+     48.7448
+    ],
+    [
+     -14.7254,
+     48.8154
+    ],
+    [
+     -14.1891,
+     48.8835
+    ],
+    [
+     -13.6513,
+     48.9492
+    ],
+    [
+     -13.1122,
+     49.0123
+    ],
+    [
+     -12.5717,
+     49.0729
+    ],
+    [
+     -12.03,
+     49.131
+    ],
+    [
+     -11.4869,
+     49.1865
+    ],
+    [
+     -10.9427,
+     49.2395
+    ],
+    [
+     -10.3974,
+     49.2899
+    ],
+    [
+     -9.851,
+     49.3378
+    ],
+    [
+     -9.3035,
+     49.383
+    ],
+    [
+     -8.755,
+     49.4257
+    ],
+    [
+     -8.2056,
+     49.4658
+    ],
+    [
+     -7.6554,
+     49.5033
+    ],
+    [
+     -7.1043,
+     49.5381
+    ],
+    [
+     -6.5525,
+     49.5704
+    ],
+    [
+     -6.0,
+     49.6
+    ],
+    [
+     -5.502,
+     49.6325
+    ],
+    [
+     -5.0033,
+     49.6629
+    ],
+    [
+     -4.504,
+     49.6911
+    ],
+    [
+     -4.0041,
+     49.7172
+    ],
+    [
+     -3.5038,
+     49.7412
+    ],
+    [
+     -3.0029,
+     49.7629
+    ],
+    [
+     -2.5016,
+     49.7825
+    ],
+    [
+     -2.0,
+     49.8
+    ],
+    [
+     -1.5234,
+     49.9383
+    ],
+    [
+     -1.0442,
+     50.0747
+    ],
+    [
+     -0.5622,
+     50.209
+    ],
+    [
+     -0.0775,
+     50.3414
+    ],
+    [
+     0.4099,
+     50.4717
+    ],
+    [
+     0.9,
+     50.6
+    ],
+    [
+     1.2983,
+     50.8007
+    ],
+    [
+     1.7,
+     51.0
+    ],
+    [
+     1.7,
+     51.25
+    ],
+    [
+     1.7,
+     51.5
+    ],
+    [
+     1.2431,
+     51.5044
+    ],
+    [
+     0.7861,
+     51.5071
+    ],
+    [
+     0.329,
+     51.5079
+    ],
+    [
+     -0.128,
+     51.507
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "south",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Early jazz country",
+   "area": [
+    [
+     -88.9646,
+     29.4968
+    ],
+    [
+     -89.6997,
+     28.9483
+    ],
+    [
+     -90.1887,
+     28.9011
+    ],
+    [
+     -90.867,
+     29.1433
+    ],
+    [
+     -93.9554,
+     31.2909
+    ],
+    [
+     -94.2585,
+     31.8459
+    ],
+    [
+     -94.0358,
+     32.631
+    ],
+    [
+     -93.4605,
+     33.0067
+    ],
+    [
+     -88.4103,
+     34.5238
+    ],
+    [
+     -87.6476,
+     34.5388
+    ],
+    [
+     -87.1921,
+     34.3457
+    ],
+    [
+     -86.7643,
+     33.8268
+    ],
+    [
+     -86.7599,
+     33.1984
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "j"
+  },
+  {
+   "id": "north",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Northern and western cities",
+   "area": [
+    [
+     -89.3641,
+     29.3285
+    ],
+    [
+     -89.9005,
+     29.0908
+    ],
+    [
+     -90.3036,
+     29.0984
+    ],
+    [
+     -90.8265,
+     29.3559
+    ],
+    [
+     -91.0434,
+     29.6538
+    ],
+    [
+     -95.6357,
+     38.7351
+    ],
+    [
+     -95.7388,
+     39.0986
+    ],
+    [
+     -95.523,
+     39.6259
+    ],
+    [
+     -87.8783,
+     42.7604
+    ],
+    [
+     -73.7774,
+     41.5917
+    ],
+    [
+     -73.0158,
+     41.2115
+    ],
+    [
+     -72.8442,
+     40.5397
+    ],
+    [
+     -73.348,
+     39.9713
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "j"
+  },
+  {
+   "id": "europe",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "European jazz",
+   "area": [
+    [
+     3.3059,
+     49.2126
+    ],
+    [
+     3.4041,
+     48.6657
+    ],
+    [
+     2.8918,
+     48.2326
+    ],
+    [
+     2.2814,
+     48.1391
+    ],
+    [
+     1.5376,
+     48.3798
+    ],
+    [
+     -1.2036,
+     51.2486
+    ],
+    [
+     -1.2576,
+     51.6648
+    ],
+    [
+     -0.9276,
+     52.0293
+    ],
+    [
+     -0.0901,
+     52.226
+    ],
+    [
+     0.7244,
+     51.9959
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "j"
+  }
+ ],
+ "steps": [
+  {
+   "id": "origins",
+   "title": "Bands in the Crescent City",
+   "time": "1895-1906",
+   "narrative": "In New Orleans, marching bands played at lavish funerals, later called jazz funerals, alongside dance bands; small bands of self-taught and formally educated musicians, many from the funeral tradition, travelled in the Black communities of the Deep South. Cornetist Buddy Bolden played in the city from 1895 to 1906; no recording of him exists, but his band is credited with the big four, a bass-drum pattern that broke from the plain on-the-beat march, its second half the habanera rhythm. The instruments of the marching and dance bands became the instruments of jazz. Jazz did not begin as a single musical tradition, but the music of New Orleans had a profound effect on its creation.",
+   "positions": {
+    "band": {
+     "at": [
+      -90.078,
+      29.976
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "band",
+     "type": "march",
+     "path": [
+      [
+       -90.078,
+       29.976
+      ],
+      [
+       -90.078,
+       29.976
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1895,
+    "end": {
+     "year": 1906
+    }
+   },
+   "camera": {
+    "center": [
+     -90.0,
+     31.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "New Orleans",
+     "wikidata": "Q34404",
+     "role": "cradle of early jazz"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "home country",
+     "show": true
+    },
+    {
+     "name": "Papa Jack Laine",
+     "wikidata": "Q353372",
+     "role": "bandleader who mixed Black and white players"
+    }
+   ],
+   "features": {
+    "nola": {
+     "active": true
+    },
+    "south": {
+     "active": true,
+     "area": [
+      [
+       -88.9646,
+       29.4968
+      ],
+      [
+       -89.6997,
+       28.9483
+      ],
+      [
+       -90.1887,
+       28.9011
+      ],
+      [
+       -90.867,
+       29.1433
+      ],
+      [
+       -93.9554,
+       31.2909
+      ],
+      [
+       -94.2585,
+       31.8459
+      ],
+      [
+       -94.0358,
+       32.631
+      ],
+      [
+       -93.4605,
+       33.0067
+      ],
+      [
+       -88.4103,
+       34.5238
+      ],
+      [
+       -87.6476,
+       34.5388
+      ],
+      [
+       -87.1921,
+       34.3457
+      ],
+      [
+       -86.7643,
+       33.8268
+      ],
+      [
+       -86.7599,
+       33.1984
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "storyville",
+   "title": "Storyville and the red-light bars",
+   "time": "1900s-1917",
+   "narrative": "Many early players worked in the bars and brothels of Storyville, the red-light district around Basin Street, which brought jazz to a wider audience through the tourists who visited the port city. Jelly Roll Morton, Buddy Bolden, Lorenzo Tio and Alcide Nunez were among those hired there; Louis Armstrong began his career in the district. Segregation laws kept most early jazz inside African-American and mixed-heritage communities. During the First World War the Army and Navy demanded that Storyville be closed, and despite the city government's protests the mayor ordered it shut by midnight on 12 November 1917. Musicians who had relied on the district could still develop their style in the city's tourist trade, with chances to play on riverboats and tours; some left for other cities such as Chicago.",
+   "notes": [
+    {
+     "at": [
+      -90.078,
+      29.976
+     ],
+     "text": "Storyville closed, 1917",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1900,
+    "end": {
+     "year": 1917
+    }
+   },
+   "camera": {
+    "center": [
+     -90.0,
+     31.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Jelly Roll Morton",
+     "wikidata": "Q317128",
+     "role": "pianist"
+    },
+    {
+     "name": "Louis Armstrong",
+     "wikidata": "Q1779",
+     "role": "began his career there"
+    }
+   ],
+   "features": {
+    "nola": {
+     "state": "peak"
+    }
+   }
+  },
+  {
+   "id": "winnipeg",
+   "title": "Vaudeville carries it north",
+   "time": "1914",
+   "narrative": "From 1914, Louisiana Creole and African-American musicians played in vaudeville shows that took jazz to the northern and western cities of the United States. The Creole Band had been organised by the bassist Bill Johnson, who had made his career in Los Angeles since 1909, with players from his hometown of New Orleans, among them the cornettist Freddie Keppard; from 1913 it toured the Orpheum circuit out of San Francisco. In 1914 it gave the first jazz concert outside the United States, at the Pantages Playhouse Theatre in Winnipeg, Canada.",
+   "positions": {
+    "creole": {
+     "at": [
+      -97.14,
+      49.9
+     ]
+    },
+    "band": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "creole",
+     "type": "march",
+     "path": [
+      [
+       -122.42,
+       37.77
+      ],
+      [
+       -112.0,
+       41.5
+      ],
+      [
+       -104.0,
+       46.5
+      ],
+      [
+       -97.14,
+       49.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1914
+   },
+   "camera": {
+    "center": [
+     -108.0,
+     43.5
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    }
+   ],
+   "features": {
+    "routewpg": {
+     "active": true,
+     "line": [
+      [
+       -122.42,
+       37.77
+      ],
+      [
+       -122.0248,
+       37.9364
+      ],
+      [
+       -121.6278,
+       38.1015
+      ],
+      [
+       -121.2291,
+       38.2653
+      ],
+      [
+       -120.8285,
+       38.4277
+      ],
+      [
+       -120.4262,
+       38.5888
+      ],
+      [
+       -120.022,
+       38.7484
+      ],
+      [
+       -119.616,
+       38.9067
+      ],
+      [
+       -119.2083,
+       39.0635
+      ],
+      [
+       -118.7987,
+       39.219
+      ],
+      [
+       -118.3873,
+       39.3729
+      ],
+      [
+       -117.9741,
+       39.5255
+      ],
+      [
+       -117.5591,
+       39.6765
+      ],
+      [
+       -117.1423,
+       39.8261
+      ],
+      [
+       -116.7236,
+       39.9742
+      ],
+      [
+       -116.3032,
+       40.1207
+      ],
+      [
+       -115.881,
+       40.2658
+      ],
+      [
+       -115.4569,
+       40.4093
+      ],
+      [
+       -115.0311,
+       40.5512
+      ],
+      [
+       -114.6034,
+       40.6916
+      ],
+      [
+       -114.174,
+       40.8304
+      ],
+      [
+       -113.7427,
+       40.9675
+      ],
+      [
+       -113.3097,
+       41.1031
+      ],
+      [
+       -112.8749,
+       41.2371
+      ],
+      [
+       -112.4383,
+       41.3694
+      ],
+      [
+       -112.0,
+       41.5
+      ],
+      [
+       -111.6646,
+       41.7388
+      ],
+      [
+       -111.3268,
+       41.9765
+      ],
+      [
+       -110.9864,
+       42.2133
+      ],
+      [
+       -110.6435,
+       42.4491
+      ],
+      [
+       -110.298,
+       42.6838
+      ],
+      [
+       -109.9498,
+       42.9175
+      ],
+      [
+       -109.5991,
+       43.1502
+      ],
+      [
+       -109.2456,
+       43.3817
+      ],
+      [
+       -108.8895,
+       43.6122
+      ],
+      [
+       -108.5306,
+       43.8415
+      ],
+      [
+       -108.1689,
+       44.0697
+      ],
+      [
+       -107.8045,
+       44.2968
+      ],
+      [
+       -107.4372,
+       44.5227
+      ],
+      [
+       -107.0671,
+       44.7474
+      ],
+      [
+       -106.6941,
+       44.9709
+      ],
+      [
+       -106.3182,
+       45.1931
+      ],
+      [
+       -105.9393,
+       45.4142
+      ],
+      [
+       -105.5575,
+       45.6339
+      ],
+      [
+       -105.1727,
+       45.8524
+      ],
+      [
+       -104.7849,
+       46.0696
+      ],
+      [
+       -104.394,
+       46.2855
+      ],
+      [
+       -104.0,
+       46.5
+      ],
+      [
+       -103.5974,
+       46.724
+      ],
+      [
+       -103.1915,
+       46.9466
+      ],
+      [
+       -102.7822,
+       47.1678
+      ],
+      [
+       -102.3695,
+       47.3874
+      ],
+      [
+       -101.9534,
+       47.6056
+      ],
+      [
+       -101.5338,
+       47.8223
+      ],
+      [
+       -101.1107,
+       48.0374
+      ],
+      [
+       -100.684,
+       48.251
+      ],
+      [
+       -100.2538,
+       48.463
+      ],
+      [
+       -99.82,
+       48.6733
+      ],
+      [
+       -99.3825,
+       48.882
+      ],
+      [
+       -98.9414,
+       49.0891
+      ],
+      [
+       -98.4966,
+       49.2944
+      ],
+      [
+       -98.0482,
+       49.498
+      ],
+      [
+       -97.596,
+       49.6999
+      ],
+      [
+       -97.14,
+       49.9
+      ]
+     ]
+    },
+    "winnipeg": {
+     "active": true
+    },
+    "sf": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "westcoast",
+   "title": "New Orleans bands reach California",
+   "time": "1919-1922",
+   "narrative": "In 1919 Kid Ory's Original Creole Jazz Band, musicians from New Orleans, began playing in San Francisco and Los Angeles. In 1922 they became the first Black jazz band of New Orleans origin to make recordings. On the Pacific coast, Paul Whiteman and his orchestra had become a hit in San Francisco in 1918; Whiteman then signed with Victor and became the top bandleader of the 1920s.",
+   "positions": {
+    "ory": {
+     "at": [
+      -118.24,
+      34.05
+     ]
+    },
+    "creole": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ory",
+     "type": "march",
+     "path": [
+      [
+       -90.078,
+       29.976
+      ],
+      [
+       -98.0,
+       31.0
+      ],
+      [
+       -108.0,
+       33.0
+      ],
+      [
+       -118.24,
+       34.05
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1919,
+    "end": {
+     "year": 1922
+    }
+   },
+   "camera": {
+    "center": [
+     -105.0,
+     37.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    }
+   ],
+   "features": {
+    "routela": {
+     "active": true,
+     "line": [
+      [
+       -90.078,
+       29.976
+      ],
+      [
+       -90.4699,
+       30.0385
+      ],
+      [
+       -90.8623,
+       30.0998
+      ],
+      [
+       -91.2552,
+       30.1599
+      ],
+      [
+       -91.6485,
+       30.2189
+      ],
+      [
+       -92.0423,
+       30.2767
+      ],
+      [
+       -92.4366,
+       30.3333
+      ],
+      [
+       -92.8313,
+       30.3888
+      ],
+      [
+       -93.2265,
+       30.443
+      ],
+      [
+       -93.6221,
+       30.4961
+      ],
+      [
+       -94.0181,
+       30.5479
+      ],
+      [
+       -94.4146,
+       30.5986
+      ],
+      [
+       -94.8114,
+       30.6481
+      ],
+      [
+       -95.2087,
+       30.6963
+      ],
+      [
+       -95.6063,
+       30.7434
+      ],
+      [
+       -96.0044,
+       30.7892
+      ],
+      [
+       -96.4028,
+       30.8338
+      ],
+      [
+       -96.8016,
+       30.8772
+      ],
+      [
+       -97.2007,
+       30.9193
+      ],
+      [
+       -97.6002,
+       30.9603
+      ],
+      [
+       -98.0,
+       31.0
+      ],
+      [
+       -98.3913,
+       31.0948
+      ],
+      [
+       -98.7833,
+       31.1884
+      ],
+      [
+       -99.1762,
+       31.2808
+      ],
+      [
+       -99.5698,
+       31.3721
+      ],
+      [
+       -99.9641,
+       31.4621
+      ],
+      [
+       -100.3592,
+       31.5509
+      ],
+      [
+       -100.7551,
+       31.6385
+      ],
+      [
+       -101.1517,
+       31.7249
+      ],
+      [
+       -101.549,
+       31.81
+      ],
+      [
+       -101.947,
+       31.8939
+      ],
+      [
+       -102.3458,
+       31.9766
+      ],
+      [
+       -102.7453,
+       32.058
+      ],
+      [
+       -103.1455,
+       32.1382
+      ],
+      [
+       -103.5464,
+       32.2171
+      ],
+      [
+       -103.948,
+       32.2947
+      ],
+      [
+       -104.3503,
+       32.371
+      ],
+      [
+       -104.7532,
+       32.4461
+      ],
+      [
+       -105.1568,
+       32.5199
+      ],
+      [
+       -105.5611,
+       32.5924
+      ],
+      [
+       -105.966,
+       32.6636
+      ],
+      [
+       -106.3716,
+       32.7335
+      ],
+      [
+       -106.7777,
+       32.8021
+      ],
+      [
+       -107.1846,
+       32.8694
+      ],
+      [
+       -107.592,
+       32.9354
+      ],
+      [
+       -108.0,
+       33.0
+      ],
+      [
+       -108.4211,
+       33.0604
+      ],
+      [
+       -108.8429,
+       33.1194
+      ],
+      [
+       -109.2651,
+       33.177
+      ],
+      [
+       -109.688,
+       33.2332
+      ],
+      [
+       -110.1113,
+       33.2879
+      ],
+      [
+       -110.5352,
+       33.3412
+      ],
+      [
+       -110.9596,
+       33.3931
+      ],
+      [
+       -111.3845,
+       33.4435
+      ],
+      [
+       -111.8099,
+       33.4924
+      ],
+      [
+       -112.2357,
+       33.5399
+      ],
+      [
+       -112.6621,
+       33.586
+      ],
+      [
+       -113.0888,
+       33.6305
+      ],
+      [
+       -113.516,
+       33.6737
+      ],
+      [
+       -113.9437,
+       33.7153
+      ],
+      [
+       -114.3717,
+       33.7555
+      ],
+      [
+       -114.8001,
+       33.7941
+      ],
+      [
+       -115.2289,
+       33.8313
+      ],
+      [
+       -115.6581,
+       33.8671
+      ],
+      [
+       -116.0876,
+       33.9013
+      ],
+      [
+       -116.5175,
+       33.934
+      ],
+      [
+       -116.9477,
+       33.9653
+      ],
+      [
+       -117.3781,
+       33.995
+      ],
+      [
+       -117.8089,
+       34.0233
+      ],
+      [
+       -118.24,
+       34.05
+      ]
+     ]
+    },
+    "la": {
+     "active": true
+    },
+    "sf": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "britain",
+   "title": "Across the Atlantic",
+   "time": "1919-1926",
+   "narrative": "European jazz traces much of its roots to American artists such as James Reese Europe, Paul Whiteman and Lonnie Johnson, who visited Europe during and after the First World War; few American records were released there, so live performance mattered most. British jazz began with a tour by the Original Dixieland Jazz Band in 1919. In 1926 Fred Elizalde and His Cambridge Undergraduates began broadcasting on the BBC, and thereafter jazz became an important element in many leading dance orchestras. Whiteman's band also toured Europe successfully.",
+   "positions": {
+    "odjb": {
+     "at": [
+      -0.128,
+      51.507
+     ],
+     "state": "hidden"
+    },
+    "ory": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "odjb",
+     "type": "sail",
+     "path": [
+      [
+       -74.006,
+       40.713
+      ],
+      [
+       -50.0,
+       42.0
+      ],
+      [
+       -20.0,
+       48.0
+      ],
+      [
+       -6.0,
+       49.6
+      ],
+      [
+       -2.0,
+       49.8
+      ],
+      [
+       0.9,
+       50.6
+      ],
+      [
+       1.7,
+       51.0
+      ],
+      [
+       1.7,
+       51.5
+      ],
+      [
+       -0.128,
+       51.507
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1919,
+    "end": {
+     "year": 1926
+    }
+   },
+   "camera": {
+    "center": [
+     -30.0,
+     46.0
+    ],
+    "zoom": 2.8
+   },
+   "entities": [
+    {
+     "name": "London",
+     "wikidata": "Q84",
+     "role": "first British tour, 1919"
+    }
+   ],
+   "features": {
+    "routeatl": {
+     "active": true,
+     "line": [
+      [
+       -74.006,
+       40.713
+      ],
+      [
+       -73.5499,
+       40.7856
+      ],
+      [
+       -73.0929,
+       40.8565
+      ],
+      [
+       -72.6349,
+       40.9255
+      ],
+      [
+       -72.1759,
+       40.9927
+      ],
+      [
+       -71.716,
+       41.0581
+      ],
+      [
+       -71.2552,
+       41.1217
+      ],
+      [
+       -70.7935,
+       41.1834
+      ],
+      [
+       -70.331,
+       41.2433
+      ],
+      [
+       -69.8676,
+       41.3013
+      ],
+      [
+       -69.4035,
+       41.3575
+      ],
+      [
+       -68.9385,
+       41.4118
+      ],
+      [
+       -68.4728,
+       41.4642
+      ],
+      [
+       -68.0063,
+       41.5148
+      ],
+      [
+       -67.5391,
+       41.5634
+      ],
+      [
+       -67.0712,
+       41.6102
+      ],
+      [
+       -66.6027,
+       41.655
+      ],
+      [
+       -66.1335,
+       41.698
+      ],
+      [
+       -65.6637,
+       41.739
+      ],
+      [
+       -65.1933,
+       41.7781
+      ],
+      [
+       -64.7224,
+       41.8154
+      ],
+      [
+       -64.2509,
+       41.8506
+      ],
+      [
+       -63.779,
+       41.884
+      ],
+      [
+       -63.3065,
+       41.9154
+      ],
+      [
+       -62.8336,
+       41.9449
+      ],
+      [
+       -62.3603,
+       41.9724
+      ],
+      [
+       -61.8865,
+       41.998
+      ],
+      [
+       -61.4124,
+       42.0216
+      ],
+      [
+       -60.938,
+       42.0433
+      ],
+      [
+       -60.4633,
+       42.063
+      ],
+      [
+       -59.9882,
+       42.0808
+      ],
+      [
+       -59.513,
+       42.0966
+      ],
+      [
+       -59.0375,
+       42.1105
+      ],
+      [
+       -58.5618,
+       42.1224
+      ],
+      [
+       -58.0859,
+       42.1323
+      ],
+      [
+       -57.6099,
+       42.1402
+      ],
+      [
+       -57.1339,
+       42.1462
+      ],
+      [
+       -56.6577,
+       42.1503
+      ],
+      [
+       -56.1815,
+       42.1523
+      ],
+      [
+       -55.7052,
+       42.1524
+      ],
+      [
+       -55.229,
+       42.1505
+      ],
+      [
+       -54.7529,
+       42.1466
+      ],
+      [
+       -54.2768,
+       42.1408
+      ],
+      [
+       -53.8008,
+       42.133
+      ],
+      [
+       -53.3249,
+       42.1233
+      ],
+      [
+       -52.8492,
+       42.1115
+      ],
+      [
+       -52.3737,
+       42.0978
+      ],
+      [
+       -51.8984,
+       42.0822
+      ],
+      [
+       -51.4233,
+       42.0646
+      ],
+      [
+       -50.9486,
+       42.045
+      ],
+      [
+       -50.4741,
+       42.0235
+      ],
+      [
+       -50.0,
+       42.0
+      ],
+      [
+       -49.5656,
+       42.1575
+      ],
+      [
+       -49.129,
+       42.3134
+      ],
+      [
+       -48.6903,
+       42.4676
+      ],
+      [
+       -48.2494,
+       42.6202
+      ],
+      [
+       -47.8064,
+       42.771
+      ],
+      [
+       -47.3612,
+       42.9201
+      ],
+      [
+       -46.9139,
+       43.0675
+      ],
+      [
+       -46.4644,
+       43.2132
+      ],
+      [
+       -46.0128,
+       43.357
+      ],
+      [
+       -45.5591,
+       43.4991
+      ],
+      [
+       -45.1032,
+       43.6394
+      ],
+      [
+       -44.6452,
+       43.7779
+      ],
+      [
+       -44.1851,
+       43.9145
+      ],
+      [
+       -43.7229,
+       44.0493
+      ],
+      [
+       -43.2586,
+       44.1822
+      ],
+      [
+       -42.7922,
+       44.3132
+      ],
+      [
+       -42.3238,
+       44.4423
+      ],
+      [
+       -41.8533,
+       44.5695
+      ],
+      [
+       -41.3807,
+       44.6947
+      ],
+      [
+       -40.9061,
+       44.818
+      ],
+      [
+       -40.4295,
+       44.9393
+      ],
+      [
+       -39.9509,
+       45.0586
+      ],
+      [
+       -39.4703,
+       45.1759
+      ],
+      [
+       -38.9877,
+       45.2912
+      ],
+      [
+       -38.5032,
+       45.4045
+      ],
+      [
+       -38.0168,
+       45.5157
+      ],
+      [
+       -37.5285,
+       45.6248
+      ],
+      [
+       -37.0382,
+       45.7318
+      ],
+      [
+       -36.5461,
+       45.8367
+      ],
+      [
+       -36.0522,
+       45.9395
+      ],
+      [
+       -35.5564,
+       46.0402
+      ],
+      [
+       -35.0589,
+       46.1387
+      ],
+      [
+       -34.5596,
+       46.2351
+      ],
+      [
+       -34.0585,
+       46.3293
+      ],
+      [
+       -33.5558,
+       46.4212
+      ],
+      [
+       -33.0513,
+       46.511
+      ],
+      [
+       -32.5453,
+       46.5985
+      ],
+      [
+       -32.0376,
+       46.6838
+      ],
+      [
+       -31.5283,
+       46.7669
+      ],
+      [
+       -31.0175,
+       46.8477
+      ],
+      [
+       -30.5051,
+       46.9262
+      ],
+      [
+       -29.9913,
+       47.0024
+      ],
+      [
+       -29.476,
+       47.0763
+      ],
+      [
+       -28.9593,
+       47.1479
+      ],
+      [
+       -28.4413,
+       47.2172
+      ],
+      [
+       -27.9219,
+       47.2841
+      ],
+      [
+       -27.4012,
+       47.3486
+      ],
+      [
+       -26.8792,
+       47.4108
+      ],
+      [
+       -26.3561,
+       47.4707
+      ],
+      [
+       -25.8318,
+       47.5281
+      ],
+      [
+       -25.3064,
+       47.5832
+      ],
+      [
+       -24.7798,
+       47.6358
+      ],
+      [
+       -24.2523,
+       47.686
+      ],
+      [
+       -23.7237,
+       47.7338
+      ],
+      [
+       -23.1942,
+       47.7792
+      ],
+      [
+       -22.6638,
+       47.8222
+      ],
+      [
+       -22.1326,
+       47.8626
+      ],
+      [
+       -21.6005,
+       47.9007
+      ],
+      [
+       -21.0677,
+       47.9363
+      ],
+      [
+       -20.5342,
+       47.9694
+      ],
+      [
+       -20.0,
+       48.0
+      ],
+      [
+       -19.4804,
+       48.0923
+      ],
+      [
+       -18.9589,
+       48.1823
+      ],
+      [
+       -18.4357,
+       48.2698
+      ],
+      [
+       -17.9106,
+       48.355
+      ],
+      [
+       -17.3839,
+       48.4378
+      ],
+      [
+       -16.8554,
+       48.5182
+      ],
+      [
+       -16.3253,
+       48.5962
+      ],
+      [
+       -15.7935,
+       48.6717
+      ],
+      [
+       -15.2602,
+       48.7448
+      ],
+      [
+       -14.7254,
+       48.8154
+      ],
+      [
+       -14.1891,
+       48.8835
+      ],
+      [
+       -13.6513,
+       48.9492
+      ],
+      [
+       -13.1122,
+       49.0123
+      ],
+      [
+       -12.5717,
+       49.0729
+      ],
+      [
+       -12.03,
+       49.131
+      ],
+      [
+       -11.4869,
+       49.1865
+      ],
+      [
+       -10.9427,
+       49.2395
+      ],
+      [
+       -10.3974,
+       49.2899
+      ],
+      [
+       -9.851,
+       49.3378
+      ],
+      [
+       -9.3035,
+       49.383
+      ],
+      [
+       -8.755,
+       49.4257
+      ],
+      [
+       -8.2056,
+       49.4658
+      ],
+      [
+       -7.6554,
+       49.5033
+      ],
+      [
+       -7.1043,
+       49.5381
+      ],
+      [
+       -6.5525,
+       49.5704
+      ],
+      [
+       -6.0,
+       49.6
+      ],
+      [
+       -5.502,
+       49.6325
+      ],
+      [
+       -5.0033,
+       49.6629
+      ],
+      [
+       -4.504,
+       49.6911
+      ],
+      [
+       -4.0041,
+       49.7172
+      ],
+      [
+       -3.5038,
+       49.7412
+      ],
+      [
+       -3.0029,
+       49.7629
+      ],
+      [
+       -2.5016,
+       49.7825
+      ],
+      [
+       -2.0,
+       49.8
+      ],
+      [
+       -1.5234,
+       49.9383
+      ],
+      [
+       -1.0442,
+       50.0747
+      ],
+      [
+       -0.5622,
+       50.209
+      ],
+      [
+       -0.0775,
+       50.3414
+      ],
+      [
+       0.4099,
+       50.4717
+      ],
+      [
+       0.9,
+       50.6
+      ],
+      [
+       1.2983,
+       50.8007
+      ],
+      [
+       1.7,
+       51.0
+      ],
+      [
+       1.7,
+       51.25
+      ],
+      [
+       1.7,
+       51.5
+      ],
+      [
+       1.2431,
+       51.5044
+      ],
+      [
+       0.7861,
+       51.5071
+      ],
+      [
+       0.329,
+       51.5079
+      ],
+      [
+       -0.128,
+       51.507
+      ]
+     ]
+    },
+    "london": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "chicago",
+   "title": "Hot jazz in Chicago",
+   "time": "1920s",
+   "narrative": "Chicago was developing hot jazz, and King Oliver joined Bill Johnson. In 1922 Louis Armstrong, who had started in Storyville, moved to Chicago at Oliver's invitation and found his success in the city. The cornetist Bix Beiderbecke learned from the hotter Chicago style of the New Orleans Rhythm Kings and the South Side bands of King Oliver and other Black artists; in February 1924 the Wolverines, with Beiderbecke, made their first recordings, at the Gennett studios in Richmond, Indiana. Prohibition, in force from 1920 to 1933, made illicit speakeasies lively venues of the Jazz Age, and jazz began to get a reputation as immoral; many of the older generation saw it as a threat to old cultural values.",
+   "positions": {
+    "armstrong": {
+     "at": [
+      -87.63,
+      41.88
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "armstrong",
+     "type": "march",
+     "path": [
+      [
+       -90.078,
+       29.976
+      ],
+      [
+       -90.2,
+       33.5
+      ],
+      [
+       -89.5,
+       37.0
+      ],
+      [
+       -87.63,
+       41.88
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1920,
+    "end": {
+     "year": 1924
+    }
+   },
+   "camera": {
+    "center": [
+     -86.0,
+     38.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Chicago",
+     "wikidata": "Q1297",
+     "role": "centre of hot jazz"
+    },
+    {
+     "name": "Louis Armstrong",
+     "wikidata": "Q1779",
+     "role": "moved to Chicago, 1922"
+    },
+    {
+     "name": "Bix Beiderbecke",
+     "wikidata": "Q225131",
+     "role": "cornetist with the Wolverines"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    }
+   ],
+   "features": {
+    "routechi": {
+     "active": true,
+     "line": [
+      [
+       -90.078,
+       29.976
+      ],
+      [
+       -90.0898,
+       30.3284
+      ],
+      [
+       -90.1017,
+       30.6808
+      ],
+      [
+       -90.1136,
+       31.0332
+      ],
+      [
+       -90.1257,
+       31.3856
+      ],
+      [
+       -90.1378,
+       31.738
+      ],
+      [
+       -90.1501,
+       32.0904
+      ],
+      [
+       -90.1624,
+       32.4428
+      ],
+      [
+       -90.1748,
+       32.7952
+      ],
+      [
+       -90.1874,
+       33.1476
+      ],
+      [
+       -90.2,
+       33.5
+      ],
+      [
+       -90.1326,
+       33.8502
+      ],
+      [
+       -90.0647,
+       34.2003
+      ],
+      [
+       -89.9963,
+       34.5504
+      ],
+      [
+       -89.9272,
+       34.9005
+      ],
+      [
+       -89.8576,
+       35.2505
+      ],
+      [
+       -89.7873,
+       35.6005
+      ],
+      [
+       -89.7164,
+       35.9504
+      ],
+      [
+       -89.6449,
+       36.3003
+      ],
+      [
+       -89.5728,
+       36.6502
+      ],
+      [
+       -89.5,
+       37.0
+      ],
+      [
+       -89.3831,
+       37.3262
+      ],
+      [
+       -89.2653,
+       37.6523
+      ],
+      [
+       -89.1463,
+       37.9783
+      ],
+      [
+       -89.0264,
+       38.3042
+      ],
+      [
+       -88.9053,
+       38.6299
+      ],
+      [
+       -88.7831,
+       38.9556
+      ],
+      [
+       -88.6599,
+       39.281
+      ],
+      [
+       -88.5354,
+       39.6064
+      ],
+      [
+       -88.4098,
+       39.9316
+      ],
+      [
+       -88.283,
+       40.2567
+      ],
+      [
+       -88.1549,
+       40.5817
+      ],
+      [
+       -88.0256,
+       40.9065
+      ],
+      [
+       -87.8951,
+       41.2311
+      ],
+      [
+       -87.7632,
+       41.5556
+      ],
+      [
+       -87.63,
+       41.88
+      ]
+     ]
+    },
+    "chicago": {
+     "active": true
+    },
+    "north": {
+     "active": true,
+     "area": [
+      [
+       -89.3641,
+       29.3285
+      ],
+      [
+       -89.9005,
+       29.0908
+      ],
+      [
+       -90.3036,
+       29.0984
+      ],
+      [
+       -90.8265,
+       29.3559
+      ],
+      [
+       -91.0434,
+       29.6538
+      ],
+      [
+       -95.6357,
+       38.7351
+      ],
+      [
+       -95.7388,
+       39.0986
+      ],
+      [
+       -95.523,
+       39.6259
+      ],
+      [
+       -87.8783,
+       42.7604
+      ],
+      [
+       -73.7774,
+       41.5917
+      ],
+      [
+       -73.0158,
+       41.2115
+      ],
+      [
+       -72.8442,
+       40.5397
+      ],
+      [
+       -73.348,
+       39.9713
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "harlem",
+   "title": "Harlem and the big bands",
+   "time": "1924-1928",
+   "narrative": "Whiteman's success caused Black artists to follow: Earl Hines opened at the Grand Terrace Cafe in Chicago in 1928, and Duke Ellington opened at the Cotton Club in Harlem in 1927. In 1924 Armstrong parted from Oliver and went to New York to join Fletcher Henderson's dance band for a year as featured soloist; Henderson's orchestra played venues such as the Roseland Ballroom with arrangements by Don Redman, and Henderson and Redman developed the 'talking to one another' formula for hot swing. Ellington, a native of Washington, D.C., spent the late 1920s and 1930s developing an idiom of his own for his orchestra. In 1924 Whiteman had also commissioned George Gershwin's Rhapsody in Blue.",
+   "positions": {
+    "armstrong": {
+     "at": [
+      -74.006,
+      40.713
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "armstrong",
+     "type": "march",
+     "path": [
+      [
+       -87.63,
+       41.88
+      ],
+      [
+       -82.5,
+       41.2
+      ],
+      [
+       -78.0,
+       41.0
+      ],
+      [
+       -74.006,
+       40.713
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1924,
+    "end": {
+     "year": 1928
+    }
+   },
+   "camera": {
+    "center": [
+     -80.0,
+     40.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Duke Ellington",
+     "wikidata": "Q4030",
+     "role": "bandleader at the Cotton Club"
+    },
+    {
+     "name": "New York",
+     "wikidata": "Q60",
+     "role": "home of Henderson's band and the Cotton Club"
+    },
+    {
+     "name": "Louis Armstrong",
+     "wikidata": "Q1779",
+     "role": "featured soloist with Henderson, 1924"
+    },
+    {
+     "name": "Fletcher Henderson",
+     "wikidata": "Q505559",
+     "role": "bandleader"
+    },
+    {
+     "name": "Cotton Club",
+     "wikidata": "Q1136776",
+     "role": "Harlem club"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    }
+   ],
+   "features": {
+    "routenyc": {
+     "active": true,
+     "line": [
+      [
+       -90.078,
+       29.976
+      ],
+      [
+       -90.0898,
+       30.3284
+      ],
+      [
+       -90.1017,
+       30.6808
+      ],
+      [
+       -90.1136,
+       31.0332
+      ],
+      [
+       -90.1257,
+       31.3856
+      ],
+      [
+       -90.1378,
+       31.738
+      ],
+      [
+       -90.1501,
+       32.0904
+      ],
+      [
+       -90.1624,
+       32.4428
+      ],
+      [
+       -90.1748,
+       32.7952
+      ],
+      [
+       -90.1874,
+       33.1476
+      ],
+      [
+       -90.2,
+       33.5
+      ],
+      [
+       -90.1326,
+       33.8502
+      ],
+      [
+       -90.0647,
+       34.2003
+      ],
+      [
+       -89.9963,
+       34.5504
+      ],
+      [
+       -89.9272,
+       34.9005
+      ],
+      [
+       -89.8576,
+       35.2505
+      ],
+      [
+       -89.7873,
+       35.6005
+      ],
+      [
+       -89.7164,
+       35.9504
+      ],
+      [
+       -89.6449,
+       36.3003
+      ],
+      [
+       -89.5728,
+       36.6502
+      ],
+      [
+       -89.5,
+       37.0
+      ],
+      [
+       -89.3831,
+       37.3262
+      ],
+      [
+       -89.2653,
+       37.6523
+      ],
+      [
+       -89.1463,
+       37.9783
+      ],
+      [
+       -89.0264,
+       38.3042
+      ],
+      [
+       -88.9053,
+       38.6299
+      ],
+      [
+       -88.7831,
+       38.9556
+      ],
+      [
+       -88.6599,
+       39.281
+      ],
+      [
+       -88.5354,
+       39.6064
+      ],
+      [
+       -88.4098,
+       39.9316
+      ],
+      [
+       -88.283,
+       40.2567
+      ],
+      [
+       -88.1549,
+       40.5817
+      ],
+      [
+       -88.0256,
+       40.9065
+      ],
+      [
+       -87.8951,
+       41.2311
+      ],
+      [
+       -87.7632,
+       41.5556
+      ],
+      [
+       -87.63,
+       41.88
+      ],
+      [
+       -87.1594,
+       41.8277
+      ],
+      [
+       -86.6895,
+       41.7734
+      ],
+      [
+       -86.2204,
+       41.7172
+      ],
+      [
+       -85.7522,
+       41.6592
+      ],
+      [
+       -85.2849,
+       41.5992
+      ],
+      [
+       -84.8184,
+       41.5373
+      ],
+      [
+       -84.3528,
+       41.4736
+      ],
+      [
+       -83.8882,
+       41.408
+      ],
+      [
+       -83.4245,
+       41.3405
+      ],
+      [
+       -82.9617,
+       41.2712
+      ],
+      [
+       -82.5,
+       41.2
+      ],
+      [
+       -82.0489,
+       41.1879
+      ],
+      [
+       -81.598,
+       41.174
+      ],
+      [
+       -81.1473,
+       41.1584
+      ],
+      [
+       -80.6968,
+       41.141
+      ],
+      [
+       -80.2466,
+       41.1219
+      ],
+      [
+       -79.7966,
+       41.101
+      ],
+      [
+       -79.347,
+       41.0784
+      ],
+      [
+       -78.8976,
+       41.054
+      ],
+      [
+       -78.4486,
+       41.0279
+      ],
+      [
+       -78.0,
+       41.0
+      ],
+      [
+       -77.5546,
+       40.9749
+      ],
+      [
+       -77.1096,
+       40.9481
+      ],
+      [
+       -76.6649,
+       40.9197
+      ],
+      [
+       -76.2207,
+       40.8895
+      ],
+      [
+       -75.7768,
+       40.8576
+      ],
+      [
+       -75.3334,
+       40.824
+      ],
+      [
+       -74.8904,
+       40.7887
+      ],
+      [
+       -74.448,
+       40.7517
+      ],
+      [
+       -74.006,
+       40.713
+      ]
+     ]
+    },
+    "nyc": {
+     "active": true
+    },
+    "cotton": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "swing",
+   "title": "Swing and Kansas City",
+   "time": "1930s",
+   "narrative": "The 1930s belonged to popular swing big bands led by figures such as Count Basie, Benny Goodman, Duke Ellington, Fletcher Henderson, Glenn Miller and Artie Shaw. Segregation began to ease: in the mid-1930s Goodman hired pianist Teddy Wilson, vibraphonist Lionel Hampton and guitarist Charlie Christian. Kansas City jazz, a hard-swinging, bluesy style exemplified by tenor saxophonist Lester Young, marked the transition from big bands towards the bebop of the 1940s. Ellington called his music American Music rather than jazz, and his popularity ran from the United States to Europe.",
+   "moves": [
+    {
+     "unit": "armstrong",
+     "type": "march",
+     "path": [
+      [
+       -74.006,
+       40.713
+      ],
+      [
+       -74.006,
+       40.713
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1930,
+    "end": {
+     "year": 1939
+    }
+   },
+   "camera": {
+    "center": [
+     -86.0,
+     39.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Benny Goodman",
+     "wikidata": "Q46755",
+     "role": "swing bandleader"
+    },
+    {
+     "name": "Kansas City",
+     "wikidata": "Q41819",
+     "role": "home of Kansas City jazz"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    }
+   ],
+   "features": {
+    "kc": {
+     "active": true
+    },
+    "north": {
+     "area": [
+      [
+       -89.2337,
+       29.1908
+      ],
+      [
+       -89.8766,
+       28.9129
+      ],
+      [
+       -90.3567,
+       28.9247
+      ],
+      [
+       -90.9782,
+       29.2337
+      ],
+      [
+       -91.2362,
+       29.5891
+      ],
+      [
+       -95.8451,
+       38.6604
+      ],
+      [
+       -95.9437,
+       39.3192
+      ],
+      [
+       -95.7137,
+       39.7289
+      ],
+      [
+       -87.9302,
+       42.936
+      ],
+      [
+       -73.7313,
+       41.7688
+      ],
+      [
+       -72.8292,
+       41.3255
+      ],
+      [
+       -72.6038,
+       40.5376
+      ],
+      [
+       -73.1618,
+       39.8513
+      ],
+      [
+       -76.2416,
+       38.0221
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "france",
+   "title": "The Hot Club of France",
+   "time": "1934",
+   "narrative": "A distinct European style of jazz began to emerge between the wars, and in France it got fully under way with the Quintette du Hot Club de France, which began in 1934. Much of this French jazz combined African-American jazz with the symphonic styles in which French musicians were well trained. The Belgian guitarist Django Reinhardt popularised gypsy jazz, a mix of 1930s American swing, French dance-hall musette and Eastern European folk, built on steel-string guitar, violin and double bass. Some researchers believe Eddie Lang and Joe Venuti pioneered the guitar-violin partnership, which reached France through live hearing and Okeh records in the late 1920s.",
+   "positions": {
+    "armstrong": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1934
+   },
+   "camera": {
+    "center": [
+     2.0,
+     49.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Paris",
+     "wikidata": "Q90",
+     "role": "where the quintet formed, 1934"
+    }
+   ],
+   "features": {
+    "paris": {
+     "active": true
+    },
+    "europe": {
+     "active": true,
+     "area": [
+      [
+       3.3059,
+       49.2126
+      ],
+      [
+       3.4041,
+       48.6657
+      ],
+      [
+       2.8918,
+       48.2326
+      ],
+      [
+       2.2814,
+       48.1391
+      ],
+      [
+       1.5376,
+       48.3798
+      ],
+      [
+       -1.2036,
+       51.2486
+      ],
+      [
+       -1.2576,
+       51.6648
+      ],
+      [
+       -0.9276,
+       52.0293
+      ],
+      [
+       -0.0901,
+       52.226
+      ],
+      [
+       0.7244,
+       51.9959
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "bebop",
+   "title": "Bebop in New York",
+   "time": "1940-1945",
+   "narrative": "In the early 1940s, bebop musicians began to shift jazz from danceable popular music towards a more challenging musician's music; the most influential included Charlie Parker, Bud Powell, Thelonious Monk, Dizzy Gillespie, Clifford Brown and Max Roach. Faster tempos, abstract chord-based improvisation and the flatted fifth marked it. Its harmonic development is often traced to a moment when Parker was playing 'Cherokee' at Clark Monroe's Uptown House in New York in early 1942. Gillespie wrote that people talked of Earl Hines's band as 'the incubator of bop', where the leading players ended up, but insisted the music was not new and had evolved from what went before. The new style met a divided, sometimes hostile response, especially from swing players.",
+   "date": {
+    "year": 1940,
+    "end": {
+     "year": 1945
+    }
+   },
+   "camera": {
+    "center": [
+     -76.0,
+     40.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Dizzy Gillespie",
+     "wikidata": "Q49575",
+     "role": "bebop trumpeter"
+    },
+    {
+     "name": "Thelonious Monk",
+     "wikidata": "Q109612",
+     "role": "bebop pianist"
+    },
+    {
+     "name": "Bud Powell",
+     "wikidata": "Q312692",
+     "role": "bebop pianist"
+    },
+    {
+     "name": "New York",
+     "wikidata": "Q60",
+     "role": "home of bebop"
+    }
+   ],
+   "features": {
+    "nyc": {
+     "state": "peak"
+    }
+   }
+  },
+  {
+   "id": "clave",
+   "title": "Afro-Cuban jazz",
+   "time": "1943-1947",
+   "narrative": "The general consensus among musicians and musicologists is that the first original jazz piece overtly based in clave was 'Tanga' (1943), composed by Cuban-born Mario Bauza and recorded in New York City by Machito and his Afro-Cubans; it began as a spontaneous Cuban jam session with jazz solos on top. Bauza introduced Dizzy Gillespie to the Cuban conga player and composer Chano Pozo. Their brief collaboration produced some of the most enduring Afro-Cuban jazz standards; 'Manteca' (1947) is the first jazz standard rhythmically based on clave.",
+   "notes": [
+    {
+     "at": [
+      -74.006,
+      40.713
+     ],
+     "text": "'Tanga', 1943",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1943,
+    "end": {
+     "year": 1947
+    }
+   },
+   "camera": {
+    "center": [
+     -76.0,
+     40.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Dizzy Gillespie",
+     "wikidata": "Q49575",
+     "role": "co-wrote Afro-Cuban standards"
+    },
+    {
+     "name": "New York",
+     "wikidata": "Q60",
+     "role": "where 'Tanga' was recorded"
+    }
+   ]
+  },
+  {
+   "id": "revival",
+   "title": "Dixieland revival at home and abroad",
+   "time": "late 1940s-1960",
+   "narrative": "In the late 1940s a revival of Dixieland looked back to the contrapuntal New Orleans style, driven largely by record-company reissues of classics by the Oliver, Morton and Armstrong bands. Two groups of musicians took part: players who had begun in the traditional style and were returning to it, such as Bob Crosby's Bobcats, Max Kaminsky, Eddie Condon and Wild Bill Davison, most of them originally Midwesterners; and younger musicians, such as those in the Lu Watters band. By the late 1940s Louis Armstrong's All Stars had become a leading ensemble, and by the 1950s Armstrong was an American cultural ambassador with an international following and an intense international touring schedule. Through the 1950s and 1960s Dixieland was among the most commercially popular jazz styles in the United States, Europe and Japan, though critics paid it little attention.",
+   "moves": [
+    {
+     "unit": "armstrong",
+     "type": "march",
+     "path": [
+      [
+       -74.006,
+       40.713
+      ],
+      [
+       -74.006,
+       40.713
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1948,
+    "end": {
+     "year": 1960
+    }
+   },
+   "camera": {
+    "center": [
+     -45.0,
+     42.0
+    ],
+    "zoom": 2.4
+   },
+   "entities": [
+    {
+     "name": "Louis Armstrong",
+     "wikidata": "Q1779",
+     "role": "led the All Stars"
+    },
+    {
+     "name": "Eddie Condon",
+     "wikidata": "Q1282743",
+     "role": "revivalist"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    }
+   ],
+   "features": {
+    "routeatl": {
+     "line": [
+      [
+       -74.006,
+       40.713
+      ],
+      [
+       -73.5499,
+       40.7856
+      ],
+      [
+       -73.0929,
+       40.8565
+      ],
+      [
+       -72.6349,
+       40.9255
+      ],
+      [
+       -72.1759,
+       40.9927
+      ],
+      [
+       -71.716,
+       41.0581
+      ],
+      [
+       -71.2552,
+       41.1217
+      ],
+      [
+       -70.7935,
+       41.1834
+      ],
+      [
+       -70.331,
+       41.2433
+      ],
+      [
+       -69.8676,
+       41.3013
+      ],
+      [
+       -69.4035,
+       41.3575
+      ],
+      [
+       -68.9385,
+       41.4118
+      ],
+      [
+       -68.4728,
+       41.4642
+      ],
+      [
+       -68.0063,
+       41.5148
+      ],
+      [
+       -67.5391,
+       41.5634
+      ],
+      [
+       -67.0712,
+       41.6102
+      ],
+      [
+       -66.6027,
+       41.655
+      ],
+      [
+       -66.1335,
+       41.698
+      ],
+      [
+       -65.6637,
+       41.739
+      ],
+      [
+       -65.1933,
+       41.7781
+      ],
+      [
+       -64.7224,
+       41.8154
+      ],
+      [
+       -64.2509,
+       41.8506
+      ],
+      [
+       -63.779,
+       41.884
+      ],
+      [
+       -63.3065,
+       41.9154
+      ],
+      [
+       -62.8336,
+       41.9449
+      ],
+      [
+       -62.3603,
+       41.9724
+      ],
+      [
+       -61.8865,
+       41.998
+      ],
+      [
+       -61.4124,
+       42.0216
+      ],
+      [
+       -60.938,
+       42.0433
+      ],
+      [
+       -60.4633,
+       42.063
+      ],
+      [
+       -59.9882,
+       42.0808
+      ],
+      [
+       -59.513,
+       42.0966
+      ],
+      [
+       -59.0375,
+       42.1105
+      ],
+      [
+       -58.5618,
+       42.1224
+      ],
+      [
+       -58.0859,
+       42.1323
+      ],
+      [
+       -57.6099,
+       42.1402
+      ],
+      [
+       -57.1339,
+       42.1462
+      ],
+      [
+       -56.6577,
+       42.1503
+      ],
+      [
+       -56.1815,
+       42.1523
+      ],
+      [
+       -55.7052,
+       42.1524
+      ],
+      [
+       -55.229,
+       42.1505
+      ],
+      [
+       -54.7529,
+       42.1466
+      ],
+      [
+       -54.2768,
+       42.1408
+      ],
+      [
+       -53.8008,
+       42.133
+      ],
+      [
+       -53.3249,
+       42.1233
+      ],
+      [
+       -52.8492,
+       42.1115
+      ],
+      [
+       -52.3737,
+       42.0978
+      ],
+      [
+       -51.8984,
+       42.0822
+      ],
+      [
+       -51.4233,
+       42.0646
+      ],
+      [
+       -50.9486,
+       42.045
+      ],
+      [
+       -50.4741,
+       42.0235
+      ],
+      [
+       -50.0,
+       42.0
+      ],
+      [
+       -49.5656,
+       42.1575
+      ],
+      [
+       -49.129,
+       42.3134
+      ],
+      [
+       -48.6903,
+       42.4676
+      ],
+      [
+       -48.2494,
+       42.6202
+      ],
+      [
+       -47.8064,
+       42.771
+      ],
+      [
+       -47.3612,
+       42.9201
+      ],
+      [
+       -46.9139,
+       43.0675
+      ],
+      [
+       -46.4644,
+       43.2132
+      ],
+      [
+       -46.0128,
+       43.357
+      ],
+      [
+       -45.5591,
+       43.4991
+      ],
+      [
+       -45.1032,
+       43.6394
+      ],
+      [
+       -44.6452,
+       43.7779
+      ],
+      [
+       -44.1851,
+       43.9145
+      ],
+      [
+       -43.7229,
+       44.0493
+      ],
+      [
+       -43.2586,
+       44.1822
+      ],
+      [
+       -42.7922,
+       44.3132
+      ],
+      [
+       -42.3238,
+       44.4423
+      ],
+      [
+       -41.8533,
+       44.5695
+      ],
+      [
+       -41.3807,
+       44.6947
+      ],
+      [
+       -40.9061,
+       44.818
+      ],
+      [
+       -40.4295,
+       44.9393
+      ],
+      [
+       -39.9509,
+       45.0586
+      ],
+      [
+       -39.4703,
+       45.1759
+      ],
+      [
+       -38.9877,
+       45.2912
+      ],
+      [
+       -38.5032,
+       45.4045
+      ],
+      [
+       -38.0168,
+       45.5157
+      ],
+      [
+       -37.5285,
+       45.6248
+      ],
+      [
+       -37.0382,
+       45.7318
+      ],
+      [
+       -36.5461,
+       45.8367
+      ],
+      [
+       -36.0522,
+       45.9395
+      ],
+      [
+       -35.5564,
+       46.0402
+      ],
+      [
+       -35.0589,
+       46.1387
+      ],
+      [
+       -34.5596,
+       46.2351
+      ],
+      [
+       -34.0585,
+       46.3293
+      ],
+      [
+       -33.5558,
+       46.4212
+      ],
+      [
+       -33.0513,
+       46.511
+      ],
+      [
+       -32.5453,
+       46.5985
+      ],
+      [
+       -32.0376,
+       46.6838
+      ],
+      [
+       -31.5283,
+       46.7669
+      ],
+      [
+       -31.0175,
+       46.8477
+      ],
+      [
+       -30.5051,
+       46.9262
+      ],
+      [
+       -29.9913,
+       47.0024
+      ],
+      [
+       -29.476,
+       47.0763
+      ],
+      [
+       -28.9593,
+       47.1479
+      ],
+      [
+       -28.4413,
+       47.2172
+      ],
+      [
+       -27.9219,
+       47.2841
+      ],
+      [
+       -27.4012,
+       47.3486
+      ],
+      [
+       -26.8792,
+       47.4108
+      ],
+      [
+       -26.3561,
+       47.4707
+      ],
+      [
+       -25.8318,
+       47.5281
+      ],
+      [
+       -25.3064,
+       47.5832
+      ],
+      [
+       -24.7798,
+       47.6358
+      ],
+      [
+       -24.2523,
+       47.686
+      ],
+      [
+       -23.7237,
+       47.7338
+      ],
+      [
+       -23.1942,
+       47.7792
+      ],
+      [
+       -22.6638,
+       47.8222
+      ],
+      [
+       -22.1326,
+       47.8626
+      ],
+      [
+       -21.6005,
+       47.9007
+      ],
+      [
+       -21.0677,
+       47.9363
+      ],
+      [
+       -20.5342,
+       47.9694
+      ],
+      [
+       -20.0,
+       48.0
+      ],
+      [
+       -19.4804,
+       48.0923
+      ],
+      [
+       -18.9589,
+       48.1823
+      ],
+      [
+       -18.4357,
+       48.2698
+      ],
+      [
+       -17.9106,
+       48.355
+      ],
+      [
+       -17.3839,
+       48.4378
+      ],
+      [
+       -16.8554,
+       48.5182
+      ],
+      [
+       -16.3253,
+       48.5962
+      ],
+      [
+       -15.7935,
+       48.6717
+      ],
+      [
+       -15.2602,
+       48.7448
+      ],
+      [
+       -14.7254,
+       48.8154
+      ],
+      [
+       -14.1891,
+       48.8835
+      ],
+      [
+       -13.6513,
+       48.9492
+      ],
+      [
+       -13.1122,
+       49.0123
+      ],
+      [
+       -12.5717,
+       49.0729
+      ],
+      [
+       -12.03,
+       49.131
+      ],
+      [
+       -11.4869,
+       49.1865
+      ],
+      [
+       -10.9427,
+       49.2395
+      ],
+      [
+       -10.3974,
+       49.2899
+      ],
+      [
+       -9.851,
+       49.3378
+      ],
+      [
+       -9.3035,
+       49.383
+      ],
+      [
+       -8.755,
+       49.4257
+      ],
+      [
+       -8.2056,
+       49.4658
+      ],
+      [
+       -7.6554,
+       49.5033
+      ],
+      [
+       -7.1043,
+       49.5381
+      ],
+      [
+       -6.5525,
+       49.5704
+      ],
+      [
+       -6.0,
+       49.6
+      ],
+      [
+       -5.502,
+       49.6325
+      ],
+      [
+       -5.0033,
+       49.6629
+      ],
+      [
+       -4.504,
+       49.6911
+      ],
+      [
+       -4.0041,
+       49.7172
+      ],
+      [
+       -3.5038,
+       49.7412
+      ],
+      [
+       -3.0029,
+       49.7629
+      ],
+      [
+       -2.5016,
+       49.7825
+      ],
+      [
+       -2.0,
+       49.8
+      ],
+      [
+       -1.5234,
+       49.9383
+      ],
+      [
+       -1.0442,
+       50.0747
+      ],
+      [
+       -0.5622,
+       50.209
+      ],
+      [
+       -0.0775,
+       50.3414
+      ],
+      [
+       0.4099,
+       50.4717
+      ],
+      [
+       0.9,
+       50.6
+      ],
+      [
+       1.2983,
+       50.8007
+      ],
+      [
+       1.7,
+       51.0
+      ],
+      [
+       1.7,
+       51.25
+      ],
+      [
+       1.7,
+       51.5
+      ],
+      [
+       1.2431,
+       51.5044
+      ],
+      [
+       0.7861,
+       51.5071
+      ],
+      [
+       0.329,
+       51.5079
+      ],
+      [
+       -0.128,
+       51.507
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

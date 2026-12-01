@@ -1,0 +1,4808 @@
+{
+ "schema": 3,
+ "slug": "almoravid-dynasty",
+ "kind": "expansion",
+ "entity": {
+  "name": "Almoravid dynasty",
+  "wikidata": "Q75613"
+ },
+ "title": "The Almoravids: from the Sahara to Morocco, Ghana and Spain, 1035–1147",
+ "date_label": "1035–1147",
+ "year": 1035,
+ "period": {
+  "start": {
+   "year": 1035
+  },
+  "end": {
+   "year": 1147
+  }
+ },
+ "camera": {
+  "center": [
+   -4.0,
+   28.0
+  ],
+  "zoom": 3.8
+ },
+ "intro": "The Almoravids were Berber Muslims of the western Sahara, bound together by a reforming preacher, Abdallah ibn Yasin, who sought to impose strict Maliki Sunni Islam. From the Adrar of Mauritania they swept north in the 1050s, took the trade towns of Sijilmasa and Awdaghust, crossed the High Atlas, and about 1070 founded Marrakesh. Shortly after, the empire split into a northern branch under Yusuf ibn Tashfin and a southern one under Abu Bakr ibn Umar, who died in 1087. Under Yusuf they took Fez, Tlemcen, Algiers and Ceuta, then crossed the strait to beat Alfonso VI at Zallaqa in 1086 and absorbed the Taifa kingdoms of al-Andalus. Defeats in Iberia and the rise of the Almohads in the Atlas ended it in 1147.",
+ "outcome": "The Almoravids built the first empire to span the western Maghreb and al-Andalus. The Almohads took Marrakesh in 1147 and replaced them there.",
+ "uncertainty": "Routes, the Saharan homeland and the extent areas are reconstructions drawn round named towns. The site of Awdaghust, the ribat of Waggag and the battlefields of Cutanda, Fraga and Ourique are approximate; the exact site of the Battle of Ourique, fought near the town, is uncertain and debated. Koumbi Saleh is the most common identification of the capital of the Ghana Empire, but it is increasingly disputed. The date of the foundation of Marrakesh ranges from 1062 to 1078, with 1070 more commonly used; Abu Bakr's return to the Sahara is dated 1060 or 1071; Fez is dated 1069, 1070 or 1074–75; Ceuta fell in 1083 or 1084. Sijilmasa and Awdaghust fell in 1054 or 1055; Yahya ibn Umar was killed in 1055, 1056 or 1057; Ibn Yasin died in 1058 or 1059. Whether the Almoravids conquered the Ghana Empire is disputed by historians. The 30,000 camel army may be exaggerated. Alfonso VI's heir Sancho is said to have died in the Battle of Uclés, or to have been murdered by villagers as he fled.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Almoravid extent (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b45309",
+   "label": "Advance route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#7f1d1d",
+   "label": "Christian kingdoms",
+   "style": "dot"
+  },
+  {
+   "swatch": "#15803d",
+   "label": "Almohads",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Almoravid dynasty — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Almoravid_dynasty",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "alm",
+   "name": "Almoravids",
+   "color": "#b45309",
+   "polity": {
+    "name": "Almoravid dynasty",
+    "wikidata": "Q75613"
+   }
+  },
+  {
+   "id": "chr",
+   "name": "Christian kingdoms",
+   "color": "#7f1d1d"
+  },
+  {
+   "id": "ado",
+   "name": "Almohads",
+   "color": "#15803d",
+   "polity": {
+    "name": "Almohad Caliphate",
+    "wikidata": "Q199688"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "group",
+   "side": "alm",
+   "kind": "group",
+   "label": "Lamtuna and Gudala"
+  },
+  {
+   "id": "army",
+   "side": "alm",
+   "kind": "army",
+   "label": "Almoravid army"
+  },
+  {
+   "id": "south",
+   "side": "alm",
+   "kind": "army",
+   "label": "Southern wing"
+  },
+  {
+   "id": "castile",
+   "side": "chr",
+   "kind": "army",
+   "label": "Christian army"
+  },
+  {
+   "id": "ado",
+   "side": "ado",
+   "kind": "army",
+   "label": "Almohads"
+  }
+ ],
+ "features": [
+  {
+   "id": "homeland",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Lamtuna and Sanhaja country, c. 1040",
+   "area": [
+    [
+     -8.0304,
+     21.8885
+    ],
+    [
+     -10.1787,
+     17.5709
+    ],
+    [
+     -10.427,
+     17.4558
+    ],
+    [
+     -10.7803,
+     17.5383
+    ],
+    [
+     -13.45,
+     20.2625
+    ],
+    [
+     -13.5524,
+     20.4196
+    ],
+    [
+     -13.579,
+     20.602
+    ],
+    [
+     -8.4457,
+     29.2228
+    ],
+    [
+     -8.2348,
+     29.3997
+    ],
+    [
+     -7.9473,
+     29.4473
+    ],
+    [
+     -7.6068,
+     29.2897
+    ],
+    [
+     -7.4883,
+     28.9694
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "alm"
+  },
+  {
+   "id": "ext-maghreb",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Almoravid Maghreb, 1082",
+   "area": [
+    [
+     -3.9684,
+     31.115
+    ],
+    [
+     -4.0629,
+     31.0353
+    ],
+    [
+     -4.2537,
+     30.9938
+    ],
+    [
+     -7.8124,
+     31.1535
+    ],
+    [
+     -8.0392,
+     31.2459
+    ],
+    [
+     -8.1155,
+     31.4506
+    ],
+    [
+     -8.0393,
+     31.6004
+    ],
+    [
+     -5.1996,
+     34.2582
+    ],
+    [
+     -1.3989,
+     35.1432
+    ],
+    [
+     -1.1421,
+     35.1106
+    ],
+    [
+     -0.9946,
+     34.9357
+    ],
+    [
+     -1.0477,
+     34.7277
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "alm"
+  },
+  {
+   "id": "ext-andalus",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Almoravid al-Andalus",
+   "area": [
+    [
+     -2.3459,
+     37.0947
+    ],
+    [
+     -2.1551,
+     36.9504
+    ],
+    [
+     -2.1518,
+     36.7407
+    ],
+    [
+     -2.2774,
+     36.6174
+    ],
+    [
+     -2.5342,
+     36.5782
+    ],
+    [
+     -6.0533,
+     37.1233
+    ],
+    [
+     -6.2687,
+     37.2296
+    ],
+    [
+     -6.3316,
+     37.4252
+    ],
+    [
+     -6.2058,
+     37.6007
+    ],
+    [
+     -5.9611,
+     37.6574
+    ],
+    [
+     -3.5576,
+     37.4417
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "alm"
+  },
+  {
+   "id": "awdaghust",
+   "kind": "city",
+   "label": "Awdaghust",
+   "at": [
+    -10.5,
+    17.9
+   ],
+   "active": false,
+   "entity": {
+    "name": "Awdaghust"
+   }
+  },
+  {
+   "id": "azugui",
+   "kind": "city",
+   "label": "Azuggi",
+   "at": [
+    -13.1,
+    20.57
+   ],
+   "active": false,
+   "entity": {
+    "name": "Azougui",
+    "wikidata": "Q639003"
+   }
+  },
+  {
+   "id": "kairouan",
+   "kind": "city",
+   "label": "Kairouan",
+   "at": [
+    10.1,
+    35.68
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kairouan"
+   }
+  },
+  {
+   "id": "waggag",
+   "kind": "site",
+   "label": "Ribat of Waggag (Sous)",
+   "at": [
+    -9.0,
+    29.9
+   ],
+   "entity": {
+    "name": "Ribat of Waggag"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sijilmasa",
+   "kind": "city",
+   "label": "Sijilmasa",
+   "at": [
+    -4.232,
+    31.263
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sijilmasa",
+    "wikidata": "Q1334331"
+   }
+  },
+  {
+   "id": "taroudant",
+   "kind": "city",
+   "label": "Taroudant",
+   "at": [
+    -8.878,
+    30.471
+   ],
+   "active": false,
+   "entity": {
+    "name": "Taroudant",
+    "wikidata": "Q762727"
+   }
+  },
+  {
+   "id": "aghmat",
+   "kind": "city",
+   "label": "Aghmat",
+   "at": [
+    -7.801,
+    31.423
+   ],
+   "active": false,
+   "entity": {
+    "name": "Aghmat",
+    "wikidata": "Q2826842"
+   }
+  },
+  {
+   "id": "marrakesh",
+   "kind": "city",
+   "label": "Marrakesh",
+   "at": [
+    -7.981,
+    31.629
+   ],
+   "active": false,
+   "entity": {
+    "name": "Marrakesh",
+    "wikidata": "Q101625"
+   }
+  },
+  {
+   "id": "fez",
+   "kind": "city",
+   "label": "Fez",
+   "at": [
+    -5.003,
+    34.043
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fez",
+    "wikidata": "Q80985"
+   }
+  },
+  {
+   "id": "tlemcen",
+   "kind": "city",
+   "label": "Tlemcen",
+   "at": [
+    -1.317,
+    34.882
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tlemcen",
+    "wikidata": "Q185134"
+   }
+  },
+  {
+   "id": "algiers",
+   "kind": "city",
+   "label": "Algiers",
+   "at": [
+    3.059,
+    36.776
+   ],
+   "active": false,
+   "entity": {
+    "name": "Algiers",
+    "wikidata": "Q3561"
+   }
+  },
+  {
+   "id": "kumbi",
+   "kind": "city",
+   "label": "Koumbi Saleh",
+   "at": [
+    -7.969,
+    15.766
+   ],
+   "active": false,
+   "entity": {
+    "name": "Koumbi Saleh",
+    "wikidata": "Q682728"
+   }
+  },
+  {
+   "id": "ceuta",
+   "kind": "port",
+   "label": "Ceuta",
+   "at": [
+    -5.3,
+    35.887
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ceuta",
+    "wikidata": "Q5823"
+   }
+  },
+  {
+   "id": "algeciras",
+   "kind": "port",
+   "label": "Algeciras",
+   "at": [
+    -5.454,
+    36.128
+   ],
+   "active": false,
+   "entity": {
+    "name": "Algeciras",
+    "wikidata": "Q484552"
+   }
+  },
+  {
+   "id": "seville",
+   "kind": "city",
+   "label": "Seville",
+   "at": [
+    -5.995,
+    37.389
+   ],
+   "active": false,
+   "entity": {
+    "name": "Seville",
+    "wikidata": "Q8717"
+   }
+  },
+  {
+   "id": "sagrajas",
+   "kind": "site",
+   "label": "Zallaqa (Sagrajas), 1086",
+   "at": [
+    -6.901,
+    38.923
+   ],
+   "entity": {
+    "name": "Battle of Sagrajas",
+    "wikidata": "Q392538"
+   },
+   "active": false
+  },
+  {
+   "id": "granada",
+   "kind": "city",
+   "label": "Granada",
+   "at": [
+    -3.6,
+    37.174
+   ],
+   "active": false,
+   "entity": {
+    "name": "Granada",
+    "wikidata": "Q8810"
+   }
+  },
+  {
+   "id": "cordoba",
+   "kind": "city",
+   "label": "Cordoba",
+   "at": [
+    -4.776,
+    37.885
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cordoba"
+   }
+  },
+  {
+   "id": "almeria",
+   "kind": "port",
+   "label": "Almeria",
+   "at": [
+    -2.464,
+    36.842
+   ],
+   "active": false,
+   "entity": {
+    "name": "Almeria",
+    "wikidata": "Q10400"
+   }
+  },
+  {
+   "id": "murcia",
+   "kind": "city",
+   "label": "Murcia",
+   "at": [
+    -1.131,
+    37.992
+   ],
+   "active": false,
+   "entity": {
+    "name": "Murcia"
+   }
+  },
+  {
+   "id": "valencia",
+   "kind": "city",
+   "label": "Valencia",
+   "at": [
+    -0.376,
+    39.47
+   ],
+   "active": false,
+   "entity": {
+    "name": "Valencia",
+    "wikidata": "Q8818"
+   }
+  },
+  {
+   "id": "zaragoza",
+   "kind": "city",
+   "label": "Zaragoza",
+   "at": [
+    -0.881,
+    41.652
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zaragoza",
+    "wikidata": "Q31926034"
+   }
+  },
+  {
+   "id": "lisbon",
+   "kind": "port",
+   "label": "Lisbon",
+   "at": [
+    -9.139,
+    38.722
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lisbon",
+    "wikidata": "Q597"
+   }
+  },
+  {
+   "id": "ucles",
+   "kind": "site",
+   "label": "Ucles, 1108",
+   "at": [
+    -2.862,
+    39.98
+   ],
+   "entity": {
+    "name": "Battle of Uclés",
+    "wikidata": "Q2459925"
+   },
+   "active": false
+  },
+  {
+   "id": "cutanda",
+   "kind": "site",
+   "label": "Cutanda, 1120",
+   "at": [
+    -1.184,
+    40.935
+   ],
+   "entity": {
+    "name": "Battle of Cutanda",
+    "wikidata": "Q2630913"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "fraga",
+   "kind": "site",
+   "label": "Fraga, 1134",
+   "at": [
+    0.35,
+    41.522
+   ],
+   "entity": {
+    "name": "Battle of Fraga",
+    "wikidata": "Q1369629"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "ourique",
+   "kind": "site",
+   "label": "Ourique, 1139",
+   "at": [
+    -8.224,
+    37.651
+   ],
+   "entity": {
+    "name": "Battle of Ourique",
+    "wikidata": "Q1328537"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "tinmal",
+   "kind": "site",
+   "label": "Tinmal",
+   "at": [
+    -8.228,
+    30.985
+   ],
+   "entity": {
+    "name": "Tinmal"
+   },
+   "active": false
+  },
+  {
+   "id": "route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Almoravid advance, 1050s",
+   "line": [
+    [
+     -13.1,
+     20.57
+    ],
+    [
+     -12.9577,
+     20.8824
+    ],
+    [
+     -12.8148,
+     21.1948
+    ],
+    [
+     -12.6713,
+     21.507
+    ],
+    [
+     -12.5272,
+     21.8191
+    ],
+    [
+     -12.3824,
+     22.131
+    ],
+    [
+     -12.237,
+     22.4429
+    ],
+    [
+     -12.091,
+     22.7546
+    ],
+    [
+     -11.9443,
+     23.0661
+    ],
+    [
+     -11.7969,
+     23.3776
+    ],
+    [
+     -11.6488,
+     23.6888
+    ],
+    [
+     -11.5,
+     24.0
+    ],
+    [
+     -11.2889,
+     24.2836
+    ],
+    [
+     -11.0769,
+     24.567
+    ],
+    [
+     -10.8639,
+     24.85
+    ],
+    [
+     -10.6499,
+     25.1328
+    ],
+    [
+     -10.4349,
+     25.4152
+    ],
+    [
+     -10.219,
+     25.6973
+    ],
+    [
+     -10.002,
+     25.9791
+    ],
+    [
+     -9.7839,
+     26.2606
+    ],
+    [
+     -9.5648,
+     26.5417
+    ],
+    [
+     -9.3446,
+     26.8226
+    ],
+    [
+     -9.1234,
+     27.103
+    ],
+    [
+     -8.901,
+     27.3831
+    ],
+    [
+     -8.6775,
+     27.6629
+    ],
+    [
+     -8.4528,
+     27.9423
+    ],
+    [
+     -8.227,
+     28.2213
+    ],
+    [
+     -8.0,
+     28.5
+    ],
+    [
+     -7.7543,
+     28.7516
+    ],
+    [
+     -7.5073,
+     29.0028
+    ],
+    [
+     -7.2592,
+     29.2535
+    ],
+    [
+     -7.0099,
+     29.5037
+    ],
+    [
+     -6.7593,
+     29.7535
+    ],
+    [
+     -6.5075,
+     30.0028
+    ],
+    [
+     -6.2544,
+     30.2517
+    ],
+    [
+     -6.0,
+     30.5
+    ],
+    [
+     -5.6486,
+     30.6545
+    ],
+    [
+     -5.2962,
+     30.8081
+    ],
+    [
+     -4.9426,
+     30.9607
+    ],
+    [
+     -4.5879,
+     31.1123
+    ],
+    [
+     -4.232,
+     31.263
+    ],
+    [
+     -4.4334,
+     30.9572
+    ],
+    [
+     -4.6335,
+     30.6511
+    ],
+    [
+     -4.8323,
+     30.3446
+    ],
+    [
+     -5.0299,
+     30.0379
+    ],
+    [
+     -5.2263,
+     29.7309
+    ],
+    [
+     -5.4215,
+     29.4236
+    ],
+    [
+     -5.6155,
+     29.116
+    ],
+    [
+     -5.8083,
+     28.8081
+    ],
+    [
+     -6.0,
+     28.5
+    ],
+    [
+     -6.2075,
+     28.202
+    ],
+    [
+     -6.4139,
+     27.9037
+    ],
+    [
+     -6.6191,
+     27.6051
+    ],
+    [
+     -6.8232,
+     27.3062
+    ],
+    [
+     -7.0262,
+     27.007
+    ],
+    [
+     -7.2282,
+     26.7075
+    ],
+    [
+     -7.429,
+     26.4078
+    ],
+    [
+     -7.6289,
+     26.1077
+    ],
+    [
+     -7.8277,
+     25.8074
+    ],
+    [
+     -8.0255,
+     25.5068
+    ],
+    [
+     -8.2223,
+     25.206
+    ],
+    [
+     -8.4181,
+     24.9048
+    ],
+    [
+     -8.613,
+     24.6035
+    ],
+    [
+     -8.807,
+     24.3019
+    ],
+    [
+     -9.0,
+     24.0
+    ],
+    [
+     -9.1027,
+     23.667
+    ],
+    [
+     -9.2048,
+     23.334
+    ],
+    [
+     -9.3065,
+     23.0008
+    ],
+    [
+     -9.4076,
+     22.6677
+    ],
+    [
+     -9.5083,
+     22.3344
+    ],
+    [
+     -9.6085,
+     22.0011
+    ],
+    [
+     -9.7082,
+     21.6677
+    ],
+    [
+     -9.8074,
+     21.3343
+    ],
+    [
+     -9.9062,
+     21.0008
+    ],
+    [
+     -10.0046,
+     20.6673
+    ],
+    [
+     -10.1025,
+     20.3337
+    ],
+    [
+     -10.2,
+     20.0
+    ],
+    [
+     -10.2505,
+     19.65
+    ],
+    [
+     -10.3008,
+     19.3001
+    ],
+    [
+     -10.3509,
+     18.9501
+    ],
+    [
+     -10.4008,
+     18.6001
+    ],
+    [
+     -10.4505,
+     18.25
+    ],
+    [
+     -10.5,
+     17.9
+    ],
+    [
+     -10.3981,
+     18.2429
+    ],
+    [
+     -10.2958,
+     18.5858
+    ],
+    [
+     -10.1931,
+     18.9286
+    ],
+    [
+     -10.09,
+     19.2713
+    ],
+    [
+     -9.9865,
+     19.614
+    ],
+    [
+     -9.8825,
+     19.9566
+    ],
+    [
+     -9.778,
+     20.2992
+    ],
+    [
+     -9.6731,
+     20.6417
+    ],
+    [
+     -9.5678,
+     20.9841
+    ],
+    [
+     -9.4619,
+     21.3265
+    ],
+    [
+     -9.3555,
+     21.6688
+    ],
+    [
+     -9.2487,
+     22.011
+    ],
+    [
+     -9.1413,
+     22.3532
+    ],
+    [
+     -9.0334,
+     22.6953
+    ],
+    [
+     -8.9249,
+     23.0373
+    ],
+    [
+     -8.8159,
+     23.3793
+    ],
+    [
+     -8.7064,
+     23.7212
+    ],
+    [
+     -8.5962,
+     24.063
+    ],
+    [
+     -8.4855,
+     24.4047
+    ],
+    [
+     -8.3741,
+     24.7463
+    ],
+    [
+     -8.2622,
+     25.0879
+    ],
+    [
+     -8.1496,
+     25.4293
+    ],
+    [
+     -8.0364,
+     25.7707
+    ],
+    [
+     -7.9226,
+     26.112
+    ],
+    [
+     -7.808,
+     26.4532
+    ],
+    [
+     -7.6928,
+     26.7944
+    ],
+    [
+     -7.5769,
+     27.1354
+    ],
+    [
+     -7.4603,
+     27.4763
+    ],
+    [
+     -7.3429,
+     27.8171
+    ],
+    [
+     -7.2249,
+     28.1579
+    ],
+    [
+     -7.106,
+     28.4985
+    ],
+    [
+     -6.9864,
+     28.839
+    ],
+    [
+     -6.866,
+     29.1794
+    ],
+    [
+     -6.7448,
+     29.5197
+    ],
+    [
+     -6.6228,
+     29.8599
+    ],
+    [
+     -6.5,
+     30.2
+    ],
+    [
+     -6.8954,
+     30.2481
+    ],
+    [
+     -7.2912,
+     30.2951
+    ],
+    [
+     -7.6874,
+     30.3409
+    ],
+    [
+     -8.0839,
+     30.3855
+    ],
+    [
+     -8.4808,
+     30.4288
+    ],
+    [
+     -8.878,
+     30.471
+    ],
+    [
+     -8.6397,
+     30.7357
+    ],
+    [
+     -8.4,
+     31.0
+    ],
+    [
+     -8.1012,
+     31.2118
+    ],
+    [
+     -7.801,
+     31.423
+    ],
+    [
+     -7.981,
+     31.629
+    ],
+    [
+     -7.7373,
+     31.8587
+    ],
+    [
+     -7.4923,
+     32.0879
+    ],
+    [
+     -7.2461,
+     32.3167
+    ],
+    [
+     -6.9987,
+     32.5449
+    ],
+    [
+     -6.75,
+     32.7727
+    ],
+    [
+     -6.5,
+     33.0
+    ],
+    [
+     -6.2643,
+     33.2232
+    ],
+    [
+     -6.0274,
+     33.4459
+    ],
+    [
+     -5.7893,
+     33.6682
+    ],
+    [
+     -5.55,
+     33.89
+    ],
+    [
+     -5.2767,
+     33.9668
+    ],
+    [
+     -5.003,
+     34.043
+    ],
+    [
+     -4.6691,
+     34.0962
+    ],
+    [
+     -4.3347,
+     34.1486
+    ],
+    [
+     -4.0,
+     34.2
+    ],
+    [
+     -3.5877,
+     34.2984
+    ],
+    [
+     -3.1744,
+     34.3954
+    ],
+    [
+     -2.7602,
+     34.491
+    ],
+    [
+     -2.3451,
+     34.5852
+    ],
+    [
+     -1.929,
+     34.678
+    ],
+    [
+     -1.6234,
+     34.7804
+    ],
+    [
+     -1.317,
+     34.882
+    ],
+    [
+     -0.9558,
+     35.0078
+    ],
+    [
+     -0.5935,
+     35.1325
+    ],
+    [
+     -0.2301,
+     35.2561
+    ],
+    [
+     0.1344,
+     35.3786
+    ],
+    [
+     0.5,
+     35.5
+    ],
+    [
+     0.7976,
+     35.6615
+    ],
+    [
+     1.0964,
+     35.8222
+    ],
+    [
+     1.3964,
+     35.9822
+    ],
+    [
+     1.6976,
+     36.1415
+    ],
+    [
+     2.0,
+     36.3
+    ],
+    [
+     2.3516,
+     36.4597
+    ],
+    [
+     2.7046,
+     36.6184
+    ],
+    [
+     3.059,
+     36.776
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-s",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Southern wing towards Ghana (disputed)",
+   "line": [
+    [
+     -13.1,
+     20.57
+    ],
+    [
+     -12.8637,
+     20.319
+    ],
+    [
+     -12.6282,
+     20.0677
+    ],
+    [
+     -12.3934,
+     19.816
+    ],
+    [
+     -12.1594,
+     19.5641
+    ],
+    [
+     -11.9261,
+     19.3119
+    ],
+    [
+     -11.6935,
+     19.0593
+    ],
+    [
+     -11.4617,
+     18.8065
+    ],
+    [
+     -11.2305,
+     18.5534
+    ],
+    [
+     -11.0,
+     18.3
+    ],
+    [
+     -10.7485,
+     18.0841
+    ],
+    [
+     -10.4976,
+     17.8679
+    ],
+    [
+     -10.2473,
+     17.6514
+    ],
+    [
+     -9.9976,
+     17.4346
+    ],
+    [
+     -9.7485,
+     17.2174
+    ],
+    [
+     -9.5,
+     17.0
+    ],
+    [
+     -9.2435,
+     16.7951
+    ],
+    [
+     -8.9875,
+     16.5899
+    ],
+    [
+     -8.7321,
+     16.3844
+    ],
+    [
+     -8.4772,
+     16.1786
+    ],
+    [
+     -8.2228,
+     15.9724
+    ],
+    [
+     -7.969,
+     15.766
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "origins",
+   "title": "Reformers of the Sanhaja",
+   "time": "c. 1035–1050",
+   "narrative": "The Almoravids grew out of Saharan Sanhaja tribes, above all the Lamtuna, who lived between the Senegal River and the Draa. Their union had broken up, and the trans-Saharan trade passed to others. About 1035 the Lamtuna chief Tarsina tried to rebuild it but ruled under three years. About 1040 Yahya ibn Ibrahim of the Gudala went on pilgrimage, met the Maliki jurist Abu Imran al-Fasi at Kairouan, and returned with a teacher from a ribat in the Sous valley, Abdallah ibn Yasin. The Gudala drove the rigorist preacher out; the Lamtuna chief Yahya ibn Umar took him in.",
+   "positions": {
+    "group": {
+     "at": [
+      -13.1,
+      20.57
+     ]
+    }
+   },
+   "date": {
+    "year": 1035,
+    "end": {
+     "year": 1050,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -5.0,
+     25.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Almoravid dynasty",
+     "wikidata": "Q75613",
+     "role": "the movement that formed",
+     "show": true
+    },
+    {
+     "name": "Yahya ibn Ibrahim",
+     "wikidata": "Q2368541",
+     "role": "Gudala chief who brought the preacher"
+    },
+    {
+     "name": "Abu Imran al-Fasi",
+     "wikidata": "Q3818646",
+     "role": "jurist of Kairouan"
+    },
+    {
+     "name": "Yahya ibn Umar",
+     "wikidata": "Q11955467",
+     "role": "Lamtuna chief who sheltered Ibn Yasin"
+    },
+    {
+     "name": "Lamtuna",
+     "wikidata": "Q1269600",
+     "role": "founding tribe"
+    }
+   ],
+   "features": {
+    "homeland": {
+     "active": true
+    },
+    "awdaghust": {
+     "active": true
+    },
+    "azugui": {
+     "active": true
+    },
+    "kairouan": {
+     "active": true
+    },
+    "waggag": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sijilmasa-awdaghust",
+   "title": "Sijilmasa and Awdaghust",
+   "time": "1054–1055",
+   "narrative": "In the early 1050s Ibn Yasin and the brothers Yahya and Abu Bakr ibn Umar led the Lamtuna out as the al-Murabitin. Their first targets were the two gates of the desert trade, Sijilmasa in the north and Awdaghust in the south. Both fell in 1054 or 1055. At Sijilmasa the Maghrawa leader Mas'ud ibn Wannudin was killed; the chroniclers give a camel-borne army of 30,000, which may be exaggerated. They then took Awdaghust, which they pillaged. Soon after, Sijilmasa rebelled and the Maghrawa killed its Lamtuna garrison; Yahya ibn Umar stayed in the Adrar and died fighting the Gudala.",
+   "positions": {
+    "group": {
+     "state": "hidden"
+    },
+    "army": {
+     "at": [
+      -10.5,
+      17.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       -13.1,
+       20.57
+      ],
+      [
+       -11.5,
+       24.0
+      ],
+      [
+       -8.0,
+       28.5
+      ],
+      [
+       -6.0,
+       30.5
+      ],
+      [
+       -4.232,
+       31.263
+      ],
+      [
+       -6.0,
+       28.5
+      ],
+      [
+       -9.0,
+       24.0
+      ],
+      [
+       -10.2,
+       20.0
+      ],
+      [
+       -10.5,
+       17.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1054,
+    "end": {
+     "year": 1055,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -8.0,
+     24.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Almoravid dynasty",
+     "wikidata": "Q75613",
+     "show": true
+    },
+    {
+     "name": "Abu Bakr ibn Umar",
+     "wikidata": "Q334882",
+     "role": "co-leader of the movement"
+    }
+   ],
+   "features": {
+    "route": {
+     "active": true,
+     "line": [
+      [
+       -13.1,
+       20.57
+      ],
+      [
+       -12.9577,
+       20.8824
+      ],
+      [
+       -12.8148,
+       21.1948
+      ],
+      [
+       -12.6713,
+       21.507
+      ],
+      [
+       -12.5272,
+       21.8191
+      ],
+      [
+       -12.3824,
+       22.131
+      ],
+      [
+       -12.237,
+       22.4429
+      ],
+      [
+       -12.091,
+       22.7546
+      ],
+      [
+       -11.9443,
+       23.0661
+      ],
+      [
+       -11.7969,
+       23.3776
+      ],
+      [
+       -11.6488,
+       23.6888
+      ],
+      [
+       -11.5,
+       24.0
+      ],
+      [
+       -11.2889,
+       24.2836
+      ],
+      [
+       -11.0769,
+       24.567
+      ],
+      [
+       -10.8639,
+       24.85
+      ],
+      [
+       -10.6499,
+       25.1328
+      ],
+      [
+       -10.4349,
+       25.4152
+      ],
+      [
+       -10.219,
+       25.6973
+      ],
+      [
+       -10.002,
+       25.9791
+      ],
+      [
+       -9.7839,
+       26.2606
+      ],
+      [
+       -9.5648,
+       26.5417
+      ],
+      [
+       -9.3446,
+       26.8226
+      ],
+      [
+       -9.1234,
+       27.103
+      ],
+      [
+       -8.901,
+       27.3831
+      ],
+      [
+       -8.6775,
+       27.6629
+      ],
+      [
+       -8.4528,
+       27.9423
+      ],
+      [
+       -8.227,
+       28.2213
+      ],
+      [
+       -8.0,
+       28.5
+      ],
+      [
+       -7.7543,
+       28.7516
+      ],
+      [
+       -7.5073,
+       29.0028
+      ],
+      [
+       -7.2592,
+       29.2535
+      ],
+      [
+       -7.0099,
+       29.5037
+      ],
+      [
+       -6.7593,
+       29.7535
+      ],
+      [
+       -6.5075,
+       30.0028
+      ],
+      [
+       -6.2544,
+       30.2517
+      ],
+      [
+       -6.0,
+       30.5
+      ],
+      [
+       -5.6486,
+       30.6545
+      ],
+      [
+       -5.2962,
+       30.8081
+      ],
+      [
+       -4.9426,
+       30.9607
+      ],
+      [
+       -4.5879,
+       31.1123
+      ],
+      [
+       -4.232,
+       31.263
+      ],
+      [
+       -4.4334,
+       30.9572
+      ],
+      [
+       -4.6335,
+       30.6511
+      ],
+      [
+       -4.8323,
+       30.3446
+      ],
+      [
+       -5.0299,
+       30.0379
+      ],
+      [
+       -5.2263,
+       29.7309
+      ],
+      [
+       -5.4215,
+       29.4236
+      ],
+      [
+       -5.6155,
+       29.116
+      ],
+      [
+       -5.8083,
+       28.8081
+      ],
+      [
+       -6.0,
+       28.5
+      ],
+      [
+       -6.2075,
+       28.202
+      ],
+      [
+       -6.4139,
+       27.9037
+      ],
+      [
+       -6.6191,
+       27.6051
+      ],
+      [
+       -6.8232,
+       27.3062
+      ],
+      [
+       -7.0262,
+       27.007
+      ],
+      [
+       -7.2282,
+       26.7075
+      ],
+      [
+       -7.429,
+       26.4078
+      ],
+      [
+       -7.6289,
+       26.1077
+      ],
+      [
+       -7.8277,
+       25.8074
+      ],
+      [
+       -8.0255,
+       25.5068
+      ],
+      [
+       -8.2223,
+       25.206
+      ],
+      [
+       -8.4181,
+       24.9048
+      ],
+      [
+       -8.613,
+       24.6035
+      ],
+      [
+       -8.807,
+       24.3019
+      ],
+      [
+       -9.0,
+       24.0
+      ],
+      [
+       -9.1027,
+       23.667
+      ],
+      [
+       -9.2048,
+       23.334
+      ],
+      [
+       -9.3065,
+       23.0008
+      ],
+      [
+       -9.4076,
+       22.6677
+      ],
+      [
+       -9.5083,
+       22.3344
+      ],
+      [
+       -9.6085,
+       22.0011
+      ],
+      [
+       -9.7082,
+       21.6677
+      ],
+      [
+       -9.8074,
+       21.3343
+      ],
+      [
+       -9.9062,
+       21.0008
+      ],
+      [
+       -10.0046,
+       20.6673
+      ],
+      [
+       -10.1025,
+       20.3337
+      ],
+      [
+       -10.2,
+       20.0
+      ],
+      [
+       -10.2505,
+       19.65
+      ],
+      [
+       -10.3008,
+       19.3001
+      ],
+      [
+       -10.3509,
+       18.9501
+      ],
+      [
+       -10.4008,
+       18.6001
+      ],
+      [
+       -10.4505,
+       18.25
+      ],
+      [
+       -10.5,
+       17.9
+      ]
+     ]
+    },
+    "sijilmasa": {
+     "active": true,
+     "state": "captured",
+     "by": "alm"
+    },
+    "awdaghust": {
+     "state": "captured",
+     "by": "alm"
+    }
+   }
+  },
+  {
+   "id": "aghmat-barghawata",
+   "title": "The Sous, Aghmat and the Barghawata",
+   "time": "1056–1060",
+   "narrative": "With Abu Bakr in command, the Almoravids retook Sijilmasa and by 1056 held Taroudant and the Sous valley, imposing Maliki law as they went. Abu Bakr named his cousin Yusuf ibn Tashfin to command the Sijilmasa garrison. In 1058 they crossed the High Atlas and took Aghmat, a rich market town, which became their capital. Beyond it lay the Barghawata of the Atlantic plains, who resisted fiercely. Ibn Yasin was killed fighting them at Kurifala in 1058 or 1059; by 1060 Abu Bakr had subdued them and forced them to adopt orthodox Islam, then reached as far as Meknes.",
+   "positions": {
+    "army": {
+     "at": [
+      -7.801,
+      31.423
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       -10.5,
+       17.9
+      ],
+      [
+       -9.0,
+       24.0
+      ],
+      [
+       -6.0,
+       28.5
+      ],
+      [
+       -4.232,
+       31.263
+      ],
+      [
+       -8.878,
+       30.471
+      ],
+      [
+       -8.4,
+       31.0
+      ],
+      [
+       -7.801,
+       31.423
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1056,
+    "end": {
+     "year": 1060,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -6.5,
+     31.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Almoravid dynasty",
+     "wikidata": "Q75613",
+     "show": true
+    },
+    {
+     "name": "Yusuf ibn Tashfin",
+     "wikidata": "Q369981",
+     "role": "garrison commander at Sijilmasa"
+    },
+    {
+     "name": "Barghawata",
+     "wikidata": "Q808139",
+     "role": "Atlantic-plains confederation conquered"
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       -13.1,
+       20.57
+      ],
+      [
+       -12.9577,
+       20.8824
+      ],
+      [
+       -12.8148,
+       21.1948
+      ],
+      [
+       -12.6713,
+       21.507
+      ],
+      [
+       -12.5272,
+       21.8191
+      ],
+      [
+       -12.3824,
+       22.131
+      ],
+      [
+       -12.237,
+       22.4429
+      ],
+      [
+       -12.091,
+       22.7546
+      ],
+      [
+       -11.9443,
+       23.0661
+      ],
+      [
+       -11.7969,
+       23.3776
+      ],
+      [
+       -11.6488,
+       23.6888
+      ],
+      [
+       -11.5,
+       24.0
+      ],
+      [
+       -11.2889,
+       24.2836
+      ],
+      [
+       -11.0769,
+       24.567
+      ],
+      [
+       -10.8639,
+       24.85
+      ],
+      [
+       -10.6499,
+       25.1328
+      ],
+      [
+       -10.4349,
+       25.4152
+      ],
+      [
+       -10.219,
+       25.6973
+      ],
+      [
+       -10.002,
+       25.9791
+      ],
+      [
+       -9.7839,
+       26.2606
+      ],
+      [
+       -9.5648,
+       26.5417
+      ],
+      [
+       -9.3446,
+       26.8226
+      ],
+      [
+       -9.1234,
+       27.103
+      ],
+      [
+       -8.901,
+       27.3831
+      ],
+      [
+       -8.6775,
+       27.6629
+      ],
+      [
+       -8.4528,
+       27.9423
+      ],
+      [
+       -8.227,
+       28.2213
+      ],
+      [
+       -8.0,
+       28.5
+      ],
+      [
+       -7.7543,
+       28.7516
+      ],
+      [
+       -7.5073,
+       29.0028
+      ],
+      [
+       -7.2592,
+       29.2535
+      ],
+      [
+       -7.0099,
+       29.5037
+      ],
+      [
+       -6.7593,
+       29.7535
+      ],
+      [
+       -6.5075,
+       30.0028
+      ],
+      [
+       -6.2544,
+       30.2517
+      ],
+      [
+       -6.0,
+       30.5
+      ],
+      [
+       -5.6486,
+       30.6545
+      ],
+      [
+       -5.2962,
+       30.8081
+      ],
+      [
+       -4.9426,
+       30.9607
+      ],
+      [
+       -4.5879,
+       31.1123
+      ],
+      [
+       -4.232,
+       31.263
+      ],
+      [
+       -4.4334,
+       30.9572
+      ],
+      [
+       -4.6335,
+       30.6511
+      ],
+      [
+       -4.8323,
+       30.3446
+      ],
+      [
+       -5.0299,
+       30.0379
+      ],
+      [
+       -5.2263,
+       29.7309
+      ],
+      [
+       -5.4215,
+       29.4236
+      ],
+      [
+       -5.6155,
+       29.116
+      ],
+      [
+       -5.8083,
+       28.8081
+      ],
+      [
+       -6.0,
+       28.5
+      ],
+      [
+       -6.2075,
+       28.202
+      ],
+      [
+       -6.4139,
+       27.9037
+      ],
+      [
+       -6.6191,
+       27.6051
+      ],
+      [
+       -6.8232,
+       27.3062
+      ],
+      [
+       -7.0262,
+       27.007
+      ],
+      [
+       -7.2282,
+       26.7075
+      ],
+      [
+       -7.429,
+       26.4078
+      ],
+      [
+       -7.6289,
+       26.1077
+      ],
+      [
+       -7.8277,
+       25.8074
+      ],
+      [
+       -8.0255,
+       25.5068
+      ],
+      [
+       -8.2223,
+       25.206
+      ],
+      [
+       -8.4181,
+       24.9048
+      ],
+      [
+       -8.613,
+       24.6035
+      ],
+      [
+       -8.807,
+       24.3019
+      ],
+      [
+       -9.0,
+       24.0
+      ],
+      [
+       -9.1027,
+       23.667
+      ],
+      [
+       -9.2048,
+       23.334
+      ],
+      [
+       -9.3065,
+       23.0008
+      ],
+      [
+       -9.4076,
+       22.6677
+      ],
+      [
+       -9.5083,
+       22.3344
+      ],
+      [
+       -9.6085,
+       22.0011
+      ],
+      [
+       -9.7082,
+       21.6677
+      ],
+      [
+       -9.8074,
+       21.3343
+      ],
+      [
+       -9.9062,
+       21.0008
+      ],
+      [
+       -10.0046,
+       20.6673
+      ],
+      [
+       -10.1025,
+       20.3337
+      ],
+      [
+       -10.2,
+       20.0
+      ],
+      [
+       -10.2505,
+       19.65
+      ],
+      [
+       -10.3008,
+       19.3001
+      ],
+      [
+       -10.3509,
+       18.9501
+      ],
+      [
+       -10.4008,
+       18.6001
+      ],
+      [
+       -10.4505,
+       18.25
+      ],
+      [
+       -10.5,
+       17.9
+      ],
+      [
+       -10.3612,
+       18.2286
+      ],
+      [
+       -10.2219,
+       18.5572
+      ],
+      [
+       -10.082,
+       18.8856
+      ],
+      [
+       -9.9416,
+       19.2139
+      ],
+      [
+       -9.8007,
+       19.5421
+      ],
+      [
+       -9.6591,
+       19.8702
+      ],
+      [
+       -9.517,
+       20.1982
+      ],
+      [
+       -9.3743,
+       20.5261
+      ],
+      [
+       -9.231,
+       20.8539
+      ],
+      [
+       -9.087,
+       21.1815
+      ],
+      [
+       -8.9424,
+       21.509
+      ],
+      [
+       -8.7971,
+       21.8364
+      ],
+      [
+       -8.6512,
+       22.1637
+      ],
+      [
+       -8.5046,
+       22.4908
+      ],
+      [
+       -8.3573,
+       22.8178
+      ],
+      [
+       -8.2093,
+       23.1447
+      ],
+      [
+       -8.0606,
+       23.4714
+      ],
+      [
+       -7.9111,
+       23.798
+      ],
+      [
+       -7.7609,
+       24.1245
+      ],
+      [
+       -7.6099,
+       24.4508
+      ],
+      [
+       -7.4581,
+       24.7769
+      ],
+      [
+       -7.3056,
+       25.1029
+      ],
+      [
+       -7.1522,
+       25.4287
+      ],
+      [
+       -6.9979,
+       25.7544
+      ],
+      [
+       -6.8429,
+       26.0799
+      ],
+      [
+       -6.6869,
+       26.4053
+      ],
+      [
+       -6.5301,
+       26.7304
+      ],
+      [
+       -6.3724,
+       27.0554
+      ],
+      [
+       -6.2138,
+       27.3803
+      ],
+      [
+       -6.0542,
+       27.7049
+      ],
+      [
+       -5.8937,
+       28.0294
+      ],
+      [
+       -5.7322,
+       28.3536
+      ],
+      [
+       -5.5698,
+       28.6777
+      ],
+      [
+       -5.4063,
+       29.0016
+      ],
+      [
+       -5.2418,
+       29.3253
+      ],
+      [
+       -5.0762,
+       29.6488
+      ],
+      [
+       -4.9096,
+       29.972
+      ],
+      [
+       -4.7419,
+       30.2951
+      ],
+      [
+       -4.573,
+       30.618
+      ],
+      [
+       -4.4031,
+       30.9406
+      ],
+      [
+       -4.232,
+       31.263
+      ],
+      [
+       -4.5591,
+       31.1136
+      ],
+      [
+       -4.8851,
+       30.9633
+      ],
+      [
+       -5.2101,
+       30.8123
+      ],
+      [
+       -5.5341,
+       30.6604
+      ],
+      [
+       -5.8571,
+       30.5077
+      ],
+      [
+       -6.1791,
+       30.3543
+      ],
+      [
+       -6.5,
+       30.2
+      ],
+      [
+       -6.8954,
+       30.2481
+      ],
+      [
+       -7.2912,
+       30.2951
+      ],
+      [
+       -7.6874,
+       30.3409
+      ],
+      [
+       -8.0839,
+       30.3855
+      ],
+      [
+       -8.4808,
+       30.4288
+      ],
+      [
+       -8.878,
+       30.471
+      ],
+      [
+       -8.6397,
+       30.7357
+      ],
+      [
+       -8.4,
+       31.0
+      ],
+      [
+       -8.1012,
+       31.2118
+      ],
+      [
+       -7.801,
+       31.423
+      ]
+     ]
+    },
+    "taroudant": {
+     "active": true,
+     "state": "captured",
+     "by": "alm"
+    },
+    "aghmat": {
+     "active": true,
+     "state": "captured",
+     "by": "alm"
+    }
+   }
+  },
+  {
+   "id": "marrakesh-division",
+   "title": "Marrakesh and a divided empire",
+   "time": "c. 1070",
+   "narrative": "Abu Bakr ibn Umar founded Marrakesh as the new capital. The sources date this from 1062 to 1078; Ibn Idhari gives 1070, the year more commonly used by modern historians. Called south to put down a revolt by the Gudala and their allies, Abu Bakr left Yusuf ibn Tashfin as his deputy, and Yusuf also married his divorced wife Zaynab. When Abu Bakr came back north, Yusuf would not give up the command. Abu Bakr accepted this and went south again. The empire thereafter had a northern half under Yusuf and a southern half under Abu Bakr, who stayed its nominal head until 1087.",
+   "positions": {
+    "army": {
+     "at": [
+      -7.981,
+      31.629
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       -7.801,
+       31.423
+      ],
+      [
+       -7.981,
+       31.629
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1070
+   },
+   "camera": {
+    "center": [
+     -7.0,
+     27.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Almoravid dynasty",
+     "wikidata": "Q75613",
+     "show": true
+    },
+    {
+     "name": "Abu Bakr ibn Umar",
+     "wikidata": "Q334882",
+     "role": "founder of Marrakesh, head in the south"
+    },
+    {
+     "name": "Yusuf ibn Tashfin",
+     "wikidata": "Q369981",
+     "role": "ruler in the north"
+    }
+   ],
+   "features": {
+    "marrakesh": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "maghreb-conquests",
+   "title": "Fez, Tlemcen and Algiers",
+   "time": "1070–1082",
+   "narrative": "From Marrakesh Yusuf ibn Tashfin spent years taking forts around Fez and northern Morocco. Fez fell definitively on a date that sources give as 1069, 18 March 1070 (Ronald Messier), or 1074–75. In 1079 a 20,000-strong army sent east defeated the Zenata Banu Ya'la near the Moulaya valley. Yusuf himself returned in 1081, captured Oujda, then took Tlemcen and by 1082 Algiers, the easternmost point the Almoravids held. Clashes with the Hammadids to the east went on until a peace treaty in 1104. In these years the western Maghreb was divided into provinces for the first time.",
+   "positions": {
+    "army": {
+     "at": [
+      3.059,
+      36.776
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       -7.981,
+       31.629
+      ],
+      [
+       -7.981,
+       31.629
+      ],
+      [
+       -6.5,
+       33.0
+      ],
+      [
+       -5.55,
+       33.89
+      ],
+      [
+       -5.003,
+       34.043
+      ],
+      [
+       -4.0,
+       34.2
+      ],
+      [
+       -1.929,
+       34.678
+      ],
+      [
+       -1.317,
+       34.882
+      ],
+      [
+       0.5,
+       35.5
+      ],
+      [
+       2.0,
+       36.3
+      ],
+      [
+       3.059,
+       36.776
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1070,
+    "end": {
+     "year": 1082,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -2.5,
+     34.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Almoravid dynasty",
+     "wikidata": "Q75613",
+     "show": true
+    },
+    {
+     "name": "Yusuf ibn Tashfin",
+     "wikidata": "Q369981",
+     "role": "conqueror of the northern Maghreb"
+    },
+    {
+     "name": "Hammadids",
+     "wikidata": "Q588672",
+     "role": "eastern neighbours, peace in 1104",
+     "show": true
+    }
+   ],
+   "features": {
+    "route": {
+     "line": [
+      [
+       -13.1,
+       20.57
+      ],
+      [
+       -12.9577,
+       20.8824
+      ],
+      [
+       -12.8148,
+       21.1948
+      ],
+      [
+       -12.6713,
+       21.507
+      ],
+      [
+       -12.5272,
+       21.8191
+      ],
+      [
+       -12.3824,
+       22.131
+      ],
+      [
+       -12.237,
+       22.4429
+      ],
+      [
+       -12.091,
+       22.7546
+      ],
+      [
+       -11.9443,
+       23.0661
+      ],
+      [
+       -11.7969,
+       23.3776
+      ],
+      [
+       -11.6488,
+       23.6888
+      ],
+      [
+       -11.5,
+       24.0
+      ],
+      [
+       -11.2889,
+       24.2836
+      ],
+      [
+       -11.0769,
+       24.567
+      ],
+      [
+       -10.8639,
+       24.85
+      ],
+      [
+       -10.6499,
+       25.1328
+      ],
+      [
+       -10.4349,
+       25.4152
+      ],
+      [
+       -10.219,
+       25.6973
+      ],
+      [
+       -10.002,
+       25.9791
+      ],
+      [
+       -9.7839,
+       26.2606
+      ],
+      [
+       -9.5648,
+       26.5417
+      ],
+      [
+       -9.3446,
+       26.8226
+      ],
+      [
+       -9.1234,
+       27.103
+      ],
+      [
+       -8.901,
+       27.3831
+      ],
+      [
+       -8.6775,
+       27.6629
+      ],
+      [
+       -8.4528,
+       27.9423
+      ],
+      [
+       -8.227,
+       28.2213
+      ],
+      [
+       -8.0,
+       28.5
+      ],
+      [
+       -7.7543,
+       28.7516
+      ],
+      [
+       -7.5073,
+       29.0028
+      ],
+      [
+       -7.2592,
+       29.2535
+      ],
+      [
+       -7.0099,
+       29.5037
+      ],
+      [
+       -6.7593,
+       29.7535
+      ],
+      [
+       -6.5075,
+       30.0028
+      ],
+      [
+       -6.2544,
+       30.2517
+      ],
+      [
+       -6.0,
+       30.5
+      ],
+      [
+       -5.6486,
+       30.6545
+      ],
+      [
+       -5.2962,
+       30.8081
+      ],
+      [
+       -4.9426,
+       30.9607
+      ],
+      [
+       -4.5879,
+       31.1123
+      ],
+      [
+       -4.232,
+       31.263
+      ],
+      [
+       -4.4334,
+       30.9572
+      ],
+      [
+       -4.6335,
+       30.6511
+      ],
+      [
+       -4.8323,
+       30.3446
+      ],
+      [
+       -5.0299,
+       30.0379
+      ],
+      [
+       -5.2263,
+       29.7309
+      ],
+      [
+       -5.4215,
+       29.4236
+      ],
+      [
+       -5.6155,
+       29.116
+      ],
+      [
+       -5.8083,
+       28.8081
+      ],
+      [
+       -6.0,
+       28.5
+      ],
+      [
+       -6.2075,
+       28.202
+      ],
+      [
+       -6.4139,
+       27.9037
+      ],
+      [
+       -6.6191,
+       27.6051
+      ],
+      [
+       -6.8232,
+       27.3062
+      ],
+      [
+       -7.0262,
+       27.007
+      ],
+      [
+       -7.2282,
+       26.7075
+      ],
+      [
+       -7.429,
+       26.4078
+      ],
+      [
+       -7.6289,
+       26.1077
+      ],
+      [
+       -7.8277,
+       25.8074
+      ],
+      [
+       -8.0255,
+       25.5068
+      ],
+      [
+       -8.2223,
+       25.206
+      ],
+      [
+       -8.4181,
+       24.9048
+      ],
+      [
+       -8.613,
+       24.6035
+      ],
+      [
+       -8.807,
+       24.3019
+      ],
+      [
+       -9.0,
+       24.0
+      ],
+      [
+       -9.1027,
+       23.667
+      ],
+      [
+       -9.2048,
+       23.334
+      ],
+      [
+       -9.3065,
+       23.0008
+      ],
+      [
+       -9.4076,
+       22.6677
+      ],
+      [
+       -9.5083,
+       22.3344
+      ],
+      [
+       -9.6085,
+       22.0011
+      ],
+      [
+       -9.7082,
+       21.6677
+      ],
+      [
+       -9.8074,
+       21.3343
+      ],
+      [
+       -9.9062,
+       21.0008
+      ],
+      [
+       -10.0046,
+       20.6673
+      ],
+      [
+       -10.1025,
+       20.3337
+      ],
+      [
+       -10.2,
+       20.0
+      ],
+      [
+       -10.2505,
+       19.65
+      ],
+      [
+       -10.3008,
+       19.3001
+      ],
+      [
+       -10.3509,
+       18.9501
+      ],
+      [
+       -10.4008,
+       18.6001
+      ],
+      [
+       -10.4505,
+       18.25
+      ],
+      [
+       -10.5,
+       17.9
+      ],
+      [
+       -10.3612,
+       18.2286
+      ],
+      [
+       -10.2219,
+       18.5572
+      ],
+      [
+       -10.082,
+       18.8856
+      ],
+      [
+       -9.9416,
+       19.2139
+      ],
+      [
+       -9.8007,
+       19.5421
+      ],
+      [
+       -9.6591,
+       19.8702
+      ],
+      [
+       -9.517,
+       20.1982
+      ],
+      [
+       -9.3743,
+       20.5261
+      ],
+      [
+       -9.231,
+       20.8539
+      ],
+      [
+       -9.087,
+       21.1815
+      ],
+      [
+       -8.9424,
+       21.509
+      ],
+      [
+       -8.7971,
+       21.8364
+      ],
+      [
+       -8.6512,
+       22.1637
+      ],
+      [
+       -8.5046,
+       22.4908
+      ],
+      [
+       -8.3573,
+       22.8178
+      ],
+      [
+       -8.2093,
+       23.1447
+      ],
+      [
+       -8.0606,
+       23.4714
+      ],
+      [
+       -7.9111,
+       23.798
+      ],
+      [
+       -7.7609,
+       24.1245
+      ],
+      [
+       -7.6099,
+       24.4508
+      ],
+      [
+       -7.4581,
+       24.7769
+      ],
+      [
+       -7.3056,
+       25.1029
+      ],
+      [
+       -7.1522,
+       25.4287
+      ],
+      [
+       -6.9979,
+       25.7544
+      ],
+      [
+       -6.8429,
+       26.0799
+      ],
+      [
+       -6.6869,
+       26.4053
+      ],
+      [
+       -6.5301,
+       26.7304
+      ],
+      [
+       -6.3724,
+       27.0554
+      ],
+      [
+       -6.2138,
+       27.3803
+      ],
+      [
+       -6.0542,
+       27.7049
+      ],
+      [
+       -5.8937,
+       28.0294
+      ],
+      [
+       -5.7322,
+       28.3536
+      ],
+      [
+       -5.5698,
+       28.6777
+      ],
+      [
+       -5.4063,
+       29.0016
+      ],
+      [
+       -5.2418,
+       29.3253
+      ],
+      [
+       -5.0762,
+       29.6488
+      ],
+      [
+       -4.9096,
+       29.972
+      ],
+      [
+       -4.7419,
+       30.2951
+      ],
+      [
+       -4.573,
+       30.618
+      ],
+      [
+       -4.4031,
+       30.9406
+      ],
+      [
+       -4.232,
+       31.263
+      ],
+      [
+       -4.5591,
+       31.1136
+      ],
+      [
+       -4.8851,
+       30.9633
+      ],
+      [
+       -5.2101,
+       30.8123
+      ],
+      [
+       -5.5341,
+       30.6604
+      ],
+      [
+       -5.8571,
+       30.5077
+      ],
+      [
+       -6.1791,
+       30.3543
+      ],
+      [
+       -6.5,
+       30.2
+      ],
+      [
+       -6.8954,
+       30.2481
+      ],
+      [
+       -7.2912,
+       30.2951
+      ],
+      [
+       -7.6874,
+       30.3409
+      ],
+      [
+       -8.0839,
+       30.3855
+      ],
+      [
+       -8.4808,
+       30.4288
+      ],
+      [
+       -8.878,
+       30.471
+      ],
+      [
+       -8.6397,
+       30.7357
+      ],
+      [
+       -8.4,
+       31.0
+      ],
+      [
+       -8.1012,
+       31.2118
+      ],
+      [
+       -7.801,
+       31.423
+      ],
+      [
+       -7.981,
+       31.629
+      ],
+      [
+       -7.7373,
+       31.8587
+      ],
+      [
+       -7.4923,
+       32.0879
+      ],
+      [
+       -7.2461,
+       32.3167
+      ],
+      [
+       -6.9987,
+       32.5449
+      ],
+      [
+       -6.75,
+       32.7727
+      ],
+      [
+       -6.5,
+       33.0
+      ],
+      [
+       -6.2643,
+       33.2232
+      ],
+      [
+       -6.0274,
+       33.4459
+      ],
+      [
+       -5.7893,
+       33.6682
+      ],
+      [
+       -5.55,
+       33.89
+      ],
+      [
+       -5.2767,
+       33.9668
+      ],
+      [
+       -5.003,
+       34.043
+      ],
+      [
+       -4.6691,
+       34.0962
+      ],
+      [
+       -4.3347,
+       34.1486
+      ],
+      [
+       -4.0,
+       34.2
+      ],
+      [
+       -3.5877,
+       34.2984
+      ],
+      [
+       -3.1744,
+       34.3954
+      ],
+      [
+       -2.7602,
+       34.491
+      ],
+      [
+       -2.3451,
+       34.5852
+      ],
+      [
+       -1.929,
+       34.678
+      ],
+      [
+       -1.6234,
+       34.7804
+      ],
+      [
+       -1.317,
+       34.882
+      ],
+      [
+       -0.9558,
+       35.0078
+      ],
+      [
+       -0.5935,
+       35.1325
+      ],
+      [
+       -0.2301,
+       35.2561
+      ],
+      [
+       0.1344,
+       35.3786
+      ],
+      [
+       0.5,
+       35.5
+      ],
+      [
+       0.7976,
+       35.6615
+      ],
+      [
+       1.0964,
+       35.8222
+      ],
+      [
+       1.3964,
+       35.9822
+      ],
+      [
+       1.6976,
+       36.1415
+      ],
+      [
+       2.0,
+       36.3
+      ],
+      [
+       2.3516,
+       36.4597
+      ],
+      [
+       2.7046,
+       36.6184
+      ],
+      [
+       3.059,
+       36.776
+      ]
+     ]
+    },
+    "fez": {
+     "active": true,
+     "state": "captured",
+     "by": "alm"
+    },
+    "tlemcen": {
+     "active": true,
+     "state": "captured",
+     "by": "alm"
+    },
+    "algiers": {
+     "active": true,
+     "state": "captured",
+     "by": "alm"
+    },
+    "ext-maghreb": {
+     "active": true,
+     "area": [
+      [
+       -8.811,
+       30.2078
+      ],
+      [
+       -9.0429,
+       30.2419
+      ],
+      [
+       -9.1615,
+       30.357
+      ],
+      [
+       -9.1877,
+       30.5094
+      ],
+      [
+       -9.1126,
+       30.6494
+      ],
+      [
+       -5.1932,
+       34.2621
+      ],
+      [
+       2.9426,
+       37.0286
+      ],
+      [
+       3.2046,
+       37.0191
+      ],
+      [
+       3.3505,
+       36.9115
+      ],
+      [
+       3.3947,
+       36.7568
+      ],
+      [
+       3.2757,
+       36.5705
+      ],
+      [
+       -4.0608,
+       31.0365
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ghana-south",
+   "title": "The southern wing and Ghana",
+   "time": "c. 1076–1087",
+   "narrative": "In the south Abu Bakr ibn Umar reportedly made Azuggi his base. Arab tradition has the Almoravids conquering the Ghana Empire about 1076–77. This is strongly contested. David Conrad, Humphrey Fisher and Pekka Masonen call the conquest folklore from misread Arabic sources, and Timothy Insoll finds no sign of conquest in the archaeology. Dierke Lange sees gradual religious and political influence, and Sheryl Burkhalter stresses a high degree of political control over the gold trade. Ibn Shihab al-Zuhri says the Almoravids ended Ibadi Islam at Tadmekka in 1084. Abu Bakr died in Tagant in November 1087 of a battle wound.",
+   "positions": {
+    "army": {
+     "state": "hidden"
+    },
+    "south": {
+     "at": [
+      -7.969,
+      15.766
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "south",
+     "type": "march",
+     "path": [
+      [
+       -13.1,
+       20.57
+      ],
+      [
+       -11.0,
+       18.3
+      ],
+      [
+       -9.5,
+       17.0
+      ],
+      [
+       -7.969,
+       15.766
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1076,
+    "end": {
+     "year": 1087,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -9.0,
+     18.0
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Almoravid dynasty",
+     "wikidata": "Q75613",
+     "show": true
+    },
+    {
+     "name": "Abu Bakr ibn Umar",
+     "wikidata": "Q334882",
+     "role": "head of the southern wing"
+    },
+    {
+     "name": "Ghana Empire",
+     "wikidata": "Q206789",
+     "role": "its fate is debated",
+     "show": true
+    }
+   ],
+   "features": {
+    "kumbi": {
+     "active": true
+    },
+    "route-s": {
+     "active": true,
+     "line": [
+      [
+       -13.1,
+       20.57
+      ],
+      [
+       -12.8637,
+       20.319
+      ],
+      [
+       -12.6282,
+       20.0677
+      ],
+      [
+       -12.3934,
+       19.816
+      ],
+      [
+       -12.1594,
+       19.5641
+      ],
+      [
+       -11.9261,
+       19.3119
+      ],
+      [
+       -11.6935,
+       19.0593
+      ],
+      [
+       -11.4617,
+       18.8065
+      ],
+      [
+       -11.2305,
+       18.5534
+      ],
+      [
+       -11.0,
+       18.3
+      ],
+      [
+       -10.7485,
+       18.0841
+      ],
+      [
+       -10.4976,
+       17.8679
+      ],
+      [
+       -10.2473,
+       17.6514
+      ],
+      [
+       -9.9976,
+       17.4346
+      ],
+      [
+       -9.7485,
+       17.2174
+      ],
+      [
+       -9.5,
+       17.0
+      ],
+      [
+       -9.2435,
+       16.7951
+      ],
+      [
+       -8.9875,
+       16.5899
+      ],
+      [
+       -8.7321,
+       16.3844
+      ],
+      [
+       -8.4772,
+       16.1786
+      ],
+      [
+       -8.2228,
+       15.9724
+      ],
+      [
+       -7.969,
+       15.766
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ceuta",
+   "title": "Ceuta: the gate to Spain",
+   "time": "1083–1084",
+   "narrative": "Before crossing to Iberia, Yusuf ibn Tashfin wanted Ceuta, the last big city on the African shore of the strait still holding out. Its Zenata governor was Diya al-Dawla Yahya. In return for promising his help, Yusuf demanded that al-Mu'tamid of Seville assist the siege. Al-Mu'tamid sent a fleet to blockade the city by sea while Yusuf's son Tamim led the siege on land. The city surrendered in June or July 1083, or in August 1084, as the sources differ. Yusuf now had a base opposite Algeciras.",
+   "positions": {
+    "south": {
+     "state": "hidden"
+    },
+    "army": {
+     "at": [
+      -5.3,
+      35.887
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       3.059,
+       36.776
+      ],
+      [
+       2.0,
+       36.3
+      ],
+      [
+       0.5,
+       35.5
+      ],
+      [
+       -1.317,
+       34.882
+      ],
+      [
+       -3.0,
+       34.8
+      ],
+      [
+       -5.003,
+       34.043
+      ],
+      [
+       -5.4,
+       35.2
+      ],
+      [
+       -5.3,
+       35.887
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1083,
+    "end": {
+     "year": 1084,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -5.3,
+     36.0
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Almoravid dynasty",
+     "wikidata": "Q75613",
+     "show": true
+    },
+    {
+     "name": "Ceuta",
+     "wikidata": "Q5823",
+     "role": "surrendered"
+    },
+    {
+     "name": "Taifa of Seville",
+     "wikidata": "Q276951",
+     "role": "sent a blockading fleet"
+    }
+   ],
+   "features": {
+    "ceuta": {
+     "active": true,
+     "state": "captured",
+     "by": "alm"
+    }
+   }
+  },
+  {
+   "id": "zallaqa",
+   "title": "Zallaqa, 23 October 1086",
+   "time": "July–October 1086",
+   "narrative": "Alfonso VI of Castile and León had taken Toledo in May 1085 and was besieging Zaragoza. The Taifa kings of Seville, Badajoz and Granada called in Yusuf ibn Tashfin, who demanded Algeciras as his base. An advance party of 500 held it from July 1086 and the rest of his army, about 12,000, followed. Joined by the Taifa forces at Seville, he met Alfonso VI north of Badajoz at Zallaqa, called Sagrajas by the Christians, on 23 October. Alfonso was beaten and retreated north in disorder. Yusuf did not pursue and went back to Africa.",
+   "positions": {
+    "army": {
+     "at": [
+      -6.901,
+      38.923
+     ]
+    },
+    "castile": {
+     "at": [
+      -6.901,
+      38.923
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       -5.454,
+       36.128
+      ],
+      [
+       -5.7,
+       36.7
+      ],
+      [
+       -5.995,
+       37.389
+      ],
+      [
+       -6.3,
+       38.1
+      ],
+      [
+       -6.901,
+       38.923
+      ]
+     ]
+    },
+    {
+     "unit": "castile",
+     "type": "march",
+     "path": [
+      [
+       -0.881,
+       41.652
+      ],
+      [
+       -2.5,
+       41.0
+      ],
+      [
+       -4.024,
+       39.856
+      ],
+      [
+       -5.5,
+       39.3
+      ],
+      [
+       -6.901,
+       38.923
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1086,
+    "month": 7,
+    "end": {
+     "year": 1086,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -6.0,
+     37.6
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Almoravid dynasty",
+     "wikidata": "Q75613",
+     "show": true
+    },
+    {
+     "name": "Battle of Sagrajas",
+     "wikidata": "Q392538",
+     "role": "the battle"
+    },
+    {
+     "name": "Yusuf ibn Tashfin",
+     "wikidata": "Q369981",
+     "role": "commander"
+    },
+    {
+     "name": "Alfonso VI of León and Castile",
+     "wikidata": "Q235080",
+     "role": "defeated king"
+    },
+    {
+     "name": "Kingdom of León",
+     "wikidata": "Q175276",
+     "role": "Christian kingdom",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Castile",
+     "wikidata": "Q179293",
+     "role": "Christian kingdom",
+     "show": true
+    }
+   ],
+   "features": {
+    "algeciras": {
+     "active": true,
+     "state": "captured",
+     "by": "alm"
+    },
+    "sagrajas": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "andalus-taken",
+   "title": "The Taifas absorbed",
+   "time": "1088–1092",
+   "narrative": "After Zallaqa Alfonso VI forced the Taifa kings to pay him tribute again. In 1088 Yusuf ibn Tashfin landed again and besieged the fortress of Aledo, but rivalries among the Taifa kings undermined the siege; with Alfonso VI bringing an army to relieve the garrison, he lifted it in November and went home. In 1090 he came back to take direct control. Granada surrendered in September 1090 and its ruler was exiled to Aghmat. Yusuf left his nephew Sir ibn Abu Bakr in charge. In 1091 the Almoravids took Cordoba, beat a Castilian force under Alvar Fanez, and received Seville's surrender in September; al-Mu'tamid was sent to Aghmat. Almeria fell in late 1091 and Murcia fell soon after.",
+   "positions": {
+    "army": {
+     "at": [
+      -1.131,
+      37.992
+     ]
+    },
+    "castile": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       -5.454,
+       36.128
+      ],
+      [
+       -4.5,
+       36.8
+      ],
+      [
+       -3.6,
+       37.174
+      ],
+      [
+       -4.0,
+       37.6
+      ],
+      [
+       -4.776,
+       37.885
+      ],
+      [
+       -5.4,
+       37.6
+      ],
+      [
+       -5.995,
+       37.389
+      ],
+      [
+       -3.5,
+       37.0
+      ],
+      [
+       -2.464,
+       36.842
+      ],
+      [
+       -2.0,
+       37.5
+      ],
+      [
+       -1.131,
+       37.992
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1088,
+    "month": 5,
+    "end": {
+     "year": 1092,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     -4.0,
+     37.5
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Almoravid dynasty",
+     "wikidata": "Q75613",
+     "show": true
+    },
+    {
+     "name": "al-Andalus",
+     "wikidata": "Q123559",
+     "role": "the Taifa kingdoms taken"
+    },
+    {
+     "name": "Taifa of Seville",
+     "wikidata": "Q276951",
+     "role": "surrendered 1091"
+    }
+   ],
+   "features": {
+    "granada": {
+     "active": true,
+     "state": "captured",
+     "by": "alm"
+    },
+    "cordoba": {
+     "active": true,
+     "state": "captured",
+     "by": "alm"
+    },
+    "seville": {
+     "active": true,
+     "state": "captured",
+     "by": "alm"
+    },
+    "almeria": {
+     "active": true,
+     "state": "captured",
+     "by": "alm"
+    },
+    "murcia": {
+     "active": true,
+     "state": "captured",
+     "by": "alm"
+    },
+    "ext-andalus": {
+     "active": true,
+     "area": [
+      [
+       -0.8408,
+       37.8492
+      ],
+      [
+       -2.3281,
+       36.5952
+      ],
+      [
+       -2.5342,
+       36.5782
+      ],
+      [
+       -6.0533,
+       37.1233
+      ],
+      [
+       -6.2683,
+       37.2293
+      ],
+      [
+       -6.3317,
+       37.4243
+      ],
+      [
+       -6.2538,
+       37.5639
+      ],
+      [
+       -6.1527,
+       37.628
+      ],
+      [
+       -4.865,
+       38.1455
+      ],
+      [
+       -1.1371,
+       38.2617
+      ],
+      [
+       -0.9465,
+       38.2194
+      ],
+      [
+       -0.7969,
+       38.0514
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "valencia",
+   "title": "Valencia and El Cid",
+   "time": "1092–1102",
+   "narrative": "In October 1092 the qadi Ibn Jahhaf rose in Valencia against al-Qadir, who was backed by the Castilian garrison of Rodrigo Diaz, El Cid. Almoravid help came from Murcia, but El Cid besieged the city. An Almoravid relief army approached in September 1093 and retreated without a fight. El Cid re-entered Valencia on 15 June 1094; when an Almoravid army besieged it from October, he broke the siege with a two-sided attack on its camp: the first major Almoravid defeat in Iberia. In 1097 Yusuf's army routed Alfonso VI at Consuegra. El Cid died on 10 July 1099, and his wife Jimena was evacuated in April–May 1102 as the Almoravids occupied the city.",
+   "positions": {
+    "army": {
+     "at": [
+      -0.376,
+      39.47
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       -1.131,
+       37.992
+      ],
+      [
+       -1.0,
+       38.6
+      ],
+      [
+       -0.6,
+       39.0
+      ],
+      [
+       -0.376,
+       39.47
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1092,
+    "month": 10,
+    "end": {
+     "year": 1102,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -1.5,
+     38.8
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Almoravid dynasty",
+     "wikidata": "Q75613",
+     "show": true
+    },
+    {
+     "name": "El Cid",
+     "wikidata": "Q43958",
+     "role": "ruler of Valencia 1094–1099"
+    },
+    {
+     "name": "Battle of Consuegra",
+     "wikidata": "Q2888347",
+     "role": "1097 Almoravid victory"
+    },
+    {
+     "name": "Valencia",
+     "wikidata": "Q8818",
+     "role": "taken 1102"
+    }
+   ],
+   "features": {
+    "valencia": {
+     "active": true,
+     "state": "captured",
+     "by": "alm"
+    }
+   }
+  },
+  {
+   "id": "ali-ibn-yusuf",
+   "title": "Ali ibn Yusuf's first decade",
+   "time": "1106–1115",
+   "narrative": "Ali ibn Yusuf succeeded in 1106 and was born in Ceuta, unlike his Saharan forebears. In May 1108 his brother Tamim took Ucles and beat a Castilian relief force; Alfonso VI's heir Sancho was killed. In 1109 Ali ibn Yusuf led a campaign against Toledo in person, but the city resisted and he withdrew without taking it. In 1110 Zaragoza, the last independent Taifa, fell to Muhammad ibn al-Hajj. In 1111 Sir ibn Abu Bakr occupied Lisbon and Santarem and held the Tagus. Muhammad ibn al-Hajj's raid into Catalonia in 1114 ended in an ambush where he and Ibn Aisha died. In 1115 the Almoravids took the Balearic Islands.",
+   "positions": {
+    "army": {
+     "at": [
+      -0.881,
+      41.652
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       -0.376,
+       39.47
+      ],
+      [
+       -1.8,
+       39.7
+      ],
+      [
+       -2.862,
+       39.98
+      ],
+      [
+       -2.0,
+       40.7
+      ],
+      [
+       -0.881,
+       41.652
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1106,
+    "end": {
+     "year": 1115,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -3.0,
+     39.5
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Almoravid dynasty",
+     "wikidata": "Q75613",
+     "show": true
+    },
+    {
+     "name": "Ali ibn Yusuf",
+     "wikidata": "Q552458",
+     "role": "amir 1106–1143"
+    },
+    {
+     "name": "Battle of Uclés",
+     "wikidata": "Q2459925",
+     "role": "1108 victory"
+    }
+   ],
+   "features": {
+    "zaragoza": {
+     "active": true,
+     "state": "captured",
+     "by": "alm"
+    },
+    "lisbon": {
+     "active": true,
+     "state": "captured",
+     "by": "alm"
+    },
+    "ucles": {
+     "active": true
+    },
+    "ext-andalus": {
+     "area": [
+      [
+       [
+        -2.3948,
+        36.578
+       ],
+       [
+        -2.5342,
+        36.5782
+       ],
+       [
+        -6.1085,
+        37.1348
+       ],
+       [
+        -9.2972,
+        38.4824
+       ],
+       [
+        -9.4393,
+        38.5888
+       ],
+       [
+        -9.4738,
+        38.7899
+       ],
+       [
+        -9.3718,
+        38.9216
+       ],
+       [
+        -9.1934,
+        38.9883
+       ],
+       [
+        -0.7816,
+        39.7063
+       ],
+       [
+        -1.2362,
+        41.604
+       ],
+       [
+        -1.178,
+        41.8058
+       ],
+       [
+        -0.9448,
+        41.9176
+       ],
+       [
+        -0.7358,
+        41.8991
+       ],
+       [
+        -0.5443,
+        41.7499
+       ],
+       [
+        -0.0314,
+        39.5154
+       ],
+       [
+        -0.0416,
+        39.4808
+       ],
+       [
+        -0.0325,
+        39.4208
+       ],
+       [
+        -0.8421,
+        37.8477
+       ],
+       [
+        -2.2149,
+        36.6605
+       ]
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "reverses",
+   "title": "Zaragoza lost, Fraga won",
+   "time": "1118–1139",
+   "narrative": "From 1117 the tide turned. Alfonso I of Aragon took Zaragoza on 18 December 1118, and an Almoravid relief force was beaten at Cutanda in 1120. A rising in Cordoba in 1121 brought Ali ibn Yusuf over for the last time. In 1125 Alfonso rode down the east coast to Granada. Marrakesh was walled in 1126. Tashfin ibn Ali was sent to Iberia in 1129; in 1134 Yahya ibn Ali ibn Ghaniya beat the Aragonese at Fraga, where Alfonso was wounded and soon died. Afonso Henriques of Portugal beat the Almoravids at Ourique in 1139. Taxation and military overstretch eroded support.",
+   "positions": {
+    "army": {
+     "at": [
+      -1.184,
+      40.935
+     ]
+    },
+    "castile": {
+     "at": [
+      -0.881,
+      41.652
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "march",
+     "path": [
+      [
+       -1.22,
+       40.45
+      ],
+      [
+       -1.184,
+       40.935
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1118,
+    "end": {
+     "year": 1139,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -3.5,
+     39.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Almoravid dynasty",
+     "wikidata": "Q75613",
+     "show": true
+    },
+    {
+     "name": "Battle of Cutanda",
+     "wikidata": "Q2630913",
+     "role": "1120 defeat"
+    },
+    {
+     "name": "Battle of Fraga",
+     "wikidata": "Q1369629",
+     "role": "1134 victory"
+    },
+    {
+     "name": "Battle of Ourique",
+     "wikidata": "Q1328537",
+     "role": "1139 defeat"
+    },
+    {
+     "name": "Kingdom of Aragon",
+     "wikidata": "Q199442",
+     "role": "took Zaragoza 1118",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Portugal",
+     "wikidata": "Q45670",
+     "role": "Afonso I won his crown",
+     "show": true
+    }
+   ],
+   "features": {
+    "zaragoza": {
+     "state": "captured",
+     "by": "chr"
+    },
+    "cutanda": {
+     "active": true
+    },
+    "fraga": {
+     "active": true
+    },
+    "ourique": {
+     "active": true
+    },
+    "ext-andalus": {
+     "area": [
+      [
+       -2.2149,
+       36.6605
+      ],
+      [
+       -2.3948,
+       36.578
+      ],
+      [
+       -2.5342,
+       36.5782
+      ],
+      [
+       -6.1085,
+       37.1348
+      ],
+      [
+       -9.2972,
+       38.4824
+      ],
+      [
+       -9.4666,
+       38.6362
+      ],
+      [
+       -9.4738,
+       38.7899
+      ],
+      [
+       -9.3718,
+       38.9216
+      ],
+      [
+       -9.1934,
+       38.9883
+      ],
+      [
+       -0.3975,
+       39.7391
+      ],
+      [
+       -0.1947,
+       39.7007
+      ],
+      [
+       -0.0568,
+       39.5803
+      ],
+      [
+       -0.0326,
+       39.4208
+      ],
+      [
+       -0.8421,
+       37.8477
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "almohads",
+   "title": "The Almohad challenge",
+   "time": "1120s–1145",
+   "narrative": "The greatest threat came from the Maghreb. Ibn Tumart founded the Almohad movement in the 1120s, and after his death about 1130 Abd al-Mu'min led it from Tinmal in the High Atlas, south of Marrakesh. Little by little it rolled back Almoravid territory. The struggle drained men and money; in 1138 Tashfin ibn Ali was recalled from Iberia, which weakened the Andalusi front. Ali ibn Yusuf died in 1143. Tashfin ibn Ali lost ground quickly and in 1145 was killed in a fall from a precipice while fleeing a defeat near Oran. In 1144 the Muridun under Ibn Qasi rose in south-west Iberia.",
+   "positions": {
+    "army": {
+     "at": [
+      -0.633,
+      35.697
+     ]
+    },
+    "ado": {
+     "at": [
+      -8.228,
+      30.985
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "army",
+     "type": "retreat",
+     "path": [
+      [
+       -7.981,
+       31.629
+      ],
+      [
+       -6.5,
+       33.0
+      ],
+      [
+       -5.003,
+       34.043
+      ],
+      [
+       -3.0,
+       34.5
+      ],
+      [
+       -1.317,
+       34.882
+      ],
+      [
+       -0.633,
+       35.697
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1120,
+    "end": {
+     "year": 1145,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -4.0,
+     33.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Almoravid dynasty",
+     "wikidata": "Q75613",
+     "show": true
+    },
+    {
+     "name": "Ibn Tumart",
+     "wikidata": "Q455925",
+     "role": "founder of the Almohads"
+    },
+    {
+     "name": "Abd al-Mu'min",
+     "wikidata": "Q307312",
+     "role": "Almohad leader"
+    },
+    {
+     "name": "Almohad Caliphate",
+     "wikidata": "Q199688",
+     "role": "rising power",
+     "show": true
+    },
+    {
+     "name": "Tashfin ibn Ali",
+     "wikidata": "Q180992",
+     "role": "amir 1143–1145"
+    }
+   ],
+   "features": {
+    "tinmal": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "fall",
+   "title": "Marrakesh falls",
+   "time": "1147–1155",
+   "narrative": "Tashfin ibn Ali's successors Ibrahim ibn Tashfin and Ishaq ibn Ali reigned briefly. The Almohad conquest of Marrakesh in 1147 ended the dynasty, though fragments kept fighting. Yahya al-Sahrawiyya resisted Almohad rule in the Maghreb for eight years and surrendered in 1155. In that year the remaining Almoravids withdrew to the Balearic Islands and later Ifriqiya under the Banu Ghaniya, who later helped undermine the Almohads in the east. Lisbon fell to the Portuguese in 1147. In the south, Sheryl Burkhalter suggests, the Saharan Almoravids survived the defeat in the Maghreb and ruled the Sahara until the end of the 12th century; some local oral histories describe a southern dynasty lasting 200 years after Abu Bakr's death.",
+   "positions": {
+    "ado": {
+     "at": [
+      -7.981,
+      31.629
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ado",
+     "type": "march",
+     "path": [
+      [
+       -8.228,
+       30.985
+      ],
+      [
+       -7.981,
+       31.629
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1147,
+    "end": {
+     "year": 1147,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -5.0,
+     32.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Almoravid dynasty",
+     "wikidata": "Q75613",
+     "show": true
+    },
+    {
+     "name": "Almohad Caliphate",
+     "wikidata": "Q199688",
+     "role": "took Marrakesh 1147",
+     "show": true
+    },
+    {
+     "name": "Ishaq ibn Ali",
+     "wikidata": "Q971532",
+     "role": "last Almoravid amir"
+    },
+    {
+     "name": "Banu Ghaniya",
+     "wikidata": "Q2895891",
+     "role": "kept up resistance"
+    }
+   ],
+   "features": {
+    "marrakesh": {
+     "state": "captured",
+     "by": "ado"
+    },
+    "lisbon": {
+     "state": "captured",
+     "by": "chr"
+    },
+    "ext-maghreb": {
+     "active": false
+    },
+    "ext-andalus": {
+     "area": [
+      [
+       -2.2149,
+       36.6604
+      ],
+      [
+       -2.3949,
+       36.578
+      ],
+      [
+       -2.5342,
+       36.5782
+      ],
+      [
+       -6.1703,
+       37.1581
+      ],
+      [
+       -6.2973,
+       37.2664
+      ],
+      [
+       -7.2767,
+       38.7529
+      ],
+      [
+       -7.3153,
+       38.9016
+      ],
+      [
+       -7.2796,
+       38.9996
+      ],
+      [
+       -7.1995,
+       39.0803
+      ],
+      [
+       -7.0224,
+       39.1446
+      ],
+      [
+       -0.4037,
+       39.7389
+      ],
+      [
+       -0.1984,
+       39.7025
+      ],
+      [
+       -0.0578,
+       39.582
+      ],
+      [
+       -0.0324,
+       39.4213
+      ],
+      [
+       -0.8421,
+       37.8477
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

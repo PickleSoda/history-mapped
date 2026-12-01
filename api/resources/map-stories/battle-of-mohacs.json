@@ -1,0 +1,1176 @@
+{
+ "schema": 3,
+ "slug": "battle-of-mohacs",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Mohács",
+  "wikidata": "Q178510"
+ },
+ "title": "Battle of Mohács",
+ "date_label": "29 August 1526",
+ "year": 1526,
+ "intro": "On the afternoon of 29 August 1526, on a waterlogged plain near the village of Mohács on the Danube, the Ottoman army of Sultan Suleiman destroyed the royal army of Hungary. The Hungarians, roughly 25,000 to 30,000 men, had been pushed by impatient nobles to fight at once instead of waiting for reinforcements. Their heavy cavalry charged and at first drove back the Ottoman front line, but the Ottoman centre fell back in a crescent, and the Hungarians found themselves encircled by cavalry and light infantry from both wings and under concentrated musket and cannon fire. King Louis II drowned while fleeing, and much of the Hungarian aristocracy was killed.",
+ "outcome": "Decisive Ottoman victory; King Louis II was killed and the independent Kingdom of Hungary effectively ended.",
+ "uncertainty": "Only the main arms of the Hungarian army are known, and available data do not allow a detailed reconstruction of the rest; the position of every unit on both sides, their facings and the line of the Ottoman approach are reconstructions. Ottoman strength is disputed: the army is put at perhaps 50,000, some contemporary and modern historians give 100,000, Suleiman and Ibrahim are said to have left Constantinople with 100,000 men and 300 guns, and about 45,000 fighting troops are said to have faced the Hungarians. The Hungarians numbered 25,000 to 30,000 on the field, with up to 40,000 mobilised. Hungarian dead are put at over 14,000, at 14,000 to 24,000 with 10,000 captured, and at up to 20,000 killed on the field. Ottoman dead are given as 1,500 to 2,000, and as only 150 by the chronicler Celâlzâde Mustafa. One account has Louis drown in the marshy ground near the Csele stream, another has him fall from his horse in a steep ravine of the Csele and drown in the stream; his route and the point where he drowned are reconstructions. He is said to have waited in Buda while the Ottomans besieged the border towns, but also to have left Buda in mid-July. The battle is seen both as the end, for all intents and purposes, of an independent, unified Hungarian kingdom and as a decisive loss after which the long wars that followed truly ended Hungary's full independence.",
+ "sources": [
+  {
+   "title": "Battle of Mohács — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Moh%C3%A1cs",
+   "kind": "web"
+  },
+  {
+   "title": "Louis II of Hungary — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Louis_II_of_Hungary",
+   "kind": "web"
+  },
+  {
+   "title": "Pargalı Ibrahim Pasha — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pargal%C4%B1_Ibrahim_Pasha",
+   "kind": "web"
+  },
+  {
+   "title": "George Zápolya — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/George_Z%C3%A1polya",
+   "kind": "web"
+  },
+  {
+   "title": "Kingdom of Hungary (1301–1526) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kingdom_of_Hungary_(1301%E2%80%931526)",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "o",
+   "name": "Ottoman Empire",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Ottoman Empire",
+    "wikidata": "Q12560"
+   },
+   "commanders": [
+    {
+     "name": "Suleiman the Magnificent",
+     "wikidata": "Q8474",
+     "role": "Sultan"
+    },
+    {
+     "name": "Pargalı Ibrahim Pasha",
+     "wikidata": "Q511943",
+     "role": "Grand vizier, commanded the centre"
+    }
+   ],
+   "strength": "perhaps 45,000 fighting troops; 300 guns marched",
+   "losses": "1,500 to 2,000 killed"
+  },
+  {
+   "id": "h",
+   "name": "Kingdom of Hungary",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Kingdom of Hungary",
+    "wikidata": "Q16056854"
+   },
+   "commanders": [
+    {
+     "name": "Louis II of Hungary and Bohemia",
+     "wikidata": "Q157092",
+     "role": "King"
+    },
+    {
+     "name": "Pál Tomori",
+     "wikidata": "Q925595",
+     "role": "Archbishop, led the charge"
+    },
+    {
+     "name": "György Zápolya",
+     "wikidata": "Q220447",
+     "role": "Noble commander"
+    }
+   ],
+   "strength": "25,000 to 30,000; 85 guns, about 50 arrived in time",
+   "losses": "over 14,000 killed; 2,000 prisoners executed"
+  }
+ ],
+ "units": [
+  {
+   "id": "o-army",
+   "side": "o",
+   "kind": "army",
+   "label": "Ottoman army"
+  },
+  {
+   "id": "h-army",
+   "side": "h",
+   "kind": "army",
+   "label": "Hungarian army"
+  },
+  {
+   "id": "h-left",
+   "side": "h",
+   "kind": "heavy_cavalry",
+   "label": "Heavy cavalry, left"
+  },
+  {
+   "id": "h-centre",
+   "side": "h",
+   "kind": "infantry",
+   "label": "Mercenary infantry"
+  },
+  {
+   "id": "h-guns",
+   "side": "h",
+   "kind": "artillery",
+   "label": "Hungarian artillery"
+  },
+  {
+   "id": "h-right",
+   "side": "h",
+   "kind": "heavy_cavalry",
+   "label": "Heavy cavalry, right"
+  },
+  {
+   "id": "h-levy",
+   "side": "h",
+   "kind": "infantry",
+   "label": "Levy infantry"
+  },
+  {
+   "id": "h-reserve",
+   "side": "h",
+   "kind": "cavalry",
+   "label": "Reserve cavalry"
+  },
+  {
+   "id": "h-tomori",
+   "side": "h",
+   "kind": "commander",
+   "label": "Pál Tomori"
+  },
+  {
+   "id": "h-king",
+   "side": "h",
+   "kind": "commander",
+   "label": "King Louis II"
+  },
+  {
+   "id": "o-levy",
+   "side": "o",
+   "kind": "light_infantry",
+   "label": "Balkan levies"
+  },
+  {
+   "id": "o-guns",
+   "side": "o",
+   "kind": "artillery",
+   "label": "Ottoman artillery"
+  },
+  {
+   "id": "o-janissaries",
+   "side": "o",
+   "kind": "musketeers",
+   "label": "Janissaries"
+  },
+  {
+   "id": "o-cav-west",
+   "side": "o",
+   "kind": "cavalry",
+   "label": "Cavalry, left wing"
+  },
+  {
+   "id": "o-cav-east",
+   "side": "o",
+   "kind": "cavalry",
+   "label": "Cavalry, right wing"
+  },
+  {
+   "id": "o-ibrahim",
+   "side": "o",
+   "kind": "commander",
+   "label": "Ibrahim Pasha"
+  },
+  {
+   "id": "o-sultan",
+   "side": "o",
+   "kind": "commander",
+   "label": "Suleiman"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "csele",
+   "kind": "stream",
+   "label": "Csele stream",
+   "line": [
+    [
+     18.67996,
+     46.0403
+    ],
+    [
+     18.67915,
+     46.04105
+    ],
+    [
+     18.67782,
+     46.04456
+    ],
+    [
+     18.67203,
+     46.04603
+    ],
+    [
+     18.669,
+     46.04722
+    ],
+    [
+     18.66157,
+     46.05151
+    ],
+    [
+     18.65868,
+     46.0566
+    ],
+    [
+     18.65726,
+     46.05819
+    ],
+    [
+     18.65529,
+     46.05899
+    ],
+    [
+     18.64955,
+     46.06007
+    ],
+    [
+     18.6428,
+     46.06466
+    ],
+    [
+     18.63513,
+     46.06829
+    ],
+    [
+     18.63005,
+     46.06992
+    ],
+    [
+     18.62675,
+     46.07258
+    ],
+    [
+     18.62444,
+     46.07535
+    ]
+   ]
+  },
+  {
+   "id": "borza",
+   "kind": "stream",
+   "label": "Borza stream",
+   "line": [
+    [
+     18.55272,
+     45.998
+    ],
+    [
+     18.55262,
+     45.99555
+    ],
+    [
+     18.55147,
+     45.99265
+    ],
+    [
+     18.5515,
+     45.99018
+    ],
+    [
+     18.55183,
+     45.98878
+    ],
+    [
+     18.55245,
+     45.98796
+    ],
+    [
+     18.55206,
+     45.98606
+    ],
+    [
+     18.55311,
+     45.98219
+    ],
+    [
+     18.55365,
+     45.98134
+    ],
+    [
+     18.55454,
+     45.98075
+    ],
+    [
+     18.5556,
+     45.97883
+    ],
+    [
+     18.55589,
+     45.97542
+    ],
+    [
+     18.55471,
+     45.97173
+    ],
+    [
+     18.55554,
+     45.9703
+    ],
+    [
+     18.55661,
+     45.96451
+    ],
+    [
+     18.55836,
+     45.96009
+    ]
+   ]
+  },
+  {
+   "id": "mohacs",
+   "kind": "town",
+   "label": "Mohács",
+   "at": [
+    18.68211,
+    45.99338
+   ]
+  },
+  {
+   "id": "satorhely",
+   "kind": "village",
+   "label": "Sátorhely",
+   "at": [
+    18.63178,
+    45.94147
+   ]
+  },
+  {
+   "id": "nagynyarad",
+   "kind": "village",
+   "label": "Nagynyárád",
+   "at": [
+    18.57843,
+    45.94494
+   ]
+  },
+  {
+   "id": "majs",
+   "kind": "village",
+   "label": "Majs",
+   "at": [
+    18.6003,
+    45.90873
+   ]
+  },
+  {
+   "id": "marsh",
+   "kind": "marsh",
+   "label": "Marshy ground",
+   "area": [
+    [
+     18.686047,
+     46.044812
+    ],
+    [
+     18.685517,
+     46.046907
+    ],
+    [
+     18.683964,
+     46.048859
+    ],
+    [
+     18.681493,
+     46.050535
+    ],
+    [
+     18.678273,
+     46.051822
+    ],
+    [
+     18.674523,
+     46.05263
+    ],
+    [
+     18.670499,
+     46.052906
+    ],
+    [
+     18.666475,
+     46.05263
+    ],
+    [
+     18.662725,
+     46.051822
+    ],
+    [
+     18.659505,
+     46.050535
+    ],
+    [
+     18.657034,
+     46.048859
+    ],
+    [
+     18.655481,
+     46.046907
+    ],
+    [
+     18.654951,
+     46.044812
+    ],
+    [
+     18.655481,
+     46.042717
+    ],
+    [
+     18.657034,
+     46.040765
+    ],
+    [
+     18.659505,
+     46.039089
+    ],
+    [
+     18.662725,
+     46.037802
+    ],
+    [
+     18.666475,
+     46.036994
+    ],
+    [
+     18.670499,
+     46.036718
+    ],
+    [
+     18.674523,
+     46.036994
+    ],
+    [
+     18.678273,
+     46.037802
+    ],
+    [
+     18.681493,
+     46.039089
+    ],
+    [
+     18.683964,
+     46.040765
+    ],
+    [
+     18.685517,
+     46.042717
+    ]
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "approach",
+   "title": "The Ottoman army advances",
+   "time": "Summer 1526",
+   "narrative": "Sultan Suleiman left Constantinople in April 1526 and advanced up the Danube. His army took Pétervárad and Újlak, besieged Eszék, and crossed the Sava and Drava rivers almost unopposed. King Louis waited at Buda while the Hungarian nobles were slow to answer his call for troops, and the Transylvanian and Croatian forces were farther from Buda than the Ottomans were.",
+   "positions": {
+    "o-army": {
+     "at": [
+      18.589024,
+      45.878438
+     ],
+     "facing": 20,
+     "frame": true,
+     "conjectural": true
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      18.64722,
+      45.94139
+     ],
+     "text": "Plain near Mohács, where the armies later met",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "council",
+   "title": "The Hungarians choose to fight",
+   "time": "26 August",
+   "narrative": "At a council in the king's camp at Báta on 26 August, the chancellor Stephen Brodarics urged waiting for reinforcements from Austria and Bohemia, but a group of impatient nobles persuaded Louis to give battle at once. The war council picked the plain near Mohács, open but uneven and in places marshy, without waiting for Zápolya's Transylvanians or the Croatian force of Christoph Frankopan. The Hungarian troops were rested, while the Ottomans had just finished a hard march in summer heat.",
+   "positions": {
+    "o-army": {
+     "at": [
+      18.600663,
+      45.898223
+     ]
+    },
+    "h-army": {
+     "at": [
+      18.64334,
+      45.944987
+     ],
+     "facing": 200,
+     "frame": true,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "o-army",
+     "type": "march",
+     "path": [
+      [
+       18.589024,
+       45.878438
+      ],
+      [
+       18.600663,
+       45.898223
+      ]
+     ]
+    },
+    {
+     "unit": "h-army",
+     "type": "march",
+     "path": [
+      [
+       18.680845,
+       45.993551
+      ],
+      [
+       18.64334,
+       45.944987
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deployment",
+   "title": "The Hungarian line forms",
+   "time": "29 August",
+   "narrative": "The Hungarians, perhaps 25,000 to 30,000 men, drew up in two lines on the plain by Sátorhely. The first held mercenary infantry and artillery in the centre with heavy cavalry on both wings; the second consisted largely of levy infantry and reserve cavalry. The army had 85 guns, though only some 50 arrived in time. Both sides' firepower was hard to move, so each hoped the other would attack its prepared position. The exact placing of each body is a reconstruction.",
+   "positions": {
+    "o-army": {
+     "state": "hidden"
+    },
+    "h-army": {
+     "state": "hidden"
+    },
+    "h-left": {
+     "at": [
+      18.656334,
+      45.939083
+     ],
+     "facing": 200,
+     "width": 550,
+     "depth": 60,
+     "shape": "block",
+     "conjectural": true
+    },
+    "h-centre": {
+     "at": [
+      18.64722,
+      45.94139
+     ],
+     "facing": 200,
+     "width": 800,
+     "depth": 40,
+     "conjectural": true
+    },
+    "h-guns": {
+     "at": [
+      18.646866,
+      45.940714
+     ],
+     "facing": 200,
+     "width": 600,
+     "depth": 15,
+     "conjectural": true
+    },
+    "h-right": {
+     "at": [
+      18.638105,
+      45.943697
+     ],
+     "facing": 200,
+     "width": 550,
+     "depth": 60,
+     "conjectural": true
+    },
+    "h-levy": {
+     "at": [
+      18.652414,
+      45.943425
+     ],
+     "facing": 200,
+     "width": 900,
+     "depth": 40,
+     "conjectural": true
+    },
+    "h-reserve": {
+     "at": [
+      18.642448,
+      45.945947
+     ],
+     "facing": 200,
+     "width": 420,
+     "depth": 50,
+     "conjectural": true
+    },
+    "h-tomori": {
+     "at": [
+      18.649993,
+      45.940114
+     ],
+     "facing": 200,
+     "conjectural": true
+    },
+    "h-king": {
+     "at": [
+      18.643609,
+      45.946323
+     ],
+     "facing": 200,
+     "conjectural": true
+    }
+   }
+  },
+  {
+   "id": "ottoman-line",
+   "title": "The Ottomans take position",
+   "time": "29 August",
+   "narrative": "The Ottoman force deployed opposite, perhaps 45,000 fighting troops including Janissaries, Timarli cavalry, conscripted Balkan levies and artillery. Suleiman held overall command with his grand vizier Ibrahim Pasha, who commanded the centre. Irregulars formed the front line, the Janissaries and artillery held prepared positions, and cavalry and light infantry stood on both wings. Ottoman strength is disputed: the army is put at perhaps 50,000, while some contemporary and modern historians give 100,000.",
+   "positions": {
+    "o-levy": {
+     "at": [
+      18.641692,
+      45.930826
+     ],
+     "facing": 20,
+     "width": 1100,
+     "depth": 30,
+     "conjectural": true
+    },
+    "o-guns": {
+     "at": [
+      18.640366,
+      45.928291
+     ],
+     "facing": 20,
+     "width": 500,
+     "depth": 15,
+     "conjectural": true
+    },
+    "o-janissaries": {
+     "at": [
+      18.639924,
+      45.927446
+     ],
+     "facing": 20,
+     "width": 400,
+     "depth": 25,
+     "conjectural": true
+    },
+    "o-cav-west": {
+     "at": [
+      18.629652,
+      45.931482
+     ],
+     "facing": 20,
+     "width": 550,
+     "depth": 50,
+     "conjectural": true
+    },
+    "o-cav-east": {
+     "at": [
+      18.651521,
+      45.925945
+     ],
+     "facing": 20,
+     "width": 550,
+     "depth": 50,
+     "conjectural": true
+    },
+    "o-ibrahim": {
+     "at": [
+      18.63926,
+      45.926178
+     ],
+     "facing": 20,
+     "conjectural": true
+    },
+    "o-sultan": {
+     "at": [
+      18.637492,
+      45.922798
+     ],
+     "facing": 20,
+     "conjectural": true
+    }
+   }
+  },
+  {
+   "id": "charge",
+   "title": "Tomori's charge",
+   "time": "Early afternoon",
+   "narrative": "Confident in the strength of their heavy cavalry, the Hungarian commanders hoped to break the Ottoman line with a direct assault. In the early afternoon Archbishop Pál Tomori led a charge that at first drove back the Ottoman front line, causing disorder among the irregulars. Some accounts say Hungarian bullets struck the Sultan's cuirass during the charge.",
+   "positions": {
+    "h-left": {
+     "at": [
+      18.653237,
+      45.933167
+     ],
+     "state": "engaged"
+    },
+    "h-right": {
+     "at": [
+      18.63501,
+      45.937781
+     ],
+     "state": "engaged"
+    },
+    "h-centre": {
+     "at": [
+      18.64523,
+      45.937587
+     ],
+     "state": "engaged"
+    },
+    "h-tomori": {
+     "at": [
+      18.646941,
+      45.934283
+     ]
+    },
+    "o-levy": {
+     "at": [
+      18.640808,
+      45.929136
+     ],
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "h-left",
+     "type": "charge",
+     "path": [
+      [
+       18.656334,
+       45.939083
+      ],
+      [
+       18.653237,
+       45.933167
+      ]
+     ]
+    },
+    {
+     "unit": "h-right",
+     "type": "charge",
+     "path": [
+      [
+       18.638105,
+       45.943697
+      ],
+      [
+       18.63501,
+       45.937781
+      ]
+     ]
+    },
+    {
+     "unit": "h-centre",
+     "type": "advance",
+     "path": [
+      [
+       18.64722,
+       45.94139
+      ],
+      [
+       18.64523,
+       45.937587
+      ]
+     ]
+    },
+    {
+     "unit": "h-tomori",
+     "type": "charge",
+     "path": [
+      [
+       18.649993,
+       45.940114
+      ],
+      [
+       18.646941,
+       45.934283
+      ]
+     ]
+    },
+    {
+     "unit": "o-levy",
+     "type": "retreat",
+     "path": [
+      [
+       18.641692,
+       45.930826
+      ],
+      [
+       18.640808,
+       45.929136
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crescent",
+   "title": "The centre falls back",
+   "time": "Early afternoon",
+   "narrative": "Ibrahim Pasha's centre fell back in a controlled manoeuvre, forming a crescent that exposed the flanks of the advancing Hungarian cavalry. Contemporaries credited the vizier with orchestrating this feigned retreat, which drew the Hungarians into an encirclement. King Louis and the reserves moved forward in support.",
+   "positions": {
+    "o-janissaries": {
+     "shape": "crescent"
+    },
+    "o-levy": {
+     "at": [
+      18.639481,
+      45.926601
+     ]
+    },
+    "h-left": {
+     "at": [
+      18.651302,
+      45.930786
+     ]
+    },
+    "h-right": {
+     "at": [
+      18.634291,
+      45.935092
+     ]
+    },
+    "h-levy": {
+     "at": [
+      18.648987,
+      45.939507
+     ]
+    },
+    "h-reserve": {
+     "at": [
+      18.638658,
+      45.942121
+     ]
+    },
+    "h-king": {
+     "at": [
+      18.638746,
+      45.94229
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "o-levy",
+     "type": "retreat",
+     "path": [
+      [
+       18.640808,
+       45.929136
+      ],
+      [
+       18.639481,
+       45.926601
+      ]
+     ]
+    },
+    {
+     "unit": "h-left",
+     "type": "charge",
+     "path": [
+      [
+       18.653237,
+       45.933167
+      ],
+      [
+       18.651302,
+       45.930786
+      ]
+     ]
+    },
+    {
+     "unit": "h-right",
+     "type": "charge",
+     "path": [
+      [
+       18.63501,
+       45.937781
+      ],
+      [
+       18.634291,
+       45.935092
+      ]
+     ]
+    },
+    {
+     "unit": "h-levy",
+     "type": "advance",
+     "path": [
+      [
+       18.652414,
+       45.943425
+      ],
+      [
+       18.648987,
+       45.939507
+      ]
+     ]
+    },
+    {
+     "unit": "h-reserve",
+     "type": "advance",
+     "path": [
+      [
+       18.642448,
+       45.945947
+      ],
+      [
+       18.638658,
+       45.942121
+      ]
+     ]
+    },
+    {
+     "unit": "h-king",
+     "type": "advance",
+     "path": [
+      [
+       18.643609,
+       45.946323
+      ],
+      [
+       18.638746,
+       45.94229
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "counter",
+   "title": "The Ottoman counterattack",
+   "time": "Afternoon",
+   "narrative": "With the Hungarians committed, Ottoman cavalry and light infantry counterattacked from both wings while the Janissaries and artillery opened concentrated fire from their prepared positions. The Hungarian army had advanced too far and too fast; it found itself encircled and under concentrated musket and cannon fire.",
+   "positions": {
+    "o-cav-west": {
+     "at": [
+      18.631309,
+      45.937282
+     ],
+     "state": "engaged"
+    },
+    "o-cav-east": {
+     "at": [
+      18.655611,
+      45.93113
+     ],
+     "state": "engaged"
+    },
+    "o-janissaries": {
+     "state": "engaged"
+    },
+    "o-guns": {
+     "state": "engaged"
+    },
+    "h-levy": {
+     "state": "engaged"
+    },
+    "h-reserve": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "o-cav-west",
+     "type": "flank",
+     "path": [
+      [
+       18.629652,
+       45.931482
+      ],
+      [
+       18.631309,
+       45.937282
+      ]
+     ]
+    },
+    {
+     "unit": "o-cav-east",
+     "type": "flank",
+     "path": [
+      [
+       18.651521,
+       45.925945
+      ],
+      [
+       18.655611,
+       45.93113
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      18.64324,
+      45.933784
+     ],
+     "text": "Hungarians enveloped",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "collapse",
+   "title": "The army collapses",
+   "time": "Within two hours",
+   "narrative": "Within two hours the Hungarian lines collapsed. Over 14,000 Hungarian troops are estimated to have died, among them 4,000 cavalry and 10,000 infantry. Over 1,000 nobles were among the dead, including seven bishops and twenty-eight barons. Tomori was killed in action, and György Zápolya, who had commanded the royal army with him, disappeared on the field and presumably died.",
+   "positions": {
+    "h-left": {
+     "state": "destroyed"
+    },
+    "h-right": {
+     "state": "destroyed"
+    },
+    "h-centre": {
+     "state": "destroyed"
+    },
+    "h-levy": {
+     "state": "routed"
+    },
+    "h-tomori": {
+     "state": "killed"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      18.646941,
+      45.934283
+     ],
+     "text": "Tomori killed",
+     "kind": "death",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "flight",
+   "title": "The king's flight",
+   "time": "During the retreat",
+   "narrative": "King Louis tried to escape from the field. Weighed down by his armour, he drowned in the marshy ground near the Csele stream, and his body was found weeks later buried in the mud. By another account the twenty-year-old king fell backwards off his horse while trying to ride up a steep ravine of the Csele, fell into the stream and, unable to stand up under the weight of his armour, drowned.",
+   "positions": {
+    "h-left": {
+     "state": "hidden"
+    },
+    "h-right": {
+     "state": "hidden"
+    },
+    "h-centre": {
+     "state": "hidden"
+    },
+    "h-guns": {
+     "state": "hidden"
+    },
+    "h-levy": {
+     "state": "hidden"
+    },
+    "h-reserve": {
+     "state": "hidden"
+    },
+    "h-tomori": {
+     "state": "hidden"
+    },
+    "o-levy": {
+     "state": "hidden"
+    },
+    "o-guns": {
+     "state": "hidden"
+    },
+    "o-janissaries": {
+     "state": "hidden"
+    },
+    "o-cav-west": {
+     "state": "hidden"
+    },
+    "o-cav-east": {
+     "state": "hidden"
+    },
+    "o-ibrahim": {
+     "state": "hidden"
+    },
+    "h-king": {
+     "at": [
+      18.670499,
+      46.044812
+     ],
+     "state": "killed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "h-king",
+     "type": "rout",
+     "path": [
+      [
+       18.638746,
+       45.94229
+      ],
+      [
+       18.670499,
+       46.044812
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      18.670499,
+      46.04661
+     ],
+     "text": "King Louis drowns near the Csele",
+     "kind": "death",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "aftermath",
+   "title": "Suleiman moves on Buda",
+   "time": "Late August to September 1526",
+   "narrative": "Suleiman stayed on the field for some days, during which about 2,000 prisoners were executed. In early September, after burning Mohács, his army set out for Buda, where it arrived on 11 September. Buda surrendered without a fight, but his troops looted and burned both Buda and Pest despite his orders. When the king's body was found, Suleiman is reported to have expressed regret at his death. Ottoman dead are estimated at 1,500 to 2,000, though the Ottoman chronicler Celâlzâde Mustafa put them at only 150."
+  },
+  {
+   "id": "legacy",
+   "title": "The end of an independent Hungary",
+   "time": "1526 to 1541",
+   "narrative": "The royal army was destroyed and much of the aristocracy killed. Louis's marriage had been childless, and his death ended Jagiellonian rule in Hungary and Bohemia. The nobility elected two kings, John Zápolya and Ferdinand of Austria, and the Ottomans only occupied Buda itself in 1541. The kingdom was then divided between the Ottomans, the Habsburgs and an eastern kingdom. In Hungarian memory Mohács remains a national tragedy."
+  }
+ ]
+}

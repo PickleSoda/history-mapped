@@ -1,0 +1,3979 @@
+{
+ "schema": 3,
+ "slug": "mexicanamerican-war",
+ "kind": "war",
+ "entity": {
+  "name": "Mexican-American War",
+  "wikidata": "Q6683"
+ },
+ "title": "The Mexican-American War, 1846-1848",
+ "date_label": "1846-1848",
+ "year": 1846,
+ "period": {
+  "start": {
+   "year": 1846,
+   "month": 4
+  },
+  "end": {
+   "year": 1848,
+   "month": 5
+  }
+ },
+ "camera": {
+  "center": [
+   -103.0,
+   29.0
+  ],
+  "zoom": 3.4
+ },
+ "intro": "The United States annexed Texas in 1845. Mexico had never recognised its independence and would not\n        accept the Rio Grande as the border, holding that it ran along the Nueces. President James K. Polk, elected on\n        a promise to expand to Texas, Oregon and California, sent General Zachary Taylor to the river, and a clash on April\n        25, 1846 began the war. American forces then beat Mexico's armies on three fronts: Taylor in the north-east, a\n        column under Stephen Kearny to Santa Fe and California, helped by naval forces and settlers on the Pacific coast,\n        and Winfield Scott's seaborne army from Veracruz to Mexico City. Disease killed far more American soldiers than\n        battle did. Peace came by the Treaty of Guadalupe Hidalgo, which gave the United States about a third of\n        Mexico's original territory.",
+ "outcome": "American victory: the Treaty of Guadalupe Hidalgo, signed February 2, 1848, gave the United States the Mexican Cession for $15 million.",
+ "uncertainty": "March and sail lines are reconstructed between named places; the held regions and the Mexican\n        Cession are schematic hulls. The start points of Santa Anna's army at\n        Buena Vista and of the Californio units are reconstructed, and the Cerro Gordo defile near Jalapa is placed\n        approximately. Accounts differ: the Thornton Affair is told as 2,000 cavalry against 70 men, with 11 killed\n        and 52 captured, and as 1,600 against 80, with 14 killed and 59 captured; Palo Alto as 2,400 Americans\n        against 3,400 and as about 2,300 against 3,700. San Pasqual is dated December 7, and also to a dawn attack on\n        December 6; Pico's lancers are put at 100 and at 75, the American dead at 22 and at 18, and who won is still\n        debated. Scott's force at Veracruz is put at 12,000 and at 8,600; the city surrendered after 12 days under\n        siege by one count, twenty days after the landing by another. Losses there are given as 80 American\n        casualties, about 180 Mexican soldiers killed and wounded and hundreds of civilians killed, and as 13\n        Americans killed and 55 wounded, 80 to 350 Mexican soldiers killed and 1,000 to 10,000 civilians killed. At\n        Cerro Gordo the Americans believed 12,000 Mexicans were entrenched; the force was around 9,000. The Senate\n        vote on the treaty is given as 38 to 14 and as 38 to 16, and the land ceded as a third of Mexico's territory\n        at independence and as 55 percent of its territory.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "American advance (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "American hold (schematic)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#15803d",
+   "label": "Mexican forces",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Mexican-American War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mexican%E2%80%93American_War",
+   "kind": "web"
+  },
+  {
+   "title": "Treaty of Guadalupe Hidalgo - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Treaty_of_Guadalupe_Hidalgo",
+   "kind": "web"
+  },
+  {
+   "title": "Thornton Affair - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thornton_Affair",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Palo Alto - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Palo_Alto",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of San Pasqual - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_San_Pasqual",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Veracruz - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Veracruz",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "us",
+   "name": "United States",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   }
+  },
+  {
+   "id": "mx",
+   "name": "Mexico",
+   "color": "#15803d",
+   "polity": {
+    "name": "Second Federal Republic of Mexico",
+    "wikidata": "Q7443295"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "taylor",
+   "side": "us",
+   "kind": "army",
+   "label": "Taylor's army"
+  },
+  {
+   "id": "mexnorth",
+   "side": "mx",
+   "kind": "army",
+   "label": "Arista's army"
+  },
+  {
+   "id": "mexmonterrey",
+   "side": "mx",
+   "kind": "army",
+   "label": "Ampudia's garrison"
+  },
+  {
+   "id": "kearny",
+   "side": "us",
+   "kind": "army",
+   "label": "Kearny's Army of the West"
+  },
+  {
+   "id": "price",
+   "side": "us",
+   "kind": "army",
+   "label": "Price's column"
+  },
+  {
+   "id": "pacific",
+   "side": "us",
+   "kind": "fleet",
+   "label": "Pacific Squadron"
+  },
+  {
+   "id": "fremont",
+   "side": "us",
+   "kind": "army",
+   "label": "California Battalion"
+  },
+  {
+   "id": "stockton",
+   "side": "us",
+   "kind": "army",
+   "label": "Stockton's force"
+  },
+  {
+   "id": "californios",
+   "side": "mx",
+   "kind": "army",
+   "label": "Californio forces"
+  },
+  {
+   "id": "santaanna",
+   "side": "mx",
+   "kind": "army",
+   "label": "Santa Anna's army"
+  },
+  {
+   "id": "gulf",
+   "side": "us",
+   "kind": "fleet",
+   "label": "Gulf squadron and transports"
+  },
+  {
+   "id": "scott",
+   "side": "us",
+   "kind": "army",
+   "label": "Scott's army"
+  },
+  {
+   "id": "guerrillas",
+   "side": "mx",
+   "kind": "group",
+   "label": "Guerrillas"
+  }
+ ],
+ "features": [
+  {
+   "id": "matamoros",
+   "kind": "city",
+   "label": "Matamoros",
+   "at": [
+    -97.506,
+    25.881
+   ],
+   "active": false,
+   "entity": {
+    "name": "Matamoros"
+   }
+  },
+  {
+   "id": "fort-texas",
+   "kind": "site",
+   "label": "Fort Texas (Fort Brown)",
+   "at": [
+    -97.492,
+    25.898
+   ],
+   "entity": {
+    "name": "Siege of Fort Texas",
+    "wikidata": "Q815139"
+   },
+   "active": false
+  },
+  {
+   "id": "palo-alto",
+   "kind": "site",
+   "label": "Palo Alto, May 8 1846",
+   "at": [
+    -97.465,
+    26.02
+   ],
+   "entity": {
+    "name": "Battle of Palo Alto",
+    "wikidata": "Q2736004"
+   },
+   "active": false
+  },
+  {
+   "id": "resaca",
+   "kind": "site",
+   "label": "Resaca de la Palma, May 9 1846",
+   "at": [
+    -97.486,
+    25.937
+   ],
+   "entity": {
+    "name": "Battle of Resaca de la Palma",
+    "wikidata": "Q2890818"
+   },
+   "active": false
+  },
+  {
+   "id": "monterrey-city",
+   "kind": "city",
+   "label": "Monterrey",
+   "at": [
+    -100.315,
+    25.68
+   ],
+   "active": false,
+   "entity": {
+    "name": "Monterrey"
+   }
+  },
+  {
+   "id": "saltillo",
+   "kind": "city",
+   "label": "Saltillo",
+   "at": [
+    -100.993,
+    25.423
+   ],
+   "active": false,
+   "entity": {
+    "name": "Saltillo"
+   }
+  },
+  {
+   "id": "angostura",
+   "kind": "site",
+   "label": "La Angostura, Buena Vista",
+   "at": [
+    -101.046,
+    25.337
+   ],
+   "entity": {
+    "name": "Battle of Buena Vista",
+    "wikidata": "Q1808450"
+   },
+   "active": false
+  },
+  {
+   "id": "veracruz-city",
+   "kind": "port",
+   "label": "Veracruz",
+   "at": [
+    -96.138,
+    19.2
+   ],
+   "active": false,
+   "entity": {
+    "name": "Veracruz"
+   }
+  },
+  {
+   "id": "siege-site",
+   "kind": "site",
+   "label": "Siege of Veracruz, 1847",
+   "at": [
+    -96.153,
+    19.19
+   ],
+   "entity": {
+    "name": "Siege of Veracruz",
+    "wikidata": "Q2745368"
+   },
+   "active": false
+  },
+  {
+   "id": "cerro-gordo",
+   "kind": "site",
+   "label": "Cerro Gordo, April 18 1847",
+   "at": [
+    -96.8,
+    19.37
+   ],
+   "entity": {
+    "name": "Battle of Cerro Gordo",
+    "wikidata": "Q2888281"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "puebla",
+   "kind": "city",
+   "label": "Puebla",
+   "at": [
+    -98.198,
+    19.044
+   ],
+   "active": false,
+   "entity": {
+    "name": "Puebla"
+   }
+  },
+  {
+   "id": "mexico-city-pt",
+   "kind": "city",
+   "label": "Mexico City",
+   "at": [
+    -99.133,
+    19.433
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mexico City"
+   }
+  },
+  {
+   "id": "churubusco",
+   "kind": "site",
+   "label": "Churubusco, August 20 1847",
+   "at": [
+    -99.149,
+    19.356
+   ],
+   "entity": {
+    "name": "Battle of Churubusco",
+    "wikidata": "Q2333407"
+   },
+   "active": false
+  },
+  {
+   "id": "molino",
+   "kind": "site",
+   "label": "Molino del Rey, September 8 1847",
+   "at": [
+    -99.191,
+    19.419
+   ],
+   "entity": {
+    "name": "Battle of Molino del Rey",
+    "wikidata": "Q2689975"
+   },
+   "active": false
+  },
+  {
+   "id": "chapultepec",
+   "kind": "site",
+   "label": "Chapultepec, September 12-13 1847",
+   "at": [
+    -99.182,
+    19.421
+   ],
+   "entity": {
+    "name": "Battle of Chapultepec",
+    "wikidata": "Q1536618"
+   },
+   "active": false
+  },
+  {
+   "id": "queretaro",
+   "kind": "city",
+   "label": "Querétaro",
+   "at": [
+    -100.392,
+    20.592
+   ],
+   "active": false,
+   "entity": {
+    "name": "Querétaro"
+   }
+  },
+  {
+   "id": "santa-fe-city",
+   "kind": "city",
+   "label": "Santa Fe",
+   "at": [
+    -105.938,
+    35.688
+   ],
+   "active": false,
+   "entity": {
+    "name": "Santa Fe"
+   }
+  },
+  {
+   "id": "taos-city",
+   "kind": "town",
+   "label": "Taos",
+   "at": [
+    -105.573,
+    36.407
+   ],
+   "active": false,
+   "entity": {
+    "name": "Taos"
+   }
+  },
+  {
+   "id": "sonoma",
+   "kind": "town",
+   "label": "Sonoma",
+   "at": [
+    -122.458,
+    38.292
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sonoma"
+   }
+  },
+  {
+   "id": "monterey",
+   "kind": "port",
+   "label": "Monterey",
+   "at": [
+    -121.895,
+    36.6
+   ],
+   "active": false,
+   "entity": {
+    "name": "Monterey"
+   }
+  },
+  {
+   "id": "los-angeles",
+   "kind": "town",
+   "label": "Los Angeles",
+   "at": [
+    -118.243,
+    34.054
+   ],
+   "active": false,
+   "entity": {
+    "name": "Los Angeles"
+   }
+  },
+  {
+   "id": "san-diego",
+   "kind": "port",
+   "label": "San Diego",
+   "at": [
+    -117.164,
+    32.716
+   ],
+   "active": false,
+   "entity": {
+    "name": "San Diego"
+   }
+  },
+  {
+   "id": "san-pasqual",
+   "kind": "site",
+   "label": "San Pasqual, December 7 1846",
+   "at": [
+    -116.99,
+    33.086
+   ],
+   "entity": {
+    "name": "Battle of San Pasqual",
+    "wikidata": "Q4872288"
+   },
+   "active": false
+  },
+  {
+   "id": "cahuenga-pass",
+   "kind": "site",
+   "label": "Cahuenga Pass, January 13 1847",
+   "at": [
+    -118.343,
+    34.124
+   ],
+   "entity": {
+    "name": "Cahuenga Pass"
+   },
+   "active": false
+  },
+  {
+   "id": "taylor-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Taylor's advance, 1846-47",
+   "line": [
+    [
+     -97.492,
+     25.898
+    ],
+    [
+     -97.209,
+     26.078
+    ],
+    [
+     -97.465,
+     26.02
+    ],
+    [
+     -97.486,
+     25.937
+    ],
+    [
+     -97.492,
+     25.898
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "kearny-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Kearny to Santa Fe, 1846",
+   "line": [
+    [
+     -94.925,
+     39.36
+    ],
+    [
+     -95.327,
+     39.2588
+    ],
+    [
+     -95.7278,
+     39.1561
+    ],
+    [
+     -96.1274,
+     39.0522
+    ],
+    [
+     -96.5258,
+     38.9468
+    ],
+    [
+     -96.9231,
+     38.8401
+    ],
+    [
+     -97.3191,
+     38.7321
+    ],
+    [
+     -97.7139,
+     38.6227
+    ],
+    [
+     -98.1076,
+     38.512
+    ],
+    [
+     -98.5,
+     38.4
+    ],
+    [
+     -98.9411,
+     38.3182
+    ],
+    [
+     -99.3812,
+     38.2348
+    ],
+    [
+     -99.8203,
+     38.1497
+    ],
+    [
+     -100.2584,
+     38.063
+    ],
+    [
+     -100.6954,
+     37.9746
+    ],
+    [
+     -101.1313,
+     37.8847
+    ],
+    [
+     -101.5662,
+     37.7931
+    ],
+    [
+     -102.0,
+     37.7
+    ],
+    [
+     -102.4044,
+     37.5367
+    ],
+    [
+     -102.8071,
+     37.3721
+    ],
+    [
+     -103.208,
+     37.2061
+    ],
+    [
+     -103.6071,
+     37.0387
+    ],
+    [
+     -104.0044,
+     36.87
+    ],
+    [
+     -104.4,
+     36.7
+    ],
+    [
+     -104.7108,
+     36.4992
+    ],
+    [
+     -105.02,
+     36.2976
+    ],
+    [
+     -105.3276,
+     36.0952
+    ],
+    [
+     -105.6336,
+     35.892
+    ],
+    [
+     -105.938,
+     35.688
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "kearny-desert",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Kearny to California, 1846",
+   "line": [
+    [
+     -105.938,
+     35.688
+    ],
+    [
+     -106.202,
+     35.4039
+    ],
+    [
+     -106.4642,
+     35.1193
+    ],
+    [
+     -106.7246,
+     34.8341
+    ],
+    [
+     -106.9832,
+     34.5483
+    ],
+    [
+     -107.24,
+     34.262
+    ],
+    [
+     -107.495,
+     33.9752
+    ],
+    [
+     -107.7484,
+     33.6879
+    ],
+    [
+     -108.0,
+     33.4
+    ],
+    [
+     -108.3794,
+     33.2539
+    ],
+    [
+     -108.7576,
+     33.1067
+    ],
+    [
+     -109.1345,
+     32.9584
+    ],
+    [
+     -109.5101,
+     32.8089
+    ],
+    [
+     -109.8845,
+     32.6584
+    ],
+    [
+     -110.2576,
+     32.5067
+    ],
+    [
+     -110.6294,
+     32.3539
+    ],
+    [
+     -111.0,
+     32.2
+    ],
+    [
+     -111.3989,
+     32.2625
+    ],
+    [
+     -111.7984,
+     32.3238
+    ],
+    [
+     -112.1984,
+     32.3838
+    ],
+    [
+     -112.5989,
+     32.4425
+    ],
+    [
+     -113.0,
+     32.5
+    ],
+    [
+     -113.4042,
+     32.5572
+    ],
+    [
+     -113.809,
+     32.6131
+    ],
+    [
+     -114.2143,
+     32.6677
+    ],
+    [
+     -114.62,
+     32.721
+    ],
+    [
+     -114.9395,
+     32.767
+    ],
+    [
+     -115.2594,
+     32.8121
+    ],
+    [
+     -115.5795,
+     32.8565
+    ],
+    [
+     -115.9,
+     32.9
+    ],
+    [
+     -116.2628,
+     32.9631
+    ],
+    [
+     -116.6262,
+     33.0251
+    ],
+    [
+     -116.99,
+     33.086
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "pacific-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Sloat's course to Monterey, 1846",
+   "line": [
+    [
+     -106.421,
+     23.204
+    ],
+    [
+     -106.9617,
+     22.9029
+    ],
+    [
+     -107.5,
+     22.6
+    ],
+    [
+     -108.3,
+     22.604
+    ],
+    [
+     -109.1,
+     22.604
+    ],
+    [
+     -109.9,
+     22.6
+    ],
+    [
+     -110.4946,
+     23.0034
+    ],
+    [
+     -111.0927,
+     23.4046
+    ],
+    [
+     -111.6945,
+     23.8035
+    ],
+    [
+     -112.3,
+     24.2
+    ],
+    [
+     -112.8863,
+     24.756
+    ],
+    [
+     -113.4779,
+     25.3098
+    ],
+    [
+     -114.0749,
+     25.8611
+    ],
+    [
+     -114.6774,
+     26.41
+    ],
+    [
+     -115.2858,
+     26.9563
+    ],
+    [
+     -115.9,
+     27.5
+    ],
+    [
+     -116.2698,
+     28.2021
+    ],
+    [
+     -116.6445,
+     28.9032
+    ],
+    [
+     -117.0243,
+     29.6032
+    ],
+    [
+     -117.4094,
+     30.3022
+    ],
+    [
+     -117.8,
+     31.0
+    ],
+    [
+     -118.1614,
+     31.6677
+    ],
+    [
+     -118.528,
+     32.3344
+    ],
+    [
+     -118.9,
+     33.0
+    ],
+    [
+     -119.5605,
+     33.4036
+    ],
+    [
+     -120.2271,
+     33.8036
+    ],
+    [
+     -120.9,
+     34.2
+    ],
+    [
+     -121.2921,
+     35.0013
+    ],
+    [
+     -121.692,
+     35.8013
+    ],
+    [
+     -122.1,
+     36.6
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "scott-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Scott from Veracruz to Mexico City, 1847",
+   "line": [
+    [
+     -96.138,
+     19.2
+    ],
+    [
+     -96.5,
+     19.3
+    ],
+    [
+     -96.8,
+     19.37
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "zone-ne",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "American hold in the north-east",
+   "area": [
+    [
+     -97.5884,
+     25.9622
+    ],
+    [
+     -97.5325,
+     25.9996
+    ],
+    [
+     -97.4862,
+     26.0058
+    ],
+    [
+     -97.4031,
+     25.9705
+    ],
+    [
+     -97.3722,
+     25.8927
+    ],
+    [
+     -97.3836,
+     25.8519
+    ],
+    [
+     -97.4255,
+     25.8011
+    ],
+    [
+     -97.5118,
+     25.7732
+    ],
+    [
+     -97.5948,
+     25.8085
+    ],
+    [
+     -97.6258,
+     25.8862
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  },
+  {
+   "id": "zone-ca",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "American hold in California",
+   "area": [
+    [
+     -121.7649,
+     36.6272
+    ],
+    [
+     -121.7791,
+     36.5454
+    ],
+    [
+     -121.8611,
+     36.4956
+    ],
+    [
+     -121.9629,
+     36.5069
+    ],
+    [
+     -122.025,
+     36.5727
+    ],
+    [
+     -122.5908,
+     38.2641
+    ],
+    [
+     -122.5771,
+     38.346
+    ],
+    [
+     -122.4936,
+     38.3963
+    ],
+    [
+     -122.3891,
+     38.3854
+    ],
+    [
+     -122.3251,
+     38.3198
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  },
+  {
+   "id": "zone-nm",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "American hold in New Mexico",
+   "area": [
+    [
+     -105.697,
+     36.4481
+    ],
+    [
+     -105.6477,
+     36.4966
+    ],
+    [
+     -105.547,
+     36.5129
+    ],
+    [
+     -105.4615,
+     36.467
+    ],
+    [
+     -105.4415,
+     36.386
+    ],
+    [
+     -105.815,
+     35.6471
+    ],
+    [
+     -105.8866,
+     35.5885
+    ],
+    [
+     -105.9632,
+     35.582
+    ],
+    [
+     -106.048,
+     35.6275
+    ],
+    [
+     -106.0685,
+     35.7084
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  },
+  {
+   "id": "zone-heart",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "American hold along the Veracruz road",
+   "area": [
+    [
+     -96.9665,
+     19.4314
+    ],
+    [
+     -97.0269,
+     19.4912
+    ],
+    [
+     -97.0317,
+     19.5537
+    ],
+    [
+     -96.9812,
+     19.6212
+    ],
+    [
+     -96.8948,
+     19.6353
+    ],
+    [
+     -96.0911,
+     19.2984
+    ],
+    [
+     -96.0311,
+     19.2382
+    ],
+    [
+     -96.0267,
+     19.1757
+    ],
+    [
+     -96.0774,
+     19.1085
+    ],
+    [
+     -96.1636,
+     19.0948
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  },
+  {
+   "id": "cession",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Mexican Cession, 1848",
+   "area": [
+    [
+     -106.6,
+     32.0
+    ],
+    [
+     -117.1,
+     32.6
+    ],
+    [
+     -120.5,
+     34.6
+    ],
+    [
+     -123.8,
+     39.0
+    ],
+    [
+     -124.2,
+     42.0
+    ],
+    [
+     -110.0,
+     42.0
+    ],
+    [
+     -106.5,
+     41.0
+    ],
+    [
+     -105.5,
+     37.5
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  }
+ ],
+ "steps": [
+  {
+   "id": "rio-grande",
+   "title": "Taylor on the Rio Grande",
+   "time": "April 1846",
+   "narrative": "Texas had been annexed by the United States in 1845, but Mexico still held the border to be the Nueces River, while the Americans and Texans claimed the Rio Grande. President Polk ordered General Zachary Taylor south to the river, and Taylor ignored Mexican demands to withdraw. He built a makeshift fort, later Fort Brown, opposite Matamoros. On April 25 a Mexican cavalry force of 1,600 to 2,000 men attacked an American patrol of 70 to 80 men under Captain Seth Thornton about 20 miles upriver, in the disputed ground between the Nueces and the Rio Grande, killing 11 to 14 and capturing 52 to 59. This clash opened the war.",
+   "positions": {
+    "taylor": {
+     "at": [
+      -97.492,
+      25.898
+     ]
+    },
+    "mexnorth": {
+     "at": [
+      -97.506,
+      25.881
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -97.784,
+      26.062
+     ],
+     "text": "Thornton Affair, April 25",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1846,
+    "month": 4,
+    "end": {
+     "year": 1846,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -97.5,
+     26.2
+    ],
+    "zoom": 7.5
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "sent Taylor to the Rio Grande",
+     "show": true
+    },
+    {
+     "name": "Centralist Republic of Mexico",
+     "wikidata": "Q5062192",
+     "role": "claimed the Nueces as the border",
+     "show": true
+    },
+    {
+     "name": "Zachary Taylor",
+     "wikidata": "Q11896",
+     "role": "commanded the American army on the river"
+    },
+    {
+     "name": "James K. Polk",
+     "wikidata": "Q11891",
+     "role": "President of the United States"
+    }
+   ],
+   "features": {
+    "fort-texas": {
+     "active": true
+    },
+    "matamoros": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "palo-alto",
+   "title": "Palo Alto and Resaca de la Palma",
+   "time": "May 1846",
+   "narrative": "On May 1 Taylor marched to his supply base at Point Isabel on the coast, and on May 3 Mexican guns at Matamoros opened fire on the fort. He set out on May 7 to relieve it with some 2,300 to 2,400 men. General Mariano Arista, with some 3,400 to 3,700, rushed north and intercepted him at Palo Alto on May 8, where the American horse artillery, the flying artillery, outshot the Mexican guns, whose poorer powder gave slow shot. That night the Mexicans fell back to a dry riverbed, the resaca. On May 9 the fighting there was hand to hand; American cavalry took the Mexican guns, the retreat turned into a rout, and some men drowned trying to swim the Rio Grande. Taylor then crossed the Rio Grande into Mexican territory.",
+   "positions": {
+    "taylor": {
+     "at": [
+      -97.486,
+      25.937
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "taylor",
+     "type": "advance",
+     "path": [
+      [
+       -97.492,
+       25.898
+      ],
+      [
+       -97.209,
+       26.078
+      ],
+      [
+       -97.465,
+       26.02
+      ],
+      [
+       -97.486,
+       25.937
+      ]
+     ]
+    },
+    {
+     "unit": "mexnorth",
+     "type": "retreat",
+     "path": [
+      [
+       -97.47,
+       26.005
+      ],
+      [
+       -97.486,
+       25.937
+      ],
+      [
+       -97.506,
+       25.881
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1846,
+    "month": 5,
+    "end": {
+     "year": 1846,
+     "month": 5
+    }
+   },
+   "entities": [
+    {
+     "name": "Siege of Fort Texas",
+     "wikidata": "Q815139",
+     "role": "the fort Taylor marched to relieve"
+    },
+    {
+     "name": "Battle of Palo Alto",
+     "wikidata": "Q2736004",
+     "role": "first major battle, May 8"
+    },
+    {
+     "name": "Battle of Resaca de la Palma",
+     "wikidata": "Q2890818",
+     "role": "Mexican rout, May 9"
+    },
+    {
+     "name": "Mariano Arista",
+     "wikidata": "Q431576",
+     "role": "Mexican commander"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Centralist Republic of Mexico",
+     "wikidata": "Q5062192",
+     "show": true
+    }
+   ],
+   "features": {
+    "taylor-route": {
+     "active": true,
+     "line": [
+      [
+       -97.492,
+       25.898
+      ],
+      [
+       -97.209,
+       26.078
+      ],
+      [
+       -97.465,
+       26.02
+      ],
+      [
+       -97.486,
+       25.937
+      ],
+      [
+       -97.492,
+       25.898
+      ]
+     ]
+    },
+    "palo-alto": {
+     "active": true
+    },
+    "resaca": {
+     "active": true
+    },
+    "zone-ne": {
+     "active": true,
+     "area": [
+      [
+       -97.0891,
+       26.0129
+      ],
+      [
+       -97.4704,
+       25.7592
+      ],
+      [
+       -97.5489,
+       25.7612
+      ],
+      [
+       -97.6288,
+       25.8206
+      ],
+      [
+       -97.6456,
+       25.8897
+      ],
+      [
+       -97.5898,
+       26.0772
+      ],
+      [
+       -97.5524,
+       26.1184
+      ],
+      [
+       -97.4994,
+       26.142
+      ],
+      [
+       -97.2159,
+       26.2038
+      ],
+      [
+       -97.1368,
+       26.1859
+      ],
+      [
+       -97.0729,
+       26.1083
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "bear-flag",
+   "title": "The Bear Flag and the Pacific Squadron",
+   "time": "June-July 1846",
+   "narrative": "American settlers in the Sacramento Valley, fearing that General José Castro was massing an army, seized the undefended outpost of Sonoma on June 14 and raised the Bear Flag, led by William B. Ide. John C. Frémont arrived with his survey party to back them. Commodore John Sloat, who had waited off Mazatlán for word that war had begun, reached Monterey on July 1 and had it occupied on July 7. On July 9 sailors and Marines raised the flag at Yerba Buena, now San Francisco, and the Bear Flag at Sonoma came down. Stockton succeeded Sloat on July 15.",
+   "positions": {
+    "taylor": {
+     "state": "hidden"
+    },
+    "mexnorth": {
+     "state": "hidden"
+    },
+    "pacific": {
+     "at": [
+      -122.1,
+      36.6
+     ]
+    },
+    "fremont": {
+     "at": [
+      -121.895,
+      36.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pacific",
+     "type": "sail",
+     "path": [
+      [
+       -106.421,
+       23.204
+      ],
+      [
+       -107.5,
+       22.6
+      ],
+      [
+       -109.9,
+       22.6
+      ],
+      [
+       -112.3,
+       24.2
+      ],
+      [
+       -115.9,
+       27.5
+      ],
+      [
+       -117.8,
+       31.0
+      ],
+      [
+       -118.9,
+       33.0
+      ],
+      [
+       -120.9,
+       34.2
+      ],
+      [
+       -122.1,
+       36.6
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fremont",
+     "type": "march",
+     "path": [
+      [
+       -122.458,
+       38.292
+      ],
+      [
+       -122.0,
+       37.6
+      ],
+      [
+       -121.895,
+       36.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1846,
+    "month": 6,
+    "end": {
+     "year": 1846,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -120.5,
+     36.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "California Republic",
+     "wikidata": "Q17557",
+     "role": "the Bear Flag settlers' short-lived republic",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Centralist Republic of Mexico",
+     "wikidata": "Q5062192",
+     "show": true
+    },
+    {
+     "name": "John C. Frémont",
+     "wikidata": "Q169011",
+     "role": "led the California Battalion"
+    },
+    {
+     "name": "Robert F. Stockton",
+     "wikidata": "Q878374",
+     "role": "took over the Pacific Squadron on July 15"
+    }
+   ],
+   "features": {
+    "sonoma": {
+     "active": true,
+     "state": "captured",
+     "by": "us"
+    },
+    "monterey": {
+     "active": true,
+     "state": "captured",
+     "by": "us"
+    },
+    "pacific-route": {
+     "active": true,
+     "line": [
+      [
+       -106.421,
+       23.204
+      ],
+      [
+       -106.6917,
+       23.0537
+      ],
+      [
+       -106.9617,
+       22.9029
+      ],
+      [
+       -107.2311,
+       22.7517
+      ],
+      [
+       -107.5,
+       22.6
+      ],
+      [
+       -107.8428,
+       22.6022
+      ],
+      [
+       -108.1857,
+       22.6036
+      ],
+      [
+       -108.5286,
+       22.6044
+      ],
+      [
+       -108.8714,
+       22.6044
+      ],
+      [
+       -109.2143,
+       22.6036
+      ],
+      [
+       -109.5572,
+       22.6022
+      ],
+      [
+       -109.9,
+       22.6
+      ],
+      [
+       -110.1969,
+       22.802
+      ],
+      [
+       -110.4946,
+       23.0034
+      ],
+      [
+       -110.7932,
+       23.2043
+      ],
+      [
+       -111.0927,
+       23.4046
+      ],
+      [
+       -111.3932,
+       23.6043
+      ],
+      [
+       -111.6945,
+       23.8035
+      ],
+      [
+       -111.9968,
+       24.002
+      ],
+      [
+       -112.3,
+       24.2
+      ],
+      [
+       -112.57,
+       24.4569
+      ],
+      [
+       -112.841,
+       24.7133
+      ],
+      [
+       -113.1132,
+       24.9693
+      ],
+      [
+       -113.3865,
+       25.2247
+      ],
+      [
+       -113.661,
+       25.4797
+      ],
+      [
+       -113.9366,
+       25.7341
+      ],
+      [
+       -114.2134,
+       25.988
+      ],
+      [
+       -114.4914,
+       26.2414
+      ],
+      [
+       -114.7707,
+       26.4942
+      ],
+      [
+       -115.0511,
+       26.7465
+      ],
+      [
+       -115.3328,
+       26.9982
+      ],
+      [
+       -115.6158,
+       27.2494
+      ],
+      [
+       -115.9,
+       27.5
+      ],
+      [
+       -116.0675,
+       27.8193
+      ],
+      [
+       -116.236,
+       28.1383
+      ],
+      [
+       -116.4055,
+       28.4572
+      ],
+      [
+       -116.576,
+       28.7758
+      ],
+      [
+       -116.7476,
+       29.0942
+      ],
+      [
+       -116.9202,
+       29.4124
+      ],
+      [
+       -117.0939,
+       29.7304
+      ],
+      [
+       -117.2687,
+       30.0482
+      ],
+      [
+       -117.4447,
+       30.3657
+      ],
+      [
+       -117.6217,
+       30.683
+      ],
+      [
+       -117.8,
+       31.0
+      ],
+      [
+       -117.9542,
+       31.2863
+      ],
+      [
+       -118.1094,
+       31.5724
+      ],
+      [
+       -118.2656,
+       31.8583
+      ],
+      [
+       -118.4227,
+       32.144
+      ],
+      [
+       -118.5808,
+       32.4295
+      ],
+      [
+       -118.7399,
+       32.7149
+      ],
+      [
+       -118.9,
+       33.0
+      ],
+      [
+       -119.2295,
+       33.2022
+      ],
+      [
+       -119.5605,
+       33.4036
+      ],
+      [
+       -119.893,
+       33.604
+      ],
+      [
+       -120.2271,
+       33.8036
+      ],
+      [
+       -120.5628,
+       34.0023
+      ],
+      [
+       -120.9,
+       34.2
+      ],
+      [
+       -121.0462,
+       34.5006
+      ],
+      [
+       -121.1934,
+       34.8011
+      ],
+      [
+       -121.3417,
+       35.1014
+      ],
+      [
+       -121.4911,
+       35.4015
+      ],
+      [
+       -121.6416,
+       35.7014
+      ],
+      [
+       -121.7932,
+       36.0011
+      ],
+      [
+       -121.946,
+       36.3007
+      ],
+      [
+       -122.1,
+       36.6
+      ]
+     ]
+    },
+    "zone-ca": {
+     "active": true,
+     "area": [
+      [
+       -121.6998,
+       36.6407
+      ],
+      [
+       -121.7195,
+       36.5205
+      ],
+      [
+       -121.8373,
+       36.4449
+      ],
+      [
+       -121.9874,
+       36.4562
+      ],
+      [
+       -122.0859,
+       36.548
+      ],
+      [
+       -122.604,
+       37.7655
+      ],
+      [
+       -122.6631,
+       38.3094
+      ],
+      [
+       -122.6156,
+       38.3965
+      ],
+      [
+       -122.514,
+       38.4478
+      ],
+      [
+       -122.3558,
+       38.4326
+      ],
+      [
+       -122.2586,
+       38.3336
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "santa-fe",
+   "title": "Kearny takes Santa Fe",
+   "time": "June-August 1846",
+   "narrative": "General Stephen Kearny set out from Fort Leavenworth in June with about 1,700 men, the Army of the West, ordered to secure New Mexico and Alta California. Governor Manuel Armijo drew up a defence in Apache Canyon, then abandoned it on August 14 before the Americans were in view and fled to Chihuahua. One story says an American, James Magoffin, bribed him; the claim is unverified. Kearny entered Santa Fe unopposed on August 15, declared himself military governor on August 18 and set up a civilian government, with a temporary legal code drawn up by American officers, the Kearny Code.",
+   "positions": {
+    "pacific": {
+     "state": "hidden"
+    },
+    "fremont": {
+     "state": "hidden"
+    },
+    "kearny": {
+     "at": [
+      -105.938,
+      35.688
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kearny",
+     "type": "march",
+     "path": [
+      [
+       -94.925,
+       39.36
+      ],
+      [
+       -98.5,
+       38.4
+      ],
+      [
+       -102.0,
+       37.7
+      ],
+      [
+       -104.4,
+       36.7
+      ],
+      [
+       -105.938,
+       35.688
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1846,
+    "month": 6,
+    "end": {
+     "year": 1846,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -101.0,
+     37.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Stephen W. Kearny",
+     "wikidata": "Q518351",
+     "role": "led the Army of the West"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Centralist Republic of Mexico",
+     "wikidata": "Q5062192",
+     "show": true
+    }
+   ],
+   "features": {
+    "kearny-route": {
+     "active": true,
+     "line": [
+      [
+       -94.925,
+       39.36
+      ],
+      [
+       -95.327,
+       39.2588
+      ],
+      [
+       -95.7278,
+       39.1561
+      ],
+      [
+       -96.1274,
+       39.0522
+      ],
+      [
+       -96.5258,
+       38.9468
+      ],
+      [
+       -96.9231,
+       38.8401
+      ],
+      [
+       -97.3191,
+       38.7321
+      ],
+      [
+       -97.7139,
+       38.6227
+      ],
+      [
+       -98.1076,
+       38.512
+      ],
+      [
+       -98.5,
+       38.4
+      ],
+      [
+       -98.9411,
+       38.3182
+      ],
+      [
+       -99.3812,
+       38.2348
+      ],
+      [
+       -99.8203,
+       38.1497
+      ],
+      [
+       -100.2584,
+       38.063
+      ],
+      [
+       -100.6954,
+       37.9746
+      ],
+      [
+       -101.1313,
+       37.8847
+      ],
+      [
+       -101.5662,
+       37.7931
+      ],
+      [
+       -102.0,
+       37.7
+      ],
+      [
+       -102.4044,
+       37.5367
+      ],
+      [
+       -102.8071,
+       37.3721
+      ],
+      [
+       -103.208,
+       37.2061
+      ],
+      [
+       -103.6071,
+       37.0387
+      ],
+      [
+       -104.0044,
+       36.87
+      ],
+      [
+       -104.4,
+       36.7
+      ],
+      [
+       -104.7108,
+       36.4992
+      ],
+      [
+       -105.02,
+       36.2976
+      ],
+      [
+       -105.3276,
+       36.0952
+      ],
+      [
+       -105.6336,
+       35.892
+      ],
+      [
+       -105.938,
+       35.688
+      ]
+     ]
+    },
+    "santa-fe-city": {
+     "active": true,
+     "state": "captured",
+     "by": "us"
+    },
+    "zone-nm": {
+     "active": true,
+     "area": [
+      [
+       -106.5742,
+       34.8762
+      ],
+      [
+       -106.7346,
+       34.9041
+      ],
+      [
+       -106.818,
+       34.9633
+      ],
+      [
+       -106.8745,
+       35.0896
+      ],
+      [
+       -106.8328,
+       35.2197
+      ],
+      [
+       -105.7747,
+       36.5628
+      ],
+      [
+       -105.5816,
+       36.6317
+      ],
+      [
+       -105.4267,
+       36.5986
+      ],
+      [
+       -105.302,
+       36.4618
+      ],
+      [
+       -104.9328,
+       35.254
+      ],
+      [
+       -104.9625,
+       35.0867
+      ],
+      [
+       -105.0321,
+       35.022
+      ],
+      [
+       -105.1781,
+       34.9759
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "los-angeles-lost",
+   "title": "California rises",
+   "time": "August-October 1846",
+   "narrative": "Stockton's 360 men entered Los Angeles unopposed on August 13, and he reported California free of Mexican rule. He left a small force under an officer described as tyrannical. Under José María Flores the Californios rose on their own and forced the garrison out on September 29, along with the small garrisons at San Diego and Santa Barbara. On October 7 Captain William Mervine landed 350 sailors and Marines at San Pedro, and Flores' men repulsed them at Dominguez Rancho in under an hour. Stockton arrived with reinforcements, bringing the Americans at San Pedro to 800, and he and Mervine set up a base at San Diego.",
+   "positions": {
+    "kearny": {
+     "state": "hidden"
+    },
+    "stockton": {
+     "at": [
+      -117.164,
+      32.716
+     ]
+    },
+    "californios": {
+     "at": [
+      -118.243,
+      34.054
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "stockton",
+     "type": "march",
+     "path": [
+      [
+       -118.292,
+       33.736
+      ],
+      [
+       -117.9,
+       33.85
+      ],
+      [
+       -117.4,
+       33.5
+      ],
+      [
+       -117.15,
+       33.0
+      ],
+      [
+       -117.164,
+       32.716
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1846,
+    "month": 8,
+    "end": {
+     "year": 1846,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -118.0,
+     33.8
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Robert F. Stockton",
+     "wikidata": "Q878374",
+     "role": "entered Los Angeles, later based at San Diego"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Second Federal Republic of Mexico",
+     "wikidata": "Q7443295",
+     "show": true
+    }
+   ],
+   "features": {
+    "sonoma": {
+     "state": "held"
+    },
+    "monterey": {
+     "state": "held"
+    },
+    "los-angeles": {
+     "active": true,
+     "state": "contested"
+    },
+    "san-diego": {
+     "active": true
+    },
+    "zone-ca": {
+     "area": [
+      [
+       -121.6998,
+       36.6407
+      ],
+      [
+       -121.7195,
+       36.5205
+      ],
+      [
+       -121.8373,
+       36.4449
+      ],
+      [
+       -121.9874,
+       36.4562
+      ],
+      [
+       -122.0859,
+       36.548
+      ],
+      [
+       -122.604,
+       37.7655
+      ],
+      [
+       -122.6631,
+       38.3094
+      ],
+      [
+       -122.6156,
+       38.3965
+      ],
+      [
+       -122.514,
+       38.4478
+      ],
+      [
+       -122.3558,
+       38.4326
+      ],
+      [
+       -122.2586,
+       38.3336
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "monterrey",
+   "title": "Monterrey",
+   "time": "September 1846",
+   "narrative": "Taylor led his army across the Rio Grande, took Matamoros and Camargo, where disease first thinned his ranks, and besieged Monterrey, held by General Pedro de Ampudia. The American assaults down open streets were cut up by defenders in adobe houses, but after two days the Americans, advised by Texans who had fought at Béxar, broke through the walls from house to house and drove Ampudia into the central plaza. Ampudia surrendered on terms: his army marched out, with an eight-week armistice. Taylor later broke it and took Saltillo, and Polk blamed him for the losses and for the armistice.",
+   "positions": {
+    "stockton": {
+     "state": "hidden"
+    },
+    "californios": {
+     "state": "hidden"
+    },
+    "taylor": {
+     "at": [
+      -100.315,
+      25.68
+     ]
+    },
+    "mexmonterrey": {
+     "at": [
+      -100.315,
+      25.68
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "taylor",
+     "type": "advance",
+     "path": [
+      [
+       -97.506,
+       25.881
+      ],
+      [
+       -98.83,
+       26.3
+      ],
+      [
+       -99.6,
+       25.95
+      ],
+      [
+       -100.315,
+       25.68
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1846,
+    "month": 9,
+    "end": {
+     "year": 1846,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -99.2,
+     26.0
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Monterrey",
+     "wikidata": "Q1628057",
+     "role": "siege and street fighting, September 21-24"
+    },
+    {
+     "name": "Pedro de Ampudia",
+     "wikidata": "Q727321",
+     "role": "Mexican commander at Monterrey"
+    },
+    {
+     "name": "Zachary Taylor",
+     "wikidata": "Q11896",
+     "role": "American commander"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Second Federal Republic of Mexico",
+     "wikidata": "Q7443295",
+     "show": true
+    }
+   ],
+   "features": {
+    "taylor-route": {
+     "line": [
+      [
+       -97.492,
+       25.898
+      ],
+      [
+       -97.209,
+       26.078
+      ],
+      [
+       -97.465,
+       26.02
+      ],
+      [
+       -97.486,
+       25.937
+      ],
+      [
+       -97.492,
+       25.898
+      ],
+      [
+       -97.8256,
+       25.9997
+      ],
+      [
+       -98.1599,
+       26.1005
+      ],
+      [
+       -98.4946,
+       26.2007
+      ],
+      [
+       -98.83,
+       26.3
+      ],
+      [
+       -99.0872,
+       26.1838
+      ],
+      [
+       -99.3438,
+       26.0671
+      ],
+      [
+       -99.6,
+       25.95
+      ],
+      [
+       -99.9579,
+       25.8154
+      ],
+      [
+       -100.315,
+       25.68
+      ]
+     ]
+    },
+    "monterrey-city": {
+     "active": true
+    },
+    "zone-ne": {
+     "area": [
+      [
+       -100.2882,
+       25.4113
+      ],
+      [
+       -100.4604,
+       25.4442
+      ],
+      [
+       -100.5824,
+       25.5589
+      ],
+      [
+       -100.6118,
+       25.7156
+      ],
+      [
+       -100.5381,
+       25.86
+      ],
+      [
+       -98.9012,
+       26.5621
+      ],
+      [
+       -98.7312,
+       26.5549
+      ],
+      [
+       -97.4047,
+       26.1349
+      ],
+      [
+       -97.3048,
+       26.0812
+      ],
+      [
+       -97.2155,
+       25.948
+      ],
+      [
+       -97.2472,
+       25.745
+      ],
+      [
+       -97.428,
+       25.6205
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "san-pasqual",
+   "title": "San Pasqual",
+   "time": "November-December 1846",
+   "narrative": "Kearny left Santa Fe for California with a small force. After a grueling march across the Sonoran Desert, about 115 men crossed the Colorado River in late November, and a patrol sent from San Diego met them. At San Pasqual on December 6-7 Kearny's roughly 150 men advanced on the lancers of Andrés Pico, brother of the governor, who had been warned and lay in wait; the lancers caught the strung-out column and killed 18 to 22 Americans. Both sides claimed victory. The wounded Kearny dug in on Mule Hill, which Pico kept under siege for four days until a relief force of 215 Americans arrived.",
+   "positions": {
+    "mexmonterrey": {
+     "state": "hidden"
+    },
+    "kearny": {
+     "at": [
+      -116.99,
+      33.086
+     ]
+    },
+    "californios": {
+     "at": [
+      -117.0,
+      33.12
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kearny",
+     "type": "march",
+     "path": [
+      [
+       -105.938,
+       35.688
+      ],
+      [
+       -108.0,
+       33.4
+      ],
+      [
+       -111.0,
+       32.2
+      ],
+      [
+       -113.0,
+       32.5
+      ],
+      [
+       -114.62,
+       32.721
+      ],
+      [
+       -115.9,
+       32.9
+      ],
+      [
+       -116.99,
+       33.086
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "californios",
+     "type": "march",
+     "path": [
+      [
+       -118.243,
+       34.054
+      ],
+      [
+       -117.6,
+       33.6
+      ],
+      [
+       -117.0,
+       33.12
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1846,
+    "month": 11,
+    "end": {
+     "year": 1846,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -114.0,
+     33.8
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Battle of San Pasqual",
+     "wikidata": "Q4872288",
+     "role": "Kearny's clash with Andrés Pico's lancers, December 6-7"
+    },
+    {
+     "name": "Stephen W. Kearny",
+     "wikidata": "Q518351",
+     "role": "commanded the column from Santa Fe"
+    },
+    {
+     "name": "Andrés Pico",
+     "wikidata": "Q2806243",
+     "role": "Californio commander"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Second Federal Republic of Mexico",
+     "wikidata": "Q7443295",
+     "show": true
+    }
+   ],
+   "features": {
+    "kearny-desert": {
+     "active": true,
+     "line": [
+      [
+       -105.938,
+       35.688
+      ],
+      [
+       -106.202,
+       35.4039
+      ],
+      [
+       -106.4642,
+       35.1193
+      ],
+      [
+       -106.7246,
+       34.8341
+      ],
+      [
+       -106.9832,
+       34.5483
+      ],
+      [
+       -107.24,
+       34.262
+      ],
+      [
+       -107.495,
+       33.9752
+      ],
+      [
+       -107.7484,
+       33.6879
+      ],
+      [
+       -108.0,
+       33.4
+      ],
+      [
+       -108.3794,
+       33.2539
+      ],
+      [
+       -108.7576,
+       33.1067
+      ],
+      [
+       -109.1345,
+       32.9584
+      ],
+      [
+       -109.5101,
+       32.8089
+      ],
+      [
+       -109.8845,
+       32.6584
+      ],
+      [
+       -110.2576,
+       32.5067
+      ],
+      [
+       -110.6294,
+       32.3539
+      ],
+      [
+       -111.0,
+       32.2
+      ],
+      [
+       -111.3989,
+       32.2625
+      ],
+      [
+       -111.7984,
+       32.3238
+      ],
+      [
+       -112.1984,
+       32.3838
+      ],
+      [
+       -112.5989,
+       32.4425
+      ],
+      [
+       -113.0,
+       32.5
+      ],
+      [
+       -113.4042,
+       32.5572
+      ],
+      [
+       -113.809,
+       32.6131
+      ],
+      [
+       -114.2143,
+       32.6677
+      ],
+      [
+       -114.62,
+       32.721
+      ],
+      [
+       -114.9395,
+       32.767
+      ],
+      [
+       -115.2594,
+       32.8121
+      ],
+      [
+       -115.5795,
+       32.8565
+      ],
+      [
+       -115.9,
+       32.9
+      ],
+      [
+       -116.2628,
+       32.9631
+      ],
+      [
+       -116.6262,
+       33.0251
+      ],
+      [
+       -116.99,
+       33.086
+      ]
+     ]
+    },
+    "san-pasqual": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "cahuenga",
+   "title": "Los Angeles retaken",
+   "time": "January 1847",
+   "narrative": "Frémont's 428-man California Battalion reached San Luis Obispo on December 14 and Santa Barbara on December 27. On December 28 a force of 600 under Kearny began a 150-mile march to Los Angeles. On January 8 the Stockton-Kearny army beat Flores' Californios on the San Gabriel River in two hours, and on January 9 it won again at La Mesa. The army entered Los Angeles on January 10. At Cahuenga Pass on January 13 Frémont and Andrés Pico signed the Articles of Capitulation, which ended armed resistance in California.",
+   "positions": {
+    "kearny": {
+     "at": [
+      -118.243,
+      34.054
+     ]
+    },
+    "stockton": {
+     "at": [
+      -118.243,
+      34.054
+     ]
+    },
+    "fremont": {
+     "at": [
+      -118.343,
+      34.124
+     ]
+    },
+    "californios": {
+     "at": [
+      -118.343,
+      34.124
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kearny",
+     "type": "march",
+     "path": [
+      [
+       -117.164,
+       32.716
+      ],
+      [
+       -117.0,
+       33.6
+      ],
+      [
+       -118.243,
+       34.054
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "stockton",
+     "type": "march",
+     "path": [
+      [
+       -117.164,
+       32.716
+      ],
+      [
+       -117.0,
+       33.6
+      ],
+      [
+       -118.243,
+       34.054
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fremont",
+     "type": "march",
+     "path": [
+      [
+       -121.895,
+       36.6
+      ],
+      [
+       -120.66,
+       35.28
+      ],
+      [
+       -119.703,
+       34.422
+      ],
+      [
+       -118.438,
+       34.285
+      ],
+      [
+       -118.343,
+       34.124
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "californios",
+     "type": "retreat",
+     "path": [
+      [
+       -116.99,
+       33.086
+      ],
+      [
+       -118.1,
+       34.0
+      ],
+      [
+       -118.343,
+       34.124
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1847,
+    "month": 1,
+    "end": {
+     "year": 1847,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     -118.9,
+     34.2
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "John C. Frémont",
+     "wikidata": "Q169011",
+     "role": "signed the capitulation at Cahuenga"
+    },
+    {
+     "name": "Andrés Pico",
+     "wikidata": "Q2806243",
+     "role": "signed for the Californios"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Second Federal Republic of Mexico",
+     "wikidata": "Q7443295",
+     "show": true
+    }
+   ],
+   "features": {
+    "los-angeles": {
+     "state": "captured",
+     "by": "us"
+    },
+    "cahuenga-pass": {
+     "active": true
+    },
+    "zone-ca": {
+     "area": [
+      [
+       -116.9325,
+       32.6817
+      ],
+      [
+       -116.9932,
+       32.5801
+      ],
+      [
+       -117.0671,
+       32.5358
+      ],
+      [
+       -117.2008,
+       32.5207
+      ],
+      [
+       -117.3224,
+       32.57
+      ],
+      [
+       -120.8538,
+       35.1614
+      ],
+      [
+       -122.1161,
+       36.5129
+      ],
+      [
+       -122.7012,
+       38.2407
+      ],
+      [
+       -122.6953,
+       38.3588
+      ],
+      [
+       -122.6045,
+       38.4531
+      ],
+      [
+       -122.461,
+       38.4898
+      ],
+      [
+       -122.2774,
+       38.43
+      ],
+      [
+       -116.8211,
+       33.63
+      ],
+      [
+       -116.7779,
+       33.5696
+      ],
+      [
+       -116.7665,
+       33.4654
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "taos",
+   "title": "The Taos Revolt",
+   "time": "January 1847",
+   "narrative": "Dissenters in Santa Fe had planned a Christmas uprising, then postponed it when the plot was discovered. On January 19 insurgents, joined by Puebloans and led by Pablo Montoya and Tomás Romero, rose in Taos and killed Charles Bent, the governor Kearny had appointed. The next day some 500 New Mexicans and Pueblo attacked Turley's mill at Arroyo Hondo, and seven American traders were killed at Mora; at most 15 Americans died in the two actions. Colonel Sterling Price marched from Santa Fe with over 300 men and 65 volunteers, beat 1,500 insurgents at Santa Cruz de la Cañada and Embudo Pass, and breached the adobe church at Taos Pueblo, killing about 150 rebels and capturing 400 at a cost of seven Americans.",
+   "positions": {
+    "price": {
+     "at": [
+      -105.573,
+      36.407
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "price",
+     "type": "march",
+     "path": [
+      [
+       -105.938,
+       35.688
+      ],
+      [
+       -105.9,
+       35.9
+      ],
+      [
+       -105.7,
+       36.2
+      ],
+      [
+       -105.573,
+       36.407
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1847,
+    "month": 1,
+    "end": {
+     "year": 1847,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     -105.8,
+     36.0
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Sterling Price",
+     "wikidata": "Q532248",
+     "role": "led the American force that put down the revolt"
+    },
+    {
+     "name": "Ceran St. Vrain",
+     "wikidata": "Q2946348",
+     "role": "raised 65 volunteers"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Second Federal Republic of Mexico",
+     "wikidata": "Q7443295",
+     "show": true
+    }
+   ],
+   "features": {
+    "taos-city": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "buena-vista",
+   "title": "Buena Vista",
+   "time": "February 1847",
+   "narrative": "Santa Anna, back from exile in Cuba, learned from papers taken from an ambushed American scout how weak Taylor's army had become, now that Scott was drawing off its troops. He marched north with about 20,000 men, arriving after desertions with roughly 15,000. Taylor, with 4,600, held the pass of La Angostura. Santa Anna demanded surrender, was refused, and attacked the next morning, sending cavalry and infantry up the slopes to turn the flank. The Americans were nearly routed but held, helped by the Mississippi Rifles under Jefferson Davis and by canister fire. Santa Anna retreated instead of renewing the attack.",
+   "positions": {
+    "price": {
+     "state": "hidden"
+    },
+    "taylor": {
+     "at": [
+      -101.046,
+      25.337
+     ]
+    },
+    "santaanna": {
+     "at": [
+      -101.06,
+      25.28
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "taylor",
+     "type": "advance",
+     "path": [
+      [
+       -100.315,
+       25.68
+      ],
+      [
+       -100.7,
+       25.55
+      ],
+      [
+       -100.993,
+       25.423
+      ],
+      [
+       -101.046,
+       25.337
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "santaanna",
+     "type": "march",
+     "path": [
+      [
+       -101.2,
+       23.4
+      ],
+      [
+       -101.15,
+       24.4
+      ],
+      [
+       -101.06,
+       25.28
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1847,
+    "month": 2,
+    "end": {
+     "year": 1847,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     -100.8,
+     25.6
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Battle of Buena Vista",
+     "wikidata": "Q1808450",
+     "role": "largest battle of the war, February 22-23"
+    },
+    {
+     "name": "Antonio López de Santa Anna",
+     "wikidata": "Q189145",
+     "role": "led the Mexican army"
+    },
+    {
+     "name": "Zachary Taylor",
+     "wikidata": "Q11896",
+     "role": "held La Angostura"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Second Federal Republic of Mexico",
+     "wikidata": "Q7443295",
+     "show": true
+    }
+   ],
+   "features": {
+    "taylor-route": {
+     "line": [
+      [
+       -97.492,
+       25.898
+      ],
+      [
+       -97.209,
+       26.078
+      ],
+      [
+       -97.465,
+       26.02
+      ],
+      [
+       -97.486,
+       25.937
+      ],
+      [
+       -97.492,
+       25.898
+      ],
+      [
+       -97.8256,
+       25.9997
+      ],
+      [
+       -98.1599,
+       26.1005
+      ],
+      [
+       -98.4946,
+       26.2007
+      ],
+      [
+       -98.83,
+       26.3
+      ],
+      [
+       -99.0872,
+       26.1838
+      ],
+      [
+       -99.3438,
+       26.0671
+      ],
+      [
+       -99.6,
+       25.95
+      ],
+      [
+       -99.9579,
+       25.8154
+      ],
+      [
+       -100.315,
+       25.68
+      ],
+      [
+       -100.5076,
+       25.6151
+      ],
+      [
+       -100.7,
+       25.55
+      ],
+      [
+       -100.993,
+       25.423
+      ]
+     ]
+    },
+    "saltillo": {
+     "active": true
+    },
+    "angostura": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "veracruz",
+   "title": "Scott lands at Veracruz",
+   "time": "March 1847",
+   "narrative": "Polk chose to strike the Mexican heartland from the sea rather than reinforce Taylor. On March 9 General Winfield Scott put his army ashore near Veracruz, the first major amphibious landing in American history, using specially built landing craft. General Juan Morales held the walled city with 3,400. Mortars and naval guns under Commodore Matthew Perry opened a thirty-foot gap in the walls on March 24, and the city formally surrendered on March 29. Many civilians were killed in the bombardment. During the siege yellow fever began to strike the American army.",
+   "positions": {
+    "santaanna": {
+     "state": "hidden"
+    },
+    "gulf": {
+     "at": [
+      -96.02,
+      19.17
+     ]
+    },
+    "scott": {
+     "at": [
+      -96.15,
+      19.17
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gulf",
+     "type": "sail",
+     "path": [
+      [
+       -93.5,
+       20.2
+      ],
+      [
+       -95.2,
+       19.6
+      ],
+      [
+       -96.02,
+       19.17
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1847,
+    "month": 3,
+    "end": {
+     "year": 1847,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     -96.2,
+     19.3
+    ],
+    "zoom": 8.2
+   },
+   "entities": [
+    {
+     "name": "Siege of Veracruz",
+     "wikidata": "Q2745368",
+     "role": "amphibious landing and siege, March 9-29"
+    },
+    {
+     "name": "Winfield Scott",
+     "wikidata": "Q354759",
+     "role": "commanded the invasion"
+    },
+    {
+     "name": "Matthew C. Perry",
+     "wikidata": "Q61855",
+     "role": "naval support"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Second Federal Republic of Mexico",
+     "wikidata": "Q7443295",
+     "show": true
+    }
+   ],
+   "features": {
+    "veracruz-city": {
+     "active": true,
+     "state": "captured",
+     "by": "us"
+    },
+    "siege-site": {
+     "active": true
+    },
+    "zone-heart": {
+     "active": true,
+     "area": [
+      [
+       -96.3465,
+       18.975
+      ],
+      [
+       -96.4289,
+       18.9679
+      ],
+      [
+       -96.5193,
+       19.0259
+      ],
+      [
+       -96.5428,
+       19.101
+      ],
+      [
+       -96.5002,
+       19.1961
+      ],
+      [
+       -96.1646,
+       19.3325
+      ],
+      [
+       -96.1088,
+       19.332
+      ],
+      [
+       -96.036,
+       19.2945
+      ],
+      [
+       -95.9952,
+       19.1987
+      ],
+      [
+       -96.038,
+       19.1037
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "cerro-gordo",
+   "title": "Cerro Gordo and the road to Puebla",
+   "time": "April-May 1847",
+   "narrative": "Santa Anna let Scott march inland, counting on yellow fever, and chose Cerro Gordo, a canyon on the main road, as his ground. Scott left on April 2 with 8,500 healthy troops. Mexican guns fired too early on his advance dragoons on April 12 and gave away their positions. Instead of using the road, Scott's men cut a path through the rough ground to the north, and on April 18 flanked and routed the Mexicans, who lost over 1,000 casualties and 3,000 prisoners; the Americans lost 400 casualties. Scott's army went on through Jalapa and Perote to Puebla.",
+   "positions": {
+    "gulf": {
+     "state": "hidden"
+    },
+    "scott": {
+     "at": [
+      -98.198,
+      19.044
+     ]
+    },
+    "santaanna": {
+     "at": [
+      -96.77,
+      19.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "scott",
+     "type": "march",
+     "path": [
+      [
+       -96.15,
+       19.17
+      ],
+      [
+       -96.8,
+       19.37
+      ],
+      [
+       -96.92,
+       19.53
+      ],
+      [
+       -97.269,
+       19.511
+      ],
+      [
+       -98.198,
+       19.044
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1847,
+    "month": 4,
+    "end": {
+     "year": 1847,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -97.2,
+     19.4
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Cerro Gordo",
+     "wikidata": "Q2888281",
+     "role": "Scott's flanking victory, April 18"
+    },
+    {
+     "name": "Antonio López de Santa Anna",
+     "wikidata": "Q189145",
+     "role": "held the canyon"
+    },
+    {
+     "name": "Winfield Scott",
+     "wikidata": "Q354759",
+     "role": "commanded the American army"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Second Federal Republic of Mexico",
+     "wikidata": "Q7443295",
+     "show": true
+    }
+   ],
+   "features": {
+    "scott-route": {
+     "active": true,
+     "line": [
+      [
+       -96.138,
+       19.2
+      ],
+      [
+       -96.5,
+       19.3
+      ],
+      [
+       -96.8,
+       19.37
+      ],
+      [
+       -96.92,
+       19.53
+      ],
+      [
+       -97.269,
+       19.511
+      ],
+      [
+       -97.5793,
+       19.3559
+      ],
+      [
+       -97.8889,
+       19.2002
+      ],
+      [
+       -98.198,
+       19.044
+      ]
+     ]
+    },
+    "cerro-gordo": {
+     "active": true
+    },
+    "puebla": {
+     "active": true,
+     "state": "captured",
+     "by": "us"
+    },
+    "zone-heart": {
+     "area": [
+      [
+       -98.1817,
+       18.8648
+      ],
+      [
+       -98.2892,
+       18.8862
+      ],
+      [
+       -98.3663,
+       18.9602
+      ],
+      [
+       -98.3873,
+       19.0622
+      ],
+      [
+       -98.3451,
+       19.1581
+      ],
+      [
+       -97.3204,
+       19.6842
+      ],
+      [
+       -96.9308,
+       19.7096
+      ],
+      [
+       -96.8424,
+       19.6943
+      ],
+      [
+       -96.0598,
+       19.364
+      ],
+      [
+       -95.9974,
+       19.3214
+      ],
+      [
+       -95.9491,
+       19.2234
+      ],
+      [
+       -95.9904,
+       19.0864
+      ],
+      [
+       -96.1239,
+       19.0206
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "mexico-city",
+   "title": "Contreras to Chapultepec",
+   "time": "August-September 1847",
+   "narrative": "Leaving a garrison at Puebla, Scott advanced on Mexico City on August 7 and turned the right flank of its defences in the battles of Contreras and Churubusco. An armistice and talks followed and broke down on September 6. The Americans then fought at Molino del Rey and besieged the castle of Chapultepec, a military school, before the city gates were stormed and the capital occupied. Mexican tradition holds that six cadets stayed to fight as the Niños Héroes; historians have not confirmed it. Scott became military governor of the occupied city.",
+   "positions": {
+    "scott": {
+     "at": [
+      -99.133,
+      19.433
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "scott",
+     "type": "advance",
+     "path": [
+      [
+       -98.198,
+       19.044
+      ],
+      [
+       -98.66,
+       19.35
+      ],
+      [
+       -99.0,
+       19.38
+      ],
+      [
+       -99.149,
+       19.356
+      ],
+      [
+       -99.133,
+       19.433
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1847,
+    "month": 8,
+    "end": {
+     "year": 1847,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -98.9,
+     19.3
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Battle of Contreras",
+     "wikidata": "Q2399696",
+     "role": "August 19-20"
+    },
+    {
+     "name": "Battle of Churubusco",
+     "wikidata": "Q2333407",
+     "role": "August 20"
+    },
+    {
+     "name": "Battle of Molino del Rey",
+     "wikidata": "Q2689975",
+     "role": "September 8"
+    },
+    {
+     "name": "Battle of Chapultepec",
+     "wikidata": "Q1536618",
+     "role": "September 12-13"
+    },
+    {
+     "name": "Battle for Mexico City",
+     "wikidata": "Q2546566",
+     "role": "engagements of September 8-15, ending in the fall of the city"
+    },
+    {
+     "name": "Winfield Scott",
+     "wikidata": "Q354759",
+     "role": "military governor of the occupied city"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Second Federal Republic of Mexico",
+     "wikidata": "Q7443295",
+     "show": true
+    }
+   ],
+   "features": {
+    "scott-route": {
+     "line": [
+      [
+       -96.138,
+       19.2
+      ],
+      [
+       -96.5,
+       19.3
+      ],
+      [
+       -96.8,
+       19.37
+      ],
+      [
+       -96.92,
+       19.53
+      ],
+      [
+       -97.269,
+       19.511
+      ],
+      [
+       -97.5793,
+       19.3559
+      ],
+      [
+       -97.8889,
+       19.2002
+      ],
+      [
+       -98.198,
+       19.044
+      ],
+      [
+       -98.4288,
+       19.1971
+      ],
+      [
+       -98.66,
+       19.35
+      ],
+      [
+       -99.0,
+       19.38
+      ],
+      [
+       -99.149,
+       19.356
+      ]
+     ]
+    },
+    "mexico-city-pt": {
+     "active": true,
+     "state": "captured",
+     "by": "us"
+    },
+    "churubusco": {
+     "active": true
+    },
+    "molino": {
+     "active": true
+    },
+    "chapultepec": {
+     "active": true
+    },
+    "zone-heart": {
+     "area": [
+      [
+       -98.1801,
+       18.8469
+      ],
+      [
+       -98.2828,
+       18.8632
+      ],
+      [
+       -99.252,
+       19.2701
+      ],
+      [
+       -99.3385,
+       19.3931
+      ],
+      [
+       -99.3106,
+       19.5383
+      ],
+      [
+       -99.2216,
+       19.6124
+      ],
+      [
+       -99.1441,
+       19.6306
+      ],
+      [
+       -96.8805,
+       19.7243
+      ],
+      [
+       -96.0519,
+       19.3804
+      ],
+      [
+       -95.9833,
+       19.3335
+      ],
+      [
+       -95.9303,
+       19.2257
+      ],
+      [
+       -95.9756,
+       19.0751
+      ],
+      [
+       -96.1225,
+       19.0027
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "occupation",
+   "title": "Occupation and guerrilla war",
+   "time": "October 1847-February 1848",
+   "narrative": "The Mexican government moved to Querétaro, and conventional war gave way to guerrilla attacks on the American line back to Veracruz. Scott answered by threatening the property of villages that sheltered the guerrillas and ordering captured guerrillas shot; the historian Peter Guardino argues that the army command was complicit in attacks on civilians. Scott put garrisons along the road and sent a brigade under Joseph Lane after General Joaquín Rea's Light Corps, which Lane beat at Atlixco on October 18, 1847 and again in November. A raid at Zacualtipan on February 25, 1848 hit the guerrillas of Padre Jarauta.",
+   "positions": {
+    "guerrillas": {
+     "at": [
+      -98.438,
+      18.909
+     ]
+    }
+   },
+   "date": {
+    "year": 1847,
+    "month": 10,
+    "end": {
+     "year": 1848,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     -98.4,
+     19.7
+    ],
+    "zoom": 7.3
+   },
+   "entities": [
+    {
+     "name": "Joaquín Rea",
+     "wikidata": "Q6206522",
+     "role": "led the Light Corps guerrillas"
+    },
+    {
+     "name": "Winfield Scott",
+     "wikidata": "Q354759",
+     "role": "military governor of Mexico City"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Second Federal Republic of Mexico",
+     "wikidata": "Q7443295",
+     "show": true
+    }
+   ],
+   "features": {
+    "queretaro": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "treaty",
+   "title": "The Treaty of Guadalupe Hidalgo",
+   "time": "February 1848",
+   "narrative": "The treaty was signed on February 2, 1848, by the American envoy Nicholas Trist and Mexican commissioners Luis G. Cuevas, Bernardo Couto and Miguel Atristain. It gave the United States undisputed control of Texas with the Rio Grande border and ceded present-day California, Nevada and Utah, most of New Mexico, Arizona and Colorado, and parts of other states. Mexico received $15 million, and the United States assumed $3.25 million in debts the Mexican government owed to American citizens. The Senate ratified it on March 10, after changing Article IX and striking Article X, and Mexico ratified on May 19. Formal hostilities ended on March 6.",
+   "positions": {
+    "guerrillas": {
+     "state": "hidden"
+    },
+    "scott": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1848,
+    "month": 2,
+    "end": {
+     "year": 1848,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -108.0,
+     33.0
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Treaty of Guadalupe Hidalgo",
+     "wikidata": "Q616109",
+     "role": "peace treaty, February 2"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "gained the Mexican Cession",
+     "show": true
+    },
+    {
+     "name": "Second Federal Republic of Mexico",
+     "wikidata": "Q7443295",
+     "role": "ceded about a third of its original territory",
+     "show": true
+    }
+   ],
+   "features": {
+    "cession": {
+     "active": true
+    },
+    "queretaro": {
+     "state": "held"
+    }
+   }
+  }
+ ]
+}

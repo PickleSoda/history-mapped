@@ -1,0 +1,3161 @@
+{
+ "schema": 3,
+ "slug": "coin",
+ "kind": "diffusion",
+ "entity": {
+  "name": "Coin",
+  "wikidata": "Q41207"
+ },
+ "title": "Early coinage in Lydia, Greece, Persia, India and China, c. 650-200 BC",
+ "date_label": "c. 650-200 BC",
+ "year": -650,
+ "period": {
+  "start": {
+   "year": -650
+  },
+  "end": {
+   "year": -200
+  }
+ },
+ "camera": {
+  "center": [
+   60.0,
+   38.0
+  ],
+  "zoom": 2.6
+ },
+ "intro": "Metal coins appeared in the seventh century BC. The earliest in the west are mostly associated with Lydia and the Ionian Greek cities of western Anatolia: electrum pieces struck from a natural gold-silver alloy with an image but, at first, no fixed weight or composition. Coins spread rapidly across the Aegean to Aegina, Athens and the western Greeks, and passed with Cyrus's conquest of Lydia into the Persian empire. In India punch-marked coins were influenced by coins struck in Persian-ruled Gandhara, though whether the idea of coinage itself came from Persia is disputed. In China, where bronze copies of cowrie shells had been cast as tokens since the late Bronze Age, the Guanzhuang factory in Henan made shovel-shaped bronze coins between 640 and 550 BC. Greek coinage then spread east with the Hellenistic kingdoms, and Rome, late to coinage, issued its first coins about 289 BC.",
+ "outcome": "By 200 BC coins were in use from Italy to Bactria, and in China Qin Shi Huang had adopted the round coin for all China.",
+ "uncertainty": "Every route and area is reconstructed; the Guanzhuang point is approximate. Claims to the first coin differ: Lydia under Gyges or, more certainly, Alyattes; Hermodike of Cyme, named by Aristotle and Pollux; and Aegina, whose turtle stater is dated to about 700 BC and whose people may have introduced coinage to the western world within 30 or 40 years of its invention in Asia Minor, put at about 630 BC. Dates proposed for the first Lydian coins range from 700 to 550 BC, most commonly the start of Alyattes's reign; the Ephesus deposit (625 to 600 BC) is dated by archaeology. Lydian reigns are dated two ways: Alyattes to about 591 to 560 BC and Croesus to about 560 to 546 BC, or Alyattes to about 635 to 585 BC and Croesus to 585 to 546 BC. Croesus's defeat by Cyrus is put in 546 BC; the battles and the end of the Lydian empire are traditionally fixed to 547 BC, and recent estimates hold that the fall of Sardis cannot be dated and may have come after the fall of Babylon in 539 BC. India's first punch-marked coins are dated from at least the mid-fourth century BC and possibly as early as 575 BC, though their period of origin is also called unknown and their origin indigenous; Joe Cribb argues that coinage reached India from the Achaemenid empire in the fourth century BC, while many Indian scholars see an indigenous development. Amisano's start for Etruscan coinage at Populonia is given as about 560 BC and as about 550 BC. That Chinese coinage arose independently is an inference.",
+ "legend": [
+  {
+   "swatch": "#b45309",
+   "label": "Routes of spread (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#2563eb",
+   "label": "Areas of early coinage (reconstructed)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Coin - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Coin",
+   "kind": "web"
+  },
+  {
+   "title": "Lydia - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Lydia",
+   "kind": "web"
+  },
+  {
+   "title": "Croesus - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Croesus",
+   "kind": "web"
+  },
+  {
+   "title": "Alyattes - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Alyattes",
+   "kind": "web"
+  },
+  {
+   "title": "Aegina - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aegina",
+   "kind": "web"
+  },
+  {
+   "title": "Karshapana - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Karshapana",
+   "kind": "web"
+  },
+  {
+   "title": "Kabul hoard - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kabul_hoard",
+   "kind": "web"
+  },
+  {
+   "title": "Ai-Khanoum - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ai-Khanoum",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "g",
+   "name": "Lydia and the Greeks",
+   "color": "#2563eb",
+   "polity": {
+    "name": "Lydia",
+    "wikidata": "Q620765"
+   }
+  },
+  {
+   "id": "p",
+   "name": "Achaemenid Persia",
+   "color": "#7c3aed",
+   "polity": {
+    "name": "Achaemenid Empire",
+    "wikidata": "Q389688"
+   }
+  },
+  {
+   "id": "c",
+   "name": "Zhou China",
+   "color": "#dc2626",
+   "polity": {
+    "name": "Zhou dynasty",
+    "wikidata": "Q35216"
+   }
+  }
+ ],
+ "units": [],
+ "features": [
+  {
+   "id": "sardis",
+   "kind": "city",
+   "label": "Sardis",
+   "at": [
+    28.04,
+    38.488
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sardis",
+    "wikidata": "Q232615"
+   }
+  },
+  {
+   "id": "ephesus",
+   "kind": "city",
+   "label": "Ephesus",
+   "at": [
+    27.339,
+    37.941
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ephesus",
+    "wikidata": "Q47611"
+   }
+  },
+  {
+   "id": "cyme",
+   "kind": "city",
+   "label": "Cyme",
+   "at": [
+    26.936,
+    38.759
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cyme",
+    "wikidata": "Q679305"
+   }
+  },
+  {
+   "id": "aegina",
+   "kind": "port",
+   "label": "Aegina",
+   "at": [
+    23.49,
+    37.73
+   ],
+   "active": false,
+   "entity": {
+    "name": "Aegina",
+    "wikidata": "Q191082"
+   }
+  },
+  {
+   "id": "athens",
+   "kind": "city",
+   "label": "Athens",
+   "at": [
+    23.728,
+    37.984
+   ],
+   "active": false,
+   "entity": {
+    "name": "Athens",
+    "wikidata": "Q1524"
+   }
+  },
+  {
+   "id": "taranto",
+   "kind": "port",
+   "label": "Taranto",
+   "at": [
+    17.243,
+    40.471
+   ],
+   "active": false,
+   "entity": {
+    "name": "Taranto",
+    "wikidata": "Q13498"
+   }
+  },
+  {
+   "id": "syracuse",
+   "kind": "port",
+   "label": "Syracuse",
+   "at": [
+    15.2875,
+    37.069
+   ],
+   "active": false,
+   "entity": {
+    "name": "Syracuse",
+    "wikidata": "Q13670"
+   }
+  },
+  {
+   "id": "populonia",
+   "kind": "port",
+   "label": "Populonia",
+   "at": [
+    10.491,
+    42.989
+   ],
+   "active": false,
+   "entity": {
+    "name": "Populonia",
+    "wikidata": "Q1231948"
+   }
+  },
+  {
+   "id": "rome",
+   "kind": "city",
+   "label": "Rome",
+   "at": [
+    12.483,
+    41.893
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rome",
+    "wikidata": "Q220"
+   }
+  },
+  {
+   "id": "anyang",
+   "kind": "city",
+   "label": "Anyang",
+   "at": [
+    114.346,
+    36.096
+   ],
+   "active": false,
+   "entity": {
+    "name": "Anyang",
+    "wikidata": "Q324293"
+   }
+  },
+  {
+   "id": "hebi",
+   "kind": "city",
+   "label": "Hebi",
+   "at": [
+    114.289,
+    35.75
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hebi",
+    "wikidata": "Q404301"
+   }
+  },
+  {
+   "id": "persis",
+   "kind": "city",
+   "label": "Persis",
+   "at": [
+    52.0,
+    30.0
+   ],
+   "active": false,
+   "entity": {
+    "name": "Persis",
+    "wikidata": "Q3746183"
+   }
+  },
+  {
+   "id": "kabul",
+   "kind": "site",
+   "label": "Kabul hoard",
+   "at": [
+    69.195,
+    34.515
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kabul hoard",
+    "wikidata": "Q55887438"
+   }
+  },
+  {
+   "id": "pushkalavati",
+   "kind": "city",
+   "label": "Pushkalavati",
+   "at": [
+    71.736,
+    34.168
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pushkalavati",
+    "wikidata": "Q625407"
+   }
+  },
+  {
+   "id": "bhir",
+   "kind": "city",
+   "label": "Bhir Mound",
+   "at": [
+    72.821,
+    33.743
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bhir Mound",
+    "wikidata": "Q854989"
+   }
+  },
+  {
+   "id": "aikhanoum",
+   "kind": "city",
+   "label": "Ai-Khanoum",
+   "at": [
+    69.411,
+    37.166
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ai-Khanoum",
+    "wikidata": "Q857845"
+   }
+  },
+  {
+   "id": "guanzhuang",
+   "kind": "site",
+   "label": "Guanzhuang coin factory",
+   "at": [
+    113.6,
+    34.7
+   ],
+   "entity": {
+    "name": "Guanzhuang coin factory"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "aegean-route",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Coinage crosses the Aegean",
+   "line": [
+    [
+     27.339,
+     37.941
+    ],
+    [
+     26.6675,
+     37.7224
+    ],
+    [
+     26.0,
+     37.5
+    ],
+    [
+     25.2495,
+     37.4524
+    ],
+    [
+     24.5,
+     37.4
+    ],
+    [
+     23.49,
+     37.73
+    ],
+    [
+     23.728,
+     37.984
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "italy-route",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Coinage reaches Magna Graecia",
+   "line": [
+    [
+     23.49,
+     37.73
+    ],
+    [
+     23.3437,
+     37.0651
+    ],
+    [
+     23.2,
+     36.4
+    ],
+    [
+     22.1371,
+     36.5428
+    ],
+    [
+     21.0703,
+     36.6762
+    ],
+    [
+     20.0,
+     36.8
+    ],
+    [
+     19.5121,
+     37.4031
+    ],
+    [
+     19.0164,
+     38.0042
+    ],
+    [
+     18.5124,
+     38.6032
+    ],
+    [
+     18.0,
+     39.2
+    ],
+    [
+     17.702,
+     39.6504
+    ],
+    [
+     17.4,
+     40.1
+    ],
+    [
+     17.243,
+     40.471
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sicily-route",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Coinage reaches Sicily",
+   "line": [
+    [
+     23.2,
+     36.4
+    ],
+    [
+     22.276,
+     36.4357
+    ],
+    [
+     21.3512,
+     36.4643
+    ],
+    [
+     20.4258,
+     36.4857
+    ],
+    [
+     19.5,
+     36.5
+    ],
+    [
+     18.576,
+     36.5357
+    ],
+    [
+     17.6512,
+     36.5643
+    ],
+    [
+     16.7258,
+     36.5857
+    ],
+    [
+     15.8,
+     36.6
+    ],
+    [
+     15.5,
+     36.95
+    ],
+    [
+     15.2875,
+     37.069
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "persia-route",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Coinage from Lydia to the Persian east",
+   "line": [
+    [
+     28.04,
+     38.488
+    ],
+    [
+     28.4717,
+     38.532
+    ],
+    [
+     28.904,
+     38.5745
+    ],
+    [
+     29.3368,
+     38.6153
+    ],
+    [
+     29.77,
+     38.6546
+    ],
+    [
+     30.2037,
+     38.6923
+    ],
+    [
+     30.6379,
+     38.7283
+    ],
+    [
+     31.0725,
+     38.7628
+    ],
+    [
+     31.5075,
+     38.7956
+    ],
+    [
+     31.9429,
+     38.8269
+    ],
+    [
+     32.3787,
+     38.8565
+    ],
+    [
+     32.8148,
+     38.8845
+    ],
+    [
+     33.2512,
+     38.9108
+    ],
+    [
+     33.688,
+     38.9356
+    ],
+    [
+     34.1251,
+     38.9587
+    ],
+    [
+     34.5624,
+     38.9802
+    ],
+    [
+     35.0,
+     39.0
+    ],
+    [
+     35.4344,
+     38.8822
+    ],
+    [
+     35.8674,
+     38.7629
+    ],
+    [
+     36.2989,
+     38.6419
+    ],
+    [
+     36.7289,
+     38.5193
+    ],
+    [
+     37.1575,
+     38.3952
+    ],
+    [
+     37.5846,
+     38.2696
+    ],
+    [
+     38.0102,
+     38.1423
+    ],
+    [
+     38.4343,
+     38.0136
+    ],
+    [
+     38.8569,
+     37.8833
+    ],
+    [
+     39.2781,
+     37.7516
+    ],
+    [
+     39.6977,
+     37.6183
+    ],
+    [
+     40.1158,
+     37.4836
+    ],
+    [
+     40.5324,
+     37.3474
+    ],
+    [
+     40.9475,
+     37.2097
+    ],
+    [
+     41.361,
+     37.0706
+    ],
+    [
+     41.773,
+     36.9301
+    ],
+    [
+     42.1836,
+     36.7881
+    ],
+    [
+     42.5925,
+     36.6448
+    ],
+    [
+     43.0,
+     36.5
+    ],
+    [
+     43.3092,
+     36.2673
+    ],
+    [
+     43.6165,
+     36.0339
+    ],
+    [
+     43.922,
+     35.7997
+    ],
+    [
+     44.2257,
+     35.5647
+    ],
+    [
+     44.5277,
+     35.3289
+    ],
+    [
+     44.8279,
+     35.0924
+    ],
+    [
+     45.1263,
+     34.8552
+    ],
+    [
+     45.423,
+     34.6172
+    ],
+    [
+     45.718,
+     34.3785
+    ],
+    [
+     46.0114,
+     34.1392
+    ],
+    [
+     46.3031,
+     33.8991
+    ],
+    [
+     46.5931,
+     33.6583
+    ],
+    [
+     46.8815,
+     33.4169
+    ],
+    [
+     47.1684,
+     33.1748
+    ],
+    [
+     47.4536,
+     32.9321
+    ],
+    [
+     47.7373,
+     32.6887
+    ],
+    [
+     48.0194,
+     32.4447
+    ],
+    [
+     48.3,
+     32.2
+    ],
+    [
+     48.6435,
+     32.0044
+    ],
+    [
+     48.9856,
+     31.808
+    ],
+    [
+     49.3262,
+     31.6106
+    ],
+    [
+     49.6654,
+     31.4123
+    ],
+    [
+     50.0031,
+     31.2131
+    ],
+    [
+     50.3394,
+     31.0131
+    ],
+    [
+     50.6743,
+     30.8122
+    ],
+    [
+     51.0078,
+     30.6104
+    ],
+    [
+     51.3399,
+     30.4078
+    ],
+    [
+     51.6706,
+     30.2043
+    ],
+    [
+     52.0,
+     30.0
+    ],
+    [
+     52.3809,
+     30.0836
+    ],
+    [
+     52.7624,
+     30.1662
+    ],
+    [
+     53.1446,
+     30.2476
+    ],
+    [
+     53.5274,
+     30.3279
+    ],
+    [
+     53.9108,
+     30.4072
+    ],
+    [
+     54.2949,
+     30.4852
+    ],
+    [
+     54.6795,
+     30.5622
+    ],
+    [
+     55.0648,
+     30.638
+    ],
+    [
+     55.4507,
+     30.7127
+    ],
+    [
+     55.8371,
+     30.7863
+    ],
+    [
+     56.2242,
+     30.8587
+    ],
+    [
+     56.6118,
+     30.9299
+    ],
+    [
+     57.0,
+     31.0
+    ],
+    [
+     57.3231,
+     31.206
+    ],
+    [
+     57.6477,
+     31.4112
+    ],
+    [
+     57.9736,
+     31.6155
+    ],
+    [
+     58.301,
+     31.8191
+    ],
+    [
+     58.6298,
+     32.0218
+    ],
+    [
+     58.9601,
+     32.2236
+    ],
+    [
+     59.2918,
+     32.4246
+    ],
+    [
+     59.6251,
+     32.6247
+    ],
+    [
+     59.9598,
+     32.8239
+    ],
+    [
+     60.296,
+     33.0222
+    ],
+    [
+     60.6337,
+     33.2196
+    ],
+    [
+     60.973,
+     33.4161
+    ],
+    [
+     61.3138,
+     33.6117
+    ],
+    [
+     61.6561,
+     33.8063
+    ],
+    [
+     62.0,
+     34.0
+    ],
+    [
+     62.4205,
+     34.0419
+    ],
+    [
+     62.8414,
+     34.0823
+    ],
+    [
+     63.2628,
+     34.1213
+    ],
+    [
+     63.6845,
+     34.1589
+    ],
+    [
+     64.1065,
+     34.1951
+    ],
+    [
+     64.529,
+     34.2297
+    ],
+    [
+     64.9517,
+     34.263
+    ],
+    [
+     65.3748,
+     34.2948
+    ],
+    [
+     65.7982,
+     34.3251
+    ],
+    [
+     66.2219,
+     34.3539
+    ],
+    [
+     66.6459,
+     34.3814
+    ],
+    [
+     67.0702,
+     34.4073
+    ],
+    [
+     67.4947,
+     34.4318
+    ],
+    [
+     67.9194,
+     34.4548
+    ],
+    [
+     68.3444,
+     34.4763
+    ],
+    [
+     68.7696,
+     34.4964
+    ],
+    [
+     69.195,
+     34.515
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "indus-route",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Coinage into the Indus lands",
+   "line": [
+    [
+     69.195,
+     34.515
+    ],
+    [
+     69.6199,
+     34.4608
+    ],
+    [
+     70.0443,
+     34.4052
+    ],
+    [
+     70.4681,
+     34.3481
+    ],
+    [
+     70.8914,
+     34.2895
+    ],
+    [
+     71.314,
+     34.2295
+    ],
+    [
+     71.736,
+     34.168
+    ],
+    [
+     72.0989,
+     34.0274
+    ],
+    [
+     72.4605,
+     33.8857
+    ],
+    [
+     72.821,
+     33.743
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "bactria-route",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Greek coins into Bactria",
+   "line": [
+    [
+     62.0,
+     34.0
+    ],
+    [
+     62.339,
+     34.2034
+    ],
+    [
+     62.6796,
+     34.4059
+    ],
+    [
+     63.0218,
+     34.6074
+    ],
+    [
+     63.3658,
+     34.8079
+    ],
+    [
+     63.7113,
+     35.0075
+    ],
+    [
+     64.0586,
+     35.2061
+    ],
+    [
+     64.4076,
+     35.4037
+    ],
+    [
+     64.7583,
+     35.6003
+    ],
+    [
+     65.1107,
+     35.7959
+    ],
+    [
+     65.4648,
+     35.9904
+    ],
+    [
+     65.8207,
+     36.1839
+    ],
+    [
+     66.1784,
+     36.3764
+    ],
+    [
+     66.5378,
+     36.5677
+    ],
+    [
+     66.899,
+     36.758
+    ],
+    [
+     67.3158,
+     36.8297
+    ],
+    [
+     67.7333,
+     36.8999
+    ],
+    [
+     68.1516,
+     36.9686
+    ],
+    [
+     68.5707,
+     37.0359
+    ],
+    [
+     68.9905,
+     37.1017
+    ],
+    [
+     69.411,
+     37.166
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "henan-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Henan bronze coinage",
+   "area": [
+    [
+     114.0817,
+     34.488
+    ],
+    [
+     113.7697,
+     34.2727
+    ],
+    [
+     113.4619,
+     34.265
+    ],
+    [
+     113.1348,
+     34.4644
+    ],
+    [
+     113.0651,
+     34.7951
+    ],
+    [
+     113.8869,
+     36.351
+    ],
+    [
+     114.1315,
+     36.5111
+    ],
+    [
+     114.4453,
+     36.5385
+    ],
+    [
+     114.6429,
+     36.4767
+    ],
+    [
+     114.8509,
+     36.2861
+    ],
+    [
+     114.9017,
+     36.1207
+    ],
+    [
+     114.8378,
+     35.6894
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  },
+  {
+   "id": "lydia-area",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Lydian and Ionian electrum",
+   "area": [
+    [
+     27.7006,
+     37.6544
+    ],
+    [
+     27.3338,
+     37.5363
+    ],
+    [
+     27.1363,
+     37.5694
+    ],
+    [
+     26.907,
+     37.7234
+    ],
+    [
+     26.4248,
+     38.6905
+    ],
+    [
+     26.4661,
+     38.9318
+    ],
+    [
+     26.6786,
+     39.1107
+    ],
+    [
+     26.9854,
+     39.1619
+    ],
+    [
+     28.1988,
+     38.8732
+    ],
+    [
+     28.5091,
+     38.6591
+    ],
+    [
+     28.5569,
+     38.4984
+    ],
+    [
+     28.469,
+     38.263
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "g"
+  },
+  {
+   "id": "gandhara-area",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Coins of Gandhara",
+   "area": [
+    [
+     73.032,
+     34.1078
+    ],
+    [
+     73.2416,
+     33.9473
+    ],
+    [
+     73.2909,
+     33.6384
+    ],
+    [
+     73.0623,
+     33.3918
+    ],
+    [
+     72.7863,
+     33.3394
+    ],
+    [
+     68.9933,
+     34.1462
+    ],
+    [
+     68.7399,
+     34.3637
+    ],
+    [
+     68.7125,
+     34.5915
+    ],
+    [
+     68.9111,
+     34.8455
+    ],
+    [
+     69.2694,
+     34.915
+    ],
+    [
+     71.8222,
+     34.5664
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  }
+ ],
+ "steps": [
+  {
+   "id": "china-henan",
+   "title": "Bronze coins in Henan",
+   "time": "c. 640-550 BC",
+   "narrative": "In China a coin factory at Guanzhuang in Henan made shovel-shaped bronze coins between about 640 and 550 BC. It is the oldest securely dated minting site known. Money here had a long local ancestry: in the late Bronze Age, standardised cast tokens were made as bronze copies of cowrie shells, an earlier Chinese currency, such as those found in a tomb near Anyang. The Henan coins were spade-shaped bronze pieces, a different form from the electrum pieces of western Anatolia of the same generations.",
+   "date": {
+    "year": -640,
+    "end": {
+     "year": -550
+    }
+   },
+   "camera": {
+    "center": [
+     114.0,
+     35.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Zhou dynasty",
+     "wikidata": "Q35216",
+     "role": "state of the age",
+     "show": true
+    }
+   ],
+   "features": {
+    "henan-area": {
+     "active": true,
+     "area": [
+      [
+       114.0817,
+       34.488
+      ],
+      [
+       113.7697,
+       34.2727
+      ],
+      [
+       113.4619,
+       34.265
+      ],
+      [
+       113.1348,
+       34.4644
+      ],
+      [
+       113.0651,
+       34.7951
+      ],
+      [
+       113.8869,
+       36.351
+      ],
+      [
+       114.1315,
+       36.5111
+      ],
+      [
+       114.4453,
+       36.5385
+      ],
+      [
+       114.6429,
+       36.4767
+      ],
+      [
+       114.8509,
+       36.2861
+      ],
+      [
+       114.9017,
+       36.1207
+      ],
+      [
+       114.8378,
+       35.6894
+      ]
+     ]
+    },
+    "guanzhuang": {
+     "active": true
+    },
+    "anyang": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "lydia",
+   "title": "Electrum in Lydia and Ionia",
+   "time": "c. 625-600 BC",
+   "narrative": "The earliest coins known in the west were struck in electrum, a natural gold and silver alloy, in the kingdom of Lydia and the Greek cities of Ionia. Their dating rests mainly on the foundation deposit of the Artemis temple at Ephesus, assigned to 625 to 600 BC, which held coins stamped with the name Phanes. Most early pieces bear only an animal. The first Lydian issues may belong to the reign of Gyges and are more certainly those of Alyattes. Even the smallest were worth too much for everyday purchases.",
+   "date": {
+    "year": -625,
+    "end": {
+     "year": -600
+    }
+   },
+   "camera": {
+    "center": [
+     27.5,
+     38.3
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Lydia",
+     "wikidata": "Q620765",
+     "role": "home of the first electrum coins",
+     "show": true
+    },
+    {
+     "name": "Ephesus",
+     "wikidata": "Q47611",
+     "role": "site of the earliest deposit"
+    },
+    {
+     "name": "Alyattes of Lydia",
+     "wikidata": "Q299551",
+     "role": "issuer of electrum coins"
+    }
+   ],
+   "features": {
+    "lydia-area": {
+     "active": true,
+     "area": [
+      [
+       27.7006,
+       37.6544
+      ],
+      [
+       27.3338,
+       37.5363
+      ],
+      [
+       27.1363,
+       37.5694
+      ],
+      [
+       26.907,
+       37.7234
+      ],
+      [
+       26.4248,
+       38.6905
+      ],
+      [
+       26.4661,
+       38.9318
+      ],
+      [
+       26.6786,
+       39.1107
+      ],
+      [
+       26.9854,
+       39.1619
+      ],
+      [
+       28.1988,
+       38.8732
+      ],
+      [
+       28.5091,
+       38.6591
+      ],
+      [
+       28.5569,
+       38.4984
+      ],
+      [
+       28.469,
+       38.263
+      ]
+     ]
+    },
+    "sardis": {
+     "active": true
+    },
+    "ephesus": {
+     "active": true
+    },
+    "cyme": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ionia-aegina",
+   "title": "The Greek cities take it up",
+   "time": "c. 600-480 BC",
+   "narrative": "Ionian Greeks minted small silver fractions in the late sixth century BC, probably the first coins used for retail on a large scale. Aristotle and Pollux name Hermodike of Cyme as the first issuer of Greek coinage, one of several rival ancient claims. Aegina is another candidate for the earliest coins, with its turtle coins put at about 700 BC. Athens and Corinth were striking by at least the late sixth century BC. Coins spread rapidly in the sixth and fifth centuries BC.",
+   "date": {
+    "year": -600,
+    "end": {
+     "year": -480
+    }
+   },
+   "camera": {
+    "center": [
+     25.0,
+     38.0
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Ancient Greece",
+     "wikidata": "Q11772",
+     "role": "cities that adopted coinage",
+     "show": true
+    },
+    {
+     "name": "Ionians",
+     "wikidata": "Q465331",
+     "role": "minted small silver fractions"
+    }
+   ],
+   "features": {
+    "aegean-route": {
+     "active": true,
+     "line": [
+      [
+       27.339,
+       37.941
+      ],
+      [
+       27.0028,
+       37.8322
+      ],
+      [
+       26.6675,
+       37.7224
+      ],
+      [
+       26.3333,
+       37.6117
+      ],
+      [
+       26.0,
+       37.5
+      ],
+      [
+       25.6246,
+       37.4768
+      ],
+      [
+       25.2495,
+       37.4524
+      ],
+      [
+       24.8746,
+       37.4268
+      ],
+      [
+       24.5,
+       37.4
+      ],
+      [
+       24.1643,
+       37.511
+      ],
+      [
+       23.8277,
+       37.621
+      ],
+      [
+       23.49,
+       37.73
+      ]
+     ]
+    },
+    "aegina": {
+     "active": true
+    },
+    "athens": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "croesus",
+   "title": "Croesus and the gold coin",
+   "time": "c. 560-546 BC",
+   "narrative": "Croesus, Lydia's last king, is credited with the Croeseid, the first true gold coin of standard purity for general circulation, and with the first bimetallic system of gold and silver, about 550 BC. In Persia coinage was still unknown in the early sixth century BC: trade relied on barter and silver bullion, and bars of silver seem to have served as money in Central Asia from the sixth century BC. Greek writers made Croesus a byword for wealth. His capital, Sardis, was the most prolific mint of the early electrum coins.",
+   "date": {
+    "year": -560,
+    "end": {
+     "year": -546
+    }
+   },
+   "camera": {
+    "center": [
+     28.0,
+     38.5
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Lydia",
+     "wikidata": "Q620765",
+     "role": "kingdom of Croesus",
+     "show": true
+    },
+    {
+     "name": "Croesus",
+     "wikidata": "Q184462",
+     "role": "king who issued gold and silver coins"
+    }
+   ],
+   "features": {
+    "lydia-area": {
+     "area": [
+      [
+       27.3678,
+       37.4019
+      ],
+      [
+       26.9658,
+       37.4893
+      ],
+      [
+       26.7668,
+       37.6465
+      ],
+      [
+       26.2547,
+       38.6668
+      ],
+      [
+       26.3798,
+       39.0813
+      ],
+      [
+       26.7173,
+       39.2711
+      ],
+      [
+       27.1349,
+       39.276
+      ],
+      [
+       30.2186,
+       38.5115
+      ],
+      [
+       30.4558,
+       38.4035
+      ],
+      [
+       30.6653,
+       38.1297
+      ],
+      [
+       30.5797,
+       37.7142
+      ],
+      [
+       30.1446,
+       37.4727
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "west-greeks",
+   "title": "Greek colonies in southern Italy",
+   "time": "c. 550-510 BC",
+   "narrative": "The Greek colonies of southern Italy, Magna Graecia, began to strike coins between about 550 and 510 BC; Paestum, Croton, Sybaris, Caulonia, Metapontum and Taranto were among the first. A different view, from Amisano, puts the start of Etruscan coinage at Populonia in about 560 or 550 BC and credits the Etruscans with bringing the coin to Italy, accepting Herodotus's account of a Lydian origin for the Etruscans. Syracuse in Sicily later became one of the great mints.",
+   "date": {
+    "year": -550,
+    "end": {
+     "year": -510
+    }
+   },
+   "camera": {
+    "center": [
+     15.0,
+     39.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Taranto",
+     "wikidata": "Q13498",
+     "role": "early mint"
+    },
+    {
+     "name": "Ancient Greece",
+     "wikidata": "Q11772",
+     "role": "colonial founders",
+     "show": true
+    }
+   ],
+   "features": {
+    "italy-route": {
+     "active": true,
+     "line": [
+      [
+       23.49,
+       37.73
+      ],
+      [
+       23.4165,
+       37.3976
+      ],
+      [
+       23.3437,
+       37.0651
+      ],
+      [
+       23.2716,
+       36.7326
+      ],
+      [
+       23.2,
+       36.4
+      ],
+      [
+       22.8019,
+       36.4547
+      ],
+      [
+       22.4032,
+       36.508
+      ],
+      [
+       22.0039,
+       36.56
+      ],
+      [
+       21.6041,
+       36.6107
+      ],
+      [
+       21.2039,
+       36.66
+      ],
+      [
+       20.8031,
+       36.708
+      ],
+      [
+       20.4018,
+       36.7547
+      ],
+      [
+       20.0,
+       36.8
+      ],
+      [
+       19.757,
+       37.1018
+      ],
+      [
+       19.5121,
+       37.4031
+      ],
+      [
+       19.2653,
+       37.7039
+      ],
+      [
+       19.0164,
+       38.0042
+      ],
+      [
+       18.7654,
+       38.304
+      ],
+      [
+       18.5124,
+       38.6032
+      ],
+      [
+       18.2573,
+       38.9019
+      ],
+      [
+       18.0,
+       39.2
+      ],
+      [
+       17.8017,
+       39.5003
+      ],
+      [
+       17.6017,
+       39.8003
+      ],
+      [
+       17.4,
+       40.1
+      ],
+      [
+       17.3217,
+       40.2855
+      ],
+      [
+       17.243,
+       40.471
+      ]
+     ]
+    },
+    "taranto": {
+     "active": true
+    },
+    "populonia": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "persia",
+   "title": "Cyrus takes the coin to Persia",
+   "time": "from 546 BC",
+   "narrative": "When Cyrus the Great conquered Lydia and defeated Croesus, he gained a land where coinage had circulated for about fifty years. His own realm did not know coins. He seems at first to have kept striking Lydia's lion-and-bull coinage. Distinctly Achaemenid coins came later, issued from between 520 and 450 BC until 330 BC: the gold daric and the silver siglos, which together formed the bimetallic standard of the Persian empire.",
+   "date": {
+    "year": -546,
+    "end": {
+     "year": -330
+    }
+   },
+   "camera": {
+    "center": [
+     48.0,
+     36.0
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Achaemenid Empire",
+     "wikidata": "Q389688",
+     "role": "adopter and spreader of coinage",
+     "show": true
+    },
+    {
+     "name": "Cyrus the Great",
+     "wikidata": "Q8423",
+     "role": "conqueror of Lydia"
+    },
+    {
+     "name": "Daric",
+     "wikidata": "Q1346045",
+     "role": "gold coin of the empire"
+    }
+   ],
+   "features": {
+    "persia-route": {
+     "active": true,
+     "line": [
+      [
+       28.04,
+       38.488
+      ],
+      [
+       28.4717,
+       38.532
+      ],
+      [
+       28.904,
+       38.5745
+      ],
+      [
+       29.3368,
+       38.6153
+      ],
+      [
+       29.77,
+       38.6546
+      ],
+      [
+       30.2037,
+       38.6923
+      ],
+      [
+       30.6379,
+       38.7283
+      ],
+      [
+       31.0725,
+       38.7628
+      ],
+      [
+       31.5075,
+       38.7956
+      ],
+      [
+       31.9429,
+       38.8269
+      ],
+      [
+       32.3787,
+       38.8565
+      ],
+      [
+       32.8148,
+       38.8845
+      ],
+      [
+       33.2512,
+       38.9108
+      ],
+      [
+       33.688,
+       38.9356
+      ],
+      [
+       34.1251,
+       38.9587
+      ],
+      [
+       34.5624,
+       38.9802
+      ],
+      [
+       35.0,
+       39.0
+      ],
+      [
+       35.4344,
+       38.8822
+      ],
+      [
+       35.8674,
+       38.7629
+      ],
+      [
+       36.2989,
+       38.6419
+      ],
+      [
+       36.7289,
+       38.5193
+      ],
+      [
+       37.1575,
+       38.3952
+      ],
+      [
+       37.5846,
+       38.2696
+      ],
+      [
+       38.0102,
+       38.1423
+      ],
+      [
+       38.4343,
+       38.0136
+      ],
+      [
+       38.8569,
+       37.8833
+      ],
+      [
+       39.2781,
+       37.7516
+      ],
+      [
+       39.6977,
+       37.6183
+      ],
+      [
+       40.1158,
+       37.4836
+      ],
+      [
+       40.5324,
+       37.3474
+      ],
+      [
+       40.9475,
+       37.2097
+      ],
+      [
+       41.361,
+       37.0706
+      ],
+      [
+       41.773,
+       36.9301
+      ],
+      [
+       42.1836,
+       36.7881
+      ],
+      [
+       42.5925,
+       36.6448
+      ],
+      [
+       43.0,
+       36.5
+      ],
+      [
+       43.3092,
+       36.2673
+      ],
+      [
+       43.6165,
+       36.0339
+      ],
+      [
+       43.922,
+       35.7997
+      ],
+      [
+       44.2257,
+       35.5647
+      ],
+      [
+       44.5277,
+       35.3289
+      ],
+      [
+       44.8279,
+       35.0924
+      ],
+      [
+       45.1263,
+       34.8552
+      ],
+      [
+       45.423,
+       34.6172
+      ],
+      [
+       45.718,
+       34.3785
+      ],
+      [
+       46.0114,
+       34.1392
+      ],
+      [
+       46.3031,
+       33.8991
+      ],
+      [
+       46.5931,
+       33.6583
+      ],
+      [
+       46.8815,
+       33.4169
+      ],
+      [
+       47.1684,
+       33.1748
+      ],
+      [
+       47.4536,
+       32.9321
+      ],
+      [
+       47.7373,
+       32.6887
+      ],
+      [
+       48.0194,
+       32.4447
+      ],
+      [
+       48.3,
+       32.2
+      ],
+      [
+       48.6435,
+       32.0044
+      ],
+      [
+       48.9856,
+       31.808
+      ],
+      [
+       49.3262,
+       31.6106
+      ],
+      [
+       49.6654,
+       31.4123
+      ],
+      [
+       50.0031,
+       31.2131
+      ],
+      [
+       50.3394,
+       31.0131
+      ],
+      [
+       50.6743,
+       30.8122
+      ],
+      [
+       51.0078,
+       30.6104
+      ],
+      [
+       51.3399,
+       30.4078
+      ],
+      [
+       51.6706,
+       30.2043
+      ],
+      [
+       52.0,
+       30.0
+      ]
+     ]
+    },
+    "persis": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "indus",
+   "title": "Achaemenid coins reach the Indus",
+   "time": "c. 515-380 BC",
+   "narrative": "Darius I conquered the Indus valley about 515 BC and set up an Achaemenid administration. The Kabul hoard, deposited about 380 BC, held many Achaemenid and Greek coins of the fifth and fourth centuries BC, alongside local silver pieces struck by authorities under Persian rule. Several of these copy western designs: facing bull heads, a stag, or Persian column capitals, with an incuse punch on the back. More Achaemenid coins turned up at Pushkalavati and Bhir Mound.",
+   "date": {
+    "year": -515,
+    "end": {
+     "year": -380
+    }
+   },
+   "camera": {
+    "center": [
+     66.0,
+     35.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Achaemenid Empire",
+     "wikidata": "Q389688",
+     "role": "rulers of the Indus valley",
+     "show": true
+    },
+    {
+     "name": "Kabul hoard",
+     "wikidata": "Q55887438",
+     "role": "hoard of Achaemenid, Greek and local coins"
+    },
+    {
+     "name": "Gandhara",
+     "wikidata": "Q213651",
+     "role": "region of the find sites"
+    }
+   ],
+   "features": {
+    "persia-route": {
+     "line": [
+      [
+       28.04,
+       38.488
+      ],
+      [
+       28.4717,
+       38.532
+      ],
+      [
+       28.904,
+       38.5745
+      ],
+      [
+       29.3368,
+       38.6153
+      ],
+      [
+       29.77,
+       38.6546
+      ],
+      [
+       30.2037,
+       38.6923
+      ],
+      [
+       30.6379,
+       38.7283
+      ],
+      [
+       31.0725,
+       38.7628
+      ],
+      [
+       31.5075,
+       38.7956
+      ],
+      [
+       31.9429,
+       38.8269
+      ],
+      [
+       32.3787,
+       38.8565
+      ],
+      [
+       32.8148,
+       38.8845
+      ],
+      [
+       33.2512,
+       38.9108
+      ],
+      [
+       33.688,
+       38.9356
+      ],
+      [
+       34.1251,
+       38.9587
+      ],
+      [
+       34.5624,
+       38.9802
+      ],
+      [
+       35.0,
+       39.0
+      ],
+      [
+       35.4344,
+       38.8822
+      ],
+      [
+       35.8674,
+       38.7629
+      ],
+      [
+       36.2989,
+       38.6419
+      ],
+      [
+       36.7289,
+       38.5193
+      ],
+      [
+       37.1575,
+       38.3952
+      ],
+      [
+       37.5846,
+       38.2696
+      ],
+      [
+       38.0102,
+       38.1423
+      ],
+      [
+       38.4343,
+       38.0136
+      ],
+      [
+       38.8569,
+       37.8833
+      ],
+      [
+       39.2781,
+       37.7516
+      ],
+      [
+       39.6977,
+       37.6183
+      ],
+      [
+       40.1158,
+       37.4836
+      ],
+      [
+       40.5324,
+       37.3474
+      ],
+      [
+       40.9475,
+       37.2097
+      ],
+      [
+       41.361,
+       37.0706
+      ],
+      [
+       41.773,
+       36.9301
+      ],
+      [
+       42.1836,
+       36.7881
+      ],
+      [
+       42.5925,
+       36.6448
+      ],
+      [
+       43.0,
+       36.5
+      ],
+      [
+       43.3092,
+       36.2673
+      ],
+      [
+       43.6165,
+       36.0339
+      ],
+      [
+       43.922,
+       35.7997
+      ],
+      [
+       44.2257,
+       35.5647
+      ],
+      [
+       44.5277,
+       35.3289
+      ],
+      [
+       44.8279,
+       35.0924
+      ],
+      [
+       45.1263,
+       34.8552
+      ],
+      [
+       45.423,
+       34.6172
+      ],
+      [
+       45.718,
+       34.3785
+      ],
+      [
+       46.0114,
+       34.1392
+      ],
+      [
+       46.3031,
+       33.8991
+      ],
+      [
+       46.5931,
+       33.6583
+      ],
+      [
+       46.8815,
+       33.4169
+      ],
+      [
+       47.1684,
+       33.1748
+      ],
+      [
+       47.4536,
+       32.9321
+      ],
+      [
+       47.7373,
+       32.6887
+      ],
+      [
+       48.0194,
+       32.4447
+      ],
+      [
+       48.3,
+       32.2
+      ],
+      [
+       48.6435,
+       32.0044
+      ],
+      [
+       48.9856,
+       31.808
+      ],
+      [
+       49.3262,
+       31.6106
+      ],
+      [
+       49.6654,
+       31.4123
+      ],
+      [
+       50.0031,
+       31.2131
+      ],
+      [
+       50.3394,
+       31.0131
+      ],
+      [
+       50.6743,
+       30.8122
+      ],
+      [
+       51.0078,
+       30.6104
+      ],
+      [
+       51.3399,
+       30.4078
+      ],
+      [
+       51.6706,
+       30.2043
+      ],
+      [
+       52.0,
+       30.0
+      ],
+      [
+       52.3809,
+       30.0836
+      ],
+      [
+       52.7624,
+       30.1662
+      ],
+      [
+       53.1446,
+       30.2476
+      ],
+      [
+       53.5274,
+       30.3279
+      ],
+      [
+       53.9108,
+       30.4072
+      ],
+      [
+       54.2949,
+       30.4852
+      ],
+      [
+       54.6795,
+       30.5622
+      ],
+      [
+       55.0648,
+       30.638
+      ],
+      [
+       55.4507,
+       30.7127
+      ],
+      [
+       55.8371,
+       30.7863
+      ],
+      [
+       56.2242,
+       30.8587
+      ],
+      [
+       56.6118,
+       30.9299
+      ],
+      [
+       57.0,
+       31.0
+      ],
+      [
+       57.3231,
+       31.206
+      ],
+      [
+       57.6477,
+       31.4112
+      ],
+      [
+       57.9736,
+       31.6155
+      ],
+      [
+       58.301,
+       31.8191
+      ],
+      [
+       58.6298,
+       32.0218
+      ],
+      [
+       58.9601,
+       32.2236
+      ],
+      [
+       59.2918,
+       32.4246
+      ],
+      [
+       59.6251,
+       32.6247
+      ],
+      [
+       59.9598,
+       32.8239
+      ],
+      [
+       60.296,
+       33.0222
+      ],
+      [
+       60.6337,
+       33.2196
+      ],
+      [
+       60.973,
+       33.4161
+      ],
+      [
+       61.3138,
+       33.6117
+      ],
+      [
+       61.6561,
+       33.8063
+      ],
+      [
+       62.0,
+       34.0
+      ],
+      [
+       62.4205,
+       34.0419
+      ],
+      [
+       62.8414,
+       34.0823
+      ],
+      [
+       63.2628,
+       34.1213
+      ],
+      [
+       63.6845,
+       34.1589
+      ],
+      [
+       64.1065,
+       34.1951
+      ],
+      [
+       64.529,
+       34.2297
+      ],
+      [
+       64.9517,
+       34.263
+      ],
+      [
+       65.3748,
+       34.2948
+      ],
+      [
+       65.7982,
+       34.3251
+      ],
+      [
+       66.2219,
+       34.3539
+      ],
+      [
+       66.6459,
+       34.3814
+      ],
+      [
+       67.0702,
+       34.4073
+      ],
+      [
+       67.4947,
+       34.4318
+      ],
+      [
+       67.9194,
+       34.4548
+      ],
+      [
+       68.3444,
+       34.4763
+      ],
+      [
+       68.7696,
+       34.4964
+      ],
+      [
+       69.195,
+       34.515
+      ]
+     ]
+    },
+    "indus-route": {
+     "active": true,
+     "line": [
+      [
+       69.195,
+       34.515
+      ],
+      [
+       69.6199,
+       34.4608
+      ],
+      [
+       70.0443,
+       34.4052
+      ],
+      [
+       70.4681,
+       34.3481
+      ],
+      [
+       70.8914,
+       34.2895
+      ],
+      [
+       71.314,
+       34.2295
+      ],
+      [
+       71.736,
+       34.168
+      ],
+      [
+       72.0989,
+       34.0274
+      ],
+      [
+       72.4605,
+       33.8857
+      ],
+      [
+       72.821,
+       33.743
+      ]
+     ]
+    },
+    "gandhara-area": {
+     "active": true,
+     "area": [
+      [
+       73.032,
+       34.1078
+      ],
+      [
+       73.2416,
+       33.9473
+      ],
+      [
+       73.2909,
+       33.6384
+      ],
+      [
+       73.0623,
+       33.3918
+      ],
+      [
+       72.7863,
+       33.3394
+      ],
+      [
+       68.9933,
+       34.1462
+      ],
+      [
+       68.7399,
+       34.3637
+      ],
+      [
+       68.7125,
+       34.5915
+      ],
+      [
+       68.9111,
+       34.8455
+      ],
+      [
+       69.2694,
+       34.915
+      ],
+      [
+       71.8222,
+       34.5664
+      ]
+     ]
+    },
+    "kabul": {
+     "active": true
+    },
+    "pushkalavati": {
+     "active": true
+    },
+    "bhir": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "classical",
+   "title": "Fine coins and ruler portraits",
+   "time": "c. 480-440 BC",
+   "narrative": "In the classical period Greek cities struck gold and silver of high craft, with a god or hero on one side and the city's emblem on the other, and began to put the city's name on them. Syracuse made the silver decadrachm that many collectors rank as the best coin of antiquity. Lycia in the fifth century BC was the first to show actual rulers. Themistocles, as governor of Magnesia for the Persians about 465 to 459 BC, is a slightly earlier candidate, although some think his coin shows Zeus.",
+   "date": {
+    "year": -480,
+    "end": {
+     "year": -440
+    }
+   },
+   "camera": {
+    "center": [
+     20.0,
+     38.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Syracuse",
+     "wikidata": "Q13670",
+     "role": "mint of the decadrachm"
+    },
+    {
+     "name": "Themistocles",
+     "wikidata": "Q179552",
+     "role": "governor of Magnesia"
+    },
+    {
+     "name": "Ancient Greece",
+     "wikidata": "Q11772",
+     "role": "mint cities",
+     "show": true
+    }
+   ],
+   "features": {
+    "sicily-route": {
+     "active": true,
+     "line": [
+      [
+       23.2,
+       36.4
+      ],
+      [
+       22.7894,
+       36.4167
+      ],
+      [
+       22.3787,
+       36.4321
+      ],
+      [
+       21.9678,
+       36.446
+      ],
+      [
+       21.5568,
+       36.4585
+      ],
+      [
+       21.1456,
+       36.4697
+      ],
+      [
+       20.7343,
+       36.4794
+      ],
+      [
+       20.323,
+       36.4877
+      ],
+      [
+       19.9115,
+       36.4945
+      ],
+      [
+       19.5,
+       36.5
+      ],
+      [
+       19.0894,
+       36.5168
+      ],
+      [
+       18.6787,
+       36.5321
+      ],
+      [
+       18.2678,
+       36.546
+      ],
+      [
+       17.8568,
+       36.5586
+      ],
+      [
+       17.4456,
+       36.5697
+      ],
+      [
+       17.0343,
+       36.5794
+      ],
+      [
+       16.623,
+       36.5877
+      ],
+      [
+       16.2115,
+       36.5945
+      ],
+      [
+       15.8,
+       36.6
+      ],
+      [
+       15.6503,
+       36.7751
+      ],
+      [
+       15.5,
+       36.95
+      ],
+      [
+       15.2875,
+       37.069
+      ]
+     ]
+    },
+    "syracuse": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "punch-marked",
+   "title": "Punch-marked coins in India",
+   "time": "c. 400-300 BC",
+   "narrative": "The karshapana is the earliest punch-marked coin found in India, made from at least the middle of the fourth century BC and possibly as early as 575 BC. Its makers were influenced by coins of Gandhara under the Achaemenids, such as those of the Kabul hoard and the finds at Pushkalavati and Bhir Mound. Numismatist Joe Cribb argues that the idea of coinage and the punch-marking technique came into India from the Achaemenid empire in the fourth century BC; many Indian scholars instead see coinage in the Gangetic plains as an indigenous development.",
+   "date": {
+    "year": -400,
+    "end": {
+     "year": -300
+    }
+   },
+   "camera": {
+    "center": [
+     72.0,
+     33.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Karshapana",
+     "wikidata": "Q1721142",
+     "role": "earliest punch-marked coin of India"
+    },
+    {
+     "name": "Gandhara",
+     "wikidata": "Q213651",
+     "role": "source of the model coins"
+    }
+   ],
+   "features": {
+    "gandhara-area": {
+     "area": [
+      [
+       74.5938,
+       31.1798
+      ],
+      [
+       74.6126,
+       30.8778
+      ],
+      [
+       74.3474,
+       30.5505
+      ],
+      [
+       74.0122,
+       30.4606
+      ],
+      [
+       73.5783,
+       30.6004
+      ],
+      [
+       68.7789,
+       34.0992
+      ],
+      [
+       68.5425,
+       34.4713
+      ],
+      [
+       68.6255,
+       34.7827
+      ],
+      [
+       68.9092,
+       35.0007
+      ],
+      [
+       69.2943,
+       35.0482
+      ],
+      [
+       71.851,
+       34.6992
+      ],
+      [
+       73.2101,
+       34.1755
+      ],
+      [
+       73.4311,
+       33.9283
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "china-round",
+   "title": "Round coins in China",
+   "time": "from c. 350 BC",
+   "narrative": "Round coins appeared in China in the fourth century BC and circulated in both the spade-money and the knife-money areas of the Zhou period from about 350 BC. Those of the spade area have a round hole and are given in jin and liang; those of the knife area have a square hole and are given in hua. Finds show that most kinds of knives, spades and rounds circulated together. A hoard near Hebi in northern Henan, found in 1981, held 3,537 Gong spades and 1,180 round coins, among other types. Qin Shi Huang adopted the round coin for all China late in the third century BC.",
+   "date": {
+    "year": -350,
+    "end": {
+     "year": -221
+    }
+   },
+   "camera": {
+    "center": [
+     112.0,
+     36.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Zhou dynasty",
+     "wikidata": "Q35216",
+     "role": "age of spade, knife and round money",
+     "show": true
+    },
+    {
+     "name": "Qin dynasty",
+     "wikidata": "Q7183",
+     "role": "unifier of the coinage",
+     "show": true
+    }
+   ],
+   "features": {
+    "henan-area": {
+     "area": [
+      [
+       114.3695,
+       34.3599
+      ],
+      [
+       114.0306,
+       34.0744
+      ],
+      [
+       113.5611,
+       33.9813
+      ],
+      [
+       111.8128,
+       34.2973
+      ],
+      [
+       111.2578,
+       34.6175
+      ],
+      [
+       111.1452,
+       35.1683
+      ],
+      [
+       111.5502,
+       35.6187
+      ],
+      [
+       113.9084,
+       36.7234
+      ],
+      [
+       114.6076,
+       36.784
+      ],
+      [
+       115.1429,
+       36.4196
+      ],
+      [
+       115.2274,
+       35.9975
+      ],
+      [
+       115.1298,
+       35.5249
+      ]
+     ]
+    },
+    "hebi": {
+     "active": true
+    },
+    "anyang": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "hellenistic",
+   "title": "Greek coins in Bactria",
+   "time": "c. 320-200 BC",
+   "narrative": "After Alexander the Great, Greek-speaking kingdoms spread from Egypt and Syria to Iran, Afghanistan and northwestern India. Greek traders carried Greek coins over this wide area and the new kingdoms soon struck their own, larger, more mass-produced and more often in gold. Some Greco-Bactrian coins, and those of their Indo-Greek successors in India, are counted among the finest of Greek numismatic art, with portraits of individual character. At Ai-Khanoum in Bactria, a city probably founded between 300 and 285 BC on the orders of Seleucus I or his son Antiochus I, a mint was likely opened around 285 BC.",
+   "date": {
+    "year": -320,
+    "end": {
+     "year": -200
+    }
+   },
+   "camera": {
+    "center": [
+     66.0,
+     36.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Greco-Bactrian Kingdom",
+     "wikidata": "Q488880",
+     "role": "Greek kingdom of Bactria",
+     "show": true
+    },
+    {
+     "name": "Ai-Khanoum",
+     "wikidata": "Q857845",
+     "role": "Greek city in Bactria"
+    }
+   ],
+   "features": {
+    "bactria-route": {
+     "active": true,
+     "line": [
+      [
+       62.0,
+       34.0
+      ],
+      [
+       62.339,
+       34.2034
+      ],
+      [
+       62.6796,
+       34.4059
+      ],
+      [
+       63.0218,
+       34.6074
+      ],
+      [
+       63.3658,
+       34.8079
+      ],
+      [
+       63.7113,
+       35.0075
+      ],
+      [
+       64.0586,
+       35.2061
+      ],
+      [
+       64.4076,
+       35.4037
+      ],
+      [
+       64.7583,
+       35.6003
+      ],
+      [
+       65.1107,
+       35.7959
+      ],
+      [
+       65.4648,
+       35.9904
+      ],
+      [
+       65.8207,
+       36.1839
+      ],
+      [
+       66.1784,
+       36.3764
+      ],
+      [
+       66.5378,
+       36.5677
+      ],
+      [
+       66.899,
+       36.758
+      ],
+      [
+       67.3158,
+       36.8297
+      ],
+      [
+       67.7333,
+       36.8999
+      ],
+      [
+       68.1516,
+       36.9686
+      ],
+      [
+       68.5707,
+       37.0359
+      ],
+      [
+       68.9905,
+       37.1017
+      ],
+      [
+       69.411,
+       37.166
+      ]
+     ]
+    },
+    "aikhanoum": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "rome",
+   "title": "Coins reach Rome",
+   "time": "c. 290-200 BC",
+   "narrative": "Rome came late to coinage. Its currency drew on central Italy's resources: bronze was plentiful and silver scarce. The Roman Republic began with a few silver coins apparently devised for trade with the Celts of northern Italy and the Greek cities of the south, and with heavy cast bronze pieces for use at home. The first crude, heavy cast bronzes were issued about 289 BC. By then, coins that began as electrum pieces in Anatolia circulated from southern Italy to Bactria, and in China knives, spades and round coins were in use.",
+   "date": {
+    "year": -290,
+    "end": {
+     "year": -200
+    }
+   },
+   "camera": {
+    "center": [
+     13.0,
+     41.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Rome",
+     "wikidata": "Q220",
+     "role": "city that began to issue coins"
+    }
+   ],
+   "features": {
+    "rome": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

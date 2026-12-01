@@ -1,0 +1,3359 @@
+{
+ "schema": 3,
+ "slug": "wars-of-the-roses",
+ "kind": "war",
+ "entity": {
+  "name": "Wars of the Roses",
+  "wikidata": "Q127751"
+ },
+ "title": "The Wars of the Roses, 1455-1487",
+ "date_label": "1455-1487",
+ "year": 1455,
+ "period": {
+  "start": {
+   "year": 1455,
+   "month": 5
+  },
+  "end": {
+   "year": 1487,
+   "month": 6
+  }
+ },
+ "camera": {
+  "center": [
+   -1.8,
+   52.7
+  ],
+  "zoom": 5.2
+ },
+ "intro": "Between 1455 and 1487 two branches of the Plantagenet family, York and Lancaster, fought for the English\n            crown. The troubles behind it were the strains of the Hundred Years' War, powerful nobles with private\n            retinues, and the mental instability of Henry VI of Lancaster, which revived the interest of his cousin\n            Richard, Duke of York, in a claim to the throne. Fighting began at St Albans in 1455. It then ran through a\n            Yorkist triumph at Towton, Warwick's rebellion and the brief restoration of Henry in 1470, and Edward IV's\n            recovery of the throne at Barnet and Tewkesbury. It ended after Richard III's death at Bosworth and the\n            defeat of a Yorkist pretender at Stoke Field.",
+ "outcome": "The Tudors won. Henry VII took the throne at Bosworth in 1485, united the rival houses by marrying\n            Elizabeth of York, and in 1487 defeated the remaining Yorkist opposition at Stoke Field.",
+ "uncertainty": "Army routes, the positions of units between battles, Ravenspurn (placed at Spurn Head, since its\n            site is lost to the sea), Middleham and the Channel and Irish Sea crossings are reconstructions. York's\n            army at the first St Albans is put at 3,000 to 7,000, and also at 3,000. Mortimer's Cross is dated\n            2 February 1461, though some sources give 3 February. Recent research holds that Wakefield was a\n            small-scale skirmish rather than a battle, ending in the capture and then the deaths of York, Rutland and\n            Salisbury. Edgcote is dated 26 July 1469 in one account and 24 July in another. The order that shut\n            Gloucester's gates to Margaret is credited to letters from Henry VI in one account and to messages from\n            Edward IV in another. How Henry VI died is uncertain: a chronicle favourable to Edward IV blamed melancholy\n            at his son's death, but it is widely suspected that Edward ordered his murder. One account puts a large\n            Scottish contingent in Henry Tudor's force; another traces the Scots to John Major's history of 1521 and\n            notes that later English historians do not mention them. At Stoke, one account has Henry's army\n            outnumbered; another has it outnumbering the Yorkists, 12,000 to 8,000, after reinforcements arrived.\n            Stoke counts as the end of the wars, though Henry VII later faced Perkin Warbeck's rebellion in the 1490s.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Lancastrian forces and routes",
+   "style": "line"
+  },
+  {
+   "swatch": "#64748b",
+   "label": "Yorkist forces and routes",
+   "style": "line"
+  },
+  {
+   "swatch": "#15803d",
+   "label": "Tudor forces and routes",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Wars of the Roses - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wars_of_the_Roses",
+   "kind": "web"
+  },
+  {
+   "title": "First Battle of St Albans - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Battle_of_St_Albans",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Barnet - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Barnet",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Tewkesbury - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tewkesbury",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Bosworth Field - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Bosworth_Field",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Stoke Field - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Stoke_Field",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "y",
+   "name": "House of York",
+   "color": "#64748b",
+   "polity": {
+    "name": "House of York",
+    "wikidata": "Q105285"
+   }
+  },
+  {
+   "id": "l",
+   "name": "House of Lancaster",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "House of Lancaster",
+    "wikidata": "Q105278"
+   }
+  },
+  {
+   "id": "t",
+   "name": "House of Tudor",
+   "color": "#15803d",
+   "polity": {
+    "name": "House of Tudor",
+    "wikidata": "Q101978"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "ymain",
+   "side": "y",
+   "kind": "army",
+   "label": "Yorkist army"
+  },
+  {
+   "id": "ywarwick",
+   "side": "y",
+   "kind": "army",
+   "label": "Warwick's army"
+  },
+  {
+   "id": "yedward",
+   "side": "y",
+   "kind": "army",
+   "label": "Edward's army, 1461"
+  },
+  {
+   "id": "yroyal",
+   "side": "y",
+   "kind": "army",
+   "label": "Royal army, 1469"
+  },
+  {
+   "id": "lmain",
+   "side": "l",
+   "kind": "army",
+   "label": "Lancastrian army"
+  },
+  {
+   "id": "lroyal",
+   "side": "l",
+   "kind": "army",
+   "label": "Royal army, 1459"
+  },
+  {
+   "id": "linvasion",
+   "side": "l",
+   "kind": "army",
+   "label": "Warwick and Clarence"
+  },
+  {
+   "id": "lwarwick",
+   "side": "l",
+   "kind": "army",
+   "label": "Warwick's army, 1471"
+  },
+  {
+   "id": "tudor",
+   "side": "t",
+   "kind": "army",
+   "label": "Henry Tudor's army"
+  },
+  {
+   "id": "lincoln",
+   "side": "y",
+   "kind": "army",
+   "label": "Lincoln's army"
+  }
+ ],
+ "features": [
+  {
+   "id": "london",
+   "kind": "city",
+   "label": "London",
+   "at": [
+    -0.128,
+    51.507
+   ],
+   "active": false,
+   "entity": {
+    "name": "London"
+   }
+  },
+  {
+   "id": "ludlow",
+   "kind": "town",
+   "label": "Ludlow",
+   "at": [
+    -2.719,
+    52.368
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ludlow"
+   }
+  },
+  {
+   "id": "calais",
+   "kind": "port",
+   "label": "Calais",
+   "at": [
+    1.854,
+    50.952
+   ],
+   "active": false,
+   "entity": {
+    "name": "Calais"
+   }
+  },
+  {
+   "id": "dublin",
+   "kind": "port",
+   "label": "Dublin",
+   "at": [
+    -6.261,
+    53.349
+   ],
+   "active": false,
+   "entity": {
+    "name": "Dublin"
+   }
+  },
+  {
+   "id": "rennes",
+   "kind": "city",
+   "label": "Rennes",
+   "at": [
+    -1.68,
+    48.111
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rennes"
+   }
+  },
+  {
+   "id": "harlech",
+   "kind": "town",
+   "label": "Harlech",
+   "at": [
+    -4.107,
+    52.859
+   ],
+   "active": false,
+   "entity": {
+    "name": "Harlech"
+   }
+  },
+  {
+   "id": "york",
+   "kind": "city",
+   "label": "York",
+   "at": [
+    -1.074,
+    53.966
+   ],
+   "active": false,
+   "entity": {
+    "name": "York"
+   }
+  },
+  {
+   "id": "middleham",
+   "kind": "town",
+   "label": "Middleham",
+   "at": [
+    -1.81,
+    54.28
+   ],
+   "active": false,
+   "conjectural": true,
+   "entity": {
+    "name": "Middleham"
+   }
+  },
+  {
+   "id": "bamburgh",
+   "kind": "town",
+   "label": "Bamburgh",
+   "at": [
+    -1.714,
+    55.607
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bamburgh"
+   }
+  },
+  {
+   "id": "dale",
+   "kind": "port",
+   "label": "Dale",
+   "at": [
+    -5.169,
+    51.708
+   ],
+   "active": false,
+   "entity": {
+    "name": "Dale"
+   }
+  },
+  {
+   "id": "shrewsbury",
+   "kind": "town",
+   "label": "Shrewsbury",
+   "at": [
+    -2.754,
+    52.708
+   ],
+   "active": false,
+   "entity": {
+    "name": "Shrewsbury"
+   }
+  },
+  {
+   "id": "st-albans-1",
+   "kind": "site",
+   "label": "First St Albans, 1455",
+   "at": [
+    -0.339,
+    51.7487
+   ],
+   "entity": {
+    "name": "First Battle of St Albans",
+    "wikidata": "Q842796"
+   },
+   "active": false
+  },
+  {
+   "id": "blore",
+   "kind": "site",
+   "label": "Blore Heath, 1459",
+   "at": [
+    -2.4247,
+    52.9136
+   ],
+   "entity": {
+    "name": "Battle of Blore Heath",
+    "wikidata": "Q581401"
+   },
+   "active": false
+  },
+  {
+   "id": "ludford",
+   "kind": "site",
+   "label": "Ludford Bridge, 1459",
+   "at": [
+    -2.7189,
+    52.3637
+   ],
+   "entity": {
+    "name": "Rout of Ludford Bridge",
+    "wikidata": "Q281089"
+   },
+   "active": false
+  },
+  {
+   "id": "northampton",
+   "kind": "site",
+   "label": "Northampton, 1460",
+   "at": [
+    -0.884,
+    52.223
+   ],
+   "entity": {
+    "name": "Battle of Northampton",
+    "wikidata": "Q916295"
+   },
+   "active": false
+  },
+  {
+   "id": "wakefield",
+   "kind": "site",
+   "label": "Wakefield, 1460",
+   "at": [
+    -1.492,
+    53.68
+   ],
+   "entity": {
+    "name": "Battle of Wakefield",
+    "wikidata": "Q906912"
+   },
+   "active": false
+  },
+  {
+   "id": "mortimer",
+   "kind": "site",
+   "label": "Mortimer's Cross, 1461",
+   "at": [
+    -2.8692,
+    52.3186
+   ],
+   "entity": {
+    "name": "Battle of Mortimer's Cross",
+    "wikidata": "Q620585"
+   },
+   "active": false
+  },
+  {
+   "id": "st-albans-2",
+   "kind": "site",
+   "label": "Second St Albans, 1461",
+   "at": [
+    -0.336,
+    51.755
+   ],
+   "entity": {
+    "name": "Second Battle of St Albans",
+    "wikidata": "Q233416"
+   },
+   "active": false
+  },
+  {
+   "id": "towton",
+   "kind": "site",
+   "label": "Towton, 1461",
+   "at": [
+    -1.2683,
+    53.8397
+   ],
+   "entity": {
+    "name": "Battle of Towton",
+    "wikidata": "Q634629"
+   },
+   "active": false
+  },
+  {
+   "id": "hexham",
+   "kind": "site",
+   "label": "Hexham, 1464",
+   "at": [
+    -2.1,
+    54.97
+   ],
+   "entity": {
+    "name": "Battle of Hexham",
+    "wikidata": "Q1635231"
+   },
+   "active": false
+  },
+  {
+   "id": "edgcote",
+   "kind": "site",
+   "label": "Edgcote, 1469",
+   "at": [
+    -1.2472,
+    52.1144
+   ],
+   "entity": {
+    "name": "Battle of Edgcote",
+    "wikidata": "Q1849818"
+   },
+   "active": false
+  },
+  {
+   "id": "barnet",
+   "kind": "site",
+   "label": "Barnet, 1471",
+   "at": [
+    -0.1989,
+    51.6658
+   ],
+   "entity": {
+    "name": "Battle of Barnet",
+    "wikidata": "Q1428169"
+   },
+   "active": false
+  },
+  {
+   "id": "tewkesbury",
+   "kind": "site",
+   "label": "Tewkesbury, 1471",
+   "at": [
+    -2.1614,
+    51.9864
+   ],
+   "entity": {
+    "name": "Battle of Tewkesbury",
+    "wikidata": "Q1337059"
+   },
+   "active": false
+  },
+  {
+   "id": "bosworth",
+   "kind": "site",
+   "label": "Bosworth, 1485",
+   "at": [
+    -1.4103,
+    52.5911
+   ],
+   "entity": {
+    "name": "Battle of Bosworth Field",
+    "wikidata": "Q222013"
+   },
+   "active": false
+  },
+  {
+   "id": "stoke",
+   "kind": "site",
+   "label": "Stoke Field, 1487",
+   "at": [
+    -0.888,
+    53.035
+   ],
+   "entity": {
+    "name": "Battle of Stoke Field",
+    "wikidata": "Q1495481"
+   },
+   "active": false
+  },
+  {
+   "id": "route-margaret61",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Margaret's march south, 1461",
+   "line": [
+    [
+     -1.492,
+     53.68
+    ],
+    [
+     -1.3453,
+     53.4901
+    ],
+    [
+     -1.2,
+     53.3
+    ],
+    [
+     -0.9,
+     53.0
+    ],
+    [
+     -0.5983,
+     52.7504
+    ],
+    [
+     -0.3,
+     52.5
+    ],
+    [
+     -0.3121,
+     52.2517
+    ],
+    [
+     -0.3241,
+     52.0033
+    ],
+    [
+     -0.336,
+     51.755
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "l"
+  },
+  {
+   "id": "route-readeption",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Warwick's landing, 1470",
+   "line": [
+    [
+     -3.584,
+     50.351
+    ],
+    [
+     -3.5,
+     50.7
+    ],
+    [
+     -3.1013,
+     50.8507
+    ],
+    [
+     -2.7,
+     51.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "l"
+  },
+  {
+   "id": "route-edward71",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Edward's return, 1471",
+   "line": [
+    [
+     0.1,
+     53.58
+    ],
+    [
+     -0.1,
+     53.72
+    ],
+    [
+     -0.34,
+     53.75
+    ],
+    [
+     -0.7061,
+     53.8586
+    ],
+    [
+     -1.074,
+     53.966
+    ],
+    [
+     -1.0997,
+     53.6283
+    ],
+    [
+     -1.1251,
+     53.2907
+    ],
+    [
+     -1.15,
+     52.953
+    ],
+    [
+     -1.3311,
+     52.6806
+    ],
+    [
+     -1.51,
+     52.408
+    ],
+    [
+     -1.1944,
+     52.3244
+    ],
+    [
+     -0.88,
+     52.24
+    ],
+    [
+     -0.6266,
+     51.9962
+    ],
+    [
+     -0.376,
+     51.7519
+    ],
+    [
+     -0.128,
+     51.507
+    ],
+    [
+     -0.2,
+     51.6
+    ],
+    [
+     -0.1989,
+     51.6658
+    ],
+    [
+     -0.5997,
+     51.6336
+    ],
+    [
+     -1.0,
+     51.6
+    ],
+    [
+     -1.4844,
+     51.661
+    ],
+    [
+     -1.97,
+     51.72
+    ],
+    [
+     -2.1614,
+     51.9864
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "y"
+  },
+  {
+   "id": "route-margaret71",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Margaret's march to Tewkesbury, 1471",
+   "line": [
+    [
+     -2.454,
+     50.61
+    ],
+    [
+     -2.5266,
+     50.855
+    ],
+    [
+     -2.6,
+     51.1
+    ],
+    [
+     -2.6,
+     51.45
+    ],
+    [
+     -2.4208,
+     51.6576
+    ],
+    [
+     -2.24,
+     51.865
+    ],
+    [
+     -2.1614,
+     51.9864
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "l"
+  },
+  {
+   "id": "route-henry85",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Henry Tudor's route, 1485",
+   "line": [
+    [
+     0.2,
+     49.508
+    ],
+    [
+     -0.1695,
+     49.7453
+    ],
+    [
+     -0.5427,
+     49.9814
+    ],
+    [
+     -0.9195,
+     50.2163
+    ],
+    [
+     -1.3,
+     50.45
+    ],
+    [
+     -1.8379,
+     50.3728
+    ],
+    [
+     -2.3741,
+     50.2931
+    ],
+    [
+     -2.9084,
+     50.211
+    ],
+    [
+     -3.4408,
+     50.1264
+    ],
+    [
+     -3.9714,
+     50.0394
+    ],
+    [
+     -4.5,
+     49.95
+    ],
+    [
+     -4.8503,
+     49.9391
+    ],
+    [
+     -5.2004,
+     49.9271
+    ],
+    [
+     -5.5503,
+     49.9141
+    ],
+    [
+     -5.9,
+     49.9
+    ],
+    [
+     -5.9246,
+     50.15
+    ],
+    [
+     -5.9495,
+     50.4
+    ],
+    [
+     -5.9746,
+     50.65
+    ],
+    [
+     -6.0,
+     50.9
+    ],
+    [
+     -5.8349,
+     51.1169
+    ],
+    [
+     -5.6682,
+     51.3336
+    ],
+    [
+     -5.5,
+     51.55
+    ],
+    [
+     -5.22,
+     51.66
+    ],
+    [
+     -5.169,
+     51.708
+    ],
+    [
+     -4.968,
+     51.802
+    ],
+    [
+     -4.5,
+     52.0
+    ],
+    [
+     -4.1,
+     52.15
+    ],
+    [
+     -4.082,
+     52.414
+    ],
+    [
+     -3.6158,
+     52.5379
+    ],
+    [
+     -3.147,
+     52.66
+    ],
+    [
+     -2.754,
+     52.708
+    ],
+    [
+     -2.3053,
+     52.6707
+    ],
+    [
+     -1.8574,
+     52.6318
+    ],
+    [
+     -1.4103,
+     52.5911
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "t"
+  },
+  {
+   "id": "route-lincoln",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Lincoln's route, 1487",
+   "line": [
+    [
+     -6.261,
+     53.349
+    ],
+    [
+     -5.8974,
+     53.4134
+    ],
+    [
+     -5.5327,
+     53.4767
+    ],
+    [
+     -5.1669,
+     53.5389
+    ],
+    [
+     -4.8,
+     53.6
+    ],
+    [
+     -4.3691,
+     53.7182
+    ],
+    [
+     -3.9357,
+     53.8349
+    ],
+    [
+     -3.5,
+     53.95
+    ],
+    [
+     -3.2,
+     54.04
+    ],
+    [
+     -3.08,
+     54.19
+    ],
+    [
+     -2.72,
+     54.3
+    ],
+    [
+     -2.4,
+     54.1
+    ],
+    [
+     -2.02,
+     53.96
+    ],
+    [
+     -1.6861,
+     53.906
+    ],
+    [
+     -1.353,
+     53.851
+    ],
+    [
+     -1.134,
+     53.523
+    ],
+    [
+     -1.07,
+     53.2
+    ],
+    [
+     -0.888,
+     53.035
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "y"
+  }
+ ],
+ "steps": [
+  {
+   "id": "st-albans-1455",
+   "title": "First blood at St Albans",
+   "time": "22 May 1455",
+   "narrative": "The war opens as a short street fight. Richard, Duke of York, marched south with a force of about 3,000 to 7,000 men and met Henry VI's smaller royal army of 2,000 at St Albans. The fighting lasted no more than half an hour. Casualties on both sides together were fewer than 160, and fewer than sixty men were killed, but the dead included Edmund Beaufort, Duke of Somerset, the Earl of Northumberland and Lord Clifford, the most influential foes of York and the Nevilles. The king himself was found hiding in a tanner's shop and taken into York's keeping. Parliament again named York Lord Protector, and the Yorkist faction regained its influence.",
+   "positions": {
+    "ymain": {
+     "at": [
+      -0.360789,
+      51.753197
+     ]
+    },
+    "lmain": {
+     "at": [
+      -0.327379,
+      51.746002
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -0.48426,
+      51.784673
+     ],
+     "text": "Henry VI taken by York's men",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1455,
+    "month": 5,
+    "day": 22
+   },
+   "camera": {
+    "center": [
+     -1.0,
+     52.6
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "role": "the realm",
+     "show": true
+    },
+    {
+     "name": "House of York",
+     "wikidata": "Q105285",
+     "role": "York's party"
+    },
+    {
+     "name": "House of Lancaster",
+     "wikidata": "Q105278",
+     "role": "the king's party"
+    },
+    {
+     "name": "Battle of St Albans",
+     "wikidata": "Q842796",
+     "role": "first battle"
+    },
+    {
+     "name": "Richard of York, 3rd Duke of York",
+     "wikidata": "Q312137",
+     "role": "Yorkist leader"
+    },
+    {
+     "name": "Henry VI of England",
+     "wikidata": "Q160337",
+     "role": "king"
+    },
+    {
+     "name": "Edmund Beaufort, 2nd Duke of Somerset",
+     "wikidata": "Q459947",
+     "role": "killed"
+    }
+   ],
+   "features": {
+    "st-albans-1": {
+     "active": true,
+     "state": "contested"
+    },
+    "london": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ludford-1459",
+   "title": "Blore Heath and Ludford Bridge",
+   "time": "September-October 1459",
+   "narrative": "Margaret of Anjou raised armed support for the king while York gathered the Nevilles at Ludlow. Before Warwick could join them, Salisbury's Yorkist army of 5,000 was ambushed at Blore Heath on 23 September by a Lancastrian force twice its size under Lord Audley, but the Lancastrians were beaten and Audley was killed. Warwick crossed from Calais and reached Ludlow, but on 12 October, at nearby Ludford Bridge, the Yorkists were scattered when Warwick's Calais men under Andrew Trollope went over to the king. York fled to Ireland with Rutland, while Warwick, Salisbury and Edward, Earl of March, sailed to Calais, whose garrison stayed loyal to them.",
+   "positions": {
+    "ymain": {
+     "at": [
+      -2.730682,
+      52.3637
+     ],
+     "state": "routed"
+    },
+    "lmain": {
+     "state": "hidden"
+    },
+    "lroyal": {
+     "at": [
+      -2.701227,
+      52.366398
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ymain",
+     "type": "march",
+     "path": [
+      [
+       -2.4247,
+       52.9136
+      ],
+      [
+       -2.6,
+       52.65
+      ],
+      [
+       -2.730682,
+       52.3637
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      1.968205,
+      50.862068
+     ],
+     "text": "Warwick, Salisbury and March flee to Calais",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1459,
+    "month": 9,
+    "end": {
+     "year": 1459,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -1.0,
+     52.3
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "House of York",
+     "wikidata": "Q105285"
+    },
+    {
+     "name": "House of Lancaster",
+     "wikidata": "Q105278"
+    },
+    {
+     "name": "Battle of Blore Heath",
+     "wikidata": "Q581401",
+     "role": "Yorkist victory"
+    },
+    {
+     "name": "Rout of Ludford Bridge",
+     "wikidata": "Q281089",
+     "role": "Lancastrian victory"
+    },
+    {
+     "name": "Margaret of Anjou",
+     "wikidata": "Q231145",
+     "role": "raised the Lancastrian forces"
+    },
+    {
+     "name": "Richard Neville, Earl of Warwick",
+     "wikidata": "Q437571",
+     "role": "Captain of Calais"
+    }
+   ],
+   "features": {
+    "blore": {
+     "active": true,
+     "state": "contested"
+    },
+    "ludford": {
+     "active": true,
+     "state": "contested"
+    },
+    "ludlow": {
+     "active": true
+    },
+    "calais": {
+     "active": true
+    },
+    "dublin": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "northampton-1460",
+   "title": "The exiles return",
+   "time": "July 1460",
+   "narrative": "The Calais lords did not stay abroad. They came back, and on 10 July 1460 their army defeated the royal host at Northampton, which again left Henry VI in Yorkist hands. Margaret and her young son fled to Harlech in Wales, where Jasper Tudor and the Duke of Exeter were raising troops, and then went north to Scotland to win help from the Queen Regent in return for Berwick. The French court likewise granted aid for Jersey. The Lancastrians gathered in the north of England under the Percys, with Somerset and the Earl of Devon.",
+   "positions": {
+    "ymain": {
+     "at": [
+      -0.906021,
+      52.223
+     ],
+     "state": "ready"
+    },
+    "lroyal": {
+     "state": "hidden"
+    },
+    "lmain": {
+     "at": [
+      -0.866383,
+      52.223
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ymain",
+     "type": "march",
+     "path": [
+      [
+       1.854,
+       50.952
+      ],
+      [
+       0.6,
+       51.3
+      ],
+      [
+       -0.2,
+       51.5
+      ],
+      [
+       -0.906021,
+       52.223
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -3.958051,
+      52.903966
+     ],
+     "text": "Margaret and her son flee to Harlech",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1460,
+    "month": 7,
+    "day": 10
+   },
+   "camera": {
+    "center": [
+     -2.0,
+     53.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "House of York",
+     "wikidata": "Q105285"
+    },
+    {
+     "name": "House of Lancaster",
+     "wikidata": "Q105278"
+    },
+    {
+     "name": "Kingdom of Scotland",
+     "wikidata": "Q230791",
+     "role": "gave Margaret help"
+    },
+    {
+     "name": "Battle of Northampton",
+     "wikidata": "Q916295",
+     "role": "Yorkist victory"
+    },
+    {
+     "name": "Margaret of Anjou",
+     "wikidata": "Q231145",
+     "role": "fled to Harlech and Scotland"
+    }
+   ],
+   "features": {
+    "northampton": {
+     "active": true,
+     "state": "contested"
+    },
+    "harlech": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "wakefield-1460",
+   "title": "Death of the Duke of York",
+   "time": "December 1460",
+   "narrative": "York, his son Rutland and Salisbury left London to contain the Lancastrians in the north. On 16 December York's vanguard was beaten at Worksop by Somerset's men. On 21 December York reached his fortress of Sandal Castle, with the Lancastrians, who held Pontefract Castle, encamped only about 14 km away. For reasons that remain unclear, he led a sortie out of the castle on 30 December. In the Battle of Wakefield that followed, York, Rutland and Warwick's brother Thomas Neville were killed, and Salisbury was captured the following night and executed. York's 18-year-old son Edward, Earl of March, was now heir to the dukedom and to his father's claim to the throne.",
+   "positions": {
+    "ymain": {
+     "at": [
+      -1.500106,
+      53.659
+     ]
+    },
+    "lmain": {
+     "at": [
+      -1.469224,
+      53.68
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ymain",
+     "type": "march",
+     "path": [
+      [
+       -0.128,
+       51.507
+      ],
+      [
+       -0.75,
+       52.4
+      ],
+      [
+       -1.125,
+       53.304
+      ],
+      [
+       -1.500106,
+       53.659
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "lmain",
+     "type": "march",
+     "path": [
+      [
+       -1.304,
+       53.695
+      ],
+      [
+       -1.469224,
+       53.68
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1460,
+    "month": 12,
+    "day": 30
+   },
+   "camera": {
+    "center": [
+     -1.5,
+     53.6
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "House of York",
+     "wikidata": "Q105285"
+    },
+    {
+     "name": "House of Lancaster",
+     "wikidata": "Q105278"
+    },
+    {
+     "name": "Battle of Wakefield",
+     "wikidata": "Q906912",
+     "role": "Lancastrian victory"
+    },
+    {
+     "name": "Richard of York, 3rd Duke of York",
+     "wikidata": "Q312137",
+     "role": "killed"
+    },
+    {
+     "name": "Edward IV",
+     "wikidata": "Q160341",
+     "role": "heir, Earl of March"
+    }
+   ],
+   "features": {
+    "wakefield": {
+     "active": true,
+     "state": "contested"
+    },
+    "york": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "february-1461",
+   "title": "Mortimer's Cross and the second St Albans",
+   "time": "February 1461",
+   "narrative": "Edward of March first stopped the Lancastrians gathering in Wales and the West from joining their main army, beating them at Mortimer's Cross on 2 February; Owen Tudor was captured and executed. Meanwhile Margaret's northern army marched south. Warwick, with the captive king, stood across Watling Street at St Albans but was defeated on 17 February. Henry was freed and knighted his son. London refused entry to Margaret's troops, and Edward and Warwick marched rapidly there, where an assembly proclaimed Edward king.",
+   "positions": {
+    "ymain": {
+     "state": "hidden"
+    },
+    "yedward": {
+     "at": [
+      -2.88097,
+      52.3186
+     ]
+    },
+    "ywarwick": {
+     "at": [
+      -0.357792,
+      51.755
+     ]
+    },
+    "lmain": {
+     "at": [
+      -0.314208,
+      51.763993
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "lmain",
+     "type": "march",
+     "path": [
+      [
+       -1.469224,
+       53.68
+      ],
+      [
+       -1.2,
+       53.3
+      ],
+      [
+       -0.9,
+       53.0
+      ],
+      [
+       -0.3,
+       52.5
+      ],
+      [
+       -0.314208,
+       51.763993
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1461,
+    "month": 2,
+    "end": {
+     "year": 1461,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     -1.5,
+     52.2
+    ],
+    "zoom": 5.5
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "House of York",
+     "wikidata": "Q105285"
+    },
+    {
+     "name": "House of Lancaster",
+     "wikidata": "Q105278"
+    },
+    {
+     "name": "Battle of Mortimer's Cross",
+     "wikidata": "Q620585",
+     "role": "Yorkist victory"
+    },
+    {
+     "name": "Second Battle of St Albans",
+     "wikidata": "Q233416",
+     "role": "Lancastrian victory"
+    },
+    {
+     "name": "Edward IV",
+     "wikidata": "Q160341",
+     "role": "proclaimed king"
+    },
+    {
+     "name": "Edward of Westminster",
+     "wikidata": "Q313262",
+     "role": "knighted by his father"
+    }
+   ],
+   "features": {
+    "mortimer": {
+     "active": true,
+     "state": "contested"
+    },
+    "st-albans-2": {
+     "active": true,
+     "state": "contested"
+    },
+    "route-margaret61": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "towton-1461",
+   "title": "Towton",
+   "time": "March 1461",
+   "narrative": "Edward and Warwick moved north to confront the Lancastrians. Warwick's vanguard clashed with them at Ferrybridge on 28 March, where he was wounded and Lords Clifford and Neville were killed. The main armies met next day near Towton in Yorkshire, in probably the largest and bloodiest battle fought on English soil. Edward won decisively. Henry Percy, Earl of Northumberland, and Andrew Trollope were killed, and Henry, Margaret and their son fled to Scotland. Edward was crowned on 28 June.",
+   "positions": {
+    "ywarwick": {
+     "state": "hidden"
+    },
+    "yedward": {
+     "at": [
+      -1.291162,
+      53.8397
+     ]
+    },
+    "lmain": {
+     "at": [
+      -1.245438,
+      53.8397
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "yedward",
+     "type": "march",
+     "path": [
+      [
+       -2.88097,
+       52.3186
+      ],
+      [
+       -1.5,
+       51.9
+      ],
+      [
+       -0.128,
+       51.507
+      ],
+      [
+       -0.7,
+       52.4
+      ],
+      [
+       -1.1,
+       53.2
+      ],
+      [
+       -1.291162,
+       53.8397
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "lmain",
+     "type": "march",
+     "path": [
+      [
+       -0.314208,
+       51.763993
+      ],
+      [
+       -0.4,
+       52.4
+      ],
+      [
+       -0.9,
+       53.0
+      ],
+      [
+       -1.245438,
+       53.8397
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1461,
+    "month": 3,
+    "day": 29
+   },
+   "camera": {
+    "center": [
+     -1.5,
+     53.6
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "House of York",
+     "wikidata": "Q105285"
+    },
+    {
+     "name": "House of Lancaster",
+     "wikidata": "Q105278"
+    },
+    {
+     "name": "Kingdom of Scotland",
+     "wikidata": "Q230791",
+     "role": "refuge of the Lancastrian court"
+    },
+    {
+     "name": "Battle of Towton",
+     "wikidata": "Q634629",
+     "role": "decisive Yorkist victory"
+    },
+    {
+     "name": "Edward IV",
+     "wikidata": "Q160341",
+     "role": "king"
+    }
+   ],
+   "features": {
+    "towton": {
+     "active": true,
+     "state": "contested"
+    },
+    "route-margaret61": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "hexham-1464",
+   "title": "The north is broken",
+   "time": "1462-1464",
+   "narrative": "Resistance went on for three more years. In October 1462 Margaret landed with French troops and took Alnwick and Bamburgh, which were back in Yorkist hands within three months. The north rose again in 1463, but truces with Scotland and France let Warwick recover much of the lost ground. The main Lancastrian army moved south through Northumberland and was destroyed by John Neville at Hexham on 15 May 1464. Its three commanders were captured and executed. Henry VI, kept away from the battle, escaped to the north; in July 1465 Yorkist troops captured him in woods near the River Ribble, and he was held in the Tower. Margaret went to France.",
+   "positions": {
+    "yedward": {
+     "state": "hidden"
+    },
+    "ymain": {
+     "at": [
+      -2.123501,
+      54.97
+     ],
+     "state": "ready"
+    },
+    "lmain": {
+     "at": [
+      -2.076499,
+      54.97
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ymain",
+     "type": "march",
+     "path": [
+      [
+       -1.2683,
+       53.8397
+      ],
+      [
+       -1.5,
+       54.4
+      ],
+      [
+       -2.123501,
+       54.97
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "lmain",
+     "type": "march",
+     "path": [
+      [
+       -1.714,
+       55.607
+      ],
+      [
+       -1.9,
+       55.2
+      ],
+      [
+       -2.076499,
+       54.97
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1462,
+    "month": 10,
+    "end": {
+     "year": 1464,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -2.0,
+     54.7
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "House of Lancaster",
+     "wikidata": "Q105278"
+    },
+    {
+     "name": "House of York",
+     "wikidata": "Q105285"
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "sheltered Margaret"
+    },
+    {
+     "name": "Battle of Hexham",
+     "wikidata": "Q1635231",
+     "role": "Yorkist victory"
+    },
+    {
+     "name": "Henry VI of England",
+     "wikidata": "Q160337",
+     "role": "escaped; captured in 1465"
+    }
+   ],
+   "features": {
+    "hexham": {
+     "active": true,
+     "state": "contested"
+    },
+    "route-margaret61": {
+     "active": false
+    },
+    "bamburgh": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "edgcote-1469",
+   "title": "Warwick turns on the king",
+   "time": "April-July 1469",
+   "narrative": "Warwick fell out with Edward. In April 1469 a rising began in Yorkshire under a leader known as Robin of Redesdale. Warwick and the king's brother Clarence, newly married to Warwick's daughter Isabel at Calais, brought troops to join it. On 24 or 26 July the rebels defeated royal troops at Edgcote. Two royal commanders, the Earls of Pembroke and Devon, were captured and executed, and the queen's father, Lord Rivers, and her brother Sir John Woodville were seized and murdered. Edward was taken by George Neville and held at Middleham Castle.",
+   "positions": {
+    "lmain": {
+     "state": "hidden"
+    },
+    "ymain": {
+     "state": "hidden"
+    },
+    "yroyal": {
+     "at": [
+      -1.269167,
+      52.1144
+     ]
+    },
+    "ywarwick": {
+     "at": [
+      -1.225233,
+      52.123393
+     ],
+     "state": "ready"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -1.994847,
+      54.351946
+     ],
+     "text": "Edward held at Middleham",
+     "kind": "capture"
+    }
+   ],
+   "date": {
+    "year": 1469,
+    "month": 4,
+    "end": {
+     "year": 1469,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -1.5,
+     53.0
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "House of York",
+     "wikidata": "Q105285"
+    },
+    {
+     "name": "Battle of Edgcote",
+     "wikidata": "Q1849818",
+     "role": "rebel victory"
+    },
+    {
+     "name": "Richard Neville, Earl of Warwick",
+     "wikidata": "Q437571",
+     "role": "rebelled against Edward IV"
+    },
+    {
+     "name": "Edward IV",
+     "wikidata": "Q160341",
+     "role": "captured"
+    }
+   ],
+   "features": {
+    "edgcote": {
+     "active": true,
+     "state": "contested"
+    },
+    "middleham": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "readeption-1470",
+   "title": "The Readeption",
+   "time": "September-October 1470",
+   "narrative": "Louis XI of France reconciled Warwick with his old enemy Margaret of Anjou, and Warwick agreed to marry his daughter Anne to Margaret's son. On 13 September 1470 Warwick and Clarence invaded at Dartmouth and Plymouth, while his brother Montagu advanced from the north. Surrounded, Edward IV and his brother Richard fled to Flanders on 2 October, and Henry VI was restored. Edward was attainted in November. Charles the Bold of Burgundy, his brother-in-law, gave him little help.",
+   "positions": {
+    "yroyal": {
+     "state": "hidden"
+    },
+    "ywarwick": {
+     "state": "hidden"
+    },
+    "linvasion": {
+     "at": [
+      -2.7,
+      51.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "linvasion",
+     "type": "march",
+     "path": [
+      [
+       -3.584,
+       50.351
+      ],
+      [
+       -3.5,
+       50.7
+      ],
+      [
+       -2.7,
+       51.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -4.283,
+      50.442946
+     ],
+     "text": "Second landing at Plymouth",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1470,
+    "month": 9,
+    "end": {
+     "year": 1470,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -1.5,
+     51.0
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "House of Lancaster",
+     "wikidata": "Q105278"
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "Louis XI arranged the alliance"
+    },
+    {
+     "name": "Burgundian State",
+     "wikidata": "Q7882199",
+     "role": "Edward's refuge in Flanders"
+    },
+    {
+     "name": "Richard Neville, Earl of Warwick",
+     "wikidata": "Q437571",
+     "role": "invaded and restored Henry VI"
+    },
+    {
+     "name": "Henry VI of England",
+     "wikidata": "Q160337",
+     "role": "restored"
+    }
+   ],
+   "features": {
+    "route-readeption": {
+     "active": true,
+     "line": [
+      [
+       -3.584,
+       50.351
+      ],
+      [
+       -3.5,
+       50.7
+      ],
+      [
+       -3.1013,
+       50.8507
+      ],
+      [
+       -2.7,
+       51.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "barnet-1471",
+   "title": "Edward returns: Barnet",
+   "time": "March-April 1471",
+   "narrative": "With Flemish merchants' backing, Edward landed at Ravenspurn in Yorkshire on 14 March 1471, supported by the Earl of Northumberland and soon joined by troops under Parr and Harrington. Clarence deserted Warwick and rejoined his brother. Edward's army made rapidly for London, took Henry VI and sent him to the Tower. Warwick, who had refused battle at Coventry, followed with a larger army. On 14 April, in thick mist at Barnet, Montagu's men mistook the Earl of Oxford's star badge for Edward's sun and shot at their own side, and the Lancastrian line broke. Warwick's army was destroyed, and Warwick and Montagu were killed.",
+   "positions": {
+    "linvasion": {
+     "state": "hidden"
+    },
+    "ymain": {
+     "at": [
+      -0.1989,
+      51.655008
+     ],
+     "state": "ready"
+    },
+    "lwarwick": {
+     "at": [
+      -0.1989,
+      51.67929
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ymain",
+     "type": "march",
+     "path": [
+      [
+       0.1,
+       53.58
+      ],
+      [
+       -0.1,
+       53.72
+      ],
+      [
+       -0.34,
+       53.75
+      ],
+      [
+       -1.074,
+       53.966
+      ],
+      [
+       -1.15,
+       52.953
+      ],
+      [
+       -1.51,
+       52.408
+      ],
+      [
+       -0.88,
+       52.24
+      ],
+      [
+       -0.128,
+       51.507
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ymain",
+     "type": "march",
+     "path": [
+      [
+       -0.128,
+       51.507
+      ],
+      [
+       -0.2,
+       51.6
+      ],
+      [
+       -0.1989,
+       51.655008
+      ]
+     ]
+    },
+    {
+     "unit": "lwarwick",
+     "type": "march",
+     "path": [
+      [
+       -1.51,
+       52.408
+      ],
+      [
+       -0.88,
+       52.24
+      ],
+      [
+       -0.35,
+       51.85
+      ],
+      [
+       -0.1989,
+       51.67929
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -0.081773,
+      53.669932
+     ],
+     "text": "Edward lands at Ravenspurn",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1471,
+    "month": 3,
+    "day": 14,
+    "end": {
+     "year": 1471,
+     "month": 4,
+     "day": 14
+    }
+   },
+   "camera": {
+    "center": [
+     -0.9,
+     52.7
+    ],
+    "zoom": 5.7
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "House of York",
+     "wikidata": "Q105285"
+    },
+    {
+     "name": "House of Lancaster",
+     "wikidata": "Q105278"
+    },
+    {
+     "name": "Battle of Barnet",
+     "wikidata": "Q1428169",
+     "role": "Yorkist victory"
+    },
+    {
+     "name": "Edward IV",
+     "wikidata": "Q160341",
+     "role": "returned from exile"
+    },
+    {
+     "name": "Richard Neville, Earl of Warwick",
+     "wikidata": "Q437571",
+     "role": "killed"
+    }
+   ],
+   "features": {
+    "route-edward71": {
+     "active": true,
+     "line": [
+      [
+       0.1,
+       53.58
+      ],
+      [
+       -0.1,
+       53.72
+      ],
+      [
+       -0.34,
+       53.75
+      ],
+      [
+       -0.7061,
+       53.8586
+      ],
+      [
+       -1.074,
+       53.966
+      ],
+      [
+       -1.0997,
+       53.6283
+      ],
+      [
+       -1.1251,
+       53.2907
+      ],
+      [
+       -1.15,
+       52.953
+      ],
+      [
+       -1.3311,
+       52.6806
+      ],
+      [
+       -1.51,
+       52.408
+      ],
+      [
+       -1.1944,
+       52.3244
+      ],
+      [
+       -0.88,
+       52.24
+      ],
+      [
+       -0.6266,
+       51.9962
+      ],
+      [
+       -0.376,
+       51.7519
+      ],
+      [
+       -0.128,
+       51.507
+      ],
+      [
+       -0.2,
+       51.6
+      ],
+      [
+       -0.1989,
+       51.6658
+      ]
+     ]
+    },
+    "barnet": {
+     "active": true,
+     "state": "contested"
+    },
+    "route-readeption": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "tewkesbury-1471",
+   "title": "Tewkesbury",
+   "time": "May 1471",
+   "narrative": "On the day of Barnet, Margaret landed her forces at Weymouth and gathered recruits from the Welsh Marches. Edward moved to cut her off as she tried to cross the Severn into Wales. Sir Richard Beauchamp, governor of Gloucester, barred the gates to her, and on 4 May Edward caught and defeated her army at Tewkesbury. Her son Edward of Westminster was killed in the retreat, and the Duke of Somerset was put to death two days later. Edward entered London on 21 May, and Henry VI died that night or soon after, perhaps on Edward's orders. Lancaster's male line had ended.",
+   "positions": {
+    "lwarwick": {
+     "state": "hidden"
+    },
+    "ymain": {
+     "at": [
+      -2.176003,
+      51.9864
+     ]
+    },
+    "lmain": {
+     "at": [
+      -2.146797,
+      51.9864
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ymain",
+     "type": "march",
+     "path": [
+      [
+       -0.1989,
+       51.6658
+      ],
+      [
+       -0.2,
+       51.5
+      ],
+      [
+       -1.0,
+       51.6
+      ],
+      [
+       -1.97,
+       51.72
+      ],
+      [
+       -2.176003,
+       51.9864
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "lmain",
+     "type": "march",
+     "path": [
+      [
+       -2.454,
+       50.61
+      ],
+      [
+       -2.6,
+       51.1
+      ],
+      [
+       -2.6,
+       51.45
+      ],
+      [
+       -2.24,
+       51.865
+      ],
+      [
+       -2.146797,
+       51.9864
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1471,
+    "month": 5,
+    "day": 4
+   },
+   "camera": {
+    "center": [
+     -1.8,
+     51.5
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "House of York",
+     "wikidata": "Q105285"
+    },
+    {
+     "name": "House of Lancaster",
+     "wikidata": "Q105278"
+    },
+    {
+     "name": "Battle of Tewkesbury",
+     "wikidata": "Q1337059",
+     "role": "Yorkist victory"
+    },
+    {
+     "name": "Edward of Westminster",
+     "wikidata": "Q313262",
+     "role": "killed"
+    },
+    {
+     "name": "Margaret of Anjou",
+     "wikidata": "Q231145",
+     "role": "army defeated"
+    }
+   ],
+   "features": {
+    "route-edward71": {
+     "line": [
+      [
+       0.1,
+       53.58
+      ],
+      [
+       -0.1,
+       53.72
+      ],
+      [
+       -0.34,
+       53.75
+      ],
+      [
+       -0.7061,
+       53.8586
+      ],
+      [
+       -1.074,
+       53.966
+      ],
+      [
+       -1.0997,
+       53.6283
+      ],
+      [
+       -1.1251,
+       53.2907
+      ],
+      [
+       -1.15,
+       52.953
+      ],
+      [
+       -1.3311,
+       52.6806
+      ],
+      [
+       -1.51,
+       52.408
+      ],
+      [
+       -1.1944,
+       52.3244
+      ],
+      [
+       -0.88,
+       52.24
+      ],
+      [
+       -0.6266,
+       51.9962
+      ],
+      [
+       -0.376,
+       51.7519
+      ],
+      [
+       -0.128,
+       51.507
+      ],
+      [
+       -0.2,
+       51.6
+      ],
+      [
+       -0.1989,
+       51.6658
+      ],
+      [
+       -0.5997,
+       51.6336
+      ],
+      [
+       -1.0,
+       51.6
+      ],
+      [
+       -1.4844,
+       51.661
+      ],
+      [
+       -1.97,
+       51.72
+      ],
+      [
+       -2.1614,
+       51.9864
+      ]
+     ]
+    },
+    "route-margaret71": {
+     "active": true,
+     "line": [
+      [
+       -2.454,
+       50.61
+      ],
+      [
+       -2.5266,
+       50.855
+      ],
+      [
+       -2.6,
+       51.1
+      ],
+      [
+       -2.6,
+       51.45
+      ],
+      [
+       -2.4208,
+       51.6576
+      ],
+      [
+       -2.24,
+       51.865
+      ],
+      [
+       -2.1614,
+       51.9864
+      ]
+     ]
+    },
+    "barnet": {
+     "state": "held"
+    },
+    "tewkesbury": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "buckingham-1483",
+   "title": "Henry Tudor and Buckingham's rising",
+   "time": "October 1483",
+   "narrative": "Since 1471 Henry Tudor had lived in Brittany, half guest and half prisoner of Duke Francis II, who would not give him up. With Henry Stafford, Duke of Buckingham, in revolt against Richard III, Francis supplied Henry with money, men and ships, but a storm scattered the fleet and he turned back. Buckingham had risen on 18 October with troops raised on his Welsh estates, and without Henry's force Richard easily defeated him. Buckingham was executed at Salisbury on 2 November. About 500 Englishmen then fled to Rennes to join Henry.",
+   "positions": {
+    "ymain": {
+     "state": "hidden"
+    },
+    "lmain": {
+     "state": "hidden"
+    },
+    "tudor": {
+     "at": [
+      -1.68,
+      48.111
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -2.084074,
+      48.920388
+     ],
+     "text": "Storm scatters the invasion fleet",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1483,
+    "month": 10,
+    "day": 18
+   },
+   "camera": {
+    "center": [
+     -2.0,
+     50.8
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "Duchy of Brittany",
+     "wikidata": "Q71747",
+     "role": "Henry's refuge",
+     "show": true
+    },
+    {
+     "name": "House of York",
+     "wikidata": "Q105285"
+    },
+    {
+     "name": "House of Tudor",
+     "wikidata": "Q101978"
+    },
+    {
+     "name": "Richard III of England",
+     "wikidata": "Q133028",
+     "role": "king"
+    },
+    {
+     "name": "Henry VII of England",
+     "wikidata": "Q675493",
+     "role": "exiled claimant"
+    }
+   ],
+   "features": {
+    "rennes": {
+     "active": true
+    },
+    "route-edward71": {
+     "active": false
+    },
+    "route-margaret71": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "landing-1485",
+   "title": "Henry lands at Dale",
+   "time": "August 1485",
+   "narrative": "Queen Anne died on 16 March 1485, and rumours that she had been murdered so that Richard III could marry his niece Elizabeth of York alienated his northern supporters. Henry, who had escaped to France in 1484, won the backing of the French regent Anne of Beaujeu, who gave him 2,000 troops. He sailed from Harfleur on 1 August with his English and Welsh exiles and French troops, and by some accounts Scots, and landed near Dale in Pembrokeshire on 7 August. Richard's lieutenant in Wales, Sir Walter Herbert, failed to move against him, and Rhys ap Thomas, lieutenant in West Wales, defected. Henry gathered an army of about 5,000, and by mid-August he had crossed into England, making for Shrewsbury.",
+   "positions": {
+    "tudor": {
+     "at": [
+      -5.169,
+      51.708
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tudor",
+     "type": "sail",
+     "path": [
+      [
+       0.2,
+       49.508
+      ],
+      [
+       -1.3,
+       50.45
+      ],
+      [
+       -4.5,
+       49.95
+      ],
+      [
+       -5.9,
+       49.9
+      ],
+      [
+       -6.0,
+       50.9
+      ],
+      [
+       -5.5,
+       51.55
+      ],
+      [
+       -5.22,
+       51.66
+      ],
+      [
+       -5.169,
+       51.708
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1485,
+    "month": 8,
+    "day": 1,
+    "end": {
+     "year": 1485,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -3.3,
+     51.6
+    ],
+    "zoom": 5.5
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "supplied Henry",
+     "show": true
+    },
+    {
+     "name": "House of Tudor",
+     "wikidata": "Q101978"
+    },
+    {
+     "name": "Kingdom of Scotland",
+     "wikidata": "Q230791",
+     "role": "Scots reported in Henry's force",
+     "show": false
+    },
+    {
+     "name": "Henry VII of England",
+     "wikidata": "Q675493",
+     "role": "invader"
+    },
+    {
+     "name": "Richard III of England",
+     "wikidata": "Q133028",
+     "role": "king"
+    }
+   ],
+   "features": {
+    "route-henry85": {
+     "active": true,
+     "line": [
+      [
+       0.2,
+       49.508
+      ],
+      [
+       -0.1695,
+       49.7453
+      ],
+      [
+       -0.5427,
+       49.9814
+      ],
+      [
+       -0.9195,
+       50.2163
+      ],
+      [
+       -1.3,
+       50.45
+      ],
+      [
+       -1.8379,
+       50.3728
+      ],
+      [
+       -2.3741,
+       50.2931
+      ],
+      [
+       -2.9084,
+       50.211
+      ],
+      [
+       -3.4408,
+       50.1264
+      ],
+      [
+       -3.9714,
+       50.0394
+      ],
+      [
+       -4.5,
+       49.95
+      ],
+      [
+       -4.8503,
+       49.9391
+      ],
+      [
+       -5.2004,
+       49.9271
+      ],
+      [
+       -5.5503,
+       49.9141
+      ],
+      [
+       -5.9,
+       49.9
+      ],
+      [
+       -5.9246,
+       50.15
+      ],
+      [
+       -5.9495,
+       50.4
+      ],
+      [
+       -5.9746,
+       50.65
+      ],
+      [
+       -6.0,
+       50.9
+      ],
+      [
+       -5.8349,
+       51.1169
+      ],
+      [
+       -5.6682,
+       51.3336
+      ],
+      [
+       -5.5,
+       51.55
+      ],
+      [
+       -5.22,
+       51.66
+      ],
+      [
+       -5.169,
+       51.708
+      ],
+      [
+       -4.968,
+       51.802
+      ],
+      [
+       -4.5,
+       52.0
+      ],
+      [
+       -4.1,
+       52.15
+      ],
+      [
+       -4.082,
+       52.414
+      ],
+      [
+       -3.6158,
+       52.5379
+      ],
+      [
+       -3.147,
+       52.66
+      ],
+      [
+       -2.754,
+       52.708
+      ]
+     ]
+    },
+    "dale": {
+     "active": true,
+     "state": "captured",
+     "by": "t"
+    },
+    "shrewsbury": {
+     "active": true
+    },
+    "rennes": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "bosworth-1485",
+   "title": "Bosworth",
+   "time": "22 August 1485",
+   "narrative": "Richard, who knew of Henry's movements, ordered a mobilisation. The Stanleys also assembled their men. They had been in friendly contact with Henry but held back until a decisive moment in the battle. On 22 August 1485 Henry's outnumbered army met Richard's at Bosworth Field, and the Stanleys' intervention for Henry decided it. Polydore Vergil records Richard killed fighting in the thickest press, the last English king to die in battle. The Duke of Norfolk was killed, and Northumberland, who took no action when signalled to help Richard, fled. Henry took the crown by right of conquest.",
+   "positions": {
+    "tudor": {
+     "at": [
+      -1.432505,
+      52.5911
+     ]
+    },
+    "ymain": {
+     "at": [
+      -1.388095,
+      52.595597
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "tudor",
+     "type": "march",
+     "path": [
+      [
+       -5.169,
+       51.708
+      ],
+      [
+       -4.968,
+       51.802
+      ],
+      [
+       -4.5,
+       52.0
+      ],
+      [
+       -4.1,
+       52.15
+      ],
+      [
+       -4.082,
+       52.414
+      ],
+      [
+       -3.147,
+       52.66
+      ],
+      [
+       -2.754,
+       52.708
+      ],
+      [
+       -2.0,
+       52.7
+      ],
+      [
+       -1.432505,
+       52.5911
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1485,
+    "month": 8,
+    "day": 22
+   },
+   "camera": {
+    "center": [
+     -2.0,
+     52.7
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "House of York",
+     "wikidata": "Q105285"
+    },
+    {
+     "name": "House of Tudor",
+     "wikidata": "Q101978"
+    },
+    {
+     "name": "Battle of Bosworth Field",
+     "wikidata": "Q222013",
+     "role": "Tudor victory"
+    },
+    {
+     "name": "Richard III of England",
+     "wikidata": "Q133028",
+     "role": "killed"
+    },
+    {
+     "name": "Henry VII of England",
+     "wikidata": "Q675493",
+     "role": "victor"
+    }
+   ],
+   "features": {
+    "route-henry85": {
+     "line": [
+      [
+       0.2,
+       49.508
+      ],
+      [
+       -0.1695,
+       49.7453
+      ],
+      [
+       -0.5427,
+       49.9814
+      ],
+      [
+       -0.9195,
+       50.2163
+      ],
+      [
+       -1.3,
+       50.45
+      ],
+      [
+       -1.8379,
+       50.3728
+      ],
+      [
+       -2.3741,
+       50.2931
+      ],
+      [
+       -2.9084,
+       50.211
+      ],
+      [
+       -3.4408,
+       50.1264
+      ],
+      [
+       -3.9714,
+       50.0394
+      ],
+      [
+       -4.5,
+       49.95
+      ],
+      [
+       -4.8503,
+       49.9391
+      ],
+      [
+       -5.2004,
+       49.9271
+      ],
+      [
+       -5.5503,
+       49.9141
+      ],
+      [
+       -5.9,
+       49.9
+      ],
+      [
+       -5.9246,
+       50.15
+      ],
+      [
+       -5.9495,
+       50.4
+      ],
+      [
+       -5.9746,
+       50.65
+      ],
+      [
+       -6.0,
+       50.9
+      ],
+      [
+       -5.8349,
+       51.1169
+      ],
+      [
+       -5.6682,
+       51.3336
+      ],
+      [
+       -5.5,
+       51.55
+      ],
+      [
+       -5.22,
+       51.66
+      ],
+      [
+       -5.169,
+       51.708
+      ],
+      [
+       -4.968,
+       51.802
+      ],
+      [
+       -4.5,
+       52.0
+      ],
+      [
+       -4.1,
+       52.15
+      ],
+      [
+       -4.082,
+       52.414
+      ],
+      [
+       -3.6158,
+       52.5379
+      ],
+      [
+       -3.147,
+       52.66
+      ],
+      [
+       -2.754,
+       52.708
+      ],
+      [
+       -2.3053,
+       52.6707
+      ],
+      [
+       -1.8574,
+       52.6318
+      ],
+      [
+       -1.4103,
+       52.5911
+      ]
+     ]
+    },
+    "bosworth": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "lincoln-1487",
+   "title": "The Earl of Lincoln and Lambert Simnel",
+   "time": "March-June 1487",
+   "narrative": "Richard III's nephew John de la Pole, Earl of Lincoln, left the court on 19 March 1487 for Burgundy, where his aunt Margaret supplied money and troops. The Yorkist exiles sailed to Ireland, and in Dublin a boy, Lambert Simnel, was proclaimed King Edward VI. Lincoln meant to move on England, and with Simnel, 2,000 German mercenaries and a large host of Irish he landed on Piel Island in Lancashire and marched toward York. Tudor cavalry under Sir Edward Woodville harassed the column.",
+   "positions": {
+    "tudor": {
+     "state": "hidden"
+    },
+    "ymain": {
+     "state": "hidden"
+    },
+    "lincoln": {
+     "at": [
+      -3.2,
+      54.04
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "lincoln",
+     "type": "sail",
+     "path": [
+      [
+       -6.261,
+       53.349
+      ],
+      [
+       -4.8,
+       53.6
+      ],
+      [
+       -3.5,
+       53.95
+      ],
+      [
+       -3.2,
+       54.04
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1487,
+    "month": 3,
+    "day": 19,
+    "end": {
+     "year": 1487,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -3.8,
+     53.9
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "Burgundian State",
+     "wikidata": "Q7882199",
+     "role": "Margaret's court",
+     "show": true
+    },
+    {
+     "name": "House of York",
+     "wikidata": "Q105285"
+    },
+    {
+     "name": "Lordship of Ireland",
+     "wikidata": "Q844250",
+     "role": "Simnel proclaimed king in Dublin",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-lincoln": {
+     "active": true,
+     "line": [
+      [
+       -6.261,
+       53.349
+      ],
+      [
+       -5.5327,
+       53.4767
+      ],
+      [
+       -4.8,
+       53.6
+      ],
+      [
+       -3.5,
+       53.95
+      ],
+      [
+       -3.2,
+       54.04
+      ]
+     ]
+    },
+    "route-henry85": {
+     "active": false
+    },
+    "dublin": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "stoke-1487",
+   "title": "Stoke Field",
+   "time": "16 June 1487",
+   "narrative": "Lincoln's march avoided Henry's main army, but the two met at Stoke Field on 16 June 1487. Henry VII's army was far better equipped, and Jasper Tudor and the Earl of Oxford were more experienced than any Yorkist leader. The Yorkist force was destroyed, Lincoln was killed, and Lord Lovell vanished, probably to Scotland. Henry pardoned Simnel and put him to work in the royal kitchens. Stoke Field was the last military engagement of the Wars of the Roses, and the Tudor dynasty held England.",
+   "positions": {
+    "lincoln": {
+     "at": [
+      -0.905947,
+      53.032302
+     ]
+    },
+    "tudor": {
+     "at": [
+      -0.865567,
+      53.039497
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "lincoln",
+     "type": "march",
+     "path": [
+      [
+       -3.2,
+       54.04
+      ],
+      [
+       -3.08,
+       54.19
+      ],
+      [
+       -2.72,
+       54.3
+      ],
+      [
+       -2.4,
+       54.1
+      ],
+      [
+       -2.02,
+       53.96
+      ],
+      [
+       -1.353,
+       53.851
+      ],
+      [
+       -1.134,
+       53.523
+      ],
+      [
+       -1.07,
+       53.2
+      ],
+      [
+       -0.905947,
+       53.032302
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1487,
+    "month": 6,
+    "day": 16
+   },
+   "camera": {
+    "center": [
+     -1.8,
+     53.3
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Kingdom of England",
+     "wikidata": "Q179876",
+     "show": true
+    },
+    {
+     "name": "House of Tudor",
+     "wikidata": "Q101978"
+    },
+    {
+     "name": "House of York",
+     "wikidata": "Q105285"
+    },
+    {
+     "name": "Battle of Stoke Field",
+     "wikidata": "Q1495481",
+     "role": "Tudor victory"
+    },
+    {
+     "name": "Henry VII of England",
+     "wikidata": "Q675493",
+     "role": "king"
+    }
+   ],
+   "features": {
+    "route-lincoln": {
+     "line": [
+      [
+       -6.261,
+       53.349
+      ],
+      [
+       -5.8974,
+       53.4134
+      ],
+      [
+       -5.5327,
+       53.4767
+      ],
+      [
+       -5.1669,
+       53.5389
+      ],
+      [
+       -4.8,
+       53.6
+      ],
+      [
+       -4.3691,
+       53.7182
+      ],
+      [
+       -3.9357,
+       53.8349
+      ],
+      [
+       -3.5,
+       53.95
+      ],
+      [
+       -3.2,
+       54.04
+      ],
+      [
+       -3.08,
+       54.19
+      ],
+      [
+       -2.72,
+       54.3
+      ],
+      [
+       -2.4,
+       54.1
+      ],
+      [
+       -2.02,
+       53.96
+      ],
+      [
+       -1.6861,
+       53.906
+      ],
+      [
+       -1.353,
+       53.851
+      ],
+      [
+       -1.134,
+       53.523
+      ],
+      [
+       -1.07,
+       53.2
+      ],
+      [
+       -0.888,
+       53.035
+      ]
+     ]
+    },
+    "stoke": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  }
+ ]
+}

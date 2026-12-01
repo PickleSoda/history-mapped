@@ -1,0 +1,2460 @@
+{
+ "schema": 3,
+ "slug": "first-jewishroman-war",
+ "kind": "war",
+ "entity": {
+  "name": "First Jewish–Roman War",
+  "wikidata": "Q202578"
+ },
+ "title": "First Jewish–Roman War, 66–73/74 CE",
+ "date_label": "66–73/74 CE",
+ "year": 66,
+ "period": {
+  "start": {
+   "year": 66,
+   "month": 5
+  },
+  "end": {
+   "year": 74,
+   "month": 4
+  }
+ },
+ "camera": {
+  "center": [
+   35.3,
+   32.2
+  ],
+  "zoom": 7.2
+ },
+ "intro": "The First Jewish–Roman War, also called the Great Jewish Revolt, was the first of three major Jewish rebellions against Rome. It began in Judaea in 66 CE after a dispute in Caesarea and the seizure of Temple funds by the governor Gessius Florus. The rebels destroyed a Roman garrison and defeated the army of Cestius Gallus at Beth Horon. Vespasian then conquered Galilee in 67, rebel factions fought each other in Jerusalem, and in 70 his son Titus took the city and the Second Temple was burned. The last strongholds, Herodium, Machaerus and Masada, fell by 73 or 74. The story follows these fronts in order.",
+ "outcome": "Roman victory: Jerusalem and the Second Temple were destroyed, many were killed, displaced or sold into slavery, and the Jewish polity was dissolved.",
+ "uncertainty": "All march lines, the front regions and unit positions between named places are reconstructions. Gamla's fall is dated to late October 67 in some accounts and to the summer of 67 in others. Roman losses in the retreat through Beth Horon are given as 5,300 infantry and 480 cavalry, or as some 6,000 killed. Casualty figures are largely Josephus' and contested: 40,000 dead at Yodfat against about 2,000 in modern estimates, and 1.1 million in Jerusalem against Rogers' 20,000 to 30,000. Why Gallus withdrew is unclear (Stern and Smallwood differ), whether Titus ordered the Temple's destruction is debated, and the Masada suicide's historicity is debated. The Upper City is said both to have been stormed on 20 Av and to have fallen to a final assault on 7 Elul, after siege ramps begun on 20 Av. Masada's siege is dated 72/73 or 73/74.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Roman march (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Roman front (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Judean rebels",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "First Jewish–Roman War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/First_Jewish–Roman_War",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "rome",
+   "name": "Rome",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Roman Empire",
+    "wikidata": "Q2277"
+   }
+  },
+  {
+   "id": "judea",
+   "name": "Judean rebels",
+   "color": "#1d4ed8"
+  }
+ ],
+ "units": [
+  {
+   "id": "gallus",
+   "side": "rome",
+   "kind": "army",
+   "label": "Gallus' army"
+  },
+  {
+   "id": "vespasian",
+   "side": "rome",
+   "kind": "army",
+   "label": "Vespasian's army"
+  },
+  {
+   "id": "titus",
+   "side": "rome",
+   "kind": "army",
+   "label": "Titus' army"
+  },
+  {
+   "id": "bassus",
+   "side": "rome",
+   "kind": "army",
+   "label": "Bassus' force"
+  },
+  {
+   "id": "silva",
+   "side": "rome",
+   "kind": "army",
+   "label": "Silva's force"
+  },
+  {
+   "id": "romans-jer",
+   "side": "rome",
+   "kind": "group",
+   "label": "Jerusalem garrison"
+  },
+  {
+   "id": "rebels-jer",
+   "side": "judea",
+   "kind": "group",
+   "label": "Jerusalem rebels"
+  },
+  {
+   "id": "josephus",
+   "side": "judea",
+   "kind": "group",
+   "label": "Josephus' Galilee forces"
+  },
+  {
+   "id": "simon",
+   "side": "judea",
+   "kind": "group",
+   "label": "Simon bar Giora"
+  },
+  {
+   "id": "sicarii",
+   "side": "judea",
+   "kind": "group",
+   "label": "Sicarii"
+  }
+ ],
+ "features": [
+  {
+   "id": "caesarea",
+   "kind": "port",
+   "label": "Caesarea",
+   "at": [
+    34.8925,
+    32.5018
+   ],
+   "active": false,
+   "entity": {
+    "name": "Caesarea",
+    "wikidata": "Q319242"
+   }
+  },
+  {
+   "id": "jerusalem",
+   "kind": "city",
+   "label": "Jerusalem",
+   "at": [
+    35.2258,
+    31.7789
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jerusalem"
+   }
+  },
+  {
+   "id": "ptolemais",
+   "kind": "port",
+   "label": "Ptolemais (Akko)",
+   "at": [
+    35.0756,
+    32.9282
+   ],
+   "active": false,
+   "entity": {
+    "name": "Acre"
+   }
+  },
+  {
+   "id": "sepphoris",
+   "kind": "city",
+   "label": "Sepphoris",
+   "at": [
+    35.2792,
+    32.7531
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sepphoris"
+   }
+  },
+  {
+   "id": "tiberias",
+   "kind": "city",
+   "label": "Tiberias",
+   "at": [
+    35.5329,
+    32.7939
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tiberias"
+   }
+  },
+  {
+   "id": "tarichaea",
+   "kind": "town",
+   "label": "Tarichaea",
+   "at": [
+    35.5129,
+    32.8284
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tarichaea"
+   }
+  },
+  {
+   "id": "jericho",
+   "kind": "town",
+   "label": "Jericho",
+   "at": [
+    35.4598,
+    31.8561
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jericho"
+   }
+  },
+  {
+   "id": "ein-gedi",
+   "kind": "village",
+   "label": "Ein Gedi",
+   "at": [
+    35.3848,
+    31.4524
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ein Gedi"
+   }
+  },
+  {
+   "id": "yodfat",
+   "kind": "site",
+   "label": "Siege of Yodfat, 67",
+   "at": [
+    35.2775,
+    32.8322
+   ],
+   "entity": {
+    "name": "Siege of Yodfat",
+    "wikidata": "Q2704829"
+   },
+   "active": false
+  },
+  {
+   "id": "gamla",
+   "kind": "site",
+   "label": "Gamla",
+   "at": [
+    35.742,
+    32.903
+   ],
+   "entity": {
+    "name": "Gamla",
+    "wikidata": "Q1493165"
+   },
+   "active": false
+  },
+  {
+   "id": "beth-horon",
+   "kind": "site",
+   "label": "Battle of Beth Horon, 66",
+   "at": [
+    35.1142,
+    31.8858
+   ],
+   "entity": {
+    "name": "Battle of Beth Horon",
+    "wikidata": "Q3496783"
+   },
+   "active": false
+  },
+  {
+   "id": "masada",
+   "kind": "site",
+   "label": "Masada",
+   "at": [
+    35.3539,
+    31.3156
+   ],
+   "entity": {
+    "name": "Masada"
+   },
+   "active": false
+  },
+  {
+   "id": "machaerus",
+   "kind": "site",
+   "label": "Machaerus",
+   "at": [
+    35.6241,
+    31.5674
+   ],
+   "entity": {
+    "name": "Machaerus"
+   },
+   "active": false
+  },
+  {
+   "id": "herodium",
+   "kind": "site",
+   "label": "Herodium",
+   "at": [
+    35.2414,
+    31.6658
+   ],
+   "entity": {
+    "name": "Herodium"
+   },
+   "active": false
+  },
+  {
+   "id": "temple",
+   "kind": "site",
+   "label": "Second Temple",
+   "at": [
+    35.2258,
+    31.7789
+   ],
+   "entity": {
+    "name": "Second Temple",
+    "wikidata": "Q728428"
+   },
+   "active": false
+  },
+  {
+   "id": "gallus-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Gallus' march and retreat, 66",
+   "line": [
+    [
+     36.1638,
+     36.2037
+    ],
+    [
+     36.1224,
+     35.9028
+    ],
+    [
+     36.0813,
+     35.6019
+    ],
+    [
+     36.0405,
+     35.3009
+    ],
+    [
+     36.0,
+     35.0
+    ],
+    [
+     35.8658,
+     34.7335
+    ],
+    [
+     35.7325,
+     34.4668
+    ],
+    [
+     35.6,
+     34.2
+    ],
+    [
+     35.5162,
+     33.9667
+    ],
+    [
+     35.4329,
+     33.7334
+    ],
+    [
+     35.35,
+     33.5
+    ],
+    [
+     35.2124,
+     33.2142
+    ],
+    [
+     35.0756,
+     32.9282
+    ],
+    [
+     35.0,
+     32.7
+    ],
+    [
+     34.8925,
+     32.5018
+    ],
+    [
+     34.85,
+     32.3
+    ],
+    [
+     34.751,
+     32.0443
+    ],
+    [
+     34.95,
+     31.95
+    ],
+    [
+     35.05,
+     31.9
+    ],
+    [
+     35.1142,
+     31.8858
+    ],
+    [
+     35.2462,
+     31.7923
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "galilee-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Vespasian in Galilee, 67",
+   "line": [
+    [
+     35.0756,
+     32.9282
+    ],
+    [
+     35.2792,
+     32.7531
+    ],
+    [
+     35.2775,
+     32.8322
+    ],
+    [
+     35.4849,
+     33.0393
+    ],
+    [
+     35.6933,
+     33.2461
+    ],
+    [
+     35.56,
+     32.97
+    ],
+    [
+     35.47,
+     32.86
+    ],
+    [
+     35.5329,
+     32.7939
+    ],
+    [
+     35.5129,
+     32.8284
+    ],
+    [
+     35.51,
+     32.86
+    ],
+    [
+     35.55,
+     32.905
+    ],
+    [
+     35.63,
+     32.93
+    ],
+    [
+     35.742,
+     32.903
+    ],
+    [
+     35.4459,
+     33.0244
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "judea-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Vespasian in Judea, 68",
+   "line": [
+    [
+     34.8925,
+     32.5018
+    ],
+    [
+     34.9113,
+     32.3034
+    ],
+    [
+     34.93,
+     32.105
+    ],
+    [
+     34.9894,
+     31.8394
+    ],
+    [
+     35.1231,
+     32.03
+    ],
+    [
+     35.2573,
+     32.2205
+    ],
+    [
+     35.3588,
+     32.0383
+    ],
+    [
+     35.4598,
+     31.8561
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "front-galilee",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Galilee under Roman attack, 67",
+   "area": [
+    [
+     35.3095,
+     32.6206
+    ],
+    [
+     35.1887,
+     32.6418
+    ],
+    [
+     34.9404,
+     32.8553
+    ],
+    [
+     34.915,
+     32.9339
+    ],
+    [
+     34.9706,
+     33.0304
+    ],
+    [
+     35.4583,
+     33.1589
+    ],
+    [
+     35.8621,
+     32.9926
+    ],
+    [
+     35.9025,
+     32.8965
+    ],
+    [
+     35.8512,
+     32.8041
+    ],
+    [
+     35.5912,
+     32.6682
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rome"
+  },
+  {
+   "id": "front-judea",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Judea under Roman attack, 68–69",
+   "area": [
+    [
+     35.2833,
+     31.6532
+    ],
+    [
+     35.1799,
+     31.6498
+    ],
+    [
+     34.9438,
+     31.7102
+    ],
+    [
+     34.8542,
+     31.7687
+    ],
+    [
+     34.7707,
+     32.105
+    ],
+    [
+     34.7955,
+     32.1773
+    ],
+    [
+     34.8364,
+     32.2142
+    ],
+    [
+     34.9201,
+     32.2396
+    ],
+    [
+     35.0069,
+     32.2231
+    ],
+    [
+     35.5372,
+     31.9739
+    ],
+    [
+     35.5995,
+     31.9203
+    ],
+    [
+     35.6133,
+     31.8216
+    ],
+    [
+     35.5675,
+     31.757
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "rome"
+  }
+ ],
+ "steps": [
+  {
+   "id": "caesarea-spark",
+   "title": "Caesarea and the Temple treasury",
+   "time": "May 66 CE",
+   "narrative": "In May 66 a dispute over land beside a synagogue in Caesarea turned violent. Prominent Jews paid the governor, Gessius Florus, a bribe of eight talents to halt building work that blocked the synagogue, but he took the money and failed to intervene; when a Greek sacrificed birds at the synagogue's entrance, violence broke out between Jews and Greeks. Florus later took 17 talents from the Temple treasury in Jerusalem. Protests followed, and his troops sacked the Upper Agora, reportedly killing over 3,600 people. Florus fled the city, leaving a cohort behind as a garrison.",
+   "positions": {
+    "romans-jer": {
+     "at": [
+      35.2258,
+      31.7789
+     ]
+    }
+   },
+   "date": {
+    "year": 66,
+    "month": 5,
+    "end": {
+     "year": 66,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     35.2,
+     32.0
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "ruling power",
+     "show": true
+    },
+    {
+     "name": "Gessius Florus",
+     "wikidata": "Q1376454",
+     "role": "governor of Judaea"
+    },
+    {
+     "name": "Nero",
+     "wikidata": "Q1413",
+     "role": "emperor"
+    }
+   ],
+   "features": {
+    "caesarea": {
+     "active": true,
+     "state": "contested"
+    },
+    "jerusalem": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "jerusalem-uprising",
+   "title": "The Temple sacrifice for Rome ends",
+   "time": "Summer 66 CE",
+   "narrative": "Agrippa II and his sister Berenice failed to calm Jerusalem and had to flee. Eleazar ben Hanania, captain of the Temple, persuaded the priests to stop accepting offerings from foreigners, ending the sacrifices made on behalf of Rome and its emperor. Josephus treats this as the start of the war. Around this time Sicarii led by Menahem ben Judah took the desert fortress of Masada and killed its Roman garrison. Agrippa sent 2,000 cavalry to the moderates, who held the Upper City, but after several days of fighting the rebels took it, forcing the moderates back into Herod's palace. The rebels then seized the Antonia Fortress and killed its Roman garrison.",
+   "positions": {
+    "sicarii": {
+     "at": [
+      35.3539,
+      31.3156
+     ]
+    },
+    "rebels-jer": {
+     "at": [
+      35.2258,
+      31.7789
+     ]
+    },
+    "romans-jer": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 66,
+    "month": 8,
+    "end": {
+     "year": 66,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     35.2,
+     31.9
+    ],
+    "zoom": 8.5
+   },
+   "entities": [
+    {
+     "name": "Herod Agrippa II",
+     "wikidata": "Q313419",
+     "role": "client king, fled Jerusalem"
+    },
+    {
+     "name": "Eleazar ben Hananiah",
+     "wikidata": "Q3050537",
+     "role": "Temple captain"
+    },
+    {
+     "name": "Menahem ben Judah",
+     "wikidata": "Q6816417",
+     "role": "Sicarii leader"
+    },
+    {
+     "name": "Sicarii",
+     "wikidata": "Q282586",
+     "role": "took Masada"
+    }
+   ],
+   "features": {
+    "masada": {
+     "active": true,
+     "state": "captured",
+     "by": "judea"
+    },
+    "jerusalem": {
+     "state": "captured",
+     "by": "judea"
+    }
+   }
+  },
+  {
+   "id": "gallus-march",
+   "title": "Gallus marches on Jerusalem",
+   "time": "Autumn 66 CE",
+   "narrative": "Cestius Gallus, governor of Syria, led Legio XII Fulminata, 2,000 men from each of Syria's three other legions, six infantry cohorts and four cavalry units from Antioch, joined by contingents from client kings. From Ptolemais he burned Chabulon, took Jaffa and destroyed Lydda. Sepphoris welcomed him. Passing Bethoron and Gabaon he was ambushed, and late in Tishrei (September or October) he camped on Mount Scopus, drove the rebels into the inner city and Temple, and set fire to Bezetha. For unclear reasons he then lifted the siege.",
+   "positions": {
+    "gallus": {
+     "at": [
+      35.2462,
+      31.7923
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gallus",
+     "type": "march",
+     "path": [
+      [
+       36.1638,
+       36.2037
+      ],
+      [
+       36.0,
+       35.0
+      ],
+      [
+       35.6,
+       34.2
+      ],
+      [
+       35.35,
+       33.5
+      ],
+      [
+       35.0756,
+       32.9282
+      ],
+      [
+       35.0,
+       32.7
+      ],
+      [
+       34.8925,
+       32.5018
+      ],
+      [
+       34.85,
+       32.3
+      ],
+      [
+       34.751,
+       32.0443
+      ],
+      [
+       34.95,
+       31.95
+      ],
+      [
+       35.05,
+       31.9
+      ],
+      [
+       35.1142,
+       31.8858
+      ],
+      [
+       35.2462,
+       31.7923
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 66,
+    "month": 9,
+    "end": {
+     "year": 66,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     35.3,
+     33.0
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Cestius Gallus",
+     "wikidata": "Q561901",
+     "role": "governor of Syria"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "invading",
+     "show": true
+    }
+   ],
+   "features": {
+    "gallus-route": {
+     "active": true,
+     "line": [
+      [
+       36.1638,
+       36.2037
+      ],
+      [
+       36.1224,
+       35.9028
+      ],
+      [
+       36.0813,
+       35.6019
+      ],
+      [
+       36.0405,
+       35.3009
+      ],
+      [
+       36.0,
+       35.0
+      ],
+      [
+       35.8658,
+       34.7335
+      ],
+      [
+       35.7325,
+       34.4668
+      ],
+      [
+       35.6,
+       34.2
+      ],
+      [
+       35.5162,
+       33.9667
+      ],
+      [
+       35.4329,
+       33.7334
+      ],
+      [
+       35.35,
+       33.5
+      ],
+      [
+       35.2124,
+       33.2142
+      ],
+      [
+       35.0756,
+       32.9282
+      ],
+      [
+       35.0,
+       32.7
+      ],
+      [
+       34.8925,
+       32.5018
+      ],
+      [
+       34.85,
+       32.3
+      ],
+      [
+       34.751,
+       32.0443
+      ],
+      [
+       34.95,
+       31.95
+      ],
+      [
+       35.05,
+       31.9
+      ],
+      [
+       35.1142,
+       31.8858
+      ],
+      [
+       35.2462,
+       31.7923
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "bethoron-rout",
+   "title": "Rout at the Bethoron pass",
+   "time": "Late 66 CE",
+   "narrative": "Gallus' retreat became a rout. In the steep, narrow Bethoron pass archers on the cliffs ambushed the Roman column, and some men escaped under cover of darkness at the cost of hundreds more. Pursued to Antipatris, the Romans left behind artillery and battering rams. Reported losses were 5,300 infantry and 480 cavalry, and Suetonius says the legionary eagle was lost. Gallus died soon afterwards, possibly by suicide. Such a decisive Roman defeat in a provincial uprising was rare, and it emboldened the pro-revolt factions.",
+   "positions": {
+    "gallus": {
+     "at": [
+      34.93,
+      32.105
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "gallus",
+     "type": "retreat",
+     "path": [
+      [
+       35.2462,
+       31.7923
+      ],
+      [
+       35.1142,
+       31.8858
+      ],
+      [
+       35.0,
+       31.95
+      ],
+      [
+       34.93,
+       32.105
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 66,
+    "month": 11
+   },
+   "camera": {
+    "center": [
+     35.1,
+     31.9
+    ],
+    "zoom": 9.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Beth Horon",
+     "wikidata": "Q3496783",
+     "role": "Roman defeat"
+    },
+    {
+     "name": "Simon bar Giora",
+     "wikidata": "Q459257",
+     "role": "among the rebel fighters"
+    }
+   ],
+   "features": {
+    "beth-horon": {
+     "active": true,
+     "state": "contested"
+    },
+    "gallus-route": {
+     "line": [
+      [
+       36.1638,
+       36.2037
+      ],
+      [
+       36.1224,
+       35.9028
+      ],
+      [
+       36.0813,
+       35.6019
+      ],
+      [
+       36.0405,
+       35.3009
+      ],
+      [
+       36.0,
+       35.0
+      ],
+      [
+       35.8658,
+       34.7335
+      ],
+      [
+       35.7325,
+       34.4668
+      ],
+      [
+       35.6,
+       34.2
+      ],
+      [
+       35.5162,
+       33.9667
+      ],
+      [
+       35.4329,
+       33.7334
+      ],
+      [
+       35.35,
+       33.5
+      ],
+      [
+       35.2124,
+       33.2142
+      ],
+      [
+       35.0756,
+       32.9282
+      ],
+      [
+       35.0,
+       32.7
+      ],
+      [
+       34.8925,
+       32.5018
+      ],
+      [
+       34.85,
+       32.3
+      ],
+      [
+       34.751,
+       32.0443
+      ],
+      [
+       34.95,
+       31.95
+      ],
+      [
+       35.05,
+       31.9
+      ],
+      [
+       35.1142,
+       31.8858
+      ],
+      [
+       35.2462,
+       31.7923
+      ],
+      [
+       35.1142,
+       31.8858
+      ],
+      [
+       35.0,
+       31.95
+      ],
+      [
+       34.93,
+       32.105
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "provisional-government",
+   "title": "A provisional government",
+   "time": "Winter 66/67 CE",
+   "narrative": "After Gallus' defeat an assembly at the Temple set up a provisional government under Ananus ben Ananus, with Joseph ben Gurion and Joshua ben Gamla among its leaders. It divided the country into military districts and named Josephus commander of Galilee and Gaulanitis. Silver coins in Hebrew, dated by a new revolutionary calendar, were struck. A rebel attack on Ashkelon, still under Roman control, was repelled twice. Rival factions formed, among them John of Gischala in Galilee and Simon bar Giora, who after being expelled from Acrabetene took refuge at Masada.",
+   "positions": {
+    "gallus": {
+     "state": "hidden"
+    },
+    "josephus": {
+     "at": [
+      35.4,
+      32.85
+     ]
+    },
+    "simon": {
+     "at": [
+      35.3539,
+      31.3156
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "josephus",
+     "type": "march",
+     "path": [
+      [
+       35.2258,
+       31.7789
+      ],
+      [
+       35.25,
+       32.2
+      ],
+      [
+       35.4,
+       32.85
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      34.565,
+      31.665
+     ],
+     "text": "Rebel assaults on Ashkelon repelled",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 66,
+    "month": 12,
+    "end": {
+     "year": 67,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     35.2,
+     32.0
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Judean provisional government",
+     "wikidata": "Q56273996",
+     "role": "governed Jerusalem and the districts",
+     "show": true
+    },
+    {
+     "name": "Ananus ben Ananus",
+     "wikidata": "Q2916747",
+     "role": "leader of the provisional government"
+    },
+    {
+     "name": "Josephus",
+     "wikidata": "Q134461",
+     "role": "commander of Galilee"
+    },
+    {
+     "name": "Simon bar Giora",
+     "wikidata": "Q459257",
+     "role": "rebel leader"
+    }
+   ]
+  },
+  {
+   "id": "galilee-yodfat",
+   "title": "Vespasian in Galilee: Yodfat",
+   "time": "Summer 67 CE",
+   "narrative": "Nero sent Vespasian, who gathered Legions V Macedonica and X Fretensis in Syria while his son Titus brought XV Apollinaris from Alexandria. In early summer 67 they based themselves at Ptolemais. Rogers estimates the force at about 58,000 soldiers and 10,000 slaves. Sepphoris surrendered. Vespasian besieged Yodfat, which Josephus commanded, and after 47 days the town fell in June or July. Josephus reported 40,000 deaths, while modern research suggests about 2,000 killed and 1,200 women and infants captured. Josephus surrendered and prophesied Vespasian's rise.",
+   "positions": {
+    "vespasian": {
+     "at": [
+      35.2775,
+      32.8322
+     ]
+    },
+    "josephus": {
+     "at": [
+      35.2775,
+      32.8322
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vespasian",
+     "type": "march",
+     "path": [
+      [
+       35.0756,
+       32.9282
+      ],
+      [
+       35.2792,
+       32.7531
+      ],
+      [
+       35.2775,
+       32.8322
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "josephus",
+     "type": "march",
+     "path": [
+      [
+       35.4,
+       32.85
+      ],
+      [
+       35.2775,
+       32.8322
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 67,
+    "month": 6,
+    "end": {
+     "year": 67,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     35.3,
+     32.8
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Vespasian",
+     "wikidata": "Q1419",
+     "role": "Roman commander"
+    },
+    {
+     "name": "Titus",
+     "wikidata": "Q1421",
+     "role": "legate, Vespasian's son"
+    },
+    {
+     "name": "Siege of Yodfat",
+     "wikidata": "Q2704829",
+     "role": "siege"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "role": "invading",
+     "show": true
+    }
+   ],
+   "features": {
+    "caesarea": {
+     "state": "held",
+     "held_by": "rome"
+    },
+    "front-galilee": {
+     "active": true,
+     "area": [
+      [
+       35.4075,
+       32.755
+      ],
+      [
+       35.3866,
+       32.694
+      ],
+      [
+       35.3286,
+       32.6535
+      ],
+      [
+       35.2536,
+       32.6474
+      ],
+      [
+       35.2069,
+       32.664
+      ],
+      [
+       34.9684,
+       32.8686
+      ],
+      [
+       34.947,
+       32.9268
+      ],
+      [
+       34.9666,
+       32.9855
+      ],
+      [
+       35.0209,
+       33.0259
+      ],
+      [
+       35.0927,
+       33.0352
+      ],
+      [
+       35.341,
+       32.926
+      ],
+      [
+       35.3806,
+       32.8966
+      ],
+      [
+       35.4027,
+       32.8563
+      ]
+     ]
+    },
+    "galilee-route": {
+     "active": true,
+     "line": [
+      [
+       35.0756,
+       32.9282
+      ],
+      [
+       35.2792,
+       32.7531
+      ],
+      [
+       35.2775,
+       32.8322
+      ]
+     ]
+    },
+    "yodfat": {
+     "active": true,
+     "state": "captured",
+     "by": "rome"
+    }
+   }
+  },
+  {
+   "id": "tarichaea-gamla",
+   "title": "Tarichaea, Gamla and the north",
+   "time": "Summer–autumn 67 CE",
+   "narrative": "After a 20-day pause at Caesarea Philippi, Vespasian took Tiberias, which surrendered, and then Tarichaea, where fighting spilled onto the Sea of Galilee; Josephus reports 6,700 killed. Gamla in the southern Golan, on a steep promontory, was besieged for six weeks and fell in late October; the site has yielded armour, arrowheads and hundreds of ballista stones. Josephus says only two women survived. John of Gischala slipped out of Gush Halav during a Sabbath respite, and the town then surrendered to Titus, ending the Galilee campaign.",
+   "positions": {
+    "vespasian": {
+     "at": [
+      35.4459,
+      33.0244
+     ]
+    },
+    "josephus": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "vespasian",
+     "type": "march",
+     "path": [
+      [
+       35.2775,
+       32.8322
+      ],
+      [
+       35.6933,
+       33.2461
+      ],
+      [
+       35.56,
+       32.97
+      ],
+      [
+       35.47,
+       32.86
+      ],
+      [
+       35.5329,
+       32.7939
+      ],
+      [
+       35.5129,
+       32.8284
+      ],
+      [
+       35.51,
+       32.86
+      ],
+      [
+       35.55,
+       32.905
+      ],
+      [
+       35.63,
+       32.93
+      ],
+      [
+       35.742,
+       32.903
+      ],
+      [
+       35.4459,
+       33.0244
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 67,
+    "month": 8,
+    "end": {
+     "year": 67,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     35.5,
+     32.9
+    ],
+    "zoom": 8.8
+   },
+   "entities": [
+    {
+     "name": "Vespasian",
+     "wikidata": "Q1419",
+     "role": "Roman commander"
+    },
+    {
+     "name": "John of Giscala",
+     "wikidata": "Q943070",
+     "role": "Galilean rebel leader"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    }
+   ],
+   "features": {
+    "front-galilee": {
+     "area": [
+      [
+       35.3095,
+       32.6206
+      ],
+      [
+       35.1887,
+       32.6418
+      ],
+      [
+       34.9404,
+       32.8553
+      ],
+      [
+       34.915,
+       32.9339
+      ],
+      [
+       34.9706,
+       33.0304
+      ],
+      [
+       35.4583,
+       33.1589
+      ],
+      [
+       35.8621,
+       32.9926
+      ],
+      [
+       35.9025,
+       32.8965
+      ],
+      [
+       35.8512,
+       32.8041
+      ],
+      [
+       35.5912,
+       32.6682
+      ]
+     ]
+    },
+    "galilee-route": {
+     "line": [
+      [
+       35.0756,
+       32.9282
+      ],
+      [
+       35.2792,
+       32.7531
+      ],
+      [
+       35.2775,
+       32.8322
+      ],
+      [
+       35.4849,
+       33.0393
+      ],
+      [
+       35.6933,
+       33.2461
+      ],
+      [
+       35.56,
+       32.97
+      ],
+      [
+       35.47,
+       32.86
+      ],
+      [
+       35.5329,
+       32.7939
+      ],
+      [
+       35.5129,
+       32.8284
+      ],
+      [
+       35.51,
+       32.86
+      ],
+      [
+       35.55,
+       32.905
+      ],
+      [
+       35.63,
+       32.93
+      ],
+      [
+       35.742,
+       32.903
+      ],
+      [
+       35.4459,
+       33.0244
+      ]
+     ]
+    },
+    "gamla": {
+     "active": true,
+     "state": "destroyed"
+    },
+    "tarichaea": {
+     "active": true,
+     "state": "captured",
+     "by": "rome"
+    }
+   }
+  },
+  {
+   "id": "jerusalem-civil-war",
+   "title": "Zealots, Idumaeans and civil war",
+   "time": "Winter 67/68 – spring 68",
+   "narrative": "Jerusalem filled with refugees and rebels. The Zealots under Eleazar ben Simon, allied with John of Gischala, seized the Temple and chose a High Priest by lot. When Ananus rallied popular support, the Zealots wrote to the Idumaeans, who entered the city and, with the Zealots, massacred Ananus' forces and civilians; the Idumaeans killed the former High Priests Ananus ben Ananus and Joshua ben Gamla. Learning of this, Vespasian decided not to march on Jerusalem and let the factions weaken each other. In spring 68 the Sicarii raided Ein Gedi and reportedly killed 700 women and children.",
+   "positions": {
+    "sicarii": {
+     "at": [
+      35.3539,
+      31.3156
+     ]
+    },
+    "vespasian": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "sicarii",
+     "type": "march",
+     "path": [
+      [
+       35.3539,
+       31.3156
+      ],
+      [
+       35.3848,
+       31.4524
+      ]
+     ]
+    },
+    {
+     "unit": "sicarii",
+     "type": "march",
+     "path": [
+      [
+       35.3848,
+       31.4524
+      ],
+      [
+       35.3539,
+       31.3156
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 67,
+    "month": 12,
+    "end": {
+     "year": 68,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     35.3,
+     31.7
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Zealots",
+     "wikidata": "Q189225",
+     "role": "held the Temple"
+    },
+    {
+     "name": "Idumaeans",
+     "wikidata": "Q4197984",
+     "role": "entered Jerusalem"
+    },
+    {
+     "name": "Eleazar ben Simon",
+     "wikidata": "Q2723579",
+     "role": "Zealot leader"
+    },
+    {
+     "name": "Sicarii",
+     "wikidata": "Q282586",
+     "role": "raided Ein Gedi"
+    }
+   ],
+   "features": {
+    "ein-gedi": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "judea-campaign",
+   "title": "Vespasian closes in on Judea",
+   "time": "Spring–summer 68",
+   "narrative": "In spring 68 Vespasian worked toward Jerusalem town by town, waiting on the harvest and on the rebels' infighting. He took Antipatris and reduced Thamna, stationed Legio V Macedonica at Emmaus and burned parts of Idumaea. By May or June he had camped at Corea and passed through Mabartha in Samaria to Jericho, joining the force that had taken Perea; with Jericho garrisoned, the Jordan Valley came under Roman control. Meanwhile Simon bar Giora gained strength outside Jerusalem; an Idumaean force surrendered to him without resistance, and he captured Hebron. In June 68 Nero died, beginning the war of succession known as the Year of the Four Emperors.",
+   "positions": {
+    "vespasian": {
+     "at": [
+      35.4598,
+      31.8561
+     ],
+     "state": "ready"
+    },
+    "simon": {
+     "at": [
+      35.0945,
+      31.5289
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vespasian",
+     "type": "march",
+     "path": [
+      [
+       34.8925,
+       32.5018
+      ],
+      [
+       34.93,
+       32.105
+      ],
+      [
+       34.9894,
+       31.8394
+      ],
+      [
+       35.2573,
+       32.2205
+      ],
+      [
+       35.4598,
+       31.8561
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "simon",
+     "type": "march",
+     "path": [
+      [
+       35.3539,
+       31.3156
+      ],
+      [
+       35.3,
+       31.4
+      ],
+      [
+       35.0945,
+       31.5289
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 68,
+    "month": 4,
+    "end": {
+     "year": 68,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     35.2,
+     31.8
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Vespasian",
+     "wikidata": "Q1419",
+     "role": "Roman commander"
+    },
+    {
+     "name": "Simon bar Giora",
+     "wikidata": "Q459257",
+     "role": "rebel leader in Idumaea"
+    },
+    {
+     "name": "Nero",
+     "wikidata": "Q1413",
+     "role": "died June 68"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    }
+   ],
+   "features": {
+    "front-judea": {
+     "active": true,
+     "area": [
+      [
+       34.9922,
+       31.7855
+      ],
+      [
+       34.9553,
+       31.7939
+      ],
+      [
+       34.9307,
+       31.8188
+      ],
+      [
+       34.8674,
+       32.0949
+      ],
+      [
+       34.8712,
+       32.1258
+      ],
+      [
+       34.9054,
+       32.1548
+      ],
+      [
+       35.2328,
+       32.2703
+      ],
+      [
+       35.2686,
+       32.2736
+      ],
+      [
+       35.2911,
+       32.2663
+      ],
+      [
+       35.315,
+       32.2435
+      ],
+      [
+       35.5173,
+       31.879
+      ],
+      [
+       35.5233,
+       31.8585
+      ],
+      [
+       35.5141,
+       31.8281
+      ],
+      [
+       35.4865,
+       31.8071
+      ],
+      [
+       35.4623,
+       31.8022
+      ]
+     ]
+    },
+    "judea-route": {
+     "active": true,
+     "line": [
+      [
+       34.8925,
+       32.5018
+      ],
+      [
+       34.9113,
+       32.3034
+      ],
+      [
+       34.93,
+       32.105
+      ],
+      [
+       34.9894,
+       31.8394
+      ],
+      [
+       35.1231,
+       32.03
+      ],
+      [
+       35.2573,
+       32.2205
+      ],
+      [
+       35.3588,
+       32.0383
+      ],
+      [
+       35.4598,
+       31.8561
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "year-of-four-emperors",
+   "title": "Simon enters Jerusalem; Vespasian becomes emperor",
+   "time": "69 CE",
+   "narrative": "In April 69 rivals of John of Gischala opened Jerusalem's gates to Simon bar Giora, who held the Upper City and much of the Lower City while John kept the Temple. In June Vespasian took Gophna, Acrabetta, Bethel and Ephraim and came to Jerusalem's walls, his nearest approach. The factions burned the grain stores. Vespasian was proclaimed emperor by his troops, by Josephus' account at Caesarea, though the official account gives 1 July at Alexandria. He went to Alexandria in autumn and wintered there with Titus, to whom command in Judaea was transferred.",
+   "positions": {
+    "simon": {
+     "at": [
+      35.2258,
+      31.7789
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "simon",
+     "type": "march",
+     "path": [
+      [
+       35.0945,
+       31.5289
+      ],
+      [
+       35.15,
+       31.65
+      ],
+      [
+       35.2258,
+       31.7789
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      34.8925,
+      32.5018
+     ],
+     "text": "Vespasian proclaimed emperor here, by Josephus' account",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 69,
+    "month": 4,
+    "end": {
+     "year": 69,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     35.1,
+     31.9
+    ],
+    "zoom": 8.2
+   },
+   "entities": [
+    {
+     "name": "Vespasian",
+     "wikidata": "Q1419",
+     "role": "proclaimed emperor"
+    },
+    {
+     "name": "Titus",
+     "wikidata": "Q1421",
+     "role": "given command in Judaea"
+    },
+    {
+     "name": "Simon bar Giora",
+     "wikidata": "Q459257",
+     "role": "held much of Jerusalem"
+    },
+    {
+     "name": "John of Giscala",
+     "wikidata": "Q943070",
+     "role": "held the Temple"
+    }
+   ],
+   "features": {
+    "front-judea": {
+     "area": [
+      [
+       35.2833,
+       31.6532
+      ],
+      [
+       35.1799,
+       31.6498
+      ],
+      [
+       34.9438,
+       31.7102
+      ],
+      [
+       34.8542,
+       31.7687
+      ],
+      [
+       34.7707,
+       32.105
+      ],
+      [
+       34.7955,
+       32.1773
+      ],
+      [
+       34.8364,
+       32.2142
+      ],
+      [
+       34.9201,
+       32.2396
+      ],
+      [
+       35.0069,
+       32.2231
+      ],
+      [
+       35.5372,
+       31.9739
+      ],
+      [
+       35.5995,
+       31.9203
+      ],
+      [
+       35.6133,
+       31.8216
+      ],
+      [
+       35.5675,
+       31.757
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "siege-opens",
+   "title": "Titus besieges Jerusalem",
+   "time": "Spring 70 CE",
+   "narrative": "Titus returned in winter 69/70 with over 48,000 troops, the legions V, X, XV and XII plus auxiliaries, and camped near Gibeah in early Nisan, choosing to attack from the north. The city was crowded with Passover pilgrims and refugees. He camped on Mount Scopus and the Mount of Olives, and the factions united only as the walls were battered. After fifteen days the Romans breached the Third Wall and then the Second. A famine began, and by Sivan a circumvallation wall had sealed the city off.",
+   "positions": {
+    "vespasian": {
+     "state": "hidden"
+    },
+    "titus": {
+     "at": [
+      35.2462,
+      31.7923
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "titus",
+     "type": "march",
+     "path": [
+      [
+       34.8925,
+       32.5018
+      ],
+      [
+       35.0,
+       32.1
+      ],
+      [
+       35.2,
+       32.0
+      ],
+      [
+       35.22,
+       31.85
+      ],
+      [
+       35.2462,
+       31.7923
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 70,
+    "month": 3,
+    "end": {
+     "year": 70,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     35.22,
+     31.8
+    ],
+    "zoom": 10.5
+   },
+   "entities": [
+    {
+     "name": "Siege of Jerusalem",
+     "wikidata": "Q844886",
+     "role": "siege"
+    },
+    {
+     "name": "Titus",
+     "wikidata": "Q1421",
+     "role": "Roman commander"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    }
+   ],
+   "features": {
+    "jerusalem": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "temple-burns",
+   "title": "The Temple burns; the city falls",
+   "time": "Summer 70 CE",
+   "narrative": "The Antonia Fortress fell and the Romans turned on the Temple. On 10 Av the sanctuary caught fire. Josephus says Titus tried to save it, while Sulpicius Severus, reflecting a tradition often traced to Tacitus, claims he ordered its destruction; modern scholarship often favours the view that Titus authorized it, though the question remains debated. The Upper City was the last district to fall: from 20 Av the Romans built siege ramps against it, completed the works within eighteen days and launched their final assault on 7 Elul (August/September), after which resistance collapsed and the city was largely razed. John of Gischala was sentenced to life imprisonment and Simon bar Giora was brought in chains before Titus.",
+   "positions": {
+    "titus": {
+     "at": [
+      35.2258,
+      31.7789
+     ]
+    },
+    "simon": {
+     "state": "hidden"
+    },
+    "rebels-jer": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "titus",
+     "type": "advance",
+     "path": [
+      [
+       35.2462,
+       31.7923
+      ],
+      [
+       35.2258,
+       31.7789
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 70,
+    "month": 8,
+    "end": {
+     "year": 70,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     35.22,
+     31.78
+    ],
+    "zoom": 11.2
+   },
+   "entities": [
+    {
+     "name": "Second Temple",
+     "wikidata": "Q728428",
+     "role": "destroyed"
+    },
+    {
+     "name": "Siege of Jerusalem",
+     "wikidata": "Q844886",
+     "role": "siege"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    }
+   ],
+   "features": {
+    "jerusalem": {
+     "state": "destroyed"
+    },
+    "temple": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "last-strongholds",
+   "title": "Herodium and Machaerus",
+   "time": "71–72 CE",
+   "narrative": "In spring 71 Titus left for Rome, leaving three fortresses in rebel hands. Sextus Lucilius Bassus, the new legate, took Herodium, which appears to have fallen quickly. He then crossed the Jordan and besieged Machaerus, building a circumvallation wall and camps, traces of which survive. The defenders capitulated after watching the Romans prepare a young man who had ventured outside the fort for crucifixion. They negotiated safe passage for the Jewish defenders, and the Romans killed all non-Jews at the site except a few who escaped. Bassus then pursued rebels led by Judah ben Ari to the forest of Jardes, where 3,000 were reportedly killed. Bassus died of uncertain causes.",
+   "positions": {
+    "titus": {
+     "state": "hidden"
+    },
+    "bassus": {
+     "at": [
+      35.6241,
+      31.5674
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bassus",
+     "type": "march",
+     "path": [
+      [
+       35.2258,
+       31.7789
+      ],
+      [
+       35.2414,
+       31.6658
+      ],
+      [
+       35.42,
+       31.82
+      ],
+      [
+       35.56,
+       31.82
+      ],
+      [
+       35.66,
+       31.72
+      ],
+      [
+       35.6241,
+       31.5674
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 71,
+    "month": 4,
+    "end": {
+     "year": 72,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     35.4,
+     31.6
+    ],
+    "zoom": 9.2
+   },
+   "entities": [
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    },
+    {
+     "name": "Sextus Lucilius Bassus",
+     "wikidata": "Q1284497",
+     "role": "legate of Judaea"
+    }
+   ],
+   "features": {
+    "herodium": {
+     "active": true,
+     "state": "captured",
+     "by": "rome"
+    },
+    "machaerus": {
+     "active": true,
+     "state": "captured",
+     "by": "rome"
+    }
+   }
+  },
+  {
+   "id": "masada",
+   "title": "Masada",
+   "time": "Winter 72/73 (or 73/74)",
+   "narrative": "Lucius Flavius Silva led about 8,000 troops, including Legio X Fretensis and auxiliaries, against Masada, the last stronghold. When the Sicarii refused to surrender he built camps, a circumvallation wall and a siege ramp, which remain among the best-preserved Roman siege works. The siege lasted between two and six months. Josephus tells that Eleazar ben Yair urged collective suicide and that 960 of 967 inhabitants died, with two women and five children surviving in a cistern. Excavation supports much of Josephus' account of the siege, but the mass suicide remains debated.",
+   "positions": {
+    "bassus": {
+     "state": "hidden"
+    },
+    "silva": {
+     "at": [
+      35.36,
+      31.32
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "silva",
+     "type": "march",
+     "path": [
+      [
+       34.8925,
+       32.5018
+      ],
+      [
+       35.0,
+       32.0
+      ],
+      [
+       35.15,
+       31.7
+      ],
+      [
+       35.25,
+       31.5
+      ],
+      [
+       35.36,
+       31.32
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "sicarii",
+     "type": "march",
+     "path": [
+      [
+       35.3539,
+       31.3156
+      ],
+      [
+       35.3539,
+       31.3156
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 72,
+    "month": 12,
+    "end": {
+     "year": 74,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     35.35,
+     31.4
+    ],
+    "zoom": 10.0
+   },
+   "entities": [
+    {
+     "name": "Flavius Silva",
+     "wikidata": "Q652127",
+     "role": "Roman governor"
+    },
+    {
+     "name": "Sicarii",
+     "wikidata": "Q282586",
+     "role": "defenders"
+    },
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    }
+   ],
+   "features": {
+    "masada": {
+     "state": "captured",
+     "by": "rome"
+    }
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "Judaea after the war",
+   "time": "70–73 CE",
+   "narrative": "Many died in battles, sieges and famine, and cities across Judaea were damaged. Jerusalem was systematically destroyed. Josephus gives 1.1 million dead in Jerusalem, widely considered exaggerated; Rogers suggests 20,000 to 30,000, and Seth Schwartz puts Judaea's population at about a million, half of it Jewish. Moshe David Herr estimates a quarter of Judaea's Jews killed and a tenth captured. Josephus' 97,000 captives has been accepted by several scholars. Yavneh and Lod remained relatively intact and Jewish life recovered, and Judaea rose in revolt again in the Bar Kokhba revolt of 132–136.",
+   "positions": {
+    "silva": {
+     "state": "hidden"
+    },
+    "sicarii": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 73,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     35.2,
+     31.9
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Roman Empire",
+     "wikidata": "Q2277",
+     "show": true
+    },
+    {
+     "name": "Bar Kokhba Revolt",
+     "wikidata": "Q334502",
+     "role": "later revolt"
+    },
+    {
+     "name": "Arch of Titus",
+     "wikidata": "Q723887",
+     "role": "Roman commemoration"
+    }
+   ]
+  }
+ ]
+}

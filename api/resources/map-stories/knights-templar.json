@@ -1,0 +1,3249 @@
+{
+ "schema": 3,
+ "slug": "knights-templar",
+ "kind": "campaign",
+ "entity": {
+  "name": "Knights Templar",
+  "wikidata": "Q41300"
+ },
+ "title": "The Knights Templar, 1119–1314",
+ "date_label": "1119–1314",
+ "year": 1119,
+ "period": {
+  "start": {
+   "year": 1119
+  },
+  "end": {
+   "year": 1314,
+   "month": 3
+  }
+ },
+ "camera": {
+  "center": [
+   15.0,
+   42.0
+  ],
+  "zoom": 3.2
+ },
+ "intro": "In 1119 a small band of knights offered to protect pilgrims on the roads to Jerusalem, and within a few decades their\n        order was a leading military force and financial network of Christendom. Approved at Troyes in 1129 and freed from local law by\n        the pope, the Templars fought beside Crusader armies in Syria, Palestine and Iberia, held castles and ports in the East, and\n        ran a banking system of deposits and letters of credit, with commanderies across Europe. After the loss of Jerusalem in 1187 and\n        of Acre in 1291 their purpose faded. In 1307 Philip IV of France had many of the order's members in France arrested, and in\n        1312 the pope dissolved the order. This\n        story follows the order from its founding on the Temple Mount to the burning of its last grand master.",
+ "outcome": "The pope dissolved the order in 1312; its last grand master was burned in Paris in 1314, and its property mostly went to the Hospitallers.",
+ "uncertainty": "Reconstructed: the Templars' road with Louis VII (the European leg, the overland leg from Adalia, where Louis took ship\n        and sent the rest by land, and the coast road from Antioch to Acre; the stops in western Anatolia are the French army's), the sea move to Limassol, de Molay's\n        journey, the extent of the first arrests and every unit's position. Atlit, Coria and Tortosa in Spain are placed from map data\n        only. The order's founding is dated 1118 as well as 1119, and the king's approval probably to January 1120. At Montgisard one\n        account has some 500 Templar knights where modern historians generally count 80. The siege of Acre is dated from 4 April 1291, while Sultan\n        Khalil's army is recorded arriving on 6 April. Arwad fell in 1302 or 1303; one account puts the surrender on 26\n        September 1302. Some historians hold that Philip IV, deep in debt to the order from his war with England, seized on the\n        charges; it is also said that the forced confessions freed him from repaying the Templars' loans. Ad providam gave most\n        Templar assets to the Hospitallers, except in Castile, Aragon and Portugal, but the council is also said to have delivered the\n        Templars' wealth in France to Philip. Acre, where the Templars moved their headquarters and which they held until 1291, had\n        itself been taken by Saladin by mid-September 1187. The Order of Christ's founding is dated 1318 and 1319.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Templars and Crusader movements",
+   "style": "dot"
+  },
+  {
+   "swatch": "#047857",
+   "label": "Muslim armies",
+   "style": "dot"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Crown and Church",
+   "style": "dot"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "March (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Area of the first arrests",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Knights Templar — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Knights_Templar",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Acre (1291) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Acre_(1291)",
+   "kind": "web"
+  },
+  {
+   "title": "Council of Vienne — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Council_of_Vienne",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Damascus (1148) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Damascus_(1148)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Montgisard — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Montgisard",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Hattin — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Hattin",
+   "kind": "web"
+  },
+  {
+   "title": "Fall of Ruad — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Fall_of_Ruad",
+   "kind": "web"
+  },
+  {
+   "title": "Military Order of Christ — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Military_Order_of_Christ",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "t",
+   "name": "Knights Templar",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Knights Templar",
+    "wikidata": "Q41300"
+   }
+  },
+  {
+   "id": "m",
+   "name": "Muslim powers",
+   "color": "#047857"
+  },
+  {
+   "id": "c",
+   "name": "Crown and Church",
+   "color": "#1d4ed8"
+  }
+ ],
+ "units": [
+  {
+   "id": "tmpl-levant",
+   "side": "t",
+   "kind": "army",
+   "label": "Templars in the Holy Land"
+  },
+  {
+   "id": "tmpl-antioch",
+   "side": "t",
+   "kind": "group",
+   "label": "Templars at Bagras"
+  },
+  {
+   "id": "tmpl-iberia",
+   "side": "t",
+   "kind": "group",
+   "label": "Templars in Iberia"
+  },
+  {
+   "id": "tmpl-france",
+   "side": "t",
+   "kind": "army",
+   "label": "Templars of the Second Crusade"
+  },
+  {
+   "id": "tmpl-arwad",
+   "side": "t",
+   "kind": "group",
+   "label": "Garrison of Arwad"
+  },
+  {
+   "id": "molay",
+   "side": "t",
+   "kind": "commander",
+   "label": "Jacques de Molay"
+  },
+  {
+   "id": "ayyubid",
+   "side": "m",
+   "kind": "army",
+   "label": "Saladin's army"
+  },
+  {
+   "id": "mamluk",
+   "side": "m",
+   "kind": "army",
+   "label": "Mamluk army"
+  },
+  {
+   "id": "mamluk-fleet",
+   "side": "m",
+   "kind": "fleet",
+   "label": "Mamluk fleet"
+  },
+  {
+   "id": "crown",
+   "side": "c",
+   "kind": "group",
+   "label": "Royal officers in Paris"
+  },
+  {
+   "id": "papacy",
+   "side": "c",
+   "kind": "group",
+   "label": "Clement V and the council"
+  }
+ ],
+ "features": [
+  {
+   "id": "jerusalem",
+   "kind": "city",
+   "label": "Jerusalem",
+   "at": [
+    35.234,
+    31.777
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jerusalem",
+    "wikidata": "Q1218"
+   }
+  },
+  {
+   "id": "temple-mount",
+   "kind": "site",
+   "label": "Temple Mount, first headquarters",
+   "at": [
+    35.235,
+    31.778
+   ],
+   "active": false
+  },
+  {
+   "id": "troyes",
+   "kind": "city",
+   "label": "Troyes",
+   "at": [
+    4.078,
+    48.299
+   ],
+   "active": false,
+   "entity": {
+    "name": "Troyes",
+    "wikidata": "Q5489"
+   }
+  },
+  {
+   "id": "bagras",
+   "kind": "site",
+   "label": "Bagras castle",
+   "at": [
+    36.225,
+    36.427
+   ],
+   "entity": {
+    "name": "Bagras",
+    "wikidata": "Q799921"
+   },
+   "active": false
+  },
+  {
+   "id": "antioch",
+   "kind": "city",
+   "label": "Antioch",
+   "at": [
+    36.182,
+    36.205
+   ],
+   "active": false,
+   "entity": {
+    "name": "Antioch",
+    "wikidata": "Q200441"
+   }
+  },
+  {
+   "id": "tomar",
+   "kind": "town",
+   "label": "Tomar",
+   "at": [
+    -8.417,
+    39.6
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tomar",
+    "wikidata": "Q622817"
+   }
+  },
+  {
+   "id": "coria",
+   "kind": "town",
+   "label": "Coria",
+   "at": [
+    -6.537,
+    39.983
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "tortosa-es",
+   "kind": "town",
+   "label": "Tortosa (Spain)",
+   "at": [
+    0.521,
+    40.811
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "paris",
+   "kind": "city",
+   "label": "Paris",
+   "at": [
+    2.352,
+    48.857
+   ],
+   "active": false,
+   "entity": {
+    "name": "Paris",
+    "wikidata": "Q90"
+   }
+  },
+  {
+   "id": "damascus",
+   "kind": "site",
+   "label": "Damascus, siege of 1148",
+   "at": [
+    36.298,
+    33.512
+   ],
+   "entity": {
+    "name": "Siege of Damascus",
+    "wikidata": "Q382967"
+   },
+   "active": false
+  },
+  {
+   "id": "gaza",
+   "kind": "city",
+   "label": "Gaza",
+   "at": [
+    34.46,
+    31.508
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gaza",
+    "wikidata": "Q47492"
+   }
+  },
+  {
+   "id": "montgisard",
+   "kind": "site",
+   "label": "Battle of Montgisard, 1177",
+   "at": [
+    34.92,
+    31.86
+   ],
+   "entity": {
+    "name": "Battle of Montgisard",
+    "wikidata": "Q847287"
+   },
+   "active": false
+  },
+  {
+   "id": "hattin",
+   "kind": "site",
+   "label": "Battle of Hattin, 1187",
+   "at": [
+    35.46,
+    32.798
+   ],
+   "entity": {
+    "name": "Battle of Hattin",
+    "wikidata": "Q233568"
+   },
+   "active": false
+  },
+  {
+   "id": "acre",
+   "kind": "port",
+   "label": "Acre",
+   "at": [
+    35.084,
+    32.926
+   ],
+   "active": false,
+   "entity": {
+    "name": "Acre",
+    "wikidata": "Q126084"
+   }
+  },
+  {
+   "id": "atlit",
+   "kind": "town",
+   "label": "Atlit",
+   "at": [
+    34.942,
+    32.691
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "tartus",
+   "kind": "port",
+   "label": "Tortosa (Tartus)",
+   "at": [
+    35.883,
+    34.883
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tartus",
+    "wikidata": "Q174916"
+   }
+  },
+  {
+   "id": "arwad",
+   "kind": "site",
+   "label": "Arwad, lost 1302 or 1303",
+   "at": [
+    35.858,
+    34.856
+   ],
+   "entity": {
+    "name": "Capture of Arwad",
+    "wikidata": "Q815114"
+   },
+   "active": false
+  },
+  {
+   "id": "limassol",
+   "kind": "port",
+   "label": "Limassol",
+   "at": [
+    33.044,
+    34.675
+   ],
+   "active": false,
+   "entity": {
+    "name": "Limassol",
+    "wikidata": "Q185632"
+   }
+  },
+  {
+   "id": "vienne",
+   "kind": "city",
+   "label": "Vienne",
+   "at": [
+    4.875,
+    45.526
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vienne",
+    "wikidata": "Q26849"
+   }
+  },
+  {
+   "id": "chinon",
+   "kind": "city",
+   "label": "Chinon",
+   "at": [
+    0.243,
+    47.167
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chinon",
+    "wikidata": "Q194138"
+   }
+  },
+  {
+   "id": "route-1147",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Templar march with Louis VII, 1147–48",
+   "line": [
+    [
+     2.352,
+     48.857
+    ],
+    [
+     2.8942,
+     48.8407
+    ],
+    [
+     3.4359,
+     48.8218
+    ],
+    [
+     3.9773,
+     48.8004
+    ],
+    [
+     4.5181,
+     48.7765
+    ],
+    [
+     5.0584,
+     48.75
+    ],
+    [
+     5.5982,
+     48.721
+    ],
+    [
+     6.1372,
+     48.6895
+    ],
+    [
+     6.6756,
+     48.6555
+    ],
+    [
+     7.2132,
+     48.619
+    ],
+    [
+     7.75,
+     48.58
+    ],
+    [
+     8.2296,
+     48.6347
+    ],
+    [
+     8.7102,
+     48.6874
+    ],
+    [
+     9.1917,
+     48.7382
+    ],
+    [
+     9.6743,
+     48.7869
+    ],
+    [
+     10.1577,
+     48.8336
+    ],
+    [
+     10.6421,
+     48.8782
+    ],
+    [
+     11.1272,
+     48.9209
+    ],
+    [
+     11.6132,
+     48.9614
+    ],
+    [
+     12.1,
+     49.0
+    ],
+    [
+     12.581,
+     48.919
+    ],
+    [
+     13.0604,
+     48.8359
+    ],
+    [
+     13.5383,
+     48.7509
+    ],
+    [
+     14.0144,
+     48.664
+    ],
+    [
+     14.489,
+     48.575
+    ],
+    [
+     14.9618,
+     48.4841
+    ],
+    [
+     15.433,
+     48.3913
+    ],
+    [
+     15.9024,
+     48.2966
+    ],
+    [
+     16.37,
+     48.2
+    ],
+    [
+     16.82,
+     48.0877
+    ],
+    [
+     17.268,
+     47.9736
+    ],
+    [
+     17.714,
+     47.8577
+    ],
+    [
+     18.158,
+     47.7402
+    ],
+    [
+     18.6,
+     47.6209
+    ],
+    [
+     19.04,
+     47.5
+    ],
+    [
+     19.2253,
+     47.1635
+    ],
+    [
+     19.4083,
+     46.8267
+    ],
+    [
+     19.589,
+     46.4896
+    ],
+    [
+     19.7674,
+     46.1522
+    ],
+    [
+     19.9437,
+     45.8145
+    ],
+    [
+     20.1179,
+     45.4766
+    ],
+    [
+     20.2899,
+     45.1384
+    ],
+    [
+     20.46,
+     44.8
+    ],
+    [
+     20.7855,
+     44.5702
+    ],
+    [
+     21.1085,
+     44.3395
+    ],
+    [
+     21.429,
+     44.1079
+    ],
+    [
+     21.7469,
+     43.8754
+    ],
+    [
+     22.0623,
+     43.642
+    ],
+    [
+     22.3753,
+     43.4077
+    ],
+    [
+     22.6859,
+     43.1727
+    ],
+    [
+     22.9941,
+     42.9367
+    ],
+    [
+     23.3,
+     42.7
+    ],
+    [
+     23.712,
+     42.5776
+    ],
+    [
+     24.1223,
+     42.4536
+    ],
+    [
+     24.531,
+     42.3283
+    ],
+    [
+     24.9381,
+     42.2015
+    ],
+    [
+     25.3436,
+     42.0732
+    ],
+    [
+     25.7474,
+     41.9436
+    ],
+    [
+     26.1495,
+     41.8125
+    ],
+    [
+     26.55,
+     41.68
+    ],
+    [
+     26.9585,
+     41.5719
+    ],
+    [
+     27.3655,
+     41.4624
+    ],
+    [
+     27.7713,
+     41.3514
+    ],
+    [
+     28.1756,
+     41.239
+    ],
+    [
+     28.5785,
+     41.1252
+    ],
+    [
+     28.98,
+     41.01
+    ],
+    [
+     29.03,
+     40.99
+    ],
+    [
+     29.4757,
+     40.8809
+    ],
+    [
+     29.92,
+     40.77
+    ],
+    [
+     29.8197,
+     40.6
+    ],
+    [
+     29.72,
+     40.43
+    ],
+    [
+     29.2889,
+     40.3449
+    ],
+    [
+     28.8589,
+     40.2583
+    ],
+    [
+     28.43,
+     40.17
+    ],
+    [
+     28.1147,
+     39.908
+    ],
+    [
+     27.8018,
+     39.6452
+    ],
+    [
+     27.4912,
+     39.3815
+    ],
+    [
+     27.183,
+     39.117
+    ],
+    [
+     27.1629,
+     38.768
+    ],
+    [
+     27.143,
+     38.419
+    ],
+    [
+     27.2413,
+     38.18
+    ],
+    [
+     27.339,
+     37.941
+    ],
+    [
+     27.7817,
+     37.9172
+    ],
+    [
+     28.2241,
+     37.8918
+    ],
+    [
+     28.6662,
+     37.8647
+    ],
+    [
+     29.108,
+     37.836
+    ],
+    [
+     29.4288,
+     37.6521
+    ],
+    [
+     29.7479,
+     37.4674
+    ],
+    [
+     30.0655,
+     37.2817
+    ],
+    [
+     30.3815,
+     37.0953
+    ],
+    [
+     30.696,
+     36.908
+    ],
+    [
+     31.0232,
+     36.8183
+    ],
+    [
+     31.3495,
+     36.7278
+    ],
+    [
+     31.6752,
+     36.6363
+    ],
+    [
+     32.0,
+     36.544
+    ],
+    [
+     32.4327,
+     36.5976
+    ],
+    [
+     32.8661,
+     36.6496
+    ],
+    [
+     33.3,
+     36.7
+    ],
+    [
+     33.7324,
+     36.7849
+    ],
+    [
+     34.1657,
+     36.8682
+    ],
+    [
+     34.6,
+     36.95
+    ],
+    [
+     34.9624,
+     36.9686
+    ],
+    [
+     35.325,
+     36.986
+    ],
+    [
+     35.7125,
+     36.9936
+    ],
+    [
+     36.1,
+     37.0
+    ],
+    [
+     36.2,
+     36.7
+    ],
+    [
+     36.191,
+     36.4525
+    ],
+    [
+     36.182,
+     36.205
+    ],
+    [
+     36.0466,
+     35.9768
+    ],
+    [
+     35.9119,
+     35.7485
+    ],
+    [
+     35.778,
+     35.52
+    ],
+    [
+     35.8307,
+     35.2015
+    ],
+    [
+     35.883,
+     34.883
+    ],
+    [
+     35.8414,
+     34.6665
+    ],
+    [
+     35.8,
+     34.45
+    ],
+    [
+     35.656,
+     34.1686
+    ],
+    [
+     35.513,
+     33.887
+    ],
+    [
+     35.37,
+     33.563
+    ],
+    [
+     35.196,
+     33.271
+    ],
+    [
+     35.084,
+     32.926
+    ],
+    [
+     35.3047,
+     32.8582
+    ],
+    [
+     35.525,
+     32.79
+    ],
+    [
+     35.6093,
+     33.0185
+    ],
+    [
+     35.694,
+     33.247
+    ],
+    [
+     35.9718,
+     33.3238
+    ],
+    [
+     36.25,
+     33.4
+    ],
+    [
+     36.2,
+     33.5
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "arrest-area",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "French lands of the first arrests",
+   "area": [
+    [
+     5.3798,
+     45.5924
+    ],
+    [
+     5.3512,
+     45.3926
+    ],
+    [
+     5.1752,
+     45.2345
+    ],
+    [
+     4.9069,
+     45.167
+    ],
+    [
+     4.6288,
+     45.2107
+    ],
+    [
+     0.0169,
+     46.842
+    ],
+    [
+     -0.2577,
+     47.0519
+    ],
+    [
+     -0.2275,
+     47.3325
+    ],
+    [
+     2.0084,
+     49.1373
+    ],
+    [
+     2.2883,
+     49.2143
+    ],
+    [
+     2.588,
+     49.1817
+    ],
+    [
+     4.3224,
+     48.6202
+    ],
+    [
+     4.5375,
+     48.4896
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "c"
+  }
+ ],
+ "steps": [
+  {
+   "id": "founding",
+   "title": "A band of knights on the Temple Mount",
+   "time": "1119–1120",
+   "narrative": "A French knight, Hugues de Payens, asked King Baldwin II of Jerusalem and Patriarch Warmund for leave to found a monastic order that would guard pilgrims on the road from the coast at Jaffa to Jerusalem, where bandits preyed on them. The king and patriarch agreed, probably at the Council of Nablus in January 1120, and the king gave the new order a wing of his palace on the Temple Mount, in the captured Al-Aqsa Mosque. The group was about nine knights, among them Godfrey de Saint-Omer and André de Montbard. They lived on gifts, and their emblem of two knights on one horse stressed their poverty.",
+   "positions": {
+    "tmpl-levant": {
+     "at": [
+      35.235,
+      31.778
+     ]
+    }
+   },
+   "date": {
+    "year": 1119,
+    "end": {
+     "year": 1120,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     35.3,
+     32.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Jerusalem",
+     "wikidata": "Q55502",
+     "role": "the realm that housed them",
+     "show": true
+    },
+    {
+     "name": "Hugues de Payens",
+     "wikidata": "Q297576",
+     "role": "founder and first master"
+    },
+    {
+     "name": "André de Montbard",
+     "wikidata": "Q371366",
+     "role": "founding knight"
+    },
+    {
+     "name": "Knights Templar",
+     "wikidata": "Q41300",
+     "role": "the order"
+    }
+   ],
+   "features": {
+    "jerusalem": {
+     "active": true
+    },
+    "temple-mount": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "troyes",
+   "title": "Bernard's blessing and papal privileges",
+   "time": "1129–1139",
+   "narrative": "The order's rise came through Bernard of Clairvaux, a nephew of the founding knight André de Montbard. He wrote In Praise of the New Knighthood, and at the Council of Troyes in 1129 he led a group of churchmen who approved the order on behalf of the Church. Gifts of money, land and sons of noble families followed. In 1135 Pope Innocent II made the first papal money gift, and in 1139 his bull Omne Datum Optimum freed the Templars from local law and taxes and from every authority but the pope's. It let them pass freely through all borders; later, still not subject to local government, the order was everywhere a \"state within a state\".",
+   "positions": {
+    "tmpl-levant": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1129,
+    "end": {
+     "year": 1139
+    }
+   },
+   "camera": {
+    "center": [
+     10.0,
+     45.0
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "homeland of Hugues de Payens and Bernard",
+     "show": true
+    },
+    {
+     "name": "Bernard of Clairvaux",
+     "wikidata": "Q188411",
+     "role": "sponsor of the order"
+    },
+    {
+     "name": "Knights Templar",
+     "wikidata": "Q41300",
+     "role": "the order"
+    }
+   ],
+   "features": {
+    "troyes": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "bagras",
+   "title": "The northern frontier at Bagras",
+   "time": "c. 1131–1138",
+   "narrative": "The Templars soon did more than escort pilgrims. Their first castle, Bagras in the Amanus Mountains on the border of Antioch and Cilician Armenia, may have been theirs as early as 1131 and certainly by 1137, together with Darbsak and Roche de Roissel. Templar knights went with Byzantine emperor John II Komnenos and troops from the Crusader states on his Syrian campaign of 1137–1138, including the sieges of Aleppo and Shaizar. The first battle recorded for the order was at Teqoa south of Jerusalem in 1138, under Master Robert de Craon: the Templars retook the town, then lost it again.",
+   "positions": {
+    "tmpl-antioch": {
+     "at": [
+      36.225,
+      36.427
+     ]
+    }
+   },
+   "date": {
+    "year": 1137,
+    "end": {
+     "year": 1138
+    }
+   },
+   "camera": {
+    "center": [
+     35.8,
+     34.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Principality of Antioch",
+     "wikidata": "Q235030",
+     "role": "host of Bagras",
+     "show": true
+    },
+    {
+     "name": "Robert de Craon",
+     "wikidata": "Q357306",
+     "role": "second master"
+    },
+    {
+     "name": "John II Komnenos",
+     "wikidata": "Q41628",
+     "role": "Byzantine emperor"
+    }
+   ],
+   "features": {
+    "bagras": {
+     "active": true,
+     "state": "held"
+    },
+    "antioch": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "iberia",
+   "title": "Fighting in Iberia",
+   "time": "1143–1190",
+   "narrative": "From 1143 the Templars also took part in the Reconquista, first at the request of the count of Barcelona. In the autumn of 1148 returning Templars joined the siege of Tortosa in Spain, and the order received one fifth of the city. Recruited jointly with the Hospitallers, they obtained major strongholds in Castile and León such as Calatrava la Vieja and Coria, though the Almohad offensive exposed their vulnerability along the border. In Aragon they absorbed the Order of Mountjoy; in Portugal they held castles along the Tagus, among them Tomar, which the Almohads besieged without success in 1190. A third of their revenue still went east.",
+   "positions": {
+    "tmpl-antioch": {
+     "state": "hidden"
+    },
+    "tmpl-iberia": {
+     "at": [
+      -8.417,
+      39.6
+     ]
+    }
+   },
+   "date": {
+    "year": 1143,
+    "end": {
+     "year": 1190
+    }
+   },
+   "camera": {
+    "center": [
+     -3.0,
+     40.0
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Crown of Aragon",
+     "wikidata": "Q204920",
+     "role": "frontier kingdom",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Portugal",
+     "wikidata": "Q45670",
+     "role": "home of Tomar",
+     "show": true
+    },
+    {
+     "name": "Knights Templar",
+     "wikidata": "Q41300",
+     "role": "the order"
+    }
+   ],
+   "features": {
+    "tomar": {
+     "active": true,
+     "state": "held"
+    },
+    "tortosa-es": {
+     "active": true
+    },
+    "coria": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "second-crusade",
+   "title": "To the Holy Land with Louis VII",
+   "time": "1147–1148",
+   "narrative": "In 1147 a force of French, Spanish and English Templars left France to join the Second Crusade under King Louis VII. At a meeting in Paris on 27 April 1147 Pope Eugenius III allowed them to wear the red cross on their uniforms. Everard des Barres, the Templar provincial master in France, led them and was one of the ambassadors Louis sent to arrange passage through the Byzantine Empire. After Constantinople the French took a less direct road through Pergamon, Smyrna and Ephesus, then up the Maeander valley to the port of Adalia, and on this dangerous journey through Anatolia the Templars gave the army protection against Turkish raids.",
+   "positions": {
+    "tmpl-france": {
+     "at": [
+      36.182,
+      36.205
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tmpl-france",
+     "type": "march",
+     "path": [
+      [
+       2.352,
+       48.857
+      ],
+      [
+       7.75,
+       48.58
+      ],
+      [
+       12.1,
+       49.0
+      ],
+      [
+       16.37,
+       48.2
+      ],
+      [
+       19.04,
+       47.5
+      ],
+      [
+       20.46,
+       44.8
+      ],
+      [
+       23.3,
+       42.7
+      ],
+      [
+       26.55,
+       41.68
+      ],
+      [
+       28.98,
+       41.01
+      ],
+      [
+       29.03,
+       40.99
+      ],
+      [
+       29.92,
+       40.77
+      ],
+      [
+       29.72,
+       40.43
+      ],
+      [
+       28.43,
+       40.17
+      ],
+      [
+       27.183,
+       39.117
+      ],
+      [
+       27.143,
+       38.419
+      ],
+      [
+       27.339,
+       37.941
+      ],
+      [
+       29.108,
+       37.836
+      ],
+      [
+       30.696,
+       36.908
+      ],
+      [
+       32.0,
+       36.544
+      ],
+      [
+       33.3,
+       36.7
+      ],
+      [
+       34.6,
+       36.95
+      ],
+      [
+       35.325,
+       36.986
+      ],
+      [
+       36.1,
+       37.0
+      ],
+      [
+       36.2,
+       36.7
+      ],
+      [
+       36.182,
+       36.205
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1147,
+    "month": 4,
+    "end": {
+     "year": 1148
+    }
+   },
+   "camera": {
+    "center": [
+     18.0,
+     43.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "the crusading king's realm",
+     "show": true
+    },
+    {
+     "name": "Knights Templar",
+     "wikidata": "Q41300",
+     "role": "the order"
+    }
+   ],
+   "features": {
+    "route-1147": {
+     "active": true,
+     "line": [
+      [
+       2.352,
+       48.857
+      ],
+      [
+       2.8942,
+       48.8407
+      ],
+      [
+       3.4359,
+       48.8218
+      ],
+      [
+       3.9773,
+       48.8004
+      ],
+      [
+       4.5181,
+       48.7765
+      ],
+      [
+       5.0584,
+       48.75
+      ],
+      [
+       5.5982,
+       48.721
+      ],
+      [
+       6.1372,
+       48.6895
+      ],
+      [
+       6.6756,
+       48.6555
+      ],
+      [
+       7.2132,
+       48.619
+      ],
+      [
+       7.75,
+       48.58
+      ],
+      [
+       8.2296,
+       48.6347
+      ],
+      [
+       8.7102,
+       48.6874
+      ],
+      [
+       9.1917,
+       48.7382
+      ],
+      [
+       9.6743,
+       48.7869
+      ],
+      [
+       10.1577,
+       48.8336
+      ],
+      [
+       10.6421,
+       48.8782
+      ],
+      [
+       11.1272,
+       48.9209
+      ],
+      [
+       11.6132,
+       48.9614
+      ],
+      [
+       12.1,
+       49.0
+      ],
+      [
+       12.581,
+       48.919
+      ],
+      [
+       13.0604,
+       48.8359
+      ],
+      [
+       13.5383,
+       48.7509
+      ],
+      [
+       14.0144,
+       48.664
+      ],
+      [
+       14.489,
+       48.575
+      ],
+      [
+       14.9618,
+       48.4841
+      ],
+      [
+       15.433,
+       48.3913
+      ],
+      [
+       15.9024,
+       48.2966
+      ],
+      [
+       16.37,
+       48.2
+      ],
+      [
+       16.82,
+       48.0877
+      ],
+      [
+       17.268,
+       47.9736
+      ],
+      [
+       17.714,
+       47.8577
+      ],
+      [
+       18.158,
+       47.7402
+      ],
+      [
+       18.6,
+       47.6209
+      ],
+      [
+       19.04,
+       47.5
+      ],
+      [
+       19.2253,
+       47.1635
+      ],
+      [
+       19.4083,
+       46.8267
+      ],
+      [
+       19.589,
+       46.4896
+      ],
+      [
+       19.7674,
+       46.1522
+      ],
+      [
+       19.9437,
+       45.8145
+      ],
+      [
+       20.1179,
+       45.4766
+      ],
+      [
+       20.2899,
+       45.1384
+      ],
+      [
+       20.46,
+       44.8
+      ],
+      [
+       20.7855,
+       44.5702
+      ],
+      [
+       21.1085,
+       44.3395
+      ],
+      [
+       21.429,
+       44.1079
+      ],
+      [
+       21.7469,
+       43.8754
+      ],
+      [
+       22.0623,
+       43.642
+      ],
+      [
+       22.3753,
+       43.4077
+      ],
+      [
+       22.6859,
+       43.1727
+      ],
+      [
+       22.9941,
+       42.9367
+      ],
+      [
+       23.3,
+       42.7
+      ],
+      [
+       23.712,
+       42.5776
+      ],
+      [
+       24.1223,
+       42.4536
+      ],
+      [
+       24.531,
+       42.3283
+      ],
+      [
+       24.9381,
+       42.2015
+      ],
+      [
+       25.3436,
+       42.0732
+      ],
+      [
+       25.7474,
+       41.9436
+      ],
+      [
+       26.1495,
+       41.8125
+      ],
+      [
+       26.55,
+       41.68
+      ],
+      [
+       26.9585,
+       41.5719
+      ],
+      [
+       27.3655,
+       41.4624
+      ],
+      [
+       27.7713,
+       41.3514
+      ],
+      [
+       28.1756,
+       41.239
+      ],
+      [
+       28.5785,
+       41.1252
+      ],
+      [
+       28.98,
+       41.01
+      ],
+      [
+       29.03,
+       40.99
+      ],
+      [
+       29.4757,
+       40.8809
+      ],
+      [
+       29.92,
+       40.77
+      ],
+      [
+       29.8197,
+       40.6
+      ],
+      [
+       29.72,
+       40.43
+      ],
+      [
+       29.2889,
+       40.3449
+      ],
+      [
+       28.8589,
+       40.2583
+      ],
+      [
+       28.43,
+       40.17
+      ],
+      [
+       28.1147,
+       39.908
+      ],
+      [
+       27.8018,
+       39.6452
+      ],
+      [
+       27.4912,
+       39.3815
+      ],
+      [
+       27.183,
+       39.117
+      ],
+      [
+       27.1629,
+       38.768
+      ],
+      [
+       27.143,
+       38.419
+      ],
+      [
+       27.2413,
+       38.18
+      ],
+      [
+       27.339,
+       37.941
+      ],
+      [
+       27.7817,
+       37.9172
+      ],
+      [
+       28.2241,
+       37.8918
+      ],
+      [
+       28.6662,
+       37.8647
+      ],
+      [
+       29.108,
+       37.836
+      ],
+      [
+       29.4288,
+       37.6521
+      ],
+      [
+       29.7479,
+       37.4674
+      ],
+      [
+       30.0655,
+       37.2817
+      ],
+      [
+       30.3815,
+       37.0953
+      ],
+      [
+       30.696,
+       36.908
+      ],
+      [
+       31.0232,
+       36.8183
+      ],
+      [
+       31.3495,
+       36.7278
+      ],
+      [
+       31.6752,
+       36.6363
+      ],
+      [
+       32.0,
+       36.544
+      ],
+      [
+       32.4327,
+       36.5976
+      ],
+      [
+       32.8661,
+       36.6496
+      ],
+      [
+       33.3,
+       36.7
+      ],
+      [
+       33.7324,
+       36.7849
+      ],
+      [
+       34.1657,
+       36.8682
+      ],
+      [
+       34.6,
+       36.95
+      ],
+      [
+       34.9624,
+       36.9686
+      ],
+      [
+       35.325,
+       36.986
+      ],
+      [
+       35.7125,
+       36.9936
+      ],
+      [
+       36.1,
+       37.0
+      ],
+      [
+       36.2,
+       36.7
+      ],
+      [
+       36.191,
+       36.4525
+      ],
+      [
+       36.182,
+       36.205
+      ]
+     ]
+    },
+    "paris": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "damascus",
+   "title": "The failed siege of Damascus",
+   "time": "July 1148",
+   "narrative": "Once the Crusaders had arrived, King Louis VII, Conrad III of Germany and Baldwin III of Jerusalem decided to take Damascus, and the heads of the Templars and Hospitallers sat in the council near Acre on 24 June that confirmed the choice. In July the armies assembled at Tiberias and marched on Damascus by way of Banias. Their siege, from 24 to 28 July 1148, failed and ended with the defeat of the Christian army. Everard des Barres was one of the few leaders there whose reputation was not damaged by it, and he became grand master in 1149 when Robert de Craon died.",
+   "positions": {
+    "tmpl-iberia": {
+     "state": "hidden"
+    },
+    "tmpl-france": {
+     "at": [
+      36.2,
+      33.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tmpl-france",
+     "type": "march",
+     "path": [
+      [
+       36.182,
+       36.205
+      ],
+      [
+       35.778,
+       35.52
+      ],
+      [
+       35.883,
+       34.883
+      ],
+      [
+       35.8,
+       34.45
+      ],
+      [
+       35.513,
+       33.887
+      ],
+      [
+       35.37,
+       33.563
+      ],
+      [
+       35.196,
+       33.271
+      ],
+      [
+       35.084,
+       32.926
+      ],
+      [
+       35.525,
+       32.79
+      ],
+      [
+       35.694,
+       33.247
+      ],
+      [
+       36.25,
+       33.4
+      ],
+      [
+       36.2,
+       33.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1148,
+    "month": 7,
+    "end": {
+     "year": 1148,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     36.0,
+     34.3
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Baldwin III of Jerusalem",
+     "wikidata": "Q146465",
+     "role": "king of Jerusalem"
+    },
+    {
+     "name": "Kingdom of Jerusalem",
+     "wikidata": "Q55502",
+     "role": "Crusader kingdom",
+     "show": true
+    },
+    {
+     "name": "Siege of Damascus",
+     "wikidata": "Q382967",
+     "role": "the failed siege"
+    }
+   ],
+   "features": {
+    "route-1147": {
+     "line": [
+      [
+       2.352,
+       48.857
+      ],
+      [
+       2.8942,
+       48.8407
+      ],
+      [
+       3.4359,
+       48.8218
+      ],
+      [
+       3.9773,
+       48.8004
+      ],
+      [
+       4.5181,
+       48.7765
+      ],
+      [
+       5.0584,
+       48.75
+      ],
+      [
+       5.5982,
+       48.721
+      ],
+      [
+       6.1372,
+       48.6895
+      ],
+      [
+       6.6756,
+       48.6555
+      ],
+      [
+       7.2132,
+       48.619
+      ],
+      [
+       7.75,
+       48.58
+      ],
+      [
+       8.2296,
+       48.6347
+      ],
+      [
+       8.7102,
+       48.6874
+      ],
+      [
+       9.1917,
+       48.7382
+      ],
+      [
+       9.6743,
+       48.7869
+      ],
+      [
+       10.1577,
+       48.8336
+      ],
+      [
+       10.6421,
+       48.8782
+      ],
+      [
+       11.1272,
+       48.9209
+      ],
+      [
+       11.6132,
+       48.9614
+      ],
+      [
+       12.1,
+       49.0
+      ],
+      [
+       12.581,
+       48.919
+      ],
+      [
+       13.0604,
+       48.8359
+      ],
+      [
+       13.5383,
+       48.7509
+      ],
+      [
+       14.0144,
+       48.664
+      ],
+      [
+       14.489,
+       48.575
+      ],
+      [
+       14.9618,
+       48.4841
+      ],
+      [
+       15.433,
+       48.3913
+      ],
+      [
+       15.9024,
+       48.2966
+      ],
+      [
+       16.37,
+       48.2
+      ],
+      [
+       16.82,
+       48.0877
+      ],
+      [
+       17.268,
+       47.9736
+      ],
+      [
+       17.714,
+       47.8577
+      ],
+      [
+       18.158,
+       47.7402
+      ],
+      [
+       18.6,
+       47.6209
+      ],
+      [
+       19.04,
+       47.5
+      ],
+      [
+       19.2253,
+       47.1635
+      ],
+      [
+       19.4083,
+       46.8267
+      ],
+      [
+       19.589,
+       46.4896
+      ],
+      [
+       19.7674,
+       46.1522
+      ],
+      [
+       19.9437,
+       45.8145
+      ],
+      [
+       20.1179,
+       45.4766
+      ],
+      [
+       20.2899,
+       45.1384
+      ],
+      [
+       20.46,
+       44.8
+      ],
+      [
+       20.7855,
+       44.5702
+      ],
+      [
+       21.1085,
+       44.3395
+      ],
+      [
+       21.429,
+       44.1079
+      ],
+      [
+       21.7469,
+       43.8754
+      ],
+      [
+       22.0623,
+       43.642
+      ],
+      [
+       22.3753,
+       43.4077
+      ],
+      [
+       22.6859,
+       43.1727
+      ],
+      [
+       22.9941,
+       42.9367
+      ],
+      [
+       23.3,
+       42.7
+      ],
+      [
+       23.712,
+       42.5776
+      ],
+      [
+       24.1223,
+       42.4536
+      ],
+      [
+       24.531,
+       42.3283
+      ],
+      [
+       24.9381,
+       42.2015
+      ],
+      [
+       25.3436,
+       42.0732
+      ],
+      [
+       25.7474,
+       41.9436
+      ],
+      [
+       26.1495,
+       41.8125
+      ],
+      [
+       26.55,
+       41.68
+      ],
+      [
+       26.9585,
+       41.5719
+      ],
+      [
+       27.3655,
+       41.4624
+      ],
+      [
+       27.7713,
+       41.3514
+      ],
+      [
+       28.1756,
+       41.239
+      ],
+      [
+       28.5785,
+       41.1252
+      ],
+      [
+       28.98,
+       41.01
+      ],
+      [
+       29.03,
+       40.99
+      ],
+      [
+       29.4757,
+       40.8809
+      ],
+      [
+       29.92,
+       40.77
+      ],
+      [
+       29.8197,
+       40.6
+      ],
+      [
+       29.72,
+       40.43
+      ],
+      [
+       29.2889,
+       40.3449
+      ],
+      [
+       28.8589,
+       40.2583
+      ],
+      [
+       28.43,
+       40.17
+      ],
+      [
+       28.1147,
+       39.908
+      ],
+      [
+       27.8018,
+       39.6452
+      ],
+      [
+       27.4912,
+       39.3815
+      ],
+      [
+       27.183,
+       39.117
+      ],
+      [
+       27.1629,
+       38.768
+      ],
+      [
+       27.143,
+       38.419
+      ],
+      [
+       27.2413,
+       38.18
+      ],
+      [
+       27.339,
+       37.941
+      ],
+      [
+       27.7817,
+       37.9172
+      ],
+      [
+       28.2241,
+       37.8918
+      ],
+      [
+       28.6662,
+       37.8647
+      ],
+      [
+       29.108,
+       37.836
+      ],
+      [
+       29.4288,
+       37.6521
+      ],
+      [
+       29.7479,
+       37.4674
+      ],
+      [
+       30.0655,
+       37.2817
+      ],
+      [
+       30.3815,
+       37.0953
+      ],
+      [
+       30.696,
+       36.908
+      ],
+      [
+       31.0232,
+       36.8183
+      ],
+      [
+       31.3495,
+       36.7278
+      ],
+      [
+       31.6752,
+       36.6363
+      ],
+      [
+       32.0,
+       36.544
+      ],
+      [
+       32.4327,
+       36.5976
+      ],
+      [
+       32.8661,
+       36.6496
+      ],
+      [
+       33.3,
+       36.7
+      ],
+      [
+       33.7324,
+       36.7849
+      ],
+      [
+       34.1657,
+       36.8682
+      ],
+      [
+       34.6,
+       36.95
+      ],
+      [
+       34.9624,
+       36.9686
+      ],
+      [
+       35.325,
+       36.986
+      ],
+      [
+       35.7125,
+       36.9936
+      ],
+      [
+       36.1,
+       37.0
+      ],
+      [
+       36.2,
+       36.7
+      ],
+      [
+       36.191,
+       36.4525
+      ],
+      [
+       36.182,
+       36.205
+      ],
+      [
+       36.0466,
+       35.9768
+      ],
+      [
+       35.9119,
+       35.7485
+      ],
+      [
+       35.778,
+       35.52
+      ],
+      [
+       35.8307,
+       35.2015
+      ],
+      [
+       35.883,
+       34.883
+      ],
+      [
+       35.8414,
+       34.6665
+      ],
+      [
+       35.8,
+       34.45
+      ],
+      [
+       35.656,
+       34.1686
+      ],
+      [
+       35.513,
+       33.887
+      ],
+      [
+       35.37,
+       33.563
+      ],
+      [
+       35.196,
+       33.271
+      ],
+      [
+       35.084,
+       32.926
+      ],
+      [
+       35.3047,
+       32.8582
+      ],
+      [
+       35.525,
+       32.79
+      ],
+      [
+       35.6093,
+       33.0185
+      ],
+      [
+       35.694,
+       33.247
+      ],
+      [
+       35.9718,
+       33.3238
+      ],
+      [
+       36.25,
+       33.4
+      ],
+      [
+       36.2,
+       33.5
+      ]
+     ]
+    },
+    "damascus": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "gaza",
+   "title": "Castles on the southern road",
+   "time": "1149–1154",
+   "narrative": "In June 1149 Nur ad-Din defeated the Crusaders at Inab and Prince Raymond of Antioch was killed. King Baldwin III brought reinforcements north, among them 120 Templar knights and 1,000 sergeants and squires. In the winter of 1149–1150 Baldwin oversaw the rebuilding of the fortress at Gaza, which was given to the Templars as their first major castle, and they went on operating from it after the fall of Ascalon in 1153. In June 1154 they attacked the Egyptian vizier Abbas, who was fleeing Cairo for Damascus, and killed him; they captured his son and later sent him back to the Fatimids. From 1150 the order also issued letters of credit to pilgrims, an early form of banking.",
+   "positions": {
+    "tmpl-france": {
+     "state": "hidden"
+    },
+    "tmpl-levant": {
+     "at": [
+      34.46,
+      31.508
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tmpl-levant",
+     "type": "march",
+     "path": [
+      [
+       35.235,
+       31.778
+      ],
+      [
+       34.9,
+       31.62
+      ],
+      [
+       34.46,
+       31.508
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1149,
+    "month": 6,
+    "end": {
+     "year": 1154,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     35.0,
+     32.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Baldwin III of Jerusalem",
+     "wikidata": "Q146465",
+     "role": "king who rebuilt Gaza"
+    },
+    {
+     "name": "Kingdom of Jerusalem",
+     "wikidata": "Q55502",
+     "role": "realm",
+     "show": true
+    },
+    {
+     "name": "Knights Templar",
+     "wikidata": "Q41300",
+     "role": "garrison of Gaza"
+    }
+   ],
+   "features": {
+    "gaza": {
+     "active": true,
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "montgisard",
+   "title": "Montgisard, 1177",
+   "time": "25 November 1177",
+   "narrative": "The Templars were often the advance shock troops of the Crusader armies, heavily armoured knights charging ahead of the main force. One of their most famous victories came at Montgisard on 25 November 1177, where King Baldwin IV's army routed Saladin's. Modern historians generally count 80 Templar knights, who came with their grand master Odo de St Amand, among fewer than 500 heavy cavalry, with 2,500 to 4,000 infantry and archers; William of Tyre put Saladin's strength at 26,000. By the late 12th century the order was a political power in the kingdom: lords had granted it castles and lands against the Zengid threat, and the Templars could negotiate with Muslim rulers without their feudal superiors.",
+   "positions": {
+    "tmpl-levant": {
+     "at": [
+      34.9,
+      31.85
+     ]
+    },
+    "ayyubid": {
+     "at": [
+      34.97,
+      31.88
+     ]
+    }
+   },
+   "date": {
+    "year": 1177,
+    "month": 11
+   },
+   "camera": {
+    "center": [
+     35.0,
+     31.9
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Montgisard",
+     "wikidata": "Q847287",
+     "role": "victory over Saladin"
+    },
+    {
+     "name": "Saladin",
+     "wikidata": "Q8581",
+     "role": "Ayyubid sultan"
+    },
+    {
+     "name": "Ayyubid dynasty",
+     "wikidata": "Q180114",
+     "role": "Saladin's state",
+     "show": true
+    }
+   ],
+   "features": {
+    "montgisard": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "hattin",
+   "title": "Hattin and the loss of Jerusalem",
+   "time": "July–October 1187",
+   "narrative": "After several unsuccessful campaigns, among them the decisive Battle of Hattin on 4 July 1187, the Crusader states lost nearly all their field army to Saladin's forces, and Muslim troops retook Jerusalem in the autumn of 1187. The Templars had held their headquarters on the Temple Mount since 1120; they were forced to move it to other cities in the north, such as the seaport of Acre, which they held for the next century.",
+   "positions": {
+    "tmpl-levant": {
+     "at": [
+      35.46,
+      32.798
+     ]
+    },
+    "ayyubid": {
+     "at": [
+      35.492096,
+      32.780014
+     ]
+    }
+   },
+   "date": {
+    "year": 1187,
+    "month": 7,
+    "end": {
+     "year": 1187,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     35.3,
+     32.4
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Hattin",
+     "wikidata": "Q233568",
+     "role": "decisive defeat"
+    },
+    {
+     "name": "Capture of Jerusalem",
+     "wikidata": "Q815161",
+     "role": "fall of the holy city"
+    },
+    {
+     "name": "Ayyubid dynasty",
+     "wikidata": "Q180114",
+     "role": "victor",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Jerusalem",
+     "wikidata": "Q55502",
+     "role": "defeated realm",
+     "show": true
+    }
+   ],
+   "features": {
+    "hattin": {
+     "active": true,
+     "state": "contested"
+    },
+    "jerusalem": {
+     "state": "captured",
+     "by": "m"
+    }
+   }
+  },
+  {
+   "id": "acre",
+   "title": "The fall of Acre",
+   "time": "April–May 1291",
+   "narrative": "The Mamluk Sultanate besieged Acre from early April 1291. On 18 May the army assaulted the whole wall at dawn and poured through the breaches; by about nine in the morning the result was clear. Guillaume de Beaujeu was mortally wounded defending St Anthony's Gate. Templars and Hospitallers failed to retake the Accursed Tower. By nightfall the city was Mamluk, save the Templar fortress at its western tip, which held ten more days. Thibaud Gaudin slipped out with the Templar treasury to Sidon. Peter de Severy was killed when he left under a promise of terms, and the last tower surrendered on 28 May.",
+   "positions": {
+    "ayyubid": {
+     "state": "hidden"
+    },
+    "tmpl-levant": {
+     "at": [
+      35.073286,
+      32.921503
+     ]
+    },
+    "mamluk": {
+     "at": [
+      35.110785,
+      32.943986
+     ]
+    }
+   },
+   "date": {
+    "year": 1291,
+    "month": 4,
+    "end": {
+     "year": 1291,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     35.2,
+     33.0
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Siege of Acre (1291)",
+     "wikidata": "Q325985",
+     "role": "the siege"
+    },
+    {
+     "name": "Mamluk Sultanate",
+     "wikidata": "Q282428",
+     "role": "besieger",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Jerusalem",
+     "wikidata": "Q55502",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Knights Hospitaller",
+     "wikidata": "Q187549",
+     "role": "fellow defender"
+    }
+   ],
+   "features": {
+    "acre": {
+     "active": true,
+     "state": "captured",
+     "by": "m"
+    }
+   }
+  },
+  {
+   "id": "cyprus",
+   "title": "Cyprus and the island of Arwad",
+   "time": "1291–1303",
+   "narrative": "After Acre the Templars lost their last mainland strongholds, Tortosa on the Syrian coast and Atlit, and moved their headquarters to Limassol on Cyprus. They tried to hold the tiny island of Arwad off Tortosa. In 1300 there was an attempt at joint action with the Mongols through a new force based on Arwad. In 1302 or 1303 the Mamluks took the island, and the Crusaders lost their last foothold in the Holy Land. With the order's military purpose fading, support for it dwindled, and its freedom from local government heightened tensions with some European nobility.",
+   "positions": {
+    "mamluk": {
+     "state": "hidden"
+    },
+    "mamluk-fleet": {
+     "at": [
+      35.8,
+      34.82
+     ]
+    },
+    "tmpl-arwad": {
+     "at": [
+      35.858,
+      34.856
+     ]
+    },
+    "tmpl-levant": {
+     "at": [
+      33.044,
+      34.675
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "mamluk-fleet",
+     "type": "sail",
+     "path": [
+      [
+       35.8,
+       34.45
+      ],
+      [
+       35.7,
+       34.65
+      ],
+      [
+       35.8,
+       34.82
+      ]
+     ]
+    },
+    {
+     "unit": "tmpl-levant",
+     "type": "sail",
+     "path": [
+      [
+       35.084,
+       32.926
+      ],
+      [
+       34.2,
+       33.6
+      ],
+      [
+       33.5,
+       34.35
+      ],
+      [
+       33.044,
+       34.675
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1291,
+    "month": 6,
+    "end": {
+     "year": 1303
+    }
+   },
+   "camera": {
+    "center": [
+     34.4,
+     34.4
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Cyprus",
+     "wikidata": "Q213638",
+     "role": "new base",
+     "show": true
+    },
+    {
+     "name": "Mamluk Sultanate",
+     "wikidata": "Q282428",
+     "role": "conqueror of Arwad",
+     "show": true
+    },
+    {
+     "name": "Capture of Arwad",
+     "wikidata": "Q815114",
+     "role": "last foothold lost"
+    }
+   ],
+   "features": {
+    "atlit": {
+     "active": true,
+     "state": "captured",
+     "by": "m"
+    },
+    "tartus": {
+     "active": true,
+     "state": "captured",
+     "by": "m"
+    },
+    "arwad": {
+     "active": true,
+     "state": "captured",
+     "by": "m"
+    }
+   }
+  },
+  {
+   "id": "summons",
+   "title": "De Molay summoned to France",
+   "time": "Early 1307",
+   "narrative": "In 1305 Pope Clement V, based at Avignon, wrote to Grand Master Jacques de Molay and the Hospitaller master Fulk de Villaret about merging the two orders. Neither liked it. In 1306 the pope invited both to France. De Molay arrived first, in early 1307, while de Villaret was delayed. During the wait he and the pope discussed charges made two years earlier by an expelled Templar, which Philip IV and his ministers were also discussing. It was generally agreed that the charges were false, yet Clement asked Philip for help in the inquiry. Some historians hold that Philip, deeply in debt to the Templars, seized on them.",
+   "positions": {
+    "tmpl-arwad": {
+     "state": "hidden"
+    },
+    "mamluk-fleet": {
+     "state": "hidden"
+    },
+    "molay": {
+     "at": [
+      5.378,
+      43.296
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "molay",
+     "type": "sail",
+     "path": [
+      [
+       33.044,
+       34.675
+      ],
+      [
+       30.0,
+       34.3
+      ],
+      [
+       25.0,
+       34.4
+      ],
+      [
+       20.0,
+       36.2
+      ],
+      [
+       15.0,
+       36.2
+      ],
+      [
+       11.5,
+       37.6
+      ],
+      [
+       8.5,
+       38.2
+      ],
+      [
+       6.5,
+       40.5
+      ],
+      [
+       5.378,
+       43.296
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1307
+   },
+   "camera": {
+    "center": [
+     17.0,
+     41.0
+    ],
+    "zoom": 3.3
+   },
+   "entities": [
+    {
+     "name": "Jacques de Molay",
+     "wikidata": "Q208215",
+     "role": "last grand master"
+    },
+    {
+     "name": "Pope Clement V",
+     "wikidata": "Q131463",
+     "role": "pope"
+    },
+    {
+     "name": "Philip IV of France",
+     "wikidata": "Q130969",
+     "role": "king of France"
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "host realm",
+     "show": true
+    }
+   ],
+   "features": {
+    "limassol": {
+     "active": true
+    },
+    "paris": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "arrests",
+   "title": "Friday 13 October 1307",
+   "time": "13 October – 22 November 1307",
+   "narrative": "At dawn on Friday 13 October 1307, Philip IV had de Molay and scores of other French Templars arrested all at once. The charges included spitting on the cross, denying Christ, idol worship and indecent kissing; many confessed under torture, and the confessions caused a scandal in Paris. The allegations were highly politicised and lacked any real evidence. On 22 November the pope issued the bull Pastoralis praeeminentiae, ordering all Christian monarchs to arrest the Templars and seize their assets.",
+   "positions": {
+    "crown": {
+     "at": [
+      2.393006,
+      48.839014
+     ]
+    },
+    "molay": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1307,
+    "month": 10,
+    "end": {
+     "year": 1307,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     4.0,
+     47.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "where the arrests began",
+     "show": true
+    },
+    {
+     "name": "Philip IV of France",
+     "wikidata": "Q130969",
+     "role": "ordered the arrests"
+    },
+    {
+     "name": "Pope Clement V",
+     "wikidata": "Q131463",
+     "role": "extended them across Christendom"
+    },
+    {
+     "name": "Jacques de Molay",
+     "wikidata": "Q208215",
+     "role": "arrested grand master"
+    }
+   ],
+   "features": {
+    "arrest-area": {
+     "active": true,
+     "area": [
+      [
+       5.3798,
+       45.5924
+      ],
+      [
+       5.3512,
+       45.3926
+      ],
+      [
+       5.1752,
+       45.2345
+      ],
+      [
+       4.9069,
+       45.167
+      ],
+      [
+       4.6288,
+       45.2107
+      ],
+      [
+       0.0169,
+       46.842
+      ],
+      [
+       -0.2577,
+       47.0519
+      ],
+      [
+       -0.2275,
+       47.3325
+      ],
+      [
+       2.0084,
+       49.1373
+      ],
+      [
+       2.2883,
+       49.2143
+      ],
+      [
+       2.588,
+       49.1817
+      ],
+      [
+       4.3224,
+       48.6202
+      ],
+      [
+       4.5375,
+       48.4896
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "chinon",
+   "title": "Hearings, defence and the fires of 1310",
+   "time": "1308–1310",
+   "narrative": "Clement called papal hearings to determine the Templars' guilt or innocence, and once freed, many recanted their confessions. The Chinon Parchment, dated 17–20 August 1308 and found in the Vatican Archives in 2001, shows that Clement V absolved the Templars of all heresies in 1308; another Chinon Parchment, dated 20 August 1308 and addressed to Philip IV, says that all Templars who had confessed to heresy were restored to the sacraments. On 26 February 1310 several Templars came from Gisors to defend the order, and some had enough legal experience to defend themselves in the trials. Philip blocked this: he put the archbishop of Sens, Philippe de Marigny, in charge of the inquiry and used the earlier forced confessions to burn dozens of Templars at the stake in Paris.",
+   "date": {
+    "year": 1308,
+    "month": 8,
+    "end": {
+     "year": 1310
+    }
+   },
+   "camera": {
+    "center": [
+     2.0,
+     47.6
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Pope Clement V",
+     "wikidata": "Q131463",
+     "role": "absolved the Templars in 1308"
+    },
+    {
+     "name": "Philip IV of France",
+     "wikidata": "Q130969",
+     "role": "blocked the defence"
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "realm of the trials",
+     "show": true
+    }
+   ],
+   "features": {
+    "chinon": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "vienne",
+   "title": "The Council of Vienne",
+   "time": "1311 – May 1312",
+   "narrative": "Philip threatened military action unless the pope gave way, and Clement finally agreed to disband the order, citing the public scandal that the confessions had caused. At the Council of Vienne, which met from 1311 until it ended on 6 May 1312, he issued a series of bulls. Vox in excelso formally dissolved the order, and Ad providam gave most Templar property to the Hospitallers. Castile, Aragon and Portugal were exceptions. The remaining Templars across Europe were tried by papal inquiry, with virtually none convicted, absorbed into other orders or pensioned off.",
+   "positions": {
+    "papacy": {
+     "at": [
+      4.875,
+      45.526
+     ]
+    }
+   },
+   "date": {
+    "year": 1311,
+    "month": 10,
+    "end": {
+     "year": 1312,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     3.0,
+     46.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Council of Vienne",
+     "wikidata": "Q543076",
+     "role": "dissolved the order"
+    },
+    {
+     "name": "Pope Clement V",
+     "wikidata": "Q131463",
+     "role": "issued the bulls"
+    },
+    {
+     "name": "Knights Hospitaller",
+     "wikidata": "Q187549",
+     "role": "received the property"
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "the pressing power",
+     "show": true
+    }
+   ],
+   "features": {
+    "vienne": {
+     "active": true,
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "pyre",
+   "title": "The pyre in Paris and the Order of Christ",
+   "time": "18 March 1314",
+   "narrative": "Jacques de Molay, who had confessed under torture, retracted, and so did Geoffroi de Charney, preceptor of Normandy. Under royal pressure both were declared relapsed heretics and burned at the stake in Paris on 18 March 1314. According to legend, de Molay summoned the pope and king to God's judgment; the parchment record has him saying only that calamity would soon come to those who condemned them. Clement died a month later and Philip within the year. In Portugal King Denis refused to persecute, and the knights lived on under a new name as the Order of Christ, which Pope John XXII recognised in March 1319.",
+   "positions": {
+    "molay": {
+     "at": [
+      2.352,
+      48.857
+     ],
+     "state": "killed"
+    }
+   },
+   "date": {
+    "year": 1314,
+    "month": 3
+   },
+   "camera": {
+    "center": [
+     -3.0,
+     45.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Jacques de Molay",
+     "wikidata": "Q208215",
+     "role": "burned in Paris"
+    },
+    {
+     "name": "Order of Christ",
+     "wikidata": "Q840941",
+     "role": "Portuguese successor"
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "where the pyre stood",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Portugal",
+     "wikidata": "Q45670",
+     "role": "shelter for the knights",
+     "show": true
+    }
+   ],
+   "features": {
+    "tomar": {
+     "state": "recovered"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,2272 @@
+{
+ "schema": 3,
+ "slug": "iraniraq-war",
+ "kind": "war",
+ "entity": {
+  "name": "Iran–Iraq War",
+  "wikidata": "Q82664"
+ },
+ "title": "The Iran–Iraq War, 1980–1988",
+ "date_label": "1980–1988",
+ "year": 1980,
+ "period": {
+  "start": {
+   "year": 1980,
+   "month": 9
+  },
+  "end": {
+   "year": 1988,
+   "month": 8
+  }
+ },
+ "camera": {
+  "center": [
+   48.5,
+   31.5
+  ],
+  "zoom": 5.4
+ },
+ "intro": "The Iran–Iraq War began with the Iraqi invasion of Iran in September 1980 and ended with a United Nations-brokered ceasefire in August 1988. Iraq's president Saddam Hussein wanted to stop Ruhollah Khomeini exporting Iran's revolution, to retake the eastern bank of the Shatt al-Arab ceded in 1975, and to displace Iran as the leading Gulf power. Iraq expected a decisive victory over a revolutionary Iran in turmoil, but the invasion stalled by December 1980. The war involved large-scale trench warfare, deliberate attacks on civilians, including Iraqi chemical attacks, and a struggle over Gulf shipping. Encyclopædia Britannica puts the number killed on both sides at perhaps 500,000, and the war ended roughly where it began.",
+ "outcome": "Both states accepted a ceasefire, effective August 1988. The war ended inconclusively, with no permanent border changes and perhaps 500,000 dead, by Encyclopædia Britannica's estimate; most Western analysts saw no winner, while some saw Iraq as the victor for its April–July 1988 successes.",
+ "uncertainty": "Every arrow, the three invasion axes, the Hawizeh Marshes crossing, the Badr line, the Gulf shipping lane and the regions (Iraqi-held south-western Iran, Faw, east of Basra, the Mojahedin advance) are reconstructions from named places, not traced fronts. Unit positions are schematic. Casualty figures are contested, and both governments manipulated them. Estimates of Iranian military dead run from about 200,000 to 600,000. Iran's own figure for its war deaths is 200,000–220,000, and conservative Western estimates put the number at up to 262,000; the Iraqi government claimed that 800,000 Iranians were killed in action. Iraqi dead are estimated at 105,000–200,000 killed, while other estimates of Iraqi military dead run to 500,000. Encyclopædia Britannica puts the number killed on both sides at perhaps 500,000, with Iran suffering the greatest losses. Estimates made by April 1988 put the dead at 150,000–340,000 Iraqis and 450,000–730,000 Iranians, and shortly after the war Iran was thought to have lost more than a million dead. Resolution 598 took effect on 8 August 1988, and peace was restored by 20 August. Accounts differ on when the Tawakalna ala Allah series began: with the attack of 25 May 1988 east of Basra, or with the retaking of al-Faw on 17 April. The US first said the Vincennes was in international waters; Iran says it was in Iranian waters, and Admiral William Crowe later acknowledged that it was in Iranian territorial waters.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Iraqi axis or area (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#15803d",
+   "label": "Iranian advance or area (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Gulf shipping lane",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Iran–Iraq War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Iran%E2%80%93Iraq_War",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "ir",
+   "name": "Iran",
+   "color": "#15803d",
+   "polity": {
+    "name": "Iran",
+    "wikidata": "Q794"
+   }
+  },
+  {
+   "id": "iq",
+   "name": "Iraq",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Ba'athist Iraq",
+    "wikidata": "Q3108185"
+   }
+  },
+  {
+   "id": "mek",
+   "name": "People's Mojahedin",
+   "color": "#d97706"
+  },
+  {
+   "id": "gulf",
+   "name": "Gulf shipping",
+   "color": "#1d4ed8"
+  }
+ ],
+ "units": [
+  {
+   "id": "iqs",
+   "side": "iq",
+   "kind": "army",
+   "label": "Iraqi southern forces"
+  },
+  {
+   "id": "iqc",
+   "side": "iq",
+   "kind": "army",
+   "label": "Iraqi central forces"
+  },
+  {
+   "id": "ir",
+   "side": "ir",
+   "kind": "army",
+   "label": "Iranian forces"
+  },
+  {
+   "id": "irc",
+   "side": "ir",
+   "kind": "army",
+   "label": "Iranian central force"
+  },
+  {
+   "id": "irn",
+   "side": "ir",
+   "kind": "army",
+   "label": "Iranian and Kurdish northern force"
+  },
+  {
+   "id": "irf",
+   "side": "ir",
+   "kind": "army",
+   "label": "Iranian Faw force"
+  },
+  {
+   "id": "mek",
+   "side": "mek",
+   "kind": "army",
+   "label": "Mojahedin army"
+  },
+  {
+   "id": "tanker",
+   "side": "gulf",
+   "kind": "merchant_ship",
+   "label": "Tanker carrying Iraqi oil"
+  },
+  {
+   "id": "boats",
+   "side": "ir",
+   "kind": "fleet",
+   "label": "Revolutionary Guard speedboats"
+  }
+ ],
+ "features": [
+  {
+   "id": "baghdad",
+   "kind": "city",
+   "label": "Baghdad",
+   "at": [
+    44.387,
+    33.306
+   ],
+   "active": false,
+   "entity": {
+    "name": "Baghdad"
+   }
+  },
+  {
+   "id": "tehran",
+   "kind": "city",
+   "label": "Tehran",
+   "at": [
+    51.39,
+    35.689
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tehran"
+   }
+  },
+  {
+   "id": "basra",
+   "kind": "city",
+   "label": "Basra",
+   "at": [
+    47.809,
+    30.495
+   ],
+   "active": false,
+   "entity": {
+    "name": "Basra"
+   }
+  },
+  {
+   "id": "khorramshahr",
+   "kind": "port",
+   "label": "Khorramshahr",
+   "at": [
+    48.178,
+    30.433
+   ],
+   "active": false,
+   "entity": {
+    "name": "Khorramshahr"
+   }
+  },
+  {
+   "id": "abadan",
+   "kind": "port",
+   "label": "Abadan",
+   "at": [
+    48.259,
+    30.364
+   ],
+   "active": false,
+   "entity": {
+    "name": "Abadan"
+   }
+  },
+  {
+   "id": "ahvaz",
+   "kind": "city",
+   "label": "Ahvaz",
+   "at": [
+    48.679,
+    31.323
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ahvaz"
+   }
+  },
+  {
+   "id": "dezful",
+   "kind": "city",
+   "label": "Dezful",
+   "at": [
+    48.403,
+    32.378
+   ],
+   "active": false,
+   "entity": {
+    "name": "Dezful"
+   }
+  },
+  {
+   "id": "amarah",
+   "kind": "city",
+   "label": "Amarah",
+   "at": [
+    47.15,
+    31.85
+   ],
+   "active": false,
+   "entity": {
+    "name": "Amarah"
+   }
+  },
+  {
+   "id": "faw",
+   "kind": "port",
+   "label": "al-Faw",
+   "at": [
+    48.472,
+    29.974
+   ],
+   "active": false,
+   "entity": {
+    "name": "al-Faw"
+   }
+  },
+  {
+   "id": "kharg",
+   "kind": "port",
+   "label": "Kharg Island",
+   "at": [
+    50.312,
+    29.254
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kharg Island"
+   }
+  },
+  {
+   "id": "larak",
+   "kind": "port",
+   "label": "Larak Island",
+   "at": [
+    56.361,
+    26.856
+   ],
+   "active": false,
+   "entity": {
+    "name": "Larak Island"
+   }
+  },
+  {
+   "id": "kuwait",
+   "kind": "port",
+   "label": "Kuwait City",
+   "at": [
+    47.973,
+    29.38
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kuwait City"
+   }
+  },
+  {
+   "id": "qasr",
+   "kind": "town",
+   "label": "Qasr-e Shirin",
+   "at": [
+    45.58,
+    34.516
+   ],
+   "active": false,
+   "entity": {
+    "name": "Qasr-e Shirin"
+   }
+  },
+  {
+   "id": "majnoon",
+   "kind": "site",
+   "label": "Majnoon Island",
+   "at": [
+    47.63,
+    31.089
+   ],
+   "active": false,
+   "entity": {
+    "name": "Majnoon Island"
+   }
+  },
+  {
+   "id": "flight655",
+   "kind": "site",
+   "label": "Iran Air Flight 655 shot down, 3 July 1988",
+   "at": [
+    56.045,
+    26.668
+   ],
+   "entity": {
+    "name": "Iran Air Flight 655 shootdown",
+    "wikidata": "Q743060"
+   },
+   "active": false
+  },
+  {
+   "id": "invs",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Iraqi southern axis, September 1980",
+   "line": [
+    [
+     47.809,
+     30.495
+    ],
+    [
+     48.1,
+     30.5
+    ],
+    [
+     48.178,
+     30.433
+    ],
+    [
+     48.174,
+     30.7165
+    ],
+    [
+     48.17,
+     31.0
+    ],
+    [
+     48.179,
+     31.2785
+    ],
+    [
+     48.188,
+     31.557
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "iq"
+  },
+  {
+   "id": "invc",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Iraqi central axis to Mehran",
+   "line": [
+    [
+     45.9,
+     33.1
+    ],
+    [
+     46.167,
+     33.124
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "iq"
+  },
+  {
+   "id": "invq",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Iraqi axis to Qasr-e Shirin",
+   "line": [
+    [
+     45.3,
+     34.35
+    ],
+    [
+     45.58,
+     34.516
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "iq"
+  },
+  {
+   "id": "adv82",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Iranian advance in Khuzestan, 1982",
+   "line": [
+    [
+     48.679,
+     31.323
+    ],
+    [
+     48.4338,
+     31.4402
+    ],
+    [
+     48.188,
+     31.557
+    ],
+    [
+     48.194,
+     31.2535
+    ],
+    [
+     48.2,
+     30.95
+    ],
+    [
+     48.189,
+     30.6915
+    ],
+    [
+     48.178,
+     30.433
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ir"
+  },
+  {
+   "id": "marsh",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Iranian crossing of the Hawizeh Marshes, 1984",
+   "line": [
+    [
+     47.85,
+     31.55
+    ],
+    [
+     47.75,
+     31.3
+    ],
+    [
+     47.63,
+     31.089
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ir"
+  },
+  {
+   "id": "badr",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Operation Badr, 1985",
+   "line": [
+    [
+     47.63,
+     31.089
+    ],
+    [
+     47.45,
+     31.2
+    ],
+    [
+     47.35,
+     31.3
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ir"
+  },
+  {
+   "id": "lane",
+   "kind": "route",
+   "route_kind": "trade",
+   "label": "Gulf shipping lane to Hormuz",
+   "line": [
+    [
+     48.4,
+     29.5
+    ],
+    [
+     48.9519,
+     29.1511
+    ],
+    [
+     49.5,
+     28.8
+    ],
+    [
+     49.9517,
+     28.4007
+    ],
+    [
+     50.4,
+     28.0
+    ],
+    [
+     50.9525,
+     27.5011
+    ],
+    [
+     51.5,
+     27.0
+    ],
+    [
+     52.2503,
+     26.952
+    ],
+    [
+     53.0,
+     26.9
+    ],
+    [
+     53.6694,
+     26.6698
+    ],
+    [
+     54.336,
+     26.4364
+    ],
+    [
+     55.0,
+     26.2
+    ],
+    [
+     55.799,
+     26.3522
+    ],
+    [
+     56.6,
+     26.5
+    ],
+    [
+     57.0517,
+     26.0507
+    ],
+    [
+     57.5,
+     25.6
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "iqhold",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Iraqi-held ground in south-western Iran",
+   "area": [
+    [
+     [
+      48.2139,
+      30.4004
+     ],
+     [
+      48.1758,
+      30.3881
+     ],
+     [
+      48.1391,
+      30.4031
+     ],
+     [
+      48.1263,
+      30.4274
+     ],
+     [
+      47.9361,
+      31.7061
+     ],
+     [
+      47.3303,
+      32.4974
+     ],
+     [
+      47.3227,
+      32.5308
+     ],
+     [
+      47.3448,
+      32.5591
+     ],
+     [
+      47.3842,
+      32.5663
+     ],
+     [
+      47.4183,
+      32.5483
+     ],
+     [
+      48.2311,
+      31.583
+     ],
+     [
+      48.2348,
+      31.5735
+     ],
+     [
+      48.2398,
+      31.5657
+     ],
+     [
+      48.2398,
+      31.5608
+     ],
+     [
+      48.2408,
+      31.5581
+     ],
+     [
+      48.2397,
+      31.5557
+     ],
+     [
+      48.2301,
+      30.4326
+     ]
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "iq"
+  },
+  {
+   "id": "fawhold",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Iranian-held al-Faw, 1986–88",
+   "area": [
+    [
+     48.5117,
+     29.9846
+    ],
+    [
+     48.512,
+     29.9644
+    ],
+    [
+     48.505,
+     29.9522
+    ],
+    [
+     48.4933,
+     29.9431
+    ],
+    [
+     48.4707,
+     29.938
+    ],
+    [
+     48.3334,
+     29.987
+    ],
+    [
+     48.3155,
+     29.9999
+    ],
+    [
+     48.3085,
+     30.0191
+    ],
+    [
+     48.3145,
+     30.0386
+    ],
+    [
+     48.3844,
+     30.1386
+    ],
+    [
+     48.4018,
+     30.1524
+    ],
+    [
+     48.4329,
+     30.1542
+    ],
+    [
+     48.4567,
+     30.1369
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ir"
+  },
+  {
+   "id": "basraeast",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Iranian gains east of Basra, 1987",
+   "area": [
+    [
+     47.9906,
+     30.8187
+    ],
+    [
+     48.1295,
+     30.5008
+    ],
+    [
+     48.1151,
+     30.4616
+    ],
+    [
+     48.078,
+     30.4356
+    ],
+    [
+     48.0306,
+     30.4313
+    ],
+    [
+     47.9881,
+     30.4502
+    ],
+    [
+     47.8816,
+     30.5787
+    ],
+    [
+     47.8675,
+     30.6085
+    ],
+    [
+     47.8363,
+     30.7825
+    ],
+    [
+     47.8519,
+     30.8219
+    ],
+    [
+     47.8756,
+     30.841
+    ],
+    [
+     47.9385,
+     30.8502
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ir"
+  },
+  {
+   "id": "mekzone",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Mojahedin advance, July 1988",
+   "area": [
+    [
+     46.5204,
+     34.1686
+    ],
+    [
+     46.556,
+     34.1203
+    ],
+    [
+     46.5477,
+     34.0779
+    ],
+    [
+     46.4956,
+     34.0413
+    ],
+    [
+     46.4277,
+     34.0472
+    ],
+    [
+     45.5382,
+     34.4529
+    ],
+    [
+     45.4967,
+     34.4944
+    ],
+    [
+     45.5017,
+     34.5479
+    ],
+    [
+     45.5353,
+     34.5778
+    ],
+    [
+     45.5833,
+     34.5879
+    ],
+    [
+     45.9057,
+     34.5256
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "mek"
+  }
+ ],
+ "steps": [
+  {
+   "id": "invasion",
+   "title": "Iraq crosses the border",
+   "time": "September 1980",
+   "narrative": "On 22 September 1980 the Iraqi air force struck ten Iranian airfields; it failed to cripple Iran's air force, whose aircraft sat largely in hardened shelters. The next day Iraqi ground forces attacked on three axes along a front of about 644 km. Four divisions went into Khuzestan to cut the Shatt al-Arab off from the rest of Iran, and two more entered across the northern and central border. Saddam hoped the attack would bring down Iran's new government, or at least end its calls for his overthrow, and Iraq planned to retake the eastern bank of the Shatt al-Arab ceded in the 1975 Algiers Agreement. Hoped-for risings by Khuzestan's Arabs did not happen.",
+   "positions": {
+    "iqs": {
+     "at": [
+      48.1,
+      30.5
+     ]
+    },
+    "iqc": {
+     "at": [
+      46.167,
+      33.124
+     ]
+    },
+    "ir": {
+     "at": [
+      48.679,
+      31.323
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "iqs",
+     "type": "advance",
+     "path": [
+      [
+       47.809,
+       30.495
+      ],
+      [
+       48.1,
+       30.5
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "iqc",
+     "type": "advance",
+     "path": [
+      [
+       45.9,
+       33.1
+      ],
+      [
+       46.167,
+       33.124
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1980,
+    "month": 9,
+    "end": {
+     "year": 1980,
+     "month": 9
+    }
+   },
+   "entities": [
+    {
+     "name": "Iran",
+     "wikidata": "Q794",
+     "role": "invaded state",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "role": "invader",
+     "show": true
+    },
+    {
+     "name": "Saddam Hussein",
+     "wikidata": "Q1316",
+     "role": "Iraqi president"
+    },
+    {
+     "name": "Ruhollah Khomeini",
+     "wikidata": "Q38823",
+     "role": "Iranian leader"
+    },
+    {
+     "name": "1975 Algiers Agreement",
+     "wikidata": "Q321865",
+     "role": "border settlement Iraq wished to undo"
+    }
+   ],
+   "features": {
+    "invs": {
+     "active": true
+    },
+    "invc": {
+     "active": true
+    },
+    "invq": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "khorramshahr-1980",
+   "title": "The fight for Khorramshahr",
+   "time": "September–October 1980",
+   "narrative": "The battle for Khorramshahr began on 22 September. Iraqi mechanised divisions advanced on the city in a crescent and were slowed by Iranian air attacks and Revolutionary Guard troops; the Iranians flooded the marshes, forcing the Iraqis onto narrow strips of land. By 30 September the Iraqis had cleared the outskirts, and an assault into the city the next day was repelled. A second offensive on 14 October led the Iranians to begin withdrawing. By 24 October most of the city was taken and the Iranians had crossed the Karun River. The battle left around 7,000 dead on each side, and Abadan was besieged.",
+   "positions": {
+    "iqs": {
+     "at": [
+      48.178,
+      30.433
+     ]
+    },
+    "ir": {
+     "at": [
+      48.22,
+      30.46
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "iqs",
+     "type": "advance",
+     "path": [
+      [
+       48.1,
+       30.5
+      ],
+      [
+       48.178,
+       30.433
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1980,
+    "month": 9,
+    "end": {
+     "year": 1980,
+     "month": 10
+    }
+   },
+   "entities": [
+    {
+     "name": "Iran",
+     "wikidata": "Q794",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    }
+   ],
+   "features": {
+    "iqhold": {
+     "active": true,
+     "area": [
+      [
+       [
+        48.2139,
+        30.4004
+       ],
+       [
+        48.1758,
+        30.3881
+       ],
+       [
+        48.1391,
+        30.4031
+       ],
+       [
+        48.1263,
+        30.4274
+       ],
+       [
+        47.9361,
+        31.7061
+       ],
+       [
+        47.3303,
+        32.4974
+       ],
+       [
+        47.3227,
+        32.5308
+       ],
+       [
+        47.3448,
+        32.5591
+       ],
+       [
+        47.3842,
+        32.5663
+       ],
+       [
+        47.4183,
+        32.5483
+       ],
+       [
+        48.2311,
+        31.583
+       ],
+       [
+        48.2348,
+        31.5735
+       ],
+       [
+        48.2398,
+        31.5657
+       ],
+       [
+        48.2398,
+        31.5608
+       ],
+       [
+        48.2408,
+        31.5581
+       ],
+       [
+        48.2397,
+        31.5557
+       ],
+       [
+        48.2301,
+        30.4326
+       ]
+      ]
+     ]
+    },
+    "khorramshahr": {
+     "active": true,
+     "state": "captured",
+     "by": "iq"
+    }
+   }
+  },
+  {
+   "id": "stalled",
+   "title": "The Iraqi advance stalls",
+   "time": "November–December 1980",
+   "narrative": "Khorramshahr had cost the Iraqis time that let Iran deploy its forces more widely. In November Saddam ordered an advance towards Dezful and Ahvaz, but the offensive was badly damaged by Iranian militias and air power, and Iran's air force struck Iraqi supply depots and fuel stocks. On 28 November Iran launched Operation Morvarid, an air and sea attack which destroyed 80 percent of Iraq's navy. Iraq's strategic reserves were depleted, and on 7 December Saddam announced that Iraq was going on the defensive.",
+   "positions": {
+    "iqs": {
+     "at": [
+      48.15,
+      31.45
+     ]
+    },
+    "ir": {
+     "at": [
+      48.679,
+      31.323
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "iqs",
+     "type": "advance",
+     "path": [
+      [
+       48.178,
+       30.433
+      ],
+      [
+       48.15,
+       31.45
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ir",
+     "type": "march",
+     "path": [
+      [
+       48.22,
+       30.46
+      ],
+      [
+       48.679,
+       31.323
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1980,
+    "month": 11,
+    "end": {
+     "year": 1980,
+     "month": 12
+    }
+   },
+   "entities": [
+    {
+     "name": "Iran",
+     "wikidata": "Q794",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "khuzestan-1982",
+   "title": "Iran retakes Khuzestan",
+   "time": "March–May 1982",
+   "narrative": "Iran's next major offensive, Operation Fath ol-Mobin in March 1982, surprised the Iraqis: helicopters landed behind their lines, silenced artillery and captured a headquarters, and Iraqi forces were driven from Shush, Dezful and Ahvaz. In April Operation Beit ol-Moqaddas followed, with 70,000 Revolutionary Guard and Basij members striking on several axes including Bostan, Susangerd and the west bank of the Karun. Within a month Iran had cleared the Susangerd area, and the Iraqis fell back to the Karun, holding only Khorramshahr and a few outlying areas. Most of Khuzestan was recaptured.",
+   "positions": {
+    "ir": {
+     "at": [
+      48.188,
+      31.557
+     ]
+    },
+    "iqs": {
+     "at": [
+      48.178,
+      30.433
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ir",
+     "type": "advance",
+     "path": [
+      [
+       48.679,
+       31.323
+      ],
+      [
+       48.188,
+       31.557
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "iqs",
+     "type": "retreat",
+     "path": [
+      [
+       48.15,
+       31.45
+      ],
+      [
+       48.19,
+       31.0
+      ],
+      [
+       48.178,
+       30.433
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1982,
+    "month": 3,
+    "end": {
+     "year": 1982,
+     "month": 5
+    }
+   },
+   "entities": [
+    {
+     "name": "Iran",
+     "wikidata": "Q794",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    }
+   ],
+   "features": {
+    "adv82": {
+     "active": true
+    },
+    "iqhold": {
+     "area": [
+      [
+       48.0244,
+       30.4712
+      ],
+      [
+       48.0055,
+       30.4934
+      ],
+      [
+       48.0103,
+       30.5206
+      ],
+      [
+       48.036,
+       30.5369
+      ],
+      [
+       48.0603,
+       30.5358
+      ],
+      [
+       48.2062,
+       30.4595
+      ],
+      [
+       48.2185,
+       30.4415
+      ],
+      [
+       48.2172,
+       30.4207
+      ],
+      [
+       48.1956,
+       30.4004
+      ],
+      [
+       48.1637,
+       30.3992
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "khorramshahr-1982",
+   "title": "Iran retakes Khorramshahr",
+   "time": "May 1982",
+   "narrative": "In the early hours of 23 May 1982 Iranian forces began their drive on Khorramshahr across the Karun River, led by the 77th Khorasan division with tanks, the Revolutionary Guard and Basij. After air strikes and heavy artillery they crossed the river, took bridgeheads and attacked towards the city. In less than 48 hours the Iraqi defence collapsed and 19,000 Iraqis surrendered. 10,000 Iraqis were killed or wounded at Khorramshahr and the Iranians suffered 30,000 casualties; across all of Operation Beit ol-Moqaddas, 33,000 Iraqi soldiers were captured.",
+   "positions": {
+    "ir": {
+     "at": [
+      48.178,
+      30.433
+     ]
+    },
+    "iqs": {
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ir",
+     "type": "advance",
+     "path": [
+      [
+       48.188,
+       31.557
+      ],
+      [
+       48.178,
+       30.433
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1982,
+    "month": 5,
+    "end": {
+     "year": 1982,
+     "month": 5
+    }
+   },
+   "entities": [
+    {
+     "name": "Iran",
+     "wikidata": "Q794",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    }
+   ],
+   "features": {
+    "khorramshahr": {
+     "state": "recovered"
+    },
+    "iqhold": {
+     "active": false
+    },
+    "invs": {
+     "active": false
+    },
+    "invc": {
+     "active": false
+    },
+    "invq": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "dawn-1983",
+   "title": "Fighting in the centre and north",
+   "time": "1983",
+   "narrative": "After 1982 Iraq stayed mostly on the defensive while Iran launched more than 70 offensives. In February 1983 Operation Before the Dawn sent 200,000 Revolutionary Guardsmen at Amarah in an attempt to reach the highways joining northern and southern Iraq; hills, forests and river torrents stalled it. Operation Dawn-1 pushed west from Dezful that month. In July Dawn-2, with Kurdish support, took the Iraqi town of Haj Omran. In September Dawn-4 advanced from Marivan and Sardasht towards Sulaymaniyah and was stopped 15 km into Iraq. By the end of 1983 an estimated 120,000 Iranians and 60,000 Iraqis had been killed.",
+   "positions": {
+    "iqs": {
+     "state": "ready",
+     "at": [
+      47.809,
+      30.495
+     ]
+    },
+    "ir": {
+     "state": "hidden"
+    },
+    "irc": {
+     "at": [
+      47.55,
+      32.05
+     ]
+    },
+    "irn": {
+     "at": [
+      44.94,
+      36.66
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "irc",
+     "type": "advance",
+     "path": [
+      [
+       48.403,
+       32.378
+      ],
+      [
+       47.55,
+       32.05
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "irn",
+     "type": "advance",
+     "path": [
+      [
+       45.142,
+       36.694
+      ],
+      [
+       44.94,
+       36.66
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1983,
+    "month": 2,
+    "end": {
+     "year": 1983,
+     "month": 9
+    }
+   },
+   "entities": [
+    {
+     "name": "Iran",
+     "wikidata": "Q794",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    },
+    {
+     "name": "Sulaymaniyah",
+     "wikidata": "Q191204",
+     "role": "threatened by Dawn-4"
+    }
+   ],
+   "features": {
+    "adv82": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "marshes-1984",
+   "title": "The battle of the marshes",
+   "time": "February–March 1984",
+   "narrative": "From 15 February 1984 Iran attacked the Iraqi Second Army Corps, 250,000 against 250,000, hoping to cut the Basra–Baghdad highway. Iraq had left the marshlands north of Basra largely unreinforced. In Operation Kheibar from 24 February, Iranian infantry crossed the Hawizeh Marshes in boats and helicopters and took Majnoon Island by 27 February, though Iraq shot down 49 of 50 helicopters carrying Guard troops. Reaching open ground near Qurna, the Iranians met Iraqi counterattacks including mustard gas and fell back into the marshes, holding the island. At least 20,000 Iranians died in the marsh battles.",
+   "positions": {
+    "irc": {
+     "at": [
+      47.63,
+      31.089
+     ]
+    },
+    "iqs": {
+     "at": [
+      47.43,
+      31.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "irc",
+     "type": "advance",
+     "path": [
+      [
+       47.55,
+       32.05
+      ],
+      [
+       47.75,
+       31.55
+      ],
+      [
+       47.63,
+       31.089
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "iqs",
+     "type": "advance",
+     "path": [
+      [
+       47.809,
+       30.495
+      ],
+      [
+       47.43,
+       31.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1984,
+    "month": 2,
+    "end": {
+     "year": 1984,
+     "month": 3
+    }
+   },
+   "entities": [
+    {
+     "name": "Iran",
+     "wikidata": "Q794",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    }
+   ],
+   "features": {
+    "marsh": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "tanker-war",
+   "title": "The tanker war",
+   "time": "1984",
+   "narrative": "The tanker war began when Iraq attacked oil infrastructure at Kharg Island in early 1984 and declared that ships bound to or from Iranian ports in the northern Gulf were liable to attack. Iran answered on 13 May 1984 by hitting a Kuwaiti tanker carrying Iraqi oil near Bahrain, and on 16 May a Saudi tanker. Iran limited its retaliation to Iraqi shipping and left the Strait of Hormuz open, attacking tankers carrying Iraqi oil from Kuwait and later those of any Gulf state supporting Iraq. Iran moved its shipping port to Larak Island and relied on Revolutionary Guard speedboats and on frigates that stopped ships suspected of trading with Iraq.",
+   "positions": {
+    "irn": {
+     "state": "hidden"
+    },
+    "iqc": {
+     "state": "hidden"
+    },
+    "tanker": {
+     "at": [
+      57.5,
+      25.6
+     ]
+    },
+    "boats": {
+     "at": [
+      56.0,
+      26.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "tanker",
+     "type": "sail",
+     "path": [
+      [
+       47.973,
+       29.38
+      ],
+      [
+       48.4,
+       29.5
+      ],
+      [
+       49.5,
+       28.8
+      ],
+      [
+       50.4,
+       28.0
+      ],
+      [
+       51.5,
+       27.0
+      ],
+      [
+       53.0,
+       26.9
+      ],
+      [
+       55.0,
+       26.2
+      ],
+      [
+       56.6,
+       26.5
+      ],
+      [
+       57.5,
+       25.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1984,
+    "month": 5,
+    "end": {
+     "year": 1984,
+     "month": 6
+    }
+   },
+   "entities": [
+    {
+     "name": "Iran",
+     "wikidata": "Q794",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    }
+   ],
+   "camera": {
+    "center": [
+     52.5,
+     27.8
+    ],
+    "zoom": 5.0
+   },
+   "features": {
+    "lane": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "badr-1985",
+   "title": "Operation Badr and the war of the cities",
+   "time": "March 1985",
+   "narrative": "Operation Badr began on 11 March 1985, with 100,000 Iranian troops and 60,000 in reserve, again aimed at the Baghdad–Basra highway. Iran broke through north of Qurna on 14 March, crossed the Tigris on pontoon bridges and took part of Highway 6. Iraq replied with chemical attacks on the Iranian positions and an air and missile campaign against twenty to thirty Iranian population centres, including Tehran. Iraqi counterattacks, supported by helicopters, retook the highway. Casualties were put at 10,000 to 12,000 Iraqi and 15,000 Iranian.",
+   "positions": {
+    "tanker": {
+     "state": "hidden"
+    },
+    "boats": {
+     "state": "hidden"
+    },
+    "irc": {
+     "at": [
+      47.35,
+      31.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "irc",
+     "type": "advance",
+     "path": [
+      [
+       47.63,
+       31.089
+      ],
+      [
+       47.45,
+       31.2
+      ],
+      [
+       47.35,
+       31.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1985,
+    "month": 3,
+    "end": {
+     "year": 1985,
+     "month": 3
+    }
+   },
+   "entities": [
+    {
+     "name": "Iran",
+     "wikidata": "Q794",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    }
+   ],
+   "features": {
+    "lane": {
+     "active": false
+    },
+    "badr": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "faw-1986",
+   "title": "Iran takes al-Faw",
+   "time": "February 1986",
+   "narrative": "On 10–11 February 1986 Iran launched Operation Dawn 8, sending 30,000 Revolutionary Guard and Basij men to take the al-Faw peninsula, Iraq's only land on the Persian Gulf. After a feint at Basra, an amphibious force landed at the foot of the peninsula, brushed aside several thousand poorly trained Popular Army troops and bridged the Shatt al-Arab. The peninsula fell after about 24 hours of fighting. Iraqi counteroffensives from 12 and 24 February failed, and an Iranian push towards Umm Qasr in March failed for want of armour. Casualties by then were 17,000 Iraqi and 30,000 Iranian.",
+   "positions": {
+    "irc": {
+     "state": "hidden"
+    },
+    "iqs": {
+     "state": "hidden"
+    },
+    "irf": {
+     "at": [
+      48.472,
+      29.974
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "irf",
+     "type": "landing",
+     "path": [
+      [
+       48.65,
+       30.15
+      ],
+      [
+       48.472,
+       29.974
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1986,
+    "month": 2,
+    "end": {
+     "year": 1986,
+     "month": 3
+    }
+   },
+   "entities": [
+    {
+     "name": "Iran",
+     "wikidata": "Q794",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    }
+   ],
+   "camera": {
+    "center": [
+     48.2,
+     30.5
+    ],
+    "zoom": 7.0
+   },
+   "features": {
+    "fawhold": {
+     "active": true,
+     "area": [
+      [
+       48.5117,
+       29.9846
+      ],
+      [
+       48.512,
+       29.9644
+      ],
+      [
+       48.505,
+       29.9522
+      ],
+      [
+       48.4933,
+       29.9431
+      ],
+      [
+       48.4707,
+       29.938
+      ],
+      [
+       48.3334,
+       29.987
+      ],
+      [
+       48.3155,
+       29.9999
+      ],
+      [
+       48.3085,
+       30.0191
+      ],
+      [
+       48.3145,
+       30.0386
+      ],
+      [
+       48.3844,
+       30.1386
+      ],
+      [
+       48.4018,
+       30.1524
+      ],
+      [
+       48.4329,
+       30.1542
+      ],
+      [
+       48.4567,
+       30.1369
+      ]
+     ]
+    },
+    "badr": {
+     "active": false
+    },
+    "marsh": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "karbala-1987",
+   "title": "Karbala-5 and the Gulf",
+   "time": "1987",
+   "narrative": "In early 1987 Iran tried to take Basra in Operation Karbala-5, the Sixth Battle of Basra, the biggest battle of the war, known for its heavy casualties. Iranian forces crossed the border and took the eastern part of Basra Governorate, but the operation ended in stalemate. In the Gulf, the American Operation Earnest Will began in July 1987 and ran to September 1988. Since late 1982 Iraq had relied on defence in depth: static defences bled Iranian attacks and channelled them into pockets, where air and artillery attacks pinned them down for counterattacks by tanks and mechanised infantry.",
+   "positions": {
+    "ir": {
+     "at": [
+      47.95,
+      30.58
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ir",
+     "type": "advance",
+     "path": [
+      [
+       48.15,
+       30.55
+      ],
+      [
+       47.95,
+       30.58
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1987,
+    "end": {
+     "year": 1987,
+     "month": 7
+    }
+   },
+   "entities": [
+    {
+     "name": "Iran",
+     "wikidata": "Q794",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    },
+    {
+     "name": "Operation Earnest Will",
+     "wikidata": "Q1687078",
+     "role": "US Gulf operation from July 1987"
+    }
+   ],
+   "camera": {
+    "center": [
+     48.2,
+     30.6
+    ],
+    "zoom": 7.0
+   },
+   "features": {
+    "basraeast": {
+     "active": true,
+     "area": [
+      [
+       47.9906,
+       30.8187
+      ],
+      [
+       48.1295,
+       30.5008
+      ],
+      [
+       48.1151,
+       30.4616
+      ],
+      [
+       48.078,
+       30.4356
+      ],
+      [
+       48.0306,
+       30.4313
+      ],
+      [
+       47.9881,
+       30.4502
+      ],
+      [
+       47.8816,
+       30.5787
+      ],
+      [
+       47.8675,
+       30.6085
+      ],
+      [
+       47.8363,
+       30.7825
+      ],
+      [
+       47.8519,
+       30.8219
+      ],
+      [
+       47.8756,
+       30.841
+      ],
+      [
+       47.9385,
+       30.8502
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "faw-1988",
+   "title": "Iraq retakes al-Faw",
+   "time": "April 1988",
+   "narrative": "On 17 April 1988 Iraq launched Operation Ramadan Mubarak against the 15,000 Basij troops on the al-Faw peninsula. After an artillery and air barrage with mustard and nerve gas as well as conventional explosives, helicopters landed Iraqi commandos behind Iranian lines while the main force attacked from the front. Within 48 hours the peninsula was cleared of Iranian forces, and Iraq celebrated the day as Faw Liberation Day. On 18 April the US Navy launched Operation Praying Mantis against Iran after a warship was damaged by a mine; the attack destroyed, damaged or sank two Iranian oil platforms, two frigates, a fast-attack craft, several armed boats and two fighter jets. These defeats nudged Iran's leaders towards ending the war.",
+   "positions": {
+    "irf": {
+     "state": "hidden"
+    },
+    "iqs": {
+     "at": [
+      48.472,
+      29.974
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "iqs",
+     "type": "attack",
+     "path": [
+      [
+       47.809,
+       30.495
+      ],
+      [
+       48.1,
+       30.2
+      ],
+      [
+       48.472,
+       29.974
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1988,
+    "month": 4,
+    "end": {
+     "year": 1988,
+     "month": 4
+    }
+   },
+   "entities": [
+    {
+     "name": "Iran",
+     "wikidata": "Q794",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    },
+    {
+     "name": "Operation Praying Mantis",
+     "wikidata": "Q2026308",
+     "role": "US attack on Iranian naval targets, 18 April 1988"
+    }
+   ],
+   "camera": {
+    "center": [
+     48.3,
+     30.4
+    ],
+    "zoom": 7.0
+   },
+   "features": {
+    "fawhold": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "tawakalna-1988",
+   "title": "The Tawakalna ala Allah operations",
+   "time": "May–July 1988",
+   "narrative": "Iraq launched the first of five Tawakalna ala Allah operations on 25 May 1988 with one of the largest artillery barrages in history, along with chemical weapons. Dry marshes let tanks bypass Iranian fortifications and take Shalamcheh in under ten hours. On 25 June Iraqi forces retook Majnoon Island in about eight hours. Later operations were near Amarah and Khaneqan, and by 12 July Iraq held Dehloran with 2,500 prisoners. Stephen Pelletiere wrote that the operations destroyed Iran's military machine. On 3 July the USS Vincennes shot down Iran Air Flight 655, killing all 290 aboard.",
+   "positions": {
+    "iqs": {
+     "at": [
+      47.63,
+      31.089
+     ]
+    },
+    "iqc": {
+     "at": [
+      47.267,
+      32.691
+     ],
+     "state": "ready"
+    },
+    "ir": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "iqs",
+     "type": "attack",
+     "path": [
+      [
+       48.472,
+       29.974
+      ],
+      [
+       48.046,
+       30.502
+      ],
+      [
+       47.63,
+       31.089
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "iqc",
+     "type": "attack",
+     "path": [
+      [
+       47.15,
+       31.85
+      ],
+      [
+       47.267,
+       32.691
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1988,
+    "month": 5,
+    "end": {
+     "year": 1988,
+     "month": 7
+    }
+   },
+   "entities": [
+    {
+     "name": "Iran",
+     "wikidata": "Q794",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    },
+    {
+     "name": "Tawakalna ala Allah Operations",
+     "wikidata": "Q7689201",
+     "role": "Iraqi offensives"
+    },
+    {
+     "name": "Iran Air Flight 655 shootdown",
+     "wikidata": "Q743060",
+     "role": "airliner shot down 3 July"
+    }
+   ],
+   "camera": {
+    "center": [
+     51.5,
+     29.5
+    ],
+    "zoom": 4.6
+   },
+   "features": {
+    "basraeast": {
+     "active": false
+    },
+    "flight655": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ceasefire-1988",
+   "title": "Ceasefire and Operation Mersad",
+   "time": "July–August 1988",
+   "narrative": "In mid-1988 Saddam threatened a new invasion and attacks on Iranian cities with weapons of mass destruction; shortly afterwards Iraqi aircraft bombed the town of Oshnavieh with poison gas, killing and wounding over 2,000 civilians. On 14 July Rafsanjani ordered a retreat from Haj Omran. Persuaded by Rafsanjani and others, Khomeini accepted Resolution 598 on 20 July, and it took effect on 8 August. On 26 July the People's Mojahedin, supported by the Iraqi army and Iraqi air power, launched Operation Forough Javidan (Eternal Light) into Iran, taking Qasr-e Shirin and other towns and reaching 145 km deep; the popular uprising they expected did not come. Iran's counter-attack, Operation Mersad, defeated them at Kerend-e Gharb on 29 July and drove them out of Qasr-e Shirin and Sarpol-e Zahab on 31 July, though the Mojahedin said they had withdrawn voluntarily.",
+   "positions": {
+    "iqs": {
+     "state": "hidden"
+    },
+    "iqc": {
+     "state": "hidden"
+    },
+    "irn": {
+     "at": [
+      45.142,
+      36.694
+     ],
+     "state": "ready"
+    },
+    "mek": {
+     "at": [
+      46.47,
+      34.11
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "irn",
+     "type": "retreat",
+     "path": [
+      [
+       44.94,
+       36.66
+      ],
+      [
+       45.142,
+       36.694
+      ]
+     ]
+    },
+    {
+     "unit": "mek",
+     "type": "advance",
+     "path": [
+      [
+       45.58,
+       34.516
+      ],
+      [
+       45.87,
+       34.46
+      ],
+      [
+       46.47,
+       34.11
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1988,
+    "month": 7,
+    "end": {
+     "year": 1988,
+     "month": 8
+    }
+   },
+   "entities": [
+    {
+     "name": "Iran",
+     "wikidata": "Q794",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    },
+    {
+     "name": "Akbar Hashemi Rafsanjani",
+     "wikidata": "Q186111",
+     "role": "urged the ceasefire"
+    },
+    {
+     "name": "Operation Mersad",
+     "wikidata": "Q2059536",
+     "role": "Iranian counter-offensive against the Mojahedin, July 1988"
+    }
+   ],
+   "camera": {
+    "center": [
+     46.5,
+     34.3
+    ],
+    "zoom": 6.0
+   },
+   "features": {
+    "mekzone": {
+     "active": true,
+     "area": [
+      [
+       46.5204,
+       34.1686
+      ],
+      [
+       46.556,
+       34.1203
+      ],
+      [
+       46.5477,
+       34.0779
+      ],
+      [
+       46.4956,
+       34.0413
+      ],
+      [
+       46.4277,
+       34.0472
+      ],
+      [
+       45.5382,
+       34.4529
+      ],
+      [
+       45.4967,
+       34.4944
+      ],
+      [
+       45.5017,
+       34.5479
+      ],
+      [
+       45.5353,
+       34.5778
+      ],
+      [
+       45.5833,
+       34.5879
+      ],
+      [
+       45.9057,
+       34.5256
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

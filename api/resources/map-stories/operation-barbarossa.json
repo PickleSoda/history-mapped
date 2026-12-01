@@ -1,0 +1,4779 @@
+{
+ "schema": 3,
+ "slug": "operation-barbarossa",
+ "kind": "campaign",
+ "entity": {
+  "name": "Operation Barbarossa",
+  "wikidata": "Q83055"
+ },
+ "title": "Operation Barbarossa, 1941",
+ "date_label": "22 June - 5 December 1941",
+ "year": 1941,
+ "period": {
+  "start": {
+   "year": 1941,
+   "month": 6
+  },
+  "end": {
+   "year": 1941,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   31.0,
+   58.5
+  ],
+  "zoom": 3.9
+ },
+ "intro": "On Sunday 22 June 1941 Nazi Germany and several European allies invaded the Soviet Union along a front of about 2,900 kilometres. More than 3.8 million Axis troops took part. The goal was to seize the territory up to a line between Arkhangelsk and Astrakhan, destroy the Red Army in the border region, and take the agricultural and mineral resources of Ukraine and Belorussia and the oil of the Caucasus. The invasion also put into action Nazi Germany's ideological goals of eradicating communism and repopulating the western Soviet Union with Germans under Generalplan Ost, which planned the removal of the native Slavic peoples by mass deportation, Germanisation, enslavement and genocide. Three army groups struck towards Leningrad, Moscow and Kyiv, while Army Norway and the Finnish army fought in the Arctic and in Karelia. By early December the advance had stalled in front of Moscow and the Red Army counterattacked.",
+ "outcome": "The Axis took large areas but failed to destroy the Soviet Union or reach the Arkhangelsk-Astrakhan line, and the Red Army's counterattack began on 5 December.",
+ "uncertainty": "Army-group routes, unit positions between named places, the shaded areas, the Dnieper crossing and the Litsa and Kayraly positions are reconstructed. Strength ranges: 3,350-3,795 German tanks; 2,770-4,389 German aircraft (2,770-5,369 in the Axis frontline count); 2.6-2.9 million Soviet personnel. Smolensk is dated 10 July-10 September in Soviet histories, 8-31 July in German historiography and 8 July-5 August by the OKH. The Uman pocket held three Soviet armies by one account, the 6th and 12th Armies by another. Kyiv is dated from 23 August or from 7 July to 26 September. At Kyiv, Soviet losses are given as 452,720 men and 3,867 guns and mortars; another account has 452,700 men and 2,642 guns and mortars trapped in the pocket and 700,544 Southwestern Front casualties, including 480,000 prisoners. Leningrad's land routes were cut on 7 September by one account, on 8 September, when the siege began, by another. Typhoon is dated from 30 September or from 2 October. Oryol falls before Bryansk in one account; in another a German corps moves on to Oryol after Bryansk. German assessments put Vyazma and Bryansk prisoners at 673,000, recent research at 514,000. Shirer argued the Balkan delay jeopardised the campaign; Beevor wrote that most historians accept it made little difference. Casualties are put at over 8 million in all; total military casualties at over 1,000,000 Axis and 4,500,000 Soviet. The toll of two million prisoners of war starved during Barbarossa is an estimate.",
+ "legend": [
+  {
+   "swatch": "#374151",
+   "label": "Axis advance (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#9ca3af",
+   "label": "Area held by the Axis (approximate)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Soviet forces",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Operation Barbarossa - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Operation_Barbarossa",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Smolensk (1941) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Smolensk_(1941)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Kiev (1941) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kiev_(1941)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Uman - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Uman",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Leningrad - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Leningrad",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Moscow - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Moscow",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "de",
+   "name": "Axis",
+   "color": "#374151",
+   "polity": {
+    "name": "Nazi Germany",
+    "wikidata": "Q7318"
+   }
+  },
+  {
+   "id": "su",
+   "name": "Soviet Union",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Soviet Union",
+    "wikidata": "Q15180"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "agn",
+   "side": "de",
+   "kind": "army",
+   "label": "Army Group North"
+  },
+  {
+   "id": "agc",
+   "side": "de",
+   "kind": "army",
+   "label": "Army Group Centre"
+  },
+  {
+   "id": "agsn",
+   "side": "de",
+   "kind": "army",
+   "label": "Army Group South"
+  },
+  {
+   "id": "agss",
+   "side": "de",
+   "kind": "army",
+   "label": "11th Army and Romanian armies"
+  },
+  {
+   "id": "a11",
+   "side": "de",
+   "kind": "army",
+   "label": "German 11th Army"
+  },
+  {
+   "id": "pg1",
+   "side": "de",
+   "kind": "army",
+   "label": "1st Panzer Group"
+  },
+  {
+   "id": "pg2",
+   "side": "de",
+   "kind": "army",
+   "label": "2nd Panzer Group"
+  },
+  {
+   "id": "nor1",
+   "side": "de",
+   "kind": "army",
+   "label": "Mountain Corps Norway"
+  },
+  {
+   "id": "nor2",
+   "side": "de",
+   "kind": "army",
+   "label": "XXXVI Corps and Finnish III Corps"
+  },
+  {
+   "id": "fin",
+   "side": "de",
+   "kind": "army",
+   "label": "Finnish Army"
+  },
+  {
+   "id": "nw",
+   "side": "su",
+   "kind": "army",
+   "label": "Northwestern Front"
+  },
+  {
+   "id": "w",
+   "side": "su",
+   "kind": "army",
+   "label": "Western Front"
+  },
+  {
+   "id": "sw",
+   "side": "su",
+   "kind": "army",
+   "label": "Southwestern Front"
+  },
+  {
+   "id": "mos",
+   "side": "su",
+   "kind": "army",
+   "label": "Moscow defenders"
+  }
+ ],
+ "features": [
+  {
+   "id": "brest",
+   "kind": "city",
+   "label": "Brest",
+   "at": [
+    23.685,
+    52.094
+   ],
+   "active": false,
+   "entity": {
+    "name": "Brest"
+   }
+  },
+  {
+   "id": "bialystok",
+   "kind": "city",
+   "label": "Białystok",
+   "at": [
+    23.147,
+    53.128
+   ],
+   "active": false,
+   "entity": {
+    "name": "Białystok"
+   }
+  },
+  {
+   "id": "minsk",
+   "kind": "city",
+   "label": "Minsk",
+   "at": [
+    27.562,
+    53.902
+   ],
+   "active": false,
+   "entity": {
+    "name": "Minsk",
+    "wikidata": "Q2280"
+   }
+  },
+  {
+   "id": "pskov",
+   "kind": "city",
+   "label": "Pskov",
+   "at": [
+    28.334,
+    57.817
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pskov"
+   }
+  },
+  {
+   "id": "iasi",
+   "kind": "city",
+   "label": "Iași",
+   "at": [
+    27.584,
+    47.162
+   ],
+   "active": false,
+   "entity": {
+    "name": "Iași"
+   }
+  },
+  {
+   "id": "petsamo",
+   "kind": "city",
+   "label": "Petsamo",
+   "at": [
+    31.212,
+    69.548
+   ],
+   "active": false,
+   "entity": {
+    "name": "Petsamo"
+   }
+  },
+  {
+   "id": "salla",
+   "kind": "city",
+   "label": "Salla",
+   "at": [
+    29.196,
+    66.969
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kuoloyarvi",
+    "wikidata": "Q4247371"
+   }
+  },
+  {
+   "id": "murmansk",
+   "kind": "city",
+   "label": "Murmansk",
+   "at": [
+    33.075,
+    68.971
+   ],
+   "active": false,
+   "entity": {
+    "name": "Murmansk"
+   }
+  },
+  {
+   "id": "shlisselburg",
+   "kind": "city",
+   "label": "Shlisselburg",
+   "at": [
+    31.034,
+    59.94
+   ],
+   "active": false,
+   "entity": {
+    "name": "Shlisselburg"
+   }
+  },
+  {
+   "id": "kharkiv",
+   "kind": "city",
+   "label": "Kharkiv",
+   "at": [
+    36.231,
+    49.992
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kharkiv"
+   }
+  },
+  {
+   "id": "oryol",
+   "kind": "city",
+   "label": "Oryol",
+   "at": [
+    36.1,
+    52.968
+   ],
+   "active": false,
+   "entity": {
+    "name": "Oryol"
+   }
+  },
+  {
+   "id": "bryansk",
+   "kind": "city",
+   "label": "Bryansk",
+   "at": [
+    34.367,
+    53.242
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bryansk"
+   }
+  },
+  {
+   "id": "vyazma",
+   "kind": "city",
+   "label": "Vyazma",
+   "at": [
+    34.285,
+    55.21
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vyazma",
+    "wikidata": "Q102307"
+   }
+  },
+  {
+   "id": "mozhaysk",
+   "kind": "city",
+   "label": "Mozhaysk",
+   "at": [
+    36.021,
+    55.506
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mozhaysk"
+   }
+  },
+  {
+   "id": "tula",
+   "kind": "city",
+   "label": "Tula",
+   "at": [
+    37.618,
+    54.193
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tula"
+   }
+  },
+  {
+   "id": "khimki",
+   "kind": "city",
+   "label": "Khimki",
+   "at": [
+    37.44,
+    55.892
+   ],
+   "active": false,
+   "entity": {
+    "name": "Khimki"
+   }
+  },
+  {
+   "id": "moscow",
+   "kind": "city",
+   "label": "Moscow",
+   "at": [
+    37.617,
+    55.751
+   ],
+   "active": false,
+   "entity": {
+    "name": "Moscow",
+    "wikidata": "Q649"
+   }
+  },
+  {
+   "id": "smolenskbattle",
+   "kind": "site",
+   "label": "Smolensk",
+   "at": [
+    32.045,
+    54.783
+   ],
+   "entity": {
+    "name": "Battle of Smolensk",
+    "wikidata": "Q162357"
+   },
+   "active": false
+  },
+  {
+   "id": "umanbattle",
+   "kind": "site",
+   "label": "Uman",
+   "at": [
+    30.667,
+    48.583
+   ],
+   "entity": {
+    "name": "Battle of Uman",
+    "wikidata": "Q327078"
+   },
+   "active": false
+  },
+  {
+   "id": "kyivbattle",
+   "kind": "site",
+   "label": "Kyiv",
+   "at": [
+    30.516,
+    50.454
+   ],
+   "entity": {
+    "name": "Battle of Kiev",
+    "wikidata": "Q162284"
+   },
+   "active": false
+  },
+  {
+   "id": "leningradsiege",
+   "kind": "site",
+   "label": "Leningrad",
+   "at": [
+    30.319,
+    59.93
+   ],
+   "entity": {
+    "name": "Siege of Leningrad",
+    "wikidata": "Q151860"
+   },
+   "active": false
+  },
+  {
+   "id": "agnroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Army Group North (reconstructed)",
+   "line": [
+    [
+     22.0,
+     55.1
+    ],
+    [
+     22.4778,
+     55.0523
+    ],
+    [
+     22.9544,
+     55.0027
+    ],
+    [
+     23.4298,
+     54.9513
+    ],
+    [
+     23.904,
+     54.898
+    ],
+    [
+     24.4161,
+     55.097
+    ],
+    [
+     24.9334,
+     55.2939
+    ],
+    [
+     25.4558,
+     55.4885
+    ],
+    [
+     25.9833,
+     55.6809
+    ],
+    [
+     26.516,
+     55.871
+    ],
+    [
+     26.7644,
+     56.1506
+    ],
+    [
+     27.0164,
+     56.4297
+    ],
+    [
+     27.2721,
+     56.7082
+    ],
+    [
+     27.5316,
+     56.9862
+    ],
+    [
+     27.795,
+     57.2637
+    ],
+    [
+     28.0625,
+     57.5407
+    ],
+    [
+     28.334,
+     57.817
+    ],
+    [
+     28.7056,
+     58.0494
+    ],
+    [
+     29.0821,
+     58.2807
+    ],
+    [
+     29.4635,
+     58.5109
+    ],
+    [
+     29.85,
+     58.74
+    ],
+    [
+     29.9245,
+     58.97
+    ],
+    [
+     30.0,
+     59.2
+    ],
+    [
+     29.9503,
+     59.425
+    ],
+    [
+     29.9,
+     59.65
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  },
+  {
+   "id": "agcroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Army Group Centre (reconstructed)",
+   "line": [
+    [
+     22.9,
+     52.3
+    ],
+    [
+     23.2934,
+     52.1977
+    ],
+    [
+     23.685,
+     52.094
+    ],
+    [
+     24.1325,
+     52.2981
+    ],
+    [
+     24.5842,
+     52.5005
+    ],
+    [
+     25.04,
+     52.7011
+    ],
+    [
+     25.5,
+     52.9
+    ],
+    [
+     25.9047,
+     53.1032
+    ],
+    [
+     26.3132,
+     53.3051
+    ],
+    [
+     26.7255,
+     53.5055
+    ],
+    [
+     27.1418,
+     53.7045
+    ],
+    [
+     27.562,
+     53.902
+    ],
+    [
+     28.1185,
+     53.9804
+    ],
+    [
+     28.677,
+     54.0562
+    ],
+    [
+     29.2375,
+     54.1294
+    ],
+    [
+     29.8,
+     54.2
+    ],
+    [
+     30.3552,
+     54.3496
+    ],
+    [
+     30.9145,
+     54.4967
+    ],
+    [
+     31.4778,
+     54.6412
+    ],
+    [
+     32.045,
+     54.783
+    ],
+    [
+     32.6005,
+     54.8936
+    ],
+    [
+     33.159,
+     55.0016
+    ],
+    [
+     33.7206,
+     55.1071
+    ],
+    [
+     34.285,
+     55.21
+    ],
+    [
+     34.8608,
+     55.3114
+    ],
+    [
+     35.4395,
+     55.4101
+    ],
+    [
+     36.021,
+     55.506
+    ],
+    [
+     36.5085,
+     55.664
+    ],
+    [
+     37.0,
+     55.82
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  },
+  {
+   "id": "agsroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Army Group South (reconstructed)",
+   "line": [
+    [
+     23.0,
+     50.6
+    ],
+    [
+     23.5008,
+     50.5887
+    ],
+    [
+     24.0014,
+     50.5752
+    ],
+    [
+     24.5016,
+     50.5596
+    ],
+    [
+     25.0015,
+     50.5419
+    ],
+    [
+     25.501,
+     50.522
+    ],
+    [
+     26.0,
+     50.5
+    ],
+    [
+     26.5304,
+     50.4786
+    ],
+    [
+     27.0602,
+     50.4548
+    ],
+    [
+     27.5895,
+     50.4287
+    ],
+    [
+     28.1182,
+     50.4001
+    ],
+    [
+     28.6462,
+     50.3691
+    ],
+    [
+     29.1735,
+     50.3357
+    ],
+    [
+     29.7,
+     50.3
+    ],
+    [
+     29.8687,
+     50.0002
+    ],
+    [
+     30.0354,
+     49.7002
+    ],
+    [
+     30.2,
+     49.4
+    ],
+    [
+     30.3574,
+     49.1279
+    ],
+    [
+     30.513,
+     48.8555
+    ],
+    [
+     30.667,
+     48.583
+    ],
+    [
+     31.1188,
+     48.6686
+    ],
+    [
+     31.5721,
+     48.7525
+    ],
+    [
+     32.0269,
+     48.8346
+    ],
+    [
+     32.4831,
+     48.9149
+    ],
+    [
+     32.9409,
+     48.9933
+    ],
+    [
+     33.4,
+     49.07
+    ],
+    [
+     33.3017,
+     49.3526
+    ],
+    [
+     33.2023,
+     49.6352
+    ],
+    [
+     33.1018,
+     49.9176
+    ],
+    [
+     33.0,
+     50.2
+    ],
+    [
+     33.3077,
+     49.952
+    ],
+    [
+     33.6123,
+     49.7031
+    ],
+    [
+     33.9138,
+     49.4535
+    ],
+    [
+     34.2122,
+     49.2031
+    ],
+    [
+     34.5076,
+     48.9519
+    ],
+    [
+     34.8,
+     48.7
+    ],
+    [
+     35.1035,
+     48.5012
+    ],
+    [
+     35.4047,
+     48.3016
+    ],
+    [
+     35.7035,
+     48.1012
+    ],
+    [
+     36.0,
+     47.9
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  },
+  {
+   "id": "norroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Mountain Corps Norway (reconstructed)",
+   "line": [
+    [
+     29.9,
+     69.5
+    ],
+    [
+     30.5553,
+     69.5252
+    ],
+    [
+     31.212,
+     69.548
+    ],
+    [
+     32.0,
+     69.35
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  },
+  {
+   "id": "nor2route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Salla thrust (reconstructed)",
+   "line": [
+    [
+     27.3,
+     66.8
+    ],
+    [
+     27.9291,
+     66.8588
+    ],
+    [
+     28.5611,
+     66.9152
+    ],
+    [
+     29.196,
+     66.969
+    ],
+    [
+     29.7002,
+     66.8603
+    ],
+    [
+     30.2,
+     66.75
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  },
+  {
+   "id": "axiszone",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Axis-held ground (approximate)",
+   "area": [
+    [
+     28.2716,
+     48.5963
+    ],
+    [
+     28.2197,
+     48.4943
+    ],
+    [
+     28.1392,
+     48.4456
+    ],
+    [
+     28.0364,
+     48.4218
+    ],
+    [
+     27.8766,
+     48.4399
+    ],
+    [
+     23.9189,
+     49.6777
+    ],
+    [
+     23.8245,
+     49.722
+    ],
+    [
+     23.7546,
+     49.8247
+    ],
+    [
+     23.3938,
+     52.0758
+    ],
+    [
+     23.5916,
+     54.9073
+    ],
+    [
+     23.8048,
+     57.0236
+    ],
+    [
+     23.9779,
+     57.115
+    ],
+    [
+     28.352,
+     57.9966
+    ],
+    [
+     28.5826,
+     57.9389
+    ],
+    [
+     28.6712,
+     57.8121
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  },
+  {
+   "id": "occupied",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Rear areas under German administration (approximate)",
+   "area": [
+    [
+     24.2802,
+     49.7606
+    ],
+    [
+     24.1669,
+     49.6847
+    ],
+    [
+     24.0076,
+     49.6628
+    ],
+    [
+     23.8567,
+     49.7023
+    ],
+    [
+     23.7655,
+     49.7897
+    ],
+    [
+     23.3939,
+     52.0758
+    ],
+    [
+     23.7846,
+     56.9919
+    ],
+    [
+     23.8353,
+     57.0527
+    ],
+    [
+     23.9778,
+     57.115
+    ],
+    [
+     28.2233,
+     57.9869
+    ],
+    [
+     28.4256,
+     57.9902
+    ],
+    [
+     28.6325,
+     57.9013
+    ],
+    [
+     28.669,
+     57.7958
+    ],
+    [
+     27.8523,
+     53.8466
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "de"
+  }
+ ],
+ "steps": [
+  {
+   "id": "border",
+   "title": "Armies on the border",
+   "time": "Before 22 June 1941",
+   "narrative": "By the third week of February 1941, 680,000 German soldiers had gathered on the Romanian-Soviet frontier, and in all upwards of 3 million German troops and about 690,000 Axis soldiers were secretly moved to the Soviet border regions. Eventually 3.8 million Axis personnel stood on a front of about 2,900 kilometres, split into Army Norway and Army Groups North, Centre and South. Their goal was to take the country west of a line from Arkhangelsk to Astrakhan. Stalin doubted that Germany would attack only two years after the Molotov-Ribbentrop Pact, and Soviet preparation was slow. The start, planned for 15 May, slipped to 22 June.",
+   "positions": {
+    "agn": {
+     "at": [
+      22.0,
+      55.1
+     ]
+    },
+    "agc": {
+     "at": [
+      22.9,
+      52.3
+     ]
+    },
+    "agsn": {
+     "at": [
+      23.0,
+      50.6
+     ]
+    },
+    "agss": {
+     "at": [
+      26.8,
+      47.0
+     ]
+    },
+    "nor1": {
+     "at": [
+      29.9,
+      69.5
+     ]
+    },
+    "nor2": {
+     "at": [
+      27.3,
+      66.8
+     ]
+    },
+    "fin": {
+     "at": [
+      28.6,
+      61.3
+     ]
+    },
+    "nw": {
+     "at": [
+      23.5,
+      55.8
+     ]
+    },
+    "w": {
+     "at": [
+      23.147,
+      53.128
+     ]
+    },
+    "sw": {
+     "at": [
+      24.6,
+      50.2
+     ]
+    }
+   },
+   "date": {
+    "year": 1941,
+    "month": 6
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "invading power",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "invaded power",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Romania",
+     "wikidata": "Q203493",
+     "role": "ally of Germany",
+     "show": true
+    },
+    {
+     "name": "Finland",
+     "wikidata": "Q33",
+     "role": "ally of Germany",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "role": "ally of Germany"
+    },
+    {
+     "name": "Slovak Republic",
+     "wikidata": "Q154401",
+     "role": "ally of Germany"
+    }
+   ],
+   "features": {
+    "agnroute": {
+     "active": true,
+     "line": [
+      [
+       22.0,
+       55.1
+      ],
+      [
+       22.0,
+       55.1
+      ]
+     ]
+    },
+    "agcroute": {
+     "active": true
+    },
+    "agsroute": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "opening",
+   "title": "The attack of 22 June",
+   "time": "22 June 1941",
+   "narrative": "At about 01:00 on Sunday 22 June, Soviet border districts were alerted by a directive to bring forces to readiness while avoiding provocations, but most units had not received it when the attack began. A German deserter had crossed the lines the evening before and warned of an attack; Stalin was told, but apparently took it for disinformation. At about 03:15 the Axis opened with the bombing of major cities in Soviet-occupied Poland and an artillery barrage along the whole front, and air raids reached as far as Kronstadt and Sevastopol. In the first hours the Luftwaffe destroyed the Western Front's air force on the ground, and on the same day 2nd Panzer Group crossed the Bug and bypassed the fortress at Brest.",
+   "positions": {
+    "agc": {
+     "at": [
+      23.6,
+      52.2
+     ]
+    },
+    "agn": {
+     "at": [
+      22.9,
+      55.0
+     ]
+    },
+    "agsn": {
+     "at": [
+      24.0,
+      50.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "agc",
+     "type": "attack",
+     "path": [
+      [
+       22.9,
+       52.3
+      ],
+      [
+       23.6,
+       52.2
+      ]
+     ]
+    },
+    {
+     "unit": "agn",
+     "type": "attack",
+     "path": [
+      [
+       22.0,
+       55.1
+      ],
+      [
+       22.9,
+       55.0
+      ]
+     ]
+    },
+    {
+     "unit": "agsn",
+     "type": "attack",
+     "path": [
+      [
+       23.0,
+       50.6
+      ],
+      [
+       24.0,
+       50.5
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      22.775909,
+      52.094
+     ],
+     "text": "Bug crossed; Brest bypassed",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 6,
+    "day": 22
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "show": true
+    },
+    {
+     "name": "Adolf Hitler",
+     "wikidata": "Q352",
+     "role": "ordered the invasion"
+    },
+    {
+     "name": "Joseph Stalin",
+     "wikidata": "Q855",
+     "role": "Soviet leader"
+    }
+   ],
+   "features": {
+    "brest": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "minsk",
+   "title": "Encirclement at Minsk",
+   "time": "22 June - early July 1941",
+   "narrative": "Army Group Centre struck from Poland into Belorussia. The 2nd Panzer Group drove on Minsk and the 3rd towards Vilnius, which its forward units reached on the evening of 23 June. The Western Front's armoured counterstroke towards Grodno on 24-25 June ran into infantry, anti-tank fire and air attack and was beaten by the night of 25 June. On 27 June the two panzer groups met near Minsk, which fell the next day, enclosing most of the Western Front in two pockets, near Bialystok and west of Minsk. German reports claimed 324,000 prisoners. Stalin relieved the front commander, Pavlov, on 30 June; he was tried and executed on 22 July.",
+   "positions": {
+    "agc": {
+     "at": [
+      27.3,
+      53.85
+     ]
+    },
+    "w": {
+     "at": [
+      25.3,
+      53.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "agc",
+     "type": "advance",
+     "path": [
+      [
+       23.6,
+       52.2
+      ],
+      [
+       25.5,
+       52.9
+      ],
+      [
+       27.3,
+       53.85
+      ]
+     ]
+    },
+    {
+     "unit": "w",
+     "type": "retreat",
+     "path": [
+      [
+       23.147,
+       53.128
+      ],
+      [
+       25.3,
+       53.1
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 6,
+    "day": 22,
+    "end": {
+     "year": 1941,
+     "month": 7
+    }
+   },
+   "entities": [
+    {
+     "name": "Battle of Białystok–Minsk",
+     "wikidata": "Q327061",
+     "role": "encirclement battle"
+    },
+    {
+     "name": "Dmitry Pavlov",
+     "wikidata": "Q342557",
+     "role": "Western Front commander"
+    },
+    {
+     "name": "Fedor von Bock",
+     "wikidata": "Q70534",
+     "role": "Army Group Centre commander"
+    }
+   ],
+   "features": {
+    "agcroute": {
+     "line": [
+      [
+       22.9,
+       52.3
+      ],
+      [
+       23.2934,
+       52.1977
+      ],
+      [
+       23.685,
+       52.094
+      ],
+      [
+       24.1325,
+       52.2981
+      ],
+      [
+       24.5842,
+       52.5005
+      ],
+      [
+       25.04,
+       52.7011
+      ],
+      [
+       25.5,
+       52.9
+      ],
+      [
+       25.9047,
+       53.1032
+      ],
+      [
+       26.3132,
+       53.3051
+      ],
+      [
+       26.7255,
+       53.5055
+      ],
+      [
+       27.1418,
+       53.7045
+      ],
+      [
+       27.562,
+       53.902
+      ]
+     ]
+    },
+    "minsk": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "bialystok": {
+     "active": true
+    },
+    "axiszone": {
+     "active": true,
+     "area": [
+      [
+       23.9159,
+       51.9198
+      ],
+      [
+       23.7252,
+       51.8705
+      ],
+      [
+       23.5217,
+       51.8929
+      ],
+      [
+       23.3702,
+       51.9798
+      ],
+      [
+       23.3194,
+       52.1035
+      ],
+      [
+       23.5134,
+       54.9081
+      ],
+      [
+       23.6407,
+       55.0645
+      ],
+      [
+       23.9247,
+       55.1225
+      ],
+      [
+       25.4762,
+       54.8823
+      ],
+      [
+       27.7621,
+       54.0936
+      ],
+      [
+       27.8714,
+       54.0339
+      ],
+      [
+       27.9434,
+       53.9107
+      ],
+      [
+       27.887,
+       53.7847
+      ],
+      [
+       27.7864,
+       53.7204
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "baltic",
+   "title": "Through the Baltic to Pskov",
+   "time": "22 June - 9 July 1941",
+   "narrative": "Army Group North attacked the Soviet Northwestern Front and broke through its 8th and 11th Armies. A Soviet counterattack by two mechanised corps against 4th Panzer Group was defeated. On 26 June Manstein's LVI Panzer Corps reached the Western Dvina first and took a bridgehead, so the Soviet river line could not be held, and on 29 June the front was told to fall back to the Stalin Line. Army Group North attacked that line on 2 July and took Pskov on 8 July. The 4th Panzer Group had by then advanced about 450 kilometres and stood about 250 kilometres from Leningrad. On 9 July it began its attack on the Luga River defences.",
+   "positions": {
+    "w": {
+     "state": "hidden"
+    },
+    "agn": {
+     "at": [
+      28.7,
+      58.1
+     ]
+    },
+    "nw": {
+     "at": [
+      29.85,
+      58.74
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "agn",
+     "type": "advance",
+     "path": [
+      [
+       22.9,
+       55.0
+      ],
+      [
+       23.904,
+       54.898
+      ],
+      [
+       26.516,
+       55.871
+      ],
+      [
+       28.334,
+       57.817
+      ],
+      [
+       28.7,
+       58.1
+      ]
+     ]
+    },
+    {
+     "unit": "nw",
+     "type": "retreat",
+     "path": [
+      [
+       23.5,
+       55.8
+      ],
+      [
+       26.516,
+       55.871
+      ],
+      [
+       29.85,
+       58.74
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 6,
+    "day": 22,
+    "end": {
+     "year": 1941,
+     "month": 7
+    }
+   },
+   "entities": [
+    {
+     "name": "Army Group North",
+     "wikidata": "Q163084",
+     "role": "axis group"
+    },
+    {
+     "name": "Wilhelm Ritter von Leeb",
+     "wikidata": "Q70546",
+     "role": "Army Group North commander"
+    }
+   ],
+   "features": {
+    "agnroute": {
+     "line": [
+      [
+       22.0,
+       55.1
+      ],
+      [
+       22.4778,
+       55.0523
+      ],
+      [
+       22.9544,
+       55.0027
+      ],
+      [
+       23.4298,
+       54.9513
+      ],
+      [
+       23.904,
+       54.898
+      ],
+      [
+       24.4161,
+       55.097
+      ],
+      [
+       24.9334,
+       55.2939
+      ],
+      [
+       25.4558,
+       55.4885
+      ],
+      [
+       25.9833,
+       55.6809
+      ],
+      [
+       26.516,
+       55.871
+      ],
+      [
+       26.7644,
+       56.1506
+      ],
+      [
+       27.0164,
+       56.4297
+      ],
+      [
+       27.2721,
+       56.7082
+      ],
+      [
+       27.5316,
+       56.9862
+      ],
+      [
+       27.795,
+       57.2637
+      ],
+      [
+       28.0625,
+       57.5407
+      ],
+      [
+       28.334,
+       57.817
+      ],
+      [
+       28.7,
+       58.1
+      ]
+     ]
+    },
+    "pskov": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "axiszone": {
+     "area": [
+      [
+       29.1244,
+       58.0882
+      ],
+      [
+       28.3067,
+       48.5039
+      ],
+      [
+       28.1709,
+       48.4058
+      ],
+      [
+       27.9757,
+       48.3758
+      ],
+      [
+       27.8459,
+       48.3998
+      ],
+      [
+       23.8908,
+       49.6365
+      ],
+      [
+       23.7729,
+       49.6919
+      ],
+      [
+       23.6854,
+       49.8202
+      ],
+      [
+       23.3211,
+       52.071
+      ],
+      [
+       23.5135,
+       54.9095
+      ],
+      [
+       23.7374,
+       57.0512
+      ],
+      [
+       23.9176,
+       57.1494
+      ],
+      [
+       28.701,
+       58.3248
+      ],
+      [
+       29.0097,
+       58.2545
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "southwest",
+   "title": "Tank battles in Ukraine and Moldavia",
+   "time": "22 June - 9 July 1941",
+   "narrative": "Only the northern section of Army Group South attacked on 22 June, and the terrain slowed its assault. The 1st Panzer Group and 6th Army broke through the Soviet 5th Army. From the night of 23 June Soviet mechanised corps hit the 1st Panzer Group's flanks, but they went in piecemeal and were defeated. A larger counterattack on 26 June by three more corps, fielding 1,649 tanks, was beaten off in four days, and on 30 June Stavka ordered the Southwestern Front back to the Stalin Line. In the south, the Romanian 3rd and 4th Armies and the German 11th Army entered Soviet Moldavia on 2 July, but their advance stalled on 9 July between the Prut and the Dniester.",
+   "positions": {
+    "agsn": {
+     "at": [
+      29.7,
+      50.3
+     ]
+    },
+    "sw": {
+     "at": [
+      30.25,
+      50.4
+     ]
+    },
+    "agss": {
+     "at": [
+      28.4,
+      47.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "agsn",
+     "type": "advance",
+     "path": [
+      [
+       24.0,
+       50.5
+      ],
+      [
+       26.0,
+       50.5
+      ],
+      [
+       29.7,
+       50.3
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "sw",
+     "type": "retreat",
+     "path": [
+      [
+       24.6,
+       50.2
+      ],
+      [
+       26.5,
+       50.1
+      ],
+      [
+       30.25,
+       50.4
+      ]
+     ]
+    },
+    {
+     "unit": "agss",
+     "type": "advance",
+     "path": [
+      [
+       26.8,
+       47.0
+      ],
+      [
+       28.4,
+       47.8
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 6,
+    "day": 22,
+    "end": {
+     "year": 1941,
+     "month": 7
+    }
+   },
+   "entities": [
+    {
+     "name": "Army Group South",
+     "wikidata": "Q266893",
+     "role": "axis group"
+    },
+    {
+     "name": "Gerd von Rundstedt",
+     "wikidata": "Q70527",
+     "role": "Army Group South commander"
+    },
+    {
+     "name": "Kingdom of Romania",
+     "wikidata": "Q203493",
+     "role": "supplied the southern section",
+     "show": true
+    }
+   ],
+   "features": {
+    "agsroute": {
+     "line": [
+      [
+       23.0,
+       50.6
+      ],
+      [
+       23.5008,
+       50.5887
+      ],
+      [
+       24.0014,
+       50.5752
+      ],
+      [
+       24.5016,
+       50.5596
+      ],
+      [
+       25.0015,
+       50.5419
+      ],
+      [
+       25.501,
+       50.522
+      ],
+      [
+       26.0,
+       50.5
+      ],
+      [
+       26.5304,
+       50.4786
+      ],
+      [
+       27.0602,
+       50.4548
+      ],
+      [
+       27.5895,
+       50.4287
+      ],
+      [
+       28.1182,
+       50.4001
+      ],
+      [
+       28.6462,
+       50.3691
+      ],
+      [
+       29.1735,
+       50.3357
+      ],
+      [
+       29.7,
+       50.3
+      ]
+     ]
+    },
+    "iasi": {
+     "active": true
+    },
+    "axiszone": {
+     "area": [
+      [
+       28.7155,
+       47.726
+      ],
+      [
+       28.6076,
+       47.6239
+      ],
+      [
+       28.4971,
+       47.5849
+      ],
+      [
+       28.3115,
+       47.5833
+      ],
+      [
+       28.1995,
+       47.6204
+      ],
+      [
+       23.7507,
+       49.7095
+      ],
+      [
+       23.6852,
+       49.8203
+      ],
+      [
+       23.3211,
+       52.0711
+      ],
+      [
+       23.5135,
+       54.9095
+      ],
+      [
+       23.7375,
+       57.0513
+      ],
+      [
+       23.9177,
+       57.1494
+      ],
+      [
+       28.6898,
+       58.3247
+      ],
+      [
+       28.9858,
+       58.2668
+      ],
+      [
+       29.1238,
+       58.1174
+      ],
+      [
+       30.0504,
+       50.2147
+      ],
+      [
+       30.0292,
+       50.1222
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "arctic",
+   "title": "The Arctic front",
+   "time": "29 June - August 1941",
+   "narrative": "Finland had asked to stay neutral unless attacked first. German aircraft used Finnish air bases from 22 June and Germany occupied the Petsamo area the same day. The Soviet Union bombed Finnish cities on 25 June, and that night the Finnish parliament decided on war. Operation Silver Fox aimed at Murmansk by two thrusts. Mountain Corps Norway crossed at Petsamo on 29 June and was halted in mid-July at the Litsa River, where the front stagnated. A second thrust took Salla on 8 July and was stopped near Kayraly; the Finnish III Corps reached Kestenga on 7 August before Soviet reinforcements ended the advance. The main Finnish army began to retake Karelia.",
+   "positions": {
+    "nor1": {
+     "at": [
+      32.0,
+      69.35
+     ]
+    },
+    "nor2": {
+     "at": [
+      30.2,
+      66.75
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "nor1",
+     "type": "advance",
+     "path": [
+      [
+       29.9,
+       69.5
+      ],
+      [
+       31.212,
+       69.548
+      ],
+      [
+       32.0,
+       69.35
+      ]
+     ]
+    },
+    {
+     "unit": "nor2",
+     "type": "advance",
+     "path": [
+      [
+       27.3,
+       66.8
+      ],
+      [
+       29.196,
+       66.969
+      ],
+      [
+       30.2,
+       66.75
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 6,
+    "day": 29,
+    "end": {
+     "year": 1941,
+     "month": 8
+    }
+   },
+   "entities": [
+    {
+     "name": "Finland",
+     "wikidata": "Q33",
+     "role": "entered the war on 25 June",
+     "show": true
+    },
+    {
+     "name": "Operation Silver Fox",
+     "wikidata": "Q313442",
+     "role": "drive on Murmansk"
+    },
+    {
+     "name": "Carl Gustaf Emil Mannerheim",
+     "wikidata": "Q152306",
+     "role": "Finnish commander"
+    }
+   ],
+   "features": {
+    "norroute": {
+     "active": true,
+     "line": [
+      [
+       29.9,
+       69.5
+      ],
+      [
+       30.5553,
+       69.5252
+      ],
+      [
+       31.212,
+       69.548
+      ],
+      [
+       32.0,
+       69.35
+      ]
+     ]
+    },
+    "nor2route": {
+     "active": true,
+     "line": [
+      [
+       27.3,
+       66.8
+      ],
+      [
+       27.9291,
+       66.8588
+      ],
+      [
+       28.5611,
+       66.9152
+      ],
+      [
+       29.196,
+       66.969
+      ],
+      [
+       29.7002,
+       66.8603
+      ],
+      [
+       30.2,
+       66.75
+      ]
+     ]
+    },
+    "petsamo": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "salla": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "murmansk": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "rear",
+   "title": "Plans for the occupied east",
+   "time": "From June 1941",
+   "narrative": "The campaign was also planned as an ideological war. Generalplan Ost planned the removal of the native Slavic peoples by mass deportation, Germanisation, enslavement and genocide. German forces in the rear, mostly Waffen-SS and Einsatzgruppen units, were to counter partisan activity in conquered territory and to execute captured Soviet political commissars and Jews. On 17 June Heydrich briefed Einsatzgruppen commanders on eliminating Jews in Soviet territories. Holocaust historian Raul Hilberg puts the number of Jews murdered by the mobile killing operations at 1,400,000; by the end of July the Germans were regularly killing women and children. An estimated two million Soviet prisoners of war died of starvation during Barbarossa alone. Collective punishment was authorised against partisan attacks: where a perpetrator could not be quickly identified, burning villages and mass executions were considered acceptable reprisals.",
+   "positions": {
+    "nor1": {
+     "state": "hidden"
+    },
+    "nor2": {
+     "state": "hidden"
+    },
+    "fin": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1941,
+    "month": 7
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "occupying power",
+     "show": true
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "occupied",
+     "show": true
+    }
+   ],
+   "features": {
+    "occupied": {
+     "active": true,
+     "area": [
+      [
+       24.2802,
+       49.7606
+      ],
+      [
+       24.1669,
+       49.6847
+      ],
+      [
+       24.0076,
+       49.6628
+      ],
+      [
+       23.8567,
+       49.7023
+      ],
+      [
+       23.7655,
+       49.7897
+      ],
+      [
+       23.3939,
+       52.0758
+      ],
+      [
+       23.7846,
+       56.9919
+      ],
+      [
+       23.8353,
+       57.0527
+      ],
+      [
+       23.9778,
+       57.115
+      ],
+      [
+       28.2233,
+       57.9869
+      ],
+      [
+       28.4256,
+       57.9902
+      ],
+      [
+       28.6325,
+       57.9013
+      ],
+      [
+       28.669,
+       57.7958
+      ],
+      [
+       27.8523,
+       53.8466
+      ]
+     ]
+    },
+    "norroute": {
+     "active": false
+    },
+    "nor2route": {
+     "active": false
+    },
+    "petsamo": {
+     "active": false
+    },
+    "salla": {
+     "active": false
+    },
+    "murmansk": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "smolensk",
+   "title": "Smolensk and the supply problem",
+   "time": "10 July - 10 September 1941",
+   "narrative": "On 29 June Hitler, through Brauchitsch, had told Bock to halt the panzers until the infantry caught up, but Guderian ignored the instruction with the tacit support of Bock and Halder, and the panzer groups resumed their offensive on 2 July. The next battle was fought around Smolensk, about 400 kilometres west of Moscow; the Ostheer had advanced 500 kilometres in the 18 days since the invasion. Just east of the city the Soviet 16th, 19th and 20th Armies were encircled and destroyed, though many men of the 19th and 20th Armies escaped. The battle was a German operational success, but supply lines were stretched to the limit. Soviet counterattacks failed yet slowed the Germans and bought time.",
+   "positions": {
+    "agc": {
+     "at": [
+      32.5,
+      54.7
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "agc",
+     "type": "advance",
+     "path": [
+      [
+       27.3,
+       53.85
+      ],
+      [
+       29.8,
+       54.2
+      ],
+      [
+       32.5,
+       54.7
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 7
+   },
+   "entities": [
+    {
+     "name": "Battle of Smolensk",
+     "wikidata": "Q162357",
+     "role": "encirclement battle"
+    },
+    {
+     "name": "Army Group Centre",
+     "wikidata": "Q158260",
+     "role": "axis group"
+    },
+    {
+     "name": "Walther von Brauchitsch",
+     "wikidata": "Q57140",
+     "role": "army commander-in-chief"
+    }
+   ],
+   "features": {
+    "agcroute": {
+     "line": [
+      [
+       22.9,
+       52.3
+      ],
+      [
+       23.2934,
+       52.1977
+      ],
+      [
+       23.685,
+       52.094
+      ],
+      [
+       24.1325,
+       52.2981
+      ],
+      [
+       24.5842,
+       52.5005
+      ],
+      [
+       25.04,
+       52.7011
+      ],
+      [
+       25.5,
+       52.9
+      ],
+      [
+       25.9047,
+       53.1032
+      ],
+      [
+       26.3132,
+       53.3051
+      ],
+      [
+       26.7255,
+       53.5055
+      ],
+      [
+       27.1418,
+       53.7045
+      ],
+      [
+       27.562,
+       53.902
+      ],
+      [
+       28.1185,
+       53.9804
+      ],
+      [
+       28.677,
+       54.0562
+      ],
+      [
+       29.2375,
+       54.1294
+      ],
+      [
+       29.8,
+       54.2
+      ],
+      [
+       30.3552,
+       54.3496
+      ],
+      [
+       30.9145,
+       54.4967
+      ],
+      [
+       31.4778,
+       54.6412
+      ],
+      [
+       32.045,
+       54.783
+      ]
+     ]
+    },
+    "smolenskbattle": {
+     "active": true,
+     "state": "contested"
+    },
+    "axiszone": {
+     "area": [
+      [
+       30.0365,
+       50.1362
+      ],
+      [
+       28.6528,
+       47.6532
+      ],
+      [
+       28.4971,
+       47.5849
+      ],
+      [
+       28.3731,
+       47.5759
+      ],
+      [
+       28.1994,
+       47.6204
+      ],
+      [
+       23.7508,
+       49.7095
+      ],
+      [
+       23.6853,
+       49.8202
+      ],
+      [
+       23.3211,
+       52.071
+      ],
+      [
+       23.5135,
+       54.9095
+      ],
+      [
+       23.7375,
+       57.0512
+      ],
+      [
+       23.9177,
+       57.1494
+      ],
+      [
+       28.7039,
+       58.3248
+      ],
+      [
+       28.8746,
+       58.3051
+      ],
+      [
+       29.0673,
+       58.2137
+      ],
+      [
+       32.3907,
+       54.8875
+      ],
+      [
+       32.4319,
+       54.756
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "uman",
+   "title": "Uman",
+   "time": "15 July - 8 August 1941",
+   "narrative": "By mid-July German forces were within a few kilometres of Kyiv, below the Pripyat Marshes. The 1st Panzer Group then went south while the 17th Army struck east, and Soviet armies were trapped near Uman. The battle ran from 15 July to 8 August. While the pocket was eliminated, the tanks turned north and crossed the Dnieper. The advance of the German 11th Army from the Soviet-Romanian border had meanwhile been held up by Soviet counterblows, and its attack from the south towards Vinnytsia was postponed. By August the Luftwaffe's serviceable strength was shrinking as the Soviet air force recovered, and it struggled to keep local air superiority.",
+   "positions": {
+    "pg1": {
+     "at": [
+      30.667,
+      48.583
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pg1",
+     "type": "advance",
+     "path": [
+      [
+       29.7,
+       50.3
+      ],
+      [
+       30.2,
+       49.4
+      ],
+      [
+       30.667,
+       48.583
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 7,
+    "end": {
+     "year": 1941,
+     "month": 8
+    }
+   },
+   "entities": [
+    {
+     "name": "Battle of Uman",
+     "wikidata": "Q327078",
+     "role": "encirclement battle"
+    }
+   ],
+   "features": {
+    "umanbattle": {
+     "active": true,
+     "state": "contested"
+    },
+    "agsroute": {
+     "line": [
+      [
+       23.0,
+       50.6
+      ],
+      [
+       23.5008,
+       50.5887
+      ],
+      [
+       24.0014,
+       50.5752
+      ],
+      [
+       24.5016,
+       50.5596
+      ],
+      [
+       25.0015,
+       50.5419
+      ],
+      [
+       25.501,
+       50.522
+      ],
+      [
+       26.0,
+       50.5
+      ],
+      [
+       26.5304,
+       50.4786
+      ],
+      [
+       27.0602,
+       50.4548
+      ],
+      [
+       27.5895,
+       50.4287
+      ],
+      [
+       28.1182,
+       50.4001
+      ],
+      [
+       28.6462,
+       50.3691
+      ],
+      [
+       29.1735,
+       50.3357
+      ],
+      [
+       29.7,
+       50.3
+      ],
+      [
+       29.8687,
+       50.0002
+      ],
+      [
+       30.0354,
+       49.7002
+      ],
+      [
+       30.2,
+       49.4
+      ],
+      [
+       30.3574,
+       49.1279
+      ],
+      [
+       30.513,
+       48.8555
+      ],
+      [
+       30.667,
+       48.583
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "leningrad",
+   "title": "Towards Leningrad",
+   "time": "August - September 1941",
+   "narrative": "For the final attack on Leningrad, 4th Panzer Group was reinforced with tanks from Army Group Centre. On 8 August the panzers broke through, and by the end of the month 4th Panzer Group was within 48 kilometres of the city; the Finns had pushed southeast on both sides of Lake Ladoga to the old frontier. About 400,000 residents worked on fortifications, and 160,000 joined the Red Army. On 7 September the 20th Motorised Division took Shlisselburg, and the land routes to the city were cut. Hitler ordered the city destroyed with no prisoners taken, and Army Group North began its final push on 9 September, reaching within 11 kilometres. Casualties mounted and the push slowed, so Hitler ordered the city starved rather than stormed. The siege lasted over two years.",
+   "positions": {
+    "agn": {
+     "at": [
+      29.9,
+      59.65
+     ]
+    },
+    "nw": {
+     "at": [
+      30.4,
+      59.8
+     ]
+    },
+    "fin": {
+     "at": [
+      30.0,
+      60.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "agn",
+     "type": "advance",
+     "path": [
+      [
+       28.7,
+       58.1
+      ],
+      [
+       29.85,
+       58.74
+      ],
+      [
+       30.0,
+       59.2
+      ],
+      [
+       29.9,
+       59.65
+      ]
+     ]
+    },
+    {
+     "unit": "nw",
+     "type": "retreat",
+     "path": [
+      [
+       29.85,
+       58.74
+      ],
+      [
+       30.4,
+       59.8
+      ]
+     ]
+    },
+    {
+     "unit": "fin",
+     "type": "advance",
+     "path": [
+      [
+       28.6,
+       61.3
+      ],
+      [
+       30.0,
+       60.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 8,
+    "end": {
+     "year": 1941,
+     "month": 9
+    }
+   },
+   "entities": [
+    {
+     "name": "Siege of Leningrad",
+     "wikidata": "Q151860",
+     "role": "siege begun in September"
+    },
+    {
+     "name": "Finland",
+     "wikidata": "Q33",
+     "role": "advanced to the old frontier",
+     "show": true
+    }
+   ],
+   "features": {
+    "agnroute": {
+     "line": [
+      [
+       22.0,
+       55.1
+      ],
+      [
+       22.4778,
+       55.0523
+      ],
+      [
+       22.9544,
+       55.0027
+      ],
+      [
+       23.4298,
+       54.9513
+      ],
+      [
+       23.904,
+       54.898
+      ],
+      [
+       24.4161,
+       55.097
+      ],
+      [
+       24.9334,
+       55.2939
+      ],
+      [
+       25.4558,
+       55.4885
+      ],
+      [
+       25.9833,
+       55.6809
+      ],
+      [
+       26.516,
+       55.871
+      ],
+      [
+       26.7644,
+       56.1506
+      ],
+      [
+       27.0164,
+       56.4297
+      ],
+      [
+       27.2721,
+       56.7082
+      ],
+      [
+       27.5316,
+       56.9862
+      ],
+      [
+       27.795,
+       57.2637
+      ],
+      [
+       28.0625,
+       57.5407
+      ],
+      [
+       28.334,
+       57.817
+      ],
+      [
+       28.7056,
+       58.0494
+      ],
+      [
+       29.0821,
+       58.2807
+      ],
+      [
+       29.4635,
+       58.5109
+      ],
+      [
+       29.85,
+       58.74
+      ],
+      [
+       29.9245,
+       58.97
+      ],
+      [
+       30.0,
+       59.2
+      ],
+      [
+       29.9503,
+       59.425
+      ],
+      [
+       29.9,
+       59.65
+      ]
+     ]
+    },
+    "axiszone": {
+     "area": [
+      [
+       29.9692,
+       50.1491
+      ],
+      [
+       28.6023,
+       47.6826
+      ],
+      [
+       28.4777,
+       47.6279
+      ],
+      [
+       28.3784,
+       47.6207
+      ],
+      [
+       28.2395,
+       47.6563
+      ],
+      [
+       23.8069,
+       49.736
+      ],
+      [
+       23.7546,
+       49.8247
+      ],
+      [
+       23.3925,
+       52.1017
+      ],
+      [
+       23.8048,
+       57.0237
+      ],
+      [
+       29.675,
+       59.7893
+      ],
+      [
+       29.9426,
+       59.8286
+      ],
+      [
+       30.1354,
+       59.785
+      ],
+      [
+       30.2448,
+       59.694
+      ],
+      [
+       32.3537,
+       54.7576
+      ]
+     ]
+    },
+    "leningradsiege": {
+     "active": true,
+     "state": "contested"
+    },
+    "shlisselburg": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    }
+   }
+  },
+  {
+   "id": "kyiv",
+   "title": "The Kyiv encirclement",
+   "time": "August - 26 September 1941",
+   "narrative": "Before an attack on Moscow, Hitler's armies finished the operation at Kyiv. Half of Army Group Centre swung south behind the Kyiv position: the 2nd Panzer Group, diverted from the centre, crossed the Desna, while Army Group South moved north from its Dnieper bridgehead. The encirclement was complete on 16 September, and about ten days of fighting followed; Kyiv itself was taken on 19 September. Official German reports claimed about 665,000 prisoners, while the official Soviet history judged it unlikely that there were more than 222,000. The 5th, 21st, 26th and 37th Armies, with 43 divisions, were destroyed. Some German units had lost upwards of 75 percent of their men, but the victory encouraged the belief that Operation Typhoon, the attack on Moscow, could still succeed.",
+   "positions": {
+    "sw": {
+     "state": "hidden"
+    },
+    "pg2": {
+     "at": [
+      33.0,
+      50.2
+     ]
+    },
+    "pg1": {
+     "at": [
+      32.6,
+      50.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pg2",
+     "type": "advance",
+     "path": [
+      [
+       32.045,
+       54.783
+      ],
+      [
+       33.0,
+       53.2
+      ],
+      [
+       33.3,
+       51.8
+      ],
+      [
+       33.0,
+       50.2
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "pg1",
+     "type": "advance",
+     "path": [
+      [
+       30.667,
+       48.583
+      ],
+      [
+       33.4,
+       49.07
+      ],
+      [
+       32.6,
+       50.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 8,
+    "end": {
+     "year": 1941,
+     "month": 9
+    }
+   },
+   "entities": [
+    {
+     "name": "Battle of Kiev",
+     "wikidata": "Q162284",
+     "role": "encirclement battle"
+    },
+    {
+     "name": "Kyiv",
+     "wikidata": "Q1899",
+     "role": "capital of the Ukrainian SSR"
+    }
+   ],
+   "features": {
+    "kyivbattle": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "axiszone": {
+     "area": [
+      [
+       [
+        30.0295,
+        47.776
+       ],
+       [
+        29.8459,
+        47.8004
+       ],
+       [
+        23.8974,
+        49.6347
+       ],
+       [
+        23.7757,
+        49.6899
+       ],
+       [
+        23.6852,
+        49.8203
+       ],
+       [
+        23.3194,
+        52.1036
+       ],
+       [
+        23.7048,
+        57.003
+       ],
+       [
+        23.8813,
+        57.1381
+       ],
+       [
+        28.6253,
+        58.6001
+       ],
+       [
+        29.5756,
+        59.7244
+       ],
+       [
+        29.7745,
+        59.8184
+       ],
+       [
+        30.0474,
+        59.8138
+       ],
+       [
+        30.2027,
+        59.745
+       ],
+       [
+        30.2558,
+        59.6444
+       ],
+       [
+        30.1888,
+        58.8702
+       ],
+       [
+        30.2258,
+        58.8519
+       ],
+       [
+        34.3732,
+        54.5605
+       ],
+       [
+        34.8509,
+        50.7639
+       ],
+       [
+        33.6466,
+        48.9139
+       ]
+      ]
+     ]
+    },
+    "occupied": {
+     "active": true,
+     "area": [
+      [
+       30.8675,
+       48.4618
+      ],
+      [
+       30.7348,
+       48.4088
+      ],
+      [
+       30.5801,
+       48.4127
+      ],
+      [
+       23.9667,
+       49.6672
+      ],
+      [
+       23.8218,
+       49.724
+      ],
+      [
+       23.766,
+       49.7883
+      ],
+      [
+       23.3925,
+       52.1018
+      ],
+      [
+       23.7847,
+       56.9919
+      ],
+      [
+       23.8353,
+       57.0528
+      ],
+      [
+       23.9779,
+       57.115
+      ],
+      [
+       28.2833,
+       57.9948
+      ],
+      [
+       28.4657,
+       57.9827
+      ],
+      [
+       28.6088,
+       57.9216
+      ],
+      [
+       32.3383,
+       54.8445
+      ],
+      [
+       33.2789,
+       50.2212
+      ],
+      [
+       33.2568,
+       50.1273
+      ],
+      [
+       33.2011,
+       50.0746
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "azov",
+   "title": "Sea of Azov and the Donbas",
+   "time": "26 September - October 1941",
+   "narrative": "With Kyiv taken, Army Group South advanced east and south towards the Donbas industrial region and the Crimea. On 26 September two Soviet armies of the Southern Front attacked on the northern shore of the Sea of Azov against elements of the German 11th Army, which was advancing into the Crimea. On 1 October Kleist's 1st Panzer Army swept south to encircle them. By 7 October the Soviet 9th and 18th Armies were cut off, and four days later they were destroyed, with 106,332 men captured. Two-thirds of the Southern Front's troops were dead or captured in four days. That opened the way to Kharkov, taken on 24 October, and the Donbas the same month.",
+   "positions": {
+    "pg1": {
+     "at": [
+      36.0,
+      47.9
+     ]
+    },
+    "agsn": {
+     "at": [
+      36.231,
+      49.992
+     ]
+    },
+    "agss": {
+     "state": "hidden"
+    },
+    "a11": {
+     "at": [
+      33.8,
+      45.95
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pg1",
+     "type": "advance",
+     "path": [
+      [
+       32.6,
+       50.1
+      ],
+      [
+       34.5,
+       49.0
+      ],
+      [
+       36.0,
+       47.9
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "agsn",
+     "type": "advance",
+     "path": [
+      [
+       29.7,
+       50.3
+      ],
+      [
+       32.0,
+       50.0
+      ],
+      [
+       34.0,
+       50.2
+      ],
+      [
+       36.231,
+       49.992
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "a11",
+     "type": "advance",
+     "path": [
+      [
+       33.55,
+       46.5
+      ],
+      [
+       33.693,
+       46.162
+      ],
+      [
+       33.8,
+       45.95
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 9,
+    "end": {
+     "year": 1941,
+     "month": 10
+    }
+   },
+   "entities": [
+    {
+     "name": "Army Group South",
+     "wikidata": "Q266893",
+     "role": "axis group",
+     "show": false
+    }
+   ],
+   "features": {
+    "agsroute": {
+     "line": [
+      [
+       23.0,
+       50.6
+      ],
+      [
+       23.5008,
+       50.5887
+      ],
+      [
+       24.0014,
+       50.5752
+      ],
+      [
+       24.5016,
+       50.5596
+      ],
+      [
+       25.0015,
+       50.5419
+      ],
+      [
+       25.501,
+       50.522
+      ],
+      [
+       26.0,
+       50.5
+      ],
+      [
+       26.5304,
+       50.4786
+      ],
+      [
+       27.0602,
+       50.4548
+      ],
+      [
+       27.5895,
+       50.4287
+      ],
+      [
+       28.1182,
+       50.4001
+      ],
+      [
+       28.6462,
+       50.3691
+      ],
+      [
+       29.1735,
+       50.3357
+      ],
+      [
+       29.7,
+       50.3
+      ],
+      [
+       29.8687,
+       50.0002
+      ],
+      [
+       30.0354,
+       49.7002
+      ],
+      [
+       30.2,
+       49.4
+      ],
+      [
+       30.3574,
+       49.1279
+      ],
+      [
+       30.513,
+       48.8555
+      ],
+      [
+       30.667,
+       48.583
+      ],
+      [
+       31.1188,
+       48.6686
+      ],
+      [
+       31.5721,
+       48.7525
+      ],
+      [
+       32.0269,
+       48.8346
+      ],
+      [
+       32.4831,
+       48.9149
+      ],
+      [
+       32.9409,
+       48.9933
+      ],
+      [
+       33.4,
+       49.07
+      ],
+      [
+       33.3017,
+       49.3526
+      ],
+      [
+       33.2023,
+       49.6352
+      ],
+      [
+       33.1018,
+       49.9176
+      ],
+      [
+       33.0,
+       50.2
+      ],
+      [
+       33.3077,
+       49.952
+      ],
+      [
+       33.6123,
+       49.7031
+      ],
+      [
+       33.9138,
+       49.4535
+      ],
+      [
+       34.2122,
+       49.2031
+      ],
+      [
+       34.5076,
+       48.9519
+      ],
+      [
+       34.8,
+       48.7
+      ],
+      [
+       35.1035,
+       48.5012
+      ],
+      [
+       35.4047,
+       48.3016
+      ],
+      [
+       35.7035,
+       48.1012
+      ],
+      [
+       36.0,
+       47.9
+      ]
+     ]
+    },
+    "kharkiv": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "axiszone": {
+     "area": [
+      [
+       [
+        33.712,
+        46.0277
+       ],
+       [
+        33.5746,
+        46.0549
+       ],
+       [
+        30.1181,
+        47.7734
+       ],
+       [
+        30.0047,
+        47.7753
+       ],
+       [
+        29.9748,
+        47.7833
+       ],
+       [
+        29.8459,
+        47.8004
+       ],
+       [
+        23.8974,
+        49.6347
+       ],
+       [
+        23.7757,
+        49.6899
+       ],
+       [
+        23.6852,
+        49.8203
+       ],
+       [
+        23.3194,
+        52.1036
+       ],
+       [
+        23.7048,
+        57.003
+       ],
+       [
+        23.8813,
+        57.1381
+       ],
+       [
+        28.6253,
+        58.6001
+       ],
+       [
+        29.5756,
+        59.7244
+       ],
+       [
+        29.7745,
+        59.8184
+       ],
+       [
+        30.0474,
+        59.8138
+       ],
+       [
+        30.2027,
+        59.745
+       ],
+       [
+        30.2558,
+        59.6444
+       ],
+       [
+        30.1888,
+        58.8702
+       ],
+       [
+        30.2258,
+        58.8519
+       ],
+       [
+        34.3732,
+        54.5605
+       ],
+       [
+        34.8306,
+        50.9252
+       ],
+       [
+        36.4416,
+        50.1717
+       ],
+       [
+        36.5627,
+        50.0636
+       ],
+       [
+        36.3344,
+        47.8836
+       ],
+       [
+        36.2199,
+        47.7305
+       ],
+       [
+        35.9786,
+        47.6756
+       ],
+       [
+        35.9711,
+        47.6757
+       ],
+       [
+        33.8391,
+        46.0729
+       ]
+      ]
+     ]
+    },
+    "occupied": {
+     "active": true,
+     "area": [
+      [
+       36.2673,
+       47.8868
+      ],
+      [
+       36.1791,
+       47.7662
+      ],
+      [
+       36.0424,
+       47.7225
+      ],
+      [
+       35.9407,
+       47.7248
+      ],
+      [
+       30.6256,
+       48.4053
+      ],
+      [
+       23.9665,
+       49.6672
+      ],
+      [
+       23.8217,
+       49.7241
+      ],
+      [
+       23.7545,
+       49.8247
+      ],
+      [
+       23.3925,
+       52.1018
+      ],
+      [
+       23.776,
+       56.9588
+      ],
+      [
+       23.8753,
+       57.0783
+      ],
+      [
+       28.223,
+       57.9869
+      ],
+      [
+       28.4064,
+       57.9927
+      ],
+      [
+       28.6086,
+       57.9216
+      ],
+      [
+       32.3166,
+       54.8718
+      ],
+      [
+       36.4817,
+       50.0718
+      ],
+      [
+       36.5098,
+       49.978
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "typhoon",
+   "title": "Operation Typhoon",
+   "time": "30 September - October 1941",
+   "narrative": "After Kyiv the Red Army no longer outnumbered the Germans, and Stalin could field 800,000 men in 83 divisions at Moscow, of which no more than 25 were fully effective. Operation Typhoon began on 30 September. The 2nd Panzer Group, returning from the south, took Oryol, and three days later pushed on to Bryansk, where the Soviet 3rd and 13th Armies were encircled. To the north, the 3rd and 4th Panzer Groups took Vyazma and trapped four armies. The pocket yielded over 500,000 prisoners, bringing the total since the invasion to three million, and left the Soviets 90,000 men and 150 tanks for Moscow's defence. On 13 October 3rd Panzer Group came within 140 kilometres, and Moscow was put under martial law.",
+   "positions": {
+    "pg1": {
+     "state": "hidden"
+    },
+    "pg2": {
+     "at": [
+      36.1,
+      52.968
+     ]
+    },
+    "agc": {
+     "at": [
+      34.285,
+      55.21
+     ]
+    },
+    "mos": {
+     "at": [
+      36.7,
+      55.7
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "pg2",
+     "type": "advance",
+     "path": [
+      [
+       33.0,
+       50.2
+      ],
+      [
+       34.5,
+       51.6
+      ],
+      [
+       36.1,
+       52.968
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "agc",
+     "type": "advance",
+     "path": [
+      [
+       32.5,
+       54.7
+      ],
+      [
+       33.2,
+       54.9
+      ],
+      [
+       34.285,
+       55.21
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 10
+   },
+   "entities": [
+    {
+     "name": "Battle of Moscow",
+     "wikidata": "Q151290",
+     "role": "Typhoon was its German offensive"
+    },
+    {
+     "name": "Battle of Bryansk",
+     "wikidata": "Q4870577",
+     "role": "encirclement battle"
+    }
+   ],
+   "features": {
+    "agcroute": {
+     "line": [
+      [
+       22.9,
+       52.3
+      ],
+      [
+       23.2934,
+       52.1977
+      ],
+      [
+       23.685,
+       52.094
+      ],
+      [
+       24.1325,
+       52.2981
+      ],
+      [
+       24.5842,
+       52.5005
+      ],
+      [
+       25.04,
+       52.7011
+      ],
+      [
+       25.5,
+       52.9
+      ],
+      [
+       25.9047,
+       53.1032
+      ],
+      [
+       26.3132,
+       53.3051
+      ],
+      [
+       26.7255,
+       53.5055
+      ],
+      [
+       27.1418,
+       53.7045
+      ],
+      [
+       27.562,
+       53.902
+      ],
+      [
+       28.1185,
+       53.9804
+      ],
+      [
+       28.677,
+       54.0562
+      ],
+      [
+       29.2375,
+       54.1294
+      ],
+      [
+       29.8,
+       54.2
+      ],
+      [
+       30.3552,
+       54.3496
+      ],
+      [
+       30.9145,
+       54.4967
+      ],
+      [
+       31.4778,
+       54.6412
+      ],
+      [
+       32.045,
+       54.783
+      ],
+      [
+       32.6005,
+       54.8936
+      ],
+      [
+       33.159,
+       55.0016
+      ],
+      [
+       33.7206,
+       55.1071
+      ],
+      [
+       34.285,
+       55.21
+      ]
+     ]
+    },
+    "oryol": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "bryansk": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "vyazma": {
+     "active": true,
+     "state": "captured",
+     "by": "de"
+    },
+    "axiszone": {
+     "area": [
+      [
+       [
+        33.5746,
+        46.0549
+       ],
+       [
+        30.1181,
+        47.7734
+       ],
+       [
+        30.0047,
+        47.7753
+       ],
+       [
+        29.9748,
+        47.7833
+       ],
+       [
+        29.8459,
+        47.8004
+       ],
+       [
+        23.8974,
+        49.6347
+       ],
+       [
+        23.7757,
+        49.6899
+       ],
+       [
+        23.6852,
+        49.8203
+       ],
+       [
+        23.3194,
+        52.1036
+       ],
+       [
+        23.7048,
+        57.003
+       ],
+       [
+        23.8813,
+        57.1381
+       ],
+       [
+        28.6253,
+        58.6001
+       ],
+       [
+        29.5756,
+        59.7244
+       ],
+       [
+        29.7745,
+        59.8184
+       ],
+       [
+        30.0474,
+        59.8138
+       ],
+       [
+        30.2027,
+        59.745
+       ],
+       [
+        30.2558,
+        59.6444
+       ],
+       [
+        30.1888,
+        58.8702
+       ],
+       [
+        30.2258,
+        58.8519
+       ],
+       [
+        33.6406,
+        55.3185
+       ],
+       [
+        34.2446,
+        55.4337
+       ],
+       [
+        34.477,
+        55.4065
+       ],
+       [
+        34.6396,
+        55.3085
+       ],
+       [
+        36.4399,
+        53.0614
+       ],
+       [
+        36.4733,
+        52.9665
+       ],
+       [
+        36.4372,
+        52.872
+       ],
+       [
+        34.9459,
+        50.8713
+       ],
+       [
+        36.4416,
+        50.1717
+       ],
+       [
+        36.5627,
+        50.0636
+       ],
+       [
+        36.3344,
+        47.8836
+       ],
+       [
+        36.2199,
+        47.7305
+       ],
+       [
+        35.9786,
+        47.6756
+       ],
+       [
+        35.9711,
+        47.6757
+       ],
+       [
+        33.8391,
+        46.0729
+       ],
+       [
+        33.712,
+        46.0277
+       ]
+      ]
+     ]
+    },
+    "occupied": {
+     "active": true,
+     "area": [
+      [
+       36.2672,
+       47.8868
+      ],
+      [
+       36.1791,
+       47.7662
+      ],
+      [
+       36.0918,
+       47.7311
+      ],
+      [
+       35.9407,
+       47.7248
+      ],
+      [
+       30.6257,
+       48.4052
+      ],
+      [
+       23.9665,
+       49.6672
+      ],
+      [
+       23.8217,
+       49.7241
+      ],
+      [
+       23.7545,
+       49.8247
+      ],
+      [
+       23.3925,
+       52.1018
+      ],
+      [
+       23.7759,
+       56.9588
+      ],
+      [
+       23.8753,
+       57.0783
+      ],
+      [
+       28.223,
+       57.9869
+      ],
+      [
+       28.4156,
+       57.9915
+      ],
+      [
+       34.5353,
+       55.3196
+      ],
+      [
+       36.3911,
+       53.0085
+      ],
+      [
+       36.5106,
+       49.9964
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "mud",
+   "title": "Mud, a pause and the last push",
+   "time": "October - November 1941",
+   "narrative": "Almost from the start of Typhoon the weather worsened: rain and then snow turned the unpaved roads to mud, which slowed the Germans, while the Soviet T-34, with its wider tracks, coped better. Supply deteriorated and on 31 October the army command halted Typhoon to reorganise. In little over a month the Soviets raised eleven new armies, including 30 divisions of Siberian troops freed from the Far East after intelligence said Japan was no threat, and over 1,000 tanks and 1,000 aircraft arrived. When the ground froze the Germans resumed on 15 November, with only 135,000 of 600,000 trucks still running. In the south, near Tula, Siberian units with the 49th and 50th Armies inflicted a defeat on the 2nd Panzer Group on 22 November. In the north, 4th Panzer Group pushed the Soviet 16th Army back and crossed the Moscow Canal.",
+   "positions": {
+    "agc": {
+     "at": [
+      36.021,
+      55.506
+     ]
+    },
+    "pg2": {
+     "at": [
+      37.0,
+      53.6
+     ]
+    },
+    "mos": {
+     "at": [
+      37.35,
+      55.76
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "agc",
+     "type": "advance",
+     "path": [
+      [
+       34.285,
+       55.21
+      ],
+      [
+       36.021,
+       55.506
+      ]
+     ]
+    },
+    {
+     "unit": "pg2",
+     "type": "advance",
+     "path": [
+      [
+       36.1,
+       52.968
+      ],
+      [
+       36.5,
+       53.2
+      ],
+      [
+       37.0,
+       53.6
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "mos",
+     "type": "retreat",
+     "path": [
+      [
+       36.7,
+       55.7
+      ],
+      [
+       37.35,
+       55.76
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 10,
+    "end": {
+     "year": 1941,
+     "month": 11
+    }
+   },
+   "entities": [
+    {
+     "name": "Georgy Zhukov",
+     "wikidata": "Q124617",
+     "role": "Soviet commander at Moscow"
+    },
+    {
+     "name": "Moscow",
+     "wikidata": "Q649",
+     "role": "Soviet capital"
+    }
+   ],
+   "features": {
+    "tula": {
+     "active": true,
+     "state": "contested"
+    },
+    "mozhaysk": {
+     "active": true
+    },
+    "axiszone": {
+     "area": [
+      [
+       [
+        30.1181,
+        47.7734
+       ],
+       [
+        30.0047,
+        47.7753
+       ],
+       [
+        29.9748,
+        47.7833
+       ],
+       [
+        29.8459,
+        47.8004
+       ],
+       [
+        23.8974,
+        49.6347
+       ],
+       [
+        23.7757,
+        49.6899
+       ],
+       [
+        23.6852,
+        49.8203
+       ],
+       [
+        23.3194,
+        52.1036
+       ],
+       [
+        23.7048,
+        57.003
+       ],
+       [
+        23.8813,
+        57.1381
+       ],
+       [
+        28.6253,
+        58.6001
+       ],
+       [
+        29.5756,
+        59.7244
+       ],
+       [
+        29.7745,
+        59.8184
+       ],
+       [
+        30.0474,
+        59.8138
+       ],
+       [
+        30.2027,
+        59.745
+       ],
+       [
+        30.2558,
+        59.6444
+       ],
+       [
+        30.1888,
+        58.8702
+       ],
+       [
+        30.2258,
+        58.8519
+       ],
+       [
+        33.6406,
+        55.3185
+       ],
+       [
+        34.1356,
+        55.4129
+       ],
+       [
+        34.1665,
+        55.4245
+       ],
+       [
+        35.9872,
+        55.73
+       ],
+       [
+        36.2754,
+        55.6789
+       ],
+       [
+        36.4013,
+        55.5711
+       ],
+       [
+        37.3777,
+        53.6182
+       ],
+       [
+        37.2859,
+        53.4528
+       ],
+       [
+        36.4179,
+        52.8462
+       ],
+       [
+        34.9459,
+        50.8713
+       ],
+       [
+        36.4416,
+        50.1717
+       ],
+       [
+        36.5627,
+        50.0636
+       ],
+       [
+        36.3344,
+        47.8836
+       ],
+       [
+        36.2199,
+        47.7305
+       ],
+       [
+        35.9786,
+        47.6756
+       ],
+       [
+        35.9711,
+        47.6757
+       ],
+       [
+        33.8391,
+        46.0729
+       ],
+       [
+        33.712,
+        46.0277
+       ],
+       [
+        33.5746,
+        46.0549
+       ]
+      ]
+     ]
+    },
+    "agcroute": {
+     "line": [
+      [
+       22.9,
+       52.3
+      ],
+      [
+       23.2934,
+       52.1977
+      ],
+      [
+       23.685,
+       52.094
+      ],
+      [
+       24.1325,
+       52.2981
+      ],
+      [
+       24.5842,
+       52.5005
+      ],
+      [
+       25.04,
+       52.7011
+      ],
+      [
+       25.5,
+       52.9
+      ],
+      [
+       25.9047,
+       53.1032
+      ],
+      [
+       26.3132,
+       53.3051
+      ],
+      [
+       26.7255,
+       53.5055
+      ],
+      [
+       27.1418,
+       53.7045
+      ],
+      [
+       27.562,
+       53.902
+      ],
+      [
+       28.1185,
+       53.9804
+      ],
+      [
+       28.677,
+       54.0562
+      ],
+      [
+       29.2375,
+       54.1294
+      ],
+      [
+       29.8,
+       54.2
+      ],
+      [
+       30.3552,
+       54.3496
+      ],
+      [
+       30.9145,
+       54.4967
+      ],
+      [
+       31.4778,
+       54.6412
+      ],
+      [
+       32.045,
+       54.783
+      ],
+      [
+       32.6005,
+       54.8936
+      ],
+      [
+       33.159,
+       55.0016
+      ],
+      [
+       33.7206,
+       55.1071
+      ],
+      [
+       34.285,
+       55.21
+      ],
+      [
+       34.8608,
+       55.3114
+      ],
+      [
+       35.4395,
+       55.4101
+      ],
+      [
+       36.021,
+       55.506
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "moscow",
+   "title": "At the gates of Moscow",
+   "time": "2-5 December 1941",
+   "narrative": "On 2 December part of the 258th Infantry Division advanced to within 24 kilometres of Moscow, and a reconnaissance battalion reached Khimki, about 8 kilometres from the city and some 30 kilometres from the Kremlin, the closest German approach to Moscow. The Wehrmacht was not equipped for severe winter warfare, and weather had largely grounded the Luftwaffe. Newly created Soviet units of over 500,000 men halted the offensive by 5 December, and the same day a counterattack of some 1.1 million men and 58 divisions began. It halted on 7 January 1942, having pushed the German armies back 100 to 250 kilometres. The German Army's invasion had cost over 830,000 men, and on 19 December Hitler relieved Brauchitsch and took command himself.",
+   "positions": {
+    "agc": {
+     "at": [
+      37.0,
+      55.82
+     ]
+    },
+    "mos": {
+     "at": [
+      37.2,
+      55.78
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "agc",
+     "type": "advance",
+     "path": [
+      [
+       36.021,
+       55.506
+      ],
+      [
+       37.0,
+       55.82
+      ]
+     ]
+    },
+    {
+     "unit": "mos",
+     "type": "attack",
+     "path": [
+      [
+       37.35,
+       55.76
+      ],
+      [
+       37.2,
+       55.78
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 12
+   },
+   "entities": [
+    {
+     "name": "Battle of Moscow",
+     "wikidata": "Q151290",
+     "role": "battle won by the Soviet side"
+    },
+    {
+     "name": "Georgy Zhukov",
+     "wikidata": "Q124617",
+     "role": "Soviet commander"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "repelled the attack",
+     "show": true
+    }
+   ],
+   "features": {
+    "axiszone": {
+     "area": [
+      [
+       [
+        30.0047,
+        47.7753
+       ],
+       [
+        29.9748,
+        47.7833
+       ],
+       [
+        29.8459,
+        47.8004
+       ],
+       [
+        23.8974,
+        49.6347
+       ],
+       [
+        23.7757,
+        49.6899
+       ],
+       [
+        23.6852,
+        49.8203
+       ],
+       [
+        23.3194,
+        52.1036
+       ],
+       [
+        23.7048,
+        57.003
+       ],
+       [
+        23.8813,
+        57.1381
+       ],
+       [
+        28.6253,
+        58.6001
+       ],
+       [
+        29.5756,
+        59.7244
+       ],
+       [
+        29.7745,
+        59.8184
+       ],
+       [
+        30.0474,
+        59.8138
+       ],
+       [
+        30.2027,
+        59.745
+       ],
+       [
+        30.2558,
+        59.6444
+       ],
+       [
+        30.1888,
+        58.8702
+       ],
+       [
+        30.2258,
+        58.8519
+       ],
+       [
+        33.6406,
+        55.3185
+       ],
+       [
+        34.1356,
+        55.4129
+       ],
+       [
+        34.1665,
+        55.4245
+       ],
+       [
+        35.9872,
+        55.73
+       ],
+       [
+        36.1367,
+        55.7035
+       ],
+       [
+        36.955,
+        55.8874
+       ],
+       [
+        37.0545,
+        55.8851
+       ],
+       [
+        37.121,
+        55.8436
+       ],
+       [
+        37.1145,
+        55.7878
+       ],
+       [
+        37.0624,
+        55.7572
+       ],
+       [
+        36.4124,
+        55.5488
+       ],
+       [
+        37.3777,
+        53.6182
+       ],
+       [
+        37.2859,
+        53.4528
+       ],
+       [
+        36.4179,
+        52.8462
+       ],
+       [
+        34.9459,
+        50.8713
+       ],
+       [
+        36.4416,
+        50.1717
+       ],
+       [
+        36.5627,
+        50.0636
+       ],
+       [
+        36.3344,
+        47.8836
+       ],
+       [
+        36.2199,
+        47.7305
+       ],
+       [
+        35.9786,
+        47.6756
+       ],
+       [
+        35.9711,
+        47.6757
+       ],
+       [
+        33.8391,
+        46.0729
+       ],
+       [
+        33.712,
+        46.0277
+       ],
+       [
+        33.5746,
+        46.0549
+       ],
+       [
+        30.1181,
+        47.7734
+       ]
+      ]
+     ]
+    },
+    "khimki": {
+     "active": true,
+     "state": "contested"
+    },
+    "moscow": {
+     "active": true,
+     "state": "held"
+    },
+    "agcroute": {
+     "line": [
+      [
+       22.9,
+       52.3
+      ],
+      [
+       23.2934,
+       52.1977
+      ],
+      [
+       23.685,
+       52.094
+      ],
+      [
+       24.1325,
+       52.2981
+      ],
+      [
+       24.5842,
+       52.5005
+      ],
+      [
+       25.04,
+       52.7011
+      ],
+      [
+       25.5,
+       52.9
+      ],
+      [
+       25.9047,
+       53.1032
+      ],
+      [
+       26.3132,
+       53.3051
+      ],
+      [
+       26.7255,
+       53.5055
+      ],
+      [
+       27.1418,
+       53.7045
+      ],
+      [
+       27.562,
+       53.902
+      ],
+      [
+       28.1185,
+       53.9804
+      ],
+      [
+       28.677,
+       54.0562
+      ],
+      [
+       29.2375,
+       54.1294
+      ],
+      [
+       29.8,
+       54.2
+      ],
+      [
+       30.3552,
+       54.3496
+      ],
+      [
+       30.9145,
+       54.4967
+      ],
+      [
+       31.4778,
+       54.6412
+      ],
+      [
+       32.045,
+       54.783
+      ],
+      [
+       32.6005,
+       54.8936
+      ],
+      [
+       33.159,
+       55.0016
+      ],
+      [
+       33.7206,
+       55.1071
+      ],
+      [
+       34.285,
+       55.21
+      ],
+      [
+       34.8608,
+       55.3114
+      ],
+      [
+       35.4395,
+       55.4101
+      ],
+      [
+       36.021,
+       55.506
+      ],
+      [
+       36.5085,
+       55.664
+      ],
+      [
+       37.0,
+       55.82
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 export const meta = {
   name: 'story-wave',
   description: 'A wave of new map stories: author, reviewer (one redo on REDO), the story-fact-checker in fix mode on every story, and for sensitive items an independent audit (report check + adjudicator) and a targeted fix',
-  whenToUse: 'New map stories from catalogue items. args: {wide: [...items], battles: [...items], check: {model: "opus"|"sonnet"}, end_year: 2000}; items come from `catalogue emit` (slug, qid, name, kind, span, scope, description, note, sensitive, pacific, deep)',
+  whenToUse: 'New map stories from catalogue items. args: {wide: [...items], battles: [...items], check: {model: "opus"|"sonnet"}, end_year: 2000}; items come from `catalogue emit` (slug, qid, name, kind, span, scope, description, note, review_note, sensitive, pacific, deep)',
   phases: [
     { title: 'Wide stories', detail: 'wide-story-author then wide-story-reviewer' },
     { title: 'Battles', detail: 'battle-author then battle-reviewer' },
@@ -72,7 +72,7 @@ function rules(w) {
 
 function focus(w, extra) {
   return [w.sensitive ? SENSITIVE + ' Check every step for this.' : null, w.deep ? DEEP + " Check each step's year against the article's dates." : null,
-    `The story must end by ${END}. Resolve every \`hints\` lead or say why it stands.`, extra].filter(Boolean).join(' ')
+    `The story must end by ${END}. Resolve every \`hints\` lead or say why it stands.`, w.review_note, extra].filter(Boolean).join(' ')
 }
 
 function spec(w, kind) {

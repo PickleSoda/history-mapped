@@ -1,0 +1,6155 @@
+{
+ "schema": 3,
+ "slug": "russian-civil-war",
+ "kind": "war",
+ "entity": {
+  "name": "Russian Civil War",
+  "wikidata": "Q79911"
+ },
+ "title": "Russian Civil War, 1917-1922",
+ "date_label": "1917-1922",
+ "year": 1917,
+ "period": {
+  "start": {
+   "year": 1917,
+   "month": 11
+  },
+  "end": {
+   "year": 1922,
+   "month": 10
+  }
+ },
+ "camera": {
+  "center": [
+   60.0,
+   54.0
+  ],
+  "zoom": 2.6
+ },
+ "intro": "The Russian Civil War was a multi-party civil war in the former Russian Empire that began after the Bolsheviks overthrew the Provisional Government in the October Revolution of 1917 and became a full-scale war in May-June 1918. Its two main sides were the Red Army, fighting for a Bolshevik-led socialist state under Lenin, and the White movement, led mainly by right-leaning officers of the old army and united around Kolchak. Anarchists of the Makhnovshchina, Left Socialist-Revolutionaries, national independence movements and foreign powers also took part. This story follows the White fronts on the Don and Kuban, in Siberia, in the Baltic and in the Crimea until the Red Army's victory at Vladivostok.",
+ "outcome": "Bolshevik victory; the RSFSR and later the Soviet Union emerged over most of the former empire, at a cost of millions of lives.",
+ "uncertainty": "Marches, unit positions, 1919 fronts, Wrangel's Taurida position, the legion's railway and shaded areas are reconstructed. Unattributed figures give peak strengths of 5,498,000 Red and 1,023,000 White, and losses of 939,755 Red killed and missing and 650,000 White killed; Soviet demographer Boris Urlanis estimated 300,000 killed in action in this war and the Polish-Soviet War, and 450,000 military dead of disease. As many as 10 million people died as a result of the war, mostly civilians; casualties are also put at 7 to 12 million. Western historians have no consensus on Red Terror deaths: estimates run from 50,000 to 200,000 executed, most about 100,000; Robert Conquest gives 140,000 shot, Jonathan Smele perhaps less than half that, Vadim Erlikhman at least 1,200,000 victims and Sergei Volkov 2 million, which other major scholars do not appear to have confirmed. An unattributed estimate puts the White Terror at about 300,000 killed. Unattributed figures give about a thousand Kronstadt rebels killed in battle and another thousand executed in the following weeks; another account has hundreds of prisoners killed in Kronstadt and hundreds more shot when the Petrograd jails were full. Kursk's recapture is dated 15 November, or two days after Kastornoye fell that day. Wrangel is also named Denikin's chief of staff in 1919. One account puts the Makhno alliance and Wrangel's retreat before the harvest ahead of his attack north, to exploit Red defeats late in the Polish-Soviet War.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Red forces",
+   "style": "fill"
+  },
+  {
+   "swatch": "#f8fafc",
+   "label": "White forces",
+   "style": "fill"
+  },
+  {
+   "swatch": "#171717",
+   "label": "Insurgent Army (Makhno)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#16a34a",
+   "label": "Czechoslovak Legion",
+   "style": "fill"
+  },
+  {
+   "swatch": "#475569",
+   "label": "Marches and voyages (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Russian Civil War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Russian_Civil_War",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "reds",
+   "name": "Red Army / RSFSR",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Russian Soviet Federative Socialist Republic",
+    "wikidata": "Q2184"
+   }
+  },
+  {
+   "id": "whites",
+   "name": "White movement",
+   "color": "#e2e8f0",
+   "polity": {
+    "name": "White movement",
+    "wikidata": "Q104309"
+   }
+  },
+  {
+   "id": "makhno",
+   "name": "Insurgent Army (Makhno)",
+   "color": "#171717",
+   "polity": {
+    "name": "Makhnovshchina",
+    "wikidata": "Q1436243"
+   }
+  },
+  {
+   "id": "czech",
+   "name": "Czechoslovak Legion",
+   "color": "#16a34a"
+  }
+ ],
+ "units": [
+  {
+   "id": "white-vol",
+   "side": "whites",
+   "kind": "army",
+   "label": "Volunteer Army / Armed Forces of South Russia"
+  },
+  {
+   "id": "white-cauc",
+   "side": "whites",
+   "kind": "army",
+   "label": "Caucasian Army (Wrangel)"
+  },
+  {
+   "id": "white-east",
+   "side": "whites",
+   "kind": "army",
+   "label": "Eastern White armies (Kolchak)"
+  },
+  {
+   "id": "white-nw",
+   "side": "whites",
+   "kind": "army",
+   "label": "Northwestern Army (Yudenich)"
+  },
+  {
+   "id": "white-crimea",
+   "side": "whites",
+   "kind": "army",
+   "label": "Wrangel's army"
+  },
+  {
+   "id": "white-fleet",
+   "side": "whites",
+   "kind": "fleet",
+   "label": "Evacuation ships"
+  },
+  {
+   "id": "red-south",
+   "side": "reds",
+   "kind": "army",
+   "label": "Red Southern Front"
+  },
+  {
+   "id": "red-east",
+   "side": "reds",
+   "kind": "army",
+   "label": "Red Eastern Front"
+  },
+  {
+   "id": "red-north",
+   "side": "reds",
+   "kind": "army",
+   "label": "Red forces at Petrograd"
+  },
+  {
+   "id": "red-far",
+   "side": "reds",
+   "kind": "army",
+   "label": "Far Eastern Republic army"
+  },
+  {
+   "id": "makhno",
+   "side": "makhno",
+   "kind": "army",
+   "label": "Insurgent Army"
+  },
+  {
+   "id": "czech",
+   "side": "czech",
+   "kind": "army",
+   "label": "Czechoslovak Legion"
+  }
+ ],
+ "features": [
+  {
+   "id": "petrograd",
+   "kind": "city",
+   "label": "Petrograd",
+   "at": [
+    30.316,
+    59.939
+   ],
+   "active": false,
+   "entity": {
+    "name": "Saint Petersburg",
+    "wikidata": "Q656"
+   }
+  },
+  {
+   "id": "novocherkassk",
+   "kind": "city",
+   "label": "Novocherkassk",
+   "at": [
+    40.102,
+    47.411
+   ],
+   "active": false,
+   "entity": {
+    "name": "Novocherkassk",
+    "wikidata": "Q175452"
+   }
+  },
+  {
+   "id": "rostov",
+   "kind": "city",
+   "label": "Rostov",
+   "at": [
+    39.72,
+    47.222
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rostov-on-Don",
+    "wikidata": "Q908"
+   }
+  },
+  {
+   "id": "krasnodar",
+   "kind": "city",
+   "label": "Yekaterinodar",
+   "at": [
+    38.977,
+    45.035
+   ],
+   "active": false,
+   "entity": {
+    "name": "Krasnodar",
+    "wikidata": "Q3646"
+   }
+  },
+  {
+   "id": "novorossiysk",
+   "kind": "port",
+   "label": "Novorossiysk",
+   "at": [
+    37.769,
+    44.724
+   ],
+   "active": false,
+   "entity": {
+    "name": "Novorossiysk",
+    "wikidata": "Q15760"
+   }
+  },
+  {
+   "id": "samara",
+   "kind": "city",
+   "label": "Samara",
+   "at": [
+    50.101,
+    53.196
+   ],
+   "active": false,
+   "entity": {
+    "name": "Samara",
+    "wikidata": "Q894"
+   }
+  },
+  {
+   "id": "ufa",
+   "kind": "city",
+   "label": "Ufa",
+   "at": [
+    55.947,
+    54.726
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ufa",
+    "wikidata": "Q911"
+   }
+  },
+  {
+   "id": "yekaterinburg",
+   "kind": "city",
+   "label": "Yekaterinburg",
+   "at": [
+    60.601,
+    56.838
+   ],
+   "active": false,
+   "entity": {
+    "name": "Yekaterinburg",
+    "wikidata": "Q887"
+   }
+  },
+  {
+   "id": "omsk",
+   "kind": "city",
+   "label": "Omsk",
+   "at": [
+    73.372,
+    54.991
+   ],
+   "active": false,
+   "entity": {
+    "name": "Omsk",
+    "wikidata": "Q898"
+   }
+  },
+  {
+   "id": "kazan",
+   "kind": "city",
+   "label": "Kazan",
+   "at": [
+    49.112,
+    55.795
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kazan",
+    "wikidata": "Q900"
+   }
+  },
+  {
+   "id": "ulyanovsk",
+   "kind": "city",
+   "label": "Simbirsk",
+   "at": [
+    48.403,
+    54.315
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ulyanovsk",
+    "wikidata": "Q5627"
+   }
+  },
+  {
+   "id": "kharkiv",
+   "kind": "city",
+   "label": "Kharkov",
+   "at": [
+    36.231,
+    49.992
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kharkiv",
+    "wikidata": "Q42308"
+   }
+  },
+  {
+   "id": "volgograd",
+   "kind": "city",
+   "label": "Tsaritsyn",
+   "at": [
+    44.515,
+    48.708
+   ],
+   "active": false,
+   "entity": {
+    "name": "Volgograd"
+   }
+  },
+  {
+   "id": "kyiv",
+   "kind": "city",
+   "label": "Kiev",
+   "at": [
+    30.524,
+    50.45
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kyiv",
+    "wikidata": "Q1899"
+   }
+  },
+  {
+   "id": "oryol",
+   "kind": "city",
+   "label": "Orel",
+   "at": [
+    36.1,
+    52.968
+   ],
+   "active": false,
+   "entity": {
+    "name": "Oryol",
+    "wikidata": "Q3118"
+   }
+  },
+  {
+   "id": "kursk",
+   "kind": "city",
+   "label": "Kursk",
+   "at": [
+    36.192,
+    51.727
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kursk",
+    "wikidata": "Q3159"
+   }
+  },
+  {
+   "id": "voronezh",
+   "kind": "city",
+   "label": "Voronezh",
+   "at": [
+    39.201,
+    51.661
+   ],
+   "active": false,
+   "entity": {
+    "name": "Voronezh",
+    "wikidata": "Q3426"
+   }
+  },
+  {
+   "id": "narva",
+   "kind": "city",
+   "label": "Narva",
+   "at": [
+    28.192,
+    59.377
+   ],
+   "active": false,
+   "entity": {
+    "name": "Narva",
+    "wikidata": "Q102158"
+   }
+  },
+  {
+   "id": "tallinn",
+   "kind": "port",
+   "label": "Tallinn",
+   "at": [
+    24.757,
+    59.437
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tallinn",
+    "wikidata": "Q1770"
+   }
+  },
+  {
+   "id": "irkutsk",
+   "kind": "city",
+   "label": "Irkutsk",
+   "at": [
+    104.28,
+    52.289
+   ],
+   "active": false,
+   "entity": {
+    "name": "Irkutsk",
+    "wikidata": "Q6576"
+   }
+  },
+  {
+   "id": "chita",
+   "kind": "city",
+   "label": "Chita",
+   "at": [
+    113.501,
+    52.033
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chita",
+    "wikidata": "Q53139"
+   }
+  },
+  {
+   "id": "murmansk",
+   "kind": "port",
+   "label": "Murmansk",
+   "at": [
+    33.075,
+    68.971
+   ],
+   "active": false,
+   "entity": {
+    "name": "Murmansk"
+   }
+  },
+  {
+   "id": "arkhangelsk",
+   "kind": "port",
+   "label": "Arkhangelsk",
+   "at": [
+    40.529,
+    64.541
+   ],
+   "active": false,
+   "entity": {
+    "name": "Arkhangelsk",
+    "wikidata": "Q1851"
+   }
+  },
+  {
+   "id": "sevastopol",
+   "kind": "port",
+   "label": "Sevastopol",
+   "at": [
+    33.522,
+    44.605
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sevastopol",
+    "wikidata": "Q7525"
+   }
+  },
+  {
+   "id": "perekop",
+   "kind": "city",
+   "label": "Perekop",
+   "at": [
+    33.694,
+    46.162
+   ],
+   "active": false,
+   "entity": {
+    "name": "Perekop",
+    "wikidata": "Q17682271"
+   }
+  },
+  {
+   "id": "constantinople",
+   "kind": "port",
+   "label": "Constantinople",
+   "at": [
+    28.976,
+    41.006
+   ],
+   "active": false,
+   "entity": {
+    "name": "Constantinople",
+    "wikidata": "Q16869"
+   }
+  },
+  {
+   "id": "kronstadt",
+   "kind": "port",
+   "label": "Kronstadt",
+   "at": [
+    29.775,
+    59.991
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kronstadt"
+   }
+  },
+  {
+   "id": "vladivostok",
+   "kind": "port",
+   "label": "Vladivostok",
+   "at": [
+    131.886,
+    43.115
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vladivostok",
+    "wikidata": "Q959"
+   }
+  },
+  {
+   "id": "ice-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Ice March, 1918",
+   "line": [
+    [
+     39.72,
+     47.222
+    ],
+    [
+     39.5628,
+     46.9668
+    ],
+    [
+     39.4071,
+     46.7114
+    ],
+    [
+     39.2528,
+     46.4558
+    ],
+    [
+     39.1,
+     46.2
+    ],
+    [
+     39.0327,
+     45.9334
+    ],
+    [
+     38.966,
+     45.6667
+    ],
+    [
+     38.9,
+     45.4
+    ],
+    [
+     38.97,
+     45.05
+    ],
+    [
+     39.1749,
+     45.2881
+    ],
+    [
+     39.3815,
+     45.5258
+    ],
+    [
+     39.5899,
+     45.7631
+    ],
+    [
+     39.8,
+     46.0
+    ],
+    [
+     39.874,
+     46.3528
+    ],
+    [
+     39.949,
+     46.7056
+    ],
+    [
+     40.025,
+     47.0583
+    ],
+    [
+     40.102,
+     47.411
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rail-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Czechoslovak Legion on the railway, 1918",
+   "line": [
+    [
+     50.101,
+     53.196
+    ],
+    [
+     50.6146,
+     53.3466
+    ],
+    [
+     51.1318,
+     53.495
+    ],
+    [
+     51.6526,
+     53.6411
+    ],
+    [
+     52.177,
+     53.785
+    ],
+    [
+     52.705,
+     53.9266
+    ],
+    [
+     53.2365,
+     54.0658
+    ],
+    [
+     53.7716,
+     54.2027
+    ],
+    [
+     54.3102,
+     54.3371
+    ],
+    [
+     54.8524,
+     54.4692
+    ],
+    [
+     55.398,
+     54.5988
+    ],
+    [
+     55.947,
+     54.726
+    ],
+    [
+     56.39,
+     54.9449
+    ],
+    [
+     56.8378,
+     55.1622
+    ],
+    [
+     57.2906,
+     55.3778
+    ],
+    [
+     57.7482,
+     55.5918
+    ],
+    [
+     58.2109,
+     55.804
+    ],
+    [
+     58.6786,
+     56.0144
+    ],
+    [
+     59.1514,
+     56.2231
+    ],
+    [
+     59.6294,
+     56.4299
+    ],
+    [
+     60.1126,
+     56.6349
+    ],
+    [
+     60.601,
+     56.838
+    ],
+    [
+     61.2343,
+     56.7807
+    ],
+    [
+     61.8657,
+     56.7202
+    ],
+    [
+     62.495,
+     56.6566
+    ],
+    [
+     63.1221,
+     56.5898
+    ],
+    [
+     63.7469,
+     56.5198
+    ],
+    [
+     64.3694,
+     56.4467
+    ],
+    [
+     64.9895,
+     56.3705
+    ],
+    [
+     65.607,
+     56.2912
+    ],
+    [
+     66.2219,
+     56.2089
+    ],
+    [
+     66.8342,
+     56.1235
+    ],
+    [
+     67.4436,
+     56.0351
+    ],
+    [
+     68.0503,
+     55.9438
+    ],
+    [
+     68.654,
+     55.8494
+    ],
+    [
+     69.2548,
+     55.7521
+    ],
+    [
+     69.8525,
+     55.6519
+    ],
+    [
+     70.4472,
+     55.5489
+    ],
+    [
+     71.0387,
+     55.4429
+    ],
+    [
+     71.6269,
+     55.3341
+    ],
+    [
+     72.212,
+     55.2225
+    ],
+    [
+     72.7937,
+     55.1081
+    ],
+    [
+     73.372,
+     54.991
+    ],
+    [
+     73.9669,
+     55.0153
+    ],
+    [
+     74.5624,
+     55.0366
+    ],
+    [
+     75.1586,
+     55.0551
+    ],
+    [
+     75.7553,
+     55.0706
+    ],
+    [
+     76.3523,
+     55.0832
+    ],
+    [
+     76.9498,
+     55.0929
+    ],
+    [
+     77.5474,
+     55.0997
+    ],
+    [
+     78.1452,
+     55.1035
+    ],
+    [
+     78.7431,
+     55.1045
+    ],
+    [
+     79.341,
+     55.1025
+    ],
+    [
+     79.9388,
+     55.0975
+    ],
+    [
+     80.5363,
+     55.0897
+    ],
+    [
+     81.1336,
+     55.0789
+    ],
+    [
+     81.7306,
+     55.0652
+    ],
+    [
+     82.3271,
+     55.0485
+    ],
+    [
+     82.923,
+     55.029
+    ],
+    [
+     83.5286,
+     55.1136
+    ],
+    [
+     84.1368,
+     55.1952
+    ],
+    [
+     84.7474,
+     55.2738
+    ],
+    [
+     85.3603,
+     55.3493
+    ],
+    [
+     85.9756,
+     55.4217
+    ],
+    [
+     86.5931,
+     55.491
+    ],
+    [
+     87.2127,
+     55.5572
+    ],
+    [
+     87.8343,
+     55.6203
+    ],
+    [
+     88.4579,
+     55.6802
+    ],
+    [
+     89.0834,
+     55.7369
+    ],
+    [
+     89.7106,
+     55.7905
+    ],
+    [
+     90.3396,
+     55.8409
+    ],
+    [
+     90.97,
+     55.888
+    ],
+    [
+     91.602,
+     55.9319
+    ],
+    [
+     92.2354,
+     55.9726
+    ],
+    [
+     92.87,
+     56.01
+    ],
+    [
+     93.4333,
+     55.8654
+    ],
+    [
+     93.9924,
+     55.7182
+    ],
+    [
+     94.5472,
+     55.5685
+    ],
+    [
+     95.0978,
+     55.4163
+    ],
+    [
+     95.6441,
+     55.2617
+    ],
+    [
+     96.1862,
+     55.1046
+    ],
+    [
+     96.724,
+     54.9452
+    ],
+    [
+     97.2575,
+     54.7834
+    ],
+    [
+     97.7867,
+     54.6193
+    ],
+    [
+     98.3117,
+     54.4528
+    ],
+    [
+     98.8323,
+     54.2842
+    ],
+    [
+     99.3487,
+     54.1133
+    ],
+    [
+     99.8608,
+     53.9402
+    ],
+    [
+     100.3687,
+     53.765
+    ],
+    [
+     100.8723,
+     53.5876
+    ],
+    [
+     101.3717,
+     53.4081
+    ],
+    [
+     101.8669,
+     53.2266
+    ],
+    [
+     102.3578,
+     53.043
+    ],
+    [
+     102.8446,
+     52.8574
+    ],
+    [
+     103.3272,
+     52.6699
+    ],
+    [
+     103.8057,
+     52.4804
+    ],
+    [
+     104.28,
+     52.289
+    ],
+    [
+     104.8215,
+     52.2136
+    ],
+    [
+     105.3611,
+     52.1358
+    ],
+    [
+     105.8988,
+     52.0555
+    ],
+    [
+     106.4346,
+     51.9727
+    ],
+    [
+     106.9683,
+     51.8876
+    ],
+    [
+     107.5,
+     51.8
+    ],
+    [
+     108.0425,
+     51.8338
+    ],
+    [
+     108.5858,
+     51.865
+    ],
+    [
+     109.1299,
+     51.8938
+    ],
+    [
+     109.6745,
+     51.92
+    ],
+    [
+     110.2198,
+     51.9437
+    ],
+    [
+     110.7657,
+     51.9649
+    ],
+    [
+     111.312,
+     51.9836
+    ],
+    [
+     111.8588,
+     51.9998
+    ],
+    [
+     112.4059,
+     52.0134
+    ],
+    [
+     112.9533,
+     52.0245
+    ],
+    [
+     113.501,
+     52.033
+    ],
+    [
+     114.0237,
+     52.1586
+    ],
+    [
+     114.5493,
+     52.2818
+    ],
+    [
+     115.0777,
+     52.4028
+    ],
+    [
+     115.6091,
+     52.5213
+    ],
+    [
+     116.1433,
+     52.6374
+    ],
+    [
+     116.6804,
+     52.7512
+    ],
+    [
+     117.2202,
+     52.8625
+    ],
+    [
+     117.7627,
+     52.9713
+    ],
+    [
+     118.308,
+     53.0777
+    ],
+    [
+     118.856,
+     53.1815
+    ],
+    [
+     119.4065,
+     53.2828
+    ],
+    [
+     119.9597,
+     53.3816
+    ],
+    [
+     120.5153,
+     53.4778
+    ],
+    [
+     121.0735,
+     53.5714
+    ],
+    [
+     121.6341,
+     53.6625
+    ],
+    [
+     122.1972,
+     53.7508
+    ],
+    [
+     122.7625,
+     53.8366
+    ],
+    [
+     123.3301,
+     53.9196
+    ],
+    [
+     123.9,
+     54.0
+    ],
+    [
+     124.303,
+     53.7699
+    ],
+    [
+     124.7015,
+     53.5386
+    ],
+    [
+     125.0957,
+     53.3059
+    ],
+    [
+     125.4856,
+     53.0719
+    ],
+    [
+     125.8713,
+     52.8366
+    ],
+    [
+     126.2528,
+     52.6001
+    ],
+    [
+     126.6302,
+     52.3624
+    ],
+    [
+     127.0036,
+     52.1236
+    ],
+    [
+     127.373,
+     51.8835
+    ],
+    [
+     127.7384,
+     51.6423
+    ],
+    [
+     128.1,
+     51.4
+    ],
+    [
+     128.5913,
+     51.2187
+    ],
+    [
+     129.0787,
+     51.0355
+    ],
+    [
+     129.5622,
+     50.8502
+    ],
+    [
+     130.0419,
+     50.6629
+    ],
+    [
+     130.5178,
+     50.4736
+    ],
+    [
+     130.9898,
+     50.2825
+    ],
+    [
+     131.4581,
+     50.0894
+    ],
+    [
+     131.9225,
+     49.8945
+    ],
+    [
+     132.3832,
+     49.6977
+    ],
+    [
+     132.8402,
+     49.4991
+    ],
+    [
+     133.2935,
+     49.2988
+    ],
+    [
+     133.7431,
+     49.0967
+    ],
+    [
+     134.189,
+     48.8928
+    ],
+    [
+     134.6313,
+     48.6872
+    ],
+    [
+     135.07,
+     48.48
+    ],
+    [
+     134.8648,
+     48.167
+    ],
+    [
+     134.662,
+     47.8536
+    ],
+    [
+     134.4617,
+     47.5399
+    ],
+    [
+     134.2638,
+     47.2259
+    ],
+    [
+     134.0682,
+     46.9115
+    ],
+    [
+     133.8749,
+     46.5967
+    ],
+    [
+     133.6838,
+     46.2817
+    ],
+    [
+     133.4949,
+     45.9663
+    ],
+    [
+     133.3082,
+     45.6507
+    ],
+    [
+     133.1235,
+     45.3347
+    ],
+    [
+     132.9409,
+     45.0184
+    ],
+    [
+     132.7603,
+     44.7019
+    ],
+    [
+     132.5817,
+     44.385
+    ],
+    [
+     132.405,
+     44.0679
+    ],
+    [
+     132.2302,
+     43.7505
+    ],
+    [
+     132.0572,
+     43.4329
+    ],
+    [
+     131.886,
+     43.115
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "south-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "White advance on Moscow, 1919",
+   "line": [
+    [
+     39.72,
+     47.222
+    ],
+    [
+     39.3833,
+     47.4996
+    ],
+    [
+     39.043,
+     47.7763
+    ],
+    [
+     38.699,
+     48.0519
+    ],
+    [
+     38.3514,
+     48.3265
+    ],
+    [
+     38.0,
+     48.6
+    ],
+    [
+     37.712,
+     48.8339
+    ],
+    [
+     37.4214,
+     49.067
+    ],
+    [
+     37.128,
+     49.2994
+    ],
+    [
+     36.8318,
+     49.531
+    ],
+    [
+     36.5328,
+     49.7619
+    ],
+    [
+     36.231,
+     49.992
+    ],
+    [
+     36.2234,
+     50.339
+    ],
+    [
+     36.2157,
+     50.686
+    ],
+    [
+     36.2079,
+     51.033
+    ],
+    [
+     36.2,
+     51.38
+    ],
+    [
+     36.192,
+     51.727
+    ],
+    [
+     36.1695,
+     52.0373
+    ],
+    [
+     36.1466,
+     52.3475
+    ],
+    [
+     36.1235,
+     52.6578
+    ],
+    [
+     36.1,
+     52.968
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "yudenich-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Yudenich's advance, October 1919",
+   "line": [
+    [
+     28.192,
+     59.377
+    ],
+    [
+     28.8339,
+     59.4438
+    ],
+    [
+     29.4783,
+     59.5075
+    ],
+    [
+     30.125,
+     59.568
+    ],
+    [
+     30.271,
+     59.799
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "retreat-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "White retreat from Omsk, 1919-20",
+   "line": [
+    [
+     73.372,
+     54.991
+    ],
+    [
+     73.9669,
+     55.0153
+    ],
+    [
+     74.5624,
+     55.0366
+    ],
+    [
+     75.1586,
+     55.0551
+    ],
+    [
+     75.7553,
+     55.0706
+    ],
+    [
+     76.3523,
+     55.0832
+    ],
+    [
+     76.9498,
+     55.0929
+    ],
+    [
+     77.5474,
+     55.0997
+    ],
+    [
+     78.1452,
+     55.1035
+    ],
+    [
+     78.7431,
+     55.1045
+    ],
+    [
+     79.341,
+     55.1025
+    ],
+    [
+     79.9388,
+     55.0975
+    ],
+    [
+     80.5363,
+     55.0897
+    ],
+    [
+     81.1336,
+     55.0789
+    ],
+    [
+     81.7306,
+     55.0652
+    ],
+    [
+     82.3271,
+     55.0485
+    ],
+    [
+     82.923,
+     55.029
+    ],
+    [
+     83.5286,
+     55.1136
+    ],
+    [
+     84.1368,
+     55.1952
+    ],
+    [
+     84.7474,
+     55.2738
+    ],
+    [
+     85.3603,
+     55.3493
+    ],
+    [
+     85.9756,
+     55.4217
+    ],
+    [
+     86.5931,
+     55.491
+    ],
+    [
+     87.2127,
+     55.5572
+    ],
+    [
+     87.8343,
+     55.6203
+    ],
+    [
+     88.4579,
+     55.6802
+    ],
+    [
+     89.0834,
+     55.7369
+    ],
+    [
+     89.7106,
+     55.7905
+    ],
+    [
+     90.3396,
+     55.8409
+    ],
+    [
+     90.97,
+     55.888
+    ],
+    [
+     91.602,
+     55.9319
+    ],
+    [
+     92.2354,
+     55.9726
+    ],
+    [
+     92.87,
+     56.01
+    ],
+    [
+     93.4333,
+     55.8654
+    ],
+    [
+     93.9924,
+     55.7182
+    ],
+    [
+     94.5472,
+     55.5685
+    ],
+    [
+     95.0978,
+     55.4163
+    ],
+    [
+     95.6441,
+     55.2617
+    ],
+    [
+     96.1862,
+     55.1046
+    ],
+    [
+     96.724,
+     54.9452
+    ],
+    [
+     97.2575,
+     54.7834
+    ],
+    [
+     97.7867,
+     54.6193
+    ],
+    [
+     98.3117,
+     54.4528
+    ],
+    [
+     98.8323,
+     54.2842
+    ],
+    [
+     99.3487,
+     54.1133
+    ],
+    [
+     99.8608,
+     53.9402
+    ],
+    [
+     100.3687,
+     53.765
+    ],
+    [
+     100.8723,
+     53.5876
+    ],
+    [
+     101.3717,
+     53.4081
+    ],
+    [
+     101.8669,
+     53.2266
+    ],
+    [
+     102.3578,
+     53.043
+    ],
+    [
+     102.8446,
+     52.8574
+    ],
+    [
+     103.3272,
+     52.6699
+    ],
+    [
+     103.8057,
+     52.4804
+    ],
+    [
+     104.28,
+     52.289
+    ],
+    [
+     104.8215,
+     52.2136
+    ],
+    [
+     105.3611,
+     52.1358
+    ],
+    [
+     105.8988,
+     52.0555
+    ],
+    [
+     106.4346,
+     51.9727
+    ],
+    [
+     106.9683,
+     51.8876
+    ],
+    [
+     107.5,
+     51.8
+    ],
+    [
+     108.0425,
+     51.8338
+    ],
+    [
+     108.5858,
+     51.865
+    ],
+    [
+     109.1299,
+     51.8938
+    ],
+    [
+     109.6745,
+     51.92
+    ],
+    [
+     110.2198,
+     51.9437
+    ],
+    [
+     110.7657,
+     51.9649
+    ],
+    [
+     111.312,
+     51.9836
+    ],
+    [
+     111.8588,
+     51.9998
+    ],
+    [
+     112.4059,
+     52.0134
+    ],
+    [
+     112.9533,
+     52.0245
+    ],
+    [
+     113.501,
+     52.033
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "novo-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Retreat to Novorossiysk, 1920",
+   "line": [
+    [
+     39.72,
+     47.222
+    ],
+    [
+     39.5878,
+     46.9167
+    ],
+    [
+     39.4571,
+     46.6113
+    ],
+    [
+     39.3278,
+     46.3057
+    ],
+    [
+     39.2,
+     46.0
+    ],
+    [
+     39.1248,
+     45.6784
+    ],
+    [
+     39.0505,
+     45.3567
+    ],
+    [
+     38.977,
+     45.035
+    ],
+    [
+     38.5729,
+     44.9327
+    ],
+    [
+     38.1702,
+     44.8291
+    ],
+    [
+     37.769,
+     44.724
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "evac-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Evacuation from the Crimea, November 1920",
+   "line": [
+    [
+     33.522,
+     44.605
+    ],
+    [
+     33.0067,
+     44.1036
+    ],
+    [
+     32.5,
+     43.6
+    ],
+    [
+     31.8232,
+     43.1372
+    ],
+    [
+     31.1566,
+     42.6705
+    ],
+    [
+     30.5,
+     42.2
+    ],
+    [
+     29.8452,
+     41.7268
+    ],
+    [
+     29.2,
+     41.25
+    ],
+    [
+     28.976,
+     41.006
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "far-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Red advance to Vladivostok, 1922",
+   "line": [
+    [
+     113.501,
+     52.033
+    ],
+    [
+     114.0237,
+     52.1586
+    ],
+    [
+     114.5493,
+     52.2818
+    ],
+    [
+     115.0777,
+     52.4028
+    ],
+    [
+     115.6091,
+     52.5213
+    ],
+    [
+     116.1433,
+     52.6374
+    ],
+    [
+     116.6804,
+     52.7512
+    ],
+    [
+     117.2202,
+     52.8625
+    ],
+    [
+     117.7627,
+     52.9713
+    ],
+    [
+     118.308,
+     53.0777
+    ],
+    [
+     118.856,
+     53.1815
+    ],
+    [
+     119.4065,
+     53.2828
+    ],
+    [
+     119.9597,
+     53.3816
+    ],
+    [
+     120.5153,
+     53.4778
+    ],
+    [
+     121.0735,
+     53.5714
+    ],
+    [
+     121.6341,
+     53.6625
+    ],
+    [
+     122.1972,
+     53.7508
+    ],
+    [
+     122.7625,
+     53.8366
+    ],
+    [
+     123.3301,
+     53.9196
+    ],
+    [
+     123.9,
+     54.0
+    ],
+    [
+     124.303,
+     53.7699
+    ],
+    [
+     124.7015,
+     53.5386
+    ],
+    [
+     125.0957,
+     53.3059
+    ],
+    [
+     125.4856,
+     53.0719
+    ],
+    [
+     125.8713,
+     52.8366
+    ],
+    [
+     126.2528,
+     52.6001
+    ],
+    [
+     126.6302,
+     52.3624
+    ],
+    [
+     127.0036,
+     52.1236
+    ],
+    [
+     127.373,
+     51.8835
+    ],
+    [
+     127.7384,
+     51.6423
+    ],
+    [
+     128.1,
+     51.4
+    ],
+    [
+     128.5913,
+     51.2187
+    ],
+    [
+     129.0787,
+     51.0355
+    ],
+    [
+     129.5622,
+     50.8502
+    ],
+    [
+     130.0419,
+     50.6629
+    ],
+    [
+     130.5178,
+     50.4736
+    ],
+    [
+     130.9898,
+     50.2825
+    ],
+    [
+     131.4581,
+     50.0894
+    ],
+    [
+     131.9225,
+     49.8945
+    ],
+    [
+     132.3832,
+     49.6977
+    ],
+    [
+     132.8402,
+     49.4991
+    ],
+    [
+     133.2935,
+     49.2988
+    ],
+    [
+     133.7431,
+     49.0967
+    ],
+    [
+     134.189,
+     48.8928
+    ],
+    [
+     134.6313,
+     48.6872
+    ],
+    [
+     135.07,
+     48.48
+    ],
+    [
+     134.8648,
+     48.167
+    ],
+    [
+     134.662,
+     47.8536
+    ],
+    [
+     134.4617,
+     47.5399
+    ],
+    [
+     134.2638,
+     47.2259
+    ],
+    [
+     134.0682,
+     46.9115
+    ],
+    [
+     133.8749,
+     46.5967
+    ],
+    [
+     133.6838,
+     46.2817
+    ],
+    [
+     133.4949,
+     45.9663
+    ],
+    [
+     133.3082,
+     45.6507
+    ],
+    [
+     133.1235,
+     45.3347
+    ],
+    [
+     132.9409,
+     45.0184
+    ],
+    [
+     132.7603,
+     44.7019
+    ],
+    [
+     132.5817,
+     44.385
+    ],
+    [
+     132.405,
+     44.0679
+    ],
+    [
+     132.2302,
+     43.7505
+    ],
+    [
+     132.0572,
+     43.4329
+    ],
+    [
+     131.886,
+     43.115
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "white-south",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "White-held south, reconstructed",
+   "area": [
+    [
+     37.9007,
+     44.471
+    ],
+    [
+     37.69,
+     44.4601
+    ],
+    [
+     37.5037,
+     44.5313
+    ],
+    [
+     37.3897,
+     44.7129
+    ],
+    [
+     37.4402,
+     44.8594
+    ],
+    [
+     39.7627,
+     47.5531
+    ],
+    [
+     40.0075,
+     47.6731
+    ],
+    [
+     40.3069,
+     47.6426
+    ],
+    [
+     40.4614,
+     47.5283
+    ],
+    [
+     40.4793,
+     47.3246
+    ],
+    [
+     39.3125,
+     44.9067
+    ],
+    [
+     39.1041,
+     44.7807
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "whites"
+  },
+  {
+   "id": "kolchak-east",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Kolchak's territory, reconstructed",
+   "area": [
+    [
+     56.0855,
+     54.1929
+    ],
+    [
+     55.5498,
+     54.2386
+    ],
+    [
+     55.1465,
+     54.4503
+    ],
+    [
+     55.0139,
+     54.7571
+    ],
+    [
+     55.203,
+     55.0542
+    ],
+    [
+     60.0004,
+     57.2675
+    ],
+    [
+     60.5592,
+     57.3771
+    ],
+    [
+     73.6928,
+     55.4977
+    ],
+    [
+     74.128,
+     55.3136
+    ],
+    [
+     74.3036,
+     54.9204
+    ],
+    [
+     73.9531,
+     54.5686
+    ],
+    [
+     73.2811,
+     54.4549
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "whites"
+  },
+  {
+   "id": "crimea-held",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Wrangel's Crimea, reconstructed",
+   "area": [
+    [
+     33.7109,
+     44.5946
+    ],
+    [
+     33.6451,
+     44.5025
+    ],
+    [
+     33.5076,
+     44.4705
+    ],
+    [
+     33.3784,
+     44.5171
+    ],
+    [
+     33.3331,
+     44.6151
+    ],
+    [
+     33.4998,
+     46.1724
+    ],
+    [
+     33.5673,
+     46.2645
+    ],
+    [
+     33.7093,
+     46.2965
+    ],
+    [
+     33.8423,
+     46.2495
+    ],
+    [
+     33.8881,
+     46.1513
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "whites"
+  }
+ ],
+ "steps": [
+  {
+   "id": "revolution-don",
+   "title": "The Don rises against the Bolsheviks",
+   "time": "November-December 1917",
+   "narrative": "The Bolsheviks took power in Petrograd in the October Revolution, and not everyone accepted it. General Kaledin of the Don Cossacks refused to recognise the new government and took authority in the Don region, where General Alekseev began forming the Volunteer Army at Novocherkassk from officers, cadets and students. In December Kornilov, Denikin and other officers who had escaped from jail joined him. On 9 December the Military Revolutionary Committee in Rostov rose and held the city for five days before the Alekseev Organization helped Kaledin retake it. Peter Kenez regards that operation as the beginning of the civil war.",
+   "positions": {
+    "white-vol": {
+     "at": [
+      40.102,
+      47.411
+     ]
+    },
+    "red-south": {
+     "at": [
+      39.72,
+      47.222
+     ]
+    }
+   },
+   "date": {
+    "year": 1917,
+    "month": 11,
+    "end": {
+     "year": 1917,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     40.0,
+     48.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "role": "Bolshevik-led state",
+     "show": true
+    },
+    {
+     "name": "White movement",
+     "wikidata": "Q104309",
+     "role": "anti-Bolshevik movement"
+    },
+    {
+     "name": "Bolsheviks",
+     "wikidata": "Q83372",
+     "role": "seized power in Petrograd"
+    },
+    {
+     "name": "Lavr Kornilov",
+     "wikidata": "Q276193",
+     "role": "joined the Volunteer Army"
+    },
+    {
+     "name": "Anton Denikin",
+     "wikidata": "Q108314",
+     "role": "joined the Volunteer Army"
+    }
+   ],
+   "features": {
+    "petrograd": {
+     "active": true
+    },
+    "novocherkassk": {
+     "active": true
+    },
+    "rostov": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "ice-march",
+   "title": "The Ice March",
+   "time": "February-May 1918",
+   "narrative": "The German-Austrian offensive Operation Faustschlag, begun on 18 February, led the Bolsheviks to accept the Treaty of Brest-Litovsk in March and had by April removed them from Ukraine. In the south the Volunteer Army, pressed by Soviet forces, began its Ice March toward the Kuban on 22 February 1918 and joined the Kuban Cossacks for a failed assault on Yekaterinodar. The Soviets retook Rostov the day after the march began. Kornilov was killed on 13 April and Denikin took command. Fighting off pursuers without respite, the army broke back toward the Don by May, where a Cossack uprising against the Bolsheviks had begun.",
+   "positions": {
+    "red-south": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "white-vol",
+     "type": "march",
+     "path": [
+      [
+       40.102,
+       47.411
+      ],
+      [
+       39.1,
+       46.2
+      ],
+      [
+       38.9,
+       45.4
+      ],
+      [
+       38.97,
+       45.05
+      ],
+      [
+       39.8,
+       46.0
+      ],
+      [
+       40.102,
+       47.411
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1918,
+    "month": 2,
+    "end": {
+     "year": 1918,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     39.5,
+     46.3
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "show": true
+    },
+    {
+     "name": "Treaty of Brest-Litovsk",
+     "wikidata": "Q122371",
+     "role": "peace with the Central Powers"
+    },
+    {
+     "name": "Lavr Kornilov",
+     "wikidata": "Q276193",
+     "role": "killed 13 April"
+    },
+    {
+     "name": "Anton Denikin",
+     "wikidata": "Q108314",
+     "role": "took command"
+    }
+   ],
+   "features": {
+    "ice-route": {
+     "active": true,
+     "line": [
+      [
+       39.72,
+       47.222
+      ],
+      [
+       39.5628,
+       46.9668
+      ],
+      [
+       39.4071,
+       46.7114
+      ],
+      [
+       39.2528,
+       46.4558
+      ],
+      [
+       39.1,
+       46.2
+      ],
+      [
+       39.0327,
+       45.9334
+      ],
+      [
+       38.966,
+       45.6667
+      ],
+      [
+       38.9,
+       45.4
+      ],
+      [
+       38.97,
+       45.05
+      ],
+      [
+       39.1749,
+       45.2881
+      ],
+      [
+       39.3815,
+       45.5258
+      ],
+      [
+       39.5899,
+       45.7631
+      ],
+      [
+       39.8,
+       46.0
+      ],
+      [
+       39.874,
+       46.3528
+      ],
+      [
+       39.949,
+       46.7056
+      ],
+      [
+       40.025,
+       47.0583
+      ],
+      [
+       40.102,
+       47.411
+      ]
+     ]
+    },
+    "krasnodar": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "czech-revolt",
+   "title": "The Czechoslovak Legion and the Volga governments",
+   "time": "May-July 1918",
+   "narrative": "The revolt of the Czechoslovak Legion broke out in May 1918, and the legion came to hold the Trans-Siberian Railway from Ufa to Vladivostok while uprisings overthrew Bolshevik rule in other towns. With its support, Mensheviks and Socialist-Revolutionaries took Samara and Saratov and set up the Committee of Members of the Constituent Assembly, the Komuch, whose authority by July covered much of the area the legion held. On 7 July the western part of the legion declared a new eastern front. On 17 July, shortly before Yekaterinburg fell, the former tsar and his family were murdered.",
+   "positions": {
+    "czech": {
+     "at": [
+      50.101,
+      53.196
+     ]
+    }
+   },
+   "date": {
+    "year": 1918,
+    "month": 5,
+    "end": {
+     "year": 1918,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     62.0,
+     54.5
+    ],
+    "zoom": 3.2
+   },
+   "entities": [
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "show": true
+    },
+    {
+     "name": "White movement",
+     "wikidata": "Q104309",
+     "role": "anti-Bolshevik movement"
+    }
+   ],
+   "features": {
+    "rail-route": {
+     "active": true,
+     "line": [
+      [
+       50.101,
+       53.196
+      ],
+      [
+       50.6146,
+       53.3466
+      ],
+      [
+       51.1318,
+       53.495
+      ],
+      [
+       51.6526,
+       53.6411
+      ],
+      [
+       52.177,
+       53.785
+      ],
+      [
+       52.705,
+       53.9266
+      ],
+      [
+       53.2365,
+       54.0658
+      ],
+      [
+       53.7716,
+       54.2027
+      ],
+      [
+       54.3102,
+       54.3371
+      ],
+      [
+       54.8524,
+       54.4692
+      ],
+      [
+       55.398,
+       54.5988
+      ],
+      [
+       55.947,
+       54.726
+      ],
+      [
+       56.39,
+       54.9449
+      ],
+      [
+       56.8378,
+       55.1622
+      ],
+      [
+       57.2906,
+       55.3778
+      ],
+      [
+       57.7482,
+       55.5918
+      ],
+      [
+       58.2109,
+       55.804
+      ],
+      [
+       58.6786,
+       56.0144
+      ],
+      [
+       59.1514,
+       56.2231
+      ],
+      [
+       59.6294,
+       56.4299
+      ],
+      [
+       60.1126,
+       56.6349
+      ],
+      [
+       60.601,
+       56.838
+      ],
+      [
+       61.2343,
+       56.7807
+      ],
+      [
+       61.8657,
+       56.7202
+      ],
+      [
+       62.495,
+       56.6566
+      ],
+      [
+       63.1221,
+       56.5898
+      ],
+      [
+       63.7469,
+       56.5198
+      ],
+      [
+       64.3694,
+       56.4467
+      ],
+      [
+       64.9895,
+       56.3705
+      ],
+      [
+       65.607,
+       56.2912
+      ],
+      [
+       66.2219,
+       56.2089
+      ],
+      [
+       66.8342,
+       56.1235
+      ],
+      [
+       67.4436,
+       56.0351
+      ],
+      [
+       68.0503,
+       55.9438
+      ],
+      [
+       68.654,
+       55.8494
+      ],
+      [
+       69.2548,
+       55.7521
+      ],
+      [
+       69.8525,
+       55.6519
+      ],
+      [
+       70.4472,
+       55.5489
+      ],
+      [
+       71.0387,
+       55.4429
+      ],
+      [
+       71.6269,
+       55.3341
+      ],
+      [
+       72.212,
+       55.2225
+      ],
+      [
+       72.7937,
+       55.1081
+      ],
+      [
+       73.372,
+       54.991
+      ],
+      [
+       73.9669,
+       55.0153
+      ],
+      [
+       74.5624,
+       55.0366
+      ],
+      [
+       75.1586,
+       55.0551
+      ],
+      [
+       75.7553,
+       55.0706
+      ],
+      [
+       76.3523,
+       55.0832
+      ],
+      [
+       76.9498,
+       55.0929
+      ],
+      [
+       77.5474,
+       55.0997
+      ],
+      [
+       78.1452,
+       55.1035
+      ],
+      [
+       78.7431,
+       55.1045
+      ],
+      [
+       79.341,
+       55.1025
+      ],
+      [
+       79.9388,
+       55.0975
+      ],
+      [
+       80.5363,
+       55.0897
+      ],
+      [
+       81.1336,
+       55.0789
+      ],
+      [
+       81.7306,
+       55.0652
+      ],
+      [
+       82.3271,
+       55.0485
+      ],
+      [
+       82.923,
+       55.029
+      ],
+      [
+       83.5286,
+       55.1136
+      ],
+      [
+       84.1368,
+       55.1952
+      ],
+      [
+       84.7474,
+       55.2738
+      ],
+      [
+       85.3603,
+       55.3493
+      ],
+      [
+       85.9756,
+       55.4217
+      ],
+      [
+       86.5931,
+       55.491
+      ],
+      [
+       87.2127,
+       55.5572
+      ],
+      [
+       87.8343,
+       55.6203
+      ],
+      [
+       88.4579,
+       55.6802
+      ],
+      [
+       89.0834,
+       55.7369
+      ],
+      [
+       89.7106,
+       55.7905
+      ],
+      [
+       90.3396,
+       55.8409
+      ],
+      [
+       90.97,
+       55.888
+      ],
+      [
+       91.602,
+       55.9319
+      ],
+      [
+       92.2354,
+       55.9726
+      ],
+      [
+       92.87,
+       56.01
+      ],
+      [
+       93.4333,
+       55.8654
+      ],
+      [
+       93.9924,
+       55.7182
+      ],
+      [
+       94.5472,
+       55.5685
+      ],
+      [
+       95.0978,
+       55.4163
+      ],
+      [
+       95.6441,
+       55.2617
+      ],
+      [
+       96.1862,
+       55.1046
+      ],
+      [
+       96.724,
+       54.9452
+      ],
+      [
+       97.2575,
+       54.7834
+      ],
+      [
+       97.7867,
+       54.6193
+      ],
+      [
+       98.3117,
+       54.4528
+      ],
+      [
+       98.8323,
+       54.2842
+      ],
+      [
+       99.3487,
+       54.1133
+      ],
+      [
+       99.8608,
+       53.9402
+      ],
+      [
+       100.3687,
+       53.765
+      ],
+      [
+       100.8723,
+       53.5876
+      ],
+      [
+       101.3717,
+       53.4081
+      ],
+      [
+       101.8669,
+       53.2266
+      ],
+      [
+       102.3578,
+       53.043
+      ],
+      [
+       102.8446,
+       52.8574
+      ],
+      [
+       103.3272,
+       52.6699
+      ],
+      [
+       103.8057,
+       52.4804
+      ],
+      [
+       104.28,
+       52.289
+      ],
+      [
+       104.8215,
+       52.2136
+      ],
+      [
+       105.3611,
+       52.1358
+      ],
+      [
+       105.8988,
+       52.0555
+      ],
+      [
+       106.4346,
+       51.9727
+      ],
+      [
+       106.9683,
+       51.8876
+      ],
+      [
+       107.5,
+       51.8
+      ],
+      [
+       108.0425,
+       51.8338
+      ],
+      [
+       108.5858,
+       51.865
+      ],
+      [
+       109.1299,
+       51.8938
+      ],
+      [
+       109.6745,
+       51.92
+      ],
+      [
+       110.2198,
+       51.9437
+      ],
+      [
+       110.7657,
+       51.9649
+      ],
+      [
+       111.312,
+       51.9836
+      ],
+      [
+       111.8588,
+       51.9998
+      ],
+      [
+       112.4059,
+       52.0134
+      ],
+      [
+       112.9533,
+       52.0245
+      ],
+      [
+       113.501,
+       52.033
+      ],
+      [
+       114.0237,
+       52.1586
+      ],
+      [
+       114.5493,
+       52.2818
+      ],
+      [
+       115.0777,
+       52.4028
+      ],
+      [
+       115.6091,
+       52.5213
+      ],
+      [
+       116.1433,
+       52.6374
+      ],
+      [
+       116.6804,
+       52.7512
+      ],
+      [
+       117.2202,
+       52.8625
+      ],
+      [
+       117.7627,
+       52.9713
+      ],
+      [
+       118.308,
+       53.0777
+      ],
+      [
+       118.856,
+       53.1815
+      ],
+      [
+       119.4065,
+       53.2828
+      ],
+      [
+       119.9597,
+       53.3816
+      ],
+      [
+       120.5153,
+       53.4778
+      ],
+      [
+       121.0735,
+       53.5714
+      ],
+      [
+       121.6341,
+       53.6625
+      ],
+      [
+       122.1972,
+       53.7508
+      ],
+      [
+       122.7625,
+       53.8366
+      ],
+      [
+       123.3301,
+       53.9196
+      ],
+      [
+       123.9,
+       54.0
+      ],
+      [
+       124.303,
+       53.7699
+      ],
+      [
+       124.7015,
+       53.5386
+      ],
+      [
+       125.0957,
+       53.3059
+      ],
+      [
+       125.4856,
+       53.0719
+      ],
+      [
+       125.8713,
+       52.8366
+      ],
+      [
+       126.2528,
+       52.6001
+      ],
+      [
+       126.6302,
+       52.3624
+      ],
+      [
+       127.0036,
+       52.1236
+      ],
+      [
+       127.373,
+       51.8835
+      ],
+      [
+       127.7384,
+       51.6423
+      ],
+      [
+       128.1,
+       51.4
+      ],
+      [
+       128.5913,
+       51.2187
+      ],
+      [
+       129.0787,
+       51.0355
+      ],
+      [
+       129.5622,
+       50.8502
+      ],
+      [
+       130.0419,
+       50.6629
+      ],
+      [
+       130.5178,
+       50.4736
+      ],
+      [
+       130.9898,
+       50.2825
+      ],
+      [
+       131.4581,
+       50.0894
+      ],
+      [
+       131.9225,
+       49.8945
+      ],
+      [
+       132.3832,
+       49.6977
+      ],
+      [
+       132.8402,
+       49.4991
+      ],
+      [
+       133.2935,
+       49.2988
+      ],
+      [
+       133.7431,
+       49.0967
+      ],
+      [
+       134.189,
+       48.8928
+      ],
+      [
+       134.6313,
+       48.6872
+      ],
+      [
+       135.07,
+       48.48
+      ],
+      [
+       134.8648,
+       48.167
+      ],
+      [
+       134.662,
+       47.8536
+      ],
+      [
+       134.4617,
+       47.5399
+      ],
+      [
+       134.2638,
+       47.2259
+      ],
+      [
+       134.0682,
+       46.9115
+      ],
+      [
+       133.8749,
+       46.5967
+      ],
+      [
+       133.6838,
+       46.2817
+      ],
+      [
+       133.4949,
+       45.9663
+      ],
+      [
+       133.3082,
+       45.6507
+      ],
+      [
+       133.1235,
+       45.3347
+      ],
+      [
+       132.9409,
+       45.0184
+      ],
+      [
+       132.7603,
+       44.7019
+      ],
+      [
+       132.5817,
+       44.385
+      ],
+      [
+       132.405,
+       44.0679
+      ],
+      [
+       132.2302,
+       43.7505
+      ],
+      [
+       132.0572,
+       43.4329
+      ],
+      [
+       131.886,
+       43.115
+      ]
+     ]
+    },
+    "samara": {
+     "active": true,
+     "state": "captured",
+     "by": "czech"
+    },
+    "ufa": {
+     "active": true
+    },
+    "yekaterinburg": {
+     "active": true
+    },
+    "omsk": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "second-kuban",
+   "title": "The Volunteer Army takes the Kuban",
+   "time": "June 1918-January 1919",
+   "narrative": "In June 1918 the Volunteer Army, some 9,000 men, began its Second Kuban campaign and captured Yekaterinodar on 16 August, followed by Armavir and Stavropol. By early 1919 it controlled the Northern Caucasus. General Alekseev died on 8 October; on 8 January 1919 Denikin became Supreme Commander of the Armed Forces of South Russia, uniting the Volunteer Army with Krasnov's Don Army. In that reorganisation Wrangel was given command of the Caucasian Volunteer Army, the main fighting force in the Northern Caucasus. In December three-fourths of the army was in the Northern Caucasus.",
+   "positions": {
+    "white-vol": {
+     "at": [
+      38.977,
+      45.035
+     ]
+    },
+    "czech": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "white-vol",
+     "type": "march",
+     "path": [
+      [
+       40.102,
+       47.411
+      ],
+      [
+       40.0,
+       46.0
+      ],
+      [
+       38.977,
+       45.035
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1918,
+    "month": 6,
+    "end": {
+     "year": 1919,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     40.5,
+     46.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "White movement",
+     "wikidata": "Q104309",
+     "role": "anti-Bolshevik movement"
+    },
+    {
+     "name": "Anton Denikin",
+     "wikidata": "Q108314",
+     "role": "Supreme Commander from 8 January 1919"
+    },
+    {
+     "name": "Pyotr Wrangel",
+     "wikidata": "Q108260",
+     "role": "commanded the Caucasian Volunteer Army"
+    },
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "show": true
+    }
+   ],
+   "features": {
+    "krasnodar": {
+     "state": "captured",
+     "by": "whites"
+    },
+    "novorossiysk": {
+     "active": true
+    },
+    "white-south": {
+     "active": true,
+     "area": [
+      [
+       37.9007,
+       44.471
+      ],
+      [
+       37.69,
+       44.4601
+      ],
+      [
+       37.5037,
+       44.5313
+      ],
+      [
+       37.3897,
+       44.7129
+      ],
+      [
+       37.4402,
+       44.8594
+      ],
+      [
+       39.7627,
+       47.5531
+      ],
+      [
+       40.0075,
+       47.6731
+      ],
+      [
+       40.3069,
+       47.6426
+      ],
+      [
+       40.4614,
+       47.5283
+      ],
+      [
+       40.4793,
+       47.3246
+      ],
+      [
+       39.3125,
+       44.9067
+      ],
+      [
+       39.1041,
+       44.7807
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "kazan-omsk",
+   "title": "From Kazan to Kolchak's coup",
+   "time": "August-December 1918",
+   "narrative": "Colonel Kappel's White detachment captured Kazan on 7 August; Red forces retook it on 8 September, Simbirsk fell on 11 September and Samara on 8 October, and the Whites fell back to Ufa and Orenburg. In September the Komuch, the Siberian Provisional Government and others agreed at Ufa on a new government in Omsk under a five-man Directory. In Omsk its War Minister, Rear-Admiral Kolchak, gained the upper hand, and a coup on 18 November made him Supreme Ruler. In mid-December the Whites left Ufa but took Perm on 24 December.",
+   "positions": {
+    "white-vol": {
+     "state": "hidden"
+    },
+    "white-east": {
+     "at": [
+      55.947,
+      54.726
+     ]
+    },
+    "red-east": {
+     "at": [
+      50.101,
+      53.196
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "white-east",
+     "type": "retreat",
+     "path": [
+      [
+       49.112,
+       55.795
+      ],
+      [
+       52.5,
+       55.0
+      ],
+      [
+       55.947,
+       54.726
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "red-east",
+     "type": "advance",
+     "path": [
+      [
+       49.112,
+       55.795
+      ],
+      [
+       48.403,
+       54.315
+      ],
+      [
+       50.101,
+       53.196
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      73.372,
+      54.991
+     ],
+     "text": "Kolchak proclaimed Supreme Ruler, 18 Nov",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1918,
+    "month": 8,
+    "end": {
+     "year": 1918,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     56.0,
+     55.0
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Alexander Kolchak",
+     "wikidata": "Q185718",
+     "role": "Supreme Ruler from 18 November",
+     "show": false
+    },
+    {
+     "name": "White movement",
+     "wikidata": "Q104309",
+     "role": "anti-Bolshevik movement"
+    },
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "role": "held Moscow",
+     "show": true
+    }
+   ],
+   "features": {
+    "kazan": {
+     "active": true
+    },
+    "ulyanovsk": {
+     "active": true
+    },
+    "samara": {
+     "state": "captured",
+     "by": "reds"
+    },
+    "rail-route": {
+     "line": [
+      [
+       50.101,
+       53.196
+      ],
+      [
+       50.6146,
+       53.3466
+      ],
+      [
+       51.1318,
+       53.495
+      ],
+      [
+       51.6526,
+       53.6411
+      ],
+      [
+       52.177,
+       53.785
+      ],
+      [
+       52.705,
+       53.9266
+      ],
+      [
+       53.2365,
+       54.0658
+      ],
+      [
+       53.7716,
+       54.2027
+      ],
+      [
+       54.3102,
+       54.3371
+      ],
+      [
+       54.8524,
+       54.4692
+      ],
+      [
+       55.398,
+       54.5988
+      ],
+      [
+       55.947,
+       54.726
+      ],
+      [
+       56.39,
+       54.9449
+      ],
+      [
+       56.8378,
+       55.1622
+      ],
+      [
+       57.2906,
+       55.3778
+      ],
+      [
+       57.7482,
+       55.5918
+      ],
+      [
+       58.2109,
+       55.804
+      ],
+      [
+       58.6786,
+       56.0144
+      ],
+      [
+       59.1514,
+       56.2231
+      ],
+      [
+       59.6294,
+       56.4299
+      ],
+      [
+       60.1126,
+       56.6349
+      ],
+      [
+       60.601,
+       56.838
+      ],
+      [
+       61.2343,
+       56.7807
+      ],
+      [
+       61.8657,
+       56.7202
+      ],
+      [
+       62.495,
+       56.6566
+      ],
+      [
+       63.1221,
+       56.5898
+      ],
+      [
+       63.7469,
+       56.5198
+      ],
+      [
+       64.3694,
+       56.4467
+      ],
+      [
+       64.9895,
+       56.3705
+      ],
+      [
+       65.607,
+       56.2912
+      ],
+      [
+       66.2219,
+       56.2089
+      ],
+      [
+       66.8342,
+       56.1235
+      ],
+      [
+       67.4436,
+       56.0351
+      ],
+      [
+       68.0503,
+       55.9438
+      ],
+      [
+       68.654,
+       55.8494
+      ],
+      [
+       69.2548,
+       55.7521
+      ],
+      [
+       69.8525,
+       55.6519
+      ],
+      [
+       70.4472,
+       55.5489
+      ],
+      [
+       71.0387,
+       55.4429
+      ],
+      [
+       71.6269,
+       55.3341
+      ],
+      [
+       72.212,
+       55.2225
+      ],
+      [
+       72.7937,
+       55.1081
+      ],
+      [
+       73.372,
+       54.991
+      ],
+      [
+       73.9669,
+       55.0153
+      ],
+      [
+       74.5624,
+       55.0366
+      ],
+      [
+       75.1586,
+       55.0551
+      ],
+      [
+       75.7553,
+       55.0706
+      ],
+      [
+       76.3523,
+       55.0832
+      ],
+      [
+       76.9498,
+       55.0929
+      ],
+      [
+       77.5474,
+       55.0997
+      ],
+      [
+       78.1452,
+       55.1035
+      ],
+      [
+       78.7431,
+       55.1045
+      ],
+      [
+       79.341,
+       55.1025
+      ],
+      [
+       79.9388,
+       55.0975
+      ],
+      [
+       80.5363,
+       55.0897
+      ],
+      [
+       81.1336,
+       55.0789
+      ],
+      [
+       81.7306,
+       55.0652
+      ],
+      [
+       82.3271,
+       55.0485
+      ],
+      [
+       82.923,
+       55.029
+      ],
+      [
+       83.5286,
+       55.1136
+      ],
+      [
+       84.1368,
+       55.1952
+      ],
+      [
+       84.7474,
+       55.2738
+      ],
+      [
+       85.3603,
+       55.3493
+      ],
+      [
+       85.9756,
+       55.4217
+      ],
+      [
+       86.5931,
+       55.491
+      ],
+      [
+       87.2127,
+       55.5572
+      ],
+      [
+       87.8343,
+       55.6203
+      ],
+      [
+       88.4579,
+       55.6802
+      ],
+      [
+       89.0834,
+       55.7369
+      ],
+      [
+       89.7106,
+       55.7905
+      ],
+      [
+       90.3396,
+       55.8409
+      ],
+      [
+       90.97,
+       55.888
+      ],
+      [
+       91.602,
+       55.9319
+      ],
+      [
+       92.2354,
+       55.9726
+      ],
+      [
+       92.87,
+       56.01
+      ]
+     ]
+    },
+    "kolchak-east": {
+     "active": true,
+     "area": [
+      [
+       73.5865,
+       54.4659
+      ],
+      [
+       56.0848,
+       54.1944
+      ],
+      [
+       55.3921,
+       54.2942
+      ],
+      [
+       55.0228,
+       54.6502
+      ],
+      [
+       55.0419,
+       54.8619
+      ],
+      [
+       55.3304,
+       55.131
+      ],
+      [
+       59.9989,
+       57.2663
+      ],
+      [
+       60.4129,
+       57.367
+      ],
+      [
+       93.1395,
+       56.5241
+      ],
+      [
+       93.6089,
+       56.3558
+      ],
+      [
+       93.8319,
+       55.9695
+      ],
+      [
+       93.5055,
+       55.6079
+      ],
+      [
+       92.824,
+       55.4752
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "kolchak-offensive",
+   "title": "Kolchak's spring offensive",
+   "time": "March-June 1919",
+   "narrative": "At the start of March 1919 the Whites opened a general offensive on the eastern front. Ufa was retaken on 13 March, and by mid-April the White army had halted along the Glazov-Chistopol-Bugulma-Buguruslan-Sharlyk line. The Reds counterattacked at the end of April: the 5th Army under Tukhachevsky took Elabuga on 26 May, Sarapul on 2 June and Izhevsk on the 7th and kept pushing. Both sides had victories and losses, but by midsummer the Red Army was the larger and had recovered territory.",
+   "positions": {
+    "white-east": {
+     "at": [
+      51.5,
+      55.0
+     ]
+    },
+    "red-east": {
+     "at": [
+      52.06,
+      55.76
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "white-east",
+     "type": "advance",
+     "path": [
+      [
+       55.947,
+       54.726
+      ],
+      [
+       53.5,
+       54.9
+      ],
+      [
+       51.5,
+       55.0
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "red-east",
+     "type": "advance",
+     "path": [
+      [
+       50.101,
+       53.196
+      ],
+      [
+       50.5,
+       54.8
+      ],
+      [
+       52.06,
+       55.76
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1919,
+    "month": 3,
+    "end": {
+     "year": 1919,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     53.5,
+     55.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Alexander Kolchak",
+     "wikidata": "Q185718",
+     "role": "Supreme Ruler"
+    },
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "show": true
+    },
+    {
+     "name": "Red Army",
+     "wikidata": "Q251395",
+     "role": "counteroffensive from late April"
+    }
+   ],
+   "features": {
+    "ufa": {
+     "state": "captured",
+     "by": "whites"
+    }
+   }
+  },
+  {
+   "id": "moscow-directive",
+   "title": "Denikin's march on Moscow begins",
+   "time": "June-August 1919",
+   "narrative": "Britain supplied Denikin's Armed Forces of South Russia with money, weapons and munitions during 1919, while the French landing at Odessa ended in evacuation in April. On 22 May Wrangel's Caucasian Army defeated the Soviet 10th Army at Velikoknyazheskaya and took Tsaritsyn on 1 July. May-Mayevsky captured Kharkov on 25 June and Ekaterinoslav on 30 June, and Sidorin advanced toward Voronezh. On 3 July Denikin issued his Moscow directive, ordering his armies to converge on the capital. The Reds had retaken Kiev on 3 February.",
+   "positions": {
+    "white-east": {
+     "state": "hidden"
+    },
+    "red-east": {
+     "state": "hidden"
+    },
+    "white-vol": {
+     "at": [
+      36.231,
+      49.992
+     ]
+    },
+    "white-cauc": {
+     "at": [
+      44.515,
+      48.708
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "white-vol",
+     "type": "advance",
+     "path": [
+      [
+       38.977,
+       45.035
+      ],
+      [
+       39.72,
+       47.222
+      ],
+      [
+       38.0,
+       48.6
+      ],
+      [
+       36.231,
+       49.992
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "white-cauc",
+     "type": "advance",
+     "path": [
+      [
+       38.977,
+       45.035
+      ],
+      [
+       41.0,
+       46.5
+      ],
+      [
+       43.0,
+       47.5
+      ],
+      [
+       44.515,
+       48.708
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1919,
+    "month": 6,
+    "end": {
+     "year": 1919,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     40.0,
+     48.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "White movement",
+     "wikidata": "Q104309",
+     "role": "Armed Forces of South Russia"
+    },
+    {
+     "name": "Anton Denikin",
+     "wikidata": "Q108314",
+     "role": "Moscow directive, 3 July"
+    },
+    {
+     "name": "Pyotr Wrangel",
+     "wikidata": "Q108260",
+     "role": "Caucasian Army, Tsaritsyn"
+    },
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "show": true
+    }
+   ],
+   "features": {
+    "kharkiv": {
+     "active": true,
+     "state": "captured",
+     "by": "whites"
+    },
+    "volgograd": {
+     "active": true,
+     "state": "captured",
+     "by": "whites"
+    },
+    "south-route": {
+     "active": true,
+     "line": [
+      [
+       39.72,
+       47.222
+      ],
+      [
+       39.3833,
+       47.4996
+      ],
+      [
+       39.043,
+       47.7763
+      ],
+      [
+       38.699,
+       48.0519
+      ],
+      [
+       38.3514,
+       48.3265
+      ],
+      [
+       38.0,
+       48.6
+      ],
+      [
+       37.712,
+       48.8339
+      ],
+      [
+       37.4214,
+       49.067
+      ],
+      [
+       37.128,
+       49.2994
+      ],
+      [
+       36.8318,
+       49.531
+      ],
+      [
+       36.5328,
+       49.7619
+      ],
+      [
+       36.231,
+       49.992
+      ]
+     ]
+    },
+    "white-south": {
+     "area": [
+      [
+       37.9443,
+       44.3867
+      ],
+      [
+       37.5803,
+       44.3903
+      ],
+      [
+       37.3137,
+       44.5678
+      ],
+      [
+       34.5237,
+       48.3631
+      ],
+      [
+       34.5552,
+       48.6279
+      ],
+      [
+       35.7977,
+       50.2204
+      ],
+      [
+       36.0945,
+       50.3409
+      ],
+      [
+       36.3313,
+       50.3459
+      ],
+      [
+       44.6707,
+       49.0526
+      ],
+      [
+       44.9321,
+       48.9403
+      ],
+      [
+       45.0586,
+       48.6832
+      ],
+      [
+       44.8781,
+       48.4406
+      ],
+      [
+       39.3425,
+       44.7853
+      ],
+      [
+       39.1461,
+       44.6958
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "orel-voronezh",
+   "title": "Orel, Voronezh and the turn",
+   "time": "August-December 1919",
+   "narrative": "On 14 August the Bolsheviks launched a Southern Front counteroffensive; after six weeks it failed. The Red Army was forced out of Kiev on 30 August, and the Whites took Kursk on 20 September and Orel on 14 October, 330 km from Moscow and their closest point. Peter Kenez writes that in October Denikin ruled over forty million people. Then the Reds, with a hundred thousand new soldiers, struck back: May-Mayevsky had to evacuate Orel on 20 October, Budyonny's cavalry took Voronezh on 24 October, and the Red Army took the rail junction of Kastornoye on 15 November and retook Kursk in mid-November. Denikin's overstretched line broke, and his reserves were tied down against Makhno's forces in the rear.",
+   "positions": {
+    "white-vol": {
+     "at": [
+      36.1,
+      52.968
+     ]
+    },
+    "white-cauc": {
+     "state": "hidden"
+    },
+    "red-south": {
+     "at": [
+      36.192,
+      51.727
+     ]
+    },
+    "makhno": {
+     "at": [
+      36.25,
+      47.65
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "white-vol",
+     "type": "advance",
+     "path": [
+      [
+       36.231,
+       49.992
+      ],
+      [
+       36.192,
+       51.727
+      ],
+      [
+       36.1,
+       52.968
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "red-south",
+     "type": "advance",
+     "path": [
+      [
+       39.201,
+       51.661
+      ],
+      [
+       38.131,
+       51.829
+      ],
+      [
+       36.192,
+       51.727
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1919,
+    "month": 8,
+    "end": {
+     "year": 1919,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     37.0,
+     50.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "White movement",
+     "wikidata": "Q104309",
+     "role": "Armed Forces of South Russia"
+    },
+    {
+     "name": "Nestor Makhno",
+     "wikidata": "Q47900",
+     "role": "Insurgent Army in the White rear"
+    },
+    {
+     "name": "Makhnovshchina",
+     "wikidata": "Q1436243",
+     "role": "anarchist Insurgent Army"
+    },
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "show": true
+    }
+   ],
+   "features": {
+    "kyiv": {
+     "active": true,
+     "state": "captured",
+     "by": "whites"
+    },
+    "oryol": {
+     "active": true,
+     "state": "abandoned"
+    },
+    "kursk": {
+     "active": true,
+     "state": "captured",
+     "by": "reds"
+    },
+    "voronezh": {
+     "active": true,
+     "state": "captured",
+     "by": "reds"
+    },
+    "south-route": {
+     "line": [
+      [
+       39.72,
+       47.222
+      ],
+      [
+       39.3833,
+       47.4996
+      ],
+      [
+       39.043,
+       47.7763
+      ],
+      [
+       38.699,
+       48.0519
+      ],
+      [
+       38.3514,
+       48.3265
+      ],
+      [
+       38.0,
+       48.6
+      ],
+      [
+       37.712,
+       48.8339
+      ],
+      [
+       37.4214,
+       49.067
+      ],
+      [
+       37.128,
+       49.2994
+      ],
+      [
+       36.8318,
+       49.531
+      ],
+      [
+       36.5328,
+       49.7619
+      ],
+      [
+       36.231,
+       49.992
+      ],
+      [
+       36.2234,
+       50.339
+      ],
+      [
+       36.2157,
+       50.686
+      ],
+      [
+       36.2079,
+       51.033
+      ],
+      [
+       36.2,
+       51.38
+      ],
+      [
+       36.192,
+       51.727
+      ],
+      [
+       36.1695,
+       52.0373
+      ],
+      [
+       36.1466,
+       52.3475
+      ],
+      [
+       36.1235,
+       52.6578
+      ],
+      [
+       36.1,
+       52.968
+      ]
+     ]
+    },
+    "white-south": {
+     "area": [
+      [
+       37.9443,
+       44.3867
+      ],
+      [
+       37.6311,
+       44.378
+      ],
+      [
+       37.3706,
+       44.503
+      ],
+      [
+       30.115,
+       50.2032
+      ],
+      [
+       29.9647,
+       50.4013
+      ],
+      [
+       30.0236,
+       50.6181
+      ],
+      [
+       30.1726,
+       50.732
+      ],
+      [
+       35.987,
+       53.3213
+      ],
+      [
+       36.4485,
+       53.2604
+      ],
+      [
+       44.8806,
+       48.9752
+      ],
+      [
+       45.058,
+       48.7408
+      ],
+      [
+       45.0008,
+       48.5461
+      ],
+      [
+       44.878,
+       48.4405
+      ],
+      [
+       39.3426,
+       44.7854
+      ],
+      [
+       39.146,
+       44.6958
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "petrograd-1919",
+   "title": "Yudenich before Petrograd",
+   "time": "October-November 1919",
+   "narrative": "General Yudenich spent the summer organising the Northwestern Army in Estonia with local and British support. In October he attacked Petrograd with about 20,000 men, using night attacks and cavalry to turn the Red flanks, and had six British tanks. By 19 October he reached the outskirts. Some Bolshevik leaders in Moscow would have given up the city, but Trotsky refused and organised its defence, arming workers and bringing troops from Moscow; within weeks the defenders had tripled and outnumbered Yudenich three to one. Short of supplies, he withdrew. Estonia disarmed and interned units that crossed its border.",
+   "positions": {
+    "makhno": {
+     "state": "hidden"
+    },
+    "white-nw": {
+     "at": [
+      30.271,
+      59.799
+     ]
+    },
+    "red-north": {
+     "at": [
+      30.316,
+      59.939
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "white-nw",
+     "type": "advance",
+     "path": [
+      [
+       28.192,
+       59.377
+      ],
+      [
+       30.125,
+       59.568
+      ],
+      [
+       30.271,
+       59.799
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1919,
+    "month": 10,
+    "end": {
+     "year": 1919,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     29.5,
+     59.6
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "Leon Trotsky",
+     "wikidata": "Q33391",
+     "role": "organised the defence"
+    },
+    {
+     "name": "Estonian War of Independence",
+     "wikidata": "Q1127302",
+     "role": "Estonia's war with Soviet Russia"
+    },
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "show": true
+    },
+    {
+     "name": "White movement",
+     "wikidata": "Q104309",
+     "role": "Northwestern Army"
+    }
+   ],
+   "features": {
+    "narva": {
+     "active": true
+    },
+    "tallinn": {
+     "active": true
+    },
+    "yudenich-route": {
+     "active": true,
+     "line": [
+      [
+       28.192,
+       59.377
+      ],
+      [
+       28.8339,
+       59.4438
+      ],
+      [
+       29.4783,
+       59.5075
+      ],
+      [
+       30.125,
+       59.568
+      ],
+      [
+       30.271,
+       59.799
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "siberian-retreat",
+   "title": "The fall of Omsk and the winter retreat",
+   "time": "October 1919-February 1920",
+   "narrative": "In September 1919 the Whites made a last offensive on the Tobol, but the Reds counterattacked on 14 October and the Whites began an unbroken retreat east. The Red Army captured Omsk on 14 November, and by December the White forces in Siberia had essentially ceased to exist. After about three months, in mid-February 1920, the survivors crossed Lake Baikal and reached the Chita area, joining Ataman Semenov. Kolchak gave up command, was arrested by the Czechoslovak Legion on his way to Irkutsk and was handed over to the socialist Political Centre there; on 6-7 February he and Prime Minister Pepelyaev were shot.",
+   "positions": {
+    "white-nw": {
+     "state": "hidden"
+    },
+    "red-north": {
+     "state": "hidden"
+    },
+    "white-east": {
+     "at": [
+      113.501,
+      52.033
+     ]
+    },
+    "red-east": {
+     "at": [
+      73.372,
+      54.991
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "white-east",
+     "type": "retreat",
+     "path": [
+      [
+       65.34,
+       55.44
+      ],
+      [
+       73.372,
+       54.991
+      ],
+      [
+       82.923,
+       55.029
+      ],
+      [
+       92.87,
+       56.01
+      ],
+      [
+       104.28,
+       52.289
+      ],
+      [
+       107.5,
+       51.8
+      ],
+      [
+       113.501,
+       52.033
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "red-east",
+     "type": "advance",
+     "path": [
+      [
+       61.403,
+       55.16
+      ],
+      [
+       65.34,
+       55.44
+      ],
+      [
+       73.372,
+       54.991
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      104.28,
+      52.918524
+     ],
+     "text": "Kolchak shot, 6-7 Feb 1920",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1919,
+    "month": 10,
+    "end": {
+     "year": 1920,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     88.0,
+     54.5
+    ],
+    "zoom": 3.1
+   },
+   "entities": [
+    {
+     "name": "Alexander Kolchak",
+     "wikidata": "Q185718",
+     "role": "shot 6-7 February 1920"
+    },
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "show": true
+    },
+    {
+     "name": "Red Army",
+     "wikidata": "Q251395",
+     "role": "took Omsk"
+    }
+   ],
+   "features": {
+    "omsk": {
+     "state": "captured",
+     "by": "reds"
+    },
+    "ufa": {
+     "state": "captured",
+     "by": "reds"
+    },
+    "irkutsk": {
+     "active": true
+    },
+    "chita": {
+     "active": true
+    },
+    "retreat-route": {
+     "active": true,
+     "line": [
+      [
+       73.372,
+       54.991
+      ],
+      [
+       73.9669,
+       55.0153
+      ],
+      [
+       74.5624,
+       55.0366
+      ],
+      [
+       75.1586,
+       55.0551
+      ],
+      [
+       75.7553,
+       55.0706
+      ],
+      [
+       76.3523,
+       55.0832
+      ],
+      [
+       76.9498,
+       55.0929
+      ],
+      [
+       77.5474,
+       55.0997
+      ],
+      [
+       78.1452,
+       55.1035
+      ],
+      [
+       78.7431,
+       55.1045
+      ],
+      [
+       79.341,
+       55.1025
+      ],
+      [
+       79.9388,
+       55.0975
+      ],
+      [
+       80.5363,
+       55.0897
+      ],
+      [
+       81.1336,
+       55.0789
+      ],
+      [
+       81.7306,
+       55.0652
+      ],
+      [
+       82.3271,
+       55.0485
+      ],
+      [
+       82.923,
+       55.029
+      ],
+      [
+       83.5286,
+       55.1136
+      ],
+      [
+       84.1368,
+       55.1952
+      ],
+      [
+       84.7474,
+       55.2738
+      ],
+      [
+       85.3603,
+       55.3493
+      ],
+      [
+       85.9756,
+       55.4217
+      ],
+      [
+       86.5931,
+       55.491
+      ],
+      [
+       87.2127,
+       55.5572
+      ],
+      [
+       87.8343,
+       55.6203
+      ],
+      [
+       88.4579,
+       55.6802
+      ],
+      [
+       89.0834,
+       55.7369
+      ],
+      [
+       89.7106,
+       55.7905
+      ],
+      [
+       90.3396,
+       55.8409
+      ],
+      [
+       90.97,
+       55.888
+      ],
+      [
+       91.602,
+       55.9319
+      ],
+      [
+       92.2354,
+       55.9726
+      ],
+      [
+       92.87,
+       56.01
+      ],
+      [
+       93.4333,
+       55.8654
+      ],
+      [
+       93.9924,
+       55.7182
+      ],
+      [
+       94.5472,
+       55.5685
+      ],
+      [
+       95.0978,
+       55.4163
+      ],
+      [
+       95.6441,
+       55.2617
+      ],
+      [
+       96.1862,
+       55.1046
+      ],
+      [
+       96.724,
+       54.9452
+      ],
+      [
+       97.2575,
+       54.7834
+      ],
+      [
+       97.7867,
+       54.6193
+      ],
+      [
+       98.3117,
+       54.4528
+      ],
+      [
+       98.8323,
+       54.2842
+      ],
+      [
+       99.3487,
+       54.1133
+      ],
+      [
+       99.8608,
+       53.9402
+      ],
+      [
+       100.3687,
+       53.765
+      ],
+      [
+       100.8723,
+       53.5876
+      ],
+      [
+       101.3717,
+       53.4081
+      ],
+      [
+       101.8669,
+       53.2266
+      ],
+      [
+       102.3578,
+       53.043
+      ],
+      [
+       102.8446,
+       52.8574
+      ],
+      [
+       103.3272,
+       52.6699
+      ],
+      [
+       103.8057,
+       52.4804
+      ],
+      [
+       104.28,
+       52.289
+      ],
+      [
+       104.8215,
+       52.2136
+      ],
+      [
+       105.3611,
+       52.1358
+      ],
+      [
+       105.8988,
+       52.0555
+      ],
+      [
+       106.4346,
+       51.9727
+      ],
+      [
+       106.9683,
+       51.8876
+      ],
+      [
+       107.5,
+       51.8
+      ],
+      [
+       108.0425,
+       51.8338
+      ],
+      [
+       108.5858,
+       51.865
+      ],
+      [
+       109.1299,
+       51.8938
+      ],
+      [
+       109.6745,
+       51.92
+      ],
+      [
+       110.2198,
+       51.9437
+      ],
+      [
+       110.7657,
+       51.9649
+      ],
+      [
+       111.312,
+       51.9836
+      ],
+      [
+       111.8588,
+       51.9998
+      ],
+      [
+       112.4059,
+       52.0134
+      ],
+      [
+       112.9533,
+       52.0245
+      ],
+      [
+       113.501,
+       52.033
+      ]
+     ]
+    },
+    "kolchak-east": {
+     "area": [
+      [
+       113.5974,
+       52.5691
+      ],
+      [
+       114.19,
+       52.3687
+      ],
+      [
+       114.3717,
+       51.9713
+      ],
+      [
+       114.0452,
+       51.6112
+      ],
+      [
+       113.4071,
+       51.4968
+      ],
+      [
+       104.2959,
+       51.7497
+      ],
+      [
+       103.6731,
+       51.8991
+      ],
+      [
+       103.3982,
+       52.2758
+      ],
+      [
+       103.6394,
+       52.6615
+      ],
+      [
+       104.2634,
+       52.8283
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "novorossiysk",
+   "title": "Retreat to Novorossiysk and the Crimea",
+   "time": "January-March 1920",
+   "narrative": "On 6 January 1920 the Reds reached the Black Sea at Mariupol and Taganrog, and on 9 January Rostov. Kenez notes that the Whites had lost all their 1919 gains. Denikin's army fell back across the Kuban toward Novorossiysk, and Russian and Allied ships carried about 40,000 of his men to Crimea without horses or heavy equipment, while about 20,000 were left behind to disperse or be captured. In the north the British had pulled out of Murmansk and Arkhangelsk before the winter, and Miller's remaining Whites evacuated the region in February 1920. Denikin stepped down.",
+   "positions": {
+    "red-south": {
+     "at": [
+      39.72,
+      47.222
+     ]
+    },
+    "white-vol": {
+     "at": [
+      37.769,
+      44.724
+     ]
+    },
+    "white-fleet": {
+     "at": [
+      33.522,
+      44.605
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "red-south",
+     "type": "advance",
+     "path": [
+      [
+       36.192,
+       51.727
+      ],
+      [
+       36.231,
+       49.992
+      ],
+      [
+       38.0,
+       48.2
+      ],
+      [
+       39.72,
+       47.222
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "white-vol",
+     "type": "retreat",
+     "path": [
+      [
+       36.1,
+       52.968
+      ],
+      [
+       36.231,
+       49.992
+      ],
+      [
+       39.72,
+       47.222
+      ],
+      [
+       38.977,
+       45.035
+      ],
+      [
+       37.769,
+       44.724
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "white-fleet",
+     "type": "sail",
+     "path": [
+      [
+       37.769,
+       44.724
+      ],
+      [
+       35.5,
+       44.0
+      ],
+      [
+       33.3,
+       44.35
+      ],
+      [
+       33.522,
+       44.605
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1920,
+    "month": 1,
+    "end": {
+     "year": 1920,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     37.5,
+     46.2
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Anton Denikin",
+     "wikidata": "Q108314",
+     "role": "stepped down after the evacuation"
+    },
+    {
+     "name": "White movement",
+     "wikidata": "Q104309",
+     "role": "Armed Forces of South Russia"
+    },
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "show": true
+    }
+   ],
+   "features": {
+    "murmansk": {
+     "active": true
+    },
+    "arkhangelsk": {
+     "active": true
+    },
+    "rostov": {
+     "state": "captured",
+     "by": "reds"
+    },
+    "novorossiysk": {
+     "state": "abandoned"
+    },
+    "krasnodar": {
+     "state": "abandoned"
+    },
+    "kharkiv": {
+     "state": "captured",
+     "by": "reds"
+    },
+    "volgograd": {
+     "state": "captured",
+     "by": "reds"
+    },
+    "kyiv": {
+     "state": "abandoned"
+    },
+    "kolchak-east": {
+     "active": false
+    },
+    "white-south": {
+     "area": [
+      [
+       37.9007,
+       44.471
+      ],
+      [
+       37.6765,
+       44.4624
+      ],
+      [
+       37.4846,
+       44.5456
+      ],
+      [
+       37.3921,
+       44.6917
+      ],
+      [
+       37.4324,
+       44.8493
+      ],
+      [
+       39.3724,
+       47.3531
+      ],
+      [
+       39.6034,
+       47.48
+      ],
+      [
+       39.9001,
+       47.4626
+      ],
+      [
+       40.0638,
+       47.3576
+      ],
+      [
+       40.1057,
+       47.1583
+      ],
+      [
+       39.3238,
+       44.9227
+      ],
+      [
+       39.1041,
+       44.7807
+      ]
+     ]
+    },
+    "novo-route": {
+     "active": true,
+     "line": [
+      [
+       39.72,
+       47.222
+      ],
+      [
+       39.5878,
+       46.9167
+      ],
+      [
+       39.4571,
+       46.6113
+      ],
+      [
+       39.3278,
+       46.3057
+      ],
+      [
+       39.2,
+       46.0
+      ],
+      [
+       39.1248,
+       45.6784
+      ],
+      [
+       39.0505,
+       45.3567
+      ],
+      [
+       38.977,
+       45.035
+      ],
+      [
+       38.5729,
+       44.9327
+      ],
+      [
+       38.1702,
+       44.8291
+      ],
+      [
+       37.769,
+       44.724
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "wrangel-crimea",
+   "title": "Wrangel in the Crimea",
+   "time": "March-October 1920",
+   "narrative": "The military council chose Wrangel to command, and he rebuilt the army into a force able to fight as a regular body; it remained an organised force in the Crimea. In June 1920 he launched the Northern Taurida Operation, broke out of the Crimea and took a large territory to the north, helped by the diversion of Red Army forces to the Polish-Soviet War. After this White offensive the Bolsheviks and Makhno's insurgents allied again: Makhno's army narrowly voted for the pact in August, and in October the Insurgent Army drove the Whites out of Huliaipole for the last time; it attacked and defeated several of Wrangel's regiments in southern Ukraine. After Poland signed an armistice with the Soviets in October, the Red Army concentrated overwhelming forces against Wrangel and halted his offensive.",
+   "positions": {
+    "white-crimea": {
+     "at": [
+      35.0,
+      46.9
+     ]
+    },
+    "makhno": {
+     "at": [
+      35.3,
+      47.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "white-crimea",
+     "type": "advance",
+     "path": [
+      [
+       33.522,
+       44.605
+      ],
+      [
+       33.694,
+       46.162
+      ],
+      [
+       35.0,
+       46.9
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "makhno",
+     "type": "attack",
+     "path": [
+      [
+       36.25,
+       47.65
+      ],
+      [
+       35.3,
+       47.2
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1920,
+    "month": 3,
+    "end": {
+     "year": 1920,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     35.0,
+     46.5
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Pyotr Wrangel",
+     "wikidata": "Q108260",
+     "role": "Commander-in-Chief"
+    },
+    {
+     "name": "Makhnovshchina",
+     "wikidata": "Q1436243",
+     "role": "allied with Moscow in 1920"
+    },
+    {
+     "name": "Polish-Soviet War",
+     "wikidata": "Q186284",
+     "role": "drew Red Army forces away"
+    },
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "show": true
+    }
+   ],
+   "features": {
+    "sevastopol": {
+     "active": true
+    },
+    "perekop": {
+     "active": true
+    },
+    "white-south": {
+     "active": false
+    },
+    "crimea-held": {
+     "active": true,
+     "area": [
+      [
+       33.5814,
+       44.4769
+      ],
+      [
+       33.4715,
+       44.475
+      ],
+      [
+       33.4055,
+       44.4987
+      ],
+      [
+       33.3572,
+       44.5386
+      ],
+      [
+       33.3331,
+       44.6151
+      ],
+      [
+       33.4998,
+       46.1724
+      ],
+      [
+       33.5392,
+       46.2439
+      ],
+      [
+       33.6286,
+       46.2891
+      ],
+      [
+       33.7745,
+       46.2848
+      ],
+      [
+       36.5352,
+       45.3709
+      ],
+      [
+       36.6325,
+       45.2912
+      ],
+      [
+       36.6191,
+       45.1867
+      ],
+      [
+       36.5035,
+       45.1205
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "wrangel-evacuation",
+   "title": "Evacuation from the Crimea",
+   "time": "November 1920",
+   "narrative": "Wrangel's northern offensive failed, and his troops were forced south by the Red Army and the Insurgent Army, which pursued them into the Crimea. On 14 November 1920 Wrangel's fleet evacuated him and his army to Constantinople, ending the struggle between Reds and Whites in southern Russia. Around one to two million people, many with Wrangel, left Russia as White emigres; they included a large share of the educated and skilled population. After the defeat of Wrangel the Red Army repudiated its alliance with Makhno and moved against his forces.",
+   "positions": {
+    "white-crimea": {
+     "at": [
+      33.694,
+      46.162
+     ]
+    },
+    "red-south": {
+     "at": [
+      33.694,
+      46.162
+     ]
+    },
+    "makhno": {
+     "at": [
+      34.4,
+      46.5
+     ]
+    },
+    "white-fleet": {
+     "at": [
+      28.976,
+      41.006
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "white-crimea",
+     "type": "retreat",
+     "path": [
+      [
+       35.0,
+       46.9
+      ],
+      [
+       33.694,
+       46.162
+      ]
+     ]
+    },
+    {
+     "unit": "red-south",
+     "type": "advance",
+     "path": [
+      [
+       39.72,
+       47.222
+      ],
+      [
+       37.55,
+       47.096
+      ],
+      [
+       35.4,
+       46.8
+      ],
+      [
+       33.694,
+       46.162
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "makhno",
+     "type": "advance",
+     "path": [
+      [
+       35.3,
+       47.2
+      ],
+      [
+       34.4,
+       46.5
+      ]
+     ]
+    },
+    {
+     "unit": "white-fleet",
+     "type": "sail",
+     "path": [
+      [
+       33.522,
+       44.605
+      ],
+      [
+       32.5,
+       43.6
+      ],
+      [
+       30.5,
+       42.2
+      ],
+      [
+       29.2,
+       41.25
+      ],
+      [
+       28.976,
+       41.006
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1920,
+    "month": 11
+   },
+   "camera": {
+    "center": [
+     32.0,
+     44.5
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Pyotr Wrangel",
+     "wikidata": "Q108260",
+     "role": "evacuated 14 November"
+    },
+    {
+     "name": "Nestor Makhno",
+     "wikidata": "Q47900",
+     "role": "ally turned target"
+    },
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "show": true
+    }
+   ],
+   "features": {
+    "constantinople": {
+     "active": true
+    },
+    "evac-route": {
+     "active": true,
+     "line": [
+      [
+       33.522,
+       44.605
+      ],
+      [
+       33.0067,
+       44.1036
+      ],
+      [
+       32.5,
+       43.6
+      ],
+      [
+       31.8232,
+       43.1372
+      ],
+      [
+       31.1566,
+       42.6705
+      ],
+      [
+       30.5,
+       42.2
+      ],
+      [
+       29.8452,
+       41.7268
+      ],
+      [
+       29.2,
+       41.25
+      ],
+      [
+       28.976,
+       41.006
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "kronstadt",
+   "title": "Kronstadt and the end of war communism",
+   "time": "March 1921",
+   "narrative": "Strikes and demonstrations in Moscow, Petrograd and the countryside marked early 1921, the product of war communism. In March the workers of Petrograd were joined by the sailors of the island fortress of Kronstadt; the rebels demanded newly elected soviets including socialists and anarchists, economic freedom for peasants and workers and an end to bureaucratic organs. Red Army forces crushed the rising: rebels were killed in battle and executed in the following weeks, and many more fled abroad and to the countryside. The rising coincided with the 10th Party Congress and hastened the New Economic Policy, which replaced war communism; Lenin also issued a temporary ban on factions. The campaign against Makhno's anarchists intensified through 1921.",
+   "positions": {
+    "white-crimea": {
+     "state": "hidden"
+    },
+    "white-fleet": {
+     "state": "hidden"
+    },
+    "red-north": {
+     "at": [
+      29.775,
+      59.991
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "red-north",
+     "type": "attack",
+     "path": [
+      [
+       30.316,
+       59.939
+      ],
+      [
+       29.775,
+       59.991
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1921,
+    "month": 3
+   },
+   "camera": {
+    "center": [
+     29.9,
+     60.0
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Vladimir Lenin",
+     "wikidata": "Q1394",
+     "role": "banned party factions"
+    },
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "show": true
+    },
+    {
+     "name": "Red Army",
+     "wikidata": "Q251395",
+     "role": "suppressed the rising"
+    }
+   ],
+   "features": {
+    "kronstadt": {
+     "active": true,
+     "state": "captured",
+     "by": "reds"
+    }
+   }
+  },
+  {
+   "id": "vladivostok",
+   "title": "Vladivostok and the Far East",
+   "time": "June-October 1922",
+   "narrative": "Remnants of Kolchak's army had held Chita with Japanese support, but after the Japanese withdrew from Transbaikalia Ataman Semenov was driven out by the Red Army in November 1920 and took refuge in China. The Japanese, who had considered annexing the Amur region, pulled out of the Priamurye between June and October 1922 as the Far Eastern Republic's People's Revolutionary Army retook most of the area. Vladivostok fell to the Red Army on 25 October 1922 and the Provisional Priamur Government ended. The last pocket, Ayano-Maysky, surrendered in June 1923.",
+   "positions": {
+    "red-far": {
+     "at": [
+      131.886,
+      43.115
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "red-far",
+     "type": "advance",
+     "path": [
+      [
+       113.501,
+       52.033
+      ],
+      [
+       123.9,
+       54.0
+      ],
+      [
+       128.1,
+       51.4
+      ],
+      [
+       135.07,
+       48.48
+      ],
+      [
+       131.886,
+       43.115
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1922,
+    "month": 6,
+    "end": {
+     "year": 1922,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     122.0,
+     49.0
+    ],
+    "zoom": 3.7
+   },
+   "entities": [
+    {
+     "name": "Russian Soviet Federative Socialist Republic",
+     "wikidata": "Q2184",
+     "show": true
+    },
+    {
+     "name": "Red Army",
+     "wikidata": "Q251395",
+     "role": "took Vladivostok"
+    },
+    {
+     "name": "Vladivostok",
+     "wikidata": "Q959",
+     "role": "fell 25 October 1922"
+    }
+   ],
+   "features": {
+    "vladivostok": {
+     "active": true,
+     "state": "captured",
+     "by": "reds"
+    },
+    "far-route": {
+     "active": true,
+     "line": [
+      [
+       113.501,
+       52.033
+      ],
+      [
+       114.0237,
+       52.1586
+      ],
+      [
+       114.5493,
+       52.2818
+      ],
+      [
+       115.0777,
+       52.4028
+      ],
+      [
+       115.6091,
+       52.5213
+      ],
+      [
+       116.1433,
+       52.6374
+      ],
+      [
+       116.6804,
+       52.7512
+      ],
+      [
+       117.2202,
+       52.8625
+      ],
+      [
+       117.7627,
+       52.9713
+      ],
+      [
+       118.308,
+       53.0777
+      ],
+      [
+       118.856,
+       53.1815
+      ],
+      [
+       119.4065,
+       53.2828
+      ],
+      [
+       119.9597,
+       53.3816
+      ],
+      [
+       120.5153,
+       53.4778
+      ],
+      [
+       121.0735,
+       53.5714
+      ],
+      [
+       121.6341,
+       53.6625
+      ],
+      [
+       122.1972,
+       53.7508
+      ],
+      [
+       122.7625,
+       53.8366
+      ],
+      [
+       123.3301,
+       53.9196
+      ],
+      [
+       123.9,
+       54.0
+      ],
+      [
+       124.303,
+       53.7699
+      ],
+      [
+       124.7015,
+       53.5386
+      ],
+      [
+       125.0957,
+       53.3059
+      ],
+      [
+       125.4856,
+       53.0719
+      ],
+      [
+       125.8713,
+       52.8366
+      ],
+      [
+       126.2528,
+       52.6001
+      ],
+      [
+       126.6302,
+       52.3624
+      ],
+      [
+       127.0036,
+       52.1236
+      ],
+      [
+       127.373,
+       51.8835
+      ],
+      [
+       127.7384,
+       51.6423
+      ],
+      [
+       128.1,
+       51.4
+      ],
+      [
+       128.5913,
+       51.2187
+      ],
+      [
+       129.0787,
+       51.0355
+      ],
+      [
+       129.5622,
+       50.8502
+      ],
+      [
+       130.0419,
+       50.6629
+      ],
+      [
+       130.5178,
+       50.4736
+      ],
+      [
+       130.9898,
+       50.2825
+      ],
+      [
+       131.4581,
+       50.0894
+      ],
+      [
+       131.9225,
+       49.8945
+      ],
+      [
+       132.3832,
+       49.6977
+      ],
+      [
+       132.8402,
+       49.4991
+      ],
+      [
+       133.2935,
+       49.2988
+      ],
+      [
+       133.7431,
+       49.0967
+      ],
+      [
+       134.189,
+       48.8928
+      ],
+      [
+       134.6313,
+       48.6872
+      ],
+      [
+       135.07,
+       48.48
+      ],
+      [
+       134.8648,
+       48.167
+      ],
+      [
+       134.662,
+       47.8536
+      ],
+      [
+       134.4617,
+       47.5399
+      ],
+      [
+       134.2638,
+       47.2259
+      ],
+      [
+       134.0682,
+       46.9115
+      ],
+      [
+       133.8749,
+       46.5967
+      ],
+      [
+       133.6838,
+       46.2817
+      ],
+      [
+       133.4949,
+       45.9663
+      ],
+      [
+       133.3082,
+       45.6507
+      ],
+      [
+       133.1235,
+       45.3347
+      ],
+      [
+       132.9409,
+       45.0184
+      ],
+      [
+       132.7603,
+       44.7019
+      ],
+      [
+       132.5817,
+       44.385
+      ],
+      [
+       132.405,
+       44.0679
+      ],
+      [
+       132.2302,
+       43.7505
+      ],
+      [
+       132.0572,
+       43.4329
+      ],
+      [
+       131.886,
+       43.115
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

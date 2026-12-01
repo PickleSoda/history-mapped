@@ -136,14 +136,14 @@ instead of from memory. It was built on 2026-11-28 in four passes:
 
 | Status | Rows | Meaning |
 |---|---|---|
-| `todo` | 531 (305 wide, 226 battles) on 2026-11-29 | Ready for a wave |
-| `done:<slug>` | 215 | Has a story; set after waves 3 and 4 (`emit` only takes `todo`) |
+| `todo` | 471 (257 wide, 214 battles) on 2026-12-01 | Ready for a wave |
+| `done:<slug>` | 275 | Has a story; set after waves 3, 4 and 5 (`emit` only takes `todo`) |
 | `weak:<reason>` | 550 | Mappable but thin, very broad, or overlapping another row; a wave takes them last, or merges them |
 | `dropped:<reason>` | 365 | Not a map story: a modern state, a concept, a single site, a person with no journey |
 | `blocked:<reason>` | 184 | A thin article (153), before the timeline (30), no article (1) |
 
-At wave 4's rates the 531 `todo` rows cost about $300 to write and review and $1,700 more to
-fact-check. Battles never went through triage: they come from the
+At wave 5's rate ($4.42 per story with the fact-check and the sensitive audits) the 471 `todo`
+rows cost about $2,100. Battles never went through triage: they come from the
 battle queue, which was already vetted. Triage worked from the agents' own knowledge, so it is a
 first pass: the `weak` rows are where the next few hundred stories come from.
 
@@ -159,6 +159,11 @@ that the Q-id is the story's anchor, and the author leaves that entity's descrip
 2. **Anchor.** Rows with `in_db n` need their subject imported (`import-slice`, then
    `python -m pipeline.bulk run <id>`) or an in-atlas anchor: a voyage hangs on its leader (as Magellan's
    does), a cartel on its head, a prehistoric movement on the culture it starts from.
+   Then check descriptions: a subject whose entity already has a long description (the entity
+   writer's, `attributes._description_by = writer:…`, or a `.md` with its Q-id) gets
+   `description: no`, because `entities:sync-descriptions` would overwrite it. Battle authors always
+   write one, so a battle item also gets a `note` to skip Step 4 and a `review_note` for the
+   reviewer; before syncing, list the new `.md` files and remove any the wave was told not to write.
 3. **Write, review, check.** A workflow `pipeline()` per item: author → reviewer, one redo on REDO,
    then the fact-check; at most about 300 items per workflow (each item is three agents; the cap is
    1,000). Stage the files by name.

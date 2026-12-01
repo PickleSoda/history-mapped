@@ -1,0 +1,10 @@
+{
+ "id": "story-subjects-wave5-migration",
+ "entity_type": "migration",
+ "description": "Map-story subjects the atlas lacked (wave 5): Aliyah; the Hungarian conquest of the Carpathian Basin",
+ "where": "VALUES ?item { wd:Q597260 wd:Q4218 }",
+ "min_sitelinks": 0,
+ "require": [],
+ "priority": 1,
+ "notes": "hand-picked from catalogue.tsv for story wave 5 (2026-12-01)"
+}

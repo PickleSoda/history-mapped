@@ -1,0 +1,2014 @@
+{
+ "schema": 3,
+ "slug": "yom-kippur-war",
+ "kind": "war",
+ "entity": {
+  "name": "Yom Kippur War",
+  "wikidata": "Q49100"
+ },
+ "title": "Yom Kippur War, 1973",
+ "date_label": "October 1973 (aftermath to 1982)",
+ "year": 1973,
+ "period": {
+  "start": {
+   "year": 1973,
+   "month": 10,
+   "day": 6
+  },
+  "end": {
+   "year": 1982,
+   "month": 4
+  }
+ },
+ "camera": {
+  "center": [
+   34.2,
+   31.6
+  ],
+  "zoom": 5.2
+ },
+ "intro": "The Yom Kippur War, also called the October War, the Ramadan War or the 1973 Arab-Israeli War, was fought from 6 to 25 October 1973 between Israel and a coalition of Arab states led by Egypt and Syria. Most of the fighting took place in the Sinai Peninsula and the Golan Heights, both occupied by Israel since 1967. It began with a surprise attack on Yom Kippur, which coincided with the tenth day of Ramadan. Egypt crossed the Suez Canal in Operation Badr, while Syria advanced in the Golan. Israel halted both and then counter-attacked: it pushed toward Damascus and crossed the canal to encircle Egypt's Third Army. The United States and the Soviet Union resupplied their allies, raising tension between them, and a UN-backed ceasefire was followed by disengagement talks and, five years later, the Camp David Accords.",
+ "outcome": "The final ceasefire of 25 October 1973 left Israel holding 1,600 square kilometres west of the canal and 500 of the Bashan, and Egypt 1,200 on the east bank; disengagements followed in 1974, and Egypt and Israel made peace in 1979.",
+ "uncertainty": "Positions of all units, the crossing and advance routes, the bridgehead, the east-bank strips and the Bashan area are schematic reconstructions. Casualty figures vary: Israeli deaths 2,521 to 2,800; Egyptian and Syrian dead from a lowest estimate of 8,000 to a highest of 18,500, since Egypt and Syria released no official figures. Aircraft losses are given as ranges. Writers differ on whether the Third Army was on the brink of collapse: Seale says yes, Dupuy and Buckwalter doubt it. It is unclear which side fired first after the 22 October ceasefire: Sadat protested alleged Israeli truce violations, and Israel said Egyptian troops had fired first; Quandt notes that, whoever fired first, it was the Israeli army that advanced beyond the 22 October lines. Egyptian air-strike losses are given as 5 aircraft by Egypt and 18 by Pollack. Gamasy says the gap between the Egyptian armies was spotted by an American SR-71 spy plane. In the Bashan, Israel took a further 50 square kilometres in the advance of 11–14 October and held 500 square kilometres at the final ceasefire. The war's end is given as the second ceasefire of 25 October, and also as 26 October.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Israeli forces and gains",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Egyptian forces and gains",
+   "style": "fill"
+  },
+  {
+   "swatch": "#15803d",
+   "label": "Syrian and allied forces",
+   "style": "fill"
+  },
+  {
+   "swatch": "#6b7280",
+   "label": "Routes (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Yom Kippur War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Yom_Kippur_War",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "il",
+   "name": "Israel",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Israel",
+    "wikidata": "Q801"
+   }
+  },
+  {
+   "id": "eg",
+   "name": "Egypt",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Egypt",
+    "wikidata": "Q79"
+   }
+  },
+  {
+   "id": "sy",
+   "name": "Syria and allies",
+   "color": "#15803d",
+   "polity": {
+    "name": "Ba'athist Syria",
+    "wikidata": "Q131404661"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "eg2",
+   "side": "eg",
+   "kind": "army",
+   "label": "Egyptian Second Army"
+  },
+  {
+   "id": "eg3",
+   "side": "eg",
+   "kind": "army",
+   "label": "Egyptian Third Army"
+  },
+  {
+   "id": "ilsinai",
+   "side": "il",
+   "kind": "army",
+   "label": "Israeli Sinai forces"
+  },
+  {
+   "id": "iladan",
+   "side": "il",
+   "kind": "army",
+   "label": "Adan's 162nd Division"
+  },
+  {
+   "id": "ilsharon",
+   "side": "il",
+   "kind": "army",
+   "label": "Sharon's 143rd Division"
+  },
+  {
+   "id": "syn",
+   "side": "sy",
+   "kind": "army",
+   "label": "Syrian forces, Quneitra Gap"
+  },
+  {
+   "id": "sys",
+   "side": "sy",
+   "kind": "army",
+   "label": "Syrian forces, southern Golan"
+  },
+  {
+   "id": "ilgolan",
+   "side": "il",
+   "kind": "army",
+   "label": "Israeli Golan forces"
+  },
+  {
+   "id": "ilres",
+   "side": "il",
+   "kind": "army",
+   "label": "Israeli reserves, 146th Division"
+  },
+  {
+   "id": "arabexp",
+   "side": "sy",
+   "kind": "army",
+   "label": "Iraqi and Jordanian forces"
+  }
+ ],
+ "features": [
+  {
+   "id": "cairo",
+   "kind": "city",
+   "label": "Cairo",
+   "at": [
+    31.236,
+    30.044
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cairo",
+    "wikidata": "Q85"
+   }
+  },
+  {
+   "id": "ismailia",
+   "kind": "city",
+   "label": "Ismailia",
+   "at": [
+    32.277,
+    30.604
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ismailia",
+    "wikidata": "Q217156"
+   }
+  },
+  {
+   "id": "suez",
+   "kind": "port",
+   "label": "Suez",
+   "at": [
+    32.537,
+    29.975
+   ],
+   "active": false,
+   "entity": {
+    "name": "Suez",
+    "wikidata": "Q134514"
+   }
+  },
+  {
+   "id": "portsaid",
+   "kind": "port",
+   "label": "Port Said",
+   "at": [
+    32.306,
+    31.263
+   ],
+   "active": false,
+   "entity": {
+    "name": "Port Said",
+    "wikidata": "Q134509"
+   }
+  },
+  {
+   "id": "quneitra",
+   "kind": "city",
+   "label": "Quneitra",
+   "at": [
+    35.823,
+    33.124
+   ],
+   "active": false,
+   "entity": {
+    "name": "Quneitra",
+    "wikidata": "Q576368"
+   }
+  },
+  {
+   "id": "damascus",
+   "kind": "city",
+   "label": "Damascus",
+   "at": [
+    36.292,
+    33.513
+   ],
+   "active": false,
+   "entity": {
+    "name": "Damascus",
+    "wikidata": "Q3766"
+   }
+  },
+  {
+   "id": "safed",
+   "kind": "city",
+   "label": "Safed",
+   "at": [
+    35.502,
+    32.965
+   ],
+   "active": false,
+   "entity": {
+    "name": "Safed",
+    "wikidata": "Q188336"
+   }
+  },
+  {
+   "id": "hermon",
+   "kind": "site",
+   "label": "Mount Hermon outpost",
+   "at": [
+    35.798,
+    33.305
+   ],
+   "entity": {
+    "name": "Mount Hermon outpost"
+   },
+   "active": false
+  },
+  {
+   "id": "deversoir",
+   "kind": "site",
+   "label": "Deversoir crossing point",
+   "at": [
+    32.335,
+    30.423
+   ],
+   "entity": {
+    "name": "Deversoir crossing point"
+   },
+   "active": false
+  },
+  {
+   "id": "valley",
+   "kind": "site",
+   "label": "Valley of Tears (Quneitra Gap)",
+   "at": [
+    35.8017,
+    33.1772
+   ],
+   "entity": {
+    "name": "Valley of Tears",
+    "wikidata": "Q2907870"
+   },
+   "active": false
+  },
+  {
+   "id": "crossing",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Egyptian crossing, 6 October",
+   "line": [
+    [
+     32.22,
+     30.6
+    ],
+    [
+     32.42,
+     30.6
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "syrsouth",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Syrian thrust in the southern Golan",
+   "line": [
+    [
+     35.98,
+     32.95
+    ],
+    [
+     35.8,
+     32.92
+    ],
+    [
+     35.7,
+     32.9
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "advgolan",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Israeli advance toward Damascus",
+   "line": [
+    [
+     35.736,
+     33.058
+    ],
+    [
+     35.823,
+     33.124
+    ],
+    [
+     36.023,
+     33.284
+    ],
+    [
+     36.07,
+     33.32
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "crossroute",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Israeli crossing at Deversoir",
+   "line": [
+    [
+     32.62,
+     30.45
+    ],
+    [
+     32.5,
+     30.44
+    ],
+    [
+     32.335,
+     30.423
+    ],
+    [
+     32.27,
+     30.4
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "southdrive",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Israeli drive south on the west bank",
+   "line": [
+    [
+     32.27,
+     30.4
+    ],
+    [
+     32.22,
+     30.22
+    ],
+    [
+     32.3,
+     30.08
+    ],
+    [
+     32.45,
+     30.0
+    ],
+    [
+     32.46,
+     29.93
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "bashan",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Bashan salient taken by Israel",
+   "area": [
+    [
+     35.9879,
+     33.0564
+    ],
+    [
+     35.9635,
+     33.0339
+    ],
+    [
+     35.9284,
+     33.0261
+    ],
+    [
+     35.8939,
+     33.0353
+    ],
+    [
+     35.8767,
+     33.0497
+    ],
+    [
+     35.8656,
+     33.0787
+    ],
+    [
+     35.8864,
+     33.1889
+    ],
+    [
+     35.9728,
+     33.3179
+    ],
+    [
+     36.0366,
+     33.3662
+    ],
+    [
+     36.0858,
+     33.3723
+    ],
+    [
+     36.1256,
+     33.3474
+    ],
+    [
+     36.1324,
+     33.3063
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "il"
+  },
+  {
+   "id": "bridgehead",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Israeli west-bank bridgehead",
+   "area": [
+    [
+     32.5214,
+     29.9392
+    ],
+    [
+     32.5172,
+     29.9087
+    ],
+    [
+     32.4945,
+     29.8851
+    ],
+    [
+     32.4488,
+     29.8769
+    ],
+    [
+     32.4172,
+     29.8908
+    ],
+    [
+     32.1635,
+     30.1971
+    ],
+    [
+     32.1579,
+     30.226
+    ],
+    [
+     32.1878,
+     30.456
+    ],
+    [
+     32.1949,
+     30.4756
+    ],
+    [
+     32.2198,
+     30.4973
+    ],
+    [
+     32.2662,
+     30.5021
+    ],
+    [
+     32.2876,
+     30.4931
+    ],
+    [
+     32.3087,
+     30.4687
+    ],
+    [
+     32.5085,
+     29.9986
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "il"
+  },
+  {
+   "id": "eastbank2",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Egyptian Second Army east-bank strip",
+   "area": [
+    [
+     32.37,
+     30.503
+    ],
+    [
+     32.3483,
+     30.5105
+    ],
+    [
+     32.3387,
+     30.5288
+    ],
+    [
+     32.3189,
+     30.9343
+    ],
+    [
+     32.3273,
+     30.9487
+    ],
+    [
+     32.3437,
+     30.9564
+    ],
+    [
+     32.456,
+     30.9565
+    ],
+    [
+     32.4718,
+     30.9495
+    ],
+    [
+     32.4814,
+     30.9312
+    ],
+    [
+     32.5009,
+     30.5257
+    ],
+    [
+     32.4926,
+     30.5113
+    ],
+    [
+     32.4763,
+     30.5036
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "eg"
+  },
+  {
+   "id": "eastbank3",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Egyptian Third Army east-bank strip",
+   "area": [
+    [
+     32.59,
+     29.933
+    ],
+    [
+     32.5727,
+     29.9376
+    ],
+    [
+     32.5595,
+     29.9547
+    ],
+    [
+     32.5612,
+     30.1403
+    ],
+    [
+     32.5679,
+     30.1491
+    ],
+    [
+     32.5839,
+     30.1565
+    ],
+    [
+     32.7019,
+     30.1549
+    ],
+    [
+     32.7159,
+     30.145
+    ],
+    [
+     32.7212,
+     30.13
+    ],
+    [
+     32.7188,
+     29.9497
+    ],
+    [
+     32.7073,
+     29.9376
+    ],
+    [
+     32.6961,
+     29.9335
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "eg"
+  }
+ ],
+ "steps": [
+  {
+   "id": "opening-sinai",
+   "title": "The crossing of the canal",
+   "time": "6 October 1973",
+   "narrative": "On Yom Kippur, which fell on the tenth day of Ramadan, Egypt opened Operation Badr at 2:00 pm with an air strike by more than 200 aircraft and a barrage by over 2,000 guns lasting 53 minutes against the Bar Lev Line. Between 14:05 and 17:30 an assault force of 32,000 infantry crossed the Suez Canal in twelve waves at five crossing areas. Engineers breached the sand walls with high-pressure water cannon, tested beforehand, using water from the canal, and each infantry division carried anti-tank rockets and guided missiles because armour would not follow for about twelve hours. The Second Army attacked in the north and the Third Army in the south.",
+   "positions": {
+    "eg2": {
+     "at": [
+      32.42,
+      30.6
+     ]
+    },
+    "eg3": {
+     "at": [
+      32.62,
+      30.08
+     ]
+    },
+    "ilsinai": {
+     "at": [
+      32.8,
+      30.45
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "eg2",
+     "type": "march",
+     "path": [
+      [
+       32.22,
+       30.6
+      ],
+      [
+       32.42,
+       30.6
+      ]
+     ]
+    },
+    {
+     "unit": "eg3",
+     "type": "march",
+     "path": [
+      [
+       32.3,
+       30.1
+      ],
+      [
+       32.62,
+       30.08
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1973,
+    "month": 10,
+    "day": 6
+   },
+   "camera": {
+    "center": [
+     32.6,
+     30.5
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Egypt",
+     "wikidata": "Q79",
+     "role": "attacked across the Suez Canal",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "role": "held the Bar Lev Line",
+     "show": true
+    },
+    {
+     "name": "Anwar Sadat",
+     "wikidata": "Q42013",
+     "role": "Egyptian president"
+    },
+    {
+     "name": "Operation Badr",
+     "wikidata": "Q2704666",
+     "role": "Egyptian crossing plan"
+    }
+   ],
+   "features": {
+    "cairo": {
+     "active": true
+    },
+    "ismailia": {
+     "active": true
+    },
+    "suez": {
+     "active": true
+    },
+    "portsaid": {
+     "active": true
+    },
+    "crossing": {
+     "active": true,
+     "line": [
+      [
+       32.22,
+       30.6
+      ],
+      [
+       32.42,
+       30.6
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "opening-golan",
+   "title": "The Syrian attack on the Golan",
+   "time": "6 October 1973",
+   "narrative": "At 14:00 Syria opened with an air strike and a fifty-minute barrage, then sent three infantry divisions, with tank and engineering support, over the ceasefire line; two armoured divisions followed from the second day. Facing them were two Israeli armoured brigades, an infantry brigade and other units: about 3,000 troops and 180 tanks, against 28,000 Syrian troops and 800 tanks. At 14:45 Syrian paratroopers came down Mount Hermon and around 17:00 took the Israeli observation post there. The Israeli defence rested on the Purple Line, a tank ditch and minefields, with tank ramps behind it.",
+   "positions": {
+    "eg2": {
+     "state": "hidden"
+    },
+    "eg3": {
+     "state": "hidden"
+    },
+    "ilsinai": {
+     "state": "hidden"
+    },
+    "syn": {
+     "at": [
+      35.83,
+      33.17
+     ]
+    },
+    "sys": {
+     "at": [
+      35.98,
+      32.95
+     ]
+    },
+    "ilgolan": {
+     "at": [
+      35.736,
+      33.058
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "syn",
+     "type": "attack",
+     "path": [
+      [
+       36.05,
+       33.17
+      ],
+      [
+       35.83,
+       33.17
+      ]
+     ]
+    },
+    {
+     "unit": "sys",
+     "type": "attack",
+     "path": [
+      [
+       36.1,
+       32.97
+      ],
+      [
+       35.98,
+       32.95
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1973,
+    "month": 10,
+    "day": 6
+   },
+   "camera": {
+    "center": [
+     35.85,
+     33.1
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Ba'athist Syria",
+     "wikidata": "Q131404661",
+     "role": "attacked in the Golan Heights",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Hafez al-Assad",
+     "wikidata": "Q118725",
+     "role": "Syrian president"
+    },
+    {
+     "name": "Mustafa Tlass",
+     "wikidata": "Q403707",
+     "role": "Syrian defence minister"
+    }
+   ],
+   "features": {
+    "quneitra": {
+     "active": true
+    },
+    "damascus": {
+     "active": true
+    },
+    "hermon": {
+     "active": true
+    },
+    "safed": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "golan-crisis",
+   "title": "Breakthrough in the south",
+   "time": "7 October 1973",
+   "narrative": "In the southern Golan the Syrians broke through, and around midnight Northern Command's Yitzhak Hofi warned that the whole plateau might be lost. Moshe Dayan ordered the Jordan bridges prepared for demolition. Chief of staff David Elazar nonetheless gave priority to the north, because of its nearness to Israeli towns, and ordered the 146th division, once mobilised, to retake the southern Golan. In the northern sector, at the Quneitra Gap, the 7th Armoured Brigade under Avigdor Ben-Gal held the rocky hill line covering the northern flank of the Nafah headquarters for four days. The Israeli attempt to destroy the Syrian missile belt on 7 October cost six Phantoms for one battery.",
+   "positions": {
+    "sys": {
+     "at": [
+      35.7,
+      32.9
+     ]
+    },
+    "ilres": {
+     "at": [
+      35.502,
+      32.965
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sys",
+     "type": "attack",
+     "path": [
+      [
+       35.98,
+       32.95
+      ],
+      [
+       35.8,
+       32.92
+      ],
+      [
+       35.7,
+       32.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1973,
+    "month": 10,
+    "day": 7
+   },
+   "camera": {
+    "center": [
+     35.75,
+     33.0
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Ba'athist Syria",
+     "wikidata": "Q131404661",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Yitzhak Hofi",
+     "wikidata": "Q946803",
+     "role": "Northern Command"
+    },
+    {
+     "name": "Moshe Dayan",
+     "wikidata": "Q188783",
+     "role": "Israeli defence minister"
+    },
+    {
+     "name": "David Elazar",
+     "wikidata": "Q467177",
+     "role": "Israeli chief of staff"
+    }
+   ],
+   "features": {
+    "syrsouth": {
+     "active": true,
+     "line": [
+      [
+       35.98,
+       32.95
+      ],
+      [
+       35.8,
+       32.92
+      ],
+      [
+       35.7,
+       32.9
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sinai-counterattack",
+   "title": "The failed Israeli counter-attack",
+   "time": "8 October 1973",
+   "narrative": "On 8 October Avraham Adan's 162nd Armoured Division, 183 tanks in three brigades with one brigade still arriving, counter-attacked toward the Bar Lev strongpoints opposite Ismailia. Southern Command's Shmuel Gonen had changed the cautious plan after optimistic field reports. The ill-coordinated assaults met Egyptian tanks, artillery and infantry with anti-tank rockets. A first force of about 25 tanks came within 800 metres of the canal and lost 18 tanks within minutes. Over 50 Israeli tanks were destroyed and eight captured. That evening Ariel Sharon's 143rd Division repulsed an Egyptian counter-attack, which lost 50 tanks.",
+   "positions": {
+    "eg2": {
+     "at": [
+      32.45,
+      30.6
+     ]
+    },
+    "eg3": {
+     "at": [
+      32.64,
+      30.08
+     ]
+    },
+    "iladan": {
+     "at": [
+      32.46,
+      30.56
+     ]
+    },
+    "ilsharon": {
+     "at": [
+      32.8,
+      30.38
+     ]
+    },
+    "syn": {
+     "state": "hidden"
+    },
+    "sys": {
+     "state": "hidden"
+    },
+    "ilgolan": {
+     "state": "hidden"
+    },
+    "ilres": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "iladan",
+     "type": "attack",
+     "path": [
+      [
+       32.85,
+       30.5
+      ],
+      [
+       32.46,
+       30.56
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1973,
+    "month": 10,
+    "day": 8
+   },
+   "camera": {
+    "center": [
+     32.7,
+     30.5
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Egypt",
+     "wikidata": "Q79",
+     "show": true
+    },
+    {
+     "name": "Shmuel Gonen",
+     "wikidata": "Q2915878",
+     "role": "commanded Southern Command"
+    },
+    {
+     "name": "Ariel Sharon",
+     "wikidata": "Q60206",
+     "role": "commanded the 143rd Division"
+    }
+   ]
+  },
+  {
+   "id": "golan-retaken",
+   "title": "The Golan is cleared",
+   "time": "8–10 October 1973",
+   "narrative": "From 8 October arriving reserves pushed the Syrians back. In the Quneitra Gap the Syrian independent 81st Armoured Brigade attacked on the night of 7/8 October and was beaten off; the Israeli brigade came to call the gap the Valley of Tears. On 9 October the Syrian Republican Guard's 70th Armoured Brigade attacked, and a force of thirteen tanks assembled by Yossi Ben-Hanan restored the position. The Syrians lost some 260 tanks in the gap since 6 October. By 10 October the last Syrian unit in the central sector had been pushed back across the Purple Line. After Syrian FROG-7 rockets struck the Ramat David air base and civilian settlements, seven Israeli Phantoms struck the Syrian General Staff headquarters in Damascus in retaliation.",
+   "positions": {
+    "iladan": {
+     "state": "hidden"
+    },
+    "ilsharon": {
+     "state": "hidden"
+    },
+    "syn": {
+     "at": [
+      36.02,
+      33.15
+     ]
+    },
+    "sys": {
+     "at": [
+      35.98,
+      32.97
+     ]
+    },
+    "ilres": {
+     "at": [
+      35.72,
+      32.93
+     ]
+    },
+    "ilgolan": {
+     "at": [
+      35.74,
+      33.04
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "syn",
+     "type": "retreat",
+     "path": [
+      [
+       35.83,
+       33.17
+      ],
+      [
+       36.02,
+       33.15
+      ]
+     ]
+    },
+    {
+     "unit": "sys",
+     "type": "retreat",
+     "path": [
+      [
+       35.7,
+       32.9
+      ],
+      [
+       35.8,
+       32.92
+      ],
+      [
+       35.98,
+       32.97
+      ]
+     ]
+    },
+    {
+     "unit": "ilres",
+     "type": "attack",
+     "path": [
+      [
+       35.502,
+       32.965
+      ],
+      [
+       35.72,
+       32.93
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1973,
+    "month": 10,
+    "day": 8,
+    "end": {
+     "year": 1973,
+     "month": 10,
+     "day": 10
+    }
+   },
+   "camera": {
+    "center": [
+     35.85,
+     33.05
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Syria",
+     "wikidata": "Q131404661",
+     "show": true
+    },
+    {
+     "name": "Israel Tal",
+     "wikidata": "Q371935",
+     "role": "Israeli deputy chief of staff"
+    }
+   ],
+   "features": {
+    "valley": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "into-syria",
+   "title": "Israel crosses the Purple Line",
+   "time": "11–14 October 1973",
+   "narrative": "After a day of debate Prime Minister Golda Meir decided the attack into Syria should go ahead on 11 October. Her reasoning was that shifting a division to Sinai would take four days and a war ending then would leave Israel with a loss in the south and no gain in the north. Three Israeli divisions broke the first and second Syrian defensive lines near Sasa and took a further 50 square kilometres in the Bashan salient. The advance reached within 30 km of Damascus, whose outskirts were shelled, and met stiff resistance from Syrian reservists in prepared positions.",
+   "positions": {
+    "ilgolan": {
+     "at": [
+      36.07,
+      33.32
+     ]
+    },
+    "syn": {
+     "at": [
+      36.22,
+      33.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ilgolan",
+     "type": "advance",
+     "path": [
+      [
+       35.74,
+       33.04
+      ],
+      [
+       35.823,
+       33.124
+      ],
+      [
+       36.023,
+       33.284
+      ],
+      [
+       36.07,
+       33.32
+      ]
+     ]
+    },
+    {
+     "unit": "syn",
+     "type": "retreat",
+     "path": [
+      [
+       36.02,
+       33.15
+      ],
+      [
+       36.22,
+       33.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1973,
+    "month": 10,
+    "day": 11,
+    "end": {
+     "year": 1973,
+     "month": 10,
+     "day": 14
+    }
+   },
+   "camera": {
+    "center": [
+     35.95,
+     33.2
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Syria",
+     "wikidata": "Q131404661",
+     "show": true
+    },
+    {
+     "name": "Golda Meir",
+     "wikidata": "Q42992",
+     "role": "Israeli prime minister"
+    }
+   ],
+   "features": {
+    "bashan": {
+     "active": true,
+     "area": [
+      [
+       35.9879,
+       33.0564
+      ],
+      [
+       35.9635,
+       33.0339
+      ],
+      [
+       35.9284,
+       33.0261
+      ],
+      [
+       35.8939,
+       33.0353
+      ],
+      [
+       35.8767,
+       33.0497
+      ],
+      [
+       35.8656,
+       33.0787
+      ],
+      [
+       35.8864,
+       33.1889
+      ],
+      [
+       35.9728,
+       33.3179
+      ],
+      [
+       36.0366,
+       33.3662
+      ],
+      [
+       36.0858,
+       33.3723
+      ],
+      [
+       36.1256,
+       33.3474
+      ],
+      [
+       36.1324,
+       33.3063
+      ]
+     ]
+    },
+    "advgolan": {
+     "active": true,
+     "line": [
+      [
+       35.736,
+       33.058
+      ],
+      [
+       35.823,
+       33.124
+      ],
+      [
+       36.023,
+       33.284
+      ],
+      [
+       36.07,
+       33.32
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sinai-armor-battle",
+   "title": "The Egyptian thrust eastward",
+   "time": "14 October 1973",
+   "narrative": "On 14 October Egypt attacked eastward with armoured and mechanised units toward the Mitla and Gidi passes; Ahmad Ismail Ali and Sadat had overruled Chief of Staff Saad el-Shazly, who opposed an advance that would leave the armour without adequate air cover. The attack was made over a broad front by 800 to 1,000 tanks against 700 to 750 Israeli tanks. It failed: at least 250 Egyptian tanks and about 200 armoured vehicles were destroyed, Egyptian casualties exceeded 1,000, and fewer than 40 Israeli tanks were hit, most returned to service. Israeli casualties were 665. Kenneth Pollack credits an Israeli commando raid early that day on an Egyptian signals-intercept site at Jebel Ataqah with seriously disrupting Egyptian command and control.",
+   "positions": {
+    "ilsinai": {
+     "at": [
+      32.85,
+      30.45
+     ]
+    },
+    "eg2": {
+     "at": [
+      32.7,
+      30.52
+     ]
+    },
+    "eg3": {
+     "at": [
+      32.78,
+      30.12
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "eg2",
+     "type": "attack",
+     "path": [
+      [
+       32.45,
+       30.6
+      ],
+      [
+       32.7,
+       30.52
+      ]
+     ]
+    },
+    {
+     "unit": "eg3",
+     "type": "attack",
+     "path": [
+      [
+       32.64,
+       30.08
+      ],
+      [
+       32.78,
+       30.12
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1973,
+    "month": 10,
+    "day": 14
+   },
+   "camera": {
+    "center": [
+     32.9,
+     30.45
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Egypt",
+     "wikidata": "Q79",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Saad el-Shazly",
+     "wikidata": "Q926452",
+     "role": "Egyptian chief of staff"
+    }
+   ],
+   "features": {
+    "bashan": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "suez-crossing",
+   "title": "Israel crosses at Deversoir",
+   "time": "15–17 October 1973",
+   "narrative": "On 9 October an Israeli reconnaissance force had detected a gap between the Egyptian Second and Third Armies near Deversoir, at the northern edge of the Great Bitter Lake. On the night of 15 October 750 paratroopers of Danny Matt's brigade crossed in rubber dinghies, followed by tanks on rafts; Haim Erez's 20 tanks and seven armoured carriers pushed 12 km into Egypt and attacked missile sites, which opened the way for stronger air attacks. On 16 October Shazly ordered the 21st Armoured Division and the 25th Independent Armoured Brigade to attack in a pincer against the perceived threat to the Second Army; their attacks were uncoordinated, and Adan's division destroyed 50 to 60 tanks of the first and 86 of 96 of the second. Egyptian fire and air raids damaged the bridge on 17 October.",
+   "positions": {
+    "ilsharon": {
+     "at": [
+      32.27,
+      30.4
+     ]
+    },
+    "iladan": {
+     "at": [
+      32.48,
+      30.37
+     ]
+    },
+    "eg2": {
+     "at": [
+      32.55,
+      30.55
+     ]
+    },
+    "eg3": {
+     "at": [
+      32.62,
+      30.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ilsharon",
+     "type": "march",
+     "path": [
+      [
+       32.8,
+       30.38
+      ],
+      [
+       32.5,
+       30.44
+      ],
+      [
+       32.335,
+       30.423
+      ],
+      [
+       32.27,
+       30.4
+      ]
+     ]
+    },
+    {
+     "unit": "iladan",
+     "type": "attack",
+     "path": [
+      [
+       32.85,
+       30.5
+      ],
+      [
+       32.62,
+       30.42
+      ],
+      [
+       32.48,
+       30.37
+      ]
+     ]
+    },
+    {
+     "unit": "eg2",
+     "type": "retreat",
+     "path": [
+      [
+       32.7,
+       30.52
+      ],
+      [
+       32.55,
+       30.55
+      ]
+     ]
+    },
+    {
+     "unit": "eg3",
+     "type": "retreat",
+     "path": [
+      [
+       32.78,
+       30.12
+      ],
+      [
+       32.62,
+       30.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1973,
+    "month": 10,
+    "day": 15,
+    "end": {
+     "year": 1973,
+     "month": 10,
+     "day": 17
+    }
+   },
+   "camera": {
+    "center": [
+     32.45,
+     30.4
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Egypt",
+     "wikidata": "Q79",
+     "show": true
+    },
+    {
+     "name": "Ariel Sharon",
+     "wikidata": "Q60206",
+     "role": "led the crossing division"
+    }
+   ],
+   "features": {
+    "deversoir": {
+     "active": true
+    },
+    "crossroute": {
+     "active": true,
+     "line": [
+      [
+       32.62,
+       30.45
+      ],
+      [
+       32.5,
+       30.44
+      ],
+      [
+       32.335,
+       30.423
+      ],
+      [
+       32.27,
+       30.4
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "arab-intervention",
+   "title": "Iraqi and Jordanian forces in Syria",
+   "time": "16–20 October 1973",
+   "narrative": "As the Syrian position worsened, Jordan sent an expeditionary force and Iraq sent the 3rd and 6th Armoured Divisions, some 30,000 men, with 250 to 500 tanks, into Syria. Jordanian troops deployed to the Jordanian-Syrian frontier on the night of 12–13 October and joined Syrian and Iraqi assaults on 16 and 19 October. The Iraqis, unexpected by Israeli intelligence, struck the exposed southern flank of the Israeli advance and forced its leading units back a few kilometres. Syrian, Iraqi and Jordanian counter-attacks stopped further Israeli gains but could not dislodge Israel from the Bashan salient, and Arab forces lost 120 tanks in the most effective attack, on 20 October.",
+   "positions": {
+    "ilgolan": {
+     "at": [
+      36.05,
+      33.3
+     ]
+    },
+    "arabexp": {
+     "at": [
+      36.2,
+      33.15
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "arabexp",
+     "type": "march",
+     "path": [
+      [
+       36.9,
+       33.05
+      ],
+      [
+       36.55,
+       33.1
+      ],
+      [
+       36.2,
+       33.15
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1973,
+    "month": 10,
+    "day": 16,
+    "end": {
+     "year": 1973,
+     "month": 10,
+     "day": 20
+    }
+   },
+   "camera": {
+    "center": [
+     36.0,
+     33.15
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Ba'athist Syria",
+     "wikidata": "Q131404661",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "ceasefire-22",
+   "title": "Resolution 338 and the Hermon",
+   "time": "22 October 1973",
+   "narrative": "On 22 October the UN Security Council passed Resolution 338, 14 to 0, a ceasefire negotiated largely between the United States and the Soviet Union, to take effect at 6:52 pm Israeli time. Minutes before, three Scud missiles were fired at Israeli targets by Egyptian forces or Soviet personnel in Egypt; one hit a supply convoy and killed seven soldiers. Sharon's division had not taken Ismailia, and Israeli units were a few hundred metres from the last road linking Cairo and Suez. Firefights broke out as units regrouped, and Israel resumed its drive south. On the Golan, the Golani Brigade and Sayeret Matkal retook the Hermon outpost the same day.",
+   "positions": {
+    "arabexp": {
+     "state": "hidden"
+    },
+    "iladan": {
+     "at": [
+      32.22,
+      30.22
+     ]
+    },
+    "eg2": {
+     "at": [
+      32.42,
+      30.68
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "iladan",
+     "type": "advance",
+     "path": [
+      [
+       32.48,
+       30.37
+      ],
+      [
+       32.335,
+       30.423
+      ],
+      [
+       32.3,
+       30.35
+      ],
+      [
+       32.22,
+       30.22
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1973,
+    "month": 10,
+    "day": 22
+   },
+   "camera": {
+    "center": [
+     34.4,
+     32.2
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "United Nations Security Council",
+     "wikidata": "Q37470",
+     "role": "passed Resolution 338",
+     "show": false
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Egypt",
+     "wikidata": "Q79",
+     "show": true
+    },
+    {
+     "name": "Leonid Brezhnev",
+     "wikidata": "Q765165",
+     "role": "Soviet leader"
+    }
+   ],
+   "features": {
+    "hermon": {
+     "active": true,
+     "state": "captured",
+     "by": "il"
+    }
+   }
+  },
+  {
+   "id": "third-army",
+   "title": "The Third Army encircled",
+   "time": "23–25 October 1973",
+   "narrative": "Adan resumed his attack on 23 October. Israeli troops completed the drive south, captured the last road south of Suez and encircled the Egyptian Third Army on the east bank. An Israeli tank battalion took Adabiya with naval support shortly before the ceasefire took hold, and about 1,500 Egyptian prisoners were taken. In Suez the Israelis failed to break into the centre; the city was divided, with the Egyptians holding the centre. By the end of the war Israeli forces stood some 101 km from Cairo and held 1,600 square kilometres west of the canal, while Egypt held about 1,200 on the east bank. Kissinger pressed Israel not to destroy the trapped army; Dupuy, Herzog and Seale disagree on how close to collapse it was.",
+   "positions": {
+    "iladan": {
+     "at": [
+      32.45,
+      30.0
+     ]
+    },
+    "eg3": {
+     "at": [
+      32.62,
+      30.05
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "iladan",
+     "type": "advance",
+     "path": [
+      [
+       32.22,
+       30.22
+      ],
+      [
+       32.3,
+       30.08
+      ],
+      [
+       32.45,
+       30.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1973,
+    "month": 10,
+    "day": 23,
+    "end": {
+     "year": 1973,
+     "month": 10,
+     "day": 25
+    }
+   },
+   "camera": {
+    "center": [
+     32.4,
+     30.2
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Egypt",
+     "wikidata": "Q79",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "pressed Israel to spare the Third Army",
+     "show": true
+    }
+   ],
+   "features": {
+    "southdrive": {
+     "active": true,
+     "line": [
+      [
+       32.27,
+       30.4
+      ],
+      [
+       32.22,
+       30.22
+      ],
+      [
+       32.3,
+       30.08
+      ],
+      [
+       32.45,
+       30.0
+      ],
+      [
+       32.46,
+       29.93
+      ]
+     ]
+    },
+    "bridgehead": {
+     "active": true
+    },
+    "eastbank2": {
+     "active": true
+    },
+    "eastbank3": {
+     "active": true
+    },
+    "suez": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "disengagement",
+   "title": "Ceasefire lines and talks",
+   "time": "24 October 1973 – 31 May 1974",
+   "narrative": "The Security Council repeated its call on 24 October in Resolution 339, and most heavy fighting on the Egyptian front ended by 26 October. Israeli-Egyptian talks at Kilometre 101 on 28 October between Aharon Yariv and Mohamed el-Gamasy let non-military supplies reach the Third Army and arranged an exchange of prisoners. Kissinger's shuttle diplomacy produced the Sinai separation agreement of 18 January 1974 and an Israeli-Syrian disengagement agreement of 31 May 1974, setting up a UN buffer zone and the UNDOF force. Israel suffered 2,521 to 2,800 killed; Egyptian and Syrian dead are put between 8,000 and 18,500, as Egypt and Syria never published official figures.",
+   "date": {
+    "year": 1973,
+    "month": 10,
+    "day": 24,
+    "end": {
+     "year": 1974,
+     "month": 5,
+     "day": 31
+    }
+   },
+   "camera": {
+    "center": [
+     34.3,
+     31.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    },
+    {
+     "name": "Egypt",
+     "wikidata": "Q79",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Syria",
+     "wikidata": "Q131404661",
+     "show": true
+    },
+    {
+     "name": "Mohamed el-Gamasy",
+     "wikidata": "Q2468387",
+     "role": "Egyptian negotiator"
+    }
+   ],
+   "features": {
+    "hermon": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "peace",
+   "title": "From war to the peace treaty",
+   "time": "1978–1982",
+   "narrative": "The war was a direct antecedent of the Camp David Accords. At the summit of 5 to 17 September 1978, hosted by Jimmy Carter, Sadat and Menachem Begin negotiated terms that led to the Egypt-Israel peace treaty of 1979, the first treaty between Israel and an Arab state. Israel withdrew its troops and settlers from the Sinai in exchange for normal relations, the last leaving on 26 April 1982. Many in the Arab world were angered, and Egypt was suspended from the Arab League until 1989. George Friedman argues that both sides drew the lesson that a negotiated settlement made sense.",
+   "date": {
+    "year": 1978,
+    "month": 9,
+    "day": 5,
+    "end": {
+     "year": 1982,
+     "month": 4,
+     "day": 26
+    }
+   },
+   "camera": {
+    "center": [
+     33.5,
+     30.8
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Camp David Accords",
+     "wikidata": "Q309204",
+     "role": "1978 summit"
+    },
+    {
+     "name": "Egypt–Israel peace treaty",
+     "wikidata": "Q1129412",
+     "role": "1979 treaty"
+    },
+    {
+     "name": "Jimmy Carter",
+     "wikidata": "Q23685",
+     "role": "US president"
+    },
+    {
+     "name": "Egypt",
+     "wikidata": "Q79",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "show": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2277 @@
+{
+ "schema": 3,
+ "slug": "battle-of-marengo",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Marengo",
+  "wikidata": "Q273011"
+ },
+ "title": "Battle of Marengo",
+ "date_label": "14 June 1800",
+ "year": 1800,
+ "intro": "On 14 June 1800 the Austrian army of Michael von Melas came out of Alessandria across the Bormida and\n        attacked the French Army of the Reserve under First Consul Napoleon Bonaparte on the plain of Marengo, in\n        Piedmont. Bonaparte had crossed the Alps in the spring and had put himself between the Austrians and their\n        communications, but he did not at first realise that Melas meant to break out rather than retreat. The\n        Austrians were stronger in men and guns and for most of the day drove the French back, taking Marengo and\n        the line of the Fontanone. Late in the afternoon Desaix arrived with a fresh division, and a counter-attack\n        broke the Austrian pursuit column. The French kept the field and the Austrians withdrew into Alessandria.",
+ "outcome": "French victory: the Austrian army fell back into Alessandria at nightfall.",
+ "uncertainty": "The times of day are approximate. Desaix reported to Bonaparte in person shortly before 5 pm,\n        but his arrival is also put at about 5:30 pm. The courses of the Bormida and the Fontanone are\n        conjectural, as are the exact placements of the units, the route of Desaix's division and Bonaparte's position\n        on the field. Austrian losses are given as 6,000 killed or wounded and 8,000 captured, and also as 6,500 dead or\n        wounded and almost 8,000 taken prisoner; the overall Austrian loss is also put at about 14,000 killed, wounded\n        or captured, while modern sources give 9,402 in all (963 killed, 5,518 wounded and 2,921 captured). French\n        losses are put between 5,600 and 7,000, with at least 1,100 killed, 3,600 wounded and 900 captured; another\n        figure is on the order of 4,700 killed and wounded and 900 missing or captured. Desaix's remark that the battle\n        was lost but another could be won is reported as a story.",
+ "sources": [
+  {
+   "title": "Battle of Marengo - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Marengo",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "f",
+   "name": "French",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "French First Republic",
+    "wikidata": "Q58296"
+   },
+   "commanders": [
+    {
+     "name": "Napoleon Bonaparte",
+     "wikidata": "Q517",
+     "role": "First Consul"
+    }
+   ],
+   "strength": "22,000 men and 15 guns at first; about 6,000 more with Desaix",
+   "losses": "5,600 to 7,000"
+  },
+  {
+   "id": "a",
+   "name": "Austrians",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Habsburg monarchy",
+    "wikidata": "Q153136"
+   },
+   "commanders": [
+    {
+     "name": "Michael von Melas",
+     "wikidata": "Q112009",
+     "role": "army commander"
+    }
+   ],
+   "strength": "30,000 men and 100 guns",
+   "losses": "6,000 killed or wounded and 8,000 captured; 9,402 in all in modern sources"
+  }
+ ],
+ "units": [
+  {
+   "id": "a-oreilly",
+   "side": "a",
+   "kind": "infantry",
+   "label": "O'Reilly's division",
+   "strength": "3,300"
+  },
+  {
+   "id": "a-frimont",
+   "side": "a",
+   "kind": "light_cavalry",
+   "label": "Frimont's advance guard",
+   "strength": "1,200"
+  },
+  {
+   "id": "a-hadik",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Hadik's division"
+  },
+  {
+   "id": "a-kaim",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Kaim's division"
+  },
+  {
+   "id": "a-grenadiers",
+   "side": "a",
+   "kind": "heavy_infantry",
+   "label": "Austrian grenadiers"
+  },
+  {
+   "id": "a-ott",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Ott's column",
+   "strength": "7,500"
+  },
+  {
+   "id": "a-nimptsch",
+   "side": "a",
+   "kind": "light_cavalry",
+   "label": "Nimptsch's hussars",
+   "strength": "2,300"
+  },
+  {
+   "id": "a-pilatti",
+   "side": "a",
+   "kind": "light_cavalry",
+   "label": "Pilatti's dragoons"
+  },
+  {
+   "id": "a-column",
+   "side": "a",
+   "kind": "infantry",
+   "label": "Pursuit column (Zach)"
+  },
+  {
+   "id": "a-batteries",
+   "side": "a",
+   "kind": "artillery",
+   "label": "Austrian batteries"
+  },
+  {
+   "id": "a-dragoons",
+   "side": "a",
+   "kind": "heavy_cavalry",
+   "label": "Liechtenstein Dragoons"
+  },
+  {
+   "id": "a-melas",
+   "side": "a",
+   "kind": "commander",
+   "label": "Melas"
+  },
+  {
+   "id": "f-gardanne",
+   "side": "f",
+   "kind": "infantry",
+   "label": "Gardanne's division"
+  },
+  {
+   "id": "f-chambarlhac",
+   "side": "f",
+   "kind": "infantry",
+   "label": "Chambarlhac's division"
+  },
+  {
+   "id": "f-watrin",
+   "side": "f",
+   "kind": "infantry",
+   "label": "Lannes: Watrin's division"
+  },
+  {
+   "id": "f-kellermann",
+   "side": "f",
+   "kind": "heavy_cavalry",
+   "label": "Kellermann's cavalry",
+   "strength": "c. 400 in the charge"
+  },
+  {
+   "id": "f-monnier",
+   "side": "f",
+   "kind": "infantry",
+   "label": "Monnier's division"
+  },
+  {
+   "id": "f-guard",
+   "side": "f",
+   "kind": "heavy_infantry",
+   "label": "Consular Guard"
+  },
+  {
+   "id": "f-boudet",
+   "side": "f",
+   "kind": "infantry",
+   "label": "Desaix: Boudet's division",
+   "strength": "6,000"
+  },
+  {
+   "id": "f-marmont",
+   "side": "f",
+   "kind": "artillery",
+   "label": "Marmont's guns"
+  },
+  {
+   "id": "f-napoleon",
+   "side": "f",
+   "kind": "commander",
+   "label": "Bonaparte"
+  },
+  {
+   "id": "f-desaix",
+   "side": "f",
+   "kind": "commander",
+   "label": "Desaix"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "bormida",
+   "kind": "river",
+   "label": "Bormida",
+   "line": [
+    [
+     8.627405,
+     44.863734
+    ],
+    [
+     8.632484,
+     44.879922
+    ],
+    [
+     8.636292,
+     44.893412
+    ],
+    [
+     8.633753,
+     44.906902
+    ],
+    [
+     8.624866,
+     44.919492
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "fontanone",
+   "kind": "stream",
+   "label": "Fontanone",
+   "line": [
+    [
+     8.666126,
+     44.916794
+    ],
+    [
+     8.663587,
+     44.906902
+    ],
+    [
+     8.662191,
+     44.898808
+    ],
+    [
+     8.661048,
+     44.892962
+    ],
+    [
+     8.657239,
+     44.886667
+    ],
+    [
+     8.650257,
+     44.880822
+    ],
+    [
+     8.640101,
+     44.878124
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "new-road",
+   "kind": "road",
+   "label": "New Road",
+   "line": [
+    [
+     8.635657,
+     44.894761
+    ],
+    [
+     8.665491,
+     44.892063
+    ],
+    [
+     8.683011,
+     44.886217
+    ],
+    [
+     8.720081,
+     44.884419
+    ],
+    [
+     8.761341,
+     44.889005
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "vines",
+   "kind": "woods",
+   "label": "Vine belt",
+   "area": [
+    [
+     8.685804,
+     44.894311
+    ],
+    [
+     8.701038,
+     44.897009
+    ],
+    [
+     8.711195,
+     44.891613
+    ],
+    [
+     8.708655,
+     44.880822
+    ],
+    [
+     8.692152,
+     44.879023
+    ],
+    [
+     8.681995,
+     44.887117
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "marengo",
+   "kind": "village",
+   "label": "Marengo",
+   "at": [
+    8.6693,
+    44.89611
+   ]
+  },
+  {
+   "id": "castel",
+   "kind": "village",
+   "label": "Castel Ceriolo",
+   "at": [
+    8.690628,
+    44.916345
+   ]
+  },
+  {
+   "id": "spinetta",
+   "kind": "village",
+   "label": "Spinetta",
+   "at": [
+    8.683011,
+    44.886217
+   ]
+  },
+  {
+   "id": "grossa",
+   "kind": "farm",
+   "label": "Cascina Grossa",
+   "at": [
+    8.720335,
+    44.879023
+   ]
+  },
+  {
+   "id": "giuliano",
+   "kind": "village",
+   "label": "San Giuliano",
+   "at": [
+    8.761341,
+    44.889005
+   ]
+  },
+  {
+   "id": "stortiglione",
+   "kind": "farm",
+   "label": "Stortiglione",
+   "at": [
+    8.645941,
+    44.892063
+   ]
+  },
+  {
+   "id": "alessandria",
+   "kind": "city",
+   "label": "Alessandria",
+   "at": [
+    8.615345,
+    44.9087
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "deploy",
+   "title": "The armies on the plain east of Alessandria",
+   "time": "Early morning, 14 June",
+   "narrative": "The Austrian army lay behind the Bormida, with Alessandria at its back, and had to pass through a narrow bridgehead to reach the plain. The French stood to the east around Marengo, with the small Fontanone stream between the village and the river. Victor's corps held Marengo and the stream, with Gardanne's division deployed in front of the stream, Kellermann's cavalry on its left and Lannes' corps further to the north-east. Monnier's division and the Consular Guard formed the reserve, further back. Bonaparte, whose headquarters were at Torre Garofoli further east, was about five kilometres from Marengo.",
+   "positions": {
+    "a-oreilly": {
+     "at": [
+      8.628675,
+      44.880822
+     ],
+     "facing": 90,
+     "width": 500,
+     "depth": 60,
+     "state": "ready",
+     "strength_n": 3300
+    },
+    "a-frimont": {
+     "at": [
+      8.630579,
+      44.900157
+     ],
+     "facing": 90,
+     "width": 300,
+     "depth": 40,
+     "strength_n": 1200
+    },
+    "a-hadik": {
+     "at": [
+      8.632484,
+      44.888915
+     ],
+     "facing": 90,
+     "width": 450,
+     "depth": 60
+    },
+    "a-kaim": {
+     "at": [
+      8.629945,
+      44.89611
+     ],
+     "facing": 90,
+     "width": 500,
+     "depth": 60
+    },
+    "a-grenadiers": {
+     "at": [
+      8.627405,
+      44.892513
+     ],
+     "facing": 90,
+     "width": 400,
+     "depth": 60
+    },
+    "a-ott": {
+     "at": [
+      8.625501,
+      44.912298
+     ],
+     "facing": 90,
+     "width": 800,
+     "depth": 80,
+     "strength_n": 7500
+    },
+    "a-nimptsch": {
+     "at": [
+      8.627405,
+      44.904204
+     ],
+     "facing": 90,
+     "width": 400,
+     "depth": 40,
+     "strength_n": 2300
+    },
+    "a-pilatti": {
+     "at": [
+      8.631214,
+      44.885318
+     ],
+     "facing": 90,
+     "width": 350,
+     "depth": 40
+    },
+    "a-melas": {
+     "with": "a-kaim"
+    },
+    "f-gardanne": {
+     "at": [
+      8.658509,
+      44.894761
+     ],
+     "facing": 270,
+     "width": 600,
+     "depth": 50
+    },
+    "f-chambarlhac": {
+     "at": [
+      8.671839,
+      44.894761
+     ],
+     "facing": 270,
+     "width": 500,
+     "depth": 50
+    },
+    "f-watrin": {
+     "at": [
+      8.688343,
+      44.906902
+     ],
+     "facing": 270,
+     "width": 800,
+     "depth": 50
+    },
+    "f-kellermann": {
+     "at": [
+      8.66803,
+      44.887117
+     ],
+     "facing": 270,
+     "width": 400,
+     "depth": 40
+    },
+    "f-monnier": {
+     "at": [
+      8.726429,
+      44.903305
+     ],
+     "facing": 270,
+     "width": 600,
+     "depth": 50
+    },
+    "f-guard": {
+     "at": [
+      8.728968,
+      44.897909
+     ],
+     "facing": 270,
+     "width": 300,
+     "depth": 40
+    },
+    "f-napoleon": {
+     "at": [
+      8.735316,
+      44.893412
+     ],
+     "facing": 270,
+     "width": 30,
+     "depth": 30
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      8.6693,
+      44.897189
+     ],
+     "text": "Marengo",
+     "kind": "label"
+    },
+    {
+     "at": [
+      8.690628,
+      44.916345
+     ],
+     "text": "Castel Ceriolo",
+     "kind": "label"
+    }
+   ]
+  },
+  {
+   "id": "attack",
+   "title": "The Austrian attack across the bridgehead",
+   "time": "About 6:00-9:00",
+   "narrative": "The Austrian movement began about 6 am, the first shots fell around 8 am, and the attack was not fully developed until 9 am because the whole army had to file through the bridgehead. Frimont's advance guard and O'Reilly's division pushed the French outposts back and formed the right wing, driving the French from Pedrabona farm and then heading south against them at La Stortiglione farm. Melas' centre advanced on Marengo and was halted before the Fontanone by Gardanne's infantry. Ott's column waited for the road to clear, then turned north toward Castel Ceriolo. Melas also sent Nimptsch's hussars back across the Bormida, after a false report of French troops approaching from the south.",
+   "positions": {
+    "a-oreilly": {
+     "at": [
+      8.645179,
+      44.888915
+     ]
+    },
+    "a-frimont": {
+     "at": [
+      8.650257,
+      44.901956
+     ]
+    },
+    "a-hadik": {
+     "at": [
+      8.6547,
+      44.895211
+     ]
+    },
+    "a-kaim": {
+     "at": [
+      8.645179,
+      44.897459
+     ]
+    },
+    "a-grenadiers": {
+     "at": [
+      8.643909,
+      44.892513
+     ]
+    },
+    "a-ott": {
+     "at": [
+      8.64264,
+      44.914996
+     ],
+     "facing": 60
+    },
+    "a-nimptsch": {
+     "at": [
+      8.626136,
+      44.875426
+     ],
+     "facing": 270
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-oreilly",
+     "type": "advance",
+     "path": [
+      [
+       8.628675,
+       44.880822
+      ],
+      [
+       8.645179,
+       44.888915
+      ]
+     ]
+    },
+    {
+     "unit": "a-frimont",
+     "type": "advance",
+     "path": [
+      [
+       8.630579,
+       44.900157
+      ],
+      [
+       8.650257,
+       44.901956
+      ]
+     ]
+    },
+    {
+     "unit": "a-hadik",
+     "type": "advance",
+     "path": [
+      [
+       8.632484,
+       44.888915
+      ],
+      [
+       8.6547,
+       44.895211
+      ]
+     ]
+    },
+    {
+     "unit": "a-kaim",
+     "type": "advance",
+     "path": [
+      [
+       8.629945,
+       44.89611
+      ],
+      [
+       8.645179,
+       44.897459
+      ]
+     ]
+    },
+    {
+     "unit": "a-grenadiers",
+     "type": "advance",
+     "path": [
+      [
+       8.627405,
+       44.892513
+      ],
+      [
+       8.643909,
+       44.892513
+      ]
+     ]
+    },
+    {
+     "unit": "a-ott",
+     "type": "advance",
+     "path": [
+      [
+       8.625501,
+       44.912298
+      ],
+      [
+       8.64264,
+       44.914996
+      ]
+     ]
+    },
+    {
+     "unit": "a-nimptsch",
+     "type": "retreat",
+     "path": [
+      [
+       8.627405,
+       44.904204
+      ],
+      [
+       8.626136,
+       44.875426
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      8.640101,
+      44.875426
+     ],
+     "text": "Nimptsch's hussars sent back, take no part",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "fontanone",
+   "title": "Stalemate at the Fontanone",
+   "time": "About 8:00-11:00",
+   "narrative": "Forced into a funnel by the bad ground and the Fontanone, Hadik's division came under fire from two sides. His attack failed and he was killed. Gardanne's exhausted men fell back and Victor committed Chambarlhac, while Kaim's division was thrown back by 11 am. Kellermann's cavalry covered the French left and defeated Pilatti's attempt to cross the steep-sided stream at its southern end. Marengo itself held, though both French flanks stood open.",
+   "positions": {
+    "a-hadik": {
+     "at": [
+      8.650257,
+      44.894761
+     ],
+     "state": "wavering"
+    },
+    "f-gardanne": {
+     "at": [
+      8.672474,
+      44.892962
+     ],
+     "state": "wavering"
+    },
+    "f-chambarlhac": {
+     "at": [
+      8.665491,
+      44.89566
+     ],
+     "state": "engaged"
+    },
+    "a-kaim": {
+     "at": [
+      8.658509,
+      44.899258
+     ],
+     "state": "engaged"
+    },
+    "a-pilatti": {
+     "at": [
+      8.656605,
+      44.885768
+     ],
+     "state": "engaged"
+    },
+    "f-kellermann": {
+     "at": [
+      8.663587,
+      44.885768
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-hadik",
+     "type": "retreat",
+     "path": [
+      [
+       8.6547,
+       44.895211
+      ],
+      [
+       8.650257,
+       44.894761
+      ]
+     ]
+    },
+    {
+     "unit": "f-gardanne",
+     "type": "retreat",
+     "path": [
+      [
+       8.658509,
+       44.894761
+      ],
+      [
+       8.672474,
+       44.892962
+      ]
+     ]
+    },
+    {
+     "unit": "f-chambarlhac",
+     "type": "advance",
+     "path": [
+      [
+       8.671839,
+       44.894761
+      ],
+      [
+       8.665491,
+       44.89566
+      ]
+     ]
+    },
+    {
+     "unit": "a-kaim",
+     "type": "attack",
+     "path": [
+      [
+       8.645179,
+       44.897459
+      ],
+      [
+       8.658509,
+       44.899258
+      ]
+     ]
+    },
+    {
+     "unit": "a-pilatti",
+     "type": "attack",
+     "path": [
+      [
+       8.631214,
+       44.885318
+      ],
+      [
+       8.656605,
+       44.885768
+      ]
+     ]
+    },
+    {
+     "unit": "f-kellermann",
+     "type": "advance",
+     "path": [
+      [
+       8.66803,
+       44.887117
+      ],
+      [
+       8.663587,
+       44.885768
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      8.650892,
+      44.893412
+     ],
+     "text": "Hadik killed",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "right",
+   "title": "Bonaparte arrives; the fight shifts north",
+   "time": "About 10:00-12:30",
+   "narrative": "Bonaparte took until about 10 am to see that this was no feint and was on the field by 11. Lannes' corps formed on the French right and Watrin drove at Bellegarde's troops at La Barbotta, crossing the Fontanone briefly before Austrian reserve guns drove him back. Ott's column took Castel Ceriolo around 11:30 and pressed the French right. As they came up, Monnier's division and the Guard were committed to extend that flank rather than to hold Marengo, where Victor's men were short of ammunition.",
+   "positions": {
+    "f-napoleon": {
+     "at": [
+      8.688343,
+      44.898808
+     ]
+    },
+    "f-watrin": {
+     "at": [
+      8.67057,
+      44.906902
+     ],
+     "state": "engaged"
+    },
+    "a-frimont": {
+     "at": [
+      8.656605,
+      44.905103
+     ],
+     "state": "engaged"
+    },
+    "a-ott": {
+     "at": [
+      8.685804,
+      44.916794
+     ],
+     "facing": 70,
+     "state": "engaged"
+    },
+    "f-monnier": {
+     "at": [
+      8.693421,
+      44.911398
+     ],
+     "facing": 250,
+     "state": "engaged"
+    },
+    "f-guard": {
+     "at": [
+      8.698499,
+      44.907801
+     ],
+     "facing": 250
+    }
+   },
+   "moves": [
+    {
+     "unit": "f-napoleon",
+     "type": "advance",
+     "path": [
+      [
+       8.735316,
+       44.893412
+      ],
+      [
+       8.688343,
+       44.898808
+      ]
+     ]
+    },
+    {
+     "unit": "f-watrin",
+     "type": "advance",
+     "path": [
+      [
+       8.688343,
+       44.906902
+      ],
+      [
+       8.67057,
+       44.906902
+      ]
+     ]
+    },
+    {
+     "unit": "a-frimont",
+     "type": "advance",
+     "path": [
+      [
+       8.650257,
+       44.901956
+      ],
+      [
+       8.656605,
+       44.905103
+      ]
+     ]
+    },
+    {
+     "unit": "a-ott",
+     "type": "attack",
+     "path": [
+      [
+       8.64264,
+       44.914996
+      ],
+      [
+       8.685804,
+       44.916794
+      ]
+     ]
+    },
+    {
+     "unit": "f-monnier",
+     "type": "advance",
+     "path": [
+      [
+       8.726429,
+       44.903305
+      ],
+      [
+       8.693421,
+       44.911398
+      ]
+     ]
+    },
+    {
+     "unit": "f-guard",
+     "type": "advance",
+     "path": [
+      [
+       8.728968,
+       44.897909
+      ],
+      [
+       8.698499,
+       44.907801
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      8.690628,
+      44.916345
+     ],
+     "text": "Ott takes Castel Ceriolo",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "breakout",
+   "title": "The Austrians cross the Fontanone",
+   "time": "About 12:30-14:30",
+   "narrative": "A small bridge was thrown over the Fontanone under cover of reserve guns. Lattermann's grenadiers crossed and attacked the two demi-brigades under Olivier Rivaud holding Marengo. Rivaud retook the village once, but O'Reilly had taken Stortiglione by 2 pm and Pilatti's cavalry crossed, only to be charged and defeated again by Kellermann. Victor could no longer hold on and fell back south-east to the vineyards, Lannes conforming. The Marengo farm garrison was left behind and Melas led two squadrons to take it, about 2:30.",
+   "positions": {
+    "a-grenadiers": {
+     "at": [
+      8.667396,
+      44.895211
+     ],
+     "state": "engaged"
+    },
+    "a-kaim": {
+     "at": [
+      8.663587,
+      44.899707
+     ]
+    },
+    "a-oreilly": {
+     "at": [
+      8.646448,
+      44.892063
+     ],
+     "state": "engaged"
+    },
+    "f-chambarlhac": {
+     "at": [
+      8.676917,
+      44.893412
+     ],
+     "state": "wavering"
+    },
+    "f-gardanne": {
+     "at": [
+      8.680726,
+      44.890714
+     ]
+    },
+    "f-watrin": {
+     "at": [
+      8.678187,
+      44.904204
+     ],
+     "state": "wavering"
+    },
+    "f-kellermann": {
+     "at": [
+      8.674378,
+      44.887117
+     ]
+    },
+    "a-pilatti": {
+     "at": [
+      8.664222,
+      44.886667
+     ]
+    },
+    "a-melas": {
+     "with": "a-grenadiers"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-grenadiers",
+     "type": "attack",
+     "path": [
+      [
+       8.643909,
+       44.892513
+      ],
+      [
+       8.667396,
+       44.895211
+      ]
+     ]
+    },
+    {
+     "unit": "a-kaim",
+     "type": "attack",
+     "path": [
+      [
+       8.658509,
+       44.899258
+      ],
+      [
+       8.663587,
+       44.899707
+      ]
+     ]
+    },
+    {
+     "unit": "a-oreilly",
+     "type": "attack",
+     "path": [
+      [
+       8.645179,
+       44.888915
+      ],
+      [
+       8.646448,
+       44.892063
+      ]
+     ]
+    },
+    {
+     "unit": "f-chambarlhac",
+     "type": "retreat",
+     "path": [
+      [
+       8.665491,
+       44.89566
+      ],
+      [
+       8.676917,
+       44.893412
+      ]
+     ]
+    },
+    {
+     "unit": "f-gardanne",
+     "type": "retreat",
+     "path": [
+      [
+       8.672474,
+       44.892962
+      ],
+      [
+       8.680726,
+       44.890714
+      ]
+     ]
+    },
+    {
+     "unit": "f-watrin",
+     "type": "retreat",
+     "path": [
+      [
+       8.67057,
+       44.906902
+      ],
+      [
+       8.678187,
+       44.904204
+      ]
+     ]
+    },
+    {
+     "unit": "f-kellermann",
+     "type": "retreat",
+     "path": [
+      [
+       8.663587,
+       44.885768
+      ],
+      [
+       8.674378,
+       44.887117
+      ]
+     ]
+    },
+    {
+     "unit": "a-pilatti",
+     "type": "attack",
+     "path": [
+      [
+       8.656605,
+       44.885768
+      ],
+      [
+       8.664222,
+       44.886667
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      8.6693,
+      44.89611
+     ],
+     "text": "Marengo falls to the Austrians",
+     "kind": "capture"
+    }
+   ]
+  },
+  {
+   "id": "retreat",
+   "title": "The French fall back toward San Giuliano",
+   "time": "About 14:00-16:00",
+   "narrative": "On the northern flank Ott, helped by Frimont, defeated Monnier and drove two thirds of his division north-east. Bonaparte sent the main Guard battalion and its guns to flank Schellenberg's column; after about a quarter of an hour of firing, around 4 pm, Frimont's cavalry surprised and destroyed it. The French fell back some three kilometres to regroup near San Giuliano, while Austrian guns shelled the infantry among the vines.",
+   "positions": {
+    "f-monnier": {
+     "at": [
+      8.711195,
+      44.92309
+     ],
+     "facing": 60,
+     "state": "wavering"
+    },
+    "a-ott": {
+     "at": [
+      8.688343,
+      44.916794
+     ],
+     "facing": 80,
+     "state": "ready"
+    },
+    "a-frimont": {
+     "at": [
+      8.694691,
+      44.910049
+     ],
+     "facing": 70
+    },
+    "f-guard": {
+     "at": [
+      8.702308,
+      44.9096
+     ],
+     "state": "destroyed"
+    },
+    "f-chambarlhac": {
+     "at": [
+      8.711195,
+      44.891613
+     ]
+    },
+    "f-gardanne": {
+     "at": [
+      8.713734,
+      44.888016
+     ]
+    },
+    "f-watrin": {
+     "at": [
+      8.712464,
+      44.900607
+     ]
+    },
+    "f-kellermann": {
+     "at": [
+      8.707386,
+      44.88262
+     ],
+     "state": "ready"
+    },
+    "f-napoleon": {
+     "at": [
+      8.726429,
+      44.893412
+     ]
+    },
+    "a-grenadiers": {
+     "at": [
+      8.678187,
+      44.893412
+     ],
+     "state": "ready"
+    },
+    "a-kaim": {
+     "at": [
+      8.680726,
+      44.898358
+     ],
+     "state": "ready"
+    },
+    "a-pilatti": {
+     "at": [
+      8.684534,
+      44.885768
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "f-monnier",
+     "type": "retreat",
+     "path": [
+      [
+       8.693421,
+       44.911398
+      ],
+      [
+       8.711195,
+       44.92309
+      ]
+     ]
+    },
+    {
+     "unit": "a-ott",
+     "type": "advance",
+     "path": [
+      [
+       8.685804,
+       44.916794
+      ],
+      [
+       8.688343,
+       44.916794
+      ]
+     ]
+    },
+    {
+     "unit": "a-frimont",
+     "type": "charge",
+     "path": [
+      [
+       8.656605,
+       44.905103
+      ],
+      [
+       8.694691,
+       44.910049
+      ]
+     ]
+    },
+    {
+     "unit": "f-guard",
+     "type": "advance",
+     "path": [
+      [
+       8.698499,
+       44.907801
+      ],
+      [
+       8.702308,
+       44.9096
+      ]
+     ]
+    },
+    {
+     "unit": "f-chambarlhac",
+     "type": "retreat",
+     "path": [
+      [
+       8.676917,
+       44.893412
+      ],
+      [
+       8.711195,
+       44.891613
+      ]
+     ]
+    },
+    {
+     "unit": "f-gardanne",
+     "type": "retreat",
+     "path": [
+      [
+       8.680726,
+       44.890714
+      ],
+      [
+       8.713734,
+       44.888016
+      ]
+     ]
+    },
+    {
+     "unit": "f-watrin",
+     "type": "retreat",
+     "path": [
+      [
+       8.678187,
+       44.904204
+      ],
+      [
+       8.712464,
+       44.900607
+      ]
+     ]
+    },
+    {
+     "unit": "f-kellermann",
+     "type": "retreat",
+     "path": [
+      [
+       8.674378,
+       44.887117
+      ],
+      [
+       8.707386,
+       44.88262
+      ]
+     ]
+    },
+    {
+     "unit": "f-napoleon",
+     "type": "retreat",
+     "path": [
+      [
+       8.688343,
+       44.898808
+      ],
+      [
+       8.726429,
+       44.893412
+      ]
+     ]
+    },
+    {
+     "unit": "a-grenadiers",
+     "type": "advance",
+     "path": [
+      [
+       8.667396,
+       44.895211
+      ],
+      [
+       8.678187,
+       44.893412
+      ]
+     ]
+    },
+    {
+     "unit": "a-kaim",
+     "type": "advance",
+     "path": [
+      [
+       8.663587,
+       44.899707
+      ],
+      [
+       8.680726,
+       44.898358
+      ]
+     ]
+    },
+    {
+     "unit": "a-pilatti",
+     "type": "advance",
+     "path": [
+      [
+       8.664222,
+       44.886667
+      ],
+      [
+       8.684534,
+       44.885768
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      8.702308,
+      44.911398
+     ],
+     "text": "Guard battalion destroyed",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "pursuit",
+   "title": "The Austrian pursuit column forms",
+   "time": "About 16:00-17:00",
+   "narrative": "The battle looked won. Melas, slightly wounded at 71, handed command to his chief of staff Zach and to Kaim. The centre formed a massive pursuit column around Spinetta, with Saint-Julien's advance guard in front, and marched east along the New Road. Delays on both flanks left the Austrian line shaped like a crescent with a thin middle. O'Reilly lost time hunting down a French detachment under Dampierre and drifted south-east, while Ott on the left hesitated because Jean Rivaud's small French cavalry brigade hovered to the north.",
+   "positions": {
+    "a-column": {
+     "at": [
+      8.683265,
+      44.886667
+     ],
+     "facing": 90,
+     "width": 300,
+     "depth": 120
+    },
+    "a-oreilly": {
+     "at": [
+      8.688343,
+      44.867332
+     ],
+     "facing": 120
+    },
+    "a-ott": {
+     "at": [
+      8.690882,
+      44.918593
+     ]
+    },
+    "a-kaim": {
+     "at": [
+      8.675648,
+      44.897459
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-oreilly",
+     "type": "march",
+     "path": [
+      [
+       8.646448,
+       44.892063
+      ],
+      [
+       8.688343,
+       44.867332
+      ]
+     ]
+    },
+    {
+     "unit": "a-kaim",
+     "type": "advance",
+     "path": [
+      [
+       8.680726,
+       44.898358
+      ],
+      [
+       8.675648,
+       44.897459
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      8.683011,
+      44.886217
+     ],
+     "text": "Spinetta",
+     "kind": "label"
+    },
+    {
+     "at": [
+      8.692152,
+      44.866432
+     ],
+     "text": "O'Reilly pursues Dampierre's detachment",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "desaix",
+   "title": "Desaix reaches the field",
+   "time": "Shortly before 17:00",
+   "narrative": "Desaix, whom Bonaparte had detached southward, had hurried back and reached a small road junction north of Cascina Grossa, about three kilometres west of San Giuliano. He reported to Bonaparte in person shortly before 5 pm; Boudet's division of 6,000 men with 9 guns followed close behind. The story goes that he judged the battle lost but with time left to win another. The French brought up the fresh troops in front of San Giuliano.",
+   "positions": {
+    "f-boudet": {
+     "at": [
+      8.721351,
+      44.88262
+     ],
+     "facing": 270,
+     "width": 700,
+     "depth": 60,
+     "strength_n": 6000,
+     "frame": true,
+     "conjectural": true
+    },
+    "f-desaix": {
+     "with": "f-boudet"
+    },
+    "f-marmont": {
+     "at": [
+      8.718812,
+      44.889815
+     ],
+     "facing": 270,
+     "width": 200,
+     "depth": 30
+    },
+    "f-napoleon": {
+     "at": [
+      8.730237,
+      44.891613
+     ]
+    },
+    "f-chambarlhac": {
+     "at": [
+      8.72389,
+      44.893412
+     ],
+     "state": "ready"
+    },
+    "f-gardanne": {
+     "at": [
+      8.725159,
+      44.887117
+     ],
+     "state": "ready"
+    },
+    "f-watrin": {
+     "at": [
+      8.720081,
+      44.902405
+     ],
+     "state": "ready"
+    },
+    "f-kellermann": {
+     "at": [
+      8.720081,
+      44.893862
+     ],
+     "strength_n": 400
+    },
+    "a-column": {
+     "at": [
+      8.693421,
+      44.886667
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "f-boudet",
+     "type": "march",
+     "path": [
+      [
+       8.713734,
+       44.819668
+      ],
+      [
+       8.721351,
+       44.88262
+      ]
+     ]
+    },
+    {
+     "unit": "f-chambarlhac",
+     "type": "retreat",
+     "path": [
+      [
+       8.711195,
+       44.891613
+      ],
+      [
+       8.72389,
+       44.893412
+      ]
+     ]
+    },
+    {
+     "unit": "f-gardanne",
+     "type": "retreat",
+     "path": [
+      [
+       8.713734,
+       44.888016
+      ],
+      [
+       8.725159,
+       44.887117
+      ]
+     ]
+    },
+    {
+     "unit": "f-kellermann",
+     "type": "retreat",
+     "path": [
+      [
+       8.707386,
+       44.88262
+      ],
+      [
+       8.720081,
+       44.893862
+      ]
+     ]
+    },
+    {
+     "unit": "a-column",
+     "type": "advance",
+     "path": [
+      [
+       8.683265,
+       44.886667
+      ],
+      [
+       8.693421,
+       44.886667
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      8.721351,
+      44.881271
+     ],
+     "text": "Desaix at the road junction",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "counter",
+   "title": "Boudet meets the column",
+   "time": "Evening, after 5 pm",
+   "narrative": "Boudet and the 9th Light Infantry struck the head of Saint-Julien's column as it came out of the vine belt, then withdrew steadily for half an hour back to Desaix's line. Marmont massed the remaining French guns, while the Austrians set three batteries north of the road with a dragoon regiment. Boudet's division, advancing in line of brigades, beat Saint-Julien's leading brigade. Zach then brought up Lattermann's grenadier brigade in line and renewed the attack.",
+   "positions": {
+    "a-column": {
+     "at": [
+      8.704847,
+      44.885318
+     ],
+     "state": "engaged"
+    },
+    "f-boudet": {
+     "at": [
+      8.712464,
+      44.884419
+     ],
+     "state": "engaged"
+    },
+    "a-batteries": {
+     "at": [
+      8.703577,
+      44.890714
+     ],
+     "facing": 90,
+     "width": 200,
+     "depth": 30
+    },
+    "a-dragoons": {
+     "at": [
+      8.699769,
+      44.893412
+     ],
+     "facing": 90,
+     "width": 300,
+     "depth": 40
+    },
+    "f-marmont": {
+     "at": [
+      8.716273,
+      44.888915
+     ],
+     "state": "engaged"
+    },
+    "a-grenadiers": {
+     "at": [
+      8.698499,
+      44.88262
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "a-column",
+     "type": "advance",
+     "path": [
+      [
+       8.693421,
+       44.886667
+      ],
+      [
+       8.704847,
+       44.885318
+      ]
+     ]
+    },
+    {
+     "unit": "f-boudet",
+     "type": "advance",
+     "path": [
+      [
+       8.721351,
+       44.88262
+      ],
+      [
+       8.712464,
+       44.884419
+      ]
+     ]
+    },
+    {
+     "unit": "f-marmont",
+     "type": "fire",
+     "path": [
+      [
+       8.716273,
+       44.888915
+      ],
+      [
+       8.704847,
+       44.885318
+      ]
+     ],
+     "label": "grapeshot"
+    },
+    {
+     "unit": "a-grenadiers",
+     "type": "advance",
+     "path": [
+      [
+       8.678187,
+       44.893412
+      ],
+      [
+       8.698499,
+       44.88262
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "charge",
+   "title": "Kellermann's charge and the Austrian collapse",
+   "time": "Evening, after 5 pm",
+   "narrative": "Marmont's guns fired grapeshot at close range and, further back, an Austrian ammunition limber exploded. In the confusion Kellermann's heavy cavalry, about 400 men, charged Lattermann's formation on its left flank and broke it. Desaix was shot from his horse at the decisive moment. Zach and at least 2,000 of his men were captured. Murat and Kellermann then routed the Liechtenstein Dragoons, whose flight carried Pilatti's troopers with them. The tired Austrian infantry then fled westward, with the French infantry line advancing behind them.",
+   "positions": {
+    "f-desaix": {
+     "state": "killed"
+    },
+    "f-kellermann": {
+     "at": [
+      8.700404,
+      44.885768
+     ],
+     "facing": 210,
+     "state": "engaged"
+    },
+    "a-grenadiers": {
+     "state": "destroyed"
+    },
+    "a-dragoons": {
+     "at": [
+      8.693421,
+      44.893412
+     ],
+     "facing": 270,
+     "state": "routed"
+    },
+    "a-pilatti": {
+     "at": [
+      8.678187,
+      44.886217
+     ],
+     "facing": 270,
+     "state": "routed"
+    },
+    "a-column": {
+     "at": [
+      8.694691,
+      44.886217
+     ],
+     "facing": 270,
+     "state": "wavering"
+    },
+    "a-batteries": {
+     "at": [
+      8.701038,
+      44.890714
+     ],
+     "state": "wavering"
+    },
+    "f-boudet": {
+     "at": [
+      8.707386,
+      44.885318
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "f-kellermann",
+     "type": "charge",
+     "path": [
+      [
+       8.720081,
+       44.893862
+      ],
+      [
+       8.700404,
+       44.885768
+      ]
+     ]
+    },
+    {
+     "unit": "a-dragoons",
+     "type": "rout",
+     "path": [
+      [
+       8.699769,
+       44.893412
+      ],
+      [
+       8.693421,
+       44.893412
+      ]
+     ]
+    },
+    {
+     "unit": "a-pilatti",
+     "type": "rout",
+     "path": [
+      [
+       8.684534,
+       44.885768
+      ],
+      [
+       8.678187,
+       44.886217
+      ]
+     ]
+    },
+    {
+     "unit": "a-column",
+     "type": "retreat",
+     "path": [
+      [
+       8.704847,
+       44.885318
+      ],
+      [
+       8.694691,
+       44.886217
+      ]
+     ]
+    },
+    {
+     "unit": "f-boudet",
+     "type": "advance",
+     "path": [
+      [
+       8.712464,
+       44.884419
+      ],
+      [
+       8.707386,
+       44.885318
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      8.699769,
+      44.881721
+     ],
+     "text": "Zach and 2,000+ captured",
+     "kind": "capture"
+    }
+   ]
+  },
+  {
+   "id": "night",
+   "title": "Night at Marengo",
+   "time": "Nightfall, 14 June",
+   "narrative": "The French infantry advanced west. Weidenfeld's second grenadier brigade and some cavalry slowed Boudet long enough for O'Reilly's cavalry to return, and with Frimont they made a last stand around Marengo village at nightfall, which let the Austrian centre get behind the Bormida. Ott, on the left, found his way through Castel Ceriolo barred by French troops moving north-west but fought through to the bridgehead. The Austrians fell back into Alessandria; the French kept the field.",
+   "positions": {
+    "f-boudet": {
+     "at": [
+      8.67057,
+      44.894761
+     ]
+    },
+    "f-chambarlhac": {
+     "at": [
+      8.683265,
+      44.893412
+     ]
+    },
+    "f-gardanne": {
+     "at": [
+      8.684534,
+      44.888016
+     ]
+    },
+    "f-watrin": {
+     "at": [
+      8.683265,
+      44.902405
+     ]
+    },
+    "f-kellermann": {
+     "at": [
+      8.680726,
+      44.884419
+     ],
+     "facing": 270,
+     "state": "ready"
+    },
+    "f-monnier": {
+     "at": [
+      8.701038,
+      44.912298
+     ],
+     "facing": 270,
+     "state": "ready"
+    },
+    "a-frimont": {
+     "at": [
+      8.666126,
+      44.897009
+     ],
+     "facing": 90
+    },
+    "a-oreilly": {
+     "at": [
+      8.660413,
+      44.892513
+     ],
+     "facing": 90
+    },
+    "a-column": {
+     "at": [
+      8.629945,
+      44.893412
+     ],
+     "state": "routed"
+    },
+    "a-batteries": {
+     "at": [
+      8.62804,
+      44.888915
+     ],
+     "facing": 270,
+     "state": "routed"
+    },
+    "a-dragoons": {
+     "at": [
+      8.626136,
+      44.89611
+     ]
+    },
+    "a-pilatti": {
+     "at": [
+      8.627405,
+      44.885768
+     ]
+    },
+    "a-kaim": {
+     "at": [
+      8.629945,
+      44.899707
+     ],
+     "facing": 270,
+     "state": "wavering"
+    },
+    "a-ott": {
+     "at": [
+      8.626771,
+      44.9087
+     ],
+     "facing": 270,
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "f-boudet",
+     "type": "advance",
+     "path": [
+      [
+       8.707386,
+       44.885318
+      ],
+      [
+       8.67057,
+       44.894761
+      ]
+     ]
+    },
+    {
+     "unit": "f-chambarlhac",
+     "type": "advance",
+     "path": [
+      [
+       8.72389,
+       44.893412
+      ],
+      [
+       8.683265,
+       44.893412
+      ]
+     ]
+    },
+    {
+     "unit": "f-gardanne",
+     "type": "advance",
+     "path": [
+      [
+       8.725159,
+       44.887117
+      ],
+      [
+       8.684534,
+       44.888016
+      ]
+     ]
+    },
+    {
+     "unit": "f-watrin",
+     "type": "advance",
+     "path": [
+      [
+       8.720081,
+       44.902405
+      ],
+      [
+       8.683265,
+       44.902405
+      ]
+     ]
+    },
+    {
+     "unit": "f-kellermann",
+     "type": "pursuit",
+     "path": [
+      [
+       8.700404,
+       44.885768
+      ],
+      [
+       8.680726,
+       44.884419
+      ]
+     ]
+    },
+    {
+     "unit": "f-monnier",
+     "type": "advance",
+     "path": [
+      [
+       8.711195,
+       44.92309
+      ],
+      [
+       8.701038,
+       44.912298
+      ]
+     ]
+    },
+    {
+     "unit": "a-frimont",
+     "type": "retreat",
+     "path": [
+      [
+       8.694691,
+       44.910049
+      ],
+      [
+       8.666126,
+       44.897009
+      ]
+     ]
+    },
+    {
+     "unit": "a-oreilly",
+     "type": "advance",
+     "path": [
+      [
+       8.688343,
+       44.867332
+      ],
+      [
+       8.660413,
+       44.892513
+      ]
+     ]
+    },
+    {
+     "unit": "a-column",
+     "type": "retreat",
+     "path": [
+      [
+       8.694691,
+       44.886217
+      ],
+      [
+       8.629945,
+       44.893412
+      ]
+     ]
+    },
+    {
+     "unit": "a-batteries",
+     "type": "retreat",
+     "path": [
+      [
+       8.701038,
+       44.890714
+      ],
+      [
+       8.62804,
+       44.888915
+      ]
+     ]
+    },
+    {
+     "unit": "a-dragoons",
+     "type": "retreat",
+     "path": [
+      [
+       8.693421,
+       44.893412
+      ],
+      [
+       8.626136,
+       44.89611
+      ]
+     ]
+    },
+    {
+     "unit": "a-pilatti",
+     "type": "retreat",
+     "path": [
+      [
+       8.678187,
+       44.886217
+      ],
+      [
+       8.627405,
+       44.885768
+      ]
+     ]
+    },
+    {
+     "unit": "a-kaim",
+     "type": "retreat",
+     "path": [
+      [
+       8.675648,
+       44.897459
+      ],
+      [
+       8.629945,
+       44.899707
+      ]
+     ]
+    },
+    {
+     "unit": "a-ott",
+     "type": "retreat",
+     "path": [
+      [
+       8.690882,
+       44.918593
+      ],
+      [
+       8.626771,
+       44.9087
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      8.626136,
+      44.903305
+     ],
+     "text": "Austrians fall back to Alessandria",
+     "kind": "event"
+    }
+   ]
+  }
+ ]
+}

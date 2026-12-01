@@ -1,0 +1,4190 @@
+{
+ "schema": 3,
+ "slug": "peninsular-war",
+ "kind": "war",
+ "entity": {
+  "name": "Peninsular War",
+  "wikidata": "Q152499"
+ },
+ "title": "The Peninsular War, 1807-1814",
+ "date_label": "1807–1814",
+ "year": 1807,
+ "period": {
+  "start": {
+   "year": 1807,
+   "month": 11
+  },
+  "end": {
+   "year": 1814,
+   "month": 4
+  }
+ },
+ "camera": {
+  "center": [
+   -4.5,
+   40.0
+  ],
+  "zoom": 4.9
+ },
+ "intro": "The Peninsular War was fought in Spain and Portugal against the occupation by Napoleon's French\n        Empire, and is counted among the first wars of national liberation. It can be said to have begun when\n        French and Spanish armies invaded Portugal in 1807, and it escalated in 1808 when France turned on its Spanish ally, forced the\n        royal family to abdicate and set Joseph Bonaparte on the throne. Most Spaniards refused him, and the\n        war was fought by regular armies, by British and Portuguese forces under Wellington, and by guerrillas,\n        until the Sixth Coalition defeated Napoleon in 1814. This story follows the main marches, sieges and\n        battles from Junot's advance on Lisbon to the battle of Toulouse.",
+ "outcome": "Coalition victory: Napoleon abdicated, the Bourbon monarchy was restored in Spain, and the war cost\n        over a million military and civilian dead.",
+ "uncertainty": "Every army route is reconstructed from named towns and passes: Junot's march from Alcantara,\n        Dupont's march to Bailen, Moore's retreat, Soult's route through Galicia and Portugal, Massena's\n        advance, the French retreat to Vitoria and all of Wellington's marches. The French-held strip of June\n        1808 and northern Portugal under Soult in 1809 are rough areas drawn around named towns. The war is\n        dated from 2 May 1808, sometimes from 27 October 1807. Wellesley's landing force of August 1808 is\n        given as 15,000 British troops in one account and as his original 16,000, joined by 6,000 met off\n        Portugal, in another. Napoleon's Armee d'Espagne on the Ebro in November 1808 is given as 278,670 men,\n        while another count puts French strength in Spain that month at 244,125. Casualty figures are\n        contested: the dead at Zaragoza are given as 64,000 corpses, 10,000 of them French, in one account\n        and as 24,000 garrison and 30,000 civilian deaths in another; for the retreat of autumn 1812 Napier\n        estimated about 9,000 allied losses including the siege of Burgos, while Joseph's dispatches gave\n        12,000 including the garrison of Chinchilla. The toll of over a million military and civilian dead\n        is a round figure not attributed to any historian. The fleet's course from Lisbon is a short sketch\n        of its departure only.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "French routes and armies",
+   "style": "line"
+  },
+  {
+   "swatch": "#dc2626",
+   "label": "Anglo-Portuguese routes and armies",
+   "style": "line"
+  },
+  {
+   "swatch": "#d97706",
+   "label": "Spanish armies",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "French-held area (reconstructed)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Peninsular War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Peninsular_War",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "fr",
+   "name": "France",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "First French Empire",
+    "wikidata": "Q71084"
+   }
+  },
+  {
+   "id": "sp",
+   "name": "Spain",
+   "color": "#d97706",
+   "polity": {
+    "name": "Kingdom of Spain",
+    "wikidata": "Q3399982"
+   }
+  },
+  {
+   "id": "al",
+   "name": "Britain and Portugal",
+   "color": "#dc2626",
+   "polity": {
+    "name": "United Kingdom of Great Britain and Ireland",
+    "wikidata": "Q174193"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "fr-junot",
+   "side": "fr",
+   "kind": "army",
+   "label": "Junot's corps"
+  },
+  {
+   "id": "pt-fleet",
+   "side": "al",
+   "kind": "fleet",
+   "label": "Portuguese court's fleet"
+  },
+  {
+   "id": "fr-main",
+   "side": "fr",
+   "kind": "army",
+   "label": "French army in Spain"
+  },
+  {
+   "id": "es-zaragoza",
+   "side": "sp",
+   "kind": "army",
+   "label": "Palafox's defenders"
+  },
+  {
+   "id": "fr-dupont",
+   "side": "fr",
+   "kind": "army",
+   "label": "Dupont's corps"
+  },
+  {
+   "id": "es-castanos",
+   "side": "sp",
+   "kind": "army",
+   "label": "Castanos's army"
+  },
+  {
+   "id": "br-army",
+   "side": "al",
+   "kind": "army",
+   "label": "Wellesley's army"
+  },
+  {
+   "id": "fr-grande",
+   "side": "fr",
+   "kind": "army",
+   "label": "Napoleon's army"
+  },
+  {
+   "id": "br-moore",
+   "side": "al",
+   "kind": "army",
+   "label": "Moore's army"
+  },
+  {
+   "id": "fr-soult",
+   "side": "fr",
+   "kind": "army",
+   "label": "Soult's corps"
+  },
+  {
+   "id": "es-areizaga",
+   "side": "sp",
+   "kind": "army",
+   "label": "Areizaga's army"
+  },
+  {
+   "id": "fr-ocana",
+   "side": "fr",
+   "kind": "army",
+   "label": "Soult's army at Ocana"
+  },
+  {
+   "id": "fr-massena",
+   "side": "fr",
+   "kind": "army",
+   "label": "Massena's Army of Portugal"
+  },
+  {
+   "id": "fr-cadiz",
+   "side": "fr",
+   "kind": "army",
+   "label": "French besiegers of Cadiz"
+  }
+ ],
+ "features": [
+  {
+   "id": "alcantara",
+   "kind": "town",
+   "label": "Alcantara",
+   "at": [
+    -6.89,
+    39.72
+   ],
+   "active": false,
+   "entity": {
+    "name": "Alcantara"
+   }
+  },
+  {
+   "id": "lisbon",
+   "kind": "city",
+   "label": "Lisbon",
+   "at": [
+    -9.139,
+    38.722
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lisbon",
+    "wikidata": "Q597"
+   }
+  },
+  {
+   "id": "madrid",
+   "kind": "city",
+   "label": "Madrid",
+   "at": [
+    -3.703,
+    40.417
+   ],
+   "active": false,
+   "entity": {
+    "name": "Madrid",
+    "wikidata": "Q2807"
+   }
+  },
+  {
+   "id": "zaragoza",
+   "kind": "city",
+   "label": "Zaragoza",
+   "at": [
+    -0.877,
+    41.656
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zaragoza",
+    "wikidata": "Q10305"
+   }
+  },
+  {
+   "id": "porto",
+   "kind": "city",
+   "label": "Porto",
+   "at": [
+    -8.611,
+    41.15
+   ],
+   "active": false,
+   "entity": {
+    "name": "Porto",
+    "wikidata": "Q36433"
+   }
+  },
+  {
+   "id": "salamanca",
+   "kind": "city",
+   "label": "Salamanca",
+   "at": [
+    -5.664,
+    40.97
+   ],
+   "active": false,
+   "entity": {
+    "name": "Salamanca",
+    "wikidata": "Q15695"
+   }
+  },
+  {
+   "id": "cadiz",
+   "kind": "port",
+   "label": "Cadiz",
+   "at": [
+    -6.289,
+    36.527
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cadiz"
+   }
+  },
+  {
+   "id": "badajoz",
+   "kind": "town",
+   "label": "Badajoz",
+   "at": [
+    -6.97,
+    38.879
+   ],
+   "active": false,
+   "entity": {
+    "name": "Badajoz"
+   }
+  },
+  {
+   "id": "ciudad-rodrigo",
+   "kind": "town",
+   "label": "Ciudad Rodrigo",
+   "at": [
+    -6.523,
+    40.597
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ciudad Rodrigo"
+   }
+  },
+  {
+   "id": "corunna",
+   "kind": "port",
+   "label": "Corunna",
+   "at": [
+    -8.396,
+    43.362
+   ],
+   "active": false,
+   "entity": {
+    "name": "A Coruna"
+   }
+  },
+  {
+   "id": "bayonne",
+   "kind": "city",
+   "label": "Bayonne",
+   "at": [
+    -1.476,
+    43.493
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bayonne",
+    "wikidata": "Q134674"
+   }
+  },
+  {
+   "id": "barcelona",
+   "kind": "city",
+   "label": "Barcelona",
+   "at": [
+    2.173,
+    41.385
+   ],
+   "active": false,
+   "entity": {
+    "name": "Barcelona"
+   }
+  },
+  {
+   "id": "valencia",
+   "kind": "city",
+   "label": "Valencia",
+   "at": [
+    -0.376,
+    39.47
+   ],
+   "active": false,
+   "entity": {
+    "name": "Valencia"
+   }
+  },
+  {
+   "id": "pamplona",
+   "kind": "town",
+   "label": "Pamplona",
+   "at": [
+    -1.644,
+    42.812
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pamplona"
+   }
+  },
+  {
+   "id": "burgos",
+   "kind": "town",
+   "label": "Burgos",
+   "at": [
+    -3.7,
+    42.342
+   ],
+   "active": false,
+   "entity": {
+    "name": "Burgos"
+   }
+  },
+  {
+   "id": "ferrol",
+   "kind": "port",
+   "label": "Ferrol",
+   "at": [
+    -8.237,
+    43.484
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ferrol"
+   }
+  },
+  {
+   "id": "chaves",
+   "kind": "town",
+   "label": "Chaves",
+   "at": [
+    -7.47,
+    41.74
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chaves"
+   }
+  },
+  {
+   "id": "sahagun",
+   "kind": "town",
+   "label": "Sahagun",
+   "at": [
+    -5.03,
+    42.372
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sahagun"
+   }
+  },
+  {
+   "id": "astorga",
+   "kind": "town",
+   "label": "Astorga",
+   "at": [
+    -6.056,
+    42.459
+   ],
+   "active": false,
+   "entity": {
+    "name": "Astorga"
+   }
+  },
+  {
+   "id": "almeida",
+   "kind": "town",
+   "label": "Almeida",
+   "at": [
+    -6.906,
+    40.716
+   ],
+   "active": false,
+   "entity": {
+    "name": "Almeida"
+   }
+  },
+  {
+   "id": "san-sebastian",
+   "kind": "port",
+   "label": "San Sebastian",
+   "at": [
+    -1.984,
+    43.318
+   ],
+   "active": false,
+   "entity": {
+    "name": "San Sebastian"
+   }
+  },
+  {
+   "id": "toulouse",
+   "kind": "city",
+   "label": "Toulouse",
+   "at": [
+    1.444,
+    43.604
+   ],
+   "active": false,
+   "entity": {
+    "name": "Toulouse"
+   }
+  },
+  {
+   "id": "dos-mayo",
+   "kind": "site",
+   "label": "Dos de Mayo uprising, 1808",
+   "at": [
+    -3.683,
+    40.433
+   ],
+   "entity": {
+    "name": "Dos de Mayo uprising",
+    "wikidata": "Q181146"
+   },
+   "active": false
+  },
+  {
+   "id": "bailen",
+   "kind": "site",
+   "label": "Battle of Bailen, 1808",
+   "at": [
+    -3.8,
+    38.1
+   ],
+   "entity": {
+    "name": "Battle of Bailen",
+    "wikidata": "Q1364346"
+   },
+   "active": false
+  },
+  {
+   "id": "rolica",
+   "kind": "site",
+   "label": "Rolica, 1808",
+   "at": [
+    -9.19,
+    39.31
+   ],
+   "entity": {
+    "name": "Rolica"
+   },
+   "active": false
+  },
+  {
+   "id": "vimeiro",
+   "kind": "site",
+   "label": "Battle of Vimeiro, 1808",
+   "at": [
+    -9.316,
+    39.176
+   ],
+   "entity": {
+    "name": "Battle of Vimeiro",
+    "wikidata": "Q209359"
+   },
+   "active": false
+  },
+  {
+   "id": "somosierra",
+   "kind": "site",
+   "label": "Battle of Somosierra, 1808",
+   "at": [
+    -3.582,
+    41.133
+   ],
+   "entity": {
+    "name": "Battle of Somosierra",
+    "wikidata": "Q155676"
+   },
+   "active": false
+  },
+  {
+   "id": "talavera",
+   "kind": "site",
+   "label": "Battle of Talavera, 1809",
+   "at": [
+    -4.833,
+    39.967
+   ],
+   "entity": {
+    "name": "Battle of Talavera",
+    "wikidata": "Q169023"
+   },
+   "active": false
+  },
+  {
+   "id": "ocana",
+   "kind": "site",
+   "label": "Battle of Ocana, 1809",
+   "at": [
+    -3.5,
+    39.95
+   ],
+   "entity": {
+    "name": "Battle of Ocana"
+   },
+   "active": false
+  },
+  {
+   "id": "bussaco",
+   "kind": "site",
+   "label": "Battle of Bussaco, 1810",
+   "at": [
+    -8.338,
+    40.344
+   ],
+   "entity": {
+    "name": "Battle of Bussaco",
+    "wikidata": "Q389349"
+   },
+   "active": false
+  },
+  {
+   "id": "torres-vedras",
+   "kind": "site",
+   "label": "Lines of Torres Vedras",
+   "at": [
+    -9.266,
+    39.101
+   ],
+   "entity": {
+    "name": "Lines of Torres Vedras",
+    "wikidata": "Q1826718"
+   },
+   "active": false
+  },
+  {
+   "id": "barrosa",
+   "kind": "site",
+   "label": "Barrosa, 1811",
+   "at": [
+    -6.17,
+    36.4
+   ],
+   "entity": {
+    "name": "Battle of Barrosa"
+   },
+   "active": false
+  },
+  {
+   "id": "fuentes",
+   "kind": "site",
+   "label": "Fuentes de Onoro, 1811",
+   "at": [
+    -6.817,
+    40.583
+   ],
+   "entity": {
+    "name": "Battle of Fuentes de Onoro",
+    "wikidata": "Q569290"
+   },
+   "active": false
+  },
+  {
+   "id": "albuera",
+   "kind": "site",
+   "label": "Battle of Albuera, 1811",
+   "at": [
+    -6.819,
+    38.708
+   ],
+   "entity": {
+    "name": "Battle of Albuera",
+    "wikidata": "Q689471"
+   },
+   "active": false
+  },
+  {
+   "id": "salamanca-b",
+   "kind": "site",
+   "label": "Battle of Salamanca, 1812",
+   "at": [
+    -5.625,
+    40.889
+   ],
+   "entity": {
+    "name": "Battle of Salamanca",
+    "wikidata": "Q708580"
+   },
+   "active": false
+  },
+  {
+   "id": "burgos-s",
+   "kind": "site",
+   "label": "Siege of Burgos, 1812",
+   "at": [
+    -3.7,
+    42.35
+   ],
+   "entity": {
+    "name": "Siege of Burgos",
+    "wikidata": "Q3485847"
+   },
+   "active": false
+  },
+  {
+   "id": "vitoria",
+   "kind": "site",
+   "label": "Battle of Vitoria, 1813",
+   "at": [
+    -2.683,
+    42.85
+   ],
+   "entity": {
+    "name": "Battle of Vitoria",
+    "wikidata": "Q276059"
+   },
+   "active": false
+  },
+  {
+   "id": "r-junot",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Junot's march to Lisbon, 1807",
+   "line": [
+    [
+     -6.89,
+     39.72
+    ],
+    [
+     -7.1903,
+     39.7714
+    ],
+    [
+     -7.491,
+     39.822
+    ],
+    [
+     -7.8454,
+     39.643
+    ],
+    [
+     -8.198,
+     39.463
+    ],
+    [
+     -8.5139,
+     39.2168
+    ],
+    [
+     -8.8275,
+     38.9698
+    ],
+    [
+     -9.139,
+     38.722
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "fr"
+  },
+  {
+   "id": "r-court",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "The court sails for Brazil, 1807",
+   "line": [
+    [
+     -9.139,
+     38.722
+    ],
+    [
+     -9.45,
+     38.68
+    ],
+    [
+     -9.8609,
+     38.5683
+    ],
+    [
+     -10.2704,
+     38.4552
+    ],
+    [
+     -10.6787,
+     38.3407
+    ],
+    [
+     -11.0857,
+     38.2247
+    ],
+    [
+     -11.4914,
+     38.1074
+    ],
+    [
+     -11.8957,
+     37.9886
+    ],
+    [
+     -12.2988,
+     37.8685
+    ],
+    [
+     -12.7005,
+     37.747
+    ],
+    [
+     -13.1009,
+     37.6242
+    ],
+    [
+     -13.5,
+     37.5
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "al"
+  },
+  {
+   "id": "r-murat",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "French army to Madrid, 1808",
+   "line": [
+    [
+     -1.476,
+     43.493
+    ],
+    [
+     -1.7776,
+     43.3327
+    ],
+    [
+     -2.0777,
+     43.1716
+    ],
+    [
+     -2.3761,
+     43.0097
+    ],
+    [
+     -2.673,
+     42.847
+    ],
+    [
+     -3.0172,
+     42.6797
+    ],
+    [
+     -3.3595,
+     42.5114
+    ],
+    [
+     -3.7,
+     42.342
+    ],
+    [
+     -4.0438,
+     42.113
+    ],
+    [
+     -4.3851,
+     41.883
+    ],
+    [
+     -4.724,
+     41.652
+    ],
+    [
+     -4.5167,
+     41.4057
+    ],
+    [
+     -4.311,
+     41.1591
+    ],
+    [
+     -4.1068,
+     40.9121
+    ],
+    [
+     -3.9042,
+     40.6647
+    ],
+    [
+     -3.703,
+     40.417
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "fr"
+  },
+  {
+   "id": "r-dupont",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Dupont's march to Bailen, 1808",
+   "line": [
+    [
+     -3.703,
+     40.417
+    ],
+    [
+     -3.8642,
+     40.1396
+    ],
+    [
+     -4.024,
+     39.862
+    ],
+    [
+     -4.0227,
+     39.5747
+    ],
+    [
+     -4.0213,
+     39.2873
+    ],
+    [
+     -4.02,
+     39.0
+    ],
+    [
+     -4.0301,
+     38.68
+    ],
+    [
+     -4.0401,
+     38.36
+    ],
+    [
+     -4.05,
+     38.04
+    ],
+    [
+     -3.8,
+     38.1
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "fr"
+  },
+  {
+   "id": "r-wellesley1",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Wellesley's advance, 1808",
+   "line": [
+    [
+     -8.86,
+     40.15
+    ],
+    [
+     -8.9709,
+     39.8701
+    ],
+    [
+     -9.0809,
+     39.5901
+    ],
+    [
+     -9.19,
+     39.31
+    ],
+    [
+     -9.316,
+     39.176
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "al"
+  },
+  {
+   "id": "r-napoleon",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Napoleon's advance, 1808",
+   "line": [
+    [
+     -1.476,
+     43.493
+    ],
+    [
+     -1.7776,
+     43.3327
+    ],
+    [
+     -2.0777,
+     43.1716
+    ],
+    [
+     -2.3761,
+     43.0097
+    ],
+    [
+     -2.673,
+     42.847
+    ],
+    [
+     -3.0172,
+     42.6797
+    ],
+    [
+     -3.3595,
+     42.5114
+    ],
+    [
+     -3.7,
+     42.342
+    ],
+    [
+     -3.6701,
+     42.0398
+    ],
+    [
+     -3.6404,
+     41.7375
+    ],
+    [
+     -3.6111,
+     41.4353
+    ],
+    [
+     -3.582,
+     41.133
+    ],
+    [
+     -3.6226,
+     40.8943
+    ],
+    [
+     -3.663,
+     40.6557
+    ],
+    [
+     -3.703,
+     40.417
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "fr"
+  },
+  {
+   "id": "r-moore",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Moore's advance and retreat, 1808-09",
+   "line": [
+    [
+     -5.664,
+     40.97
+    ],
+    [
+     -5.5394,
+     41.2507
+    ],
+    [
+     -5.4137,
+     41.5312
+    ],
+    [
+     -5.2869,
+     41.8116
+    ],
+    [
+     -5.159,
+     42.0919
+    ],
+    [
+     -5.03,
+     42.372
+    ],
+    [
+     -5.3717,
+     42.402
+    ],
+    [
+     -5.7137,
+     42.431
+    ],
+    [
+     -6.056,
+     42.459
+    ],
+    [
+     -6.4285,
+     42.5991
+    ],
+    [
+     -6.8027,
+     42.7379
+    ],
+    [
+     -7.1785,
+     42.8756
+    ],
+    [
+     -7.556,
+     43.012
+    ],
+    [
+     -7.9834,
+     43.1733
+    ],
+    [
+     -8.413,
+     43.333
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "al"
+  },
+  {
+   "id": "r-soult",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Soult's route through Galicia and Portugal, 1809",
+   "line": [
+    [
+     -8.396,
+     43.362
+    ],
+    [
+     -8.237,
+     43.484
+    ],
+    [
+     -8.1424,
+     43.1971
+    ],
+    [
+     -8.0488,
+     42.9102
+    ],
+    [
+     -7.956,
+     42.6231
+    ],
+    [
+     -7.864,
+     42.336
+    ],
+    [
+     -7.6661,
+     42.0382
+    ],
+    [
+     -7.47,
+     41.74
+    ],
+    [
+     -7.7896,
+     41.6779
+    ],
+    [
+     -8.1086,
+     41.6149
+    ],
+    [
+     -8.427,
+     41.551
+    ],
+    [
+     -8.5193,
+     41.3505
+    ],
+    [
+     -8.611,
+     41.15
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "fr"
+  },
+  {
+   "id": "r-wellesley2",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Wellesley's march to Talavera, 1809",
+   "line": [
+    [
+     -8.198,
+     39.463
+    ],
+    [
+     -7.8454,
+     39.643
+    ],
+    [
+     -7.491,
+     39.822
+    ],
+    [
+     -7.1903,
+     39.7714
+    ],
+    [
+     -6.89,
+     39.72
+    ],
+    [
+     -6.4798,
+     39.7723
+    ],
+    [
+     -6.069,
+     39.8232
+    ],
+    [
+     -5.6576,
+     39.8726
+    ],
+    [
+     -5.2456,
+     39.9205
+    ],
+    [
+     -4.833,
+     39.967
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "al"
+  },
+  {
+   "id": "r-massena",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Massena's invasion of Portugal, 1810",
+   "line": [
+    [
+     -6.523,
+     40.597
+    ],
+    [
+     -6.906,
+     40.716
+    ],
+    [
+     -7.2655,
+     40.6247
+    ],
+    [
+     -7.624,
+     40.5322
+    ],
+    [
+     -7.9815,
+     40.4387
+    ],
+    [
+     -8.338,
+     40.344
+    ],
+    [
+     -8.5029,
+     40.0797
+    ],
+    [
+     -8.6665,
+     39.8151
+    ],
+    [
+     -8.8289,
+     39.5503
+    ],
+    [
+     -8.9901,
+     39.2852
+    ],
+    [
+     -9.15,
+     39.02
+    ],
+    [
+     -8.9184,
+     39.1282
+    ],
+    [
+     -8.686,
+     39.236
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "fr"
+  },
+  {
+   "id": "r-wellington12",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Wellington's advance of 1812",
+   "line": [
+    [
+     -6.523,
+     40.597
+    ],
+    [
+     -6.2377,
+     40.722
+    ],
+    [
+     -5.9514,
+     40.8464
+    ],
+    [
+     -5.664,
+     40.97
+    ],
+    [
+     -5.3417,
+     40.8666
+    ],
+    [
+     -5.0203,
+     40.7622
+    ],
+    [
+     -4.7,
+     40.657
+    ],
+    [
+     -4.4251,
+     40.6888
+    ],
+    [
+     -4.15,
+     40.72
+    ],
+    [
+     -3.926,
+     40.5687
+    ],
+    [
+     -3.703,
+     40.417
+    ],
+    [
+     -3.9042,
+     40.6647
+    ],
+    [
+     -4.1068,
+     40.9121
+    ],
+    [
+     -4.311,
+     41.1591
+    ],
+    [
+     -4.5167,
+     41.4057
+    ],
+    [
+     -4.724,
+     41.652
+    ],
+    [
+     -4.3851,
+     41.883
+    ],
+    [
+     -4.0438,
+     42.113
+    ],
+    [
+     -3.7,
+     42.342
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "al"
+  },
+  {
+   "id": "r-wellington13",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Wellington's advance of 1813",
+   "line": [
+    [
+     -5.745,
+     41.503
+    ],
+    [
+     -5.3403,
+     41.6737
+    ],
+    [
+     -4.9335,
+     41.8429
+    ],
+    [
+     -4.5245,
+     42.0108
+    ],
+    [
+     -4.1133,
+     42.1771
+    ],
+    [
+     -3.7,
+     42.342
+    ],
+    [
+     -3.3628,
+     42.5123
+    ],
+    [
+     -3.0238,
+     42.6817
+    ],
+    [
+     -2.683,
+     42.85
+    ],
+    [
+     -2.3348,
+     43.0845
+    ],
+    [
+     -1.984,
+     43.318
+    ],
+    [
+     -1.79,
+     43.338
+    ],
+    [
+     -1.72,
+     43.34
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "al"
+  },
+  {
+   "id": "r-wellington14",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Wellington into southern France, 1814",
+   "line": [
+    [
+     -1.72,
+     43.34
+    ],
+    [
+     -1.4601,
+     43.3703
+    ],
+    [
+     -1.2,
+     43.4
+    ],
+    [
+     -0.77,
+     43.489
+    ],
+    [
+     -0.3844,
+     43.3951
+    ],
+    [
+     0.0,
+     43.3
+    ],
+    [
+     0.3596,
+     43.3777
+    ],
+    [
+     0.7202,
+     43.4543
+    ],
+    [
+     1.0816,
+     43.5297
+    ],
+    [
+     1.444,
+     43.604
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "al"
+  },
+  {
+   "id": "front-june",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "French-held strip, June 1808",
+   "area": [
+    [
+     -3.5708,
+     39.6562
+    ],
+    [
+     -3.9016,
+     39.4685
+    ],
+    [
+     -4.2122,
+     39.4841
+    ],
+    [
+     -4.4574,
+     39.6324
+    ],
+    [
+     -4.5409,
+     39.9424
+    ],
+    [
+     -2.4914,
+     43.4847
+    ],
+    [
+     -2.2658,
+     43.6672
+    ],
+    [
+     -1.8227,
+     43.7054
+    ],
+    [
+     -1.4838,
+     43.496
+    ],
+    [
+     -1.1089,
+     42.9116
+    ],
+    [
+     -1.1281,
+     42.6699
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "fr"
+  },
+  {
+   "id": "north-portugal",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Northern Portugal under Soult, 1809",
+   "area": [
+    [
+     -8.3723,
+     40.8918
+    ],
+    [
+     -8.5982,
+     40.8354
+    ],
+    [
+     -8.7559,
+     40.8548
+    ],
+    [
+     -8.8925,
+     40.9177
+    ],
+    [
+     -9.0156,
+     41.0717
+    ],
+    [
+     -9.007,
+     41.2515
+    ],
+    [
+     -8.7436,
+     41.7587
+    ],
+    [
+     -8.5372,
+     41.8548
+    ],
+    [
+     -7.576,
+     42.0447
+    ],
+    [
+     -7.408,
+     42.0514
+    ],
+    [
+     -7.1826,
+     41.9708
+    ],
+    [
+     -7.0483,
+     41.7472
+    ],
+    [
+     -7.1693,
+     41.5197
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "fr"
+  }
+ ],
+ "steps": [
+  {
+   "id": "invasion-of-portugal",
+   "title": "Junot marches on Lisbon",
+   "time": "November 1807",
+   "narrative": "In November 1807 Napoleon sent General Junot, with Spanish cooperation, west from Alcantara along the Tagus valley into Portugal. The French set out on 19 November and entered Lisbon on 30 November. The Prince Regent John had already gone: on 29 November he sailed for Brazil with his family, courtiers and treasure aboard an Anglo-Portuguese fleet of 15 warships and more than 20 transports, so chaotically that 14 carts of treasure stayed on the quay. Junot sequestered the property of those who had fled and imposed a 100-million-franc indemnity, and by January 1808 people who resisted the French exactions were being executed.",
+   "positions": {
+    "fr-junot": {
+     "at": [
+      -9.139,
+      38.722
+     ]
+    },
+    "pt-fleet": {
+     "at": [
+      -13.5,
+      37.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-junot",
+     "type": "advance",
+     "path": [
+      [
+       -6.89,
+       39.72
+      ],
+      [
+       -7.491,
+       39.822
+      ],
+      [
+       -8.198,
+       39.463
+      ],
+      [
+       -9.139,
+       38.722
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "pt-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -9.139,
+       38.722
+      ],
+      [
+       -9.45,
+       38.68
+      ],
+      [
+       -13.5,
+       37.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1807,
+    "month": 11
+   },
+   "camera": {
+    "center": [
+     -8.5,
+     39.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "role": "invaded Portugal",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Portugal",
+     "wikidata": "Q45670",
+     "role": "occupied; its court fled",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Spain",
+     "wikidata": "Q3399982",
+     "role": "allowed the passage",
+     "show": true
+    },
+    {
+     "name": "Invasion of Portugal",
+     "wikidata": "Q3402214",
+     "role": "the opening move"
+    }
+   ],
+   "features": {
+    "alcantara": {
+     "active": true
+    },
+    "lisbon": {
+     "active": true
+    },
+    "r-junot": {
+     "active": true,
+     "line": [
+      [
+       -6.89,
+       39.72
+      ],
+      [
+       -7.1903,
+       39.7714
+      ],
+      [
+       -7.491,
+       39.822
+      ],
+      [
+       -7.8454,
+       39.643
+      ],
+      [
+       -8.198,
+       39.463
+      ],
+      [
+       -8.5139,
+       39.2168
+      ],
+      [
+       -8.8275,
+       38.9698
+      ],
+      [
+       -9.139,
+       38.722
+      ]
+     ]
+    },
+    "r-court": {
+     "active": true,
+     "line": [
+      [
+       -9.139,
+       38.722
+      ],
+      [
+       -9.45,
+       38.68
+      ],
+      [
+       -9.8609,
+       38.5683
+      ],
+      [
+       -10.2704,
+       38.4552
+      ],
+      [
+       -10.6787,
+       38.3407
+      ],
+      [
+       -11.0857,
+       38.2247
+      ],
+      [
+       -11.4914,
+       38.1074
+      ],
+      [
+       -11.8957,
+       37.9886
+      ],
+      [
+       -12.2988,
+       37.8685
+      ],
+      [
+       -12.7005,
+       37.747
+      ],
+      [
+       -13.1009,
+       37.6242
+      ],
+      [
+       -13.5,
+       37.5
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "occupation-of-spain",
+   "title": "The ally occupied",
+   "time": "February–May 1808",
+   "narrative": "Between 9 and 12 February 1808 French divisions crossed the Pyrenees and occupied Navarre and Catalonia, including the citadels of Pamplona and Barcelona. Joachim Murat was named the emperor's lieutenant on 20 February with 60,000 to 100,000 men in Spain. On 19 March the Mutiny of Aranjuez overthrew Godoy and forced Charles IV to abdicate for Ferdinand VII, and Murat entered Madrid on 23 March. Napoleon summoned both kings to Bayonne, where on 5 May, under French pressure, they gave up their claims to him. He then had Madrid's regency council ask for his brother Joseph as king.",
+   "positions": {
+    "fr-junot": {
+     "state": "hidden"
+    },
+    "pt-fleet": {
+     "state": "hidden"
+    },
+    "fr-main": {
+     "at": [
+      -3.703,
+      40.417
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-main",
+     "type": "advance",
+     "path": [
+      [
+       -1.476,
+       43.493
+      ],
+      [
+       -2.673,
+       42.847
+      ],
+      [
+       -3.7,
+       42.342
+      ],
+      [
+       -4.724,
+       41.652
+      ],
+      [
+       -3.703,
+       40.417
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1808,
+    "month": 2,
+    "end": {
+     "year": 1808,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -2.5,
+     41.8
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "role": "occupied its ally",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Spain",
+     "wikidata": "Q3399982",
+     "role": "its kings forced to abdicate",
+     "show": true
+    },
+    {
+     "name": "Joseph Bonaparte",
+     "wikidata": "Q7726",
+     "role": "named king by Napoleon"
+    },
+    {
+     "name": "Napoleon",
+     "wikidata": "Q517",
+     "role": "forced the abdications"
+    }
+   ],
+   "features": {
+    "pamplona": {
+     "active": true
+    },
+    "barcelona": {
+     "active": true
+    },
+    "madrid": {
+     "active": true
+    },
+    "bayonne": {
+     "active": true
+    },
+    "r-murat": {
+     "active": true,
+     "line": [
+      [
+       -1.476,
+       43.493
+      ],
+      [
+       -1.7776,
+       43.3327
+      ],
+      [
+       -2.0777,
+       43.1716
+      ],
+      [
+       -2.3761,
+       43.0097
+      ],
+      [
+       -2.673,
+       42.847
+      ],
+      [
+       -3.0172,
+       42.6797
+      ],
+      [
+       -3.3595,
+       42.5114
+      ],
+      [
+       -3.7,
+       42.342
+      ],
+      [
+       -4.0438,
+       42.113
+      ],
+      [
+       -4.3851,
+       41.883
+      ],
+      [
+       -4.724,
+       41.652
+      ],
+      [
+       -4.5167,
+       41.4057
+      ],
+      [
+       -4.311,
+       41.1591
+      ],
+      [
+       -4.1068,
+       40.9121
+      ],
+      [
+       -3.9042,
+       40.6647
+      ],
+      [
+       -3.703,
+       40.417
+      ]
+     ]
+    },
+    "r-court": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "madrid-uprising",
+   "title": "Madrid rises",
+   "time": "2 May – June 1808",
+   "narrative": "On 2 May 1808 Madrid rebelled against the occupation. Murat's Imperial Guard, with its Mamluk cavalry, rode into the crowds, and the next day, as Goya's painting records, the French shot hundreds of citizens. Reprisals followed elsewhere and spontaneous fighting spread. Cartagena and Valencia rose on 23 May, Zaragoza and Murcia on 24 May, and Asturias expelled its French governor on 25 May and declared war. Within weeks every province followed, and after hearing of it Portugal rose in June. By 1 June more than 65,000 French troops were hurrying into Spain.",
+   "positions": {
+    "es-zaragoza": {
+     "at": [
+      -0.877,
+      41.656
+     ]
+    }
+   },
+   "date": {
+    "year": 1808,
+    "month": 5,
+    "end": {
+     "year": 1808,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -3.0,
+     40.2
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Dos de Mayo uprising",
+     "wikidata": "Q181146",
+     "role": "the signal for revolt"
+    },
+    {
+     "name": "Kingdom of Spain",
+     "wikidata": "Q3399982",
+     "role": "rose against the French",
+     "show": true
+    },
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "role": "held the central strip",
+     "show": true
+    },
+    {
+     "name": "Spain under Joseph Bonaparte",
+     "wikidata": "Q1709185",
+     "role": "Joseph's disputed kingdom",
+     "show": true
+    }
+   ],
+   "features": {
+    "dos-mayo": {
+     "active": true
+    },
+    "zaragoza": {
+     "active": true
+    },
+    "valencia": {
+     "active": true
+    },
+    "front-june": {
+     "active": true,
+     "area": [
+      [
+       -3.5708,
+       39.6562
+      ],
+      [
+       -3.9016,
+       39.4685
+      ],
+      [
+       -4.2122,
+       39.4841
+      ],
+      [
+       -4.4574,
+       39.6324
+      ],
+      [
+       -4.5409,
+       39.9424
+      ],
+      [
+       -2.4914,
+       43.4847
+      ],
+      [
+       -2.2658,
+       43.6672
+      ],
+      [
+       -1.8227,
+       43.7054
+      ],
+      [
+       -1.4838,
+       43.496
+      ],
+      [
+       -1.1089,
+       42.9116
+      ],
+      [
+       -1.1281,
+       42.6699
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "summer-1808",
+   "title": "Bailen and the failed columns",
+   "time": "June–July 1808",
+   "narrative": "Napoleon's columns set out to crush the revolt. Lefebvre-Desnouettes's 6,000 were beaten off at Zaragoza by Palafox's militia, and Moncey's push on Valencia failed. In Catalonia the miquelets defeated a French force at the two combats of El Bruc. Bessieres won at Medina de Rioseco on 14 July and Joseph entered Madrid on 20 July. Dupont, sent south towards Seville and Cadiz with 24,430 men, met disaster: at Bailen, from 16 to 19 July, a French corps surrendered, the first open-field defeat of a Napoleonic army in Europe.",
+   "positions": {
+    "fr-dupont": {
+     "at": [
+      -3.8,
+      38.1
+     ]
+    },
+    "es-castanos": {
+     "at": [
+      -3.8,
+      38.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-dupont",
+     "type": "advance",
+     "path": [
+      [
+       -3.703,
+       40.417
+      ],
+      [
+       -4.024,
+       39.862
+      ],
+      [
+       -4.02,
+       39.0
+      ],
+      [
+       -4.05,
+       38.04
+      ],
+      [
+       -3.8,
+       38.1
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "es-castanos",
+     "type": "march",
+     "path": [
+      [
+       -5.984,
+       37.389
+      ],
+      [
+       -4.779,
+       37.889
+      ],
+      [
+       -4.05,
+       38.04
+      ],
+      [
+       -3.8,
+       38.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1808,
+    "month": 6,
+    "end": {
+     "year": 1808,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -3.5,
+     39.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Bailen",
+     "wikidata": "Q1364346",
+     "role": "French corps surrenders",
+     "show": false
+    },
+    {
+     "name": "Francisco Javier Castanos",
+     "wikidata": "Q420319",
+     "role": "Spanish commander at Bailen"
+    },
+    {
+     "name": "Kingdom of Spain",
+     "wikidata": "Q3399982",
+     "role": "defeated Dupont at Bailen",
+     "show": true
+    },
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "role": "lost an army corps",
+     "show": true
+    }
+   ],
+   "features": {
+    "bailen": {
+     "active": true
+    },
+    "r-dupont": {
+     "active": true,
+     "line": [
+      [
+       -3.703,
+       40.417
+      ],
+      [
+       -3.8642,
+       40.1396
+      ],
+      [
+       -4.024,
+       39.862
+      ],
+      [
+       -4.0227,
+       39.5747
+      ],
+      [
+       -4.0213,
+       39.2873
+      ],
+      [
+       -4.02,
+       39.0
+      ],
+      [
+       -4.0301,
+       38.68
+      ],
+      [
+       -4.0401,
+       38.36
+      ],
+      [
+       -4.05,
+       38.04
+      ],
+      [
+       -3.8,
+       38.1
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "vimeiro",
+   "title": "Wellesley lands in Portugal",
+   "time": "August–October 1808",
+   "narrative": "Portugal rose in June, and in August 1808 some 15,000 British troops under Arthur Wellesley landed there. He drove back Delaborde's 4,000 at Rolica on 17 August and beat Junot's main force of 14,000 at Vimeiro, on 21 August. Command passed to Burrard and then Dalrymple, who granted Junot an unmolested evacuation by the Royal Navy in the Convention of Cintra. The scandal at home led to the recall of Wellesley and the two generals, and in October John Moore took command of the 30,000-man British force in Portugal.",
+   "positions": {
+    "fr-dupont": {
+     "state": "hidden"
+    },
+    "es-castanos": {
+     "state": "hidden"
+    },
+    "es-zaragoza": {
+     "state": "hidden"
+    },
+    "br-army": {
+     "at": [
+      -9.316,
+      39.176
+     ]
+    },
+    "fr-junot": {
+     "at": [
+      -9.28,
+      39.15
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-army",
+     "type": "advance",
+     "path": [
+      [
+       -8.86,
+       40.15
+      ],
+      [
+       -9.0,
+       39.6
+      ],
+      [
+       -9.19,
+       39.31
+      ],
+      [
+       -9.316,
+       39.176
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fr-junot",
+     "type": "attack",
+     "path": [
+      [
+       -9.139,
+       38.722
+      ],
+      [
+       -9.28,
+       39.15
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1808,
+    "month": 8,
+    "end": {
+     "year": 1808,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -8.8,
+     39.6
+    ],
+    "zoom": 6.1
+   },
+   "entities": [
+    {
+     "name": "Battle of Vimeiro",
+     "wikidata": "Q209359",
+     "role": "Wellesley beats Junot",
+     "show": false
+    },
+    {
+     "name": "Arthur Wellesley, 1st Duke of Wellington",
+     "wikidata": "Q131691",
+     "role": "British commander"
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "landed an army",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Portugal",
+     "wikidata": "Q45670",
+     "role": "rose against the French",
+     "show": true
+    }
+   ],
+   "features": {
+    "vimeiro": {
+     "active": true
+    },
+    "rolica": {
+     "active": true
+    },
+    "r-wellesley1": {
+     "active": true,
+     "line": [
+      [
+       -8.86,
+       40.15
+      ],
+      [
+       -8.9709,
+       39.8701
+      ],
+      [
+       -9.0809,
+       39.5901
+      ],
+      [
+       -9.19,
+       39.31
+      ],
+      [
+       -9.316,
+       39.176
+      ]
+     ]
+    },
+    "front-june": {
+     "active": false
+    },
+    "r-junot": {
+     "active": false
+    },
+    "r-murat": {
+     "active": false
+    },
+    "r-court": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "napoleon-takes-over",
+   "title": "Napoleon in person",
+   "time": "November–December 1808",
+   "narrative": "After Bailen and the loss of Portugal, Napoleon came to Spain himself. His army of 278,670 men stood on the Ebro against some 80,000 raw Spanish troops, and in November 1808 he and his marshals made a double envelopment of the Spanish lines. The defence collapsed at Burgos, Tudela, Espinosa and Somosierra. The Junta left Madrid, which surrendered on 1 December, and Joseph was restored. In Catalonia Saint-Cyr took Roses and beat the Spaniards at Cardedeu on 16 December.",
+   "positions": {
+    "br-army": {
+     "state": "hidden"
+    },
+    "fr-main": {
+     "state": "hidden"
+    },
+    "fr-grande": {
+     "at": [
+      -3.703,
+      40.417
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-grande",
+     "type": "advance",
+     "path": [
+      [
+       -1.476,
+       43.493
+      ],
+      [
+       -2.673,
+       42.847
+      ],
+      [
+       -3.7,
+       42.342
+      ],
+      [
+       -3.582,
+       41.133
+      ],
+      [
+       -3.703,
+       40.417
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1808,
+    "month": 11,
+    "end": {
+     "year": 1808,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -3.0,
+     41.5
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Napoleon",
+     "wikidata": "Q517",
+     "role": "took command in Spain"
+    },
+    {
+     "name": "Battle of Somosierra",
+     "wikidata": "Q155676",
+     "role": "pass forced on 30 November",
+     "show": false
+    },
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "role": "reconquered the north and centre",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Spain",
+     "wikidata": "Q3399982",
+     "role": "armies destroyed",
+     "show": true
+    }
+   ],
+   "features": {
+    "somosierra": {
+     "active": true
+    },
+    "burgos": {
+     "active": true
+    },
+    "r-napoleon": {
+     "active": true,
+     "line": [
+      [
+       -1.476,
+       43.493
+      ],
+      [
+       -1.7776,
+       43.3327
+      ],
+      [
+       -2.0777,
+       43.1716
+      ],
+      [
+       -2.3761,
+       43.0097
+      ],
+      [
+       -2.673,
+       42.847
+      ],
+      [
+       -3.0172,
+       42.6797
+      ],
+      [
+       -3.3595,
+       42.5114
+      ],
+      [
+       -3.7,
+       42.342
+      ],
+      [
+       -3.6701,
+       42.0398
+      ],
+      [
+       -3.6404,
+       41.7375
+      ],
+      [
+       -3.6111,
+       41.4353
+      ],
+      [
+       -3.582,
+       41.133
+      ],
+      [
+       -3.6226,
+       40.8943
+      ],
+      [
+       -3.663,
+       40.6557
+      ],
+      [
+       -3.703,
+       40.417
+      ]
+     ]
+    },
+    "r-dupont": {
+     "active": false
+    },
+    "r-wellesley1": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "corunna",
+   "title": "Moore's retreat to Corunna",
+   "time": "December 1808 – January 1809",
+   "narrative": "John Moore marched into Spain in November 1808 to support the Spanish armies. He decided to strike Soult's isolated 16,000-man corps, and Paget's cavalry raided the French pickets at Sahagun on 21 December. Napoleon dropped his plans against Seville and Portugal, gathered 80,000 men and crossed the Guadarrama to encircle the British. Moore retreated to the fleet at Corunna and Soult failed to intercept him. The French attacked on 16 January 1809, the army embarked, and Moore, who was killed in the battle, was buried there.",
+   "positions": {
+    "br-moore": {
+     "at": [
+      -8.413,
+      43.333
+     ]
+    },
+    "fr-grande": {
+     "at": [
+      -4.724,
+      41.652
+     ],
+     "state": "hidden"
+    },
+    "fr-soult": {
+     "at": [
+      -8.4,
+      43.31
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-moore",
+     "type": "retreat",
+     "path": [
+      [
+       -5.664,
+       40.97
+      ],
+      [
+       -5.03,
+       42.372
+      ],
+      [
+       -6.056,
+       42.459
+      ],
+      [
+       -7.556,
+       43.012
+      ],
+      [
+       -8.413,
+       43.333
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fr-grande",
+     "type": "march",
+     "path": [
+      [
+       -3.703,
+       40.417
+      ],
+      [
+       -4.15,
+       40.72
+      ],
+      [
+       -4.7,
+       40.657
+      ],
+      [
+       -4.724,
+       41.652
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fr-soult",
+     "type": "advance",
+     "path": [
+      [
+       -5.03,
+       42.372
+      ],
+      [
+       -6.056,
+       42.459
+      ],
+      [
+       -7.556,
+       43.012
+      ],
+      [
+       -8.4,
+       43.31
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1808,
+    "month": 12,
+    "end": {
+     "year": 1809,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     -6.0,
+     42.2
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Battle of Corunna",
+     "wikidata": "Q708088",
+     "role": "Moore's army evacuated",
+     "show": false
+    },
+    {
+     "name": "John Moore",
+     "wikidata": "Q711378",
+     "role": "British commander, killed"
+    },
+    {
+     "name": "Jean-de-Dieu Soult",
+     "wikidata": "Q296023",
+     "role": "pursued the British"
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "army driven out of Spain",
+     "show": true
+    },
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "role": "pursued",
+     "show": true
+    }
+   ],
+   "features": {
+    "corunna": {
+     "active": true
+    },
+    "sahagun": {
+     "active": true
+    },
+    "astorga": {
+     "active": true
+    },
+    "r-moore": {
+     "active": true,
+     "line": [
+      [
+       -5.664,
+       40.97
+      ],
+      [
+       -5.5394,
+       41.2507
+      ],
+      [
+       -5.4137,
+       41.5312
+      ],
+      [
+       -5.2869,
+       41.8116
+      ],
+      [
+       -5.159,
+       42.0919
+      ],
+      [
+       -5.03,
+       42.372
+      ],
+      [
+       -5.3717,
+       42.402
+      ],
+      [
+       -5.7137,
+       42.431
+      ],
+      [
+       -6.056,
+       42.459
+      ],
+      [
+       -6.4285,
+       42.5991
+      ],
+      [
+       -6.8027,
+       42.7379
+      ],
+      [
+       -7.1785,
+       42.8756
+      ],
+      [
+       -7.556,
+       43.012
+      ],
+      [
+       -7.9834,
+       43.1733
+      ],
+      [
+       -8.413,
+       43.333
+      ]
+     ]
+    },
+    "r-napoleon": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "zaragoza-falls",
+   "title": "Zaragoza surrenders",
+   "time": "December 1808 – February 1809",
+   "narrative": "Zaragoza, already battered by Lefebvre's bombardment in summer, came under a second siege from 20 December 1808. Lannes and Moncey committed two corps totalling 45,000 men with strong artillery. The defenders fought on in convents and burned their own homes, enduring disease and hunger; the garrison of 44,000 was reduced to 8,000 survivors, 1,500 of them sick. The city capitulated on 20 February 1809, leaving burnt-out ruins and, by one count, 64,000 corpses, 10,000 of them French.",
+   "positions": {
+    "br-moore": {
+     "state": "hidden"
+    },
+    "fr-soult": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1808,
+    "month": 12,
+    "end": {
+     "year": 1809,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     -1.2,
+     41.6
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Jose de Palafox",
+     "wikidata": "Q332481",
+     "role": "led the second defence"
+    },
+    {
+     "name": "Kingdom of Spain",
+     "wikidata": "Q3399982",
+     "role": "fought on at Zaragoza",
+     "show": true
+    },
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "role": "took the city",
+     "show": true
+    }
+   ],
+   "features": {
+    "zaragoza": {
+     "active": true
+    },
+    "r-moore": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "soult-in-portugal",
+   "title": "Soult takes Porto, Wellesley retakes it",
+   "time": "January–May 1809",
+   "narrative": "Soult stormed Ferrol on 26 January 1809 and in March invaded northern Portugal with a corps of about 20,000. He took Chaves within two days of crossing at Monterrey, beat the Portuguese at Carvalho d'Este near Braga and took Porto on 29 March, where panicked defenders and residents fleeing south over the Douro died in the Porto Boat Bridge disaster. Wellesley returned in April with Beresford's retrained Portuguese, turned Soult out at Grijo on 10-11 May and at Porto on 12 May, and Soult fled through the mountains to Orense without his heavy equipment.",
+   "positions": {
+    "fr-soult": {
+     "at": [
+      -8.611,
+      41.15
+     ]
+    },
+    "br-army": {
+     "at": [
+      -8.611,
+      41.15
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-soult",
+     "type": "advance",
+     "path": [
+      [
+       -8.396,
+       43.362
+      ],
+      [
+       -8.237,
+       43.484
+      ],
+      [
+       -7.864,
+       42.336
+      ],
+      [
+       -7.47,
+       41.74
+      ],
+      [
+       -8.427,
+       41.551
+      ],
+      [
+       -8.611,
+       41.15
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "br-army",
+     "type": "advance",
+     "path": [
+      [
+       -9.139,
+       38.722
+      ],
+      [
+       -8.9,
+       40.2
+      ],
+      [
+       -8.611,
+       41.15
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1809,
+    "month": 1,
+    "end": {
+     "year": 1809,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -8.0,
+     42.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Jean-de-Dieu Soult",
+     "wikidata": "Q296023",
+     "role": "invaded northern Portugal"
+    },
+    {
+     "name": "Arthur Wellesley, 1st Duke of Wellington",
+     "wikidata": "Q131691",
+     "role": "drove him out"
+    },
+    {
+     "name": "William Beresford",
+     "wikidata": "Q332633",
+     "role": "trained the Portuguese army"
+    },
+    {
+     "name": "Kingdom of Portugal",
+     "wikidata": "Q45670",
+     "role": "invaded, then cleared",
+     "show": true
+    }
+   ],
+   "features": {
+    "porto": {
+     "active": true
+    },
+    "ferrol": {
+     "active": true
+    },
+    "chaves": {
+     "active": true
+    },
+    "r-soult": {
+     "active": true,
+     "line": [
+      [
+       -8.396,
+       43.362
+      ],
+      [
+       -8.237,
+       43.484
+      ],
+      [
+       -8.1424,
+       43.1971
+      ],
+      [
+       -8.0488,
+       42.9102
+      ],
+      [
+       -7.956,
+       42.6231
+      ],
+      [
+       -7.864,
+       42.336
+      ],
+      [
+       -7.6661,
+       42.0382
+      ],
+      [
+       -7.47,
+       41.74
+      ],
+      [
+       -7.7896,
+       41.6779
+      ],
+      [
+       -8.1086,
+       41.6149
+      ],
+      [
+       -8.427,
+       41.551
+      ],
+      [
+       -8.5193,
+       41.3505
+      ],
+      [
+       -8.611,
+       41.15
+      ]
+     ]
+    },
+    "north-portugal": {
+     "active": true,
+     "area": [
+      [
+       -8.3723,
+       40.8918
+      ],
+      [
+       -8.5982,
+       40.8354
+      ],
+      [
+       -8.7559,
+       40.8548
+      ],
+      [
+       -8.8925,
+       40.9177
+      ],
+      [
+       -9.0156,
+       41.0717
+      ],
+      [
+       -9.007,
+       41.2515
+      ],
+      [
+       -8.7436,
+       41.7587
+      ],
+      [
+       -8.5372,
+       41.8548
+      ],
+      [
+       -7.576,
+       42.0447
+      ],
+      [
+       -7.408,
+       42.0514
+      ],
+      [
+       -7.1826,
+       41.9708
+      ],
+      [
+       -7.0483,
+       41.7472
+      ],
+      [
+       -7.1693,
+       41.5197
+      ]
+     ]
+    },
+    "r-moore": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "talavera",
+   "title": "Talavera",
+   "time": "July–August 1809",
+   "narrative": "With Portugal cleared, Wellesley advanced into Spain to join Cuesta's army. At the battle of Talavera, on 27–28 July 1809, the French advanced in three columns and were repulsed several times, but the Anglo-Allied force paid a heavy price, 7,500 men against French losses of 7,400. On 4 August Wellesley left Talavera to avoid being cut off by Soult's converging army, and lack of supplies drove him back into Portugal. He was made Viscount Wellington for the action. A Spanish attempt on Madrid failed at Almonacid, where Sebastiani's corps inflicted 5,500 casualties.",
+   "positions": {
+    "br-army": {
+     "at": [
+      -4.833,
+      39.967
+     ]
+    },
+    "fr-main": {
+     "at": [
+      -4.833,
+      39.967
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-army",
+     "type": "advance",
+     "path": [
+      [
+       -8.611,
+       41.15
+      ],
+      [
+       -8.2,
+       40.2
+      ],
+      [
+       -8.198,
+       39.463
+      ],
+      [
+       -7.491,
+       39.822
+      ],
+      [
+       -6.89,
+       39.72
+      ],
+      [
+       -4.833,
+       39.967
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fr-main",
+     "type": "attack",
+     "path": [
+      [
+       -3.703,
+       40.417
+      ],
+      [
+       -4.833,
+       39.967
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1809,
+    "month": 7,
+    "end": {
+     "year": 1809,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -5.5,
+     39.8
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Talavera",
+     "wikidata": "Q169023",
+     "role": "French attacks repulsed at heavy cost",
+     "show": false
+    },
+    {
+     "name": "Arthur Wellesley, 1st Duke of Wellington",
+     "wikidata": "Q131691",
+     "role": "made Viscount Wellington"
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "British army in Spain",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Spain",
+     "wikidata": "Q3399982",
+     "role": "Cuesta's army",
+     "show": true
+    }
+   ],
+   "features": {
+    "talavera": {
+     "active": true
+    },
+    "r-wellesley2": {
+     "active": true,
+     "line": [
+      [
+       -8.198,
+       39.463
+      ],
+      [
+       -7.8454,
+       39.643
+      ],
+      [
+       -7.491,
+       39.822
+      ],
+      [
+       -7.1903,
+       39.7714
+      ],
+      [
+       -6.89,
+       39.72
+      ],
+      [
+       -6.4798,
+       39.7723
+      ],
+      [
+       -6.069,
+       39.8232
+      ],
+      [
+       -5.6576,
+       39.8726
+      ],
+      [
+       -5.2456,
+       39.9205
+      ],
+      [
+       -4.833,
+       39.967
+      ]
+     ]
+    },
+    "r-soult": {
+     "active": false
+    },
+    "north-portugal": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "ocana",
+   "title": "The Spanish offensive fails at Ocana",
+   "time": "October–November 1809",
+   "narrative": "The Spanish Junta planned a two-pronged drive on Madrid by over 100,000 men in three armies. Del Parque won at Tamames on 18 October 1809 and occupied Salamanca a week later. But Soult destroyed Areizaga's army at Ocana on 19 November, for Spanish losses of 19,000 against 2,000 French. Del Parque, who had retaken Salamanca, fled south and was routed at Alba de Tormes on 28 November with 3,000 men lost. Wellington was meanwhile back in Portugal, where work on the Lines of Torres Vedras began that autumn.",
+   "positions": {
+    "es-areizaga": {
+     "at": [
+      -3.5,
+      39.95
+     ]
+    },
+    "fr-ocana": {
+     "at": [
+      -3.5,
+      39.95
+     ]
+    }
+   },
+   "date": {
+    "year": 1809,
+    "month": 10,
+    "end": {
+     "year": 1809,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -4.8,
+     40.0
+    ],
+    "zoom": 5.7
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Spain",
+     "wikidata": "Q3399982",
+     "role": "lost its main field armies",
+     "show": true
+    },
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "role": "regained the initiative",
+     "show": true
+    },
+    {
+     "name": "Spain under Joseph Bonaparte",
+     "wikidata": "Q1709185",
+     "role": "Joseph's kingdom",
+     "show": true
+    }
+   ],
+   "features": {
+    "ocana": {
+     "active": true
+    },
+    "salamanca": {
+     "active": true
+    },
+    "r-wellesley2": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "cadiz-and-torres-vedras",
+   "title": "Cadiz besieged, Lisbon fortified",
+   "time": "1810",
+   "narrative": "Besieged by 70,000 French troops from February 1810, the reconstituted Spanish government fortified itself at Cadiz, where the Cortes sat. Wellington meanwhile built the Lines of Torres Vedras, three lines of forts and redoubts linked by semaphore, begun in autumn 1809 and finished just in time. Ney took Ciudad Rodrigo on 9 July 1810, and Massena invaded Portugal with about 65,000 men. The French failed to dislodge the Anglo-Portuguese at Bussaco on 27 September. By late October Massena, with his starving army, fell back from the Lines to a position between Santarem and Rio Maior.",
+   "positions": {
+    "fr-massena": {
+     "at": [
+      -8.686,
+      39.236
+     ]
+    },
+    "es-areizaga": {
+     "state": "hidden"
+    },
+    "fr-ocana": {
+     "state": "hidden"
+    },
+    "br-army": {
+     "at": [
+      -9.266,
+      39.101
+     ]
+    },
+    "fr-cadiz": {
+     "at": [
+      -6.2,
+      36.55
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-massena",
+     "type": "advance",
+     "path": [
+      [
+       -6.523,
+       40.597
+      ],
+      [
+       -6.906,
+       40.716
+      ],
+      [
+       -8.338,
+       40.344
+      ],
+      [
+       -9.15,
+       39.02
+      ],
+      [
+       -8.686,
+       39.236
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1810,
+    "month": 2,
+    "end": {
+     "year": 1810,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -7.0,
+     38.8
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Cortes of Cadiz",
+     "wikidata": "Q1135591",
+     "role": "sat in the besieged port"
+    },
+    {
+     "name": "Andre Massena",
+     "wikidata": "Q242609",
+     "role": "led the French into Portugal"
+    },
+    {
+     "name": "Battle of Bussaco",
+     "wikidata": "Q389349",
+     "role": "French assault repulsed",
+     "show": false
+    },
+    {
+     "name": "Lines of Torres Vedras",
+     "wikidata": "Q1826718",
+     "role": "Wellington's fortified lines"
+    },
+    {
+     "name": "Kingdom of Portugal",
+     "wikidata": "Q45670",
+     "role": "defended behind the Lines",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Spain",
+     "wikidata": "Q3399982",
+     "role": "held Cadiz",
+     "show": true
+    }
+   ],
+   "features": {
+    "cadiz": {
+     "active": true
+    },
+    "ciudad-rodrigo": {
+     "active": true
+    },
+    "bussaco": {
+     "active": true
+    },
+    "torres-vedras": {
+     "active": true
+    },
+    "almeida": {
+     "active": true
+    },
+    "r-massena": {
+     "active": true,
+     "line": [
+      [
+       -6.523,
+       40.597
+      ],
+      [
+       -6.906,
+       40.716
+      ],
+      [
+       -7.2655,
+       40.6247
+      ],
+      [
+       -7.624,
+       40.5322
+      ],
+      [
+       -7.9815,
+       40.4387
+      ],
+      [
+       -8.338,
+       40.344
+      ],
+      [
+       -8.5029,
+       40.0797
+      ],
+      [
+       -8.6665,
+       39.8151
+      ],
+      [
+       -8.8289,
+       39.5503
+      ],
+      [
+       -8.9901,
+       39.2852
+      ],
+      [
+       -9.15,
+       39.02
+      ],
+      [
+       -8.9184,
+       39.1282
+      ],
+      [
+       -8.686,
+       39.236
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "stalemate-1811",
+   "title": "Barrosa, Fuentes de Onoro, Albuera",
+   "time": "1811",
+   "narrative": "In early 1811 an Anglo-Spanish relief force of about 12,000 infantry and 800 cavalry under La Pena, with Graham leading the British, marched on Cadiz and beat two of Victor's divisions at Barrosa, but failed to exploit it and the blockade resumed. In the west Massena, having retreated from Portugal, fought Wellington at Fuentes de Onoro on 3-5 May, and on 16 May Beresford fought Soult at Albuera. Soult's drain on Victor's troops for the siege of Badajoz had weakened the force around Cadiz.",
+   "positions": {
+    "fr-massena": {
+     "state": "hidden"
+    },
+    "br-army": {
+     "at": [
+      -6.817,
+      40.583
+     ]
+    },
+    "fr-soult": {
+     "at": [
+      -6.819,
+      38.708
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-army",
+     "type": "advance",
+     "path": [
+      [
+       -9.266,
+       39.101
+      ],
+      [
+       -8.686,
+       39.236
+      ],
+      [
+       -7.4,
+       40.1
+      ],
+      [
+       -6.817,
+       40.583
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1811,
+    "month": 3,
+    "end": {
+     "year": 1811,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -6.6,
+     38.9
+    ],
+    "zoom": 5.7
+   },
+   "entities": [
+    {
+     "name": "Battle of Albuera",
+     "wikidata": "Q689471",
+     "role": "Beresford against Soult",
+     "show": false
+    },
+    {
+     "name": "Battle of Fuentes de Onoro",
+     "wikidata": "Q569290",
+     "role": "Massena against Wellington",
+     "show": false
+    },
+    {
+     "name": "William Beresford",
+     "wikidata": "Q332633",
+     "role": "led the Albuera army"
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "army on the Portuguese frontier",
+     "show": true
+    }
+   ],
+   "features": {
+    "fuentes": {
+     "active": true
+    },
+    "albuera": {
+     "active": true
+    },
+    "barrosa": {
+     "active": true
+    },
+    "badajoz": {
+     "active": true
+    },
+    "r-massena": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "salamanca-1812",
+   "title": "Wellington takes the offensive",
+   "time": "January–November 1812",
+   "narrative": "In 1812 Wellington took Ciudad Rodrigo (7-20 January) and Badajoz (16 March - 6 April), then beat Marmont's army at Salamanca on 22 July. King Joseph left Madrid on 11 August for Valencia, and on 24 August the French ended the two-and-a-half-year siege of Cadiz, abandoning Andalusia. But Wellington failed to take Burgos in a siege from 19 September to 21 October. The French counteroffensive forced him back to Portugal, at a cost Napier put near 9,000 men including the siege, while Joseph's dispatches gave 12,000.",
+   "positions": {
+    "fr-cadiz": {
+     "state": "hidden"
+    },
+    "br-army": {
+     "at": [
+      -6.523,
+      40.597
+     ]
+    },
+    "fr-main": {
+     "at": [
+      -0.376,
+      39.47
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-army",
+     "type": "march",
+     "path": [
+      [
+       -6.817,
+       40.583
+      ],
+      [
+       -6.523,
+       40.597
+      ],
+      [
+       -5.664,
+       40.97
+      ],
+      [
+       -4.7,
+       40.657
+      ],
+      [
+       -4.15,
+       40.72
+      ],
+      [
+       -3.703,
+       40.417
+      ],
+      [
+       -4.724,
+       41.652
+      ],
+      [
+       -3.7,
+       42.342
+      ],
+      [
+       -4.724,
+       41.652
+      ],
+      [
+       -5.664,
+       40.97
+      ],
+      [
+       -6.523,
+       40.597
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fr-main",
+     "type": "retreat",
+     "path": [
+      [
+       -3.703,
+       40.417
+      ],
+      [
+       -2.0,
+       39.5
+      ],
+      [
+       -0.376,
+       39.47
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1812,
+    "month": 1,
+    "end": {
+     "year": 1812,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -5.0,
+     40.2
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Battle of Salamanca",
+     "wikidata": "Q708580",
+     "role": "Wellington beats Marmont",
+     "show": false
+    },
+    {
+     "name": "Arthur Wellesley, 1st Duke of Wellington",
+     "wikidata": "Q131691",
+     "role": "took the offensive"
+    },
+    {
+     "name": "Siege of Burgos",
+     "wikidata": "Q3485847",
+     "role": "siege that failed",
+     "show": false
+    },
+    {
+     "name": "Spain under Joseph Bonaparte",
+     "wikidata": "Q1709185",
+     "role": "Joseph abandoned Madrid",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "advanced to Madrid",
+     "show": true
+    }
+   ],
+   "features": {
+    "salamanca-b": {
+     "active": true
+    },
+    "burgos-s": {
+     "active": true
+    },
+    "madrid": {
+     "active": true
+    },
+    "r-wellington12": {
+     "active": true,
+     "line": [
+      [
+       -6.523,
+       40.597
+      ],
+      [
+       -6.2377,
+       40.722
+      ],
+      [
+       -5.9514,
+       40.8464
+      ],
+      [
+       -5.664,
+       40.97
+      ],
+      [
+       -5.3417,
+       40.8666
+      ],
+      [
+       -5.0203,
+       40.7622
+      ],
+      [
+       -4.7,
+       40.657
+      ],
+      [
+       -4.4251,
+       40.6888
+      ],
+      [
+       -4.15,
+       40.72
+      ],
+      [
+       -3.926,
+       40.5687
+      ],
+      [
+       -3.703,
+       40.417
+      ],
+      [
+       -3.9042,
+       40.6647
+      ],
+      [
+       -4.1068,
+       40.9121
+      ],
+      [
+       -4.311,
+       41.1591
+      ],
+      [
+       -4.5167,
+       41.4057
+      ],
+      [
+       -4.724,
+       41.652
+      ],
+      [
+       -4.3851,
+       41.883
+      ],
+      [
+       -4.0438,
+       42.113
+      ],
+      [
+       -3.7,
+       42.342
+      ]
+     ]
+    },
+    "badajoz": {
+     "state": "captured",
+     "by": "allies"
+    },
+    "ciudad-rodrigo": {
+     "state": "captured",
+     "by": "allies"
+    }
+   }
+  },
+  {
+   "id": "vitoria-1813",
+   "title": "Vitoria and the road to the Pyrenees",
+   "time": "1813",
+   "narrative": "After the Russian disaster of 1812, with Austria and Prussia joining his enemies, Napoleon withdrew 20,000 men from Spain, leaving the occupiers with scattered garrisons across the Basque provinces, Navarre, Aragon and Old Castile. In spring 1813 Wellington advanced, and on 21 June he broke Joseph's army at Vitoria; the Allies chased the retreating French to the Pyrenees by early July. San Sebastian and Pamplona were besieged, and Wellington crossed the Bidassoa on 7 October, drove Soult from the Nivelle back to Bayonne on 10 November and fought again on the Nive in December.",
+   "positions": {
+    "br-army": {
+     "at": [
+      -1.72,
+      43.34
+     ]
+    },
+    "fr-main": {
+     "at": [
+      -2.683,
+      42.85
+     ]
+    },
+    "fr-soult": {
+     "at": [
+      -1.476,
+      43.493
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-army",
+     "type": "advance",
+     "path": [
+      [
+       -5.745,
+       41.503
+      ],
+      [
+       -3.7,
+       42.342
+      ],
+      [
+       -2.683,
+       42.85
+      ],
+      [
+       -1.984,
+       43.318
+      ],
+      [
+       -1.79,
+       43.338
+      ],
+      [
+       -1.72,
+       43.34
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fr-main",
+     "type": "retreat",
+     "path": [
+      [
+       -3.703,
+       40.417
+      ],
+      [
+       -4.724,
+       41.652
+      ],
+      [
+       -3.7,
+       42.342
+      ],
+      [
+       -2.683,
+       42.85
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1813,
+    "month": 5,
+    "end": {
+     "year": 1813,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -3.0,
+     42.8
+    ],
+    "zoom": 5.9
+   },
+   "entities": [
+    {
+     "name": "Battle of Vitoria",
+     "wikidata": "Q276059",
+     "role": "Joseph's army broken",
+     "show": false
+    },
+    {
+     "name": "Joseph Bonaparte",
+     "wikidata": "Q7726",
+     "role": "defeated king"
+    },
+    {
+     "name": "Arthur Wellesley, 1st Duke of Wellington",
+     "wikidata": "Q131691",
+     "role": "broke Joseph's army at Vitoria"
+    },
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "role": "driven back to the Pyrenees",
+     "show": true
+    },
+    {
+     "name": "United Kingdom of Great Britain and Ireland",
+     "wikidata": "Q174193",
+     "role": "advanced into France",
+     "show": true
+    }
+   ],
+   "features": {
+    "vitoria": {
+     "active": true
+    },
+    "san-sebastian": {
+     "active": true
+    },
+    "r-wellington13": {
+     "active": true,
+     "line": [
+      [
+       -5.745,
+       41.503
+      ],
+      [
+       -5.3403,
+       41.6737
+      ],
+      [
+       -4.9335,
+       41.8429
+      ],
+      [
+       -4.5245,
+       42.0108
+      ],
+      [
+       -4.1133,
+       42.1771
+      ],
+      [
+       -3.7,
+       42.342
+      ],
+      [
+       -3.3628,
+       42.5123
+      ],
+      [
+       -3.0238,
+       42.6817
+      ],
+      [
+       -2.683,
+       42.85
+      ],
+      [
+       -2.3348,
+       43.0845
+      ],
+      [
+       -1.984,
+       43.318
+      ],
+      [
+       -1.79,
+       43.338
+      ],
+      [
+       -1.72,
+       43.34
+      ]
+     ]
+    },
+    "r-wellington12": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "toulouse-1814",
+   "title": "Toulouse and the end of the war",
+   "time": "February–April 1814",
+   "narrative": "From February 1814 Wellington pressed Soult through south-west France, attacking him at Orthez on 27 February and forcing him to retreat, and on 10 April he attacked Soult at Toulouse, four days after Napoleon's surrender to the Sixth Coalition and before word of it had reached the armies. Soult left the city the next day. In a sortie from Bayonne on 14 April each side lost about 1,000 men, and the war is dated to 17 April 1814. Ferdinand VII, acknowledged by Napoleon in the Treaty of Valencay of 11 December 1813, remained King of Spain, and the Peace of Paris was signed on 30 May 1814. The war cost over a million military and civilian dead.",
+   "positions": {
+    "br-army": {
+     "at": [
+      1.444,
+      43.604
+     ]
+    },
+    "fr-soult": {
+     "at": [
+      1.444,
+      43.604
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "br-army",
+     "type": "advance",
+     "path": [
+      [
+       -1.72,
+       43.34
+      ],
+      [
+       -1.2,
+       43.4
+      ],
+      [
+       -0.77,
+       43.489
+      ],
+      [
+       0.0,
+       43.3
+      ],
+      [
+       1.444,
+       43.604
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fr-soult",
+     "type": "retreat",
+     "path": [
+      [
+       -1.476,
+       43.493
+      ],
+      [
+       -0.77,
+       43.489
+      ],
+      [
+       0.0,
+       43.3
+      ],
+      [
+       1.444,
+       43.604
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1814,
+    "month": 2,
+    "end": {
+     "year": 1814,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -0.3,
+     43.3
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Toulouse",
+     "wikidata": "Q2885195",
+     "role": "Wellington against Soult",
+     "show": false
+    },
+    {
+     "name": "Jean-de-Dieu Soult",
+     "wikidata": "Q296023",
+     "role": "French commander in the south-west"
+    },
+    {
+     "name": "Napoleon",
+     "wikidata": "Q517",
+     "role": "abdicated"
+    },
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "role": "defeated",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Spain",
+     "wikidata": "Q3399982",
+     "role": "restored under Ferdinand VII",
+     "show": true
+    }
+   ],
+   "features": {
+    "toulouse": {
+     "active": true
+    },
+    "r-wellington14": {
+     "active": true,
+     "line": [
+      [
+       -1.72,
+       43.34
+      ],
+      [
+       -1.4601,
+       43.3703
+      ],
+      [
+       -1.2,
+       43.4
+      ],
+      [
+       -0.77,
+       43.489
+      ],
+      [
+       -0.3844,
+       43.3951
+      ],
+      [
+       0.0,
+       43.3
+      ],
+      [
+       0.3596,
+       43.3777
+      ],
+      [
+       0.7202,
+       43.4543
+      ],
+      [
+       1.0816,
+       43.5297
+      ],
+      [
+       1.444,
+       43.604
+      ]
+     ]
+    },
+    "r-wellington13": {
+     "active": false
+    }
+   }
+  }
+ ]
+}

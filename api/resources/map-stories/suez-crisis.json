@@ -1,0 +1,2786 @@
+{
+ "schema": 3,
+ "slug": "suez-crisis",
+ "kind": "campaign",
+ "entity": {
+  "name": "Suez Crisis",
+  "wikidata": "Q49101"
+ },
+ "title": "The Suez Crisis, 1956–57",
+ "date_label": "1956–1957",
+ "year": 1956,
+ "period": {
+  "start": {
+   "year": 1956,
+   "month": 7
+  },
+  "end": {
+   "year": 1957,
+   "month": 4
+  }
+ },
+ "camera": {
+  "center": [
+   30.0,
+   33.0
+  ],
+  "zoom": 4.2
+ },
+ "intro": "In 1956 Britain, France and Israel invaded Egypt after Nasser nationalised the Suez Canal. Israel struck first, on 29 October, to reopen the Straits of Tiran and the Gulf of Aqaba to its shipping. Britain and France then issued an ultimatum and joined on 31 October in an attempt to overthrow Nasser and regain the canal. By 5 November, when Sharm el-Sheikh surrendered, Israeli forces had taken the Gaza Strip and the Sinai. The Anglo-French force dropped paratroops on Port Said on 5 November and landed Royal Marines on 6 November, but a ceasefire came the same day. Pressure from the United States, the Soviet Union and the UN led all three to withdraw, and showed that Britain and France could no longer act alone.",
+ "outcome": "Israel won passage through the Straits of Tiran and left the Sinai and Gaza in March 1957; the canal was reopened to shipping by 24 April 1957; Nasser's standing rose and Britain and France were humiliated internationally.",
+ "uncertainty": "Every movement line in the Sinai and the Gaza Strip is reconstructed between named places, as are the starting positions of the Israeli columns and the line of the Egyptian retreat. Abu Ageila, al-Qusaymah, Ras al-Naqb and al-Cap are approximate points. The fleets' ports of departure (Malta and Toulon), their sea routes and sailing dates, and the paratroops' flight from Cyprus are reconstructed. The outlined areas are drawn around named places. The circumstances of the civilian killings at Rafah and Khan Yunis are disputed. For Rafah, the UNRWA director's report counts 111 dead in the 12 November screening, the Palestinian version 197 killed and 23 missing. For Khan Yunis, the UNRWA director listed 275 people allegedly killed on 3 November; Benny Morris writes that Israeli soldiers shot two hundred Palestinians in Khan Yunis and Rafah. One account has the canal closed from October 1956 to March 1957, another has it reopened to shipping by 24 April 1957.",
+ "legend": [
+  {
+   "swatch": "#2563eb",
+   "label": "Israeli advance (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#dc2626",
+   "label": "Anglo-French sea route",
+   "style": "line"
+  },
+  {
+   "swatch": "#2563eb",
+   "label": "Israeli advance zone",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Suez Crisis — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Suez_Crisis",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "israel",
+   "name": "Israel",
+   "color": "#2563eb",
+   "polity": {
+    "name": "Israel",
+    "wikidata": "Q801"
+   }
+  },
+  {
+   "id": "uk",
+   "name": "United Kingdom",
+   "color": "#dc2626",
+   "polity": {
+    "name": "United Kingdom",
+    "wikidata": "Q145"
+   }
+  },
+  {
+   "id": "france",
+   "name": "France",
+   "color": "#7c3aed",
+   "polity": {
+    "name": "French Fourth Republic",
+    "wikidata": "Q69829"
+   }
+  },
+  {
+   "id": "egypt",
+   "name": "Egypt",
+   "color": "#16a34a",
+   "polity": {
+    "name": "Republic of Egypt",
+    "wikidata": "Q3087763"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "isr-south",
+   "side": "israel",
+   "kind": "army",
+   "label": "9th Infantry Brigade"
+  },
+  {
+   "id": "isr-centre",
+   "side": "israel",
+   "kind": "army",
+   "label": "Israeli central column"
+  },
+  {
+   "id": "isr-north",
+   "side": "israel",
+   "kind": "army",
+   "label": "27th Armored Brigade"
+  },
+  {
+   "id": "isr-gaza",
+   "side": "israel",
+   "kind": "army",
+   "label": "Israeli force at Gaza"
+  },
+  {
+   "id": "egypt-sinai",
+   "side": "egypt",
+   "kind": "army",
+   "label": "Egyptian Sinai forces"
+  },
+  {
+   "id": "uk-fleet",
+   "side": "uk",
+   "kind": "fleet",
+   "label": "British task force"
+  },
+  {
+   "id": "fr-fleet",
+   "side": "france",
+   "kind": "fleet",
+   "label": "French task force"
+  },
+  {
+   "id": "uk-para",
+   "side": "uk",
+   "kind": "army",
+   "label": "3 Para"
+  },
+  {
+   "id": "fr-para",
+   "side": "france",
+   "kind": "army",
+   "label": "2nd RPC"
+  },
+  {
+   "id": "uk-marines",
+   "side": "uk",
+   "kind": "army",
+   "label": "Royal Marine Commandos"
+  }
+ ],
+ "features": [
+  {
+   "id": "port-said",
+   "kind": "port",
+   "label": "Port Said",
+   "at": [
+    32.306,
+    31.2625
+   ],
+   "active": false,
+   "entity": {
+    "name": "Port Said",
+    "wikidata": "Q134509"
+   }
+  },
+  {
+   "id": "port-fuad",
+   "kind": "port",
+   "label": "Port Fuad",
+   "at": [
+    32.319,
+    31.2485
+   ],
+   "active": false,
+   "entity": {
+    "name": "Port Fuad"
+   }
+  },
+  {
+   "id": "gaza",
+   "kind": "city",
+   "label": "Gaza",
+   "at": [
+    34.458,
+    31.513
+   ],
+   "active": false,
+   "entity": {
+    "name": "Gaza City"
+   }
+  },
+  {
+   "id": "khan",
+   "kind": "town",
+   "label": "Khan Yunis",
+   "at": [
+    34.297,
+    31.366
+   ],
+   "active": false,
+   "entity": {
+    "name": "Khan Yunis"
+   }
+  },
+  {
+   "id": "rafah",
+   "kind": "town",
+   "label": "Rafah",
+   "at": [
+    34.236,
+    31.288
+   ],
+   "active": false,
+   "entity": {
+    "name": "Rafah"
+   }
+  },
+  {
+   "id": "arish",
+   "kind": "town",
+   "label": "al-Arish",
+   "at": [
+    33.798,
+    31.124
+   ],
+   "active": false,
+   "entity": {
+    "name": "Arish"
+   }
+  },
+  {
+   "id": "sharm",
+   "kind": "port",
+   "label": "Sharm el-Sheikh",
+   "at": [
+    34.295,
+    27.864
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sharm el-Sheikh"
+   }
+  },
+  {
+   "id": "abu-ageila",
+   "kind": "site",
+   "label": "Abu Ageila",
+   "at": [
+    34.17,
+    30.72
+   ],
+   "entity": {
+    "name": "Abu Ageila"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sevres",
+   "kind": "site",
+   "label": "Sèvres",
+   "at": [
+    2.21,
+    48.82
+   ],
+   "entity": {
+    "name": "Sèvres"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "al-cap",
+   "kind": "site",
+   "label": "al-Cap",
+   "at": [
+    32.31,
+    30.92
+   ],
+   "entity": {
+    "name": "al-Cap"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-s",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Israeli southern drive",
+   "line": [
+    [
+     34.9,
+     29.65
+    ],
+    [
+     34.75,
+     29.6
+    ],
+    [
+     34.6618,
+     29.3251
+    ],
+    [
+     34.5741,
+     29.0501
+    ],
+    [
+     34.4868,
+     28.7751
+    ],
+    [
+     34.4,
+     28.5
+    ],
+    [
+     34.3749,
+     28.25
+    ],
+    [
+     34.35,
+     28.0
+    ],
+    [
+     34.295,
+     27.864
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-c",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Israeli central drive",
+   "line": [
+    [
+     34.4,
+     30.95
+    ],
+    [
+     34.38,
+     30.68
+    ],
+    [
+     34.17,
+     30.72
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-n",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Israeli coastal drive",
+   "line": [
+    [
+     34.3,
+     31.1
+    ],
+    [
+     34.236,
+     31.288
+    ],
+    [
+     34.0,
+     31.2
+    ],
+    [
+     33.798,
+     31.124
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-g",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Israeli attack on Gaza City",
+   "line": [
+    [
+     34.54,
+     31.49
+    ],
+    [
+     34.458,
+     31.513
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-uk",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "British sea route",
+   "line": [
+    [
+     14.395,
+     35.931
+    ],
+    [
+     15.3418,
+     35.7273
+    ],
+    [
+     16.2837,
+     35.5162
+    ],
+    [
+     17.2205,
+     35.2978
+    ],
+    [
+     18.1523,
+     35.0723
+    ],
+    [
+     19.0788,
+     34.8396
+    ],
+    [
+     20.0,
+     34.6
+    ],
+    [
+     21.0197,
+     34.3388
+    ],
+    [
+     22.033,
+     34.0692
+    ],
+    [
+     23.0397,
+     33.7913
+    ],
+    [
+     24.0399,
+     33.5053
+    ],
+    [
+     25.0333,
+     33.2113
+    ],
+    [
+     26.0201,
+     32.9095
+    ],
+    [
+     27.0,
+     32.6
+    ],
+    [
+     27.9683,
+     32.4146
+    ],
+    [
+     28.9326,
+     32.2218
+    ],
+    [
+     29.8927,
+     32.0217
+    ],
+    [
+     30.8485,
+     31.8144
+    ],
+    [
+     31.8,
+     31.6
+    ],
+    [
+     32.306,
+     31.2625
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-fr",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "French sea route",
+   "line": [
+    [
+     5.93,
+     43.126
+    ],
+    [
+     6.0307,
+     42.3552
+    ],
+    [
+     6.129,
+     41.5843
+    ],
+    [
+     6.2249,
+     40.8134
+    ],
+    [
+     6.3187,
+     40.0423
+    ],
+    [
+     6.4103,
+     39.2712
+    ],
+    [
+     6.5,
+     38.5
+    ],
+    [
+     7.3803,
+     38.3598
+    ],
+    [
+     8.2572,
+     38.213
+    ],
+    [
+     9.1305,
+     38.0597
+    ],
+    [
+     10.0,
+     37.9
+    ],
+    [
+     10.7515,
+     37.7524
+    ],
+    [
+     11.5,
+     37.6
+    ],
+    [
+     12.1737,
+     37.2037
+    ],
+    [
+     12.8403,
+     36.8037
+    ],
+    [
+     13.5,
+     36.4
+    ],
+    [
+     14.4462,
+     36.1645
+    ],
+    [
+     15.3867,
+     35.9216
+    ],
+    [
+     16.3214,
+     35.6714
+    ],
+    [
+     17.2501,
+     35.414
+    ],
+    [
+     18.1728,
+     35.1496
+    ],
+    [
+     19.0894,
+     34.8782
+    ],
+    [
+     20.0,
+     34.6
+    ],
+    [
+     21.0197,
+     34.3388
+    ],
+    [
+     22.033,
+     34.0692
+    ],
+    [
+     23.0397,
+     33.7913
+    ],
+    [
+     24.0399,
+     33.5053
+    ],
+    [
+     25.0333,
+     33.2113
+    ],
+    [
+     26.0201,
+     32.9095
+    ],
+    [
+     27.0,
+     32.6
+    ],
+    [
+     27.9683,
+     32.4146
+    ],
+    [
+     28.9326,
+     32.2218
+    ],
+    [
+     29.8927,
+     32.0217
+    ],
+    [
+     30.8485,
+     31.8144
+    ],
+    [
+     31.8,
+     31.6
+    ],
+    [
+     32.306,
+     31.2625
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Israeli advance zone",
+   "area": [
+    [
+     34.7871,
+     29.516
+    ],
+    [
+     34.7104,
+     29.5169
+    ],
+    [
+     34.6555,
+     29.5634
+    ],
+    [
+     34.0747,
+     30.683
+    ],
+    [
+     34.0728,
+     30.7534
+    ],
+    [
+     34.1306,
+     30.8033
+    ],
+    [
+     34.1925,
+     30.8078
+    ],
+    [
+     34.4027,
+     30.7678
+    ],
+    [
+     34.4386,
+     30.7545
+    ],
+    [
+     34.4758,
+     30.7161
+    ],
+    [
+     35.0013,
+     29.6685
+    ],
+    [
+     35.0015,
+     29.6324
+    ],
+    [
+     34.9719,
+     29.5854
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "israel"
+  },
+  {
+   "id": "held",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Zone held around Port Said",
+   "area": [
+    [
+     32.3519,
+     30.9192
+    ],
+    [
+     32.3392,
+     30.8942
+    ],
+    [
+     32.3097,
+     30.884
+    ],
+    [
+     32.2867,
+     30.8901
+    ],
+    [
+     32.2689,
+     30.9127
+    ],
+    [
+     32.2639,
+     31.2621
+    ],
+    [
+     32.2753,
+     31.2871
+    ],
+    [
+     32.3037,
+     31.2984
+    ],
+    [
+     32.3334,
+     31.2898
+    ],
+    [
+     32.356,
+     31.2657
+    ],
+    [
+     32.3606,
+     31.2539
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "uk"
+  }
+ ],
+ "steps": [
+  {
+   "id": "planning",
+   "title": "Planning the canal landing",
+   "time": "July – September 1956",
+   "narrative": "On 26 July 1956 Nasser announced the nationalisation of the Suez Canal. Prime Minister Anthony Eden began planning an invasion that month, but the service chiefs rejected his idea of a paratroop seizure of the canal zone and proposed a Royal Marine landing at Port Said instead. On 11 August General Keightley was named commander of Musketeer, with Admiral Barjot as deputy and Beaufre leading the French forces. Musketeer aimed at Alexandria instead of Port Said; in early September Keightley took up Barjot's idea of making Port Said the target again and presented Revise, which the British and French cabinets approved on 8 September. The aim stayed vague: Eden would not tell Keightley whether he wanted to retake the canal, topple Nasser or both, and Beaufre warned that merely capturing the canal zone was a dangerously ambiguous goal.",
+   "positions": {
+    "uk-fleet": {
+     "at": [
+      14.395,
+      35.931
+     ]
+    },
+    "fr-fleet": {
+     "at": [
+      5.93,
+      43.126
+     ]
+    },
+    "uk-para": {
+     "at": [
+      33.364,
+      35.175
+     ]
+    },
+    "fr-para": {
+     "at": [
+      33.364,
+      35.175
+     ]
+    }
+   },
+   "date": {
+    "year": 1956,
+    "month": 7,
+    "end": {
+     "year": 1956,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     22.0,
+     36.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "planned the landing",
+     "show": true
+    },
+    {
+     "name": "French Fourth Republic",
+     "wikidata": "Q69829",
+     "role": "joint planner",
+     "show": true
+    },
+    {
+     "name": "Republic of Egypt",
+     "wikidata": "Q3087763",
+     "role": "target",
+     "show": true
+    },
+    {
+     "name": "Anthony Eden",
+     "wikidata": "Q128995",
+     "role": "British prime minister"
+    },
+    {
+     "name": "Charles Keightley",
+     "wikidata": "Q4115406",
+     "role": "allied commander"
+    },
+    {
+     "name": "Pierre Barjot",
+     "wikidata": "Q2385685",
+     "role": "deputy commander"
+    },
+    {
+     "name": "André Beaufre",
+     "wikidata": "Q353924",
+     "role": "French force commander"
+    }
+   ],
+   "features": {
+    "port-said": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "sevres",
+   "title": "The secret agreement",
+   "time": "22–24 October 1956",
+   "narrative": "Guy Mollet had decided in late September to attack Egypt with Britain and, if London backed out, with Israel. France and Israel had been planning together since August, and on 5 October the British were told of that alliance. From 22 to 24 October the three governments met at Sèvres, in France, and agreed a secret protocol. Israel would attack Egypt on 29 October. Britain and France would then call on both sides to stop and pull back ten miles from the canal. If either side rejected the demand, which was guaranteed since Israel already knew of it, the Anglo-French forces would attack on 31 October.",
+   "date": {
+    "year": 1956,
+    "month": 10,
+    "day": 22,
+    "end": {
+     "year": 1956,
+     "month": 10,
+     "day": 24
+    }
+   },
+   "camera": {
+    "center": [
+     10.0,
+     40.0
+    ],
+    "zoom": 3.2
+   },
+   "entities": [
+    {
+     "name": "French Fourth Republic",
+     "wikidata": "Q69829",
+     "role": "host of the talks",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "party",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "role": "party",
+     "show": true
+    },
+    {
+     "name": "Guy Mollet",
+     "wikidata": "Q314006",
+     "role": "French premier"
+    },
+    {
+     "name": "David Ben-Gurion",
+     "wikidata": "Q37610",
+     "role": "Israeli prime minister"
+    }
+   ],
+   "features": {
+    "sevres": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "kadesh-opens",
+   "title": "Israel strikes into the Sinai",
+   "time": "29–30 October 1956",
+   "narrative": "Operation Kadesh opened on 29 October, when Israeli Mustangs attacked Egyptian positions across the Sinai at about 3 pm. Egyptian commander Abdel Hakim Amer first took the reports for a raid and ordered no general alert. That night the 9th Infantry Brigade took Ras al-Naqb, a staging ground for the drive on Sharm el-Sheikh, and the 4th Infantry Brigade stormed al-Qusaymah, a jumping-off point for Abu Ageila. By the time Amer saw his mistake the Israelis had gained much ground. The plan was to encircle the four strongpoints at Sharm el-Sheikh, Arish, Abu Ageila and Gaza in one continuous battle.",
+   "positions": {
+    "isr-south": {
+     "at": [
+      34.75,
+      29.6
+     ]
+    },
+    "isr-centre": {
+     "at": [
+      34.38,
+      30.68
+     ]
+    },
+    "isr-north": {
+     "at": [
+      34.3,
+      31.1
+     ]
+    },
+    "egypt-sinai": {
+     "at": [
+      34.17,
+      30.72
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "isr-south",
+     "type": "advance",
+     "path": [
+      [
+       34.9,
+       29.65
+      ],
+      [
+       34.75,
+       29.6
+      ]
+     ]
+    },
+    {
+     "unit": "isr-centre",
+     "type": "attack",
+     "path": [
+      [
+       34.4,
+       30.95
+      ],
+      [
+       34.38,
+       30.68
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1956,
+    "month": 10,
+    "day": 29,
+    "end": {
+     "year": 1956,
+     "month": 10,
+     "day": 30
+    }
+   },
+   "camera": {
+    "center": [
+     34.2,
+     30.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Republic of Egypt",
+     "wikidata": "Q3087763",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Moshe Dayan",
+     "wikidata": "Q188783",
+     "role": "Israeli chief of staff"
+    },
+    {
+     "name": "Abdel Hakim Amer",
+     "wikidata": "Q307226",
+     "role": "Egyptian commander"
+    },
+    {
+     "name": "Sinai Peninsula",
+     "wikidata": "Q36755",
+     "role": "theatre"
+    }
+   ],
+   "features": {
+    "abu-ageila": {
+     "active": true
+    },
+    "front": {
+     "active": true,
+     "area": [
+      [
+       34.7871,
+       29.516
+      ],
+      [
+       34.7104,
+       29.5169
+      ],
+      [
+       34.6555,
+       29.5634
+      ],
+      [
+       34.0683,
+       30.699
+      ],
+      [
+       34.0664,
+       30.7327
+      ],
+      [
+       34.0905,
+       30.7785
+      ],
+      [
+       34.3205,
+       31.0086
+      ],
+      [
+       34.3705,
+       31.0363
+      ],
+      [
+       34.4486,
+       31.0297
+      ],
+      [
+       34.4995,
+       30.9785
+      ],
+      [
+       34.9983,
+       29.6781
+      ],
+      [
+       35.0002,
+       29.6275
+      ],
+      [
+       34.9702,
+       29.584
+      ]
+     ]
+    },
+    "route-s": {
+     "active": true,
+     "line": [
+      [
+       34.9,
+       29.65
+      ],
+      [
+       34.75,
+       29.6
+      ]
+     ]
+    },
+    "route-c": {
+     "active": true,
+     "line": [
+      [
+       34.4,
+       30.95
+      ],
+      [
+       34.38,
+       30.68
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ultimatum",
+   "title": "Ultimatum, and the fight for Abu Ageila",
+   "time": "30 October – 1 November 1956",
+   "narrative": "On the morning of 30 October Britain and France sent their ultimatums to Egypt and Israel. Operation Revise was to open with bombing 13 hours later; British night raids were ineffective, and carrier planes began daytime strikes on 1 November. By that night Egypt had lost 200 aircraft. In the Sinai, 3,000 Egyptians of the 17th and 18th battalions of the 3rd Infantry Division held the ridges east of Abu Ageila, which the Israelis called the Hedgehog. From 30 October to 1 November the Israelis assaulted it repeatedly until lack of ammunition and water forced the defenders out. Late on 31 October Nasser had ordered his forces to fall back on the canal zone.",
+   "positions": {
+    "isr-centre": {
+     "at": [
+      34.17,
+      30.72
+     ]
+    },
+    "egypt-sinai": {
+     "at": [
+      33.4,
+      30.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "isr-centre",
+     "type": "attack",
+     "path": [
+      [
+       34.38,
+       30.68
+      ],
+      [
+       34.28,
+       30.7
+      ],
+      [
+       34.17,
+       30.72
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "egypt-sinai",
+     "type": "retreat",
+     "path": [
+      [
+       34.17,
+       30.72
+      ],
+      [
+       33.4,
+       30.8
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1956,
+    "month": 10,
+    "day": 30,
+    "end": {
+     "year": 1956,
+     "month": 11,
+     "day": 1
+    }
+   },
+   "camera": {
+    "center": [
+     33.8,
+     30.6
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "issued the ultimatum",
+     "show": true
+    },
+    {
+     "name": "French Fourth Republic",
+     "wikidata": "Q69829",
+     "role": "issued the ultimatum",
+     "show": true
+    },
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Republic of Egypt",
+     "wikidata": "Q3087763",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Gamal Abdel Nasser",
+     "wikidata": "Q39524",
+     "role": "Egyptian president"
+    }
+   ],
+   "features": {
+    "route-c": {
+     "line": [
+      [
+       34.4,
+       30.95
+      ],
+      [
+       34.38,
+       30.68
+      ],
+      [
+       34.17,
+       30.72
+      ]
+     ]
+    },
+    "front": {
+     "area": [
+      [
+       34.7871,
+       29.516
+      ],
+      [
+       34.7104,
+       29.5169
+      ],
+      [
+       34.6555,
+       29.5634
+      ],
+      [
+       34.0686,
+       30.6978
+      ],
+      [
+       34.1313,
+       31.2969
+      ],
+      [
+       34.1562,
+       31.3466
+      ],
+      [
+       34.21,
+       31.3752
+      ],
+      [
+       34.2733,
+       31.3721
+      ],
+      [
+       34.323,
+       31.3386
+      ],
+      [
+       34.4969,
+       30.9844
+      ],
+      [
+       34.9983,
+       29.6781
+      ],
+      [
+       35.0002,
+       29.6275
+      ],
+      [
+       34.9702,
+       29.584
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "rafah-arish",
+   "title": "Rafah and al-Arish",
+   "time": "1–2 November 1956",
+   "narrative": "Rafah was strategically important to Israel. French warships under the cruiser Georges Leygues gave fire support, and on the morning of 1 November Israeli tanks encircled Rafah. General al-Abd, hearing of the order to withdraw, led his men out through a gap in the Israeli lines that morning, and the Israelis took the town three hours later. Later, on 12 November, during a screening operation, Israeli troops killed 111 people in Rafah, 103 of them refugees; the circumstances are disputed. Meanwhile the 27th Armored Brigade went west and at first met little resistance, since Nasser had told his forces to fall back on the canal. Bar-Lev's men took al-Arish on 2 November.",
+   "positions": {
+    "isr-north": {
+     "at": [
+      33.798,
+      31.124
+     ]
+    },
+    "egypt-sinai": {
+     "at": [
+      32.325,
+      30.864
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "isr-north",
+     "type": "attack",
+     "path": [
+      [
+       34.3,
+       31.1
+      ],
+      [
+       34.236,
+       31.288
+      ],
+      [
+       34.0,
+       31.2
+      ],
+      [
+       33.798,
+       31.124
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "egypt-sinai",
+     "type": "retreat",
+     "path": [
+      [
+       33.4,
+       30.8
+      ],
+      [
+       32.325,
+       30.864
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1956,
+    "month": 11,
+    "day": 1,
+    "end": {
+     "year": 1956,
+     "month": 11,
+     "day": 2
+    }
+   },
+   "camera": {
+    "center": [
+     33.9,
+     31.1
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Republic of Egypt",
+     "wikidata": "Q3087763",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "French Fourth Republic",
+     "wikidata": "Q69829",
+     "role": "naval fire support",
+     "show": true
+    }
+   ],
+   "features": {
+    "rafah": {
+     "active": true,
+     "state": "captured",
+     "by": "israel"
+    },
+    "arish": {
+     "active": true,
+     "state": "captured",
+     "by": "israel"
+    },
+    "route-n": {
+     "active": true,
+     "line": [
+      [
+       34.3,
+       31.1
+      ],
+      [
+       34.236,
+       31.288
+      ],
+      [
+       34.0,
+       31.2
+      ],
+      [
+       33.798,
+       31.124
+      ]
+     ]
+    },
+    "front": {
+     "area": [
+      [
+       34.7871,
+       29.516
+      ],
+      [
+       34.7241,
+       29.5129
+      ],
+      [
+       34.6861,
+       29.5293
+      ],
+      [
+       34.6588,
+       29.5576
+      ],
+      [
+       33.6974,
+       31.0981
+      ],
+      [
+       33.6985,
+       31.153
+      ],
+      [
+       33.7368,
+       31.1971
+      ],
+      [
+       34.2145,
+       31.376
+      ],
+      [
+       34.278,
+       31.3705
+      ],
+      [
+       34.3353,
+       31.3179
+      ],
+      [
+       34.9978,
+       29.6794
+      ],
+      [
+       35.0004,
+       29.6283
+      ],
+      [
+       34.9705,
+       29.5842
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "gaza",
+   "title": "The Gaza Strip falls",
+   "time": "1–3 November 1956",
+   "narrative": "The IDF attacked the Egyptian defences outside Gaza City late on 1 November. Infantry and armour assaulted the al-Muntar fortress, killing or capturing 3,500 Egyptian National Guard troops. By noon on 2 November there was no Egyptian opposition in the Gaza City area, and by noon on 3 November the Israelis held nearly the whole Strip except a few isolated strongpoints, which were soon taken. The UN estimated that 447 to 550 Palestinian civilians were killed by Israeli troops in the first weeks of the occupation; the manner of their deaths is disputed. A number of Palestinians were killed after Khan Yunis was taken on 3 November: Israel maintains they died in street fighting, while Palestinians said they were unarmed civilians executed by Israeli troops. The UNRWA director later reported lists of 275 people allegedly killed there on 3 November.",
+   "positions": {
+    "isr-north": {
+     "state": "hidden"
+    },
+    "egypt-sinai": {
+     "state": "hidden"
+    },
+    "isr-south": {
+     "state": "hidden"
+    },
+    "isr-gaza": {
+     "at": [
+      34.458,
+      31.513
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "isr-gaza",
+     "type": "attack",
+     "path": [
+      [
+       34.54,
+       31.49
+      ],
+      [
+       34.458,
+       31.513
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1956,
+    "month": 11,
+    "day": 1,
+    "end": {
+     "year": 1956,
+     "month": 11,
+     "day": 3
+    }
+   },
+   "camera": {
+    "center": [
+     34.35,
+     31.35
+    ],
+    "zoom": 8.2
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Republic of Egypt",
+     "wikidata": "Q3087763",
+     "role": "held the Strip",
+     "show": true
+    }
+   ],
+   "features": {
+    "gaza": {
+     "active": true,
+     "state": "captured",
+     "by": "israel"
+    },
+    "khan": {
+     "active": true,
+     "state": "captured",
+     "by": "israel"
+    },
+    "route-g": {
+     "active": true,
+     "line": [
+      [
+       34.54,
+       31.49
+      ],
+      [
+       34.458,
+       31.513
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sharm",
+   "title": "Sharm el-Sheikh",
+   "time": "3–5 November 1956",
+   "narrative": "Sharm el-Sheikh, the last Israeli objective, was one of the most strongly fortified Egyptian positions in the Sinai. The main difficulty for Colonel Abraham Yoffe's 9th Infantry Brigade was logistical: no good roads joined Ras al-Naqb to the port. After skirmishes on the outskirts, Yoffe attacked around midnight on 4 November and pulled back after four hours of heavy fighting. On the morning of 5 November the Israelis opened with an artillery barrage and napalm strikes on the defenders, and at 9:30 am the Egyptian commander, Raouf Mahfouz Zaki, surrendered Sharm el-Sheikh. The Israelis had 10 killed and 32 wounded; the Egyptians lost about 100, with 31 wounded, and another 864 were taken prisoner.",
+   "positions": {
+    "isr-south": {
+     "at": [
+      34.295,
+      27.864
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "isr-south",
+     "type": "advance",
+     "path": [
+      [
+       34.75,
+       29.6
+      ],
+      [
+       34.4,
+       28.5
+      ],
+      [
+       34.35,
+       28.0
+      ],
+      [
+       34.295,
+       27.864
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1956,
+    "month": 11,
+    "day": 3,
+    "end": {
+     "year": 1956,
+     "month": 11,
+     "day": 5
+    }
+   },
+   "camera": {
+    "center": [
+     34.5,
+     28.8
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Republic of Egypt",
+     "wikidata": "Q3087763",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "sharm": {
+     "active": true,
+     "state": "captured",
+     "by": "israel"
+    },
+    "route-s": {
+     "line": [
+      [
+       34.9,
+       29.65
+      ],
+      [
+       34.75,
+       29.6
+      ],
+      [
+       34.6618,
+       29.3251
+      ],
+      [
+       34.5741,
+       29.0501
+      ],
+      [
+       34.4868,
+       28.7751
+      ],
+      [
+       34.4,
+       28.5
+      ],
+      [
+       34.3749,
+       28.25
+      ],
+      [
+       34.35,
+       28.0
+      ],
+      [
+       34.295,
+       27.864
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "paras",
+   "title": "Paratroopers drop on Port Said",
+   "time": "5 November 1956",
+   "narrative": "By 3 November Beaufre had persuaded Keightley and Stockwell to seize the canal zone with airborne landings instead of waiting the planned ten days for the interdiction campaign, and won approval for Operation Telescope. In the early morning of 5 November an advance element of the 3rd Battalion of the Parachute Regiment, under Brigadier Butler, dropped on El Gamil airfield. At the same time Lieutenant Colonel Chateau-Jobert landed with a force of the 2nd RPC at Raswa. The French took the western bridge and the waterworks, then attacked Port Fuad, and the attack became a rout. General Moguy, the Egyptian commander at Port Said, proposed a truce only to buy time for his men to dig in. Since the paratroopers alone could not take the city, Beaufre and Admiral Power urged that the seaborne forces land the next day.",
+   "positions": {
+    "uk-para": {
+     "at": [
+      32.23,
+      31.27
+     ]
+    },
+    "fr-para": {
+     "at": [
+      32.2996,
+      31.232
+     ]
+    },
+    "uk-fleet": {
+     "at": [
+      28.0,
+      32.7
+     ]
+    },
+    "fr-fleet": {
+     "at": [
+      28.5,
+      32.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "uk-para",
+     "type": "advance",
+     "path": [
+      [
+       33.364,
+       35.175
+      ],
+      [
+       32.9,
+       33.3
+      ],
+      [
+       32.23,
+       31.27
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fr-para",
+     "type": "advance",
+     "path": [
+      [
+       33.364,
+       35.175
+      ],
+      [
+       32.9,
+       33.3
+      ],
+      [
+       32.2996,
+       31.232
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "uk-fleet",
+     "type": "sail",
+     "path": [
+      [
+       14.395,
+       35.931
+      ],
+      [
+       20.0,
+       34.6
+      ],
+      [
+       27.0,
+       32.6
+      ],
+      [
+       28.0,
+       32.7
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fr-fleet",
+     "type": "sail",
+     "path": [
+      [
+       5.93,
+       43.126
+      ],
+      [
+       6.5,
+       38.5
+      ],
+      [
+       10.0,
+       37.9
+      ],
+      [
+       11.5,
+       37.6
+      ],
+      [
+       13.5,
+       36.4
+      ],
+      [
+       20.0,
+       34.6
+      ],
+      [
+       28.5,
+       32.8
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1956,
+    "month": 11,
+    "day": 5
+   },
+   "camera": {
+    "center": [
+     32.3,
+     31.4
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "paratroop assault",
+     "show": true
+    },
+    {
+     "name": "French Fourth Republic",
+     "wikidata": "Q69829",
+     "role": "paratroop assault",
+     "show": true
+    },
+    {
+     "name": "Republic of Egypt",
+     "wikidata": "Q3087763",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "port-fuad": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "marines",
+   "title": "Marines land; the ceasefire",
+   "time": "6 November 1956",
+   "narrative": "At first light on 6 November Royal Marines of 40 and 42 Commando stormed the beaches under covering fire from the battle group offshore. Port Said was damaged and seen to be ablaze. Nasser had called it a people's war; most Egyptian soldiers fought in civilian clothes, and snipers slowed 3 Para's attempts to link up with the Marines. In the afternoon 522 French paratroopers dropped near Port Fuad, and 45 Commando went in by helicopter, the first such lift by British forces into a combat zone. Eden announced a ceasefire on 6 November without warning France or Israel. British forces were at al-Cap, a small village four miles north of al-Qantarah, when it took effect at 2 am the next day.",
+   "positions": {
+    "uk-fleet": {
+     "at": [
+      32.0,
+      31.5
+     ]
+    },
+    "fr-fleet": {
+     "at": [
+      32.0,
+      31.6
+     ]
+    },
+    "uk-marines": {
+     "at": [
+      32.306,
+      31.2625
+     ]
+    },
+    "uk-para": {
+     "at": [
+      32.285,
+      31.266
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "uk-fleet",
+     "type": "sail",
+     "path": [
+      [
+       28.0,
+       32.7
+      ],
+      [
+       30.5,
+       32.0
+      ],
+      [
+       32.0,
+       31.5
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fr-fleet",
+     "type": "sail",
+     "path": [
+      [
+       28.5,
+       32.8
+      ],
+      [
+       30.5,
+       32.1
+      ],
+      [
+       32.0,
+       31.6
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "uk-marines",
+     "type": "landing",
+     "path": [
+      [
+       32.1,
+       31.4
+      ],
+      [
+       32.306,
+       31.2625
+      ]
+     ]
+    },
+    {
+     "unit": "uk-para",
+     "type": "advance",
+     "path": [
+      [
+       32.23,
+       31.27
+      ],
+      [
+       32.285,
+       31.266
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1956,
+    "month": 11,
+    "day": 6,
+    "end": {
+     "year": 1956,
+     "month": 11,
+     "day": 7
+    }
+   },
+   "camera": {
+    "center": [
+     32.3,
+     31.2
+    ],
+    "zoom": 8.8
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "landing",
+     "show": true
+    },
+    {
+     "name": "French Fourth Republic",
+     "wikidata": "Q69829",
+     "role": "landing",
+     "show": true
+    },
+    {
+     "name": "Republic of Egypt",
+     "wikidata": "Q3087763",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Port Said",
+     "wikidata": "Q134509",
+     "role": "landing site"
+    },
+    {
+     "name": "Suez Canal",
+     "wikidata": "Q899",
+     "role": "objective"
+    }
+   ],
+   "features": {
+    "port-said": {
+     "state": "captured",
+     "by": "uk"
+    },
+    "port-fuad": {
+     "state": "captured",
+     "by": "france"
+    },
+    "route-uk": {
+     "active": true,
+     "line": [
+      [
+       14.395,
+       35.931
+      ],
+      [
+       14.8014,
+       35.8446
+      ],
+      [
+       15.2068,
+       35.7568
+      ],
+      [
+       15.6114,
+       35.6677
+      ],
+      [
+       16.0151,
+       35.5773
+      ],
+      [
+       16.4178,
+       35.4854
+      ],
+      [
+       16.8196,
+       35.3923
+      ],
+      [
+       17.2205,
+       35.2978
+      ],
+      [
+       17.6205,
+       35.202
+      ],
+      [
+       18.0195,
+       35.1049
+      ],
+      [
+       18.4175,
+       35.0065
+      ],
+      [
+       18.8146,
+       34.9068
+      ],
+      [
+       19.2107,
+       34.8058
+      ],
+      [
+       19.6058,
+       34.7035
+      ],
+      [
+       20.0,
+       34.6
+      ],
+      [
+       20.3973,
+       34.4994
+      ],
+      [
+       20.7937,
+       34.3976
+      ],
+      [
+       21.189,
+       34.2944
+      ],
+      [
+       21.5834,
+       34.19
+      ],
+      [
+       21.9769,
+       34.0844
+      ],
+      [
+       22.3693,
+       33.9775
+      ],
+      [
+       22.7607,
+       33.8693
+      ],
+      [
+       23.1512,
+       33.7599
+      ],
+      [
+       23.5406,
+       33.6493
+      ],
+      [
+       23.9291,
+       33.5375
+      ],
+      [
+       24.3165,
+       33.4244
+      ],
+      [
+       24.7029,
+       33.3102
+      ],
+      [
+       25.0883,
+       33.1948
+      ],
+      [
+       25.4727,
+       33.0782
+      ],
+      [
+       25.8561,
+       32.9604
+      ],
+      [
+       26.2384,
+       32.8414
+      ],
+      [
+       26.6197,
+       32.7213
+      ],
+      [
+       27.0,
+       32.6
+      ],
+      [
+       27.4039,
+       32.5236
+      ],
+      [
+       27.8072,
+       32.446
+      ],
+      [
+       28.2098,
+       32.3671
+      ],
+      [
+       28.6116,
+       32.2869
+      ],
+      [
+       29.0127,
+       32.2054
+      ],
+      [
+       29.4131,
+       32.1226
+      ],
+      [
+       29.8128,
+       32.0386
+      ],
+      [
+       30.2118,
+       31.9534
+      ],
+      [
+       30.61,
+       31.8669
+      ],
+      [
+       31.0074,
+       31.7792
+      ],
+      [
+       31.4041,
+       31.6902
+      ],
+      [
+       31.8,
+       31.6
+      ],
+      [
+       32.0535,
+       31.4315
+      ],
+      [
+       32.306,
+       31.2625
+      ]
+     ]
+    },
+    "route-fr": {
+     "active": true,
+     "line": [
+      [
+       5.93,
+       43.126
+      ],
+      [
+       5.9768,
+       42.7703
+      ],
+      [
+       6.0231,
+       42.4145
+      ],
+      [
+       6.0688,
+       42.0587
+      ],
+      [
+       6.114,
+       41.7029
+      ],
+      [
+       6.1588,
+       41.3471
+      ],
+      [
+       6.203,
+       40.9913
+      ],
+      [
+       6.2468,
+       40.6354
+      ],
+      [
+       6.2901,
+       40.2796
+      ],
+      [
+       6.3329,
+       39.9237
+      ],
+      [
+       6.3753,
+       39.5678
+      ],
+      [
+       6.4173,
+       39.2119
+      ],
+      [
+       6.4589,
+       38.8559
+      ],
+      [
+       6.5,
+       38.5
+      ],
+      [
+       6.9406,
+       38.4307
+      ],
+      [
+       7.3803,
+       38.3598
+      ],
+      [
+       7.8192,
+       38.2872
+      ],
+      [
+       8.2572,
+       38.213
+      ],
+      [
+       8.6943,
+       38.1372
+      ],
+      [
+       9.1305,
+       38.0597
+      ],
+      [
+       9.5657,
+       37.9807
+      ],
+      [
+       10.0,
+       37.9
+      ],
+      [
+       10.3761,
+       37.8268
+      ],
+      [
+       10.7515,
+       37.7524
+      ],
+      [
+       11.1261,
+       37.6768
+      ],
+      [
+       11.5,
+       37.6
+      ],
+      [
+       11.8377,
+       37.4023
+      ],
+      [
+       12.1737,
+       37.2037
+      ],
+      [
+       12.5079,
+       37.0042
+      ],
+      [
+       12.8403,
+       36.8037
+      ],
+      [
+       13.171,
+       36.6023
+      ],
+      [
+       13.5,
+       36.4
+      ],
+      [
+       13.9147,
+       36.2979
+      ],
+      [
+       14.3283,
+       36.1943
+      ],
+      [
+       14.7408,
+       36.0894
+      ],
+      [
+       15.1521,
+       35.983
+      ],
+      [
+       15.5624,
+       35.8752
+      ],
+      [
+       15.9716,
+       35.7661
+      ],
+      [
+       16.3796,
+       35.6555
+      ],
+      [
+       16.7865,
+       35.5436
+      ],
+      [
+       17.1922,
+       35.4303
+      ],
+      [
+       17.5968,
+       35.3157
+      ],
+      [
+       18.0002,
+       35.1997
+      ],
+      [
+       18.4025,
+       35.0824
+      ],
+      [
+       18.8036,
+       34.9638
+      ],
+      [
+       19.2036,
+       34.8438
+      ],
+      [
+       19.6024,
+       34.7226
+      ],
+      [
+       20.0,
+       34.6
+      ],
+      [
+       20.3973,
+       34.4994
+      ],
+      [
+       20.7937,
+       34.3976
+      ],
+      [
+       21.189,
+       34.2944
+      ],
+      [
+       21.5834,
+       34.19
+      ],
+      [
+       21.9769,
+       34.0844
+      ],
+      [
+       22.3693,
+       33.9775
+      ],
+      [
+       22.7607,
+       33.8693
+      ],
+      [
+       23.1512,
+       33.7599
+      ],
+      [
+       23.5406,
+       33.6493
+      ],
+      [
+       23.9291,
+       33.5375
+      ],
+      [
+       24.3165,
+       33.4244
+      ],
+      [
+       24.7029,
+       33.3102
+      ],
+      [
+       25.0883,
+       33.1948
+      ],
+      [
+       25.4727,
+       33.0782
+      ],
+      [
+       25.8561,
+       32.9604
+      ],
+      [
+       26.2384,
+       32.8414
+      ],
+      [
+       26.6197,
+       32.7213
+      ],
+      [
+       27.0,
+       32.6
+      ],
+      [
+       27.4039,
+       32.5236
+      ],
+      [
+       27.8072,
+       32.446
+      ],
+      [
+       28.2098,
+       32.3671
+      ],
+      [
+       28.6116,
+       32.2869
+      ],
+      [
+       29.0127,
+       32.2054
+      ],
+      [
+       29.4131,
+       32.1226
+      ],
+      [
+       29.8128,
+       32.0386
+      ],
+      [
+       30.2118,
+       31.9534
+      ],
+      [
+       30.61,
+       31.8669
+      ],
+      [
+       31.0074,
+       31.7792
+      ],
+      [
+       31.4041,
+       31.6902
+      ],
+      [
+       31.8,
+       31.6
+      ],
+      [
+       32.0535,
+       31.4315
+      ],
+      [
+       32.306,
+       31.2625
+      ]
+     ]
+    },
+    "al-cap": {
+     "active": true
+    },
+    "held": {
+     "active": true,
+     "area": [
+      [
+       32.3519,
+       30.9192
+      ],
+      [
+       32.3393,
+       30.8943
+      ],
+      [
+       32.3101,
+       30.884
+      ],
+      [
+       32.2808,
+       30.8942
+      ],
+      [
+       32.2681,
+       30.919
+      ],
+      [
+       32.2582,
+       31.2383
+      ],
+      [
+       32.2703,
+       31.2816
+      ],
+      [
+       32.2882,
+       31.2951
+      ],
+      [
+       32.3037,
+       31.2984
+      ],
+      [
+       32.3334,
+       31.2898
+      ],
+      [
+       32.356,
+       31.2657
+      ],
+      [
+       32.3606,
+       31.2539
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "allied-withdrawal",
+   "title": "The Anglo-French withdrawal",
+   "time": "November – 22 December 1956",
+   "narrative": "Port Said had been overrun, and the military assessment was that the canal could have been taken within 24 hours. Under pressure from the United States, the Soviet Union and the UN, the Anglo-French task force had to finish withdrawing by 22 December 1956, when Danish and Colombian units of the new UN Emergency Force replaced it. The UNEF was drawn from states outside NATO and the Warsaw Pact; Canada, which had spearheaded the idea of a neutral force, sent troops in later years, and its external-affairs minister Lester Pearson received the Nobel Peace Prize for his efforts. The crisis strengthened Nasser's standing and humiliated Britain and France internationally.",
+   "positions": {
+    "uk-para": {
+     "at": [
+      32.306,
+      31.2625
+     ]
+    },
+    "fr-para": {
+     "at": [
+      32.319,
+      31.2485
+     ]
+    },
+    "uk-fleet": {
+     "at": [
+      31.0,
+      31.9
+     ]
+    },
+    "fr-fleet": {
+     "at": [
+      31.0,
+      31.95
+     ]
+    },
+    "uk-marines": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-para",
+     "type": "march",
+     "path": [
+      [
+       32.2996,
+       31.232
+      ],
+      [
+       32.319,
+       31.2485
+      ]
+     ]
+    },
+    {
+     "unit": "uk-fleet",
+     "type": "sail",
+     "path": [
+      [
+       32.0,
+       31.5
+      ],
+      [
+       31.0,
+       31.9
+      ]
+     ]
+    },
+    {
+     "unit": "fr-fleet",
+     "type": "sail",
+     "path": [
+      [
+       32.0,
+       31.6
+      ],
+      [
+       31.0,
+       31.95
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1956,
+    "month": 11,
+    "day": 7,
+    "end": {
+     "year": 1956,
+     "month": 12,
+     "day": 22
+    }
+   },
+   "camera": {
+    "center": [
+     32.3,
+     31.2
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "withdrew",
+     "show": true
+    },
+    {
+     "name": "French Fourth Republic",
+     "wikidata": "Q69829",
+     "role": "withdrew",
+     "show": true
+    },
+    {
+     "name": "Lester Pearson",
+     "wikidata": "Q128604",
+     "role": "Canadian external-affairs minister"
+    }
+   ],
+   "features": {
+    "held": {
+     "active": false
+    },
+    "al-cap": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "israeli-withdrawal",
+   "title": "Israel leaves the Sinai",
+   "time": "March – April 1957",
+   "narrative": "Israel refused to host a UN force on territory it controlled and withdrew from the Sinai and Gaza in March 1957, after a four-month occupation. Before going it destroyed roads, railways, telephone lines and every house in the villages of Abu Ageila and El Quseima, and took Egyptian National Railways equipment for Israel Railways. The Straits of Tiran had been reopened to Israeli shipping, and UN peacekeepers were secured in Sinai. The canal was reopened to shipping by 24 April 1957. The lack of a peace settlement after the war, and rising tensions between Egypt and Israel, laid the groundwork for the Six-Day War of 1967.",
+   "positions": {
+    "isr-centre": {
+     "state": "hidden"
+    },
+    "uk-fleet": {
+     "state": "hidden"
+    },
+    "fr-fleet": {
+     "state": "hidden"
+    },
+    "uk-para": {
+     "state": "hidden"
+    },
+    "fr-para": {
+     "state": "hidden"
+    },
+    "isr-gaza": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1957,
+    "month": 3,
+    "end": {
+     "year": 1957,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     33.8,
+     30.3
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Israel",
+     "wikidata": "Q801",
+     "role": "withdrew",
+     "show": true
+    },
+    {
+     "name": "Republic of Egypt",
+     "wikidata": "Q3087763",
+     "role": "regained the territory",
+     "show": true
+    },
+    {
+     "name": "Suez Canal",
+     "wikidata": "Q899",
+     "role": "reopened"
+    }
+   ],
+   "features": {
+    "front": {
+     "active": false
+    },
+    "gaza": {
+     "state": "recovered"
+    },
+    "sharm": {
+     "state": "recovered"
+    }
+   }
+  }
+ ]
+}

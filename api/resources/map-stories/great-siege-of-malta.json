@@ -1,0 +1,1768 @@
+{
+ "schema": 3,
+ "slug": "great-siege-of-malta",
+ "kind": "siege",
+ "entity": {
+  "name": "Great Siege of Malta",
+  "wikidata": "Q58732"
+ },
+ "title": "Great Siege of Malta",
+ "date_label": "18 May - 8 September 1565",
+ "year": 1565,
+ "intro": "In 1565 an Ottoman armada under the joint command of the land commander Mustafa Pasha and the admiral\n        Piyale Pasha, with the corsair Dragut joining from Tripoli, landed on Malta to destroy the Order of St John.\n        Grand Master Jean de Valette held the fortified towns of Birgu and Senglea and Fort St Elmo with a garrison of\n        roughly 6,100 people if militia, servants and galley slaves are counted. The Ottomans first took St Elmo, on\n        23 June, at great cost, then broke their strength on the other forts. A Spanish-led relief from Sicily,\n        landing in September, turned a failing siege into a retreat. The size of the besieging army is disputed,\n        with contemporary estimates from 15,000-16,000 to about 48,000.",
+ "outcome": "The Ottomans withdrew in mid-September 1565; Malta and the Order survived, and Valletta was later built on Mount Sciberras.",
+ "uncertainty": "Contemporary figures for the Ottoman army differ: de Valette, four days into the siege, expected 15,000 to 16,000 soldiers to land, and after the siege wrote of 40,000 fighting men; Anastagi gives 22,000, Bosio about 30,000 and the knight Hipolito Sans about 48,000, a figure that may not be independent of Balbi's; a figure of 35,000 to 40,000 is also given. Ottoman dead are put at 35,000 (Balbi), 30,000 casualties including sailors (Bosio) and about 25,000 (several other sources). The defenders are given as 2,500, or 6,100 with militia, servants and galley slaves, and elsewhere as about 500 Knights with some 6,000 foot soldiers. Unit sizes shown are schematic. Battery positions, the Marsa camp, the outline of Mount Sciberras, the floating bridge and engines, the Mdina field and ridge, the embarkation beach and all marching and sailing routes are reconstructed. The September dates do not agree: the landing at St Paul's Bay is dated 7 September (and also 7 July), the siege is said to end on 8 September, Mustafa readies his men on the night of 10 September, and both the relief's stand on the San Pawl tat-Targa ridge at Naxxar and Mustafa's order to withdraw are dated 13 September; the day of the fight before Mdina is not given. Accounts of the 19-21 August assault (Bradford, Balbi, Bosio) differ, and Dragut's death is told in two versions. The siege tower is set against Fort St Michael in one account and has sharpshooters firing over the walls of Fort St Angelo in another.",
+ "sources": [
+  {
+   "title": "Great Siege of Malta - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Great_Siege_of_Malta",
+   "kind": "web"
+  },
+  {
+   "title": "Dragut - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Dragut",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "ot",
+   "name": "Ottoman besiegers",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Ottoman Empire",
+    "wikidata": "Q12560"
+   },
+   "commanders": [
+    {
+     "name": "Piyale Pasha",
+     "wikidata": "Q949051",
+     "role": "admiral"
+    },
+    {
+     "name": "Mustafa Pasha",
+     "role": "land commander"
+    },
+    {
+     "name": "Dragut",
+     "wikidata": "Q367350",
+     "role": "corsair commander, killed during the siege"
+    }
+   ],
+   "strength": "contemporary estimates range from 15,000-16,000 to about 48,000",
+   "losses": "estimates range from about 25,000 to 35,000 dead"
+  },
+  {
+   "id": "kn",
+   "name": "Knights and Maltese",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Knights Hospitaller",
+    "wikidata": "Q187549"
+   },
+   "commanders": [
+    {
+     "name": "Jean de Valette",
+     "wikidata": "Q264097",
+     "role": "Grand Master"
+    },
+    {
+     "name": "García de Toledo",
+     "wikidata": "Q2428789",
+     "role": "Viceroy of Sicily, relief fleet"
+    },
+    {
+     "name": "Álvaro de Sande",
+     "wikidata": "Q3613440",
+     "role": "relief commander"
+    },
+    {
+     "name": "Ascanio della Corgna",
+     "wikidata": "Q3624796",
+     "role": "relief commander"
+    }
+   ],
+   "strength": "about 6,100 including militia, servants and galley slaves",
+   "losses": "at least 2,500"
+  }
+ ],
+ "units": [
+  {
+   "id": "ot-fleet",
+   "side": "ot",
+   "kind": "fleet",
+   "label": "Ottoman fleet"
+  },
+  {
+   "id": "ot-army",
+   "side": "ot",
+   "kind": "army",
+   "label": "Main army, Marsa camp"
+  },
+  {
+   "id": "ot-mustafa",
+   "side": "ot",
+   "kind": "commander",
+   "label": "Mustafa Pasha"
+  },
+  {
+   "id": "ot-batt-sciberras",
+   "side": "ot",
+   "kind": "artillery",
+   "label": "Batteries, Mt Sciberras"
+  },
+  {
+   "id": "ot-batt-margherita",
+   "side": "ot",
+   "kind": "artillery",
+   "label": "Batteries, Santa Margherita"
+  },
+  {
+   "id": "ot-batt-senglea",
+   "side": "ot",
+   "kind": "artillery",
+   "label": "Batteries on the south heights"
+  },
+  {
+   "id": "ot-janissaries",
+   "side": "ot",
+   "kind": "infantry",
+   "label": "Janissaries"
+  },
+  {
+   "id": "ot-corsairs",
+   "side": "ot",
+   "kind": "light_infantry",
+   "label": "Corsairs"
+  },
+  {
+   "id": "ot-dragut",
+   "side": "ot",
+   "kind": "commander",
+   "label": "Dragut"
+  },
+  {
+   "id": "ot-boats",
+   "side": "ot",
+   "kind": "transport",
+   "label": "Small boats, c. 1,000 men"
+  },
+  {
+   "id": "ot-engines",
+   "side": "ot",
+   "kind": "siege_engine",
+   "label": "Manta and siege tower"
+  },
+  {
+   "id": "ot-field",
+   "side": "ot",
+   "kind": "infantry",
+   "label": "Field force, c. 10,000",
+   "strength": "10,000 men readied"
+  },
+  {
+   "id": "kn-elmo",
+   "side": "kn",
+   "kind": "infantry",
+   "label": "Fort St Elmo garrison",
+   "strength": "over 1,500 killed"
+  },
+  {
+   "id": "kn-birgu",
+   "side": "kn",
+   "kind": "infantry",
+   "label": "Birgu garrison"
+  },
+  {
+   "id": "kn-senglea",
+   "side": "kn",
+   "kind": "infantry",
+   "label": "Senglea garrison"
+  },
+  {
+   "id": "kn-michael",
+   "side": "kn",
+   "kind": "infantry",
+   "label": "Fort St Michael"
+  },
+  {
+   "id": "kn-valette",
+   "side": "kn",
+   "kind": "commander",
+   "label": "de Valette"
+  },
+  {
+   "id": "kn-ferry",
+   "side": "kn",
+   "kind": "transport",
+   "label": "Night ferry to St Elmo"
+  },
+  {
+   "id": "kn-guiral",
+   "side": "kn",
+   "kind": "artillery",
+   "label": "Guiral's sea battery",
+   "strength": "5 cannon"
+  },
+  {
+   "id": "relief-small",
+   "side": "kn",
+   "kind": "infantry",
+   "label": "Robles' relief, c. 600",
+   "strength": "c. 600"
+  },
+  {
+   "id": "relief-great",
+   "side": "kn",
+   "kind": "infantry",
+   "label": "Great relief, 8,000",
+   "strength": "8,000"
+  },
+  {
+   "id": "kn-mdina",
+   "side": "kn",
+   "kind": "infantry",
+   "label": "Mdina garrison"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "sciberras",
+   "kind": "hill",
+   "label": "Mount Sciberras",
+   "area": [
+    [
+     14.520298,
+     35.902364
+    ],
+    [
+     14.51956,
+     35.902684
+    ],
+    [
+     14.518252,
+     35.902631
+    ],
+    [
+     14.516464,
+     35.902208
+    ],
+    [
+     14.514317,
+     35.901444
+    ],
+    [
+     14.511959,
+     35.900391
+    ],
+    [
+     14.509548,
+     35.899121
+    ],
+    [
+     14.507251,
+     35.897721
+    ],
+    [
+     14.505223,
+     35.896286
+    ],
+    [
+     14.503603,
+     35.894913
+    ],
+    [
+     14.502501,
+     35.893696
+    ],
+    [
+     14.501991,
+     35.892719
+    ],
+    [
+     14.50211,
+     35.892048
+    ],
+    [
+     14.502848,
+     35.891728
+    ],
+    [
+     14.504156,
+     35.891781
+    ],
+    [
+     14.505944,
+     35.892204
+    ],
+    [
+     14.508091,
+     35.892968
+    ],
+    [
+     14.510449,
+     35.894021
+    ],
+    [
+     14.51286,
+     35.895291
+    ],
+    [
+     14.515157,
+     35.896691
+    ],
+    [
+     14.517185,
+     35.898126
+    ],
+    [
+     14.518805,
+     35.899499
+    ],
+    [
+     14.519907,
+     35.900716
+    ],
+    [
+     14.520417,
+     35.901693
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "marsa",
+   "kind": "field",
+   "label": "Marsa",
+   "area": [
+    [
+     14.502878,
+     35.883266
+    ],
+    [
+     14.502613,
+     35.884081
+    ],
+    [
+     14.501837,
+     35.88484
+    ],
+    [
+     14.500602,
+     35.885492
+    ],
+    [
+     14.498993,
+     35.885992
+    ],
+    [
+     14.497119,
+     35.886306
+    ],
+    [
+     14.495108,
+     35.886414
+    ],
+    [
+     14.493097,
+     35.886306
+    ],
+    [
+     14.491223,
+     35.885992
+    ],
+    [
+     14.489614,
+     35.885492
+    ],
+    [
+     14.488379,
+     35.88484
+    ],
+    [
+     14.487603,
+     35.884081
+    ],
+    [
+     14.487338,
+     35.883266
+    ],
+    [
+     14.487603,
+     35.882451
+    ],
+    [
+     14.488379,
+     35.881692
+    ],
+    [
+     14.489614,
+     35.88104
+    ],
+    [
+     14.491223,
+     35.88054
+    ],
+    [
+     14.493097,
+     35.880226
+    ],
+    [
+     14.495108,
+     35.880118
+    ],
+    [
+     14.497119,
+     35.880226
+    ],
+    [
+     14.498993,
+     35.88054
+    ],
+    [
+     14.500602,
+     35.88104
+    ],
+    [
+     14.501837,
+     35.881692
+    ],
+    [
+     14.502613,
+     35.882451
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "ridge-mdina",
+   "kind": "ridge",
+   "label": "San Pawl tat-Targa ridge",
+   "line": [
+    [
+     14.438493,
+     35.916092
+    ],
+    [
+     14.441823,
+     35.920139
+    ],
+    [
+     14.444598,
+     35.925085
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "elmo",
+   "kind": "fortification",
+   "label": "Fort St Elmo",
+   "area": [
+    [
+     14.520141,
+     35.901882
+    ],
+    [
+     14.520096,
+     35.902091
+    ],
+    [
+     14.519963,
+     35.902287
+    ],
+    [
+     14.519751,
+     35.902454
+    ],
+    [
+     14.519475,
+     35.902583
+    ],
+    [
+     14.519154,
+     35.902664
+    ],
+    [
+     14.518809,
+     35.902691
+    ],
+    [
+     14.518464,
+     35.902664
+    ],
+    [
+     14.518143,
+     35.902583
+    ],
+    [
+     14.517867,
+     35.902454
+    ],
+    [
+     14.517655,
+     35.902287
+    ],
+    [
+     14.517522,
+     35.902091
+    ],
+    [
+     14.517477,
+     35.901882
+    ],
+    [
+     14.517522,
+     35.901673
+    ],
+    [
+     14.517655,
+     35.901477
+    ],
+    [
+     14.517867,
+     35.90131
+    ],
+    [
+     14.518143,
+     35.901181
+    ],
+    [
+     14.518464,
+     35.9011
+    ],
+    [
+     14.518809,
+     35.901073
+    ],
+    [
+     14.519154,
+     35.9011
+    ],
+    [
+     14.519475,
+     35.901181
+    ],
+    [
+     14.519751,
+     35.90131
+    ],
+    [
+     14.519963,
+     35.901477
+    ],
+    [
+     14.520096,
+     35.901673
+    ]
+   ]
+  },
+  {
+   "id": "angelo",
+   "kind": "fortification",
+   "label": "Fort St Angelo",
+   "area": [
+    [
+     14.519419,
+     35.89181
+    ],
+    [
+     14.519385,
+     35.891996
+    ],
+    [
+     14.519285,
+     35.89217
+    ],
+    [
+     14.519126,
+     35.892319
+    ],
+    [
+     14.51892,
+     35.892433
+    ],
+    [
+     14.518679,
+     35.892505
+    ],
+    [
+     14.51842,
+     35.892529
+    ],
+    [
+     14.518161,
+     35.892505
+    ],
+    [
+     14.51792,
+     35.892433
+    ],
+    [
+     14.517714,
+     35.892319
+    ],
+    [
+     14.517555,
+     35.89217
+    ],
+    [
+     14.517455,
+     35.891996
+    ],
+    [
+     14.517421,
+     35.89181
+    ],
+    [
+     14.517455,
+     35.891624
+    ],
+    [
+     14.517555,
+     35.89145
+    ],
+    [
+     14.517714,
+     35.891301
+    ],
+    [
+     14.51792,
+     35.891187
+    ],
+    [
+     14.518161,
+     35.891115
+    ],
+    [
+     14.51842,
+     35.891091
+    ],
+    [
+     14.518679,
+     35.891115
+    ],
+    [
+     14.51892,
+     35.891187
+    ],
+    [
+     14.519126,
+     35.891301
+    ],
+    [
+     14.519285,
+     35.89145
+    ],
+    [
+     14.519385,
+     35.891624
+    ]
+   ]
+  },
+  {
+   "id": "michael",
+   "kind": "fortification",
+   "label": "Fort St Michael",
+   "area": [
+    [
+     14.520274,
+     35.884526
+    ],
+    [
+     14.520232,
+     35.884689
+    ],
+    [
+     14.52011,
+     35.884841
+    ],
+    [
+     14.519916,
+     35.884971
+    ],
+    [
+     14.519663,
+     35.885071
+    ],
+    [
+     14.519369,
+     35.885134
+    ],
+    [
+     14.519053,
+     35.885156
+    ],
+    [
+     14.518737,
+     35.885134
+    ],
+    [
+     14.518443,
+     35.885071
+    ],
+    [
+     14.51819,
+     35.884971
+    ],
+    [
+     14.517996,
+     35.884841
+    ],
+    [
+     14.517874,
+     35.884689
+    ],
+    [
+     14.517832,
+     35.884526
+    ],
+    [
+     14.517874,
+     35.884363
+    ],
+    [
+     14.517996,
+     35.884211
+    ],
+    [
+     14.51819,
+     35.884081
+    ],
+    [
+     14.518443,
+     35.883981
+    ],
+    [
+     14.518737,
+     35.883918
+    ],
+    [
+     14.519053,
+     35.883896
+    ],
+    [
+     14.519369,
+     35.883918
+    ],
+    [
+     14.519663,
+     35.883981
+    ],
+    [
+     14.519916,
+     35.884081
+    ],
+    [
+     14.52011,
+     35.884211
+    ],
+    [
+     14.520232,
+     35.884363
+    ]
+   ]
+  },
+  {
+   "id": "birgu",
+   "kind": "town",
+   "label": "Birgu",
+   "at": [
+    14.523859,
+    35.887943
+   ]
+  },
+  {
+   "id": "senglea",
+   "kind": "town",
+   "label": "Senglea",
+   "at": [
+    14.51731,
+    35.887134
+   ]
+  },
+  {
+   "id": "mdina",
+   "kind": "city",
+   "label": "Mdina",
+   "at": [
+    14.402082,
+    35.885874
+   ]
+  },
+  {
+   "id": "marsaxlokk",
+   "kind": "village",
+   "label": "Marsaxlokk",
+   "at": [
+    14.545062,
+    35.841763
+   ]
+  },
+  {
+   "id": "stpauls",
+   "kind": "village",
+   "label": "St Paul's Bay",
+   "at": [
+    14.397086,
+    35.947928
+   ]
+  },
+  {
+   "id": "naxxar",
+   "kind": "village",
+   "label": "Naxxar",
+   "at": [
+    14.443189,
+    35.91334
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "arrival",
+   "title": "The armada anchors",
+   "time": "18-22 May 1565",
+   "narrative": "The Ottoman fleet appears off Malta at dawn on 18 May but does not land at once. Over the next days it works along the southern coast and anchors in Marsaxlokk bay, roughly ten kilometres from the Grand Harbour. By most accounts, Balbi's in particular, Piyale Pasha wanted to shelter the fleet in Marsamxett, nearer the action, while Mustafa Pasha, commanding the land forces, meant to take Mdina first, then gave way; letters from spies in Constantinople suggest the plan had always been to take St Elmo first. The Knights, who had harvested the crops, even unripe grain, and poisoned the wells, hold Birgu, Senglea and Fort St Elmo. The Ottomans make their main camp at Marsa, and attacks on Birgu begin on 21 May and on Senglea a day later.",
+   "positions": {
+    "ot-fleet": {
+     "at": [
+      14.543952,
+      35.840549
+     ],
+     "facing": 0,
+     "width": 500,
+     "depth": 250,
+     "shape": "block"
+    },
+    "ot-army": {
+     "at": [
+      14.495108,
+      35.883266
+     ],
+     "facing": 60,
+     "width": 500,
+     "depth": 200,
+     "shape": "block"
+    },
+    "kn-elmo": {
+     "at": [
+      14.518809,
+      35.901343
+     ],
+     "facing": 220,
+     "width": 140,
+     "depth": 70,
+     "shape": "block"
+    },
+    "kn-birgu": {
+     "at": [
+      14.523748,
+      35.888033
+     ],
+     "facing": 150,
+     "width": 260,
+     "depth": 90,
+     "shape": "block"
+    },
+    "kn-senglea": {
+     "at": [
+      14.517088,
+      35.886774
+     ],
+     "facing": 200,
+     "width": 240,
+     "depth": 90,
+     "shape": "block"
+    },
+    "kn-michael": {
+     "at": [
+      14.519086,
+      35.884615
+     ],
+     "facing": 190,
+     "width": 140,
+     "depth": 60,
+     "shape": "block"
+    },
+    "kn-valette": {
+     "at": [
+      14.51842,
+      35.89181
+     ]
+    },
+    "ot-mustafa": {
+     "with": "ot-army"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      14.543952,
+      35.845945
+     ],
+     "text": "Ottoman fleet anchors, Marsaxlokk",
+     "kind": "event"
+    },
+    {
+     "at": [
+      14.495108,
+      35.887763
+     ],
+     "text": "Main camp at Marsa",
+     "kind": "label"
+    }
+   ]
+  },
+  {
+   "id": "batteries",
+   "title": "Guns on the heights",
+   "time": "late May 1565",
+   "narrative": "The Ottomans emplace batteries on Santa Margherita hill and on the Sciberras peninsula, from where they can fire on Fort St Elmo and across the water at Birgu. Grand Master de Valette expects the enemy to need St Elmo to shelter the fleet in Marsamxett, so he sends reinforcements and half his heavy artillery there. About three dozen guns on Mount Sciberras open an unremitting bombardment on 27 May. Each night the wounded are ferried out and fresh men brought in across the harbour.",
+   "positions": {
+    "ot-fleet": {
+     "frame": false
+    },
+    "ot-batt-sciberras": {
+     "at": [
+      14.51509,
+      35.899005
+     ],
+     "facing": 40,
+     "width": 260,
+     "depth": 60,
+     "shape": "block",
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "ot-batt-margherita": {
+     "at": [
+      14.525525,
+      35.882637
+     ],
+     "facing": 340,
+     "width": 240,
+     "depth": 60,
+     "shape": "block",
+     "conjectural": true
+    },
+    "ot-janissaries": {
+     "at": [
+      14.513758,
+      35.896846
+     ],
+     "facing": 30,
+     "width": 200,
+     "depth": 60,
+     "shape": "block",
+     "conjectural": true
+    },
+    "kn-elmo": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ot-batt-sciberras",
+     "type": "fire",
+     "path": [
+      [
+       14.51509,
+       35.899005
+      ],
+      [
+       14.518809,
+       35.901343
+      ]
+     ]
+    },
+    {
+     "unit": "ot-batt-margherita",
+     "type": "fire",
+     "path": [
+      [
+       14.525525,
+       35.882637
+      ],
+      [
+       14.523748,
+       35.888033
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      14.51509,
+      35.900803
+     ],
+     "text": "Bombardment of St Elmo from 27 May",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "elmo-assaults",
+   "title": "Assaults on Fort St Elmo",
+   "time": "3-16 June 1565",
+   "narrative": "On 3 June Janissaries seize the fort's ravelin and ditch. By 8 June the garrison sends word that the fort cannot be held, but the Grand Master answers that it must stand until help arrives. The Turks attack the damaged walls on 10 and 15 June and make an all-out assault on 16 June, in which even galley oarsmen and Maltese soldiers fight. Dragut, arrived from Tripoli, sets up batteries that threaten the ferry lifeline from Birgu.",
+   "positions": {
+    "ot-janissaries": {
+     "at": [
+      14.517754,
+      35.899904
+     ],
+     "facing": 20,
+     "state": "engaged"
+    },
+    "ot-corsairs": {
+     "at": [
+      14.515534,
+      35.900443
+     ],
+     "facing": 30,
+     "width": 180,
+     "depth": 50,
+     "state": "engaged",
+     "conjectural": true
+    },
+    "ot-dragut": {
+     "at": [
+      14.512869,
+      35.898645
+     ]
+    },
+    "kn-ferry": {
+     "at": [
+      14.521195,
+      35.896846
+     ],
+     "facing": 0,
+     "width": 60,
+     "depth": 40,
+     "shape": "block",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "ot-janissaries",
+     "type": "attack",
+     "path": [
+      [
+       14.513758,
+       35.896846
+      ],
+      [
+       14.517754,
+       35.899904
+      ]
+     ]
+    },
+    {
+     "unit": "ot-batt-sciberras",
+     "type": "fire",
+     "path": [
+      [
+       14.51509,
+       35.899005
+      ],
+      [
+       14.521195,
+       35.896846
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      14.520085,
+      35.902422
+     ],
+     "text": "All-out assault, 16 June",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "elmo-falls",
+   "title": "St Elmo falls",
+   "time": "18-23 June 1565",
+   "narrative": "On 18 June Dragut is struck in the head in a trench emplacement; in one account by a piece of the trench struck off by a gun he had ordered lowered, in Bosio's by a shot from St Angelo. He dies on 23 June, the day the Turks take what remains of the fort and kill the defenders, more than 1,500 men, sparing nine captured Knights. A few Maltese escape by swimming. The fort has cost the Ottomans at least 6,000 men, half their Janissaries by one count. Piyale can now anchor his fleet in Marsamxett. De Valette answers the mutilation of dead Knights by beheading Turkish prisoners.",
+   "positions": {
+    "kn-elmo": {
+     "state": "destroyed"
+    },
+    "ot-janissaries": {
+     "at": [
+      14.518809,
+      35.901613
+     ],
+     "state": "ready"
+    },
+    "ot-fleet": {
+     "at": [
+      14.507319,
+      35.903951
+     ],
+     "facing": 180,
+     "width": 300,
+     "depth": 120,
+     "conjectural": true,
+     "frame": true
+    },
+    "ot-dragut": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ot-janissaries",
+     "type": "attack",
+     "path": [
+      [
+       14.517754,
+       35.899904
+      ],
+      [
+       14.518809,
+       35.901613
+      ]
+     ]
+    },
+    {
+     "unit": "ot-fleet",
+     "type": "sail",
+     "path": [
+      [
+       14.543952,
+       35.840549
+      ],
+      [
+       14.549503,
+       35.820764
+      ],
+      [
+       14.577255,
+       35.817166
+      ],
+      [
+       14.593907,
+       35.846844
+      ],
+      [
+       14.593907,
+       35.871126
+      ],
+      [
+       14.558384,
+       35.89181
+      ],
+      [
+       14.535072,
+       35.9044
+      ],
+      [
+       14.526191,
+       35.908897
+      ],
+      [
+       14.515645,
+       35.90485
+      ],
+      [
+       14.507319,
+       35.903951
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      14.518809,
+      35.903052
+     ],
+     "text": "Fort St Elmo taken, 23 June",
+     "kind": "capture"
+    }
+   ]
+  },
+  {
+   "id": "relief-small",
+   "title": "The small relief",
+   "time": "3 July 1565",
+   "narrative": "Viceroy García de Toledo of Sicily had persuaded Philip II to release an advance force of some 600 men under Melchor de Robles. After several tries, the piccolo soccorso, ferried by Juan de Cardona, lands on 3 July and slips into Birgu, lifting spirits. It is too small to change the odds. Philip is wary of risking his new fleet, so the main relief waits in Sicily while the Ottomans ring Birgu and Senglea with about 65 siege guns.",
+   "positions": {
+    "relief-small": {
+     "at": [
+      14.522638,
+      35.888932
+     ],
+     "facing": 150,
+     "width": 80,
+     "depth": 40,
+     "shape": "block",
+     "conjectural": true
+    },
+    "ot-batt-senglea": {
+     "at": [
+      14.505099,
+      35.882367
+     ],
+     "facing": 40,
+     "width": 300,
+     "depth": 60,
+     "shape": "block",
+     "conjectural": true
+    },
+    "ot-batt-sciberras": {
+     "at": [
+      14.510649,
+      35.896846
+     ],
+     "facing": 100,
+     "width": 300
+    }
+   },
+   "moves": [
+    {
+     "unit": "relief-small",
+     "type": "landing",
+     "path": [
+      [
+       14.535072,
+       35.903501
+      ],
+      [
+       14.522638,
+       35.888932
+      ]
+     ]
+    },
+    {
+     "unit": "ot-batt-sciberras",
+     "type": "advance",
+     "path": [
+      [
+       14.51509,
+       35.899005
+      ],
+      [
+       14.510649,
+       35.896846
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      14.522638,
+      35.890731
+     ],
+     "text": "Robles' force enters Birgu",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "sea-attack",
+   "title": "The attack on Senglea",
+   "time": "15 July 1565",
+   "narrative": "Mustafa orders a double attack on the Senglea peninsula. About a hundred small boats, hauled across Mount Sciberras to avoid St Angelo's guns, carry some 1,000 Janissaries toward the promontory while the corsairs assault Fort St Michael by land. A defector has warned de Valette, who builds a palisade along the shore. A sea-level battery of five guns built by Chevalier de Guiral at the foot of St Angelo sinks all but one boat with two salvos, killing or drowning over 800. The land attack fails as defenders cross a floating bridge to St Michael.",
+   "positions": {
+    "ot-boats": {
+     "at": [
+      14.514202,
+      35.889112
+     ],
+     "facing": 190,
+     "width": 240,
+     "depth": 80,
+     "shape": "block",
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "kn-guiral": {
+     "at": [
+      14.517754,
+      35.891001
+     ],
+     "facing": 250,
+     "width": 90,
+     "depth": 30,
+     "shape": "block",
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "ot-corsairs": {
+     "at": [
+      14.520418,
+      35.882367
+     ],
+     "facing": 350,
+     "width": 240,
+     "depth": 60
+    },
+    "kn-michael": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ot-boats",
+     "type": "landing",
+     "path": [
+      [
+       14.508429,
+       35.894508
+      ],
+      [
+       14.514202,
+       35.889112
+      ]
+     ]
+    },
+    {
+     "unit": "ot-corsairs",
+     "type": "attack",
+     "path": [
+      [
+       14.515534,
+       35.900443
+      ],
+      [
+       14.520418,
+       35.882367
+      ]
+     ]
+    },
+    {
+     "unit": "kn-guiral",
+     "type": "fire",
+     "path": [
+      [
+       14.517754,
+       35.891001
+      ],
+      [
+       14.514202,
+       35.889112
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      14.513758,
+      35.889472
+     ],
+     "text": "Boats sunk at point-blank range",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "august-assault",
+   "title": "The August assaults",
+   "time": "19-21 August 1565",
+   "narrative": "The Turks keep up the bombardment and mount another major assault on Birgu on 19 to 21 August. What happened is unclear: Bradford has a mine breaching the walls and de Valette leading about a hundred men from the Piazza; Balbi says only that the Grand Master ran to the threatened post sword in hand; Bosio describes a panic when townsfolk saw Turkish standards, with no Turks inside. At some point in August the Council of Elders proposes retreating to St Angelo, and de Valette vetoes it.",
+   "positions": {
+    "ot-army": {
+     "at": [
+      14.523971,
+      35.87922
+     ],
+     "facing": 350,
+     "state": "engaged",
+     "conjectural": true
+    },
+    "kn-birgu": {
+     "state": "engaged"
+    },
+    "kn-valette": {
+     "with": "kn-birgu"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ot-army",
+     "type": "advance",
+     "path": [
+      [
+       14.495108,
+       35.883266
+      ],
+      [
+       14.523971,
+       35.87922
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      14.523971,
+      35.886414
+     ],
+     "text": "Assault on Birgu; accounts differ",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "siege-engines",
+   "title": "Manta and siege tower",
+   "time": "late August 1565",
+   "narrative": "Towards the end of August, with the Ottomans growing desperate, they try to take Fort St Michael, first with a manta, a small shield-covered siege engine, then with a full siege tower. Both times Maltese engineers tunnel out through the rubble and destroy the machines with point-blank chain shot. Meanwhile García de Toledo, at a council in Messina on 15 August, has adopted Álvaro de Bazán's plan to land reinforcements quickly and withdraw; his fleet sails from Syracuse on 25 August with 8,000 soldiers, but storms drive it back twice, the first time scattered to Trapani.",
+   "positions": {
+    "ot-engines": {
+     "at": [
+      14.519197,
+      35.882817
+     ],
+     "facing": 350,
+     "width": 90,
+     "depth": 50,
+     "shape": "block",
+     "state": "engaged",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "kn-michael",
+     "type": "fire",
+     "path": [
+      [
+       14.519086,
+       35.884615
+      ],
+      [
+       14.519197,
+       35.882817
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      14.519197,
+      35.883446
+     ],
+     "text": "Engines destroyed by chain shot",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "relief-lands",
+   "title": "The great relief lands",
+   "time": "early September 1565",
+   "narrative": "With weather turning, Mustafa orders a march on Mdina to winter there, but the city fires its guns at absurd range and the bluff frightens the demoralised Turks. By 8 September the Ottomans have embarked their artillery and are preparing to leave. García de Toledo lands 8,000 men at St Paul's Bay in the north of the island and returns to Sicily to fetch more. The Turks are confused, and Sande and Corgna lead the column with its supplies to Mdina. The besiegers have by now lost perhaps a third of their men to fighting and disease.",
+   "positions": {
+    "ot-fleet": {
+     "frame": false
+    },
+    "ot-mustafa": {
+     "frame": false
+    },
+    "ot-batt-sciberras": {
+     "frame": false
+    },
+    "ot-batt-margherita": {
+     "frame": false
+    },
+    "ot-batt-senglea": {
+     "frame": false
+    },
+    "ot-janissaries": {
+     "frame": false
+    },
+    "ot-corsairs": {
+     "frame": false
+    },
+    "ot-boats": {
+     "frame": false
+    },
+    "ot-engines": {
+     "frame": false
+    },
+    "kn-elmo": {
+     "frame": false
+    },
+    "kn-birgu": {
+     "frame": false
+    },
+    "kn-senglea": {
+     "frame": false
+    },
+    "kn-michael": {
+     "frame": false
+    },
+    "kn-valette": {
+     "frame": false
+    },
+    "kn-ferry": {
+     "frame": false
+    },
+    "kn-guiral": {
+     "frame": false
+    },
+    "relief-small": {
+     "frame": false
+    },
+    "ot-army": {
+     "at": [
+      14.476236,
+      35.890011
+     ],
+     "facing": 270,
+     "state": "ready"
+    },
+    "relief-great": {
+     "at": [
+      14.40519,
+      35.897206
+     ],
+     "facing": 170,
+     "width": 300,
+     "depth": 80,
+     "shape": "block",
+     "conjectural": true
+    },
+    "kn-mdina": {
+     "at": [
+      14.402082,
+      35.885874
+     ],
+     "facing": 90,
+     "width": 120,
+     "depth": 60,
+     "shape": "block",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "ot-army",
+     "type": "march",
+     "path": [
+      [
+       14.523971,
+       35.87922
+      ],
+      [
+       14.476236,
+       35.890011
+      ]
+     ]
+    },
+    {
+     "unit": "relief-great",
+     "type": "march",
+     "path": [
+      [
+       14.400749,
+       35.94487
+      ],
+      [
+       14.40519,
+       35.897206
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mdina-battle",
+   "title": "The fight before Mdina",
+   "time": "mid-September 1565",
+   "narrative": "Mustafa, learning that the relief is smaller than he feared and that its command is divided, readies 10,000 men to catch it before it recovers. A Sardinian renegade tells the Christians. Della Corgna advises staying behind the walls, but Sande leads arquebusiers out to a hill near the city and reaches it first. The rest of the army joins. The fight is fierce under a hot sun until the veteran Spanish infantry break the Ottoman line and drive it to the shore.",
+   "positions": {
+    "relief-great": {
+     "at": [
+      14.41185,
+      35.895407
+     ],
+     "facing": 90,
+     "width": 360,
+     "state": "engaged"
+    },
+    "ot-field": {
+     "at": [
+      14.424061,
+      35.896307
+     ],
+     "facing": 270,
+     "width": 440,
+     "depth": 60,
+     "shape": "block",
+     "state": "engaged",
+     "conjectural": true
+    },
+    "ot-army": {
+     "state": "hidden"
+    },
+    "kn-mdina": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "relief-great",
+     "type": "advance",
+     "path": [
+      [
+       14.40519,
+       35.897206
+      ],
+      [
+       14.41185,
+       35.895407
+      ]
+     ]
+    },
+    {
+     "unit": "relief-great",
+     "type": "fire",
+     "path": [
+      [
+       14.41185,
+       35.895407
+      ],
+      [
+       14.424061,
+       35.896307
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      14.418511,
+      35.895857
+     ],
+     "text": "Sande occupies the hill first",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "withdrawal",
+   "title": "The Ottomans embark",
+   "time": "mid-September 1565",
+   "narrative": "The Turks are routed to the beach, where the Christians cut down many in the water until Piyale's galleys cover the embarkation with their guns. On 13 September Mustafa orders all forces off the islands, leaving their heaviest baggage. García de Toledo, sighting the fleet with the third relief, lands it again in Sicily and chases the Ottomans with 50 galleys, but they have already scattered to Modon or home. Birgu and Senglea are essentially levelled, and the Knights have lost about a third of their number.",
+   "positions": {
+    "ot-fleet": {
+     "at": [
+      14.469576,
+      35.952964
+     ],
+     "facing": 0,
+     "width": 500,
+     "depth": 250,
+     "frame": true
+    },
+    "ot-field": {
+     "at": [
+      14.465135,
+      35.943071
+     ],
+     "facing": 0,
+     "width": 400,
+     "state": "routed"
+    },
+    "relief-great": {
+     "at": [
+      14.449594,
+      35.91879
+     ],
+     "facing": 60,
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ot-fleet",
+     "type": "sail",
+     "path": [
+      [
+       14.507319,
+       35.903951
+      ],
+      [
+       14.515645,
+       35.90485
+      ],
+      [
+       14.52064,
+       35.910696
+      ],
+      [
+       14.507319,
+       35.91879
+      ],
+      [
+       14.492888,
+       35.930481
+      ],
+      [
+       14.480677,
+       35.942172
+      ],
+      [
+       14.469576,
+       35.952964
+      ]
+     ]
+    },
+    {
+     "unit": "ot-field",
+     "type": "rout",
+     "path": [
+      [
+       14.424061,
+       35.896307
+      ],
+      [
+       14.465135,
+       35.943071
+      ]
+     ]
+    },
+    {
+     "unit": "relief-great",
+     "type": "pursuit",
+     "path": [
+      [
+       14.41185,
+       35.895407
+      ],
+      [
+       14.449594,
+       35.91879
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      14.465135,
+      35.945769
+     ],
+     "text": "Survivors embark under cover of galleys",
+     "kind": "event"
+    }
+   ]
+  }
+ ]
+}

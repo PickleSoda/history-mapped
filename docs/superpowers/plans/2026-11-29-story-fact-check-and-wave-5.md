@@ -193,7 +193,7 @@ $2.80 a story.
 checker saw plus Bosnian War, then the 59, then c4's unused description leads on four wave-4 stories,
 then P4.
 
-**Final outcome (2026-11-30): $1,003 of $1,050. Every story checked; P1–P4 done; P6 published 2026-12-01; P5 (wave 5) not started.**
+**Final outcome (2026-11-30): $1,003 of $1,050. Every story checked; P1–P4 done; P6 published 2026-12-01. P5 (wave 5) done locally 2026-12-01: 60 stories, $265, see P5.**
 
 | Step after the raise | Stories | Cost | Result |
 |---|---|---|---|
@@ -220,7 +220,7 @@ Open:
   (Q798672) and the Lewis and Clark Expedition (Q505802) were imported (slices
   `story-subjects-places`, `story-subjects-expeditions`) and the stories now link them.
 - CONCERN rows for Cannae, Carrhae, Megiddo and Granicus (disclosed reconstructions).
-- Wave 5 (P5) waits for the user; the plan moves to the archive after it.
+- Wave 5 (P5) done locally 2026-12-01 (not deployed); the plan moves to the archive once it ships.
 
 ## P3 — Wording cleanup on stories already checked
 
@@ -256,11 +256,27 @@ P2's checker handles the backlog.
 
 ## P5 — Wave 5 (size from D6)
 
-- [ ] `catalogue emit` from the 531 `todo` rows (305 wide, 226 battles), tier A first, mixing kinds.
-- [ ] Run `.claude/workflows/story-wave.js` (P0.2): author → reviewer → fact-check, with the P1 settings.
+- [x] `catalogue emit` from the 531 `todo` rows (305 wide, 226 battles), tier A first, mixing kinds.
+  Picked 60: 48 wide (18 not wars) and 12 battles; nothing after 2000, no subject that repeats a
+  story (Timurid Empire, Cortés, Homo erectus, Protestantism, American Revolution, Seljuk dynasty).
+  Five subjects were imported first (slices `story-subjects-wave5-*`). The Romani story hangs on the
+  Romani language, because the atlas has no type for a people.
+- [x] Run `.claude/workflows/story-wave.js` (P0.2): author → reviewer → fact-check, with the P1 settings.
+  A 6-story pilot `wf_3bb7afe7-f75` ($34), then 54 stories in `wf_ecd398b7-4bd` ($231); 13 sensitive
+  items took the audit route. The other session's writer had already written long descriptions
+  for 54 of the 60 subjects, so only 4 stories wrote one (Aliyah, the Hungarian conquest, Mohács,
+  the German Revolution); the rest carry `description: no`, and battles get a note to skip theirs
+  (`review_note` tells the reviewer). One pilot battle author wrote one anyway; it was removed.
 - [ ] **Success measure:** material errors per story at the fact-check at least a third below the
   backfill's rate, which shows P4 worked. Cost at wave 4's rates: $3.79 per story (60 stories ≈ $230).
-- [ ] Land as in P2; mark the rows `done:<slug>` in `catalogue.tsv`.
+  **Not met (2026-12-01):** 13.4 per story against the backfill's 17.9 in the same six categories,
+  25% lower. Wrong facts fell from 6.5 to 3.8, misattributions from 2.9 to 1.6 and wrong links from 0.8 to
+  0.4, but map errors barely moved (6.0 to 5.3) and contested numbers rose (1.4 to 1.9). The 13
+  sensitive audits then confirmed 54 more, 4.2 per story (the pilot's three 5–6 each), all fixed
+  by the targeted pass. Cost $265, $4.42 per story.
+- [x] Land as in P2; mark the rows `done:<slug>` in `catalogue.tsv`. All 60 pass `check --strict`;
+  two fact-checks ended CONCERN on points left as disclosed reconstructions (the Seljuk march through
+  Georgia; the Irodo point on Madagascar).
 
 ## P6 — Land and publish (only when the user asks to deploy)
 

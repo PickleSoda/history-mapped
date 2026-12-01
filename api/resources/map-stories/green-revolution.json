@@ -1,0 +1,995 @@
+{
+ "schema": 3,
+ "slug": "green-revolution",
+ "kind": "expansion",
+ "entity": {
+  "name": "Green Revolution",
+  "wikidata": "Q186050"
+ },
+ "title": "The Green Revolution, 1943-1980",
+ "date_label": "1943-1980",
+ "year": 1943,
+ "period": {
+  "start": {
+   "year": 1943
+  },
+  "end": {
+   "year": 2000
+  }
+ },
+ "camera": {
+  "center": [
+   0.0,
+   20.0
+  ],
+  "zoom": 1.8
+ },
+ "intro": "The Green Revolution was a spread of high-yield wheat, rice and maize, together with fertilizer, pesticide and controlled water, across much of the developing world. It began after Henry A. Wallace's 1940 visit to Mexico, where the Rockefeller Foundation funded an agricultural station and Norman Borlaug bred high-yield wheat. By 1943 the Mexican government had founded the centre that became CIMMYT. In the 1960s the dwarf wheats reached India and Pakistan, and the Philippines-bred rice IR8 spread across Asia. China followed a separate road, and efforts in Africa had less success. The story follows these paths from 1943 to about 1980, then looks at Africa.",
+ "outcome": "Cereal output more than doubled in developing countries between 1961 and 1985, at the cost of heavy input needs and uneven gains.",
+ "uncertainty": "No transfer routes are drawn: in 1965 the first shipment of that year's seed import for India and Pakistan went by truck convoy from Mexico to Los Angeles, then by freighter bound for Bombay and Karachi. The shaded areas are rough reconstructed outlines; China has none. One account has Wallace hire Borlaug to lead the Mexican station; another has Borlaug arrive in 1944 in a wheat research team assembled by George Harrar, his boss. One has the Mexican government found CIMMYT in 1943; another has it and the Rockefeller Foundation found the Office of Special Studies that year, renamed CIMMYT in 1963. Borlaug's invitation to India is dated 1961, by Swaminathan as adviser to the agriculture minister, in one account; in another, Swaminathan, then at the Indian Agricultural Research Institute, asked for the visit in May 1962, and Borlaug went in March 1963. Punjab is named as the first site for the new crops; the second account has strains grown at the institute in New Delhi in March 1962 and later test plots at Delhi, Ludhiana and elsewhere. The CGIAR's founding co-sponsors are given as the FAO, IFAD and UNDP; another account names the World Bank, FAO and UNDP as its backers. Dates for the period vary: 1940–1970 in one view of Mexico, while the changes are also described as emerging in developed countries in the early 20th century and spreading worldwide until the late 1980s. Several steps carry ranges for undated figures.",
+ "legend": [
+  {
+   "swatch": "#16a34a",
+   "label": "Area of adoption (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b45309",
+   "label": "Place",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Green Revolution - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Green_Revolution",
+   "kind": "web"
+  },
+  {
+   "title": "Norman Borlaug - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Norman_Borlaug",
+   "kind": "web"
+  },
+  {
+   "title": "International Maize and Wheat Improvement Center - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/International_Maize_and_Wheat_Improvement_Center",
+   "kind": "web"
+  },
+  {
+   "title": "International Rice Research Institute - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/International_Rice_Research_Institute",
+   "kind": "web"
+  },
+  {
+   "title": "IR8 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/IR8",
+   "kind": "web"
+  },
+  {
+   "title": "Masagana 99 - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Masagana_99",
+   "kind": "web"
+  },
+  {
+   "title": "CGIAR - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/CGIAR",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "gr",
+   "name": "High-yield programmes",
+   "color": "#16a34a"
+  }
+ ],
+ "units": [],
+ "features": [
+  {
+   "id": "mexico",
+   "kind": "city",
+   "label": "Mexico City",
+   "at": [
+    -99.133,
+    19.433
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mexico City",
+    "wikidata": "Q1489"
+   }
+  },
+  {
+   "id": "los-banos",
+   "kind": "site",
+   "label": "IRRI, Los Banos",
+   "at": [
+    121.222,
+    14.179
+   ],
+   "active": false,
+   "entity": {
+    "name": "Los Banos"
+   }
+  },
+  {
+   "id": "ludhiana",
+   "kind": "city",
+   "label": "Ludhiana, Punjab",
+   "at": [
+    75.852,
+    30.909
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ludhiana"
+   }
+  },
+  {
+   "id": "nw-mexico",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Northwest Mexico irrigated farmland",
+   "area": [
+    [
+     -107.9681,
+     26.9129
+    ],
+    [
+     -107.8018,
+     26.5782
+    ],
+    [
+     -107.9459,
+     26.1132
+    ],
+    [
+     -108.413,
+     25.8754
+    ],
+    [
+     -108.9307,
+     26.003
+    ],
+    [
+     -110.4804,
+     27.0844
+    ],
+    [
+     -111.1895,
+     28.3312
+    ],
+    [
+     -111.2121,
+     28.5696
+    ],
+    [
+     -111.0558,
+     28.8983
+    ],
+    [
+     -110.5855,
+     29.125
+    ],
+    [
+     -110.0668,
+     29.002
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "gr"
+  },
+  {
+   "id": "luzon",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Luzon rice lands",
+   "area": [
+    [
+     121.4446,
+     16.1403
+    ],
+    [
+     121.6681,
+     14.0565
+    ],
+    [
+     121.5234,
+     13.8374
+    ],
+    [
+     121.2781,
+     13.7326
+    ],
+    [
+     121.0985,
+     13.7456
+    ],
+    [
+     120.8718,
+     13.8844
+    ],
+    [
+     120.5425,
+     14.4391
+    ],
+    [
+     120.5427,
+     16.0952
+    ],
+    [
+     120.6177,
+     16.2594
+    ],
+    [
+     120.838,
+     16.4219
+    ],
+    [
+     121.2037,
+     16.4049
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "gr"
+  },
+  {
+   "id": "punjab",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Punjab, India",
+   "area": [
+    [
+     77.7586,
+     28.8564
+    ],
+    [
+     77.8192,
+     28.5511
+    ],
+    [
+     77.5939,
+     28.1939
+    ],
+    [
+     77.1501,
+     28.0769
+    ],
+    [
+     76.7396,
+     28.2666
+    ],
+    [
+     74.4504,
+     31.7295
+    ],
+    [
+     74.3645,
+     32.0273
+    ],
+    [
+     74.5648,
+     32.3944
+    ],
+    [
+     75.0121,
+     32.5395
+    ],
+    [
+     75.2508,
+     32.4961
+    ],
+    [
+     75.5298,
+     32.2998
+    ],
+    [
+     76.4112,
+     31.157
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "gr"
+  },
+  {
+   "id": "asia-rice",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Asian rice belt (rough)",
+   "area": [
+    [
+     100.976,
+     14.9357
+    ],
+    [
+     101.382,
+     13.957
+    ],
+    [
+     101.1219,
+     13.206
+    ],
+    [
+     100.4684,
+     12.7359
+    ],
+    [
+     99.3913,
+     12.8084
+    ],
+    [
+     76.4535,
+     27.4476
+    ],
+    [
+     75.8451,
+     28.0071
+    ],
+    [
+     74.4696,
+     30.2877
+    ],
+    [
+     74.291,
+     30.7891
+    ],
+    [
+     74.4655,
+     31.5524
+    ],
+    [
+     75.402,
+     32.1989
+    ],
+    [
+     76.6108,
+     32.0832
+    ],
+    [
+     90.8495,
+     24.1003
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "gr"
+  }
+ ],
+ "steps": [
+  {
+   "id": "mexico-begins",
+   "title": "Mexico: the first station",
+   "time": "1940–1943",
+   "narrative": "A lengthy visit to Mexico in 1940 by Henry A. Wallace, then Vice President-elect of the United States, left him appalled at the country's meagre maize yields. He persuaded the Rockefeller Foundation to fund an agricultural station for hybridizing maize and wheat for arid land. The young Iowa agronomist Norman Borlaug, who would breed its wheat, arrived in Mexico in 1944. President Manuel Avila Camacho's government backed the work. In 1941 a team of United States scientists surveyed Mexican farming, and in 1943 the Mexican government founded the centre that became CIMMYT. In that same year Mexico imported half its wheat.",
+   "date": {
+    "year": 1943,
+    "month": 1,
+    "end": {
+     "year": 1943,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -100.0,
+     24.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Mexico",
+     "wikidata": "Q96",
+     "role": "host of the first programme",
+     "show": true
+    },
+    {
+     "name": "Norman Borlaug",
+     "wikidata": "Q154824",
+     "role": "plant breeder"
+    },
+    {
+     "name": "Henry A. Wallace",
+     "wikidata": "Q251666",
+     "role": "persuaded the Rockefeller Foundation"
+    },
+    {
+     "name": "Rockefeller Foundation",
+     "wikidata": "Q862034",
+     "role": "funder"
+    }
+   ],
+   "features": {
+    "mexico": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "china-own-path",
+   "title": "China: a separate road",
+   "time": "1949–1950",
+   "narrative": "The People's Republic was founded in 1949 and made agricultural development a priority. The Agrarian Reform Law of 1950 ended private ownership of land and gave it back to the peasants. China's route to higher yields did not begin from the American programme. It leaned on state-sponsored research working with peasant knowledge, earlier international research, biological pest control and multi-cropping. Yuan Longping, prominent in developing productive hybrid rice, was dubbed \"the father of hybrid rice\".",
+   "date": {
+    "year": 1950,
+    "month": 1
+   },
+   "camera": {
+    "center": [
+     108.0,
+     30.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "People's Republic of China",
+     "wikidata": "Q148",
+     "role": "its own parallel programme",
+     "show": true
+    },
+    {
+     "name": "Yuan Longping",
+     "wikidata": "Q3141326",
+     "role": "hybrid rice breeder"
+    }
+   ]
+  },
+  {
+   "id": "mexico-wheat",
+   "title": "Mexico feeds itself",
+   "time": "1956–1964",
+   "narrative": "The Mexican effort paid off in wheat. From 1945 Borlaug bred wheat twice a year, in summer in the central highlands and then at the Valle del Yaqui research station near Ciudad Obregón, Sonora. In 1943 Mexico had imported half of its wheat requirements. By 1956 it was self-sufficient, and by 1964 it was exporting half a million tons. Within twenty years of Wallace's visit, maize output had tripled and wheat output had grown five-fold. Mexico became the showcase for extending the programme across Latin America, Africa and Asia. The package needed fertilizer, pesticide and water, which often lay beyond small farmers' reach, and in Mexico's centre and south production languished.",
+   "date": {
+    "year": 1956,
+    "month": 1,
+    "end": {
+     "year": 1964,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -100.0,
+     24.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Mexico",
+     "wikidata": "Q96",
+     "role": "now an exporter",
+     "show": true
+    },
+    {
+     "name": "Norman Borlaug",
+     "wikidata": "Q154824",
+     "role": "wheat breeder"
+    }
+   ],
+   "features": {
+    "nw-mexico": {
+     "active": true,
+     "state": "peak",
+     "area": [
+      [
+       -107.9681,
+       26.9129
+      ],
+      [
+       -107.8018,
+       26.5782
+      ],
+      [
+       -107.9459,
+       26.1132
+      ],
+      [
+       -108.413,
+       25.8754
+      ],
+      [
+       -108.9307,
+       26.003
+      ],
+      [
+       -110.4804,
+       27.0844
+      ],
+      [
+       -111.1895,
+       28.3312
+      ],
+      [
+       -111.2121,
+       28.5696
+      ],
+      [
+       -111.0558,
+       28.8983
+      ],
+      [
+       -110.5855,
+       29.125
+      ],
+      [
+       -110.0668,
+       29.002
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "irri-founded",
+   "title": "The rice institute at Los Banos",
+   "time": "1960–1962",
+   "narrative": "In 1960, during President Carlos P. Garcia's administration, the Philippine government joined the Ford and Rockefeller Foundations to found the International Rice Research Institute. A cross between the varieties Dee-Geo-Woo-Gen and Peta was made there in 1962. The institute, based at Los Baños, went on to develop rice varieties that contributed to the Green Revolution of the 1960s.",
+   "date": {
+    "year": 1960,
+    "month": 1,
+    "end": {
+     "year": 1962,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     121.0,
+     15.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Republic of the Philippines",
+     "wikidata": "Q928",
+     "role": "host of the institute",
+     "show": true
+    },
+    {
+     "name": "Carlos P. Garcia",
+     "wikidata": "Q319939",
+     "role": "president"
+    },
+    {
+     "name": "Rockefeller Foundation",
+     "wikidata": "Q862034",
+     "role": "co-founder"
+    }
+   ],
+   "features": {
+    "los-banos": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "india-punjab",
+   "title": "India: wheat seed to Punjab",
+   "time": "1961–1960s",
+   "narrative": "In the early 1960s, at the request of M. S. Swaminathan, Borlaug was invited to India. Despite hurdles raised by the grain monopolies, the Ford Foundation and the Indian government arranged to import wheat seed from CIMMYT. The Indian government chose the state of Punjab as the first site to try the new crops, for its reliable water, the fertile Indus plains and its farming record. India then started its own programme of plant breeding, irrigation and financing of agrochemicals.",
+   "date": {
+    "year": 1961,
+    "month": 1
+   },
+   "camera": {
+    "center": [
+     76.0,
+     30.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "India",
+     "wikidata": "Q668",
+     "role": "imported CIMMYT wheat seed",
+     "show": true
+    },
+    {
+     "name": "M. S. Swaminathan",
+     "role": "sought Borlaug's visit"
+    },
+    {
+     "name": "Pakistan",
+     "wikidata": "Q843",
+     "role": "also took the CIMMYT varieties",
+     "show": true
+    },
+    {
+     "name": "Norman Borlaug",
+     "wikidata": "Q154824",
+     "role": "visiting breeder"
+    }
+   ],
+   "features": {
+    "punjab": {
+     "active": true,
+     "state": "infected",
+     "area": [
+      [
+       77.7586,
+       28.8564
+      ],
+      [
+       77.8192,
+       28.5511
+      ],
+      [
+       77.5939,
+       28.1939
+      ],
+      [
+       77.1501,
+       28.0769
+      ],
+      [
+       76.7396,
+       28.2666
+      ],
+      [
+       74.4504,
+       31.7295
+      ],
+      [
+       74.3645,
+       32.0273
+      ],
+      [
+       74.5648,
+       32.3944
+      ],
+      [
+       75.0121,
+       32.5395
+      ],
+      [
+       75.2508,
+       32.4961
+      ],
+      [
+       75.5298,
+       32.2998
+      ],
+      [
+       76.4112,
+       31.157
+      ]
+     ]
+    },
+    "ludhiana": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "asia-doubling",
+   "title": "Harvests double",
+   "time": "1961–1985",
+   "narrative": "CIMMYT's breeding programmes helped spread high-yielding varieties in Mexico and in Asian countries such as India and Pakistan, and harvests in those countries doubled. Cereal production in developing nations more than doubled between 1961 and 1985. Its rise owed about equally to irrigation, fertilizer and seed development, at least for Asian rice. Rice yields in India were about two tons per hectare in the 1960s and had risen to six by the mid-1990s. The new varieties outperformed traditional ones when given enough irrigation, pesticide and fertilizer, and the energy needed to grow a crop rose faster than output.",
+   "date": {
+    "year": 1961,
+    "month": 6,
+    "end": {
+     "year": 1985,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     85.0,
+     25.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "India",
+     "wikidata": "Q668",
+     "role": "doubled harvests",
+     "show": true
+    },
+    {
+     "name": "Pakistan",
+     "wikidata": "Q843",
+     "role": "doubled harvests",
+     "show": true
+    }
+   ],
+   "features": {
+    "punjab": {
+     "state": "peak"
+    }
+   }
+  },
+  {
+   "id": "ir8-bred",
+   "title": "IR8 is released",
+   "time": "1966",
+   "narrative": "In 1966 one of the breeding lines from the 1962 cross became a new cultivar, IR8 rice. A semi-dwarf plant, it could take up more nitrogen than traditional kinds without falling over before harvest, as cereals that absorbed extra nitrogen typically did. It needed fertilizer and pesticide but gave much higher yields.",
+   "date": {
+    "year": 1966,
+    "month": 1
+   },
+   "camera": {
+    "center": [
+     121.0,
+     15.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Republic of the Philippines",
+     "wikidata": "Q928",
+     "role": "home of IR8",
+     "show": true
+    }
+   ],
+   "features": {
+    "luzon": {
+     "active": true,
+     "state": "infected",
+     "area": [
+      [
+       121.4446,
+       16.1403
+      ],
+      [
+       121.6681,
+       14.0565
+      ],
+      [
+       121.5234,
+       13.8374
+      ],
+      [
+       121.2781,
+       13.7326
+      ],
+      [
+       121.0985,
+       13.7456
+      ],
+      [
+       120.8718,
+       13.8844
+      ],
+      [
+       120.5425,
+       14.4391
+      ],
+      [
+       120.5427,
+       16.0952
+      ],
+      [
+       120.6177,
+       16.2594
+      ],
+      [
+       120.838,
+       16.4219
+      ],
+      [
+       121.2037,
+       16.4049
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "miracle-rice",
+   "title": "Miracle rice across Asia",
+   "time": "1968",
+   "narrative": "On 8 March 1968 William S. Gaud, administrator of the United States Agency for International Development, named the new agricultural wave the Green Revolution. That year Indian agronomist S. K. De Datta reported that IR8 yielded about 5 tons per hectare with no fertilizer and nearly 10 under the best conditions, around ten times traditional rice. India soon adopted IR8, and it was a success across Asia as Miracle Rice. In the 1960s Asia faced a food crisis, and high-yield rice spread widely.",
+   "date": {
+    "year": 1968,
+    "month": 3
+   },
+   "camera": {
+    "center": [
+     95.0,
+     22.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "United States Agency for International Development",
+     "wikidata": "Q217072",
+     "role": "Gaud's agency"
+    },
+    {
+     "name": "India",
+     "wikidata": "Q668",
+     "role": "adopted IR8",
+     "show": true
+    },
+    {
+     "name": "Republic of the Philippines",
+     "wikidata": "Q928",
+     "role": "source of IR8",
+     "show": true
+    }
+   ],
+   "features": {
+    "asia-rice": {
+     "active": true,
+     "state": "infected",
+     "area": [
+      [
+       100.976,
+       14.9357
+      ],
+      [
+       101.382,
+       13.957
+      ],
+      [
+       101.1219,
+       13.206
+      ],
+      [
+       100.4684,
+       12.7359
+      ],
+      [
+       99.3913,
+       12.8084
+      ],
+      [
+       76.4535,
+       27.4476
+      ],
+      [
+       75.8451,
+       28.0071
+      ],
+      [
+       74.4696,
+       30.2877
+      ],
+      [
+       74.291,
+       30.7891
+      ],
+      [
+       74.4655,
+       31.5524
+      ],
+      [
+       75.402,
+       32.1989
+      ],
+      [
+       76.6108,
+       32.0832
+      ],
+      [
+       90.8495,
+       24.1003
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "cgiar",
+   "title": "A network of research centres",
+   "time": "1970–1971",
+   "narrative": "Borlaug won the Nobel Peace Prize in 1970. That year foundation officials proposed a worldwide network of agricultural research centres under a permanent secretariat. With the World Bank's support it became the Consultative Group on International Agricultural Research, established on 19 May 1971; the FAO and the United Nations Development Programme were among its backers. Over time it added many research centres around the world. From the 1980s donors pressed it to answer criticisms of the Green Revolution, and it adopted more holistic farming-systems methods.",
+   "date": {
+    "year": 1971,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     -30.0,
+     35.0
+    ],
+    "zoom": 2.6
+   },
+   "entities": [
+    {
+     "name": "Food and Agriculture Organization",
+     "wikidata": "Q82151",
+     "role": "backer"
+    },
+    {
+     "name": "United Nations Development Programme",
+     "wikidata": "Q161718",
+     "role": "backer"
+    },
+    {
+     "name": "Norman Borlaug",
+     "wikidata": "Q154824",
+     "role": "Nobel Peace Prize, 1970"
+    }
+   ]
+  },
+  {
+   "id": "philippines-masagana",
+   "title": "The Philippines: credit trouble",
+   "time": "1966–1980",
+   "narrative": "In 1973, at a time of rice shortage, the government of President Ferdinand Marcos launched Masagana 99, with the promotion of IR8 as its lynchpin alongside a credit programme. Annual rice production rose from 3.7 to 7.7 million tons in two decades. According to Food and Agriculture Organization data, the switch to IR8 made the Philippines a rice exporter for the first time in the twentieth century, though imports still exceeded exports. From 1966 to 1986 it imported about 2,679,000 metric tons of milled rice and exported only 632,000. By 1980 problems with the credit scheme meant the loans reached only rich landowners and left poor farmers in debt. Masagana 99 was also noted as a vehicle of political patronage.",
+   "date": {
+    "year": 1980,
+    "month": 1
+   },
+   "camera": {
+    "center": [
+     121.0,
+     15.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Republic of the Philippines",
+     "wikidata": "Q928",
+     "role": "Masagana 99",
+     "show": true
+    },
+    {
+     "name": "Ferdinand Marcos",
+     "wikidata": "Q1463",
+     "role": "president"
+    }
+   ],
+   "features": {
+    "luzon": {
+     "state": "recovered"
+    }
+   }
+  },
+  {
+   "id": "africa-limits",
+   "title": "Africa: a harder fit",
+   "time": "1980s–1990s",
+   "narrative": "Attempts to carry the Mexican and Indian successes into Africa have generally been less successful. Writers cite corruption, insecurity, weak infrastructure and little will in governments. Environmental causes matter too, such as scarce irrigation water and the great variety of slopes and soils within a small area. In 1984, during the Ethiopian famine, Ryoichi Sasakawa asked Borlaug why the methods used in Asia had not been extended to Africa; Borlaug agreed to help and assisted in creating the Sasakawa Africa Association. A later West African rice programme, NERICA, has had its one success in Guinea.",
+   "date": {
+    "year": 1980,
+    "month": 6,
+    "end": {
+     "year": 2000,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     20.0,
+     20.0
+    ],
+    "zoom": 1.6
+   },
+   "entities": [
+    {
+     "name": "Mexico",
+     "wikidata": "Q96",
+     "role": "model for Africa",
+     "show": true
+    },
+    {
+     "name": "India",
+     "wikidata": "Q668",
+     "role": "model for Africa",
+     "show": true
+    },
+    {
+     "name": "Norman Borlaug",
+     "wikidata": "Q154824",
+     "role": "Sasakawa Africa Association"
+    }
+   ]
+  }
+ ]
+}

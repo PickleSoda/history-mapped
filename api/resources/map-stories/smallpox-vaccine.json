@@ -1,0 +1,4782 @@
+{
+ "schema": 3,
+ "slug": "smallpox-vaccine",
+ "kind": "exploration",
+ "entity": {
+  "name": "Smallpox vaccine",
+  "wikidata": "Q1037810"
+ },
+ "title": "Smallpox vaccine: Jenner's cowpox spreads, 1796-1980",
+ "date_label": "1796-1980",
+ "year": 1796,
+ "period": {
+  "start": {
+   "year": 1796,
+   "month": 5
+  },
+  "end": {
+   "year": 1980,
+   "month": 5
+  }
+ },
+ "camera": {
+  "center": [
+   -20.0,
+   30.0
+  ],
+  "zoom": 2.2
+ },
+ "intro": "In 1796 a Gloucestershire doctor, Edward Jenner, showed that cowpox gave protection against smallpox, the first vaccine against a contagious disease. Before him the world's answer had been variolation, inoculation with smallpox itself, which was practised in China, Africa and the Ottoman lands and brought to Britain and Boston in the early 18th century at some risk to the patient. Jenner's published Inquiry of 1798 carried cowpox vaccination across Europe and, with Spanish royal backing, across the Atlantic and the Pacific in the arms of orphan children. States began to compel it from 1806. The World Health Organization ran a global vaccination campaign from 1958 to 1977, with an international search for outbreaks from 1967, and the last endemic case came in 1977.",
+ "outcome": "Cowpox vaccination spread quickly; compulsory laws followed from 1806, and the vaccine eventually took part in the only eradication of a human disease.",
+ "uncertainty": "Every sea and land route is reconstructed between the named stopping places; the paths between them are not recorded. The Canary Islands stop is placed at Tenerife and the Puerto Rico stop at San Juan without either being named; Balmis's landing in Mexico is placed at Campeche, where Cuba sent the three girls, although his own recorded stops there are Mérida, Veracruz and Mexico City; and Salvany's road is drawn through Bogotá and Lima, where only today's Colombia and the Viceroyalty of Peru are named. The area of western Europe in 1800 is a reconstruction around Madrid, Paris, Munich and London, and the Somalia area is only a region around Mogadishu, not the place of the last case. The expedition's sailing from Spain is dated 30 November 1803 in one account and 1804 in others; its sailing from Acapulco for Manila is dated only to 1806, the year Balmis was also back in Spain; the other landfalls are undated, so the Atlantic and Pacific legs are dated only by year, and the 1805 start of the Pacific leg is a reconstruction. Seaman's children are called the first people vaccinated in the United States in one account, while another gives Benjamin Waterhouse, who vaccinated four of his children, as the first. The date of compulsion in England is given as 1853, with the Vaccination Act, and in a list of national dates as 1867. Jenner was not the first to use cowpox; who first tried it cannot be answered with certainty, and most is known about Jesty, Plett and Fewster.",
+ "legend": [
+  {
+   "swatch": "#0f766e",
+   "label": "Vaccine route (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b45309",
+   "label": "Area reached (reconstructed)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Smallpox vaccine - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Smallpox_vaccine",
+   "kind": "web"
+  },
+  {
+   "title": "Balmis Expedition - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Balmis_Expedition",
+   "kind": "web"
+  },
+  {
+   "title": "Edward Jenner - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Edward_Jenner",
+   "kind": "web"
+  },
+  {
+   "title": "History of smallpox - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/History_of_smallpox",
+   "kind": "web"
+  },
+  {
+   "title": "Francisco Javier de Balmis - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Francisco_Javier_de_Balmis",
+   "kind": "web"
+  },
+  {
+   "title": "Valentine Seaman - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Valentine_Seaman",
+   "kind": "web"
+  },
+  {
+   "title": "Benjamin Waterhouse - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Benjamin_Waterhouse",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "v",
+   "name": "Vaccination",
+   "color": "#0f766e"
+  }
+ ],
+ "units": [
+  {
+   "id": "vaccine",
+   "side": "v",
+   "kind": "group",
+   "label": "Jenner's cowpox vaccine"
+  },
+  {
+   "id": "newworld",
+   "side": "v",
+   "kind": "group",
+   "label": "Clinch's vaccine at Trinity"
+  },
+  {
+   "id": "us",
+   "side": "v",
+   "kind": "group",
+   "label": "Seaman's vaccination"
+  },
+  {
+   "id": "spain",
+   "side": "v",
+   "kind": "group",
+   "label": "Vaccine in Spain"
+  },
+  {
+   "id": "balmis",
+   "side": "v",
+   "kind": "expedition",
+   "label": "Balmis and the orphans"
+  },
+  {
+   "id": "salvany",
+   "side": "v",
+   "kind": "expedition",
+   "label": "Salvany's party"
+  }
+ ],
+ "features": [
+  {
+   "id": "berkeley",
+   "kind": "town",
+   "label": "Berkeley",
+   "at": [
+    -2.459,
+    51.691
+   ],
+   "active": false,
+   "entity": {
+    "name": "Berkeley"
+   }
+  },
+  {
+   "id": "london",
+   "kind": "city",
+   "label": "London",
+   "at": [
+    -0.128,
+    51.507
+   ],
+   "active": false,
+   "entity": {
+    "name": "London"
+   }
+  },
+  {
+   "id": "trinity",
+   "kind": "port",
+   "label": "Trinity, Newfoundland",
+   "at": [
+    -53.358,
+    48.369
+   ],
+   "active": false,
+   "entity": {
+    "name": "Trinity, Newfoundland"
+   }
+  },
+  {
+   "id": "nyc",
+   "kind": "port",
+   "label": "New York",
+   "at": [
+    -74.006,
+    40.713
+   ],
+   "active": false,
+   "entity": {
+    "name": "New York City"
+   }
+  },
+  {
+   "id": "boston",
+   "kind": "port",
+   "label": "Boston",
+   "at": [
+    -71.058,
+    42.359
+   ],
+   "active": false,
+   "entity": {
+    "name": "Boston"
+   }
+  },
+  {
+   "id": "madrid",
+   "kind": "city",
+   "label": "Madrid",
+   "at": [
+    -3.704,
+    40.417
+   ],
+   "active": false,
+   "entity": {
+    "name": "Madrid"
+   }
+  },
+  {
+   "id": "coruna",
+   "kind": "port",
+   "label": "A Coruña",
+   "at": [
+    -8.4,
+    43.37
+   ],
+   "active": false,
+   "entity": {
+    "name": "A Coruña"
+   }
+  },
+  {
+   "id": "canaries",
+   "kind": "port",
+   "label": "Canary Islands (Tenerife)",
+   "at": [
+    -16.251,
+    28.467
+   ],
+   "active": false,
+   "conjectural": true,
+   "entity": {
+    "name": "Canary Islands"
+   }
+  },
+  {
+   "id": "sanjuan",
+   "kind": "port",
+   "label": "San Juan",
+   "at": [
+    -66.1,
+    18.47
+   ],
+   "active": false,
+   "conjectural": true,
+   "entity": {
+    "name": "San Juan, Puerto Rico"
+   }
+  },
+  {
+   "id": "laguaira",
+   "kind": "port",
+   "label": "La Guaira",
+   "at": [
+    -66.93,
+    10.6
+   ],
+   "active": false,
+   "entity": {
+    "name": "La Guaira"
+   }
+  },
+  {
+   "id": "caracas",
+   "kind": "city",
+   "label": "Caracas",
+   "at": [
+    -66.915,
+    10.506
+   ],
+   "active": false,
+   "entity": {
+    "name": "Caracas"
+   }
+  },
+  {
+   "id": "havana",
+   "kind": "port",
+   "label": "Havana",
+   "at": [
+    -82.36,
+    23.14
+   ],
+   "active": false,
+   "entity": {
+    "name": "Havana"
+   }
+  },
+  {
+   "id": "campeche",
+   "kind": "port",
+   "label": "Campeche",
+   "at": [
+    -90.537,
+    19.844
+   ],
+   "active": false,
+   "entity": {
+    "name": "Campeche"
+   }
+  },
+  {
+   "id": "mexico",
+   "kind": "city",
+   "label": "Mexico City",
+   "at": [
+    -99.133,
+    19.433
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mexico City"
+   }
+  },
+  {
+   "id": "acapulco",
+   "kind": "port",
+   "label": "Acapulco",
+   "at": [
+    -99.894,
+    16.868
+   ],
+   "active": false,
+   "entity": {
+    "name": "Acapulco"
+   }
+  },
+  {
+   "id": "manila",
+   "kind": "port",
+   "label": "Manila",
+   "at": [
+    120.98,
+    14.59
+   ],
+   "active": false,
+   "entity": {
+    "name": "Manila"
+   }
+  },
+  {
+   "id": "macau",
+   "kind": "port",
+   "label": "Macao",
+   "at": [
+    113.55,
+    22.18
+   ],
+   "active": false,
+   "entity": {
+    "name": "Macau"
+   }
+  },
+  {
+   "id": "canton",
+   "kind": "port",
+   "label": "Canton",
+   "at": [
+    113.259,
+    23.129
+   ],
+   "active": false,
+   "entity": {
+    "name": "Guangzhou"
+   }
+  },
+  {
+   "id": "sthelena",
+   "kind": "port",
+   "label": "Saint Helena",
+   "at": [
+    -5.716,
+    -15.928
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jamestown, Saint Helena"
+   }
+  },
+  {
+   "id": "frauenfeld",
+   "kind": "town",
+   "label": "Thurgau (Frauenfeld)",
+   "at": [
+    8.896,
+    47.556
+   ],
+   "active": false,
+   "entity": {
+    "name": "Thurgau"
+   }
+  },
+  {
+   "id": "lucca",
+   "kind": "city",
+   "label": "Lucca",
+   "at": [
+    10.503,
+    43.843
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lucca"
+   }
+  },
+  {
+   "id": "munich",
+   "kind": "city",
+   "label": "Munich",
+   "at": [
+    11.575,
+    48.137
+   ],
+   "active": false,
+   "entity": {
+    "name": "Munich"
+   }
+  },
+  {
+   "id": "lima",
+   "kind": "city",
+   "label": "Lima",
+   "at": [
+    -77.031,
+    -12.046
+   ],
+   "active": false,
+   "conjectural": true,
+   "entity": {
+    "name": "Lima"
+   }
+  },
+  {
+   "id": "cochabamba",
+   "kind": "city",
+   "label": "Cochabamba",
+   "at": [
+    -66.168,
+    -17.401
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cochabamba"
+   }
+  },
+  {
+   "id": "atl1",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Balmis's Atlantic route, 1803-04",
+   "line": [
+    [
+     -8.4,
+     43.37
+    ],
+    [
+     -9.6,
+     43.3
+    ],
+    [
+     -9.7559,
+     42.4753
+    ],
+    [
+     -9.9077,
+     41.6504
+    ],
+    [
+     -10.0557,
+     40.8253
+    ],
+    [
+     -10.2,
+     40.0
+    ],
+    [
+     -10.6055,
+     39.1699
+    ],
+    [
+     -11.0015,
+     38.3384
+    ],
+    [
+     -11.3885,
+     37.5056
+    ],
+    [
+     -11.767,
+     36.6715
+    ],
+    [
+     -12.1374,
+     35.8363
+    ],
+    [
+     -12.5,
+     35.0
+    ],
+    [
+     -12.8755,
+     34.2603
+    ],
+    [
+     -13.2444,
+     33.5194
+    ],
+    [
+     -13.607,
+     32.7775
+    ],
+    [
+     -13.9636,
+     32.0346
+    ],
+    [
+     -14.3145,
+     31.2906
+    ],
+    [
+     -14.6599,
+     30.5458
+    ],
+    [
+     -15.0,
+     29.8
+    ],
+    [
+     -15.5785,
+     29.1762
+    ],
+    [
+     -16.15,
+     28.55
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "mexicoroute",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Across New Spain",
+   "line": [
+    [
+     -90.537,
+     19.844
+    ],
+    [
+     -90.8022,
+     19.6406
+    ],
+    [
+     -91.0667,
+     19.4368
+    ],
+    [
+     -91.3305,
+     19.2327
+    ],
+    [
+     -91.5937,
+     19.0281
+    ],
+    [
+     -91.8562,
+     18.8232
+    ],
+    [
+     -92.1181,
+     18.618
+    ],
+    [
+     -92.3793,
+     18.4123
+    ],
+    [
+     -92.64,
+     18.2063
+    ],
+    [
+     -92.9,
+     18.0
+    ],
+    [
+     -93.218,
+     18.1224
+    ],
+    [
+     -93.5364,
+     18.2443
+    ],
+    [
+     -93.8553,
+     18.3656
+    ],
+    [
+     -94.1746,
+     18.4865
+    ],
+    [
+     -94.4944,
+     18.6068
+    ],
+    [
+     -94.8146,
+     18.7265
+    ],
+    [
+     -95.1353,
+     18.8457
+    ],
+    [
+     -95.4564,
+     18.9644
+    ],
+    [
+     -95.778,
+     19.0825
+    ],
+    [
+     -96.1,
+     19.2
+    ],
+    [
+     -96.4786,
+     19.2319
+    ],
+    [
+     -96.8574,
+     19.2629
+    ],
+    [
+     -97.2364,
+     19.2932
+    ],
+    [
+     -97.6154,
+     19.3228
+    ],
+    [
+     -97.9946,
+     19.3515
+    ],
+    [
+     -98.374,
+     19.3795
+    ],
+    [
+     -98.7534,
+     19.4066
+    ],
+    [
+     -99.133,
+     19.433
+    ],
+    [
+     -99.1499,
+     19.0748
+    ],
+    [
+     -99.1666,
+     18.7165
+    ],
+    [
+     -99.1834,
+     18.3583
+    ],
+    [
+     -99.2,
+     18.0
+    ],
+    [
+     -99.3743,
+     17.7172
+    ],
+    [
+     -99.5481,
+     17.4343
+    ],
+    [
+     -99.7213,
+     17.1512
+    ],
+    [
+     -99.894,
+     16.868
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "pacificroute",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Pacific crossing to Manila and China",
+   "line": [
+    [
+     -99.95,
+     16.78
+    ],
+    [
+     -100.796,
+     16.608
+    ],
+    [
+     -101.6405,
+     16.4325
+    ],
+    [
+     -102.4835,
+     16.2537
+    ],
+    [
+     -103.3249,
+     16.0715
+    ],
+    [
+     -104.1648,
+     15.886
+    ],
+    [
+     -105.0031,
+     15.6974
+    ],
+    [
+     -105.8398,
+     15.5055
+    ],
+    [
+     -106.675,
+     15.3105
+    ],
+    [
+     -107.5086,
+     15.1124
+    ],
+    [
+     -108.3406,
+     14.9112
+    ],
+    [
+     -109.1711,
+     14.7071
+    ],
+    [
+     -110.0,
+     14.5
+    ],
+    [
+     -110.912,
+     14.4909
+    ],
+    [
+     -111.8238,
+     14.4783
+    ],
+    [
+     -112.7356,
+     14.4621
+    ],
+    [
+     -113.6472,
+     14.4425
+    ],
+    [
+     -114.5586,
+     14.4193
+    ],
+    [
+     -115.4699,
+     14.3927
+    ],
+    [
+     -116.3809,
+     14.3625
+    ],
+    [
+     -117.2916,
+     14.3289
+    ],
+    [
+     -118.202,
+     14.2918
+    ],
+    [
+     -119.1122,
+     14.2513
+    ],
+    [
+     -120.022,
+     14.2073
+    ],
+    [
+     -120.9314,
+     14.1599
+    ],
+    [
+     -121.8404,
+     14.109
+    ],
+    [
+     -122.7491,
+     14.0547
+    ],
+    [
+     -123.6572,
+     13.9971
+    ],
+    [
+     -124.5649,
+     13.9361
+    ],
+    [
+     -125.4721,
+     13.8717
+    ],
+    [
+     -126.3788,
+     13.8039
+    ],
+    [
+     -127.285,
+     13.7329
+    ],
+    [
+     -128.1906,
+     13.6585
+    ],
+    [
+     -129.0956,
+     13.5809
+    ],
+    [
+     -130.0,
+     13.5
+    ],
+    [
+     -130.91,
+     13.5116
+    ],
+    [
+     -131.8201,
+     13.5199
+    ],
+    [
+     -132.7303,
+     13.525
+    ],
+    [
+     -133.6405,
+     13.5267
+    ],
+    [
+     -134.5507,
+     13.5252
+    ],
+    [
+     -135.4608,
+     13.5204
+    ],
+    [
+     -136.3709,
+     13.5123
+    ],
+    [
+     -137.281,
+     13.5009
+    ],
+    [
+     -138.1909,
+     13.4862
+    ],
+    [
+     -139.1007,
+     13.4683
+    ],
+    [
+     -140.0104,
+     13.447
+    ],
+    [
+     -140.9199,
+     13.4225
+    ],
+    [
+     -141.8292,
+     13.3948
+    ],
+    [
+     -142.7382,
+     13.3638
+    ],
+    [
+     -143.6471,
+     13.3296
+    ],
+    [
+     -144.5556,
+     13.2921
+    ],
+    [
+     -145.4639,
+     13.2514
+    ],
+    [
+     -146.3718,
+     13.2075
+    ],
+    [
+     -147.2794,
+     13.1604
+    ],
+    [
+     -148.1867,
+     13.1101
+    ],
+    [
+     -149.0935,
+     13.0566
+    ],
+    [
+     -150.0,
+     13.0
+    ],
+    [
+     -150.9083,
+     13.0335
+    ],
+    [
+     -151.8168,
+     13.0639
+    ],
+    [
+     -152.7255,
+     13.0911
+    ],
+    [
+     -153.6344,
+     13.1151
+    ],
+    [
+     -154.5434,
+     13.1359
+    ],
+    [
+     -155.4527,
+     13.1535
+    ],
+    [
+     -156.362,
+     13.1679
+    ],
+    [
+     -157.2714,
+     13.1791
+    ],
+    [
+     -158.1809,
+     13.1872
+    ],
+    [
+     -159.0904,
+     13.192
+    ],
+    [
+     -160.0,
+     13.1936
+    ],
+    [
+     -160.9096,
+     13.192
+    ],
+    [
+     -161.8191,
+     13.1872
+    ],
+    [
+     -162.7286,
+     13.1791
+    ],
+    [
+     -163.638,
+     13.1679
+    ],
+    [
+     -164.5473,
+     13.1535
+    ],
+    [
+     -165.4566,
+     13.1359
+    ],
+    [
+     -166.3656,
+     13.1151
+    ],
+    [
+     -167.2745,
+     13.0911
+    ],
+    [
+     -168.1832,
+     13.0639
+    ],
+    [
+     -169.0917,
+     13.0335
+    ],
+    [
+     -170.0,
+     13.0
+    ],
+    [
+     -170.8999,
+     13.014
+    ],
+    [
+     -171.7998,
+     13.0248
+    ],
+    [
+     -172.6998,
+     13.0326
+    ],
+    [
+     -173.5999,
+     13.0373
+    ],
+    [
+     -174.5,
+     13.0388
+    ],
+    [
+     -175.4001,
+     13.0373
+    ],
+    [
+     -176.3002,
+     13.0326
+    ],
+    [
+     -177.2002,
+     13.0248
+    ],
+    [
+     -178.1001,
+     13.014
+    ],
+    [
+     -179.0,
+     13.0
+    ],
+    [
+     -179.8901,
+     12.9978
+    ],
+    [
+     179.2199,
+     12.9925
+    ],
+    [
+     178.3299,
+     12.9842
+    ],
+    [
+     177.4399,
+     12.9729
+    ],
+    [
+     176.5501,
+     12.9586
+    ],
+    [
+     175.6603,
+     12.9413
+    ],
+    [
+     174.7708,
+     12.9209
+    ],
+    [
+     173.8813,
+     12.8975
+    ],
+    [
+     172.992,
+     12.8711
+    ],
+    [
+     172.103,
+     12.8418
+    ],
+    [
+     171.2141,
+     12.8094
+    ],
+    [
+     170.3255,
+     12.7741
+    ],
+    [
+     169.4372,
+     12.7358
+    ],
+    [
+     168.5491,
+     12.6945
+    ],
+    [
+     167.6613,
+     12.6503
+    ],
+    [
+     166.7739,
+     12.6031
+    ],
+    [
+     165.8868,
+     12.553
+    ],
+    [
+     165.0,
+     12.5
+    ],
+    [
+     164.1149,
+     12.4637
+    ],
+    [
+     163.23,
+     12.4245
+    ],
+    [
+     162.3455,
+     12.3825
+    ],
+    [
+     161.4612,
+     12.3376
+    ],
+    [
+     160.5772,
+     12.2899
+    ],
+    [
+     159.6936,
+     12.2393
+    ],
+    [
+     158.8103,
+     12.1859
+    ],
+    [
+     157.9273,
+     12.1297
+    ],
+    [
+     157.0448,
+     12.0707
+    ],
+    [
+     156.1626,
+     12.0089
+    ],
+    [
+     155.2809,
+     11.9443
+    ],
+    [
+     154.3996,
+     11.877
+    ],
+    [
+     153.5187,
+     11.807
+    ],
+    [
+     152.6383,
+     11.7343
+    ],
+    [
+     151.7584,
+     11.6589
+    ],
+    [
+     150.8789,
+     11.5808
+    ],
+    [
+     150.0,
+     11.5
+    ],
+    [
+     149.1431,
+     11.5163
+    ],
+    [
+     148.286,
+     11.5302
+    ],
+    [
+     147.4289,
+     11.5415
+    ],
+    [
+     146.5717,
+     11.5503
+    ],
+    [
+     145.7145,
+     11.5566
+    ],
+    [
+     144.8573,
+     11.5604
+    ],
+    [
+     144.0,
+     11.5616
+    ],
+    [
+     143.1427,
+     11.5604
+    ],
+    [
+     142.2855,
+     11.5566
+    ],
+    [
+     141.4283,
+     11.5503
+    ],
+    [
+     140.5711,
+     11.5415
+    ],
+    [
+     139.714,
+     11.5302
+    ],
+    [
+     138.8569,
+     11.5163
+    ],
+    [
+     138.0,
+     11.5
+    ],
+    [
+     137.0957,
+     11.6511
+    ],
+    [
+     136.1904,
+     11.7993
+    ],
+    [
+     135.2841,
+     11.9447
+    ],
+    [
+     134.3769,
+     12.0872
+    ],
+    [
+     133.4687,
+     12.2267
+    ],
+    [
+     132.5596,
+     12.3633
+    ],
+    [
+     131.6495,
+     12.4968
+    ],
+    [
+     130.7385,
+     12.6273
+    ],
+    [
+     129.8266,
+     12.7547
+    ],
+    [
+     128.9137,
+     12.8789
+    ],
+    [
+     128.0,
+     13.0
+    ],
+    [
+     127.2591,
+     12.9241
+    ],
+    [
+     126.5186,
+     12.8462
+    ],
+    [
+     125.7786,
+     12.7662
+    ],
+    [
+     125.0391,
+     12.6841
+    ],
+    [
+     124.3,
+     12.6
+    ],
+    [
+     123.7501,
+     12.6506
+    ],
+    [
+     123.2,
+     12.7
+    ],
+    [
+     122.3,
+     12.85
+    ],
+    [
+     121.7,
+     13.05
+    ],
+    [
+     121.1,
+     13.62
+    ],
+    [
+     120.55,
+     13.65
+    ],
+    [
+     120.2,
+     14.1
+    ],
+    [
+     120.6,
+     14.35
+    ],
+    [
+     120.0,
+     14.2
+    ],
+    [
+     119.7505,
+     14.6001
+    ],
+    [
+     119.5,
+     15.0
+    ],
+    [
+     119.4004,
+     15.75
+    ],
+    [
+     119.3,
+     16.5
+    ],
+    [
+     119.0353,
+     17.167
+    ],
+    [
+     118.7686,
+     17.8337
+    ],
+    [
+     118.5,
+     18.5
+    ],
+    [
+     118.0046,
+     19.002
+    ],
+    [
+     117.5062,
+     19.5027
+    ],
+    [
+     117.0047,
+     20.0021
+    ],
+    [
+     116.5,
+     20.5
+    ],
+    [
+     115.8294,
+     20.829
+    ],
+    [
+     115.1559,
+     21.1554
+    ],
+    [
+     114.4795,
+     21.479
+    ],
+    [
+     113.8,
+     21.8
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "salvanyroute",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Salvany's party in South America",
+   "line": [
+    [
+     -66.93,
+     10.6
+    ],
+    [
+     -67.1552,
+     10.3719
+    ],
+    [
+     -67.3801,
+     10.1436
+    ],
+    [
+     -67.6047,
+     9.9152
+    ],
+    [
+     -67.829,
+     9.6866
+    ],
+    [
+     -68.053,
+     9.4579
+    ],
+    [
+     -68.2766,
+     9.229
+    ],
+    [
+     -68.5,
+     9.0
+    ],
+    [
+     -68.8193,
+     8.8649
+    ],
+    [
+     -69.1384,
+     8.7296
+    ],
+    [
+     -69.4572,
+     8.594
+    ],
+    [
+     -69.7758,
+     8.4581
+    ],
+    [
+     -70.0942,
+     8.322
+    ],
+    [
+     -70.4124,
+     8.1856
+    ],
+    [
+     -70.7303,
+     8.0489
+    ],
+    [
+     -71.0481,
+     7.9121
+    ],
+    [
+     -71.3656,
+     7.7749
+    ],
+    [
+     -71.6829,
+     7.6376
+    ],
+    [
+     -72.0,
+     7.5
+    ],
+    [
+     -72.2095,
+     7.2157
+    ],
+    [
+     -72.4186,
+     6.9313
+    ],
+    [
+     -72.6276,
+     6.6468
+    ],
+    [
+     -72.8363,
+     6.3622
+    ],
+    [
+     -73.0448,
+     6.0775
+    ],
+    [
+     -73.253,
+     5.7927
+    ],
+    [
+     -73.461,
+     5.5079
+    ],
+    [
+     -73.6689,
+     5.223
+    ],
+    [
+     -73.8765,
+     4.938
+    ],
+    [
+     -74.084,
+     4.653
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "europe",
+   "kind": "region",
+   "region_kind": "spread",
+   "label": "Vaccination across western Europe by 1800-01",
+   "area": [
+    [
+     -2.7986,
+     39.5944
+    ],
+    [
+     -3.5189,
+     39.3487
+    ],
+    [
+     -4.2954,
+     39.4378
+    ],
+    [
+     -4.891,
+     39.8344
+    ],
+    [
+     -5.118,
+     40.4165
+    ],
+    [
+     -1.8196,
+     51.753
+    ],
+    [
+     -1.3581,
+     52.2738
+    ],
+    [
+     -0.5071,
+     52.5606
+    ],
+    [
+     0.466,
+     52.5218
+    ],
+    [
+     12.8411,
+     48.8143
+    ],
+    [
+     13.1829,
+     48.0328
+    ],
+    [
+     12.8284,
+     47.4634
+    ],
+    [
+     12.358,
+     47.1973
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "somalia",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Somalia, where the last endemic case occurred, 1977",
+   "area": [
+    [
+     45.7813,
+     1.9379
+    ],
+    [
+     45.5776,
+     1.6519
+    ],
+    [
+     45.3195,
+     1.5859
+    ],
+    [
+     45.1459,
+     1.6303
+    ],
+    [
+     44.2631,
+     2.3018
+    ],
+    [
+     44.1543,
+     2.5371
+    ],
+    [
+     44.1936,
+     2.7933
+    ],
+    [
+     44.368,
+     2.9853
+    ],
+    [
+     45.3682,
+     3.5855
+    ],
+    [
+     45.5316,
+     3.6444
+    ],
+    [
+     45.7878,
+     3.6087
+    ],
+    [
+     45.982,
+     3.4382
+    ],
+    [
+     46.0502,
+     3.1892
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "jenner-1796",
+   "title": "Cowpox into a boy's arm",
+   "time": "May 1796",
+   "narrative": "On 14 May 1796 the country doctor Edward Jenner took matter from a cowpox sore on the hand of the milkmaid Sarah Nelmes and scratched it into the arm of James Phipps, an eight-year-old boy at Berkeley in Gloucestershire. The boy had a fever and nothing worse. On 1 July Jenner tried him with smallpox matter and no disease followed. Others had used cowpox before him, among them the Dorset farmer Benjamin Jesty in 1774 and the Holstein teacher Peter Plett in the early 1790s, but Jenner tested the immunity afterwards and showed that the protective matter could pass from one person to the next.",
+   "positions": {
+    "vaccine": {
+     "at": [
+      -2.459,
+      51.691
+     ]
+    }
+   },
+   "date": {
+    "year": 1796,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     -2.5,
+     51.7
+    ],
+    "zoom": 6.5
+   },
+   "entities": [
+    {
+     "name": "Edward Jenner",
+     "wikidata": "Q40852",
+     "role": "physician at Berkeley"
+    },
+    {
+     "name": "Smallpox vaccine",
+     "wikidata": "Q1037810",
+     "role": "the technology",
+     "show": false
+    }
+   ],
+   "features": {
+    "berkeley": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "inquiry-1798",
+   "title": "A book, and a first crossing",
+   "time": "1798",
+   "narrative": "After the Royal Society declined his paper, Jenner published An Inquiry into the Causes and Effects of the Variolae Vaccinae in London in June 1798. It analysed 23 cases, and the book became a success among the capital's elite and the medical establishment. In the same year the vaccine reached the New World: Dr John Clinch, a boyhood friend and medical colleague of Jenner, introduced it at Trinity in Newfoundland. Jenner wrongly claimed that the protection lasted for life, and he believed that fully effective cowpox matter came from an equine disease, which he mistakenly called grease, but the core claim held.",
+   "positions": {
+    "vaccine": {
+     "at": [
+      -0.128,
+      51.507
+     ]
+    },
+    "newworld": {
+     "at": [
+      -53.358,
+      48.369
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "vaccine",
+     "type": "march",
+     "path": [
+      [
+       -2.459,
+       51.691
+      ],
+      [
+       -1.2,
+       51.6
+      ],
+      [
+       -0.128,
+       51.507
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1798
+   },
+   "camera": {
+    "center": [
+     -28.0,
+     50.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Edward Jenner",
+     "wikidata": "Q40852",
+     "role": "physician at Berkeley"
+    }
+   ],
+   "features": {
+    "london": {
+     "active": true
+    },
+    "trinity": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "new-world-1799",
+   "title": "New York, 1799",
+   "time": "1799",
+   "narrative": "In 1799 the New York physician Valentine Seaman vaccinated his own children with matter obtained from Jenner; by one account they were the first people vaccinated in the United States. By 1800 Jenner's work had also reached Benjamin Waterhouse in the United States. Deaths from carefully selected vaccine were close to zero. Variolation, the older method of giving smallpox itself, had first been used in North America in 1721, though it carried a real risk of killing the patient and of spreading the disease.",
+   "positions": {
+    "newworld": {
+     "state": "hidden"
+    },
+    "vaccine": {
+     "state": "hidden"
+    },
+    "us": {
+     "at": [
+      -74.006,
+      40.713
+     ]
+    }
+   },
+   "date": {
+    "year": 1799
+   },
+   "camera": {
+    "center": [
+     -64.0,
+     44.0
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "where Seaman vaccinated",
+     "show": true
+    }
+   ],
+   "features": {
+    "nyc": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "europe-1800",
+   "title": "Translated across Europe",
+   "time": "1800-1801",
+   "narrative": "By 1800 Jenner's work had been published in all the major European languages, and it had reached Benjamin Waterhouse in the United States, a sign of rapid spread and deep interest. The vaccine arrived in Spain in late 1800, and by the end of 1801 several thousand people there had been vaccinated; the effort was well publicised. In Lutheran Sweden the clergy took the lead in voluntary vaccination as early as 1800, and Liechtenstein carried out its first vaccination in 1801. Mortality with carefully chosen vaccine was close to zero, and it was soon in use all over Europe and the United States.",
+   "positions": {
+    "us": {
+     "state": "hidden"
+    },
+    "spain": {
+     "at": [
+      -3.704,
+      40.417
+     ]
+    }
+   },
+   "date": {
+    "year": 1800,
+    "end": {
+     "year": 1801
+    }
+   },
+   "camera": {
+    "center": [
+     -3.0,
+     46.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "vaccinated thousands by 1801",
+     "show": true
+    },
+    {
+     "name": "Great Britain",
+     "wikidata": "Q161885",
+     "role": "Jenner's country",
+     "show": false
+    }
+   ],
+   "features": {
+    "madrid": {
+     "active": true
+    },
+    "boston": {
+     "active": true
+    },
+    "europe": {
+     "active": true,
+     "state": "new",
+     "area": [
+      [
+       -2.7986,
+       39.5944
+      ],
+      [
+       -3.5189,
+       39.3487
+      ],
+      [
+       -4.2954,
+       39.4378
+      ],
+      [
+       -4.891,
+       39.8344
+      ],
+      [
+       -5.118,
+       40.4165
+      ],
+      [
+       -1.8196,
+       51.753
+      ],
+      [
+       -1.3581,
+       52.2738
+      ],
+      [
+       -0.5071,
+       52.5606
+      ],
+      [
+       0.466,
+       52.5218
+      ],
+      [
+       12.8411,
+       48.8143
+      ],
+      [
+       13.1829,
+       48.0328
+      ],
+      [
+       12.8284,
+       47.4634
+      ],
+      [
+       12.358,
+       47.1973
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "departure-1803",
+   "title": "Children as carriers",
+   "time": "30 November 1803",
+   "narrative": "The Spanish crown sent a mission to carry the vaccine to its overseas lands. On 30 November 1803 the Royal Philanthropic Vaccine Expedition left A Coruña on the ship Maria Pita under the military physician Francisco Javier de Balmis. Because only a live infection could be passed on, it carried 22 orphan boys aged 3 to 10: two were infected with cowpox at the start and two more at a time as the voyage went on. With Balmis sailed a deputy surgeon, two assistants, two first-aid practitioners, three nurses and Isabel Zendal Gómez, rectoress of the A Coruña orphanage. The first call was the Canary Islands.",
+   "positions": {
+    "spain": {
+     "state": "hidden"
+    },
+    "balmis": {
+     "at": [
+      -16.251,
+      28.467
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "balmis",
+     "type": "sail",
+     "path": [
+      [
+       -8.4,
+       43.37
+      ],
+      [
+       -9.6,
+       43.3
+      ],
+      [
+       -10.2,
+       40.0
+      ],
+      [
+       -12.5,
+       35.0
+      ],
+      [
+       -15.0,
+       29.8
+      ],
+      [
+       -16.15,
+       28.55
+      ],
+      [
+       -16.251,
+       28.467
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1803,
+    "month": 11
+   },
+   "camera": {
+    "center": [
+     -12.0,
+     36.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Royal Philanthropic Vaccine Expedition",
+     "wikidata": "Q1217655",
+     "role": "the Spanish mission"
+    },
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "sponsor",
+     "show": true
+    }
+   ],
+   "features": {
+    "coruna": {
+     "active": true
+    },
+    "canaries": {
+     "active": true
+    },
+    "atl1": {
+     "active": true,
+     "line": [
+      [
+       -8.4,
+       43.37
+      ],
+      [
+       -9.6,
+       43.3
+      ],
+      [
+       -9.7559,
+       42.4753
+      ],
+      [
+       -9.9077,
+       41.6504
+      ],
+      [
+       -10.0557,
+       40.8253
+      ],
+      [
+       -10.2,
+       40.0
+      ],
+      [
+       -10.6055,
+       39.1699
+      ],
+      [
+       -11.0015,
+       38.3384
+      ],
+      [
+       -11.3885,
+       37.5056
+      ],
+      [
+       -11.767,
+       36.6715
+      ],
+      [
+       -12.1374,
+       35.8363
+      ],
+      [
+       -12.5,
+       35.0
+      ],
+      [
+       -12.8755,
+       34.2603
+      ],
+      [
+       -13.2444,
+       33.5194
+      ],
+      [
+       -13.607,
+       32.7775
+      ],
+      [
+       -13.9636,
+       32.0346
+      ],
+      [
+       -14.3145,
+       31.2906
+      ],
+      [
+       -14.6599,
+       30.5458
+      ],
+      [
+       -15.0,
+       29.8
+      ],
+      [
+       -15.5785,
+       29.1762
+      ],
+      [
+       -16.15,
+       28.55
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "caribbean-1804",
+   "title": "Across the Atlantic",
+   "time": "1804",
+   "narrative": "From the Canaries the expedition crossed to Puerto Rico, where people had already been inoculated with vaccine that came from the Danish colony of Saint Thomas. In Venezuela it split at La Guaira. Balmis went to Caracas and then to Havana, and at his request Cuba sent three enslaved girls to Campeche in Mexico as extra carriers. His deputy José Salvany took a second party toward today's Colombia and the Viceroyalty of Peru.",
+   "positions": {
+    "balmis": {
+     "at": [
+      -90.75,
+      19.85
+     ]
+    },
+    "salvany": {
+     "at": [
+      -74.084,
+      4.653
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "balmis",
+     "type": "sail",
+     "path": [
+      [
+       -16.251,
+       28.467
+      ],
+      [
+       -30.0,
+       25.0
+      ],
+      [
+       -50.0,
+       21.0
+      ],
+      [
+       -62.0,
+       19.5
+      ],
+      [
+       -66.1,
+       18.65
+      ],
+      [
+       -67.0,
+       19.0
+      ],
+      [
+       -67.6,
+       18.3
+      ],
+      [
+       -67.0,
+       16.5
+      ],
+      [
+       -67.0,
+       13.0
+      ],
+      [
+       -66.93,
+       10.8
+      ],
+      [
+       -67.5,
+       13.8
+      ],
+      [
+       -72.0,
+       14.5
+      ],
+      [
+       -78.0,
+       17.0
+      ],
+      [
+       -85.8,
+       21.9
+      ],
+      [
+       -84.0,
+       23.3
+      ],
+      [
+       -82.36,
+       23.2
+      ],
+      [
+       -85.5,
+       22.9
+      ],
+      [
+       -88.0,
+       22.6
+      ],
+      [
+       -91.2,
+       22.0
+      ],
+      [
+       -91.5,
+       20.2
+      ],
+      [
+       -90.75,
+       19.85
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "salvany",
+     "type": "march",
+     "path": [
+      [
+       -66.93,
+       10.6
+      ],
+      [
+       -68.5,
+       9.0
+      ],
+      [
+       -72.0,
+       7.5
+      ],
+      [
+       -74.084,
+       4.653
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1804
+   },
+   "camera": {
+    "center": [
+     -76.0,
+     16.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Royal Philanthropic Vaccine Expedition",
+     "wikidata": "Q1217655",
+     "role": "the Spanish mission"
+    },
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "show": true
+    }
+   ],
+   "features": {
+    "sanjuan": {
+     "active": true
+    },
+    "laguaira": {
+     "active": true
+    },
+    "caracas": {
+     "active": true
+    },
+    "havana": {
+     "active": true
+    },
+    "campeche": {
+     "active": true
+    },
+    "atl1": {
+     "line": [
+      [
+       -8.4,
+       43.37
+      ],
+      [
+       -9.6,
+       43.3
+      ],
+      [
+       -9.7559,
+       42.4753
+      ],
+      [
+       -9.9077,
+       41.6504
+      ],
+      [
+       -10.0557,
+       40.8253
+      ],
+      [
+       -10.2,
+       40.0
+      ],
+      [
+       -10.6055,
+       39.1699
+      ],
+      [
+       -11.0015,
+       38.3384
+      ],
+      [
+       -11.3885,
+       37.5056
+      ],
+      [
+       -11.767,
+       36.6715
+      ],
+      [
+       -12.1374,
+       35.8363
+      ],
+      [
+       -12.5,
+       35.0
+      ],
+      [
+       -12.8755,
+       34.2603
+      ],
+      [
+       -13.2444,
+       33.5194
+      ],
+      [
+       -13.607,
+       32.7775
+      ],
+      [
+       -13.9636,
+       32.0346
+      ],
+      [
+       -14.3145,
+       31.2906
+      ],
+      [
+       -14.6599,
+       30.5458
+      ],
+      [
+       -15.0,
+       29.8
+      ],
+      [
+       -15.5785,
+       29.1762
+      ],
+      [
+       -16.15,
+       28.55
+      ],
+      [
+       -17.0996,
+       28.3567
+      ],
+      [
+       -18.0458,
+       28.1568
+      ],
+      [
+       -18.9883,
+       27.9505
+      ],
+      [
+       -19.9273,
+       27.7378
+      ],
+      [
+       -20.8624,
+       27.5187
+      ],
+      [
+       -21.7939,
+       27.2935
+      ],
+      [
+       -22.7215,
+       27.062
+      ],
+      [
+       -23.6452,
+       26.8246
+      ],
+      [
+       -24.565,
+       26.5811
+      ],
+      [
+       -25.4809,
+       26.3318
+      ],
+      [
+       -26.3928,
+       26.0766
+      ],
+      [
+       -27.3006,
+       25.8158
+      ],
+      [
+       -28.2045,
+       25.5494
+      ],
+      [
+       -29.1043,
+       25.2774
+      ],
+      [
+       -30.0,
+       25.0
+      ],
+      [
+       -30.9777,
+       24.8691
+      ],
+      [
+       -31.9533,
+       24.7319
+      ],
+      [
+       -32.9267,
+       24.5884
+      ],
+      [
+       -33.8978,
+       24.4386
+      ],
+      [
+       -34.8666,
+       24.2826
+      ],
+      [
+       -35.8329,
+       24.1206
+      ],
+      [
+       -36.7968,
+       23.9524
+      ],
+      [
+       -37.7581,
+       23.7783
+      ],
+      [
+       -38.7168,
+       23.5982
+      ],
+      [
+       -39.6728,
+       23.4122
+      ],
+      [
+       -40.6261,
+       23.2205
+      ],
+      [
+       -41.5766,
+       23.023
+      ],
+      [
+       -42.5243,
+       22.8199
+      ],
+      [
+       -43.4691,
+       22.6112
+      ],
+      [
+       -44.411,
+       22.3969
+      ],
+      [
+       -45.35,
+       22.1772
+      ],
+      [
+       -46.286,
+       21.9522
+      ],
+      [
+       -47.2191,
+       21.7219
+      ],
+      [
+       -48.1491,
+       21.4864
+      ],
+      [
+       -49.0761,
+       21.2457
+      ],
+      [
+       -50.0,
+       21.0
+      ],
+      [
+       -50.9308,
+       20.9141
+      ],
+      [
+       -51.8605,
+       20.8231
+      ],
+      [
+       -52.789,
+       20.7272
+      ],
+      [
+       -53.7164,
+       20.6263
+      ],
+      [
+       -54.6424,
+       20.5204
+      ],
+      [
+       -55.5672,
+       20.4096
+      ],
+      [
+       -56.4906,
+       20.294
+      ],
+      [
+       -57.4126,
+       20.1735
+      ],
+      [
+       -58.3332,
+       20.0482
+      ],
+      [
+       -59.2522,
+       19.9182
+      ],
+      [
+       -60.1697,
+       19.7835
+      ],
+      [
+       -61.0857,
+       19.644
+      ],
+      [
+       -62.0,
+       19.5
+      ],
+      [
+       -62.8233,
+       19.3373
+      ],
+      [
+       -63.645,
+       19.1709
+      ],
+      [
+       -64.4651,
+       19.0009
+      ],
+      [
+       -65.2834,
+       18.8272
+      ],
+      [
+       -66.1,
+       18.65
+      ],
+      [
+       -66.5495,
+       18.8255
+      ],
+      [
+       -67.0,
+       19.0
+      ],
+      [
+       -67.3006,
+       18.6502
+      ],
+      [
+       -67.6,
+       18.3
+      ],
+      [
+       -67.3987,
+       17.7002
+      ],
+      [
+       -67.1987,
+       17.1002
+      ],
+      [
+       -67.0,
+       16.5
+      ],
+      [
+       -67.0,
+       15.625
+      ],
+      [
+       -67.0,
+       14.75
+      ],
+      [
+       -67.0,
+       13.875
+      ],
+      [
+       -67.0,
+       13.0
+      ],
+      [
+       -66.9765,
+       12.2667
+      ],
+      [
+       -66.9532,
+       11.5333
+      ],
+      [
+       -66.93,
+       10.8
+      ],
+      [
+       -67.0713,
+       11.5501
+      ],
+      [
+       -67.2134,
+       12.3001
+      ],
+      [
+       -67.3563,
+       13.0501
+      ],
+      [
+       -67.5,
+       13.8
+      ],
+      [
+       -68.3978,
+       13.9467
+      ],
+      [
+       -69.2967,
+       14.09
+      ],
+      [
+       -70.1967,
+       14.2301
+      ],
+      [
+       -71.0978,
+       14.3667
+      ],
+      [
+       -72.0,
+       14.5
+      ],
+      [
+       -72.8482,
+       14.867
+      ],
+      [
+       -73.6993,
+       15.2308
+      ],
+      [
+       -74.5534,
+       15.5915
+      ],
+      [
+       -75.4104,
+       15.9488
+      ],
+      [
+       -76.2705,
+       16.3027
+      ],
+      [
+       -77.1337,
+       16.6531
+      ],
+      [
+       -78.0,
+       17.0
+      ],
+      [
+       -78.7595,
+       17.5044
+      ],
+      [
+       -79.5232,
+       18.0058
+      ],
+      [
+       -80.2913,
+       18.5043
+      ],
+      [
+       -81.0638,
+       18.9996
+      ],
+      [
+       -81.841,
+       19.4917
+      ],
+      [
+       -82.6228,
+       19.9805
+      ],
+      [
+       -83.4096,
+       20.4658
+      ],
+      [
+       -84.2012,
+       20.9476
+      ],
+      [
+       -84.998,
+       21.4257
+      ],
+      [
+       -85.8,
+       21.9
+      ],
+      [
+       -85.2041,
+       22.3689
+      ],
+      [
+       -84.6041,
+       22.8356
+      ],
+      [
+       -84.0,
+       23.3
+      ],
+      [
+       -83.1797,
+       23.2521
+      ],
+      [
+       -82.36,
+       23.2
+      ],
+      [
+       -83.1463,
+       23.1308
+      ],
+      [
+       -83.9317,
+       23.0578
+      ],
+      [
+       -84.7163,
+       22.9808
+      ],
+      [
+       -85.5,
+       22.9
+      ],
+      [
+       -86.3345,
+       22.8043
+      ],
+      [
+       -87.1679,
+       22.7043
+      ],
+      [
+       -88.0,
+       22.6
+      ],
+      [
+       -88.8026,
+       22.4559
+      ],
+      [
+       -89.6034,
+       22.3078
+      ],
+      [
+       -90.4026,
+       22.1559
+      ],
+      [
+       -91.2,
+       22.0
+      ],
+      [
+       -91.3008,
+       21.4001
+      ],
+      [
+       -91.4008,
+       20.8001
+      ],
+      [
+       -91.5,
+       20.2
+      ],
+      [
+       -90.75,
+       19.85
+      ]
+     ]
+    },
+    "salvanyroute": {
+     "active": true,
+     "line": [
+      [
+       -66.93,
+       10.6
+      ],
+      [
+       -67.1552,
+       10.3719
+      ],
+      [
+       -67.3801,
+       10.1436
+      ],
+      [
+       -67.6047,
+       9.9152
+      ],
+      [
+       -67.829,
+       9.6866
+      ],
+      [
+       -68.053,
+       9.4579
+      ],
+      [
+       -68.2766,
+       9.229
+      ],
+      [
+       -68.5,
+       9.0
+      ],
+      [
+       -68.8193,
+       8.8649
+      ],
+      [
+       -69.1384,
+       8.7296
+      ],
+      [
+       -69.4572,
+       8.594
+      ],
+      [
+       -69.7758,
+       8.4581
+      ],
+      [
+       -70.0942,
+       8.322
+      ],
+      [
+       -70.4124,
+       8.1856
+      ],
+      [
+       -70.7303,
+       8.0489
+      ],
+      [
+       -71.0481,
+       7.9121
+      ],
+      [
+       -71.3656,
+       7.7749
+      ],
+      [
+       -71.6829,
+       7.6376
+      ],
+      [
+       -72.0,
+       7.5
+      ],
+      [
+       -72.2095,
+       7.2157
+      ],
+      [
+       -72.4186,
+       6.9313
+      ],
+      [
+       -72.6276,
+       6.6468
+      ],
+      [
+       -72.8363,
+       6.3622
+      ],
+      [
+       -73.0448,
+       6.0775
+      ],
+      [
+       -73.253,
+       5.7927
+      ],
+      [
+       -73.461,
+       5.5079
+      ],
+      [
+       -73.6689,
+       5.223
+      ],
+      [
+       -73.8765,
+       4.938
+      ],
+      [
+       -74.084,
+       4.653
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "pacific-1805",
+   "title": "To Manila, Macao and Canton",
+   "time": "1805-1806",
+   "narrative": "In New Spain Balmis took on 25 more orphans to keep the vaccine alive across the Pacific. In the Philippines the Catholic church was at first reluctant, until Governor-General Rafael Aguilar set an example by having his five children vaccinated. Balmis then sent most of the expedition back to New Spain and went on to China, where he visited Macao and Canton. The mission had reached the far side of the world, the vaccine carried as live infection in the arms of children.",
+   "positions": {
+    "salvany": {
+     "state": "hidden"
+    },
+    "balmis": {
+     "state": "hidden",
+     "at": [
+      113.259,
+      23.129
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "balmis",
+     "type": "sail",
+     "path": [
+      [
+       -99.894,
+       16.868
+      ],
+      [
+       -99.95,
+       16.78
+      ],
+      [
+       -110.0,
+       14.5
+      ],
+      [
+       -130.0,
+       13.5
+      ],
+      [
+       -150.0,
+       13.0
+      ],
+      [
+       -170.0,
+       13.0
+      ],
+      [
+       -179.0,
+       13.0
+      ],
+      [
+       179.0,
+       13.0
+      ],
+      [
+       165.0,
+       12.5
+      ],
+      [
+       150.0,
+       11.5
+      ],
+      [
+       138.0,
+       11.5
+      ],
+      [
+       128.0,
+       13.0
+      ],
+      [
+       124.3,
+       12.6
+      ],
+      [
+       123.2,
+       12.7
+      ],
+      [
+       122.3,
+       12.85
+      ],
+      [
+       121.7,
+       13.05
+      ],
+      [
+       121.1,
+       13.62
+      ],
+      [
+       120.55,
+       13.65
+      ],
+      [
+       120.2,
+       14.1
+      ],
+      [
+       120.6,
+       14.35
+      ],
+      [
+       120.0,
+       14.2
+      ],
+      [
+       119.5,
+       15.0
+      ],
+      [
+       119.3,
+       16.5
+      ],
+      [
+       118.5,
+       18.5
+      ],
+      [
+       116.5,
+       20.5
+      ],
+      [
+       113.8,
+       21.8
+      ],
+      [
+       113.55,
+       22.2
+      ],
+      [
+       113.259,
+       23.129
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1805,
+    "end": {
+     "year": 1806
+    }
+   },
+   "camera": {
+    "center": [
+     150.0,
+     18.0
+    ],
+    "zoom": 2.4
+   },
+   "entities": [
+    {
+     "name": "Royal Philanthropic Vaccine Expedition",
+     "wikidata": "Q1217655",
+     "role": "the Spanish mission"
+    },
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "show": true
+    }
+   ],
+   "features": {
+    "mexico": {
+     "active": true
+    },
+    "acapulco": {
+     "active": true
+    },
+    "manila": {
+     "active": true
+    },
+    "macau": {
+     "active": true
+    },
+    "canton": {
+     "active": true
+    },
+    "mexicoroute": {
+     "active": true,
+     "line": [
+      [
+       -90.537,
+       19.844
+      ],
+      [
+       -90.8022,
+       19.6406
+      ],
+      [
+       -91.0667,
+       19.4368
+      ],
+      [
+       -91.3305,
+       19.2327
+      ],
+      [
+       -91.5937,
+       19.0281
+      ],
+      [
+       -91.8562,
+       18.8232
+      ],
+      [
+       -92.1181,
+       18.618
+      ],
+      [
+       -92.3793,
+       18.4123
+      ],
+      [
+       -92.64,
+       18.2063
+      ],
+      [
+       -92.9,
+       18.0
+      ],
+      [
+       -93.218,
+       18.1224
+      ],
+      [
+       -93.5364,
+       18.2443
+      ],
+      [
+       -93.8553,
+       18.3656
+      ],
+      [
+       -94.1746,
+       18.4865
+      ],
+      [
+       -94.4944,
+       18.6068
+      ],
+      [
+       -94.8146,
+       18.7265
+      ],
+      [
+       -95.1353,
+       18.8457
+      ],
+      [
+       -95.4564,
+       18.9644
+      ],
+      [
+       -95.778,
+       19.0825
+      ],
+      [
+       -96.1,
+       19.2
+      ],
+      [
+       -96.4786,
+       19.2319
+      ],
+      [
+       -96.8574,
+       19.2629
+      ],
+      [
+       -97.2364,
+       19.2932
+      ],
+      [
+       -97.6154,
+       19.3228
+      ],
+      [
+       -97.9946,
+       19.3515
+      ],
+      [
+       -98.374,
+       19.3795
+      ],
+      [
+       -98.7534,
+       19.4066
+      ],
+      [
+       -99.133,
+       19.433
+      ],
+      [
+       -99.1499,
+       19.0748
+      ],
+      [
+       -99.1666,
+       18.7165
+      ],
+      [
+       -99.1834,
+       18.3583
+      ],
+      [
+       -99.2,
+       18.0
+      ],
+      [
+       -99.3743,
+       17.7172
+      ],
+      [
+       -99.5481,
+       17.4343
+      ],
+      [
+       -99.7213,
+       17.1512
+      ],
+      [
+       -99.894,
+       16.868
+      ]
+     ]
+    },
+    "pacificroute": {
+     "active": true,
+     "line": [
+      [
+       -99.95,
+       16.78
+      ],
+      [
+       -100.796,
+       16.608
+      ],
+      [
+       -101.6405,
+       16.4325
+      ],
+      [
+       -102.4835,
+       16.2537
+      ],
+      [
+       -103.3249,
+       16.0715
+      ],
+      [
+       -104.1648,
+       15.886
+      ],
+      [
+       -105.0031,
+       15.6974
+      ],
+      [
+       -105.8398,
+       15.5055
+      ],
+      [
+       -106.675,
+       15.3105
+      ],
+      [
+       -107.5086,
+       15.1124
+      ],
+      [
+       -108.3406,
+       14.9112
+      ],
+      [
+       -109.1711,
+       14.7071
+      ],
+      [
+       -110.0,
+       14.5
+      ],
+      [
+       -110.912,
+       14.4909
+      ],
+      [
+       -111.8238,
+       14.4783
+      ],
+      [
+       -112.7356,
+       14.4621
+      ],
+      [
+       -113.6472,
+       14.4425
+      ],
+      [
+       -114.5586,
+       14.4193
+      ],
+      [
+       -115.4699,
+       14.3927
+      ],
+      [
+       -116.3809,
+       14.3625
+      ],
+      [
+       -117.2916,
+       14.3289
+      ],
+      [
+       -118.202,
+       14.2918
+      ],
+      [
+       -119.1122,
+       14.2513
+      ],
+      [
+       -120.022,
+       14.2073
+      ],
+      [
+       -120.9314,
+       14.1599
+      ],
+      [
+       -121.8404,
+       14.109
+      ],
+      [
+       -122.7491,
+       14.0547
+      ],
+      [
+       -123.6572,
+       13.9971
+      ],
+      [
+       -124.5649,
+       13.9361
+      ],
+      [
+       -125.4721,
+       13.8717
+      ],
+      [
+       -126.3788,
+       13.8039
+      ],
+      [
+       -127.285,
+       13.7329
+      ],
+      [
+       -128.1906,
+       13.6585
+      ],
+      [
+       -129.0956,
+       13.5809
+      ],
+      [
+       -130.0,
+       13.5
+      ],
+      [
+       -130.91,
+       13.5116
+      ],
+      [
+       -131.8201,
+       13.5199
+      ],
+      [
+       -132.7303,
+       13.525
+      ],
+      [
+       -133.6405,
+       13.5267
+      ],
+      [
+       -134.5507,
+       13.5252
+      ],
+      [
+       -135.4608,
+       13.5204
+      ],
+      [
+       -136.3709,
+       13.5123
+      ],
+      [
+       -137.281,
+       13.5009
+      ],
+      [
+       -138.1909,
+       13.4862
+      ],
+      [
+       -139.1007,
+       13.4683
+      ],
+      [
+       -140.0104,
+       13.447
+      ],
+      [
+       -140.9199,
+       13.4225
+      ],
+      [
+       -141.8292,
+       13.3948
+      ],
+      [
+       -142.7382,
+       13.3638
+      ],
+      [
+       -143.6471,
+       13.3296
+      ],
+      [
+       -144.5556,
+       13.2921
+      ],
+      [
+       -145.4639,
+       13.2514
+      ],
+      [
+       -146.3718,
+       13.2075
+      ],
+      [
+       -147.2794,
+       13.1604
+      ],
+      [
+       -148.1867,
+       13.1101
+      ],
+      [
+       -149.0935,
+       13.0566
+      ],
+      [
+       -150.0,
+       13.0
+      ],
+      [
+       -150.9083,
+       13.0335
+      ],
+      [
+       -151.8168,
+       13.0639
+      ],
+      [
+       -152.7255,
+       13.0911
+      ],
+      [
+       -153.6344,
+       13.1151
+      ],
+      [
+       -154.5434,
+       13.1359
+      ],
+      [
+       -155.4527,
+       13.1535
+      ],
+      [
+       -156.362,
+       13.1679
+      ],
+      [
+       -157.2714,
+       13.1791
+      ],
+      [
+       -158.1809,
+       13.1872
+      ],
+      [
+       -159.0904,
+       13.192
+      ],
+      [
+       -160.0,
+       13.1936
+      ],
+      [
+       -160.9096,
+       13.192
+      ],
+      [
+       -161.8191,
+       13.1872
+      ],
+      [
+       -162.7286,
+       13.1791
+      ],
+      [
+       -163.638,
+       13.1679
+      ],
+      [
+       -164.5473,
+       13.1535
+      ],
+      [
+       -165.4566,
+       13.1359
+      ],
+      [
+       -166.3656,
+       13.1151
+      ],
+      [
+       -167.2745,
+       13.0911
+      ],
+      [
+       -168.1832,
+       13.0639
+      ],
+      [
+       -169.0917,
+       13.0335
+      ],
+      [
+       -170.0,
+       13.0
+      ],
+      [
+       -170.8999,
+       13.014
+      ],
+      [
+       -171.7998,
+       13.0248
+      ],
+      [
+       -172.6998,
+       13.0326
+      ],
+      [
+       -173.5999,
+       13.0373
+      ],
+      [
+       -174.5,
+       13.0388
+      ],
+      [
+       -175.4001,
+       13.0373
+      ],
+      [
+       -176.3002,
+       13.0326
+      ],
+      [
+       -177.2002,
+       13.0248
+      ],
+      [
+       -178.1001,
+       13.014
+      ],
+      [
+       -179.0,
+       13.0
+      ],
+      [
+       -179.8901,
+       12.9978
+      ],
+      [
+       179.2199,
+       12.9925
+      ],
+      [
+       178.3299,
+       12.9842
+      ],
+      [
+       177.4399,
+       12.9729
+      ],
+      [
+       176.5501,
+       12.9586
+      ],
+      [
+       175.6603,
+       12.9413
+      ],
+      [
+       174.7708,
+       12.9209
+      ],
+      [
+       173.8813,
+       12.8975
+      ],
+      [
+       172.992,
+       12.8711
+      ],
+      [
+       172.103,
+       12.8418
+      ],
+      [
+       171.2141,
+       12.8094
+      ],
+      [
+       170.3255,
+       12.7741
+      ],
+      [
+       169.4372,
+       12.7358
+      ],
+      [
+       168.5491,
+       12.6945
+      ],
+      [
+       167.6613,
+       12.6503
+      ],
+      [
+       166.7739,
+       12.6031
+      ],
+      [
+       165.8868,
+       12.553
+      ],
+      [
+       165.0,
+       12.5
+      ],
+      [
+       164.1149,
+       12.4637
+      ],
+      [
+       163.23,
+       12.4245
+      ],
+      [
+       162.3455,
+       12.3825
+      ],
+      [
+       161.4612,
+       12.3376
+      ],
+      [
+       160.5772,
+       12.2899
+      ],
+      [
+       159.6936,
+       12.2393
+      ],
+      [
+       158.8103,
+       12.1859
+      ],
+      [
+       157.9273,
+       12.1297
+      ],
+      [
+       157.0448,
+       12.0707
+      ],
+      [
+       156.1626,
+       12.0089
+      ],
+      [
+       155.2809,
+       11.9443
+      ],
+      [
+       154.3996,
+       11.877
+      ],
+      [
+       153.5187,
+       11.807
+      ],
+      [
+       152.6383,
+       11.7343
+      ],
+      [
+       151.7584,
+       11.6589
+      ],
+      [
+       150.8789,
+       11.5808
+      ],
+      [
+       150.0,
+       11.5
+      ],
+      [
+       149.1431,
+       11.5163
+      ],
+      [
+       148.286,
+       11.5302
+      ],
+      [
+       147.4289,
+       11.5415
+      ],
+      [
+       146.5717,
+       11.5503
+      ],
+      [
+       145.7145,
+       11.5566
+      ],
+      [
+       144.8573,
+       11.5604
+      ],
+      [
+       144.0,
+       11.5616
+      ],
+      [
+       143.1427,
+       11.5604
+      ],
+      [
+       142.2855,
+       11.5566
+      ],
+      [
+       141.4283,
+       11.5503
+      ],
+      [
+       140.5711,
+       11.5415
+      ],
+      [
+       139.714,
+       11.5302
+      ],
+      [
+       138.8569,
+       11.5163
+      ],
+      [
+       138.0,
+       11.5
+      ],
+      [
+       137.0957,
+       11.6511
+      ],
+      [
+       136.1904,
+       11.7993
+      ],
+      [
+       135.2841,
+       11.9447
+      ],
+      [
+       134.3769,
+       12.0872
+      ],
+      [
+       133.4687,
+       12.2267
+      ],
+      [
+       132.5596,
+       12.3633
+      ],
+      [
+       131.6495,
+       12.4968
+      ],
+      [
+       130.7385,
+       12.6273
+      ],
+      [
+       129.8266,
+       12.7547
+      ],
+      [
+       128.9137,
+       12.8789
+      ],
+      [
+       128.0,
+       13.0
+      ],
+      [
+       127.2591,
+       12.9241
+      ],
+      [
+       126.5186,
+       12.8462
+      ],
+      [
+       125.7786,
+       12.7662
+      ],
+      [
+       125.0391,
+       12.6841
+      ],
+      [
+       124.3,
+       12.6
+      ],
+      [
+       123.7501,
+       12.6506
+      ],
+      [
+       123.2,
+       12.7
+      ],
+      [
+       122.3,
+       12.85
+      ],
+      [
+       121.7,
+       13.05
+      ],
+      [
+       121.1,
+       13.62
+      ],
+      [
+       120.55,
+       13.65
+      ],
+      [
+       120.2,
+       14.1
+      ],
+      [
+       120.6,
+       14.35
+      ],
+      [
+       120.0,
+       14.2
+      ],
+      [
+       119.7505,
+       14.6001
+      ],
+      [
+       119.5,
+       15.0
+      ],
+      [
+       119.4004,
+       15.75
+      ],
+      [
+       119.3,
+       16.5
+      ],
+      [
+       119.0353,
+       17.167
+      ],
+      [
+       118.7686,
+       17.8337
+      ],
+      [
+       118.5,
+       18.5
+      ],
+      [
+       118.0046,
+       19.002
+      ],
+      [
+       117.5062,
+       19.5027
+      ],
+      [
+       117.0047,
+       20.0021
+      ],
+      [
+       116.5,
+       20.5
+      ],
+      [
+       115.8294,
+       20.829
+      ],
+      [
+       115.1559,
+       21.1554
+      ],
+      [
+       114.4795,
+       21.479
+      ],
+      [
+       113.8,
+       21.8
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "return-1806",
+   "title": "Home by Saint Helena",
+   "time": "1806",
+   "narrative": "On the way back to Spain in 1806 Balmis vaccinated the people of the British colony of Saint Helena, even though Britain and Spain were at war. The mission ran from 1803 to 1806, three years in all. The vaccine had been carried to the Canary Islands, Puerto Rico, Venezuela, Colombia, Ecuador, Peru, Mexico, the Philippines and China. Spanish governors and doctors afterwards used enslaved girls to move the virus between islands, taking lymph from them to inoculate local people.",
+   "positions": {
+    "balmis": {
+     "at": [
+      -5.716,
+      -15.928
+     ]
+    }
+   },
+   "date": {
+    "year": 1806
+   },
+   "camera": {
+    "center": [
+     -5.0,
+     -10.0
+    ],
+    "zoom": 3.2
+   },
+   "entities": [
+    {
+     "name": "Royal Philanthropic Vaccine Expedition",
+     "wikidata": "Q1217655",
+     "role": "the Spanish mission"
+    },
+    {
+     "name": "Britain",
+     "wikidata": "Q174193",
+     "role": "held Saint Helena",
+     "show": false
+    }
+   ],
+   "features": {
+    "sthelena": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "thurgau-1806",
+   "title": "The first compulsory law",
+   "time": "26 March 1806",
+   "narrative": "On 26 March 1806 the Swiss canton of Thurgau became the first state in the world to make smallpox vaccination compulsory, by order of the cantonal councillor Jakob Christoph Scherb. Napoleon, for his part, was an early supporter and ordered army recruits to be vaccinated, with a programme for the French army and the Imperial Guard.",
+   "date": {
+    "year": 1806,
+    "month": 3
+   },
+   "camera": {
+    "center": [
+     8.9,
+     47.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "First French Empire",
+     "wikidata": "Q71084",
+     "role": "vaccinated its army",
+     "show": true
+    }
+   ],
+   "features": {
+    "frauenfeld": {
+     "active": true,
+     "state": "new"
+    }
+   }
+  },
+  {
+   "id": "mandates-1806",
+   "title": "Lucca and Bavaria follow",
+   "time": "December 1806 - 1807",
+   "narrative": "On 25 December 1806 Elisa Bonaparte issued a similar order for her Principality of Lucca and Piombino. Bavaria brought in a comparable measure on 26 August 1807. Lucca was a client state of Napoleonic France. In England compulsory infant vaccination came much later, with the Vaccination Act 1853. By 1871 parents could be fined for non-compliance and then imprisoned for non-payment, which intensified opposition, and further acts allowed exemption in 1898 and 1907.",
+   "date": {
+    "year": 1806,
+    "month": 12,
+    "end": {
+     "year": 1807,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     10.5,
+     46.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Principality of Lucca and Piombino",
+     "wikidata": "Q1995553",
+     "role": "ruled by Elisa Bonaparte",
+     "show": true
+    }
+   ],
+   "features": {
+    "lucca": {
+     "active": true,
+     "state": "new"
+    },
+    "munich": {
+     "active": true,
+     "state": "new"
+    }
+   }
+  },
+  {
+   "id": "baden-1809",
+   "title": "Baden and Massachusetts",
+   "time": "1809",
+   "narrative": "In 1809 Baden followed with a compulsory measure, and in the United States Massachusetts became the first state to impose compulsory vaccination. The United States regulated the matter state by state: sequences of compulsion, opposition and repeal followed, and by 1930 infant vaccination was compulsory in ten states, including Massachusetts. Prussia acted in 1815 and Sweden in 1816, beyond this story's first years, but the pattern of a state-enforced vaccine was by now set on both sides of the Atlantic.",
+   "date": {
+    "year": 1809
+   },
+   "camera": {
+    "center": [
+     -30.0,
+     46.0
+    ],
+    "zoom": 2.8
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    }
+   ],
+   "features": {
+    "boston": {
+     "state": "new"
+    }
+   }
+  },
+  {
+   "id": "andes-1810",
+   "title": "Salvany's long road",
+   "time": "1810",
+   "narrative": "José Salvany, the deputy surgeon, went toward today's Colombia and the Viceroyalty of Peru (Ecuador, Peru, Chile and Bolivia), taking the vaccine to the west and east coasts of Spanish South America. The voyage of his party lasted seven years and cost him his life: he died in 1810 at Cochabamba. The Venezuelan poet Andrés Bello wrote an ode to Balmis. The expedition's work thus did not end with Balmis's return in 1806; it had also carried translations of a treatise on the vaccine for the local vaccine commissions that were to be founded.",
+   "positions": {
+    "salvany": {
+     "at": [
+      -66.168,
+      -17.401
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "salvany",
+     "type": "march",
+     "path": [
+      [
+       -74.084,
+       4.653
+      ],
+      [
+       -76.0,
+       2.0
+      ],
+      [
+       -78.5,
+       -0.2
+      ],
+      [
+       -79.5,
+       -5.0
+      ],
+      [
+       -77.031,
+       -12.046
+      ],
+      [
+       -72.0,
+       -14.0
+      ],
+      [
+       -69.0,
+       -16.5
+      ],
+      [
+       -66.168,
+       -17.401
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1810
+   },
+   "camera": {
+    "center": [
+     -74.0,
+     -6.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Royal Philanthropic Vaccine Expedition",
+     "wikidata": "Q1217655",
+     "role": "the Spanish mission"
+    },
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "show": true
+    }
+   ],
+   "features": {
+    "lima": {
+     "active": true
+    },
+    "cochabamba": {
+     "active": true
+    },
+    "salvanyroute": {
+     "line": [
+      [
+       -66.93,
+       10.6
+      ],
+      [
+       -67.1552,
+       10.3719
+      ],
+      [
+       -67.3801,
+       10.1436
+      ],
+      [
+       -67.6047,
+       9.9152
+      ],
+      [
+       -67.829,
+       9.6866
+      ],
+      [
+       -68.053,
+       9.4579
+      ],
+      [
+       -68.2766,
+       9.229
+      ],
+      [
+       -68.5,
+       9.0
+      ],
+      [
+       -68.8193,
+       8.8649
+      ],
+      [
+       -69.1384,
+       8.7296
+      ],
+      [
+       -69.4572,
+       8.594
+      ],
+      [
+       -69.7758,
+       8.4581
+      ],
+      [
+       -70.0942,
+       8.322
+      ],
+      [
+       -70.4124,
+       8.1856
+      ],
+      [
+       -70.7303,
+       8.0489
+      ],
+      [
+       -71.0481,
+       7.9121
+      ],
+      [
+       -71.3656,
+       7.7749
+      ],
+      [
+       -71.6829,
+       7.6376
+      ],
+      [
+       -72.0,
+       7.5
+      ],
+      [
+       -72.2095,
+       7.2157
+      ],
+      [
+       -72.4186,
+       6.9313
+      ],
+      [
+       -72.6276,
+       6.6468
+      ],
+      [
+       -72.8363,
+       6.3622
+      ],
+      [
+       -73.0448,
+       6.0775
+      ],
+      [
+       -73.253,
+       5.7927
+      ],
+      [
+       -73.461,
+       5.5079
+      ],
+      [
+       -73.6689,
+       5.223
+      ],
+      [
+       -73.8765,
+       4.938
+      ],
+      [
+       -74.084,
+       4.653
+      ],
+      [
+       -74.2761,
+       4.3879
+      ],
+      [
+       -74.4681,
+       4.1227
+      ],
+      [
+       -74.6599,
+       3.8575
+      ],
+      [
+       -74.8517,
+       3.5923
+      ],
+      [
+       -75.0433,
+       3.327
+      ],
+      [
+       -75.2348,
+       3.0616
+      ],
+      [
+       -75.4262,
+       2.7963
+      ],
+      [
+       -75.6176,
+       2.5309
+      ],
+      [
+       -75.8088,
+       2.2654
+      ],
+      [
+       -76.0,
+       2.0
+      ],
+      [
+       -76.2502,
+       1.7801
+      ],
+      [
+       -76.5003,
+       1.5602
+      ],
+      [
+       -76.7504,
+       1.3402
+      ],
+      [
+       -77.0004,
+       1.1202
+      ],
+      [
+       -77.2504,
+       0.9002
+      ],
+      [
+       -77.5003,
+       0.6802
+      ],
+      [
+       -77.7503,
+       0.4602
+      ],
+      [
+       -78.0002,
+       0.2401
+      ],
+      [
+       -78.2501,
+       0.0201
+      ],
+      [
+       -78.5,
+       -0.2
+      ],
+      [
+       -78.5712,
+       -0.5429
+      ],
+      [
+       -78.6425,
+       -0.8858
+      ],
+      [
+       -78.7138,
+       -1.2286
+      ],
+      [
+       -78.785,
+       -1.5715
+      ],
+      [
+       -78.8563,
+       -1.9144
+      ],
+      [
+       -78.9277,
+       -2.2572
+      ],
+      [
+       -78.999,
+       -2.6001
+      ],
+      [
+       -79.0705,
+       -2.943
+      ],
+      [
+       -79.1419,
+       -3.2858
+      ],
+      [
+       -79.2134,
+       -3.6287
+      ],
+      [
+       -79.285,
+       -3.9715
+      ],
+      [
+       -79.3566,
+       -4.3143
+      ],
+      [
+       -79.4283,
+       -4.6572
+      ],
+      [
+       -79.5,
+       -5.0
+      ],
+      [
+       -79.3842,
+       -5.3358
+      ],
+      [
+       -79.2683,
+       -5.6716
+      ],
+      [
+       -79.1523,
+       -6.0074
+      ],
+      [
+       -79.0361,
+       -6.3432
+      ],
+      [
+       -78.9198,
+       -6.6789
+      ],
+      [
+       -78.8033,
+       -7.0146
+      ],
+      [
+       -78.6866,
+       -7.3503
+      ],
+      [
+       -78.5698,
+       -7.686
+      ],
+      [
+       -78.4528,
+       -8.0216
+      ],
+      [
+       -78.3356,
+       -8.3572
+      ],
+      [
+       -78.2182,
+       -8.6927
+      ],
+      [
+       -78.1005,
+       -9.0282
+      ],
+      [
+       -77.9827,
+       -9.3637
+      ],
+      [
+       -77.8646,
+       -9.6992
+      ],
+      [
+       -77.7463,
+       -10.0345
+      ],
+      [
+       -77.6278,
+       -10.3699
+      ],
+      [
+       -77.509,
+       -10.7052
+      ],
+      [
+       -77.3899,
+       -11.0405
+      ],
+      [
+       -77.2705,
+       -11.3757
+      ],
+      [
+       -77.1509,
+       -11.7109
+      ],
+      [
+       -77.031,
+       -12.046
+      ],
+      [
+       -76.698,
+       -12.1792
+      ],
+      [
+       -76.3647,
+       -12.312
+      ],
+      [
+       -76.0311,
+       -12.4444
+      ],
+      [
+       -75.6971,
+       -12.5764
+      ],
+      [
+       -75.3628,
+       -12.708
+      ],
+      [
+       -75.0281,
+       -12.8392
+      ],
+      [
+       -74.6931,
+       -12.9699
+      ],
+      [
+       -74.3577,
+       -13.1002
+      ],
+      [
+       -74.022,
+       -13.2301
+      ],
+      [
+       -73.6859,
+       -13.3596
+      ],
+      [
+       -73.3494,
+       -13.4885
+      ],
+      [
+       -73.0126,
+       -13.6171
+      ],
+      [
+       -72.6755,
+       -13.7452
+      ],
+      [
+       -72.3379,
+       -13.8728
+      ],
+      [
+       -72.0,
+       -14.0
+      ],
+      [
+       -71.7302,
+       -14.2289
+      ],
+      [
+       -71.4598,
+       -14.4574
+      ],
+      [
+       -71.1888,
+       -14.6857
+      ],
+      [
+       -70.9173,
+       -14.9137
+      ],
+      [
+       -70.6452,
+       -15.1413
+      ],
+      [
+       -70.3725,
+       -15.3686
+      ],
+      [
+       -70.0992,
+       -15.5956
+      ],
+      [
+       -69.8254,
+       -15.8222
+      ],
+      [
+       -69.5509,
+       -16.0485
+      ],
+      [
+       -69.2758,
+       -16.2744
+      ],
+      [
+       -69.0,
+       -16.5
+      ],
+      [
+       -68.6475,
+       -16.6147
+      ],
+      [
+       -68.2945,
+       -16.7289
+      ],
+      [
+       -67.9412,
+       -16.8424
+      ],
+      [
+       -67.5874,
+       -16.9554
+      ],
+      [
+       -67.2332,
+       -17.0677
+      ],
+      [
+       -66.8786,
+       -17.1794
+      ],
+      [
+       -66.5235,
+       -17.2905
+      ],
+      [
+       -66.168,
+       -17.401
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "eradication",
+   "title": "Smallpox ends",
+   "time": "1967-1980",
+   "narrative": "From 1967 a World Health Organization unit headed by Donald Henderson ran an international search for outbreaks backed by vaccination. The last case in the Americas was in Brazil in 1971, in south-east Asia in Indonesia in 1972, and on the Indian subcontinent in Bangladesh in 1975. After two years of intensive searching, the last endemic case anywhere occurred in Somalia in October 1977. A global commission concluded in December 1979 that smallpox had been eradicated, and the WHO General Assembly endorsed that conclusion in May 1980. It remains the only human disease to have been eradicated.",
+   "date": {
+    "year": 1967,
+    "end": {
+     "year": 1980,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     45.0,
+     5.0
+    ],
+    "zoom": 3.6
+   },
+   "entities": [
+    {
+     "name": "Donald A. Henderson",
+     "wikidata": "Q1239660",
+     "role": "headed the WHO unit"
+    },
+    {
+     "name": "Smallpox vaccine",
+     "wikidata": "Q1037810",
+     "show": false
+    }
+   ],
+   "features": {
+    "somalia": {
+     "active": true,
+     "state": "recovered",
+     "area": [
+      [
+       45.7813,
+       1.9379
+      ],
+      [
+       45.5776,
+       1.6519
+      ],
+      [
+       45.3195,
+       1.5859
+      ],
+      [
+       45.1459,
+       1.6303
+      ],
+      [
+       44.2631,
+       2.3018
+      ],
+      [
+       44.1543,
+       2.5371
+      ],
+      [
+       44.1936,
+       2.7933
+      ],
+      [
+       44.368,
+       2.9853
+      ],
+      [
+       45.3682,
+       3.5855
+      ],
+      [
+       45.5316,
+       3.6444
+      ],
+      [
+       45.7878,
+       3.6087
+      ],
+      [
+       45.982,
+       3.4382
+      ],
+      [
+       46.0502,
+       3.1892
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

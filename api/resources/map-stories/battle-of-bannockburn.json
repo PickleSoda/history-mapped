@@ -1,0 +1,2036 @@
+{
+ "schema": 2,
+ "slug": "battle-of-bannockburn",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Bannockburn",
+  "wikidata": "Q222520"
+ },
+ "title": "Battle of Bannockburn",
+ "date_label": "23-24 June 1314",
+ "year": 1314,
+ "intro": "In June 1314 Edward II led the largest English army ever to enter Scotland north to relieve Stirling Castle, an English-held royal fortress that the Scottish army was besieging. Bruce held a position in the New Park, wooded ground south of the town, and organised his men in four divisions of pikemen. On the first day a series of skirmishes went the Scots' way, including the death of Henry de Bohun at Bruce's hand. That night the English camped on the wet carse beyond the Bannock Burn. At dawn the Scots advanced instead of waiting, hemmed the English cavalry against the burn and routed them. The victory was a turning point in the war: by 1315 only Berwick lay outside Bruce's control, and in 1328 England recognised Scottish independence.",
+ "outcome": "Decisive Scottish victory; Edward II fled, Stirling Castle surrendered and the English were driven from the field with heavy losses.",
+ "uncertainty": "The site is disputed: most modern historians reject the traditional site of the first day; for the second day the candidates are the Dryfield south of Balquhiderock Wood and the Carse of Balquhiderock (the Wetfield) to its north, which the National Trust for Scotland accepts as most likely. The fighting probably ended on the carse. All unit positions are reconstructed. The Scots are put at 5,000 to 8,000, 5,500 to 6,500, 6,000, or about 7,000 with no more than 500 mounted. The English are put at 20,000 to 25,000 or 15,000 to 20,000; Edward is said to have summoned 25,000 infantry and 2,000 horses, or requested 2,000 heavy cavalry and 13,000 infantry, of whom no more than half the infantry is estimated to have arrived. Modern researchers put the English at one and a half to three times the Scots; another estimate makes the Scots roughly a quarter of the English. Contemporary English accounts give three Scottish divisions; Barbour and traditional Scottish accounts give four. Scottish losses are presumed, at around 100 by one estimate. Bohun is called Hereford's nephew and also his cousin; the Vita Edwardi Secundi tells his death differently. Edward reportedly accused Gloucester of cowardice; elsewhere the younger men around the king called his advice cowardly and, in the Vita, Edward accused him of treason. The Vita has Gloucester unhorsed while fending off Scottish attacks and killed when his men failed to rescue him. The English route and the Scottish camps are conjectural.",
+ "sources": [
+  {
+   "title": "Battle of Bannockburn",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Bannockburn",
+   "kind": "web"
+  },
+  {
+   "title": "Vita Edwardi Secundi",
+   "url": "https://en.wikipedia.org/wiki/Vita_Edwardi_Secundi",
+   "kind": "primary"
+  }
+ ],
+ "sides": [
+  {
+   "id": "scots",
+   "name": "Kingdom of Scotland",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Kingdom of Scotland",
+    "wikidata": "Q230791"
+   },
+   "commanders": [
+    {
+     "name": "Robert the Bruce",
+     "wikidata": "Q187312",
+     "role": "King of Scots"
+    },
+    {
+     "name": "Edward Bruce",
+     "wikidata": "Q385362",
+     "role": "division commander"
+    },
+    {
+     "name": "Thomas Randolph, Earl of Moray",
+     "wikidata": "Q1685918",
+     "role": "division commander"
+    },
+    {
+     "name": "James Douglas",
+     "wikidata": "Q648516",
+     "role": "division commander"
+    },
+    {
+     "name": "Walter Stewart",
+     "wikidata": "Q1100898",
+     "role": "nominal head of a division"
+    },
+    {
+     "name": "Robert Keith",
+     "wikidata": "Q7345780",
+     "role": "marischal, cavalry"
+    }
+   ],
+   "strength": "c. 5,000-8,000 (estimates vary)",
+   "losses": "light; only two knights are recorded among the dead"
+  },
+  {
+   "id": "english",
+   "name": "Kingdom of England",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Kingdom of England",
+    "wikidata": "Q179876"
+   },
+   "commanders": [
+    {
+     "name": "Edward II",
+     "wikidata": "Q5236",
+     "role": "King of England"
+    },
+    {
+     "name": "Earl of Hereford",
+     "wikidata": "Q2527958",
+     "role": "vanguard"
+    },
+    {
+     "name": "Earl of Gloucester",
+     "wikidata": "Q2002601",
+     "role": "vanguard; killed"
+    },
+    {
+     "name": "Earl of Pembroke",
+     "wikidata": "Q1247422",
+     "role": "led the king from the field"
+    },
+    {
+     "name": "Robert de Clifford",
+     "wikidata": "Q7351392",
+     "role": "cavalry detachment; killed"
+    },
+    {
+     "name": "Henry de Beaumont",
+     "wikidata": "Q645900",
+     "role": "cavalry detachment"
+    }
+   ],
+   "strength": "c. 20,000-25,000 (estimates vary)",
+   "losses": "Walsingham gives 700 men-at-arms killed and 500 spared for ransom; Reese doubts that even a third of the foot soldiers returned to England"
+  }
+ ],
+ "units": [
+  {
+   "id": "s-bruce",
+   "side": "scots",
+   "kind": "pikemen",
+   "label": "Bruce's division"
+  },
+  {
+   "id": "s-edward",
+   "side": "scots",
+   "kind": "pikemen",
+   "label": "Edward Bruce's division"
+  },
+  {
+   "id": "s-moray",
+   "side": "scots",
+   "kind": "pikemen",
+   "label": "Randolph's division"
+  },
+  {
+   "id": "s-douglas",
+   "side": "scots",
+   "kind": "pikemen",
+   "label": "Douglas and Stewart"
+  },
+  {
+   "id": "s-keith",
+   "side": "scots",
+   "kind": "cavalry",
+   "label": "Keith's horse",
+   "strength": "c. 500"
+  },
+  {
+   "id": "s-robert",
+   "side": "scots",
+   "kind": "commander",
+   "label": "Robert the Bruce"
+  },
+  {
+   "id": "e-van",
+   "side": "english",
+   "kind": "heavy_cavalry",
+   "label": "Hereford and Gloucester"
+  },
+  {
+   "id": "e-clifford",
+   "side": "english",
+   "kind": "heavy_cavalry",
+   "label": "Clifford and Beaumont",
+   "strength": "c. 300 men-at-arms"
+  },
+  {
+   "id": "e-main",
+   "side": "english",
+   "kind": "heavy_cavalry",
+   "label": "Main English cavalry"
+  },
+  {
+   "id": "e-foot",
+   "side": "english",
+   "kind": "infantry",
+   "label": "English and Welsh foot"
+  },
+  {
+   "id": "e-archers",
+   "side": "english",
+   "kind": "archers",
+   "label": "English longbowmen"
+  },
+  {
+   "id": "e-bohun",
+   "side": "english",
+   "kind": "commander",
+   "label": "Henry de Bohun"
+  },
+  {
+   "id": "e-glouc",
+   "side": "english",
+   "kind": "commander",
+   "label": "Earl of Gloucester"
+  },
+  {
+   "id": "e-edward",
+   "side": "english",
+   "kind": "commander",
+   "label": "Edward II"
+  },
+  {
+   "id": "e-seton",
+   "side": "scots",
+   "kind": "commander",
+   "label": "Alexander Seton"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "bannock-burn",
+   "kind": "stream",
+   "label": "Bannock Burn",
+   "line": [
+    [
+     -3.99955,
+     56.08215
+    ],
+    [
+     -3.99873,
+     56.08299
+    ],
+    [
+     -3.99708,
+     56.08364
+    ],
+    [
+     -3.99567,
+     56.08502
+    ],
+    [
+     -3.99636,
+     56.08529
+    ],
+    [
+     -3.99762,
+     56.08663
+    ],
+    [
+     -3.99719,
+     56.08718
+    ],
+    [
+     -3.99777,
+     56.08779
+    ],
+    [
+     -3.99571,
+     56.08914
+    ],
+    [
+     -3.99528,
+     56.09004
+    ],
+    [
+     -3.99438,
+     56.09071
+    ],
+    [
+     -3.99425,
+     56.09146
+    ],
+    [
+     -3.99303,
+     56.09208
+    ],
+    [
+     -3.9902,
+     56.09279
+    ],
+    [
+     -3.98827,
+     56.09249
+    ],
+    [
+     -3.98267,
+     56.09401
+    ],
+    [
+     -3.98059,
+     56.09428
+    ],
+    [
+     -3.97936,
+     56.09418
+    ],
+    [
+     -3.97788,
+     56.09356
+    ],
+    [
+     -3.97601,
+     56.09346
+    ],
+    [
+     -3.9749,
+     56.09236
+    ],
+    [
+     -3.97239,
+     56.09151
+    ],
+    [
+     -3.96614,
+     56.09047
+    ],
+    [
+     -3.96471,
+     56.09078
+    ],
+    [
+     -3.96344,
+     56.09061
+    ],
+    [
+     -3.96239,
+     56.09115
+    ],
+    [
+     -3.96056,
+     56.09149
+    ],
+    [
+     -3.95737,
+     56.09152
+    ],
+    [
+     -3.95662,
+     56.09245
+    ],
+    [
+     -3.95557,
+     56.09267
+    ],
+    [
+     -3.95375,
+     56.09143
+    ],
+    [
+     -3.95345,
+     56.09076
+    ],
+    [
+     -3.95384,
+     56.09042
+    ],
+    [
+     -3.95378,
+     56.08978
+    ],
+    [
+     -3.9532,
+     56.08881
+    ],
+    [
+     -3.95116,
+     56.08906
+    ],
+    [
+     -3.94979,
+     56.0889
+    ],
+    [
+     -3.94793,
+     56.08955
+    ],
+    [
+     -3.94767,
+     56.08994
+    ],
+    [
+     -3.94698,
+     56.08984
+    ],
+    [
+     -3.92742,
+     56.08559
+    ],
+    [
+     -3.92673,
+     56.0863
+    ],
+    [
+     -3.92439,
+     56.08718
+    ],
+    [
+     -3.92315,
+     56.08713
+    ],
+    [
+     -3.92275,
+     56.08685
+    ],
+    [
+     -3.9218,
+     56.08738
+    ],
+    [
+     -3.92108,
+     56.08737
+    ],
+    [
+     -3.92048,
+     56.08702
+    ],
+    [
+     -3.91996,
+     56.08707
+    ],
+    [
+     -3.91951,
+     56.08757
+    ],
+    [
+     -3.91986,
+     56.0882
+    ],
+    [
+     -3.92166,
+     56.08841
+    ],
+    [
+     -3.92168,
+     56.08901
+    ],
+    [
+     -3.92306,
+     56.08971
+    ],
+    [
+     -3.9232,
+     56.09009
+    ],
+    [
+     -3.92216,
+     56.09128
+    ],
+    [
+     -3.92008,
+     56.09203
+    ],
+    [
+     -3.91888,
+     56.09182
+    ],
+    [
+     -3.91535,
+     56.09204
+    ],
+    [
+     -3.91364,
+     56.09283
+    ],
+    [
+     -3.91148,
+     56.09526
+    ],
+    [
+     -3.91241,
+     56.09623
+    ],
+    [
+     -3.91201,
+     56.09685
+    ],
+    [
+     -3.90612,
+     56.10162
+    ],
+    [
+     -3.90563,
+     56.10142
+    ],
+    [
+     -3.90531,
+     56.1007
+    ],
+    [
+     -3.90621,
+     56.10058
+    ],
+    [
+     -3.90639,
+     56.1003
+    ],
+    [
+     -3.90465,
+     56.0998
+    ],
+    [
+     -3.90465,
+     56.09917
+    ],
+    [
+     -3.90406,
+     56.09892
+    ],
+    [
+     -3.90278,
+     56.09932
+    ],
+    [
+     -3.90212,
+     56.09907
+    ],
+    [
+     -3.90146,
+     56.09913
+    ],
+    [
+     -3.90156,
+     56.09958
+    ],
+    [
+     -3.90282,
+     56.10002
+    ],
+    [
+     -3.90183,
+     56.10039
+    ],
+    [
+     -3.90202,
+     56.1007
+    ],
+    [
+     -3.90274,
+     56.10078
+    ],
+    [
+     -3.90289,
+     56.10132
+    ],
+    [
+     -3.90204,
+     56.10142
+    ],
+    [
+     -3.90255,
+     56.10186
+    ],
+    [
+     -3.90141,
+     56.10235
+    ],
+    [
+     -3.90141,
+     56.10307
+    ],
+    [
+     -3.90014,
+     56.10288
+    ],
+    [
+     -3.90041,
+     56.10332
+    ],
+    [
+     -3.89963,
+     56.10368
+    ],
+    [
+     -3.89956,
+     56.10434
+    ],
+    [
+     -3.90159,
+     56.10463
+    ],
+    [
+     -3.90177,
+     56.10578
+    ],
+    [
+     -3.90305,
+     56.10602
+    ],
+    [
+     -3.90406,
+     56.10732
+    ],
+    [
+     -3.90492,
+     56.10769
+    ],
+    [
+     -3.90503,
+     56.10801
+    ],
+    [
+     -3.90427,
+     56.10831
+    ],
+    [
+     -3.90387,
+     56.10942
+    ],
+    [
+     -3.90339,
+     56.10971
+    ],
+    [
+     -3.90352,
+     56.11017
+    ]
+   ]
+  },
+  {
+   "id": "new-park",
+   "kind": "woods",
+   "label": "New Park",
+   "conjectural": true,
+   "area": [
+    [
+     -3.940774,
+     56.096945
+    ],
+    [
+     -3.941269,
+     56.098574
+    ],
+    [
+     -3.942718,
+     56.100093
+    ],
+    [
+     -3.945024,
+     56.101396
+    ],
+    [
+     -3.94803,
+     56.102397
+    ],
+    [
+     -3.951529,
+     56.103026
+    ],
+    [
+     -3.955285,
+     56.10324
+    ],
+    [
+     -3.959041,
+     56.103026
+    ],
+    [
+     -3.96254,
+     56.102397
+    ],
+    [
+     -3.965546,
+     56.101396
+    ],
+    [
+     -3.967852,
+     56.100093
+    ],
+    [
+     -3.969301,
+     56.098574
+    ],
+    [
+     -3.969796,
+     56.096945
+    ],
+    [
+     -3.969301,
+     56.095316
+    ],
+    [
+     -3.967852,
+     56.093797
+    ],
+    [
+     -3.965546,
+     56.092494
+    ],
+    [
+     -3.96254,
+     56.091493
+    ],
+    [
+     -3.959041,
+     56.090864
+    ],
+    [
+     -3.955285,
+     56.09065
+    ],
+    [
+     -3.951529,
+     56.090864
+    ],
+    [
+     -3.94803,
+     56.091493
+    ],
+    [
+     -3.945024,
+     56.092494
+    ],
+    [
+     -3.942718,
+     56.093797
+    ],
+    [
+     -3.941269,
+     56.095316
+    ]
+   ]
+  },
+  {
+   "id": "carse",
+   "kind": "marsh",
+   "label": "Carse (marshy ground)",
+   "conjectural": true,
+   "area": [
+    [
+     -3.897233,
+     56.10324
+    ],
+    [
+     -3.897783,
+     56.105335
+    ],
+    [
+     -3.899394,
+     56.107287
+    ],
+    [
+     -3.901956,
+     56.108963
+    ],
+    [
+     -3.905296,
+     56.11025
+    ],
+    [
+     -3.909185,
+     56.111058
+    ],
+    [
+     -3.913359,
+     56.111334
+    ],
+    [
+     -3.917533,
+     56.111058
+    ],
+    [
+     -3.921422,
+     56.11025
+    ],
+    [
+     -3.924762,
+     56.108963
+    ],
+    [
+     -3.927324,
+     56.107287
+    ],
+    [
+     -3.928935,
+     56.105335
+    ],
+    [
+     -3.929485,
+     56.10324
+    ],
+    [
+     -3.928935,
+     56.101145
+    ],
+    [
+     -3.927324,
+     56.099193
+    ],
+    [
+     -3.924762,
+     56.097517
+    ],
+    [
+     -3.921422,
+     56.09623
+    ],
+    [
+     -3.917533,
+     56.095422
+    ],
+    [
+     -3.913359,
+     56.095146
+    ],
+    [
+     -3.909185,
+     56.095422
+    ],
+    [
+     -3.905296,
+     56.09623
+    ],
+    [
+     -3.901956,
+     56.097517
+    ],
+    [
+     -3.899394,
+     56.099193
+    ],
+    [
+     -3.897783,
+     56.101145
+    ]
+   ]
+  },
+  {
+   "id": "balquhiderock",
+   "kind": "woods",
+   "label": "Balquhiderock Wood",
+   "conjectural": true,
+   "area": [
+    [
+     -3.92223,
+     56.091998
+    ],
+    [
+     -3.922422,
+     56.09258
+    ],
+    [
+     -3.922986,
+     56.093122
+    ],
+    [
+     -3.923882,
+     56.093588
+    ],
+    [
+     -3.925051,
+     56.093945
+    ],
+    [
+     -3.926412,
+     56.09417
+    ],
+    [
+     -3.927872,
+     56.094246
+    ],
+    [
+     -3.929332,
+     56.09417
+    ],
+    [
+     -3.930693,
+     56.093945
+    ],
+    [
+     -3.931862,
+     56.093588
+    ],
+    [
+     -3.932758,
+     56.093122
+    ],
+    [
+     -3.933322,
+     56.09258
+    ],
+    [
+     -3.933514,
+     56.091998
+    ],
+    [
+     -3.933322,
+     56.091416
+    ],
+    [
+     -3.932758,
+     56.090874
+    ],
+    [
+     -3.931862,
+     56.090408
+    ],
+    [
+     -3.930693,
+     56.090051
+    ],
+    [
+     -3.929332,
+     56.089826
+    ],
+    [
+     -3.927872,
+     56.08975
+    ],
+    [
+     -3.926412,
+     56.089826
+    ],
+    [
+     -3.925051,
+     56.090051
+    ],
+    [
+     -3.923882,
+     56.090408
+    ],
+    [
+     -3.922986,
+     56.090874
+    ],
+    [
+     -3.922422,
+     56.091416
+    ]
+   ]
+  },
+  {
+   "id": "stirling-road",
+   "kind": "road",
+   "label": "Road to Stirling",
+   "conjectural": true,
+   "line": [
+    [
+     -3.919809,
+     56.053777
+    ],
+    [
+     -3.924647,
+     56.069066
+    ],
+    [
+     -3.937547,
+     56.087952
+    ],
+    [
+     -3.943997,
+     56.100542
+    ],
+    [
+     -3.948029,
+     56.124068
+    ]
+   ]
+  },
+  {
+   "id": "st-ninians",
+   "kind": "village",
+   "label": "St Ninians",
+   "at": [
+    -3.94561,
+    56.10324
+   ]
+  },
+  {
+   "id": "bannockburn",
+   "kind": "village",
+   "label": "Bannockburn",
+   "at": [
+    -3.91323,
+    56.09089
+   ]
+  },
+  {
+   "id": "stirling-castle",
+   "kind": "building",
+   "label": "Stirling Castle",
+   "at": [
+    -3.94801,
+    56.12403
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "approach",
+   "title": "The English army hurries to Stirling",
+   "time": "23 June 1314, morning",
+   "narrative": "Edward II's army had marched about seventy miles in a week to relieve Stirling Castle, and the men and horses were tired and hungry. On the morning of 23 June the armies were still some eight miles apart and it was not certain that a battle would be fought. Bruce had gathered his force in the New Park, wooded ground south of Stirling, and arranged his men in four divisions of pikemen: Randolph's, Edward Bruce's, a division under Douglas and the young Walter Stewart, and his own. The English column came up the road from the south, apparently in four divisions.",
+   "positions": {
+    "s-moray": {
+     "at": [
+      -3.943997,
+      56.101891
+     ],
+     "facing": 180,
+     "width": 120,
+     "depth": 30,
+     "conjectural": true
+    },
+    "s-edward": {
+     "at": [
+      -3.949641,
+      56.097844
+     ],
+     "facing": 180,
+     "width": 120,
+     "depth": 30,
+     "conjectural": true
+    },
+    "s-douglas": {
+     "at": [
+      -3.938353,
+      56.097394
+     ],
+     "facing": 180,
+     "width": 120,
+     "depth": 30,
+     "conjectural": true
+    },
+    "s-bruce": {
+     "at": [
+      -3.949641,
+      56.093347
+     ],
+     "facing": 180,
+     "width": 130,
+     "depth": 30,
+     "conjectural": true
+    },
+    "s-keith": {
+     "at": [
+      -3.960123,
+      56.096945
+     ],
+     "facing": 180,
+     "width": 100,
+     "depth": 14,
+     "conjectural": true
+    },
+    "e-van": {
+     "at": [
+      -3.926259,
+      56.069066
+     ],
+     "facing": 335,
+     "width": 160,
+     "depth": 40,
+     "conjectural": true
+    },
+    "e-clifford": {
+     "at": [
+      -3.914971,
+      56.069066
+     ],
+     "facing": 335,
+     "width": 100,
+     "depth": 20,
+     "conjectural": true
+    },
+    "e-main": {
+     "at": [
+      -3.908521,
+      56.055576
+     ],
+     "facing": 335,
+     "width": 300,
+     "depth": 90,
+     "frame": false,
+     "conjectural": true
+    },
+    "e-foot": {
+     "at": [
+      -3.898846,
+      56.049281
+     ],
+     "facing": 335,
+     "width": 400,
+     "depth": 120,
+     "frame": false,
+     "conjectural": true
+    }
+   }
+  },
+  {
+   "id": "dispositions",
+   "title": "Bruce waits in the New Park",
+   "time": "23 June 1314",
+   "narrative": "Bruce chose the New Park because the woodland gave his foot soldiers an advantage over the English cavalry. Randolph held the northern side toward Stirling, Douglas the east, and Bruce's own division the rear to the south, at the entrance to the New Park; Keith's 500 horsemen stood in reserve to the west. The English vanguard under Hereford and Gloucester crossed the Bannock Burn and moved north toward the wood, while a separate party of about 300 men-at-arms under Clifford and Beaumont kept to the open ground nearer the Forth, making for the castle.",
+   "positions": {
+    "e-van": {
+     "at": [
+      -3.94561,
+      56.090829
+     ],
+     "facing": 345
+    },
+    "e-clifford": {
+     "at": [
+      -3.924647,
+      56.088851
+     ]
+    },
+    "e-main": {
+     "at": [
+      -3.908521,
+      56.069066
+     ]
+    },
+    "e-foot": {
+     "at": [
+      -3.898846,
+      56.06367
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "e-van",
+     "type": "advance",
+     "path": [
+      [
+       -3.926259,
+       56.069066
+      ],
+      [
+       -3.94561,
+       56.090829
+      ]
+     ]
+    },
+    {
+     "unit": "e-clifford",
+     "type": "advance",
+     "path": [
+      [
+       -3.914971,
+       56.069066
+      ],
+      [
+       -3.924647,
+       56.088851
+      ]
+     ]
+    },
+    {
+     "unit": "e-main",
+     "type": "advance",
+     "path": [
+      [
+       -3.908521,
+       56.055576
+      ],
+      [
+       -3.908521,
+       56.069066
+      ]
+     ]
+    },
+    {
+     "unit": "e-foot",
+     "type": "advance",
+     "path": [
+      [
+       -3.898846,
+       56.049281
+      ],
+      [
+       -3.898846,
+       56.06367
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bohun",
+   "title": "Bruce kills de Bohun",
+   "time": "23 June 1314",
+   "narrative": "Bruce was riding in front of his line, lightly armed for reconnaissance. Henry de Bohun, a kinsman of the Earl of Hereford, saw the king and charged him. Bruce is said to have split his head with an axe. The Vita Edwardi Secundi tells it differently: Bohun chased what looked like fleeing Scots to the edge of the wood, found the king emerging from it, turned back, and was struck down. Either way the Scots then fell on the English vanguard, which fell back over the Bannock Burn.",
+   "positions": {
+    "s-robert": {
+     "at": [
+      -3.949319,
+      56.092358
+     ],
+     "state": "ready",
+     "conjectural": true
+    },
+    "e-bohun": {
+     "at": [
+      -3.948835,
+      56.091729
+     ],
+     "state": "killed",
+     "conjectural": true
+    },
+    "e-van": {
+     "state": "wavering",
+     "at": [
+      -3.937547,
+      56.083905
+     ]
+    },
+    "s-bruce": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "e-van",
+     "type": "retreat",
+     "path": [
+      [
+       -3.94561,
+       56.090829
+      ],
+      [
+       -3.937547,
+       56.083905
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -3.948835,
+      56.091729
+     ],
+     "text": "Bohun killed by Bruce",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "clifford",
+   "title": "Randolph meets Clifford and Beaumont",
+   "time": "23 June 1314",
+   "narrative": "Clifford and Beaumont, with about 300 men-at-arms, rode toward the castle past the wood. Randolph heard that his uncle had beaten the English vanguard and led his division out onto the open ground to meet them. Beaumont told his men to wait and let the Scots come on; Sir Thomas Grey of Heaton, father of the chronicler of the same name, objected, and when Beaumont told him to be off if he was afraid, he charged, lost his horse on the pikes and was captured. The Scottish pikemen routed the squadron, and some of the English fled to the castle and some to the main army.",
+   "positions": {
+    "e-bohun": {
+     "state": "hidden"
+    },
+    "s-moray": {
+     "at": [
+      -3.935935,
+      56.100542
+     ],
+     "facing": 135,
+     "state": "engaged"
+    },
+    "e-clifford": {
+     "at": [
+      -3.931903,
+      56.098743
+     ],
+     "facing": 315,
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "s-moray",
+     "type": "attack",
+     "path": [
+      [
+       -3.943997,
+       56.101891
+      ],
+      [
+       -3.935935,
+       56.100542
+      ]
+     ]
+    },
+    {
+     "unit": "e-clifford",
+     "type": "advance",
+     "path": [
+      [
+       -3.924647,
+       56.088851
+      ],
+      [
+       -3.931903,
+       56.098743
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -3.934322,
+      56.099463
+     ],
+     "text": "Grey unhorsed and captured",
+     "kind": "capture"
+    }
+   ]
+  },
+  {
+   "id": "night",
+   "title": "The English camp on the carse",
+   "time": "Night of 23 to 24 June 1314",
+   "narrative": "The main English army left the road through the wood and crossed the Bannock Burn onto the low, wet ground by the Forth. The chronicler Thomas Grey records them unharnessing there for the night, their confidence badly shaken. Sir Alexander Seton, a Scot serving in Edward's army, slipped away to Bruce and reported that morale was low and an attack could win. Bruce decided to launch a full attack the next day.",
+   "positions": {
+    "e-clifford": {
+     "at": [
+      -3.914971,
+      56.100992
+     ],
+     "facing": 270,
+     "state": "wavering"
+    },
+    "e-van": {
+     "at": [
+      -3.91739,
+      56.096045
+     ],
+     "facing": 270
+    },
+    "e-main": {
+     "at": [
+      -3.912553,
+      56.101891
+     ],
+     "facing": 270
+    },
+    "e-foot": {
+     "at": [
+      -3.909327,
+      56.105488
+     ],
+     "facing": 270
+    },
+    "s-moray": {
+     "at": [
+      -3.940772,
+      56.100992
+     ],
+     "facing": 90,
+     "state": "ready"
+    },
+    "e-seton": {
+     "at": [
+      -3.948029,
+      56.093078
+     ],
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "e-clifford",
+     "type": "retreat",
+     "path": [
+      [
+       -3.931903,
+       56.098743
+      ],
+      [
+       -3.914971,
+       56.100992
+      ]
+     ]
+    },
+    {
+     "unit": "e-van",
+     "type": "retreat",
+     "path": [
+      [
+       -3.937547,
+       56.083905
+      ],
+      [
+       -3.91739,
+       56.096045
+      ]
+     ]
+    },
+    {
+     "unit": "e-main",
+     "type": "advance",
+     "path": [
+      [
+       -3.908521,
+       56.069066
+      ],
+      [
+       -3.912553,
+       56.101891
+      ]
+     ]
+    },
+    {
+     "unit": "e-foot",
+     "type": "advance",
+     "path": [
+      [
+       -3.898846,
+       56.06367
+      ],
+      [
+       -3.909327,
+       56.105488
+      ]
+     ]
+    },
+    {
+     "unit": "s-moray",
+     "type": "retreat",
+     "path": [
+      [
+       -3.935935,
+       56.100542
+      ],
+      [
+       -3.940772,
+       56.100992
+      ]
+     ]
+    },
+    {
+     "unit": "e-seton",
+     "type": "march",
+     "path": [
+      [
+       -3.919003,
+       56.097844
+      ],
+      [
+       -3.948029,
+       56.093078
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -3.919003,
+      56.096945
+     ],
+     "text": "Seton deserts to Bruce",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "dawn",
+   "title": "The Scots advance at dawn",
+   "time": "24 June 1314, early morning",
+   "narrative": "Soon after daybreak Edward was surprised to see the Scottish pikemen come out from the trees of the New Park and advance toward his position. In the traditional Scottish account Edward Bruce led the right wing, Randolph the vanguard and Douglas the left, with the king's division in the rear. As they drew nearer the Scots halted and knelt to pray; Edward is reported to have said they were asking for mercy, and one of his attendants answered that they asked it of God, not of him.",
+   "positions": {
+    "s-douglas": {
+     "at": [
+      -3.931097,
+      56.104589
+     ],
+     "facing": 90
+    },
+    "s-moray": {
+     "at": [
+      -3.930291,
+      56.100992
+     ]
+    },
+    "s-edward": {
+     "at": [
+      -3.929484,
+      56.097394
+     ],
+     "facing": 90
+    },
+    "s-bruce": {
+     "at": [
+      -3.935128,
+      56.100542
+     ],
+     "facing": 90
+    },
+    "s-keith": {
+     "at": [
+      -3.937547,
+      56.096495
+     ],
+     "facing": 90
+    },
+    "s-robert": {
+     "at": [
+      -3.935128,
+      56.101261
+     ]
+    },
+    "e-archers": {
+     "at": [
+      -3.913359,
+      56.107287
+     ],
+     "facing": 270,
+     "width": 140,
+     "depth": 20,
+     "conjectural": true
+    },
+    "e-seton": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "s-douglas",
+     "type": "advance",
+     "path": [
+      [
+       -3.938353,
+       56.097394
+      ],
+      [
+       -3.931097,
+       56.104589
+      ]
+     ]
+    },
+    {
+     "unit": "s-moray",
+     "type": "advance",
+     "path": [
+      [
+       -3.940772,
+       56.100992
+      ],
+      [
+       -3.930291,
+       56.100992
+      ]
+     ]
+    },
+    {
+     "unit": "s-edward",
+     "type": "advance",
+     "path": [
+      [
+       -3.949641,
+       56.097844
+      ],
+      [
+       -3.929484,
+       56.097394
+      ]
+     ]
+    },
+    {
+     "unit": "s-bruce",
+     "type": "advance",
+     "path": [
+      [
+       -3.949641,
+       56.093347
+      ],
+      [
+       -3.935128,
+       56.100542
+      ]
+     ]
+    },
+    {
+     "unit": "s-keith",
+     "type": "advance",
+     "path": [
+      [
+       -3.960123,
+       56.096945
+      ],
+      [
+       -3.937547,
+       56.096495
+      ]
+     ]
+    },
+    {
+     "unit": "s-robert",
+     "type": "advance",
+     "path": [
+      [
+       -3.949319,
+       56.092358
+      ],
+      [
+       -3.935128,
+       56.101261
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gloucester",
+   "title": "Gloucester charges and falls",
+   "time": "24 June 1314",
+   "narrative": "Gloucester and Hereford had quarrelled over who should lead the vanguard. Gloucester had argued for putting the battle off and was accused of cowardice. Stung, he rode against the Scots with few followers. He reached the Scottish lines and was quickly surrounded and killed at the start of the battle, and the English army soon fell into disarray.",
+   "positions": {
+    "e-glouc": {
+     "at": [
+      -3.929001,
+      56.100992
+     ],
+     "conjectural": true,
+     "state": "killed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "e-glouc",
+     "type": "charge",
+     "path": [
+      [
+       -3.914971,
+       56.099193
+      ],
+      [
+       -3.929001,
+       56.100992
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -3.929001,
+      56.100992
+     ],
+     "text": "Gloucester killed",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "schiltrons",
+   "title": "The pikemen grind the English down",
+   "time": "24 June 1314",
+   "narrative": "The Scots used their schiltrons offensively, advancing in close order and pressing the cavalry back. The English longbowmen tried to support the knights but were ordered to stop shooting to avoid hitting their own men. The English horse could not deploy with the burn at their backs and were gradually pushed back and ground down.",
+   "positions": {
+    "e-glouc": {
+     "state": "hidden"
+    },
+    "e-van": {
+     "at": [
+      -3.919003,
+      56.096945
+     ],
+     "state": "engaged"
+    },
+    "e-clifford": {
+     "at": [
+      -3.91739,
+      56.101441
+     ],
+     "state": "engaged"
+    },
+    "s-douglas": {
+     "at": [
+      -3.920615,
+      56.104589
+     ],
+     "state": "engaged"
+    },
+    "s-moray": {
+     "at": [
+      -3.920615,
+      56.100992
+     ],
+     "state": "engaged"
+    },
+    "s-edward": {
+     "at": [
+      -3.922228,
+      56.097394
+     ],
+     "state": "engaged"
+    },
+    "s-bruce": {
+     "at": [
+      -3.927066,
+      56.100542
+     ]
+    },
+    "e-main": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "e-van",
+     "type": "advance",
+     "path": [
+      [
+       -3.91739,
+       56.096045
+      ],
+      [
+       -3.919003,
+       56.096945
+      ]
+     ]
+    },
+    {
+     "unit": "e-clifford",
+     "type": "advance",
+     "path": [
+      [
+       -3.914971,
+       56.100992
+      ],
+      [
+       -3.91739,
+       56.101441
+      ]
+     ]
+    },
+    {
+     "unit": "s-douglas",
+     "type": "advance",
+     "path": [
+      [
+       -3.931097,
+       56.104589
+      ],
+      [
+       -3.920615,
+       56.104589
+      ]
+     ]
+    },
+    {
+     "unit": "s-moray",
+     "type": "advance",
+     "path": [
+      [
+       -3.930291,
+       56.100992
+      ],
+      [
+       -3.920615,
+       56.100992
+      ]
+     ]
+    },
+    {
+     "unit": "s-edward",
+     "type": "advance",
+     "path": [
+      [
+       -3.929484,
+       56.097394
+      ],
+      [
+       -3.922228,
+       56.097394
+      ]
+     ]
+    },
+    {
+     "unit": "s-bruce",
+     "type": "advance",
+     "path": [
+      [
+       -3.935128,
+       56.100542
+      ],
+      [
+       -3.927066,
+       56.100542
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "keith",
+   "title": "Keith's horse scatter the archers",
+   "time": "24 June 1314",
+   "narrative": "The English tried to bring their English and Welsh longbowmen, who might have broken up the schiltrons, round to shoot the Scots in the flank. Sir Robert Keith, marischal of Scotland, led his 500 horsemen against them and dispersed them. Keith's horsemen are sometimes called light cavalry, but this appears to misread Barbour, who describes men-at-arms on lighter horses than the English. With the archers gone and the cavalry unable to keep formation against the pikes, the English ranks began to break.",
+   "positions": {
+    "s-keith": {
+     "at": [
+      -3.920132,
+      56.107017
+     ],
+     "facing": 80,
+     "state": "engaged"
+    },
+    "e-archers": {
+     "at": [
+      -3.918197,
+      56.106837
+     ],
+     "state": "wavering"
+    },
+    "e-main": {
+     "state": "wavering"
+    },
+    "e-van": {
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "s-keith",
+     "type": "flank",
+     "path": [
+      [
+       -3.937547,
+       56.096495
+      ],
+      [
+       -3.920132,
+       56.107017
+      ]
+     ]
+    },
+    {
+     "unit": "e-archers",
+     "type": "flank",
+     "path": [
+      [
+       -3.913359,
+       56.107287
+      ],
+      [
+       -3.918197,
+       56.106837
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rout",
+   "title": "Edward is led from the field",
+   "time": "24 June 1314",
+   "narrative": "Aymer de Valence and Giles d'Argentan judged the battle lost and seized the king's reins to lead him away, followed by about 500 knights of his bodyguard. D'Argentan, having seen Edward to safety, turned back into the Scots and was killed. With the king gone panic spread through the remaining troops and the defeat became a rout. The Scots pressed in from the front and the English were driven toward the burn.",
+   "positions": {
+    "e-edward": {
+     "at": [
+      -3.948029,
+      56.123025
+     ],
+     "conjectural": true
+    },
+    "e-main": {
+     "state": "routed"
+    },
+    "e-van": {
+     "state": "routed"
+    },
+    "e-clifford": {
+     "state": "routed"
+    },
+    "e-archers": {
+     "state": "routed"
+    },
+    "e-foot": {
+     "state": "wavering"
+    },
+    "s-douglas": {
+     "at": [
+      -3.915778,
+      56.105488
+     ]
+    },
+    "s-moray": {
+     "at": [
+      -3.915778,
+      56.101891
+     ]
+    },
+    "s-edward": {
+     "at": [
+      -3.914971,
+      56.098743
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "e-edward",
+     "type": "rout",
+     "path": [
+      [
+       -3.912553,
+       56.10279
+      ],
+      [
+       -3.948029,
+       56.123025
+      ]
+     ]
+    },
+    {
+     "unit": "s-douglas",
+     "type": "pursuit",
+     "path": [
+      [
+       -3.920615,
+       56.104589
+      ],
+      [
+       -3.915778,
+       56.105488
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "flight",
+   "title": "Flight to Dunbar and the border",
+   "time": "24 June 1314",
+   "narrative": "Edward rode first for Stirling Castle, but its commander, Sir Philip de Moubray, turned him away because the castle was about to be surrendered. Pursued by Douglas with a small mounted party, the king went on to Dunbar Castle and from there took ship to Berwick. The remainder of the army tried to reach the border about 90 miles south, and many were killed by the Scots or by country people on the way. Peter Reese notes that only one sizeable group of foot soldiers, Welsh spearmen under Maurice de Berkeley, got away, mostly to Carlisle.",
+   "positions": {
+    "e-foot": {
+     "at": [
+      -3.921422,
+      56.040288
+     ],
+     "facing": 180,
+     "state": "routed"
+    },
+    "s-douglas": {
+     "at": [
+      -3.940772,
+      56.114931
+     ],
+     "facing": 0
+    }
+   },
+   "moves": [
+    {
+     "unit": "e-foot",
+     "type": "rout",
+     "path": [
+      [
+       -3.909327,
+       56.105488
+      ],
+      [
+       -3.921422,
+       56.040288
+      ]
+     ]
+    },
+    {
+     "unit": "s-douglas",
+     "type": "pursuit",
+     "path": [
+      [
+       -3.915778,
+       56.105488
+      ],
+      [
+       -3.940772,
+       56.114931
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -3.948029,
+      56.124068
+     ],
+     "text": "Castle turns Edward away",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "aftermath",
+   "title": "Stirling and Bothwell surrender",
+   "time": "After 24 June 1314",
+   "narrative": "Stirling Castle surrendered to Bruce, who then slighted it so that it could not be retaken. Bothwell Castle, where Hereford and other English nobles had taken refuge, also surrendered, and Dunbar and Jedburgh fell. In exchange for the captured nobles Edward released Bruce's wife, sisters and daughter and Bishop Wishart of Glasgow, held in England for eight years. Scottish losses appear light, with two knights among the dead. The north of England was opened to Scottish raids, and in 1328 the Treaty of Edinburgh-Northampton recognised Bruce as king.",
+   "positions": {
+    "s-bruce": {
+     "at": [
+      -3.947223,
+      56.118528
+     ],
+     "facing": 0
+    },
+    "s-robert": {
+     "at": [
+      -3.948029,
+      56.119428
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "s-bruce",
+     "type": "march",
+     "path": [
+      [
+       -3.927066,
+       56.100542
+      ],
+      [
+       -3.947223,
+       56.118528
+      ]
+     ]
+    },
+    {
+     "unit": "s-robert",
+     "type": "march",
+     "path": [
+      [
+       -3.935128,
+       56.101261
+      ],
+      [
+       -3.948029,
+       56.119428
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -3.948029,
+      56.124068
+     ],
+     "text": "Stirling Castle surrenders",
+     "kind": "capture"
+    }
+   ]
+  }
+ ]
+}

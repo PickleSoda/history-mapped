@@ -1,0 +1,2122 @@
+{
+ "schema": 3,
+ "slug": "battle-of-culloden",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Culloden",
+  "wikidata": "Q651919"
+ },
+ "title": "Battle of Culloden",
+ "date_label": "16 April 1746 (Old Style)",
+ "year": 1746,
+ "intro": "The Battle of Culloden ended the Jacobite rising of 1745. It was fought on Drumossie Moor, near Inverness in the Scottish Highlands, between the Jacobite army of Charles Edward Stuart and a government army under the Duke of Cumberland. The Jacobites had retreated from Derby, and with their supplies running low they chose to stand on open ground east of Inverness rather than abandon the town. A night march to surprise the government camp at Nairn failed, and the exhausted army had to fight soon after it returned. In under an hour the Highland charge broke on the government left, and the rest of the line fell apart. It was the last pitched battle fought on British soil.",
+ "outcome": "Government victory; the Jacobite army broke and dispersed, and Charles Edward Stuart fled, ending the rising.",
+ "uncertainty": "Every position on this field is reconstructed from the prose accounts: the exact line, the order of the regiments, their widths and the positions of the road, the Culloden Park walls and the Culwhiniac walls are approximate, and apart from Barrell's, Dejean's and the units of the counter-attack the government regiments are grouped rather than placed one by one. The date is 16 April in the Julian calendar then used in Britain, which is 27 April in the Gregorian calendar. Some later Jacobite memoirs say the army stood under bombardment for half an hour or more, while government witnesses give two to nine minutes; the shorter reckoning is followed. The timings do not agree: the Jacobite guns are said to have opened at 1:30 pm, yet Charles's order to advance is also placed shortly after 1 pm. Strengths are given as ranges (government 6,900 to 7,200; Jacobite 5,000 to 6,000). How many Jacobites missed the battle is uncertain: several hundred may have missed it after the night march, while at least a third of the army is also said to have missed or slept through it. Charles's order to the men at Ruthven to disperse is dated 20 April in one account, while most of the army is said to have disbanded by 18 April. The positions of the Irish Picquets, of the Royal Ecossais and Kilmarnock's, and of the dragoons are inferred.",
+ "sources": [
+  {
+   "title": "Battle of Culloden - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Culloden",
+   "kind": "web"
+  },
+  {
+   "title": "John Huske - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/John_Huske",
+   "kind": "web"
+  },
+  {
+   "title": "George Murray (general) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/George_Murray_(general)",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "g",
+   "name": "British government",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Kingdom of Great Britain",
+    "wikidata": "Q161885"
+   },
+   "commanders": [
+    {
+     "name": "Prince William, Duke of Cumberland",
+     "wikidata": "Q378088",
+     "role": "commander"
+    },
+    {
+     "name": "John Huske",
+     "wikidata": "Q6240507",
+     "role": "commanded the second line"
+    }
+   ],
+   "strength": "6,900 to 7,200",
+   "losses": "c. 50 killed, 259 wounded"
+  },
+  {
+   "id": "j",
+   "name": "Jacobites",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Jacobitism",
+    "wikidata": "Q212983"
+   },
+   "commanders": [
+    {
+     "name": "Charles Edward Stuart",
+     "wikidata": "Q312581",
+     "role": "leader of the rising"
+    },
+    {
+     "name": "Lord George Murray",
+     "wikidata": "Q348025",
+     "role": "commanded the right wing"
+    },
+    {
+     "name": "John O'Sullivan",
+     "wikidata": "Q7527974",
+     "role": "adjutant-general"
+    },
+    {
+     "name": "Donald Cameron of Lochiel",
+     "wikidata": "Q5294139",
+     "role": "colonel of Lochiel's regiment"
+    }
+   ],
+   "strength": "5,000 to 6,000",
+   "losses": "1,500 to 2,000 killed and wounded; 376 captured"
+  }
+ ],
+ "units": [
+  {
+   "id": "jac-macdonalds",
+   "side": "j",
+   "kind": "infantry",
+   "label": "Keppoch, Clanranald, Glengarry"
+  },
+  {
+   "id": "jac-minor",
+   "side": "j",
+   "kind": "infantry",
+   "label": "Maclachlan, Chisholm, Monaltrie"
+  },
+  {
+   "id": "jac-centre",
+   "side": "j",
+   "kind": "infantry",
+   "label": "Lady Mackintosh's and Lovat's"
+  },
+  {
+   "id": "jac-appin",
+   "side": "j",
+   "kind": "infantry",
+   "label": "Appin Regiment"
+  },
+  {
+   "id": "jac-lochiel",
+   "side": "j",
+   "kind": "infantry",
+   "label": "Lochiel's Regiment"
+  },
+  {
+   "id": "jac-atholl",
+   "side": "j",
+   "kind": "infantry",
+   "label": "Atholl Brigade"
+  },
+  {
+   "id": "jac-lowland",
+   "side": "j",
+   "kind": "infantry",
+   "label": "Lowland regiments (second line)"
+  },
+  {
+   "id": "jac-reinforce",
+   "side": "j",
+   "kind": "infantry",
+   "label": "Edinburgh, Perth's, Glenbucket"
+  },
+  {
+   "id": "jac-irish",
+   "side": "j",
+   "kind": "infantry",
+   "label": "Irish Picquets"
+  },
+  {
+   "id": "jac-ecossais",
+   "side": "j",
+   "kind": "infantry",
+   "label": "Royal Ecossais, Kilmarnock's"
+  },
+  {
+   "id": "jac-guns",
+   "side": "j",
+   "kind": "artillery",
+   "label": "Finlayson's batteries"
+  },
+  {
+   "id": "jac-gordon",
+   "side": "j",
+   "kind": "infantry",
+   "label": "Lord Lewis Gordon's (2 bns)"
+  },
+  {
+   "id": "jac-charles",
+   "side": "j",
+   "kind": "commander",
+   "label": "Charles Edward Stuart"
+  },
+  {
+   "id": "jac-murray",
+   "side": "j",
+   "kind": "commander",
+   "label": "Lord George Murray"
+  },
+  {
+   "id": "gov-left-foot",
+   "side": "g",
+   "kind": "infantry",
+   "label": "Barrell's 4th, Dejean's 37th"
+  },
+  {
+   "id": "gov-centre",
+   "side": "g",
+   "kind": "infantry",
+   "label": "Government centre"
+  },
+  {
+   "id": "gov-right",
+   "side": "g",
+   "kind": "infantry",
+   "label": "Government right"
+  },
+  {
+   "id": "gov-second",
+   "side": "g",
+   "kind": "infantry",
+   "label": "Second line, right"
+  },
+  {
+   "id": "gov-sempill",
+   "side": "g",
+   "kind": "infantry",
+   "label": "Sempill's Fourth Brigade",
+   "strength": "1,078"
+  },
+  {
+   "id": "gov-20th",
+   "side": "g",
+   "kind": "infantry",
+   "label": "20th Foot"
+  },
+  {
+   "id": "gov-reserve",
+   "side": "g",
+   "kind": "infantry",
+   "label": "Units moved to the right"
+  },
+  {
+   "id": "gov-guns",
+   "side": "g",
+   "kind": "artillery",
+   "label": "Government artillery"
+  },
+  {
+   "id": "gov-mortars",
+   "side": "g",
+   "kind": "artillery",
+   "label": "Coehorn mortars"
+  },
+  {
+   "id": "gov-dragoons",
+   "side": "g",
+   "kind": "cavalry",
+   "label": "Cobham's 10th Dragoons (2 troops)"
+  },
+  {
+   "id": "gov-cumberland",
+   "side": "g",
+   "kind": "commander",
+   "label": "Duke of Cumberland"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "nairn",
+   "kind": "river",
+   "label": "River Nairn",
+   "line": [
+    [
+     -4.15722,
+     57.40907
+    ],
+    [
+     -4.1376,
+     57.41613
+    ],
+    [
+     -4.11565,
+     57.43195
+    ],
+    [
+     -4.11148,
+     57.45078
+    ],
+    [
+     -4.09208,
+     57.46281
+    ],
+    [
+     -4.08932,
+     57.46781
+    ],
+    [
+     -4.07775,
+     57.47437
+    ],
+    [
+     -4.0428,
+     57.4846
+    ],
+    [
+     -4.01904,
+     57.49464
+    ],
+    [
+     -4.0041,
+     57.50684
+    ]
+   ]
+  },
+  {
+   "id": "leanach",
+   "kind": "village",
+   "label": "Leanach",
+   "at": [
+    -4.0826,
+    57.47848
+   ]
+  },
+  {
+   "id": "culwhiniac",
+   "kind": "farm",
+   "label": "Culwhiniac",
+   "at": [
+    -4.10047,
+    57.47466
+   ]
+  },
+  {
+   "id": "culwhiniac-walls",
+   "kind": "wall",
+   "label": "Culwhiniac enclosure walls",
+   "conjectural": true,
+   "line": [
+    [
+     -4.101503,
+     57.473804
+    ],
+    [
+     -4.099662,
+     57.474703
+    ],
+    [
+     -4.093975,
+     57.474703
+    ]
+   ]
+  },
+  {
+   "id": "park-walls",
+   "kind": "wall",
+   "label": "Culloden Park walls",
+   "conjectural": true,
+   "line": [
+    [
+     -4.105338,
+     57.488047
+    ],
+    [
+     -4.105823,
+     57.48733
+    ],
+    [
+     -4.107591,
+     57.489368
+    ]
+   ]
+  },
+  {
+   "id": "moor",
+   "kind": "field",
+   "label": "Drumossie Moor",
+   "conjectural": true,
+   "area": [
+    [
+     -4.064038,
+     57.476564
+    ],
+    [
+     -4.063508,
+     57.47869
+    ],
+    [
+     -4.064622,
+     57.480985
+    ],
+    [
+     -4.067303,
+     57.483294
+    ],
+    [
+     -4.071368,
+     57.485458
+    ],
+    [
+     -4.076541,
+     57.48733
+    ],
+    [
+     -4.082468,
+     57.488784
+    ],
+    [
+     -4.088747,
+     57.489719
+    ],
+    [
+     -4.094949,
+     57.490072
+    ],
+    [
+     -4.100651,
+     57.489819
+    ],
+    [
+     -4.105464,
+     57.488977
+    ],
+    [
+     -4.109062,
+     57.487603
+    ],
+    [
+     -4.111198,
+     57.485792
+    ],
+    [
+     -4.111728,
+     57.483666
+    ],
+    [
+     -4.110614,
+     57.481371
+    ],
+    [
+     -4.107933,
+     57.479062
+    ],
+    [
+     -4.103868,
+     57.476898
+    ],
+    [
+     -4.098695,
+     57.475026
+    ],
+    [
+     -4.092768,
+     57.473572
+    ],
+    [
+     -4.086489,
+     57.472637
+    ],
+    [
+     -4.080287,
+     57.472284
+    ],
+    [
+     -4.074585,
+     57.472537
+    ],
+    [
+     -4.069772,
+     57.473379
+    ],
+    [
+     -4.066174,
+     57.474753
+    ]
+   ]
+  },
+  {
+   "id": "bog",
+   "kind": "marsh",
+   "label": "Boggy ground",
+   "conjectural": true,
+   "area": [
+    [
+     -4.097487,
+     57.484955
+    ],
+    [
+     -4.097943,
+     57.485278
+    ],
+    [
+     -4.098657,
+     57.485505
+    ],
+    [
+     -4.099581,
+     57.485623
+    ],
+    [
+     -4.100651,
+     57.485623
+    ],
+    [
+     -4.101795,
+     57.485505
+    ],
+    [
+     -4.102935,
+     57.485277
+    ],
+    [
+     -4.103993,
+     57.484954
+    ],
+    [
+     -4.104897,
+     57.484559
+    ],
+    [
+     -4.105585,
+     57.484118
+    ],
+    [
+     -4.106011,
+     57.483662
+    ],
+    [
+     -4.106145,
+     57.483222
+    ],
+    [
+     -4.105979,
+     57.482827
+    ],
+    [
+     -4.105523,
+     57.482504
+    ],
+    [
+     -4.104809,
+     57.482277
+    ],
+    [
+     -4.103885,
+     57.482159
+    ],
+    [
+     -4.102815,
+     57.482159
+    ],
+    [
+     -4.101671,
+     57.482277
+    ],
+    [
+     -4.100531,
+     57.482505
+    ],
+    [
+     -4.099473,
+     57.482828
+    ],
+    [
+     -4.098569,
+     57.483223
+    ],
+    [
+     -4.097881,
+     57.483664
+    ],
+    [
+     -4.097455,
+     57.48412
+    ],
+    [
+     -4.097321,
+     57.48456
+    ]
+   ]
+  },
+  {
+   "id": "road",
+   "kind": "road",
+   "label": "Road to Inverness",
+   "conjectural": true,
+   "line": [
+    [
+     -4.065872,
+     57.484775
+    ],
+    [
+     -4.087618,
+     57.482527
+    ],
+    [
+     -4.107692,
+     57.480279
+    ],
+    [
+     -4.126093,
+     57.479829
+    ]
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "muster",
+   "title": "The Jacobites form on Drumossie Moor",
+   "time": "Morning, 16 April 1746",
+   "narrative": "The night march toward Nairn had been called off before it reached the government camp, and the Jacobite army drifted back to Culloden worn out. Many men had scattered to look for food or gone back to Inverness, and several hundred may have missed the battle altogether. The rest formed up in much the order of the day before: Highland regiments in the first line, facing north-east over open common grazing, with the River Nairn about a kilometre off their right. Perth nominally led the left by the Culloden Park walls, Murray the right by the Culwhiniac enclosure, and the Lowland regiments stood behind in the French style.",
+   "positions": {
+    "jac-macdonalds": {
+     "at": [
+      -4.103637,
+      57.485936
+     ],
+     "facing": 65,
+     "width": 391,
+     "depth": 14,
+     "conjectural": true
+    },
+    "jac-minor": {
+     "at": [
+      -4.101332,
+      57.483279
+     ],
+     "facing": 65,
+     "width": 261,
+     "depth": 14,
+     "conjectural": true
+    },
+    "jac-centre": {
+     "at": [
+      -4.099487,
+      57.481152
+     ],
+     "facing": 65,
+     "width": 261,
+     "depth": 14,
+     "conjectural": true
+    },
+    "jac-appin": {
+     "at": [
+      -4.098104,
+      57.479558
+     ],
+     "facing": 65,
+     "width": 130,
+     "depth": 14,
+     "conjectural": true
+    },
+    "jac-lochiel": {
+     "at": [
+      -4.096952,
+      57.478229
+     ],
+     "facing": 65,
+     "width": 196,
+     "depth": 14,
+     "conjectural": true
+    },
+    "jac-atholl": {
+     "at": [
+      -4.095338,
+      57.476368
+     ],
+     "facing": 65,
+     "width": 261,
+     "depth": 14,
+     "conjectural": true
+    },
+    "jac-lowland": {
+     "facing": 65,
+     "width": 700,
+     "depth": 14,
+     "conjectural": true,
+     "at": [
+      -4.102732,
+      57.480339
+     ]
+    },
+    "jac-reinforce": {
+     "facing": 65,
+     "width": 330,
+     "depth": 14,
+     "conjectural": true,
+     "at": [
+      -4.106275,
+      57.485275
+     ]
+    },
+    "jac-irish": {
+     "facing": 65,
+     "width": 260,
+     "depth": 14,
+     "conjectural": true,
+     "at": [
+      -4.106093,
+      57.482085
+     ]
+    },
+    "jac-ecossais": {
+     "facing": 65,
+     "width": 260,
+     "depth": 14,
+     "conjectural": true,
+     "at": [
+      -4.103228,
+      57.476655
+     ]
+    },
+    "jac-guns": {
+     "at": [
+      -4.099359,
+      57.482005
+     ],
+     "facing": 65,
+     "width": 300,
+     "depth": 8,
+     "conjectural": true
+    },
+    "jac-gordon": {
+     "at": [
+      -4.096584,
+      57.474762
+     ],
+     "facing": 65,
+     "width": 200,
+     "depth": 14,
+     "conjectural": true
+    },
+    "jac-charles": {
+     "at": [
+      -4.107192,
+      57.479545
+     ],
+     "facing": 65,
+     "conjectural": true
+    },
+    "jac-murray": {
+     "at": [
+      -4.095016,
+      57.476147
+     ],
+     "facing": 65,
+     "conjectural": true
+    }
+   }
+  },
+  {
+   "id": "approach",
+   "title": "Cumberland's army marches across country",
+   "time": "By 10 am",
+   "narrative": "Cumberland's army left its camp by 5 am and struck across country, leaving the main Inverness road. By ten the Jacobites could see it at about four kilometres; John Daniel, an Englishman serving with Charles's army, recorded that they shouted insults at the government troops without drawing any answer. At three kilometres from the Jacobite position Cumberland gave the order to form line, and the army came on in battle order.",
+   "positions": {
+    "gov-left-foot": {
+     "at": [
+      -4.046031,
+      57.48898
+     ],
+     "facing": 245,
+     "width": 311,
+     "depth": 14,
+     "conjectural": true,
+     "frame": false
+    },
+    "gov-centre": {
+     "at": [
+      -4.049325,
+      57.492784
+     ],
+     "facing": 245,
+     "width": 622,
+     "depth": 14,
+     "conjectural": true,
+     "frame": false
+    },
+    "gov-right": {
+     "at": [
+      -4.053169,
+      57.497221
+     ],
+     "facing": 245,
+     "width": 467,
+     "depth": 14,
+     "conjectural": true,
+     "frame": false
+    },
+    "gov-second": {
+     "facing": 245,
+     "width": 500,
+     "depth": 14,
+     "at": [
+      -4.050529,
+      57.497882
+     ],
+     "frame": false,
+     "conjectural": true
+    },
+    "gov-sempill": {
+     "facing": 245,
+     "width": 300,
+     "depth": 14,
+     "strength_n": 1078,
+     "at": [
+      -4.046686,
+      57.493445
+     ],
+     "frame": false,
+     "conjectural": true
+    },
+    "gov-20th": {
+     "facing": 245,
+     "width": 100,
+     "depth": 14,
+     "at": [
+      -4.043392,
+      57.489641
+     ],
+     "frame": false,
+     "conjectural": true
+    },
+    "gov-guns": {
+     "at": [
+      -4.049704,
+      57.492689
+     ],
+     "facing": 245,
+     "width": 300,
+     "depth": 8,
+     "conjectural": true,
+     "frame": false
+    },
+    "gov-mortars": {
+     "at": [
+      -4.047959,
+      57.493126
+     ],
+     "facing": 245,
+     "width": 120,
+     "depth": 8,
+     "conjectural": true,
+     "frame": false
+    },
+    "gov-reserve": {
+     "at": [
+      -4.048163,
+      57.498475
+     ],
+     "facing": 245,
+     "width": 200,
+     "depth": 14,
+     "conjectural": true,
+     "frame": false
+    },
+    "gov-dragoons": {
+     "at": [
+      -4.045585,
+      57.499121
+     ],
+     "facing": 245,
+     "width": 150,
+     "depth": 10,
+     "conjectural": true,
+     "frame": false
+    },
+    "gov-cumberland": {
+     "at": [
+      -4.045533,
+      57.493734
+     ],
+     "facing": 245,
+     "conjectural": true,
+     "frame": false
+    }
+   },
+   "moves": [
+    {
+     "side": "g",
+     "type": "march",
+     "path": [
+      [
+       -4.029877,
+       57.491485
+      ],
+      [
+       -4.042005,
+       57.488445
+      ]
+     ],
+     "conjectural": true,
+     "label": "Government advance"
+    }
+   ]
+  },
+  {
+   "id": "form-line",
+   "title": "The government line forms",
+   "time": "After 10 am",
+   "narrative": "Cumberland's army came into line, with a second line behind the first, and within about 500 metres of the enemy he moved his artillery up through the ranks. On the left stood Barrell's 4th Foot and Dejean's 37th Foot, the two regiments that would take the Jacobite right wing's charge. John Huske commanded the second line. As the regiments formed up, it became clear that the government right flank was exposed.",
+   "positions": {
+    "gov-left-foot": {
+     "at": [
+      -4.085449,
+      57.479098
+     ],
+     "frame": true
+    },
+    "gov-centre": {
+     "at": [
+      -4.088747,
+      57.482902
+     ],
+     "frame": true
+    },
+    "gov-right": {
+     "at": [
+      -4.092596,
+      57.487339
+     ],
+     "frame": true
+    },
+    "gov-second": {
+     "at": [
+      -4.089957,
+      57.488
+     ],
+     "frame": true
+    },
+    "gov-sempill": {
+     "at": [
+      -4.086109,
+      57.483563
+     ],
+     "frame": true
+    },
+    "gov-20th": {
+     "at": [
+      -4.082811,
+      57.479759
+     ],
+     "frame": true
+    },
+    "gov-guns": {
+     "at": [
+      -4.089126,
+      57.482807
+     ],
+     "frame": true
+    },
+    "gov-mortars": {
+     "at": [
+      -4.087382,
+      57.483244
+     ],
+     "frame": true
+    },
+    "gov-reserve": {
+     "at": [
+      -4.087592,
+      57.488593
+     ],
+     "frame": true
+    },
+    "gov-dragoons": {
+     "at": [
+      -4.085014,
+      57.489239
+     ],
+     "frame": true
+    },
+    "gov-cumberland": {
+     "at": [
+      -4.084956,
+      57.483852
+     ],
+     "frame": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "gov-left-foot",
+     "type": "advance",
+     "path": [
+      [
+       -4.046031,
+       57.48898
+      ],
+      [
+       -4.085449,
+       57.479098
+      ]
+     ]
+    },
+    {
+     "unit": "gov-centre",
+     "type": "advance",
+     "path": [
+      [
+       -4.049325,
+       57.492784
+      ],
+      [
+       -4.088747,
+       57.482902
+      ]
+     ]
+    },
+    {
+     "unit": "gov-right",
+     "type": "advance",
+     "path": [
+      [
+       -4.053169,
+       57.497221
+      ],
+      [
+       -4.092596,
+       57.487339
+      ]
+     ]
+    },
+    {
+     "unit": "gov-second",
+     "type": "advance",
+     "path": [
+      [
+       -4.050529,
+       57.497882
+      ],
+      [
+       -4.089957,
+       57.488
+      ]
+     ]
+    },
+    {
+     "unit": "gov-sempill",
+     "type": "advance",
+     "path": [
+      [
+       -4.046686,
+       57.493445
+      ],
+      [
+       -4.086109,
+       57.483563
+      ]
+     ]
+    },
+    {
+     "unit": "gov-20th",
+     "type": "advance",
+     "path": [
+      [
+       -4.043392,
+       57.489641
+      ],
+      [
+       -4.082811,
+       57.479759
+      ]
+     ]
+    },
+    {
+     "unit": "gov-guns",
+     "type": "advance",
+     "path": [
+      [
+       -4.049704,
+       57.492689
+      ],
+      [
+       -4.089126,
+       57.482807
+      ]
+     ]
+    },
+    {
+     "unit": "gov-mortars",
+     "type": "advance",
+     "path": [
+      [
+       -4.047959,
+       57.493126
+      ],
+      [
+       -4.087382,
+       57.483244
+      ]
+     ]
+    },
+    {
+     "unit": "gov-reserve",
+     "type": "advance",
+     "path": [
+      [
+       -4.048163,
+       57.498475
+      ],
+      [
+       -4.087592,
+       57.488593
+      ]
+     ]
+    },
+    {
+     "unit": "gov-dragoons",
+     "type": "advance",
+     "path": [
+      [
+       -4.045585,
+       57.499121
+      ],
+      [
+       -4.085014,
+       57.489239
+      ]
+     ]
+    },
+    {
+     "unit": "gov-cumberland",
+     "type": "advance",
+     "path": [
+      [
+       -4.045533,
+       57.493734
+      ],
+      [
+       -4.084956,
+       57.483852
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reshuffle",
+   "title": "Both sides adjust their lines",
+   "time": "Before 1:30 pm",
+   "narrative": "Seeing the government right wing exposed, Cumberland brought more units up to it. On the Jacobite side Sullivan sent two battalions of Lord Lewis Gordon's regiment to cover the Culwhiniac walls against a flank attack, and Murray moved his right wing a little forward. The shifts skewed the Jacobite line and opened gaps, so Sullivan brought the Edinburgh Regiment and those of Perth and Glenbucket from the second line into the first. The Jacobite front rank now substantially outnumbered Cumberland's, but the reserve was depleted and the army relied more heavily on its first attack succeeding.",
+   "positions": {
+    "gov-reserve": {
+     "at": [
+      -4.095201,
+      57.490192
+     ]
+    },
+    "jac-gordon": {
+     "at": [
+      -4.094789,
+      57.474964
+     ]
+    },
+    "jac-atholl": {
+     "at": [
+      -4.09458,
+      57.476558
+     ]
+    },
+    "jac-reinforce": {
+     "at": [
+      -4.10597,
+      57.488626
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gov-reserve",
+     "type": "advance",
+     "path": [
+      [
+       -4.087592,
+       57.488593
+      ],
+      [
+       -4.095201,
+       57.490192
+      ]
+     ]
+    },
+    {
+     "unit": "jac-gordon",
+     "type": "advance",
+     "path": [
+      [
+       -4.096584,
+       57.474762
+      ],
+      [
+       -4.094789,
+       57.474964
+      ]
+     ]
+    },
+    {
+     "unit": "jac-atholl",
+     "type": "advance",
+     "path": [
+      [
+       -4.095338,
+       57.476368
+      ],
+      [
+       -4.09458,
+       57.476558
+      ]
+     ]
+    },
+    {
+     "unit": "jac-reinforce",
+     "type": "advance",
+     "path": [
+      [
+       -4.106275,
+       57.485275
+      ],
+      [
+       -4.10597,
+       57.488626
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guns",
+   "title": "The artillery opens",
+   "time": "About 1:30 pm",
+   "narrative": "Finlayson's Jacobite batteries opened fire at about half past one, perhaps when Lord Bury rode forward to within 100 metres of their line to see what guns they had. The government artillery answered quickly. Later Jacobite memoirs describe half an hour or more under bombardment while Charles put off the advance, but government witnesses give a far shorter exchange: Campbell of Airds timed it at nine minutes and Cumberland's aide Yorke at two or three. An analysis of the likely rounds fired suggests the guns caused only about 20 to 30 Jacobite casualties by then.",
+   "moves": [
+    {
+     "unit": "jac-guns",
+     "type": "fire",
+     "path": [
+      [
+       -4.099359,
+       57.482005
+      ],
+      [
+       -4.085449,
+       57.479098
+      ]
+     ],
+     "conjectural": true,
+     "label": "Jacobite guns"
+    },
+    {
+     "unit": "gov-guns",
+     "type": "fire",
+     "path": [
+      [
+       -4.089126,
+       57.482807
+      ],
+      [
+       -4.099487,
+       57.481152
+      ]
+     ],
+     "conjectural": true,
+     "label": "Government guns"
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -4.087636,
+      57.481471
+     ],
+     "text": "Government guns answer",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "advance",
+   "title": "The Highlanders charge",
+   "time": "Soon after the guns open",
+   "narrative": "Charles ordered an advance, and the order was carried down the line by Colonel Harry Kerr of Graden, starting at Perth's regiment on the far left, with Sir John MacDonald and Brigadier Stapleton repeating it. The government gunners switched to canister, and Coehorn mortars behind the front line added to the fire. On the right the Atholl Brigade, Lochiel's and the Appin Regiment ran at Barrell's and Munro's regiments. In the centre, Lady Mackintosh's and Lovat's regiments swerved to the right, away from the canister or along the firmer road, and five regiments merged into one mass heading for the government left.",
+   "positions": {
+    "jac-atholl": {
+     "at": [
+      -4.088326,
+      57.476733
+     ],
+     "width": 110
+    },
+    "jac-lochiel": {
+     "at": [
+      -4.089104,
+      57.47763
+     ],
+     "width": 110
+    },
+    "jac-appin": {
+     "at": [
+      -4.08974,
+      57.478363
+     ],
+     "width": 90
+    },
+    "jac-centre": {
+     "at": [
+      -4.090588,
+      57.479341
+     ],
+     "width": 140
+    },
+    "jac-macdonalds": {
+     "at": [
+      -4.099846,
+      57.486886
+     ]
+    },
+    "jac-minor": {
+     "at": [
+      -4.097541,
+      57.484229
+     ]
+    },
+    "jac-reinforce": {
+     "at": [
+      -4.102179,
+      57.489576
+     ]
+    },
+    "jac-guns": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "jac-atholl",
+     "type": "charge",
+     "path": [
+      [
+       -4.09458,
+       57.476558
+      ],
+      [
+       -4.088326,
+       57.476733
+      ]
+     ]
+    },
+    {
+     "unit": "jac-lochiel",
+     "type": "charge",
+     "path": [
+      [
+       -4.096952,
+       57.478229
+      ],
+      [
+       -4.089104,
+       57.47763
+      ]
+     ]
+    },
+    {
+     "unit": "jac-appin",
+     "type": "charge",
+     "path": [
+      [
+       -4.098104,
+       57.479558
+      ],
+      [
+       -4.08974,
+       57.478363
+      ]
+     ]
+    },
+    {
+     "unit": "jac-centre",
+     "type": "charge",
+     "path": [
+      [
+       -4.099487,
+       57.481152
+      ],
+      [
+       -4.090588,
+       57.479341
+      ]
+     ]
+    },
+    {
+     "unit": "jac-macdonalds",
+     "type": "advance",
+     "path": [
+      [
+       -4.103637,
+       57.485936
+      ],
+      [
+       -4.099846,
+       57.486886
+      ]
+     ]
+    },
+    {
+     "unit": "jac-minor",
+     "type": "advance",
+     "path": [
+      [
+       -4.101332,
+       57.483279
+      ],
+      [
+       -4.097541,
+       57.484229
+      ]
+     ]
+    },
+    {
+     "unit": "jac-reinforce",
+     "type": "advance",
+     "path": [
+      [
+       -4.10597,
+       57.488626
+      ],
+      [
+       -4.102179,
+       57.489576
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -4.089404,
+      57.483508
+     ],
+     "text": "Canister on the advancing clans",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "right-clash",
+   "title": "The charge strikes the government left",
+   "time": "During the charge",
+   "narrative": "The Jacobite right was met by a volley at almost point-blank range, yet many of its men still reached the line. Lochiel's regiment led the impact, and it fell on only two government regiments, Barrell's 4th Foot and Dejean's 37th. Barrell's lost 17 killed and 108 wounded out of 373 officers and men, and briefly lost one of its two colours; Dejean's lost 14 killed and 68 wounded. The Jacobite regiments suffered too: the three largest lost their commanding officers at the front of the advance, and Lochiel had his ankles broken by canister within a few yards of the government line.",
+   "positions": {
+    "jac-atholl": {
+     "at": [
+      -4.084718,
+      57.477638
+     ],
+     "state": "engaged"
+    },
+    "jac-lochiel": {
+     "at": [
+      -4.085496,
+      57.478534
+     ],
+     "state": "engaged"
+    },
+    "jac-appin": {
+     "at": [
+      -4.086132,
+      57.479268
+     ],
+     "state": "engaged"
+    },
+    "jac-centre": {
+     "at": [
+      -4.08698,
+      57.480246
+     ],
+     "state": "engaged"
+    },
+    "gov-left-foot": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "jac-atholl",
+     "type": "charge",
+     "path": [
+      [
+       -4.088326,
+       57.476733
+      ],
+      [
+       -4.084718,
+       57.477638
+      ]
+     ]
+    },
+    {
+     "unit": "jac-lochiel",
+     "type": "charge",
+     "path": [
+      [
+       -4.089104,
+       57.47763
+      ],
+      [
+       -4.085496,
+       57.478534
+      ]
+     ]
+    },
+    {
+     "unit": "jac-appin",
+     "type": "charge",
+     "path": [
+      [
+       -4.08974,
+       57.478363
+      ],
+      [
+       -4.086132,
+       57.479268
+      ]
+     ]
+    },
+    {
+     "unit": "jac-centre",
+     "type": "charge",
+     "path": [
+      [
+       -4.090588,
+       57.479341
+      ],
+      [
+       -4.08698,
+       57.480246
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -4.085516,
+      57.479025
+     ],
+     "text": "Hand-to-hand fighting at the 4th and 37th",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "left-stalls",
+   "title": "The Jacobite left stalls in the bog",
+   "time": "During the charge",
+   "narrative": "On the Jacobite left the advance was much slower: the ground was boggy and the men had several hundred yards further to go. The three MacDonald regiments stalled and resorted to ineffective long-range musket fire; Clanranald was wounded and Keppoch killed. The smaller units on their right, Maclachlan's Regiment and the battalions of Chisholm and Monaltrie, walked into artillery fire and fell back after heavy losses. Cumberland ordered two troops of Cobham's 10th Dragoons to ride the stalled left down, but the soft ground slowed them, and they turned on the Irish Picquets that Sullivan and Lord John Drummond had brought up to steady the flank.",
+   "positions": {
+    "jac-macdonalds": {
+     "at": [
+      -4.098633,
+      57.48719
+     ],
+     "state": "wavering"
+    },
+    "jac-minor": {
+     "at": [
+      -4.099361,
+      57.483773
+     ],
+     "state": "wavering"
+    },
+    "jac-irish": {
+     "at": [
+      -4.100966,
+      57.48988
+     ],
+     "width": 220,
+     "state": "engaged"
+    },
+    "gov-dragoons": {
+     "at": [
+      -4.099146,
+      57.490336
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "jac-macdonalds",
+     "type": "advance",
+     "path": [
+      [
+       -4.099846,
+       57.486886
+      ],
+      [
+       -4.098633,
+       57.48719
+      ]
+     ]
+    },
+    {
+     "unit": "jac-minor",
+     "type": "retreat",
+     "path": [
+      [
+       -4.097541,
+       57.484229
+      ],
+      [
+       -4.099361,
+       57.483773
+      ]
+     ]
+    },
+    {
+     "unit": "jac-irish",
+     "type": "advance",
+     "path": [
+      [
+       -4.106093,
+       57.482085
+      ],
+      [
+       -4.100966,
+       57.48988
+      ]
+     ]
+    },
+    {
+     "unit": "gov-dragoons",
+     "type": "attack",
+     "path": [
+      [
+       -4.085014,
+       57.489239
+      ],
+      [
+       -4.099146,
+       57.490336
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -4.101945,
+      57.484135
+     ],
+     "text": "Boggy ground slows the left",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "counter",
+   "title": "Huske closes the trap",
+   "time": "Soon after the impact",
+   "narrative": "John Huske, commanding the government second line, quickly organised a counter-attack. He sent forward Lord Sempill's Fourth Brigade, 1,078 men of the 25th, 59th and 8th Regiments of Foot, and told the 20th Foot to take a place between the 25th and the 37th. The Jacobite right, already fighting the 4th and 37th, was now surrounded on three sides by five battalions and exposed to volleys at close range from all three; unable to respond, the Highlanders broke and fled.",
+   "positions": {
+    "gov-sempill": {
+     "at": [
+      -4.089617,
+      57.482264
+     ],
+     "facing": 155,
+     "width": 150,
+     "depth": 30,
+     "state": "engaged"
+    },
+    "gov-20th": {
+     "at": [
+      -4.087894,
+      57.481257
+     ],
+     "state": "engaged"
+    },
+    "jac-atholl": {
+     "state": "wavering"
+    },
+    "jac-lochiel": {
+     "state": "wavering"
+    },
+    "jac-appin": {
+     "state": "wavering"
+    },
+    "jac-centre": {
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "gov-sempill",
+     "type": "advance",
+     "path": [
+      [
+       -4.086109,
+       57.483563
+      ],
+      [
+       -4.089617,
+       57.482264
+      ]
+     ]
+    },
+    {
+     "unit": "gov-20th",
+     "type": "advance",
+     "path": [
+      [
+       -4.082811,
+       57.479759
+      ],
+      [
+       -4.087894,
+       57.481257
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "collapse",
+   "title": "The first line collapses",
+   "time": "As the line breaks",
+   "narrative": "Murray brought up the Royal Ecossais and Kilmarnock's Footguards to shore up his left wing, but the first line had already collapsed. The Royal Ecossais pulled back, sheltering behind the Culwhiniac enclosure walls from the artillery, while Stapleton's Irish covered the Highlanders' retreat. This French stand gave Charles and the senior officers time to get away. Charles seems to have been rallying Perth's and Glenbucket's regiments when Sullivan told Captain Shea, the commander of his bodyguard, to take the Prince away; Charles reportedly called for a last charge, but Shea led him off the field.",
+   "positions": {
+    "jac-atholl": {
+     "at": [
+      -4.081183,
+      57.473563
+     ],
+     "state": "routed"
+    },
+    "jac-lochiel": {
+     "at": [
+      -4.081961,
+      57.474459
+     ],
+     "state": "routed"
+    },
+    "jac-appin": {
+     "at": [
+      -4.082597,
+      57.475193
+     ],
+     "state": "routed"
+    },
+    "jac-centre": {
+     "at": [
+      -4.083445,
+      57.476171
+     ],
+     "state": "routed"
+    },
+    "gov-left-foot": {
+     "state": "ready"
+    },
+    "gov-20th": {
+     "state": "ready"
+    },
+    "gov-sempill": {
+     "state": "ready"
+    },
+    "jac-ecossais": {
+     "at": [
+      -4.099328,
+      57.473804
+     ],
+     "width": 200,
+     "state": "ready"
+    },
+    "jac-reinforce": {
+     "state": "wavering"
+    },
+    "jac-charles": {
+     "at": [
+      -4.117805,
+      57.476885
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jac-atholl",
+     "type": "rout",
+     "path": [
+      [
+       -4.084718,
+       57.477638
+      ],
+      [
+       -4.081183,
+       57.473563
+      ]
+     ]
+    },
+    {
+     "unit": "jac-lochiel",
+     "type": "rout",
+     "path": [
+      [
+       -4.085496,
+       57.478534
+      ],
+      [
+       -4.081961,
+       57.474459
+      ]
+     ]
+    },
+    {
+     "unit": "jac-appin",
+     "type": "rout",
+     "path": [
+      [
+       -4.086132,
+       57.479268
+      ],
+      [
+       -4.082597,
+       57.475193
+      ]
+     ]
+    },
+    {
+     "unit": "jac-centre",
+     "type": "rout",
+     "path": [
+      [
+       -4.08698,
+       57.480246
+      ],
+      [
+       -4.083445,
+       57.476171
+      ]
+     ]
+    },
+    {
+     "unit": "jac-ecossais",
+     "type": "retreat",
+     "path": [
+      [
+       -4.103228,
+       57.476655
+      ],
+      [
+       -4.099328,
+       57.473804
+      ]
+     ]
+    },
+    {
+     "unit": "jac-charles",
+     "type": "retreat",
+     "path": [
+      [
+       -4.107192,
+       57.479545
+      ],
+      [
+       -4.117805,
+       57.476885
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pursuit",
+   "title": "Rout and pursuit",
+   "time": "Afternoon",
+   "narrative": "From that point the beaten army broke into groups. The Lowland regiments went south, toward Ruthven Barracks, and the remains of the right wing also drew off southward. The MacDonalds and the other Highland units of the left were cut off by government cavalry and had to flee down the road to Inverness, where they were a clear target for government dragoons. Major-General Humphrey Bland led the pursuit, which gave quarter to none except about fifty French officers and soldiers.",
+   "positions": {
+    "jac-lowland": {
+     "at": [
+      -4.094955,
+      57.471373
+     ],
+     "state": "routed"
+    },
+    "jac-ecossais": {
+     "at": [
+      -4.10351,
+      57.472185
+     ]
+    },
+    "jac-macdonalds": {
+     "at": [
+      -4.120238,
+      57.479973
+     ],
+     "state": "routed"
+    },
+    "jac-minor": {
+     "at": [
+      -4.115219,
+      57.480099
+     ],
+     "state": "routed"
+    },
+    "jac-reinforce": {
+     "at": [
+      -4.118848,
+      57.49036
+     ],
+     "state": "routed"
+    },
+    "jac-irish": {
+     "at": [
+      -4.110968,
+      57.49035
+     ],
+     "state": "ready"
+    },
+    "gov-dragoons": {
+     "at": [
+      -4.117814,
+      57.480322
+     ],
+     "facing": 275,
+     "state": "ready"
+    },
+    "jac-charles": {
+     "at": [
+      -4.135997,
+      57.472324
+     ]
+    },
+    "gov-centre": {
+     "at": [
+      -4.092538,
+      57.481952
+     ]
+    },
+    "gov-right": {
+     "at": [
+      -4.096387,
+      57.486389
+     ]
+    },
+    "gov-guns": {
+     "at": [
+      -4.090642,
+      57.482427
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jac-lowland",
+     "type": "retreat",
+     "path": [
+      [
+       -4.102732,
+       57.480339
+      ],
+      [
+       -4.094955,
+       57.471373
+      ]
+     ]
+    },
+    {
+     "unit": "jac-ecossais",
+     "type": "retreat",
+     "path": [
+      [
+       -4.099328,
+       57.473804
+      ],
+      [
+       -4.10351,
+       57.472185
+      ]
+     ]
+    },
+    {
+     "unit": "jac-macdonalds",
+     "type": "rout",
+     "path": [
+      [
+       -4.098633,
+       57.48719
+      ],
+      [
+       -4.106855,
+       57.480414
+      ],
+      [
+       -4.120238,
+       57.479973
+      ]
+     ]
+    },
+    {
+     "unit": "jac-minor",
+     "type": "rout",
+     "path": [
+      [
+       -4.099361,
+       57.483773
+      ],
+      [
+       -4.105183,
+       57.480369
+      ],
+      [
+       -4.115219,
+       57.480099
+      ]
+     ]
+    },
+    {
+     "unit": "jac-reinforce",
+     "type": "rout",
+     "path": [
+      [
+       -4.102179,
+       57.489576
+      ],
+      [
+       -4.118848,
+       57.49036
+      ]
+     ]
+    },
+    {
+     "unit": "jac-irish",
+     "type": "retreat",
+     "path": [
+      [
+       -4.100966,
+       57.48988
+      ],
+      [
+       -4.110968,
+       57.49035
+      ]
+     ]
+    },
+    {
+     "unit": "gov-dragoons",
+     "type": "pursuit",
+     "path": [
+      [
+       -4.099146,
+       57.490336
+      ],
+      [
+       -4.117814,
+       57.480322
+      ]
+     ]
+    },
+    {
+     "unit": "jac-charles",
+     "type": "retreat",
+     "path": [
+      [
+       -4.117805,
+       57.476885
+      ],
+      [
+       -4.135997,
+       57.472324
+      ]
+     ]
+    },
+    {
+     "unit": "gov-centre",
+     "type": "advance",
+     "path": [
+      [
+       -4.088747,
+       57.482902
+      ],
+      [
+       -4.092538,
+       57.481952
+      ]
+     ]
+    },
+    {
+     "unit": "gov-right",
+     "type": "advance",
+     "path": [
+      [
+       -4.092596,
+       57.487339
+      ],
+      [
+       -4.096387,
+       57.486389
+      ]
+     ]
+    },
+    {
+     "unit": "gov-guns",
+     "type": "advance",
+     "path": [
+      [
+       -4.089126,
+       57.482807
+      ],
+      [
+       -4.090642,
+       57.482427
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -4.121074,
+      57.479829
+     ],
+     "text": "Road to Inverness",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "aftermath",
+   "title": "The field and the campaign's end",
+   "time": "16 April and after",
+   "narrative": "Cumberland reported 50 dead and 259 wounded on the government side, among them Lord Robert Kerr killed and Sir Robert Rich, commanding the 4th Foot, badly wounded. Jacobite losses were between 1,500 and 2,000 killed or wounded, many of them in the pursuit; senior officer casualties included Keppoch, Strathallan and Walter Stapleton, who died of wounds shortly afterwards. About 1,500 men gathered at Ruthven Barracks and were told by Charles to disperse until he returned with French help; by 18 April most of the army had disbanded, and the French units surrendered at Inverness on 19 April. Charles reached Arisaig by 20 April and escaped to France in September. Leanach cottage probably served as the government field hospital.",
+   "notes": [
+    {
+     "at": [
+      -4.0826,
+      57.47848
+     ],
+     "text": "Leanach: probable field hospital",
+     "kind": "label"
+    }
+   ]
+  }
+ ]
+}

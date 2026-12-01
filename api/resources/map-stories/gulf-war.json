@@ -1,0 +1,1831 @@
+{
+ "schema": 3,
+ "slug": "gulf-war",
+ "kind": "war",
+ "entity": {
+  "name": "Gulf War",
+  "wikidata": "Q37643"
+ },
+ "title": "Gulf War, 1990-1991",
+ "date_label": "1990-1991",
+ "year": 1990,
+ "period": {
+  "start": {
+   "year": 1990,
+   "month": 8
+  },
+  "end": {
+   "year": 1991,
+   "month": 11
+  }
+ },
+ "camera": {
+  "center": [
+   46.5,
+   29.5
+  ],
+  "zoom": 5.4
+ },
+ "intro": "On 2 August 1990 Iraq invaded and overran Kuwait, a neighbour it had pressed to forgive its war debts and accused of overproducing oil. The Security Council demanded withdrawal at once, and the United States built a 42-country coalition around bases in Saudi Arabia, Operation Desert Shield. After the 15 January 1991 deadline, Operation Desert Storm began with five weeks of bombing and then, on 24 February, a ground offensive that freed Kuwait in about four days. Iraq's army was driven out with heavy losses, but Saddam Hussein stayed in power and crushed uprisings in the south and north, while retreating troops left Kuwait's oil wells burning.",
+ "outcome": "Coalition victory: Kuwait was liberated by 28 February 1991 and its emir restored, while Saddam Hussein remained in power.",
+ "uncertainty": "Every unit move, staging area and the routes of the invasion, VII Corps and the Highway of Death stretch are reconstructed. The Iraqi Republican Guard position, the Arab force's approach and the uprising region are conjectural. The air campaign's start is given as 16 or 17 January; it is described as lasting 42 days and nights, or as running from 17 January to 23 February. Of the 75 coalition aircraft lost, 44 or 42 are attributed to Iraqi action. Iraqi troops in Kuwait are put at about 600,000, or at 500,000 when the coalition swept into Kuwait. Both Medina Ridge and Norfolk are called the largest tank battle of the war. The Highway of Death bombing is said to have killed thousands of Iraqi troops, while Chuck Horner wrote that there were not so many dead Iraqis. Coalition deaths are given as 292, 147 of them killed by enemy action, or as 358 or 379, of whom 190 were killed by Iraqi fire. Estimates of Iraqi military dead vary widely: 20,000 to 50,000 killed in combat; 20,000 to 35,000 by some estimates; 20,000 to 26,000 in a Project on Defense Alternatives study; 10,000 to 12,000 combat deaths in the air campaign and as many as 10,000 casualties in the ground war in a report commissioned by the US Air Force; at least 65,000 according to Les Aspin, chairman of the House Armed Services Committee; and 100,000 to 120,000 military deaths in a 2022 Medact report. The number of Kuwaiti oil wells set alight is given as over 600, 605 to 732, nearly 700, 700 and 737.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Coalition",
+   "style": "dot"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Iraq",
+   "style": "dot"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Routes (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Gulf War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gulf_War",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "coalition",
+   "name": "Coalition",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   }
+  },
+  {
+   "id": "iraq",
+   "name": "Iraq",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Ba'athist Iraq",
+    "wikidata": "Q3108185"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "iraq-army",
+   "side": "iraq",
+   "kind": "army",
+   "label": "Iraqi army"
+  },
+  {
+   "id": "iraq-rg",
+   "side": "iraq",
+   "kind": "army",
+   "label": "Republican Guard"
+  },
+  {
+   "id": "kuwait-army",
+   "side": "coalition",
+   "kind": "army",
+   "label": "Kuwaiti army"
+  },
+  {
+   "id": "coalition",
+   "side": "coalition",
+   "kind": "army",
+   "label": "US-led coalition"
+  },
+  {
+   "id": "marines",
+   "side": "coalition",
+   "kind": "army",
+   "label": "Marine divisions"
+  },
+  {
+   "id": "saudi-force",
+   "side": "coalition",
+   "kind": "army",
+   "label": "Saudi and Qatari forces"
+  },
+  {
+   "id": "arab-force",
+   "side": "coalition",
+   "kind": "army",
+   "label": "Arab forces"
+  }
+ ],
+ "features": [
+  {
+   "id": "kuwait-city",
+   "kind": "city",
+   "label": "Kuwait City",
+   "at": [
+    47.973,
+    29.38
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kuwait City",
+    "wikidata": "Q35178"
+   }
+  },
+  {
+   "id": "baghdad",
+   "kind": "city",
+   "label": "Baghdad",
+   "at": [
+    44.387,
+    33.306
+   ],
+   "active": false,
+   "entity": {
+    "name": "Baghdad",
+    "wikidata": "Q1530"
+   }
+  },
+  {
+   "id": "riyadh",
+   "kind": "city",
+   "label": "Riyadh",
+   "at": [
+    46.716,
+    24.639
+   ],
+   "active": false,
+   "entity": {
+    "name": "Riyadh",
+    "wikidata": "Q3692"
+   }
+  },
+  {
+   "id": "dhahran",
+   "kind": "city",
+   "label": "Dhahran",
+   "at": [
+    50.12,
+    26.297
+   ],
+   "active": false,
+   "entity": {
+    "name": "Dhahran",
+    "wikidata": "Q268915"
+   }
+  },
+  {
+   "id": "ramat-gan",
+   "kind": "city",
+   "label": "Ramat Gan",
+   "at": [
+    34.824,
+    32.07
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ramat Gan",
+    "wikidata": "Q192807"
+   }
+  },
+  {
+   "id": "khafji-town",
+   "kind": "town",
+   "label": "Khafji",
+   "at": [
+    48.492,
+    28.423
+   ],
+   "active": false,
+   "entity": {
+    "name": "Khafji"
+   }
+  },
+  {
+   "id": "kuwait-airport",
+   "kind": "site",
+   "label": "Kuwait International Airport",
+   "at": [
+    47.955,
+    29.22
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kuwait International Airport"
+   }
+  },
+  {
+   "id": "medina-site",
+   "kind": "site",
+   "label": "Battle of Medina Ridge, 27 February 1991",
+   "at": [
+    46.935,
+    30.174
+   ],
+   "entity": {
+    "name": "Battle of Medina Ridge",
+    "wikidata": "Q1634629"
+   },
+   "active": false
+  },
+  {
+   "id": "oil-fires",
+   "kind": "site",
+   "label": "Kuwaiti oil fires, 1991",
+   "at": [
+    47.7,
+    29.1
+   ],
+   "entity": {
+    "name": "Kuwaiti oil fires",
+    "wikidata": "Q4115156"
+   },
+   "active": false
+  },
+  {
+   "id": "route-inv",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Iraqi invasion, 2 August 1990",
+   "line": [
+    [
+     47.809,
+     30.495
+    ],
+    [
+     47.7624,
+     30.3055
+    ],
+    [
+     47.716,
+     30.116
+    ],
+    [
+     47.7581,
+     29.933
+    ],
+    [
+     47.8,
+     29.75
+    ],
+    [
+     47.8867,
+     29.565
+    ],
+    [
+     47.973,
+     29.38
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-vii",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "VII Corps advance, February 1991",
+   "line": [
+    [
+     46.2,
+     29.1
+    ],
+    [
+     46.1668,
+     29.3667
+    ],
+    [
+     46.1335,
+     29.6333
+    ],
+    [
+     46.1,
+     29.9
+    ],
+    [
+     46.109,
+     30.113
+    ],
+    [
+     46.5219,
+     30.1441
+    ],
+    [
+     46.935,
+     30.174
+    ],
+    [
+     47.193,
+     29.9623
+    ],
+    [
+     47.45,
+     29.75
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-hwy",
+   "kind": "route",
+   "route_kind": "road",
+   "label": "Highway of Death stretch",
+   "line": [
+    [
+     47.672,
+     29.347
+    ],
+    [
+     47.65,
+     29.6
+    ],
+    [
+     47.62,
+     29.9
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "kuwait-zone",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Occupied Kuwait",
+   "area": [
+    [
+     47.7002,
+     28.5281
+    ],
+    [
+     47.6619,
+     28.5363
+    ],
+    [
+     46.5624,
+     29.036
+    ],
+    [
+     46.5291,
+     29.0635
+    ],
+    [
+     46.5177,
+     29.1023
+    ],
+    [
+     46.5417,
+     29.1508
+    ],
+    [
+     47.6417,
+     30.1013
+    ],
+    [
+     47.6988,
+     30.1219
+    ],
+    [
+     48.0299,
+     30.0171
+    ],
+    [
+     48.0759,
+     29.9793
+    ],
+    [
+     48.4319,
+     28.6015
+    ],
+    [
+     48.4187,
+     28.5608
+    ],
+    [
+     48.366,
+     28.5294
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "iraq"
+  },
+  {
+   "id": "uprising",
+   "kind": "region",
+   "region_kind": "affected",
+   "label": "Southern uprising area",
+   "area": [
+    [
+     48.0451,
+     30.7918
+    ],
+    [
+     48.2193,
+     30.5618
+    ],
+    [
+     48.1932,
+     30.3548
+    ],
+    [
+     48.0389,
+     30.1949
+    ],
+    [
+     47.8081,
+     30.1353
+    ],
+    [
+     46.025,
+     30.7352
+    ],
+    [
+     44.0451,
+     31.7338
+    ],
+    [
+     43.6275,
+     32.4789
+    ],
+    [
+     43.6227,
+     32.7526
+    ],
+    [
+     43.8487,
+     32.9496
+    ],
+    [
+     44.1748,
+     32.9553
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "iraq"
+  }
+ ],
+ "steps": [
+  {
+   "id": "invasion",
+   "title": "The invasion of Kuwait",
+   "time": "2 August 1990",
+   "narrative": "Iraq came out of the war with Iran in 1988 heavily in debt, much of it owed to Saudi Arabia and Kuwait, and it pressed both to forgive it. It also accused Kuwait of overproducing oil and so depressing the price. After the Jeddah talks left a gap between Iraq's demand for ten billion dollars and Kuwait's offer of five hundred million, Saddam Hussein ordered the attack. It began on 2 August 1990 with bombing of Kuwait City. Commandos crossed the border first, a main force drove down the highway to the capital, and a second force swung east to cut the city off from the south.",
+   "positions": {
+    "iraq-army": {
+     "at": [
+      47.973,
+      29.38
+     ]
+    },
+    "kuwait-army": {
+     "at": [
+      47.672,
+      29.347
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "iraq-army",
+     "type": "advance",
+     "path": [
+      [
+       47.809,
+       30.495
+      ],
+      [
+       47.716,
+       30.116
+      ],
+      [
+       47.8,
+       29.75
+      ],
+      [
+       47.973,
+       29.38
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "kuwait-army",
+     "type": "march",
+     "path": [
+      [
+       47.973,
+       29.38
+      ],
+      [
+       47.672,
+       29.347
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      47.672,
+      29.347
+     ],
+     "text": "Kuwaiti armour defends near Al Jahra",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1990,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     47.6,
+     29.8
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "role": "invader",
+     "show": true
+    },
+    {
+     "name": "Kuwait",
+     "wikidata": "Q817",
+     "role": "invaded",
+     "show": true
+    },
+    {
+     "name": "Saddam Hussein",
+     "wikidata": "Q1316",
+     "role": "Iraqi president"
+    },
+    {
+     "name": "Iraqi invasion of Kuwait",
+     "wikidata": "Q856650",
+     "role": "opening operation"
+    }
+   ],
+   "features": {
+    "route-inv": {
+     "active": true,
+     "line": [
+      [
+       47.809,
+       30.495
+      ],
+      [
+       47.7624,
+       30.3055
+      ],
+      [
+       47.716,
+       30.116
+      ],
+      [
+       47.7581,
+       29.933
+      ],
+      [
+       47.8,
+       29.75
+      ],
+      [
+       47.8867,
+       29.565
+      ],
+      [
+       47.973,
+       29.38
+      ]
+     ]
+    },
+    "kuwait-city": {
+     "active": true,
+     "state": "captured",
+     "by": "iraq"
+    }
+   }
+  },
+  {
+   "id": "occupation",
+   "title": "Kuwait overrun",
+   "time": "2 to 8 August 1990",
+   "narrative": "Within twelve hours most resistance had ended and the royal family had fled. After two days of intense combat most of the Kuwaiti army had either been overrun or escaped to Saudi Arabia, and the emir and key ministers drove south along the highway to refuge there. Iraqi forces consolidated Kuwait City, then redeployed along the Saudi border. Saddam first set up a short-lived puppet government and on 8 August named his cousin Ali Hassan al-Majid as governor. Kuwaitis also founded an armed resistance, whose casualty rate far exceeded that of the coalition forces and Western hostages.",
+   "positions": {
+    "iraq-army": {
+     "at": [
+      47.95,
+      28.75
+     ]
+    },
+    "kuwait-army": {
+     "at": [
+      48.25,
+      28.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "iraq-army",
+     "type": "march",
+     "path": [
+      [
+       47.973,
+       29.38
+      ],
+      [
+       47.973,
+       29.38
+      ],
+      [
+       47.95,
+       28.75
+      ]
+     ]
+    },
+    {
+     "unit": "kuwait-army",
+     "type": "retreat",
+     "path": [
+      [
+       47.672,
+       29.347
+      ],
+      [
+       48.0,
+       29.0
+      ],
+      [
+       48.25,
+       28.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1990,
+    "month": 8,
+    "end": {
+     "year": 1990,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     47.9,
+     29.0
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    },
+    {
+     "name": "Kuwait",
+     "wikidata": "Q817",
+     "show": true
+    },
+    {
+     "name": "Republic of Kuwait",
+     "wikidata": "Q868942",
+     "role": "Iraqi puppet state"
+    },
+    {
+     "name": "Jaber al-Ahmad al-Sabah",
+     "wikidata": "Q217194",
+     "role": "emir, fled to Saudi Arabia"
+    }
+   ],
+   "features": {
+    "kuwait-zone": {
+     "active": true,
+     "area": [
+      [
+       47.7002,
+       28.5281
+      ],
+      [
+       47.6619,
+       28.5363
+      ],
+      [
+       46.5624,
+       29.036
+      ],
+      [
+       46.5291,
+       29.0635
+      ],
+      [
+       46.5177,
+       29.1023
+      ],
+      [
+       46.5417,
+       29.1508
+      ],
+      [
+       47.6417,
+       30.1013
+      ],
+      [
+       47.6988,
+       30.1219
+      ],
+      [
+       48.0299,
+       30.0171
+      ],
+      [
+       48.0759,
+       29.9793
+      ],
+      [
+       48.4319,
+       28.6015
+      ],
+      [
+       48.4187,
+       28.5608
+      ],
+      [
+       48.366,
+       28.5294
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "shield",
+   "title": "Operation Desert Shield",
+   "time": "August 1990 to January 1991",
+   "narrative": "The Security Council demanded withdrawal on the day of the invasion and authorized an embargo four days later. US forces built up in Saudi Arabia, and a coalition of forces from 42 countries was assembled, the broadest alliance since the Second World War. Its largest contributors were the United States, Saudi Arabia, the United Kingdom and Egypt. Norman Schwarzkopf commanded. On 29 November the Council authorized all necessary means if Iraq had not left Kuwait by 15 January 1991. Iraq held on, with several hundred thousand troops in Kuwait.",
+   "positions": {
+    "coalition": {
+     "at": [
+      45.963,
+      28.433
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "coalition",
+     "type": "march",
+     "path": [
+      [
+       46.716,
+       24.639
+      ],
+      [
+       46.2,
+       26.5
+      ],
+      [
+       45.963,
+       28.433
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      50.12,
+      26.297
+     ],
+     "text": "US supplies landed at Dhahran and Dammam",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1990,
+    "month": 8,
+    "end": {
+     "year": 1991,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     47.5,
+     27.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "leading contributor",
+     "show": true
+    },
+    {
+     "name": "Saudi Arabia",
+     "wikidata": "Q851",
+     "role": "host of the buildup",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "contributor"
+    },
+    {
+     "name": "Egypt",
+     "wikidata": "Q79",
+     "role": "contributor"
+    },
+    {
+     "name": "France",
+     "wikidata": "Q142",
+     "role": "contributor"
+    },
+    {
+     "name": "Norman Schwarzkopf Jr.",
+     "wikidata": "Q310188",
+     "role": "coalition commander"
+    },
+    {
+     "name": "George H. W. Bush",
+     "wikidata": "Q23505",
+     "role": "US president"
+    }
+   ],
+   "features": {
+    "riyadh": {
+     "active": true
+    },
+    "dhahran": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "air",
+   "title": "Desert Storm opens: the air campaign",
+   "time": "17 January 1991",
+   "narrative": "After the deadline passed, the coalition began an aerial and naval bombardment of Iraq and Iraqi-occupied Kuwait. It went on for 42 days and nights, in one of the most intensive air bombardments in military history: over 100,000 sorties and 88,500 tonnes of bombs, which destroyed military and civilian infrastructure alike. Its first targets were Iraqi command and control bunkers, Scud launch sites, telecommunications and airfields. Iraqi air defences proved surprisingly ineffective, and the coalition lost only 75 aircraft.",
+   "moves": [
+    {
+     "unit": "coalition",
+     "type": "fire",
+     "path": [
+      [
+       45.963,
+       28.433
+      ],
+      [
+       44.387,
+       33.306
+      ]
+     ],
+     "label": "Air and naval strikes on Iraq",
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1991,
+    "month": 1,
+    "end": {
+     "year": 1991,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     45.5,
+     31.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    },
+    {
+     "name": "Gulf War air campaign",
+     "wikidata": "Q8256467",
+     "role": "air phase"
+    },
+    {
+     "name": "Chuck Horner",
+     "wikidata": "Q5115534",
+     "role": "air commander"
+    }
+   ],
+   "features": {
+    "baghdad": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "scuds",
+   "title": "Scud missiles on Israel and Saudi Arabia",
+   "time": "January to February 1991",
+   "narrative": "Iraq had said openly that it would attack Israel if invaded, and after the bombing began it fired eight missiles the next day. In all it fired 88 Scuds during the war. Iraq hoped to provoke an Israeli response, so that Arab states would leave the coalition rather than fight beside Israel. Bush pressed Prime Minister Shamir not to retaliate, and the coalition promised Patriot missiles for Israel's defence. Fired at extreme range, the Scuds were inaccurate, and two Israeli civilians died as a direct result. Iraq fired 47 Scuds into Saudi Arabia, and on 25 February one hit a US Army barracks in Dhahran, killing 28 soldiers.",
+   "notes": [
+    {
+     "at": [
+      34.824,
+      32.07
+     ],
+     "text": "Scud strikes on Israel",
+     "kind": "event"
+    },
+    {
+     "at": [
+      50.12,
+      26.297
+     ],
+     "text": "Scud strikes on Saudi Arabia",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1991,
+    "month": 1,
+    "end": {
+     "year": 1991,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     42.0,
+     30.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    },
+    {
+     "name": "Saudi Arabia",
+     "wikidata": "Q851",
+     "show": true
+    },
+    {
+     "name": "Tariq Aziz",
+     "wikidata": "Q315214",
+     "role": "Iraqi foreign minister"
+    }
+   ],
+   "features": {
+    "ramat-gan": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "khafji",
+   "title": "Battle of Khafji",
+   "time": "29 January 1991 and after",
+   "narrative": "On 29 January Iraqi tanks and infantry attacked and occupied the lightly defended Saudi town of Khafji. Two days later the Iraqis were driven out by the Saudi Arabian National Guard, supported by Qatari forces and US Marines, with extensive artillery. Coalition air power meanwhile hit the advancing columns: 140 aircraft were diverted against two armoured divisions and Iraqi losses included 357 tanks. Allied dead included 11 Americans killed in two friendly-fire incidents and 14 airmen in a downed gunship. Iraqi dead are put at 60 to 300, with 400 captured.",
+   "positions": {
+    "iraq-army": {
+     "at": [
+      48.492,
+      28.423
+     ]
+    },
+    "saudi-force": {
+     "at": [
+      48.5,
+      28.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "iraq-army",
+     "type": "attack",
+     "path": [
+      [
+       47.95,
+       28.75
+      ],
+      [
+       48.492,
+       28.423
+      ]
+     ]
+    },
+    {
+     "unit": "saudi-force",
+     "type": "attack",
+     "path": [
+      [
+       48.6,
+       27.7
+      ],
+      [
+       48.5,
+       28.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1991,
+    "month": 1,
+    "end": {
+     "year": 1991,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     47.4,
+     28.6
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    },
+    {
+     "name": "Saudi Arabia",
+     "wikidata": "Q851",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "Marines in support"
+    }
+   ],
+   "features": {
+    "khafji-town": {
+     "active": true,
+     "state": "captured",
+     "by": "iraq"
+    }
+   }
+  },
+  {
+   "id": "prep",
+   "title": "Artillery and the breach",
+   "time": "15 to 23 February 1991",
+   "narrative": "Ground operations began before the main assault. On 15 February Task Force 1-41 Infantry was the first coalition force across the Saudi border, and on 17 February it fought direct and indirect fire fights with the enemy. A massive artillery preparation, about 300 guns from several countries, fired over 14,000 rounds, with 4,900 rockets added. Iraq lost close to 22 artillery battalions in the opening stage. Engineers marked and proofed assault lanes through the Iraqi defences so that the 1st Infantry and 1st Armoured Divisions could pass forward.",
+   "positions": {
+    "iraq-army": {
+     "at": [
+      47.9,
+      29.0
+     ]
+    },
+    "iraq-rg": {
+     "at": [
+      46.935,
+      30.174
+     ]
+    },
+    "coalition": {
+     "at": [
+      46.2,
+      29.1
+     ]
+    },
+    "marines": {
+     "at": [
+      48.0,
+      28.42
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "iraq-army",
+     "type": "retreat",
+     "path": [
+      [
+       48.492,
+       28.423
+      ],
+      [
+       47.9,
+       29.0
+      ]
+     ]
+    },
+    {
+     "unit": "iraq-rg",
+     "type": "march",
+     "path": [
+      [
+       46.935,
+       30.174
+      ],
+      [
+       46.935,
+       30.174
+      ]
+     ]
+    },
+    {
+     "unit": "coalition",
+     "type": "advance",
+     "path": [
+      [
+       45.963,
+       28.433
+      ],
+      [
+       46.0,
+       28.8
+      ],
+      [
+       46.2,
+       29.1
+      ]
+     ]
+    },
+    {
+     "unit": "marines",
+     "type": "march",
+     "path": [
+      [
+       48.0,
+       28.42
+      ],
+      [
+       48.0,
+       28.42
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1991,
+    "month": 2,
+    "end": {
+     "year": 1991,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     46.8,
+     29.2
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "1st Armoured Division",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    }
+   ],
+   "features": {
+    "khafji-town": {
+     "state": "held",
+     "by": "coalition"
+    }
+   }
+  },
+  {
+   "id": "offensive",
+   "title": "The ground offensive begins",
+   "time": "24 February 1991",
+   "narrative": "The main attack began on 24 February after a 90,000-round artillery preparation. The 1st and 2nd Marine Divisions and the 1st Light Armored Infantry Battalion crossed into Kuwait toward Kuwait City, meeting trenches, wire and minefields that were poorly defended and overrun in hours. Arab forces advanced from the east against little resistance. Fearing the Republican Guard might escape, commanders sent British armour in 15 hours ahead of schedule and ordered US forces after the Guard. About 150,000 troops and 1,500 tanks advanced, and Iraqi counterattacks were repulsed.",
+   "positions": {
+    "coalition": {
+     "at": [
+      46.1,
+      29.9
+     ]
+    },
+    "marines": {
+     "at": [
+      47.9,
+      29.05
+     ]
+    },
+    "arab-force": {
+     "at": [
+      48.2,
+      29.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "coalition",
+     "type": "advance",
+     "path": [
+      [
+       46.2,
+       29.1
+      ],
+      [
+       46.1,
+       29.9
+      ]
+     ]
+    },
+    {
+     "unit": "marines",
+     "type": "advance",
+     "path": [
+      [
+       48.0,
+       28.42
+      ],
+      [
+       47.9,
+       29.05
+      ]
+     ]
+    },
+    {
+     "unit": "arab-force",
+     "type": "advance",
+     "path": [
+      [
+       48.4,
+       28.3
+      ],
+      [
+       48.2,
+       29.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1991,
+    "month": 2,
+    "end": {
+     "year": 1991,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     47.2,
+     29.7
+    ],
+    "zoom": 6.5
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "VII Corps and Marines",
+     "show": true
+    },
+    {
+     "name": "United Kingdom",
+     "wikidata": "Q145",
+     "role": "1st Armoured Division"
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    },
+    {
+     "name": "Liberation of Kuwait Campaign",
+     "wikidata": "Q6541036",
+     "role": "ground campaign"
+    }
+   ],
+   "features": {
+    "route-vii": {
+     "active": true,
+     "line": [
+      [
+       46.2,
+       29.1
+      ],
+      [
+       46.1668,
+       29.3667
+      ],
+      [
+       46.1335,
+       29.6333
+      ],
+      [
+       46.1,
+       29.9
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "tanks",
+   "title": "The tank battles",
+   "time": "26 to 27 February 1991",
+   "narrative": "Coalition armour turned east against the Republican Guard. Medina Ridge, fought on 27 February, is considered by some the largest tank battle of the war, while others give that place to the Battle of Norfolk, the second largest in American history after the Bulge. VII Corps had 1,487 tanks and 146,321 troops. By the end of operations it had driven 260 kilometres, taken 22,000 prisoners and destroyed 1,350 Iraqi tanks. Tawakalna Division, Iraq's strongest, had about 220 T-72s. The Marines fought their biggest tank action at Kuwait airport.",
+   "positions": {
+    "coalition": {
+     "at": [
+      46.935,
+      30.174
+     ]
+    },
+    "iraq-rg": {
+     "state": "routed"
+    },
+    "marines": {
+     "at": [
+      47.955,
+      29.22
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "coalition",
+     "type": "attack",
+     "path": [
+      [
+       46.1,
+       29.9
+      ],
+      [
+       46.109,
+       30.113
+      ],
+      [
+       46.55,
+       30.2
+      ],
+      [
+       46.935,
+       30.174
+      ]
+     ]
+    },
+    {
+     "unit": "marines",
+     "type": "advance",
+     "path": [
+      [
+       47.9,
+       29.05
+      ],
+      [
+       47.955,
+       29.22
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1991,
+    "month": 2,
+    "end": {
+     "year": 1991,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     47.6,
+     29.4
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    },
+    {
+     "name": "Battle of Medina Ridge",
+     "wikidata": "Q1634629",
+     "role": "armoured battle"
+    },
+    {
+     "name": "Battle of Norfolk",
+     "wikidata": "Q3636553",
+     "role": "armoured battle"
+    }
+   ],
+   "features": {
+    "route-vii": {
+     "line": [
+      [
+       46.2,
+       29.1
+      ],
+      [
+       46.1668,
+       29.3667
+      ],
+      [
+       46.1335,
+       29.6333
+      ],
+      [
+       46.1,
+       29.9
+      ],
+      [
+       46.109,
+       30.113
+      ],
+      [
+       46.5219,
+       30.1441
+      ],
+      [
+       46.935,
+       30.174
+      ],
+      [
+       47.193,
+       29.9623
+      ],
+      [
+       47.45,
+       29.75
+      ]
+     ]
+    },
+    "medina-site": {
+     "active": true
+    },
+    "kuwait-airport": {
+     "active": true,
+     "state": "captured",
+     "by": "coalition"
+    }
+   }
+  },
+  {
+   "id": "liberation",
+   "title": "Liberation and the Highway of Death",
+   "time": "26 to 27 February 1991",
+   "narrative": "Kuwaiti forces were given the task of retaking their capital, and the Iraqis offered only light resistance. On 27 February Saddam ordered a retreat and President Bush declared Kuwait liberated. In the night of 26 to 27 February a column of about 1,400 vehicles had begun leaving on the main road north of Al Jahra. Spotted by a Joint STARS aircraft, it was attacked by two A-10s, which left a 60-kilometre stretch of wreckage. Chuck Horner wrote that there were many dead vehicles but fewer dead Iraqis, as men scattered into the desert.",
+   "positions": {
+    "iraq-army": {
+     "at": [
+      47.62,
+      29.9
+     ]
+    },
+    "kuwait-army": {
+     "at": [
+      47.973,
+      29.38
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "iraq-army",
+     "type": "retreat",
+     "path": [
+      [
+       47.9,
+       29.0
+      ],
+      [
+       47.672,
+       29.347
+      ],
+      [
+       47.65,
+       29.6
+      ],
+      [
+       47.62,
+       29.9
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "kuwait-army",
+     "type": "advance",
+     "path": [
+      [
+       48.25,
+       28.3
+      ],
+      [
+       47.973,
+       29.38
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      47.65,
+      29.6
+     ],
+     "text": "Highway of Death",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1991,
+    "month": 2,
+    "end": {
+     "year": 1991,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     47.9,
+     29.2
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Kuwait",
+     "wikidata": "Q817",
+     "role": "liberated",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "air power"
+    }
+   ],
+   "features": {
+    "route-hwy": {
+     "active": true,
+     "line": [
+      [
+       47.672,
+       29.347
+      ],
+      [
+       47.65,
+       29.6
+      ],
+      [
+       47.62,
+       29.9
+      ]
+     ]
+    },
+    "kuwait-city": {
+     "state": "held",
+     "by": "coalition"
+    },
+    "kuwait-zone": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "ceasefire",
+   "title": "Ceasefire",
+   "time": "28 February to 3 March 1991",
+   "narrative": "The coalition halted its offensive on 28 February. Horner recalled that by 27 February talk had turned to ending hostilities, since Kuwait was free and the coalition did not want to govern Iraq. On 3 March a ceasefire agreement was negotiated and signed at a conference in coalition-occupied Iraqi territory, which allowed Iraq to fly armed helicopters on its side of the temporary border. Bush and Brent Scowcroft later argued that marching on to Baghdad would have fractured the alliance and brought heavy costs, and Dick Cheney made the same case in 1992. Coalition deaths were much lower than expected.",
+   "positions": {
+    "coalition": {
+     "at": [
+      46.4,
+      30.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "coalition",
+     "type": "march",
+     "path": [
+      [
+       46.935,
+       30.174
+      ],
+      [
+       46.4,
+       30.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1991,
+    "month": 2,
+    "end": {
+     "year": 1991,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     46.5,
+     30.4
+    ],
+    "zoom": 5.9
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    },
+    {
+     "name": "Kuwait",
+     "wikidata": "Q817",
+     "show": true
+    },
+    {
+     "name": "Brent Scowcroft",
+     "wikidata": "Q656511",
+     "role": "national security adviser"
+    }
+   ]
+  },
+  {
+   "id": "aftermath",
+   "title": "Uprisings and burning oil",
+   "time": "March to November 1991",
+   "narrative": "On 1 March a revolt broke out in Basra and within days spread to the largest Shia cities of the south, including Najaf, Karbala, Nasiriyah and Samawah. Kurds rose in the north. Neither received the American support they had been led to expect, and the Iraqi army, using helicopters, crushed both by 5 April, killing an estimated 25,000 to 100,000 people. Retreating Iraqi troops had also set fire to hundreds of Kuwaiti oil wells, which lost around 6 million barrels a day and burned until November. In Kuwait the emir returned, and over 400,000 people, many Palestinians, were expelled.",
+   "positions": {
+    "iraq-army": {
+     "at": [
+      47.809,
+      30.495
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "iraq-army",
+     "type": "march",
+     "path": [
+      [
+       47.62,
+       29.9
+      ],
+      [
+       47.809,
+       30.495
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1991,
+    "month": 3,
+    "end": {
+     "year": 1991,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     46.0,
+     31.0
+    ],
+    "zoom": 5.7
+   },
+   "entities": [
+    {
+     "name": "Ba'athist Iraq",
+     "wikidata": "Q3108185",
+     "show": true
+    },
+    {
+     "name": "Kuwait",
+     "wikidata": "Q817",
+     "show": true
+    },
+    {
+     "name": "1991 Iraqi uprisings",
+     "wikidata": "Q760002",
+     "role": "rebellion"
+    },
+    {
+     "name": "Kuwaiti oil fires",
+     "wikidata": "Q4115156",
+     "role": "scorched earth"
+    }
+   ],
+   "features": {
+    "uprising": {
+     "active": true,
+     "state": "infected",
+     "area": [
+      [
+       48.0451,
+       30.7918
+      ],
+      [
+       48.2193,
+       30.5618
+      ],
+      [
+       48.1932,
+       30.3548
+      ],
+      [
+       48.0389,
+       30.1949
+      ],
+      [
+       47.8081,
+       30.1353
+      ],
+      [
+       46.025,
+       30.7352
+      ],
+      [
+       44.0451,
+       31.7338
+      ],
+      [
+       43.6275,
+       32.4789
+      ],
+      [
+       43.6227,
+       32.7526
+      ],
+      [
+       43.8487,
+       32.9496
+      ],
+      [
+       44.1748,
+       32.9553
+      ]
+     ]
+    },
+    "oil-fires": {
+     "active": true,
+     "state": "burning"
+    }
+   }
+  }
+ ]
+}

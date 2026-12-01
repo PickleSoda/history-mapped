@@ -1,0 +1,3729 @@
+{
+ "schema": 3,
+ "slug": "chinese-civil-war",
+ "kind": "war",
+ "entity": {
+  "name": "Chinese Civil War",
+  "wikidata": "Q179975"
+ },
+ "title": "The Chinese Civil War, 1927-1950",
+ "date_label": "1927–1987",
+ "year": 1927,
+ "period": {
+  "start": {
+   "year": 1927,
+   "month": 8
+  },
+  "end": {
+   "year": 1987,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   112.0,
+   33.0
+  ],
+  "zoom": 3.9
+ },
+ "intro": "The Chinese Civil War was fought between the Nationalist government of the Republic of China under the Kuomintang and the Chinese Communist Party. Fighting began on 1 August 1927 at Nanchang, after the Shanghai massacre broke the First United Front. It ran through ten years of campaigns in the south and the Long March to Shaanxi. It paused for the war against Japan from 1937, though clashes went on. Full war resumed in 1946, and in 1948 and 1949 the Communists won the northeast, the Huai valley and the Beijing-Tianjin area, crossed the Yangtze, and proclaimed the People's Republic on 1 October 1949. The Nationalist government retreated to Taiwan on 7 December 1949.",
+ "outcome": "Communist victory: the People's Republic took the mainland, and the Nationalist government held Taiwan and a few islands.",
+ "uncertainty": "The marches, the base areas, the Northeast front, the 1949 Communist area, the Hainan crossing and the army and government moves are reconstructed, not traced. Estimates of the Long March distance differ: Mao's 12,500 km, the 10,000 km of his poem of October 1935, over 9,000 km in 370 days in another account, and about 6,000 km by Ed Jocelyn and Andrew McEwen, who retraced the route in 2003. Sources differ on the start of the Pingjin Campaign (21 or 29 November 1948) and the start of the Yangtze crossing (20 or 21 April 1949). Figures for the Communist forces in 1945 vary: a main force of 1.2 million backed by a militia of 2 million in one account, 1.27 million men and 2.68 million militia in the autumn of 1945 in another. Communist losses in the Pingjin Campaign are given as 40,000 at Zhangjiakou alone in one account and 39,000 for the whole campaign, from PRC sources, in another. The Taiyuan toll of Nationalist officials who killed themselves is disputed: about 46 on mainland Chinese evidence, 120 to 130 in Nationalist records, 500 in the commemorative tradition. The Taiyuan casualty figures, more than 130,000 Nationalist defenders killed and 45,000 Communist soldiers dead, come from Communist records.",
+ "legend": [
+  {
+   "swatch": "#dc2626",
+   "label": "Communist forces and areas",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Nationalist forces",
+   "style": "fill"
+  },
+  {
+   "swatch": "#dc2626",
+   "label": "Marches (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Chinese Civil War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chinese_Civil_War",
+   "kind": "web"
+  },
+  {
+   "title": "Long March — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Long_March",
+   "kind": "web"
+  },
+  {
+   "title": "Xi'an Incident — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Xi'an_Incident",
+   "kind": "web"
+  },
+  {
+   "title": "Liaoshen campaign — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Liaoshen_campaign",
+   "kind": "web"
+  },
+  {
+   "title": "Huaihai campaign — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Huaihai_campaign",
+   "kind": "web"
+  },
+  {
+   "title": "Pingjin campaign — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pingjin_campaign",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Guningtou — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Guningtou",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "ccp",
+   "name": "Chinese Communist Party",
+   "color": "#dc2626",
+   "polity": {
+    "name": "Chinese Communist Party",
+    "wikidata": "Q17427"
+   }
+  },
+  {
+   "id": "kmt",
+   "name": "Nationalist government",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Republic of China",
+    "wikidata": "Q13426199"
+   }
+  },
+  {
+   "id": "ussr",
+   "name": "Soviet Union",
+   "color": "#6b7280",
+   "polity": {
+    "name": "Soviet Union",
+    "wikidata": "Q15180"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "ccp-main",
+   "side": "ccp",
+   "kind": "army",
+   "label": "Red Army main force"
+  },
+  {
+   "id": "gz-rising",
+   "side": "ccp",
+   "kind": "group",
+   "label": "Guangzhou rising"
+  },
+  {
+   "id": "kmt-main",
+   "side": "kmt",
+   "kind": "army",
+   "label": "Nationalist armies"
+  },
+  {
+   "id": "zhang-army",
+   "side": "ccp",
+   "kind": "army",
+   "label": "Fourth Front Army"
+  },
+  {
+   "id": "kmt-gov",
+   "side": "kmt",
+   "kind": "expedition",
+   "label": "Nationalist government"
+  },
+  {
+   "id": "soviet",
+   "side": "ussr",
+   "kind": "army",
+   "label": "Soviet forces in Manchuria"
+  },
+  {
+   "id": "kmt-ne",
+   "side": "kmt",
+   "kind": "army",
+   "label": "Nationalist northern armies"
+  },
+  {
+   "id": "ccp-ne",
+   "side": "ccp",
+   "kind": "army",
+   "label": "Northeast army (Lin Biao)"
+  },
+  {
+   "id": "ccp-east",
+   "side": "ccp",
+   "kind": "army",
+   "label": "Communist eastern armies"
+  },
+  {
+   "id": "ccp-north",
+   "side": "ccp",
+   "kind": "army",
+   "label": "Pingjin forces"
+  },
+  {
+   "id": "ccp-fleet",
+   "side": "ccp",
+   "kind": "fleet",
+   "label": "Hainan landing force"
+  },
+  {
+   "id": "kmt-burma",
+   "side": "kmt",
+   "kind": "group",
+   "label": "Li Mi's troops"
+  }
+ ],
+ "features": [
+  {
+   "id": "nanchang",
+   "kind": "city",
+   "label": "Nanchang",
+   "at": [
+    115.89,
+    28.68
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nanchang"
+   }
+  },
+  {
+   "id": "guangzhou",
+   "kind": "city",
+   "label": "Guangzhou",
+   "at": [
+    113.26,
+    23.13
+   ],
+   "active": false,
+   "entity": {
+    "name": "Guangzhou",
+    "wikidata": "Q16572"
+   }
+  },
+  {
+   "id": "ruijin",
+   "kind": "town",
+   "label": "Ruijin",
+   "at": [
+    116.03,
+    25.89
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ruijin"
+   }
+  },
+  {
+   "id": "zunyi",
+   "kind": "town",
+   "label": "Zunyi",
+   "at": [
+    106.93,
+    27.7
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zunyi"
+   }
+  },
+  {
+   "id": "wuqi",
+   "kind": "town",
+   "label": "Wuqi",
+   "at": [
+    108.17,
+    36.92
+   ],
+   "active": false,
+   "entity": {
+    "name": "Wuqi"
+   }
+  },
+  {
+   "id": "xian-site",
+   "kind": "site",
+   "label": "Xi'an Incident, 1936",
+   "at": [
+    108.93,
+    34.27
+   ],
+   "entity": {
+    "name": "Xi'an Incident",
+    "wikidata": "Q244941"
+   },
+   "active": false
+  },
+  {
+   "id": "yanan",
+   "kind": "city",
+   "label": "Yan'an",
+   "at": [
+    109.49,
+    36.6
+   ],
+   "active": false,
+   "entity": {
+    "name": "Yan'an"
+   }
+  },
+  {
+   "id": "chongqing",
+   "kind": "city",
+   "label": "Chongqing",
+   "at": [
+    106.51,
+    29.55
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chongqing",
+    "wikidata": "Q11725"
+   }
+  },
+  {
+   "id": "shenyang",
+   "kind": "city",
+   "label": "Shenyang",
+   "at": [
+    123.43,
+    41.8
+   ],
+   "active": false,
+   "entity": {
+    "name": "Shenyang"
+   }
+  },
+  {
+   "id": "jinzhou",
+   "kind": "city",
+   "label": "Jinzhou",
+   "at": [
+    121.12,
+    41.1
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jinzhou"
+   }
+  },
+  {
+   "id": "changchun",
+   "kind": "city",
+   "label": "Changchun",
+   "at": [
+    125.32,
+    43.88
+   ],
+   "active": false,
+   "entity": {
+    "name": "Changchun"
+   }
+  },
+  {
+   "id": "jinan",
+   "kind": "city",
+   "label": "Jinan",
+   "at": [
+    117.0,
+    36.65
+   ],
+   "active": false,
+   "entity": {
+    "name": "Jinan"
+   }
+  },
+  {
+   "id": "xuzhou",
+   "kind": "city",
+   "label": "Xuzhou",
+   "at": [
+    117.18,
+    34.26
+   ],
+   "active": false,
+   "entity": {
+    "name": "Xuzhou"
+   }
+  },
+  {
+   "id": "beijing",
+   "kind": "city",
+   "label": "Beiping",
+   "at": [
+    116.41,
+    39.9
+   ],
+   "active": false,
+   "entity": {
+    "name": "Beijing",
+    "wikidata": "Q956"
+   }
+  },
+  {
+   "id": "tianjin",
+   "kind": "city",
+   "label": "Tianjin",
+   "at": [
+    117.2,
+    39.08
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tianjin"
+   }
+  },
+  {
+   "id": "taiyuan",
+   "kind": "city",
+   "label": "Taiyuan",
+   "at": [
+    112.54,
+    37.87
+   ],
+   "active": false,
+   "entity": {
+    "name": "Taiyuan"
+   }
+  },
+  {
+   "id": "nanjing",
+   "kind": "city",
+   "label": "Nanjing",
+   "at": [
+    118.78,
+    32.06
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nanjing",
+    "wikidata": "Q16666"
+   }
+  },
+  {
+   "id": "chengdu",
+   "kind": "city",
+   "label": "Chengdu",
+   "at": [
+    104.06,
+    30.66
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chengdu"
+   }
+  },
+  {
+   "id": "taipei",
+   "kind": "city",
+   "label": "Taipei",
+   "at": [
+    121.56,
+    25.04
+   ],
+   "active": false,
+   "entity": {
+    "name": "Taipei"
+   }
+  },
+  {
+   "id": "hainan-haikou",
+   "kind": "port",
+   "label": "Haikou",
+   "at": [
+    110.33,
+    20.03
+   ],
+   "active": false,
+   "entity": {
+    "name": "Haikou"
+   }
+  },
+  {
+   "id": "zhoushan",
+   "kind": "port",
+   "label": "Zhoushan",
+   "at": [
+    122.2,
+    29.99
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zhoushan"
+   }
+  },
+  {
+   "id": "dabie",
+   "kind": "site",
+   "label": "Dabie Mountains",
+   "at": [
+    115.4,
+    31.3
+   ],
+   "entity": {
+    "name": "Dabie Mountains"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "guningtou-site",
+   "kind": "site",
+   "label": "Battle of Guningtou, 1949",
+   "at": [
+    118.309,
+    24.482
+   ],
+   "entity": {
+    "name": "Battle of Guningtou",
+    "wikidata": "Q699096"
+   },
+   "active": false
+  },
+  {
+   "id": "southern-march",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Nanchang force's march south, August 1927",
+   "line": [
+    [
+     115.89,
+     28.68
+    ],
+    [
+     115.892,
+     28.344
+    ],
+    [
+     115.894,
+     28.008
+    ],
+    [
+     115.896,
+     27.672
+    ],
+    [
+     115.898,
+     27.336
+    ],
+    [
+     115.9,
+     27.0
+    ],
+    [
+     115.9845,
+     26.6668
+    ],
+    [
+     116.0686,
+     26.3335
+    ],
+    [
+     116.1521,
+     26.0002
+    ],
+    [
+     116.2352,
+     25.6669
+    ],
+    [
+     116.3178,
+     25.3335
+    ],
+    [
+     116.4,
+     25.0
+    ],
+    [
+     116.4756,
+     24.6501
+    ],
+    [
+     116.5508,
+     24.3001
+    ],
+    [
+     116.6256,
+     23.9501
+    ],
+    [
+     116.7,
+     23.6
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "long-march",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Long March, 1934-35",
+   "line": [
+    [
+     116.03,
+     25.89
+    ],
+    [
+     115.6755,
+     25.8567
+    ],
+    [
+     115.3212,
+     25.8226
+    ],
+    [
+     114.9671,
+     25.7877
+    ],
+    [
+     114.6133,
+     25.7518
+    ],
+    [
+     114.2596,
+     25.7152
+    ],
+    [
+     113.9062,
+     25.6776
+    ],
+    [
+     113.553,
+     25.6392
+    ],
+    [
+     113.2,
+     25.6
+    ],
+    [
+     112.8175,
+     25.6525
+    ],
+    [
+     112.4346,
+     25.704
+    ],
+    [
+     112.0515,
+     25.7545
+    ],
+    [
+     111.668,
+     25.804
+    ],
+    [
+     111.2841,
+     25.8525
+    ],
+    [
+     110.9,
+     25.9
+    ],
+    [
+     110.5444,
+     25.9883
+    ],
+    [
+     110.1884,
+     26.0758
+    ],
+    [
+     109.8317,
+     26.1624
+    ],
+    [
+     109.4746,
+     26.2482
+    ],
+    [
+     109.1169,
+     26.333
+    ],
+    [
+     108.7587,
+     26.4169
+    ],
+    [
+     108.4,
+     26.5
+    ],
+    [
+     108.1085,
+     26.7412
+    ],
+    [
+     107.8158,
+     26.9818
+    ],
+    [
+     107.5218,
+     27.2218
+    ],
+    [
+     107.2265,
+     27.4612
+    ],
+    [
+     106.93,
+     27.7
+    ],
+    [
+     106.5951,
+     27.5881
+    ],
+    [
+     106.2609,
+     27.4754
+    ],
+    [
+     105.9273,
+     27.3619
+    ],
+    [
+     105.5945,
+     27.2476
+    ],
+    [
+     105.2623,
+     27.1325
+    ],
+    [
+     104.9308,
+     27.0166
+    ],
+    [
+     104.6,
+     26.9
+    ],
+    [
+     104.2604,
+     26.8028
+    ],
+    [
+     103.9215,
+     26.7048
+    ],
+    [
+     103.5831,
+     26.606
+    ],
+    [
+     103.2453,
+     26.5064
+    ],
+    [
+     102.9081,
+     26.4059
+    ],
+    [
+     102.5715,
+     26.3047
+    ],
+    [
+     102.2354,
+     26.2028
+    ],
+    [
+     101.9,
+     26.1
+    ],
+    [
+     101.9291,
+     26.4464
+    ],
+    [
+     101.9583,
+     26.7928
+    ],
+    [
+     101.9877,
+     27.1392
+    ],
+    [
+     102.0173,
+     27.4855
+    ],
+    [
+     102.0471,
+     27.8319
+    ],
+    [
+     102.0771,
+     28.1783
+    ],
+    [
+     102.1073,
+     28.5246
+    ],
+    [
+     102.1376,
+     28.871
+    ],
+    [
+     102.1682,
+     29.2173
+    ],
+    [
+     102.199,
+     29.5637
+    ],
+    [
+     102.23,
+     29.91
+    ],
+    [
+     102.3119,
+     30.2214
+    ],
+    [
+     102.3942,
+     30.5328
+    ],
+    [
+     102.4771,
+     30.8442
+    ],
+    [
+     102.5606,
+     31.1554
+    ],
+    [
+     102.6446,
+     31.4667
+    ],
+    [
+     102.7292,
+     31.7778
+    ],
+    [
+     102.8143,
+     32.0889
+    ],
+    [
+     102.9,
+     32.4
+    ],
+    [
+     103.1105,
+     32.6582
+    ],
+    [
+     103.3223,
+     32.9161
+    ],
+    [
+     103.5353,
+     33.1736
+    ],
+    [
+     103.7495,
+     33.4308
+    ],
+    [
+     103.9651,
+     33.6876
+    ],
+    [
+     104.1819,
+     33.944
+    ],
+    [
+     104.4,
+     34.2
+    ],
+    [
+     104.7046,
+     34.431
+    ],
+    [
+     105.0108,
+     34.6613
+    ],
+    [
+     105.3187,
+     34.8908
+    ],
+    [
+     105.6284,
+     35.1196
+    ],
+    [
+     105.9398,
+     35.3475
+    ],
+    [
+     106.253,
+     35.5747
+    ],
+    [
+     106.5679,
+     35.801
+    ],
+    [
+     106.8847,
+     36.0265
+    ],
+    [
+     107.2032,
+     36.2512
+    ],
+    [
+     107.5236,
+     36.475
+    ],
+    [
+     107.8459,
+     36.6979
+    ],
+    [
+     108.17,
+     36.92
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "zhang-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Fourth Front Army's route",
+   "line": [
+    [
+     102.9,
+     32.4
+    ],
+    [
+     102.7198,
+     32.7007
+    ],
+    [
+     102.5383,
+     33.0011
+    ],
+    [
+     102.3557,
+     33.3012
+    ],
+    [
+     102.1717,
+     33.6011
+    ],
+    [
+     101.9865,
+     33.9007
+    ],
+    [
+     101.8,
+     34.2
+    ],
+    [
+     102.0521,
+     34.473
+    ],
+    [
+     102.3058,
+     34.7456
+    ],
+    [
+     102.5612,
+     35.0175
+    ],
+    [
+     102.8183,
+     35.289
+    ],
+    [
+     103.0771,
+     35.5599
+    ],
+    [
+     103.3376,
+     35.8302
+    ],
+    [
+     103.6,
+     36.1
+    ],
+    [
+     103.4366,
+     36.4006
+    ],
+    [
+     103.2719,
+     36.7009
+    ],
+    [
+     103.1059,
+     37.001
+    ],
+    [
+     102.9386,
+     37.3009
+    ],
+    [
+     102.77,
+     37.6006
+    ],
+    [
+     102.6,
+     37.9
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "li-mi-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Li Mi's retreat into Burma",
+   "line": [
+    [
+     102.7,
+     25.0
+    ],
+    [
+     102.4518,
+     24.7571
+    ],
+    [
+     102.2046,
+     24.5138
+    ],
+    [
+     101.9583,
+     24.2702
+    ],
+    [
+     101.713,
+     24.0261
+    ],
+    [
+     101.4686,
+     23.7816
+    ],
+    [
+     101.2251,
+     23.5368
+    ],
+    [
+     100.9825,
+     23.2916
+    ],
+    [
+     100.7408,
+     23.046
+    ],
+    [
+     100.5,
+     22.8
+    ],
+    [
+     100.2982,
+     22.5506
+    ],
+    [
+     100.0972,
+     22.301
+    ],
+    [
+     99.8968,
+     22.0511
+    ],
+    [
+     99.6972,
+     21.801
+    ],
+    [
+     99.4983,
+     21.5506
+    ],
+    [
+     99.3,
+     21.3
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "jiangxi-base",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Jiangxi Soviet area",
+   "area": [
+    [
+     114.9429,
+     25.6505
+    ],
+    [
+     114.8357,
+     25.6714
+    ],
+    [
+     114.7783,
+     25.713
+    ],
+    [
+     114.7303,
+     25.8361
+    ],
+    [
+     114.7781,
+     27.1162
+    ],
+    [
+     114.841,
+     27.2406
+    ],
+    [
+     114.9071,
+     27.2778
+    ],
+    [
+     115.0233,
+     27.2857
+    ],
+    [
+     116.3753,
+     27.0153
+    ],
+    [
+     116.4795,
+     26.9608
+    ],
+    [
+     116.53,
+     26.8629
+    ],
+    [
+     116.5238,
+     26.7907
+    ],
+    [
+     116.2224,
+     25.8411
+    ],
+    [
+     116.155,
+     25.7497
+    ],
+    [
+     116.0412,
+     25.7104
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ccp"
+  },
+  {
+   "id": "yan-base",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Yan'an base area",
+   "area": [
+    [
+     105.1239,
+     35.4734
+    ],
+    [
+     104.9144,
+     35.4941
+    ],
+    [
+     104.8034,
+     35.5881
+    ],
+    [
+     104.7866,
+     35.7594
+    ],
+    [
+     104.8784,
+     35.8664
+    ],
+    [
+     108.0502,
+     37.1235
+    ],
+    [
+     109.6776,
+     37.3647
+    ],
+    [
+     109.8363,
+     37.3217
+    ],
+    [
+     109.9361,
+     37.2147
+    ],
+    [
+     109.9422,
+     37.0816
+    ],
+    [
+     109.7605,
+     36.542
+    ],
+    [
+     109.7173,
+     36.4689
+    ],
+    [
+     109.6004,
+     36.3935
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ccp"
+  },
+  {
+   "id": "ne-front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Northeast taken by 1948",
+   "area": [
+    [
+     121.235,
+     40.8927
+    ],
+    [
+     121.057,
+     40.8803
+    ],
+    [
+     120.9016,
+     40.947
+    ],
+    [
+     120.8246,
+     41.069
+    ],
+    [
+     120.8872,
+     41.2407
+    ],
+    [
+     126.4024,
+     45.9119
+    ],
+    [
+     126.62,
+     45.9844
+    ],
+    [
+     126.8489,
+     45.9314
+    ],
+    [
+     126.9606,
+     45.7828
+    ],
+    [
+     126.9266,
+     45.6578
+    ],
+    [
+     125.5999,
+     43.7811
+    ],
+    [
+     123.6823,
+     41.6772
+    ],
+    [
+     123.5388,
+     41.5904
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ccp"
+  },
+  {
+   "id": "ccp-area",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Communist-held north and east, April 1949",
+   "area": [
+    [
+     118.977,
+     31.9941
+    ],
+    [
+     118.8636,
+     31.8947
+    ],
+    [
+     118.7823,
+     31.8802
+    ],
+    [
+     118.6638,
+     31.9098
+    ],
+    [
+     109.3858,
+     36.4411
+    ],
+    [
+     109.2938,
+     36.5134
+    ],
+    [
+     109.2745,
+     36.6488
+    ],
+    [
+     109.344,
+     36.7361
+    ],
+    [
+     126.5132,
+     45.9157
+    ],
+    [
+     126.6089,
+     45.938
+    ],
+    [
+     126.7565,
+     45.9204
+    ],
+    [
+     126.8847,
+     45.8163
+    ],
+    [
+     126.8689,
+     45.6793
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ccp"
+  }
+ ],
+ "steps": [
+  {
+   "id": "nanchang",
+   "title": "The Nanchang uprising",
+   "time": "August 1927",
+   "narrative": "On 1 August 1927 the Communist Party rose at Nanchang against the Nationalist government at Wuhan, after the Shanghai massacre ended the alliance of the two parties. The rising created the Red Army. On 4 August its main force left the city and headed south for Guangdong, while Nationalist troops quickly reoccupied Nanchang and the Communists who stayed behind went into hiding. Chiang Kai-shek announced a temporary retirement on 14 August, and the Wuhan and Nanjing factions of the Kuomintang joined again against the Communists.",
+   "positions": {
+    "ccp-main": {
+     "at": [
+      116.7,
+      23.6
+     ]
+    },
+    "kmt-main": {
+     "at": [
+      115.89,
+      28.68
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ccp-main",
+     "type": "march",
+     "path": [
+      [
+       115.89,
+       28.68
+      ],
+      [
+       115.9,
+       27.0
+      ],
+      [
+       116.4,
+       25.0
+      ],
+      [
+       116.7,
+       23.6
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "kmt-main",
+     "type": "advance",
+     "path": [
+      [
+       114.3,
+       30.6
+      ],
+      [
+       115.0,
+       29.6
+      ],
+      [
+       115.89,
+       28.68
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1927,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     115.5,
+     27.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "the government the rising challenged",
+     "show": true
+    },
+    {
+     "name": "Chinese Communist Party",
+     "wikidata": "Q17427",
+     "role": "launched the rising"
+    },
+    {
+     "name": "Nanchang Uprising",
+     "wikidata": "Q476634",
+     "role": "the first armed act of the war"
+    },
+    {
+     "name": "Shanghai Massacre",
+     "wikidata": "Q1195058",
+     "role": "ended the First United Front"
+    }
+   ],
+   "features": {
+    "nanchang": {
+     "active": true
+    },
+    "southern-march": {
+     "active": true,
+     "line": [
+      [
+       115.89,
+       28.68
+      ],
+      [
+       115.892,
+       28.344
+      ],
+      [
+       115.894,
+       28.008
+      ],
+      [
+       115.896,
+       27.672
+      ],
+      [
+       115.898,
+       27.336
+      ],
+      [
+       115.9,
+       27.0
+      ],
+      [
+       115.9845,
+       26.6668
+      ],
+      [
+       116.0686,
+       26.3335
+      ],
+      [
+       116.1521,
+       26.0002
+      ],
+      [
+       116.2352,
+       25.6669
+      ],
+      [
+       116.3178,
+       25.3335
+      ],
+      [
+       116.4,
+       25.0
+      ],
+      [
+       116.4756,
+       24.6501
+      ],
+      [
+       116.5508,
+       24.3001
+      ],
+      [
+       116.6256,
+       23.9501
+      ],
+      [
+       116.7,
+       23.6
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "guangzhou",
+   "title": "Autumn risings and Guangzhou",
+   "time": "September to December 1927",
+   "narrative": "The Communists tried to take Changsha, Shantou and Guangzhou, and the Red Army of mutinous Nationalist soldiers and armed peasants held several areas in the south. Mao Zedong's Autumn Harvest Uprising in September failed. On 11 December the Party began the Guangzhou Uprising and proclaimed a soviet the next day, but a counter-attack under General Zhang Fakui retook the city by 13 December. China now had three rival capitals: Beijing, Wuhan and Nanjing, which stayed the Nationalist capital for a decade.",
+   "positions": {
+    "gz-rising": {
+     "at": [
+      113.26,
+      23.13
+     ]
+    },
+    "kmt-main": {
+     "at": [
+      113.26,
+      23.13
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kmt-main",
+     "type": "advance",
+     "path": [
+      [
+       115.89,
+       28.68
+      ],
+      [
+       115.5,
+       25.5
+      ],
+      [
+       114.3,
+       24.0
+      ],
+      [
+       113.26,
+       23.13
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1927,
+    "month": 9,
+    "end": {
+     "year": 1927,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     114.5,
+     26.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Chinese Communist Party",
+     "wikidata": "Q17427",
+     "role": "rose at Guangzhou"
+    },
+    {
+     "name": "Guangzhou Uprising",
+     "wikidata": "Q1038900",
+     "role": "lost within three days"
+    },
+    {
+     "name": "Guangzhou",
+     "wikidata": "Q16572",
+     "role": "city of the rising"
+    }
+   ],
+   "features": {
+    "guangzhou": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "jiangxi",
+   "title": "The Jiangxi base and the encirclement campaigns",
+   "time": "1930 to 1934",
+   "narrative": "After the Nationalists' own Central Plains War of 1930, Chiang turned on the Communist pockets with five encirclement campaigns. The first and second failed, the third was abandoned after the Mukden Incident, and the fourth, in 1932 and 1933, ended with his armies badly mauled in the heart of the Soviet republic. The Chinese Soviet Republic held an area around Ruijin in Jiangxi. In the fifth campaign the Nationalists advanced slowly and built blockhouses about eight kilometres apart, cutting off the Communists' food and supplies.",
+   "positions": {
+    "gz-rising": {
+     "state": "hidden"
+    },
+    "ccp-main": {
+     "at": [
+      116.03,
+      25.89
+     ]
+    },
+    "kmt-main": {
+     "at": [
+      115.89,
+      28.68
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ccp-main",
+     "type": "march",
+     "path": [
+      [
+       116.7,
+       23.6
+      ],
+      [
+       116.4,
+       24.8
+      ],
+      [
+       116.2,
+       25.5
+      ],
+      [
+       116.03,
+       25.89
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "kmt-main",
+     "type": "advance",
+     "path": [
+      [
+       113.26,
+       23.13
+      ],
+      [
+       114.5,
+       25.5
+      ],
+      [
+       115.2,
+       27.0
+      ],
+      [
+       115.89,
+       28.68
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1930,
+    "month": 1,
+    "end": {
+     "year": 1934,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     116.0,
+     27.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Chinese Soviet Republic",
+     "wikidata": "Q1135255",
+     "role": "the Communist state in Jiangxi",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "ran the campaigns",
+     "show": true
+    },
+    {
+     "name": "Chiang Kai-shek",
+     "wikidata": "Q16574",
+     "role": "launched the five campaigns"
+    }
+   ],
+   "features": {
+    "jiangxi-base": {
+     "active": true,
+     "area": [
+      [
+       114.9429,
+       25.6505
+      ],
+      [
+       114.8357,
+       25.6714
+      ],
+      [
+       114.7783,
+       25.713
+      ],
+      [
+       114.7303,
+       25.8361
+      ],
+      [
+       114.7781,
+       27.1162
+      ],
+      [
+       114.841,
+       27.2406
+      ],
+      [
+       114.9071,
+       27.2778
+      ],
+      [
+       115.0233,
+       27.2857
+      ],
+      [
+       116.3753,
+       27.0153
+      ],
+      [
+       116.4795,
+       26.9608
+      ],
+      [
+       116.53,
+       26.8629
+      ],
+      [
+       116.5238,
+       26.7907
+      ],
+      [
+       116.2224,
+       25.8411
+      ],
+      [
+       116.155,
+       25.7497
+      ],
+      [
+       116.0412,
+       25.7104
+      ]
+     ]
+    },
+    "ruijin": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "breakout",
+   "title": "The Long March begins",
+   "time": "October 1934 to January 1935",
+   "narrative": "In October 1934 the Communists broke out through gaps in the blockhouse ring, which was manned by the forces of a warlord ally of Chiang rather than regular Nationalist troops. The warlord armies were reluctant to lose men and pursued with little vigour, and the main Nationalist forces were busy with Zhang Guotao's larger army. The First Front Army turned west and north through hard country. After the Zunyi Conference in January 1935 Zhou Enlai was the leading military commander.",
+   "positions": {
+    "ccp-main": {
+     "at": [
+      106.93,
+      27.7
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ccp-main",
+     "type": "march",
+     "path": [
+      [
+       116.03,
+       25.89
+      ],
+      [
+       113.2,
+       25.6
+      ],
+      [
+       110.9,
+       25.9
+      ],
+      [
+       108.4,
+       26.5
+      ],
+      [
+       106.93,
+       27.7
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1934,
+    "month": 10,
+    "end": {
+     "year": 1935,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     110.0,
+     26.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Chinese Communist Party",
+     "wikidata": "Q17427",
+     "role": "broke out of the encirclement"
+    },
+    {
+     "name": "Long March",
+     "wikidata": "Q46333",
+     "role": "the year-long retreat"
+    },
+    {
+     "name": "Zunyi Conference",
+     "wikidata": "Q30341",
+     "role": "January 1935 leadership meeting"
+    },
+    {
+     "name": "Zhou Enlai",
+     "wikidata": "Q17410",
+     "role": "leading military commander after Zunyi"
+    },
+    {
+     "name": "Mao Zedong",
+     "wikidata": "Q5816",
+     "role": "rose to preeminence during the march"
+    }
+   ],
+   "features": {
+    "long-march": {
+     "active": true,
+     "line": [
+      [
+       116.03,
+       25.89
+      ],
+      [
+       115.6755,
+       25.8567
+      ],
+      [
+       115.3212,
+       25.8226
+      ],
+      [
+       114.9671,
+       25.7877
+      ],
+      [
+       114.6133,
+       25.7518
+      ],
+      [
+       114.2596,
+       25.7152
+      ],
+      [
+       113.9062,
+       25.6776
+      ],
+      [
+       113.553,
+       25.6392
+      ],
+      [
+       113.2,
+       25.6
+      ],
+      [
+       112.8175,
+       25.6525
+      ],
+      [
+       112.4346,
+       25.704
+      ],
+      [
+       112.0515,
+       25.7545
+      ],
+      [
+       111.668,
+       25.804
+      ],
+      [
+       111.2841,
+       25.8525
+      ],
+      [
+       110.9,
+       25.9
+      ],
+      [
+       110.5444,
+       25.9883
+      ],
+      [
+       110.1884,
+       26.0758
+      ],
+      [
+       109.8317,
+       26.1624
+      ],
+      [
+       109.4746,
+       26.2482
+      ],
+      [
+       109.1169,
+       26.333
+      ],
+      [
+       108.7587,
+       26.4169
+      ],
+      [
+       108.4,
+       26.5
+      ],
+      [
+       108.1085,
+       26.7412
+      ],
+      [
+       107.8158,
+       26.9818
+      ],
+      [
+       107.5218,
+       27.2218
+      ],
+      [
+       107.2265,
+       27.4612
+      ],
+      [
+       106.93,
+       27.7
+      ]
+     ]
+    },
+    "zunyi": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "shaanxi",
+   "title": "To northern Shaanxi",
+   "time": "1935",
+   "narrative": "The march went on west and then north, through some of the hardest terrain in western China, and ended in the interior of Shaanxi. Mao estimated the distance at 12,500 km; another account gives over 9,000 km in 370 days. Of the 90,000 to 100,000 who left the Soviet republic, only about 7,000 to 8,000 reached Shaanxi. Zhang Guotao's Fourth Front Army took a separate route through the northwest and was largely destroyed by Chiang's forces and their Ma clique allies. In November Mao took over Zhou's leading role.",
+   "positions": {
+    "ccp-main": {
+     "at": [
+      108.17,
+      36.92
+     ]
+    },
+    "zhang-army": {
+     "at": [
+      102.6,
+      37.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ccp-main",
+     "type": "march",
+     "path": [
+      [
+       106.93,
+       27.7
+      ],
+      [
+       104.6,
+       26.9
+      ],
+      [
+       101.9,
+       26.1
+      ],
+      [
+       102.23,
+       29.91
+      ],
+      [
+       102.9,
+       32.4
+      ],
+      [
+       104.4,
+       34.2
+      ],
+      [
+       108.17,
+       36.92
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "zhang-army",
+     "type": "march",
+     "path": [
+      [
+       102.9,
+       32.4
+      ],
+      [
+       101.8,
+       34.2
+      ],
+      [
+       103.6,
+       36.1
+      ],
+      [
+       102.6,
+       37.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1935,
+    "month": 1,
+    "end": {
+     "year": 1935,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     105.0,
+     32.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Chinese Communist Party",
+     "wikidata": "Q17427",
+     "role": "ended the march in Shaanxi"
+    },
+    {
+     "name": "Zhang Guotao",
+     "wikidata": "Q532973",
+     "role": "led the Fourth Front Army"
+    },
+    {
+     "name": "Shaanxi",
+     "wikidata": "Q47974",
+     "role": "the march's goal"
+    }
+   ],
+   "features": {
+    "long-march": {
+     "line": [
+      [
+       116.03,
+       25.89
+      ],
+      [
+       115.6755,
+       25.8567
+      ],
+      [
+       115.3212,
+       25.8226
+      ],
+      [
+       114.9671,
+       25.7877
+      ],
+      [
+       114.6133,
+       25.7518
+      ],
+      [
+       114.2596,
+       25.7152
+      ],
+      [
+       113.9062,
+       25.6776
+      ],
+      [
+       113.553,
+       25.6392
+      ],
+      [
+       113.2,
+       25.6
+      ],
+      [
+       112.8175,
+       25.6525
+      ],
+      [
+       112.4346,
+       25.704
+      ],
+      [
+       112.0515,
+       25.7545
+      ],
+      [
+       111.668,
+       25.804
+      ],
+      [
+       111.2841,
+       25.8525
+      ],
+      [
+       110.9,
+       25.9
+      ],
+      [
+       110.5444,
+       25.9883
+      ],
+      [
+       110.1884,
+       26.0758
+      ],
+      [
+       109.8317,
+       26.1624
+      ],
+      [
+       109.4746,
+       26.2482
+      ],
+      [
+       109.1169,
+       26.333
+      ],
+      [
+       108.7587,
+       26.4169
+      ],
+      [
+       108.4,
+       26.5
+      ],
+      [
+       108.1085,
+       26.7412
+      ],
+      [
+       107.8158,
+       26.9818
+      ],
+      [
+       107.5218,
+       27.2218
+      ],
+      [
+       107.2265,
+       27.4612
+      ],
+      [
+       106.93,
+       27.7
+      ],
+      [
+       106.5951,
+       27.5881
+      ],
+      [
+       106.2609,
+       27.4754
+      ],
+      [
+       105.9273,
+       27.3619
+      ],
+      [
+       105.5945,
+       27.2476
+      ],
+      [
+       105.2623,
+       27.1325
+      ],
+      [
+       104.9308,
+       27.0166
+      ],
+      [
+       104.6,
+       26.9
+      ],
+      [
+       104.2604,
+       26.8028
+      ],
+      [
+       103.9215,
+       26.7048
+      ],
+      [
+       103.5831,
+       26.606
+      ],
+      [
+       103.2453,
+       26.5064
+      ],
+      [
+       102.9081,
+       26.4059
+      ],
+      [
+       102.5715,
+       26.3047
+      ],
+      [
+       102.2354,
+       26.2028
+      ],
+      [
+       101.9,
+       26.1
+      ],
+      [
+       101.9291,
+       26.4464
+      ],
+      [
+       101.9583,
+       26.7928
+      ],
+      [
+       101.9877,
+       27.1392
+      ],
+      [
+       102.0173,
+       27.4855
+      ],
+      [
+       102.0471,
+       27.8319
+      ],
+      [
+       102.0771,
+       28.1783
+      ],
+      [
+       102.1073,
+       28.5246
+      ],
+      [
+       102.1376,
+       28.871
+      ],
+      [
+       102.1682,
+       29.2173
+      ],
+      [
+       102.199,
+       29.5637
+      ],
+      [
+       102.23,
+       29.91
+      ],
+      [
+       102.3119,
+       30.2214
+      ],
+      [
+       102.3942,
+       30.5328
+      ],
+      [
+       102.4771,
+       30.8442
+      ],
+      [
+       102.5606,
+       31.1554
+      ],
+      [
+       102.6446,
+       31.4667
+      ],
+      [
+       102.7292,
+       31.7778
+      ],
+      [
+       102.8143,
+       32.0889
+      ],
+      [
+       102.9,
+       32.4
+      ],
+      [
+       103.1105,
+       32.6582
+      ],
+      [
+       103.3223,
+       32.9161
+      ],
+      [
+       103.5353,
+       33.1736
+      ],
+      [
+       103.7495,
+       33.4308
+      ],
+      [
+       103.9651,
+       33.6876
+      ],
+      [
+       104.1819,
+       33.944
+      ],
+      [
+       104.4,
+       34.2
+      ],
+      [
+       104.7046,
+       34.431
+      ],
+      [
+       105.0108,
+       34.6613
+      ],
+      [
+       105.3187,
+       34.8908
+      ],
+      [
+       105.6284,
+       35.1196
+      ],
+      [
+       105.9398,
+       35.3475
+      ],
+      [
+       106.253,
+       35.5747
+      ],
+      [
+       106.5679,
+       35.801
+      ],
+      [
+       106.8847,
+       36.0265
+      ],
+      [
+       107.2032,
+       36.2512
+      ],
+      [
+       107.5236,
+       36.475
+      ],
+      [
+       107.8459,
+       36.6979
+      ],
+      [
+       108.17,
+       36.92
+      ]
+     ]
+    },
+    "zhang-route": {
+     "active": true,
+     "line": [
+      [
+       102.9,
+       32.4
+      ],
+      [
+       102.7198,
+       32.7007
+      ],
+      [
+       102.5383,
+       33.0011
+      ],
+      [
+       102.3557,
+       33.3012
+      ],
+      [
+       102.1717,
+       33.6011
+      ],
+      [
+       101.9865,
+       33.9007
+      ],
+      [
+       101.8,
+       34.2
+      ],
+      [
+       102.0521,
+       34.473
+      ],
+      [
+       102.3058,
+       34.7456
+      ],
+      [
+       102.5612,
+       35.0175
+      ],
+      [
+       102.8183,
+       35.289
+      ],
+      [
+       103.0771,
+       35.5599
+      ],
+      [
+       103.3376,
+       35.8302
+      ],
+      [
+       103.6,
+       36.1
+      ],
+      [
+       103.4366,
+       36.4006
+      ],
+      [
+       103.2719,
+       36.7009
+      ],
+      [
+       103.1059,
+       37.001
+      ],
+      [
+       102.9386,
+       37.3009
+      ],
+      [
+       102.77,
+       37.6006
+      ],
+      [
+       102.6,
+       37.9
+      ]
+     ]
+    },
+    "wuqi": {
+     "active": true
+    },
+    "jiangxi-base": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "xian",
+   "title": "The Xi'an Incident",
+   "time": "December 1936",
+   "narrative": "Japan had invaded Manchuria in 1931, yet Chiang held to his policy of internal pacification before resistance. By 1936 the Communists had signed secret ceasefires with Zhang Xueliang of the Northeastern Army and Yang Hucheng of the Northwestern Army, both angry that the civil war took priority over fighting Japan. The Xi'an Incident of 12 to 26 December 1936 ended with Chiang forced to accept a Second United Front against Japan. It closed the ten-year civil war.",
+   "positions": {
+    "zhang-army": {
+     "state": "hidden"
+    },
+    "kmt-main": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1936,
+    "month": 12,
+    "end": {
+     "year": 1936,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     108.5,
+     35.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Xi'an Incident",
+     "wikidata": "Q244941",
+     "role": "forced the truce"
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "Chiang's government",
+     "show": true
+    },
+    {
+     "name": "Chinese Communist Party",
+     "wikidata": "Q17427",
+     "role": "negotiated with the northwestern generals"
+    },
+    {
+     "name": "Shaanxi",
+     "wikidata": "Q47974",
+     "role": "province of the incident"
+    }
+   ],
+   "features": {
+    "xian-site": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "interlude",
+   "title": "War against Japan, uneasy truce",
+   "time": "1937 to 1945",
+   "narrative": "From 1937 the two parties fought the Japanese invasion together in name, though armed clashes between them stayed common. The Communists' guerrilla war behind Japanese lines let them grow from about 40,000 to over a million regular troops by the end of the war, backed by a large militia, and their liberated zone held 19 base areas, a quarter of the country's territory and a third of its population. The Nationalist government sat at Chongqing, and the Communists were based at Yan'an.",
+   "positions": {
+    "ccp-main": {
+     "at": [
+      109.49,
+      36.6
+     ]
+    },
+    "kmt-gov": {
+     "at": [
+      106.51,
+      29.55
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ccp-main",
+     "type": "march",
+     "path": [
+      [
+       108.17,
+       36.92
+      ],
+      [
+       109.49,
+       36.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1937,
+    "month": 7,
+    "end": {
+     "year": 1945,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     112.0,
+     33.5
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Second Sino-Japanese War",
+     "wikidata": "Q170314",
+     "role": "the common war"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "the invader",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "Nationalist government at Chongqing",
+     "show": true
+    },
+    {
+     "name": "Chongqing",
+     "wikidata": "Q11725",
+     "role": "wartime Nationalist capital"
+    }
+   ],
+   "features": {
+    "chongqing": {
+     "active": true
+    },
+    "yanan": {
+     "active": true
+    },
+    "yan-base": {
+     "active": true,
+     "area": [
+      [
+       105.1239,
+       35.4734
+      ],
+      [
+       104.9144,
+       35.4941
+      ],
+      [
+       104.8034,
+       35.5881
+      ],
+      [
+       104.7866,
+       35.7594
+      ],
+      [
+       104.8784,
+       35.8664
+      ],
+      [
+       108.0502,
+       37.1235
+      ],
+      [
+       109.6776,
+       37.3647
+      ],
+      [
+       109.8363,
+       37.3217
+      ],
+      [
+       109.9361,
+       37.2147
+      ],
+      [
+       109.9422,
+       37.0816
+      ],
+      [
+       109.7605,
+       36.542
+      ],
+      [
+       109.7173,
+       36.4689
+      ],
+      [
+       109.6004,
+       36.3935
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "race",
+   "title": "The race for the Japanese surrender",
+   "time": "August to December 1945",
+   "narrative": "When Japan collapsed, Nationalist and Communist radio stations both ordered Japanese units to surrender to them. The Allied terms favoured the Nationalists, but the Soviet Union took the surrender in Manchuria, where the Nationalists had no troops and about 700,000 Japanese soldiers laid down arms. The Soviets delayed leaving while the United States airlifted Nationalist troops to key northern cities. Mao and Chiang met at Chongqing from 28 August to 10 October and signed the Double Tenth Agreement, which yielded little. By 26 November Chiang's forces had reached Jinzhou.",
+   "positions": {
+    "kmt-gov": {
+     "state": "hidden"
+    },
+    "soviet": {
+     "at": [
+      123.43,
+      41.8
+     ]
+    },
+    "kmt-ne": {
+     "at": [
+      121.12,
+      41.1
+     ]
+    },
+    "ccp-ne": {
+     "at": [
+      124.36,
+      43.17
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kmt-ne",
+     "type": "advance",
+     "path": [
+      [
+       116.41,
+       39.9
+      ],
+      [
+       118.2,
+       39.6
+      ],
+      [
+       119.6,
+       40.1
+      ],
+      [
+       121.12,
+       41.1
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ccp-ne",
+     "type": "march",
+     "path": [
+      [
+       109.49,
+       36.6
+      ],
+      [
+       113.0,
+       37.7
+      ],
+      [
+       117.0,
+       40.8
+      ],
+      [
+       121.0,
+       42.5
+      ],
+      [
+       124.36,
+       43.17
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 8,
+    "end": {
+     "year": 1945,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     120.0,
+     40.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Soviet invasion of Manchuria",
+     "wikidata": "Q6165880",
+     "role": "destroyed the Kwantung Army"
+    },
+    {
+     "name": "Soviet Union",
+     "wikidata": "Q15180",
+     "role": "held Manchuria until 1946",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "moved troops north, airlifted by the US",
+     "show": true
+    },
+    {
+     "name": "Chinese Communist Party",
+     "wikidata": "Q17427",
+     "role": "took surrenders and moved into the northeast"
+    },
+    {
+     "name": "Chongqing",
+     "wikidata": "Q11725",
+     "role": "site of the 1945 talks"
+    }
+   ],
+   "features": {
+    "shenyang": {
+     "active": true
+    },
+    "jinzhou": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "resumed",
+   "title": "Full war resumes",
+   "time": "June 1946 to 1947",
+   "narrative": "Full-scale war broke out on 26 June 1946. On 20 July Chiang opened a large assault on Communist areas in North China with 113 brigades. The Communists gave up ground to keep their forces, and the Nationalists took Yan'an in March 1947, a symbolic victory. Chiang then shifted from broad offensives to chosen targets in Shandong and Shaanxi, and failed there too. On 30 June 1947 Communist troops crossed the Yellow River and moved to the Dabie Mountains, and counter-attacks opened in the northeast, North China and East China.",
+   "positions": {
+    "ccp-main": {
+     "state": "hidden"
+    },
+    "soviet": {
+     "state": "hidden"
+    },
+    "kmt-main": {
+     "at": [
+      109.49,
+      36.6
+     ]
+    },
+    "ccp-east": {
+     "at": [
+      115.4,
+      31.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kmt-main",
+     "type": "advance",
+     "path": [
+      [
+       114.3,
+       30.6
+      ],
+      [
+       111.0,
+       33.0
+      ],
+      [
+       109.0,
+       34.5
+      ],
+      [
+       109.49,
+       36.6
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ccp-east",
+     "type": "march",
+     "path": [
+      [
+       115.2,
+       36.2
+      ],
+      [
+       114.9,
+       35.4
+      ],
+      [
+       115.3,
+       33.3
+      ],
+      [
+       115.4,
+       31.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1946,
+    "month": 6,
+    "end": {
+     "year": 1947,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     113.5,
+     37.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "launched the 1946 offensive",
+     "show": true
+    },
+    {
+     "name": "People's Liberation Army",
+     "wikidata": "Q200106",
+     "role": "the Communist army"
+    },
+    {
+     "name": "Chiang Kai-shek",
+     "wikidata": "Q16574",
+     "role": "Nationalist leader"
+    },
+    {
+     "name": "Mao Zedong",
+     "wikidata": "Q5816",
+     "role": "Communist leader"
+    }
+   ],
+   "features": {
+    "yanan": {
+     "state": "captured",
+     "by": "kmt"
+    },
+    "dabie": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "liaoshen",
+   "title": "The Liaoshen Campaign",
+   "time": "September to November 1948",
+   "narrative": "Lin Biao led the Liaoshen Campaign, launched on 12 September 1948 with Jinzhou as its focus. The Communists stormed Jinzhou on 14 October and took it within 24 hours. Most of about 90,000 Nationalist casualties there were taken into the Communist ranks. The Changchun garrison surrendered on 19 October and Shenyang fell on 1 November. The northeast was Communist by the end of the year, and the captured tanks and heavy guns equipped the armies that went south. Jinan fell on 24 September.",
+   "positions": {
+    "ccp-east": {
+     "state": "hidden"
+    },
+    "ccp-ne": {
+     "at": [
+      121.12,
+      41.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ccp-ne",
+     "type": "attack",
+     "path": [
+      [
+       124.36,
+       43.17
+      ],
+      [
+       123.0,
+       42.0
+      ],
+      [
+       121.12,
+       41.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1948,
+    "month": 9,
+    "end": {
+     "year": 1948,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     123.0,
+     42.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Liaoshen Campaign",
+     "wikidata": "Q4272689",
+     "role": "decided the northeast"
+    },
+    {
+     "name": "Lin Biao",
+     "wikidata": "Q315475",
+     "role": "Communist commander"
+    },
+    {
+     "name": "People's Liberation Army",
+     "wikidata": "Q200106",
+     "role": "the attackers"
+    }
+   ],
+   "features": {
+    "jinzhou": {
+     "state": "captured",
+     "by": "ccp"
+    },
+    "changchun": {
+     "active": true,
+     "state": "captured",
+     "by": "ccp"
+    },
+    "shenyang": {
+     "state": "captured",
+     "by": "ccp"
+    },
+    "jinan": {
+     "active": true,
+     "state": "captured",
+     "by": "ccp"
+    },
+    "ne-front": {
+     "active": true,
+     "area": [
+      [
+       121.235,
+       40.8927
+      ],
+      [
+       121.057,
+       40.8803
+      ],
+      [
+       120.9016,
+       40.947
+      ],
+      [
+       120.8246,
+       41.069
+      ],
+      [
+       120.8872,
+       41.2407
+      ],
+      [
+       126.4024,
+       45.9119
+      ],
+      [
+       126.62,
+       45.9844
+      ],
+      [
+       126.8489,
+       45.9314
+      ],
+      [
+       126.9606,
+       45.7828
+      ],
+      [
+       126.9266,
+       45.6578
+      ],
+      [
+       125.5999,
+       43.7811
+      ],
+      [
+       123.6823,
+       41.6772
+      ],
+      [
+       123.5388,
+       41.5904
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "huaihai",
+   "title": "The Huaihai Campaign",
+   "time": "November 1948 to January 1949",
+   "narrative": "The Huaihai Campaign, the largest operation of the war, secured east-central China for the Communists. A large number of Nationalist troops deserted or changed sides, and peasants were mobilised on a huge scale: 5,430,000 are recorded for this campaign alone. The campaign ran from 6 November 1948 to 10 January 1949. Its outcome was decisive for the military result of the war.",
+   "positions": {
+    "kmt-ne": {
+     "state": "hidden"
+    },
+    "ccp-ne": {
+     "state": "hidden"
+    },
+    "ccp-east": {
+     "at": [
+      117.18,
+      34.26
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ccp-east",
+     "type": "attack",
+     "path": [
+      [
+       115.4,
+       31.3
+      ],
+      [
+       116.5,
+       32.8
+      ],
+      [
+       117.18,
+       34.26
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1948,
+    "month": 11,
+    "end": {
+     "year": 1949,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     117.0,
+     34.5
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Huaihai Campaign",
+     "wikidata": "Q372153",
+     "role": "largest campaign of the war"
+    },
+    {
+     "name": "Su Yu",
+     "wikidata": "Q840370",
+     "role": "Communist commander in the east"
+    },
+    {
+     "name": "Du Yuming",
+     "wikidata": "Q5310099",
+     "role": "Nationalist commander"
+    }
+   ],
+   "features": {
+    "xuzhou": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "pingjin",
+   "title": "The Pingjin Campaign",
+   "time": "November 1948 to January 1949",
+   "narrative": "The Pingjin Campaign lasted 64 days. The Communists brought 890,000 troops from the northeast against about 600,000 Nationalists and took Zhangjiakou, Tianjin with its port and the Dagu garrison, suffering heavy casualties. About 520,000 Nationalists were killed, wounded or captured in the campaign. In January 1949 Fu Zuoyi surrendered Beiping by negotiation, with no fighting. The defeat ended the Nationalists' ability to field a large force on the mainland.",
+   "positions": {
+    "ccp-north": {
+     "at": [
+      117.2,
+      39.08
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ccp-north",
+     "type": "attack",
+     "path": [
+      [
+       121.12,
+       41.1
+      ],
+      [
+       119.5,
+       40.2
+      ],
+      [
+       118.0,
+       39.5
+      ],
+      [
+       117.2,
+       39.08
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1948,
+    "month": 11,
+    "end": {
+     "year": 1949,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     116.0,
+     39.5
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Pingjin Campaign",
+     "wikidata": "Q4348111",
+     "role": "took Beijing and Tianjin"
+    },
+    {
+     "name": "Beijing",
+     "wikidata": "Q956",
+     "role": "Beiping, surrendered by negotiation"
+    }
+   ],
+   "features": {
+    "beijing": {
+     "active": true,
+     "state": "captured",
+     "by": "ccp"
+    },
+    "tianjin": {
+     "active": true,
+     "state": "captured",
+     "by": "ccp"
+    }
+   }
+  },
+  {
+   "id": "yangtze",
+   "title": "Across the Yangtze",
+   "time": "April 1949",
+   "narrative": "The Communists took Taiyuan, the last Nationalist urban stronghold in the north, on 24 April after a siege of over six months. Stalin had urged Mao not to cross the Yangtze, but Mao refused and the Yangtze River Crossing Campaign opened on 21 April. Nanjing fell on 23 April. The Nationalist government moved to Guangzhou, then to Chongqing on 15 October, to Chengdu on 25 November and finally to Taiwan on 7 December. By late 1949 the People's Liberation Army was pursuing the remnants of the Nationalist forces southwards through southern China.",
+   "positions": {
+    "ccp-east": {
+     "at": [
+      118.78,
+      32.06
+     ]
+    },
+    "kmt-gov": {
+     "at": [
+      113.26,
+      23.13
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ccp-east",
+     "type": "attack",
+     "path": [
+      [
+       117.18,
+       34.26
+      ],
+      [
+       117.5,
+       33.0
+      ],
+      [
+       118.78,
+       32.06
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "kmt-gov",
+     "type": "retreat",
+     "path": [
+      [
+       118.78,
+       32.06
+      ],
+      [
+       116.0,
+       26.5
+      ],
+      [
+       113.26,
+       23.13
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1949,
+    "month": 4,
+    "end": {
+     "year": 1949,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     115.0,
+     33.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Yangtze River Crossing campaign",
+     "wikidata": "Q15896860",
+     "role": "broke the Nationalist line"
+    },
+    {
+     "name": "Taiyuan Campaign",
+     "wikidata": "Q6122219",
+     "role": "the last northern stronghold"
+    },
+    {
+     "name": "Nanjing",
+     "wikidata": "Q16666",
+     "role": "captured on 23 April"
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "retreated south",
+     "show": true
+    }
+   ],
+   "features": {
+    "taiyuan": {
+     "active": true,
+     "state": "captured",
+     "by": "ccp"
+    },
+    "nanjing": {
+     "active": true,
+     "state": "captured",
+     "by": "ccp"
+    },
+    "ccp-area": {
+     "active": true,
+     "area": [
+      [
+       118.977,
+       31.9941
+      ],
+      [
+       118.8636,
+       31.8947
+      ],
+      [
+       118.7823,
+       31.8802
+      ],
+      [
+       118.6638,
+       31.9098
+      ],
+      [
+       109.3858,
+       36.4411
+      ],
+      [
+       109.2938,
+       36.5134
+      ],
+      [
+       109.2745,
+       36.6488
+      ],
+      [
+       109.344,
+       36.7361
+      ],
+      [
+       126.5132,
+       45.9157
+      ],
+      [
+       126.6089,
+       45.938
+      ],
+      [
+       126.7565,
+       45.9204
+      ],
+      [
+       126.8847,
+       45.8163
+      ],
+      [
+       126.8689,
+       45.6793
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "guningtou",
+   "title": "A republic proclaimed, a landing repelled",
+   "time": "October to December 1949",
+   "narrative": "On 1 October 1949 Mao proclaimed the People's Republic of China, with its capital at Beijing. A Communist attempt to take Quemoy was beaten in the Battle of Guningtou, which began on 25 October; major fighting ended on 27 October and the battle officially closed on 28 October. The defeat halted the advance towards Taiwan. The Nationalist government went from Guangzhou to Chongqing and then Chengdu, and proclaimed Taipei its temporary capital in December. Most remaining resistance collapsed after the fall of Chengdu on 10 December, though some continued in the far south.",
+   "positions": {
+    "ccp-north": {
+     "state": "hidden"
+    },
+    "kmt-gov": {
+     "at": [
+      121.56,
+      25.04
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "kmt-gov",
+     "type": "retreat",
+     "path": [
+      [
+       113.26,
+       23.13
+      ],
+      [
+       110.0,
+       26.5
+      ],
+      [
+       106.51,
+       29.55
+      ],
+      [
+       104.06,
+       30.66
+      ],
+      [
+       121.56,
+       25.04
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1949,
+    "month": 10,
+    "end": {
+     "year": 1949,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     113.0,
+     28.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "People's Republic of China",
+     "wikidata": "Q148",
+     "role": "proclaimed 1 October 1949",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "withdrew to Taiwan",
+     "show": true
+    },
+    {
+     "name": "Battle of Guningtou",
+     "wikidata": "Q699096",
+     "role": "Quemoy landing repelled"
+    },
+    {
+     "name": "Kinmen County",
+     "wikidata": "Q249870",
+     "role": "Quemoy"
+    },
+    {
+     "name": "Chongqing",
+     "wikidata": "Q11725",
+     "role": "seat from 15 October"
+    }
+   ],
+   "features": {
+    "guningtou-site": {
+     "active": true
+    },
+    "taipei": {
+     "active": true,
+     "state": "held",
+     "by": "kmt"
+    },
+    "chengdu": {
+     "active": true,
+     "state": "captured",
+     "by": "ccp"
+    }
+   }
+  },
+  {
+   "id": "hainan",
+   "title": "Hainan and the offshore islands",
+   "time": "1950",
+   "narrative": "The Communists' amphibious operations of 1950 had more success. They took Hainan Island in April 1950, the Wanshan Islands off Guangdong between May and August, and Zhoushan off Zhejiang in May. With Tibet also taken, the Communists held the whole mainland by late 1951, apart from Quemoy and Matsu. Remnant Nationalist troops left on the mainland fought a guerrilla war that the Communist side later put down in its campaigns against bandits and counter-revolutionaries.",
+   "positions": {
+    "ccp-fleet": {
+     "at": [
+      109.82,
+      20.05
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ccp-fleet",
+     "type": "landing",
+     "path": [
+      [
+       110.28,
+       20.52
+      ],
+      [
+       110.05,
+       20.28
+      ],
+      [
+       109.82,
+       20.05
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1950,
+    "month": 4,
+    "end": {
+     "year": 1950,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     114.0,
+     24.0
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Battle of Hainan Island",
+     "wikidata": "Q6484605",
+     "role": "April 1950 landing"
+    },
+    {
+     "name": "People's Republic of China",
+     "wikidata": "Q148",
+     "role": "completed the conquest of the mainland coast",
+     "show": true
+    }
+   ],
+   "features": {
+    "hainan-haikou": {
+     "active": true,
+     "state": "captured",
+     "by": "ccp"
+    },
+    "zhoushan": {
+     "active": true,
+     "state": "captured",
+     "by": "ccp"
+    }
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "Two states, scattered remnants",
+   "time": "1950 to 1987",
+   "narrative": "In Taiwan the Nationalist government rebuilt its army and party and carried out land reform between 1949 and 1953. About 2 million mainlanders went there with it. About 3,000 Nationalist soldiers under General Li Mi retreated into Burma and raided Yunnan with covert CIA support. After Burma appealed to the United Nations in 1953, about 6,000 soldiers were evacuated to Taiwan by the end of 1954, though thousands stayed. From 1951 to 1954 CIA-trained irregulars raided the coast from offshore islands. Formal planning for a mainland counteroffensive ended in 1972, and in 1987 Taiwan let veterans visit relatives on the mainland.",
+   "positions": {
+    "kmt-burma": {
+     "at": [
+      99.3,
+      21.3
+     ]
+    },
+    "ccp-fleet": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "kmt-burma",
+     "type": "march",
+     "path": [
+      [
+       102.7,
+       25.0
+      ],
+      [
+       100.5,
+       22.8
+      ],
+      [
+       99.3,
+       21.3
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1950,
+    "month": 6,
+    "end": {
+     "year": 1987,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     108.0,
+     24.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Taiwan",
+     "wikidata": "Q865",
+     "role": "the Nationalist refuge"
+    },
+    {
+     "name": "People's Republic of China",
+     "wikidata": "Q148",
+     "role": "governed the mainland",
+     "show": true
+    }
+   ],
+   "features": {
+    "li-mi-route": {
+     "active": true,
+     "line": [
+      [
+       102.7,
+       25.0
+      ],
+      [
+       102.4518,
+       24.7571
+      ],
+      [
+       102.2046,
+       24.5138
+      ],
+      [
+       101.9583,
+       24.2702
+      ],
+      [
+       101.713,
+       24.0261
+      ],
+      [
+       101.4686,
+       23.7816
+      ],
+      [
+       101.2251,
+       23.5368
+      ],
+      [
+       100.9825,
+       23.2916
+      ],
+      [
+       100.7408,
+       23.046
+      ],
+      [
+       100.5,
+       22.8
+      ],
+      [
+       100.2982,
+       22.5506
+      ],
+      [
+       100.0972,
+       22.301
+      ],
+      [
+       99.8968,
+       22.0511
+      ],
+      [
+       99.6972,
+       21.801
+      ],
+      [
+       99.4983,
+       21.5506
+      ],
+      [
+       99.3,
+       21.3
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

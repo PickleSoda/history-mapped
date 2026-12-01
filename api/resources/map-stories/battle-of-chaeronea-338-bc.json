@@ -1,0 +1,935 @@
+{
+ "schema": 3,
+ "slug": "battle-of-chaeronea-338-bc",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Chaeronea (338 BC)",
+  "wikidata": "Q200716"
+ },
+ "title": "Battle of Chaeronea (338 BC)",
+ "date_label": "August 338 BC",
+ "year": -338,
+ "intro": "In August 338 BC Philip II of Macedon met the combined armies of Athens, Thebes and their smaller\n            allies on the main road from Phocis into Boeotia, near Chaeronea. Philip had come into central Greece\n            under cover of the Fourth Sacred War, and the Athenians and\n            Thebans had joined against him at Demosthenes's urging. The Macedonians numbered about 30,000\n            infantry and 2,000 cavalry by Diodorus; the allies are thought to have had comparable numbers.\n            After a long and even struggle, Alexander's wing broke the Thebans and Philip's wing routed\n            the Athenians, and the Greek line collapsed. Macedonian hegemony over most of Greece followed.",
+ "outcome": "Macedonian victory: the forces of Athens and Thebes were destroyed, and Philip imposed a settlement on southern Greece that every state but Sparta accepted.",
+ "uncertainty": "Diodorus gives the only formal account, and it is short. Accounts of Philip's entry differ:\n            one has him bypass Theban-held Nicaea near Thermopylae by a road over Mount Callidromos into Phocis,\n            probably in November 339 BC; another has him and Alexander march through Thermopylae in 338 BC,\n            taking it after stubborn resistance from its Theban garrison. The withdrawal on Philip's wing rests\n            on Polyaenus, whose Stratagems mix reliable and demonstrably false material, and the historians who\n            use it propose the resulting reconstruction only tentatively. The trace of both lines and the\n            directions of flight are reconstructed from the terrain. Many historians put Alexander with cavalry;\n            Gaebel and others think he led phalanx troops. No source gives exact allied numbers: Justin calls\n            the Greeks far superior in number, and the modern view is that the armies were about equal. Some\n            accounts have Diodorus give each army about 30,000 men and 2,000 cavalry; an unsourced estimate puts\n            the allies at 35,000. The 254 skeletons at the Lion of Chaeronea are generally taken for the Sacred\n            Band, though Plutarch says all 300 died. Hammond, Beloch and Costanzi doubt that the Lion marks\n            their grave; Hammond takes it for the place where Philip turned his army, holding the dead of the\n            Macedonian right, reasoning that Pritchett calls subjective.",
+ "sources": [
+  {
+   "title": "Battle of Chaeronea (338 BC) — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Chaeronea_(338_BC)",
+   "kind": "web"
+  },
+  {
+   "title": "Sacred Band of Thebes — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sacred_Band_of_Thebes",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "mac",
+   "name": "Macedon and allies",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Macedonia",
+    "wikidata": "Q83958"
+   },
+   "commanders": [
+    {
+     "name": "Philip II of Macedon",
+     "wikidata": "Q130650",
+     "role": "King, right wing"
+    },
+    {
+     "name": "Alexander the Great",
+     "wikidata": "Q8409",
+     "role": "left wing"
+    }
+   ],
+   "strength": "c. 30,000 infantry and 2,000 cavalry (Diodorus)",
+   "losses": "Low"
+  },
+  {
+   "id": "allies",
+   "name": "Athens, Thebes and allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Classical Athens",
+    "wikidata": "Q844930"
+   },
+   "commanders": [
+    {
+     "name": "Chares of Athens",
+     "wikidata": "Q953858",
+     "role": "Athenian general"
+    },
+    {
+     "name": "Lysicles",
+     "wikidata": "Q2778552",
+     "role": "Athenian general"
+    },
+    {
+     "name": "Theagenes of Thebes",
+     "wikidata": "Q3558554",
+     "role": "Theban commander"
+    }
+   ],
+   "strength": "No source gives exact numbers; thought roughly equal to the Macedonians",
+   "losses": "Over 1,000 Athenians killed and 2,000 captured (Diodorus)"
+  }
+ ],
+ "units": [
+  {
+   "id": "mac-army",
+   "side": "mac",
+   "kind": "army",
+   "label": "Macedonian army"
+  },
+  {
+   "id": "allied-army",
+   "side": "allies",
+   "kind": "army",
+   "label": "Athenians and Thebans"
+  },
+  {
+   "id": "ath",
+   "side": "allies",
+   "kind": "heavy_infantry",
+   "label": "Athenians (left)"
+  },
+  {
+   "id": "allies",
+   "side": "allies",
+   "kind": "heavy_infantry",
+   "label": "Allied contingents"
+  },
+  {
+   "id": "thebes",
+   "side": "allies",
+   "kind": "heavy_infantry",
+   "label": "Thebans"
+  },
+  {
+   "id": "sacred",
+   "side": "allies",
+   "kind": "heavy_infantry",
+   "label": "Sacred Band",
+   "strength": "300"
+  },
+  {
+   "id": "ath-cmd",
+   "side": "allies",
+   "kind": "commander",
+   "label": "Chares and Lysicles"
+  },
+  {
+   "id": "theb-cmd",
+   "side": "allies",
+   "kind": "commander",
+   "label": "Theagenes"
+  },
+  {
+   "id": "mac-left",
+   "side": "mac",
+   "kind": "heavy_infantry",
+   "label": "Macedonian left (Alexander)"
+  },
+  {
+   "id": "mac-centre",
+   "side": "mac",
+   "kind": "heavy_infantry",
+   "label": "Macedonian centre"
+  },
+  {
+   "id": "mac-right",
+   "side": "mac",
+   "kind": "heavy_infantry",
+   "label": "Macedonian right (Philip)"
+  },
+  {
+   "id": "alexander",
+   "side": "mac",
+   "kind": "commander",
+   "label": "Alexander"
+  },
+  {
+   "id": "philip",
+   "side": "mac",
+   "kind": "commander",
+   "label": "Philip II"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "kifisos",
+   "kind": "river",
+   "label": "Kephisos",
+   "line": [
+    [
+     22.81128,
+     38.53748
+    ],
+    [
+     22.83144,
+     38.52012
+    ],
+    [
+     22.8447,
+     38.51758
+    ],
+    [
+     22.85143,
+     38.51416
+    ],
+    [
+     22.85975,
+     38.51539
+    ],
+    [
+     22.86153,
+     38.51077
+    ],
+    [
+     22.86924,
+     38.50608
+    ],
+    [
+     22.87814,
+     38.50382
+    ],
+    [
+     22.89092,
+     38.49523
+    ],
+    [
+     22.90439,
+     38.4949
+    ]
+   ]
+  },
+  {
+   "id": "chaeronea",
+   "kind": "village",
+   "label": "Chaeronea",
+   "at": [
+    22.84566,
+    38.49571
+   ]
+  },
+  {
+   "id": "lion",
+   "kind": "site",
+   "label": "Lion of Chaeronea",
+   "at": [
+    22.84833,
+    38.4949
+   ]
+  },
+  {
+   "id": "thourion",
+   "kind": "village",
+   "label": "Thourion",
+   "at": [
+    22.89008,
+    38.486
+   ]
+  },
+  {
+   "id": "akontion",
+   "kind": "village",
+   "label": "Akontion",
+   "at": [
+    22.8829,
+    38.5067
+   ]
+  },
+  {
+   "id": "thurion",
+   "kind": "hill",
+   "label": "Mount Thurion (approx.)",
+   "area": [
+    [
+     22.868179,
+     38.477913
+    ],
+    [
+     22.86767,
+     38.479542
+    ],
+    [
+     22.866178,
+     38.481061
+    ],
+    [
+     22.863805,
+     38.482364
+    ],
+    [
+     22.860712,
+     38.483365
+    ],
+    [
+     22.85711,
+     38.483994
+    ],
+    [
+     22.853245,
+     38.484208
+    ],
+    [
+     22.84938,
+     38.483994
+    ],
+    [
+     22.845778,
+     38.483365
+    ],
+    [
+     22.842685,
+     38.482364
+    ],
+    [
+     22.840312,
+     38.481061
+    ],
+    [
+     22.83882,
+     38.479542
+    ],
+    [
+     22.838311,
+     38.477913
+    ],
+    [
+     22.83882,
+     38.476284
+    ],
+    [
+     22.840312,
+     38.474765
+    ],
+    [
+     22.842685,
+     38.473462
+    ],
+    [
+     22.845778,
+     38.472461
+    ],
+    [
+     22.84938,
+     38.471832
+    ],
+    [
+     22.853245,
+     38.471618
+    ],
+    [
+     22.85711,
+     38.471832
+    ],
+    [
+     22.860712,
+     38.472461
+    ],
+    [
+     22.863805,
+     38.473462
+    ],
+    [
+     22.866178,
+     38.474765
+    ],
+    [
+     22.86767,
+     38.476284
+    ]
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "approach",
+   "title": "Philip comes down from Phocis",
+   "time": "Late 339 to August 338 BC",
+   "narrative": "Philip had settled in Phocis from about November 339 BC, restoring the Phocian confederation around Elateia and gaining a base in central Greece. Athens, alarmed, turned to Demosthenes, who proposed an alliance with Thebes; the Thebans accepted despite old enmity, and the Athenian army was already marching toward Boeotia. Of the months of manoeuvre almost nothing is recorded beyond hints of a winter fight and a battle on a river. In August 338 BC Philip marched straight down the main road from Phocis to meet the allies at Chaeronea.",
+   "positions": {
+    "mac-army": {
+     "at": [
+      22.83042,
+      38.60599
+     ],
+     "facing": 170,
+     "label": "Macedonian army",
+     "frame": false
+    },
+    "allied-army": {
+     "at": [
+      22.844053,
+      38.497698
+     ],
+     "facing": 300,
+     "label": "Athenians and Thebans"
+    }
+   },
+   "moves": [
+    {
+     "side": "mac",
+     "type": "march",
+     "path": [
+      [
+       22.83042,
+       38.60599
+      ],
+      [
+       22.81128,
+       38.53748
+      ],
+      [
+       22.835318,
+       38.5092
+      ]
+     ],
+     "label": "Down the Phocis road"
+    }
+   ]
+  },
+  {
+   "id": "allied-position",
+   "title": "The allied line at Chaeronea",
+   "time": "August 338 BC",
+   "narrative": "The allies held the road at Chaeronea with a line about two and a half miles long. On their left it crossed the foothills of Mount Thurion and shut the side-road to Lebadea; on their right it leaned on the Kephisos, near a spur of Mount Aktion. The line seems to have slanted north-eastwards across the plain, so it did not face the Macedonian advance squarely. The Athenians, under Chares and Lysicles, stood on the left, the Thebans under Theagenes on the right, and the smaller contingents between them. No source gives exact allied numbers.",
+   "positions": {
+    "allied-army": {
+     "state": "hidden"
+    },
+    "ath": {
+     "at": [
+      22.841718,
+      38.48726
+     ],
+     "facing": 298,
+     "width": 1502,
+     "depth": 90,
+     "conjectural": true
+    },
+    "allies": {
+     "at": [
+      22.849105,
+      38.497956
+     ],
+     "facing": 298,
+     "width": 1202,
+     "depth": 90,
+     "conjectural": true
+    },
+    "thebes": {
+     "at": [
+      22.85567,
+      38.507463
+     ],
+     "facing": 298,
+     "width": 1202,
+     "depth": 90,
+     "conjectural": true
+    },
+    "sacred": {
+     "at": [
+      22.859774,
+      38.513405
+     ],
+     "facing": 298,
+     "width": 300,
+     "depth": 90,
+     "conjectural": true
+    },
+    "ath-cmd": {
+     "with": "ath"
+    },
+    "theb-cmd": {
+     "with": "thebes"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      22.837159,
+      38.479262
+     ],
+     "text": "Foothills of Mount Thurion",
+     "kind": "label"
+    }
+   ]
+  },
+  {
+   "id": "macedonian-deployment",
+   "title": "The Macedonians deploy",
+   "time": "August 338 BC",
+   "narrative": "Philip's army, about 30,000 foot and 2,000 horse by Diodorus, a figure modern historians generally accept, formed against the allied line. Philip took the right wing himself. He gave the left to his eighteen-year-old son Alexander, who had a group of experienced generals beside him. The right therefore faced the Athenians, and the left faced the Thebans with their Sacred Band. The numbers of the city-states are held to have been roughly equal to the Macedonians.",
+   "positions": {
+    "mac-army": {
+     "state": "hidden"
+    },
+    "mac-left": {
+     "at": [
+      22.851015,
+      38.510935
+     ],
+     "facing": 118,
+     "width": 1502,
+     "depth": 90,
+     "conjectural": true
+    },
+    "mac-centre": {
+     "at": [
+      22.843628,
+      38.50024
+     ],
+     "facing": 118,
+     "width": 1202,
+     "depth": 90,
+     "conjectural": true
+    },
+    "mac-right": {
+     "at": [
+      22.836242,
+      38.489544
+     ],
+     "facing": 118,
+     "width": 1502,
+     "depth": 90,
+     "conjectural": true
+    },
+    "alexander": {
+     "with": "mac-left"
+    },
+    "philip": {
+     "with": "mac-right"
+    }
+   }
+  },
+  {
+   "id": "long-struggle",
+   "title": "A long and even fight",
+   "time": "Early in the battle",
+   "narrative": "The two lines engaged. Diodorus says the contest was fought hotly for a long time, with many falling on both sides, so that hope of victory stayed open to each. Polyaenus, and Frontinus before him, add that Philip drew the fight out on purpose, since his veterans bore fatigue better than the raw Athenian troops, and held back his main stroke until they were exhausted.",
+   "positions": {
+    "mac-left": {
+     "at": [
+      22.854696,
+      38.507868
+     ],
+     "state": "engaged"
+    },
+    "thebes": {
+     "state": "engaged"
+    },
+    "mac-centre": {
+     "at": [
+      22.848131,
+      38.498361
+     ],
+     "state": "engaged"
+    },
+    "allies": {
+     "state": "engaged"
+    },
+    "mac-right": {
+     "at": [
+      22.840744,
+      38.487665
+     ],
+     "state": "engaged"
+    },
+    "ath": {
+     "state": "engaged"
+    },
+    "sacred": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "mac-left",
+     "type": "attack",
+     "path": [
+      [
+       22.851015,
+       38.510935
+      ],
+      [
+       22.854696,
+       38.507868
+      ]
+     ]
+    },
+    {
+     "unit": "mac-centre",
+     "type": "attack",
+     "path": [
+      [
+       22.843628,
+       38.50024
+      ],
+      [
+       22.848131,
+       38.498361
+      ]
+     ]
+    },
+    {
+     "unit": "mac-right",
+     "type": "attack",
+     "path": [
+      [
+       22.836242,
+       38.489544
+      ],
+      [
+       22.840744,
+       38.487665
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      22.848419,
+      38.500396
+     ],
+     "text": "Neither side gives way for a long time",
+     "kind": "event"
+    }
+   ]
+  },
+  {
+   "id": "philip-withdraws",
+   "title": "Philip gives ground on the right",
+   "time": "After a long fight",
+   "narrative": "Polyaenus says Philip engaged the Athenians and then pulled his men back, and that the Athenians followed him until he held higher ground, when he turned on them. Whether to trust this is unclear, but some modern historians use it to reconstruct a wheel in which the Macedonian right withdrew while the line pivoted about its centre. On this reading the Athenian line stretched and lost order as it followed.",
+   "positions": {
+    "mac-right": {
+     "at": [
+      22.836686,
+      38.489354
+     ],
+     "state": "ready"
+    },
+    "ath": {
+     "at": [
+      22.83837,
+      38.488653
+     ],
+     "width": 1727.3,
+     "depth": 80,
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "mac-right",
+     "type": "retreat",
+     "path": [
+      [
+       22.840744,
+       38.487665
+      ],
+      [
+       22.836686,
+       38.489354
+      ]
+     ]
+    },
+    {
+     "unit": "ath",
+     "type": "advance",
+     "path": [
+      [
+       22.841718,
+       38.48726
+      ],
+      [
+       22.83837,
+       38.488653
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      22.835068,
+      38.486972
+     ],
+     "text": "Philip falls back (Polyaenus)",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "alexander-breaks-in",
+   "title": "Alexander breaks the Theban wing",
+   "time": "At the same time",
+   "narrative": "Meanwhile the Macedonian left pushed forward against the Thebans. Diodorus credits Alexander, keen to show his father his worth, with breaking the allied line and eventually driving the right wing from the field. Plutarch says he was the first to break the ranks of the Sacred Band, the elite Theban infantry on the far right. Many historians put Alexander in command of the Companion cavalry, but no ancient account mentions horse in this fight; Gaebel and others think he led part of the phalanx.",
+   "positions": {
+    "mac-left": {
+     "at": [
+      22.855406,
+      38.507572
+     ]
+    },
+    "thebes": {
+     "state": "wavering"
+    },
+    "sacred": {
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "mac-left",
+     "type": "charge",
+     "path": [
+      [
+       22.854696,
+       38.507868
+      ],
+      [
+       22.855406,
+       38.507572
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      22.856624,
+      38.507065
+     ],
+     "text": "Gaps open in the Theban line",
+     "kind": "clash"
+    }
+   ]
+  },
+  {
+   "id": "athenians-routed",
+   "title": "Philip turns on the Athenians",
+   "time": "Late in the battle",
+   "narrative": "Diodorus says only that Philip advanced in person against the left wing and put it to flight. In the reconstruction drawn from Polyaenus, the Athenians on the allied left had followed Philip until their line was stretched and disordered; the Macedonians then turned and attacked, and the tired, inexperienced Athenians were routed.",
+   "positions": {
+    "mac-right": {
+     "at": [
+      22.837447,
+      38.489037
+     ],
+     "state": "engaged"
+    },
+    "ath": {
+     "state": "routed",
+     "at": [
+      22.844457,
+      38.48612
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "mac-right",
+     "type": "attack",
+     "path": [
+      [
+       22.836686,
+       38.489354
+      ],
+      [
+       22.837447,
+       38.489037
+      ]
+     ]
+    },
+    {
+     "unit": "ath",
+     "type": "rout",
+     "path": [
+      [
+       22.83837,
+       38.488653
+      ],
+      [
+       22.844457,
+       38.48612
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sacred-band",
+   "title": "The Sacred Band dies where it stood",
+   "time": "End of the battle",
+   "narrative": "With both flanks crushed, the allied line dissolved into a rout. The Sacred Band of Thebes, stationed on the extreme right, is said by Plutarch to have been killed to a man, 300 in all, falling where they stood beside their commander Theagenes. The Lion of Chaeronea, which Pausanias says the Thebans set up over the common tomb of their dead, was believed in the Roman period to mark the Sacred Band's grave. Excavations found the remains of 254 men at the monument, and it is generally accepted as their grave, since not every member is likely to have been killed.",
+   "positions": {
+    "thebes": {
+     "state": "routed",
+     "at": [
+      22.860743,
+      38.505352
+     ]
+    },
+    "allies": {
+     "state": "routed",
+     "at": [
+      22.854685,
+      38.495634
+     ]
+    },
+    "sacred": {
+     "state": "destroyed"
+    },
+    "theb-cmd": {
+     "with": "sacred"
+    },
+    "mac-centre": {
+     "at": [
+      22.850667,
+      38.497305
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "thebes",
+     "type": "rout",
+     "path": [
+      [
+       22.85567,
+       38.507463
+      ],
+      [
+       22.860743,
+       38.505352
+      ]
+     ]
+    },
+    {
+     "unit": "allies",
+     "type": "rout",
+     "path": [
+      [
+       22.849105,
+       38.497956
+      ],
+      [
+       22.854685,
+       38.495634
+      ]
+     ]
+    },
+    {
+     "unit": "mac-centre",
+     "type": "pursuit",
+     "path": [
+      [
+       22.848131,
+       38.498361
+      ],
+      [
+       22.850667,
+       38.497305
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      22.84833,
+      38.4949
+     ],
+     "text": "Lion of Chaeronea",
+     "kind": "label"
+    }
+   ]
+  },
+  {
+   "id": "the-dead",
+   "title": "The cost",
+   "time": "August 338 BC",
+   "narrative": "Diodorus puts the Athenian dead at more than 1,000, with another 2,000 taken prisoner, and says the Thebans fared much the same. The Macedonian losses are only described as low. The Athenian orator Lycurgus, a contemporary, said that with the corpses of those who died here the freedom of the Greeks was also buried. With no army left to stop Philip's advance, the war was effectively over.",
+   "positions": {
+    "mac-left": {
+     "state": "ready"
+    },
+    "mac-right": {
+     "state": "ready"
+    }
+   }
+  },
+  {
+   "id": "settlement",
+   "title": "Philip makes his peace",
+   "time": "After the battle",
+   "narrative": "Philip did not besiege Athens or Corinth, though both made desperate efforts to rebuild their walls. He wanted the southern Greeks as allies for his planned campaign against Persia and a quiet Greece behind him. He marched first to Thebes, which surrendered. There he exiled the leaders who had opposed him, recalled pro-Macedonian exiles, installed a Macedonian garrison and ordered Plataea and Thespiae, which Thebes had destroyed, to be refounded.",
+   "positions": {
+    "mac-army": {
+     "at": [
+      22.864736,
+      38.492302
+     ],
+     "facing": 100,
+     "label": "On toward Thebes"
+    },
+    "mac-left": {
+     "state": "hidden"
+    },
+    "mac-centre": {
+     "state": "hidden"
+    },
+    "mac-right": {
+     "state": "hidden"
+    },
+    "alexander": {
+     "state": "hidden"
+    },
+    "philip": {
+     "state": "hidden"
+    },
+    "ath": {
+     "state": "hidden"
+    },
+    "allies": {
+     "state": "hidden"
+    },
+    "thebes": {
+     "state": "hidden"
+    },
+    "ath-cmd": {
+     "state": "hidden"
+    },
+    "theb-cmd": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "mac-army",
+     "type": "march",
+     "path": [
+      [
+       22.849798,
+       38.495899
+      ],
+      [
+       22.864736,
+       38.492302
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1314 @@
+{
+ "schema": 3,
+ "slug": "battle-of-kulikovo",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Kulikovo",
+  "wikidata": "Q210354"
+ },
+ "title": "Battle of Kulikovo",
+ "date_label": "8 September 1380",
+ "year": 1380,
+ "intro": "On 8 September 1380 Grand Prince Dmitry of Moscow met the army of Mamai, a powerful Mongol commander of the Golden\n        Horde, on Kulikovo Field near the Don, in what is now Tula Oblast. Dmitry had assembled his army, with detachments from much of\n        north-eastern Rus, at Kolomna, marched west along the Oka to Lopasnya and then south, and crossed the Don on the morning of the battle, with the river behind him.\n        The Russians fought in several lines with a hidden reserve, the Ambush regiment, in an oak grove. After a long melee the\n        Tatars nearly broke the Russian centre, but a counterstroke by the reserve turned the day. Dmitry became known as Donskoy.\n        The victory did not end Mongol overlordship, yet it raised Moscow's standing among the Russian principalities.",
+ "outcome": "Russian victory: Mamai's army was routed; the Horde still sacked Moscow in 1382.",
+ "uncertainty": "Early sources give few details; reconstructions of the battle's course rest on the Tale of the Rout of Mamai, dated to the\n        16th or the 15th century, and it is unknown whether it draws on an earlier account. All unit positions and facings are reconstructed. Russian numbers\n        are disputed: 6,000-7,000 (Dvurechensky, 2014; Penskoy and Bulychev give close figures), at most 36,000 (Kirpichnikov, 1966),\n        50,000-60,000 (Razin, 1957), and chronicle figures far higher; a modern range of 15,000-20,000 is also given, without a named\n        historian. The Horde is put at up to 30,000 in modern estimates; no source from its side survives. One account has the Tatars\n        commit all their forces before the ambush; another says much of Mamai's force failed to engage before the ambush turned the tide.\n        On Dmitry, the Narration of the Battle with Mamai has him fight in his own clothes, be wounded, leave the field and be found\n        unconscious under a tree; the Chronicle Tale has him switch clothes with a boyar, fight in the front line to the end and come\n        away unhurt. Accounts of Mamai's end differ: escape to Caffa, a new army, the defection of his nobles to Tokhtamysh and death at\n        Caffa; or defeat by Tokhtamysh on the Kalka, refusal at Caffa and Solkhat, and death outside Solkhat in late 1380 or early 1381.\n        Dvurechensky's team placed the field between the Nepryadva and Smolka in 2005; Azbelev (2016) argues for the Nepryadva's source.",
+ "sources": [
+  {
+   "title": "Battle of Kulikovo — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Kulikovo",
+   "kind": "web"
+  },
+  {
+   "title": "Mamai — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mamai",
+   "kind": "web"
+  },
+  {
+   "title": "Aleksandr Peresvet — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aleksandr_Peresvet",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "moscow",
+   "name": "Moscow and allied Russian princes",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Grand Principality of Moscow",
+    "wikidata": "Q170770"
+   },
+   "commanders": [
+    {
+     "name": "Dmitry Donskoy",
+     "wikidata": "Q188995",
+     "role": "Grand Prince of Moscow"
+    },
+    {
+     "name": "Vladimir the Bold",
+     "wikidata": "Q2628439",
+     "role": "Ambush regiment"
+    },
+    {
+     "name": "Bobrok",
+     "wikidata": "Q2033112",
+     "role": "Ambush regiment"
+    }
+   ],
+   "strength": "15,000-20,000 (modern estimates; disputed)",
+   "losses": "Extremely heavy"
+  },
+  {
+   "id": "horde",
+   "name": "Mamai's Horde and allies",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Golden Horde",
+    "wikidata": "Q79965"
+   },
+   "commanders": [
+    {
+     "name": "Mamai",
+     "wikidata": "Q333218",
+     "role": "Commander"
+    }
+   ],
+   "strength": "Up to 30,000 (modern estimates)",
+   "losses": "Unknown"
+  }
+ ],
+ "units": [
+  {
+   "id": "r-army",
+   "side": "moscow",
+   "kind": "army",
+   "label": "Russian army on the march"
+  },
+  {
+   "id": "r-dmitry",
+   "side": "moscow",
+   "kind": "commander",
+   "label": "Dmitry"
+  },
+  {
+   "id": "r-brenok",
+   "side": "moscow",
+   "kind": "commander",
+   "label": "Brenok (Large Regiment)"
+  },
+  {
+   "id": "r-patrol",
+   "side": "moscow",
+   "kind": "light_cavalry",
+   "label": "Patrol regiment"
+  },
+  {
+   "id": "r-forward",
+   "side": "moscow",
+   "kind": "cavalry",
+   "label": "Forward regiment"
+  },
+  {
+   "id": "r-left",
+   "side": "moscow",
+   "kind": "cavalry",
+   "label": "Left Hand regiment"
+  },
+  {
+   "id": "r-large",
+   "side": "moscow",
+   "kind": "cavalry",
+   "label": "Large regiment"
+  },
+  {
+   "id": "r-right",
+   "side": "moscow",
+   "kind": "cavalry",
+   "label": "Right Hand regiment"
+  },
+  {
+   "id": "r-ambush",
+   "side": "moscow",
+   "kind": "cavalry",
+   "label": "Ambush regiment"
+  },
+  {
+   "id": "r-peresvet",
+   "side": "moscow",
+   "kind": "commander",
+   "label": "Peresvet"
+  },
+  {
+   "id": "h-army",
+   "side": "horde",
+   "kind": "army",
+   "label": "Mamai's army"
+  },
+  {
+   "id": "h-left",
+   "side": "horde",
+   "kind": "horse_archers",
+   "label": "Horde left"
+  },
+  {
+   "id": "h-centre",
+   "side": "horde",
+   "kind": "cavalry",
+   "label": "Horde centre"
+  },
+  {
+   "id": "h-right",
+   "side": "horde",
+   "kind": "horse_archers",
+   "label": "Horde right"
+  },
+  {
+   "id": "h-mamai",
+   "side": "horde",
+   "kind": "commander",
+   "label": "Mamai"
+  },
+  {
+   "id": "h-temir",
+   "side": "horde",
+   "kind": "commander",
+   "label": "Temir-Murza"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "don",
+   "kind": "river",
+   "label": "Don",
+   "line": [
+    [
+     38.76591,
+     53.64809
+    ],
+    [
+     38.76618,
+     53.64773
+    ],
+    [
+     38.76801,
+     53.64807
+    ]
+   ]
+  },
+  {
+   "id": "nepryadva",
+   "kind": "river",
+   "label": "Nepryadva",
+   "line": [
+    [
+     38.52554,
+     53.6491
+    ],
+    [
+     38.53378,
+     53.65391
+    ],
+    [
+     38.54548,
+     53.65264
+    ],
+    [
+     38.54049,
+     53.64922
+    ],
+    [
+     38.54648,
+     53.65
+    ],
+    [
+     38.54848,
+     53.65611
+    ],
+    [
+     38.55372,
+     53.65405
+    ],
+    [
+     38.55477,
+     53.65736
+    ],
+    [
+     38.55786,
+     53.65501
+    ],
+    [
+     38.56384,
+     53.66227
+    ],
+    [
+     38.56813,
+     53.66056
+    ],
+    [
+     38.57454,
+     53.66395
+    ],
+    [
+     38.58826,
+     53.66476
+    ],
+    [
+     38.59306,
+     53.67371
+    ],
+    [
+     38.6011,
+     53.67212
+    ],
+    [
+     38.60616,
+     53.67422
+    ],
+    [
+     38.62069,
+     53.66888
+    ],
+    [
+     38.63662,
+     53.6771
+    ],
+    [
+     38.64159,
+     53.67232
+    ],
+    [
+     38.65214,
+     53.67101
+    ]
+   ]
+  },
+  {
+   "id": "smolka",
+   "kind": "river",
+   "label": "Smolka",
+   "line": [
+    [
+     38.68426,
+     53.64453
+    ],
+    [
+     38.68977,
+     53.64414
+    ],
+    [
+     38.69,
+     53.64495
+    ],
+    [
+     38.69414,
+     53.6449
+    ],
+    [
+     38.6968,
+     53.64397
+    ],
+    [
+     38.69753,
+     53.64479
+    ],
+    [
+     38.70017,
+     53.64417
+    ],
+    [
+     38.70153,
+     53.64466
+    ],
+    [
+     38.70344,
+     53.64436
+    ],
+    [
+     38.70603,
+     53.64236
+    ],
+    [
+     38.7068,
+     53.64334
+    ],
+    [
+     38.71042,
+     53.64386
+    ],
+    [
+     38.717,
+     53.64219
+    ],
+    [
+     38.71762,
+     53.64276
+    ],
+    [
+     38.72255,
+     53.64167
+    ],
+    [
+     38.72347,
+     53.64217
+    ],
+    [
+     38.72696,
+     53.64152
+    ],
+    [
+     38.72739,
+     53.64075
+    ],
+    [
+     38.72866,
+     53.64162
+    ],
+    [
+     38.73226,
+     53.64081
+    ],
+    [
+     38.73788,
+     53.6418
+    ],
+    [
+     38.7405,
+     53.64088
+    ],
+    [
+     38.74059,
+     53.64203
+    ],
+    [
+     38.74215,
+     53.64129
+    ],
+    [
+     38.7455,
+     53.64242
+    ],
+    [
+     38.74713,
+     53.64121
+    ],
+    [
+     38.74988,
+     53.64225
+    ],
+    [
+     38.74902,
+     53.6431
+    ],
+    [
+     38.7505,
+     53.6427
+    ],
+    [
+     38.75176,
+     53.64368
+    ],
+    [
+     38.75281,
+     53.64324
+    ],
+    [
+     38.7535,
+     53.64393
+    ],
+    [
+     38.75569,
+     53.64401
+    ],
+    [
+     38.75545,
+     53.64483
+    ],
+    [
+     38.75645,
+     53.64454
+    ]
+   ]
+  },
+  {
+   "id": "oak-grove",
+   "kind": "woods",
+   "label": "Oak grove (reconstructed)",
+   "area": [
+    [
+     38.709335,
+     53.653717
+    ],
+    [
+     38.705043,
+     53.656261
+    ],
+    [
+     38.701824,
+     53.654353
+    ],
+    [
+     38.706116,
+     53.651809
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "left-bank-forest",
+   "kind": "woods",
+   "label": "Forest on the Nepryadva's left bank",
+   "area": [
+    [
+     38.608958,
+     53.676282
+    ],
+    [
+     38.630202,
+     53.67898
+    ],
+    [
+     38.633236,
+     53.683476
+    ],
+    [
+     38.608958,
+     53.683476
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "ravines-north",
+   "kind": "hill",
+   "label": "Ravine and thickets (flank)",
+   "area": [
+    [
+     38.683309,
+     53.660094
+    ],
+    [
+     38.692413,
+     53.663691
+    ],
+    [
+     38.695448,
+     53.660993
+    ],
+    [
+     38.686344,
+     53.658295
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "ravines-south",
+   "kind": "hill",
+   "label": "Ravine and thickets (flank)",
+   "area": [
+    [
+     38.707587,
+     53.643906
+    ],
+    [
+     38.716691,
+     53.645705
+    ],
+    [
+     38.715174,
+     53.647503
+    ],
+    [
+     38.707587,
+     53.646604
+    ]
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "council",
+   "title": "The army reaches the Don",
+   "time": "6–7 September",
+   "narrative": "In August Dmitry learned that Mamai's army was approaching and quickly assembled an army at Kolomna. There he had fresh news of Mamai's route and of Jogaila's approaching forces, and after reviewing the army he led it west along the Oka on 20 August, across the river at Lopasnya on 24–25 August, and south towards Mamai. On 6 September it reached the Don and was reorganised, with the contingents that had joined on the way. At a council it was decided to cross the river before the enemy could unite his forces, although this cut off the line of retreat in case of defeat. On 7 September word came that Mamai's army was approaching. The site of the army's camp before the crossing is reconstructed.",
+   "positions": {
+    "r-army": {
+     "at": [
+      38.765246,
+      53.66549
+     ],
+     "facing": 180,
+     "width": 900,
+     "depth": 500,
+     "shape": "block",
+     "conjectural": true
+    },
+    "r-dmitry": {
+     "at": [
+      38.765246,
+      53.664141
+     ],
+     "facing": 180,
+     "conjectural": true
+    },
+    "h-army": {
+     "at": [
+      38.601372,
+      53.605235
+     ],
+     "facing": 45,
+     "width": 1500,
+     "depth": 800,
+     "shape": "block",
+     "conjectural": true,
+     "frame": false
+    }
+   }
+  },
+  {
+   "id": "crossing",
+   "title": "Across the Don in the fog",
+   "time": "Morning, 8 September",
+   "narrative": "On the morning of 8 September, the feast of the Nativity of the Virgin, the Russian army crossed the Don in a thick fog. The Nikon Chronicle says the bridges were destroyed after the crossing. The army moved on to the clear field near the mouth of the Nepryadva and began to take up battle order. The Tatar army came into view later and formed opposite.",
+   "positions": {
+    "r-army": {
+     "at": [
+      38.718208,
+      53.660094
+     ],
+     "facing": 225
+    },
+    "r-dmitry": {
+     "at": [
+      38.716691,
+      53.660993
+     ],
+     "facing": 225
+    },
+    "h-army": {
+     "at": [
+      38.654479,
+      53.630416
+     ],
+     "frame": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "r-army",
+     "type": "march",
+     "path": [
+      [
+       38.765246,
+       53.66549
+      ],
+      [
+       38.748555,
+       53.657396
+      ],
+      [
+       38.718208,
+       53.660094
+      ]
+     ]
+    },
+    {
+     "unit": "r-dmitry",
+     "type": "march",
+     "path": [
+      [
+       38.765246,
+       53.664141
+      ],
+      [
+       38.716691,
+       53.660993
+      ]
+     ]
+    },
+    {
+     "unit": "h-army",
+     "type": "advance",
+     "path": [
+      [
+       38.601372,
+       53.605235
+      ],
+      [
+       38.654479,
+       53.630416
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deployment",
+   "title": "The six regiments take their places",
+   "time": "Morning, 8 September",
+   "narrative": "The Russian army was organised in six regiments: a Patrol, a Forward, a Large regiment, the Right Hand and Left Hand, and an Ambush regiment, divided into about 23 banners. They stood in several lines, probably not where their names suggest: there is no evidence that the Left and Right Hand stood in line with the Large Regiment. The narrow ground probably brought the units into battle one after another. Ravines with dense thickets covered the flanks. Dmitry went to the front line, leaving his trusted boyar Mikhail Brenok at the head of the Large Regiment under the great banner; by one account he exchanged horses with Brenok and gave him his coat and helmet, so that he could fight unrecognised as an ordinary boyar. The Horde formed against them. How the regiments actually lay is a reconstruction.",
+   "positions": {
+    "r-army": {
+     "state": "hidden"
+    },
+    "h-army": {
+     "state": "hidden"
+    },
+    "r-forward": {
+     "at": [
+      38.699517,
+      53.651713
+     ],
+     "facing": 225,
+     "width": 900,
+     "depth": 30,
+     "conjectural": true
+    },
+    "r-left": {
+     "at": [
+      38.706249,
+      53.649345
+     ],
+     "facing": 225,
+     "width": 400,
+     "depth": 45,
+     "conjectural": true
+    },
+    "r-large": {
+     "at": [
+      38.700884,
+      53.652525
+     ],
+     "facing": 225,
+     "width": 600,
+     "depth": 45,
+     "conjectural": true
+    },
+    "r-right": {
+     "at": [
+      38.69552,
+      53.655704
+     ],
+     "facing": 225,
+     "width": 400,
+     "depth": 45,
+     "conjectural": true
+    },
+    "r-patrol": {
+     "at": [
+      38.699463,
+      53.649774
+     ],
+     "facing": 225,
+     "width": 160,
+     "depth": 20,
+     "shape": "block",
+     "conjectural": true
+    },
+    "r-ambush": {
+     "at": [
+      38.70558,
+      53.654035
+     ],
+     "facing": 225,
+     "width": 360,
+     "depth": 60,
+     "shape": "block",
+     "state": "hidden",
+     "conjectural": true
+    },
+    "r-dmitry": {
+     "at": [
+      38.700751,
+      53.650919
+     ]
+    },
+    "r-brenok": {
+     "at": [
+      38.700644,
+      53.652382
+     ],
+     "facing": 225
+    },
+    "h-left": {
+     "at": [
+      38.69045,
+      53.653971
+     ],
+     "facing": 45,
+     "width": 400,
+     "depth": 60,
+     "conjectural": true
+    },
+    "h-centre": {
+     "at": [
+      38.696887,
+      53.650155
+     ],
+     "facing": 45,
+     "width": 800,
+     "depth": 60,
+     "conjectural": true
+    },
+    "h-right": {
+     "at": [
+      38.703325,
+      53.64634
+     ],
+     "facing": 45,
+     "width": 400,
+     "depth": 60,
+     "conjectural": true
+    },
+    "h-mamai": {
+     "at": [
+      38.692382,
+      53.647485
+     ],
+     "facing": 45,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "r-dmitry",
+     "type": "advance",
+     "path": [
+      [
+       38.716691,
+       53.660993
+      ],
+      [
+       38.700751,
+       53.650919
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ambush-hidden",
+   "title": "The Ambush regiment in the oak grove",
+   "time": "Before the fighting",
+   "narrative": "Behind the Russian line, in an oak grove, lay the Ambush regiment under Vladimir the Bold and Dmitry Bobrok, the Grand Prince's brother-in-law. The ground gave the Horde little chance of an outflanking ride, because the ravines and thickets guarded both ends of the line. The regiment's cavalry was held back, unseen, until the Russian army seemed close to rout.",
+   "notes": [
+    {
+     "at": [
+      38.70558,
+      53.654035
+     ],
+     "text": "Oak grove: Ambush regiment",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "champions",
+   "title": "Peresvet and Temir-Murza",
+   "time": "Before the main clash",
+   "narrative": "The battle opened with a duel between two champions. Alexander Peresvet rode out for the Russians and the Horde sent Temir-Murza, also called Chelubey. On the first pass each drove his spear into the other and both fell dead, so that it stayed unclear whose side the omen favoured. The epic Zadonshchina, by contrast, has Peresvet still alive when the battle began, long enough to make one last speech.",
+   "positions": {
+    "r-peresvet": {
+     "at": [
+      38.699249,
+      53.6513
+     ],
+     "facing": 225,
+     "width": 14,
+     "depth": 10,
+     "shape": "block"
+    },
+    "h-temir": {
+     "at": [
+      38.698391,
+      53.650792
+     ],
+     "facing": 45,
+     "width": 14,
+     "depth": 10,
+     "shape": "block"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      38.698605,
+      53.651173
+     ],
+     "text": "Duel of champions",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "advance",
+   "title": "The advanced detachments fight",
+   "time": "Morning, before the main clash",
+   "narrative": "After the champions fell, the advanced detachments of both armies fought first; only after these fights did the main forces clash. The narrow field did not allow a broad front, and the units probably entered the battle a little at a time.",
+   "positions": {
+    "r-peresvet": {
+     "state": "hidden"
+    },
+    "h-temir": {
+     "state": "hidden"
+    },
+    "r-forward": {
+     "at": [
+      38.69882,
+      53.6513
+     ],
+     "state": "engaged"
+    },
+    "h-left": {
+     "at": [
+      38.691738,
+      53.654734
+     ],
+     "state": "engaged"
+    },
+    "h-centre": {
+     "at": [
+      38.698176,
+      53.650919
+     ],
+     "state": "engaged"
+    },
+    "h-right": {
+     "at": [
+      38.704613,
+      53.647103
+     ],
+     "state": "engaged"
+    },
+    "r-patrol": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "r-forward",
+     "type": "advance",
+     "path": [
+      [
+       38.699517,
+       53.651713
+      ],
+      [
+       38.69882,
+       53.6513
+      ]
+     ]
+    },
+    {
+     "unit": "h-left",
+     "type": "advance",
+     "path": [
+      [
+       38.69045,
+       53.653971
+      ],
+      [
+       38.691738,
+       53.654734
+      ]
+     ]
+    },
+    {
+     "unit": "h-centre",
+     "type": "advance",
+     "path": [
+      [
+       38.696887,
+       53.650155
+      ],
+      [
+       38.698176,
+       53.650919
+      ]
+     ]
+    },
+    {
+     "unit": "h-right",
+     "type": "advance",
+     "path": [
+      [
+       38.703325,
+       53.64634
+      ],
+      [
+       38.704613,
+       53.647103
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "main-clash",
+   "title": "The main forces collide",
+   "time": "About the sixth hour (c. 10:35)",
+   "narrative": "According to the Expanded Chronicle Tale the main forces met at the sixth hour of the day, which corresponds roughly to 10:35. One later source says the Tatars met the first blow of the Russian cavalry on foot, with spears set in two rows, which gave rise to stories of hired Genoese infantry. Russian sources, even the earliest, agree that a long, savage melee followed in which a vast multitude fell on both sides. Kirpichnikov thought the armies fought in several consolidated units, each trying to hold its order; once it broke, the survivors fled and a new unit took its place. The tight field stopped the Tatars from using their mobility to ride round the flanks.",
+   "positions": {
+    "r-left": {
+     "state": "engaged"
+    },
+    "r-large": {
+     "state": "engaged"
+    },
+    "r-right": {
+     "state": "engaged"
+    },
+    "h-left": {
+     "at": [
+      38.691416,
+      53.655815
+     ]
+    },
+    "h-centre": {
+     "at": [
+      38.698927,
+      53.651364
+     ]
+    },
+    "h-right": {
+     "at": [
+      38.706222,
+      53.64704
+     ]
+    },
+    "r-forward": {
+     "state": "wavering"
+    }
+   }
+  },
+  {
+   "id": "breakthrough",
+   "title": "The Russian line gives way",
+   "time": "As the melee wore on",
+   "narrative": "As the fighting went on the Tatars slowly gained the upper hand. They broke through to the banner of the Large Regiment, threw it down and killed the boyar Brenok. The Left Hand regiment was overturned, and some Moscow recruits fell into panic. The Russian army seemed close to rout, and the Tatars put all their forces into action. The Grand Prince himself was fighting in the front line.",
+   "positions": {
+    "r-large": {
+     "state": "wavering"
+    },
+    "r-left": {
+     "state": "routed",
+     "at": [
+      38.708798,
+      53.648311
+     ]
+    },
+    "h-centre": {
+     "at": [
+      38.700429,
+      53.652254
+     ]
+    },
+    "h-right": {
+     "at": [
+      38.707832,
+      53.647739
+     ]
+    },
+    "r-brenok": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "r-left",
+     "type": "retreat",
+     "path": [
+      [
+       38.706249,
+       53.649345
+      ],
+      [
+       38.708798,
+       53.648311
+      ]
+     ]
+    },
+    {
+     "unit": "h-centre",
+     "type": "attack",
+     "path": [
+      [
+       38.698927,
+       53.651364
+      ],
+      [
+       38.700429,
+       53.652254
+      ]
+     ]
+    },
+    {
+     "unit": "h-right",
+     "type": "attack",
+     "path": [
+      [
+       38.706222,
+       53.64704
+      ],
+      [
+       38.707832,
+       53.647739
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      38.700644,
+      53.652382
+     ],
+     "text": "Brenok killed, banner thrown down",
+     "kind": "death"
+    }
+   ]
+  },
+  {
+   "id": "ambush-strikes",
+   "title": "The Ambush regiment charges",
+   "time": "At the crisis of the battle",
+   "narrative": "At that point the cavalry of the Ambush regiment launched a surprise counterstrike on the Horde's flank. Men and horses tired from the long battle could not stand against fresh troops, and the Horde's line collapsed. Which flank was hit is unknown; the direction of the charge is a reconstruction. Vladimir the Bold and Dmitry Bobrok led the regiment.",
+   "positions": {
+    "r-ambush": {
+     "state": "engaged",
+     "at": [
+      38.695386,
+      53.654989
+     ]
+    },
+    "r-left": {
+     "state": "wavering"
+    },
+    "r-large": {
+     "state": "engaged"
+    },
+    "r-forward": {
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "r-ambush",
+     "type": "flank",
+     "path": [
+      [
+       38.70558,
+       53.654035
+      ],
+      [
+       38.695708,
+       53.655815
+      ]
+     ]
+    },
+    {
+     "unit": "r-ambush",
+     "type": "charge",
+     "path": [
+      [
+       38.695708,
+       53.655815
+      ],
+      [
+       38.695386,
+       53.654989
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pursuit",
+   "title": "The Horde breaks and flees",
+   "time": "After the rout",
+   "narrative": "After the Horde was routed, the Russians chased the Tatars for more than 50 kilometres, as far as the Krasivaya Mecha River. Mamai's figurehead Khan Muhammad Bolak was killed in the battle. Mamai himself fled the battlefield. Mamai's allies, Oleg of Ryazan and Jogaila of Lithuania, were late to the battle; that Oleg took Mamai's side at all is sometimes challenged.",
+   "positions": {
+    "h-left": {
+     "at": [
+      38.683908,
+      53.650091
+     ],
+     "state": "routed"
+    },
+    "h-centre": {
+     "at": [
+      38.6882,
+      53.645004
+     ],
+     "state": "routed"
+    },
+    "h-right": {
+     "at": [
+      38.696781,
+      53.64246
+     ],
+     "state": "routed"
+    },
+    "h-mamai": {
+     "at": [
+      38.680692,
+      53.640552
+     ]
+    },
+    "r-ambush": {
+     "at": [
+      38.687662,
+      53.65041
+     ],
+     "state": "ready"
+    },
+    "r-large": {
+     "state": "ready"
+    },
+    "r-right": {
+     "state": "ready"
+    },
+    "r-forward": {
+     "state": "ready"
+    },
+    "r-patrol": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "h-left",
+     "type": "rout",
+     "path": [
+      [
+       38.691416,
+       53.655815
+      ],
+      [
+       38.683908,
+       53.650091
+      ]
+     ]
+    },
+    {
+     "unit": "h-centre",
+     "type": "rout",
+     "path": [
+      [
+       38.700429,
+       53.652254
+      ],
+      [
+       38.6882,
+       53.645004
+      ]
+     ]
+    },
+    {
+     "unit": "h-right",
+     "type": "rout",
+     "path": [
+      [
+       38.707832,
+       53.647739
+      ],
+      [
+       38.696781,
+       53.64246
+      ]
+     ]
+    },
+    {
+     "unit": "h-mamai",
+     "type": "retreat",
+     "path": [
+      [
+       38.692382,
+       53.647485
+      ],
+      [
+       38.680692,
+       53.640552
+      ]
+     ]
+    },
+    {
+     "unit": "r-ambush",
+     "type": "pursuit",
+     "path": [
+      [
+       38.695386,
+       53.654989
+      ],
+      [
+       38.687662,
+       53.65041
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "on-the-bones",
+   "title": "Six days on the bones",
+   "time": "After the battle",
+   "narrative": "Losses were heavy. A third of the commanders of the roughly 23 banners were killed. Dmitry survived; in one account he was wounded and fainted from exhaustion, and was found among the dead with difficulty after his whole escort had died or scattered. The victorious army stood on the field for six days. On learning of Mamai's defeat Jogaila turned his army back to Lithuania, and people of the Ryazan land attacked detachments returning from the battlefield, plundered them and took prisoners. Mamai's Horde collapsed and Tokhtamysh took full power, but in 1382 he captured and burned Moscow.",
+   "positions": {
+    "h-left": {
+     "state": "hidden"
+    },
+    "h-centre": {
+     "state": "hidden"
+    },
+    "h-right": {
+     "state": "hidden"
+    },
+    "h-mamai": {
+     "state": "hidden"
+    },
+    "r-ambush": {
+     "at": [
+      38.697854,
+      53.657087
+     ]
+    },
+    "r-dmitry": {
+     "at": [
+      38.699785,
+      53.651873
+     ],
+     "state": "wounded"
+    }
+   },
+   "moves": [
+    {
+     "unit": "r-ambush",
+     "type": "march",
+     "path": [
+      [
+       38.687662,
+       53.65041
+      ],
+      [
+       38.697854,
+       53.657087
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      38.7,
+      53.652
+     ],
+     "text": "Army stays six days on the field",
+     "kind": "event"
+    }
+   ]
+  }
+ ]
+}

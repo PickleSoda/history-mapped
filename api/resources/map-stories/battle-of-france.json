@@ -1,0 +1,2587 @@
+{
+ "schema": 3,
+ "slug": "battle-of-france",
+ "kind": "campaign",
+ "entity": {
+  "name": "Battle of France",
+  "wikidata": "Q151340"
+ },
+ "title": "Battle of France, 1940: breakthrough to the Channel and Paris",
+ "date_label": "10 May - 25 June 1940",
+ "year": 1940,
+ "period": {
+  "start": {
+   "year": 1940,
+   "month": 5,
+   "day": 10
+  },
+  "end": {
+   "year": 1940,
+   "month": 6,
+   "day": 25
+  }
+ },
+ "camera": {
+  "center": [
+   3.5,
+   49.5
+  ],
+  "zoom": 5.6
+ },
+ "intro": "On 10 May 1940 Germany attacked the Netherlands, Belgium, Luxembourg and France. The plan, Fall Gelb, was reshaped after the Manstein proposal and, in February, shifted its main effort to the Ardennes: Army Group B drew the French First Army and the British Expeditionary Force into Belgium while Army Group A's panzers crossed the Ardennes, forced the Meuse at Sedan and raced down the Somme valley to the Channel. The Allied armies in the north were pocketed and evacuated from Dunkirk. Fall Rot, begun on 5 June, then pushed south and took Paris on 14 June. Italy entered on 10 June, and an armistice signed at Compiègne on 22 June took effect on 25 June.",
+ "outcome": "Germany and Italy won. France signed an armistice; the north and west were occupied, Alsace-Lorraine annexed and Vichy France set up.",
+ "uncertainty": "Every army position and march line is reconstructed: only places and days are recorded, not tracks, so the unit positions and the Ardennes, Somme and Normandy routes are conjectural, as are the outlines of the panzer corridor and the northern pocket, set around named places. Dates are those of the main events: the Dutch army surrendered on 14 May and signed the capitulation on 15 May; the Belgian surrender of 27 May was postponed until 28 May. Losses vary: German deaths are commonly put at 27,074, but by a German count of 1944 army deaths may have been as high as 46,059; French military deaths are 85,310 according to the French Defence Historical Service and between 55,000 and 85,000 in some recent French research. Dunkirk figures differ between accounts. One has about 28,000 men lifted on Dynamo's first day and 338,226 evacuated in all, 199,226 of them British and 139,000 French, yet also gives 139,732 British and 139,097 French evacuated and a further 20,000 British and 98,000 French saved between 31 May and 4 June. Another has 27,936 men embarked before Dynamo began and most of the remaining 198,315 evacuated between 26 May and 4 June, a total of 224,320 British troops, along with 139,097 French and some Belgians. The weight given to the halt after Arras follows Frieser's reading.",
+ "legend": [
+  {
+   "swatch": "#475569",
+   "label": "German thrust (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#475569",
+   "label": "Panzer corridor / bridgehead",
+   "style": "fill"
+  },
+  {
+   "swatch": "#2563eb",
+   "label": "Cut-off Allied armies",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Battle of France - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_France",
+   "kind": "web"
+  },
+  {
+   "title": "Italian invasion of France - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Italian_invasion_of_France",
+   "kind": "web"
+  },
+  {
+   "title": "British Expeditionary Force (World War II) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/British_Expeditionary_Force_(World_War_II)",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "ger",
+   "name": "Germany",
+   "color": "#475569",
+   "polity": {
+    "name": "Nazi Germany",
+    "wikidata": "Q7318"
+   }
+  },
+  {
+   "id": "it",
+   "name": "Italy",
+   "color": "#16a34a",
+   "polity": {
+    "name": "Kingdom of Italy",
+    "wikidata": "Q172579"
+   }
+  },
+  {
+   "id": "fr",
+   "name": "France",
+   "color": "#2563eb",
+   "polity": {
+    "name": "French Third Republic",
+    "wikidata": "Q70802"
+   }
+  },
+  {
+   "id": "uk",
+   "name": "Britain",
+   "color": "#dc2626",
+   "polity": {
+    "name": "United Kingdom",
+    "wikidata": "Q145"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "gerb",
+   "side": "ger",
+   "kind": "army",
+   "label": "Army Group B"
+  },
+  {
+   "id": "ger18",
+   "side": "ger",
+   "kind": "army",
+   "label": "18th Army"
+  },
+  {
+   "id": "gera",
+   "side": "ger",
+   "kind": "army",
+   "label": "Army Group A (panzers)"
+  },
+  {
+   "id": "ger7",
+   "side": "ger",
+   "kind": "army",
+   "label": "7th Panzer Division"
+  },
+  {
+   "id": "gerc",
+   "side": "ger",
+   "kind": "army",
+   "label": "Army Group C"
+  },
+  {
+   "id": "it",
+   "side": "it",
+   "kind": "army",
+   "label": "Italian armies"
+  },
+  {
+   "id": "bef",
+   "side": "uk",
+   "kind": "army",
+   "label": "British Expeditionary Force"
+  },
+  {
+   "id": "frnorth",
+   "side": "fr",
+   "kind": "army",
+   "label": "French First Army"
+  },
+  {
+   "id": "frsomme",
+   "side": "fr",
+   "kind": "army",
+   "label": "French armies on the Somme"
+  }
+ ],
+ "features": [
+  {
+   "id": "eben",
+   "kind": "site",
+   "label": "Fort Eben-Emael",
+   "at": [
+    5.667,
+    50.793
+   ],
+   "active": false
+  },
+  {
+   "id": "gembloux",
+   "kind": "city",
+   "label": "Gembloux Gap",
+   "at": [
+    4.694,
+    50.56
+   ],
+   "active": false
+  },
+  {
+   "id": "brussels",
+   "kind": "city",
+   "label": "Brussels",
+   "at": [
+    4.352,
+    50.847
+   ],
+   "active": false
+  },
+  {
+   "id": "bastogne",
+   "kind": "city",
+   "label": "Bastogne",
+   "at": [
+    5.717,
+    50.002
+   ],
+   "active": false
+  },
+  {
+   "id": "sedan-c",
+   "kind": "city",
+   "label": "Sedan",
+   "at": [
+    4.943,
+    49.703
+   ],
+   "active": false
+  },
+  {
+   "id": "monthermes",
+   "kind": "city",
+   "label": "Monthermé",
+   "at": [
+    4.739,
+    49.884
+   ],
+   "active": false
+  },
+  {
+   "id": "dinant",
+   "kind": "city",
+   "label": "Dinant",
+   "at": [
+    4.913,
+    50.259
+   ],
+   "active": false
+  },
+  {
+   "id": "rotterdam-c",
+   "kind": "port",
+   "label": "Rotterdam",
+   "at": [
+    4.478,
+    51.924
+   ],
+   "active": false
+  },
+  {
+   "id": "stonne",
+   "kind": "site",
+   "label": "Stonne",
+   "at": [
+    4.926,
+    49.549
+   ],
+   "active": false
+  },
+  {
+   "id": "montcornet",
+   "kind": "site",
+   "label": "Montcornet",
+   "at": [
+    4.018,
+    49.696
+   ],
+   "active": false
+  },
+  {
+   "id": "amiens",
+   "kind": "city",
+   "label": "Amiens",
+   "at": [
+    2.296,
+    49.894
+   ],
+   "active": false
+  },
+  {
+   "id": "abbeville",
+   "kind": "city",
+   "label": "Abbeville",
+   "at": [
+    1.834,
+    50.106
+   ],
+   "active": false
+  },
+  {
+   "id": "noyelles",
+   "kind": "site",
+   "label": "Noyelles-sur-Mer",
+   "at": [
+    1.707,
+    50.183
+   ],
+   "active": false
+  },
+  {
+   "id": "arras",
+   "kind": "site",
+   "label": "Arras",
+   "at": [
+    2.777,
+    50.291
+   ],
+   "active": false
+  },
+  {
+   "id": "boulogne",
+   "kind": "port",
+   "label": "Boulogne",
+   "at": [
+    1.612,
+    50.726
+   ],
+   "active": false
+  },
+  {
+   "id": "calais",
+   "kind": "port",
+   "label": "Calais",
+   "at": [
+    1.854,
+    50.952
+   ],
+   "active": false
+  },
+  {
+   "id": "dunkirk-c",
+   "kind": "port",
+   "label": "Dunkirk",
+   "at": [
+    2.377,
+    51.035
+   ],
+   "active": false
+  },
+  {
+   "id": "lille",
+   "kind": "city",
+   "label": "Lille",
+   "at": [
+    3.064,
+    50.637
+   ],
+   "active": false
+  },
+  {
+   "id": "menton",
+   "kind": "city",
+   "label": "Menton",
+   "at": [
+    7.503,
+    43.775
+   ],
+   "active": false
+  },
+  {
+   "id": "paris",
+   "kind": "city",
+   "label": "Paris",
+   "at": [
+    2.348,
+    48.854
+   ],
+   "active": false,
+   "entity": {
+    "name": "Paris"
+   }
+  },
+  {
+   "id": "tours",
+   "kind": "city",
+   "label": "Tours",
+   "at": [
+    0.689,
+    47.39
+   ],
+   "active": false
+  },
+  {
+   "id": "st-valery",
+   "kind": "port",
+   "label": "Saint-Valery-en-Caux",
+   "at": [
+    0.711,
+    49.86
+   ],
+   "active": false
+  },
+  {
+   "id": "metz",
+   "kind": "city",
+   "label": "Metz",
+   "at": [
+    6.176,
+    49.12
+   ],
+   "active": false
+  },
+  {
+   "id": "cherbourg",
+   "kind": "port",
+   "label": "Cherbourg",
+   "at": [
+    -1.625,
+    49.643
+   ],
+   "active": false
+  },
+  {
+   "id": "compiegne",
+   "kind": "city",
+   "label": "Compiègne",
+   "at": [
+    2.826,
+    49.418
+   ],
+   "active": false
+  },
+  {
+   "id": "vichy",
+   "kind": "city",
+   "label": "Vichy",
+   "at": [
+    3.42,
+    46.124
+   ],
+   "active": false
+  },
+  {
+   "id": "somme-line",
+   "kind": "label",
+   "label": "Somme and Aisne line",
+   "at": [
+    2.3,
+    49.75
+   ],
+   "active": false
+  },
+  {
+   "id": "route-b",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Army Group B in the north",
+   "line": [
+    [
+     6.8,
+     50.9
+    ],
+    [
+     6.2452,
+     50.8768
+    ],
+    [
+     5.691,
+     50.851
+    ],
+    [
+     5.191,
+     50.7066
+    ],
+    [
+     4.694,
+     50.56
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ger"
+  },
+  {
+   "id": "route-a",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Army Group A through the Ardennes",
+   "line": [
+    [
+     6.3,
+     50.1
+    ],
+    [
+     6.0082,
+     50.0514
+    ],
+    [
+     5.717,
+     50.002
+    ],
+    [
+     5.3,
+     49.85
+    ],
+    [
+     4.943,
+     49.703
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ger"
+  },
+  {
+   "id": "route-run",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Panzer thrust to the Channel",
+   "line": [
+    [
+     4.943,
+     49.703
+    ],
+    [
+     4.5,
+     49.7
+    ],
+    [
+     4.018,
+     49.696
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ger"
+  },
+  {
+   "id": "route-ports",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "To Boulogne and Calais",
+   "line": [
+    [
+     1.707,
+     50.183
+    ],
+    [
+     1.6,
+     50.45
+    ],
+    [
+     1.612,
+     50.726
+    ],
+    [
+     1.854,
+     50.952
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ger"
+  },
+  {
+   "id": "bridgehead",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Sedan bridgehead",
+   "area": [
+    [
+     5.0889,
+     49.6455
+    ],
+    [
+     5.0913,
+     49.5985
+    ],
+    [
+     5.0585,
+     49.5698
+    ],
+    [
+     4.9884,
+     49.5575
+    ],
+    [
+     4.9248,
+     49.5802
+    ],
+    [
+     4.7569,
+     49.7812
+    ],
+    [
+     4.7561,
+     49.8171
+    ],
+    [
+     4.7858,
+     49.8474
+    ],
+    [
+     4.8551,
+     49.8629
+    ],
+    [
+     4.9216,
+     49.8428
+    ],
+    [
+     5.0258,
+     49.7361
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ger"
+  },
+  {
+   "id": "pocket",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Allied armies cut off in the north (reconstructed)",
+   "area": [
+    [
+     2.8021,
+     50.1843
+    ],
+    [
+     2.704,
+     50.1937
+    ],
+    [
+     2.6171,
+     50.2564
+    ],
+    [
+     2.2148,
+     50.9998
+    ],
+    [
+     2.2059,
+     51.0438
+    ],
+    [
+     2.2259,
+     51.0863
+    ],
+    [
+     2.3015,
+     51.1319
+    ],
+    [
+     2.906,
+     51.3076
+    ],
+    [
+     3.8031,
+     51.1445
+    ],
+    [
+     3.8753,
+     51.0961
+    ],
+    [
+     3.8887,
+     51.0303
+    ],
+    [
+     3.6597,
+     50.2992
+    ],
+    [
+     3.6092,
+     50.2683
+    ],
+    [
+     3.5435,
+     50.2531
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "fr"
+  },
+  {
+   "id": "corridor",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Panzer corridor (reconstructed)",
+   "area": [
+    [
+     4.0217,
+     49.5611
+    ],
+    [
+     2.2158,
+     49.7694
+    ],
+    [
+     1.682,
+     50.0129
+    ],
+    [
+     1.6272,
+     50.0814
+    ],
+    [
+     1.6398,
+     50.158
+    ],
+    [
+     1.7159,
+     50.2177
+    ],
+    [
+     1.8713,
+     50.2388
+    ],
+    [
+     4.9885,
+     49.8347
+    ],
+    [
+     5.0933,
+     49.7966
+    ],
+    [
+     5.1481,
+     49.7276
+    ],
+    [
+     5.1157,
+     49.6275
+    ],
+    [
+     4.9843,
+     49.5708
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ger"
+  }
+ ],
+ "steps": [
+  {
+   "id": "invasion",
+   "title": "The offensive opens in the north",
+   "time": "10 May 1940",
+   "narrative": "In the early hours of 10 May the Wehrmacht attacked the Netherlands, Belgium and Luxembourg. Glider-borne assault teams landed on Fort Eben-Emael, which controlled the junction of the Meuse and the Albert Canal, and disabled its main cupolas with hollow charges; paratroopers took the canal bridges, and the Belgian command pulled its divisions back five days earlier than planned. In the Netherlands an airborne attempt on The Hague failed. This northern thrust by Army Group B was the bait: the French First Army and the British Expeditionary Force moved forward into Belgium to meet it, as the Allied plan intended, while the real blow gathered to the south.",
+   "positions": {
+    "gerb": {
+     "at": [
+      5.45,
+      50.75
+     ]
+    },
+    "ger18": {
+     "at": [
+      5.3,
+      52.0
+     ]
+    },
+    "bef": {
+     "at": [
+      4.55,
+      50.75
+     ]
+    },
+    "frnorth": {
+     "at": [
+      4.65,
+      50.45
+     ]
+    },
+    "gera": {
+     "at": [
+      6.35,
+      50.1
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gerb",
+     "type": "advance",
+     "path": [
+      [
+       7.0,
+       50.9
+      ],
+      [
+       5.691,
+       50.851
+      ],
+      [
+       5.45,
+       50.75
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ger18",
+     "type": "advance",
+     "path": [
+      [
+       7.2,
+       52.2
+      ],
+      [
+       5.3,
+       52.0
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "bef",
+     "type": "advance",
+     "path": [
+      [
+       3.1,
+       50.45
+      ],
+      [
+       3.8,
+       50.55
+      ],
+      [
+       4.55,
+       50.75
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "frnorth",
+     "type": "advance",
+     "path": [
+      [
+       3.3,
+       50.2
+      ],
+      [
+       4.65,
+       50.45
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "gera",
+     "type": "march",
+     "path": [
+      [
+       6.9,
+       50.3
+      ],
+      [
+       6.35,
+       50.1
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 5,
+    "day": 10
+   },
+   "camera": {
+    "center": [
+     4.6,
+     50.6
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Belgium",
+     "wikidata": "Q31",
+     "role": "invaded",
+     "show": true
+    },
+    {
+     "name": "Kingdom of the Netherlands",
+     "wikidata": "Q29999",
+     "role": "invaded",
+     "show": true
+    },
+    {
+     "name": "Army Group B",
+     "wikidata": "Q157572",
+     "role": "northern thrust"
+    },
+    {
+     "name": "British Expeditionary Force (WWII)",
+     "wikidata": "Q3277777",
+     "role": "Allied army"
+    },
+    {
+     "name": "Fedor von Bock",
+     "wikidata": "Q70534",
+     "role": "commander of Army Group B"
+    }
+   ],
+   "features": {
+    "eben": {
+     "active": true
+    },
+    "gembloux": {
+     "active": true
+    },
+    "brussels": {
+     "active": true
+    },
+    "route-b": {
+     "active": true,
+     "line": [
+      [
+       6.8,
+       50.9
+      ],
+      [
+       6.2452,
+       50.8768
+      ],
+      [
+       5.691,
+       50.851
+      ],
+      [
+       5.191,
+       50.7066
+      ],
+      [
+       4.694,
+       50.56
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ardennes",
+   "title": "Through the Ardennes",
+   "time": "10-12 May 1940",
+   "narrative": "Army Group A, the main weight, drove into the Ardennes, which the French high command had expected to be impassable to tanks. Belgian Chasseurs Ardennais and French cavalry delayed it only briefly: the 1st Panzer Division was held at Bodange for about eight hours. The real enemy was congestion. Panzergruppe Kleist had more than 41,140 vehicles on four march routes, and on 13 May a jam about 250 km long stretched from the Meuse back to the Rhine. French pilots reported the columns but the reports were taken as secondary to the main attack in Belgium. The first German units reached the Meuse late on 12 May, with crossings planned at Sedan, Monthermé and Dinant.",
+   "positions": {
+    "gera": {
+     "at": [
+      4.943,
+      49.703
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gera",
+     "type": "march",
+     "path": [
+      [
+       6.35,
+       50.1
+      ],
+      [
+       5.717,
+       50.002
+      ],
+      [
+       5.3,
+       49.85
+      ],
+      [
+       4.943,
+       49.703
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 5,
+    "day": 10,
+    "end": {
+     "year": 1940,
+     "month": 5,
+     "day": 12
+    }
+   },
+   "camera": {
+    "center": [
+     5.4,
+     50.0
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Army Group A",
+     "wikidata": "Q163259",
+     "role": "main thrust"
+    },
+    {
+     "name": "Gerd von Rundstedt",
+     "wikidata": "Q70527",
+     "role": "commander of Army Group A"
+    }
+   ],
+   "features": {
+    "bastogne": {
+     "active": true
+    },
+    "sedan-c": {
+     "active": true
+    },
+    "monthermes": {
+     "active": true
+    },
+    "dinant": {
+     "active": true
+    },
+    "route-a": {
+     "active": true,
+     "line": [
+      [
+       6.3,
+       50.1
+      ],
+      [
+       6.0082,
+       50.0514
+      ],
+      [
+       5.717,
+       50.002
+      ],
+      [
+       5.3,
+       49.85
+      ],
+      [
+       4.943,
+       49.703
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "sedan",
+   "title": "The Meuse is crossed at Sedan",
+   "time": "13 May 1940",
+   "narrative": "On 13 May Panzergruppe Kleist forced three crossings near Sedan with the 1st, 2nd and 10th Panzer Divisions. Instead of massing artillery slowly, the Germans put their air power into a narrow sector. Nine bomber wings flew 3,940 sorties and two dive-bomber wings flew 300, in an attack from morning until dusk. Some forward pillboxes survived and repulsed the 2nd and 10th Panzer crossings, but the reserve 55th Infantry Division behind them was shaken, its gunners fled, and German infantry were up to 8 km into the French zone by midnight at a cost of a few hundred casualties, much of the success due to just six platoons, mainly assault engineers.",
+   "date": {
+    "year": 1940,
+    "month": 5,
+    "day": 13
+   },
+   "camera": {
+    "center": [
+     4.9,
+     49.75
+    ],
+    "zoom": 8.5
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "Hermann Göring",
+     "wikidata": "Q47906",
+     "role": "commanded the Luftwaffe"
+    }
+   ],
+   "features": {
+    "sedan-c": {
+     "state": "captured",
+     "by": "ger"
+    },
+    "bridgehead": {
+     "active": true,
+     "area": [
+      [
+       5.0889,
+       49.6455
+      ],
+      [
+       5.0913,
+       49.5985
+      ],
+      [
+       5.0585,
+       49.5698
+      ],
+      [
+       4.9884,
+       49.5575
+      ],
+      [
+       4.9248,
+       49.5802
+      ],
+      [
+       4.7569,
+       49.7812
+      ],
+      [
+       4.7561,
+       49.8171
+      ],
+      [
+       4.7858,
+       49.8474
+      ],
+      [
+       4.8551,
+       49.8629
+      ],
+      [
+       4.9216,
+       49.8428
+      ],
+      [
+       5.0258,
+       49.7361
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "rotterdam",
+   "title": "The Netherlands capitulates",
+   "time": "14 May 1940",
+   "narrative": "The German 18th Army bypassed the New Water Line from the south and took bridges at Rotterdam, and the 9th Panzer Division reached the city on 13 May. When the Dutch held the German advance there, Göring recommended bombing the city into submission and Hitler agreed. Bombers of Kampfgeschwader 54 destroyed the centre and killed between 800 and 980 people. Fearing more raids on other cities, the Dutch army surrendered, except in Zeeland, on the evening of 14 May. Queen Wilhelmina set up a government in exile in Britain.",
+   "positions": {
+    "ger18": {
+     "at": [
+      4.478,
+      51.924
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ger18",
+     "type": "advance",
+     "path": [
+      [
+       5.3,
+       52.0
+      ],
+      [
+       5.3,
+       51.72
+      ],
+      [
+       4.64,
+       51.7
+      ],
+      [
+       4.478,
+       51.924
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 5,
+    "day": 14
+   },
+   "camera": {
+    "center": [
+     4.8,
+     51.7
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Kingdom of the Netherlands",
+     "wikidata": "Q29999",
+     "show": true
+    },
+    {
+     "name": "18th Army",
+     "wikidata": "Q200121",
+     "role": "took Rotterdam"
+    }
+   ],
+   "features": {
+    "rotterdam-c": {
+     "active": true,
+     "state": "captured",
+     "by": "ger"
+    }
+   }
+  },
+  {
+   "id": "breakout",
+   "title": "Out of the bridgehead",
+   "time": "14-17 May 1940",
+   "narrative": "Kleist, on Hitler's behalf, ordered Guderian to limit his moves to 8 km before consolidating, and on 14 May Rundstedt confirmed the order. By threatening to resign, Guderian got Kleist to agree to the wording \"reconnaissance in force\" and kept going, turning the 1st and 2nd Panzer Divisions westwards down the Somme valley. The French Second Army tried to eliminate the bridgehead; at Stonne the village changed hands 17 times and fell to the Germans for the last time on the evening of 17 May. On 15 May the German advance undercut the French Ninth Army, which collapsed and surrendered in large numbers.",
+   "positions": {
+    "gera": {
+     "at": [
+      4.018,
+      49.696
+     ]
+    },
+    "frnorth": {
+     "at": [
+      3.7,
+      50.4
+     ]
+    },
+    "bef": {
+     "at": [
+      3.9,
+      50.65
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gera",
+     "type": "advance",
+     "path": [
+      [
+       4.943,
+       49.703
+      ],
+      [
+       4.5,
+       49.7
+      ],
+      [
+       4.018,
+       49.696
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "frnorth",
+     "type": "retreat",
+     "path": [
+      [
+       4.65,
+       50.45
+      ],
+      [
+       4.2,
+       50.45
+      ],
+      [
+       3.7,
+       50.4
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "bef",
+     "type": "retreat",
+     "path": [
+      [
+       4.55,
+       50.75
+      ],
+      [
+       3.9,
+       50.65
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 5,
+    "day": 14,
+    "end": {
+     "year": 1940,
+     "month": 5,
+     "day": 17
+    }
+   },
+   "camera": {
+    "center": [
+     4.4,
+     49.8
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Second Army (France)",
+     "wikidata": "Q209507",
+     "role": "defended near Sedan"
+    },
+    {
+     "name": "Ninth Army (France)",
+     "wikidata": "Q2818788",
+     "role": "collapsed on 15 May"
+    }
+   ],
+   "features": {
+    "stonne": {
+     "active": true,
+     "state": "contested"
+    },
+    "route-run": {
+     "active": true,
+     "line": [
+      [
+       4.943,
+       49.703
+      ],
+      [
+       4.5,
+       49.7
+      ],
+      [
+       4.018,
+       49.696
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "coast",
+   "title": "The dash to the Channel",
+   "time": "17-20 May 1940",
+   "narrative": "On 17 May the 4th Armoured Division, under de Gaulle, struck from the south at Montcornet, where Guderian had his corps headquarters, and scored an early success; flank pressure and dive-bombing broke it up. De Gaulle attacked again on 19 May, came within a mile of the headquarters, and withdrew on 20 May. Meanwhile Guderian, free to move from 19 May, took Amiens and the Somme bridge at Abbeville. On 20 May a 2nd Panzer Division reconnaissance unit reached Noyelles-sur-Mer and saw the Somme estuary and the Channel, cutting off the Allied armies in the north.",
+   "positions": {
+    "gerb": {
+     "at": [
+      3.95,
+      50.8
+     ]
+    },
+    "gera": {
+     "at": [
+      1.707,
+      50.183
+     ]
+    },
+    "frnorth": {
+     "at": [
+      3.4,
+      50.5
+     ]
+    },
+    "bef": {
+     "at": [
+      3.2,
+      50.35
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gerb",
+     "type": "advance",
+     "path": [
+      [
+       5.45,
+       50.75
+      ],
+      [
+       3.95,
+       50.8
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "gera",
+     "type": "advance",
+     "path": [
+      [
+       4.018,
+       49.696
+      ],
+      [
+       3.288,
+       49.847
+      ],
+      [
+       2.296,
+       49.894
+      ],
+      [
+       1.834,
+       50.106
+      ],
+      [
+       1.707,
+       50.183
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "frnorth",
+     "type": "retreat",
+     "path": [
+      [
+       3.7,
+       50.4
+      ],
+      [
+       3.4,
+       50.5
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "bef",
+     "type": "retreat",
+     "path": [
+      [
+       3.9,
+       50.65
+      ],
+      [
+       3.2,
+       50.35
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 5,
+    "day": 17,
+    "end": {
+     "year": 1940,
+     "month": 5,
+     "day": 20
+    }
+   },
+   "camera": {
+    "center": [
+     3.2,
+     50.1
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "Maurice Gamelin",
+     "wikidata": "Q218280",
+     "role": "French commander-in-chief"
+    },
+    {
+     "name": "Gaston Billotte",
+     "wikidata": "Q940480",
+     "role": "commanded the northern army group"
+    }
+   ],
+   "features": {
+    "montcornet": {
+     "active": true
+    },
+    "amiens": {
+     "active": true
+    },
+    "abbeville": {
+     "active": true
+    },
+    "noyelles": {
+     "active": true
+    },
+    "route-run": {
+     "active": true,
+     "line": [
+      [
+       4.943,
+       49.703
+      ],
+      [
+       4.5,
+       49.7
+      ],
+      [
+       4.018,
+       49.696
+      ],
+      [
+       3.6536,
+       49.7721
+      ],
+      [
+       3.288,
+       49.847
+      ],
+      [
+       2.7922,
+       49.8716
+      ],
+      [
+       2.296,
+       49.894
+      ],
+      [
+       2.0655,
+       50.0002
+      ],
+      [
+       1.834,
+       50.106
+      ],
+      [
+       1.707,
+       50.183
+      ]
+     ]
+    },
+    "pocket": {
+     "active": true,
+     "area": [
+      [
+       2.8021,
+       50.1843
+      ],
+      [
+       2.704,
+       50.1937
+      ],
+      [
+       2.6171,
+       50.2564
+      ],
+      [
+       2.2148,
+       50.9998
+      ],
+      [
+       2.2059,
+       51.0438
+      ],
+      [
+       2.2259,
+       51.0863
+      ],
+      [
+       2.3015,
+       51.1319
+      ],
+      [
+       2.906,
+       51.3076
+      ],
+      [
+       3.8031,
+       51.1445
+      ],
+      [
+       3.8753,
+       51.0961
+      ],
+      [
+       3.8887,
+       51.0303
+      ],
+      [
+       3.6597,
+       50.2992
+      ],
+      [
+       3.6092,
+       50.2683
+      ],
+      [
+       3.5435,
+       50.2531
+      ]
+     ]
+    },
+    "corridor": {
+     "active": true,
+     "area": [
+      [
+       4.0217,
+       49.5611
+      ],
+      [
+       2.2158,
+       49.7694
+      ],
+      [
+       1.682,
+       50.0129
+      ],
+      [
+       1.6272,
+       50.0814
+      ],
+      [
+       1.6398,
+       50.158
+      ],
+      [
+       1.7159,
+       50.2177
+      ],
+      [
+       1.8713,
+       50.2388
+      ],
+      [
+       4.9885,
+       49.8347
+      ],
+      [
+       5.0933,
+       49.7966
+      ],
+      [
+       5.1481,
+       49.7276
+      ],
+      [
+       5.1157,
+       49.6275
+      ],
+      [
+       4.9843,
+       49.5708
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "arras-halt",
+   "title": "Arras and the pause",
+   "time": "21-22 May 1940",
+   "narrative": "The Franco-British counter-attack at Arras was small, but the historian Frieser argues it had a disproportionate effect because the German high command feared for its flanks. Kleist saw a serious threat and Kluge, backed by Rundstedt, ordered the tanks to halt; on 22 May Rundstedt ordered the Arras situation restored before the advance on Boulogne and Calais, and Hitler ordered mobile units to operate on either side of the town. Frieser holds that without the halts the later halt order of 24 May would have been irrelevant, since Dunkirk would already have fallen. The pause bought the Allies roughly a day.",
+   "positions": {
+    "bef": {
+     "at": [
+      2.9,
+      50.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bef",
+     "type": "attack",
+     "path": [
+      [
+       3.2,
+       50.35
+      ],
+      [
+       3.05,
+       50.38
+      ],
+      [
+       2.9,
+       50.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 5,
+    "day": 21,
+    "end": {
+     "year": 1940,
+     "month": 5,
+     "day": 22
+    }
+   },
+   "camera": {
+    "center": [
+     2.6,
+     50.4
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Gerd von Rundstedt",
+     "wikidata": "Q70527",
+     "role": "backed the halt"
+    },
+    {
+     "name": "John Vereker, 6th Viscount Gort",
+     "wikidata": "Q334984",
+     "role": "commanded the BEF"
+    }
+   ],
+   "features": {
+    "arras": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "ports",
+   "title": "Boulogne and Calais",
+   "time": "23-27 May 1940",
+   "narrative": "After the pause the race for the ports began. On 23 May Gort ordered a retreat from Arras, having no faith in the Weygand plan. The 2nd Panzer Division assaulted Boulogne, whose French and British defenders surrendered on 25 May; Royal Navy ships had taken off 4,286 men. The 10th Panzer Division attacked Calais on 24 May, where British armour and a motor brigade, hastily landed the day before, held the town with the French. German troops broke into the fortified city at around 13:30 on 26 May, half an hour before Guderian's deadline, and the British held the docks until the morning of 27 May. About 440 men were evacuated, and about 60 per cent of the Allied personnel were killed or wounded.",
+   "positions": {
+    "gera": {
+     "at": [
+      1.854,
+      50.952
+     ]
+    },
+    "bef": {
+     "at": [
+      2.5,
+      50.75
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gera",
+     "type": "advance",
+     "path": [
+      [
+       1.707,
+       50.183
+      ],
+      [
+       1.6,
+       50.45
+      ],
+      [
+       1.612,
+       50.726
+      ],
+      [
+       1.854,
+       50.952
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "bef",
+     "type": "retreat",
+     "path": [
+      [
+       2.9,
+       50.4
+      ],
+      [
+       2.5,
+       50.75
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 5,
+    "day": 23,
+    "end": {
+     "year": 1940,
+     "month": 5,
+     "day": 27
+    }
+   },
+   "camera": {
+    "center": [
+     2.3,
+     50.7
+    ],
+    "zoom": 8.2
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "British Expeditionary Force (WWII)",
+     "wikidata": "Q3277777",
+     "role": "held Calais"
+    }
+   ],
+   "features": {
+    "boulogne": {
+     "active": true,
+     "state": "captured",
+     "by": "ger"
+    },
+    "calais": {
+     "active": true,
+     "state": "captured",
+     "by": "ger"
+    },
+    "route-ports": {
+     "active": true,
+     "line": [
+      [
+       1.707,
+       50.183
+      ],
+      [
+       1.6,
+       50.45
+      ],
+      [
+       1.612,
+       50.726
+      ],
+      [
+       1.854,
+       50.952
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "dunkirk",
+   "title": "Operation Dynamo",
+   "time": "26 May - 4 June 1940",
+   "narrative": "Operation Dynamo began on 26 May. Belgium's Leopold III surrendered on 27 May, with effect the next day, opening a gap from Ypres to Dixmude. The French First Army, mostly left around Lille, held out in the siege of Lille until about 50,000 men capitulated on 31 May, and by drawing off German forces it let some 70,000 Allied soldiers escape. In all, 338,226 men were evacuated; some 30,000 to 40,000 French rearguard remained to be captured. Heavy equipment was left behind.",
+   "positions": {
+    "bef": {
+     "at": [
+      2.377,
+      51.035
+     ]
+    },
+    "frnorth": {
+     "at": [
+      3.064,
+      50.637
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bef",
+     "type": "retreat",
+     "path": [
+      [
+       2.5,
+       50.75
+      ],
+      [
+       2.6,
+       50.9
+      ],
+      [
+       2.377,
+       51.035
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "frnorth",
+     "type": "retreat",
+     "path": [
+      [
+       3.4,
+       50.5
+      ],
+      [
+       3.064,
+       50.637
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 5,
+    "day": 26,
+    "end": {
+     "year": 1940,
+     "month": 6,
+     "day": 4
+    }
+   },
+   "camera": {
+    "center": [
+     2.6,
+     50.9
+    ],
+    "zoom": 8.5
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Leopold III of Belgium",
+     "wikidata": "Q12973",
+     "role": "surrendered the Belgian army"
+    },
+    {
+     "name": "British Expeditionary Force (WWII)",
+     "wikidata": "Q3277777",
+     "role": "evacuated"
+    },
+    {
+     "name": "Hermann Göring",
+     "wikidata": "Q47906",
+     "role": "promised the Luftwaffe would prevent escape"
+    }
+   ],
+   "features": {
+    "dunkirk-c": {
+     "active": true
+    },
+    "lille": {
+     "active": true,
+     "state": "captured",
+     "by": "ger"
+    },
+    "pocket": {
+     "area": [
+      [
+       3.1254,
+       50.5364
+      ],
+      [
+       2.7105,
+       50.495
+      ],
+      [
+       2.6206,
+       50.53
+      ],
+      [
+       2.2265,
+       50.9833
+      ],
+      [
+       2.2067,
+       51.0217
+      ],
+      [
+       2.2218,
+       51.0812
+      ],
+      [
+       2.3142,
+       51.1355
+      ],
+      [
+       2.8667,
+       51.1409
+      ],
+      [
+       2.9671,
+       51.1198
+      ],
+      [
+       3.0143,
+       51.0863
+      ],
+      [
+       3.2264,
+       50.6694
+      ],
+      [
+       3.2284,
+       50.6092
+      ],
+      [
+       3.2007,
+       50.5728
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "somme",
+   "title": "The Weygand line holds for a time",
+   "time": "5 June 1940",
+   "narrative": "Fall Rot began on 5 June on the Somme and the Aisne. Weygand had chosen defence in depth, turning small towns into fortified hedgehogs with new divisions behind to counter-attack; about 112,000 French soldiers evacuated from Dunkirk had been returned through Normandy and Brittany ports, and the French Seventh and Tenth armies were rebuilt. The 47 divisions of Army Group B attacked on either side of Paris and did not break through in the first 48 hours. On the Aisne the XVI Panzerkorps lost 80 of 500 armoured vehicles in its first attack. The Germans relied on the Luftwaffe to silence French artillery, and progress came only late on the third day.",
+   "positions": {
+    "bef": {
+     "state": "hidden"
+    },
+    "frnorth": {
+     "state": "hidden"
+    },
+    "ger18": {
+     "state": "hidden"
+    },
+    "gera": {
+     "state": "hidden"
+    },
+    "frsomme": {
+     "at": [
+      2.2,
+      49.65
+     ]
+    },
+    "gerb": {
+     "at": [
+      2.4,
+      50.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "frsomme",
+     "type": "march",
+     "path": [
+      [
+       2.3,
+       49.1
+      ],
+      [
+       2.2,
+       49.65
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "gerb",
+     "type": "attack",
+     "path": [
+      [
+       3.95,
+       50.8
+      ],
+      [
+       3.3,
+       50.3
+      ],
+      [
+       2.4,
+       50.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 6,
+    "day": 5
+   },
+   "camera": {
+    "center": [
+     2.4,
+     49.6
+    ],
+    "zoom": 7.5
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "Maxime Weygand",
+     "wikidata": "Q170357",
+     "role": "French commander-in-chief"
+    }
+   ],
+   "features": {
+    "somme-line": {
+     "active": true
+    },
+    "pocket": {
+     "active": false
+    },
+    "corridor": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "open-city",
+   "title": "Italy joins; Paris an open city",
+   "time": "10-13 June 1940",
+   "narrative": "On 10 June Mussolini's Italy declared war on France and Britain. Italy was not prepared for war, and little happened on the Alpine front until 21 June, when it launched a general offensive; the Italian 1st and 4th armies advanced only a few kilometres against determined French resistance, taking Menton and a few Alpine towns before the Franco-Italian armistice halted them. On 10 June, too, Reynaud declared Paris an open city, and the German 18th Army deployed against it. On 13 June Churchill attended the Anglo-French Supreme War Council at Tours and proposed a Franco-British union, which the French refused.",
+   "positions": {
+    "it": {
+     "at": [
+      7.6,
+      43.86
+     ]
+    },
+    "ger18": {
+     "at": [
+      2.45,
+      49.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ger18",
+     "type": "advance",
+     "path": [
+      [
+       2.6,
+       49.6
+      ],
+      [
+       2.45,
+       49.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 6,
+    "day": 10,
+    "end": {
+     "year": 1940,
+     "month": 6,
+     "day": 13
+    }
+   },
+   "camera": {
+    "center": [
+     4.0,
+     46.6
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Italy",
+     "wikidata": "Q172579",
+     "role": "declared war on 10 June",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    },
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    }
+   ],
+   "features": {
+    "menton": {
+     "active": true
+    },
+    "paris": {
+     "active": true
+    },
+    "tours": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "western-front",
+   "title": "Normandy and Paris",
+   "time": "12-14 June 1940",
+   "narrative": "South of Abbeville the French Tenth Army was forced back to Rouen and over the Seine. The 7th Panzer Division forced the surrender of the British 51st (Highland) Division and the French IX Corps at Saint-Valery-en-Caux on 12 June, then crossed the Seine and raced through Normandy. On 14 June German troops occupied Paris, which had been declared an open city. German spearheads were overextended and vulnerable to counter-attack, but the Luftwaffe prevented the French from concentrating, and the fear of air attack negated their mobility.",
+   "positions": {
+    "ger7": {
+     "at": [
+      0.711,
+      49.86
+     ]
+    },
+    "ger18": {
+     "at": [
+      2.348,
+      48.854
+     ]
+    },
+    "frsomme": {
+     "at": [
+      1.8,
+      48.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ger7",
+     "type": "advance",
+     "path": [
+      [
+       1.834,
+       50.106
+      ],
+      [
+       1.15,
+       49.85
+      ],
+      [
+       0.711,
+       49.86
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ger18",
+     "type": "advance",
+     "path": [
+      [
+       2.45,
+       49.2
+      ],
+      [
+       2.348,
+       48.854
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "frsomme",
+     "type": "retreat",
+     "path": [
+      [
+       2.2,
+       49.65
+      ],
+      [
+       2.1,
+       49.2
+      ],
+      [
+       1.8,
+       48.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 6,
+    "day": 12,
+    "end": {
+     "year": 1940,
+     "month": 6,
+     "day": 14
+    }
+   },
+   "camera": {
+    "center": [
+     1.4,
+     49.2
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    }
+   ],
+   "features": {
+    "st-valery": {
+     "active": true,
+     "state": "captured",
+     "by": "ger"
+    },
+    "paris": {
+     "state": "captured",
+     "by": "ger"
+    }
+   }
+  },
+  {
+   "id": "tiger",
+   "title": "Cherbourg and the Maginot line",
+   "time": "15-18 June 1940",
+   "narrative": "On 15 June Army Group C launched Operation Tiger, a frontal assault across the Rhine, against a Maginot line left to small forces: most divisions of the French 2nd and 3rd Army Groups had been moved to the Weygand line on the Somme, and the last well-equipped forces were preparing to leave. The same day Operation Little Bear crossed the Rhine into the Colmar area. Earlier attacks on the line had failed, one costing the Germans 46 dead and 251 wounded for two French killed. The fortifications fell one by one; Ouvrage Schoenenbourg fired 15,802 rounds of 75 mm, and its armour protected it from fatal damage. Army Group A pushed into the rear of the line, and on 17 June Guderian's corps reached the Swiss border, cutting the Maginot defences off from the rest of France. In the west the 7th Panzer Division took the port of Cherbourg on 18 June.",
+   "positions": {
+    "gerc": {
+     "at": [
+      7.38,
+      48.08
+     ]
+    },
+    "gera": {
+     "at": [
+      6.36,
+      46.92
+     ]
+    },
+    "ger7": {
+     "at": [
+      -1.625,
+      49.643
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "gerc",
+     "type": "attack",
+     "path": [
+      [
+       7.75,
+       48.1
+      ],
+      [
+       7.38,
+       48.08
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "gera",
+     "type": "advance",
+     "path": [
+      [
+       4.4,
+       49.45
+      ],
+      [
+       5.0,
+       48.6
+      ],
+      [
+       6.36,
+       46.92
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ger7",
+     "type": "advance",
+     "path": [
+      [
+       0.711,
+       49.86
+      ],
+      [
+       1.0,
+       49.3
+      ],
+      [
+       0.23,
+       49.15
+      ],
+      [
+       -0.7,
+       49.2
+      ],
+      [
+       -1.25,
+       49.28
+      ],
+      [
+       -1.47,
+       49.5
+      ],
+      [
+       -1.625,
+       49.643
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 6,
+    "day": 15,
+    "end": {
+     "year": 1940,
+     "month": 6,
+     "day": 18
+    }
+   },
+   "camera": {
+    "center": [
+     2.5,
+     48.8
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Army Group C",
+     "wikidata": "Q313823",
+     "role": "attacked the Maginot line"
+    }
+   ],
+   "features": {
+    "metz": {
+     "active": true
+    },
+    "cherbourg": {
+     "active": true,
+     "state": "captured",
+     "by": "ger"
+    }
+   }
+  },
+  {
+   "id": "armistice",
+   "title": "Compiègne and the armistice",
+   "time": "16-25 June 1940",
+   "narrative": "Reynaud resigned on 16 June and Pétain, who succeeded him, announced on the radio that he would seek an armistice. Hitler chose the Forest of Compiègne, the site of the 1918 armistice, and on 21 June opened the negotiations in the same railway carriage, just moved from a museum to the spot where it had stood in 1918. Negotiations were left to Keitel, and the armistice was signed on 22 June at 18:36 French time by Keitel and Huntziger. It took effect at 00:35 on 25 June, after the Franco-Italian armistice was signed near Rome on 24 June. On 27 June German troops occupied the Basque Country coast.",
+   "positions": {
+    "frsomme": {
+     "at": [
+      0.689,
+      47.39
+     ]
+    },
+    "it": {
+     "at": [
+      7.503,
+      43.775
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "frsomme",
+     "type": "retreat",
+     "path": [
+      [
+       1.8,
+       48.6
+      ],
+      [
+       1.2,
+       47.9
+      ],
+      [
+       0.689,
+       47.39
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "it",
+     "type": "advance",
+     "path": [
+      [
+       7.6,
+       43.86
+      ],
+      [
+       7.503,
+       43.775
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1940,
+    "month": 6,
+    "day": 16,
+    "end": {
+     "year": 1940,
+     "month": 6,
+     "day": 25
+    }
+   },
+   "camera": {
+    "center": [
+     2.6,
+     47.8
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Nazi Germany",
+     "wikidata": "Q7318",
+     "show": true
+    },
+    {
+     "name": "Vichy France",
+     "wikidata": "Q69808",
+     "role": "state set up after the armistice",
+     "show": true
+    },
+    {
+     "name": "French Third Republic",
+     "wikidata": "Q70802",
+     "show": true
+    }
+   ],
+   "features": {
+    "compiegne": {
+     "active": true,
+     "state": "founded"
+    },
+    "vichy": {
+     "active": true
+    },
+    "menton": {
+     "active": true,
+     "state": "captured",
+     "by": "it"
+    }
+   }
+  }
+ ]
+}

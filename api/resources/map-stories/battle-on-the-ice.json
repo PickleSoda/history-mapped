@@ -1,0 +1,842 @@
+{
+ "schema": 3,
+ "slug": "battle-on-the-ice",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle on the Ice",
+  "wikidata": "Q14689"
+ },
+ "title": "Battle on the Ice",
+ "date_label": "5 April 1242",
+ "year": 1242,
+ "intro": "On 5 April 1242 the army of Novgorod and Vladimir-Suzdal under Prince Alexander Yaroslavich, later called Nevsky, met the forces of the Livonian Order and the bishopric of Dorpat on the frozen Lake Peipus. The Livonians were led by Bishop Hermann of Dorpat. The origins of the conflict are unclear and disputed: an influential tradition links it to three earlier clashes, the alleged Battle of the Neva in July 1240, the Izborsk and Pskov campaign of September 1240 and the Votia campaign of winter 1240-1241. In 1241 Alexander retook Votia and Pskov and carried the war into Estonian-German territory. The Livonian Rhymed Chronicle, the Novgorod First Chronicle and the Laurentian chronicle tell the story differently; the Novgorod chronicle has the pursuit on the ice, and the claim that the battle itself was fought on the ice first appears in the later Life of Alexander Nevsky. The Rus won, and peace followed.",
+ "outcome": "Novgorod-Vladimir victory; peace was agreed, prisoners were exchanged and the Livonian troops withdrew.",
+ "uncertainty": "Strengths vary widely among scholars: from 200 to 400 up to as many as 1,800 on the Livonian side, and from 400 to 800 up to as many as 6,000 or 7,000 on the Rus side. Nicolle (1996) gives about 2,600 crusaders and about 5,000 Rus. Casualty figures differ by source: the Rhymed Chronicle has 20 Brothers killed and 6 captured; the Novgorod First Chronicle has 400 Germans killed, 50 taken, and countless Estonians dead. Every position on the ice, the block sizes and the wing manoeuvre are reconstructed. The accounts also differ on the ground: the Rhymed Chronicle has many from both sides falling dead on the grass, the Novgorod First Chronicle puts the pursuit on the ice, and the Life of Alexander Nevsky, whose earliest redaction Donald Ostrowski dates to the mid-15th century, is the first to claim that the battle itself took place on the ice.",
+ "sources": [
+  {
+   "title": "Battle on the Ice - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_on_the_Ice",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "rus",
+   "name": "Novgorod and Vladimir-Suzdal",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Novgorod Republic",
+    "wikidata": "Q151536"
+   },
+   "commanders": [
+    {
+     "name": "Alexander Nevsky",
+     "wikidata": "Q174044",
+     "role": "Prince of Novgorod"
+    },
+    {
+     "name": "Andrey Yaroslavich",
+     "wikidata": "Q472739",
+     "role": "Vladimir-Suzdal contingent"
+    }
+   ],
+   "strength": "Nicolle: about 5,000",
+   "losses": "No exact figures"
+  },
+  {
+   "id": "liv",
+   "name": "Livonian Order and Dorpat",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Livonian Order",
+    "wikidata": "Q29140"
+   },
+   "commanders": [
+    {
+     "name": "Hermann of Dorpat",
+     "wikidata": "Q387129",
+     "role": "Bishop of Dorpat"
+    }
+   ],
+   "strength": "Nicolle: about 2,600",
+   "losses": "Rhymed Chronicle: 20 knights killed, 6 captured; Novgorod First Chronicle: 400 Germans killed, 50 captured, countless Estonians killed"
+  }
+ ],
+ "units": [
+  {
+   "id": "alexander-druzhina",
+   "side": "rus",
+   "kind": "heavy_cavalry",
+   "label": "Alexander's druzhina"
+  },
+  {
+   "id": "andrey-druzhina",
+   "side": "rus",
+   "kind": "heavy_cavalry",
+   "label": "Andrey's Vladimir men"
+  },
+  {
+   "id": "novgorod-militia",
+   "side": "rus",
+   "kind": "infantry",
+   "label": "Novgorod militia"
+  },
+  {
+   "id": "rus-archers",
+   "side": "rus",
+   "kind": "archers",
+   "label": "Rus archers"
+  },
+  {
+   "id": "alexander",
+   "side": "rus",
+   "kind": "commander",
+   "label": "Alexander Nevsky"
+  },
+  {
+   "id": "knights",
+   "side": "liv",
+   "kind": "heavy_cavalry",
+   "label": "Order and Dorpat knights"
+  },
+  {
+   "id": "estonians",
+   "side": "liv",
+   "kind": "infantry",
+   "label": "Estonian infantry",
+   "strength": "1,000"
+  },
+  {
+   "id": "dorpat-men",
+   "side": "liv",
+   "kind": "heavy_cavalry",
+   "label": "Bishop's men of Dorpat"
+  },
+  {
+   "id": "hermann",
+   "side": "liv",
+   "kind": "commander",
+   "label": "Hermann of Dorpat"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "samolva",
+   "kind": "village",
+   "label": "Samolva",
+   "at": [
+    27.62517,
+    58.29151
+   ]
+  },
+  {
+   "id": "subol",
+   "kind": "label",
+   "label": "Towards the Subol (north-western) shore",
+   "at": [
+    27.414318,
+    58.376476
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "ice",
+   "kind": "label",
+   "label": "Frozen Lake Peipus",
+   "at": [
+    27.5,
+    58.335107
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "approach",
+   "kind": "label",
+   "label": "Livonian approach from Dorpat",
+   "at": [
+    27.44345,
+    58.340503
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "raven",
+   "kind": "label",
+   "label": "Raven's Rock (reconstructed)",
+   "at": [
+    27.619954,
+    58.347698
+   ],
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "prelude",
+   "title": "Alexander waits on Lake Peipus",
+   "time": "Spring 1242",
+   "narrative": "After retaking Votia and Pskov in 1241, Alexander carried the war into Estonian-German territory. In spring 1242 the crusaders defeated a detachment of his army about 20 kilometres south of Dorpat, and Alexander then took up a position at Lake Peipus. The Brothers of the Livonian Order, joined by the bishop's men, decided to attack him. His brother Andrey Yaroslavich, who had joined his Suzdalian forces with Alexander's in 1241, was with him. The battle lines are reconstructed.",
+   "positions": {
+    "alexander-druzhina": {
+     "at": [
+      27.529989,
+      58.345
+     ],
+     "facing": 270,
+     "width": 260,
+     "depth": 30,
+     "label": "Alexander's druzhina",
+     "conjectural": true
+    },
+    "andrey-druzhina": {
+     "at": [
+      27.529989,
+      58.347968
+     ],
+     "facing": 270,
+     "width": 200,
+     "depth": 30,
+     "label": "Andrey's Vladimir men",
+     "conjectural": true
+    },
+    "novgorod-militia": {
+     "at": [
+      27.525704,
+      58.345
+     ],
+     "facing": 270,
+     "width": 420,
+     "depth": 40,
+     "label": "Novgorod militia",
+     "conjectural": true
+    },
+    "rus-archers": {
+     "at": [
+      27.523991,
+      58.345
+     ],
+     "facing": 270,
+     "width": 380,
+     "depth": 10,
+     "label": "Rus archers",
+     "conjectural": true
+    },
+    "knights": {
+     "at": [
+      27.460586,
+      58.345
+     ],
+     "facing": 90,
+     "width": 120,
+     "depth": 70,
+     "shape": "wedge",
+     "label": "Order and Dorpat knights",
+     "conjectural": true
+    },
+    "estonians": {
+     "at": [
+      27.457502,
+      58.345
+     ],
+     "facing": 90,
+     "width": 300,
+     "depth": 40,
+     "label": "Estonian infantry",
+     "strength_n": 1000,
+     "conjectural": true
+    },
+    "dorpat-men": {
+     "at": [
+      27.45853,
+      58.342662
+     ],
+     "facing": 90,
+     "width": 160,
+     "depth": 30,
+     "label": "Bishop's men of Dorpat",
+     "conjectural": true
+    },
+    "alexander": {
+     "with": "alexander-druzhina"
+    },
+    "hermann": {
+     "with": "dorpat-men"
+    }
+   },
+   "light": "day"
+  },
+  {
+   "id": "rus-position",
+   "title": "The Rus line by the Raven's Rock",
+   "time": "Before the clash",
+   "narrative": "The Novgorod First Chronicle says Alexander and the men of Novgorod drew up their forces by the lake, at Uzmen, by the Raven's Rock. The Livonian Rhymed Chronicle notes that the Rus had many archers; their place at the front of the line is reconstructed from its account of the first assault. Nicolle counts about 5,000 Novgorodian fighters in all, including the two princes' retinues and the Novgorod militia. The line's position on the ice off the eastern shore is reconstructed.",
+   "positions": {
+    "rus-archers": {
+     "at": [
+      27.522791,
+      58.345
+     ]
+    }
+   }
+  },
+  {
+   "id": "crusader-advance",
+   "title": "The Livonian wedge rides out",
+   "time": "5 April 1242",
+   "narrative": "The Livonians moved east across the ice. The Novgorod chronicle describes the Germans and Estonians riding at the Rus and driving into their army like a wedge. The Rhymed Chronicle admits that the bishop's men who joined the Brothers brought too few people, and that the Brothers' army was also too small. Nicolle puts the crusader strength at about 2,600, of which 1,000 were Estonian infantry.",
+   "positions": {
+    "knights": {
+     "at": [
+      27.494859,
+      58.345
+     ]
+    },
+    "estonians": {
+     "at": [
+      27.491775,
+      58.345
+     ]
+    },
+    "dorpat-men": {
+     "at": [
+      27.492803,
+      58.342662
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "knights",
+     "type": "advance",
+     "path": [
+      [
+       27.460586,
+       58.345
+      ],
+      [
+       27.494859,
+       58.345
+      ]
+     ]
+    },
+    {
+     "unit": "estonians",
+     "type": "advance",
+     "path": [
+      [
+       27.457502,
+       58.345
+      ],
+      [
+       27.491775,
+       58.345
+      ]
+     ]
+    },
+    {
+     "unit": "dorpat-men",
+     "type": "advance",
+     "path": [
+      [
+       27.45853,
+       58.342662
+      ],
+      [
+       27.492803,
+       58.342662
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "archers",
+   "title": "Through the archers",
+   "time": "Opening contact",
+   "narrative": "The Rhymed Chronicle says the battle began with a bold assault, and that the Brothers' banners soon flew in the midst of the archers, with swords heard splitting helmets. It adds that many from both sides fell dead on the grass.",
+   "positions": {
+    "knights": {
+     "at": [
+      27.517993,
+      58.345
+     ],
+     "state": "engaged"
+    },
+    "rus-archers": {
+     "at": [
+      27.519364,
+      58.345
+     ],
+     "state": "engaged"
+    },
+    "estonians": {
+     "at": [
+      27.514566,
+      58.345
+     ]
+    },
+    "dorpat-men": {
+     "at": [
+      27.515423,
+      58.342662
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "knights",
+     "type": "charge",
+     "path": [
+      [
+       27.494859,
+       58.345
+      ],
+      [
+       27.517993,
+       58.345
+      ]
+     ]
+    },
+    {
+     "unit": "estonians",
+     "type": "advance",
+     "path": [
+      [
+       27.491775,
+       58.345
+      ],
+      [
+       27.514566,
+       58.345
+      ]
+     ]
+    },
+    {
+     "unit": "dorpat-men",
+     "type": "advance",
+     "path": [
+      [
+       27.492803,
+       58.342662
+      ],
+      [
+       27.515423,
+       58.342662
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      27.519364,
+      58.346079
+     ],
+     "text": "Banners among the archers",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "wedge",
+   "title": "The wedge meets the militia",
+   "time": "Close fighting",
+   "narrative": "In the scholarly reconstruction, the knights and crusaders reached the Rus line but were held up by the infantry of the Novgorod militia, and the momentum of their attack slowed. The fighting was fierce, on the frozen surface of the lake. The Order's men were fewer than the Rus, and the Rhymed Chronicle claims there were easily sixty Rus for every German knight.",
+   "positions": {
+    "knights": {
+     "at": [
+      27.522791,
+      58.345
+     ]
+    },
+    "novgorod-militia": {
+     "state": "engaged"
+    },
+    "estonians": {
+     "at": [
+      27.520221,
+      58.345
+     ],
+     "state": "engaged"
+    },
+    "dorpat-men": {
+     "at": [
+      27.520564,
+      58.342662
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "knights",
+     "type": "attack",
+     "path": [
+      [
+       27.517993,
+       58.345
+      ],
+      [
+       27.522791,
+       58.345
+      ]
+     ]
+    },
+    {
+     "unit": "estonians",
+     "type": "advance",
+     "path": [
+      [
+       27.514566,
+       58.345
+      ],
+      [
+       27.520221,
+       58.345
+      ]
+     ]
+    },
+    {
+     "unit": "dorpat-men",
+     "type": "advance",
+     "path": [
+      [
+       27.515423,
+       58.342662
+      ],
+      [
+       27.520564,
+       58.342662
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "holding",
+   "title": "More than two hours of close fighting",
+   "time": "About two hours later",
+   "narrative": "In the same reconstruction, the close-quarters fighting went on for a little more than two hours. By then the Teutonic and crusader troops were exhausted from the constant struggle on the slippery surface of the frozen lake, and the wings of Alexander's army had not yet entered the battle.",
+   "notes": [
+    {
+     "at": [
+      27.523134,
+      58.346799
+     ],
+     "text": "Fighting on slippery ice",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "wings",
+   "title": "The Rus wings close in",
+   "time": "After the close fighting",
+   "narrative": "In the scholarly reconstruction, after the long fight Alexander ordered the left and right wings of his army, including cavalry, to enter the battle. The Livonian Rhymed Chronicle says the Brothers' army was completely surrounded, for the Rus had so many troops, and that the Brothers fought well enough but were cut down.",
+   "positions": {
+    "alexander-druzhina": {
+     "at": [
+      27.525704,
+      58.338705
+     ],
+     "facing": 315,
+     "state": "engaged"
+    },
+    "andrey-druzhina": {
+     "at": [
+      27.525704,
+      58.351295
+     ],
+     "facing": 225,
+     "state": "engaged"
+    },
+    "estonians": {
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "alexander-druzhina",
+     "type": "flank",
+     "path": [
+      [
+       27.529989,
+       58.345
+      ],
+      [
+       27.525704,
+       58.338705
+      ]
+     ]
+    },
+    {
+     "unit": "andrey-druzhina",
+     "type": "flank",
+     "path": [
+      [
+       27.529989,
+       58.347968
+      ],
+      [
+       27.525704,
+       58.351295
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rout",
+   "title": "The crusaders break",
+   "time": "The retreat",
+   "narrative": "The crusaders gave way and fell back across the ice in disorder, and the arrival of fresh cavalry turned the retreat into panic. The Rhymed Chronicle reports twenty Brothers dead and six captured. It adds that some of the Dorpat men escaped, and that the need to flee saved them.",
+   "positions": {
+    "knights": {
+     "at": [
+      27.515423,
+      58.345
+     ],
+     "state": "routed"
+    },
+    "estonians": {
+     "at": [
+      27.511995,
+      58.345
+     ],
+     "state": "routed"
+    },
+    "dorpat-men": {
+     "at": [
+      27.508568,
+      58.341403
+     ],
+     "state": "routed"
+    },
+    "alexander-druzhina": {
+     "at": [
+      27.51885,
+      58.340503
+     ]
+    },
+    "andrey-druzhina": {
+     "at": [
+      27.51885,
+      58.349497
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "knights",
+     "type": "retreat",
+     "path": [
+      [
+       27.522791,
+       58.345
+      ],
+      [
+       27.515423,
+       58.345
+      ]
+     ]
+    },
+    {
+     "unit": "estonians",
+     "type": "rout",
+     "path": [
+      [
+       27.520221,
+       58.345
+      ],
+      [
+       27.511995,
+       58.345
+      ]
+     ]
+    },
+    {
+     "unit": "dorpat-men",
+     "type": "retreat",
+     "path": [
+      [
+       27.520564,
+       58.342662
+      ],
+      [
+       27.508568,
+       58.341403
+      ]
+     ]
+    },
+    {
+     "unit": "alexander-druzhina",
+     "type": "pursuit",
+     "path": [
+      [
+       27.525704,
+       58.338705
+      ],
+      [
+       27.51885,
+       58.340503
+      ]
+     ]
+    },
+    {
+     "unit": "andrey-druzhina",
+     "type": "pursuit",
+     "path": [
+      [
+       27.525704,
+       58.351295
+      ],
+      [
+       27.51885,
+       58.349497
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pursuit",
+   "title": "Chase across the lake",
+   "time": "The pursuit",
+   "narrative": "The Novgorod First Chronicle says the Rus fought the enemy during the pursuit on the ice, seven versts short of the Subol shore, the north-western shore of the lake. Countless Estonians fell, along with 400 Germans, and the Rus took fifty prisoners to Novgorod. The chronicle gives these figures for the dead; the Rhymed Chronicle's own figure for the Order is much lower.",
+   "positions": {
+    "knights": {
+     "at": [
+      27.469155,
+      58.352195
+     ]
+    },
+    "estonians": {
+     "at": [
+      27.472582,
+      58.353544
+     ]
+    },
+    "dorpat-men": {
+     "at": [
+      27.474296,
+      58.347698
+     ]
+    },
+    "alexander-druzhina": {
+     "at": [
+      27.484577,
+      58.347698
+     ]
+    },
+    "andrey-druzhina": {
+     "at": [
+      27.484577,
+      58.355342
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "knights",
+     "type": "rout",
+     "path": [
+      [
+       27.515423,
+       58.345
+      ],
+      [
+       27.469155,
+       58.352195
+      ]
+     ]
+    },
+    {
+     "unit": "estonians",
+     "type": "rout",
+     "path": [
+      [
+       27.511995,
+       58.345
+      ],
+      [
+       27.472582,
+       58.353544
+      ]
+     ]
+    },
+    {
+     "unit": "dorpat-men",
+     "type": "rout",
+     "path": [
+      [
+       27.508568,
+       58.341403
+      ],
+      [
+       27.474296,
+       58.347698
+      ]
+     ]
+    },
+    {
+     "unit": "alexander-druzhina",
+     "type": "pursuit",
+     "path": [
+      [
+       27.51885,
+       58.340503
+      ],
+      [
+       27.484577,
+       58.347698
+      ]
+     ]
+    },
+    {
+     "unit": "andrey-druzhina",
+     "type": "pursuit",
+     "path": [
+      [
+       27.51885,
+       58.349497
+      ],
+      [
+       27.484577,
+       58.355342
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      27.457159,
+      58.356691
+     ],
+     "text": "Pursuit ends about 7 versts from the Subol shore",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "aftermath",
+   "title": "Peace and prisoners",
+   "time": "After the battle",
+   "narrative": "Peace was agreed, prisoners were exchanged and the Livonian troops withdrew. The Laurentian chronicle credits Andrey, sent by his father Grand Prince Yaroslav, with helping Alexander defeat the Germans at the lake beyond Pskov, and says Andrey went home with honour. Russian historiography has traditionally seen the battle as significant for the balance of power between Western Catholicism and Eastern Orthodoxy, but whether it was a crusade, and so a significant defeat for the Catholic side, is disputed. Anti Selart holds that the crusades were not an attempt to conquer Rus, though they were still an attack on Novgorod's territory.",
+   "notes": [
+    {
+     "at": [
+      27.523991,
+      58.343201
+     ],
+     "text": "Livonians withdraw; peace made",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  }
+ ]
+}

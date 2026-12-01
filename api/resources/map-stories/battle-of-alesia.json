@@ -1,0 +1,1867 @@
+{
+ "schema": 3,
+ "slug": "battle-of-alesia",
+ "kind": "siege",
+ "entity": {
+  "name": "Battle of Alesia",
+  "wikidata": "Q131386"
+ },
+ "title": "Battle of Alesia",
+ "date_label": "September 52 BC",
+ "year": -52,
+ "intro": "In 52 BC the Gallic chieftain Vercingetorix, after a victory at Gergovia and a defeat in a cavalry\n        fight at the Vingeanne, took his army into Alesia, the hill town of the Mandubii. Julius Caesar chose to\n        starve it rather than storm it and surrounded the hill with two lines of field works: an inner line facing\n        the town and an outer one facing the countryside. Vercingetorix had sent his horse away to call a relief\n        army, and when it came the Gauls attacked the Roman lines from both sides. After a failed combined assault\n        and a night attack, the Gauls sent a picked force against a weak point: a Roman camp on a hill the works\n        could not take in. Caesar brought up\n        reserves and cavalry, the force broke, and the relief army dispersed. Vercingetorix surrendered the next\n        day.",
+ "outcome": "Roman victory: Vercingetorix surrendered, the relief army melted away, and organised Gallic resistance to Caesar ended.",
+ "uncertainty": "Caesar is the main source, and the only records of the events are Roman and presumed biased.\n        His figure of a quarter of a million for the relief army is probably an exaggeration; modern historians\n        usually think fifty to one hundred thousand more credible. Ancient figures for the besieged run from\n        80,000 to 170,000, modern estimates from 20,000 to 80,000. Roman losses are given as 12,800 killed and\n        wounded, without a named author. Gallic losses: 290,000, Caesar's figure, thought exaggerated; 250,000\n        killed; 40,000 captured. The first of the three assaults is described both as a\n        combined attack on the two Roman lines and as a cavalry engagement. Vercingetorix is said to have been\n        ritually garrotted in 46 BC, and elsewhere to have been executed that year, possibly by strangulation.\n        Archaeological evidence suggests the works were not continuous as Caesar describes and made much use of\n        the terrain. The site is most probably Mont Auxois above Alise-Sainte-Reine; other sites have been\n        proposed, first Alaise in the Franche-Comté and later Chaux-des-Crotenay, which the vast majority of\n        scholars do not accept. The positions of the rings of works, the relief camp, the placing of the hill\n        camp on Mont Rea and every unit's exact placement are reconstructions. The month is given as September; the\n        separate days of fighting are not dated.",
+ "sources": [
+  {
+   "title": "Battle of Alesia — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Alesia",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "rome",
+   "name": "Roman Republic",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Roman Republic",
+    "wikidata": "Q17167"
+   },
+   "commanders": [
+    {
+     "name": "Julius Caesar",
+     "wikidata": "Q1048",
+     "role": "commander"
+    },
+    {
+     "name": "Titus Labienus",
+     "wikidata": "Q311265",
+     "role": "legate"
+    },
+    {
+     "name": "Mark Antony",
+     "wikidata": "Q51673",
+     "role": "legate"
+    },
+    {
+     "name": "Gaius Trebonius",
+     "wikidata": "Q550560",
+     "role": "legate"
+    },
+    {
+     "name": "Decimus Junius Brutus Albinus",
+     "wikidata": "Q294846",
+     "role": "legate"
+    }
+   ],
+   "strength": "10-11 legions (30,000-50,000 legionaries) and 10,000 auxiliaries; about 60,000-75,000 Romans and allies in all",
+   "losses": "12,800 killed and wounded, by an unattributed estimate"
+  },
+  {
+   "id": "gauls",
+   "name": "Gallic confederation",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Gauls",
+    "wikidata": "Q273854"
+   },
+   "commanders": [
+    {
+     "name": "Vercingetorix",
+     "wikidata": "Q178953",
+     "role": "commander of the besieged"
+    },
+    {
+     "name": "Vercassivellaunos",
+     "wikidata": "Q1230243",
+     "role": "commander of the 60,000"
+    },
+    {
+     "name": "Commius",
+     "wikidata": "Q552125",
+     "role": "a leader of the relief army"
+    }
+   ],
+   "strength": "About 80,000 in Alesia and a relief army Caesar puts at a quarter of a million; modern estimates are 20,000-80,000 besieged and a relief army of 50,000-100,000",
+   "losses": "290,000 (Caesar's figure, thought exaggerated); 250,000 killed; 40,000 captured"
+  }
+ ],
+ "units": [
+  {
+   "id": "g-garrison",
+   "side": "gauls",
+   "kind": "infantry",
+   "label": "Besieged garrison"
+  },
+  {
+   "id": "g-vercingetorix",
+   "side": "gauls",
+   "kind": "commander",
+   "label": "Vercingetorix"
+  },
+  {
+   "id": "g-cavalry",
+   "side": "gauls",
+   "kind": "light_cavalry",
+   "label": "Gallic cavalry"
+  },
+  {
+   "id": "g-civilians",
+   "side": "gauls",
+   "kind": "group",
+   "label": "Mandubii expelled"
+  },
+  {
+   "id": "g-relief",
+   "side": "gauls",
+   "kind": "infantry",
+   "label": "Relief army"
+  },
+  {
+   "id": "g-relief-cav",
+   "side": "gauls",
+   "kind": "light_cavalry",
+   "label": "Relief cavalry"
+  },
+  {
+   "id": "g-vercass",
+   "side": "gauls",
+   "kind": "infantry",
+   "label": "The 60,000",
+   "strength": "60,000"
+  },
+  {
+   "id": "g-vercass-cmd",
+   "side": "gauls",
+   "kind": "commander",
+   "label": "Vercassivellaunos"
+  },
+  {
+   "id": "r-army",
+   "side": "rome",
+   "kind": "heavy_infantry",
+   "label": "Legions, inner line"
+  },
+  {
+   "id": "r-outer",
+   "side": "rome",
+   "kind": "heavy_infantry",
+   "label": "Legions, outer line"
+  },
+  {
+   "id": "r-camp2",
+   "side": "rome",
+   "kind": "heavy_infantry",
+   "label": "Two legions, hill camp"
+  },
+  {
+   "id": "r-caesar",
+   "side": "rome",
+   "kind": "commander",
+   "label": "Caesar"
+  },
+  {
+   "id": "r-germans",
+   "side": "rome",
+   "kind": "cavalry",
+   "label": "Germanic allies"
+  },
+  {
+   "id": "r-cav-out",
+   "side": "rome",
+   "kind": "cavalry",
+   "label": "Cavalry sent round"
+  },
+  {
+   "id": "r-antony",
+   "side": "rome",
+   "kind": "commander",
+   "label": "Antony and Trebonius"
+  },
+  {
+   "id": "r-brutus",
+   "side": "rome",
+   "kind": "commander",
+   "label": "Brutus and Fabius"
+  },
+  {
+   "id": "r-labienus",
+   "side": "rome",
+   "kind": "commander",
+   "label": "Labienus"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "mont-auxois",
+   "kind": "hill",
+   "label": "Mont Auxois (Alesia)",
+   "area": [
+    [
+     4.515869,
+     47.53658
+    ],
+    [
+     4.51546,
+     47.537627
+    ],
+    [
+     4.514263,
+     47.538603
+    ],
+    [
+     4.512357,
+     47.539442
+    ],
+    [
+     4.509874,
+     47.540085
+    ],
+    [
+     4.506983,
+     47.540489
+    ],
+    [
+     4.50388,
+     47.540627
+    ],
+    [
+     4.500777,
+     47.540489
+    ],
+    [
+     4.497886,
+     47.540085
+    ],
+    [
+     4.495403,
+     47.539442
+    ],
+    [
+     4.493497,
+     47.538603
+    ],
+    [
+     4.4923,
+     47.537627
+    ],
+    [
+     4.491891,
+     47.53658
+    ],
+    [
+     4.4923,
+     47.535533
+    ],
+    [
+     4.493497,
+     47.534557
+    ],
+    [
+     4.495403,
+     47.533718
+    ],
+    [
+     4.497886,
+     47.533075
+    ],
+    [
+     4.500777,
+     47.532671
+    ],
+    [
+     4.50388,
+     47.532533
+    ],
+    [
+     4.506983,
+     47.532671
+    ],
+    [
+     4.509874,
+     47.533075
+    ],
+    [
+     4.512357,
+     47.533718
+    ],
+    [
+     4.514263,
+     47.534557
+    ],
+    [
+     4.51546,
+     47.535533
+    ]
+   ]
+  },
+  {
+   "id": "oze",
+   "kind": "river",
+   "label": "Oze",
+   "line": [
+    [
+     4.55893,
+     47.53315
+    ],
+    [
+     4.53075,
+     47.53471
+    ],
+    [
+     4.50197,
+     47.54807
+    ],
+    [
+     4.49279,
+     47.54801
+    ],
+    [
+     4.48648,
+     47.5455
+    ],
+    [
+     4.4841,
+     47.54767
+    ],
+    [
+     4.48195,
+     47.54543
+    ],
+    [
+     4.48026,
+     47.54724
+    ],
+    [
+     4.47598,
+     47.54752
+    ],
+    [
+     4.46586,
+     47.54529
+    ],
+    [
+     4.45915,
+     47.54597
+    ],
+    [
+     4.45088,
+     47.55009
+    ],
+    [
+     4.44243,
+     47.54996
+    ]
+   ]
+  },
+  {
+   "id": "brenne",
+   "kind": "river",
+   "label": "Brenne",
+   "line": [
+    [
+     4.4918,
+     47.49672
+    ],
+    [
+     4.48129,
+     47.50523
+    ],
+    [
+     4.47219,
+     47.50836
+    ],
+    [
+     4.45024,
+     47.54647
+    ],
+    [
+     4.44725,
+     47.54486
+    ],
+    [
+     4.44277,
+     47.54826
+    ],
+    [
+     4.43818,
+     47.54772
+    ],
+    [
+     4.43884,
+     47.55222
+    ]
+   ]
+  },
+  {
+   "id": "contra",
+   "kind": "wall",
+   "label": "Inner line (contravallation)",
+   "line": [
+    [
+     4.542511,
+     47.53658
+    ],
+    [
+     4.541194,
+     47.541235
+    ],
+    [
+     4.537335,
+     47.545573
+    ],
+    [
+     4.531196,
+     47.549298
+    ],
+    [
+     4.523195,
+     47.552157
+    ],
+    [
+     4.513878,
+     47.553954
+    ],
+    [
+     4.50388,
+     47.554566
+    ],
+    [
+     4.493882,
+     47.553954
+    ],
+    [
+     4.484565,
+     47.552157
+    ],
+    [
+     4.476564,
+     47.549298
+    ],
+    [
+     4.470425,
+     47.545573
+    ],
+    [
+     4.466566,
+     47.541235
+    ],
+    [
+     4.465249,
+     47.53658
+    ],
+    [
+     4.466566,
+     47.531925
+    ],
+    [
+     4.470425,
+     47.527587
+    ],
+    [
+     4.476564,
+     47.523862
+    ],
+    [
+     4.484565,
+     47.521003
+    ],
+    [
+     4.493882,
+     47.519206
+    ],
+    [
+     4.50388,
+     47.518594
+    ],
+    [
+     4.513878,
+     47.519206
+    ],
+    [
+     4.523195,
+     47.521003
+    ],
+    [
+     4.531196,
+     47.523862
+    ],
+    [
+     4.537335,
+     47.527587
+    ],
+    [
+     4.541194,
+     47.531925
+    ],
+    [
+     4.542511,
+     47.53658
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "circum",
+   "kind": "wall",
+   "label": "Outer line (circumvallation)",
+   "line": [
+    [
+     4.551835,
+     47.53658
+    ],
+    [
+     4.550201,
+     47.542632
+    ],
+    [
+     4.54541,
+     47.548271
+    ],
+    [
+     4.537789,
+     47.553114
+    ],
+    [
+     4.527858,
+     47.55683
+    ],
+    [
+     4.516292,
+     47.559166
+    ],
+    [
+     4.50388,
+     47.559962
+    ],
+    [
+     4.491468,
+     47.559166
+    ],
+    [
+     4.479902,
+     47.55683
+    ],
+    [
+     4.469971,
+     47.553114
+    ],
+    [
+     4.46235,
+     47.548271
+    ],
+    [
+     4.457559,
+     47.542632
+    ],
+    [
+     4.455925,
+     47.53658
+    ],
+    [
+     4.457559,
+     47.530528
+    ],
+    [
+     4.46235,
+     47.524889
+    ],
+    [
+     4.469971,
+     47.520046
+    ],
+    [
+     4.479902,
+     47.51633
+    ],
+    [
+     4.491468,
+     47.513994
+    ],
+    [
+     4.50388,
+     47.513198
+    ],
+    [
+     4.516292,
+     47.513994
+    ],
+    [
+     4.527858,
+     47.51633
+    ],
+    [
+     4.537789,
+     47.520046
+    ],
+    [
+     4.54541,
+     47.524889
+    ],
+    [
+     4.550201,
+     47.530528
+    ],
+    [
+     4.551835,
+     47.53658
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "mont-rea",
+   "kind": "hill",
+   "label": "Hill of the weak camp (Mont Rea?)",
+   "area": [
+    [
+     4.478166,
+     47.55675
+    ],
+    [
+     4.477893,
+     47.557797
+    ],
+    [
+     4.477094,
+     47.558773
+    ],
+    [
+     4.475824,
+     47.559612
+    ],
+    [
+     4.474168,
+     47.560255
+    ],
+    [
+     4.472239,
+     47.560659
+    ],
+    [
+     4.47017,
+     47.560797
+    ],
+    [
+     4.468101,
+     47.560659
+    ],
+    [
+     4.466172,
+     47.560255
+    ],
+    [
+     4.464516,
+     47.559612
+    ],
+    [
+     4.463246,
+     47.558773
+    ],
+    [
+     4.462447,
+     47.557797
+    ],
+    [
+     4.462174,
+     47.55675
+    ],
+    [
+     4.462447,
+     47.555703
+    ],
+    [
+     4.463246,
+     47.554727
+    ],
+    [
+     4.464516,
+     47.553888
+    ],
+    [
+     4.466172,
+     47.553245
+    ],
+    [
+     4.468101,
+     47.552841
+    ],
+    [
+     4.47017,
+     47.552703
+    ],
+    [
+     4.472239,
+     47.552841
+    ],
+    [
+     4.474168,
+     47.553245
+    ],
+    [
+     4.475824,
+     47.553888
+    ],
+    [
+     4.477094,
+     47.554727
+    ],
+    [
+     4.477893,
+     47.555703
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "alise",
+   "kind": "village",
+   "label": "Alise-Sainte-Reine",
+   "at": [
+    4.49155,
+    47.5364
+   ]
+  },
+  {
+   "id": "flavigny",
+   "kind": "village",
+   "label": "Flavigny-sur-Ozerain",
+   "at": [
+    4.53051,
+    47.51155
+   ]
+  },
+  {
+   "id": "gresigny",
+   "kind": "village",
+   "label": "Gresigny-Sainte-Reine",
+   "at": [
+    4.50158,
+    47.55599
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "approach",
+   "title": "Vercingetorix falls back on Alesia",
+   "time": "Summer 52 BC",
+   "narrative": "After Caesar's cavalry beat the Gallic horse at the Vingeanne, Vercingetorix withdrew his army to the hill town of Alesia, the oppidum of the Mandubii. He meant to hold it as a trap, with a relief army gathered from the tribes closing on the Romans from outside. Caesar, who had failed at Gergovia, chose not to storm the height and followed to besiege it. The oppidum stood on a high hill with rivers on two sides.",
+   "positions": {
+    "g-garrison": {
+     "at": [
+      4.50388,
+      47.53658
+     ],
+     "facing": 0,
+     "width": 900,
+     "depth": 300,
+     "state": "ready",
+     "conjectural": true
+    },
+    "g-vercingetorix": {
+     "at": [
+      4.50388,
+      47.537929
+     ],
+     "conjectural": true
+    },
+    "r-army": {
+     "at": [
+      4.459921,
+      47.561761
+     ],
+     "facing": 135,
+     "width": 500,
+     "depth": 100,
+     "conjectural": true
+    },
+    "r-caesar": {
+     "at": [
+      4.457923,
+      47.56311
+     ],
+     "conjectural": true
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      4.50388,
+      47.540627
+     ],
+     "text": "Alesia: the Mandubii oppidum",
+     "kind": "label"
+    }
+   ]
+  },
+  {
+   "id": "contravallation",
+   "title": "The inner siege line goes up",
+   "time": "Summer 52 BC",
+   "narrative": "To seal the town Caesar began an encircling work, the contravallation. It ran eleven Roman miles, about 16 km, with 23 redoubts. While the work went on, Gallic horsemen sallied out to disrupt it. Caesar kept the legions drawn up in front of the camp in case the infantry sortied too, and he sent his Germanic allies after the Gallic cavalry.",
+   "positions": {
+    "r-army": {
+     "at": [
+      4.465915,
+      47.535681
+     ],
+     "facing": 90,
+     "width": 900,
+     "depth": 30
+    },
+    "r-caesar": {
+     "at": [
+      4.465249,
+      47.539278
+     ]
+    },
+    "g-cavalry": {
+     "at": [
+      4.47191,
+      47.541077
+     ],
+     "facing": 270,
+     "width": 400,
+     "depth": 60,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "r-germans": {
+     "at": [
+      4.46858,
+      47.542426
+     ],
+     "facing": 90,
+     "width": 350,
+     "depth": 50,
+     "conjectural": true,
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "r-army",
+     "type": "march",
+     "path": [
+      [
+       4.459921,
+       47.561761
+      ],
+      [
+       4.465915,
+       47.535681
+      ]
+     ]
+    },
+    {
+     "unit": "r-caesar",
+     "type": "march",
+     "path": [
+      [
+       4.457923,
+       47.56311
+      ],
+      [
+       4.465249,
+       47.539278
+      ]
+     ]
+    },
+    {
+     "unit": "g-cavalry",
+     "type": "attack",
+     "path": [
+      [
+       4.483899,
+       47.533882
+      ],
+      [
+       4.47191,
+       47.541077
+      ]
+     ]
+    },
+    {
+     "unit": "r-germans",
+     "type": "pursuit",
+     "path": [
+      [
+       4.473242,
+       47.542875
+      ],
+      [
+       4.46858,
+       47.542426
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.46858,
+      47.546473
+     ],
+     "text": "Sallies against the builders",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "cavalry-away",
+   "title": "The Gallic horse slips out",
+   "time": "Summer 52 BC",
+   "narrative": "Before the encirclement was finished, Vercingetorix sent out all his cavalry at night to rouse the tribes and bring them to Alesia. Caesar learned of it from deserters and captives. He then dug a trench of twenty Roman feet (about 6 m) with perpendicular sides and built the rest of the works some distance behind it, so that the builders could not easily be surprised or hit by missiles.",
+   "positions": {
+    "g-cavalry": {
+     "at": [
+      4.383992,
+      47.532983
+     ],
+     "frame": false,
+     "state": "ready"
+    },
+    "r-germans": {
+     "at": [
+      4.461919,
+      47.540627
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-cavalry",
+     "type": "march",
+     "path": [
+      [
+       4.47191,
+       47.541077
+      ],
+      [
+       4.467914,
+       47.539278
+      ],
+      [
+       4.459921,
+       47.528486
+      ],
+      [
+       4.383992,
+       47.532983
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "circumvallation",
+   "title": "A second line faces outward",
+   "time": "Late summer 52 BC",
+   "narrative": "Expecting a relief army, Caesar added an outer work, the circumvallation, built to the same pattern but facing the other way and following the best ground. It ran fourteen Roman miles, about 20.7 km. Inside Alesia grain was collected and rationed. The old, the sick, then the women and children of the Mandubii were sent out of the town; Caesar refused to admit them to his works, and they were left between the town walls and the Roman lines to starve.",
+   "positions": {
+    "r-outer": {
+     "at": [
+      4.456591,
+      47.535681
+     ],
+     "facing": 270,
+     "width": 900,
+     "depth": 30,
+     "state": "ready",
+     "conjectural": true
+    },
+    "r-camp2": {
+     "at": [
+      4.473908,
+      47.553667
+     ],
+     "facing": 315,
+     "width": 300,
+     "depth": 60,
+     "state": "ready",
+     "conjectural": true
+    },
+    "r-caesar": {
+     "at": [
+      4.461253,
+      47.543775
+     ]
+    },
+    "g-civilians": {
+     "at": [
+      4.480568,
+      47.53613
+     ],
+     "facing": 90,
+     "width": 250,
+     "depth": 120,
+     "state": "ready",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "r-caesar",
+     "type": "march",
+     "path": [
+      [
+       4.465249,
+       47.539278
+      ],
+      [
+       4.461253,
+       47.543775
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.480568,
+      47.538828
+     ],
+     "text": "Civilians left outside the walls",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "relief-arrives",
+   "title": "The relief army appears",
+   "time": "September 52 BC",
+   "narrative": "The Gallic relief force arrived and camped on a hill about a mile from the Roman outer works. Next day the Gauls camped near the town. Caesar's own figure of a quarter of a million for the relief force is probably an exaggeration; modern historians usually think fifty to one hundred thousand more credible.",
+   "positions": {
+    "g-relief": {
+     "at": [
+      4.443936,
+      47.537479
+     ],
+     "facing": 90,
+     "width": 900,
+     "depth": 500,
+     "frame": true,
+     "conjectural": true
+    },
+    "g-relief-cav": {
+     "at": [
+      4.4466,
+      47.545573
+     ],
+     "facing": 90,
+     "width": 500,
+     "depth": 100,
+     "frame": true,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-relief",
+     "type": "advance",
+     "path": [
+      [
+       4.435943,
+       47.539278
+      ],
+      [
+       4.443936,
+       47.537479
+      ]
+     ]
+    },
+    {
+     "unit": "g-relief-cav",
+     "type": "advance",
+     "path": [
+      [
+       4.437275,
+       47.545573
+      ],
+      [
+       4.4466,
+       47.545573
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.435943,
+      47.532083
+     ],
+     "text": "Relief camp on a hill, c. 1 mile out",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "first-attack",
+   "title": "Both Gallic armies attack",
+   "time": "September 52 BC",
+   "narrative": "The relief army then attacked the outer Roman fortification while the besieged Gauls attacked the inner one at the same time. The combined attack failed.",
+   "positions": {
+    "g-relief": {
+     "at": [
+      4.451928,
+      47.537479
+     ],
+     "depth": 60,
+     "state": "engaged"
+    },
+    "r-outer": {
+     "state": "engaged"
+    },
+    "g-garrison": {
+     "at": [
+      4.472576,
+      47.535681
+     ],
+     "facing": 270,
+     "depth": 60,
+     "state": "engaged"
+    },
+    "r-army": {
+     "state": "engaged"
+    },
+    "g-vercingetorix": {
+     "at": [
+      4.473908,
+      47.537929
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-relief",
+     "type": "attack",
+     "path": [
+      [
+       4.443936,
+       47.537479
+      ],
+      [
+       4.451928,
+       47.537479
+      ]
+     ]
+    },
+    {
+     "unit": "g-garrison",
+     "type": "attack",
+     "path": [
+      [
+       4.50388,
+       47.53658
+      ],
+      [
+       4.472576,
+       47.535681
+      ]
+     ]
+    },
+    {
+     "unit": "g-vercingetorix",
+     "type": "march",
+     "path": [
+      [
+       4.50388,
+       47.537929
+      ],
+      [
+       4.473908,
+       47.537929
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.470578,
+      47.530285
+     ],
+     "text": "Attack on both lines fails",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "night-attack",
+   "title": "The night attack",
+   "time": "September 52 BC",
+   "narrative": "The next day the Gauls attacked again, by night. Mark Antony and Gaius Trebonius brought troops from the most distant forts to help their comrades. At first light the relief army, fearing it might be surrounded by a Roman sortie, withdrew. The besieged under Vercingetorix had been held up filling the trenches the Romans had dug, and when they heard of the retreat they returned to the town.",
+   "positions": {
+    "r-antony": {
+     "at": [
+      4.457923,
+      47.529385
+     ],
+     "conjectural": true
+    },
+    "g-relief": {
+     "at": [
+      4.437275,
+      47.537479
+     ],
+     "state": "wavering"
+    },
+    "r-outer": {
+     "state": "ready"
+    },
+    "g-garrison": {
+     "at": [
+      4.50388,
+      47.53658
+     ],
+     "facing": 0,
+     "depth": 300,
+     "state": "ready"
+    },
+    "g-vercingetorix": {
+     "at": [
+      4.50388,
+      47.537929
+     ]
+    },
+    "r-army": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "r-antony",
+     "type": "march",
+     "path": [
+      [
+       4.541179,
+       47.525788
+      ],
+      [
+       4.518533,
+       47.517245
+      ],
+      [
+       4.489227,
+       47.517245
+      ],
+      [
+       4.46858,
+       47.524889
+      ],
+      [
+       4.457923,
+       47.529385
+      ]
+     ]
+    },
+    {
+     "unit": "g-relief",
+     "type": "retreat",
+     "path": [
+      [
+       4.451928,
+       47.537479
+      ],
+      [
+       4.437275,
+       47.537479
+      ]
+     ]
+    },
+    {
+     "unit": "g-garrison",
+     "type": "retreat",
+     "path": [
+      [
+       4.472576,
+       47.535681
+      ],
+      [
+       4.50388,
+       47.53658
+      ]
+     ]
+    },
+    {
+     "unit": "g-vercingetorix",
+     "type": "march",
+     "path": [
+      [
+       4.473908,
+       47.537929
+      ],
+      [
+       4.50388,
+       47.537929
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.470578,
+      47.530285
+     ],
+     "text": "Trenches slow the besieged",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "weak-point",
+   "title": "The Gauls find a weak point",
+   "time": "September 52 BC",
+   "narrative": "The Gauls saw a weakness. The north side of a hill could not be included in the Roman works, and the Romans had placed a camp of two legions there on steep, unfavourable ground. The Gauls picked 60,000 men and gave command to Vercassivellaunos, a near relative of Vercingetorix. They marched there before dawn; the attack came at noon.",
+   "positions": {
+    "g-vercass": {
+     "at": [
+      4.463917,
+      47.566258
+     ],
+     "facing": 0,
+     "width": 600,
+     "depth": 300,
+     "frame": true,
+     "conjectural": true
+    },
+    "g-vercass-cmd": {
+     "at": [
+      4.463917,
+      47.568056
+     ],
+     "conjectural": true
+    },
+    "g-relief": {
+     "at": [
+      4.443936,
+      47.537479
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-vercass",
+     "type": "march",
+     "path": [
+      [
+       4.434611,
+       47.543775
+      ],
+      [
+       4.437275,
+       47.554566
+      ],
+      [
+       4.463917,
+       47.566258
+      ]
+     ]
+    },
+    {
+     "unit": "g-relief",
+     "type": "advance",
+     "path": [
+      [
+       4.437275,
+       47.537479
+      ],
+      [
+       4.443936,
+       47.537479
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.47191,
+      47.559962
+     ],
+     "text": "Camp of two legions on steep ground",
+     "kind": "label",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "noon-assault",
+   "title": "Noon: the assault on the hill camp",
+   "time": "September 52 BC",
+   "narrative": "At noon Vercassivellaunos struck the camp on the hill, while Vercingetorix sallied and tried any part of the inner line that looked weak. Caesar sent Labienus to the threatened camp, and sent Brutus and then Gaius Fabius with cohorts to the inner works, then went there himself with fresh troops. That assault was beaten off. He then marched to help Labienus.",
+   "positions": {
+    "g-vercass": {
+     "at": [
+      4.473908,
+      47.558613
+     ],
+     "facing": 150,
+     "width": 700,
+     "depth": 100,
+     "state": "engaged"
+    },
+    "g-vercass-cmd": {
+     "at": [
+      4.472576,
+      47.560862
+     ]
+    },
+    "r-camp2": {
+     "state": "engaged"
+    },
+    "r-labienus": {
+     "at": [
+      4.47857,
+      47.555016
+     ],
+     "conjectural": true
+    },
+    "g-garrison": {
+     "at": [
+      4.477238,
+      47.544674
+     ],
+     "facing": 300,
+     "depth": 60,
+     "state": "engaged"
+    },
+    "r-brutus": {
+     "at": [
+      4.470578,
+      47.546922
+     ],
+     "state": "engaged",
+     "conjectural": true
+    },
+    "g-vercingetorix": {
+     "at": [
+      4.479236,
+      47.546023
+     ]
+    },
+    "r-caesar": {
+     "at": [
+      4.467248,
+      47.547822
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-vercass",
+     "type": "attack",
+     "path": [
+      [
+       4.463917,
+       47.566258
+      ],
+      [
+       4.473908,
+       47.558613
+      ]
+     ]
+    },
+    {
+     "unit": "g-vercass-cmd",
+     "type": "march",
+     "path": [
+      [
+       4.463917,
+       47.568056
+      ],
+      [
+       4.472576,
+       47.560862
+      ]
+     ]
+    },
+    {
+     "unit": "r-labienus",
+     "type": "march",
+     "path": [
+      [
+       4.511206,
+       47.556815
+      ],
+      [
+       4.47857,
+       47.555016
+      ]
+     ]
+    },
+    {
+     "unit": "g-garrison",
+     "type": "attack",
+     "path": [
+      [
+       4.50388,
+       47.53658
+      ],
+      [
+       4.477238,
+       47.544674
+      ]
+     ]
+    },
+    {
+     "unit": "r-brutus",
+     "type": "march",
+     "path": [
+      [
+       4.525193,
+       47.554566
+      ],
+      [
+       4.489227,
+       47.555915
+      ],
+      [
+       4.470578,
+       47.546922
+      ]
+     ]
+    },
+    {
+     "unit": "g-vercingetorix",
+     "type": "march",
+     "path": [
+      [
+       4.50388,
+       47.537929
+      ],
+      [
+       4.479236,
+       47.546023
+      ]
+     ]
+    },
+    {
+     "unit": "r-caesar",
+     "type": "march",
+     "path": [
+      [
+       4.461253,
+       47.543775
+      ],
+      [
+       4.467248,
+       47.547822
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "caesar-arrives",
+   "title": "Caesar arrives and the cavalry strikes",
+   "time": "September 52 BC",
+   "narrative": "Labienus was close to collapse and had decided to sally. Caesar drafted four cohorts and told some cavalry to follow him and the rest to ride out from the outer line and hit the Gauls from behind. His arrival heartened the troops, who fought with swords. When the Roman cavalry appeared at the Gauls' rear they broke and fled and were cut down by the horsemen. Vercassivellaunos was taken prisoner. The besieged were pulled back from the works.",
+   "positions": {
+    "r-caesar": {
+     "at": [
+      4.477238,
+      47.555915
+     ]
+    },
+    "r-cav-out": {
+     "at": [
+      4.467914,
+      47.566258
+     ],
+     "facing": 0,
+     "width": 300,
+     "depth": 60,
+     "frame": true,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "g-vercass": {
+     "state": "routed",
+     "at": [
+      4.453261,
+      47.571653
+     ]
+    },
+    "g-vercass-cmd": {
+     "state": "captured",
+     "by": "rome"
+    },
+    "g-garrison": {
+     "at": [
+      4.50388,
+      47.53658
+     ],
+     "facing": 0,
+     "depth": 300,
+     "state": "ready"
+    },
+    "g-vercingetorix": {
+     "at": [
+      4.50388,
+      47.537929
+     ]
+    },
+    "r-brutus": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "r-caesar",
+     "type": "march",
+     "path": [
+      [
+       4.467248,
+       47.547822
+      ],
+      [
+       4.477238,
+       47.555915
+      ]
+     ]
+    },
+    {
+     "unit": "r-cav-out",
+     "type": "flank",
+     "path": [
+      [
+       4.457257,
+       47.542875
+      ],
+      [
+       4.467914,
+       47.566258
+      ]
+     ]
+    },
+    {
+     "unit": "g-vercass",
+     "type": "rout",
+     "path": [
+      [
+       4.473908,
+       47.558613
+      ],
+      [
+       4.453261,
+       47.571653
+      ]
+     ]
+    },
+    {
+     "unit": "g-garrison",
+     "type": "retreat",
+     "path": [
+      [
+       4.477238,
+       47.544674
+      ],
+      [
+       4.50388,
+       47.53658
+      ]
+     ]
+    },
+    {
+     "unit": "g-vercingetorix",
+     "type": "march",
+     "path": [
+      [
+       4.479236,
+       47.546023
+      ],
+      [
+       4.50388,
+       47.537929
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.47191,
+      47.56356
+     ],
+     "text": "Cavalry takes the Gauls in the rear",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "surrender",
+   "title": "Vercingetorix is given up",
+   "time": "September 52 BC",
+   "narrative": "Caesar said that, had his soldiers not been worn out by the day's labour and the constant reinforcing, all the enemy might have been destroyed. At midnight Roman cavalry was sent after the fugitives, and many were killed. The relief army broke up and dispersed to the tribes. Next day Vercingetorix told a council it should kill him or hand him over. Caesar demanded the arms and the chiefs, and Vercingetorix was surrendered.",
+   "positions": {
+    "g-relief": {
+     "at": [
+      4.403973,
+      47.539278
+     ],
+     "state": "routed",
+     "frame": false
+    },
+    "g-vercass": {
+     "at": [
+      4.430615,
+      47.574351
+     ],
+     "frame": false
+    },
+    "g-relief-cav": {
+     "at": [
+      4.403973,
+      47.544674
+     ],
+     "state": "routed",
+     "frame": false
+    },
+    "r-cav-out": {
+     "at": [
+      4.447932,
+      47.571653
+     ]
+    },
+    "g-vercingetorix": {
+     "at": [
+      4.46858,
+      47.539728
+     ]
+    },
+    "r-caesar": {
+     "at": [
+      4.463917,
+      47.539728
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "g-relief",
+     "type": "retreat",
+     "path": [
+      [
+       4.443936,
+       47.537479
+      ],
+      [
+       4.403973,
+       47.539278
+      ]
+     ]
+    },
+    {
+     "unit": "g-vercass",
+     "type": "rout",
+     "path": [
+      [
+       4.453261,
+       47.571653
+      ],
+      [
+       4.430615,
+       47.574351
+      ]
+     ]
+    },
+    {
+     "unit": "g-relief-cav",
+     "type": "rout",
+     "path": [
+      [
+       4.4466,
+       47.545573
+      ],
+      [
+       4.403973,
+       47.544674
+      ]
+     ]
+    },
+    {
+     "unit": "r-cav-out",
+     "type": "pursuit",
+     "path": [
+      [
+       4.467914,
+       47.566258
+      ],
+      [
+       4.447932,
+       47.571653
+      ]
+     ]
+    },
+    {
+     "unit": "g-vercingetorix",
+     "type": "march",
+     "path": [
+      [
+       4.50388,
+       47.537929
+      ],
+      [
+       4.46858,
+       47.539728
+      ]
+     ]
+    },
+    {
+     "unit": "r-caesar",
+     "type": "march",
+     "path": [
+      [
+       4.477238,
+       47.555915
+      ],
+      [
+       4.463917,
+       47.539728
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      4.46858,
+      47.542875
+     ],
+     "text": "Vercingetorix surrendered to Caesar",
+     "kind": "capture",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "aftermath",
+   "title": "The end of general resistance",
+   "time": "52 BC and after",
+   "narrative": "Caesar shared the captives among his soldiers as booty, except the Aedui and Arverni, whom he hoped to win over, and wintered his legions across the lands of the defeated tribes. Alesia ended organised Gallic resistance. Vercingetorix was held captive in Rome for years, paraded in Caesar's triumph and put to death in 46 BC.",
+   "positions": {
+    "g-vercingetorix": {
+     "state": "captured",
+     "by": "rome"
+    },
+    "g-garrison": {
+     "state": "captured",
+     "by": "rome"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1977 @@
+{
+ "schema": 3,
+ "slug": "battle-of-the-hydaspes",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of the Hydaspes",
+  "wikidata": "Q213074"
+ },
+ "title": "Battle of the Hydaspes",
+ "date_label": "May 326 BC",
+ "year": -326,
+ "intro": "In May 326 BC Alexander the Great met the Paurava king Porus beside the Hydaspes, now the Jhelum, in the\n        Punjab of today's Pakistan. Porus had drawn up on the far bank to stop a crossing. Alexander kept him on the move with\n        night marches and feints, then slipped a strong column over the monsoon-swollen river upstream, in a storm, and fell on the\n        flank of the Indian army. Elephants hurt the Macedonian infantry badly, but the Indian cavalry was beaten first and the\n        beasts, driven back, broke their own ranks. Porus was captured, and Alexander restored him as ruler of his lands.",
+ "outcome": "Macedonian victory. Porus was captured and made Alexander's satrap, effectively reinstated as ruler, and most of the Punjab, from the Hydaspes to the Hyphasis, passed under Macedonian rule.",
+ "uncertainty": "The path of the Jhelum has shifted since antiquity, so the camps, the crossing island, the field and\n        the troop positions are reconstructed on the modern river; the crossing lay about 27 km (17 miles) upstream of\n        Alexander's camp. Alexander founded Nikaia at the site of his victory and Boukephala either on the opposite bank or,\n        in another account, on the battleground; their sites were disputed even in antiquity (Getzel Cohen). Some\n        historians put Boukephala at Jhelum, across the river from which the field is reconstructed; the prevailing view,\n        from Aurel Stein in 1932, puts it under Jalalpur Sharif. The mahouts were struck down by missiles, or in another\n        account killed with sarissas. Michael Witzel conjectures that Porus was a king of the Pūrus, a Vedic tribe; Ishwari\n        Prasad and a few other scholars argue that he was a Shurasena. Arrian puts Alexander's crossing column at 6,000\n        foot and 5,000 horse, though it was probably larger; by another estimate 40,000 infantry and 5,000 cavalry crossed\n        in time to engage. Macedonian losses are 80 foot, ten horse archers, twenty Companions and 200 other horsemen in\n        Arrian, while J.F.C. Fuller thought Diodorus's figure of about 1,000 killed more likely. Indian losses are 23,000 in\n        Arrian, which may include prisoners, and 12,000 killed and over 9,000 captured in Diodorus.",
+ "sources": [
+  {
+   "title": "Battle of the Hydaspes — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Hydaspes",
+   "kind": "web"
+  },
+  {
+   "title": "Porus — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Porus",
+   "kind": "web"
+  },
+  {
+   "title": "Boukephala and Nikaia — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Boukephala_and_Nikaia",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "m",
+   "name": "Macedonian Empire",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Macedonian Empire",
+    "wikidata": "Q13405524"
+   },
+   "commanders": [
+    {
+     "name": "Alexander the Great",
+     "wikidata": "Q8409",
+     "role": "king and commander"
+    },
+    {
+     "name": "Craterus",
+     "wikidata": "Q297390",
+     "role": "left at the camp with most of the army"
+    },
+    {
+     "name": "Coenus",
+     "wikidata": "Q561955",
+     "role": "cavalry commander"
+    },
+    {
+     "name": "Taxiles",
+     "wikidata": "Q724136",
+     "role": "Indian ally of Alexander"
+    }
+   ],
+   "strength": "c. 45,000-47,000 by estimates; 6,000 foot and 5,000 horse in the crossing column (Arrian)",
+   "losses": "80 foot, 10 horse archers, 20 Companions, 200 other horsemen (Arrian); about 1,000 (Diodorus)"
+  },
+  {
+   "id": "p",
+   "name": "Pauravas",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Pauravas",
+    "wikidata": "Q3110559"
+   },
+   "commanders": [
+    {
+     "name": "Porus",
+     "wikidata": "Q28935",
+     "role": "king"
+    }
+   ],
+   "strength": "estimates range from 22,000 to 54,000 men",
+   "losses": "23,000 (Arrian, perhaps including prisoners); 12,000 killed and over 9,000 captured (Diodorus); two sons of Porus and his ally Spitakes killed"
+  }
+ ],
+ "units": [
+  {
+   "id": "m-main",
+   "side": "m",
+   "kind": "army",
+   "label": "Macedonian army"
+  },
+  {
+   "id": "m-feint",
+   "side": "m",
+   "kind": "cavalry",
+   "label": "Mounted troops on the bank"
+  },
+  {
+   "id": "m-strike-horse",
+   "side": "m",
+   "kind": "cavalry",
+   "label": "Strike force: horse",
+   "strength": "5,000 horse (Arrian)"
+  },
+  {
+   "id": "m-strike-foot",
+   "side": "m",
+   "kind": "infantry",
+   "label": "Strike force: foot",
+   "strength": "6,000 foot (Arrian)"
+  },
+  {
+   "id": "m-others",
+   "side": "m",
+   "kind": "group",
+   "label": "Meleager, Attalus, Gorgias"
+  },
+  {
+   "id": "a-alexander",
+   "side": "m",
+   "kind": "commander",
+   "label": "Alexander"
+  },
+  {
+   "id": "m-dahae",
+   "side": "m",
+   "kind": "horse_archers",
+   "label": "Dahae horse archers"
+  },
+  {
+   "id": "m-coenus",
+   "side": "m",
+   "kind": "cavalry",
+   "label": "Coenus's horse"
+  },
+  {
+   "id": "m-companions",
+   "side": "m",
+   "kind": "heavy_cavalry",
+   "label": "Companions with Alexander"
+  },
+  {
+   "id": "m-light",
+   "side": "m",
+   "kind": "light_infantry",
+   "label": "Archers and javelin men"
+  },
+  {
+   "id": "m-phalanx",
+   "side": "m",
+   "kind": "pikemen",
+   "label": "Phalanx"
+  },
+  {
+   "id": "p-main",
+   "side": "p",
+   "kind": "army",
+   "label": "Porus's army"
+  },
+  {
+   "id": "p-young",
+   "side": "p",
+   "kind": "cavalry",
+   "label": "Young Porus: horse, chariots"
+  },
+  {
+   "id": "p-detach",
+   "side": "p",
+   "kind": "group",
+   "label": "Detachment at the river"
+  },
+  {
+   "id": "p-left-cav",
+   "side": "p",
+   "kind": "cavalry",
+   "label": "Indian left: cavalry"
+  },
+  {
+   "id": "p-right-cav",
+   "side": "p",
+   "kind": "cavalry",
+   "label": "Indian right: cavalry"
+  },
+  {
+   "id": "p-infantry",
+   "side": "p",
+   "kind": "infantry",
+   "label": "Indian infantry"
+  },
+  {
+   "id": "p-elephants",
+   "side": "p",
+   "kind": "elephants",
+   "label": "War elephants"
+  },
+  {
+   "id": "p-chariots",
+   "side": "p",
+   "kind": "chariots",
+   "label": "Chariots"
+  },
+  {
+   "id": "p-chariots-r",
+   "side": "p",
+   "kind": "chariots",
+   "label": "Chariots"
+  },
+  {
+   "id": "p-porus",
+   "side": "p",
+   "kind": "commander",
+   "label": "Porus on elephant"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "river",
+   "kind": "river",
+   "label": "Hydaspes (Jhelum)",
+   "line": [
+    [
+     73.62308,
+     32.82533
+    ],
+    [
+     73.6767,
+     32.86395
+    ],
+    [
+     73.69136,
+     32.89054
+    ],
+    [
+     73.73963,
+     32.91538
+    ],
+    [
+     73.7477,
+     32.94267
+    ],
+    [
+     73.7533,
+     32.94828
+    ],
+    [
+     73.76837,
+     32.95
+    ],
+    [
+     73.78004,
+     32.95647
+    ],
+    [
+     73.78153,
+     32.97322
+    ],
+    [
+     73.79105,
+     32.98257
+    ],
+    [
+     73.791,
+     32.98975
+    ],
+    [
+     73.78562,
+     32.99499
+    ],
+    [
+     73.77703,
+     33.02655
+    ],
+    [
+     73.7595,
+     33.06128
+    ],
+    [
+     73.73716,
+     33.07379
+    ]
+   ]
+  },
+  {
+   "id": "river-w",
+   "kind": "river",
+   "label": "Hydaspes (Jhelum)",
+   "line": [
+    [
+     73.78153,
+     32.97322
+    ],
+    [
+     73.77698,
+     32.98139
+    ],
+    [
+     73.76166,
+     32.98954
+    ],
+    [
+     73.76241,
+     33.0162
+    ],
+    [
+     73.75458,
+     33.02189
+    ],
+    [
+     73.74573,
+     33.03747
+    ],
+    [
+     73.74924,
+     33.05114
+    ],
+    [
+     73.73371,
+     33.06704
+    ],
+    [
+     73.72112,
+     33.07034
+    ]
+   ]
+  },
+  {
+   "id": "island",
+   "kind": "woods",
+   "label": "Wooded island",
+   "area": [
+    [
+     73.759714,
+     33.044477
+    ],
+    [
+     73.760083,
+     33.045479
+    ],
+    [
+     73.76031,
+     33.046449
+    ],
+    [
+     73.760379,
+     33.047319
+    ],
+    [
+     73.760287,
+     33.048032
+    ],
+    [
+     73.760039,
+     33.048538
+    ],
+    [
+     73.759651,
+     33.048803
+    ],
+    [
+     73.759151,
+     33.048809
+    ],
+    [
+     73.758573,
+     33.048555
+    ],
+    [
+     73.757956,
+     33.048059
+    ],
+    [
+     73.757341,
+     33.047354
+    ],
+    [
+     73.756772,
+     33.046489
+    ],
+    [
+     73.756286,
+     33.045523
+    ],
+    [
+     73.755917,
+     33.044521
+    ],
+    [
+     73.75569,
+     33.043551
+    ],
+    [
+     73.755621,
+     33.042681
+    ],
+    [
+     73.755713,
+     33.041968
+    ],
+    [
+     73.755961,
+     33.041462
+    ],
+    [
+     73.756349,
+     33.041197
+    ],
+    [
+     73.756849,
+     33.041191
+    ],
+    [
+     73.757427,
+     33.041445
+    ],
+    [
+     73.758044,
+     33.041941
+    ],
+    [
+     73.758659,
+     33.042646
+    ],
+    [
+     73.759228,
+     33.043511
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "mud",
+   "kind": "marsh",
+   "label": "Muddy shore",
+   "area": [
+    [
+     73.778073,
+     33.024587
+    ],
+    [
+     73.778663,
+     33.02493
+    ],
+    [
+     73.779088,
+     33.025537
+    ],
+    [
+     73.779318,
+     33.026368
+    ],
+    [
+     73.779339,
+     33.027365
+    ],
+    [
+     73.779148,
+     33.028461
+    ],
+    [
+     73.778759,
+     33.029581
+    ],
+    [
+     73.778198,
+     33.030648
+    ],
+    [
+     73.777504,
+     33.031591
+    ],
+    [
+     73.776724,
+     33.032344
+    ],
+    [
+     73.77591,
+     33.032856
+    ],
+    [
+     73.775119,
+     33.033092
+    ],
+    [
+     73.774405,
+     33.033037
+    ],
+    [
+     73.773815,
+     33.032694
+    ],
+    [
+     73.77339,
+     33.032087
+    ],
+    [
+     73.77316,
+     33.031256
+    ],
+    [
+     73.773139,
+     33.030259
+    ],
+    [
+     73.77333,
+     33.029163
+    ],
+    [
+     73.773719,
+     33.028043
+    ],
+    [
+     73.77428,
+     33.026976
+    ],
+    [
+     73.774974,
+     33.026033
+    ],
+    [
+     73.775754,
+     33.02528
+    ],
+    [
+     73.776568,
+     33.024768
+    ],
+    [
+     73.777359,
+     33.024532
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "camp-a",
+   "kind": "camp",
+   "label": "Alexander's camp",
+   "area": [
+    [
+     73.670812,
+     32.870245
+    ],
+    [
+     73.670684,
+     32.870827
+    ],
+    [
+     73.67031,
+     32.871369
+    ],
+    [
+     73.669714,
+     32.871835
+    ],
+    [
+     73.668938,
+     32.872192
+    ],
+    [
+     73.668034,
+     32.872417
+    ],
+    [
+     73.667064,
+     32.872493
+    ],
+    [
+     73.666094,
+     32.872417
+    ],
+    [
+     73.66519,
+     32.872192
+    ],
+    [
+     73.664414,
+     32.871835
+    ],
+    [
+     73.663818,
+     32.871369
+    ],
+    [
+     73.663444,
+     32.870827
+    ],
+    [
+     73.663316,
+     32.870245
+    ],
+    [
+     73.663444,
+     32.869663
+    ],
+    [
+     73.663818,
+     32.869121
+    ],
+    [
+     73.664414,
+     32.868655
+    ],
+    [
+     73.66519,
+     32.868298
+    ],
+    [
+     73.666094,
+     32.868073
+    ],
+    [
+     73.667064,
+     32.867997
+    ],
+    [
+     73.668034,
+     32.868073
+    ],
+    [
+     73.668938,
+     32.868298
+    ],
+    [
+     73.669714,
+     32.868655
+    ],
+    [
+     73.67031,
+     32.869121
+    ],
+    [
+     73.670684,
+     32.869663
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "camp-p",
+   "kind": "camp",
+   "label": "Porus's camp",
+   "area": [
+    [
+     73.690083,
+     32.857655
+    ],
+    [
+     73.689955,
+     32.858237
+    ],
+    [
+     73.689581,
+     32.858779
+    ],
+    [
+     73.688986,
+     32.859245
+    ],
+    [
+     73.68821,
+     32.859602
+    ],
+    [
+     73.687306,
+     32.859827
+    ],
+    [
+     73.686336,
+     32.859903
+    ],
+    [
+     73.685366,
+     32.859827
+    ],
+    [
+     73.684462,
+     32.859602
+    ],
+    [
+     73.683686,
+     32.859245
+    ],
+    [
+     73.683091,
+     32.858779
+    ],
+    [
+     73.682717,
+     32.858237
+    ],
+    [
+     73.682589,
+     32.857655
+    ],
+    [
+     73.682717,
+     32.857073
+    ],
+    [
+     73.683091,
+     32.856531
+    ],
+    [
+     73.683686,
+     32.856065
+    ],
+    [
+     73.684462,
+     32.855708
+    ],
+    [
+     73.685366,
+     32.855483
+    ],
+    [
+     73.686336,
+     32.855407
+    ],
+    [
+     73.687306,
+     32.855483
+    ],
+    [
+     73.68821,
+     32.855708
+    ],
+    [
+     73.688986,
+     32.856065
+    ],
+    [
+     73.689581,
+     32.856531
+    ],
+    [
+     73.689955,
+     32.857073
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "jhelum",
+   "kind": "label",
+   "label": "Site of modern Jhelum",
+   "at": [
+    73.72586,
+    32.92922
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "camps",
+   "title": "Two armies on the river",
+   "time": "Spring 326 BC",
+   "narrative": "Alexander has reached the Hydaspes with his army and pitched camp on the near bank. Porus, the Paurava king, has drawn up on the far bank to stop any crossing. The river is deep and fast, swollen by the monsoon, and Alexander knows that forcing a crossing under the eyes of the Indians would probably destroy the attacking force. He looks for another way over. Alexander is helped by Taxiles, the ruler of Taxila, who had allied with him against his neighbour Porus.",
+   "positions": {
+    "m-main": {
+     "at": [
+      73.667064,
+      32.870245
+     ],
+     "facing": 135,
+     "label": "Macedonian army"
+    },
+    "p-main": {
+     "at": [
+      73.686336,
+      32.857655
+     ],
+     "facing": 315,
+     "label": "Porus's army"
+    }
+   }
+  },
+  {
+   "id": "feints",
+   "title": "Feints along the bank",
+   "time": "Nights of waiting",
+   "narrative": "Each night Alexander moves his mounted troops up and down the river, and Porus shadows them on the far bank. Craterus makes repeated feints at crossing, and a look-alike of the king is said to hold court in a mock royal tent. On every visit to the upstream crossing place Alexander makes a detour inland to hide it. Alexander chooses a strong column of 6,000 foot and 5,000 horse, according to Arrian, though it was probably larger. Craterus is left at the camp with most of the army, and Meleager, Attalus and Gorgias are to cross elsewhere.",
+   "positions": {
+    "m-main": {
+     "label": "Craterus's force"
+    },
+    "m-feint": {
+     "at": [
+      73.73103,
+      32.920796
+     ],
+     "facing": 45,
+     "width": 240,
+     "depth": 30,
+     "label": "Mounted troops on the bank"
+    },
+    "p-main": {
+     "at": [
+      73.749242,
+      32.909105
+     ]
+    },
+    "m-strike-horse": {
+     "at": [
+      73.663316,
+      32.874292
+     ],
+     "facing": 45,
+     "width": 260,
+     "depth": 30,
+     "label": "Strike force: horse",
+     "conjectural": true
+    },
+    "m-strike-foot": {
+     "at": [
+      73.660104,
+      32.872493
+     ],
+     "facing": 45,
+     "width": 300,
+     "depth": 30,
+     "label": "Strike force: foot",
+     "conjectural": true
+    },
+    "m-others": {
+     "at": [
+      73.729958,
+      32.921695
+     ],
+     "facing": 45,
+     "width": 150,
+     "depth": 20,
+     "label": "Meleager, Attalus, Gorgias",
+     "conjectural": true
+    },
+    "a-alexander": {
+     "with": "m-strike-horse"
+    }
+   },
+   "moves": [
+    {
+     "unit": "m-feint",
+     "type": "march",
+     "path": [
+      [
+       73.663852,
+       32.872493
+      ],
+      [
+       73.73103,
+       32.920796
+      ]
+     ]
+    },
+    {
+     "unit": "p-main",
+     "type": "march",
+     "path": [
+      [
+       73.686336,
+       32.857655
+      ],
+      [
+       73.749242,
+       32.909105
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "night-march",
+   "title": "Alexander slips away upstream",
+   "time": "The night of the crossing",
+   "narrative": "Porus has decided that the manoeuvres are a bluff and relaxed. Alexander quietly leads his column upstream. A storm breaks that night and drowns the sounds of the crossing. The river is crossed with skin floats filled with hay and with vessels cut into pieces, the smaller ones in half and the thirty-oared galleys into three.",
+   "positions": {
+    "m-feint": {
+     "state": "hidden"
+    },
+    "p-main": {
+     "at": [
+      73.686336,
+      32.857655
+     ]
+    },
+    "m-strike-horse": {
+     "at": [
+      73.740834,
+      33.047698
+     ],
+     "facing": 90
+    },
+    "m-strike-foot": {
+     "at": [
+      73.737615,
+      33.043651
+     ],
+     "facing": 90
+    }
+   },
+   "moves": [
+    {
+     "unit": "p-main",
+     "type": "march",
+     "path": [
+      [
+       73.749242,
+       32.909105
+      ],
+      [
+       73.686336,
+       32.857655
+      ]
+     ]
+    },
+    {
+     "unit": "m-strike-horse",
+     "type": "march",
+     "path": [
+      [
+       73.663316,
+       32.874292
+      ],
+      [
+       73.651003,
+       32.883735
+      ],
+      [
+       73.733324,
+       33.042302
+      ],
+      [
+       73.740834,
+       33.047698
+      ]
+     ]
+    },
+    {
+     "unit": "m-strike-foot",
+     "type": "march",
+     "path": [
+      [
+       73.660104,
+       32.872493
+      ],
+      [
+       73.651003,
+       32.883735
+      ],
+      [
+       73.737615,
+       33.043651
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      73.731178,
+      33.036906
+     ],
+     "text": "Storm covers the noise",
+     "kind": "event",
+     "conjectural": true
+    }
+   ],
+   "camera": {
+    "center": [
+     73.73,
+     32.953
+    ],
+    "zoom": 10.7
+   }
+  },
+  {
+   "id": "landing",
+   "title": "The crossing and the island",
+   "time": "Night of the crossing",
+   "narrative": "The upstream crossing lay where a wooded, uninhabited island split the river. Alexander first landed on the island by mistake, then found a way across to the far bank while his troops waded over. The crossing itself was made in secrecy, so that Porus would not learn of it before the troops were over.",
+   "positions": {
+    "m-strike-horse": {
+     "at": [
+      73.777312,
+      33.042302
+     ],
+     "facing": 180,
+     "state": "ready"
+    },
+    "m-strike-foot": {
+     "at": [
+      73.779458,
+      33.04545
+     ],
+     "facing": 180
+    },
+    "p-young": {
+     "at": [
+      73.686336,
+      32.857655
+     ],
+     "facing": 45,
+     "width": 300,
+     "depth": 40,
+     "label": "Young Porus: horse, chariots",
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "m-strike-horse",
+     "type": "landing",
+     "path": [
+      [
+       73.740834,
+       33.047698
+      ],
+      [
+       73.758,
+       33.045
+      ],
+      [
+       73.777312,
+       33.042302
+      ]
+     ]
+    },
+    {
+     "unit": "m-strike-foot",
+     "type": "landing",
+     "path": [
+      [
+       73.737615,
+       33.043651
+      ],
+      [
+       73.759073,
+       33.045899
+      ],
+      [
+       73.779458,
+       33.04545
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "center": [
+     73.73,
+     32.953
+    ],
+    "zoom": 10.7
+   }
+  },
+  {
+   "id": "young-porus",
+   "title": "Young Porus is swept aside",
+   "time": "Soon after the landing",
+   "narrative": "Porus saw what Alexander was doing and sent his son, also called Porus, with a small force of cavalry and chariots to throw the crossing back. Alexander advanced with all his horsemen and foot archers, leaving the phalanx to follow. His horse archers showered the Indians with arrows, his heavy cavalry charged without forming line, and the chariots stuck in the mud of the river shore. The young Porus's force was routed, and he died.",
+   "positions": {
+    "p-young": {
+     "at": [
+      73.781603,
+      33.027913
+     ],
+     "facing": 10,
+     "state": "engaged"
+    },
+    "m-strike-horse": {
+     "at": [
+      73.78053,
+      33.033309
+     ],
+     "facing": 190,
+     "state": "engaged"
+    },
+    "m-strike-foot": {
+     "at": [
+      73.775166,
+      33.046349
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "p-young",
+     "type": "attack",
+     "path": [
+      [
+       73.686336,
+       32.857655
+      ],
+      [
+       73.758883,
+       32.90281
+      ],
+      [
+       73.8,
+       32.955
+      ],
+      [
+       73.803,
+       32.99
+      ],
+      [
+       73.781603,
+       33.027913
+      ]
+     ]
+    },
+    {
+     "unit": "m-strike-horse",
+     "type": "attack",
+     "path": [
+      [
+       73.777312,
+       33.042302
+      ],
+      [
+       73.78053,
+       33.033309
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      73.784822,
+      33.030611
+     ],
+     "text": "Chariots stuck in mud",
+     "kind": "event",
+     "conjectural": true
+    }
+   ],
+   "camera": {
+    "center": [
+     73.73,
+     32.953
+    ],
+    "zoom": 10.7
+   }
+  },
+  {
+   "id": "porus-turns",
+   "title": "Porus turns to meet him",
+   "time": "After the landing",
+   "narrative": "When the news reaches the elder Porus, he understands that Alexander is already across. He hurries to face him with the best part of his army and leaves a small detachment behind to harass Craterus should he try to cross. The two forces now move toward each other. Alexander's phalanx comes up behind his cavalry.",
+   "positions": {
+    "p-young": {
+     "state": "routed",
+     "at": [
+      73.793404,
+      33.015322
+     ]
+    },
+    "p-main": {
+     "at": [
+      73.760398,
+      32.904082
+     ],
+     "facing": 45,
+     "label": "Porus's main army",
+     "conjectural": true
+    },
+    "p-detach": {
+     "at": [
+      73.69276,
+      32.853158
+     ],
+     "facing": 315,
+     "width": 140,
+     "depth": 20,
+     "label": "Detachment at the river",
+     "conjectural": true,
+     "frame": false
+    },
+    "m-others": {
+     "frame": false
+    },
+    "m-strike-horse": {
+     "at": [
+      73.776306,
+      32.917435
+     ],
+     "facing": 225,
+     "state": "ready"
+    },
+    "m-strike-foot": {
+     "at": [
+      73.779337,
+      32.919978
+     ],
+     "facing": 225
+    }
+   },
+   "moves": [
+    {
+     "unit": "p-young",
+     "type": "rout",
+     "path": [
+      [
+       73.781603,
+       33.027913
+      ],
+      [
+       73.793404,
+       33.015322
+      ]
+     ]
+    },
+    {
+     "unit": "p-main",
+     "type": "march",
+     "path": [
+      [
+       73.686336,
+       32.857655
+      ],
+      [
+       73.760398,
+       32.904082
+      ]
+     ]
+    },
+    {
+     "unit": "m-strike-horse",
+     "type": "advance",
+     "path": [
+      [
+       73.78053,
+       33.033309
+      ],
+      [
+       73.803,
+       32.99
+      ],
+      [
+       73.8,
+       32.955
+      ],
+      [
+       73.776306,
+       32.917435
+      ]
+     ]
+    },
+    {
+     "unit": "m-strike-foot",
+     "type": "advance",
+     "path": [
+      [
+       73.775166,
+       33.046349
+      ],
+      [
+       73.803,
+       32.99
+      ],
+      [
+       73.8,
+       32.955
+      ],
+      [
+       73.779337,
+       32.919978
+      ]
+     ]
+    }
+   ],
+   "camera": {
+    "center": [
+     73.73,
+     32.953
+    ],
+    "zoom": 10.7
+   }
+  },
+  {
+   "id": "deployment",
+   "title": "The armies deploy",
+   "time": "Battle day",
+   "narrative": "Porus draws up cavalry on both flanks, with chariots in front, and an infantry centre fronted by elephants posted at intervals to keep the Macedonian horse away. He himself rides the tallest elephant, without a howdah, in mail armour. Alexander sees that the strength lies in the centre. He decides to strike the wings with his cavalry first and to hold the phalanx back until the Indian horse is beaten. The Macedonian heavy infantry is outnumbered five to one by the Indian infantry, but the Indians, lacking armour and outreached by the long sarissas, are at a disadvantage in close combat.",
+   "positions": {
+    "p-main": {
+     "state": "hidden"
+    },
+    "p-young": {
+     "state": "hidden"
+    },
+    "m-strike-horse": {
+     "state": "hidden"
+    },
+    "m-strike-foot": {
+     "state": "hidden"
+    },
+    "m-main": {
+     "frame": false
+    },
+    "p-left-cav": {
+     "at": [
+      73.752445,
+      32.908215
+     ],
+     "facing": 45,
+     "width": 600,
+     "depth": 50,
+     "label": "Indian left: cavalry",
+     "conjectural": true
+    },
+    "p-right-cav": {
+     "at": [
+      73.765321,
+      32.897405
+     ],
+     "facing": 45,
+     "width": 600,
+     "depth": 50,
+     "label": "Indian right: cavalry",
+     "conjectural": true
+    },
+    "p-infantry": {
+     "at": [
+      73.758883,
+      32.90281
+     ],
+     "facing": 45,
+     "width": 1000,
+     "depth": 70,
+     "label": "Indian infantry",
+     "conjectural": true
+    },
+    "p-elephants": {
+     "at": [
+      73.759413,
+      32.903255
+     ],
+     "facing": 45,
+     "width": 1000,
+     "depth": 30,
+     "label": "War elephants",
+     "conjectural": true
+    },
+    "p-chariots": {
+     "at": [
+      73.752975,
+      32.90866
+     ],
+     "facing": 45,
+     "width": 500,
+     "depth": 25,
+     "label": "Chariots",
+     "conjectural": true
+    },
+    "p-chariots-r": {
+     "at": [
+      73.765851,
+      32.89785
+     ],
+     "facing": 45,
+     "width": 500,
+     "depth": 25,
+     "label": "Chariots",
+     "conjectural": true
+    },
+    "m-dahae": {
+     "at": [
+      73.769487,
+      32.905353
+     ],
+     "facing": 225,
+     "width": 260,
+     "depth": 30,
+     "label": "Dahae horse archers",
+     "conjectural": true
+    },
+    "m-coenus": {
+     "at": [
+      73.772895,
+      32.902492
+     ],
+     "facing": 225,
+     "width": 300,
+     "depth": 35,
+     "label": "Coenus's horse",
+     "conjectural": true
+    },
+    "m-companions": {
+     "at": [
+      73.761155,
+      32.912348
+     ],
+     "facing": 225,
+     "width": 350,
+     "depth": 40,
+     "label": "Companions with Alexander",
+     "conjectural": true
+    },
+    "m-light": {
+     "at": [
+      73.7657,
+      32.908533
+     ],
+     "facing": 225,
+     "width": 350,
+     "depth": 15,
+     "label": "Archers and javelin men",
+     "conjectural": true
+    },
+    "m-phalanx": {
+     "at": [
+      73.769487,
+      32.911713
+     ],
+     "facing": 225,
+     "width": 700,
+     "depth": 40,
+     "label": "Phalanx",
+     "conjectural": true
+    },
+    "a-alexander": {
+     "with": "m-companions"
+    },
+    "p-porus": {
+     "with": "p-elephants"
+    }
+   }
+  },
+  {
+   "id": "wings",
+   "title": "Cavalry strikes the wings",
+   "time": "Opening of the battle",
+   "narrative": "Alexander opens by sending the Dahae horse archers against the Indian right-wing cavalry, while he leads the Companions against the Indian left, which is outnumbered. The rest of the Indian horse gallops across from the right to help its hard-pressed comrades, but Coenus's squadrons follow them and strike from behind. The Indian cavalry tries to form a double front to meet both attacks, and the confused manoeuvre throws it into disorder.",
+   "positions": {
+    "m-companions": {
+     "at": [
+      73.753267,
+      32.908905
+     ],
+     "state": "engaged"
+    },
+    "p-left-cav": {
+     "state": "engaged"
+    },
+    "m-dahae": {
+     "at": [
+      73.766078,
+      32.898041
+     ]
+    },
+    "p-right-cav": {
+     "at": [
+      73.751536,
+      32.907452
+     ],
+     "state": "engaged"
+    },
+    "m-coenus": {
+     "at": [
+      73.750703,
+      32.906752
+     ],
+     "facing": 45,
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "m-companions",
+     "type": "attack",
+     "path": [
+      [
+       73.761155,
+       32.912348
+      ],
+      [
+       73.753267,
+       32.908905
+      ]
+     ]
+    },
+    {
+     "unit": "m-dahae",
+     "type": "attack",
+     "path": [
+      [
+       73.769487,
+       32.905353
+      ],
+      [
+       73.766078,
+       32.898041
+      ]
+     ]
+    },
+    {
+     "unit": "p-right-cav",
+     "type": "march",
+     "path": [
+      [
+       73.765321,
+       32.897405
+      ],
+      [
+       73.756232,
+       32.900584
+      ],
+      [
+       73.751536,
+       32.907452
+      ]
+     ]
+    },
+    {
+     "unit": "m-coenus",
+     "type": "flank",
+     "path": [
+      [
+       73.772895,
+       32.902492
+      ],
+      [
+       73.770243,
+       32.893271
+      ],
+      [
+       73.755096,
+       32.89963
+      ],
+      [
+       73.750703,
+       32.906752
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      73.749415,
+      32.910759
+     ],
+     "text": "Companions attack the left",
+     "kind": "clash",
+     "conjectural": true
+    }
+   ]
+  },
+  {
+   "id": "cavalry-routed",
+   "title": "The Indian horse breaks",
+   "time": "Early in the fighting",
+   "narrative": "Caught between Alexander's squadrons in front and Coenus behind, the Indian cavalry is routed. The horsemen flee for shelter to the line of elephants. The Macedonian phalanx, held back until now, begins to move forward against the Indian centre, where Porus's line is strongest.",
+   "positions": {
+    "p-left-cav": {
+     "at": [
+      73.754944,
+      32.904972
+     ],
+     "state": "routed"
+    },
+    "p-right-cav": {
+     "at": [
+      73.75305,
+      32.905544
+     ],
+     "state": "routed"
+    },
+    "m-companions": {
+     "state": "ready"
+    },
+    "m-coenus": {
+     "state": "ready"
+    },
+    "m-dahae": {
+     "state": "ready"
+    },
+    "m-phalanx": {
+     "at": [
+      73.767594,
+      32.910123
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "p-left-cav",
+     "type": "rout",
+     "path": [
+      [
+       73.752445,
+       32.908215
+      ],
+      [
+       73.754944,
+       32.904972
+      ]
+     ]
+    },
+    {
+     "unit": "p-right-cav",
+     "type": "rout",
+     "path": [
+      [
+       73.751536,
+       32.907452
+      ],
+      [
+       73.75305,
+       32.905544
+      ]
+     ]
+    },
+    {
+     "unit": "m-phalanx",
+     "type": "advance",
+     "path": [
+      [
+       73.769487,
+       32.911713
+      ],
+      [
+       73.767594,
+       32.910123
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "elephants",
+   "title": "The elephants meet the phalanx",
+   "time": "Middle of the battle",
+   "narrative": "The elephants advance against the Macedonian cavalry, and the phalanx moves up to confront them. They inflict heavy losses, impaling men on their tusks, throwing them up and trampling the dense ranks. The Macedonians resist: light troops throw javelins at the mahouts and the animals' eyes, and heavy infantry try to hamstring the elephants with two-sided axes and kopis. Meanwhile, the Indian horsemen make another attempt, and Alexander's squadrons, massed together, drive them back.",
+   "positions": {
+    "p-elephants": {
+     "at": [
+      73.761155,
+      32.904718
+     ],
+     "state": "engaged"
+    },
+    "p-chariots": {
+     "state": "hidden"
+    },
+    "p-chariots-r": {
+     "state": "hidden"
+    },
+    "m-light": {
+     "at": [
+      73.761356,
+      32.904887
+     ],
+     "width": 500,
+     "state": "engaged"
+    },
+    "m-phalanx": {
+     "width": 800,
+     "at": [
+      73.761595,
+      32.905087
+     ],
+     "state": "engaged"
+    },
+    "p-left-cav": {
+     "at": [
+      73.752445,
+      32.908215
+     ],
+     "state": "engaged"
+    },
+    "m-companions": {
+     "at": [
+      73.752831,
+      32.908539
+     ],
+     "state": "engaged"
+    },
+    "m-coenus": {
+     "at": [
+      73.749415,
+      32.910759
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "p-elephants",
+     "type": "attack",
+     "path": [
+      [
+       73.759413,
+       32.903255
+      ],
+      [
+       73.761155,
+       32.904718
+      ]
+     ]
+    },
+    {
+     "unit": "m-light",
+     "type": "attack",
+     "path": [
+      [
+       73.7657,
+       32.908533
+      ],
+      [
+       73.761356,
+       32.904887
+      ]
+     ]
+    },
+    {
+     "unit": "m-phalanx",
+     "type": "advance",
+     "path": [
+      [
+       73.767594,
+       32.910123
+      ],
+      [
+       73.761595,
+       32.905087
+      ]
+     ]
+    },
+    {
+     "unit": "p-left-cav",
+     "type": "attack",
+     "path": [
+      [
+       73.754944,
+       32.904972
+      ],
+      [
+       73.752445,
+       32.908215
+      ]
+     ]
+    },
+    {
+     "unit": "m-companions",
+     "type": "attack",
+     "path": [
+      [
+       73.753267,
+       32.908905
+      ],
+      [
+       73.752831,
+       32.908539
+      ]
+     ]
+    },
+    {
+     "unit": "m-coenus",
+     "type": "march",
+     "path": [
+      [
+       73.750703,
+       32.906752
+      ],
+      [
+       73.749415,
+       32.910759
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "collapse",
+   "title": "Hammer and anvil",
+   "time": "Late in the battle",
+   "narrative": "The elephants are finally driven back. Many of their drivers have been struck down by Macedonian missiles before they could despatch their panicked mounts with poisoned rods, and the maddened animals trample many of Porus's own infantry and cavalry. The Macedonian infantry locks shields and advances on the confused mass, while their cavalry charge it from behind. The whole Indian army collapses. Craterus's force, which has by now crossed the river, arrives in time to pursue.",
+   "positions": {
+    "p-elephants": {
+     "at": [
+      73.758126,
+      32.902174
+     ],
+     "state": "wavering"
+    },
+    "p-infantry": {
+     "state": "wavering"
+    },
+    "m-phalanx": {
+     "at": [
+      73.759186,
+      32.903064
+     ]
+    },
+    "m-light": {
+     "at": [
+      73.758959,
+      32.902874
+     ]
+    },
+    "m-companions": {
+     "at": [
+      73.755702,
+      32.900139
+     ],
+     "facing": 45
+    },
+    "m-coenus": {
+     "at": [
+      73.759641,
+      32.898358
+     ],
+     "state": "engaged"
+    },
+    "p-left-cav": {
+     "state": "routed"
+    },
+    "m-main": {
+     "at": [
+      73.743737,
+      32.890091
+     ],
+     "facing": 45,
+     "label": "Craterus's force arrives",
+     "conjectural": true,
+     "frame": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "p-elephants",
+     "type": "retreat",
+     "path": [
+      [
+       73.761155,
+       32.904718
+      ],
+      [
+       73.758126,
+       32.902174
+      ]
+     ]
+    },
+    {
+     "unit": "m-phalanx",
+     "type": "advance",
+     "path": [
+      [
+       73.761595,
+       32.905087
+      ],
+      [
+       73.759186,
+       32.903064
+      ]
+     ]
+    },
+    {
+     "unit": "m-companions",
+     "type": "charge",
+     "path": [
+      [
+       73.752831,
+       32.908539
+      ],
+      [
+       73.749793,
+       32.910441
+      ],
+      [
+       73.755702,
+       32.900139
+      ]
+     ]
+    },
+    {
+     "unit": "m-coenus",
+     "type": "charge",
+     "path": [
+      [
+       73.749415,
+       32.910759
+      ],
+      [
+       73.746764,
+       32.906625
+      ],
+      [
+       73.759641,
+       32.898358
+      ]
+     ]
+    },
+    {
+     "unit": "m-main",
+     "type": "march",
+     "path": [
+      [
+       73.667064,
+       32.870245
+      ],
+      [
+       73.6767,
+       32.86395
+      ],
+      [
+       73.743737,
+       32.890091
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "surrender",
+   "title": "Porus yields",
+   "time": "After the rout",
+   "narrative": "As the Indian army is routed, Alexander, who is said to have watched Porus's courage with growing admiration, wants to save so able a king. He sends Taxiles to call on him to surrender. Porus hurls a spear at Taxiles, who flees on his horse. Others are sent in vain until Meroes, a friend of Porus, persuades him to listen to Alexander's message. Thirsty and exhausted, Porus dismounts, drinks, and is brought to Alexander, who rides out to meet him. Alexander kept him as ruler of his territory.",
+   "positions": {
+    "p-elephants": {
+     "state": "routed"
+    },
+    "p-infantry": {
+     "state": "routed"
+    },
+    "m-main": {
+     "at": [
+      73.752067,
+      32.897087
+     ],
+     "state": "engaged"
+    },
+    "p-porus": {
+     "at": [
+      73.757368,
+      32.901538
+     ],
+     "facing": 225
+    },
+    "a-alexander": {
+     "at": [
+      73.756611,
+      32.903446
+     ],
+     "facing": 135
+    }
+   },
+   "moves": [
+    {
+     "unit": "m-main",
+     "type": "pursuit",
+     "path": [
+      [
+       73.743737,
+       32.890091
+      ],
+      [
+       73.752067,
+       32.897087
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      73.756384,
+      32.900711
+     ],
+     "text": "Porus's surrender",
+     "kind": "event",
+     "conjectural": true
+    }
+   ]
+  }
+ ]
+}

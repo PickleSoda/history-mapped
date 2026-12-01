@@ -1,0 +1,1760 @@
+{
+ "schema": 3,
+ "slug": "battle-of-jenaauerstedt",
+ "kind": "battle",
+ "entity": {
+  "name": "Battle of Jena–Auerstedt",
+  "wikidata": "Q154426"
+ },
+ "title": "Battle of Jena–Auerstedt",
+ "date_label": "14 October 1806",
+ "year": 1806,
+ "intro": "On 14 October 1806 two battles were fought on the same day, at Jena and further north at Auerstedt. At Jena\n        Napoleon, with part of the Grande Armee, beat the army of Prince Hohenlohe. At Auerstedt the single corps of\n        Marshal Davout met the Prussian main army, led by the Duke of Brunswick and King Frederick William III, and\n        defeated it although the Prussians were far more numerous. Prussian doctrine had changed little for decades,\n        and the Prussian command was divided among several officers. Napoleon, by contrast, had a flexible corps\n        system and brought force to bear on the battlefield quickly. The steps follow Jena first, then Auerstedt.",
+ "outcome": "French victory: both Prussian armies were beaten and the Grande Armee occupied Prussia.",
+ "uncertainty": "Apart from the decisive advance at about 1 p.m., times at Jena are approximate; at Auerstedt\n        clock times are recorded. The positions of the corps at Jena and of the divisions at Auerstedt are\n        reconstructed from the order of events, not surveyed, and the course of the Lissbach stream is approximate.\n        Auerstedt strengths are given as 26,000 French against 64,000 Prussians, and also as Davout's 28,000 against\n        more than 63,000. Casualties are given as ranges: at Jena 5,000 to 6,000 French and 26,000 to 27,000\n        Prussians and Saxons, including 7,200 Saxons; at Auerstedt 7,052 to 7,100 French and 13,000 to 15,000\n        Prussians. Whether Napoleon meant Bernadotte to march with Davout is disputed: no such order was found among\n        the orders and dispatches of imperial headquarters, which do confirm Berthier's order sending him to\n        Dornburg, and Colonel Ernst Marsh Lloyd suggested that Napoleon was shifting the blame for Davout having to\n        fight alone. The defile at Dornburg and its narrow bridge over the Saale slowed I Corps so much that one of\n        its divisions was still crossing after nightfall, making it unlikely that Bernadotte could have intervened at\n        Auerstedt in any event.",
+ "sources": [
+  {
+   "title": "Battle of Jena–Auerstedt — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Jena%E2%80%93Auerstedt",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "fr",
+   "name": "French Empire",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "First French Empire",
+    "wikidata": "Q71084"
+   },
+   "commanders": [
+    {
+     "name": "Napoleon",
+     "wikidata": "Q517",
+     "role": "at Jena"
+    },
+    {
+     "name": "Louis-Nicolas Davout",
+     "wikidata": "Q158778",
+     "role": "at Auerstedt"
+    },
+    {
+     "name": "Michel Ney",
+     "wikidata": "Q40756",
+     "role": "VI Corps at Jena"
+    },
+    {
+     "name": "Jean Lannes",
+     "wikidata": "Q273032",
+     "role": "V Corps at Jena"
+    }
+   ],
+   "strength": "40,000 engaged at Jena (of 96,000 available); 26,000 at Auerstedt",
+   "losses": "12,600 killed, wounded, missing or captured in total"
+  },
+  {
+   "id": "pr",
+   "name": "Prussia and Saxony",
+   "color": "#374151",
+   "polity": {
+    "name": "Kingdom of Prussia",
+    "wikidata": "Q27306"
+   },
+   "commanders": [
+    {
+     "name": "Prince of Hohenlohe",
+     "wikidata": "Q696782",
+     "role": "at Jena"
+    },
+    {
+     "name": "Duke of Brunswick",
+     "wikidata": "Q58773",
+     "role": "at Auerstedt"
+    },
+    {
+     "name": "Frederick William III",
+     "wikidata": "Q37134",
+     "role": "King, at Auerstedt"
+    },
+    {
+     "name": "Gebhard von Blucher",
+     "wikidata": "Q153522",
+     "role": "cavalry at Auerstedt"
+    }
+   ],
+   "strength": "46,000 at Jena; 64,000 at Auerstedt",
+   "losses": "41,000 killed, wounded, missing or captured in total"
+  }
+ ],
+ "units": [
+  {
+   "id": "fr-napoleon",
+   "side": "fr",
+   "kind": "commander",
+   "label": "Napoleon"
+  },
+  {
+   "id": "fr-lannes",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "Lannes (V Corps)"
+  },
+  {
+   "id": "fr-soult",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "Soult (IV Corps)"
+  },
+  {
+   "id": "fr-augereau",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "Augereau (VII Corps)"
+  },
+  {
+   "id": "fr-ney",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "Ney (VI Corps)"
+  },
+  {
+   "id": "fr-guard",
+   "side": "fr",
+   "kind": "heavy_infantry",
+   "label": "Imperial Guard"
+  },
+  {
+   "id": "fr-murat",
+   "side": "fr",
+   "kind": "cavalry",
+   "label": "Murat's cavalry"
+  },
+  {
+   "id": "fr-gudin",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "Gudin's division"
+  },
+  {
+   "id": "fr-davout",
+   "side": "fr",
+   "kind": "commander",
+   "label": "Davout"
+  },
+  {
+   "id": "fr-friant",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "Friant's division"
+  },
+  {
+   "id": "fr-morand",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "Morand's division"
+  },
+  {
+   "id": "fr-cavalry",
+   "side": "fr",
+   "kind": "cavalry",
+   "label": "III Corps cavalry"
+  },
+  {
+   "id": "fr-bernadotte",
+   "side": "fr",
+   "kind": "infantry",
+   "label": "Bernadotte (I Corps)"
+  },
+  {
+   "id": "pr-tauentzien",
+   "side": "pr",
+   "kind": "infantry",
+   "label": "Tauentzien's vanguard"
+  },
+  {
+   "id": "pr-grawert",
+   "side": "pr",
+   "kind": "infantry",
+   "label": "Grawert's troops"
+  },
+  {
+   "id": "pr-ruchel",
+   "side": "pr",
+   "kind": "infantry",
+   "label": "Ruchel's corps"
+  },
+  {
+   "id": "pr-schmettau",
+   "side": "pr",
+   "kind": "infantry",
+   "label": "Schmettau's division"
+  },
+  {
+   "id": "pr-blucher",
+   "side": "pr",
+   "kind": "cavalry",
+   "label": "Blucher's cavalry"
+  },
+  {
+   "id": "pr-wartensleben",
+   "side": "pr",
+   "kind": "infantry",
+   "label": "Wartensleben's troops"
+  },
+  {
+   "id": "pr-reserve",
+   "side": "pr",
+   "kind": "infantry",
+   "label": "Oswald and Orange"
+  }
+ ],
+ "terrain": [
+  {
+   "id": "t-cospeda",
+   "kind": "village",
+   "label": "Cospeda",
+   "at": [
+    11.55811,
+    50.95055
+   ]
+  },
+  {
+   "id": "t-closewitz",
+   "kind": "village",
+   "label": "Closewitz",
+   "at": [
+    11.57261,
+    50.95995
+   ]
+  },
+  {
+   "id": "t-lutzeroda",
+   "kind": "village",
+   "label": "Lutzeroda",
+   "at": [
+    11.55384,
+    50.95935
+   ]
+  },
+  {
+   "id": "t-14h",
+   "kind": "village",
+   "label": "Vierzehnheiligen",
+   "at": [
+    11.53581,
+    50.97335
+   ]
+  },
+  {
+   "id": "t-isserstedt",
+   "kind": "village",
+   "label": "Isserstedt",
+   "at": [
+    11.52222,
+    50.95643
+   ]
+  },
+  {
+   "id": "t-plateau",
+   "kind": "hill",
+   "label": "High ground above Jena",
+   "conjectural": true,
+   "area": [
+    [
+     11.584845,
+     50.94
+    ],
+    [
+     11.584407,
+     50.941397
+    ],
+    [
+     11.583124,
+     50.942698
+    ],
+    [
+     11.581083,
+     50.943815
+    ],
+    [
+     11.578422,
+     50.944673
+    ],
+    [
+     11.575324,
+     50.945212
+    ],
+    [
+     11.572,
+     50.945396
+    ],
+    [
+     11.568676,
+     50.945212
+    ],
+    [
+     11.565578,
+     50.944673
+    ],
+    [
+     11.562917,
+     50.943815
+    ],
+    [
+     11.560876,
+     50.942698
+    ],
+    [
+     11.559593,
+     50.941397
+    ],
+    [
+     11.559155,
+     50.94
+    ],
+    [
+     11.559593,
+     50.938603
+    ],
+    [
+     11.560876,
+     50.937302
+    ],
+    [
+     11.562917,
+     50.936185
+    ],
+    [
+     11.565578,
+     50.935327
+    ],
+    [
+     11.568676,
+     50.934788
+    ],
+    [
+     11.572,
+     50.934604
+    ],
+    [
+     11.575324,
+     50.934788
+    ],
+    [
+     11.578422,
+     50.935327
+    ],
+    [
+     11.581083,
+     50.936185
+    ],
+    [
+     11.583124,
+     50.937302
+    ],
+    [
+     11.584407,
+     50.938603
+    ]
+   ]
+  },
+  {
+   "id": "t-hass",
+   "kind": "village",
+   "label": "Hassenhausen",
+   "at": [
+    11.65778,
+    51.12751
+   ]
+  },
+  {
+   "id": "t-poppel",
+   "kind": "village",
+   "label": "Poppel",
+   "at": [
+    11.62826,
+    51.12674
+   ]
+  },
+  {
+   "id": "t-gernstedt",
+   "kind": "village",
+   "label": "Gernstedt",
+   "at": [
+    11.61279,
+    51.11667
+   ]
+  },
+  {
+   "id": "t-lisbach",
+   "kind": "stream",
+   "label": "Lissbach",
+   "line": [
+    [
+     11.614791,
+     51.150892
+    ],
+    [
+     11.612641,
+     51.136503
+    ],
+    [
+     11.614074,
+     51.122114
+    ],
+    [
+     11.610492,
+     51.104128
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "t-road",
+   "kind": "road",
+   "label": "Kosen-Auerstedt road",
+   "line": [
+    [
+     11.72213,
+     51.13358
+    ],
+    [
+     11.693604,
+     51.130208
+    ],
+    [
+     11.664945,
+     51.12751
+    ],
+    [
+     11.636285,
+     51.126161
+    ],
+    [
+     11.62826,
+     51.12674
+    ],
+    [
+     11.61279,
+     51.11667
+    ]
+   ],
+   "conjectural": true
+  },
+  {
+   "id": "t-kosen",
+   "kind": "village",
+   "label": "Bad Kosen",
+   "at": [
+    11.72213,
+    51.13358
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "id": "jena-dispositions",
+   "title": "Napoleon and Hohenlohe face each other at Jena",
+   "time": "Morning, 14 October",
+   "narrative": "Napoleon had advanced north-east through the Franconian Forest and now stood with part of his Grande Armee on the hilly ground around Jena, taking the force in front of him for the main Prussian army. Prince Hohenlohe's corps stood to the north-west, toward Vierzehnheiligen, with Tauentzien leading its vanguard and Grawert commanding a division. Ruchel's 15,000 men were still at Weimar. The French entered the battle gradually from the march, and Napoleon made use of the fog and the rugged ground; the Prussian command, slow and divided, did not grasp how much was gathering against it.",
+   "positions": {
+    "fr-lannes": {
+     "at": [
+      11.560251,
+      50.951899
+     ],
+     "facing": 300,
+     "width": 700,
+     "depth": 40,
+     "conjectural": true
+    },
+    "fr-soult": {
+     "at": [
+      11.570958,
+      50.954597
+     ],
+     "facing": 330,
+     "width": 600,
+     "depth": 40,
+     "conjectural": true
+    },
+    "fr-augereau": {
+     "at": [
+      11.548117,
+      50.948302
+     ],
+     "facing": 300,
+     "width": 600,
+     "depth": 40,
+     "conjectural": true
+    },
+    "fr-guard": {
+     "at": [
+      11.565248,
+      50.945154
+     ],
+     "facing": 300,
+     "width": 300,
+     "depth": 40,
+     "conjectural": true
+    },
+    "fr-murat": {
+     "at": [
+      11.553827,
+      50.941557
+     ],
+     "facing": 300,
+     "width": 500,
+     "depth": 40,
+     "conjectural": true
+    },
+    "fr-napoleon": {
+     "with": "fr-guard"
+    },
+    "pr-tauentzien": {
+     "at": [
+      11.556682,
+      50.959543
+     ],
+     "facing": 120,
+     "width": 800,
+     "depth": 40,
+     "conjectural": true
+    },
+    "pr-grawert": {
+     "at": [
+      11.539552,
+      50.972134
+     ],
+     "facing": 120,
+     "width": 1200,
+     "depth": 40,
+     "conjectural": true
+    }
+   },
+   "date": {
+    "year": 1806,
+    "month": 10,
+    "day": 14
+   }
+  },
+  {
+   "id": "jena-flanks",
+   "title": "The French strike both ends of the Prussian line",
+   "time": "Morning",
+   "narrative": "The first French moves were attacks on either flank of the Prussian position, which bought time for the supporting corps to come up into the centre. These skirmishes were not decisive, but General Saint-Hilaire, whose division served in Soult's IV Corps, broke through and isolated the Prussian left flank.",
+   "positions": {
+    "fr-soult": {
+     "at": [
+      11.565961,
+      50.961342
+     ],
+     "state": "engaged"
+    },
+    "pr-tauentzien": {
+     "at": [
+      11.545262,
+      50.96404
+     ],
+     "width": 600,
+     "state": "wavering"
+    },
+    "fr-augereau": {
+     "at": [
+      11.545262,
+      50.954147
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-soult",
+     "type": "attack",
+     "path": [
+      [
+       11.570958,
+       50.954597
+      ],
+      [
+       11.565961,
+       50.961342
+      ]
+     ]
+    },
+    {
+     "unit": "pr-tauentzien",
+     "type": "retreat",
+     "path": [
+      [
+       11.556682,
+       50.959543
+      ],
+      [
+       11.545262,
+       50.96404
+      ]
+     ]
+    },
+    {
+     "unit": "fr-augereau",
+     "type": "advance",
+     "path": [
+      [
+       11.548117,
+       50.948302
+      ],
+      [
+       11.545262,
+       50.954147
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      11.565248,
+      50.96359
+     ],
+     "text": "Saint-Hilaire isolates the Prussian left",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1806,
+    "month": 10,
+    "day": 14
+   }
+  },
+  {
+   "id": "jena-ney",
+   "title": "Ney attacks without orders and is surrounded",
+   "time": "Late morning",
+   "narrative": "Marshal Ney had reached the position Napoleon assigned him, but attacked the Prussian line on his own initiative. His first assault went well; then he found himself over-extended and under heavy fire from the Prussian guns. The Prussian general saw the exposed salient, ordered a counter-attack and enveloped Ney's troops, who formed a square to cover every side. Napoleon saw the danger and ordered Lannes to move across from the centre to help.",
+   "positions": {
+    "fr-ney": {
+     "at": [
+      11.54669,
+      50.965389
+     ],
+     "facing": 300,
+     "width": 250,
+     "depth": 250,
+     "conjectural": true,
+     "shape": "square",
+     "state": "engaged"
+    },
+    "pr-grawert": {
+     "at": [
+      11.537411,
+      50.970785
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-ney",
+     "type": "advance",
+     "path": [
+      [
+       11.556682,
+       50.944255
+      ],
+      [
+       11.54669,
+       50.965389
+      ]
+     ]
+    },
+    {
+     "unit": "pr-grawert",
+     "type": "attack",
+     "path": [
+      [
+       11.539552,
+       50.972134
+      ],
+      [
+       11.537411,
+       50.970785
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      11.54669,
+      50.968087
+     ],
+     "text": "Ney in square, outflanked",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1806,
+    "month": 10,
+    "day": 14
+   }
+  },
+  {
+   "id": "jena-guard",
+   "title": "Lannes goes to Ney; the Guard holds the centre",
+   "time": "Around midday",
+   "narrative": "Lannes shifted from the centre toward Ney's embattled corps, and that left the French centre thin. Napoleon met the problem by committing the Imperial Guard, which he kept under his own hand, to hold the middle until Ney could be extricated. The rescue worked and Ney's units were able to withdraw. The Prussian commanders did not exploit the moment; their infantry stood inactive and so suffered under French artillery and light infantry fire.",
+   "positions": {
+    "fr-lannes": {
+     "at": [
+      11.553827,
+      50.961792
+     ],
+     "state": "engaged"
+    },
+    "fr-guard": {
+     "at": [
+      11.561679,
+      50.952349
+     ]
+    },
+    "fr-ney": {
+     "at": [
+      11.553827,
+      50.959543
+     ],
+     "width": 400,
+     "depth": 60,
+     "shape": "block",
+     "state": "wavering"
+    },
+    "pr-grawert": {
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-lannes",
+     "type": "advance",
+     "path": [
+      [
+       11.560251,
+       50.951899
+      ],
+      [
+       11.553827,
+       50.961792
+      ]
+     ]
+    },
+    {
+     "unit": "fr-guard",
+     "type": "advance",
+     "path": [
+      [
+       11.565248,
+       50.945154
+      ],
+      [
+       11.561679,
+       50.952349
+      ]
+     ]
+    },
+    {
+     "unit": "fr-ney",
+     "type": "retreat",
+     "path": [
+      [
+       11.54669,
+       50.965389
+      ],
+      [
+       11.553827,
+       50.959543
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      11.560251,
+      50.954597
+     ],
+     "text": "Guard fills the centre",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1806,
+    "month": 10,
+    "day": 14
+   }
+  },
+  {
+   "id": "jena-decisive",
+   "title": "The general advance",
+   "time": "Around 13:00",
+   "narrative": "At about one o'clock Napoleon made the decisive move. He ordered the flanks to press hard and break the Prussian flanks, so as to encircle the main body, while the centre attacked at the same time. The flank attacks succeeded. With both ends of the line broken, the Prussian army had to give way. Hohenlohe's force was beaten before Ruchel's 15,000 men from Weimar could arrive.",
+   "positions": {
+    "fr-soult": {
+     "at": [
+      11.553827,
+      50.971234
+     ],
+     "facing": 300
+    },
+    "fr-lannes": {
+     "at": [
+      11.545262,
+      50.968536
+     ]
+    },
+    "fr-augereau": {
+     "at": [
+      11.536697,
+      50.960443
+     ],
+     "state": "engaged"
+    },
+    "fr-ney": {
+     "state": "ready"
+    },
+    "pr-grawert": {
+     "at": [
+      11.525277,
+      50.980228
+     ],
+     "width": 1000,
+     "state": "wavering"
+    },
+    "pr-tauentzien": {
+     "at": [
+      11.530987,
+      50.971234
+     ],
+     "state": "routed"
+    },
+    "pr-ruchel": {
+     "at": [
+      11.46806,
+      50.975
+     ],
+     "facing": 110,
+     "width": 700,
+     "depth": 40,
+     "conjectural": true
+    },
+    "fr-murat": {
+     "at": [
+      11.54098,
+      50.955946
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-soult",
+     "type": "attack",
+     "path": [
+      [
+       11.565961,
+       50.961342
+      ],
+      [
+       11.553827,
+       50.971234
+      ]
+     ]
+    },
+    {
+     "unit": "fr-lannes",
+     "type": "attack",
+     "path": [
+      [
+       11.553827,
+       50.961792
+      ],
+      [
+       11.545262,
+       50.968536
+      ]
+     ]
+    },
+    {
+     "unit": "fr-augereau",
+     "type": "attack",
+     "path": [
+      [
+       11.545262,
+       50.954147
+      ],
+      [
+       11.536697,
+       50.960443
+      ]
+     ]
+    },
+    {
+     "unit": "pr-grawert",
+     "type": "retreat",
+     "path": [
+      [
+       11.537411,
+       50.970785
+      ],
+      [
+       11.525277,
+       50.980228
+      ]
+     ]
+    },
+    {
+     "unit": "pr-tauentzien",
+     "type": "rout",
+     "path": [
+      [
+       11.545262,
+       50.96404
+      ],
+      [
+       11.530987,
+       50.971234
+      ]
+     ]
+    },
+    {
+     "unit": "fr-murat",
+     "type": "advance",
+     "path": [
+      [
+       11.553827,
+       50.941557
+      ],
+      [
+       11.54098,
+       50.955946
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1806,
+    "month": 10,
+    "day": 14
+   }
+  },
+  {
+   "id": "jena-rout",
+   "title": "Ruchel is ridden over and the Prussians flee",
+   "time": "Afternoon",
+   "narrative": "Ruchel did bring his troops onto the field, but too late to change the result. Soon after they went into action, with Hohenlohe riding up to take personal command, Murat sent the French reserve cavalry against them, and they were ridden over and sent fleeing in irretrievable rout, Ruchel himself wounded. The Prussians lost about 10,000 killed or wounded, 15,000 prisoners and 150 guns at Jena. The French lost about 5,000 killed, wounded or captured, and Napoleon wrongly believed that he had faced the main Prussian army.",
+   "positions": {
+    "pr-ruchel": {
+     "at": [
+      11.453902,
+      50.982026
+     ],
+     "state": "hidden"
+    },
+    "fr-murat": {
+     "at": [
+      11.479597,
+      50.975731
+     ],
+     "state": "hidden"
+    },
+    "pr-grawert": {
+     "at": [
+      11.489589,
+      50.988321
+     ],
+     "state": "hidden"
+    },
+    "pr-tauentzien": {
+     "at": [
+      11.50672,
+      50.981127
+     ],
+     "state": "hidden"
+    },
+    "fr-soult": {
+     "at": [
+      11.532415,
+      50.975731
+     ],
+     "state": "hidden"
+    },
+    "fr-lannes": {
+     "at": [
+      11.53527,
+      50.972134
+     ],
+     "state": "hidden"
+    },
+    "fr-augereau": {
+     "at": [
+      11.530987,
+      50.96404
+     ],
+     "state": "hidden"
+    },
+    "fr-ney": {
+     "state": "hidden"
+    },
+    "fr-guard": {
+     "state": "hidden"
+    },
+    "fr-napoleon": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "pr-ruchel",
+     "type": "rout",
+     "path": [
+      [
+       11.46806,
+       50.975
+      ],
+      [
+       11.453902,
+       50.982026
+      ]
+     ]
+    },
+    {
+     "unit": "fr-murat",
+     "type": "charge",
+     "path": [
+      [
+       11.54098,
+       50.955946
+      ],
+      [
+       11.479597,
+       50.975731
+      ]
+     ]
+    },
+    {
+     "unit": "pr-grawert",
+     "type": "rout",
+     "path": [
+      [
+       11.525277,
+       50.980228
+      ],
+      [
+       11.489589,
+       50.988321
+      ]
+     ]
+    },
+    {
+     "unit": "pr-tauentzien",
+     "type": "rout",
+     "path": [
+      [
+       11.530987,
+       50.971234
+      ],
+      [
+       11.50672,
+       50.981127
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1806,
+    "month": 10,
+    "day": 14
+   }
+  },
+  {
+   "id": "aue-contact",
+   "title": "Gudin runs into the Prussian main army",
+   "time": "By 07:00",
+   "narrative": "Further north, Davout's III Corps had orders to come to Napoleon's aid and was moving from Naumburg by way of Eckartsberga. Gudin's division was on the move before 6:30, and by 7:00 the 1st Chasseurs were halted outside Poppel by Prussian cavalry and artillery; a heavy fog had lifted just as they approached the village. Once Davout became aware of the Prussian force, he ordered Gudin to deploy at Hassenhausen. Schmettau's Prussian division was under orders to march down this very road and block Davout's advance at the Kosen pass.",
+   "positions": {
+    "fr-gudin": {
+     "at": [
+      11.653481,
+      51.12751
+     ],
+     "facing": 280,
+     "width": 700,
+     "depth": 40,
+     "shape": "line",
+     "conjectural": true
+    },
+    "fr-davout": {
+     "with": "fr-gudin"
+    },
+    "pr-schmettau": {
+     "at": [
+      11.62826,
+      51.12674
+     ],
+     "facing": 90,
+     "width": 700,
+     "depth": 40,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-gudin",
+     "type": "advance",
+     "path": [
+      [
+       11.683574,
+       51.124812
+      ],
+      [
+       11.653481,
+       51.12751
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1806,
+    "month": 10,
+    "day": 14
+   }
+  },
+  {
+   "id": "aue-hassenhausen",
+   "title": "Gudin holds Hassenhausen against Schmettau and Blucher",
+   "time": "After 07:00, to 08:30",
+   "narrative": "Schmettau's troops deployed to attack Hassenhausen, and Blucher arrived with his cavalry and formed on Schmettau's left. Together they drove Gudin's men back into the village. Wartensleben came up at 8:30 with the Duke of Brunswick, who sent his infantry to the left flank and his cavalry to the right.",
+   "positions": {
+    "fr-gudin": {
+     "at": [
+      11.655631,
+      51.12751
+     ],
+     "state": "engaged"
+    },
+    "pr-schmettau": {
+     "at": [
+      11.640584,
+      51.128859
+     ],
+     "width": 800,
+     "state": "engaged"
+    },
+    "pr-blucher": {
+     "at": [
+      11.642017,
+      51.136503
+     ],
+     "facing": 90,
+     "width": 600,
+     "depth": 60,
+     "conjectural": true,
+     "state": "engaged"
+    },
+    "pr-wartensleben": {
+     "at": [
+      11.634852,
+      51.121215
+     ],
+     "facing": 90,
+     "width": 600,
+     "depth": 40,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-gudin",
+     "type": "retreat",
+     "path": [
+      [
+       11.653481,
+       51.12751
+      ],
+      [
+       11.655631,
+       51.12751
+      ]
+     ]
+    },
+    {
+     "unit": "pr-schmettau",
+     "type": "attack",
+     "path": [
+      [
+       11.62826,
+       51.12674
+      ],
+      [
+       11.640584,
+       51.128859
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      11.655631,
+      51.130658
+     ],
+     "text": "Hassenhausen",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1806,
+    "month": 10,
+    "day": 14
+   }
+  },
+  {
+   "id": "aue-reinforce",
+   "title": "Davout's cavalry and Friant arrive",
+   "time": "09:00-09:30",
+   "narrative": "The rest of the French cavalry reached the field at 9:00 and took post on Gudin's left. At 9:30 Friant's division and the 12-pound artillery arrived and moved up in squares on Gudin's right. The advancing squares forced Blucher's cavalry back, and Blucher, seeing no other option, ordered his cavalry to attack; at that very moment two of Wartensleben's regiments attacked Hassenhausen. The French squares were raked with grapeshot, and when Davout and Gudin encouraged the battalions, the only words heard among the soldiers were 'serrez vos rangs', 'close ranks'. Davout hid his chasseurs a cheval behind a hill and unleashed them at the critical moment, putting to flight Blucher's cavalry, already battered by infantry and artillery.",
+   "positions": {
+    "fr-cavalry": {
+     "at": [
+      11.656347,
+      51.120765
+     ],
+     "facing": 270,
+     "width": 500,
+     "depth": 40,
+     "conjectural": true
+    },
+    "fr-friant": {
+     "at": [
+      11.654198,
+      51.134255
+     ],
+     "facing": 280,
+     "width": 500,
+     "depth": 60,
+     "state": "engaged",
+     "conjectural": true
+    },
+    "pr-blucher": {
+     "at": [
+      11.64345,
+      51.136953
+     ],
+     "state": "wavering"
+    },
+    "pr-wartensleben": {
+     "at": [
+      11.64345,
+      51.122114
+     ],
+     "state": "engaged"
+    }
+   },
+   "moves": [
+    {
+     "unit": "pr-blucher",
+     "type": "charge",
+     "path": [
+      [
+       11.642017,
+       51.136503
+      ],
+      [
+       11.64345,
+       51.136953
+      ]
+     ]
+    },
+    {
+     "unit": "pr-wartensleben",
+     "type": "attack",
+     "path": [
+      [
+       11.634852,
+       51.121215
+      ],
+      [
+       11.64345,
+       51.122114
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      11.650615,
+      51.136953
+     ],
+     "text": "Squares repel Blucher's horse",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1806,
+    "month": 10,
+    "day": 14
+   }
+  },
+  {
+   "id": "aue-assault",
+   "title": "Brunswick's full assault; both commanders fall",
+   "time": "Shortly before 10:00",
+   "narrative": "Three Prussian cavalry regiments were routed and the infantry fell back. At this critical point the Duke of Brunswick took drastic action, and shortly before ten ordered a full assault on Hassenhausen. By ten o'clock Brunswick had been carried off the field mortally wounded, and Schmettau too was badly wounded; he died at Weimar shortly afterwards. With both commanders gone the Prussian command broke down, and the army was in danger of collapse.",
+   "positions": {
+    "pr-schmettau": {
+     "at": [
+      11.647749,
+      51.128859
+     ]
+    },
+    "pr-wartensleben": {
+     "at": [
+      11.646316,
+      51.121215
+     ]
+    },
+    "pr-blucher": {
+     "at": [
+      11.634852,
+      51.137403
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "pr-schmettau",
+     "type": "attack",
+     "path": [
+      [
+       11.640584,
+       51.128859
+      ],
+      [
+       11.647749,
+       51.128859
+      ]
+     ]
+    },
+    {
+     "unit": "pr-wartensleben",
+     "type": "attack",
+     "path": [
+      [
+       11.64345,
+       51.122114
+      ],
+      [
+       11.646316,
+       51.121215
+      ]
+     ]
+    },
+    {
+     "unit": "pr-blucher",
+     "type": "rout",
+     "path": [
+      [
+       11.64345,
+       51.136953
+      ],
+      [
+       11.634852,
+       51.137403
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      11.64345,
+      51.130658
+     ],
+     "text": "Brunswick and Schmettau wounded",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1806,
+    "month": 10,
+    "day": 14
+   }
+  },
+  {
+   "id": "aue-reserves",
+   "title": "Prussian reserves arrive; Morand supports Gudin",
+   "time": "c. 10:30",
+   "narrative": "About 10:30 Oswald's infantry and the Prince of Orange arrived, and the King made his only decision of the day: he split Orange's command in two, half to each flank. On the French side, Morand's division came up and was sent to secure Gudin's left. Davout could see by now that the Prussians were wavering.",
+   "positions": {
+    "pr-reserve": {
+     "at": [
+      11.624822,
+      51.128859
+     ],
+     "facing": 90,
+     "width": 900,
+     "depth": 40,
+     "conjectural": true
+    },
+    "fr-morand": {
+     "at": [
+      11.654914,
+      51.115819
+     ],
+     "facing": 280,
+     "width": 500,
+     "depth": 40,
+     "conjectural": true
+    }
+   },
+   "moves": [
+    {
+     "unit": "pr-reserve",
+     "type": "advance",
+     "path": [
+      [
+       11.611925,
+       51.128859
+      ],
+      [
+       11.624822,
+       51.128859
+      ]
+     ]
+    },
+    {
+     "unit": "fr-morand",
+     "type": "advance",
+     "path": [
+      [
+       11.68644,
+       51.11492
+      ],
+      [
+       11.654914,
+       51.115819
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1806,
+    "month": 10,
+    "day": 14
+   }
+  },
+  {
+   "id": "aue-counter",
+   "title": "Davout counter-attacks; the Prussians withdraw",
+   "time": "11:00 to noon",
+   "narrative": "At 11:00 Davout ordered his infantry to counter-attack. By noon Schmettau's centre had been broken and forced back over the Lissbach stream, Blucher's cavalry was spent, and Wartensleben was struggling to re-form his troops. The Prussians realised that all was lost and the King ordered a withdrawal. Davout's corps had lost 7,052 killed or wounded; Prussian casualties at Auerstedt were 13,000.",
+   "positions": {
+    "fr-gudin": {
+     "at": [
+      11.637718,
+      51.12751
+     ]
+    },
+    "fr-friant": {
+     "at": [
+      11.636285,
+      51.134705
+     ]
+    },
+    "fr-morand": {
+     "at": [
+      11.639151,
+      51.118517
+     ],
+     "state": "engaged"
+    },
+    "fr-cavalry": {
+     "at": [
+      11.639151,
+      51.123463
+     ]
+    },
+    "pr-schmettau": {
+     "at": [
+      11.603327,
+      51.132007
+     ],
+     "state": "routed"
+    },
+    "pr-wartensleben": {
+     "at": [
+      11.60476,
+      51.121215
+     ],
+     "state": "wavering"
+    },
+    "pr-blucher": {
+     "at": [
+      11.603327,
+      51.139201
+     ]
+    },
+    "pr-reserve": {
+     "at": [
+      11.609059,
+      51.126161
+     ],
+     "state": "wavering"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-gudin",
+     "type": "attack",
+     "path": [
+      [
+       11.655631,
+       51.12751
+      ],
+      [
+       11.637718,
+       51.12751
+      ]
+     ]
+    },
+    {
+     "unit": "fr-friant",
+     "type": "attack",
+     "path": [
+      [
+       11.654198,
+       51.134255
+      ],
+      [
+       11.636285,
+       51.134705
+      ]
+     ]
+    },
+    {
+     "unit": "fr-morand",
+     "type": "attack",
+     "path": [
+      [
+       11.654914,
+       51.115819
+      ],
+      [
+       11.639151,
+       51.118517
+      ]
+     ]
+    },
+    {
+     "unit": "fr-cavalry",
+     "type": "attack",
+     "path": [
+      [
+       11.656347,
+       51.120765
+      ],
+      [
+       11.639151,
+       51.123463
+      ]
+     ]
+    },
+    {
+     "unit": "pr-schmettau",
+     "type": "retreat",
+     "path": [
+      [
+       11.647749,
+       51.128859
+      ],
+      [
+       11.603327,
+       51.132007
+      ]
+     ]
+    },
+    {
+     "unit": "pr-wartensleben",
+     "type": "retreat",
+     "path": [
+      [
+       11.646316,
+       51.121215
+      ],
+      [
+       11.60476,
+       51.121215
+      ]
+     ]
+    },
+    {
+     "unit": "pr-blucher",
+     "type": "retreat",
+     "path": [
+      [
+       11.634852,
+       51.137403
+      ],
+      [
+       11.603327,
+       51.139201
+      ]
+     ]
+    },
+    {
+     "unit": "pr-reserve",
+     "type": "retreat",
+     "path": [
+      [
+       11.624822,
+       51.128859
+      ],
+      [
+       11.609059,
+       51.126161
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1806,
+    "month": 10,
+    "day": 14
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "Bernadotte goes to Apolda; the campaign opens to Berlin",
+   "time": "Evening and after",
+   "narrative": "Bernadotte's I Corps, which had been ordered to Dornburg, took no part in the fight at Auerstedt, although within earshot of it. He kept to the last orders he had received and, doubting that the Prussian main force faced Davout, marched by way of Dornburg to the heights of Apolda in the Prussian rear instead of going to his aid; the Prussians at Jena withdrew once they saw French troops on their line of retreat. Davout and Bernadotte later became bitter enemies. Napoleon did not at first believe that Davout's single corps had beaten the Prussian main body; Davout was given the honour of entering Berlin first, on 25 October, and was later made Duke of Auerstedt. The French lost about 12,600 in the two battles, the Prussians and Saxons about 41,000, and the Grande Armee occupied Prussia.",
+   "positions": {
+    "fr-bernadotte": {
+     "at": [
+      11.51389,
+      51.02472
+     ],
+     "facing": 270,
+     "width": 500,
+     "depth": 40,
+     "frame": false,
+     "conjectural": true
+    },
+    "fr-gudin": {
+     "at": [
+      11.623389,
+      51.12751
+     ],
+     "state": "ready"
+    },
+    "fr-friant": {
+     "at": [
+      11.621956,
+      51.134705
+     ],
+     "state": "ready"
+    },
+    "fr-morand": {
+     "at": [
+      11.624822,
+      51.118517
+     ],
+     "state": "ready"
+    },
+    "fr-cavalry": {
+     "at": [
+      11.623389,
+      51.123463
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-bernadotte",
+     "type": "advance",
+     "path": [
+      [
+       11.66477,
+       51.00647
+      ],
+      [
+       11.51389,
+       51.02472
+      ]
+     ]
+    },
+    {
+     "unit": "fr-gudin",
+     "type": "advance",
+     "path": [
+      [
+       11.637718,
+       51.12751
+      ],
+      [
+       11.623389,
+       51.12751
+      ]
+     ]
+    },
+    {
+     "unit": "fr-friant",
+     "type": "advance",
+     "path": [
+      [
+       11.636285,
+       51.134705
+      ],
+      [
+       11.621956,
+       51.134705
+      ]
+     ]
+    },
+    {
+     "unit": "fr-morand",
+     "type": "advance",
+     "path": [
+      [
+       11.639151,
+       51.118517
+      ],
+      [
+       11.624822,
+       51.118517
+      ]
+     ]
+    },
+    {
+     "unit": "fr-cavalry",
+     "type": "advance",
+     "path": [
+      [
+       11.639151,
+       51.123463
+      ],
+      [
+       11.623389,
+       51.123463
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1806,
+    "month": 10,
+    "day": 14
+   }
+  }
+ ]
+}

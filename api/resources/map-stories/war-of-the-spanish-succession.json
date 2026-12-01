@@ -1,0 +1,3263 @@
+{
+ "schema": 3,
+ "slug": "war-of-the-spanish-succession",
+ "kind": "war",
+ "entity": {
+  "name": "War of the Spanish Succession",
+  "wikidata": "Q150701"
+ },
+ "title": "War of the Spanish Succession, 1701–1714",
+ "date_label": "1701–1714",
+ "year": 1701,
+ "period": {
+  "start": {
+   "year": 1701,
+   "month": 2
+  },
+  "end": {
+   "year": 1714,
+   "month": 9
+  }
+ },
+ "camera": {
+  "center": [
+   4.0,
+   45.5
+  ],
+  "zoom": 3.8
+ },
+ "intro": "When Charles II of Spain died childless in November 1700, he left his empire to Philip of Anjou, grandson of Louis XIV. The Emperor, the Dutch Republic and England feared that France and Spain would become one power, and backed Archduke Charles of Austria. The war that followed ran from Flanders to the Danube, northern Italy and the Spanish peninsula, and was linked to other conflicts, among them the Great Northern War and Queen Anne's War in North America. The Allies won at Blenheim, Ramillies, Oudenaarde and Malplaquet, but could not hold Spain. A change of government in Britain, and the accession of Charles as emperor, led to separate peace talks and the settlements of 1713 and 1714.",
+ "outcome": "Philip V kept Spain but renounced his place in the French succession; Austria gained the Spanish Netherlands, Milan, Naples and Sardinia, Savoy gained Sicily, and Britain Gibraltar and Menorca.",
+ "uncertainty": "Every army and fleet position away from a named battlefield is reconstructed, as are the routes (Marlborough's march up the Rhine to the Danube, the fleet's course, the Allied advances in Spain in 1706 and 1710) and the regions: Milan and Mantua, the Upper Rhine fortresses, the east of Spain loyal to Charles, and the lands ceded to Austria. The siege of Turin is placed at the city itself. One account puts the relieving attack of 7 September south of the city; another records that on 5 September the relieving army concentrated at Collegno, between the Dora Riparia and the Stura di Lanzo, near a weak spot in the French lines. The Allied attack on Toulon is dated to August 1707 in one account and to July in another. Brihuega and Villaviciosa are dated 8 and 10 December 1710 in one account; another dates Villaviciosa to 11 December, one day after Brihuega. At Malplaquet the armies are given as around 75,000 French and 86,000 Allied troops, or as ranges of 75,000 to 90,000 and 86,000 to 110,000. Historians give different losses for Almansa: Joaquim Albareda puts total Allied losses at around 7,000, Gaston Bodart at 12,000 (5,000 killed or wounded and 7,000 captured).",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Bourbon side (France, Spain, Bavaria)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Allied side (Britain, Dutch, Austria, Savoy)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#444444",
+   "label": "Route (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "War of the Spanish Succession — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/War_of_the_Spanish_Succession",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Blenheim — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Blenheim",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Malplaquet — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Malplaquet",
+   "kind": "web"
+  },
+  {
+   "title": "Siege of Turin — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Siege_of_Turin",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Vigo Bay — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Vigo_Bay",
+   "kind": "web"
+  },
+  {
+   "title": "Capture of Gibraltar — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Capture_of_Gibraltar",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Ramillies — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Ramillies",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Almansa — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Almansa",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Oudenarde — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Oudenarde",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Villaviciosa — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Villaviciosa",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Denain — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Denain",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "bourbon",
+   "name": "Bourbon side",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Kingdom of France",
+    "wikidata": "Q70972"
+   }
+  },
+  {
+   "id": "alliance",
+   "name": "Grand Alliance",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Holy Roman Empire",
+    "wikidata": "Q12548"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "eug",
+   "side": "alliance",
+   "kind": "army",
+   "label": "Imperial army in Italy"
+  },
+  {
+   "id": "fr-it",
+   "side": "bourbon",
+   "kind": "army",
+   "label": "French army in Italy"
+  },
+  {
+   "id": "ally-n",
+   "side": "alliance",
+   "kind": "army",
+   "label": "Allied army in the Low Countries"
+  },
+  {
+   "id": "fr-n",
+   "side": "bourbon",
+   "kind": "army",
+   "label": "French army in Flanders"
+  },
+  {
+   "id": "bav",
+   "side": "bourbon",
+   "kind": "army",
+   "label": "Franco-Bavarian army"
+  },
+  {
+   "id": "fleet",
+   "side": "alliance",
+   "kind": "fleet",
+   "label": "Anglo-Dutch fleet"
+  },
+  {
+   "id": "iberia",
+   "side": "alliance",
+   "kind": "army",
+   "label": "Allied army in Iberia"
+  },
+  {
+   "id": "phil",
+   "side": "bourbon",
+   "kind": "army",
+   "label": "Bourbon army in Spain"
+  }
+ ],
+ "features": [
+  {
+   "id": "madrid",
+   "kind": "city",
+   "label": "Madrid",
+   "at": [
+    -3.7035,
+    40.4168
+   ],
+   "active": false,
+   "entity": {
+    "name": "Madrid",
+    "wikidata": "Q2807"
+   }
+  },
+  {
+   "id": "lisbon",
+   "kind": "port",
+   "label": "Lisbon",
+   "at": [
+    -9.1366,
+    38.7078
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lisbon",
+    "wikidata": "Q597"
+   }
+  },
+  {
+   "id": "barcelona",
+   "kind": "city",
+   "label": "Barcelona",
+   "at": [
+    2.1771,
+    41.3826
+   ],
+   "active": false,
+   "entity": {
+    "name": "Barcelona",
+    "wikidata": "Q1492"
+   }
+  },
+  {
+   "id": "vienna",
+   "kind": "city",
+   "label": "Vienna",
+   "at": [
+    16.3725,
+    48.2083
+   ],
+   "active": false,
+   "entity": {
+    "name": "Vienna",
+    "wikidata": "Q1741"
+   }
+  },
+  {
+   "id": "milan",
+   "kind": "city",
+   "label": "Milan",
+   "at": [
+    9.1896,
+    45.4642
+   ],
+   "active": false,
+   "entity": {
+    "name": "Milan"
+   }
+  },
+  {
+   "id": "mantua",
+   "kind": "city",
+   "label": "Mantua",
+   "at": [
+    10.7917,
+    45.1567
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mantua"
+   }
+  },
+  {
+   "id": "lille",
+   "kind": "city",
+   "label": "Lille",
+   "at": [
+    3.0635,
+    50.6366
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lille"
+   }
+  },
+  {
+   "id": "ghent",
+   "kind": "city",
+   "label": "Ghent",
+   "at": [
+    3.725,
+    51.0538
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ghent"
+   }
+  },
+  {
+   "id": "brussels",
+   "kind": "city",
+   "label": "Brussels",
+   "at": [
+    4.3525,
+    50.8467
+   ],
+   "active": false,
+   "entity": {
+    "name": "Brussels"
+   }
+  },
+  {
+   "id": "tournai",
+   "kind": "city",
+   "label": "Tournai",
+   "at": [
+    3.3878,
+    50.6057
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tournai"
+   }
+  },
+  {
+   "id": "toulon",
+   "kind": "port",
+   "label": "Toulon",
+   "at": [
+    5.9305,
+    43.1257
+   ],
+   "active": false,
+   "entity": {
+    "name": "Toulon"
+   }
+  },
+  {
+   "id": "zaragoza",
+   "kind": "city",
+   "label": "Zaragoza",
+   "at": [
+    -0.8809,
+    41.6521
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zaragoza"
+   }
+  },
+  {
+   "id": "landau",
+   "kind": "city",
+   "label": "Landau",
+   "at": [
+    8.1123,
+    49.1983
+   ],
+   "active": false,
+   "entity": {
+    "name": "Landau"
+   }
+  },
+  {
+   "id": "vigo",
+   "kind": "site",
+   "label": "Battle of Vigo Bay, 1702",
+   "at": [
+    -8.675,
+    42.275
+   ],
+   "entity": {
+    "name": "Battle of Vigo Bay",
+    "wikidata": "Q311759"
+   },
+   "active": false
+  },
+  {
+   "id": "gibraltar",
+   "kind": "site",
+   "label": "Gibraltar, 1704",
+   "at": [
+    -5.35387,
+    36.13971
+   ],
+   "entity": {
+    "name": "Capture of Gibraltar",
+    "wikidata": "Q694073"
+   },
+   "active": false
+  },
+  {
+   "id": "blenheim",
+   "kind": "site",
+   "label": "Blenheim, 1704",
+   "at": [
+    10.6,
+    48.645
+   ],
+   "entity": {
+    "name": "Battle of Blenheim",
+    "wikidata": "Q154635"
+   },
+   "active": false
+  },
+  {
+   "id": "ramillies",
+   "kind": "site",
+   "label": "Ramillies, 1706",
+   "at": [
+    4.91528,
+    50.63639
+   ],
+   "entity": {
+    "name": "Battle of Ramillies",
+    "wikidata": "Q161325"
+   },
+   "active": false
+  },
+  {
+   "id": "turin-siege",
+   "kind": "site",
+   "label": "Siege of Turin, 1706",
+   "at": [
+    7.67417,
+    45.07111
+   ],
+   "entity": {
+    "name": "Siege of Turin",
+    "wikidata": "Q693282"
+   },
+   "active": false
+  },
+  {
+   "id": "almansa",
+   "kind": "site",
+   "label": "Almansa, 1707",
+   "at": [
+    -1.09369,
+    38.87444
+   ],
+   "entity": {
+    "name": "Battle of Almansa",
+    "wikidata": "Q320394"
+   },
+   "active": false
+  },
+  {
+   "id": "oudenaarde",
+   "kind": "site",
+   "label": "Oudenaarde, 1708",
+   "at": [
+    3.6,
+    50.83
+   ],
+   "entity": {
+    "name": "Battle of Oudenarde",
+    "wikidata": "Q316139"
+   },
+   "active": false
+  },
+  {
+   "id": "malplaquet",
+   "kind": "site",
+   "label": "Malplaquet, 1709",
+   "at": [
+    3.87639,
+    50.33611
+   ],
+   "entity": {
+    "name": "Battle of Malplaquet",
+    "wikidata": "Q316897"
+   },
+   "active": false
+  },
+  {
+   "id": "villaviciosa",
+   "kind": "site",
+   "label": "Villaviciosa, 1710",
+   "at": [
+    -2.83639,
+    40.78639
+   ],
+   "entity": {
+    "name": "Battle of Villaviciosa",
+    "wikidata": "Q390286"
+   },
+   "active": false
+  },
+  {
+   "id": "denain",
+   "kind": "site",
+   "label": "Denain, 1712",
+   "at": [
+    3.39583,
+    50.32944
+   ],
+   "entity": {
+    "name": "Battle of Denain",
+    "wikidata": "Q41320"
+   },
+   "active": false
+  },
+  {
+   "id": "marl-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Marlborough's march to the Danube, 1704",
+   "line": [
+    [
+     6.5768,
+     50.9972
+    ],
+    [
+     6.8537,
+     50.7821
+    ],
+    [
+     7.1281,
+     50.5664
+    ],
+    [
+     7.4,
+     50.35
+    ],
+    [
+     7.7299,
+     50.0874
+    ],
+    [
+     8.0563,
+     49.8239
+    ],
+    [
+     8.3791,
+     49.5594
+    ],
+    [
+     8.6984,
+     49.2941
+    ],
+    [
+     8.9502,
+     49.0973
+    ],
+    [
+     9.2,
+     48.9
+    ],
+    [
+     9.6502,
+     48.8759
+    ],
+    [
+     10.1,
+     48.85
+    ],
+    [
+     10.4408,
+     48.7845
+    ],
+    [
+     10.7807,
+     48.718
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "fleet-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Allied fleet to Vigo Bay and Gibraltar, 1702–04",
+   "line": [
+    [
+     -6.6,
+     36.45
+    ],
+    [
+     -7.4961,
+     36.6234
+    ],
+    [
+     -8.3961,
+     36.7901
+    ],
+    [
+     -9.3,
+     36.95
+    ],
+    [
+     -9.5225,
+     37.7752
+    ],
+    [
+     -9.75,
+     38.6
+    ],
+    [
+     -9.8242,
+     39.3
+    ],
+    [
+     -9.9,
+     40.0
+    ],
+    [
+     -9.8278,
+     40.8251
+    ],
+    [
+     -9.7538,
+     41.6501
+    ],
+    [
+     -9.6779,
+     42.4751
+    ],
+    [
+     -9.6,
+     43.3
+    ],
+    [
+     -9.4487,
+     42.7501
+    ],
+    [
+     -9.3,
+     42.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "ib1706-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Allied advance from Portugal, 1706",
+   "line": [
+    [
+     -9.1366,
+     38.7078
+    ],
+    [
+     -8.7501,
+     38.7488
+    ],
+    [
+     -8.3632,
+     38.7885
+    ],
+    [
+     -7.9759,
+     38.827
+    ],
+    [
+     -7.5881,
+     38.8641
+    ],
+    [
+     -7.2,
+     38.9
+    ],
+    [
+     -6.8623,
+     39.022
+    ],
+    [
+     -6.5235,
+     39.143
+    ],
+    [
+     -6.1835,
+     39.263
+    ],
+    [
+     -5.8423,
+     39.382
+    ],
+    [
+     -5.5,
+     39.5
+    ],
+    [
+     -5.1445,
+     39.6856
+    ],
+    [
+     -4.7872,
+     39.87
+    ],
+    [
+     -4.4279,
+     40.0534
+    ],
+    [
+     -4.0667,
+     40.2357
+    ],
+    [
+     -3.7035,
+     40.4168
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "ib1710-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Allied advance and retreat, 1710",
+   "line": [
+    [
+     2.0,
+     41.5
+    ],
+    [
+     1.5343,
+     41.5686
+    ],
+    [
+     1.0676,
+     41.6352
+    ],
+    [
+     0.6,
+     41.7
+    ],
+    [
+     0.2296,
+     41.6898
+    ],
+    [
+     -0.1407,
+     41.6784
+    ],
+    [
+     -0.5109,
+     41.6659
+    ],
+    [
+     -0.8809,
+     41.6521
+    ],
+    [
+     -1.2225,
+     41.4691
+    ],
+    [
+     -1.5622,
+     41.285
+    ],
+    [
+     -1.9,
+     41.1
+    ],
+    [
+     -2.2637,
+     40.9656
+    ],
+    [
+     -2.6258,
+     40.8301
+    ],
+    [
+     -2.9865,
+     40.6934
+    ],
+    [
+     -3.3458,
+     40.5557
+    ],
+    [
+     -3.7035,
+     40.4168
+    ],
+    [
+     -3.288,
+     40.5888
+    ],
+    [
+     -2.8704,
+     40.7593
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "lombardy",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Milan and Mantua, French-held from 1701",
+   "area": [
+    [
+     10.8966,
+     45.4162
+    ],
+    [
+     11.1266,
+     45.2877
+    ],
+    [
+     11.1593,
+     45.0825
+    ],
+    [
+     11.0389,
+     44.951
+    ],
+    [
+     10.7613,
+     44.8878
+    ],
+    [
+     9.022,
+     45.2215
+    ],
+    [
+     8.8583,
+     45.3276
+    ],
+    [
+     8.8055,
+     45.4798
+    ],
+    [
+     8.9335,
+     45.6658
+    ],
+    [
+     9.2128,
+     45.7335
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "bourbon"
+  },
+  {
+   "id": "rhine-front",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Upper Rhine fortresses held by France, 1703",
+   "area": [
+    [
+     7.8732,
+     47.9712
+    ],
+    [
+     7.7327,
+     47.8539
+    ],
+    [
+     7.5666,
+     47.8296
+    ],
+    [
+     7.3662,
+     47.8973
+    ],
+    [
+     7.2943,
+     48.0398
+    ],
+    [
+     7.8235,
+     49.258
+    ],
+    [
+     7.9221,
+     49.3524
+    ],
+    [
+     8.1439,
+     49.3951
+    ],
+    [
+     8.3472,
+     49.3233
+    ],
+    [
+     8.4136,
+     49.1791
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "bourbon"
+  },
+  {
+   "id": "allied-east",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Territory loyal to Charles in the east, 1706",
+   "area": [
+    [
+     -0.0871,
+     39.2482
+    ],
+    [
+     -0.298,
+     39.1608
+    ],
+    [
+     -0.4587,
+     39.1615
+    ],
+    [
+     -0.6066,
+     39.2102
+    ],
+    [
+     -0.7558,
+     39.3552
+    ],
+    [
+     -1.2952,
+     41.596
+    ],
+    [
+     -1.2187,
+     41.8406
+    ],
+    [
+     -1.0897,
+     41.9257
+    ],
+    [
+     -0.8388,
+     41.9653
+    ],
+    [
+     2.2337,
+     41.6945
+    ],
+    [
+     2.4631,
+     41.6132
+    ],
+    [
+     2.5876,
+     41.4481
+    ],
+    [
+     2.5214,
+     41.2033
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "alliance"
+  },
+  {
+   "id": "snl-austria",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Spanish Netherlands, passed to Austria",
+   "area": [
+    [
+     5.1301,
+     50.5311
+    ],
+    [
+     5.1406,
+     50.4238
+    ],
+    [
+     5.0532,
+     50.3318
+    ],
+    [
+     4.8995,
+     50.2879
+    ],
+    [
+     4.7341,
+     50.3076
+    ],
+    [
+     3.5078,
+     50.9369
+    ],
+    [
+     3.4417,
+     51.0289
+    ],
+    [
+     3.4647,
+     51.1287
+    ],
+    [
+     3.6182,
+     51.2207
+    ],
+    [
+     4.295,
+     51.3886
+    ],
+    [
+     4.4055,
+     51.4009
+    ],
+    [
+     4.5642,
+     51.3686
+    ],
+    [
+     4.6673,
+     51.2867
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "alliance"
+  },
+  {
+   "id": "milan-austria",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Milan and Mantua, passed to Austria",
+   "area": [
+    [
+     10.9141,
+     45.4594
+    ],
+    [
+     11.1825,
+     45.3094
+    ],
+    [
+     11.2364,
+     45.1307
+    ],
+    [
+     11.0799,
+     44.9167
+    ],
+    [
+     10.7562,
+     44.8429
+    ],
+    [
+     8.9942,
+     45.181
+    ],
+    [
+     8.8032,
+     45.3047
+    ],
+    [
+     8.7415,
+     45.4822
+    ],
+    [
+     8.8906,
+     45.6993
+    ],
+    [
+     9.2167,
+     45.7784
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "alliance"
+  }
+ ],
+ "steps": [
+  {
+   "id": "succession",
+   "title": "A will, and a crisis",
+   "time": "1700–1701",
+   "narrative": "Charles II of Spain died childless in November 1700, leaving his realm to Philip of Anjou, grandson of Louis XIV. Philip was proclaimed king on 16 November. Louis then registered Philip's place in the French succession in early 1701, and in February the Duchy of Milan and the Duchy of Mantua declared for Philip and took in French troops. Through 1701 the pro-French governor of the Spanish Netherlands let French troops replace Dutch garrisons in the Barrier fortresses. Together these moves made war with Emperor Leopold, the Dutch and England very likely.",
+   "date": {
+    "year": 1701,
+    "month": 2
+   },
+   "camera": {
+    "center": [
+     5.0,
+     45.5
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "inherited by Philip of Anjou",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "Louis XIV backed his grandson",
+     "show": true
+    },
+    {
+     "name": "Habsburg monarchy",
+     "wikidata": "Q153136",
+     "role": "Archduke Charles's claim",
+     "show": true
+    },
+    {
+     "name": "Duchy of Milan",
+     "wikidata": "Q153529",
+     "role": "declared for Philip",
+     "show": true
+    },
+    {
+     "name": "Duchy of Mantua",
+     "wikidata": "Q766501",
+     "role": "declared for Philip",
+     "show": true
+    },
+    {
+     "name": "Philip V",
+     "wikidata": "Q170467",
+     "role": "heir named in the will"
+    },
+    {
+     "name": "Louis XIV",
+     "wikidata": "Q7742",
+     "role": "King of France"
+    }
+   ],
+   "features": {
+    "lombardy": {
+     "active": true
+    },
+    "madrid": {
+     "active": true
+    },
+    "milan": {
+     "active": true,
+     "state": "held",
+     "by": "bourbon"
+    },
+    "mantua": {
+     "active": true,
+     "state": "held",
+     "by": "bourbon"
+    }
+   }
+  },
+  {
+   "id": "italy-1701",
+   "title": "Eugene opens the war in Lombardy",
+   "time": "May 1701 – 1702",
+   "narrative": "In May 1701 an Imperial army under Prince Eugene of Savoy entered northern Italy. By February 1702 victories at Carpi, Chiari and Cremona had forced the French behind the Adda river. Victor Amadeus II of Savoy was still allied with France, and his daughter Maria Luisa had married Philip V. Vendome then took command for France and was strongly reinforced, and Eugene managed a draw at Luzzara. The French recovered most of the ground lost the year before.",
+   "positions": {
+    "eug": {
+     "at": [
+      10.04,
+      45.2
+     ]
+    },
+    "fr-it": {
+     "at": [
+      9.5,
+      45.3
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "eug",
+     "type": "march",
+     "path": [
+      [
+       11.1258,
+       46.0664
+      ],
+      [
+       10.04,
+       45.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1701,
+    "month": 5,
+    "end": {
+     "year": 1702,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     10.2,
+     45.3
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Prince Eugene of Savoy",
+     "wikidata": "Q152428",
+     "role": "Imperial commander"
+    },
+    {
+     "name": "Duchy of Savoy",
+     "wikidata": "Q426025",
+     "role": "allied with France until 1703",
+     "show": true
+    },
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "role": "sent the army",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "low-countries-1702",
+   "title": "The Allies secure the Dutch frontier",
+   "time": "May – autumn 1702",
+   "narrative": "The Dutch Republic declared war on 8 May 1702, followed by Britain and Leopold on 15 May and the Imperial Diet on 30 September. The first Allied aim was to secure the Dutch frontier against France, Bavaria and Joseph Clemens of Bavaria, ruler of Liege and Cologne. The Allies turned back an assault on Nijmegen and took Kaiserswerth on the Rhine, then moved into the Meuse valley, where they took Venlo, Roermond and Stevensweert. The campaign ended with the capture of Liege. In 1703 they took Bonn but failed to take Antwerp.",
+   "positions": {
+    "ally-n": {
+     "at": [
+      5.57,
+      50.6333
+     ]
+    },
+    "eug": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ally-n",
+     "type": "march",
+     "path": [
+      [
+       5.839,
+       51.8426
+      ],
+      [
+       6.7355,
+       51.3015
+      ],
+      [
+       6.1512,
+       51.3925
+      ],
+      [
+       5.57,
+       50.6333
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1702,
+    "month": 5,
+    "end": {
+     "year": 1702,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     5.6,
+     51.0
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Dutch Republic",
+     "wikidata": "Q170072",
+     "role": "declared war on 8 May",
+     "show": true
+    },
+    {
+     "name": "Spanish Netherlands",
+     "wikidata": "Q622783",
+     "role": "Barrier fortresses",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "vigo-bay",
+   "title": "The fleet at Vigo Bay",
+   "time": "October 1702",
+   "narrative": "On 23 October 1702 an Anglo-Dutch fleet, on its way home from a failed attempt on Cadiz, won the naval battle of Vigo Bay on the Galician coast. The victory persuaded Peter II of Portugal to change sides, which gave the Allies a base in the peninsula. British involvement in this theatre was driven chiefly by the need to protect Mediterranean trade routes, and Britain hoped through Archduke Charles for commercial privileges in the Spanish Empire. With the Dutch focused on Flanders after 1704, the theatre came to depend largely on British naval and military support.",
+   "positions": {
+    "fleet": {
+     "at": [
+      -8.95,
+      42.2
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       -6.6,
+       36.45
+      ],
+      [
+       -9.3,
+       36.95
+      ],
+      [
+       -9.75,
+       38.6
+      ],
+      [
+       -9.9,
+       40.0
+      ],
+      [
+       -9.6,
+       43.3
+      ],
+      [
+       -9.3,
+       42.2
+      ],
+      [
+       -8.95,
+       42.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1702,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     -8.0,
+     42.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Battle of Vigo Bay",
+     "wikidata": "Q311759",
+     "role": "Allied naval victory"
+    },
+    {
+     "name": "Kingdom of Portugal",
+     "wikidata": "Q45670",
+     "role": "changed sides after the battle",
+     "show": true
+    }
+   ],
+   "features": {
+    "vigo": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "rhine-1703",
+   "title": "Rhine and Savoy, 1703",
+   "time": "1703",
+   "narrative": "On the Upper Rhine the Imperial forces under Louis William of Baden stayed on the defensive in 1703. Backed by the Bavarians, the French retook Landau, won at Friedlingen, Hochstadt and Speyerbach, and took Kehl and Breisach. With Austrian strength tied down by Rakoczi's revolt in Hungary, the Franco-Bavarian plan for 1704 was a march on Vienna. In October 1703 Victor Amadeus II of Savoy changed sides and declared war on France.",
+   "positions": {
+    "bav": {
+     "at": [
+      10.55,
+      48.6
+     ]
+    }
+   },
+   "date": {
+    "year": 1703,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     9.0,
+     47.8
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Electorate of Bavaria",
+     "wikidata": "Q256961",
+     "role": "Franco-Bavarian partner",
+     "show": true
+    },
+    {
+     "name": "Duchy of Savoy",
+     "wikidata": "Q426025",
+     "role": "declared war on France in October",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "took Kehl and Breisach",
+     "show": true
+    }
+   ],
+   "features": {
+    "rhine-front": {
+     "active": true
+    },
+    "landau": {
+     "active": true,
+     "state": "captured",
+     "by": "bourbon"
+    }
+   }
+  },
+  {
+   "id": "iberia-1704",
+   "title": "Charles lands at Lisbon; Gibraltar falls",
+   "time": "March – August 1704",
+   "narrative": "Archduke Charles landed at Lisbon in March 1704 to begin a land campaign from Portuguese soil. In August the Anglo-Dutch capture of Gibraltar dealt a heavy blow to Bourbon prestige, and an attempt to retake it was beaten off that month. A land siege was given up in April 1705. Control of Gibraltar, together with the capture of Menorca in 1708, later let the Royal Navy dominate the western Mediterranean.",
+   "positions": {
+    "iberia": {
+     "at": [
+      -9.1366,
+      38.7078
+     ]
+    },
+    "fleet": {
+     "at": [
+      -5.4,
+      36.08
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "iberia",
+     "type": "sail",
+     "path": [
+      [
+       -9.8,
+       38.6
+      ],
+      [
+       -9.1366,
+       38.7078
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       -8.95,
+       42.2
+      ],
+      [
+       -9.9,
+       40.0
+      ],
+      [
+       -9.75,
+       38.65
+      ],
+      [
+       -9.3,
+       36.95
+      ],
+      [
+       -8.7,
+       36.95
+      ],
+      [
+       -6.4,
+       36.1
+      ],
+      [
+       -5.7,
+       35.95
+      ],
+      [
+       -5.4,
+       36.08
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1704,
+    "month": 3,
+    "end": {
+     "year": 1704,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -7.0,
+     38.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Portugal",
+     "wikidata": "Q45670",
+     "role": "base for the Allied land campaign",
+     "show": true
+    },
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "contested by Philip and Charles",
+     "show": true
+    },
+    {
+     "name": "Capture of Gibraltar",
+     "wikidata": "Q694073",
+     "role": "Anglo-Dutch capture"
+    }
+   ],
+   "features": {
+    "fleet-route": {
+     "active": true,
+     "line": [
+      [
+       -6.6,
+       36.45
+      ],
+      [
+       -6.9835,
+       36.5251
+      ],
+      [
+       -7.3678,
+       36.5991
+      ],
+      [
+       -7.7528,
+       36.6717
+      ],
+      [
+       -8.1386,
+       36.7432
+      ],
+      [
+       -8.525,
+       36.8134
+      ],
+      [
+       -8.9122,
+       36.8823
+      ],
+      [
+       -9.3,
+       36.95
+      ],
+      [
+       -9.3884,
+       37.2801
+      ],
+      [
+       -9.4776,
+       37.6102
+      ],
+      [
+       -9.5676,
+       37.9402
+      ],
+      [
+       -9.6584,
+       38.2701
+      ],
+      [
+       -9.75,
+       38.6
+      ],
+      [
+       -9.7869,
+       38.95
+      ],
+      [
+       -9.8242,
+       39.3
+      ],
+      [
+       -9.8619,
+       39.65
+      ],
+      [
+       -9.9,
+       40.0
+      ],
+      [
+       -9.8713,
+       40.33
+      ],
+      [
+       -9.8424,
+       40.6601
+      ],
+      [
+       -9.8132,
+       40.9901
+      ],
+      [
+       -9.7837,
+       41.3201
+      ],
+      [
+       -9.7538,
+       41.6501
+      ],
+      [
+       -9.7237,
+       41.9801
+      ],
+      [
+       -9.6933,
+       42.3101
+      ],
+      [
+       -9.6625,
+       42.6401
+      ],
+      [
+       -9.6314,
+       42.97
+      ],
+      [
+       -9.6,
+       43.3
+      ],
+      [
+       -9.524,
+       43.0251
+      ],
+      [
+       -9.4487,
+       42.7501
+      ],
+      [
+       -9.374,
+       42.4751
+      ],
+      [
+       -9.3,
+       42.2
+      ],
+      [
+       -9.3882,
+       41.8859
+      ],
+      [
+       -9.4756,
+       41.5717
+      ],
+      [
+       -9.5621,
+       41.2575
+      ],
+      [
+       -9.6478,
+       40.9432
+      ],
+      [
+       -9.7326,
+       40.6289
+      ],
+      [
+       -9.8167,
+       40.3145
+      ],
+      [
+       -9.9,
+       40.0
+      ],
+      [
+       -9.862,
+       39.6625
+      ],
+      [
+       -9.8243,
+       39.325
+      ],
+      [
+       -9.787,
+       38.9875
+      ],
+      [
+       -9.75,
+       38.65
+      ],
+      [
+       -9.6583,
+       38.3101
+      ],
+      [
+       -9.5675,
+       37.9702
+      ],
+      [
+       -9.4775,
+       37.6302
+      ],
+      [
+       -9.3884,
+       37.2901
+      ],
+      [
+       -9.3,
+       36.95
+      ],
+      [
+       -9.0,
+       36.9504
+      ],
+      [
+       -8.7,
+       36.95
+      ],
+      [
+       -8.3132,
+       36.8114
+      ],
+      [
+       -7.9277,
+       36.6716
+      ],
+      [
+       -7.5437,
+       36.5305
+      ],
+      [
+       -7.1611,
+       36.3882
+      ],
+      [
+       -6.7798,
+       36.2447
+      ],
+      [
+       -6.4,
+       36.1
+      ],
+      [
+       -6.0497,
+       36.0255
+      ],
+      [
+       -5.7,
+       35.95
+      ],
+      [
+       -5.4,
+       36.08
+      ]
+     ]
+    },
+    "gibraltar": {
+     "active": true,
+     "state": "captured",
+     "by": "alliance"
+    },
+    "lisbon": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "danube-march",
+   "title": "Marlborough marches to the Danube",
+   "time": "May – July 1704",
+   "narrative": "To relieve pressure on Vienna, which Franco-Bavarian forces threatened from the west and Hungarian rebels from the east, Marlborough marched south from Bedburg on 19 May. Deception and good administration let him cover about 400 km from the Low Countries to the Danube in five weeks. He marched up the Rhine, joined Louis of Baden and Prince Eugene, and crossed the Danube on 2 July. After securing Donauworth, he failed to force the Franco-Bavarian commanders to fight before Tallard's reinforcements arrived.",
+   "positions": {
+    "ally-n": {
+     "at": [
+      10.7807,
+      48.718
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ally-n",
+     "type": "march",
+     "path": [
+      [
+       5.57,
+       50.6333
+      ],
+      [
+       6.5768,
+       50.9972
+      ],
+      [
+       7.4,
+       50.35
+      ],
+      [
+       8.6984,
+       49.2941
+      ],
+      [
+       9.2,
+       48.9
+      ],
+      [
+       10.1,
+       48.85
+      ],
+      [
+       10.7807,
+       48.718
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1704,
+    "month": 5,
+    "end": {
+     "year": 1704,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     8.5,
+     49.6
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "John Churchill",
+     "wikidata": "Q153803",
+     "role": "Allied commander"
+    },
+    {
+     "name": "Prince Eugene of Savoy",
+     "wikidata": "Q152428",
+     "role": "joined him on the Danube"
+    },
+    {
+     "name": "Holy Roman Empire",
+     "wikidata": "Q12548",
+     "role": "Vienna at risk",
+     "show": true
+    },
+    {
+     "name": "Electorate of Bavaria",
+     "wikidata": "Q256961",
+     "role": "Franco-Bavarian army",
+     "show": true
+    }
+   ],
+   "features": {
+    "marl-route": {
+     "active": true,
+     "line": [
+      [
+       6.5768,
+       50.9972
+      ],
+      [
+       6.8537,
+       50.7821
+      ],
+      [
+       7.1281,
+       50.5664
+      ],
+      [
+       7.4,
+       50.35
+      ],
+      [
+       7.7299,
+       50.0874
+      ],
+      [
+       8.0563,
+       49.8239
+      ],
+      [
+       8.3791,
+       49.5594
+      ],
+      [
+       8.6984,
+       49.2941
+      ],
+      [
+       8.9502,
+       49.0973
+      ],
+      [
+       9.2,
+       48.9
+      ],
+      [
+       9.6502,
+       48.8759
+      ],
+      [
+       10.1,
+       48.85
+      ],
+      [
+       10.4408,
+       48.7845
+      ],
+      [
+       10.7807,
+       48.718
+      ]
+     ]
+    },
+    "vienna": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "blenheim",
+   "title": "Blenheim",
+   "time": "13 August 1704",
+   "narrative": "On 13 August 1704 the Allies decisively defeated the Franco-Bavarian army at Blenheim, a victory that secured Vienna and kept the reconstituted Grand Alliance together. The defeat forced Bavaria out of the war, and the Treaty of Ilbersheim placed it under Austrian rule. The battle did not win the war, but it shifted the war's momentum and ended French plans to knock Emperor Leopold out of the war.",
+   "positions": {
+    "ally-n": {
+     "at": [
+      10.634028,
+      48.649497
+     ]
+    },
+    "bav": {
+     "at": [
+      10.579583,
+      48.65849
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ally-n",
+     "type": "attack",
+     "path": [
+      [
+       10.7807,
+       48.718
+      ],
+      [
+       10.634028,
+       48.649497
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1704,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     10.6,
+     48.65
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Blenheim",
+     "wikidata": "Q154635",
+     "role": "Allied victory"
+    },
+    {
+     "name": "John Churchill",
+     "wikidata": "Q153803",
+     "role": "Allied commander"
+    },
+    {
+     "name": "Camille d'Hostun, duc de Tallard",
+     "wikidata": "Q112932",
+     "role": "French marshal"
+    },
+    {
+     "name": "Electorate of Bavaria",
+     "wikidata": "Q256961",
+     "role": "forced out of the war",
+     "show": true
+    }
+   ],
+   "features": {
+    "blenheim": {
+     "active": true,
+     "state": "held",
+     "by": "alliance"
+    },
+    "marl-route": {
+     "line": [
+      [
+       6.5768,
+       50.9972
+      ],
+      [
+       6.8537,
+       50.7821
+      ],
+      [
+       7.1281,
+       50.5664
+      ],
+      [
+       7.4,
+       50.35
+      ],
+      [
+       7.7299,
+       50.0874
+      ],
+      [
+       8.0563,
+       49.8239
+      ],
+      [
+       8.3791,
+       49.5594
+      ],
+      [
+       8.6984,
+       49.2941
+      ],
+      [
+       8.9502,
+       49.0973
+      ],
+      [
+       9.2,
+       48.9
+      ],
+      [
+       9.6502,
+       48.8759
+      ],
+      [
+       10.1,
+       48.85
+      ],
+      [
+       10.4408,
+       48.7845
+      ],
+      [
+       10.7807,
+       48.718
+      ],
+      [
+       10.6,
+       48.645
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ramillies",
+   "title": "Ramillies and the Spanish Netherlands",
+   "time": "23 May 1706",
+   "narrative": "On 23 May 1706 the French were comprehensively defeated at Ramillies by an Allied army under Marlborough. Within two weeks the Allies occupied much of the Spanish Netherlands, and France took a largely defensive posture for the rest of the war. In July Vendome and every man France could spare were sent from Italy to strengthen the northern frontier.",
+   "positions": {
+    "ally-n": {
+     "at": [
+      4.957819,
+      50.63639
+     ]
+    },
+    "fr-n": {
+     "at": [
+      4.9011,
+      50.63639
+     ]
+    },
+    "bav": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ally-n",
+     "type": "march",
+     "path": [
+      [
+       5.15,
+       50.8
+      ],
+      [
+       4.957819,
+       50.63639
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1706,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     4.6,
+     50.7
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Ramillies",
+     "wikidata": "Q161325",
+     "role": "Allied victory"
+    },
+    {
+     "name": "John Churchill",
+     "wikidata": "Q153803",
+     "role": "Allied commander"
+    },
+    {
+     "name": "Spanish Netherlands",
+     "wikidata": "Q622783",
+     "role": "occupied by the Allies",
+     "show": true
+    },
+    {
+     "name": "Dutch Republic",
+     "wikidata": "Q170072",
+     "role": "Allied partner",
+     "show": true
+    }
+   ],
+   "features": {
+    "landau": {
+     "active": true,
+     "state": "captured",
+     "by": "alliance"
+    },
+    "rhine-front": {
+     "active": false
+    },
+    "ramillies": {
+     "active": true,
+     "state": "held",
+     "by": "alliance"
+    },
+    "brussels": {
+     "active": true,
+     "state": "captured",
+     "by": "alliance"
+    }
+   }
+  },
+  {
+   "id": "spain-1706",
+   "title": "Madrid taken and lost",
+   "time": "May – November 1706",
+   "narrative": "In May 1706 Philip V tried to retake Barcelona but was repulsed. His absence let an Allied force from Portugal enter Madrid and Zaragoza. Archduke Charles meanwhile convened the last General Court of Catalonia in Barcelona, and Catalonia gave him recognition and military and economic aid. But lack of popular support and supply problems meant the Allies could not hold ground away from the coast. By November Philip controlled Castile, Murcia and parts of Valencia.",
+   "positions": {
+    "phil": {
+     "at": [
+      2.081212,
+      41.427566
+     ]
+    },
+    "iberia": {
+     "at": [
+      -3.7035,
+      40.4168
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "iberia",
+     "type": "march",
+     "path": [
+      [
+       -9.1366,
+       38.7078
+      ],
+      [
+       -7.2,
+       38.9
+      ],
+      [
+       -5.5,
+       39.5
+      ],
+      [
+       -3.7035,
+       40.4168
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1706,
+    "month": 5,
+    "end": {
+     "year": 1706,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -2.5,
+     40.0
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Principality of Catalonia",
+     "wikidata": "Q15581",
+     "role": "supported Archduke Charles",
+     "show": true
+    },
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "contested",
+     "show": true
+    },
+    {
+     "name": "Philip V",
+     "wikidata": "Q170467",
+     "role": "Bourbon king"
+    },
+    {
+     "name": "Charles VI, Holy Roman Emperor",
+     "wikidata": "Q150665",
+     "role": "Archduke Charles"
+    }
+   ],
+   "features": {
+    "ib1706-route": {
+     "active": true,
+     "line": [
+      [
+       -9.1366,
+       38.7078
+      ],
+      [
+       -8.7501,
+       38.7488
+      ],
+      [
+       -8.3632,
+       38.7885
+      ],
+      [
+       -7.9759,
+       38.827
+      ],
+      [
+       -7.5881,
+       38.8641
+      ],
+      [
+       -7.2,
+       38.9
+      ],
+      [
+       -6.8623,
+       39.022
+      ],
+      [
+       -6.5235,
+       39.143
+      ],
+      [
+       -6.1835,
+       39.263
+      ],
+      [
+       -5.8423,
+       39.382
+      ],
+      [
+       -5.5,
+       39.5
+      ],
+      [
+       -5.1445,
+       39.6856
+      ],
+      [
+       -4.7872,
+       39.87
+      ],
+      [
+       -4.4279,
+       40.0534
+      ],
+      [
+       -4.0667,
+       40.2357
+      ],
+      [
+       -3.7035,
+       40.4168
+      ]
+     ]
+    },
+    "allied-east": {
+     "active": true
+    },
+    "madrid": {
+     "active": true,
+     "state": "captured",
+     "by": "alliance"
+    },
+    "barcelona": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "turin",
+   "title": "Eugene relieves Turin",
+   "time": "June – September 1706",
+   "narrative": "By May 1706 France held most of Savoy except Turin, while victories at Cassano and Calcinato had forced the Imperialists into the Trentino valley. The French siege of Turin began on 2 June. Prince Eugene, reinforced by German auxiliaries, reached Carmagnola south of Turin, where Victor Amadeus II joined him with 7,000 cavalry. Though outnumbered overall, the Allies concentrated their forces, and on 7 September they attacked the French lines and broke through. The French left northern Italy, and Victor Amadeus recovered most of Piedmont.",
+   "positions": {
+    "fr-it": {
+     "at": [
+      7.635968,
+      45.075607
+     ]
+    },
+    "eug": {
+     "at": [
+      7.584968,
+      45.0786
+     ]
+    },
+    "phil": {
+     "state": "hidden"
+    },
+    "iberia": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "fr-it",
+     "type": "march",
+     "path": [
+      [
+       9.5,
+       45.3
+      ],
+      [
+       7.635968,
+       45.075607
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "eug",
+     "type": "march",
+     "path": [
+      [
+       7.7178,
+       44.8467
+      ],
+      [
+       7.55,
+       44.97
+      ],
+      [
+       7.584968,
+       45.0786
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1706,
+    "month": 6,
+    "end": {
+     "year": 1706,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     8.0,
+     45.1
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Siege of Turin",
+     "wikidata": "Q693282",
+     "role": "Allied relief"
+    },
+    {
+     "name": "Prince Eugene of Savoy",
+     "wikidata": "Q152428",
+     "role": "relieved the city"
+    },
+    {
+     "name": "Victor Amadeus II",
+     "wikidata": "Q209579",
+     "role": "Duke of Savoy"
+    },
+    {
+     "name": "Duchy of Savoy",
+     "wikidata": "Q426025",
+     "role": "held its capital",
+     "show": true
+    }
+   ],
+   "features": {
+    "turin-siege": {
+     "active": true,
+     "state": "held",
+     "by": "alliance"
+    }
+   }
+  },
+  {
+   "id": "almansa-toulon",
+   "title": "Almansa and the failure at Toulon",
+   "time": "March – August 1707",
+   "narrative": "In March 1707, to his allies' fury, Emperor Joseph signed the Convention of Milan, which gave French troops in Lombardy free passage to southern France. Allied efforts to regain the initiative in Spain ended in defeat at Almansa on 25 April 1707, a Bourbon victory that reclaimed most of eastern Spain for Philip. A Savoyard and Imperial attack on Toulon, planned for April, was put off when Imperial troops were diverted to seize the Bourbon Kingdom of Naples. By the time they besieged Toulon in the summer the French were too strong, and they withdrew. Fighting in Italy ceased by the end of the year.",
+   "positions": {
+    "iberia": {
+     "at": [
+      -1.059035,
+      38.87444
+     ]
+    },
+    "phil": {
+     "at": [
+      -1.105242,
+      38.87444
+     ]
+    },
+    "eug": {
+     "at": [
+      6.02,
+      43.15
+     ]
+    },
+    "fr-it": {
+     "at": [
+      5.93,
+      43.16
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "iberia",
+     "type": "attack",
+     "path": [
+      [
+       -0.862658,
+       38.90142
+      ],
+      [
+       -1.059035,
+       38.87444
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "eug",
+     "type": "march",
+     "path": [
+      [
+       7.6825,
+       45.0678
+      ],
+      [
+       7.27,
+       43.7
+      ],
+      [
+       6.4,
+       43.4
+      ],
+      [
+       6.02,
+       43.15
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fr-it",
+     "type": "march",
+     "path": [
+      [
+       7.635968,
+       45.075607
+      ],
+      [
+       7.33,
+       44.88
+      ],
+      [
+       6.6,
+       44.2
+      ],
+      [
+       5.93,
+       43.16
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1707,
+    "month": 3,
+    "end": {
+     "year": 1707,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     1.5,
+     41.5
+    ],
+    "zoom": 4.9
+   },
+   "entities": [
+    {
+     "name": "Battle of Almansa",
+     "wikidata": "Q320394",
+     "role": "Bourbon victory"
+    },
+    {
+     "name": "Duchy of Savoy",
+     "wikidata": "Q426025",
+     "role": "Toulon attack",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Naples",
+     "wikidata": "Q173065",
+     "role": "seized by Imperial troops",
+     "show": true
+    },
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "most of the east reclaimed for Philip",
+     "show": true
+    }
+   ],
+   "features": {
+    "madrid": {
+     "active": true,
+     "state": "held",
+     "by": "bourbon"
+    },
+    "lombardy": {
+     "active": false
+    },
+    "milan": {
+     "active": true,
+     "state": "held",
+     "by": "alliance"
+    },
+    "mantua": {
+     "active": true,
+     "state": "held",
+     "by": "alliance"
+    },
+    "milan-austria": {
+     "active": true
+    },
+    "almansa": {
+     "active": true,
+     "state": "held",
+     "by": "bourbon"
+    },
+    "toulon": {
+     "active": true
+    },
+    "allied-east": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "oudenarde",
+   "title": "Oudenaarde and Lille",
+   "time": "1708",
+   "narrative": "In 1708 the focus of both sides returned almost entirely to the Low Countries. The French surprised the Allied garrisons at Ghent and Bruges, but the offensive failed when the Allies defeated them at Oudenaarde on 11 July. The Allies went on to capture Lille, the strongest fortress in the French fortress belts. A French assault on Brussels was repelled, and Ghent and Bruges were recovered. Despite these losses, France prevented an irreparable breach in its frontier.",
+   "positions": {
+    "ally-n": {
+     "at": [
+      3.635596,
+      50.822805
+     ]
+    },
+    "fr-n": {
+     "at": [
+      3.564404,
+      50.840792
+     ]
+    },
+    "fr-it": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "ally-n",
+     "type": "march",
+     "path": [
+      [
+       4.957819,
+       50.63639
+      ],
+      [
+       3.635596,
+       50.822805
+      ]
+     ]
+    },
+    {
+     "unit": "fr-n",
+     "type": "advance",
+     "path": [
+      [
+       4.9011,
+       50.63639
+      ],
+      [
+       3.725,
+       51.0538
+      ],
+      [
+       3.564404,
+       50.840792
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1708,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     3.6,
+     50.7
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Oudenarde",
+     "wikidata": "Q316139",
+     "role": "Allied victory"
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "counteroffensive failed",
+     "show": true
+    },
+    {
+     "name": "Spanish Netherlands",
+     "wikidata": "Q622783",
+     "role": "contested ground",
+     "show": true
+    }
+   ],
+   "features": {
+    "oudenaarde": {
+     "active": true,
+     "state": "held",
+     "by": "alliance"
+    },
+    "lille": {
+     "active": true,
+     "state": "captured",
+     "by": "alliance"
+    },
+    "ghent": {
+     "active": true
+    },
+    "tournai": {
+     "active": true
+    },
+    "ramillies": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "malplaquet",
+   "title": "Failed peace and Malplaquet",
+   "time": "May – September 1709",
+   "narrative": "In May 1709 the Allies presented France with the preliminaries of the Hague, which required Philip to give up his throne within two months and Louis to remove him by force if he refused. Louis found that stipulation unacceptable, and the French resolved to fight on. After taking Tournai, the Allies besieged Mons. At Malplaquet on 11 September a French army of around 75,000 under Villars met an Allied force of 86,000 under Marlborough. The Allies won a narrow victory but suffered heavy casualties. The battle did not improve the French strategic position, but it showed that the French army could still fight, and it increased war-weariness in Britain and the Dutch Republic.",
+   "positions": {
+    "ally-n": {
+     "at": [
+      3.834121,
+      50.358593
+     ]
+    },
+    "fr-n": {
+     "at": [
+      3.911614,
+      50.32262
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ally-n",
+     "type": "march",
+     "path": [
+      [
+       3.635596,
+       50.822805
+      ],
+      [
+       3.3878,
+       50.6057
+      ],
+      [
+       3.834121,
+       50.358593
+      ]
+     ]
+    },
+    {
+     "unit": "fr-n",
+     "type": "march",
+     "path": [
+      [
+       3.564404,
+       50.840792
+      ],
+      [
+       3.911614,
+       50.32262
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1709,
+    "month": 5,
+    "end": {
+     "year": 1709,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     3.7,
+     50.45
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Malplaquet",
+     "wikidata": "Q316897",
+     "role": "costly Allied victory"
+    },
+    {
+     "name": "Claude Louis Hector de Villars",
+     "wikidata": "Q158654",
+     "role": "French commander"
+    },
+    {
+     "name": "John Churchill",
+     "wikidata": "Q153803",
+     "role": "Allied commander"
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "fought on after the Hague terms",
+     "show": true
+    }
+   ],
+   "features": {
+    "malplaquet": {
+     "active": true,
+     "state": "held",
+     "by": "alliance"
+    },
+    "tournai": {
+     "active": true,
+     "state": "captured",
+     "by": "alliance"
+    },
+    "oudenaarde": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "spain-1710",
+   "title": "Brihuega and Villaviciosa",
+   "time": "1710",
+   "narrative": "Archduke Charles re-entered Madrid in 1710 after victories at Almenar and Saragossa, but the Allies could not hold the interior and had to retreat. A British force of 3,500 surrendered at Brihuega in December, and the Battle of Villaviciosa that followed confirmed Bourbon control of Spain. Peace talks reopened at Geertruidenberg in March 1710 had broken down again. Britain's October 1710 election gave the pro-peace Tories a landslide, and the Dutch were close to bankruptcy.",
+   "positions": {
+    "iberia": {
+     "at": [
+      -2.87035,
+      40.75925
+     ]
+    },
+    "phil": {
+     "at": [
+      -2.818573,
+      40.790887
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "iberia",
+     "type": "march",
+     "path": [
+      [
+       2.0,
+       41.5
+      ],
+      [
+       0.6,
+       41.7
+      ],
+      [
+       -0.8809,
+       41.6521
+      ],
+      [
+       -1.9,
+       41.1
+      ],
+      [
+       -3.7035,
+       40.4168
+      ],
+      [
+       -2.87035,
+       40.75925
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "phil",
+     "type": "march",
+     "path": [
+      [
+       -1.09369,
+       38.87444
+      ],
+      [
+       -3.7035,
+       40.4168
+      ],
+      [
+       -2.818573,
+       40.790887
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1710,
+    "month": 3,
+    "end": {
+     "year": 1710,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -1.5,
+     40.8
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Battle of Villaviciosa",
+     "wikidata": "Q390286",
+     "role": "Bourbon victory"
+    },
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "troops surrendered at Brihuega",
+     "show": true
+    },
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "Philip's hold confirmed",
+     "show": true
+    }
+   ],
+   "features": {
+    "ib1710-route": {
+     "active": true,
+     "line": [
+      [
+       2.0,
+       41.5
+      ],
+      [
+       1.5343,
+       41.5686
+      ],
+      [
+       1.0676,
+       41.6352
+      ],
+      [
+       0.6,
+       41.7
+      ],
+      [
+       0.2296,
+       41.6898
+      ],
+      [
+       -0.1407,
+       41.6784
+      ],
+      [
+       -0.5109,
+       41.6659
+      ],
+      [
+       -0.8809,
+       41.6521
+      ],
+      [
+       -1.2225,
+       41.4691
+      ],
+      [
+       -1.5622,
+       41.285
+      ],
+      [
+       -1.9,
+       41.1
+      ],
+      [
+       -2.2637,
+       40.9656
+      ],
+      [
+       -2.6258,
+       40.8301
+      ],
+      [
+       -2.9865,
+       40.6934
+      ],
+      [
+       -3.3458,
+       40.5557
+      ],
+      [
+       -3.7035,
+       40.4168
+      ],
+      [
+       -3.288,
+       40.5888
+      ],
+      [
+       -2.8704,
+       40.7593
+      ]
+     ]
+    },
+    "villaviciosa": {
+     "active": true,
+     "state": "held",
+     "by": "bourbon"
+    },
+    "zaragoza": {
+     "active": true
+    },
+    "almansa": {
+     "active": false
+    },
+    "madrid": {
+     "active": true,
+     "state": "captured",
+     "by": "bourbon"
+    }
+   }
+  },
+  {
+   "id": "london-1711",
+   "title": "Britain talks to France",
+   "time": "April – October 1711",
+   "narrative": "When Emperor Joseph died in April 1711, his brother Archduke Charles was elected emperor. For the Dutch and British this weakened a main reason to go on, since a union of Spain with Austria was as unwelcome as one with France. The British secretly negotiated with France, and the Preliminary Articles of London were signed on 8 October 1711. France accepted the Act of Settlement and a separation of the French and Spanish crowns, and was to see Gibraltar and Menorca ceded to Britain along with a thirty-year Asiento monopoly.",
+   "date": {
+    "year": 1711,
+    "month": 4,
+    "end": {
+     "year": 1711,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     2.0,
+     46.0
+    ],
+    "zoom": 3.9
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Great Britain",
+     "wikidata": "Q161885",
+     "role": "negotiated secretly",
+     "show": true
+    },
+    {
+     "name": "Kingdom of France",
+     "wikidata": "Q70972",
+     "role": "accepted the preliminaries",
+     "show": true
+    },
+    {
+     "name": "Charles VI, Holy Roman Emperor",
+     "wikidata": "Q150665",
+     "role": "elected emperor in 1711"
+    },
+    {
+     "name": "Dutch Republic",
+     "wikidata": "Q170072",
+     "role": "excluded from the talks",
+     "show": true
+    }
+   ],
+   "features": {
+    "gibraltar": {
+     "active": true,
+     "state": "captured",
+     "by": "alliance"
+    }
+   }
+  },
+  {
+   "id": "denain",
+   "title": "Ormonde stands aside; Denain",
+   "time": "June – July 1712",
+   "narrative": "With the peace conference at Utrecht under way, the new British government ordered Marlborough's replacement, the Duke of Ormonde, to take no part in offensive operations against the French. The Dutch and Austrians fought on. An Austro-Dutch army under Prince Eugene took Le Quesnoy in June and besieged Landrecies, but was defeated at Denain on 24 July. Over the following months the French recovered Le Quesnoy, Marchiennes, Douai and Bouchain. The French showed that their army was still able, and the Dutch had reached the limit of their will to continue.",
+   "positions": {
+    "ally-n": {
+     "at": [
+      3.388786,
+      50.332138
+     ]
+    },
+    "fr-n": {
+     "at": [
+      3.365,
+      50.305
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ally-n",
+     "type": "march",
+     "path": [
+      [
+       3.834121,
+       50.358593
+      ],
+      [
+       3.6913,
+       50.125
+      ],
+      [
+       3.388786,
+       50.332138
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "fr-n",
+     "type": "attack",
+     "path": [
+      [
+       3.911614,
+       50.32262
+      ],
+      [
+       3.38,
+       50.25
+      ],
+      [
+       3.365,
+       50.305
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1712,
+    "month": 6,
+    "end": {
+     "year": 1712,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     3.5,
+     50.3
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Denain",
+     "wikidata": "Q41320",
+     "role": "French victory"
+    },
+    {
+     "name": "James Butler, 2nd Duke of Ormonde",
+     "wikidata": "Q610327",
+     "role": "ordered not to fight"
+    },
+    {
+     "name": "Prince Eugene of Savoy",
+     "wikidata": "Q152428",
+     "role": "Allied commander"
+    },
+    {
+     "name": "Dutch Republic",
+     "wikidata": "Q170072",
+     "role": "Austro-Dutch army",
+     "show": true
+    }
+   ],
+   "features": {
+    "denain": {
+     "active": true,
+     "state": "held",
+     "by": "bourbon"
+    },
+    "malplaquet": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "peace",
+   "title": "Utrecht, Rastatt and Baden",
+   "time": "April 1713 – September 1714",
+   "narrative": "The Peace of Utrecht of 11 April 1713 was signed between France and the Allies other than Austria and the Empire. Philip V was confirmed as King of Spain but renounced his place in the French line. Spain ceded the Spanish Netherlands, Milan, Naples and Sardinia to Austria, Sicily to Savoy, and Gibraltar and Menorca to Britain. Austria made peace at Rastatt on 7 March 1714 and the Empire at Baden on 7 September. Catalonia fought on, and Barcelona fell to the Bourbons in September 1714.",
+   "date": {
+    "year": 1713,
+    "month": 4,
+    "end": {
+     "year": 1714,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     4.0,
+     44.5
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Peace of Utrecht",
+     "wikidata": "Q154674",
+     "role": "1713 settlement"
+    },
+    {
+     "name": "Treaty of Rastatt",
+     "wikidata": "Q163236",
+     "role": "Austria's peace"
+    },
+    {
+     "name": "Treaty of Baden",
+     "wikidata": "Q688939",
+     "role": "the Empire's peace"
+    },
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "lost its European dependencies",
+     "show": true
+    },
+    {
+     "name": "Habsburg monarchy",
+     "wikidata": "Q153136",
+     "role": "gained Milan, Naples and the Netherlands",
+     "show": true
+    },
+    {
+     "name": "Principality of Catalonia",
+     "wikidata": "Q15581",
+     "role": "fought on until September 1714",
+     "show": true
+    }
+   ],
+   "features": {
+    "snl-austria": {
+     "active": true
+    },
+    "milan-austria": {
+     "active": true
+    },
+    "barcelona": {
+     "active": true,
+     "state": "captured",
+     "by": "bourbon"
+    },
+    "gibraltar": {
+     "active": true,
+     "state": "captured",
+     "by": "alliance"
+    },
+    "landau": {
+     "active": true,
+     "state": "captured",
+     "by": "bourbon"
+    }
+   }
+  }
+ ]
+}

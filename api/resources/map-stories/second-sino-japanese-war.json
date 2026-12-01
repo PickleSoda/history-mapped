@@ -1,0 +1,4192 @@
+{
+ "schema": 3,
+ "slug": "second-sino-japanese-war",
+ "kind": "war",
+ "entity": {
+  "name": "Second Sino-Japanese War",
+  "wikidata": "Q170314"
+ },
+ "title": "Second Sino-Japanese War, 1937-1945",
+ "date_label": "1937-1945",
+ "year": 1937,
+ "period": {
+  "start": {
+   "year": 1937,
+   "month": 7
+  },
+  "end": {
+   "year": 1945,
+   "month": 9
+  }
+ },
+ "camera": {
+  "center": [
+   112.0,
+   33.0
+  ],
+  "zoom": 3.9
+ },
+ "intro": "The Second Sino-Japanese War was fought between the Republic of China and the Empire of Japan and its puppet\n            states from 1937 to 1945, after a period of conflict that began with the Mukden incident of 1931. It is often regarded\n            as the beginning of World War II in Asia and was the largest Asian war of the 20th century. Fighting began near Beiping\n            on 7 July 1937 and became a full-scale invasion. This story follows the Japanese advance from Beijing and Tianjin to\n            Shanghai, Nanjing, Wuhan and Guangzhou, the Chinese strategy of trading space for time that moved the Nationalist\n            government to Chongqing, the stalemate that set in from 1939, Operation Ichi-Go of 1944, and the surrender of 1945.",
+ "outcome": "Allied victory: Japan capitulated in August 1945, its troops in China surrendered at Nanjing on 9 September, and China recovered territory lost since 1895; the Chinese Civil War resumed.",
+ "uncertainty": "All arrows, waypoints and shaded areas are reconstructions; unit\n            placement within battles is schematic. Who\n            fired first at the Marco Polo Bridge is highly contested. Japanese strength in the Nanjing campaign is given as 220,000 or 200,000.\n            Chinese military losses there are given as about 50,000 killed, including 17 generals, or as 13,000 to 20,000 killed\n            in action and over 30,000 prisoners executed. Estimates of those killed in the massacre range from 100,000 to over\n            300,000 in one account, and from 40,000 (the city alone) to over 340,000 (the Shanghai-Nanjing region) in another,\n            where newer estimates give 100,000 to 200,000; estimates of rapes range from 4,000 to over 80,000. At Wuhan, Chinese\n            losses are given as up to 500,000 soldiers killed or wounded or up to one million military and civilian casualties; Japanese losses as up to 200,000, or 31,486 to 35,500 killed and wounded\n            by Japanese claims. Chinese casualties in Ichi-Go are given as 300,000, 366,354 (Chinese Army statistics of 1944) or\n            500,000 to 600,000 (China's Bitter Victory). Modern estimates of Chinese war deaths range from 10 to 20 million, with\n            a consensus of 15 to 16 million; official statistics of the People's Republic of China list over 35 million\n            casualties, including over 20 million dead. The start of the Soviet invasion of Manchuria is dated 8 or 9 August.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Japanese-held area (approximate)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Japanese advance (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Nationalist government's retreat",
+   "style": "line"
+  },
+  {
+   "swatch": "#d97706",
+   "label": "Communist base area (approximate)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#475569",
+   "label": "City or battle site",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Second Sino-Japanese War - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Second_Sino-Japanese_War",
+   "kind": "web"
+  },
+  {
+   "title": "Operation Ichi-Go - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Operation_Ichi-Go",
+   "kind": "web"
+  },
+  {
+   "title": "Canton Operation - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Canton_Operation",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Wuhan - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Wuhan",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "japan",
+   "name": "Empire of Japan",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Empire of Japan",
+    "wikidata": "Q188712"
+   }
+  },
+  {
+   "id": "china",
+   "name": "Republic of China",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Republic of China",
+    "wikidata": "Q13426199"
+   }
+  },
+  {
+   "id": "ccp",
+   "name": "Chinese Communist Party",
+   "color": "#d97706",
+   "polity": {
+    "name": "Chinese Communist Party",
+    "wikidata": "Q17427"
+   }
+  },
+  {
+   "id": "ussr",
+   "name": "Soviet Union",
+   "color": "#7c3aed"
+  }
+ ],
+ "units": [
+  {
+   "id": "jn",
+   "side": "japan",
+   "kind": "army",
+   "label": "Japanese North China forces"
+  },
+  {
+   "id": "jc",
+   "side": "japan",
+   "kind": "army",
+   "label": "Japanese Central China forces"
+  },
+  {
+   "id": "js",
+   "side": "japan",
+   "kind": "army",
+   "label": "Japanese force, Canton Operation"
+  },
+  {
+   "id": "jx",
+   "side": "japan",
+   "kind": "army",
+   "label": "Japanese Ichi-Go forces"
+  },
+  {
+   "id": "c29",
+   "side": "china",
+   "kind": "army",
+   "label": "Chinese 29th Army"
+  },
+  {
+   "id": "cn",
+   "side": "china",
+   "kind": "army",
+   "label": "National Revolutionary Army"
+  },
+  {
+   "id": "cg",
+   "side": "china",
+   "kind": "group",
+   "label": "Nationalist government"
+  },
+  {
+   "id": "cc",
+   "side": "china",
+   "kind": "army",
+   "label": "Chinese forces in Burma"
+  },
+  {
+   "id": "ccp",
+   "side": "ccp",
+   "kind": "army",
+   "label": "Communist-led forces"
+  },
+  {
+   "id": "ru",
+   "side": "ussr",
+   "kind": "army",
+   "label": "Red Army, Transbaikal Front (western pincer)"
+  },
+  {
+   "id": "ru2",
+   "side": "ussr",
+   "kind": "army",
+   "label": "Red Army, 1st Far Eastern Front (eastern pincer)"
+  }
+ ],
+ "features": [
+  {
+   "id": "beijing",
+   "kind": "city",
+   "label": "Beiping (Beijing)",
+   "at": [
+    116.408,
+    39.904
+   ],
+   "active": false,
+   "entity": {
+    "name": "Beijing",
+    "wikidata": "Q956"
+   }
+  },
+  {
+   "id": "tianjin",
+   "kind": "city",
+   "label": "Tianjin",
+   "at": [
+    117.206,
+    39.147
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tianjin",
+    "wikidata": "Q11736"
+   }
+  },
+  {
+   "id": "taiyuan",
+   "kind": "city",
+   "label": "Taiyuan",
+   "at": [
+    112.542,
+    37.873
+   ],
+   "active": false,
+   "entity": {
+    "name": "Taiyuan",
+    "wikidata": "Q72778"
+   }
+  },
+  {
+   "id": "jinan",
+   "kind": "city",
+   "label": "Jinan",
+   "at": [
+    117.114,
+    36.652
+   ],
+   "active": false
+  },
+  {
+   "id": "shanghai",
+   "kind": "port",
+   "label": "Shanghai",
+   "at": [
+    121.469,
+    31.232
+   ],
+   "active": false,
+   "entity": {
+    "name": "Shanghai",
+    "wikidata": "Q8686"
+   }
+  },
+  {
+   "id": "nanjing",
+   "kind": "city",
+   "label": "Nanjing",
+   "at": [
+    118.779,
+    32.061
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nanjing",
+    "wikidata": "Q16666"
+   }
+  },
+  {
+   "id": "xuzhou",
+   "kind": "city",
+   "label": "Xuzhou",
+   "at": [
+    117.186,
+    34.261
+   ],
+   "active": false
+  },
+  {
+   "id": "kaifeng",
+   "kind": "city",
+   "label": "Kaifeng",
+   "at": [
+    114.345,
+    34.795
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kaifeng",
+    "wikidata": "Q208471"
+   }
+  },
+  {
+   "id": "jiujiang",
+   "kind": "city",
+   "label": "Jiujiang",
+   "at": [
+    116.002,
+    29.705
+   ],
+   "active": false
+  },
+  {
+   "id": "wuhan",
+   "kind": "city",
+   "label": "Wuhan",
+   "at": [
+    114.298,
+    30.595
+   ],
+   "active": false,
+   "entity": {
+    "name": "Wuhan",
+    "wikidata": "Q11746"
+   }
+  },
+  {
+   "id": "chongqing",
+   "kind": "city",
+   "label": "Chongqing",
+   "at": [
+    106.507,
+    29.55
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chongqing",
+    "wikidata": "Q11725"
+   }
+  },
+  {
+   "id": "guangzhou",
+   "kind": "port",
+   "label": "Guangzhou (Canton)",
+   "at": [
+    113.26,
+    23.13
+   ],
+   "active": false,
+   "entity": {
+    "name": "Guangzhou",
+    "wikidata": "Q16572"
+   }
+  },
+  {
+   "id": "hongkong",
+   "kind": "port",
+   "label": "Hong Kong",
+   "at": [
+    114.158,
+    22.282
+   ],
+   "active": false
+  },
+  {
+   "id": "changsha",
+   "kind": "city",
+   "label": "Changsha",
+   "at": [
+    112.971,
+    28.199
+   ],
+   "active": false
+  },
+  {
+   "id": "hengyang",
+   "kind": "city",
+   "label": "Hengyang",
+   "at": [
+    112.586,
+    26.897
+   ],
+   "active": false
+  },
+  {
+   "id": "zhengzhou",
+   "kind": "city",
+   "label": "Zhengzhou",
+   "at": [
+    113.661,
+    34.749
+   ],
+   "active": false
+  },
+  {
+   "id": "guilin",
+   "kind": "city",
+   "label": "Guilin",
+   "at": [
+    110.283,
+    25.267
+   ],
+   "active": false,
+   "entity": {
+    "name": "Guilin",
+    "wikidata": "Q189633"
+   }
+  },
+  {
+   "id": "yanan",
+   "kind": "city",
+   "label": "Yan'an",
+   "at": [
+    109.486,
+    36.595
+   ],
+   "active": false,
+   "entity": {
+    "name": "Yan'an",
+    "wikidata": "Q515388"
+   }
+  },
+  {
+   "id": "kunming",
+   "kind": "city",
+   "label": "Kunming",
+   "at": [
+    102.706,
+    25.043
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kunming",
+    "wikidata": "Q182852"
+   }
+  },
+  {
+   "id": "myitkyina",
+   "kind": "city",
+   "label": "Myitkyina",
+   "at": [
+    97.4,
+    25.383
+   ],
+   "active": false
+  },
+  {
+   "id": "yenangyaung",
+   "kind": "city",
+   "label": "Yenangyaung",
+   "at": [
+    94.873,
+    20.461
+   ],
+   "active": false
+  },
+  {
+   "id": "changchun",
+   "kind": "city",
+   "label": "Changchun",
+   "at": [
+    125.318,
+    43.884
+   ],
+   "active": false
+  },
+  {
+   "id": "marco",
+   "kind": "site",
+   "label": "Marco Polo Bridge, 7 Jul 1937",
+   "at": [
+    116.213,
+    39.849
+   ],
+   "entity": {
+    "name": "Marco Polo Bridge incident",
+    "wikidata": "Q219230"
+   },
+   "active": false
+  },
+  {
+   "id": "taierzhuang",
+   "kind": "site",
+   "label": "Taierzhuang, Mar-Apr 1938",
+   "at": [
+    117.731,
+    34.557
+   ],
+   "entity": {
+    "name": "Battle of Taierzhuang",
+    "wikidata": "Q626796"
+   },
+   "active": false
+  },
+  {
+   "id": "route-north-1",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese advance, Marco Polo Bridge to Tianjin",
+   "line": [
+    [
+     116.213,
+     39.849
+    ],
+    [
+     116.408,
+     39.904
+    ],
+    [
+     116.6759,
+     39.6523
+    ],
+    [
+     116.9419,
+     39.3999
+    ],
+    [
+     117.206,
+     39.147
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  },
+  {
+   "id": "route-north-2",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese advance along the railway to Jinan",
+   "line": [
+    [
+     117.206,
+     39.147
+    ],
+    [
+     117.1539,
+     38.8603
+    ],
+    [
+     117.1022,
+     38.5735
+    ],
+    [
+     117.0509,
+     38.2868
+    ],
+    [
+     117.0,
+     38.0
+    ],
+    [
+     117.0289,
+     37.663
+    ],
+    [
+     117.0575,
+     37.326
+    ],
+    [
+     117.0859,
+     36.989
+    ],
+    [
+     117.114,
+     36.652
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  },
+  {
+   "id": "route-north-3",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese advance on Taiyuan",
+   "line": [
+    [
+     116.408,
+     39.904
+    ],
+    [
+     116.0526,
+     39.6796
+    ],
+    [
+     115.6994,
+     39.4541
+    ],
+    [
+     115.3486,
+     39.2276
+    ],
+    [
+     115.0,
+     39.0
+    ],
+    [
+     114.6474,
+     38.8266
+    ],
+    [
+     114.2966,
+     38.6521
+    ],
+    [
+     113.9474,
+     38.4766
+    ],
+    [
+     113.6,
+     38.3
+    ],
+    [
+     113.246,
+     38.1587
+    ],
+    [
+     112.8933,
+     38.0164
+    ],
+    [
+     112.542,
+     37.873
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  },
+  {
+   "id": "route-sh-nj",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese advance, Shanghai to Nanjing",
+   "line": [
+    [
+     121.469,
+     31.232
+    ],
+    [
+     121.1761,
+     31.2553
+    ],
+    [
+     120.8831,
+     31.278
+    ],
+    [
+     120.59,
+     31.3
+    ],
+    [
+     120.3841,
+     31.4703
+    ],
+    [
+     120.1774,
+     31.6403
+    ],
+    [
+     119.97,
+     31.81
+    ],
+    [
+     119.5737,
+     31.8949
+    ],
+    [
+     119.1767,
+     31.9786
+    ],
+    [
+     118.779,
+     32.061
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  },
+  {
+   "id": "route-pincer-n",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese thrust from the north toward Xuzhou",
+   "line": [
+    [
+     117.114,
+     36.652
+    ],
+    [
+     117.1864,
+     36.3391
+    ],
+    [
+     117.2581,
+     36.0261
+    ],
+    [
+     117.3293,
+     35.7131
+    ],
+    [
+     117.4,
+     35.4
+    ],
+    [
+     117.5111,
+     35.1191
+    ],
+    [
+     117.6214,
+     34.8381
+    ],
+    [
+     117.731,
+     34.557
+    ],
+    [
+     117.458,
+     34.4093
+    ],
+    [
+     117.186,
+     34.261
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  },
+  {
+   "id": "route-pincer-s",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese thrust from the south toward Xuzhou",
+   "line": [
+    [
+     118.779,
+     32.061
+    ],
+    [
+     118.5033,
+     32.234
+    ],
+    [
+     118.2266,
+     32.4064
+    ],
+    [
+     117.9488,
+     32.5782
+    ],
+    [
+     117.6699,
+     32.7494
+    ],
+    [
+     117.39,
+     32.92
+    ],
+    [
+     117.3396,
+     33.2553
+    ],
+    [
+     117.2888,
+     33.5905
+    ],
+    [
+     117.2376,
+     33.9258
+    ],
+    [
+     117.186,
+     34.261
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  },
+  {
+   "id": "route-yangtze",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese advance up the Yangtze to Wuhan",
+   "line": [
+    [
+     118.779,
+     32.061
+    ],
+    [
+     118.4869,
+     31.8075
+    ],
+    [
+     118.1964,
+     31.5533
+    ],
+    [
+     117.9075,
+     31.2984
+    ],
+    [
+     117.6201,
+     31.0429
+    ],
+    [
+     117.3343,
+     30.7868
+    ],
+    [
+     117.05,
+     30.53
+    ],
+    [
+     116.7864,
+     30.3245
+    ],
+    [
+     116.5238,
+     30.1185
+    ],
+    [
+     116.2624,
+     29.912
+    ],
+    [
+     116.002,
+     29.705
+    ],
+    [
+     115.6637,
+     29.8848
+    ],
+    [
+     115.3241,
+     30.0636
+    ],
+    [
+     114.9833,
+     30.2416
+    ],
+    [
+     114.6413,
+     30.4188
+    ],
+    [
+     114.298,
+     30.595
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  },
+  {
+   "id": "route-gov",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Nationalist government's retreat to Chongqing",
+   "line": [
+    [
+     114.298,
+     30.595
+    ],
+    [
+     113.9236,
+     30.6119
+    ],
+    [
+     113.5491,
+     30.6277
+    ],
+    [
+     113.1745,
+     30.6424
+    ],
+    [
+     112.7998,
+     30.6561
+    ],
+    [
+     112.425,
+     30.6687
+    ],
+    [
+     112.0501,
+     30.6802
+    ],
+    [
+     111.6751,
+     30.6906
+    ],
+    [
+     111.3,
+     30.7
+    ],
+    [
+     110.8861,
+     30.7182
+    ],
+    [
+     110.4721,
+     30.7352
+    ],
+    [
+     110.0579,
+     30.7508
+    ],
+    [
+     109.6436,
+     30.765
+    ],
+    [
+     109.2292,
+     30.778
+    ],
+    [
+     108.8146,
+     30.7897
+    ],
+    [
+     108.4,
+     30.8
+    ],
+    [
+     108.0811,
+     30.5936
+    ],
+    [
+     107.7636,
+     30.3864
+    ],
+    [
+     107.4475,
+     30.1784
+    ],
+    [
+     107.1327,
+     29.9697
+    ],
+    [
+     106.8192,
+     29.7602
+    ],
+    [
+     106.507,
+     29.55
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "china"
+  },
+  {
+   "id": "route-canton",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Japanese approach to Guangzhou",
+   "line": [
+    [
+     114.4,
+     22.6
+    ],
+    [
+     114.1158,
+     22.7333
+    ],
+    [
+     113.8311,
+     22.866
+    ],
+    [
+     113.5458,
+     22.9983
+    ],
+    [
+     113.26,
+     23.13
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  },
+  {
+   "id": "route-ichigo-1",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Ichi-Go: Henan, Hunan and Guangxi",
+   "line": [
+    [
+     114.345,
+     34.795
+    ],
+    [
+     114.3092,
+     34.4672
+    ],
+    [
+     114.2737,
+     34.1393
+    ],
+    [
+     114.2384,
+     33.8115
+    ],
+    [
+     114.2034,
+     33.4836
+    ],
+    [
+     114.1687,
+     33.1558
+    ],
+    [
+     114.1342,
+     32.8279
+    ],
+    [
+     114.1,
+     32.5
+    ],
+    [
+     114.1336,
+     32.1825
+    ],
+    [
+     114.1669,
+     31.865
+    ],
+    [
+     114.2,
+     31.5475
+    ],
+    [
+     114.2329,
+     31.23
+    ],
+    [
+     114.2656,
+     30.9125
+    ],
+    [
+     114.298,
+     30.595
+    ],
+    [
+     114.0715,
+     30.2968
+    ],
+    [
+     113.8463,
+     29.9983
+    ],
+    [
+     113.6225,
+     29.6993
+    ],
+    [
+     113.4,
+     29.4
+    ],
+    [
+     113.2918,
+     29.0999
+    ],
+    [
+     113.1843,
+     28.7997
+    ],
+    [
+     113.0773,
+     28.4994
+    ],
+    [
+     112.971,
+     28.199
+    ],
+    [
+     112.8739,
+     27.8736
+    ],
+    [
+     112.7774,
+     27.5481
+    ],
+    [
+     112.6814,
+     27.2226
+    ],
+    [
+     112.586,
+     26.897
+    ],
+    [
+     112.3133,
+     26.7235
+    ],
+    [
+     112.0413,
+     26.5495
+    ],
+    [
+     111.7703,
+     26.375
+    ],
+    [
+     111.5,
+     26.2
+    ],
+    [
+     111.2551,
+     26.0142
+    ],
+    [
+     111.0109,
+     25.828
+    ],
+    [
+     110.7675,
+     25.6414
+    ],
+    [
+     110.5249,
+     25.4544
+    ],
+    [
+     110.283,
+     25.267
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  },
+  {
+   "id": "jp-north",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Japanese-held North China (approximate)",
+   "area": [
+    [
+     117.5229,
+     39.3441
+    ],
+    [
+     117.6093,
+     39.1126
+    ],
+    [
+     117.5165,
+     38.9447
+    ],
+    [
+     117.242,
+     38.8335
+    ],
+    [
+     117.0122,
+     38.8706
+    ],
+    [
+     116.0469,
+     39.7551
+    ],
+    [
+     115.9995,
+     39.9342
+    ],
+    [
+     116.0454,
+     40.0518
+    ],
+    [
+     116.2884,
+     40.2052
+    ],
+    [
+     116.6022,
+     40.1814
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  },
+  {
+   "id": "jp-central",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Japanese-held lower Yangtze (approximate)",
+   "area": [
+    [
+     121.6176,
+     31.5686
+    ],
+    [
+     121.8082,
+     31.4452
+    ],
+    [
+     121.889,
+     31.2531
+    ],
+    [
+     121.8345,
+     31.0545
+    ],
+    [
+     121.663,
+     30.913
+    ],
+    [
+     121.4296,
+     30.8739
+    ],
+    [
+     120.4755,
+     30.9539
+    ],
+    [
+     118.5222,
+     31.7749
+    ],
+    [
+     118.3757,
+     31.9495
+    ],
+    [
+     118.3561,
+     32.0927
+    ],
+    [
+     118.5133,
+     32.3418
+    ],
+    [
+     118.8356,
+     32.4175
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  },
+  {
+   "id": "jp-south",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Japanese-held Guangzhou area (approximate)",
+   "area": [
+    [
+     113.8354,
+     23.3851
+    ],
+    [
+     114.0454,
+     23.2508
+    ],
+    [
+     114.1383,
+     23.0319
+    ],
+    [
+     114.0834,
+     22.8025
+    ],
+    [
+     113.8998,
+     22.6396
+    ],
+    [
+     113.5653,
+     22.6148
+    ],
+    [
+     113.0474,
+     22.7758
+    ],
+    [
+     112.8694,
+     22.944
+    ],
+    [
+     112.8404,
+     23.2526
+    ],
+    [
+     113.0577,
+     23.4895
+    ],
+    [
+     113.3097,
+     23.5321
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  },
+  {
+   "id": "ccp-base",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Communist base area around Yan'an (approximate)",
+   "area": [
+    [
+     110.4789,
+     36.1283
+    ],
+    [
+     110.5375,
+     35.7889
+    ],
+    [
+     110.3716,
+     35.5665
+    ],
+    [
+     109.9753,
+     35.4508
+    ],
+    [
+     109.5931,
+     35.5948
+    ],
+    [
+     108.4734,
+     37.0391
+    ],
+    [
+     108.4487,
+     37.2982
+    ],
+    [
+     108.6088,
+     37.5248
+    ],
+    [
+     109.0114,
+     37.6496
+    ],
+    [
+     109.4073,
+     37.512
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ccp"
+  },
+  {
+   "id": "jp-ichigo",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Ichi-Go front (approximate)",
+   "area": [
+    [
+     113.0069,
+     26.7469
+    ],
+    [
+     112.7649,
+     26.5253
+    ],
+    [
+     112.5043,
+     26.499
+    ],
+    [
+     112.2134,
+     26.6666
+    ],
+    [
+     112.1396,
+     26.9692
+    ],
+    [
+     113.8618,
+     34.8732
+    ],
+    [
+     114.0717,
+     35.1318
+    ],
+    [
+     114.4442,
+     35.1914
+    ],
+    [
+     114.6968,
+     35.0786
+    ],
+    [
+     114.8372,
+     34.7902
+    ],
+    [
+     114.7583,
+     30.5134
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "japan"
+  }
+ ],
+ "steps": [
+  {
+   "id": "marco-polo",
+   "title": "Marco Polo Bridge",
+   "time": "7-17 July 1937",
+   "narrative": "On the night of 7 July 1937 units of the Japanese China Garrison Army were conducting exercises near Wanping, close to Beiping (Beijing), and demanded entry to the walled town after a soldier was reported missing. The Chinese 29th Army garrison refused, and shots were exchanged. Who fired first is highly contested, and the cause remains unknown. A local ceasefire was agreed on 11 July, but Chiang Kai-shek ordered four Central Army divisions into Hebei and Tokyo approved sending three divisions from Japan. On 17 July Chiang's Lushan Statement said China had reached its limit of endurance, turning a local incident into a national cause.",
+   "positions": {
+    "jn": {
+     "at": [
+      116.294998,
+      39.840007
+     ]
+    },
+    "c29": {
+     "at": [
+      116.15443,
+      39.857993
+     ]
+    }
+   },
+   "date": {
+    "year": 1937,
+    "month": 7,
+    "end": {
+     "year": 1937,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     116.6,
+     39.5
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Marco Polo Bridge incident",
+     "wikidata": "Q219230",
+     "role": "opening clash"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "China Garrison Army",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "29th Army",
+     "show": true
+    },
+    {
+     "name": "Chiang Kai-shek",
+     "wikidata": "Q16574",
+     "role": "Chinese leader"
+    }
+   ],
+   "features": {
+    "marco": {
+     "active": true
+    },
+    "beijing": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "beiping-tianjin",
+   "title": "Beiping and Tianjin fall",
+   "time": "28-30 July 1937",
+   "narrative": "Fighting resumed after the Langfang Incident on 25 July and the Guanganmen Incident on 26 July. On 28 July the Japanese 20th Division and three independent combined brigades attacked the 29th Army. General Song Zheyuan ordered a general withdrawal, so there was little combat inside Beiping, which the Japanese took on 29 July. Most of the intense fighting was at Tianjin, where the Taku Forts fell on 30 July. The army had been ordered not to go beyond the Yongding River, and Tokyo said it wanted Chinese cooperation, not Chinese land. The Tongzhou mutiny of 29 July, in which Chinese soldiers of a Japanese-backed government killed about 200 Japanese and Korean civilians, hardened feeling in Japan.",
+   "positions": {
+    "jn": {
+     "at": [
+      117.206,
+      39.147
+     ]
+    },
+    "c29": {
+     "at": [
+      115.6,
+      38.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jn",
+     "type": "advance",
+     "path": [
+      [
+       116.294998,
+       39.840007
+      ],
+      [
+       116.408,
+       39.904
+      ],
+      [
+       117.206,
+       39.147
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "c29",
+     "type": "retreat",
+     "path": [
+      [
+       116.15443,
+       39.857993
+      ],
+      [
+       115.6,
+       38.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1937,
+    "month": 7,
+    "end": {
+     "year": 1937,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     116.8,
+     39.4
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "beijing": {
+     "state": "captured",
+     "by": "japan"
+    },
+    "tianjin": {
+     "active": true,
+     "state": "captured",
+     "by": "japan"
+    },
+    "jp-north": {
+     "active": true,
+     "area": [
+      [
+       117.5229,
+       39.3441
+      ],
+      [
+       117.6093,
+       39.1126
+      ],
+      [
+       117.5165,
+       38.9447
+      ],
+      [
+       117.242,
+       38.8335
+      ],
+      [
+       117.0122,
+       38.8706
+      ],
+      [
+       116.0469,
+       39.7551
+      ],
+      [
+       115.9995,
+       39.9342
+      ],
+      [
+       116.0454,
+       40.0518
+      ],
+      [
+       116.2884,
+       40.2052
+      ],
+      [
+       116.6022,
+       40.1814
+      ]
+     ]
+    },
+    "route-north-1": {
+     "active": true,
+     "line": [
+      [
+       116.213,
+       39.849
+      ],
+      [
+       116.408,
+       39.904
+      ],
+      [
+       116.6759,
+       39.6523
+      ],
+      [
+       116.9419,
+       39.3999
+      ],
+      [
+       117.206,
+       39.147
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "shanghai",
+   "title": "Battle of Shanghai",
+   "time": "13 August - November 1937",
+   "narrative": "Tokyo had been content with its gains in the north, but on 9 August the shooting of two Japanese officers at Hongqiao airfield, the Oyama Incident, brought a crisis in Shanghai. Chiang Kai-shek concentrated his best troops north of the city to impress its foreign community. Fighting began on 13 August, with trench and urban warfare after Japanese reinforcements landed in the north in late August. China and the Soviet Union signed a non-aggression pact on 21 August, and Soviet aid followed, though the USSR never intervened directly. The Japanese had taken Dachang by 26 October, a landing in Hangzhou Bay on 5 November came behind the Chinese lines, and the Chinese army began a general retreat. Japan committed over 300,000 troops.",
+   "positions": {
+    "jn": {
+     "state": "hidden"
+    },
+    "c29": {
+     "state": "hidden"
+    },
+    "jc": {
+     "at": [
+      121.532105,
+      31.276966
+     ]
+    },
+    "cn": {
+     "at": [
+      121.342791,
+      31.321932
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      121.1,
+      30.72
+     ],
+     "text": "Landing in Hangzhou Bay, 5 Nov",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1937,
+    "month": 8,
+    "end": {
+     "year": 1937,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     120.0,
+     31.5
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "Battle of Shanghai",
+     "wikidata": "Q254599",
+     "role": "main battle"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "shanghai": {
+     "active": true,
+     "state": "captured",
+     "by": "japan"
+    }
+   }
+  },
+  {
+   "id": "north-china",
+   "title": "Taiyuan and the Yellow River",
+   "time": "September - November 1937",
+   "narrative": "While the battle in Shanghai continued, Japanese forces in the north advanced along the railway lines until they reached Jinan and the Yellow River. Together with Mengjiang troops they invaded Taiyuan and the North China area. The Battle of Taiyuan, from September to November 1937, ended in a Japanese victory that took most of Shanxi and the arsenal at Taiyuan, and effectively ended large-scale organised resistance in North China. Under the United Front formed after the Xi'an Incident, Communist-led troops fought alongside Nationalist forces at Taiyuan. By March 1938 the Japanese controlled almost all of North China, though Communist-led rural resistance stayed active.",
+   "positions": {
+    "jn": {
+     "at": [
+      112.542,
+      37.873
+     ]
+    },
+    "ccp": {
+     "at": [
+      112.200215,
+      38.052864
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jn",
+     "type": "advance",
+     "path": [
+      [
+       116.408,
+       39.904
+      ],
+      [
+       115.0,
+       39.0
+      ],
+      [
+       113.6,
+       38.3
+      ],
+      [
+       112.542,
+       37.873
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1937,
+    "month": 9,
+    "end": {
+     "year": 1937,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     118.0,
+     35.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Battle of Taiyuan",
+     "wikidata": "Q709521",
+     "role": "Shanxi campaign"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Chinese Communist Party",
+     "wikidata": "Q17427",
+     "role": "allied in the United Front"
+    }
+   ],
+   "features": {
+    "taiyuan": {
+     "active": true,
+     "state": "captured",
+     "by": "japan"
+    },
+    "jinan": {
+     "active": true
+    },
+    "jp-north": {
+     "area": [
+      [
+       117.6741,
+       36.6378
+      ],
+      [
+       117.5764,
+       36.3988
+      ],
+      [
+       117.4276,
+       36.2797
+      ],
+      [
+       117.2351,
+       36.213
+      ],
+      [
+       116.9239,
+       36.2292
+      ],
+      [
+       112.2695,
+       37.4786
+      ],
+      [
+       112.0333,
+       37.6717
+      ],
+      [
+       112.0055,
+       38.0253
+      ],
+      [
+       112.2119,
+       38.2398
+      ],
+      [
+       116.0887,
+       40.2815
+      ],
+      [
+       116.3161,
+       40.3481
+      ],
+      [
+       116.5594,
+       40.3385
+      ],
+      [
+       116.863,
+       40.1883
+      ],
+      [
+       117.6593,
+       39.4283
+      ],
+      [
+       117.7801,
+       39.2116
+      ]
+     ]
+    },
+    "route-north-2": {
+     "active": true,
+     "line": [
+      [
+       117.206,
+       39.147
+      ],
+      [
+       117.1539,
+       38.8603
+      ],
+      [
+       117.1022,
+       38.5735
+      ],
+      [
+       117.0509,
+       38.2868
+      ],
+      [
+       117.0,
+       38.0
+      ],
+      [
+       117.0289,
+       37.663
+      ],
+      [
+       117.0575,
+       37.326
+      ],
+      [
+       117.0859,
+       36.989
+      ],
+      [
+       117.114,
+       36.652
+      ]
+     ]
+    },
+    "route-north-3": {
+     "active": true,
+     "line": [
+      [
+       116.408,
+       39.904
+      ],
+      [
+       116.0526,
+       39.6796
+      ],
+      [
+       115.6994,
+       39.4541
+      ],
+      [
+       115.3486,
+       39.2276
+      ],
+      [
+       115.0,
+       39.0
+      ],
+      [
+       114.6474,
+       38.8266
+      ],
+      [
+       114.2966,
+       38.6521
+      ],
+      [
+       113.9474,
+       38.4766
+      ],
+      [
+       113.6,
+       38.3
+      ],
+      [
+       113.246,
+       38.1587
+      ],
+      [
+       112.8933,
+       38.0164
+      ],
+      [
+       112.542,
+       37.873
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "nanjing",
+   "title": "Nanjing and the massacre",
+   "time": "December 1937",
+   "narrative": "In November the Japanese began a campaign against Nanjing, the Nationalist capital, which the Army General Staff authorised on 28 November. Japanese forces inflicted heavy casualties on the Chinese soldiers defending the city. From 13 December Japanese troops committed mass murder and tens of thousands of rapes against Chinese civilians, summarily executed thousands of captured Chinese soldiers, and looted and burned the city, destroying more than a third of its buildings. The International Military Tribunal for the Far East estimated at least 200,000 murders and 20,000 rapes; the number killed has been much debated. The Nationalist government re-established itself at Chongqing, its wartime seat until 1945, and on 16 January 1938 Prime Minister Konoe declared that Japan would no longer deal with Chiang's government.",
+   "positions": {
+    "jc": {
+     "at": [
+      118.779,
+      32.061
+     ]
+    },
+    "cn": {
+     "at": [
+      118.694107,
+      32.061
+     ]
+    },
+    "ccp": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "jc",
+     "type": "advance",
+     "path": [
+      [
+       121.532105,
+       31.276966
+      ],
+      [
+       120.59,
+       31.3
+      ],
+      [
+       119.97,
+       31.81
+      ],
+      [
+       118.779,
+       32.061
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "cn",
+     "type": "retreat",
+     "path": [
+      [
+       121.342791,
+       31.321932
+      ],
+      [
+       120.59,
+       31.3
+      ],
+      [
+       119.97,
+       31.81
+      ],
+      [
+       118.694107,
+       32.061
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1937,
+    "month": 12,
+    "end": {
+     "year": 1937,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     119.3,
+     31.9
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Battle of Nanking (1937)",
+     "wikidata": "Q701180",
+     "role": "battle for the capital"
+    },
+    {
+     "name": "Nanjing Massacre",
+     "wikidata": "Q192055",
+     "role": "atrocities after the capture"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "nanjing": {
+     "active": true,
+     "state": "captured",
+     "by": "japan"
+    },
+    "jp-central": {
+     "active": true,
+     "area": [
+      [
+       121.6176,
+       31.5686
+      ],
+      [
+       121.8082,
+       31.4452
+      ],
+      [
+       121.889,
+       31.2531
+      ],
+      [
+       121.8345,
+       31.0545
+      ],
+      [
+       121.663,
+       30.913
+      ],
+      [
+       121.4296,
+       30.8739
+      ],
+      [
+       120.4755,
+       30.9539
+      ],
+      [
+       118.5222,
+       31.7749
+      ],
+      [
+       118.3757,
+       31.9495
+      ],
+      [
+       118.3561,
+       32.0927
+      ],
+      [
+       118.5133,
+       32.3418
+      ],
+      [
+       118.8356,
+       32.4175
+      ]
+     ]
+    },
+    "route-sh-nj": {
+     "active": true,
+     "line": [
+      [
+       121.469,
+       31.232
+      ],
+      [
+       121.1761,
+       31.2553
+      ],
+      [
+       120.8831,
+       31.278
+      ],
+      [
+       120.59,
+       31.3
+      ],
+      [
+       120.3841,
+       31.4703
+      ],
+      [
+       120.1774,
+       31.6403
+      ],
+      [
+       119.97,
+       31.81
+      ],
+      [
+       119.5737,
+       31.8949
+      ],
+      [
+       119.1767,
+       31.9786
+      ],
+      [
+       118.779,
+       32.061
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "xuzhou",
+   "title": "Taierzhuang and Xuzhou",
+   "time": "March - May 1938",
+   "narrative": "After Nanjing, Japanese field commanders escalated the war in Jiangsu to destroy the Chinese forces around Xuzhou, junction of the Jinpu and Longhai railways. They overcame resistance around Bengbu and Teng xian but were halted at Linyi, and were then defeated at Taierzhuang in late March and early April 1938, where night attacks and close fighting offset their advantage in firepower and the Chinese cut their supply lines. It was the first major Chinese victory of the war. Japan then attempted a large pincer movement, but the majority of the Chinese forces, some 200,000 to 300,000 troops in 40 divisions, broke out of the encirclement and retreated to defend Wuhan.",
+   "positions": {
+    "jc": {
+     "state": "hidden",
+     "at": [
+      116.859561,
+      33.631476
+     ]
+    },
+    "cn": {
+     "state": "hidden",
+     "at": [
+      117.731,
+      34.557
+     ]
+    },
+    "jn": {
+     "at": [
+      117.731,
+      34.916728
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jn",
+     "type": "advance",
+     "path": [
+      [
+       117.114,
+       36.652
+      ],
+      [
+       117.731,
+       34.916728
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "jc",
+     "type": "advance",
+     "path": [
+      [
+       118.779,
+       32.061
+      ],
+      [
+       117.39,
+       32.92
+      ],
+      [
+       116.859561,
+       33.631476
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1938,
+    "month": 3,
+    "end": {
+     "year": 1938,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     117.3,
+     34.4
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Battle of Taierzhuang",
+     "wikidata": "Q626796",
+     "role": "Chinese victory"
+    },
+    {
+     "name": "Battle of Xuzhou",
+     "wikidata": "Q709421",
+     "role": "campaign"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "xuzhou": {
+     "active": true
+    },
+    "taierzhuang": {
+     "active": true,
+     "state": "contested"
+    },
+    "route-pincer-n": {
+     "active": true,
+     "line": [
+      [
+       117.114,
+       36.652
+      ],
+      [
+       117.1864,
+       36.3391
+      ],
+      [
+       117.2581,
+       36.0261
+      ],
+      [
+       117.3293,
+       35.7131
+      ],
+      [
+       117.4,
+       35.4
+      ],
+      [
+       117.5111,
+       35.1191
+      ],
+      [
+       117.6214,
+       34.8381
+      ],
+      [
+       117.731,
+       34.557
+      ],
+      [
+       117.458,
+       34.4093
+      ],
+      [
+       117.186,
+       34.261
+      ]
+     ]
+    },
+    "route-pincer-s": {
+     "active": true,
+     "line": [
+      [
+       118.779,
+       32.061
+      ],
+      [
+       118.5033,
+       32.234
+      ],
+      [
+       118.2266,
+       32.4064
+      ],
+      [
+       117.9488,
+       32.5782
+      ],
+      [
+       117.6699,
+       32.7494
+      ],
+      [
+       117.39,
+       32.92
+      ],
+      [
+       117.3396,
+       33.2553
+      ],
+      [
+       117.2888,
+       33.5905
+      ],
+      [
+       117.2376,
+       33.9258
+      ],
+      [
+       117.186,
+       34.261
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "wuhan",
+   "title": "Battle of Wuhan",
+   "time": "June - October 1938",
+   "narrative": "After Xuzhou the Imperial Army committed almost all of its armies in China against Wuhan, then the political, economic and military centre of China, hoping to destroy the National Revolutionary Army and force a peace. It took Kaifeng on 6 June and threatened Zhengzhou, junction of two railways. Some 400,000 Japanese troops faced over a million Chinese troops in the central Yangtze region, whose commanders had learned from Shanghai and Nanjing and checked the Japanese at many points. The Japanese used poison gas and committed atrocities such as the killings at Jiujiang. After four months the Nationalists abandoned Wuhan in October. Both sides suffered tremendous casualties, for Japan its heaviest losses of the war.",
+   "positions": {
+    "jc": {
+     "at": [
+      114.92486,
+      30.684932
+     ]
+    },
+    "jn": {
+     "at": [
+      114.345,
+      34.795
+     ]
+    },
+    "cn": {
+     "at": [
+      114.506953,
+      30.505068
+     ]
+    },
+    "cg": {
+     "at": [
+      114.298,
+      30.595
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jc",
+     "type": "advance",
+     "path": [
+      [
+       118.779,
+       32.061
+      ],
+      [
+       117.05,
+       30.53
+      ],
+      [
+       116.002,
+       29.705
+      ],
+      [
+       114.92486,
+       30.684932
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "jn",
+     "type": "advance",
+     "path": [
+      [
+       117.731,
+       34.557
+      ],
+      [
+       116.0,
+       34.5
+      ],
+      [
+       114.345,
+       34.795
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "cn",
+     "type": "retreat",
+     "path": [
+      [
+       117.186,
+       34.261
+      ],
+      [
+       115.5,
+       33.5
+      ],
+      [
+       114.506953,
+       30.505068
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1938,
+    "month": 6,
+    "end": {
+     "year": 1938,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     115.8,
+     32.4
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Battle of Wuhan",
+     "wikidata": "Q2038907",
+     "role": "largest battle of the war"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "wuhan": {
+     "active": true,
+     "state": "captured",
+     "by": "japan"
+    },
+    "kaifeng": {
+     "active": true,
+     "state": "captured",
+     "by": "japan"
+    },
+    "jiujiang": {
+     "active": true
+    },
+    "jp-north": {
+     "area": [
+      [
+       114.698,
+       34.452
+      ],
+      [
+       114.2824,
+       34.3483
+      ],
+      [
+       113.9061,
+       34.527
+      ],
+      [
+       112.0306,
+       37.676
+      ],
+      [
+       111.9784,
+       37.9399
+      ],
+      [
+       112.212,
+       38.2399
+      ],
+      [
+       116.0887,
+       40.2815
+      ],
+      [
+       116.3161,
+       40.3481
+      ],
+      [
+       116.5594,
+       40.3385
+      ],
+      [
+       116.863,
+       40.1884
+      ],
+      [
+       117.6592,
+       39.4284
+      ],
+      [
+       117.78,
+       39.2116
+      ],
+      [
+       117.6569,
+       36.5417
+      ],
+      [
+       117.463,
+       36.3007
+      ]
+     ]
+    },
+    "jp-central": {
+     "area": [
+      [
+       116.1387,
+       29.3655
+      ],
+      [
+       115.9217,
+       29.3521
+      ],
+      [
+       115.7858,
+       29.3984
+      ],
+      [
+       114.0177,
+       30.3286
+      ],
+      [
+       113.8803,
+       30.585
+      ],
+      [
+       113.9476,
+       30.7914
+      ],
+      [
+       114.1402,
+       30.928
+      ],
+      [
+       118.7286,
+       32.4182
+      ],
+      [
+       118.9192,
+       32.4006
+      ],
+      [
+       121.6176,
+       31.5685
+      ],
+      [
+       121.8495,
+       31.3859
+      ],
+      [
+       121.8859,
+       31.1843
+      ],
+      [
+       121.8345,
+       31.0545
+      ],
+      [
+       121.5884,
+       30.8873
+      ]
+     ]
+    },
+    "route-yangtze": {
+     "active": true,
+     "line": [
+      [
+       118.779,
+       32.061
+      ],
+      [
+       118.4869,
+       31.8075
+      ],
+      [
+       118.1964,
+       31.5533
+      ],
+      [
+       117.9075,
+       31.2984
+      ],
+      [
+       117.6201,
+       31.0429
+      ],
+      [
+       117.3343,
+       30.7868
+      ],
+      [
+       117.05,
+       30.53
+      ],
+      [
+       116.7864,
+       30.3245
+      ],
+      [
+       116.5238,
+       30.1185
+      ],
+      [
+       116.2624,
+       29.912
+      ],
+      [
+       116.002,
+       29.705
+      ],
+      [
+       115.6637,
+       29.8848
+      ],
+      [
+       115.3241,
+       30.0636
+      ],
+      [
+       114.9833,
+       30.2416
+      ],
+      [
+       114.6413,
+       30.4188
+      ],
+      [
+       114.298,
+       30.595
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "canton",
+   "title": "Canton Operation",
+   "time": "12-29 October 1938",
+   "narrative": "About 80 percent of the supplies reaching Chinese forces in the interior from abroad passed through Guangzhou, which was joined by rail to Hong Kong and to Hankou. Japan had blockaded the coast and bombed Guangzhou since 1937, and once Wuhan was committed it could no longer keep the fighting local. The Canton Operation of 12 to 29 October 1938 put about 70,000 Japanese troops, supported by naval forces, against about 80,000 Chinese troops under Yu Hanmou, and ended in a Japanese victory. With Wuhan lost, the Nationalist government and armies retreated to Chongqing. By late 1938 Japan controlled China's main coastal cities and major railway lines.",
+   "positions": {
+    "js": {
+     "at": [
+      113.26,
+      23.13
+     ]
+    },
+    "cg": {
+     "at": [
+      106.507,
+      29.55
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "js",
+     "type": "advance",
+     "path": [
+      [
+       114.4,
+       22.6
+      ],
+      [
+       113.26,
+       23.13
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "cg",
+     "type": "retreat",
+     "path": [
+      [
+       114.298,
+       30.595
+      ],
+      [
+       111.3,
+       30.7
+      ],
+      [
+       108.4,
+       30.8
+      ],
+      [
+       106.507,
+       29.55
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1938,
+    "month": 10,
+    "end": {
+     "year": 1938,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     110.0,
+     28.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Canton Operation",
+     "wikidata": "Q5033913",
+     "role": "seizure of the main supply port"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "guangzhou": {
+     "active": true,
+     "state": "captured",
+     "by": "japan"
+    },
+    "chongqing": {
+     "active": true
+    },
+    "jp-south": {
+     "active": true,
+     "area": [
+      [
+       113.8354,
+       23.3851
+      ],
+      [
+       114.0454,
+       23.2508
+      ],
+      [
+       114.1383,
+       23.0319
+      ],
+      [
+       114.0834,
+       22.8025
+      ],
+      [
+       113.8998,
+       22.6396
+      ],
+      [
+       113.5653,
+       22.6148
+      ],
+      [
+       113.0474,
+       22.7758
+      ],
+      [
+       112.8694,
+       22.944
+      ],
+      [
+       112.8404,
+       23.2526
+      ],
+      [
+       113.0577,
+       23.4895
+      ],
+      [
+       113.3097,
+       23.5321
+      ]
+     ]
+    },
+    "route-gov": {
+     "active": true,
+     "line": [
+      [
+       114.298,
+       30.595
+      ],
+      [
+       113.9236,
+       30.6119
+      ],
+      [
+       113.5491,
+       30.6277
+      ],
+      [
+       113.1745,
+       30.6424
+      ],
+      [
+       112.7998,
+       30.6561
+      ],
+      [
+       112.425,
+       30.6687
+      ],
+      [
+       112.0501,
+       30.6802
+      ],
+      [
+       111.6751,
+       30.6906
+      ],
+      [
+       111.3,
+       30.7
+      ],
+      [
+       110.8861,
+       30.7182
+      ],
+      [
+       110.4721,
+       30.7352
+      ],
+      [
+       110.0579,
+       30.7508
+      ],
+      [
+       109.6436,
+       30.765
+      ],
+      [
+       109.2292,
+       30.778
+      ],
+      [
+       108.8146,
+       30.7897
+      ],
+      [
+       108.4,
+       30.8
+      ],
+      [
+       108.0811,
+       30.5936
+      ],
+      [
+       107.7636,
+       30.3864
+      ],
+      [
+       107.4475,
+       30.1784
+      ],
+      [
+       107.1327,
+       29.9697
+      ],
+      [
+       106.8192,
+       29.7602
+      ],
+      [
+       106.507,
+       29.55
+      ]
+     ]
+    },
+    "route-canton": {
+     "active": true,
+     "line": [
+      [
+       114.4,
+       22.6
+      ],
+      [
+       114.1158,
+       22.7333
+      ],
+      [
+       113.8311,
+       22.866
+      ],
+      [
+       113.5458,
+       22.9983
+      ],
+      [
+       113.26,
+       23.13
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "changsha",
+   "title": "Changsha and the stalemate",
+   "time": "September - December 1939",
+   "narrative": "By 1939 the Nationalist army had withdrawn to the southwest and northwest, and China was divided into Japanese-occupied territory, the Nationalist region and Communist-led areas. The main Chinese aim was to drag out the war of attrition, exhausting Japanese resources while building up China's military capacity. The First Battle of Changsha, from 14 or 17 September to 6 October 1939, was the first of four Japanese attempts to take the city of Changsha in Hunan and ended in a Japanese defeat. The first large Chinese counter-offensive, launched in December 1939, was defeated because of China's low military-industrial capacity and limited experience in modern warfare. Afterwards Chiang could not risk more all-out offensives with his poorly trained and under-equipped armies.",
+   "positions": {
+    "js": {
+     "state": "hidden"
+    },
+    "jc": {
+     "at": [
+      112.971,
+      28.738592
+     ]
+    },
+    "cn": {
+     "at": [
+      112.971,
+      28.199
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jc",
+     "type": "advance",
+     "path": [
+      [
+       114.92486,
+       30.684932
+      ],
+      [
+       113.6,
+       29.7
+      ],
+      [
+       112.971,
+       28.738592
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "cn",
+     "type": "retreat",
+     "path": [
+      [
+       114.298,
+       30.595
+      ],
+      [
+       113.5,
+       29.3
+      ],
+      [
+       112.971,
+       28.199
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1939,
+    "month": 9,
+    "end": {
+     "year": 1939,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     112.5,
+     29.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Battle of Changsha",
+     "wikidata": "Q709333",
+     "role": "Japanese defeat"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "changsha": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "divided-front",
+   "title": "A divided front",
+   "time": "1940 - April 1941",
+   "narrative": "In 1940 the Chinese Red Army launched a major offensive in north China, destroying railways and a major coal mine. Japan struggled to administer and garrison what it held, and set up friendly governments, notably the regime headed by Wang Jingwei, a rival of Chiang within the Kuomintang, which remained unpopular and largely ineffective. The United Front formed after the Xi'an Incident was fraying: the Communists absorbed guerrilla forces behind Japanese lines, open clashes between Nationalists and Communists multiplied, and the New Fourth Army Incident of January 1941 followed. Soviet aid to China halted in April 1941 after the Soviet-Japanese Neutrality Pact.",
+   "positions": {
+    "ccp": {
+     "at": [
+      109.486,
+      36.595
+     ]
+    }
+   },
+   "date": {
+    "year": 1940,
+    "month": 1,
+    "end": {
+     "year": 1941,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     110.0,
+     34.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Chinese Communist Party",
+     "wikidata": "Q17427",
+     "role": "base areas around Yan'an"
+    },
+    {
+     "name": "Kuomintang",
+     "wikidata": "Q31113",
+     "role": "Nationalist government"
+    },
+    {
+     "name": "Wang Jingwei regime",
+     "wikidata": "Q696242",
+     "role": "Japanese-backed government"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "occupier",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "Nationalist China",
+     "show": true
+    }
+   ],
+   "features": {
+    "yanan": {
+     "active": true
+    },
+    "ccp-base": {
+     "active": true,
+     "area": [
+      [
+       110.4789,
+       36.1283
+      ],
+      [
+       110.5375,
+       35.7889
+      ],
+      [
+       110.3716,
+       35.5665
+      ],
+      [
+       109.9753,
+       35.4508
+      ],
+      [
+       109.5931,
+       35.5948
+      ],
+      [
+       108.4734,
+       37.0391
+      ],
+      [
+       108.4487,
+       37.2982
+      ],
+      [
+       108.6088,
+       37.5248
+      ],
+      [
+       109.0114,
+       37.6496
+      ],
+      [
+       109.4073,
+       37.512
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "three-alls",
+   "title": "Three Alls and the wider war",
+   "time": "December 1941 - 1942",
+   "narrative": "By the end of 1941 Japan occupied much of north and coastal China. From 1941 to 1942 it concentrated most of its forces in China against the Communist bases behind its lines, applying the Three Alls Policy of kill all, loot all, burn all, with massacres, deportations, mass rape and forced starvation that killed millions of civilians but only marginally reduced guerrilla activity. After the attack on Pearl Harbor in December 1941 China joined the Allies, and the war became part of the Pacific theatre. Japan seized British Hong Kong that month. The Zhejiang-Jiangxi Campaign, begun on 15 May 1942 after the Doolittle Raid, spread disease; Chinese estimates give as many as 250,000 civilian deaths from it.",
+   "positions": {
+    "jn": {
+     "at": [
+      114.0,
+      38.5
+     ]
+    },
+    "ccp": {
+     "at": [
+      109.65402,
+      36.684932
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jn",
+     "type": "attack",
+     "path": [
+      [
+       112.542,
+       37.873
+      ],
+      [
+       114.0,
+       38.5
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1941,
+    "month": 12,
+    "end": {
+     "year": 1942,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     112.0,
+     32.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Attack on Pearl Harbor",
+     "wikidata": "Q52418",
+     "role": "brought the United States into the war"
+    },
+    {
+     "name": "World War II",
+     "wikidata": "Q362",
+     "role": "the wider war"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "occupier",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "Allied belligerent",
+     "show": true
+    }
+   ],
+   "features": {
+    "hongkong": {
+     "active": true,
+     "state": "captured",
+     "by": "japan"
+    }
+   }
+  },
+  {
+   "id": "burma",
+   "title": "Burma, the Hump and the Ledo Road",
+   "time": "April 1942 - 1943",
+   "narrative": "Sea routes and the Yunnan-Vietnam railway had been closed since 1940, and after the Burma Road closed in 1942 foreign aid was largely limited to what could be flown in over the Hump, until the road reopened as the Ledo Road in 1945. On 16 April 1942, 7,000 British soldiers encircled by the Japanese 33rd Division at Yenangyaung were rescued by the Chinese 38th Division. Chinese forces advanced into northern Burma in late 1943 and besieged Japanese troops at Myitkyina. Chiang was named Allied commander-in-chief in the China theatre in 1942, and Stilwell served for a time as his chief of staff. Their relations soon broke down. Stilwell wanted total control of Chinese troops and an aggressive strategy, while Chiang preferred a patient and less expensive strategy of out-waiting the Japanese. Some historians, such as Barbara Tuchman, put the breakdown largely down to the corruption and inefficiency of the Kuomintang government; others, such as Ray Huang and Hans van de Ven, depict a more complicated situation.",
+   "positions": {
+    "cc": {
+     "at": [
+      94.873,
+      20.461
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "cc",
+     "type": "advance",
+     "path": [
+      [
+       102.706,
+       25.043
+      ],
+      [
+       99.5,
+       24.5
+      ],
+      [
+       97.7,
+       22.9
+      ],
+      [
+       94.873,
+       20.461
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      102.110417,
+      25.582592
+     ],
+     "text": "Air supply over the Hump",
+     "kind": "label"
+    }
+   ],
+   "date": {
+    "year": 1942,
+    "month": 4,
+    "end": {
+     "year": 1943,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     99.0,
+     23.0
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Burma campaign",
+     "wikidata": "Q221519",
+     "role": "theatre"
+    },
+    {
+     "name": "Joseph Stilwell",
+     "wikidata": "Q346551",
+     "role": "chief of staff to Chiang"
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "supplied by air over the Hump",
+     "show": true
+    }
+   ],
+   "features": {
+    "kunming": {
+     "active": true
+    },
+    "myitkyina": {
+     "active": true
+    },
+    "yenangyaung": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ichigo-hunan",
+   "title": "Ichi-Go: Henan and Hunan",
+   "time": "April - August 1944",
+   "narrative": "In April 1944 Japan began Operation Ichi-Go, the largest campaign of the war, mobilising 500,000 troops, 100,000 horses, 1,500 artillery pieces and 800 tanks. Its two aims were to open a land route to French Indochina and to capture the air bases in southeast China from which American bombers attacked Japan and its shipping. The operation consisted of three battles, in Henan, Hunan and Guangxi, and advanced along the railway lines against poorly supplied and unprepared Chinese armies. In Hunan the fighting included Changsha and the defence of Hengyang, from 23 June to 8 August 1944; Hengyang fell, but Japanese casualties there exceeded the total number of its Chinese defenders.",
+   "positions": {
+    "cc": {
+     "state": "hidden"
+    },
+    "jx": {
+     "at": [
+      112.586,
+      26.897
+     ]
+    },
+    "cn": {
+     "at": [
+      112.555748,
+      26.897
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jx",
+     "type": "advance",
+     "path": [
+      [
+       114.345,
+       34.795
+      ],
+      [
+       114.1,
+       32.5
+      ],
+      [
+       114.298,
+       30.595
+      ],
+      [
+       113.4,
+       29.4
+      ],
+      [
+       112.971,
+       28.199
+      ],
+      [
+       112.586,
+       26.897
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 4,
+    "end": {
+     "year": 1944,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     112.5,
+     31.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Operation Ichi-Go",
+     "wikidata": "Q696448",
+     "role": "Japanese offensive"
+    },
+    {
+     "name": "Defense of Hengyang",
+     "wikidata": "Q5251446",
+     "role": "siege in Hunan"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "hengyang": {
+     "active": true,
+     "state": "captured",
+     "by": "japan"
+    },
+    "zhengzhou": {
+     "active": true
+    },
+    "jp-ichigo": {
+     "active": true,
+     "area": [
+      [
+       113.0069,
+       26.7469
+      ],
+      [
+       112.7649,
+       26.5253
+      ],
+      [
+       112.5043,
+       26.499
+      ],
+      [
+       112.2134,
+       26.6666
+      ],
+      [
+       112.1396,
+       26.9692
+      ],
+      [
+       113.8618,
+       34.8732
+      ],
+      [
+       114.0717,
+       35.1318
+      ],
+      [
+       114.4442,
+       35.1914
+      ],
+      [
+       114.6968,
+       35.0786
+      ],
+      [
+       114.8372,
+       34.7902
+      ],
+      [
+       114.7583,
+       30.5134
+      ]
+     ]
+    },
+    "route-ichigo-1": {
+     "active": true,
+     "line": [
+      [
+       114.345,
+       34.795
+      ],
+      [
+       114.3092,
+       34.4672
+      ],
+      [
+       114.2737,
+       34.1393
+      ],
+      [
+       114.2384,
+       33.8115
+      ],
+      [
+       114.2034,
+       33.4836
+      ],
+      [
+       114.1687,
+       33.1558
+      ],
+      [
+       114.1342,
+       32.8279
+      ],
+      [
+       114.1,
+       32.5
+      ],
+      [
+       114.1336,
+       32.1825
+      ],
+      [
+       114.1669,
+       31.865
+      ],
+      [
+       114.2,
+       31.5475
+      ],
+      [
+       114.2329,
+       31.23
+      ],
+      [
+       114.2656,
+       30.9125
+      ],
+      [
+       114.298,
+       30.595
+      ],
+      [
+       114.0715,
+       30.2968
+      ],
+      [
+       113.8463,
+       29.9983
+      ],
+      [
+       113.6225,
+       29.6993
+      ],
+      [
+       113.4,
+       29.4
+      ],
+      [
+       113.2918,
+       29.0999
+      ],
+      [
+       113.1843,
+       28.7997
+      ],
+      [
+       113.0773,
+       28.4994
+      ],
+      [
+       112.971,
+       28.199
+      ],
+      [
+       112.8739,
+       27.8736
+      ],
+      [
+       112.7774,
+       27.5481
+      ],
+      [
+       112.6814,
+       27.2226
+      ],
+      [
+       112.586,
+       26.897
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "ichigo-guangxi",
+   "title": "Ichi-Go: Guilin and Liuzhou",
+   "time": "August - December 1944",
+   "narrative": "In August the Japanese 11th and 23rd Armies attacked toward Guilin and Liuzhou. Only about 20,000 Chinese troops, mostly remnants from Hengyang, were at Guilin when the assault began on 1 November, under the command of Bai Chongxi. After ten days of fighting the Japanese took Guilin and Liuzhou on the same day, and by 24 November held 75 counties in Guangxi. In late November the advance slowed about 300 miles from Chongqing. Ichi-Go took the American air bases and established a potential railway corridor from Manchukuo to Hanoi, but too late to affect the war's outcome; the poorly supplied Chinese armies lost large swathes of territory. By the end of 1944 Chinese troops under Sun Li-jen from India and under Wei Lihuang from Yunnan joined at Mong-Yu, driving the Japanese out of north Burma.",
+   "positions": {
+    "jx": {
+     "at": [
+      110.283,
+      25.267
+     ]
+    },
+    "cn": {
+     "at": [
+      110.243222,
+      25.267
+     ]
+    },
+    "cc": {
+     "at": [
+      98.0,
+      24.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "jx",
+     "type": "advance",
+     "path": [
+      [
+       112.586,
+       26.897
+      ],
+      [
+       111.5,
+       26.2
+      ],
+      [
+       110.283,
+       25.267
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "cn",
+     "type": "retreat",
+     "path": [
+      [
+       112.555748,
+       26.897
+      ],
+      [
+       111.5,
+       26.2
+      ],
+      [
+       110.243222,
+       25.267
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "cc",
+     "type": "advance",
+     "path": [
+      [
+       97.4,
+       25.383
+      ],
+      [
+       97.7,
+       24.7
+      ],
+      [
+       98.0,
+       24.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1944,
+    "month": 8,
+    "end": {
+     "year": 1944,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     108.5,
+     28.0
+    ],
+    "zoom": 4.8
+   },
+   "entities": [
+    {
+     "name": "Battle of Guilin-Liuzhou",
+     "wikidata": "Q700646",
+     "role": "third phase of Ichi-Go"
+    },
+    {
+     "name": "Operation Ichi-Go",
+     "wikidata": "Q696448",
+     "role": "Japanese offensive"
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "guilin": {
+     "active": true,
+     "state": "captured",
+     "by": "japan"
+    },
+    "jp-ichigo": {
+     "area": [
+      [
+       110.5619,
+       24.9513
+      ],
+      [
+       110.3183,
+       24.8637
+      ],
+      [
+       110.0627,
+       24.9149
+      ],
+      [
+       109.8825,
+       25.0873
+      ],
+      [
+       109.8606,
+       25.3999
+      ],
+      [
+       113.8858,
+       34.9409
+      ],
+      [
+       114.1504,
+       35.1667
+      ],
+      [
+       114.5327,
+       35.1693
+      ],
+      [
+       114.7561,
+       35.0183
+      ],
+      [
+       114.837,
+       34.7903
+      ],
+      [
+       114.7316,
+       30.4394
+      ],
+      [
+       112.9705,
+       26.6827
+      ]
+     ]
+    },
+    "route-ichigo-1": {
+     "line": [
+      [
+       114.345,
+       34.795
+      ],
+      [
+       114.3092,
+       34.4672
+      ],
+      [
+       114.2737,
+       34.1393
+      ],
+      [
+       114.2384,
+       33.8115
+      ],
+      [
+       114.2034,
+       33.4836
+      ],
+      [
+       114.1687,
+       33.1558
+      ],
+      [
+       114.1342,
+       32.8279
+      ],
+      [
+       114.1,
+       32.5
+      ],
+      [
+       114.1336,
+       32.1825
+      ],
+      [
+       114.1669,
+       31.865
+      ],
+      [
+       114.2,
+       31.5475
+      ],
+      [
+       114.2329,
+       31.23
+      ],
+      [
+       114.2656,
+       30.9125
+      ],
+      [
+       114.298,
+       30.595
+      ],
+      [
+       114.0715,
+       30.2968
+      ],
+      [
+       113.8463,
+       29.9983
+      ],
+      [
+       113.6225,
+       29.6993
+      ],
+      [
+       113.4,
+       29.4
+      ],
+      [
+       113.2918,
+       29.0999
+      ],
+      [
+       113.1843,
+       28.7997
+      ],
+      [
+       113.0773,
+       28.4994
+      ],
+      [
+       112.971,
+       28.199
+      ],
+      [
+       112.8739,
+       27.8736
+      ],
+      [
+       112.7774,
+       27.5481
+      ],
+      [
+       112.6814,
+       27.2226
+      ],
+      [
+       112.586,
+       26.897
+      ],
+      [
+       112.3133,
+       26.7235
+      ],
+      [
+       112.0413,
+       26.5495
+      ],
+      [
+       111.7703,
+       26.375
+      ],
+      [
+       111.5,
+       26.2
+      ],
+      [
+       111.2551,
+       26.0142
+      ],
+      [
+       111.0109,
+       25.828
+      ],
+      [
+       110.7675,
+       25.6414
+      ],
+      [
+       110.5249,
+       25.4544
+      ],
+      [
+       110.283,
+       25.267
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "manchuria",
+   "title": "Soviet entry and capitulation",
+   "time": "August 1945",
+   "narrative": "The Japanese received the Soviet declaration of war an hour before midnight on 8 August 1945, and the invasion of Manchuria began just after midnight. The Kwantung Army there, over a million men but short of armour, artillery and air support, was destroyed by the Soviets. Emperor Hirohito announced the capitulation to the Allies on 15 August. Throughout the war Japan had won tactical successes, seized most of China's industrial capacity and occupied most major cities, but the occupation was costly, at about 50,000 military deaths and 200,000 wounded each year, and it did not achieve its strategic aims. Manchukuo, the state set up in 1932, ended with the war.",
+   "positions": {
+    "jx": {
+     "state": "hidden"
+    },
+    "ru": {
+     "at": [
+      125.243134,
+      43.884
+     ]
+    },
+    "ru2": {
+     "at": [
+      125.392866,
+      43.884
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru",
+     "type": "advance",
+     "path": [
+      [
+       117.349,
+       47.197
+      ],
+      [
+       119.937,
+       47.171
+      ],
+      [
+       122.087,
+       46.07
+      ],
+      [
+       125.243134,
+       43.884
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ru2",
+     "type": "advance",
+     "path": [
+      [
+       133.735,
+       45.934
+      ],
+      [
+       131.871,
+       45.545
+      ],
+      [
+       129.611,
+       44.579
+      ],
+      [
+       126.544,
+       43.835
+      ],
+      [
+       125.392866,
+       43.884
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 8,
+    "end": {
+     "year": 1945,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     122.0,
+     40.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Soviet invasion of Manchuria",
+     "wikidata": "Q6165880",
+     "role": "Soviet offensive"
+    },
+    {
+     "name": "Red Army",
+     "wikidata": "Q251395",
+     "role": "attacker in Manchuria"
+    },
+    {
+     "name": "Manchukuo",
+     "wikidata": "Q30623",
+     "role": "Japanese puppet state",
+     "show": true
+    },
+    {
+     "name": "Empire of Japan",
+     "wikidata": "Q188712",
+     "role": "capitulated",
+     "show": true
+    }
+   ],
+   "features": {
+    "changchun": {
+     "active": true
+    },
+    "guilin": {
+     "state": "held",
+     "by": "china"
+    },
+    "jp-ichigo": {
+     "area": [
+      [
+       113.0069,
+       26.7469
+      ],
+      [
+       112.7649,
+       26.5253
+      ],
+      [
+       112.5043,
+       26.499
+      ],
+      [
+       112.2134,
+       26.6666
+      ],
+      [
+       112.1396,
+       26.9692
+      ],
+      [
+       113.8618,
+       34.8732
+      ],
+      [
+       114.0717,
+       35.1318
+      ],
+      [
+       114.4442,
+       35.1914
+      ],
+      [
+       114.6968,
+       35.0786
+      ],
+      [
+       114.8372,
+       34.7902
+      ],
+      [
+       114.7583,
+       30.5134
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "surrender",
+   "title": "Surrender at Nanjing",
+   "time": "2-9 September 1945",
+   "narrative": "The formal surrender was signed aboard USS Missouri on 2 September 1945, with the Chinese general Hsu Yung-chang among the Allied commanders present. General MacArthur ordered Japanese forces in China outside Manchuria, in Taiwan and in French Indochina north of 16 degrees north to surrender to Chiang Kai-shek, and the troops in China formally surrendered at Nanjing on 9 September at 9 a.m., an hour, day and month chosen for the number nine. There General Yasuji Okamura signed the surrender document, and Kuomintang General He Yingqin accepted it. Chiang relied on American transport to move Nationalist troops into formerly occupied areas, where corruption and looting fed views of a botched liberation. He also left Japanese and puppet-regime troops on duty in some areas to keep them from surrendering to the Communists.",
+   "positions": {
+    "ru": {
+     "state": "hidden"
+    },
+    "ru2": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      118.779,
+      32.061
+     ],
+     "text": "Japanese forces in China surrender, 9 Sep 1945",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1945,
+    "month": 9,
+    "end": {
+     "year": 1945,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     114.0,
+     32.0
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "Republic of China",
+     "wikidata": "Q13426199",
+     "role": "received the surrender",
+     "show": true
+    },
+    {
+     "name": "Chiang Kai-shek",
+     "wikidata": "Q16574",
+     "role": "Japanese forces in China ordered to surrender to him"
+    },
+    {
+     "name": "Chinese Communist Party",
+     "wikidata": "Q17427",
+     "role": "rival claimant to the occupied areas"
+    }
+   ],
+   "features": {
+    "nanjing": {
+     "state": "held"
+    }
+   }
+  }
+ ]
+}

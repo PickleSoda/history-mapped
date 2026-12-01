@@ -1,0 +1,2790 @@
+{
+ "schema": 3,
+ "slug": "paraguayan-war",
+ "kind": "war",
+ "entity": {
+  "name": "Paraguayan War",
+  "wikidata": "Q58947"
+ },
+ "title": "The Paraguayan War, 1864–1870",
+ "date_label": "1864–1870",
+ "year": 1864,
+ "period": {
+  "start": {
+   "year": 1864,
+   "month": 11
+  },
+  "end": {
+   "year": 1870,
+   "month": 3
+  }
+ },
+ "camera": {
+  "center": [
+   -57.0,
+   -25.5
+  ],
+  "zoom": 4.2
+ },
+ "intro": "The Paraguayan War, or War of the Triple Alliance, was fought between Paraguay and the alliance of Brazil, Argentina and Uruguay from 1864 to 1870, and was the deadliest inter-state war in Latin American history. It grew out of the Uruguayan War and began in late 1864, when Paraguay's president Francisco Solano López broke with Brazil, invaded Brazil's Mato Grosso in December and then attacked Argentina's Corrientes in April 1865. Allied command passed from Bartolomé Mitre to the Marquess of Caxias, and the armies went up the Paraguay River past Humaitá to Asunción. López then fought a guerrilla war in the hills until he was killed on 1 March 1870. Paraguay lost huge numbers of people and about 40 percent of its claimed territory.",
+ "outcome": "Allied victory: López killed on 1 March 1870, Paraguay occupied until 1876 and stripped of much of its claimed land.",
+ "uncertainty": "Paraguay's losses are hotly disputed and may never be known. Estimates of its pre-war population range from 300,000 to 1,337,000; its losses run from a possible low of 21,000, 7 percent of the population (Vera Blinn Reber, 1988), to as much as 69 percent of the pre-war population (Thomas Whigham and Barbara Potthast, 1999), and another estimate gives about 300,000 dead out of 500,000 to 525,000 inhabitants. Paraguay's losses are also put at likely 175,000 to 300,000 soldiers and civilians, and the dead of the whole war at 150,000 to 500,000. At Tuyutí Paraguay is given more than 12,000 casualties against 6,000 Allied; George Thompson, a colonel in the Paraguayan army who fought there, gave 6,000 Paraguayan dead and 7,000 wounded against more than 8,000 Allied killed and wounded, and Barreto 6,500 Paraguayans killed against 3,647 Allied casualties. At Curupayty the Allies are given over 8,000 casualties against no more than 250 Paraguayan losses in one account, and around 20 percent of almost 20,000 attackers lost against fewer than a hundred Paraguayans in another. The Second Battle of Tuyutí is dated 3 November 1867 in one account and 7 November 1867 in another, and Flores' death to 1867 in one account and 19 February 1868 in another. All marching and river routes, the Allied assembly at Concordia, the Mato Grosso occupation hull, the point of Humaitá's fort, and the Cerro Corá site are reconstructed or approximate. Unit positions are schematic.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Paraguayan units and areas",
+   "style": "fill"
+  },
+  {
+   "swatch": "#15803d",
+   "label": "Allied units and areas",
+   "style": "fill"
+  },
+  {
+   "swatch": "#475569",
+   "label": "Marches and river routes (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Paraguayan War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Paraguayan_War",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Riachuelo — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Riachuelo",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Tuyutí — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Tuyutí",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Curupayty — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Curupayty",
+   "kind": "web"
+  },
+  {
+   "title": "Venancio Flores — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Venancio_Flores",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Lomas Valentinas — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Lomas_Valentinas",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "py",
+   "name": "Paraguay",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Paraguay",
+    "wikidata": "Q733"
+   }
+  },
+  {
+   "id": "al",
+   "name": "Triple Alliance",
+   "color": "#15803d",
+   "polity": {
+    "name": "Empire of Brazil",
+    "wikidata": "Q217230"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "py-n",
+   "side": "py",
+   "kind": "army",
+   "label": "Barrios' northern force"
+  },
+  {
+   "id": "py-s",
+   "side": "py",
+   "kind": "army",
+   "label": "Column in southern Mato Grosso"
+  },
+  {
+   "id": "py-fleet",
+   "side": "py",
+   "kind": "fleet",
+   "label": "Paraguayan squadron"
+  },
+  {
+   "id": "py-corr",
+   "side": "py",
+   "kind": "army",
+   "label": "Robles' army"
+  },
+  {
+   "id": "py-e",
+   "side": "py",
+   "kind": "army",
+   "label": "Estigarribia's force"
+  },
+  {
+   "id": "py-main",
+   "side": "py",
+   "kind": "army",
+   "label": "López and the main army"
+  },
+  {
+   "id": "al-army",
+   "side": "al",
+   "kind": "army",
+   "label": "Allied army"
+  },
+  {
+   "id": "br-fleet",
+   "side": "al",
+   "kind": "fleet",
+   "label": "Brazilian fleet"
+  }
+ ],
+ "features": [
+  {
+   "id": "asuncion",
+   "kind": "city",
+   "label": "Asunción",
+   "at": [
+    -57.634,
+    -25.28
+   ],
+   "active": false,
+   "entity": {
+    "name": "Asunción",
+    "wikidata": "Q2933"
+   }
+  },
+  {
+   "id": "buenos-aires",
+   "kind": "city",
+   "label": "Buenos Aires",
+   "at": [
+    -58.382,
+    -34.6
+   ],
+   "active": false,
+   "entity": {
+    "name": "Buenos Aires",
+    "wikidata": "Q1486"
+   }
+  },
+  {
+   "id": "coimbra",
+   "kind": "town",
+   "label": "Fort Coimbra",
+   "at": [
+    -57.792,
+    -19.92
+   ],
+   "active": false,
+   "entity": {
+    "name": "Fort Coimbra"
+   }
+  },
+  {
+   "id": "corumba",
+   "kind": "town",
+   "label": "Corumbá",
+   "at": [
+    -57.651,
+    -19.001
+   ],
+   "active": false,
+   "entity": {
+    "name": "Corumbá"
+   }
+  },
+  {
+   "id": "corrientes",
+   "kind": "city",
+   "label": "Corrientes",
+   "at": [
+    -58.831,
+    -27.469
+   ],
+   "active": false,
+   "entity": {
+    "name": "Corrientes"
+   }
+  },
+  {
+   "id": "sao-borja",
+   "kind": "town",
+   "label": "São Borja",
+   "at": [
+    -56.004,
+    -28.659
+   ],
+   "active": false,
+   "entity": {
+    "name": "São Borja"
+   }
+  },
+  {
+   "id": "uruguaiana",
+   "kind": "town",
+   "label": "Uruguaiana",
+   "at": [
+    -57.087,
+    -29.756
+   ],
+   "active": false,
+   "entity": {
+    "name": "Uruguaiana"
+   }
+  },
+  {
+   "id": "humaita",
+   "kind": "town",
+   "label": "Humaitá",
+   "at": [
+    -58.507,
+    -27.069
+   ],
+   "active": false,
+   "entity": {
+    "name": "Humaitá"
+   }
+  },
+  {
+   "id": "riachuelo",
+   "kind": "site",
+   "label": "Riachuelo, 11 June 1865",
+   "at": [
+    -58.839,
+    -27.562
+   ],
+   "entity": {
+    "name": "Battle of Riachuelo",
+    "wikidata": "Q2236812"
+   },
+   "active": false
+  },
+  {
+   "id": "tuyuti",
+   "kind": "site",
+   "label": "Tuyutí, 24 May 1866",
+   "at": [
+    -58.548,
+    -27.204
+   ],
+   "entity": {
+    "name": "Battle of Tuyutí",
+    "wikidata": "Q3307845"
+   },
+   "active": false
+  },
+  {
+   "id": "curupayty",
+   "kind": "site",
+   "label": "Curupayty, 22 September 1866",
+   "at": [
+    -58.574,
+    -27.113
+   ],
+   "entity": {
+    "name": "Battle of Curupaity",
+    "wikidata": "Q2305019"
+   },
+   "active": false
+  },
+  {
+   "id": "lomas",
+   "kind": "site",
+   "label": "Lomas Valentinas, December 1868",
+   "at": [
+    -57.5175,
+    -25.591
+   ],
+   "entity": {
+    "name": "Battle of Lomas Valentinas",
+    "wikidata": "Q5722546"
+   },
+   "active": false
+  },
+  {
+   "id": "cerro-cora",
+   "kind": "site",
+   "label": "Cerro Corá, 1 March 1870",
+   "at": [
+    -55.97,
+    -22.63
+   ],
+   "entity": {
+    "name": "Battle of Cerro Corá"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-n",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Paraguayan advance up the river, 1864",
+   "line": [
+    [
+     -57.634,
+     -25.28
+    ],
+    [
+     -57.6059,
+     -24.9867
+    ],
+    [
+     -57.5779,
+     -24.6933
+    ],
+    [
+     -57.55,
+     -24.4
+    ],
+    [
+     -57.5142,
+     -24.069
+    ],
+    [
+     -57.4785,
+     -23.738
+    ],
+    [
+     -57.443,
+     -23.407
+    ],
+    [
+     -57.5352,
+     -23.1257
+    ],
+    [
+     -57.6269,
+     -22.8444
+    ],
+    [
+     -57.7183,
+     -22.563
+    ],
+    [
+     -57.8093,
+     -22.2815
+    ],
+    [
+     -57.9,
+     -22.0
+    ],
+    [
+     -57.8833,
+     -21.6667
+    ],
+    [
+     -57.8666,
+     -21.3333
+    ],
+    [
+     -57.85,
+     -21.0
+    ],
+    [
+     -57.8354,
+     -20.73
+    ],
+    [
+     -57.8209,
+     -20.46
+    ],
+    [
+     -57.8064,
+     -20.19
+    ],
+    [
+     -57.792,
+     -19.92
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-s",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Paraguayan squadron to Corrientes, 1865",
+   "line": [
+    [
+     -57.634,
+     -25.28
+    ],
+    [
+     -57.7168,
+     -25.59
+    ],
+    [
+     -57.8,
+     -25.9
+    ],
+    [
+     -57.9667,
+     -26.2195
+    ],
+    [
+     -58.1344,
+     -26.5389
+    ],
+    [
+     -58.303,
+     -26.858
+    ],
+    [
+     -58.4512,
+     -27.0791
+    ],
+    [
+     -58.6,
+     -27.3
+    ],
+    [
+     -58.831,
+     -27.469
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-a",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Allied army to the front, 1865–66",
+   "line": [
+    [
+     -58.382,
+     -34.6
+    ],
+    [
+     -58.3404,
+     -34.2434
+    ],
+    [
+     -58.2992,
+     -33.8868
+    ],
+    [
+     -58.2584,
+     -33.5301
+    ],
+    [
+     -58.2178,
+     -33.1735
+    ],
+    [
+     -58.1776,
+     -32.8168
+    ],
+    [
+     -58.1378,
+     -32.4601
+    ],
+    [
+     -58.0982,
+     -32.1034
+    ],
+    [
+     -58.059,
+     -31.7467
+    ],
+    [
+     -58.02,
+     -31.39
+    ],
+    [
+     -58.0901,
+     -31.0634
+    ],
+    [
+     -58.1596,
+     -30.7369
+    ],
+    [
+     -58.2287,
+     -30.4102
+    ],
+    [
+     -58.2974,
+     -30.0836
+    ],
+    [
+     -58.3656,
+     -29.7569
+    ],
+    [
+     -58.4333,
+     -29.4301
+    ],
+    [
+     -58.5006,
+     -29.1033
+    ],
+    [
+     -58.5675,
+     -28.7765
+    ],
+    [
+     -58.634,
+     -28.4497
+    ],
+    [
+     -58.7001,
+     -28.1228
+    ],
+    [
+     -58.7657,
+     -27.7959
+    ],
+    [
+     -58.831,
+     -27.469
+    ],
+    [
+     -58.6,
+     -27.3
+    ],
+    [
+     -58.548,
+     -27.204
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-e",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Estigarribia into Rio Grande do Sul, 1865",
+   "line": [
+    [
+     -55.867,
+     -27.338
+    ],
+    [
+     -55.9009,
+     -27.6683
+    ],
+    [
+     -55.9351,
+     -27.9985
+    ],
+    [
+     -55.9694,
+     -28.3288
+    ],
+    [
+     -56.004,
+     -28.659
+    ],
+    [
+     -56.2188,
+     -28.8791
+    ],
+    [
+     -56.4344,
+     -29.0988
+    ],
+    [
+     -56.651,
+     -29.3182
+    ],
+    [
+     -56.8685,
+     -29.5373
+    ],
+    [
+     -57.087,
+     -29.756
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-f",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Caxias' flank march and the Pikysyry maneuver, 1867–68",
+   "line": [
+    [
+     -58.548,
+     -27.204
+    ],
+    [
+     -58.25,
+     -27.15
+    ],
+    [
+     -58.4,
+     -26.95
+    ],
+    [
+     -58.303,
+     -26.858
+    ],
+    [
+     -58.1511,
+     -26.5791
+    ],
+    [
+     -58.0,
+     -26.3
+    ],
+    [
+     -57.8497,
+     -26.1001
+    ],
+    [
+     -57.7,
+     -25.9
+    ],
+    [
+     -57.85,
+     -25.7
+    ],
+    [
+     -57.7,
+     -25.52
+    ],
+    [
+     -57.569,
+     -25.505
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-h",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Pursuit through the hills, 1869–70",
+   "line": [
+    [
+     -57.634,
+     -25.28
+    ],
+    [
+     -57.3382,
+     -25.3723
+    ],
+    [
+     -57.042,
+     -25.464
+    ],
+    [
+     -56.9326,
+     -25.1714
+    ],
+    [
+     -56.8237,
+     -24.8786
+    ],
+    [
+     -56.7153,
+     -24.5858
+    ],
+    [
+     -56.6074,
+     -24.293
+    ],
+    [
+     -56.5,
+     -24.0
+    ],
+    [
+     -56.3931,
+     -23.7261
+    ],
+    [
+     -56.2867,
+     -23.4522
+    ],
+    [
+     -56.1807,
+     -23.1782
+    ],
+    [
+     -56.0751,
+     -22.9041
+    ],
+    [
+     -55.97,
+     -22.63
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "mt-occ",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Paraguayan hold on Mato Grosso",
+   "area": [
+    [
+     -55.468,
+     -21.2905
+    ],
+    [
+     -55.6752,
+     -21.4914
+    ],
+    [
+     -55.9745,
+     -21.4938
+    ],
+    [
+     -58.063,
+     -20.1742
+    ],
+    [
+     -58.1427,
+     -20.0642
+    ],
+    [
+     -58.1705,
+     -19.8679
+    ],
+    [
+     -58.0274,
+     -18.9493
+    ],
+    [
+     -57.9232,
+     -18.7499
+    ],
+    [
+     -57.7152,
+     -18.6465
+    ],
+    [
+     -54.8152,
+     -18.1516
+    ],
+    [
+     -54.6701,
+     -18.1524
+    ],
+    [
+     -54.4793,
+     -18.2484
+    ],
+    [
+     -54.3746,
+     -18.4278
+    ],
+    [
+     -54.3902,
+     -18.6324
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "py"
+  }
+ ],
+ "steps": [
+  {
+   "id": "outbreak",
+   "title": "Paraguay strikes first",
+   "time": "November–December 1864",
+   "narrative": "The war grew out of a quarrel over Uruguay, where Brazil intervened in the Uruguayan War against the Blanco government that Paraguay's president Francisco Solano López favoured. On 12 November 1864 the Paraguayan ship Tacuarí caught the Brazilian ship Marquês de Olinda near Concepción and ordered her back to Asunción, where all on board were arrested, and Paraguay broke off relations with Brazil. In December two Paraguayan columns went north from the river port of Concepción into the Brazilian province of Mato Grosso, one carried by a river squadron and one overland.",
+   "positions": {
+    "py-n": {
+     "at": [
+      -57.443,
+      -23.407
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "py-n",
+     "type": "sail",
+     "path": [
+      [
+       -57.634,
+       -25.28
+      ],
+      [
+       -57.55,
+       -24.4
+      ],
+      [
+       -57.443,
+       -23.407
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1864,
+    "month": 11,
+    "end": {
+     "year": 1864,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -57.5,
+     -22.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Paraguay",
+     "wikidata": "Q733",
+     "role": "attacker",
+     "show": true
+    },
+    {
+     "name": "Empire of Brazil",
+     "wikidata": "Q217230",
+     "role": "defender",
+     "show": true
+    },
+    {
+     "name": "Francisco Solano López",
+     "wikidata": "Q37677",
+     "role": "president of Paraguay"
+    },
+    {
+     "name": "Uruguayan War",
+     "wikidata": "Q3042463",
+     "role": "the quarrel that set off the war"
+    }
+   ],
+   "features": {
+    "asuncion": {
+     "active": true
+    },
+    "route-n": {
+     "active": true,
+     "line": [
+      [
+       -57.634,
+       -25.28
+      ],
+      [
+       -57.6059,
+       -24.9867
+      ],
+      [
+       -57.5779,
+       -24.6933
+      ],
+      [
+       -57.55,
+       -24.4
+      ],
+      [
+       -57.5142,
+       -24.069
+      ],
+      [
+       -57.4785,
+       -23.738
+      ],
+      [
+       -57.443,
+       -23.407
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "coimbra",
+   "title": "Fort Coimbra falls",
+   "time": "December 1864 – January 1865",
+   "narrative": "The northern Paraguayan force of 3,248 men under Vicente Barrios, carried up the Paraguay River by a squadron under Pedro Ignacio Meza, attacked Fort Coimbra on 27 December. Its 154 defenders under Hermenegildo Portocarrero held for three days, then slipped away upriver on the gunboat Anhambaí when their ammunition ran out. The Paraguayans took the fort and went on to seize Albuquerque, Tage and Corumbá in January 1865.",
+   "positions": {
+    "py-n": {
+     "at": [
+      -57.792,
+      -19.92
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "py-n",
+     "type": "sail",
+     "path": [
+      [
+       -57.443,
+       -23.407
+      ],
+      [
+       -57.9,
+       -22.0
+      ],
+      [
+       -57.85,
+       -21.0
+      ],
+      [
+       -57.792,
+       -19.92
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1864,
+    "month": 12,
+    "end": {
+     "year": 1865,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     -57.7,
+     -20.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Paraguay",
+     "wikidata": "Q733",
+     "show": true
+    },
+    {
+     "name": "Empire of Brazil",
+     "wikidata": "Q217230",
+     "show": true
+    },
+    {
+     "name": "Vicente Barrios",
+     "wikidata": "Q29364854",
+     "role": "Paraguayan commander"
+    }
+   ],
+   "features": {
+    "coimbra": {
+     "active": true,
+     "state": "captured",
+     "by": "py"
+    },
+    "route-n": {
+     "line": [
+      [
+       -57.634,
+       -25.28
+      ],
+      [
+       -57.6059,
+       -24.9867
+      ],
+      [
+       -57.5779,
+       -24.6933
+      ],
+      [
+       -57.55,
+       -24.4
+      ],
+      [
+       -57.5142,
+       -24.069
+      ],
+      [
+       -57.4785,
+       -23.738
+      ],
+      [
+       -57.443,
+       -23.407
+      ],
+      [
+       -57.5352,
+       -23.1257
+      ],
+      [
+       -57.6269,
+       -22.8444
+      ],
+      [
+       -57.7183,
+       -22.563
+      ],
+      [
+       -57.8093,
+       -22.2815
+      ],
+      [
+       -57.9,
+       -22.0
+      ],
+      [
+       -57.8833,
+       -21.6667
+      ],
+      [
+       -57.8666,
+       -21.3333
+      ],
+      [
+       -57.85,
+       -21.0
+      ],
+      [
+       -57.8354,
+       -20.73
+      ],
+      [
+       -57.8209,
+       -20.46
+      ],
+      [
+       -57.8064,
+       -20.19
+      ],
+      [
+       -57.792,
+       -19.92
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "mato-grosso",
+   "title": "The occupation of Mato Grosso",
+   "time": "January–April 1865",
+   "narrative": "In the south of the province a Paraguayan detachment had met the stubborn defence of Antônio João and his 16 men, who were all killed, at the frontier post of Dourados on 29 December 1864, and a second Paraguayan column of 1,500 men, drawn from the 4,650 under Francisco Isidoro Resquín at Concepción, pushed into Mato Grosso. Nioaque and Miranda were taken, and Coxim in April. The invaders did not push on to the capital Cuiabá, and their aim was chiefly the gold and diamond mines. A Brazilian relief column of 2,780 men left Uberaba in April on a march of more than 2,000 kilometres.",
+   "positions": {
+    "py-n": {
+     "at": [
+      -57.651,
+      -19.001
+     ]
+    },
+    "py-s": {
+     "at": [
+      -54.745,
+      -18.505
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "py-n",
+     "type": "sail",
+     "path": [
+      [
+       -57.792,
+       -19.92
+      ],
+      [
+       -57.651,
+       -19.001
+      ]
+     ]
+    },
+    {
+     "unit": "py-s",
+     "type": "march",
+     "path": [
+      [
+       -57.443,
+       -23.407
+      ],
+      [
+       -56.9,
+       -22.0
+      ],
+      [
+       -55.828,
+       -21.161
+      ],
+      [
+       -56.384,
+       -20.24
+      ],
+      [
+       -55.0,
+       -19.5
+      ],
+      [
+       -54.745,
+       -18.505
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1865,
+    "month": 1,
+    "end": {
+     "year": 1865,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -56.5,
+     -20.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Paraguay",
+     "wikidata": "Q733",
+     "show": true
+    },
+    {
+     "name": "Empire of Brazil",
+     "wikidata": "Q217230",
+     "show": true
+    }
+   ],
+   "features": {
+    "coimbra": {
+     "state": "captured",
+     "by": "py"
+    },
+    "corumba": {
+     "active": true,
+     "state": "captured",
+     "by": "py"
+    },
+    "mt-occ": {
+     "active": true,
+     "area": [
+      [
+       -55.468,
+       -21.2905
+      ],
+      [
+       -55.6752,
+       -21.4914
+      ],
+      [
+       -55.9745,
+       -21.4938
+      ],
+      [
+       -58.063,
+       -20.1742
+      ],
+      [
+       -58.1427,
+       -20.0642
+      ],
+      [
+       -58.1705,
+       -19.8679
+      ],
+      [
+       -58.0274,
+       -18.9493
+      ],
+      [
+       -57.9232,
+       -18.7499
+      ],
+      [
+       -57.7152,
+       -18.6465
+      ],
+      [
+       -54.8152,
+       -18.1516
+      ],
+      [
+       -54.6701,
+       -18.1524
+      ],
+      [
+       -54.4793,
+       -18.2484
+      ],
+      [
+       -54.3746,
+       -18.4278
+      ],
+      [
+       -54.3902,
+       -18.6324
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "corrientes",
+   "title": "Into Argentina",
+   "time": "April 1865",
+   "narrative": "López had asked Argentina's leave to send 20,000 men under Wenceslao Robles across Corrientes, and president Bartolomé Mitre refused. Paraguay declared war on Argentina on 23 March, and on 13 April a squadron coming down the Paraná attacked two Argentine ships in Corrientes harbour. Robles' troops then took the city with 3,000 men, joined the same day by a cavalry force of 800, and Robles left 1,500 men in it and pushed south along the eastern bank. López hoped the Argentine federalist caudillo Urquiza would side with him.",
+   "positions": {
+    "py-n": {
+     "state": "hidden"
+    },
+    "py-s": {
+     "state": "hidden"
+    },
+    "py-fleet": {
+     "at": [
+      -58.831,
+      -27.469
+     ]
+    },
+    "py-corr": {
+     "at": [
+      -58.831,
+      -27.469
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "py-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -57.634,
+       -25.28
+      ],
+      [
+       -57.8,
+       -25.9
+      ],
+      [
+       -58.303,
+       -26.858
+      ],
+      [
+       -58.6,
+       -27.3
+      ],
+      [
+       -58.831,
+       -27.469
+      ]
+     ]
+    },
+    {
+     "unit": "py-corr",
+     "type": "march",
+     "path": [
+      [
+       -57.634,
+       -25.28
+      ],
+      [
+       -58.0,
+       -26.3
+      ],
+      [
+       -58.4,
+       -27.0
+      ],
+      [
+       -58.831,
+       -27.469
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1865,
+    "month": 4
+   },
+   "camera": {
+    "center": [
+     -58.3,
+     -27.0
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Paraguay",
+     "wikidata": "Q733",
+     "show": true
+    },
+    {
+     "name": "Argentina",
+     "wikidata": "Q414",
+     "role": "attacked",
+     "show": true
+    },
+    {
+     "name": "Bartolomé Mitre",
+     "wikidata": "Q314362",
+     "role": "president of Argentina"
+    }
+   ],
+   "features": {
+    "corrientes": {
+     "active": true,
+     "state": "captured",
+     "by": "py"
+    },
+    "route-s": {
+     "active": true,
+     "line": [
+      [
+       -57.634,
+       -25.28
+      ],
+      [
+       -57.7168,
+       -25.59
+      ],
+      [
+       -57.8,
+       -25.9
+      ],
+      [
+       -57.9667,
+       -26.2195
+      ],
+      [
+       -58.1344,
+       -26.5389
+      ],
+      [
+       -58.303,
+       -26.858
+      ],
+      [
+       -58.4512,
+       -27.0791
+      ],
+      [
+       -58.6,
+       -27.3
+      ],
+      [
+       -58.831,
+       -27.469
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "alliance",
+   "title": "The Triple Alliance",
+   "time": "May 1865",
+   "narrative": "On 1 May 1865 Brazil, Argentina and Uruguay signed the secret Treaty of the Triple Alliance in Buenos Aires, and Mitre was named supreme commander of the allied forces. Article 6 of the treaty barred any truce with López while his government stood, a clause that later made peace talks almost impossible. Mitre told Buenos Aires crowds on 4 May that the army would be in Asunción within three months.",
+   "positions": {
+    "al-army": {
+     "at": [
+      -58.02,
+      -31.39
+     ]
+    },
+    "py-fleet": {
+     "at": [
+      -58.507,
+      -27.069
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-army",
+     "type": "march",
+     "path": [
+      [
+       -58.382,
+       -34.6
+      ],
+      [
+       -58.4,
+       -33.0
+      ],
+      [
+       -58.02,
+       -31.39
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1865,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     -57.0,
+     -31.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Argentina",
+     "wikidata": "Q414",
+     "show": true
+    },
+    {
+     "name": "Empire of Brazil",
+     "wikidata": "Q217230",
+     "show": true
+    },
+    {
+     "name": "Uruguay",
+     "wikidata": "Q77",
+     "show": true
+    },
+    {
+     "name": "Bartolomé Mitre",
+     "wikidata": "Q314362",
+     "role": "supreme allied commander"
+    },
+    {
+     "name": "Treaty of the Triple Alliance",
+     "wikidata": "Q1782419",
+     "role": "the secret treaty"
+    }
+   ],
+   "features": {
+    "buenos-aires": {
+     "active": true
+    },
+    "route-a": {
+     "active": true,
+     "line": [
+      [
+       -58.382,
+       -34.6
+      ],
+      [
+       -58.3404,
+       -34.2434
+      ],
+      [
+       -58.2992,
+       -33.8868
+      ],
+      [
+       -58.2584,
+       -33.5301
+      ],
+      [
+       -58.2178,
+       -33.1735
+      ],
+      [
+       -58.1776,
+       -32.8168
+      ],
+      [
+       -58.1378,
+       -32.4601
+      ],
+      [
+       -58.0982,
+       -32.1034
+      ],
+      [
+       -58.059,
+       -31.7467
+      ],
+      [
+       -58.02,
+       -31.39
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "riachuelo",
+   "title": "Riachuelo",
+   "time": "11 June 1865",
+   "narrative": "On 11 June the Brazilian fleet under admiral Francisco Manoel Barroso da Silva destroyed the Paraguayan navy at Riachuelo, just below Corrientes. The battle stopped the Paraguayans from holding Argentine ground for good, and from then on the Allies controlled the waters of the Plate basin up to the entrance of Paraguay. For practical purposes it decided the war in favour of the alliance, though the war went on until 1870.",
+   "positions": {
+    "py-fleet": {
+     "at": [
+      -58.839,
+      -27.562
+     ]
+    },
+    "br-fleet": {
+     "at": [
+      -58.839,
+      -27.539517
+     ]
+    },
+    "al-army": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "py-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -58.507,
+       -27.069
+      ],
+      [
+       -58.6,
+       -27.3
+      ],
+      [
+       -58.831,
+       -27.469
+      ],
+      [
+       -58.839,
+       -27.562
+      ]
+     ]
+    },
+    {
+     "unit": "br-fleet",
+     "type": "attack",
+     "path": [
+      [
+       -58.831,
+       -27.469
+      ],
+      [
+       -58.839,
+       -27.539517
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1865,
+    "month": 6,
+    "end": {
+     "year": 1865,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -58.8,
+     -27.5
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Empire of Brazil",
+     "wikidata": "Q217230",
+     "show": true
+    },
+    {
+     "name": "Paraguay",
+     "wikidata": "Q733",
+     "show": true
+    },
+    {
+     "name": "Battle of Riachuelo",
+     "wikidata": "Q2236812",
+     "role": "the naval battle"
+    }
+   ],
+   "features": {
+    "riachuelo": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "uruguaiana",
+   "title": "Rio Grande do Sul and the retreat",
+   "time": "June–September 1865",
+   "narrative": "Antonio de la Cruz Estigarribia crossed the frontier south of Encarnación in May with 12,000 men, took São Borja on 12 June and Uruguaiana on 6 August with little resistance. A separate division under Pedro Duarte was beaten by Venancio Flores at Yatay. Urquiza gave his full support to the Argentine offensive, López ordered the forces in Corrientes to retreat, and the Paraguayan garrison of Uruguaiana, besieged by Brazilian, Argentine and Uruguayan units, surrendered on 18 September without further bloodshed.",
+   "positions": {
+    "py-fleet": {
+     "state": "hidden"
+    },
+    "py-e": {
+     "at": [
+      -57.087,
+      -29.756
+     ]
+    },
+    "al-army": {
+     "at": [
+      -57.087,
+      -29.756
+     ]
+    },
+    "py-corr": {
+     "at": [
+      -57.634,
+      -25.28
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "py-e",
+     "type": "march",
+     "path": [
+      [
+       -55.867,
+       -27.338
+      ],
+      [
+       -56.004,
+       -28.659
+      ],
+      [
+       -57.087,
+       -29.756
+      ]
+     ]
+    },
+    {
+     "unit": "al-army",
+     "type": "march",
+     "path": [
+      [
+       -58.02,
+       -31.39
+      ],
+      [
+       -57.9,
+       -30.3
+      ],
+      [
+       -57.087,
+       -29.756
+      ]
+     ]
+    },
+    {
+     "unit": "py-corr",
+     "type": "retreat",
+     "path": [
+      [
+       -58.831,
+       -27.469
+      ],
+      [
+       -58.4,
+       -27.0
+      ],
+      [
+       -58.0,
+       -26.3
+      ],
+      [
+       -57.634,
+       -25.28
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1865,
+    "month": 6,
+    "end": {
+     "year": 1865,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -57.0,
+     -28.8
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Paraguay",
+     "wikidata": "Q733",
+     "show": true
+    },
+    {
+     "name": "Empire of Brazil",
+     "wikidata": "Q217230",
+     "show": true
+    },
+    {
+     "name": "Argentina",
+     "wikidata": "Q414",
+     "show": true
+    },
+    {
+     "name": "Uruguay",
+     "wikidata": "Q77",
+     "show": true
+    },
+    {
+     "name": "Venancio Flores",
+     "wikidata": "Q560958",
+     "role": "Allied commander at Yatay"
+    },
+    {
+     "name": "Antonio de la Cruz Estigarribia",
+     "wikidata": "Q5700356",
+     "role": "Paraguayan commander"
+    }
+   ],
+   "features": {
+    "sao-borja": {
+     "active": true,
+     "state": "captured",
+     "by": "py"
+    },
+    "uruguaiana": {
+     "active": true,
+     "state": "captured",
+     "by": "py"
+    },
+    "route-e": {
+     "active": true,
+     "line": [
+      [
+       -55.867,
+       -27.338
+      ],
+      [
+       -55.9009,
+       -27.6683
+      ],
+      [
+       -55.9351,
+       -27.9985
+      ],
+      [
+       -55.9694,
+       -28.3288
+      ],
+      [
+       -56.004,
+       -28.659
+      ],
+      [
+       -56.2188,
+       -28.8791
+      ],
+      [
+       -56.4344,
+       -29.0988
+      ],
+      [
+       -56.651,
+       -29.3182
+      ],
+      [
+       -56.8685,
+       -29.5373
+      ],
+      [
+       -57.087,
+       -29.756
+      ]
+     ]
+    },
+    "corrientes": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "crossing",
+   "title": "The Allies enter Paraguay",
+   "time": "April–May 1866",
+   "narrative": "By the end of 1865 the alliance was on the offensive. On 16 April 1866 its armies, 42,000 infantry and 15,000 cavalry, crossed the Paraná into Paraguayan territory. López's counterattacks were repelled by Manuel Luís Osório at Itapirú and Isla Cabrita, but the advance was checked at the first major battle, Estero Bellaco, on 2 May. The Allies then made camp at Tuyutí.",
+   "positions": {
+    "py-e": {
+     "state": "hidden"
+    },
+    "py-corr": {
+     "state": "hidden"
+    },
+    "br-fleet": {
+     "state": "hidden"
+    },
+    "al-army": {
+     "at": [
+      -58.548,
+      -27.204
+     ]
+    },
+    "py-main": {
+     "at": [
+      -58.507,
+      -27.069
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-army",
+     "type": "march",
+     "path": [
+      [
+       -57.087,
+       -29.756
+      ],
+      [
+       -58.0,
+       -30.0
+      ],
+      [
+       -58.831,
+       -27.469
+      ],
+      [
+       -58.6,
+       -27.3
+      ],
+      [
+       -58.548,
+       -27.204
+      ]
+     ]
+    },
+    {
+     "unit": "py-main",
+     "type": "march",
+     "path": [
+      [
+       -58.507,
+       -27.069
+      ],
+      [
+       -58.507,
+       -27.069
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1866,
+    "month": 4,
+    "end": {
+     "year": 1866,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -58.4,
+     -27.3
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Empire of Brazil",
+     "wikidata": "Q217230",
+     "show": true
+    },
+    {
+     "name": "Argentina",
+     "wikidata": "Q414",
+     "show": true
+    },
+    {
+     "name": "Uruguay",
+     "wikidata": "Q77",
+     "show": true
+    },
+    {
+     "name": "Paraguay",
+     "wikidata": "Q733",
+     "show": true
+    },
+    {
+     "name": "Manuel Luís Osório",
+     "wikidata": "Q2463446",
+     "role": "Brazilian general"
+    }
+   ],
+   "features": {
+    "humaita": {
+     "active": true
+    },
+    "route-a": {
+     "line": [
+      [
+       -58.382,
+       -34.6
+      ],
+      [
+       -58.3404,
+       -34.2434
+      ],
+      [
+       -58.2992,
+       -33.8868
+      ],
+      [
+       -58.2584,
+       -33.5301
+      ],
+      [
+       -58.2178,
+       -33.1735
+      ],
+      [
+       -58.1776,
+       -32.8168
+      ],
+      [
+       -58.1378,
+       -32.4601
+      ],
+      [
+       -58.0982,
+       -32.1034
+      ],
+      [
+       -58.059,
+       -31.7467
+      ],
+      [
+       -58.02,
+       -31.39
+      ],
+      [
+       -58.0901,
+       -31.0634
+      ],
+      [
+       -58.1596,
+       -30.7369
+      ],
+      [
+       -58.2287,
+       -30.4102
+      ],
+      [
+       -58.2974,
+       -30.0836
+      ],
+      [
+       -58.3656,
+       -29.7569
+      ],
+      [
+       -58.4333,
+       -29.4301
+      ],
+      [
+       -58.5006,
+       -29.1033
+      ],
+      [
+       -58.5675,
+       -28.7765
+      ],
+      [
+       -58.634,
+       -28.4497
+      ],
+      [
+       -58.7001,
+       -28.1228
+      ],
+      [
+       -58.7657,
+       -27.7959
+      ],
+      [
+       -58.831,
+       -27.469
+      ],
+      [
+       -58.6,
+       -27.3
+      ],
+      [
+       -58.548,
+       -27.204
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "tuyuti",
+   "title": "Tuyutí",
+   "time": "24 May 1866",
+   "narrative": "On 24 May López attacked the Allied camp at Tuyutí with about 25,000 men against some 35,000, one of the bloodiest battles in Latin America. He came close to success, but the Allied infantry held and the Brazilian artillery proved decisive. Both sides lost heavily, though the casualty figures vary widely. By 18 July the Paraguayans had recovered enough to beat forces under Mitre and Flores at Sauce and Boquerón, yet Porto Alegre's victory at Curuzú soon after left López in a difficult position.",
+   "positions": {
+    "py-main": {
+     "at": [
+      -58.548,
+      -27.204
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "py-main",
+     "type": "attack",
+     "path": [
+      [
+       -58.507,
+       -27.069
+      ],
+      [
+       -58.548,
+       -27.204
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1866,
+    "month": 5,
+    "end": {
+     "year": 1866,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -58.55,
+     -27.15
+    ],
+    "zoom": 8.4
+   },
+   "entities": [
+    {
+     "name": "Paraguay",
+     "wikidata": "Q733",
+     "show": true
+    },
+    {
+     "name": "Empire of Brazil",
+     "wikidata": "Q217230",
+     "show": true
+    },
+    {
+     "name": "Argentina",
+     "wikidata": "Q414",
+     "show": true
+    },
+    {
+     "name": "Battle of Tuyutí",
+     "wikidata": "Q3307845",
+     "role": "the battle"
+    },
+    {
+     "name": "Count of Porto Alegre",
+     "wikidata": "Q2005413",
+     "role": "Brazilian general"
+    }
+   ],
+   "features": {
+    "tuyuti": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "curupayty",
+   "title": "The check at Curupayty",
+   "time": "September 1866",
+   "narrative": "On 12 September López met Mitre and Flores at Yataytí Corá, and the talks broke down on Mitre's demand that the whole treaty be carried out. The Allies then assaulted the Curupayty line frontally on 22 September, with the Brazilian ships firing on the flank. Paraguayans under José E. Díaz held their trenches and inflicted heavy losses on the attackers while losing few men themselves, though the casualty figures vary. The offensive stopped for ten months, and Flores left for Uruguay, where he was later murdered.",
+   "positions": {
+    "al-army": {
+     "at": [
+      -58.574,
+      -27.130986
+     ]
+    },
+    "py-main": {
+     "at": [
+      -58.574,
+      -27.09951
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-army",
+     "type": "attack",
+     "path": [
+      [
+       -58.548,
+       -27.204
+      ],
+      [
+       -58.574,
+       -27.130986
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1866,
+    "month": 9
+   },
+   "camera": {
+    "center": [
+     -58.55,
+     -27.1
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Paraguay",
+     "wikidata": "Q733",
+     "show": true
+    },
+    {
+     "name": "Empire of Brazil",
+     "wikidata": "Q217230",
+     "show": true
+    },
+    {
+     "name": "Argentina",
+     "wikidata": "Q414",
+     "show": true
+    },
+    {
+     "name": "Battle of Curupaity",
+     "wikidata": "Q2305019",
+     "role": "the battle"
+    },
+    {
+     "name": "José E. Díaz",
+     "wikidata": "Q599092",
+     "role": "Paraguayan commander"
+    }
+   ],
+   "features": {
+    "curupayty": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "caxias",
+   "title": "Caxias rebuilds the army",
+   "time": "October 1866 – July 1867",
+   "narrative": "In October 1866 Brazil named the Marquess of Caxias to a new unified command over its forces in Paraguay; he reached Itapirú on 17 November, dismissed Tamandaré and took command on 19 November. When Mitre left in February 1867 Caxias took overall command in the field. He found the army paralysed and sick, and spent months retraining it, re-equipping it with new guns and improving its health service and hygiene. Offensive operations stopped until July 1867, which gave López time to strengthen Humaitá. In Mato Grosso, Corumbá was meanwhile liberated in June 1867.",
+   "positions": {
+    "al-army": {
+     "at": [
+      -58.548,
+      -27.204
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-army",
+     "type": "retreat",
+     "path": [
+      [
+       -58.574,
+       -27.130986
+      ],
+      [
+       -58.548,
+       -27.204
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1866,
+    "month": 10,
+    "end": {
+     "year": 1867,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -58.3,
+     -26.9
+    ],
+    "zoom": 7.4
+   },
+   "entities": [
+    {
+     "name": "Empire of Brazil",
+     "wikidata": "Q217230",
+     "show": true
+    },
+    {
+     "name": "Duke of Caxias",
+     "wikidata": "Q712089",
+     "role": "Brazilian commander"
+    },
+    {
+     "name": "Bartolomé Mitre",
+     "wikidata": "Q314362",
+     "role": "left command in February 1867"
+    },
+    {
+     "name": "Paraguay",
+     "wikidata": "Q733",
+     "show": true
+    }
+   ],
+   "features": {
+    "curupayty": {
+     "state": "held"
+    },
+    "corumba": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "humaita",
+   "title": "The flank march and Humaitá",
+   "time": "July 1867 – July 1868",
+   "narrative": "Caxias set out on 22 July 1867 to turn the left of the Paraguayan fortifications, cut Humaitá from Asunción and force its surrender by siege. The Allies reached Tayí on 2 November, and in early November López struck at the Allied rear in the Second Battle of Tuyutí, where Bernardino Caballero's men broke the Argentine lines but were thrown back with over 2,500 losses against some 500. Brazilian ironclads passed the batteries on 19 February 1868, and Humaitá fell on 25 July after a long siege, though López got most of his army away.",
+   "positions": {
+    "al-army": {
+     "at": [
+      -58.4,
+      -26.95
+     ]
+    },
+    "py-main": {
+     "at": [
+      -57.5175,
+      -25.591
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-army",
+     "type": "march",
+     "path": [
+      [
+       -58.548,
+       -27.204
+      ],
+      [
+       -58.25,
+       -27.15
+      ],
+      [
+       -58.4,
+       -26.95
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "py-main",
+     "type": "retreat",
+     "path": [
+      [
+       -58.574,
+       -27.09951
+      ],
+      [
+       -58.1,
+       -26.6
+      ],
+      [
+       -57.75,
+       -25.95
+      ],
+      [
+       -57.5175,
+       -25.591
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1867,
+    "month": 7,
+    "end": {
+     "year": 1868,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -58.0,
+     -26.4
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Empire of Brazil",
+     "wikidata": "Q217230",
+     "show": true
+    },
+    {
+     "name": "Paraguay",
+     "wikidata": "Q733",
+     "show": true
+    },
+    {
+     "name": "Duke of Caxias",
+     "wikidata": "Q712089",
+     "role": "Brazilian commander"
+    },
+    {
+     "name": "Bernardino Caballero",
+     "wikidata": "Q738679",
+     "role": "Paraguayan commander"
+    }
+   ],
+   "features": {
+    "humaita": {
+     "state": "captured",
+     "by": "al"
+    },
+    "route-f": {
+     "active": true,
+     "line": [
+      [
+       -58.548,
+       -27.204
+      ],
+      [
+       -58.25,
+       -27.15
+      ],
+      [
+       -58.4,
+       -26.95
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "pikysyry",
+   "title": "The Pikysyry maneuver and the Dezembrada",
+   "time": "August – December 1868",
+   "narrative": "Beyond Humaitá López had gathered 12,000 men behind the fortified Pikysyry line. Caxias ordered the Pikysyry maneuver: the army crossed to the west bank, advanced along a road built through the swamps of the Chaco, crossed back at Villeta behind the line, and attacked from the rear in December in what became known as the Dezembrada. His troops were ambushed at Ytororó, but days later the Allies destroyed a Paraguayan division at Avay, and Lomas Valentinas, with the last stronghold at Angostura, fell in the last days of December. On 24 December Caxias called on López to surrender; López refused and fled to Cerro León.",
+   "positions": {
+    "al-army": {
+     "at": [
+      -57.569,
+      -25.505
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-army",
+     "type": "march",
+     "path": [
+      [
+       -58.4,
+       -26.95
+      ],
+      [
+       -58.303,
+       -26.858
+      ],
+      [
+       -58.0,
+       -26.3
+      ],
+      [
+       -57.7,
+       -25.9
+      ],
+      [
+       -57.85,
+       -25.7
+      ],
+      [
+       -57.7,
+       -25.52
+      ],
+      [
+       -57.569,
+       -25.505
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1868,
+    "month": 8,
+    "end": {
+     "year": 1868,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -57.9,
+     -25.8
+    ],
+    "zoom": 7.6
+   },
+   "entities": [
+    {
+     "name": "Empire of Brazil",
+     "wikidata": "Q217230",
+     "show": true
+    },
+    {
+     "name": "Paraguay",
+     "wikidata": "Q733",
+     "show": true
+    },
+    {
+     "name": "Duke of Caxias",
+     "wikidata": "Q712089",
+     "role": "Brazilian commander"
+    },
+    {
+     "name": "Battle of Lomas Valentinas",
+     "wikidata": "Q5722546",
+     "role": "the decisive battle"
+    },
+    {
+     "name": "Battle of Avay",
+     "wikidata": "Q3647744",
+     "role": "the destruction of a Paraguayan division"
+    }
+   ],
+   "features": {
+    "lomas": {
+     "active": true,
+     "state": "contested"
+    },
+    "route-f": {
+     "line": [
+      [
+       -58.548,
+       -27.204
+      ],
+      [
+       -58.25,
+       -27.15
+      ],
+      [
+       -58.4,
+       -26.95
+      ],
+      [
+       -58.303,
+       -26.858
+      ],
+      [
+       -58.1511,
+       -26.5791
+      ],
+      [
+       -58.0,
+       -26.3
+      ],
+      [
+       -57.8497,
+       -26.1001
+      ],
+      [
+       -57.7,
+       -25.9
+      ],
+      [
+       -57.85,
+       -25.7
+      ],
+      [
+       -57.7,
+       -25.52
+      ],
+      [
+       -57.569,
+       -25.505
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "asuncion",
+   "title": "Asunción occupied",
+   "time": "January–August 1869",
+   "narrative": "Brazilian troops under João de Souza da Fonseca Costa occupied the already evacuated capital on 1 January 1869, and Caxias entered on 5 January. He was ill, fainted at mass on 17 January and gave up command the next day. About 30,000 Allied soldiers soon filled the city and looted it. Brazil's envoy José Paranhos arrived on 20 February and helped to set up a provisional government, installed on 15 August. It was in effect a front for the continuing Allied occupation.",
+   "positions": {
+    "al-army": {
+     "at": [
+      -57.634,
+      -25.28
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-army",
+     "type": "march",
+     "path": [
+      [
+       -57.569,
+       -25.505
+      ],
+      [
+       -57.634,
+       -25.28
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1869,
+    "month": 1,
+    "end": {
+     "year": 1869,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -57.6,
+     -25.4
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Paraguay",
+     "wikidata": "Q733",
+     "show": true
+    },
+    {
+     "name": "Empire of Brazil",
+     "wikidata": "Q217230",
+     "show": true
+    },
+    {
+     "name": "Duke of Caxias",
+     "wikidata": "Q712089",
+     "role": "entered the city on 5 January"
+    },
+    {
+     "name": "Asunción",
+     "wikidata": "Q2933",
+     "role": "the capital"
+    }
+   ],
+   "features": {
+    "asuncion": {
+     "state": "captured",
+     "by": "al"
+    }
+   }
+  },
+  {
+   "id": "cerro-cora",
+   "title": "The campaign of the hills and Cerro Corá",
+   "time": "1869 – 1 March 1870",
+   "narrative": "Gaston, Count of Eu, son-in-law of Emperor Pedro II, took over the final operations in 1869 with 21,000 men. López kept up resistance in the hills northeast of the capital, and the battles of Piribebuy and Acosta Ñu cost the Paraguayans more than 5,000 dead. On 1 March 1870 troops under José Antônio Correia da Câmara surprised the last camp at Cerro Corá. Wounded, López was found by the Aquidabán-nigui, refused to surrender and was killed, which ended the war. Allied troops stayed in Paraguay until 1876.",
+   "positions": {
+    "al-army": {
+     "at": [
+      -55.97,
+      -22.63
+     ]
+    },
+    "py-main": {
+     "at": [
+      -55.97,
+      -22.63
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "al-army",
+     "type": "pursuit",
+     "path": [
+      [
+       -57.634,
+       -25.28
+      ],
+      [
+       -57.042,
+       -25.464
+      ],
+      [
+       -56.5,
+       -24.0
+      ],
+      [
+       -55.97,
+       -22.63
+      ]
+     ]
+    },
+    {
+     "unit": "py-main",
+     "type": "retreat",
+     "path": [
+      [
+       -57.5175,
+       -25.591
+      ],
+      [
+       -57.2,
+       -25.0
+      ],
+      [
+       -56.5,
+       -24.0
+      ],
+      [
+       -55.97,
+       -22.63
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -55.97,
+      -22.576041
+     ],
+     "text": "López killed, 1 March 1870",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1869,
+    "month": 9,
+    "end": {
+     "year": 1870,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     -56.7,
+     -24.0
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Paraguay",
+     "wikidata": "Q733",
+     "show": true
+    },
+    {
+     "name": "Empire of Brazil",
+     "wikidata": "Q217230",
+     "show": true
+    },
+    {
+     "name": "Count of Eu",
+     "wikidata": "Q468925",
+     "role": "Brazilian commander"
+    },
+    {
+     "name": "Francisco Solano López",
+     "wikidata": "Q37677",
+     "role": "killed at Cerro Corá"
+    }
+   ],
+   "features": {
+    "cerro-cora": {
+     "active": true,
+     "state": "contested"
+    },
+    "route-h": {
+     "active": true,
+     "line": [
+      [
+       -57.634,
+       -25.28
+      ],
+      [
+       -57.3382,
+       -25.3723
+      ],
+      [
+       -57.042,
+       -25.464
+      ],
+      [
+       -56.9326,
+       -25.1714
+      ],
+      [
+       -56.8237,
+       -24.8786
+      ],
+      [
+       -56.7153,
+       -24.5858
+      ],
+      [
+       -56.6074,
+       -24.293
+      ],
+      [
+       -56.5,
+       -24.0
+      ],
+      [
+       -56.3931,
+       -23.7261
+      ],
+      [
+       -56.2867,
+       -23.4522
+      ],
+      [
+       -56.1807,
+       -23.1782
+      ],
+      [
+       -56.0751,
+       -22.9041
+      ],
+      [
+       -55.97,
+       -22.63
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}

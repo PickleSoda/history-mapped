@@ -1,0 +1,6206 @@
+{
+ "schema": 3,
+ "slug": "spanishamerican-war",
+ "kind": "war",
+ "entity": {
+  "name": "Spanish–American War",
+  "wikidata": "Q12583"
+ },
+ "title": "The Spanish-American War, 1898",
+ "date_label": "1898",
+ "year": 1898,
+ "period": {
+  "start": {
+   "year": 1898,
+   "month": 2
+  },
+  "end": {
+   "year": 1898,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   -20.0,
+   22.0
+  ],
+  "zoom": 1.6
+ },
+ "intro": "The Spanish-American War was fought between the United States and Spain from April to August 1898. It grew out of the Cuban revolt that began in 1895 and the loss of the USS Maine in Havana harbour. Fighting took place in two oceans: Commodore Dewey's squadron destroyed Spain's squadron at Manila Bay, and in the Caribbean the war turned on Santiago de Cuba, where Admiral Cervera's fleet was shut in and then destroyed, and an American army fought its way to the city's outskirts. Puerto Rico was invaded in the last weeks, and Guam was taken in passing. The war ended almost four centuries of Spanish presence in the Americas, Asia and the Pacific; the United States gained Puerto Rico, Guam and the Philippines and a protectorate over Cuba.",
+ "outcome": "An American victory: by the Treaty of Paris of 10 December 1898 Spain gave up Cuba and ceded Puerto Rico, Guam and the Philippines.",
+ "uncertainty": "Every sea route and troop path is a reconstruction between named places: Dewey's passage from Hong Kong, the Key West-San Juan-Santiago voyages, Cervera's crossing, the Pacific transport route (its mid-ocean waypoints and the approach to Luzon), Camara's voyage and Miles's march. The outline of the area held by Aguinaldo's forces in June and the Santiago siege lines are drawn around named places only. The Santiago naval battle, Las Guasimas and Aibonito points are approximate. Sources differ on the date of Camara's call at Cartagena (20 or 23 July). The blockade of Puerto Rico is dated from 8 May in one account and set up after the bombardment of San Juan on 12 May in another. Guam's surrender is dated 20 June in some accounts and the following day in others. Las Guasimas is described both as an indecisive fight in Spain's favour, after which the Spaniards withdrew as planned, and as a fight in which American forces drove back the first Spanish line of defence. The armistice is dated 12 August, with the Protocol of Peace signed in Washington, in some accounts and 13 August in others. The cause of the Maine explosion remains disputed: the American inquiry found an external explosion and later studies disagree.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "American forces and routes",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Spanish forces and routes",
+   "style": "line"
+  },
+  {
+   "swatch": "#15803d",
+   "label": "Cuban forces",
+   "style": "dot"
+  },
+  {
+   "swatch": "#ca8a04",
+   "label": "Philippine revolutionaries",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Spanish–American War — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spanish–American_War",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "us",
+   "name": "United States",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "United States",
+    "wikidata": "Q30"
+   }
+  },
+  {
+   "id": "es",
+   "name": "Spain",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Spain under the Restoration",
+    "wikidata": "Q1044536"
+   }
+  },
+  {
+   "id": "cu",
+   "name": "Cuban Liberation Army",
+   "color": "#15803d"
+  },
+  {
+   "id": "ph",
+   "name": "Philippine revolutionaries",
+   "color": "#ca8a04",
+   "polity": {
+    "name": "Revolutionary Government of the Philippines",
+    "wikidata": "Q53553879"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "us-atl",
+   "side": "us",
+   "kind": "fleet",
+   "label": "North Atlantic Squadron"
+  },
+  {
+   "id": "us-asia",
+   "side": "us",
+   "kind": "fleet",
+   "label": "Asiatic Squadron"
+  },
+  {
+   "id": "es-asia",
+   "side": "es",
+   "kind": "fleet",
+   "label": "Montojo's squadron"
+  },
+  {
+   "id": "es-cervera",
+   "side": "es",
+   "kind": "fleet",
+   "label": "Cervera's squadron"
+  },
+  {
+   "id": "es-camara",
+   "side": "es",
+   "kind": "fleet",
+   "label": "Camara's squadron"
+  },
+  {
+   "id": "us-convoy",
+   "side": "us",
+   "kind": "fleet",
+   "label": "Charleston and the troop transports"
+  },
+  {
+   "id": "us-marines",
+   "side": "us",
+   "kind": "army",
+   "label": "First Marine Battalion"
+  },
+  {
+   "id": "us-army",
+   "side": "us",
+   "kind": "army",
+   "label": "Fifth Army Corps"
+  },
+  {
+   "id": "cu-army",
+   "side": "cu",
+   "kind": "army",
+   "label": "Cuban forces under Garcia"
+  },
+  {
+   "id": "es-santiago",
+   "side": "es",
+   "kind": "army",
+   "label": "Spanish garrison"
+  },
+  {
+   "id": "ph-army",
+   "side": "ph",
+   "kind": "army",
+   "label": "Aguinaldo's army"
+  },
+  {
+   "id": "us-pr",
+   "side": "us",
+   "kind": "army",
+   "label": "Miles's force"
+  },
+  {
+   "id": "us-8corps",
+   "side": "us",
+   "kind": "army",
+   "label": "Eighth Army Corps"
+  }
+ ],
+ "features": [
+  {
+   "id": "havana",
+   "kind": "port",
+   "label": "Havana",
+   "at": [
+    -82.359,
+    23.135
+   ],
+   "active": false,
+   "entity": {
+    "name": "Havana",
+    "wikidata": "Q1563"
+   }
+  },
+  {
+   "id": "maine-wreck",
+   "kind": "site",
+   "label": "Maine wreck",
+   "at": [
+    -82.35,
+    23.145
+   ],
+   "active": false
+  },
+  {
+   "id": "cienfuegos",
+   "kind": "port",
+   "label": "Cienfuegos",
+   "at": [
+    -80.453,
+    22.146
+   ],
+   "active": false
+  },
+  {
+   "id": "sanjuan",
+   "kind": "port",
+   "label": "San Juan",
+   "at": [
+    -66.12,
+    18.46
+   ],
+   "active": false
+  },
+  {
+   "id": "santiago",
+   "kind": "port",
+   "label": "Santiago de Cuba",
+   "at": [
+    -75.829,
+    20.021
+   ],
+   "active": false
+  },
+  {
+   "id": "daiquiri",
+   "kind": "village",
+   "label": "Daiquiri",
+   "at": [
+    -75.627,
+    19.947
+   ],
+   "active": false
+  },
+  {
+   "id": "siboney",
+   "kind": "village",
+   "label": "Siboney",
+   "at": [
+    -75.706,
+    19.961
+   ],
+   "active": false
+  },
+  {
+   "id": "guantanamo",
+   "kind": "port",
+   "label": "Guantanamo Bay",
+   "at": [
+    -75.159,
+    19.919
+   ],
+   "active": false
+  },
+  {
+   "id": "guanica",
+   "kind": "town",
+   "label": "Guanica",
+   "at": [
+    -66.916,
+    17.98
+   ],
+   "active": false
+  },
+  {
+   "id": "aibonito",
+   "kind": "site",
+   "label": "Aibonito heights",
+   "at": [
+    -66.26,
+    18.14
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "hongkong",
+   "kind": "port",
+   "label": "Hong Kong",
+   "at": [
+    114.17,
+    22.29
+   ],
+   "active": false
+  },
+  {
+   "id": "manila",
+   "kind": "city",
+   "label": "Manila",
+   "at": [
+    120.98,
+    14.59
+   ],
+   "active": false,
+   "entity": {
+    "name": "Manila",
+    "wikidata": "Q1461"
+   }
+  },
+  {
+   "id": "cavite",
+   "kind": "port",
+   "label": "Cavite",
+   "at": [
+    120.909,
+    14.482
+   ],
+   "active": false
+  },
+  {
+   "id": "guam",
+   "kind": "port",
+   "label": "Apra Harbor, Guam",
+   "at": [
+    144.651,
+    13.426
+   ],
+   "active": false,
+   "entity": {
+    "name": "Guam",
+    "wikidata": "Q16635"
+   }
+  },
+  {
+   "id": "cadiz",
+   "kind": "port",
+   "label": "Cadiz",
+   "at": [
+    -6.293,
+    36.53
+   ],
+   "active": false
+  },
+  {
+   "id": "portsaid",
+   "kind": "port",
+   "label": "Port Said",
+   "at": [
+    32.306,
+    31.263
+   ],
+   "active": false
+  },
+  {
+   "id": "mahon",
+   "kind": "port",
+   "label": "Mahon",
+   "at": [
+    4.27,
+    39.88
+   ],
+   "active": false
+  },
+  {
+   "id": "cartagena",
+   "kind": "port",
+   "label": "Cartagena",
+   "at": [
+    -0.988,
+    37.616
+   ],
+   "active": false
+  },
+  {
+   "id": "manila-bay-site",
+   "kind": "site",
+   "label": "Battle of Manila Bay, 1 May 1898",
+   "at": [
+    120.93,
+    14.49
+   ],
+   "entity": {
+    "name": "Battle of Manila Bay",
+    "wikidata": "Q528550"
+   },
+   "active": false
+  },
+  {
+   "id": "san-juan-hill",
+   "kind": "site",
+   "label": "San Juan Hill, 1 July 1898",
+   "at": [
+    -75.796,
+    20.021
+   ],
+   "entity": {
+    "name": "Battle of San Juan Hill",
+    "wikidata": "Q1215310"
+   },
+   "active": false
+  },
+  {
+   "id": "el-caney",
+   "kind": "site",
+   "label": "El Caney",
+   "at": [
+    -75.772,
+    20.056
+   ],
+   "entity": {
+    "name": "El Caney"
+   },
+   "active": false
+  },
+  {
+   "id": "las-guasimas",
+   "kind": "site",
+   "label": "Las Guasimas, 24 June (approximate)",
+   "at": [
+    -75.69,
+    20.0
+   ],
+   "entity": {
+    "name": "Las Guasimas"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "santiago-battle",
+   "kind": "site",
+   "label": "Battle of Santiago de Cuba, 3 July 1898",
+   "at": [
+    -75.87,
+    19.95
+   ],
+   "entity": {
+    "name": "Battle of Santiago de Cuba"
+   },
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "rev-held",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Provinces held by Aguinaldo's forces and the siege of Manila, June 1898",
+   "area": [
+    [
+     121.339,
+     13.9
+    ],
+    [
+     121.2977,
+     13.8041
+    ],
+    [
+     121.2259,
+     13.7675
+    ],
+    [
+     121.1714,
+     13.768
+    ],
+    [
+     120.8029,
+     14.0034
+    ],
+    [
+     120.1728,
+     14.8444
+    ],
+    [
+     120.1629,
+     14.9254
+    ],
+    [
+     120.3623,
+     15.9256
+    ],
+    [
+     120.4018,
+     15.9964
+    ],
+    [
+     120.449,
+     16.0257
+    ],
+    [
+     120.5044,
+     16.0348
+    ],
+    [
+     120.5834,
+     16.0085
+    ],
+    [
+     121.2836,
+     15.5082
+    ],
+    [
+     121.3304,
+     15.449
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ph"
+  },
+  {
+   "id": "siege-line",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Siege lines at Santiago, July 1898",
+   "area": [
+    [
+     -75.7115,
+     20.0469
+    ],
+    [
+     -75.7382,
+     19.9724
+    ],
+    [
+     -75.7528,
+     19.9639
+    ],
+    [
+     -75.7643,
+     19.9633
+    ],
+    [
+     -75.7797,
+     19.9704
+    ],
+    [
+     -75.8735,
+     20.0544
+    ],
+    [
+     -75.8783,
+     20.0747
+    ],
+    [
+     -75.8706,
+     20.0888
+    ],
+    [
+     -75.8559,
+     20.0964
+    ],
+    [
+     -75.8445,
+     20.0965
+    ],
+    [
+     -75.7345,
+     20.0765
+    ],
+    [
+     -75.7204,
+     20.0697
+    ],
+    [
+     -75.7122,
+     20.0569
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "us"
+  },
+  {
+   "id": "r-dewey",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Dewey's squadron to Manila Bay",
+   "line": [
+    [
+     114.17,
+     22.29
+    ],
+    [
+     114.4,
+     22.49
+    ],
+    [
+     114.8051,
+     21.8689
+    ],
+    [
+     115.2068,
+     21.2469
+    ],
+    [
+     115.605,
+     20.6239
+    ],
+    [
+     116.0,
+     20.0
+    ],
+    [
+     116.6897,
+     19.405
+    ],
+    [
+     117.3744,
+     18.8073
+    ],
+    [
+     118.0542,
+     18.2072
+    ],
+    [
+     118.7294,
+     17.6048
+    ],
+    [
+     119.4,
+     17.0
+    ],
+    [
+     119.4671,
+     16.4
+    ],
+    [
+     119.5337,
+     15.8
+    ],
+    [
+     119.6,
+     15.2
+    ],
+    [
+     120.0,
+     14.6
+    ],
+    [
+     120.35,
+     14.28
+    ],
+    [
+     120.75,
+     14.4
+    ],
+    [
+     120.909,
+     14.482
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-atlantic",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "North Atlantic Squadron: Key West, San Juan, Santiago",
+   "line": [
+    [
+     -81.802,
+     24.555
+    ],
+    [
+     -80.8653,
+     24.3757
+    ],
+    [
+     -79.9313,
+     24.1907
+    ],
+    [
+     -79.0,
+     24.0
+    ],
+    [
+     -78.3293,
+     23.6028
+    ],
+    [
+     -77.6627,
+     23.2028
+    ],
+    [
+     -77.0,
+     22.8
+    ],
+    [
+     -76.1631,
+     22.5043
+    ],
+    [
+     -75.3297,
+     22.2042
+    ],
+    [
+     -74.5,
+     21.9
+    ],
+    [
+     -73.6625,
+     21.5375
+    ],
+    [
+     -72.8292,
+     21.1708
+    ],
+    [
+     -72.0,
+     20.8
+    ],
+    [
+     -71.1656,
+     20.704
+    ],
+    [
+     -70.3322,
+     20.604
+    ],
+    [
+     -69.5,
+     20.5
+    ],
+    [
+     -68.6631,
+     20.1706
+    ],
+    [
+     -67.8298,
+     19.8372
+    ],
+    [
+     -67.0,
+     19.5
+    ],
+    [
+     -66.5586,
+     18.9805
+    ],
+    [
+     -66.12,
+     18.46
+    ],
+    [
+     -66.8081,
+     18.9313
+    ],
+    [
+     -67.5,
+     19.4
+    ],
+    [
+     -68.3291,
+     19.8039
+    ],
+    [
+     -69.1624,
+     20.2039
+    ],
+    [
+     -70.0,
+     20.6
+    ],
+    [
+     -70.833,
+     20.6373
+    ],
+    [
+     -71.6663,
+     20.6707
+    ],
+    [
+     -72.5,
+     20.7
+    ],
+    [
+     -73.1006,
+     20.551
+    ],
+    [
+     -73.7,
+     20.4
+    ],
+    [
+     -73.85,
+     19.7
+    ],
+    [
+     -74.5,
+     19.5
+    ],
+    [
+     -75.1,
+     19.55
+    ],
+    [
+     -75.6,
+     19.75
+    ],
+    [
+     -75.87,
+     19.95
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-cervera",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Cervera's squadron to Santiago",
+   "line": [
+    [
+     -24.99,
+     16.88
+    ],
+    [
+     -25.8803,
+     16.7989
+    ],
+    [
+     -26.7697,
+     16.714
+    ],
+    [
+     -27.6584,
+     16.6253
+    ],
+    [
+     -28.5462,
+     16.5328
+    ],
+    [
+     -29.4332,
+     16.4366
+    ],
+    [
+     -30.3193,
+     16.3366
+    ],
+    [
+     -31.2044,
+     16.233
+    ],
+    [
+     -32.0886,
+     16.1257
+    ],
+    [
+     -32.9719,
+     16.0147
+    ],
+    [
+     -33.8541,
+     15.9002
+    ],
+    [
+     -34.7353,
+     15.782
+    ],
+    [
+     -35.6155,
+     15.6603
+    ],
+    [
+     -36.4946,
+     15.5352
+    ],
+    [
+     -37.3726,
+     15.4065
+    ],
+    [
+     -38.2495,
+     15.2744
+    ],
+    [
+     -39.1253,
+     15.1389
+    ],
+    [
+     -40.0,
+     15.0
+    ],
+    [
+     -40.8944,
+     15.0428
+    ],
+    [
+     -41.7891,
+     15.0821
+    ],
+    [
+     -42.6841,
+     15.118
+    ],
+    [
+     -43.5794,
+     15.1503
+    ],
+    [
+     -44.475,
+     15.179
+    ],
+    [
+     -45.3708,
+     15.2042
+    ],
+    [
+     -46.2668,
+     15.2259
+    ],
+    [
+     -47.163,
+     15.244
+    ],
+    [
+     -48.0593,
+     15.2586
+    ],
+    [
+     -48.9557,
+     15.2696
+    ],
+    [
+     -49.8522,
+     15.2771
+    ],
+    [
+     -50.7487,
+     15.2809
+    ],
+    [
+     -51.6453,
+     15.2813
+    ],
+    [
+     -52.5418,
+     15.278
+    ],
+    [
+     -53.4383,
+     15.2712
+    ],
+    [
+     -54.3348,
+     15.2608
+    ],
+    [
+     -55.2311,
+     15.2469
+    ],
+    [
+     -56.1273,
+     15.2294
+    ],
+    [
+     -57.0233,
+     15.2083
+    ],
+    [
+     -57.9192,
+     15.1837
+    ],
+    [
+     -58.8148,
+     15.1556
+    ],
+    [
+     -59.7102,
+     15.1239
+    ],
+    [
+     -60.6052,
+     15.0887
+    ],
+    [
+     -61.5,
+     15.05
+    ],
+    [
+     -62.3158,
+     14.9287
+    ],
+    [
+     -63.1307,
+     14.8044
+    ],
+    [
+     -63.9447,
+     14.6773
+    ],
+    [
+     -64.7577,
+     14.5474
+    ],
+    [
+     -65.5698,
+     14.4147
+    ],
+    [
+     -66.3808,
+     14.2792
+    ],
+    [
+     -67.1909,
+     14.1409
+    ],
+    [
+     -68.0,
+     14.0
+    ],
+    [
+     -68.7047,
+     14.4782
+    ],
+    [
+     -69.4124,
+     14.9542
+    ],
+    [
+     -70.1232,
+     15.4281
+    ],
+    [
+     -70.8373,
+     15.8997
+    ],
+    [
+     -71.5547,
+     16.3689
+    ],
+    [
+     -72.2756,
+     16.8357
+    ],
+    [
+     -73.0,
+     17.3
+    ],
+    [
+     -73.6654,
+     17.4689
+    ],
+    [
+     -74.3321,
+     17.6356
+    ],
+    [
+     -75.0,
+     17.8
+    ],
+    [
+     -75.2988,
+     18.5002
+    ],
+    [
+     -75.6,
+     19.2
+    ],
+    [
+     -75.6,
+     19.6
+    ],
+    [
+     -75.87,
+     19.95
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-convoy",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "American transports, San Francisco to Manila",
+   "line": [
+    [
+     -122.408,
+     37.788
+    ],
+    [
+     -123.314,
+     37.3109
+    ],
+    [
+     -124.2084,
+     36.8271
+    ],
+    [
+     -125.0916,
+     36.3366
+    ],
+    [
+     -125.9636,
+     35.8397
+    ],
+    [
+     -126.8247,
+     35.3366
+    ],
+    [
+     -127.675,
+     34.8274
+    ],
+    [
+     -128.5149,
+     34.3124
+    ],
+    [
+     -129.3445,
+     33.7918
+    ],
+    [
+     -130.1639,
+     33.2656
+    ],
+    [
+     -130.9736,
+     32.7342
+    ],
+    [
+     -131.7735,
+     32.1976
+    ],
+    [
+     -132.5641,
+     31.656
+    ],
+    [
+     -133.3454,
+     31.1096
+    ],
+    [
+     -134.1178,
+     30.5586
+    ],
+    [
+     -134.8814,
+     30.003
+    ],
+    [
+     -135.6365,
+     29.4431
+    ],
+    [
+     -136.3833,
+     28.879
+    ],
+    [
+     -137.1219,
+     28.3108
+    ],
+    [
+     -137.8527,
+     27.7387
+    ],
+    [
+     -138.5759,
+     27.1627
+    ],
+    [
+     -139.2915,
+     26.5831
+    ],
+    [
+     -140.0,
+     26.0
+    ],
+    [
+     -140.9599,
+     25.9501
+    ],
+    [
+     -141.9188,
+     25.8938
+    ],
+    [
+     -142.8769,
+     25.8312
+    ],
+    [
+     -143.8338,
+     25.7624
+    ],
+    [
+     -144.7896,
+     25.6873
+    ],
+    [
+     -145.7442,
+     25.606
+    ],
+    [
+     -146.6974,
+     25.5185
+    ],
+    [
+     -147.6491,
+     25.4249
+    ],
+    [
+     -148.5993,
+     25.3251
+    ],
+    [
+     -149.548,
+     25.2192
+    ],
+    [
+     -150.4949,
+     25.1073
+    ],
+    [
+     -151.44,
+     24.9894
+    ],
+    [
+     -152.3833,
+     24.8656
+    ],
+    [
+     -153.3247,
+     24.7358
+    ],
+    [
+     -154.264,
+     24.6002
+    ],
+    [
+     -155.2013,
+     24.4587
+    ],
+    [
+     -156.1364,
+     24.3115
+    ],
+    [
+     -157.0694,
+     24.1586
+    ],
+    [
+     -158.0,
+     24.0
+    ],
+    [
+     -158.9413,
+     23.8017
+    ],
+    [
+     -159.8797,
+     23.5978
+    ],
+    [
+     -160.8151,
+     23.3882
+    ],
+    [
+     -161.7476,
+     23.1731
+    ],
+    [
+     -162.677,
+     22.9525
+    ],
+    [
+     -163.6033,
+     22.7265
+    ],
+    [
+     -164.5266,
+     22.4952
+    ],
+    [
+     -165.4467,
+     22.2586
+    ],
+    [
+     -166.3637,
+     22.0169
+    ],
+    [
+     -167.2775,
+     21.7701
+    ],
+    [
+     -168.1882,
+     21.5183
+    ],
+    [
+     -169.0957,
+     21.2616
+    ],
+    [
+     -170.0,
+     21.0
+    ],
+    [
+     -170.9127,
+     20.7707
+    ],
+    [
+     -171.8226,
+     20.5367
+    ],
+    [
+     -172.7296,
+     20.2978
+    ],
+    [
+     -173.6339,
+     20.0544
+    ],
+    [
+     -174.5353,
+     19.8063
+    ],
+    [
+     -175.4339,
+     19.5538
+    ],
+    [
+     -176.3297,
+     19.2968
+    ],
+    [
+     -177.2226,
+     19.0354
+    ],
+    [
+     -178.1127,
+     18.7698
+    ],
+    [
+     -179.0,
+     18.5
+    ],
+    [
+     -179.6704,
+     18.0023
+    ],
+    [
+     179.663,
+     17.5022
+    ],
+    [
+     179.0,
+     17.0
+    ],
+    [
+     178.1171,
+     16.9023
+    ],
+    [
+     177.2352,
+     16.8008
+    ],
+    [
+     176.3543,
+     16.6955
+    ],
+    [
+     175.4743,
+     16.5865
+    ],
+    [
+     174.5953,
+     16.4738
+    ],
+    [
+     173.7174,
+     16.3575
+    ],
+    [
+     172.8406,
+     16.2375
+    ],
+    [
+     171.9648,
+     16.1139
+    ],
+    [
+     171.0901,
+     15.9868
+    ],
+    [
+     170.2166,
+     15.8561
+    ],
+    [
+     169.3442,
+     15.722
+    ],
+    [
+     168.473,
+     15.5844
+    ],
+    [
+     167.6029,
+     15.4433
+    ],
+    [
+     166.7341,
+     15.2989
+    ],
+    [
+     165.8664,
+     15.1511
+    ],
+    [
+     165.0,
+     15.0
+    ],
+    [
+     164.1144,
+     14.968
+    ],
+    [
+     163.229,
+     14.9326
+    ],
+    [
+     162.344,
+     14.8937
+    ],
+    [
+     161.4593,
+     14.8515
+    ],
+    [
+     160.575,
+     14.8059
+    ],
+    [
+     159.691,
+     14.7569
+    ],
+    [
+     158.8075,
+     14.7046
+    ],
+    [
+     157.9244,
+     14.6489
+    ],
+    [
+     157.0417,
+     14.5899
+    ],
+    [
+     156.1596,
+     14.5275
+    ],
+    [
+     155.2779,
+     14.4619
+    ],
+    [
+     154.3968,
+     14.393
+    ],
+    [
+     153.5162,
+     14.3209
+    ],
+    [
+     152.6363,
+     14.2454
+    ],
+    [
+     151.7569,
+     14.1668
+    ],
+    [
+     150.8781,
+     14.085
+    ],
+    [
+     150.0,
+     14.0
+    ],
+    [
+     149.1067,
+     13.9124
+    ],
+    [
+     148.2141,
+     13.8215
+    ],
+    [
+     147.3222,
+     13.7274
+    ],
+    [
+     146.4311,
+     13.6301
+    ],
+    [
+     145.5407,
+     13.5296
+    ],
+    [
+     144.651,
+     13.426
+    ],
+    [
+     144.1278,
+     14.1432
+    ],
+    [
+     143.6013,
+     14.8593
+    ],
+    [
+     143.0713,
+     15.5742
+    ],
+    [
+     142.5376,
+     16.2878
+    ],
+    [
+     142.0,
+     17.0
+    ],
+    [
+     141.0894,
+     17.2183
+    ],
+    [
+     140.1767,
+     17.4325
+    ],
+    [
+     139.2618,
+     17.6425
+    ],
+    [
+     138.3449,
+     17.8483
+    ],
+    [
+     137.4258,
+     18.0497
+    ],
+    [
+     136.5047,
+     18.2469
+    ],
+    [
+     135.5815,
+     18.4396
+    ],
+    [
+     134.6562,
+     18.6279
+    ],
+    [
+     133.7289,
+     18.8116
+    ],
+    [
+     132.7996,
+     18.9907
+    ],
+    [
+     131.8683,
+     19.1652
+    ],
+    [
+     130.9351,
+     19.335
+    ],
+    [
+     130.0,
+     19.5
+    ],
+    [
+     129.1285,
+     19.6024
+    ],
+    [
+     128.256,
+     19.7005
+    ],
+    [
+     127.3823,
+     19.7945
+    ],
+    [
+     126.5077,
+     19.8842
+    ],
+    [
+     125.6321,
+     19.9696
+    ],
+    [
+     124.7556,
+     20.0507
+    ],
+    [
+     123.8782,
+     20.1275
+    ],
+    [
+     123.0,
+     20.2
+    ],
+    [
+     122.198,
+     20.0036
+    ],
+    [
+     121.398,
+     19.8036
+    ],
+    [
+     120.6,
+     19.6
+    ],
+    [
+     120.0985,
+     19.1007
+    ],
+    [
+     119.6,
+     18.6
+    ],
+    [
+     119.5663,
+     17.7333
+    ],
+    [
+     119.533,
+     16.8667
+    ],
+    [
+     119.5,
+     16.0
+    ],
+    [
+     119.7508,
+     15.3001
+    ],
+    [
+     120.0,
+     14.6
+    ],
+    [
+     120.35,
+     14.28
+    ],
+    [
+     120.75,
+     14.4
+    ],
+    [
+     120.93,
+     14.49
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-camara",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Camara's squadron, June-July 1898",
+   "line": [
+    [
+     -6.293,
+     36.53
+    ],
+    [
+     -6.4,
+     36.45
+    ],
+    [
+     -6.15,
+     36.1
+    ],
+    [
+     -5.6,
+     35.95
+    ],
+    [
+     -5.0,
+     35.95
+    ],
+    [
+     -4.2512,
+     36.0773
+    ],
+    [
+     -3.5,
+     36.2
+    ],
+    [
+     -2.5874,
+     36.4357
+    ],
+    [
+     -1.6693,
+     36.6645
+    ],
+    [
+     -0.7458,
+     36.8862
+    ],
+    [
+     0.183,
+     37.1006
+    ],
+    [
+     1.117,
+     37.3078
+    ],
+    [
+     2.056,
+     37.5077
+    ],
+    [
+     3.0,
+     37.7
+    ],
+    [
+     3.9936,
+     37.7967
+    ],
+    [
+     4.9897,
+     37.8851
+    ],
+    [
+     5.9881,
+     37.9651
+    ],
+    [
+     6.9885,
+     38.0366
+    ],
+    [
+     7.9908,
+     38.0996
+    ],
+    [
+     8.9947,
+     38.1541
+    ],
+    [
+     10.0,
+     38.2
+    ],
+    [
+     10.6526,
+     37.9018
+    ],
+    [
+     11.3,
+     37.6
+    ],
+    [
+     12.0385,
+     37.3379
+    ],
+    [
+     12.7718,
+     37.0712
+    ],
+    [
+     13.5,
+     36.8
+    ],
+    [
+     14.344,
+     36.3058
+    ],
+    [
+     15.1772,
+     35.8057
+    ],
+    [
+     16.0,
+     35.3
+    ],
+    [
+     17.0132,
+     35.1664
+    ],
+    [
+     18.0229,
+     35.0244
+    ],
+    [
+     19.0291,
+     34.874
+    ],
+    [
+     20.0314,
+     34.7154
+    ],
+    [
+     21.0298,
+     34.5486
+    ],
+    [
+     22.0242,
+     34.3737
+    ],
+    [
+     23.0143,
+     34.1908
+    ],
+    [
+     24.0,
+     34.0
+    ],
+    [
+     25.0132,
+     33.7869
+    ],
+    [
+     26.0213,
+     33.5655
+    ],
+    [
+     27.0241,
+     33.3361
+    ],
+    [
+     28.0216,
+     33.0986
+    ],
+    [
+     29.0136,
+     32.8532
+    ],
+    [
+     30.0,
+     32.6
+    ],
+    [
+     30.7761,
+     32.159
+    ],
+    [
+     31.5448,
+     31.7133
+    ],
+    [
+     32.306,
+     31.263
+    ],
+    [
+     32.34,
+     30.8
+    ],
+    [
+     32.4,
+     30.3
+    ],
+    [
+     32.537,
+     29.974
+    ],
+    [
+     32.6,
+     29.6
+    ],
+    [
+     32.85,
+     29.0
+    ],
+    [
+     33.0,
+     28.6
+    ],
+    [
+     32.85,
+     29.0
+    ],
+    [
+     32.6,
+     29.6
+    ],
+    [
+     32.537,
+     29.974
+    ],
+    [
+     32.4,
+     30.3
+    ],
+    [
+     32.34,
+     30.8
+    ],
+    [
+     32.306,
+     31.263
+    ],
+    [
+     31.5448,
+     31.7133
+    ],
+    [
+     30.7761,
+     32.159
+    ],
+    [
+     30.0,
+     32.6
+    ],
+    [
+     29.0136,
+     32.8532
+    ],
+    [
+     28.0216,
+     33.0986
+    ],
+    [
+     27.0241,
+     33.3361
+    ],
+    [
+     26.0213,
+     33.5655
+    ],
+    [
+     25.0132,
+     33.7869
+    ],
+    [
+     24.0,
+     34.0
+    ],
+    [
+     23.0143,
+     34.1908
+    ],
+    [
+     22.0242,
+     34.3737
+    ],
+    [
+     21.0298,
+     34.5486
+    ],
+    [
+     20.0314,
+     34.7154
+    ],
+    [
+     19.0291,
+     34.874
+    ],
+    [
+     18.0229,
+     35.0244
+    ],
+    [
+     17.0132,
+     35.1664
+    ],
+    [
+     16.0,
+     35.3
+    ],
+    [
+     15.1772,
+     35.8057
+    ],
+    [
+     14.344,
+     36.3058
+    ],
+    [
+     13.5,
+     36.8
+    ],
+    [
+     12.7718,
+     37.0712
+    ],
+    [
+     12.0385,
+     37.3379
+    ],
+    [
+     11.3,
+     37.6
+    ],
+    [
+     10.6526,
+     37.9018
+    ],
+    [
+     10.0,
+     38.2
+    ],
+    [
+     8.9982,
+     38.1969
+    ],
+    [
+     7.9967,
+     38.1853
+    ],
+    [
+     6.9955,
+     38.1652
+    ],
+    [
+     5.9951,
+     38.1366
+    ],
+    [
+     4.9955,
+     38.0995
+    ],
+    [
+     3.9971,
+     38.054
+    ],
+    [
+     3.0,
+     38.0
+    ],
+    [
+     3.4456,
+     38.6117
+    ],
+    [
+     3.8988,
+     39.2218
+    ],
+    [
+     4.36,
+     39.83
+    ],
+    [
+     4.27,
+     39.88
+    ],
+    [
+     4.36,
+     39.83
+    ],
+    [
+     3.5641,
+     39.4253
+    ],
+    [
+     2.7775,
+     39.0153
+    ],
+    [
+     2.0,
+     38.6
+    ],
+    [
+     1.1082,
+     38.2566
+    ],
+    [
+     0.2249,
+     37.9066
+    ],
+    [
+     -0.65,
+     37.55
+    ],
+    [
+     -0.98,
+     37.56
+    ],
+    [
+     -0.988,
+     37.616
+    ],
+    [
+     -1.0947,
+     37.108
+    ],
+    [
+     -1.2,
+     36.6
+    ],
+    [
+     -2.1373,
+     36.4406
+    ],
+    [
+     -3.0707,
+     36.2739
+    ],
+    [
+     -4.0,
+     36.1
+    ],
+    [
+     -4.7505,
+     36.0523
+    ],
+    [
+     -5.5,
+     36.0
+    ],
+    [
+     -5.6,
+     35.95
+    ],
+    [
+     -6.15,
+     36.1
+    ],
+    [
+     -6.4,
+     36.45
+    ],
+    [
+     -6.293,
+     36.53
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "r-miles",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Miles's advance from Guanica",
+   "line": [
+    [
+     -66.916,
+     17.98
+    ],
+    [
+     -66.7,
+     18.05
+    ],
+    [
+     -66.36,
+     18.08
+    ],
+    [
+     -66.26,
+     18.14
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "maine",
+   "title": "The Maine blows up at Havana",
+   "time": "February 1898",
+   "narrative": "Spanish rule in Cuba had been under attack since the revolt of 1895. In January the United States sent the armoured cruiser Maine to Havana, to protect American citizens and press for reform, and shifted part of its North Atlantic Squadron to Key West. At 9:40 in the evening of 15 February the ship blew up and sank in the harbour; of a crew of 355, 260 died at once and six more soon after. The American inquiry blamed an outside explosion, the Spanish one an internal blast, and later investigators have split. Public feeling made war very hard to avoid.",
+   "positions": {
+    "us-atl": {
+     "at": [
+      -81.802,
+      24.555
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -82.359,
+      23.135
+     ],
+     "text": "Maine sinks, 15 Feb",
+     "kind": "death"
+    }
+   ],
+   "date": {
+    "year": 1898,
+    "month": 2
+   },
+   "camera": {
+    "center": [
+     -80.5,
+     23.3
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "sent the Maine",
+     "show": true
+    },
+    {
+     "name": "Captaincy General of Cuba",
+     "wikidata": "Q2039931",
+     "role": "Spanish colony",
+     "show": true
+    },
+    {
+     "name": "William McKinley",
+     "wikidata": "Q35041",
+     "role": "President"
+    },
+    {
+     "name": "Valeriano Weyler",
+     "wikidata": "Q732892",
+     "role": "Governor-General of Cuba, 1896-97"
+    }
+   ],
+   "features": {
+    "havana": {
+     "active": true
+    },
+    "maine-wreck": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "dewey-sails",
+   "title": "Dewey leaves Hong Kong",
+   "time": "27-30 April 1898",
+   "narrative": "War between the two states dated from late April. Assistant Navy Secretary Theodore Roosevelt had ordered Commodore George Dewey's Asiatic Squadron to keep full of coal and, if war came, to stop the Spanish squadron leaving the Asiatic coast and then act against the Philippines. The squadron left on 27 April and reached Manila Bay on the evening of 30 April. A revolution against Spain had been under truce there since the 1897 Pact of Biak-na-Bato, and its leaders were abroad. On 23 April Governor-General Basilio Augustin had called on Filipinos to stand with Spain.",
+   "positions": {
+    "us-asia": {
+     "at": [
+      119.4,
+      17.0
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-asia",
+     "type": "sail",
+     "path": [
+      [
+       114.17,
+       22.29
+      ],
+      [
+       114.4,
+       22.49
+      ],
+      [
+       116.0,
+       20.0
+      ],
+      [
+       119.4,
+       17.0
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1898,
+    "month": 4,
+    "end": {
+     "year": 1898,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     117.5,
+     18.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "role": "belligerent",
+     "show": true
+    },
+    {
+     "name": "Spain under the Restoration",
+     "wikidata": "Q1044536",
+     "role": "belligerent",
+     "show": true
+    },
+    {
+     "name": "George Dewey",
+     "wikidata": "Q467093",
+     "role": "commodore of the Asiatic Squadron"
+    },
+    {
+     "name": "Theodore Roosevelt",
+     "wikidata": "Q33866",
+     "role": "Assistant Secretary of the Navy"
+    },
+    {
+     "name": "Basilio Augustín",
+     "wikidata": "Q3547520",
+     "role": "Governor-General of the Philippines"
+    }
+   ],
+   "features": {
+    "hongkong": {
+     "active": true
+    },
+    "manila": {
+     "active": true
+    },
+    "r-dewey": {
+     "active": true,
+     "line": [
+      [
+       114.17,
+       22.29
+      ],
+      [
+       114.4,
+       22.49
+      ],
+      [
+       114.8051,
+       21.8689
+      ],
+      [
+       115.2068,
+       21.2469
+      ],
+      [
+       115.605,
+       20.6239
+      ],
+      [
+       116.0,
+       20.0
+      ],
+      [
+       116.6897,
+       19.405
+      ],
+      [
+       117.3744,
+       18.8073
+      ],
+      [
+       118.0542,
+       18.2072
+      ],
+      [
+       118.7294,
+       17.6048
+      ],
+      [
+       119.4,
+       17.0
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "manila-bay",
+   "title": "Manila Bay, 1 May",
+   "time": "1 May 1898",
+   "narrative": "Aboard the Olympia, Dewey defeated Admiral Patricio Montojo's Spanish squadron in a matter of hours, with only nine Americans wounded, and took control of Manila's harbour. His force had no base of its own in the Far East and was short of coal and ammunition. Afterwards warships of other powers crowded the bay; a German squadron of eight ships behaved provocatively until the Americans threatened conflict and the Germans backed down. Dewey held the bay, but he had no troops to take Manila itself.",
+   "positions": {
+    "us-asia": {
+     "at": [
+      120.88,
+      14.47
+     ]
+    },
+    "es-asia": {
+     "at": [
+      120.92,
+      14.5
+     ],
+     "state": "sunk"
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-asia",
+     "type": "sail",
+     "path": [
+      [
+       119.4,
+       17.0
+      ],
+      [
+       119.6,
+       15.2
+      ],
+      [
+       120.0,
+       14.6
+      ],
+      [
+       120.35,
+       14.28
+      ],
+      [
+       120.75,
+       14.4
+      ],
+      [
+       120.88,
+       14.47
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1898,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     120.6,
+     14.5
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Manila Bay",
+     "wikidata": "Q528550",
+     "role": "decisive naval battle"
+    },
+    {
+     "name": "Patricio Montojo",
+     "wikidata": "Q1506714",
+     "role": "commanded the Spanish squadron"
+    },
+    {
+     "name": "George Dewey",
+     "wikidata": "Q467093",
+     "role": "commodore"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Spain under the Restoration",
+     "wikidata": "Q1044536",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-dewey": {
+     "line": [
+      [
+       114.17,
+       22.29
+      ],
+      [
+       114.4,
+       22.49
+      ],
+      [
+       114.8051,
+       21.8689
+      ],
+      [
+       115.2068,
+       21.2469
+      ],
+      [
+       115.605,
+       20.6239
+      ],
+      [
+       116.0,
+       20.0
+      ],
+      [
+       116.6897,
+       19.405
+      ],
+      [
+       117.3744,
+       18.8073
+      ],
+      [
+       118.0542,
+       18.2072
+      ],
+      [
+       118.7294,
+       17.6048
+      ],
+      [
+       119.4,
+       17.0
+      ],
+      [
+       119.4671,
+       16.4
+      ],
+      [
+       119.5337,
+       15.8
+      ],
+      [
+       119.6,
+       15.2
+      ],
+      [
+       120.0,
+       14.6
+      ],
+      [
+       120.35,
+       14.28
+      ],
+      [
+       120.75,
+       14.4
+      ],
+      [
+       120.909,
+       14.482
+      ]
+     ]
+    },
+    "manila-bay-site": {
+     "active": true
+    },
+    "cavite": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "cienfuegos-san-juan",
+   "title": "Blows at Cienfuegos and San Juan",
+   "time": "11-12 May 1898",
+   "narrative": "The first fighting between the two sides in the Caribbean came on 11 May in the harbour of Cienfuegos, the southern end of the undersea cables that linked Cuba to Spain; American boats cut two of the three cables there. The next day Rear Admiral William Sampson led a squadron of twelve ships to bombard San Juan, the capital of Puerto Rico. The damage to the city was small, but the Americans set up a blockade of San Juan Bay. On 22 June the cruiser Isabel II and the destroyer Terror came out to counterattack and failed to break it, Terror being damaged.",
+   "positions": {
+    "us-atl": {
+     "at": [
+      -66.12,
+      18.46
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-atl",
+     "type": "sail",
+     "path": [
+      [
+       -81.802,
+       24.555
+      ],
+      [
+       -79.0,
+       24.0
+      ],
+      [
+       -77.0,
+       22.8
+      ],
+      [
+       -74.5,
+       21.9
+      ],
+      [
+       -72.0,
+       20.8
+      ],
+      [
+       -69.5,
+       20.5
+      ],
+      [
+       -67.0,
+       19.5
+      ],
+      [
+       -66.12,
+       18.46
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1898,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     -73.5,
+     21.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "William T. Sampson",
+     "wikidata": "Q2004801",
+     "role": "rear admiral commanding the North Atlantic Squadron"
+    },
+    {
+     "name": "United States Navy",
+     "wikidata": "Q11220",
+     "role": "blockading force"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Captaincy General of Cuba",
+     "wikidata": "Q2039931",
+     "show": true
+    }
+   ],
+   "features": {
+    "cienfuegos": {
+     "active": true
+    },
+    "sanjuan": {
+     "active": true
+    },
+    "r-atlantic": {
+     "active": true,
+     "line": [
+      [
+       -81.802,
+       24.555
+      ],
+      [
+       -80.8653,
+       24.3757
+      ],
+      [
+       -79.9313,
+       24.1907
+      ],
+      [
+       -79.0,
+       24.0
+      ],
+      [
+       -78.3293,
+       23.6028
+      ],
+      [
+       -77.6627,
+       23.2028
+      ],
+      [
+       -77.0,
+       22.8
+      ],
+      [
+       -76.1631,
+       22.5043
+      ],
+      [
+       -75.3297,
+       22.2042
+      ],
+      [
+       -74.5,
+       21.9
+      ],
+      [
+       -73.6625,
+       21.5375
+      ],
+      [
+       -72.8292,
+       21.1708
+      ],
+      [
+       -72.0,
+       20.8
+      ],
+      [
+       -71.1656,
+       20.704
+      ],
+      [
+       -70.3322,
+       20.604
+      ],
+      [
+       -69.5,
+       20.5
+      ],
+      [
+       -68.6631,
+       20.1706
+      ],
+      [
+       -67.8298,
+       19.8372
+      ],
+      [
+       -67.0,
+       19.5
+      ],
+      [
+       -66.5586,
+       18.9805
+      ],
+      [
+       -66.12,
+       18.46
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "santiago-bottled",
+   "title": "Cervera shut in at Santiago",
+   "time": "May-June 1898",
+   "narrative": "Spain's Admiral Pascual Cervera had sailed from the Cape Verde Islands with four armoured cruisers and three destroyers for the West Indies, after a council of admirals on 23 April. In May his fleet was found sheltering in Santiago harbour, and the American navy settled into a two-month standoff off the port. Lieutenant Richmond Hobson was sent by Sampson to sink the collier Merrimac in the harbour and so cork the fleet in. The attempt failed and he and his crew were captured, but he came home a hero. In June the navy took Guantanamo Bay as a sheltered base for the summer hurricane season.",
+   "positions": {
+    "es-cervera": {
+     "at": [
+      -75.87,
+      19.95
+     ]
+    },
+    "us-atl": {
+     "at": [
+      -75.6,
+      19.75
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "es-cervera",
+     "type": "sail",
+     "path": [
+      [
+       -24.99,
+       16.88
+      ],
+      [
+       -40.0,
+       15.0
+      ],
+      [
+       -61.5,
+       15.05
+      ],
+      [
+       -68.0,
+       14.0
+      ],
+      [
+       -73.0,
+       17.3
+      ],
+      [
+       -75.0,
+       17.8
+      ],
+      [
+       -75.6,
+       19.2
+      ],
+      [
+       -75.6,
+       19.6
+      ],
+      [
+       -75.87,
+       19.95
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "us-atl",
+     "type": "sail",
+     "path": [
+      [
+       -66.12,
+       18.46
+      ],
+      [
+       -67.5,
+       19.4
+      ],
+      [
+       -70.0,
+       20.6
+      ],
+      [
+       -72.5,
+       20.7
+      ],
+      [
+       -73.7,
+       20.4
+      ],
+      [
+       -73.85,
+       19.7
+      ],
+      [
+       -74.5,
+       19.5
+      ],
+      [
+       -75.1,
+       19.55
+      ],
+      [
+       -75.6,
+       19.75
+      ],
+      [
+       -75.6,
+       19.75
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -74.0,
+      19.6
+     ],
+     "text": "Blockade from late May",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1898,
+    "month": 5,
+    "end": {
+     "year": 1898,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -72.0,
+     19.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Pascual Cervera",
+     "wikidata": "Q927043",
+     "role": "Spanish admiral"
+    },
+    {
+     "name": "William T. Sampson",
+     "wikidata": "Q2004801",
+     "role": "American admiral"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Spain under the Restoration",
+     "wikidata": "Q1044536",
+     "show": true
+    }
+   ],
+   "features": {
+    "santiago": {
+     "active": true
+    },
+    "r-cervera": {
+     "active": true,
+     "line": [
+      [
+       -24.99,
+       16.88
+      ],
+      [
+       -25.8803,
+       16.7989
+      ],
+      [
+       -26.7697,
+       16.714
+      ],
+      [
+       -27.6584,
+       16.6253
+      ],
+      [
+       -28.5462,
+       16.5328
+      ],
+      [
+       -29.4332,
+       16.4366
+      ],
+      [
+       -30.3193,
+       16.3366
+      ],
+      [
+       -31.2044,
+       16.233
+      ],
+      [
+       -32.0886,
+       16.1257
+      ],
+      [
+       -32.9719,
+       16.0147
+      ],
+      [
+       -33.8541,
+       15.9002
+      ],
+      [
+       -34.7353,
+       15.782
+      ],
+      [
+       -35.6155,
+       15.6603
+      ],
+      [
+       -36.4946,
+       15.5352
+      ],
+      [
+       -37.3726,
+       15.4065
+      ],
+      [
+       -38.2495,
+       15.2744
+      ],
+      [
+       -39.1253,
+       15.1389
+      ],
+      [
+       -40.0,
+       15.0
+      ],
+      [
+       -40.8944,
+       15.0428
+      ],
+      [
+       -41.7891,
+       15.0821
+      ],
+      [
+       -42.6841,
+       15.118
+      ],
+      [
+       -43.5794,
+       15.1503
+      ],
+      [
+       -44.475,
+       15.179
+      ],
+      [
+       -45.3708,
+       15.2042
+      ],
+      [
+       -46.2668,
+       15.2259
+      ],
+      [
+       -47.163,
+       15.244
+      ],
+      [
+       -48.0593,
+       15.2586
+      ],
+      [
+       -48.9557,
+       15.2696
+      ],
+      [
+       -49.8522,
+       15.2771
+      ],
+      [
+       -50.7487,
+       15.2809
+      ],
+      [
+       -51.6453,
+       15.2813
+      ],
+      [
+       -52.5418,
+       15.278
+      ],
+      [
+       -53.4383,
+       15.2712
+      ],
+      [
+       -54.3348,
+       15.2608
+      ],
+      [
+       -55.2311,
+       15.2469
+      ],
+      [
+       -56.1273,
+       15.2294
+      ],
+      [
+       -57.0233,
+       15.2083
+      ],
+      [
+       -57.9192,
+       15.1837
+      ],
+      [
+       -58.8148,
+       15.1556
+      ],
+      [
+       -59.7102,
+       15.1239
+      ],
+      [
+       -60.6052,
+       15.0887
+      ],
+      [
+       -61.5,
+       15.05
+      ],
+      [
+       -62.3158,
+       14.9287
+      ],
+      [
+       -63.1307,
+       14.8044
+      ],
+      [
+       -63.9447,
+       14.6773
+      ],
+      [
+       -64.7577,
+       14.5474
+      ],
+      [
+       -65.5698,
+       14.4147
+      ],
+      [
+       -66.3808,
+       14.2792
+      ],
+      [
+       -67.1909,
+       14.1409
+      ],
+      [
+       -68.0,
+       14.0
+      ],
+      [
+       -68.7047,
+       14.4782
+      ],
+      [
+       -69.4124,
+       14.9542
+      ],
+      [
+       -70.1232,
+       15.4281
+      ],
+      [
+       -70.8373,
+       15.8997
+      ],
+      [
+       -71.5547,
+       16.3689
+      ],
+      [
+       -72.2756,
+       16.8357
+      ],
+      [
+       -73.0,
+       17.3
+      ],
+      [
+       -73.6654,
+       17.4689
+      ],
+      [
+       -74.3321,
+       17.6356
+      ],
+      [
+       -75.0,
+       17.8
+      ],
+      [
+       -75.2988,
+       18.5002
+      ],
+      [
+       -75.6,
+       19.2
+      ],
+      [
+       -75.6,
+       19.6
+      ],
+      [
+       -75.87,
+       19.95
+      ]
+     ]
+    },
+    "r-atlantic": {
+     "line": [
+      [
+       -81.802,
+       24.555
+      ],
+      [
+       -80.8653,
+       24.3757
+      ],
+      [
+       -79.9313,
+       24.1907
+      ],
+      [
+       -79.0,
+       24.0
+      ],
+      [
+       -78.3293,
+       23.6028
+      ],
+      [
+       -77.6627,
+       23.2028
+      ],
+      [
+       -77.0,
+       22.8
+      ],
+      [
+       -76.1631,
+       22.5043
+      ],
+      [
+       -75.3297,
+       22.2042
+      ],
+      [
+       -74.5,
+       21.9
+      ],
+      [
+       -73.6625,
+       21.5375
+      ],
+      [
+       -72.8292,
+       21.1708
+      ],
+      [
+       -72.0,
+       20.8
+      ],
+      [
+       -71.1656,
+       20.704
+      ],
+      [
+       -70.3322,
+       20.604
+      ],
+      [
+       -69.5,
+       20.5
+      ],
+      [
+       -68.6631,
+       20.1706
+      ],
+      [
+       -67.8298,
+       19.8372
+      ],
+      [
+       -67.0,
+       19.5
+      ],
+      [
+       -66.5586,
+       18.9805
+      ],
+      [
+       -66.12,
+       18.46
+      ],
+      [
+       -66.8081,
+       18.9313
+      ],
+      [
+       -67.5,
+       19.4
+      ],
+      [
+       -68.3291,
+       19.8039
+      ],
+      [
+       -69.1624,
+       20.2039
+      ],
+      [
+       -70.0,
+       20.6
+      ],
+      [
+       -70.833,
+       20.6373
+      ],
+      [
+       -71.6663,
+       20.6707
+      ],
+      [
+       -72.5,
+       20.7
+      ],
+      [
+       -73.1006,
+       20.551
+      ],
+      [
+       -73.7,
+       20.4
+      ],
+      [
+       -73.85,
+       19.7
+      ],
+      [
+       -74.5,
+       19.5
+      ],
+      [
+       -75.1,
+       19.55
+      ],
+      [
+       -75.6,
+       19.75
+      ],
+      [
+       -75.87,
+       19.95
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "aguinaldo",
+   "title": "Aguinaldo rises again",
+   "time": "May-June 1898",
+   "narrative": "Dewey brought Emilio Aguinaldo from exile in Hong Kong to rally Filipinos against Spain. By 9 June his forces held the provinces of Bulacan, Cavite, Laguna, Batangas, Bataan, Zambales, Pampanga, Pangasinan and Mindoro and had besieged Manila. On 12 June Aguinaldo proclaimed the independence of the Philippines. Meanwhile the United States prepared an army to send out, and the revolutionaries would later resent being kept out of the capital. Their government is dated from 23 June.",
+   "positions": {
+    "ph-army": {
+     "at": [
+      120.95,
+      14.45
+     ]
+    }
+   },
+   "date": {
+    "year": 1898,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     120.7,
+     14.9
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Emilio Aguinaldo",
+     "wikidata": "Q188939",
+     "role": "revolutionary leader"
+    },
+    {
+     "name": "Revolutionary Government of the Philippines",
+     "wikidata": "Q53553879",
+     "role": "proclaimed 1898",
+     "show": true
+    },
+    {
+     "name": "Philippine Revolutionary Army",
+     "wikidata": "Q3545231",
+     "role": "besieging Manila"
+    },
+    {
+     "name": "Spain under the Restoration",
+     "wikidata": "Q1044536",
+     "show": true
+    }
+   ],
+   "features": {
+    "rev-held": {
+     "active": true,
+     "area": [
+      [
+       121.339,
+       13.9
+      ],
+      [
+       121.2977,
+       13.8041
+      ],
+      [
+       121.2259,
+       13.7675
+      ],
+      [
+       121.1714,
+       13.768
+      ],
+      [
+       120.8029,
+       14.0034
+      ],
+      [
+       120.1728,
+       14.8444
+      ],
+      [
+       120.1629,
+       14.9254
+      ],
+      [
+       120.3623,
+       15.9256
+      ],
+      [
+       120.4018,
+       15.9964
+      ],
+      [
+       120.449,
+       16.0257
+      ],
+      [
+       120.5044,
+       16.0348
+      ],
+      [
+       120.5834,
+       16.0085
+      ],
+      [
+       121.2836,
+       15.5082
+      ],
+      [
+       121.3304,
+       15.449
+      ]
+     ]
+    },
+    "manila": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "guam",
+   "title": "Guam falls without a fight",
+   "time": "20-21 June 1898",
+   "narrative": "The protected cruiser Charleston, under Captain Henry Glass, and three transports carrying troops to the Philippines entered Apra Harbor on 20 June. Glass had opened sealed orders to take Guam on the way. He fired a few rounds at the empty Fort Santa Cruz; two local officials came out to apologise for having no powder to return what they took for a salute. Next day the governor and his small garrison surrendered, and the Spaniards were carried off as prisoners to the Philippines. No American force stayed on the island.",
+   "positions": {
+    "us-convoy": {
+     "at": [
+      144.651,
+      13.426
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-convoy",
+     "type": "sail",
+     "path": [
+      [
+       -122.408,
+       37.788
+      ],
+      [
+       -140.0,
+       26.0
+      ],
+      [
+       -158.0,
+       24.0
+      ],
+      [
+       -170.0,
+       21.0
+      ],
+      [
+       -179.0,
+       18.5
+      ],
+      [
+       179.0,
+       17.0
+      ],
+      [
+       165.0,
+       15.0
+      ],
+      [
+       150.0,
+       14.0
+      ],
+      [
+       144.651,
+       13.426
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1898,
+    "month": 6
+   },
+   "camera": {
+    "center": [
+     -178.0,
+     25.0
+    ],
+    "zoom": 2.6
+   },
+   "entities": [
+    {
+     "name": "Guam",
+     "wikidata": "Q16635",
+     "role": "taken en route"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Spain under the Restoration",
+     "wikidata": "Q1044536",
+     "show": true
+    }
+   ],
+   "features": {
+    "guam": {
+     "active": true,
+     "state": "captured",
+     "by": "us"
+    },
+    "r-convoy": {
+     "active": true,
+     "line": [
+      [
+       -122.408,
+       37.788
+      ],
+      [
+       -123.314,
+       37.3109
+      ],
+      [
+       -124.2084,
+       36.8271
+      ],
+      [
+       -125.0916,
+       36.3366
+      ],
+      [
+       -125.9636,
+       35.8397
+      ],
+      [
+       -126.8247,
+       35.3366
+      ],
+      [
+       -127.675,
+       34.8274
+      ],
+      [
+       -128.5149,
+       34.3124
+      ],
+      [
+       -129.3445,
+       33.7918
+      ],
+      [
+       -130.1639,
+       33.2656
+      ],
+      [
+       -130.9736,
+       32.7342
+      ],
+      [
+       -131.7735,
+       32.1976
+      ],
+      [
+       -132.5641,
+       31.656
+      ],
+      [
+       -133.3454,
+       31.1096
+      ],
+      [
+       -134.1178,
+       30.5586
+      ],
+      [
+       -134.8814,
+       30.003
+      ],
+      [
+       -135.6365,
+       29.4431
+      ],
+      [
+       -136.3833,
+       28.879
+      ],
+      [
+       -137.1219,
+       28.3108
+      ],
+      [
+       -137.8527,
+       27.7387
+      ],
+      [
+       -138.5759,
+       27.1627
+      ],
+      [
+       -139.2915,
+       26.5831
+      ],
+      [
+       -140.0,
+       26.0
+      ],
+      [
+       -140.9599,
+       25.9501
+      ],
+      [
+       -141.9188,
+       25.8938
+      ],
+      [
+       -142.8769,
+       25.8312
+      ],
+      [
+       -143.8338,
+       25.7624
+      ],
+      [
+       -144.7896,
+       25.6873
+      ],
+      [
+       -145.7442,
+       25.606
+      ],
+      [
+       -146.6974,
+       25.5185
+      ],
+      [
+       -147.6491,
+       25.4249
+      ],
+      [
+       -148.5993,
+       25.3251
+      ],
+      [
+       -149.548,
+       25.2192
+      ],
+      [
+       -150.4949,
+       25.1073
+      ],
+      [
+       -151.44,
+       24.9894
+      ],
+      [
+       -152.3833,
+       24.8656
+      ],
+      [
+       -153.3247,
+       24.7358
+      ],
+      [
+       -154.264,
+       24.6002
+      ],
+      [
+       -155.2013,
+       24.4587
+      ],
+      [
+       -156.1364,
+       24.3115
+      ],
+      [
+       -157.0694,
+       24.1586
+      ],
+      [
+       -158.0,
+       24.0
+      ],
+      [
+       -158.9413,
+       23.8017
+      ],
+      [
+       -159.8797,
+       23.5978
+      ],
+      [
+       -160.8151,
+       23.3882
+      ],
+      [
+       -161.7476,
+       23.1731
+      ],
+      [
+       -162.677,
+       22.9525
+      ],
+      [
+       -163.6033,
+       22.7265
+      ],
+      [
+       -164.5266,
+       22.4952
+      ],
+      [
+       -165.4467,
+       22.2586
+      ],
+      [
+       -166.3637,
+       22.0169
+      ],
+      [
+       -167.2775,
+       21.7701
+      ],
+      [
+       -168.1882,
+       21.5183
+      ],
+      [
+       -169.0957,
+       21.2616
+      ],
+      [
+       -170.0,
+       21.0
+      ],
+      [
+       -170.9127,
+       20.7707
+      ],
+      [
+       -171.8226,
+       20.5367
+      ],
+      [
+       -172.7296,
+       20.2978
+      ],
+      [
+       -173.6339,
+       20.0544
+      ],
+      [
+       -174.5353,
+       19.8063
+      ],
+      [
+       -175.4339,
+       19.5538
+      ],
+      [
+       -176.3297,
+       19.2968
+      ],
+      [
+       -177.2226,
+       19.0354
+      ],
+      [
+       -178.1127,
+       18.7698
+      ],
+      [
+       -179.0,
+       18.5
+      ],
+      [
+       -179.6704,
+       18.0023
+      ],
+      [
+       179.663,
+       17.5022
+      ],
+      [
+       179.0,
+       17.0
+      ],
+      [
+       178.1171,
+       16.9023
+      ],
+      [
+       177.2352,
+       16.8008
+      ],
+      [
+       176.3543,
+       16.6955
+      ],
+      [
+       175.4743,
+       16.5865
+      ],
+      [
+       174.5953,
+       16.4738
+      ],
+      [
+       173.7174,
+       16.3575
+      ],
+      [
+       172.8406,
+       16.2375
+      ],
+      [
+       171.9648,
+       16.1139
+      ],
+      [
+       171.0901,
+       15.9868
+      ],
+      [
+       170.2166,
+       15.8561
+      ],
+      [
+       169.3442,
+       15.722
+      ],
+      [
+       168.473,
+       15.5844
+      ],
+      [
+       167.6029,
+       15.4433
+      ],
+      [
+       166.7341,
+       15.2989
+      ],
+      [
+       165.8664,
+       15.1511
+      ],
+      [
+       165.0,
+       15.0
+      ],
+      [
+       164.1144,
+       14.968
+      ],
+      [
+       163.229,
+       14.9326
+      ],
+      [
+       162.344,
+       14.8937
+      ],
+      [
+       161.4593,
+       14.8515
+      ],
+      [
+       160.575,
+       14.8059
+      ],
+      [
+       159.691,
+       14.7569
+      ],
+      [
+       158.8075,
+       14.7046
+      ],
+      [
+       157.9244,
+       14.6489
+      ],
+      [
+       157.0417,
+       14.5899
+      ],
+      [
+       156.1596,
+       14.5275
+      ],
+      [
+       155.2779,
+       14.4619
+      ],
+      [
+       154.3968,
+       14.393
+      ],
+      [
+       153.5162,
+       14.3209
+      ],
+      [
+       152.6363,
+       14.2454
+      ],
+      [
+       151.7569,
+       14.1668
+      ],
+      [
+       150.8781,
+       14.085
+      ],
+      [
+       150.0,
+       14.0
+      ],
+      [
+       149.1067,
+       13.9124
+      ],
+      [
+       148.2141,
+       13.8215
+      ],
+      [
+       147.3222,
+       13.7274
+      ],
+      [
+       146.4311,
+       13.6301
+      ],
+      [
+       145.5407,
+       13.5296
+      ],
+      [
+       144.651,
+       13.426
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "cuba-landings",
+   "title": "Landings near Santiago",
+   "time": "10-24 June 1898",
+   "narrative": "The First Marine Battalion landed at Guantanamo Bay on 10 June. On 22-24 June General William Shafter's Fifth Army Corps landed at Daiquiri and Siboney, east of Santiago, to make a base. On 24 June an advance guard under former Confederate general Joseph Wheeler, including the Rough Riders, caught up with the Spanish rearguard, about 2,000 men under General Antero Rubin, who ambushed them at Las Guasimas. The fight was indecisive and the Spaniards fell back as planned toward Santiago. Cuban forces under Calixto Garcia helped the Americans.",
+   "positions": {
+    "us-marines": {
+     "at": [
+      -75.159,
+      19.919
+     ]
+    },
+    "us-army": {
+     "at": [
+      -75.706,
+      19.961
+     ]
+    },
+    "cu-army": {
+     "at": [
+      -75.95,
+      20.04
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-army",
+     "type": "advance",
+     "path": [
+      [
+       -75.627,
+       19.947
+      ],
+      [
+       -75.706,
+       19.961
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1898,
+    "month": 6,
+    "end": {
+     "year": 1898,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -75.5,
+     20.0
+    ],
+    "zoom": 9.0
+   },
+   "entities": [
+    {
+     "name": "William Shafter",
+     "wikidata": "Q582285",
+     "role": "commanded the Fifth Corps"
+    },
+    {
+     "name": "Joseph Wheeler",
+     "wikidata": "Q1708240",
+     "role": "led the advance guard"
+    },
+    {
+     "name": "Rough Riders",
+     "wikidata": "Q2093017",
+     "role": "volunteer cavalry"
+    },
+    {
+     "name": "Calixto García",
+     "wikidata": "Q935398",
+     "role": "Cuban general"
+    },
+    {
+     "name": "Ejército Libertador Cubano",
+     "wikidata": "Q3049553",
+     "role": "allied with the Americans"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Captaincy General of Cuba",
+     "wikidata": "Q2039931",
+     "show": true
+    }
+   ],
+   "features": {
+    "guantanamo": {
+     "active": true,
+     "state": "captured",
+     "by": "us"
+    },
+    "daiquiri": {
+     "active": true
+    },
+    "siboney": {
+     "active": true
+    },
+    "las-guasimas": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "manila-reinforced",
+   "title": "American troops reach Manila",
+   "time": "30 June-5 August 1898",
+   "narrative": "Troops began leaving San Francisco on 25 May and reached Manila on 30 June; they were formed into the Eighth Army Corps on 21 June while still at sea. About 11,000 American ground troops were sent to the Philippines in all. Spanish defenders in Manila were now penned in between the American fleet and Aguinaldo's army outside the city. On 5 August, on Madrid's orders, Governor-General Augustin handed the command to his deputy, Fermin Jaudenes.",
+   "positions": {
+    "us-convoy": {
+     "at": [
+      120.93,
+      14.49
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-convoy",
+     "type": "sail",
+     "path": [
+      [
+       144.651,
+       13.426
+      ],
+      [
+       142.0,
+       17.0
+      ],
+      [
+       130.0,
+       19.5
+      ],
+      [
+       123.0,
+       20.2
+      ],
+      [
+       120.6,
+       19.6
+      ],
+      [
+       119.6,
+       18.6
+      ],
+      [
+       119.5,
+       16.0
+      ],
+      [
+       120.0,
+       14.6
+      ],
+      [
+       120.35,
+       14.28
+      ],
+      [
+       120.75,
+       14.4
+      ],
+      [
+       120.93,
+       14.49
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1898,
+    "month": 6,
+    "end": {
+     "year": 1898,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     120.7,
+     14.6
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Wesley Merritt",
+     "wikidata": "Q889233",
+     "role": "American commander"
+    },
+    {
+     "name": "Fermín Jáudenes",
+     "wikidata": "Q5444427",
+     "role": "deputy governor-general"
+    },
+    {
+     "name": "Emilio Aguinaldo",
+     "wikidata": "Q188939",
+     "role": "besieging from the countryside"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Revolutionary Government of the Philippines",
+     "wikidata": "Q53553879",
+     "show": true
+    }
+   ],
+   "features": {
+    "r-convoy": {
+     "line": [
+      [
+       -122.408,
+       37.788
+      ],
+      [
+       -123.314,
+       37.3109
+      ],
+      [
+       -124.2084,
+       36.8271
+      ],
+      [
+       -125.0916,
+       36.3366
+      ],
+      [
+       -125.9636,
+       35.8397
+      ],
+      [
+       -126.8247,
+       35.3366
+      ],
+      [
+       -127.675,
+       34.8274
+      ],
+      [
+       -128.5149,
+       34.3124
+      ],
+      [
+       -129.3445,
+       33.7918
+      ],
+      [
+       -130.1639,
+       33.2656
+      ],
+      [
+       -130.9736,
+       32.7342
+      ],
+      [
+       -131.7735,
+       32.1976
+      ],
+      [
+       -132.5641,
+       31.656
+      ],
+      [
+       -133.3454,
+       31.1096
+      ],
+      [
+       -134.1178,
+       30.5586
+      ],
+      [
+       -134.8814,
+       30.003
+      ],
+      [
+       -135.6365,
+       29.4431
+      ],
+      [
+       -136.3833,
+       28.879
+      ],
+      [
+       -137.1219,
+       28.3108
+      ],
+      [
+       -137.8527,
+       27.7387
+      ],
+      [
+       -138.5759,
+       27.1627
+      ],
+      [
+       -139.2915,
+       26.5831
+      ],
+      [
+       -140.0,
+       26.0
+      ],
+      [
+       -140.9599,
+       25.9501
+      ],
+      [
+       -141.9188,
+       25.8938
+      ],
+      [
+       -142.8769,
+       25.8312
+      ],
+      [
+       -143.8338,
+       25.7624
+      ],
+      [
+       -144.7896,
+       25.6873
+      ],
+      [
+       -145.7442,
+       25.606
+      ],
+      [
+       -146.6974,
+       25.5185
+      ],
+      [
+       -147.6491,
+       25.4249
+      ],
+      [
+       -148.5993,
+       25.3251
+      ],
+      [
+       -149.548,
+       25.2192
+      ],
+      [
+       -150.4949,
+       25.1073
+      ],
+      [
+       -151.44,
+       24.9894
+      ],
+      [
+       -152.3833,
+       24.8656
+      ],
+      [
+       -153.3247,
+       24.7358
+      ],
+      [
+       -154.264,
+       24.6002
+      ],
+      [
+       -155.2013,
+       24.4587
+      ],
+      [
+       -156.1364,
+       24.3115
+      ],
+      [
+       -157.0694,
+       24.1586
+      ],
+      [
+       -158.0,
+       24.0
+      ],
+      [
+       -158.9413,
+       23.8017
+      ],
+      [
+       -159.8797,
+       23.5978
+      ],
+      [
+       -160.8151,
+       23.3882
+      ],
+      [
+       -161.7476,
+       23.1731
+      ],
+      [
+       -162.677,
+       22.9525
+      ],
+      [
+       -163.6033,
+       22.7265
+      ],
+      [
+       -164.5266,
+       22.4952
+      ],
+      [
+       -165.4467,
+       22.2586
+      ],
+      [
+       -166.3637,
+       22.0169
+      ],
+      [
+       -167.2775,
+       21.7701
+      ],
+      [
+       -168.1882,
+       21.5183
+      ],
+      [
+       -169.0957,
+       21.2616
+      ],
+      [
+       -170.0,
+       21.0
+      ],
+      [
+       -170.9127,
+       20.7707
+      ],
+      [
+       -171.8226,
+       20.5367
+      ],
+      [
+       -172.7296,
+       20.2978
+      ],
+      [
+       -173.6339,
+       20.0544
+      ],
+      [
+       -174.5353,
+       19.8063
+      ],
+      [
+       -175.4339,
+       19.5538
+      ],
+      [
+       -176.3297,
+       19.2968
+      ],
+      [
+       -177.2226,
+       19.0354
+      ],
+      [
+       -178.1127,
+       18.7698
+      ],
+      [
+       -179.0,
+       18.5
+      ],
+      [
+       -179.6704,
+       18.0023
+      ],
+      [
+       179.663,
+       17.5022
+      ],
+      [
+       179.0,
+       17.0
+      ],
+      [
+       178.1171,
+       16.9023
+      ],
+      [
+       177.2352,
+       16.8008
+      ],
+      [
+       176.3543,
+       16.6955
+      ],
+      [
+       175.4743,
+       16.5865
+      ],
+      [
+       174.5953,
+       16.4738
+      ],
+      [
+       173.7174,
+       16.3575
+      ],
+      [
+       172.8406,
+       16.2375
+      ],
+      [
+       171.9648,
+       16.1139
+      ],
+      [
+       171.0901,
+       15.9868
+      ],
+      [
+       170.2166,
+       15.8561
+      ],
+      [
+       169.3442,
+       15.722
+      ],
+      [
+       168.473,
+       15.5844
+      ],
+      [
+       167.6029,
+       15.4433
+      ],
+      [
+       166.7341,
+       15.2989
+      ],
+      [
+       165.8664,
+       15.1511
+      ],
+      [
+       165.0,
+       15.0
+      ],
+      [
+       164.1144,
+       14.968
+      ],
+      [
+       163.229,
+       14.9326
+      ],
+      [
+       162.344,
+       14.8937
+      ],
+      [
+       161.4593,
+       14.8515
+      ],
+      [
+       160.575,
+       14.8059
+      ],
+      [
+       159.691,
+       14.7569
+      ],
+      [
+       158.8075,
+       14.7046
+      ],
+      [
+       157.9244,
+       14.6489
+      ],
+      [
+       157.0417,
+       14.5899
+      ],
+      [
+       156.1596,
+       14.5275
+      ],
+      [
+       155.2779,
+       14.4619
+      ],
+      [
+       154.3968,
+       14.393
+      ],
+      [
+       153.5162,
+       14.3209
+      ],
+      [
+       152.6363,
+       14.2454
+      ],
+      [
+       151.7569,
+       14.1668
+      ],
+      [
+       150.8781,
+       14.085
+      ],
+      [
+       150.0,
+       14.0
+      ],
+      [
+       149.1067,
+       13.9124
+      ],
+      [
+       148.2141,
+       13.8215
+      ],
+      [
+       147.3222,
+       13.7274
+      ],
+      [
+       146.4311,
+       13.6301
+      ],
+      [
+       145.5407,
+       13.5296
+      ],
+      [
+       144.651,
+       13.426
+      ],
+      [
+       144.1278,
+       14.1432
+      ],
+      [
+       143.6013,
+       14.8593
+      ],
+      [
+       143.0713,
+       15.5742
+      ],
+      [
+       142.5376,
+       16.2878
+      ],
+      [
+       142.0,
+       17.0
+      ],
+      [
+       141.0894,
+       17.2183
+      ],
+      [
+       140.1767,
+       17.4325
+      ],
+      [
+       139.2618,
+       17.6425
+      ],
+      [
+       138.3449,
+       17.8483
+      ],
+      [
+       137.4258,
+       18.0497
+      ],
+      [
+       136.5047,
+       18.2469
+      ],
+      [
+       135.5815,
+       18.4396
+      ],
+      [
+       134.6562,
+       18.6279
+      ],
+      [
+       133.7289,
+       18.8116
+      ],
+      [
+       132.7996,
+       18.9907
+      ],
+      [
+       131.8683,
+       19.1652
+      ],
+      [
+       130.9351,
+       19.335
+      ],
+      [
+       130.0,
+       19.5
+      ],
+      [
+       129.1285,
+       19.6024
+      ],
+      [
+       128.256,
+       19.7005
+      ],
+      [
+       127.3823,
+       19.7945
+      ],
+      [
+       126.5077,
+       19.8842
+      ],
+      [
+       125.6321,
+       19.9696
+      ],
+      [
+       124.7556,
+       20.0507
+      ],
+      [
+       123.8782,
+       20.1275
+      ],
+      [
+       123.0,
+       20.2
+      ],
+      [
+       122.198,
+       20.0036
+      ],
+      [
+       121.398,
+       19.8036
+      ],
+      [
+       120.6,
+       19.6
+      ],
+      [
+       120.0985,
+       19.1007
+      ],
+      [
+       119.6,
+       18.6
+      ],
+      [
+       119.5663,
+       17.7333
+      ],
+      [
+       119.533,
+       16.8667
+      ],
+      [
+       119.5,
+       16.0
+      ],
+      [
+       119.7508,
+       15.3001
+      ],
+      [
+       120.0,
+       14.6
+      ],
+      [
+       120.35,
+       14.28
+      ],
+      [
+       120.75,
+       14.4
+      ],
+      [
+       120.93,
+       14.49
+      ]
+     ]
+    },
+    "manila": {
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "camara-sails",
+   "title": "Camara's squadron heads east",
+   "time": "16 June-6 July 1898",
+   "narrative": "Shortly after the war began, Spain gathered a second squadron at Cadiz under Rear Admiral Manuel de la Camara, with the battleship Pelayo and the new armoured cruiser Emperador Carlos V, to guard the Spanish coast; it lay idle there while Montojo's squadron was destroyed and Cervera's bottled up at Santiago. On 15 June it was ordered to the Philippines to destroy Dewey, escorting two transports with 4,000 troops. It sailed on 16 June and reached Port Said on 26 June. American agents had bought the coal at Suez and Britain refused coaling in Egyptian waters. The ships passed through the Suez Canal on 5-6 July. Rumours of the plan, reported from mid-May, had already led Washington to arrange to send more troops and two monitors to Dewey.",
+   "positions": {
+    "es-camara": {
+     "at": [
+      33.0,
+      28.6
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "es-camara",
+     "type": "sail",
+     "path": [
+      [
+       -6.293,
+       36.53
+      ],
+      [
+       -6.4,
+       36.45
+      ],
+      [
+       -6.15,
+       36.1
+      ],
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       -5.0,
+       35.95
+      ],
+      [
+       -3.5,
+       36.2
+      ],
+      [
+       3.0,
+       37.7
+      ],
+      [
+       10.0,
+       38.2
+      ],
+      [
+       11.3,
+       37.6
+      ],
+      [
+       13.5,
+       36.8
+      ],
+      [
+       16.0,
+       35.3
+      ],
+      [
+       24.0,
+       34.0
+      ],
+      [
+       30.0,
+       32.6
+      ],
+      [
+       32.306,
+       31.263
+      ],
+      [
+       32.34,
+       30.8
+      ],
+      [
+       32.4,
+       30.3
+      ],
+      [
+       32.537,
+       29.974
+      ],
+      [
+       32.6,
+       29.6
+      ],
+      [
+       32.85,
+       29.0
+      ],
+      [
+       33.0,
+       28.6
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1898,
+    "month": 6,
+    "end": {
+     "year": 1898,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     16.0,
+     34.0
+    ],
+    "zoom": 3.8
+   },
+   "entities": [
+    {
+     "name": "Manuel de la Cámara",
+     "wikidata": "Q16825346",
+     "role": "rear admiral of the 2nd Squadron"
+    },
+    {
+     "name": "Spain under the Restoration",
+     "wikidata": "Q1044536",
+     "show": true
+    }
+   ],
+   "features": {
+    "cadiz": {
+     "active": true
+    },
+    "portsaid": {
+     "active": true
+    },
+    "r-camara": {
+     "active": true,
+     "line": [
+      [
+       -6.293,
+       36.53
+      ],
+      [
+       -6.4,
+       36.45
+      ],
+      [
+       -6.15,
+       36.1
+      ],
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       -5.0,
+       35.95
+      ],
+      [
+       -4.2512,
+       36.0773
+      ],
+      [
+       -3.5,
+       36.2
+      ],
+      [
+       -2.5874,
+       36.4357
+      ],
+      [
+       -1.6693,
+       36.6645
+      ],
+      [
+       -0.7458,
+       36.8862
+      ],
+      [
+       0.183,
+       37.1006
+      ],
+      [
+       1.117,
+       37.3078
+      ],
+      [
+       2.056,
+       37.5077
+      ],
+      [
+       3.0,
+       37.7
+      ],
+      [
+       3.9936,
+       37.7967
+      ],
+      [
+       4.9897,
+       37.8851
+      ],
+      [
+       5.9881,
+       37.9651
+      ],
+      [
+       6.9885,
+       38.0366
+      ],
+      [
+       7.9908,
+       38.0996
+      ],
+      [
+       8.9947,
+       38.1541
+      ],
+      [
+       10.0,
+       38.2
+      ],
+      [
+       10.6526,
+       37.9018
+      ],
+      [
+       11.3,
+       37.6
+      ],
+      [
+       12.0385,
+       37.3379
+      ],
+      [
+       12.7718,
+       37.0712
+      ],
+      [
+       13.5,
+       36.8
+      ],
+      [
+       14.344,
+       36.3058
+      ],
+      [
+       15.1772,
+       35.8057
+      ],
+      [
+       16.0,
+       35.3
+      ],
+      [
+       17.0132,
+       35.1664
+      ],
+      [
+       18.0229,
+       35.0244
+      ],
+      [
+       19.0291,
+       34.874
+      ],
+      [
+       20.0314,
+       34.7154
+      ],
+      [
+       21.0298,
+       34.5486
+      ],
+      [
+       22.0242,
+       34.3737
+      ],
+      [
+       23.0143,
+       34.1908
+      ],
+      [
+       24.0,
+       34.0
+      ],
+      [
+       25.0132,
+       33.7869
+      ],
+      [
+       26.0213,
+       33.5655
+      ],
+      [
+       27.0241,
+       33.3361
+      ],
+      [
+       28.0216,
+       33.0986
+      ],
+      [
+       29.0136,
+       32.8532
+      ],
+      [
+       30.0,
+       32.6
+      ],
+      [
+       30.7761,
+       32.159
+      ],
+      [
+       31.5448,
+       31.7133
+      ],
+      [
+       32.306,
+       31.263
+      ],
+      [
+       32.34,
+       30.8
+      ],
+      [
+       32.4,
+       30.3
+      ],
+      [
+       32.537,
+       29.974
+      ],
+      [
+       32.6,
+       29.6
+      ],
+      [
+       32.85,
+       29.0
+      ],
+      [
+       33.0,
+       28.6
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "san-juan-hill",
+   "title": "El Caney and San Juan Hill",
+   "time": "1 July 1898",
+   "narrative": "On 1 July about 15,000 American regulars and volunteers, among them the four Black regular regiments and Roosevelt's Rough Riders, with rebel Cuban forces, attacked some 1,270 entrenched Spaniards at El Caney and San Juan Hill outside Santiago. The frontal assaults cost more than 200 American dead and close to 1,200 wounded, and Gatling gun fire was critical to success. Admiral Cervera decided two days later to break out of Santiago. After the battles the American advance halted, the Spaniards held Fort Canosa and the Americans and Cubans began a siege of the city. The Escario column from Manzanillo fought its way through Cuban resistance but arrived too late.",
+   "positions": {
+    "us-army": {
+     "at": [
+      -75.78,
+      20.02
+     ]
+    },
+    "cu-army": {
+     "at": [
+      -75.88,
+      20.03
+     ]
+    },
+    "es-santiago": {
+     "at": [
+      -75.81,
+      20.03
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-army",
+     "type": "attack",
+     "path": [
+      [
+       -75.706,
+       19.961
+      ],
+      [
+       -75.78,
+       20.02
+      ]
+     ]
+    },
+    {
+     "unit": "cu-army",
+     "type": "advance",
+     "path": [
+      [
+       -75.95,
+       20.04
+      ],
+      [
+       -75.88,
+       20.03
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1898,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     -75.75,
+     20.0
+    ],
+    "zoom": 10.5
+   },
+   "entities": [
+    {
+     "name": "Battle of San Juan Hill",
+     "wikidata": "Q1215310",
+     "role": "the main assault"
+    },
+    {
+     "name": "Rough Riders",
+     "wikidata": "Q2093017",
+     "role": "took part"
+    },
+    {
+     "name": "William Shafter",
+     "wikidata": "Q582285",
+     "role": "commander"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Captaincy General of Cuba",
+     "wikidata": "Q2039931",
+     "show": true
+    }
+   ],
+   "features": {
+    "san-juan-hill": {
+     "active": true,
+     "state": "contested"
+    },
+    "el-caney": {
+     "active": true
+    },
+    "siege-line": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "santiago-fleet",
+   "title": "Cervera's squadron destroyed",
+   "time": "3 July 1898",
+   "narrative": "The battle off Santiago de Cuba on 3 July was the largest naval engagement of the war. When the Spanish squadron tried to leave the harbour, the American ships destroyed or drove aground five of the six Spanish ships. Only the new armoured cruiser Cristobal Colon survived the first run, and then her captain hauled down the flag and scuttled her when the Americans caught up. The 1,612 Spanish sailors captured were sent to Seavey's Island at Kittery, Maine, as prisoners of war. Cervera was held for a time at Annapolis.",
+   "positions": {
+    "es-cervera": {
+     "at": [
+      -76.05,
+      19.9
+     ],
+     "state": "sunk"
+    },
+    "us-atl": {
+     "at": [
+      -75.95,
+      19.82
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "es-cervera",
+     "type": "retreat",
+     "path": [
+      [
+       -75.87,
+       19.95
+      ],
+      [
+       -75.95,
+       19.9
+      ],
+      [
+       -76.05,
+       19.9
+      ]
+     ]
+    },
+    {
+     "unit": "us-atl",
+     "type": "fire",
+     "path": [
+      [
+       -75.6,
+       19.75
+      ],
+      [
+       -75.95,
+       19.82
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      -76.0,
+      19.93
+     ],
+     "text": "Spanish ships run aground",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1898,
+    "month": 7
+   },
+   "camera": {
+    "center": [
+     -76.2,
+     19.75
+    ],
+    "zoom": 8.5
+   },
+   "entities": [
+    {
+     "name": "Pascual Cervera",
+     "wikidata": "Q927043",
+     "role": "Spanish admiral"
+    },
+    {
+     "name": "William T. Sampson",
+     "wikidata": "Q2004801",
+     "role": "American admiral"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Spain under the Restoration",
+     "wikidata": "Q1044536",
+     "show": true
+    }
+   ],
+   "features": {
+    "santiago-battle": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "camara-recalled",
+   "title": "Camara called home",
+   "time": "7-25 July 1898",
+   "narrative": "News of Cervera's destruction reached Spain just as Camara went through the canal, and the American navy announced that an armoured squadron would sail for the Spanish coast. Fearing for home waters, the Spanish Ministry of the Navy recalled Camara on 7 July, when his ships had reached the Red Sea. He called at Mahon on 18 July and at Cartagena on 20 or 23 July, and the squadron was dissolved at Cadiz on 25 July. No American ships threatened the Spanish coast, and his two best warships never saw combat in the war.",
+   "positions": {
+    "es-camara": {
+     "at": [
+      -6.293,
+      36.53
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "es-camara",
+     "type": "sail",
+     "path": [
+      [
+       33.0,
+       28.6
+      ],
+      [
+       32.85,
+       29.0
+      ],
+      [
+       32.6,
+       29.6
+      ],
+      [
+       32.537,
+       29.974
+      ],
+      [
+       32.4,
+       30.3
+      ],
+      [
+       32.34,
+       30.8
+      ],
+      [
+       32.306,
+       31.263
+      ],
+      [
+       30.0,
+       32.6
+      ],
+      [
+       24.0,
+       34.0
+      ],
+      [
+       16.0,
+       35.3
+      ],
+      [
+       13.5,
+       36.8
+      ],
+      [
+       11.3,
+       37.6
+      ],
+      [
+       10.0,
+       38.2
+      ],
+      [
+       3.0,
+       38.0
+      ],
+      [
+       4.36,
+       39.83
+      ],
+      [
+       4.27,
+       39.88
+      ],
+      [
+       4.36,
+       39.83
+      ],
+      [
+       2.0,
+       38.6
+      ],
+      [
+       -0.65,
+       37.55
+      ],
+      [
+       -0.98,
+       37.56
+      ],
+      [
+       -0.988,
+       37.616
+      ],
+      [
+       -1.2,
+       36.6
+      ],
+      [
+       -4.0,
+       36.1
+      ],
+      [
+       -5.5,
+       36.0
+      ],
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       -6.15,
+       36.1
+      ],
+      [
+       -6.4,
+       36.45
+      ],
+      [
+       -6.293,
+       36.53
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1898,
+    "month": 7,
+    "end": {
+     "year": 1898,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     14.0,
+     34.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "Manuel de la Cámara",
+     "wikidata": "Q16825346",
+     "role": "recalled"
+    },
+    {
+     "name": "Spain under the Restoration",
+     "wikidata": "Q1044536",
+     "show": true
+    }
+   ],
+   "features": {
+    "mahon": {
+     "active": true
+    },
+    "cartagena": {
+     "active": true
+    },
+    "r-camara": {
+     "line": [
+      [
+       -6.293,
+       36.53
+      ],
+      [
+       -6.4,
+       36.45
+      ],
+      [
+       -6.15,
+       36.1
+      ],
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       -5.0,
+       35.95
+      ],
+      [
+       -4.2512,
+       36.0773
+      ],
+      [
+       -3.5,
+       36.2
+      ],
+      [
+       -2.5874,
+       36.4357
+      ],
+      [
+       -1.6693,
+       36.6645
+      ],
+      [
+       -0.7458,
+       36.8862
+      ],
+      [
+       0.183,
+       37.1006
+      ],
+      [
+       1.117,
+       37.3078
+      ],
+      [
+       2.056,
+       37.5077
+      ],
+      [
+       3.0,
+       37.7
+      ],
+      [
+       3.9936,
+       37.7967
+      ],
+      [
+       4.9897,
+       37.8851
+      ],
+      [
+       5.9881,
+       37.9651
+      ],
+      [
+       6.9885,
+       38.0366
+      ],
+      [
+       7.9908,
+       38.0996
+      ],
+      [
+       8.9947,
+       38.1541
+      ],
+      [
+       10.0,
+       38.2
+      ],
+      [
+       10.6526,
+       37.9018
+      ],
+      [
+       11.3,
+       37.6
+      ],
+      [
+       12.0385,
+       37.3379
+      ],
+      [
+       12.7718,
+       37.0712
+      ],
+      [
+       13.5,
+       36.8
+      ],
+      [
+       14.344,
+       36.3058
+      ],
+      [
+       15.1772,
+       35.8057
+      ],
+      [
+       16.0,
+       35.3
+      ],
+      [
+       17.0132,
+       35.1664
+      ],
+      [
+       18.0229,
+       35.0244
+      ],
+      [
+       19.0291,
+       34.874
+      ],
+      [
+       20.0314,
+       34.7154
+      ],
+      [
+       21.0298,
+       34.5486
+      ],
+      [
+       22.0242,
+       34.3737
+      ],
+      [
+       23.0143,
+       34.1908
+      ],
+      [
+       24.0,
+       34.0
+      ],
+      [
+       25.0132,
+       33.7869
+      ],
+      [
+       26.0213,
+       33.5655
+      ],
+      [
+       27.0241,
+       33.3361
+      ],
+      [
+       28.0216,
+       33.0986
+      ],
+      [
+       29.0136,
+       32.8532
+      ],
+      [
+       30.0,
+       32.6
+      ],
+      [
+       30.7761,
+       32.159
+      ],
+      [
+       31.5448,
+       31.7133
+      ],
+      [
+       32.306,
+       31.263
+      ],
+      [
+       32.34,
+       30.8
+      ],
+      [
+       32.4,
+       30.3
+      ],
+      [
+       32.537,
+       29.974
+      ],
+      [
+       32.6,
+       29.6
+      ],
+      [
+       32.85,
+       29.0
+      ],
+      [
+       33.0,
+       28.6
+      ],
+      [
+       32.85,
+       29.0
+      ],
+      [
+       32.6,
+       29.6
+      ],
+      [
+       32.537,
+       29.974
+      ],
+      [
+       32.4,
+       30.3
+      ],
+      [
+       32.34,
+       30.8
+      ],
+      [
+       32.306,
+       31.263
+      ],
+      [
+       31.5448,
+       31.7133
+      ],
+      [
+       30.7761,
+       32.159
+      ],
+      [
+       30.0,
+       32.6
+      ],
+      [
+       29.0136,
+       32.8532
+      ],
+      [
+       28.0216,
+       33.0986
+      ],
+      [
+       27.0241,
+       33.3361
+      ],
+      [
+       26.0213,
+       33.5655
+      ],
+      [
+       25.0132,
+       33.7869
+      ],
+      [
+       24.0,
+       34.0
+      ],
+      [
+       23.0143,
+       34.1908
+      ],
+      [
+       22.0242,
+       34.3737
+      ],
+      [
+       21.0298,
+       34.5486
+      ],
+      [
+       20.0314,
+       34.7154
+      ],
+      [
+       19.0291,
+       34.874
+      ],
+      [
+       18.0229,
+       35.0244
+      ],
+      [
+       17.0132,
+       35.1664
+      ],
+      [
+       16.0,
+       35.3
+      ],
+      [
+       15.1772,
+       35.8057
+      ],
+      [
+       14.344,
+       36.3058
+      ],
+      [
+       13.5,
+       36.8
+      ],
+      [
+       12.7718,
+       37.0712
+      ],
+      [
+       12.0385,
+       37.3379
+      ],
+      [
+       11.3,
+       37.6
+      ],
+      [
+       10.6526,
+       37.9018
+      ],
+      [
+       10.0,
+       38.2
+      ],
+      [
+       8.9982,
+       38.1969
+      ],
+      [
+       7.9967,
+       38.1853
+      ],
+      [
+       6.9955,
+       38.1652
+      ],
+      [
+       5.9951,
+       38.1366
+      ],
+      [
+       4.9955,
+       38.0995
+      ],
+      [
+       3.9971,
+       38.054
+      ],
+      [
+       3.0,
+       38.0
+      ],
+      [
+       3.4456,
+       38.6117
+      ],
+      [
+       3.8988,
+       39.2218
+      ],
+      [
+       4.36,
+       39.83
+      ],
+      [
+       4.27,
+       39.88
+      ],
+      [
+       4.36,
+       39.83
+      ],
+      [
+       3.5641,
+       39.4253
+      ],
+      [
+       2.7775,
+       39.0153
+      ],
+      [
+       2.0,
+       38.6
+      ],
+      [
+       1.1082,
+       38.2566
+      ],
+      [
+       0.2249,
+       37.9066
+      ],
+      [
+       -0.65,
+       37.55
+      ],
+      [
+       -0.98,
+       37.56
+      ],
+      [
+       -0.988,
+       37.616
+      ],
+      [
+       -1.0947,
+       37.108
+      ],
+      [
+       -1.2,
+       36.6
+      ],
+      [
+       -2.1373,
+       36.4406
+      ],
+      [
+       -3.0707,
+       36.2739
+      ],
+      [
+       -4.0,
+       36.1
+      ],
+      [
+       -4.7505,
+       36.0523
+      ],
+      [
+       -5.5,
+       36.0
+      ],
+      [
+       -5.6,
+       35.95
+      ],
+      [
+       -6.15,
+       36.1
+      ],
+      [
+       -6.4,
+       36.45
+      ],
+      [
+       -6.293,
+       36.53
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "puerto-rico",
+   "title": "The invasion of Puerto Rico",
+   "time": "25 July-13 August 1898",
+   "narrative": "On 25 July 1,300 infantry under General Nelson Miles came ashore at Guanica, on the south coast. The first organised resistance came at Yauco. Fajardo was taken on 1 August and given up on 5 August when 200 Puerto Rican-Spanish soldiers regained it. Further clashes followed at Guayama, Coamo, Silva Heights and Asomante; on 9 August an American column pursuing men from Coamo met heavy resistance at Aibonito and fell back; it returned three days later with artillery and retreated again. All operations stopped on 13 August with the armistice.",
+   "positions": {
+    "us-pr": {
+     "at": [
+      -66.26,
+      18.14
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "us-pr",
+     "type": "advance",
+     "path": [
+      [
+       -66.916,
+       17.98
+      ],
+      [
+       -66.7,
+       18.05
+      ],
+      [
+       -66.36,
+       18.08
+      ],
+      [
+       -66.26,
+       18.14
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1898,
+    "month": 7,
+    "end": {
+     "year": 1898,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -66.5,
+     18.2
+    ],
+    "zoom": 8.5
+   },
+   "entities": [
+    {
+     "name": "Nelson A. Miles",
+     "wikidata": "Q549005",
+     "role": "commanded the invasion"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Spain under the Restoration",
+     "wikidata": "Q1044536",
+     "show": true
+    }
+   ],
+   "features": {
+    "guanica": {
+     "active": true
+    },
+    "aibonito": {
+     "active": true
+    },
+    "r-miles": {
+     "active": true,
+     "line": [
+      [
+       -66.916,
+       17.98
+      ],
+      [
+       -66.7,
+       18.05
+      ],
+      [
+       -66.36,
+       18.08
+      ],
+      [
+       -66.26,
+       18.14
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "cuba-withdrawal",
+   "title": "An army of convalescents",
+   "time": "August 1898",
+   "narrative": "Yellow fever and other disease spread fast through the American force in Cuba. General Shafter called his men an army of convalescents, and by the time of his letter 75 percent of the force were unfit for service. Roosevelt drafted a request to Washington on behalf of the officers that the army be withdrawn. On 7 August the invasion force began to leave Cuba. Disease killed far more Americans than combat did: 2,061 of the 2,446 American dead were from disease. The black Ninth Cavalry stayed on, nicknamed the Immunes; 73 of its 984 soldiers caught the disease.",
+   "positions": {
+    "us-army": {
+     "state": "hidden"
+    },
+    "cu-army": {
+     "state": "hidden"
+    },
+    "es-santiago": {
+     "state": "hidden"
+    },
+    "es-camara": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1898,
+    "month": 8
+   },
+   "camera": {
+    "center": [
+     -75.8,
+     20.0
+    ],
+    "zoom": 7.5
+   },
+   "entities": [
+    {
+     "name": "William Shafter",
+     "wikidata": "Q582285",
+     "role": "army commander"
+    },
+    {
+     "name": "Theodore Roosevelt",
+     "wikidata": "Q33866",
+     "role": "officer of the Rough Riders"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Captaincy General of Cuba",
+     "wikidata": "Q2039931",
+     "show": true
+    }
+   ],
+   "features": {
+    "siege-line": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "armistice-manila",
+   "title": "Armistice and the fall of Manila",
+   "time": "12-14 August 1898",
+   "narrative": "A Protocol of Peace signed in Washington on 12 August halted hostilities, and McKinley and the French ambassador Jules Cambon, acting for Spain, signed an armistice. On 13 August, with their commanders unaware of the protocol, American forces captured Manila from the Spanish, keeping Filipino troops out of the city. Spanish captain-general Jaudenes capitulated on 14 August and General Wesley Merritt declared a US military government. Filipinos deeply resented being shut out, and this later led to the Philippine-American War.",
+   "positions": {
+    "us-8corps": {
+     "at": [
+      120.985,
+      14.585
+     ]
+    }
+   },
+   "date": {
+    "year": 1898,
+    "month": 8,
+    "end": {
+     "year": 1898,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     120.85,
+     14.55
+    ],
+    "zoom": 9.5
+   },
+   "entities": [
+    {
+     "name": "Wesley Merritt",
+     "wikidata": "Q889233",
+     "role": "accepted the surrender"
+    },
+    {
+     "name": "Fermín Jáudenes",
+     "wikidata": "Q5444427",
+     "role": "surrendered Manila"
+    },
+    {
+     "name": "Emilio Aguinaldo",
+     "wikidata": "Q188939",
+     "role": "leader of the excluded Filipinos"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Spain under the Restoration",
+     "wikidata": "Q1044536",
+     "show": true
+    },
+    {
+     "name": "Revolutionary Government of the Philippines",
+     "wikidata": "Q53553879",
+     "show": true
+    }
+   ],
+   "features": {
+    "manila": {
+     "state": "captured",
+     "by": "us"
+    },
+    "rev-held": {
+     "active": false
+    }
+   }
+  },
+  {
+   "id": "treaty",
+   "title": "The Treaty of Paris",
+   "time": "10 December 1898",
+   "narrative": "The Treaty of Paris was signed on 10 December. The United States acquired Puerto Rico, Guam and the Philippines, and Cuba became a United States protectorate. Spain was paid 20 million dollars for infrastructure. Cuba had been occupied since 17 July and under American military government. The treaty came into force in Cuba on 11 April 1899 with Cubans taking part only as observers. Cuba formed its own civil government and gained independence on 20 May 1902, though the United States kept a right to intervene and a lease of Guantanamo Bay.",
+   "date": {
+    "year": 1898,
+    "month": 12
+   },
+   "camera": {
+    "center": [
+     -20.0,
+     25.0
+    ],
+    "zoom": 1.5
+   },
+   "entities": [
+    {
+     "name": "Treaty of Paris (1898)",
+     "wikidata": "Q847137",
+     "role": "ended the war"
+    },
+    {
+     "name": "United States",
+     "wikidata": "Q30",
+     "show": true
+    },
+    {
+     "name": "Spain under the Restoration",
+     "wikidata": "Q1044536",
+     "show": true
+    }
+   ]
+  }
+ ]
+}

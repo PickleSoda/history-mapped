@@ -1,0 +1,2574 @@
+{
+ "schema": 3,
+ "slug": "hungarian-revolution-of-1848",
+ "kind": "war",
+ "entity": {
+  "name": "Hungarian Revolution of 1848",
+  "wikidata": "Q473716"
+ },
+ "title": "Hungarian Revolution and War of Independence, 1848-49",
+ "date_label": "1848–1849",
+ "year": 1848,
+ "period": {
+  "start": {
+   "year": 1848,
+   "month": 3
+  },
+  "end": {
+   "year": 1849,
+   "month": 10
+  }
+ },
+ "camera": {
+  "center": [
+   20.0,
+   47.2
+  ],
+  "zoom": 5.8
+ },
+ "intro": "The Hungarian Revolution began in Pest on 15 March 1848 and turned into war as the court in Vienna\n        backed Croat, Serb and Romanian forces against the new Hungarian government; the new emperor Franz Joseph's\n        revocation of the April Laws escalated the conflict. After a first invasion was stopped at Pákozd, the\n        Hungarians lost Pest in the winter, fell back behind the Tisza and governed from Debrecen. In the spring\n        campaign Görgei's army won a string of victories; the Declaration of Independence was issued at Debrecen on\n        14 April 1849, and the army went on to relieve Komárom and retake Buda Castle. Austria turned to Tsar\n        Nicholas I for help. A joint Russian and Austrian invasion in June overwhelmed the Hungarians, and Görgei\n        surrendered to the Russians at Világos on 13 August 1849.",
+ "outcome": "Austro-Russian victory: Görgei surrendered to the Russians at Világos on 13 August 1849, Komárom fell in early October, and Habsburg rule was restored.",
+ "uncertainty": "Every army move is reconstructed from the battle towns and dates: Jelačić's approach from Zagreb,\n        the Austrian winter invasion route, Görgei's northern march, spring campaign and eastern march to Arad,\n        Haynau's advance south, and the Russian moves from Kassa by Vác and Debrecen to Világos. The Hungarian-held\n        region and the Serb front are hulls round named towns, not mapped frontiers. Nagysalló, Dés, Branyiszkó and\n        the point near Piski are town or pass points, not battlefields. Strength totals vary: the Hungarian army is\n        put at 100,000–110,000 men in mid-December 1848 and at 170,000 at the beginning of 1849; Haynau's command at\n        180,000 Austrian troops, against another tally of 170,000 Austrian and 200,000 Russian troops; and the Tsar's\n        army at 200,000 men with 80,000 auxiliaries. The figure of 5,000 for May 1849 is given in one account as\n        Hungarian civilians massacred by the Romanians in revenge for Hatvani's attacks on Abrudbánya, and in another\n        as the losses of Hatvani's own troops, most of whom were massacred after their defeat on 22 May. Petőfi is believed to have\n        been killed at Segesvár, but his body was never found, and one theory has him among the prisoners marched to\n        Siberia, dying there in 1856. Görgei's surrender is usually placed at Világos; one account puts it on the\n        meadows at Szöllős, not at Világos itself.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Hungarian march (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#1f2937",
+   "label": "Austrian march (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Land held by Hungary (approximate)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Hungarian Revolution of 1848 — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hungarian_Revolution_of_1848",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "hu",
+   "name": "Hungarian revolutionaries",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Kingdom of Hungary",
+    "wikidata": "Q171150"
+   }
+  },
+  {
+   "id": "au",
+   "name": "Habsburg and allied forces",
+   "color": "#1f2937",
+   "polity": {
+    "name": "Austrian Empire",
+    "wikidata": "Q131964"
+   }
+  },
+  {
+   "id": "ru",
+   "name": "Russian intervention",
+   "color": "#15803d",
+   "polity": {
+    "name": "Russian Empire",
+    "wikidata": "Q34266"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "gov",
+   "side": "hu",
+   "kind": "commander",
+   "label": "Kossuth and the government"
+  },
+  {
+   "id": "hu-main",
+   "side": "hu",
+   "kind": "army",
+   "label": "Hungarian main army"
+  },
+  {
+   "id": "hu-north",
+   "side": "hu",
+   "kind": "army",
+   "label": "Görgei's corps"
+  },
+  {
+   "id": "hu-trans",
+   "side": "hu",
+   "kind": "army",
+   "label": "Bem's army"
+  },
+  {
+   "id": "hu-south",
+   "side": "hu",
+   "kind": "army",
+   "label": "Southern forces"
+  },
+  {
+   "id": "au-main",
+   "side": "au",
+   "kind": "army",
+   "label": "Imperial main army"
+  },
+  {
+   "id": "au-croat",
+   "side": "au",
+   "kind": "army",
+   "label": "Jelačić's Croatian army"
+  },
+  {
+   "id": "au-trans",
+   "side": "au",
+   "kind": "army",
+   "label": "Puchner's force"
+  },
+  {
+   "id": "ru",
+   "side": "ru",
+   "kind": "army",
+   "label": "Russian army"
+  }
+ ],
+ "features": [
+  {
+   "id": "pest",
+   "kind": "city",
+   "label": "Pest",
+   "at": [
+    19.1,
+    47.5
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pest",
+    "wikidata": "Q210205"
+   }
+  },
+  {
+   "id": "buda",
+   "kind": "city",
+   "label": "Buda",
+   "at": [
+    19.0418,
+    47.4939
+   ],
+   "active": false,
+   "entity": {
+    "name": "Buda"
+   }
+  },
+  {
+   "id": "debrecen",
+   "kind": "city",
+   "label": "Debrecen",
+   "at": [
+    21.626,
+    47.5314
+   ],
+   "active": false,
+   "entity": {
+    "name": "Debrecen"
+   }
+  },
+  {
+   "id": "szenttamas",
+   "kind": "city",
+   "label": "Szenttamás",
+   "at": [
+    19.7911,
+    45.5452
+   ],
+   "active": false,
+   "entity": {
+    "name": "Szenttamás"
+   }
+  },
+  {
+   "id": "marosvasarhely",
+   "kind": "city",
+   "label": "Marosvásárhely",
+   "at": [
+    24.5612,
+    46.5446
+   ],
+   "active": false,
+   "entity": {
+    "name": "Marosvásárhely"
+   }
+  },
+  {
+   "id": "temesvar-site",
+   "kind": "city",
+   "label": "Temesvár",
+   "at": [
+    21.2258,
+    45.7538
+   ],
+   "active": false,
+   "entity": {
+    "name": "Temesvár"
+   }
+  },
+  {
+   "id": "vilagos",
+   "kind": "city",
+   "label": "Világos",
+   "at": [
+    21.6386,
+    46.2673
+   ],
+   "active": false,
+   "entity": {
+    "name": "Világos"
+   }
+  },
+  {
+   "id": "arad",
+   "kind": "city",
+   "label": "Arad",
+   "at": [
+    21.3196,
+    46.1754
+   ],
+   "active": false,
+   "entity": {
+    "name": "Arad"
+   }
+  },
+  {
+   "id": "pakozd-site",
+   "kind": "site",
+   "label": "Battle of Pákozd",
+   "at": [
+    18.5437,
+    47.2172
+   ],
+   "entity": {
+    "name": "Battle of Pákozd",
+    "wikidata": "Q1241936"
+   },
+   "active": false
+  },
+  {
+   "id": "kapolna-site",
+   "kind": "site",
+   "label": "Kápolna",
+   "at": [
+    20.247,
+    47.7605
+   ],
+   "entity": {
+    "name": "Battle of Kápolna"
+   },
+   "active": false
+  },
+  {
+   "id": "isaszeg-site",
+   "kind": "site",
+   "label": "Isaszeg",
+   "at": [
+    19.4017,
+    47.5303
+   ],
+   "entity": {
+    "name": "Battle of Isaszeg"
+   },
+   "active": false
+  },
+  {
+   "id": "route-winter",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Austrian invasion, winter 1848-49",
+   "line": [
+    [
+     16.3725,
+     48.2084
+    ],
+    [
+     16.7406,
+     48.1765
+    ],
+    [
+     17.1083,
+     48.1435
+    ],
+    [
+     17.3725,
+     47.9138
+    ],
+    [
+     17.6343,
+     47.6835
+    ],
+    [
+     17.9225,
+     47.5281
+    ],
+    [
+     18.209,
+     47.372
+    ],
+    [
+     18.654,
+     47.4369
+    ],
+    [
+     19.1,
+     47.5
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "au"
+  },
+  {
+   "id": "route-north",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Görgei's northern march",
+   "line": [
+    [
+     19.1278,
+     47.7783
+    ],
+    [
+     19.0142,
+     48.1183
+    ],
+    [
+     18.899,
+     48.4581
+    ],
+    [
+     19.3908,
+     48.5998
+    ],
+    [
+     19.8854,
+     48.7394
+    ],
+    [
+     20.3827,
+     48.8768
+    ],
+    [
+     20.8827,
+     49.0121
+    ],
+    [
+     21.0667,
+     48.8648
+    ],
+    [
+     21.2497,
+     48.7172
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "hu"
+  },
+  {
+   "id": "route-spring",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Spring campaign, April 1849",
+   "line": [
+    [
+     20.1946,
+     47.1754
+    ],
+    [
+     19.9357,
+     47.4222
+    ],
+    [
+     19.6744,
+     47.6684
+    ],
+    [
+     19.4017,
+     47.5303
+    ],
+    [
+     19.1278,
+     47.7783
+    ],
+    [
+     18.8369,
+     47.9383
+    ],
+    [
+     18.5442,
+     48.0975
+    ],
+    [
+     18.3323,
+     47.9198
+    ],
+    [
+     18.1218,
+     47.7417
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "hu"
+  },
+  {
+   "id": "route-east",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Görgei's march to Arad",
+   "line": [
+    [
+     18.1218,
+     47.7417
+    ],
+    [
+     18.6246,
+     47.7611
+    ],
+    [
+     19.1278,
+     47.7783
+    ],
+    [
+     19.5414,
+     47.8617
+    ],
+    [
+     19.9563,
+     47.9436
+    ],
+    [
+     20.3725,
+     48.0241
+    ],
+    [
+     20.79,
+     48.103
+    ],
+    [
+     21.0707,
+     47.9131
+    ],
+    [
+     21.3494,
+     47.7226
+    ],
+    [
+     21.626,
+     47.5314
+    ],
+    [
+     21.7779,
+     47.2932
+    ],
+    [
+     21.9285,
+     47.0549
+    ],
+    [
+     21.7233,
+     46.7621
+    ],
+    [
+     21.5204,
+     46.4689
+    ],
+    [
+     21.3196,
+     46.1754
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "hu"
+  },
+  {
+   "id": "vojvodina",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Serb-Hungarian front, 1848",
+   "area": [
+    [
+     21.1985,
+     44.9011
+    ],
+    [
+     20.877,
+     44.7152
+    ],
+    [
+     20.4635,
+     44.7316
+    ],
+    [
+     19.4654,
+     45.2114
+    ],
+    [
+     19.2626,
+     45.3828
+    ],
+    [
+     19.219,
+     45.6038
+    ],
+    [
+     19.5954,
+     46.3881
+    ],
+    [
+     19.9057,
+     46.6231
+    ],
+    [
+     20.1358,
+     46.6592
+    ],
+    [
+     20.4728,
+     46.592
+    ],
+    [
+     21.5536,
+     46.0881
+    ],
+    [
+     21.7581,
+     45.9157
+    ],
+    [
+     21.7731,
+     45.6211
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "hu"
+  },
+  {
+   "id": "held",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Land held by Hungarian forces",
+   "area": [
+    [
+     20.2844,
+     45.8611
+    ],
+    [
+     19.9575,
+     45.8723
+    ],
+    [
+     19.6901,
+     46.004
+    ],
+    [
+     19.5664,
+     46.2151
+    ],
+    [
+     19.586,
+     46.3675
+    ],
+    [
+     20.7081,
+     48.9084
+    ],
+    [
+     20.9591,
+     49.074
+    ],
+    [
+     21.4269,
+     49.1048
+    ],
+    [
+     21.7233,
+     48.9753
+    ],
+    [
+     24.0571,
+     47.018
+    ],
+    [
+     24.1802,
+     46.7887
+    ],
+    [
+     24.142,
+     46.6266
+    ],
+    [
+     24.0136,
+     46.4882
+    ],
+    [
+     23.7019,
+     46.3721
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "hu"
+  }
+ ],
+ "steps": [
+  {
+   "id": "pest-march",
+   "title": "A day in Pest",
+   "time": "15 March 1848",
+   "narrative": "News of the revolution in Paris reached the Diet at Pressburg on 1 March, and word of the Vienna rising reached the young radicals of Pest on the 14th, who brought their planned rally forward to the next day. On the 15th a small group of them met at the Pilvax coffee house, and Sándor Petőfi recited his National Song. The crowd moved through the university lecture halls, forced the press of Landerer to print the Twelve Points without censorship, and later gathered at the National Museum and the town hall. In the afternoon it went on to Buda to free the political prisoner Mihály Táncsics. The bloodless demonstrations forced the imperial governor to accept all twelve demands, which became the basis of the April Laws.",
+   "date": {
+    "year": 1848,
+    "month": 3,
+    "day": 15
+   },
+   "camera": {
+    "center": [
+     19.1,
+     47.5
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "role": "kingdom in revolt",
+     "show": true
+    },
+    {
+     "name": "Austrian Empire",
+     "wikidata": "Q131964",
+     "role": "ruling dynasty's empire",
+     "show": true
+    },
+    {
+     "name": "Sándor Petőfi",
+     "wikidata": "Q81219",
+     "role": "poet of the day"
+    },
+    {
+     "name": "Lajos Kossuth",
+     "wikidata": "Q157040",
+     "role": "radical leader of the Diet"
+    },
+    {
+     "name": "Pest",
+     "wikidata": "Q210205"
+    }
+   ],
+   "features": {
+    "pest": {
+     "active": true
+    },
+    "buda": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "serbs-south",
+   "title": "Serb rising in the south",
+   "time": "June to September 1848",
+   "narrative": "In the south, Serb assemblies demanded national recognition, and Kossuth answered that Hungary was one political nation. A Serb Main Committee formed at Karlóca; fighting began on 12 June when Hungarian troops attacked Karlóca and had to withdraw. Serb reinforcements, backed from Serbia and by the Austrians, then took much of southern Bánát and Bácska. The Hungarians failed twice to take the Serb stronghold of Szenttamás, and won their first notable success only at Perlasz on 2 September.",
+   "positions": {
+    "gov": {
+     "at": [
+      19.1,
+      47.5
+     ]
+    },
+    "hu-south": {
+     "at": [
+      19.7911,
+      45.5452
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hu-south",
+     "type": "march",
+     "path": [
+      [
+       20.1486,
+       46.2546
+      ],
+      [
+       19.7911,
+       45.5452
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1848,
+    "month": 6,
+    "end": {
+     "year": 1848,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     20.2,
+     46.0
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "role": "besieging Szenttamás",
+     "show": true
+    },
+    {
+     "name": "Austrian Empire",
+     "wikidata": "Q131964",
+     "role": "backed the Serb rising",
+     "show": true
+    }
+   ],
+   "features": {
+    "szenttamas": {
+     "active": true,
+     "state": "contested"
+    },
+    "vojvodina": {
+     "active": true,
+     "area": [
+      [
+       21.1985,
+       44.9011
+      ],
+      [
+       20.877,
+       44.7152
+      ],
+      [
+       20.4635,
+       44.7316
+      ],
+      [
+       19.4654,
+       45.2114
+      ],
+      [
+       19.2626,
+       45.3828
+      ],
+      [
+       19.219,
+       45.6038
+      ],
+      [
+       19.5954,
+       46.3881
+      ],
+      [
+       19.9057,
+       46.6231
+      ],
+      [
+       20.1358,
+       46.6592
+      ],
+      [
+       20.4728,
+       46.592
+      ],
+      [
+       21.5536,
+       46.0881
+      ],
+      [
+       21.7581,
+       45.9157
+      ],
+      [
+       21.7731,
+       45.6211
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "pakozd",
+   "title": "Jelačić turned back at Pákozd",
+   "time": "11–29 September 1848",
+   "narrative": "On 11 September the Croatian Ban Josip Jelačić invaded Hungary with 50,000 troops. Hungarian forces under General János Móga fell back north toward Székesfehérvár, which Jelačić occupied on 26 September; on the 29th they stood and repelled him at Pákozd. After a short truce Jelačić withdrew. Risings in Transdanubia cut his supply lines, and intercepted messages showed that Vienna backed him. In the same weeks the Batthyány government resigned, and the National Defence Commission under Kossuth took charge of the war.",
+   "positions": {
+    "hu-south": {
+     "state": "hidden"
+    },
+    "au-croat": {
+     "at": [
+      18.5,
+      47.1
+     ]
+    },
+    "hu-main": {
+     "at": [
+      18.42,
+      47.25
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "au-croat",
+     "type": "advance",
+     "path": [
+      [
+       15.9773,
+       45.8131
+      ],
+      [
+       16.9,
+       46.1
+      ],
+      [
+       17.8,
+       46.36
+      ],
+      [
+       18.4,
+       46.9
+      ],
+      [
+       18.5,
+       47.1
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1848,
+    "month": 9,
+    "day": 11,
+    "end": {
+     "year": 1848,
+     "month": 9,
+     "day": 29
+    }
+   },
+   "camera": {
+    "center": [
+     17.6,
+     46.9
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Josip Jelačić",
+     "wikidata": "Q154418",
+     "role": "Ban of Croatia, invader"
+    },
+    {
+     "name": "Battle of Pákozd",
+     "wikidata": "Q1241936",
+     "role": "Hungarian defensive victory"
+    },
+    {
+     "name": "Kingdom of Croatia",
+     "wikidata": "Q623573",
+     "role": "Jelačić's kingdom, in union with Hungary",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "role": "defender",
+     "show": true
+    }
+   ],
+   "features": {
+    "vojvodina": {
+     "active": false
+    },
+    "pakozd-site": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "schwechat",
+   "title": "Ozora and Schwechat",
+   "time": "October 1848",
+   "narrative": "While Hungarian forces followed Jelačić to the Austrian border, Colonels Artúr Görgei and Mór Perczel forced a Croatian corps of 9,000 to surrender at Ozora on 7 October. Vienna had risen on 6 October and the emperor fled the city, but the Hungarian commanders hesitated to intervene. Under pressure from Kossuth they advanced on 30 October, and the next day at Schwechat the troops of Field Marshal Windisch-Grätz and Jelačić routed their army, made up mainly of inexperienced national guards and peasants.",
+   "positions": {
+    "au-croat": {
+     "state": "hidden"
+    },
+    "au-main": {
+     "at": [
+      16.3725,
+      48.2084
+     ]
+    },
+    "hu-main": {
+     "at": [
+      16.814917,
+      48.067754
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hu-main",
+     "type": "advance",
+     "path": [
+      [
+       18.42,
+       47.25
+      ],
+      [
+       17.6343,
+       47.6835
+      ],
+      [
+       16.9,
+       47.9
+      ],
+      [
+       16.814917,
+       48.067754
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      16.478,
+      48.1397
+     ],
+     "text": "Schwechat, 31 October",
+     "kind": "clash"
+    }
+   ],
+   "date": {
+    "year": 1848,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     17.4,
+     47.8
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Alfred I, Prince of Windisch-Grätz",
+     "wikidata": "Q455008",
+     "role": "imperial field marshal"
+    },
+    {
+     "name": "Artúr Görgey",
+     "wikidata": "Q716001",
+     "role": "colonel"
+    },
+    {
+     "name": "Austrian Empire",
+     "wikidata": "Q131964",
+     "role": "imperial side",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "role": "advanced on Vienna",
+     "show": true
+    }
+   ]
+  },
+  {
+   "id": "transylvania-autumn",
+   "title": "Transylvania lost",
+   "time": "October to December 1848",
+   "narrative": "In Transylvania the Romanians' September assembly at Balázsfalva rejected Hungarian rule. General Anton Puchner turned openly against the Hungarian government on 18 October and, from the Saxon districts and with Romanian insurgents, overran the Hungarian militias; many Hungarian civilians were killed in towns such as Zalatna and Gyulafehérvár. The Székelys, lacking guns, lost at Marosvásárhely on 5 November, and the last force near Kolozsvár was beaten at Dés on 25 November. Only the Székelys of Háromszék kept on fighting.",
+   "positions": {
+    "gov": {
+     "state": "hidden"
+    },
+    "hu-main": {
+     "state": "hidden"
+    },
+    "au-main": {
+     "state": "hidden"
+    },
+    "au-trans": {
+     "at": [
+      23.876,
+      47.1427
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "au-trans",
+     "type": "advance",
+     "path": [
+      [
+       24.1519,
+       45.7974
+      ],
+      [
+       24.7935,
+       46.2202
+      ],
+      [
+       24.5612,
+       46.5446
+      ],
+      [
+       23.876,
+       47.1427
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1848,
+    "month": 10,
+    "day": 18,
+    "end": {
+     "year": 1848,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     24.0,
+     46.5
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Avram Iancu",
+     "wikidata": "Q720450",
+     "role": "Romanian leader"
+    },
+    {
+     "name": "Austrian Empire",
+     "wikidata": "Q131964",
+     "role": "Puchner's side",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "role": "lost Transylvania",
+     "show": true
+    }
+   ],
+   "features": {
+    "marosvasarhely": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "winter-invasion",
+   "title": "Windisch-Grätz takes Pest",
+   "time": "December 1848 to January 1849",
+   "narrative": "In December Franz Joseph replaced Ferdinand as emperor and the court moved to restore absolutism. Windisch-Grätz massed Austrian forces round Vienna, which with Serbian, Transylvanian and Croatian troops totalled nearly 150,000 men. On 14 December he crossed into Hungary, took Pozsony and Győr almost unopposed and beat Perczel at Mór on 30 December. The Hungarian government left Pest for Debrecen, Kossuth carrying the Crown of St Stephen. The Hungarian army regrouped behind the Tisza and retook Szolnok in January, but lost the fortresses of Lipótvár and Eszék.",
+   "positions": {
+    "au-main": {
+     "at": [
+      19.1,
+      47.5
+     ],
+     "state": "ready"
+    },
+    "hu-main": {
+     "at": [
+      20.1,
+      47.2
+     ],
+     "state": "ready"
+    },
+    "gov": {
+     "at": [
+      21.626,
+      47.5314
+     ],
+     "state": "ready"
+    },
+    "au-trans": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "au-main",
+     "type": "advance",
+     "path": [
+      [
+       16.3725,
+       48.2084
+      ],
+      [
+       17.1083,
+       48.1435
+      ],
+      [
+       17.6343,
+       47.6835
+      ],
+      [
+       18.209,
+       47.372
+      ],
+      [
+       19.1,
+       47.5
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "hu-main",
+     "type": "retreat",
+     "path": [
+      [
+       16.7,
+       48.07
+      ],
+      [
+       17.6343,
+       47.6835
+      ],
+      [
+       18.209,
+       47.372
+      ],
+      [
+       19.1,
+       47.5
+      ],
+      [
+       20.1,
+       47.2
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "gov",
+     "type": "march",
+     "path": [
+      [
+       19.1,
+       47.5
+      ],
+      [
+       20.1946,
+       47.1754
+      ],
+      [
+       21.626,
+       47.5314
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1848,
+    "month": 12,
+    "day": 14,
+    "end": {
+     "year": 1849,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     19.5,
+     47.6
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Franz Joseph I of Austria",
+     "wikidata": "Q51056",
+     "role": "new emperor"
+    },
+    {
+     "name": "Alfred I, Prince of Windisch-Grätz",
+     "wikidata": "Q455008",
+     "role": "invading commander"
+    },
+    {
+     "name": "Austrian Empire",
+     "wikidata": "Q131964",
+     "role": "invader",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "role": "government fled to Debrecen",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-winter": {
+     "active": true,
+     "line": [
+      [
+       16.3725,
+       48.2084
+      ],
+      [
+       16.7406,
+       48.1765
+      ],
+      [
+       17.1083,
+       48.1435
+      ],
+      [
+       17.3725,
+       47.9138
+      ],
+      [
+       17.6343,
+       47.6835
+      ],
+      [
+       17.9225,
+       47.5281
+      ],
+      [
+       18.209,
+       47.372
+      ],
+      [
+       18.654,
+       47.4369
+      ],
+      [
+       19.1,
+       47.5
+      ]
+     ]
+    },
+    "debrecen": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "north-and-bem",
+   "title": "Görgei in the north, Bem in Transylvania",
+   "time": "January to February 1849",
+   "narrative": "Görgei's corps drew a large Austrian force after it by withdrawing through northern Hungary, and beat Austrian troops at Branyiszkó on 5 February. Colonel György Klapka had meanwhile thrown Franz Schlik's corps back from the Tokaj district, and on 10 February Görgei joined him at Kassa. In Transylvania the Polish general Józef Bem took command in December with 12,500 men and had cleared the north by January. After Bem repelled Puchner at Szelindek on 30 January, 7,000 Russian troops arrived to support Puchner and were stationed in Brassó and Nagyszeben. Bem was heavily beaten at Vízakna on 4 February, but he won at Piski on 9 February.",
+   "positions": {
+    "hu-north": {
+     "at": [
+      21.2497,
+      48.7172
+     ]
+    },
+    "hu-trans": {
+     "at": [
+      23.02,
+      45.85
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hu-north",
+     "type": "march",
+     "path": [
+      [
+       19.1278,
+       47.7783
+      ],
+      [
+       18.899,
+       48.4581
+      ],
+      [
+       20.8827,
+       49.0121
+      ],
+      [
+       21.2497,
+       48.7172
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "hu-trans",
+     "type": "advance",
+     "path": [
+      [
+       23.5899,
+       46.7694
+      ],
+      [
+       23.9,
+       46.3
+      ],
+      [
+       24.1519,
+       45.905318
+      ],
+      [
+       23.02,
+       45.85
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1849,
+    "month": 1,
+    "end": {
+     "year": 1849,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     21.8,
+     47.9
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Artúr Görgey",
+     "wikidata": "Q716001",
+     "role": "corps commander"
+    },
+    {
+     "name": "György Klapka",
+     "wikidata": "Q18712",
+     "role": "colonel at Kassa"
+    },
+    {
+     "name": "Józef Bem",
+     "wikidata": "Q266339",
+     "role": "commander in Transylvania"
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "show": true
+    },
+    {
+     "name": "Austrian Empire",
+     "wikidata": "Q131964",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-north": {
+     "active": true,
+     "line": [
+      [
+       19.1278,
+       47.7783
+      ],
+      [
+       19.0142,
+       48.1183
+      ],
+      [
+       18.899,
+       48.4581
+      ],
+      [
+       19.3908,
+       48.5998
+      ],
+      [
+       19.8854,
+       48.7394
+      ],
+      [
+       20.3827,
+       48.8768
+      ],
+      [
+       20.8827,
+       49.0121
+      ],
+      [
+       21.0667,
+       48.8648
+      ],
+      [
+       21.2497,
+       48.7172
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "kapolna",
+   "title": "Kápolna and the turn at Szolnok",
+   "time": "February to March 1849",
+   "narrative": "Kossuth made Henryk Dembiński commander-in-chief on 29 January. At Kápolna on 26 and 27 February Windisch-Grätz defeated him, though the Hungarian army kept its fighting strength and repelled the pursuing cavalry at Mezőkövesd. On 5 March Damjanich and Vécsey won the Second Battle of Szolnok. By early March the Hungarians held only the east of the country. On 11 March Bem won the Second Battle of Nagyszeben and the imperial and Russian troops left Transylvania, apart from the fortresses of Gyulafehérvár and Déva.",
+   "positions": {
+    "hu-north": {
+     "state": "hidden"
+    },
+    "hu-main": {
+     "at": [
+      20.247,
+      47.7605
+     ]
+    },
+    "au-main": {
+     "at": [
+      20.086462,
+      47.7605
+     ]
+    },
+    "hu-trans": {
+     "at": [
+      24.1519,
+      45.7974
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hu-main",
+     "type": "march",
+     "path": [
+      [
+       20.1,
+       47.2
+      ],
+      [
+       20.247,
+       47.7605
+      ]
+     ]
+    },
+    {
+     "unit": "au-main",
+     "type": "advance",
+     "path": [
+      [
+       19.1,
+       47.5
+      ],
+      [
+       20.086462,
+       47.7605
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "hu-trans",
+     "type": "advance",
+     "path": [
+      [
+       23.02,
+       45.85
+      ],
+      [
+       24.1519,
+       45.7974
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1849,
+    "month": 2,
+    "day": 26,
+    "end": {
+     "year": 1849,
+     "month": 3,
+     "day": 11
+    }
+   },
+   "camera": {
+    "center": [
+     21.0,
+     47.4
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Henryk Dembiński",
+     "wikidata": "Q970945",
+     "role": "commander-in-chief"
+    },
+    {
+     "name": "János Damjanich",
+     "wikidata": "Q695383",
+     "role": "corps commander"
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "role": "held the east",
+     "show": true
+    },
+    {
+     "name": "Austrian Empire",
+     "wikidata": "Q131964",
+     "show": true
+    }
+   ],
+   "features": {
+    "kapolna-site": {
+     "active": true
+    },
+    "held": {
+     "active": true,
+     "area": [
+      [
+       21.7208,
+       45.8255
+      ],
+      [
+       21.4612,
+       45.7962
+      ],
+      [
+       20.0044,
+       45.8625
+      ],
+      [
+       19.7098,
+       45.9876
+      ],
+      [
+       19.5677,
+       46.2066
+      ],
+      [
+       20.6625,
+       48.8355
+      ],
+      [
+       20.8593,
+       49.03
+      ],
+      [
+       21.1883,
+       49.1199
+      ],
+      [
+       21.5381,
+       49.0747
+      ],
+      [
+       21.7233,
+       48.9753
+      ],
+      [
+       24.0571,
+       47.018
+      ],
+      [
+       24.1781,
+       46.8095
+      ],
+      [
+       24.118,
+       46.5891
+      ],
+      [
+       23.8971,
+       46.4241
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "spring",
+   "title": "The spring campaign",
+   "time": "April 1849",
+   "narrative": "From 1 April the main army under Görgei, now temporary commander-in-chief, struck west. The Hungarians beat Schlik at Hatvan on 2 April and the Austrians again at Tápióbicske on 4 April, and on 6 April Görgei defeated Windisch-Grätz himself at Isaszeg. The army went north, won at Vác on 10 April and at Nagysalló on 19 April, and relieved Komárom on 26 April. Windisch-Grätz was replaced by Welden. On 14 April, at Debrecen, Kossuth issued the Declaration of Independence and was named governor; several generals resigned over it, but Görgei stayed on.",
+   "positions": {
+    "hu-trans": {
+     "state": "hidden"
+    },
+    "hu-main": {
+     "at": [
+      18.1218,
+      47.7417
+     ]
+    },
+    "au-main": {
+     "at": [
+      17.6343,
+      47.6835
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hu-main",
+     "type": "march",
+     "path": [
+      [
+       20.247,
+       47.7605
+      ],
+      [
+       19.6744,
+       47.6684
+      ],
+      [
+       19.4017,
+       47.5303
+      ],
+      [
+       19.1278,
+       47.7783
+      ],
+      [
+       18.5442,
+       48.0975
+      ],
+      [
+       18.1218,
+       47.7417
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "au-main",
+     "type": "retreat",
+     "path": [
+      [
+       20.086462,
+       47.7605
+      ],
+      [
+       19.1,
+       47.5
+      ],
+      [
+       17.6343,
+       47.6835
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1849,
+    "month": 4
+   },
+   "camera": {
+    "center": [
+     19.0,
+     47.6
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Lajos Kossuth",
+     "wikidata": "Q157040",
+     "role": "governor-president"
+    },
+    {
+     "name": "Artúr Görgey",
+     "wikidata": "Q716001",
+     "role": "commander of the main army"
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "role": "declared independence",
+     "show": true
+    },
+    {
+     "name": "Austrian Empire",
+     "wikidata": "Q131964",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-spring": {
+     "active": true,
+     "line": [
+      [
+       20.1946,
+       47.1754
+      ],
+      [
+       19.9357,
+       47.4222
+      ],
+      [
+       19.6744,
+       47.6684
+      ],
+      [
+       19.4017,
+       47.5303
+      ],
+      [
+       19.1278,
+       47.7783
+      ],
+      [
+       18.8369,
+       47.9383
+      ],
+      [
+       18.5442,
+       48.0975
+      ],
+      [
+       18.3323,
+       47.9198
+      ],
+      [
+       18.1218,
+       47.7417
+      ]
+     ]
+    },
+    "isaszeg-site": {
+     "active": true
+    },
+    "held": {
+     "area": [
+      [
+       21.5374,
+       45.4129
+      ],
+      [
+       21.2185,
+       45.3491
+      ],
+      [
+       21.0004,
+       45.3811
+      ],
+      [
+       19.8284,
+       45.9163
+      ],
+      [
+       17.6888,
+       47.4616
+      ],
+      [
+       17.5201,
+       47.7353
+      ],
+      [
+       17.6068,
+       47.9522
+      ],
+      [
+       17.8538,
+       48.1043
+      ],
+      [
+       21.2201,
+       49.1214
+      ],
+      [
+       21.4452,
+       49.101
+      ],
+      [
+       21.7234,
+       48.9753
+      ],
+      [
+       24.0571,
+       47.018
+      ],
+      [
+       24.1782,
+       46.8082
+      ],
+      [
+       24.1571,
+       46.6574
+      ],
+      [
+       23.9814,
+       46.467
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "buda-siege",
+   "title": "Buda Castle retaken",
+   "time": "May 1849",
+   "narrative": "After the relief of Komárom, Görgei turned on Buda. The siege began on 4 May and was slow, because the defences were strong and the Hungarian artillery weak; the final assault on 21 May recaptured the castle. In the south Bem and Perczel pushed Serb and Austrian troops back to Syrmia and held most of Bács and Bánát except Arad and Temesvár. In Transylvania the Hungarian guerrilla leader Imre Hatvani twice entered Abrudbánya in May and had to retreat each time, and a massacre of Hungarians followed.",
+   "positions": {
+    "hu-main": {
+     "at": [
+      19.0418,
+      47.4939
+     ]
+    },
+    "hu-south": {
+     "at": [
+      21.032465,
+      45.7538
+     ],
+     "state": "ready"
+    }
+   },
+   "moves": [
+    {
+     "unit": "hu-main",
+     "type": "march",
+     "path": [
+      [
+       18.1218,
+       47.7417
+      ],
+      [
+       19.0418,
+       47.4939
+      ]
+     ]
+    },
+    {
+     "unit": "hu-south",
+     "type": "advance",
+     "path": [
+      [
+       19.7911,
+       45.5452
+      ],
+      [
+       21.032465,
+       45.7538
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1849,
+    "month": 5
+   },
+   "camera": {
+    "center": [
+     20.0,
+     46.9
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Artúr Görgey",
+     "wikidata": "Q716001",
+     "role": "besieging general"
+    },
+    {
+     "name": "Józef Bem",
+     "wikidata": "Q266339",
+     "role": "southern campaign"
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "role": "regained the capital",
+     "show": true
+    }
+   ],
+   "features": {
+    "buda": {
+     "state": "captured",
+     "by": "hu"
+    }
+   }
+  },
+  {
+   "id": "russians",
+   "title": "The Tsar's army enters",
+   "time": "June to July 1849",
+   "narrative": "By 14 June nearly the whole country was in Hungarian hands, and the area held had grown from 95,000 to 250,000 square kilometres. Because of these successes Austria had sought Russian help: Franz Joseph met Tsar Nicholas I in Warsaw on 21 May, and under the Treaty of Warsaw the Tsar sent about 200,000 troops under Field Marshal Paskevich. Julius Jacob von Haynau was given command of 180,000 Austrian troops, along with Jelačić's southern army and Clam-Gallas's Transylvanian corps. The Austrians advanced by Győr and Komárom and the Russians by Kassa and Miskolc, while Transylvania was attacked jointly. Görgei's preemptive attacks failed at Pered on 20 and 21 June, Haynau won at Győr on 28 June, and Görgei held him at Komárom on 2 July but was wounded and missed the failed attempt of 11 July.",
+   "positions": {
+    "ru": {
+     "at": [
+      20.79,
+      48.103
+     ]
+    },
+    "gov": {
+     "at": [
+      19.1,
+      47.5
+     ]
+    },
+    "hu-south": {
+     "state": "hidden"
+    },
+    "hu-main": {
+     "at": [
+      18.1218,
+      47.7417
+     ]
+    },
+    "au-main": {
+     "at": [
+      17.96132,
+      47.7417
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ru",
+     "type": "advance",
+     "path": [
+      [
+       21.2497,
+       48.7172
+      ],
+      [
+       20.79,
+       48.103
+      ]
+     ]
+    },
+    {
+     "unit": "gov",
+     "type": "march",
+     "path": [
+      [
+       21.626,
+       47.5314
+      ],
+      [
+       19.1,
+       47.5
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "hu-main",
+     "type": "march",
+     "path": [
+      [
+       19.0418,
+       47.4939
+      ],
+      [
+       18.1218,
+       47.7417
+      ]
+     ]
+    },
+    {
+     "unit": "au-main",
+     "type": "advance",
+     "path": [
+      [
+       17.6343,
+       47.6835
+      ],
+      [
+       17.96132,
+       47.7417
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1849,
+    "month": 6,
+    "end": {
+     "year": 1849,
+     "month": 7,
+     "day": 11
+    }
+   },
+   "camera": {
+    "center": [
+     19.3,
+     48.0
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Ivan Paskevich",
+     "wikidata": "Q126656",
+     "role": "Russian field marshal"
+    },
+    {
+     "name": "Julius Jacob von Haynau",
+     "wikidata": "Q78597",
+     "role": "Austrian commander-in-chief"
+    },
+    {
+     "name": "Nicholas I of Russia",
+     "wikidata": "Q130734",
+     "role": "sent the army"
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "intervened",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "role": "at its widest",
+     "show": true
+    },
+    {
+     "name": "Austrian Empire",
+     "wikidata": "Q131964",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-spring": {
+     "active": false
+    },
+    "held": {
+     "area": [
+      [
+       21.5718,
+       45.375
+      ],
+      [
+       21.1167,
+       45.3107
+      ],
+      [
+       18.9081,
+       45.5549
+      ],
+      [
+       18.5849,
+       45.6557
+      ],
+      [
+       16.9995,
+       47.5454
+      ],
+      [
+       16.9973,
+       47.8204
+      ],
+      [
+       17.1328,
+       47.9815
+      ],
+      [
+       20.9937,
+       49.1342
+      ],
+      [
+       21.2756,
+       49.1665
+      ],
+      [
+       21.6741,
+       49.0698
+      ],
+      [
+       24.1093,
+       47.0455
+      ],
+      [
+       24.2433,
+       46.7278
+      ],
+      [
+       24.1745,
+       46.5663
+      ],
+      [
+       23.9256,
+       46.3835
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "gorgey-east",
+   "title": "Görgei marches for Arad",
+   "time": "July to August 1849",
+   "narrative": "After the failed breakthrough at Komárom, Görgei marched east to avoid the Russians. At the Second Battle of Vác on 15 to 17 July he slipped behind Paskevich's lines and made him abandon his advance south; he reached Arad on 9 August, days ahead of the Russians. In Transylvania Bem lost to the Russian general von Lüders at Segesvár on 31 July, where Petőfi was last seen, and his last hopes there ended at Nagycsűr. On 3 August Klapka broke the siege of Komárom in a surprise sortie, too late to change the war.",
+   "positions": {
+    "hu-main": {
+     "at": [
+      21.3196,
+      46.1754
+     ]
+    },
+    "hu-trans": {
+     "at": [
+      24.7935,
+      46.2202
+     ],
+     "state": "ready"
+    },
+    "gov": {
+     "state": "hidden"
+    },
+    "ru": {
+     "at": [
+      21.626,
+      47.5314
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hu-main",
+     "type": "march",
+     "path": [
+      [
+       18.1218,
+       47.7417
+      ],
+      [
+       19.1278,
+       47.7783
+      ],
+      [
+       20.79,
+       48.103
+      ],
+      [
+       21.626,
+       47.5314
+      ],
+      [
+       21.9285,
+       47.0549
+      ],
+      [
+       21.3196,
+       46.1754
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "hu-trans",
+     "type": "march",
+     "path": [
+      [
+       24.1519,
+       45.7974
+      ],
+      [
+       24.7935,
+       46.2202
+      ]
+     ]
+    },
+    {
+     "unit": "ru",
+     "type": "advance",
+     "path": [
+      [
+       20.79,
+       48.103
+      ],
+      [
+       19.261627,
+       47.7783
+      ],
+      [
+       20.79,
+       48.103
+      ],
+      [
+       21.626,
+       47.5314
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1849,
+    "month": 7,
+    "day": 15,
+    "end": {
+     "year": 1849,
+     "month": 8,
+     "day": 9
+    }
+   },
+   "camera": {
+    "center": [
+     21.0,
+     47.6
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "Artúr Görgey",
+     "wikidata": "Q716001",
+     "role": "marched the main army east"
+    },
+    {
+     "name": "György Klapka",
+     "wikidata": "Q18712",
+     "role": "held Komárom"
+    },
+    {
+     "name": "Sándor Petőfi",
+     "wikidata": "Q81219",
+     "role": "last seen at Segesvár"
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-east": {
+     "active": true,
+     "line": [
+      [
+       18.1218,
+       47.7417
+      ],
+      [
+       18.6246,
+       47.7611
+      ],
+      [
+       19.1278,
+       47.7783
+      ],
+      [
+       19.5414,
+       47.8617
+      ],
+      [
+       19.9563,
+       47.9436
+      ],
+      [
+       20.3725,
+       48.0241
+      ],
+      [
+       20.79,
+       48.103
+      ],
+      [
+       21.0707,
+       47.9131
+      ],
+      [
+       21.3494,
+       47.7226
+      ],
+      [
+       21.626,
+       47.5314
+      ],
+      [
+       21.7779,
+       47.2932
+      ],
+      [
+       21.9285,
+       47.0549
+      ],
+      [
+       21.7233,
+       46.7621
+      ],
+      [
+       21.5204,
+       46.4689
+      ],
+      [
+       21.3196,
+       46.1754
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "vilagos",
+   "title": "Temesvár and Világos",
+   "time": "August 1849",
+   "narrative": "General Dembiński evacuated Szeged when Austrian troops arrived, and on 5 August Haynau crossed the Tisza and beat him at Szőreg. Bem took command on 9 August but lost decisively at Temesvár, partly because Dembiński had mismanaged the artillery supplies. Görgei's army, fewer than 30,000 men, could not reverse this. On 11 August Kossuth resigned in his favour, and on 13 August Görgei surrendered to the Russians at Világos. The remaining units gave up mostly to the Russians, and Komárom held out until early October.",
+   "positions": {
+    "hu-south": {
+     "state": "ready"
+    },
+    "hu-trans": {
+     "state": "hidden"
+    },
+    "hu-main": {
+     "at": [
+      21.6386,
+      46.2673
+     ]
+    },
+    "au-main": {
+     "at": [
+      21.2258,
+      45.7538
+     ]
+    },
+    "ru": {
+     "at": [
+      21.6386,
+      46.2673
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "hu-main",
+     "type": "march",
+     "path": [
+      [
+       21.3196,
+       46.1754
+      ],
+      [
+       21.6386,
+       46.2673
+      ]
+     ]
+    },
+    {
+     "unit": "au-main",
+     "type": "advance",
+     "path": [
+      [
+       17.96132,
+       47.7417
+      ],
+      [
+       19.1,
+       47.5
+      ],
+      [
+       19.69,
+       46.9
+      ],
+      [
+       20.1486,
+       46.2546
+      ],
+      [
+       21.2258,
+       45.7538
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "ru",
+     "type": "march",
+     "path": [
+      [
+       21.626,
+       47.5314
+      ],
+      [
+       21.9285,
+       47.0549
+      ],
+      [
+       21.6386,
+       46.2673
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1849,
+    "month": 8,
+    "day": 5,
+    "end": {
+     "year": 1849,
+     "month": 8,
+     "day": 13
+    }
+   },
+   "camera": {
+    "center": [
+     21.0,
+     46.4
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Lajos Kossuth",
+     "wikidata": "Q157040",
+     "role": "resigned the regency"
+    },
+    {
+     "name": "Artúr Görgey",
+     "wikidata": "Q716001",
+     "role": "surrendered the army"
+    },
+    {
+     "name": "Julius Jacob von Haynau",
+     "wikidata": "Q78597",
+     "role": "victor at Szőreg"
+    },
+    {
+     "name": "Józef Bem",
+     "wikidata": "Q266339",
+     "role": "beaten at Temesvár"
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "show": true
+    },
+    {
+     "name": "Austrian Empire",
+     "wikidata": "Q131964",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "show": true
+    }
+   ],
+   "features": {
+    "temesvar-site": {
+     "active": true,
+     "state": "contested"
+    },
+    "vilagos": {
+     "active": true,
+     "state": "captured",
+     "by": "ru"
+    }
+   }
+  },
+  {
+   "id": "aftermath",
+   "title": "Reprisals and exile",
+   "time": "October 1849 and after",
+   "narrative": "Haynau was made plenipotentiary to restore order. At Arad he had thirteen Hungarian generals executed, and Prime Minister Batthyány was shot in Pest the same day. Kossuth went into exile in the Ottoman Empire; in 1851 he went on to the United States at the invitation of Congress and stayed until the summer of 1852, and Kossuth County, Iowa, was named for him. Archduke Albrecht governed Hungary as regent from 1851 to 1860 and pursued a policy of Germanisation. The ideas of the Reform Age became law again after the Compromise of 1867, and 15 March remains a national holiday.",
+   "positions": {
+    "ru": {
+     "state": "hidden"
+    },
+    "hu-main": {
+     "state": "hidden"
+    },
+    "hu-south": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1849,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     20.2,
+     47.0
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Lajos Batthyány",
+     "wikidata": "Q702016",
+     "role": "executed in Pest"
+    },
+    {
+     "name": "Julius Jacob von Haynau",
+     "wikidata": "Q78597",
+     "role": "ordered the executions"
+    },
+    {
+     "name": "Lajos Kossuth",
+     "wikidata": "Q157040",
+     "role": "went into exile"
+    },
+    {
+     "name": "Austrian Empire",
+     "wikidata": "Q131964",
+     "role": "restored rule",
+     "show": true
+    },
+    {
+     "name": "Kingdom of Hungary",
+     "wikidata": "Q171150",
+     "show": true
+    }
+   ],
+   "features": {
+    "arad": {
+     "active": true
+    },
+    "held": {
+     "active": false
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,4084 @@
+{
+ "schema": 3,
+ "slug": "war-of-the-pacific",
+ "kind": "war",
+ "entity": {
+  "name": "War of the Pacific",
+  "wikidata": "Q152004"
+ },
+ "title": "War of the Pacific, 1879–1884",
+ "date_label": "1879–1884",
+ "year": 1879,
+ "period": {
+  "start": {
+   "year": 1879,
+   "month": 2
+  },
+  "end": {
+   "year": 1884,
+   "month": 8
+  }
+ },
+ "camera": {
+  "center": [
+   -72.0,
+   -19.0
+  ],
+  "zoom": 4.2
+ },
+ "intro": "The War of the Pacific pitted Chile against Bolivia and Peru, which were bound by a secret treaty of alliance. It began over a tax on a Chilean-owned nitrate and railway company in Bolivia's Atacama coast, but historians also point to a deeper rivalry for regional power and the nitrate trade. Chile took the Bolivian coast in 1879, then fought for the sea: the capture of the Huáscar at Angamos on 8 October opened the Peruvian coast to its army. Landings at Pisagua, Ilo and Pisco led to the occupation of Tarapacá, Tacna and Arica, and Lima. Peru's resistance in the sierra suffered its final defeat at Huamachuco in July 1883; the Treaty of Ancón followed that October, and Cáceres accepted it only in June 1884. The steps follow the sea and land campaigns from the Antofagasta landing to the departure of the Chilean army in 1884.",
+ "outcome": "Chile won. By the Treaty of Ancón (20 October 1883) Peru ceded Tarapacá and Chile was to hold Tacna and Arica for ten years; by the truce of Valparaíso (1884) Bolivia accepted Chile's occupation of its coast, and it became a landlocked country.",
+ "uncertainty": "All routes, both sea and land, are reconstructed from named places and dates. The Chilean-held regions are hulls around named towns, not borders. Camarones, the Curayaco and Lurín landing points, the Miraflores position and the Ancón point are approximate. The seizure of the nitrate company's property is dated 6 February 1879 in one account and 11 February in another, with the auction set for 14 February. Bolivia's declaration of war is dated 1 March 1879 in one account; another has a decree that day cutting trade and communications with Chile and the announcement of a state of war on 14 March. The loss of the Independencia is said to have cost Peru 40 percent of its naval offensive power, a figure given without a named author. The Army of Lima is put at about 25,000 to 32,000 men in one account and 25,000 to 35,000 in another. Historians disagree on the 1873 alliance: some Peruvian and Bolivian historians judge it defensive, some Chilean historians aggressive against Chile. By one account the 1884 truce of Valparaíso had Bolivia accept Chile's military occupation of its coast, with Antofagasta ceded only by the Treaty of Peace and Friendship of 1904; by another, the 1884 treaty itself forced Bolivia to give Antofagasta to Chile.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Chilean advance (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Territory held by Chile",
+   "style": "fill"
+  },
+  {
+   "swatch": "#1d4ed8",
+   "label": "Peruvian and Bolivian forces",
+   "style": "dot"
+  }
+ ],
+ "sources": [
+  {
+   "title": "War of the Pacific — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/War_of_the_Pacific",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "chile",
+   "name": "Chile",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Chile",
+    "wikidata": "Q298"
+   }
+  },
+  {
+   "id": "peru",
+   "name": "Peru",
+   "color": "#1d4ed8",
+   "polity": {
+    "name": "Peru",
+    "wikidata": "Q419"
+   }
+  },
+  {
+   "id": "bolivia",
+   "name": "Bolivia",
+   "color": "#16a34a",
+   "polity": {
+    "name": "Bolivia",
+    "wikidata": "Q750"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "chile-fleet",
+   "side": "chile",
+   "kind": "fleet",
+   "label": "Chilean fleet"
+  },
+  {
+   "id": "chile-army",
+   "side": "chile",
+   "kind": "army",
+   "label": "Chilean army"
+  },
+  {
+   "id": "huascar",
+   "side": "peru",
+   "kind": "warship",
+   "label": "Huáscar"
+  },
+  {
+   "id": "peru-army",
+   "side": "peru",
+   "kind": "army",
+   "label": "Peruvian army"
+  },
+  {
+   "id": "bolivia-army",
+   "side": "bolivia",
+   "kind": "army",
+   "label": "Bolivian forces"
+  }
+ ],
+ "features": [
+  {
+   "id": "antofagasta",
+   "kind": "port",
+   "label": "Antofagasta",
+   "at": [
+    -70.398,
+    -23.646
+   ],
+   "active": false,
+   "entity": {
+    "name": "Antofagasta",
+    "wikidata": "Q3612"
+   }
+  },
+  {
+   "id": "cobija",
+   "kind": "port",
+   "label": "Cobija",
+   "at": [
+    -70.266,
+    -22.552
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cobija"
+   }
+  },
+  {
+   "id": "calama",
+   "kind": "town",
+   "label": "Calama",
+   "at": [
+    -68.927,
+    -22.462
+   ],
+   "active": false,
+   "entity": {
+    "name": "Calama"
+   }
+  },
+  {
+   "id": "iquique",
+   "kind": "port",
+   "label": "Iquique",
+   "at": [
+    -70.152,
+    -20.214
+   ],
+   "active": false,
+   "entity": {
+    "name": "Iquique"
+   }
+  },
+  {
+   "id": "pisagua",
+   "kind": "port",
+   "label": "Pisagua",
+   "at": [
+    -70.213,
+    -19.597
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pisagua"
+   }
+  },
+  {
+   "id": "tarapaca",
+   "kind": "town",
+   "label": "Tarapacá",
+   "at": [
+    -69.511,
+    -19.924
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tarapacá"
+   }
+  },
+  {
+   "id": "arica",
+   "kind": "port",
+   "label": "Arica",
+   "at": [
+    -70.321,
+    -18.478
+   ],
+   "active": false,
+   "entity": {
+    "name": "Arica",
+    "wikidata": "Q2203"
+   }
+  },
+  {
+   "id": "pisco",
+   "kind": "port",
+   "label": "Pisco",
+   "at": [
+    -76.203,
+    -13.71
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pisco"
+   }
+  },
+  {
+   "id": "lima",
+   "kind": "city",
+   "label": "Lima",
+   "at": [
+    -77.0375,
+    -12.06
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lima",
+    "wikidata": "Q2868"
+   }
+  },
+  {
+   "id": "chorrillos",
+   "kind": "town",
+   "label": "Chorrillos",
+   "at": [
+    -77.021,
+    -12.171
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chorrillos"
+   }
+  },
+  {
+   "id": "concepcion",
+   "kind": "town",
+   "label": "La Concepción",
+   "at": [
+    -75.319,
+    -11.91
+   ],
+   "active": false,
+   "entity": {
+    "name": "La Concepción"
+   }
+  },
+  {
+   "id": "huamachuco",
+   "kind": "town",
+   "label": "Huamachuco",
+   "at": [
+    -78.049,
+    -7.815
+   ],
+   "active": false,
+   "entity": {
+    "name": "Huamachuco"
+   }
+  },
+  {
+   "id": "ancon",
+   "kind": "town",
+   "label": "Ancón",
+   "at": [
+    -77.112,
+    -11.697
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ancón"
+   }
+  },
+  {
+   "id": "arequipa",
+   "kind": "city",
+   "label": "Arequipa",
+   "at": [
+    -71.537,
+    -16.399
+   ],
+   "active": false,
+   "entity": {
+    "name": "Arequipa"
+   }
+  },
+  {
+   "id": "angamos",
+   "kind": "site",
+   "label": "Battle of Angamos, 8 Oct 1879",
+   "at": [
+    -70.511,
+    -23.029
+   ],
+   "active": false,
+   "entity": {
+    "name": "Battle of Angamos"
+   }
+  },
+  {
+   "id": "tacna-battle",
+   "kind": "site",
+   "label": "Battle of Tacna, 26 May 1880",
+   "at": [
+    -70.294,
+    -18.0
+   ],
+   "entity": {
+    "name": "Battle of Tacna",
+    "wikidata": "Q18014904"
+   },
+   "active": false
+  },
+  {
+   "id": "route-sea",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Chilean sea route north, 1879-80",
+   "line": [
+    [
+     -71.62,
+     -33.046
+    ],
+    [
+     -71.7686,
+     -32.2847
+    ],
+    [
+     -71.9147,
+     -31.5233
+    ],
+    [
+     -72.0585,
+     -30.7617
+    ],
+    [
+     -72.2,
+     -30.0
+    ],
+    [
+     -72.1176,
+     -29.2001
+    ],
+    [
+     -72.0364,
+     -28.4001
+    ],
+    [
+     -71.9565,
+     -27.6001
+    ],
+    [
+     -71.8777,
+     -26.8001
+    ],
+    [
+     -71.8,
+     -26.0
+    ],
+    [
+     -71.4455,
+     -25.2175
+    ],
+    [
+     -71.0956,
+     -24.4341
+    ],
+    [
+     -70.75,
+     -23.65
+    ],
+    [
+     -70.6494,
+     -22.825
+    ],
+    [
+     -70.55,
+     -22.0
+    ],
+    [
+     -70.4996,
+     -21.4
+    ],
+    [
+     -70.4496,
+     -20.8
+    ],
+    [
+     -70.4,
+     -20.2
+    ],
+    [
+     -70.45,
+     -19.6
+    ],
+    [
+     -70.6256,
+     -19.0001
+    ],
+    [
+     -70.8,
+     -18.4
+    ],
+    [
+     -71.1507,
+     -18.0503
+    ],
+    [
+     -71.5,
+     -17.7
+    ],
+    [
+     -72.2502,
+     -17.6514
+    ],
+    [
+     -73.0,
+     -17.6
+    ],
+    [
+     -73.7518,
+     -17.1514
+    ],
+    [
+     -74.5,
+     -16.7
+    ],
+    [
+     -75.0022,
+     -16.2678
+    ],
+    [
+     -75.5022,
+     -15.8345
+    ],
+    [
+     -76.0,
+     -15.4
+    ],
+    [
+     -76.4512,
+     -14.8004
+    ],
+    [
+     -76.9,
+     -14.2
+    ],
+    [
+     -76.7,
+     -13.65
+    ],
+    [
+     -77.0006,
+     -13.1252
+    ],
+    [
+     -77.3,
+     -12.6
+    ],
+    [
+     -77.4,
+     -12.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-land",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Chilean land marches in the desert",
+   "line": [
+    [
+     -70.398,
+     -23.646
+    ],
+    [
+     -70.1646,
+     -23.431
+    ],
+    [
+     -69.9319,
+     -23.2157
+    ],
+    [
+     -69.7,
+     -23.0
+    ],
+    [
+     -69.4417,
+     -22.8211
+    ],
+    [
+     -69.184,
+     -22.6417
+    ],
+    [
+     -68.927,
+     -22.462
+    ],
+    [
+     -69.0695,
+     -22.1547
+    ],
+    [
+     -69.2113,
+     -21.8472
+    ],
+    [
+     -69.3525,
+     -21.5396
+    ],
+    [
+     -69.4932,
+     -21.2319
+    ],
+    [
+     -69.6332,
+     -20.9241
+    ],
+    [
+     -69.7727,
+     -20.6162
+    ],
+    [
+     -69.9116,
+     -20.3081
+    ],
+    [
+     -70.05,
+     -20.0
+    ],
+    [
+     -69.7804,
+     -19.9622
+    ],
+    [
+     -69.511,
+     -19.924
+    ],
+    [
+     -69.6868,
+     -19.6341
+    ],
+    [
+     -69.8619,
+     -19.344
+    ],
+    [
+     -70.0364,
+     -19.0537
+    ],
+    [
+     -70.2103,
+     -18.7633
+    ],
+    [
+     -70.3836,
+     -18.4727
+    ],
+    [
+     -70.5563,
+     -18.1819
+    ],
+    [
+     -70.7284,
+     -17.891
+    ],
+    [
+     -70.9,
+     -17.6
+    ],
+    [
+     -70.5973,
+     -17.8002
+    ],
+    [
+     -70.294,
+     -18.0
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-sierra",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Sierra campaign, 1881-83",
+   "line": [
+    [
+     -77.0375,
+     -12.06
+    ],
+    [
+     -76.7778,
+     -11.9454
+    ],
+    [
+     -76.5183,
+     -11.8305
+    ],
+    [
+     -76.259,
+     -11.7154
+    ],
+    [
+     -76.0,
+     -11.6
+    ],
+    [
+     -75.7732,
+     -11.7035
+    ],
+    [
+     -75.5462,
+     -11.8068
+    ],
+    [
+     -75.319,
+     -11.91
+    ],
+    [
+     -75.5178,
+     -11.6592
+    ],
+    [
+     -75.7163,
+     -11.4083
+    ],
+    [
+     -75.9144,
+     -11.1572
+    ],
+    [
+     -76.1122,
+     -10.906
+    ],
+    [
+     -76.3096,
+     -10.6547
+    ],
+    [
+     -76.5067,
+     -10.4032
+    ],
+    [
+     -76.7035,
+     -10.1517
+    ],
+    [
+     -76.9,
+     -9.9
+    ],
+    [
+     -77.065,
+     -9.6024
+    ],
+    [
+     -77.2296,
+     -9.3046
+    ],
+    [
+     -77.394,
+     -9.0069
+    ],
+    [
+     -77.5582,
+     -8.709
+    ],
+    [
+     -77.722,
+     -8.4111
+    ],
+    [
+     -77.8856,
+     -8.1131
+    ],
+    [
+     -78.049,
+     -7.815
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "litoral",
+   "kind": "region",
+   "region_kind": "front",
+   "label": "Bolivian coast occupied by Chile, 1879",
+   "area": [
+    [
+     -70.3148,
+     -23.7224
+    ],
+    [
+     -70.3728,
+     -23.7514
+    ],
+    [
+     -70.4171,
+     -23.7525
+    ],
+    [
+     -70.4766,
+     -23.7264
+    ],
+    [
+     -70.5115,
+     -23.6751
+    ],
+    [
+     -70.5647,
+     -23.0886
+    ],
+    [
+     -70.5396,
+     -23.0326
+    ],
+    [
+     -70.4641,
+     -22.9931
+    ],
+    [
+     -70.399,
+     -23.0019
+    ],
+    [
+     -69.9566,
+     -23.1881
+    ],
+    [
+     -69.92,
+     -23.2121
+    ],
+    [
+     -69.8897,
+     -23.267
+    ],
+    [
+     -69.897,
+     -23.3282
+    ],
+    [
+     -69.9221,
+     -23.3625
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "chile"
+  },
+  {
+   "id": "tarapaca-region",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Tarapacá taken by Chile, 1879",
+   "area": [
+    [
+     -69.4192,
+     -20.1021
+    ],
+    [
+     -70.1389,
+     -20.4115
+    ],
+    [
+     -70.256,
+     -20.3861
+    ],
+    [
+     -70.3544,
+     -20.2696
+    ],
+    [
+     -70.4221,
+     -19.6152
+    ],
+    [
+     -70.3945,
+     -19.4976
+    ],
+    [
+     -70.2998,
+     -19.4169
+    ],
+    [
+     -69.5984,
+     -19.1147
+    ],
+    [
+     -69.4353,
+     -19.11
+    ],
+    [
+     -69.3652,
+     -19.1524
+    ],
+    [
+     -69.3056,
+     -19.255
+    ],
+    [
+     -69.315,
+     -19.9961
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "chile"
+  },
+  {
+   "id": "tacna-region",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Tacna and Arica occupied, 1880",
+   "area": [
+    [
+     -70.0622,
+     -18.0041
+    ],
+    [
+     -70.1573,
+     -18.5689
+    ],
+    [
+     -70.2369,
+     -18.6392
+    ],
+    [
+     -70.3442,
+     -18.6565
+    ],
+    [
+     -70.4439,
+     -18.615
+    ],
+    [
+     -71.4939,
+     -17.7566
+    ],
+    [
+     -71.5321,
+     -17.6226
+    ],
+    [
+     -71.4863,
+     -17.5268
+    ],
+    [
+     -71.392,
+     -17.4718
+    ],
+    [
+     -71.2817,
+     -17.4766
+    ],
+    [
+     -70.125,
+     -17.8799
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "chile"
+  },
+  {
+   "id": "lima-region",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Pisco area occupied, 1880",
+   "area": [
+    [
+     -76.2031,
+     -13.8449
+    ],
+    [
+     -76.2803,
+     -13.8221
+    ],
+    [
+     -76.3314,
+     -13.7615
+    ],
+    [
+     -76.3419,
+     -13.7098
+    ],
+    [
+     -76.3183,
+     -13.6349
+    ],
+    [
+     -75.9098,
+     -13.2381
+    ],
+    [
+     -75.8328,
+     -13.2154
+    ],
+    [
+     -75.7557,
+     -13.2381
+    ],
+    [
+     -75.7175,
+     -13.2753
+    ],
+    [
+     -75.6941,
+     -13.3502
+    ],
+    [
+     -75.6939,
+     -13.71
+    ],
+    [
+     -75.7172,
+     -13.7849
+    ],
+    [
+     -75.8055,
+     -13.8423
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "chile"
+  }
+ ],
+ "steps": [
+  {
+   "id": "antofagasta",
+   "title": "Chile seizes Antofagasta",
+   "time": "February 1879",
+   "narrative": "After Bolivia raised a tax on a Chilean-owned nitrate and railway company in 1878, then cancelled its licence on 6 February 1879 and seized its property, Santiago decided to occupy the coast south of 23 degrees south. On the day the property was to be auctioned, 200 Chilean soldiers came ashore at Antofagasta and took it without resistance. Chile's account held that the 1874 boundary treaty barred the increase; Bolivia treated the matter as one for its own courts. The population of the port was overwhelmingly Chilean.",
+   "positions": {
+    "chile-fleet": {
+     "at": [
+      -70.75,
+      -23.65
+     ]
+    },
+    "chile-army": {
+     "at": [
+      -70.398,
+      -23.646
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "chile-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -71.62,
+       -33.046
+      ],
+      [
+       -72.2,
+       -30.0
+      ],
+      [
+       -71.8,
+       -26.0
+      ],
+      [
+       -70.75,
+       -23.65
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "chile-army",
+     "type": "landing",
+     "path": [
+      [
+       -71.62,
+       -33.046
+      ],
+      [
+       -72.2,
+       -30.0
+      ],
+      [
+       -71.8,
+       -26.0
+      ],
+      [
+       -70.75,
+       -23.65
+      ],
+      [
+       -70.398,
+       -23.646
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1879,
+    "month": 2
+   },
+   "camera": {
+    "center": [
+     -71.0,
+     -26.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Chile",
+     "wikidata": "Q298",
+     "role": "occupied, invaded and annexed",
+     "show": true
+    },
+    {
+     "name": "Bolivia",
+     "wikidata": "Q750",
+     "role": "lost its coast",
+     "show": true
+    },
+    {
+     "name": "Hilarión Daza",
+     "wikidata": "Q492024",
+     "role": "President of Bolivia"
+    },
+    {
+     "name": "Aníbal Pinto",
+     "wikidata": "Q1324",
+     "role": "President of Chile"
+    },
+    {
+     "name": "Antofagasta",
+     "wikidata": "Q3612",
+     "role": "port seized"
+    }
+   ],
+   "features": {
+    "antofagasta": {
+     "active": true,
+     "state": "captured",
+     "by": "chile"
+    },
+    "route-sea": {
+     "active": true,
+     "line": [
+      [
+       -71.62,
+       -33.046
+      ],
+      [
+       -71.6864,
+       -32.7077
+      ],
+      [
+       -71.7522,
+       -32.3693
+      ],
+      [
+       -71.8176,
+       -32.031
+      ],
+      [
+       -71.8825,
+       -31.6925
+      ],
+      [
+       -71.9469,
+       -31.3541
+      ],
+      [
+       -72.0108,
+       -31.0156
+      ],
+      [
+       -72.0743,
+       -30.6771
+      ],
+      [
+       -72.1374,
+       -30.3386
+      ],
+      [
+       -72.2,
+       -30.0
+      ],
+      [
+       -72.1655,
+       -29.6667
+      ],
+      [
+       -72.1312,
+       -29.3334
+      ],
+      [
+       -72.0972,
+       -29.0001
+      ],
+      [
+       -72.0633,
+       -28.6668
+      ],
+      [
+       -72.0297,
+       -28.3335
+      ],
+      [
+       -71.9963,
+       -28.0001
+      ],
+      [
+       -71.9631,
+       -27.6668
+      ],
+      [
+       -71.9301,
+       -27.3335
+      ],
+      [
+       -71.8973,
+       -27.0001
+      ],
+      [
+       -71.8647,
+       -26.6667
+      ],
+      [
+       -71.8322,
+       -26.3334
+      ],
+      [
+       -71.8,
+       -26.0
+      ],
+      [
+       -71.6665,
+       -25.7067
+      ],
+      [
+       -71.5337,
+       -25.4132
+      ],
+      [
+       -71.4016,
+       -25.1196
+      ],
+      [
+       -71.27,
+       -24.8259
+      ],
+      [
+       -71.1391,
+       -24.5321
+      ],
+      [
+       -71.0088,
+       -24.2382
+      ],
+      [
+       -70.8791,
+       -23.9441
+      ],
+      [
+       -70.75,
+       -23.65
+      ]
+     ]
+    },
+    "litoral": {
+     "active": true,
+     "state": "contested",
+     "area": [
+      [
+       -70.3148,
+       -23.7224
+      ],
+      [
+       -70.3728,
+       -23.7514
+      ],
+      [
+       -70.4171,
+       -23.7525
+      ],
+      [
+       -70.4766,
+       -23.7264
+      ],
+      [
+       -70.5115,
+       -23.6751
+      ],
+      [
+       -70.5647,
+       -23.0886
+      ],
+      [
+       -70.5396,
+       -23.0326
+      ],
+      [
+       -70.4641,
+       -22.9931
+      ],
+      [
+       -70.399,
+       -23.0019
+      ],
+      [
+       -69.9566,
+       -23.1881
+      ],
+      [
+       -69.92,
+       -23.2121
+      ],
+      [
+       -69.8897,
+       -23.267
+      ],
+      [
+       -69.897,
+       -23.3282
+      ],
+      [
+       -69.9221,
+       -23.3625
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "declarations",
+   "title": "Declarations and the first fight",
+   "time": "March–April 1879",
+   "narrative": "Peru sent a mediator to Santiago, but Bolivia, on 14 March, announced that a state of war existed and called on Peru to honour the secret treaty of alliance. On 21 March Chile occupied Cobija, and then Calama, Tocopilla and other hamlets; on 23 March, on the way to Calama, 554 Chilean troops and cavalry beat 135 Bolivian soldiers and civilians at the Topáter ford, the first battle of the war. Pressed by Santiago, the Peruvian envoy confirmed the alliance, and Chile declared war on 5 April; Peru answered the next day, when President Prado declared the casus foederis.",
+   "positions": {
+    "chile-army": {
+     "at": [
+      -68.927,
+      -22.462
+     ]
+    },
+    "bolivia-army": {
+     "at": [
+      -68.927,
+      -22.462
+     ],
+     "state": "routed"
+    },
+    "chile-fleet": {
+     "at": [
+      -70.6,
+      -23.5
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "chile-army",
+     "type": "march",
+     "path": [
+      [
+       -70.398,
+       -23.646
+      ],
+      [
+       -69.7,
+       -23.0
+      ],
+      [
+       -68.927,
+       -22.462
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "chile-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -70.75,
+       -23.65
+      ],
+      [
+       -70.6,
+       -23.5
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1879,
+    "month": 3,
+    "end": {
+     "year": 1879,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -69.8,
+     -22.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Chile",
+     "wikidata": "Q298",
+     "role": "occupied, invaded and annexed",
+     "show": true
+    },
+    {
+     "name": "Bolivia",
+     "wikidata": "Q750",
+     "role": "lost its coast",
+     "show": true
+    },
+    {
+     "name": "Peru",
+     "wikidata": "Q419",
+     "role": "ally of Bolivia, then main opponent",
+     "show": true
+    },
+    {
+     "name": "Domingo Santa María",
+     "wikidata": "Q1323",
+     "role": "later Chilean president"
+    }
+   ],
+   "features": {
+    "litoral": {
+     "state": "captured",
+     "by": "chile",
+     "area": [
+      [
+       -70.2822,
+       -23.7683
+      ],
+      [
+       -70.3777,
+       -23.8068
+      ],
+      [
+       -70.4476,
+       -23.8014
+      ],
+      [
+       -70.5347,
+       -23.7487
+      ],
+      [
+       -70.574,
+       -23.6602
+      ],
+      [
+       -70.4396,
+       -22.5294
+      ],
+      [
+       -70.369,
+       -22.0665
+      ],
+      [
+       -70.3272,
+       -21.9822
+      ],
+      [
+       -70.2425,
+       -21.933
+      ],
+      [
+       -70.1425,
+       -21.9349
+      ],
+      [
+       -68.8159,
+       -22.3369
+      ],
+      [
+       -68.7732,
+       -22.3845
+      ],
+      [
+       -68.7524,
+       -22.4746
+      ],
+      [
+       -68.8109,
+       -22.5833
+      ]
+     ]
+    },
+    "route-land": {
+     "active": true,
+     "line": [
+      [
+       -70.398,
+       -23.646
+      ],
+      [
+       -70.1646,
+       -23.431
+      ],
+      [
+       -69.9319,
+       -23.2157
+      ],
+      [
+       -69.7,
+       -23.0
+      ],
+      [
+       -69.4417,
+       -22.8211
+      ],
+      [
+       -69.184,
+       -22.6417
+      ],
+      [
+       -68.927,
+       -22.462
+      ]
+     ]
+    },
+    "cobija": {
+     "active": true,
+     "state": "captured",
+     "by": "chile"
+    },
+    "calama": {
+     "active": true,
+     "state": "captured",
+     "by": "chile"
+    }
+   }
+  },
+  {
+   "id": "iquique",
+   "title": "Blockade of Iquique and the sea war",
+   "time": "April–May 1879",
+   "narrative": "The Atacama had few roads and almost no water, so naval superiority was critical from the beginning. Chile blockaded Iquique on 5 April. On 21 May the Peruvian ironclad Huáscar sank the wooden Esmeralda in the Battle of Iquique, while the ironclad Independencia, chasing the schooner Covadonga, struck a rock and was lost at Punta Gruesa. Peru broke the blockade, but the loss of the Independencia cost it much of its naval offensive power. The Huáscar then held off the Chilean navy for months.",
+   "positions": {
+    "chile-fleet": {
+     "at": [
+      -70.156,
+      -20.202
+     ]
+    },
+    "huascar": {
+     "at": [
+      -70.25,
+      -20.15
+     ],
+     "width": 60
+    },
+    "bolivia-army": {
+     "state": "hidden"
+    },
+    "peru-army": {
+     "at": [
+      -70.152,
+      -20.214
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "chile-fleet",
+     "type": "blockade",
+     "path": [
+      [
+       -70.6,
+       -23.5
+      ],
+      [
+       -70.55,
+       -22.0
+      ],
+      [
+       -70.4,
+       -20.2
+      ],
+      [
+       -70.156,
+       -20.202
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "huascar",
+     "type": "attack",
+     "path": [
+      [
+       -70.3,
+       -19.5
+      ],
+      [
+       -70.25,
+       -20.15
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1879,
+    "month": 4,
+    "end": {
+     "year": 1879,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -70.6,
+     -21.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Chile",
+     "wikidata": "Q298",
+     "role": "occupied, invaded and annexed",
+     "show": true
+    },
+    {
+     "name": "Peru",
+     "wikidata": "Q419",
+     "role": "ally of Bolivia, then main opponent",
+     "show": true
+    },
+    {
+     "name": "Battle of Iquique",
+     "wikidata": "Q472672",
+     "role": "Huáscar sinks the Esmeralda"
+    },
+    {
+     "name": "Battle of Punta Gruesa",
+     "wikidata": "Q3378101",
+     "role": "Independencia lost"
+    }
+   ],
+   "features": {
+    "route-sea": {
+     "line": [
+      [
+       -71.62,
+       -33.046
+      ],
+      [
+       -71.6864,
+       -32.7077
+      ],
+      [
+       -71.7522,
+       -32.3693
+      ],
+      [
+       -71.8176,
+       -32.031
+      ],
+      [
+       -71.8825,
+       -31.6925
+      ],
+      [
+       -71.9469,
+       -31.3541
+      ],
+      [
+       -72.0108,
+       -31.0156
+      ],
+      [
+       -72.0743,
+       -30.6771
+      ],
+      [
+       -72.1374,
+       -30.3386
+      ],
+      [
+       -72.2,
+       -30.0
+      ],
+      [
+       -72.1655,
+       -29.6667
+      ],
+      [
+       -72.1312,
+       -29.3334
+      ],
+      [
+       -72.0972,
+       -29.0001
+      ],
+      [
+       -72.0633,
+       -28.6668
+      ],
+      [
+       -72.0297,
+       -28.3335
+      ],
+      [
+       -71.9963,
+       -28.0001
+      ],
+      [
+       -71.9631,
+       -27.6668
+      ],
+      [
+       -71.9301,
+       -27.3335
+      ],
+      [
+       -71.8973,
+       -27.0001
+      ],
+      [
+       -71.8647,
+       -26.6667
+      ],
+      [
+       -71.8322,
+       -26.3334
+      ],
+      [
+       -71.8,
+       -26.0
+      ],
+      [
+       -71.6665,
+       -25.7067
+      ],
+      [
+       -71.5337,
+       -25.4132
+      ],
+      [
+       -71.4016,
+       -25.1196
+      ],
+      [
+       -71.27,
+       -24.8259
+      ],
+      [
+       -71.1391,
+       -24.5321
+      ],
+      [
+       -71.0088,
+       -24.2382
+      ],
+      [
+       -70.8791,
+       -23.9441
+      ],
+      [
+       -70.75,
+       -23.65
+      ],
+      [
+       -70.7096,
+       -23.32
+      ],
+      [
+       -70.6694,
+       -22.99
+      ],
+      [
+       -70.6294,
+       -22.66
+      ],
+      [
+       -70.5896,
+       -22.33
+      ],
+      [
+       -70.55,
+       -22.0
+      ],
+      [
+       -70.5247,
+       -21.7
+      ],
+      [
+       -70.4996,
+       -21.4
+      ],
+      [
+       -70.4745,
+       -21.1
+      ],
+      [
+       -70.4496,
+       -20.8
+      ],
+      [
+       -70.4248,
+       -20.5
+      ],
+      [
+       -70.4,
+       -20.2
+      ]
+     ]
+    },
+    "iquique": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "angamos",
+   "title": "The Huáscar is caught",
+   "time": "July–October 1879",
+   "narrative": "On 23 July the steamship Rímac was captured with the cavalry regiment she carried, the Chilean army's largest loss yet; the naval chief Williams resigned on 17 August and Commodore Riveros took over with a plan to run the Huáscar down. In August the Peruvian Unión raided Punta Arenas and failed to take a British ship carrying arms for Chile. On 8 October, in the Battle of Angamos off Punta Angamos, about 80 kilometres north of Antofagasta, the Chileans captured the Huáscar after hours of fighting. Peru was left with a land war; Chile could now carry troops freely.",
+   "positions": {
+    "huascar": {
+     "at": [
+      -70.62,
+      -23.0
+     ],
+     "state": "captured",
+     "by": "chile"
+    },
+    "chile-fleet": {
+     "at": [
+      -70.65,
+      -22.9
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "huascar",
+     "type": "sail",
+     "path": [
+      [
+       -70.25,
+       -20.15
+      ],
+      [
+       -70.55,
+       -21.5
+      ],
+      [
+       -70.62,
+       -23.0
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "chile-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -70.156,
+       -20.202
+      ],
+      [
+       -70.5,
+       -21.5
+      ],
+      [
+       -70.65,
+       -22.9
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1879,
+    "month": 7,
+    "end": {
+     "year": 1879,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -71.0,
+     -22.2
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Chile",
+     "wikidata": "Q298",
+     "role": "occupied, invaded and annexed",
+     "show": true
+    },
+    {
+     "name": "Peru",
+     "wikidata": "Q419",
+     "role": "ally of Bolivia, then main opponent",
+     "show": true
+    },
+    {
+     "name": "Juan Williams Rebolledo",
+     "wikidata": "Q980586",
+     "role": "resigned as navy chief"
+    },
+    {
+     "name": "Galvarino Riveros Cárdenas",
+     "wikidata": "Q5552399",
+     "role": "commodore who replaced him"
+    }
+   ],
+   "features": {
+    "angamos": {
+     "active": true,
+     "state": "contested"
+    },
+    "iquique": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "pisagua",
+   "title": "Landing at Pisagua",
+   "time": "2 November 1879",
+   "narrative": "On 2 November nine steam transports escorted by half the Chilean fleet carried 9,500 men and over 850 animals to Pisagua, some 500 kilometres north of Antofagasta. After neutralising the coastal batteries, the Chileans landed and attacked the beach defences. The allies planned a pincer, with Daza marching from Arica and Buendia from Iquique, but at Camarones Daza gave up his part and turned back to Arica. The Chileans marched on Iquique and beat the allied troops at San Francisco and Dolores on 19 November, and Iquique was taken without resistance.",
+   "positions": {
+    "chile-fleet": {
+     "at": [
+      -70.46,
+      -19.6
+     ]
+    },
+    "chile-army": {
+     "at": [
+      -70.213,
+      -19.597
+     ]
+    },
+    "bolivia-army": {
+     "at": [
+      -70.17,
+      -19.19
+     ]
+    },
+    "huascar": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "chile-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -70.65,
+       -22.9
+      ],
+      [
+       -70.5,
+       -20.4
+      ],
+      [
+       -70.46,
+       -19.6
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "chile-army",
+     "type": "landing",
+     "path": [
+      [
+       -68.927,
+       -22.462
+      ],
+      [
+       -69.7,
+       -23.0
+      ],
+      [
+       -70.398,
+       -23.646
+      ],
+      [
+       -70.75,
+       -23.65
+      ],
+      [
+       -70.6,
+       -22.9
+      ],
+      [
+       -70.5,
+       -21.5
+      ],
+      [
+       -70.5,
+       -20.4
+      ],
+      [
+       -70.213,
+       -19.597
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "bolivia-army",
+     "type": "march",
+     "path": [
+      [
+       -70.321,
+       -18.478
+      ],
+      [
+       -70.17,
+       -19.19
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1879,
+    "month": 11,
+    "end": {
+     "year": 1879,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -70.5,
+     -20.0
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Chile",
+     "wikidata": "Q298",
+     "role": "occupied, invaded and annexed",
+     "show": true
+    },
+    {
+     "name": "Peru",
+     "wikidata": "Q419",
+     "role": "ally of Bolivia, then main opponent",
+     "show": true
+    },
+    {
+     "name": "Bolivia",
+     "wikidata": "Q750",
+     "role": "lost its coast",
+     "show": true
+    },
+    {
+     "name": "Hilarión Daza",
+     "wikidata": "Q492024",
+     "role": "turned back at Camarones"
+    }
+   ],
+   "features": {
+    "route-sea": {
+     "line": [
+      [
+       -71.62,
+       -33.046
+      ],
+      [
+       -71.6864,
+       -32.7077
+      ],
+      [
+       -71.7522,
+       -32.3693
+      ],
+      [
+       -71.8176,
+       -32.031
+      ],
+      [
+       -71.8825,
+       -31.6925
+      ],
+      [
+       -71.9469,
+       -31.3541
+      ],
+      [
+       -72.0108,
+       -31.0156
+      ],
+      [
+       -72.0743,
+       -30.6771
+      ],
+      [
+       -72.1374,
+       -30.3386
+      ],
+      [
+       -72.2,
+       -30.0
+      ],
+      [
+       -72.1655,
+       -29.6667
+      ],
+      [
+       -72.1312,
+       -29.3334
+      ],
+      [
+       -72.0972,
+       -29.0001
+      ],
+      [
+       -72.0633,
+       -28.6668
+      ],
+      [
+       -72.0297,
+       -28.3335
+      ],
+      [
+       -71.9963,
+       -28.0001
+      ],
+      [
+       -71.9631,
+       -27.6668
+      ],
+      [
+       -71.9301,
+       -27.3335
+      ],
+      [
+       -71.8973,
+       -27.0001
+      ],
+      [
+       -71.8647,
+       -26.6667
+      ],
+      [
+       -71.8322,
+       -26.3334
+      ],
+      [
+       -71.8,
+       -26.0
+      ],
+      [
+       -71.6665,
+       -25.7067
+      ],
+      [
+       -71.5337,
+       -25.4132
+      ],
+      [
+       -71.4016,
+       -25.1196
+      ],
+      [
+       -71.27,
+       -24.8259
+      ],
+      [
+       -71.1391,
+       -24.5321
+      ],
+      [
+       -71.0088,
+       -24.2382
+      ],
+      [
+       -70.8791,
+       -23.9441
+      ],
+      [
+       -70.75,
+       -23.65
+      ],
+      [
+       -70.7096,
+       -23.32
+      ],
+      [
+       -70.6694,
+       -22.99
+      ],
+      [
+       -70.6294,
+       -22.66
+      ],
+      [
+       -70.5896,
+       -22.33
+      ],
+      [
+       -70.55,
+       -22.0
+      ],
+      [
+       -70.5247,
+       -21.7
+      ],
+      [
+       -70.4996,
+       -21.4
+      ],
+      [
+       -70.4745,
+       -21.1
+      ],
+      [
+       -70.4496,
+       -20.8
+      ],
+      [
+       -70.4248,
+       -20.5
+      ],
+      [
+       -70.4,
+       -20.2
+      ],
+      [
+       -70.425,
+       -19.9
+      ],
+      [
+       -70.45,
+       -19.6
+      ]
+     ]
+    },
+    "pisagua": {
+     "active": true,
+     "state": "captured",
+     "by": "chile"
+    },
+    "iquique": {
+     "state": "captured",
+     "by": "chile"
+    }
+   }
+  },
+  {
+   "id": "tarapaca",
+   "title": "Tarapacá lost",
+   "time": "November–December 1879",
+   "narrative": "The Chileans sent a detachment with cavalry and artillery at the Peruvian troops who had gathered at Tarapacá, and on 27 November the Peruvians won the battle. They could not hold the province, however, cut off from supply in Peru and Bolivia, and retreated north across harsh desert to Arica, losing many men on the way. Bruce Farcau writes that Tarapacá, with 200,000 people and nearly all of Peru's export earnings, was lost.",
+   "positions": {
+    "peru-army": {
+     "at": [
+      -70.321,
+      -18.478
+     ]
+    },
+    "bolivia-army": {
+     "at": [
+      -70.321,
+      -18.478
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "peru-army",
+     "type": "march",
+     "path": [
+      [
+       -70.152,
+       -20.214
+      ],
+      [
+       -69.9,
+       -20.1
+      ],
+      [
+       -69.511,
+       -19.924
+      ],
+      [
+       -69.6,
+       -19.4
+      ],
+      [
+       -69.9,
+       -18.9
+      ],
+      [
+       -70.321,
+       -18.478
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "bolivia-army",
+     "type": "march",
+     "path": [
+      [
+       -70.17,
+       -19.19
+      ],
+      [
+       -70.321,
+       -18.478
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1879,
+    "month": 11,
+    "end": {
+     "year": 1879,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -70.0,
+     -19.6
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Chile",
+     "wikidata": "Q298",
+     "role": "occupied, invaded and annexed",
+     "show": true
+    },
+    {
+     "name": "Peru",
+     "wikidata": "Q419",
+     "role": "ally of Bolivia, then main opponent",
+     "show": true
+    },
+    {
+     "name": "Treaty of Ancón",
+     "wikidata": "Q1475005",
+     "role": "would formalise the cession"
+    }
+   ],
+   "features": {
+    "tarapaca": {
+     "active": true,
+     "state": "contested"
+    },
+    "tarapaca-region": {
+     "active": true,
+     "state": "captured",
+     "by": "chile",
+     "area": [
+      [
+       -69.4192,
+       -20.1021
+      ],
+      [
+       -70.1389,
+       -20.4115
+      ],
+      [
+       -70.256,
+       -20.3861
+      ],
+      [
+       -70.3544,
+       -20.2696
+      ],
+      [
+       -70.4221,
+       -19.6152
+      ],
+      [
+       -70.3945,
+       -19.4976
+      ],
+      [
+       -70.2998,
+       -19.4169
+      ],
+      [
+       -69.5984,
+       -19.1147
+      ],
+      [
+       -69.4353,
+       -19.11
+      ],
+      [
+       -69.3652,
+       -19.1524
+      ],
+      [
+       -69.3056,
+       -19.255
+      ],
+      [
+       -69.315,
+       -19.9961
+      ]
+     ]
+    },
+    "route-land": {
+     "line": [
+      [
+       -70.398,
+       -23.646
+      ],
+      [
+       -70.1646,
+       -23.431
+      ],
+      [
+       -69.9319,
+       -23.2157
+      ],
+      [
+       -69.7,
+       -23.0
+      ],
+      [
+       -69.4417,
+       -22.8211
+      ],
+      [
+       -69.184,
+       -22.6417
+      ],
+      [
+       -68.927,
+       -22.462
+      ],
+      [
+       -69.0695,
+       -22.1547
+      ],
+      [
+       -69.2113,
+       -21.8472
+      ],
+      [
+       -69.3525,
+       -21.5396
+      ],
+      [
+       -69.4932,
+       -21.2319
+      ],
+      [
+       -69.6332,
+       -20.9241
+      ],
+      [
+       -69.7727,
+       -20.6162
+      ],
+      [
+       -69.9116,
+       -20.3081
+      ],
+      [
+       -70.05,
+       -20.0
+      ],
+      [
+       -69.7804,
+       -19.9622
+      ],
+      [
+       -69.511,
+       -19.924
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "tacna",
+   "title": "Ilo, Tacna and Arica",
+   "time": "February–June 1880",
+   "narrative": "On 24 February about 11,000 men in 19 ships sailed from Pisagua and landed unopposed near Ilo over the next days. On 22 March 3,642 Chileans beat 1,300 Peruvians at Los Ángeles, cutting the direct supply line from Lima to Arica and Tacna. Then, after crossing 40 miles of desert, a Chilean army of 14,147 destroyed the allied force of 5,150 Bolivians and 8,500 Peruvians at Tacna on 26 May. On 7 June, after the Battle of Arica, the last Peruvian stronghold in the Tacna Department fell, and Bolivia effectively left the war.",
+   "positions": {
+    "chile-fleet": {
+     "at": [
+      -71.6,
+      -17.75
+     ]
+    },
+    "chile-army": {
+     "at": [
+      -70.294,
+      -18.0
+     ]
+    },
+    "peru-army": {
+     "at": [
+      -70.251,
+      -18.014
+     ],
+     "state": "destroyed"
+    },
+    "bolivia-army": {
+     "at": [
+      -70.175346,
+      -17.978027
+     ],
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "chile-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -70.46,
+       -19.6
+      ],
+      [
+       -70.8,
+       -18.4
+      ],
+      [
+       -71.6,
+       -17.75
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "chile-army",
+     "type": "landing",
+     "path": [
+      [
+       -70.213,
+       -19.597
+      ],
+      [
+       -70.8,
+       -18.4
+      ],
+      [
+       -71.345,
+       -17.646
+      ],
+      [
+       -70.9,
+       -17.62
+      ],
+      [
+       -70.294,
+       -18.0
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "peru-army",
+     "type": "march",
+     "path": [
+      [
+       -70.321,
+       -18.478
+      ],
+      [
+       -70.251,
+       -18.014
+      ]
+     ]
+    },
+    {
+     "unit": "bolivia-army",
+     "type": "march",
+     "path": [
+      [
+       -70.321,
+       -18.478
+      ],
+      [
+       -70.175346,
+       -17.978027
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1880,
+    "month": 2,
+    "end": {
+     "year": 1880,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -70.8,
+     -17.9
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Chile",
+     "wikidata": "Q298",
+     "role": "occupied, invaded and annexed",
+     "show": true
+    },
+    {
+     "name": "Peru",
+     "wikidata": "Q419",
+     "role": "ally of Bolivia, then main opponent",
+     "show": true
+    },
+    {
+     "name": "Bolivia",
+     "wikidata": "Q750",
+     "role": "lost its coast",
+     "show": true
+    },
+    {
+     "name": "Battle of Tacna",
+     "wikidata": "Q18014904",
+     "role": "26 May 1880"
+    },
+    {
+     "name": "Lizardo Montero Flores",
+     "wikidata": "Q886487",
+     "role": "Peruvian commander who did not contest the Ilo landing"
+    }
+   ],
+   "features": {
+    "route-sea": {
+     "line": [
+      [
+       -71.62,
+       -33.046
+      ],
+      [
+       -71.6864,
+       -32.7077
+      ],
+      [
+       -71.7522,
+       -32.3693
+      ],
+      [
+       -71.8176,
+       -32.031
+      ],
+      [
+       -71.8825,
+       -31.6925
+      ],
+      [
+       -71.9469,
+       -31.3541
+      ],
+      [
+       -72.0108,
+       -31.0156
+      ],
+      [
+       -72.0743,
+       -30.6771
+      ],
+      [
+       -72.1374,
+       -30.3386
+      ],
+      [
+       -72.2,
+       -30.0
+      ],
+      [
+       -72.1655,
+       -29.6667
+      ],
+      [
+       -72.1312,
+       -29.3334
+      ],
+      [
+       -72.0972,
+       -29.0001
+      ],
+      [
+       -72.0633,
+       -28.6668
+      ],
+      [
+       -72.0297,
+       -28.3335
+      ],
+      [
+       -71.9963,
+       -28.0001
+      ],
+      [
+       -71.9631,
+       -27.6668
+      ],
+      [
+       -71.9301,
+       -27.3335
+      ],
+      [
+       -71.8973,
+       -27.0001
+      ],
+      [
+       -71.8647,
+       -26.6667
+      ],
+      [
+       -71.8322,
+       -26.3334
+      ],
+      [
+       -71.8,
+       -26.0
+      ],
+      [
+       -71.6665,
+       -25.7067
+      ],
+      [
+       -71.5337,
+       -25.4132
+      ],
+      [
+       -71.4016,
+       -25.1196
+      ],
+      [
+       -71.27,
+       -24.8259
+      ],
+      [
+       -71.1391,
+       -24.5321
+      ],
+      [
+       -71.0088,
+       -24.2382
+      ],
+      [
+       -70.8791,
+       -23.9441
+      ],
+      [
+       -70.75,
+       -23.65
+      ],
+      [
+       -70.7096,
+       -23.32
+      ],
+      [
+       -70.6694,
+       -22.99
+      ],
+      [
+       -70.6294,
+       -22.66
+      ],
+      [
+       -70.5896,
+       -22.33
+      ],
+      [
+       -70.55,
+       -22.0
+      ],
+      [
+       -70.5247,
+       -21.7
+      ],
+      [
+       -70.4996,
+       -21.4
+      ],
+      [
+       -70.4745,
+       -21.1
+      ],
+      [
+       -70.4496,
+       -20.8
+      ],
+      [
+       -70.4248,
+       -20.5
+      ],
+      [
+       -70.4,
+       -20.2
+      ],
+      [
+       -70.425,
+       -19.9
+      ],
+      [
+       -70.45,
+       -19.6
+      ],
+      [
+       -70.538,
+       -19.3001
+      ],
+      [
+       -70.6256,
+       -19.0001
+      ],
+      [
+       -70.713,
+       -18.7001
+      ],
+      [
+       -70.8,
+       -18.4
+      ],
+      [
+       -71.034,
+       -18.1669
+      ],
+      [
+       -71.2673,
+       -17.9336
+      ],
+      [
+       -71.5,
+       -17.7
+      ]
+     ]
+    },
+    "route-land": {
+     "line": [
+      [
+       -70.398,
+       -23.646
+      ],
+      [
+       -70.1646,
+       -23.431
+      ],
+      [
+       -69.9319,
+       -23.2157
+      ],
+      [
+       -69.7,
+       -23.0
+      ],
+      [
+       -69.4417,
+       -22.8211
+      ],
+      [
+       -69.184,
+       -22.6417
+      ],
+      [
+       -68.927,
+       -22.462
+      ],
+      [
+       -69.0695,
+       -22.1547
+      ],
+      [
+       -69.2113,
+       -21.8472
+      ],
+      [
+       -69.3525,
+       -21.5396
+      ],
+      [
+       -69.4932,
+       -21.2319
+      ],
+      [
+       -69.6332,
+       -20.9241
+      ],
+      [
+       -69.7727,
+       -20.6162
+      ],
+      [
+       -69.9116,
+       -20.3081
+      ],
+      [
+       -70.05,
+       -20.0
+      ],
+      [
+       -69.7804,
+       -19.9622
+      ],
+      [
+       -69.511,
+       -19.924
+      ],
+      [
+       -69.6868,
+       -19.6341
+      ],
+      [
+       -69.8619,
+       -19.344
+      ],
+      [
+       -70.0364,
+       -19.0537
+      ],
+      [
+       -70.2103,
+       -18.7633
+      ],
+      [
+       -70.3836,
+       -18.4727
+      ],
+      [
+       -70.5563,
+       -18.1819
+      ],
+      [
+       -70.7284,
+       -17.891
+      ],
+      [
+       -70.9,
+       -17.6
+      ],
+      [
+       -70.5973,
+       -17.8002
+      ],
+      [
+       -70.294,
+       -18.0
+      ]
+     ]
+    },
+    "tacna-battle": {
+     "active": true,
+     "state": "contested"
+    },
+    "arica": {
+     "active": true,
+     "state": "captured",
+     "by": "chile"
+    },
+    "tacna-region": {
+     "active": true,
+     "state": "captured",
+     "by": "chile",
+     "area": [
+      [
+       -70.0622,
+       -18.0041
+      ],
+      [
+       -70.1573,
+       -18.5689
+      ],
+      [
+       -70.2369,
+       -18.6392
+      ],
+      [
+       -70.3442,
+       -18.6565
+      ],
+      [
+       -70.4439,
+       -18.615
+      ],
+      [
+       -71.4939,
+       -17.7566
+      ],
+      [
+       -71.5321,
+       -17.6226
+      ],
+      [
+       -71.4863,
+       -17.5268
+      ],
+      [
+       -71.392,
+       -17.4718
+      ],
+      [
+       -71.2817,
+       -17.4766
+      ],
+      [
+       -70.125,
+       -17.8799
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "lackawanna",
+   "title": "A failed peace conference",
+   "time": "October 1880",
+   "narrative": "On 22 October delegates of Peru, Chile and Bolivia met for five days aboard the USS Lackawanna at Arica, in a meeting arranged by the American ministers to the belligerents. Chile asked for Tarapacá and the Bolivian Atacama, a 20 million gold peso indemnity and more, and meant to keep Moquegua, Tacna and Arica until the terms were met. Peru and Bolivia would discuss peace only after a Chilean withdrawal. Nothing was agreed. Piérola kept up the Peruvian struggle, and the Chilean government, under public pressure to end the war, planned the occupation of Lima.",
+   "positions": {
+    "peru-army": {
+     "state": "hidden"
+    },
+    "bolivia-army": {
+     "state": "hidden"
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -70.434785,
+      -18.45102
+     ],
+     "text": "Lackawanna conference, 22 October",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1880,
+    "month": 10
+   },
+   "camera": {
+    "center": [
+     -70.5,
+     -18.3
+    ],
+    "zoom": 7.2
+   },
+   "entities": [
+    {
+     "name": "Chile",
+     "wikidata": "Q298",
+     "role": "occupied, invaded and annexed",
+     "show": true
+    },
+    {
+     "name": "Peru",
+     "wikidata": "Q419",
+     "role": "ally of Bolivia, then main opponent",
+     "show": true
+    },
+    {
+     "name": "Bolivia",
+     "wikidata": "Q750",
+     "role": "lost its coast",
+     "show": true
+    },
+    {
+     "name": "Nicolás de Piérola",
+     "wikidata": "Q170057",
+     "role": "ruled Peru from Lima"
+    }
+   ],
+   "features": {
+    "arica": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "landings",
+   "title": "Landings south of Lima",
+   "time": "November–December 1880",
+   "narrative": "With the army enlarged by 20,000 men to 41,000, Chile landed in stages for lack of ships. On 19 November 8,800 men and twenty cannons reached Pisco, about 320 kilometres south of Lima; a vanguard landed at Paracas, ten miles to the south, and took the port, and the rest of the troops landed on 20 November. On 15 December 14,000 men left Arica for the north. Baquedano, the Chilean commander, decided that Lynch's brigade would march from Pisco to Chilca and the other forces would re-embark at Pisco for Chilca; on 22 December the Chilean troops came ashore at Curayaco, slightly north of Chilca; the artillery was later landed at Lurín, on the southern outskirts of Lima. Baquedano had his frontal attack adopted over War Minister Vergara's flanking plan.",
+   "positions": {
+    "chile-fleet": {
+     "at": [
+      -77.35,
+      -12.35
+     ]
+    },
+    "chile-army": {
+     "at": [
+      -76.79,
+      -12.46
+     ]
+    },
+    "peru-army": {
+     "at": [
+      -77.0375,
+      -12.06
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "chile-fleet",
+     "type": "sail",
+     "path": [
+      [
+       -71.6,
+       -17.75
+      ],
+      [
+       -71.5,
+       -17.7
+      ],
+      [
+       -73.0,
+       -17.6
+      ],
+      [
+       -74.5,
+       -16.7
+      ],
+      [
+       -76.0,
+       -15.4
+      ],
+      [
+       -76.9,
+       -14.2
+      ],
+      [
+       -76.7,
+       -13.65
+      ],
+      [
+       -76.7,
+       -13.65
+      ],
+      [
+       -77.3,
+       -12.6
+      ],
+      [
+       -77.35,
+       -12.35
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "chile-army",
+     "type": "landing",
+     "path": [
+      [
+       -70.294,
+       -18.0
+      ],
+      [
+       -70.321,
+       -18.478
+      ],
+      [
+       -70.6,
+       -18.4
+      ],
+      [
+       -71.5,
+       -17.7
+      ],
+      [
+       -73.0,
+       -17.6
+      ],
+      [
+       -74.5,
+       -16.7
+      ],
+      [
+       -76.0,
+       -15.4
+      ],
+      [
+       -76.9,
+       -14.2
+      ],
+      [
+       -76.7,
+       -13.65
+      ],
+      [
+       -77.0,
+       -12.7
+      ],
+      [
+       -76.79,
+       -12.46
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1880,
+    "month": 11,
+    "end": {
+     "year": 1880,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -75.5,
+     -14.6
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Chile",
+     "wikidata": "Q298",
+     "role": "occupied, invaded and annexed",
+     "show": true
+    },
+    {
+     "name": "Peru",
+     "wikidata": "Q419",
+     "role": "ally of Bolivia, then main opponent",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-sea": {
+     "line": [
+      [
+       -71.62,
+       -33.046
+      ],
+      [
+       -71.6864,
+       -32.7077
+      ],
+      [
+       -71.7522,
+       -32.3693
+      ],
+      [
+       -71.8176,
+       -32.031
+      ],
+      [
+       -71.8825,
+       -31.6925
+      ],
+      [
+       -71.9469,
+       -31.3541
+      ],
+      [
+       -72.0108,
+       -31.0156
+      ],
+      [
+       -72.0743,
+       -30.6771
+      ],
+      [
+       -72.1374,
+       -30.3386
+      ],
+      [
+       -72.2,
+       -30.0
+      ],
+      [
+       -72.1655,
+       -29.6667
+      ],
+      [
+       -72.1312,
+       -29.3334
+      ],
+      [
+       -72.0972,
+       -29.0001
+      ],
+      [
+       -72.0633,
+       -28.6668
+      ],
+      [
+       -72.0297,
+       -28.3335
+      ],
+      [
+       -71.9963,
+       -28.0001
+      ],
+      [
+       -71.9631,
+       -27.6668
+      ],
+      [
+       -71.9301,
+       -27.3335
+      ],
+      [
+       -71.8973,
+       -27.0001
+      ],
+      [
+       -71.8647,
+       -26.6667
+      ],
+      [
+       -71.8322,
+       -26.3334
+      ],
+      [
+       -71.8,
+       -26.0
+      ],
+      [
+       -71.6665,
+       -25.7067
+      ],
+      [
+       -71.5337,
+       -25.4132
+      ],
+      [
+       -71.4016,
+       -25.1196
+      ],
+      [
+       -71.27,
+       -24.8259
+      ],
+      [
+       -71.1391,
+       -24.5321
+      ],
+      [
+       -71.0088,
+       -24.2382
+      ],
+      [
+       -70.8791,
+       -23.9441
+      ],
+      [
+       -70.75,
+       -23.65
+      ],
+      [
+       -70.7096,
+       -23.32
+      ],
+      [
+       -70.6694,
+       -22.99
+      ],
+      [
+       -70.6294,
+       -22.66
+      ],
+      [
+       -70.5896,
+       -22.33
+      ],
+      [
+       -70.55,
+       -22.0
+      ],
+      [
+       -70.5247,
+       -21.7
+      ],
+      [
+       -70.4996,
+       -21.4
+      ],
+      [
+       -70.4745,
+       -21.1
+      ],
+      [
+       -70.4496,
+       -20.8
+      ],
+      [
+       -70.4248,
+       -20.5
+      ],
+      [
+       -70.4,
+       -20.2
+      ],
+      [
+       -70.425,
+       -19.9
+      ],
+      [
+       -70.45,
+       -19.6
+      ],
+      [
+       -70.538,
+       -19.3001
+      ],
+      [
+       -70.6256,
+       -19.0001
+      ],
+      [
+       -70.713,
+       -18.7001
+      ],
+      [
+       -70.8,
+       -18.4
+      ],
+      [
+       -71.034,
+       -18.1669
+      ],
+      [
+       -71.2673,
+       -17.9336
+      ],
+      [
+       -71.5,
+       -17.7
+      ],
+      [
+       -71.8752,
+       -17.6761
+      ],
+      [
+       -72.2502,
+       -17.6514
+      ],
+      [
+       -72.6252,
+       -17.6261
+      ],
+      [
+       -73.0,
+       -17.6
+      ],
+      [
+       -73.3012,
+       -17.4209
+      ],
+      [
+       -73.6017,
+       -17.2413
+      ],
+      [
+       -73.9017,
+       -17.0613
+      ],
+      [
+       -74.2012,
+       -16.8809
+      ],
+      [
+       -74.5,
+       -16.7
+      ],
+      [
+       -74.7514,
+       -16.4841
+      ],
+      [
+       -75.0022,
+       -16.2678
+      ],
+      [
+       -75.2524,
+       -16.0513
+      ],
+      [
+       -75.5022,
+       -15.8345
+      ],
+      [
+       -75.7513,
+       -15.6174
+      ],
+      [
+       -76.0,
+       -15.4
+      ],
+      [
+       -76.1808,
+       -15.1603
+      ],
+      [
+       -76.3612,
+       -14.9204
+      ],
+      [
+       -76.5412,
+       -14.6804
+      ],
+      [
+       -76.7208,
+       -14.4403
+      ],
+      [
+       -76.9,
+       -14.2
+      ],
+      [
+       -76.7999,
+       -13.925
+      ],
+      [
+       -76.7,
+       -13.65
+      ],
+      [
+       -76.8505,
+       -13.3876
+      ],
+      [
+       -77.0006,
+       -13.1252
+      ],
+      [
+       -77.1505,
+       -12.8626
+      ],
+      [
+       -77.3,
+       -12.6
+      ],
+      [
+       -77.35,
+       -12.4
+      ],
+      [
+       -77.4,
+       -12.2
+      ]
+     ]
+    },
+    "pisco": {
+     "active": true,
+     "state": "captured",
+     "by": "chile"
+    },
+    "lima-region": {
+     "active": true,
+     "state": "captured",
+     "by": "chile",
+     "area": [
+      [
+       -76.2031,
+       -13.8449
+      ],
+      [
+       -76.2803,
+       -13.8221
+      ],
+      [
+       -76.3314,
+       -13.7615
+      ],
+      [
+       -76.3419,
+       -13.7098
+      ],
+      [
+       -76.3183,
+       -13.6349
+      ],
+      [
+       -75.9098,
+       -13.2381
+      ],
+      [
+       -75.8328,
+       -13.2154
+      ],
+      [
+       -75.7557,
+       -13.2381
+      ],
+      [
+       -75.7175,
+       -13.2753
+      ],
+      [
+       -75.6941,
+       -13.3502
+      ],
+      [
+       -75.6939,
+       -13.71
+      ],
+      [
+       -75.7172,
+       -13.7849
+      ],
+      [
+       -75.8055,
+       -13.8423
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "lima",
+   "title": "Chorrillos and Miraflores; Lima falls",
+   "time": "January 1881",
+   "narrative": "Piérola had expected a landing north of Lima and drew two lines of defence, one from Chorrillos along the hills to Monterrico Chico, about 15 kilometres long, the second a line of redoubts at Miraflores; the Army of Lima numbered perhaps 25,000 to 32,000. Three Chilean divisions opened the assault at 5 a.m. on 13 January and had taken Morro Solar and Chorrillos by 2 p.m. On 15 January the second line was broken at Miraflores. Gonzalo Bulnes put the numbers engaged at 45,000 at Chorrillos and 25,000 at Miraflores. Two days later Chilean troops occupied Lima.",
+   "positions": {
+    "chile-army": {
+     "at": [
+      -77.03,
+      -12.12
+     ]
+    },
+    "peru-army": {
+     "at": [
+      -77.03,
+      -12.12
+     ],
+     "state": "routed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "chile-army",
+     "type": "attack",
+     "path": [
+      [
+       -76.79,
+       -12.46
+      ],
+      [
+       -76.88,
+       -12.27
+      ],
+      [
+       -76.95,
+       -12.22
+      ],
+      [
+       -77.021,
+       -12.171
+      ],
+      [
+       -77.03,
+       -12.12
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1881,
+    "month": 1,
+    "end": {
+     "year": 1881,
+     "month": 1
+    }
+   },
+   "camera": {
+    "center": [
+     -77.0,
+     -12.15
+    ],
+    "zoom": 9.5
+   },
+   "entities": [
+    {
+     "name": "Chile",
+     "wikidata": "Q298",
+     "role": "occupied, invaded and annexed",
+     "show": true
+    },
+    {
+     "name": "Peru",
+     "wikidata": "Q419",
+     "role": "ally of Bolivia, then main opponent",
+     "show": true
+    },
+    {
+     "name": "Battle of Miraflores",
+     "wikidata": "Q2889343",
+     "role": "15 January 1881"
+    },
+    {
+     "name": "Lima",
+     "wikidata": "Q2868",
+     "role": "occupied capital"
+    }
+   ],
+   "features": {
+    "lima": {
+     "active": true,
+     "state": "captured",
+     "by": "chile"
+    },
+    "chorrillos": {
+     "active": true,
+     "state": "captured",
+     "by": "chile"
+    }
+   }
+  },
+  {
+   "id": "sierra",
+   "title": "The war in the sierra",
+   "time": "1881–1883",
+   "narrative": "Piérola fled to the Andes and Peru did not make peace. Chilean commanders, Baquedano, Lagos and then Lynch, sat in Lima while Andrés Cáceres organised a guerrilla resistance, the Breña campaign. A first Chilean expedition of 700 men under Letelier, from February 1881, achieved little. A 5,000-man offensive that Lynch sent into the Mantaro Valley in January 1882 fought the Battle of La Concepción on 9 July, and the Chileans had to pull back with a loss of 534 soldiers: 154 in combat, 277 to disease and 103 deserters. On 6 April 1883 Lynch began a fresh offensive; the Chilean troops pursued Cáceres north-west and on 10 July won the Battle of Huamachuco, the final Peruvian defeat. Miguel Iglesias had meanwhile called for peace in the Grito de Montán.",
+   "positions": {
+    "chile-army": {
+     "at": [
+      -75.319,
+      -11.91
+     ]
+    },
+    "peru-army": {
+     "at": [
+      -78.049,
+      -7.815
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "chile-army",
+     "type": "march",
+     "path": [
+      [
+       -77.03,
+       -12.12
+      ],
+      [
+       -76.4,
+       -11.8
+      ],
+      [
+       -75.319,
+       -11.91
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "peru-army",
+     "type": "retreat",
+     "path": [
+      [
+       -77.0375,
+       -12.06
+      ],
+      [
+       -76.3,
+       -11.0
+      ],
+      [
+       -76.9,
+       -9.9
+      ],
+      [
+       -78.049,
+       -7.815
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1881,
+    "month": 2,
+    "end": {
+     "year": 1883,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -76.3,
+     -10.8
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Chile",
+     "wikidata": "Q298",
+     "role": "occupied, invaded and annexed",
+     "show": true
+    },
+    {
+     "name": "Peru",
+     "wikidata": "Q419",
+     "role": "ally of Bolivia, then main opponent",
+     "show": true
+    },
+    {
+     "name": "Andrés Avelino Cáceres",
+     "wikidata": "Q334715",
+     "role": "leader of the Sierra resistance"
+    },
+    {
+     "name": "Miguel Iglesias",
+     "wikidata": "Q645188",
+     "role": "proposed peace"
+    },
+    {
+     "name": "Francisco García Calderón",
+     "wikidata": "Q2361219",
+     "role": "provisional president, arrested by Chile"
+    }
+   ],
+   "features": {
+    "route-land": {
+     "line": [
+      [
+       -70.398,
+       -23.646
+      ],
+      [
+       -70.1646,
+       -23.431
+      ],
+      [
+       -69.9319,
+       -23.2157
+      ],
+      [
+       -69.7,
+       -23.0
+      ],
+      [
+       -69.4417,
+       -22.8211
+      ],
+      [
+       -69.184,
+       -22.6417
+      ],
+      [
+       -68.927,
+       -22.462
+      ],
+      [
+       -69.0695,
+       -22.1547
+      ],
+      [
+       -69.2113,
+       -21.8472
+      ],
+      [
+       -69.3525,
+       -21.5396
+      ],
+      [
+       -69.4932,
+       -21.2319
+      ],
+      [
+       -69.6332,
+       -20.9241
+      ],
+      [
+       -69.7727,
+       -20.6162
+      ],
+      [
+       -69.9116,
+       -20.3081
+      ],
+      [
+       -70.05,
+       -20.0
+      ],
+      [
+       -69.7804,
+       -19.9622
+      ],
+      [
+       -69.511,
+       -19.924
+      ],
+      [
+       -69.6868,
+       -19.6341
+      ],
+      [
+       -69.8619,
+       -19.344
+      ],
+      [
+       -70.0364,
+       -19.0537
+      ],
+      [
+       -70.2103,
+       -18.7633
+      ],
+      [
+       -70.3836,
+       -18.4727
+      ],
+      [
+       -70.5563,
+       -18.1819
+      ],
+      [
+       -70.7284,
+       -17.891
+      ],
+      [
+       -70.9,
+       -17.6
+      ],
+      [
+       -70.5973,
+       -17.8002
+      ],
+      [
+       -70.294,
+       -18.0
+      ]
+     ]
+    },
+    "route-sierra": {
+     "active": true,
+     "line": [
+      [
+       -77.0375,
+       -12.06
+      ],
+      [
+       -76.7778,
+       -11.9454
+      ],
+      [
+       -76.5183,
+       -11.8305
+      ],
+      [
+       -76.259,
+       -11.7154
+      ],
+      [
+       -76.0,
+       -11.6
+      ],
+      [
+       -75.7732,
+       -11.7035
+      ],
+      [
+       -75.5462,
+       -11.8068
+      ],
+      [
+       -75.319,
+       -11.91
+      ],
+      [
+       -75.5178,
+       -11.6592
+      ],
+      [
+       -75.7163,
+       -11.4083
+      ],
+      [
+       -75.9144,
+       -11.1572
+      ],
+      [
+       -76.1122,
+       -10.906
+      ],
+      [
+       -76.3096,
+       -10.6547
+      ],
+      [
+       -76.5067,
+       -10.4032
+      ],
+      [
+       -76.7035,
+       -10.1517
+      ],
+      [
+       -76.9,
+       -9.9
+      ],
+      [
+       -77.065,
+       -9.6024
+      ],
+      [
+       -77.2296,
+       -9.3046
+      ],
+      [
+       -77.394,
+       -9.0069
+      ],
+      [
+       -77.5582,
+       -8.709
+      ],
+      [
+       -77.722,
+       -8.4111
+      ],
+      [
+       -77.8856,
+       -8.1131
+      ],
+      [
+       -78.049,
+       -7.815
+      ]
+     ]
+    },
+    "concepcion": {
+     "active": true,
+     "state": "contested"
+    },
+    "huamachuco": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "peace",
+   "title": "Ancón and the truce of Valparaíso",
+   "time": "October 1883–1884",
+   "narrative": "Chile and Iglesias's government signed the Treaty of Ancón on 20 October 1883, by which Peru ceded Tarapacá and Chile was to hold Tacna and Arica for ten years, until a plebiscite; the plebiscite was never held, and the 1929 Treaty of Lima left Arica to Chile and returned Tacna to Peru. At Arequipa, as the Chileans began their assault, Montero's troops mutinied and let them occupy the city on 29 October. In November 1883 a torpedo boat carried by rail to Lake Titicaca helped press Bolivia to agree. On 4 April 1884 Bolivia signed a truce at Valparaíso and accepted the military occupation of its entire coast. The last Chilean troops left Callao on 4 August 1884.",
+   "positions": {
+    "chile-army": {
+     "at": [
+      -77.14,
+      -12.052
+     ]
+    },
+    "peru-army": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "chile-army",
+     "type": "march",
+     "path": [
+      [
+       -75.319,
+       -11.91
+      ],
+      [
+       -76.0,
+       -11.8
+      ],
+      [
+       -77.14,
+       -12.052
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1883,
+    "month": 10,
+    "end": {
+     "year": 1884,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -74.0,
+     -14.5
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Chile",
+     "wikidata": "Q298",
+     "role": "occupied, invaded and annexed",
+     "show": true
+    },
+    {
+     "name": "Peru",
+     "wikidata": "Q419",
+     "role": "ally of Bolivia, then main opponent",
+     "show": true
+    },
+    {
+     "name": "Bolivia",
+     "wikidata": "Q750",
+     "role": "lost its coast",
+     "show": true
+    },
+    {
+     "name": "Treaty of Ancón",
+     "wikidata": "Q1475005",
+     "role": "signed 20 October 1883"
+    },
+    {
+     "name": "Lizardo Montero Flores",
+     "wikidata": "Q886487",
+     "role": "resisted at Arequipa"
+    },
+    {
+     "name": "Treaty of Valparaiso",
+     "wikidata": "Q7837275",
+     "role": "Bolivia–Chile truce, 4 April 1884"
+    }
+   ],
+   "features": {
+    "ancon": {
+     "active": true
+    },
+    "arequipa": {
+     "active": true,
+     "state": "captured",
+     "by": "chile"
+    }
+   }
+  }
+ ]
+}

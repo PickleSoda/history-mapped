@@ -1,0 +1,2235 @@
+{
+ "schema": 3,
+ "slug": "greek-war-of-independence",
+ "kind": "war",
+ "entity": {
+  "name": "Greek War of Independence",
+  "wikidata": "Q182062"
+ },
+ "title": "Greek War of Independence, 1821–1829",
+ "date_label": "1821–1829",
+ "year": 1821,
+ "period": {
+  "start": {
+   "year": 1821,
+   "month": 2
+  },
+  "end": {
+   "year": 1829,
+   "month": 9
+  }
+ },
+ "camera": {
+  "center": [
+   24.5,
+   38.5
+  ],
+  "zoom": 4.9
+ },
+ "intro": "The Greek War of Independence, or Greek Revolution, was fought by Greek revolutionaries against the\n            Ottoman Empire from 1821 to 1829. It was planned by the secret Filiki Eteria for 25 March 1821, but the\n            plot was discovered, and the first revolt began in the Danubian Principalities on 21 February. The\n            revolution then took root in the Peloponnese and Central Greece, and was fought at sea around the\n            islands. Ottoman Egypt, which had sent a fleet to Crete in 1822, landed Ibrahim Pasha's army in the\n            Peloponnese in 1825, and in 1826 and 1827 Britain, France and Russia moved from hostility to mediation\n            and finally to armed intervention at Navarino.\n            The war led to the formation of modern Greece.",
+ "outcome": "Greek victory: after Navarino, the French corps in the Morea and the protocols of 1829–32, Greece became an independent state.",
+ "uncertainty": "All moves, the Prut crossing, the Peta and Dervenakia points and the shaded areas are reconstructed. Civilian dead are put at 230,000–600,000 Greeks and 15,000–25,000 Muslims (25,000 in another estimate). The Ottoman fleet reached Chios on 22 March or 11 April 1822, and other estimates of the dead there ran upward of 50,000, with as many enslaved; another puts up to 100,000 killed or enslaved. At Missolonghi, one account has 3,000 men break out with 6,000 non-combatants following, Ibrahim deploy his whole army, 1,800 get through and 3,000–4,000 women and children enslaved; another has 7,000 of 9,000 inhabitants try to escape, Ibrahim do little to block them and 1,000 reach safety. Navarino's Egyptian-Turkish losses are given as 14 of 89 ships returning and over 8,000 dead, or as 55 ships lost, 4,000 killed or wounded and 4,000 captured. At Navarino, one account has an Egyptian ship fire a cannon shot at the Sirène, which returned fire; the Allied one has the Sirène open musket fire in support, then an Ottoman corvette attack her with its guns. Russia declared war on the Ottomans in April 1828 in one account, the Ottomans on Russia in another. The French corps landed at Petalidi on 30 August 1828, or in Navarino Bay; the Peloponnese was cleared of all hostile troops by 30 October, or of its last Ottoman garrisons by the end of 1828. Scholars dispute whether Greek massacres, as at Tripolitsa, answered earlier events or were separate atrocities from the revolt's start.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Greek forces and areas",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Ottoman and Egyptian forces",
+   "style": "fill"
+  },
+  {
+   "swatch": "#15803d",
+   "label": "Allied powers",
+   "style": "fill"
+  },
+  {
+   "swatch": "#475569",
+   "label": "Routes (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Greek War of Independence — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Greek_War_of_Independence",
+   "kind": "web"
+  },
+  {
+   "title": "Third siege of Missolonghi — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Third_siege_of_Missolonghi",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Navarino — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Navarino",
+   "kind": "web"
+  },
+  {
+   "title": "Chios massacre — Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Chios_massacre",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "greek",
+   "name": "Greek revolutionaries",
+   "color": "#1d4ed8"
+  },
+  {
+   "id": "ottoman",
+   "name": "Ottoman Empire and Egypt",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Ottoman Empire",
+    "wikidata": "Q12560"
+   }
+  },
+  {
+   "id": "allies",
+   "name": "Britain, France and Russia",
+   "color": "#15803d"
+  }
+ ],
+ "units": [
+  {
+   "id": "ypsilantis",
+   "side": "greek",
+   "kind": "army",
+   "label": "Ypsilantis's force"
+  },
+  {
+   "id": "morea-greeks",
+   "side": "greek",
+   "kind": "army",
+   "label": "Peloponnesian forces"
+  },
+  {
+   "id": "greek-fleet",
+   "side": "greek",
+   "kind": "fleet",
+   "label": "Greek fire ships"
+  },
+  {
+   "id": "greek-army",
+   "side": "greek",
+   "kind": "army",
+   "label": "Hellenic Army"
+  },
+  {
+   "id": "vrioni",
+   "side": "ottoman",
+   "kind": "army",
+   "label": "Omer Vrioni's army"
+  },
+  {
+   "id": "dramali",
+   "side": "ottoman",
+   "kind": "army",
+   "label": "Dramali Pasha's army"
+  },
+  {
+   "id": "scutari",
+   "side": "ottoman",
+   "kind": "army",
+   "label": "Northern Albanian forces"
+  },
+  {
+   "id": "reshid",
+   "side": "ottoman",
+   "kind": "army",
+   "label": "Reshid Pasha's army"
+  },
+  {
+   "id": "ottoman-fleet",
+   "side": "ottoman",
+   "kind": "fleet",
+   "label": "Kara Ali's fleet"
+  },
+  {
+   "id": "egypt-fleet",
+   "side": "ottoman",
+   "kind": "fleet",
+   "label": "Egyptian fleet"
+  },
+  {
+   "id": "ibrahim",
+   "side": "ottoman",
+   "kind": "army",
+   "label": "Ibrahim Pasha's army"
+  },
+  {
+   "id": "allied-fleet",
+   "side": "allies",
+   "kind": "fleet",
+   "label": "Allied squadrons"
+  },
+  {
+   "id": "french-corps",
+   "side": "allies",
+   "kind": "army",
+   "label": "French expeditionary corps"
+  }
+ ],
+ "features": [
+  {
+   "id": "route-prut",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Ypsilantis's march, 1821",
+   "line": [
+    [
+     27.78,
+     47.2
+    ],
+    [
+     27.584,
+     47.162
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "greek"
+  },
+  {
+   "id": "route-egypt",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Egyptian fleet's passage, 1824–27",
+   "line": [
+    [
+     29.895,
+     31.199
+    ],
+    [
+     29.1849,
+     31.7804
+    ],
+    [
+     28.4659,
+     32.3578
+    ],
+    [
+     27.7377,
+     32.931
+    ],
+    [
+     27.0,
+     33.5
+    ],
+    [
+     26.0055,
+     33.7414
+    ],
+    [
+     25.0054,
+     33.9748
+    ],
+    [
+     24.0,
+     34.2
+    ],
+    [
+     23.342,
+     34.737
+    ],
+    [
+     22.6754,
+     35.2703
+    ],
+    [
+     22.0,
+     35.8
+    ],
+    [
+     21.8545,
+     36.3116
+    ],
+    [
+     21.707,
+     36.823
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "ottoman"
+  },
+  {
+   "id": "iasi",
+   "kind": "city",
+   "label": "Iași",
+   "at": [
+    27.584,
+    47.162
+   ],
+   "active": false,
+   "entity": {
+    "name": "Iași"
+   }
+  },
+  {
+   "id": "bucharest",
+   "kind": "city",
+   "label": "Bucharest",
+   "at": [
+    26.103,
+    44.436
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bucharest"
+   }
+  },
+  {
+   "id": "areopoli",
+   "kind": "town",
+   "label": "Areopoli",
+   "at": [
+    22.383,
+    36.666
+   ],
+   "active": false,
+   "entity": {
+    "name": "Areopoli"
+   }
+  },
+  {
+   "id": "kalamata",
+   "kind": "town",
+   "label": "Kalamata",
+   "at": [
+    22.111,
+    37.037
+   ],
+   "active": false,
+   "entity": {
+    "name": "Kalamata"
+   }
+  },
+  {
+   "id": "tripolitsa",
+   "kind": "town",
+   "label": "Tripolitsa",
+   "at": [
+    22.372,
+    37.51
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tripolitsa"
+   }
+  },
+  {
+   "id": "nafplion",
+   "kind": "town",
+   "label": "Nafplion",
+   "at": [
+    22.797,
+    37.565
+   ],
+   "active": false,
+   "entity": {
+    "name": "Nafplion"
+   }
+  },
+  {
+   "id": "livadeia",
+   "kind": "town",
+   "label": "Livadeia",
+   "at": [
+    22.879,
+    38.438
+   ],
+   "active": false,
+   "entity": {
+    "name": "Livadeia"
+   }
+  },
+  {
+   "id": "athens",
+   "kind": "city",
+   "label": "Athens",
+   "at": [
+    23.728,
+    37.984
+   ],
+   "active": false,
+   "entity": {
+    "name": "Athens",
+    "wikidata": "Q1524"
+   }
+  },
+  {
+   "id": "chios",
+   "kind": "town",
+   "label": "Chios",
+   "at": [
+    26.133,
+    38.372
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chios"
+   }
+  },
+  {
+   "id": "peta",
+   "kind": "village",
+   "label": "Peta",
+   "at": [
+    21.035,
+    39.167
+   ],
+   "active": false,
+   "conjectural": true,
+   "entity": {
+    "name": "Peta"
+   }
+  },
+  {
+   "id": "dervenakia",
+   "kind": "village",
+   "label": "Dervenakia",
+   "at": [
+    22.721,
+    37.783
+   ],
+   "active": false,
+   "conjectural": true,
+   "entity": {
+    "name": "Dervenakia"
+   }
+  },
+  {
+   "id": "karpenisi",
+   "kind": "town",
+   "label": "Karpenisi",
+   "at": [
+    21.794,
+    38.915
+   ],
+   "active": false,
+   "entity": {
+    "name": "Karpenisi"
+   }
+  },
+  {
+   "id": "alexandria",
+   "kind": "port",
+   "label": "Alexandria",
+   "at": [
+    29.895,
+    31.199
+   ],
+   "active": false,
+   "entity": {
+    "name": "Alexandria"
+   }
+  },
+  {
+   "id": "methoni",
+   "kind": "port",
+   "label": "Methoni",
+   "at": [
+    21.707,
+    36.823
+   ],
+   "active": false,
+   "entity": {
+    "name": "Methoni"
+   }
+  },
+  {
+   "id": "petalidi",
+   "kind": "port",
+   "label": "Petalidi",
+   "at": [
+    21.927,
+    36.959
+   ],
+   "active": false,
+   "entity": {
+    "name": "Petalidi"
+   }
+  },
+  {
+   "id": "poros",
+   "kind": "port",
+   "label": "Poros",
+   "at": [
+    23.475,
+    37.527
+   ],
+   "active": false,
+   "entity": {
+    "name": "Poros"
+   }
+  },
+  {
+   "id": "missolonghi",
+   "kind": "site",
+   "label": "Missolonghi",
+   "at": [
+    21.428,
+    38.368
+   ],
+   "entity": {
+    "name": "Third Siege of Missolonghi",
+    "wikidata": "Q650567"
+   },
+   "active": false
+  },
+  {
+   "id": "navarino",
+   "kind": "site",
+   "label": "Navarino, 1827",
+   "at": [
+    21.688,
+    36.936
+   ],
+   "entity": {
+    "name": "Battle of Navarino",
+    "wikidata": "Q238440"
+   },
+   "active": false
+  },
+  {
+   "id": "morea-held",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Countryside held by the Greeks, end of March 1821",
+   "area": [
+    [
+     22.4909,
+     36.6415
+    ],
+    [
+     22.4561,
+     36.5978
+    ],
+    [
+     22.3972,
+     36.5768
+    ],
+    [
+     22.3335,
+     36.5853
+    ],
+    [
+     22.2863,
+     36.6206
+    ],
+    [
+     22.003,
+     37.0114
+    ],
+    [
+     21.7913,
+     37.5742
+    ],
+    [
+     21.7943,
+     37.6329
+    ],
+    [
+     21.9939,
+     38.0331
+    ],
+    [
+     22.019,
+     38.0634
+    ],
+    [
+     22.0795,
+     38.0885
+    ],
+    [
+     22.1673,
+     38.0726
+    ],
+    [
+     22.7966,
+     37.7073
+    ],
+    [
+     22.8417,
+     37.6462
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "greek"
+  },
+  {
+   "id": "gains-1829",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Land from Livadeia to the Spercheios, given up after Petra",
+   "area": [
+    [
+     23.0053,
+     38.395
+    ],
+    [
+     22.9304,
+     38.3379
+    ],
+    [
+     22.8259,
+     38.3384
+    ],
+    [
+     22.3175,
+     38.6105
+    ],
+    [
+     22.2929,
+     38.6679
+    ],
+    [
+     22.3007,
+     38.708
+    ],
+    [
+     22.4672,
+     38.9165
+    ],
+    [
+     22.5442,
+     38.9378
+    ],
+    [
+     22.5985,
+     38.9311
+    ],
+    [
+     23.0938,
+     38.6812
+    ],
+    [
+     23.1151,
+     38.5977
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "greek"
+  }
+ ],
+ "steps": [
+  {
+   "id": "prut",
+   "title": "Across the Prut into Moldavia",
+   "time": "February–March 1821",
+   "narrative": "The first revolt began in the Danubian Principalities. Alexander Ypsilantis, head of the Filiki Eteria since April 1820, crossed the river Prut with his followers on 22 February (6 March in the Gregorian calendar). Two days later, at Iași, the Moldavian capital, he issued a proclamation calling all Greeks and Christians to rise. He hoped to draw in the Christians of the Balkans and perhaps push Russia to intervene, and he announced the support of a Great Power, implying Russia. The Patriarch of Constantinople and the Synod instead excommunicated him and his supporter, Prince Michael Soutzos.",
+   "positions": {
+    "ypsilantis": {
+     "at": [
+      27.584,
+      47.162
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ypsilantis",
+     "type": "march",
+     "path": [
+      [
+       27.78,
+       47.2
+      ],
+      [
+       27.584,
+       47.162
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1821,
+    "month": 2,
+    "end": {
+     "year": 1821,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     26.5,
+     45.8
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Alexander Ypsilantis",
+     "wikidata": "Q319700",
+     "role": "head of the Filiki Eteria"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "suzerain of the principalities",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "the power Ypsilantis hoped for",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-prut": {
+     "active": true,
+     "line": [
+      [
+       27.78,
+       47.2
+      ],
+      [
+       27.584,
+       47.162
+      ]
+     ]
+    },
+    "iasi": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "wallachia",
+   "title": "Delay in Iași, defeat of the Danubian effort",
+   "time": "March–June 1821",
+   "narrative": "Ypsilantis stayed at Iași rather than advancing on Brăila, where he might have blocked Ottoman armies from entering the principalities, and ordered the execution of several pro-Ottoman Moldavians. He reached Bucharest in early April. There he decided he could not rely on the Pandurs of Tudor Vladimirescu. On the orders of Tsar Alexander I, Kapodistrias wrote to tell him that his name had been struck off the army list and that he must lay down his arms. Vladimirescu took this as the end of his alliance with the Eteria, and after a conflict in the camp he was tried and put to death by the Eteria on 26 May (7 June in the Gregorian calendar). The loss of their Romanian allies and an Ottoman intervention in Wallachia sealed the defeat of the Greek exiles, which culminated in the Battle of Dragashani and the destruction of the Sacred Band on 7 June (19 June).",
+   "positions": {
+    "ypsilantis": {
+     "at": [
+      26.103,
+      44.436
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ypsilantis",
+     "type": "march",
+     "path": [
+      [
+       27.584,
+       47.162
+      ],
+      [
+       27.2,
+       46.2
+      ],
+      [
+       26.6,
+       45.2
+      ],
+      [
+       26.103,
+       44.436
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1821,
+    "month": 3,
+    "end": {
+     "year": 1821,
+     "month": 6
+    }
+   },
+   "entities": [
+    {
+     "name": "Alexander Ypsilantis",
+     "wikidata": "Q319700",
+     "role": "leader of the northern revolt"
+    },
+    {
+     "name": "Ioannis Kapodistrias",
+     "wikidata": "Q220430",
+     "role": "Russian foreign minister"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "suzerain",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-prut": {
+     "line": [
+      [
+       27.78,
+       47.2
+      ],
+      [
+       27.584,
+       47.162
+      ],
+      [
+       27.4545,
+       46.8415
+      ],
+      [
+       27.3265,
+       46.5208
+      ],
+      [
+       27.2,
+       46.2
+      ],
+      [
+       27.048,
+       45.9503
+      ],
+      [
+       26.8973,
+       45.7004
+      ],
+      [
+       26.748,
+       45.4503
+      ],
+      [
+       26.6,
+       45.2
+      ],
+      [
+       26.4329,
+       44.9456
+      ],
+      [
+       26.2672,
+       44.6909
+      ],
+      [
+       26.103,
+       44.436
+      ]
+     ]
+    },
+    "bucharest": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "morea",
+   "title": "Uprising in the Morea",
+   "time": "March 1821",
+   "narrative": "The Peloponnese became the heartland of the revolt. Its Ottoman governor, Hursid Pasha, was away with many of his troops. Chieftains and prelates met at Vostitsa on 26 January. War was declared by the Maniots at Areopoli on 17 March, and Petros Mavromichalis led some 2,000 men to Kalamata, which fell on 23 March. By tradition Metropolitan Germanos raised the banner at Agia Lavra on 25 March, though some historians, among them David Brewer, doubt it. By the end of March the Greeks held the countryside, and the Ottomans were confined to fortresses such as Patras, Nafplion and Tripolitsa.",
+   "positions": {
+    "ypsilantis": {
+     "state": "hidden"
+    },
+    "morea-greeks": {
+     "at": [
+      22.111,
+      37.037
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "morea-greeks",
+     "type": "advance",
+     "path": [
+      [
+       22.383,
+       36.666
+      ],
+      [
+       22.111,
+       37.037
+      ]
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "at": [
+      21.735,
+      38.246
+     ],
+     "text": "Ottomans held Patras's fortress",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1821,
+    "month": 3
+   },
+   "camera": {
+    "center": [
+     22.3,
+     37.5
+    ],
+    "zoom": 6.6
+   },
+   "entities": [
+    {
+     "name": "Petrobey Mavromichalis",
+     "wikidata": "Q2562396",
+     "role": "Maniot leader"
+    },
+    {
+     "name": "Theodoros Kolokotronis",
+     "wikidata": "Q319678",
+     "role": "leader of the Peloponnesian forces"
+    },
+    {
+     "name": "Germanos III of Old Patras",
+     "wikidata": "Q950329",
+     "role": "Metropolitan of Patras"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "ruled the Morea",
+     "show": true
+    }
+   ],
+   "features": {
+    "kalamata": {
+     "active": true,
+     "state": "captured",
+     "by": "greek"
+    },
+    "areopoli": {
+     "active": true
+    },
+    "morea-held": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "roumeli",
+   "title": "Central Greece and Vrioni's counter-thrust",
+   "time": "March–September 1821",
+   "narrative": "In Roumeli, Phocis and Salona rose first, and Athanasios Diakos took Livadeia on 31 March; Thebes fell two days later. Omer Vrioni then defeated the Greeks at Alamana and Eleftherohori, and Diakos, captured at Alamana, was executed after refusing to swear allegiance to the Sultan. Odysseas Androutsos held up the advance at Gravia. Vrioni retook Livadeia on 10 June and relieved the Acropolis of Athens, but a Greek force destroyed a Turkish relief army on its way to him at Vassilika. He left Attica in September and withdrew to Ioannina.",
+   "positions": {
+    "vrioni": {
+     "at": [
+      23.728,
+      37.984
+     ]
+    },
+    "morea-greeks": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "vrioni",
+     "type": "advance",
+     "path": [
+      [
+       22.55,
+       38.83
+      ],
+      [
+       22.431,
+       38.672
+      ],
+      [
+       22.879,
+       38.438
+      ],
+      [
+       23.32,
+       38.32
+      ],
+      [
+       23.728,
+       37.984
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1821,
+    "month": 3,
+    "end": {
+     "year": 1821,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     22.7,
+     38.3
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Omer Vrioni",
+     "wikidata": "Q3352014",
+     "role": "Ottoman commander in Roumeli"
+    },
+    {
+     "name": "Athanasios Diakos",
+     "wikidata": "Q469525",
+     "role": "Greek leader, executed"
+    },
+    {
+     "name": "Odysseas Androutsos",
+     "wikidata": "Q1335936",
+     "role": "Greek leader at Gravia"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "ruled Roumeli",
+     "show": true
+    }
+   ],
+   "features": {
+    "livadeia": {
+     "active": true
+    },
+    "athens": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "tripolitsa",
+   "title": "Fall of Tripolitsa",
+   "time": "September–October 1821",
+   "narrative": "Since May, Kolokotronis had organised the siege of Tripolitsa, where many Muslims had fled with their families at the start of the uprising. Greek forces twice beat off Ottoman attempts to drive away the besiegers. It was taken on 23 September (5 October in the Gregorian calendar) and was given over to the mob for two days; the Muslim inhabitants and the Jews who had taken refuge there were massacred. The revolutionaries lacked artillery, so the coastal fortresses, which the Ottoman fleet could supply, held out longer, and Acrocorinth surrendered on 14 January 1822. In December 1821 the First National Assembly met at Epidaurus.",
+   "positions": {
+    "vrioni": {
+     "state": "hidden"
+    },
+    "morea-greeks": {
+     "at": [
+      22.372,
+      37.51
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "morea-greeks",
+     "type": "advance",
+     "path": [
+      [
+       22.111,
+       37.037
+      ],
+      [
+       22.372,
+       37.51
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1821,
+    "month": 9,
+    "end": {
+     "year": 1821,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     22.4,
+     37.6
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Theodoros Kolokotronis",
+     "wikidata": "Q319678",
+     "role": "besieged Tripolitsa"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "lost the Morea's interior",
+     "show": true
+    }
+   ],
+   "features": {
+    "tripolitsa": {
+     "active": true,
+     "state": "captured",
+     "by": "greek"
+    }
+   }
+  },
+  {
+   "id": "chios",
+   "title": "Chios and the fire ships",
+   "time": "March–June 1822",
+   "narrative": "In March 1822 several hundred armed Greeks from Samos landed on Chios and attacked its Turks. Many islanders joined them, but by all accounts the great majority had done nothing to provoke reprisals and had not joined the revolt. That spring the Ottoman fleet under the Kapitan Pasha, Kara Ali, came to the island, and its sailors and soldiers went on a rampage of killing and rape. Of between 100,000 and 120,000 Greeks living on the island, at least 25,000 were killed and another 45,000, mostly women and children, were sold into slavery. The massacre shocked Europe and raised sympathy for the Greek cause. On the night of 18 June a fire ship under Konstantinos Kanaris blew up Kara Ali's flagship; of some 2,286 aboard, about 180 survived.",
+   "positions": {
+    "ottoman-fleet": {
+     "at": [
+      26.19,
+      38.37
+     ]
+    },
+    "greek-fleet": {
+     "at": [
+      26.22,
+      38.4
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ottoman-fleet",
+     "type": "sail",
+     "path": [
+      [
+       26.05,
+       39.98
+      ],
+      [
+       25.85,
+       39.6
+      ],
+      [
+       25.6,
+       39.25
+      ],
+      [
+       25.75,
+       38.75
+      ],
+      [
+       26.1,
+       38.66
+      ],
+      [
+       26.2,
+       38.58
+      ],
+      [
+       26.19,
+       38.48
+      ],
+      [
+       26.19,
+       38.37
+      ]
+     ]
+    },
+    {
+     "unit": "greek-fleet",
+     "type": "sail",
+     "path": [
+      [
+       23.466,
+       37.349
+      ],
+      [
+       24.3,
+       37.2
+      ],
+      [
+       25.0,
+       37.3
+      ],
+      [
+       25.6,
+       37.8
+      ],
+      [
+       26.2,
+       38.2
+      ],
+      [
+       26.22,
+       38.4
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1822,
+    "month": 3,
+    "end": {
+     "year": 1822,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     25.0,
+     38.0
+    ],
+    "zoom": 6.2
+   },
+   "entities": [
+    {
+     "name": "Konstantinos Kanaris",
+     "wikidata": "Q365201",
+     "role": "fire-ship commander"
+    },
+    {
+     "name": "Ottoman Navy",
+     "wikidata": "Q1062125",
+     "role": "fleet of Kara Ali"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "carried out the massacre",
+     "show": true
+    }
+   ],
+   "features": {
+    "chios": {
+     "active": true,
+     "state": "destroyed"
+    }
+   }
+  },
+  {
+   "id": "peta-dervenakia",
+   "title": "Peta and Dervenakia",
+   "time": "July–November 1822",
+   "narrative": "In July 1822 Alexandros Mavrokordatos and a force of Greeks and philhellenes fought Omer Vrioni at Peta and were undone when the captain Gogos Bakolas betrayed his own side to the Ottomans. Most of the philhellenes were killed. The same year, Mahmud Dramali Pasha crossed Roumeli and invaded the Morea but was annihilated at Dervenakia by Kolokotronis, who became the hero of the hour. The central administration tried to sideline Kolokotronis, who held the fort of Nafplion; in November 1822 it asked him to hand the fort back for a new National Assembly there, and he refused.",
+   "positions": {
+    "ottoman-fleet": {
+     "state": "hidden"
+    },
+    "greek-fleet": {
+     "state": "hidden"
+    },
+    "dramali": {
+     "at": [
+      22.721,
+      37.783
+     ],
+     "state": "destroyed"
+    },
+    "morea-greeks": {
+     "at": [
+      22.721,
+      37.783
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "dramali",
+     "type": "advance",
+     "path": [
+      [
+       22.43,
+       38.9
+      ],
+      [
+       22.879,
+       38.438
+      ],
+      [
+       23.32,
+       38.32
+      ],
+      [
+       22.99,
+       37.93
+      ],
+      [
+       22.729,
+       37.635
+      ],
+      [
+       22.721,
+       37.783
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "morea-greeks",
+     "type": "march",
+     "path": [
+      [
+       22.372,
+       37.51
+      ],
+      [
+       22.5,
+       37.7
+      ],
+      [
+       22.721,
+       37.783
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1822,
+    "month": 7,
+    "end": {
+     "year": 1822,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     22.2,
+     38.2
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Alexandros Mavrokordatos",
+     "wikidata": "Q459887",
+     "role": "commander at Peta"
+    },
+    {
+     "name": "Mahmud Dramali Pasha",
+     "wikidata": "Q3038917",
+     "role": "invaded the Morea"
+    },
+    {
+     "name": "Theodoros Kolokotronis",
+     "wikidata": "Q319678",
+     "role": "victor of Dervenakia"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "invaded from Roumeli",
+     "show": true
+    }
+   ],
+   "features": {
+    "peta": {
+     "active": true
+    },
+    "dervenakia": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "karpenisi",
+   "title": "Roumeli campaigns and Greek disunity",
+   "time": "1823",
+   "narrative": "By 1823 most Ottoman forces in Greece were Albanians hired for a campaigning season. That year's campaign in Western Greece was led by northern Albanian forces under Mustafa Pasha of Scutari, and southern Albanian forces under Omer Vrioni. At Karpenisi in the summer the Souliot Markos Botsaris was shot dead trying to halt the Albanian advance, and the news stirred sympathy in Europe. The campaign ended with the Second Siege of Missolonghi in December. Meanwhile Greek leaders quarrelled: the National Assembly met at Astros in March, and the dispute between Kolokotronis and the Roumeliot and Hydriot parties deepened.",
+   "positions": {
+    "dramali": {
+     "state": "hidden"
+    },
+    "scutari": {
+     "at": [
+      21.794,
+      38.915
+     ]
+    },
+    "vrioni": {
+     "at": [
+      21.428,
+      38.368
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "scutari",
+     "type": "advance",
+     "path": [
+      [
+       21.5,
+       39.5
+      ],
+      [
+       21.794,
+       38.915
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "vrioni",
+     "type": "advance",
+     "path": [
+      [
+       20.85,
+       39.665
+      ],
+      [
+       21.3,
+       39.1
+      ],
+      [
+       21.428,
+       38.368
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1823
+   },
+   "camera": {
+    "center": [
+     22.0,
+     38.3
+    ],
+    "zoom": 6.4
+   },
+   "entities": [
+    {
+     "name": "Markos Botsaris",
+     "wikidata": "Q577254",
+     "role": "killed at Karpenisi"
+    },
+    {
+     "name": "Omer Vrioni",
+     "wikidata": "Q3352014",
+     "role": "southern Albanian forces"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "hired Albanian forces",
+     "show": true
+    }
+   ],
+   "features": {
+    "karpenisi": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "egypt",
+   "title": "Ibrahim Pasha comes to the Morea",
+   "time": "July 1824–March 1825",
+   "narrative": "On 19 July 1824 a large fleet of 54 warships and 400 transports set out from Alexandria; Egyptian intervention was at first limited to Crete and Cyprus. Muhammad Ali agreed to send his son Ibrahim Pasha to Greece in return for Crete and Cyprus, and the Peloponnese and Syria as well. Ibrahim landed at Methoni on 24 February 1825 and was joined a month later by an army of 10,000 infantry and 1,000 cavalry. The French-trained Egyptian troops held their ground better than the earlier Turkish and Albanian units.",
+   "positions": {
+    "scutari": {
+     "state": "hidden"
+    },
+    "egypt-fleet": {
+     "at": [
+      21.707,
+      36.823
+     ]
+    },
+    "ibrahim": {
+     "at": [
+      21.707,
+      36.823
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "egypt-fleet",
+     "type": "sail",
+     "path": [
+      [
+       29.895,
+       31.199
+      ],
+      [
+       27.0,
+       33.5
+      ],
+      [
+       24.0,
+       34.2
+      ],
+      [
+       22.0,
+       35.8
+      ],
+      [
+       21.707,
+       36.823
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1824,
+    "month": 7,
+    "end": {
+     "year": 1825,
+     "month": 3
+    }
+   },
+   "camera": {
+    "center": [
+     24.5,
+     34.8
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Ibrahim Pasha",
+     "wikidata": "Q311789",
+     "role": "landed at Methoni"
+    },
+    {
+     "name": "Muhammad Ali",
+     "wikidata": "Q182781",
+     "role": "ruler of Egypt"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "overlord of Egypt",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-egypt": {
+     "active": true,
+     "line": [
+      [
+       29.895,
+       31.199
+      ],
+      [
+       29.1849,
+       31.7804
+      ],
+      [
+       28.4659,
+       32.3578
+      ],
+      [
+       27.7377,
+       32.931
+      ],
+      [
+       27.0,
+       33.5
+      ],
+      [
+       26.0055,
+       33.7414
+      ],
+      [
+       25.0054,
+       33.9748
+      ],
+      [
+       24.0,
+       34.2
+      ],
+      [
+       23.342,
+       34.737
+      ],
+      [
+       22.6754,
+       35.2703
+      ],
+      [
+       22.0,
+       35.8
+      ],
+      [
+       21.8545,
+       36.3116
+      ],
+      [
+       21.707,
+       36.823
+      ]
+     ]
+    },
+    "alexandria": {
+     "active": true
+    },
+    "methoni": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "missolonghi",
+   "title": "Third Siege of Missolonghi",
+   "time": "April 1825–April 1826",
+   "narrative": "The siege began on 15 April 1825, the day Navarino fell to Ibrahim. Greek ships under Miaoulis forced the Ottoman fleet in the Gulf of Corinth to retreat in early autumn, and Ibrahim joined the besiegers in mid-winter. In spring 1826 he took the marshes around the town and cut the supply route by sea. With their food gone, the defenders tried to break out with the women and children on the night of 10 April (22 April in the Gregorian calendar). A deserter had betrayed the plan, and the breakout ended in disaster, with the larger part of the Greeks killed. Many who stayed behind blew themselves up with gunpowder rather than be enslaved; the rest were killed or sold into slavery.",
+   "positions": {
+    "egypt-fleet": {
+     "state": "hidden"
+    },
+    "ibrahim": {
+     "at": [
+      21.428,
+      38.368
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ibrahim",
+     "type": "march",
+     "path": [
+      [
+       21.707,
+       36.823
+      ],
+      [
+       21.85,
+       37.4
+      ],
+      [
+       21.735,
+       38.246
+      ],
+      [
+       21.785,
+       38.3
+      ],
+      [
+       21.766,
+       38.33
+      ],
+      [
+       21.6,
+       38.42
+      ],
+      [
+       21.428,
+       38.368
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1825,
+    "month": 4,
+    "end": {
+     "year": 1826,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     21.9,
+     37.9
+    ],
+    "zoom": 6.8
+   },
+   "entities": [
+    {
+     "name": "Third Siege of Missolonghi",
+     "wikidata": "Q650567",
+     "role": "siege"
+    },
+    {
+     "name": "Ibrahim Pasha",
+     "wikidata": "Q311789",
+     "role": "joined the siege"
+    },
+    {
+     "name": "Andreas Miaoulis",
+     "wikidata": "Q499572",
+     "role": "Greek admiral"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "besieging power",
+     "show": true
+    }
+   ],
+   "features": {
+    "missolonghi": {
+     "active": true,
+     "state": "captured",
+     "by": "ottoman"
+    }
+   }
+  },
+  {
+   "id": "mani-athens",
+   "title": "Mani and the siege of Athens",
+   "time": "June 1826–April 1827",
+   "narrative": "On 21 June 1826 Ibrahim tried to enter Mani. His 7,000 men were held at Vergas by 2,000 Maniots and 500 refugees until Kolokotronis struck from the rear, and further attempts at Pyrgos Dirou and Polytsaravo failed. In late June Reshid Pasha laid siege to Athens; by mid-August only the Acropolis still held out, under Yannis Gouras. A relief attack on 18 August under Karaiskakis and Fabvier was driven off with the loss of some 300 dead. Richard Church, given command of the Greek army in the summer of 1826, landed in March 1827, and Lord Cochrane arrived a week later to command the navy; the Trizina Assembly, from 31 March, offered the presidency to Kapodistrias.",
+   "positions": {
+    "ibrahim": {
+     "at": [
+      22.2,
+      36.93
+     ]
+    },
+    "reshid": {
+     "at": [
+      23.728,
+      37.984
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "ibrahim",
+     "type": "march",
+     "path": [
+      [
+       21.428,
+       38.368
+      ],
+      [
+       21.6,
+       38.42
+      ],
+      [
+       21.766,
+       38.33
+      ],
+      [
+       21.785,
+       38.3
+      ],
+      [
+       21.9,
+       37.9
+      ],
+      [
+       22.2,
+       37.5
+      ],
+      [
+       22.2,
+       36.93
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "reshid",
+     "type": "advance",
+     "path": [
+      [
+       22.879,
+       38.438
+      ],
+      [
+       23.32,
+       38.32
+      ],
+      [
+       23.728,
+       37.984
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1826,
+    "month": 6,
+    "end": {
+     "year": 1827,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     22.8,
+     37.6
+    ],
+    "zoom": 6.3
+   },
+   "entities": [
+    {
+     "name": "Georgios Karaiskakis",
+     "wikidata": "Q734967",
+     "role": "led the relief attack"
+    },
+    {
+     "name": "Charles Nicolas Fabvier",
+     "wikidata": "Q1065646",
+     "role": "French philhellene"
+    },
+    {
+     "name": "Richard Church",
+     "wikidata": "Q2500093",
+     "role": "Greek army commander"
+    },
+    {
+     "name": "Reşid Mehmed Pasha",
+     "wikidata": "Q3123755",
+     "role": "besieged the Acropolis"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "besieged Athens",
+     "show": true
+    }
+   ],
+   "features": {
+    "athens": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "powers",
+   "title": "The Powers intervene",
+   "time": "1826–October 1827",
+   "narrative": "The Tsar's accession in December 1825 prompted Canning to act, and the Anglo-Russian Protocol of St Petersburg of 4 April 1826 offered mediation on the basis of Greek autonomy under Ottoman sovereignty. France joined, and the Treaty of London of 6 July 1827 committed the three powers to force a halt if the Sultan refused. Muhammad Ali's new fleet left Alexandria and joined the Ottoman-Egyptian ships at Navarino on 8 September. The British squadron of Codrington arrived off Navarino on 12 September, and the French and Russian squadrons joined on 13 October.",
+   "positions": {
+    "reshid": {
+     "state": "hidden"
+    },
+    "ibrahim": {
+     "state": "hidden"
+    },
+    "egypt-fleet": {
+     "at": [
+      21.688,
+      36.936
+     ]
+    },
+    "allied-fleet": {
+     "at": [
+      21.3,
+      36.8
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "egypt-fleet",
+     "type": "sail",
+     "path": [
+      [
+       29.895,
+       31.199
+      ],
+      [
+       27.0,
+       33.5
+      ],
+      [
+       24.0,
+       34.2
+      ],
+      [
+       22.0,
+       35.8
+      ],
+      [
+       21.4,
+       36.6
+      ],
+      [
+       21.678,
+       36.902
+      ],
+      [
+       21.688,
+       36.936
+      ]
+     ],
+     "conjectural": true
+    },
+    {
+     "unit": "allied-fleet",
+     "type": "sail",
+     "path": [
+      [
+       20.5,
+       36.6
+      ],
+      [
+       21.3,
+       36.8
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1826,
+    "month": 6,
+    "end": {
+     "year": 1827,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     22.8,
+     35.8
+    ],
+    "zoom": 5.3
+   },
+   "entities": [
+    {
+     "name": "Edward Codrington",
+     "wikidata": "Q958853",
+     "role": "British admiral"
+    },
+    {
+     "name": "Henri de Rigny",
+     "wikidata": "Q2634483",
+     "role": "French admiral"
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "treaty partner",
+     "show": true
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "rejected the terms",
+     "show": true
+    }
+   ],
+   "features": {
+    "route-egypt": {
+     "line": [
+      [
+       29.895,
+       31.199
+      ],
+      [
+       29.1849,
+       31.7804
+      ],
+      [
+       28.4659,
+       32.3578
+      ],
+      [
+       27.7377,
+       32.931
+      ],
+      [
+       27.0,
+       33.5
+      ],
+      [
+       26.0055,
+       33.7414
+      ],
+      [
+       25.0054,
+       33.9748
+      ],
+      [
+       24.0,
+       34.2
+      ],
+      [
+       23.342,
+       34.737
+      ],
+      [
+       22.6754,
+       35.2703
+      ],
+      [
+       22.0,
+       35.8
+      ],
+      [
+       21.8545,
+       36.3116
+      ],
+      [
+       21.707,
+       36.823
+      ],
+      [
+       21.688,
+       36.936
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "navarino",
+   "title": "Battle of Navarino",
+   "time": "20 October 1827",
+   "narrative": "On 20 October, as the weather worsened, the British, French and Russian squadrons entered the Bay of Navarino to shelter and to keep the Egyptian-Turkish fleet from slipping out to attack Hydra. Codrington claimed that the Ottomans started the fighting. By Allied accounts, a boat sent from a British frigate to the Egyptian-Turkish fire ships was fired on, and the frigate answered with musket fire; the French flagship, the Sirène, and an Ottoman ship then exchanged fire. The fight spread along the line into a full engagement and ended in the annihilation of the Egyptian-Turkish fleet; the Allies lost no ship and suffered 181 deaths. Counts of the Egyptian-Turkish fleet differ: 89 ships took part in one account and 78 vessels in another, while one report by Letellier, the Ottoman fleet's French secretary, gives 60 warships and W. James puts its effective strength at 36 ships. The Russo-Turkish War of 1828–29 followed.",
+   "positions": {
+    "allied-fleet": {
+     "at": [
+      21.7,
+      36.93
+     ]
+    },
+    "egypt-fleet": {
+     "state": "destroyed"
+    }
+   },
+   "moves": [
+    {
+     "unit": "allied-fleet",
+     "type": "sail",
+     "path": [
+      [
+       21.3,
+       36.8
+      ],
+      [
+       21.5,
+       36.85
+      ],
+      [
+       21.678,
+       36.902
+      ],
+      [
+       21.7,
+       36.93
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1827,
+    "month": 10,
+    "day": 20
+   },
+   "camera": {
+    "center": [
+     21.75,
+     36.95
+    ],
+    "zoom": 8.6
+   },
+   "entities": [
+    {
+     "name": "Battle of Navarino",
+     "wikidata": "Q238440",
+     "role": "decisive naval battle"
+    },
+    {
+     "name": "Edward Codrington",
+     "wikidata": "Q958853",
+     "role": "commanded the Allied fleet"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "fleet destroyed",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "sent a squadron",
+     "show": true
+    }
+   ],
+   "features": {
+    "navarino": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "morea-1828",
+   "title": "Kapodistrias and the French corps",
+   "time": "1828",
+   "narrative": "Kapodistrias arrived in Greece as governor on 28 January 1828. France sent an expeditionary corps of 15,000 men under Nicolas Joseph Maison, which landed at Petalidi on 30 August and helped the Greeks clear the Peloponnese of hostile troops, carrying out the convention Codrington had signed in Alexandria with Muhammad Ali for the withdrawal of all Egyptian troops; the Egyptians left in October. Seventeen scientists accompanied the corps. Its troops stayed until 1833.",
+   "positions": {
+    "allied-fleet": {
+     "state": "hidden"
+    },
+    "egypt-fleet": {
+     "state": "hidden"
+    },
+    "french-corps": {
+     "at": [
+      21.927,
+      36.959
+     ]
+    },
+    "ibrahim": {
+     "at": [
+      21.707,
+      36.823
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "french-corps",
+     "type": "landing",
+     "path": [
+      [
+       22.02,
+       36.9
+      ],
+      [
+       21.927,
+       36.959
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1828,
+    "month": 1,
+    "end": {
+     "year": 1828,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     22.2,
+     37.2
+    ],
+    "zoom": 6.9
+   },
+   "entities": [
+    {
+     "name": "Ioannis Kapodistrias",
+     "wikidata": "Q220430",
+     "role": "governor of Greece"
+    },
+    {
+     "name": "Nicolas Joseph Maison",
+     "wikidata": "Q704188",
+     "role": "commanded the French corps"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "lost the Morea",
+     "show": true
+    }
+   ],
+   "features": {
+    "petalidi": {
+     "active": true
+    },
+    "nafplion": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "settlement",
+   "title": "Central Greece, Poros and the end of the war",
+   "time": "October 1828–September 1829",
+   "narrative": "In October 1828 the Greeks formed a new government under Kapodistrias, who used the Russo-Turkish war to send the reorganised Hellenic Army into Central Greece; it advanced to seize as much territory as possible, including Athens and Thebes, before the Western powers imposed a ceasefire. The last major engagement, the Battle of Petra, was won by Demetrios Ypsilantis against Aslan Bey; the Turks gave up the land from Livadeia to the Spercheios in return for safe passage. The Conference of Poros met in September 1828, its protocol of 21 December proposed an Arta–Volos line, and the London protocol of 22 March 1829 drew the border farther south. The war's end is dated 12 September 1829.",
+   "positions": {
+    "french-corps": {
+     "state": "hidden"
+    },
+    "greek-army": {
+     "at": [
+      22.879,
+      38.438
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "greek-army",
+     "type": "advance",
+     "path": [
+      [
+       22.99,
+       37.93
+      ],
+      [
+       23.32,
+       38.32
+      ],
+      [
+       22.879,
+       38.438
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1828,
+    "month": 10,
+    "end": {
+     "year": 1829,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     22.6,
+     38.4
+    ],
+    "zoom": 6.5
+   },
+   "entities": [
+    {
+     "name": "Demetrios Ypsilantis",
+     "wikidata": "Q574899",
+     "role": "victor at Petra"
+    },
+    {
+     "name": "Ioannis Kapodistrias",
+     "wikidata": "Q220430",
+     "role": "governor"
+    },
+    {
+     "name": "Ottoman Empire",
+     "wikidata": "Q12560",
+     "role": "recognised autonomy",
+     "show": true
+    },
+    {
+     "name": "Russian Empire",
+     "wikidata": "Q34266",
+     "role": "at war with the Porte, 1828-29",
+     "show": true
+    }
+   ],
+   "features": {
+    "poros": {
+     "active": true
+    },
+    "athens": {
+     "active": true,
+     "state": "contested"
+    },
+    "gains-1829": {
+     "active": true
+    }
+   }
+  }
+ ]
+}

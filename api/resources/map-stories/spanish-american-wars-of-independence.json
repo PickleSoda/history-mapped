@@ -1,0 +1,3006 @@
+{
+ "schema": 3,
+ "slug": "spanish-american-wars-of-independence",
+ "kind": "war",
+ "entity": {
+  "name": "Spanish American wars of independence",
+  "wikidata": "Q1123201"
+ },
+ "title": "Spanish American wars of independence, 1808-1833",
+ "date_label": "1808-1833",
+ "year": 1808,
+ "period": {
+  "start": {
+   "year": 1808,
+   "month": 9
+  },
+  "end": {
+   "year": 1833,
+   "month": 9
+  }
+ },
+ "camera": {
+  "center": [
+   -72.0,
+   -8.0
+  ],
+  "zoom": 2.6
+ },
+ "intro": "Between 1808 and 1833 most of the Spanish Empire in the Americas broke apart. The crisis began when Napoleon forced the Bourbon monarchs to abdicate and the Peninsular War left the Spanish world without an accepted king. Juntas formed on both sides of the Atlantic, and the fighting became a mix of civil war between Royalists and Patriots, class and racial conflict, and rivalry between cities. After Ferdinand VII's restoration in 1814 Spain turned its effort to South America, and the war stalemated. Then two pincers closed: San Martin from the south, through Chile and Peru, and Bolivar from the north, through New Granada, Venezuela and Quito. Mexico and Central America, meanwhile, separated through the alliance behind the Plan of Iguala in 1821. The main wars ended in 1825; coastal forts held out until 1825-26, a royalist band fought on in Patagonia until 1832, and Spain gave up plans of reconquest only after Ferdinand VII's death in 1833.",
+ "outcome": "Patriot victory: Spanish America split into several independent states, largely on the old administrative boundaries; the last coastal forts fell in 1825-26, and Spain gave up plans of reconquest after Ferdinand VII's death in 1833.",
+ "uncertainty": "All march and sea routes (Army of the Andes, Bolivar's crossings, Sucre's marches, the fleet's course along the coast, San Martin's advance from Ancon, the royal army's retreat from Lima and both armies' approach to Ayacucho) are reconstructed from named waypoints and approximate. The shaded Patriot-held areas are conjectural hulls around named places, not boundaries. The starting point of Bolivar's 1819 march (the Venezuelan plains) and the unit positions at Guanajuato and Iguala are approximate. The Guayaquil meeting is dated 26-27 July 1822; one account of the wars instead places it in the year after Pichincha, after a Peruvian patriot army was destroyed at Ica. The Treaty of Cordoba is dated 24 August 1821 in one account and September 1821 in another. One account places the combined army at Ayacucho under the command of Bolivar and Sucre; another has Bolivar hand Sucre command of the front on 7 October 1824 and withdraw to Lima, with Sucre leading at Ayacucho. Olaneta's death in the Battle of Tumusla is dated 2 April 1825; one account dates the battle to 1 April. The Liberating Expedition's fleet is given as eight warships and sixteen transports, or as eight warships and eleven gunboats, with 12 frigates and a brig with the 4,000 soldiers of the Army of the Andes. Patriot casualties and royalist strength are given as unknown; an unattributed estimate gives 1,000,000 dead in all, with 600,000 in New Spain and 400,000 in New Granada.",
+ "legend": [
+  {
+   "swatch": "#1d4ed8",
+   "label": "Patriot armies and areas (reconstructed)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#b91c1c",
+   "label": "Royalist forces",
+   "style": "dot"
+  },
+  {
+   "swatch": "#16a34a",
+   "label": "March or sea route (reconstructed)",
+   "style": "line"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Spanish American wars of independence - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Spanish_American_wars_of_independence",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "p",
+   "name": "Patriots",
+   "color": "#1d4ed8"
+  },
+  {
+   "id": "r",
+   "name": "Royalists",
+   "color": "#b91c1c",
+   "polity": {
+    "name": "Spanish Empire",
+    "wikidata": "Q80702"
+   }
+  }
+ ],
+ "units": [
+  {
+   "id": "hidalgo",
+   "side": "p",
+   "kind": "group",
+   "label": "Hidalgo's rising"
+  },
+  {
+   "id": "andes-army",
+   "side": "p",
+   "kind": "army",
+   "label": "Army of the Andes"
+  },
+  {
+   "id": "bolivar-army",
+   "side": "p",
+   "kind": "army",
+   "label": "Bolivar's army"
+  },
+  {
+   "id": "fleet",
+   "side": "p",
+   "kind": "fleet",
+   "label": "Liberating Expedition fleet"
+  },
+  {
+   "id": "iguala-army",
+   "side": "p",
+   "kind": "army",
+   "label": "Army of the Three Guarantees"
+  },
+  {
+   "id": "sanmartin-army",
+   "side": "p",
+   "kind": "army",
+   "label": "San Martin's army"
+  },
+  {
+   "id": "royal-army",
+   "side": "r",
+   "kind": "army",
+   "label": "Royal army of Peru"
+  },
+  {
+   "id": "sucre-army",
+   "side": "p",
+   "kind": "army",
+   "label": "Sucre's army"
+  },
+  {
+   "id": "patriot-army",
+   "side": "p",
+   "kind": "army",
+   "label": "United Liberating Army"
+  }
+ ],
+ "features": [
+  {
+   "id": "quito",
+   "kind": "city",
+   "label": "Quito",
+   "at": [
+    -78.512,
+    -0.22
+   ],
+   "active": false,
+   "entity": {
+    "name": "Quito"
+   }
+  },
+  {
+   "id": "chuquisaca",
+   "kind": "city",
+   "label": "Chuquisaca",
+   "at": [
+    -65.259,
+    -19.048
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sucre"
+   }
+  },
+  {
+   "id": "mexico",
+   "kind": "city",
+   "label": "Mexico City",
+   "at": [
+    -99.133,
+    19.433
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mexico City"
+   }
+  },
+  {
+   "id": "caracas",
+   "kind": "city",
+   "label": "Caracas",
+   "at": [
+    -66.915,
+    10.506
+   ],
+   "active": false,
+   "entity": {
+    "name": "Caracas"
+   }
+  },
+  {
+   "id": "buenos-aires",
+   "kind": "city",
+   "label": "Buenos Aires",
+   "at": [
+    -58.389,
+    -34.61
+   ],
+   "active": false,
+   "entity": {
+    "name": "Buenos Aires"
+   }
+  },
+  {
+   "id": "bogota",
+   "kind": "city",
+   "label": "Bogota",
+   "at": [
+    -74.084,
+    4.653
+   ],
+   "active": false,
+   "entity": {
+    "name": "Bogota"
+   }
+  },
+  {
+   "id": "lima",
+   "kind": "city",
+   "label": "Lima",
+   "at": [
+    -77.031,
+    -12.046
+   ],
+   "active": false,
+   "entity": {
+    "name": "Lima"
+   }
+  },
+  {
+   "id": "guanajuato",
+   "kind": "city",
+   "label": "Guanajuato",
+   "at": [
+    -101.253,
+    21.016
+   ],
+   "active": false,
+   "entity": {
+    "name": "Guanajuato"
+   }
+  },
+  {
+   "id": "cusco",
+   "kind": "city",
+   "label": "Cuzco",
+   "at": [
+    -71.979,
+    -13.517
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cusco"
+   }
+  },
+  {
+   "id": "santiago",
+   "kind": "city",
+   "label": "Santiago",
+   "at": [
+    -70.651,
+    -33.438
+   ],
+   "active": false,
+   "entity": {
+    "name": "Santiago"
+   }
+  },
+  {
+   "id": "mendoza",
+   "kind": "city",
+   "label": "Mendoza",
+   "at": [
+    -68.845,
+    -32.889
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mendoza"
+   }
+  },
+  {
+   "id": "pisco",
+   "kind": "port",
+   "label": "Pisco",
+   "at": [
+    -76.203,
+    -13.71
+   ],
+   "active": false,
+   "entity": {
+    "name": "Pisco"
+   }
+  },
+  {
+   "id": "huacho",
+   "kind": "port",
+   "label": "Huacho",
+   "at": [
+    -77.61,
+    -11.109
+   ],
+   "active": false,
+   "entity": {
+    "name": "Huacho"
+   }
+  },
+  {
+   "id": "guayaquil",
+   "kind": "port",
+   "label": "Guayaquil",
+   "at": [
+    -79.887,
+    -2.19
+   ],
+   "active": false,
+   "entity": {
+    "name": "Guayaquil"
+   }
+  },
+  {
+   "id": "iguala",
+   "kind": "town",
+   "label": "Iguala",
+   "at": [
+    -99.538,
+    18.347
+   ],
+   "active": false,
+   "entity": {
+    "name": "Iguala"
+   }
+  },
+  {
+   "id": "veracruz",
+   "kind": "port",
+   "label": "Veracruz",
+   "at": [
+    -96.138,
+    19.2
+   ],
+   "active": false,
+   "entity": {
+    "name": "Veracruz"
+   }
+  },
+  {
+   "id": "guatemala",
+   "kind": "city",
+   "label": "Guatemala City",
+   "at": [
+    -90.513,
+    14.641
+   ],
+   "active": false,
+   "entity": {
+    "name": "Guatemala City"
+   }
+  },
+  {
+   "id": "maracaibo",
+   "kind": "port",
+   "label": "Maracaibo",
+   "at": [
+    -71.644,
+    10.65
+   ],
+   "active": false,
+   "entity": {
+    "name": "Maracaibo"
+   }
+  },
+  {
+   "id": "callao",
+   "kind": "port",
+   "label": "Callao",
+   "at": [
+    -77.139,
+    -12.052
+   ],
+   "active": false,
+   "entity": {
+    "name": "Callao"
+   }
+  },
+  {
+   "id": "sucre-city",
+   "kind": "city",
+   "label": "Sucre",
+   "at": [
+    -65.259,
+    -19.048
+   ],
+   "active": false,
+   "entity": {
+    "name": "Sucre"
+   }
+  },
+  {
+   "id": "ancud",
+   "kind": "port",
+   "label": "Ancud (Chiloe)",
+   "at": [
+    -73.829,
+    -41.868
+   ],
+   "active": false,
+   "entity": {
+    "name": "Ancud"
+   }
+  },
+  {
+   "id": "tampico",
+   "kind": "port",
+   "label": "Tampico",
+   "at": [
+    -97.895,
+    22.27
+   ],
+   "active": false,
+   "entity": {
+    "name": "Tampico"
+   }
+  },
+  {
+   "id": "chacabuco",
+   "kind": "site",
+   "label": "Battle of Chacabuco, 1817",
+   "at": [
+    -70.684,
+    -32.993
+   ],
+   "entity": {
+    "name": "Battle of Chacabuco",
+    "wikidata": "Q1425658"
+   },
+   "active": false
+  },
+  {
+   "id": "maipu",
+   "kind": "site",
+   "label": "Battle of Maipu, 1818",
+   "at": [
+    -70.772,
+    -33.501
+   ],
+   "entity": {
+    "name": "Battle of Maipu",
+    "wikidata": "Q1073849"
+   },
+   "active": false
+  },
+  {
+   "id": "boyaca",
+   "kind": "site",
+   "label": "Battle of Boyaca, 1819",
+   "at": [
+    -73.4292,
+    5.45
+   ],
+   "entity": {
+    "name": "Battle of Boyaca",
+    "wikidata": "Q1150410"
+   },
+   "active": false
+  },
+  {
+   "id": "carabobo",
+   "kind": "site",
+   "label": "Battle of Carabobo, 1821",
+   "at": [
+    -68.1657,
+    10.0045
+   ],
+   "entity": {
+    "name": "Battle of Carabobo",
+    "wikidata": "Q388210"
+   },
+   "active": false
+  },
+  {
+   "id": "pichincha",
+   "kind": "site",
+   "label": "Battle of Pichincha, 1822",
+   "at": [
+    -78.527,
+    -0.219
+   ],
+   "entity": {
+    "name": "Battle of Pichincha",
+    "wikidata": "Q1402751"
+   },
+   "active": false
+  },
+  {
+   "id": "ayacucho",
+   "kind": "site",
+   "label": "Battle of Ayacucho, 1824",
+   "at": [
+    -74.132,
+    -13.043
+   ],
+   "entity": {
+    "name": "Battle of Ayacucho",
+    "wikidata": "Q934157"
+   },
+   "active": false
+  },
+  {
+   "id": "tumusla",
+   "kind": "site",
+   "label": "Battle of Tumusla, 1825",
+   "at": [
+    -65.62028,
+    -20.49056
+   ],
+   "entity": {
+    "name": "Battle of Tumusla",
+    "wikidata": "Q5778763"
+   },
+   "active": false
+  },
+  {
+   "id": "andes-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Army of the Andes, 1817",
+   "line": [
+    [
+     -68.845,
+     -32.889
+    ],
+    [
+     -69.0979,
+     -32.7448
+    ],
+    [
+     -69.35,
+     -32.6
+    ],
+    [
+     -69.6995,
+     -32.7155
+    ],
+    [
+     -70.05,
+     -32.83
+    ],
+    [
+     -70.3667,
+     -32.9119
+    ],
+    [
+     -70.684,
+     -32.993
+    ],
+    [
+     -70.6675,
+     -33.2155
+    ],
+    [
+     -70.651,
+     -33.438
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "bolivar-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Bolivar's armies, 1819 and 1821",
+   "line": [
+    [
+     -69.0,
+     7.3
+    ],
+    [
+     -69.3131,
+     7.1632
+    ],
+    [
+     -69.6261,
+     7.0262
+    ],
+    [
+     -69.9388,
+     6.889
+    ],
+    [
+     -70.2514,
+     6.7516
+    ],
+    [
+     -70.5638,
+     6.614
+    ],
+    [
+     -70.8761,
+     6.4762
+    ],
+    [
+     -71.1881,
+     6.3382
+    ],
+    [
+     -71.5,
+     6.2
+    ],
+    [
+     -71.7751,
+     6.1252
+    ],
+    [
+     -72.0502,
+     6.0503
+    ],
+    [
+     -72.3251,
+     5.9752
+    ],
+    [
+     -72.6,
+     5.9
+    ],
+    [
+     -72.8765,
+     5.7501
+    ],
+    [
+     -73.1529,
+     5.6001
+    ],
+    [
+     -73.4292,
+     5.45
+    ],
+    [
+     -73.6476,
+     5.1844
+    ],
+    [
+     -73.8659,
+     4.9187
+    ],
+    [
+     -74.084,
+     4.653
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sea-route",
+   "kind": "route",
+   "route_kind": "voyage",
+   "label": "Liberating Expedition, 1820",
+   "line": [
+    [
+     -71.62,
+     -33.046
+    ],
+    [
+     -71.8455,
+     -32.2851
+    ],
+    [
+     -72.0672,
+     -31.5238
+    ],
+    [
+     -72.2853,
+     -30.7621
+    ],
+    [
+     -72.5,
+     -30.0
+    ],
+    [
+     -72.4134,
+     -29.1668
+    ],
+    [
+     -72.3282,
+     -28.3335
+    ],
+    [
+     -72.2443,
+     -27.5002
+    ],
+    [
+     -72.1617,
+     -26.6669
+    ],
+    [
+     -72.0803,
+     -25.8335
+    ],
+    [
+     -72.0,
+     -25.0
+    ],
+    [
+     -71.9141,
+     -24.1668
+    ],
+    [
+     -71.8292,
+     -23.3335
+    ],
+    [
+     -71.7455,
+     -22.5002
+    ],
+    [
+     -71.6627,
+     -21.6668
+    ],
+    [
+     -71.5809,
+     -20.8334
+    ],
+    [
+     -71.5,
+     -20.0
+    ],
+    [
+     -72.0842,
+     -19.3623
+    ],
+    [
+     -72.6638,
+     -18.7228
+    ],
+    [
+     -73.2391,
+     -18.0814
+    ],
+    [
+     -73.8102,
+     -17.4384
+    ],
+    [
+     -74.3772,
+     -16.7938
+    ],
+    [
+     -74.9405,
+     -16.1476
+    ],
+    [
+     -75.5,
+     -15.5
+    ],
+    [
+     -75.9353,
+     -15.0008
+    ],
+    [
+     -76.3686,
+     -14.5008
+    ],
+    [
+     -76.8,
+     -14.0
+    ],
+    [
+     -76.3,
+     -13.8
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "sucre-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Sucre's march to Quito, 1822",
+   "line": [
+    [
+     -79.887,
+     -2.19
+    ],
+    [
+     -79.5913,
+     -1.9934
+    ],
+    [
+     -79.2956,
+     -1.7967
+    ],
+    [
+     -79.0,
+     -1.6
+    ],
+    [
+     -78.65,
+     -1.67
+    ],
+    [
+     -78.6254,
+     -1.3798
+    ],
+    [
+     -78.6008,
+     -1.0896
+    ],
+    [
+     -78.5762,
+     -0.7994
+    ],
+    [
+     -78.5516,
+     -0.5092
+    ],
+    [
+     -78.527,
+     -0.219
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "upper-route",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Sucre to Upper Peru, 1825",
+   "line": [
+    [
+     -74.132,
+     -13.043
+    ],
+    [
+     -73.7738,
+     -13.1233
+    ],
+    [
+     -73.4153,
+     -13.203
+    ],
+    [
+     -73.0566,
+     -13.2823
+    ],
+    [
+     -72.6976,
+     -13.361
+    ],
+    [
+     -72.3384,
+     -13.4393
+    ],
+    [
+     -71.979,
+     -13.517
+    ],
+    [
+     -71.7089,
+     -13.7321
+    ],
+    [
+     -71.4384,
+     -13.947
+    ],
+    [
+     -71.1673,
+     -14.1615
+    ],
+    [
+     -70.8957,
+     -14.3757
+    ],
+    [
+     -70.6237,
+     -14.5896
+    ],
+    [
+     -70.351,
+     -14.8032
+    ],
+    [
+     -70.0779,
+     -15.0165
+    ],
+    [
+     -69.8042,
+     -15.2295
+    ],
+    [
+     -69.5299,
+     -15.4421
+    ],
+    [
+     -69.2551,
+     -15.6544
+    ],
+    [
+     -68.9797,
+     -15.8663
+    ],
+    [
+     -68.7037,
+     -16.0779
+    ],
+    [
+     -68.4272,
+     -16.2891
+    ],
+    [
+     -68.15,
+     -16.5
+    ],
+    [
+     -67.9352,
+     -16.7812
+    ],
+    [
+     -67.7198,
+     -17.0622
+    ],
+    [
+     -67.5037,
+     -17.3429
+    ],
+    [
+     -67.2869,
+     -17.6234
+    ],
+    [
+     -67.0695,
+     -17.9037
+    ],
+    [
+     -66.8514,
+     -18.1837
+    ],
+    [
+     -66.6325,
+     -18.4635
+    ],
+    [
+     -66.413,
+     -18.743
+    ],
+    [
+     -66.1928,
+     -19.0223
+    ],
+    [
+     -65.9718,
+     -19.3013
+    ],
+    [
+     -65.75,
+     -19.58
+    ],
+    [
+     -65.5041,
+     -19.3142
+    ],
+    [
+     -65.259,
+     -19.048
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "chile-held",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Patriot-held central Chile, 1817",
+   "area": [
+    [
+     -70.3733,
+     -32.9234
+    ],
+    [
+     -70.3434,
+     -33.5214
+    ],
+    [
+     -70.4452,
+     -33.6463
+    ],
+    [
+     -70.5521,
+     -33.6949
+    ],
+    [
+     -70.7334,
+     -33.6989
+    ],
+    [
+     -71.817,
+     -33.2595
+    ],
+    [
+     -71.927,
+     -33.1275
+    ],
+    [
+     -71.9275,
+     -32.9667
+    ],
+    [
+     -71.819,
+     -32.8341
+    ],
+    [
+     -71.704,
+     -32.7856
+    ],
+    [
+     -70.5821,
+     -32.7371
+    ],
+    [
+     -70.4293,
+     -32.8285
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "colombia-held",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Patriot-held New Granada, 1819",
+   "area": [
+    [
+     -73.8436,
+     4.3847
+    ],
+    [
+     -74.0365,
+     4.2964
+    ],
+    [
+     -74.2458,
+     4.3314
+    ],
+    [
+     -74.3991,
+     4.4777
+    ],
+    [
+     -74.4435,
+     4.6846
+    ],
+    [
+     -74.3635,
+     4.8806
+    ],
+    [
+     -73.7088,
+     5.6779
+    ],
+    [
+     -72.1557,
+     6.8248
+    ],
+    [
+     -71.9538,
+     6.8568
+    ],
+    [
+     -71.7667,
+     6.7751
+    ],
+    [
+     -71.6401,
+     6.5388
+    ],
+    [
+     -71.7129,
+     6.281
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  },
+  {
+   "id": "peru-held",
+   "kind": "region",
+   "region_kind": "extent",
+   "label": "Patriot-held Lima area, 1821",
+   "area": [
+    [
+     -76.9744,
+     -12.169
+    ],
+    [
+     -77.0581,
+     -12.1783
+    ],
+    [
+     -77.1102,
+     -12.1564
+    ],
+    [
+     -77.149,
+     -12.116
+    ],
+    [
+     -77.7277,
+     -11.1787
+    ],
+    [
+     -77.7425,
+     -11.0732
+    ],
+    [
+     -77.6747,
+     -10.99
+    ],
+    [
+     -77.5938,
+     -10.975
+    ],
+    [
+     -77.5186,
+     -11.0082
+    ],
+    [
+     -76.5758,
+     -11.8415
+    ],
+    [
+     -76.5704,
+     -11.9461
+    ],
+    [
+     -76.6195,
+     -12.0095
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "p"
+  }
+ ],
+ "steps": [
+  {
+   "id": "crisis-1808",
+   "title": "A kingdom without a king",
+   "time": "September 1808",
+   "narrative": "Napoleon forced the Bourbon monarchs to abdicate and the Peninsular War began, leaving the Spanish world with no accepted king. Spanish provinces formed juntas, and on 25 September 1808 a Supreme Central Junta of Spain and the Indies was created, with one seat for each overseas viceroyalty or captaincy general. Several large American cities were left without direct representation, and in 1809 Quito and Chuquisaca set up juntas that the authorities put down within the year. The empire was still intact on the map, divided into the viceroyalties of New Spain, Peru, New Granada and the Rio de la Plata.",
+   "date": {
+    "year": 1808,
+    "month": 9,
+    "end": {
+     "year": 1809,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -72.0,
+     -10.0
+    ],
+    "zoom": 2.5
+   },
+   "entities": [
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "empire in crisis",
+     "show": true
+    },
+    {
+     "name": "New Spain",
+     "wikidata": "Q170603",
+     "show": true
+    },
+    {
+     "name": "Viceroyalty of Peru",
+     "wikidata": "Q211435",
+     "show": true
+    },
+    {
+     "name": "Viceroyalty of New Granada",
+     "wikidata": "Q8965",
+     "show": true
+    },
+    {
+     "name": "Viceroyalty of the Rio de la Plata",
+     "wikidata": "Q210551",
+     "show": true
+    }
+   ],
+   "features": {
+    "quito": {
+     "active": true
+    },
+    "chuquisaca": {
+     "active": true
+    },
+    "mexico": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "juntas-1810",
+   "title": "Juntas and first declarations",
+   "time": "April 1810 - 1811",
+   "narrative": "The Junta Suprema de Caracas formed on 19 April 1810, and juntas followed in New Granada, Chile and the Rio de la Plata, all in the name of the deposed Ferdinand VII. The congresses of Venezuela and New Granada declared independence in 1811, as did Paraguay in May of that year. Elsewhere the movement faltered: in Mexico a coalition of peninsular merchants and officials stopped the junta movement early. Peru stayed strongly royalist, partly from rivalry with the Rio de la Plata, and regained formal control of Upper Peru for the duration of the wars.",
+   "date": {
+    "year": 1810,
+    "month": 4,
+    "end": {
+     "year": 1811,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -68.0,
+     -5.0
+    ],
+    "zoom": 2.9
+   },
+   "entities": [
+    {
+     "name": "First Republic of Venezuela",
+     "wikidata": "Q8935",
+     "role": "declared independence in 1811",
+     "show": false
+    },
+    {
+     "name": "United Provinces of New Granada",
+     "wikidata": "Q2249661",
+     "role": "New Granadan federation, 1810-1816",
+     "show": false
+    },
+    {
+     "name": "Viceroyalty of the Rio de la Plata",
+     "wikidata": "Q210551",
+     "show": true
+    },
+    {
+     "name": "Viceroyalty of Peru",
+     "wikidata": "Q211435",
+     "show": true
+    }
+   ],
+   "features": {
+    "caracas": {
+     "active": true
+    },
+    "buenos-aires": {
+     "active": true
+    },
+    "bogota": {
+     "active": true
+    },
+    "lima": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "civil-war",
+   "title": "Civil war: Hidalgo and the llaneros",
+   "time": "1810 - 1814",
+   "narrative": "Winning independence also involved civil war, and some historians hold that the wars began as localized civil wars between Patriots and Royalists. In Mexico the priest Miguel Hidalgo raised peasants of the Bajio; his forces massacred refuge-seekers at the Alhondiga de Granaditas in Guanajuato, and he was captured and executed in 1811, though resistance continued. In Venezuela Simon Bolivar proclaimed a war to the death, and the Spanish immigrant Jose Tomas Boves built an irregular royalist army of llaneros against the white landowners. Rural grievance and race, as much as loyalty, set the sides.",
+   "positions": {
+    "hidalgo": {
+     "at": [
+      -101.253,
+      21.016
+     ]
+    }
+   },
+   "notes": [
+    {
+     "at": [
+      -101.253,
+      22.544845
+     ],
+     "text": "Hidalgo's rising, captured 1811",
+     "kind": "event"
+    }
+   ],
+   "date": {
+    "year": 1810,
+    "month": 9,
+    "end": {
+     "year": 1814,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -85.0,
+     16.0
+    ],
+    "zoom": 3.4
+   },
+   "entities": [
+    {
+     "name": "New Spain",
+     "wikidata": "Q170603",
+     "show": true
+    },
+    {
+     "name": "Simon Bolivar",
+     "wikidata": "Q8605",
+     "role": "proclaimed the war to the death"
+    }
+   ],
+   "features": {
+    "guanajuato": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "restoration-1814",
+   "title": "Ferdinand restored, stalemate by 1815",
+   "time": "1814 - 1815",
+   "narrative": "Ferdinand VII returned to the throne in March 1814, repudiated the Constitution on 4 May and arrested liberal leaders. Spain now turned its main military effort toward South America. By 1815 the lines of royalist and patriot control were set and the war settled into stalemate: where royalists held the main towns, isolated guerrilla bands did most of the fighting for independence, such as those of Guadalupe Victoria in Puebla and Vicente Guerrero in Oaxaca, while Bolivar, Santander and Paez campaigned in the Orinoco basin and along the Caribbean coast.",
+   "positions": {
+    "hidalgo": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1814,
+    "month": 3,
+    "end": {
+     "year": 1815,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -75.0,
+     5.0
+    ],
+    "zoom": 3.0
+   },
+   "entities": [
+    {
+     "name": "Ferdinand VII of Spain",
+     "wikidata": "Q186256",
+     "role": "restored king"
+    },
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "show": true
+    }
+   ],
+   "features": {
+    "cusco": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  },
+  {
+   "id": "andes-1817",
+   "title": "San Martin crosses the Andes",
+   "time": "January 1817 - April 1818",
+   "narrative": "San Martin, governor of Cuyo, had built an army at Mendoza since 1814, after three campaigns by the Rio de la Plata armies were defeated in Upper Peru. In January 1817 he and Bernardo O'Higgins led the Army of the Andes over the mountains against the congress's wishes. The royalists were beaten at Chacabuco on 12 February 1817 and again at Maipu on 5 April 1818, and with the aid of a fleet under Thomas Cochrane Chile was secured. The Rio de la Plata had declared independence in 1816; Chile did so in 1818.",
+   "positions": {
+    "andes-army": {
+     "at": [
+      -70.651,
+      -33.438
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "andes-army",
+     "type": "march",
+     "path": [
+      [
+       -68.845,
+       -32.889
+      ],
+      [
+       -69.35,
+       -32.6
+      ],
+      [
+       -70.05,
+       -32.83
+      ],
+      [
+       -70.684,
+       -32.993
+      ],
+      [
+       -70.651,
+       -33.438
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1817,
+    "month": 1,
+    "end": {
+     "year": 1818,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -70.0,
+     -33.0
+    ],
+    "zoom": 5.8
+   },
+   "entities": [
+    {
+     "name": "United Provinces of the Rio de la Plata",
+     "wikidata": "Q738144",
+     "role": "declared independence in 1816",
+     "show": true
+    },
+    {
+     "name": "Jose de San Martin",
+     "wikidata": "Q134160",
+     "role": "commanded the Army of the Andes"
+    },
+    {
+     "name": "Battle of Chacabuco",
+     "wikidata": "Q1425658"
+    },
+    {
+     "name": "Battle of Maipu",
+     "wikidata": "Q1073849"
+    }
+   ],
+   "features": {
+    "andes-route": {
+     "active": true,
+     "line": [
+      [
+       -68.845,
+       -32.889
+      ],
+      [
+       -69.0979,
+       -32.7448
+      ],
+      [
+       -69.35,
+       -32.6
+      ],
+      [
+       -69.6995,
+       -32.7155
+      ],
+      [
+       -70.05,
+       -32.83
+      ],
+      [
+       -70.3667,
+       -32.9119
+      ],
+      [
+       -70.684,
+       -32.993
+      ],
+      [
+       -70.6675,
+       -33.2155
+      ],
+      [
+       -70.651,
+       -33.438
+      ]
+     ]
+    },
+    "chacabuco": {
+     "active": true
+    },
+    "maipu": {
+     "active": true
+    },
+    "santiago": {
+     "active": true
+    },
+    "mendoza": {
+     "active": true
+    },
+    "chile-held": {
+     "active": true,
+     "area": [
+      [
+       -70.3733,
+       -32.9234
+      ],
+      [
+       -70.3434,
+       -33.5214
+      ],
+      [
+       -70.4452,
+       -33.6463
+      ],
+      [
+       -70.5521,
+       -33.6949
+      ],
+      [
+       -70.7334,
+       -33.6989
+      ],
+      [
+       -71.817,
+       -33.2595
+      ],
+      [
+       -71.927,
+       -33.1275
+      ],
+      [
+       -71.9275,
+       -32.9667
+      ],
+      [
+       -71.819,
+       -32.8341
+      ],
+      [
+       -71.704,
+       -32.7856
+      ],
+      [
+       -70.5821,
+       -32.7371
+      ],
+      [
+       -70.4293,
+       -32.8285
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "bolivar-1819",
+   "title": "Bolivar crosses to New Granada",
+   "time": "June - August 1819",
+   "narrative": "After failed campaigns against Caracas, Bolivar planned in 1819 to cross the Andes and free New Granada. His army was a hasty mix of llanero guerrillas, New Granadan exiles under Santander and British recruits. Moving in the rainy season over flooded plains and passes of nearly 4,000 metres, he lost a quarter of the British Legion and many llaneros, yet by August held Bogota and its treasury; the battle of Boyaca was fought on 7 August. He then united the two regions as Gran Colombia.",
+   "positions": {
+    "andes-army": {
+     "state": "hidden"
+    },
+    "bolivar-army": {
+     "at": [
+      -74.084,
+      4.653
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bolivar-army",
+     "type": "march",
+     "path": [
+      [
+       -69.0,
+       7.3
+      ],
+      [
+       -71.5,
+       6.2
+      ],
+      [
+       -72.6,
+       5.9
+      ],
+      [
+       -73.4292,
+       5.45
+      ],
+      [
+       -74.084,
+       4.653
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1819,
+    "month": 6,
+    "end": {
+     "year": 1819,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -71.0,
+     6.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Simon Bolivar",
+     "wikidata": "Q8605",
+     "role": "led the crossing"
+    },
+    {
+     "name": "Gran Colombia",
+     "wikidata": "Q199821",
+     "role": "founded by the union",
+     "show": true
+    },
+    {
+     "name": "Battle of Boyaca",
+     "wikidata": "Q1150410"
+    }
+   ],
+   "features": {
+    "bolivar-route": {
+     "active": true,
+     "line": [
+      [
+       -69.0,
+       7.3
+      ],
+      [
+       -69.3131,
+       7.1632
+      ],
+      [
+       -69.6261,
+       7.0262
+      ],
+      [
+       -69.9388,
+       6.889
+      ],
+      [
+       -70.2514,
+       6.7516
+      ],
+      [
+       -70.5638,
+       6.614
+      ],
+      [
+       -70.8761,
+       6.4762
+      ],
+      [
+       -71.1881,
+       6.3382
+      ],
+      [
+       -71.5,
+       6.2
+      ],
+      [
+       -71.7751,
+       6.1252
+      ],
+      [
+       -72.0502,
+       6.0503
+      ],
+      [
+       -72.3251,
+       5.9752
+      ],
+      [
+       -72.6,
+       5.9
+      ],
+      [
+       -72.8765,
+       5.7501
+      ],
+      [
+       -73.1529,
+       5.6001
+      ],
+      [
+       -73.4292,
+       5.45
+      ],
+      [
+       -73.6476,
+       5.1844
+      ],
+      [
+       -73.8659,
+       4.9187
+      ],
+      [
+       -74.084,
+       4.653
+      ]
+     ]
+    },
+    "boyaca": {
+     "active": true
+    },
+    "bogota": {
+     "state": "captured",
+     "by": "p"
+    },
+    "colombia-held": {
+     "active": true,
+     "area": [
+      [
+       -73.8436,
+       4.3847
+      ],
+      [
+       -74.0365,
+       4.2964
+      ],
+      [
+       -74.2458,
+       4.3314
+      ],
+      [
+       -74.3991,
+       4.4777
+      ],
+      [
+       -74.4435,
+       4.6846
+      ],
+      [
+       -74.3635,
+       4.8806
+      ],
+      [
+       -73.7088,
+       5.6779
+      ],
+      [
+       -72.1557,
+       6.8248
+      ],
+      [
+       -71.9538,
+       6.8568
+      ],
+      [
+       -71.7667,
+       6.7751
+      ],
+      [
+       -71.6401,
+       6.5388
+      ],
+      [
+       -71.7129,
+       6.281
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "peru-sea-1820",
+   "title": "The Liberating Expedition sails to Peru",
+   "time": "August - October 1820",
+   "narrative": "After securing Chile, San Martin built a Pacific fleet; by mid-1820 it held eight warships and sixteen transports under Cochrane. It sailed from Valparaiso on 20 August 1820, and the army landed at Paracas on 7 September and took Pisco. San Martin hoped his presence would spark a Peruvian revolt and avoided battle, negotiating with Viceroy Pezuela without result. In late October the force moved to Huacho in northern Peru, where news came that Guayaquil had declared independence on 9 October.",
+   "positions": {
+    "bolivar-army": {
+     "state": "hidden"
+    },
+    "fleet": {
+     "at": [
+      -77.75,
+      -11.15
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "fleet",
+     "type": "sail",
+     "path": [
+      [
+       -71.62,
+       -33.046
+      ],
+      [
+       -72.5,
+       -30.0
+      ],
+      [
+       -72.0,
+       -25.0
+      ],
+      [
+       -71.5,
+       -20.0
+      ],
+      [
+       -75.5,
+       -15.5
+      ],
+      [
+       -76.8,
+       -14.0
+      ],
+      [
+       -76.3,
+       -13.8
+      ],
+      [
+       -76.8,
+       -13.2
+      ],
+      [
+       -77.6,
+       -12.3
+      ],
+      [
+       -77.9,
+       -11.5
+      ],
+      [
+       -77.75,
+       -11.15
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1820,
+    "month": 8,
+    "end": {
+     "year": 1820,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -76.0,
+     -19.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Jose de San Martin",
+     "wikidata": "Q134160",
+     "role": "led the expedition"
+    },
+    {
+     "name": "Viceroyalty of Peru",
+     "wikidata": "Q211435",
+     "show": true
+    }
+   ],
+   "features": {
+    "sea-route": {
+     "active": true,
+     "line": [
+      [
+       -71.62,
+       -33.046
+      ],
+      [
+       -71.8455,
+       -32.2851
+      ],
+      [
+       -72.0672,
+       -31.5238
+      ],
+      [
+       -72.2853,
+       -30.7621
+      ],
+      [
+       -72.5,
+       -30.0
+      ],
+      [
+       -72.4134,
+       -29.1668
+      ],
+      [
+       -72.3282,
+       -28.3335
+      ],
+      [
+       -72.2443,
+       -27.5002
+      ],
+      [
+       -72.1617,
+       -26.6669
+      ],
+      [
+       -72.0803,
+       -25.8335
+      ],
+      [
+       -72.0,
+       -25.0
+      ],
+      [
+       -71.9141,
+       -24.1668
+      ],
+      [
+       -71.8292,
+       -23.3335
+      ],
+      [
+       -71.7455,
+       -22.5002
+      ],
+      [
+       -71.6627,
+       -21.6668
+      ],
+      [
+       -71.5809,
+       -20.8334
+      ],
+      [
+       -71.5,
+       -20.0
+      ],
+      [
+       -72.0842,
+       -19.3623
+      ],
+      [
+       -72.6638,
+       -18.7228
+      ],
+      [
+       -73.2391,
+       -18.0814
+      ],
+      [
+       -73.8102,
+       -17.4384
+      ],
+      [
+       -74.3772,
+       -16.7938
+      ],
+      [
+       -74.9405,
+       -16.1476
+      ],
+      [
+       -75.5,
+       -15.5
+      ],
+      [
+       -75.9353,
+       -15.0008
+      ],
+      [
+       -76.3686,
+       -14.5008
+      ],
+      [
+       -76.8,
+       -14.0
+      ],
+      [
+       -76.3,
+       -13.8
+      ],
+      [
+       -76.8,
+       -13.2
+      ],
+      [
+       -77.2007,
+       -12.7503
+      ],
+      [
+       -77.6,
+       -12.3
+      ],
+      [
+       -77.9,
+       -11.5
+      ],
+      [
+       -77.75,
+       -11.15
+      ]
+     ]
+    },
+    "pisco": {
+     "active": true
+    },
+    "huacho": {
+     "active": true
+    },
+    "guayaquil": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "mexico-1821",
+   "title": "Iguala: Mexico and Central America",
+   "time": "January - September 1821",
+   "narrative": "In New Spain conservative and liberal royalist leaders joined behind Agustin de Iturbide, who had been sent against Guerrero's guerrillas. His Plan of Iguala offered independence under Ferdinand VII or another Bourbon, with the Church's privileges kept and equality for all New Spaniards. Guadalupe Victoria joined, and on 1 March Iturbide was proclaimed head of a new Army of the Three Guarantees. The Treaty of Cordoba with the new Spanish chief Juan O'Donoju followed, and Central America declared independence at Guatemala City on 15 September 1821.",
+   "positions": {
+    "fleet": {
+     "state": "hidden"
+    },
+    "iguala-army": {
+     "at": [
+      -99.538,
+      18.347
+     ]
+    }
+   },
+   "date": {
+    "year": 1821,
+    "month": 1,
+    "end": {
+     "year": 1821,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -95.0,
+     17.5
+    ],
+    "zoom": 4.4
+   },
+   "entities": [
+    {
+     "name": "New Spain",
+     "wikidata": "Q170603",
+     "show": true
+    },
+    {
+     "name": "Agustin de Iturbide",
+     "wikidata": "Q133808",
+     "role": "led the Army of the Three Guarantees"
+    },
+    {
+     "name": "Army of the Three Guarantees",
+     "wikidata": "Q681113"
+    },
+    {
+     "name": "First Mexican Empire",
+     "wikidata": "Q285658",
+     "role": "the monarchy outlined in the Plan of Iguala",
+     "show": false
+    }
+   ],
+   "features": {
+    "iguala": {
+     "active": true
+    },
+    "mexico": {
+     "active": true
+    },
+    "veracruz": {
+     "active": true,
+     "state": "contested"
+    },
+    "guatemala": {
+     "active": true,
+     "state": "founded"
+    }
+   }
+  },
+  {
+   "id": "carabobo-1821",
+   "title": "Carabobo secures Venezuela",
+   "time": "January - June 1821",
+   "narrative": "Royalist cohesion in Venezuela weakened as units deserted, and the truce of November 1820 broke down after Maracaibo declared for Gran Colombia on 28 January 1821. Bolivar returned in April with an army of 7,000 from New Granada. At the Battle of Carabobo on 24 June the Gran Colombian forces decisively defeated the royalists. Venezuela was assured except Puerto Cabello, and Bolivar could turn to Quito and southern New Granada.",
+   "positions": {
+    "iguala-army": {
+     "state": "hidden"
+    },
+    "bolivar-army": {
+     "at": [
+      -68.1657,
+      10.0045
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "bolivar-army",
+     "type": "march",
+     "path": [
+      [
+       -74.084,
+       4.653
+      ],
+      [
+       -72.0,
+       7.5
+      ],
+      [
+       -70.2,
+       8.6
+      ],
+      [
+       -68.6,
+       9.66
+      ],
+      [
+       -68.1657,
+       10.0045
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1821,
+    "month": 1,
+    "end": {
+     "year": 1821,
+     "month": 6
+    }
+   },
+   "camera": {
+    "center": [
+     -70.0,
+     8.0
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "Gran Colombia",
+     "wikidata": "Q199821",
+     "show": true
+    },
+    {
+     "name": "Simon Bolivar",
+     "wikidata": "Q8605",
+     "role": "commanded the army"
+    },
+    {
+     "name": "Battle of Carabobo",
+     "wikidata": "Q388210"
+    }
+   ],
+   "features": {
+    "bolivar-route": {
+     "line": [
+      [
+       -69.0,
+       7.3
+      ],
+      [
+       -69.3131,
+       7.1632
+      ],
+      [
+       -69.6261,
+       7.0262
+      ],
+      [
+       -69.9388,
+       6.889
+      ],
+      [
+       -70.2514,
+       6.7516
+      ],
+      [
+       -70.5638,
+       6.614
+      ],
+      [
+       -70.8761,
+       6.4762
+      ],
+      [
+       -71.1881,
+       6.3382
+      ],
+      [
+       -71.5,
+       6.2
+      ],
+      [
+       -71.7751,
+       6.1252
+      ],
+      [
+       -72.0502,
+       6.0503
+      ],
+      [
+       -72.3251,
+       5.9752
+      ],
+      [
+       -72.6,
+       5.9
+      ],
+      [
+       -72.8765,
+       5.7501
+      ],
+      [
+       -73.1529,
+       5.6001
+      ],
+      [
+       -73.4292,
+       5.45
+      ],
+      [
+       -73.6476,
+       5.1844
+      ],
+      [
+       -73.8659,
+       4.9187
+      ],
+      [
+       -74.084,
+       4.653
+      ],
+      [
+       -73.8765,
+       4.938
+      ],
+      [
+       -73.6689,
+       5.223
+      ],
+      [
+       -73.461,
+       5.5079
+      ],
+      [
+       -73.253,
+       5.7927
+      ],
+      [
+       -73.0448,
+       6.0775
+      ],
+      [
+       -72.8363,
+       6.3622
+      ],
+      [
+       -72.6276,
+       6.6468
+      ],
+      [
+       -72.4186,
+       6.9313
+      ],
+      [
+       -72.2095,
+       7.2157
+      ],
+      [
+       -72.0,
+       7.5
+      ],
+      [
+       -71.7007,
+       7.6839
+      ],
+      [
+       -71.4011,
+       7.8675
+      ],
+      [
+       -71.1012,
+       8.051
+      ],
+      [
+       -70.8011,
+       8.2342
+      ],
+      [
+       -70.5007,
+       8.4172
+      ],
+      [
+       -70.2,
+       8.6
+      ],
+      [
+       -69.934,
+       8.7771
+      ],
+      [
+       -69.6677,
+       8.9541
+      ],
+      [
+       -69.4012,
+       9.1309
+      ],
+      [
+       -69.1344,
+       9.3074
+      ],
+      [
+       -68.8673,
+       9.4838
+      ],
+      [
+       -68.6,
+       9.66
+      ],
+      [
+       -68.383,
+       9.8323
+      ],
+      [
+       -68.1657,
+       10.0045
+      ]
+     ]
+    },
+    "carabobo": {
+     "active": true
+    },
+    "maracaibo": {
+     "active": true
+    },
+    "caracas": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "lima-1821",
+   "title": "Lima abandoned, San Martin Protector",
+   "time": "July 1821",
+   "narrative": "Viceroy Pezuela had been deposed by Jose de la Serna on 29 January 1821; two months later San Martin sailed his army to Ancon, closer to Lima, and talks again failed because La Serna insisted on the unity of the Spanish monarchy. On 8 July the royal army left Lima for the highlands, making Cuzco the new capital of the viceroyalty. San Martin entered Lima on 12 July and was declared Protector of the country on 28 July. The royalists still held the Andean highlands.",
+   "positions": {
+    "sanmartin-army": {
+     "at": [
+      -77.031,
+      -12.046
+     ]
+    },
+    "royal-army": {
+     "at": [
+      -71.979,
+      -13.517
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sanmartin-army",
+     "type": "march",
+     "path": [
+      [
+       -77.175,
+       -11.775
+      ],
+      [
+       -77.031,
+       -12.046
+      ]
+     ]
+    },
+    {
+     "unit": "royal-army",
+     "type": "retreat",
+     "path": [
+      [
+       -77.031,
+       -12.046
+      ],
+      [
+       -75.2,
+       -12.07
+      ],
+      [
+       -73.4,
+       -13.65
+      ],
+      [
+       -71.979,
+       -13.517
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1821,
+    "month": 7,
+    "end": {
+     "year": 1821,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -75.0,
+     -12.5
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Jose de San Martin",
+     "wikidata": "Q134160",
+     "role": "Protector of Peru"
+    },
+    {
+     "name": "Viceroyalty of Peru",
+     "wikidata": "Q211435",
+     "show": true
+    }
+   ],
+   "features": {
+    "lima": {
+     "state": "captured",
+     "by": "p"
+    },
+    "callao": {
+     "active": true,
+     "state": "contested"
+    },
+    "peru-held": {
+     "active": true,
+     "area": [
+      [
+       -76.9744,
+       -12.169
+      ],
+      [
+       -77.0581,
+       -12.1783
+      ],
+      [
+       -77.1102,
+       -12.1564
+      ],
+      [
+       -77.149,
+       -12.116
+      ],
+      [
+       -77.7277,
+       -11.1787
+      ],
+      [
+       -77.7425,
+       -11.0732
+      ],
+      [
+       -77.6747,
+       -10.99
+      ],
+      [
+       -77.5938,
+       -10.975
+      ],
+      [
+       -77.5186,
+       -11.0082
+      ],
+      [
+       -76.5758,
+       -11.8415
+      ],
+      [
+       -76.5704,
+       -11.9461
+      ],
+      [
+       -76.6195,
+       -12.0095
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "quito-1822",
+   "title": "Sucre takes Quito; the Guayaquil meeting",
+   "time": "May - July 1822",
+   "narrative": "To bring the Presidency of Quito into Gran Colombia, Bolivar sent Sucre with supplies and an army to Guayaquil in February 1821. A year passed without taking Quito and a ninety-day armistice followed in November. At Pichincha on 24 May 1822 Sucre's forces finally conquered the city. Bolivar and San Martin then met at Guayaquil on 26 and 27 July, after which San Martin decided to retire from the scene.",
+   "positions": {
+    "sanmartin-army": {
+     "state": "hidden"
+    },
+    "royal-army": {
+     "state": "hidden"
+    },
+    "sucre-army": {
+     "at": [
+      -78.527,
+      -0.219
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sucre-army",
+     "type": "march",
+     "path": [
+      [
+       -79.887,
+       -2.19
+      ],
+      [
+       -79.0,
+       -1.6
+      ],
+      [
+       -78.65,
+       -1.67
+      ],
+      [
+       -78.527,
+       -0.219
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1822,
+    "month": 5,
+    "end": {
+     "year": 1822,
+     "month": 7
+    }
+   },
+   "camera": {
+    "center": [
+     -78.5,
+     -1.5
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Gran Colombia",
+     "wikidata": "Q199821",
+     "show": true
+    },
+    {
+     "name": "Battle of Pichincha",
+     "wikidata": "Q1402751"
+    },
+    {
+     "name": "Simon Bolivar",
+     "wikidata": "Q8605"
+    },
+    {
+     "name": "Jose de San Martin",
+     "wikidata": "Q134160"
+    }
+   ],
+   "features": {
+    "sucre-route": {
+     "active": true,
+     "line": [
+      [
+       -79.887,
+       -2.19
+      ],
+      [
+       -79.5913,
+       -1.9934
+      ],
+      [
+       -79.2956,
+       -1.7967
+      ],
+      [
+       -79.0,
+       -1.6
+      ],
+      [
+       -78.65,
+       -1.67
+      ],
+      [
+       -78.6254,
+       -1.3798
+      ],
+      [
+       -78.6008,
+       -1.0896
+      ],
+      [
+       -78.5762,
+       -0.7994
+      ],
+      [
+       -78.5516,
+       -0.5092
+      ],
+      [
+       -78.527,
+       -0.219
+      ]
+     ]
+    },
+    "quito": {
+     "active": true,
+     "state": "captured",
+     "by": "p"
+    },
+    "pichincha": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ayacucho-1824",
+   "title": "The royalists divided; Ayacucho",
+   "time": "1824 - 9 December 1824",
+   "narrative": "For two years armies of Argentine, Chilean, Colombian and Peruvian patriots were destroyed trying to break into the royalist Andes of Peru and Upper Peru. A Peruvian congress then made Bolivar head of the patriot forces. A quarrel between La Serna and General Pedro Olaneta, an extension of the Liberal Triennium, cost La Serna half his best army by early 1824. Bolivar moved to Jauja in May to face Jose de Canterac, who was isolated at Junin on 6 August. The veteran, mainly Colombian combined army then destroyed La Serna's numerically superior but mostly raw force at Ayacucho on 9 December 1824.",
+   "positions": {
+    "sucre-army": {
+     "state": "hidden"
+    },
+    "patriot-army": {
+     "at": [
+      -74.132,
+      -13.043
+     ]
+    },
+    "royal-army": {
+     "at": [
+      -74.132,
+      -13.043
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "patriot-army",
+     "type": "march",
+     "path": [
+      [
+       -75.5,
+       -11.775
+      ],
+      [
+       -74.132,
+       -13.043
+      ]
+     ]
+    },
+    {
+     "unit": "royal-army",
+     "type": "advance",
+     "path": [
+      [
+       -71.979,
+       -13.517
+      ],
+      [
+       -73.4,
+       -13.65
+      ],
+      [
+       -74.132,
+       -13.043
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1824,
+    "month": 1,
+    "end": {
+     "year": 1824,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -74.0,
+     -13.0
+    ],
+    "zoom": 5.6
+   },
+   "entities": [
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "royal army under La Serna",
+     "show": true
+    },
+    {
+     "name": "Battle of Ayacucho",
+     "wikidata": "Q934157"
+    },
+    {
+     "name": "Simon Bolivar",
+     "wikidata": "Q8605",
+     "role": "head of patriot forces"
+    }
+   ],
+   "features": {
+    "ayacucho": {
+     "active": true
+    },
+    "cusco": {
+     "state": "held"
+    }
+   }
+  },
+  {
+   "id": "upper-peru-1825",
+   "title": "Upper Peru becomes Bolivia",
+   "time": "April - August 1825",
+   "narrative": "After Ayacucho the only significant royalist area left on the continent was highland Upper Peru. Its troops under Olaneta surrendered after he was killed at Tumusla in April 1825, fighting 300 of his own soldiers who had revolted under Colonel Medinacelli. Bolivar leaned toward keeping Upper Peru joined to Peru, but its leaders, many of them former royalists, met in a congress under Sucre and supported independence. Bolivar left the decision to Sucre, who proclaimed Upper Peru's independence in the city now named after him on 6 August, ending the main wars.",
+   "positions": {
+    "patriot-army": {
+     "at": [
+      -65.259,
+      -19.048
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "patriot-army",
+     "type": "march",
+     "path": [
+      [
+       -74.132,
+       -13.043
+      ],
+      [
+       -71.979,
+       -13.517
+      ],
+      [
+       -68.15,
+       -16.5
+      ],
+      [
+       -65.75,
+       -19.58
+      ],
+      [
+       -65.259,
+       -19.048
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1825,
+    "month": 4,
+    "end": {
+     "year": 1825,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -68.0,
+     -16.0
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Upper Peru",
+     "wikidata": "Q769269",
+     "role": "became independent",
+     "show": true
+    },
+    {
+     "name": "Simon Bolivar",
+     "wikidata": "Q8605"
+    }
+   ],
+   "features": {
+    "tumusla": {
+     "active": true
+    },
+    "sucre-city": {
+     "active": true,
+     "state": "founded"
+    },
+    "upper-route": {
+     "active": true,
+     "line": [
+      [
+       -74.132,
+       -13.043
+      ],
+      [
+       -73.7738,
+       -13.1233
+      ],
+      [
+       -73.4153,
+       -13.203
+      ],
+      [
+       -73.0566,
+       -13.2823
+      ],
+      [
+       -72.6976,
+       -13.361
+      ],
+      [
+       -72.3384,
+       -13.4393
+      ],
+      [
+       -71.979,
+       -13.517
+      ],
+      [
+       -71.7089,
+       -13.7321
+      ],
+      [
+       -71.4384,
+       -13.947
+      ],
+      [
+       -71.1673,
+       -14.1615
+      ],
+      [
+       -70.8957,
+       -14.3757
+      ],
+      [
+       -70.6237,
+       -14.5896
+      ],
+      [
+       -70.351,
+       -14.8032
+      ],
+      [
+       -70.0779,
+       -15.0165
+      ],
+      [
+       -69.8042,
+       -15.2295
+      ],
+      [
+       -69.5299,
+       -15.4421
+      ],
+      [
+       -69.2551,
+       -15.6544
+      ],
+      [
+       -68.9797,
+       -15.8663
+      ],
+      [
+       -68.7037,
+       -16.0779
+      ],
+      [
+       -68.4272,
+       -16.2891
+      ],
+      [
+       -68.15,
+       -16.5
+      ],
+      [
+       -67.9352,
+       -16.7812
+      ],
+      [
+       -67.7198,
+       -17.0622
+      ],
+      [
+       -67.5037,
+       -17.3429
+      ],
+      [
+       -67.2869,
+       -17.6234
+      ],
+      [
+       -67.0695,
+       -17.9037
+      ],
+      [
+       -66.8514,
+       -18.1837
+      ],
+      [
+       -66.6325,
+       -18.4635
+      ],
+      [
+       -66.413,
+       -18.743
+      ],
+      [
+       -66.1928,
+       -19.0223
+      ],
+      [
+       -65.9718,
+       -19.3013
+      ],
+      [
+       -65.75,
+       -19.58
+      ],
+      [
+       -65.5041,
+       -19.3142
+      ],
+      [
+       -65.259,
+       -19.048
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "last-bastions",
+   "title": "Last royalist holdouts, 1825 - 1833",
+   "time": "1825 - 1833",
+   "narrative": "Spanish coastal forts at Veracruz, Callao and Chiloe held out until 1825-26. Royalist guerrillas kept operating in several countries: Colonel Jose Arizabalo began an irregular war with Venezuelan guerrillas in 1827, Brigadier Isidro Barradas led the last regular attempt to retake Mexico in 1829 (the Battle of Tampico), and the Pincheira brothers' royalist band in Patagonia was defeated in 1832. With the Holy Alliance fading and Ferdinand VII's death on 29 September 1833, Spain gave up reconquest.",
+   "positions": {
+    "patriot-army": {
+     "state": "hidden"
+    }
+   },
+   "date": {
+    "year": 1825,
+    "month": 9,
+    "end": {
+     "year": 1833,
+     "month": 9
+    }
+   },
+   "camera": {
+    "center": [
+     -80.0,
+     -10.0
+    ],
+    "zoom": 2.6
+   },
+   "entities": [
+    {
+     "name": "Spanish Empire",
+     "wikidata": "Q80702",
+     "role": "gave up reconquest",
+     "show": true
+    },
+    {
+     "name": "Ferdinand VII of Spain",
+     "wikidata": "Q186256",
+     "role": "died 1833"
+    }
+   ],
+   "features": {
+    "callao": {
+     "state": "held"
+    },
+    "ancud": {
+     "active": true,
+     "state": "held"
+    },
+    "veracruz": {
+     "state": "held"
+    },
+    "tampico": {
+     "active": true,
+     "state": "contested"
+    }
+   }
+  }
+ ]
+}

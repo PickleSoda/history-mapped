@@ -1,0 +1,2572 @@
+{
+ "schema": 3,
+ "slug": "mexican-revolution",
+ "kind": "war",
+ "entity": {
+  "name": "Mexican Revolution",
+  "wikidata": "Q214426"
+ },
+ "title": "Mexican Revolution, 1910-1920",
+ "date_label": "1910-1920",
+ "year": 1910,
+ "period": {
+  "start": {
+   "year": 1910,
+   "month": 10
+  },
+  "end": {
+   "year": 1920,
+   "month": 12
+  }
+ },
+ "camera": {
+  "center": [
+   -102.0,
+   24.0
+  ],
+  "zoom": 4.2
+ },
+ "intro": "The Mexican Revolution was a long series of regional armed conflicts that ran from 20 November 1910 to 1 December 1920 and destroyed the Federal Army that had upheld the regime of Porfirio Diaz. It began when Francisco Madero called a revolt against Diaz, and it was carried on by the armies of Pancho Villa in the north, Emiliano Zapata in Morelos, and later Venustiano Carranza and Alvaro Obregon. The victors turned on each other after 1914, and the northern Constitutionalists prevailed and wrote the present constitution. Foreign powers, above all the United States, took part. Around one million people died, mostly non-combatants, by one estimate; other estimates run higher. Follow the armies from the northern border to Morelos, the capital and the south.",
+ "outcome": "The Constitutionalists won; Diaz fell in 1911, Madero, Huerta, Zapata and Carranza were removed or killed, and Obregon was elected president in October 1920.",
+ "uncertainty": "Every march, the extent of Zapatista Morelos and of the Constitutionalist north, and the Columbus-Parral track are reconstructions, not traced lines. Carranza's 1913 headquarters at Saltillo and the first stage of his 1920 flight, as far as Puebla, are also reconstructed. The Battle of Celaya is dated 6-15 April 1915, though its second engagement is given as 15-16 April. Carranza died in an ambush in 1920, perhaps an assassination, but also possibly by suicide. Estimates of the dead vary: around one million, mostly non-combatants; perhaps 1.5 million; and 1.7 to 2.7 million Mexican deaths, civilian and military, of whom 700,000 to 1,117,000 were civilians on the 2.7 million figure.",
+ "legend": [
+  {
+   "swatch": "#b91c1c",
+   "label": "Army march (reconstructed)",
+   "style": "line"
+  },
+  {
+   "swatch": "#16a34a",
+   "label": "Zapatista Morelos (approximate)",
+   "style": "fill"
+  },
+  {
+   "swatch": "#2563eb",
+   "label": "Constitutionalist north (approximate)",
+   "style": "fill"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Mexican Revolution - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mexican_Revolution",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Ciudad Juárez (1911) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Ciudad_Juárez_(1911)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Zacatecas (1914) - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Zacatecas_(1914)",
+   "kind": "web"
+  },
+  {
+   "title": "Battle of Celaya - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Celaya",
+   "kind": "web"
+  },
+  {
+   "title": "Pancho Villa Expedition - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pancho_Villa_Expedition",
+   "kind": "web"
+  },
+  {
+   "title": "Plan of Agua Prieta - Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Plan_of_Agua_Prieta",
+   "kind": "web"
+  }
+ ],
+ "sides": [
+  {
+   "id": "federal",
+   "name": "Federal Army",
+   "color": "#6b7280"
+  },
+  {
+   "id": "madero",
+   "name": "Maderistas and Orozquistas",
+   "color": "#d97706"
+  },
+  {
+   "id": "zapata",
+   "name": "Zapatistas",
+   "color": "#16a34a"
+  },
+  {
+   "id": "villa",
+   "name": "Villistas",
+   "color": "#b91c1c"
+  },
+  {
+   "id": "const",
+   "name": "Constitutionalists",
+   "color": "#2563eb"
+  },
+  {
+   "id": "us",
+   "name": "United States",
+   "color": "#7c3aed"
+  }
+ ],
+ "units": [
+  {
+   "id": "federales",
+   "side": "federal",
+   "kind": "army",
+   "label": "Federal Army"
+  },
+  {
+   "id": "maderistas",
+   "side": "madero",
+   "kind": "army",
+   "label": "Orozco and Villa's column"
+  },
+  {
+   "id": "orozquistas",
+   "side": "madero",
+   "kind": "army",
+   "label": "Orozco's rebels"
+  },
+  {
+   "id": "zapatistas",
+   "side": "zapata",
+   "kind": "army",
+   "label": "Army of the South"
+  },
+  {
+   "id": "villistas",
+   "side": "villa",
+   "kind": "army",
+   "label": "Division of the North"
+  },
+  {
+   "id": "obregonistas",
+   "side": "const",
+   "kind": "army",
+   "label": "Obregon's army"
+  },
+  {
+   "id": "carranza",
+   "side": "const",
+   "kind": "commander",
+   "label": "Carranza"
+  },
+  {
+   "id": "sonorans",
+   "side": "const",
+   "kind": "army",
+   "label": "Sonoran rebels"
+  },
+  {
+   "id": "usforce",
+   "side": "us",
+   "kind": "expedition",
+   "label": "US forces"
+  }
+ ],
+ "features": [
+  {
+   "id": "mexico-city",
+   "kind": "city",
+   "label": "Mexico City",
+   "at": [
+    -99.133,
+    19.433
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mexico City",
+    "wikidata": "Q1489"
+   }
+  },
+  {
+   "id": "chihuahua",
+   "kind": "city",
+   "label": "Chihuahua",
+   "at": [
+    -106.077,
+    28.637
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chihuahua"
+   }
+  },
+  {
+   "id": "mexicali",
+   "kind": "city",
+   "label": "Mexicali",
+   "at": [
+    -115.475,
+    32.639
+   ],
+   "active": false,
+   "entity": {
+    "name": "Mexicali"
+   }
+  },
+  {
+   "id": "saltillo",
+   "kind": "city",
+   "label": "Saltillo",
+   "at": [
+    -100.993,
+    25.423
+   ],
+   "active": false,
+   "entity": {
+    "name": "Saltillo"
+   }
+  },
+  {
+   "id": "hermosillo",
+   "kind": "city",
+   "label": "Hermosillo",
+   "at": [
+    -110.969,
+    29.095
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hermosillo"
+   }
+  },
+  {
+   "id": "veracruz",
+   "kind": "port",
+   "label": "Veracruz",
+   "at": [
+    -96.138,
+    19.2
+   ],
+   "active": false,
+   "entity": {
+    "name": "Veracruz"
+   }
+  },
+  {
+   "id": "torreon",
+   "kind": "city",
+   "label": "Torreon",
+   "at": [
+    -103.411,
+    25.543
+   ],
+   "active": false,
+   "entity": {
+    "name": "Torreón"
+   }
+  },
+  {
+   "id": "zacatecas-city",
+   "kind": "city",
+   "label": "Zacatecas",
+   "at": [
+    -102.572,
+    22.775
+   ],
+   "active": false,
+   "entity": {
+    "name": "Zacatecas"
+   }
+  },
+  {
+   "id": "aguascalientes",
+   "kind": "city",
+   "label": "Aguascalientes",
+   "at": [
+    -102.297,
+    21.88
+   ],
+   "active": false,
+   "entity": {
+    "name": "Aguascalientes"
+   }
+  },
+  {
+   "id": "columbus",
+   "kind": "town",
+   "label": "Columbus",
+   "at": [
+    -107.64,
+    31.833
+   ],
+   "active": false,
+   "entity": {
+    "name": "Columbus"
+   }
+  },
+  {
+   "id": "parral",
+   "kind": "town",
+   "label": "Parral",
+   "at": [
+    -105.667,
+    26.929
+   ],
+   "active": false,
+   "entity": {
+    "name": "Hidalgo del Parral"
+   }
+  },
+  {
+   "id": "agua-prieta",
+   "kind": "town",
+   "label": "Agua Prieta",
+   "at": [
+    -109.546,
+    31.327
+   ],
+   "active": false,
+   "entity": {
+    "name": "Agua Prieta"
+   }
+  },
+  {
+   "id": "cuautla",
+   "kind": "town",
+   "label": "Cuautla",
+   "at": [
+    -98.944,
+    18.816
+   ],
+   "active": false,
+   "entity": {
+    "name": "Cuautla"
+   }
+  },
+  {
+   "id": "anenecuilco",
+   "kind": "village",
+   "label": "Anenecuilco",
+   "at": [
+    -98.981,
+    18.779
+   ],
+   "active": false,
+   "entity": {
+    "name": "Anenecuilco"
+   }
+  },
+  {
+   "id": "chinameca",
+   "kind": "town",
+   "label": "Chinameca",
+   "at": [
+    -98.998,
+    18.624
+   ],
+   "active": false,
+   "entity": {
+    "name": "Chinameca"
+   }
+  },
+  {
+   "id": "juarez-battle",
+   "kind": "site",
+   "label": "Ciudad Juarez, 1911",
+   "at": [
+    -106.483,
+    31.739
+   ],
+   "entity": {
+    "name": "First Battle of Ciudad Juárez",
+    "wikidata": "Q4870757"
+   },
+   "active": false
+  },
+  {
+   "id": "celaya",
+   "kind": "site",
+   "label": "Celaya, 1915",
+   "at": [
+    -100.814,
+    20.522
+   ],
+   "entity": {
+    "name": "Battle of Celaya",
+    "wikidata": "Q8244123"
+   },
+   "active": false
+  },
+  {
+   "id": "ciudadela",
+   "kind": "site",
+   "label": "Ciudadela, 1913",
+   "at": [
+    -99.144444,
+    19.429403
+   ],
+   "entity": {
+    "name": "Ciudadela"
+   },
+   "active": false
+  },
+  {
+   "id": "route-north11",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Maderista march on Ciudad Juarez, 1911",
+   "line": [
+    [
+     -106.077,
+     28.637
+    ],
+    [
+     -106.1074,
+     28.9778
+    ],
+    [
+     -106.1381,
+     29.3185
+    ],
+    [
+     -106.1689,
+     29.6593
+    ],
+    [
+     -106.2,
+     30.0
+    ],
+    [
+     -106.2558,
+     30.3478
+    ],
+    [
+     -106.312,
+     30.6957
+    ],
+    [
+     -106.3686,
+     31.0435
+    ],
+    [
+     -106.4256,
+     31.3912
+    ],
+    [
+     -106.483,
+     31.739
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-villa14",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Division of the North to Zacatecas, 1914",
+   "line": [
+    [
+     -106.077,
+     28.637
+    ],
+    [
+     -105.8108,
+     28.3654
+    ],
+    [
+     -105.546,
+     28.0933
+    ],
+    [
+     -105.2826,
+     27.8207
+    ],
+    [
+     -105.0204,
+     27.5476
+    ],
+    [
+     -104.7596,
+     27.2741
+    ],
+    [
+     -104.5,
+     27.0
+    ],
+    [
+     -104.28,
+     26.7093
+    ],
+    [
+     -104.0611,
+     26.4182
+    ],
+    [
+     -103.8433,
+     26.1268
+    ],
+    [
+     -103.6266,
+     25.8351
+    ],
+    [
+     -103.411,
+     25.543
+    ],
+    [
+     -103.2822,
+     25.2074
+    ],
+    [
+     -103.1541,
+     24.8717
+    ],
+    [
+     -103.0267,
+     24.5359
+    ],
+    [
+     -102.9,
+     24.2
+    ],
+    [
+     -102.8338,
+     23.9151
+    ],
+    [
+     -102.7679,
+     23.6301
+    ],
+    [
+     -102.7024,
+     23.3451
+    ],
+    [
+     -102.637,
+     23.0601
+    ],
+    [
+     -102.572,
+     22.775
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-flight14",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Carranza's withdrawal to Veracruz, 1914",
+   "line": [
+    [
+     -99.133,
+     19.433
+    ],
+    [
+     -98.8663,
+     19.3167
+    ],
+    [
+     -98.6,
+     19.2
+    ],
+    [
+     -98.3989,
+     19.1221
+    ],
+    [
+     -98.198,
+     19.044
+    ],
+    [
+     -97.8987,
+     19.0631
+    ],
+    [
+     -97.5994,
+     19.0818
+    ],
+    [
+     -97.3,
+     19.1
+    ],
+    [
+     -97.0096,
+     19.1257
+    ],
+    [
+     -96.7192,
+     19.1509
+    ],
+    [
+     -96.4286,
+     19.1757
+    ],
+    [
+     -96.138,
+     19.2
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-celaya",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Obregon's march to Celaya, 1915",
+   "line": [
+    [
+     -99.133,
+     19.433
+    ],
+    [
+     -99.3662,
+     19.6667
+    ],
+    [
+     -99.6,
+     19.9
+    ],
+    [
+     -99.9026,
+     20.0563
+    ],
+    [
+     -100.2058,
+     20.212
+    ],
+    [
+     -100.5096,
+     20.3673
+    ],
+    [
+     -100.814,
+     20.522
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-pun",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "US punitive expedition, 1916",
+   "line": [
+    [
+     -107.64,
+     31.833
+    ],
+    [
+     -107.7028,
+     31.5405
+    ],
+    [
+     -107.7651,
+     31.2479
+    ],
+    [
+     -107.8271,
+     30.9553
+    ],
+    [
+     -107.8888,
+     30.6627
+    ],
+    [
+     -107.95,
+     30.37
+    ],
+    [
+     -107.798,
+     30.0363
+    ],
+    [
+     -107.647,
+     29.7025
+    ],
+    [
+     -107.497,
+     29.3685
+    ],
+    [
+     -107.348,
+     29.0343
+    ],
+    [
+     -107.2,
+     28.7
+    ],
+    [
+     -106.9733,
+     28.4256
+    ],
+    [
+     -106.7477,
+     28.1507
+    ],
+    [
+     -106.5233,
+     27.8755
+    ],
+    [
+     -106.3,
+     27.6
+    ],
+    [
+     -106.0881,
+     27.3767
+    ],
+    [
+     -105.8772,
+     27.153
+    ],
+    [
+     -105.667,
+     26.929
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "route-flight20",
+   "kind": "route",
+   "route_kind": "campaign",
+   "label": "Carranza's flight, 1920",
+   "line": [
+    [
+     -99.133,
+     19.433
+    ],
+    [
+     -98.8663,
+     19.3167
+    ],
+    [
+     -98.6,
+     19.2
+    ],
+    [
+     -98.3989,
+     19.1221
+    ],
+    [
+     -98.198,
+     19.044
+    ]
+   ],
+   "active": false,
+   "conjectural": true
+  },
+  {
+   "id": "morelos",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Zapatista Morelos",
+   "area": [
+    [
+     -98.8569,
+     18.6677
+    ],
+    [
+     -98.9415,
+     18.6215
+    ],
+    [
+     -99.0389,
+     18.6267
+    ],
+    [
+     -99.3216,
+     18.7829
+    ],
+    [
+     -99.4002,
+     18.8833
+    ],
+    [
+     -99.3798,
+     19.0068
+    ],
+    [
+     -99.3046,
+     19.0695
+    ],
+    [
+     -99.2051,
+     19.0816
+    ],
+    [
+     -98.8523,
+     18.9527
+    ],
+    [
+     -98.8041,
+     18.9091
+    ],
+    [
+     -98.773,
+     18.8201
+    ],
+    [
+     -98.7994,
+     18.7297
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "zapata"
+  },
+  {
+   "id": "north-area",
+   "kind": "region",
+   "region_kind": "influence",
+   "label": "Constitutionalist north, 1913-1914",
+   "area": [
+    [
+     -102.6312,
+     25.6936
+    ],
+    [
+     -102.6668,
+     25.2867
+    ],
+    [
+     -102.9407,
+     24.9627
+    ],
+    [
+     -103.3641,
+     24.825
+    ],
+    [
+     -103.8025,
+     24.9172
+    ],
+    [
+     -111.3286,
+     28.449
+    ],
+    [
+     -111.748,
+     28.8649
+    ],
+    [
+     -111.7055,
+     29.4186
+    ],
+    [
+     -111.3708,
+     29.7231
+    ],
+    [
+     -111.06,
+     29.8095
+    ],
+    [
+     -104.4613,
+     30.2833
+    ],
+    [
+     -103.983,
+     30.1787
+    ],
+    [
+     -103.6079,
+     29.7207
+    ]
+   ],
+   "active": false,
+   "conjectural": true,
+   "side": "const"
+  }
+ ],
+ "steps": [
+  {
+   "id": "revolt-1910",
+   "title": "The call to rise, November 1910",
+   "time": "October-November 1910",
+   "narrative": "Madero, a rich northern landowner, wrote the Plan de San Luis Potosi in October 1910 from jail. It called the Diaz presidency illegal and summoned a revolt for 20 November, under the slogan of effective voting and no re-election. The plan did not outline a major social revolution and its promises of land reform were vague, but it raised hopes among poor Mexicans. Madero's family money and an effort to win American opinion backed it. Rebellions broke out first in Morelos and then, on a larger scale, in the north, and the Federal Army proved too weak to put them down.",
+   "positions": {
+    "maderistas": {
+     "at": [
+      -106.077,
+      28.637
+     ]
+    },
+    "zapatistas": {
+     "at": [
+      -98.981,
+      18.779
+     ]
+    },
+    "federales": {
+     "at": [
+      -99.133,
+      19.433
+     ]
+    }
+   },
+   "date": {
+    "year": 1910,
+    "month": 10,
+    "end": {
+     "year": 1910,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -103.0,
+     25.0
+    ],
+    "zoom": 4.0
+   },
+   "entities": [
+    {
+     "name": "Mexico",
+     "wikidata": "Q96",
+     "role": "ruled by Porfirio Diaz",
+     "show": true
+    },
+    {
+     "name": "Francisco I. Madero",
+     "wikidata": "Q216766",
+     "role": "leader of the revolt"
+    },
+    {
+     "name": "Porfirio Díaz",
+     "wikidata": "Q150688",
+     "role": "president"
+    }
+   ],
+   "features": {
+    "morelos": {
+     "active": true,
+     "area": [
+      [
+       -98.8569,
+       18.6677
+      ],
+      [
+       -98.9415,
+       18.6215
+      ],
+      [
+       -99.0389,
+       18.6267
+      ],
+      [
+       -99.3216,
+       18.7829
+      ],
+      [
+       -99.4002,
+       18.8833
+      ],
+      [
+       -99.3798,
+       19.0068
+      ],
+      [
+       -99.3046,
+       19.0695
+      ],
+      [
+       -99.2051,
+       19.0816
+      ],
+      [
+       -98.8523,
+       18.9527
+      ],
+      [
+       -98.8041,
+       18.9091
+      ],
+      [
+       -98.773,
+       18.8201
+      ],
+      [
+       -98.7994,
+       18.7297
+      ]
+     ]
+    },
+    "chihuahua": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "north-1911",
+   "title": "Orozco and Villa in the north",
+   "time": "Winter-spring 1911",
+   "narrative": "In the north, Pascual Orozco and Chihuahua's governor Abraham Gonzalez built a strong force that took Chihuahua City, and Mexicali fell to rebels as well. These victories drew in Pancho Villa. Against Madero's wishes, Orozco and Villa then fought for Ciudad Juarez, opposite El Paso, besieging it in April and May. The garrison surrendered after two days of fighting. Madero's call also had effects he had not planned, such as the Magonista rising in Baja California.",
+   "positions": {
+    "maderistas": {
+     "at": [
+      -106.483,
+      31.739
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "maderistas",
+     "type": "march",
+     "path": [
+      [
+       -106.077,
+       28.637
+      ],
+      [
+       -106.2,
+       30.0
+      ],
+      [
+       -106.483,
+       31.739
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1911,
+    "month": 2,
+    "end": {
+     "year": 1911,
+     "month": 5
+    }
+   },
+   "camera": {
+    "center": [
+     -108.0,
+     30.0
+    ],
+    "zoom": 4.6
+   },
+   "entities": [
+    {
+     "name": "Pascual Orozco",
+     "wikidata": "Q2722826",
+     "role": "rebel commander"
+    },
+    {
+     "name": "Pancho Villa",
+     "wikidata": "Q192278",
+     "role": "rebel commander"
+    },
+    {
+     "name": "Ricardo Flores Magón",
+     "wikidata": "Q146948",
+     "role": "Magonista leader"
+    }
+   ],
+   "features": {
+    "route-north11": {
+     "active": true,
+     "line": [
+      [
+       -106.077,
+       28.637
+      ],
+      [
+       -106.1074,
+       28.9778
+      ],
+      [
+       -106.1381,
+       29.3185
+      ],
+      [
+       -106.1689,
+       29.6593
+      ],
+      [
+       -106.2,
+       30.0
+      ],
+      [
+       -106.2558,
+       30.3478
+      ],
+      [
+       -106.312,
+       30.6957
+      ],
+      [
+       -106.3686,
+       31.0435
+      ],
+      [
+       -106.4256,
+       31.3912
+      ],
+      [
+       -106.483,
+       31.739
+      ]
+     ]
+    },
+    "juarez-battle": {
+     "active": true,
+     "state": "contested"
+    },
+    "mexicali": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "diaz-falls",
+   "title": "Diaz resigns and goes into exile",
+   "time": "May 1911",
+   "narrative": "The fall of Ciudad Juarez, together with Zapata's capture of Cuautla in Morelos, persuaded Diaz that he could not defeat the rebels. He agreed to the Treaty of Ciudad Juarez, resigned, and left for exile in France. The treaty kept the Federal Army and the structure of the old regime in place. Madero called on his revolutionary fighters to lay down their arms, which Zapata's men in Morelos refused to do, and his decision to dismiss them left him politically isolated. He was elected president in October 1911.",
+   "date": {
+    "year": 1911,
+    "month": 5,
+    "end": {
+     "year": 1911,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -101.0,
+     24.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Mexico",
+     "wikidata": "Q96",
+     "role": "Diaz era ends",
+     "show": true
+    },
+    {
+     "name": "Porfirio Díaz",
+     "wikidata": "Q150688",
+     "role": "resigned"
+    },
+    {
+     "name": "Francisco I. Madero",
+     "wikidata": "Q216766",
+     "role": "elected president"
+    }
+   ],
+   "features": {
+    "juarez-battle": {
+     "state": "captured",
+     "by": "maderistas"
+    },
+    "cuautla": {
+     "active": true,
+     "state": "captured",
+     "by": "zapatistas"
+    },
+    "mexico-city": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "ayala-orozco",
+   "title": "Zapata and Orozco turn on Madero",
+   "time": "November 1911 - 1912",
+   "narrative": "Zapata, who wanted land reform, promulgated the Plan de Ayala in November 1911 and rose against President Madero. He renewed guerrilla war in Morelos, and the Federal Army sent against him failed. Orozco had expected the governorship of Chihuahua and was given command of the rurales instead; he also felt betrayed and rebelled in the north. Madero leaned increasingly on the Federal Army, the force he had kept in place and the one that would soon remove him.",
+   "positions": {
+    "federales": {
+     "at": [
+      -99.234,
+      18.922
+     ]
+    },
+    "maderistas": {
+     "state": "hidden"
+    },
+    "orozquistas": {
+     "at": [
+      -106.077,
+      28.637
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "federales",
+     "type": "march",
+     "path": [
+      [
+       -99.133,
+       19.433
+      ],
+      [
+       -99.234,
+       18.922
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1911,
+    "month": 11,
+    "end": {
+     "year": 1912,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -102.0,
+     24.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Emiliano Zapata",
+     "wikidata": "Q41718",
+     "role": "Plan de Ayala"
+    },
+    {
+     "name": "Liberation Army of the South",
+     "wikidata": "Q1865323",
+     "role": "Zapatista army"
+    },
+    {
+     "name": "Federal Army",
+     "wikidata": "Q2939552",
+     "role": "sent against both"
+    }
+   ],
+   "features": {
+    "morelos": {
+     "intensity": 0.8
+    },
+    "anenecuilco": {
+     "active": true
+    }
+   }
+  },
+  {
+   "id": "coup-1913",
+   "title": "The coup in Mexico City",
+   "time": "9-22 February 1913",
+   "narrative": "Rebels under Felix Diaz held the Ciudadela armoury in Mexico City while General Victoriano Huerta, formally in charge of defending Madero, let them stay and built up his own political power. Bernardo Reyes was killed on the first day of open fighting. The US ambassador brokered the Pact of the Embassy between Huerta and Diaz. Madero and his vice president Pino Suarez resigned and were murdered while being moved to prison, and Huerta became president.",
+   "positions": {
+    "orozquistas": {
+     "state": "hidden"
+    },
+    "federales": {
+     "at": [
+      -99.133,
+      19.433
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "federales",
+     "type": "march",
+     "path": [
+      [
+       -99.234,
+       18.922
+      ],
+      [
+       -99.133,
+       19.433
+      ]
+     ]
+    }
+   ],
+   "date": {
+    "year": 1913,
+    "month": 2,
+    "end": {
+     "year": 1913,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     -99.13,
+     19.43
+    ],
+    "zoom": 7.0
+   },
+   "entities": [
+    {
+     "name": "Victoriano Huerta",
+     "wikidata": "Q299168",
+     "role": "seized the presidency"
+    },
+    {
+     "name": "Félix Díaz",
+     "wikidata": "Q2394953",
+     "role": "rebel leader"
+    },
+    {
+     "name": "Bernardo Reyes",
+     "wikidata": "Q2159676",
+     "role": "killed on the first day"
+    }
+   ],
+   "features": {
+    "ciudadela": {
+     "active": true,
+     "state": "contested"
+    },
+    "mexico-city": {
+     "state": "captured",
+     "by": "federales"
+    }
+   }
+  },
+  {
+   "id": "guadalupe",
+   "title": "Carranza's Plan of Guadalupe",
+   "time": "March 1913 onward",
+   "narrative": "Within a month of the coup rebellions spread. Coahuila's governor Venustiano Carranza issued the Plan of Guadalupe, a purely political rejection of Huerta, and called for arms. Pancho Villa answered, as did Alvaro Obregon of Sonora, and they joined the Constitutionalist Army under Carranza as First Chief. Huerta had Chihuahua's governor Abraham Gonzalez arrested and murdered. Zapata kept fighting in Morelos. The United States lifted its arms embargo for the rebels.",
+   "positions": {
+    "villistas": {
+     "at": [
+      -106.077,
+      28.637
+     ]
+    },
+    "obregonistas": {
+     "at": [
+      -110.969,
+      29.095
+     ]
+    },
+    "carranza": {
+     "at": [
+      -100.993,
+      25.423
+     ]
+    }
+   },
+   "date": {
+    "year": 1913,
+    "month": 3,
+    "end": {
+     "year": 1913,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -105.0,
+     26.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Venustiano Carranza",
+     "wikidata": "Q313122",
+     "role": "First Chief"
+    },
+    {
+     "name": "Álvaro Obregón",
+     "wikidata": "Q217498",
+     "role": "Sonoran general"
+    },
+    {
+     "name": "Constitutional Army",
+     "wikidata": "Q1929386",
+     "role": "rebel army"
+    }
+   ],
+   "features": {
+    "saltillo": {
+     "active": true
+    },
+    "hermosillo": {
+     "active": true
+    },
+    "north-area": {
+     "active": true,
+     "area": [
+      [
+       -102.6312,
+       25.6936
+      ],
+      [
+       -102.6668,
+       25.2867
+      ],
+      [
+       -102.9407,
+       24.9627
+      ],
+      [
+       -103.3641,
+       24.825
+      ],
+      [
+       -103.8025,
+       24.9172
+      ],
+      [
+       -111.3286,
+       28.449
+      ],
+      [
+       -111.748,
+       28.8649
+      ],
+      [
+       -111.7055,
+       29.4186
+      ],
+      [
+       -111.3708,
+       29.7231
+      ],
+      [
+       -111.06,
+       29.8095
+      ],
+      [
+       -104.4613,
+       30.2833
+      ],
+      [
+       -103.983,
+       30.1787
+      ],
+      [
+       -103.6079,
+       29.7207
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "veracruz-1914",
+   "title": "US forces seize Veracruz",
+   "time": "April 1914",
+   "narrative": "In April 1914 United States Marines and sailors seized and occupied the port of Veracruz. The operation began as a move to stop a German merchant ship from delivering arms to Huerta and turned into a seven-month stalemate in which 193 Mexican soldiers, 19 American servicemen and an unknown number of civilians died. The ship landed its cargo, largely American-made rifles, at a different port. President Wilson had refused to recognise Huerta from the start.",
+   "positions": {
+    "usforce": {
+     "at": [
+      -96.138,
+      19.2
+     ]
+    }
+   },
+   "date": {
+    "year": 1914,
+    "month": 4,
+    "end": {
+     "year": 1914,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -97.5,
+     20.5
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Woodrow Wilson",
+     "wikidata": "Q34296",
+     "role": "US president"
+    },
+    {
+     "name": "Victoriano Huerta",
+     "wikidata": "Q299168",
+     "role": "denied recognition"
+    }
+   ],
+   "features": {
+    "veracruz": {
+     "active": true,
+     "state": "captured",
+     "by": "us"
+    }
+   }
+  },
+  {
+   "id": "zacatecas",
+   "title": "Villa breaks the Federal Army at Zacatecas",
+   "time": "June-July 1914",
+   "narrative": "On 23 June 1914 Villa's Division of the North defeated the federal troops of General Luis Medina Barron at Zacatecas, the bloodiest battle of the campaign against Huerta. The victory demoralised Huerta's supporters, and he resigned on 15 July. Villa and Pablo Gonzalez had drawn up the Pact of Torreon in early July, pushing a more radical programme than Carranza's. The Federal Army was dissolved in August 1914.",
+   "positions": {
+    "villistas": {
+     "at": [
+      -102.572,
+      22.775
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "villistas",
+     "type": "march",
+     "path": [
+      [
+       -106.077,
+       28.637
+      ],
+      [
+       -104.5,
+       27.0
+      ],
+      [
+       -103.411,
+       25.543
+      ],
+      [
+       -102.9,
+       24.2
+      ],
+      [
+       -102.572,
+       22.775
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 6,
+    "end": {
+     "year": 1914,
+     "month": 8
+    }
+   },
+   "camera": {
+    "center": [
+     -103.0,
+     24.5
+    ],
+    "zoom": 5.2
+   },
+   "entities": [
+    {
+     "name": "Pancho Villa",
+     "wikidata": "Q192278",
+     "role": "commander, Division of the North"
+    },
+    {
+     "name": "Federal Army",
+     "wikidata": "Q2939552",
+     "role": "defeated and dissolved"
+    },
+    {
+     "name": "Victoriano Huerta",
+     "wikidata": "Q299168",
+     "role": "resigned"
+    },
+    {
+     "name": "Pablo González Garza",
+     "wikidata": "Q2562974",
+     "role": "Division of the Northeast"
+    }
+   ],
+   "features": {
+    "route-villa14": {
+     "active": true,
+     "line": [
+      [
+       -106.077,
+       28.637
+      ],
+      [
+       -105.8108,
+       28.3654
+      ],
+      [
+       -105.546,
+       28.0933
+      ],
+      [
+       -105.2826,
+       27.8207
+      ],
+      [
+       -105.0204,
+       27.5476
+      ],
+      [
+       -104.7596,
+       27.2741
+      ],
+      [
+       -104.5,
+       27.0
+      ],
+      [
+       -104.28,
+       26.7093
+      ],
+      [
+       -104.0611,
+       26.4182
+      ],
+      [
+       -103.8433,
+       26.1268
+      ],
+      [
+       -103.6266,
+       25.8351
+      ],
+      [
+       -103.411,
+       25.543
+      ],
+      [
+       -103.2822,
+       25.2074
+      ],
+      [
+       -103.1541,
+       24.8717
+      ],
+      [
+       -103.0267,
+       24.5359
+      ],
+      [
+       -102.9,
+       24.2
+      ],
+      [
+       -102.8338,
+       23.9151
+      ],
+      [
+       -102.7679,
+       23.6301
+      ],
+      [
+       -102.7024,
+       23.3451
+      ],
+      [
+       -102.637,
+       23.0601
+      ],
+      [
+       -102.572,
+       22.775
+      ]
+     ]
+    },
+    "torreon": {
+     "active": true
+    },
+    "zacatecas-city": {
+     "active": true,
+     "state": "captured",
+     "by": "villistas"
+    }
+   }
+  },
+  {
+   "id": "aguascalientes",
+   "title": "The Convention splits the victors",
+   "time": "October-November 1914",
+   "narrative": "Carranza called the revolutionary generals to Mexico City in October 1914, but his opponents moved the meeting to Aguascalientes. There the break between Carranza and Villa became definitive, and Villa emerged as the real power of the Convention. The Convention named Eulalio Gutierrez president for 20 days and declared Carranza in rebellion. Obregon, who carried the call for Carranza to resign, sided with Carranza. The victors of 1914 were now at war with each other.",
+   "positions": {
+    "federales": {
+     "state": "hidden"
+    },
+    "carranza": {
+     "at": [
+      -99.133,
+      19.433
+     ]
+    },
+    "obregonistas": {
+     "at": [
+      -99.133,
+      19.433
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "carranza",
+     "type": "march",
+     "path": [
+      [
+       -100.993,
+       25.423
+      ],
+      [
+       -100.0,
+       22.5
+      ],
+      [
+       -99.133,
+       19.433
+      ]
+     ]
+    },
+    {
+     "unit": "obregonistas",
+     "type": "march",
+     "path": [
+      [
+       -110.969,
+       29.095
+      ],
+      [
+       -107.0,
+       25.0
+      ],
+      [
+       -102.0,
+       21.5
+      ],
+      [
+       -99.133,
+       19.433
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 10,
+    "end": {
+     "year": 1914,
+     "month": 11
+    }
+   },
+   "camera": {
+    "center": [
+     -101.0,
+     22.0
+    ],
+    "zoom": 5.4
+   },
+   "entities": [
+    {
+     "name": "Venustiano Carranza",
+     "wikidata": "Q313122",
+     "role": "First Chief, declared in rebellion"
+    },
+    {
+     "name": "Pancho Villa",
+     "wikidata": "Q192278",
+     "role": "dominated the Convention"
+    },
+    {
+     "name": "Álvaro Obregón",
+     "wikidata": "Q217498",
+     "role": "went with Carranza"
+    }
+   ],
+   "features": {
+    "aguascalientes": {
+     "active": true,
+     "state": "contested"
+    },
+    "north-area": {
+     "active": false
+    },
+    "mexico-city": {
+     "state": "captured",
+     "by": "const"
+    }
+   }
+  },
+  {
+   "id": "capital-1914",
+   "title": "Villa and Zapata in the capital",
+   "time": "December 1914",
+   "narrative": "Carranza's forces left Mexico City for Veracruz in December 1914 and Villa and Zapata, advancing separately, took the capital. The photograph of the two in the National Palace, with Villa in the presidential chair, became one of the best-known images of the Revolution. Their alliance as the Army of the Convention did not work beyond that first victory. Zapata went back to Morelos and Villa prepared to seek a decisive battle with the Constitutionalists.",
+   "positions": {
+    "usforce": {
+     "state": "hidden"
+    },
+    "villistas": {
+     "at": [
+      -99.133,
+      19.433
+     ]
+    },
+    "zapatistas": {
+     "at": [
+      -99.133,
+      19.433
+     ]
+    },
+    "carranza": {
+     "at": [
+      -96.138,
+      19.2
+     ]
+    },
+    "obregonistas": {
+     "state": "hidden"
+    }
+   },
+   "moves": [
+    {
+     "unit": "villistas",
+     "type": "march",
+     "path": [
+      [
+       -102.572,
+       22.775
+      ],
+      [
+       -101.5,
+       21.5
+      ],
+      [
+       -100.5,
+       20.5
+      ],
+      [
+       -99.133,
+       19.433
+      ]
+     ]
+    },
+    {
+     "unit": "zapatistas",
+     "type": "march",
+     "path": [
+      [
+       -98.981,
+       18.779
+      ],
+      [
+       -99.1,
+       19.0
+      ],
+      [
+       -99.133,
+       19.433
+      ]
+     ]
+    },
+    {
+     "unit": "carranza",
+     "type": "march",
+     "path": [
+      [
+       -99.133,
+       19.433
+      ],
+      [
+       -98.6,
+       19.2
+      ],
+      [
+       -98.198,
+       19.044
+      ],
+      [
+       -97.3,
+       19.1
+      ],
+      [
+       -96.138,
+       19.2
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1914,
+    "month": 12,
+    "end": {
+     "year": 1914,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -98.5,
+     19.6
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Emiliano Zapata",
+     "wikidata": "Q41718",
+     "role": "entered the capital"
+    },
+    {
+     "name": "Pancho Villa",
+     "wikidata": "Q192278",
+     "role": "entered the capital"
+    }
+   ],
+   "features": {
+    "route-flight14": {
+     "active": true,
+     "line": [
+      [
+       -99.133,
+       19.433
+      ],
+      [
+       -98.8663,
+       19.3167
+      ],
+      [
+       -98.6,
+       19.2
+      ],
+      [
+       -98.3989,
+       19.1221
+      ],
+      [
+       -98.198,
+       19.044
+      ],
+      [
+       -97.8987,
+       19.0631
+      ],
+      [
+       -97.5994,
+       19.0818
+      ],
+      [
+       -97.3,
+       19.1
+      ],
+      [
+       -97.0096,
+       19.1257
+      ],
+      [
+       -96.7192,
+       19.1509
+      ],
+      [
+       -96.4286,
+       19.1757
+      ],
+      [
+       -96.138,
+       19.2
+      ]
+     ]
+    },
+    "mexico-city": {
+     "state": "captured",
+     "by": "villistas"
+    },
+    "veracruz": {
+     "state": "captured",
+     "by": "const"
+    }
+   }
+  },
+  {
+   "id": "celaya",
+   "title": "Obregon beats Villa at Celaya",
+   "time": "6-15 April 1915",
+   "narrative": "The rival armies of Villa and Obregon met at Celaya in April 1915. Villa's frontal cavalry charges ran into the modern tactics of Obregon, and the Constitutionalist victory was complete. Carranza emerged as the political leader of Mexico with an army to keep him there, and Villa retreated north. The Constitutionalists held Veracruz, and the United States granted Carranza's government diplomatic recognition in October 1915, which opened the legal flow of arms.",
+   "positions": {
+    "obregonistas": {
+     "at": [
+      -100.814,
+      20.522
+     ]
+    },
+    "villistas": {
+     "at": [
+      -100.814,
+      20.522
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "obregonistas",
+     "type": "march",
+     "path": [
+      [
+       -99.133,
+       19.433
+      ],
+      [
+       -99.6,
+       19.9
+      ],
+      [
+       -100.814,
+       20.522
+      ]
+     ]
+    },
+    {
+     "unit": "villistas",
+     "type": "march",
+     "path": [
+      [
+       -99.133,
+       19.433
+      ],
+      [
+       -100.9,
+       21.2
+      ],
+      [
+       -102.297,
+       21.88
+      ],
+      [
+       -101.8,
+       21.2
+      ],
+      [
+       -100.814,
+       20.522
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1915,
+    "month": 4,
+    "end": {
+     "year": 1915,
+     "month": 10
+    }
+   },
+   "camera": {
+    "center": [
+     -100.5,
+     21.0
+    ],
+    "zoom": 6.0
+   },
+   "entities": [
+    {
+     "name": "Battle of Celaya",
+     "wikidata": "Q8244123",
+     "role": "decisive battle",
+     "show": false
+    },
+    {
+     "name": "Álvaro Obregón",
+     "wikidata": "Q217498",
+     "role": "victor"
+    },
+    {
+     "name": "Pancho Villa",
+     "wikidata": "Q192278",
+     "role": "defeated"
+    }
+   ],
+   "features": {
+    "celaya": {
+     "active": true,
+     "state": "contested"
+    },
+    "route-celaya": {
+     "active": true,
+     "line": [
+      [
+       -99.133,
+       19.433
+      ],
+      [
+       -99.3662,
+       19.6667
+      ],
+      [
+       -99.6,
+       19.9
+      ],
+      [
+       -99.9026,
+       20.0563
+      ],
+      [
+       -100.2058,
+       20.212
+      ],
+      [
+       -100.5096,
+       20.3673
+      ],
+      [
+       -100.814,
+       20.522
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "id": "columbus",
+   "title": "Villa's raid and the American expedition",
+   "time": "March 1916 - February 1917",
+   "narrative": "Elements of Villa's forces raided Columbus, New Mexico, in March 1916. The United States answered with a punitive expedition, which began on 14 March, in an unsuccessful attempt to capture Villa. It located and defeated the main body of the Columbus raiders but never got Villa. The active search ended after about a month, when Carranza's troops resisted a US column at Parral. War was avoided diplomatically and the expedition stayed until February 1917.",
+   "positions": {
+    "villistas": {
+     "at": [
+      -106.077,
+      28.637
+     ]
+    },
+    "zapatistas": {
+     "at": [
+      -98.981,
+      18.779
+     ]
+    },
+    "carranza": {
+     "at": [
+      -99.133,
+      19.433
+     ]
+    },
+    "usforce": {
+     "at": [
+      -105.667,
+      26.929
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "villistas",
+     "type": "retreat",
+     "path": [
+      [
+       -100.814,
+       20.522
+      ],
+      [
+       -102.0,
+       23.0
+      ],
+      [
+       -103.4,
+       25.5
+      ],
+      [
+       -106.077,
+       28.637
+      ]
+     ]
+    },
+    {
+     "unit": "zapatistas",
+     "type": "retreat",
+     "path": [
+      [
+       -99.133,
+       19.433
+      ],
+      [
+       -99.1,
+       19.0
+      ],
+      [
+       -98.981,
+       18.779
+      ]
+     ]
+    },
+    {
+     "unit": "carranza",
+     "type": "march",
+     "path": [
+      [
+       -96.138,
+       19.2
+      ],
+      [
+       -97.3,
+       19.1
+      ],
+      [
+       -98.198,
+       19.044
+      ],
+      [
+       -98.6,
+       19.2
+      ],
+      [
+       -99.133,
+       19.433
+      ]
+     ]
+    },
+    {
+     "unit": "usforce",
+     "type": "march",
+     "path": [
+      [
+       -107.64,
+       31.833
+      ],
+      [
+       -107.95,
+       30.37
+      ],
+      [
+       -107.2,
+       28.7
+      ],
+      [
+       -106.3,
+       27.6
+      ],
+      [
+       -105.667,
+       26.929
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1916,
+    "month": 3,
+    "end": {
+     "year": 1917,
+     "month": 2
+    }
+   },
+   "camera": {
+    "center": [
+     -106.5,
+     29.5
+    ],
+    "zoom": 5.0
+   },
+   "entities": [
+    {
+     "name": "John J. Pershing",
+     "wikidata": "Q272383",
+     "role": "expedition commander"
+    },
+    {
+     "name": "Woodrow Wilson",
+     "wikidata": "Q34296",
+     "role": "ordered the expedition"
+    },
+    {
+     "name": "Pancho Villa",
+     "wikidata": "Q192278",
+     "role": "the target"
+    }
+   ],
+   "features": {
+    "columbus": {
+     "active": true,
+     "state": "contested"
+    },
+    "parral": {
+     "active": true
+    },
+    "route-pun": {
+     "active": true,
+     "line": [
+      [
+       -107.64,
+       31.833
+      ],
+      [
+       -107.7028,
+       31.5405
+      ],
+      [
+       -107.7651,
+       31.2479
+      ],
+      [
+       -107.8271,
+       30.9553
+      ],
+      [
+       -107.8888,
+       30.6627
+      ],
+      [
+       -107.95,
+       30.37
+      ],
+      [
+       -107.798,
+       30.0363
+      ],
+      [
+       -107.647,
+       29.7025
+      ],
+      [
+       -107.497,
+       29.3685
+      ],
+      [
+       -107.348,
+       29.0343
+      ],
+      [
+       -107.2,
+       28.7
+      ],
+      [
+       -106.9733,
+       28.4256
+      ],
+      [
+       -106.7477,
+       28.1507
+      ],
+      [
+       -106.5233,
+       27.8755
+      ],
+      [
+       -106.3,
+       27.6
+      ],
+      [
+       -106.0881,
+       27.3767
+      ],
+      [
+       -105.8772,
+       27.153
+      ],
+      [
+       -105.667,
+       26.929
+      ]
+     ]
+    },
+    "mexico-city": {
+     "state": "captured",
+     "by": "const"
+    }
+   }
+  },
+  {
+   "id": "zapata-1919",
+   "title": "The death of Zapata",
+   "time": "April 1919",
+   "narrative": "Zapata remained a threat to Carranza because Morelos lies close to Mexico City, even as he lost support. Carranza sent General Pablo Gonzalez to fight his Liberating Army of the South. On 10 April 1919 Constitutionalist soldiers ambushed and killed Zapata, after their commanding officer tricked him by pretending to defect. Carranza also sent generals after Villa without success, but they captured and executed General Felipe Angeles, the one Federal Army general who had joined the revolutionaries.",
+   "positions": {
+    "zapatistas": {
+     "at": [
+      -98.998,
+      18.624
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "zapatistas",
+     "type": "march",
+     "path": [
+      [
+       -98.981,
+       18.779
+      ],
+      [
+       -98.998,
+       18.624
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1919,
+    "month": 4,
+    "end": {
+     "year": 1919,
+     "month": 4
+    }
+   },
+   "camera": {
+    "center": [
+     -99.0,
+     18.9
+    ],
+    "zoom": 8.0
+   },
+   "entities": [
+    {
+     "name": "Emiliano Zapata",
+     "wikidata": "Q41718",
+     "role": "assassinated"
+    },
+    {
+     "name": "Pablo González Garza",
+     "wikidata": "Q2562974",
+     "role": "sent against Zapata"
+    },
+    {
+     "name": "Venustiano Carranza",
+     "wikidata": "Q313122",
+     "role": "ordered the killing"
+    }
+   ],
+   "features": {
+    "chinameca": {
+     "active": true,
+     "state": "contested"
+    },
+    "morelos": {
+     "intensity": 0.4
+    }
+   }
+  },
+  {
+   "id": "agua-prieta",
+   "title": "Agua Prieta and the fall of Carranza",
+   "time": "1920",
+   "narrative": "When Carranza tried to impose Ignacio Bonillas as his successor, the Sonoran generals Obregon, Calles and Adolfo de la Huerta rose against him in the last successful coup of the Revolution, under the Plan of Agua Prieta, proclaimed in April 1920 in the Sonoran border town of that name. Carranza left Mexico City by train toward Veracruz in May 1920, went on horseback and died in an ambush, perhaps assassinated or perhaps a suicide. The interim government negotiated Villa's surrender, and Obregon was elected president in October 1920.",
+   "positions": {
+    "sonorans": {
+     "at": [
+      -99.133,
+      19.433
+     ]
+    },
+    "carranza": {
+     "at": [
+      -98.198,
+      19.044
+     ]
+    }
+   },
+   "moves": [
+    {
+     "unit": "sonorans",
+     "type": "march",
+     "path": [
+      [
+       -109.546,
+       31.327
+      ],
+      [
+       -106.0,
+       28.0
+      ],
+      [
+       -102.0,
+       23.0
+      ],
+      [
+       -99.133,
+       19.433
+      ]
+     ]
+    },
+    {
+     "unit": "carranza",
+     "type": "retreat",
+     "path": [
+      [
+       -99.133,
+       19.433
+      ],
+      [
+       -98.6,
+       19.2
+      ],
+      [
+       -98.198,
+       19.044
+      ]
+     ],
+     "conjectural": true
+    }
+   ],
+   "date": {
+    "year": 1920,
+    "month": 4,
+    "end": {
+     "year": 1920,
+     "month": 12
+    }
+   },
+   "camera": {
+    "center": [
+     -103.0,
+     24.0
+    ],
+    "zoom": 4.2
+   },
+   "entities": [
+    {
+     "name": "Mexico",
+     "wikidata": "Q96",
+     "role": "Sonoran generals take power",
+     "show": true
+    },
+    {
+     "name": "Álvaro Obregón",
+     "wikidata": "Q217498",
+     "role": "elected president"
+    },
+    {
+     "name": "Plutarco Elías Calles",
+     "wikidata": "Q315066",
+     "role": "Sonoran general"
+    },
+    {
+     "name": "Adolfo de la Huerta",
+     "wikidata": "Q137865",
+     "role": "interim president"
+    }
+   ],
+   "features": {
+    "agua-prieta": {
+     "active": true
+    },
+    "route-flight20": {
+     "active": true,
+     "line": [
+      [
+       -99.133,
+       19.433
+      ],
+      [
+       -98.8663,
+       19.3167
+      ],
+      [
+       -98.6,
+       19.2
+      ],
+      [
+       -98.3989,
+       19.1221
+      ],
+      [
+       -98.198,
+       19.044
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}
