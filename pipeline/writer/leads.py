@@ -241,11 +241,12 @@ def register(cli: click.Group) -> None:
                         WHERE e.entity_id = ANY(%s::uuid[])""", (ids,)).fetchall()}
                 rels: dict[str, list] = {}
                 for r in conn.execute(
-                    """SELECT x.eid::text AS eid, x.type, x.start_year, o.name AS other
-                         FROM (SELECT source_entity_id AS eid, target_entity_id AS oid, relationship_type::text AS type, start_year
+                    """SELECT x.eid::text AS eid, x.type, x.start_year, o.name AS other, x.outgoing
+                         FROM (SELECT source_entity_id AS eid, target_entity_id AS oid, relationship_type::text AS type, start_year,
+                                      true AS outgoing
                                  FROM relationships WHERE source_entity_id = ANY(%s::uuid[])
                                UNION ALL
-                               SELECT target_entity_id, source_entity_id, relationship_type::text, start_year
+                               SELECT target_entity_id, source_entity_id, relationship_type::text, start_year, false
                                  FROM relationships WHERE target_entity_id = ANY(%s::uuid[])) x
                          JOIN entities o ON o.entity_id = x.oid
                         ORDER BY o.impact_score DESC NULLS LAST""", (ids, ids)).fetchall():
@@ -272,7 +273,8 @@ def register(cli: click.Group) -> None:
                               + (f" · place: {place}" if place else ""),
                               f"- current summary: {current or '—'}"]
                     for r in rels.get(x["id"], []):
-                        lines.append(f"- link: {r['type']} {r['other']}" + (f" ({year(r['start_year'])})" if r["start_year"] is not None else ""))
+                        link = f"{x['name']} {r['type']} {r['other']}" if r["outgoing"] else f"{r['other']} {r['type']} {x['name']}"
+                        lines.append(f"- link: {link}" + (f" ({year(r['start_year'])})" if r["start_year"] is not None else ""))
                     if title and title != x["name"]:
                         lines.append(f"- article title: {title}")
                     lines += ["", "Introduction:", "", lead or "(no article)", ""]

@@ -11,7 +11,7 @@ You write for the history-mapped atlas, a map of world history. A reader clicks 
 `batch:` names a folder under `output/writer/`. Read `output/writer/<batch>/brief.md` in full. For each numbered entity it has:
 - **id**, type, dates (BCE as "BCE"; "?" unknown), place, Q-id;
 - **current summary / significance**;
-- **atlas relationships**: year | type | other entity | text. These are what the reader can click from this entity;
+- **atlas relationships**: year | the link as a statement read left to right ("al-Mansur succeeded_by al-Mahdi": al-Mahdi came after al-Mansur) | text. These are what the reader can click from this entity;
 - **Wikipedia**: the English article text, found by the entity's Wikidata Q-id. It may be missing. Usually it is about this entity, but a Q-id can point at a related thing: the bombing of a building, a broader dynasty, a person's namesake. The brief marks a title that differs from the name with ⚠. If the article is about something else, use only what applies to this entity and say so in `note`; if nothing applies, treat the sources as thin.
 
 ## Rules

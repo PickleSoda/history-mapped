@@ -266,11 +266,11 @@ def entity_facts(conn, ids: list[str]) -> dict[str, dict]:
             WHERE e.entity_id = ANY(%s::uuid[])""", (ids,)).fetchall()
     facts = {r["id"]: dict(r) for r in rows}
     rels = conn.execute(
-        """SELECT x.eid, x.type, x.start_year, x.end_year, o.name AS other, x.description
+        """SELECT x.eid, x.type, x.start_year, x.end_year, o.name AS other, x.description, x.outgoing
              FROM (SELECT source_entity_id AS eid, target_entity_id AS oid, relationship_type::text AS type,
-                          start_year, end_year, description FROM relationships WHERE source_entity_id = ANY(%s::uuid[])
+                          start_year, end_year, description, true AS outgoing FROM relationships WHERE source_entity_id = ANY(%s::uuid[])
                    UNION ALL
-                   SELECT target_entity_id, source_entity_id, relationship_type::text, start_year, end_year, description
+                   SELECT target_entity_id, source_entity_id, relationship_type::text, start_year, end_year, description, false
                      FROM relationships WHERE target_entity_id = ANY(%s::uuid[])) x
              JOIN entities o ON o.entity_id = x.oid
             ORDER BY (x.description IS NOT NULL AND x.description <> '') DESC, o.impact_score DESC NULLS LAST""",
@@ -391,11 +391,12 @@ def build_brief(out: Path, picked: list[dict]) -> None:
             f"- current significance: {f.get('significance') or '—'}",
             ("- has a description already: **do not write one** (leave `description` empty)"
              if has_desc else "- description: none yet"),
-            "- atlas relationships (year | type | other | text):",
+            "- atlas relationships (year | the link, read left to right | text):",
         ]
         for rel in f.get("rels", []):
             span = year(rel["start_year"]) + ("" if rel["end_year"] in (None, rel["start_year"]) else f"–{year(rel['end_year'])}")
-            lines.append(f"  - {span if rel['start_year'] is not None else 'undated'} | {rel['type']} | {rel['other']} | {rel['description'] or ''}")
+            link = f"{r['name']} {rel['type']} {rel['other']}" if rel["outgoing"] else f"{rel['other']} {rel['type']} {r['name']}"
+            lines.append(f"  - {span if rel['start_year'] is not None else 'undated'} | {link} | {rel['description'] or ''}")
         lines += ["", f"### Wikipedia: {title or '(no English article)'}", ""]
         if differs:
             lines += [f"⚠ The article's title differs from the entity's name. Check that it is about **{r['name']}** "
@@ -571,9 +572,11 @@ def check_cmd(batch: str, fname: str) -> None:
 
 
 from pipeline.writer import leads as _leads  # noqa: E402
+from pipeline.writer import corrections as _corrections  # noqa: E402
 from pipeline.writer import rels as _rels  # noqa: E402
 
 _rels.register(cli)
+_corrections.register(cli)
 _leads.register(cli)
 
 if __name__ == "__main__":
