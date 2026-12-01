@@ -12,7 +12,7 @@ write a footnote or an encyclopaedia entry, you already think the right way.
 
 Anything that has a name, existed at some time (and usually in some place), and mattered to
 something else is an **entity**: a state, a person, a city, a battle, a trade route, a religion, a
-plague, a legal code, a technology. Each entity has exactly one **type**, and the 30 types fall into
+plague, a legal code, a technology. Each entity has exactly one **type**, and the 31 types fall into
 five groups:
 
 | Group | Covers | Examples |

@@ -1,0 +1,156 @@
+{
+ "slug": "via-latina",
+ "entity": {
+  "name": "Via Latina",
+  "wikidata": "Q1230599"
+ },
+ "period": {
+  "start": -334,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Via Latina', Route: Latin colony at Cales founded 334 BC, must have been reachable by road",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Rome to Casilinum",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Rome",
+     "at": [
+      12.4829,
+      41.8933
+     ]
+    },
+    {
+     "name": "Anagnia",
+     "at": [
+      13.1526,
+      41.7447
+     ]
+    },
+    {
+     "name": "Ferentinum",
+     "at": [
+      13.2534,
+      41.6922
+     ]
+    },
+    {
+     "name": "Frusino",
+     "at": [
+      13.5758,
+      41.6286
+     ]
+    },
+    {
+     "name": "Fregellae",
+     "at": [
+      13.539,
+      41.5367
+     ]
+    },
+    {
+     "name": "Aquinum",
+     "at": [
+      13.7047,
+      41.4911
+     ]
+    },
+    {
+     "name": "Casinum",
+     "at": [
+      13.8305,
+      41.4926
+     ]
+    },
+    {
+     "name": "Venafrum",
+     "at": [
+      14.0579,
+      41.4608
+     ]
+    },
+    {
+     "name": "Teanum",
+     "at": [
+      14.0672,
+      41.2511
+     ]
+    },
+    {
+     "name": "Cales",
+     "at": [
+      14.1378,
+      41.2015
+     ]
+    },
+    {
+     "name": "Casilinum",
+     "at": [
+      14.2097,
+      41.108
+     ]
+    }
+   ],
+   "line": [
+    [
+     12.4829,
+     41.8933
+    ],
+    [
+     12.8181,
+     41.8195
+    ],
+    [
+     13.1526,
+     41.7447
+    ],
+    [
+     13.2534,
+     41.6922
+    ],
+    [
+     13.5758,
+     41.6286
+    ],
+    [
+     13.539,
+     41.5367
+    ],
+    [
+     13.7047,
+     41.4911
+    ],
+    [
+     13.8305,
+     41.4926
+    ],
+    [
+     14.0579,
+     41.4608
+    ],
+    [
+     14.0672,
+     41.2511
+    ],
+    [
+     14.1378,
+     41.2015
+    ],
+    [
+     14.2097,
+     41.108
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Via Latina",
+   "url": "https://en.wikipedia.org/wiki/Via_Latina"
+  }
+ ],
+ "notes": "Start -334: the article says the road must predate the Via Appia and reached Cales (colony 334 BC). Old route via Venafrum drawn; the later shortcut by Rufrae not drawn. Casilinum drawn at modern Capua."
+}

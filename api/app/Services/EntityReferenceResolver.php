@@ -87,6 +87,7 @@ class EntityReferenceResolver
         'event_rebellion' => 50,
         'event_natural_disaster' => 50,
         'event_legal_reform' => 50,
+        'event_economic_crisis' => 50,
         'event_tech_adoption' => 50,
         'migration' => 100,
         'epidemic_disease' => 100,

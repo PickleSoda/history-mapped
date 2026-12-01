@@ -12,7 +12,7 @@ ALLOWED_ENTITY_TYPES = set(ENTITY_RISK_POLICIES.keys()) | {
     "military_unit", "diplomatic_relationship", "social_class",
     "infrastructure_monument", "extraction_infra", "educational_institution",
     "event_rebellion", "event_natural_disaster", "event_tech_adoption", "event_legal_reform",
-    "migration", "epidemic_disease",
+    "event_economic_crisis", "migration", "epidemic_disease",
     "natural_resource", "currency_monetary_system",
     "intellectual_movement", "religious_text", "legal_code", "religious_movement", "language", "technology",
 }

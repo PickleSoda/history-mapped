@@ -6,6 +6,7 @@ namespace App\Http\Requests\Admin\Concerns;
 
 use App\Enums\BattleOutcome;
 use App\Enums\BattleSubtype;
+use App\Enums\CrisisSubtype;
 use App\Enums\CulturalWorkSubtype;
 use App\Enums\CurrencyType;
 use App\Enums\DiplomaticStatus;
@@ -355,6 +356,22 @@ trait ValidatesEntityAttributes
             ],
             'attributes.reversal_date' => [
                 'sometimes', 'nullable', 'string', 'max:50',
+            ],
+
+            // ── Event — Economic Crisis (economic_damage and long_term_consequences
+            //    share the natural-disaster rules above) ────────────────────────
+            'attributes.crisis_subtype' => [
+                'sometimes', 'nullable', 'string',
+                Rule::when($type === EntityType::EventEconomicCrisis->value, [Rule::enum(CrisisSubtype::class)]),
+            ],
+            'attributes.causes' => [
+                'sometimes', 'nullable', 'string', 'max:1000',
+            ],
+            'attributes.affected_economies' => [
+                'sometimes', 'nullable', 'string', 'max:500',
+            ],
+            'attributes.policy_response' => [
+                'sometimes', 'nullable', 'string', 'max:1000',
             ],
 
             // ── 4.21 Epidemic / Disease ───────────────────────────────────────

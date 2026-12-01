@@ -1,0 +1,22 @@
+{
+ "id": "economy-sites-plantations",
+ "entity_type": "extraction_infra",
+ "description": "Historic plantations and sugar estates",
+ "where": "?item wdt:P31 wd:Q188913 .",
+ "min_sitelinks": 2,
+ "require": [
+  "dates",
+  "coords"
+ ],
+ "year_max": 1950,
+ "priority": 4,
+ "notes": "Plantations incl. antebellum plantation houses.",
+ "exclude_p31": [
+  "Q23442",
+  "Q486972",
+  "Q1276556",
+  "Q162602",
+  "Q893745",
+  "Q893775"
+ ]
+}

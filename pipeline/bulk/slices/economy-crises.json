@@ -1,0 +1,14 @@
+{
+  "id": "economy-crises",
+  "entity_type": "event_economic_crisis",
+  "description": "Economic, financial, banking and currency crises, crashes, bubbles up to 2015",
+  "where": "VALUES ?hm_c { wd:Q290178 wd:Q114380 wd:Q806729 wd:Q773335 wd:Q1417912 wd:Q3002739 wd:Q4985031 wd:Q1341376 wd:Q123193388 wd:Q62994546 wd:Q5679976 wd:Q176494 wd:Q1814941 wd:Q1020018 wd:Q18389970 wd:Q207781 wd:Q13405082 wd:Q185565 wd:Q1092023 wd:Q806663 wd:Q4856009 } ?item wdt:P31 ?hm_c .",
+  "min_sitelinks": 2,
+  "require": [
+    "dates"
+  ],
+  "year_max": 2015,
+  "priority": 3,
+  "notes": "Mostly unplaced.",
+  "exclude_lead": "constitutional crisis|power (outage|cut|failure)|assistance programme|\\bboom\\b|rescue package|bailout programme"
+}

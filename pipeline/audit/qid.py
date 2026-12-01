@@ -28,7 +28,7 @@ NAME_BAD = {"markers", "near_miss"}
 # decide (two lifetimes 50+ years apart are two people). Polities excluded:
 # their spans are fuzzy and one generic row serves many eras.
 FAR_GAP = {"person": 50, "event_battle": 50, "event_war": 50, "event_treaty": 50, "event_rebellion": 50,
-           "event_natural_disaster": 50, "event_legal_reform": 50, "military_unit": 150, "dynasty": 150,
+           "event_natural_disaster": 50, "event_legal_reform": 50, "event_economic_crisis": 50, "military_unit": 150, "dynasty": 150,
            "diplomatic_relationship": 100}
 
 

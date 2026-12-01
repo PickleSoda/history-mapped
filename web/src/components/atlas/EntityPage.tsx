@@ -3,6 +3,9 @@ import { useMemo, useState } from 'react';
 import type { ReactNode } from 'react';
 import { SaveControls } from '@/components/account/SaveControls';
 import { SuggestEditButton } from '@/components/account/SuggestEdit';
+import { AttributeValue } from '@/components/atlas/AttributeValue';
+import type { AttributeEntities } from '@/components/atlas/AttributeValue';
+import { EconomySection } from '@/components/atlas/EconomySection';
 import { EntityImage, MediaCreditLine } from '@/components/atlas/EntityImage';
 import { PhaseTimeline } from '@/components/atlas/EntityPhases';
 import { TypeBadge } from '@/components/atlas/GroupBadge';
@@ -466,8 +469,11 @@ function GraphSection({ entity, variant }: { entity: EntityDetail; variant: Page
   );
 }
 
+const NO_ATTRIBUTE_ENTITIES: AttributeEntities = {};
+
 function AttributesAndTags({ entity }: { entity: EntityDetail }) {
-  const rows = attributeRows(entity.attributes);
+  const rows = useMemo(() => attributeRows(entity.attributes), [entity.attributes]);
+  const { openEntity } = usePageNav();
   if (rows.length === 0 && entity.tags.length === 0) return null;
   return (
     <Section title={rows.length > 0 ? 'Attributes' : 'Tags'} count={rows.length || undefined}>
@@ -476,7 +482,13 @@ function AttributesAndTags({ entity }: { entity: EntityDetail }) {
           {rows.map((r) => (
             <div key={r.key} className="flex gap-4 border-b border-dashed py-2 text-[13px]">
               <dt className="w-2/5 flex-none text-muted-foreground">{r.label}</dt>
-              <dd className="min-w-0 flex-1 break-words">{r.value}</dd>
+              <dd className="min-w-0 flex-1 break-words">
+                <AttributeValue
+                  row={r}
+                  entities={entity.attribute_entities ?? NO_ATTRIBUTE_ENTITIES}
+                  openEntity={openEntity}
+                />
+              </dd>
             </div>
           ))}
         </dl>
@@ -716,6 +728,10 @@ export function EntityPage({
             </Section>
           )}
           <About entity={entity} />
+          {/* Country series hang on states (and a few island states typed as cities). */}
+          {(entity.entity_type === 'political_entity' || entity.entity_type === 'city') && (
+            <EconomySection id={entity.id} />
+          )}
           <BattleMaps entity={entity} />
           <GraphSection entity={entity} variant={variant} />
           <AttributesAndTags entity={entity} />

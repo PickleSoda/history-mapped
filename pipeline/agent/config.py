@@ -96,6 +96,7 @@ ENTITY_RISK_POLICIES: dict[str, dict] = {
     "event_natural_disaster": {"risk_level": "low", "auto_commit_threshold": 0.90},
     "event_tech_adoption": {"risk_level": "low", "auto_commit_threshold": 0.90},
     "event_legal_reform": {"risk_level": "low", "auto_commit_threshold": 0.90},
+    "event_economic_crisis": {"risk_level": "low", "auto_commit_threshold": 0.90},
     "natural_resource": {"risk_level": "low", "auto_commit_threshold": 0.90},
     "currency_monetary_system": {"risk_level": "low", "auto_commit_threshold": 0.90},
     "intellectual_movement": {"risk_level": "low", "auto_commit_threshold": 0.90},

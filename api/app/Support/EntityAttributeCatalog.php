@@ -6,6 +6,7 @@ namespace App\Support;
 
 use App\Enums\BattleOutcome;
 use App\Enums\BattleSubtype;
+use App\Enums\CrisisSubtype;
 use App\Enums\CulturalWorkSubtype;
 use App\Enums\CurrencyType;
 use App\Enums\DiplomaticStatus;
@@ -160,6 +161,14 @@ final class EntityAttributeCatalog
             'effects_intended' => ['label' => 'Intended Effects', 'kind' => 'long_text', 'max' => 1000, 'hint' => 'Planned outcomes'],
             'effects_unintended' => ['label' => 'Unintended Effects', 'kind' => 'long_text', 'max' => 1000, 'hint' => 'Unexpected consequences'],
             'reversal_date' => ['label' => 'Reversal Date (EDTF)', 'kind' => 'text', 'max' => 50, 'hint' => 'When was it reversed?'],
+        ],
+        'event_economic_crisis' => [
+            'crisis_subtype' => ['label' => 'Crisis Subtype', 'enum' => CrisisSubtype::class],
+            'causes' => ['label' => 'Causes', 'kind' => 'long_text', 'max' => 1000, 'hint' => 'What set it off'],
+            'affected_economies' => ['label' => 'Affected Economies', 'kind' => 'text', 'max' => 500, 'hint' => 'Countries, markets or sectors hit'],
+            'economic_damage' => ['label' => 'Economic Damage', 'kind' => 'text', 'max' => 500, 'hint' => 'Losses, failures, unemployment'],
+            'policy_response' => ['label' => 'Policy Response', 'kind' => 'long_text', 'max' => 1000, 'hint' => 'What governments or banks did'],
+            'long_term_consequences' => ['label' => 'Long-term Consequences', 'kind' => 'long_text', 'max' => 1000, 'hint' => 'Lasting historical effects'],
         ],
         'epidemic_disease' => [
             'epidemic_subtype' => ['label' => 'Epidemic Subtype', 'enum' => EpidemicSubtype::class],

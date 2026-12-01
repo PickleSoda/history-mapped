@@ -20,7 +20,7 @@ You are the **bulk slicer**. The atlas is growing from ~36k entities toward seve
 ```json
 {
   "id": "people-monarchs",                     // kebab-case, unique, names the domain and subject
-  "entity_type": "person",                     // one of our 30 types
+  "entity_type": "person",                     // one of our 31 types
   "description": "Monarchs and consorts born before 1900",
   "where": "?item wdt:P31 wd:Q5 . ?item wdt:P39 ?hm_pos . ?hm_pos wdt:P279* wd:Q116 .",
   "min_sitelinks": 3,                          // the notability bar; enwiki is required by default

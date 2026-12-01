@@ -1,0 +1,28 @@
+{
+  "id": "economy-sites-industrial-heritage",
+  "entity_type": "extraction_infra",
+  "description": "Factories, ironworks, foundries, glassworks, textile mills and shipyards founded before 1900, with their own coordinates",
+  "where": "VALUES ?hm_c { wd:Q83405 wd:Q380342 wd:Q9028293 wd:Q10832530 wd:Q3027462 wd:Q1179791 wd:Q46398483 wd:Q946725 wd:Q3973051 wd:Q190928 } ?item wdt:P31 ?hm_c . ?item wdt:P625 ?hm_co .",
+  "min_sitelinks": 2,
+  "exclude_p31": [
+    "Q1745026",
+    "Q124638970",
+    "Q4830453",
+    "Q783794",
+    "Q27686",
+    "Q23413",
+    "Q152081",
+    "Q5084",
+    "Q18691599",
+    "Q15627509"
+  ],
+  "require": [
+    "dates",
+    "coords"
+  ],
+  "year_max": 1899,
+  "priority": 3,
+  "notes": "Production sites belong to extraction_infra (subtypes shipyard, smithy_foundry, workshop, mill, kiln) not infrastructure_monument. Naval arsenals/munitions excluded; companies (Q4830453, Q783794) excluded. Audit 2026-12-01: 8 naval/military yards, 2 non-industrial buildings and 6 brands/modern firms deleted by hand (economy-sites-industrial-heritage-curated.csv); 18 company-shaped historic works flagged needs_review. Naval-yard classes now excluded.",
+  "exclude_lead": "\\bis (a|an|the)\\b[^.]{0,80}\\b(company|manufacturer|corporation|firm|shipbuilder|shipbuilding|brand|maker|producer)\\b",
+  "keep_desc": "former|historic|defunct|disused|abandoned|museum|heritage|ruins|national register"
+}

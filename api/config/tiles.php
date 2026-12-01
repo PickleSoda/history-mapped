@@ -27,7 +27,7 @@ return [
             'function' => 'tiles.atlas_entities',
             'minzoom' => 0,
             'maxzoom' => 14,
-            'params' => ['groups'],
+            'params' => ['groups', 'themes'],
         ],
     ],
 

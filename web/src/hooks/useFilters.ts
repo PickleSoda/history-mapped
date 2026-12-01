@@ -1,13 +1,14 @@
 import { useQueryState } from 'nuqs';
 import { useCallback, useMemo } from 'react';
-import { parseAsGroups } from '@/lib/url/params';
+import { parseAsGroups, parseAsThemes } from '@/lib/url/params';
 import { ENTITY_GROUPS  } from '@/types/atlas';
 import type {EntityGroup} from '@/types/atlas';
 
 /**
- * Active group filters <-> URL `g`. Filters shape both the list and the map, so
- * they are part of scope and live in the URL. An empty/absent param means "all
- * groups". Written with `replace` (a refinement, not a destination).
+ * Active group filters <-> URL `g`, theme filter <-> URL `th`. Filters shape
+ * both the list and the map, so they are part of scope and live in the URL. An
+ * empty/absent param means "all groups" / "every theme". Written with
+ * `replace` (a refinement, not a destination).
  */
 export function useFilters() {
   const [raw, setRaw] = useQueryState(
@@ -41,5 +42,19 @@ export function useFilters() {
 
   const clear = useCallback(() => setRaw([]), [setRaw]);
 
-  return { groups, raw, toggle, isActive, clear };
+  const [themeParam, setThemeParam] = useQueryState(
+    'th',
+    parseAsThemes.withDefault([]).withOptions({ history: 'replace' }),
+  );
+  const themes = useMemo(
+    () => [...new Set(themeParam.map((t) => t.trim().toLowerCase()).filter(Boolean))].sort(),
+    [themeParam],
+  );
+  /** One theme, or `null` for every theme. */
+  const setTheme = useCallback(
+    (slug: string | null) => void setThemeParam(slug ? [slug] : null),
+    [setThemeParam],
+  );
+
+  return { groups, raw, toggle, isActive, clear, themes, setTheme };
 }

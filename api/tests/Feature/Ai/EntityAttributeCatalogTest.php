@@ -57,7 +57,7 @@ class EntityAttributeCatalogTest extends TestCase
 
     public function test_every_type_with_a_form_section_has_fields(): void
     {
-        $this->assertSame(30, count(array_filter(EntityType::cases(), fn (EntityType $t) => EntityAttributeCatalog::fieldsFor($t) !== [])));
+        $this->assertSame(31, count(array_filter(EntityType::cases(), fn (EntityType $t) => EntityAttributeCatalog::fieldsFor($t) !== [])));
         $this->assertNull(EntityAttributeCatalog::problem(EntityType::Person, 'gender', null), 'null always clears a known key');
         $this->assertNotNull(EntityAttributeCatalog::problem(EntityType::Person, 'political_subtype', 'empire'));
     }

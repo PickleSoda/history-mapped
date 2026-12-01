@@ -1,0 +1,308 @@
+{
+ "slug": "monsoon-route-to-india",
+ "entity": {
+  "name": "Monsoon route to India",
+  "entity_id": "37d07410-db6e-4f70-9da3-58ffbb137380"
+ },
+ "period": {
+  "start": -100,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Hippalus': direct Red Sea to Tamilakam route; trade prosperity 'from the 1st century BCE onwards' (first year of 1st century BC)",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Berenice to Muziris across the Arabian Sea",
+   "kind": "sea",
+   "waypoints": [
+    {
+     "name": "Berenice Troglodytica",
+     "at": [
+      35.47594,
+      23.91095
+     ]
+    },
+    {
+     "name": "Red Sea (mid-channel)",
+     "at": [
+      38.2,
+      21.0
+     ]
+    },
+    {
+     "name": "Red Sea (mid-channel, south)",
+     "at": [
+      40.2,
+      17.3
+     ]
+    },
+    {
+     "name": "Red Sea (southern end)",
+     "at": [
+      42.0,
+      14.6
+     ]
+    },
+    {
+     "name": "Bab-el-Mandeb",
+     "at": [
+      43.31282,
+      12.57438
+     ]
+    },
+    {
+     "name": "Cape Guardafui",
+     "at": [
+      51.28588,
+      11.83327
+     ]
+    },
+    {
+     "name": "Muziris",
+     "at": [
+      76.19566,
+      10.22386
+     ]
+    }
+   ],
+   "line": [
+    [
+     35.4759,
+     23.9109
+    ],
+    [
+     36.0301,
+     23.3325
+    ],
+    [
+     36.5794,
+     22.7521
+    ],
+    [
+     37.124,
+     22.1698
+    ],
+    [
+     37.6642,
+     21.5858
+    ],
+    [
+     38.2,
+     21.0
+    ],
+    [
+     38.6074,
+     20.2618
+    ],
+    [
+     39.0109,
+     19.5226
+    ],
+    [
+     39.4107,
+     18.7826
+    ],
+    [
+     39.807,
+     18.0417
+    ],
+    [
+     40.2,
+     17.3
+    ],
+    [
+     40.6546,
+     16.6264
+    ],
+    [
+     41.1061,
+     15.9519
+    ],
+    [
+     41.5545,
+     15.2764
+    ],
+    [
+     42.0,
+     14.6
+    ],
+    [
+     42.4401,
+     13.9256
+    ],
+    [
+     42.8777,
+     13.2503
+    ],
+    [
+     43.3128,
+     12.5744
+    ],
+    [
+     44.2009,
+     12.5035
+    ],
+    [
+     45.0884,
+     12.4297
+    ],
+    [
+     45.9754,
+     12.353
+    ],
+    [
+     46.8619,
+     12.2734
+    ],
+    [
+     47.7478,
+     12.191
+    ],
+    [
+     48.6332,
+     12.1057
+    ],
+    [
+     49.518,
+     12.0177
+    ],
+    [
+     50.4023,
+     11.9269
+    ],
+    [
+     51.2859,
+     11.8333
+    ],
+    [
+     52.1794,
+     11.8122
+    ],
+    [
+     53.0728,
+     11.7884
+    ],
+    [
+     53.966,
+     11.7618
+    ],
+    [
+     54.859,
+     11.7324
+    ],
+    [
+     55.7518,
+     11.7002
+    ],
+    [
+     56.6444,
+     11.6653
+    ],
+    [
+     57.5368,
+     11.6276
+    ],
+    [
+     58.4289,
+     11.5871
+    ],
+    [
+     59.3207,
+     11.544
+    ],
+    [
+     60.2123,
+     11.4981
+    ],
+    [
+     61.1036,
+     11.4495
+    ],
+    [
+     61.9945,
+     11.3982
+    ],
+    [
+     62.8851,
+     11.3443
+    ],
+    [
+     63.7754,
+     11.2876
+    ],
+    [
+     64.6653,
+     11.2283
+    ],
+    [
+     65.5549,
+     11.1664
+    ],
+    [
+     66.444,
+     11.1018
+    ],
+    [
+     67.3328,
+     11.0347
+    ],
+    [
+     68.2211,
+     10.9649
+    ],
+    [
+     69.1091,
+     10.8926
+    ],
+    [
+     69.9965,
+     10.8177
+    ],
+    [
+     70.8836,
+     10.7403
+    ],
+    [
+     71.7701,
+     10.6604
+    ],
+    [
+     72.6562,
+     10.578
+    ],
+    [
+     73.5418,
+     10.4931
+    ],
+    [
+     74.4269,
+     10.4058
+    ],
+    [
+     75.3116,
+     10.316
+    ],
+    [
+     76.1957,
+     10.2239
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Hippalus",
+   "url": "https://en.wikipedia.org/wiki/Hippalus"
+  },
+  {
+   "title": "Periplus of the Erythraean Sea",
+   "url": "https://en.wikipedia.org/wiki/Periplus_of_the_Erythraean_Sea"
+  },
+  {
+   "title": "Berenice Troglodytica",
+   "url": "https://en.wikipedia.org/wiki/Berenice_Troglodytica"
+  }
+ ],
+ "notes": "Red Sea mid-channel points, Bab-el-Mandeb and Cape Guardafui are passage waypoints so the line stays on water; the article says only 'from Red Sea ports like Berenice ... across the Arabian Sea to Muziris'. Dating: Hippalus 'probably lived in the 1st century BCE'. No end date given; null."
+}

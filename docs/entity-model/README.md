@@ -199,11 +199,11 @@ search filters. Its relation methods return Eloquent `HasMany`, `HasOne`, `Belon
 
 | Lives on `entities` | Lives in a satellite table | Lives in `attributes` (jsonb) |
 |---|---|---|
-| `name`, `entity_type`, `entity_group` (stored, derived from the type), `wikidata_id`, `summary` (one sentence), `significance`, `description` (paragraphs), `impact_score` (1–100), `display_priority`, `verification_status`, `confidence`, `date_confidence`, `location_confidence`, `date_method`, `duration_type`, `location_method`, `icon_class`, `source_citations`, `embedding` | names → `entity_aliases`; dates → `entity_temporal_ranges`; base location → `entity_locations`; tags → `entity_tags`; map geometry → `geometry_periods`; external links → `entity_geo_refs` | type-specific fields (125 keys across the 30 types, validated by `App\Support\EntityAttributeCatalog`); `date_raw`, `era_label`, `confidence_notes`, `entity_color`; images in `media_refs`; internal keys starting with `_` |
+| `name`, `entity_type`, `entity_group` (stored, derived from the type), `wikidata_id`, `summary` (one sentence), `significance`, `description` (paragraphs), `impact_score` (1–100), `display_priority`, `verification_status`, `confidence`, `date_confidence`, `location_confidence`, `date_method`, `duration_type`, `location_method`, `icon_class`, `source_citations`, `embedding` | names → `entity_aliases`; dates → `entity_temporal_ranges`; base location → `entity_locations`; tags → `entity_tags`; map geometry → `geometry_periods`; external links → `entity_geo_refs` | type-specific fields (130 keys across the 31 types, validated by `App\Support\EntityAttributeCatalog`); `date_raw`, `era_label`, `confidence_notes`, `entity_color`; images in `media_refs`; internal keys starting with `_` |
 
 There are no per-type tables: a person's `birth_date` and a battle's `outcome` both live in
 `attributes`. The API flattens the satellites back into convenience fields such as
-`temporal_start`, `location_name`, `geom`, `alternative_names` and `tags`. The 30 types, their
+`temporal_start`, `location_name`, `geom`, `alternative_names` and `tags`. The 31 types, their
 groups and attributes are in [Entity types](entity-specification.md).
 
 ## Time model
@@ -311,6 +311,6 @@ content table has a foreign key to them.
 
 ## Where next
 
-- [Entity types](entity-specification.md): the 30 types, their enums and attributes
+- [Entity types](entity-specification.md): the 31 types, their enums and attributes
 - [Relationship types](relationships.md): all 74 types with examples
 - [For historians](for-historians.md) and [For geographers](for-geodata-contributors.md)

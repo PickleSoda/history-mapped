@@ -11,6 +11,7 @@ use App\Actions\Entity\ListEntitiesAction;
 use App\Actions\Entity\MapEntitiesAction;
 use App\Actions\Entity\MapEntitiesByYearAction;
 use App\Actions\Entity\MapFocusAction;
+use App\Actions\Entity\ResolveAttributeEntitiesAction;
 use App\Actions\Entity\UpdateEntityAction;
 use App\DTOs\EntityData;
 use App\DTOs\EntityFilterData;
@@ -204,10 +205,13 @@ class EntityController extends Controller
      * GET /api/v1/entities/{entity}
      *
      * Single entity with full detail. Optionally include relationships.
+     * `attribute_entities` maps the Wikidata references in `attributes` to
+     * the atlas entities holding those QIDs.
      */
     public function show(
         string $entity,
         GetEntityAction $action,
+        ResolveAttributeEntitiesAction $resolveAttributeEntities,
     ): EntityResource {
         // Story summaries only; the document is served by GET /map-stories/{slug}.
         $with = ['mapStories' => fn ($q) => $q->select(MapStory::SUMMARY_COLUMNS)];
@@ -219,7 +223,11 @@ class EntityController extends Controller
             ];
         }
 
-        return new EntityResource($action($entity, $with));
+        $model = $action($entity, $with);
+
+        return (new EntityResource($model))->withAttributeEntities(
+            $resolveAttributeEntities(EntityResource::publicAttributes($model->attributes ?? [])),
+        );
     }
 
     /**

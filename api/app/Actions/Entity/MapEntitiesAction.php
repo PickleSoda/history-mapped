@@ -8,6 +8,7 @@ use App\Enums\ConfidenceLevel;
 use App\Enums\EntityGroup;
 use App\Enums\EntityType;
 use App\Enums\VerificationStatus;
+use App\Models\Tag;
 use App\Services\ZoomImpactThreshold;
 use App\Services\ZoomSimplification;
 use Illuminate\Support\Facades\DB;
@@ -151,6 +152,24 @@ class MapEntitiesAction
             $query->whereIn('entities.entity_group', $groupValues);
         } elseif (isset($filters['group'])) {
             $query->where('entities.entity_group', EntityGroup::from($filters['group'])->value);
+        }
+
+        // Optional tags (the map's theme lens): one tag from every facet must
+        // match, any within a facet (Tag::filterGroups); an unknown slug matches nothing.
+        if (isset($filters['tags']) && is_array($filters['tags']) && $filters['tags'] !== []) {
+            $tagGroups = Tag::filterGroups(array_values(array_map('strval', $filters['tags'])));
+            if ($tagGroups === null) {
+                $query->whereRaw('false');
+            } else {
+                foreach ($tagGroups as $tagGroup) {
+                    $query->whereExists(function ($sub) use ($tagGroup): void {
+                        $sub->selectRaw('1')
+                            ->from('entity_tags as etm')
+                            ->whereColumn('etm.entity_id', 'entities.entity_id')
+                            ->whereIn('etm.tag', $tagGroup);
+                    });
+                }
+            }
         }
 
         // Temporal predicate via int4range (mirrors gp_active_range_gist_idx, so

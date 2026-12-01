@@ -37,6 +37,7 @@ export { useChronicleList } from './useChronicleList';
 export { useTags } from './useTags';
 export { useBrowseTab, useChronicleTags, useOpenBrowseTab, useShowChroniclesTagged } from './useChronicleTags';
 export { useEntityChronicles } from './useEntityChronicles';
+export { useEntityEconomy } from './useEntityEconomy';
 export { useEntityTimeline } from './useEntityTimeline';
 export { useEntityGraph, useChronicleGraph, useFetchNeighbourhood } from './useGraph';
 export { usePrefetchEntity } from './usePrefetchEntity';

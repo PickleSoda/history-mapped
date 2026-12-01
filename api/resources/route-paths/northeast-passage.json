@@ -1,0 +1,422 @@
+{
+ "slug": "northeast-passage",
+ "entity": {
+  "name": "Northeast Passage",
+  "wikidata": "Q203117"
+ },
+ "period": {
+  "start": 1878,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Northeast Passage': Nordenskiold's Vega expedition 'made the first complete passage' in 1878-79",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Arkhangelsk to Cape Dezhnev and the Bering Strait",
+   "kind": "sea",
+   "waypoints": [
+    {
+     "name": "Arkhangelsk",
+     "at": [
+      40.529,
+      64.541
+     ]
+    },
+    {
+     "name": "White Sea throat",
+     "at": [
+      41.5,
+      66.2
+     ]
+    },
+    {
+     "name": "Off the Kola coast",
+     "at": [
+      40.2,
+      67.3
+     ]
+    },
+    {
+     "name": "Off Kanin Nos",
+     "at": [
+      42.0,
+      69.0
+     ]
+    },
+    {
+     "name": "Barents Sea",
+     "at": [
+      48.0,
+      69.0
+     ]
+    },
+    {
+     "name": "Kara Strait",
+     "at": [
+      58.05,
+      70.468
+     ]
+    },
+    {
+     "name": "Kara Sea",
+     "at": [
+      70.0,
+      72.5
+     ]
+    },
+    {
+     "name": "North of the Yamal Peninsula",
+     "at": [
+      72.5,
+      74.0
+     ]
+    },
+    {
+     "name": "North of the Taimyr coast",
+     "at": [
+      90.0,
+      77.0
+     ]
+    },
+    {
+     "name": "Cape Chelyuskin",
+     "at": [
+      104.256,
+      77.723
+     ]
+    },
+    {
+     "name": "Laptev Sea",
+     "at": [
+      115.0,
+      76.2
+     ]
+    },
+    {
+     "name": "Laptev Sea east",
+     "at": [
+      130.0,
+      74.0
+     ]
+    },
+    {
+     "name": "Dmitry Laptev Strait",
+     "at": [
+      142.0,
+      72.9
+     ]
+    },
+    {
+     "name": "East Siberian Sea",
+     "at": [
+      155.0,
+      73.0
+     ]
+    },
+    {
+     "name": "East Siberian Sea east",
+     "at": [
+      170.0,
+      71.2
+     ]
+    },
+    {
+     "name": "Chukchi Sea",
+     "at": [
+      -175.0,
+      69.0
+     ]
+    },
+    {
+     "name": "Cape Dezhnev",
+     "at": [
+      -169.652,
+      66.08
+     ]
+    }
+   ],
+   "line": [
+    [
+     40.529,
+     64.541
+    ],
+    [
+     40.9992,
+     65.3713
+    ],
+    [
+     41.5,
+     66.2
+    ],
+    [
+     40.8645,
+     66.7513
+    ],
+    [
+     40.2,
+     67.3
+    ],
+    [
+     40.7708,
+     67.8688
+    ],
+    [
+     41.37,
+     68.4355
+    ],
+    [
+     42.0,
+     69.0
+    ],
+    [
+     43.9993,
+     69.0234
+    ],
+    [
+     46.0007,
+     69.0234
+    ],
+    [
+     48.0,
+     69.0
+    ],
+    [
+     49.8964,
+     69.3384
+    ],
+    [
+     51.8513,
+     69.6553
+    ],
+    [
+     53.8632,
+     69.9499
+    ],
+    [
+     55.9303,
+     70.2212
+    ],
+    [
+     58.05,
+     70.468
+    ],
+    [
+     60.2365,
+     70.9323
+    ],
+    [
+     62.5249,
+     71.3696
+    ],
+    [
+     64.9156,
+     71.778
+    ],
+    [
+     67.4081,
+     72.1554
+    ],
+    [
+     70.0,
+     72.5
+    ],
+    [
+     71.1956,
+     73.2538
+    ],
+    [
+     72.5,
+     74.0
+    ],
+    [
+     74.9339,
+     74.583
+    ],
+    [
+     77.5495,
+     75.1374
+    ],
+    [
+     80.3572,
+     75.6601
+    ],
+    [
+     83.3652,
+     76.1474
+    ],
+    [
+     86.5791,
+     76.5953
+    ],
+    [
+     90.0,
+     77.0
+    ],
+    [
+     93.4023,
+     77.2506
+    ],
+    [
+     96.9264,
+     77.456
+    ],
+    [
+     100.5523,
+     77.6141
+    ],
+    [
+     104.256,
+     77.723
+    ],
+    [
+     107.1748,
+     77.3848
+    ],
+    [
+     109.9372,
+     77.0166
+    ],
+    [
+     112.5444,
+     76.6209
+    ],
+    [
+     115.0,
+     76.2
+    ],
+    [
+     118.3471,
+     75.8411
+    ],
+    [
+     121.5224,
+     75.4381
+    ],
+    [
+     124.5222,
+     74.9947
+    ],
+    [
+     127.3469,
+     74.5142
+    ],
+    [
+     130.0,
+     74.0
+    ],
+    [
+     133.1404,
+     73.7903
+    ],
+    [
+     136.1945,
+     73.5357
+    ],
+    [
+     139.1507,
+     73.2381
+    ],
+    [
+     142.0,
+     72.9
+    ],
+    [
+     144.5784,
+     72.9859
+    ],
+    [
+     147.1773,
+     73.0391
+    ],
+    [
+     149.7871,
+     73.0592
+    ],
+    [
+     152.398,
+     73.0462
+    ],
+    [
+     155.0,
+     73.0
+    ],
+    [
+     157.695,
+     72.7821
+    ],
+    [
+     160.3196,
+     72.5294
+    ],
+    [
+     162.8669,
+     72.2431
+    ],
+    [
+     165.3316,
+     71.9251
+    ],
+    [
+     167.7101,
+     71.5768
+    ],
+    [
+     170.0,
+     71.2
+    ],
+    [
+     172.332,
+     70.9654
+    ],
+    [
+     174.6061,
+     70.7023
+    ],
+    [
+     176.8182,
+     70.4118
+    ],
+    [
+     178.9655,
+     70.095
+    ],
+    [
+     -178.9544,
+     69.7533
+    ],
+    [
+     -176.9426,
+     69.3879
+    ],
+    [
+     -175.0,
+     69.0
+    ],
+    [
+     -173.5358,
+     68.287
+    ],
+    [
+     -172.161,
+     67.5619
+    ],
+    [
+     -170.8686,
+     66.8259
+    ],
+    [
+     -169.652,
+     66.08
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Northeast Passage",
+   "url": "https://en.wikipedia.org/wiki/Northeast_Passage"
+  }
+ ],
+ "notes": "period.start is 1878, the Vega expedition (1878-79), which the article calls the first complete passage; earlier voyages (Dezhnev 1648, the Mangazeya seaway to 1619) covered only parts. Drew the main route the article gives: the Barents, Kara, Laptev, East Siberian and Chukchi seas, naming Arkhangelsk, the Kara Strait, Cape Chelyuskin and Cape Dezhnev. The Vega's own start port and its winter site are not named in the article. The Mangazeya portage to the Gulf of Ob and the Kolyma and Lena river mouths are not drawn separately. Sea fixes are open-water points."
+}

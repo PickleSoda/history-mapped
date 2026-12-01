@@ -1,0 +1,165 @@
+{
+ "slug": "via-clodia",
+ "entity": {
+  "name": "Via Clodia",
+  "wikidata": "Q692488"
+ },
+ "period": {
+  "start": -225,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Via Clodia', lead: 'from 225 BC it was paved'; road in use from end of 3rd century BC",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Rome to Saturnia",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Rome",
+     "at": [
+      12.4829,
+      41.8933
+     ]
+    },
+    {
+     "name": "Careias",
+     "at": [
+      12.31727,
+      42.02225
+     ]
+    },
+    {
+     "name": "Forum Clodii (Bracciano)",
+     "at": [
+      12.17386,
+      42.1011
+     ]
+    },
+    {
+     "name": "Blera",
+     "at": [
+      12.03166,
+      42.27252
+     ]
+    },
+    {
+     "name": "Tuscania",
+     "at": [
+      11.87026,
+      42.42021
+     ]
+    },
+    {
+     "name": "Marta",
+     "at": [
+      11.92491,
+      42.53391
+     ]
+    },
+    {
+     "name": "Saturnia",
+     "at": [
+      11.50499,
+      42.66522
+     ]
+    }
+   ],
+   "line": [
+    [
+     12.4829,
+     41.8933
+    ],
+    [
+     12.3173,
+     42.0222
+    ],
+    [
+     12.1739,
+     42.1011
+    ],
+    [
+     12.0317,
+     42.2725
+    ],
+    [
+     11.8703,
+     42.4202
+    ],
+    [
+     11.9249,
+     42.5339
+    ],
+    [
+     11.505,
+     42.6652
+    ]
+   ]
+  },
+  {
+   "id": "nova",
+   "label": "Via Clodia Nova, Lucca to Luni",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Lucca",
+     "at": [
+      10.50288,
+      43.84284
+     ]
+    },
+    {
+     "name": "Piazza al Serchio",
+     "at": [
+      10.30092,
+      44.18348
+     ]
+    },
+    {
+     "name": "Fosdinovo",
+     "at": [
+      10.01887,
+      44.13382
+     ]
+    },
+    {
+     "name": "Luni",
+     "at": [
+      10.05398,
+      44.08909
+     ]
+    }
+   ],
+   "line": [
+    [
+     10.5029,
+     43.8428
+    ],
+    [
+     10.4022,
+     44.0132
+    ],
+    [
+     10.3009,
+     44.1835
+    ],
+    [
+     10.0189,
+     44.1338
+    ],
+    [
+     10.054,
+     44.0891
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Via Clodia",
+   "url": "https://en.wikipedia.org/wiki/Via_Clodia"
+  }
+ ],
+ "notes": "Stages from the Tabula Peutingeriana; Maternum and the road's possible rejoining of the Via Cassia towards Florentia not drawn (uncertain). Via Clodia Nova (183 BC) drawn as a separate line; its start date is later than the main road's."
+}

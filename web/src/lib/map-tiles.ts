@@ -3,9 +3,9 @@
  * set, the `entities` source reads all-time vector tiles from Martin instead
  * of GeoJSON viewport queries, so the timeline year and the group filter
  * become client-side filter expressions on our three entity layers, built
- * here. The group filter also goes into the tile URL (`?groups=`), so the
- * server thins each tile within the selected groups instead of leaving the
- * low zooms to polities and events. The OHM basemap layers keep their own
+ * here. The group and theme filters also go into the tile URL (`?groups=`,
+ * `?themes=`), so the server thins each tile within the selection instead of
+ * leaving the low zooms to polities and events. The OHM basemap layers keep their own
  * date filter (`applyOhmLayerDateFilter`).
  *
  * Tile contract: docs/schemas/atlas-tiles.md (spec §4).
@@ -36,6 +36,12 @@ export const isPolygon: FilterSpecification = [
 export const isPoint: FilterSpecification = [
   'match', ['geometry-type'], ['Point', 'MultiPoint'], true, false,
 ];
+/** Lines: trade routes (the route line and its label layers). */
+export const isLine: FilterSpecification = [
+  'match', ['geometry-type'], ['LineString', 'MultiLineString'], true, false,
+];
+
+const GEOMETRY_FILTER = { point: isPoint, polygon: isPolygon, line: isLine } as const;
 
 /**
  * The Martin tile root without a trailing slash, or `null` when tile mode is
@@ -59,29 +65,42 @@ function isGroupSubset(groups: readonly EntityGroup[]): boolean {
 
 /**
  * The tile URL template. A group subset rides along as `?groups=` in canonical
- * order and upper case (one URL per subset, so caches are shared): the tile
- * function then lifts its importance gate and fills each tile's cap from those
- * groups only (docs/schemas/atlas-tiles.md, "Group filter").
+ * order and upper case, themes as `?themes=` sorted (one URL per selection, so
+ * caches are shared): the tile function then lifts its importance gate and
+ * fills each tile's cap from the selection only (docs/schemas/atlas-tiles.md,
+ * "Group and theme filters").
  */
-export function entityTileUrl(groups: readonly EntityGroup[] = []): string {
+export function entityTileUrl(
+  groups: readonly EntityGroup[] = [],
+  themes: readonly string[] = [],
+): string {
   const base = `${mapTilesUrl() ?? ''}/${TILE_FUNCTION}/{z}/{x}/{y}`;
-  if (!isGroupSubset(groups)) return base;
-  const selected = ENTITY_GROUPS.filter((g) => groups.includes(g)).map((g) => g.toUpperCase());
-  return `${base}?groups=${selected.join(',')}`;
+  const query: string[] = [];
+  if (isGroupSubset(groups)) {
+    const selected = ENTITY_GROUPS.filter((g) => groups.includes(g)).map((g) => g.toUpperCase());
+    query.push(`groups=${selected.join(',')}`);
+  }
+  const slugs = [...new Set(themes)].sort();
+  if (slugs.length > 0) query.push(`themes=${slugs.map(encodeURIComponent).join(',')}`);
+  return query.length > 0 ? `${base}?${query.join('&')}` : base;
 }
 
 /** The vector source for our overlay in tile mode. */
-export function entityTileSource(groups: readonly EntityGroup[] = []): VectorSourceSpecification {
+export function entityTileSource(
+  groups: readonly EntityGroup[] = [],
+  themes: readonly string[] = [],
+): VectorSourceSpecification {
   return {
     type: 'vector',
-    tiles: [entityTileUrl(groups)],
+    tiles: [entityTileUrl(groups, themes)],
     minzoom: 0,
     maxzoom: 14,
   };
 }
 
 /**
- * Point our vector source at the tiles for `groups`, when it is not already.
+ * Point our vector source at the tiles for `groups` and `themes`, when it is
+ * not already.
  * MapLibre reloads the tiles in place: the old ones stay drawn until the new
  * ones land, and the client-side group filter hides the unselected groups
  * meanwhile.
@@ -89,19 +108,22 @@ export function entityTileSource(groups: readonly EntityGroup[] = []): VectorSou
 export function syncEntityTileSource(
   map: Pick<MapLibreMap, 'getSource'>,
   groups: readonly EntityGroup[],
+  themes: readonly string[] = [],
 ): void {
   const source = map.getSource(SOURCE_ID) as VectorTileSource | undefined;
   if (source?.type !== 'vector') return;
-  const url = entityTileUrl(groups);
+  const url = entityTileUrl(groups, themes);
   if (source.tiles?.length === 1 && source.tiles[0] === url) return;
   source.setTiles([url]);
 }
 
 export interface EntityLayerFilterOptions {
-  geometry: 'point' | 'polygon';
+  geometry: 'point' | 'polygon' | 'line';
   time: TimeState;
   /** Active groups (lowercase); empty or all of them = no group filter. */
   groups: readonly EntityGroup[];
+  /** Theme tag slugs; a feature passes with any of them. Empty = no filter. */
+  themes?: readonly string[];
 }
 
 /** The timeline position as date strings, in our numbering (BCE negative, no year 0). */
@@ -122,8 +144,9 @@ export function entityLayerFilter({
   geometry,
   time,
   groups,
+  themes = [],
 }: EntityLayerFilterOptions): FilterSpecification {
-  const parts: unknown[] = ['all', geometry === 'point' ? isPoint : isPolygon];
+  const parts: unknown[] = ['all', GEOMETRY_FILTER[geometry]];
 
   const range = ohmDateRange(timeDateInput(time));
   if (range) {
@@ -146,26 +169,36 @@ export function entityLayerFilter({
     ]);
   }
 
+  // `themes` is a comma-joined tile property ("trade,war"): match whole slugs.
+  if (themes.length > 0) {
+    const padded = ['concat', ',', ['coalesce', ['get', 'themes'], ''], ','];
+    parts.push(['any', ...themes.map((t) => ['in', `,${t},`, padded])]);
+  }
+
   return parts as FilterSpecification;
 }
 
 export interface ApplyEntityLayerFiltersOptions {
-  layers: { fill: string; line: string; symbol: string };
+  /** `line` is the territory outline; `routes` are the route line layers. */
+  layers: { fill: string; line: string; symbol: string; routes?: readonly string[] };
   time: TimeState;
   groups: readonly EntityGroup[];
+  themes?: readonly string[];
 }
 
-/** Filter our fill / line / symbol layers (those present) for tile mode. */
+/** Filter our fill / outline / symbol / route layers (those present) for tile mode. */
 export function applyEntityLayerFilters(
   map: Pick<MapLibreMap, 'getLayer' | 'setFilter'>,
-  { layers, time, groups }: ApplyEntityLayerFiltersOptions,
+  { layers, time, groups, themes = [] }: ApplyEntityLayerFiltersOptions,
 ): void {
-  const polygon = entityLayerFilter({ geometry: 'polygon', time, groups });
-  const point = entityLayerFilter({ geometry: 'point', time, groups });
+  const polygon = entityLayerFilter({ geometry: 'polygon', time, groups, themes });
+  const point = entityLayerFilter({ geometry: 'point', time, groups, themes });
+  const line = entityLayerFilter({ geometry: 'line', time, groups, themes });
   const targets: [string, FilterSpecification][] = [
     [layers.fill, polygon],
     [layers.line, polygon],
     [layers.symbol, point],
+    ...(layers.routes ?? []).map((id): [string, FilterSpecification] => [id, line]),
   ];
   for (const [id, filter] of targets) {
     if (map.getLayer(id)) map.setFilter(id, filter);

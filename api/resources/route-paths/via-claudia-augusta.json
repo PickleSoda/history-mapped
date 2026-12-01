@@ -1,0 +1,179 @@
+{
+ "slug": "via-claudia-augusta",
+ "entity": {
+  "name": "Via Claudia Augusta",
+  "wikidata": "Q685132"
+ },
+ "period": {
+  "start": -15,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Via Claudia Augusta', History: Drusus ordered the improvement in 15 BC; completed 46-47 AD",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Ostiglia to Mertingen",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Ostiglia",
+     "at": [
+      11.13641,
+      45.07039
+     ]
+    },
+    {
+     "name": "Tridentum",
+     "at": [
+      11.12974,
+      46.10295
+     ]
+    },
+    {
+     "name": "Pons Drusi (Bolzano)",
+     "at": [
+      11.23018,
+      46.65593
+     ]
+    },
+    {
+     "name": "Maia (Merano)",
+     "at": [
+      11.16463,
+      46.67135
+     ]
+    },
+    {
+     "name": "Reschen Pass",
+     "at": [
+      10.51012,
+      46.83435
+     ]
+    },
+    {
+     "name": "Augusta Vindelicorum",
+     "at": [
+      10.89795,
+      48.36903
+     ]
+    },
+    {
+     "name": "Sumuntorium (Mertingen)",
+     "at": [
+      10.7966,
+      48.65306
+     ]
+    }
+   ],
+   "line": [
+    [
+     11.1364,
+     45.0704
+    ],
+    [
+     11.1342,
+     45.4146
+    ],
+    [
+     11.132,
+     45.7588
+    ],
+    [
+     11.1297,
+     46.1029
+    ],
+    [
+     11.1797,
+     46.3795
+    ],
+    [
+     11.2302,
+     46.6559
+    ],
+    [
+     11.1646,
+     46.6713
+    ],
+    [
+     10.8379,
+     46.7533
+    ],
+    [
+     10.5101,
+     46.8344
+    ],
+    [
+     10.5859,
+     47.1414
+    ],
+    [
+     10.6625,
+     47.4484
+    ],
+    [
+     10.7401,
+     47.7553
+    ],
+    [
+     10.8185,
+     48.0622
+    ],
+    [
+     10.8979,
+     48.369
+    ],
+    [
+     10.7966,
+     48.6531
+    ]
+   ]
+  },
+  {
+   "id": "altinum",
+   "label": "Altinum to Tridentum",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Altinum",
+     "at": [
+      12.39726,
+      45.54471
+     ]
+    },
+    {
+     "name": "Tridentum",
+     "at": [
+      11.12974,
+      46.10295
+     ]
+    }
+   ],
+   "line": [
+    [
+     12.3973,
+     45.5447
+    ],
+    [
+     11.9776,
+     45.7323
+    ],
+    [
+     11.5551,
+     45.9184
+    ],
+    [
+     11.1297,
+     46.1029
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Via Claudia Augusta",
+   "url": "https://en.wikipedia.org/wiki/Via_Claudia_Augusta"
+  }
+ ],
+ "notes": "Course between Tridentum and Altinum, and the Inn/Lech valleys north of the Reschen Pass, not drawn in detail: the article names no towns there. Start taken as 15 BC (Drusus's order); road completed 46-47 AD. Brenner Pass (2nd century) not drawn."
+}

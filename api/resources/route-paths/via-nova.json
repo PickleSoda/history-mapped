@@ -1,0 +1,73 @@
+{
+ "slug": "via-nova",
+ "entity": {
+  "name": "Via Nova",
+  "wikidata": "Q2738446"
+ },
+ "period": {
+  "start": 79,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Via XVIII', History: built between the years 79 and 80 during the rule of Vespasian",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Bracara Augusta to Asturica Augusta",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Bracara Augusta (Braga)",
+     "at": [
+      -8.428,
+      41.55106
+     ]
+    },
+    {
+     "name": "Asturica Augusta (Astorga)",
+     "at": [
+      -6.05292,
+      42.4554
+     ]
+    }
+   ],
+   "line": [
+    [
+     -8.428,
+     41.5511
+    ],
+    [
+     -8.0368,
+     41.7052
+    ],
+    [
+     -7.6438,
+     41.8579
+    ],
+    [
+     -7.2489,
+     42.0093
+    ],
+    [
+     -6.8521,
+     42.1594
+    ],
+    [
+     -6.4535,
+     42.3081
+    ],
+    [
+     -6.0529,
+     42.4554
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Via XVIII",
+   "url": "https://en.wikipedia.org/wiki/Via_XVIII"
+  }
+ ],
+ "notes": "The article names eleven mansiones but not by name, so only the two endpoints are drawn. Restored under Maximinus Thrax; no end year given."
+}

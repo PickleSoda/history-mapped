@@ -1,0 +1,150 @@
+{
+ "slug": "via-cassia",
+ "entity": {
+  "name": "Via Cassia",
+  "wikidata": "Q849300"
+ },
+ "period": {
+  "start": -45,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Via Cassia', lead: not earlier than 187 BC; Cicero mentions it in 45 BC",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Rome to Luna",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Rome",
+     "at": [
+      12.4829,
+      41.8933
+     ]
+    },
+    {
+     "name": "Sutrium",
+     "at": [
+      12.2151,
+      42.247
+     ]
+    },
+    {
+     "name": "Volsinii (Bolsena)",
+     "at": [
+      11.985,
+      42.6441
+     ]
+    },
+    {
+     "name": "Clusium",
+     "at": [
+      11.9477,
+      43.0165
+     ]
+    },
+    {
+     "name": "Arretium",
+     "at": [
+      11.7639,
+      43.5172
+     ]
+    },
+    {
+     "name": "Florentia",
+     "at": [
+      11.2556,
+      43.7698
+     ]
+    },
+    {
+     "name": "Pistoria",
+     "at": [
+      10.8687,
+      43.9741
+     ]
+    },
+    {
+     "name": "Luca",
+     "at": [
+      10.4544,
+      44.0178
+     ]
+    },
+    {
+     "name": "Luna",
+     "at": [
+      10.0425,
+      44.085
+     ]
+    }
+   ],
+   "line": [
+    [
+     12.4829,
+     41.8933
+    ],
+    [
+     12.3494,
+     42.0702
+    ],
+    [
+     12.2151,
+     42.247
+    ],
+    [
+     12.1004,
+     42.4456
+    ],
+    [
+     11.985,
+     42.6441
+    ],
+    [
+     11.9664,
+     42.8303
+    ],
+    [
+     11.9477,
+     43.0165
+    ],
+    [
+     11.8562,
+     43.2669
+    ],
+    [
+     11.7639,
+     43.5172
+    ],
+    [
+     11.5103,
+     43.6438
+    ],
+    [
+     11.2556,
+     43.7698
+    ],
+    [
+     10.8687,
+     43.9741
+    ],
+    [
+     10.4544,
+     44.0178
+    ],
+    [
+     10.0425,
+     44.085
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Via Cassia",
+   "url": "https://en.wikipedia.org/wiki/Via_Cassia"
+  }
+ ],
+ "notes": "Construction date uncertain (not before 187 BC); start -45 is the first attested existence. Baccanae not located, left out; Via Amerina branch not drawn. Volsinii drawn at Bolsena, a small offset from the ancient site."
+}

@@ -57,6 +57,8 @@ const OHM_ADMIN_TILES = 'https://vtiles.openhistoricalmap.org/maps/ohm_admin/{z}
 const ENTITY_SYMBOLS = 'entities-symbols';
 const ENTITY_FILL = 'entities-fill';
 const ENTITY_LINE = 'entities-line';
+const ENTITY_ROUTE = 'entities-routes';
+const ENTITY_ROUTE_LABEL = 'entities-route-labels';
 
 const role = (r: string): ExpressionSpecification => ['==', ['get', 'role'], r];
 /** An arc fully drawn, plain. */
@@ -335,6 +337,8 @@ const FADED: [string, string][] = [
   [ENTITY_SYMBOLS, 'text-opacity'],
   [ENTITY_FILL, 'fill-opacity'],
   [ENTITY_LINE, 'line-opacity'],
+  [ENTITY_ROUTE, 'line-opacity'],
+  [ENTITY_ROUTE_LABEL, 'text-opacity'],
 ];
 /** Paint values before the fade, per map (a rebuilt style starts afresh). */
 const ORIGINAL = new WeakMap<MapLibreMap, Map<string, unknown>>();

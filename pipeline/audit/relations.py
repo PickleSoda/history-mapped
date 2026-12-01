@@ -18,7 +18,7 @@ from pipeline.audit.dates import DATED_TYPES, row_range, tolerance
 PERSON = {"person"}
 POLITY_GROUP = {"political_entity", "dynasty", "person", "military_unit", "diplomatic_relationship", "social_class"}
 EVENTS = {"event_war", "event_battle", "event_treaty", "event_rebellion", "event_natural_disaster",
-          "event_tech_adoption", "event_legal_reform", "migration", "epidemic_disease"}
+          "event_tech_adoption", "event_legal_reform", "event_economic_crisis", "migration", "epidemic_disease"}
 PLACES = {"city", "infrastructure_monument", "extraction_infra", "educational_institution"}
 TERRITORY = PLACES | {"political_entity", "archaeological_culture", "trade_route"}
 ACTORS = POLITY_GROUP | {"religious_movement", "archaeological_culture", "city"}

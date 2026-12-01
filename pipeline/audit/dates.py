@@ -18,7 +18,7 @@ POLITY_TOLERANCE = 25
 
 EVENT_TYPES = {
     "event_war", "event_battle", "event_treaty", "event_rebellion", "event_natural_disaster",
-    "event_tech_adoption", "event_legal_reform", "migration", "epidemic_disease",
+    "event_tech_adoption", "event_legal_reform", "event_economic_crisis", "migration", "epidemic_disease",
 }
 POLITY_TYPES = {"political_entity", "dynasty", "military_unit", "diplomatic_relationship"}
 # Types whose dates are an identity signal. Places, works and ideas carry fuzzy
@@ -118,7 +118,7 @@ def compare_dates(entity_type: str, row_start: int | None, row_end: int | None,
 # people; two battles a decade apart are two battles.
 CONFLICT_GAP = {
     "person": 10, "event_battle": 10, "event_treaty": 10, "event_rebellion": 25, "event_war": 25,
-    "event_natural_disaster": 10, "event_tech_adoption": 50, "event_legal_reform": 25, "migration": 50,
+    "event_natural_disaster": 10, "event_tech_adoption": 50, "event_legal_reform": 25, "event_economic_crisis": 10, "migration": 50,
     "epidemic_disease": 50, "military_unit": 100, "dynasty": 100, "diplomatic_relationship": 50,
     "political_entity": 150,
 }

@@ -113,6 +113,12 @@ export const EntityDetailSchema = z.object({
   // Backend sends `[]` (a JSON array) when an entity has no attributes, which a
   // strict record() would reject — tolerate it.
   attributes: z.record(z.string(), z.unknown()).catch({}),
+  /** The atlas entities the attributes' Wikidata references point at, by
+   *  QID (`{"Q216": {id, name}}`): those open in the app, the rest link out. */
+  attribute_entities: z
+    .record(z.string(), z.object({ id: z.string(), name: z.string() }))
+    .catch({})
+    .optional(),
   temporal_start: z.union([z.number(), z.string()]).nullable().default(null),
   temporal_end: z.union([z.number(), z.string()]).nullable().default(null),
   /** The source's own date wording (e.g. "c. 490 BC"), shown on hover. */

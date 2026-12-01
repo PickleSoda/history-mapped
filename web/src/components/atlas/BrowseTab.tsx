@@ -1,4 +1,4 @@
-import { Clock, Filter, MapPin, Search, Sparkles, X } from 'lucide-react';
+import { Clock, Filter, MapPin, Search, Sparkles, Tags, X } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { GroupDot, TypeBadge } from '@/components/atlas/GroupBadge';
 import {
@@ -7,11 +7,13 @@ import {
   usePrefetchEntity,
   useSearchFilter,
   useSelection,
+  useTags,
   useTimeState,
 } from '@/hooks';
 import { formatTime, formatYear } from '@/lib/format';
 import { GROUPS, GROUP_ORDER } from '@/lib/groups';
 import type { EntitySummary } from '@/lib/schemas/entity';
+import { cn } from '@/lib/utils';
 import { useEphemeralStore } from '@/stores/ephemeral';
 
 /** Group filter chips — wired to the URL `g` param via useFilters. */
@@ -40,6 +42,40 @@ function FilterChips() {
         );
       })}
     </div>
+  );
+}
+
+/**
+ * Theme filter — wired to the URL `th` param via useFilters. Themes are tags
+ * that cut across groups (Trade & Economy holds mines, companies and crashes),
+ * so this narrows the map and the list on top of the group chips.
+ */
+function ThemeSelect() {
+  const { themes, setTheme } = useFilters();
+  const { tags } = useTags();
+  const options = tags.filter((t) => t.facet === 'theme' && (t.entity_count > 0 || themes.includes(t.slug)));
+  if (options.length === 0) return null;
+  const value = themes[0] ?? '';
+  return (
+    <label className="flex items-center gap-2 text-xs text-muted-foreground">
+      <Tags size={12} className="flex-none" />
+      <span className="flex-none">Theme</span>
+      <select
+        value={value}
+        onChange={(e) => setTheme(e.target.value || null)}
+        className={cn(
+          'h-7 min-w-0 flex-1 rounded-full border bg-card px-2.5 text-xs outline-none focus:ring-2 focus:ring-ring/40',
+          value ? 'font-medium text-foreground' : 'text-muted-foreground',
+        )}
+      >
+        <option value="">Every theme</option>
+        {options.map((t) => (
+          <option key={t.slug} value={t.slug}>
+            {t.name}
+          </option>
+        ))}
+      </select>
+    </label>
   );
 }
 
@@ -151,6 +187,7 @@ export function BrowseTab() {
           />
         </div>
         <FilterChips />
+        <ThemeSelect />
         {q ? (
           <div className="flex items-center gap-1.5 text-[11px] text-muted-foreground">
             <span className="inline-flex min-w-0 items-center gap-1 rounded-full bg-primary/10 py-0.5 pl-2 pr-1 text-foreground">

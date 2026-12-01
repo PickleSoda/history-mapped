@@ -138,7 +138,7 @@ flowchart TB
 | Capability | Why it matters |
 |---|---|
 | **Borders that change with the year** | The basemap is OpenHistoricalMap, so the map shows the world as it was in the year you pick |
-| **One connected graph** | 30 entity types and 74 relationship types turn separate stories into one network you can walk through |
+| **One connected graph** | 31 entity types and 74 relationship types turn separate stories into one network you can walk through |
 | **Narrative on top of data** | Chronicles and map stories tell the story, and every step stays linked to the underlying records |
 | **Visible provenance** | Sources, confidence and verification status are shown on every entity, not hidden |
 | **Open by design** | Built on open data, images linked from Wikimedia with their credits, readers can suggest fixes |

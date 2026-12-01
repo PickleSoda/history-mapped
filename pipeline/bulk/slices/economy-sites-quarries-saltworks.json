@@ -1,0 +1,19 @@
+{
+ "id": "economy-sites-quarries-saltworks",
+ "entity_type": "extraction_infra",
+ "description": "Historic quarries, saltworks and early oil fields",
+ "where": "VALUES ?hm_c { wd:Q188040 wd:Q1880708 wd:Q211748 } ?item wdt:P31 ?hm_c .",
+ "min_sitelinks": 2,
+ "require": [
+  "dates",
+  "coords"
+ ],
+ "year_max": 1950,
+ "priority": 4,
+ "notes": "Quarries, saltworks, oil fields.",
+ "exclude_p31": [
+  "Q4830453",
+  "Q2314751",
+  "Q575759"
+ ]
+}

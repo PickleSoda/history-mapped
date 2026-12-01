@@ -1,0 +1,18 @@
+{
+ "id": "economy-sites-ports",
+ "entity_type": "infrastructure_monument",
+ "description": "Historic ports and harbours dated to 1900",
+ "where": "VALUES ?hm_c { wd:Q44782 wd:Q283202 } ?item wdt:P31 ?hm_c . ?item wdt:P625 ?hm_co .",
+ "min_sitelinks": 4,
+ "require": [
+  "dates",
+  "coords"
+ ],
+ "year_max": 1900,
+ "priority": 3,
+ "notes": "Ports/harbours dated to 1900, sl>=4; settlements and naval excluded. Sample ~88-90%; modern port authorities with historic inception are the failure mode.",
+ "exclude_p31": [
+  "Q486972"
+ ],
+ "exclude_desc": "naval|military|dockyard"
+}

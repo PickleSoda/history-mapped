@@ -1,0 +1,140 @@
+{
+ "slug": "maritime-jade-road",
+ "entity": {
+  "name": "Maritime Jade Road",
+  "entity_id": "069d5cfc-c2a4-4e1a-898f-aea0ba787026"
+ },
+ "period": {
+  "start": -2000,
+  "end": 1000
+ },
+ "period_source": "Wikipedia 'Maritime Silk Road': jade network 'from 2000 BCE to 1000 CE'; 'Lingling-o' says it waned 500 to 1000 CE",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Taiwan jade to the Philippines and Vietnam",
+   "kind": "sea",
+   "waypoints": [
+    {
+     "name": "Fengtian (eastern Taiwan)",
+     "at": [
+      121.49607,
+      23.84849
+     ]
+    },
+    {
+     "name": "Batanes",
+     "at": [
+      121.96835,
+      20.44904
+     ]
+    },
+    {
+     "name": "Sa Huỳnh",
+     "at": [
+      109.06581,
+      14.67672
+     ]
+    }
+   ],
+   "line": [
+    [
+     121.4961,
+     23.8485
+    ],
+    [
+     121.6163,
+     22.9988
+    ],
+    [
+     121.7351,
+     22.1489
+    ],
+    [
+     121.8524,
+     21.299
+    ],
+    [
+     121.9684,
+     20.449
+    ],
+    [
+     121.1368,
+     20.1144
+    ],
+    [
+     120.3089,
+     19.7758
+    ],
+    [
+     119.4844,
+     19.4335
+    ],
+    [
+     118.6635,
+     19.0874
+    ],
+    [
+     117.846,
+     18.7377
+    ],
+    [
+     117.0319,
+     18.3845
+    ],
+    [
+     116.2212,
+     18.0279
+    ],
+    [
+     115.4137,
+     17.6678
+    ],
+    [
+     114.6095,
+     17.3045
+    ],
+    [
+     113.8084,
+     16.938
+    ],
+    [
+     113.0105,
+     16.5684
+    ],
+    [
+     112.2157,
+     16.1958
+    ],
+    [
+     111.4239,
+     15.8203
+    ],
+    [
+     110.635,
+     15.4418
+    ],
+    [
+     109.849,
+     15.0606
+    ],
+    [
+     109.0658,
+     14.6767
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Lingling-o",
+   "url": "https://en.wikipedia.org/wiki/Lingling-o"
+  },
+  {
+   "title": "Maritime Silk Road",
+   "url": "https://en.wikipedia.org/wiki/Maritime_Silk_Road"
+  }
+ ],
+ "notes": "Raw Fengtian nephrite from eastern Taiwan, worked at the Batanes workshop, found at Sa Huỳnh (Vietnam). Links to Kalanay Cave (Masbate), Borneo, Malaysia, Cambodia and Thailand are named only as regions or an inland-island site and are not drawn."
+}

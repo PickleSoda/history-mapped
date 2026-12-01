@@ -1,0 +1,289 @@
+{
+ "slug": "spanish-road",
+ "entity": {
+  "name": "Spanish Road",
+  "wikidata": "Q208963"
+ },
+ "period": {
+  "start": 1567,
+  "end": 1648
+ },
+ "period_source": "Wikipedia 'Spanish Road', lead: in use from approximately 1567 to 1648",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "savoyard",
+   "label": "Savoyard route (1567-1601)",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Milan",
+     "at": [
+      9.18963,
+      45.46419
+     ]
+    },
+    {
+     "name": "Luxembourg",
+     "at": [
+      6.1298,
+      49.61128
+     ]
+    }
+   ],
+   "line": [
+    [
+     9.1896,
+     45.4642
+    ],
+    [
+     8.9708,
+     45.786
+    ],
+    [
+     8.7494,
+     46.1073
+    ],
+    [
+     8.5254,
+     46.4282
+    ],
+    [
+     8.2988,
+     46.7487
+    ],
+    [
+     8.0695,
+     47.0687
+    ],
+    [
+     7.8374,
+     47.3883
+    ],
+    [
+     7.6024,
+     47.7074
+    ],
+    [
+     7.3646,
+     48.026
+    ],
+    [
+     7.1238,
+     48.3441
+    ],
+    [
+     6.88,
+     48.6617
+    ],
+    [
+     6.6331,
+     48.9787
+    ],
+    [
+     6.3831,
+     49.2953
+    ],
+    [
+     6.1298,
+     49.6113
+    ]
+   ]
+  },
+  {
+   "id": "gotthard",
+   "label": "Gotthard route (1601-1609)",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Milan",
+     "at": [
+      9.18963,
+      45.46419
+     ]
+    },
+    {
+     "name": "Gotthard Pass",
+     "at": [
+      8.56167,
+      46.55917
+     ]
+    },
+    {
+     "name": "Luxembourg",
+     "at": [
+      6.1298,
+      49.61128
+     ]
+    }
+   ],
+   "line": [
+    [
+     9.1896,
+     45.4642
+    ],
+    [
+     9.035,
+     45.7383
+    ],
+    [
+     8.8788,
+     46.0121
+    ],
+    [
+     8.721,
+     46.2857
+    ],
+    [
+     8.5617,
+     46.5592
+    ],
+    [
+     8.3311,
+     46.8666
+    ],
+    [
+     8.0979,
+     47.1736
+    ],
+    [
+     7.862,
+     47.4801
+    ],
+    [
+     7.6233,
+     47.7861
+    ],
+    [
+     7.3818,
+     48.0916
+    ],
+    [
+     7.1374,
+     48.3966
+    ],
+    [
+     6.8901,
+     48.7011
+    ],
+    [
+     6.6398,
+     49.0051
+    ],
+    [
+     6.3864,
+     49.3084
+    ],
+    [
+     6.1298,
+     49.6113
+    ]
+   ]
+  },
+  {
+   "id": "valtellina",
+   "label": "Valtellina route via Stelvio Pass",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Milan",
+     "at": [
+      9.18963,
+      45.46419
+     ]
+    },
+    {
+     "name": "Stelvio Pass",
+     "at": [
+      10.45321,
+      46.52862
+     ]
+    },
+    {
+     "name": "Luxembourg",
+     "at": [
+      6.1298,
+      49.61128
+     ]
+    }
+   ],
+   "line": [
+    [
+     9.1896,
+     45.4642
+    ],
+    [
+     9.501,
+     45.7316
+    ],
+    [
+     9.8153,
+     45.9981
+    ],
+    [
+     10.1327,
+     46.2638
+    ],
+    [
+     10.4532,
+     46.5286
+    ],
+    [
+     10.1122,
+     46.7915
+    ],
+    [
+     9.7679,
+     47.0534
+    ],
+    [
+     9.4202,
+     47.3142
+    ],
+    [
+     9.0691,
+     47.574
+    ],
+    [
+     8.7145,
+     47.8326
+    ],
+    [
+     8.3563,
+     48.0902
+    ],
+    [
+     7.9945,
+     48.3467
+    ],
+    [
+     7.6291,
+     48.602
+    ],
+    [
+     7.26,
+     48.8561
+    ],
+    [
+     6.8871,
+     49.109
+    ],
+    [
+     6.5104,
+     49.3608
+    ],
+    [
+     6.1298,
+     49.6113
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Spanish Road",
+   "url": "https://en.wikipedia.org/wiki/Spanish_Road"
+  }
+ ],
+ "notes": "The article names regions (Savoy, Franche-Comte, Lorraine, Alsace, Tyrol) rather than towns, so only Milan, the passes and Luxembourg are drawn; the Spanish Netherlands end is taken as Luxembourg, where the 1567 route ended. Lines are straight between these points, not the actual road."
+}

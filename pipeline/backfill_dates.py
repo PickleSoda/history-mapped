@@ -213,7 +213,7 @@ RULES: dict[str, Rule] = {
     "extraction_infra": _PLACE,
     **{t: _EVENT for t in ("event_war", "event_battle", "event_treaty", "event_rebellion",
                            "event_natural_disaster", "event_tech_adoption", "event_legal_reform",
-                           "migration", "epidemic_disease")},
+                           "event_economic_crisis", "migration", "epidemic_disease")},
     "cultural_work": _WORK,
     "religious_text": _WORK,
     "legal_code": _WORK,

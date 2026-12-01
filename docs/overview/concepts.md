@@ -80,7 +80,7 @@ chronicles and map stories*.
 | Term | What it means | Example |
 |---|---|---|
 | **Entity** | Any named historical thing that existed in time and, usually, in space. Every entity has exactly one **type**. | The Battle of Cannae, Julius Caesar, Samarkand, the Silk Road |
-| **Group** and **type** | 5 groups (Polity, Place, Event, Economy, Culture) split into 30 types such as `political_entity`, `person`, `city`, `event_battle`, `trade_route`. | Cannae is an `event_battle` in the Event group |
+| **Group** and **type** | 5 groups (Polity, Place, Event, Economy, Culture) split into 31 types such as `political_entity`, `person`, `city`, `event_battle`, `trade_route`. | Cannae is an `event_battle` in the Event group |
 | **Relationship** | A typed, directed link between two entities, with an optional time window and a confidence level. There are 74 relationship types. | Alexander the Great `victorious_at` the Battle of Gaugamela |
 | **Chronicle** | A guided tour: an ordered list of entries, each a dated change told in a few sentences and tied to the entities it touches. | "Amarna Age great-power diplomacy, c. 1500–1200 BCE" |
 | **Map story** | A step-by-step replay drawn on the map: armies and arrows for a battle, spreading regions for an epidemic, routes for a trade network. | The Battle of Gaugamela; the Black Death |

@@ -28,6 +28,7 @@ enum EntityType: string
     case EventNaturalDisaster = 'event_natural_disaster';
     case EventTechAdoption = 'event_tech_adoption';
     case EventLegalReform = 'event_legal_reform';
+    case EventEconomicCrisis = 'event_economic_crisis';
     case Migration = 'migration';
     case EpidemicDisease = 'epidemic_disease';
 
@@ -68,6 +69,7 @@ enum EntityType: string
             self::EventNaturalDisaster,
             self::EventTechAdoption,
             self::EventLegalReform,
+            self::EventEconomicCrisis,
             self::Migration,
             self::EpidemicDisease => EntityGroup::Event,
 

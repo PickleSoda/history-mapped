@@ -1,0 +1,105 @@
+{
+ "slug": "via-valeria",
+ "entity": {
+  "name": "Via Valeria",
+  "wikidata": "Q683101"
+ },
+ "period": {
+  "start": -154,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Via Valeria', lead: 'probably owed its origin to Marcus Valerius Messalla, censor in 154 BC'",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Tibur to Pescara",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Tibur",
+     "at": [
+      12.79888,
+      41.96092
+     ]
+    },
+    {
+     "name": "Cineto Romano",
+     "at": [
+      12.96307,
+      42.04981
+     ]
+    },
+    {
+     "name": "Riofreddo",
+     "at": [
+      13.00033,
+      42.06052
+     ]
+    },
+    {
+     "name": "Carsoli",
+     "at": [
+      13.10176,
+      42.12272
+     ]
+    },
+    {
+     "name": "Popoli",
+     "at": [
+      13.83282,
+      42.17131
+     ]
+    },
+    {
+     "name": "Pescara",
+     "at": [
+      14.20593,
+      42.46961
+     ]
+    }
+   ],
+   "line": [
+    [
+     12.7989,
+     41.9609
+    ],
+    [
+     12.9631,
+     42.0498
+    ],
+    [
+     13.0003,
+     42.0605
+    ],
+    [
+     13.1018,
+     42.1227
+    ],
+    [
+     13.4671,
+     42.1476
+    ],
+    [
+     13.8328,
+     42.1713
+    ],
+    [
+     14.0189,
+     42.3206
+    ],
+    [
+     14.2059,
+     42.4696
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Via Valeria",
+   "url": "https://en.wikipedia.org/wiki/Via_Valeria"
+  }
+ ],
+ "notes": "Part beyond Cerfennia is the Via Claudia Valeria (48-49 AD). Cerfennia, Corfinium and the vetus/nova loop between Cineto Romano and Riofreddo not drawn (no coordinates found). The Via Valeria of Sicily (Messina to Siracusa) is a different road and is not drawn. Pescara point is the city, not the river mouth."
+}

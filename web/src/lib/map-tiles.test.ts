@@ -7,6 +7,7 @@ import {
   entityTileSource,
   entityTileUrl,
   isMapTilesEnabled,
+  isLine,
   isPoint,
   isPolygon,
   SOURCE_ID,
@@ -85,6 +86,12 @@ describe('entityTileUrl', () => {
     expect(entityTileUrl([...ENTITY_GROUPS].reverse())).toBe(base);
   });
 
+  it('adds sorted themes, alone or after the groups', () => {
+    vi.stubEnv('VITE_MAP_TILES_URL', 'http://t/tiles');
+    expect(entityTileUrl([], ['war', 'trade'])).toBe(`${base}?themes=trade,war`);
+    expect(entityTileUrl(['place'], ['trade'])).toBe(`${base}?groups=PLACE&themes=trade`);
+  });
+
   it('lists a subset in canonical order, upper case', () => {
     vi.stubEnv('VITE_MAP_TILES_URL', 'http://t/tiles');
     expect(entityTileUrl(['culture', 'polity', 'economy'])).toBe(
@@ -112,6 +119,15 @@ describe('syncEntityTileSource', () => {
     syncEntityTileSource(map, ['economy']);
     expect(setTiles).toHaveBeenCalledWith([
       'http://t/tiles/atlas_entities/{z}/{x}/{y}?groups=ECONOMY',
+    ]);
+  });
+
+  it('swaps the tile URL when the theme filter changes', () => {
+    vi.stubEnv('VITE_MAP_TILES_URL', 'http://t/tiles');
+    const { map, setTiles } = fakeMap({ type: 'vector', tiles: [entityTileUrl()] });
+    syncEntityTileSource(map, [], ['trade']);
+    expect(setTiles).toHaveBeenCalledWith([
+      'http://t/tiles/atlas_entities/{z}/{x}/{y}?themes=trade',
     ]);
   });
 
@@ -146,6 +162,11 @@ describe('entityLayerFilter', () => {
     expect(rounded(filter)).toEqual(['all', isPolygon, dateWindow(1066, 1067)]);
   });
 
+  it('uses the line filter for the trade-route layers', () => {
+    const filter = entityLayerFilter({ geometry: 'line', time: instant, groups: [] });
+    expect(rounded(filter)).toEqual(['all', isLine, dateWindow(1066, 1067)]);
+  });
+
   it('adds an UPPERCASE group filter for a strict subset of groups', () => {
     const filter = entityLayerFilter({
       geometry: 'point',
@@ -157,6 +178,22 @@ describe('entityLayerFilter', () => {
       isPoint,
       dateWindow(1066, 1067),
       ['in', ['get', 'entity_group'], ['literal', ['POLITY']]],
+    ]);
+  });
+
+  it('matches whole theme slugs in the comma-joined themes property', () => {
+    const filter = entityLayerFilter({
+      geometry: 'point',
+      time: instant,
+      groups: [],
+      themes: ['trade', 'war'],
+    });
+    const padded = ['concat', ',', ['coalesce', ['get', 'themes'], ''], ','];
+    expect(rounded(filter)).toEqual([
+      'all',
+      isPoint,
+      dateWindow(1066, 1067),
+      ['any', ['in', ',trade,', padded], ['in', ',war,', padded]],
     ]);
   });
 
@@ -207,5 +244,22 @@ describe('applyEntityLayerFilters', () => {
       isPoint,
       dateWindow(1066, 1067),
     ]);
+  });
+
+  it('gives the route layers the line filter', () => {
+    const setFilter = vi.fn();
+    const map = {
+      getLayer: (id: string) => ({ id }),
+      setFilter,
+    } as unknown as Pick<MapLibreMap, 'getLayer' | 'setFilter'>;
+
+    applyEntityLayerFilters(map, {
+      layers: { fill: 'fill', line: 'line', symbol: 'symbol', routes: ['route', 'route-label'] },
+      time: { kind: 'instant', year: 1066 },
+      groups: [],
+    });
+
+    expect(setFilter.mock.calls.map(([id]) => id)).toEqual(['fill', 'line', 'symbol', 'route', 'route-label']);
+    expect(rounded(setFilter.mock.calls[3]![1])).toEqual(['all', isLine, dateWindow(1066, 1067)]);
   });
 });

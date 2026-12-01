@@ -1,0 +1,23 @@
+{
+ "id": "economy-sites-mints",
+ "entity_type": "infrastructure_monument",
+ "description": "Historic mints",
+ "where": "VALUES ?hm_c { wd:Q464780 } ?item wdt:P31 ?hm_c . ?item wdt:P625 ?hm_co .",
+ "min_sitelinks": 2,
+ "require": [
+  "dates",
+  "coords"
+ ],
+ "year_max": 1900,
+ "priority": 3,
+ "exclude_desc": "refin",
+ "notes": "Historic mints to 1900; organisations with a site, modern state mints dropped by year_max. Sample ~90%.",
+ "exclude_p31": [
+  "Q43229",
+  "Q4830453",
+  "Q891723",
+  "Q270791",
+  "Q6500733",
+  "Q1320047"
+ ]
+}

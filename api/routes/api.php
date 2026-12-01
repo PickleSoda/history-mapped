@@ -7,6 +7,7 @@ use App\Http\Api\V1\Controllers\ContributionController;
 use App\Http\Api\V1\Controllers\DiscoverController;
 use App\Http\Api\V1\Controllers\EntityChronicleController;
 use App\Http\Api\V1\Controllers\EntityController;
+use App\Http\Api\V1\Controllers\EntityEconomyController;
 use App\Http\Api\V1\Controllers\EntityGeoRefController;
 use App\Http\Api\V1\Controllers\EntityGraphController;
 use App\Http\Api\V1\Controllers\EntityRelationshipController;
@@ -81,6 +82,9 @@ Route::prefix('v1')->group(function () {
 
     Route::get('/entities/{entity}/timeline', [EntityTimelineController::class, 'index'])
         ->name('api.v1.entities.timeline.index');
+
+    Route::get('/entities/{entity}/economy', [EntityEconomyController::class, 'show'])
+        ->name('api.v1.entities.economy');
 
     Route::get('/entities/{entity}/timeline/{timelineEntry}', [EntityTimelineController::class, 'show'])
         ->name('api.v1.entities.timeline.show');

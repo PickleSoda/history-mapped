@@ -1,0 +1,18 @@
+{
+ "id": "economy-sites-markets",
+ "entity_type": "infrastructure_monument",
+ "description": "Historic markets, bazaars, souqs and market halls (dated to 1950)",
+ "where": "VALUES ?hm_c { wd:Q132510 wd:Q330284 wd:Q2080521 wd:Q219760 wd:Q510177 wd:Q2386997 } ?item wdt:P31 ?hm_c . ?item wdt:P625 ?hm_co .",
+ "min_sitelinks": 2,
+ "require": [
+  "dates",
+  "coords"
+ ],
+ "year_max": 1950,
+ "priority": 3,
+ "exclude_p31": [
+  "Q12019965",
+  "Q1378975"
+ ],
+ "notes": "Markets, bazaars, market halls dated 1950 or earlier; dated only (undated markets are mostly modern). Sample ~92%. No subtype set by build.py (no market_agora mapping)."
+}

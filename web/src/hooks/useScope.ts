@@ -15,11 +15,11 @@ import { useViewport } from './useViewport';
 export function useScope(): Scope {
   const { bbox } = useViewport();
   const { time } = useTimeState();
-  const { groups } = useFilters();
+  const { groups, themes } = useFilters();
   const insets = useEphemeralStore((s) => s.mapInsets);
 
-  const key = JSON.stringify({ bbox, time, groups, insets });
+  const key = JSON.stringify({ bbox, time, groups, themes, insets });
 
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  return useMemo(() => snapScope({ bbox, time, groups, insets: insets ?? undefined }), [key]);
+  return useMemo(() => snapScope({ bbox, time, groups, themes, insets: insets ?? undefined }), [key]);
 }

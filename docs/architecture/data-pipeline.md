@@ -55,7 +55,7 @@ flowchart TB
 ```mermaid
 flowchart TB
     Q["Seed: a type, a name or a QID"] --> S["SPARQL by type, or a walk over 25 properties, depth 2"]
-    S --> C["Classify by P31 into the 30 types"]
+    S --> C["Classify by P31 into the 31 types"]
     C --> W["Wikipedia extract and infobox"]
     W --> M["EntityMapper: record and relationship hints"]
     M --> D["Dedup: QID, then fuzzy name ≥ 88, same type and era"]
@@ -271,6 +271,9 @@ no story yet. The JSON lands in `api/resources/map-stories/` and reaches the dat
 | Identity audit | `python -m pipeline.audit identity` | Checks every QID against name, class, dates and text; finds duplicates; applies safe fixes with a rollback script |
 | Merges and re-resolution | `pipeline.merge_entities`, `pipeline.reresolve_entities` | Folds duplicates together; re-resolves a row's QID, type, place and dates in place |
 | Images | `php artisan entity:fetch-images` (Laravel) | Links Commons images with their credits; also runs after imports and nightly |
+| State currencies | `python -m pipeline.backfill_currencies plan / slice / link` | Reads every state's Wikidata P38 with its start and end qualifiers, lists the currencies the atlas lacks as the bulk slice `economy-currencies`, then links each state to its currency through `pipeline:resolve-relationships` (no derived map points). Log and rollback in `output/backfill-currencies/` |
+| Trade-route lines | `python -m pipeline.route_paths from-story / build / check / load` | One file per route in `api/resources/route-paths/`: lines from the route's own map story, or drawn by the `route-path-author` agent from named waypoints in its Wikipedia article. `load` writes one `route` geometry period (lines in `territory_geom`); dates from the story or the article only |
+| Country economy series | `python -m pipeline.maddison build --xlsx mpd2023_web.xlsx` | GDP per person and population from the Maddison Project Database 2023 (CC BY 4.0) to `api/database/data/economy/maddison-2023.json`, loaded by `php artisan economy:sync` |
 
 These scripts preview by default and change data only with `--apply`. The audits and the person-date
 backfill also take a database dump first. They connect through `pipeline/local_db.py`: `DATABASE_URL`
@@ -303,6 +306,7 @@ After a large import, run `tags:sync` (derived tags) and, if you use them, `pipe
 | Wikipedia | Extracts, campaign research, map-story research | `WIKIPEDIA_LANGUAGE`, `WIKIPEDIA_REQUESTS_PER_MINUTE` |
 | OpenHistoricalMap (Overpass, Nominatim) | Borders, links, map points | `OHM_ENABLED`, `OHM_NOMINATIM_BASE_URL`, `OHM_REQUESTS_PER_MINUTE` |
 | OSM Nominatim, OpenTopoData | Map-story places and elevations (cached, one call per second) | none |
+| Maddison Project Database (dataverse.nl, DOI 10.34894/INZBF2) | Country GDP per person and population (a workbook downloaded by hand, CC BY 4.0) | none |
 | LLM provider (OpenAI-compatible) | The extraction agent, summary backfill | `LLM_BASE_URL`, `OPENAI_API_KEY` |
 | LangSmith | Tracing in LangGraph Studio (optional) | `LANGSMITH_API_KEY` |
 

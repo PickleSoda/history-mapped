@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Tests\Feature\Tiles;
 
 use App\Enums\EntityGroup;
+use App\Enums\EntityType;
 use App\Models\Entity;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Cache;
@@ -87,7 +88,7 @@ class TileEndpointTest extends TestCase
         $this->assertSame(0, $json['minzoom']);
         $this->assertSame(14, $json['maxzoom']);
         $this->assertSame('entities', $json['vector_layers'][0]['id']);
-        $this->assertCount(13, $json['vector_layers'][0]['fields']);
+        $this->assertCount(14, $json['vector_layers'][0]['fields']);
         $this->assertSame('Boolean', $json['vector_layers'][0]['fields']['has_map_story']);
     }
 
@@ -117,7 +118,8 @@ class TileEndpointTest extends TestCase
     {
         $this->seedFeature('Empire Zed');
         // Importance 65: gated until z7 unless the tile is cut for its group.
-        $this->seedFeature('Coinage Zed', EntityGroup::Economy, 65);
+        // A currency, not a random economy type: a trade route has its own zoom rule.
+        $this->seedFeature('Coinage Zed', EntityGroup::Economy, 65, EntityType::CurrencyMonetarySystem);
 
         $plain = (string) $this->get('/tiles/atlas_entities/0/0/0')->getContent();
         $this->assertStringContainsString('Empire Zed', $plain);
@@ -155,9 +157,10 @@ class TileEndpointTest extends TestCase
     }
 
     /** One verified entity (a polity unless given) with one point period at (10.5, 40.5), by default important enough for z0. */
-    private function seedFeature(string $name, EntityGroup $group = EntityGroup::Polity, int $impact = 95): Entity
+    private function seedFeature(string $name, EntityGroup $group = EntityGroup::Polity, int $impact = 95, ?EntityType $type = null): Entity
     {
-        $entity = Entity::factory()->verified()->inGroup($group)->create([
+        $factory = Entity::factory()->verified();
+        $entity = ($type === null ? $factory->inGroup($group) : $factory->ofType($type))->create([
             'name' => $name,
             'impact_score' => $impact,
         ]);

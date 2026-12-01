@@ -1,0 +1,106 @@
+{
+ "slug": "via-traiana",
+ "entity": {
+  "name": "Via Traiana",
+  "wikidata": "Q432579"
+ },
+ "period": {
+  "start": 109,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Via Traiana', Background: constructed in 109 AD by Emperor Trajan",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Beneventum to Brundisium",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Beneventum",
+     "at": [
+      14.70571,
+      41.24763
+     ]
+    },
+    {
+     "name": "Canusium",
+     "at": [
+      16.06747,
+      41.21963
+     ]
+    },
+    {
+     "name": "Butuntum (Bitonto)",
+     "at": [
+      16.57288,
+      41.04977
+     ]
+    },
+    {
+     "name": "Barium (Bari)",
+     "at": [
+      16.86203,
+      41.12578
+     ]
+    },
+    {
+     "name": "Brundisium",
+     "at": [
+      17.6885,
+      40.63586
+     ]
+    }
+   ],
+   "line": [
+    [
+     14.7057,
+     41.2476
+    ],
+    [
+     15.1598,
+     41.2401
+    ],
+    [
+     15.6137,
+     41.2307
+    ],
+    [
+     16.0675,
+     41.2196
+    ],
+    [
+     16.3205,
+     41.135
+    ],
+    [
+     16.5729,
+     41.0498
+    ],
+    [
+     16.862,
+     41.1258
+    ],
+    [
+     17.1389,
+     40.9631
+    ],
+    [
+     17.4144,
+     40.7998
+    ],
+    [
+     17.6885,
+     40.6359
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Via Traiana",
+   "url": "https://en.wikipedia.org/wiki/Via_Traiana"
+  }
+ ],
+ "notes": "Extension of the Via Appia; no end year given. The article calls it 205 Roman miles (330 km)."
+}

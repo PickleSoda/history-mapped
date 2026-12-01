@@ -1,0 +1,16 @@
+{
+ "id": "economy-sites-customs-lonjas",
+ "entity_type": "infrastructure_monument",
+ "description": "Historic custom houses and lonjas (merchant exchange buildings)",
+ "where": "VALUES ?hm_c { wd:Q3257518 wd:Q218653 } ?item wdt:P31 ?hm_c . ?item wdt:P625 ?hm_co .",
+ "min_sitelinks": 2,
+ "require": [
+  "dates",
+  "coords"
+ ],
+ "year_max": 1900,
+ "priority": 3,
+ "exclude_desc": "",
+ "notes": "Custom houses and lonjas dated to 1900. Stock exchanges (Q11691) dropped: they are organisations. Sample ~90%.",
+ "exclude_p31": []
+}

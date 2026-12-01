@@ -26,6 +26,7 @@ export const qk = {
       layer === 'core' ? scope.core : scope.outer,
       scope.time,
       scope.groups,
+      scope.themes,
     ] as const,
   /** Map points of a focused set (an entity's relations, or a search word). */
   mapFocus: (target: MapFocusTarget, groups: EntityGroup[]) =>
@@ -34,8 +35,8 @@ export const qk = {
    *  anywhere and at any time, so the view and the year are left out. */
   entityList: (scope: Scope, opts: ListOptions) =>
     opts.search
-      ? (['entities', 'list', 'search', opts.search, scope.groups, opts.sort, opts.page] as const)
-      : (['entities', 'list', scope.bbox, scope.time, scope.groups, opts.sort, opts.page] as const),
+      ? (['entities', 'list', 'search', opts.search, scope.groups, scope.themes, opts.sort, opts.page] as const)
+      : (['entities', 'list', scope.bbox, scope.time, scope.groups, scope.themes, opts.sort, opts.page] as const),
   entity: (id: string) => ['entity', id] as const,
   connections: (id: string) => ['entity', id, 'connections'] as const,
   /** The sidebar's ranked relationship slice for a year window (null: all). */

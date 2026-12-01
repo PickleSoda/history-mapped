@@ -1,0 +1,93 @@
+{
+ "slug": "via-traiana-nova",
+ "entity": {
+  "name": "Via Traiana Nova",
+  "wikidata": "Q2561132"
+ },
+ "period": {
+  "start": 106,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Via Traiana Nova', lead: construction 'started shortly after the annexation of Arabia'; 'Arabia Petraea', lead: the Nabataean Kingdom 'conquered in 106 AD'",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Aila to Bostra",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Aila (Aqaba)",
+     "at": [
+      35.00754,
+      29.52665
+     ]
+    },
+    {
+     "name": "Bostra",
+     "at": [
+      36.48057,
+      32.51914
+     ]
+    }
+   ],
+   "line": [
+    [
+     35.0075,
+     29.5267
+    ],
+    [
+     35.1508,
+     29.8266
+    ],
+    [
+     35.2949,
+     30.1265
+    ],
+    [
+     35.4398,
+     30.4261
+    ],
+    [
+     35.5857,
+     30.7256
+    ],
+    [
+     35.7325,
+     31.025
+    ],
+    [
+     35.8802,
+     31.3242
+    ],
+    [
+     36.0288,
+     31.6232
+    ],
+    [
+     36.1784,
+     31.922
+    ],
+    [
+     36.329,
+     32.2207
+    ],
+    [
+     36.4806,
+     32.5191
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Via Traiana Nova",
+   "url": "https://en.wikipedia.org/wiki/Via_Traiana_Nova"
+  },
+  {
+   "title": "Arabia Petraea",
+   "url": "https://en.wikipedia.org/wiki/Arabia_Petraea"
+  }
+ ],
+ "notes": "The article gives no year: start 101 (first year of the 2nd century AD) is inferred from the Trajan/Hadrian dating, and no end year is given. The article names no towns between Aila and Bostra, so the line joins the two ends."
+}

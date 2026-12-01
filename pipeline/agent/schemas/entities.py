@@ -7,7 +7,7 @@ from typing import Any
 # coerce them so a bare integer doesn't raise a ValidationError and sink the node.
 _COERCE = ConfigDict(coerce_numbers_to_str=True)
 
-# The canonical 30-type taxonomy (must mirror validate.ALLOWED_ENTITY_TYPES /
+# The canonical 31-type taxonomy (must mirror validate.ALLOWED_ENTITY_TYPES /
 # commit_writer.ENTITY_TYPE_TO_GROUP). Kept here so candidates normalise to it at
 # construction.
 _CANONICAL_ENTITY_TYPES = {
@@ -19,7 +19,7 @@ _CANONICAL_ENTITY_TYPES = {
     # EVENT
     "event_war", "event_battle", "event_treaty", "event_rebellion",
     "event_natural_disaster", "event_tech_adoption", "event_legal_reform",
-    "migration", "epidemic_disease",
+    "event_economic_crisis", "migration", "epidemic_disease",
     # ECONOMY
     "trade_route", "natural_resource", "currency_monetary_system",
     # CULTURE
@@ -63,6 +63,11 @@ _TYPE_SYNONYMS = {
     "currency": "currency_monetary_system",
     "coin": "currency_monetary_system",
     "law": "legal_code",
+    "economic_crisis": "event_economic_crisis",
+    "financial_crisis": "event_economic_crisis",
+    "recession": "event_economic_crisis",
+    "stock_market_crash": "event_economic_crisis",
+    "economic_bubble": "event_economic_crisis",
 }
 
 # Bare event-ish types: resolve to a specific EVENT type by the label's keyword

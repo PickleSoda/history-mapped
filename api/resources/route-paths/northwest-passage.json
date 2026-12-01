@@ -1,0 +1,435 @@
+{
+ "slug": "northwest-passage",
+ "entity": {
+  "name": "Northwest Passage",
+  "wikidata": "Q81136"
+ },
+ "period": {
+  "start": 1903,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Northwest Passage', lead: Amundsen made 'the first complete passage entirely by ship in 1903-1906'",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Greenland to the Bering Strait (Amundsen's route, southern section)",
+   "kind": "sea",
+   "waypoints": [
+    {
+     "name": "Qeqertarsuaq (Godhavn), Greenland",
+     "at": [
+      -53.535,
+      69.246
+     ]
+    },
+    {
+     "name": "Baffin Bay",
+     "at": [
+      -62.0,
+      72.0
+     ]
+    },
+    {
+     "name": "Lancaster Sound entrance",
+     "at": [
+      -76.0,
+      74.2
+     ]
+    },
+    {
+     "name": "Lancaster Sound",
+     "at": [
+      -84.951,
+      74.264
+     ]
+    },
+    {
+     "name": "Beechey Island",
+     "at": [
+      -91.861,
+      74.714
+     ]
+    },
+    {
+     "name": "Barrow Strait",
+     "at": [
+      -95.0,
+      74.2
+     ]
+    },
+    {
+     "name": "Peel Sound",
+     "at": [
+      -96.2375,
+      72.912
+     ]
+    },
+    {
+     "name": "Franklin Strait",
+     "at": [
+      -96.942,
+      71.553
+     ]
+    },
+    {
+     "name": "James Ross Strait",
+     "at": [
+      -96.673,
+      69.827
+     ]
+    },
+    {
+     "name": "Rae Strait",
+     "at": [
+      -94.898,
+      68.859
+     ]
+    },
+    {
+     "name": "Simpson Strait",
+     "at": [
+      -96.897,
+      68.465
+     ]
+    },
+    {
+     "name": "Dease Strait",
+     "at": [
+      -108.107,
+      68.728
+     ]
+    },
+    {
+     "name": "Coronation Gulf",
+     "at": [
+      -112.335,
+      68.163
+     ]
+    },
+    {
+     "name": "Dolphin and Union Strait",
+     "at": [
+      -117.0,
+      69.2
+     ]
+    },
+    {
+     "name": "Amundsen Gulf",
+     "at": [
+      -123.5,
+      70.9
+     ]
+    },
+    {
+     "name": "Cape Bathurst",
+     "at": [
+      -128.082,
+      70.579
+     ]
+    },
+    {
+     "name": "Beaufort Sea",
+     "at": [
+      -142.0,
+      70.8
+     ]
+    },
+    {
+     "name": "Point Barrow",
+     "at": [
+      -156.474,
+      71.387
+     ]
+    },
+    {
+     "name": "Chukchi Sea",
+     "at": [
+      -166.0,
+      69.0
+     ]
+    },
+    {
+     "name": "Bering Strait",
+     "at": [
+      -169.379,
+      65.846
+     ]
+    }
+   ],
+   "line": [
+    [
+     -53.535,
+     69.246
+    ],
+    [
+     -55.0478,
+     69.8267
+    ],
+    [
+     -56.6454,
+     70.3937
+    ],
+    [
+     -58.3331,
+     70.9458
+    ],
+    [
+     -60.1162,
+     71.4817
+    ],
+    [
+     -62.0,
+     72.0
+    ],
+    [
+     -64.0863,
+     72.4296
+    ],
+    [
+     -66.2711,
+     72.8363
+    ],
+    [
+     -68.5554,
+     73.2184
+    ],
+    [
+     -70.9394,
+     73.5742
+    ],
+    [
+     -73.4218,
+     73.902
+    ],
+    [
+     -76.0,
+     74.2
+    ],
+    [
+     -78.9733,
+     74.2619
+    ],
+    [
+     -81.962,
+     74.2833
+    ],
+    [
+     -84.951,
+     74.264
+    ],
+    [
+     -87.2099,
+     74.4377
+    ],
+    [
+     -89.5151,
+     74.588
+    ],
+    [
+     -91.861,
+     74.714
+    ],
+    [
+     -93.4558,
+     74.4625
+    ],
+    [
+     -95.0,
+     74.2
+    ],
+    [
+     -95.6423,
+     73.5569
+    ],
+    [
+     -96.2375,
+     72.912
+    ],
+    [
+     -96.6028,
+     72.2328
+    ],
+    [
+     -96.942,
+     71.553
+    ],
+    [
+     -96.8017,
+     70.69
+    ],
+    [
+     -96.673,
+     69.827
+    ],
+    [
+     -95.7656,
+     69.3453
+    ],
+    [
+     -94.898,
+     68.859
+    ],
+    [
+     -96.897,
+     68.465
+    ],
+    [
+     -99.1121,
+     68.5769
+    ],
+    [
+     -101.3465,
+     68.6595
+    ],
+    [
+     -103.5944,
+     68.7123
+    ],
+    [
+     -105.8499,
+     68.7352
+    ],
+    [
+     -108.107,
+     68.728
+    ],
+    [
+     -110.2474,
+     68.4588
+    ],
+    [
+     -112.335,
+     68.163
+    ],
+    [
+     -113.842,
+     68.5228
+    ],
+    [
+     -115.3968,
+     68.8687
+    ],
+    [
+     -117.0,
+     69.2
+    ],
+    [
+     -118.5263,
+     69.6467
+    ],
+    [
+     -120.117,
+     70.0795
+    ],
+    [
+     -121.7743,
+     70.4976
+    ],
+    [
+     -123.5,
+     70.9
+    ],
+    [
+     -125.8094,
+     70.7538
+    ],
+    [
+     -128.082,
+     70.579
+    ],
+    [
+     -130.3692,
+     70.6887
+    ],
+    [
+     -132.6782,
+     70.7696
+    ],
+    [
+     -135.0025,
+     70.8213
+    ],
+    [
+     -137.3355,
+     70.8437
+    ],
+    [
+     -139.6703,
+     70.8366
+    ],
+    [
+     -142.0,
+     70.8
+    ],
+    [
+     -144.3401,
+     70.9747
+    ],
+    [
+     -146.7183,
+     71.1194
+    ],
+    [
+     -149.1282,
+     71.2335
+    ],
+    [
+     -151.5625,
+     71.3164
+    ],
+    [
+     -154.0138,
+     71.3676
+    ],
+    [
+     -156.474,
+     71.387
+    ],
+    [
+     -158.5584,
+     70.9513
+    ],
+    [
+     -160.5508,
+     70.4933
+    ],
+    [
+     -162.4533,
+     70.0144
+    ],
+    [
+     -164.2687,
+     69.5162
+    ],
+    [
+     -166.0,
+     69.0
+    ],
+    [
+     -166.9315,
+     68.2183
+    ],
+    [
+     -167.8014,
+     67.4318
+    ],
+    [
+     -168.6155,
+     66.6409
+    ],
+    [
+     -169.379,
+     65.846
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Northwest Passage",
+   "url": "https://en.wikipedia.org/wiki/Northwest_Passage"
+  }
+ ],
+ "notes": "period.start is Amundsen's Gjoa transit, 1903-1906, the first complete passage entirely by ship (McClure's 1850 crossing involved hauling sledges, so it is not counted). The article gives five to seven routes through the archipelago; drew the southern one Amundsen sailed (Peel Sound, Rae Strait, Simpson Strait, Dease Strait). The northern Parry Channel and Prince of Wales Strait variants, and the Hudson Strait variant, are not drawn. Some fixes (Baffin Bay, Barrow Strait, Dolphin and Union Strait, Amundsen Gulf, Beaufort and Chukchi seas) are open-water points."
+}

@@ -36,6 +36,10 @@ export const parseAsGroups = parseAsArrayOf(
   ',',
 );
 
+/** th = "trade" — theme tag slugs; the map and the list show only entities
+ *  tagged with one of them. Empty/absent means every theme. */
+export const parseAsThemes = parseAsArrayOf(parseAsString, ',');
+
 /** sel, chron — type-prefixed id / chronicle id. */
 export const parseAsSelection = parseAsString;
 export const parseAsChronicle = parseAsString;

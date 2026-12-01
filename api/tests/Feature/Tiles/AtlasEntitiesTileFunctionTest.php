@@ -148,11 +148,41 @@ class AtlasEntitiesTileFunctionTest extends TestCase
         $this->assertTileHasName($z9, 'Monument Zed');
     }
 
+    public function test_trade_route_lines_show_from_world_zoom_with_a_cap_of_their_own(): void
+    {
+        $major = $this->seedFeature('Route Zed', 1200, 64, type: EntityType::TradeRoute);
+        $minor = $this->seedFeature('Lane Zed', 1210, 55, type: EntityType::TradeRoute);
+        // Ten importance-95 markers overfill the century's shared cap (8 at z0).
+        foreach (range(1, 10) as $i) {
+            $this->seedFeature("Polity {$i} Zed", 1220, 95);
+        }
+        // The routes' lines in territory_geom, a point on them in geom (pipeline.route_paths).
+        DB::table('geometry_periods')->whereIn('entity_id', [$major->entity_id, $minor->entity_id])->update([
+            'period_type' => 'route',
+            'territory_geom' => DB::raw("ST_SetSRID(ST_GeomFromText('MULTILINESTRING((5 38, 10.5 40.5, 16 43))'), 4326)"),
+        ]);
+
+        $z0 = $this->tile(0, 0, 0);
+        $this->assertTileHasName($z0, 'Route Zed');
+        $this->assertTileLacksName($z0, 'Lane Zed');
+        // The markers keep every slot of their own cap (8 at z0): the route took none.
+        $markers = count(array_filter(range(1, 10), fn (int $i) => str_contains($z0, "Polity {$i} Zed")));
+        $this->assertSame(8, $markers);
+
+        $this->assertTileHasName($this->tile(3, ...$this->seedTile(3)), 'Lane Zed');
+
+        $type = DB::selectOne(
+            'SELECT GeometryType(geom) AS t FROM tiles.atlas_features WHERE id = ?',
+            [$major->entity_id],
+        )->t;
+        $this->assertSame('MULTILINESTRING', $type);
+    }
+
     public function test_a_group_filter_keeps_only_those_groups_and_lifts_the_gate(): void
     {
         $this->seedFeature('Empire Zed', 1200, 95);
         // Importance 65: gated until z7 in the unfiltered tile.
-        $this->seedFeature('Coinage Zed', 1210, 65, group: EntityGroup::Economy);
+        $this->seedFeature('Coinage Zed', 1210, 65, type: EntityType::CurrencyMonetarySystem);
         // A city is gated until z7 whatever its score.
         $this->seedFeature('Old City Zed', 1220, 95, type: EntityType::City);
 
@@ -179,8 +209,8 @@ class AtlasEntitiesTileFunctionTest extends TestCase
         foreach (range(0, 7) as $i) {
             $this->seedFeature($polities[] = sprintf('Realm%02d Zed', $i + 1), 1000 + $i, 99 - $i);
         }
-        $this->seedFeature('Mint01 Zed', 1010, 60, group: EntityGroup::Economy);
-        $this->seedFeature('Mint02 Zed', 1020, 55, group: EntityGroup::Economy);
+        $this->seedFeature('Mint01 Zed', 1010, 60, type: EntityType::CurrencyMonetarySystem);
+        $this->seedFeature('Mint02 Zed', 1020, 55, type: EntityType::CurrencyMonetarySystem);
 
         // z0 keeps 8 per century: alternating groups, the two weakest polities
         // give way to the two economy features.
@@ -197,7 +227,7 @@ class AtlasEntitiesTileFunctionTest extends TestCase
     public function test_no_groups_all_groups_or_unknown_names_cut_the_unfiltered_tile(): void
     {
         $this->seedFeature('Empire Zed', 1200, 95);
-        $this->seedFeature('Coinage Zed', 1210, 65, group: EntityGroup::Economy);
+        $this->seedFeature('Coinage Zed', 1210, 65, type: EntityType::CurrencyMonetarySystem);
 
         $plain = $this->tile(0, 0, 0);
         $this->assertSame($plain, $this->tile(0, 0, 0, '{}'));
@@ -205,6 +235,51 @@ class AtlasEntitiesTileFunctionTest extends TestCase
         $this->assertSame($plain, $this->tile(0, 0, 0, '{"groups":"NOPE"}'));
         $this->assertSame($plain, $this->tile(0, 0, 0, '{"groups":"CULTURE,ECONOMY,EVENT,PLACE,POLITY"}'));
         $this->assertSame($plain, $this->tile(0, 0, 0, '{"other":"x"}'));
+    }
+
+    public function test_a_theme_filter_keeps_tagged_features_from_any_group_and_lifts_the_gate(): void
+    {
+        $this->theme('trade');
+        $this->theme('war');
+        $this->seedFeature('Empire Zed', 1200, 95);
+        // A mine is a place (gated until z9 unfiltered) tagged Trade & Economy.
+        $mine = $this->seedFeature('Silver Mine Zed', 1210, 60, type: EntityType::ExtractionInfra);
+        $this->tag($mine, 'trade');
+        $raid = $this->seedFeature('Raid Zed', 1220, 65);
+        $this->tag($raid, 'war');
+
+        $z0 = $this->tile(0, 0, 0);
+        $this->assertTileHasName($z0, 'Empire Zed');
+        $this->assertTileLacksName($z0, 'Silver Mine Zed');
+
+        $trade = $this->tile(0, 0, 0, '{"themes":"trade"}');
+        $this->assertTileHasName($trade, 'Silver Mine Zed');
+        $this->assertTileLacksName($trade, 'Empire Zed');
+        $this->assertTileLacksName($trade, 'Raid Zed');
+
+        // Several themes: any of them. With groups: both must hold.
+        $either = $this->tile(0, 0, 0, '{"themes":"war,trade"}');
+        $this->assertTileHasName($either, 'Silver Mine Zed');
+        $this->assertTileHasName($either, 'Raid Zed');
+        $this->assertTileLacksName($this->tile(0, 0, 0, '{"themes":"trade","groups":"POLITY"}'), 'Silver Mine Zed');
+
+        // An unknown theme matches nothing.
+        $this->assertSame('', $this->tile(0, 0, 0, '{"themes":"nope"}'));
+    }
+
+    public function test_features_carry_their_themes(): void
+    {
+        $this->theme('trade');
+        $this->theme('war');
+        $this->theme('europe', 'region');
+        $entity = $this->seedFeature('Tagged Zed', 1200, 95);
+        $this->tag($entity, 'war');
+        $this->tag($entity, 'trade');
+        $this->tag($entity, 'europe');
+
+        // Sorted, comma-joined, theme facet only.
+        $this->assertTileHasName($this->tile(0, 0, 0), 'trade,war');
+        $this->assertTileLacksName($this->tile(0, 0, 0), 'europe');
     }
 
     public function test_refresh_command_runs_only_when_the_content_changed(): void
@@ -257,7 +332,7 @@ class AtlasEntitiesTileFunctionTest extends TestCase
         $this->assertSame([
             'id', 'name', 'entity_type', 'entity_group', 'impact_score', 'display_priority',
             'start_year', 'end_year', 'start_decdate', 'end_decdate', 'entity_color', 'ohm_osm_id',
-            'has_map_story',
+            'has_map_story', 'themes',
         ], array_keys($tileJson['vector_layers'][0]['fields']));
         $this->assertSame('Boolean', $tileJson['vector_layers'][0]['fields']['has_map_story']);
     }
@@ -323,6 +398,16 @@ class AtlasEntitiesTileFunctionTest extends TestCase
         );
 
         return $entity;
+    }
+
+    private function theme(string $slug, string $facet = 'theme'): void
+    {
+        DB::table('tags')->insertOrIgnore(['slug' => $slug, 'name' => ucfirst($slug), 'facet' => $facet]);
+    }
+
+    private function tag(Entity $entity, string $slug): void
+    {
+        DB::table('entity_tags')->insert(['entity_id' => $entity->entity_id, 'tag' => $slug, 'source' => 'derived']);
     }
 
     private function refreshFeatures(): void

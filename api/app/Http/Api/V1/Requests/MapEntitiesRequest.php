@@ -22,6 +22,13 @@ class MapEntitiesRequest extends FormRequest
         return true;
     }
 
+    protected function prepareForValidation(): void
+    {
+        if (is_string($this->input('tags'))) {
+            $this->merge(['tags' => array_values(array_filter(explode(',', $this->input('tags'))))]);
+        }
+    }
+
     /**
      * @return array<string, mixed>
      */
@@ -49,6 +56,9 @@ class MapEntitiesRequest extends FormRequest
             'group' => ['sometimes', 'string', Rule::enum(EntityGroup::class)],
             'groups' => ['sometimes', 'array', 'max:5'],
             'groups.*' => ['string', Rule::enum(EntityGroup::class)],
+            // Tags (theme lens): AND across facets, OR within one, as on GET /entities.
+            'tags' => ['sometimes', 'array', 'max:20'],
+            'tags.*' => ['string', 'max:100'],
             'min_confidence' => ['sometimes', 'string', Rule::enum(ConfidenceLevel::class)],
 
             // Zoom-level based impact threshold

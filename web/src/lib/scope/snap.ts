@@ -126,6 +126,8 @@ export interface RawScope {
   bbox: Bbox;
   time: TimeState;
   groups: EntityGroup[];
+  /** Theme tag slugs; omitted = every theme. */
+  themes?: string[];
   /** Optional measured map zoom; falls back to `zoomFromBbox`. */
   zoom?: number;
   /** Map share hidden under floating UI; omitted = the whole map is visible. */
@@ -157,5 +159,6 @@ export function snapScope(raw: RawScope): Scope {
         ? snapTime(raw.time, 1)
         : snapTime(raw.time, timeResolutionForZoom(z)),
     groups: [...raw.groups].sort(),
+    themes: [...(raw.themes ?? [])].sort(),
   };
 }

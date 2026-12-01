@@ -373,6 +373,36 @@ WIKIDATA_TYPE_CONFIGS: dict[str, dict] = {
         "field_map": {},
     },
 
+    "event_economic_crisis": {
+        "wikidata_classes": [
+            "Q290178",    # economic crisis
+            "Q114380",    # financial crisis
+            "Q806729",    # banking crisis
+            "Q773335",    # debt crisis
+            "Q1417912",   # currency crisis
+            "Q3002739",   # liquidity crisis
+            "Q4985031",   # budget crisis
+            "Q1341376",   # energy crisis
+            "Q123193388", # oil crisis
+            "Q62994546",  # socioeconomic crisis
+            "Q5679976",   # general crisis
+            "Q176494",    # recession
+            "Q1814941",   # depression (economics)
+            "Q1020018",   # stock market crash
+            "Q18389970",  # flash crash
+            "Q207781",    # economic bubble
+            "Q13405082",  # stock market bubble
+            "Q185565",    # hyperinflation
+            "Q1092023",   # sovereign default
+            "Q806663",    # bank run
+            "Q4856009",   # bank failure
+        ],
+        "property_queries": [
+            "P17", "P276", "P580", "P582", "P585",
+        ],
+        "field_map": {},
+    },
+
     "migration": {
         "wikidata_classes": [
             "Q177626",  # human migration

@@ -11,6 +11,7 @@ import {
   primaryImage,
   spanText,
   temporalText,
+  wikidataTimeText,
 } from './entity-format';
 
 describe('dates', () => {
@@ -145,26 +146,164 @@ describe('mediaItems', () => {
   });
 });
 
+describe('wikidataTimeText', () => {
+  it('reads a timestamp as a date, without inventing a day', () => {
+    expect(wikidataTimeText('1931-02-23T00:00:00Z')).toBe('23 Feb 1931 CE');
+    expect(wikidataTimeText('+1931-02-23T00:00:00Z')).toBe('23 Feb 1931 CE');
+    // 1 January stands for the year, the 1st of a month for the month.
+    expect(wikidataTimeText('1877-01-01T00:00:00Z')).toBe('1877 CE');
+    expect(wikidataTimeText('1945-02-01T00:00:00Z')).toBe('Feb 1945 CE');
+    expect(wikidataTimeText('1955-01-02T00:00:00Z')).toBe('2 Jan 1955 CE');
+    expect(wikidataTimeText('1931-02-23')).toBeNull();
+    expect(wikidataTimeText('physicist')).toBeNull();
+  });
+
+  it('shifts astronomical BCE years to the atlas numbering (no year 0)', () => {
+    expect(wikidataTimeText('-0043-03-15T00:00:00Z')).toBe('15 Mar 44 BCE');
+    expect(wikidataTimeText('-0044-03-15T00:00:00Z')).toBe('15 Mar 45 BCE');
+    expect(wikidataTimeText('-0499-01-01T00:00:00Z')).toBe('500 BCE');
+    expect(wikidataTimeText('0000-01-01T00:00:00Z')).toBe('1 BCE');
+  });
+});
+
 describe('attributeRows', () => {
-  it('formats values and skips keys shown elsewhere', () => {
+  const ref = (qid: string, label: string) => ({ qid, label });
+
+  it('formats scalars and skips keys shown elsewhere', () => {
     expect(
       attributeRows({
         capital: 'Persepolis',
         population: 50000,
         is_empire: true,
         languages: ['Old Persian', 'Elamite'],
+        battle_subtype: 'pitched_battle',
         date_raw: 'c. 550 BC',
         nothing: null,
         none: [],
-        nested: { a: 1 },
         _backfill_runs: [{ at: 'x' }],
       }),
     ).toEqual([
-      { key: 'capital', label: 'Capital', value: 'Persepolis' },
-      { key: 'population', label: 'Population', value: (50000).toLocaleString() },
-      { key: 'is_empire', label: 'Is empire', value: 'Yes' },
-      { key: 'languages', label: 'Languages', value: 'Old Persian, Elamite' },
-      { key: 'nested', label: 'Nested', value: '{"a":1}' },
+      { key: 'capital', label: 'Capital', items: [['Persepolis']], join: 'list', layout: 'inline' },
+      {
+        key: 'population',
+        label: 'Population',
+        items: [[(50000).toLocaleString()]],
+        join: 'list',
+        layout: 'inline',
+      },
+      { key: 'is_empire', label: 'Is empire', items: [['Yes']], join: 'list', layout: 'inline' },
+      {
+        key: 'languages',
+        label: 'Languages',
+        items: [['Old Persian'], ['Elamite']],
+        join: 'list',
+        layout: 'inline',
+      },
+      { key: 'battle_subtype', label: 'Battle subtype', items: [['pitched battle']], join: 'list', layout: 'inline' },
+    ]);
+  });
+
+  it('turns Wikidata references into refs and drops "id" from the label', () => {
+    const rows = attributeRows({
+      roles: [
+        { label: 'physicist', wikidata_id: 'Q169470' },
+        { label: 'inventor', wikidata_id: 'Q205375' },
+      ],
+      birth_place_id: { label: 'Bremerton', wikidata_id: 'Q695417' },
+      currency: { label: '', wikidata_id: 'Q99815418' },
+    });
+    expect(rows.map((r) => [r.label, r.items])).toEqual([
+      ['Roles', [[ref('Q169470', 'physicist')], [ref('Q205375', 'inventor')]]],
+      ['Birth place', [[ref('Q695417', 'Bremerton')]]],
+      ['Currency', [[ref('Q99815418', '')]]],
+    ]);
+  });
+
+  it('reads Wikidata timestamps as dates, and several as alternatives', () => {
+    const rows = attributeRows({
+      birth_date: '1931-02-23T00:00:00Z',
+      death_date: [
+        { label: '1973-01-01T00:00:00Z', wikidata_id: null },
+        { label: '1973-03-02T00:00:00Z', wikidata_id: null },
+      ],
+      founding_date: '1874-07-14',
+    });
+    expect(rows.map((r) => [r.label, r.items, r.join])).toEqual([
+      ['Birth date', [['23 Feb 1931 CE']], 'or'],
+      ['Death date', [['1973 CE'], ['2 Mar 1973 CE']], 'or'],
+      ['Founding date', [['14 Jul 1874 CE']], 'or'],
+    ]);
+  });
+
+  it('shows Wikidata "unknown value" as Unknown, and drops it beside known values', () => {
+    const genid = 'http://www.wikidata.org/.well-known/genid/8041ac7550e4038da6a94c561492b175';
+    const rows = attributeRows({
+      birth_place_id: genid,
+      death_date: [
+        { label: '1797-01-01T00:00:00Z', wikidata_id: null },
+        { label: genid, wikidata_id: null },
+      ],
+    });
+    expect(rows.map((r) => [r.label, r.items])).toEqual([
+      ['Birth place', [['Unknown']]],
+      ['Death date', [['1797 CE']]],
+    ]);
+  });
+
+  it('formats QID-less figures and drops repeats', () => {
+    const [row] = attributeRows({
+      population_estimates: [
+        { label: '3312', wikidata_id: null },
+        { label: '27738', wikidata_id: null },
+        { label: '27738', wikidata_id: null },
+      ],
+    });
+    expect(row.items).toEqual([[(3312).toLocaleString()], [(27738).toLocaleString()]]);
+  });
+
+  it('reads lists of records as lines: lead, references, then span and fields', () => {
+    const [roles, denominations] = attributeRows({
+      economic_roles: [
+        { role: 'trade_hub', start: -200, end: 476 },
+        { role: 'mint', start: 300 },
+      ],
+      denominations: [{ name: 'denarius', value: 1, metal: 'silver', weight_g: 3.9 }],
+    });
+    expect(roles).toMatchObject({
+      label: 'Economic roles',
+      layout: 'lines',
+      items: [['trade hub', ' (200 BCE – 476 CE)'], ['mint', ' (from 300 CE)']],
+    });
+    expect(denominations.items).toEqual([['denarius', ` (value: 1, metal: silver, weight g: ${(3.9).toLocaleString()})`]]);
+    expect(denominations.layout).toBe('inline');
+  });
+
+  it('resolves references inside records', () => {
+    const [row] = attributeRows({
+      political_control: [
+        { entity: { label: 'Roman Empire', wikidata_id: 'Q2277' }, start: -27, end: 476 },
+        { label: 'Byzantine Empire', wikidata_id: 'Q12544', year: 600 },
+        { size_estimates: [{ count: 5000, year: 100 }] },
+      ],
+    });
+    expect(row.items).toEqual([
+      [ref('Q2277', 'Roman Empire'), ' (27 BCE – 476 CE)'],
+      [ref('Q12544', 'Byzantine Empire'), ' (600 CE)'],
+      [`size estimates: count: ${(5000).toLocaleString()}, year: 100 CE`],
+    ]);
+  });
+
+  it('never falls back to JSON', () => {
+    const rows = attributeRows({
+      casualties: { side_a: { killed: 10000 }, civilian: 5000 },
+      matrix: [[1, 2], [3]],
+    });
+    for (const r of rows) {
+      const text = r.items.flat().join('');
+      expect(text).not.toMatch(/[{}"[\]]/);
+    }
+    expect(rows[0].items).toEqual([
+      [`side a (killed: ${(10000).toLocaleString()}), civilian: ${(5000).toLocaleString()}`],
     ]);
   });
 });

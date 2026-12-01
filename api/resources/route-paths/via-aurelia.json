@@ -1,0 +1,106 @@
+{
+ "slug": "via-aurelia",
+ "entity": {
+  "name": "Via Aurelia",
+  "wikidata": "Q756816"
+ },
+ "period": {
+  "start": -241,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Via Aurelia', lead: constructed in approximately 241 BC",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Rome to Pisa",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Rome",
+     "at": [
+      12.4829,
+      41.8933
+     ]
+    },
+    {
+     "name": "Alsium",
+     "at": [
+      12.1241,
+      41.9278
+     ]
+    },
+    {
+     "name": "Cosa",
+     "at": [
+      11.287,
+      42.4124
+     ]
+    },
+    {
+     "name": "Vada Volaterrana",
+     "at": [
+      10.4481,
+      43.3594
+     ]
+    },
+    {
+     "name": "Pisae",
+     "at": [
+      10.6798,
+      43.4715
+     ]
+    }
+   ],
+   "line": [
+    [
+     12.4829,
+     41.8933
+    ],
+    [
+     12.1241,
+     41.9278
+    ],
+    [
+     11.8465,
+     42.09
+    ],
+    [
+     11.5675,
+     42.2515
+    ],
+    [
+     11.287,
+     42.4124
+    ],
+    [
+     11.0797,
+     42.6497
+    ],
+    [
+     10.8708,
+     42.8867
+    ],
+    [
+     10.6603,
+     43.1232
+    ],
+    [
+     10.4481,
+     43.3594
+    ],
+    [
+     10.6798,
+     43.4715
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Via Aurelia",
+   "url": "https://en.wikipedia.org/wiki/Via_Aurelia"
+  }
+ ],
+ "notes": "Original course Rome to Pisae. The 109 BC extension (Via Aemilia Scauri) lists Dertona, Placentia, Cremona, Aquileia, Genua out of road order, so it is not drawn."
+}

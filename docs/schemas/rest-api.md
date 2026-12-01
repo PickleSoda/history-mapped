@@ -53,11 +53,12 @@ flowchart LR
 | Endpoint | Purpose |
 |---|---|
 | `GET /entities` | Search and browse entities (paginated) |
-| `GET /entities/{id}` | One entity with dates, location, tags, aliases, images (`media_refs`) and map-story summaries. `?include_relationships=1`, `?include_territory=1`. `attributes` omits `_`-prefixed bookkeeping and `validation_flags` |
+| `GET /entities/{id}` | One entity with dates, location, tags, aliases, images (`media_refs`) and map-story summaries. `?include_relationships=1`, `?include_territory=1`. `attributes` omits `_`-prefixed bookkeeping and `validation_flags`; `attribute_entities` maps each Wikidata QID in `attributes` that an atlas entity holds to `{id, name}` |
 | `GET /entities/{id}/relationships` | Incoming and outgoing relationships, with summaries of both ends |
 | `GET /entities/{id}/graph` | A node and edge graph, 1 or 2 hops ([contract](relation-graph-api.md)) |
 | `GET /entities/{id}/timeline` and `…/timeline/{entry}` | The entity's derived timeline |
 | `GET /entities/{id}/chronicles` | Chronicles that include the entity |
+| `GET /entities/{id}/economy` | The country's GDP per person (2011 dollars) and population by year, from the Maddison Project Database 2023, with the territory the figures describe and the sources to cite; `data: null` when none (docs/superpowers/specs/2026-12-01-country-economy-series-design.md) |
 | `GET /entities/{id}/geography-references` | Links to external geography (OHM features) |
 
 `GET /entities` parameters:
@@ -80,7 +81,7 @@ The total is counted only up to 1,000: past that, `meta.total` is 1000 and `meta
 
 | Endpoint | Purpose |
 |---|---|
-| `GET /entities/map` | GeoJSON for a box and a year (or span), ranked by impact. Required: the four `bbox_*` values, and `year` or `temporal_start` + `temporal_end`. Optional: `zoom_level`, `min_impact`, `min_results`, `types[]`, `groups[]`, `min_confidence`, `include_territories`, `all_periods`, `limit` (≤ 5000) |
+| `GET /entities/map` | GeoJSON for a box and a year (or span), ranked by impact. Required: the four `bbox_*` values, and `year` or `temporal_start` + `temporal_end`. Optional: `zoom_level`, `min_impact`, `min_results`, `types[]`, `groups[]`, `tags[]` (or comma-separated; OR within a facet, AND across facets, as on `/entities`), `min_confidence`, `include_territories`, `all_periods`, `limit` (≤ 5000) |
 | `GET /entities/map/year` | Everything visible in a year, for bulk use (`limit` up to 100,000) |
 | `GET /map/resolve-ohm-feature` | Which entity an OpenHistoricalMap feature belongs to. `provider=ohm`, `osm_id` (signed: negative for relations), `target_year` |
 

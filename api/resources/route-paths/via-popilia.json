@@ -1,0 +1,90 @@
+{
+ "slug": "via-popilia",
+ "entity": {
+  "name": "Via Popilia",
+  "wikidata": "Q1235451"
+ },
+ "period": {
+  "start": -132,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Via Popilia', north-eastern road: built by consul Publius Popilius Laenas, 'consul in 132 BCE'",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Ariminum to Hadria",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Ariminum",
+     "at": [
+      12.56844,
+      44.05939
+     ]
+    },
+    {
+     "name": "Cervia",
+     "at": [
+      12.34955,
+      44.26098
+     ]
+    },
+    {
+     "name": "Ravenna",
+     "at": [
+      12.20176,
+      44.41614
+     ]
+    },
+    {
+     "name": "Butrium",
+     "at": [
+      12.15964,
+      44.53978
+     ]
+    },
+    {
+     "name": "Atria",
+     "at": [
+      12.0572,
+      45.05312
+     ]
+    }
+   ],
+   "line": [
+    [
+     12.5684,
+     44.0594
+    ],
+    [
+     12.3496,
+     44.261
+    ],
+    [
+     12.2018,
+     44.4161
+    ],
+    [
+     12.1596,
+     44.5398
+    ],
+    [
+     12.1086,
+     44.7965
+    ],
+    [
+     12.0572,
+     45.0531
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Via Popilia",
+   "url": "https://en.wikipedia.org/wiki/Via_Popilia"
+  }
+ ],
+ "notes": "Draws the north-eastern road (Ariminum to Atria), the one the article describes in detail. The southern road (Capua to Rhegium, 475 km, via Forum Popilii) is not drawn. The branch to Altinum and the intermediate mansiones are omitted."
+}

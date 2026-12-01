@@ -58,6 +58,8 @@ export interface Scope {
   time: TimeState;
   /** Sorted for a stable query key regardless of toggle order. */
   groups: EntityGroup[];
+  /** Theme tag slugs (URL `th`), sorted; empty = every theme. */
+  themes: string[];
 }
 
 /** Map projection mode (URL `view` param). */

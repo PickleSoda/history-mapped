@@ -1,0 +1,13 @@
+{
+  "id": "economy-chartered-companies",
+  "entity_type": "political_entity",
+  "description": "Chartered, East India and trading companies, and pre-1800 joint-stock companies, founded before 1900",
+  "where": "{ VALUES ?hm_c { wd:Q162157 wd:Q26236686 } ?item wdt:P31 ?hm_c . } UNION { ?item wdt:P31 wd:Q2865305 . ?item wdt:P571 ?hm_i . FILTER(YEAR(?hm_i) < 1800) }",
+  "min_sitelinks": 3,
+  "require": [
+    "dates"
+  ],
+  "year_max": 1800,
+  "priority": 3,
+  "notes": "Historic companies only."
+}

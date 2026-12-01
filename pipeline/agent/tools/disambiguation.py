@@ -304,7 +304,7 @@ BOUNDED_LIFETIME_TYPES = {
     "person", "dynasty", "political_entity", "military_unit",
     "event_war", "event_battle", "event_treaty", "event_rebellion",
     "event_natural_disaster", "event_tech_adoption", "event_legal_reform",
-    "migration", "epidemic_disease",
+    "event_economic_crisis", "migration", "epidemic_disease",
 }
 
 
@@ -516,6 +516,7 @@ NAMESAKE_TOLERANCE_YEARS: dict[str, int] = {
     "event_rebellion": 50,
     "event_natural_disaster": 50,
     "event_legal_reform": 50,
+    "event_economic_crisis": 50,
     "event_tech_adoption": 50,
     "migration": 100,
     "epidemic_disease": 100,

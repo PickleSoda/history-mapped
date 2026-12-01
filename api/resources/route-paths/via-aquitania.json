@@ -1,0 +1,96 @@
+{
+ "slug": "via-aquitania",
+ "entity": {
+  "name": "Via Aquitania",
+  "wikidata": "Q1245452"
+ },
+ "period": {
+  "start": -118,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Via Aquitania', lead: a Roman road created in 118 BC",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Narbonne to Bordeaux",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Narbo Martius",
+     "at": [
+      3.00419,
+      43.18378
+     ]
+    },
+    {
+     "name": "Tolosa (Toulouse)",
+     "at": [
+      1.44424,
+      43.60446
+     ]
+    },
+    {
+     "name": "Burdigala (Bordeaux)",
+     "at": [
+      -0.58004,
+      44.84123
+     ]
+    }
+   ],
+   "line": [
+    [
+     3.0042,
+     43.1838
+    ],
+    [
+     2.6162,
+     43.2909
+    ],
+    [
+     2.2269,
+     43.3968
+    ],
+    [
+     1.8363,
+     43.5013
+    ],
+    [
+     1.4442,
+     43.6045
+    ],
+    [
+     1.1127,
+     43.813
+    ],
+    [
+     0.7789,
+     44.0207
+    ],
+    [
+     0.4427,
+     44.2273
+    ],
+    [
+     0.1042,
+     44.433
+    ],
+    [
+     -0.2367,
+     44.6376
+    ],
+    [
+     -0.58,
+     44.8412
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Via Aquitania",
+   "url": "https://en.wikipedia.org/wiki/Via_Aquitania"
+  }
+ ],
+ "notes": "Commissioner unknown; the article says it was likely built by Domitius Ahenobarbus. Roads from Toulouse north to Lyon are not part of the course."
+}

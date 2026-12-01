@@ -26,6 +26,24 @@ class EntityResource extends JsonResource
     private const INTERNAL_ATTRIBUTES = ['validation_flags'];
 
     /**
+     * The atlas entities the attributes' Wikidata references point at, keyed
+     * by QID (ResolveAttributeEntitiesAction). Set by the detail endpoint only.
+     *
+     * @var array<string, array{id: string, name: string}>|null
+     */
+    private ?array $attributeEntities = null;
+
+    /**
+     * @param  array<string, array{id: string, name: string}>  $entities
+     */
+    public function withAttributeEntities(array $entities): static
+    {
+        $this->attributeEntities = $entities;
+
+        return $this;
+    }
+
+    /**
      * @param  array<string, mixed>  $attrs
      * @return array<string, mixed>
      */
@@ -72,6 +90,8 @@ class EntityResource extends JsonResource
             'tags' => $this->whenLoaded('entityTags', fn () => $this->entityTags->pluck('tag')->values()->all(), []),
             'impact_score' => $this->impact_score,
             'attributes' => self::publicAttributes($attrs),
+            // QID => {id, name}; an object even when empty.
+            'attribute_entities' => $this->when($this->attributeEntities !== null, fn () => (object) $this->attributeEntities),
 
             // Temporal
             'temporal_start' => $this->whenLoaded('primaryTemporalRange', fn () => $this->primaryTemporalRange?->start_date),

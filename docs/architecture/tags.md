@@ -70,9 +70,15 @@ Set-based SQL, about 4s for 37k entities.
      footprint (below). The First Battle of Ypres, in a World War I chronicle
      tagged Europe, Asia and the Middle East, keeps Europe only.
   5. Theme from entity type (battle → War & Conflict, religious text → Religion…),
-     and from the Wikidata class the bulk import keeps in `attributes._p31`:
-     massacres, pogroms, genocides and war crimes are typed `event_battle` (the
-     closest of the 30 types) and tagged Massacres & Atrocities.
+     and from the entity's Wikidata classes in `attributes._p31` (kept by the
+     bulk import; `python -m pipeline.backfill_p31` fills them for older rows
+     with a QID). `database/data/tags/class-themes.json` maps classes to themes;
+     `python -m pipeline.class_themes` writes it from root classes and their
+     subclasses, limited to the classes entities hold, so rerun it after a bulk
+     import. Through it a mine filed as a monument, a chartered company filed as
+     a polity or a guild gets Trade & Economy, and massacres, pogroms, genocides
+     and war crimes (typed `event_battle`, the closest type) get Massacres &
+     Atrocities.
   6. Ancestors of all of the above.
 
   Inheritance from chronicles (steps 2–4) is **weighted**: a tag is kept only if

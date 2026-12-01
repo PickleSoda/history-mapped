@@ -387,6 +387,19 @@ const REBELLION_OUTCOMES = [
     'ongoing',
 ] as const;
 
+const CRISIS_SUBTYPES = [
+    'financial_crisis',
+    'banking_crisis',
+    'stock_market_crash',
+    'speculative_bubble',
+    'currency_crisis',
+    'hyperinflation',
+    'debt_crisis',
+    'depression',
+    'supply_shock',
+    'other',
+] as const;
+
 const DISASTER_SUBTYPES = [
     'earthquake',
     'volcanic_eruption',
@@ -1744,6 +1757,102 @@ function EventNaturalDisasterSection({
     );
 }
 
+function EventEconomicCrisisSection({
+    data,
+    errors,
+    onChange,
+}: Pick<Props, 'data' | 'errors' | 'onChange'>) {
+    return (
+        <>
+            <SectionHeading>Economic Crisis Details</SectionHeading>
+            <FieldWrapper
+                label="Crisis Subtype"
+                htmlFor="attr_crisis_subtype"
+                error={errors['attributes.crisis_subtype']}
+            >
+                <EnumSelect
+                    id="attr_crisis_subtype"
+                    value={data.attr_crisis_subtype ?? ''}
+                    onChange={(v) => onChange('attr_crisis_subtype', v)}
+                    options={CRISIS_SUBTYPES}
+                    placeholder="Select crisis type"
+                />
+            </FieldWrapper>
+            <FieldWrapper
+                label="Causes"
+                htmlFor="attr_causes"
+                error={errors['attributes.causes']}
+            >
+                <Textarea
+                    id="attr_causes"
+                    value={data.attr_causes ?? ''}
+                    onChange={(e) => onChange('attr_causes', e.target.value)}
+                    placeholder="What set it off"
+                    rows={2}
+                />
+            </FieldWrapper>
+            <FieldWrapper
+                label="Affected Economies"
+                htmlFor="attr_affected_economies"
+                error={errors['attributes.affected_economies']}
+            >
+                <Input
+                    id="attr_affected_economies"
+                    value={data.attr_affected_economies ?? ''}
+                    onChange={(e) =>
+                        onChange('attr_affected_economies', e.target.value)
+                    }
+                    placeholder="Countries, markets or sectors hit"
+                />
+            </FieldWrapper>
+            <FieldWrapper
+                label="Economic Damage"
+                htmlFor="attr_economic_damage"
+                error={errors['attributes.economic_damage']}
+            >
+                <Input
+                    id="attr_economic_damage"
+                    value={data.attr_economic_damage ?? ''}
+                    onChange={(e) =>
+                        onChange('attr_economic_damage', e.target.value)
+                    }
+                    placeholder="Losses, failures, unemployment"
+                />
+            </FieldWrapper>
+            <FieldWrapper
+                label="Policy Response"
+                htmlFor="attr_policy_response"
+                error={errors['attributes.policy_response']}
+            >
+                <Textarea
+                    id="attr_policy_response"
+                    value={data.attr_policy_response ?? ''}
+                    onChange={(e) =>
+                        onChange('attr_policy_response', e.target.value)
+                    }
+                    placeholder="What governments or banks did"
+                    rows={2}
+                />
+            </FieldWrapper>
+            <FieldWrapper
+                label="Long-term Consequences"
+                htmlFor="attr_long_term_consequences"
+                error={errors['attributes.long_term_consequences']}
+            >
+                <Textarea
+                    id="attr_long_term_consequences"
+                    value={data.attr_long_term_consequences ?? ''}
+                    onChange={(e) =>
+                        onChange('attr_long_term_consequences', e.target.value)
+                    }
+                    placeholder="Lasting historical effects"
+                    rows={2}
+                />
+            </FieldWrapper>
+        </>
+    );
+}
+
 function EventTechAdoptionSection({
     data,
     errors,
@@ -2831,6 +2940,8 @@ function TypeSpecificSection({
             return <EventTechAdoptionSection {...sectionProps} />;
         case 'event_legal_reform':
             return <EventLegalReformSection {...sectionProps} />;
+        case 'event_economic_crisis':
+            return <EventEconomicCrisisSection {...sectionProps} />;
         case 'epidemic_disease':
             return <EpidemicDiseaseSection {...sectionProps} />;
         case 'migration':

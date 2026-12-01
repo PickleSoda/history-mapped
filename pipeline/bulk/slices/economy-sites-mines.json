@@ -1,0 +1,22 @@
+{
+ "id": "economy-sites-mines",
+ "entity_type": "extraction_infra",
+ "description": "Historic mines with their own coordinates",
+ "where": "?item wdt:P31/wdt:P279* wd:Q820477 .",
+ "min_sitelinks": 2,
+ "require": [
+  "dates",
+  "coords"
+ ],
+ "year_max": 1950,
+ "priority": 4,
+ "notes": "Mine subclasses, dated and with own P625.",
+ "exclude_p31": [
+  "Q4830453",
+  "Q783794",
+  "Q2314751",
+  "Q575759",
+  "Q7312460",
+  "Q1506469"
+ ]
+}

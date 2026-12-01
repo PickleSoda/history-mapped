@@ -33,6 +33,7 @@ import {
   applyEntityLayerFilters,
   ENTITY_SOURCE_LAYER,
   entityTileSource,
+  isLine,
   isMapTilesEnabled,
   isPoint,
   isPolygon,
@@ -55,6 +56,9 @@ import type { EntityGroup, ViewMode } from '@/types/atlas';
 const FILL_LAYER = 'entities-fill';
 const LINE_LAYER = 'entities-line';
 const SYMBOL_LAYER = 'entities-symbols';
+/** Trade-route lines (a `route` geometry period) and their names along them. */
+const ROUTE_LAYER = 'entities-routes';
+const ROUTE_LABEL_LAYER = 'entities-route-labels';
 /** The hovered entity's marker, drawn larger over SYMBOL_LAYER (D5), from
  *  its own one-feature GeoJSON source. */
 const HOVER_LAYER = 'entities-hover';
@@ -68,13 +72,18 @@ const FOCUS_SOURCE = 'entities-focus-src';
 const NOTHING: maplibregl.FilterSpecification = ['==', ['literal', 1], 0];
 /** Rebuild the OHM link index this long after our source's last tile. */
 const LINK_INDEX_DEBOUNCE_MS = 150;
-/** Our three layers, for the tile-mode time / group filters. */
-const ENTITY_LAYERS = { fill: FILL_LAYER, line: LINE_LAYER, symbol: SYMBOL_LAYER };
+/** Our entity layers, for the tile-mode time / group filters. */
+const ENTITY_LAYERS = {
+  fill: FILL_LAYER,
+  line: LINE_LAYER,
+  symbol: SYMBOL_LAYER,
+  routes: [ROUTE_LAYER, ROUTE_LABEL_LAYER],
+};
 const EMPTY_FC: FeatureCollection = { type: 'FeatureCollection', features: [] };
 const MOVE_DEBOUNCE_MS = 250;
 
 /** Layers a user can click to select the underlying entity. */
-const INTERACTIVE_LAYERS = [FOCUS_LAYER, SYMBOL_LAYER, FILL_LAYER];
+const INTERACTIVE_LAYERS = [FOCUS_LAYER, SYMBOL_LAYER, ROUTE_LAYER, FILL_LAYER];
 
 /** The URL `view` as a maplibre projection. The globe flattens back to
  *  mercator on its own as the camera zooms in. */
@@ -117,14 +126,15 @@ function addEntityLayers(
   map: maplibregl.Map,
   data: FeatureCollection | undefined,
   groups: readonly EntityGroup[],
+  themes: readonly string[],
 ): void {
   // Tile mode (VITE_MAP_TILES_URL): all-time vector tiles cut for the group
-  // filter, filtered per layer by applyEntityLayerFilters; otherwise the
-  // viewport GeoJSON.
+  // and theme filters, filtered per layer by applyEntityLayerFilters;
+  // otherwise the viewport GeoJSON.
   const tiles = isMapTilesEnabled();
   map.addSource(
     SOURCE_ID,
-    tiles ? entityTileSource(groups) : { type: 'geojson', data: data ?? EMPTY_FC },
+    tiles ? entityTileSource(groups, themes) : { type: 'geojson', data: data ?? EMPTY_FC },
   );
   const sourceLayer = tiles ? { 'source-layer': ENTITY_SOURCE_LAYER } : {};
 
@@ -146,6 +156,44 @@ function addEntityLayers(
     ...sourceLayer,
     filter: isPolygon,
     paint: { 'line-color': groupColor, 'line-width': 1 },
+  });
+
+  // Trade routes: a dashed line in the group colour, thicker as the map
+  // zooms in, with the route's name along it.
+  map.addLayer({
+    id: ROUTE_LAYER,
+    type: 'line',
+    source: SOURCE_ID,
+    ...sourceLayer,
+    filter: isLine,
+    layout: { 'line-cap': 'round', 'line-join': 'round' },
+    paint: {
+      'line-color': groupColor,
+      'line-width': ['interpolate', ['linear'], ['zoom'], 1, 2.2, 6, 3.6],
+      'line-opacity': 0.9,
+      'line-dasharray': [2, 1.5],
+    },
+  });
+  map.addLayer({
+    id: ROUTE_LABEL_LAYER,
+    type: 'symbol',
+    source: SOURCE_ID,
+    ...sourceLayer,
+    filter: isLine,
+    layout: {
+      'symbol-placement': 'line',
+      'symbol-spacing': 400,
+      'text-field': ['get', 'name'],
+      'text-size': 11,
+      'text-offset': [0, -0.8],
+      'text-max-angle': 30,
+    },
+    paint: {
+      // A light basemap in both UI themes (as the point labels).
+      'text-color': '#2a2722',
+      'text-halo-color': '#ffffff',
+      'text-halo-width': 1.4,
+    },
   });
 
   // Marker icon, shared by the symbol and hover layers: the battle-map pin
@@ -270,24 +318,34 @@ function showHoveredMarker(
 }
 
 /**
- * Filter our fill / outline / symbol layers: to nothing while a focused set
- * shows in their place, else to their geometry type (and, in tile mode, the
- * timeline year and the group filter).
+ * Filter our fill / outline / symbol / route layers: to nothing while a
+ * focused set shows in their place (except the focused route's own line, as
+ * its point alone says little), else to their geometry type (and, in tile
+ * mode, the timeline year and the group and theme filters).
  */
 function applyBaseFilters(
   map: maplibregl.Map,
   focused: boolean,
   time: Parameters<typeof applyEntityLayerFilters>[1]['time'],
   groups: Parameters<typeof applyEntityLayerFilters>[1]['groups'],
+  themes: readonly string[],
+  focusRootId: string | null = null,
 ): void {
   if (!focused && isMapTilesEnabled()) {
-    applyEntityLayerFilters(map, { layers: ENTITY_LAYERS, time, groups });
+    applyEntityLayerFilters(map, { layers: ENTITY_LAYERS, time, groups, themes });
     return;
   }
+  const route: maplibregl.FilterSpecification = !focused
+    ? isLine
+    : focusRootId
+      ? (['all', isLine, ['==', ['get', 'id'], focusRootId.toLowerCase()]] as maplibregl.FilterSpecification)
+      : NOTHING;
   const targets: [string, maplibregl.FilterSpecification][] = [
     [FILL_LAYER, focused ? NOTHING : isPolygon],
     [LINE_LAYER, focused ? NOTHING : isPolygon],
     [SYMBOL_LAYER, focused ? NOTHING : isPoint],
+    [ROUTE_LAYER, route],
+    [ROUTE_LABEL_LAYER, route],
   ];
   for (const [id, filter] of targets) {
     if (map.getLayer(id)) map.setFilter(id, filter);
@@ -311,7 +369,7 @@ export function MapCanvas() {
   const { basemap } = useBasemap();
   const { bbox, setBbox } = useViewport();
   const { time } = useTimeState();
-  const { groups } = useFilters();
+  const { groups, themes } = useFilters();
   const { sel, select } = useSelection();
   const { hoverId, setHover } = useHover();
   const { data } = useEntitiesInView();
@@ -338,11 +396,17 @@ export function MapCanvas() {
   timeRef.current = time;
   const groupsRef = useRef(groups);
   groupsRef.current = groups;
+  const themesRef = useRef(themes);
+  themesRef.current = themes;
   const dataRef = useRef(data);
   dataRef.current = data;
   /** The focused set on the map, or undefined when the viewport's own shows. */
   const focusRef = useRef(focusData);
   focusRef.current = focusData;
+  /** The entity whose relations are focused: its own route line stays drawn. */
+  const focusRootId = focusTarget?.kind === 'related' ? focusTarget.id : null;
+  const focusRootRef = useRef(focusRootId);
+  focusRootRef.current = focusRootId;
   const viewRef = useRef(view);
   viewRef.current = view;
   const initialBboxRef = useRef(bbox);
@@ -390,10 +454,22 @@ export function MapCanvas() {
         // Unmounted, or superseded by another switch while the icons loaded.
         if (cancelled || map.style !== loading) return;
 
-        addEntityLayers(map, dataRef.current as FeatureCollection | undefined, groupsRef.current);
+        addEntityLayers(
+          map,
+          dataRef.current as FeatureCollection | undefined,
+          groupsRef.current,
+          themesRef.current,
+        );
         const focus = focusRef.current as FeatureCollection | undefined;
         (map.getSource(FOCUS_SOURCE) as GeoJSONSource | undefined)?.setData(focus ?? EMPTY_FC);
-        applyBaseFilters(map, focus !== undefined, timeRef.current, groupsRef.current);
+        applyBaseFilters(
+          map,
+          focus !== undefined,
+          timeRef.current,
+          groupsRef.current,
+          themesRef.current,
+          focusRootRef.current,
+        );
         // OHM correlation (D5): polygon highlight layers under ours, then
         // labels / emphasis / hovered marker re-applied to the new style.
         addOhmAdminLayers(map, FILL_LAYER);
@@ -571,22 +647,22 @@ export function MapCanvas() {
     applyOhmLayerDateFilter(map, yearToOhmDate(year));
   }, [year]);
 
-  // ── tile mode: filter our layers by time + groups client-side (D1) ─────────
+  // ── tile mode: filter our layers by time, groups, themes client-side (D1) ──
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !styleReadyRef.current || !isMapTilesEnabled()) return;
-    applyBaseFilters(map, focusRef.current !== undefined, time, groups);
-  }, [time, groups]);
+    applyBaseFilters(map, focusRef.current !== undefined, time, groups, themes, focusRootRef.current);
+  }, [time, groups, themes]);
 
-  // ── tile mode: tiles cut for the group filter (atlas-tiles.md) ─────────────
-  // The client-side filter above only hides groups; at low zoom the tiles
-  // themselves must be thinned within the selected groups, or a small group
-  // such as Economy would show nothing until the camera is close in.
+  // ── tile mode: tiles cut for the group and theme filters (atlas-tiles.md) ──
+  // The client-side filter above only hides features; at low zoom the tiles
+  // themselves must be thinned within the selection, or a small group or
+  // theme (Economy, Trade) would show nothing until the camera is close in.
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !styleReadyRef.current || !isMapTilesEnabled()) return;
-    syncEntityTileSource(map, groups);
-  }, [groups]);
+    syncEntityTileSource(map, groups, themes);
+  }, [groups, themes]);
 
   // ── the focused set: an entity's relations, or a search word's matches ─────
   // It replaces the viewport's own markers and shows whole at any zoom.
@@ -595,7 +671,14 @@ export function MapCanvas() {
     if (!map || !styleReadyRef.current) return;
     const focus = focusData as FeatureCollection | undefined;
     (map.getSource(FOCUS_SOURCE) as GeoJSONSource | undefined)?.setData(focus ?? EMPTY_FC);
-    applyBaseFilters(map, focus !== undefined, timeRef.current, groupsRef.current);
+    applyBaseFilters(
+          map,
+          focus !== undefined,
+          timeRef.current,
+          groupsRef.current,
+          themesRef.current,
+          focusRootRef.current,
+        );
     // OHM labels and polygons follow the set on the map.
     correlationRef.current?.setFeatures(
       focus
@@ -675,6 +758,9 @@ export function MapCanvas() {
     }
     if (map.getLayer(LINE_LAYER)) {
       map.setPaintProperty(LINE_LAYER, 'line-color', groupColor);
+    }
+    if (map.getLayer(ROUTE_LAYER)) {
+      map.setPaintProperty(ROUTE_LAYER, 'line-color', groupColor);
     }
     // Symbol label colors stay fixed: the basemap is light in both UI themes.
     void refreshGroupMarkers(map);

@@ -49,7 +49,8 @@ GROUPS = {
                      "social_class"], "POLITY"),
     **dict.fromkeys(["city", "infrastructure_monument", "extraction_infra", "educational_institution"], "PLACE"),
     **dict.fromkeys(["event_war", "event_battle", "event_treaty", "event_rebellion", "event_natural_disaster",
-                     "event_tech_adoption", "event_legal_reform", "migration", "epidemic_disease"], "EVENT"),
+                     "event_tech_adoption", "event_legal_reform", "event_economic_crisis", "migration",
+                     "epidemic_disease"], "EVENT"),
     **dict.fromkeys(["trade_route", "natural_resource", "currency_monetary_system"], "ECONOMY"),
     **dict.fromkeys(["cultural_work", "intellectual_movement", "archaeological_culture", "language",
                      "religious_text", "legal_code", "religious_movement", "technology"], "CULTURE"),
@@ -65,7 +66,7 @@ def load_plan(path: Path) -> list[dict[str, str]]:
         if d not in DECISIONS:
             raise SystemExit(f"{p['entity_id']}: unknown decision {d!r}")
         if d == "retype" and p["new_type"] not in GROUPS:
-            raise SystemExit(f"{p['entity_id']}: {p['new_type']!r} is not one of the 30 types")
+            raise SystemExit(f"{p['entity_id']}: {p['new_type']!r} is not one of the 31 types")
         if d == "set_qid" and not QID_RE.match(p["new_qid"]):
             raise SystemExit(f"{p['entity_id']}: bad new_qid {p['new_qid']!r}")
     return plan
@@ -244,6 +245,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--test-rollback", action="store_true")
     ap.add_argument("--only", default="", help="comma-separated decisions to run (default: all)")
     args = ap.parse_args(argv)
+    # rollback.sql is reported relative to the repo, so the folder must be absolute.
+    args.out = args.out.resolve()
     conn = connect(read_only=True)
     if args.test_rollback:
         test_rollback(conn, args.out)

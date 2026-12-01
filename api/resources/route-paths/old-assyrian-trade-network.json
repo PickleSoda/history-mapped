@@ -1,0 +1,133 @@
+{
+ "slug": "old-assyrian-trade-network",
+ "entity": {
+  "name": "Old Assyrian trade network",
+  "entity_id": "82b2d1ba-197a-46cd-9594-ce142626de86"
+ },
+ "period": {
+  "start": -1974,
+  "end": -1801
+ },
+ "period_source": "Wikipedia 'Old Assyrian period', lead: hub in trading network 'from the time of Erishum I (c. 1974–1935 BC) until the late 19th century BC'; end = last year of 19th century BC",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "assur-kanesh",
+   "label": "Assur to Kanesh (Kültepe)",
+   "kind": "caravan",
+   "waypoints": [
+    {
+     "name": "Assur",
+     "at": [
+      43.26078,
+      35.45484
+     ]
+    },
+    {
+     "name": "Kanesh (Kültepe)",
+     "at": [
+      35.63464,
+      38.85065
+     ]
+    }
+   ],
+   "line": [
+    [
+     43.2608,
+     35.4548
+    ],
+    [
+     42.8956,
+     35.6359
+    ],
+    [
+     42.5287,
+     35.8158
+    ],
+    [
+     42.1602,
+     35.9946
+    ],
+    [
+     41.79,
+     36.1723
+    ],
+    [
+     41.4182,
+     36.3488
+    ],
+    [
+     41.0446,
+     36.5242
+    ],
+    [
+     40.6694,
+     36.6984
+    ],
+    [
+     40.2925,
+     36.8714
+    ],
+    [
+     39.9138,
+     37.0432
+    ],
+    [
+     39.5335,
+     37.2139
+    ],
+    [
+     39.1514,
+     37.3832
+    ],
+    [
+     38.7676,
+     37.5514
+    ],
+    [
+     38.3821,
+     37.7183
+    ],
+    [
+     37.9948,
+     37.884
+    ],
+    [
+     37.6059,
+     38.0483
+    ],
+    [
+     37.2151,
+     38.2114
+    ],
+    [
+     36.8226,
+     38.3732
+    ],
+    [
+     36.4284,
+     38.5337
+    ],
+    [
+     36.0324,
+     38.6928
+    ],
+    [
+     35.6346,
+     38.8507
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Old Assyrian period",
+   "url": "https://en.wikipedia.org/wiki/Old_Assyrian_period"
+  },
+  {
+   "title": "Kültepe",
+   "url": "https://en.wikipedia.org/wiki/K%C3%BCltepe"
+  }
+ ],
+ "notes": "Article names only the endpoints (about 1,000 km, six weeks by donkey caravan); no towns between them, so drawn as a straight link. Zagros tin sources and other Anatolian trade posts are unnamed and not drawn. Level Ib trade at Kanesh continued to c. 1719 BC at a smaller scale."
+}

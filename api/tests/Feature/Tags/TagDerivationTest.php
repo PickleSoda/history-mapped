@@ -302,6 +302,23 @@ class TagDerivationTest extends TestCase
         $this->assertSame(['war'], $this->tagsOf($curated)); // not an array: ignored
     }
 
+    public function test_economic_things_are_tagged_trade_whatever_their_type(): void
+    {
+        // A mine filed as a monument, a chartered company filed as a polity
+        // (classes from class-themes.json), and the economic-crisis type.
+        $mine = Entity::factory()->ofType(EntityType::InfrastructureMonument)->create(['attributes' => ['_p31' => ['Q820477']]]);
+        $company = Entity::factory()->ofType(EntityType::PoliticalEntity)->create(['attributes' => ['_p31' => ['Q162157']]]);
+        $crash = Entity::factory()->ofType(EntityType::EventEconomicCrisis)->create();
+        $palace = Entity::factory()->ofType(EntityType::InfrastructureMonument)->create(['attributes' => ['_p31' => ['Q16560']]]);
+
+        app(DeriveTagsAction::class)();
+
+        $this->assertContains('trade', $this->tagsOf($mine));
+        $this->assertContains('trade', $this->tagsOf($company));
+        $this->assertContains('trade', $this->tagsOf($crash));
+        $this->assertNotContains('trade', $this->tagsOf($palace));
+    }
+
     public function test_derive_replaces_previous_derived_tags_and_keeps_manual_ones(): void
     {
         $entity = Entity::factory()->ofType(EntityType::EventBattle)->create();

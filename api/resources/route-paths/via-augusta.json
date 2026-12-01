@@ -1,0 +1,341 @@
+{
+ "slug": "via-augusta",
+ "entity": {
+  "name": "Via Augusta",
+  "wikidata": "Q1241197"
+ },
+ "period": {
+  "start": -8,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Via Augusta', lead: works carried out between 8 BC and 2 BC",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Gades to Narbo Martius",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Gades",
+     "at": [
+      -6.2929,
+      36.52974
+     ]
+    },
+    {
+     "name": "Hispalis",
+     "at": [
+      -5.99534,
+      37.38863
+     ]
+    },
+    {
+     "name": "Carmo (Carmona)",
+     "at": [
+      -5.64129,
+      37.47179
+     ]
+    },
+    {
+     "name": "Astigi (Écija)",
+     "at": [
+      -5.07959,
+      37.5406
+     ]
+    },
+    {
+     "name": "Corduba",
+     "at": [
+      -4.77601,
+      37.88458
+     ]
+    },
+    {
+     "name": "Isturgi (Andújar)",
+     "at": [
+      -4.05056,
+      38.03924
+     ]
+    },
+    {
+     "name": "Castulo",
+     "at": [
+      -3.64018,
+      38.08769
+     ]
+    },
+    {
+     "name": "Libisosa (Lezuza)",
+     "at": [
+      -2.35398,
+      38.94914
+     ]
+    },
+    {
+     "name": "Ad Ello (Elda)",
+     "at": [
+      -0.79568,
+      38.47897
+     ]
+    },
+    {
+     "name": "Carthago Nova",
+     "at": [
+      -0.98751,
+      37.6155
+     ]
+    },
+    {
+     "name": "Saetabis (Xàtiva)",
+     "at": [
+      -0.52004,
+      38.98808
+     ]
+    },
+    {
+     "name": "Valentia",
+     "at": [
+      -0.37634,
+      39.46971
+     ]
+    },
+    {
+     "name": "Saguntum",
+     "at": [
+      -0.27865,
+      39.67929
+     ]
+    },
+    {
+     "name": "Dertosa (Tortosa)",
+     "at": [
+      0.52093,
+      40.81102
+     ]
+    },
+    {
+     "name": "Tarraco",
+     "at": [
+      1.25461,
+      41.11724
+     ]
+    },
+    {
+     "name": "Barcino",
+     "at": [
+      2.17707,
+      41.38258
+     ]
+    },
+    {
+     "name": "Gerunda",
+     "at": [
+      2.81994,
+      41.9793
+     ]
+    },
+    {
+     "name": "Narbo Martius",
+     "at": [
+      3.00419,
+      43.18378
+     ]
+    }
+   ],
+   "line": [
+    [
+     -6.2929,
+     36.5297
+    ],
+    [
+     -6.1945,
+     36.8161
+    ],
+    [
+     -6.0953,
+     37.1024
+    ],
+    [
+     -5.9953,
+     37.3886
+    ],
+    [
+     -5.6413,
+     37.4718
+    ],
+    [
+     -5.3606,
+     37.5065
+    ],
+    [
+     -5.0796,
+     37.5406
+    ],
+    [
+     -4.9282,
+     37.7127
+    ],
+    [
+     -4.776,
+     37.8846
+    ],
+    [
+     -4.4137,
+     37.9625
+    ],
+    [
+     -4.0506,
+     38.0392
+    ],
+    [
+     -3.6402,
+     38.0877
+    ],
+    [
+     -3.3215,
+     38.3044
+    ],
+    [
+     -3.0009,
+     38.5202
+    ],
+    [
+     -2.6784,
+     38.7351
+    ],
+    [
+     -2.354,
+     38.9491
+    ],
+    [
+     -1.9625,
+     38.8335
+    ],
+    [
+     -1.5723,
+     38.7166
+    ],
+    [
+     -1.1833,
+     38.5984
+    ],
+    [
+     -0.7957,
+     38.479
+    ],
+    [
+     -0.8601,
+     38.1912
+    ],
+    [
+     -0.9241,
+     37.9034
+    ],
+    [
+     -0.9875,
+     37.6155
+    ],
+    [
+     -0.8723,
+     37.9588
+    ],
+    [
+     -0.756,
+     38.302
+    ],
+    [
+     -0.6386,
+     38.6451
+    ],
+    [
+     -0.52,
+     38.9881
+    ],
+    [
+     -0.4484,
+     39.2289
+    ],
+    [
+     -0.3763,
+     39.4697
+    ],
+    [
+     -0.2787,
+     39.6793
+    ],
+    [
+     -0.0812,
+     39.9627
+    ],
+    [
+     0.1178,
+     40.2458
+    ],
+    [
+     0.3185,
+     40.5286
+    ],
+    [
+     0.5209,
+     40.811
+    ],
+    [
+     0.8869,
+     40.9647
+    ],
+    [
+     1.2546,
+     41.1172
+    ],
+    [
+     1.5613,
+     41.2065
+    ],
+    [
+     1.8688,
+     41.295
+    ],
+    [
+     2.1771,
+     41.3826
+    ],
+    [
+     2.39,
+     41.5819
+    ],
+    [
+     2.6043,
+     41.7808
+    ],
+    [
+     2.8199,
+     41.9793
+    ],
+    [
+     2.8653,
+     42.2804
+    ],
+    [
+     2.9112,
+     42.5816
+    ],
+    [
+     2.9575,
+     42.8827
+    ],
+    [
+     3.0042,
+     43.1838
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Via Augusta",
+   "url": "https://en.wikipedia.org/wiki/Via_Augusta"
+  }
+ ],
+ "notes": "Drawn from the article's list of cities the road passed through, with minor stops omitted (Ad Portus, Asta Regia, Ugia, Orippo, Obucla, Adaras, Iliturgi, Mentesa Oretana, Saltigi, Sucro, Eliocroca, Intybilis, Baetulo, Aquis Vocontis). The article calls it a system of roads rather than one road; the Carthago Nova stretch is a loop in the listed order. No end year: still used by the Moors in the 10th century."
+}

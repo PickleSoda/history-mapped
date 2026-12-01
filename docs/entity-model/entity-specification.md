@@ -1,16 +1,16 @@
 # Entity types
 
-The reference for History Mapped's 30 entity types. It lists their five groups, the fields every
+The reference for History Mapped's 31 entity types. It lists their five groups, the fields every
 entity shares, the enumerations, and the attributes each type can carry. For the ideas behind the
 model, read the [Data model overview](README.md) first.
 
 > **Audience:** developers, data contributors, editors · **Use:** reference ·
-> **Last reviewed:** 2026-11-14 · **Source of truth:** the PHP enums in `api/app/Enums/` and the
+> **Last reviewed:** 2026-12-01 · **Source of truth:** the PHP enums in `api/app/Enums/` and the
 > attribute catalogue in `api/app/Support/EntityAttributeCatalog.php`
 
 ```mermaid
 mindmap
-  root((30 entity types))
+  root((31 entity types))
     POLITY
       p["`political_entity
       dynasty
@@ -31,6 +31,7 @@ mindmap
       event_natural_disaster
       event_tech_adoption
       event_legal_reform
+      event_economic_crisis
       migration
       epidemic_disease`"]
     ECONOMY
@@ -74,7 +75,8 @@ PLACE                        city, infrastructure_monument, extraction_infra,
 EVENT                        event_war, event_battle, event_treaty,
                              event_rebellion, event_natural_disaster,
                              event_tech_adoption, event_legal_reform,
-                             migration, epidemic_disease                                9
+                             event_economic_crisis, migration,
+                             epidemic_disease                                          10
 ECONOMY                      trade_route, natural_resource,
                              currency_monetary_system                                   3
 CULTURE                      cultural_work, intellectual_movement,
@@ -82,7 +84,7 @@ CULTURE                      cultural_work, intellectual_movement,
                              religious_text, legal_code, religious_movement,
                              technology                                                 8
 ─────────────────────────────────────────────────────────────────────────────────────────
-                                                                          TOTAL:       30
+                                                                          TOTAL:       31
 ```
 
 **Why five groups.** Groups drive navigation (tabs, icons, colours), API filters and map layers.
@@ -90,6 +92,13 @@ Version 2.1 folded ten groups into five: people and armies act for polities (POL
 schools are places on the map (PLACE); migrations and epidemics happen in time (EVENT); belief and
 knowledge sit with other culture (CULTURE). `event_battle` is separate from `event_war` because a
 battle is a point in space and time, while a war spans a region and years.
+
+**Economy is also a theme.** The ECONOMY group holds the things that are economic by nature
+(routes, resources, money). Most economic history is other kinds of thing: a mine or a market is a
+PLACE, a chartered company a POLITY, a crash an EVENT. The map and the lists find all of them
+through the **Trade & Economy** theme tag ([Tags](../architecture/tags.md)), not through the group.
+Version 2.2 (2026-12-01) added `event_economic_crisis` for crises, crashes and bubbles, which had
+been typed `event_natural_disaster`.
 
 ---
 
@@ -101,7 +110,7 @@ are text columns that the models cast. The SQL below lists the values, grouped b
 ### 2.1 Core System Enums
 
 ```sql
--- The two top-level classifiers (5 groups, 30 types)
+-- The two top-level classifiers (5 groups, 31 types)
 CREATE TYPE entity_group AS ENUM (
   'POLITY', 'PLACE', 'EVENT', 'ECONOMY', 'CULTURE'
 );
@@ -116,7 +125,7 @@ CREATE TYPE entity_type AS ENUM (
   -- EVENT (temporal occurrences: conflicts, disasters, movements)
   'event_war', 'event_battle', 'event_treaty', 'event_rebellion',
   'event_natural_disaster', 'event_tech_adoption', 'event_legal_reform',
-  'migration', 'epidemic_disease',
+  'event_economic_crisis', 'migration', 'epidemic_disease',
   -- ECONOMY (trade networks, resources, and monetary systems)
   'trade_route', 'natural_resource', 'currency_monetary_system',
   -- CULTURE (ideas, beliefs, knowledge, and creative output)
@@ -355,6 +364,12 @@ CREATE TYPE reform_subtype AS ENUM (
   'religious_reform', 'educational_reform', 'economic_reform',
   'abolition', 'enfranchisement', 'other'
 );
+
+CREATE TYPE crisis_subtype AS ENUM (           -- a text column, PHP enum CrisisSubtype
+  'financial_crisis', 'banking_crisis', 'stock_market_crash',
+  'speculative_bubble', 'currency_crisis', 'hyperinflation',
+  'debt_crisis', 'depression', 'supply_shock', 'other'
+);
 ```
 
 ### 2.10 Society Enums
@@ -532,7 +547,7 @@ tables, so an entity can have more than one of each. Type-specific fields are ke
 |---|---|---|
 | `entity_id` | uuid | Primary key |
 | `name` | text | Display name. Full-text and trigram indexes (search is by name only) |
-| `entity_type`, `entity_group` | PG enums | One of the 30 types, and its group, both stored |
+| `entity_type`, `entity_group` | PG enums | One of the 31 types, and its group, both stored |
 | `wikidata_id` | text | Nullable and **not unique**. Import and write paths guard against reusing a QID |
 | `summary` | text | One sentence |
 | `significance` | text | Why it matters |
@@ -1221,6 +1236,31 @@ All entities carry every field from Section 3 in addition to the `attributes` ke
   "influenced": [{"legal_code_id": "uuid", "description": "str"}]
 }
 ```
+
+---
+
+### 4.31 Event — Economic Crisis
+
+**entity_type:** `event_economic_crisis` | **entity_group:** `EVENT` · added in v2.2 (2026-12-01)
+
+Financial crises, crashes, bubbles, depressions, hyperinflations and defaults: the Panic of 1873,
+the South Sea Bubble, the Great Depression. Wikidata classes: economic, financial, banking, debt
+and currency crisis, recession, stock market crash, economic bubble, hyperinflation, sovereign
+default (`pipeline/wikidata/mapper/type_configs.py`). Tagged Trade & Economy by type.
+
+```jsonc
+{
+  "crisis_subtype": "stock_market_crash",                      // enum: crisis_subtype
+  "causes": "str",
+  "affected_economies": "str",
+  "economic_damage": "str",
+  "policy_response": "str",
+  "long_term_consequences": "str"
+}
+```
+
+**Key relationships:** `weakened` → Political Entity, Currency · `caused`, `contributed_to` →
+Rebellion, Legal Reform, War · `resulted_from` → Event
 
 ---
 

@@ -74,4 +74,33 @@ class MapEntitiesGroupFilterTest extends TestCase
         $this->assertContains($event->entity_id, $ids);
         $this->assertNotContains($place->entity_id, $ids);
     }
+
+    public function test_tags_filter_keeps_entities_with_one_of_the_themes(): void
+    {
+        DB::table('tags')->insert([
+            ['slug' => 'trade', 'name' => 'Trade & Economy', 'facet' => 'theme'],
+            ['slug' => 'war', 'name' => 'War & Conflict', 'facet' => 'theme'],
+        ]);
+        $mine = Entity::factory()->verified()->create(['entity_group' => 'PLACE']);
+        $fort = Entity::factory()->verified()->create(['entity_group' => 'PLACE']);
+        $plain = Entity::factory()->verified()->create(['entity_group' => 'PLACE']);
+        foreach ([$mine, $fort, $plain] as $entity) {
+            $this->setGeometryPeriod($entity, 900, 1100);
+        }
+        DB::table('entity_tags')->insert([
+            ['entity_id' => $mine->entity_id, 'tag' => 'trade', 'source' => 'derived'],
+            ['entity_id' => $fort->entity_id, 'tag' => 'war', 'source' => 'derived'],
+        ]);
+        $query = ['bbox_min_lng' => 0, 'bbox_min_lat' => 30, 'bbox_max_lng' => 30, 'bbox_max_lat' => 50, 'year' => 1000];
+
+        $ids = collect($this->getJson(route('api.v1.entities.map', [...$query, 'tags' => ['trade']]))->assertOk()->json('features'))->pluck('id')->all();
+        $this->assertSame([$mine->entity_id], $ids);
+
+        // Comma-separated, OR within the theme facet.
+        $ids = collect($this->getJson(route('api.v1.entities.map', [...$query, 'tags' => 'trade,war']))->assertOk()->json('features'))->pluck('id')->all();
+        $this->assertEqualsCanonicalizing([$mine->entity_id, $fort->entity_id], $ids);
+
+        // An unknown slug matches nothing.
+        $this->assertSame([], $this->getJson(route('api.v1.entities.map', [...$query, 'tags' => ['nope']]))->assertOk()->json('features'));
+    }
 }

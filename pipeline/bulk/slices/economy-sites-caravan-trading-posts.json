@@ -1,0 +1,17 @@
+{
+ "id": "economy-sites-caravan-trading-posts",
+ "entity_type": "infrastructure_monument",
+ "description": "Caravanserais, trading posts, kontors, factories and emporia, dated or not",
+ "where": "VALUES ?hm_c { wd:Q186347 wd:Q39463 wd:Q258913 wd:Q1393765 wd:Q655593 } ?item wdt:P31 ?hm_c . ?item wdt:P625 ?hm_co .",
+ "min_sitelinks": 2,
+ "require": [
+  "coords"
+ ],
+ "year_max": 1950,
+ "priority": 3,
+ "notes": "Caravanserais (Iran/Turkey/Azerbaijan/Egypt) and fur trading posts; undated allowed so most rows have no timeline year. Hotels and oases excluded. Sample ~93%.",
+ "exclude_p31": [
+  "Q27686",
+  "Q43742"
+ ]
+}

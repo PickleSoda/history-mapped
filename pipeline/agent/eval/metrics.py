@@ -20,6 +20,7 @@ EVENT_ENTITY_TYPES: frozenset[str] = frozenset({
     "event_natural_disaster",
     "event_tech_adoption",
     "event_legal_reform",
+    "event_economic_crisis",
     "migration",
     "epidemic_disease",
 })

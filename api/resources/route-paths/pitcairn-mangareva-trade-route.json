@@ -1,0 +1,96 @@
+{
+ "slug": "pitcairn-mangareva-trade-route",
+ "entity": {
+  "name": "Pitcairn–Mangareva trade route",
+  "entity_id": "0bcae6ee-7b90-47e3-85d7-f6a6e2bc1cf9"
+ },
+ "period": {
+  "start": 1000,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Mangareva', History: 'evidence from the Pitcairn Islands of trade with Mangareva from 1000 CE'",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Mangareva to Pitcairn and Henderson",
+   "kind": "sea",
+   "waypoints": [
+    {
+     "name": "Rikitea (Mangareva)",
+     "at": [
+      -134.96801,
+      -23.12295
+     ]
+    },
+    {
+     "name": "Pitcairn Island",
+     "at": [
+      -130.1002,
+      -25.06667
+     ]
+    },
+    {
+     "name": "Henderson Island",
+     "at": [
+      -128.32675,
+      -24.37678
+     ]
+    }
+   ],
+   "line": [
+    [
+     -134.968,
+     -23.1229
+    ],
+    [
+     -134.1669,
+     -23.4575
+    ],
+    [
+     -133.3618,
+     -23.7879
+    ],
+    [
+     -132.5526,
+     -24.1141
+    ],
+    [
+     -131.7393,
+     -24.436
+    ],
+    [
+     -130.9218,
+     -24.7536
+    ],
+    [
+     -130.1002,
+     -25.0667
+    ],
+    [
+     -129.211,
+     -24.7243
+    ],
+    [
+     -128.3268,
+     -24.3768
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Mangareva",
+   "url": "https://en.wikipedia.org/wiki/Mangareva"
+  },
+  {
+   "title": "Pitcairn Islands",
+   "url": "https://en.wikipedia.org/wiki/Pitcairn_Islands"
+  },
+  {
+   "title": "Henderson Island (Pitcairn Islands)",
+   "url": "https://en.wikipedia.org/wiki/Henderson_Island_(Pitcairn_Islands)"
+  }
+ ],
+ "notes": "Mangareva is 688 km west of Pitcairn; Henderson lies 193 km NE of Pitcairn and depended on it, Pitcairn in turn on Mangareva. The articles give no end date for the trade (Henderson abandoned before the 16th century, Pitcairn in the 17th or early 18th), so end is null."
+}

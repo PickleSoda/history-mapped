@@ -8,13 +8,14 @@ from pipeline.audit.tests.conftest import CLOSURE, rec
 
 SPEC_TYPES = """political_entity dynasty person military_unit diplomatic_relationship social_class city
 infrastructure_monument extraction_infra educational_institution event_war event_battle event_treaty
-event_rebellion event_natural_disaster event_tech_adoption event_legal_reform migration epidemic_disease
+event_rebellion event_natural_disaster event_tech_adoption event_legal_reform event_economic_crisis migration
+epidemic_disease
 trade_route natural_resource currency_monetary_system cultural_work intellectual_movement archaeological_culture
 language religious_text legal_code religious_movement technology""".split()
 
 
 def test_every_spec_type_has_a_rule():
-    assert len(SPEC_TYPES) == 30
+    assert len(SPEC_TYPES) == 31
     assert set(C.TYPE_RULES) == set(SPEC_TYPES)
 
 

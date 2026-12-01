@@ -1,0 +1,172 @@
+{
+ "slug": "fosse-way",
+ "entity": {
+  "name": "Fosse Way",
+  "wikidata": "Q1233334"
+ },
+ "period": {
+  "start": 1,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Fosse Way', lead: Roman road built in the first and second centuries AD",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Exeter to Lincoln",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Isca Dumnoniorum (Exeter)",
+     "at": [
+      -3.52692,
+      50.72561
+     ]
+    },
+    {
+     "name": "Lindinis (Ilchester)",
+     "at": [
+      -2.68236,
+      51.00291
+     ]
+    },
+    {
+     "name": "Aquae Sulis (Bath)",
+     "at": [
+      -2.3597,
+      51.38139
+     ]
+    },
+    {
+     "name": "Corinium (Cirencester)",
+     "at": [
+      -1.96616,
+      51.7171
+     ]
+    },
+    {
+     "name": "Venonis (High Cross)",
+     "at": [
+      -1.30502,
+      52.49336
+     ]
+    },
+    {
+     "name": "Ratae Corieltauvorum (Leicester)",
+     "at": [
+      -1.1332,
+      52.6362
+     ]
+    },
+    {
+     "name": "Verometo (Willoughby on the Wolds)",
+     "at": [
+      -1.05823,
+      52.82192
+     ]
+    },
+    {
+     "name": "Margiduno (Bingham)",
+     "at": [
+      -0.95224,
+      52.95157
+     ]
+    },
+    {
+     "name": "Ad Pontem (East Stoke)",
+     "at": [
+      -0.8759,
+      53.03925
+     ]
+    },
+    {
+     "name": "Crocolana (Brough)",
+     "at": [
+      -0.74948,
+      53.11701
+     ]
+    },
+    {
+     "name": "Lindum Colonia (Lincoln)",
+     "at": [
+      -0.54048,
+      53.22935
+     ]
+    }
+   ],
+   "line": [
+    [
+     -3.5269,
+     50.7256
+    ],
+    [
+     -3.1059,
+     50.865
+    ],
+    [
+     -2.6824,
+     51.0029
+    ],
+    [
+     -2.5217,
+     51.1923
+    ],
+    [
+     -2.3597,
+     51.3814
+    ],
+    [
+     -2.1637,
+     51.5494
+    ],
+    [
+     -1.9662,
+     51.7171
+    ],
+    [
+     -1.7483,
+     51.9763
+    ],
+    [
+     -1.528,
+     52.235
+    ],
+    [
+     -1.305,
+     52.4934
+    ],
+    [
+     -1.1332,
+     52.6362
+    ],
+    [
+     -1.0582,
+     52.8219
+    ],
+    [
+     -0.9522,
+     52.9516
+    ],
+    [
+     -0.8759,
+     53.0393
+    ],
+    [
+     -0.7495,
+     53.117
+    ],
+    [
+     -0.5405,
+     53.2293
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Fosse Way",
+   "url": "https://en.wikipedia.org/wiki/Fosse_Way"
+  }
+ ],
+ "notes": "First century AD given as start 1 (first year of the century); article gives only 'first and second centuries AD'. High Cross is named before Leicester in the article but lies south of it, so the order follows the road. No end year: much of it is still used by modern roads."
+}

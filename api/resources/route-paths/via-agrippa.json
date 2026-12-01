@@ -1,0 +1,416 @@
+{
+ "slug": "via-agrippa",
+ "entity": {
+  "name": "Via Agrippa",
+  "wikidata": "Q10187"
+ },
+ "period": {
+  "start": -39,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Via Agrippa', Agrippa's project: dated 39-38 BCE, 22-21 BCE or 16-13 BCE",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "south",
+   "label": "Lugdunum to Massalia",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Lugdunum",
+     "at": [
+      4.83201,
+      45.75781
+     ]
+    },
+    {
+     "name": "Vienna (Vienne)",
+     "at": [
+      4.87477,
+      45.52524
+     ]
+    },
+    {
+     "name": "Valentia (Valence)",
+     "at": [
+      4.89208,
+      44.93323
+     ]
+    },
+    {
+     "name": "Montélimar",
+     "at": [
+      4.75032,
+      44.55794
+     ]
+    },
+    {
+     "name": "Arausio (Orange)",
+     "at": [
+      4.80788,
+      44.13713
+     ]
+    },
+    {
+     "name": "Avenio (Avignon)",
+     "at": [
+      4.8059,
+      43.94925
+     ]
+    },
+    {
+     "name": "Arelate (Arles)",
+     "at": [
+      4.63097,
+      43.67762
+     ]
+    },
+    {
+     "name": "Massalia (Marseille)",
+     "at": [
+      5.37779,
+      43.2964
+     ]
+    }
+   ],
+   "line": [
+    [
+     4.832,
+     45.7578
+    ],
+    [
+     4.8748,
+     45.5252
+    ],
+    [
+     4.8835,
+     45.2292
+    ],
+    [
+     4.8921,
+     44.9332
+    ],
+    [
+     4.821,
+     44.7456
+    ],
+    [
+     4.7503,
+     44.5579
+    ],
+    [
+     4.7792,
+     44.3475
+    ],
+    [
+     4.8079,
+     44.1371
+    ],
+    [
+     4.8059,
+     43.9492
+    ],
+    [
+     4.631,
+     43.6776
+    ],
+    [
+     5.0056,
+     43.4876
+    ],
+    [
+     5.3778,
+     43.2964
+    ]
+   ]
+  },
+  {
+   "id": "atlantic",
+   "label": "Lugdunum to Saintes",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Lugdunum",
+     "at": [
+      4.83201,
+      45.75781
+     ]
+    },
+    {
+     "name": "Mediolanum Santonum (Saintes)",
+     "at": [
+      -0.63007,
+      45.74607
+     ]
+    }
+   ],
+   "line": [
+    [
+     4.832,
+     45.7578
+    ],
+    [
+     4.3356,
+     45.7675
+    ],
+    [
+     3.8391,
+     45.775
+    ],
+    [
+     3.3425,
+     45.7804
+    ],
+    [
+     2.8458,
+     45.7837
+    ],
+    [
+     2.3491,
+     45.7847
+    ],
+    [
+     1.8523,
+     45.7837
+    ],
+    [
+     1.3556,
+     45.7805
+    ],
+    [
+     0.859,
+     45.7751
+    ],
+    [
+     0.3625,
+     45.7676
+    ],
+    [
+     -0.1339,
+     45.7579
+    ],
+    [
+     -0.6301,
+     45.7461
+    ]
+   ]
+  },
+  {
+   "id": "north-sea",
+   "label": "Lugdunum to Amiens",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Lugdunum",
+     "at": [
+      4.83201,
+      45.75781
+     ]
+    },
+    {
+     "name": "Durocortorum (Reims)",
+     "at": [
+      4.03193,
+      49.25779
+     ]
+    },
+    {
+     "name": "Caesaromagus (Beauvais)",
+     "at": [
+      2.08234,
+      49.4301
+     ]
+    },
+    {
+     "name": "Samarobriva (Amiens)",
+     "at": [
+      2.2957,
+      49.89417
+     ]
+    }
+   ],
+   "line": [
+    [
+     4.832,
+     45.7578
+    ],
+    [
+     4.7566,
+     46.108
+    ],
+    [
+     4.6803,
+     46.4582
+    ],
+    [
+     4.603,
+     46.8084
+    ],
+    [
+     4.5247,
+     47.1585
+    ],
+    [
+     4.4453,
+     47.5085
+    ],
+    [
+     4.3649,
+     47.8585
+    ],
+    [
+     4.2834,
+     48.2084
+    ],
+    [
+     4.2007,
+     48.5583
+    ],
+    [
+     4.1169,
+     48.9081
+    ],
+    [
+     4.0319,
+     49.2578
+    ],
+    [
+     3.5458,
+     49.3039
+    ],
+    [
+     3.0588,
+     49.348
+    ],
+    [
+     2.571,
+     49.3901
+    ],
+    [
+     2.0823,
+     49.4301
+    ],
+    [
+     2.1885,
+     49.6622
+    ],
+    [
+     2.2957,
+     49.8942
+    ]
+   ]
+  },
+  {
+   "id": "rhine",
+   "label": "Lugdunum to Cologne",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Lugdunum",
+     "at": [
+      4.83201,
+      45.75781
+     ]
+    },
+    {
+     "name": "Andematunnum (Langres)",
+     "at": [
+      5.33395,
+      47.86396
+     ]
+    },
+    {
+     "name": "Augusta Treverorum (Trier)",
+     "at": [
+      6.64419,
+      49.75962
+     ]
+    },
+    {
+     "name": "Colonia Agrippina (Cologne)",
+     "at": [
+      6.95997,
+      50.93836
+     ]
+    }
+   ],
+   "line": [
+    [
+     4.832,
+     45.7578
+    ],
+    [
+     4.913,
+     46.109
+    ],
+    [
+     4.995,
+     46.4601
+    ],
+    [
+     5.0781,
+     46.8112
+    ],
+    [
+     5.1622,
+     47.1622
+    ],
+    [
+     5.2475,
+     47.5131
+    ],
+    [
+     5.334,
+     47.864
+    ],
+    [
+     5.5455,
+     48.1809
+    ],
+    [
+     5.7598,
+     48.4975
+    ],
+    [
+     5.9767,
+     48.8136
+    ],
+    [
+     6.1964,
+     49.1294
+    ],
+    [
+     6.4188,
+     49.4447
+    ],
+    [
+     6.6442,
+     49.7596
+    ],
+    [
+     6.7217,
+     50.0544
+    ],
+    [
+     6.8001,
+     50.3491
+    ],
+    [
+     6.8795,
+     50.6438
+    ],
+    [
+     6.96,
+     50.9384
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Via Agrippa",
+   "url": "https://en.wikipedia.org/wiki/Via_Agrippa"
+  }
+ ],
+ "notes": "Four branches radiating from Lugdunum as in the article (Strabo, via Pierre Gros). Construction date debated; start is the earliest proposed (39 BCE). The Atlantic and North Sea branches end at the last town named (Saintes, Amiens); the road to the sea itself is not named. Southern branch is the detailed one (Arles, Avignon, Orange, Montélimar, Valence, Vienne); the Via Antonina on the right bank is not drawn. No end year given."
+}

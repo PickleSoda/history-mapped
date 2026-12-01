@@ -1,0 +1,86 @@
+{
+ "slug": "via-gemina",
+ "entity": {
+  "name": "Via Gemina",
+  "wikidata": "Q4010626"
+ },
+ "period": {
+  "start": 14,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Via Gemina', lead: built in 14 AD by the legio XIII Gemina",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Aquileia to Emona",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Aquileia",
+     "at": [
+      13.3698,
+      45.76961
+     ]
+    },
+    {
+     "name": "Pons Sonti (Gradisca d'Isonzo)",
+     "at": [
+      13.50033,
+      45.88955
+     ]
+    },
+    {
+     "name": "Vipava",
+     "at": [
+      13.97999,
+      45.82153
+     ]
+    },
+    {
+     "name": "Nauportus (Vrhnika)",
+     "at": [
+      14.28759,
+      45.94756
+     ]
+    },
+    {
+     "name": "Emona (Ljubljana)",
+     "at": [
+      14.50693,
+      46.05003
+     ]
+    }
+   ],
+   "line": [
+    [
+     13.3698,
+     45.7696
+    ],
+    [
+     13.5003,
+     45.8896
+    ],
+    [
+     13.98,
+     45.8215
+    ],
+    [
+     14.2876,
+     45.9476
+    ],
+    [
+     14.5069,
+     46.05
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Via Gemina",
+   "url": "https://en.wikipedia.org/wiki/Via_Gemina"
+  }
+ ],
+ "notes": "No end year given. Nauportus identified with modern Vrhnika."
+}

@@ -5,6 +5,7 @@
  * - bbox is four separate floats: bbox_min_lng/lat, bbox_max_lng/lat
  * - time is `year` (instant) or `temporal_start`/`temporal_end` (range)
  * - groups are UPPERCASE enum values; omitted = all groups
+ * - themes go as `tags` (OR within the theme facet); omitted = every theme
  * - map ranking uses `zoom_level` -> impact threshold
  */
 import { ENTITY_GROUPS } from '@/types/atlas';
@@ -65,6 +66,7 @@ export function mapParams(scope: Scope, layer: MapLayer = 'outer', limit = 2000)
 
   const groups = groupValues(scope.groups);
   if (groups) params.groups = groups;
+  if (scope.themes.length > 0) params.tags = scope.themes;
 
   return params;
 }
@@ -86,6 +88,7 @@ export function listParams(scope: Scope, opts: ListOptions = {}): Params {
 
   const groups = groupValues(scope.groups);
   if (groups) params.groups = groups;
+  if (scope.themes.length > 0) params.tags = scope.themes;
 
   // A search word is a filter of its own: every match, wherever and whenever.
   if (opts.search) {

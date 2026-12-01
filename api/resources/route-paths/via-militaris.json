@@ -1,0 +1,184 @@
+{
+ "slug": "via-militaris",
+ "entity": {
+  "name": "Via Militaris",
+  "wikidata": "Q1231059"
+ },
+ "period": {
+  "start": 1,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Via Militaris', History: built in the 1st century AD (first year used)",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Singidunum to Constantinople",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Singidunum",
+     "at": [
+      20.44566,
+      44.81533
+     ]
+    },
+    {
+     "name": "Viminacium",
+     "at": [
+      21.17109,
+      44.71494
+     ]
+    },
+    {
+     "name": "Naissus",
+     "at": [
+      21.89592,
+      43.32113
+     ]
+    },
+    {
+     "name": "Serdica",
+     "at": [
+      23.32174,
+      42.6977
+     ]
+    },
+    {
+     "name": "Philippopolis",
+     "at": [
+      24.74993,
+      42.14185
+     ]
+    },
+    {
+     "name": "Adrianopolis",
+     "at": [
+      26.55872,
+      41.67593
+     ]
+    },
+    {
+     "name": "Constantinople",
+     "at": [
+      28.97587,
+      41.00638
+     ]
+    }
+   ],
+   "line": [
+    [
+     20.4457,
+     44.8153
+    ],
+    [
+     20.8087,
+     44.7657
+    ],
+    [
+     21.1711,
+     44.7149
+    ],
+    [
+     21.3188,
+     44.4365
+    ],
+    [
+     21.4651,
+     44.158
+    ],
+    [
+     21.6101,
+     43.8792
+    ],
+    [
+     21.7537,
+     43.6003
+    ],
+    [
+     21.8959,
+     43.3211
+    ],
+    [
+     22.2551,
+     43.1669
+    ],
+    [
+     22.6124,
+     43.0116
+    ],
+    [
+     22.968,
+     42.8552
+    ],
+    [
+     23.3217,
+     42.6977
+    ],
+    [
+     23.6812,
+     42.5604
+    ],
+    [
+     24.039,
+     42.422
+    ],
+    [
+     24.3953,
+     42.2825
+    ],
+    [
+     24.7499,
+     42.1418
+    ],
+    [
+     25.2046,
+     42.028
+    ],
+    [
+     25.6576,
+     41.9124
+    ],
+    [
+     26.109,
+     41.7951
+    ],
+    [
+     26.5587,
+     41.6759
+    ],
+    [
+     26.965,
+     41.5679
+    ],
+    [
+     27.37,
+     41.4584
+    ],
+    [
+     27.7735,
+     41.3475
+    ],
+    [
+     28.1757,
+     41.2352
+    ],
+    [
+     28.5765,
+     41.1215
+    ],
+    [
+     28.9759,
+     41.0064
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Via Militaris",
+   "url": "https://en.wikipedia.org/wiki/Via_Militaris"
+  }
+ ],
+ "notes": "1st century AD given as year 1; no end year (the article says it was followed through the Middle Ages and Ottoman period). Link roads to Via Egnatia (Axios valley, Serdica-Thessalonica, Philippopolis-Philippi) not drawn: no towns named beyond Philippi/Thessalonica."
+}

@@ -37,6 +37,7 @@ ENTITY_TYPE_TO_GROUP: dict[str, str] = {
     "event_natural_disaster": "EVENT",
     "event_tech_adoption": "EVENT",
     "event_legal_reform": "EVENT",
+    "event_economic_crisis": "EVENT",
     "migration": "EVENT",
     "epidemic_disease": "EVENT",
     # ECONOMY

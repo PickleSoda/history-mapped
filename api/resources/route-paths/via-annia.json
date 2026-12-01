@@ -1,0 +1,109 @@
+{
+ "slug": "via-annia",
+ "entity": {
+  "name": "Via Annia",
+  "wikidata": "Q958212"
+ },
+ "period": {
+  "start": -153,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Via Annia', History: built in second half of 2nd century BCE; Annius Luscus consul 153 BCE (earliest candidate)",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Atria to Aquileia",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Atria",
+     "at": [
+      12.0572,
+      45.05312
+     ]
+    },
+    {
+     "name": "Patavium",
+     "at": [
+      11.87345,
+      45.40772
+     ]
+    },
+    {
+     "name": "Sambruson",
+     "at": [
+      12.09556,
+      45.41216
+     ]
+    },
+    {
+     "name": "Altinum",
+     "at": [
+      12.39726,
+      45.54471
+     ]
+    },
+    {
+     "name": "Iulia Concordia",
+     "at": [
+      12.84496,
+      45.7561
+     ]
+    },
+    {
+     "name": "Aquileia",
+     "at": [
+      13.3698,
+      45.76961
+     ]
+    }
+   ],
+   "line": [
+    [
+     12.0572,
+     45.0531
+    ],
+    [
+     11.9656,
+     45.2305
+    ],
+    [
+     11.8735,
+     45.4077
+    ],
+    [
+     12.0956,
+     45.4122
+    ],
+    [
+     12.3973,
+     45.5447
+    ],
+    [
+     12.6207,
+     45.6506
+    ],
+    [
+     12.845,
+     45.7561
+    ],
+    [
+     13.1073,
+     45.7632
+    ],
+    [
+     13.3698,
+     45.7696
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Via Annia",
+   "url": "https://en.wikipedia.org/wiki/Via_Annia"
+  }
+ ],
+ "notes": "Draws the Venetia road (Atria to Aquileia). Date is the earlier of two candidate builders (153 or 131 BCE); the Atria southern end is the article's second hypothesis (Bononia is the other). The Via Annia of other regions is not drawn."
+}

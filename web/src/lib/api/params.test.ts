@@ -9,6 +9,7 @@ const scope: Scope = {
   core: { w: 0, s: 40, e: 20, n: 55 },
   time: { kind: 'instant', year: 100 },
   groups: [],
+  themes: [],
 };
 
 describe('mapParams', () => {
@@ -25,6 +26,11 @@ describe('mapParams', () => {
   it('caps the boosted zoom at 22', () => {
     expect(mapParams({ ...scope, z: 21 }, 'core').zoom_level).toBe(22);
   });
+
+  it('sends the theme filter as tags, and nothing without one', () => {
+    expect(mapParams({ ...scope, themes: ['trade'] }).tags).toEqual(['trade']);
+    expect(mapParams(scope)).not.toHaveProperty('tags');
+  });
 });
 
 describe('listParams', () => {
@@ -36,5 +42,11 @@ describe('listParams', () => {
       bbox_max_lat: 60,
       exists_at: 100,
     });
+  });
+
+  it('sends the theme filter as tags, with a search word too', () => {
+    expect(listParams({ ...scope, themes: ['trade'] }).tags).toEqual(['trade']);
+    expect(listParams({ ...scope, themes: ['trade'] }, { search: 'silver' }).tags).toEqual(['trade']);
+    expect(listParams(scope)).not.toHaveProperty('tags');
   });
 });

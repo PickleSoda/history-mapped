@@ -1,0 +1,103 @@
+{
+ "slug": "via-caecilia",
+ "entity": {
+  "name": "Via Caecilia",
+  "wikidata": "Q1232857"
+ },
+ "period": {
+  "start": -117,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Via Caecilia', lead: probably built by Lucius Caecilius Metellus Diadematus, 'consul in 117 BC'",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Amiternum to Atri",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Amiternum",
+     "at": [
+      13.30654,
+      42.40039
+     ]
+    },
+    {
+     "name": "Hadria (Atri)",
+     "at": [
+      13.97535,
+      42.57978
+     ]
+    }
+   ],
+   "line": [
+    [
+     13.3065,
+     42.4004
+    ],
+    [
+     13.6405,
+     42.4906
+    ],
+    [
+     13.9754,
+     42.5798
+    ]
+   ]
+  },
+  {
+   "id": "branch",
+   "label": "Branch to Teramo and Giulianova",
+   "kind": "road",
+   "waypoints": [
+    {
+     "name": "Amiternum",
+     "at": [
+      13.30654,
+      42.40039
+     ]
+    },
+    {
+     "name": "Interamna (Teramo)",
+     "at": [
+      13.69801,
+      42.6581
+     ]
+    },
+    {
+     "name": "Castrum Novum (Giulianova)",
+     "at": [
+      13.96679,
+      42.75357
+     ]
+    }
+   ],
+   "line": [
+    [
+     13.3065,
+     42.4004
+    ],
+    [
+     13.5019,
+     42.5294
+    ],
+    [
+     13.698,
+     42.6581
+    ],
+    [
+     13.9668,
+     42.7536
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Via Caecilia",
+   "url": "https://en.wikipedia.org/wiki/Via_Caecilia"
+  }
+ ],
+ "notes": "The road leaves the Via Salaria at the 35th mile from Rome (no town named there, not drawn). Hadria is given as 'probably'. The branch is drawn from Amiternum as the article does not say where it parted."
+}

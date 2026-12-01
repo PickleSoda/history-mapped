@@ -24,7 +24,7 @@ Allowed entity types (grouped by domain):
 
 POLITY — political_entity, dynasty, person, military_unit, diplomatic_relationship, social_class
 PLACE — city, infrastructure_monument, extraction_infra, educational_institution
-EVENT — event_war, event_battle, event_treaty, event_rebellion, event_natural_disaster, event_tech_adoption, event_legal_reform, migration, epidemic_disease
+EVENT — event_war, event_battle, event_treaty, event_rebellion, event_natural_disaster, event_tech_adoption, event_legal_reform, event_economic_crisis, migration, epidemic_disease
 ECONOMY — trade_route, natural_resource, currency_monetary_system
 CULTURE — cultural_work, intellectual_movement, archaeological_culture, language, religious_text, legal_code, religious_movement, technology
 

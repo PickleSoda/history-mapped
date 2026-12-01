@@ -1,0 +1,199 @@
+{
+ "slug": "euphrates-trade-route",
+ "entity": {
+  "name": "Euphrates trade route",
+  "entity_id": "ffdcfc4b-b523-42e4-ba6a-70dad9a81f9f"
+ },
+ "period": {
+  "start": -2900,
+  "end": null
+ },
+ "period_source": "Wikipedia 'Mari, Syria': founded c. 2900 BC 'to control the waterways of the Euphrates trade routes'",
+ "provenance": "drawn",
+ "lines": [
+  {
+   "id": "main",
+   "label": "Emar to Uruk down the Euphrates",
+   "kind": "river",
+   "waypoints": [
+    {
+     "name": "Emar",
+     "at": [
+      38.11067,
+      35.98721
+     ]
+    },
+    {
+     "name": "Tuttul",
+     "at": [
+      39.048,
+      35.95757
+     ]
+    },
+    {
+     "name": "Terqa",
+     "at": [
+      40.56826,
+      34.9222
+     ]
+    },
+    {
+     "name": "Mari",
+     "at": [
+      40.89,
+      34.54944
+     ]
+    },
+    {
+     "name": "Hit",
+     "at": [
+      42.82785,
+      33.63874
+     ]
+    },
+    {
+     "name": "Babylon",
+     "at": [
+      44.43181,
+      32.54471
+     ]
+    },
+    {
+     "name": "Kish",
+     "at": [
+      44.60461,
+      32.54004
+     ]
+    },
+    {
+     "name": "Uruk",
+     "at": [
+      45.68225,
+      31.443
+     ]
+    }
+   ],
+   "line": [
+    [
+     38.1107,
+     35.9872
+    ],
+    [
+     38.4232,
+     35.9781
+    ],
+    [
+     38.7356,
+     35.9683
+    ],
+    [
+     39.048,
+     35.9576
+    ],
+    [
+     39.3552,
+     35.752
+    ],
+    [
+     39.6608,
+     35.5457
+    ],
+    [
+     39.9648,
+     35.3386
+    ],
+    [
+     40.2673,
+     35.1308
+    ],
+    [
+     40.5683,
+     34.9222
+    ],
+    [
+     40.7295,
+     34.7359
+    ],
+    [
+     40.89,
+     34.5494
+    ],
+    [
+     41.2159,
+     34.3998
+    ],
+    [
+     41.5406,
+     34.2493
+    ],
+    [
+     41.8641,
+     34.0979
+    ],
+    [
+     42.1865,
+     33.9457
+    ],
+    [
+     42.5078,
+     33.7926
+    ],
+    [
+     42.8278,
+     33.6387
+    ],
+    [
+     43.1519,
+     33.4216
+    ],
+    [
+     43.4742,
+     33.2036
+    ],
+    [
+     43.795,
+     32.9848
+    ],
+    [
+     44.1142,
+     32.7651
+    ],
+    [
+     44.4318,
+     32.5447
+    ],
+    [
+     44.6046,
+     32.54
+    ],
+    [
+     44.8764,
+     32.2666
+    ],
+    [
+     45.1467,
+     31.9927
+    ],
+    [
+     45.4152,
+     31.7181
+    ],
+    [
+     45.6823,
+     31.443
+    ]
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "title": "Mari, Syria",
+   "url": "https://en.wikipedia.org/wiki/Mari,_Syria"
+  },
+  {
+   "title": "Euphrates",
+   "url": "https://en.wikipedia.org/wiki/Euphrates"
+  }
+ ],
+ "notes": "Mari article places the route between Sumer (south) and Ebla / the Levant (west); Emar, Tuttul, Terqa, Hit, Babylon named there, Kish and Uruk from the Euphrates article's Early Dynastic city list. The overland leg from the river to Ebla is not drawn (no towns named). End of use not given; null."
+}

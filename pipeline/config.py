@@ -111,7 +111,7 @@ ENTITY_GROUPS: dict[str, list[str]] = {
     "EVENT": [
         "event_war", "event_battle", "event_treaty", "event_rebellion",
         "event_natural_disaster", "event_tech_adoption", "event_legal_reform",
-        "migration", "epidemic_disease",
+        "event_economic_crisis", "migration", "epidemic_disease",
     ],
     "ECONOMY": [
         "trade_route", "natural_resource", "currency_monetary_system",
