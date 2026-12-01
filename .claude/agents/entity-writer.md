@@ -64,7 +64,7 @@ Then run:
 pipeline/.venv/bin/python3 -m pipeline.writer check <batch> --file <out>
 ```
 
-Fix every ERROR and run it again until it prints OK. Do not run anything else and do not write any other file. `check` rejects any number of two or more digits that the entity's section of the brief does not contain: remove it, or use the brief's own figure (say "from 1816 until his death in 1860", not "for 44 years").
+Fix every ERROR and run it again until it prints OK. Do not run anything else and do not write any other file. If you build the file with a helper script, put the batch name in its file name (`w-<batch>.py`): other writers run at the same time and share the scratchpad. `check` rejects any number of two or more digits that the entity's section of the brief does not contain: remove it, or use the brief's own figure (say "from 1816 until his death in 1860", not "for 44 years").
 
 ## Report
 

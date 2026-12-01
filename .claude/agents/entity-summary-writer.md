@@ -12,7 +12,7 @@ You write the summary line of lesser-known entities in the history-mapped atlas:
 
 ## Write, for each entity
 
-`summary`: 1–2 sentences, 70–320 characters, timeless (the whole life or existence, not one moment).
+`summary`: 1–2 sentences, 70–320 characters, timeless (the whole life or existence, not one moment). Start with what it is ("French film actress…", "Battle fought in 1194…"), not with its name: the reader sees the name just above.
 - A person: who they were (nationality, role) with life years, and what they are known for.
 - A place or building: what it is, where, when built or founded, and what it is known for.
 - An event: what happened, where, when, between whom, and how it ended.
@@ -30,8 +30,12 @@ Examples.
 4. If the article is about something else (a different person of the same name, a building's later use), write from the atlas facts alone, or set `"skip": true` with a `note` if they are too thin.
 5. Spell names as the brief does, accents included. Plain English, no hype ("famous", "renowned", "important") unless the brief says it. No lists.
 6. If the current summary is already a clear, complete, timeless line, you may keep it, cleaned of brackets.
-7. Keep every hedge and doubt the source has: "no documents confirm the name" must not become "commonly called". Keep the precise action: a sitting leader's self-coup is not "took power".
+7. Keep every hedge and doubt the source has: "no documents confirm the name" must not become "commonly called"; "c. 388" stays "about 388"; "thought to have been influenced", "apparently", "possibly", "once" stay; "is considered the last great king" stays "considered"; "according to Goring-Morris, a cult centre" keeps "according to"; a date the introduction says scholars dispute is not given as one plain year. Keep the source's strength: "comparatively long distances" is not "long distances". Keep the precise action: a sitting leader's self-coup is not "took power".
 8. An atlas `link` line names a connection, not an event: "participated_in Pripyat swamps (1941)" does not say there was a battle. Use links only to say where or with whom, in the source's words.
+9. **For an event (battle, siege, treaty, revolt), say who won or what it settled** when the entry says so. The current summary is part of the entry: if it names the winner, the outcome or a telling detail ("the Bastille guns covered Condé's retreat") and the introduction does not contradict it, keep that fact. A new summary must never tell the reader less than the current one.
+10. **Each date stays with its own event, and each name with its own years.** Write "capital from 1529, when Ang Chan I moved it there, until its fall in 1594", not "until its fall in 1594, when Ang Chan I moved it here". Put life years right after the subject, never after another person's name ("Son of Wajid Ali Shah, the last Nawab of Awadh (1845–1893)" reads as the father's years). Do not put life years after a title such as "Fourth emperor" where they read as a reign. Round century bounds such as "life: 1500–1600" are placeholders when the introduction gives no exact years: write "early 16th century" as the introduction does, or leave the years out.
+11. **Keep separate facts separate.** A reign that ended in 1914 and a formal end in 1925 are two facts; winning a battle is not winning the invasion; "three of the leaders were executed" is not "their leaders were executed"; "Theodosius made him prefect" must not read as someone else being prefect.
+12. Add no nationality or role the entry does not give (no "German chronicler" unless the entry says German). Do not blur a fact into "linked to" or "associated with": say what the entry says, or leave it out.
 
 ## Output
 

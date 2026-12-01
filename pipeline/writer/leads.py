@@ -2,6 +2,7 @@
 entity's Wikipedia introduction (fetched in bulk) and its atlas facts.
 
     python -m pipeline.writer leads-plan --prefix l3 [--size 40] [--cut 100]
+    python -m pipeline.writer leads-plan --prefix l2 --from-batches output/writer/b2-ranked.batches
     python -m pipeline.writer leads-fetch l3          # titles + introductions, 1 request a second
     python -m pipeline.writer leads-brief <batch>…
     python -m pipeline.writer leads-check <batch>
@@ -174,18 +175,32 @@ def register(cli: click.Group) -> None:
     @click.option("--band", default=3, show_default=True)
     @click.option("--size", default=40, show_default=True)
     @click.option("--cut", default=100, show_default=True, help="Also plan summaries shorter than this.")
-    def leads_plan(prefix: str, band: int, size: int, cut: int) -> None:
+    @click.option("--from-batches", "from_batches", type=click.Path(exists=True, dir_okay=False),
+                  help="Instead of the triage: every entity of the listed writer batches that have no texts.jsonl, "
+                       "in list order (band 2 left to summaries only). No flag filter: the flags miss one-moment summaries.")
+    def leads_plan(prefix: str, band: int, size: int, cut: int, from_batches: str | None) -> None:
         from pipeline.writer.__main__ import latest_triage
 
-        csv.field_size_limit(2**31 - 1)
+        keys = ("id", "name", "qid", "type", "start_year", "end_year")
         rows = []
-        with gzip.open(latest_triage(), "rt", newline="") as fh:
-            for r in csv.DictReader(fh, delimiter="\t"):
-                if r["band"] != str(band) or r["bucket"] in ("verified", "done", "profile", "write"):
+        if from_batches:
+            seen: set[str] = set()
+            for b in Path(from_batches).read_text().split():
+                if (OUT / b / "texts.jsonl").exists():
                     continue
-                if any(r[f] == "1" for f in FLAGS) or int(r["sum_len"] or 0) < cut:
-                    rows.append({k: r[k] for k in ("id", "name", "qid", "type", "start_year", "end_year")})
-        rows.sort(key=lambda r: r["name"])
+                for r in json.loads((OUT / b / "plan.json").read_text()):
+                    if r["id"] not in seen:
+                        seen.add(r["id"])
+                        rows.append({k: r[k] for k in keys})
+        else:
+            csv.field_size_limit(2**31 - 1)
+            with gzip.open(latest_triage(), "rt", newline="") as fh:
+                for r in csv.DictReader(fh, delimiter="\t"):
+                    if r["band"] != str(band) or r["bucket"] in ("verified", "done", "profile", "write"):
+                        continue
+                    if any(r[f] == "1" for f in FLAGS) or int(r["sum_len"] or 0) < cut:
+                        rows.append({k: r[k] for k in keys})
+            rows.sort(key=lambda r: r["name"])
         names = []
         for n in range(0, len(rows), size):
             name = f"{prefix}-{n // size + 1:04d}"
@@ -193,7 +208,8 @@ def register(cli: click.Group) -> None:
             (OUT / name / "leads-plan.json").write_text(json.dumps(rows[n:n + size], ensure_ascii=False))
             names.append(name)
         (OUT / f"{prefix}.batches").write_text("\n".join(names) + "\n")
-        click.echo(f"{len(rows):,} band-{band} summaries planned in {len(names)} batches of {size}")
+        click.echo(f"{len(rows):,} {'listed-batch' if from_batches else f'band-{band}'} summaries planned "
+                   f"in {len(names)} batches of {size}")
 
     @cli.command("leads-fetch")
     @click.argument("prefix")
