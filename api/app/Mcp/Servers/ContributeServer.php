@@ -16,6 +16,7 @@ use App\Mcp\Tools\Contribute\ProposeEntity;
 use App\Mcp\Tools\Contribute\ProposeRelationship;
 use App\Mcp\Tools\Contribute\ProposeStoryEdit;
 use App\Mcp\Tools\Contribute\SuggestCorrection;
+use App\Mcp\Tools\Contribute\SuggestFactCorrection;
 use App\Mcp\Tools\FindChronicles;
 use App\Mcp\Tools\FindMapStories;
 use App\Mcp\Tools\GetChronicle;
@@ -47,12 +48,13 @@ READING
 - Every record has an atlas_url. Cite it when you use the record. Most records were imported automatically and are unreviewed (verification_status): say so when a claim rests on one.
 
 CONTRIBUTING (signed-in users who may contribute)
-- suggest-correction, propose-entity, propose-relationship and propose-story-edit never change the atlas. Each records a proposal that a moderator reviews; only an approved one becomes real. Say so to the user: "I have proposed this; a moderator will review it."
+- suggest-correction, suggest-fact-correction, propose-entity, propose-relationship and propose-story-edit never change the atlas. Each records a proposal that a moderator reviews; only an approved one becomes real. Say so to the user: "I have proposed this; a moderator will review it."
 - Always look before you propose: search-atlas for the entity, get-connections for the relationship. Do not propose what exists.
 - lookup-wikidata finds the right QID (and says whether the atlas already has it); find-place gives coordinates from the atlas or OpenHistoricalMap. Both are read-only, rate-limited and need no confirmation.
 - Propose only what you can source. Give sources and a note for the moderator; do not invent facts, dates or coordinates.
 - Confirm with the user before each call; these tools write proposals under their account.
 - To add an entity and link it: propose-entity, then propose-relationship using the contribution_id it returned. Check my-contributions for what was decided.
+- Wrong text (name, summary, description): suggest-correction. Wrong facts (start or end year, type, map point): suggest-fact-correction, with a source; lookup-wikidata by qid shows the item's own dates beside the atlas's years.
 - To change a map story: get-map-story-source for the part you will change (each item comes with its JSON Pointer), then propose-story-edit with JSON Patch operations on those pointers and a one-line summary. The patch is checked at once and refused with its errors if it does not apply; nothing changes on the story until a moderator approves it.
 TXT)]
 class ContributeServer extends Server
@@ -80,6 +82,7 @@ class ContributeServer extends Server
         FindPlace::class,
         GetMapStorySource::class,
         ProposeStoryEdit::class,
+        SuggestFactCorrection::class,
     ];
 
     /**

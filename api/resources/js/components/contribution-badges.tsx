@@ -73,6 +73,17 @@ export function TargetBadges({
     field: string;
     kind?: ContributionKind;
 }) {
+    if (kind === 'fact_edit') {
+        return (
+            <>
+                <Badge variant="outline">
+                    {TARGET_TYPE_LABELS[type] ?? type}
+                </Badge>
+                <Badge variant="secondary">Fact correction</Badge>
+            </>
+        );
+    }
+
     if (kind === 'story_edit') {
         return (
             <>

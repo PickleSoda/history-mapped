@@ -14,9 +14,11 @@ use App\Enums\ContributionTargetType;
 use App\Http\Controllers\Controller;
 use App\Http\Requests\ReviewContributionRequest;
 use App\Models\Contribution;
+use App\Models\Entity;
 use App\Models\MapStory;
 use App\Support\ContributionFields;
 use App\Support\ContributionProposal;
+use App\Support\FactEditProposal;
 use App\Support\StoryEditProposal;
 use Illuminate\Http\RedirectResponse;
 use Illuminate\Http\Request;
@@ -90,13 +92,14 @@ class ContributionController extends Controller
             ],
             'proposal' => $contribution->isCreate() ? self::proposal($contribution) : null,
             'story_edit' => $contribution->isStoryEdit() ? self::storyEdit($contribution, $stale, $patch) : null,
+            'fact_edit' => $contribution->isFactEdit() ? self::factEdit($contribution) : null,
             'current_text' => $current,
             'current_diff' => $stale && $current !== null
                 ? ContributionFields::diff($contribution->field, $current, $contribution->proposed_text)
                 : null,
             'admin_url' => $target['admin_url'] ?? null,
             'public_url' => $target['public_url'] ?? null,
-            'other_pending' => $contribution->isCreate() || $contribution->isStoryEdit() ? 0 : Contribution::query()
+            'other_pending' => $contribution->isCreate() || $contribution->isStoryEdit() || $contribution->isFactEdit() ? 0 : Contribution::query()
                 ->where('status', ContributionStatus::Pending)
                 ->where('target_type', $contribution->target_type)
                 ->where('target_id', $contribution->target_id)
@@ -142,6 +145,7 @@ class ContributionController extends Controller
             'summary' => match (true) {
                 $c->isCreate() => ContributionProposal::summary($c),
                 $c->isStoryEdit() => StoryEditProposal::summary($c),
+                $c->isFactEdit() => FactEditProposal::summary($c),
                 default => null,
             },
             'target_type' => $c->target_type->value,
@@ -185,6 +189,23 @@ class ContributionController extends Controller
             'story_exists' => $story !== null,
             'applies_now' => $now === null ? null : $now['errors'] === [],
             'apply_errors' => $now === null ? [] : array_slice($now['errors'], 0, 10),
+        ];
+    }
+
+    /**
+     * A `fact_edit` proposal as the review page shows it: each field as proposed against, as it is now
+     * when it has changed since, and as proposed; the sources.
+     *
+     * @return array<string, mixed>
+     */
+    private static function factEdit(Contribution $c): array
+    {
+        $entity = $c->target_id === null ? null : Entity::query()->find($c->target_id);
+
+        return [
+            'rows' => FactEditProposal::rows($c, $entity),
+            'sources' => $c->payload['sources'] ?? [],
+            'entity_exists' => $entity !== null,
         ];
     }
 

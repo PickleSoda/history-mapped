@@ -10,6 +10,7 @@ use App\Http\Api\V1\Controllers\ContributionController;
 use App\Mcp\Support\Reply;
 use App\Models\Contribution;
 use App\Support\ContributionProposal;
+use App\Support\FactEditProposal;
 use App\Support\StoryEditProposal;
 use Illuminate\Contracts\JsonSchema\JsonSchema;
 use Illuminate\Validation\Rule;
@@ -41,7 +42,7 @@ class MyContributions extends ContributeTool
         return [
             'contributions' => $schema->array()->items($schema->object([
                 'id' => $schema->integer()->required(),
-                'kind' => $schema->string()->description('edit (a text correction), create (a proposed new entity or relationship) or story_edit (a proposed change to a map story).')->required(),
+                'kind' => $schema->string()->description('edit (a text correction), create (a proposed new entity or relationship) story_edit (a proposed change to a map story) or fact_edit (a corrected year, type or map point).')->required(),
                 'about' => $schema->string()->description('The record or proposal this concerns.')->required(),
                 'field' => $schema->string()->nullable()->required(),
                 'summary' => $schema->string()->description('What was proposed.')->required(),
@@ -80,6 +81,7 @@ class MyContributions extends ContributeTool
             'summary' => match (true) {
                 $c->isCreate() => ContributionProposal::summary($c),
                 $c->isStoryEdit() => StoryEditProposal::summary($c),
+                $c->isFactEdit() => FactEditProposal::summary($c),
                 default => '“'.mb_strimwidth((string) $c->proposed_text, 0, 200, '…').'”',
             },
             'status' => $c->status->value,

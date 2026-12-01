@@ -65,6 +65,8 @@ function ContributionCard({ c }: { c: Contribution }) {
             ? `New ${TARGET_LABEL[c.target_type].toLowerCase()}`
             : c.kind === 'story_edit'
               ? 'Map story change'
+              : c.kind === 'fact_edit'
+                ? `${TARGET_LABEL[c.target_type]} · Facts`
               : `${TARGET_LABEL[c.target_type]} · ${FIELD_LABEL[c.field] ?? humanise(c.field)}`}
         </span>
         {c.kind !== 'edit' ? (

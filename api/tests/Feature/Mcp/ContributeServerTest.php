@@ -20,7 +20,7 @@ class ContributeServerTest extends ContributeTestCase
 {
     private const READ = ['search-atlas', 'get-entity', 'what-was-happening', 'get-connections', 'find-chronicles', 'get-chronicle', 'find-map-stories', 'get-map-story'];
 
-    private const WRITE = ['suggest-correction', 'propose-entity', 'propose-relationship', 'my-contributions', 'propose-story-edit'];
+    private const WRITE = ['suggest-correction', 'propose-entity', 'propose-relationship', 'my-contributions', 'propose-story-edit', 'suggest-fact-correction'];
 
     /** Contributor-only and read-only: a map story's source with its JSON Pointers, for propose-story-edit. */
     private const SOURCE = ['get-map-story-source'];

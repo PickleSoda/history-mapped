@@ -48,12 +48,13 @@ final class Lookups
         return null;
     }
 
-    /** @return array{label: string|null, description: string|null, p31: list<string>, coord: array{lon: float, lat: float}|null}|null */
+    /** @return array{label: string|null, description: string|null, p31: list<string>, coord: array{lon: float, lat: float}|null, dates: array<string, array{year: int, date: string, precision: string}>}|null */
     public function wikidataItem(string $qid): ?array
     {
         $qid = strtoupper(trim($qid));
 
-        return Cache::remember('mcp-lookup:wd:item:'.$qid, self::TTL, fn (): ?array => $this->wikidata->fetch($qid));
+        // v2: items carry `dates`; a v1 entry cached before that would lack them.
+        return Cache::remember('mcp-lookup:wd:item:v2:'.$qid, self::TTL, fn (): ?array => $this->wikidata->fetch($qid));
     }
 
     /** @return list<array{qid: string, label: string|null, description: string|null}> */

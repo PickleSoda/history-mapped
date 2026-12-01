@@ -40,6 +40,12 @@ class LookupToolsTest extends ContributeTestCase
             'descriptions' => ['en' => ['value' => $description]],
             'claims' => [
                 'P31' => [['mainsnak' => ['datavalue' => ['value' => ['id' => 'Q178561']]]]],
+                // A deprecated value is ignored; a BC year stays negative.
+                'P585' => [
+                    ['rank' => 'deprecated', 'mainsnak' => ['datavalue' => ['value' => ['time' => '+1067-01-01T00:00:00Z', 'precision' => 9]]]],
+                    ['rank' => 'normal', 'mainsnak' => ['datavalue' => ['value' => ['time' => '+1066-10-14T00:00:00Z', 'precision' => 11]]]],
+                ],
+                'P571' => [['mainsnak' => ['datavalue' => ['value' => ['time' => '-0044-00-00T00:00:00Z', 'precision' => 9]]]]],
                 ...($coord === null ? [] : ['P625' => [['mainsnak' => ['datavalue' => ['value' => ['longitude' => $coord[0], 'latitude' => $coord[1]]]]]]]),
             ],
         ]]];
@@ -66,6 +72,8 @@ class LookupToolsTest extends ContributeTestCase
             ->assertStructuredContentPath('results.0.instance_of', ['Q178561'])
             ->assertStructuredContentPath('results.0.coord', ['lon' => 0.4875, 'lat' => 50.9114])
             ->assertStructuredContentPath('results.0.wikidata_url', 'https://www.wikidata.org/wiki/Q83224')
+            ->assertStructuredContentPath('results.0.dates.point_in_time', ['year' => 1066, 'date' => '1066-10-14', 'precision' => 'day'])
+            ->assertStructuredContentPath('results.0.dates.inception', ['year' => -44, 'date' => '-44', 'precision' => 'year'])
             ->assertStructuredContentPath('results.0.in_atlas.id', $battle->entity_id)
             ->assertSee('[in the atlas as "Battle of Hastings"]');
 

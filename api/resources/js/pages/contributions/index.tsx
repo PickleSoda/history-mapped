@@ -88,10 +88,10 @@ export default function ContributionsIndex({
                         Contributions
                     </h1>
                     <p className="text-sm text-muted-foreground">
-                        Text corrections and proposals for new entities and
-                        relationships, from atlas users and the MCP connector.
-                        Approving a correction applies the text; approving a
-                        proposal creates the record.
+                        Corrections to text and facts, proposals for new
+                        entities and relationships, and map story changes, from
+                        atlas users and the MCP connector. Approving applies the
+                        change or creates the record.
                     </p>
                 </div>
 
@@ -149,6 +149,9 @@ export default function ContributionsIndex({
                                 </SelectItem>
                                 <SelectItem value="create">
                                     New records
+                                </SelectItem>
+                                <SelectItem value="fact_edit">
+                                    Fact corrections
                                 </SelectItem>
                                 <SelectItem value="story_edit">
                                     Map story changes

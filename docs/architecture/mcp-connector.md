@@ -37,7 +37,7 @@ signed: -44 is 44 BC. Every record carries its `atlas_url`.
 | `get-connections` | `id`, `qid` or `name`, optional `types`, `limit` ≤ 40 | The entity, its neighbours and the edges | Connections graph |
 | `find-chronicles` | `query` and/or `tags`, `limit` ≤ 20 | Curated chronicles | none |
 | `get-chronicle` | `slug` | The chronicle and up to 60 steps | Timeline |
-| `find-map-stories` | `query` and/or `kinds`, `limit` ≤ 20 | Map stories (title, kind, year, steps, subject) | none |
+| `find-map-stories` | `query` and/or `kinds`, `limit` ≤ 20 | Map stories (title, kind, year, steps, subject); with a query each says `matched_on`: `name` (title, slug or subject; listed first) or `text` (only the prose mentions it) | none |
 | `get-map-story` | `slug` | A map story as text: intro, outcome, uncertainty, sides and commanders, up to 40 units, up to 60 steps with a link each, sources. No positions or routes: the map is in the atlas | none |
 
 **What the model reads.** MCP Apps hosts keep `structuredContent` out of the model's context. Each
@@ -143,7 +143,8 @@ a token the server answers `401` with a `WWW-Authenticate` resource-metadata hea
 | `propose-entity` | A `create` contribution holding a validated entity payload (type, name, signed years, place or coordinates, summary, QID, sources, note) |
 | `propose-relationship` | A `create` contribution; each end is an entity id or the `contribution_id` of the caller's own pending entity proposal; type from `RelationshipType`, read "source type target" |
 | `my-contributions` | The caller's own rows with status, review note and, once approved, the created record's id |
-| `lookup-wikidata` | Read-only, live: a `qid`'s English label, description, instance-of Q-ids and coordinates, or a `query`'s matching items (`wbsearchentities`). Each result says whether the atlas has it (`in_atlas`) |
+| `suggest-fact-correction` | A `fact_edit` contribution on an entity (by `id` or `qid`): corrected `start_year`, `end_year`, `entity_type` and/or map point (`longitude` + `latitude`), with at least one source. Refused, and nothing recorded, when no value differs from the atlas's, the end would precede the start, a year is 0 or out of range, or no source is given |
+| `lookup-wikidata` | Read-only, live: a `qid`'s English label, description, instance-of Q-ids, coordinates and its own `dates` (inception, dissolved, start_time, end_time, point_in_time, born, died: each `{year, date, precision}`, deprecated values skipped), or a `query`'s matching items (`wbsearchentities`). Each result says whether the atlas has it (`in_atlas`, with the atlas's start and end year) |
 | `find-place` | Read-only: coordinates for a place name from the atlas's entities, then the OpenHistoricalMap gazetteer when no atlas entity has that exact name. Candidates carry `precision` (`approximate` = a shared fallback point) |
 | `get-map-story-source` | Read-only: a map story's authored document one part at a time (`overview`, `sides`, `units`, `terrain`, `steps`, `step:<id>`, `full`), each item with its JSON Pointer. The same reader as the admin assistant's `get_map_story` (`Support/MapStory/MapStoryParts`) |
 | `propose-story-edit` | A `story_edit` contribution: RFC 6902 operations on a story plus a one-line summary. Checked at once (shape, at most 40 ops, no change to `slug`, `kind`, `schema`, `entity` or `chronicle`, then a dry run of `PatchMapStoryAction` with the story checker); a patch with errors is refused and **nothing is recorded** |
@@ -178,6 +179,13 @@ a new entity to `human_verified`, stores the new id in `target_id` and closes th
 - Approval re-checks: QID not taken since, relationship not already present, ends still exist.
 - The atlas's "My contributions" page lists proposals too (`kind: create`, one-line summary, no diff).
 
+**Fact corrections** (`fact_edit`, target `entity`). The payload keeps the entity's name, the proposed
+`changes`, the same fields as they were (`before`) and the sources. The review page shows each field as it
+was, as it is now (when it changed since: the row is then stale and approval needs the overwrite box) and as
+proposed. Approve (`ApproveFactEditAction`) writes them through `ApplyEntityEditsAction`, the admin edit
+form's path (years as `temporal_start`/`temporal_end`, the type with its group, a point as a
+`human_assigned` location), then `BackfillEntityAction` so the map periods and timeline follow.
+
 **Map-story changes** (`story_edit`, target `map_story`). The row's `payload` holds the story's slug and
 title, the summary, the operations, each operation's value before and after (`changes`), the story checker's
 warnings and `base_hash`, the hash of the authored document the patch was checked against. The review page
@@ -188,7 +196,7 @@ the row shows as stale: the page dry-runs the patch against the story as it is n
 "apply to the story as it is now" box, and a patch that no longer applies can only be rejected. A map story
 is never the target of a text correction (`ContributionTargetType::correctable()`).
 
-**Schema.** `contributions` gains `kind` (`edit`, `create`, `story_edit`), `payload` jsonb, `source` (`atlas`, `mcp`) and
+**Schema.** `contributions` gains `kind` (`edit`, `create`, `story_edit`, `fact_edit`), `payload` jsonb, `source` (`atlas`, `mcp`) and
 `client`; `field`, `base_text`, `proposed_text`, `diff` and `target_id` are nullable. For `create` rows
 `target_type` says what is proposed.
 
@@ -210,4 +218,5 @@ must be readable by the web user, mode 600/660). Registration is limited to 10 a
 5. Add the connector in Claude and run through sign-in once.
 
 Tests: `api/tests/Feature/Mcp/Contribute*Test.php`, `api/tests/Feature/Mcp/StoryEditProposalTest.php`,
+`api/tests/Feature/Mcp/FactEditProposalTest.php`,
 `api/tests/Feature/Contribution/ProposalReviewTest.php`.

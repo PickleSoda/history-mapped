@@ -35,6 +35,7 @@ import type {
     ContributionDetail,
     ContributionProposal,
     ContributionShowProps,
+    FactEditDetails,
     StoryEditDetails,
 } from '@/types';
 
@@ -57,6 +58,7 @@ function ReviewPanel({
 }) {
     const isCreate = contribution.kind === 'create';
     const isStoryEdit = contribution.kind === 'story_edit';
+    const isFactEdit = contribution.kind === 'fact_edit';
     const form = useForm<ReviewForm>({
         review_note: '',
         force: false,
@@ -111,7 +113,9 @@ function ReviewPanel({
                         ? `Approving creates the ${contribution.target_type} (verified, credited to the contributor). Nothing exists until you do.`
                         : isStoryEdit
                           ? 'Approving applies the patch to the story as one revision (source “contribution”, credited to the contributor), after checking it again.'
-                          : 'Approving writes the proposed text to the record.'}{' '}
+                          : isFactEdit
+                            ? 'Approving writes the proposed values to the entity, as the edit form would, and refreshes its map periods and timeline.'
+                            : 'Approving writes the proposed text to the record.'}{' '}
                     The contributor sees your note either way.
                 </CardDescription>
             </CardHeader>
@@ -188,12 +192,16 @@ function ReviewPanel({
                             <Label htmlFor="force">
                                 {isStoryEdit
                                     ? 'Apply to the story as it is now'
-                                    : 'Overwrite the current text'}
+                                    : isFactEdit
+                                      ? 'Overwrite the current values'
+                                      : 'Overwrite the current text'}
                             </Label>
                             <p className="text-xs text-muted-foreground">
                                 {isStoryEdit
                                     ? 'The story changed after this was proposed. The patch is applied on top of the later change, only if it still applies cleanly.'
-                                    : 'The record changed after this was submitted. Approving replaces the current text with the proposal, discarding the later change.'}
+                                    : isFactEdit
+                                      ? 'A value this corrects changed after it was proposed (see “Now” above). Approving replaces it with the proposed one.'
+                                      : 'The record changed after this was submitted. Approving replaces the current text with the proposal, discarding the later change.'}
                             </p>
                             <InputError message={errors.force} />
                         </div>
@@ -217,6 +225,84 @@ function ReviewPanel({
                         Reject
                     </Button>
                 </div>
+            </CardContent>
+        </Card>
+    );
+}
+
+function FactEditPanel({ details }: { details: FactEditDetails }) {
+    const changedSince = details.rows.some((r) => r.now !== null);
+
+    return (
+        <Card>
+            <CardHeader>
+                <CardTitle className="text-base">Proposed correction</CardTitle>
+                <CardDescription>
+                    {changedSince
+                        ? 'A value changed after this was proposed: compare “Now” with the proposal.'
+                        : 'Against the values as they were when proposed (unchanged since).'}
+                </CardDescription>
+            </CardHeader>
+            <CardContent className="flex flex-col gap-3 text-sm">
+                <div className="overflow-x-auto">
+                    <table className="w-full text-left">
+                        <thead className="text-xs text-muted-foreground">
+                            <tr>
+                                <th className="py-1 pr-3 font-medium">Field</th>
+                                <th className="py-1 pr-3 font-medium">Was</th>
+                                {changedSince && (
+                                    <th className="py-1 pr-3 font-medium">
+                                        Now
+                                    </th>
+                                )}
+                                <th className="py-1 font-medium">Proposed</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {details.rows.map((r) => (
+                                <tr key={r.field} className="border-t">
+                                    <td className="py-1.5 pr-3 font-medium">
+                                        {r.label}
+                                    </td>
+                                    <td className="py-1.5 pr-3 text-red-700 dark:text-red-300">
+                                        {r.before}
+                                    </td>
+                                    {changedSince && (
+                                        <td className="py-1.5 pr-3 text-amber-700 dark:text-amber-300">
+                                            {r.now ?? '(unchanged)'}
+                                        </td>
+                                    )}
+                                    <td className="py-1.5 text-emerald-700 dark:text-emerald-300">
+                                        {r.after}
+                                    </td>
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
+                </div>
+                {details.sources.length > 0 && (
+                    <div>
+                        <p className="font-medium">Sources</p>
+                        <ul className="list-disc pl-4 text-muted-foreground">
+                            {details.sources.map((s, i) => (
+                                <li key={i}>
+                                    {s.url ? (
+                                        <a
+                                            href={s.url}
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            className="underline"
+                                        >
+                                            {s.title || s.url}
+                                        </a>
+                                    ) : (
+                                        s.title
+                                    )}
+                                </li>
+                            ))}
+                        </ul>
+                    </div>
+                )}
             </CardContent>
         </Card>
     );
@@ -481,12 +567,15 @@ export default function ContributionShow({
     other_pending,
     proposal,
     story_edit,
+    fact_edit,
 }: ContributionShowProps) {
     const pending = contribution.status === 'pending';
     const isCreate = proposal !== null;
-    const targetMissing = story_edit
-        ? !story_edit.story_exists
-        : !isCreate && current_text === null;
+    const targetMissing = fact_edit
+        ? !fact_edit.entity_exists
+        : story_edit
+          ? !story_edit.story_exists
+          : !isCreate && current_text === null;
     const stale = contribution.is_stale;
 
     const breadcrumbs: BreadcrumbItem[] = [
@@ -588,20 +677,24 @@ export default function ContributionShow({
                     </Alert>
                 )}
 
-                {pending && stale && !targetMissing && !story_edit && (
-                    <Alert className="border-amber-300 bg-amber-50 text-amber-950 dark:border-amber-500/40 dark:bg-amber-950/40 dark:text-amber-100">
-                        <AlertTriangle />
-                        <AlertTitle>
-                            The text has changed since this was submitted
-                        </AlertTitle>
-                        <AlertDescription className="text-amber-900/90 dark:text-amber-100/80">
-                            The diff below is against the text the contributor
-                            saw. Compare the proposal with the current text
-                            before approving — approval would overwrite the
-                            newer edit.
-                        </AlertDescription>
-                    </Alert>
-                )}
+                {pending &&
+                    stale &&
+                    !targetMissing &&
+                    !story_edit &&
+                    !fact_edit && (
+                        <Alert className="border-amber-300 bg-amber-50 text-amber-950 dark:border-amber-500/40 dark:bg-amber-950/40 dark:text-amber-100">
+                            <AlertTriangle />
+                            <AlertTitle>
+                                The text has changed since this was submitted
+                            </AlertTitle>
+                            <AlertDescription className="text-amber-900/90 dark:text-amber-100/80">
+                                The diff below is against the text the
+                                contributor saw. Compare the proposal with the
+                                current text before approving — approval would
+                                overwrite the newer edit.
+                            </AlertDescription>
+                        </Alert>
+                    )}
 
                 {pending && other_pending > 0 && (
                     <p className="text-sm text-muted-foreground">
@@ -615,6 +708,8 @@ export default function ContributionShow({
 
                 {proposal && <ProposalDetails proposal={proposal} />}
 
+                {fact_edit && <FactEditPanel details={fact_edit} />}
+
                 {story_edit && (
                     <StoryEditPanel
                         details={story_edit}
@@ -623,7 +718,7 @@ export default function ContributionShow({
                 )}
 
                 {/* Diff */}
-                {!isCreate && !story_edit && (
+                {!isCreate && !story_edit && !fact_edit && (
                     <Card>
                         <CardHeader>
                             <CardTitle className="text-base">

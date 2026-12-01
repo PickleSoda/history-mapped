@@ -10,7 +10,7 @@ export type ContributionStatus =
     | 'withdrawn';
 
 /** `edit` corrects one text field; `create` proposes a new entity or relationship. */
-export type ContributionKind = 'edit' | 'create' | 'story_edit';
+export type ContributionKind = 'edit' | 'create' | 'story_edit' | 'fact_edit';
 
 /** Where it was submitted: the public atlas, or an MCP client such as Claude. */
 export type ContributionSource = 'atlas' | 'mcp';
@@ -137,12 +137,29 @@ export type StoryEditDetails = {
     apply_errors: string[];
 };
 
+/** A `fact_edit` proposal (an entity's years, type or map point) as the review page shows it. */
+export type FactEditDetails = {
+    rows: {
+        field: string;
+        label: string;
+        /** As it was when proposed. */
+        before: string;
+        /** As it is now, only when it has changed since. */
+        now: string | null;
+        after: string;
+    }[];
+    sources: { title: string | null; url: string | null }[];
+    entity_exists: boolean;
+};
+
 export type ContributionShowProps = {
     contribution: ContributionDetail;
     /** Set for `create` proposals; null for edits. */
     proposal: ContributionProposal | null;
     /** Set for `story_edit` proposals; null otherwise. */
     story_edit: StoryEditDetails | null;
+    /** Set for `fact_edit` proposals; null otherwise. */
+    fact_edit: FactEditDetails | null;
     /** Null when the target record has been deleted. */
     current_text: string | null;
     /** Current → proposed, only when the contribution is stale. */

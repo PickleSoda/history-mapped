@@ -264,7 +264,9 @@ export default function UserShow({
                                                     ? 'New record'
                                                     : c.kind === 'story_edit'
                                                       ? 'Story change'
-                                                      : fieldLabel(c.field)}
+                                                      : c.kind === 'fact_edit'
+                                                        ? 'Fact correction'
+                                                        : fieldLabel(c.field)}
                                             </span>
                                             <StatusBadge status={c.status} />
                                             <span className="text-xs whitespace-nowrap text-muted-foreground">

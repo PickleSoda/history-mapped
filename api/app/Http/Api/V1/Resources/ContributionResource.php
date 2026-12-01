@@ -6,6 +6,7 @@ namespace App\Http\Api\V1\Resources;
 
 use App\Models\Contribution;
 use App\Support\ContributionProposal;
+use App\Support\FactEditProposal;
 use App\Support\StoryEditProposal;
 use Illuminate\Http\Request;
 use Illuminate\Http\Resources\Json\JsonResource;
@@ -25,7 +26,7 @@ class ContributionResource extends JsonResource
             'id' => $this->id,
             // `edit` (a text correction: field/base_text/proposed_text/diff), `create`
             // (a proposed new entity or relationship: summary/proposal; target_id fills in on approval)
-            // or `story_edit` (a patch to a map story: summary only here).
+            // `story_edit` (a patch to a map story) or `fact_edit` (an entity's years, type or point): summary only here.
             'kind' => $this->kind->value,
             'source' => $this->source->value,
             'client' => $this->client,
@@ -35,6 +36,7 @@ class ContributionResource extends JsonResource
             'summary' => match (true) {
                 $this->isCreate() => ContributionProposal::summary($this->resource),
                 $this->isStoryEdit() => StoryEditProposal::summary($this->resource),
+                $this->isFactEdit() => FactEditProposal::summary($this->resource),
                 default => null,
             },
             'proposal' => $this->isCreate() ? ContributionProposal::rows($this->resource) : null,

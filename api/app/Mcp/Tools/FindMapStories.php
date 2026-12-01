@@ -52,6 +52,7 @@ class FindMapStories extends Tool
                     'slug' => $schema->string()->required(),
                     'title' => $schema->string()->required(),
                 ])->description('The chronicle the story belongs to, when it has one.')->nullable()->required(),
+                'matched_on' => $schema->string()->enum(['name', 'text'])->description('With a query: name when the title, slug or subject matches it (listed first), text when only the story\'s prose mentions it.')->nullable()->required(),
                 'atlas_url' => $schema->string()->required(),
             ]))->required(),
             'total' => $schema->integer()->required(),
@@ -76,8 +77,10 @@ class FindMapStories extends Tool
             'per_page' => (int) ($input['limit'] ?? 10),
         ]);
 
-        $rows = array_map(function (MapStory $story): array {
+        $term = mb_strtolower(trim((string) ($input['query'] ?? '')));
+        $rows = array_map(function (MapStory $story) use ($term): array {
             $row = MapStorySummaryResource::row($story);
+            $names = mb_strtolower(implode(' ', [$row['title'], $row['slug'], $row['entity']['name'] ?? '']));
 
             return [
                 'slug' => $row['slug'],
@@ -87,6 +90,7 @@ class FindMapStories extends Tool
                 'step_count' => (int) $row['step_count'],
                 'entity' => $row['entity'] === null ? null : ['id' => $row['entity']['id'], 'name' => $row['entity']['name']],
                 'chronicle' => $row['chronicle'],
+                'matched_on' => $term === '' ? null : (str_contains($names, $term) || str_contains($names, str_replace(' ', '-', $term)) ? 'name' : 'text'),
                 'atlas_url' => AtlasUrl::story($row['slug']),
             ];
         }, $page->items());
@@ -94,7 +98,7 @@ class FindMapStories extends Tool
         $text = $rows === []
             ? 'No map stories match. Try other words or no kind filter.'
             : sprintf('%d map stor%s of %d: %s.', count($rows), count($rows) === 1 ? 'y' : 'ies', $page->total(), implode('; ', array_map(
-                fn (array $r): string => $r['title'].' ('.Text::humanize($r['kind']).($r['year'] !== null ? ', '.Text::year((int) $r['year']) : '').', '.$r['step_count'].' steps)',
+                fn (array $r): string => $r['title'].' ('.Text::humanize($r['kind']).($r['year'] !== null ? ', '.Text::year((int) $r['year']) : '').', '.$r['step_count'].' steps'.($r['matched_on'] === 'text' ? ', mentions it in its text' : '').')',
                 array_slice($rows, 0, 8),
             )));
 

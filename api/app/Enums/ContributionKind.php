@@ -15,4 +15,7 @@ enum ContributionKind: string
 
     /** A JSON Patch to a map story (StoryEditProposal), applied only when a moderator approves. */
     case StoryEdit = 'story_edit';
+
+    /** A correction to an entity's start or end year, type or map point (FactEditProposal), applied when approved. */
+    case FactEdit = 'fact_edit';
 }

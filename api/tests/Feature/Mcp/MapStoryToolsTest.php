@@ -76,7 +76,14 @@ class MapStoryToolsTest extends McpTestCase
             ->assertStructuredContentPath('stories.0.entity', ['id' => $battle->entity_id, 'name' => 'Battle of Hastings'])
             ->assertStructuredContentPath('stories.0.chronicle', null)
             ->assertStructuredContentPath('stories.0.atlas_url', 'https://atlas.test/app?story=battle-of-hastings')
+            ->assertStructuredContentPath('stories.0.matched_on', 'name')
             ->assertSee('Battle of Hastings (battle, 1066');
+
+        // A story that only mentions the words in its text is labelled so.
+        AtlasServer::tool(FindMapStories::class, ['query' => 'Harold'])
+            ->assertStructuredContentPath('stories.0.slug', 'battle-of-hastings')
+            ->assertStructuredContentPath('stories.0.matched_on', 'text')
+            ->assertSee('mentions it in its text');
 
         AtlasServer::tool(FindMapStories::class, ['kinds' => ['trade_route']])
             ->assertStructuredContentCount(1, 'stories')

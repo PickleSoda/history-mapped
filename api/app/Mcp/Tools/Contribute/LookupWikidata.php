@@ -18,7 +18,7 @@ use Laravel\Mcp\Server\Tools\Annotations\IsOpenWorld;
 use Laravel\Mcp\Server\Tools\Annotations\IsReadOnly;
 use Throwable;
 
-#[Description('Look something up on Wikidata, live: give a qid to read that item (English label and description, instance-of classes as Q-ids, coordinates), or a query to find the items named that. Each result says whether the atlas already has the item (in_atlas, with its id and atlas_url). Use it before propose-entity to find the right QID and to avoid proposing what exists. Read-only; limited to '.Lookups::PER_USER_PER_MINUTE.' lookups a minute per account.')]
+#[Description('Look something up on Wikidata, live: give a qid to read that item (English label and description, instance-of classes as Q-ids, coordinates, and its own dates: inception, dissolution, start and end time, point in time, birth, death), or a query to find the items named that. Each result says whether the atlas already has the item (in_atlas, with its id, its years in the atlas and atlas_url), so dates can be compared before suggest-fact-correction. Use it before propose-entity to find the right QID and to avoid proposing what exists. Read-only; limited to '.Lookups::PER_USER_PER_MINUTE.' lookups a minute per account.')]
 #[IsReadOnly]
 #[IsIdempotent]
 #[IsOpenWorld]
@@ -45,10 +45,13 @@ class LookupWikidata extends ContributeTool
                     'lon' => $schema->number()->required(),
                     'lat' => $schema->number()->required(),
                 ])->nullable()->required(),
+                'dates' => $schema->object()->description('Only when read by qid: the item\'s own dates by property (inception, dissolved, start_time, end_time, point_in_time, born, died), each {year, date, precision}. Years are signed: -44 is 44 BC.')->nullable()->required(),
                 'wikidata_url' => $schema->string()->required(),
                 'in_atlas' => $schema->object([
                     'id' => $schema->string()->required(),
                     'name' => $schema->string()->required(),
+                    'start_year' => $schema->integer()->nullable()->required(),
+                    'end_year' => $schema->integer()->nullable()->required(),
                     'atlas_url' => $schema->string()->required(),
                 ])->nullable()->required(),
             ]))->required(),
@@ -83,9 +86,10 @@ class LookupWikidata extends ContributeTool
                     'description' => $item['description'],
                     'instance_of' => $item['p31'],
                     'coord' => $item['coord'] === null ? null : ['lon' => (float) $item['coord']['lon'], 'lat' => (float) $item['coord']['lat']],
+                    'dates' => ($item['dates'] ?? []) === [] ? null : $item['dates'],
                 ]];
             } else {
-                $rows = array_map(fn (array $h): array => $h + ['instance_of' => null, 'coord' => null],
+                $rows = array_map(fn (array $h): array => $h + ['instance_of' => null, 'coord' => null, 'dates' => null],
                     $lookups->wikidataSearch((string) $input['query'], (int) ($input['limit'] ?? 5)));
             }
         } catch (Throwable $e) {
@@ -95,6 +99,7 @@ class LookupWikidata extends ContributeTool
         }
 
         $known = Entity::query()->whereIn('wikidata_id', array_column($rows, 'qid'))
+            ->with('primaryTemporalRange:temporal_range_id,entity_id,start_year,end_year')
             ->get(['entity_id', 'name', 'wikidata_id'])->keyBy('wikidata_id');
         $rows = array_map(function (array $r) use ($known): array {
             $e = $known->get($r['qid']);
@@ -105,8 +110,15 @@ class LookupWikidata extends ContributeTool
                 'description' => $r['description'],
                 'instance_of' => $r['instance_of'],
                 'coord' => $r['coord'],
+                'dates' => $r['dates'],
                 'wikidata_url' => 'https://www.wikidata.org/wiki/'.$r['qid'],
-                'in_atlas' => $e === null ? null : ['id' => $e->entity_id, 'name' => (string) $e->name, 'atlas_url' => AtlasUrl::entity($e->entity_id)],
+                'in_atlas' => $e === null ? null : [
+                    'id' => $e->entity_id,
+                    'name' => (string) $e->name,
+                    'start_year' => $e->primaryTemporalRange?->start_year,
+                    'end_year' => $e->primaryTemporalRange?->end_year,
+                    'atlas_url' => AtlasUrl::entity($e->entity_id),
+                ],
             ];
         }, $rows);
 

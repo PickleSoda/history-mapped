@@ -18,9 +18,10 @@ export const DiffChunkSchema = z.tuple([z.enum(['=', '-', '+']), z.string()]);
 
 /**
  * `edit` corrects one text field; `create` proposes a new entity or relationship and
- * `story_edit` a change to a map story (both made via the MCP connector).
+ * `story_edit` a change to a map story, `fact_edit` an entity's corrected years, type or map
+ * point (all made via the MCP connector).
  */
-export const CONTRIBUTION_KINDS = ['edit', 'create', 'story_edit'] as const;
+export const CONTRIBUTION_KINDS = ['edit', 'create', 'story_edit', 'fact_edit'] as const;
 export type ContributionKind = (typeof CONTRIBUTION_KINDS)[number];
 
 export const ContributionSchema = z.object({
