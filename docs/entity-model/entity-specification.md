@@ -197,7 +197,8 @@ CREATE TYPE location_resolution_method AS ENUM (
   'pleiades',              -- Pleiades ancient places gazetteer
   'llm_disambiguation',    -- LLM selected from candidate locations
   'human_assigned',        -- Reviewer placed manually
-  'source_database'        -- Coordinates from structured import
+  'source_database',       -- Coordinates from structured import
+  'geometry_period'        -- A point inside the entity's own border (border-only entities)
 );
 
 CREATE TYPE geometry_type AS ENUM (

@@ -178,7 +178,7 @@ top of the loader — it's the only environment-specific knob.
 
 | Step | Note |
 |---|---|
-| Deploy the code first | A migration that creates a table the dump carries (the economy tables on 2026-12-02) must run on prod before the load, or the `COPY` fails and the load rolls back. Push, wait for the CI deploy, and check prod's `migrations` table. |
+| Deploy the code first | A migration that creates a table the dump carries (the economy tables on 2026-12-02), or adds an enum value its rows use (`geometry_period` in `entities.location_method`, 2026-12-02), must run on prod before the load, or the `COPY` fails and the load rolls back. PHP enums must know the value too, or the API fails on those rows. Push, wait for the CI deploy, and check prod's `migrations` table. |
 | Copy | `scp` the `.gz`, `truncate-content.sql`, the loader and a wrapper script that unzips, runs the loader, then does the post-load steps above (about 4 min for 771 MB). Check the copy with `gzip -t` on the droplet. |
 | Run detached | `ssh root@… 'cd /opt/history-mapped && nohup bash output/prod-load-<date>.sh > output/prod-load-<date>.log 2>&1 < /dev/null &'`. The ssh call can stay attached until its timeout, but the job keeps running. Poll the log from a second ssh and never start a second copy. |
 | Time | 25 min in all: backups and load about 21 min, `VACUUM` 2 min, syncs and the Martin restart 30 s. |

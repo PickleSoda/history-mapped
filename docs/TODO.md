@@ -57,7 +57,7 @@
   Use `entity_id = ANY(ARRAY(SELECT …))`, not `IN (SELECT …)`, so the `OR` keeps its bitmap
   index scans. The fuzzy page that raises the trigram threshold must keep alias hits. Accept only
   if "temple of" and "william" are no slower on the droplet than the
-  [scalability baselines](architecture/scalability.md) (0.06 s and 0.28 s).
+  [scalability baselines](architecture/scalability.md) (page query 0.07 s and 0.23 s).
 
 ## Data corrections left from the writers' notes (2026-12-02)
 

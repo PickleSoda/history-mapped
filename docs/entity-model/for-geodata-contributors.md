@@ -150,6 +150,7 @@ one.
 | `llm_disambiguation` | An automated tool chose between candidate places |
 | `human_assigned` | Set by an editor |
 | `source_database` | Taken from a trusted source dataset |
+| `geometry_period` | A point inside the entity's own border, for entities that had only a border |
 
 Notes on a debated location go in the entity's confidence notes. Never average competing sites: pick
 the majority view and record the others. A map story can show alternative sites side by side.
