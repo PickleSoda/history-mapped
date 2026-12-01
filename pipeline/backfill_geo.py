@@ -17,6 +17,14 @@ A point comes only from the entity's own record, never from a neighbour:
                     is a country centroid. A later run replaces it with an OHM
                     point once the entity gets an OHM link.              [high]
 
+  3. ohm land     (--land-points, the user's rule of 2026-12-02) An entity whose
+                    own QID-tagged OHM relation has no admin_centre or label
+                    node (a "sprawling" relation, rejected above): the centre
+                    of the largest inscribed circle of that relation's largest
+                    polygon, so the point lies inside the border's land, never
+                    at sea. One slice, the longest-lasting, of the entity's
+                    tagged relations. Tied to that ref like tier 1.    [medium]
+
 Borrowing a related place's coordinate (birth place, located-in) was removed:
 it put the Cold War in the Amazon and the Kingdom of Serbia at Vienna. Name-only
 OHM matches without the QID tag are skipped for the same reason ("Poland" was a
@@ -38,6 +46,9 @@ is written to --out as CSV. Every period this writes has created_by
 
     pipeline/.venv/bin/python3 -m pipeline.backfill_geo            # dry run
     pipeline/.venv/bin/python3 -m pipeline.backfill_geo --apply    # write
+
+Scope a run with --group POLITY --min-impact 90; --land-points adds tier 3.
+--plan-json writes the plan for a data migration that replays it elsewhere.
 """
 from __future__ import annotations
 
@@ -83,7 +94,7 @@ MAX_BBOX_KM = 1500
 
 # Lower is better: a real node beats a computed centre.
 KIND_RANK = {"node": 0, "admin_centre": 0, "label": 1, "way_centre": 1, "bbox_centre": 2}
-KIND_CONFIDENCE = {"bbox_centre": "medium"}
+KIND_CONFIDENCE = {"bbox_centre": "medium", "relation_land": "medium"}
 # Why an entity's OHM refs gave no point, from least to most informative.
 OHM_REASONS = ("ohm:not_in_ohm", "ohm:qid_mismatch", "ohm:sprawling_relation",
                "ohm:disagrees_with_wikidata")
@@ -196,9 +207,28 @@ def overpass(query: str) -> list[dict]:
             time.sleep(15 * (attempt + 1))
             continue
         r.raise_for_status()
-        return r.json()["elements"]
+        try:
+            return r.json()["elements"]
+        except ValueError:  # an HTML "too busy" page with a 200
+            time.sleep(15 * (attempt + 1))
     r.raise_for_status()
-    raise RuntimeError(f"OHM Overpass kept answering {r.status_code}")
+    raise RuntimeError(f"OHM Overpass kept answering {r.status_code} without JSON")
+
+
+GEOM_CACHE = Path("output/audit/cache/ohm-relation-geom")
+
+
+def relation_geometry(relation_id: int) -> list[dict]:
+    """A relation with its members' geometry (`out geom`), cached on disk: one fetch per relation."""
+    import json
+    path = GEOM_CACHE / f"{relation_id}.json"
+    if path.exists():
+        return json.loads(path.read_text())
+    elements = overpass(f"[out:json][timeout:240];relation({relation_id});out geom;")
+    GEOM_CACHE.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(elements))
+    time.sleep(1)
+    return elements
 
 
 def fetch_ohm(refs: list[dict]) -> tuple[dict, dict]:
@@ -424,10 +454,126 @@ def apply_plan(cur, planned: dict, id2row: dict) -> None:
             cur.execute("UPDATE entities SET primary_geo_ref_id = %s WHERE entity_id = %s", (ref_id, eid))
 
 
+def land_points(cur, rows: list[dict], refs_by_entity: dict, elements: dict,
+                planned: dict) -> Counter:
+    """Tier 3: a point inside the land of the entity's own sprawling OHM relation.
+
+    For each entity not yet planned whose QID-tagged relations all lack a label
+    node, fetch the longest-lasting such relation's geometry and let PostGIS
+    find the centre of the largest inscribed circle of its largest polygon.
+    """
+    outcome: Counter = Counter()
+    for e in rows:
+        eid = str(e["entity_id"])
+        if eid in planned or not e["wikidata_id"]:
+            continue
+        tagged = [ref for ref in refs_by_entity.get(eid, [])
+                  if ref["external_type"] == "relation"
+                  and (el := elements.get(("relation", int(ref["external_id"])))) is not None
+                  and el.get("tags", {}).get("wikidata") == e["wikidata_id"]]
+        if not tagged:
+            continue
+        ref = max(tagged, key=lambda r: (ref_span(r), r["match_role"] == "primary"))
+        years = point_years(e, ref)
+        if years is None:
+            outcome["land:no_start_year"] += 1
+            continue
+        geom = relation_geometry(int(ref["external_id"]))
+        lines = [m["geometry"] for el in geom if el.get("type") == "relation"
+                 for m in el.get("members", [])
+                 if m.get("type") == "way" and m.get("role") in ("outer", "") and len(m.get("geometry") or []) >= 2]
+        if not lines:
+            outcome["land:no_geometry"] += 1
+            continue
+        wkt = "MULTILINESTRING(" + ",".join(
+            "(" + ",".join(f"{p['lon']} {p['lat']}" for p in line) + ")" for line in lines) + ")"
+        cur.execute("""
+            WITH area AS (
+                SELECT (ST_Dump(ST_BuildArea(ST_Node(ST_GeomFromText(%s, 4326))))).geom AS g
+            ), largest AS (
+                SELECT g FROM area ORDER BY ST_Area(g) DESC LIMIT 1
+            )
+            SELECT ST_X(c), ST_Y(c), (SELECT ST_AsText(ST_Collect(g)) FROM area) FROM (
+                SELECT (ST_MaximumInscribedCircle(ST_SimplifyPreserveTopology(g, 0.005))).center AS c FROM largest
+            ) x
+        """, (wkt,))
+        hit = cur.fetchone()
+        if not hit or hit[0] is None:
+            outcome["land:no_area"] += 1
+            continue
+        lon, lat = round(float(hit[0]), 5), round(float(hit[1]), 5)
+        if not on_land(lon, lat):
+            # An island state's largest polygon can be a lagoon or a sea boundary: take the
+            # inner point of the largest piece of land inside the border instead.
+            ashore = land_inside(hit[2])
+            if ashore is None:
+                outcome["land:at_sea"] += 1
+                continue
+            lon, lat = ashore
+            outcome["land:moved_ashore"] += 1
+        planned[eid] = {"tier": OHM_TIER, "kind": "relation_land", "lon": lon, "lat": lat,
+                        "start": years[0], "end": years[1], "years_from": years[2],
+                        "ref": ref, "extid": f"relation/{ref['external_id']}",
+                        "confidence": confidence("relation_land", years[2]), "wd_km": None}
+        outcome["land:placed"] += 1
+        print(f"   land point {e['name'][:40]}: {lon}, {lat} (relation {ref['external_id']})", flush=True)
+    return outcome
+
+
+def on_land(lon: float, lat: float) -> bool:
+    """Inside Natural Earth's land polygons (output/map-stories/geo/ne_10m_land.geojson);
+    True when that file is missing, so the check never blocks a run that lacks it."""
+    from pipeline.map_stories.hints import _land
+    import shapely
+    land = _land()
+    return land is None or bool(shapely.intersects_xy(land, lon, lat))
+
+
+def land_inside(area_wkt: str | None) -> tuple[float, float] | None:
+    """The inner point (pole of inaccessibility) of the largest piece of land inside an area."""
+    from pipeline.map_stories.hints import _land
+    import shapely
+    from shapely.ops import polylabel
+    land = _land()
+    if land is None or not area_wkt:
+        return None
+    ashore = shapely.intersection(shapely.make_valid(shapely.from_wkt(area_wkt)), land)
+    pieces = [g for g in getattr(ashore, "geoms", [ashore]) if g.geom_type == "Polygon" and not g.is_empty]
+    if not pieces:
+        return None
+    pt = polylabel(max(pieces, key=lambda g: g.area), tolerance=0.001)
+    return round(pt.x, 5), round(pt.y, 5)
+
+
+def write_plan_json(path: Path, planned: dict, id2row: dict) -> None:
+    """The plan as a data migration replays it: guarded by QID, tied to the OHM ref by its id."""
+    import json
+    items = []
+    for eid, p in sorted(planned.items()):
+        r = id2row[eid]
+        items.append({
+            "entity_id": eid, "wikidata_id": r["wikidata_id"], "name": r["name"],
+            "tier": p["tier"], "kind": p["kind"], "lon": p["lon"], "lat": p["lat"],
+            "start_year": p["start"], "end_year": p["end"], "confidence": p["confidence"],
+            "attested": p["years_from"] == "attested",
+            "ohm_type": p["ref"]["external_type"] if p["ref"] else None,
+            "ohm_id": str(p["ref"]["external_id"]) if p["ref"] else None,
+        })
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({"note": ATTESTED_NOTE, "points": items}, ensure_ascii=False, indent=1) + "\n")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--apply", action="store_true", help="write points (default: dry run)")
     ap.add_argument("--limit", type=int, default=0, help="cap entities (smoke test)")
+    ap.add_argument("--group", action="append", default=[],
+                    help="only entities of this entity_group (repeatable), e.g. POLITY")
+    ap.add_argument("--min-impact", type=int, default=None, help="only entities with impact_score >= this")
+    ap.add_argument("--land-points", action="store_true",
+                    help="tier 3: a point inside a sprawling QID-tagged OHM relation's land")
+    ap.add_argument("--plan-json", type=Path, default=None,
+                    help="also write the plan as JSON for a data migration")
     ap.add_argument("--out", type=Path,
                     default=Path(f"output/audit/geo-backfill-{date.today():%Y%m%d}/planned.csv"),
                     help="CSV of the planned points")
@@ -436,6 +582,12 @@ def main() -> int:
     conn = psycopg.connect(dsn())
     cur = conn.cursor()
     no_point, located = load_state(cur)
+    if args.group or args.min_impact is not None:
+        cur.execute("SELECT entity_id::text FROM entities WHERE (cardinality(%s::text[]) = 0 OR entity_group::text = ANY(%s::text[])) "
+                    "AND (%s::int IS NULL OR impact_score >= %s::int)",
+                    (args.group, args.group, args.min_impact, args.min_impact))
+        scope = {r[0] for r in cur.fetchall()}
+        no_point = [r for r in no_point if str(r["entity_id"]) in scope]
     if args.limit:
         no_point = no_point[: args.limit]
     id2row = {str(r["entity_id"]): r for r in no_point}
@@ -451,7 +603,13 @@ def main() -> int:
     meta = fetch_entity_meta(qids)
 
     planned, rejected, skipped, samples = plan_points(no_point, refs_by_entity, elements, nodes, meta)
+    if args.land_points:
+        print("Land points for sprawling QID-tagged relations…")
+        for reason, n in land_points(cur, with_qid, refs_by_entity, elements, planned).items():
+            print(f"   {reason:28s} {n}")
     write_plan(args.out, planned, id2row)
+    if args.plan_json:
+        write_plan_json(args.plan_json, planned, id2row)
 
     # ── Report ──────────────────────────────────────────────────────────────
     print("\n" + "=" * 72)

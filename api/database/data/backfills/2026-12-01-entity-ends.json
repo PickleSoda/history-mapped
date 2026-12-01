@@ -1,0 +1,775 @@
+{
+ "about": "End years for 77 entities whose range had a start and no end, from each item's own Wikidata end statement (P576/P582, or P585 for a one-day event), only where the item's start agrees with the row's (pipeline.backfill_ends, 2026-12-01). Replayed by migration 2026_12_01_100001.",
+ "ends": [
+  {
+   "entity_id": "026dc0b1-5f55-4563-9baa-4794aaf06e42",
+   "wikidata_id": "Q835180",
+   "name": "Battle of Wofla",
+   "range_id": "67864371-01d8-4023-8f48-ea974953d8fa",
+   "start_year": 1542,
+   "end_year": 1542,
+   "end_date": "1542-08-28",
+   "end_prop": "P585"
+  },
+  {
+   "entity_id": "05ef18fb-2249-42df-96eb-53084d1924d3",
+   "wikidata_id": "Q18211496",
+   "name": "Chaulukya",
+   "range_id": "ed411b4d-6773-460b-8103-9f6526ce0c1e",
+   "start_year": 940,
+   "end_year": 1244,
+   "end_date": "1244",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "06fafd8f-c1d3-4eee-aeb0-9befc1a14525",
+   "wikidata_id": "Q1148306",
+   "name": "Yan'an Rectification Movement",
+   "range_id": "446b32ef-869f-4008-8124-5fff367426a9",
+   "start_year": 1942,
+   "end_year": 1945,
+   "end_date": "1945",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "0a63a063-ada4-4d0c-99cc-062b5e72c90e",
+   "wikidata_id": "Q4356192",
+   "name": "Revolutionary Youth League of Vietnam",
+   "range_id": "6c072a5a-2df7-4ece-8a49-793a5e503105",
+   "start_year": 1925,
+   "end_year": 1929,
+   "end_date": "1929-08-04",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "0a782755-0083-440c-97f8-74196e6bc110",
+   "wikidata_id": "Q399951",
+   "name": "Ahar-Banas culture",
+   "range_id": "5375e822-d737-4a3f-af03-7b7863f0f553",
+   "start_year": -3000,
+   "end_year": -1500,
+   "end_date": "-1500",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "0e14aede-612c-49bb-a12f-0d498d97dcce",
+   "wikidata_id": "Q1459168",
+   "name": "Senate Watergate Committee",
+   "range_id": "575cb6d8-a641-4aed-a447-8e91d21066ef",
+   "start_year": 1973,
+   "end_year": 1974,
+   "end_date": "1974-06-27",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "10861ccd-bcb1-431b-a942-e1df834dfbb3",
+   "wikidata_id": "Q500099",
+   "name": "Jastorf culture",
+   "range_id": "8cff8648-5d55-4c13-b604-73b2a79d3e6d",
+   "start_year": -550,
+   "end_year": -1,
+   "end_date": "-1",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "108e4f72-2522-474d-9ff2-b6a736d24802",
+   "wikidata_id": "Q134178",
+   "name": "Minoan civilization",
+   "range_id": "a2086dd2-da5f-480e-9d19-f9b5c8ba47a5",
+   "start_year": -3100,
+   "end_year": -1100,
+   "end_date": "-1100",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "10f8d27b-fc97-440a-b4cc-15de6e8ab0e1",
+   "wikidata_id": "Q2299963",
+   "name": "Woodland period",
+   "range_id": "742cd459-bdc8-4598-b532-b203f6579431",
+   "start_year": -1000,
+   "end_year": 1000,
+   "end_date": "1000",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "18d6e227-282b-4676-bb2e-118f9eaade2a",
+   "wikidata_id": "Q1263312",
+   "name": "Tiszapolgár culture",
+   "range_id": "1a1647da-57b2-4985-8d7b-1559370ce793",
+   "start_year": -4500,
+   "end_year": -4000,
+   "end_date": "-4000",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "1ceddb18-36b9-450d-89d8-8164bf17e6d0",
+   "wikidata_id": "Q99481240",
+   "name": "Early Woodland",
+   "range_id": "20e75e67-624c-4b2f-85bc-27b984a7d8ac",
+   "start_year": -1000,
+   "end_year": -200,
+   "end_date": "-200",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "21c23131-b3f0-495b-b7d9-bc8b1cf7420e",
+   "wikidata_id": "Q1301901",
+   "name": "Natal",
+   "range_id": "a40666d1-d8a9-45fa-8860-824537d76fa5",
+   "start_year": 1843,
+   "end_year": 1910,
+   "end_date": "1910-05-31",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "2655e9ba-6c3e-49c5-8a04-b0b00ef153e7",
+   "wikidata_id": "Q117035",
+   "name": "Der Blaue Reiter",
+   "range_id": "b898cde4-8b27-4863-8744-e581266d4e74",
+   "start_year": 1911,
+   "end_year": 1914,
+   "end_date": "1914",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "28d70ba8-99e7-45e2-b5f5-c92217c74bd8",
+   "wikidata_id": "Q4041044",
+   "name": "Second Congress of Soviets",
+   "range_id": "e226eb9d-bb74-4b53-a3d8-6cb70fc60b69",
+   "start_year": 1924,
+   "end_year": 1924,
+   "end_date": "1924-02-02",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "300e6a33-0046-4079-8fc6-ff889c1077e1",
+   "wikidata_id": "Q193541",
+   "name": "French New Wave",
+   "range_id": "0bbf4471-b098-4677-a6e7-1cc4e86934f0",
+   "start_year": 1958,
+   "end_year": 1960,
+   "end_date": "1960",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "30cce927-d329-423c-a77e-ec319be38832",
+   "wikidata_id": "Q2937363",
+   "name": "Captaincy of São Paulo and Minas do Ouro",
+   "range_id": "1ca78f7d-62cb-4ec0-93d2-6ae3ff87d8c5",
+   "start_year": 1709,
+   "end_year": 1720,
+   "end_date": "1720",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "330f2727-d250-455a-94cd-b39da27dfe05",
+   "wikidata_id": "Q842091",
+   "name": "Normandy",
+   "range_id": "1a81ff34-385f-40b8-a8dd-f2618e0b0c8f",
+   "start_year": 911,
+   "end_year": 1259,
+   "end_date": "1259",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "34cfda9c-68c8-4961-b779-982c41ab8fb2",
+   "wikidata_id": "Q435583",
+   "name": "Old Swiss Confederacy",
+   "range_id": "2f4290f9-5009-484e-b0db-651e137378ff",
+   "start_year": 1291,
+   "end_year": 1798,
+   "end_date": "1798-03-05",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "3e48373b-c947-4ef5-8e11-3d07c0a3bf25",
+   "wikidata_id": "Q1855781",
+   "name": "Battle of Nikiou",
+   "range_id": "9ed1fdd9-0f18-42c0-85a9-37e7c2742572",
+   "start_year": 646,
+   "end_year": 646,
+   "end_date": "0646-05",
+   "end_prop": "P585"
+  },
+  {
+   "entity_id": "40f99c80-01aa-4557-a754-e64a95eb006b",
+   "wikidata_id": "Q6021036",
+   "name": "Congress (R)",
+   "range_id": "212e4be8-0305-4ecf-acbb-abde27a2904c",
+   "start_year": 1969,
+   "end_year": 1970,
+   "end_date": "1970",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "42e26afc-3906-4f4c-88d3-6491b25f25d7",
+   "wikidata_id": "Q2511385",
+   "name": "Primera Junta",
+   "range_id": "6f1fc52e-af7d-4c11-9c7c-753d30cafee3",
+   "start_year": 1810,
+   "end_year": 1810,
+   "end_date": "1810-12-18",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "46c37b65-458f-46b7-8b1c-6238ab6e5322",
+   "wikidata_id": "Q949107",
+   "name": "Societe des Amis des Noirs",
+   "range_id": "c4aedef4-65da-4281-a0c7-1ab97bb6a3e0",
+   "start_year": 1788,
+   "end_year": 1799,
+   "end_date": "1799-03",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "48cefeea-dcfa-46f9-b6a8-79e302cd9ea3",
+   "wikidata_id": "Q14480883",
+   "name": "X Corps",
+   "range_id": "30580a41-e251-4e7c-acf7-abc3ad493ec9",
+   "start_year": 1950,
+   "end_year": 1968,
+   "end_date": "1968",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "49c6ef55-f99a-4c9c-a417-6678ce79c984",
+   "wikidata_id": "Q1429914",
+   "name": "Magan",
+   "range_id": "5935ebde-e8cb-4714-b78f-e8af96e6cd34",
+   "start_year": -2600,
+   "end_year": -550,
+   "end_date": "-550",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "51c40e4c-2b22-40f4-a34d-51cfedd43f99",
+   "wikidata_id": "Q1760729",
+   "name": "Alashiya",
+   "range_id": "7a1198fd-8ff8-485f-968b-5e0bc5d674f2",
+   "start_year": -2000,
+   "end_year": -1000,
+   "end_date": "-1000",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "53bf1dd5-42dc-4f48-8069-4791ff46f342",
+   "wikidata_id": "Q2453048",
+   "name": "Fatherland Front",
+   "range_id": "aefcb357-1016-4fe1-acd7-55ff5b4a4af0",
+   "start_year": 1942,
+   "end_year": 1990,
+   "end_date": "1990",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "54c1a6f2-4b49-499d-90fa-fad50c33e594",
+   "wikidata_id": "Q847056",
+   "name": "Congress of Angostura",
+   "range_id": "5df2c466-010c-44f7-9ba5-a44a96e00845",
+   "start_year": 1819,
+   "end_year": 1821,
+   "end_date": "1821-07-31",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "57561a2c-3aa5-4165-8a0a-7a978a4aece4",
+   "wikidata_id": "Q62735331",
+   "name": "California-Arabian Standard Oil Company",
+   "range_id": "c880cca1-e128-486f-8c0e-59028d53aa7e",
+   "start_year": 1933,
+   "end_year": 1988,
+   "end_date": "1988",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "590152de-8236-4792-82f9-6037b3b0a898",
+   "wikidata_id": "Q1193822",
+   "name": "Wuyue",
+   "range_id": "7f3a824e-3be4-4f70-9660-e7df16adbdf7",
+   "start_year": 907,
+   "end_year": 978,
+   "end_date": "978",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "5e1317c2-b6d6-4d46-8224-11cee711a34a",
+   "wikidata_id": "Q138521",
+   "name": "North-Western Provinces",
+   "range_id": "c2c9081c-ec9b-4c22-9e7e-6796889fd457",
+   "start_year": 1836,
+   "end_year": 1902,
+   "end_date": "1902",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "6bbda33b-9b20-4cce-b669-789843bb72cb",
+   "wikidata_id": "Q1296860",
+   "name": "Gulf Oil Company",
+   "range_id": "e6590415-feaf-48cc-b391-21c17cde26f8",
+   "start_year": 1901,
+   "end_year": 1985,
+   "end_date": "1985",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "6f7132f6-be36-47bb-8236-d58237eafe31",
+   "wikidata_id": "Q1233111",
+   "name": "Dobama Asiayone",
+   "range_id": "26aa97fc-4ce0-4ff8-8d89-1f21073dd8ea",
+   "start_year": 1930,
+   "end_year": 1962,
+   "end_date": "1962",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "788f6fdf-cc43-4a4b-b35b-058b08189db8",
+   "wikidata_id": "Q696860",
+   "name": "Iwakura Mission",
+   "range_id": "976cef67-4830-4835-ae0c-7a98e44d9044",
+   "start_year": 1871,
+   "end_year": 1873,
+   "end_date": "1873-09-13",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "79057cee-a1e2-4f9f-8c61-90edfdec5d1d",
+   "wikidata_id": "Q3502470",
+   "name": "Caranqui",
+   "range_id": "8b4c8ba2-6b37-441f-b4b3-e007925f511f",
+   "start_year": 980,
+   "end_year": 1435,
+   "end_date": "1435",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "7a333aad-e757-42d8-9ade-8787c26c9e24",
+   "wikidata_id": "Q4410983",
+   "name": "Swifterbant culture",
+   "range_id": "1a980a78-d2db-4a45-bc10-6096acde8947",
+   "start_year": -5300,
+   "end_year": -3400,
+   "end_date": "-3400",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "7b985d55-a440-4df2-9fb7-f5a89a58cfe6",
+   "wikidata_id": "Q6974114",
+   "name": "National Liberation Front of South Yemen",
+   "range_id": "ee35261a-501d-405b-b3d4-e38701ce42bf",
+   "start_year": 1963,
+   "end_year": 1978,
+   "end_date": "1978",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "7bf365c3-de22-4657-8d1b-779d8124a5bf",
+   "wikidata_id": "Q1229136",
+   "name": "Grooved Ware",
+   "range_id": "a88084f7-a279-4c89-ae12-e38ff97db93a",
+   "start_year": -3000,
+   "end_year": -2000,
+   "end_date": "-2000",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "7c95315d-4803-41cc-8a6c-cc497053f2db",
+   "wikidata_id": "Q108913739",
+   "name": "Toalean culture",
+   "range_id": "80901732-4863-4081-a0ad-717b5b5305c8",
+   "start_year": -5500,
+   "end_year": 500,
+   "end_date": "500",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "7ef8f80b-b445-4bb1-a614-9a848245f4c6",
+   "wikidata_id": "Q6130737",
+   "name": "Spanish Abolitionist Society",
+   "range_id": "94d77beb-f4c0-49ec-b2e0-b593748f6c28",
+   "start_year": 1865,
+   "end_year": 1888,
+   "end_date": "1888-12",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "80a07d39-1659-47fb-9bbc-05f78c9b2b75",
+   "wikidata_id": "Q1426448",
+   "name": "Smiling Buddha",
+   "range_id": "1b0a4f1a-82f9-4def-859b-931af6dfe76e",
+   "start_year": 1974,
+   "end_year": 1974,
+   "end_date": "1974-05-18",
+   "end_prop": "P585"
+  },
+  {
+   "entity_id": "86283530-8114-45c6-9c1a-28045f10b7b4",
+   "wikidata_id": "Q2382907",
+   "name": "Socialist-Revolutionary Maximalists",
+   "range_id": "f6ade2ad-3d49-40d3-9973-a5df1c2503df",
+   "start_year": 1906,
+   "end_year": 1917,
+   "end_date": "1917",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "87bd56cc-1440-41ab-b55a-6f89bc45dd85",
+   "wikidata_id": "Q2364065",
+   "name": "Bloc démocratique sénégalais",
+   "range_id": "eda1f0e7-4d73-4ec9-a6c8-1bf16e9d84ab",
+   "start_year": 1948,
+   "end_year": 1958,
+   "end_date": "1958",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "888eb563-7b4d-47f5-b368-5ccf76d25788",
+   "wikidata_id": "Q245273",
+   "name": "Aetolian League",
+   "range_id": "643d2464-a704-4626-846c-71eaead2a7c6",
+   "start_year": -400,
+   "end_year": -188,
+   "end_date": "-188",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "9bb1352d-861b-4122-b835-bf0cc2e4e546",
+   "wikidata_id": "Q157734",
+   "name": "Sultanate of Muscat and Oman",
+   "range_id": "2b9a813f-23ec-4b48-b0fc-9962e9dde037",
+   "start_year": 1861,
+   "end_year": 1970,
+   "end_date": "1970",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "9c1b472e-e1e1-415b-9e18-9ee0fb9f61c9",
+   "wikidata_id": "Q187715",
+   "name": "Order of Assassins",
+   "range_id": "f0a2d768-c3c2-42e8-a37f-bcadd2991d44",
+   "start_year": 1095,
+   "end_year": 1275,
+   "end_date": "1275",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "9ca8d4af-9379-4f9b-aabb-0191af83dd49",
+   "wikidata_id": "Q2144947",
+   "name": "Allied Reparations Commission",
+   "range_id": "ddd8a2a5-2efb-4bc0-9962-a79745cdb567",
+   "start_year": 1920,
+   "end_year": 1930,
+   "end_date": "1930",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "9df50f55-35aa-40cb-99bd-8dccf160b7c4",
+   "wikidata_id": "Q208247",
+   "name": "La Tène culture",
+   "range_id": "5cf602d8-3276-43fa-949f-e49a88eaf838",
+   "start_year": -450,
+   "end_year": 15,
+   "end_date": "15",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "9e62d7ca-56d0-4e19-bf7e-159cffe29442",
+   "wikidata_id": "Q331377",
+   "name": "Bleeding Kansas",
+   "range_id": "81674ad3-f1d4-46d9-91d6-b8dae6ce8419",
+   "start_year": 1854,
+   "end_year": 1861,
+   "end_date": "1861",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "9edaee15-bcd0-47a0-ad03-bf561f3a9bb2",
+   "wikidata_id": "Q1056772",
+   "name": "Southern Shen",
+   "range_id": "e02dfa1d-83e1-454a-bac9-de2287a48461",
+   "start_year": -821,
+   "end_year": -680,
+   "end_date": "-680",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "9ef77b42-0348-4feb-8084-da0b2e60a4d2",
+   "wikidata_id": "Q217213",
+   "name": "Action painting",
+   "range_id": "b5f6bbbb-9373-49d3-85cb-c5dc42f98608",
+   "start_year": 1952,
+   "end_year": 1960,
+   "end_date": "1960",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "a67f2b69-442f-48a0-aeff-7328fb872907",
+   "wikidata_id": "Q2588933",
+   "name": "Protovillanovan culture",
+   "range_id": "529aaf81-22dc-4217-ae88-516b8a6a6f74",
+   "start_year": -1175,
+   "end_year": -901,
+   "end_date": "-901",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "aae07d3f-210f-47c8-9a86-f7c8aafb51c0",
+   "wikidata_id": "Q1470891",
+   "name": "Octobrists",
+   "range_id": "6bc33596-8fa2-4464-9d7c-ffa16c26ea2c",
+   "start_year": 1905,
+   "end_year": 1917,
+   "end_date": "1917-03",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "b2cba9ac-abe7-49b3-8fd4-e140e2b10e9c",
+   "wikidata_id": "Q48537",
+   "name": "Civil Rights Movement",
+   "range_id": "80130d56-675f-4472-be3c-101995fe0bdb",
+   "start_year": 1950,
+   "end_year": 1968,
+   "end_date": "1968",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "b604ff49-f85b-4d9e-a6ee-8f8e306eb81f",
+   "wikidata_id": "Q39427",
+   "name": "Surrealism",
+   "range_id": "60cc9e73-d02a-474f-afdf-9535a30be651",
+   "start_year": 1924,
+   "end_year": 1980,
+   "end_date": "1980",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "bb9b083a-2874-4c7c-9c23-abff75e8a363",
+   "wikidata_id": "Q1137764",
+   "name": "Battle of Mons Lactarius",
+   "range_id": "2091f8d6-11c9-475a-ad31-a699393a71b9",
+   "start_year": 552,
+   "end_year": 552,
+   "end_date": "0552-10",
+   "end_prop": "P585"
+  },
+  {
+   "entity_id": "bbd89d93-6241-46ff-a122-f5f7f7e7e5b3",
+   "wikidata_id": "Q3117297",
+   "name": "Constitutional Progressive Party",
+   "range_id": "d0e448cf-ca5e-4393-a1de-f7d043396d9b",
+   "start_year": 1882,
+   "end_year": 1896,
+   "end_date": "1896-03-01",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "bd49a1db-3492-460f-816e-addb00e8c4ec",
+   "wikidata_id": "Q592285",
+   "name": "Supreme Central Junta",
+   "range_id": "e8fe4e13-fd14-4133-bc25-3cbbc9f10906",
+   "start_year": 1808,
+   "end_year": 1810,
+   "end_date": "1810-01-30",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "c573eb5e-7cfc-4a68-867f-744e17370f38",
+   "wikidata_id": "Q2495995",
+   "name": "Northern Black Polished Ware",
+   "range_id": "55346e0a-6aad-4e82-b1d2-aadf5ec50d48",
+   "start_year": -700,
+   "end_year": -200,
+   "end_date": "-200",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "c7728e85-3021-441a-800e-ace7925cb34b",
+   "wikidata_id": "Q2662180",
+   "name": "Kingdom of Qocho",
+   "range_id": "7599c466-d354-41d0-82c0-d953c32c2fbc",
+   "start_year": 843,
+   "end_year": 1335,
+   "end_date": "1335",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "ceaf5cff-1cd3-4384-99f4-671ee50ebedd",
+   "wikidata_id": "Q587095",
+   "name": "Battle of Montaperti",
+   "range_id": "40c5dd0e-3a67-4945-8681-443a1c68bf6b",
+   "start_year": 1260,
+   "end_year": 1260,
+   "end_date": "1260-09-04",
+   "end_prop": "P585"
+  },
+  {
+   "entity_id": "cf76a5e4-e766-4f6e-b076-efe579ed4ba0",
+   "wikidata_id": "Q2077648",
+   "name": "Cirebon Sultanate",
+   "range_id": "ca367039-08e3-4cbe-a8c7-07e6995ae560",
+   "start_year": 1482,
+   "end_year": 1677,
+   "end_date": "1677",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "d17504ba-903a-41a2-bae4-c487fd8ee474",
+   "wikidata_id": "Q2532976",
+   "name": "Congress of Chilpancingo",
+   "range_id": "261f7cf1-6fc4-429b-971e-cbb727df6a0b",
+   "start_year": 1813,
+   "end_year": 1813,
+   "end_date": "1813-11",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "d3de399f-3172-4189-bb6c-4a3e59fbcfa5",
+   "wikidata_id": "Q1051384",
+   "name": "Catuvellauni",
+   "range_id": "292d577b-7376-4bc1-b138-60e63aa1b684",
+   "start_year": -100,
+   "end_year": 500,
+   "end_date": "500",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "d573d56c-0a2b-419a-b65c-c4aa9dd5717b",
+   "wikidata_id": "Q769041",
+   "name": "States of Holland",
+   "range_id": "f33ef43e-6f35-4862-97a1-cec32202f61c",
+   "start_year": 1389,
+   "end_year": 1795,
+   "end_date": "1795",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "d783762d-3dbe-4a66-9fc5-6d76d614fd94",
+   "wikidata_id": "Q106652093",
+   "name": "Tiryns culture",
+   "range_id": "26ca0022-9b42-4906-86c2-be581884e061",
+   "start_year": -2200,
+   "end_year": -2000,
+   "end_date": "-2000",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "dd519961-e138-4390-b8f2-64558a2bfcbd",
+   "wikidata_id": "Q1347854",
+   "name": "Grand Council",
+   "range_id": "5bd38d3e-44b2-4e6d-b083-8f938311e31d",
+   "start_year": 1733,
+   "end_year": 1911,
+   "end_date": "1911-05-08",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "dd9140a7-e225-4889-9aef-3d02fb397263",
+   "wikidata_id": "Q1376093",
+   "name": "Samhan",
+   "range_id": "11ed7722-82c8-4ea5-b82d-2517cbcb5dbe",
+   "start_year": -108,
+   "end_year": 236,
+   "end_date": "236",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "de3d5079-62c4-4341-a083-6dd5f4432d1f",
+   "wikidata_id": "Q122729324",
+   "name": "Diocese of Bremen",
+   "range_id": "b1e5c777-d780-4ff3-a582-7a5327682d62",
+   "start_year": 787,
+   "end_year": 1072,
+   "end_date": "1072",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "e1b86847-7613-465e-b4c5-fd9797bacdfb",
+   "wikidata_id": "Q2495312",
+   "name": "Soviet 8th Guards Army",
+   "range_id": "1427438b-7e08-49e8-90f0-49aec6024fef",
+   "start_year": 1943,
+   "end_year": 1992,
+   "end_date": "1992-07",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "e2e97b60-d5de-4dcc-aadf-f7f6cf977db4",
+   "wikidata_id": "Q2347305",
+   "name": "Polada culture",
+   "range_id": "7682bff8-f931-48eb-8c0d-f4028c2d6994",
+   "start_year": -2200,
+   "end_year": -1500,
+   "end_date": "-1500",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "e6f9a752-9ec3-449f-bb15-4219f6fd4c1c",
+   "wikidata_id": "Q2936125",
+   "name": "Canal Mania",
+   "range_id": "a1334d61-163d-4f7f-b5d3-5a1c5a6d9239",
+   "start_year": 1793,
+   "end_year": 1810,
+   "end_date": "1810",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "ee0920c0-0d94-4961-aebd-58867ce82771",
+   "wikidata_id": "Q506537",
+   "name": "Communist Party of Nepal (Maoist)",
+   "range_id": "8715a0bc-b99d-47ca-9fc6-3c5626f6d647",
+   "start_year": 1994,
+   "end_year": 2025,
+   "end_date": "2025-11-04",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "efbf4411-19f2-45f1-989a-8d27172f0389",
+   "wikidata_id": "Q767450",
+   "name": "Treaty of Córdoba",
+   "range_id": "574d0f04-ccac-4cc7-bb3d-40985645976b",
+   "start_year": 1821,
+   "end_year": 1822,
+   "end_date": "1822-02",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "f4f097bb-c363-4795-a09c-1d8b28d8bbb3",
+   "wikidata_id": "Q1178981",
+   "name": "Daxi culture",
+   "range_id": "5ddd3cbd-c2f7-465a-98ea-e40d2a93f5b8",
+   "start_year": -5000,
+   "end_year": -3300,
+   "end_date": "-3300",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "f6213b66-c768-4cc2-b5ed-cd23b13ee86e",
+   "wikidata_id": "Q1457989",
+   "name": "Congress of Tucumán",
+   "range_id": "5445fd53-fd94-49bc-945d-722301e36f3b",
+   "start_year": 1816,
+   "end_year": 1820,
+   "end_date": "1820-02-11",
+   "end_prop": "P582"
+  },
+  {
+   "entity_id": "fb15314f-2709-450a-8d75-497615e15034",
+   "wikidata_id": "Q2949890",
+   "name": "Historic Left",
+   "range_id": "9ef01ea4-e5c3-45a8-9854-46291701ee1e",
+   "start_year": 1861,
+   "end_year": 1922,
+   "end_date": "1922",
+   "end_prop": "P576"
+  },
+  {
+   "entity_id": "fdf24f90-88f7-4842-9ca7-aab96dd4e466",
+   "wikidata_id": "Q7928447",
+   "name": "Viet Nam Quang Phuc Hoi",
+   "range_id": "41f31920-faf0-4a48-bc53-89a560df28cb",
+   "start_year": 1912,
+   "end_year": 1925,
+   "end_date": "1925-05",
+   "end_prop": "P576"
+  }
+ ]
+}

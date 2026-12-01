@@ -264,8 +264,8 @@ no story yet. The JSON lands in `api/resources/map-stories/` and reaches the dat
 
 | Job | Tool | What it does |
 |---|---|---|
-| Map points | `python -m pipeline.backfill_geo` | Uses the entity's own OHM feature (only when its `wikidata` tag matches) or its own Wikidata P625 for point-like types. Points are never taken from related entities |
-| Dates | `pipeline.backfill_dates`, `pipeline.backfill_person_dates` | Years from the entity's own Wikidata item, with confidence set from the date's precision |
+| Map points | `python -m pipeline.backfill_geo` | Uses the entity's own OHM feature (only when its `wikidata` tag matches) or its own Wikidata P625 for point-like types; with `--land-points`, a point inside a polity's own sprawling OHM border. Points are never taken from related entities |
+| Dates | `pipeline.backfill_dates`, `pipeline.backfill_person_dates`, `pipeline.backfill_ends` | Years from the entity's own Wikidata item, with confidence set from the date's precision; `backfill_ends` closes open-ended ranges only |
 | Summaries | `pipeline.backfill_summaries` | Regenerates missing summaries |
 | Point and reference audits | `pipeline.audit_points`, `pipeline.audit_ohm_refs` | Remove borrowed, centroid and stale points, and name-only OHM references |
 | Identity audit | `python -m pipeline.audit identity` | Checks every QID against name, class, dates and text; finds duplicates; applies safe fixes with a rollback script |
