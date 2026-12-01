@@ -119,6 +119,14 @@ The `deploy-droplet` job in `.github/workflows/ci.yml` SSHes into the droplet an
 
 **Security:** use a dedicated low-privilege deploy user and an SSH key scoped to that host; the private key lives only in GitHub Secrets.
 
+**When a deploy fails or doesn't run:**
+
+| Symptom | Cause and fix |
+|---|---|
+| `admin · format` fails, so images and deploy are skipped | CI runs `prettier --check resources/` over all of `api/resources/`, not just the JS. Generated JSON (map stories, profiles, chronicles, route paths) belongs in `api/.prettierignore`. Before pushing new generated content, run `npx prettier --check resources/` in the `app` container (2026-12-02: 43 route-path files). |
+| "Deploy over SSH" fails in its first second with exit 22 | `appleboy/ssh-action` downloads its `drone-ssh` binary with `curl -f` on every run, and that download failed. It is transient: use "Re-run failed jobs", or push again. |
+| A run shows as cancelled | CI cancels a running run on the same branch when a new push arrives, even mid-deploy. Check the runs list before pushing, and wait for another session's run to finish. |
+
 ### 3c. Database backups
 
 The `backup` service (`docker/backup.sh`) takes a `pg_dump -Fc` of the whole database when it starts

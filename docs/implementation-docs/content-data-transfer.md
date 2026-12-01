@@ -45,7 +45,8 @@ What's deliberately **excluded** from the dump, and why:
 | `migrations` | Prod's migration ledger is managed by `migrate`, not us |
 | `spatial_ref_sys` + `tiger.*`, `tiger_data.*`, `topology.*` schemas | PostGIS extension-owned; already present on prod, would conflict |
 
-What's **included** — the 31 content + reference tables: `entities`,
+What's **included** — the 33 content + reference tables (2026-12-02): `entities`,
+`economic_series`, `economic_series_sources`,
 `entity_names`, `entity_personas`, `discover_anniversaries`,
 `entity_aliases`, `entity_geo_refs`, `entity_locations`, `entity_phases` (also reloadable from files with `entity-profiles:sync`), `entity_tags`, `tags`,
 `chronicle_tags`, `map_stories` (also reloadable from files with `map-stories:sync`; see the gotcha on admin edits below),
@@ -95,8 +96,18 @@ Flag notes:
 **Verify** the dump contains only the intended tables:
 
 ```bash
-grep '^COPY ' "$OUT" | sed 's/ (.*//' | sort   # should list the 31 content tables only: no users, oauth_*, persona_* or agent_*
+grep '^COPY ' "$OUT" | sed 's/ (.*//' | sort   # should list the 33 content tables only: no users, oauth_*, persona_* or agent_*
 ```
+
+In zsh, `$ARGS` doesn't word-split, so run the block above inside `bash -c '…'` (or build
+`ARGS` as an array). On 2026-12-02 the dump took 17 s (3.1 GB), and `pigz` cut it to 771 MB
+in 15 s.
+
+Before dumping, check that every table the dump carries gets emptied on prod first. If one
+doesn't, the load duplicates its rows and the whole transaction rolls back. A table is emptied if
+it is in `truncate-content.sql`, or if it has a foreign key to a table that is. Compare
+`pg_stat_user_tables` with the exclude list and the truncate list, and follow the foreign keys
+from `pg_constraint`.
 
 `output/` is gitignored — the dump never lands in a commit.
 
@@ -105,9 +116,12 @@ grep '^COPY ' "$OUT" | sed 's/ (.*//' | sort   # should list the 31 content tabl
 Two files live in `output/` alongside the dump (committed as templates is
 unnecessary — regenerate or copy from this doc):
 
-- **`output/truncate-content.sql`** — `TRUNCATE ... RESTART IDENTITY CASCADE` over
-  exactly the 27 included tables. `CASCADE` resolves the circular FKs; the list
-  must stay in sync with the dump's table set.
+- **`output/truncate-content.sql`** — `TRUNCATE ... RESTART IDENTITY CASCADE` over 28
+  tables. `CASCADE` resolves the circular FKs, and its cascade from `entities` also empties
+  five tables the dump carries: `entity_names`, `entity_personas`, `discover_anniversaries`,
+  `economic_series`, `economic_series_sources`. It also empties three tables the dump does not
+  carry: the persona chats, which the loader backs up and restores, and `map_story_revisions`,
+  which is lost. The list must stay in sync with the dump's table set.
 - **`output/load-content-on-droplet.sh`** — the loader (Step 3). Runs *on the
   droplet*.
 
@@ -159,6 +173,17 @@ empty, the scheduler rebuilds it within the hour (`discover:build-anniversaries 
 
 If your prod compose file or service names differ, edit the `COMPOSE=` line at the
 top of the loader — it's the only environment-specific knob.
+
+**Running it, as done on 2026-12-02:**
+
+| Step | Note |
+|---|---|
+| Deploy the code first | A migration that creates a table the dump carries (the economy tables on 2026-12-02) must run on prod before the load, or the `COPY` fails and the load rolls back. Push, wait for the CI deploy, and check prod's `migrations` table. |
+| Copy | `scp` the `.gz`, `truncate-content.sql`, the loader and a wrapper script that unzips, runs the loader, then does the post-load steps above (about 4 min for 771 MB). Check the copy with `gzip -t` on the droplet. |
+| Run detached | `ssh root@… 'cd /opt/history-mapped && nohup bash output/prod-load-<date>.sh > output/prod-load-<date>.log 2>&1 < /dev/null &'`. The ssh call can stay attached until its timeout, but the job keeps running. Poll the log from a second ssh and never start a second copy. |
+| Time | 25 min in all: backups and load about 21 min, `VACUUM` 2 min, syncs and the Martin restart 30 s. |
+| Verify | Compare the loader's counts with local, then call the public API (a story list, an entity, a z0 tile). |
+| Disk | Needs about 12 GB free. Afterwards, delete superseded dumps and backups, keeping the newest prod backup (the rollback) and its persona backup. That took the droplet from 11 GB to 18 GB free on 2026-12-02. |
 
 ## Rollback
 
@@ -217,6 +242,9 @@ cat output/truncate-content.sql output/prod-content-backup-<stamp>.sql \
   `chronicles` / `chronicle_entries` / `entity_aliases`; the next full replace
   from local overwrites those edits. Before a replace, pull prod's approved
   `contributions` (`base_text` → `proposed_text` per target/field) and apply
-  them locally, or review on prod only between replaces. User saved items
+  them locally, or review on prod only between replaces. Approved fact
+  corrections from the contributor connector (`kind` = `fact_edit`: years, type,
+  map point) are the same case: apply each one locally through the same path
+  (`ApplyEntityEditsAction` + `BackfillEntityAction`) before the next replace. User saved items
   reference content by UUID without FKs, so they survive a replace and show as
   "no longer available" only if a target's id disappears.

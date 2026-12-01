@@ -44,6 +44,39 @@
   `chronicle_entries.source_evidence` are free-form JSONB, and nothing references the `sources`
   table. (Moved from the archived `entity-model/implementation-status.md`.)
 
+- [ ] **Search by alternative name (aliases)**
+  Site search reads only each entity's own name (`entity_names`, one row per entity), so an
+  alias never finds anything: "roman republic" does not find Rome (Q17167, the Republic), whose
+  alias it is. There are 633k aliases on 308k entities, mostly Wikidata labels with no language.
+  The smallest safe version is an exact, case-insensitive alias match:
+  - a btree on `lower(name)` on `entity_aliases`, built `CONCURRENTLY`;
+  - the match added in the same form to `EntityBuilder::search`, the capped count
+    (`searchBranches` / `ListEntitiesAction::searchCountQuery`) and `MapFocusAction`;
+  - exact alias hits ranked with exact name hits, ahead of `similarity()`.
+
+  Use `entity_id = ANY(ARRAY(SELECT …))`, not `IN (SELECT …)`, so the `OR` keeps its bitmap
+  index scans. The fuzzy page that raises the trigram threshold must keep alias hits. Accept only
+  if "temple of" and "william" are no slower on the droplet than the
+  [scalability baselines](architecture/scalability.md) (0.06 s and 0.28 s).
+
+## Data corrections left from the writers' notes (2026-12-02)
+
+See [entity-writer-runbook](implementation-docs/entity-writer-runbook.md#corrections-from-the-writers-notes);
+outcomes are in `output/writer/corrections/outcomes-20261202.tsv`.
+
+- [ ] **302 parked proposals.** Each needs a lookup before it names one change: 178 link fixes
+  written as prose or retargets, 38 Wikidata ids "to be found", 41 dates that give alternatives,
+  and 45 identity notes, including 5 merges. A read-only lookup pass (cached wiki and the DB,
+  output in the planner's schema, applied by the same tools) would cost an estimated $15–30.
+- [ ] **18 proposals that clear an entity's only year** (Manama, Lhasa, Raqqa, …). The edit path
+  keeps a lone year, and clearing it would drop the entity off the dated map. Decide whether
+  "unknown" should hide an entity, or whether it keeps its approximate year with a low
+  `date_confidence`.
+- [ ] **"House of Representatives" (Q659587) is Japan's chamber but carries US House links**
+  (HUAC and others). Move those links to a US House entity (Q11701), creating it if needed.
+- [ ] **Cape Colony's `controlled_by` links** to the British Empire and the UK still end in 1961;
+  the colony now ends in 1910 (fact correction approved 2026-12-02).
+
 ## Found in the 2026-11-14 docs review
 
 - [x] **Run the web Vitest suite in CI.** The `frontend` job now runs `pnpm test` in `web/` between

@@ -63,7 +63,7 @@ The LangGraph agent graph is `pipeline/agent/graph/workflow.py:build_workflow` (
 
 ## Architecture notes (the non-obvious parts)
 
-- **`Entity` is the domain hub.** 30 entity types across 5 groups (the canonical model is `docs/entity-model/entity-specification.md`). Around it: `EntityRelationship` (typed links), `Chronicle`/`ChronicleEntry` (narrative), time-aware geography via `GeometryPeriod` + `EntityGeoRef`/`EntityLocation` (PostGIS), `EntityTimelineEntry`, plus reference tables (`CalendarSystem`, `HistoricalPeriod`, `GeographicRegion`, `WritingSystem`, …).
+- **`Entity` is the domain hub.** 31 entity types across 5 groups (the canonical model is `docs/entity-model/entity-specification.md`). Around it: `EntityRelationship` (typed links), `Chronicle`/`ChronicleEntry` (narrative), time-aware geography via `GeometryPeriod` + `EntityGeoRef`/`EntityLocation` (PostGIS), `EntityTimelineEntry`, plus reference tables (`CalendarSystem`, `HistoricalPeriod`, `GeographicRegion`, `WritingSystem`, …).
 - **Write/business logic lives in Action classes**, not controllers: `app/Actions/{Entity,Relationship,Chronicle,Source,Timeline,EntityGeoRef}`. Controllers stay thin. Supporting layers: `app/Services`, `app/Builders` (query builders), `app/DTOs`, `app/Casts`, `app/Observers`, `app/Jobs` (async via the `queue` worker), and the `scheduler` container for cron tasks.
 - **Data flows pipeline → app.** The pipeline scrapes/fetches and writes JSONL + OHM artifacts to `output/` (contracts in `docs/schemas/`); a Laravel import layer ingests them into Postgres; embeddings are generated into pgvector; the API then serves entities/timeline/map to the SPA and admin. End-to-end flow: `docs/architecture/data-pipeline.md`.
 - **OHM integration**: historical borders/geometry come from OpenHistoricalMap and render via MapLibre — see `docs/architecture/ohm-integration.md`.
@@ -128,7 +128,7 @@ the master index. The pages listed in `web/src/content/docs/manifest.ts` are als
 | [`docs/overview/`](docs/overview/) | Start here: `product-overview` (business view) and `concepts` (the core ideas). |
 | [`docs/architecture/`](docs/architecture/) | How it's built: `system-overview`, `data-pipeline`, `backend`, `frontend-app`, `ohm-integration`, `admin-map-editor`, `deployment`, plus feature pages (`chronicles`, `map-stories`, `tags`, `entity-images`). |
 | [`docs/implementation-docs/`](docs/implementation-docs/) | Operator runbooks: setup, deployment, agentic + OHM pipelines, data contribution. |
-| [`docs/entity-model/`](docs/entity-model/) | Canonical data model — `entity-specification.md` is the single source of truth for the 30 types / 5 groups. |
+| [`docs/entity-model/`](docs/entity-model/) | Canonical data model — `entity-specification.md` is the single source of truth for the 31 types / 5 groups. |
 | [`docs/schemas/`](docs/schemas/) | Pipeline-artifact and API payload contracts. |
 | [`docs/plans/`](docs/plans/) | Live roadmap/backlog. [`docs/plans/STATUS.md`](docs/plans/STATUS.md) is the **verified** per-plan status index. |
 | [`docs/superpowers/`](docs/superpowers/) | Agent-driven design `specs/` + implementation `plans/` (current cycle only). |

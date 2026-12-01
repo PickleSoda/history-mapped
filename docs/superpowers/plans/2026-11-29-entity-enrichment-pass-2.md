@@ -1,6 +1,23 @@
 # Entity enrichment, pass 2 — plan
 
-**Date:** 2026-11-29 · **Status:** proposed · **Spec:** [`2026-11-28-entity-phases-and-enrichment-design.md`](../specs/2026-11-28-entity-phases-and-enrichment-design.md)
+**Date:** 2026-11-29 · **Status:** mostly done; the rest on hold (2026-12-02) · **Spec:** [`2026-11-28-entity-phases-and-enrichment-design.md`](../specs/2026-11-28-entity-phases-and-enrichment-design.md) · **Runbook:** [`entity-writer-runbook`](../../implementation-docs/entity-writer-runbook.md)
+
+## Status, 2026-12-02
+
+| Workstream | Result | On prod |
+|---|---|---|
+| A. Audit and ship pass 1 | Re-checked once. Audit 0.04 wrong and 0.07 unsupported per entity, under the gate | 2026-12-01 |
+| W1. Date relationships | 449,867 rows dated; undated 576k → 126k | 2026-12-01 |
+| W2. Corrections | 680 proposals; 360 applied locally 2026-12-02, 302 parked with reasons (`output/writer/corrections/outcomes-20261202.tsv`) | next load |
+| B0, B. Band 2 | The pilot chose a Sonnet writer. Ranks 1–600 got full texts, ≈ 10k entities (chunk 2 writer-only, 0.16–0.22 wrong per entity). Ranks 601+ got Haiku summaries only (28,758 entities, 0.06 wrong) | 2026-12-02 |
+| C1, C3. Profiles | 1,128 written and reviewed; 1,416 left | 2026-12-02 |
+| C2. Relationship texts | Every campaign relationship has a text (≈ 47k rows) | 2026-12-02 |
+| D. Band 3 | 52,196 poor summaries rewritten by Haiku (0.04 wrong); band 4 left as cleaned leads | 2026-12-01 |
+
+**On hold, by the user's choice (2026-12-02):** the rest of the profiles (≈ $800; the next 300
+≈ $170), band-2 descriptions past rank 600 (≈ $820 writer only, $1,470 checked), summaries for
+bands 3–4 (≈ $325), 5,313 entities without a Wikipedia intro (≈ $4), and texts for 559k
+Wikidata-imported links (≈ $280). Costs and quality per item are in the runbook.
 
 Pass 1 (2026-11-28) triaged all 641k entities, wrote and fact-checked texts for the 5,810 most
 important ones, and cleaned 309k Wikipedia leads. Pass 2 takes the same machinery to the next
