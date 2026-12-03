@@ -53,9 +53,10 @@ SOURCE = {
 # hand, checked by label at build time.
 FORMER = {"CSK": ("Q33946", "Czechoslovakia"), "SUN": ("Q15180", "Soviet Union"), "YUG": ("Q83286", "Socialist Federal Republic of Yugoslavia")}
 TERRITORY = {code: f"the territory of the former {name}" for code, (_, name) in FORMER.items()}
-# Codes two Wikidata items carry: the one the MPD series describes. PSE is the
-# West Bank and Gaza (also the State of Palestine's claim).
-CHOSEN = {"PSE": ("Q407199", "Occupied Palestinian territory")}
+# Codes two Wikidata items carry: the one the series attaches to. PSE is the
+# West Bank and Gaza; the atlas holds that as the State of Palestine (Q219060),
+# and the Economy section names the territory (TERRITORY below).
+CHOSEN = {"PSE": ("Q219060", "Palestine")}
 TERRITORY["PSE"] = "the West Bank and the Gaza Strip"
 
 _NS = {"m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main",

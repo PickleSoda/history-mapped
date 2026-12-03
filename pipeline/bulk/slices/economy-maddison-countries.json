@@ -1,0 +1,11 @@
+{
+ "id": "economy-maddison-countries",
+ "entity_type": "political_entity",
+ "description": "Present-day states with a Maddison Project series and no row in the atlas",
+ "where": "VALUES ?item { wd:Q929 wd:Q1008 wd:Q970 wd:Q977 wd:Q784 wd:Q1005 wd:Q1007 wd:Q983 wd:Q760 wd:Q1013 wd:Q837 wd:Q1039 wd:Q945 }",
+ "min_sitelinks": 0,
+ "enwiki": false,
+ "require": [],
+ "priority": 3,
+ "notes": "13 sovereign states (ISO3 CAF, CIV, COM, DJI, DMA, GMB, GNB, GNQ, LCA, LSO, NPL, STP, TGO) that the Maddison sync could not match (2026-12-03). Gabon and Kyrgyzstan were already held without a QID (set by hand); Palestine maps to the held State of Palestine (Q219060). Then `php artisan economy:sync`."
+}
