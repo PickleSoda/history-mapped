@@ -1,15 +1,18 @@
 import type { Map as MapLibreMap } from 'maplibre-gl';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { ENTITY_GROUPS } from '@/types/atlas';
+import type { EntityGroup } from '@/types/atlas';
 import {
   applyEntityLayerFilters,
   entityLayerFilter,
   entityTileSource,
   entityTileUrl,
+  isFilteredView,
   isMapTilesEnabled,
   isLine,
   isPoint,
   isPolygon,
+  NOTHING,
   SOURCE_ID,
   syncEntityTileSource,
 } from './map-tiles';
@@ -246,20 +249,44 @@ describe('applyEntityLayerFilters', () => {
     ]);
   });
 
-  it('gives the route layers the line filter', () => {
+  const routeFilters = (groups: EntityGroup[], themes: string[] = []) => {
     const setFilter = vi.fn();
     const map = {
       getLayer: (id: string) => ({ id }),
       setFilter,
     } as unknown as Pick<MapLibreMap, 'getLayer' | 'setFilter'>;
-
     applyEntityLayerFilters(map, {
       layers: { fill: 'fill', line: 'line', symbol: 'symbol', routes: ['route', 'route-label'] },
       time: { kind: 'instant', year: 1066 },
-      groups: [],
+      groups,
+      themes,
     });
+    return setFilter.mock.calls;
+  };
 
-    expect(setFilter.mock.calls.map(([id]) => id)).toEqual(['fill', 'line', 'symbol', 'route', 'route-label']);
-    expect(rounded(setFilter.mock.calls[3]![1])).toEqual(['all', isLine, dateWindow(1066, 1067)]);
+  it('keeps the route layers empty on the plain map', () => {
+    const calls = routeFilters([]);
+    expect(calls.map(([id]) => id)).toEqual(['fill', 'line', 'symbol', 'route', 'route-label']);
+    expect(calls[3]![1]).toEqual(NOTHING);
+    expect(calls[4]![1]).toEqual(NOTHING);
+    // All five groups is no filter either.
+    expect(routeFilters([...ENTITY_GROUPS])[3]![1]).toEqual(NOTHING);
+  });
+
+  it('shows the route lines once a group or theme is picked', () => {
+    expect(rounded(routeFilters(['economy'])[3]![1])).toEqual([
+      'all',
+      isLine,
+      dateWindow(1066, 1067),
+      ['in', ['get', 'entity_group'], ['literal', ['ECONOMY']]],
+    ]);
+    expect(routeFilters([], ['trade'])[3]![1]).not.toEqual(NOTHING);
+  });
+
+  it('isFilteredView: a group subset or a theme', () => {
+    expect(isFilteredView([])).toBe(false);
+    expect(isFilteredView([...ENTITY_GROUPS])).toBe(false);
+    expect(isFilteredView(['economy'])).toBe(true);
+    expect(isFilteredView([], ['trade'])).toBe(true);
   });
 });

@@ -64,6 +64,18 @@ function isGroupSubset(groups: readonly EntityGroup[]): boolean {
 }
 
 /**
+ * True when the reader narrowed the map with a group subset or a theme (the
+ * tile function's `filtered`). Trade-route lines show only then: the plain map
+ * opens on states, and the routes come with an explicit Economy or Trade pick.
+ */
+export function isFilteredView(groups: readonly EntityGroup[], themes: readonly string[] = []): boolean {
+  return isGroupSubset(groups) || themes.length > 0;
+}
+
+/** A layer filter that matches nothing. */
+export const NOTHING: FilterSpecification = ['==', ['literal', 1], 0];
+
+/**
  * The tile URL template. A group subset rides along as `?groups=` in canonical
  * order and upper case, themes as `?themes=` sorted (one URL per selection, so
  * caches are shared): the tile function then lifts its importance gate and
@@ -186,14 +198,19 @@ export interface ApplyEntityLayerFiltersOptions {
   themes?: readonly string[];
 }
 
-/** Filter our fill / outline / symbol / route layers (those present) for tile mode. */
+/**
+ * Filter our fill / outline / symbol / route layers (those present) for tile
+ * mode. The route layers stay empty on the plain map (`isFilteredView`).
+ */
 export function applyEntityLayerFilters(
   map: Pick<MapLibreMap, 'getLayer' | 'setFilter'>,
   { layers, time, groups, themes = [] }: ApplyEntityLayerFiltersOptions,
 ): void {
   const polygon = entityLayerFilter({ geometry: 'polygon', time, groups, themes });
   const point = entityLayerFilter({ geometry: 'point', time, groups, themes });
-  const line = entityLayerFilter({ geometry: 'line', time, groups, themes });
+  const line = isFilteredView(groups, themes)
+    ? entityLayerFilter({ geometry: 'line', time, groups, themes })
+    : NOTHING;
   const targets: [string, FilterSpecification][] = [
     [layers.fill, polygon],
     [layers.line, polygon],

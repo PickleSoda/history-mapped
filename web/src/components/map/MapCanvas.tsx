@@ -33,10 +33,12 @@ import {
   applyEntityLayerFilters,
   ENTITY_SOURCE_LAYER,
   entityTileSource,
+  isFilteredView,
   isLine,
   isMapTilesEnabled,
   isPoint,
   isPolygon,
+  NOTHING,
   SOURCE_ID,
   syncEntityTileSource,
 } from '@/lib/map-tiles';
@@ -69,7 +71,6 @@ const FOCUS_LAYER = 'entities-focus';
 const FOCUS_SOURCE = 'entities-focus-src';
 /** Matches nothing: empties a layer without touching its visibility (which
  *  the battle map toggles). */
-const NOTHING: maplibregl.FilterSpecification = ['==', ['literal', 1], 0];
 /** Rebuild the OHM link index this long after our source's last tile. */
 const LINK_INDEX_DEBOUNCE_MS = 150;
 /** Our entity layers, for the tile-mode time / group filters. */
@@ -335,8 +336,11 @@ function applyBaseFilters(
     applyEntityLayerFilters(map, { layers: ENTITY_LAYERS, time, groups, themes });
     return;
   }
+  // Route lines: on a filtered map, or the focused route itself.
   const route: maplibregl.FilterSpecification = !focused
-    ? isLine
+    ? isFilteredView(groups, themes)
+      ? isLine
+      : NOTHING
     : focusRootId
       ? (['all', isLine, ['==', ['get', 'id'], focusRootId.toLowerCase()]] as maplibregl.FilterSpecification)
       : NOTHING;

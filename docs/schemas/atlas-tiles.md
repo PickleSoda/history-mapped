@@ -141,6 +141,10 @@ Trade routes (lines) fill a cap of the same size among themselves (`PARTITION BY
 a line does not crowd the map as a marker does, and the importance-90 markers of a century would otherwise push every route
 out of the world view.
 
+The tiles carry the routes, but the public map draws them only on a filtered map (a group subset or a theme, as the tile
+function's `filtered`) or for the selected route itself (`isFilteredView` in `web/src/lib/map-tiles.ts`): the plain map opens on
+states, and the routes come with an explicit Economy or Trade pick. Every drawn route carries the `trade` theme.
+
 Every era with an important enough feature keeps some at low zoom. The cost of this rule: a long-lived entity competes only in the
 century its period starts in. The REST impact ladder does not apply to tiles (D4).
 
